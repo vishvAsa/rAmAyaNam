@@ -229,7 +229,7 @@ When I have completed my forest-dwelling (_nivṛtta-vana-vāsaḥ_) and am free
 
 *4. udyamya* = lifting; *dakshhiNam* = (his)right;
 *bhujam* = arm; *diinaH* = and wearing a woeful look; *ashrupuurNamukho* = his
-face covered with tears; *rudhirataamraakshhaH* = and who was having lovely reddish eyes;
+face covered with tears; *ruchirataamraakshhaH* = and who was having lovely reddish eyes;
 *abraviit* = (Rama) spoke; *janam* = to the people; *jaanapadam* = hailing
 from countryside.
 
