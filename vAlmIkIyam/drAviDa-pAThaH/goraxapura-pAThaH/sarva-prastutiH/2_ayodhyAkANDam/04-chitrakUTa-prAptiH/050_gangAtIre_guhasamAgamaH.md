@@ -851,7 +851,7 @@ religious texts.
 
 <details><summary>अनुवाद (हिन्दी)</summary>
 
-कोसलदेशसे आगे बढ़नेपर धैर्यवानोंमें श्रेष्ठ श्रीरामचन्द्रजी मध्यमार्गसे ऐसे राज्यमें होकर निकले, जो सुख-सुविधासे युक्त, धन-धान्यसे सम्पन्न, रमणीय उद्यानोंसे व्याप्त तथा सामन्त नरेशोंके उपभोगमें आनेवाला था ॥ ११ ॥
+कोसलदेशसे आगे बढ़नेपर धैर्यवानोंमें श्रेष्ठ श्रीरामचन्द्रजी ऐसे राज्यके मध्यमें होकर निकले, जो सुख-सुविधासे युक्त, धन-धान्यसे सम्पन्न, रमणीय उद्यानोंसे व्याप्त तथा सामन्त नरेशोंके उपभोगमें आनेवाला था ॥ ११ ॥
 </details>
 
 <details><summary>अनुवाद (कन्नड)</summary>
@@ -864,7 +864,7 @@ religious texts.
 **पदच्छेदः**
 
 *11. varaH* = the best; *dhR^itimataam* = among the
-resolute;yayou = moved;madhyena = into themiddle; *muditam* = of a happy; *raajyam* =
+resolute;yayou = moved;madhyena = into the middle; *muditam* = of a happy; *raajyam* =
 kingdom; *sphiitam* = which is prosperous; *ramyodyaana samaakulam* = abounding in
 lovely gardens; *bhogyam* = fit to be enjoyed; *narendraaNaam* = by kings.
 
