@@ -87,6 +87,12 @@ of monkeys, with an agitated mind, spoke the following words:
 
 Then, merely upon beholding that monkey fallen with his head at his feet (_tato mūrdhnā nipatitaṃ vānaraṃ dṛṣṭvaiva_), the bull among monkeys (_vānararṣabhaḥ_), anxious at heart (_udvignahṛdayaḥ_), spoke this word (_vākyam etad uvāca ha_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दधिमुखप्रणामानन्तरकालिकं वृत्तान्तमाह तत इत्यादिभिः वानरर्षभः सुग्रीवः  
+निपतितं दृष्ट्वैव उद्विग्नहृदयः सन् उवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -141,6 +147,11 @@ from fear. Let the entire truth be spoken!"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Rise, rise (_uttiṣṭhottiṣṭha_)! Why have you fallen at my feet (_kasmāt tvaṃ pādayoḥ patito mama_)? I shall grant you fearlessness (_abhayaṃ te pradāsyāmi_); let the truth alone be spoken (_satyam evābhidhīyatām_)!
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदाकारमाह उत्तिष्ठेति । अभयं रिपुहेतुकभयनिवृत्तिं ते प्रदास्यामि
 </details>
 </details>
 
@@ -197,6 +208,23 @@ rising up, spoke the following words:
 
 Through what alarm (_kiṃ saṃbhramāt_) have you come? Speak fully whatever is salutary and what you ought to say (_hitaṃ kṛtsnaṃ brūhi yad vaktum arhasi_); is all well in Madhuvana (_kaccin madhuvane svasti_)? I wish to hear, O monkey (_śrotum icchāmi vānara_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं संभ्रमात्कस्य भयात् । इहागतोऽसीति शेषः । यत्कृत्स्नं हितं तद्ब्रूहि, यतस्त्वं सर्वमुचितमनुचितं च वक्तुमर्हसि ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+[किं सम्भ्रमाद्धितं कृत्स्नं ब्रूहि यद्वक्तुमर्हसि । कच्चिन्मधुवने स्वस्ति श्रोतुमिच्छामि वानर ॥ ]
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+किमिति । यत् किं किञ्चित् हितं स्वस्य मम वा पथ्यं तद्वक्तुमर्हसि  
+ब्रूहीत्यर्थः, मधुवने स्वस्ति च ब्रूहि । तत्र हेतुः संभ्रमादादरात्  
+श्रोतुमिच्छामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -252,6 +280,12 @@ father, or by you, or by even Vali. That Madhuvana has been consumed away by the
 
 Reassured by that high-souled Sugrīva (_sa samāśvāsitas tena sugrīveṇa mahātmanā_), that monkey of great wisdom, Dadhimukha, rose up and spoke this word (_utthāya sa mahāprājño vākyaṃ dadhimukho &#x27;bravīt_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सुग्रीवेण समाश्वासितः समहाप्राज्ञः महाप्रज्ञासहितः स दधिमुखः  
+उत्थायाब्रवीत् । प्राज्ञाशब्दः स्वार्थिकाणन्तः ङीबभावस्त्वजादित्वात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -306,6 +340,36 @@ continue to eat the fruits and drink the honey too."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Neither by Ṛkṣarajas, O King (_naivarkṣarajasā rājan_), nor by you, nor by Vālin (_na tvayā na ca vālinā_) was your grove ever granted for free indulgence before (_vanaṃ nisṛṣṭapūrvaṃ te_); yet that grove has now been ruined by the monkeys (_nāśitaṃ tat tu vānaraiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नैव निसृष्टपूर्वं वानरेभ्यो यथेच्छभोगाय कदापि नानुज्ञातम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नैवेति । न निसृष्टपूर्वं यथेच्छभोगाय न दत्तपूर्वम् । वानरैः अङ्गदप्रमुखः । अन्यथा सुग्रीववाक्ये अङ्गदानुवादविरोधात् । भक्षितमिति वनैकदेशमधुपटलविषयम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नैवेति । न निसृष्टपूर्वं यथेच्छभोगाय न दत्तपूर्वम् । वानरैः  
+अङ्गदप्रमुखैः । अन्यथा सुग्रीववाक्ये अङ्गदानुवादविरोधात् । भक्षितमिति  
+वनैकदेशमधुपटलविषयम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+॥ १३ ॥
+
+नैवेति । निसृष्टपूर्वं सर्वेषां यथेच्छभोगाय पूर्वं त्यक्तं न भवति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदाकारमाह नेति । यद्वनम् ऋक्षरजःप्रभृतिभिर्निसृष्टपूर्वं यथेच्छभोगाय  
+पूर्वं दत्तं न तद्वनं ते वानरैर्नाशितम्
 </details>
 </details>
 
@@ -363,6 +427,34 @@ consuming that remnant. When prevented by us, all of them are indeed exhibiting 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Together with these forest-rangers, I sought to restrain them all (_nyavārayam ahaṃ sarvān sahaibhir vanacāribhiḥ_); yet disregarding me, in their joy they feast and drink (_acintayitvā māṃ hṛṣṭā bhakṣayanti pibanti ca_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एभिरिति । अचिन्तयित्वा ।  
+अचिन्तयित्वा इमानविगणय्य भक्षयन्ति पिबन्ति फलानि भक्षयन्ति मधु पिबन्ती स०-सम्भ्रमात्किम्, किं प्रयोजनम् । यद्वक्तुमर्हसि ब्रूहि । कस्मात्सम्भ्रमः किंसम्भ्रमः तस्मात् । इदं पादयोः पतनम् । यतस्त्वमर्हसि योग्योसि । अर्हत इत्यर्हः स इवाचरतीति न्युत्पत्त्या पूज्योसीत्यर्थ इति वा ॥ ॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एभिरिति । अचिन्तयित्वा अगणयित्वा । मधूनीति फलानामुपलक्षणम् । भक्षयन्ति  
+पिबन्ति चेत्युक्तेः । यद्वा मधून्येव भक्षयन्ति भक्षवत्कुर्वन्तीत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अचिन्तयित्वा इमानविगणय्य भक्षयन्ति पिबन्ति फलानि भक्षयन्ति मधु पिबन्तीत्यर्थः ॥ ५।६३।५,६ ॥
+
+इमे मद्भृत्याः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+न्यवारयमिति । अहं न्यवारयं तथापि मामचिन्तयित्वा अपरिगणय्य भक्षयन्ति  
+पिबन्ति
+
+एभिरिति । एभिर्वनरक्षिभिः प्रधृष्यमाणाः भर्त्स्यमाना वारिताश्च ते वानराः  
+भक्षयन्ति पिबन्ति च
 </details>
 </details>
 
@@ -427,6 +519,35 @@ those enraged monkeys threatened them."
 
 And when this assault was checked by these grove-keepers (_ebhiḥ pradharṣaṇāyāṃ ca vāritaṃ vanapālakaiḥ_), disregarding even me, O my lord (_mām apy acintayan deva_), the forest-dwellers go on feasting (_bhakṣayanti vanaukasaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एभिर्हनुमदाद्यैः प्रधर्षणायामारब्धायां वनपालकैर्वारितम्, ममापि । अपिनेतरान्पालकानचिन्तयन्नचिन्तयन्तः ।
+
+भ्रुकुटिं वक्रे भ्रुवौ ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अस्मिन्सर्गे चत्वारिंशच्छ्लोकाः ।  
+४० ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायण भूषणे शृङ्गारतिलकाख्याने सुन्दरकाण्डव्याख्याने द्विषष्टितमः सर्गः ।  
+६२ ॥ तत इत्यादि । उद्विग्नहृदयः भीतहृदयः । मातुलस्यापि पादपतनं स्वामि त्वानुसारेण ।  
+४० ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दर काण्डव्याख्यायां द्विषष्टितमः सर्गः ।  
+६२ ॥ ॥ १-३ ॥ नैवेति । निसृष्टपूर्वं सर्वेषां यथेच्छभोगाय पूर्वं त्यक्तं न भवति ।  
+शिष्टम् अवशिष्टं मधुपट लम् । अत्र मधुवने । अपविध्यन्ति ध्वंसयन्ति । भक्षयन्ति मधुपटलमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शिष्टम् अवशिष्टं मधुपटलम् । अत्र मधुवने । अपविध्यन्ति ध्वंसयन्ति ।  
+भक्षयन्ति मधुपटलमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शिष्टमिति । अपरे भक्षयन्ति शिष्टमवशिष्टम् अपविध्यन्ति प्रक्षिपन्ति च  
+निवार्यमाणाः सन्तः भृकुटिं दर्शयन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -481,6 +602,17 @@ in anger, drove away these monkeys."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Some fling away what is left over here (_śiṣṭam atrāpavidhyanti_), while others feast (_bhakṣayanti tathāpare_); and when being restrained, all of them knit their brows in a frown (_nivāryamāṇās te sarve bhrukuṭiṃ darśayanti hi_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इमे मदीयाः संरब्धतरा निवारणायातियत्नवन्तः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हि शब्दः पादपूरणे । सम्प्रधर्षणचिह्नस्य हश्यमानत्वाभिप्रायेण प्रसिद्धि परो वा ॥ ७-१२ ॥ आर्येत्यादि । अङ्गदप्रमुखैरिति अत्र विशिष्यानुवादा दधिमुखवाक्ये वानरपुङ्गवैरित्यत्रापि विशेषपरत्वं बोध्यम् ।  
+इमे मद्वृत्त्याः ॥ ७-१० ॥ अपृच्छदिति । सहैव वसतो लक्ष्मणस्य "कश्चार्थ मभिनिर्दिश्य दुःखितो वाक्यमब्रवीत" इति प्रश्नकरणात् दधिमुखेन वनभङ्गादिकं स्वजात्युचितभाषयोक्तमित्यत्र मन्तव्यम् । वनपाः कपयः इति वा द्रष्टव्यम् ॥ ११-१६ ॥
 </details>
 </details>
 
@@ -537,6 +669,12 @@ their knees. They dragged some of them and tossed them into air."
 
 Then these guards of mine, growing still more incensed (_ime hi saṃrabdhatarāḥ_), were violently assaulted by them (_tadā taiḥ sampradharṣitāḥ_) and driven out from that grove (_nivāryante vanāt tasmāt_) by those enraged bulls among monkeys (_kruddhair vānarapuṅgavaiḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इमे इति । संरब्धतराः निवारणफलकयत्नवन्तः इमे वानराः  
+क्रुद्धैर्वानरपुङ्गवैः संप्रधर्षिताः सन्तः तस्माद्धनात् निर्वाप्यन्ते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -591,6 +729,12 @@ and are eating away the entire Maduvana too."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then by those many heroic monkeys (_tatas tair bahubhir vīrair vānaraiḥ_), O bulls among monkeys (_vānararṣabhāḥ_), whose eyes were bloodshot with wrath (_saṃraktanayanaiḥ krodhāt_), my monkeys were thoroughly battered (_harayaḥ sampradharṣitāḥ_):
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह तत इति । हरयः मदनुयायिवानराः बहुभिस्तैर्वानरैः  
+संप्रधर्षिताः
 </details>
 </details>
 
@@ -647,6 +791,12 @@ excellent of monkeys (as follows) while Dadhimukha was thus reporting to him:
 
 some were struck down with palms (_pāṇibhir nihatāḥ kecit_), and some were beaten with knees (_kecij jānubhir āhatāḥ_); and then they were dragged about at will (_prakṛṣṭāś ca tadā kāmam_) and shown the pathway of the gods (_devamārgaṃ ca darśitāḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रकारमाह पाणिभिरिति । प्रकृष्टाः प्रगृह्य आकृष्टाः सन्तः  
+देवमार्गमाकाशं दर्शिताः प्रक्षेपेण प्रापिताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -701,6 +851,24 @@ has this monkey in grief, spoken these words to you?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thus have these brave guards been beaten (_evam ete hatāḥ śūrāḥ_) while you yourself stand as our lord and master (_tvayi tiṣṭhati bhartari_); and the entire Madhuvana is being devoured by them at their pleasure (_kṛtsnaṃ madhuvanaṃ caiva prakāmaṃ taiś ca bhakṣyate_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विज्ञाप्यमानम् । दधिमुखेनेति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वनं त्यर्थः ।
+
+अगणयित्वा । मधूनीति फलानामुपलक्षणम् । भक्षयन्ति पिबन्ति चेत्युक्तेः । यद्वा मधून्येव भक्षयन्ति भक्षवत्कुर्वन्तीत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमुक्तप्रकारेण एते शूराः हताः तैर्वानरैः कृत्स्नं वनं भक्ष्यते  
+अभक्ष्यत
 </details>
 </details>
 
@@ -765,6 +933,16 @@ as follows:
 
 While that bull among monkeys, Sugrīva, was thus being petitioned (_evaṃ vijñāpyamānaṃ taṃ sugrīvaṃ vānararṣabham_), Lakṣmaṇa of great wisdom, slayer of hostile heroes, asked him (_apṛcchat taṃ mahāprājño lakṣmaṇaḥ paravīrahā_):
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अपृच्छदिति । सहैव वसतो लक्ष्मणस्य "कञ्चार्थमभिनिर्दिश्य दुःखितो वाक्यमब्रवीत्" इति प्रश्नकरणात् दधिमुखेन वनभङ्गादिकं स्वजात्युचितभाषयोक्तमित्यवगन्तव्यम् । उपांशूक्तमिति वा द्रष्टव्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवं विज्ञाप्यमानं सुग्रीवं लक्ष्मणो ऽपृच्छत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -824,6 +1002,12 @@ other heroes consumed honey."
 
 “Why has this monkey, the guardian of the grove, presented himself here, O King (_kim ayaṃ vānaro rājan vanapaḥ pratyupasthitaḥ_)? And pointing to what matter (_kiṃ cārtham abhinirdiśya_) did he speak this speech in sorrow (_duḥkhito vākyam abravīt_)?”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रश्नाकारमाह किमिति । हे राजन् अयं वनपः किं किमर्थं प्रत्युपस्थितः  
+किमर्थमभिनिर्दिश्य बोधयित्वा दुःखितः सन् अब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -857,6 +1041,14 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thus addressed by the high-souled Lakṣmaṇa (_evam uktas tu lakṣmaṇena mahātmanā_), Sugrīva, skilled in speech (_sugrīvaḥ vākyaviśāradaḥ_), spoke this word in reply to Lakṣmaṇa (_lakṣmaṇaṃ pratyuvācedaṃ vākyam_):
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमुक्तः सुग्रीव उवाच
+
+तदाकारमाह आर्येति । अङ्गदप्रमुखैः मधु मधुवनसंबन्धिमूलफलादि भक्षितम् इति  
+दधिमुखः कपिः संप्राह
 </details>
 </details>
 
@@ -910,6 +1102,22 @@ not accomplished my purpose."
 
 “O noble Lakṣmaṇa (_ārya lakṣmaṇa_), the heroic monkey Dadhimukha declares (_samprāha vīro dadhimukhaḥ kapiḥ_) that the honey has been devoured by the heroic monkeys headed by Aṅgada (_aṅgadapramukhair vīrair bhakṣitaṃ madhu vānaraiḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कृतकृत्यत्वं विशेषयति-वनमित्यादिना ॥ १८–२३ ॥ न चेति । वनमिति । मधुवनधर्षणमेव सीतादर्शने लिङ्गमिति भावः । दत्तवरं दिव्यमित्यनेन ऋक्षरजसे ब्रह्मणा दत्तमित्यवगम्यते ।  
+वनमिति । अभिपन्नाः प्राप्ताः ॥ १८–२९ ॥ श्रुत्वेति अत्र द्वितीयसुग्रीवशब्दः शोभनग्रीवपरः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आर्येत्यादि । अङ्गदप्रमुखैरिति अत्र विशिष्यानुवादाद्दधिमुखवाक्ये  
+वानरपुङ्गवैरित्यत्रापि विशेषपरत्वं बोध्यम् ॥ ५।६३।१४,१५ ॥
+
+वनं प्रमथितं भग्नम् । धर्षितम् आक्रान्तम् । मधु च भक्षितम् । यथा येन  
+कारणेन । एषामकृतकृत्यानामीदृश उपक्रमो न स्यादिति मन्य इति योजना ॥  
+५।६३।१६,१७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -943,6 +1151,25 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Such a transgression would never be committed by them (_naiṣām īdṛśaḥ syād vyatikramaḥ_) had they not accomplished their task (_akṛtakāryāṇām_); since they have stormed the grove (_vanaṃ yad abhipannās te_), that mission has surely been accomplished (_sādhitaṃ karma tad dhruvam_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यद्यथा वनमभिपन्ना नाशयितुं प्रवृत्ताः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उपयुक्तं भुक्तम्
+
+वनमिति । अभिपन्नाः प्राप्ताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । अकृतकार्याणाम् अनिष्पादितमत्प्रयोजनानां वानराणाम् ईदृशो  
+व्यतिक्रमो न स्यात् । यद्यस्माद्धेतोस्ते वानराः वनमभिपन्नाः विध्वंसितुं  
+प्रवृत्ताः तस्माद्धेतोः कर्म मत्प्रयोजनं ध्रुवं साधितं वानरैरिति शेषः
 </details>
 </details>
 
@@ -1059,6 +1286,19 @@ of that work cannot be as otherwise."
 
 **19:** This lord of my grove was appointed by us ourselves (_patir mama vanasyāyam asmābhiḥ sthāpitaḥ svayam_); without a doubt the queen has been seen (_dṛṣṭā devī na saṃdehaḥ_), and by none other than Hanūmān (_na cānyena hanūmatā_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वारयन्त इति । वारयन्तः प्राप्ताः पालाः वनरक्षकाः जानुभिर्भृशमाहता  
+बभूवुरिति शेषः । तथा वनस्य पतिः अस्माभिः स्थापितः अयं दधिमुखो न गणितः  
+अतः देवी सीता दृष्टा तत्रापि हनूमतैव दृष्टा नान्येन संदेहः अत्र संशयो न  
+। श्लोकद्वयमेकान्वयि ॥ ५।६३।१८,१९ ॥
+
+हनुमत एव दर्शने हेतुं वदन्नाह नेति । यस्मिन् व्यवसायादि प्रतिष्ठितं  
+तस्मिन् हनुमत्येव कार्यसिद्धिः अतः अस्य दधिमुखवर्णितस्य कर्मणः  
+वाटिकाविध्वंसस्य साधने हेतुर्मुख्यकारणं हनूमतो ऽन्यो न इति मतिर्मम  
+निश्चयः । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1116,6 +1356,14 @@ chief and the garden-guards who were together preventing the damage, were beaten
 
 For there is no other cause than Hanūmān (_na hy anyaḥ hetur hanūmataḥ_) in the accomplishment of this deed (_sādhane karmaṇo &#x27;sya_); in Hanūmān, that bull among monkeys (_hanumati haripuṅgave_), reside the success of the work and wise counsel (_kāryasiddhir matiś ca_)—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कार्यसिद्धिमन्तरा वानरकर्तृकमधुवनविध्वंसस्यासंभवं द्योतयन्नाह  
+जाम्बवानिति । यत्र सैन्ये जाम्बवान्नेता मुख्यः अङ्गदो हरीश्वरः  
+सर्ववानरनियन्ता हनूमान् अधिष्ठाता संमतिद्धाता तत्र सैन्ये अन्यथागतिः  
+अन्याय्येन गमनं न संभवतीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1150,6 +1398,13 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 and resolute determination, and valor (_vyavasāyaś ca vīryaṃ ca_), and sacred learning as well are firmly established in him (_śrutaṃ cāpi pratiṣṭhitam_); where Jāmbavān is the leader (_jāmbavān yatra netā syāt_) and Aṅgada of mighty strength (_aṅgadaś ca mahābalaḥ_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वारयन्तः । हेतौ शता । वारणाद्धेतोर्जानुभिराहताः पालाः प्राप्ताः ।
+
+देवी दृष्ट्येत्यत्र न संदेहः । तत्राप्यन्येन न, किं तु हनूमतेत्य-
 </details>
 </details>
 
@@ -1294,6 +1549,44 @@ too was very much rejoiced.
 **24:** And the entire grove has been violated and enjoyed by the monkeys (_dharṣitaṃ ca vanaṃ kṛtsnam upayuktaṃ tu vānaraiḥ_), and those grove-keepers, beaten with knees, were felled to the ground then (_pātitā vanapālās te tadā jānubhir āhatāḥ_).
 
 **25:** To report this matter (_etad artham ayaṃ vaktum_), this sweet-spoken monkey of renowned valor (_madhuravāg hariḥ prakhyātavikramaḥ_), Dadhimukha by name (_nāmnā dadhimukho nāma_), has arrived here (_prāpto iha_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३५ ॥ समप्रतिष्ठां समतलाम् । जगतीं भूमिम् । दृष्ट्वेत्यनुकर्षः ।  
+३७ ॥ तौ सर्ववानरपूज्यौ चरणावित्यन्वयः ।  
+३८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्डे द्विपष्टितमः सर्गः ।  
+६२ ॥ तत इति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+श्रुत्वेति । उपयुक्तं भुक्तम् ।
+
+प्रमथितं भग्नम् । धर्षितम् आक्रान्तम् । मधु च भाषितम् । यथा येन कारणेन । एषामकृतकृत्यानामीहश उपक्रमो न स्यादिति मन्य इति योजना ।
+
+स०-स्ववेदनावेदनवागपि रामकार्यसूचकत्वात् मधुरवाक् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न चेति । वनमिति । मधुवनधर्षणमेव सीतादर्शने लिङ्गमिति भावः । दत्तवरं  
+दिव्यमित्यनेन ऋक्षरजसे ब्रह्मणा दत्तमित्यवगम्यते ॥ ५।६३।२४,२५ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अङ्गदेति । अङ्गदप्रमुखैर्वानरैः उपयुक्तं भोगोपयोगि कृत्स्नं मधुवनं हतं  
+वनं वनपजातं धर्षितं च
+
+पातिता इति । जानुभिराहताः ते वनपालाः पातिताः एतदर्थं वक्तुं मधुरवाक्  
+नाम्ना दधिमुखनामा इह प्राप्तः । सार्धः श्लोक एकान्वयी ॥ ५।६३।२३,२४ ॥
+
+दृष्टेति । यतो वानराः अभिगम्य मधु यथा यथावत्पिबन्ति अतः सीता दृष्टा इति  
+पश्य जानीहि
+
+नेति । वैदेहीमदृष्ट्वा विश्रुता प्रख्याता वनौकसः दत्तवरम् अस्माभिः  
+प्राप्ताभयं वनं न धर्षयेयुः
 </details>
 </details>
 
@@ -1467,6 +1760,19 @@ about their effort in finding out Seetha."
 
 Then the righteous-souled Lakṣmaṇa, together with Rāghava, was filled with delight (_tataḥ prahṛṣṭo dharmātmā lakṣmaṇaḥ saharāghavaḥ_) upon hearing that speech, sweet to the ear, which had flowed from Sugrīva’s mouth (_śrutvā karṇasukhāṃ vāṇīṃ sugrīvavadanāc cyutām_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+श्रुत्वेति अत्र द्वितीयसुग्रीवशब्दः शोभनग्रीवपरः ॥ ५।६३।२६,२७ ॥
+
+इच्छामीति । सीताधिगमप्रयत्नं सीताधिगमे कृतप्रयत्नं च श्रोतुमिच्छामीति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । सुग्रीववदनात् च्युतां वाणीं श्रुत्वा राघवः प्रहृष्टो ऽभवदिति  
+शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1538,6 +1844,35 @@ were thrilled with joy.
 
 Rāma rejoiced exceedingly (_prāhṛṣyata bhṛśaṃ rāmaḥ_), and Lakṣmaṇa of great renown (_lakṣmaṇaś ca mahāyaśāḥ_); and having heard Dadhimukha’s report thus, Sugrīva too rejoiced (_śrutvā dadhimukhasyaivaṃ sugrīvas tu prahṛṣya ca_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ प्रत्युपकारार्थं सुग्रीवः स्वोद्योगसाफल्यदर्शनात् भृशं ननन्देत्याह  
+प्रीतिस्फीताक्षाविति । प्रीत्या सन्तोषेण । संप्रहृष्टौ, रोमस्विति शेषः ।  
+हृषितरोमाणावित्यर्थः । "हृषेर्लोमसु" इति विकल्पादिडभावः । एवम् अङ्गैः  
+संहृष्टैरित्यत्रापि द्रष्टव्यम् । कर्मसिद्धिं बाह्वोरासन्नां  
+हस्तप्राप्ताम्, । विदित्वा निश्चित्येत्यर्थः । जागतं वैश्वदेवीवृत्तम् ।  
+"पञ्चश्वैश्छिन्ना वैश्वदेवी ममौ यौ " इति लक्षणात् । अस्मिन्सर्गे  
+एकोनत्रिंशच्छ्लोकाः
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने त्रिषष्टितमः सर्गः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथ रामप्रत्युपकारार्थी सुग्रीवः स्वोद्योगसाफल्यदर्शनाद्भृशं ननन्देत्याह प्रीतीति । प्रीतिस्फीताक्षौ प्रीत्या सन्तोषेण विकसितनेत्रौ । सम्प्रहृष्टौ पुलकितगात्रौ । संहृष्टैः पुलकितैः अङ्गैरुपलक्षितः । कर्मसिद्धिं कार्यसिद्धिम् । बाह्वोरासन्नां हस्तप्राप्ताम् । विदित्वा निश्चित्य
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां त्रिषष्टितमः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्राहृष्यतेति । एवं सुग्रववचनसदृशं दधिमुखस्य वाक्यं श्रुत्वा रामः  
+प्राहृष्यत सुग्रीवादीन् प्रहर्षयामास अन्तर्भावितणिजर्थः । सुग्रीवः  
+शोभनग्रीवाविशिष्टः सुग्रीवस्तु वनपालं पुनः प्रत्यभाषत । सार्धश्लोक  
+एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1570,6 +1905,16 @@ Rāma rejoiced exceedingly (_prāhṛṣyata bhṛśaṃ rāmaḥ_), and Lakṣm
 
 **31:** Both the violation and the conduct (_dharṣitaṃ ceṣṭitaṃ ca_) of those who have accomplished their work are to be forgiven (_marṣaṇīyaṃ kṛtakarmaṇām_); go quickly to Madhuvana (_gaccha śīghraṃ madhuvanam_) and guard it yourself (_saṃrakṣasva tvam eva hi_), and quickly send all those monkeys headed by Hanūmān (_śīghraṃ preṣaya sarvāṃs tān hanūmatpramukhān kapīn_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रतिभाषणाकारमाह प्रीत इति । कृतकर्मभिः  
+साधितास्मत्प्रयोजनैस्तैर्वानरैर्यद्वनं भुक्तं तेनाहं प्रीतो ऽस्मि अतः  
+कृतकर्मणां वानराणां धर्षितं प्रागल्भ्यं चेष्टितं ध्वंसानुकूलव्यापारश्च  
+मर्षणीयं क्षन्तव्यम्
+
+गच्छेति । मधुवनं गच्छ त्वमेव संरक्षस्व हनुमत्प्रमुखान् शीघ्रं प्रेषय
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1599,6 +1944,13 @@ Rāma rejoiced exceedingly (_prāhṛṣyata bhṛśaṃ rāmaḥ_), and Lakṣm
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 I wish quickly to question those tree-leapers headed by Hanūmān (_icchāmi śīghraṃ hanumatpradhānān śākhāmṛgāṃs tān praṣṭum_), who possess the pride of lions and have accomplished their object (_mṛgarājadarpan kṛtārthān_), together with the two Rāghavas (_saha rāghavābhyām_), and to hear of their exertion in the finding of Sītā (_śrotuṃ ca sītādhigame prayatnam_).”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रेषणे हेतुमाह इच्छामीति । मृगराजदर्पान् सिंहवद्दर्पविशिष्टान्  
+कृतार्थान् शाखामृगान् द्रष्टुं शीघ्रमिच्छामि । तत्र हेतुः सीताधिगमे  
+सीतादर्शनप्राप्त्यर्थं प्रयत्नं यत्नविशेषं श्रोतुं शीघ्रमिच्छामि
 </details>
 </details>
 
@@ -1640,6 +1992,14 @@ I wish quickly to question those tree-leapers headed by Hanūmān (_icchāmi ś�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And beholding the two princes with their eyes wide with joy (_prītisphītākṣau kumārau dṛṣṭvā_), thoroughly delighted as though their object were already accomplished (_samprahṛṣṭau siddhārthau_), the king of the monkeys (_vānarāṇāṃ ca rājā_), with his own limbs thrilled with joy (_aṅgaiḥ prahṛṣṭaiḥ_), knowing the accomplishment of the task to be within the reach of his arms (_kāryasiddhiṃ viditvā bāhvor āsannām_), rejoiced beyond measure (_atimātraṃ nananda_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रीतीति । सिद्धार्थौ निष्पन्नप्रयोजनौ अत एव संप्रहृष्टौ अत एव प्रीत्या  
+हनुमदाविषयकातिस्नेहेन स्फीते अक्षिणी ययोः तौ कुमारौ रामलक्ष्मणौ दृष्ट्वा  
+प्रहृष्टैः अङ्गैः दक्षिणनेत्रादिभिः करणैर्बाह्वोरासन्नां प्राप्तमिव  
+कार्यसिद्धिं विदित्वा वानराणां राजा सुग्रीवः अतिमात्रम् अत्यतं ननन्द
 </details>
 </details>
 

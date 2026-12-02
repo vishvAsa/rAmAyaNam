@@ -44,6 +44,14 @@ Addressing the disarmed Khara standing mace in hand, Rāma rebukes his cruel sla
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+When Ráma saw the giant nigh. On foot, alone, with mace reared high,
+
+In mild reproof at first he spoke. 
+Then forth his threatening anger broke:
+</details>
+
 <details><summary>मूलम्</summary>
 
 खरं तु विरथं रामो गदापाणिमवस्थितम् ।  
@@ -91,6 +99,26 @@ all paraphernalia of war. Hence he is said to have talked softly but harshly to 
 
 To Khara, who stood (_avasthitam_) deprived of his chariot (_viratham_) with mace in hand (_gadā-pāṇim_), Rāma of mighty splendour (_mahā-tejāḥ_) spoke a harsh speech (_paruṣaṃ vākyam_) prefaced with gentleness (_mṛdu-pūrvam_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अहङ्कारस्य हीनस्य व्यक्तां शक्तिमिव स्थिताम् । गदां खरस्य निर्भिद्य  
+राजन्तं राममाश्रये ॥ सर्वसाधनवैकल्येन खरस्यानुकूल्यमपि भवेदिति  
+तच्चित्तपरीक्षार्थमाह खरं त्वित्यादिना । मृदुपूर्वं न्यायावलम्बनेनोक्तम्  
+। परुषं मर्मोद्घाटनरूपत्वात्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+खरमिति । मृदुपूर्वं मृदूक्तिपूर्वम् । परुषं कर्णकठोरमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+खररथादिच्छेदनानन्तरकालिकं वृत्तान्तमाह-- खरमित्यादिभिः । गदापाणिमवस्थितं  
+खरं महातेजाः रामः परुषं रूक्षत्वेन प्रतिभासमानं मृदुपूर्वं मृदु मृदुत्वं  
+पूर्वमिव यस्मिन् तत् वाक्यमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -104,6 +132,24 @@ To Khara, who stood (_avasthitam_) deprived of his chariot (_viratham_) with mac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Thou with the host 'twas thine to lead, 
+With elephant and car and steed,
+
+Hast wrought an act of sin and shame, 
+An act which all who live must blame.
+
+Know that the wretch whose evil mind 
+Through the grief of human kind,
+
+Through the three worlds confess him lord, 
+Must perish dreaded and abhorred.
+
+Night-rover, when a villain's deeds 
+Distress the world he little heeds,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -197,6 +243,84 @@ as they would eradicate a vicious serpent, in the event of its running across th
 
 **4:** “O night-roamer (_kṣaṇadā-cara_), all people (_sarva-janaḥ_) slay (_hanti_) a fierce (_tīkṣṇam_) person who commits deeds hostile to the world (_karma loka-viruddham_), just as they slay a vicious serpent that has approached (_sarpaṃ duṣṭam ivāgatam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वत्कृतान्यायेनायं तव नाश इत्याह— गजेत्यादि । बले तिष्ठता बलविषयस्वामित्वेन तिष्ठता, ईदृशेन यद्दारुणं कर्म कृतं भवति तत्सर्वं लोकनिन्द्यं भवति ।
+
+एवंविधकर्मकर्तुर्नहि सुखमित्याह—उद्वेजनीय इति । उद्वेजक इत्यर्थः । नृशंसो घातुकः क्रूरः
+
+धिषु ।  
+१७ ॥ प्रहतं कवचं पपात ।  
+१८ ॥ शरैरर्पितः संक्षतः कृतः ।  
+२० ॥ महर्षिणागस्त्येन । अतिसृष्टं दत्तम् । वरं श्रेष्ठम् ।  
+२२ ॥ देवतानामाज्ञया सूर्य इवेति कविकल्पितोपमानिकोपमेयम् ।  
+२५ ॥ अभिलक्षितानभिलक्षितविषयान् ।  
+२६ ॥ तानेव विषयानाह — शिरस्येकेनेत्यादि ।  
+२७ ॥ भास्करोपमानित्यस्य गृहीत्वेति शेषः ।  
+२८ ॥ उपात्तत्रयोदशानां विनियोगमाह—रथस्येत्यादि ।  
+२९ ॥ त्रिवेणून्नाम रथमुखस्थो युगाधारदण्डः ।  
+३० ॥ प्रहसन्निव लीलयैव बिभेद खरं हृदीति शेषमाह कतकः ।  
+३२ ॥ महारथस्य पूज्यस्य । तत्कर्म । दृष्ट्वेति शेषः । अपूजयन् । नमस्कारस्तुत्यादिभिस्तमतोषयन्नित्यर्थः ।  
+३३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽरण्यकाण्डेऽष्टाविंशः सर्गः ।  
+२८ ॥ मृदुपूर्वं न्यायमवलम्ब्य मृदूक्तिपूर्वम् । परुषं परुषार्थकम् ।  
+तदेवाह - कर्मेत्यादि । सर्वजनो हन्ति । अकृतापकारोऽपि हन्ति । स सर्ववध्य इति यावत् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तिष्ठता अधिपतित्वेन तिष्ठतेत्यर्थः ।  
+बले तिष्ठत
+
+स्येत्यादिना । छित्त्वेत्युत्तरत्र स्थिता क्रिया सर्वत्र सम्बध्यते । त्रिवेणुर्नाम रथमुखस्थो युगाधारदण्डः । प्रहसन्निव लीलयेत्यर्थः ॥ २९–३१ ॥ अवप्लुत्य रथात् समुल्लङ्घ्य ।  
+३२ ॥ तत्कर्म खरभङ्गकर्म । अपूजयन् अस्तुवन् । समेत्य समूर्हीभूय । समेताः आगताः ।  
+३३ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामा यणभूषणे रत्नमेखलाख्याने आरण्यकाण्डव्याख्याने अष्टाविंशः सर्गः ।  
+२८ ॥ अहङ्कारस्य हीनस्य व्यक्तां शक्तिमिव स्थिताम् । गदां खरस्य निर्भिद्य राजन्तं रराम आश्रये ॥ सर्वसाधनवैकल्येन खरस्यानुकूल्यमपि भवेदिति तच्चित्त परीक्षार्थमाह-खरं त्वित्यादिना । मृदुपूर्वं न्यायावलम्बनेनोक्तम् । परुषं मर्मो द्घाटनरूपत्वात् ।  
+युगादिलक्ष्येषु विनियोगमाह-तत इति । त्रिवेणुर्नाम रथमुखस्थावयवविशेषः । छित्त्वे त्युत्तरत्र स्थिता क्रिया सर्वत्र सम्बन्धते ( त्रिवेणुर्बलवानिति पाठः ) ॥ २९–३२ ॥ रामस्य तत्कर्म समेत्य दृष्ट्वा देवाद्यस्तम् अपूजयन्, नमस्कारस्तुत्यादिभिरतोष यत्रित्यर्थः ।  
+३३ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायाम् आरण्यकाण्डव्याख्यायामष्टाविंशः सर्गः ।  
+२८ ॥ खरमिति । मृदुपूर्वं मृदुक्तिपूर्वम् । परुषं कर्मकरणमित्यर्थः ।  
+नृशंसः घातुकः एवंविधश्च लोकानामीश्वरः इन्द्रोपि न तिष्ठति, चिरकालामिति शेषः । अप्राप्तस्य प्राप्त्याशा कामः, प्राप्तपर्याशा लोभः । किंपुनर्भवानित्यर्थः ।
+
+सर्वजन इति दयालुरपीति भावः ।  
+त्यागासहिष्णुतया । कामात् अपूर्वलाभेच्छया न बुध्यते न पश्चात्तापं करोती त्यर्थः । भ्रष्टः ऐश्वर्याद्भ्रष्टः । तस्य कर्मणः । अन्तं फलम् । पश्यति अनुभवति । कथमिव? करकात् ब्राह्मणीव करकाः वर्षोपलाः । "वर्षोपलस्तु करकः" इत्यमरः । तानत्तीति करकात् । ब्राह्मणी रक्तपुच्छिका । "ब्राह्मणी रक्तपुच्छिका" इति निघण्टुः । तस्यास्तद्भक्षणं विषभक्षणवन्मारकमिति प्रसिद्धिः । किं पापं यथा ब्राह्मणी स्वमारकं कर्म स्वयमेव करोति तथा त्वमपीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गजाश्वरथसम्बाधे बले महति तिष्ठता ।
+
+मृदुपूर्वत्वसिद्धये लोकन्यायमाह उद्वेजनीय इति । उद्वेजनीयः उद्वेजकः ।  
+नृशंसो घातुकः एवंविधो लोकानामीश्वरोपि न तिष्ठति न जीवेत् किं पुनर्भवादृश  
+इति भावः
+
+सर्वजन इति दयालुरपीति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+बले तिष्ठता बलविषयस्वामित्वेन तिष्ठता त्वयेत्यर्थः
+
+भूतानामुद्वेजनीयः उद्वेगकरः । नृशंसः घातुकः एवंविधश्च लोकानामीश्वरः इन्द्रोपि न तिष्ठति, चिरकालमिति शेषः । किंपुनर्भवानित्यर्थः ॥ ३।२९।३,४ ॥
+
+अप्राप्तस्य प्राप्त्याशा कामः, प्राप्तपर्याशा लोभः । तस्य पापस्य अन्तं नाशरूपं परिपाकमिति यावत् । पश्यति पापफलमनुभवतीत्यर्थः । किमिव? ब्राह्मणी करकादिव करका घनोपलः तानत्तीति करकात्, पुँल्लिङ्गोप्यस्ति । ब्राह्मणी रक्तपुच्छिकेव । रक्तपुच्छिकायाः करका विषमिति प्रसिद्धिः । रक्तपुच्छिका घनोपलं निगीर्य क्षणेन म्रियते, तद्वत्त्वमपि मया विनश्यतीत्यर्थः ॥ ३।२९।५,६ ॥
+
+पापकर्माणः पूर्वण्येनैश्वर्यं प्राप्यापि न चिरं तिष्ठन्ति क्षिप्रमेव नश्यन्तीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--गजेति । गजाश्वरथसंबाधे गजादिभिः संकुले महति बले तिष्ठता  
+त्वया सर्वलोकजुगुप्सितं सर्वलोकैर्निन्दितं दारुणं क्रूरं कर्म कृतम्
+
+ननु तेन कर्मणा किं भवितेत्यत आह--उदिति । भूतानां जन्तूनामुद्वेजनीयः  
+भयप्रदः अत एव नृशंसः क्रूरकर्मा अत एव पापकर्मकृत् जन्तुः त्रयाणां  
+लोकानामीश्वरो ऽपि न तिष्ठति । एतेन यदि लोकेश्वरस्य पापकृतो न  
+स्थितिस्तर्हि तव नेति किं वक्तव्यमिति काव्यार्थापत्तिरलङ्कारो व्यक्तः
+
+कर्मेति । हे क्षणदाचर क्षणदासु रात्रिषु चरति तत्संबोधनम् लोकविरुद्धं  
+तीक्ष्णं कर्म कुर्वाणं जनम् आगतं गृहे प्राप्तं दुष्टं सर्पमिव सर्वजनो  
+हन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -206,6 +330,20 @@ as they would eradicate a vicious serpent, in the event of its running across th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each hand is armed his life to take, 
+And crush him like a deadly snake.
+
+The end is near when men begin 
+Through greed or lust a life of sin,
+
+E'en as a Bráhman's dame, unwise, 
+Eats of the fallen hail and dies. [^gr3_3_29_p1_n1]
+
+[^gr3_3_29_p1_n1]: Popularly supposed to cause death.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -278,6 +416,39 @@ in the next verse.
 
 “He who commits sins (_pāpāni kurvāṇaḥ_) out of greed or lust (_lobhāt kāmād vā_) and does not awaken (_na budhyate_) [to their consequence], exults (_hṛṣṭaḥ_) only until he beholds their fatal end (_paśyati tasyāntam_), like a _brāhmaṇī_ lizard from eating hailstones (_brāhmaṇī karakād iva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अप्राप्तप्राप्तीच्छा कामः । प्राप्ताधिकेच्छा लोभः । तस्य पापस्यान्तं स्वनाशरूपं परिपाकं पश्यति । पापफलमनुभवतीत्यर्थः । करका वर्षोपलास्तानत्ति करकात्सा ब्राह्मणी रक्तपुच्छिकेव । रक्तपुच्छिकायाः करका विषम् । तन्निगरणमात्रेण तन्मृत्युरिति प्रसिद्धिः । सा यथा स्वानर्थमपश्यन्ती तद्भुङ्क्ते । भोजनोत्तरं तन्नाशं लोकः पश्यति । एवं यः कर्मकरणकाले नाशकमिदमिति न बुध्यते तस्य तत्कर्मप्राप्तमन्तं नाशं लोको दृष्टः सन्पश्यतीत्यर्थ इति कतकः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+लोभात् लुब्धस्य भावः ।  
+पश्यति पापफलमनुभवती तस्य पापस्य अन्तं नाशरूपं परिपाकमिति यावत् । करका घनोपलः तानत्तीति करकात्, त्यर्थः । किमिव? ब्राह्मणी करकादिव ब्राह्मणी रक्तपुच्छिकेव । रक्तपुच्छिकायाः करका विषमिति प्रसिद्धिः । पुꣳल्लिङ्गोप्यस्ति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लोभत् लब्धस्य त्यागासहिष्णुतया । कामात् अपूर्वलाभेच्छया न बुध्यते न  
+पश्चात्तापं करोतीत्यर्थः । भ्रष्टः ऐश्वर्याद्भ्रष्टः । तस्य कर्मणः ।  
+अन्तं फलम् । पश्यति अनुभवति । कथमिव? करकात् ब्राह्मणीव करकाः वर्षोपलाः ।  
+"वर्षोपलस्तु करकः" इत्यमरः । तानत्तीति करकात् । ब्राह्मणी रक्तपुच्छिका ।  
+"ब्राह्मणी रक्तपुच्छिका" इति निघण्टुः । तस्यास्तद्भक्षणं  
+विषभक्षणवन्मारकमिति प्रसिद्धिः । यथा ब्राह्मणी स्वमारकं कर्म स्वयमेव  
+करोति तथा त्वमपीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लोभादिति । लोभात् अविवेकात् कामात् शरीरपोषणाद्युत्कटेच्छातो वा पापानि  
+पापकर्माणि हिंसादीनि कुर्वाणः अत एव हृष्टः यो न बुध्यते परपीडादि  
+ज्ञात्वा न निवर्तते स जन्तुस्तस्य कर्मणः अन्तं फलं पश्यति प्राप्नोति ।  
+किंच तस्य कर्मणः कर्ता स जन्तुः अन्तं पश्यति प्राप्नोति । किंच तस्य  
+कर्मणः कर्ता स जन्तुः अन्तं स्वविध्वंसं पश्यति । तत्र  
+दृष्टान्तः--ब्राह्मणी रक्तपुच्छिका करकात् वर्षोपलात्  
+तद्भक्षणादिवेत्यर्थः, वर्षोपलं रक्तपुच्छिकाया विषमिति प्रसिद्धम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -287,6 +458,12 @@ in the next verse.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thy hand has slain the pure and good, 
+The hermit saints of Dandak wood,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -332,6 +509,17 @@ flower.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “By slaying (_hatvā_) the illustrious (_mahā-bhāgān_), righteous ascetics (_tāpasān dharma-cāriṇaḥ_) dwelling in the Daṇḍaka forest (_vasato daṇḍakāraṇye_), what fruit indeed (_kiṃ nu phalam_) will you gain, O _rākṣasa_?
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किं पापं मया कृतमित्यत्राह वसत इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु किं क्रूरं कर्म मया कृतमित्यत आह--वसत इति । दण्डकारण्ये वसतो  
+धर्मचारिणस्तापसान् हत्वा किं नु फलं सुभोगं प्राप्स्यसि नेत्यर्थः
 </details>
 </details>
 
@@ -388,6 +576,32 @@ further more those that are abominated by world will not last long, no more that
 
 “Cruel (_krūrāḥ_) evildoers (_pāpa-karmāṇaḥ_), abhorred by the world (_loka-jugupsitāḥ_), do not endure for long (_na ciraṃ tiṣṭhanti_) even after attaining sovereignty (_aiśvaryaṃ prāpya_), like trees with rotted roots (_śīrṇa-mūlā iva drumāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इदं तु प्रत्यक्षमित्याह - नेति । पापकर्माणः पूर्वपुण्येनैश्वर्यं प्राप्यापि न चिरं तिष्ठन्ति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मृदुपूर्वत्वसिद्ध्ये लोकन्यायमाह-उद्वेजनीय इति । उद्वेजनीयः उद्वेजकः । नृशंसो घातुकः एवंविधो लोकानामीश्वरोपि न तिष्ठति न जीवेत् किंपुनर्भवाहश इति भावः ।  
+टीका–रक्तपुच्छिकायाः करका विषमिति प्रसिद्धिः । तथा च कामलोभाभ्यां पापानि कुर्वाणो यः पापं फलं न जानाति स तु कालान्तरे देहाद्भ्रष्टः सन् कामलोभाभ्यां सञ्चितपापस्य फलमनुभवति । यथा रक्तपुच्छिका स्वशरीरसौद्यार्थं वर्षोपलं निगीर्य क्षणेन म्रियते तद्वत्त्वमपि नश्यसीति भावः ॥ कतक०–एवं यः कर्मकरणकाले नाशकमिदमिति न बुध्यते तस्य तत्कर्मप्रातम् अन्तं नाशं लोको हृष्टस्सन् पश्यतीत्यर्थः । स०–पापानि कुर्वाणः यः भ्रष्टः न बुध्यते मयेदं कृतमिति सः तस्य पापस्य सकाशात् अन्तं स्वनाशं पश्यति । कस्मात्केव? करकाद्ब्राह्मणीत्र । "वर्षोपलस्तु करका" इत्यमरव्याख्यानावसरे "वर्षोपलस्तु करका करकोपि च दृश्यते" इति भानुदीक्षितामिधानात्करकशब्दः पुꣳल्लिङ्गोप्यस्ति ।  
+ननु तर्हि कथं पापिनोऽपि बहवो जीवन्तीत्यत्राह-न चिरमिति । केवलपापिनो जन्मान्तरे फलं भुञ्जते, क्रूरास्तु पुण्यलेशेन ऐश्वर्यं प्राप्यापि न चिरं तिष्ठन्ति, क्षिप्रमेव विनश्यन्तीत्यर्थः ।  
+पापकर्माणः पूर्वपुण्येनैश्वर्यं प्राप्यापि न चिरं तिष्ठन्ति क्षिप्रमेव नश्यन्तीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ननु तर्हि कथं पापिनो ऽपि बहवो जीवन्तीत्यत्राह न चिरमिति । केवलपापिनो  
+जन्मान्तरे फलं भुञ्जते, क्रूरास्तु पुण्यलेशेन एश्वर्यं प्राप्यापि न चिरं  
+तिष्ठन्ति, क्षिप्रमेव विनश्यन्तीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । पापकर्माणः पुरुषाः ऐश्वर्यं कस्यचित्सुकर्मणः फलभूतसंपदं प्राप्य  
+चिरं न तिष्ठन्ति, तत्र दृष्टान्तः शीर्णमूलाः द्रुमा वृक्षा इव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -397,6 +611,26 @@ further more those that are abominated by world will not last long, no more that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Of holy life, the heirs of bliss; 
+And thou shalt reap the fruit of this.
+
+Not long shall they whose cruel breasts 
+Joy in the sin the world detests
+
+Retain their guilty power and pride, 
+But fade like trees whose roots are dried.
+
+Yes, as the seasons come and go. Each tree its kindly fruit must show,
+
+And sinners reap in fitting time 
+The harvest of each earlier crime.
+
+As those must surely die who eat 
+Unwittingly of poisoned meat,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -448,6 +682,29 @@ Moreover the fruit of sin will be venomous, for the greedy harvester of that sin
 
 “The doer (_kartā_) inevitably (_avaśyam_) reaps the dreadful fruit of his sinful deed (_phalaṃ pāpasya karmaṇaḥ ghoram_) when the appointed time comes round (_paryāgate kāle_), just as a tree puts forth its seasonal blossom (_puṣpam ivārtavam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पापस्य कर्ता जन्तुः । काले प्राप्ते अवश्यं घोरं दुःखरूपं फलं लभते । ऋतुलक्षणे काले पर्यागते प्राप्ते आर्तवं तत्तदृतुप्राप्तं पुष्पमिव ।  
+पापस्य कर्ता काले पापफलानुभवकाले प्राप्ते अवश्यं घोरं दुःखरूपं फलं लभते, ऋतुकाललक्षणे काले प्राप्ते आर्तवं तत्तदृतुप्रयुक्तं पुष्पमिव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पापस्य कर्ता जन्तुः । काले प्राप्ते अवश्यं घोरं दुःखरूपं फलं लभते ।  
+ऋतुलक्षणे काले पर्यागते प्राप्ते आर्तवं तत्तदृतुप्राप्तं पुष्पमिव
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पापस्य कर्ता काले पापफलानुभवकाले प्राप्ते अवश्यं घोरं दुःखरूपं फलं लभते, ऋतुकाललक्षणे काले प्राप्ते आर्तवं तत्तदृतुप्रयुक्तं पुष्पमिव
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अवश्यमिति । पापस्य कर्मणः कर्ता काले पर्यागते प्राप्ते सति घोरं फलमवश्यं  
+लभते, तत्र दृष्टान्तः आर्तवम् ऋतुप्राप्तं पुष्पं द्रुम इव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -457,6 +714,12 @@ Moreover the fruit of sin will be venomous, for the greedy harvester of that sin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They too whose lives in sin are spent 
+Receive ere long the punishment.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -508,6 +771,35 @@ acquire an inconsolable wretched state.
 
 “In this world, O night-roamer (_kṣaṇadā-cara_), the fruit of sinful deeds (_pāpānāṃ karmaṇāṃ phalam_) is reaped before long (_nacirāt prāpyate_), like the effect of poisoned foods once eaten (_saviṣāṇām ivānnānāṃ bhuktānām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+काले पापानुभवकाले । घोरं दुःखरूपफलम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नचिरा दित्येकं पदम् । अविलम्बेनेत्यर्थः । अत्र पुरुष इति शेषः । पापानाम् अत्युत्कटानामित्यर्थः ।  
+नचिरा दित्येकं पदम् । अविलम्बेनेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नचिरादित्येकं पदम् । अविलम्बेनेत्यर्थः । अत्र पुरुष इति शेषः । पापानाम्  
+अत्युत्कटानामित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नचिरादित्येकं पदम् । अविलम्बेनेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । पापानां पापजनकानां कर्मणाम् अत्युग्रक्रियाणां फलं विपत्तिः  
+चिरान्न प्राप्यते झटित्येव प्राप्यत इत्यर्थः, तत्र दृष्टान्तः भुक्तानां  
+सविषाणाम् अन्नानामिव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -517,6 +809,15 @@ acquire an inconsolable wretched state.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And know, thou rover of the night, 
+That I, a king, am sent to smite
+
+The wicked down, who court the hate 
+Of men whose laws they violate.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -574,6 +875,25 @@ shaastaa shaastaa duraatmanaam | antaH pracchanna paapaanaam shaastaa vaivasvato
 
 “O night-stalker (_niśā-cara_), I have been dispatched (_āsāditaḥ_) by the king (_rājñā_) to destroy the lives (_prāṇān hantum_) of those who perpetrate dreadful sin (_pāpam ācaratāṃ ghoram_) and seek the harm of the world (_lokasyāpriyam icchatām_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एवं मृदुपूर्वमुक्त्वा परुषमाह-पापमित्यादिना । आसादितः प्राप्तोऽस्मि । आगमने हेतुमाह राज्ञेति ।  
+राजा दशरथेन भरतेन वा । आसादितः नियुक्तः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+राज्ञा दशरणेन भरतेन वा । आसादितिः नियुक्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु यो यत्कर्म करिष्यति स तत्फलं प्राप्नोत्येवेति त्वदुक्तिर्वृथैवेत्यत  
+आह--पापमिति । लोकस्य अप्रियमिच्छतामत एव पापमाचरतां जनानां प्राणान्हन्तुं  
+राज्ञा पित्रा अहमासादितः वनं प्रापितः । राजेति पाठे ऽपि क्विबन्तत्वेन स  
+एवार्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -583,6 +903,15 @@ shaastaa shaastaa duraatmanaam | antaH pracchanna paapaanaam shaastaa vaivasvato
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This day my vengeful hand shall send 
+Shafts bright with gold to tear and rend,
+
+And pass with fury through thy breast 
+As serpents pierce an emmet's nest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -635,6 +964,28 @@ they will kill all the sins lying like snakes inside that body of yours, and ret
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Today arrows adorned with gold (_śarāḥ kāñcana-bhūṣaṇāḥ_), loosed by me (_mayā muktāḥ_), shall pierce (_bhittvā_) and cleave (_vidārya_) [your body] and pass right through (_atipatiṣyanti_), like serpents entering an anthill (_valmīkam iva pannagāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अद्य मया मुक्ता बाणास्त्वद्वपुर्भित्त्वा भूमिं विदार्यातिपतिष्यन्ति भुवमतिक्रम्य पतिष्यन्ति । पातालं गमिष्यन्तीति यावत् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मया मुक्ताः शराः त्वां विदार्य निपतिष्यन्ति प्रवेक्ष्यन्ति । यथा पन्नगाः सर्पाः वल्मीकं प्रविशन्ति तथा ।  
+भित्त्वा तद्पुरिति शेषः । विदार्य भूमिमिति शेषः । निपतिष्यन्ति भूमिं भित्त्वा गमिष्यन्तीत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भित्त्वा तद्वपुरिति शेषः । विदार्य भूमिमिति शेषः । निपतिष्यन्ति भूमिं भित्वा गमिष्यन्तीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अद्येति । काञ्चनभूषणाः मया मुक्ता शराः भित्त्वा त्वद्देहं छित्त्वा भुवं  
+विदार्य च वल्मीकं पन्नगा इव अतिपतिष्यन्ति प्रवेक्ष्यन्ति भुवमिति शेषः
 </details>
 </details>
 
@@ -704,6 +1055,28 @@ Gita 8-6.
 
 “Slain in battle today (_adya nihataḥ saṃkhye_) along with your army (_sa-sainyaḥ_), you shall follow after (_anugamiṣyasi_) those righteous ascetics (_dharma-cāriṇaḥ_) whom you devoured (_bhakṣitāḥ_) in the Daṇḍaka forest!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ताननुगमिष्यसीति पापिनामपि समरे हतानां स्वर्गसम्भवादिति रक्तपुच्छिका घनोपलं निगीर्य क्षणेन म्रियते, तद्वत्त्वमपि मया विनश्यतीत्यर्थः ।  
+ये धर्मचारिणः ताननुगमिष्यतीत्यनेन पापिनामपि स्वेन हतानामुत्तमलोकप्राप्तिरस्तीत्युक्तं भवति । टी०-तदुक्तं स्कान्दे-"राम विद्धा निशिचराः बाणैर्यमस्य ताडिताः । परमासाद्य समरे स्वर्गं गताः" इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ताननुगमिष्यसीति पापिनामपि समरे हतानां स्वर्गसम्भवादिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ये धर्मचारिणः ताननुगमिष्यतीत्यनेन पापिनामपि स्वेन हतानामुत्तमलोकप्राप्तिरस्तीत्युक्तं भवति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ये इति । दण्डकारण्ये ये धर्मचारिणस्त्वया भक्षितास्ताँस्तत्सदृशं मरणं मया  
+निहतः सन्ननुगमिष्यसि प्राप्स्यसि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -721,6 +1094,21 @@ Vowing to strike off Khara's head like a palmyra fruit before the celestial sage
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thou with thy host this day shalt be 
+Among the dead below, and see
+
+The saints beneath thy hand who bled, 
+Whose flesh thy cruel maw has fed.
+
+They, glorious on their seats of gold, 
+Their slayer shall in hell behold.
+
+Fight with all strength thou callest thine, 
+Mean scion of ignoble line,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -773,6 +1161,24 @@ etc., will be futile, hence, it is 'hellish pangs' by the hit of arrows.
 
 “Today let those supreme sages (_paramarṣayaḥ_) who were formerly slain by you (_ye tvayā nihatāḥ purā_), standing in their celestial cars (_vimāna-sthāḥ_), behold you slain by my arrows and cast into hell (_niraya-stham_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निरयस्थमिति । ननु भगवता हतस्य मृतिसमये भगवद्दर्शनवतः कथं निरयस्थत्वमिति चेन्न । अत्युग्रस्य ब्रह्मवधकर्मणः फलस्यावश्यंमोक्तव्यत्वेनादौ भगवदिच्छयैव निरयभोगपूर्वमुत्तमपदप्राप्तेः सत्त्वेनादोषात् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मया कृतमित्यत्राह-वसत इति ।  
+निरयस्थं नरकसदृशं दुःखं भूमौ पतित्वानुभवन्तमित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अद्येति । ये त्वया निहतास्ते विमानस्थाः परमर्षयः बाणैर्निहतं निरयस्थं  
+निर्गतः अयः पुनरिहलोके पुत्रपौत्रादिदर्शनार्थं गमनं यस्मात्  
+तल्लोकविशेषस्थं त्वां पश्यन्तु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -782,6 +1188,12 @@ etc., will be futile, hence, it is 'hellish pangs' by the hit of arrows.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Still, like the palm-tree's fruit, this day 
+My shafts thy head in dust shall lay.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -839,6 +1251,25 @@ like thundering clouds...'
 
 “Strike as you wish (_praharasva yathā-kāmam_), make your utmost effort (_kuru yatnam_), O vilest of your race (_kulādhama_)! Today I shall strike down (_pātayiṣyāmi_) your head like a palmyra fruit (_tāla-phalaṃ yathā_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुलाधम कुलेनाधम ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तालफलं यथेत्यनेनानायासोक्तिः ।
+
+आत्मना स्वयमेव ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रहरस्वेति । हे कुलाधम ते शिरस्तालफलमिव पातयिष्यामि अतः यथाकामं त्वं  
+प्रहरस्व यत्नं स्ववधाभावप्रयत्नं कामं यथेच्छं कुरु, अनवधानतया हतो  
+ऽस्मीति न वक्तव्यमिति तात्पर्यम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -848,6 +1279,14 @@ like thundering clouds...'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Such were the words that Ráma said:
+Then Khara's eyes with wrath glowed red,
+Who, maddened by the rage that burned
+Within him, with a smile returned:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -904,6 +1343,17 @@ the non-adherers.
 
 Thus addressed by Rāma, [Khara], wrathful (_kruddhaḥ_) and with bloodshot eyes (_saṃrakta-locanaḥ_), convulsed with rage (_krodha-mūrcchitaḥ_), laughed derisively (_prahasan_) and replied to Rāma:
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पतितं दुर्दशां प्राप्य भूमौ पतितम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । रामेण एवमुक्तः क्रुद्धः अत एव क्रोधमूर्च्छितः खरः प्रहसन् सन्  
+रामं प्रत्युवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -913,6 +1363,12 @@ Thus addressed by Rāma, [Khara], wrathful (_kruddhaḥ_) and with bloodshot eye
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Thou Das'aratha's son, hast slain 
+The meaner giants of my train:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -964,6 +1420,12 @@ to self-extol before small beings like us...'
 
 “Having slain mere common _rākṣasas_ (_prākṛtān rākṣasān_) in battle, O son of Daśaratha, how do you praise yourself (_ātmānaṃ praśaṃsasi_) by yourself (_ātmanā_), when you are unworthy of praise (_apraśasyam_)?
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रतिवचनाकारमाह--प्राकृतानिति । हे दशरथात्मज प्राकृतान् राक्षसान्  
+हत्वा आत्मना स्वेनैव अप्रशस्यमात्मानं कथं प्रशंससि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -973,6 +1435,12 @@ to self-extol before small beings like us...'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And canst thou idly vaunt thy might 
+And claim the praise not thine by right?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1025,6 +1493,22 @@ our curse at your hand...' Tiirtha.
 
 “Those bull-like men (_nararṣabhāḥ_) who are truly valiant (_vikrāntāḥ_) or mighty (_balavanto vā_), though filled with high pride in their martial energy (_tejasā cātigarvitāḥ_), utter no [boastful] word (_kathayanti na te kiṃcit_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गर्विता अति न कथयन्तीत्यन्वयः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तेजसा प्रतापेन ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विक्रान्ता इति । विक्रान्ता कामचारगमनाः बलवन्तश्च तेजसा च अतिगर्विताः ये  
+नरर्षभास्ते किंचित् स्वमहत्त्वसूचकं वाक्यं न कथयन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1034,6 +1518,15 @@ our curse at your hand...' Tiirtha.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Not thus in self-laudation rave 
+The truly great, the nobly brave:
+
+No empty boasts like thine disgrace 
+The foremost of the human race.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1086,6 +1579,29 @@ your duty righteously without much talk...' Tiirtha.
 
 “Base men (_prākṛtāḥ_) of undisciplined minds (_akṛtātmānaḥ_), who disgrace the _kṣatriya_ order (_kṣatriya-pāṃsanāḥ_) in the world, boast in vain (_nirarthakaṃ vikatthante_), just as you boast (_vikatthase_), O Rāma!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्राकृताः क्षुद्राः । अकृतात्मानः अप्रतिष्ठितधृतयः । क्षत्रियपांसनाः क्षत्रियाधमाः । निरर्थकं निष्प्रयोजनं यथा तथा विकत्थन्ते श्लाघन्ते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्राकृताः क्षुद्राः । अकृतात्मानः अप्रतिष्ठितधृतयः । क्षत्ित्रयपांसनाः  
+क्षत्ित्रयाधमाः । निरर्थकं निष्प्रयोजनं यथा तथा विकत्थन्ते श्लाघन्ते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अकृतात्मानः कल्मषचित्ताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्राकृता इति । हे राम यथा त्वं निरर्थकं विकत्थसे तथा अकृतात्मानः  
+अजितमनसः प्राकृताः क्षत्रियपांसनाः विकत्थन्ते, एतेन त्वयैवं न  
+वक्तव्यमिति सूचितम् तेन रामस्य प्राकृतविलक्षणत्वं ध्वनितम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1103,6 +1619,20 @@ Likening Rāma's boasting to counterfeit gold blackened in a grass-fire, Khara v
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The mean of soul, unknown to fame, 
+Who taint their warrior race with shame,
+
+Thus speak in senseless pride as thou, 
+O Raghu's son, hast boasted now,
+
+What hero, when the war-dry rings, 
+Vaunts the high race from which he springs,
+
+Or seeks, when warriors meet and die.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1156,6 +1686,35 @@ extol yourself...' Tiirtha.
 
 “What hero (_vīraḥ_) in battle, when the hour of death has arrived (_mṛtyu-kāle tu samprāpte_), would vaunt his lineage (_kulaṃ vyapadiśan_) and utter praise of himself (_svayam stavam_) when there is no occasion for it (_aprastave_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कलुषं व्यपदिशन्कुलीनत्वं प्रकटयंन्मृत्युकाले तत्सुल्ययुद्धकाले संप्राप्ते । अप्रस्तवेऽप्रस्तावे । घञभाव आर्षः । स्वस्वरूपं वचनं कोऽभिधास्यति । न कोऽपीत्यर्थः । ऽअहमासादितो राजाऽ इति रामोक्तेरिदमुक्तवान् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कुलं व्यपदिशन् आत्मनो महाकुलप्रसूतत्वं प्रकटयन् । को वीरः मृत्युकाले सम्प्राते अप्रस्तवे अनवसरे स्वयं स्तवमभिधास्यतीत्यन्वयः । ।  
+कुलं व्यपदिशन कुलीनत्वं प्रकटयन् । मृत्युकाले तत्तुल्ये समरे संप्राप्ते सति । अप्रस्तवे स्तवं को वाभिधास्यति को वा आत्मप्रशंसां करोतीत्यर्थः । ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुलं व्यपदिशन् आत्मनो महाकुलप्रसूतत्वं प्रकटयन् । को वीरः मृत्युकाले  
+सम्प्राप्ते अप्रस्तवे अनवसरे स्वयं स्तवमभिधास्यतीत्यन्वयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कुलं व्यपदिशन् कुलीनत्वं प्रकटयन् । मृत्युकाले तत्तुल्ये समरे संप्राप्ते सति । अप्रस्तवे स्तवं को वाभिधास्यति को वा आत्मप्रशंसां करोतीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कुलमिति । मृत्युकाले मृत्युसंशयप्रापके समरे प्राप्ते सति अप्रस्तवे  
+प्रस्तावाभावे कुलं स्वकुलवैभवं व्यपदिशन् सन् स्तवं स्वस्तुतिवचनं को  
+ऽभिधास्यति कथयिष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1165,6 +1724,17 @@ extol yourself...' Tiirtha.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His own descent to glorify?
+
+Weakness and folly show confessed 
+In every vaunt thou utterest,
+
+As when the flames fed high with grass 
+Detect the *simulating* brass,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1240,6 +1810,44 @@ Khara is quickening Rama to proceed with fighting so that the ensuing salvation 
 
 “By your boasting (_katthanena_), your baseness (_laghutvaṃ te_) has been thoroughly exposed (_sarvathā vidarśitam_), just as [the baseness] of counterfeit gold (_suvarṇa-pratirūpeṇa_) is exposed when heated in a fire of _kuśa_ grass (_tapteneva kuśāgninā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कत्थनेन प्राकृतेन ते त्वया सर्वथैवात्मनो लघुत्वं दर्शितम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ऽ सर्वथैव लघुत्वं ते कत्थनेन विदार्शितम् । सुवर्णप्रतिरूपेण तप्तेनेव पतितं दुर्दशां प्राप्य भूमौ पतितम् ॥ टी०-निरयस्थ दुर्दशां प्राप्तम् ॥ १३-१७ ॥ अकृतात्मानः कलमषचित्ताः ।  
+सुवर्णप्रतिरूपेण सुवर्णसदृशेन । तप्तेनेवाग्निना-अग्निना अग्निवर्णेन । अश्मना पाषाणेन न तप्यते, वस्तिवति शेषः । सुवर्णवर्णमश्मानं दृष्ट्वा अयमङ्गार
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+"सर्वथैव लघुत्वं ते कत्थनेन विदर्शितम् । सुवर्णप्रतिरूपेण तप्तेनेव  
+कुशाग्निना ॥ " इति ते कत्थनेन लघुत्वमल्पत्वं सर्वथैव स्पष्टमेव  
+विदर्शितम्। यथा तप्तेन अत एव सुवर्णसदृशेन कुशाग्निना  
+कुशदर्भमाश्रितेनाग्निना लघुत्वं विदर्श्यते तद्वत्। यथा तृणाग्निः  
+सुवर्णतुल्यतया भासमानोऽपि ज्वलन्नप्युत्तरकाले दाहकार्यकरो न भवति तथा  
+कत्थनेन वीरवद्भासमानोऽपि पुरुषः उत्तरकाले लघुरेव भविष्यतीत्यर्थः। शीघ्रं  
+ज्वलन् तृणाग्निः यथा सद्यः शान्तो न दग्धुमीष्टे तथा कत्थमानः पुरुषः  
+स्वकत्थनानुरूपं कार्यं न करोतीति सिद्धमिति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सुवर्णप्रतिरूपेण सुवर्णसदृशेन । तप्तेनेवाश्मनाग्निना अग्निना अग्निवर्णेन । अश्मना पाषाणेन न तप्यते, वस्त्विति शेषः । सुवर्णवर्णमश्मानं दृष्ट्वा अयमङ्गार इति स्तुत्या व्यपदिशन्ति तथापि तेनाग्निना वस्तु न तप्यते किन्तु मुख्येनैवाग्निना तप्यत इत्यर्थः । एतदुक्तं भवति अग्निबुध्या अग्निवर्णमश्मानं स्पृशते पुरुषायानुपलभ्यमानोष्णस्पर्शेनात्मना । आत्मनो ऽनग्नित्वं नाम लघुत्वं यथा विदर्शितं भवति तथा ते त्वया त्वां वीरम्मन्वानाय मह्यं कत्थनेनात्मप्रशंसया अवीरत्वं नामात्मनो लघुत्वं विदर्शितमित्यपेक्षितपदाध्याहारेण योजना । तप्तेनेव कुशाग्निनेति पाठे त्वयमयर्थः कुशाग्निना सुवर्णशोधकाग्निना तप्तेन सुवर्णप्रतिरूपेणारकूटेन लघुत्वं कार्ष्यरूपं यथा विदर्शितं भवति तथा ते त्वया कत्थनेनात्मप्रशंसया लघुत्वमशूरत्वं प्रदर्शितं भवतीति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्वथेति । कत्थनेन स्वश्लाघया ते लघुत्वं सर्वथा विदर्शितं बोधितम्, तत्र  
+दृष्टान्तः कुशाग्निना स्वर्णशोधकाग्निना तप्तेन सुवर्णप्रतिरूपेण  
+पित्तलेनेव तद्वह्नितापेन तस्य कृष्णरूपत्वं भवतीति प्रसिद्धम् । यथा  
+तापात्पूर्वं सूक्ष्मविचारमन्तरा पित्तले स्वर्णबुद्धिरुत्पद्यते तापेन तु  
+विनश्यति तथा स्वश्लाघावचनोच्चारणात्पूर्वं त्वच्छूदरत्वविषयिणी  
+बुद्धिर्ममोत्पन्ना त्वत्कर्तृकस्वश्लाघाकत्थनेन तु सा विनष्टेत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1249,6 +1857,21 @@ Khara is quickening Rama to proceed with fighting so that the ensuing salvation 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Dost thou note see me standing here 
+Armed with the mighty mace I rear,
+
+*Firm* as an earth upholding hill 
+Whose summit veins of metal fill?
+
+Lo, here I stand before thy face 
+To slay thee with my murderous mace,
+
+As Death, the universal lord, 
+Stands threatening with his fatal cord.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1292,6 +1915,44 @@ laden with ores, isn't it! [3-29-21]
 
 “Do you not see me standing here (_mām iha tiṣṭhantam_) wielding my mace (_gadā-dharam_), unshakable (_akampyam_) like an earth-bearing mountain (_dharādharam iva parvatam_) veined with minerals (_dhātubhiś citam_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं गुणक ईश्वरोऽपि न तिष्ठति न चिरं तिष्ठति ।  
+५ ॥ ततः किं तत्राह - वसत इति । किं नु फलमग्रे प्राप्स्यसि । तन्न विद्म इति शेषः ।  
+९ ॥ घोरम् । कर्मणः फलं भवतीति शेषः । अतो हेतोरहं राजा दुष्टनिग्रहाधिकारी । हे निशाचर, रक्षसां प्राणान्हन्तुमासादितः । ऋषिभिरिति शेषः । त्वयेति वा । ऽराज्ञाऽ इति पाठे राज्ञा दशरथेनासादितो नियुक्त इत्यर्थ इति तीर्थः ।  
+११ ॥ अत्र ऋष्यनुगमनं प्राणनाशमात्रेण । अतएव निरयस्थमिति वक्ष्यति ।  
+१७ ॥ अकृतात्मानः कलुषचित्ताः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भावः ।  
+इह तव पुरतः । तिष्ठन्तं निश्चलतया स्थितम् । गदाधरं शत्रुरक्तोक्षितगदावन्तम् । मां सर्वनिर्वाहकं पर्वतमिवाकम्प्यं न पश्यसि, अत एवैवं कत्थस इति भावः ।  
+नत्वित्यादि । मां पश्यसि ननु । गदाधरमित्यनेन गदाया अमोघत्वं सूच्यते । धराधरमिति पर्वतविशेषणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इह तव पुरतः । तिष्ठन्तं निश्चलतया स्थितम् । गदाधरं  
+शत्रुरक्तोक्षितगदावन्तम् । मां सर्वनिर्वाहकं पर्वतमिवाकम्प्यं न पश्यसि,  
+त एवैवं कत्थस इति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नत्वित्यादि । मां पश्यसि ननु । गदाधरमित्यनेन गदाया अमोघत्वं सूच्यते । धराधरमिति पर्वतविशेषणम् ॥ ३।२९।२१,२२ ॥
+
+यद्यपि त्वद्विषये इति शेषः । बहुवक्तव्यं परुषवचनमस्ति तथाप्यहं त्वया साकं न वक्ष्यामीति शेषः । भवतो लघुतरत्वादिति भावः । हेत्वन्तरमाह अस्तमिति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+श्लाघाकरणे हेतुमाह--नेति । धातुभिः स्वर्णादिभिः चितं प्रवृद्धम् अकम्प्यं  
+कम्पयितुमशक्यं धराधरं पृथ्वीधारकं पर्वतं कुलाचलमिव तिष्ठन्तं गदाधरं मां  
+त्वं न पश्यसि तत्त्वतो न जानासि, एतेन तत्त्वतो मत्कर्मकज्ञाने त्वयि  
+स्वश्लाघाबुद्धिर्नैवोत्पद्येत इति सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1301,6 +1962,11 @@ laden with ores, isn't it! [3-29-21]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Enough of this.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1358,6 +2024,24 @@ oh, Supreme Being...'
 
 “Mace in hand (_gadā-pāṇiḥ_), I am more than a match (_paryāpto &#x27;ham_) to destroy your life in battle (_hantuṃ prāṇān raṇe tava_)—and the lives of all three worlds (_trayāṇām api lokānām_)—like Death the Ender with noose in hand (_pāśa-hasta ivāntakaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गदापाणिरहं पाशहस्तोऽन्तक इव तव त्रयाणां लोकानामपि प्राणान् हन्तुं पर्याप्तः समर्थ इति योजना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गदापाणिरहं पाशहस्तो ऽन्तक इव तव त्रयाणां लोकानामपि प्राणान् हन्तुं  
+पर्याप्तः समर्थ इति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु यज्ज्ञानेन मयि स्वश्लाघाबुद्धिर्नोत्पद्येत तत्किं त्वय्यस्तीत्यत  
+आह--पर्याप्त इति । गदापाणिरहं तव प्राणान् त्रयाणां लोकानां च प्राणान्  
+हन्तुं पाशहस्तो ऽन्तक इव पर्याप्तो ऽस्मीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1367,6 +2051,15 @@ oh, Supreme Being...'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Much more remains 
+That should be said: but time constrains.
+
+Ere to his rest the sun descend, 
+And shades of night the combat end,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1420,6 +2113,31 @@ chivalry and then I can dab the eyes of the wives of the demons so far killed by
 
 “Though there is much that could be said (_kāmaṃ bahv api vaktavyam_) regarding you (_tvayi_), I shall not say it (_vakṣyāmi na tv aham_); the sun is approaching its setting (_astaṃ prāpnoti savitā_), and from that an interruption of the battle (_yuddha-vighnaḥ_) would ensue!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+त्वयि आत्मश्लाघिनि विषये । कामं यद्यपि बहु पारुष्यं वक्तव्यमस्ति तथापि तन्न वक्ष्यामि । कुतः ? हि यस्मात् सविता अस्तं गच्छेत् । ततः अस्तमयेन युद्ध विघ्नो भवेत् । यद्यपि स्वस्य रात्रिर्बलायैव तथापि राज्यशक्तमनुष्यवधे स्वस्य इति स्तुत्या व्यपदिशन्ति तथापि तेनाग्निना वस्तु न तप्यते किन्तु मुख्येनैवाग्निना तप्यत इत्यर्थः । एतदुक्तं भवति अग्निबुद्ध्या अग्निवर्णमश्मानं स्पृशाते पुरुषायानुपलभ्यमानोष्णस्पर्शेनात्मना । आत्मनोऽनग्नित्वं नाम लघुत्वं यथा विदर्शितं भवति तथा ते त्वया त्वां वीरम्मन्वानाय मह्यं कत्थनेनात्मप्रशंसया अवीरत्वं नामात्मनो लघुत्वं विदर्शितमित्यपेक्षितपदाध्याहारेण योजना । तत्तेनेव कुशाग्निनेति पाठे त्वयमर्थः-कुशाग्निना सुवर्णशोधकाग्निना ततेन सुवर्णप्रतिरूपेणारकूटेन लघुत्वं कार्यरूपं यथा विदर्शितं भवति तथा ते त्वया कत्थनेनात्मप्रशंसया लघुत्वमशूरत्वं प्रदर्शितं भवतीति ।  
+यद्यपि त्वद्विषये इति शेषः । बहुवक्तव्यं परुषवचनमस्ति तथाप्यहं त्वया साकं न वक्ष्यामीति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कामं बह्वपि वक्तव्यं त्वयि वक्ष्यामि न त्वहम् ।
+
+त्वयि आत्मश्लाघिनि विषये । कामं यद्यपि बहु पारुष्यं वक्तव्यमस्ति तथापि  
+तन्न वक्ष्यामि । कुतः? हि यस्मात् सविता अस्तं गच्छेत् । ततः अस्तमयेन  
+युद्धविघ्नो भवेत् । यद्यपि स्वस्य रात्रिर्बलायैव तथापि  
+रात्र्यशक्तमनुष्यवधे स्वस्य न कापि कीर्तिरिति खरहृदयम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+काममिति । यद्यपि त्वयि त्वद्विविषये कामं यथा स्यात्तथा बहु वक्तव्यमस्ति  
+तथापि अहं न वक्ष्यामि । तत्र हेतुः--सविता सूर्यो ऽस्तं प्राप्नोति ततो  
+ऽस्ते सति युद्धविघ्नो भवेत् एतेन रात्रौ राक्षसानां बलवर्धनस्य  
+प्रसिद्धत्वान्निशि युद्धे अल्पबलेन रामेण साकं युद्धं प्रवृत्तमिति  
+ममोपहासास्पदत्वं स्यादिति सूचितम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1437,6 +2155,15 @@ Vowing to wipe away the tears of the slain demons, Khara hurls his blazing gold-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The twice seven thousand of my band 
+Who fell beneath thy bloody hand
+
+Shall have their tears all wiped away 
+And triumph in thy fall to-day.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1490,6 +2217,24 @@ I can not but war, and you need not think that I am heedless of your words...' T
 
 “Fourteen thousand _rākṣasas_ (_caturdaśa sahasrāṇi rākṣasānām_) have been slain by you (_hatāni te_); today through your destruction (_tvad-vināśāt_) I shall wipe away their tears (_karomy adya teṣām aśru-pramārjanam_)!”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कुशाग्निना ॥ ऽ इति ते कत्थनेन लघुत्वमल्पत्वं सर्वथैव स्पष्टमेव विदर्शितम् । यथा ततेन अत एव सुवर्णसदृशेन कुशाग्निना कुशदर्भमाश्रितेनाग्निना लघुत्वं विदर्श्यते तद्वत् । यथा तृणाग्निः सुवर्णतुल्यतया भासमानोऽपि ज्वलन्नप्यु त्तरकाले दाहकार्यकरो न भवति तथा कत्थनेन वीरवद्रासमानोऽपि पुरुषः उत्तरकाले लघुरेव भविष्यतीत्यर्थः । शीघ्रं ज्वलन् तृणाग्निः यथा सद्यः शान्तो न दग्धुमीष्टे तथा कत्थमानः पुरुषः स्वकत्थनानुरूपं कार्यं न करोतीति सिद्धमिति ।  
+ते त्वया । एष इत्यव्यवधानोक्तिः । तेषां तद्बन्धूनामित्यर्थः । यद्वा तद्वप्रतिक्रियां करिष्यामीत्यत्र हृदयम् ।  
+ते त्वया हतानि तेषामश्रुप्रमार्जनमिति । तेषां हतबान्धवराक्षसानामित्यर्थः । प्राकृतानित्यादीनां बास्तवार्थस्तु आत्मानं प्रशंससि इह महात्मनस्तवैतत्र युक्तमिति भावः । विकान्ता इति । ये नरर्षभाः त्वादृशा महात्मानः ते एवं न कथयन्ति । केचित्स्वतेजसा गर्विताः कथयन्ति । अतस्तवोचितं न भवतीति भावः । प्राकृता इति । क्षत्रियपां सना यथा निरर्थकं विकत्थन्ते तथा त्वं विकत्थसे तव न युक्तमिति भावः । कुल मिति । समरे शत्रुपक्षस्य मृत्युकाले सम्प्राप्ते सति स्तवं को वाभिधास्यति, न कोपीत्यर्थः । सर्वथेति । आत्मानमेवं भाषयसि यदि तदा तव लघुत्वमेव प्रदर्शितं भविष्यति । अतस्तवैतत्र युक्तमिति भावः । नन्विति हे राम ! गदाधरं मां पश्यसि नन्तु, एतादृशगदापाणिरहं पाशहस्तोऽन्तक इव त्रयाणामपि लोकानां प्राणान् हन्तुं पर्याप्तः यद्यपि तथापि रणे तव न पर्याप्त इति शेषः । चतुर्दशेति । राक्षसानां चतुर्दश सहस्राणि ते त्वया हतानि तथा त्वन्नाशात् । त्वत् त्वत्तः नाशात् मन्नाशात् त्वत्तो मन्नाशो सतीत्यर्थः । तेषां तद्वारादीनां अश्रुमार्जनं करोमीति सम्बन्धः । त्वदिति । घातयितुमर्म मरणे तद्दारुणा दुःखनिवृत्तिर्भवतीति भावः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ते त्वया हतानि तेषामश्रुप्रमार्जनमिति । तेषां हतबान्धवराक्षसानामित्यर्थः । प्राकृतानित्यादीनां वास्तवार्थस्तु आत्मानं प्रशंससि इह महात्मनस्तवैतन्न युक्तमिति भावः । विक्रान्ता इति । ये नरर्षभाः त्वादृशमहात्मानः ते एवं न कथयन्ति । केचित्स्वतेजसा गर्विताः कथयन्ति । अतस्तवोचितं न भवतीति भावः । प्राकृता इति । क्षित्रियपांसना यथा निरर्थकं विकत्थन्ते तथा त्वं विकत्थसे तव न युक्तमिति भावः । कुलमिति । समरे शत्रुपक्षस्य मृत्युकले सम्प्राप्ते सति स्तवं को वाभिधास्यति, न कोपीत्यर्थः । सर्वथेति । आत्मानमेवं भाषयसि यदि तदा तव लघुत्वमेव प्रदर्शितं भविष्यति । अतस्तवैतन्न युक्तमिति भावः । नन्विति हे राम गदाधरं मां पश्यसि ननु, एतादृशगदापाणिरहं पाशहस्तो ऽन्तक इव त्रयाणामपि लोकानां प्राणान् हन्तुं पर्याप्तः यद्यपि तथापि रणे तव न पर्याप्त इति शेषः । चतुर्दशेति । राक्षसानां चतुर्दशसहस्राणि ते त्वया हतानि तथा त्वन्नाशात् । त्वत् त्वत्तः नाशात् मन्नाशात् त्वत्तो मन्नाशो सतीत्यर्थः । तेषां तद्दारादीनां अश्रुमार्जनं करोमीति सम्बन्धः । त्वदिति । घातयितुर्मम मरणे तद्दारुणा दुःखनिवृत्तिर्भवतीति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चतुर्दशेति । यानि रक्षसां चतुर्दश सहस्राणि त्वया निहतानि तेषां  
+रक्षसामश्रुप्रमार्जनं संतापनाशमित्यर्थः, त्वद्विनाशात्करोमि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1499,6 +2244,15 @@ I can not but war, and you need not think that I am heedless of your words...' T
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He spoke, and loosing from his hold 
+His mighty mace ringed round with gold,
+
+Like some red bolt alive with fire 
+Hurled it at Ráma, mad with ire.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1543,6 +2297,23 @@ golden cinctures, and which is extremely glaring like a thunderbolt. [3-29-25]
 
 Having spoken thus, the furiously enraged (_parama-kruddhaḥ_) Khara hurled (_cikṣepa_) at Rāma his mace encircled with supreme gold bands (_gadāṃ paramāṅgadām_), like a blazing thunderbolt (_pradīptām aśaniṃ yathā_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+परमाङ्गदः गदाप्रहारसामर्थ्यविरुदयुक्त इत्यर्थः । अशनिं वज्रम् ।  
+इत्युक्त्वा अश्रु प्रमार्जनं करोमीत्युक्तत्वेत्यर्थः । रामाद्धाकांक्षी सत्रिति शेषः । परमक्रुद्धः खरः गदां रामाय क्षिप्चेति सम्बन्धः । परमाङ्गदः प्रशस्तकेयूरः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इत्युक्त्वा अश्रुप्रमार्जनं करोमीत्युक्तेत्यर्थः । रामाद्वधाकांक्षी सन्निति शेषः । परमक्रुद्धः खरः गदां रामाय चिक्षेपेति सम्बन्धः । परमाङ्गदः प्रशस्तकेयूरः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । इत्युक्त्वा परमक्रुद्धः खरः परमाङ्गदां परमाः अङ्गदाः कनकवलयानि  
+यस्यास्तां प्रसिद्धां गदामशनिमिव चिक्षेप
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1552,6 +2323,15 @@ Having spoken thus, the furiously enraged (_parama-kruddhaḥ_) Khara hurled (_c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The ponderous mace which Khara threw 
+Sent fiery flashes as it flew.
+
+Trees, shrubs were scorched beneath the blast, 
+As onward to its aim it passed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1595,6 +2375,29 @@ down to ashes darted towards Rama. [3-29-26]
 
 Hurled from Khara&#x27;s arm (_khara-bāhu-pramuktā_), that blazing, mighty mace (_pradīptā mahatī gadā_) reduced trees and thickets to ashes (_bhasma vṛkṣāṃś ca gulmāṃś ca kṛtvā_) and sped close toward him (_agāt tat-samīpataḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भस्म कृत्वा तत्समीपमगादित्यन्वयः । समीपत इति सार्वविभक्तिक भवतो लघुतरत्वादिति भावः । हेत्वन्तरमाह अस्तमिति ।  
+अत एव भस्म
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भस्म कृत्वा तत्समीपमगादित्यन्वयः । समीपत इति सार्वविभक्तिकस्तसिः ॥  
+३।२९।२६,२७ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अत एव भस्म कृत्वा तत्समीपतः रामसमीपमगात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+खरेति । खरबाहुप्रमुक्ता प्रदीप्ता सा महती गदा वृक्षान् गुल्मांश्च भस्म  
+कृत्वा तत्समीपतः रामसंनिधौ अगात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1604,6 +2407,12 @@ Hurled from Khara&#x27;s arm (_khara-bāhu-pramuktā_), that blazing, mighty mac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But Ráma, watching as it sped 
+Dire as His noose who rules the dead,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1647,6 +2456,12 @@ smithereens with his arrows while it is still sky rocketing. [3-29-27]
 
 As that mighty mace, resembling the noose of Death (_mṛtyu-pāśopamām_), hurtled toward him (_āpatantīm_) in mid-air (_antarikṣa-gatām_), Rāma clove it into many pieces (_ciccheda bahudhā_) with his arrows.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तामिति । मृत्युपाशोपममापतन्तीमाकाशगतां तां महतीं गदां रामः बहुधा  
+बहुप्रकारं शरैः चिच्छेद
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1656,6 +2471,18 @@ As that mighty mace, resembling the noose of Death (_mṛtyu-pāśopamām_), hur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Cleft it with arrows as it came 
+On rushing with a hiss and flame.
+
+Its fury spent and burnt away, 
+Harmless upon the ground it lay
+
+Like a great snake in furious mood 
+By herbs of numbing power subdued.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1721,5 +2548,17 @@ antidotes, say spells and nostrums...'
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Shattered (_viśīrṇā_) and cloven by the arrows (_śarair bhinnā_), that mace fell upon the surface of the earth (_papāta dharaṇī-tale_), like a female serpent (_vyālīva_) struck down by the power of spells and herbs (_mantrauṣadhi-balair vinipātitā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे रत्नमेखलाख्याने  
+आरण्यकाण्डव्याख्याने एकोनत्रिंशः सर्गः ॥ २९ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । शरैः रामबाणैः विशीर्णा हता अत एव भिन्ना विदीर्णा सा गदा  
+मन्त्रोषधिबलैर्निपातिता व्यालीव धरणीतले पपात
 </details>
 </details>

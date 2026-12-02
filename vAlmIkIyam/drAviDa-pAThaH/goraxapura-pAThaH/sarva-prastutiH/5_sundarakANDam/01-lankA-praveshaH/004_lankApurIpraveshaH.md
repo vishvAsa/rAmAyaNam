@@ -45,6 +45,11 @@ Having vanquished the guardian deity of Laṅkā by his valor, Hanūmān leaps o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The guardian goddess thus subdued. The Vanar chief his way pursued,
+</details>
+
 <details><summary>मूलम्</summary>
 
 स निर्जित्य पुरीं लङ्कां श्रेष्ठां तां कामरूपिणीम् ।  
@@ -127,6 +132,55 @@ should always place one's left foot first into the city.
 
 **2:** Possessed of great prowess, leaped over the rampart (_prākāram avapupluve_) by a passage other than the gate (_advāreṇa_); and at night that elephant among monkeys, endowed with immense strength, entered Laṅkā.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्राकारमद्वारेणावपुप्लुवे । शत्रोः पुरं ग्रामं गृहं वा । ऽअद्वारेण प्रविशेच्छत्रुविनाशायऽ इति नीतिस्मृतेरिति भावः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०--अद्वारेणेति । "ग्रामं वा नगरं वापि पत्तनं वा परस्य हि । विशेषात् समये सौम्य न द्वारेण विशेचुपः ॥ " इत्युक्तप्रकारेण अद्वारेण प्रविष्टवान् ।  
+प्रविश्येति । चक इति । शत्रुदेशप्रवेशे प्रथमं सव्यपादः कार्यः स तु शत्रोर्मूर्धि कृतो प्रविश्येति । यदृच्छया स्वैरम् ।  
+प्रविश्येति । प्रवेष्टुमुपक्रम्य सव्यं पादं चक्रे, अग्रे इति शेषः । सः अयतः कृतः सव्यपादः शत्रूणां मूर्द्धन्येव कृतो भवति । अयतः सव्यपादनिक्षेपे शत्रवः पराभूताः ।
+
+न भविष्यति यदा तु वानरस्त्वामभिभविष्यति तदा तु विनाशो भविष्यतीति कथोन्नीयते ॥ ४८-५१ ॥ प्रविश्येति । शापो नन्दिकेश्वरादिकृतः । यदृच्छये त्वस्य गत इति सम्बन्धः । यदृच्छयाऽत्र प्रातस्त्वमित्यर्थः ।  
+५२ ॥ रामानु०-प्रविश्येति । हरीश्वरस्त्वं यदृच्छया स्वैरं विमार्गेति सम्बन्धः ।  
+५२ ॥ इति श्रीगोविन्द० श्रीरामायणभूपणे शृङ्गारतिलकाख्याने सुन्दरकाण्डव्याख्याने तृतीयः सर्गः ।  
+५२ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायण तत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां तृतीयः सर्गः ।  
+प्रविष्ट इति । महापथम् आस्थाय गम्यत्वेनावलम्ब्य प्रविष्ट इति संबन्धः ।  
+प्रविष्ट इति । महापथमास्थाय गम्यत्वेनावलम्ब्य प्रविष्टः ।
+
+स निर्जित्येत्यादि । अद्वारेणेत्यनेन लङ्कापरिभवो राक्षसैर्न ज्ञातुं शक्य इति द्योत्यते ।  
+अद्वारेणेति । शत्रुस्थानमद्वारेण प्रवेष्टुमिति शास्त्राद्वारेणेत्युक्तम् ।  
+हसितेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स निर्जित्येत्यादि । अद्वारेणेत्यनेन लङ्कापरिभवो राक्षसैर्न ज्ञातुं शक्य  
+इति द्योत्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अद्वारेणेति । शत्रुस्थानमद्वारेण प्रवेष्टव्यमिति शास्त्रादद्वारेणेत्युक्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लङ्कापराभवानन्तरकालिकं हनुमद्वृत्तान्तमाह-- स इत्यादिभिः । स प्रसिद्धो  
+हनूमान् निशि विक्रमेण लङ्कां पुरीं निर्जित्य अद्वारेण द्वारमार्गभिन्नेन  
+उत्पथेनेत्यर्थः, प्राकारमवपुप्लुवे लङ्कां विवेश च । श्लोकद्वयमेकान्वयि  
+॥ ५।४।१,२ ॥
+
+प्रविश्येति । कपिराजहितङ्करः सुग्रीवहितस्य कारकः स हनूमान् नगरीं लङ्कां  
+प्रविश्य पुरो दक्षिणचरणनिधानेन प्रवेशं कृत्वा अथात एव सव्यं वामपादं  
+शत्रूणां मूर्धनि चक्रे । प्रथमं दक्षिणपादस्य पुरो निधाने वामः पादः  
+शत्रुविध्वंसको भवतीति प्रसिद्धम् । शत्रुपराभवं चक्रे इत्यर्थः । तथाहि  
+"प्रयाणकाले स्वगृहप्रवेशे विवाहकाले ऽपि च दक्षिणाङिघ्रम् । कृत्वा ऽग्रतः  
+शत्रुपुरप्रवेशे वामं निदध्याच्चरणं नृपालये" इति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -158,6 +212,25 @@ should always place one's left foot first into the city.
 
 Having entered the city of Laṅkā, that benefactor of the monkey king (_kapirājahitaṃkaraḥ_) then placed his left foot (_savyam pādam_) squarely upon the heads of his enemies (_śatrūṇāṃ mūrdhani_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अद्वारेण प्रवेशेऽपि सव्यं पादं वामपादं प्रथमंतश्चक्रे, यतः स तु प्रथमंनिक्षिप्तवामपादस्तु शत्रूणां मूर्ध्न्येव निहितो भवति । तथा विजयप्रदो भवतीति भावः । उक्तं च—ऽप्रयाणकाले स्वगृहप्रवेशे विवाहकालेऽपि च दक्षिणाङ्घ्रिम् । कृत्वाग्रतः शत्रुपुरप्रवेशे वामं निदध्याच्चरणं नृपालयम् ॥ ऽ इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रविश्येति । चक्र इति । शत्रुदेशप्रवेशे प्रथमं सव्यपादः कार्यः स तु  
+शत्रोर्मूर्ध्नि कृतो भवेदिति राजशास्त्रम् । अनेन प्रथमं सव्यं पादं  
+लङ्कायं कृतवानित्यर्थः सिद्धः । तदाह बहस्पतिः" प्रयाणकाले च गृहप्रवेशं  
+विवाहकाले ऽपि च दक्षिणाङ्घ्रिम् । कृत्वा ऽग्रतः शत्रुपुरप्रवेशे वामं  
+निदध्याच्चरणं नृपालः" । इति । ५।४।२४ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रविश्येति । प्रवेष्टुमुपक्रम्य सव्यं पादं चक्रे, अग्रे इति शेषः । सः अग्रतः कृतसव्यपादः शत्रूणां मृर्द्धन्येत्र कृतो भवति । अग्रतः सव्यपादनिक्षेपे शत्रवः पराभूताः स्युरिति भावः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -168,6 +241,12 @@ Having entered the city of Laṅkā, that benefactor of the monkey king (_kapir�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And reached the broad imperial street 
+Where fresh-blown flowers were bright and sweet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -301,6 +380,18 @@ _____________
 
 In the concluding _upajāti_ verse, all three commentators distinguish the two varieties of gold in हेमजाम्बूनदचक्रवालं: **Tilaka** glosses हेम as red-tinged gold (तप्तवर्णं स्वर्णं) and जाम्बूनद as sixteen-carat pure gold (षोडशवर्णस्वर्णेन निर्मितं), while **Govindarāja** distinguishes ordinary gold (अन्यत्र जातं सुवर्णम्) from gold born of the Jambu river (जम्बूनद्यां जातम्). Its interior (अन्तःभागः) gleams with pearls and gems and is perfumed with supreme black _aguru_ and sandalwood (परार्घ्यकालागुरुचन्दनार्हं).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महापथं राजमार्गम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रविष्ट इति । ततस्तस्यां निशायां प्रविष्टो मारुतात्मजः  
+मुक्तपुष्पैर्विराजितं विभूषितं महापथं राजमार्गमास्थाय लङ्कामभिययौ ।  
+सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -311,6 +402,15 @@ In the concluding _upajāti_ verse, all three commentators distinguish the two v
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The city seemed a fairer sky 
+Where cloud-like houses rose on high,
+
+Whence the soft sound of tabors came 
+Through many a latticed window frame,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -333,6 +433,55 @@ _________________
 **5:** Then that monkey advanced toward that delightful city of Laṅkā, which was heralded by the sounds of musical instruments (_tūryaghoṣapuraskṛtaiḥ_) and resonant with loud laughter and jubilant cries (_hasitotkṛṣṭaninadaiḥ_).
 
 **6:** With its cloud-like mansions (_gṛhameghaiḥ_) resembling thunderbolts and elephant goads (_vajrāṅkuśanikāśaiḥ_) and adorned with diamond-latticed windows (_vajrajālavibhūṣitaiḥ_), the lovely city shone like the sky with rain clouds.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हसितैर्दृहा सैरुत्पन्ना ये उत्कृष्टनिनदास्तूर्यघोषैः पुरस्कृतास्तैरुपलक्षिताम् ।
+
+वज्राणामङ्कुशानां निकाशाः प्रतिमा येषु गृहेषु तैर्बभासे । वज्रनिर्मितानि जालानि गवाक्षाणि तद्विभूषितैर्गृहैः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हसितानामुत्कृष्टनिनदैः अट्टहासैः वज्राङ्कुशनिकाशैः वज्रनिकाशैरङ्कुश निकाशैश्च गृहमेघैः गृहश्रेष्ठैः । गृहमुख्यैरित्यपि पाठः ।
+
+रामानु०-हसितोद्घुष्टनिनदैः हसितोच्चध्वनिभिः निनदैश्च । उपलक्षणे तृतीयान्तमेतत् गृहमुख्य विशेषणम् । वज्राङ्कुशनिकाशैः वज्रसंस्थानैरङ्कुशसंस्थानैश्च । वज्रजालविभूषितैः वज्रारूढरत्नालं कृतैः । गृहमुख्यैरिति पाठः । गृहमेघैरिति पाठे मेघशब्दः श्रेष्ठवाची ।  
+प्रज्वालेत्यादि ।  
+प्रज्वालेति । भजज्वाल प्रचकाशे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हसितेति । तूर्यघोषपुरस्सरैः हसितोत्कृष्टनिनदैः हसितानामुत्कृष्टस्वरैः  
+युक्तेत्यर्थः । वज्राङ्कुशनिकाशैः वज्रमङ्कुशो यस्य सः वज्राङ्कुशः ऐरावतः  
+तत्तुल्यैः तद्वच्छुभ्रैरित्यर्थः । वज्राङ्कुशतुल्यसंस्थानैर्वा ।  
+वज्रजालविभूषितैः वज्रो रत्नविशेषः । गृहमेघैः गृहश्रेष्ठैः । "उपमितं  
+व्याघ्रादिभिः" इत्युपमितसमासः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रविष्ट इति । महापथमास्थाय गम्यत्वेनावलम्व्य प्रविष्टः ॥ ५।४।३,४ ॥
+
+हसितानामुत्कृष्टनिनदैः अट्टहासैः वज्राङ्कुशनिकाशैः वज्रनिकाशैरङ्कुशनिकाशैश्च गृहमेधैः गृहश्रेष्ठैः । गृहमुख्यैरित्यपि पाठः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हसितेति । तूर्यघोषपुरस्कृतैः अग्रे स्थापिततूर्यघोषैः  
+हसितानामट्टहासानामुत्कृष्टनिनदैर्महास्वनैर्वज्राणामङ्कुशानां च निकाशा  
+प्रतिमा येषु तैः वज्रनिर्मितैर्जालैर्गवाक्षैः  
+पक्षिप्रवेशनिवारकावरणविशेषैर्वा विभूषितैः शोभितैः गृहमेधैः  
+मेधाकारगृहैश्च रम्या पुरी अम्बरैः अम्बरवर्तिगृहाकारमेघैर्द्यौरिवावभासे ।  
+सार्धश्लोक एकान्वयी ॥ ५।४।५,६ ॥
+
+प्रेति । सिताभ्रसदृशैः चित्रैरनेकविधैः पद्मस्वस्तिकानां  
+पद्माद्यभिधचित्राणां संस्थितं विन्यासो येषु तैः पद्मादिसंज्ञकैर्वा ।  
+रक्षोगणगृहैर्वर्धमानगृहैः वर्धमानाभिधभवनैश्च लङ्का प्रजज्वाल शुशुभे ।  
+तथाहि "चतुःशालं चतुर्द्वारं सर्वतोभद्रसंज्ञकम् । पश्चिमद्वाररहितं  
+नन्द्यावर्ताह्वयं तु तत् ॥ दक्षिणद्वाररहितं वर्धमानं धनप्रदम् ।  
+प्राग्द्वाररहितं स्वस्तिकाख्यं पुत्रधनप्रदम्" । सार्धश्लोक एकान्वयी
 </details>
 </details>
 
@@ -419,6 +568,39 @@ shape of lotus and swastika and which were auspicious.
 
 Laṅkā blazed forth then with the auspicious mansions of the _rākṣasa_ hosts (_rakṣogaṇagṛhaiḥ śubhaiḥ_), variegated, resembling white clouds (_sitābhrasadṛśaiḥ_), and laid out in _padma_ and _svastika_ architectural patterns (_padmasvastikasaṃsthitaiḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पद्मादिसंज्ञकं संस्थितं संस्थानं येषां तैः ।
+
+वर्धमानगृहैर्वर्धमाननामकसंस्थानवद्गृहैः । ऽचतुःशालं चतुर्द्वारं सर्वतो भद्रसंज्ञितम् । पश्चिमद्वाररहितं नन्द्यावर्ताह्वयं तु तत् ॥ दक्षिणद्वाररहितं वर्धमानं धनप्रदम् । प्राग्द्वाररहितं स्वस्तिकाख्यं पुत्रधनप्रदम् ॥ ऽ इत्युक्तेः । हितंकर इत्यार्षः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पद्मस्वस्तिकसंस्थितैः पद्मस्वस्तिकनामभ्यां संस्थान
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सिताभ्रसदृशैश्चित्रैः पद्मस्वस्तिकसंस्थितैः ।
+
+वर्धमानगृहैश्चापि सर्वतः सुविभूषिता ।
+
+\[गृहमुख्यः पुरी रम्या बभासे द्यौरिवाम्बुदैः\] ५।४।७ ॥
+
+प्रजच्वालेत्यादि । पद्मस्वस्तिकसंस्थितैः पद्मस्वस्तिकनामभ्यां  
+संस्थानविशेशषाभ्यां संस्थितैः । वर्द्धमानगृहैः वर्द्धमाननाम्ना संस्थानेन  
+संस्थितैः गृहैः । तल्लक्षणानि वराहमिहिरसंहितायां व्यक्तानि विस्तभयान्न  
+लिख्यन्ते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रजज्वालेति । प्रजज्वाल प्रचकाशे
+
+पद्मस्वस्तिकसंस्थितैः पद्मस्वस्तिकनामभ्यां संस्थानविशेषाभ्यां सस्थितैः । वर्द्धमानगृहैः वर्धमाननाम्ना संस्थानेन संस्थितैः स्वस्तिकाख्यगृहा आकृत्या चतुरश्राः । चतुश्शाला चतुर्द्वारा सर्वतोभद्रसंजिता । पश्चिमद्वाररहिता मध्यावर्ता हयानना । दक्षिणद्वाररहिता वर्धमाना धनप्रदा । प्राग्द्वाररहिता स्वस्तिकाख्या पुत्रधनप्रदा ॥ " इत्यक्तेः पद्मस्वस्तिकवर्द्धमानाख्यागृहाः प्रभुगृहभेदा इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -475,6 +657,24 @@ Sri Rama. He saw the city and became happy too.
 
 As well as with _vardhamāna_ palaces (_vardhamānagṛhaiḥ_) splendidly adorned on every side. Moving about for Rāghava&#x27;s sake (_rāghavārthe_), that glorious benefactor of the monkey king
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चरंस्तां ददर्शेत्यन्वयः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भवेदिति राजशास्त्रम् । अनेन प्रथमं सव्यं पादं लङ्कायां कृतवानित्यर्थः सिद्धः । तदाह बृहस्पतिः-"प्रयाणकाले च गृहप्रवेशे विवाहकालेऽपि च दक्षिणाङ्घ्रिम् । कृत्वाऽग्रतः शत्रुपुरप्रवेशे वामं निदध्याच्चरणं नृपालः ॥ " इति ॥ २-४ ॥ रामानु०-प्रविश्येति । प्रविश्य प्रवेष्टुमुपक्रम्य । सव्यं पादं चक्रे अग्रत इति शेषः । "प्रयाणकाले च गृहप्रवेशे विवाहकालेऽपि च दक्षिणाङ्घ्रिम् । कृत्वाऽग्रतः शत्रुपुरप्रवेशे वामं निदध्याच्चरणं नृपालः ॥ " इति बृहस्पतिवचनप्रकारेण सव्यं पाद्मग्रतः कृतवान् । सः अग्रतः पादः शत्रूणां मूर्धनि तु मूर्धन्येव कृतो भवति । अग्रतः सव्यपादनिक्षेपे शत्रवः पराभूताः स्युरिति भावः ।  
+तूर्यघोषपुरस्सरैः हसितोत्कृष्टनिनदैः हसितानामुत्कृष्टस्वरैः युक्तेत्यर्थः । वज्राङ्कुशनिकाशैः वज्रमङ्कुशो यस्य सः वज्राङ्कुशः ऐरावतः तत्तुल्यैः तद्वच्छुभ्रैरित्यर्थः । वज्राङ्कुशतुल्यसंस्थानैर्वा । वज्रजालविभूषितैः वज्रो रत्नविशेषः । गृहमेघैः गृहश्रेष्ठैः । "उपमितं व्याघ्रादिभिः" इत्युपमितसमासः ।  
+पद्मस्वस्तिकसंस्थितैः पद्मस्वस्तिकनामभ्यां संस्थानविशेषाभ्यां संस्थितैः । वर्धमानगृहैः वर्धमाननाम्ना संस्थानेन संस्थितैः गृहैः । तल्लक्षणानि वराह स्थुरिति भावः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तामिति । चित्रमालाभरणां तां लङ्कां राघवस्यार्थे चरन् हनुमान् ददर्श ननन्द  
+च । हितंकर इति अस्मादेव निर्देशात्साधु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -485,6 +685,12 @@ As well as with _vardhamāna_ palaces (_vardhamānagṛhaiḥ_) splendidly adorn
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And ever and anon rang out 
+The merry laugh and joyous shout.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -555,6 +761,52 @@ Mandra, Madhya and Tara of love lorne women like Apsara women in heaven.
 
 **10:** Palaces of diverse shapes and colors (_vividhākṛtirūpāṇi_) here and there; and he heard charming song (_ruciraṃ gītam_) graced with notes pitched across the three vocal registers (_tristhānasvarabhūṣitam_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विविधाकृतिरूपाणि विविधा आकारा रूपाणि वर्णाश्च येषां तानि भवनानि ददर्शति पूर्वेणान्वयः । त्रिस्थानस्वरभूषितमुरःकण्ठशिरोरूपस्थानत्रयजैर्मन्द्रमध्यतारस्वरैर्भूषितम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शुश्रावेति । त्रिस्थानस्वरभूषितं त्रिस्थानेषु उरःकण्ठशिरस्सु भवैः स्वरैः भूषितम् । ते च मन्द्रमध्यताराः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्रिस्थानस्वरभूषितम्, उरःकण्ठशिरस्स्थानत्रयोत्पन्नैः मन्द्रमध्यमतारकैः स्वरैर्भूषितम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भवनादिति । भवनात् भवनं भवनान्तरं गच्छन् सन् विविधाकृतिरूपाणि भवनानि  
+ददर्श । ततस्ततः तत्र तत्र त्रिस्थानस्वरैः  
+उरःकण्ठशिरोरूपस्थानत्रयजनितमन्दमध्यमतारस्वनविशेषैः भूषितं गीतं शुश्राव च  
+। सार्धश्लोक एकान्वयी ॥ ५।४।९,१० ॥
+
+स्त्रीणामिति । महात्मनां भवनेषु दिवि अप्सरसामिव मदनविद्धानां स्त्रीणां  
+काञ्चीनिनदं नूपुराणां निःस्वनं च सोपाननिनदान्  
+पादाघातहेतुकसोपानजनितस्वनांश्च आश्फोटितनिनदान् आस्फोटितानां विहारार्थं  
+करास्फालनानां निनादांश्च क्ष्वेडितान् सिंहस्वनान्  
+विहारकालकपरस्परपरिहासवचनानि वा शुश्राव । श्लोकद्वयमेकान्वयि ॥  
+५।४।११,१२ ॥
+
+शुश्रावेति । तत्र तस्मिन् समये जपतां पठतां मन्त्रान् रक्षोगृहेषु शुश्राव  
+स्वाध्यायनिरतान् वेदपाठपरायणान् यातुधानान् रक्षोविशेषान्  
+रावणस्तवसंयुक्तान् रावणस्तुतिकर्तृ़न् गर्जतो राक्षसांश्च समावृत्य स्थितं  
+रक्षोगणं च ददर्श । श्लोकद्वयमेकान्वयि ॥ ५।४।१३,१४ ॥
+
+ददर्शेति । मध्यमे गुल्मे मध्यकक्षायां राक्षसस्य चरान्  
+पुरवृत्तान्तबोधकप्रच्छन्नचारान् दीक्षितान् गृहीतयोगदीक्षावतः  
+गृहस्थानित्यर्थः, गावः किरणा अजिनं चर्म अम्बरमाकाशं वासो वस्त्रं येषां  
+तान् किरणवस्त्रत्वेन शीतनिवारकवस्त्राभावः आकाशवस्त्रत्वेन च नग्नत्वं  
+फलति । किंच गोजिनं गवां चर्म अम्बरं च वासो येषां तान् जटिलान् मुण्डान्  
+यतींश्च ददर्श । दर्भमुष्टयः प्रहरणानि विघ्ननिवारका येषां तान्  
+अग्निकुण्डान्येव आयुधानि कृत्याद्युत्पादकत्वेन शस्त्राणि येषां तांश्च  
+कूटाः रिपुणा चालयितुमशक्याः मुद्गराः पाणौ येषां तांश्च  
+दण्डरूपायुधधरांश्च ददर्श । तत्र विकटाः विषमावयवाः ।  
+श्लोकचतुष्टयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -564,6 +816,18 @@ Mandra, Madhya and Tara of love lorne women like Apsara women in heaven.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From house to house the Vanar went 
+And marked each varied ornament,
+
+Where leaves aud blossoms deftly strung 
+About the crystal columns hung.
+
+Then soft and full and sweet and clear 
+The song of women charmed his ear,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -622,6 +886,12 @@ Sung by women pierced by the shafts of Love (_madanaviddhānām_), like celestia
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And, blending with their dulcet tones, 
+Their anklets' chime and tinkling zones.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सोपाननिनदांश्चापि भवनेषु महात्मनाम् ।  
@@ -669,6 +939,24 @@ arms by warriors and roar of ogres.
 
 As well as the sounds of footsteps upon staircases (_sopānaninadān_) in the mansions of the great ones, and the clapping of arms (_āsphoṭitaninādān_) and lion-like battle roars (_kṣveḍitān_) here and there.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सोपाननिनदांश्च मणिहेमकृतानां सोपानानां नूपुरादिताडनेन ये निनदाः संभवन्ति तान् । आस्फोटितनिनादान् व्यत्यस्तकरतलाभ्यां भुजाग्रास्फालनशब्दान् । क्ष्वेलितान् सिंहनादान् ।  
+सोपाननिनदान् सोपानसञ्चरत्कान्ता जनमञ्जीरध्वनीनित्यर्थः । आस्फोटितनिनादान् हर्षोत्पन्नक्रियाविशेषजनितशब्दान् क्ष्वेलितान् । सिंहनादान् ॥ ११-१३ ॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सोपाननिनदांश्च मणिहेमकृतानां सोपानानां नूपुरादिताडनेन ये निनदाः संभवन्ति  
+तान् । आस्फोटितनिनादान् व्यत्यस्तकरतलाभ्यां भुजाग्रास्फालनशब्दान् ।  
+क्ष्वेलितान् सिंहनादान्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सोपाननिनदान् सोपानसञ्चरत्कान्ताजनमञ्जीरध्वनीनित्यर्थः । आस्फोटितनिनादान् हर्षोत्पन्नक्रियाविशेषजनितशब्दान् क्ष्वेलितान् । सिंहनादान्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -686,6 +974,15 @@ Hanūmān hears rākṣasas chanting mantras and Vedic recitations alongside pra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He heard the Rakshas minstrel sing 
+The praises of their matchless king;
+
+And softly through the evening air 
+Came murmurings of text and prayer,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -731,6 +1028,26 @@ Ravana.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 In the houses of the _rākṣasas_ there, he heard the voices of those muttering sacred formulas (_japataṃ mantrān_), and he also saw _yātudhānas_ absorbed in Vedic recitation (_svādhyāyaniratān_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्त्रान्वेदमन्त्रान् । स्वाध्यायेऽदृष्टार्थे निरतान् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मन्त्रान् ऋग्वेदादीन् ।
+
+स्वाध्यायनिरतान् ब्रह्मभागपाठनिरतान् ।
+
+मिहिरसंहितायां व्यक्तानि विस्तरभयान्न लिख्यन्ते ॥ ६-९ ॥ रामानु०-तामिति । श्रीमान्, अत्र श्रीशब्देन स्वामिकार्यकरणरूपसंपदुच्यते । ददर्श च ननन्द च दुष्प्रवेशामपि लङ्काम् क्रेशेन प्रविश्य सर्वतः पश्यामि तस्माद्रामसुग्रीवयोर्मनोरथसिद्धिरवश्यंभाविनीति नन्देत्यर्थः ।  
+विशेषाभ्यां संस्थितैः । वर्द्धमानगृहैः वर्धमाननाम्ना संस्थानेन संस्थितैः । स्वस्ति काव्यगृहा आकृत्या चतुरश्राः । "चतुश्शाला चतुर्द्वारा सर्वतोभद्रसंज्ञिता । पश्चिमद्वाररहिता मध्यावर्ता हयानना । दक्षिणद्वाररहिता वर्धमाना धनप्रदा । प्राग्द्वाररहिता स्वस्तिकाख्या पुत्रधनप्रदा ॥ " इत्युक्तेः पद्मस्वस्तिकवर्द्धमानाख्यगृहाः प्रभुगृहभेदा इत्यर्थः ॥ ७-९ ॥ त्रिस्थानस्वरभूषितम्, उरःकण्ठशिरस्स्थानत्रयोत्पन्नैः मन्द्रमध्यमतारकैः स्वरैर्भूषितम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शुश्राव जपतां तत्र मन्त्रान् रक्षो गृहेषु वै
 </details>
 </details>
 
@@ -799,6 +1116,21 @@ As well as _rākṣasas_ roaring aloud while engaged in panegyrics of Rāvaṇa 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Here moved a priest with tonsured head, 
+And there an eager envoy sped,
+
+Mid crowds with hair in matted twine 
+Clothed in the skins of deer and kine,--
+
+Whose only arms, which none might blame, 
+Were blades of grass and holy flame
+
+There savage warriors roamed in bands 
+With clubs and maces in their bauds,
+</details>
+
 <details><summary>मूलम्</summary>
 
 ददर्श मध्यमे गुल्मे राक्षसस्य चरान् बहून् ।  
@@ -829,6 +1161,42 @@ As well as _rākṣasas_ roaring aloud while engaged in panegyrics of Rāvaṇa 
 
 **16:** Who wielded handfuls of sacred _darbha_ grass as weapons (_darbhamuṣṭipraharaṇān_) and sacrificial fire-pots as arms (_agnikuṇḍāyudhān_), as well as those holding heavy hammers and mallets (_kūṭamudgarapāṇīn_) and bearing staff-weapons (_daṇḍāyudhadharān_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मध्यमे गुल्मे मध्यमकक्ष्याप्रदेशे । चरान्नगरावृत्तान्तावेदकगूढचारान् । दीक्षितजटिलमुण्डा गृहिवनियतयः । गोजिनं गवाजिनं तद्वाससः । अम्बरवाससो विवाससः । ननु लङ्काया भारतखण्डाद्वहिर्भावेन कर्मभूमित्वाभावात्कथं तत्र रक्षसां दीक्षितत्वमिति चेन्न । नित्यकर्मस्वन्यदेशेऽप्यधिकारात् । रावणादेस्तपोमाहात्म्यात्तत्र काम्यकर्मसिद्धिरपीत्यन्यत् । ऽयथा त्वष्टुरमेन्द्रमेव सोममाजह्रेऽ इत्यादिशतपथोक्तरीत्या । एतेन देवानामीषाद्विकृतानापि यज्ञान्दर्शयतीति भाष्यरीत्या चाङ्गवैकल्येऽप्यनुष्ठिताकर्म-
+
+स इति ।  
+११ ॥ सोपाननिनदान्सोपानसञ्चरत्कान्ताजनकाञ्चीमञ्जीरनिनदान् । यद्वा सोपानेषु पदाघातजशब्दान् । आस्फोटितं विलासार्थं करास्फालनं तज्जन्यनिनादान् । क्ष्वेडितान्सिंहनिनादान् ।  
+अरिष्टनिवारणपूर्वकमनुष्ठाननिर्वाहाय दर्भमुष्टिप्रहरणत्वं केषांचित् । ऽयथा वज्रं हरेः पाणौ तथा विप्रकरे कुशाःऽ इति स्मृतेः । कृत्याद्युत्पादनद्वारा शत्रुमारकतयाग्निकुण्डानामायुधत्वम् । कूटोऽयस्कारकूट आयुधविशेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दीक्षितानित्यादि । गोजिनाम्बर धारिणः वृषभचर्मरूपवस्त्रधारिणः । दर्भमुष्टिप्रहरणान् "यथा वज्रं हरेः पाणौ तथा विप्रकरे कुशाः" इति स्मरणादिति भावः । अग्निकुण्डायुधान् जयार्थं होमशीलान् ।
+
+कूटमुद्गरपाणीन् कूटो नामायस्कारकूटसहश आयुधविशेषः । "कूटोऽस्त्री पुञ्जमायाद्रिर्शृङ्गयोघनवेश्मसु । छले बाणान्तरे दम्भे भग्नशृङ्गवृषे तु ना ॥ " इति शब्दरत्नाकरे । मुद्गरः हुघणः । "मुद्गरो हुघणो घनः" इति वैजयन्ती ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दीक्षितानित्यादि । गोजिनाम्बरधारिणः वृषभचर्मरूपवस्त्रधारिणः ।  
+दर्भमुष्टिप्रहरणान् "यथा वज्रं हरेः पाणौ तथा विप्रकरे कुशः"इति  
+स्मरणादिति भावः । अग्निकुण्डायुधान् जयार्थं होमशीलान्
+
+कूटमुद्गरपाणीन् कूटो नामायस्कारकूटसदृश आयुधविशेषः । "कूटो ऽस्त्री  
+पुञ्जमायाद्रिशृङ्गायोघनवेश्मसु । छले बाणान्तरे दम्भे भग्नशृङ्गवृषे तु ना  
+।" इति शब्दरत्नाकरे । मुद्गरः द्रुघणो घनः ।" इति वैजयन्ती
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मध्यमे गुल्मे नगरमध्यस्थसैन्यसङ्घे । चरान् नगरवृत्तान्तनिवेदकान् गूढचारानित्यर्थः
+
+गोजिनाम्बरवाससः गोचर्मवाससः । दर्भमुष्टिप्रहरणान् अनिष्टनिवारकानुष्ठानसाधनतया दर्भमुष्टीनामायुधत्वम् । अग्निकुण्डायुधान् कृत्याद्युत्पादनद्वारा शत्रुमारकतया अग्निकुण्डानामायुधत्वम् ॥ ५।४।१५,१६ ॥
+
+विकटान् विषमाङ्गान्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -838,6 +1206,11 @@ As well as _rākṣasas_ roaring aloud while engaged in panegyrics of Rāvaṇa 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Some dwarfish forms, some huge of size. With single ears and single eyes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -857,6 +1230,20 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 One-eyed (_ekākṣān_), single-eared (_ekakarṇān_), with pendulous bellies and breasts (_lambodarapayodharān_), fanged and frightful (_karālān_), with crooked faces (_bhugnavaktrān_), deformed limbs (_vikaṭān_), and dwarfish stature (_vāmanān_);
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+करालान् भीमान् । "करालो दन्तुरे तुङ्गे विशाले विकृतेऽपि च" इति भागुरिः । भुग्नवक्रान् कुटिलवक्रान् । "आविद्धं कुटिलं भुग्नम्" इत्यमरः । विकटान् विषमाङ्गान् । शतघ्नी शतझ्नुः अयोगदा । "अयःकण्टकसञ्छन्ना शतघ्नी परिकीर्तिता" इति वैजयन्ती । मुसलम् आयसोऽरत्निप्रमाणको दण्डः । "मुसलं त्वायसो दण्डो धार्योऽरत्नि प्रमाणकः" इति शब्दरत्नाकरे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+करालान् भीमान् । "करालो दन्तुरे तुङ्गे विशाले विकृते ऽपि च" इति भागुरिः  
+। भग्नवक्त्रान् कुटिलवक्त्रान् । "आविद्धं कुटिलं भग्नम्" इत्यमरः ।  
+विकटान् विषमाङ्गान् । शतघ्नी शतशङ्कुः अयोगदा । "अयः कण्टकसञ्छन्ना शतघ्नी  
+परिकीर्तिता" इति वैजयन्ती । मुसलम् आयसो ऽरत्निप्रमाणको दण्डः । "मुसलं  
+त्वायसो दण्डो धार्यो ऽरत्निप्रमाणकः" इति शब्दरत्नाकरे
 </details>
 </details>
 
@@ -883,6 +1270,11 @@ One-eyed (_ekākṣān_), single-eared (_ekakarṇān_), with pendulous bellies 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Bowmen (_dhanvinaḥ_), swordsmen (_khaḍginaḥ_), warriors armed with _śataghnīs_ and iron clubs (_śataghnīmusalāyudhān_), and those holding supreme iron bars (_parighottamahastān_), blazing in variegated armor (_vicitrakavacojjvalān_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+परिघः दण्डविशेषः । नातिदीर्घाति
 </details>
 </details>
 
@@ -971,6 +1363,29 @@ carried banners, those who carried flags and those who carried different weapons
 
 He saw warriors who were neither overly stout nor overly lean (_nātisthūlān nātikṛśān_), neither overly tall nor overly short (_nātidīrghātihrasvakān_), neither overly fair nor overly dark, and neither overly hunchbacked nor dwarfish;
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+राजमार्गमिति । मध्यमे गुल्मे नगरमध्यस्थितसैन्यसमाजे । चरान् स्वजनवृत्तान्त जिज्ञासया प्रधानप्रेरितान् प्राणिधीन् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परिघः दण्डविशेषः । नातिदीर्घातिहृस्वकानित्यत्र हकारोपरि ऋकारोच्चारणं  
+वृत्तभङ्गपरिहाराय । एवं ध्वजिनः इति वक्तव्ये ध्वजीनित्युक्तिश्च  
+छन्दोभङ्गपरिहारायैव ॥ ५।४।१८,१९ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । नातिस्थूलान् अतिस्थूलाभिन्नान् उचितस्थौल्यविशिष्टान् इत्यर्थः ।  
+एवमुत्तरत्रापि विरूपादींश्च ददर्श । दीर्घातिह्रस्वकानित्यत्र  
+ह्रप्रेवेत्यनुशासनात् गुरुत्वाभावः । ध्वजिनः पताकिनश्चेत्यत्र छन्दोभङ्ग  
+आर्ष इति भट्टाः । पताकाध्वजिनश्च इति क्वाचित्कः पाठः ।  
+श्लोकद्वयमेकान्वयि ॥ ५।४।१९,२० ॥
+
+शक्तीति । शक्त्यायुधादीन् ददर्श
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1031,6 +1446,24 @@ Deformed (_virūpān_), multiform (_bahurūpān_), and handsome (_surūpān_) me
 
 As well as warriors armed with javelins and trees (_śaktivṛkṣāyudhān_), bearing _paṭṭiśa_ spears and _aśani_ bolts (_paṭṭiśāśanidhāriṇaḥ_), and holding slings and nooses in their hands (_kṣepaṇīpāśahastān_)—all these that great monkey beheld;
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वृक्षायुधा वक्रलकुटाद्यायुधाः । पट्टिशाशनी आयुधविशेषे । क्षेपणी भिन्दिपालः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शक्ती त्यादि । पट्टिशः तीक्ष्णधारो लोहदण्डः । “ पट्टिशो यो दीर्घदण्डस्तीक्ष्णधारः क्षुरोपमः ” इति निघण्टुः ।
+
+क्षेपणी क्षेपणीयः । वेषः अलङ्कारः । यथास्वैरगतान् यथेष्टचारिणः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शक्तीत्यादि । पट्टिशः तीक्ष्णधारो लोहदण्डः । "पट्टिशो यो  
+दीर्घदणडस्तीक्ष्णधारः क्षुरोपमः" इति निघण्टुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1040,6 +1473,12 @@ As well as warriors armed with javelins and trees (_śaktivṛkṣāyudhān_), b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Some shone in glittering mail arrayed 
+With bow and mace and flashing blade;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1070,6 +1509,14 @@ And multitudes wearing garlands (_sragviṇaḥ_), anointed with unguents (_anul
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Fiends of all shapes and every hue, 
+Some fierce and foul, some fair to view. [^gr5_5_4_p1_n1]
+
+[^gr5_5_4_p1_n1]: Priests who fought only with the weapons of religion, the sacred grass used like the verbena of the Romans at sacred rites and the consecrated fire to consume the offering of ghee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1138,6 +1585,46 @@ which was attentive and was positioned there at the command of Ravana.
 
 Bearing sharp pikes (_tīkṣṇaśūladharān_) and mighty thunderbolts (_vajriṇaś ca mahābalān_). The monkey then beheld the vigilant (_avyagram_) central garrison (_ārakṣaṃ madhyamam_) of one hundred thousand warriors (_śatasāhasram_),
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शतेति । शतसाहस्रमेव शत साहस्रम् । स्वार्थे अण् । आरक्षं गुल्मम् । अन्तःपुरायतः अन्तर्नगरायतः रक्षोधिपतिनिर्दिष्टं मध्यमगुल्मभूतं रावणमूलबलं ददर्शेत्यर्थः ।  
+आरक्षम् आ समन्ताद्रक्षती त्यारक्षं सैन्यम् । अन्तःपुरायतः रावणगृहस्याग्रतः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शतेति । शतसहस्रमेव शतसाहस्रम् । स्वार्थे अण् । आरक्षं गुल्मम् । अन्तः  
+पुराग्रतः अन्तर्नगराग्रतः रक्षोधिपतिनिर्दिष्टं मध्यमगुल्मभूतं रावणमूलबलं  
+ददर्शेत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+क्षेपणी क्षेपणीयः ॥ ५।४।२१,२२ ॥
+
+आरक्षम् आ समन्ताद्रक्षतीत्यारक्षं सैन्यम् । अन्तः पुराग्रतः रावणगृहस्याग्रतः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्कग्विण इति । यथास्वैरचरान् यथावत्स्वेच्छाविहारनिरतान्  
+तीक्ष्णशूलधरादीन् च अधिपतिना रावणेन निर्दिष्टमाज्ञापितम् अव्यग्रं  
+व्यग्रतारहितम् आरक्षं समन्ताद्रक्षकं मध्यमं मध्यकक्षावर्ति शतसाहस्रं  
+लक्षसंख्याकं रक्षश्च अन्तःपुराग्रतः अन्तःपुराग्रे प्राप्तः कपिः ददर्श ।  
+सार्धश्लोकद्वयमेकान्वयि ॥ ५।४।२२,२३ ॥
+
+स इति । स महाकपिः महाकपित्वसहितः सः हनुमान् तत् लक्षसंख्याकरक्षः  
+दृष्ट्वा अद्रिमूर्ध्नि प्रतिष्ठितं संस्थितं पुण्डरीकावतंसाभिः  
+श्वेतपद्मैः भूषिताभिः परिखाभिः समावृतं विख्यातं प्रसिद्धं महाहाटकाः  
+तन्मयास्तोरणा यस्मिन् तत् राक्षसेन्द्रस्य गृहं ददर्श ।  
+श्लोकद्वयमेकान्वयि ॥ ५।४।२४,२५ ॥
+
+त्रिविष्टपेति । दिव्यनादैः स्तुतिशब्दैर्विनादितं वाजिहेषितैरश्वशब्दैः  
+संघुष्टं हयादिभिः रुचिराणि द्वाराणि यस्य तत् सहस्रशो यातुधानैः रक्षितं  
+गुप्तं विजातीयैरलक्षितं त्रिविष्यपनिभं स्वर्गसदृशं राक्षसाधिपतेर्गृहं  
+कपिर्हनुमान् आविवेश । सार्धश्लोकत्रयमेकान्वयि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1158,6 +1645,21 @@ Beholding Rāvaṇa's mountain-crested citadel ringed by lotus-filled moats, ram
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He saw the grisly legions wait 
+In strictest watch at Rávan's gate,
+
+Whose palace on the mountain crest 
+Rose proudly towering o'er the rest,
+
+Fenced with high ramparts from the foe, 
+And lotus-covered moats below.
+
+But Hanuman, unhindered, found 
+Quick passage through the guarded bound,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1206,6 +1708,23 @@ compound wall. He watched the house again and again.
 
 **26:** And thoroughly enclosed by ramparts (_prākārāvṛtam atyantam_)—a celestial citadel resembling heaven itself (_triviṣṭapanibham divyam_), resounding with divine melodies (_divyanādavināditam_),
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स तदे त्यादिश्लोकद्वयमेकान्वयम् । सः कपिः तत् आरक्षं दृष्ट्वा सः राक्षसेन्द्रस्य गृहं ददर्शेत्यन्वयः । क्रियाभेदात्तच्छ्लोकद्वयम् ।  
+स इत्यादिश्लोकद्वयमेकं
+
+त्रिविष्टपेत्यादि । विषमाङ्गान ॥ १७–२० ॥ क्षेपणी क्षेपणीयः ।
+
+हस्वकानित्यत्र हकारोपरि ऋकारोच्चारणं वृत्तभङ्गपरिहाराय । एवं ध्वजिनः इति वक्तव्ये ध्वजीनित्युक्तिश्च छन्दोभङ्गपरिहारायैव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स तदेत्यादिश्लोकद्वमेकान्वयम् । सः कपिः तत् आरक्षं दृष्ट्वा सः  
+राक्षसेन्द्रस्य गृहं ददर्शेत्यन्वयः । क्रियाभेदात्तच्छब्दद्वयम् ॥  
+५।४।२४,२५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1217,6 +1736,12 @@ compound wall. He watched the house again and again.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Mid elephants of noblest breed, 
+And gilded car and neighing steed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1242,6 +1767,17 @@ _________________
 **27:** Echoing with the neighing of steeds (_vājihreṣitasaṃghuṣṭam_), resonant with the tinkling of ornaments (_nāditaṃ bhūṣaṇais tathā_), and graced with chariots, palanquins, and aerial cars (_rathair yānair vimānaiś ca_), as well as auspicious horses and elephants (_hayagajaiḥ śubhaiḥ_),
 
 **28:** And adorned with four-tusked elephants (_vāraṇaiś ca caturdantaiḥ_) resembling masses of white clouds (_śvetābhranicayopamaiḥ_), and with rutting beasts and birds (_mattaiś ca mṛgapakṣibhiḥ_), having beauteous gateways (_ruciradvāram_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्रविविष्टपेत्यादि । यानैः शिबिकादिभिः । विमानैः व्योमयानैः ।  
+हयगजैरित्यत्र गजशब्दः द्विदन्तगजपरः । अत्र न वारणैरित्यनेन पुनरुक्तिः ।  
+मृगपक्षिभिश्च भूषितमित्यन्वयः । रक्षिभिर्यातुधानैर्गुप्तमिति सम्बन्धः ।  
+आविवेश जगाम । गृहप्रवेशस्य दूरे वक्ष्यमाणत्वात्
+
+इति श्रीगोविन्दराजविरचिते श्रीरामयणभूषणे शृङ्गारतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने चतुर्थः सर्गः
 </details>
 </details>
 
@@ -1327,6 +1863,15 @@ sprinkled daily with water containing superb algallocum and sandal-wood.
 
 The monkey entered the secret palace of the lord of _rākṣasas_ (_rākṣasādhipater guptam gṛham_), which was guarded by thousands of _yātudhānas_ of immense prowess (_rakṣitaṃ sumahāvīryair yātudhānaiḥ sahasraśaḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रथैरिति । यानैः शिबिकादिभिः । आविवेश आससाद, साक्षात्प्रवेशस्य वक्ष्यमाणत्वात् ॥ ५।४।२७,२८ ॥
+
+सहेमेति च्छेदः । हेमसहितं जाम्बूनदचक्रवालसहितं स्वर्णप्राकारमण्डलयुक्तम् । अन्तःपुरम् अन्तर्नगरम् आविवेश
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां चतुर्थः सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1377,6 +1922,30 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 He entered Rāvaṇa&#x27;s inner palace (_rāvaṇāntaḥpuram āviveśa_), which had an encircling wall of gold and _jāmbūnada_ (_hemajāmbūnadacakravālam_), whose interior was decked with priceless pearls and gems (_mahārhamuktāmaṇibhūṣitāntam_), and which was worthy of the finest black _aguru_ and sandalwood (_parārghyakālāgurucandanārham_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+णो वृत्रोत्पत्तिरूपकामनासिद्धिस्तथा प्रकृते देशरूपाङ्गवैकल्येऽपि तत्सिद्धिः । रक्षसामपि देवयोनित्वात् ।  
+१६ ॥ एकपयोधरान्परभागे सूक्ष्मसंनिवेशस्तेनापि रहितान् । विकटान्विकटाङ्गान् ।  
+१८ ॥ नातिदीर्घानतिह्रस्वाकारान् । वृत्तभङ्गो रेफहकारसंयोगपरो गुरुर्लघुकार्यकारीति न ।  
+१९ ॥ छन्दोभङ्ग आर्षः ।  
+२१ ॥ यथास्वैरचरान्यथेष्टं स्वैरविहारंगतान् ।  
+२२ ॥ अव्यग्रं सावधानम् । आरक्षमासमन्तादन्तःपुररक्षकं सैन्यम् । मध्यमं मध्यमकक्ष्यास्थितम् ।  
+२३ ॥ अन्तःपुराग्रतो रावणान्तःपुरगृहस्याग्रतः । तद्गृहमारक्षावस्थितिगृहं दृष्ट्वा । स प्रकृतः प्रसिद्धः कपिः ।  
+२४ ॥ राक्षसेन्द्रस्य गृहमुच्यमानविशेषणं ददर्श । पुण्डरीकावतंसाभिः श्वेतपद्मभूषिताभिः ।  
+२७ ॥ द्वारमित्यस्य । ददर्शेति शेषः ।  
+२८ ॥ विवेशाससाद ।  
+२९ ॥ हेम तप्तवर्णं स्वर्णं तत्सहितेन जाम्बूनदेन षोडशवर्णस्वर्णेन निर्मितं चक्रवालं प्राकारमण्डलं यस्य । महार्हमुक्तामणिभिर्भूषितोऽन्तःशिरोभागो यस्य । परार्ध्याभ्यामुत्तमाभ्यां कालागुरुचन्दनाभ्यामर्होऽर्हणं पूजा यस्य तदन्तःपुरमाविवेश । स हनुमान् ।  
+३० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्डे चतुर्थः सर्गः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्गयन्तरेणाह स इति । स हनुमान् सहेम्ना सुवर्णसहितेन जाम्बूनदेन  
+सुवर्णविशेषेण रचितं चक्रवालं प्राकारमण्डलं यस्य तत्  
+महार्हमुक्तामणिभिर्भूषितः अन्तः अन्तर्भागो यस्य तत्  
+परार्ध्यकालागरुचन्दनैः अर्हं पूजितं रावणान्तःपुरमाविवेश
 </details>
 </details>
 

@@ -43,6 +43,23 @@ Thrilled with horripilation at the news of his mother Ahalyā’s liberation and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Hearing the narration of the intelligent Viśvāmitra, Gautama’s eldest son, the exceedingly energetic Śatānanda of rigid austerities, highly effulgent by virtue of his asceticism, with his down standing on end wondered greatly at the sight of Rāma.
+</details>
+
+<details><summary>Griffith</summary>
+
+Wise Vis'vámitra's tale was done: 
+Then sainted Gautam's eldest son,
+
+Great S'atánanda, far-renowned, 
+Whom long austerities had crowned
+
+With glory--as the news he heard 
+The down upon his bodv stirred,--
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्य तद् वचनं श्रुत्वा विश्वामित्रस्य धीमतः ।  
@@ -72,6 +89,41 @@ Hearing that speech of the wise Viśvāmitra (_tasya tad vacanaṃ śrutvā_), �
 
 **Govindarāja (_Bhūṣaṇa_)** notes that Vālmīki now inaugurates a fifteen-sarga cycle (Sargas 51–65) recounting Viśvāmitra’s life so that Rāma may know his preceptor’s majesty (_ācāryavaibhavasya jñeyatvābhiprāyeṇa viśvāmitracaritraṃ prastauti pañcadaśabhiḥ sargaiḥ_). **Rāma Varmā (_Tilaka_)** explains Śatānanda’s horripilation (_hṛṣṭaromā_) as joy at his mother’s liberation (_svamātuḥ śāpoddhāraśravaṇajasantoṣeṇa_), and his wonder at beholding the Lord (_bhagavaddarśanasyānyadurlabhatvāt_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथाचार्यवैभवस्य ज्ञेयत्वाभिप्रायेण विश्वामित्रचरित्रं प्रस्तौति तस्य  
+तद्वचनमित्यादिभिः पञ्चदशभिः सर्गैः । तस्येत्यादिद्वौ । हृष्टरोमा  
+सञ्जातरोमाञ्चः । विस्मयमागतः, अहो महिमा रामस्य यन्मे माता कृतार्थीकृतेति  
+विस्मयं प्राप्तो ऽभूदित्यर्थः ॥ १।५१।१,२ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्येति । हृष्टरोमेत्यतिमानुषश्रीरामदर्शनेनेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विश्वामित्रवचनश्रवणानन्तरकालिकं वृत्तमाह तस्येति । धीमतस्तस्य  
+प्रसिद्धस्य विश्वामित्रस्य तन्मातृशापोद्धारविषयकं वचनं श्रुत्वा  
+हृष्टरोमा पुलकिताङ्गः महातेजाः अतिप्रतापः महातपाः अत एव तपसा  
+द्योतितप्रभः तपःकरणकोद्भूतप्रभाविशिष्टः गौतमस्य ज्येष्ठः सुतः  
+रामसन्दर्शनादेव परं विस्मयमागतः प्राप्तः आसीदिति शेषः । एतेन  
+रघुनाथशरीरशोभादेः लौकिकविलक्षणत्वं ध्वनितम् । द्वयोरेकत्रान्वयः ॥  
+१।५१।१,२ ॥
+
+स इति । अथ विस्मयप्राप्त्यनन्तरं स शतानन्दः निषण्णौ आसने उपविष्टौ अत एव  
+सुखासीनौ
+
+सुखं स्थितौ नृपात्मजौ तौ रामलक्ष्मणौ सम्प्रेक्ष्य मुनिश्रेष्ठं विश्वाः  
+मित्रमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ शतानन्देन निजमात्रनुग्रहाय रामनेतरि विश्वामित्रे परमप्रीत्या तद्वैभववर्णनमुत्तरैस्सर्गैः । तस्येत्यादि । हृष्टरोमा--स्वमातुः प्रत्यापतिश्रवणजसन्तोषेण सञ्जातरोमाञ्जः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -81,6 +133,12 @@ Hearing that speech of the wise Viśvāmitra (_tasya tad vacanaṃ śrutvā_), �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Filled full of wonder at the sight 
+Of Ráma, felt supreme delight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -127,6 +185,13 @@ amazed just on seeing Rama. [1-51-1, 2]
 
 The eldest son of Gautama (_gautamasya suto jyeṣṭhaḥ_), his radiance illumined by penance (_tapasā dyotitaprabhaḥ_), was filled with supreme wonder (_paraṃ vismayam āgataḥ_) at the very sight of Rāma (_rāmasaṃdarśanād eva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परं विस्मयमिति । भगवद्दर्शनस्यान्यासुलभत्वात् ।
+
+निषण्णावासने ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -136,6 +201,23 @@ The eldest son of Gautama (_gautamasya suto jyeṣṭhaḥ_), his radiance illum
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And seeing the king’s sons seated at their ease, he said to that foremost of ascetics, Viśvāmitra.
+</details>
+
+<details><summary>Griffith</summary>
+
+When S'atánanda saw the pair 
+Of youthful princes seated there,
+
+He turned him to the holy man 
+Who sate at ease, and thus began:
+
+'And didst thou, mighty Sage, in truth 
+Show clearly to this royal youth
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -189,6 +271,25 @@ Beholding those two royal princes seated at their ease (_etau niṣaṇṇau sa�
 
 **Tilaka** notes that Śatānanda asks again out of filial longing to confirm the news (_utkaṇṭhātiśayena punaḥ pṛcchati dārḍhyāya_). **Govindarāja** remarks that _tapo dīrgham upāgatā_ proves that the notion of Ahalyā turning into stone is not Vālmīki’s view (_anena pāṣāṇībhūya sthiteti pakṣo na vālmīkeḥ_), while **Śiromaṇi** notes _yaśasvinī_ signals her status as foremost of chaste wives (_pativratāgraṇītvam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । निषण्णावित्यस्य विवरणं सुखासीनाविति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स ताविति । निषण्णौ आसीनौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स तौ निषण्णौ संप्रेक्ष्य सुखासीनौ नृपात्मजौ ।
+
+शातानन्दो मुनिश्रेष्ठं विश्वामित्रमथाब्रवीत् ॥ ३ ॥
+
+तौ निषण्णौ संप्रेक्ष्य, तत्रापि रामसंदर्शनादेव परं विस्मयमागतः । अहो महिमा रामस्य यन्मे माता कृतार्थीकृतेति विस्मयं प्राप्त इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -198,6 +299,20 @@ Beholding those two royal princes seated at their ease (_etau niṣaṇṇau sa�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O most powerful of anchorets, by you was. my illustrious mother, grown old in asceticism, shown to the king’s son.
+</details>
+
+<details><summary>Griffith</summary>
+
+My mother, glorious far and wide, 
+Whom penance-rites have sanctified?
+
+And did my glorious mother--she, 
+Heiress of noble destiny--
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -235,6 +350,38 @@ meted out a marathon ascesis to the princes - Really! [1-51-4]
 
 “O tiger among sages (_muniśārdūla_), was my illustrious mother (_mama mātā yaśasvinī_), who had undergone long and austere penance (_tapo dīrgham upāgatā_), shown by you to the royal prince (_darśitā rājaputrāya_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उक्तमप्यर्थमुत्कण्ठातिशयेन पुनः पृच्छति दार्ढ्याय—अपि ते इति । अपिः प्रश्ने । ते त्वया ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वमातरि रामकृतानुग्रहस्य श्रुतस्य विस्मयावहतया पुनः पृच्छति--अपीत्यादि  
+। अपिः प्रश्ने । ते त्वया । दीर्घं तप उपागता  
+पूर्वोक्तभस्मशायित्वादिलक्षणं तपः प्राप्ता । अनेन पाषाणीभूयस्थितेति  
+पक्षो न वाल्मीकेः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अपीति । अपिः प्रश्ने । ते त्वया
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह अपीति । हे मुनिशार्दूल दीर्घं तपः उपागता यशस्विनी  
+प्रशस्तयशोविशिष्टा मम माता ते तव राजपुत्राय दर्शिता । अपि ते इति  
+सम्बन्धसामान्ये षष्ठी । अपिः प्रश्ने । यशस्विनी इत्यनेन पतिवेषो ऽपि  
+नानादरणीयः इति बुद्ध्यैव इन्द्रस्वीकारः कृतः इति ध्वनितं तेन तस्याः  
+पतिव्रताग्रणीत्वं व्यक्तम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स एव विस्मयहेतुः प्रकाश्यते--अपि ते मुनिशार्दूलेत्यादिना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -244,6 +391,13 @@ meted out a marathon ascesis to the princes - Really! [1-51-4]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Did my famous and exalted mother entertain with the produce of the woods this one worthy of every one’s homage?
+
+O highly energetic one, has that old story relative to my mother having been wronged by that celestial, been communicated to Rāma?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -297,6 +451,29 @@ worthy of worship by every corporeal being, with forest produce, is it so! [1-51
 
 **Govindarāja** notes that _pūjārhe sarvadehinām_ manifests Rāma’s supreme godhead (_paratvaṃ vyañjitam_), while **Tilaka** glosses _duranuṣṭhitam_ as the deceitful misconduct perpetrated by Indra in Gautama’s guise (_gautamaveṣadhāraṇapūrvakaṃ tatkapaṭaduranuṣṭhānarūpam_; cf. **Śiromaṇi**: _vañcanānuṣṭhitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रामे रामविषये । पूजार्हे इति रामविशेषणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अपीति । रामे रामविषये । वन्यैः कन्दमूलफलादिभिः । अनेन पूर्वमपि  
+वन्यैरेतस्य जीवनमिति गम्यते । सर्वदेहिनां पूजार्ह इत्यनेन परत्वं  
+व्यञ्जितम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अपीति । हे महातेजः । यशस्विनी मम माता सर्वदेहिनां पूजार्हे रामे वन्यैः  
+वनोद्भवैः पुष्पफलाद्यैः पूजामुपाहरदपि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+रामे । रामविषय इति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -306,6 +483,18 @@ worthy of worship by every corporeal being, with forest produce, is it so! [1-51
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Serve her great guest with woodland store, 
+Whom all should honour evermore?
+
+Didst thou the tale to Ráma tell 
+Of what in ancient days befell,
+
+The sin, the misery, and the shame 
+Of guilty God and faithless dame?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -349,6 +538,40 @@ of my mother by the Providence as has happened anciently, isn't it![1-51-6]
 
 “O sage of great splendor (_mahātejaḥ_), was that ancient account (_yad vṛttaṃ tat purātanam_)—the wicked deed perpetrated against my mother by the god Indra (_mama mātur devena duranuṣṭhitam_)—related to Rāma (_api rāmāya kathitam_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवेनेन्द्रेण दुरनुष्ठितं गौतमवेषधारणपूर्वकं तत्कर्तृकदुरनुष्ठानरूपं मातुर्यद्वृत्तं चरितं पुरातनं तद्रामाय कथितमित्यन्वयः । महातेज इति विश्वामित्रसंबोधनम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अपीति । हे महातेजः विश्वामित्र मम मातुर्विषये दैवेन इन्द्रेण विधिना वा ।  
+दुरनुष्ठितं दुरनुष्ठानरूपम् । पुरातनं वृत्तं चरितम् । यथा यथावत् । कथितं  
+चापि कथितं किम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अपि रामायेत्यादि । दैवेन विधिना यदनुष्ठितं मातुः सम्बन्धि यद्वृत्तं रामायापि कथितम्, निवेदितम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अपि रामायेति । हे महातेजः देवेन इन्द्रेण मम मातुः यद्वञ्चनाद्यनुष्ठितं  
+कृतं तत्पुरातनं वृत्तं रामाय यथावत्कथितमपि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हे महातेजः विश्वामित्र मम मातुर्विषये देवेनइन्द्रेण दुरनुष्ठितरूपं पुरातनं यद्वृत्तं--चरितमस्ति तत् यथा--यथावत् कथितमपि--कथितं किं सर्वतः ? अपिः प्रश्ने ॥ ६ ॥
+
+(१ यथावृत्तं पुरातनम्ङ)
+
+(२ दैवेनघ।ङ)
+
+(३ यदनुष्ठिङ)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -366,6 +589,20 @@ of my mother by the Providence as has happened anciently, isn't it![1-51-6]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Kauśika good betide you, has my mother, in consequence of beholding Rāma, been united with my revered sire?
+</details>
+
+<details><summary>Griffith</summary>
+
+And, O thou best of hermits, say, 
+Did Ráma's healing presence stay
+
+Her trial? was the wife restored 
+Again to him, my sire and lord?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -418,6 +655,36 @@ beholding and giving hospitality to Rama - Really! [1-51-7]
 
 Why does Śatānanda repeat _mama_ twice in v. 7? **Rāma Varmā (_Tilaka_)** explains that the double possessive springs from overflowing filial joy (_dvivāraṃ mameti prayogo harṣātiśayāt_), and on v. 8 notes that Śatānanda rephrases the inquiry (_pṛṣṭasyaivārthasya bhaṅgyantareṇa praśnaḥ_), while **Govindarāja** and **Śiromaṇi** construe _pūjām_ as Gautama’s regaining of Ahalyā through Rāma (_rāmakartṛkāhalyālābharūpasatkṛtim_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मम गुरुणा मम मातेत्यन्वयः । अत्र वारद्वयं ममेति प्रयोगो हर्षातिशयात् । रामसंदर्शनादित इत्यस्य गतशापेति शेषः । आदिना पूजापादस्पर्शी ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अपीति । गुरुणा पित्रा । इतः अस्मादुपस्थिताद्रामसन्दर्शनात् । यद्वा  
+रामसन्दर्शनादितः रामसन्दर्शनादिना । तृतीयार्थे तसिः । पूजा अपिशब्दार्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अपीति । रामसन्दर्शनात् रामसन्दर्शनमारभ्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अपि कौशिकेति । हे कौशिक हे मुनिश्रेष्ठ इतः अस्मात् रामसन्दर्शनात् मम  
+माता मम गुरुणा पित्रा सह सङ्गता अपि ते भद्रं वृत्तं त्वं शीघ्रमेव  
+ब्रूहीति भावः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गुरुणापित्रा । रामसन्दर्शनादित इति । गतशापेति शेषः ॥
+
+(रामसन्दर्शनादित इति । तृतीयार्थे तसिःगो। इतः अस्मात् रामसन्दर्शनात् मम माता मम गुरुणा--पित्रा सह संगता अपि ?रा।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -427,6 +694,18 @@ Why does Śatānanda repeat _mama_ twice in v. 7? **Rāma Varmā (_Tilaka_)** ex
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Say, Hermit, did that sire of mine 
+Receive her with a soul benign,
+
+When long austerities in time 
+Had cleansed her from the taint of crime?
+
+And, son of Kus'ik, let me know, 
+Did my great-minded father show
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -468,6 +747,23 @@ the endowment of Ahalya to her husband. [1-51-8]
 
 “And O son of Kuśika, was Rāma honored by my venerable father (_api me guruṇā rāmaḥ pūjitaḥ_)? And has Rāma of great splendor come here after receiving the homage of that high-souled sage (_ihāgato mahātejāḥ pūjāṃ prāpya mahātmanaḥ_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महातेजा रामो मद्रुरोः सकाशात्पूजां प्राप्येह यज्ञभूमावागत इति पृष्टस्यैवार्थस्य भङ्ग्यन्तरेण प्रश्नः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अपि म इति । पूजां प्राप्य पूजां स्वीकृत्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अपि मे इति । हे कुशिकात्मज विश्वामित्र महात्मनः रामस्य पूजां  
+रामकर्तृकाहल्यालाभरूपसत्कृतिं प्राप्य मे गुरुणा पित्रा इह मिथिलोपवने  
+आगतो महातेजाः रामः पूजितो ऽपि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -477,6 +773,22 @@ the endowment of Ahalya to her husband. [1-51-8]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O son of Kuśika, has the highly energetic Rāma come hither, after having been rendered homage by my high-souled revered sire?
+
+And, O Kuśika’s son, was my revered sire of quiescent soul, saluted by Rāma when he arrived there?
+</details>
+
+<details><summary>Griffith</summary>
+
+Honour to Ráma, and regard, 
+Before he journeyed hitherward?'
+
+The hermit with attentive ear 
+Marked all the questions ot the seer:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -533,6 +845,33 @@ sage Shataananda exclaimed at the marvel occurred through Rama. [1-51-9]
 
 **Tilaka** explains v. 9: did Gautama, with a serene mind free of wrath (_śāntena koparahitena manasā_, **Govindarāja**), accept Rāma’s salutation rather than spurning him for my mother’s fault (_pūjāṅgīkāravandane atiraskāracihnam_)? **Śiromaṇi** records _pūjitenābhivāditaḥ_ as the _Bhaṭṭa_ reading.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शान्तेन मनसोपलक्षितो मे गुरुरिहागतेन गौतमाश्रम आगतेन गौतमपूजितेन रामेणाभिवादितः । न तु मन्मातृदोषात्तिरस्कृत इति प्रश्नान्तरम् । पूजाङ्गीकारवन्दनेऽतिरस्कारचिह्नमिति भावः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अपि शान्तेनेति । हे कुशिकात्मज इह मिथिलोपवने आगतेन प्रयतेन यतचित्तेन  
+रामेण शान्तेन मनसा उपलक्षितो मे गुरुः पिता अभिवादितो ऽपि ।  
+ऽपूजितेनाभिवादितम्ऽ इति भाट्टपाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अपि शान्तेन मनसा गुरुर्मे कुशिकात्मज
+
+इहागतेन रामेण २प्रयत्नेनाभिवादितः ॥ ९ ॥
+
+इह अस्मदाश्रये समागतो महातेजा रामः पूजितोपि ? महात्मनो मम गुरोस्सकाशात् पूजां प्राप्य शान्तेन मनसा उपलक्षितेनेहागतेन रामेण मम गुरुः प्रयत्नेनाभिवादितः किम् ? ॥ ८९ ॥
+
+(शान्तेन मनसा उपलक्षितो गुरुःगो।ति)
+
+(१ प्राप्तःङ)
+
+(२ पूजितेनाङ।ज।) ॥ १।५१।८,९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -542,6 +881,17 @@ sage Shataananda exclaimed at the marvel occurred through Rama. [1-51-9]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing those words of his, the mighty ascetic Viśvāmitra, skilled in speech, replied to Śatānanda, cognizant of words, saying.
+</details>
+
+<details><summary>Griffith</summary>
+
+To him for eloquence far-famed, 
+His eloquent reply he framed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -596,6 +946,12 @@ Hearing that speech of his, the great sage Viśvāmitra, skilled in speech (_vā
 
 Viśvāmitra replies _nātikrāntam_—nothing was forgotten (_na vismṛtam_, **Tilaka**) or delayed past its time (_samayātikramo na kṛtaḥ_, **Govindarāja**). Just as Paraśurāma’s mother Reṇukā, though struck by her husband’s wrath (_tatkopahatā_, **Tilaka**), was reunited with Bhārgava Jamadagni, so has Ahalyā been reunited with Gautama (_bhārgaveṇa jamadagninā reṇukā paraśurāmamāteva_, **Govindarāja**, **Śiromaṇi**).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । तस्य शतानन्दस्य तत् प्रश्नरूपं वचनं श्रुत्वा वाक्यज्ञः महामुनिः  
+विश्वामित्रः वाक्यकोविदं शतानन्द प्रत्युवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -605,6 +961,20 @@ Viśvāmitra replies _nātikrāntam_—nothing was forgotten (_na vismṛtam_, *
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O best of ascetics, nothing necessary was omitted by me, but everything has been done. And the ascetic’s wife has been united with him, even as Renuka with Bhṛgu’s son. (Jamadagni, father of Paruśurāma).
+</details>
+
+<details><summary>Griffith</summary>
+
+'Yea, 'twas my care no task to shun, 
+And all I had to do was done;
+
+As Renuká and Bhrigu's child, 
+The saint and dame were reconciled.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -655,6 +1025,43 @@ This Parashu Rama confronts Rama of Ramayana after Seetha's marriage.
 
 “Nothing was neglected or left undone, O foremost of sages (_nātikrāntaṃ muniśreṣṭha_); whatever ought to have been done has been accomplished by me (_yat kartavyaṃ kṛtaṃ mayā_). The sage’s wife has been reunited with the sage, even as Reṇukā was reunited with Bhārgava Jamadagni (_saṃgatā muninā patnī bhārgaveṇeva reṇukā_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्कर्तव्यं तन्नातिक्रान्तं न विस्मृतम् । किंतु मया कृतमेवेत्यर्थः । भार्गवो जमदग्निस्तत्कोपहता रेणुका परशुराममाता यथा जमदग्निना संगता तद्वदित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नेति । नातिक्रान्तं मया समयातिक्रमो न कृतः । समये यत्कर्तव्यं तत्कृतम् ।  
+तदेवाह सङ्गतेति । नातिक्रान्तमित्यस्य विवरणं यत्कर्तव्यमिति । तस्य  
+विवरणं सङ्गतेति । भार्गवेण जमदग्निना । रेणुका परशुराममातेवेति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भार्गवेण जमदग्निना
+
+तदिति । भाषितम्, व्यक्तमुक्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विश्वामित्रप्रतिवचनमेवाह नेति । हे मुनिश्रेष्ठ शतानन्द यत् कर्तव्यं  
+भवन्मातृविषयकशापनिवारणादौ यत् करणीयं तत् मया कृतं अतिक्रान्तं विस्मृतं न  
+एतेन सर्वस्य शतानन्दपृष्टस्योत्तरं दत्तमिति ध्वनितम् । तत्र किञ्चित्  
+स्पष्टत आह भार्गवेण जमदग्निना रेणुका परशुराममातेव मुनिना गौतमेन पत्नी  
+तद्भर्या त्वन्माता सङ्गता मिलिता
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नातिक्रान्तं, मुनिश्रेष्ठ यत्कर्तव्यं कृतं मया ।
+
+सङ्गता मुनिना पत्नी भार्गवेणेव रेणुका ॥ ११ ॥
+
+यत् कर्तव्यं तन्नातिक्रान्तं--नातिपतितं, अपि तु मया कृतमेव । किं कृतमित्यतः--संगतेत्यादि । मुनिनागौतमेन । भार्गवेणेति । भार्गवकोपहता रेणुका परशुराममाता यथा पुनर्भार्गवेण--जमदग्निना संगता तद्वदित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -664,6 +1071,21 @@ This Parashu Rama confronts Rama of Ramayana after Seetha's marriage.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing the speech of the intelligent Viśvāmitra, the exceedingly energetic Śatānanda said to Rāma.
+
+Art you well come, O chief of men? It is by our luck that, O descendant of Raghu, you have come to us, headed by the respected Maharṣi Viśvāmitra.
+
+This highly energetic.
+</details>
+
+<details><summary>Griffith</summary>
+
+When the great sage had thus replied, 
+To Ráma S'atánanda cried:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -701,6 +1123,13 @@ Shataananda spoke these words to Rama. [1-51-12]
 
 Hearing that reassuring speech of the wise Viśvāmitra, Śatānanda of great splendor spoke these words to Rāma:
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विश्वामित्रवचःश्रवणानन्तरकालिकं वृत्तमाह तदिति । धीमतस्तस्य प्रसिद्धस्य  
+विश्वामित्रस्य तत् मातृवृत्तसम्बन्धि वचनं श्रुत्वा महातेजाः शतानन्दः  
+रामं वचनमब्रवीत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -718,6 +1147,11 @@ Hearing that reassuring speech of the wise Viśvāmitra, Śatānanda of great sp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Viśvāmitra, this Brahmarṣi is of prowess measureless; and deeds inconceivable, by virtue of his asceticism.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -777,6 +1211,34 @@ to the legend of Vishvamitra through Shataananda.
 
 Praising Viśvāmitra as the cause of Ahalyā’s redemption, **Tilaka** glosses _acintyakarmā_ as one who performs deeds inconceivable to others, such as creating a rival cosmos for Triśaṅku (_manasāpy anyenāśakyacintanapratisṛṣṭyādikartā_), and _paramāṃ gatim_ as supreme benefactor of the world (_jagataḥ paramahitapradam_). **Govindarāja** reads _vetsi_ as a rhetorical question (_kākur draṣṭavyā_: ‘Do you know him as your supreme refuge?’).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिष्ट्या भाग्येन ।
+
+विश्वामित्रयत्नत एव तेन सह प्राप्तिस्तत एव च मातुः शापोद्धार इति तं स्तौति—अचिन्त्येत्यादिना । मनसाप्यन्येनाशक्यचिन्तनमतिसृष्ट्यादिकर्ता । परमां गतिं जगतः परमहतिप्रदम् । अन्ये तव मम चेत्याहुः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्वागतं त इति । अपराजितम् अविहतप्रभावम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शतानन्दवचनमेवाह स्वागतणिति । हे नरश्रेष्ठ हे राघव अपराजितं पराजेतुमशक्यं  
+महर्षि विश्वामित्रं पुरस्कृत्य त्वं प्राप्तो ऽसि तत् ते तव  
+स्वागतमतिशोभनमागमनं तदित्यध्याहृतम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स्वागतं ते नरश्रेष्ठ दिष्ट्या प्राप्तो ऽसि राघव
+
+विश्वामित्रं पुरस्कृत्य महर्षिमपराजितम् ॥ १३ ॥
+
+दिष्ट्यादैवयोगेन । विश्वामित्रपुरस्कारेणेह प्राप्तिर्दैवयोगलभ्येति विश्वामित्रस्यैव स्तुतिः । तथैवाग्रे प्रतिपाद्यते । अपराजितं--अप्रतिहतशक्तिम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -786,6 +1248,11 @@ Praising Viśvāmitra as the cause of Ahalyā’s redemption, **Tilaka** glosses
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Him you know as the prime way.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -840,6 +1307,35 @@ some more...' would be better. Because Vishvamitra is a *paramahitasandhaayaka*
 
 “Of unimaginable deeds (_acintyakarmā_), a _brahmarṣi_ by virtue of his asceticism (_tapasā brahmarṣiḥ_) and of boundless radiance (_amitaprabhaḥ_), Viśvāmitra is possessed of mighty splendor (_mahātejāḥ_); I know him to be the supreme refuge and benefactor of the world (_vedmy enaṃ paramāṃ gatim_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विश्वामित्रं स्तौति--अचिन्त्येत्यादि । तपसा ब्रह्मर्षिः तपसा  
+प्राप्तब्रह्मर्षिभावः । परमां गतिं तव परमहितप्रदम् । वेत्सीत्यत्र  
+काकुरनुसन्धेया
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अचिन्त्येति । तपसा ब्रह्मर्षिः तपसैव ब्रह्मर्षित्वं प्राप्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विश्वामित्रं प्रशंसन् आह अचिन्त्येत्यादिभिः । अचिन्त्यकर्मा  
+अतर्क्यकर्मकारी तपसा ब्रह्मर्षिस्तपःप्राप्तब्रह्मर्षित्वविशिष्टः अत एव  
+अतुलप्रभः तुलारहितप्रभाविशिष्टः महातेजाः अतिप्रतापः यः अयं विश्वामित्रः  
+तमेनं परमामतिशोभनां गतिं भवदागमनहेतुमहं वेद्मि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अचिन्त्यकर्मेति । मनसा ऽप्यन्येनाशक्यचिन्तनप्रतिसृष्ट्यादि कर्तारमेनं तव परां गतिंपरमहितप्रदं वेद्मि ॥ १४ ॥
+
+(वेत्सीत्यत्र काकुःगो।)
+
+(१वेत्स्येनंघ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -849,6 +1345,33 @@ some more...' would be better. Because Vishvamitra is a *paramahitasandhaayaka*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Rāma, there exist of this earth not one that is more fortunate than thyself. Your protector is even Kuśika’s descendant, by whom mighty austerities have been performed.
+</details>
+
+<details><summary>Griffith</summary>
+
+'A welcome visit, Prince, is thine, 
+Thou scion of King Raghu's line.
+
+With him to guide thy way aright, 
+This sage invincible in might,
+
+This Bráhman sage, most glorious-bright, 
+By long austerities has wrought
+
+A wondrous deed, exceeding thought: 
+Thou knowest well, O strong of arm,
+
+This sure defence from scathe and harm. None, Ráma, none is living now
+
+In all the earth more blest than thou, 
+That thou hast won a saint so tried
+
+In fervid rites thy life to guide.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -895,6 +1418,23 @@ care of Vishvamitra, the scion of Kushika, who has practised supreme ascesis. [1
 
 In v. 15, **Tilaka** notes that Viśvāmitra is Rāma’s _goptā_ through bestowing the celestial missiles (_astradānādinā_). In v. 16, **Tilaka** glosses _balam_ as ascetic power (_tapobalam_) and _tattvam_ as his attainment of _brahmarṣi_-hood (_brahmarṣitvam_), noting the variant _yathāvṛttam_ (‘his life-history’, **Govindarāja**, **Śiromaṇi**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गोप्ताक्षदानादिना ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । हे राम येन महत्तपस्तप्तं स कुशिकपुत्रः यस्य ते तव गोप्ता रक्षकः  
+तस्मात्त्वत्तः अन्यो धन्यतरः भुवि त्रिलोक्यां कश्चन नास्तीति  
+श्रूयतामित्युत्तरेणान्वयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तदेव प्रतिपाद्यतेनास्ति धन्येत्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -904,6 +1444,23 @@ In v. 15, **Tilaka** notes that Viśvāmitra is Rāma’s _goptā_ through besto
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you listen as I faithfully describe to you the ascetic power of the high-souled Kauśika.
+
+Do you listen to me relating this.
+</details>
+
+<details><summary>Griffith</summary>
+
+Now listen, Prince, while I relate
+
+His lofty deeds and wondrous fate. He was a monarch pious-souled.
+
+His foemen in the dust he rolled; 
+Most learned, prompt at duty's claim,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -945,6 +1502,27 @@ of his legend may be heard from me while I narrate it. [1-51-16]
 
 “Let it be heard—I shall now recount to you (_śrūyatāṃ cābhidhāsyāmi_) the ascetic power and true history of the high-souled Kauśika as they occurred (_kauśikasya mahātmanaḥ yathābalaṃ yathātattvam_); listen to me as I narrate it (_tan me nigadataḥ śṛṇu_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बलं तपोबलम् । यथा यादृशम् । तत्त्वं ब्रह्मर्षित्वं च यथा तच्छृण्वित्यर्थः । ऽवृत्तम्ऽ इति क्वचित्पाठः । वृत्तं चरितम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+श्रूयतामिति । बलं क्षत्रबलम्, यथा यादृशम्, वृत्तं तपोरूपम्, यथा यादृशम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु कुतः एवं महत्त्वं विश्वामित्रस्येत्यत आह महात्मनः कौशिकस्य बलं  
+तपोबलं यथावृत्तं प्रवृत्तं तथा अहमभिधास्यामि त्वं निगदतः मे यथावच्छृणु
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+बलंतपोबलं यथायादृशे, वृत्तंचरितश्च यथा, तथा तत्सर्वं निगदतो मत्तः शृणु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -954,6 +1532,16 @@ of his legend may be heard from me while I narrate it. [1-51-16]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This righteous one was for a long time a king, subduing his enemies, cognizant of morality, accomplished, and intent upon the welfare of his subjects.
+</details>
+
+<details><summary>Griffith</summary>
+
+His people's good his joy and aim.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1008,6 +1596,16 @@ was there as a king for a long time. [1-51-17]
 
 In v. 17, **Śiromaṇi** notes that because Viśvāmitra had mastered all sciences (_kṛtavidyaḥ_), he was devoted solely to his subjects’ welfare (_prajānāṃ hite eva rataḥ_). To establish his noble lineage (_tatpāramparyaṃ bodhayitum_, **Śiromaṇi**), v. 18 traces Prajāpati’s son Kuśa and Kuśa’s righteous son Kuśanābha.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदुक्तिमेवाह राजेति । धर्मात्मा विहितधर्मा चरणशीलः अरिन्दमः शत्रुसूदनः  
+धर्मज्ञः निखिलधर्मविज्ञाता तत्र हेतुः कृतविद्यः कृता उपार्जिता विद्या  
+येन अत एव प्रजानां हिते एव रतः एष
+
+विश्वामित्रः दीर्घकालं राजाभूत् । चशब्द एवार्थे द्वितीयश्चशब्दः  
+हेत्वर्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1017,6 +1615,18 @@ In v. 17, **Śiromaṇi** notes that because Viśvāmitra had mastered all scien
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And there was a king named Kuśa, the son of Prajāpati. And Kuśa’s son was the powerful and pious Kuśanābha.
+</details>
+
+<details><summary>Griffith</summary>
+
+Of old the Lord of Life gave birth
+
+To mighty Kus'a, king of earth.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1054,6 +1664,29 @@ powerful and verily righteous Kushanaabha. [1-51-18]
 
 “There was a lord of the earth named Kuśa, the son of Prajāpati (_prajāpatisutas tv āsīt kuśo nāma mahīpatiḥ_); and Kuśa’s mighty and deeply righteous son was Kuśanābha (_kuśasya putro balavān kuśanābhaḥ sudhārmikaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स राजा कस्य पुत्रस्तत्राह—प्रजापतीत्यादि ॥ १८
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्राशस्त्यं बोधयितुं तत्पूर्वजान् क्रमशो निर्दिशन्नाह प्रजेति । कुशो  
+नाम महीपतिः प्रजापतिसुत आसीत् अनन्तरं बलवान् सुधार्मिकः कुशस्य पुत्रः  
+कुशनाभ आसीत् । तुशब्दो ऽनन्तरार्थकः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रजापतिसुतस्त्वासीत् कुशो नाम महीपतिः ।
+
+कुशस्य पुत्रो बलवान् कुशनाभः सुधार्मिकः ॥ १८ ॥
+
+राजा ऽभूदित्युक्ते कस्य राज्ञः पुत्र इत्यपेक्षायामुच्यते--प्रजापतिसुत इत्यादि । गतार्थम् ॥ १८ ॥
+
+(२ सर्वज्ञःङ)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1071,6 +1704,21 @@ Born as the son of King Gādhi, Viśvāmitra ruled the earth for many thousands 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And Kuśanābha’s son was Gādhi. And Gādhi’s son is the highly energetic and mighty ascetic Viśvāmitra.
+</details>
+
+<details><summary>Griffith</summary>
+
+His son was Kus'anábha, strong,
+
+Friend of the right, the foe of wrong. Gádhi, whose fame no time shall dim,
+
+Heir of his throne was born to him, 
+And Vis'vámitra, Gádhi's heir,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1116,6 +1764,12 @@ son is this great-saint of great resplendence, Vishvamitra. [1-51-19]
 
 On the two verbs in v. 20, **Govindarāja** takes the second half as an amplification of the first (_pālayām āsety asya vivaraṇaṃ bahv iti_), whereas **Śiromaṇi** distinguishes his protection of the earth as crown prince (_yuvarājāvasthāyām_) from his rule as consecrated king (_rājā san_) for thousands of years, noting that _akārayat_ has a pleonastic causative suffix (_svārthe ṇic_, **Tilaka**, **Śiromaṇi**).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कुशेति । गाधिरित्येव नाम्ना विश्रुतः प्रख्यातः कुशनाभसुत आसीत् अनन्तरं  
+महातेजा महामुनिर्गाधिपुत्रः विश्वामित्र आसीत् तुशब्दो ऽनन्तरार्थकः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1125,6 +1779,18 @@ On the two verbs in v. 20, **Govindarāja** takes the second half as an amplific
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And that king reigned for thousands of years.
+</details>
+
+<details><summary>Griffith</summary>
+
+Governed the land with kingly care. While years unnumbered rolled away
+
+The monarch reigned with equal sway. At length, assembling many a band,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1168,6 +1834,31 @@ for many thousands of years. [1-51-20]
 
 “Viśvāmitra of great splendor protected the earth (_pālayām āsa medinīm_); as king, he ruled the kingdom for many thousands of years (_bahuvarṣasahasrāṇi rājā rājyam akārayat_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अकारयत् स्वार्थे णिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विश्वामित्र इति । महातेजाः विश्वामित्रः मेदिनीं पालयामास  
+युवराजावस्थायामेवेत्यर्थः । युवराजावस्थानन्तरकालिकवृत्तमाह राजा सन्  
+बहुवर्षसहस्राणि राज्यमकारयत् । स्वार्थे णिच् प्रयोजकाविवक्षा वा
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विश्वामित्रो महातेजाः पालयामास मोदिनीम् ।
+
+बहुवर्षसहस्राणि राजा राज्यमकारयत् ॥ २० ॥
+
+कदाचित्तु महातेजाः योजयित्वा वरूथिनीम् ।
+
+अक्षौहीणीपरिवृतः परिचक्राम मेदिनीम् ॥ २१ ॥
+
+वरूथिनींचतुरङ्गबलं योजयित्वासमुपस्थाप्य । अथ अक्षौहिणीसङ्ख्यसेनापरिवृतो भूत्वा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1177,6 +1868,19 @@ for many thousands of years. [1-51-20]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And it came to pass that once with his four fold forces marshalled, he set out for ranging the earth.
+</details>
+
+<details><summary>Griffith</summary>
+
+He led his warriors round the land-- 
+Complete in tale, a mighty force,
+
+Cars, elephants, and foot, and horse.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1227,6 +1931,26 @@ The army unit called *akshauhini* consists of 21,870 elephants, as many chariots
 
 **Tilaka** and **Govindarāja** gloss _varūthinīm_ as a fourfold army (_caturaṅgabalam_) of one _akṣauhiṇī_ (_akṣauhiṇīsaṃkhyasenāparivṛtaḥ_). **Śiromaṇi** alternatively suggests that he stationed the rest of his army to guard his capital (_purarakṣāyāṃ niyujya_) while touring the earth with one _akṣauhiṇī_.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे एकपञ्चाशः सर्गः ॥  
+५१ ॥
+
+कदाचिदित्याद्यष्टौ श्लोकाः । वरूथिनीं चतुरङ्गबलम् । योजयित्वा उपस्थाप्य  
+। प्रशान्तत्वविशेषणाय पुनर्हरिणोपादानम् । अब्भक्षैः अम्मात्रभक्षैः ।  
+दान्तैर्नियतमनस्कैः । वालखिल्याः ब्रह्मणो वालजा ऋषयः ।  
+वैखानसास्तन्नखजाः, "ये नखास्ते वैखानसाः ये वालास्ते वालखिल्याः" इति  
+श्रुतेः । वसिष्ठाश्रमवैभववर्णनम् एवम्भूतेनापि सम्मानितो विश्वामित्र इति  
+तस्य वैभवकथनार्थम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कदाचिदिति । महातेजाः अक्षौहिणीपरिवृतः विश्वामित्रः  
+वरूथिनीमक्षौहिण्यतिरिक्तसेनां योजयित्वा पुररक्षायां नियुज्यैव  
+कदाचित्कस्मिंश्चित्काले मेदिनीं पृथिवीं परिचक्राम । तुशब्द एवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1238,6 +1962,23 @@ The army unit called *akshauhini* consists of 21,870 elephants, as many chariots
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The king went on by turns ranging cities and kingdoms, rivers and mountains and asylums.
+</details>
+
+<details><summary>Griffith</summary>
+
+Through cities, groves, and floods he passed,
+
+O'er lofty hills, through regions vast. He reached Vas'ishtha's pure abode,
+
+Where trees, and flowers, and creepers glowed, 
+Where troops of sylvan creatures fed;
+
+Which saints and angels visited.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1277,6 +2018,24 @@ _________________
 
 Why do six verses (vv. 23–28) magnify Vasiṣṭha’s hermitage? **Govindarāja** explains that showing how even so transcendent a sage honored Viśvāmitra redounds to Viśvāmitra’s glory (_evaṃbhūtenāpi saṃmānito viśvāmitra iti tasya vaibhavakathanārtham_). In v. 24, even the deer are tranquil due to the grove’s supreme ascetic peace (_tapo'tiśayāt praśāntahariṇatvam_, **Tilaka**).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने एकपञ्चाशः सर्गः ॥ ५१ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मेदिनीपरिक्रमणमेवाह नगराणीति । राजा विश्वामित्रः नगरादीनि क्रमशो विचरन्  
+वसिष्ठस्य अश्रमपदं श्रमनिवर्तकस्थानमाजगाम । स्थानमेव वर्णयन्नाह  
+नानापुष्पलताद्रुमं नानापुष्पलतायुता द्रुमाः यस्मिन् नानामृगगणाकीर्णं  
+नानामृगगणैराकीर्णं व्याप्तं सिद्धचारणसेवितम् ॥ १।५१।२२,२३ ॥
+
+देवादिभिः । किन्नरैश्चोपशोभितं विनापि चं समुच्चयः । प्रशान्तहरिणाकीर्णं  
+प्रशान्तहरिणैराकीर्णं व्याप्तं द्विजसङ्घनिषेवितं द्विजसङ्घैः पक्षिसमूहैः  
+निषेवितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1287,6 +2046,14 @@ Why do six verses (vv. 23–28) magnify Vasiṣṭha’s hermitage? **Govindarā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Gods, fauns, and bards of heavenly race,
+
+And spirits, glorified the place; 
+The deer their timid ways forgot,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1309,6 +2076,47 @@ Why do six verses (vv. 23–28) magnify Vasiṣṭha’s hermitage? **Govindarā
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “graced by gods, Dānavas, Gandharvas, and Kiṃnaras (_devadānavagandharvaiḥ kiṃnarair upaśobhitam_), filled with tranquil deer (_praśāntahariṇākīrṇam_), and inhabited by flocks of birds and twice-born sages (_dvijasaṅghaniṣevitam_);
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ब्रह्मर्षिगणसङ्कीर्णं ब्रह्मर्षिगणैः सङ्कीर्णं व्याप्तं देवर्षिगणसेवितं  
+तपश्चरणसंसिद्धैः महात्मभिः अग्निकल्पैः अग्निं कल्पयन्ति प्रदिदिनं विधिना  
+स्थापयन्ति ते अग्निहोत्रिण इति व्याप्तं श्रीमद्ब्रह्मकल्पैः श्रीमन्तो ये  
+ब्रह्म वेदं कल्पयन्ति वेदशाखाविभागकर्तार इति यावत् तैः महात्मभिः सततं  
+सङ्कुलं अब्भक्षैः जलमात्रभक्षणकर्तृभिः वायुभक्षैः  
+वायुमात्रभक्षणकर्तृभिश्च शीर्णपर्णाशनैः पतितपत्रमात्रभोजनकर्तृभिश्च ।  
+तथाशब्दश्चार्थे ॥ १।५१।२५,२६ ॥
+
+फलेति । फलमूलाशनैः दान्तैः नियमितबहिरिन्द्रियैः जितरोषैः जितक्रोधैः  
+जितेन्द्रियैः नियमितान्तःकरणैः ऋषिभिरुपशोभितं जपहोमपरायणैः वालखिल्यैः  
+ब्रह्मरोमजातैरन्यैवालखिल्यविलक्षणैः वैखानसैः ब्रह्मनखजातैश्च  
+समन्तादुषशोभितम् अपरं ब्रह्मलोकमिव वशिष्ठस्य अश्रमपदं श्रमनिवर्तकं  
+स्थानं जयतां शत्रुपराभवं कुर्वतां श्रेष्ठः महाबलो विश्वामित्रददर्श च  
+षण्णामकत्रान्वयः । वैखानसवालखिल्यनिर्वचनकर्त्री श्रुतिः "ये नखास्ते  
+वैखानसा ये वालास्ते वालखिल्याः" इति ॥ १।५१।२७,२८ ॥
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ बालकाण्डे एकपञ्चाशः  
+सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वसिष्टस्याश्रमपदं नानावृक्षसमाकुलम् ।
+
+नानामृगगणाकीर्णं सिद्धचारणसेवितम् ॥ २३ ॥
+
+देवदानवगन्धर्वैः किन्नरैरुपशोभितम् ।
+
+प्रशान्तहरिणाकीर्णं द्विजसङ्घनिषेवितम् ॥ २४ ॥
+
+ब्रह्मर्षिगणसङ्कीर्णं देवर्षिगणसेवितम् ।
+
+तपश्चरणसंसिद्धैः श्रीमद् ब्रह्मकल्पैर्महात्मभिः ।
+
+विद्यामात्राधिकृताः देवाः । लोकसञ्चारिणो नारदाद्या देवर्षयः । विद्याकर्मोभयाधिकृता १भूप्रतिष्ठा वसिष्ठाद्या ब्रह्मर्षथः । श्रीमान् यश्चतुर्मुखो भगवान् ब्रह्मा, तत्तुल्यवैभवैरित्यर्थः ॥ २५ ॥
+
+(१ भूप्रतिष्ठा प्रधाना वसिष्ठाघ।)
 </details>
 </details>
 
@@ -1333,6 +2141,36 @@ Thronged with brahmarṣis, devarṣis, Vālakhilyas, and Vaikhānasas subsistin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And at length that foremost of conquerors, the mighty Viśvāmitra, came upon Vasiṣṭha’s asylum furnished with various blossoming plants and trees; abounding in animals; inhabited by Siddhas and Cāraṇas; graced by celestials and Dānavas and Gandharvas and Kinnaras; and filled with mild dear; frequented by the feathered tribes; crowded with Brahmarṣis; with Devarṣis inhabiting it aye teeming with-souled ones of accomplished ascetic success and resembling fire; like an other region of Brahmā; graceful; and adorned on all sides with high-souled saints and Valakhilyas and Vaikhanasas resembling Brahmā, feeding on water or air, or living on withered leaves, or subsisting on fruits and roots, and self-controlled, and free from faults, and of vanquished senses, and engaged in reciting mantras and performing homas.
+</details>
+
+<details><summary>Griffith</summary>
+
+And holy Bráhmans thronged the spot. Bright in their souls, like fire, were these,
+
+Made pure by long austerities, 
+Bound by the rule of vows severe,
+
+And each in glory Brahmá's peer. Some fed on water, some on air,
+
+Some on the leaves that withered there. Roots and wild fruit were others' food;
+
+All rage was checked, each sense subdued, 
+There Bálakhilyas went and came,
+
+Now breathed the prayer, now fed the flame: 
+These, and ascetic bands beside,
+
+The sweet retirement beautified. Such was Vas'ishtha's blest retreat,
+
+Like Brahmá's own celestial seat, 
+Which gladdened Vis'vamitra's eyes,
+
+Peerless for warlike enterprise.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1479,6 +2317,35 @@ _____________
 **51.28 (brahmalokam ivāparam)**
 
 Why is Vasiṣṭha’s hermitage compared to a second world of Brahmā? **Tilaka** explains that the simile rests on its nature of supreme auspiciousness (_paramakalyāṇasvabhāvād brahmalokopamā_), beheld by Viśvāmitra, foremost of victors (_jayatāṃ śūrāṇāṃ śreṣṭhaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये बालकाण्ड एकपञ्चाशः सर्गः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अब्भक्षैरिति । अप एव भक्षयन्तीत्यब्भक्षाः, भक्ष्यस्थाने अपामेव स्वीकारात् । आहारान्तरनिवृत्तिरर्थाद्गम्यते । दान्तैर्नियतमनस्कैः । वालखिल्यैः वालखिल्याख्यैः । वैखानसैः वानप्रस्थविशेषैः । जयतां शूराणाम्
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायामेकपञ्चाशः सर्गः ॥ ५१ ॥
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ऋषिभिर्वालखिल्यैश्च जपहोमपरायणैः ।
+
+अन्यैर्वैखानसैश्चैव समन्तादुपशोभितम् ॥ २७ ॥
+
+सहजतपोवैभवकर्ता स एव भगवान् ब्रह्मा, तद्रोमनखजवालखिल्याः वैखानसाश्च नित्यतपस्विनो भगवानिव तज्जत्वं तु ऽये नखाः । ते वैखानसाः । ये वालाः । ते वालखिल्याःऽ इति श्रुतेः
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे एकपञ्चाशः सर्गः
+
+--
+
+सर्वात्मना परमकल्याणस्वभावत्वेन ब्रह्मलोकदृष्टान्तः । उदार(२८ १२)मानः सर्गः
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे एकपञ्चाशः सर्गः
 </details>
 </details>
 

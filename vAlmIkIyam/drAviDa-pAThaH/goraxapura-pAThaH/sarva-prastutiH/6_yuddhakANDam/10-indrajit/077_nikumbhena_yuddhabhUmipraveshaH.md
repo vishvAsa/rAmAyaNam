@@ -77,6 +77,11 @@ it would burn him into ashes.
 
 Seeing his brother [Kumbha] struck down by Sugrīva, Nikumbha glared up at the lord of monkeys (_vānarendram_), as though burning him up with wrath (_pradahann iva kopena_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ निकुम्भवधः सप्तसप्ततितमे- निकुम्भ इत्यादि ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -128,6 +133,16 @@ in breadth.
 
 Then that resolute warrior (_dhīraḥ_) seized his splendid iron club (_parigham_), wreathed with garlands of flowers, stamped with the five-fingered print (_dattapañcāṅgulam_), and resembling a peak of Mount Mahendra.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्रग्दामभिः संनद्धमलंकृतम् । दत्तपञ्चाङ्गुलं पञ्चाङ्गुलप्रमाणा दत्ताः कालायसपट्टबन्धा यस्मिंस्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इत्यादिलोकद्वयमेकान्वयम् ॥ स्रग्दामसन्नद्धं स्रक्समूहनिबद्धं । दत्तपश्चाङ्गुलं चन्दनकुङ्कुमादिनार्पितपञ्चाङ्गुलमुद्रामुद्रितं । अथवा क्रियाविशेषणमेतत् । दत्तपञ्चाङ्गुलं यथा तथा आददे । परिक्षिप्त परिणद्धम् ॥२-४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -174,6 +189,11 @@ the death-dealing rod of Yama, it seemed causing dismay to the monkeys and nervi
 
 [He grasped that club] banded with plates of gold (_hemapaṭṭaparikṣiptam_), encrusted with diamonds and coral, dreadful as the rod of Yama (_yamadaṇḍopamam_), and dispelling all fear from the _rākṣasas_.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हेमपट्टादयोऽलंकारार्थाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -219,6 +239,11 @@ prowess, roared with his mouth yawing wide.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Whirling that club whose might matched Indra&#x27;s banner-staff (_śakradhvajasamaujasam_), Nikumbha of mighty splendor and terrible valor opened wide his jaws (_vivṛttāsyaḥ_) and roared aloud.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शक्रध्वजसमौजसम् । अलंकारादिकृतसौन्दर्यात् ।
 </details>
 </details>
 
@@ -283,6 +308,16 @@ with a vivid rainbow.
 
 **6:** —Nikumbha shone with those ornaments and with that iron club (_parigheṇa_), just like a thundering storm-cloud (_stanayitnumān meghaḥ_) flashed with lightning and spanned by Indra&#x27;s rainbow.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निष्कयुरोभूषणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उरोगतेनेत्यादिलोकद्वयमेकान्वयम् ॥ निष्कः पदकं । भूषणैः हारादिभिः । भाति स्म । लट् स्मे इति भूते लट् । स्तनयि मान् गर्जितवान् । स्तनयिब्रुस्तु गर्जिते मेघे ” स्तनयिनुस्तु गर्जिते मेघे इति रत्नमाला । इन्द्रधनुःस्थाने परिघः । विद्युत्स्थाने भूषणानि । विननादेति पूर्वश्लोकोक्तो विनादः स्तनयित्नुस्थान इति नोपमेयन्यूनता ॥ ५-६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -336,6 +371,16 @@ splendour, on the breast of that mighty Hanuma.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 By the tip of that mighty-bodied warrior&#x27;s club (_parighāgreṇa_), the knot of the cosmic winds (_vātagranthiḥ_) burst asunder, and it blazed forth with a roar like a smokeless fire (_vidhūma iva pāvakaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महात्मनो महादेहस्य । परिघाग्रेण वातग्रन्थिरवहादिसप्तमहावायूनां संधिः पुस्फोट । एतेन परिघस्य दैर्घ्यमुक्तम् । प्रजज्वाल । निकुम्भ इति शेषः । परिघाग्रभाग इति वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वातग्रन्थिः आवहादिसप्तवातस्कन्धः । सघोषः ससिंहनाद इति निकुम्भविशेषणं परिघविशेषणं वा ॥ ७ ॥
 </details>
 </details>
 
@@ -398,6 +443,16 @@ planets joining the rotating race.
 
 Along with the city of Viṭapāvatī [Alakā] and the noblest palaces of the Gandharvas, the vault of the sky (_nabhasthalam_)—together with its hosts of stars and constellations, the moon, and the great planets—seemed to spin round, whirled by Nikumbha&#x27;s iron club (_nikumbhaparighāghūrṇam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विटपावती गन्धर्वनगरी । अलकेति तीर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नगर्येत्यादिश्लोकद्वयमेकान्वयम् ॥ विटपावत्या अलकया । अत्रापि सहेति शेषः । भवनैः अमरभवनैः । तारा ः अश्विन्यादयः । ग्रहाः बुधादयः । नक्षत्राणि अश्विन्यादिभिन्नानि । महाग्रहाः शुक्रादयः । अत्र रात्रित्वात्सूर्यो नोक्तः । निकुम्भपरिघाघूर्ण । अत्र परिघशब्देन तद्वात उपलक्ष्यते । इवशब्दो वाक्यालंकारे ॥ ८-९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -444,6 +499,16 @@ of the world.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Radiant with his club and ornaments (_parighābharaṇaprabhaḥ_) and fueled by wrath (_krodhendhanaḥ_), the fire that was Nikumbha grew unapproachable, like the fire of universal dissolution (_yugāntāgniḥ_) risen on high.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिघाभरणाभ्यां प्रभा कान्तिर्यस्य सः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परिघेणाभरणैश्च प्रभातीति परिघाभरणप्रभः । यद्वा परिघाभरणान्येव प्रभा यस्य स तथा । कपीनां दुरासदो जज्ञ इति संबन्धः ॥ १० ॥
 </details>
 </details>
 
@@ -493,6 +558,16 @@ in front of Nikumbha.
 
 Out of terror, neither the _rākṣasas_ nor the monkeys could even stir (_spanditum_); yet mighty Hanumān, baring his chest (_vivṛtyoraḥ_), stood firm right before him.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्पन्दितुर्मापि न शेकुः । उरोविवृत्योरः प्रकाश्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राक्षसा इति । प्रबलेषु प्रजङ्घादिषु हतेषु दुर्बलैर्भवद्भिः किमर्थं युद्धाय प्रयत्नः कृत इति निकुम्भः कुप्येदिति राक्षसानां भयं वेदितव्यं । विवृत्य विस्तार्य । प्रमुखतः अग्रे ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -539,6 +614,11 @@ splendour, on the breast of that mighty Hanuma.
 
 Then that mighty warrior [Nikumbha], whose arms resembled iron clubs (_parighopamabāhuḥ_), brought his sun-bright club crashing down upon the chest of powerful Hanumān.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परिघोपमबाहुः निकुम्भः ॥ १२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -584,6 +664,16 @@ into hundreds of fragments, like hundreds of meteors shattering into the sky.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Upon his broad, immovable chest (_sthire tasyorasi vyūḍhe_), that iron club was shattered into a hundred pieces (_śatadhā kṛtaḥ_), scattering suddenly like a hundred meteors across the sky.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिघः शतधा कृतः । महाशिलाहतजीर्णकाष्ठवद्विकीर्यमाणश्च स आकाशे उल्काशतमित्वासीदिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यूढे विशाले । उल्काशतमिव बभाविति ॥ १३ ॥
 </details>
 </details>
 
@@ -643,6 +733,16 @@ That Hanuma, struck by that blow of the club, was unmoved like a mountain in an 
 
 Yet despite being struck by that iron club, the great monkey did not budge at all under that blow (_tena prahāreṇa_), like a mountain unmoved in an earthquake (_bhūmicale &#x27;calaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भूमिचले भूकम्पे ॥ १३
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भूमिचले भूकम्पे ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -695,6 +795,11 @@ Thus struck by him, the mighty Hanuma the monkey-chief clenched his fist forcibl
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Struck thus by him, Hanumān, the foremost of leapers (_plavagottamaḥ_) and of surpassingly mighty strength, clenched his fist (_muṣṭiṃ saṃvartayāmāsa_) with all his might.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संवर्तयामास । चकारेत्यर्थः ॥ १५-१८ ॥
 </details>
 </details>
 
@@ -790,6 +895,19 @@ out, as a black cloud streaked suddenly with fierce lightning.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon Nikumbha&#x27;s armor (_varma_) split open and blood gushed forth; produced by that fist, [a flash] sprang up like lightning (_vidyud iva_) flaring within a cloud.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदृच्छया दैवाधीनतः । कदाचिद्भूभ्यां पतितो लोहिताङ्गो भौम इव पपात ।  
+९१ ॥ मुष्टिनोरसि भग्नस्य पवतः कुम्भस्य रूपं रुद्रेणाभिपन्नस्याभिभूतस्य गवां पतेः सूर्यस्येव ।  
+९३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे षट्सप्ततितमः सर्गः ।  
+७६ ॥ निकुम्भ इति ।  
+१० ॥ तस्य हनूमतः ।
+
+नैरृतो रावणः । परिमूर्च्छितो व्याप्तः ।
+
+बलाध्यक्षं रावणबलाध्यक्षम् । त्वरात्त्वरया ।
 </details>
 </details>
 
@@ -889,6 +1007,16 @@ from the ranks of demons.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the dwellers of Laṅkā (_laṅkānivāsinaḥ_) raised a terrible shout in battle upon seeing mighty Hanumān lifted up (_udyatam_) by Nikumbha.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रथमावह । युद्धभूमिं प्रापयेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भीमं विचुक्रुशुः । हनुमद्ग्रहणहर्षादिति भावः । उद्यतं गृहीतम् ॥ १९ – २० ॥
 </details>
 </details>
 
@@ -999,6 +1127,26 @@ ground and treated him with blows.
 
 Freeing himself (_ātmānaṃ mokṣayitvā_), Hanumān, the offspring of Marut, sprang down upon the ground (_kṣitāv abhyavapadyata_) and swiftly pounded Nikumbha.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मम पुरस्तान्ममा-
+
+१७ ॥ भीमं विचुकुशुः । कपीनां भयंकरं यथा भवति तथेत्यर्थः । उद्यतं गृहीतम् ।  
+१८ ॥ तथा ह्रियमाणोऽपि कुम्भकर्णेन सुग्रीववद्ध्रियमाणोऽपि ।  
+१९ ॥ क्षितावभ्यवपद्यत भूमावाप्लुतो बभूव ।  
+२० ॥ निक्षिप्य । भूमाविति शेषः । अस्योरसि भूमिपतितस्योरसि ।  
+२१ ॥ शिरोधरां परिवृत्य पशोरिवाघूर्ण्य ।  
+२२ ॥ निनदति निकुम्भे सादिते सति राक्षसेन्द्रसूनोः खरसुतो मकराक्षः । अनेन वक्ष्यमाणोपक्षेपः ।  
+२३ ॥ उक्तार्थस्यैव विवरणम् । व्यपेते व्यपगते । एतदन्तं नवमीदिनयुद्धम् ।  
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीये आदिकाव्ये युद्धकाण्डे सप्तसप्ततितमः सर्गः ।  
+७७ ॥ निकुम्भमिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्षितावभ्यवपद्यत स्थितः ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1071,6 +1219,13 @@ head, while Nikumbha was horribly roaring.
 
 **22:** Seizing his neck (_śirodharām_) with both arms and twisting it round (_parivṛtya_), he wrenched off the huge head of the dreadfully roaring demon.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निक्षिप्य भूमौ पातयित्वा । परमायत्तः अतिप्रयासयुक्तः । उत्पत्य ऊर्ध्वमुद्गत्य । उरसि वेगेन पपात ॥ २२ ॥
+
+बाहुभ्यां शिरोधरां परिगृह्य परिवर्त्य । शिर उत्पाटयामास ॥ २३–२५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1121,6 +1276,11 @@ terrific struggle between the enraged Rama and Makaraksha, son of Khara, a ruler
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 When roaring Nikumbha had been laid low by the son of the Wind-god in battle, a most terrible combat (_subhīmam yuddham_) arose between the son of Daśaratha [Rāma] and the son of the _rākṣasa_ lord [Khara&#x27;s son Makarākṣa], both fiercely incensed with wrath.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उत्तरसर्गद्वयार्थं संग्रहेण दर्शयति — अथेति ॥ विनदति निकुम्भे पवनसुतेन सादिते सति । दशरथसुतराक्षसेन्द्रसून्वोः । राममकराक्षयोः । युद्धं बभूव । पुष्पिता प्रावृत्तं । उत्तरत्र भुजङ्गप्रयातम् ॥ २६ ॥
 </details>
 </details>
 
@@ -1198,6 +1358,11 @@ the army of demons.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 When Nikumbha&#x27;s life-breath had departed (_vyapete tu jīve_), the monkeys roared in joy and the quarters echoed (_diśaḥ sasvanuś ca_); the earth seemed to quake, the sky seemed to fall, and terror entered the host of the _rākṣasas_.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दिशः सस्वनुः प्रतिध्वनिं चक्रुः । पफालेव पुस्फोटेव । बलं कर्म । भयं कर्तृ ॥ २७ ॥
 </details>
 </details>
 

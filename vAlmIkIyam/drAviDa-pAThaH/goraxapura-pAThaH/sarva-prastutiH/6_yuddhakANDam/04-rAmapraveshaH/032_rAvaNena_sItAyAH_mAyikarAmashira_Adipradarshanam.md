@@ -47,6 +47,26 @@ Recognizing Rāma's eyes, hair, crest-jewel, and bow, and recalling Hanūmān's 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Again her eyes with tears o'erflowed. She gazed upon the head he showed.
+
+Gazed on the bow so famed of yore, 
+The glorious bow which Ráma bore.
+
+She gazed upon his cheek and brows, 
+The eyes of her beloved spouse;
+
+His lips, the lustre of his hair, 
+The priceless gem that glittered there.
+
+The features of her Lord she knew, 
+And, pierced with anguish at the view,
+
+She lifted up her voice and cried: 
+"Kaikey, are thou satisfied?'
+</details>
+
 <details><summary>मूलम्</summary>
 
 सा सीता तच्छिरो दृष्ट्वा तच्च कार्मुकमुत्तमम् ।  
@@ -111,6 +131,15 @@ abused Kaikeyi who was the originator of the present calamity (as follows):
 
 **3:** recognizing [him] by all these tokens of identity (_abhijñānaiḥ_), Sītā, stricken with sore grief (_su-duḥkhitā_) and crying out like a female osprey (_kurarī yathā_), reproached (_vijagarhe_) Kaikeyī right there:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ सीताप्रलापो द्वात्रिंशे–सा सीतेत्यादिश्लोकत्रयमेकं वाक्यम् ॥ हनुमता पूर्वं कथितं । सुग्रीवप्रतिसंसर्ग रामस्य सुग्रीवप्रतिसंबन्धं । रावणमुखाच्छ्रुत्वेतिशेषः । यद्वा दृष्ट्वा ज्ञात्वेत्यर्थः । ज्ञानं च सुग्रीवप्रतिसंबन्धस्य स्मरणं । अन्यत्र साक्षात्कारः ॥ १ ॥
+
+नयने इति द्वितीया । भर्तुः सदृशं । भर्तुर्मुखसदृशमित्यर्थः । इदं नयनादावण्यन्वेति । केशान्तदेशं ललाटम् ॥ २ ॥
+
+अभिज्ञानैः चिह्नैः । प्रज्ञानं चाप्यभिज्ञानं इत्यमरः । अभिज्ञाय तदेव शिर इति प्रत्यभिज्ञायेत्यर्थः । अत्र रामविषये ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -120,6 +149,15 @@ abused Kaikeyi who was the originator of the present calamity (as follows):
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now all thy longings are fulfilled; 
+The joy of Rughu's race is killed,
+
+And ruined is the ancient line, 
+Destroyer, by that hand of thine.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -163,6 +201,11 @@ been slain. The entire race has been destroyed by a woman of squabbling nature.
 
 “Be fulfilled in your desire (_sa-kāmā bhava_), O Kaikeyī! Slain is this delighter of the dynasty (_kula-nandanaḥ_); the entire royal line has been uprooted (_utsāditam_) by you, who delight in strife (_kalaha-śīlayā_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हे कैकेयि सकामा भव । संपूर्णकामाभवेत्यर्थः । कः काम इत्यत्राह —हत इति । कलहशीलया कलहस्वभावया । कलहप्रयोजनयेतियावत् । त्वया सर्वं कुलं रघुवंशः । उत्सादितं भवति । तथा कुलनन्दनोयं रामो हतः । प्रव्राजनव्याजेन रामहननमेव त्वया संकल्पितं तदिदानीं विपरीतफलं ते जातं । कुलतन्तुभूतरामहननेन तदेकपराः सर्वे भरतादयो हता एव । कलह एव ते प्रयोजनं फलितमितिभावः ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -172,6 +215,12 @@ been slain. The entire race has been destroyed by a woman of squabbling nature.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ah, what offense, O cruel dame, 
+What fault in Ráma couldst thou blame,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -215,6 +264,27 @@ along with me. What harm has he done to you?"
 
 What offense (_vipriyam_), pray, was ever done to Kaikeyī by the noble (_āryeṇa_) Rāma, that he was banished (_pravrājitaḥ_) to the forest together with me after being given garments of bark (_cīra-vasanam_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्षसैरासाद्य प्राप्य च्छिन्नः ।  
+३२ ॥ जघन्यतोऽनुद्रुता इत्यन्वयः ।  
+३६ ॥ राक्षसीं सीतासमीपवर्तिनीम् ।  
+४१ ॥ शिरस्तत्प्रियदर्शनम् । रामशिरोवत्प्रियदर्शनमित्यर्थः । अन्तरधीयतापागच्छत् । स्त्रीगोष्ठ्यां स्थातुमयुक्तत्वादियेति भावः ।  
+४२ ॥ चिक्षेपाचकर्ष ।  
+४४ ॥ सविद्युज्जिह्वेनेति च्छन्दोवशात्तकारलोपः । विनिकीर्यमाणः । विकिरन्नित्यर्थः ।  
+४५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे एकत्रिंशः सर्गः ।  
+३१ ॥ सेति । हनूमताख्यातं सुग्रीवप्रतिसंसर्गं सुग्रीवरामसंबन्धं रावणकल्पितवानरवधस्योपपादकम् । स्मृत्वेति शेषः ।  
+१ ॥ भर्तृसदृशमिति विभक्तिविपरिणामेन सर्वत्रान्वेति । केशान्तदेशं ललाटम् । तं केशान्तवर्तिनम् ।  
+२ ॥ अभिज्ञानैर्लक्षणैः ।  
+४ ॥ आर्येण रामेणेत्यन्वयः । चीरवसनं दत्त्वा मया सह प्रव्राजित इत्यन्वयः ।  
+७ ॥ वीरव्रतं
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हेत्वन्तराभावादिदमेव रामवनप्रव्राजने हेतुरित्याह-आर्येणेति ॥ आर्येण सर्वप्रियकारिणेत्यर्थः । यत् येन कारणेन । मया सह चीरवसनो रामः प्रस्थापितः तादृशं विप्रियं किं कृतम् ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -224,6 +294,15 @@ What offense (_vipriyam_), pray, was ever done to Kaikeyī by the noble (_ārye�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To drive him clad in hermit dress 
+With Sitá to the wilderness?'
+
+Great trembling seized her frame, and she 
+Fell like a stricken plantain tree.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -268,6 +347,11 @@ ground like a plantain tree that was cut off.
 
 Having spoken thus, the pitiable (_tapasvinī_) Vaidehī, trembling all over (_vepamānā_), fell to the earth (_jagāma jagatīm_), young girl (_bālā_) that she was, like a severed plantain tree (_chinnā tu kadalī yathā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तपस्विनी शोचनीया । जगतीं भूमिं । जगाम । मूच्छितेत्यर्थः । बाला मृदुबुद्धिरित्यर्थः ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -285,6 +369,15 @@ Reviving from her swoon and drawing near the phantom head, Sītā laments her wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As **** the ********* lays at length 
+Slowly regaining sense and strength,
+
+On the dear head she ******** her eye 
+And cried with very bitter cry:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -331,6 +424,11 @@ near that illusory head and lamented as follows:
 
 Regaining her breath (_samāśvasya_) after a moment and recovering consciousness (_cetanām_), that large-eyed lady (_āyatekṣaṇā_) drew near (_samupāsthāya_) that head and lamented aloud:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समाश्वास्य उच्छ्रासं प्राप्य । चेतनांज्ञानं । आयतेक्षणा अश्रुमिश्रत्वेन शिरोवलोकनार्थं विस्तृतविलोचनेत्यर्थः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -340,6 +438,12 @@ Regaining her breath (_samāśvasya_) after a moment and recovering consciousnes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Ah, when thy cold dead cheek I view, 
+My hero, I am murdered too.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -383,6 +487,11 @@ have become a witness to your last fate. I have been made a widow."
 
 “Alas, I am undone (_hatāsmi_), O mighty-armed one, faithful to the warrior&#x27;s vow (_vīra-vratam anuvrata_)! I have come to see this final state (_paścimāvasthām_) of yours, made a widow (_vidhavā kṛtā_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वीरव्रतं शत्रुमहत्वा न निवर्तिष्य इति संकल्पं । अनुव्रत अनुप्राप्त । गतास्मि दृष्टवत्यस्मि । गत्यर्था ज्ञानार्थाः इति न्यायात् । अतो विधवा कृता ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -392,6 +501,15 @@ have become a witness to your last fate. I have been made a widow."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then first a faithful woman's eyes 
+See sorrow, when her husband dies.
+
+When thou, my lord, wast nigh to save, 
+Some stealthy hand thy death wound gave.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -434,6 +552,11 @@ good conduct, have preceded me in death."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 A husband&#x27;s dying first (_prathamaṃ maraṇam_) is declared to be a wife&#x27;s demerit (_nāryā vaiguṇyam_); yet you of virtuous conduct (_su-vṛttaḥ_) have passed away (_saṃvṛttaḥ_) before me, who have lived virtuously (_sādhu-vṛttāyāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रथमं भर्तुर्मरणं भार्यादोषनिमित्तकं भवति तत्त्वत्र न पश्यामीत्याह – प्रथममिति ॥ प्रथमं भर्तुर्मरणं नार्या वैगुण्यं वैगुण्यहेतुकं । सुवृत्तस्त्वं साधुवृत्ताया ममाग्रतः संवृत्तः मृतः । कथमिदं संगच्छत इति भावः । अस्मिन्पक्षे न सुवृत्तपदस्वारस्यं । यद्वा भवन्मरणस्य मद्दोष एव हेतुरित्याह- प्रथममिति । विगुण एव वैगुण्यं । स्वार्थे ष्यञ् । प्रथमं भर्तृमरणं भार्यादोषनिमित्तकमिति सुप्रसिद्धं । अतो हे सुवृत्त साधुवृत्त । साधुवृत्तायाः सम्यग्जीवनवत्याः । ममाप्रतस्त्वं मृतोसि । मद्वैगुण्यहेतुकं त्वन्मरणमितिभावः । सुवृत्तेत्यनेन त्वद्वैगुण्यहेतुकं न भवतीति ज्ञापितम् ॥ ९ ॥
 </details>
 </details>
 
@@ -487,6 +610,16 @@ in an ocean of grief, have been killed by the enemies"
 
 And you who strove (_udyataḥ_) to rescue me, who had fallen into great misery (_mahad duḥkham_) and sunk in an ocean of grief (_śoka-sāgare_)—even you have been struck down (_vinipātitaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महद्दुःखं प्रपन्नाया मम मरणमेव वरमिति शेषः । हि यतो यस्त्वं मां त्रातुमुद्यतः सोऽपि त्वं विनिपातितः । राक्षसैरिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वस्य वैगुण्यसद्भावे निदर्शनमाह-दुःखादिति ॥ दुःखाहुः खं अत्यन्तदुःखं । प्रपन्नायाः वन प्रस्थानं प्रथमं दुःखं तस्मादपिदुःखं रावणेनापहरणं तत् प्राप्तायाइत्यर्थः । संप्रति भर्तृमरणेन शोकसागरे निमग्नायाः । इयं च षष्ठी यस्य च भावेन भावलक्षणम् इत्यस्मिन्नर्थे । शोकसागरे मग्नायाः शोकसागरे मग्नायां मयि । दुःखाहुःखं प्रपन्नायाः प्रपन्नायां सत्यां । यो मां त्रातुमुद्यतः स त्वमपि विनिपातित इति संबन्धः ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -539,6 +672,16 @@ a son and resembles a cow that has lost its calf."
 
 By you her son, O Rāghava, my mother-in-law Kausalyā, so tender toward her child (_vatsalā_), has been rendered childless (_vivatsā_), like a cow bereft of her calf (_vatseneva yathā dhenuḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सा वत्सला मम श्वश्रूस्त्वया पुत्रेण राक्षसहतेन वत्सला धेनुरिव विवत्सा कृता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं ममैवदुःखं मातुश्चेत्याह—सेति ॥ सा मम श्वश्रूः कौसल्या वत्सला धेनुर्यथा धेनुरिव । त्वया हतेन पुत्रेण वत्सेनेव विवत्सा कृता ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -548,6 +691,15 @@ By you her son, O Rāghava, my mother-in-law Kausalyā, so tender toward her chi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thou art not dead: rise, hero, rise; 
+Long life was thine, as spake the wise
+
+Whose words, I ween, are ever true, 
+For faith lies open to their view.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -593,6 +745,16 @@ Their words are wrong. You are short lived."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 A long life (_dīrgham āyuḥ_) was foretold (_uddiṣṭam_) for you even by the astrologers (_daivajñaiḥ_), O Rāghava; false (_anṛtam_) was their word, for you are short-lived (_alpāyur asi_), O Rāghava!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दैवज्ञैः । वसिष्ठादिभिरिति शेषः । यतोऽल्पायुरसि, अतस्तेषां वचनं मिथ्या ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यैः ब्राह्मणैः । दीर्घमा युरित्यादिष्टं उपदिष्टं । तेषां वचनमनृतमासीत् । अनृतत्वे हेतुमाह-अल्पायुरसीति । अचिन्त्यपराक्रमेत्यनेन ते पराक्रमं दृष्ट्वा तैरुक्तं नतु शास्त्रं दृष्ट्वेति गम्यते ॥ १२ ॥
 </details>
 </details>
 
@@ -654,6 +816,16 @@ Time the master of all beings has brought you to an end."
 
 “Or else wisdom (_prajñā_) perishes even for one who is wise (_prājñasyāpi sataḥ_) like you, since Time (_kālaḥ_), which is the origin (_prabhavaḥ_) of all beings, brings every creature to maturity (_pacaty enam_) in just that way!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथवेति । अथेति प्रश्ने । प्राज्ञस्य सतस्तवापि प्रज्ञा नश्यत्यथ नाशं प्राप्ता किम् । येन प्रज्ञादौर्बल्यात्सुतः । अरिवशं प्राप्त इति शेषः । वा अथवा । हि यतः कालो भूतानां प्रभवः प्रभवाय हेतुस्तस्मादद्यमेनं प्राणिनं तथा पचति तत्तत्कर्मफलं प्रापयति । काल ईश्वरः, अतः प्राज्ञोऽपि त्वमप्राज्ञो जात इति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथवा तेषामनृतवादित्वं नास्त्येव किंतु तवैवभाग्यविपर्यासात्तेषामपिप्रज्ञानष्टेति पक्षान्तरमवलम्बते—अथवेति ॥ प्रभवत्यस्मादिति प्रभवः । भूतानां कारणभूतः । अयं कालः परमात्मा । यथा येन प्रकारेण । एनं पचनविषयभूतं । पचति पक्वकमागणं करोति । तथा प्राज्ञस्य भविष्यदर्थवेदिनोपि । सतः सत्पुरुषस्य । प्रज्ञा । तव त्वयि विषये । नश्यति नष्टेत्यर्थः । यद्वा पूर्वमचिन्त्यपराक्रमेति तव कथं विपत्तिरित्यभिप्रायेण संबोधितं । तत्र पक्षान्तरमाह— अथवेति ॥ एनं रामं । येन प्रकारेण कालः पचति । तथास्य प्राज्ञस्यापि प्रज्ञा नश्यति । अतो विपत्तिरियमिति भावः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -705,6 +877,16 @@ death? You, who knew the science of expediency, were indeed skilled in warding o
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Why have you met with an unforeseen death (_adṛṣṭaṃ mṛtyum āpannaḥ_), you who know the science of policy (_naya-śāstra-vit_), who know the remedies for calamities (_vyasanānām upāya-jñaḥ_) and are skilled in averting them (_kuśalo varjane_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हि यतस्त्वं व्यसनानां वर्जन उपायज्ञस्तदनुष्ठाने कुशलश्चासि । तस्मात्कस्माद्धेतोरदृष्टं पूर्वमज्ञातं मृत्युमापन्नः । अत्र हेतुं न पश्यामीति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हि यस्माद्व्यसनानां वर्जने प्रतिरोधे । कुशलोसि । अतः अदृष्टं अचिन्तितं सौप्तिकत्वेनादृष्टं वा मृत्युं । कस्मादापन्नः कथमापन्नोसीत्यर्थः ॥ १४ ॥
 </details>
 </details>
 
@@ -761,6 +943,16 @@ terrible thus has encircled you, embezzled you and snatched you away from me."
 
 Thus, O lotus-eyed one (_kamala-locana_), have you been forcibly torn away (_ācchidya_) and carried off after being closely embraced (_sampariṣvajya_) by the fierce, utterly ruthless Night of Doom (_kāla-rātryā_)—which was none other than my own self!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मया कालरात्र्येत्यन्वयः । रौद्रत्वादि विशिष्टया मया कालरात्र्या संपरिष्वज्याच्छिद्य बलात्कृत्य तथा त्वं हृतो यथा नष्ट इति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रौद्रया क्रूरया । कालरात्र्या यस्यां रात्रौ समुद्रतीरे निविष्टोसि तया रात्र्या । संपरिष्वज्य । मम मत्तः । आच्छिद्य अपहृत्य । तथा हृतोसीति संबन्धः । यद्वा मयेति पाठः । रौद्रया अतिनृशंसया । अत्यन्तनिर्दयया कालरात्र्या कर्त्र्या मया करणभूतया । संपरिष्वज्य आच्छिद्य बलात्कृत्य । तथा हृत इति । कालरात्रिर्नाम सर्वभूतापहारिणी काचन शक्तिः । यद्वा मया कालरात्र्येति व्यस्तरूपकं । संपरिष्वज्य त्वमाच्छिद्य बलाद्धृतोसीति । घोरवैधव्यलक्षणयुक्तत्वेन क्रूराया मे परिष्वङ्ग एव तेऽन्तहेतुरासीदित्यर्थः । शिरश्छेदारलीलत्वेन तथेत्युक्तं । कमललोचनेति हेतुगर्भ । कमललोचनत्वात् त्वं कालरात्र्या हृतोसि । परिकरानुप्राणितरूपकालङ्कारः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -770,6 +962,15 @@ Thus, O lotus-eyed one (_kamala-locana_), have you been forcibly torn away (_āc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ah lord, and shall thy head recline 
+On earth's cold breast, forsaking mine,
+
+Counting her chill lap dearer far 
+Than I and my caresses are?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -813,6 +1014,16 @@ embracing the earth as your beloved"
 
 Here you lie (_iha śeṣe_), O mighty-armed bull among men (_puruṣarṣabha_), forsaking pitiable me (_māṃ vihāya tapasvinīm_) and embracing the earth (_pṛthivīm_) as though she were a beloved woman (_priyām iva yathā nārīm_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मां विहाय प्रियां नारीमिव पृथिवीमालिङ्ग्य शेषे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तपस्विनीं शोचनीयां । प्रियां मत्तः प्रियां । पुरुषर्षभेत्यनेन दक्षिणस्य शठत्वमनुचितमिति द्योत्यते ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -822,6 +1033,15 @@ Here you lie (_iha śeṣe_), O mighty-armed bull among men (_puruṣarṣabha_)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ah, is it thus these eyes behold 
+Thy famous bow adorned with gold,
+
+Whereon of yore I loved to bind 
+Sweet garlands that my bands had twined?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -859,6 +1079,16 @@ diligently by you with sandal paste and wreath of flowers."
 
 This bow of yours, adorned with gold (_kāñcana-bhūṣitam_) and ever dear to me (_mat-priyam_), O hero, was constantly worshiped (_arcitam satatam_) by me with effort using fragrant pastes and garlands (_gandha-mālyaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मया सह तव त्वयार्चितं मत्प्रियं ते धनुरिदमेतादृशम् । जातमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मया सह । तव त्वया । यदर्चितं तत्ते धनुः इदं एतादृशं जातमित्यर्थः ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -868,6 +1098,26 @@ This bow of yours, adorned with gold (_kāñcana-bhūṣitam_) and ever dear to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And hast thou sought in heaven a place 
+Amid the founders of thy race,
+
+Where in the home deserved so well 
+Thy sires and Das'aratha dwell?
+
+Or dost thou shine a brighter star 
+In skies where blest immortals are,
+
+Forsaking in thy lofty scorn 
+The race wherein thy sires were born?
+
+Turn to my gaze. O turn thine eye: 
+Why are thy cold lips silent, why?
+
+When first we met as youth and maid.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -910,6 +1160,16 @@ law Dasaratha as well as all the multitude of manes."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Surely (_nūnam_), O sinless one (_anagha_), you are now reunited in heaven (_svarge samāgataḥ_) with your father Daśaratha, my father-in-law (_śvaśureṇa mama_), together with all your forefathers (_pitṛbhiḥ sārdham_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वैः पितृभिः सार्धं स्थितेन दशरथेन स्वर्गे त्वं समागत इत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वैः पितृभिः सार्धं स्थितेन दशरथेन । समागत इति संबन्धः ॥ १८ ॥
 </details>
 </details>
 
@@ -974,6 +1234,16 @@ great act, which illuminated the heaven like a luminary."
 
 “Do you now look indifferently (_samupekṣase_) upon your own sacred dynasty of royal sages (_puṇyaṃ rājarṣi-vaṃśam_), which has become a constellation in the sky (_divi nakṣatra-bhūtam_) and was established by mighty deeds (_mahat-karma-kṛtam_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिवि नक्षत्रभूतम् । त्रिशङ्कोस्तथात्वाच्छत्रिन्यायेन वंशस्य तथात्वम् । महता पितृवचःपालनारूपेण कर्मणा कृतम् । तथा पुण्यमासाद्यात्मनः प्रियं पुण्यं राजर्षिवंशं समुपेक्षसे त्यक्त्वा गच्छसि । एतदन्याय्यमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महत्कर्मकृतां महाकर्मकृतां । आत्वाभाव आर्षः । प्रियं कर्मफलत्वेन काङ्क्षणीयं । पुण्यं आत्मनो राजर्षिवंशं इक्ष्वाकुप्रमुखं । दिवि नक्षत्रभूतः विमानस्थः सन् समवेक्षसे पश्यसि ॥ १९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -983,6 +1253,11 @@ great act, which illuminated the heaven like a luminary."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When in thy hand my hand was laid,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1030,6 +1305,11 @@ together since the time of obtaining me as a girl by you as a boy."
 
 Why do you not look at me (_kiṃ māṃ na prekṣase_), O king, or why do you not answer me (_na pratibhāṣase_)—me, your wife and constant companion (_saha-cāriṇīm_), a young girl won by you in youth (_bālāṃ bālena samprāptām_)?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बालां बाल्येन संप्राप्तां । बाल्य एव त्वयोढामित्यर्थः । भार्या सदा भर्तुं योग्यां । मां एतादृशावस्थामा पन्नां सहचारिणीं । मां किं न प्रेक्षसे किं न प्रतिभाषस इति संबन्धः ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1039,6 +1319,15 @@ Why do you not look at me (_kiṃ māṃ na prekṣase_), O king, or why do you 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thy promise was thy steps should be 
+Through life in duty's path with me.
+
+Remember, faithful still, thy vow, 
+And take me with thee even now.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1082,6 +1371,20 @@ righteous conduct with you' Take me also with you, wretched as I Am."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Remember, pray (_smara tan nāma_), O Kākutstha, what was promised by you when clasping my hand (_gṛhṇatā pāṇim_)—‘I shall walk with you (_cariṣyāmīti_)’—and lead away (_naya_) even me, stricken with sorrow!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुदृढं पितृवाक्यपालनव्रतम् । ते तव नाशादिमां पश्चिमावस्थां गतास्मि । तामवस्थामाह-विधवा कृतेति ।  
+८ ॥ नार्या भर्तुर्मरणं प्रथमं वैगुण्यं मुख्योऽनर्थः । यत्तु-भर्तुः प्रथमं मरणं नार्या वैगुण्यं दुश्चरित्रमूलमित्यर्थस्तन्न, एवं हि सर्वविधवानामसतीत्वापत्तेः । संवृत्तोऽतीतः ।  
+२० ॥ पाणिं गृह्णता त्वया ‘त्वया सह चरिष्यामि धर्मादिकम्ऽ इति यत्संश्रुतं प्रतिज्ञातं तत्स्मर । अतो दुःखितां मामपि नय ।  
+२२ ॥ कल्याणेर्मङ्गलै रुचिरं यत्त्वच्छरीरं तदेतावत्कालपर्यन्तं मयैव परिष्वक्तं तत्तव शरीरमद्य क्रव्यादै-  
+अग्निहोत्रेण वैतानाग्निना संस्कारं केन हेतुना न लप्स्यसे न लभसे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मम पाणि गृह्णता त्वया चरिष्यामि सहचरिष्यामीति यत् संश्रुतं प्रतिज्ञातं । तत् स्मर । स्मृत्वा मामपि त्वत्समीपं नय ॥ २१ ॥
 </details>
 </details>
 
@@ -1136,6 +1439,11 @@ the miserable woman, why have you gone to the other world from this world?"
 
 Why have you gone (_gataḥ_) from this world to yonder world (_asmāl lokād amuṃ lokam_), O foremost of those who walk the path (_gatimatāṃ vara_), forsaking me (_mām apahāya_) and leaving me behind in grief?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्यक्त्वा त्वां विहाय । दुःखितां मामपि प्रेयसीमपि मां । अपहाय अस्माल्लोकात् अमुं लोकं परलोकं । कस्माद्धेतोः गतोसि ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1145,6 +1453,15 @@ Why have you gone (_gataḥ_) from this world to yonder world (_asmāl lokād am
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Is that broad bosom where I hung, 
+That neck to which I fondly clung,
+
+Where flowery garlands breathed their scent 
+By hungry dogs and vultures rent?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1191,6 +1508,11 @@ about by wild beasts."
 
 That comely frame (_ruciraṃ gātram_) of yours, honored with auspicious rites (_kalyāṇaiḥ_) and embraced by me alone (_mayaiva tu pariṣvaktam_)—surely that body of yours is now being dragged about (_viparikṛṣyate_) by carrion-eaters (_kravyādaiḥ_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यदित्यर्थे यत्तदित्यपि प्रयुज्यते । कल्याणैः मङ्गलैः । शुभैश्चन्दनादिभिर्वा सुवर्णाभरणैर्वा । उचितं अभ्यस्तं । यत्तच्छरीरं मयैव परिष्वक्तं नान्यया । एतद्य क्रव्यादैः श्येनादिभिः । विपरिकृष्यते । अत्र मयैवेत्यनेन रामस्य दारान्तरं नास्तीति गम्यते ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1200,6 +1522,14 @@ That comely frame (_ruciraṃ gātram_) of yours, honored with auspicious rites 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Shall no funereal honours grace 
+The parted lord of Raghu's race,
+
+Whose bounty liberal fees bestowed. For whom the fires of worship glowed?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1245,6 +1575,11 @@ with abundant gifts?".
 
 Having sacrificed with Vedic rites headed by the Agniṣṭoma (_agniṣṭomādibhir yajñaiḥ_), accompanied by ample priestly gifts (_āpta-dakṣiṇaiḥ_), why then will you not obtain funeral consecration (_saṃskāraṃ na tu lapsyase_) with the sacred Agnihotra fire (_agnihotreṇa_)?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वनवासनिवृत्त्यनन्तरं त्वं । आप्तदक्षिणैः पर्याप्तदक्षिणैः । अग्निष्टोमादिभि यज्ञैः । इष्टवान् कृतदेवपूजनो भूत्वा । अग्निहोत्रेण यज्ञीयवह्निना । संस्कार केन हेतुना न लप्स्यसे । अत्र वनवासात्पूर्वमग्न्याधानाय भावात्तन्निवृत्त्यनन्तरं माधानाग्निष्टोमादिक मनुष्ठाय पञ्चात्क्रमप्राप्तायुरवसाने यज्ञीयाग्निभिः संस्कारं प्राप्तुं योग्यस्त्वं कथमेवं मध्ये मरणप्राप्तोसीतिभावः । अनेन वनवासात्पूर्वं रामेण यज्ञादिकं नानुष्ठितमिति सूच्यते । अयमर्थोऽयोध्याकाण्डे सम्यक्प्रतिपादितः ॥ २४ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1262,6 +1597,12 @@ Picturing Kausalyā's heartbreak when Lakṣmaṇa returns alone, Sītā blames 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Kaus'alyá wild with grief will see 
+One sole survivor of the three
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1304,6 +1645,16 @@ the three who attained exile."
 
 “Consumed by grief (_śoka-lālasā_), Kausalyā will behold (_pariprekṣyati_) Lakṣmaṇa returning alone (_ekam āgatam_) out of the three who entered upon forest exile (_pravrajyām upapannānām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रव्रज्यां प्रवासमुपपन्नानां त्रयाणामस्माकं मध्य एकं लक्ष्मणमित्यन्वयः । परिप्रेक्ष्यति । द्रक्ष्यतीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रव्रज्यां प्रवासं । व्रजयजोर्भावे क्यप् इति क्यप् । उपपन्नानां प्राप्तानां । त्रयाणां रामादीनां मध्ये एकं लक्ष्मणमागतं । शोकलालसा शोकमन्दा । कौसल्या परिप्रक्ष्यति ॥ २५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1313,6 +1664,18 @@ the three who attained exile."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who in their hermit garments went 
+To the dark woods in banishment.
+
+Then at her cry shall Lakshman tell 
+How, slain by night, the Vánars fell;
+
+How to thy side the giants crept, 
+And slew the hero as he slept.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1356,6 +1719,16 @@ of the army of your alley, by demons at night."
 
 And when she questions him (_tasyāḥ paripṛcchantyāḥ_), he will surely recount (_ākhyāsyate_) the slaughter of your allied army (_mitra-balasya_) and your own slaying by the rākṣasas at night.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मित्रबलस्य वानरबलस्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सः लक्ष्मणः । परिपृच्छन्त्यास्तस्याः ते मित्रबलस्य वधं तववधं चाख्यास्यते ॥ २६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1365,6 +1738,12 @@ And when she questions him (_tasyāḥ paripṛcchantyāḥ_), he will surely re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thy fate and mine the queen will know, 
+And broken-hearted die of woe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1409,6 +1788,16 @@ of ogres, she will be no more, as her heart will be broken."
 
 Learning that you were slain in sleep (_suptaṃ hatam_) and that I have passed into the house of the rākṣasas (_rakṣo-gṛhaṃ gatām_), she will cease to live (_na bhaviṣyati_), O Rāghava, with her heart rent asunder (_hṛdayenāvadīrṇena_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अवदीर्णेन विदीर्णेनोपलक्षिता सती नूनं न भविष्यति । म्रियेतेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुप्तं हतं सुप्तत्वदशायां हतमित्यर्थः । अवदीर्णेन भिन्नेन । हृदयेनोपलक्षिता सा नभविष्यति न जीविष्यति ॥ २७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1418,6 +1807,15 @@ Learning that you were slain in sleep (_suptaṃ hatam_) and that I have passed 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For my unworthy sake, for mine, 
+Ráma, the glory of his line,
+
+Who bridged his way across the main, 
+Is basely in a puddle slain;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1460,6 +1858,16 @@ ocean, for the cause of me, an unworthy woman."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 For the sake of ignoble me (_mama hetor anāryāyāḥ_), the sinless prince Rāma of mighty valor, having crossed the ocean (_sāgaram uttīrya_), has been slain in a mere cow&#x27;s hoofprint (_goṣpade hataḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सागरमुत्तीर्य गोष्पदे हतस्तल्लब्धनाशत्त्येति या लोकवार्ता तत्तुल्यमिदं जातमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनार्यायाः दुश्शीलायाः । मम हेतोः मन्निमित्तं । अनर्हः एतादृशसौप्तिक्रवधानर्हः । सागरमुत्तीर्य गोष्पदे हतः खरतरखरादीन्हत्वा क्षुद्रेण प्रहस्तेन हत इत्यर्थः ॥ २८ ॥
 </details>
 </details>
 
@@ -1512,6 +1920,16 @@ has eventually proved to be the cause for death of Rama, an honorable man."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Out of delusion (_mohāt_) was I, the defiler of my own lineage (_sva-kula-pāṃsanī_), wedded by Daśaratha&#x27;s son; the wife of my noble lord Rāma proved to be his very death (_mṛtyur ajāyata_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दाशरथेन दशरथपुत्रेण । अणार्षः । मृत्युरजायत मृत्युरूपा जाता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वकुलपांसनी स्वकुलदूषणी । अहं मोहात् अज्ञानात् । दाशरथेनोढास्मि । अतो रामस्य भार्यैव मृत्युरजायत ॥ २९ ॥
 </details>
 </details>
 
@@ -1570,6 +1988,16 @@ gift was refused by me (to an eligible person)."
 
 Surely in another birth (_anyāṃ jātim_) some supreme gift (_dānam uttamam_) was obstructed (_vāritam_) by me, since today I grieve here, though the wife of him who was a host and refuge to all (_sarvātither iha_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्यां जातिमम्यस्मिञ्जन्मन्युत्तमं दानं कन्यादानं गोभूहिरण्यादिदानं च वारितं न कृतम् । सर्वातिथेः सर्वातिथिप्रियस्येह काले देशे च ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मया अन्यां जातिं प्राप्य । यद्वा अन्यां जातिं अन्यस्मिञ्जन्मनि । उत्तमं दानं वारितं । कन्यादानं वारितमित्यर्थः । तत्र हेतुमाह — येति । सर्वे अतिथयो यस्य तस्य सर्वातिथेः । सर्वरक्षितुरित्यर्थः । सर्वातिथिपूजकस्येति वाऽर्थः । भार्यापि याहं इह जन्मनि अद्य भोगकाल एव शोचामि ॥ ३० ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1587,6 +2015,16 @@ Sītā begs Rāvaṇa to slay her upon Rāma's remains so she may follow her hus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And I, the graceless wife he wed, 
+Have brought this ruin on his head.
+
+Me, too, on him, O Rávan, slay:
+
+The wife beside her husband lay.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1631,6 +2069,11 @@ of Rama. Thus, you will perform an admirable and auspicious act."
 
 “Rightly (_sādhu_) have me slain (_ghātaya māṃ_) swiftly upon Rāma, O Rāvaṇa! Unite (_samānaya_) the husband with his wife, and perform this supreme benefaction (_kalyāṇam uttamam_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समानय योजय । उत्तमं कल्याणं पतिसंयोगरूपम् ॥ ३१-३४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1640,6 +2083,11 @@ of Rama. Thus, you will perform an admirable and auspicious act."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+By his dear body let me rest,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1829,6 +2277,11 @@ _____________
 
 The officers swiftly assemble the host and report to their battle-eager sovereign (समागतं बलं भर्तरि न्यवेदयँश्च, where **Govindarāja** glosses the locative _bhartari_ as भर्तरि विषये). Concluding the sarga, **Rāma Varmā** adds an overarching theological reflection: Sītā's grief-stricken lamentation over the illusory head serves to manifest her assumed human nature (अत्र सीताप्रलापः स्वस्य मानुषधर्मप्रकटनायेति बोध्यम्) within the divine play.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समानय योजय ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1838,6 +2291,12 @@ The officers swiftly assemble the host and report to their battle-eager sovereig
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Cheek close to cheek and breast to breast, 
+My happy eyes I then will close.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1881,6 +2340,11 @@ with grief and lamented as aforesaid.
 
 Thus, tormented by sorrow (_duḥkha-saṃtaptā_), the large-eyed daughter of Janaka lamented aloud, gazing upon her husband&#x27;s head and bow (_bhartuḥ śiro dhanuś caiva_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शिरः धनुश्च । तत्र पुरोदेशे ॥ ३५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1890,6 +2354,17 @@ Thus, tormented by sorrow (_duḥkha-saṃtaptā_), the large-eyed daughter of J
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And follow whither Ráma goes.' Thus cried the miserable dame;
+
+When to the king a warder came, 
+Before the giant monarch bowed
+
+And said that, followed by a crowd 
+Of counsellors and lords of state,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1932,6 +2407,16 @@ with his joined palms in salutation (and cried as follows):
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 While Sītā was wailing thus (_evaṃ lālapyamānāyāṃ sītāyām_), a rākṣasa stationed in the guard (_anīkasthaḥ_) approached (_abhicakrāma_) his lord there with folded hands (_kṛtāñjaliḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्राशोकवनिकायां राक्षसः प्रहस्तप्रेषितोऽनीकस्थो द्वाररक्षी राक्षसो भर्तारं स्वामिनमभिचक्रामाभिक्रम्य ऽआर्यपुत्र, विजयस्वऽ इति प्रसाद्याभिवाद्य च कृताञ्जलिः सन्मुपस्थितः । आर्यपुत्रशब्दो यद्यपि स्त्रीभिर्भर्तरि प्रयुज्यते प्रायेण, तथापि पूजामात्रे सामान्यतः प्रयोगोऽपि बोध्यः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लालप्यमानायां प्रलपन्त्यां । भर्तारं रावणं । अनीकस्थः द्वाररक्षी । ननुं लौकिकीषु काचिदिव सीता भर्तृशिरस्साक्षात्कारेपि चिरं रुदित्वा विलप्य कथं जीवितं धारयति स्म । उच्यते । अनयोर्दिव्यदम्पत्योः परस्परसत्तैव जीवितधारणे निमित्तं नतु ज्ञानाज्ञाने । अतो भर्तुर्जीवितवैकल्याभावात्सा जीवति स्म ॥ ३६ ॥
 </details>
 </details>
 
@@ -1985,6 +2470,11 @@ his pleasure and informed that Prahasta the army chief had come.
 
 Having bowed in salutation (_abhivādya_) with the words, “Be victorious, O noble prince (_vijayasyāryaputreti_)!” and having propitiated (_prasādya_) him, he announced that the army commander Prahasta (_prahastaṃ vāhinī-patim_) had arrived.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनुप्राप्तं द्वारीति शेषः ॥ ३७ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2002,6 +2492,12 @@ Summoned by Prahasta's urgent message, Rāvaṇa leaves the Aśoka grove to conf
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Prahasta stood before the gate, 
+And, sent by some engrossing care,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2052,6 +2548,11 @@ you."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Craved audience of his master there.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] नूनमस्ति महाराज राजभावात् क्षमान्वित ।  
@@ -2094,6 +2595,11 @@ Please accord them your audience now."
 
 Surely, O great king endowed with forbearance (_kṣamānvita_), by reason of statecraft (_rāja-bhāvāt_) there is some urgent matter (_ātyayikaṃ kāryam_); grant them an audience (_teṣāṃ tvaṃ darśanaṃ kuru_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नन्वनवसरे कथं प्रस्थापितवांस्तत्राह - नूनमिति । राजभावाद्रराजकार्याभिप्रायज्ञानाद्धेतोरनवसरप्राप्तावपि क्षमान्वितमहाराज, नूनं निश्चितमात्ययिकमत्यावश्यकं किंचित्कार्यमस्ति, तस्मादागत्य तेषां त्वं दर्शनं कुरु । ऽक्षमान्वितऽ इति पाङ्कः पाठः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2103,6 +2609,16 @@ Surely, O great king endowed with forbearance (_kṣamānvita_), by reason of st
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The anxious tyrant left his seat
+
+And hastened forth the chief to meet: 
+Then summoning his nobles all,
+
+Took counsel in his regal hall. When Lanká's lord had left the queen,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2145,6 +2661,11 @@ bestowed audience to his ministers.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing this report delivered by the rākṣasa (_rākṣasa-prativeditam_), the ten-necked one left the Aśoka grove (_aśoka-vanikāṃ tyaktvā_) and went to meet his counselors (_mantriṇāṃ darśanaṃ yayau_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्त्रिणां दर्शनम् । उद्दिश्येति शेषः ।
 </details>
 </details>
 
@@ -2200,6 +2721,11 @@ Rama's forces.
 
 And having deliberated (_samarthyaiva_) with his counselors upon all that he had to do (_sarvaṃ kṛtyam ātmanaḥ_), he entered the assembly hall (_sabhāṃ praviśya_) and ordained his measures (_vidadhe_), having ascertained Rāma&#x27;s valor (_viditvā rāma-vikramam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वं समर्थ्यैव गत्वा । दुष्टमन्त्रिभिरेकान्ते सर्वं कृत्यं विचार्येत्यर्थः । सभां प्रविश्य विदधे । एकान्ते कृतमन्त्रोचितव्यापारमिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2209,6 +2735,11 @@ And having deliberated (_samarthyaiva_) with his counselors upon all that he had
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The head and bow no more were seen.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2253,6 +2784,11 @@ Soon after the departure of Ravana, the illusory head and bow had vanished.
 
 Meanwhile, immediately upon Rāvaṇa&#x27;s departure (_rāvaṇasyaiva niryāṇa-samanantaram_), that head and that excellent bow vanished out of sight (_antardhānaṃ jagāma_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निर्याणसमनन्तरमेवेति योजना । मायामयत्वादिति भावः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2270,6 +2806,11 @@ Determining his strategy against Rāma, Rāvaṇa commands his generals to muste
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The giant king his nobles eyed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2312,6 +2853,11 @@ on the measures he would adopt against Rama.
 
 Then the lord of the rākṣasas, together with those ministers of terrible valor (_bhīma-vikramaiḥ_), determined (_samarthayāmāsa_) the settled course of action regarding Rāma (_rāma-kārya-viniścayam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रामकार्यविनिश्चयं रामविषयं स्वकर्तव्यनिश्चयम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2321,6 +2867,12 @@ Then the lord of the rākṣasas, together with those ministers of terrible valo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, terrible as Yama, cried: 
+'O faithful lords, the time is come:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2374,6 +2926,13 @@ Like Time himself (_kāla-sadṛśam_), Rāvaṇa, sovereign of the rākṣasas,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Gather our hosts with beat of drum. Nigh to the town our foeman draws:
+
+Be prudent, nor reveal the cause.' The nobles listened and obeyed:
+</details>
+
 <details><summary>मूलम्</summary>
 
 शीघ्रं भेरीनिनादेन स्फुटं कोणाहतेन मे ।  
@@ -2416,6 +2975,11 @@ Do not tell them the reason for which I am calling."
 
 “Quickly muster (_samānayadhvam_) my armies through the resounding roll of war-drums (_bherī-ninādena_) struck clearly with the drumstick (_sphuṭaṃ koṇāhatena_); and no reason is to be stated (_vaktavyaṃ ca na kāraṇam_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्फुटं कोणाहते-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2427,6 +2991,14 @@ Do not tell them the reason for which I am calling."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Swift were the gathered troops arrayed, 
+And countless rovers of the night
+
+Stood burning for the hour of tight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2481,6 +3053,11 @@ the army.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, accepting that command with the words “So be it (_tatheti_),” the envoys at once (_tadaiva_) rapidly mustered a mighty army (_mahad balam_), and reported that it had assembled before their lord, who was eager for battle (_bhartari yuddha-kāṅkṣiṇi_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+र्विपरिकृष्यते ।
 </details>
 </details>
 

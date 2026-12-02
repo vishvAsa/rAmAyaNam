@@ -87,6 +87,11 @@ _________________
 
 “Hear, O brahmin, this ancient account of both my joy and my sorrow (_śṛṇu brahman purā vṛttaṃ mamaitat sukha-duḥkhayoḥ_); for your inquiry cannot be set aside (_anatikramaṇīyaṃ hi_), O twice-born sage, just as you ask me.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुखदुःखयोरिति देवत्वशवभुक्तरूपयोः कारणमिति शेषः ॥ २-४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -189,6 +194,16 @@ _________________
 
 “Then, when our father departed to heaven (_pitari svaryāte_), the citizens consecrated me as king (_paurā mām abhyaṣecayan_); and there, deeply composed (_susamāhitaḥ_), I carried out a righteous reign (_kṛtavān rājyaṃ dharmyaṃ ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धर्म्यं धर्मादनपेतं यथा तथा कृतवान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धर्म्यं धर्मादनपेतं यथा भवति तथा ॥ ५-६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -265,6 +280,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Then, O best of the twice-born, having ascertained the limit of my lifespan through a certain sign (_nimitte kasmiṃścid vijñātāyur dvijottama_) and taking the law of mortality to heart (_kāladharmaṃ hṛdi nyasya_), I repaired to the forest (_tato vanam upāgamam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कस्मिंश्चिन्निमित्ते केनचिल्लक्षणेन कालधर्मं मृत्युं हृदि न्यस्य ज्ञात्वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निमित्ते कस्मिंश्चिदिति । केनचिन्निमित्तेन लक्षणेन सामुद्रिकादिना । विज्ञातायुः निश्चितायुरवधिः । कालधर्मे हृदि न्यस्य । स्वस्य मरणकालं ज्ञात्वेत्यर्थः ॥ ७-१० ॥
 </details>
 </details>
 
@@ -362,6 +387,16 @@ _________________
 
 “Having performed exceedingly arduous austerity in this great forest for three thousand years (_varṣa-sahasrāṇi tapas trīṇi mahāvane taptvā suduṣkaram_), I attained the peerless world of Brahmā (_prāpto brahmalokam anuttamam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वर्गभूतस्य स्वर्गे ब्रह्मलोकं भूतस्य प्राप्तस्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वर्गभूतस्य स्वर्गं प्राप्तस्य । स्वर्गोत्र ब्रह्मलोकः ॥ ११-१४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -447,6 +482,13 @@ _________________
 
 **13:** “‘The Grandfather answered me (_pitāmahas tu mām āha_): “Your food, O son of Sudeva (_tavāhāraḥ sudevaja_), is your own savory flesh (_svādūni svāni māṃsāni_); eat of it continually (_tāni bhakṣaya nityaśaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्रिभुवनश्रेष्ठं तृतीये भुवने भूस्वःपदापेक्षया तृतीयब्रह्मलोके श्रेष्ठम् । हिरण्यगर्भमित्यर्थः । यद्वा त्रिष्वपि भुवनेषु श्रेष्ठमित्यर्थः ।
+
+क्षुत्पिपासेऽनुगे यस्य सः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -509,6 +551,16 @@ _________________
 
 “‘“Not even the slightest satiety exists for you in the forest frequented by living beings (_tṛptir na te ’sti sūkṣmā ’pi vane sattva-niṣevite_), because of old, O Indra-like king, you gave no alms to a begging ascetic or even to a guest (_bhikṣamāṇāya bhikṣā vai yataye ... na hi dattā ... atithaye ’pi vai_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वशरीरं त्वया पुष्टं केवलम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वशरीरं त्वया पुष्टमिति ॥ मुख्यं तपो न कृतं स्वशरीरमेव केवलं त्वया पुष्टम् । अनुप्तमकृतावापं बीजं न रोहते हि ॥ १५-१६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -542,6 +594,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘“Not even the tiniest gift was ever given by you (_dattaṃ na te ’sti sūkṣmo ’pi_); you devoted yourself to austerity alone (_tapa eva niṣevase_). Therefore, though gone to heaven, my son, you are tormented by hunger and thirst (_tena svargagato vatsa bādhyase kṣut-pipāsayā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते सूक्ष्मः । लिङ्गव्यत्ययः । अल्पमपि दत्तं दानं ते नास्ति देवपित्रतिथिषु, किं तु तप एव निषेवसे । असेविष्टेति यावत् । तपो मनस इन्द्रियाणां चैकाग्र्यं मन्मात्रविषयकत्वरूपं तादृशतपःफलं ब्रह्मलोकप्राप्तिर्जाता तव । स्वर्गगतः परस्वर्गगतः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सूक्ष्मोपि । लिङ्गव्यत्ययः आर्षः । सूक्ष्ममपि अत्यल्पमपि । ते दत्तं दानं नास्ति देवपित्रतिथिषु । किन्तु तप एव केवलं निषेवसे निषेवितवानित्यर्थः । मनसश्चेन्द्रियाणां च ह्येकाग्रं परमं तपः इत्युक्तम् । दृढसमाधिरूपं तप एव कृतमित्यर्थः ॥ १७-२० ॥
 </details>
 </details>
 
@@ -577,6 +639,11 @@ _________________
 
 “‘“Eating that peerless body of yours, well nourished by rich foods and tasting like nectar (_supuṣṭam āhāraiḥ sva-śarīram anuttamam bhakṣayitvāmṛta-rasam_), you shall find satiety thereby (_tena tṛptir bhaviṣyati_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तेन मांसभक्षणेन ते वृत्तिः क्षुदादिनिवृत्तिर्भविष्यति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -610,6 +677,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘“Yet when the exceedingly great and invincible sage Agastya shall come to that forest, O Śveta (_agastyaḥ sumahān ṛṣiḥ āgamiṣyati durdharṣaḥ_), then he shall deliver you from this distress (_tadā kṛcchrād vimokṣyate_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विमोक्ष्यते । विमो-
 </details>
 </details>
 
@@ -688,6 +760,17 @@ _________________
 
 “Hearing that settled decree of the Blessed God of gods (_bhagavataḥ śrutvā devadevasya niścayam_), O foremost of brahmins, I have been making my own body my censured food (_āhāraṃ garhitaṃ kurve sva-śarīram_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+२१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे सप्तसप्ततितमः सर्गः ।  
+श्रुत्वेति । सुखदुःखयोर्दिव्यदेहशवभक्षणनिमित्तकयोः कारणमिति शेषः । अनतिक्रमणीयमेव तत्कारणं यथा पृच्छसि तथा वक्ष्यामि शृण्विति संबन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुर्मि करोमि ॥ २१-२२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -749,6 +832,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Deliver me, who have fallen into this dire plight, from this affliction (_tasya me kṛcchra-bhūtasya kṛcchrād asmād vimocaya_)! For no others have access here except the pitcher-born brahmin (_anyeṣāṃ na gatir hy atra kumbhayonim ṛte dvijam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कृच्छ्रभूतस्य कृच्छ्रं प्राप्तस्य । विमोचय मामिति शेषः ॥ २३-२७ ॥
 </details>
 </details>
 
@@ -887,6 +975,11 @@ Moved by Śveta’s sorrowful entreaty, Agastya accepts the matchless ornament f
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “The moment that auspicious ornament was accepted by me (_mayā pratigṛhīte tu tasminn ābharaṇe śubhe_), the former human body of that royal sage vanished utterly (_mānuṣaḥ pūrvako deho rājarṣer vinanāśa ha_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्मिन् तारणनिमित्ते । विननाश ह पुनर्भक्षणाय नोपस्थितमित्यर्थः ॥ २८-३० ॥
 </details>
 </details>
 

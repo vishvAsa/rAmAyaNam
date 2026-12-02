@@ -53,6 +53,11 @@ _________________
 
 When that night had broken into dawn (_tasyāṃ rajanyāṃ vyuṣṭāyām_), the king, greatly resplendent Rāghava (_mahātejāḥ ... rāghavaḥ_), having gone to the sacrificial enclosure (_yajñavāṭa-gataḥ_), summoned all the sages (_ṛṣīn sarvān ... śabdāpayati_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शब्दापयति आह्वयति स्म । यङभाव आर्षः ॥ १-१२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -118,6 +123,29 @@ _________________
 **5:** Nārada and Parvata, Gautama of great renown, Kātyāyana and Suyajña, and Agastya, treasure-house of austerities (_agastyas tapasāṃ nidhiḥ_)—
 
 **6:** these and many other sages of sharpened vows (_munayaḥ saṃśitavratāḥ_), filled with eager wonder (_kautūhala-samāviṣṭāḥ_), assembled there, every one of them (_sarva eva samāgatāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चलं पर्वतवन्निश्चलं कौतुकदर्शनार्थमिति श्रुत्वा ।  
+१० ॥ ब्रह्माणमनुगामिनीं श्रुतिमिव वाल्मीकेः पृष्ठतस्तां सीतामायान्तीं दृष्ट्वा । अनयोपमया सीतायाः श्रुतेश्च सकलदोषराहित्येन प्रमाणत्वं दर्शितम् ।  
+११ ॥ एवं वक्ष्यमाणप्रकारेण । दुःखजन्मना दुःखोत्पत्त्या । विशालेन विस्तीर्णेन शोकेनाकुलात्मनां क्षुब्धान्तःकरणानाम् ।  
+१२ ॥ उभौ सीतारामौ साध्विति प्रचुकुशुः ।  
+१४ ॥ अपवादैर्हेतुभिर्ममाश्रमसमीपे त्यक्ता इयं तव प्रत्ययं दास्यते तदनुज्ञातुमर्हसि ।  
+१६ ॥ यमजातकौ यमलतयोत्पन्नौ । यथाहं प्रचेतसो दशम औरसः पुत्रः, यद्वा प्रचेतसो दशमः संतानपरम्परया पुत्रोऽपत्यम्, अतोऽहमनृतं वाक्यं मनसापि न स्मरामि कथनं तु दूरे । अत इमौ तव पुत्रकाविति मद्वाक्यं सत्यमेव जानीहीति शेषः ।  
+१८ ॥ अथ सीताचारित्रं प्रति मुनिना शपथकरणम् - बहुवर्षेति । यदि मैथिली दुष्टा तदा तपसः फलमहं न प्राप्नुयाम् ।  
+१९ ॥ मनआदिना मम किल्बिषं न भूतपूर्वम् । मया किंचिदपि न कृतमित्यर्थः । यद्यपापा मैथिली तदा तस्य किल्बिषानाचरणस्य फलमश्नाम्यश्नीयाम् । अनेन संकल्पपूर्वनिषिद्धत्यागोऽपि धर्मायेति सूचितम् ।  
+२० ॥ पञ्चसु भूतेषु श्रोत्रादिपञ्चेन्द्रियेषु । जग्राह गृहीतवान् ।  
+२२ ॥ दिव्येन दृष्टिविषयेण दिव्यज्ञानेन तव शुद्धा विदितापि त्वया लोकापवादभीतेन त्यक्तेत्यन्वयः ।  
+२३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे षण्णवतितमः सर्गः ।  
+९६ ॥ अथ सीतायाः शपथपूर्वं भूमिप्रवेशः- वाल्मीकिनेति । एवमुक्तस्तव प्रत्ययं दास्यतीत्युक्तः ।  
+एवमेतद्यथापि
+
+किमर्थं तर्हि पुनः प्रत्ययकरणं तत्राह-लोकेति । येन लोकापवादेन जानकी त्यक्ता स लोकापवादो बलवान्, अतस्तन्निवृत्तये पुनः प्रत्ययकरणमिति भावः । तवापि लोकवदेवास्यां शङ्कास्ति किं तत्र, नेत्याह-सेयमिति । अपापेत्यभिजानतापि मया लोकभयात्त्यक्ता ।
+
+इमौ मे पुत्राविति च जानामि, अथापि जगतो मध्ये शुद्धायामेव मैथिल्यां मे प्रीतिरस्तु ।
+
+सीतायाः शपथे । शपथप्रसङ्गे इत्यर्थः ।
 </details>
 </details>
 
@@ -223,6 +251,11 @@ _________________
 
 and others steadfast in knowledge, steadfast in ritual action, and steadfast in yoga (_jñānaniṣṭhāḥ karmaniṣṭhāḥ yoganiṣṭhās tathāpare_)—all of them assembled to behold Sītā’s oath (_sītā-śapatha-vīkṣārtham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शुभपुण्यशब्दौ शैत्यमान्द्योपलक्षणौ । दिव्यगन्धः संनिहितसर्वदेवशरीरवर्तिदिव्यचन्दनमाल्यगन्धः । सुरश्रेष्ठः सर्वपुण्यपापसाक्षी ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -253,6 +286,11 @@ and others steadfast in knowledge, steadfast in ritual action, and steadfast in 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing that the entire gathering stood as motionless as stone (_aśmabhūtam ivācalam_), the foremost of sages [Vālmīki] swiftly approached (_tūrṇaṃ ... samupāgamat_), accompanied by Sītā (_sasītaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदद्भुतं दिव्यगन्धवायुवहनं सर्वराष्ट्रेभ्य आगता मानवा निरैक्षन्त । पूर्वं यथा कृतयुगे दिव्यगन्धवायुस्पर्शनं तथा त्रेतायामप्यभूदित्यर्थः । रामसंनिध्यादनाश्चर्यमपि साधारणदृष्ट्याश्चर्यमितीवशब्दः ।
 </details>
 </details>
 
@@ -316,6 +354,11 @@ Behind that sage (_tam ṛṣiṃ pṛṣṭhataḥ_) walked Sītā with downcas
 
 Beholding Sītā approaching behind Vālmīki like Śruti following Brahmā (_śrutim ivāyāntīṃ brahmāṇam anugāminīm_), a mighty cry of praise arose (_sādhuvādo mahān abhūt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततः सीता चतुर्दशभुवनस्थजनानेकत्र मिलितान्दृष्ट्वापवादपरिहाराय शपथव्याजेन स्वपदं प्रवेष्टुकामाह-सर्वानिति । काषायवासिनी तपस्युचितवासोधारिणी पातिव्रत्योचिताधोदृष्टिर्विरवयाचनाय महीनिरीक्षणार्थं च, अतएवावाङ्मुखी ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -354,6 +397,11 @@ Amid a vast wave of sorrowful commotion and cries acclaiming Rāma, Sītā, or b
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then a murmur of commotion (_halahalā-śabdaḥ_) broke forth in this manner from all of them, their hearts agitated by a vast sorrow born of grief (_duḥkha-janma-viśālena śokenākulitātmanām_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दुःखजन्मविशालेन दुःखोत्पत्त्या विस्तीर्णेन ॥ १३-१७ ॥
 </details>
 </details>
 
@@ -479,6 +527,13 @@ Then, entering the midst of the multitude (_madhye janaughasya praviśya_), that
 
 “To you, O Rāma of great vows, who dread public calumny (_lokāpavāda-bhītasya_), Sītā will now give proof (_pratyayaṃ dāsyate_); you ought to grant leave for this (_tad anujñātum arhasi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथाहं राघवादन्यं मनसापि न चिन्तये न चिन्तयामीति सत्यम्, तथा सत्येन चिरकालवियोगेऽपि पातिव्रत्यपरिपालनक्लेशखिन्नायास्तज्जनितपरमदुःखसमाप्तये पुनरपि भुवं प्रवेष्टुं माधवी देवी माधवपत्नी भूदेवी विवरं रन्ध्रं दातुमर्हति । एवमग्रेऽपि व्याख्येयम् ।
+
+अयं स्वपदप्रवेशोद्योगः सीताया भृगुप्रार्थनयोपेन्द्रावतारे मानुषे लोकेऽङ्गीकृतपत्नीवियोगस्य प्रागुक्तास्मद्रीत्याङ्गीकृततदर्थवाल्मीकिशापस्य च रामस्याभिप्रायज्ञानादेव वाल्मीक्याश्रमगमनवदिति न रामप्रतिकूलाचरणप्रसक्तिः सीताया इति बोध्यम् । अनन्तरं रामस्य भूमरेफ़्लेच्तिवेनाशपर्यन्तं कोपोदयस्तु मनुष्यावतारनटनमात्रमित्यदोषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -509,6 +564,16 @@ Then, entering the midst of the multitude (_madhye janaughasya praviśya_), that
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And these two sons of Jānakī, both twin-born (_ubhau ca yamajātakau_), are indeed your own invincible sons (_sutau tavaiva durdharṣau_)—this truth I declare to you (_satyam etad bravīmi te_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शपन्त्यां एवं त्रिः शपन्त्यां तदनिर्वचनीयमद्भुतं प्रादुरासीत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यमजातकौ यमलतयोत्पन्नौ ॥ १८ ॥
 </details>
 </details>
 
@@ -552,6 +617,11 @@ _________________
 
 “I am the tenth son of Pracetas (_pracetaso ’haṃ daśamaḥ putraḥ_), O delight of the Raghus; I do not recall ever speaking a false word (_na smarāmy anṛtaṃ vākyam_)—these two are indeed your sons (_imau tu tava putrakau_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथाहं प्रचेतसो दशमः औरसः पुत्रः तथैव तवेमौ पुत्रौ । अनृतं वाक्यं अहं मनसा न स्मरामि । कथनं तु दूरत एवेति भावः ॥ १९-२० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -585,6 +655,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For many thousands of years I have practiced austerity (_bahu-varṣa-sahasrāṇi tapaścaryā mayā kṛtā_); may I never enjoy the fruit thereof (_nopāśnīyāṃ phalaṃ tasyāḥ_) if this Maithilī be tainted (_duṣṭeyaṃ yadi maithilī_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्याः फलमिति । यथेयमपापा एवं तपश्चर्यायाः फलं उपाश्नीयां । यथा तपसः फलभोगः निश्चितस्तथेयमपापेत्यर्थः । तस्याः फलमुपाश्नीयामपापा यदि मैथिलीति च पाठः । तस्य किल्बिषानाचरणस्येत्यर्थः ॥ २१ ॥
 </details>
 </details>
 
@@ -651,6 +726,11 @@ _________________
 
 “Having pondered through the five senses with the mind as the sixth (_pañcasu bhūteṣu manaṣṣaṣṭheṣu_), O Rāghava, that Sītā is pure, I took her in beside the forest stream (_jagrāha vananirjhare_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पञ्चसु भूतेष्विति । श्रोत्रादिपञ्चेन्द्रियेष्वित्यर्थः ॥ २२-२४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -681,6 +761,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “She, of spotless conduct, sinless, devoted to her husband as her deity (_śuddha-samācārā apāpā patidevatā_), will now give proof to you who dread public calumny (_pratyayaṃ tava dāsyati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लङ्कायां सुरासुरसंनिधौ प्रत्ययो दत्तस्तव वाक्यैश्च शपथरूपैर्मम प्रत्ययो जात एव, तथापि हे महाभाग ब्रह्मन्, त्वं यथा वदसि तदेवमेव प्रत्ययं करोत्वित्यर्थः ।
 </details>
 </details>
 

@@ -47,6 +47,26 @@ Thrilled with horripilation at Daśaratha’s magnanimous pledge, Viśvāmitra p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Hearing those astonishing words of that lionlike king, the highly-energetic Viśvāmitra with his down standing on end, said.
+</details>
+
+<details><summary>Griffith</summary>
+
+The hermit heard with high content 
+That speech so wondrous eloquent,
+
+And while each hair with joy arose, 
+He thus made answer at the close:
+
+'Good is thy speech O noble King, 
+And like thyself in everything.
+
+So should their lips be wisdom-fraught 
+Whom kings begot, Vas'ishtha taught.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तच्छ्रुत्वा राजसिंहस्य वाक्यमद्भुतविस्तरम् ।  
@@ -95,6 +115,24 @@ Hearing that speech of the lion among kings, so wondrous in its expansive genero
 
 Why does Viśvāmitra call Daśaratha’s preceding speech _adbhutavistaram_ (“wondrous in its amplitude”)? **Rāma Varmā (_Tilaka_)** explains that it refers to the king’s extraordinary declaration in Sarga 18—_daivataṃ hi bhavān mama_ (“You are verily my deity, and I will unhesitatingly fulfill whatever you seek”). On _vasiṣṭhavyapadeśinaḥ_ (v. 2d), **Tilaka** glosses it as “one who abides by the counsel of Vasiṣṭha” (_vasiṣṭha-niyogavartinaḥ_), while **Govindarāja (_Bhūṣaṇa_)** justifies the instrumental compound _vasiṣṭha-vyapadeśa_ (“distinction or instruction imparted by Vasiṣṭha”) via _yogavibhāga_ on _Pāṇini_ 2.1.30.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तच्छुत्वेति । अद्भुतविस्तरम् अद्भुतप्रपञ्चम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राज्ञः वचनश्रवणानन्तरं विश्वामित्रोक्तिं वर्णयन्नाह तदित्यादिभिः ।  
+अद्भुतत्वसमानाधिकरणविस्तरत्वविशिष्टमित्यर्थः । राजसिंहस्य  
+महाराजाधिराजदशरथस्य तत्प्रसिद्धं वाक्यं श्रुत्वा हृष्टं रोम यस्य  
+हृष्टरोमा महातेजाः पारमतेजस्वी विश्वामित्रो ऽभ्यभाषत
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ राजप्रतिश्रुतस्वकार्येण विश्वामित्रेण स्वकार्यप्रवृत्तिरिव देवकार्य एव प्रवृत्तिः । तच्छ्रुत्वेत्यादि । अद्भुतविस्तरं--ऽदैवतं हि भवान् ममऽ इत्युक्तेः अद्भुतः--विस्मयकरः विस्तरः यस्मिन् ऽअथ हृष्टमनाराजाऽ इत्यादिराजवाक्ये तत्तथा । ऽप्रथने वावशब्देऽ इति व्युपसर्गे घञ्निषेधः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -104,6 +142,11 @@ Why does Viśvāmitra call Daśaratha’s preceding speech _adbhutavistaram_ (�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O tiger of a king, sprung from an illustrious line, and having Vasiṣṭha, for your guide, these words become you alone on earṃ and no one else.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -154,6 +197,34 @@ Why does Viśvāmitra call Daśaratha’s preceding speech _adbhutavistaram_ (�
 
 “Worthy indeed of you alone upon earth, and of none other (_tavaivaṃ bhuvi nānyataḥ_), O tiger among kings, is such a speech—born as you are in an illustrious royal lineage (_mahāvaṃśaprasūtasya_) and guided by the instruction of Vasiṣṭha (_vasiṣṭhavyapadeśinaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतत्तवैव सदृशम् । नान्यतो नान्यस्य । तत्र हेतुगर्भं विशेषणम्—महावंशेत्यादि । वसिष्ठव्यपदेशिनो वासिष्ठनियोगवर्तिनः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सदृशमिति । नान्यथा न मिथ्योच्यत इत्यर्थः । वसिष्ठेन व्यपदेशः कीर्तिः  
+उपदेशो वा । तृतीयेति योगविभागात् समासः । सो ऽस्यास्तीति तथा
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सदृशमिति । एतत्तवैव सदृशम् । नान्यतः नान्यस्येत्यर्थः । तत्र हेतुगर्भं विशेषणं महावंशेत्यादि । वसिष्ठव्यपदेशिनः वसिष्ठो पदेशवतः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्भाषणाकारमाह सदृशमिति । हे राजशार्दूल तवैतद्वचः भुवि पृथिव्यां  
+महाकुलप्रसूतस्य प्रशस्तकुलप्रादुर्भूतस्य वसिष्ठव्यपदेशिनः  
+वसिष्ठकृतोपदेशविशिष्टस्य तव सदृशं त्वदनुरूपं न अन्यथा अननुरूपं न
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सदृशमित्यादि । महावंशप्रसूतत्वादिगुणकस्य तवैव एतत्उक्तरूपं वचनं सदृशम् । कुतःयस्मादेतादृशवचनं नान्यतःअन्यस्माद्यस्मादपि कस्माद्राज्ञः समस्ति, अतस्तवैव सदृशंयुक्तरूपम् । वसिष्ठव्यपदेशिनः । व्यपदेशःनियोगः सो ऽस्यास्तीति इनिः । वसिष्ठनियोगवर्तिन इति यावत् । इदमेव सर्वगुणसम्पत्तिमूलम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -163,6 +234,23 @@ Why does Viśvāmitra call Daśaratha’s preceding speech _adbhutavistaram_ (�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you, O tiger of a king, ascertain your course in respect of the matter I bear in my heart; and do you prove firm in promise!
+</details>
+
+<details><summary>Griffith</summary>
+
+The favour which I came to seek 
+Thou grantest ere my tongue can speak.
+
+But let my tale attention claim, 
+And hear the need for which I came,
+
+O King, as Scripture texts allow, 
+A holy rite employs me now.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -225,6 +313,28 @@ Now therefore, O tiger among kings, form a firm resolve to accomplish that matte
 
 All three commentators note that _vākyam_ here stands by metonymy for the object to be spoken (_vākyapratipādyasya kāryasya_): before naming his startling request, Viśvāmitra prudently asks the king to reaffirm his resolve to grant it (_sarvathā kariṣyāmīty aṅgīkāraṃ kuruṣva_, **Tilaka**) so that his royal pledge remains inviolate (_satyapratiśravaḥ = satyapratijñaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्त्विति । तस्य तत्प्रतिपाद्यस्य कार्यस्य । निश्चयं कर्तव्यत्वनिश्चयं सर्वथा करिष्यामीत्यङ्गीकारं कुरुष्व । कृत्वा च सत्यप्रतिश्रवः सत्यप्रतिज्ञो भव ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदिति । कार्यस्य कर्तव्यस्य । निश्चयमङ्गीकारम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदिति । हे राजशार्दूल राजश्रेष्ठ वाक्यं वक्तव्यं वाचा ज्ञाप्यं कार्यं  
+यन्मे हृद्गतं तस्य कार्यस्य निश्चयमवश्यमहं करिष्यामीत्यध्यवसायं कुरुष्व  
+। तस्मात्सत्यप्रतिश्रवः सत्यप्रतिज्ञस्त्वं भव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यत्त्वित्यादि । अतः परं वक्तव्यं हृद्गतं यन्मे वाक्यं अस्ति, तद्विषयकस्य कार्यस्यावश्य कर्तव्यत्वनिश्चयं कुरुष्व । प्रतिश्रवःप्रतिज्ञा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -234,6 +344,20 @@ All three commentators note that _vākyam_ here stands by metonymy for the objec
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+For celebrating a sacrifice, I, O foremost of men, abide by some prescribed course.
+</details>
+
+<details><summary>Griffith</summary>
+
+Two fiends who change their forms at will 
+Impede that rite with cursed skill.
+
+Oft when the task is nigh complete, 
+These worst of fiends my toil defeat,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -281,6 +405,23 @@ O bull among men, I am observing a sacred sacrificial vow (_ahaṃ niyamam āti�
 
 **Tilaka**, **Govindarāja**, and **Śiromaṇi** gloss _niyamam_ as sacrificial consecration (_yāgadīkṣām_), and **Tilaka** explains _bahuśaś cīrṇe samāptyām_ (v. 5ab): whenever the rite has been carried almost to its conclusion (_samāptikalpe_), right at the moment of completion (_samāptisamaye_), the two demons Mārīca and Subāhu swoop down to defile it.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अहमिति । सिद्ध्यर्थं यागार्थं नियमं दीक्षामातिष्ठ आस्थितोऽस्मि । तस्य यज्ञस्य ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अहमिति । आतिष्ठे आचरिष्ये
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कार्यं बोधयन्नाह अहमिति । हे पुरुषर्षभ सिद्ध्यर्थं स्वाभीष्टसिद्धये अहं  
+नियमं यागदीक्षामातिष्ठे । तस्य नियमस्य विघ्नकरौ कामरूपिणौ द्वौ राक्ष्ासौ  
+स्तः । तुशब्दस्तदनुयायिराक्षससङ्ग्रहार्थः विध्यर्थमिति भट्टपाठः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -290,6 +431,19 @@ O bull among men, I am observing a sacred sacrificial vow (_ahaṃ niyamam āti�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And it comes to pass that two Rākṣasas assuming shapes at will, have become bent upon disturbing the ceremony.
+
+And in that sacrifice which I have determined to bring to a completion, and which is on the eve of being completed, both these Rākṣasas, Mārīca and Subāhu, accomplished in arms and possessed of prowess, shower flesh and gore upon the altar. And on that ceremony being thus disturbed and by purpose thus frustrated, I considered my labours as all lost, and, therefore, have left my country in dejection.
+</details>
+
+<details><summary>Griffith</summary>
+
+Throw bits of bleeding flesh, and o'er 
+The altar shed a stream of gore.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -338,6 +492,32 @@ O bull among men, I am observing a sacred sacrificial vow (_ahaṃ niyamam āti�
 
 When my sacrificial vow has been repeatedly observed almost to completion, at the very moment of its conclusion (_samāptyām_), these two _rākṣasas_—Mārīca and Subāhu, both mighty in valor and well-trained in deceitful warfare (_vīryavantau suśikṣitau_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्रते त्विति । बहुशश्चीर्णे समाप्तिकल्पे । समाप्त्यां समाप्तिसमये ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विघ्नकरणप्रकारमाह व्रते इति सार्धश्लोकद्वयेन । व्रते यागनिश्चये  
+बहुशश्चीर्णे प्रवृत्ते सति समाप्त्यां तु यागसमाप्तिकाले वा वीर्यवन्तौ  
+अतिशयपराक्रमविशिष्टौ सुशिक्षितौ अतिशिक्षाविशिष्टौ तौ तस्करप्रायौ इमौ  
+प्रसिद्धौ मारीचः सुबाहुश्च राक्षसौ तां यागसम्बन्धिनीं वेदीं  
+मांसरुधिरौघेण मांसरुधिरसमूहेन अभ्यवर्षताम् । चकारान्तरं  
+मूत्रादिसङ्ग्राहकम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+व्रते मे बहुशश्चीर्णे समाप्त्यां राक्षसाविमौ ।
+
+मारीचश्च सुबाहुश्च वीर्यवन्तौ सुशिक्षितौ ।
+
+समांसरुधिरौघेण वेदिं तामभ्यवर्षताम् ॥ ५ ॥
+
+किंतद्वाक्यमित्यत्र ऽरामं मे दातुमर्हसिऽ इति वक्तुं पातनिकांकरोतिअहमित्यादि । विधिःयागः । यदा ऽहं यज्ञार्थं नियममातिष्ठेदीक्षामास्थितो ऽस्मि तदा तस्य यज्ञस्य विघ्नकरौ ॥ ४ ॥ कामरूपत्वादिगुणकौ मारीचाद्याख्यौ यौ द्वौ राक्षसौ स्तः, ताविमौ मेमम व्रतेदीक्षारूपे नियमे बहुशःअभ्यधिकम्, समाप्तकल्पतयेति यावत्, चीर्णेअनुष्ठिते सति, चरेः निष्ठायामनिद्त्वम्, ईकारश्च छान्दसः, समाप्त्यांसमाप्तिकाले मांसरुधिरौधेण तां वेदिमभ्यवर्षतां
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -356,6 +536,20 @@ Forbidden by the rules of his sacrificial vow from releasing a curse in anger, V
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O monarch, I cannot bring myself to vent my wrath.
+</details>
+
+<details><summary>Griffith</summary>
+
+When thus the rite is mocked and stayed, 
+And all my pious hopes delayed,
+
+Cast down in heart the spot I leave, 
+And spent with fruitless labour grieve.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -406,6 +600,43 @@ _________________
 
 On v. 7a, **Tilaka** and **Śiromaṇi** gloss _kṛtaśramaḥ_ idiomatically as “one whose labor has proved in vain” (_kṛta-vṛthā-prayāsaḥ_). Anticipating Daśaratha’s natural question—“Why did an almighty sage like you not simply incinerate those two demons with a curse?”—Viśvāmitra replies in vv. 7cd–8ab: _tathābhūtā hi sā caryā na śāpas tatra mucyate_. All three commentators explain that once a sacrificer has entered the consecrated _dīkṣā_ of this vow, the ritual rule strictly forbids giving way to anger or pronouncing a curse (_śāpadānānarhā / krodhānarhā_), as doing so would itself annul the vow!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नियमनिश्चये व्रतसंकल्पे । अवधूते नाशिते । तस्मिंस्तत्संकल्पविषये यज्ञे च तथाभूते नाशिते सति ।
+
+कृतश्रमः कृतवृथाप्रयासः । अतएव निरुत्साहः । तस्माद्देशादपाक्रमे निर्गतोऽस्मि । ननु भवद्भिः शापेनैव कुतस्तौ न नाशितौ तत्राह—न चेति । क्रोधमुत्स्रष्टुं शप्तुम् ।
+
+तत्र हेतुमाह—तथाभूतेति । शापा-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्रत इति । व्रते दीक्षरूपे । चीर्णे अनुष्ठिते । विघ्नकरणप्रकारमाह मारीच  
+इति । समांसरुधिरौघेण मांसयुक्तरक्तप्रवाहेण । तां वेदिं यज्ञवेदिम् ।  
+अभ्यवर्षताम् अभ्यषिञ्चताम्
+
+अवधूत इति । तथाभूते बहुशश्चीर्णे । नियमनिश्चये व्रतसङ्कल्पे । अवधूते  
+विघ्निते । अपाक्रमे आगतो ऽस्मि
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अवधूत इति । नियमनिश्चये व्रतसङ्कल्पे अपाक्रमे निर्गतो ऽस्मि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अवधूते इति । तस्मिन्यागे अवधूते राक्षसाभ्यां विनाशिते सति, अत एव  
+नियमनिश्चये व्रतसङ्कल्पे तथाभूते विनाशिते सति, कृतः श्रमो येन  
+श्रममात्रफलक इत्यर्थः अत एव निरुत्साहः उत्साहरहितो ऽहं तस्मात्  
+देशादपाक्रमे इहागतो ऽस्मि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तस्मिन् यज्ञे तथाभूतेनाशिते नियमनिश्चये च अवधूते कृतश्रमःकृतवृथाप्रयासः अत एव निरुत्साहः तस्माद्देशादपाक्रमेअपगतो भवामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -414,6 +645,22 @@ On v. 7a, **Tilaka** and **Śiromaṇi** gloss _kṛtaśramaḥ_ idiomatically a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+For such is the nature of that business, that it is not proper for one engaged in it to utter a curse.
+</details>
+
+<details><summary>Griffith</summary>
+
+Nor can I, checked by prudence, dare 
+Let loose my fury on them there:
+
+The muttered curse, the threatening word, 
+In such a rite must ne'er be heard.
+
+Thy grace the rite from check can free. And yield the fruit I long to see.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -458,6 +705,23 @@ On v. 7a, **Tilaka** and **Śiromaṇi** gloss _kṛtaśramaḥ_ idiomatically a
 
 My ritual toil rendered fruitless (_kṛtaśramaḥ_) and my spirit dejected (_nirutsāhaḥ_), I departed from that place. Nor, O lord of earth, does my mind incline to unleash my wrath in a curse (_krodham utsraṣṭum_)—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु समर्थैर्भवद्भिः शापेन कुतो न प्रध्वंसितावित्यत आह न चेति । हे  
+पार्थिव क्रोधं क्रोधहेतुकं शापमुत्स्रष्टुं दातुं बुद्धिर्न भवति । तत्र  
+हेतुः सा प्रसिद्धा चर्या तपश्चरणं तथाभूता शापदानानर्हा । अतः तत्र  
+मारीचसुबाह्वोः शापो न मुच्यते अमुच्यत । "वर्तमानसामीप्ये" इति  
+सूत्रविहितो ऽत्र लट् । किञ्च क्रोधमुत्स्रष्टुं कर्तुं बुद्धिर्न भवति ।  
+तत्र हेतुः सा चर्या तथाभूता क्रोधानर्हा । अत एव शापस्तत्र न मुच्यते  
+शापहेतुभूतस्य क्रोधस्याभावात्ताभ्यां शापो न दत्तः । अन्यत्समानम् ।  
+हिर्हेतौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ननु प्रतिसर्गकर्तुः महामहिमस्य ते कियदस्त्येतद्रक्षःप्रक्षेप इत्यत्रोक्तम्न च म इत्यादि । क्रोधमुत्स्रष्टुमिति । शप्तुमिति यावत् । कुतो ऽशाप इत्यतःतथेत्यादि । हियस्मात् सा चर्यादीक्षा तथाभूताशापादि प्रवृत्यनर्हा, तस्मात् तत्रतस्यां चर्यायाम् शापो न विमुच्यतेन क्रियते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -468,6 +732,35 @@ My ritual toil rendered fruitless (_kṛtaśramaḥ_) and my spirit dejected (_n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Therefore, O tiger of a monarch, it behoves you to grant me your eldest son, the heroic Rāma of genuine prowess, with the side-locks.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thy duty bids thee, King, defend 
+The suffering guest, the suppliant friend.
+
+Give me thy son, thine eldest born, 
+Whom locks like raven's wings adorn,
+
+That hero youth, the truly brave, 
+Of thee, O glorious King, I crave,
+
+For he can lay those demons low 
+Who mar my rites and work me woe:
+
+My power shall shield the youth from harm, 
+And heavenly might shall nerve his arm.
+
+And on my champion will I shower 
+Unnumbered gifts of varied power,
+
+Such gifts as shall ensure his fame 
+And spread through all the worlds his name.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -530,6 +823,41 @@ For such is the nature of that sacrificial observance (_tathābhūtā hi sā car
 
 All three commentators define _kākapakṣa_ as the graceful side-locks of hair worn above the temples by young Kṣatriya boys before maturity (_bālānāṃ kapola-samīpa-śikhā_). Why does Viśvāmitra mention that Rāma still wears juvenile side-locks while calling him _śūra_ (“heroic”)? **Govindarāja** notes the concessive force (_kākapakṣadharam api_): “even though still a boy wearing side-locks, he is a hero!” And how can a boy vanquish such demons? In v. 9cd, **Tilaka** explains _mayā guptaḥ_ as “watched over by me like a father” (_pitṛsthānīyena_) and _divyena svena tejasā_ as “by his own transcendent Vaiṣṇava energy” (_vaiṣṇavena tejasā_); **Tilaka** also notes that the plural _teṣām api vināśane_ (v. 10b) encompasses Mārīca and Subāhu’s entire demon army, while _api_ implies: “he is capable even of annihilating them, what then of merely guarding my sacrifice!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्षेत्रं सकलपापाभावविशिष्टसकलशुभसाधनपुण्यवद्देहं गतः प्राप्तवान् । तेन सफलजन्मता निष्पापता च ध्वनिता । ऽइदं शरीरं कौन्तेय क्षेत्रमित्यभिधीयतेऽ इति भगवद्गीतोक्तेः । ब्रूहीति । तुभ्यमिति षष्ठ्यर्थे चतुर्थी । ते यत्कार्यं प्रति यत्कार्यार्थमागमनं तन्मया प्रार्थितः सन्ब्रूहि कथय ।  
+५६ ॥ स्वाभिमतकार्ययोगेनानुगृहीतोऽहं त्वत्प्रयोजनपरिवृद्धिं निष्पत्तिं कर्तुमिच्छामि । विमर्शं करिष्यति न वेति संदेहम् ।  
+५७ ॥ तत्र हेतुमाह—दैवतं हीति । इतश्च न संदेह इत्याह—मम चेति । तवागमनजः कृत्स्नो धर्मो मम महानभ्युदयः प्राप्तः । हर्षातिशयाद्द्विजेति पुनरुक्तिर्न दोषाय ।  
+५८ ॥ इतीति । यतो हृदयसुखमत एव श्रुतिसुखम् । आत्मवता स्वाधीनेन । विनीतं विनययुक्तम् । प्रथितैर्गुणैस्त्रिशङ्कुस्वर्गारोहणादिभिर्यशो यस्य । गुणैः शमदमादिभिः । परमऋषिः । ऽऋत्यकःऽ इति प्रकृतिभावः ।  
+५९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डेऽष्टादशः सर्गः ।  
+तदिति । अद्भुतविस्तरं दैवतं हि भवान्ममेत्याद्युक्तिरूपमाश्रर्यप्रपञ्चम् ।  
+बालानां कपोलसमीपशिखा काकपक्षः । नन्वनेन बालेन किं करिष्यसीत्यत्राह-शक्त इत्यादि । मया । पितृस्थानीयेनेति शेषः । दिव्यं तेजो वैष्णवं तेन । युक्त इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तर्हि कुतो न तौ शप्तौ ? तत्राह न चेति । तत्र हेतुमाह तथेति । सा चर्या  
+यज्ञाचारः । तथाभूता हि शापानर्हकाला हि । अतः तत्र मारीचसुबाह्वोः शापो न  
+मुच्यते
+
+तत्र मया किं कर्त्तव्यं तत्राह स्वपुत्रमिति । काकपक्षः बालस्य शिखा,  
+काकपक्षधरमपीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु कथं तयोः शान्तिरित्यत आह स्वपुत्रमिति । हे राजशार्दूल सत्यपराक्रमं  
+कापट्यसंसर्गरहितपराक्रमविशिष्टं काकपक्षधरं बालानां कपोलसमीपवर्तिशिखा  
+काकपक्षः तं धरति स तं, शूरं शौर्यविशिष्टं ज्येष्ठं स्वपुत्रं रामं मे  
+मह्यं दातुमर्हसि त्वं योग्यो ऽसि । एतेनानेनैव तच्छान्तिर्भविष्यतीति  
+ध्वनितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+किं तत इत्यतःस्वपुत्रमित्यादि । काकपक्षधरंबालानां शिखा काकपक्षः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -540,6 +868,11 @@ All three commentators define _kākapakṣa_ as the graceful side-locks of hair 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+By virtue of his own divine energy, he, being protected by me, is capable of even destroying those Rākṣasas disturbing the ceremony. And I will, without doubt, confer upon him manifold blessings, by means of which he will secure the golden opinions of the three worlds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -610,6 +943,49 @@ All three commentators define _kākapakṣa_ as the graceful side-locks of hair 
 
 What is the “manifold blessing” (_śreyo bahurūpam_) that Viśvāmitra promises to bestow upon Rāma? **Govindarāja** and **Śiromaṇi** explain that it encompasses the gift of all the celestial _astras_, the deliverance of Ahalyā, the breaking of Śiva’s bow, and his marriage to Sītā, winning fame across the three worlds; **Tilaka** adds that it also signifies imparting the supreme spiritual wisdom of the Self (_paramārtharūpaṃ śreya ātmasvarūpam_) taught in the _Yogavāsiṣṭha_.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विकर्तारो विघ्नकर्तारस्तेषां विनाशनेऽपि शक्तः, किं पुनर्मद्यज्ञरक्षणे । मारीचसुबाहुसेनाभिप्रायेण तेषामिति बहुवचनम् । राज्ञो दानप्ररोचनायाह-श्रेयश्चेति । बहुरूपमस्त्रदानविवाहादिरूपम् । किंच मुखपाण्डुत्वादिनिवर्तकं बहुरूपं विपुलतरं परमार्थरूपं च श्रेय आत्मस्वरूपं प्रदास्यामि वसिष्ठद्वारा दापयिष्यामि । बोधयिष्यामीत्यर्थः । रामस्य शुद्धमुक्तस्वभावत्वेऽपि लोकानां तत्त्वबोधनमेव रामबोधनस्य फलम् । सनत्कुमारशापवशात्तिरोहितस्य ज्ञानस्य प्रादुर्भूतिश्च फलमिति बोध्यम् । तदुक्तमादित्यपुराणे- ऽविज्ञानमेतदखिलं विश्वाकारमबुद्धयः । पश्यन्ति ज्ञानिनस्त्वेकमात्मरूपमिदं जगत् ॥ दुर्विज्ञेयं वसिष्ठेन रामाय कथितं पुरा । ऽ इति स्कन्दं प्रति शिवोक्तेः । योगवासिष्ठे स्फुटतरमेतत् । मुख्यश्रेयश्च विष्णुपुराणे द्वितीयांशे--ऽतन्मह्यं प्रणताय त्वं यच्छ्रेयः परमं द्विज । तद्वदाखिलविज्ञानजलवीच्युदधिर्भवान् ॥ ऽ इति राजप्रश्ने पुत्रस्वर्गादीनामापेक्षिकश्रेयस्त्वेऽपि न परमार्थरूपं श्रेयस्त्वमित्युक्त्वा ऽएको व्यापी समः शुद्धो निर्गुणः प्रकृतेः परः । जन्मवृद्ध्यादिरहित आत्मा सर्वगतोऽव्ययः ॥ परं ज्ञानमयो सद्भिर्नामजात्यादिभिर्विभुः । न योगवान्न युक्तोऽभून्नैव पार्थिव योक्ष्यते ॥ तस्यात्मपरदेहेषु सतोऽप्येक मयं हि यत् । विज्ञानं परमार्थोऽसौ ऽ इति जडभरतोक्त्यात्मस्वरूपमेव परमार्थश्रेयस्त्वेन दर्शितम् । तथात्रैव- ऽआत्मा ध्येयः सदा भूपयोगयुक्तैस्तथापरम् । श्रेयस्तस्यैव संयोगः श्रेयो यः परमात्मना ॥ ऽ इत्युक्तं प्रघट्टकान्तरे । तथा जीवपरमात्मनोर्यः संयोग उपाधिनिर्गमरूपः स परं श्रेय इति तदर्थः । ऽविभेदजनकेऽज्ञाने नाशमात्यन्तिकं गते । आत्मनो ब्रह्मणो भेदमसन्तं कः करिष्यतिऽ इति प्रघट्टकान्तरोक्तः ऽपरमात्मात्मनोर्योगः परमार्थ इतीर्यतेऽ इति तेनैवोक्तवाच्चेत्यलम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बालो ऽयं कथं तौ नाशयिष्यति ? तत्राह शक्त इति । मया कर्त्रा तेजसा करणेन ।  
+विकर्त्तारः
+
+विघ्नकर्तारः, तेषाम् । न केवलं तयोरिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शक्त इति । विकर्तारः विघ्नकर्तारः । तेषामपि न द्वयोरेवेति भावः । दिव्यतेजो वैष्णवम्, तेन । युक्त इति शेषः
+
+श्रेय इति । बहुरूपं बहुप्रकारम् । लोकानां लोकेषु । ये मद्दत्तास्त्रादिना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नन्वयं बालत्वात् तच्छान्तिं कथं विधास्यतीत्यत आह शक्त इति । दिव्येन  
+प्राकृतविलक्षणेन स्वेन स्वकीयेन तेजसा विशिष्टः मयापि गुप्तः  
+तत्तेजःस्मारकत्वेन रक्षितः एषः रामः ये विकर्तारो विघ्नकर्तारो राक्षसाः  
+तेषां विनाशने शक्तः समर्थ एव । एतेन यदि सर्वराक्षसविनाशने समर्थस्तर्हि  
+एतयोर्विनाशने समर्थ इति किं वक्तव्यमिति काव्यार्थापत्तिरलङ्कारो ध्वनितः
+
+तवापि यशो भविष्यतीति बोधयन्नाह श्रेय इति । अस्मै रामाय बहुरूपमनेकविधं  
+श्रेयः कल्याणसाधनं प्रदास्यामि येन कल्याणसाधनेन त्रयाणां लोकानां ख्यातिं  
+गमिष्यत्येव, अत्र अस्मिन्विषये संशयः नैव कार्यः । एतेनास्य विवाहं  
+कारयिष्यामीति सूचितम् । चापी एवार्थौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+किमेतेन पितृमातृपरिपालनीयेन बालेनेत्यतः--शक्त इत्यादि । मयेति ।
+
+पितृस्थानीयेनेति शेषः । दिव्येन स्वेन तेजसा तु ये राक्षसा विकर्तारःविघ्नकर्तारः तेषां विनाशने ऽपि शक्तः । अतो नाप्रयोजनतैतन्नयनस्य
+
+बहुरूपमिति । ऐहिकामुष्मिकबहुविषयत्वेन बहुविधत्वम् । त्रयाणामिति । त्रिष्वपीति यावत् । येनेति । मत्प्रवृत्तश्रेयसेति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -619,6 +995,20 @@ What is the “manifold blessing” (_śreyo bahurūpam_) that Viśvāmitra prom
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And encountering Rāma, they will by no means be able to stand him, nor is there any other who dares to slay them.
+</details>
+
+<details><summary>Griffith</summary>
+
+Be sure those fiends can never stand 
+Before the might of Ráma's hand,
+
+And mid the best and bravest none 
+Can slay that pair but Raghu's son.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -672,6 +1062,39 @@ _________________
 
 Whereby he shall attain renown throughout all the three worlds (_trayāṇām api lokānāṃ yena khyātiṃ gamiṣyati_)! Encountering Rāma, those two demons cannot possibly stand their ground in any way—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्रयाणाम् । त्रिष्वित्यर्थः । येन महत्तास्त्रादिना । आसाद्य । युद्ध इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+श्रेयश्चेति । बहुरूपं बहुविधम् । कीदृक्श्रेयस्तत्राह त्रयाणामिति ।  
+लोकानां मध्ये ख्यातिं विश्वामित्राध्वरत्राता अहल्याशापमोक्षदः  
+हरधनुर्भञ्जक इत्येवंरूपां कीर्तिम्
+
+कथं बालस्तन्निरसने प्रभविष्यति ? तत्राह न चेति । अहमेव तदर्थं  
+यास्यामीत्यत्राह न च ताविति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आसाद्य । युद्धे इति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+न चेति । तौ मारीचसुबाहू राममासाद्य प्राप्य स्थातुं कथञ्चनापि न शक्तौ  
+भविष्यत इति शेषः । नन्वितो योद्धारो नीयन्तां किं रामेणेत्यत आह राघवात्  
+रामात् अन्यो भिन्नः पुमान् तौ मारीचसुबाहू हन्तुं नैवोत्सहते । च शब्दो  
+ऽप्यर्थे । अपरे एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आसाद्येति । तत्पुरतो युद्ध इति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -690,6 +1113,20 @@ Proclaiming ‘I know the great-souled Rāma of unfailing valor, and so too does
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And puffed up wiṃ energy, they have become ensnared at the hands of Kāla, (Yama, the god of death.) and, O tiger of a monarch, they are no match for Rāma.
+</details>
+
+<details><summary>Griffith</summary>
+
+Entangled in the toils of Fate 
+Those sinners, proud and obstinate,
+
+Are, in their fury overbold, 
+No match for Ráma mighty-souled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -737,6 +1174,38 @@ Nor is any man other than Rāghava capable of slaying those two (_na ca tau rāg
 
 Why does Viśvāmitra say “No man other than Rāghava can slay them” (v. 12ab)? **Govindarāja** and **Śiromaṇi** note that this preempts Daśaratha’s offer to march in person with his royal army (_aham eva tadarthaṃ yāsyāmīty atrāha_): because of the demons’ boons and illusions, none save Rāma can vanquish them. On _putragataṃ sneham_ (v. 13c), **Tilaka** captures the heart of Viśvāmitra’s admonition: “Do not harbor ordinary paternal anxiety toward Rāma, thinking him a mere mortal child; know him to be transcendent divine energy!” Both **Tilaka** and **Govindarāja** point out that the past participle _hatau_ (“already slain,” v. 14b) signifies the utter certainty and ease of their destruction (_bhūtapratyayena vadhasya sukaratvaṃ dhvanyate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रामस्य रामवार्यिस्य । पुत्रगतं पुत्रविषयम् । राम इति शेषः । नायं तव पुत्रः । किं तर्हि । दिव्यमेतत्लेज इति तात्पर्यम् ।
+
+तत्र हेतुमाह - अहमिति । हताविति भूतप्रत्ययेन वधस्य सुकरत्वं ध्वन्यते । रामं निरतिशयवैभवविष्णुतेजोऽशावताररूपम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तथापि महावीर्यौ तौ कथं जेतुं शक्यावित्याशङ्क्य पापवशेनासन्नकालौ न रामस्य  
+पर्याप्तावित्याह वीर्येति । उत्सिक्तौ गर्वितौ । कालः यमः स एव पाशः  
+तद्वशङ्गतौ
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वीर्योत्सिक्तौ दृप्तौ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु तयोरतिबलवत्त्वात् कथं बालेन पराभूतिरित्यत आह वीर्येति । हे  
+राजशार्दूल वीर्योत्सिक्तौ अतिवीर्यहेतुकगर्वविशिष्टौ, अत एव पापौ  
+पापाचारौ, अत एव कालपाशवशं गतौ तौ मारीचसुबाहू रामस्य रणाजिरे रामरणभूमौ  
+पर्याप्तौ योद्धुं परिपूर्णौ नैव भविष्यतः । हिशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कुतो रामादन्यो हन्तुं नोत्सहत इत्यतःवीर्येत्यादि । रामो वा कथं हन्यादित्यतः--कालेत्यादि । रामस्यवीर्यायेति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -746,6 +1215,11 @@ Why does Viśvāmitra say “No man other than Rāghava can slay them” (v. 12a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Nor, O king, ought you to indulge in paternal affection. For ten nights only Rāma is to remain there, with the object of slaying those foes to my sacrifice, those Rākṣasas ḍisṃrbing the rites.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -783,6 +1257,31 @@ Why does Viśvāmitra say “No man other than Rāghava can slay them” (v. 12a
 
 They are no match at all for the great-souled Rāma (_rāmasya na paryāptau mahātmanaḥ_), O tiger among kings! Nor ought you to indulge in mere paternal fondness toward your son (_na ca putragataṃ snehaṃ kartum arhasi_), O lord of earth.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न चेति । पुत्रकृतं पुत्रत्वकृतम् । हताविति भूतप्रत्ययेन वधस्य सुकरत्वं  
+सूचितम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नेति । पुत्रकृतं स्नेहं पुत्रत्वेन कृतं स्नेहं कर्तुं नार्हसि, किन्तु परावरवस्तुत्वेन कर्तुमर्हसि । हतौ विद्धीति भूतप्रत्ययेन वधस्य सुकरत्वं सूचितम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+न चेति । हे पार्थिव पुत्रकृतं पुत्रविषयकं स्नेहं  
+तद्दानप्रतिबन्धकीभूतप्रेमाणं कर्तुं नैवार्हसि । अनेन नैव तयोः  
+शान्तिर्भविष्यतीत्येतद्गमनं निरर्थकमित्यपि संशयो न कार्य इति बोधयन्नाह  
+तौ राक्ष्ासौ अनेन हतौ निहतप्रायौ इति ते तवाग्रे अहं प्रतिजानामि इति ।  
+विद्धि जानीहि इति शब्दावध्याहृतौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पुत्रं गतंपुत्रगतम् । ऽद्वितीया श्रितऽ इत्यादिना समासः । अस्मासु विसर्जनप्रतिबन्धभूतमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -792,6 +1291,29 @@ They are no match at all for the great-souled Rāma (_rāmasya na paryāptau mah
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+I tell you, do you consider the Rākṣasas as already slain. I know full well Rāma of sterling prowess, as also the highly-energetic Vasiṣṭha and the other ascetics present here.
+</details>
+
+<details><summary>Griffith</summary>
+
+Nor let a father's breast give way 
+Too far to fond affection's sway.
+
+Count thou the fiends already slain: 
+My word is pledged, nor pledged in vain.
+
+I know the hero Ráma well [^gr1_1_21_p1_n1] [^gr1_1_21_p1_n2]
+
+[^gr1_1_21_p1_n1]: Great joy, according to the Hindu belief, has this effect, not causing each particular hair to stand on end, but gently raising all the down upon the body.
+
+[^gr1_1_21_p1_n2]: The Rákshasas, giants, or fiends who are represented as disturbing the sacrifice, signify here, as often elsewhere, merely the savage tribes which placed themselves in hostile opposition to Bráhmanical institutions.
+
+In whom high thoughts and valour dwell; 
+So does Vas'ishtha, so do these
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -903,6 +1425,87 @@ I solemnly pledge to you (_ahaṃ te pratijānāmi_): know those two _rākṣasa
 
 $19
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वज्ञाने संवादमाह-वसिष्ठोऽपीत्यादि । तेऽपि । एवं विदुरिति शेषः । त इति त्वमित्यर्थे । धर्मलाभं परमं यशश्च यदि स्थिरमिच्छसीत्यन्वयः । तेन रामदानं तवापि फलदभित्याशयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामस्य परब्रह्मत्वं सूचयन्नाह अहमिति । अहं बहुगुरूपासनेन लब्धज्ञानः ।  
+यद्वा योगबलसाक्षात्कृतपरावरतत्त्वयाथात्म्यः । भवांस्तु केवलकर्मठः । अहं  
+जटावल्कलधारीं, त्वं तु क्रोधभराक्रान्तः । अहं सात्त्विक प्रकृतिः, त्वं  
+तु राजसः । अहं ऽगर्भभूतास्तपोधनाःऽ इत्युक्तरीत्या रामस्य गर्भभूतः, त्वं  
+तु रामे गर्भत्वाभिमानी । योगक्रमज्ञानवानहम्, त्वं तु भोगक्रमज्ञः । अहं  
+मोक्षकामेष्टिकृत्, त्वंतु पुत्रकामेष्टिकृत् । अहं धर्ममोक्षपरः, त्वं तु  
+अर्थकामपरः । एतत्सर्वं प्रसिद्धपरामर्शिना अहमित्यनेन सर्वनामशब्देनोच्यते  
+। ननु "सो अङ्ग वेद यदि वा न किलेति वेदस्सन्देग्ध्यनर्घविदमात्मनि  
+रङ्गनाथम् ।" "विधिशिवसनकाद्यैर्ध्यातुमत्यन्तदूरम्" इत्युक्तरीत्या  
+अपरिच्छिन्नं वस्तु कथं त्वया ज्ञातमित्यत्राह महात्मानम्,  
+अपरिच्छिन्नमहिमतया वेद्मीत्यर्थः । तथा च श्रुतिः "वेदाहमेतं पुरुषं  
+महान्तम्" इति श्रुतौ एतमिति सौलभ्यमुच्यते । पुरुषमिति पराक्रमः,  
+तदुभयमप्याह रामं सत्यपराक्रममिति । परत्वसौलभ्ये हि  
+राज्ञश्छत्रचामरवदसाधारणे । यद्वा "तेजसां हि न वयः समीक्ष्यते" इति बाल्ये  
+ऽपि निरवधिकवैभवम् । यद्वा महात्मानं "सत्यस्य सत्यम्" इति वदात्मनो  
+जीवस्याप्यात्मानम् "य आत्मनि तिष्ठन्" इत्यादि श्रुतेः । यद्वा आत्मा देहः  
+"आत्मा जीवे धृतौ देहे" इत्यमरः । अप्राकृतदिव्यमङ्गलविग्रहमित्यर्थः । "न  
+तस्य प्राकृता मूर्तिः" इति स्मृतेः । यद्वा महात्मानं महास्वभावम् "अभयं  
+सर्वभूतेभ्यो ददाम्येतद्व्रतं मम" इति वक्ष्यमाणत्वात् । यद्वा रामं  
+महात्मानम् अवतारकृतमहास्वभावयुक्तम् "स उ श्रेयान् भवति जायमानः" इति  
+श्रुतेः । सत्यपराक्रमं सदैकरूपपराक्रमम् "नाविजित्य निवर्तते" इति  
+वक्ष्यते । यद्वा सत्यपराक्रमं परमार्थपराक्रमम् । यद्वा  
+सत्यात्परानाक्रमतीति तथा "गच्छानुजानामि" इति बहुवारं  
+प्रकृतिसम्बन्धकृतप्रातिकूल्यनिवर्तने यत्नं कृत्वां तथाप्यननुकूलत्वे तान्  
+हन्तीत्यर्थः । यद्वा अयत्नकालेपि शत्रुभयङ्करः "सुखसुप्तः परन्तपः" इति  
+वक्ष्यति । संस्थानविशेषौज्ज्वल्यदर्शनेन शत्रुहृदयविदारक इति भावः । नाहं  
+कार्यवशेन वदामीत्याह वसिष्ठो ऽपीति । आप्ततमो हि भवतः कुलाचार्यो वसिष्ठः  
+। अपिशब्दो विरोधे, अस्मद्विरोध्यपीत्यर्थः । यद्वा समुच्चये । महातेजाः  
+सरस्वतीवल्लभपुत्रः योगसिद्धज्ञानः । यद्वा यद्वाक्येनाहं ब्रह्मऋषिरभवं  
+सोपीत्यर्थः । यद्वा "सत्यं वद धर्मं चर" इति तव उपदिश्य स्वयमनुष्ठाता ।  
+ननु "यद्ब्राह्मणश्चाब्राह्मणश्च प्रश्नमेयातां ब्राह्मणायाधिब्रूयात्" इति  
+तव मम च विवादे अस्य त्वयि पक्षपातः स्यादित्राह चेति ।  
+राजद्वारसम्बन्धरहिततया पक्षपातशून्याः "तस्य धीराः परिजानन्ति योनिम्"
+
+इति अवताररहस्यवेदिनः । ये चेमे ऽपुलस्त्यो ऽगस्त्यःऽ इति  
+प्रसिद्धाचार्यपदनिर्वाहकाः । यद्वा ऽगर्भस्थऋषिर्वामदेवः प्रतिपेदेऽ  
+ऽसप्तकल्पस्थितो मुनिःऽ इत्यादिनोत्तरोत्तरं ब्रह्मविदग्रेसरा  
+वामदेवमार्कण्डेयादयः तिष्ठन्त्येते तव प्रियकराः । केवलपरमैकान्तिनो  
+विजानन्तीत्याह तपसि स्थिताः । कायिकव्यापारादीन् विना सदा तपसि स्थिताः ।  
+तानेकैकशो रहसि पृष्ट्वा तैरनुमतं चेत् रामं मे देहीति भावः । तपसि स्थिताः  
+कायक्लेशसहाः । यद्वा ज्ञानयोगनिष्ठाः "तप आलोचने" । "तस्मान्न्यासमेषां  
+तपसामतिरिक्तमाहुः" इत्युक्तन्यासनिष्ठा वा
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अहं वेद्मीत्यादिना परत्वमेव विशदयति महात्मानं परमात्मानम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नन्वनेन तौ राक्षसौ निहतप्रायौ इति भवद्भिः कथं निश्चितमित्यत आह अहमिति ।  
+महात्मानं महः सर्वपूजनीयः आत्मा स्वरूपं यस्य, किञ्च महानां  
+सर्वपूज्यानामात्मानं नियन्तारम्, किञ्च महान्  
+साक्षात्स्वप्रकाशब्रह्मद्वारा ब्रह्मादीनां च सर्वत्र परिपूर्णः आत्मा  
+स्वरूपं यस्य तं, सत्यपराक्रमं सत्यः कापट्यरहितः पराक्रमो यस्य स तं रामं  
+सहृदयाभिरामदातारमहं वेद्मि । स्वकार्यवशादेष एवं वदतीति भ्रमं निवारयन्नाह  
+महातेजाः परमतेजस्वी वसिष्ठश्च वेत्ति । एवं तपसि परमविचारे इह स्थिताः  
+निरताः ये ऽन्ये महात्मानः वामदेवप्रभृतयः ते ऽपि विदन्ति । हिशब्दोप्यर्थे  
+। एतेन यो ब्रह्मादिनियन्ता यस्य ब्रह्मादिसृष्टिजनितराक्षसादिकर्मकं हननं  
+न किञ्चित् श्रमावहमिति स्वनिश्चये हेतुर्ध्वनितः । न च "यस्यामतं तस्य मतं  
+मतं यस्य न वेद सः" इत्यादिश्रुत्या परमात्मा मम विज्ञात इति  
+वदतामज्ञानवत्ता प्रतिपादनात् परमप्रमाणभूतेन ज्ञानिना विश्वामित्रेण  
+राममहं वेद्मीति कथमुक्तमिति वाच्यम् तच्छ्रुतीनां  
+परमात्मैश्वर्यादिसाकल्यज्ञानविषयत्वनिषेधतात्पर्यकत्वात् । अत एव "यतो  
+वाचो निवर्तन्ते अप्राप्य मनसा सह । वेदाहमेतं पुरुषं महान्तम्"  
+इत्यादिश्रुतयः सानुकूलाः इति दिक्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कुत एवमित्यतःअहमित्यादि । रामं वेद्मीति । निरतिशयवैभवश्रीहिरण्यगर्भतेजोविभूत्यवताररूपं रामतत्त्वमित्यर्थः । उक्ततत्त्वज्ञानं ब्रह्मर्षिमात्रसिद्धमित्युच्यतेवसिष्ठ इत्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -912,6 +1515,19 @@ $19
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And if you, O king, set your heart upon acquiring religious merit and high fame on earth, do you then grant me Rāma!
+</details>
+
+<details><summary>Griffith</summary>
+
+Engaged in long austerities. If thou would do the righteous deed,
+
+And win high fame, thy virtue's meed, 
+Fame that on earth shall last and live,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -954,6 +1570,16 @@ $19
 
 And so too does the resplendent Vasiṣṭha know him (_vasiṣṭho ’pi mahātejāḥ_), as well as these other sages here established in austerity (_ye ceme tapasi sthitāḥ_). If you desire enduring religious merit and supreme renown upon earth—
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदीति । यदि ददते ददीरन्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+न केवलं मत्कार्यमात्रसिद्धिः, अपि तु तवापि यथेच्छसि तथा कुर्वित्युच्यते--यदीत्यादि । यदि धर्मलाभमिच्छसि, भुवि स्थितंशाश्वतीं प्रतिष्ठाम् परमं यशश्च यदीच्छसि तदा तेतव सुतंरामं मेमह्यं दातुमर्हसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -963,6 +1589,25 @@ And so too does the resplendent Vasiṣṭha know him (_vasiṣṭho ’pi mahā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O Kākutstha,[^dutt_19_n1] if your counsellors together with the Brāhmaṇas having Vasiṣṭha at their head, consent, do you then dismiss Rāma!
+
+[^dutt_19_n1]: From Kakud, an emblem of royalty, and Stha, residing, meaning a prince, the grandson of Ikṣvāku.
+
+Even this is my wish, and he also has come of age.
+</details>
+
+<details><summary>Griffith</summary>
+
+To me. great King, thy Ráma give. If to the words that I have said,
+
+With Saint Vas'ishtha at their head 
+Thy holy men, O King, agree,
+
+Then let thy Ráma go with me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1006,6 +1651,21 @@ And so too does the resplendent Vasiṣṭha know him (_vasiṣṭho ’pi mahā
 
 Then, O lord of kings, you ought to give Rāma to me! If your ministers, O Kākutstha, grant their consent (_yady abhyanujñāṃ dadate tava mantriṇaḥ_)—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इदानीं रामदाने किञ्चिच्चेष्टादिना राज्ञो वैमनस्यमालक्ष्याह यदीति । हे  
+गजेन्द्र महाराजाधिराज ते तव धर्मलाभम् अपूर्वधर्मप्राप्तिं स्थितं स्थिरं  
+परममत्युत्कृष्टं भुवि यशश्च यदीच्छसि तर्हि मे मह्यं रामं दातुमेव अर्हसि  
+त्वं योग्यो ऽसि । एतेन यदि रामं न दास्यसि तर्हि ते यशःप्रभृतीनां  
+वृद्धिर्न भविष्यत्यतो ऽवश्यं दातव्यो राम इति बोधितम् । एकश्चशब्द एवार्थे  
+॥ १।१९। १५ ॥
+
+यदीति । हे काकुत्स्थ दशरथ वसिष्ठप्रमुखाः सर्वे तव मन्त्रिणः यदि  
+अभ्यनुज्ञामनुमतिं ददते
+
+ततस्तर्हि मे मदर्थं रामं विसर्जय प्रेषय
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1015,6 +1675,16 @@ Then, O lord of kings, you ought to give Rāma to me! If your ministers, O Kāku
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you, therefore, part with your son, the lotus-eyed Rāma, for the ten days of the sacrifice!
+</details>
+
+<details><summary>Griffith</summary>
+
+Ten nights my sacrifice will last,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1061,6 +1731,31 @@ All of them headed by Vasiṣṭha (_vasiṣṭhapramukhāḥ sarve_)—then dis
 
 **Tilaka** and **Śiromaṇi** interpret _asaṃsaktam_ as an adjective qualifying Rāma: having passed early childhood, he is free from clinging attachment to his parents (_atītabālyatvān mātāpitṛ-sakti-rahitam_), or inwardly unattached because he is the Supreme Lord (_īśvaratvāt kvāpy anāsaktam_); **Govindarāja** takes it adverbially: “give him without delay” (_avilambitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मे मह्यम् । किंच मन्त्रिणां संमतेऽपि दातुमर्हसीत्याह- यदीत्यादि । अभ्यनुज्ञां रामदानविषयकानुमतिम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अभिप्रेतमिति । यज्ञस्य दशरात्रं दशादिनान्येव, अतः अभिप्रेतम् अभिमतम् आत्मन इष्टं रामसंसक्तमविचारं यथातथा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभिप्रेतमिति । यज्ञस्य दशरात्रमेवावशिष्टमिति शेषः । अतः  
+अभिप्रेतमस्मदिच्छाविषयीभूतमसंसक्तं प्राप्तपौगण्डावस्थाकत्वेन  
+भ्रात्रादिविषयकात्यन्तासक्तियोग्यतारहितम्, किञ्च सर्वविलक्षणत्वेन  
+सर्वत्रामिलितं राजीवलोचनमात्मजं पुत्रं रामं दातुमर्हसि । हिरेवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यदि मदुक्तार्थो मद्वचनमात्रतस्ते हितं न भाति, अथापि त्वदिष्टसंमतानामेव वचनानुयोगं कुर्वित्युच्यतेयद्यपीत्यादि । अनुज्ञारामदानविषयकानुमतिः । ततो ऽपितदापि वा इति योजनार्थः
+
+नापि चिरविप्रयोगः पुत्रेण ते इत्याह--अभिप्रेतमित्यादि । इष्टमिति यावत् । असंसक्तमिति । अतीतबाल्यत्वान्मातापितृकसक्तिरहितं रामं दातुमर्हसि । हियस्मात् यज्ञस्य दशरात्रंयज्ञसम्बधी दशरात्रपरिमितकाल एव राजीवलोचनं रामं अपेक्षते यज्ञपूर्तये, दशानां रात्रीणां समाहारः, द्विगुरेकवचनम्, ततः ऽअहस्सर्वऽ इत्यादिना सङ्ख्यापूर्वरात्र्यन्तादप्यच् । ऽरात्राह्रऽ इत्यादिना पुंस्त्वम् । ऽकालाध्वनोःऽ इति द्वितीया
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1078,6 +1773,24 @@ Reassuring the king that the sacrifice requires Rāma for only ten nights, Viśv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you act so, O descendant of Raghu, that the time appointed for the ceremony may not be overpassed. Good betide you! Let not your mind indulge in grief!
+</details>
+
+<details><summary>Griffith</summary>
+
+And ere the stated time be past 
+Those wicked fiends, those impious twain,
+
+Must fall by wondrous Ráma slain. Let not the hours, I warn thee, fly,
+
+Fixt for the rite, unheeded by; 
+Good luck have thou, O royal Chief,
+
+Nor give thy heart to needless grief."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1125,6 +1838,24 @@ Reassuring the king that the sacrifice requires Rāma for only ten nights, Viśv
 
 As **Tilaka** and **Govindarāja** observe, _daśarātraṃ hi yajñasya rāmaṃ_ in v. 18ab construes directly with _dātum arhasi_ at the end of v. 17: to console Daśaratha, Viśvāmitra assures him that separation from Rāma will not be long—the sacrificial vow requires his presence for only ten nights (_nāti-cira-viprayogasthe kṣaṇa ity āha_, **Tilaka**). On _dharmārthasahitam_ (v. 19d), **Tilaka** explains that Viśvāmitra’s speech combines _dharma_ (protecting the Vedic sacrifice) with _artha_ (Rāma’s acquisition of divine _astras_ and his bride Sītā).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नात्येति नातिक्रमिष्यति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । हे राघव रघुकुलोद्भव दशरथ यथा येन दानप्रकारेण अयं मम यज्ञस्य कालः  
+नात्येति नातिक्रामति तथा तेन प्रकारेण कुरुष्व । शीघ्रं रामं देहीत्यर्थः  
+। ततस्ते तव भद्रं कल्याणम्, अतो ऽतिशोके मनो मा कृथाः । राघव इति  
+सम्बोधनेन रघुकुलोद्भवत्वेनापि दानाद्विरामस्तवानुचित इति सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हे राघवदशरथ ममा ऽयं यज्ञस्य कालो यथायथोक्तकालं च नात्येतिनाभ्याधिककालविलम्बी भवतीत्यर्थः । आवृत्तिरपीह । तदयमर्थः । हे राघव ममा ऽयं यज्ञस्य कालो यथा नात्येतिनातिपतेत् तथा कुरुष्वेति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1134,6 +1865,17 @@ As **Tilaka** and **Govindarāja** observe, _daśarātraṃ hi yajñasya rāma�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having said these words consistent with virtue and interest, the mighty-minded and highly-powerful Viśvāmitra paused.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thus in fair words with virtue fraught 
+The pious glorious saint besought.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1172,6 +1914,18 @@ On saying those words that comprise fairness and meaningfulness that virtue-soul
 
 Do thus—may all good betide you (_bhadraṃ te_)—and do not set your mind upon grief (_mā ca śoke manaḥ kṛthāḥ_)!” Having thus spoken these words fraught with _dharma_ and purpose (_dharmārthasahitaṃ vacaḥ_), the righteous-souled—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । धर्मात्मा वेदबोधितकर्मप्रवर्तनविषयकयत्नवान् महातेजाः महामुनिः  
+अतितपश्चर्यावत्त्वेन सर्वमुनिश्रेष्ठो विश्वामित्रः धर्मार्थसहितमितीदं  
+वचः एवमनेन प्रकारेण उक्त्वा विरराम निववृते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+धर्मार्थसहितंधर्मप्रयोजनसहितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1181,6 +1935,17 @@ Do thus—may all good betide you (_bhadraṃ te_)—and do not set your mind up
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And hearing the auspicious words of Viśvāmitra, that foremost of kings shook with a mighty sorrow, and became bewildered.
+</details>
+
+<details><summary>Griffith</summary>
+
+But the good speech with poignant sting 
+Pierced ear and bosom of the king,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1211,6 +1976,14 @@ Viśvāmitra of mighty splendor and vast wisdom ceased speaking (_virarāma_). H
 
 On v. 21, **Tilaka** notes that the middle (_ātmanepada_) inflection in _vyaṣīdata_ (for classical _vyaṣīdat_) and the sandhi in _tadotthāya_ are archaic epic usages (_chāndasas taṅ_). What is the fear (_bhayānvitaḥ_) that seizes Daśaratha? **Tilaka** explains it as dread of separation from his beloved son and of the _rākṣasas_’ ferocity (_rakṣo-nimitta-putra-viyoga-bhayānvitaḥ_), while **Śiromaṇi** explains it as fear of incurring Viśvāmitra’s curse if he withholds Rāma after pledging his word (_putradānābhāve tac-chāpa-hetuka-bhīti-viśiṣṭaḥ_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । राजेन्द्रो महाराजाधिराजः स प्रसिद्धो दशरथः शुभं मङ्गलप्रदं  
+तद्विश्वामित्रवचो निशम्य श्रुत्वा तीव्रं दुःसहं शोकमभ्यागमत्प्राप ।  
+भयान्वितः पुत्रदानाभावे तच्छापहेतुकभीतिविशिष्टः सन् व्यषीदत च । विनापि  
+चं समुच्चयः । ऽशोकेन महता विष्टश्चचाल च मुमोह चऽ इत्यपि पाठान्तरम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1223,6 +1996,17 @@ On v. 21, **Tilaka** notes that the middle (_ātmanepada_) inflection in _vyaṣ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then, having regained his senses, he rose up, and became cast down through apprehension. Having heard the words of the ascetic, capable of rending the mind and heart, the high-souled king of men became stricken with grief and shook on his seat.
+</details>
+
+<details><summary>Griffith</summary>
+
+Who, stabbed with pangs too sharp to bear, 
+Fell prostrate and lay fainting there.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1310,6 +2094,56 @@ This way on hearing that word of the saint Vishvamitra which is explicitly slitt
 **19.22 (hṛdayamanovidāraṇam & Govindarāja’s Metrical Note Vṛttaṃ copajātibhedaḥ)**
 
 How are _hṛdaya_ and _manas_ distinguished in _hṛdayamanovidāraṇam_? **Tilaka** glosses _hṛdaya_ as the individual self dwelling in the lotus of the heart (_hṛdayapuṇḍarīkavarty ātmanaḥ_) and _manas_ as the inner organ of thought (_antaḥkaraṇam_), while **Govindarāja** glosses _hṛdaya_ as the physical seat of the mind (_mano-’dhiṣṭhānam_). At the close of the verse, **Govindarāja** explicitly notes the rare, agitatedly resolved concluding meter: वृत्तं चोपजातिभेदः (“and the meter is a variety of _Upajāti_” [of the _Aupacchandasika/Pramitākṣarā_ class, opening each pāda with a rapid burst of short syllables mirroring the king’s trembling heart]).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततस्तदा । अभिप्रेतं ममेष्टम् । तव चासंसक्तमतीतबाल्यत्वान्मातापितृसक्तिरहितम्, ईश्वरत्वात्क्वाप्यनासक्तमिति व्यङ्ग्यम्
+
+दिप्रवृत्त्यनर्हेत्यर्थः । अतः स्वपुत्रमित्यादि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । शोकं दुःखं व्यषीदत दुःखितोभूत्, विषण्णमुखोभूदित्यर्थः
+
+इति हृदयमनोविदारणं मुनिवचनं तदतीव शुश्रुवान् ।
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे एकोनविंशः सर्गः ॥  
+१९ ॥
+
+इतीति । हृदयं मनोधिष्ठानम् । अतीव अत्यर्थं व्यथितमनाः । महान् कुलेन  
+महान् । विचचाल मुमूर्च्छेत्यर्थः । महदितिपाठे महदत्यर्थं व्यथितमनाः अतीव  
+विदारणमिति सम्बन्धः । वृत्तमुपजातिभेदः
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने एकोनविंशः सर्गः ॥ १९ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इतीति । हृदयमनोविदारणं हृदयं मनसो ऽधिष्ठानम् । अतीवेत्येतद्धृदयमनोविदारणमित्यनेन सम्बध्यते । महदत्यर्थं व्यथितमना इति सम्बन्धः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां एकोनविंशः सर्गः ॥ १९ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह इतीति । सहृदयमनोविदारणं हृदयसहितमनश्चालकं  
+तन्मुनिवचनमतीव अत्यन्तं शुश्रुवान् महान् सर्वपूज्यो महात्मा  
+अतिधैर्यविशिष्टो नरपतिः राजा व्यथितमना अभवत् । आसनात्प्रचचाल च ।  
+मूर्च्छितो ऽभवदित्यर्थः । एतेन राजनिष्ठप्रीतेरतिशयो ध्वनितः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+व्यषीदत । ऽप्राक्सितादड्व्यवाये ऽपिऽ इति षत्वम् । व्यत्ययादात्मनेपदम् । भयान्वितःरक्षोनिमित्तपुत्रविपत्तिभययुक्तः
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे एकोनविंशः सर्गः
+
+--
+
+हृदयंहृदयपुण्डरीकं, तद्वर्त्यात्मा तथेत्युच्यते । मनःतदन्तःकरणम् । अतीवअत्यर्थम् हृदयादि विदारणमिति योजना । महान् । सार्वभौम इति यावत् । महात्मामहाबुद्धिः । व्यथितमनाःमूर्च्छितचित्तः । आसनाच्चचालेति । अवस्थातुमशक्तो निस्संज्ञः पपातेति यावत् । आकार (२९ १२) मानः
 </details>
 </details>
 

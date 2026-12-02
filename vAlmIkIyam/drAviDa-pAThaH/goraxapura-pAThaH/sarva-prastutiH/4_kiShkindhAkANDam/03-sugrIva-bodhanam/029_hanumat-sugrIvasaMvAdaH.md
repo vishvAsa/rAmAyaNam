@@ -66,6 +66,56 @@ Approaching Sugrīva with reasoned, affectionate counsel, Hanūmān reminds him 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+No flash of lightning lit the sky. No cloudlet marred the blue on high.
+
+The Saras missed the welcome rain, 
+The moon's full beams were bright again.
+
+Sugríva, lapped in bliss, forgot 
+The claims of faith, or heeded not;
+
+And by alluring joys misled 
+The path of falsehood learned to tread
+
+In careless ease he passed each hour, 
+And dallied in his lady's bower
+
+Each longing of his heart was stilled, 
+And every lofty hope fulfilled.
+
+With royal Rumá by his side, 
+Or Tará yet a dearer bride,
+
+He spent each joyous day and night 
+In revelry and wild delight,
+
+Like Indra whom the nymphs entice 
+To taste the joys of Paradise.
+
+The power to courtiers' hands resigned, 
+To all their acts his eyes were blind.
+
+All doubt, all fear he cast aside 
+And lived with pleasure for his guide.
+
+But sage Hanumán, firm and true, 
+Whose heart the lore of Scripture knew,
+
+Well trained to meet occasion, trained 
+In all by duty's law ordained,
+
+Strove with his prudent speech to find 
+*Set* access to the monarch's mind.
+
+He, skilled in every gentle art 
+Of eloquence that wins the heart,
+
+Sugríva from his trance to wake, 
+His salutary counsel spake:
+</details>
+
 <details><summary>मूलम्</summary>
 
 समीक्ष्य विमलं व्योम गतविद्युद‍्बलाहकम् ।  
@@ -218,6 +268,103 @@ will pay heed to his words. [4-29-1, 2, 3, 4, 5, 6, 7, 8, 9a]
 
 **8:** —[words that were] beneficial, true, and salutary (_hitaṃ tathyaṃ ca pathyaṃ ca_), endowed with conciliation, righteousness, profit, and policy (_sāmadharmārthanītimat_), joined with affectionate regard (_praṇayaprītisaṃyuktam_), and inspiring firm conviction through trust (_viśvāsakṛtaniścayam_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्दो धर्मार्थयोः संग्रहो यस्य तम् । असतां मार्गं कामप्रवृत्तिलक्षणम् । अत्यर्थमाश्रयन्तमिति शेषः । एकान्तगतमानसं कामभोगाह्रैकान्तदेशगतचित्तम् ।
+
+निवृत्तकार्यं निष्पन्नवालिवधरूपस्वकार्यम् । सिद्धार्थं प्राप्तराज्यम् । अभिप्रेतानीप्सितानर्थान्प्राप्तवन्तम् ।
+
+स्वां पत्नीं रुमाम् ।
+
+उच्छिन्नराज्यसंदेहं मन्त्रिसौष्ठवेन नष्टराज्यपालन संदेहम् । निश्चितार्थो निश्चितसर्वशास्त्रार्थः, अतएवार्थतत्त्वज्ञः कर्तव्याकर्तव्यसकलार्थतत्त्वज्ञः । कालेति । कालोचितं धर्मविशेषमनुष्ठेयं वेत्ति तादृशः ।
+
+वाक्यैः प्रसादप्रयोजनैः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एव स्थितः स्वस्वामिना सर्वस्वामिहितानुगुणं कार्यमारुध्वानित्याहैकोन त्रिंशे-समीक्ष्येत्यादि हनुमान्वाक्यमब्रवीदित्यन्तमेकं वाक्यम् । हनुमान् उक्त गुणविशिष्टं व्योम उक्तगुणविशिष्टं सुग्रीवं च समीक्ष्य । हरीशं प्रसाद्य हरी श्वरमुपागम्य प्रणयाद्वाक्यमब्रवीदिति संबन्धः । विमलमित्यादिना सेनासन्ना हस्य प्रातकालत्वमुक्तम् । समृद्धार्थमित्यादिना समयातिक्रमहेतवः प्रदर्श्यन्ते । समृद्धार्थे संपूर्णरत्नवस्त्राभरणादिकम् । मन्दः अल्पः धर्मार्थयोः संग्रहः सम्पा दनं यस्य तम् । एकान्तगतमानसम् एकस्मिन् कामपुरुषार्थे अन्तं निश्चयं गतं मानसं यस्य तथोक्तम् । यद्वा असतां कामुकानां मार्गम् एकान्तगतम् अत्यन्तगतं मानसं यस्य स तथा । "तीव्रैकान्तानितान्तानि" इत्यमरः । निर्वृत्तकार्यं निष्पन्नवालिविधरूपकार्यम् । सिद्धार्थं प्रातराज्यम् । अभिप्रेतानी प्सितान् मनोरथान् राज्यप्राप्त्यनन्तरमेवं करिष्यामीति संकल्पविषयीभूता नर्थान् तारां च प्रातवन्तमिति संबन्धः । कृतार्थं निष्पन्नधनम् । मन्त्रिणामनवे  
+विशेषणविशिष्टं सुग्रीवं समीक्ष्य मधुरैर्वाक्यैर्हरीश्वरं प्रसाद्य हरीश्वरमुपागम्य हनुमान् प्रणयाद्वाक्यमब्रवीदिति सम्बन्धः । मन्दधर्मार्थसङ्ग्रहं मन्दौ स्वल्पौ धर्मार्थौ सङ्गृह्णातीति तथा । एकान्तगतमानसम् एकस्मिन्नेव कामपुरुषार्थे अन्तं निश्चयं गतं मानसं यस्य स तथोक्तः । निर्वृत्तकार्यं निष्पन्नवालिविधरूपकार्यम् । सिद्धार्थं प्रातराज्यम् । अभिप्रेतान् ईप्सितार्थान् मनोरथान् राज्यप्राप्यनन्तरमेवं करिष्यामीति मनोरथविषयभूतानर्थांश्च समीप्सितां तारां चापि प्रातवन्तमिति सम्बन्धः ॥ १-५ ॥
+
+हितम् उदर्कसुखं करम् । पथ्यं नीतिमार्गादनपेतम् । सामधर्मार्थनीतिमत् साम च धर्मार्थनीतिश्च साम धर्मार्थनीति तदस्यास्तीति तथा । विश्वासकृतनिश्चयम् आप्तवाक्यत्वविश्वासेन कृतनिश्चयम् ॥ टी०-प्रणयः प्रार्थना । प्रीतिः स्नेहविशेषः ।
+
+मित्रकार्य स्यावश्यकर्तव्यत्वमाह-यो हीति । कालज्ञः मित्रसंग्रहकालज्ञः । तत्कालातिक्रमे विपरीतं भवतीत्यर्थः । मित्रेषु वर्तते, मित्राधीनो भवतीत्यर्थः ।  
+यो हीति । कालज्ञः प्रत्युपकारकालज्ञस्सन् मित्रेषु स्वोपकर्तृष्विति शेषः । यः साधु यथा तथा वर्तते । टी०-मित्रसंग्रहस्यावश्यकत्वमन्वयव्यतिरेकाभ्यामाह-यो हीति ।
+
+दृष्टं मन्त्रिकृतकार्यापरामर्शकम् । उत्सन्नराज्यसन्देशं नष्टराज्यनियमनम् । कामवृत्तं कामव्यापारम् । अवस्थितं कामव्यापारपरतन्त्रतयाऽवस्थितमित्यर्थः । निश्चितार्थः निश्चितकर्तव्यः । अत्र हेतुः-अर्थतत्त्वज्ञ इति । कालोचितो धर्मः कालधर्मः तद्विशेषवित् । वाक्यवित् तदुचितव्यवहारवित् । हितम् उदर्कसुखं करम् । तत्त्वं यथार्थम् । पथ्यं नीतिमार्गादनपेतम् । सामधर्मार्थनीतिमत् साम च धर्मश्च अर्थश्च नीतिश्च सामधर्मार्थनीति तदस्यास्तीति सामधर्मार्थनीतिमत् । प्रणयप्रीतिसंयुक्तम् प्रणयः समानविषयस्नेहः, प्रीतिः न्यूनविषयः । विश्वासकृतनिश्चयम् आप्तवाक्यत्वविश्वासे विषये कृतनिश्चयम् ॥ १-८ ॥ राज्यमिति । कौली कुलक्रमागता । श्रीः सम्पत् । अभिवार्धिता, अप्रतिद्वन्द्वत्वा दिति भावः । मित्राणां संग्रहः तत्कार्यकरणम् । शेषः अवशिष्टो भवति । इदमेव वचनं प्रसाद्य वाक्यैरित्यादिना पूर्वं प्रशंसितम् ।  
+उत्सन्नराज्यसन्देहः उत्सन्नः नष्टः राज्यसन्देहो यस्य स तथोक्तः, स्वेनारक्षितस्य राज्यस्य कुशलं भवति वा न वेति शङ्कारहितमित्यर्थः ।
+
+रामानु०-  
+तदिति । निरत्यये अविनाशिनि । पथि सन्मार्ग इत्यर्थः । मित्रार्थे मित्रकार्यम् । अभिनीतार्थं प्रापितप्रयोजनं यथा भवति तथा । यथावत् यथाप्रतिज्ञमिति यावत् ।  
+मित्रार्थे मित्रकार्यम् अभिनीतार्थम् प्रापितप्रयोजनम् । यथार्थवत् यथाप्रतिज्ञमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अत हनुमान् रामभक्तो ऽपि स्वस्वाम्यनुज्ञाभावेन तं ध्यायन् सुग्रीवसमीप एव  
+स्थितः स्वस्वामिना सर्वस्वामिहितानुगुणं कार्यमारब्धवानित्याहैकोनत्रिंशे  
+समीक्ष्येत्यादि हनुमान्वाक्यमब्रवीदित्यन्तमेकं वाक्यम् । हनुमान्  
+उक्तगुणविशिष्टं व्योम उक्तगुणविशिष्टं सुग्रीवं च समीक्ष्य । हरीशं  
+प्रसाद्य हरीश्वरमुपागम्य प्रणयाद्वाक्यमब्रवीदिति सम्बन्धः ।  
+विमलमित्यादिना सेनासन्नाहस्य प्राप्तकालत्वमुक्तम् । समृद्धार्थमित्यादिना  
+समयातिक्रमहेतवः प्रदर्श्यन्ते । समृद्धार्थं सम्पूर्णरत्नवस्त्राभरणादिकम्  
+। मन्दः अल्पः धर्मार्थयोः सङ्ग्रहः सम्पादनं यस्य तम् । एकान्तगतमानसम्  
+एकस्मिन् कामपुरुषार्थे अन्तं निश्चयं गतं मानसं यस्य तथोक्तम् । यद्वा  
+असतां कामुकानां मार्गम् एकान्तगतम् अत्यन्तगतं मानसं यस्य स तथा ।  
+"तीव्रैकान्तनितान्तानि" इत्यमरः । निर्वृत्तकार्यं  
+निष्पन्नवालिवधरूपकार्यम् । सिद्धार्थं प्राप्तराज्यम् ।  
+अभिप्रेतानीप्सितान् मनोरथान् राज्यप्राप्त्यनन्तरमेवं करिष्यामीति  
+सङ्कल्पविषयीभूतानर्थान् तारां च प्राप्तवन्तमिति सम्बन्धः । कृतार्थं  
+निष्पन्नधनम् ।
+
+मन्त्रिणामनवेक्षकं मन्त्रिकृतकार्यापरामर्शकम् । उत्सन्नराज्यसन्देशं  
+नष्टराज्यनियमनम् । कामवृत्तं कामव्यापारम् । अवस्थितं  
+कामव्यापारपरतन्त्रतया ऽवस्थितमित्यर्थः । निश्चितार्थः निश्चितकर्तव्यः ।  
+अत्र हेतुः अर्थतत्त्वज्ञ इति । कालोचितो धर्मः कालधर्मः तद्विशेषवित् ।  
+वाक्यवित् तदुचितव्यवहारवित् । हितम् उदर्कसुखकरम् । तत्त्वं यथार्थम् ।  
+पथ्यं नीतिमार्गादनपेतम् । सामधर्मार्थनीतिमत् साम च धर्मश्च अर्थश्च  
+नीतिश्च सामधर्मार्थनीति तदस्यास्तीति सामधर्मार्थनीतिमत् ।  
+प्रणयप्रीतिसंयुक्तम् प्रणयः समानविषयस्नेहः, प्रीतिः न्यूनविषयः ।  
+विश्वासकृतनिश्चयम् आप्तवाक्यत्वविश्वासे विषये कृतनिश्चयम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+समीक्ष्येत्यादि "समृद्धार्थं च" इत्यादिना "कामवृत्तमवस्थितम्" इत्यन्तेनोक्तविशेषणविशिष्टं सुग्रीवं समीक्ष्य मधुरैर्वाक्यैर्हरीश्वरं प्रसाद्य हरीश्वरमुपागम्य हनुमान् प्रणयाद्वाक्यमब्रवीदिति सम्बन्धः । मन्दधर्मार्थसङ्ग्रहं मन्दौ स्वल्पौ धर्मार्धौ सङ्गृह्णातीति तथा । एकान्तगतमानसम् एकस्मिन्नेव कामपुरुषार्थे अन्तं निश्चयं गतं मानसं यस्य स तथोक्तः । निर्वृत्तकार्यं निष्पन्नवालिवधरूपकार्यं सिद्धार्थं प्राप्तराज्यम् । अभिप्रेतान् ईप्सितार्थान् मनोरथान् राज्यप्राप्त्यनन्तरमेवं करिष्यामीति मनोरथविषयभूतानर्थांश्च समीप्सितां तारां चपि प्राप्तवन्तमिति सम्बन्धः
+
+उत्सन्नराज्यसन्देहः उत्सन्नः नष्टः राज्यसन्देहो यस्य स तथोक्तः, स्वेनारक्षितस्य राज्यस्य कुशलं भवति वा न वेति शङ्कारहितमित्यर्थः ॥ ४।२९।६,७ ॥
+
+हितम् उदर्कसुखकरम् । पथ्यं नीतिमार्गादनपेतम् । सामधर्मार्थनीतिमत् साम च धर्मार्थनीतिश्च सामधर्मार्थनीति तदस्यास्तीति तथा । विश्वासकृतनिश्चयम् आप्तवाक्यत्वविश्वासेन कृतनिश्चयम् ॥ ४।२९।८,९ ॥
+
+यो हीति । कालज्ञः प्रत्युपकारकालज्ञस्सन् मित्रेषु स्वोपकर्तृष्विति शेषः । यः साधु यथा तथा वर्तते
+
+यस्येति । दण्डः दण्ड्यते ऽनेनेति दण्डः, सैन्यविशेषः । तथाह कामन्दकः "अद्वैध्यः क्षत्रियप्रायो दण्डो दण्डविदां मतः" इति । समवेतानि अन्योन्यमनुकूलानि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुग्रीवं प्रति हनुमदुक्तिमाह समीक्ष्येत्यादिभिः । गतविद्युद्बलाहकं गता  
+निवृत्ता विद्युतो बलाहकाश्च यस्मात् तत् अत एव विमलं सारसैराकुलं  
+व्याप्तम् अत एव संघुष्टं तदेव तदिति कर्मधारयः रम्यज्योत्स्नाया अनुलेपनं  
+व्याप्तिर्यस्मिन् तत् व्योम समीक्ष्य समृद्धः संपन्नः अर्थो यस्य  
+तमत्यर्थमत्यन्तमसतां मार्गं कामित्वं प्राप्तमिति शेषः, अत एव एकान्ते  
+स्त्रीमात्रसेवितस्थले गतं संलग्नं मानसं यस्य तम् अत एव निवृत्तं कार्यं  
+कृत्यान्तरं यस्य अत एव सदा प्रमदाभिरभिरतम् अत एव मन्दः शिथिलीभूतः  
+धर्मार्थयोः संग्रहो यस्य तम् अभिप्रेतान् इच्छाविषयीभूतान् सर्वान्  
+मनोरथान् उत्तमपदार्थान् अभिप्रेतां स्वां पत्नीं रुमां च समीप्सितां तारां  
+च प्राप्तवन्तम् अत एव गन्धर्वाप्सरसां गणैः क्रीजन्तं कृतार्थं विगतज्वरं  
+देवेशमिव अहोरात्रं विहरन्तम् अत एव सिद्धार्थं मन्त्रिषु न्यस्तानि  
+अधीनीकृतानि कार्याणि येन तं मन्त्रिणामनवेक्षकम् उच्छिन्नः राज्यसंदेहो  
+यस्य तं कामैः कामिभिः वृत्तं वर्तनं यस्य तं वाक्यतत्त्वज्ञम् अवस्थितं  
+हरीशं हरयः ईशाः समर्थाः यस्य तं हरीश्वरं सुग्रीवमुपागम्य प्राप्य  
+अर्थतत्त्वज्ञः अर्थयाथार्थ्यज्ञाता अत एव निश्चितः अर्थः कर्तव्यं वस्तु  
+येन कालधर्मविशेषवित् वाक्यवित् मारुतात्मजो हनूमान् हेतुमद्भिः सयुक्तिकैः  
+वाक्यैः हितं तत्कालोचितं पथ्यमुपकारकं तथ्यं सत्यं सामधर्मार्थनीतिमत्  
+सामादियुक्तं प्रणयप्रीतिभ्यां संयुक्तं प्रणयो नम्रता विश्वासकूतानां  
+शास्त्रोक्तौ विश्वासयुक्तानां निश्चयो यस्मिन् तत् वाक्यमब्रवीत् ।  
+सार्धश्लोकाष्टमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -227,6 +374,12 @@ will pay heed to his words. [4-29-1, 2, 3, 4, 5, 6, 7, 8, 9a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'The realm is won, thy name advanced, 
+The glory of thy house enhanced,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -271,6 +424,29 @@ is still remaining, and it will be apt of you to negotiate it. [4-29-9b, 10a]
 
 —approaching the lord of monkeys (_harīśvaram upāgamya_), Hanūmān spoke this speech: “The kingdom has been won, renown as well (_rājyaṃ prāptaṃ yaśaś caiva_), and the ancestral royal fortune of your lineage (_kaulī śrīḥ_) has been exalted!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हितं तत्कालहितम् । पथ्यं कालान्तरहितम् । तथ्यं सत्यम् । सामादिचतुष्कवदेतच्चतुष्टयं वाक्यविशेषणम् । प्रणयत्वं प्राप्तया प्रीत्या संयुक्तम् । विश्वासे स्ववचनप्रामाण्ये कृतनिश्चयमीदृशं हरीश्वरमित्यन्वयः ।
+
+तत्र प्रसादप्रयोजनवाक्यान्याह - राज्यं प्राप्तमित्यादि । कौली कुलक्रमांगता ।
+
+शेषः कर्तव्यशेषः । कालज्ञः प्रत्युपकारकालज्ञः । साधु वर्तते साध्वनुष्ठानवान्वर्तते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राज्यमिति । कौली कुलक्रमागता श्रीः सम्पत् अभिवर्धिता,  
+अप्रतिद्वन्दत्वादिति भावः । मित्राणां सङ्ग्रहः तत्कार्यकरणम् । शेषः  
+अवशिष्टो भवति । इदमेव वचनं प्रसाद्य वाक्यैरित्यादिना पूर्वं प्रशंसितम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वाक्याकारमाह राज्यमिति । राज्यं यशश्च प्राप्तं त्वयेति शेषः, अत एव  
+कौली स्वकुलसंबन्धिनी श्रीः अभिवर्धिता वृद्धिं प्रापिता । मित्राणां  
+संग्रहः तत्कार्यसाधनं तु शेषः अवशिष्टः तत्साधनं कर्तुमर्हति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -280,6 +456,12 @@ is still remaining, and it will be apt of you to negotiate it. [4-29-9b, 10a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And now thy foremost care should he 
+To aid the friends who succoured thee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -322,6 +504,18 @@ flourish. [4-29-10b, 11a]
 
 The cherishing of your allies alone remains (_mitrāṇāṃ saṃgrahaḥ śeṣaḥ_); that Your Majesty ought to accomplish (_tad bhavān kartum arhati_). For he who, knowing the proper season, ever acts nobly toward his friends (_yo hi mitreṣu kālajñaḥ satataṃ sādhu vartate_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मित्रकार्यस्यावश्यकर्तव्यत्वमाह यो हीति । कालज्ञः मित्रसङ्ग्रहकालज्ञः ।  
+तत्कालातिक्रमे विपरीतं भवतीत्यर्थः । मित्रेषु वर्तते, मित्राधीनो  
+भवतीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्र हेतुमाह य इति । यो जनः मित्रेषु साधु वर्तते तस्य राज्यादि वर्धते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -331,6 +525,18 @@ The cherishing of your allies alone remains (_mitrāṇāṃ saṃgrahaḥ śe�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He who is firm and faithful found 
+To friendly ties in honour bound,
+
+Will see his name and fame increase 
+Wide sway is his who truly boasts
+
+That friends and treasure, self and hosts, 
+Are blest in one harmonious whole,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -376,6 +582,24 @@ equiponderance. [4-29-11b, c]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —his kingdom, fame, and martial splendor increase (_tasya rājyaṃ ca kīrtiś ca pratāpaś cāpi vardhate_). He for whom treasury, army, allies, and his own self (_kośaś ca daṇḍaś ca mitrāṇy ātmā ca_), O king, are all held in equal regard (_samāny etāni sarvāṇi_), enjoys a mighty sovereignty (_sa rājyaṃ mahad aśnute_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दण्ड्यतेऽनेन दण्डः सैन्यम् । आत्मा सकरणग्रामः । समानि । स्ववशत्वेन समत्वम् । ऽसमवेतानिऽ इति पाठे मिलितानीत्यर्थः । न त्वेकमपि पृथग्भूतमिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यस्येति । दण्ड्यते ऽनेनेति दण्डः सेनाविशेषः । आत्मा प्रभुरित्यर्थः ।  
+समवेतानि समुदितानि । एकन्यूनत्वे महाराज्यहानिरिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह यस्येति । कोशः धनागारं दण्ड्यते अनेन दण्डः सेना  
+मित्राणि च आत्मा स्वदेहश्च एतानि सर्वाणि यस्य समानि स्वदेहवत् कोशादयो  
+ऽपि परिपाल्यन्ते इत्यर्थः, स पुरुषः महत् राज्यमश्नुते प्राप्नोति
 </details>
 </details>
 
@@ -431,6 +655,32 @@ alone Rama along with Lakshmana came to you, thus let your power preponderate. [
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Therefore Your Majesty, endowed with noble conduct (_vṛttasampannaḥ_) and abiding upon an unfailing path (_sthitaḥ pathi niratyaye_), ought to accomplish in due manner the business of your friend that you have promised to undertake (_mitrārtham abhinītārthaṃ yathāvat kartum arhati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निरत्यये निरपाये । अभिनीतार्थं प्रतिज्ञातार्थम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदिति । निरत्यये अविनाशिनि । पथि सन्मार्ग इत्यर्थः । मित्रार्थं  
+मित्रकार्यम् । अभिनीतार्थं प्रापितप्रयोजनं यथा भवति तथा । यथावत्  
+यथाप्रतिज्ञमिति यावत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मित्रार्थं मित्रकार्यं अभिनीतार्थम् प्रापितप्रयोजनम् । यथार्थवत् यथाप्रतिज्ञमित्यर्थः ॥ ४।२९।१२,१३ ॥
+
+यस्त्विति । कालव्यतीतेषु उचितकालविशेषातिक्रान्तेषु । अकाले कृतमकृतमिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । निरत्यये ध्वंसरहिते पथि रामाश्रयणरूपमार्गे स्थितः अत एव वृत्तं  
+प्राप्तं संपन्नं संपत्तिर्यं सः भवान् अभिनीतार्थं  
+प्रतिज्ञाविषयीभूतवस्तुसिद्ध्यर्थं मित्रार्थं यथावत्कर्तुमर्हति
 </details>
 </details>
 
@@ -501,6 +751,31 @@ expeditiously for his friend's mission." But Hanuma's dutifulness is to be kept 
 
 “He who, casting aside all other works (_saṃtyajya sarvakarmāṇi_), does not act in the cause of a friend (_mitrārthe yo na vartate_), his zeal marred by agitation (_sambhramād vikṛtotsāhaḥ_), is not spared from calamities [or reading _yo&#x27;nuvartate ... hi kṛtotsāhaḥ_: he who zealously acts for a friend is never beset by calamities (_so&#x27;narthair nāvarudhyate_)].
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संभ्रमा-
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सन्त्यज्येति । सर्वे कर्माणि स्वभोगसाधनानि सन्त्यज्य । कृतोत्साहः सन् संभ्रमात् आदरात् मित्रार्थे विषये यः अनुवर्तते अनुस्यूततया तिष्ठति, सोऽनर्थैर्नाववरुध्यते न संबध्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सन्त्यज्येति । सर्वकार्माणि स्वभोगसाधनानि सन्त्यज्य । कृतोत्साहः सन्  
+सम्भ्रमात् आदरात् मित्रार्थे विषये यः अनुवर्तते अनुस्यूततया तिष्ठति, सो  
+ऽनर्थैर्नावरुध्यते न सम्बध्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विपक्षे दोषमाह समिति । यो जनः सर्वकर्माणि संत्यज्य मित्रार्थे  
+मित्रप्रयोजनसिद्धये संभ्रमात् उद्वेगात् न वर्तते स जनः कृतः छिन्नः  
+उत्साहो यस्य स सन् अनर्थेन अवरुध्यते प्राप्यत इत्यर्थः । कृतोत्साहः  
+जातोत्साहविशिष्टः सन् न वर्तते इति वा योजना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -551,6 +826,25 @@ despite of the fact that he has once performed great deeds in respect of the sam
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 For he who engages in the tasks of his friends only after the appointed season has passed (_kālavyatīteṣu mitrakāryeṣu_), even though he accomplishes mighty objects (_sa kṛtvā mahato&#x27;py arthān_), does not fulfill the true purpose of a friend (_na mitrārthena yujyate_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ईदृशं व्योम समीक्ष्य हरीश्वरमुपागम्य हनूमानब्रवीदित्यत्तरेण नवमश्लोकस्थेनान्वयः ।  
+कालव्यतीतेषु करणोचितकालमतिक्रान्तेषु पश्चात्तेषु वर्तते तत्सिद्ध्यर्थं यतते स मित्रस्य महतोऽर्थान्कृत्वापि मित्रार्थेन मित्रत्वप्रयोजनकार्थेन न युज्यते । उचितकालेऽकृतम् । कृतमप्यकृतप्रायमिति भावः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एवं कर्तव्यं मित्रकार्यमुचितकाले कर्तव्यमित्याह-यस्त्विति कालव्यतीतेषु अतिक्रान्तकालेषु ।  
+यस्त्विति । कालव्यतीतेषु उचितकाल विशेषातिक्रान्तेषु । अकाले कृतमकृतमिति भावः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कालात्यये दोषमाह य इति । कालः कर्तव्यसमयो व्यतीतो येषां तेषु  
+मित्रकार्येषु यो वर्तते सः महतो ऽर्थान् कृत्वा ऽपि मित्रार्थे न युज्यते  
+मित्रार्थकारी न भवतीत्यर्थः
 </details>
 </details>
 
@@ -604,6 +898,44 @@ let it be done. [4-29-15]
 
 Let this task of our ally (_tad idaṃ mitrakāryaṃ naḥ_), which has already passed its appointed time (_kālātītam_), O tamer of foes (_ariṃdama_), be undertaken—namely, this search for Vaidehī on Rāghava&#x27;s behalf (_rāghavasyaitad vaidehyāḥ parimārgaṇam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्कालातीतम् । भविष्यतीति शेषः । तस्मात्क्रियतामित्यादि ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यदिदमिति । हे वीर! नः अस्माभिः । यदिदं मित्रकार्यं कर्तव्यम् एतत् वैदेह्याः परिमार्गणं क्रियतामिति संबन्धः ।  
+यदिदमिति । वीर अरि
+
+यस्येति । दण्डचतेऽनेनेति दण्डः सेनाविशेषः । आत्मा प्रभुरित्यर्थः । समवे तानि समुदितानि । एकन्यूनत्वे महाराज्यहानिरिति भावः ।  
+दण्डः दण्डचतेऽनेनेति दण्डः सैन्यविशेषः । तथाह कामन्दकः-“ पितृपैतामहो वंशसम्भवो दत्त वेतनः । विख्यातपौरुषो जन्ये कुशलः कुशलैर्वृतः । नानाप्रहरणोपेतो नानायुद्धविशारदः । नानायोध समाकीर्णो विराजितहयद्विपः । प्रवास्य च सुद्दुःखेषु युद्धेषु च कृतश्रमः । अद्वेध्यः क्षत्रियप्रायो दण्डो दण्डविदां मतः ॥ ” इति ।  
+रामानु०-यदिदं वीर कार्यं नो मित्रकार्यमरिन्दम । तदिदं वीरकार्यं ते कालातीतमरिन्दम । नच  
+यस्येति । दण्डः दण्डचतेऽनेनेति दण्डः, सैन्यविशेषः । तथाह कामन्दकः-“ अद्वेध्यः क्षत्रियप्रायो दण्डो दण्डविदां मतः ” इति । समवेतानि अन्योन्य मनुकूलानि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यदिदमिति । हेवीर नः अस्माभिः । यदिदं मित्रकार्यं कर्तव्यम् एतत्  
+वैदेह्याः परिमार्गणं क्रियतामिति सम्बन्धः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदिदमिति । वीर अरिन्दम नः कार्यम् अस्माभिः कर्तव्यम् यदिदं मित्रकार्यमस्ति तदिदं वीरकार्यं रामकार्यम् अरिन्दम ते कालातीतं युक्तकालमतिक्रम्य वर्तत इत्यर्थः । अस्मिन् श्लोके अरिन्दमेति द्विरुक्तिः स्त्रीमध्यगतेन सुग्रीवेण हर्षपुरस्सरं स्वोक्तमङ्गीकारयितुमिति वेदितव्यम् ॥ ४।२९।१५,१६ ॥
+
+कथमहं न ज्ञातवानत आह न चेति । कालवित् कालज्ञापकः । (कर्तव्यमेवाह क्रियतामिति । तर्हि कार्यार्थी राम एव ज्ञापयिष्यतीत्यत आह न चेति ।) राम प्रेरितैरस्माभिः किमर्थं कर्तव्यम्? कर्तव्यं चेदपि केन प्रकारेण कर्तव्यमत आह त्वरमाण इत्यादिश्लोकद्वयेन । अप्रमेयस्वभावः कुलस्य बन्धुः स्वयं गुणैरप्रतिमश्च रामः त्वरमाणो ऽपि तव वशानुगः, अतस्त्वां न प्रेरयतीति शेषः ॥ ४।२९।१७,१८ ॥
+
+तस्येति । किञ्च तेन पूर्वं तव कार्यं कृतम्, तस्य कार्यं कुरु । कर्तव्यप्रकारमाह हरीश्वरेति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदिति । एतत्प्राप्तकालं राघवस्य वैदेह्याः परिमार्गणं यत् यतः कालातीतं नो  
+भवेदिति शेषः, तस्मात् इदं मित्रकार्यं मित्रीभूतवानरनियोगो वैदेह्याः  
+परिमार्गणं वा क्रियताम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -613,6 +945,11 @@ Let this task of our ally (_tad idaṃ mitrakāryaṃ naḥ_), which has already
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Are subject to his firm control.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -657,6 +994,31 @@ control abiding by your promise. [4-29-16]
 
 Even though he is in haste (_tvaramāṇo&#x27;pi_), that wise knower of the season (_kālavit sa prājñaḥ_), compliant with your will, O king (_tava rājan vaśānugaḥ_), does not point out to you that the appointed time has passed (_na ca kālam atītaṃ te nivedayati_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु तत्कार्यकालात्ययश्चेत्स तं ज्ञापयिष्यत्येवेत्याह—न चेति । कालवित्कालज्ञोऽपि स प्राज्ञत्वात्तवदभिप्रायमेव केवलमनुगच्छेत् । तूष्णीं तिष्ठतीति भावः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+न चेति । कालवित्, राम इति शेषः । त्वरमाण इत्यर्धं पूर्वेणान्वेति । कालवित् प्राज्ञो रामः त्वरमाणोऽपि सन् वैदेहीसमानयनाय त्वरमाणोऽपि सन् न निवेदयतीति संबन्धः ।  
+कथमहं न ज्ञातवानत आह–न चेति । कालवित् काल ज्ञापकः । ( कर्तव्यमेवाह क्रियतामिति । तर्हि कार्यार्थी राम एव ज्ञापयिष्यतीत्यत आह–नचेति । ) रामप्रेरितैरस्माभिः किमर्थं कर्तव्यम् ? कर्तव्यं चेदपि केन प्रकारेण कर्तव्यमत आह–त्वरमाण इत्यादिश्लोकद्वयेन । अप्रमेयस्वभावः कुलस्य बन्धु स्वयं गुणैरप्रतिमश्च रामः त्वरमाणोऽपि तव वशानुगः, अतस्त्वां न प्रेरयतीति शेषः ॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न चेति । कालवित्, राम इति शेषः । त्वरमाण इत्यर्धं पूर्वेणान्वेति ।  
+कालवित् प्राज्ञो रामः त्वरमाणो ऽपि सन् वैदेहीसमानयनाय त्वरमाणो ऽपि सन् न  
+निवेदयतीति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु अन्वेषणसमये राम एव आज्ञापयितेत्यत आह नेति । कालवित् तव वशानुगः  
+त्वद्वशं प्राप्तः प्राज्ञः स रामः त्वरमाणो ऽपि अतीतं कालं न निवेदयति  
+स्वयं न निवेदयिष्यति । एतेन रामस्य सौशील्यगुणो व्यञ्जितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -668,6 +1030,17 @@ Even though he is in haste (_tvaramāṇo&#x27;pi_), that wise knower of the sea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Do thou, whose footsteps never stray
+
+From the clear bounds of duty's way. Assist, as honour bids thee, now
+
+Thy friends, observant of thy vow. For if all cares we lay not by.
+
+And to our friend's assistance fly.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -739,6 +1112,33 @@ monkeys, it will be apt of you to summon worthy monkeys for searching Seetha. [4
 
 **18:** Do you therefore accomplish his task (_tasya tvaṃ kuru vai kāryam_), for your own task was previously accomplished by him (_pūrvaṃ tena kṛtaṃ tava_); O lord of monkeys (_harīśvara_), you ought to command the foremost of the monkeys (_kapiśreṣṭhān ājñāpayitum arhasi_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वदीयस्य स्फीतस्य महतः कुलस्य हेतुर्वृद्धिहेतुः । दीर्घबन्धुरिदानीं कालान्तरे च बन्धुः । स्वयं च । चालक्ष्मणः ।
+
+कृतम् । तव कार्यमिति शेषः । आज्ञापयितुमर्हसि । रामनियोगात्पूर्वमिति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कुलस्येति । स्वयं चेति, त्वमपि गुणैरप्रतिम इत्यर्थः ।
+
+तस्येति । आज्ञा पायितुम्, वानरसेनामानेतुमिति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कुलस्येति । कुलस्य वंशस्य स्फीतस्य प्रशस्तत्वस्य हेतुः यस्मिन्कुले तस्य  
+प्रसादो भवति तदेव प्रशस्तं भवतीत्यर्थः, दीर्घबन्धुः गुणैः अप्रतिमः अत एव  
+अप्रमेयप्रभावः यस्त्वयं राघवः तस्य कार्यं त्वं कुरु । तत्र हेतुः तेन  
+रामेण तव कार्यं कृतम् अतः कपिश्रेष्ठान् आज्ञापयितुमर्हसि ।  
+अर्धचतुष्टयमेकान्वयि ॥ ४।२९।१७,१८ ॥
+
+ननु कालो ऽतीतो जात एवेत्यत आह नहीति । चोदनात् रामप्रेरणायाः ऋते विना  
+व्यतीतो ऽपि कालः व्यतीतो नैव भवेत् हि यतः चोदितस्य प्रेरितस्य कार्यस्य  
+व्यतीतः कालः कालव्यतिक्रमो भवेत् । कालो व्यतीत इति त्र्यन्वयि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -756,6 +1156,27 @@ Hanūmān argues that acting before Rāma's prompting avoids the fault of delay,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+We, after, toil in idle haste,
+
+And all the late endeavour waste. Up! nor the promised help delay
+
+Until the hour have slipped away. Up! and with Raghu's son renew
+
+The search for Sitá lost to view. The hour is come: he hears the call,
+
+But not on thee reproaches fall 
+From him who labours to repress
+
+His eager spirit's restlessness. Long joined to thee in friendly ties
+
+He made thy fame and fortune rise, 
+In gentle gifts by none excelled.
+
+In splendid might unparalleled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -799,6 +1220,30 @@ it as lapsed. [4-29-19]
 
 “For the appointed time does not count as transgressed so long as there has been no prompting (_nahi tāvad bhavet kālo vyatītaś codanād ṛte_); only when a task has been prompted (_coditasya hi kāryasya_) does a transgression of time occur (_bhavet kālavyatikramaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नन्वेवमपि कालव्यतिक्रमस्तुल्योऽत आह—नहीति । चोदनादृते रामप्रेरणां विना जातोऽपि कालातिक्रमो न दोषायेति भावः । तत्प्रेरणया यदि कार्यकरणं तदा कालव्यतिक्रमो भवेदेवेत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तदिदमिति । ते कार्यं त्वया कर्तव्यम् । इदं मित्रकार्यम् ।  
+इदानीं वानरानयनेऽपि काल व्यतिक्रमस्तुल्य इत्याशङ्कयाह–नहीति । चोदनाहते रामप्रेरणं विना । कालो न व्यतीतो भवेत्, रामचोदनानन्तरं कार्यं क्रियते चेत्तदा कालातिक्रमः, तच्चो दनात्पूर्वमस्माभिः कार्यप्रवर्तने न कालातिक्रमदोष इति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इदानीं वानरानयने ऽपि कालव्यतिक्रमस्तुल्य इत्याशङ्क्याह नहीति । चोदनादृते  
+रामप्रेरणं विना । कालो न व्यतीतो भवेत्, रामचोदनानन्तरं कार्यं क्रियते  
+चेत्तदा कालातिक्रमः, तच्चोदनात्पूर्वमस्माभिः कार्यप्रवर्तने न  
+कालातिक्रमदोष इति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इदानीं वानरप्रेषणे ऽपि कालात्ययदोषस्तदवस्थ एवेत्याशङ्क्य नेत्याह नहीति । चोदितस्य कार्यस्य हि कालव्यतिक्रमो भवेत्, कालात्यये सत्यपि चोदनानन्तरं कृतस्य कार्यस्य कालात्ययदोषो भवेदित्यर्थः । चोदनादृते आज्ञां विना क्रियमाणस्य कार्यस्य कालस्तावद्व्यतीतो न भवेत् कालातिक्रमदोषो न भवेदेव, अतो रामनियोगात्पूर्वमेव सीतान्वेषणार्थं वानरानयनोद्योगः कर्तव्य इति भावः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -808,6 +1253,17 @@ it as lapsed. [4-29-19]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Up, to his succour, King! repay
+
+The favour of that prosperous day, 
+And to thy bravest captains send
+
+Prompt mandates to assist thy friend, 
+Tbe cry for help thou wilt not spurn
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -865,6 +1321,30 @@ api saadhaniiyam | adharmiShTsya tu mitra kaaryam upekShaNiiyam iti suucitam | d
 
 Even for one who has rendered you no service (_akartur api_), O lord of monkeys (_harīśvara_), Your Majesty is a doer of his work (_kāryasya bhavān kartā_); how much more, then, for one who has requited you in advance (_kiṃ punaḥ pratikartus te_) by bestowing the kingdom and slaying your foe (_rājyena ca vadhena ca_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अकर्तुरप्यनुपकर्तुरपि कार्यस्य कर्ता । अर्हे तृच् । प्रतिकर्तुरुपकर्तुः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कालमतीतं ते निवेदयति कालवित् ॥ इति पाठक्रमः ।  
+इदम्! नः कार्यम् अस्माभिः कर्तव्यम् यदिदं मित्रकार्यमस्ति तदिदं वीरकार्यं रामकार्यम् अरिन्दम ! ते कालातीतं युक्तकालमतिक्रम्य वर्तत इत्यर्थः । अस्मिन् श्लोके अरिन्दमेति द्विरुक्तिः श्रीमध्यगतेन सुग्रीवेण हर्षपुरस्सरं स्वोक्तमङ्गीकारयितुमिति वेदितव्यम् ।  
+अकर्तुरपि अनुपकर्तुरपि । कार्यस्य कर्ता । राज्येन धनेन च प्रतिकर्तुः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अकर्तुरपि अनुपकर्तुरपि । कार्यस्य कर्ता । राज्येन धनेन च प्रतिकर्तुः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अकर्तुरिति । हे हरीश्वर अकर्तुः अकृतोपकारस्यापि जनस्य कार्यस्य भवान्  
+राज्येन धनेन च कर्ता करणशीलः ते प्रतिकर्तुः कार्यस्य कर्ता भवान् चेत्किं  
+पुनर्वक्तव्यम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -874,6 +1354,19 @@ Even for one who has rendered you no service (_akartur api_), O lord of monkeys 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Although no grace demands return: 
+And wilt thou not thine aid afford
+
+To him who realm and life restored? Exert thy power, and thou hast won
+
+The love of Dasaratha's son: 
+And will then for his summons wait,
+
+And till he call thee, hesitate? Think not the hero needs thy power
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -919,6 +1412,29 @@ temporise in issuing orders to fulfil the cherish of Rama. [4-29-21]
 
 Possessed of might and surpassing valor (_śaktimān ativikrāntaḥ_), O lord of the hosts of monkeys and bears (_vānararkṣagaṇeśvara_), why do you hesitate to issue the command (_ājñāyāṃ kiṃ nu sajjase_) to accomplish what pleases Dāśarathi (_kartuṃ dāśaratheḥ prītim_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आज्ञायां किं नु सज्जसे किमर्थं तदाज्ञाप्रतीक्षया विलम्बसे ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शक्तिमानपीति । प्रीतिं कर्तुम् । आज्ञायाम् आज्ञापने । न सज्जसे नोद्योगं करोषि ।  
+शक्तिमानिति । आज्ञायां किन्न सज्जसे किमर्थं विलम्बसे ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शक्तिमानिति । आज्ञायां किन्न सज्जसे किमर्थं विलम्बसे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शक्तिमानिति । शक्तमानतिसामर्थ्यविशिष्टः अतिविक्रान्तः महाबलस्त्वं  
+दाशरथेः प्रीतिं कर्तुम् आज्ञायां वानराज्ञापने किंनु किमर्थं सज्जसे  
+विलम्बसे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -928,6 +1444,17 @@ Possessed of might and surpassing valor (_śaktimān ativikrāntaḥ_), O lord o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To save him in the desperate hour: 
+He with his arrows could subdue
+
+The Gods and all the demon crew, 
+And only waits that he may see
+
+Redeemed the promise made by thee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -970,6 +1497,23 @@ his arrows, but he is anticipating fulfilment of your promise. [4-29-22]
 
 Truly, Dāśarathi is able with his arrows (_kāmaṃ khalu śaraiḥ śaktaḥ_) to bring under his sway the gods, _asuras_, and great serpents (_surāsuramahoragān vaśe kartum_); yet he awaits the fulfillment of your pledge (_tvatpratijñām avekṣate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यद्यपि रामस्य न सहायापेक्षा, तथापि सपरिवारोऽहं सीतामन्वेषयिष्यामीति त्वत्प्रतिज्ञामवेक्षते । सत्यासत्या वेति परीक्षत इत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+टी०-अनुयोगे का भीतिरियत आह-काममिति । तथापि मर्यादां पालयतीत्याह ब्रतप्रतिज्ञामिति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+काममिति । सुरासुरमहोरगान् शरैर्वशे कर्तुं यो दाशरथिः शक्तः समर्थः स  
+त्वत्प्रतिज्ञामवेक्षते । एतेन त्वदनुग्रहार्थमेव रामस्त्वामाश्रित इति  
+सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -979,6 +1523,13 @@ Truly, Dāśarathi is able with his arrows (_kāmaṃ khalu śaraiḥ śaktaḥ_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For thee he risked his life and fought,
+
+For thee that great deliverance wrought. Then let us trace through earth and skies
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1020,6 +1571,27 @@ we search for his wife Vaidehi anywhere on earth or even on skies. [4-29-23]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 By him who shrank not even from risking his life (_prāṇatyāgāviśaṅkena_), a great service was done for you (_kṛtaṃ tena mahat priyam_); let us therefore search for his Vaidehī (_tasya mārgāma vaidehīm_) upon the earth and in the sky (_pṛthivyām api cāmbare_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्राणत्यागाविशङ्केनानपकारिवालिप्राणत्याजने तदनौचित्यशङ्कारहितेन मित्रकृत्यं स्वकृत्यमेवेति बुद्ध्या तव प्रियं कृतम् । मार्गामान्वेषयाम ।
+
+भियमिति । रणे इति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्राणत्यागेति । प्राणत्यागाविशङ्केनेत्यनेन उपकारमहत्त्वं द्योतितम् ॥ २४-२६ ॥ नाधस्तादिति । कस्यचिदिति अस्माकं मध्ये कस्यचिद्गतिर्न सज्जते न मन्दीभवति ।  
+किं कृतं तेनेयत आह-प्राणत्यागेति । प्राणत्यागाविशङ्केन महाबलिना वालिना विरोधे स्वानिष्टशङ्कापरित्यागेनेति भावः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्राणेति । प्राणत्यागाविशङ्केन  
+साक्षात्स्वानपराधिवालिप्राणत्याजनानौचित्यशङ्कारहितेन तेन रामेण महत्  
+प्रियं ते महाप्रमोदः कृतम् अतस्तस्य रामस्य वैदेहीं पृथिव्यामम्बरे च  
+मार्गाम् अन्वेषयाम
 </details>
 </details>
 
@@ -1084,6 +1656,12 @@ thus.
 
 “Gods, _dānavas_, _gandharvas_, and _asuras_ together with the hosts of Maruts (_samarudgaṇāḥ_), and _yakṣas_ as well, could not strike fear into him (_na ca yakṣā bhayaṃ tasya kuryuḥ_); how then could mere _rākṣasas_ (_kim iva rākṣasāḥ_)?
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+देवेति । तस्य रामस्य भयं देवादयो नैव कुर्युः राक्षसाः किं कथं कुर्युः ।  
+एतेन राक्षसा अतिप्रबला इति कथं जेतव्या इति संशयो न कार्य इति ध्वनितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1093,6 +1671,11 @@ thus.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His lady wheresoe'er she lies.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1136,6 +1719,17 @@ and it will be apt of you requite him with his aspiration at all events. [4-29-2
 
 Therefore, O lord of tawny monkeys (_piṅgeśa_), toward Rāma who is thus endowed with might (_evaṃ śaktiyuktasya_) and who has previously rendered you a service (_pūrvaṃ pratikṛtas tathā_), you ought with all your soul to do what is pleasing (_arhasi kartuṃ sarvātmanā priyam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतिकृतः कृतोपकारस्य । पिङ्गेश कपिराज ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । पिङ्गेश हे वानरेश तत् उक्तहेतोः एवं शक्तियुक्तस्य पूर्वं तव  
+प्रतिकृतः कृतोपकारस्य रामस्य सर्वात्मना निखिलयत्नेन प्रियं कर्तुमर्हसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1145,6 +1739,11 @@ Therefore, O lord of tawny monkeys (_piṅgeśa_), toward Rāma who is thus endo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Through realms above, beneath, we flee,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1188,6 +1787,29 @@ either in netherworlds, or in water, or up above on the sky. [4-29-26]
 
 Neither beneath the earth, nor upon the land, nor in the waters, nor high in the sky (_nādhastād avanau nāpsu gatir nopari cāmbare_) does the course of any one of us falter (_kasyacit sajjate&#x27;smākam_), O lord of monkeys, at your command (_kapīśvara tavājñayā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इदानीं सुग्रीवस्याज्ञावैभवं दर्शयति—नाधस्तादिति । तवाज्ञयाह्वाने सत्यस्माकं हरीणां मध्ये यः कश्चिदपि सज्जते विलम्बते तस्य कस्यचित्कस्यापि बलिनो दुर्बलस्य वाधस्तात्पातालेऽन्यत्र वा गतिर्जीवनं नास्ति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नेति । अस्माकं मध्ये कस्यचिदपीति सम्बन्धः । यद्वा अधस्ताद् पाताले अस्माकं मध्ये कस्यचिदपि न सज्जत इति सम्बन्धः ॥ २५-२७ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नेति । अस्माकं मध्ये कस्यचिदपीति सम्बन्धः । यद्वा अधस्तात् पाताले अस्माकं मध्ये कस्यचिदपि न सज्जत इति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । हे कपीश्वर तवाज्ञया अस्मासु मध्ये कस्यचिद्वानरादेर्गतिर्गमनम्  
+अधस्तादादौ न सज्जते शिथिलीभवति तत् उपरि अन्तरिक्षे अम्बरे ततो  
+ऽप्यूर्ध्वदेशे । एतेन दुर्गमदेशे स्थापिता चेत्सीता कथमन्वेषणीयेति संशो न  
+कार्य इति ध्वनितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1197,6 +1819,13 @@ Neither beneath the earth, nor upon the land, nor in the waters, nor high in the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And plant our footsteps on the sea. Tnen why, O Lord of Vanary, still
+
+Delay us waiting for thy will? Give thy commands, O King, and say
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1244,6 +1873,30 @@ appealed to Sugreeva. [4-29-27]
 
 Command, therefore, who is to undertake what task for you, and from what quarter (_tad ājñāpaya kaḥ kiṃ te kuto vāpi vyavasyatu_); for you have over a ten-million host of unassailable monkeys (_harayo hy apradhṛṣyās te santi koṭyagrato&#x27;nagha_), O sinless one!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदेवं तदाज्ञापय । आज्ञाप्रकारं पृच्छति—कः कपिस्ते किं कं नियोगं कुतो वापि । सार्वविभक्तिकस्तसिः । कुत्रापि स्थितो व्यवस्यत्वनुतिष्ठतु । आज्ञापनीया सेना कियत्यस्ति तत्राह—हरय इति । कोट्यग्रतः । कोटिघटितसंख्याया न्यर्बुदस्याग्र उपरि या संख्या समुद्राख्या तया संख्येयेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदिति । अप्रधृप्याः कोट्यग्रतः कोट्यधिकाः । हरयः ते सन्ति तेषां मध्ये कः  
+। ते कृते त्वदर्थम् । किं, करोत्विति शेषः । कुत्र कुत्र कार्ये ।  
+व्यवस्यतु व्यवसायं करोतु । तदाज्ञापय
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदिति । अनघाः अप्रधृष्याः । कोट्यग्रतः कोट्यधिकाः हरयः ते सन्ति हि । तेषां मध्ये कः ते कृते त्वदर्थे किम्, करोत्विति शेषः । कुत्रचित्कुत्र व्यवस्यतु तदाज्ञापयेति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । अप्रधृष्याः धर्षयितुमशक्याः ये हरयो वानराः कोट्यग्रशः कोटितो  
+ऽप्यधिकास्ते सन्ति तेषां मध्ये कः वानरः कुतः कस्मिन्प्रदेशे किं  
+त्वदाज्ञापनं व्यवस्यतु निश्चिनोतु तदाज्ञापय
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1253,6 +1906,13 @@ Command, therefore, who is to undertake what task for you, and from what quarter
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+What task has each and where the way. Before thee myriad Vanars stand
+
+To sweep through heaven, o'er seas and land.' Sugriva heard the timely rede
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1296,6 +1956,18 @@ took a noble decision. [4-29-28]
 
 Hearing that speech of his, nobly set forth at the proper season (_kāle sādhu nirūpitam_), Sugrīva, endowed with noble courage (_sattvasampannaḥ_), formed the supreme resolve (_cakāra matim uttamām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मतिं तदनु-
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तस्य हनुमतः काले यथोचितसमये साधुनिरूपितं वचनं श्रुत्वा  
+सत्त्वसंपन्नः सुग्रीवः उत्तमां रामकार्यसाधनविषयिकात्वेनोत्कृष्टां मतिं  
+निश्चयं चकार
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1315,6 +1987,15 @@ Awakened to duty, Sugrīva commissions Nīla to muster all monkey hosts and fron
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+That roused him in the day of need, 
+And thus to Nila prompt and brave
+
+His hest the imperial Vanar gave: 
+'Go, Nila, to the distant hosts
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1384,6 +2065,26 @@ is to be marshalled to stay in the cutting edge of army. [4-29-30]
 
 **30:** “Take such measures (_tathā kuru_) that my entire army and the troop-commanders on every side (_yathā senā samagrā me yūthapālāś ca sarvaśaḥ_), together with the chief of the host (_senāgryeṇa_), assemble without delay (_samāgacchanty asaṅgena_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अकर्तुः अनुपकर्तुः ।  
+भवेत, कालात्यये सत्यपि चोदनानन्तरं कृतस्य कार्यस्य कालात्ययदोषो भवे दित्यर्थः । चोदनादते आज्ञां विना क्रियमाणस्य कार्यस्य कालस्तावद्यतीतो न भवेत कालातिक्रमदोषो न भवेदेव, अतो रामनियोगात्पूर्वमेव सीतान्वेषणार्थं वानरानयनो द्योगः कर्तव्य इति भावः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यथेति । सेनाग्राणि सेनाग्रेसरान् । तथा कुरु तथा आज्ञापय । असङ्गेन अविलम्बेन
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समिति । अतिमतिमान् सुग्रीवः सर्वासु दिक्षु विद्यमानानां सर्वेषां  
+सैन्यानामुपसंग्रहे स्वसमीपानयनार्थं नित्यकृतोद्यमं नीलं संदिदेश
+
+आज्ञाप्रकारमाह यथेति । सेनाग्र्येण सेनाग्रेसरैः सह मे समग्राः सेनाः  
+सर्वशो यूथपालाश्च असङ्गेन अविलम्बेन यथा समागच्छन्ति तथा कुरु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1394,6 +2095,22 @@ is to be marshalled to stay in the cutting edge of army. [4-29-30]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+That keep in arms their several posts, 
+And all the armies that protect
+
+The quarters, with their chiefs, collect. To all the luminaries placed
+
+In intermediate regions haste, 
+And bid each captain rise and lead
+
+His squadrons to their king with speed 
+Do thou meanwhile with strictest care
+
+All that the time requires prepare.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1443,6 +2160,37 @@ monitor the military establishment without any heterogeneity. [4-29-31]
 
 And let those swift-going, resolute monkeys who guard the frontiers (_ye tv antapālāḥ plavagāḥ śīghragā vyavasāyinaḥ_) hasten at my command (_tvaritāḥ śāsanān mama_) to bring [their forces] swiftly (_samānayantu te śīghram_); and thereafter let Your Excellency yourself oversee the work [of reviewing the host] (_svayaṃ cānantaraṃ kāryaṃ bhavān evānupaśyatu_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वरया । विशेषेण कृतोत्साहः । अन्यत्र कर्मणीति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ये त्विति । अन्तपालाः सेनापर्यन्तपालकाः ।  
+ये त्विति । अन्तपालाः सेनापर्यन्तपालकाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने एकोनत्रिंशः सर्गः ॥ २९ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ये त्विति । अन्तपालाः सेनापर्यन्तपालकाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समागमनप्रकारमाह ये इति । ये अन्तपालाः अतिदूरदेशवर्तिसेनाधीशाः शीघ्रगा  
+व्यवसायिनः प्लवगास्ते ऽपि त्वरिताः सन्तः समानयन्तु आगच्छन्तु
+
+स्वयमिति । अनन्तरं सेनासमागमनोत्तरकाले कार्यं सेनागणनादि स्वयं भवानेव  
+अनुपश्यतु विचारयतु करोत्वित्यर्थः । अर्धं पृथक्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1452,6 +2200,14 @@ And let those swift-going, resolute monkeys who guard the frontiers (_ye tv anta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The loitering Vanar who delays
+
+To gather here ere thrice five days, 
+Shall surely die for his offence,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1495,6 +2251,30 @@ no business for further adjudication. [4-29-32]
 
 Whatever monkey arrives here after thrice five nights [fifteen days] (_tripañcarātrād ūrdhvaṃ yaḥ prāpnuyād iha vānaraḥ_), for him the punishment shall be death (_tasya prāṇāntiko daṇḍaḥ_); in this matter no hesitation is to be entertained (_nātra kāryā vicāraṇā_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+त्रिपञ्चेति । त्रिपञ्चरात्रादूर्ध्वं पञ्चदश रात्रादनन्तरदिवसे ।  
+त्रिपञ्चेति । त्रिपञ्चरात्रादूर्ध्वं पञ्चदशरात्रादनन्तरदिवसे इह न प्राप्नुयात् तस्य
+
+रामानु०-त्रिपञ्चरात्रादूर्ध्वं यः प्राप्नुयादिह वानरः इति पाठे पञ्चदशरात्रादर्वागेव आगन्तव्यमिति भावः ।  
+वृद्धान् जाम्बवत्प्रभृतीन् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्रिपञ्चेति । त्रिपञ्चरात्रादूर्ध्वं प़ञ्चदशरात्रादनन्तरदिवसे इह न प्राप्नुयात् तस्य प्राणान्तिको दण्ड इति योजना । त्रिपञ्चरात्रादूर्ध्वं यः प्राप्नुयादिह वानरः इति पाठे पञ्चदशरात्रादर्वागेवागन्तव्यमिति भावः । त्रिरावृत्तानां पञ्चानां रात्रीणां समाहारस्त्रिपञ्चरात्रः ॥ ४।२९।३३,३४ ॥
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायाम् एकोनत्रिंशः सर्गः ॥ २९ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्रिपञ्चेति । सीतावृत्तान्तज्ञानार्थं गतो यो वानरः त्रिपञ्चरात्रात्  
+त्रिगुणितपञ्चरात्रात् पञ्चदशाहादित्यर्थ, ऊर्ध्वमिह प्राप्नुयात् तस्य  
+प्राणान्तिकः प्राणविघातको दण्डो भवेत् अत्र अस्मिन् विषये विचारणा न  
+कार्या
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1506,6 +2286,13 @@ Whatever monkey arrives here after thrice five nights [fifteen days] (_tripañca
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Condemned for sinful negligence.' [^gr4_4_29_p1_n1]
+
+[^gr4_4_29_p1_n1]: The Indian crane a magnificent bird easily domesticated.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1577,6 +2364,13 @@ and take Sugreeva to task, and even Lakshmana jumps on Sugreeva like a firebrand
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And accompanied by Aṅgada (_sāṅgado bhavān_), let Your Excellency approach the elder monkeys (_harīṃś ca vṛddhān upayātu_), acting upon my firm command (_mamājñām adhikṛtya niścitam_).” Having established this decree (_iti vyavasthāṃ vidhāya_), the valiant lord of the foremost of monkeys entered his palace (_veśma praviveśa vīryavān_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हरीनिति । साङ्गदो भवान् निश्चितां ममाज्ञामधिकृत्य वृद्धान् हरीन् वानरान्  
+उपयातु तेषां सत्कृत्यर्थं तत्समीपं गच्छतु । हरिपुङ्गवेश्वरः सुग्रीवः इति  
+व्यवस्थां नियोगं विधाय कृत्वा वेश्म स्वशिबिरं प्रविवेश
 </details>
 </details>
 

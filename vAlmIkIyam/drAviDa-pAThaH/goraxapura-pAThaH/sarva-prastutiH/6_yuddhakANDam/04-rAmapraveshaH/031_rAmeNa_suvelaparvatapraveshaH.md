@@ -33,6 +33,12 @@ Learning from his spies that Rāma has encamped upon Mount Suvela, an agitated R
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The tyrant's troubled eye confessed 
+The secret fear that filled his breast.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततस्तमक्षोभ्यबलं लङ्कायां नृपतेश्चराः ।  
@@ -104,6 +110,12 @@ Hearing through his spies that Rama with his mighty army had arrived to Lanka,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+With dread of coming woe dismayed 
+He called his counsellors to aid;
+</details>
+
 <details><summary>मूलम्</summary>
 
 मन्त्रिणः शीघ्रमायान्तु सर्वे वै सुसमाहिताः ।  
@@ -130,6 +142,22 @@ Hearing through his spies that Rama with his mighty army had arrived to Lanka,
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Let all the counselors (_mantriṇaḥ_), well-composed (_su-samāhitāḥ_), come quickly! Truly, O rākṣasas, the hour for our deliberation (_mantra-kālaḥ_) has now arrived.”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सचिवानुपमन्त्रिणः ।
+
+आयान्तु । युष्मद्वचनादिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ सीतामोहनमेकत्रिंशे । कथासंघटनाय पूर्व सर्गोक्तमनुवदति – तत इति ॥ स्पष्टः ॥ १ ॥
+
+चाराणां चारेभ्यः । जातोद्वेग जातसंभ्रमः । सचिवान् मन्त्रिणः समीपस्थान् ॥ २ ॥
+
+हे राक्षसाः अयं नो मन्त्रकालः संप्राप्तः इति हेतोः मन्त्रिणः समायान्त्विति इदं वाक्यमब्रवीदिति पूर्वेण संबन्धः । यद्वा इदमब्रवीदित्यस्य वाक्यान्तस्थेनेतिशब्देन संबन्धः । राक्षसा इत्युत्तरशेषः । अथवा हे मन्त्रिणः भवन्तः आयान्तु समीपमिति सचिवानब्रवीत् । राक्षसा इति मन्त्रिविशेषणं । सचिवै राक्षसैरित्यनुवादात् । सुसमाहिताः नीतिकुशला इत्यर्थः ॥ ३-४ ॥
 </details>
 </details>
 
@@ -194,6 +222,15 @@ Hearing that command (_śāsanam_) of his, the counselors came swiftly; thereupo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then sternly silent, deep in thought, 
+His chamber in the palace sought.
+
+Then, as the surest hope of all, 
+The monarch bade his servants call
+</details>
+
 <details><summary>मूलम्</summary>
 
 मन्त्रयित्वा तु दुर्धर्षः क्षमं यत् तदनन्तरम् ।  
@@ -236,6 +273,18 @@ The dreadful Ravana discussed about the ensuing things to be done immediately.
 
 Having deliberated (_mantrayitvā_) immediately thereafter upon what was expedient (_kṣamam_), that unassailable (_durdharṣaḥ_) monarch dismissed his ministers and entered his own palace (_svam ālayam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्तदनन्तरं क्षमम् । सीताप्राप्ताविति शेषः ।
+
+ततः स्वान्तःपुरप्रवेशानन्तरम् । मायाविनं प्रशस्तमायावन्तम् । महामायं तादृशमायाप्रयोगकर्तारम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समनन्तरं रामस्य समीपागमनानन्तरं । यत् क्षमं कर्तुमुचितं तन्मन्त्रयित्वेति योजना ॥ ५-७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -245,6 +294,18 @@ Having deliberated (_mantrayitvā_) immediately thereafter upon what was expedie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Vidyujjihva, whom magic skill 
+Made master of the means of ill.
+
+Then spake the lord of Lanka's isle: 
+'Come, Sita with thine arts beguile.
+
+With magic skill and deftest care 
+A head like Ráma's own prepare.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -289,6 +350,11 @@ Thereafter, Ravana the practiser of conjuring tricks, took the exceedingly
 
 Then, taking with him (_ādāya_) the rākṣasa Vidyujjihva of mighty strength—a conjurer (_māyāvinam_) and master of great illusions (_mahā-māyam_)—he entered the place where Maithilī was held.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मायाविनं विद्युज्जिह्वमब्रवीच्च । वचनमाह--मोहयिष्यावहे इति ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -306,6 +372,15 @@ Rāvaṇa instructs Vidyujjihva to fashion a phantom head and bow of Rāma, rewa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This head, long shafts and mighty bow, 
+To Janak's daughter will we show.'
+
+He ceased. Vidyujjihva obeyed, 
+And wondrous magic skill displayed;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -402,6 +477,16 @@ The lord of the rākṣasas spoke to Vidyujjihva, knower of illusions (_māyā-j
 
 Taking an illusory (_māyā-mayam_) head of Rāghava, O night-ranger, and his great bow together with his arrow (_sa-śaraṃ dhanuḥ_), attend (_samupatiṣṭhasva_) closely upon me.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मां त्वं समुपतिष्ठस्व । मत्समीपमागच्छेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गृह्य गृहीत्वा ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -411,6 +496,12 @@ Taking an illusory (_māyā-mayam_) head of Rāghava, O night-ranger, and his gr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Rávan for the art he showed 
+An ornament of price bestowed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -459,6 +550,11 @@ Hearing Ravana's words, the demon Vidyujjihva said, "Be it so". He showed
 
 Thus addressed, the night-ranger Vidyujjihva replied, “So be it (_tatheti_),” and displayed (_darśayāmāsa_) before Rāvaṇa that illusion, skillfully contrived (_su-prayuktām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रावणे । रावणायेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -469,6 +565,12 @@ Thus addressed, the night-ranger Vidyujjihva replied, “So be it (_tatheti_),�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then to the grove where Sitá lay 
+The lord of Lanká took his way.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -513,6 +615,25 @@ The exceedingly strong Ravana the suzerain lord of demons, duly entered the
 
 The king was pleased (_tuṣṭaḥ_) with him and bestowed upon him an ornament (_vibhūṣaṇam_); and, eager (_lālasaḥ_) for the sight of Sītā in the Aśoka grove—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+२५ ॥ पञ्च यमपुत्रपरिगणनम्—गज इत्यादि ।  
+२६ ॥ दश वानरकोट्य इति । वानरेति लुप्तषष्ठीबहुवचनान्तम् । तद्विशेषणम्—शूराणामित्यादि । नाख्यातुमुत्सहे । अशक्यगणनत्वात् ।  
+२९ ॥ यतो दूषणादयस्तेन निहताः, अतस्तस्य गुणान्वक्तुं न कोऽपि शक्त इत्यन्वयः ।  
+३२ ॥ दुर्धरस्तदाख्यः ।  
+३४ ॥ भवान्गतिः प्रमाणम् । निर्णायक इति यावत् । नन्वत्र धर्मपुत्रः सुषेणो वैवस्वतपुत्रौ शरभगन्धमादनावुभौ । बालकाण्डे वरुणात्सुषेणः पर्जन्याच्छरभः कुबेराद्गन्धमादन उक्त इति चेन्न, तत्तत्संज्ञकाना मनेकेषामपि सत्त्वान्न विरोध इति तीर्थः ।  
+३५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे त्रिंशः सर्गः ।  
+तत इति ।  
+संविवेश प्रविवेश ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्य तस्मिन् ॥ ९ ॥
+
+लालसः साभिलाषः ॥ १०-११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -523,6 +644,15 @@ The king was pleased (_tuṣṭaḥ_) with him and bestowed upon him an ornament
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Pale, wasted, weeping, on the ground 
+The melancholy queen he found,
+
+Whose thoughts in utmost stress of ill 
+Were fixed upon her husband still.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -593,6 +723,18 @@ Approaching Sītā with feigned jubilation, Rāvaṇa insolently announces that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The giant king approached the dame, 
+Declared in tones of joy his name;
+
+Then heeding naught her wild distress 
+Bespake her, stern and pitiless:
+
+"The prince to whom thy fancies cling 
+Though loved and wooed by Lanká's king,
+</details>
+
 <details><summary>मूलम्</summary>
 
 उपास्यमानां घोराभी राक्षसीभिरदूरतः ।  
@@ -633,6 +775,18 @@ Then, approaching Seetha who was attended upon by ghastly ogresses seated
 
 Approaching (_upasṛtya_) Sītā, who was attended (_upāsyamānām_) not far off by dreadful rākṣasīs, and proclaiming aloud (_kīrtayan_) a feigned exultation (_praharṣaṃ nāma_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रहर्षं नाम कीर्तयन् । नामेल्यपरमार्थे । अपरमार्थभूतं रामजयजं प्रहर्षं कीर्तयन् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपास्यमानां अनुव्रताम् ॥ १२-१५ ॥
+
+प्रहर्ष नाम कीर्तयन् प्रहर्षवात कीर्तयन्निव । नामेत्यपरमार्थे ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -642,6 +796,12 @@ Approaching (_upasṛtya_) Sītā, who was attended (_upāsyamānām_) not far o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who slew the noble Khara,--he 
+Is slain by warriors sent by me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -690,6 +850,11 @@ he spoke this insolent (_dhṛṣṭam_) speech to the daughter of Janaka: “He
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thy living root is hewn away. Thy scornful pride is tamed to-day.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -758,6 +923,22 @@ _________________
 
 **16:** Through your own calamity (_vyasanenātmanaḥ_), O Sītā, you shall become my wife! Abandon this thought (_matim_), O foolish woman; what will you do with a dead man (_mṛtena_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते मूलमस्मदपरिग्रहानिदानं सर्वथा सर्वप्रकारेण च्छिन्नम्, ते दर्पश्च मया निहतः ।
+
+एवं करणेन किं ते जातं तत्राह - व्यसनेनेति । आत्मनस्तव व्यसनेन मम भार्या भविष्यसि । गत्यन्तराभावात्स्वयमेवेति शेषः । एतां मतिं रामविषयां मतिम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वल्गसे जल्पसि । मां निष्ठुरमवद इत्यर्थः ॥ १७ ॥
+
+मूलं आधारभूतं । सर्वतः कार्येन व्यसनेन निमित्तेन । प्रार्थनां विनेत्यर्थः ॥१८॥
+
+मृतेन रामेण । भवस्वेत्यात्मनेपदमार्षम् ॥ १९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -768,6 +949,21 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thy lord in battle's front has died, 
+And Sitá shall be Rávan's bride.
+
+Hence, idle thoughts: thy hope is fled; 
+What wilt thou, Sitá, with the dead?
+
+Rise, child of Janak, rise and be 
+The queen of all my queens and me.
+
+Incline thine ear, and I will tell, 
+Dear lady, how thy husband fell.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -814,6 +1010,16 @@ _________________
 
 Become, O fair one, the sovereign mistress (_īśvarī_) over all my wives! O woman of scant merit (_alpa-puṇye_), whose purpose is foiled (_nivṛttārthe_), foolish yet fancying yourself wise (_paṇḍita-mānini_), hear of the dreadful slaying of your husband, O Sītā, like the slaying of Vṛtra:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भवस्व । भवेत्यर्थः । निवृत्तार्थे निवृत्तो रामरूपोऽर्थो यस्यास्तादृशि । कथमिदं त्वया साधितमिति चेदुपायेनेत्याह - शृण्विति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निवृत्तार्थे एतावत्पर्यन्तं निवृत्तपुरुषार्थे । पण्डितमानिनि । क्यङ्मानिनोश्च इति ह्रस्वत्वम् ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -823,6 +1029,12 @@ Become, O fair one, the sovereign mistress (_īśvarī_) over all my wives! O wo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He bridged his way across the sea 
+With countless troops to fight with me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -866,6 +1078,16 @@ Become, O fair one, the sovereign mistress (_īśvarī_) over all my wives! O wo
 
 Rāghava, they say (_kila_), arrived at the shore of the ocean (_samudrāntam_) to slay me, surrounded by a mighty army led by the lord of the monkeys (_vānarendra-praṇītena_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रणीतेनानीतेन ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समुद्रान्तं समुद्रतीरं । प्रणीतेन आनीतेन ॥ २१ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -883,6 +1105,12 @@ Rāvaṇa fabricates a tale of a midnight ambush in which Prahasta's forces purp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The setting sun had flushed the west 
+When on the shore they took their rest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -920,6 +1148,16 @@ Rāvaṇa fabricates a tale of a midnight ambush in which Prahasta's forces purp
 
 “As the sun was going to its setting (_vrajaty astaṃ divākare_), Rāma encamped (_saṃniviṣṭaḥ_) with his mighty army, crowding closely (_pīḍya_) upon the northern shore (_tīram athottaram_) of the ocean.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्तं दिवाकरे व्रजति महाबलेन समुद्रस्योत्तरं तीरं संपीड्य रामः संनिविष्ट इत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स रामः समुद्रस्योत्तरं तीरं महता बलेन पीड्य पीडयित्वा । दिवाकरे अस्तं प्रयाति सति निविष्टः ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -929,6 +1167,12 @@ Rāvaṇa fabricates a tale of a midnight ambush in which Prahasta's forces purp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Weary with toil no watch they kept, 
+Securely on the sand they slept.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -968,6 +1212,11 @@ Rāvaṇa fabricates a tale of a midnight ambush in which Prahasta's forces purp
 
 Then at midnight (_ardha-rātre_), that army, exhausted from the march (_adhvani pariśrāntam_) and halting there fast asleep (_sukha-suptam_), was first reconnoitered (_caritam_) by my spies (_caraiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कार्त्स्न्येऽथशब्दः । अध्वनि परिश्रान्तं अतएव स्थितं । अर्धरात्रे सुखसंसुप्तं बलं प्रथममासाद्य चारैश्चारितमभूत् ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -977,6 +1226,15 @@ Then at midnight (_ardha-rātre_), that army, exhausted from the march (_adhvani
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Prahasta's troops assailed our foes, 
+And smote them in their deep repose.
+
+Scarce could their bravest prove their might; 
+They perished in the dark of night.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1014,6 +1272,18 @@ Then at midnight (_ardha-rātre_), that army, exhausted from the march (_adhvani
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon, by my mighty host led by Prahasta (_prahasta-praṇītena_), his army was slaughtered at night in the place where Rāma was stationed together with Lakṣmaṇa (_sa-lakṣmaṇaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बलं रामसेना । चरितं चारितम् । तद्द्बलमिति शेषः ।
+
+यत्र रामः सलक्ष्मणस्तद्देशेऽस्य बलं हतम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यत्र बले । रामः सलक्ष्मणोवस्थितः । तदस्य बलं प्रहस्तप्रणीतेन महता बलेन हतम् ॥ २४ ॥
 </details>
 </details>
 
@@ -1080,6 +1350,16 @@ The demons wielding harpoons, maces, discus, daggers, sticks, great arrows
 
 **23:** as well as staves (_yaṣṭīḥ_), lances (_tomarān_), barbed darts (_prāsān_), quoits (_cakrāṇi_), and pestles (_musalāni_)—all these, brandished again and again (_udyamya-udyamya_) by the rākṣasas, were hurled down upon the monkeys.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चक्रांस्त्वल्पान् । चक्राणीति पुनरुक्तेः । एतान्युद्यम्योद्यम्य ते पट्टिशादयो वानरेषु पातिताः । ऋष्टयः सूक्ष्मखङ्गाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पट्टिशानित्यादिश्लोकद्वयम् ॥ पट्टिशान् असिविशेषान् । परिधान् अर्गलानि । चक्रान् क्षुद्रचक्राणि । महायसान् महायसनिर्मितान् । दण्डविशेषणमेतत् । कूटमुद्गरान् अयः कीलकीलितगदाः । यष्टीः केवलदण्डान् । तोमरान् स्थूलाग्रगदाः । प्रासान् क्षेपणीः । चक्राणि महाचक्राणि । पट्टिशादीनुद्यम्योद्यम्य वानरेषु निपातिताः । त इति शेषः ॥ २५-२६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1089,6 +1369,15 @@ The demons wielding harpoons, maces, discus, daggers, sticks, great arrows
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Axe, spear, and sword, directed well, 
+Upon the sleeping myriads fell.
+
+First in the fight Prahasta's sword 
+Reft of his head thy slumbering lord,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1127,6 +1416,16 @@ The demons wielding harpoons, maces, discus, daggers, sticks, great arrows
 
 Then, while Rāma lay asleep (_suptasya rāmasya_), the crusher Prahasta, of practiced hand (_kṛta-hastena_), severed his head (_śiraś chinnam_) unhindered (_asaktam_) with a mighty sword (_mahāsinā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कृतहस्तेन शिक्षितहस्तेनासक्तं यथा तथा छिन्नम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रमथ्नाति प्रहरतीति प्रमाथिः तेन । कृतहस्तेन शिक्षितहस्तेन कर्त्रा । महासिना करणेन । असक्तं अविलम्बितंयथा भवति तथा । छिन्नमित्यन्वयः ॥ २७ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1144,6 +1443,15 @@ Rāvaṇa continues his false report of the slaughter, claiming that Vibhīṣa�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Roused at the din Vibhíshan rose, 
+The captive of surrounding foes,
+
+And Lakshman through the woods that spread 
+Around him with his Vánars fled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1190,6 +1498,16 @@ _________________
 
 “Vibhīṣaṇa, springing upward (_samutpatya_) at random (_yadṛcchayā_), was seized (_nigṛhītaḥ_), and Lakṣmaṇa, together with the monkey troops, was driven off (_pravrājitaḥ_) toward every quarter (_diśaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समुत्पत्य यदृच्छया गतोऽपि निगृहीतः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विभीषणः समुत्पत्य गतोपि निगृहीत इत्यर्थः । प्रव्राजितः पलायितः ॥ २८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1199,6 +1517,12 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Hanumán fell: one deadly stroke 
+The neck of King Sugriva broke
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1245,6 +1569,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Sugrīva, lord of the leapers, lies with his neck broken (_grīvayā bhagnayā_), O Sītā; and Hanūmān, O Sītā, has been slain by the rākṣasas with his jaw shattered (_nirasta-hanukaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+श्रीवया उपलक्षित इति शेषः ॥ २९ ॥
 </details>
 </details>
 
@@ -1298,6 +1627,11 @@ Sugrīva, lord of the leapers, lies with his neck broken (_grīvayā bhagnayā_)
 
 Then Jāmbavān, rising up from his knees (_jānubhyām utpatan_), was struck down in battle, hacked to pieces by many spears (_paṭṭiśair bahubhiḥ_) like a felled tree (_nikṛttaḥ pādapo yathā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जानुभ्यां जानुनोः । निहतः । अथ पट्टिशैश्छिन्न ः जाम्बवान् निकृत्तः पादपइवाभूत् ॥ ३० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1308,6 +1642,12 @@ Then Jāmbavān, rising up from his knees (_jānubhyām utpatan_), was struck do
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Maunta sank, and Dwivil lay 
+Gasping in hand his life away.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1330,6 +1670,11 @@ Then Jāmbavān, rising up from his knees (_jānubhyām utpatan_), was struck do
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Both Mainda and Dvivida, those two foremost bulls among monkeys (_vānara-vararṣabhau_), sighing heavily (_niḥśvasantau_) and weeping, are drenched in blood (_rudhireṇa pariplutau_)—
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यायतौ दीर्घशरीरौ । मध्ये कटिस्थाने ॥ ३१ ॥
 </details>
 </details>
 
@@ -1383,6 +1728,18 @@ Both Mainda and Dvivida, those two foremost bulls among monkeys (_vānara-varar�
 **29:** —those two tall (_vyāyatau_) slayers of foes, cleft through the waist (_madhye_) by the sword! And Panasa groans (_anuśvasiti_) upon the earth like a split jackfruit (_panaso yathā_).
 
 **30:** Pierced by many iron shafts (_nārācair bahubhiḥ_), Darīmukha lies in a cavern (_daryām_); and Kumuda of great splendor, uttering no sound (_niṣkūjan_), has been slain by arrows (_sāyakaiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऽकुमुदस्तु महातेजा निष्कूजन्सायकैर्हतःऽ इति पाङ्गः पाठः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनुतिष्ठति शेते । पनसः पनसफलं । तथा खण्डित इत्यर्थः ॥ ३२ ॥
+
+निष्कूजः निश्शब्दः ॥ ३३ ॥
 </details>
 </details>
 
@@ -1588,6 +1945,11 @@ _____________
 
 In the concluding Vaṃśastha verse, **Rāma Varmā** and **Govindarāja** note that in some manuscripts _vidyujjihvena_ drops a syllable metrically (विद्युज्जिह्वेनेति छन्दोवशाल्लकारलोपः). Where our text reads _vinikīryamāṇaḥ_ (`casting down', विनिकीर्यमाणः विकिरन्नित्यर्थः), **Govindarāja** reads विनिकीर्य रावणः and explains _sahaiva_ as `simultaneously' (सहस्रं युगपदेव): Vidyujjihva cast down the head while Rāvaṇa flung down the bow before Sītā (विद्युज्जिह्वः शिरः प्रक्षिप्तवान् स्वयं धनुरिति भेदः), culminating in Rāvaṇa's blunt command: `Submit to my will!' (_bhava me vaśānugā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राक्षसैरासाद्य शरैश्छिन्नः निपतिताङ्गदोङ्गदः क्षितौ पतितः ॥ ३४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1640,6 +2002,11 @@ In the concluding Vaṃśastha verse, **Rāma Varmā** and **Govindarāja** note
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The monkeys were crushed (_mathitāḥ_) by elephants, and others likewise by hosts of chariots (_ratha-jālaiḥ_); lying prostrate there (_śayānāḥ_), they were pulverized (_mṛditāḥ_) like rain-clouds by blasts of wind (_vāyu-vegair ivāmbudāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शायिताः शयानाः । अपरे हरयः वायुवेगैरम्बुदा इव नागै रथजातैश्च मृदिताः ॥ ३५ ॥
 </details>
 </details>
 
@@ -1697,6 +2064,11 @@ _________________
 
 And others, terrified (_trastāḥ_) and fleeing in rout (_prasṛtāḥ_) while being struck from behind (_jaghanyataḥ_), were pursued closely (_anudrutāḥ_) by the rākṣasas like great elephants by lions.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्रस्ताः अत एवाभिद्रुताः । जघन्यतः पृष्ठतः । हन्य मानाः अपरे हरयः सिंहैः द्विपा इव प्रहृताः ॥ ३६ – ३७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1706,6 +2078,13 @@ And others, terrified (_trastāḥ_) and fleeing in rout (_prasṛtāḥ_) while
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Vánars died, or fled dispersed
+
+Like cloudlets when the storm has burst.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1759,6 +2138,11 @@ Some plunged into the ocean, some sought refuge in the sky, and the bears (_ṛk
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Some rose aloft in air, and more
+</details>
+
 <details><summary>मूलम्</summary>
 
 सागरस्य च तीरेषु शैलेषु च वनेषु च ।  
@@ -1802,6 +2186,11 @@ Some plunged into the ocean, some sought refuge in the sky, and the bears (_ṛk
 
 And along the shores of the ocean, upon the mountains, and in the forests, those tawny ones (_piṅgalāḥ_) have been slain in great numbers by the deformed-eyed (_virūpākṣaiḥ_) rākṣasas.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पिङ्गलाः वानराः । विरूपाक्षैः वानरैः ॥ ३८-३९ ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1819,6 +2208,13 @@ Declaring that Rāma's blood-soaked head has been brought back from the battlefi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ran to the sea and filled the shore. On shore, in woods, on hill and plain
+
+Our conquering giants left the slain. Thus my victorious host o'erthrew
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1871,6 +2267,14 @@ Declaring that Rāma's blood-soaked head has been brought back from the battlefi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Vanars, and thy husband slew: 
+See, rudely stained with dust, and red
+
+With dropping blood, the severed head."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1927,6 +2331,11 @@ Then Rāvaṇa, the lord of the rākṣasas, supremely unassailable (_parama-dur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, turning to a Rákshas slave,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1997,6 +2406,17 @@ Thereafter, Ravana the Lord of demons who was very much difficult to be attacked
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The ruthless king his mandate gave; 
+And straight Vidyujjihva who bore
+
+The head still wet with dripping gore, 
+The arrows and the mighty bow,
+
+Bent down before his master low. 'Vidyujjihva,' cried Rávan, 'place
+</details>
+
 <details><summary>मूलम्</summary>
 
 विद्युज्जिह्वस्तदा गृह्य शिरस्तत्सशरासनम् ।  
@@ -2056,6 +2476,11 @@ Holding that head along with a bow, Vidyujjihva making a respectful salute
 **39:** Thereupon Vidyujjihva, taking that head together with the bow (_sa-śarāsanam_), made obeisance (_praṇāmam_) with his head and stood before Rāvaṇa (_rāvaṇasyāgrataḥ sthitaḥ_).
 
 **40:** Then King Rāvaṇa spoke to that rākṣasa Vidyujjihva of huge tongue (_mahā-jihvam_), who stood waiting at hand (_samīpa-parivartinam_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वत्तस्य विद्युजिह्वस्यानर्थे आनुकूल्यात्तुष्टः सन्भूषणं प्रददौ ।
 </details>
 </details>
 
@@ -2121,6 +2546,16 @@ Thereafter, the king Ravana spoke the following words to Vidyujjihva, the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The head before the lady's'face, 
+And let her see with weeping eyes
+
+That low in death her husband lies.' Before the queen the giant laid
+
+The beauteous head his art had made.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवमुक्तं तु तद् रक्षः शिरस्तत् प्रियदर्शनम् ।  
@@ -2174,6 +2609,11 @@ Thus addressed, that rākṣasa set down (_upanikṣipya_) that head of lovely a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And Ravan cried: 'Thine eyes will know
+</details>
+
 <details><summary>मूलम्</summary>
 
 रावणश्चापि चिक्षेप भास्वरं कार्मुकं महत् ।  
@@ -2220,6 +2660,13 @@ And Rāvaṇa too cast down (_cikṣepa_) the great, gleaming bow (_bhāsvaraṃ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+These arrows and the mighty bow. With fame of this by Ráma strung
+
+The earth and heaven and hell have rung.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2269,6 +2716,15 @@ Here is that bow of your Rāma, fitted with its bowstring (_jyā-samāvṛtam_),
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Prahasta brought it hither when
+
+His hand had slain thy prince of men. Now, widowed Queen, thy hopes resign:
+
+Forget thy husband and be mine.'
+</details>
 
 <details><summary>मूलम्</summary>
 

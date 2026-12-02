@@ -100,6 +100,18 @@ _________________
 
 **3:** “together with the inner-city market-streets adorned with diverse wares (_antarā paṇa-vīthyaś ca nānā-paṇyopaśobhitāḥ_), and likewise actors and dancers (_tathaiva naṭa-nartakāḥ_), follow Kākutstha!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्तरा नगरमध्यवर्तिन्यो या आपणवीथ्यो वीथ्यो वीथिस्था वणिजो नानाविधैः पण्यैः क्रयविक्रयार्हद्रव्यैरुपशोभिता युक्ता अनुगच्छन्तु । ऽनानावर्णोपशोभिताःऽ इति पाठे नानावर्णैर्ब्राह्मणादिभिरुपशोभिता इत्यर्थ इति कतकः । ऽपण्यऽ इति पाठ एव युक्तः । नटा वाक्यार्थाभिनयकर्तारः । नर्तकाः पदार्थाभिनयकर्तारः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ शत्रुघ्नप्रस्थापनं – एवमित्यादि ॥ १-२ ॥
+
+अन्तरा मध्ये निवासस्थले नानापण्यैरुपशोभिताः । नानावर्णोपशोभिताः । इति पाठे वर्णाः ब्राह्मणादयः । आपणवीथ्यस्तस्प्रवर्तकाः ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -133,6 +145,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Taking a hundred thousand measures of silver and fine gold (_hiraṇyasya suvarṇasya niyutam_), O bull among men, go forth, O Śatrughna, well supplied with wealth and mounts (_paryāpta-dhana-vāhanaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुवर्णस्योत्कृष्टवर्णस्य । नियुतं लक्षमित्येके, दशलक्षमित्यन्ये । पर्याप्तधनवाहनः । जीवनपर्याप्तधनः । युद्धपर्याप्तवाहन इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पर्याप्तधनवाहन इत्यत्र धनं पश्वादयः ॥ ४ ॥
 </details>
 </details>
 
@@ -168,6 +190,16 @@ _________________
 
 “And keep your army well maintained (_balaṃ ca subhṛtam_), O hero, joyful, well-nourished, and free from arrogance (_hṛṣṭa-puṣṭam anuddhatam_); gladden them through gracious speech and liberal gifts (_sambhāṣā-sampradānena rañjayasva_), O best of men!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बलं सुभृतं हृष्टं तुष्टम्, अतएव त्वय्यनुद्धतं यथा भवति तथा कुरु । वेतनादिप्रदानेनेत्यर्थः । किं च संभाषायाः सम्यग्वचनस्य संप्रदानेनोक्त्या रञ्जय तत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुभृतं सुसंपूर्णं । संभाषायाः सम्यग्वचनस्य संप्रदानेन उक्त्या ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -201,6 +233,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For neither wealth (_arthāḥ_), nor wives (_dārāḥ_), nor kinsmen (_bāndhavāḥ_) abide where you shall stand, O Rāghava—only a deeply contented host of retainers (_suprīto bhṛtya-vargaś ca_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किमेवं बलादरेण तत्राह- नह्यर्था इति । यत्र रिपुसंकटे भृत्यास्तिष्ठन्ति तत्रार्थादयो न तिष्ठन्तीत्येते सर्वे आदर्तव्या इत्यर्थः ।
 </details>
 </details>
 
@@ -256,6 +293,28 @@ _________________
 **7:** “Therefore, having dispatched ahead this mighty host thronged with joyful folk (_hṛṣṭa-janākīrṇāṃ prasthāpya mahatīṃ camūm_), go forth alone, bow in hand (_eka eva dhanuṣpāṇiḥ_), to the forest of Madhu (_madhuno vanam_),
 
 **8:** “in such a manner that Lavaṇa, the son of Madhu (_lavaṇas tu madhoḥ putraḥ_), does not perceive you coming eager for battle (_gacchantaṃ yuddha-kāṅkṣiṇam_); thus should you advance without arousing suspicion (_tathā gaccher aśaṅkitam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु किं सेनया तर्हि लवणेन योत्स्यामि, नेत्याह- अत इति । अतोऽयोध्याया इदानीमेव महतीं चमूं प्रस्थाप्यैक एव त्वं मधुनो वनं मधोर्वनं गच्छ । अयं भावः - सुखेन जाह्नवीतरणाय ग्रीष्मकाल एव प्रस्थाय जाह्नवीमुत्तीर्य किंचित्कालं तत्र स्थित्वा तद्वलं तत्रैव संस्थाप्य स्वयमेक एव मधुवनं प्राप्य वर्षाप्रादुर्भावे लवणं जहीति ।
+
+तदेवाह- यथेति । अशङ्कितं त्वदागमनशङ्कारहितं यथा तथा गच्छेः ।
+
+तस्य लवणस्यान्योऽशङ्किततया तदुपरोधकव्यतिरिक्तो मृत्युर्नास्तीत्येतदुपपादयति - दर्शनमिति । युद्धाकाङ्क्षी समायातीति तत्कर्तृकज्ञानविषयो यो भवेदित्यर्थः ।
+
+वसन्ते प्रस्थितस्यापि युद्धकालो नायमित्याह - स इति । वर्षारात्रे वर्षाकाले वर्षासु केऽपि युद्धार्थं न यतन्त इति निर्भयो निःशूल एव चरति, अतः स एवास्य वधकाल इति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यत्र प्रदेशे तिष्ठसि स्थास्यसि । तत्र वनप्रदेशे अर्था न सन्ति अतः सर्व गृहीत्वा गन्तव्यमित्यर्थः ॥ ६ ॥
+
+प्रस्थाप्य संस्थाप्य । मासमात्रोपितः अयोध्यायां पथि एक एव गच्छ ॥ ७ ॥
+
+एवं हि पूर्वजेन संमन्त्रितो लवणवधार्थं सेनया सह शत्रुघ्नो यातीति वार्तापरिहारार्थं केवलं बलमेवाग्रे मुनिभिः सह गच्छतु । तच्चग्रीष्मावशेषेण शनैः शनैर्गङ्गायाः परतीरे विशतु । ब्राह्मणैः समुद्योजितं बलं श्रुत्वा स विश्वस्य वर्तते । तत्रान्तरे त्वमस्मान्नगरात् केवलं ब्राह्मणान्गृहीत्वा अज्ञातं गत्वा तं जहीति । अशङ्कितं त्वदागतिशङ्कारहितं यथा भवति तथा ॥ ८ ॥
+
+मृत्युर्मारकः । अन्यः अशङ्किततया तदुपरोधकव्यतिरिक्तः । नास्ति । एतदेवोपपाद्यति – दर्शनमित्यादि ॥ ९ ॥
 </details>
 </details>
 
@@ -320,6 +379,11 @@ _________________
 
 “When the summer has departed (_grīṣme ’payāte tu_) and the rainy season has arrived (_varṣā-rātra upāgate_), you shall slay Lavaṇa, O gentle one (_hanyās tvaṃ lavaṇaṃ saumya_); for that is the appointed hour of that wicked-minded one (_sa hi kālo ’sya durmateḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वसन्ते प्रस्थितस्यापि न स युद्धकाल इत्याह-स हीत्यादि । वर्षारात्रे वर्षाकाले । समासान्त आर्षः । स हि काल इति । वर्षासु राजानः केपि युद्धाय न निर्गच्छन्तीति निर्भयो निःशूल एव चरति । अतः स एवास्य वधावसर इति भावः ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -354,6 +418,16 @@ _________________
 
 “Placing the great sages in the vanguard (_maharṣīṃs tu puraskṛtya_), let your soldiers march forth (_prayāntu tava sainikāḥ_), so that with the remnant of summer (_grīṣmāvaśeṣeṇa_) they may cross the waters of the Jāhnavī [Gaṅgā] (_tareyur jāhnavī-jalam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तर्हि नेदानीं गन्तव्यमित्याशङ्क्य स्वदेशे कार्यान्तरसाधनार्थमेव प्रथमतः शनैः सेनामात्रगमनं कार्यमित्याह - महर्षीनिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तर्हीदानीं निर्गमने किं प्रयोजनमित्यत्राह – महर्षीनिति ॥ ११
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -387,6 +461,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Stationing the entire host there upon the riverbank (_tatra sthāpya balaṃ sarvaṃ nadī-tīre_), self-composed (_samāhitaḥ_), go forward with your bow alone (_agrato dhanuṣā sārdham_), swift in stride (_laghu-vikramaḥ_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्र जाह्नवीपरतीरेऽप्रतस्ततः परभूते मार्गे । धनुषा सार्धम् । नान्येन बलेनेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+॥ तत्र जाह्नवीपरतीरे । अग्रतः परमार्ग इत्यर्थः । धनुषा सार्धं नान्येन बलेनेत्यर्थः ॥ १२-१३ ॥
 </details>
 </details>
 
@@ -431,6 +515,12 @@ _________________
 
 Addressed thus by Rāma (_evam uktas tu rāmeṇa_), Śatrughna summoned those mighty army commanders (_tān mahābalān senā-mukhyān samānīya_) and then spoke these words to them:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ शत्रुघ्नप्रस्थानम् - एवमिति । प्रशस्य स्तुत्वा ।  
+एते प्रसिद्धा वो युष्माकं वासा गणिता एव सन्ति । यत्र यत्र वासे वत्स्यथ तत्र तत्राविरोधेन स्थातव्यम् । तदेवाह- यथेति । इदं सैनिकान्प्रति वाक्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -464,6 +554,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “These halting-places have been appointed for you (_ete vo gaṇitā vāsāḥ_); wherever you shall encamp (_yatra tatra nivatsyatha_), you must abide without strife (_sthātavyaṃ cāvirodhena_), so that distress befalls no one (_yathā bādhā na kasyacit_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एते प्रसिद्धा इत्यर्थः । वः युष्माकं । वासा गणिताः । यत्र यत्र गणिते वासे निवत्स्यथ तत्र तत्राविरोधेनैव स्थातव्यम् ॥ १४-१८ ॥
 </details>
 </details>
 
@@ -612,6 +707,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having dispatched the army ahead, teeming with surges of lordly elephants and foremost steeds (_gajendra-vāji-pravaraugha-saṅkulām_), he waited a month beside the king (_upāsa māsaṃ tu narendra-pārśvataḥ_) and then departed, enhancer of Raghu’s line (_raghuvaṃśa-vardhanaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्य उत्तरकाण्डे चतुःषष्टितमः सर्गः ।
 </details>
 </details>
 

@@ -44,6 +44,12 @@ Pierced by Rāma's harsh words before the vast assembly and shrinking into her o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+To him Mahes'var thus replied: 
+'O strong-armed hero, lotus-eyed,
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतच्छ्रुत्वा शुभं वाक्यं राघवेणानुभाषितम् ।  
@@ -111,6 +117,13 @@ Addressed thus in harsh, hair-raising (_romaharṣaṇam_) words by the wrathful
 
 Hearing that dreadful speech of her husband—never heard before (_aśrutapūrvam_)—before a vast multitude, Maithilī bowed her head in shame (_lajjayāvanatābhavat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महावक्षो हे महोरस्क ।
+
+तमो दुःखम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -120,6 +133,12 @@ Hearing that dreadful speech of her husband—never heard before (_aśrutapūrva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thou, best of those who love the right, 
+Hast nobly fought the wondrous fight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -158,6 +177,33 @@ As though shrinking into her own limbs (_praviśantīva gātrāṇi svāni_), th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Dispelled by thee the doom that spread 
+Through trembling earth and heaven is fled.
+
+The worlds exult in light and bliss, 
+And praise thy name, O chief, for this.
+
+Now peace to Bharat's heart restore, 
+And bid Kausalyá weep no more.
+
+Thy face let Queen Kaikeyí see, 
+Let fond Sumitrá gaze on thee.
+
+The longing of thy friends relieve, 
+The kingdom of thy sires receive.
+
+Let sons of gentle Sítá born 
+Ikshváku's ancient line adorn.
+
+Then from all care and foemen freed 
+Perform the offering of the steed.
+
+In pious gifts thy wealth expend, 
+Then to the home of Gods ascend,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -214,6 +260,17 @@ Brahmanas."
 
 **6:** I am not such as you deem me to be, O mighty-armed one; have faith in me (_pratyayaṃ gaccha me_)—I swear to you by my own virtuous conduct alone (_svena cāritreṇaiva te śape_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आश्वास्येति । अयोध्यां गत्वेति शेषः ।
+
+कुले कुलपरिपालननिमित्तं वंशं संतानम् । ऽदशवर्षसहस्राणि दशवर्षशतानि च । वत्स्यामि मानुषे लोकेऽ इत्यवतारात्पूर्वं प्रतिज्ञातसत्त्वात्प्राप्य राज्यमित्याद्युक्तम् ।
+
+तुरगमेधेनेष्ट्वा । भगवन्तं प्रजापतिमिति शेषः । अनुत्तमं यशो महद्यश इत्यादिकं प्रजापतिनाम । ऽतस्य नाम महद्यशःऽ इति श्रुतेः । अश्वमेधफलं च तत्प्राप्तिरेव । ऽप्रजापतिं वा एष ईप्सतीत्याहुः, योऽश्वमेधेन यजतेऽ इति श्रुतेरिति कतकः । त्रिदिवं भूखःपदापेक्षया तृतीयं दिवं ब्रह्मलोकम् ।
+
+एष इति । पुरःस्थस्यापि देवदेहपरिग्रहेणाज्ञायमानतयाङ्गुल्या निर्देशः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -231,6 +288,14 @@ Declaring that fate alone was to blame for any helpless contact of her body whil
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thy sire, this glorious king, behold. Among the blest in heaven enrolled.
+
+He comes from where the Immortals dwell: 
+Salute him, for he loves thee well.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -284,6 +349,12 @@ Because of the conduct of vulgar women (_pṛthakstrīṇāṃ pracāreṇa_), y
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+His mandate Raghu's sons obeyed, 
+And to their sire obeisance mads,
+</details>
+
 <details><summary>मूलम्</summary>
 
 इन्द्रलोकं गतः श्रीमांस्त्वया पुत्रेण तारितः ।  
@@ -332,6 +403,12 @@ If, helpless as I was (_vivaśā_), I came into contact with another&#x27;s body
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Where high he stood above the car 
+In wondrous light that shone afar,
+</details>
+
 <details><summary>मूलम्</summary>
 
 महादेववचः श्रुत्वा राघवः सहलक्ष्मणः ।  
@@ -375,6 +452,11 @@ salutation to their father, seated on the topmost part of an aerial car.
 
 That which is under my own control (_madadhīnam_)—my heart—abides in you alone; what could I do, powerless (_anīśvarī_), regarding my limbs that were under another&#x27;s control (_parādhīneṣu gātreṣu_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विमानशिखरस्थस्य विमानोपरि प्रतिष्ठितस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -384,6 +466,12 @@ That which is under my own control (_madadhīnam_)—my heart—abides in you al
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His limbs in radiant garments dressed 
+Whereon no spot of dust might rest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -436,6 +524,15 @@ If through our mutually fostered affection (_saha saṃvṛddhabhāvena_) and lo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When on the son he loved so well 
+The eyes of Das'aratha fell,
+
+He strained the hero to his breast 
+And thus with gentle words addressed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -587,6 +684,11 @@ to me by the foremost of celestials. I am telling you the truth."
 
 Then this toil of yours, placing your life in jeopardy (_saṃśaye nyasya jīvitam_), would not have been in vain (_na vṛthā_), nor would this hardship of your friends have been fruitless (_viphalaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुरर्षभैः समानोऽपि स्वर्गो न बहुमतः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -596,6 +698,15 @@ Then this toil of yours, placing your life in jeopardy (_saṃśaye nyasya jīvi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'No joy to me is heavenly bliss, 
+For there these eyes my Ráma miss.
+
+Enrolled on high with saint and sage, 
+Thy woes, dear son, my thoughts engage.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -647,6 +758,21 @@ But by you, O tiger among kings, following only your wrath (_roṣam evānuvarta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Kaikeyí's guile I ne'er forget: 
+Her cruel words will haunt me yet,
+
+Which sent thee forth, my son, to roam 
+The forest far from me and home.
+
+Now when I look on each dear face, 
+And hold you both in fond embrace,
+
+My heart is full of joy to see 
+The sons I love from danger free.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -801,6 +927,15 @@ Speaking thus while weeping, her voice choked with tears (_bāṣpagadgadabhā�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Now know I what the Gods designed, 
+And how in Ráma's form enshrined
+
+The might of Purushottam lay, 
+The tyrant of the worlds to slay.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इदानीं च विजानामि यथा सौम्य सुरेश्वरैः ।  
@@ -840,6 +975,11 @@ the rulers of gods, for the destruction of Ravana."
 
 “Prepare a pyre for me (_citāṃ me kuru_), O Saumitri—the sole remedy (_bheṣajam_) for this calamity! Smitten by false calumny (_mithyāpavādopahatā_), I cannot bear to live.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विहितं पुरुषोत्तममाच्छादितम् । मत्पुत्रत्वेनेति शेषः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -857,6 +997,12 @@ Declaring that she will enter fire as her only fitting refuge, Sītā prompts La
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ah, how Kausalyá will rejoice 
+To hear again her darling's voice,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -903,6 +1049,16 @@ Spurned before the assembly of people (_janasaṃsadi_) by a husband unpleased w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, all thy weary wanderings o'er,
+
+To gaze upon thy face once more. Ah blest, for ever blest are they
+
+Whose eyes shall see the glorious day 
+Of thy return in joy at last,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1060,6 +1216,11 @@ For at that moment no friend had the power to appease (_anunetum_), to address, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Thy term of toil and exile past. Ayodhyá's lord, begin thy reign,
+</details>
+
 <details><summary>मूलम्</summary>
 
 निवृत्तवनवासोऽसि प्रतिज्ञा पूरिता त्वया ।  
@@ -1111,6 +1272,11 @@ Then, having reverently circumambulated (_kṛtvā pradakṣiṇam_) Rāma, who 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And day by day new glory gain,'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1168,6 +1334,12 @@ Calling upon Agni, the Sun, the Wind, the Moon, Day, Twilights, Night, and Earth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+He ceased: and Ráma thus replied: 
+'Be not this grace, O sire, denied.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इति ब्रुवाणं राजानं रामः प्राञ्जलिरब्रवीत् ।  
@@ -1217,6 +1389,21 @@ To Dasaratha, who was thus speaking, Rama with joined palms in salutation, submi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Those hasty words, that curse revoke 
+Which from thy lips in anger broke:
+
+'Kaikeyí, be no longer mine: 
+I cast thee off, both thee and thine.'
+
+O father, let no sorrow fall 
+On her or hers: thy curse recall.'
+
+'Yea, she shall live, if so thou wilt,' 
+The sire replied, 'absolved from guilt.'
+</details>
+
 <details><summary>मूलम्</summary>
 
 सपुत्रां त्वां त्यजामीति यदुक्ता कैकयी त्वया ।  
@@ -1262,6 +1449,12 @@ Just as Rāghava deems me—whose conduct is pure (_śuddhacāritrām_)—to be 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Round Lakshman then his arms he threw, 
+And moved by love began anew:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1366,6 +1559,14 @@ Just as the worshipful Sun, the Wind, the Quarters, and the Moon, as well as Day
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'Great store of merit shall be thine, 
+And brightly shall thy glory shine;
+
+Secure on earth thy brother's grace. And high in heaven shall be thy place.
+</details>
+
 <details><summary>मूलम्</summary>
 
 धर्मं प्राप्स्यसि धर्मज्ञ यशश्च विपुलं भुवि ।  
@@ -1428,6 +1629,13 @@ those upholding the cause of virtue! Thank heaven! You accomplished this task."
 
 Having spoken thus and circumambulated the fire (_parikramya hutāśanam_), Vaidehī entered the blazing flame with an unhesitating inner soul (_niḥśaṅkenāntarātmanā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतद्वाक्यं श्रुत्वा युष्मदाज्ञया सीतामङ्गीकरोम्येवेत्युक्तं वाक्यं श्रुत्वा । ततः सीताग्रहणनियोगानुष्ठानानन्तरम् ।  
+१५ ॥ अष्टावक्रपिता कहोलनामर्षिः पुत्रेण स्वधर्मेण तारित इति पौराणिकी कथा ।  
+१९ ॥ द्रष्टुमिच्छेयम् । स्वलोकस्थ एव सन्नीति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1437,6 +1645,12 @@ Having spoken thus and circumambulated the fire (_parikramya hutāśanam_), Vaid
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thy glorious king obey and fear: 
+To him the triple world is dear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1495,6 +1709,15 @@ Shining like molten gold and a golden sacrificial altar, Sītā plunges into the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+God, saint, and sage, by Indra led, 
+To Ráma bow the reverent head,
+
+Nor from the Lord, the lofty-souled, 
+Their worship or their praise withhold.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एते सेन्द्रास्त्रयो लोकाः सिद्धाश्च परमर्षयः ।  
@@ -1546,6 +1769,12 @@ Shining like newly smelted gold (_taptanavahemābhā_) and adorned with ornament
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Heart of the Gods, supreme is he, 
+The One who ne'er shall cease to be.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1600,6 +1829,12 @@ All beings (_sarvāṇi rūpāṇi_) then beheld the wide-eyed Sītā, resemblin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On Sítá then he looked and smiled; 
+'List to my words' he said, 'dear child,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1721,6 +1956,12 @@ All the women wailed aloud (_pracukruśuḥ_) on beholding her falling into the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Let not thy gentle breast retain 
+One lingering trace of wrath or pain.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कर्तव्यो न तु वैदेहि मन्युस्त्यागमिमं प्रति ।  
@@ -1772,6 +2013,15 @@ The three worlds—gods, Gandharvas, and Dānavas—beheld her falling [into the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When by the fire thy truth be proved, 
+By love for thee his will was moved.
+
+The furious flame thy faith confessed 
+Which shrank not from the awful test:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1870,6 +2120,15 @@ But, it is to be told certainly by me. He is your supreme deity."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And thou, in every heart enshrined, 
+Shalt live the best of womankind.'
+
+He ceased: he bade the three adieu,
+And home to heaven exulting flew.
+</details>
 
 <details><summary>मूलम्</summary>
 

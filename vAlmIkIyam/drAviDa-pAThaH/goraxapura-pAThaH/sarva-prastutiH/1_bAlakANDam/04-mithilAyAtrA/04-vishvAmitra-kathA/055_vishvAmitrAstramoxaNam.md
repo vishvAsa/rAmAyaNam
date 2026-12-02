@@ -42,6 +42,18 @@ Urged by Vasiṣṭha to create by her yogic potency, Śabalā brings forth host
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+And beholding them sore harassed, and overwhelmed by Viśvāmitra’s weapons, Vasiṣṭha directed (Śabala) saying, ‘O cow of plenty, do you create (fresh troops), through your Yoga power.’
+</details>
+
+<details><summary>Griffith</summary>
+
+So o'er the field that host lay strewn,
+By Vis'vámitra's darts o'erthrown. Then thus Vas'ishtha charged the cow:
+'Create with all thy vigour now.'
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततस्तानाकुलान् दृष्ट्वा विश्वामित्रास्त्रमोहितान् ।  
@@ -89,6 +101,32 @@ Seeing those warriors thrown into confusion and bewildered by Viśvāmitra’s m
 
 Seeing her first warriors routed and bewildered by Viśvāmitra’s missiles (_ākulān palāyamānān_, **Tilaka**), Vasiṣṭha commands the wish-milking cow: “O Kāmadhuk, create through your yogic potency!” (_yogato yogamahimnā_, **Tilaka**, **Govindarāja**). **Govindarāja** notes that although bovine (_tiryaktve ’pi_), she possesses yogic power through Brahmā’s grace (_brahmaprasādād yogaśaktir asti_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ पुनर्दिव्यास्त्रलाभपूर्वं विश्वामित्रेण वसिष्ठाश्रमसंरोधः  
+पञ्चपञ्चाशे--ततस्तानित्यादि । हे कामधुक् योगतः योगमहिम्ना, तिरश्चो ऽपि  
+ब्रह्मप्रसादाद्योगशक्तिरस्तीति ज्ञेयम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । आकुलान् पलायमानान् । हे कामधुक् योगतः योगमहिम्ना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः आकुलीभवनानन्तरं विश्वामित्रास्त्रमोहितान् अत एव आकुलान्  
+व्याकुलचित्तान् तान् यवनादीन् दृष्ट्वा वशिष्ठश्चोदयामास धेनुमिति शेषः ।  
+तन्नोदनमेवाह हे कामधुक् योगतः योगप्रभावात् त्वं सृज अन्यानपीति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ विश्वामित्रास्त्राकुलीकृतस्वबलस्य च पुनः सर्गत उपोद्बलनेन वैश्वामित्रसर्वबलनाशः--ततस्तानित्यादि । कामधुगिति सम्बुद्धिः ॥ १ ॥
+
+(योगतःयोगमहिम्ना । तिरश्चो ऽपि ब्रह्मप्रसादात् योगशक्तिरस्तीति ज्ञेयम्गो।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -98,6 +136,20 @@ Seeing her first warriors routed and bewildered by Viśvāmitra’s missiles (_�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And from her roar, there came into being Kāmbojas, resembling the Sun. And from her udders sprang Barbaras, arms in hand; and from her mysterious parts, Yavanas; from her anus, Śakas; and from the pores of her skin, those barbarians, Hārītas and Kirātas.
+</details>
+
+<details><summary>Griffith</summary>
+
+Forth sprang Kámbojas, as she lowed; 
+Bright as the sun their faces glowed,
+
+Forth from her udder Barbars poured,-- 
+Soldiers who brandished spear and sword,--
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -131,6 +183,30 @@ From her roaring _huṃkāra_ were born Kāmbojas radiant as the sun (_kāmbojā
 
 From Śabalā’s _huṃkāra_ (var. _humbhārava_) spring sun-bright _Kāmbojas_; from her udder (_ūdhasaḥ stanāt_, **Govindarāja**) armed _Barbaras_ (var. _Pahlavas/Paplavas_); from her reproductive tract _Yavanas_; from her dung-passage _Śakas_; and from her hair-pores (_romakūpeṣu romakūpebhyaḥ_, **Tilaka**) _Mlecchas_, _Hārītas_, and _Kirātas_, who instantly annihilate Viśvāmitra’s fourfold army.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मह्यं मम । नहि तद्वलेन तुल्यमित्यर्थः । तपोबलेन तर्हि दण्ड्यताम् । तत्राह-राजा वित्यादि । राजत्वात्तपोबलेन न दण्ड्य इति भावः । तद्वक्ष्यति किष्किन्धायाम् - ऽदुर्लभस्य च धर्मस्य जीवितस्य शुभस्य च । राजानो वानरश्रेष्ठ प्रदातारो न संशयः ॥ तान्न हिंस्यान्न चाक्रोशेन्नाक्षिपेन्नाप्रियं वदेत् । देवा मानुषरूपेण चरन्त्येते महीतले ॥ ऽ इति । अद्य विशेषतः । अवध्य इति शेषः । अद्य कृतातिथ्यके दिने । तेनातिथित्वाद्विशेषतोऽवध्य इति भावः । बली राजेत्यनेन युद्धाजय्यत्वमुक्तम् । पृथिवीपतिक्षत्रियत्वेन तद्वधस्य महापातकसमता बोधिता ।  
+११ ॥ बलित्वमेवोपपादयति-इयमिति । हस्तिस्थैर्ध्वजैः समाकीर्णा ।  
+१२ ॥ विनीतवद्विनयोपेतम् ।  
+१३ ॥ न बलमल्पबलम् । बलवत्तराः क्षत्रियादिभ्यः । क्षात्रात्क्षत्रियबलादपि बलवत्तरमधिकम् ।  
+१४ ॥ तुभ्यं तव । न त्वया । सदृशोऽपीति शेषः । बलवत्तर इति । दूरे इति शेषः । महावीर्यो महावीर्योऽपि । तत्र हेतुस्तेजस्तवेत्यादि ।  
+१५ ॥ ननु त्वमेव तस्य बलं नाशय । तत्राह-नियुङ्क्ष्वेति । कामधेनुत्वान्न्नियोगोपेक्षापरकाम्यार्थसृष्टावेव तस्याः सामर्थ्यात् । ब्रह्मबलसंभृतां तादृशकार्यसमर्थत्वेन मां ध्यायस्वेत्यर्थः ।  
+१७ ॥ हुंभानाम गवां शब्दाः । पह्नवशक्यवनकाम्बोजबर्बरा म्लेच्छजातिविशेषाः ।  
+१८ ॥ पश्यत इत्यनादरे षष्ठी । विस्फारितं विवृतम् ।  
+१९ ॥ अर्दिताः पीडिताः ।  
+२१ ॥ प्रभा दुर्निरीक्ष्यं तेजः । हेम्नः किंजल्कस्य च सदृशैः । हेमवर्णाम्बरं पीताम्बरम् ।  
+२३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे चतुःपञ्चाशः सर्गः ।  
+५४ ॥ आकुलानपलायमानान् । कामधुगिति संबोधनम् । योगतो योगमहिम्ना ।  
+रोमकूपेषु रोम-
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्या इति । तस्याः धेनोः हुम्भारवाद्धुङ्कारशब्दात् रविसन्निभाः  
+सूर्यसदृशाः काम्बोजाः जाताः तस्याः ऊधसः स्तनदेशात्तु शस्त्रपाणयः एव  
+पह्लवाः पुनः सम्भूताः । तुज्ञब्दः पुनरर्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -140,6 +216,18 @@ From Śabalā’s _huṃkāra_ (var. _humbhārava_) spring sun-bright _Kāmbojas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Yavans with their shafts and darts, 
+And S'akas from her hinder parts.
+
+And every pore upon her fell, 
+And every hair-producing cell,
+
+With Mlechchhas and Kirátas teemed, 
+And forth with them Hárítas streamed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -181,6 +269,31 @@ from her hair-roots Mleccha-s, Haariitaa-s along with Kirataka-s are issued fort
 
 From her reproductive tract sprang Yavanas (_yonideśāc ca yavanāḥ_), from her dung-passage Śakas (_śakṛddeśāc chakāḥ smṛtāḥ_), and from her hair-pores Mlecchas, Hārītas, and Kirātas (_romakūpeṣu mlecchāś ca hārītāḥ sakirātakāḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+योनीति । तस्याः योनिदेशात् यवनाः पुनर्जाताः तथा तेन प्रकारेण शकृद्देशात्  
+गोमयनिःसरणस्थानात् शकाः यवनजातिविशेषाः जाताः । म्लेच्छाः यवनजातिविशेषाः  
+हारिकाः किरातजातिविशेषाश्च किरातकाश्च तस्याः रोमकूपेषु जाताः ।  
+श्लोकद्वयमेकान्वयि तुश्चार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+योनिदेशाच्च यवनाः शकृद्देशाच्छकाः तथा ।
+
+रोमकूपेषु च म्लेच्छाः ३हारीतास्सकिरातकाः ॥ ३ ॥
+
+म्लेच्छकिरातयवनाः जातिविशेषाः ॥ ३ ॥
+
+(अत्र ऽतस्या इत्यादि चत्वारःऽ ऽदृष्ट्वेत्यादि षट्ऽ इति गोविन्दराजीये दृश्यते, दृश्यते तु सर्वत्र तस्या इत्यादि श्लोकत्रयमेव ।)
+
+(१ हुंकारवाङ।ज।)
+
+(२ वर्बराःङ।ज)
+
+(३ हारीकाःज।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -190,6 +303,20 @@ From her reproductive tract sprang Yavanas (_yonideśāc ca yavanāḥ_), from h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O descendant of Raghu, anon Viśvāmitra’s entire host consisting of foot, and elephant, and horse, and car, was exterminated by them.
+</details>
+
+<details><summary>Griffith</summary>
+
+And Vis'vámitra's mighty force, 
+Car, elephant, and foot, and horse,
+
+Fell in a moment's time, subdued 
+By that tremendous multitude.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -234,6 +361,18 @@ Cow. [1-55-4]
 
 By them that entire host of Viśvāmitra was annihilated on the spot (_tais tan niṣūditaṃ sarvaṃ viśvāmitrasya tatkṣaṇāt_), together with its foot-soldiers, elephants, horses, and chariots (_sapadātigajaṃ sāśvaṃ saratham_), O delight of the Raghus!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विश्वामित्रस्य तत्सैन्यम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तैरिति । तैः धेनूत्पादितकाम्बोजादिभिः सपदातिगजं पदातिगजसहितं  
+साश्वमश्वसहितं सरथं रथसहितं विश्वामित्रस्य तत्सर्वं सेन्यं हे रघुनन्दन  
+क्षणान्निषूदितं विनाशितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -245,6 +384,23 @@ By them that entire host of Viśvāmitra was annihilated on the spot (_tais tan 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Seeing the army annihilated by the high-souled Vasiṣṭha, the hundred sons of Viśvāmitra, equipped with various weapons, rushed in high ire against that best of mantra-reciting ones. Thereupon, uttering a roar, that mighty ascetic consumed them quite.
+</details>
+
+<details><summary>Griffith</summary>
+
+The monarch's hundred sons, whose eyes 
+Beheld the rout in wild surprise,
+
+Armed with all weapons, mad with rage, 
+Rushed fiercely on the holy sage.
+
+One cry he raised, one glance he shot, 
+And all fell scorched upon the spot:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -308,6 +464,51 @@ sounds. [1-55-5, 6]
 
 Realizing that Vasiṣṭha himself is the source of the cow’s might (_ṛṣir eva dhenor balam_, **Tilaka**), Viśvāmitra’s hundred sons charge the sage. Why did Vasiṣṭha incinerate them with a single _huṃkāra_ after sparing the king in 54.11? **Tilaka** explains that unlike an anointed sovereign (_pṛthivīpatitvābhāvāt_), these princes were murderous aggressors (_ātatāyitvāc ca_) whom the foremost of _japa_-reciters (_japatāṃ varam_, **Govindarāja**) could lawfully consume with ascetic fire (_tapobalasaṃbhṛtena huṃkāreṇa_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विश्वामित्रसुतानां शतमुषिरैव धेनोर्बलम्, अतोऽयमेव नाशनीय इत्याशयेन वसिष्ठमभ्यधावत् ।
+
+हुंकारेण तपोबलसंभृतेन । क्षत्रियत्वेऽपि पृथिवीपतित्वाभावात्तद्वधेऽल्पप्रायश्चित्तम् । आततायित्वाच्चेति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दृष्ट्वेत्यादिषट् । वसिष्ठमभ्यधावत् तस्य सर्वविनाशमूलत्वात् इति भावः ।  
+जपतां वरम् इति हुङ्कारेण निरासे हेतुः ॥ १।५५।५,६ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विश्वामित्रस्य सर्वम्, तत्सैन्यम्
+
+विश्वामित्रसुतानां शतम् ऋषिरेव धेनोर्बलमतो ऽयमेव नाशनीय इत्याशयेन वसिष्ठमभ्यधावत्
+
+हुङ्कारेण तपोबलसम्भृतेन, क्षत्रियत्वेपि पृथिवीपतित्वाभावात्तद्वधे अल्पप्रायश्चित्तम्, आततायित्वाच्चेति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दृष्ट्वेति । महात्मना वशिष्ठेन सैन्यं विश्वामित्रसेनां निषूदितं दृष्ट्वा  
+नानाविधायुधं अनेकप्रकारायुधविशिष्टं सुसङ्कुद्धं मतिक्रोधविशिष्टं  
+विश्वामित्रसुतानां शतं शतसङ्ख्याकविश्वामित्र पुत्रा इत्यर्थः । जपतां  
+मध्ये वरं श्रेष्ठं वशिष्ठमभ्य धावत् । सार्धश्लोक एकान्वयी
+
+महान् ऋषिः वशिष्ठः सर्वान् तान् विश्वामित्रसुतान् हुङ्कारेणैव निर्ददाह
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+दृष्ट्वा निषूदितं सैन्यं वसिष्ठेन महात्मना ।
+
+विश्वामित्रसुतानां तु शतं नानाविधायुधम् ॥ ५ ॥
+
+अभ्यधावत् सुसंकुद्धं वसिष्ठं जपतां वरम् ।
+
+हुंकारेणैव तान् सर्वान् ददाह भगवान् ऋषिः ॥ ६ ॥
+
+विश्वामित्रसुतानां शतं वसिष्ठमभ्यधावदिति । अयमेव किल धेनोर्बलम्, अतो ऽयमेव संहर्तव्य इत्याशयेनेति शेषः । हुंकारेण निर्ददाहेत्यस्य बीजं--जपतां वरमिति । सघोरबीजदेवीजप एव तद्बलमिति सूचितम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -325,6 +526,17 @@ Bereft of his sons and army, Viśvāmitra sinks into despondency like a waveless
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+In a moment, Viśvāmitra’s sons together with horse and car and foot were reduced to ashes by the high-souled Vasiṣṭha.
+</details>
+
+<details><summary>Griffith</summary>
+
+Burnt by the sage to ashes, they 
+With horse, and foot, and chariot, lay.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -376,6 +588,28 @@ Together with their horses, chariots, and foot-soldiers (_sāśvarathapādātā�
 
 Both **Tilaka** and **Govindarāja** cite Pāṇini 2.3.6 (_apavarge tṛtīyā_, illustrated by _māsenānuvāko ’dhītaḥ_) to explain the instrumental _muhūrtena_: within a single instant the action of reducing the princes and their fourfold retinue to ashes achieved complete fulfillment.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुहूर्तेन भस्मीकृता इत्यपवर्गे तृतीया । मासेनानुवाकोऽधीत इतिवत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मुहूर्तेनेति मासेनानुवाको ऽधीत इतिवदुपसर्गे तृतीया ॥ १।५५।७,८ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दाहमेव विशदयन्नाह ते इति । तदा धावनसमये साश्वरथपादाताः अश्वरथपदातिसहिताः  
+ते विश्वामित्रसुताः महात्मना वशिष्ठेन मुहूर्तेन भस्मीकृताः भस्मतां  
+प्रापिताः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मुहूर्तेन विश्वामित्रसुता भस्मीकृता इति । मासेनानुवाको ऽधीत इतिवदपवर्गे तृतीया
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -385,6 +619,11 @@ Both **Tilaka** and **Govindarāja** cite Pāṇini 2.3.6 (_apavarge tṛtīyā_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And witnessing them all destroyed, together with the army, the illustrious Viśvāmitra, covered with shame, became plunged in thought.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -429,6 +668,18 @@ and beset by distress. [1-55-8]
 
 Beholding his sons and his army utterly destroyed (_dṛṣṭvā vināśitān sarvān balaṃ ca_), Viśvāmitra of great renown was then filled with shame and consumed by anxious thought (_savrīḍaṃ cintayāviṣṭo ’bhavat tadā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वान्पुत्रान् । सब्रीडमिति क्रियाविशेषणम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दृष्ट्वेति । सुमहायशाः पूजनीयातियशोविशिष्टः । विश्वामित्रस्तदा  
+पुत्रादिहननकाले सर्वान् पुत्रानृ बलं सैन्यं च विनाशितान् दृष्ट्वा  
+सव्रीडं यथा स्यात्तथा चिन्तया आविष्टः युक्तः अभवत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -438,6 +689,13 @@ Beholding his sons and his army utterly destroyed (_dṛṣṭvā vināśitān s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And like to a tideless ocean or a fangless snake, he instantly became shorn of his effulgence, like to the sun overwhelmed by Rāhu.[^dutt_55_n1]
+
+[^dutt_55_n1]: A Daitya with the tail of a dragon, whose head was served from his body by Viṣṇu; but being immortal, the head and tail retained their separate existence, and being transferred to the stellar sphere, became the author of eclipses.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -497,6 +755,36 @@ Like an ocean bereft of its surging waves (_samudra iva nirvegaḥ_), like a ser
 
 **Tilaka** analyzes the garland of similes: in his loss of surging momentum (_nirvegatve_), Viśvāmitra resembles a tideless ocean (_ūḍhapravṛttirahitaḥ_, **Govindarāja**); in his loss of striking power and radiance (_niṣprabhatve_), a fangless serpent and the sun swallowed by Rāhu (_uparakto rāhugrastaḥ_). Bereft of all physical, military, and missile force (_śārīrabālāstrādīni_, **Tilaka**), he sinks into despondency (_nirvedaṃ sarvatra niṣphalatvabuddhijaṃ cittakhedam_) like a wing-clipped bird (_lūnapakṣa iva dvijaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निर्वेगत्वे समुद्रोपमा । निष्प्रभत्वे इतरे उपमे । उपरक्तो राहुग्रस्तः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+समुद्र इति । उपरक्तः राहुग्रस्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चिन्तास्वरूपं वर्णयन्नाह समुद्र इति । निर्वेगः समुद्र इव भग्नदंष्ट्रः  
+उरगः सर्प इव उपरक्तः राहुणा ग्रस्तः आदित्य३ सूर्य इव सद्यः शीघ्रं  
+निष्प्रभतां प्रभाराहित्यं गतः प्राप्तो विश्वामित्र आसीदिति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+समुद्र इव निर्वेगो भग्नदंष्ट्र इवोरगः ।
+
+उपरक्त इवादित्यः सद्यो निष्प्रभतां गतः ॥ ९ ॥
+
+निर्वेग इति । युद्धप्रवृत्तिरहित इत्यर्थः । निर्वेगत्वे समुद्रदृष्टान्तः, १भग्नदंष्ट्रोरगदृष्टान्तः । निष्प्रभत्वे उपरक्तादित्यदृष्टान्तः । उपरक्तःराहुग्रस्तः ॥ ९ ॥
+
+(भग्नदंष्ट्र उरग इव निश्शक्तिरिति शेषः--गोः निर्वेगत्वे समुद्रोपमा, निष्प्रभत्वे इतरे उपमेति। निर्वेगः समुद्र इव भग्नदंष्ट्र उरग इव उपरक्तः--आदित्य इव सद्यो निष्प्रभतां गतःशि।)
+
+(१ निष्प्रभत्वे भग्नदंष्ट्रोरगदृष्टान्तःग)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -506,6 +794,34 @@ Like an ocean bereft of its surging waves (_samudra iva nirvegaḥ_), like a ser
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And deprived of his forces and sons, he appeared like a bird bereft of its wings; and losing his entire army and with it the high spirits that it had inspired him with, his heart died within him.
+</details>
+
+<details><summary>Griffith</summary>
+
+The monarch mourned, with shame and pain, 
+His army lost, his children slain,
+
+Like Ocean when his roar is hushed, 
+Or some great snake whose fangs are crushed: [^gr1_1_55_p2_n1] [^gr1_1_55_p2_n2]
+
+[^gr1_1_55_p2_n1]: A comprehensive term for foreign or outcast races of different faith and language from the Hindus.
+
+[^gr1_1_55_p2_n2]: The Kirátas and Hárítas are savage aborigines of India who occupy hills and jungles and are altogether different in race and character from the Hindus. Dr. Muir remarks in his Sanskrit Texts, Vol. I. p. 488 (second edition
+
+appear that it is the object of this legend to represent this miraculous creation as the origin of these tribes, and that nothing more may have been intended than that the cow called into existence large armies, of the same stock with particular tribes previously existing.} 
+Or as in swift eclipse the Sun
+
+Dark with the doom he cannot shun: 
+Or a poor bird with mangled wing--
+
+So, reft of sons and host, the king. No longer, by ambition fired,
+
+The pride of war his breast inspired.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -531,6 +847,28 @@ _________________
 
 With his sons and army slain (_hataputrabalaḥ_), wretched like a bird with clipped wings (_dīno lūnapakṣa iva dvijaḥ_), and with all his strength and ardor crushed (_hatasarvabalotsāhaḥ_), he sank into utter despondency (_nirvedaṃ samapadyata_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हतसर्वबलोत्साहः सर्वाणि बलानि शारीरबौद्धास्त्रादीनि तज्जन्योत्साहहीनः । निर्वेदं सर्वत्र निष्फलत्वबुद्धिर्जं चित्तखेदम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+हतेति । निर्वेदं चतुरङ्गबले निष्फलत्वबुद्धिम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हतेति । हतपुत्रबलः हताः पुत्रा बलानि च यस्य अत एव लूनः शातितः पक्षो यस्य  
+स द्विजः पक्षी इव दीनः अत एव हतदर्पः विगतगर्वः अत एव हतोत्साहः  
+विश्वामित्रः निर्वेदं अत्यन्तखेदं समपद्यत प्राप्नोत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+निर्वेदःवृथाप्रयासत्वबुद्धिजः चित्तखेदः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -540,6 +878,21 @@ With his sons and army slain (_hataputrabalaḥ_), wretched like a bird with cli
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then entrusting one of his (remaining) sons with the sovereignty, with, ‘Do you rule the earth agree ably to the duties of the Kṣatriya,’ he went into the forest.
+</details>
+
+<details><summary>Griffith</summary>
+
+He gave his empire to his son--
+
+Of all he had, the only one: 
+And bade him rule as kings are taught
+
+Then straight a hermit-grove he sought.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -587,6 +940,27 @@ Appointing his one surviving son over the kingdom (_sa putram ekaṃ rājyāya n
 
 Installing his one surviving son (_ekam avaśiṣṭam iti śeṣaḥ_, **Tilaka**, **Govindarāja**; besides the four forest-dwelling sons later named in Sarga 57) to rule by Kṣatriya _dharma_, Viśvāmitra repairs to Himavat to propitiate Mahādeva.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एकम् । अवशिष्टमिति शेषः । राज्याय राज्यं रक्षितुम् । पृथिवीं क्षत्रधर्मेण पालयेति नियुज्येत्यन्वयः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सपुत्रमिति । एकमवशिष्टम् । क्षत्रधर्मेण पृथिवीं पालयेति, अन्यथा अहमिव भविष्यतीत्याशयः । राज्याय राज्यं कर्त्तुं नियुज्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स विश्वामित्रः राज्याय राज्यं पालयितुं क्षत्रधर्मेणैव त्वं  
+पृथिवीं पालयेति एकं पुत्रं नियुज्य वनमेव अभ्यपद्यत चशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एकमिति । अवशिष्टमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -596,6 +970,21 @@ Installing his one surviving son (_ekam avaśiṣṭam iti śeṣaḥ_, **Tilaka
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And repairing to the side of the Himavat inhabited by Kinnaras and Serpents that one of mighty asceticism began to perform austerities with the view of propitiating Mahādeva.
+</details>
+
+<details><summary>Griffith</summary>
+
+Far to Himálaya's side he fled,
+
+Which bards and Nágas visited, 
+And, Mahádeva's grace to earn,
+
+He gave his life to penance stern. A lengthened season thus passed by,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -643,6 +1032,12 @@ for the sake of beneficence of the Great God, Shiva. [1-55-12]
 
 Proceeding to the slopes of Mount Himavat (_gatvā himavatpārśve_), frequented by _kiṃnaras_ and great serpents (_kiṃnaroragasevitam_), that sage of mighty austerity practiced severe penance to win the grace of Mahādeva (_mahādevaprasādārthaṃ tapas tepe mahātapāḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । महातपाः स विश्वामित्रः किन्नरोरगसेवितं हिमवत्पार्श्वं गत्वा  
+महादेवप्रसादार्थं तपस्तेपे
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -660,6 +1055,20 @@ Pleased by Viśvāmitra’s penance, bull-bannered Mahādeva appears before him 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When S'iva's self, the Lord most High, 
+Whose banner shows the pictured bull,
+
+Appeared, the God most bountiful: [^gr1_1_55_p3_n1] [^gr1_1_55_p3_n2]
+
+[^gr1_1_55_p3_n1]: The Great God, S'iva.
+
+[^gr1_1_55_p3_n2]: Nandi, the snow-white bull, the attendant and favourite vehicle of Siva.
+
+'Why fervent thus in toil and pain? Wliat brings thee here? what boon to gain?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -704,6 +1113,37 @@ Then after some time (_kenacit tv atha kālena_), the boon-granting Lord of the 
 
 After a period of severe penance, the bull-bannered Lord Mahādeva manifests himself (_darśayāmāsa ātmānam iti śeṣaḥ_, **Tilaka**, **Govindarāja**) before Viśvāmitra and bids him name his desired boon.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दर्शयामास । आत्मानमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दर्शयामास आत्मानमिति शेषः ॥ १।५५।१३,१४ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+केनचिदिति । दर्शयामास, आत्मानमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+केनेति । अथ विश्वामित्रतपःप्रारम्भानन्तरमेव केनचित्कालेन वरदः  
+निखिलाभीष्टदानसमर्थः देवेशः सकलदेवनियन्ता वृषभध्वजो महादेवः महाबलं  
+विश्वामित्रं दर्शयामास स्वात्मानमिति शेषः । तुशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+केनचित्त्वथ कालेन देवेशो वृषभध्वजः ।
+
+दर्शयामास वरदो विश्वामित्रं महाबलम् ॥ १३ ॥
+
+दर्शयामासेति । विश्वामित्रं प्रति स्वात्मानमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -713,6 +1153,24 @@ After a period of severe penance, the bull-bannered Lord Mahādeva manifests him
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+On a certain occasion the lord of the celestials, Vṛṣadhvaja,[^dutt_55_n2] intending to confer a boon, appeared before a mighty ascetic Viśvāmitra.
+
+[^dutt_55_n2]: An appellation of Śiva: meaning who has the bull for his vehicle.
+
+What for, O king, art you performing penance? Do you unfold what you-have to say. I am for conferring a boon: do you express what boon you would obtain.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thy heart's desire, O Monarch, speak: 
+I grant the boons which mortals seek.'
+
+The king, his adoration paid, 
+To Mahádeva answer made:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -752,6 +1210,13 @@ by you and what boon you seek that be made known to me for I am the boon-giver.'
 
 “Why do you practice such penance, O King (_kimarthaṃ tapyase rājan_)? Declare what you wish to say (_brūhi yat te vivakṣitam_). I am the giver of boons (_varado ’smi_); let the boon you desire be named (_varo yas te kāṅkṣitaḥ so ’bhidhīyatām_)!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शिवोक्तिमाह किमिति । हे राजन् किमर्थं त्वं तप्यसे यत्ते विवक्षितं  
+वक्तुमिष्टं तद्ब्रूहि ननु त्वं कोसि इत्यत आह वरदः अभीष्टदातास्मि अहमिति  
+शेषः । अतः यः वरस्ते काङ्क्षितः इच्छावीषयीभूतः सः अभिधीयतां प्रोच्यताम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -761,6 +1226,17 @@ by you and what boon you seek that be made known to me for I am the boon-giver.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus addressed by that god, that performer of mighty austerities, Viśvāmitra, bowing down to him, addressed him, saying.
+</details>
+
+<details><summary>Griffith</summary>
+
+'If thou hast deemed me fit to win 
+Thy favour, O thou void of sin,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -797,6 +1273,29 @@ said this way. [1-55-15]
 
 Addressed thus by the god (_evam uktas tu devena_), Viśvāmitra of mighty austerity bowed low before Mahādeva (_praṇipatya mahādevam_) and spoke these words:
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । महातपाः विश्वामित्रः देवेन महादेवेन एवमनेन प्रकारेण उक्त  
+आसीदिति शेषः ।
+
+अनन्तरं माहदेवं प्रणिपत्य विश्वामित्रः इदं वचनमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवमुक्तस्तु देवेन विश्वामित्रो महातपाः ।
+
+प्रणिपत्य महादेवमिदं वचनमब्रवीत् ॥ १५ ॥
+
+यदि तुष्टो महादेव धनुर्वेदो ममानघ
+
+साङ्गोपाङ्गोपनिषदः सरहस्यः प्रदीयताम् ॥ १६ ॥
+
+साक्षादारादुपकारकत्वलक्षणान्यङ्गोपाङ्गानि प्रधानस्य, तत्साधकरहस्यमन्त्र उपनिषदः । तत्राङ्गोपाङ्गमन्त्रसहितस्साङ्गोपाङ्गोपनिषदः । सदेः पचाद्यचि ऽसदिरप्रतेःऽ इति षत्वम् । रहस्यंशास्त्राशक्यनिबन्धनमाचार्यमुखैकगम्यं विद्याजातम् ॥ १६ ॥
+
+(उपनिषद इति । ऽद्वन्द्वात् चुदषहान्तात् समाहारेऽ इति टच् । अदन्तो वाशि।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -806,6 +1305,20 @@ Addressed thus by the god (_evam uktas tu devena_), Viśvāmitra of mighty auste
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+If, O mighty god, you are pleased (with me), do you confer upon me the science of archery with all its mysteries and mantras, as well as its virtues of helping from far and near.
+</details>
+
+<details><summary>Griffith</summary>
+
+On me, O mighty God, bestow 
+The wondrous science of the bow,
+
+All mine, complete in every part, 
+With secret spell and mystic art.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -854,6 +1367,32 @@ doctrines... they may kindly be bestowed upon me... [1-55-16]
 
 All three commentators distinguish the fourfold apparatus of _Dhanurveda_: _aṅgas_ are direct auxiliaries (_sākṣādupakārakāṇi_ / _sannipatyopakārakam_); _upāṅgas_ are indirect auxiliaries (_ārādupakārakāṇi_); _upaniṣads_ are esoteric mantras (_mantrā upaniṣadaḥ_, **Tilaka**; _rahasyamantraḥ_, **Govindarāja**); and _rahasya_ is the secret doctrine accessible solely from a preceptor’s lips (_ācāryamukhaikagamyaṃ vidyājātam_, **Tilaka**). While **Govindarāja** views the _-a_ stem in _-upaniṣadaḥ_ as archaic (_ārṣam_), **Tilaka** and **Śiromaṇi** justify it via the samāsānta suffix _-ṭac_ in a collective _dvandva_ (_indrāc chud-gṛhāntāt samāhāre_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+साक्षादुपकारकाण्यङ्गानि, आरादुपकारकाण्युपाङ्गानि, मन्त्रा उपनिषदः । समाहारद्वंद्वे ऽद्वंद्वाच्चुद्-ऽइति टच् । तेन सहितो धनुर्वेद इत्यर्थः । रहस्यमाचार्यमुखैकगम्यं विद्याजातम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+साङ्गोपाङ्गोपनिषद इत्यकारान्तत्वमार्षम् । अङ्गं सन्निपत्योपकारम् ।  
+उपाङ्गं आरादुपकारकम् । उपनिषत् रहस्यमन्त्रः । सरहस्यः उपदेशगम्यार्थसहितः  
+। प्रतिभान्तु तानीति शेषः । ममेप्सितं अन्यदपीति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदिति । अङ्गं करणम् । उपाङ्गं तदनुग्राहकम् । उपनिषत् वेदान्तः । रहस्यमुपदेशगम्यार्थः । समासान्तः ऋषिप्रयोगतो वेदितव्यः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह यदीति । हे महादेव हे अनघ यदि त्वं तुष्टः तर्हि  
+साङ्गोपाङ्गोपनिषदः अङ्गोपाङ्गोपनिषदसहितः सरहस्यः रहस्यसहितः धनुर्वेदः मम  
+प्रदीयतां "द्वन्द्वाच्चयुदषहान्तात्समाहारे" इति टच् । उपनिषदशब्दो  
+ऽदन्तोवा रहस्यशब्दः आचार्योपदेशैकगम्यविद्याविशेषप्रतिपादकः  
+एतेनोपनिषदशब्दे अदन्तत्वमार्षमिति भूषणोक्तिश्चिन्त्या
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -864,6 +1403,23 @@ All three commentators distinguish the fourfold apparatus of _Dhanurveda_: _aṅ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O sinless one, may all those weapons that are with the celestials and the Dānavas and the Maharṣis and the Gandharvas and the Yakṣas and the Rākṣasa, shine on me!
+</details>
+
+<details><summary>Griffith</summary>
+
+To me be all the arms revealed 
+That Gods, and saints, and Titans wield,
+
+And every dart that arms the hands 
+Of spirits, fiends and minstrel bands.
+
+Be mine, O Lord supreme in place, 
+This token of thy boundless grace.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -920,6 +1476,27 @@ aspiration.' Thus Vishvamitra entreated God Shiva. [1-55-17, 18a]
 
 By asking that all missiles flash forth spontaneously in his mind through Śiva’s grace (_tava prasādāt_), Viśvāmitra seeks immediate intuition without needing step-by-step instruction (_na tūpadeśāpekṣeti bhāvaḥ_, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रसादात् । न तूपदेशापेक्षेति भावः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यानीति । हे अनघ देवादिषु यानि अस्त्राणि चकारेण शस्त्राणि तानि मम  
+प्रतिभान्तु
+
+तवेति । हे देवदेव तव प्रसादात् मम ईप्सितं भवतु वाञ्छितं  
+प्राप्नुयामित्यर्थः । विश्वामित्रप्रार्थनोत्तरकालिकवृत्तमाह तदा  
+विश्वामित्रप्रार्थनोत्तरकाले देवेशो महादेवः एवमस्तु इति वाक्यमुक्त्वा  
+गतः स्वधामेति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तव प्रसादादिति । न तु प्रातिस्विकत्वदुपदेशमपेक्ष्येत्यर्थः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -938,6 +1515,22 @@ Swelling with pride like the ocean at full moon upon receiving Śiva’s missile
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+May this my desire be granted me through your grace, O god of gods!
+
+Thereupon, saying, ‘Be it so’ the lord of the celestials vanished.
+</details>
+
+<details><summary>Griffith</summary>
+
+The Lord of Gods then gave consent, 
+And to his heavenly mansion went.
+
+Triumphant in the arms he held, 
+The monarch's breast with glory swelled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1001,6 +1594,39 @@ like a plethoric ocean? [1-55-19]
 
 How does one already “endowed with pride” (_darpeṇa yuktaḥ_) become “full of pride” (_darpapūrṇaḥ_)? **Tilaka** (_kṣatriyatvāt sahaja eva darpaḥ, tasya pūrtir astralābhāt_) and **Govindarāja** (_viśeṣāstralābhād idānīṃ darpapūrṇo ’bhūt_) explain that Viśvāmitra’s innate Kṣatriya pride reached full measure upon acquiring Śiva’s missiles. Swelling like the ocean at full moon (_samudra iva parvaṇi_), he deemed Vasiṣṭha already dead.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्षत्रियत्वात्सहज एव दर्पस्तस्य पूर्तित्वस्त्रलाभात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्राप्येत्यादिसप्त । दर्पपूर्ण इति क्षत्रियत्वादिदर्पयुक्तः ।  
+विशेषास्त्रलाभादिदानीं दर्पपूर्णो ऽभूदित्यर्थः ॥ १।५५।१९,२० ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्राप्येति । पूर्वमेव दर्पयुक्तः तदानीं दर्पपूर्णो ऽभवत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्राप्येति । महता दर्पेण अयुक्तः  
+पुत्रादिविध्वंसहेतुकमहादर्पकर्तृकयोगाभाववान् महाबलो  
+राजर्षिर्विश्वामित्रस्तदा वरप्राप्तिसमये अस्त्राणि चकारेण शस्त्राणि  
+प्राप्य दर्पपूर्णः अभवत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्राप्य चास्त्राणि राजर्षिर्विश्वामित्रो महाबलः ।
+
+दर्पेण महता युक्तो दर्पपूर्णो ऽभवत् तदा ॥ १९ ॥
+
+क्षत्रियत्वादेव दर्पः सहजः, तस्य पूर्तिर्दिव्यास्त्रलाभात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1010,6 +1636,19 @@ How does one already “endowed with pride” (_darpeṇa yuktaḥ_) become “f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And obtaining the arms from the lord of the celestials, the mighty Viśvāmitra, naturally haughty, became swelled with insolence.
+
+surcharged with energy, like to the sea during the equinox, he considered, O Rāma, as if that foremost of saints, Vasiṣṭha, was already slain.
+</details>
+
+<details><summary>Griffith</summary>
+
+So swells the ocean, when upon 
+His breast the full moon's beams have shone.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1050,6 +1689,12 @@ that sagaciously mighty sage Vashishta is now 'dead.' [1-55-20]
 
 Swelling in valor like the ocean at the full-moon tide (_vivardhamāno vīryeṇa samudra iva parvaṇi_), O Rāma, he already accounted Vasiṣṭha, the foremost of seers, as slain (_hataṃ mene tadā rāma vasiṣṭham ṛṣisattamam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विवर्धमान इति । तदा दर्पपूर्णतासमये वीर्येण पर्वणि समुद्र इव विवर्धमानो  
+विश्वामित्रः ऋषिसत्तमं वशिष्ठं हतमिव मेने । एवशब्द इवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1059,6 +1704,11 @@ Swelling in valor like the ocean at the full-moon tide (_vivardhamāno vīryeṇ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And repairing to Vasiṣṭha’s asylum, the king began to discharge weapons; and by their energy the hermitage began to bum.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1111,6 +1761,32 @@ Then, proceeding to the hermitage (_tato gatvāśramapadam_), the monarch unleas
 
 Hurling his newly won missiles (_udīryamāṇaṃ vimucyamānam_, **Tilaka**), Viśvāmitra burns Vasiṣṭha’s penance-grove, sending hundreds of sages, thousands of disciples, and even the forest deer and birds fleeing in all directions (_nānādigbhyaḥ_, parsed by **Tilaka** and **Govindarāja** as dative/ablative for accusative by epic license, and by **Śiromaṇi** as dative of motion).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यैरस्त्रैरस्त्रतेजसा स्वीयतेजसा तपोवनं निर्दग्धं भवेत्तान्यस्त्राणि मुमुचे इत्यन्वयः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । यैरस्त्रैरस्त्रतेजसा स्वकीयतेजसा च निर्दग्धं तानि मुमोचेत्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । अस्त्रतेजसा युक्तः पार्थिवो विश्वामित्रः अश्रमपदं  
+श्रमनिवर्तकवशिष्ठस्थानं ततः स्वतपस्स्थानात् गत्वा यैः सर्वं तपोवनं  
+निर्दग्धं स्यात् तानि अस्त्राणि चकारेण शस्त्राणि मुमोच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ततो गत्वा ऽ ऽश्रमपदं मुमोचास्त्राणि पार्थिवः ।
+
+यैस्तत्तपोवनं सर्वं निर्दग्धं चास्त्रतेजसा ॥ २१ ॥
+
+यैर्निर्दग्धं तादृशास्त्राणीति योजना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1120,6 +1796,29 @@ Hurling his newly won missiles (_udīryamāṇaṃ vimucyamānam_, **Tilaka**), 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Beholding those weapons discharged by the intelligent Viśvāmitra, the ascetics, overtaken by fear, by hundreds began to fly.
+</details>
+
+<details><summary>Griffith</summary>
+
+Already in his mind he viewed 
+Vas'ishtha at his feet subdued.
+
+He sought that hermit's grove, and there 
+Launched his dire weapons through the air,
+
+Till scorched by might that none could stay 
+The hermitage in ashes lay.
+
+Where'er the inmates saw, aghast, 
+The dart that Vis'vámitra cast,
+
+To every side they turned and fled 
+In hundreds forth disquieted.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1157,6 +1856,27 @@ saints were frightened and they very speedily fled in hundreds of ways. [1-55-22
 
 Beholding that missile of the wise Viśvāmitra being hurled forth (_udīryamāṇam astraṃ tad dṛṣṭvā_), terrified sages fled in all directions by the hundreds (_vipradrutā bhītā munayaḥ śataśo diśaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विश्वामित्रस्य । शेषे षष्ठी । तेनोदीर्यमाणं विसृज्यमानम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उदीर्यमाणं प्रयुज्यमानम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उदीर्यमाणमिति । धीमतः विश्वामित्रस्य उदीर्यमाणं तदस्त्रं दृष्ट्वा भीताः  
+शतशो मुनयः दिशः पूर्वप्रभृतीः विप्रद्रुताः पलायिताः आसन्निति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+उदीर्यमाणं--विसृज्यमानमिति यावत् । विश्वामित्रेणेति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1166,6 +1886,19 @@ Beholding that missile of the wise Viśvāmitra being hurled forth (_udīryamā�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Vasiṣṭha’s disciples as well as the aniṃals and birds inhabiting there, fled in all direction by thousands.
+</details>
+
+<details><summary>Griffith</summary>
+
+Vas'ishtha's pupils caught the fear, 
+And every bird and every deer,
+
+And fled in wild confusion forth
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1208,6 +1941,50 @@ and thousands of them have hastily fled to numerous directions. [1-55-23]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And Vasiṣṭha’s disciples, as well as the deer and birds (_vasiṣṭhasya ca ye śiṣyā ye ca vai mṛgapakṣiṇaḥ_), fled in terror toward every quarter by the thousands (_vidravanti bhayād bhītā nānādigbhyaḥ sahasraśaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भयाद्भयहेतोरस्त्रजालात् । नानादिग्भ्यः । व्यत्ययेन द्वितीयार्थे चतुर्थी पञ्चमी वा ।
+
+कूपेभ्यः । म्लेच्छहारीतकिराता जातिविशेषाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भयात् भयदादस्त्रात् । नानादिग्भ्यः इति व्यत्ययेन द्वितीयार्थे चतुर्थी ।  
+नानादिग्भ्यः स्वस्वस्थानेभ्य इति वा । आश्रमपदं वनम् । शून्यं  
+निस्तरुगुल्मम् । इरिणम् ऊषरम् ॥ १।५५।२३,२४ ॥
+
+वसिष्ठे रक्षके विद्यमाने कुतो विद्रवन्तीत्यत्राह--वदत इति । भावलक्षणे  
+षष्ठी अनादरे वा । गाधेयं नाशयामि मा भैरिति वदतो वसिष्ठस्य वचनमनादृत्य  
+विद्रवन्तीति पूर्वेणान्वयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वसिष्ठस्येति । भयाद्भयजनकास्त्रात्, नानादिग्भ्यः नानादिशः, व्यत्ययेन द्वितीयार्थे चतुर्थी । इरिणसन्निभम् ऊषरस्थानसन्निभम्, निस्तम्बगुल्मवदित्यर्थः
+
+नानादिग्भ्यः नानादिशः, व्यत्ययेन द्वितीयार्थे चतुर्थी ।
+
+वदतो वसिष्ठस्येति भावलक्षणे षष्ठी
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वशिष्ठस्येति । ये वशिष्ठस्य सहस्रशः शिष्यास्ते ऽपि तथा अन्यमुनय इव  
+मृगपक्षिणश्च भयात् भयहेतुभूतास्त्रादेः भीताः सन्तः नानादिग्भ्यः  
+प्राच्यादिभ्यः विद्रवन्ति अधावन् वर्तमानसामीप्य इति भूते लट् ।  
+एवोप्यर्थे नानादिग्भ्य इत्यत्र गत्यर्थानां  
+द्वितीयाचतुर्थ्यावित्यनुशासनविहिता चतुर्थी । एतेन नानादिग्भ्य इति  
+व्यत्ययेन द्वितीयार्थे चतुर्थीपञ्चमी वेति भट्टादिव्याख्यानं चिन्त्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+भयादिति । भयहेतोरस्त्रजालादित्यर्थः ॥ २३ ॥
+
+(नानादिग्भ्य इति द्वितीयार्थे चतुर्थीगो।ति। ऽगत्यर्थानां द्वितीयाचतुर्थ्थौ इत्यनुशासनविहिता चतुर्थीशि।)
 </details>
 </details>
 
@@ -1270,6 +2047,18 @@ The hermitage of the high-souled Vasiṣṭha became utterly deserted (_śūnyam
 
 Emptied of every living creature (_sarvaprāṇipalāyanāt_, **Tilaka**), the great sage’s hermitage becomes silent and resembles an arid, saline desert devoid of trees or men (_īriṇam ūṣaram, nirvṛkṣanirmanuṣyakāntārasadṛśam_, **Tilaka**).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वसिष्ठस्येति । अत एव महात्मनः वशिष्ठस्य अश्रमपदं शून्यमासीत् अत एव  
+मुहूर्तं निःशब्दं शब्दरहितमत एव ईरिणसन्निभमुषरभूमिसदृशं तत्स्थानमासीत् ।  
+इवशब्दी हेत्वर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सर्वप्राणिपलायनात् शून्यं वसिष्ठस्याश्रमपदं, अत एव निश्शब्दं, अत एव मुहूर्तमिरिणसन्निभंनिर्वृक्षवृथागुल्मनिर्मानुष्ककान्तारसन्निभमासीत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1287,6 +2076,30 @@ Though Vasiṣṭha repeatedly calls out to his fleeing disciples that he will d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+For a time the hermitage of the high souled Vasiṣṭha was bare of living beings, and still like to a wilderness.
+
+And Vasiṣṭha cried momentarily, ‘Do not fear. To day will I slay Gādhi’s son, even as the sun (destroys) mist.’
+</details>
+
+<details><summary>Griffith</summary>
+
+Eastward and westward, south and north, 
+And so Vas'ishtha's holy shade
+
+A solitary wild was made, 
+Silent awhile, for not a sound
+
+Disturbed the hush that was around.
+
+Vas'ishtha then, with eager cry, 
+Called, 'Fear not, friends, nor seek to fly.
+
+This son of Gádhi dies to-day, 
+Like hoar-frost in the morning's ray.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1340,6 +2153,21 @@ fled. [1-55-25]
 
 Why did the disciples flee in v. 23 when their protector Vasiṣṭha was present? All three commentators construe _vadato vai vasiṣṭhasya_ with _vidravanti_ as a genitive absolute of disregard (_ṣaṣṭhī cānādare_, Pāṇini 2.3.38): in their panic, they fled in spite of Vasiṣṭha repeatedly crying, “Fear not (_mā bhaiḥ_)! Today I shall dispel Gādhi’s son as the sun dispels the mist!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु वशिष्ठस्य तत्र सत्त्वे कथं तच्छिष्याः प्रदुद्रुवुरित्यत आह वदत इति ।  
+नीहारं भास्कर इव सूर्य इव अद्य गाधेयमहं नाशयामि अतः मा भैरिति  
+मुहुर्मुहुर्वदतो वशिष्ठस्य वदन्तमपि वसिष्ठमनादृत्पय प्रदुद्रुवुरिति शेषः  
+। "षष्ठीचानादरे" इत्यनुशासनविहितात्र षष्ठी । वैशब्दो ऽप्यर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ननु कथं वसिष्ठे विद्यमाने विद्रवणमाश्रमवासिनामित्यत्रोक्तम्वदत इत्यादि । गाधेयऽ द्व्यचःऽ इति ढक्, गाधेयं नाशयामि, मा भैः हे प्रजाः इति वदतो वसिष्ठस्य अभिवादनमनादृत्य विद्रुवुरित्यन्वयः ॥ २५ ॥
+
+(वदतो वसिष्ठस्येत्यत्र अनादरे षष्ठी।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1349,6 +2177,17 @@ Why did the disciples flee in v. 23 when their protector Vasiṣṭha was presen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having said this, that best of mantra reciting ones, Vasiṣṭha, in high wrath, addressed Viśvāmitra, saying.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thus having said, the glorious sage 
+Spoke to the king in words of rage:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1394,6 +2233,23 @@ Having spoken thus to his fleeing disciples, Vasiṣṭha of mighty splendor, th
 
 Addressing his fleeing followers first (_palāyamānaprāṇijātaṃ prati_, **Tilaka**), Vasiṣṭha turns in righteous anger upon Viśvāmitra: “Because (_yad yasmāt_) you have destroyed this ancient hermitage and are a deluded transgressor (_durācāro mūḍhaḥ_), therefore you shall perish (_na bhaviṣyasi naṅkṣyasi_, **Tilaka**, **Śiromaṇi**).”
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां पञ्चपञ्चाशः सर्गः ॥ ५५ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । तदा विश्वामित्रास्त्रप्रयोगकाले महातेजाः जपतां वरो वशिष्ठः  
+एवमुक्त्वा पलायनपरानिति शेषः । सरोषं रोषसहितमिदं वाक्यं  
+विश्वामित्रमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ वसिष्ठः पलायमानप्राणिजातं एवमुक्त्वा, विश्वामित्रमिदं वक्ष्यमाणं वाक्यं अब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1403,6 +2259,20 @@ Addressing his fleeing followers first (_palāyamānaprāṇijātaṃ prati_, **
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Since, O fool, you have destroyed this hermitage that had been prospering for a long time, you of execrable ways shall not live long.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Because thou hast destroyed this grove 
+Which long in holy quiet throve,
+
+By folly urged to senseless crime, 
+Now shalt thou die before thy time.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1459,6 +2329,34 @@ show you who is fit enough to survive, an instructor or an intruder, in effacing
 
 “Since you have destroyed this hermitage nurtured for so long (_āśramaṃ cirasaṃvṛddhaṃ yad vināśitavān asi_), and since you are a wicked-minded fool (_durācāro hi yan mūḍhaḥ_), therefore you shall cease to live (_tasmāt tvaṃ na bhaviṣyasi_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे पञ्चपञ्चाशः सर्गः  
+॥ ५५ ॥
+
+न भविष्यसि न शिष्यसीति यावत् । उद्यम्य तस्थाविति शेषः ॥ १।५५।२७,२८ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने पञ्चपञ्चाशः सर्गः ॥ ५५ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह आश्रममिति । हे मूढ यद्यस्मात् चिरसंवृद्धमाश्रमं त्वं  
+विनाशितवानसि यद्यस्मात् दुराचारः परवस्त्वपहरणरूपनिषिद्धाचरणमनाश्चासि  
+तस्मात्त्वं न भविष्यसि नङ्क्ष्यसीत्यर्थः । हिशब्दश्चार्थे । किञ्च यन्मूढ  
+यतः क्रोधादिनिवृत्तेः मूः बन्धनं प्रतिबन्धकत्वमिति यावत् वहति प्राप्नोति  
+तत्सम्बोधनम् निवृत्तिप्रतिबन्धकेत्यर्थः । दुराचारस्त्वम् यद्यस्माद्धेतोः  
+चिरसंवृद्धमाश्रमं
+
+विनाशितवानसि तस्मात्त्वं नैव भविष्यसि । हिशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+न भविष्यसीतिनशिष्यसीति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1468,6 +2366,11 @@ show you who is fit enough to survive, an instructor or an intruder, in effacing
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Saying this, he, transported with wrath, and like to the smoking flame at universal dissolution, speedily upraised a staff resembling another mace of Yama itself?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1524,6 +2427,23 @@ Speaking thus in supreme wrath (_ity uktvā paramakruddhaḥ_), blazing like the
 **55.28 (vidhūma iva kālāgnir yamadaṇḍam ivāparam)**
 
 Blazing like the smokeless fire of cosmic dissolution (_vidhūmaḥ kālāgnir iva_), Vasiṣṭha swiftly raises his ascetic staff and stands ready for battle (_daṇḍam udyamya tasthāv iti śeṣaḥ_, **Tilaka**, **Govindarāja**) like a second rod of Yama.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । इति अनेन प्रकारेण उक्त्वा परमक्रुद्धः अत एव सत्वरः अत एव विधूमः  
+धूमरहितः कालाग्निरिव वसिष्ठः अपरं यमदण्डमिव दण्डमुद्यम्य आस्ते इति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे पञ्चपञ्चाशस्सर्गः
+
+--
+
+विधूमः कालाग्निरिव परमक्रुद्धः वसिष्ठो ऽपरं यमदण्डमिव स्थितं ब्रह्मदण्डं उद्यम्यउद्धृत्य गृहीत्वा तस्थाविति शेषः राज (२८) मानः सर्गः ॥ २८ ॥
+
+(१ विधूममिव कालाग्निंउ।)
 </details>
 </details>
 

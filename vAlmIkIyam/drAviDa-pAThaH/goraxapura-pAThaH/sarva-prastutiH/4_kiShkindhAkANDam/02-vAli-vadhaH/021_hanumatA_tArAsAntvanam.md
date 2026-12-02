@@ -40,6 +40,18 @@ Hanumān, the leader of the monkey troop, gently consoles the fallen Tārā with
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+There, like a fallen star, the dame 
+Fell by her lord's half lifeless frame;
+
+And Hanumán drew softly near, 
+And strove her grieving heart to.cheer:
+
+'By changeless law our bliss and woe 
+From ancient worth and folly flow.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततो निपतितां तारां च्युतां तारामिवाम्बरात् ।  
@@ -84,6 +96,13 @@ star from sky. [4-21-1]
 
 Then Hanumān, the leader of the monkey troop (_hariyūthapaḥ_), gently (_śanaiḥ_) consoled (_āśvāsayāmāsa_) Tārā, who had sunk down like a star (_tārām iva_) fallen from the sky (_ambarāt_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तारां प्रति हनुमदुपदेशं वर्णयितुमुपक्रमते तत इति । ततस्ताराविलापकाले  
+अम्बरात् आकाशात् च्युतां पतितां तारां नक्षत्रमिव निपतितां तारां हनूमान्  
+शनैराश्वासयामास
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -93,6 +112,17 @@ Then Hanumān, the leader of the monkey troop (_hariyūthapaḥ_), gently (_śan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+What fruits soe'er we cull, the seeds 
+Were scattered by our former deeds. [^gr4_4_21_p1_n1]
+
+[^gr4_4_21_p1_n1]: "Our deeds still follow with us from afar. And what we have been makes us what we are."
+
+Why mourn another's mournful fate, 
+And weep, thyself unfortunate?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -147,6 +177,48 @@ is not dead at the hand of Sugreeva but dead due his own demerits.
 
 “[Every] living creature (_jantuḥ_), with undivided attention (_avyagraḥ_), reaps in the hereafter (_pretya_) all its own action (_svakarma_)—wrought through merit and demerit (_guṇadoṣakṛtam_), the cause of [future] fruit (_phalahetukam_), whether auspicious or inauspicious (_śubhāśubham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जन्तुः फलहेतुकं स्वर्गनरकादिफलसाधनम् । स्वार्थे कः । गुणैः शमादिभिः, दोषेण रागादिना वा कृतं यत्स्वकर्मारित तत्तस्य शुभाशुभरूपं फलं प्रेत्याव्यग्रोऽनाकुलोऽवाप्नोति । गुणदोषकृतं
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गुणेति । जन्तुः गुणदोषकृतं ज्ञानाज्ञानाभ्यां कृतम् । स्वकर्मफलं स्वकर्म वासना हेतुर्यस्य तत्तथोक्तम् । यत् कर्मास्ति तत्तस्य शुभाशुभं फलभूतं सुखं दुःखम् । प्रेत्य लोकान्तरं प्राप्य । अव्यग्रः एकाग्रः सन् अवाप्नोति । अत्र कृतं शुभा शुभरूपं कर्म लोकान्तरे फलदानाय सहैव गच्छतीत्यर्थः । सुग्रीवेणायं मारित इति न मन्तव्यम्, किंतु स्वकर्मणैव हतः । निमित्तमात्रं सुग्रीव इति भावः ।  
+गुणदोषकृतमिति । जन्तुः स्वकर्मफलहेतुकं स्वकर्मफलं वासना परम्परया हेतुः यस्य तथोक्तम् गुणदोषकृतं ज्ञानाज्ञानाभ्यां यत्कर्मास्ति तत् । तादित्याविभक्तिकनिर्देशोऽयम्, तस्य शुभाशुभं फलभूतं सुखदुःखं प्रेत्य अव्यग्रः अवाप्नोत्येवेति योजना ॥ टी०-आश्वासनप्रकारमाह-गुणदोषकृतमिति । सुकृतदुष्कृतफलं सर्वथा सर्वैरनुभाव्यमित्यर्थः ।
+
+असंप्रधार्य अविज्ञाय ।  
+२४ ॥ तथा त्विति । प्रायमुपोपवेष्टुं प्रायोप वेशं कर्तुमित्यर्थः । "प्रसमुपोदः पादपूरणे" इति द्विर्वचनम् । अत्र सर्गे श्लोकव्यत्यासो लेखककृतः । अस्मिन् सर्गे षड्विंशतिश्लोकाः ।  
+२५ ॥ रामानु०-अस्मिन् सर्गे परिगृह्याङ्गदं दीनं दुःखार्ता: परिचुक्रुशुरित्यतः परम् उपरितनसर्गस्था: हनुमद्वाक्यभूताः गुणदोषकृतं जन्तुरित्यादयश्चत्वारः श्लोकाः सर्गसाङ्र्यं च केषुचित् कोशेषु दृश्यते । एतल्लेखकप्रमादकृतमित्यवगन्तव्यम् ।  
+२५ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने विंशः सर्गः२० अथ हनुमत्समाश्वासनमेकविंशो-तत इत्यादि । तारां तारकाम् ।  
+तथा त्विति । प्रायमुपोपवेष्टुं प्रायोपवेशं कर्तुम्, अनशनदीक्षां कर्तुमित्यर्थः । व्यवस्यत निश्चितवती ।  
+२५ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्व दीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां विंशः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गुणोति । जन्तुः गुणदोषकृतं ज्ञानाज्ञानाभ्यां कृतं स्वकर्मफलं  
+स्वकर्मवासना हेतुर्यस्य तत्तथोक्तम् । यत् कर्मास्ति तत्तस्य शुभाशुभं  
+फलभूतं सुखदुःखं प्रेत्य लोकान्तरं प्राप्य अव्यग्रः एकाग्रः सन् अवाप्नोति  
+। अत्र कृतं शुभाशुभरूपं कर्म लोकान्तरे फलदानाय सहैव गच्छतीत्यर्थः ।  
+सुग्रीवेणायं मारित इति न मन्तव्यम्, किन्तु स्वकर्मणैव हतः ।  
+निमित्तमात्रं सुग्रीव इति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गुणदोषकृतमिति । जन्तुः स्वकर्मफलहेतुकं स्वक्रर्मफलं वासना परम्परया हेतुः यस्य तथोक्तम् गुणदोषकृतं ज्ञानाज्ञानाभ्यां यत्कर्मास्ति तत् । तदित्यविभक्तिकनिर्देशो ऽयम्, तस्य शुभाशुभं फलभूतं सुखदुःखं प्रेत्य अव्यग्रः अवाप्नोत्येवेति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदाश्वासनप्रकारमाह गुणेति । अव्यग्रो जन्तुः प्राणी गुणदोषकृतं गुणेन  
+धर्मबुद्ध्या दोषेण पापबुद्ध्या कृतं निष्पादितं फलहेतुकं  
+शुभाशुभफलकारणीभूतं यत् स्वकर्म तत् तस्य स्वकर्मणः शुभाशुभं फलं प्रेत्य  
+प्राणांस्त्यक्त्वा अवाप्नोति । एतेन पूर्वोपार्जितकर्मफलमेव त्वया  
+प्राप्तमिति सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -156,6 +228,12 @@ is not dead at the hand of Sugreeva but dead due his own demerits.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Be calm, O thou whose heart is wise, 
+for none deserves another's sighs.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -204,6 +282,59 @@ like bodies? [4-21-3]
 
 Yourself worthy of being mourned (_śocyā_), whom do you mourn as pitiable (_śocyam_)? Wretched yourself (_dīnā_), whom do you pity as wretched (_dīnam_)? And in this body resembling a water-bubble (_budbudopame_), who is truly to be mourned by whom?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नेनेति शेषः ।  
+१३ ॥ कालः । प्राप्त इति शेषः । अवपन्नः प्रापितोऽसि । कालविशेषणं निःसंशय इति । तत्तदायुर्विषयसंदेहरहित इत्यर्थः ।  
+१४ ॥ न संतप्यति तदस्थानेऽयुक्तम् ।  
+१५ ॥ कृपणाकृपणातिशयेन कृपणा । आबाधायां वा द्वित्वम् । पूर्वमदुःखोपचिता, अदुःखं दुःखरहितं यथा भवति तथोपचिता वर्धिता ।  
+१६ ॥ मे मया लालितः । कामवस्थां प्राप्य वत्स्यत इत्यर्थः ।  
+१७ ॥ पितरं सुदृष्टं कुरुष्व ।  
+१८ ॥ मूर्येनमपाघ्राय संदेशं कर्तव्योपदेशं संदिशस्वेत्यन्वयः । प्रस्थितः प्रस्थातुकामः ।  
+१९ ॥ प्रतिश्रवे प्रतिज्ञाविषये । अनेन रामस्य वालिवधविषयदोषाभावो ध्वनितः ।  
+२० ॥ शस्तो हिंसितः ।  
+२२ ॥ तस्या विलपितं ताराया विलापम् ।  
+२३ ॥ किमङ्गदं साङ्गदवीरबाहो साङ्गदो वीरहन्ता बाहुर्यस्य तादृश, गुणसंनिकृष्टं गुणैस्तव प्रत्यासन्नम् । प्रियश्चारुवेषो यस्य तं पुत्रं विहाय चिरं प्रवासं गन्तुं न युक्तमित्यन्वयः ।  
+२४ ॥ असंप्रधार्याविचार्य । हरिवंशानां वानरसमूहानां नाथ, व्रजामि । स्पृशामीत्यर्थः ।  
+२५ ॥ यत्र वाली तत्रोपभुवि तद्भूसमीपभुवि प्रायमुपवेष्टुं प्रायोपवेशं कर्तुं व्यवस्यत निश्चितवती ।  
+२६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे विंशः सर्गः ।  
+२० ॥ तत इति ।  
+शोच्या पापपुण्यकर्मपाशवशगत्वेन शोचनीया । त्वं कमन्यं शोच्यं शोचसि । कर्मवशगं भर्त्रादिकम् । कर्मफलवशतो दीना त्वं कमन्यं पुत्रादिकमनुकम्पसे । बुद्बुदोपमे देहेऽतीते कः कस्यानुशोच्योऽस्ति । उपलक्षणम् । कस्य को नु शोचकोऽस्तीत्यपि बोध्यम् । विदुषो नोचितः शोक इति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नायं शोचनीयः स्वकर्मानुरूपेण गतत्वात् । किन्तु स्वात्मैव शोच्यः केन  
+कर्मणा कं लोकं गमिष्यामीति तद्दर्शयति शोच्येति । स्वयं शोच्या त्वं कं  
+प्रति शोचसि । स्वयं दीना कं दीनम् अनुकम्पसे दयसे । ब्रुद्बुदोपमे  
+जलबुद्बुदवदस्थिरे देहे निमित्तसप्तमी । कस्य को वा ऽनुशोच्यो ऽस्ति,  
+सर्वेषामप्यस्थिरत्वाविशेषात् । स्वयं स्थिर एव ह्यस्थिरं शोचेदिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शोच्येति । दीनमित्यत्रापि कमिति सम्बध्यते । अनुशोकः अनुबन्धशोकः । सर्वप्राणिशरीराणामनित्यतया सर्वेषां शोच्यत्वेन न कुत्रापि शोकः कार्य इत्याह न शोच्येति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शोच्येति । शोच्या भविष्यद्वृत्ताज्ञानेन शोचनीया अत एव दीनां त्वं कं  
+शोच्यं
+
+दीनं शोचसि अनुकम्पसे च, स्वयमसमर्थस्य शोको नोचित इति तात्पर्यम्  
+तुल्यन्यायात् । सर्वशोकस्य अनुचितत्वमाह अस्मिन्प्रसिद्धे बुद्बुदोपमे  
+देहे कः जन्तुः कस्य जन्तोः अनुशोच्यो ऽस्ति न कस्यचिदित्यर्थः,  
+अशक्यनिवारणस्य प्रवृत्तौ शोको व्यर्थ इति तात्पर्यम् । अङ्गद इति ।  
+जीवपुत्रया जीवंश्चिरञ्जीवी पुत्रो यस्यास्तया त्वया अयमङ्गदः कुमारः  
+द्रष्टव्यः रक्षणीयत्वेनावलोकनीयः । अत एव आयत्त्यामुत्तरकाले अस्य  
+समर्थानि समीचीनार्थकारकाणि विधेयानि कार्याणि चिन्तय ॥ ४।२१।३,४ ॥
+
+जानासीति । अनियतां ज्ञायमानकालनियमरहितां भूतानामागतिं जन्मगतिं मरणं  
+जानासि तस्मात् हेतोः पण्डितेन ज्ञानविशिष्टेन त्वया लौकिकं रोदनादिकमिव  
+शुभं पारलौकिकमपि कर्तव्यम् । पण्डितेनेति सामान्ये नपुंसकम् । एवंशब्दः  
+सादृश्यवचनः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -213,6 +344,12 @@ Yourself worthy of being mourned (_śocyā_), whom do you mourn as pitiable (_ś
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Look up, with idle sorrow strive: 
+Thy child, his heir, is yet alive.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -257,6 +394,17 @@ think of the forthcoming activities for his well-being and for his performance o
 
 Rather, this prince Aṅgada (_kumāro &#x27;yam_) must be looked after (_draṣṭavyaḥ_) by you who have a living son (_jīvaputrayā_); reflect too upon the fitting (_samarthāni_) duties that must be performed (_vidheyāni_) for him in the future (_āyatyām_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अङ्गदस्त्विति । द्रष्टव्यः परिपालनीयः । आयत्याम् उत्तरकाले । समर्थानि हितानि ।  
+अङ्गदस्त्विति । आयत्याम् उत्तरकाले । विधेयानि कर्तव्यानि । समर्थानि सप्रयोजकानि । अस्य अङ्गदस्य ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अङ्गदस्त्विति । आयत्याम् उत्तरकाले । विधेयानि कर्तव्यानि । समर्थानि सप्रयोजकानि । अस्य अङ्गदस्य
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -266,6 +414,15 @@ Rather, this prince Aṅgada (_kumāro &#x27;yam_) must be looked after (_draṣ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Let needful rites be duly done, 
+Nor in thy woe forget thy son.
+
+Regard the law which all obey: 
+They spring to life, they pass away.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -309,6 +466,30 @@ worldly deeds here in this world, say, the funeral of Vali. [4-21-5]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 You know the uncertain (_aniyatām_) coming and going (_āgatiṃ gatim_) of beings thus; therefore, O wise lady (_paṇḍite_), what is auspicious [for the hereafter] (_śubham_) should indeed be performed, not what is merely worldly (_laukikam_) here.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनियतामव्यवस्थिताम् । तस्माच्छुभं परलोकसुखावहं यत्तत्कर्तव्यम् । हे पण्डिते, इह पतिपित्रादिवियोगकाले न लौकिकं बहुरोदनादि कर्तव्यम् । प्रीतिमात्रबोधकतया मृतेष्टासाधनत्वेन च तस्य लौकिकत्वम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+जानासीति । अनियतामागतिं गतिम्, अस्थिरतामिति यावत् । तस्माच्छुभम् और्ध्वदैहिकम् । ऐहलौकिकं रोदनादिकम् ।  
+पण्डिते इति सम्बुद्धचन्तमेतत् । यस्मिन् शुभम् और्ध्वदैहिकं हि कर्तव्यम् । ऐहलौकिकं रोदनादिकं न कर्तव्यम् । दिष्टान्तं परिकल्पित वर्तयन्ति जीवनं कुर्वन्ति । कृतांशानि कृतविभागानि । न्यायदृष्टार्थः न्यायेन नीतिमार्गेण दृष्टार्थः कालान्तम्, मरणमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जानासीति । अनियतामागतिं गतिम्, अस्थिरतामिति यावत् । शुभम् और्ध्वदैहिकम्  
+। ऐहलौकिकं रोदनादिकम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पण्डिते इति सम्बुद्ध्यन्तमेतत् । शुभम् और्ध्वदैहिकं हि कर्तव्यम् । ऐहलौकिकं न कर्तव्यम् । यस्मिन् वर्तयन्ति जीवनं कुर्वन्ति । कृतांशानि कृतविभागानि । दिष्टान्तं परिकल्पितकालन्तम्, मरणमित्यर्थः ॥ ४।२१।५,६ ॥
+
+न्यायदृष्टार्थः न्यायेन नीतिमार्गेण दृष्टार्थः दृष्टप्रयोजन इत्यर्थ । धर्मजितां वशीकृतधर्माणां भूमिं स्थानम्
 </details>
 </details>
 
@@ -362,6 +543,34 @@ in him alone, that Vali has arrived at his end. [4-21-6]
 
 He upon whom thousands, hundreds, and millions of monkeys (_harisahasrāṇi śatāni niyutāni ca_) subsisted (_vartayanti_) with their hopes fulfilled (_kṛtāśāni_)—that very [king] has reached the end of his ordained lifespan (_diṣṭāntam āgataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यस्मिन् । जीवतीति शेषः । कृताशानि कृतभोग्याशानि । वर्तयन्ति जीवन्ति । दिष्टान्तमायुर्दायंरूपकलिप्तकालान्तरम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यस्मिन्निति । यस्मिन् विषये । हरीत्यविभक्तिकनिर्देशः । हरीणामित्यर्थः । कृतांशानि कृतविभागानि । सन्ति वर्तयन्ति जीवनं कुर्वन्ति सोऽयं दिष्टान्तं दिष्टस्य दैवकल्पितकालस्य अन्तं समाप्तिम् । "कालो दिष्टोऽप्यनेहापि" इत्यमरः । बहून् स्वजनान् जीवयित्वा गतः स्वसुकृतफलं प्राप्तुं गतः । अतः स न शोच्य इति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यस्मिन्निति । यस्मिन् विषये हरीत्यविभक्तिकनिर्देशः । हरीणामित्यर्थः ।  
+कृतांशानि कृतविभागानि । सन्ति वर्तयन्ति, जीवनं कुर्वन्ति सो ऽयं  
+दिष्टान्तं दिष्टस्य देवकल्पितकालस्य अन्तं समाप्तिम् । "कालो दिष्टो  
+ऽप्यनेहापि" इत्यमरः । बहून् स्वजनान् जीवयित्वा गतः स्वसुकृत फलं  
+प्राप्तुं गतः । अतः स न शोच्य इति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यस्मिन्निति । यस्मिन् वालिसमीपे कृतांशानि परिकल्पितस्वस्वविभागानि  
+प्रयुक्तानि आज्ञप्तानि हरीणां वानराणां सहस्राणि अर्बुदानि च वर्तयन्ति  
+स्वस्वकार्याणि निर्वाहयन्ति । सो ऽयं वाली दिष्टान्तं  
+प्रारब्धभोगावसानमागतः प्राप्तः । "शतानि नियुतानि च" इति  
+भट्टटीकाङ्कितपुस्तकपाठः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -379,6 +588,12 @@ Reminding Tārā that Vālin has attained the realm won by dharma and that the m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Begin the task that bids thee rise, 
+And stay these tears, for thou art wise.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -424,6 +639,32 @@ for himself, and it is unapt of your sorrowing for him. [4-21-7]
 
 “Since this [king], who perceived his ends through righteous policy (_nyāyadṛṣṭārthaḥ_) and was devoted to conciliation, liberality, and forgiveness (_sāmadānakṣamāparaḥ_), has departed to the realm won by dharma (_dharmajitāṃ bhūmim_), you ought not to mourn him.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न्यायेन नीतिशास्त्रेण दृष्टोऽर्थो राजकार्यं येन । सामादिपरो वानरेषु । धर्मजितां धर्मेण भूमिं जितवतां राज्ञां भूमिं स्थानं गतः । गन्तेत्यर्थः । अतो नैतच्छोक उचितः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यदिति । न्यायदृष्टार्थः शास्त्रदृष्टतत्त्वार्थः । साम दुःखितानां स्वजनानां शोच्येति । दीनमित्यत्रापि कमिति सम्बध्यते । अनुशोकः अनुबन्धशोकः । सर्वे प्राणिशरीराणामनित्यतया सर्वेषां शोच्यत्वेन न कुत्रापि शोकः कार्य इत्याह न शोच्येति ।  
+न्यायदृष्टार्थः न्यायेन नीतिमार्गेण दृष्टार्थः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यदिति । न्यायदृष्टार्थः शास्त्रदृष्टतत्त्वार्थः । साम दुःखितानां  
+स्वजनानां सान्त्वनम् । दानम् अभीष्टार्थदानम् । क्षमा तत्कृतापराधसहनम् ।  
+एतासु परः सक्तः अयं धर्मजितां स्वाधीनधर्माधर्मकाणां भूमिं लोकम् । यत्  
+यस्मात् गतः । तस्मान्नैनं शोचितुमर्हसि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदिति । यत् यस्माद्धेतोः न्यायेन राजनीत्या दृष्टः ज्ञातः अर्थः येन अत एव  
+सामदानक्षमापरः अयं वाली धर्मजितां धर्मवद्भिः प्राप्यां भूमिं लोकं गतः  
+प्राप्तः अत एवैनं शोचितुं नार्हसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -433,6 +674,21 @@ for himself, and it is unapt of your sorrowing for him. [4-21-7]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Our lord the king is doomed to die, 
+On whom ten million hearts rely,
+
+Kind, liberal, patient, true, and just 
+Was lie in whom they place their trust,
+
+And now he seeks the land of those 
+Who for the right subdue their foes.
+
+Each Vánar lord with all his train, 
+Each ranger of this wild domain,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -476,6 +732,39 @@ of monkeys and bears have their guardian angel in you. [4-21-8]
 
 All these tiger-like monkeys (_hariśārdūlāḥ_), and this son of yours, Aṅgada, and this kingdom of the lords of monkeys and bears (_haryṛkṣapatirājyaṃ ca_) have you as their protector (_tvatsanātham_), O blameless lady (_anindite_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वमपि न शोककरणाहेत्याह—सर्वे चेति । त्वत्सनाथं त्वयैवकया सनाथम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नायं शोचनीयः स्वकर्मानुरूपेण गतत्वात् । किंतु स्वात्मैव शोच्यः केन कर्मणा कं लोकं गमिष्यामीति तद्दर्शयति-शोच्येति । स्वयं शोच्या त्वं कं प्रति शोचसि । स्वयं दीना कं दीनम् अनुकम्पसे दयसे । बुद्बुदो पमे जलबुद्बुदवदस्थिरे देहे । निमित्तसप्तमी । कस्य को वाऽनुशोच्योऽस्ति; सर्वेषामप्यस्थिरत्वाविशेषात् । स्वयं स्थिर एव ह्यस्थिरं शोचेदिति भावः ।  
+सर्व इति । हरीणाम् ऋक्षाणां च राज्यं त्वत्सनाथं त्वया सनाथम् ।  
+त्वत्सनाथं त्वया सनाथम् ।
+
+रामानु०-हर्यृक्षपतिराज्यं चेति पाठः । अन्यथा वक्ष्यमाणाङ्गदाभिषेकवचनविरोधः स्यात् ।  
+ताविमाविति । ताविमौ शोकसन्तापौ शोकतत्कृततापौ । शनैः क्रमेण प्रेरय निवर्तय । भर्तृमरणशोकस्य सद्यो दुस्त्यजत्वादिति भावः ।  
+ताविमाविति । तौ इमौ हरिशार्दूलम् अङ्गदम् प्रेरय निवर्तय । दुःखादिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्व इति । हरीणाम् ऋक्षाणां च राज्यं त्वत्सनाथं त्वया सनाथम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्वत्सनाथं त्वया सनाथम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्व इति । सर्वे हरिशार्दूलास्त्वत्सनाथाः त्वया नाथवन्तः अङ्गदश्च  
+त्वत्सनाथः । हर्यृक्षपतिराज्यं हरिपतीनाम् ऋषपतीनां च राज्यं त्वत्सनाथम्  
+। त्वत्सनाथशब्दः लिङ्गवचनपरिणामेन अन्यत्राप्यन्वेति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -485,6 +774,15 @@ All these tiger-like monkeys (_hariśārdūlāḥ_), and this son of yours, Aṅ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Angad here, thy darling, see 
+A governor and friend in thee.
+
+These twain whose hearts with sorrow ache 
+The funeral rites shall undertake,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -527,6 +825,36 @@ then this Angada will rule over the earth. [4-21-9]
 
 Gently (_śanaiḥ_) dispel [or urge onward] (_preraya_) these two afflicted by grief (_śokasaṃtaptau_), O spirited lady (_bhāmini_); governed by you (_tvayā parigṛhītaḥ_), let this Aṅgada rule the earth (_śāstu medinīm_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ताविमौ सुग्रीवाङ्गदौ शनैः प्रेरय । उक्तकार्यकरणायेति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०-ताविमौ शोकसन्तापौ शनैः प्रेरय भामिनीति पाठः । प्रेरय निवर्तय । त्वयेति । अङ्गदाभिषेचनं तारादुःखशान्तये दर्शितम् ।  
+सन्ततिश्चेति । सन्ततिश्च यथा दृष्टा यत्प्रयोजनकः सन्तानो लब्धः । साम्प्रतम् इदानीम् । यच्च कृत्यं कर्तुं योग्यं तत्सर्वं राज्ञः क्रियताम् । एष निश्चयोऽस्य कालस्य योग्य इति शेषः । नतु शोक इति भावः । पुत्रोत्पादनफलमौर्ध्व दैहिकं क्रियतामित्यर्थः ।  
+सन्ततिश्च यथा दृष्टा यत्प्रयोजनसन्तानो लब्ध इत्यर्थः । यत्कृत्यं साम्प्रतं योग्यम् तत्सर्वं राज्ञः क्रियताम् । एष निश्चयः कर्तव्यत्वेन विहितोऽयं निश्चयः । कालस्य वर्तमानस्य सम्बन्धीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ताविमाविति । ताविमौ शोकसन्तापौ शोकतत्कृततापौ शनैः क्रमेण प्रेरयृ निवर्तय  
+। भर्तृमरणशोकस्य सद्यो दुस्त्यजत्वादिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ताविमाविति । तौ इमौ हरिशार्दूलम् अङ्गदम् प्रेरय निवर्तय । दुःखादिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ताविति । तौ वालिविघातेन प्राप्तौ इमौ शोकसंतप्तौ शोकं तत्कारणीभूतसंतापं च  
+प्रेरय निवर्तयस्व । तत्प्रयोजनमाह त्वया परिगृहीतो ऽयमङ्गदः मेदिनीं  
+शास्तु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -536,6 +864,18 @@ Gently (_śanaiḥ_) dispel [or urge onward] (_preraya_) these two afflicted by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Angad by his mother's care 
+Be king, his father's rightful heir.
+
+Now let him pay, as laws require, 
+His sacred duty to his sire,
+
+Nor one solemnity omit 
+Of all that mighty kings befit.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -589,6 +929,31 @@ and means remain in house, relatives come up to graveyard, only Merit and Demeri
 
 Let the lineage [through your son] (_saṃtatiḥ_) be seen as prescribed (_yathā dṛṣṭā_), and whatever duty must now be done (_kṛtyaṃ yac cāpi sāmpratam_) for the king, let all that be performed; such is the decree of time (_kālasya niścayaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संततिरङ्गदो यथा दृष्टा यत्प्रयोजनकतया शास्त्रे दृष्टा, यच्च राज्ञः सांप्रतं परलोकहितं कृत्यं तत्क्रियताम् । एष कालस्येदानींतनकालस्योचितो निश्चयोऽनुष्ठाननिश्चयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सन्ततिश्चेति । सन्ततिश्च यथा दृष्टा यत्प्रोजनकः सन्तानो लब्धः साम्प्रतम्  
+इदीनीं यच्च कृत्यं कर्तुं योग्यं तत्सर्वं राज्ञः क्रियताम् । एष निश्चयो  
+ऽस्य कालस्य योग्य इति शेषः । न तु शोक इति भावः ।  
+पुत्रोत्पादनफलमौर्ध्वदैहिकं क्रियातमित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सन्ततिश्च यथा दृष्टा यत्प्रयोजनसन्तानो लब्ध इत्यर्थः । यत्कृत्यं साम्प्रतं योग्यम् तत्सर्वं राज्ञः क्रियताम् । एष निश्चयः कर्तव्यत्वेन विहितो ऽयं निश्चयः । कालस्य वर्तमानस्य सम्बन्धीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+संततिरिति । संततिः पुत्रः यथा यथावत् दृष्टा त्वया प्राप्तेत्यर्थः, अतः  
+सांप्रतं यत् राज्ञः कृत्यमस्ति तत् क्रियताम् एषः कृत्यकारः कालस्य  
+निश्चयः प्रेरणा । कालप्रेरणेत्यनेन कृत्यकरणस्य दुर्निवारत्वं व्यञ्जितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -598,6 +963,12 @@ Let the lineage [through your son] (_saṃtatiḥ_) be seen as prescribed (_yath
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And when thy loud eye sees thine own 
+Dear Angad on his father's throne,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -640,6 +1011,35 @@ your son invested on the throne you can obtain peace." Thus spoke Hanuma to Tara
 
 Let the king of the monkeys receive his funeral rites (_saṃskāryo harirājas tu_), and let Aṅgada be consecrated (_abhiṣicyatām_); beholding your son seated upon the lion-throne (_siṃhāsanagatam_), you shall attain peace (_śāntim eṣyasi_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह--संस्कार्य इति । रामबाणस्यामोघत्वान्मरणनिश्चयेनैवमुक्तिः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उक्तमर्थं वाचा दर्शयति-संस्कार्य इति । शान्तिं दुःखशमम् ।  
+सन्ततिरित्याद्युक्तमेव स्फुटयति-संस्कार्य इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तमर्थं वाचा दर्शयति संस्कार्य इति । शान्तिं दुःखशमम् ॥ ४।२१।११,१२  
+॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सन्ततिरित्याद्युक्तमेव स्पुटयति संस्कार्य इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कृत्यस्वरूपमाह संस्कार्य इति । हरिराजो वाली संस्कार्यः प्रमीतिविधिना  
+संस्करणीयः । अङ्गदश्च अभिषिच्यताम् । सिंहासनगतं पुत्रं पश्यन्ती त्वं  
+शान्तिमेष्यसि? प्राप्स्यसि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -657,6 +1057,15 @@ Pierced by grief for her husband, Tārā replies to Hanumān that embracing the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, lightened of its load of pain, 
+Thy spirit will have rest again.'
+
+She heard his speech, she heaved her head,
+Looked upon Hanumán and said,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -702,6 +1111,22 @@ who is standing nearby. [4-21-12]
 
 Hearing his words, Tārā, tormented by the calamity of her husband (_bhartṛvyasanapīḍitā_), spoke in reply (_abravīd uttaram_) to Hanumān who stood nearby (_avasthitam_):
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पतिव्रताधर्ममनुस्मत्याह-सा तस्येति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पतिव्रताधर्ममनुसृत्याह सा तस्येति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । भर्तृव्यसनपीडिता सा तारा तस्य हनुमतो वचनं श्रुत्वा उत्तरं  
+वाक्यमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -711,6 +1136,12 @@ Hearing his words, Tārā, tormented by the calamity of her husband (_bhartṛvy
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Sweeter my slain lord's limbs to touch, 
+Than Angad or a hundred such.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -760,6 +1191,37 @@ of this verse omitting the first foot of next stanza and it reads: * kim kaaryam
 
 “Were there a hundred sons (_putrāṇāṃ śatam_) resembling Aṅgada (_aṅgadapratirūpāṇām_) on one side (_ekataḥ_), embracing the limbs (_gātrasaṃśleṣaṇam_) of this hero, even though slain (_hatasyāpy asya vīrasya_), would still be superior (_varam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदुक्तम् ‘पुत्रेण सुखिनी भव’ इति तत्प्रत्याख्याति तारा—अङ्गदेति । अङ्गदतुल्यानां पुत्राणां शतमेकतः सुखसाधनैककोटौ । हतस्यापि भर्तुर्गात्रसंश्लेषोऽपरकोटौ तयोर्मध्ये द्वितीयो वरमतिशयितसुखसाधनम् । परलोके परमानन्दहेतुत्वात् । तस्मात्सहगमनं करिष्य इति भावः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अङ्गदेति । अङ्गदप्रतिरूपाणाम् अङ्गदतुल्यानां हृष्टप्रयोजन इत्यर्थः । धर्मजितां वशीकृतधर्माणां भूमिं स्थानम् ।  
+अङ्गदेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अङ्गदेति । अङ्गदप्रतिरूपाणाम् अङ्गदतुल्यानां पुत्राणां सत्पुत्राणां शतम्  
+एकतः एकत्र एकतुलायामस्तु । हतस्याप्यस्य गात्रसंश्लेषणं गाढालिङ्गनम् एकतो  
+ऽस्तु । तोयर्मध्ये भर्तृसंश्लेषणमेव वरमित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अङ्गदेति । पुत्राणामेकतश्शतम् एकं शतम्, भवत्विति शेषः । तदपेक्षया अस्य गात्रसंश्लेषणं वरमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह अङ्गदेति । अङ्गदप्रतिरूपाणामङ्गदसदृशानां पुत्राणां शतमेकतः  
+एकत्र अस्तु, एकत्र हतस्यापि अस्य गात्रसंश्लेषणमस्तु तत्र गात्रसंश्लेषणं  
+वरं तोलनयेदमेवाधिकमित्यर्थः । एतेन एतद्वियोगे न मम किंचित्सुखदमिति  
+सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -769,6 +1231,18 @@ of this verse omitting the first foot of next stanza and it reads: * kim kaaryam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No rule or right, a widowed dame, 
+O'er Angad or the realm I claim,
+
+Sugriva is the uncle, he 
+In every act supreme must be,
+
+I pray thee, chief, this plan resign, 
+Nor claim from me what ne'er is mine.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -815,6 +1289,37 @@ Sugreeva is close at hand? [4-21-14]
 
 Nor do I have authority (_na cāhaṃ prabhavāmi_) over the monkey kingdom (_harirājyasya_) or over Aṅgada; his paternal uncle Sugrīva (_pitṛvyas tasya sugrīvaḥ_) is immediately next [in authority] (_anantaraḥ_) in all affairs (_sarvakāryeṣu_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राज्यं त्वदधीनामिति यदुक्तं तन्निराचष्टे—न चेति । न राज्यस्य प्रभवामि न योग्या । स्त्रीत्वात् । अङ्गदस्य वा राज्यदाने न प्रभवामि । अनन्तरः समर्थो मत्तः प्रत्यासन्नश्च ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सान्त्वनम् । दानम् अभीष्टार्थदानम् । क्षमा तत्कृतापराधसहनम् । एतासु परः शक्तः अयम् । धर्मजितां स्वाधीनधर्माधर्मकाणाम् । भूमिं लोकम् । यत् यस्मात् गतः । तस्मान्नैनं शोचितुमर्हसि ।
+
+वानरराज्याङ्गदयोरनाथत्वाच्चया स्थातव्यमित्यत आह—न चेति । कस्तर्हि नाथ इत्यत आह पितृव्य इति । अनन्तरः प्रत्यासन्नः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संस्कार्य इत्यस्योत्तरमाह न चेति । हरिराजस्य न प्रभवामि तस्य संस्कारकरणे  
+न समर्था ऽस्मि । अङ्गदस्य वा न प्रभवामि तस्य राज्याभिषेककरणे न  
+प्रभवामीत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वानरराज्याङ्गदयोरनाथत्वात्त्वया स्थातव्यमित्यत आह न चेति । कस्तर्हि नाथ इत्यत आह पितृव्य इति । अनन्तरः प्रत्यासन्नः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु सुखाभावे ऽपि संस्कारादि कार्यमेवेत्यत आह-- नेति । हरिराजस्य  
+संस्कारायेति शेषः, अङ्गदस्य अभिषेकाय चेति शेषः, अहं न प्रभवामि समर्था  
+ऽस्मि तस्याङ्गदस्य पितृव्यः सुग्रीवः सर्वकार्येषु अनन्तरः समर्थ इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -824,6 +1329,15 @@ Nor do I have authority (_na cāhaṃ prabhavāmi_) over the monkey kingdom (_ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The father with his tender care 
+Guards the dear child the mother bare,
+
+Where'er I be, no sweeter task, 
+No happier joy I hope or ask
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -870,6 +1384,31 @@ is the real defender of a son, but not the mother. [4-21-15]
 
 Indeed, this design (_eṣā buddhiḥ_) regarding Aṅgada ought not to be entertained (_na... āstheyā_), O Hanumān; for the father [or paternal uncle] (_pitā hi_) is the true kinsman (_bandhuḥ_) of a son, not the mother (_na mātā_), O best of monkeys (_harisattama_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एषा बुद्धिमत्कर्तृकाभिषेकबुद्धिः । पिता तत्तुल्यः सुग्रीवो बन्धुः
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एषा बुद्धिः अङ्गदाभिलाषिका बुद्धिः नास्थेया न स्मरणीया । पिता सुग्रीवः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एषा बुद्धिः अङ्गदाभिलाषिका बुद्धिः नास्थेया न स्मरणीया । पिता सुग्रीवः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु त्वत्कर्तृकाभिषेकाप्रवृत्तौ त्वद्विषयकाङ्गदप्रीतिर्विनङ्क्ष्यतीत्यत  
+आह नहीति । हे हनुमन् पिता तदुपलक्षितपितृव्यादिश्च पुत्रस्य बन्धुः माता  
+तु न, न एषा बुद्धिः अङ्गदं प्रति आस्थया प्रापणीया । किंच मातैव बन्धुः  
+पित्रादिस्तु न इति बुद्धिर्नास्थेया पितृव्ये ऽपि बन्धुत्वं  
+बोधनीयमित्यर्थः । एतेनेदृग्बुद्ध्यनुत्पत्तौ सुग्रीवविद्वेषे  
+ऽङ्गदविध्वंसो भविष्यतीति व्यञ्जितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -881,6 +1420,12 @@ Indeed, this design (_eṣā buddhiḥ_) regarding Aṅgada ought not to be ente
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Than thus to sit with loving eyes 
+And watch the bed where Báli lies.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -946,6 +1491,39 @@ death bed, which he is adoring when put to death while he is facing away. [4-21-
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 For there is nothing more fitting (_kṣamataram_) for me, either in the hereafter or in this world (_paratra ceha vā_), than taking refuge in the monkey king (_harirājasaṃśrayāt_); it is fitting for me to share this couch (_śayanam idam_) graced by the hero slain facing [his foe] (_abhimukha-hata-vīra-sevitam_).”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स्वनिश्चयं निगमयति—नहीति ।
+
+एवममोघरामशराभिघातेन मोहसमाविष्टं वालिनं मृतं निश्चित्य संस्काओरिगिन् आदि करणाय त्वरमाणे हनुमति दैवात्किचित्समाश्वस्तो वाली कर्तव्यभागं पुत्राणामेकतश्शतम् एकं शतम्, भवत्विति शेषः । तदपेक्षया अस्य गात्रसंश्लेषणं वरमित्यर्थः ।  
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायण तत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायामेकविंशः सर्गः ।  
+२१ ॥ वीक्षमाण इति । सर्वतो वीक्षमाण इत्यादिना वालिजीवस्य प्रतीयमानत्वेप्यमोघ
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने सर्गः ॥ २१ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्वनिश्चयं निगमयति नहीति
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायाम् एेकविंशः सर्गः ॥ २१ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नन्वौदासीन्यं संत्यज्य सुग्रीवाङ्गदादिभिः प्रीतिं संपादयेत्यत आह न हीति  
+। इहलोके परत्र वा हरिराजसंश्रयात् अन्यत् क्षमतरम् आश्रयणीयमित्यर्थः,  
+नैवास्ति । अतः अभिमुखं संमुखं हतो यो वीरस्तेन सेवितमिदं शयनं मम सेवितुं  
+क्षमम्
+
+श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ किष्किन्धाकाण्डे एकविंशः  
+सर्गः
 </details>
 </details>
 

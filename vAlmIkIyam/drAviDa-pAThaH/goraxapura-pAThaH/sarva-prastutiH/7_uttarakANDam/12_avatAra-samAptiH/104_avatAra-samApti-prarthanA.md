@@ -50,6 +50,11 @@ Revealing himself as Time, Rāma’s own son born of māyā in his primordial st
 
 “Hear, O king of mighty spirit (_rājan mahāsattva_), the purpose for which I have come (_yad-artham aham āgataḥ_): I have been dispatched by the divine Grandfather [Brahmā] (_pitāmahena devena preṣito ’smi_), O mighty-strong one (_mahābala_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+येन संदेशः कृतः स पितामह एवेत्याह – पितामहेनेति ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -80,6 +85,16 @@ Revealing himself as Time, Rāma’s own son born of māyā in his primordial st
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “In your primordial state of being (_pūrva-sadbhāve_), I am your son, O conqueror of enemy cities (_parapurañjaya_), brought into existence through your _māyā_ (_māyā-sambhāvitaḥ_), O hero—I am Time, the all-destroyer (_kālaḥ sarva-samāharaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्प्रेषितदूतोऽप्यहं त्वत्संबंधन्ध्येवेत्याह — तवाहं पूर्वके भावे इति । पूर्वावस्थायां हिरण्यगर्भोत्पत्तिसमये हिरण्यगर्भावस्थायां वा । कथमहं पुत्रस्तत्राह — मायासम्भावितो मायया संकल्पेन संभावित उत्पादितः । सर्वसमाहरः सर्ववस्तुसंहारकर्तेति तीर्थः । कतकस्तु — ऽतवाहं पूर्वसद्भावेऽ इति पाठः । पूर्वे सृष्टेः प्राक्सद्भावे ऽस देव सोम्येदमग्र आसीत्ऽ इति श्रुतेः सत्तारूपब्रह्मभावे करिष्यमाणनिखिलसंसारस्य सृष्टिस्थितिसंहारनिग्रहानुग्रहलक्षणपञ्चकृत्यनिर्वाहकः कालाख्यः क्षणधारारूपो नाडीदिनपक्षादिविभागनिर्वाहकः पुत्रो मायासम्भावितः । त्वदीयमायापरिणाम इत्यर्थः । शेषं प्राग्वत् । यद्यपि रामो हिरण्यगर्भांशविष्णोरेवावतारस्तथापि तस्य स्वस्वरूपांशेनावृतज्ञानत्वाद्वामदेववद्देवं व्यपदेशे न दोष इत्याह । यत्तु कतकेन सद्भावशब्देन हिरण्यगर्भ उक्तस्तत्तु तुच्छमिति स्पष्टमेवाद्वैतविद्याविदाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अहं च न तापसः किंतु काल इत्याह – तवाहमित्यादि । पूर्वसद्भावे पूर्वजन्मनि अहं तव पुत्रः । सर्वसमाहरः कालरुद्र इति यावत् । परपुरंजयः त्रिपुरसंहारकः । तवाहं पूर्वके भावे पुत्रः परपुरंजय इति च पाठः । केवलं यमस्य पूर्वभावादुत्थितत्वाभावात् मायासंभावितः मायया उत्पादितः ॥ २ ॥
 </details>
 </details>
 
@@ -112,6 +127,16 @@ Revealing himself as Time, Rāma’s own son born of māyā in his primordial st
 
 “The blessed Grandfather, Lord and Sovereign of the worlds (_pitāmahaś ca bhagavān ... lokapatiḥ prabhuḥ_), has spoken thus: ‘A pact was made by you, O gentle one (_samayas te kṛtaḥ saumya_), to protect the worlds completely (_lokān samparirakṣitum_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं स्वस्वरूपमुक्त्वा तत्संदेशमाह — पितामहश्चेति । चतुर्मुखाज्जातानां प्रजापतीनां लोकपितृत्वाच्चतुर्मुखः पितामहः । स लोकानां भूरादीनां पतिः पालयिता । स यदाह तद्वदामीति शेषः । तदेवाह — समयस्ते इति । ऽभवन्तु विगतज्वराःऽ इत्यन्तो ब्रह्मसंदेशः । लोकान्देवमनुष्यादीन्रावणादितो रक्षितुं यः समयः कृतः । ऽदशवर्षसहस्राणि दशवर्षशतानि च । वत्स्यामि मानुषे लोके पालयन्पृथिवीमिमाम् ॥ ऽ इत्येवंरूपकालविषयः कृतः । स परिपूर्ण इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पितामहवाक्यमाह – पितामहश्चेत्यादि । स्वान् ब्रह्मलोकादीन् । परिरक्षितुं ते समयः । स्वलोकं प्राप्तुं समय इत्यर्थः । लोकान्त्संपरिरक्षितुमिति च पाठः ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -142,6 +167,16 @@ Revealing himself as Time, Rāma’s own son born of māyā in his primordial st
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Having withdrawn the worlds of old (_saṅkṣipya hi purā lokān_) by your _māyā_, by your own self alone (_svayam eva hi_), reclining upon the waters of the great ocean (_mahārṇave śayāno ’psu_), you first begot me (_māṃ tvaṃ pūrvam ajījanaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ तत्त्वतो ज्ञातस्वस्वरूपस्य मम कथं मानुषदेहपरिग्रह इत्यत्र सप्रयोजनं तत्प्रक्रियामाह — संक्षिप्येति । पुरा जगत्सृष्टेः पूर्वकाले मायया सर्वसंहारसमर्थस्वशक्त्या संक्षिप्योपसंहृत्य । एतेनाप्रयासेन सकलसंहारकर्तृत्वं ब्रह्मलक्षणमुक्तम् । स्वयमेवेत्यनेनास्य संहारस्य न रुद्रादिद्वारकत्वम् । तेषामपि संहार्यकोटिनिविष्टत्वादिति दर्शितम् । एवं संहारं कृत्वा महदहंकारपञ्चतन्मात्रादिसृष्टिद्वारेणैव तां सृष्टिं कृत्वा तद्रूपे महार्णवे शयान इत्यनेनैवोदकशायित्वे लब्धे पुनरप्सिवति तदा पृथिवीतत्त्वाभावप्रदर्शनार्थम् । मां पूर्वमजीजनः । ऽयो ब्रह्माणं विदधाति पूर्वम्ऽ इति श्रुतेः । हिरण्यगर्भसृष्टिद्वारा ब्रह्माण्डसृष्टौ क्रियमाणायां तदण्डान्ममोद्भव इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं त्वं रक्षकः किंतु संहर्ता स्रष्टा चेत्याह-संक्षिप्येत्यादि । लोकान् चराचरात्मकाः प्रजाः । मायया विचित्रशक्त्या । जनयित्वा । त्वं महाकालाग्निरूपः । सत्त्वौ प्राणिनौ । अजीजन इत्यनुषङ्गः ॥ ४-५ ॥
 </details>
 </details>
 
@@ -185,6 +220,18 @@ _________________
 
 **6:** “‘—both Madhu and Kaiṭabha (_madhuṃ ca kaiṭabhaṃ caiva_), with whose heaps of bones covered over (_yayor asthi-cayair vṛtā_), this earth crowded with mountains became _Medinī_ (_iyaṃ parvata-sambādhā medinī cābhavan mahī_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदुत्पत्तिप्रकारमाह — भोगवन्तमिति । ततः परं सृष्टये स्रष्टव्यभूधरणक्षमं भोगवन्तं प्रशस्तभोगमनन्ताख्यं नागमुदकेशयं मायया जनयित्वा तत्र च निर्माय स्थापयित्वा तदुरगेशयनवास्त्वमभूः । अथ कर्दमप्रायभूविग्रहस्थैर्याय महाबलौ द्वौ सत्त्वौ प्राणिनावजीजनः ।
+
+कौ तौ तत्राह — मधुं चेति । तत्र मधुर्मेदःप्रधानः, कैटभोऽस्थिप्रधानः । तत्सृष्टिप्रयोजनमाह — ययोरित्यादि । ययोर्वधानन्तरमियं निर्मिता भूरस्थिचयैर्वृता सती पर्वतसंबाधा मेदोयुक्ततया वृक्षाद्युत्पत्युचितस्निग्धभूप्रदेशयुक्ततया मेदिनीति नाम्नाभूत् । एवं च तस्याः प्रजासर्गयोग्यता सिद्धा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कौ तावित्यत आह -मधुं च कैटभं चैवेति ॥ तत्र मधुः जलोत्पन्नमकारादिवत् मेदःप्रधानः । कैटभस्तु कमठशुक्त्यादिवत् अस्थिप्रधानः । तत्सृष्टिप्रयोजनमाह – ययोरित्यादि । ययोरस्थिचयैर्वृता इयं मही पर्वतसंबाधा सती मेदिनी तन्मेदोयुक्ता । पृषोदरादित्वात्सकारलोपः । अस्थिचयैः शिलापर्वतस्थितिहेतुभूता मेदोमयत्वाद्वृक्षलता -द्युत्पत्तिहेतुर्मृदु प्रदेशाच्चाभूदित्यर्थः ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -227,6 +274,16 @@ _________________
 
 “‘—having produced me as well (_utpādya mām api_) in a divine sun-radiant lotus upon your navel (_padme divye ’rka-saṅkāśe nābhyām_), all the work of creation (_prājāpatyaṃ ... karma sarvam_) was entrusted to me by you (_mayi ... niveśitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ चतुर्मुखसृष्टिः — पद्मे इति । ततः स्वनिर्मितोरगेशयस्त्वविग्रहस्य नाभिप्रदेशेऽर्कसंकाशमर्कप्रभं दिव्यं पद्ममुपाद्य तस्मिन्दिव्ये पद्मे मां चतुर्मुख-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मां त्वं पूर्वमजीजन इत्येतद्विवृणोति – पद्म इत्यादि ॥ नाभ्यां वर्तमाने पद्मे नाभिकमले मामुत्पाद्य मयि प्राजापत्यं प्रजापतित्वं निवेशितं । मम प्रजापतित्वं दत्तवानसीत्यर्थः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -257,6 +314,17 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘With that burden deposited upon me (_sannyasta-bhāraḥ_), I wait upon you, the Lord of the world (_tvām upāse jagat-patim_): maintain protection among living beings (_rakṣāṃ vidhatsva bhūteṣu_), for you are the bestower of my power (_mama tejaskaro bhavān_)!’
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ ब्रह्मसंदेशकथनम् — शृण्विति । यत्संदेशकथनार्थमहमागतस्तं संदेशं शृणु । किंच येन संदेशः प्रेषितः स भगवान्पितामह एव न केवलं मुनिरेवेत्याह — पितामहेनेति ।  
+ततः सोऽहं त्वया संन्यस्तभारः संन्यस्तसृष्टिभारः स्वकार्यं सृष्टिलक्षणं संपाद्य तद्रक्षणमपश्यञ्जगत्पतिं त्वामुपास्य यतो भवान्मम तेजस्करः सृष्टिसमर्थज्ञानक्रियाशक्तिमयतेजःप्रदोऽभूः, अतस्त्वमेव भूतेषु रक्षां विधत्स्वेति प्रार्थितवानिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्वयि संन्यस्तभारः अहं त्वामुपासे निरन्तरं चिन्तयामि । भूतेषु मत्सृष्टेषु रक्षां विधत्व ॥ ८ ॥
 </details>
 </details>
 
@@ -292,6 +360,16 @@ _________________
 
 “‘Thereupon you too, from that unassailable eternal state (_durdharṣāt tasmād bhāvāt sanātanāt_), for the protection of all beings (_rakṣārthaṃ sarva-bhūtānām_), entered into the state of Viṣṇu (_viṣṇutvam upajagmivān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततो हेतो रक्षणस्य सर्वशक्तौ त्वय्येव निवेशितत्वहेतोः । दुर्धर्षात्तस्माद्भावात् ‘ब्रह्मैव भूतानां ज्येष्ठम् । तेन कोऽर्हति स्पर्धितुम्ऽ इति दुर्धर्षत्वस्वभावात् । सनातनात्सकलसंसारमूलकारणत्वेन कालापरिच्छेद्यात् । त्रिगुणमहत्तत्त्वाख्यहैरण्यगर्भभावात्सत्त्वप्राधान्येन विष्णुत्वं प्राप्तवान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततः मत्कृतभारसमर्पणेन दुर्धर्षात् दुर्ज्ञेयात् सनातनान्नित्यात् भावात् परवासुदेवस्वभावात्सर्वभूतानां रक्षार्थं विष्णुत्वमुपजग्मिवान् प्राप्तवान् । रक्षां विधास्यन्भूतानामिति च पाठः । यद्वा सनातनात्तस्मात् वासुदेवविग्रहात् । अदित्यां विष्णुत्वमुपजग्मिवानित्यर्थः । परवासुदेवस्त्वं प्रथमं ब्रह्मरुद्रमध्ये आदिविष्णुतयावतीर्णो -सीत्यर्थः ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -326,6 +404,16 @@ _________________
 
 “‘Born in Aditi as a valiant son (_adityāṃ vīryavān putraḥ_), enhancer of the prowess of your brothers (_bhrātṝṇāṃ vīrya-vardhanaḥ_), whenever crises arise (_samutpanneṣu kṛtyeṣu_), you stand ready for their aid (_teṣāṃ sāhyāya kalpase_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततोऽदित्यां वीर्यवान्दिव्यज्ञानक्रियालक्षणवीर्यवान्पुत्रोऽभूस्त्वं भ्रातॄणामादितिपुत्रेन्द्रादीनां वीर्यवर्धन उपेन्द्राख्योऽभूः । स च तत्तत्कृत्यकाले तेषां साहाय कल्पसे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ तस्मादुपेन्द्रावतारमाह-अदित्यामिति ॥ भ्रातॄणां इन्द्रादीनां । वीर्यवर्धनः सन् लोकस्य कृत्येषु रक्षणकार्येषूत्पन्नेषु साह्याय तत्संपादनयोग्यत्वाय । कल्पसे ततोलोकसंरक्षणार्थमुपेन्द्रोऽभूरित्यर्थः ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -359,6 +447,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘That very you, when creatures were being terrorized (_vitrāsyamānāsu prajāsu_), O foremost of the worlds (_jagatāṃ vara_), desiring the slaughter of Rāvaṇa (_rāvaṇasya vadhākāṅkṣī_), set your mind upon mortals (_mānuṣeṣu mano ’dadhāḥ_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतः स त्वं सकलप्रजारक्षणासाधारणकृत्य उपेन्द्रः सांप्रतं रावणेन प्रजासूज्जास्यमानासु हिंस्यमानासु हे जगतोवर जगच्छ्रेष्ठ, स्वयमेव सर्वलोकानुग्रहाय रावणस्य वधाकाङ्क्षी भूत्वा दशवर्षसहस्राणि दशवर्षशतानि च वासस्य नियमं परिच्छेदं पुरात्मना स्वयमेव कृत्वा मानुषेषु मानुषभावेषु मनोऽदधाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं महाविष्णुरूपादुपेन्द्रावतारमुक्त्वा पुरस्ताद्रामावतारमाह- स त्वमिति ॥ हे जगतां वर प्रजासु वित्रास्यमानासु सतीषु रावणस्य वधाकाङ्क्षी सन् । स त्वमुज्जास्यमानासु प्रजासु जगतो वरेति च पाठः । आत्मना स्वातंत्र्येण स्वयमेव । पुरा दश वर्षसहस्राणि दश वर्षशतानि च वासस्य नियतिं वासस्य नियमं । कृत्वा । वासस्य नियममिति च पाठः । मानुषेषु मनोधा इति श्लोकद्वयमेकान्वयम् ॥ ११-१२ ॥
 </details>
 </details>
 
@@ -430,6 +528,16 @@ Declaring that Rāma’s self-appointed term of eleven thousand years among mort
 
 “‘You, that mind-born son (_manomayaḥ putraḥ_), have now fulfilled your lifespan here among mortals (_pūrṇāyur mānuṣeṣv iha_); this is the time for you, O best of men (_kālo ’yaṃ te naraśreṣṭha_), to draw near [to us] (_samīpam upavartitum_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स त्वं मानुषेषु मनोमयः स्वसंकल्पमयः स्वसंकल्पादेव कस्यचित्पुत्रो जातः स च तत्र पूर्णायुः । त्वत्संकल्पितायुषः पूर्णत्वमित्यर्थः । यद्वा श्रीमदादिगुरोस्तुरीयब्रह्मणः ऽयस्य भासा सर्वमिदं विभातिऽ इत्यादिश्रुतिसिद्धस्य संकल्पमयो ज्येष्ठपुत्रो हिरण्यगर्भः कार्यब्रह्मरूपस्तदभिन्नस्त्वद्भूतब्रह्मण्यनावृतज्ञानः स्वसंकल्पादेव मानुषेष्वपि कस्यचित्पुत्रस्तत्रापि पूर्णायुर्जातः । यदेवमतः, हे नरवरश्रेष्ठ, अयं कालस्ते समीपमुपगत्योपवर्तितुं विज्ञापयितुं प्रेषित इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स त्वमुपेन्द्रो भूत्वा यतमानस्त्वं मनोमयः पुत्रः इच्छाकृतदशरथपुत्रभावः । स त्वं पूर्णायुरसि संकल्पितकालस्य निवृत्तत्वादिति भावः । अतो मत्समीपमुपवर्तितुं प्राप्तुमयं कालः समयः॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -472,6 +580,20 @@ _________________
 
 **15:** “‘Or if your desire is to attain the world of the gods (_atha vā vijigīṣā te suralokāya_), O Rāghava, let the deities, having Viṣṇu as their protector (_sanāthā viṣṇunā devāḥ_), become freed from all feverish care (_bhavantu vigata-jvarāḥ_)!’”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्मत्कृत्यमेतावत् । अतःपरं त्वं स्वतन्त्रत्वाद्यदि भूयोऽपि प्रजा उपासितुमिह स्थित्वा रक्षितुमिच्छसि तदा हे वीर राम, वस ।
+
+अथवाथ चेत्स्वकृतनियममङ्गीकृत्य सुरलोकाय विजिगीषा सुरलोकं पालयितुं यदीच्छा तदोपेन्द्ररूपेण विष्णुना देवाः सनाथा विगतज्वरा भवन्त्वित्येवं पितामह आहेत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपासितुं रक्षितुं । तव स्वतन्त्रत्वादिति भावः ॥ १४ ॥
+
+भूलोकं विहाय स्वर्गलोकाय विजिगीषा चेत्तदा विष्णुना पुनर्विष्णुत्वं प्राप्तेन त्वया देवाः सनाथाः सन्तो विगतज्वराः भवन्तु । भवदागमनमेव समस्तदेवसुखकरं स्यादिति भावः ॥ १५ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -511,6 +633,16 @@ Smiling with joy at Brahmā’s wondrous message, Rāma affirms that his incarna
 
 Having heard the words spoken by the Grandfather (_pitāmahenoktaṃ vākyam_) and delivered by Time (_kāla-samīritam_), Rāghava smiled (_prahasan_) and spoke these words to the All-Destroyer (_sarva-saṃhāram abravīt_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कालसमीरितं दूतरूपकालोक्तम् । प्रहसन्निति । अहमेव स्वकृतमर्यादां न त्यक्ष्यामि । वृथायं संभ्रमः पितामहस्येति हासः । सर्वसंहारं कालम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रहसन्निति । स्वयमेवोद्युक्तस्य पितामहोक्त्या प्रहासः । सर्वसंहारं रुद्रम् ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -542,6 +674,16 @@ Having heard the words spoken by the Grandfather (_pitāmahenoktaṃ vākyam_) a
 
 “Upon hearing the exceedingly wondrous words of the God of gods (_devadevasya vākyaṃ paramam adbhutam_), great joy has indeed arisen in me (_prītir hi mahatī jātā_), born of your arrival (_tavāgamana-sambhavā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवदेवस्य सर्वदेवोपास्यस्य । परममद्भुतं परमं मदभिप्रायप्रकाशकत्वात् । वाक्यं श्रुत्वा महती प्रीतिर्जाता । तवागमनसंभवा च महती प्रीतिर्जाता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तवागमनसंभवा प्रीतिर्महती जायत इति योज्यम् ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -572,6 +714,18 @@ Having heard the words spoken by the Grandfather (_pitāmahenoktaṃ vākyam_) a
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For the sake of the purpose of all three worlds (_trayāṇām api lokānāṃ kāryārtham_) is my manifestation (_mama sambhavaḥ_); blessings be upon you (_bhadraṃ te ’stu_)—I shall go to the very place whence I came (_gamiṣyāmi yata evāham āgataḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं संदेशानुमोदनं कृत्वा प्रतिसंदेशमाह-त्रयाणामिति । त्रयाणां भूर्भुवः स्वर्लोकानां कार्यार्थं प्रयोजनार्थं मम स्वेच्छामूलः संभव इति मयाप्यवगम्यते । यद्वा तत्तद्वेषधार्यपि तटस्तत्तद्वेषानुरूपं व्यवहरन्न-
+
+मुत्पाद्य प्राजापत्यं सृष्टिरूपं कर्म मयि त्वया निवेशितमित्यन्वर्थं मे प्रजापतिरिति नाम ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं पितामहसन्देशं श्रुत्वा प्रतिसन्देशमाह-त्रयाणामित्यादि ॥ यत एवाहमागतः तदेव स्थानं गमिष्यामि ॥ १८ ॥
 </details>
 </details>
 
@@ -616,6 +770,16 @@ Having heard the words spoken by the Grandfather (_pitāmahenoktaṃ vākyam_) a
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “You have indeed arrived in exact accord with what was in my heart (_hṛdgato hy asi samprāptaḥ_), nor have I any hesitation therein (_na me tatra vicāraṇā_); for by me, in all undertakings of the gods who abide in my sway (_sarva-kṛtyeṣu devānāṃ vaśavartinām_), a firm stand must be taken (_sthātavyam_), O All-Destroyer, just as the Grandfather has spoken (_yathā hy āha pitāmahaḥ_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्य उत्तरकाण्डे चतुरधिकशततमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हृद्गतो मम संप्राप्तः । मम हृदि यद्वर्तते तदेव पितामहेन प्रेषितमित्यर्थः । अत्र गमने विषये मे विचारणा नास्ति । ब्रह्मयाच्ञयैव ममात्रावतरणमित्याह-मया हीति । देवानां वशवर्तिना भक्तपरतन्त्रेण मया पितामहो देवेष्वन्यतमः यथाह तथा मया सर्वकृत्येषु स्थितिगमनादिषु स्थातव्यं । तन्नातिक्रमणीयमित्यर्थः । अनेन ब्रह्मणः सृज्यत्वकथनात्परतत्त्वशङ्का निवृत्ता ॥ १९ ॥
 </details>
 </details>
 

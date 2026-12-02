@@ -50,6 +50,11 @@ Smiling as he confirms Lakṣmaṇa’s account of the Aśvamedha’s power, Rā
 
 Hearing those words spoken by Lakṣmaṇa (_tac chrutvā lakṣmaṇenoktaṃ vākyam_), the eloquent, greatly resplendent Rāghava smiled and spoke in reply (_pratyuvāca mahātejāḥ prahasan rāghavo vacaḥ_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अश्वमेधवैभवं स्वयमपि जानामीति प्रहासः ॥ १-२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -84,6 +89,11 @@ _________________
 
 “It is just so, O foremost of men, exactly as you declare, O Lakṣmaṇa (_evam eva nara-śreṣṭha yathā vadasi lakṣmaṇa_), both the slaying of Vṛtra in full and the fruit of the horse sacrifice (_vṛtra-ghātam aśeṣeṇa vājimedha-phalaṃ ca yat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वृत्रघातं वाजिमेधफलं च यद्यथा वदसि तदेवमेवेत्यन्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -114,6 +124,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Indeed, it is heard, O gentle one, that of old the Prajāpati Kardama had a glorious, magnanimous son (_kardamasya prajāpateḥ | putro ... śrīmān ... mahāśayāḥ_) named Ila, the lord of Bāhlī (_bāhlīśvaraḥ ... ilo nāma_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ स्वस्य परिपूर्णाश्वमेधज्ञातृत्वज्ञापनायाह—श्रूयते इति । बाह्लीर्देशविशेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ वृषध्वजप्रियं विष्ण्वाराधनरूपं हयमेधं श्लाघयितुं राम उपक्रमते – श्रूयत इत्यादि । बाह्विर्देशविशेषः ॥ ३-४ ॥
 </details>
 </details>
 
@@ -182,6 +202,18 @@ _________________
 **5:** “By the exceedingly noble gods and by wealthy daityas (_suraiś ca paramodārair daiteyaiś ca mahādhanaiḥ_), and by exceedingly great-souled nāgas, rākṣasas, gandharvas, and yakṣas (_nāga-rākṣasa-gandharvair yakṣaiś ca sumahātmabhiḥ_)—
 
 **6:** “—he was perpetually honored out of fear, O gentle delight of the Raghus (_pūjyate nityaśaḥ saumya bhayārtai raghunandana_), and all the three worlds stood in dread of that great-souled monarch when angered (_abibhyaṃś ca trayo lokāḥ saroṣasya mahātmanaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भयार्तत्वं कुतस्तत्राह—अबिभ्यन्निति । अबिभयुरित्यर्थः । तत्र हेतुः—सरोषस्येति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भयार्तैरिति विशेषणं दैतेयादीनाम् ॥ ५ ॥
+
+भयहेतुश्च तद्रोष इत्याह – अबिभ्यन्निति । बिभियुरित्यर्थः ॥ ६-९ ॥
 </details>
 </details>
 
@@ -287,6 +319,11 @@ _________________
 
 “In the forest the king slew deer by the hundreds of thousands (_prajaghne ca nṛpo ’raṇye mṛgāñ chata-sahasraśaḥ_), yet even after slaying them no satiation came to that great-souled king (_hatvaiva tṛptir nābhūc ca rājñas tasya mahātmanaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हृत्वैव । हत्वापीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -317,6 +354,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “While tens of thousands of diverse deer were being slain by that great-souled king (_nānā-mṛgāṇām ayutaṃ vadhyamānaṃ mahātmanā_), he drew near to that region where Mahāsena [Skanda] was born (_yatra jāto māhāsenas taṃ deśam upacakrame_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अयुतमयुतसंख्याकम् । वध्यमानमभूदिति शेषः । अथ यत्र महासेनः स्कन्दो जातस्तं देशमुपचक्रमे जगाम ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अयुतं अयुतसंख्याकं । वध्यमानमभूदिति शेषः । यत्र जात इत्यादि । महासेनः स्कन्दः ॥ १०-१२ ॥
 </details>
 </details>
 
@@ -380,6 +427,11 @@ _________________
 
 “Having transformed himself into female form, the bull-bannered Lord of Umā (_kṛtvā strī-rūpam ātmānam umeśo gopati-dhvajaḥ_), wishing to please the Goddess, dwelt there beside that mountain cascade (_devyāḥ priya-cikīrṣuḥ saṃs tasmin parvata-nirjhare_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गोपतिध्वजो वृषभध्वज आत्मानं स्त्रीरूपं कृत्वा । तत्र पर्वते तिष्ठतीति शेषः । किमर्थमेवं तत्राह-देव्याः प्रियं चिकीर्षुरिति ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -419,6 +471,16 @@ Within that enchanted grove, every male creature, tree, and object becomes femin
 
 “Whatever living creatures in that forest tract bore male designation (_sattvāḥ puruṣa-vādinaḥ_), and trees bearing masculine names—all of them became feminine beings at that time (_vṛkṣāḥ puruṣa-nāmānas te ’bhavan strī-janās tadā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुरुषवादिनः पुरुष इति वादो व्यपदेशो येषां ते । पुंलिङ्गवत्त्वेन शब्दवाच्या ये पदार्थाः सन्ति, यच्चान्यत्किंचन नपुं-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुरुष इति वादो व्यपदेशो येषामिति पुरुषवादिनः । पुल्लिङ्गशब्दवाच्या ये पदार्थाः सन्ति ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -452,6 +514,11 @@ Within that enchanted grove, every male creature, tree, and object becomes femin
 
 “And whatever else existed there, all of it came to bear feminine designation (_yac ca kiñcana tat sarvaṃ nārī-sañjñaṃ babhūva ha_). In the very midst of this, that king Ila, son of Kardama (_etasminn antare rājā sa ilaḥ kardamātmajaḥ_), slaughtering thousands of deer, entered that region (_nighnan mṛga-sahasrāṇi taṃ deśam upacakrame_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्यच्च यच्च किंचन नपुंसकलिङ्गवाच्यमस्ति तत्सर्वं नारीसंज्ञं स्त्रीलिङ्गशब्दवाच्यतार्हं स्त्रीवेषं बभूव ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -482,6 +549,11 @@ Within that enchanted grove, every male creature, tree, and object becomes femin
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Beholding everything turned female—wild beasts, deer, and birds alike (_dṛṣṭvā strīkṛtaṃ sarvaṃ sa-vyāla-mṛga-pakṣakam_)—and seeing himself as well, along with his followers, transformed into a woman, O delight of the Raghus (_ātmanaṃ strīkṛtaṃ caiva sānugaṃ raghunandana_),
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आत्मानं च स्त्रीकृतम् ॥ १५ ॥
 </details>
 </details>
 
@@ -514,6 +586,11 @@ Within that enchanted grove, every male creature, tree, and object becomes femin
 
 “—mighty grief came over him upon seeing himself reduced to such a state (_tasya duḥkhaṃ mahac cāsīd dṛṣṭvā ’ ’tmānaṃ tathāgatam_), and recognizing it to be the deed of Umā’s Lord, he fell into terror (_umā-pateś ca tat-karma jñātvā trāsam upāgamat_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तथागतं तथावस्थां प्राप्तमात्मानं दृष्ट्वा तच्चात्मनस्तथाप्राप्तिरूपं कर्म तदिच्छावशात्प्राप्तं ज्ञात्वा त्रासमुपागमत् ॥ १६-१८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -544,6 +621,14 @@ Within that enchanted grove, every male creature, tree, and object becomes femin
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Then that king, together with his retainers, army, and mounts (_rājā sabhṛtya-bala-vāhanaḥ_), went for refuge to the great-souled, blue-throated God with matted locks (_devaṃ mahātmānaṃ śitikaṇṭhaṃ kapardinam | jagāma śaraṇam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धिक्कारादि कुर्वन्ति, लोहितादिस्रावं कुर्वन्ति, कैमुतिकन्यायेनैव ये प्राणवियोगं कुर्वन्ति तांश्चतुर्थेन भागेन संश्रयिष्ये । ऽयो लोहितं करद्यावतः प्रस्कन्नं पांसून्संगृह्णात् । तावत्संवत्सरं पितृलोकं न प्रजानात् । तस्माद्ब्राह्मणाय नापगुर्येन्न निहन्यान्न लोहितं कुर्यात्ऽ इति श्रुतेः ।  
+१८ ॥ यज्ञं विष्णुम् ।  
+२१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे षडशीतितमः सर्गः ।  
+८६ ॥ अथ रामोऽपीलोपाख्यानेनाश्वमेधस्य राज्ञामशेषानर्थनिवृत्तिपूर्वकपरमेष्टसाधनत्वं दर्शयति—तदिति । अश्वमेधमाहात्म्यमजानानं प्रतीव लक्ष्मणस्तद्वैभवमुक्तवानिति भावेन हासः ।
 </details>
 </details>
 
@@ -615,6 +700,11 @@ Bidding Ila choose any boon save manhood, Śiva refuses his one desire; declinin
 
 “‘Arise, arise, O royal sage, mighty son of Kardama (_uttiṣṭhottiṣṭha rājarṣe kārdameya mahābala_)! Except for manhood, O gentle keeper of vows, choose any boon you wish (_puruṣatvam ṛte saumya varaṃ varaya suvrata_)!’
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कार्दमेयेति शुभ्रादित्वाड्ढक् । पुरुषत्वं ऋते पुरुषत्वं विना ॥ १९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -645,6 +735,11 @@ Bidding Ila choose any boon save manhood, Śiva refuses his one desire; declinin
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Then that king, stricken with sorrow and refused by the great-souled Lord (_sa rājā duḥkhārtaḥ pratyākhyāto mahātmanā_), now turned into a woman, accepted no other boon from the foremost of gods (_na ca jagrāha strībhūto varam anyaṃ surottamāt_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न च जग्राह स्त्रीभूत इति । गुरुवैषम्यमार्षं । अन्यद्वरं पुंस्त्ववरणव्यतिरिक्तं वरं न जग्राह ॥ २०-२१ ॥
 </details>
 </details>
 
@@ -687,6 +782,11 @@ _________________
 **21:** “Thereupon, overwhelmed with mighty grief, the king bowed down before the Goddess Umā (_śokena mahatā śailarāja-sutāṃ nṛpaḥ | praṇipatya hy umāṃ devīm_), daughter of the Mountain King, with his whole inner self (_sarveṇaivāntarātmanā_):
 
 **22:** “‘O Sovereign of boons, O Giver of boons, you are the radiant Lady of all the worlds (_īśe varāṇāṃ varade lokānām asi bhāminī_); O Goddess of unfailing gaze, grace me with a gentle look (_amogha-darśane devī bhaja saumyena cakṣuṣā_)!’
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सौम्येन चक्षुषा अनुग्रहचक्षुषा । मां भज अनुगृहाण ॥ २२-२३ ॥
 </details>
 </details>
 
@@ -750,6 +850,11 @@ _________________
 
 “‘Of a boon the God is the grantor of one half, and of the other half of your boon I am the grantor (_ardhasya devo varado varārdhasya tava hy aham_); therefore accept from me half of womanhood and manhood, as much as you desire (_tasmād ardhaṃ gṛhāṇa tvaṃ strī-puṃsor yāvad icchasi_)!’”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्त्रीपुंसोरर्धस्य । समासाजन्तनिपाताभाव आर्षः । पुरुषत्वप्राप्तिरूपे वरे अर्धस्य देवो वरदो दाता । अर्धस्यैवाहं दात्री । अस्मात्त्वं मत्तोर्धं गृहाण । यावदिच्छसि यदिच्छसि ॥ २४-२५ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -794,6 +899,13 @@ Overjoyed by Umā’s offer, Ila asks to alternate monthly between womanhood and
 **25:** “Hearing that exceedingly wondrous, unsurpassed boon from the Goddess (_tad adbhutataraṃ śrutvā devyā varam anuttamam_), the king, gladdened at heart, then spoke these words (_samprahṛṣṭa-manā bhūtvā rājā vākyam athābravīt_):
 
 **26:** “‘If you are gracious toward me, O Goddess matchless in beauty upon earth (_yadi devi prasannā me rūpeṇāpratimā bhuvi_), then having lived as a woman for one month, may I become a man again for a month (_māsaṃ strītvam upāsitvā māsaṃ syāṃ puruṣaḥ punaḥ_)!’
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपासित्वा प्राप्य ॥ २६-२७ ॥
+
+अनुग्रहान्तरमाह-राजन्नित्यादि ॥ २८ ॥
 </details>
 </details>
 
@@ -873,6 +985,11 @@ Overjoyed by Umā’s offer, Ila asks to alternate monthly between womanhood and
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Thus that king, son of Kardama, having been a man for one month (_evaṃ sa rājā puruṣo māsaṃ bhūtvātha kārdamiḥ_), became for one month the woman Ilā, loveliest in all the three worlds (_trailokya-sundarī nārī māsam ekam ilā ’bhavat_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कार्दभिः । अत इचञ् ॥ २९ ॥
 </details>
 </details>
 

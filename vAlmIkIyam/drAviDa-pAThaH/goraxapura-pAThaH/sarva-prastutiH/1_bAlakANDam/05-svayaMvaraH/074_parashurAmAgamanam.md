@@ -31,6 +31,20 @@ At daybreak Sage Viśvāmitra takes leave of both monarchs and departs for the n
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Then when the right had passed away, the mighty Muni Viśvāmitra, having greeted the monarchs, yet out for the Northern mountains.
+</details>
+
+<details><summary>Griffith</summary>
+
+Soon as the night had reached its close 
+The hermit Vis'vámitra rose;
+
+To both the kings he bade adieu 
+And to the northern hill withdrew.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथ रात्र्यां व्यतीतायां विश्वामित्रो महामुनिः ।  
@@ -88,6 +102,24 @@ Then, when the night had passed away, the great sage Viśvāmitra took formal le
 
 Taking leave (_āpṛṣṭvā_ = _āpṛcchya_) of Daśaratha and Janaka at dawn, Viśvāmitra retires to the northern mountain—glossed by **Tilaka** as the Himālayan range bordering his beloved Kauśikī river (_kauśikītaṭāvacchinnam_) and by **Govindarāja** as his Himālayan hermitage (_svāvāsaṃ himavantam_). In v. 2, **Tilaka** glosses _jagāma_ inchoatively as “prepared to depart” (_gantum_), setting the stage for Janaka’s farewell gifts.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथायोध्याप्रस्थाने मध्येमार्गं जामदग्न्यागमनं चतुःसप्ततितमे--अथ  
+रात्र्यामित्यादि । आपृष्ट्वा आपृच्छ्य उत्तरपर्वतं स्वावासं हिमवन्तम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथेति । तौ राजानौ दशरथजनकौ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपकार्यागमनानन्तरकालिकं वृत्तमाह अथेति । अथ उपकार्यागमनानन्तरं रात्र्यां  
+व्यतीतायां सत्यां महामुनिर्विश्वामित्रः राजानौ तौ दशरथजनकौ आपृष्ट्वा  
+आपृच्छय अनुमतिं गृहीत्वैव उत्तरपर्वतं जगाम । हिरेवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -97,6 +129,17 @@ Taking leave (_āpṛṣṭvā_ = _āpṛcchya_) of Daśaratha and Janaka at daw
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+When Viśvāmitra had gone away, king Daśaratha, greeting Mithilā’s lord, Vaideha, actively prepared for setting out for his own capital.
+</details>
+
+<details><summary>Griffith</summary>
+
+Ayodhyá's lord of high renown 
+Received farewell, and sought his town.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -148,6 +191,22 @@ When Vishvamitra departed that ruler to the delight of people, namely Dasharatha
 
 When Viśvāmitra had departed, King Daśaratha took leave of the Vaideha king, lord of Mithilā (_vaidehaṃ mithilādhipam āpṛṣṭvaiva_), and straightway set out for his own city (_jagāmāśu ... purīm_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जगाम गन्तुमुद्यतोऽभूत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विश्वामित्र इति । आपृष्ट्वा जगामेति क्रियावृत्त्या राजपदावृत्तिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विश्वामित्र इति । विश्वामित्रे गते सति राजातिदीप्त्या उपलक्षितो राजा  
+दशरथः मिथिलाधिपं वैदेहमापृच्छय पुरीमयोध्यामाशु अथ जगाम मङ्गलगमनं चकार
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -159,6 +218,23 @@ When Viśvāmitra had departed, King Daśaratha took leave of the Vaideha king, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then the king of the Viḍehas gave a dower consisting of various things. And Mithilā’s lord gave many hundred thousands of kine, and excellent woollen stuffs, and Koṭis of common cloths; and elephants, and horses, and cars, and footmen, as well as an hundred damsels adorned, endowed with elegance to form goodly waiting-maids.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then as each daughter left her bower 
+King Janak gave a splendid dower,
+
+Bugs, precious silks, a warrior force, 
+Cars, elephants, and foot, and horse,
+
+Divine to see and well arrayed; 
+And many a skilful tiring-maid,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -235,6 +311,56 @@ Then that king Janaka of Mithila, the one from Videha lineage, gave innumerable
 
 **Tilaka** defines _kanyādhanam_ as _yautaka_—the bridal dowry gifted to a daughter at marriage (_vivāhakāle kanyāyai deyaṃ dhanaṃ yautakākhyam_). Both **Śiromaṇi** and **Govindarāja** carry over _śatasahasrāṇi_ to _kambalānām_ (“hundreds of thousands of fine blankets from Nepāl and elsewhere,” _nepālādibhavānām_, **Tilaka**), while _hastyaśvarathapādātam_ takes singular _samāhāradvandva_ inflection as a fourfold army division (_senāṅgatvād ekavadbhāvaḥ_, **Govindarāja**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कन्याधनं विवाहकाले कन्यायै देयं धनं यौतकाख्यम् । तस्यैव प्रपञ्चो गवामित्यादि ।
+
+मुख्यानां कम्बलानां नेपालादिभवानां कम्बलानां बहूनीति संबन्धः । क्षौमान्बहूनिति विपरिणामः । कोट्यम्बराणि कोटिसंख्यानि सामान्यवासांसि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कन्याधनमेव विवृणोति--गवामित्यादि । कम्बलानामित्यत्रापि  
+शतसहस्राणीत्यनुषज्यते । क्षौमकोट्यम्बराणि क्षौमाश्च कोट्यम्बराणि चेति  
+द्वन्द्वः । क्षौमानामपि बहुत्वमर्थसिद्धम्, क्षौमरूपकोट्यम्बराणीति वा,  
+कोट्यम्बराणि उत्कृष्ट वस्त्राणीति वा
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गवामिति । कम्बलानामित्यत्र शतसहस्राणीति पूर्वेण सम्बन्धः । क्षौमान् पट्टवस्त्राणि ददाविति पूर्वेणान्वयः । कोटीति भिन्नं पदम्, सङ्ख्यावाचि । नपुंसकत्वमार्षम् । कोटिक्षौमान् कोट्यम्बराणीति कोटिशब्दस्योभयत्रान्वयः
+
+हस्त्यश्वरथपादातमिति । "प्राणितूर्यसेनाङ्गानाम्" इत्येकवद्भावः । दिव्यरूपम् अद्भुतरूपम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथ राजप्रस्थानानन्तरं बहु अत्यधिकं कन्याधनं  
+कन्याविवाहोचितदेयद्रव्यादि विदेहानां राजा जनको ददौ । तदेव विशदयन्नाह  
+पृथिवीपतिर्जनकः बहूनि गवां शतसहस्राणि मुख्यानां च बहूनि शतसहस्राणि ददौ  
+क्षौमकोट्यम्बराणि च ददौ स्वलङ्कृतं दिव्यरूपं बहु हस्त्यश्वरथपादातं च ददौ  
+। वचनविपरिणामेन बहुशब्दो ऽत्राप्यनुकृष्यते । श्लोकद्वयमेकान्वयि ॥  
+१।७४।३,४ ॥
+
+ददाविति । तासां ताभ्यः स्वकन्याभ्यः अनुत्तमं कन्याशतं दासीदासं च ददौ ।  
+हिरण्यादींश्च ददौ । अत्र कर्मणां सम्प्रदानस्य च शेषत्वविवक्षया षष्ठ्यः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ भार्गवगतिहरणरूपश्रीरामदिव्यचरितवर्णनशेषतया भार्गवप्रादुर्भाववर्णनं प्रतिप्रयाणसमये । अथेत्यादि । आपृष्ट्वाआपृच्छ्येति यावत् । उत्तरपर्वतंपूर्वमेवाध्यासिषितकौशिकीप्रदेशीयमिति शेषः ॥ १ ॥
+
+(१ अपृच्छयाथ चङ।ज)
+
+अथ राजा विदेहानां ददौ कन्याधनं बहु ।
+
+गवां शतसहस्राणि बहूनि मिथिलेश्वरः ॥ ३ ॥
+
+कन्याधनं बहु ददावित्यस्यैव प्रपञ्चनम्गवामित्यादि । मुख्यानां कम्बळानांरत्नकम्बळानां बहुनीति योजना । क्षौमान् बहूनिति विपरिणामः । पुंस्यप्यस्ति क्षौमः । कोट्यम्बराणि कोटिसङ्ख्याकानि सामान्यप्रच्छदपटानि ॥ ३ ॥
+
+(२ एतदनन्तरं ऽगच्छन्तं तं तु राजानमन्वगच्छन्नराधिपःऽ । इत्यधिकं ङ।) ॥ १।७४।२,३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -244,6 +370,20 @@ Then that king Janaka of Mithila, the one from Videha lineage, gave innumerable
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And well-pleased the king gave as a noble dower gold and silver and pearls and coral.
+</details>
+
+<details><summary>Griffith</summary>
+
+And many a young and trusty slave 
+The father of the ladies gave.
+
+Silver and coral, gold and pearls 
+He gave to his beloved girls.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -299,6 +439,25 @@ He gave to those princesses a hundred peerless high-born maidens as companions a
 
 **Tilaka** explains that Janaka gave a hundred maidens as companions to each of the four brides (_sakhītvena tāsāṃ rājakumārīṇāṃ pratyekam_). Distinguishing _hiraṇya_ (“silver,” _rajatam_) from _suvarṇa_ (“gold,” _hema_), **Tilaka** and **Govindarāja** supply _koṭi_ or _śatam_ to govern the partitive genitives.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कन्याशतं सखीत्वेन । तासां राजकुमारीणाम् । प्रत्येकमिति शेषः । दासीदासमिति गवाश्वादित्वादेकत्वम् । हिरण्यं रजतम् । सुवर्णं हेम । षष्ठ्यन्तानां कोटिपदाध्याहारेणान्वयः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+हिरण्यस्येत्यादि । सुवर्णस्य शोभनवर्णस्य, अत्र षष्ठ्यन्तानां पूर्वपठितकोटिशब्देनान्वयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हस्तीत्यादि । सेनाङ्गत्वादेकत्वम् । तासामिति । राजकुमारीणामित्यर्थः । कन्याशतदानं अन्तरङ्गपाकादिव्यवहाराय । दासीदासदानं जलाहरणावहननादिबाह्यव्यापाराय । गवाश्वादित्वादेकत्वम् ॥ ४ ॥
+
+(३ क्षौमकोट्यम्बराणिङ।ज)
+
+( कोट्यम्बराणिउत्कृष्टवस्त्राणि वागो)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -319,6 +478,26 @@ Having bestowed the dowry and bid farewell to Daśaratha, Janaka re-enters Mithi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having given divers kinds of articles, that king, the lord of Mithilā, bidding adieu to the monarch (Daśaratha), re-entered his own capital. And the master of Ayodhyā accompanied with his high-souled sons, and headed by the saints in a body, started on the journey, followed by his own army.
+</details>
+
+<details><summary>Griffith</summary>
+
+These precious gifts the king bestowed 
+And sped his guest upon his road.
+
+The lord of Mithilá's sweet town 
+Rode to his court and lighted down.
+
+Ayodhyá's monarch, glad and gay, 
+Led by the seers pursued his way
+
+With his dear sons of lofty mind: 
+The royal army marched behind.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -412,6 +591,33 @@ Even the king Dasharatha, the sovereign of Ayodhya proceeded with his noble-soul
 
 Having accompanied Daśaratha a short distance and taken formal leave of him (_pārthivaṃ daśaratham_, **Tilaka**), Janaka re-enters Mithilā. Placing Vasiṣṭha and the sages at the head of his column, Daśaratha marches toward Ayodhyā with his fourfold army (_caturaṅgaiḥ_) and retinue of attendants (_kiṅkaraiḥ_, **Tilaka** and **Govindarāja**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पार्थिवं दशरथम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हस्तीत्यादिसेनाङ्गत्वादेकवद्भावः । कन्यापिता जनकः ।  
+गवाश्वादित्वाद्दासीदासमित्येकवद्भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ददाविति । परमसंहृष्टः जनकः अनुत्तमं परमोत्कृष्टं कन्याधनं ददौ । अर्धं  
+पृथक् । दानौत्तरकालिकं मिथिलाधिपवृत्तमाह दत्त्वेति । मिथिलेश्वरो राजा  
+जनकः बहुविधमनेकप्रकारकं द्रव्यादि दत्त्वा पार्थिवं दशरथं समनुज्ञाप्य  
+स्वनिलयं मिथिलाम् प्रविवेश
+
+राजेति । सबलानुगः बलानुगसहितः अयोध्याधिपतिः राजापि सर्वान् ऋषीन्  
+पुरस्कृत्य महात्मभिः पुत्रैः सह जगाम स्वपुरमिति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हिरण्यमिति रजतं । पूर्वमेव (३०३ पुटे) तथा प्रतिपादितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -422,6 +628,25 @@ Having accompanied Daśaratha a short distance and taken formal leave of him (_p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+As that tiger-like one was on his way, in company with Rāghava and the saints, the fowls began to utter frightful cries all around, and the beasts on earth to stream in a Southern direction.
+
+Beholding them, that tiger-like monarch asked Vasiṣṭha, saying, Those birds of fierce aspects emit frightful cries and beasts stream in a Southerly direction. What is this?
+</details>
+
+<details><summary>Griffith</summary>
+
+As on he fared the voice he heard 
+Around of many a dismal bird,
+
+And every beast in wild affright 
+Began to hurry to the right.
+
+The monarch to Vas'ishtha cried: 
+'What strange misfortune will betide?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -494,6 +719,45 @@ Also thus, all of the earth bound animals are going his leftward, and on seeing
 
 All three commentators highlight the striking juxtaposition in v. 9: birds such as crows (_karaṭādayaḥ_, **Tilaka**; _vāyasādayaḥ_, **Govindarāja**) utter harsh, ominous cries overhead, while terrestrial deer pass clockwise (_pradakṣiṇam_) on the ground. **Tilaka** notes that the bird-cries portend an initial peril while the clockwise deer portend subsequent good fortune (_pakṣiṇāṃ ghoravyāharaṇam ādau durnimittaṃ tato mṛgapradakṣiṇagamanaṃ sunimittam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बलैश्चतुरङ्गैरनुगैः किंकरैश्च सहितस्तथा गच्छन्तम् । दशरथमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नरव्याघ्रं प्रतीति शेषः । घोरा इत्यनेनाशुभसूचकत्वमुक्तम् । पक्षिणः  
+वायसादयः । प्रदक्षिणमिति शुभसूचनम् । अन्तरिक्षे अशुभसूचनम्, भूमौ  
+शुभसूचनमित्यर्थस्य द्योतनार्थं भौमा इति पदम् ॥ १।७४।१०,११ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गच्छन्तं प्रतीति शेषः । पक्षिणां घोरवाग्व्याहरणमशुभसूचकम् । भौमा इति मृगप्रदक्षिणगमनं शुभसूचकम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गच्छन्तमिति । सर्षिसङ्घं सराघवं रामसहितं गच्छन्तं नरव्याघ्रं तं दशरथं  
+ततस्ततः एव घोराः क्रूराः पक्षिणो वाचः घोरवचनानि व्याहरन्ति भौमाः सर्वे  
+मृगा अपि प्रदक्षिणमेव गच्छन्ति स्म । चशब्दो ऽप्यर्थे तुशब्द एवार्थे  
+सार्धश्लोक एकान्वयी ॥ १।७४।८,९ ॥
+
+तानिति । राजशार्दूलो राजश्रेष्ठो दशरथः तान् घोरशब्दकर्तृ़न् पक्षिणः  
+प्रदक्षिणकर्तृ़न् मृगांश्च दृष्ट्वा वशिष्ठं पर्यपृच्छत । प्रश्नाकारं  
+वदन्नाह असौम्या घोराः पक्षिणः घोराः मृगाश्च प्रदक्षिणाश्चरन्तीति शेषः ।  
+अपिरेवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गच्छन्तं दशरथं इति शेषः । पक्षिणः करटादयः ॥ ८ ॥
+
+(१ एतदनन्तरं ऽबाहिनीं महतीं कर्षन् कीर्तिमांश्च ययौ तदा । ऽ इत्यधिकंङ)
+
+एवमान्तरिक्षं दुर्निमित्तम् । अथ भौमं मृगप्रदक्षिणगमनं सुनिमित्तम्भौमा इत्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -504,6 +768,31 @@ All three commentators highlight the striking juxtaposition in v. 9: birds such 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+My heart tremble and my mind is not at ease.
+</details>
+
+<details><summary>Griffith</summary>
+
+Why do the beasts in terror fly, 
+And birds of evil omen cry?
+
+What is it shakes my heart with dread? Why is my soul disquieted?'
+
+Soon as he heard, the mighty saint 
+Thus answered Das'aratha's plaint
+
+In sweetest tone: 'Now, Monarch, mark, 
+And learn from me the meaning dark.
+
+The voices of the birds of air 
+Great peril to the host declare:
+
+The moving beasts the dread allay, 
+So drive thy whelming fear away,'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -556,6 +845,40 @@ Beholding those portents, that tiger among kings questioned Vasiṣṭha (_tān 
 
 **Govindarāja** explains that the adjective _bhaumāḥ_ (“terrestrial”) is expressly used to contrast the inauspicious omen in the sky with the auspicious omen on the earth (_antarikṣe aśubhasūcanaṃ bhūmau śubhasūcanam ity arthasya dyotanārthaṃ bhaumā iti padam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पक्षिणः करटादयः । तत्र पक्षिणां घोरव्याहरणमादौ दुर्निमित्तं ततो मृगप्रदक्षिणगमनं सुनिमित्तम् ।
+
+ताञ्छुभाशुभसूचकोत्पातान् । असौम्याः पक्षिणो घोराः । घोरशब्दा इत्यर्थः ।
+
+इदं हृदयकम्पजनकम् । किमिदं दुःखोदर्कं सुखोदर्कं वेति प्रश्नः । अनिश्चयान्मे मनो विषीदति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हृदयमुत्कम्पयितुं शीलमस्येति हृदयोत्कम्पि । इदं किं सुखोदर्कं दुःखोदर्कं  
+वेति मनो विषीदति, शुभाशुभसूचनदर्शनेनोभयत्र निर्णयकारणाभावादिति भावः ॥  
+१।७४।१२,१३ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+असौम्या इति । मनो मम विषीदति विरुद्धशकुनदर्शनादिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+किमिति । हृदयोत्कम्पि हृदयोत्कम्पनकारकमिदं सर्वं किं किमर्थमयमुत्पात इति  
+न विद्म इत्यर्थः । अत एव मम मनो विषीदति । राज्ञ इति । राज्ञः  
+दशरथस्यैतद्वाक्यं श्रुत्वा महानृषिवैशिष्ठः अस्य दृष्टोत्पातस्य यत्फलं  
+तत् श्रूयतामिति मधुरां वाणीमुवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तान्शुभाशुभनिमित्तविशेषान् । हृदयं उत्कंपयितुं शीलमस्येति हृदयोत्कंपि इदं किमिति । दुःखोदर्कं सुखोदर्कं वा भविष्यतीति मे मनो विषीदति । अशक्यनिश्चयादिति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -575,6 +898,17 @@ Sage Vasiṣṭha reassures Daśaratha that although the cries of the birds port
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing the speech of king Daśaratha, that mighty saint spoke sweetly, saying, 'These fowls of the air by their cries presage some dreadful impending evil; but these beasts betoken peace restored. Therefore do you renounce anxiety’
+</details>
+
+<details><summary>Griffith</summary>
+
+As he and Das'aratha spoke 
+A tempest from the welkin broke,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -667,6 +1001,37 @@ _____________
 
 **Tilaka** glosses _divyam_ as “aerial” (_divi khe bhavam_): the cry falling from the birds’ beaks heralds an imminent, terrifying danger (_ghoraṃ bhayam upasthitam āśu vedayati_), whereas **Śiromaṇi** derives _divyam_ from the root _div-_ with the suffix _ṇyat_ (without _guṇa_, by _anityatva_). Yet the clockwise deer signify that this peril will promptly subside (_praśamaṃ sūcayanti_, **Tilaka**, **Govindarāja**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिवि खे भवं दिव्यम् । पक्षिमुखाच्च्युतं वचनम् । घोरं भयमुपस्थितं प्राप्तम् । आशु वेदयतीति शेषः ।
+
+प्रशमयन्ति । प्रशमं सूचयन्तीत्यर्थः । तेषां संवदतामित्यस्य पुर इति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उपस्थितमिति । मृगाः प्रशमयन्तीति पूर्वमशुभसूचकम्, अतो मृगप्रदक्षिणात्तच्छाम्यतीति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह उपेति । दिव्यं स्वप्नतुल्यं पक्षिमुखाच्च्युतं वचनमुपस्थितं  
+समीपं प्राप्तं घोरं भयं बोधयतीति शेषः । दिव्यमिति  
+स्वप्नार्थकदिविधातुप्रकृतिकण्यत्प्रत्ययान्तं  
+सञ्ज्ञापूर्वकविधेरनित्यत्वाद्गुणाभावः । अर्धं पृथक्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+उवाच मधुरां वाणीं श्रूयतामस्य यत्फलम् ।
+
+उपस्थितं भयं घोरं १दिव्यं पक्षिमुखाच्च्युतम् ॥ १२ ॥
+
+दिविखे भवं दिव्यं । तत्पक्षिमुखान् च्युतं वचनं घोरं भयमावेदयतीति शेषः । प्रशमयन्तीति । प्रशमं सूचयन्तीत्यर्थः ॥ १२ ॥
+
+(१ दिव्यपक्षि।ङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -678,6 +1043,23 @@ _____________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+As they were thus conversing, there blew a strong wind; and all the earth began to speak; and the trees to topple down. And a deep gloom enveloped the sun; and no quarter could be discovered. And enveloped in ashes, that host became stupefied.
+</details>
+
+<details><summary>Griffith</summary>
+
+That shook the spacious earth amain 
+And hurled high trees upon the plain.
+
+The sun grew dark with murky cloud, 
+And o'er the skies was cast a shroud,
+
+While o'er the army, faint with dread, 
+A veil of dust and ashes spread.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -753,6 +1135,54 @@ Murkiness enshrouded the sun, thus everyone is unaware of quarters, a sandstorm
 
 Even as they speak (_saṃvadatāṃ saṃvadatsu_, **Govindarāja**), a hurricane shakes the earth and shrouds the army in portents of darkness and ash-like dust (_tamo bhasma cobhayam apy utpātajam_, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तमो भस्म चोभयमप्युत्पातजम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेषां संवदतां तत्र वायुः प्रादुर्बभूव ह ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तेषामिति । उत्पातकथनं संवदताम्
+
+तमसेति । न प्रबभुः न प्रचकाशिरे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्भयमपि द्रुतं विनङ्क्ष्यतीति बोधयन्नाह मृगा इति । एते  
+प्रदक्षिणगमनशीलाः मृगाः प्रशमयन्ति हृदयोत्कम्पि घोरपक्षिरावसूचितभयं  
+निवर्तयन्तीत्यर्थः । अतः अयं कुशकुनदर्शनजनितः सन्तापस्त्यज्यताम् भवतेति  
+शेषः । अर्धं पृथगन्वयि तेषामिति । तत्र मार्गे संवदतां तेषां दशरथादीनां  
+संवदत्मु दशरथादिषु सर्वां पृथिवीं कम्पयन्महाद्रुमान् पातयँश्च वायुः  
+प्रादुर्बभूव ह प्रसिद्धमेतत् । "षष्ठी चानादरे" इत्यनुशासनविहितात्र षष्ठी  
+। अत एव तमसा अन्धकारेण सूर्यः संवृतः अत एव सर्वे जनाः दिशो नावेदिषुः अत  
+एव भस्मना आवृतं सर्वं तद्बलं सम्मूढं कार्याकार्यविवेकरहितमेवासीदिति शेषः  
+। चशब्दो हेत्वर्थकः श्लोकद्वयमेकान्वयि ॥ १।७४।१३,१४ ॥
+
+वसिष्ठ इति । तदा प्रचण्डवायुप्रादुर्भावोत्तरकाले वशिष्ठः अन्ये ऋषयश्च  
+ससुतो राजा च सशङ्का इव आसन् । तत्र तच्छङ्काकाले अन्यत्  
+राजसाहित्यवद्भिन्नं सर्वं तत्रत्यप्रजाजातं विचेतनमास वचनविपरिणामेन  
+आसन्नित्यस्यात्रापि सम्बन्धः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+संवदतांभावलक्षणषष्ठी ॥ १३ ॥
+
+(तेषां संवदतामित्यत्र पुर इति शेषःसि। दशरथादिषु संवदत्सुगो।शि।)
+
+तमो भस्म चोभयमप्युत्पातजम् ॥ १४ ॥
+
+(२ महाद्रुमान्ङ)
+
+(३ सर्वे नावेदिषुर्दिशःङ।ज)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -771,6 +1201,20 @@ While the rest of the army stands stunned in the ash-laden gloom, Daśaratha and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+At that dreadful hour, Vasiṣṭha and the other saints and the king alone retained their senses, all else were deprived of their senses, and the army was enveloped with ashes.
+</details>
+
+<details><summary>Griffith</summary>
+
+King, princes, saints their sense retained, 
+Fear-stupefied the rest remained.
+
+At length, their wits returning, all 
+Beneath the gloom and ashy pall
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -825,6 +1269,40 @@ Then Vashishta and the other sages, the king Dasharatha along with his sons
 
 **Tilaka** glosses _sasaṃjñā iva_ as “retaining partial consciousness” (_īṣatsaṃjñā ity arthaḥ_), while the rest of the host stood utterly stunned. On _jāmadagnyeyam_, **Govindarāja** explains the double patronymic suffix (_yañ_ followed by _ḍhak_ under _Pāṇini_ 4.1.122 _itaś cāniñaḥ_), and also notes the reading _jāmadagnyam_ used figuratively for an immediate son (_anantarāpatye ’pi yañ gotratvāropāt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ससंज्ञा इव । ईषत्संज्ञा इत्यर्थः । अन्यत्तु बलं निःसंज्ञमेव । भस्मच्छन्नेव । अभूदिति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्मिन्निति । सा चमूरिति भस्मच्छन्नेवाभवदिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्मिन्निति । तस्मिन् घोरे तमस्येव भस्मच्छन्ना  
+भस्मोपलक्षितरजोभिराच्छादिता सा चमूः
+
+सेनाजनः राजा दशरथश्च भीमसङ्काशं भयङ्करप्रकाशविशिष्टं जटामण्डलधारिणं  
+राजविमर्दनं क्षत्रियध्वंसकं भार्गवं भृगुगोत्रोत्पन्नं जामदग्नेयं  
+जमदग्निपुत्रं परशुरामं ददर्श । तुश्चार्थे इव एवार्थे सार्धश्लोक एकान्वयी  
+॥ १।७४।१६,१७ ॥
+
+जामदग्नेयस्वरूपं वर्णयन्नाह कैलासमित्यादिभिः । कैलासमिव दुर्धर्षं  
+कैलासदुर्धर्षत्वसदृशदुर्धर्षत्वविशिष्टं कालाग्निमिव दुःसहं तेजोभिरेव  
+ज्वलन्तमत एव पृथग्जनैः तेजोवद्भिन्नप्राणिभिर्दुर्निरीक्ष्यम् । किञ्च  
+जनैः तेजोभिः पृथक् दुर्निरीक्ष्यम् तेजोभ्यो ऽतिरिक्तत्वेन  
+द्रष्टुमशक्यमित्यर्थः । अस्मिन्पक्षे तेजोभिरित्युभयान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ससंज्ञाःइवेति एवार्थे । राजा चैवेति योजना ॥ १५ ॥
+
+(वसिष्ठः, अन्ये ऋषयश्च, राजा च सशङ्का इवासन्--अन्यत्सर्वं विचेतनमासशि। ससंज्ञा इवईषत्संज्ञाः । अन्यत्तु बलं निस्संज्ञमेव ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -838,6 +1316,35 @@ Then Vashishta and the other sages, the king Dasharatha along with his sons
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The king saw that repressor of kings, the descendant of Bhṛgu, Jamadagni’s son, dreadful to behold, wearing a head of matted locks, like to the Kailāsa, had to baffle, resembling the fire at the universal dissolution, difficult to bear, flaming in energy, incapable of being looked at by the unrighteous, with his axe on his shoulder, equipped with a bow like to the lighting, and fierce arrows, looking like Śiva the slayer of Tripura.
+</details>
+
+<details><summary>Griffith</summary>
+
+Saw Jamadagni's son with dread, 
+His long hair twisted round his head,
+
+Who, sprung from Bhrigu, loved to beat 
+The proudest kings beneath his feet.
+
+Firm as Kailása's hill he showed, 
+Fierce as the fire of doom he glowed.
+
+His axe upon his shoulder lay, 
+His bow was ready for the fray,
+
+With thirsty arrows wont to fly 
+Like Lightnings from the angry sky.
+
+A long keen arrow forth he drew, 
+Invincible like those which flew
+
+From S'iva's ever-conquering bow 
+And Tripurá in death laid low.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -915,6 +1422,62 @@ In that catastrophic darkness, that sand-muffled military of king Dasharatha has
 
 **Tilaka** notes that _kailāsam iva_ conveys Paraśurāma’s towering stature (_mahākāratvam_) and _pṛthagjanaiḥ_ means ordinary mortals (_pāmarajanaiḥ_), while **Śiromaṇi** also offers an alternative construction of _tejobhiḥ pṛthag durnirīkṣyam_: so incandescent that his body cannot be distinguished apart from his radiance! Bearing axe, lightning-like bow, and arrow, he resembles Śiva poised to burn Tripura.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भीमसंकाशं भयंकरदर्शनम् ।
+
+कैलासमिवेत्यनेन महाकारत्वम् । दुर्धर्षमशक्यातिक्रमम् । पृथग्जनः पामरजनः ।
+
+प्रभातिशयेन विद्युद्गणोपमम् । धनुरुग्रं शरं
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जामदग्न्यमिति । अनन्तरापत्येति यञ्, गोत्रत्वारोपात् । जामदग्न्येयमिति  
+पाठे-- "इतश्चानिञः" इति बह्वच्त्वेप्यार्षत्वाढ्ढक् । पृथग्जनैः पामरैः  
+विद्युद्गणोपममिति तेजस्वितायां दृष्टान्तः । त्रिपुरघ्नमिति तृन् ।  
+"अमनुष्यकर्तृके च" इति हन्तेष्टक्
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने चतुःसप्ततितमः सर्गः ॥ ७४ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भार्गवमिति । दुर्द्धर्षं परैर्दुरतिक्रमम्
+
+पृथग्जनैः पामरजनैः । प्रतिगृह्येति । राममभ्यभाषतेति इतरानगणयित्वेति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विद्युद्गणोपमं स्कन्धे परशुमासाद्य सन्धार्य धनुः शरमुख्यं च प्रगृह्य  
+त्रिपुरघ्नं शिवमिवावलोक्यमानम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+भस्मच्छन्नेवछन्नैवेति यावत् । भीमसंकाशंभयङ्करदर्शनम् ॥ १६ ॥
+
+(४ सशङ्काज विसंज्ञाङ)
+
+कैलासमिवेति । अनेन महाकारत्वमुक्तं । दुर्धर्षं--अशक्यातिक्रमम् ॥ १७ ॥
+
+(५ हिमसंकाशंङ)
+
+(१ दिव्यपक्षिङ)
+
+स्कन्धे २चासाद्य परशुं धनुर्विद्युद्गणोपमम् ।
+
+प्रगृह्य ३शरमुख्यं च त्रिपुरघ्नं यथा शिवम् ॥ १९ ॥
+
+पृथग्जनःपामरजनः । विद्युद्गणोपमत्वं प्रभातिशयवत्त्वे दृष्टान्तः । त्रिपुरघ्नं यथारुद्रमिव स्थितमित्यर्थः । ऽअमनुष्यकर्तृके चऽ इति हन्तेष्टक् ॥ १९ ॥
+
+(२ चासज्यङ।ज)
+
+(३ शरमुग्रंङ।ज)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -925,6 +1488,23 @@ In that catastrophic darkness, that sand-muffled military of king Dasharatha has
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Beholding him of dreadful appearance like to flaming fire, the Vipras headed by Viśvāmitra, engaged in reciting mantras and offering oblations to the fire, those saints assembled together, began to converse with each other.
+</details>
+
+<details><summary>Griffith</summary>
+
+When his wild form, that struck with awe, 
+Fearful as ravening flame, they saw,
+
+Vas'ishtha and the saints whose care 
+Was sacrifice and muttered prayer,
+
+Drew close together, each to each, 
+And questioned thus with bated speech:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -976,6 +1556,33 @@ Beholding him of terrifying appearance, blazing like a flaming fire (_jvalantam 
 
 How could the sages perform _homa_ while marching on the highway? **Tilaka** records two explanations: either they offered the internal breath-oblation of _prāṇa_ into _apāna_ (_kecit_) or the compound is a standing characteristic epithet (_upalakṣaṇam_); **Govindarāja** concisely glosses _homaḥ mānasaḥ_ (“mental oblation”).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आपृष्ट्वापृच्छ्य । तौ दशरथजनकौ । उत्तरपर्वतं कौशिकीत्तटावच्छिन्नम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्तविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां चतुस्सप्ततित्तमः सर्गः ॥ ७४ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ज्वलन्तं पावकमिव भीमसङ्काशमतिप्रकाशं तं जामदग्नेयं जपहोमपरायणाः  
+वशिष्ठप्रमुखाः सवेर् विप्रा मुनयः दृष्ट्वा सङ्गताः सम्मिलिताः सन्तः मिथः  
+परस्परम् अथो सञ्जजल्पुः मङ्गलहेतुकजल्पनं चक्रुः ।  
+सार्धश्लोकत्रयमेकान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+जपहोमेति । यद्यपि तत्काले न समस्ति मुख्यहोमः, अथापि ऽअपाने जुह्वति प्राणम्ऽ इत्याद्युपदिष्टो गौणः ॥ २० ॥
+
+(४ एतदनन्तरं ऽयथा कृष्णगतिं घोरं युगान्ते प्रोद्यतं तथा । ऽ इत्यधिकम्ङ)
+
+( होमः मानसःगो। जपहोमपरायणत्वमुपलक्षणम् । अतएवाग्रे संजजल्पुरिति सङ्गच्छते । अन्यथा तादृशहोमादिपरायणानां जलासंभवादित्याहुःति। परंतु ऽसंजजल्पुरथो मिथःऽ इत्यत्र अथशब्द स्वारस्यान्न विरोधः । प्रथमं शान्त्यर्थं जपादिकं किञ्चित्कृत्वा ततः संजजल्पुरित्यर्थः ॥ )
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -994,6 +1601,20 @@ Conferring anxiously among themselves, the sages conclude that Paraśurāma’s 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Is this one, enraged because of the slaughter of this sire, intent upon exterminating the Kṣatriyas? Formerly, having slaughtered the Kṣatriyas, he pacified his ire and mental ferment, therefore, the annihilate the Kṣatriya once again can never be his endeavour.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Indignant at his father's fate 
+Will he on warriors vent his hate,
+
+The slayers of his father slay, 
+And sweep the loathed race away?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1057,6 +1678,17 @@ An account of Parashu Rama's elimination of Kshatriya clans is given in
 
 **Tilaka**, **Śiromaṇi**, and **Govindarāja** trace the two stages of the sages’ deliberation (_manaso vimarśe_, **Govindarāja**): in v. 21, remembering how Kārtavīrya’s sons slew Jamadagni, they fear that Paraśurāma (_pitṛvadhāmarṣī_) may again annihilate the Kṣatriyas; in v. 22, they reassure themselves (_vitarke_, **Tilaka**) that since he already avenged his father twenty-one times and his wrath and anguish have subsided (_gatamanyur gatajvaraḥ_), he cannot intend another slaughter of the Kṣatriya race.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कच्चिदिति । यद्यपि पितृवधामर्षी क्षत्रियकृतपितृवधहेतुकामर्षविशिष्ट  
+आसीदिति शेषः । तथापि क्षत्रं क्षत्रियवंशं नोत्सादयिष्यति नाशयिष्यति ।  
+कच्चिच्छब्दो यद्यपीत्यर्थे
+
+तत्र हेतुं वदन्नाह पूर्वमिति । पूर्वं पितृवधानन्तरकाले गतमन्युर्गतज्वरो  
+ऽयमासीदिति शेषः । अतः भूयः क्षत्रस्योत्सादनमस्य न चिकीर्षितं खलु  
+निश्चितमेतत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1066,6 +1698,25 @@ An account of Parashu Rama's elimination of Kshatriya clans is given in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having said this, the saints offered Arghya to Bhṛgu’s son of dreadful appearance; and addressed him in soothing words, saying, ‘O Rāma! O Rāma’.
+</details>
+
+<details><summary>Griffith</summary>
+
+But when of old his fury raged 
+Seas of their blood his wrath assuaged:
+
+So doubtless now he has not planned
+To slay all warriors in the land.'
+
+Then with a gift the saints drew near 
+To Bhrigu's son whose look was fear,
+
+And Ráma! Ráma! soft they cried. The gift he took, no word replied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1120,6 +1771,38 @@ Having spoken thus among themselves and taking up the _arghya_ offering, the sag
 
 Having calmed their fears, Vasiṣṭha and the sages step forward with _arghya_ water and greet the terrifying Bhārgava with the gentle, auspicious address “O Rāma, O Rāma!” (_rāma rāmeti madhuraṃ vākyam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये बालकाण्डे चतुःसप्ततितमः सर्गः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमुक्त्वा परस्परं सम्भाष्य अर्घ्यमादाय ऋषयो वसिष्ठप्रभृतयः राम  
+रामेति मधुरं वाक्यं भीमदर्शनं भार्गवमब्रुवन्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवमुक्त्वा ऽर्ध्यमादाय भार्गवं भीमदर्शनम् ।
+
+ऋषयो राम रामेति वचो मधुरमब्रुवन् ॥ २३ ॥
+
+प्रतिगृह्य तु तां पूजां ऋषिदत्तां प्रतापवान् ।
+
+१ रामं दाशरथिं रामो जामदग्न्यो ऽभ्यभाषत ॥ २४ ॥
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे चतुस्तप्ततितमः सर्गः
+
+--
+
+घोर (२४) मानः सर्गः ॥ २४ ॥
+
+(१ एतदनन्तरं ऽतस्मिंस्तु घोरे जमदग्निसूनुना त्वासादिते राममभि प्रकोपे ॥ दृढं नरेन्द्रस्य बलं महाबलं भयं प्रविष्टं च विषादितं च ॥ इत्यधिकंङ।)
+
+इति श्रीमद्रामायणामृतकतकटीकायां, बालकाण्डे चतुस्सप्ततितमः सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1129,6 +1812,17 @@ Having calmed their fears, Vasiṣṭha and the sages step forward with _arghya_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Accepting that homage rendered to him by the saints, that puissant one, Jamadagni’s son, Rāma, addressed Rāma, the son of Daśaratha.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then Bhrigu's son his silence broke 
+And thus to Ráma Ráma spoke:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1188,6 +1882,13 @@ Accepting that homage offered by the sages (_pratigṛhya tu tāṃ pūjām ṛ�
 **74.24 (Rāma Jāmadagnya Confronts Rāma Dāśarathi)**
 
 Accepting the _arghya_ worship presented by Vasiṣṭha (_ṛṣidattāṃ vasiṣṭhapratisamarpitām_, **Śiromaṇi**)—and disregarding King Daśaratha altogether—Rāma Jāmadagnya turns directly to challenge Rāma Dāśarathi, setting up the dramatic test of the Vaiṣṇava bow in Sarga 75.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रतीति । ऋषिदत्तां वसिष्ठप्रभृतिसमर्पितां तां प्रसिद्धां पूजां  
+प्रतिगृह्यैव प्रतापवान् जामदग्न्यो रामः दाशरथिं राममभ्यभाषत । तुशब्द  
+एवार्थे
 </details>
 </details>
 

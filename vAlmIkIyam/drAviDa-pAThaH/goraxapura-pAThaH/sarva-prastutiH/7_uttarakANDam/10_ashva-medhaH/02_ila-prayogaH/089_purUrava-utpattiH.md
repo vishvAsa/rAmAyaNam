@@ -53,6 +53,11 @@ _________________
 
 Hearing of the origin of the Kimpuruṣas (_śrutvā kimpuruṣotpattim_), Lakṣmaṇa and Bharata then (_lakṣmaṇo bharatas tadā_) both exclaimed to Rāma, lord of men (_ubhau rāmaṃ janeśvaram_): “How wondrous (_āścaryam iti cābrūtām_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किंपुरुषोत्पत्तिं किंपुरुषत्वेन तासां स्त्रीणामुत्पत्तिमित्यर्थः । अब्रूताम् ॥ १-२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -118,6 +123,16 @@ _________________
 
 “Beholding all those Kinnarī women dispersed (_sarvās tā vidrutā dṛṣṭvā kinnarīḥ_), that foremost of sages (_ṛṣi-sattamaḥ_), as though smiling gently (_prahasann iva_), spoke to that beauty-endowed woman (_rūpa-sampannāṃ tāṃ striyam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विहृता गता दृष्ट्वा । ऽविद्रुताःऽ इति पाठान्तरम् । प्रहसन्नेव सर्वासां स्वबुद्ध्या निराकरणात्प्रहासः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वासां इलाव्यतिरिक्तानां विद्रुतत्वात् हासः कामविकारमूल एव ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -148,6 +163,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘I am the deeply beloved son of Soma (_somasyāhaṃ sudayitaḥ sutaḥ_), O lady of exquisitely lovely face (_surucirānane_); accept me, O fair-hipped one (_bhajasva māṃ varārohe_), with devotion and an affectionate glance (_bhaktyā snigdhena cakṣuṣā_)!’
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भक्त्यानुरागेण स्निग्धं स्नेहयुक्तम्, न केवलं चक्षुषैव तथाभूतम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भक्त्या अनुरागेण । स्निग्धं स्नेहयुक्तम् ॥ ४ ॥
 </details>
 </details>
 
@@ -211,6 +236,18 @@ _________________
 
 “‘I wander at my own free will, O gentle one (_ahaṃ kāmacarī saumya_), and I am wholly subject to your command (_tavāsmi vaśa-vartinī_); direct me, O son of Soma (_praśādhi māṃ soma-suta_), and do just as you desire (_yathecchasi tathā kuru_)!’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कामचरी स्वतन्त्रा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महाग्रहो ग्रहदेवः ॥ ५ ॥
+
+कामचरी स्वतन्त्रा ॥ ६-७ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -249,6 +286,11 @@ Delighted by Ilā’s consent, Budha passes the entire spring month of Mādhava 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Hearing those marvel-like words of hers (_tasyās tad adbhuta-prakhyaṃ śrutvā_), that passionate son of the Moon (_sa vai kāmī ... candramasaḥ sutaḥ_), filled with delight (_harṣam upāgataḥ_), sported lovingly with her (_saha tayā reme_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मासो गत इत्यन्वयः ॥ ८ ॥
 </details>
 </details>
 
@@ -312,6 +354,16 @@ Delighted by Ilā’s consent, Budha passes the entire spring month of Mādhava 
 
 “Then, when the month was fulfilled (_atha māse tu sampūrṇe_), that glorious son of the Prajāpati (_prajāpati-sutaḥ śrīmān_), his face radiant as the full moon (_pūrṇendu-sadṛśānanaḥ_), awakened upon a couch (_śayane pratyabudhyata_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रजापतिसुत इलः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रजापतिसुतः इलः ॥ ९-१० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -374,6 +426,16 @@ Delighted by Ilā’s consent, Budha passes the entire spring month of Mādhava 
 
 “‘O venerable lord, I entered this rugged mountain accompanied by my retinue (_parvataṃ durgaṃ praviṣṭo ’smi sahānugaḥ_), yet I do not see that army (_na ca paśyāmi tat sainyam_)—where indeed have those followers of mine gone (_kva nu te māmakā gatāḥ_)?’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विस्मृतस्वकस्त्रीत्वादिवृत्तान्तः पृच्छति-भगवन्निति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इलो विस्मृतस्वस्त्रीत्वादिवृत्तान्तः पृच्छति- भगवन्नित्यादि ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -404,6 +466,16 @@ Delighted by Ilā’s consent, Budha passes the entire spring month of Mādhava 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Hearing those words of the royal sage whose memory had vanished (_tasya rājarṣer naṣṭa-sañjñasya bhāṣitam_), Budha spoke an auspicious reply (_pratyuvāca śubhaṃ vākyam_), soothing him with most gracious speech (_sāntvayan parayā girā_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नष्टसंज्ञस्य । देवीप्रसादवशादिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नष्टसंज्ञस्येति । गौरीशापवशादिति शेषः ॥ १२ ॥
 </details>
 </details>
 
@@ -444,6 +516,16 @@ To keep Śiva’s curse concealed, Budha invents a tale that a hail of stones de
 
 “‘By a mighty shower of stones (_aśma-varṣeṇa mahatā_), your retainers were struck down (_bhṛtyās te vinipātitāḥ_); and you, tormented by fear of the wind and storm (_vāta-varṣa-bhayārditaḥ_), lay asleep within the hermitage precinct (_āśrama-pade suptaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अश्मवर्षेणेति मायावचनमीश्वरवाक्यानुरोधेनेति कतकः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अश्मवर्षेणेत्यादि छद्मवचनं गिरीशशापानुरोधार्थम् ॥ १३-१४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -478,6 +560,11 @@ _________________
 
 “‘Take heart—may all be well with you (_samāśvasihi bhadraṃ te_), free from fear and rid of feverish grief (_nirbhayo vigata-jvaraḥ_)! Sustaining yourself on fruits and roots, O hero (_phala-mūlāśano vīra_), dwell right here at your ease (_nivaseha yathāsukham_).’
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेन वाक्येनेति । इह यथासुखं निवसेति वाक्येनेत्यर्थः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -508,6 +595,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Somewhat reassured by those words (_sa rājā tena vākyena pratyāśvasto mahāmatiḥ_), that high-minded king, deeply dejected over the loss of his retainers (_dīno bhṛtya-kṣayād bhṛśam_), then spoke this reply (_pratyuvāca tato vākyam_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तेन वाक्येनेति । इह यथासुखं वसेति वाक्येन ।
 </details>
 </details>
 
@@ -540,6 +632,16 @@ _________________
 
 “‘I shall relinquish my own kingdom (_tyakṣyāmy ahaṃ svakaṃ rājyam_); bereft of my retainers, I cannot endure even a moment (_nāhaṃ bhṛtyair vinākṛtaḥ vartayeyaṃ kṣaṇam_), O brahmin—be pleased to grant me leave to depart (_brahman samanujñātum arhasi_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अहं भृत्यैर्विनाकृतोऽपि स्वकं राज्यं न त्यक्ष्यामि त्यक्तुं न शक्नोमि । इह वासर्त इति शेषः । अतो हे ब्रह्मन्, इह क्षणमपि न वर्तयेयम् । नञ इहानुकर्षः । तस्मान्मां गमनाय समनुज्ञातुमर्हसि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भृत्यैर्विनाकृतोप्यहं स्वकं राज्यं न त्यक्ष्यामि त्यक्तुं न शक्नोमि । इह वसान इति शेषः । एतदेवाह-हे ब्रह्मन, क्षणमपि न वर्तयेयं । नञ इहानुकर्षः । तस्मान्मां गमनाय समनुज्ञातुमर्हसि ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -570,6 +672,22 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘My eldest son, devoted to dharma and of great renown (_suto dharma-paro ... jyeṣṭho mama mahāyaśāḥ_), famed by the name of Śaśabindu (_śaśabindur iti khyātaḥ_)—he shall take charge of my kingdom (_sa me rājyaṃ prapatsyate_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उक्तमेव राज्योत्कण्ठाप्रदर्शनायाह- सुत इति । प्रपत्स्यते । मम राज्यम् । प्रतिगमनाभावे इति शेषः ।
+
+न्समुपलप्स्यथ । अन्विष्य प्राप्स्येत्यर्थः ।  
+२३ ॥ किंपुरुषीकृता बुधेन योगबलात्किंपुरुषस्त्रीकृताः । शैलमुपशैलसमीपे आसांचक्रिरे ।  
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डेऽष्टाशीतितमः सर्गः ।  
+८८ ॥ श्रुत्वेति । किंपुरुषोत्पत्तिं किंपुरुषजातित्वेन तासां स्त्रीणामुत्पत्तिम् । ब्रूतामब्रुवताम् ।  
+सुखान्वितान्देशस्थान्भृत्यदारान्हित्वाहं
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तवृत्तान्तमेव पुनरौत्कण्ठ्य प्रदर्शनायाह-सुत इति ॥ प्रपत्स्यत इति ॥ मया गत्वा कृतादभिषेकादिति भावः ॥ १७ ॥
 </details>
 </details>
 
@@ -609,6 +727,11 @@ Protesting that he cannot bear to abandon or bring grim tidings to his retainers
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘For indeed I could not bear to abandon the happy wives of my retainers (_na hi śakṣyāmy ahaṃ hitvā bhṛtya-dārān sukhānvitān_), nor could I speak any ill tidings at all (_prativaktuṃ ... kiñcid apy aśubhaṃ vacaḥ_), O greatly resplendent one!’
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुखान्वितानिति । देशस्थानिति शेषः । हित्वा न शक्ष्यामीति । इह स्थातुमिति शेषः । अशुभं वचः इह निवासलक्षणानिष्टवचनं वक्तुं नार्हसीति शेषः ॥ १८-२२ ॥
 </details>
 </details>
 
@@ -748,6 +871,11 @@ Alternating monthly between delighting Budha as a lovely woman and studying dhar
 
 “Then, in the ninth month (_tataḥ sā navame māsi_), that shapely Ilā bore to the son of Soma (_ilā soma-sutāt ... janayām āsa suśroṇī_) a mighty son named Purūravas (_sutam ... purūravasam ūrjitam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इला सोमसुतात्सुतं जनयामासेति । योजनगन्ध्यादिः पराशरादेर्व्यासादिमिव निषेकानन्तरमेवेति ज्ञेयम् ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -778,6 +906,11 @@ Alternating monthly between delighting Budha as a lovely woman and studying dhar
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “The very instant he was born (_jāta-mātraṃ tu_), the shapely Ilā placed that mighty son (_suśroṇī ... ilā putraṃ mahābalam_), equal in complexion and splendor to Budha (_budhasya sama-varṇābham_), into his father’s hands (_pitur haste nyaveśayat_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जातमात्रं तत्क्षण एव । पितृसमाकारं पितृहस्ते उपनयनादिकृत्यार्थं न्यवेशयत् ॥ २४-२५ ॥
 </details>
 </details>
 

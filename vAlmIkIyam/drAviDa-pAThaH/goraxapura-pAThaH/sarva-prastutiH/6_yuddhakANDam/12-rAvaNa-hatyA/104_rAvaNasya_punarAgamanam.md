@@ -160,6 +160,13 @@ conjuring tricks and abandoned by mystic missiles, you are acting as per your di
 
 **Śivasahāya** explains खराः as donkey-shaped, harsh-thundering portentous clouds (औत्पातिकाः उत्पातसूचकाः खरनिर्घोषाः खराः गर्दभाकृतयः परुषाः रूक्षाः घनाश्च), whereas **Govindarāja**, reading खगाश्च, takes it as ominous birds wheeling with harsh cries. At the sight of Rāma's fury and these dire omens, dread seizes Rāvaṇa himself (रावणस्य भयमभवच्च).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हीनवीर्यं हीनबलम् । अशक्तमस्त्रादिप्रयोगसामर्थ्यहीनम् । लघुमल्पचित्तम् । असत्यमधीरम् । तेजः पराभिभवसामर्थ्यम् ।
+
+अवज्ञयावमंत्य । स्वबुद्ध्या स्वेच्छया ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -211,6 +218,11 @@ of my enemies and overlooking my will?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seeing Rāma fiercely enraged and those dreadful portents (_utpātāṃś caiva dāruṇān_), all creatures trembled, and fear arose in Rāvaṇa (_rāvaṇasyābhavad bhayam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मच्छन्दं मदभिप्रायम् ।
 </details>
 </details>
 
@@ -275,6 +287,11 @@ Stationed in their aerial cars (_vimānasthāḥ_), the gods, gandharvas, and gr
 
 **Rāma Varmā**, **Govindarāja**, and **Śivasahāya** gloss लोकसंवर्तसंस्थितम् as a battle whose form mirrors the universal dissolution at the end of an eon (लोकसंवर्तस्य प्रलयस्येव संस्थितं संस्थानं यस्य तत्तथोक्तम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रत्ययो मद्दिषयो लोकस्य शूरत्वाविश्वासः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -328,6 +345,22 @@ who was made contemptible by you!"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 then beheld that battle—resembling the dissolution of the worlds (_lokasaṃvartasaṃsthitam_)—as those two heroes fought on with terrifying weapons of many kinds.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदा तदैव ।  
+२० ॥ तर्षात्पिपासया । बाणशल्यान्तरोत्थितं बाणानां यानि शल्यानि तत्कृतादन्तराच्छिद्रादुत्थितम् ।  
+२३ ॥ रामस्य वीर्यादि द्विगुणं बभूव । अपकारस्मरणादिति शेषः ।  
+२४ ॥ अस्त्राणि प्रादुर्बभूवुरस्त्रदेवताः संनिहिता अभूवन् । प्रहर्षादस्त्रदेवतासंनिधिजात् ।  
+२५ ॥ भूयोऽभ्यधिकम् ।  
+२६ ॥ राघवाद्राघवस्य राघवोन्युक्तादिति वा । विघूर्णहृदयो विकलहृदयः ।  
+२७ ॥ विक्लवेन विसंज्ञेनान्तरात्मना यदा वीर्यं तत्कार्यं नारेभे, शस्त्रं शस्त्रप्रयोगं च नारेभे, तदा रामोऽस्य न प्रत्यकरोत् । संहाराय नातिष्ठदिति भावः ।  
+२८ ॥ अपि तु मूर्च्छातः प्रागेव क्षिप्ताः शरा अस्य रावणस्य मरणार्थाय मरणरूपप्रयोजनाय प्रवर्तन्ते स्म । एवमस्य मृत्युकालोऽभ्यवर्ततोपस्थितः ।  
+२९ ॥ मृत्युकाल उपस्थितेऽस्य रथं सूतोपवाहयत् ।  
+३१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे त्र्यधिकशततमः सर्गः ।  
+१०३ ॥ स तु मोहादिति । शनैर्मोहेन मुक्त इति शेषः ।  
+शत्रोः पश्यतः सत-
 </details>
 </details>
 
@@ -401,6 +434,11 @@ Having come to witness the conflict (_vigraham āgatāḥ_), all the gods and as
 
 **Govindarāja** (_Bhūṣaṇa_) offers two interpretations of विग्रहमागताः: either `having come to behold the battle' (विग्रहं युद्धम् उद्दिश्य आगताः) or, in agreement with **Rāma Varmā** (_Tilaka_) and **Śivasahāya** (_Śiromaṇi_), `having fallen into partisan dispute out of allegiance to Rāma or Rāvaṇa' (रामरावणपक्षपातात् परस्परं कलहायमाना इत्यर्थः). Govindarāja perceptively notes that although Rāvaṇa oppressed the asuras too, they cheer him out of envy lest the gods triumph (देवानामभ्युदयो मा भूदित्यसूयया रावणं वर्धयन्तीति बोध्यम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यद्यतस्त्वमिमं रथं कथमपि चेन्नोद्वहसि मोहादप्यज्ञानादपि शत्रोरभिमुखं न प्रापयसि, स त्वं परेणोपस्कृत उत्कोचेन विकारं प्रापित इत्येवं मे प्रतितर्कः सत्यः । उपादैकृञ्तेऽर्थे करोतेः सुट् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -453,6 +491,11 @@ not the work of a friend, who wishes me well."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The assembled asuras cried out to Daśagrīva, “Be victorious (_jaya_)!”, while the gods said to Rāma again and again, “May you be victorious (_tvaṃ jayeti_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नहि तत्त्वदनुष्ठितं कर्म सुहृदो विद्यते भवति । यत्त्वयानुष्ठितं तथापवाहनकर्मेत्यर्थः ।
 </details>
 </details>
 
@@ -518,6 +561,11 @@ In the meantime, out of wrath toward Rāghava, the wicked-minded Rāvaṇa, wish
 
 **Govindarāja** and **Śivasahāya** construe verses 9–12 as a single four-verse syntactic period (एतस्मिन्नन्तर इत्यादिश्लोकचतुष्टयमेकान्वयम्) culminating in शूलं जग्राह रावणः. Govindarāja explains स्पृशन् (`touching') as Rāvaṇa momentarily deliberating which weapon to wield (किमस्त्रमिदानीं ग्रहीतुमुचितमिति क्षणं चिन्तयन्नित्यर्थः), and glosses कूटैः with Rāma Varmā as the spike's three peak-like iron prongs (शिखराकारैस्त्रिभिः शृङ्गैः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अध्युषितश्चिरकालं मत्त्समीपे स्थितः । मे गुणः । मत्कृतोपकार इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -563,6 +611,11 @@ spoke the following conciliatory words of Ravana:
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —hard as the thunderbolt (_vajrasāram_), loud-roaring, crusher of all foes, terrifying to mind and eye with its projections resembling mountain peaks (_śailaśṛṅganibhaiḥ kūṭaiḥ_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हितबुद्धिः सूतः ।
 </details>
 </details>
 
@@ -624,6 +677,11 @@ sharp-tipped and as if wreathed in smoke, matching a mass of doomsday fire (_yug
 **11–12.**
 
 **Govindarāja** distinguishes दारणम् as sawing apart (क्रकचवत्कर्तनम्) and भेदनम् as splitting in two (द्विधाकरणम्), while **Rāma Varmā** glosses अग्निचयः as a mass of fire (अग्निसमूहः).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नोपजप्त उपजापं भेदं न प्रापितः । सत्क्रिया । त्वत्कृतेति शेषः ।
 </details>
 </details>
 
@@ -744,6 +802,11 @@ Supremely enraged in battle, that valorous [Rāvaṇa], surrounded in combat by 
 
 **Rāma Varmā** (_Tilaka_) glosses अनीकैः as multitudes of military divisions (अनीकैरनेकानीकसमूहैः), while **Śivasahāya** (_Śiromaṇi_) links verses 13 and 14 into a four-hemistich unit (अर्धचतुष्टयमेकान्वयि): encircled by rākṣasa troops, Rāvaṇa hoists the spike he has seized and lets out a blood-curdling roar to hearten his own ranks (तत् शूलं समुद्यम्य स्वसैन्यमभिहर्षयन्सन् भैरवं ननाद).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्मिन्नर्थे युद्धादपोज़न रूपे कार्येऽनार्यो लघुरिवाविमृश्यकारी क्षुद्र इव दोषतो गन्तुं दोषवत्त्वेन ज्ञातुं नार्हसि । मयि दुष्टबुद्धिं कर्तुं नार्हसीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -795,6 +858,11 @@ me, devoted as I am to your pleasure and good, guilty in this matter."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Lifting it high (_samudyamya_), the huge-bodied demon roared frightfully in battle, his eyes bloodshot with fury, gladdening his own army (_svasainyam abhiharṣayan_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुतस्तत्राह-श्रूयतामिति । यदुत्तरं प्रतिदास्यामि तच्छ्रूयताम् । यन्निमित्तं रथो निवर्तितस्तच्च श्रूयताम् । रथो रथवेगः । चन्द्रोदयेन प्रवृद्धसमुद्राम्भोभिर्नदीवेग इव । संयुगे संयुगान्नवर्तितः ।
 </details>
 </details>
 
@@ -858,6 +926,11 @@ That dreadful roar of the lord of rākṣasas then caused the earth, the mid-spa
 **15–16.**
 
 **Śivasahāya** notes the universal reverberation of the demon king's war-cry, which shakes earth, sky, and quarters alike (राक्षसेन्द्रस्य शब्दः पृथिव्यादि प्राकम्पयत्) and sends all creatures into terror while agitating the sea (दुरात्मनो रावणस्य नादेन सर्वभूतानि वित्रेसुः).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रणकर्मणा युद्धेन । वीर्यसौमुख्यं वीर्यकार्यं प्रति सौमुख्यं वीर्यसौमुख्यम् । प्रकर्षं शत्रोरपेक्षयाधिक्यम् । ऽप्रहारम्ऽ इति पाठे शत्रुविषयकमित्यर्थः ।
 </details>
 </details>
 
@@ -965,6 +1038,11 @@ Having grasped that mighty spike, Rāvaṇa of great valor uttered a tremendous 
 
 Addressing the apparent repetition of Rāvaṇa's roaring in verses 14 and 17, **Govindarāja** (_Bhūṣaṇa_) draws a fine distinction: the earlier roar expressed the surge of martial ardor upon lifting the weapon, whereas this second roar voices his elation as he prepares to hurl it (पूर्वं शूलोद्यमनजनितोत्साहकृतो नाद उक्तः । इह प्रक्षेपजनितोत्साहकृतो नाद इति विवेकः). **Śivasahāya** paraphrases Rāvaṇa's taunt that the diamond-cored pike will strip Rāma and his brother of life (भ्रातृसहायस्य तव प्राणान् सम्यक् हरिष्यति).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निमित्तानि दुर्निमित्तानि । अभिपन्नेषु जातेष्वप्रदक्षिणं प्रतिकूलं लक्षयामीति संबन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1021,6 +1099,11 @@ charioteer)."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “This thunderbolt-hard spike (_śūlo&#x27;yaṃ vajrasāraḥ_), raised by me in fury against you, O Rāma, will instantly rob you—along with your brother as ally (_bhrātṛsahāyasya_)—of your life-breaths!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु सन्त्विमानि किं तवैतद्विचारेणेत्याशङ्क्याह- देशेत्यादिना । लक्षणानि शुभाशुभनिमित्तानि । इङ्गितानि मुखप्रसादवैवर्ण्यादिचेष्टाश्च । दैन्यमनुत्साहः ।
 </details>
 </details>
 
@@ -1086,6 +1169,11 @@ known (by a charioteer)."
 
 **Rāma Varmā** (_Tilaka_), **Govindarāja** (_Bhūṣaṇa_), and **Śivasahāya** (_Śiromaṇi_) explain Rāvaṇa's grim boast: by slaying Rāma, he will reduce him to the same state of death as the heroic rākṣasas fallen at the vanguard (त्वां निहत्य रक्षसां समं करोमि । रक्षोभिः समं करिष्यामीत्यर्थः). Govindarāja cites the grammatical rule licensing the genitive रक्षसाम् with समम् (तुल्यार्थैरित्यादिना षष्ठी), and Śivasahāya notes the present tense करोमि used with immediate future force (करोमि करिष्यामि).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्थलं समम् । निम्नं नीचम् । तस्यैव विवरणम्समानीत्यादि । अन्तरदर्शनं प्रहाराय च्छिद्रदर्शनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1131,6 +1219,11 @@ be known by a charioteer, seated in the chariot."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Stand still now (_tiṣṭhedānīm_)! Here I slay you with this spike, O Rāghava!” Speaking thus, that overlord of rākṣasas hurled that spike.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपयानापयाने रथस्य रिपुसमीपप्रापणनिवर्तने । तत्कालाविति यावत् । स्थानं स्थैर्येणावस्थानम् । प्रत्यपसर्पणमभिमुखस्थितस्यैव पृष्ठतोऽपसरणं रथकुटुम्बिना रथनिर्वाहकेण सारथिना ।
 </details>
 </details>
 
@@ -1189,6 +1282,11 @@ Released from Rāvaṇa&#x27;s hand, wreathed in garlands of lightning (_vidyunm
 
 **Śivasahāya** pictures the spike hurtling from Rāvaṇa's hand, wreathed in lightning-flashes and ringing with eight bells across the sky (रावणकरान्मुक्तं विद्युन्मालाभिस्समाकुलं वियद्गतं तच्छूलमशोभत), while Rāma bends his bow to meet the blazing projectile with a volley of shafts (राघवः ज्वलन्तं तच्छूलं दृष्ट्वा चापमायम्य विशिखान् ससर्ज).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रौद्रं क्रूरं खेदं वर्जयता परिहरता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1241,6 +1339,14 @@ done by me was because I was overwhelmed with affection for my master."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding that blazing, dreadful-looking spike, the valorous Rāma, scion of Raghu, drew his bow (_cāpam āyamya_) and loosed sharp arrows (_viśikhān_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वेच्छया
+
+स्त्वयाहं कापुरुषः कुत्सितपुरुषः कृतः ।  
+११ ॥ यशश्च परिरक्षता । जीवनरक्षणेनात्मीयं त्वदीयं च यशो रक्षतेत्यर्थः । स्नेहप्रसन्नमनसा स्नेहाईहृदयेन । रथापवाहनं शूरत्वात्तवाप्रियमपि हितमिति निश्चित्य कृतम् ।
 </details>
 </details>
 

@@ -84,6 +84,18 @@ Thus urged by the high-souled Lakṣmaṇa (_tathā sañcoditaḥ sūto lakṣma
 
 “Of old, the great sage named Durvāsas, son of Atri (_durvāsā atreḥ putro mahāmuniḥ_), dwelt for the rainy-season retreat (_vārṣikyaṃ samuvāsa ha_) in the sacred hermitage of Vasiṣṭha (_vasiṣṭhasyāśrame puṇye_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वार्षिक्यं वर्षासु भवं चातुर्मास्यानियममुद्दिश्योवास । यतीनां वर्षाकाले भ्रमणनिषेधाद्वार्षिकमासचतुष्टयमेकत्रैव स्थितवानित्यर्थः ।
+
+महामुनिं दुर्वाससं दृष्ट्वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुरा वार्षिक्यं वर्षासु भवं चातुर्मास्यनियममुद्दिश्योवास दुर्वासा हीति नाम्ना ॥२-५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -217,6 +229,16 @@ _________________
 
 “As they sat seated there (_teṣāṃ tatropaviṣṭānām_), manifold sweet and sacred discourses arose among those supreme seers (_tās tāḥ sumadhurāḥ kathāḥ babhūvuḥ paramarṣīṇām_) when the day had reached midday (_madhyāditya-gate ’hani_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मध्यादित्यगते मध्यगतादित्ये ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मध्यादित्यगते मध्यगतादित्ययुक्त इत्यर्थः । मध्याह्न इति फलितार्थः ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -256,6 +278,16 @@ During their conversation, a humble Daśaratha asks Durvāsas how long his linea
 
 “Then, in the course of a certain tale (_kathāyāṃ kasyāñcit_), the king, humble and with joined palms (_prāñjaliḥ pragraho nṛpaḥ_), addressed that high-souled son of Atri, rich in austerity (_atreḥ putraṃ tapodhanam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रग्रह ऊर्ध्वबाहुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रग्रहः सविनय इत्यर्थः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -286,6 +318,16 @@ During their conversation, a humble Daśaratha asks Durvāsas how long his linea
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘O revered one, to what extent shall my lineage endure (_kiṃ pramāṇena mama vaṃśo bhaviṣyati_)? And what shall be the lifespan of my Rāma (_kim āyuś ca hi me rāmaḥ_), and what the lifespans of my other sons (_putrāś cānye kim āyuṣaḥ_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं प्रमाणेन मत्पुत्रपर्यन्तं ततोऽप्यधिकं वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किंप्रमाणेन उत ततोप्यधिकप्रमाणेनेत्यर्थः । किमायुश्च मे राम इति ॥ ८-१० ॥
 </details>
 </details>
 
@@ -383,6 +425,16 @@ During their conversation, a humble Daśaratha asks Durvāsas how long his linea
 **11:** “‘Hear, O King, an ancient event (_śṛṇu rājan purāvṛttam_) from the war between the gods and asuras (_devāsure yudhi_): harassed by the gods, the daityas took refuge with the wife of Bhṛgu (_bhṛgu-patnīṃ samāśritāḥ_); granted safety by her (_tayā dattābhayāḥ_), they dwelt there free from fear (_nyavasann abhayās tadā_).
 
 **12:** “‘Beholding them sheltered by her (_tayā parigṛhītāṃs tān dṛṣṭvā_), the Lord of the Gods [Viṣṇu] grew wroth (_kruddhaḥ sureśvaraḥ_), and with his razor-edged discus (_cakreṇa śita-dhāreṇa_) he severed the head of Bhṛgu’s wife (_bhṛgu-patnyāḥ śiro ’harat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं रामस्य शापवशाद्दुःखोपेतं चिरायुष्यं वक्तुं पीठिकामाह-शृणु राजन्निति । पुरा पूर्वस्मिन्काले । भृगुपत्नीं स्वपुरोहितमातरम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं पृष्टश्चिरायुष्ट्वं दुःखोपेतं शापवशादिति वक्तुं पीठिकामाह-शृणु राजन्नित्यादि ॥ ११-१४ ॥
 </details>
 </details>
 
@@ -491,6 +543,16 @@ _________________
 
 “‘“There you shall suffer separation from your wife for many years (_patnī-viyogaṃ tvaṃ prāpsyase bahu-vārṣikam_)!” Stricken in heart by the curse he had uttered (_śāpābhihata-cetāḥ_), he became deeply moved within himself (_svātmanā bhāvito ’bhavat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अवध्यां स्त्रीत्वादृषिपत्नीत्वाच्च वधानर्हाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अवध्यां स्त्रीत्वादृषिपत्नीत्वाच्चेति भावः । बहुवार्षिकं कालमित्यर्थः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -521,6 +583,20 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Tormented on account of that curse (_śāpena pīḍitaḥ_), Bhṛgu worshipped that Lord (_arcayām āsa taṃ devam_); propitiated by his penance, the God affectionate to his devotees (_devo ... bhakta-vatsalaḥ_) spoke, declaring that for the supreme welfare of the worlds (_lokānāṃ saṃhitārtham_) that curse should indeed be accepted (_taṃ śāpaṃ grāhyam uktavān_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शापाभिहतचेता धर्मपक्षाश्रयदेवानुग्रहाय प्रवृत्त ईश्वरः स्वोपास्यो मया ह्यभिमानेन शप्तः । ईश्वरत्वाद्यादि तं निरस्येत्तदा मिथ्यावचनत्वेन नरकप्राप्तिः स्यादिति पश्चात्तापपरीतचित्तः । स्वात्मनान्तर्यामिणा भावितः स्वशापस्वीकारार्थमीश्वरं प्रति तपश्चरणार्थं प्रेरित इत्यर्थः ।
+
+शापेन शापस्य मोघत्वभयेन पीडितो भृगुस्तं देवमर्चयामास ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शापाभिहतचेताः पश्चात्तापपरीतचित्त इत्यर्थः । स्वात्मना भावितो भगवच्छापनिवृत्त्यर्थं स्वस्वरूपमचिन्तयदित्यर्थः ॥ १६-२१ ॥
+
+पुनः शापेन शापमोघभयेन पीडितः सन् भृगुस्तं देवमर्चयामास ॥ २२ ॥
 </details>
 </details>
 
@@ -555,6 +631,20 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Thus cursed by Bhṛgu in a former existence (_śapto ... bhṛguṇā pūrva-janmani_), that greatly resplendent Lord has come here into sonship to you (_ihāgato hi putratvaṃ tava_), O best of monarchs!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किमब्रवीत्तदाह-लोकानामिति । लोकानां भूरादीनाम् । संप्रियार्थं सम्यग्रावणवधादिरूपप्रियसंपादनार्थम् । तं शापं मनुष्यत्वादि-
+
+शोकनिवृत्तये तद्ब्रूहि विस्तरेण ब्रूहीत्यब्रवीत् ।  
+२० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे पञ्चाशः सर्गः ।  
+५० ॥ अथ तत्कथनम्- तथा संचोदित इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तं शापं मनुष्यजन्मादिप्रापकं लोकानां संहितार्थं सम्यग्रावणवधरूपहितसंपादनार्थं । ग्राह्यं परिग्राह्यमेवेत्युक्तवान् ॥ २३ ॥
 </details>
 </details>
 
@@ -599,6 +689,16 @@ Durvāsas completes his prophecy—foretelling Rāma’s eleven-thousand-year re
 
 **19:** “‘Rāma shall be lord of Ayodhyā for a long age (_ayodhyāyāḥ patī rāmo dīrghakālaṃ bhaviṣyati_), and happy and prosperous shall be all those who follow him (_sukhinaś ca samṛddhāś ca bhaviṣyanty asya ye ’nugāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिवसस्यार्धमर्धदिवसम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्वजन्मनि काश्यपात् विष्णुसंज्ञकोपेन्द्रावतारे ॥ २४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -629,6 +729,11 @@ Durvāsas completes his prophecy—foretelling Rāma’s eleven-thousand-year re
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Having governed the kingdom (_rājyam upāsitvā_) for ten thousand years and ten hundred years besides (_daśa varṣa-sahasrāṇi daśa varṣa-śatāni ca_), Rāma shall depart to the world of Brahmā (_brahmalokaṃ gamiṣyati_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्फलं पत्नीवियोगेनचिरकालवासरूपम् ॥ २५-३० ॥
 </details>
 </details>
 
@@ -662,6 +767,22 @@ Durvāsas completes his prophecy—foretelling Rāma’s eleven-thousand-year re
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Having sacrificed with opulent horse sacrifices (_samṛddhaiś cāśvamedhaiś ca iṣṭvā_), that supremely invincible hero (_paramadurjayaḥ_) shall establish many royal dynasties in abundant measure (_rāja-vaṃśāṃś ca bahuśo bahūn saṃsthāpayiṣyati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अश्रुपूर्णाभ्यां नेत्राभ्यामुपलक्षितम् ।
+
+प्रापकं गृह्यमङ्गीकार्यमेव स्वस्योक्तवान् । इति शप्त उक्तप्रकारेण शप्तः पूर्वजन्मनि कश्यपपुत्ररूपोपेन्द्रावतारे । अत्र पूर्वजन्मनि भृगुणा शप्त इत्युक्त्या तद्व्यंर्षिशापो भावी, अत्रापि शरीरे भगवतः सूचितः । स पाद्मे दर्शितः—ऽआहूय लक्ष्मणं प्राह रामो राजीवलोचनः । शृणु मे वचनं गुह्यं सीतासं त्यागकारणम् ॥ वाल्मीकिनाथ भृगुणा शप्तोऽस्मि किल लक्ष्मण । तस्मादेनां त्यजाम्यद्य जनो नैवात्र कारणम् ॥ ऽ इति । वाल्मीकेरपि प्राचेतसत्वाद्वृगुवंश्यत्वेन भृगुत्वमस्तीति वदन्ति । एतच्च निरूपितं बालकाण्डे विस्तरेणास्माभिर्ग्रन्थोपक्रमे ऽमा निषादऽ इति श्लोके ।  
+१७ ॥ तच्छापवशादेव स्वेच्छया तव पुत्रत्वमागतः ।  
+१८ ॥ तत्फलं पत्नीवियोगेन चिरवासलक्षणं प्राप्स्यते ।  
+२० ॥ ब्रह्मलोकं हिरण्यगर्भस्य लोकं वैकुण्ठम् । तस्यापि हिरण्यगर्भलोकैकदेशत्वमिति भावः ।  
+२१ ॥ बहून्राजवंशान् । लक्ष्मणादिपुत्रद्वारेति भावः । एतेन रामपुत्राणामपि चिरजीवित्वमुक्तप्रायमेव ।  
+२२ ॥ स दुर्वासाः ।  
+२४ ॥ नान्यथा भविष्यति । सत्यमेव भविष्यतीत्यर्थः ।  
+२९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्ड एकपञ्चाशः सर्गः ।  
+५१ ॥ अथागतेन लक्ष्मणेन रामाश्वासनम्—तत्रेति । केशिनी काचिन्नदीति कतकः ।  
+उपासि-
 </details>
 </details>
 

@@ -71,6 +71,11 @@ _________________
 
 Discerning the mind (_manaḥ_) of that high-souled Rāghava, he withdrew from that battle (_āhavāt_) and thereupon entered the city.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ मायासीतावध एकाशीतितमे – विज्ञाय त्वित्यादि । अत्र तृतीयाक्षरभूतो यकारो गायत्र्या एकोनविंशतितमाक्षरं । अष्टादशसहस्रश्लोकागताः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -123,6 +128,16 @@ that valiant Indrajit sallied forth (for the fight) with red-hot eyes in anger.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Recalling the slaughter of those impetuous Rākṣasas, that heroic son of Rāvaṇa (_rāvaṇiḥ_) then issued forth, his eyes bloodshot with fury (_krodha-tāmrekṣaṇaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तेषां कुम्भकर्णादीनाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेषां कुम्भकर्णादीनाम् ॥ २ ॥
 </details>
 </details>
 
@@ -225,6 +240,18 @@ encounter, Indrajit for his part, then started to demonstrate his conjuring tric
 
 Beholding the two heroic brothers Rāma and Lakṣmaṇa arrayed for battle (_raṇāyābhyudyatau_), Indrajit then brought forth his conjuring illusion (_māyāṃ prāduṣkarot_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मायां परव्यामोहकरीं शक्तिं प्रादुष्करोत्प्रादुर्भावयामास । निकुम्भिलां गन्तुकामः पश्चिमेन द्वारेण निर्गच्छन्स्वगमनविघातकं रामलक्ष्मणयोर्युद्धोद्योगं दृष्ट्वा तन्निवारणार्थं मायां प्रकटितवानित्याशयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निकुम्भिलायां दुर्जयास्त्रबललाभाय होतुकामस्तावत्पर्यन्तं रामलक्ष्मणयोर्युद्धोद्योगं मन्दीकर्तुं मायामारिप्समाणो रामलक्ष्मणयोः कुपितत्वेन दुरासदत्वात् सीतास्वरूपाभिज्ञ- स्यान्यस्याभावाद्धनुमते मायां दर्शयितुं पश्चिमद्वारेण निर्गत इत्याह – स पश्चिमेनेत्यादिना ॥ ३ ॥
+
+दृष्ट्वा विचिन्त्य । पश्चिमद्वारनिष्क्रान्तस्य रामलक्ष्मणदर्शनासंभवात् । मायां परव्यामोहकरीं शक्तिं । प्रादुष्करोत् प्रादुर्भावयामास ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -276,6 +303,16 @@ chariot, Indrajit intended to kill her.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Placing an illusory Sītā (_sītāṃ māyāmayīm_) upon his chariot and encircling her with a vast force, Indrajit resolved upon her slaying.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तां मायामाह—इन्द्रजित्त्विति । तस्या वधं मायासीतावधम् । बुद्धिं कृत्वा मन्त्रं कृत्वा सीतां हन्तुं व्यवसितः सन्मयौ । इदं रात्रिशेषे परदिने दशम्यां वा इति बोध्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आवृत्य स्थितेन बलेन । युक्त इति शेषः । युक्ते रथे सीतां स्थाप्य ततस्तस्या वधमरोचयदिति संबन्धः ॥ ५-८ ॥
 </details>
 </details>
 
@@ -514,6 +551,16 @@ in the chaiot of Indrajit.
 
 [He saw] that best of women, the beloved of Rāghava, clad in a single soiled garment (_parikliṣṭaika-vasanām_), unadorned (_amṛjām_), with all her limbs begrimed with dust and dirt (_rajo-malābhyām āliptaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिक्लिष्टं
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स ददर्शेत्यादिश्लोकद्वयमेकान्वयं । अमृजां अनुद्वर्तनां । अनलंकारामिति वा । मृजू शौचालंकारयोः इति धातोर्भिदादित्वादङ् । सर्वगात्रैः उपलक्षिताम् ॥ ९-१०॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -566,6 +613,11 @@ That Seetha was indeed seen by him, not long ago.
 
 Scanning her for a moment (_muhūrtam_) and determining her to be Maithilī, [he was overcome with grief]; for that daughter of Janaka had been seen by him not long before (_acira-dṛṣṭā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अध्यवस्य निश्चित्य । विषण्ण इति शेषः । निश्चये हेतुमाह – बभूवेति ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -596,6 +648,24 @@ Scanning her for a moment (_muhūrtam_) and determining her to be Maithilī, [he
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding that ascetic lady (_tapasvinīm_) afflicted with sorrow, joyless, wretched, seated upon the chariot and at the mercy of the Rākṣasa lord&#x27;s son, he spoke [to his companions].
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्यक्तयुद्धं प्रच्छन्नं युद्धभीत्या गृहेऽस्मद्दृश्यतया स्थितम् । अयुध्यमानत्वाद्राष्टप्रकाराणामपि सर्वरक्षौद्देशेन ब्रह्मास्त्रसंधाने वधो भवति, न तु तद्युज्यत इत्यर्थः । अन्ततो विभीषणस्यापि नाशप्रसङ्ग इत्याशयः ।  
+३९ ॥ माययान्तर्हितमेनमेव हन्तुं घोरान्राशीविषोपमानस्त्राण्यादेक्ष्यावः । अदृष्टवधोऽस्मदेकसाध्यः । दृष्टस्य तु वध ईषत्करो वानराणामपीत्याह—राक्षसमिति । यदि दर्शनं स्यात्तदा दृष्ट्वा दर्शनमात्रेण हनूमदादय एनं राक्षसं निहनिष्यन्ति । ‘दृष्ट्वा वानरयूथपाः’ इत्यत्र तद्दर्शनोपायो भारते उक्तः—‘इदमम्भो गृहीत्वा तु राजराजस्य शासनात् । गुह्यकोऽभ्यागतः कश्चित्त्वत्सकाशमरिंदम ॥ इदमम्भः कुबेरस्ते महाराज प्रयच्छति । अन्तर्हितानां भूतानां दर्शनार्थं परंतप ॥ अनेन मृष्टनयनो भूतान्यन्तर्हितान्युत । भवान्द्रक्ष्यति यस्मै च प्रदास्यति नरः स च ॥ ’ इति विभीषणवाक्येन ।  
+४१ ॥ भूमिं भूमिविवरम् । दिवं स्वर्गम् । एतदुपरितनलोकोपपलक्षणम् । रसातलमियेतदधस्तललोकोपपलक्षणम् ।  
+४२ ॥ त्वरितं त्वरोपेतं निरीक्षते स्म ।  
+४३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डेऽशीतितमः सर्गः ।  
+८० ॥ मनो विज्ञाय दिव्यास्त्रबलेन सर्वथा मां जिघांसतीति ज्ञात्वा ।  
+अध्यवस्य निश्चिय । विषण्णो बभूवेति शेषः । निश्चयहेतुमाह - अचिरेत्यादि ।
+
+शोकार्त्तत्वादिगुणविशिष्टां राक्षसेन्द्रसुतमिन्द्रजितं श्रितां सीतां दृष्ट्वा किमस्य समर्थितमभिप्रेतमिति स्वयं चिन्तयन्सन्वानरान्प्रत्यपि किं समर्थितमस्येत्यब्रवीत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दृश्य दृष्ट्वा ॥ १२ ॥
 </details>
 </details>
 
@@ -654,6 +724,18 @@ thinking, he along with those leaders of mnkeys, rushed towards Indrajit.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Pondering, &#x27;What is his design (_kiṃ samarthitam asya_)?&#x27;, that great monkey, together with those foremost Vānaras, rushed upon Rāvaṇa&#x27;s son.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्तु यत्किंचिदस्य समर्थितम्, अपि तु दुष्टमेनं हन्म इत्युद्योगं कृतवानित्याह-सह तैरिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अब्रवीदित्याद्यर्धत्रयमेकान्वयं । सीतां रथे स्थापितवतोस्य किं समर्थितं को वाभिप्राय इति चिन्तयन्नब्रवीत् । इतिर्वचनचिन्तनयोः साधारणः ॥ १३ ॥
+
+सह तैरित्यर्धं । हनुमानिति शेषः ॥ १४ ॥
 </details>
 </details>
 
@@ -726,6 +808,16 @@ entered the City.
 
 Beholding that Vānara force, Rāvaṇa&#x27;s son, convulsed with fury (_krodha-mūrcchitaḥ_), unsheathed his sword (_kṛtvā vikośaṃ nistriṃśam_) and dragged Sītā by the crown of her head (_mūrdhni_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विकोशं विगतपिधानं निस्त्रिंशं खङ्गं मूर्ध्नि तत्स्थे केशपाशे । स्पृष्ट्वेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मूर्च्छितः व्याप्तः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -781,6 +873,16 @@ the chariot by the dint of his conjuring trick and who was crying "Rama! Rama!"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Before their very eyes (_paśyatāṃ teṣām_), the Rākṣasa struck that woman—who had been set on the chariot by illusion (_māyayā yojitām_)—as she cried out, &#x27;O Rāma! O Rāma!&#x27;
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पश्यतां तेषाम् । पश्यतस्ताननादृत्येत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पश्यतां तेषां । अनादरे षष्ठी । मायया परमोहनशक्त्या ॥ १६-१८ ॥
 </details>
 </details>
 
@@ -921,6 +1023,16 @@ demoniacal race, you touched a lock of her hair, for your hair, for your own rui
 
 “O evil-minded wretch (_durātman_), to your own destruction (_ātma-nāśāya_) have you laid hands upon her tresses (_keśa-pakṣe parāmṛśaḥ_)! Though born in the lineage of Brahmarṣis, you have resorted to a demonic womb (_rākṣasīṃ yonim_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हे दुरात्मन्, यदेनां केशपक्षे केशकलापे परामृशस्तदात्मनाशाय । ऽपाशः पक्षश्च हस्तश्च कलापार्थाः कचात्परेऽ । यतो ब्रह्मर्षिकुले जातोऽपि राक्षसीं योनिमाश्रितोऽसि, अतस्त्वां धिगित्युत्तरेणान्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+केशपक्षे केशसमूहे । पाशः पक्षश्च हस्तश्च कलापार्थाः कचात्परे इत्यमरः । परामृशः अस्पृशः ॥ १९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -981,6 +1093,16 @@ worthy of a barbarian. There is no pity in you."
 
 “Fie upon you of sinful conduct (_pāpa-samācāram_), whose mind is such as this! O cruel, ignoble, ill-behaved, base wretch of wicked valor (_pāpa-parākrama_)! Such a deed belongs to the ignoble; you have no compassion (_ghṛṇā_), O pitiless one (_nirghṛṇa_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पापपराक्रम कूटयोधिन् । हे निर्घृण, ते स्त्रीविषयेऽपि घृणा नास्ति । अतोऽनार्यस्येदृशं कर्म धिगित्यनुकर्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धिगित्यादिसार्धश्लोक एकान्वयः । ईदृशी । जुगुप्सितेत्यर्थः । नृशंस निर्दय । अनार्य असज्जन । दुर्वृत्त दुराचार । क्षुद्र अल्पबुद्धे । पापः अधर्म्यः पराक्रमो यस्य स पापपराक्रमः । उक्तमनार्यत्वं कार्यतो दर्शयति – अनार्यस्येति । ईदृशं जुगुप्सितं कर्म अनार्यस्यैव भवति । हे निर्घृण निर्दय, ते घृणा जुगुप्सा नास्ति । जुगुप्सा करुणा घृणा इत्यमरः ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1034,6 +1156,11 @@ huband's (Rama's) protection. What wrong has Seetha done to you, that you are ki
 
 Torn from her home, from the kingdom, and from Rāma&#x27;s protecting hand, what offense has this Maithilī committed (_kim tavaiṣāparāddhā_) against you, that you slay her without mercy?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अपराधिषु घृणा न कर्तव्या । अत एव एन । हन्मीत्याशङ्क्यापराधलेशोप्यस्यां नास्तीत्याह-च्युतेति । गृहात् स्वसदनात् । चकारात् परिचारकेभ्यश्च । अनेन बन्धुमुखादपराधकरणं नास्तीत्युक्तं । राज्यात् राज्योपकरणाच्च । अनेन सेनामुखेन नापराध इत्युक्तं । रामहस्तात् रक्षकहस्ताच्च । तन्मुखादप्यपराधप्रसक्तिर्नास्तीत्युक्तं । मैथिली आचारप्रधानकुले जाता । अनेनापराधस्वरूपमेव न जानातीत्युक्तं । यत् येनापराधकार्येण । एनां हन्तुमिच्छसि तादृशं किं प्रयोजनमुद्दिश्य । अपराद्धा अपराधं कृतवती । कर्तरि क्तः ॥ २१ – २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1086,6 +1213,11 @@ death! By your act, you indeed fell into my hands."
 
 Having slain Sītā, you shall by no means live long (_na ciraṃ jīviṣyasi_); O you who deserve death (_vadhārha_), by that very deed you have fallen into my hands!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हे वधार्ह, तेन कर्मणा न चिरं जीविष्यसि । हि यतो मम हस्तगतोऽसि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1136,6 +1268,16 @@ by the people."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And those worlds ordained for the slayers of women (_strī-ghātināṃ lokāḥ_), reviled even by those whom the world condemns to death (_loka-vadhyaiś ca kutsitāḥ_)—yielding up your life here, you shall attain them hereafter (_pretya_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ये लोकवध्यैश्चोरादिभिरपि कुत्सिता अतिदुःखितया परिहृताः स्त्रीघातिनां लोकास्तानिहेदानीं जीवितमुत्सृज्य प्रेत्य प्रतिलप्स्यसे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हे लोकवध्य, एषु चतुर्दशलोकेषु । स्त्रीघातिनां ये कुत्सिता लोकाः । तान् इह जीवितमुत्सृज्य प्रेत्य यातनाशरीरं प्राप्य । प्रतिपत्स्यसे । प्राप्स्यसीत्यर्थः ॥ २३ ॥
 </details>
 </details>
 
@@ -1243,6 +1385,18 @@ high prowess and advancing towards them.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With a host of Rākṣasas of dreadful fury (_bhīma-kopānām_), [Indrajit] checked that oncoming host of forest-dwellers of mighty valor.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आपतन्तमिति लिङ्गव्यत्यय आर्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सायुधैः सहननसाधनैः ॥ २४ ॥
+
+अनीकं अनीकं च ॥ २५-२८ ॥
 </details>
 </details>
 
@@ -1421,6 +1575,16 @@ correct. But that which causes tormentation to the enemies indeed needs to be do
 
 As for what you say, O leaper (_plavaṃgama_), that women must not be slain (_na hantavyāḥ striyaś ceti_)—whatever inflicts torment upon one&#x27;s foes (_pīḍā-karam amitrāṇām_), that very thing must be done!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अमित्राणां शत्रूणां यत्पी-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न हन्तव्या इति यत् ब्रवीषि तत्रोत्तरं शृण्विति वाक्यशेषः ॥ २९ – ३१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1530,6 +1694,11 @@ the sight, fell down on the ground.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Cloven by him along the path of the sacred thread (_yajñopavīta-mārgeṇa_), that ascetic lady of broad hips and lovely aspect fell upon the earth.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यज्ञोपवीतमार्गेण भिन्ना । मार्गशब्दः प्रकारवचनः । यज्ञोपवीतधारणप्रकारेण भिन्नेत्यर्थः । यज्ञोपवीतमादाय भिन्नेति पाठान्तरं । पूर्वं मूर्धजेषु गृहीतामादाय । यज्ञोपवीतभिन्ना यज्ञोपवीतं यथा भवति तथा भिन्ना । यज्ञोपवीतप्रकारेण भिन्नेत्यर्थः ३२ – ३४ ॥
 </details>
 </details>
 
@@ -1670,6 +1839,11 @@ chariot, pleasurefully roared loudly.
 
 Stationed not far off (_adūre pratyavasthitāḥ_), the Vānaras heard the roar of him who stood within that citadel (_tad-durgaṃ saṃśritasya_), bellowing with gaping jaws (_vyāditāsyasya_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यादितास्यस्य व्यात्तास्यस्य । तद्दुर्गं व्यूहीकृतराक्षसपरिवेष्टनरूपम् ॥ ३५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1732,6 +1906,11 @@ difficult of access for others.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having thus struck down Sītā, that evil-minded son of Rāvaṇa became thrilled at heart (_prahṛṣṭa-cetāḥ_); beholding him so jubilant in aspect, the Vānaras, crestfallen in aspect (_viṣaṇṇa-rūpāḥ_), fled away on all sides.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हृष्टरूपं अयन्तहृष्टं । विषण्णरूपाः अत्यन्तं विषण्णाः ॥ ३६ ॥
 </details>
 </details>
 

@@ -44,6 +44,17 @@ Upon Sagara’s passing, the ministers and subjects enthrone the righteous Aṃ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+When Sagara had bowed to the influence of Time, the subjects selected the righteous Aṃśumat for their king.
+</details>
+
+<details><summary>Griffith</summary>
+
+When Sagar thus had bowed to fate, 
+The lords and commons of the state
+</details>
+
 <details><summary>मूलम्</summary>
 
 कालधर्मं गते राम सगरे प्रकृतीजनाः ।  
@@ -91,6 +102,36 @@ Upon Sagara’s passing, the ministers and subjects enthrone the righteous Aṃ�
 
 **Govindarāja (_Bhūṣaṇa_)** defines _kāladharma_ as death—the inevitable law of Time awaiting every born creature (_jātamātrasya kālenāvaśyaṃ prāptavyo dharmaḥ_). On the lengthened _ī_ in _prakṛtījanāḥ_ (‘ministers and subjects’, citing _Vaijayantī_: _prakṛtiḥ sahaje yonāv amātye paramātmani_), **Tilaka** and **Govindarāja** call it an archaic license (_dīrghaś chāndasaḥ_), whereas **Śiromaṇi** justifies it by Pāṇini 6.3.65 (_kṛdikārād aktinaḥ_) because _prakṛti_ functions here as a conventional noun (_saṃjñā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ गङ्गायास्त्रिपथगमनहेतुप्रश्नस्य पूर्वप्रकृतस्य  
+साक्षादुत्तरमाह--कालधर्ममित्यादि ।जातमात्रस्य कालेनावश्यं प्राप्तव्यो  
+धर्मः कालधर्मः, मरणमिति यावत् । प्रकृतीजना इत्यत्र दीर्घश्छान्दसः ।  
+अमात्यवर्गाः । "प्रकृतिः सहजे योनावमात्ये परमात्मनि" इति वैजयन्ती ।  
+रोचयामासुः न्यायप्राप्तत्वादैच्छन्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कालधर्ममिति । प्रकृतीजनाः अमात्याः । रोचयामासुः ऐच्छन्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सगरकर्तृकस्वर्गगमनानन्तरकालिकं वृत्तमाह कालेति । हे राम सगरे कालधम गते  
+सति प्रकृतीजनाः सर्वाः प्रजाः सुधार्मिकमंशुमन्तं राजानं रोचयामासुः  
+राजत्वेनेषुः । प्रकृतिशब्दो दीर्घेकारान्तो ऽपि "कृदिकारादक्तिनः" इति  
+प्रवृत्तेः । क्तिन्नन्तत्वान्न तत्प्रवृत्तिरिति तु भ्रमितव्यम्  
+सञ्ज्ञावाचकत्वेन क्तिजन्तत्वात् । सञ्ज्ञात्वे प्रमाणम् ऽप्रकृतिः सहजे  
+योनावमात्ये परमात्मनिऽ इति वैजयन्ती । एतेन छान्दसो दीर्घ इति  
+भूषणाद्युक्तिर्नादर्तव्या
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ गङ्गायास्त्रिपथगमनहेतुप्रकार एव प्रस्तुतः प्रतिपाद्यते--कालधर्ममित्यादि । संसारिमात्रस्य कालेनावश्यंभावी धर्मः कालधर्मः, मरणमिति यावत् । प्रकृतीजनाः इति छान्दसो दीर्घः । प्रकृतिजनः अमात्ववर्गः । "प्रकृतिस्सहजे योनावमात्ये परमात्मनि" । राजानं रोचयामासुरिति । न्यायप्राप्तत्वादेव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -100,6 +141,20 @@ Upon Sagara’s passing, the ministers and subjects enthrone the righteous Aṃ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O descendant of Raghu, Aṃśumat proved a great ruler. And his son, the celebrated Dilīpa, was also a great king.
+</details>
+
+<details><summary>Griffith</summary>
+
+Approved with ready heart and will 
+Prince Ans'umán his throne to fill.
+
+He ruled, a mighty king, unblamed, 
+Sire of Dilípa justly famed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -139,6 +194,18 @@ Upon Sagara’s passing, the ministers and subjects enthrone the righteous Aṃ�
 
 “That Aṃśumān was a very great king, O delight of the Raghus (_sa rājā sumahān āsīd aṃśumān raghunandana_); and he had a great son renowned by the name of Dilīpa (_tasya putro mahān āsīd dilīpa iti viśrutaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । सः सुमहान् राजासीदित्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । ते रघुनन्दन सः प्रजाभिः राजत्वेन इष्टः अंशुमान् सुमहान् राजा  
+आसीत् । तस्यांशुमतः पुत्रः महान् सर्वपूज्यः दिलीप इति विश्रुतः ख्यातः  
+आसीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -148,6 +215,20 @@ Upon Sagara’s passing, the ministers and subjects enthrone the righteous Aṃ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Raghu’s son, consigning to Dilīpa his kingdom, Aṃśumat entered upon rigid austerities on the romantic summit of the Himavat.
+</details>
+
+<details><summary>Griffith</summary>
+
+To him. his child and worthy heir, 
+The king resigned his kingdom's care,
+
+And on Himálaya's pleasant side 
+His task austere of penance plied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -195,6 +276,36 @@ Assigning the kingdom to Dileepa, oh, Rama of Raghu's dynasty, Amshuman
 
 Why did Aṃśumān abdicate in favor of Dilīpa (_tasmai dilīpe = dilīpāya_, **Tilaka**) and perform severe penance on Himavān? All three commentators supply the purpose: to bring Gaṅgā down to earth for his uncles’ salvation (_pitṛgataye gaṅgāyā bhūlokāvatāraṇāya_, **Tilaka**). Yet as **Govindarāja** and **Śiromaṇi** emphasize, despite thirty-two thousand years of penance he attained only heaven, not Gaṅgā (_svargaṃ lebhe na tu gaṅgām_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्मिन्निति । तपस्तेपे गङ्गाया भूलोकावतरणार्थमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्मिन्निति । हे रघुनन्दन तस्मिन् दिलीपे राज्यं समावेश्य रम्ये  
+हिमवच्छिखरे सुदारुणं तपस्तेपे गङ्गानयनकामनया अंशुमानिति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तस्मिन् राज्यं समावेश्य दिलीपे रघुनन्दन
+
+हिमवच्छिखरे पुण्ये तपस्तेपे सुदारुणम् ॥ ३ ॥
+
+तपस्तेप इति । तपःकर्मकतपेः कर्मवद्भावात् सर्वत्रात्मनेपदमित्युक्तमेव । पितृणां गतय इति शेषः ॥ १।४२।२,३ ॥
+
+॥ १।४२।४,५ ॥ द्वात्रिंशच्च सहस्राणि वर्षाणि सुमहायशाः ।
+
+तपोवनं गतो राम स्वर्गं लेभे तपोधनः ॥ ४ ॥
+
+दिलीपस्तु महातेजाः श्रुत्वा पैतामहं वधम् ।
+
+दुःखोपहतया बुद्ध्या निश्चयं नाध्यगच्छत ॥ ५ ॥
+
+पैतामहं वधमिति । स्वपितामहानां सागराणामपमृत्युमित्यर्थः ॥ १।४२।४,५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -204,6 +315,23 @@ Why did Aṃśumān abdicate in favor of Dilīpa (_tasmai dilīpe = dilīpāya_,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having for the space of thirty-two you sand years carried on austerities in the woods, that highly famous one, crowned with the wealth of asceticism, attained the celestial regions.
+</details>
+
+<details><summary>Griffith</summary>
+
+Bright as a God in clear renown 
+He planned to bring pure Gangá down.
+
+There on his fruitless hope intent 
+Twice sixteen thousand years he spent,
+
+And in the grove of hermits stayed 
+Till bliss in heaven his rites repaid.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -256,6 +384,13 @@ Instead of achieving reward of ascesis in the form of descent of River
 
 “Dwelling in the ascetic forest for thirty-two hundred thousand years (_dvātriṃśacchatasāhasraṃ varṣāṇi tapovanagataḥ_), that king of supreme renown, rich in austerity, attained heaven (_sumahāyaśāḥ rājā svargaṃ lebhe tapodhanaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+द्वात्रिंशच्चेति । द्वात्रिंशत्सहस्राणि वर्षाणि तपोवनगतस्तपोवनं प्राप्तः  
+अत एव तपोधनः राजांशुमान् स्वर्गमेव लेभे । एवेन गङ्गालाभव्यवच्छेदः ।  
+चशब्द एवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -265,6 +400,20 @@ Instead of achieving reward of ascesis in the form of descent of River
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The exceedingly powerful Dilīpa, hearing of the destruction of his grand-fathers, was stricken with grief; yet he could not ascertain his grandfathers, was stricken with grief; yet he could not ascertain his course about it.
+</details>
+
+<details><summary>Griffith</summary>
+
+Dilípa then, the good and great, 
+Soon as he learnt his kinsmen's fate,
+
+Bowed down by woe, with troubled mind, 
+Pondering long no cure could find.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -314,6 +463,32 @@ The great resplendent Dileepa on hearing the elimination of his grandfathers,
 
 **Tilaka** and **Govindarāja** gloss _vadham_ as untimely death (_apamṛtyum_). Why was Dilīpa’s intellect paralyzed by grief? **Govindarāja** explains: he grieved that even after his father Aṃśumān’s grueling austerity, his grand-uncles remained unredeemed (_pitrā duścare tapasi kṛte ’pi teṣāṃ gatir nābhūt_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दिलीप इति । वधम् अपमृत्युम् । दुःखोपहतया पित्रा दुश्चरे तपसि कृते ऽपि  
+तेषां गतिर्नाभूदित्येवंरूपया । नाध्यगच्छत नाध्यगच्छत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दिलीप इति । दुःखोपहतया बुद्ध्या पित्रा दुश्चरे तपसि कृते ऽपि तेषां गतिर्नाभूदिति । नाध्यगच्छत नाध्यगच्छत्
+
+निश्चयानधिगममेवाह कथमित्यादिना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दिलीप इति । महातेजाः दिलीपः पैतामहं पितामहसम्बन्धिनं वधं मृत्युं  
+श्रुत्वैव दुःखोपहतया दुःखाभिभूतयाबुद्ध्या निश्चयं  
+गङ्गानयनोपायविषयकबुद्धिं नाध्यगच्छत न प्राप्नोत् । एतेन चिन्तापरतयैव  
+बहूनि दिनानि व्यतीतानीति ध्वनितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+निश्चयानधिगतिरेवाभिनीयतेकथमित्यादि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -331,6 +506,23 @@ Ever pondering how to bring down Gaṅgā and redeem his ancestors, the righteou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+He constantly thought as to how Gaṅgā could be brought down, how to perform their watery rites, and how to deliver them.
+</details>
+
+<details><summary>Griffith</summary>
+
+'How can I bring,' the mourner sighed, 
+'To cleanse their dust, the heavenly tide?
+
+How can I give them rest, and save 
+Their spirits with the offered wave?'
+
+Long with this thought his bosom skilled 
+In holy discipline was filled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -380,6 +572,15 @@ Dileepa became worried as to how River Ganga is to be alighted onto
 
 Both **Tilaka** and **Govindarāja** note that v. 6 dramatizes (_abhinayati_) Dilīpa’s inner anguish. **Śiromaṇi** traces the three questions as a strict causal chain: how can Gaṅgā be brought down? Without her descent, how can the funeral libation (_jalakriyā_) be offered to ancestors who died an untimely death? And since no other water can save them (_jalāntareṇa eṣāṃ taraṇaṃ na bhaviṣyati_), how can I deliver them?
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चिन्तास्वयपमेवाह कथमिति । गङ्गावतरणं गङ्गाया आगमनं कथं स्यात् । ननु  
+मास्त्वागमनमत आह तेषामपमृत्युप्राप्तानां पितृ़णां जलक्रिया कथं स्यात् ।  
+ननु जलान्तरेण अलक्रियास्त्वित्यत आह कथमेतान् पितृ़न् तारयेयम् एतेन  
+जलान्तरेण जलक्रियया एषां तरणं न भविष्यतीति सूचितम् इति एवंप्रकारेण  
+चिन्तापर एवाभवत् दिलीप इति शेषः । चशब्द एवाथेर्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -389,6 +590,17 @@ Both **Tilaka** and **Govindarāja** note that v. 6 dramatizes (_abhinayati_) Di
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+As that pious one furnished with self-knowledge was always meditating upon this, an eminently virthous son was born to him named Bhagīratha.
+</details>
+
+<details><summary>Griffith</summary>
+
+A son was born, Bhagirath named, 
+Above all men for virtue famed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -437,6 +649,12 @@ To him who is self-mortified and who is always thinking righteously
 
 **Tilaka** glosses _dharmeṇa viditātmanaḥ_ as ‘renowned through righteousness’ (_dharmeṇa prasiddhaḥ_), while **Govindarāja** construes _dharmeṇa_ as the motivating cause of his constant reflection (_dharmeṇa prayojakena cintayataḥ_). On _rājyam akārayat_, all three commentators note the non-causative _ṇic_ (_svārthe ṇic_, equivalent to _akarot_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । नित्यं चिन्तयतः धर्मेण धर्माचरणेन विदितः प्रख्यातः आत्मा  
+स्वरूपं यस्य तस्य दिलीपस्य परमधार्मिकः भगीरथो नाम पुत्रः यज्ञे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -446,6 +664,17 @@ To him who is self-mortified and who is always thinking righteously
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Performing numerous sacrifices, the mighty king Dilīpa reigned for thirty thousand years.
+</details>
+
+<details><summary>Griffith</summary>
+
+Dilipa many a rite ordained, 
+And thirty thousand seasons reigned.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -485,6 +714,36 @@ That great-resplendent king Dileepa on his part performed numerous
 
 “Dilīpa of great splendor offered many sacrifices (_dilīpas tu mahātejā yajñair bahubhir iṣṭavān_), and for thirty thousand years the king governed the kingdom (_triṃśadvarṣasahasrāṇi rājā rājyam akārayat_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दिलीप इति । अकारयत् अकरोत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दिलीपस्त्विति । अकारयत् कृतवान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दिलीप इति । महातेजाः दिलीपस्तु बहुभिः यज्ञैः इष्टवान् ।  
+तद्राज्यकरणसङ्ख्यामाह त्रिंशद्वर्षसहस्राणि राजा दिलीपः राज्यमकारयत् ।  
+रामो राज्यमचीकरदित्यादाविव णिच्प्रयोगः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+दिलीपस्तु महातेजा यज्ञैर्बहुभिरिष्टवान् ।
+
+त्रिंशद्वर्षसहस्राणि राजा राज्यमकारयत् ॥ ८ ॥
+
+अगत्वा निश्चयं राजा तेषामुद्धरणं प्रति ।
+
+व्याधिना नरशार्दूल कालधर्ममुपेयिवान् ॥ ९ ॥
+
+व्याधिनेति । पितृणामुद्धरणालाभजदुःखजेनेति शेषः ॥ १।४२।७,८,९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -494,6 +753,17 @@ That great-resplendent king Dileepa on his part performed numerous
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And without having arrived at any definite decision in regard to their deliverance, the king, O puissant one, being attacked with an ailment, breathed his last.
+</details>
+
+<details><summary>Griffith</summary>
+
+But when no hope the king could see 
+His kinsmen from their woe to free,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -542,6 +812,18 @@ Oh, tigerly-man Rama, that king Dileepa by not attaining any choice
 
 **Tilaka** explains that Dilīpa’s fatal illness arose from his unceasing sorrow at failing to rescue his ancestors (_pitṝṇām uddharaṇālābhajanyaduḥkhajena vyādhinā_). Crucially, **Tilaka** cautions readers that this early Dilīpa (father of Bhagīratha) is distinct from his later descendant Dilīpa (father of Raghu) celebrated by Kālidāsa (_taddilīpavaṃśajo raghuputrako dilīpaḥ kālidāsokto ’nya eveti bodhyam_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+व्याधिना पितृणामुद्धरणालाभजन्यदुःखजेन । तद्दिलीपवंशजो रघुपुत्रो दिलीपः कालिदासोक्तो ऽन्य एवेति बोध्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अगत्वेति । हे नरशार्दूल राजा दिलीपस्तेषामपमृत्युं प्राप्तानां  
+पितृ़णामुद्धरणं प्रति निश्चयमगत्वा अप्राप्य व्याधिना कालधर्ममुपेयिवान्  
+प्राप
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -551,6 +833,20 @@ Oh, tigerly-man Rama, that king Dileepa by not attaining any choice
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having sprinkled his son Bhagīratha in the way of installing him in the kingdom, that prime of men, the king, by virtue of his own acts, repaired to the region of Indra.
+</details>
+
+<details><summary>Griffith</summary>
+
+The lord of men, by sickness tried, 
+Obeyed the law of fate, and died;
+
+He left the kingdom to his son, 
+And gained the heaven his deeds had won.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -589,6 +885,17 @@ That best one among men, namely king Dileepa, on anointing his son
 
 “Having consecrated his son Bhagīratha upon the throne (_rājye bhagīrathaṃ putram abhiṣicya_), that bull among men, the king, departed to the world of Indra through the merit of his own deeds alone (_indralokaṃ gato rājā svārjitenaiva karmaṇā nararṣabhaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कालधर्मप्राप्तिप्रकारं वर्णयन्नाह इन्द्रेति । राज्ये पुत्रं  
+भगीरथमभिषिच्य स्वार्जितेन कर्मणैव राजा दिलीपः इन्द्रलोकं गत
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ननु राज्ये पुत्रं भगीरथमभिषिच्य इन्द्रलोकं दिलीपो गतवानिति इहोच्यते । कालिदासस्तु दिलीपपुत्रं रघुमाह । किमिह प्रमाणम् ? उभयमपि प्रमाणम् । भगीरथपुत्रकदिलीपादन्य एव तद्वंश्यो रघुपुत्रकदिलीप इति
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -608,6 +915,28 @@ Childless and devoted to bringing down Gaṅgā, the royal sage Bhagīratha entr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O descendant of Raghu, that royal saint Bhagīratha was possessed of righteousness. And being without issue, and desiring to obtain it, the mighty monarch consigned his kingdom and his subjects to the care of his counsellors, and engaged in bringing down Gaṅgā.
+</details>
+
+<details><summary>Griffith</summary>
+
+The good Bhagirath, royal sage. Had no fair son to cheer his age.
+
+He, great in glory, pure in will, 
+Longing for sons was childless still.
+
+Then on one wish, one thought intent, 
+Planning the heavenly stream's descent,
+
+Leaving his ministers the care 
+And burden of his state to bear,
+
+Dwelling in far Gokarna he 
+Engaged in long austerity.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -691,6 +1020,42 @@ The five-fires are *pancaagni-s* the four earthly fires in four
 
 In the Southern reading _prajākāmaḥ sa ca prajāḥ_, **Tilaka** construes the accusative plural _prajāḥ_ across the verse boundary (_yugmakam_) with _mantriṣv ādhāya_: desiring offspring to prevent his line’s extinction, Bhagīratha placed his subjects (_prajāḥ_) and kingdom (_tad rājyam_) in the care of his ministers (whereas **Govindarāja** and **Śiromaṇi** read _sa cāprajaḥ_, ‘being childless’). Both **Tilaka** and **Govindarāja** identify _Gokarṇa_ either as a sacred peak at the foot of Himavān (_himavatpādaviśeṣaḥ_) or as the southern Śaiva pilgrimage site.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भगीरथ इति । अनपत्यः अत एव प्रजाकामो ऽभूत् । स चाप्रज इत्युत्तरशेषः ॥  
+१।४२।११,१२ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स चाप्रज इत्यस्य मन्त्रिष्वाधायेत्युत्तरेणान्वयः । प्रस्तावाद्राज्यं च मन्त्रिष्वाधाय गङ्गावतरणेच्छुस्तप आतिष्ठत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भगीरथ इति । हे रघुनन्दन राजर्षिः धार्मिकः धर्मनिरतः भगीरथस्तु अनपत्यः  
+अपत्यरहित आसीदिति शेषः । हे रघुनन्दन अप्रजाः अपत्यरहितः अत एव प्रजाकामः  
+अपत्यविषयकेच्छावान् सा भगीरथः मन्त्रिषु तद्राज्यमाधाय नियुज्य गङ्गावतरणे  
+गङ्गानयने रतः अत एव गोकर्णे गोकर्णाभिधमहादेवसमीपे ऊर्ध्वबाहुः पञ्चतपाः  
+पञ्चानां पार्श्वचतुष्टयवर्तिवह्न्यूर्ध्ववर्तिसूर्याणां मध्ये तपो यस्य  
+उक्तैः पञ्चभिस्तपो यस्येति वा मासाहारः मासे मासान्ते आहारो भोजनं यस्य  
+जितेन्द्रियः सन् दीर्घं तपः समातिष्ठत् अकरोत् । चशब्दो हेत्वर्थे  
+सार्धश्लोकद्वयमेकान्वयि ॥ १।४२।११,१२ ॥
+
+तस्येति । हे महाबाहो घोरे तपसि तिष्ठतस्तस्य भगीरथस्य वर्षसहस्राणि  
+अतीतानि व्यतीतानि अत एव महात्मनस्तस्य वर्षसहस्राणि अतीतानि व्यतीतानि अत  
+एव महात्मनस्तस्य राज्ञो भगीरथस्य उपरि भगवान् सकलसामर्थ्यविशिष्टः  
+प्रजानां पतिः स्वामी अत एव ईश्वरो नियन्ता ब्रह्मा सुप्रीतो ऽभवदिति शेषः  
+। सार्धश्लोकः सम्मिलितान्वयी
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अनपत्य इत्यादि व्याकृतचरः
+
+गोकर्णःहैमवतपादविशेष एव । तपस उत्तरत्रैव गन्तव्यत्वात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -701,6 +1066,23 @@ In the Southern reading _prajākāmaḥ sa ca prajāḥ_, **Tilaka** construes t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O Raghu’s descendant, restraining his senses, and eating once a month, and surrounding himself with five fires, and with arms upraised, he for a long lapse of time performed austerities at Gokarṇa.
+</details>
+
+<details><summary>Griffith</summary>
+
+With senses checked, with arms upraised, 
+Five fires around and o'er him blazed.
+
+Each weary month the hermit passed 
+Breaking but once his awful fast.
+
+In winter's chill the brook his bed, 
+In rain, the clouds to screen his head.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -732,6 +1114,27 @@ In the Southern reading _prajākāmaḥ sa ca prajāḥ_, **Tilaka** construes t
 
 All three commentators explain _pañcatapāḥ_ as performing penance amidst five fires—four blazing fires kindled in the four cardinal directions and the scorching sun overhead (_pañcāgnimadhye tapo yasya_)—while _māsāhāraḥ_ means taking nourishment only once at the end of each month (_māse gate āhāro yasya_). **Govindarāja** notes that both are middle-term-eliding compounds (_madhyamapadalopī samāsaḥ_) sanctioned under the _pṛṣodarādi_ class.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । गोकर्णे हिमवत्पादविशेषे । पञ्चाग्नयः चतुर्षु पाश्वेष्वग्नय उपरि  
+सूर्यश्च, तेषां मध्ये तपो यस्य सः पञ्चतपाः । मासस्य सकृदाहारो यस्य सः  
+मासाहारः । उभयत्र मध्यमपदलोपी समासः । पृषोदरादित्वात्साधुत्वम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स इति । पञ्चतपाः पञ्चानामग्नीनां मध्ये तपो यस्य । मासाहारः मासे गते आहारो यस्य सः
+
+तस्य राज्ञो महात्मन इत्यस्य सुप्रीत इत्युत्तरेण सम्बन्धः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अतीतानि महाबाहो तस्य राज्ञो महात्मनः ।
+
+पञ्चाग्निमध्ये तपो यस्य सः पञ्चतपाः । मासस्य सकृदाहारो यस्य सः मासाहारः । उभावपि मध्यमपदलोपिसमासौ । परः पृषोदरादित्वात्साधुत्वमित्याह । तदसत्यत्र वर्णविकारलोपादेशादि श्मशानबलाहकादिवत्, तत्रैव तेन साधुताया वक्तव्यत्वात् । काकदन्तपरीक्षां करिष्यामीति शाब्दिकत्वमत्या बहुस्थले मृषाप्राप्तीर्वदति । तत्सर्वं मदुच्यमानरीतिदृक्शाब्दिकशिरोमणीनाममत्सराणां सुदर्शमित्यर्थवादाः अशक्यगणनातो नानुद्यन्ते । तदप्युच्यमानरीतितः पदवाक्यसाहित्यनिष्णातसूरिदर्शनम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -742,6 +1145,21 @@ All three commentators explain _pañcatapāḥ_ as performing penance amidst fiv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And as he was performing his terrible austerities, a thousand years rolled away.
+
+And thereat that possessor of the six attributes and lord of all creatures, Brahmā, was well pleased with that high-souled monarch. And presenting himself together with the celestials, the Grand-sire thus spoke to the high-souled Bhagīratha engaged in austerities.
+
+O Bhagīratha, O mighty monarch, pleased am I with you.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thousands of years he thus endured 
+Till Brahmá's favour was assured,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -816,6 +1234,33 @@ Forefather Brahma then arrived along with assemblages of gods, and
 
 **Tilaka** and **Śiromaṇi** construe the genitive _tasya rājño mahātmanaḥ_ with _suprīto bhagavān brahmā_: after thousands of years of fierce austerity had elapsed, Lord Brahmā, pleased with that high-souled king, came in person with the hosts of gods.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । अथ उपगमनानन्तरम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भगीरथेति । तपसा पितामहोद्धारप्रवृत्त्या चेति चकारस्यार्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः सुप्रसादानन्तरं पितामहो ब्रह्मा सुरगणैः सार्धमुपागम्य  
+प्राप्य महात्मानमतिप्रयत्नवन्तं तप्यमानं भगीरथमथ मङ्गलवचनमब्रवीत् ।  
+तद्वचनमेवाह हे सुव्रत हे महातेजः हे भगीरथ हे जनाधिप ते सुतप्तेन तपसा अहं  
+प्रीतः अतः वरं वरय । चशब्दो हेत्वर्थे ॥ १।४२।१४,१५ ॥
+
+तमिति । महातेजाः महाभागः परमभाग्यविशिष्टः कृताञ्जलिः  
+प्रणतिसूचकबद्धयुगलकरः उपस्थितः समीपं प्राप्तो भगीरथस्तं प्रसन्नं  
+सर्वलोकपितामहं ब्रह्माणमुवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रजानां पतिरिति स्वापत्यत्वादेव । ईश्वर इति अनन्यसामान्यतया सर्वसंसारपञ्चकृत्यप्रवर्तकत्वात्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -833,6 +1278,30 @@ Bidden by Brahmā to choose a boon, Bhagīratha prays first that his great-grand
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O lord of men, on account of your ardent austerities: do you, O you of excellent vows, ask for the boon you would have.
+</details>
+
+<details><summary>Griffith</summary>
+
+And the high Lord of living things 
+Looked kindly on his sufferings.
+
+With trooping Gods the Sire came near 
+The king who plied his task austere:
+
+'Blest Monarch, of a glorious race, 
+Thy fervent rites have won my grace.
+
+Well hast thou wrought thine awful task: 
+Some boon in turn, O Hermit, ask.' [^gr1_1_43_p1_n1] [^gr1_1_43_p1_n2]
+
+[^gr1_1_43_p1_n1]: A famous and venerated region near the Malabar coast.
+
+[^gr1_1_43_p1_n2]: That is four fires and the sun.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -889,6 +1358,23 @@ Oh, great king Bhageeratha, oh, lord of the people, I am delighted
 
 When Bhagīratha says ‘if there is fruit to my penance’ (_yady asti tapasaḥ phalam_), does he doubt the efficacy of _tapas_? **Tilaka** explains that this conditional phrasing expresses unshakable conviction through polite deference, just like the Vedic idiom ‘if the Vedas be authoritative’ (_āstikyasaṃdigdhe saṃdigdhavacanaṃ vedāś cet pramāṇaṃ syur itivat_).
 </details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+भगीरथ महाभाग प्रीतस्ते ऽहं जनेश्वर
+
+तपसा च सुतप्तेन वरं वरय सुव्रत ॥ १६ ॥
+
+तमुवाच महातेजाः सर्वलोकपितामहम् ।
+
+भगीरथो महाभागः कृताञ्जलिरुपस्थितः ॥ १७ ॥
+
+यदि मे भगवन् प्रीतो यद्यास्ति तपसः फलम् ।
+
+सगरस्यात्मजास्सर्वे मत्तस्सलिलमाप्नुयुः ॥ १८ ॥
+
+यदि प्रीतः, यद्यस्ति इति वादो दुःखातिशयात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -898,6 +1384,20 @@ When Bhagīratha says ‘if there is fruit to my penance’ (_yady asti tapasa�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon that great car-warrior, the highly powerful and mighty-armed Bhagīratha, with clasped hands, said to the grand sire of all creatures,
+</details>
+
+<details><summary>Griffith</summary>
+
+Bhagirath, rich in glory's light, 
+The hero with the arm of might,
+
+Thus to the Lord of earth and sky 
+Raised suppliant hands and made reply:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -950,6 +1450,20 @@ That great resplendent and highly fortunate king Bhageeratha then remaining
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+If adorable one, you are pleased with me, if you would grant me the fruit of my asceticism, may Sagara’s sons receive water at my hands; and on the ashes of those high-souled ones being laved by the waters of Gaṅgā, may my great-grand-father without fail repair to heaven!
+</details>
+
+<details><summary>Griffith</summary>
+
+'If the great God his favour deigns, 
+And my long toil its fruit obtains,
+
+Let Sagar's sons receive from me 
+Libations that they long to see.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यदि मे भगवान् प्रीतो यद्यस्ति तपसःफलम् ।  
@@ -997,6 +1511,18 @@ Oh, god, if you are satisfied with my ascesis, and if there is any
 
 “‘If the Blessed Lord is pleased with me, and if there is fruit to my austerity (_yadi me bhagavān prīto yady asti tapasaḥ phalam_), may all the sons of Sagara receive funeral libation-water from me (_sagarasyātmajāḥ sarve mattaḥ salilam āpnuyuḥ_)!
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदि मे भगवन्नित्यादि । असन्दिग्धे सन्दिग्धवचनं ऽवेदाश्चेत्प्रमाणम्ऽ इतिवत् । सलिलम् स्पर्शमात्रेण स्वर्गतिसाधनं सलिलम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह यदीति । भगवन् हे ब्रह्मन् यदि भवान् मे प्रीतः अस्ति तपसः फलं  
+चास्ति तर्हि सर्वे सगरस्यात्मजाः सलिलं गङ्गाजलं मत्त आप्नुयुः  
+प्राप्नुयुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1006,6 +1532,15 @@ Oh, god, if you are satisfied with my ascesis, and if there is any
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Let Gangá with her holy wave 
+The ashes of the heroes lave,
+
+That so my kinsmen may ascend 
+To heavenly bliss that ne'er shall end.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1058,6 +1593,28 @@ While the ashes of these great souls are drenched with the waters
 
 Clarifying what kind of water he seeks in v. 18 (_abhīṣṭaviśeṣaguṇakasalilaprāptim_, **Tilaka**), Bhagīratha specifies that when their ashes are drenched by Gaṅgā’s stream, all his great-grandfathers (_prapitāmahāḥ_) should attain _atyantaṃ svargam_—which **Tilaka**, **Govindarāja**, and **Śiromaṇi** all gloss as imperishable, unending heaven (_antam dhvaṃsam atikrāntam akṣayyam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं सलिलाप्तिरन्यच्चेत्याह--गङ्गाया इति । अत्यन्तम् अक्षय्यम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गङ्गाया इति । स्वर्गं गच्छेयुरत्यन्तमिति । अत्यन्तमक्षय्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गङ्गाया इति । एषां महात्मनां भस्मनि गङ्गायाः सलिलक्लिन्ने सति अत्यन्तम्  
+अन्तं ध्वंसमतिक्रान्तमक्षय्यमित्यर्थः स्वर्गं सर्वे मे प्रपितामहाः  
+गच्छेयुः प्राप्नुयुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मत्तस्सलिलमाप्नुयुरिति--कीजृशमित्यपेक्षायांगङ्गाया इत्यादि । एषां भस्मनि गङ्गायास्सलिलक्लिन्न एव स्वर्गं गच्छेयुः, नान्यथा तथा गरुत्मद्वचनात् । अतस्तादृशं सलिलं मत्तः आप्नुयुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1067,6 +1624,20 @@ Clarifying what kind of water he seeks in v. 18 (_abhīṣṭaviśeṣaguṇakas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O divine one, I beseech you, may our line never languish for want of offspring. May, O God, this prime boon light upon Ikṣvāku’s race!
+</details>
+
+<details><summary>Griffith</summary>
+
+And give, I pray, O God, a son, 
+Nor let my house be all undone.
+
+Sire of the worlds! be this the grace
+Bestowed upon Ikshváku's race.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1114,6 +1685,30 @@ Oh, god, I indeed pray for offspring in our Ikshvaku dynasty, let
 
 Why does Bhagīratha ask for progeny (_saṃtatyai_) as his second boon (_varaḥ paraḥ = dvitīyo varaḥ_)? **Govindarāja** recalls v. 11 (_prajākāmaḥ_)—even when departing for penance, he desired an heir so the Ikṣvāku line would not perish (_nāvasīdet kulaṃ ca naḥ_). **Tilaka** remarks that by praying first for his ancestors’ liberation and second for posterity, Bhagīratha’s benevolence toward both past and future generations is shone forth (_pūrvaparopakāritā bhagīrathasya darśitā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दया चेति । इक्ष्वाकूणां कुले जातस्य मे सन्ततिर्देया, यया नः कुलं  
+नावसीदेत् । एष वरः परः द्वितीयो वरो ऽस्त्वित्यन्वयः । तपसे  
+निर्गमदशायामपि हि प्रजाकाम इत्युक्तम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+देयेति । इक्ष्वाकूणां कुले जातस्य मे सन्ततिर्देया, यया नः कुलं नावसीदेत् एष वरः परो द्वितीयो ऽस्त्वित्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वरान्तरं प्रार्थयते देयेति । हे देव सन्ततिः पुत्रश्च मे मह्यं देया यतो  
+नो ऽस्माकं कुलं नावसीदेत् इक्ष्वाकूणां कुले जातस्य मे एषः परो द्वितीयो  
+देवः प्रमोदकारकः वरो ऽस्तु
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इक्ष्वाकूनां कुल इति । उत्पन्नस्य मम इति शेषः । परो वर इति । द्वितीयो वर इत्यर्थः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1131,6 +1726,17 @@ Granting Bhagīratha’s noble prayer, Lord Brahmā warns him that the earth can
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+When the king had said this, the Grand-sire addressed him these sweet and auspicious words composed of melting letters.
+</details>
+
+<details><summary>Griffith</summary>
+
+The Sire, when thus the king had prayed, 
+In sweet kind words his answer made.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1184,6 +1790,13 @@ The Forefather of all the worlds, Brahma, then replied the king who
 
 **Govindarāja** and **Śiromaṇi** distinguish _madhurām_ (delightful in its substance and meaning, _manoharām_) from _madhurākṣarām_ (melodious in its syllables). By pronouncing _evaṃ bhavatu_ and addressing Bhagīratha as _ikṣvākukulavardhana_ (‘increaser of Ikṣvāku’s line’), Brahmā grants both boons at once.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उक्तेति । उक्तवाक्यमुच्चारितप्रार्थनावचनं राजानं भगीरथं सर्वलोकपितामहो  
+ब्रह्मा शुभां शुभहेतुभूतामेव मधुरां मनोहरां मधुराक्षरां  
+मनोहराक्षरविशिष्टां वाणीं प्रत्युवाच । तुशब्द एवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1193,6 +1806,20 @@ The Forefather of all the worlds, Brahma, then replied the king who
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O mighty car-warrior Bhagīratha, high is this your aim. Be it so, good betide you, you enhancer of the Ikṣvāku line.
+</details>
+
+<details><summary>Griffith</summary>
+
+'High, high thy thought and wishes are, 
+Bhagirath of the mighty car!
+
+Ikshváku's line is blest in thee, 
+And as thou prayest it shall be.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1232,6 +1859,28 @@ Oh, top-speeded chariot-rider Bhageeratha, this aspiration of yours
 
 “‘Great is this desire of yours, O great-charioteer Bhagīratha (_manoratho mahān eṣa bhagīratha mahāratha_)! So let it be—blessings be upon you, O increaser of the house of Ikṣvāku (_evaṃ bhavatu bhadraṃ te ikṣvākukulavardhana_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मनोरथ इति । मनोरथः, तावकः इति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रतिवचनमेवाह मनोरथ इति । हे महारथ हे भगीरथ हे इक्ष्वाकुकुलर्धन एष ते  
+महान्
+
+मनोरथः एवं सिद्धो भवतु ते भद्रं कल्याणमस्तु
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मनोरथो महानेएः भगीरथ महारथ
+
+एवं भवतु, भद्रं ते, इक्ष्वाकुकुलवर्धन ॥ २२ ॥
+
+मनोरथ इति । तावक इति शेषः ॥ १।४२।२१,२२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1241,6 +1890,23 @@ Oh, top-speeded chariot-rider Bhageeratha, this aspiration of yours
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This Haimavatī Gaṅgā, Himavat’s elder daughter, even her to hold, O king do you employ Hara.
+</details>
+
+<details><summary>Griffith</summary>
+
+Gangá, whose waves in Swarga flow, 
+Is daughter of the Lord of Snow.
+
+Win S'iva that his aid be lent 
+To hold her in her mid descent,
+
+For earth alone will never bear 
+Those torrents hurled from upper air;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1294,6 +1960,26 @@ This Ganga is the one with snow-broth, the elder daughter of Himavanta,
 
 Why does Brahmā use the proximate pronoun _iyam_ (‘this Gaṅgā’)? **Tilaka** explains that celestial Gaṅgā was standing right beside Brahmā (_svasamīpe sthitatvād iyam iti nirdeśaḥ_), while **Govindarāja** takes it as pointing to her proximity to Himavān where Bhagīratha was performing penance. Because the earth cannot withstand her torrential fall, none save the trident-wielder Śiva (_Śūlinaḥ_) can bear her; hence Śiva must be propitiated (_niyujyatāṃ prārthyatām_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इयमिति । इयं सन्निहिता । हैमवती हिमवत्सन्निहिता । धारयितुं शक्तः हरः  
+तत्र धारणे नियुज्यतां प्रार्थ्यताम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इयमिति । इयं हैमवती गङ्गा । कथमिति चेत्, हिमवतः ज्येष्ठा सुता
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इयमिति । हैमवती हिमवत्समीपवर्तिनी हिमवतो ज्येष्ठा सुता या इयं प्रसिद्धा  
+गङ्गा तां तत्र
+
+गङ्गागमनसमये धारयितुं हरः एव नियुज्यतां प्रार्थ्यताम् । वैशब्द एवार्थे  
+तेन तद्धारणसामर्थ्यं शिवातिरिक्तस्य नास्तीति बोधितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1303,6 +1989,17 @@ Why does Brahmā use the proximate pronoun _iyam_ (‘this Gaṅgā’)? **Tilak
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+For Gaṅgā’s fall, O king, Earth will not be able to sustain. And to hold her, O king find I none save the wielder of the Trident.’
+</details>
+
+<details><summary>Griffith</summary>
+
+And none may hold her weight but He, 
+The Trident wielding deity.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1346,6 +2043,28 @@ _________________
 
 “‘The earth will not be able to endure the fall of Gaṅgā, O King (_gaṅgāyāḥ patanaṃ rājan pṛthivī na sahiṣyate_); to sustain her, O King, I behold no one other than the trident-bearing Śiva (_tāṃ vai dhārayituṃ rājan nānyaṃ paśyāmi śūlinaḥ_)!’
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गङ्गाया इति । धारयितुम्, शक्तमिति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गङ्गाया इति । पृथिवी तां धारयितुं न सहिष्यति । तत्र पृथिवीस्थाने हरो नियुज्यताम्, प्रार्थ्यताम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु पृथिव्येव धारयिष्यतीत्यत आह गङ्गाया इति । हे राजन् गङ्गायाः पतनं  
+पृथिवी न सहिष्यते अतो हे राजन् तां गङ्गां धारयितुं शूलिनः शिवादन्यं न  
+पश्यामि । वैशब्दः शीघ्रार्थकः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कुतो हरनियोग इत्यतः--गङ्गाया इत्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1355,6 +2074,20 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having thus addressed the monarch, and greeted Gaṅgā, the creator of the worlds repaired to heaven with the celestials.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thus having said, the Lord supreme 
+Addressed him to the heavenly stream;
+
+And then with Gods and Maruts went 
+To heaven above the firmament.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1423,6 +2156,34 @@ _________________
 **42.25 & Colophon (gaṅgāṃ cābhāṣya)**
 
 What did Brahmā say when addressing Gaṅgā (_gaṅgāṃ cābhāṣya_) before ascending to heaven? Both **Tilaka** and **Govindarāja** supply his paternal directive: “My child, bestow your grace upon the king at the proper time!” (_vatse rājānaṃ yathākālam anugṛhāṇety uktvā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिञ्जीराख्याने  
+बालकाण्डव्याख्याने द्विचत्वारिंशः सर्गः ॥ ४२ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तमेवमिति । गङ्गामाभाष्य ऽअस्य मनोरथं पूरयऽ इति गङ्गामाभाष्य गङ्गां प्रत्युक्त्वा । देवैः आजानजैः । मरुद्गणैः कर्मदेवैः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । लोककृद्ब्रह्मा राजानं तं भगीरथमेवमुक्त्वा गङ्गां चाभाष्य  
+एतद्भगीरथप्रार्थनासिद्धिस्त्वया कर्तव्येत्युक्त्वा सर्वैर्देवैः  
+सर्वैर्मरुद्गणैः सह त्रिदिवं स्वं लोकं जगाम पुनर्मरुद्गणोपादानं  
+ब्राह्मणवशिष्ठन्यायेनेति बोध्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे द्विचत्वारिंशः सर्गः
+
+--
+
+गङ्गां चाभाष्येति । वत्से१ राजानं यथाकालमनुगृहाणेत्युक्त्वेति यावत् । देवैः--आजानजैः । मरुद्गणाः--कर्मदेवाः । २मरु (२५)मानः सर्गः
 </details>
 </details>
 

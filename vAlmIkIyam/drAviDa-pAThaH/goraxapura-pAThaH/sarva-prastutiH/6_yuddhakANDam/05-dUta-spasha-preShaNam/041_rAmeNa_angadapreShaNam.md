@@ -45,6 +45,15 @@ Embracing the battle-scarred Sugrīva upon his return, Rāma affectionately chid
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+When Ráma saw each bloody trace 
+On King Sugríva's limbs and face,
+
+He cried, while, sorrowing at the view, 
+His arms about his friend he threw:
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथ तस्मिन् निमित्तानि दृष्ट्वा लक्ष्मणपूर्वजः ।  
@@ -89,6 +98,11 @@ Then, beholding the battle-marks (_nimittāni_) upon him, Rāma, the elder broth
 
 Introducing the forty-first _sarga_ on the investment of Laṅkā (अथ लङ्कावरोधः एकचत्वारिंशे), _Tilaka_ and _Bhūṣaṇa_ take तस्मिन् निमित्तानि as the bloody wound-marks on Sugrīva's body (क्षतजादिरूपाणि युद्धचिह्नानि), whereas _Śiromaṇi_ also notes the sense of portents at that moment (तस्मिन्समये). Govindarāja observes that Rāma's rebuke `kings do not act thus' (न कुर्वन्ति जनेश्वराः) is spoken out of respectful solicitude: when servants like us are at hand, a monarch should not hazard his own person (अस्मादृशपरिजने विद्यमाने न कुर्वन्तीत्यादरोक्तिः).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ लङ्कावरोध एकचत्वारिंशे – अथेति ॥ तस्मिन् सुग्रीवे । निमित्तानि युद्धचिह्नानि । निमित्तं हेतुलक्ष्मणोः इत्यमरः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -98,6 +112,15 @@ Introducing the forty-first _sarga_ on the investment of Laṅkā (अथ लङ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Too venturous chieftain, kings like us 
+Bring not their lives in peril thus;
+
+Nor, save when counsel shows the need, 
+Attempt so bold, so rash a deed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -140,6 +163,16 @@ is not seemly in a king."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Without taking counsel with me, you performed this rash deed (_sāhasam_); lords of men (_janeśvarāḥ_) do not commit actions fraught with such rashness.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जनेश्वरा नृपाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जनेश्वराः राजानः । न कुर्वन्ति अस्मादृशपरिजने विद्यमाने न कुर्वन्तीत्यादरोक्तिः ॥ २ ॥
 </details>
 </details>
 
@@ -193,6 +226,16 @@ you, causing me, this army and Vibhishana great anxiety."
 
 Having placed me, this army, and this Vibhīṣaṇa in suspense (_saṃśaye_), O hero, fond of daring, you carried out this painful act of temerity!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संशये स्थाप्येति । अतिघोरशत्रुसमीपं गतः कथमागमिष्यति राजेति बहुचिन्तामग्नं कृत्वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संशये संशयपदे । त्वत्साहसेऽस्मदादीनां जीवनं दुर्लभमिति भावः ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -204,6 +247,11 @@ Having placed me, this army, and this Vibhīṣaṇa in suspense (_saṃśaye_),
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Remember.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -257,6 +305,16 @@ Bharata, Lakshmana or still younger Shatrughna or even with my own person."
 
 On the euphemistic clause त्वयि किंचित्समापन्ने (`if anything should happen to you'), _Tilaka_ cites the maxim that one must never utter an inauspicious word (नाश्लीलं कीर्तयेत्) for a loved one. Govindarāja compares Rāma's overflowing tenderness (वात्सल्यातिशयः) to a mother cow forgetting her older calf in her fondness for a newborn (अभिनववत्सवात्सल्येन पूर्ववत्समनभिलषन्ती वत्सका गौः), declaring that without Sugrīva neither Sītā—half his own self—nor Bharata, Lakṣmaṇa, Śatrughna, nor his own life would hold any value.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इदानीं घोरयुद्धप्राप्तावेवंविधमस्माभिः सहासम्मन्त्र्य कार्यमितः परं मा कृथाः । त्वयि किंचित्समापन्ने । दैवात्तवापमानादिप्राप्तावित्यर्थः । ‘नाश्लीलं कीर्तयेत्ऽ इत्युक्तेरेवं वादः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इदानीमित्यादि श्लोकद्वयम् ॥ इदानीं अद्यप्रभृति । अचिन्तितं अविचारितं । एवंविधं साहसं मा कृथाः । कुत इत्यत्राह – त्वयीति त्वयि किञ्चित्समापन्ने । – वानरेति संबोधनं । प्राप्ते मम सीतया कि कार्यं किं प्रयोजनं । अभिनववत्सवात्सल्येन पूर्ववत्समनमिलषन्त्या वत्सलाया गोरिव नित्यानपायिनीमपि सीतामनादृत्य तदानीमाश्रिते वानरमात्रेऽत्यभिनिवेशं कुर्वतो रामस्य वात्सल्यातिशय उच्यते । सीतया । अर्धो वा एष आत्मनो यत्पत्नी इत्यर्धशरीरभूतया न मे किञ्चित्कार्यं । भरतेन यवीयसेति कनिष्ठत्वमुच्यते । भ्राता स्वा मूर्तिरात्मनः इत्युक्तभरतादिनापि न मे किञ्चित्प्रयोजनं । स्वशरीरेण वा आत्मानं सर्वथा रक्षेद्दारैरपि धनैरपि इत्युक्तशरीरेण वा किं क्रियते ॥ ४-५ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -277,6 +335,12 @@ Declaring that he would have abandoned his life after fulfilling his vows had Su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I, Vibhíshan all 
+Have sorrowed fearing for thy fall.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -351,6 +415,20 @@ _____________
 
 Śivasahāya and Rāma Varmā explain why Rāma says he would first slay Rāvaṇa, crown Vibhīṣaṇa, and install Bharata before abandoning his body (त्यक्ष्ये देहम्): even in grief for Sugrīva, Rāma could not leave his martial vow unfulfilled (प्रतिज्ञानिर्वाहार्थम्), let Vibhīṣaṇa's refuge fail (शरणागतिवैकल्यात्), or allow the ancestral Ikṣvāku realm to perish (कुलधर्मोच्छेदात्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वयि चानागते पूर्वं त्वदागमनात्पूर्वम् । यदि तव विपत्तिः स्यात् । तर्हीति शेषः । इति वक्ष्यमाणप्रकारा मतिर्मे निश्चिताभूत् । भगवन्कथमेवं मयि तव प्राकृत इव शङ्केत्यत्राह - जानतश्चापीति । ऽअतिस्नेहपापशङ्कीऽ इति न्यायादित्याशयः ।
+
+तां मतिं दर्शयति-हत्वेति । अभिषिच्येति प्रतिज्ञायाः साधनीयत्वादित्याशयः ।
+
+महाबलेत्यन्तं मतिकथनम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एतदेव प्रपञ्चयति — त्वयीत्यादिना ॥ पूर्वं त्वय्यनागते सति । इति वक्ष्यमाणप्रकारेण मे मतिः निश्चितासीत् । जानतश्चापीति विशेषणेन अस्थाने भयशङ्कित्वोक्त्या वात्सल्यातिशय उक्तः । इतिशब्दार्थमाह-हत्वेति ॥ प्रतिज्ञानिर्वाहार्थमिति भावः । अभिषिच्येति । अन्यथा शरणागतिवैफल्यादिति भावः । भरत इति । अन्यथा कुलधर्मोच्छेदादिति भावः । महाबलेत्यनन्तरमितिकरणस्यान्वयः ॥ ६–७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -361,6 +439,18 @@ _____________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O do not--for us all I speak-- 
+These desperate adventures seek,
+
+'I could not,' cried Sugríva, 'brook 
+Upon the giant king to look,
+
+Nor challenge to the deadly strife 
+The fiend who robbed thee of thy wife.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -394,6 +484,16 @@ _____________
 
 On Sugrīva's reply, _Tilaka_ and _Śiromaṇi_ gloss विक्रमम् as his capacity to crush the foe (परबलमर्दनसामर्थ्यम्), whereas Govindarāja, reading पौरुषमात्मनः, interprets it as the duty of a devoted servant (त्वद्दास्यरूपं पुरुषधर्मम्)—hence his act was service, not recklessness (दासस्य कर्मैतत् न तु साहसम्). Both _Tilaka_ and _Bhūṣaṇa_ note the _ārṣa_ vowel shortening in लक्ष्मिसम्पन्नम्, with Govindarāja citing Pāṇini's rule (इको ह्रस्वोऽङ्यो गालवस्य).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आत्मनो विक्रमं स्वस्य परपराक्रमसंहारसामर्थ्यं जानन्स्र्वानुभवेनावगच्छन्कथं मर्षयामि । न कथमपीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तमेवमित्यादिसार्धश्लोकः ॥ पौरुषं त्वद्दास्यरूपं पुरुषधर्ममित्यर्थः । अतएवहि पूर्वं रावणान्तिके दासोस्मीत्युक्तवान् । जानन्नित्यनेन दासस्य कर्मैवेदं नतु साहसमित्युच्यते ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -403,6 +503,12 @@ On Sugrīva's reply, _Tilaka_ and _Śiromaṇi_ gloss विक्रमम् a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Now Lakshman, marshal,' Ráma cried, 
+'Our legions where the woods are wide,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -445,6 +551,16 @@ was endowed with auspicious marks, saying:
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Commending the hero who spoke thus, Rāghava addressed these words to Lakṣmaṇa, who was endowed with auspicious grace (_lakṣmi-sampannam_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभिनन्द्य । सौहृदस्यानिवलसंपत्तेश्चेदमेव युक्तमिति श्लाघां कृत्वेत्यर्थः । लक्ष्मिसंपन्नमिति ह्रस्व आर्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ रामस्योत्साहविशेषं दर्शयति- इत्येष मिति ॥ लक्ष्मिसंपन्नमित्यत्र इको ह्रस्वोऽङयो गालवस्य इति ह्रस्वः । लक्ष्मीरत्र निमित्तदर्शनजः सन्तोषः ॥ ९ ॥
 </details>
 </details>
 
@@ -507,6 +623,16 @@ multitude of troops, drawing it up in a battle array and remain alert."
 
 Glossing परिगृह्योदकं शीतम्, _Tilaka_ and _Bhūṣaṇa_ explain that Rāma directs Lakṣmaṇa to secure freshwater reservoirs and fruit-bearing groves for the army and to divide the troops into Garuda-like tactical formations (गरुडादिरूपेण स्थापयित्वा) under their respective commanders in view of the impending carnage (लोकक्षयसूचकं भयनिमित्तम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शीतमुदकं तद्वतो जलाशयान्फलवन्ति वनानि च परिगृह्य । बलौघं व्यूह्य व्यूहविशेषपूर्वं संविभज्य विभागेन स्थापयित्वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संविभज्य तत्तद्यूथपाधीनं कृत्वा । व्यूह्य गरुडादिरूपेण स्थापयित्वा ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -558,6 +684,13 @@ intrepid bears, monkeys and demons."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 I behold at hand a dreadful peril that will cause the destruction of the world (_loka-kṣaya-karam_) and the slaughter of the foremost heroes among bears, monkeys, and Rākṣasas.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लोकक्षयकरं लोकक्षयसूचकं । भीमं भयंकरं । भयं भयनि मित्तं । न केवलं लोकस्य प्रवीराणां चेत्याह – निबर्हणमिति । विनाशसूचक मित्यर्थः ॥ ११ ॥
+
+तदेव भयनिमित्तं प्रपञ्चयति – वाता इति ॥ पतन्ति अनिमित्तमिति शेषः ॥ १२ ॥
 </details>
 </details>
 
@@ -679,6 +812,11 @@ with drops of blood."
 
 Clouds resembling flesh-eating birds (_kravyāda-saṃkāśāḥ_), rough and harsh-voiced, cruel in aspect, rain down a cruel shower mingled with drops of blood (_śoṇita-bindubhiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्रव्यादसंकाशाः श्येनादि- सदृशसंस्थानाः। परुषाः क्रूरवेषाः । क्रूराः लोकक्षयसूचकाः । मिश्रं जलमिति शेषः ॥ १३-१४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -740,6 +878,12 @@ The twilight, resembling red sandal-paste, is supremely dreadful, and from the s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And stand we ready to oppose 
+The fury of our giant foes.
+</details>
+
 <details><summary>मूलम्</summary>
 
 आदित्यमभिवाश्यन्ति जनयन्तो महद्भयम् ।  
@@ -789,6 +933,11 @@ Generating great terror, doleful beasts and birds (_mṛga-dvijāḥ_) of piteou
 **41.16–17 (Crying Beasts and Scorching Moon)**
 
 Glossing अप्रशस्ता मृगद्विजाः, _Śiromaṇi_ and _Bhūṣaṇa_ explain that tabooed jackals, vultures, and carrion-birds (गृध्रादिपक्षिणः, शृगालादयः) face the sun and utter piteous, terrifying cries (आदित्याभिमुखम्... नदन्ति). At night the moon, instead of cooling the world, radiates heat (सन्तापयति) with a black core and blood-red outer rim (कृष्णान्तो रक्तपर्यन्तश्च) as at the cosmic dissolution.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आदित्यमभि आदित्याभिमुखं । दीनाः दीनवेषाः । दीनस्वराः दैन्यसूचकस्वरवन्तः । अतएव घोराः भयंकराः । अप्रशस्ताः हीनाः शिवादयः ॥ १५ ॥
 </details>
 </details>
 
@@ -841,6 +990,16 @@ the time of destruction of the word and is creating an anguish in the night."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And at night the moon, robbed of its luster and bordered with black and blood-red rays (_kṛṣṇa-raktāṃśu-paryantaḥ_), scorches as at the dissolution of the world.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्याख्यातप्राया इमे श्लोकाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कृष्णरक्तान्तपर्यन्तः कृष्णान्तो रक्तपर्यन्तश्चेत्यर्थः । ह्रस्वः व्याममात्रः । रूक्षः भयंकरः । अप्रशस्तः अशुभकरः । सुलोहितः रक्तमध्यः । परिवेषः लोकस्य संक्षये यथा तथा । दृश्यत इति शेषः ॥ १६ ॥
 </details>
 </details>
 
@@ -965,6 +1124,16 @@ to hasten a final dissolution of the world."
 
 Connecting the clauses of 6.41.19, _Tilaka_ and _Bhūṣaṇa_ explain that the constellations no longer display their normal brightness or courses (नक्षत्राणि यथाप्रकारेण न दृश्यन्ते, मलिनानि दृश्यन्ते), so that the entire array of bad omens (उक्तदुर्निमित्तजातम्) seems to announce the cosmic dissolution (लोकस्य युगान्तं शंसतीवाभिवर्तते). On 6.41.20, Govindarāja notes that mentioning jackals (शिवाः) separately after `beasts and birds' in verse 16 is not redundant, since vixens (शृगालकलत्राणि) are singled out as the worst of portents.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यच्च नक्षत्राण्यभिवर्तते प्रकाशगत्यादिकं तच्च यथावन्न दृश्यते इत्यन्वयः । हे लक्ष्मण, उक्तदुर्निमित्तजालं लोकस्य युगान्तं शंसतीव पश्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आदित्येत्यादिसार्धश्लोकः ॥ लक्ष्म चन्द्रकलङ्क इवेत्यर्थः । तथैव छान्दोग्ये – यदादित्यस्य कृष्णं रूपं इत्यत्र उत्पातकाले तथा दृश्यत इति व्याख्यातं । नक्षत्राणि यथावत् यथाप्रकारेण न दृश्यन्ते । मलिनानि दृश्यन्त इत्यर्थः । उक्तं निमित्तजातं लोकस्य युगान्तं शंसतीवाभिवर्तत इतियोजना ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -974,6 +1143,12 @@ Connecting the clauses of 6.41.19, _Tilaka_ and _Bhūṣaṇa_ explain that the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This day our armies shall ascend 
+The walls which Rávan's powers defend,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1026,6 +1201,12 @@ Crows, hawks, and vultures wheel low in flight (_nīcaiḥ paripatanti ca_), and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And floods of Rákshas blood shall stain 
+The streets encumbered with the slain.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1309,6 +1490,16 @@ Having marshaled the great army of the monkey king, Rāghava, knower of the prop
 
 Glossing the repeated word काले in verses 25 and 26, Rāma Varmā explains that Rāma, who knows the science of time (कालज्ञः), marshals the army at the hour prescribed by astrological treatises (ज्योतिःशास्त्रोक्तकाले) and sets out at the moment propitious for victory as determined by breath-divination (स्वरशास्त्रोक्ते युद्धयोग्ये काले), while Govindarāja takes काले simply as early morning (प्रातःकाले).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्मिन्सुग्रीवे । निमित्तानि क्षतजादिरूपाणि युद्धच्छिद्रानि ।  
+श्येनादयो
+
+ससुग्रीवः सुग्रीवसहितः । कपिराजबलं संनह्य कृतसंनाहं कृत्वा काले ज्योतिःशास्त्रोक्तकाले संयुगाय युद्धायाभ्यचोदयत् ।
+
+काले स्वरशास्त्रोक्ते युद्धयोग्य काले । प्रविष्टः प्रवेष्टुं प्रस्थितः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1473,6 +1664,11 @@ followed in the wake of Rama.
 
 Then behind them the vast army (_pṛtanā_) of bears and forest-dwellers, covering the wide earth, followed after Rāghava.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऋक्षवनौकसां पृतनेति च्छेदः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1482,6 +1678,12 @@ Then behind them the vast army (_pṛtanā_) of bears and forest-dwellers, cover
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Down from the peak he came, and viewed 
+The Vánars' ordered multitude.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1533,6 +1735,11 @@ Monkeys resembling elephants, warders off of foes (_para-vāraṇāḥ_), seized
 
 All three commentators gloss परवारणाः not as `supreme elephants' (which would duplicate कुञ्जरप्रख्याः in the same quarter-verse) but as `repellers of enemies' (शत्रुनिवारकाः / रिपुनिवारणसमर्थाः). Armed with hundreds of uprooted trees and mountain peaks, the host reaches the walls of Laṅkā in a short time.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परवारणाः शत्रुनिवारकाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1542,6 +1749,12 @@ All three commentators gloss परवारणाः not as `supreme elephants'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each captain there for battle burned, 
+Each fiery eye to Lanká turned.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1686,6 +1899,11 @@ celestials.
 
 Impelled by Rāma&#x27;s words, the forest-dwellers pressed tightly (_sampīḍya_) around that city—unassailable even by the gods—and encamped (_nyaviśanta_) according to his instructions.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथानिर्देशं रामनिदेशमनतिक्रम्य । संपीड्य लङ्कां रुद्ध्वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1695,6 +1913,24 @@ Impelled by Rāma&#x27;s words, the forest-dwellers pressed tightly (_sampīḍy
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On, where the royal brothers led 
+To Lanká's walls the legions sped.
+
+The northern gate, where giant foes 
+Swarmed round their monarch, Ráma chose
+
+Where he in person might direct 
+The battle, and his troops protect.
+
+What arm but his the post might keep 
+Where, strong as he who sways the deep,
+
+Mid thousands armed with bow and mace, 
+Stood Rávan mightiest of his race?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1724,6 +1960,11 @@ And Rāma, bow in hand, together with his younger brother, guarded and blockaded
 **41.33 (Why Both जुगोप and रुरोध)**
 
 Explaining the pair of verbs in जुगोप च रुरोध च, _Tilaka_ and _Bhūṣaṇa_ point out that Rāma simultaneously `blockaded' (रुरोध) the northern gateway of Laṅkā and `protected' (जुगोप) his own besieging monkey troops from enemy sallies (तद्द्वारनिरोधकमात्मबलं परपरिभवाद् ररक्ष). Govindarāja adds that blockading the gate of Laṅkā entails ascending the Trikūṭa plateau on which the city sits.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्यैव प्रपञ्चः—लङ्काया इति । उत्तरद्वारं रुरोध तद्वारनिरोधकमात्मबलं जुगोप च ।
 </details>
 </details>
 
@@ -1769,6 +2010,13 @@ Explaining the pair of verbs in जुगोप च रुरोध च, _Tilaka
 **41.34–36 (Why Rāma Takes the Northern Gate)**
 
 Verses 35–36 explain why Rāma himself takes charge of the northern gate (उत्तरद्वारम्): because Rāvaṇa resides in that quarter and commands its defense in person like Varuṇa presiding over the ocean (वरुणेनेव सागरम्), no warrior other than Rāma could withstand the onslaught from that gate.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उक्तमेवार्थं स्थैर्यायाह—लङ्कामिति ।
+
+तद्द्वारं तद्वाररोधिकां सेनाम् ।
 </details>
 </details>
 
@@ -1897,6 +2145,11 @@ Rama saw various types and multitude of weapons and shields kept there by the wa
 
 Completing the description of Rāvaṇa's northern gate from the preceding spread, the poet compares the gate bristling with Rākṣasa warriors and stacked arsenals of weapons and armor (आयुधजालानि तथैव कवचानि च) to the subterranean realm of Pātāla teeming with Dānavas (पातालमिव दानवैः), a sight terrifying to weak-hearted combatants (लघूनां त्रासजननम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लघूनामल्पवीर्याणाम् । दानवैः पातालमिव गुप्तं राक्षसैर्गुप्तं द्वारमित्यन्वयः । विन्यस्तानि । युद्धकाले यथोचितपरिग्रहार्थमिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1906,6 +2159,14 @@ Completing the description of Rāvaṇa's northern gate from the preceding sprea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The eastern gate was Níla's post. Where marshalled stood his Vánar host,
+
+And Mainda with his troops arrayed, 
+And Dwivid stood to lend him aid.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1967,6 +2228,12 @@ The narrative systematically maps the four-sided investment of Laṅkā: command
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The southern gate was Angad's care, 
+Who ranged his bold battalions there.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अङ्गदो दक्षिणद्वारं जग्राह सुमहाबलः ॥ ३९ ॥  
@@ -2018,6 +2285,12 @@ Of mighty valor, stood together with Mainda and Dvivida. Aṅgada of immense str
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Hanúmán by the port that faced 
+The setting sun his legions placed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2114,6 +2387,11 @@ of the fort.
 
 Joined by Pramāthi, Praghasa, and other heroes. And Sugrīva himself took his stand in the central division (_madhyame gulme_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मध्यमे गुल्मेऽतिदुर्जयरावणेन्द्रजिद्दिष्ठितयोरुत्तरपश्चिमद्वारयोर्मध्ये वायुदिशि । तदुभयद्वारनिरोधकानां मध्यमणिन्यायेन साहाय्यं कर्तुं सुग्रीवः समतिष्ठतेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2123,6 +2401,12 @@ Joined by Pramāthi, Praghasa, and other heroes. And Sugrīva himself took his s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And King Sugríva held the wood 
+East of the gate where Rávan stood.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2173,6 +2457,11 @@ Together with all the foremost monkeys, who resembled Suparṇa (Garuḍa) and t
 **41.42 (Thirty-Six Koṭis of Monkeys)**
 
 Connecting verse 42 with the opening of verse 43, Śivasahāya explains that thirty-six _koṭis_ (360 million) of monkeys under celebrated troop-leaders (प्रख्यातयूथपाः) take up their station where Sugrīva stands (यत्र सुग्रीवः तत्र निपीड्य उपनिविष्टाः), while _Tilaka_ notes that this figure counts only the elite divisions under famous commanders, the total host being beyond reckoning (सेनानां च गणनाभाव इति भावः).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वैर्हरिश्रेष्ठैर्द्वारनिरोधनियुक्तेभ्योऽवशिष्टैः प्रख्यातयूथपाः षट्त्रिंशत्कोट्यः । अप्रख्यातयूथपानां तत्सेनानां च गणनाभाव इति भावः ।
 </details>
 </details>
 
@@ -2243,6 +2532,11 @@ Pressing closely, they encamped where the monkey Sugrīva stood; and by Rāma&#x
 **41.43–45 (The Central Reserve and Crow's-Eye Maxim)**
 
 Explaining the station of the central division (मध्यमे गुल्मे), both _Tilaka_ and _Bhūṣaṇa_ situate it in the northwestern sector (वायुदिशि) between the northern and western gates, so that the reserve force can support both gates like the central gem of a necklace (मध्यमणिन्यायेन in _Tilaka_) or the rolling pupil of a crow's eye (काकाक्षिन्यायेन in _Bhūṣaṇa_). On पश्चिमेन तु रामस्य, all three commentators interpret पश्चिमेन as `closely supporting Rāma's rear' (पृष्ठभागावष्टम्भेन), while Govindarāja notes the _ārṣa_ masculine gender in द्रुमशैलाग्रान्.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्वारनिरोधनियुक्तसेनाप्रमाणमाह—द्वारे इति ।
 </details>
 </details>
 
@@ -2468,6 +2762,11 @@ Some possessed the strength of ten elephants (_daśa-nāga-balāḥ_), some ten 
 
 Tracing the ascending scale of strength, the commentators explain that दशगुणोत्तराः means equal to a hundred elephants (शतनागबलाः), followed by a thousand elephants, an _ogha_-number of elephants (ओघसंख्याकनागबलाः), a hundred times an _ogha_, and finally warriors whose might defies all measure (अपरिच्छेद्यबलाः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दशगुणोत्तराः शतनागबलाः । नागसहस्रस्य नागसहस्रेण ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2596,6 +2895,11 @@ Wondrous and variegated was the muster (_samāgamaḥ_) of those monkey armies t
 
 Glossing शलभानामिवोद्गमः, _Tilaka_ and _Bhūṣaṇa_ explain that the monkey armies descend simultaneously and terrifyingly like a plague of eight-legged locusts at a time of portent (उत्पातकाले / अष्टपादपतङ्गानाम् उद्यमः). On 6.41.50, all three commentators observe a distributive construction (_yathāsaṅkhya_): the earth is packed with the monkeys already encamped around Laṅkā (उपनिविष्टैः पृथिवी पूर्णा), while the sky is filled with those still leaping overhead for lack of room on the ground (भूमाववकाशाभावात् संपतद्भिः आकाशं पूर्णम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शलभानामिति । उत्पातकाले इति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2605,6 +2909,12 @@ Glossing शलभानामिवोद्गमः, _Tilaka_ and _Bhūṣa�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On every side the myriads met, 
+And Lanká's walls of close beset
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2717,6 +3027,12 @@ Both _Tilaka_ and _Bhūṣaṇa_ note that the ten million (शतं शतस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+That scarce the roving gale could win 
+A passage to the hosts within.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2891,6 +3207,15 @@ As the roar of the advancing army shakes Laṅkā like a bursting ocean, Rāma c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Loud as the angry ocean's roar 
+When wild waves lash the rocky shore,
+
+Ten thousand thousand throats upsent 
+A shout that tore the firmament,
+</details>
+
 <details><summary>मूलम्</summary>
 
 महाञ्छब्दोऽभवत् तत्र बलौघस्याभिवर्ततः ।  
@@ -2953,6 +3278,12 @@ On सागरस्येव भिन्नस्य यथा स्या�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Lanká with each grove and brook 
+And tower and wall and rampart shook.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3054,6 +3385,12 @@ Protected by Rāma and Lakṣmaṇa, and by Sugrīva as well, that army became e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The giants heard, and were appalled: 
+Then Raghu's son to Angad called,
+</details>
+
 <details><summary>मूलम्</summary>
 
 राघवः सन्निवेश्यैवं स्वसैन्यं रक्षसां वधे ।  
@@ -3088,6 +3425,11 @@ Protected by Rāma and Lakṣmaṇa, and by Sugrīva as well, that army became e
 
 Unpacking the pregnant political terms of verse 59, _Tilaka_, _Śiromaṇi_, and _Bhūṣaṇa_ explain आनन्तर्यम् as the duty immediately following encirclement (अनन्तरकर्तव्यम्), and क्रमयोगार्थतत्त्ववित् as knowing the proper order and efficacy of the four royal expedients beginning with conciliation (सामाद्युपायानां क्रमप्रयोगं तत्साध्यमर्थं च वेत्ति). Rāma Varmā notes that Rāma remembers the royal rule never to inflict punishment (_daṇḍa_) while conciliation remains untried (सामादित्र्युपायसाध्येभ्यो दण्डो न मोक्तव्यः), while Govindarāja cites the chivalric norm that kings advancing on an enemy capital first summon the foe through an envoy (युद्धार्थं दूतमुखेन प्रथममाह्वयन्ति).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आनन्तर्यमनन्तरकर्तव्यमभिप्रेप्सुः प्राप्तुमिच्छुः । क्रमयोगार्थतत्त्ववित्सामाद्युपायानां क्रमयोगं क्रमप्रयोगं तत्साध्यमर्थं तत्त्वं तत्प्रयोजनं च वेत्ति सः । विभीषणस्यानुमते स्थित इति शेषः । यदि रावणो भवन्तं शरणमुपेयात्तदा लङ्काराज्यं तस्यैव देयमिति विभीषणमते स्थित इत्यर्थः । राजधर्ममनुस्मरन्सामादित्र्युपायासाध्येऽर्थे दण्डो न मोक्तव्यः प्रजानाशहेतुरित्येवंरूपं राजधर्ममनुचिन्तयन् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -3106,6 +3448,18 @@ Instructing Aṅgada to leap fearlessly into Laṅkā, Rāma charges him to tell
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, led by kingly duty, gave 
+This order merciful as brave:
+
+'Go, Angad, Rávan's presence seek, 
+And thus my words of warning speak:
+
+'How art thou changed and fallen now, 
+O Monarch of the giants, thou
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3189,6 +3543,20 @@ _____________
 
 Reading the four epithets of 6.41.61cd as vocatives inside Rāma's message, Govindarāja traces a devastating four-step progression: Rāvaṇa's wealth is as good as gone (भ्रष्टश्रीक), his royal command is lost (गतैश्वर्य), his very hope of life has expired (मुमूर्षो), and even his final consciousness is gone (नष्टचेतन). All three commentators connect verses 62–63 (सार्धश्लोकद्वयमेकान्वयि): the inescapable retribution (व्युष्टिः फलभोगावसरः) for his outrages against sages, gods, and kings has arrived, shattering his pride in Brahmā's boon.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अदूरात्पश्चिमेनासनपृष्ठभागावष्टम्भेन ।  
+४५ ॥ विकृतलाङ्गूलाः । क्रोधामर्षवशादिति शेषः ।  
+४७ ॥ ओघबला ओघसंख्यानागबलाः ।  
+४९ ॥ संपतद्गिराकाशं पूर्णं निविष्टैर्मेदिनी पूर्णा ।  
+५० ॥ ऋक्षवनौकसां शतसहस्राणाम् । शतकोटिरित्यर्थः । एवं च कोटिसंख्याः पृतना लङ्काद्वाराण्युपाजग्मुः । पृतनाः ऋक्षेत्यत्र संधिरार्षः । एते पूर्वनियुक्ताधिका इति बोध्यम् । अन्येऽवशिष्टाः समन्ततो युद्धं परितो योद्धुं जग्मुः ।  
+५१ ॥ स गिरिखिकूटः । ऽअयुतानां सहस्रं च पुरीं तामभ्यवर्ततऽ । सर्वद्वारवर्तिस्वसेनासर्ववृत्तान्तग्रहणार्थं संचरतामिति शेषः ।  
+५४ ॥ बलौघस्य वानरीयस्याभिवर्ततोऽभिवर्तमानस्य, भिन्नस्य सागरस्य कृतसेतुविभेदनस्य । अभूतोपमेयम् ।  
+५९ ॥ इदं वक्ष्यमाणमङ्गदमाहूयाब्रवीत् ।  
+६० ॥ लङ्घयित्वा समुद्रम् । गतव्यथो निरुपद्रवः । भयं त्यक्त्वा त्वद्बलं तृणीकृत्य लङ्कामुपारुधमिति शेषः । अतो भ्रष्टेत्यादि तादृशं ब्रूहीत्यन्वयः ।  
+यच्च पापं
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3201,6 +3569,12 @@ Reading the four epithets of 6.41.61cd as vocatives inside Rāma's message, Govi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whose impious fury would not spare 
+Saint, nymph, or spirit of the air;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3243,6 +3617,19 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whose foot in haughty triumph trod 
+On Yaksha, king, and Serpent God: [^gr6_6_41_p1_n1] [^gr6_6_41_p1_n2]
+
+[^gr6_6_41_p1_n1]: Varuna.
+
+[^gr6_6_41_p1_n2]: The duty of a king to save the lives of his people and avoid bloodshed until milder methods have been tried in vain.
+
+How art thou fallen from thy pride 
+Which Brahmá's favour fortified!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3306,6 +3693,12 @@ On पदवीं देवतानां... गमिष्यसि, the com
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+With myriads at thy Lanká's gate 
+I stand my righteous ire to sate,
+</details>
+
 <details><summary>मूलम्</summary>
 
 पदवीं देवतानां च महर्षीणां च राक्षस ।  
@@ -3348,6 +3741,11 @@ myself at the gate of Lanka, with a Rod of chastisement."
 
 Holding firm in battle (_yudhi sthiraḥ_), O Rākṣasa, you shall attain the state (_padavīm_) of the deities, the great sages, and all the royal sages!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऋष्यादीनां पदवीं गमिष्यसि । तद्वत्तवापि मरणं भविष्यतीति भावः । किं च युधि स्थिरत्वे स्वयंभूपासकस्य ते तदनुग्रहान्मत्तो मरणे पुण्यलोकप्राप्तिस्तवेति भावः । ऽराजभिर्धृतदण्डास्तु कृत्वा पापानि मानवाः । निर्मलाः स्वर्गमायान्ति सन्तः सुकृतिनो यथा ॥ ऽ इत्युक्तेः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3357,6 +3755,12 @@ Holding firm in battle (_yudhi sthiraḥ_), O Rākṣasa, you shall attain the s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And punish thee with sword and flame, 
+The tyrant fiend who stole my dame.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3408,6 +3812,11 @@ By whatever strength and conjuring trick (_māyayā_) you abducted Sītā after 
 
 Glossing मायया मामतिक्रमयित्वा, Govindarāja points to the false golden-deer ruse of Mārīca (मारीचमायया मामपवाह्य) by which Rāvaṇa lured Rāma far from the hermitage, noting the _ārṣa_ use of _-ktvā_ for _-lyap_ in अतिक्रमयित्वा (ल्यबभाव आर्षः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+युद्धयस्व, मा पलायितोऽभूरित्याह - बलेनेत्यादि ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -3425,6 +3834,15 @@ Rāma warns Rāvaṇa that unless he surrenders with Sītā, sharp arrows will r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now show the might, employ the guile, 
+O Monarch of the giants' isle,
+
+Which stole a helpless dame away: 
+Call up thy power and strength to-day.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3476,6 +3894,11 @@ Seetha away from me."
 
 On मामुपादाय मैथिलीम्, Govindarāja explains that just as a gold-thief has no right to expiation without first restoring the stolen gold (स्वर्णस्तेये स्वर्णप्रत्यर्पणमन्तरेण प्रायश्चित्तानधिकारवत्), Rāvaṇa cannot claim sanctuary without returning Sītā; and should Rāvaṇa actually surrender, Rāma would give his own kingdom of Kosala to Vibhīṣaṇa (विभीषणाय कोसलराज्यं दास्यामि)! Contrasting Vibhīṣaṇa (धर्मात्मा) with Rāvaṇa (अविदितात्मना), _Tilaka_ and _Bhūṣaṇa_ show why Vibhīṣaṇa alone merits thornless sovereignty (अकण्टकम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदि मरणभीत्या युयुत्सा नास्ति तदापि ते हितं ब्रवीमीत्याह - अराक्षसमिति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3485,6 +3908,12 @@ On मामुपादाय मैथिलीम्, Govindarāja explains t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Once more I warn thee, Rákshas King, 
+This hour the Maithil lady bring,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3531,6 +3960,11 @@ devoid of all demons."
 
 This righteous-souled Vibhīṣaṇa, the foremost of Rākṣasas, who has come to us, shall surely obtain this prosperous sovereignty of Laṅkā free of thorns (_akaṇṭakam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु मयि जीवति कथं लङ्केश्वर्यप्राप्तिस्तस्येत्यत्राह- नहीति । अधर्मेणान्यायेन । न शक्यमित्यत्र हेतुः - मूर्खसहायेनेति । विभीषणाय मया राज्यस्य दत्तत्त्वात्तव तद्भोगो न न्याय्य इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3540,6 +3974,12 @@ This righteous-souled Vibhīṣaṇa, the foremost of Rākṣasas, who has come 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, yielding while there yet is time, 
+Seek, suppliant, pardon for the crime,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3594,6 +4034,12 @@ For this kingdom cannot be enjoyed even for a moment through unrighteousness (_a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Or I will leave beneath the sun 
+No living Rákshas, no, not one.
+</details>
+
 <details><summary>मूलम्</summary>
 
 युध्यस्व मा धृतिं कृत्वा शौर्यमालम्ब्य राक्षस ।  
@@ -3647,6 +4093,11 @@ Fight, summoning up your courage and relying on your valor, O Rākṣasa! Quiete
 
 Preferring the reading युध्यस्व वा, Rāma Varmā notes the supreme compassion of the Lord (परमदयालुर्भगवान्): slain in battle by Rāma's sin-cleansing arrows (पापशोधनाधिकृतस्य मम शरैः), Rāvaṇa will be freed from the torment of egoism (अहंकारात्तापात् पूतो भविष्यसि), while Govindarāja remarks that dying face-to-face in battle is the warrior's universal expiation (युद्धे अपरावृत्त्या मृतेः सर्वपापप्रायश्चित्तत्वात्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शरणव्रजने तु जीवितमेकांशेन राज्यं च तवापि दास्यामि । तदभावे तु दण्डाधिकारिणा मया सर्वथा वध्यस्त्वम् । युद्धवधश्च परमं हितं तवेति परमदयालुर्भगवान्स्तदेवोपदिशति - युद्ध्यस्वेति । मा माम् । धृतिं कृत्वा युद्ध्यस्व । ऽयुध्यस्व मा धृतिं कृत्वाऽ इति पाङ्कः पाठः । मच्छेरैः पापशोधनाधिकृतस्य मम शरै रणे शान्तः समाप्तस्तत एव हेतोः शान्त आजन्मकृतात्पापात्पूतो भविष्यसि दर्शननामस्मरणैः पापशोधनफलक एवायमवतारस्तत्त्वेन ज्ञायते, तथा ज्ञानाभावेऽपि मत्तो मरणे किंचित्कालोत्तरमुत्तमक्षत्रियकुले जन्मप्राप्तिरिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3656,6 +4107,12 @@ Preferring the reading युध्यस्व वा, Rāma Varmā notes the s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In vain from battle wilt thou fly, 
+Or borne on pinions seek the sky;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3766,6 +4223,11 @@ will not return alive, when you come into my range of sight."
 
 I speak to you a salutary word: let your funeral rites (_aurdhvadehikam_) be performed, and take a last good look at Laṅkā (_sudṛṣṭā kriyatāṃ laṅkā_), for your life rests in my hands!’”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देहादूर्ध्वं प्राप्त ऊर्ध्वदेहः परलोकस्तत्र हितं दानादिकमौर्ध्वदेहिकम् । सुदृष्टाक्रियताम् । इतः परं दर्शनाभावात् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -3783,6 +4245,12 @@ Vaulting into the sky like incarnate fire, Aṅgada alights before Rāvaṇa's c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The hand of Ráma shall not spare; 
+His fiery shaft shall smite thee there.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3844,6 +4312,12 @@ Glossing मूर्तिमानिव हव्यवाट्, _Tilaka_ an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+He ceased: and Angad bowed his head; 
+Thence like embodied flame be sped,
+</details>
+
 <details><summary>मूलम्</summary>
 
 सोऽतिपत्य मुहूर्तेन श्रीमान् रावणमन्दिरम् ।  
@@ -3886,6 +4360,11 @@ into air like a god of fire personified and marched ahead.
 
 Passing over Rāvaṇa&#x27;s palace in a _muhūrta_, that glorious prince beheld Rāvaṇa seated calmly (_avyagram_) with his ministers.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतिपत्यातिक्रम्य । मार्गमिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3895,6 +4374,12 @@ Passing over Rāvaṇa&#x27;s palace in a _muhūrta_, that glorious prince behel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And lighted from his airy road 
+Within the Rákshas king's abode.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3948,6 +4433,12 @@ Then alighting not far from him, that bull among monkeys, Aṅgada decked with g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+There sate, the centre of a ring 
+Of counsellors, the giant king.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तद् रामवचनं सर्वमन्यूनाधिकमुत्तमम् ।  
@@ -3998,6 +4489,18 @@ Having announced himself in person (_nivedyātmānam ātmanā_), he caused Rāva
 
 All three commentators highlight अन्यूनाधिकम् as the hallmark of a faithful ambassador (_nisṛṣṭārtha_/_sandeśahāra_), delivering Rāma's exact words after introducing his own lineage (आत्मनो वालिपुत्रत्वादिनिवेदनपूर्वकम्). On यदि ते श्रोत्रमागतः (`if my name has reached your ears'), _Tilaka_ identifies the figure of feigned doubt regarding a well-known fact (असंदिग्धे संदिग्धवचनम्): since Rāvaṇa was once tucked under Vālī's arm, he knows Vālī's house all too well!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तद्रामवचनमिति । संक्षेपकथनं वक्ष्यमाणस्य ।
+
+कृतं प्राणान्तनानाप्रकारपीडनं तत्करणीभूतः स्वयंभूवरदानजो दर्पस्ते त्वत्संबन्ध्यद्य विगतः ।  
+६३ ॥ दण्डं धारयमाणो निरुच्छ्वासं पुरोपरोधरूपनिग्रहं कुर्वाणः ।  
+६७ ॥ शरणगतिं विना जीवनं राज्यं च सुतरां दुर्लभमित्याह - धर्मात्मेत्यादि । इहागत्य मां शरणं प्राप्तो विभीषण इदं लङ्केश्वर्यमकण्टकं त्वद्रूपकण्टकरहितं ध्रुवं प्राप्नोति । तत्प्राप्तियोग्यतां धर्मात्मेत्यादिविशेषणैर्दर्शयति - धर्मात्मा धर्मप्रधानो नित्यं धर्मचित्तश्च । इदमैश्वर्यस्य साक्षान्निदानम् । राक्षसश्रेष्ठेत्यनेन त्वदनन्तरं न्यायप्राप्तं तस्य राज्यमिति दर्शितम् । श्रीमानित्यनेन तदैश्वर्यप्रापकाशेषलक्षणवत्त्वम् । मां प्राप्येत्यनेन तत्प्रापकसमग्रसामग्रीसंपद्दर्शिता ।  
+७० ॥ पुनरपि धैर्याय वधनिश्चयमवलम्ब्यैतदुचितकृत्यं कुर्वित्युपदिशति-यदीति । न स देशोऽस्ति यत्र न मे चक्षुःप्राप्तिरिति भावः ।  
+७२ ॥ मूर्तिमान्हव्यवाडिति । वानरवेषोऽग्निरित्यर्थः ।  
+त-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4007,6 +4510,12 @@ All three commentators highlight अन्यूनाधिकम् as the hal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Swift through the circle Angad pressed, 
+And spoke with fury in his breast:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4061,6 +4570,18 @@ Rama without adding or subtracting anything to Ravana in the presence of Ravana'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'Sent by the lord of Kosal's land, 
+His envoy here, O King, I stand,
+
+Angad the son of Báli: fame 
+Has haply taught thine ears my name.
+
+Thus in the words of Ráma I 
+Am come to warn thee or defy:
+</details>
+
 <details><summary>मूलम्</summary>
 
 आह त्वां राघवो रामः कौसल्यानन्दवर्धनः ।  
@@ -4114,6 +4635,11 @@ Rāghava Rāma, the enhancer of Kausalyā&#x27;s joy, says to you: ‘Come forth
 
 Govindarāja notes the significance of the two epithets in 6.41.78ab: as राघवः (descendant of Raghu) Rāma will fight without deceit (छद्मना न योत्स्यते), and as कौसल्यानन्दवर्धनः he is sustained by his mother's blessings. On पुरुषो भव, _Tilaka_ and _Śiromaṇi_ gloss `be a hero, not a eunuch' (शूरो भव, अन्यथा क्लीबत्वं प्राप्स्यसि), while Govindarāja, reading पुरुषाधम, explains: if you do not sally forth when your city is besieged, you are the lowest of men.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निष्पत्य पुरान्निष्क्रम्य । पुरुषो भव शूरो भव ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -4131,6 +4657,18 @@ Completing Rāma's ultimatum that Rāvaṇa will be uprooted and Vibhīṣaṇa 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Come forth, and fighting in the van 
+Display the spirit of a man.
+
+This arm shall slay thee, tyrant: all 
+Thy nobles, kith and kin shall fall:
+
+And earth and heaven, from terror freed, 
+Shall joy to see the oppressor bleed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4288,6 +4826,11 @@ beings, celestial musicians, serpent-gods and ogres'."
 
 And unless you bow down, honor Vaidehī, and restore her (_praṇipatya pradāsyasi_), once you are slain the sovereignty will belong to Vibhīṣaṇa!’”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वैदेहीं सत्कृत्य क्षमापनं कृत्वा मां प्रणिपत्य न चेत्प्रदास्यसि तदा त्वयि हते विभीषणस्यैश्वर्यं भविष्यति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4297,6 +4840,21 @@ And unless you bow down, honor Vaidehī, and restore her (_praṇipatya pradāsy
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Vibhíshan, when his foe is slain, 
+Anointed king in peace shall reign.
+
+Once more I counsel thee: repent, 
+Avoid the mortal punishment,
+
+With honour due the dame restore, 
+And pardon for thy sin implore.'
+
+Loud rose the king's infuriate cry: 
+'Seize, seize the Vánar, let him lie.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4357,6 +4915,15 @@ On verse 83, where enraged Rāvaṇa orders his ministers to seize and execute t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Four of his band their lord obeyed, 
+And eager hands on Angad laid.
+
+He purposing his strength to show 
+Gave no resistance to the foe,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4531,6 +5098,13 @@ To display his strength before the Yātudhāna host (_yātudhāna-gaṇe_), that
 
 All three commentators explain why a warrior of Aṅgada's prowess allowed four guards to lay hands on him: self-possessed (आत्मवान् धृतिमान्), the son of Tārā voluntarily let them grasp his arms (स्वेच्छया ग्रहणं कारयामास / ग्रहीतुमनुमेने) solely to demonstrate his overwhelming physical might before Rāvaṇa's assembled court (यातुधानगणे स्वबलं दर्शयितुम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ग्राहयामास स्वेच्छया ग्रहणं कारयामास । किमर्थमिदं तत्राह-बलमित्यादि ।
+
+बलमेव दर्शयति-स तानित्यादि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4601,6 +5175,17 @@ Treating the four massive Rākṣasas clinging to his two arms as effortlessly a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+But swiftly round his captors cast 
+His mighty arms and held them fast.
+
+Fierce shout and cry around him rang: 
+Light to the palace roof he sprang,
+
+There his detaining arms unwound.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] तस्योत्पतनवेगेन निर्धूतास्तत्र राक्षसाः ।  
@@ -4653,6 +5238,11 @@ Shaken loose by the force of his upward bound (_tasyotpatana-vegena_), all those
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And hurled the giants to the ground,
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः प्रासादशिखरं शैलशृङ्गमिवोन्नतम् ।  
@@ -4703,6 +5293,11 @@ Then the valorous son of Vālī strode (_cakrāma_) upon the pinnacle of the lor
 
 Treading upon the lofty spire of Rāvaṇa's palace (प्रासादशिखरम्), Aṅgada stamps down with his foot (पदाक्रान्तम्) so that the tower splits into a hundred pieces (पफाल विभेद / शतधा बभूव) right before Daśagrīva's eyes, just as the peak of Mount Himavān was cloven in ancient times by Indra's thunderbolt (वज्रेणेव विदारितम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वालिपुत्रः प्रासादशिखरम् । ददर्शेति शेषः । दृष्ट्वा च तच्चक्राम पदाक्रान्तवान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4712,6 +5307,15 @@ Treading upon the lofty spire of Rāvaṇa's palace (प्रासादशि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, smiting with a fearful stroke, 
+A turret from the roof he broke,--
+
+As when the fiery levin sent 
+By Indra from the clouds has rent
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4759,6 +5363,11 @@ which equaled the summit of a mountain in height.
 
 And trampled by him (_tad-ākrāntam_), before the eyes of Daśagrīva, it split apart (_paphāla_) like the peak of Himavān cloven of old by the thunderbolt (_vajreṇeva vidāritam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदाक्रान्तं च प्रासादाशिखरं पश्यतो दशग्रीवस्य पफाल शतधा विशीर्णमभूत् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -4776,6 +5385,12 @@ Shattering Rāvaṇa's palace tower and roaring his own name, Aṅgada leaps bac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The proud peak of the Lord of Snow,- 
+And flung the stony mass below.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4954,6 +5569,11 @@ At the wrecking of his palace (_prāsāda-dharṣaṇāt_), Rāvaṇa was filled
 
 Glossing विनाशं चात्मनः पश्यन् निःश्वासपरमोऽभवत्, _Tilaka_ captures Rāvaṇa's inner despair behind his fury at the wrecking of his palace (प्रासादभञ्जनात्): `A single envoy has overpowered my entire court and departed unharmed; when countless such warriors stand ready for battle, how can I survive?' (एकोऽपि समग्रं मम बलं पराभूय निर्भयं गच्छति, एवंविधेष्वनेकेषु सन्नद्धेषु कथं जीवनमिति पर्यालोचयन्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पश्यन्निति । एकोऽपि समग्रं मम बलं पराभूय निर्भयं गच्छति, एवंविधेष्वनेकेषु मन्नाशोद्यतेषु कथं जीवनमिति पर्यालोचयन्नित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5013,6 +5633,11 @@ Rāma, however, surrounded by many joyful, roaring leapers and eager for the sla
 **41.93–94 (Rāma Advances and Suṣeṇa's Patrol)**
 
 While _Tilaka_ and _Śiromaṇi_ note the augmentless _ārṣa_ imperfect अभिवर्तत (`advanced') upon Aṅgada's return (अङ्गदागमनं दृष्ट्वेति शेषः), Govindarāja argues that verse 94 (सुषेणस्तु... हरिः) must be construed as a complete sentence by supplying बभूव, lest हरिः in 94b and कपिः in 95b create a tautology (श्लोकेनैकवाक्यत्वे हरिकपिशब्दयोः पौनरुक्त्यं स्यात्).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+युद्धायैवाभिवर्तताभ्यवर्तत ।
 </details>
 </details>
 
@@ -5105,6 +5730,11 @@ surrounded by innumerable monkeys, who were bale to change their form at will.
 
 Glossing नक्षत्राणीव चन्द्रमाः, _Tilaka_, _Śiromaṇi_, and _Bhūṣaṇa_ explain that Suṣeṇa makes rounds of all four gates at Sugrīva's bidding both to protect the besieging divisions and to gather intelligence (सर्वबलरक्षार्थं सर्वद्वारवृत्तान्तग्रहणार्थं च), moving from station to station just as the moon visits the twenty-seven lunar mansions (नक्षत्राण्यश्विन्यादीनि).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पर्यक्रामत सर्वबलरक्षार्थं सर्वद्वारवृत्तान्तग्रहणार्थं च । नक्षत्राण्यश्विन्यादीनि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5165,6 +5795,11 @@ and wandering like a moon among the stars.
 
 Both _Tilaka_ and _Bhūṣaṇa_ note the _vṛddhi_ in अक्षौहिणी (अक्षादूहिन्याम् इति वृद्धिः) and the _ārṣa_ vowel shortening in अक्षौहिणिशतम्, signifying countless hosts stretching back to the ocean shore (सागरपर्यन्तमभिव्याप्य वर्तमानानाम्). Govindarāja distinguishes the three groups of Rākṣasas in verse 97: the calm (धीराः) marvel, the faint-hearted (अधीराः) tremble, and the battle-proud (समरोद्धर्षात्) rejoice.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अक्षौहिणीशतम् । आर्षो ह्रस्वः । ऽअक्षादूहिन्याम्ऽ इति वृद्धिः । यावन्तोऽक्षौहिण्यां गजाश्वरथपदात्यस्तत्संख्या वानरा इत्यर्थः । शतशब्दोऽनन्तवाची । सागरं चाभिवर्तताम् । सागरपर्यन्तमभिव्याप्य वर्तमानानामित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5175,6 +5810,15 @@ Both _Tilaka_ and _Bhūṣaṇa_ note the _vṛddhi_ in अक्षौहिण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Again with loud terrific cry 
+He sprang exulting to the sky,
+
+And, joyous for his errand done, 
+Stood by the side of Raghu's son.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5230,6 +5874,11 @@ For the dejected Rākṣasas beheld the entire space between the rampart and the
 **41.98–99 (The Rampart Turned into Monkeys)**
 
 On प्राकारं वानरीकृतम्, _Tilaka_ and _Śiromaṇi_ explain that the city wall appears as if built out of monkeys (वानररूपनिर्मितरूपमिव / वानरखचितमिव), while Govindarāja takes it as a second living rampart of monkeys filling the interval between wall and moat (प्राकारपरिखयोरन्तरालम् अपरमिव प्राकारं ददृशुः). Amidst the ensuing tumult, armed Rākṣasa warriors surge through the capital like doomsday gales (युगान्तवाता इव).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वानरीकृतं वानररू-
 </details>
 </details>
 

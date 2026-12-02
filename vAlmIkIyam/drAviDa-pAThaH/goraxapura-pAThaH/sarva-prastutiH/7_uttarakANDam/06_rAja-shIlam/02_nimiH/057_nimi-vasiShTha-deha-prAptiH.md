@@ -81,6 +81,16 @@ Hearing that heavenly-seeming tale of wondrous import (_divya-saṅkāśāṃ ka
 
 “Having laid aside their bodies (_nikṣipta-dehau_), O Kākutstha, how did those two—the brahmin and the king (_tau dvija-pārthivau_), esteemed by the gods (_deva-sammatau_)—again attain union with a body (_punar dehena saṃyogam_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निक्षिप्तदेहौ विसृष्टदेहौ पुनर्देहसंयोगं कथं जग्मतुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निक्षिप्तदेहौ । पुनर्देहेनेति । कुम्भे वरुणतेजोविसर्जनमुक्तं तावता प्रकृष्टदेहसिद्धिप्रश्नो न दत्तोत्तर इति पुनः प्रश्नः कृत इति मन्तव्यम् ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -111,6 +121,16 @@ Hearing that heavenly-seeming tale of wondrous import (_divya-saṅkāśāṃ ka
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing those words of his (_tasya tad bhāṣitaṃ śrutvā_), Rāma of unfailing valor (_satya-parākramaḥ_) proceeded to narrate that remaining tale of the great-souled Vasiṣṭha (_vasiṣṭhasya mahātmanaḥ_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुम्भे वरुणेन रेतोविसर्ग उक्तः । तावता देहसिद्धिप्रश्नोत्तरं न लब्धमिति पुनः प्रश्नः । तां कथां वसिष्ठस्य देहोत्पत्तिविषयामवशिष्टां कथाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तां कथां वसिष्ठस्य देहोत्पत्तिविषयिणीं कथाम् ॥ ३ ॥
 </details>
 </details>
 
@@ -146,6 +166,11 @@ _________________
 
 “In that jar, O foremost of the Raghus (_yas tu kumbho raghuśreṣṭha_), filled with the seed of those two great-souled gods (_tejaḥ-pūrṇo mahātmanoḥ_), two radiant brahmins, foremost of sages, came into being (_tejomayau viprau sambhūtāv ṛṣi-sattamau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महात्मनोर्मित्रावरुणयोस्तेजःपूर्णः । अत्रैवाख्यायिका-प्रथममुर्वशीं मित्रो दृष्ट्वा तामामन्त्रितवान् । तया च त्वन्निवासमागच्छामीत्युक्तस्तदा वरुणलोकस्थ एव मित्रस्तद्दर्शनाद्धृष्टस्खलितं निजतेजः कुम्भ उत्सृज्य स्वं निवासं जगाम । पश्चाद्वरुणोऽपि तां दृष्ट्वा स्खलितं तेजः कुम्भे व्यसृजत् । ततो मित्रनिवासं गता मित्रेण शप्ता चेति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -177,6 +202,16 @@ _________________
 
 “First there arose within it the blessed sage Agastya (_pūrvaṃ samabhavat tatra hy agastyo bhagavān ṛṣiḥ_); saying to Mitra, ‘I am not your son’ (_nāhaṃ sutas tavety uktvā_), he departed thence (_tasmād apākramat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नाहं सुतस्तवेति । यद्यपि मित्रेणापि कुम्भे रेत उत्सृष्टं तथापि तवैकस्य पुत्रो न भवामीत्युक्त्वापाक्रमत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र कुम्भे । पूर्वं वरुणतेजोनिधानात्पूर्वं । मित्रं प्रति नाहं तव सुत इत्युक्त्वा तस्मात्कुम्भादपाक्रमत् उदतिष्ठत ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -207,6 +242,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For that seed of Mitra (_tad dhi tejas tu mitrasya_), deposited earlier on account of Urvaśī (_urvasyāḥ pūrvam āhitam_), mingled in that very jar (_tasmin samabhavat kumbhe_) where the seed of Varuṇa was (_tat tejo yatra vāruṇam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवमुक्तौ बीजमाह—तद्धि तेज इति । अगस्त्योत्पत्तिहेतुभूतं मित्रस्य तेज उर्वश्याः पूर्वमुर्वशीनिमित्तवरुणवीर्यविसर्गात्पूर्वमाहितम् । तस्मिन्कुम्भे तस्मिन्नेव कुम्भे वारुणं तेजः समभवत्संगतमभवत् । यत्र कुम्भे तत्तेजो मित्रस्य तेज आसीत्, अतस्तेजोऽन्तरसंगतादुत्पत्तेर्नैकस्य तव सुत इत्युक्तमगस्त्येन, अतएव मैत्रावरुणिरित्यगस्त्यनाम ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निषेधस्य का वा प्रसक्तिरित्यत्राह-तद्धि तेज इति ॥ उर्वश्या निमित्तभूतायाः । मित्रतेजस्तस्मिन्कुम्भे पूर्वं उपरि आहितं अर्पितं तस्मात्प्रतिषेधः कृत इतिभावः । यद्वा पूर्ववरणकाले उर्वश्या आहितं तेजः सखीसन्निधानात् असंभोगात्कुम्भे तत्र निक्षिप्तमिति भावः । अस्मिंस्तु पक्षे मित्रपदं मित्रावरुणपरं । सर्वथा न मित्रावरुणतेजोजोगस्त्यः किंतु कुम्भमात्रसंभवः । अतएव कुम्भसंभवः कलशीभव इत्यादिव्यवहारः । अयोनिजश्चायं कुम्भस्य मैत्रावरुणत्वात् मैत्रावरुणिरित्यपि व्यवहारः । क्वचित् वसिष्ठस्तु मैत्रावरुणतेजोज एवेत्याह- यस्मात्तेजस्तु मित्रस्योर्वश्यां पूर्वमाहितं तत्तेजो यत्र वारुणमिति । अन्ये त्वाहुः । नाहं सुतस्तवेत्यादि । पुत्रो न भवामीत्यर्थः । उत्तरस्य प्रसक्तिं दर्शयति-तद्धीति ॥ अगस्त्यस्य उत्पत्तिबीजभूतं मित्रस्य तत्तेजः उर्वश्याः पूर्वमुर्वश्या निमित्ततः मित्रेण तस्मिन्कुम्भे वरुणवीर्यविसर्जनात्पूर्वमेवाहितं । तस्मिन्नेव कुम्भे वारुणमपि तेज उर्वशीनिमित्तकं समभवत् । तस्मान्नैकस्य तव सुत इत्युक्तं अगस्त्येन । अतएव मैत्रावरुणिरित्यगस्त्यनाम कुम्भाज्जन्यत्वात्कुम्भसंभवइत्याहुः ॥ ६ ॥
 </details>
 </details>
 
@@ -246,6 +291,16 @@ After some time, Vasiṣṭha emerges from the jar as the radiant son of Mitra a
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Then after some time (_kasyacit tv atha kālasya_), Vasiṣṭha, sprung from Mitra and Varuṇa (_mitrāvaruṇa-sambhavaḥ_), endowed with brilliance (_tejasā yuktaḥ_), was born as the tutelary deity of the Ikṣvākus (_jajñe ikṣvāku-daivatam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदनन्तरं कस्यचित्कालस्य मित्रावरुणसंभवः । अत्रोपपत्तिरुक्ता-वसिष्ठो यज्ञे तेजसा युक्तो मित्रावरुणयोर्दिव्यतेजसा युक्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कस्य चिदिति । अगस्त्योत्पत्तेः बहुकालानन्तरमित्यर्थः । मित्रावरुणयोस्तेज आविशेति पूर्वं ब्रह्मनियोगः ॥ ७-८ ॥
 </details>
 </details>
 
@@ -309,6 +364,16 @@ After some time, Vasiṣṭha emerges from the jar as the radiant son of Mitra a
 
 “Thus has been related to you, O gentle one (_kathitaḥ ... saumya_), the emergence of the great-souled Vasiṣṭha in a wondrous new body (_apūrva-dehasya vasiṣṭhasya ... nirgamaḥ_); now listen to how it fared with Nimi (_nimeḥ śṛṇu yathā ’bhavat_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपूर्वदेहस्य नूतनदेहवतो वसिष्ठस्य निर्गम उत्पत्तिप्रकारः कथितः । यथा भवद्वृत्तान्त इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अपूर्वदेहस्य नूतनदेहस्य । निर्गमः उत्पत्तिः ॥ ९-१० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -371,6 +436,16 @@ After some time, Vasiṣṭha emerges from the jar as the radiant son of Mitra a
 
 “And those foremost of brahmins (_dvijottamāḥ_), accompanied by citizens and royal retainers (_paura-bhṛtya-samanvitāḥ_), preserved that body of the king (_taṃ ca dehaṃ narendrasya rakṣanti sma_) with perfumes, garlands, and garments (_gandhair mālyaiś ca vastraiś ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रक्षन्ति स्म । तैलकटाहे इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रक्षन्ति स्मेति तैलकटाहादाविति शेषः ॥ ११ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -410,6 +485,16 @@ Upon the sacrifice’s completion, Bhṛgu and the pleased gods offer to restore
 
 “Then, when the sacrifice was concluded (_tato yajñe samāpte tu_), Bhṛgu spoke these words there: ‘I shall bring back your life-spirit (_ānayiṣyāmi te cetaḥ_); I am pleased with you, O king (_tuṣṭo ’smi tava pārthiva_)!’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भृगुस्तत्र । यज्ञसमाप्तिकाले इत्यर्थः । इदं वक्ष्यमाणम् । हे पार्थिव पार्थिवदेहाभिमानिप्रत्यगात्मन्, तव तुष्टोऽस्मि । अतस्ते चेतो जीवं देहे आनयिष्यामीत्यब्रवीत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भृगुः तत्र तस्मिन् । यज्ञसमाप्तिकाल इत्यर्थः । इदं वक्ष्यमाणं । हे पार्थिव देहाभिमानिप्रत्यगात्मन् । तव तुष्टोस्मि अतस्ते चेतः जीवमानयिष्यामि देह इत्यब्रवीत् ॥ १२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -440,6 +525,27 @@ Upon the sacrifice’s completion, Bhṛgu and the pleased gods offer to restore
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And all the gods, well pleased (_suprītāś ca surāḥ sarve_), spoke thus to Nimi’s spirit (_nimeś cetas tathābruvan_): ‘Choose a boon, O royal sage (_varaṃ varaya rājarṣe_)—where shall your consciousness be established (_kva te ceto nirūpyatām_)?’
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पौरान्वर्धयतीति पौरवर्धनः ।
+
+पुरस्कृता पूजिता । दैतेयी दितेः
+
+तथा सुप्रीताः सर्वे सुराश्च निमेश्चैत आनयिष्याम इत्यब्रुवन् । हे राजन्, वरं वरय । ते चेतः क्व निरूप्यत स्थाप्यतामिति चाब्रुवन् ।  
+१३ ॥ निमेश्चैतश्चेतोभिमानी प्रत्यगात्माब्रवीत् । योगवशाल्लिङ्गदेहेनैवेति भावः । किमब्रवीत्तदाह-सर्वभूतानां नेत्रेषु देहवर्तिसर्वस्थानेभ्यः सूर्यात्मकत्वेन प्रशस्ततया स्ववैभवाद्युगपद्वसेयम् ।  
+१४ ॥ वायुभूतः । वायुसदृशलघुभूतलिङ्गदेहाश्रित इत्यर्थः ।  
+१५ ॥ निमिष्यन्ति निमेषधर्मं प्राप्स्यन्ति । चक्षूंषि । सर्वभूतानामिति शेषः । वायुभूतेन चरता त्वया करणेन विश्रामार्थं त्वत्संबन्धेन जायमानस्य खेदस्यापनोदार्थमित्यर्थः ।  
+१७ ॥ तत्र यज्ञभूमावरणिं निक्षिप्य निमेर्देहमेवारणिं कृत्वा । मन्त्रहोमैः पुत्रीयमन्त्रपूर्वकहोमैः ।  
+१९ ॥ विदेहाद्विगतचेतोदेहात् । अयं जनकवंशः ।  
+२१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे सप्तपञ्चाशः सर्गः ।  
+अथ लक्ष्मणस्य ब्राह्मणं प्रति शापायुक्तत्वशङ्कायां तादृशक्षमाशीला अपि सन्तीत्याह प्रसङ्गाद्रामःएवं ब्रुवतीति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदा सुप्रीताः सर्वे सुराश्च निमेश्चेत आनयिष्याम इत्यब्रुवन् । अथ हे राजर्षे, वरं वरय ते चेतस्त्वाकृष्ट्वा क्व निरूप्यतां क स्थाप्यतामिति चाब्रुवन्निति संबन्धः । क्व ते चेतो निरूप्यतामिति च पाठः ॥ १३ ॥
 </details>
 </details>
 
@@ -472,6 +578,11 @@ Upon the sacrifice’s completion, Bhṛgu and the pleased gods offer to restore
 
 “Thus addressed by all the gods (_evam uktaḥ suraiḥ sarvaiḥ_), the spirit of Nimi then replied (_nimeś cetas tadābravīt_): ‘May I dwell in the eyes of all living beings (_netreṣu sarva-bhūtānāṃ vaseyam_), O foremost of the gods (_surasattamāḥ_)!’
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निमेश्चेतः चेतोभिमानी प्रत्यगात्मा तदाऽब्रवीत् । किमिति, सर्वभूतानां नेत्रेषु । वैभवात् वसेयं नत्वेकस्मिन्नित्यर्थः ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -503,6 +614,11 @@ Upon the sacrifice’s completion, Bhṛgu and the pleased gods offer to restore
 
 “‘So be it!’ (_bāḍham ity eva_) the gods replied to Nimi’s spirit (_vibudhā nimeś cetas tadā ’bruvan_): ‘Having become wind (_vāyu-bhūtaḥ_), you shall move within the eyes of all beings (_netreṣu sarva-bhūtānāṃ ... cariṣyasi_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वायुभूतः नागाद्युपवायुभूत इत्यर्थः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -533,6 +649,11 @@ Upon the sacrifice’s completion, Bhṛgu and the pleased gods offer to restore
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘And on your account (_tvat-kṛte ca_), O lord of earth (_pṛthivīpate_), eyes shall blink again and again (_nimiṣyanti cakṣūṃṣi ... muhur muhuḥ_) for the sake of rest (_viśramārtham_), through you moving within them as wind (_vāyu-bhūtena caratā_).’
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्वत्कृते त्वदवस्थाननिमित्तं निमिष्यन्ति निमेषधर्मं प्राप्स्यन्ति । विश्रामार्थमिति । उन्मीलनखेदापनोदनार्थमित्यर्थः ॥ १६ ॥
 </details>
 </details>
 
@@ -617,6 +738,13 @@ After the gods depart, the great sages take Nimi’s lifeless body and churn it 
 **19:** “As the fire-stick was being churned (_araṇyāṃ mathyamānāyām_), there manifested a sage of great austerity (_prādurbhūto mahātapāḥ_); because of the churning they called him Mithi (_mathanān mithir ity āhuḥ_), because of his wondrous birth he became Janaka (_jananāj janako ’bhavat_), and because he was born from a disembodied one (_yasmād videhāt sambhūtaḥ_), he was celebrated as Vaideha (_vaidehas tu tataḥ smṛtaḥ_).
 
 **20:** “Thus did the first King Janaka of Videha come into being (_videha-rājaś ca janakaḥ pūrvako ’bhavat_), greatly resplendent, named Mithi (_mithir nāma mahātejāḥ_); through him this lineage became known as Maithila (_tenāyaṃ maithilo ’bhavat_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मन्त्रहोमैः पुत्रीयमन्त्रहोमैः । तादृशमन्त्रपूर्वकहोमैरित्यर्थः ॥ १८ ॥
+
+विदेहाद्विगतो देहो विदेहः तस्मात्संभूतो वैदेहः जनकः ॥ १९-२१ ॥
 </details>
 </details>
 

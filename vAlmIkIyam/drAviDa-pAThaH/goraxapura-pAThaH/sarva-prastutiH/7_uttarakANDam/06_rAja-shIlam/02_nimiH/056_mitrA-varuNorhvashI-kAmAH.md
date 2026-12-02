@@ -81,6 +81,11 @@ Hearing the speech of Rāma (_rāmasya bhāṣitaṃ śrutvā_), Lakṣmaṇa, s
 
 “Having laid aside their bodies (_nikṣipta-dehau_), O Kākutstha, how did those two—the brahmin and the king (_tau dvija-pārthivau_), esteemed by the gods (_deva-sammatau_)—again attain union with a body (_punar dehena saṃyogam_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवसंमतौ देवपूजितौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -174,6 +179,18 @@ Thus addressed by Lakṣmaṇa (_lakṣmaṇenaivam uktas tu_), Rāma, delight o
 
 “Disembodied (_aśarīraḥ_), for the sake of another body (_śarīrasya kṛte ’nyasya_), the great sage Vasiṣṭha of exceeding splendor (_sumahātejāḥ_) went into the presence of his father (_pitur antikam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्यस्य शरीरस्य कृतेऽन्यस्थूलशरीरप्राप्तिनिमित्तम् ।
+
+अभिवाद्याभिवादनायशरीरस्यापि तपःप्रभावाल्लिङ्गदेहेनोपपन्नम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्यस्य शरीरस्य कृते अन्यशरीरप्राप्त्यर्थमित्यर्थः ॥ ५-७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -244,6 +261,11 @@ Lamenting that loss of the body halts all worldly and sacred duties, Vasiṣṭh
 
 “O Blessed One, through the curse of Nimi (_nimi-śāpena_) I have fallen into disembodiment (_videhatvam upāgamam_), O Lord of the worlds, O Great God—though born from the Cosmic Egg (_aṇḍajo ’pi_), you too are born of the lotus (_tvam abjajaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपागमं प्राप्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -276,6 +298,16 @@ Lamenting that loss of the body halts all worldly and sacred duties, Vasiṣṭh
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For all who are bereft of a body (_sarveṣāṃ deha-hīnānām_) great suffering shall ensue (_mahad duḥkhaṃ bhaviṣyati_); all undertakings perish (_lupyante sarva-kāryāṇi_) for one devoid of a body (_hīna-dehasya_), O Lord! Deign to show favor (_prasādaṃ kartum arhasi_) for the attainment of another body (_dehasyānyasya sadbhāve_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महद्दुःखस्य भविष्यत्त्वे सर्वकार्यविलोसिन्ग्ले क़ुओतेपः । सर्वकार्याणि
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वकार्याणि ऐहिकामुष्मिकसकलप्रयोजनानि ॥ ८ ॥
 </details>
 </details>
 
@@ -313,6 +345,26 @@ Lamenting that loss of the body halts all worldly and sacred duties, Vasiṣṭh
 **9:** Thereupon Brahmā, the Self-Existent of immeasurable effulgence (_svayambhūr amitaprabhaḥ_), spoke to him: “Enter the seed born of Mitra and Varuṇa (_mitrāvaruṇajaṃ tejaḥ praviśa_), O greatly renowned one (_mahāyaśaḥ_)!
 
 **10:** “Even there you shall become one not born of a womb (_ayonijas tvaṃ bhavitā tatrāpi_), O foremost of brahmins; endowed with great dharma (_dharmeṇa mahatā yuktaḥ_), you shall again come under my sway (_punar eṣyasi me vaśam_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतीक्षस्व । इन्द्रं याजयित्वा त्वां याजयिष्य इति भावः । देवानामपि यज्ञाधिकारः प्राङ् निरूपितः ।  
+१० ॥ अनन्तरं वसिष्ठगमनानन्तरम् । गौतमः प्रत्यपूरयद्वसिष्ठकर्तव्यं हौत्राऋत्विज्यम् । राज्ञ इति शेषः ।  
+११ ॥ तान्विप्रान् । अत्र्यादीनित्यर्थः ।  
+१३ ॥ तदन्तरं वसिष्ठेन प्रतीक्षणीयमित्युक्तमवकाशं गौतमेन पूरितमपश्यत् । कर्तव्यमार्त्विज्यं गौतमेन क्रियमाणमपश्यदित्यर्थः ।  
+१४ ॥ निद्रयापहृतः । असमाप्ते एव सत्रे इति भावः ।  
+१६ ॥ मामवज्ञायैत्यस्य स्वपिषि चेति शेषः । चेतनेन विनाभूतः । मृत इत्यर्थः । एष्यति भविष्यति ।  
+१९ ॥ चेतनेन विनाकृतो मृतः । सुचिरा प्रख्या शोभा यस्य सः ।  
+२० ॥ तदिति ब्रह्मनाम । ब्रह्मणस्तुल्यं तुल्यतयाधिगतः प्राप्तो यः प्रभावस्तद्वन्तौ । ब्रह्मतुल्यप्रभावाविति यावत् ।  
+२१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये उत्तरकाण्डे पञ्चपञ्चाशः सर्गः ।  
+अथ त्यक्तदेहयोः पुनर्देहप्राप्तिप्रश्नोत्तरे-रामस्येति ।  
+सद्भावे प्राप्तौ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अयोनिज इति । तत्रापि मित्रावरुणतेजःप्रवेशेपि अयोनिजत्वं । रेतोजन्यत्वेपि योनावप्रवेशादितिभावः । मे वशं मदधीनताम् ॥ १०-११ ॥
 </details>
 </details>
 
@@ -375,6 +427,29 @@ Thus addressed by the God (_evam uktas tu devena_), having saluted and circumamb
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 At that very time (_tam eva kālam_), Mitra too was exercising the office of Varuṇa (_varuṇatvam akārayat_), united with the Milk Ocean (_kṣīrodena sahopetaḥ_) and worshipped by the foremost gods (_pūjyamānaḥ surottamaiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऐहिकामुष्मिकसर्वप्रयोजनानि ।  
+९ ॥ मित्रावरुणजं तद्विसृष्टम् । तत्रापि मित्रावरुणरेतःप्रवेशेऽपि । मे वशं मत्पुत्रत्वेन पूर्ववत्प्रजापतित्वमपि प्राप्स्यसीति भावः ।  
+१० ॥ वरुणालयं समुद्रम् ।  
+११ ॥ तमेव कालं तस्मिन्नेव काले वसिष्ठागमनकाले मित्रः पूषार्यमादिवत्सूर्यमण्डलस्थमूर्तिभेदः सुरेश्वरैः पूज्यमानः संन्क्षीरोदेन क्षीरोदात्मकेन वरुणेनोपेतः संन्वरुणत्वं वरुणतादात्म्यमकारयद्भावयति स्म । यद्वा मित्रोऽपि वरुणत्वं वरुणाधिकारमकरोदित्यर्थः । एवं च मित्रतादात्म्यापन्नेन वरुणेन विसृष्टत्वाद्वरुणरेतोविसर्गस्यापि पूर्वे मित्रवृतोर्वशीनिमित्तत्वाच्च वरुणरेतोऽपि मित्रावरुणरेतो भवतीति मित्रावरुणजं तेज आविवेशेत्यनेन न विरोधः ।  
+१२ ॥ एतस्मिन्नेव काले वरुणात्मना मित्रावस्थानकाले ।  
+१३ ॥ वरुणालये क्षीरोदे ।  
+१६ ॥ इदं तेजो तद्दर्शनक्षुभितवीर्यरूपम् । देवनिर्मिते कुम्भे पुत्रोत्पत्तिसमर्थतया ब्रह्मसृष्टे ।  
+१७ ॥ त्वयि । त्वन्निमित्तमित्यर्थः । कृतकामः कृतकामभोगः ।  
+१९ ॥ काममधिकं मे हृदयं चित्तं त्वयि स्थितम् । तुभ्यं तव च भावोऽधिकं मयि स्थितः, अत एतदेवं भवतु कुम्भे वीर्योत्सर्गो भवतु । हे प्रभो, देहस्तु मम पूर्ववृतस्य मित्रस्यास्तु । भावेन भोगस्त्वया सह मम देहेन भोगो मित्रेणास्त्वित्युक्तं भवति ।  
+२० ॥ रेतस्तद्भावसंभोगक्षुभितम् ।  
+२२ ॥ अवसर्जिता विसृष्टवती । मामिति शेषः ।  
+२३ ॥ अनेन दुष्कृतेन । एकं पतिमङ्गीकृत्य तत्समये द्वितीयवरणं साधारणस्त्रीणामपि महद्दुष्कृतमित्यनेन बोधितम् । मनुष्यलोकमास्थाय । अनेन देवरूपेणैवेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तमेव कालं तस्मिन्नेव काले । मित्रः सूर्यमूर्तिभेदः । वरुणत्वमकारयत् । केनापि हेतुना उभावपि युगपद्वरुणराज्य मकुर्वतामित्यर्थः । तथैवोत्तरत्र वक्ष्यति-मित्रः वरुणत्वं प्रापेति ॥ १२-१९ ॥
+
+काममिति । मित्रत्वात्पूर्वस्थितवरुणाविरोधेन राज्यमकरोत् । एतदेव मे भवतु । मे हृदयं चित्तं त्वयि स्थितमेव भवतु । अभ्यधिको भावश्च तुभ्यं तव च मयीति शेषः ॥ २० -२१ ॥
 </details>
 </details>
 
@@ -711,6 +786,11 @@ Urvaśī then went to where the god Mitra was (_yatra mitro vai devatā_); and a
 
 “Invited by me beforehand (_mayā nimantritā pūrvam_), why did you abandon me (_kasmāt tvam avasarjitā_) and choose another husband (_patim anyaṃ vṛtavatī_)? Therefore you are of wicked conduct (_duṣṭa-cāriṇī_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कस्मात्त्वमवसर्जिता विसृष्टवती । मामिति शेषः । कस्मात्त्वमसि वर्जितेति च पाठः । सुसंक्रम्य सम्यक्परिष्वज्य । तस्याः स्वस्मिन्ननुरागाभावमालोक्येत्यर्थः । तां तु मित्रः सुसंक्रुध्येति च पाठः ॥ २२-२३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -741,6 +821,11 @@ Urvaśī then went to where the god Mitra was (_yatra mitro vai devatā_); and a
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Through this misdeed (_anena duṣkṛtena_), sullied by my wrath (_mat-krodha-kaluṣīkṛtā_), repairing to the world of mortals (_manuṣya-lokam āsthāya_), you shall dwell there for some time (_kañcit kālaṃ nivatsyasi_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मानुषं लोकमास्थायेत्यनेन देवरूपेणैवेति शेषः ॥ २४-२९ ॥
 </details>
 </details>
 
@@ -845,6 +930,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “To him was then born a glorious, mighty son named Āyus (_śrīmān āyuḥ putro mahābalaḥ_), whose son in turn was Nahuṣa, equal to Indra in splendor (_babhūvendra-samadyutiḥ_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये उत्तरकाण्डे षट्पञ्चाशः सर्गः ।
 </details>
 </details>
 

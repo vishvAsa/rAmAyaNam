@@ -40,6 +40,12 @@ When wrathful Rāvaṇa orders Hanūmān's execution, Vibhīṣaṇa intervenes 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 1–2)</summary>
+
+Then Rávan spake with flashing eye: 
+'Hence with the Vánar: let him die.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स तस्य वचनं श्रुत्वा वानरस्य महात्मनः ।  
@@ -84,6 +90,12 @@ for the killing of Hanuma.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing that speech of the high-souled monkey (_tasya vacanaṃ śrutvā vānarasya mahātmanaḥ_), that Rāvaṇa, convulsed with wrath (_krodhamūrcchitaḥ_), commanded his execution (_ājñāpayad vadhaṃ tasya_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रावणं प्रति विभीषणोक्तिं वर्णयितुं प्रसङ्गमुत्थापयन्नाह स इति । तस्य  
+हनूमतः वचनं श्रुत्वा क्रोधमूर्छितो रावणः तस्य हनूमतो वधमाज्ञापयत्
 </details>
 </details>
 
@@ -137,6 +149,39 @@ did not agree to the killing of Hanuma, who was entrusted with the functions of 
 
 When the execution of him who had announced his office as an envoy (_niveditavato dautyam_) was commanded by the evil-minded Rāvaṇa (_vadhe tasya samājñapte rāvaṇena durātmanā_), Vibhīṣaṇa did not approve (_nānumene vibhīṣaṇaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दौत्यं स्वीयं दूतकंर्म यथावन्निवेदितवतो हनूमतोऽवध्यत्वं मत्वा रावणाज्ञप्तं वधं नानुमेने ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दौत्यं दूतकर्म । ब्राह्मणादेः वा रुद्रः । यद्वा रुता नादेन सकलं जगदिदं द्रावयतीति रञ्जयतीति नादात्मकत्वा द्रुद्रः । यद्वा रुता नादेन प्रणवरूपेण वेदरूपेण वा दापयतीति इष्टमर्थं गमयतीति वा रुद्रः । यद्वा रुतं संसारदुःखं दुःखहेतुं वा द्रावयतीति रुद्रः । तदुक्तम्-"महदुःखं दुःखहेतुं वा तद्रावयति यः प्रभुः । रुद्र इत्युच्यते तस्माच्छिवः परमकारणम् ॥ " इति । एवं व्युत्पत्तियुक्तरुद्रत्वशात्रुभस्मीकरणसमर्थ कालले । चनयुक्तत्वत्रिपुरान्त कत्वादिधर्मविशिष्टो महेश्वरो वा । बृंहति बृंहयतीति वा ब्रह्मा । स्वयम्भूः स्वयमेव स्वतन्त्रो भवति न परतन्त्र इति स्वयम्भूः । बृहत्वनित्यस्वतन्त्रत्वबहुसुखत्वकार्य निर्वाहकत्वादिधर्मविशिष्टो विरिञ्चिर्वा युधि रामवधं त्रातुं न शक्ता इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दौत्यं दूतकर्म । ब्राह्मणादेराकृतिगणत्वात् ष्यञ् । तन्निवेदितवतः उक्तवतः  
+। नानुमेने, वधमित्यनुवर्तनीयम् । निवेदितमतौ दूत्यमिति पाठान्तरम् । मन्यत  
+इति मतिः कार्यम् । निवेदितमतौ निवेदितकार्यांशे यथार्थवादित्वेनावध्ये  
+हनुमति दूत्यं दूतसंबन्धितया रावणादिष्टं वधम् । "दूतवणिग्भ्यां चेति  
+वक्तव्यम्" इति भावकर्मणोर्विहितो यप्रत्ययः अर्थानुगुण्यात्सम्बन्धमात्रे  
+गमयितव्यः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+॥ १ ॥
+
+वध इति । निवेदितमतौ इति पाठः । मन्यत इति मतिः कार्यम् । निवेदितस्वागमनकार्ये हनुमति । अनेनास्य यथादिष्टार्थवादित्वेनानपराधित्वादवध्यत्वमुक्तम् । अतो ऽस्मिन्विषये दूत्यं दूतसम्बन्धिनं रावणनिर्दिष्टं वधं नानुमेने
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वध इति । रावणेन वधे समाज्ञप्ते सति दौत्यं स्वनिष्ठदूतधर्मं निवेदितवतो  
+हनूमतः वधे विभीषणो नानुमेने ऽनुमतिं चकार । वध इत्युभान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -146,6 +191,12 @@ When the execution of him who had announced his office as an envoy (_niveditavat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 3–4)</summary>
+
+Vibíshan heard the stern behest, 
+And pondered in his troubled breast;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -190,6 +241,29 @@ to be done.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Knowing the overlord of the _rākṣasas_ to be enraged (_taṃ rakṣo&#x27;dhipatiṃ kruddham_) and that affair to be imminent (_tac ca kāryam upasthitam_), he who stood firm in the right mode of action (_kāryavidhau sthitaḥ_) reflected upon what ought to be done (_cintayāmāsa kāryam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तच्च कार्यं दूतवधरूपम् । कार्यविधावुचितकृत्यसंपादने स्थितः । निश्चितबुद्धिरित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तच्च कार्यं दूतवधरूपकार्यम् । कार्यम् अनन्तरानुष्ठेयम् । कार्यविधौ  
+कार्यकरणे । स्थितः निश्चितार्थः, साध्वसाधुविवेकनिश्तिकार्य इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तच्च कार्यं दूतवधरूपं कार्यम् । कार्यविधौ कर्तव्यविधाने स्थितः, कार्यकरणे कृतनिश्चय इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । तं रावणं क्रुद्धमत एव उपस्थितं संप्राप्तं कार्यं दूतवधक्रियां च  
+विदित्वा कार्यविधौ यथोचितकृत्यसंपादने स्थितः रावणेन संस्थापितः विभीषणः  
+कार्यं स्वकर्तव्यं चिन्तयामास
 </details>
 </details>
 
@@ -245,6 +319,36 @@ borther.
 
 Having resolved upon his course (_niścitārthaḥ_), that conqueror of foes (_śatrujit_), skilled in speech (_vākyaviśāradaḥ_), then spoke with conciliatory gentleness (_sāmnā_) to his venerable elder brother (_pūjyam agrajam_) a speech supremely salutary (_hitam atyarthaṃ vākyam_):
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कः । युधि युद्धे न शक्ताः किन्तु शरणं गत्वा त्रातुं शक्ता इत्यर्थः । अत्र "हिरण्य गर्भस्समवर्तताग्रे । न सन्न चासीच्छिव एव केवलः । इन्द्रो मायाभिः पुरुरूप ईयते" इति परदेवतात्वेन प्रसक्तात्रिकादिपञ्चत्वभुक्तम् । राम इत्यनेन वेदान्तोदितानां सद्ब्रह्मादिसामान्यशब्दानां हिरण्यगर्भशिवेन्द्रादिविशेषशब्दानां च व्यक्ति विशेषपरत्वं व्याञ्जितम् । त्रातृत्वेन प्रसक्तप्रधानदेवतानिराकरणप्रकरणे विष्णो रनुपादानात् पारिशेष्याद्राम एव विष्णुरिति प्रतिपादितम् ।  
+४५ ॥ अस्मात् श्लोकात्परं स सौष्ठवेति श्लोकः । तस्य तद्वचनमिति श्लोकस्तु उत्तरसर्गादिः । अत्र स प्रमादाऽऽलिखितः ।  
+४६ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे शृङ्गारतिलकाख्याने सुन्दरकाण्डव्याख्याने एकपञ्चाशः सर्गः ।  
+५१ ॥ तस्य तद्वचनं श्रुत्वेति श्लोकस्सर्गस्य प्रथमः ।  
+४६ ॥ इति श्रीमहेश्वरतीर्थ० श्रीरामायणतत्त्व० सुन्दरकाण्ड० एकपञ्चाशः सर्गः ।  
+तच्च कार्यं दूतवधरूपकार्यम् । कार्यम् अनन्तरानुष्ठेयम् । कार्यविधौ कार्यकरणे । स्थितः निश्चितार्थः, साध्वसाधुविवेकनिश्चितकार्य इत्यर्थः ।  
+तच्च कार्यं दूतवधरूपं कार्यम् । कार्यविधौ कर्तव्यविधाने स्थितः, कार्यकरणे कृतनिश्चय इत्यर्थः ।
+
+निश्चितार्थ इति । आपूज्येति च्छेदः ।  
+शत्रुजितं च तमग्रजं च ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निश्चितार्थ इति । आपूज्येति च्छेदः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शत्रुजितं च तमग्रजं च
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निश्चितेति । निश्चितः अर्थो येन सः शत्रुजिद्विभीषणः पूज्यमग्रजम्  
+अत्यर्थमत्यन्तं हितं वाक्यं साम्ना सामरूपोपायेन उवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -256,6 +360,15 @@ Having resolved upon his course (_niścitārthaḥ_), that conqueror of foes (_�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, trained in arts that soothe and please 
+Addressed the king in words like these:
+
+'Revoke, my lord, thy fierce decree, 
+And hear the words I speak to thee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -310,6 +423,41 @@ kings of excellence, knowing the distant and the near, do not cause killing of a
 
 “Forbear, cast aside your wrath, O lord of the _rākṣasas_ (_kṣamasva roṣaṃ tyaja rākṣasendra_); be gracious and hear this speech of mine (_prasīda me vākyam idaṃ śṛṇuṣva_)! Good lords of the earth who discern high and low (_parāvarajñāḥ santo vasudhādhipendrāḥ_) do not put an envoy to death (_vadhaṃ na kurvanti dūtasya_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुनरप्याह-अपकुर्वन्निति ।  
+३३ ॥ कालरात्री महाप्रलयकर्त्री भगवतः शक्तिः ।  
+३४ ॥ विग्रहः शरीरम् । स्कन्धावसक्तेन स्कन्धसंबद्धकरणेन । आत्मन्यात्मत्राणे ।  
+३५ ॥ दह्यमानाम् । वर्तमानसमीपे लट् । प्रतोलिका वीथिः ।  
+३७ ॥ विशेषतः । निष्कृष्योच्यमानं वचनमित्यर्थः । रामदासस्येत्यादिविशेषणत्रयेण राममहिमवेत्तृत्वं स्वस्य परोक्तवाक्यानुवादपूर्व हितोपदेशाधिकारं नररक्षोतिरिक्तजायन्तरत्वेनापक्षपाततो न्याय्यवक्तृत्वं च सूचितम् ।  
+३८ ॥ सभूतान्सर्वजातीयप्राणिसहितान् । अनेन जगत्स्थित्युत्पत्तिसंहारकर्तृत्वं बोधितम् ।  
+४० ॥ सर्वत्र देशे ।  
+४२ ॥ उक्तमेवार्थं दार्थ्याय पुनराह-देवाश्चेति ।  
+४३ ॥ रामद्रुहो देवताभिरपि न त्राणमित्याह-ब्रह्मेत्यादि । ब्रह्मा स्वयंभूरित्यनेन हिरण्यगर्भः सर्वादिहक्तः, चतुराननस्ततः प्राप्तस्रष्टृत्वाधिकारः । त्रिनेत्रस्त्रिपुरान्तको रुद्रो वेत्यनेन संहाराधिकारी । सुरनायको महेन्द्रो महैश्वर्यवानिन्द्रः । उपेन्द्रो विष्णुः पालनाधिकारी । एवं त्रिमूर्तिभिरपि रक्षा न सिद्धयति । रामस्यैव त्रिमूर्तित्वात् ।  
+४५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्ड एकपञ्चाशः सर्गः ।  
+५१ ॥ स इति ।
+
+प्रतिज्ञां त्यज रोषं क्षमस्वेत्यन्वयः । परावरज्ञाः सर्वकार्यविषयकोत्कर्षापकर्षज्ञाः सन्तो दूतस्य वधं न कुर्वन्ति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+परावरज्ञाः त्याज्योपादेयविवेकयुक्ताः ।  
+रोषं त्यज, परावरज्ञाः । त्याज्योपा देयविवेकयुक्ताः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रोषं त्यज, परावरज्ञाः त्याज्योपादेयविवेकयुक्ताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह क्षमस्वेत्यादिभिः । हे राक्षसेन्द्र वसुधाधिपेन्द्राः  
+दूतस्य वधं न कुर्वन्ति इदं मे वाक्यं शृणुष्व अत एव रोषं त्यज अत एव  
+क्षमस्व दूतवाक्यं सहस्व
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -319,6 +467,12 @@ kings of excellence, knowing the distant and the near, do not cause killing of a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 6–8)</summary>
+
+Kings wise and noble ne'er condemn 
+To death the envoys sent to them:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -364,6 +518,24 @@ it. Hence, it is improper for you also to do it."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O king, the slaying of this monkey (_kaper asya pramāpaṇam_) is contrary to _dharma_ (_dharmaviruddhaṃ ca_), reviled by the usage of the world (_lokavṛtteś ca garhitam_), and unworthy of you, O hero (_tava cāsadṛśaṃ vīra_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लोकवृत्तेर्लोकव्यवहारस्य । प्रमापणं वधः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रमापणं मारणम् ।  
+प्रमापणं मारणम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राजन्निति । हे राजन् कपेः प्रमापणं विघातनं धर्मविरुद्धं  
+वेदोक्ताद्विपरीतम् अत एव लोकवृत्तेः लोकाचारात् गर्हितं निन्दितम् अत एव  
+तव असदृशमयोग्यमस्तीति शेषः
 </details>
 </details>
 
@@ -450,6 +622,43 @@ is indeed just a labour in vain."
 
 **8:** “If even discerning men such as you (_tvādṛśo&#x27;pi vicakṣaṇāḥ_) are seized by wrath (_gṛhyante yadi roṣeṇa_), then erudition in the _śāstras_ (_tataḥ śāstravipaścittvam_) is verily nothing more than mere toil (_śrama eva hi kevalam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कृतज्ञत्वेनापकारिण्येव वधो न्याय्यो न तादृशेऽस्मिन् ।
+
+त्वादृश इति किब्न्तबहुवचनम् । शास्त्रविपश्चित्त्वं शास्त्रपाण्डित्यसंपादनम् । श्रमः केवलं श्रम एव । व्यर्थप्रयास एवेत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भूतानामिति निर्धारणे षष्ठी । भूतानां मध्ये ।
+
+शास्त्रविपश्चित्त्वं विविधं पश्यतीति विपश्चित् तस्य भावः विपश्चित्त्वम्, शास्त्रविषये विविध ज्ञानोपेतत्वमिति यावत् ।  
+शास्त्रविपश्चित्त्वं शास्त्रपाण्डित्य सम्पादनम् । श्रमः केवलं श्रम एव, स्वार्थप्रमाम् मनोरथः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शास्त्रविपश्चित्त्वं विविधं पश्यतीति विपश्चित् तस्य भावः विपश्चित्त्वम्,  
+शास्त्रविषये विविधज्ञानोपेतत्वमिति यावत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रमापणं मारणम् ॥ ५।५२।६,७ ॥
+
+शास्त्रविपश्चित्त्वं शास्त्रपाण्डित्यसम्पादनम् । श्रमः केवलं श्रम एव, व्यर्थप्रयास एवेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+असदृशत्वमुपपादयन्नाह धर्मज्ञ इति । धर्मज्ञत्वादिविशिष्टस्त्वमेवासीति  
+शेषः
+
+गृह्यन्ते इति । त्वादृशो विचक्षणा अपि यदि दोषेण कर्त्रा गृह्यन्ते तदा  
+शास्त्रविपश्चित्त्वं शास्त्रज्ञानं श्रम एव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -459,6 +668,17 @@ is indeed just a labour in vain."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Such deed the world's contempt would draw 
+On him who breaks the ancient law.
+
+Observe the mean where justice lies, 
+And spare his life but still chastise.' [^gr5_5_52_p2_n1]
+
+[^gr5_5_52_p2_n1]: "One who murders an ambassador i (rája *bhata) goes to Tuptakumbha, the hell of heated caldrons." WILSON's Vishya Purana, Vol. II pg 217. "It will be remembered that the envoys of King David had the half of their beards shaved off by Hanun, King of Ammon. (2 Sam. X.)" WHEELER, Hist, of India, Vol. II. 342.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -506,6 +726,30 @@ graceful. After ascertaining about right and wrong, let appropriate punishment b
 
 “Therefore be gracious, O slayer of foes (_tasmāt prasīda śatrughna_), O lord of the _rākṣasas_ hard to assail (_rākṣasendra durāsada_); having ascertained what is proper and improper (_yuktāyuktaṃ viniścitya_), let the punishment prescribed for an envoy be inflicted (_dūtadaṇḍo vidhīyatām_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दूतदण्डो दूते विहितो दण्डः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दूतदण्डः दूतयोग्यदण्डः ॥ ९-१२ ॥ स्वागमनकार्यं हनुमति । अनेनास्य यथादिष्टार्थवादित्वेनानपराधित्वादवध्यत्वमुक्तम् । अतोऽस्मिन्विषये दूत्यं दूतसम्बन्धिनं रावणनिर्दिष्टं वधं नानुमेने ।  
+दूतदण्डः दूते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दूतदण्डः दूते विहितो दण्डः ॥ ५।५२।९,१० ॥
+
+पापचारिणं राजद्रोहिणम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्मादिति । तस्मात् मदुक्तहेतोः प्रसीद चित्तप्रसादं कुरु अत एव  
+युक्तायुक्तं विनिश्चित्य दूतदण्डः दूतोचितक्रिया विधीयताम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -515,6 +759,27 @@ graceful. After ascertaining about right and wrong, let appropriate punishment b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 10–13)</summary>
+
+Then forth the tyrant's fury broke, 
+And thus in angry words he spoke:
+
+'O hero, when the wicked bleed 
+No sin or shame attends the deed.
+
+The Vánar's blood must needs be spilt, 
+The penalty of heinous guilt.'
+
+Again Vibhíshan made reply: 
+'Nay, hear me, for he must not die.
+
+Hear the great law the wise declare: 
+'Thy foeman's envoy thou shalt spare.'
+
+'Tis true he comes an open foe: 
+'Tis true his hands have wrought us woe
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -534,6 +799,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing Vibhīṣaṇa&#x27;s speech (_vibhīṣaṇavacaḥ śrutvā_), Rāvaṇa, the lord of the _rākṣasas_, seized by great fury (_kopena mahatā”viṣṭaḥ_), spoke this speech in reply (_vākyam uttaram abravīt_):
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विभीषणेति । रावणः उत्तरं वाक्यमब्रवीत्
 </details>
 </details>
 
@@ -605,6 +875,22 @@ So, I shall kill this monkey, who performed sins."
 
 “There is no sin in the slaying of sinners, O destroyer of foes (_na pāpānāṃ vadhe pāpaṃ vidyate śatrusūdana_); therefore I shall slay this evil-doing monkey (_tasmād imaṃ vadhiṣyāmi vānaraṃ pāpakāriṇam_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पापकारिणं राजद्रोहिणम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पापचारिणं राजद्रोहिणम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह नेति । शत्रुसूदन हे विभीषण पापानां पापकर्माचरणशीलानां वधे  
+पापं न विद्यते तस्माद्धेतोः पापकारिणमिमं वधिष्यामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -661,6 +947,28 @@ following words, comprising of the highest truth.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing that speech rooted in unrighteousness (_adharmamūlam_), fraught with many faults (_bahudoṣayuktam_), and frequented by the ignoble (_anāryajuṣṭaṃ vacanaṃ niśamya_), Vibhīṣaṇa, the foremost of the wise (_buddhimatāṃ variṣṭhaḥ_), spoke a speech embodying the supreme truth (_uvāca vākyaṃ paramārthatattvam_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अधर्मस्य मूलमधर्ममूलम् । दोषोऽपकीर्तिरूपः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अधर्मस्य मूलम् अधर्ममूलम् । दोषः अपकीर्तिरूपः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अधर्मस्य मूलम् अधर्ममूलम् । दोषः अपकीर्तिरूपः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अधर्मेति । बहुदोषयुक्तम् अत एव अधर्ममूलम् अत एव अनार्यजुष्टं क्षुद्रैः  
+सेवितं रावणोक्तिं निशम्य श्रुत्वा परमार्थतत्त्वं परमार्थस्य निश्चायकं  
+वाक्यं विभीषण उवाच
 </details>
 </details>
 
@@ -734,6 +1042,23 @@ and significance. O king! Sages say that messengers should not be killed at all 
 
 “Be gracious, O lord of Laṅkā, chief of the _rākṣasas_ (_prasīda laṅkeśvara rākṣasendra_); hear a speech embodying the truth of _dharma_ and _artha_ (_dharmārthatattvaṃ vacanaṃ śṛṇuṣva_)! The good declare that envoys are never to be slain (_dūtā na vadhyāḥ vadanti santaḥ_) in any circumstances or in any place, O king (_samayeṣu rājan sarveṣu sarvatra_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समयेषु स्वस्वामिनियोगानुष्ठानकालेषु ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+समयेषु स्वस्वामिनियोगानुष्ठान कालेषु ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह प्रसीदेति । हे लङ्केश्वर समयेषु स्वस्वामिनियोगकालेषु दूताः  
+सर्वत्र सर्वदेशेषु न वध्याः इति सन्तो वदन्ति तत् धर्मार्थतत्त्वं वचनं  
+शृणुष्व
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -745,6 +1070,12 @@ and significance. O king! Sages say that messengers should not be killed at all 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But law allows thee, if thou wilt, 
+A punishment to suit the guilt.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -795,6 +1126,26 @@ for an envoy."
 
 “Undoubtedly this enemy is grown overweening (_asaṃśayaṃ śatrur ayaṃ pravṛddhaḥ_), for an immeasurable offense has been committed by him (_kṛtaṃ hy anenāpriyam aprameyam_); yet the good do not sanction the execution of an envoy (_na dūtavadhyāṃ pravadanti santaḥ_), for many [other] punishments are prescribed for an envoy (_dūtasya dṛṣṭā bahavo hi daṇḍāḥ_):
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+न केवलं दूतोऽयम् अक्षादिवधेन शत्रुश्च, तथाच हन्तव्य इत्याशङ्क्याह-असंशयमिति । दूतवध्यां दूतवधम् । स्त्रियां भावे क्यप् । हन्तेर्वधादेश आर्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं दूतो ऽयम् अक्षादिवधेन शत्रुश्च, तथाच हन्तव्य इत्याशङ्क्याह  
+असंशयमिति । दूतवध्यां दूतवधम् । स्त्रियां भावे क्यप् । हन्तेर्वधादेश  
+आर्षः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नन्वनेन शत्रुत्वमाचरितमिति नास्मिन् दूतत्वमात्रमिति नास्य वधे दोष इत्यत  
+आह असंशयमिति । हि यतः अप्रमेयं बहु अप्रियम् अनेन कृतम् अतो ऽयं प्रवृद्धो  
+महान् शत्रुः तथापि सन्तः दूतवध्यां दूतानां वधं न प्रवदन्ति अत एव दूतस्य  
+दुष्टत्वे इति शेषः, बहवः दण्डाः दृष्टा शास्त्रेष्ववलोकिताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -806,6 +1157,12 @@ for an envoy."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 15–17)</summary>
+
+The mark of shame, the scourge, the brand, 
+The shaven head, the wounded hand.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -858,6 +1215,32 @@ the head and impressing marks on the body. Indeed, we have not heard at any time
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Disfigurement of the limbs (_vairūpyam aṅgeṣu_), flogging with whips (_kaśābhighātaḥ_), shaving of the head (_mauṇḍyam_), and the stamping of a brand (_lakṣaṇasaṃnipātaḥ_)—these indeed they declare to be the punishments for an envoy (_etān hi dūte pravadanti daṇḍān_), whereas the execution of an envoy has never been heard of by us (_vadhas tu dūtasya na naḥ śruto&#x27;sti_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मौण्ड्यं मुण्डनम् । लक्षणसंनिपातो दूतयोग्याङ्कनसंभूत इति तीर्थः । वैरूप्यादीनामेकैकं वा । तथा लक्षणानां संनिपातः सर्वानुष्ठानं वेत्यर्थ इत्यन्ये । नोऽस्माकं श्रुतोऽपि नास्ति । दर्शनं तु दूरापास्तमिति भावः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+लक्षणसन्निपातः दूतयोग्याङ्गनसंबन्धः । नः अस्माभिः ।  
+लक्षणसन्निपातः दूतयोग्याङ्गनसम्बन्धः । न नः श्रुतोपि नोऽस्माभिः न श्रुतः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+समयेषु स्वस्वामिनियोगानुष्ठानकालेषु ॥ ५।५२।१३,१४ ॥
+
+लक्षणसन्निपातः दूतयोग्याङ्कनसम्बन्धः । न नः श्रुतोपि नो ऽस्माभिः न श्रुतः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्दण्डाकारमाह वैरूप्यमिति । अङ्गेषु वैरूप्यं नासिकाछेदादिना विरूपकरणं  
+कशाभिघातः कशया तोत्रेण अभिघातः ताडनं मौण्ड्यं भ्रुकुट्यादिमुण्डनं  
+लक्षणसंनिपातः ताम्रखण्डदाहादिना ललाटादौ चिह्नकरणम् एतान् दण्डान् दूते  
+प्रवदन्ति दूतस्य वधस्तु नो ऽस्माकं न श्रुतो ऽस्ति
 </details>
 </details>
 
@@ -922,6 +1305,40 @@ and a right judgement on cause and effect, subject to anger? Wise people indeed 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And how indeed could one such as your honor (_bhavadvidhaḥ_), whose intellect is disciplined in _dharma_ and _artha_ (_dharmārthavinītabuddhiḥ_) and who has ascertained his purpose through knowledge of high and low (_parāvarapratyayaniścitārthaḥ_), stand under the sway of wrath (_kopavaśe hi tiṣṭhet_)? For men of noble mettle do not give way to wrath (_kopaṃ na gacchanti hi sattvavantaḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परावरप्रत्ययनिश्चितार्थ उत्कर्षापकर्षज्ञानेन निश्चितकार्यः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+धर्मार्थविनीतबुद्धिः धर्मार्थयोरिङ्गिक्षितबुद्धिः । परावरप्रत्ययनिश्चितार्थः उत्कृष्टापकृष्टपरिज्ञान निश्चितार्थः । अस्मिन् विषये इदं कार्यं परम् इदमवरमिति विवेकनिश्चितकार्य इत्यर्थः । नियच्छन्ति निगृह्णन्ति । सत्त्ववन्तः व्यवसायवन्तः ।  
+परावरप्रत्ययनिश्चितार्थः उत्कृष्टापकृष्टज्ञानेन निश्चित कार्यः । अस्मिन् विषये इदं कार्यं परम् इदमवरमिति विवेकेन निश्चितप्रयोजन
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कथं च धर्मार्थविनीतबुद्धिः परावरप्रत्ययनिश्चितार्थः ।
+
+धर्मार्थविनीतबुद्धिः धर्मार्थयोश्शिक्षितबुद्धिः ।  
+परावरप्रत्ययनिश्चितार्थः उत्कृष्टापकृष्टपरिज्ञाननिश्चितार्थः । अस्मिन्  
+विषये इदं कार्यं परम् इदमवरमिति विवेकनिश्चितकार्य इत्यर्थः । नियच्छन्ति  
+निगृह्णन्ति । सत्त्ववन्तः व्यवसायवन्तः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+परावरप्रत्ययनिश्चितार्थः उत्कृष्टापकृष्टज्ञानेन निश्चितकार्यः । अस्मिन् विषये इदं कार्यं परम् इदमवरमिति विवेकेन निश्चितप्रयोजन इत्यर्थः । भवद्विधः त्वादृशः । सत्त्ववन्तः बलवन्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु क्रोधवशं प्राप्तस्य विवेको न भवतीत्यत आह कथमिति । परावरप्रत्ययेन  
+उत्कृष्टापकृष्टज्ञानेन निश्चितः अर्थो येन अत एव धर्मार्थयोर्विनीता  
+निविष्टा बुद्धिर्यस्य सः भवद्विधः जनः कोपवशे कथं तिष्ठेत् हि यतः  
+सत्त्ववन्तो जनाः कोपं न गच्छन्ति प्राप्नुवन्ति
 </details>
 </details>
 
@@ -989,6 +1406,25 @@ the celestials and demons in these matter."
 
 “Neither in disputation on _dharma_ (_na dharmavāde_), nor in worldly conduct (_na ca lokavṛtte_), nor in grasping the purport of the _śāstras_ through intellect (_na śāstrabuddhigrahaṇeṣu vāpi_), could anyone be found equal to you, O hero (_vidyeta kaścit tava vīra tulyaḥ_); for you are the foremost of all gods and _asuras_ (_tvaṃ hy uttamaḥ sarvasurāsurāṇām_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धर्मवादे धर्मशास्त्रे । लोकवृत्ते लौकिकाचारे । शास्त्रबुद्धिग्रहणेषु  
+शास्त्रशब्देन शास्त्रार्थ उच्यते । शास्त्रर्थज्ञानतद्धारणेष्वित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+न तु तवान्येनोपदेष्टव्यांशो ऽस्तीत्याह न धर्मवाद इति ॥ ५।५२।१७,१८ ॥
+
+परुषवक्ता ऽयमवश्यं हन्तव्य इत्यत आह साधुरिति । समर्पितः प्रेषितः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वविज्ञापितस्वीकरणायैतत्प्रशंसामाह नेति । धर्मवादादौ तव तुल्यः कश्चिन्न  
+विद्येत अतः सर्वसुरासुराणां त्वमोवोत्तमो ऽसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1000,6 +1436,12 @@ the celestials and demons in these matter."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Yea, were the Vánar envoy slain, 
+Where, King of giants, were the gain?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1046,6 +1488,19 @@ several times"
 
 “And by you, immeasurable (_tvayāprameyeṇa_) and invincible even to gods and _asuras_ endowed with valor, energy, and high spirit (_parākramotsāhamanasvināṃ ca surāsurāṇām api durjayena_), hosts of divine chiefs and lords of men have been conquered time and again in battles (_surendrasaṅghā jitāś ca yuddheṣv asakṛn narendrāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं च त्वं नोपदेश्योऽस्माकमित्याह-नेति । शास्त्राणां बुद्ध्या निश्चयात्मिकया ग्रहणेष्वित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्र हेतुमाह पराक्रमेति । पराक्रमोत्साहमनस्विनां  
+पराक्रमोत्साहविशिष्टमनोविशिष्टानां सुरासुराणामपि दुर्जयेन अत एव  
+अप्रमेयेण बलवत्त्वादिना इयत्तारहितेन त्वया सुरेन्द्रसंघाः नरेन्द्राश्च  
+युद्धेषु असकृज्जिताः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1065,6 +1520,12 @@ Arguing that an envoy merely speaks another's words and that killing Hanūmān w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 19–24)</summary>
+
+On them alone, on them who sent 
+The message, be the punishment.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1114,6 +1575,18 @@ on those by whom this monkey was sent."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Wait, O sire (_bhoḥ_)! Even in thought, heroes do not commit an offense (_na kurvanti vīrā manasāpy alīkam_) against you who are such an unconquered hero and foe of gods and _daityas_ (_itthaṃvidhasyāmaradaityaśatroḥ śūrasya vīrasya tavājitasya_), unless they have already parted with their lives (_prāṇair vimuktāḥ purā te_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शत्रुजितं च तमग्रजं च ।  
+एतदुत्तरम् ऽपराक्रमोत्साहमनस्विनां च सुरासुराणामपि दुर्जयेन । त्वयाप्रमेयेण सुरेन्द्रसङ्घा जिताश्च युद्धेष्वसकृन्नरेन्द्राः ॥ इत्थंविधस्यामरदैत्यशत्रोः शूरस्य वीरस्य तवाजितस्य । कुर्वन्ति वीरा मनसाप्यलीकं प्राणैर्विमुक्ता न तु भोः पुरा तेऽ ॥ इति श्लोकद्वयं प्रक्षिप्तमिति कतकः । न चाप्यस्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इत्थमिति । इत्थंविधस्य तव अलीकमपराधं पुरा प्राणैर्विमुक्ताः  
+अपहृतसर्वस्वा इत्यर्थः । वीराः मनसा ऽपि न कुर्वन्ति
 </details>
 </details>
 
@@ -1167,6 +1640,17 @@ killing him, who is an envoy, who is dependent on others and who talks for the c
 
 “Moreover, I see no merit whatever in the slaying of this monkey (_na cāpy asya kaper ghāte kaṃcit paśyāmy ahaṃ guṇam_); let this punishment be brought down upon those by whom this monkey was dispatched (_teṣv ayaṃ pātyatāṃ daṇḍo yair ayaṃ preṣitaḥ kapiḥ_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+न केवलं दूतस्य वधे शास्त्रविरोधः गुणमपि न किंचित्पश्यामि अतः एतत्प्रेषकेष्वेव वधरूपो दण्डः पात्यतामित्याह-न चेत्यादि ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । अस्य कपेर्घाते कंचित् गुणं न पश्यामि । अतः परैरयं कपिः प्रेषितः  
+तेषु अयं प्राणान्तः दण्डः पात्यताम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1219,6 +1703,18 @@ the sky and come here again to this shore of the great ocean."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Whether he be good or whether he be evil (_sādhur vā yadi vāsādhuḥ_), this one has been dispatched by others (_parair eṣa samarpitaḥ_); speaking on another&#x27;s behalf and dependent on another&#x27;s will (_bruvan parārthaṃ paravān_), an envoy does not deserve death (_na dūto vadham arhati_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+साधुरैति । समर्पितः प्रेषितः ।  
+परुषवक्ताऽयमवश्यं हन्तव्य इत्यत आह-साधुरिति । समर्पितः प्रेषितः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+साधुरिति । परैः रिपुभिः समर्पितः प्रेषितः अत एव परार्थं ब्रुवन् साधुर्वा  
+ऽसाधुर्वा एष दूतः वधं नार्हति
 </details>
 </details>
 
@@ -1275,6 +1771,30 @@ you ought to strengthen such effort on celestials including indra."
 
 “Furthermore, if this one is slain, O king (_api cāsmin hate rājan_), I see no other sky-coursing being (_nānyaṃ paśyāmi khecaram_) who could come here again across to the farther shore of the great ocean (_iha yaḥ punar āgacchet paraṃ pāraṃ mahodadheḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अस्मिन् हते सति वृत्तान्तनिवेदकाभावाद्रामलक्ष्मणयोरिहागमनाभावेन तव शत्रुक्षयो न स्यात्, विमुक्तेऽस्मिन् एतन्निवेदितवृत्तान्तयोस्तयोरिहागमनादयत्नेन तव शत्रुनाशो भवेदित्यभिप्रेत्याह-अपि चेत्यादिना ॥ इह परं पारम् इह विद्यमानं महोदधेः परं पारम्, इदं दक्षिणकूलमित्यर्थः ।  
+अस्मिन् हते सति वृत्तान्त निवेदकाभावाद्रामलक्ष्मणयोरिहागमनाभावेन तव शत्रुक्षयो न स्यात् । विमुक्ते त्वस्मिन्नेतन्निवेदितवृत्तान्तयोस्तयोरिहागमनाद्यत्नेन तव शत्रुनाशो भवेदित्याशयेनाह-अपिचेत्यादि । इह परम् इदं पारमित्यर्थः । नान्यं पश्यामि योऽत्रागच्छे द्वित्यर्थः ।
+
+तस्मात् पुनरागन्तुकाभावात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्मिन् हते सति वृत्तान्तनिवेदकाभावाद्रामलक्ष्मणयोरिहागमनाभावेन तव  
+शत्रुक्षयो न स्यात्, विमुक्ते ऽस्मिन्  
+एतन्निवेदितवृत्तान्तयोस्तयोरिहागमनादयत्नेन तव शत्रुनाशो  
+भवेदित्यभिप्रेत्याह अपि चेत्यादिना । इह परं पारम् इह विद्यमानं महोदधेः  
+परं पारम्, इदं दक्षिणकूलमित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अस्मिन् हते सति वृत्तान्तनिवेदकाभावाद्रामलक्ष्मणयोरिहागमनाभावेन तव शत्रुक्षयो न स्यात् । विमुक्ते त्वस्मिन्नेतन्निवेदितवृत्तान्तयोस्तयोरिहागमनादयत्नेन तव शत्रुनाशो भवेदित्याशयेनाह अपिचेत्यादि । इह पारम् इदं पारमित्यर्थः । नान्यं पश्यामि यो ऽत्रागच्छेदित्यर्थः
+
+तस्मात् पुनरागन्तुकाभावात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1329,6 +1849,13 @@ those two arrogant princes, who are hindered by a long distance, for war."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Therefore no effort should be made for his execution, O conqueror of enemy citadels (_tasmān nāsya vadhe yatnaḥ kāryaḥ parapuraṃjaya_); your honor ought rather to direct your effort against the gods together with Indra (_bhavān sendreṣu deveṣu yatnam āsthātum arhati_)!
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अपीतिति । अस्मिन् दूते हते सति अन्यं दूतं खेचरम् आकाशगमनशीलं न पश्यामि  
+तस्मात् अस्य वधे यत्नो न कार्यः । किंतु सेन्द्रेषु देवेषु  
+तद्विध्वंसार्थं यत्नमास्थातुं भवान् अर्हति । सार्धश्लोक एकान्वयी
 </details>
 </details>
 
@@ -1403,6 +1930,32 @@ the arrival of a war."
 
 “If this one perishes, O lover of battle (_asmin vinaṣṭe yuddhapriya_), I see no other being (_na hi bhūtam anyaṃ paśyāmi_) who could incite to war (_yo yuddhāya udyojayet_) those two ill-disciplined princes of men (_tau nararājaputrau durvinītau_) who are at enmity with your honor (_bhavatā viruddhau_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अस्मिन् विनष्ट इति । दीर्घपथावरुद्धौ दूरमार्गेण निरुद्धगमनाव इत्यर्थः । एतच्छ्लोका इत्यर्थः । भवद्विधः त्वादृशाः । सत्त्ववन्तः बलवन्तः ।  
+नन्वस्मिन् हते अन्यस्य
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्मिन् विनष्ट इति । दीर्घपथावरुद्धौ दूरमार्गेण निरुद्धगमनावित्यर्थः ।  
+एतच्छ्लोकानन्तरं पराक्रमोत्साहमनस्विनां चेति श्लोकः । ततो हिताश्चेति  
+श्लोकः । अथ तदेकदेशेनेति श्लोकः । अथ निशाचराणामिति सर्गान्तश्लोकः ।  
+अयमेव पाठक्रमः समीचीनः । अन्येप्यत्र सर्गे श्लोकाः कल्पिता दृश्यन्ते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नन्वस्मिन् हते अन्यस्यानागमने च का मम क्षतिः ? इष्टमेवेदम्, तत्राह अस्मिन् विनष्ट इति । तौ राजपुत्रौ द्वौ य उद्योजयेत् तं न पश्यामि । ननु तदुद्योगाभावो ऽपि ममेष्ट एव, नेत्याह युद्धप्रियेति सम्बोधनेन । युद्धप्रियस्य तव तयोरनागमनमेव क्षतिरिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु खेचरदूतरक्षणेन किं साध्यमित्यत आह अस्मिन्निति । अस्मिन्दूते विनष्टे  
+सति युद्धप्रियावेव दुर्विनीतौ दुष्करशिक्षौ नरराजपुत्रौ युद्धाय य  
+उद्योजयेत् तं दूतमहं न पश्यामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1414,6 +1967,15 @@ the arrival of a war."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For spake he well or spake he ill, 
+He spake obedient to their will.
+
+And, if he perish, who can bear 
+Thy challenge to the royal pair?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1468,6 +2030,17 @@ and excellent wielders of weapons."
 
 “O delighter of the hearts of the _nairṛtas_ (_manonandana nairṛtānām_), by you who are invincible even to gods and _asuras_ endowed with valor, energy, and high spirit (_surāsurāṇām api durjayena tvayā_), it is not fitting to frustrate [their eagerness] for battle (_yuddhāya nirnāśayituṃ na yuktam_)!
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+महावीरस्य तव न कुत्रापि भयशङ्केत्याशयेनाह पराक्रमेत्यादिना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु किं तद्युद्धप्रवृत्येत्यत आह पराक्रमेति । हे नन्दन राक्षसाभिरामदातः  
+युद्धाय समुत्सुकमिति शेषः । नैऋ़तानां मनः निर्नाशयितुं त्वया न युक्तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1483,6 +2056,12 @@ and excellent wielders of weapons."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 26–28)</summary>
+
+Who, cross the ocean and incite 
+Thy death-doomed enemies to fight?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1560,6 +2139,48 @@ with his due presence of mind."
 
 **27:** “Therefore let some who execute your commands go forth today with a fraction of your army (_tad ekadeśena balasya tāvat kecit tavādeśakṛto&#x27;dya yāntu_), having seized those two foolish princes (_tau rājaputrāv upagṛhya mūḍhau_), to make your majesty felt among your enemies (_pareṣu te bhāvayituṃ prabhāvam_)!”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+धर्मवादे धर्मशास्त्रे । लोकवृत्ते लौकिकाचारे । शास्त्रबुद्धिग्रहणेषु शास्त्रशब्देन शास्त्रार्थ उच्यते । शास्त्रार्थज्ञानतद्द्वारणेषित्यर्थः ।  
+महावीरस्य तव न कुत्रापि भयशङ्कत्याशयेनाह-पराक्रमेत्यादिना ।
+
+हिताश्चेति । समाहिताः दानमानाभ्यां वशीकृता इत्यर्थः । सुभृताः सद्भृत्याः योधाश्च, वर्तन्ते खलिति शेषः ।
+
+तत् तस्मात्कारणात् बलस्य सैन्यस्य एकदेशेन एकांशेन सह आदेशकृतः आज्ञाकारिणः केचित्कतिचित् । भावयितुं प्रकाशयितुम् ।
+
+अनागमने च का मम क्षतिः ? इष्टमेवेदम्, तत्राह-अस्मिन् विनष्ट इति । तौ राजपुत्रौ द्वौ य उद्योजयेत् तं न पश्यामि । नन्तु तदुद्योगाभावोऽपि ममेष्ट एव, नेत्याह युद्धप्रियेति सम्बोधनेन । युद्धप्रियस्य तव तयोरनागमनमेव क्षतिरिति भावः ।  
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्ड व्याख्यायां द्विपञ्चाशः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदिति । तत्तस्मात्कारणात् । एतदेशेनेति सहयोगे तृतीया । बलस्य सैन्यस्य ॥  
+५।५२।२५,२६ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने द्विपञ्चाशः सर्गः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+हिताश्चेति । समाहिताः दानमानाभ्यां वशीकृता इत्यर्थः । सुभृताः सद्भृत्याः योधाश्च वर्तन्ते खल्विति शेषः
+
+तत् तस्मात्कारणात् बलस्य सैन्यस्य एकदेशेन एकांशेन सह आदेशकृतः आज्ञाकारिणः केचित्कतिचित् भावयितुं प्रकाशयितुम् ॥ ५।५२।२५,२६ ॥
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां द्विपञ्चाशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हिता इति । महागुणेषु बहुगुणविशिष्टेषु कुलेषु जाताः शराः नागाश्च सुभृताः  
+अत्यन्तं पोषिताः
+
+ननु किं तेनेत्यत आह तदिति । तत् शराधिक्याद्धेतोः केचित्तवादेशकृतः बलस्य  
+सैन्यस्य एकदेशेन सह किंचिद्बलं गृहीत्वेत्यर्थः, अद्य यान्तु रामसमीपमिति  
+शेषः । गमनप्रयोजनमाह परेषु शत्रुषु ते प्रभावं भावयितुं बोधयितुं मूढौ  
+प्रियावियोगदुःखे अस्वस्थचित्तौ तौ रामलक्ष्मणौ उपगृह्य आयान्त्विति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1610,6 +2231,15 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The overlord of the night-roamers (_niśācarāṇām adhipaḥ_), the foe of the world of the gods and mighty chief of _rākṣasa_ kings (_suralokaśatrur mahābalo rākṣasarājamukhyaḥ_), accepted with his intellect (_jagrāha buddhyā_) that excellent and welcome speech of his younger brother Vibhīṣaṇa (_anujasya vibhīṣaṇasyottamavākyam iṣṭam_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निशाचराणामिति । राक्षसराजेषु मुख्यः निशाचरणामधिपो रावणः  
+विभीषणस्येष्टमुत्तमवाक्यं बुद्ध्या अन्तःकरणवृत्त्या जग्राह
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ सुन्दरकाण्डे  
+द्विपञ्चाशत्तमः सर्गः
 </details>
 </details>
 

@@ -88,6 +88,11 @@ and rushed forward in fury.
 
 Hearing Vibhīṣaṇa&#x27;s words, Rāvaṇa&#x27;s son (_rāvaṇiḥ_), faint with rage (_krodhamūrcchitaḥ_), spoke harsh words and sprang forward in fury.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेन्द्रजिल्लक्ष्मणयुद्धं – विभीषणवच इत्यादि । अभ्युत्पपात अभिमुखमुज्जगाम ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -118,6 +123,16 @@ Hearing Vibhīṣaṇa&#x27;s words, Rāvaṇa&#x27;s son (_rāvaṇiḥ_), fain
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With weapons and sword uplifted (_udyatāyudhanistriṃśaḥ_), stationed upon a great, finely adorned chariot yoked with black steeds (_kālāśvayukte_), he resembled Death, the Ender (_kālāntakopamaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उद्यतायुधनिस्त्रिंशः । उद्यतायुधो निस्त्रिंशो निर्घृणश्चेत्यर्थ इति कतकः । उद्यतान्यायुधानि निस्त्रिंशश्च येन सः । गोबलीवर्दवत्प्रयोग इत्यन्ये ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कीदृग्भूतोभ्युज्जगामेत्यत्राह – उद्यतेत्यादिश्लोकद्वयेन ॥ सुसमलंकृते सुष्ठु समन्तात् अलंकृते । महाप्रमाणं महादीर्घं, धनुरुद्यम्य शरान् परामृश्य गृहीत्वा । अभ्युज्जगाम अब्रवीच्चेत्यन्वयः । अमित्रान् शत्रून् शातयन्ति खण्डयन्तीत्यमित्रशातनान् ॥ २-३ ॥
 </details>
 </details>
 
@@ -213,6 +228,11 @@ seated in a chariot saw that Lakshmana who was embellished with his own splendor
 
 That mighty-bowed, powerful son of Rāvaṇa, the slayer of enemies, stationed adorned upon his chariot, beheld him [Lakṣmaṇa] likewise adorned—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रथे स्थित इति शेषः । अलंकृतं स्वतेजसा भूषितं । हनुमत्पृष्ठमासीनमित्यनुवादेन हनुमान पूर्वं राक्षसैर्युद्धा इन्द्रजित्यागते लक्ष्मणं स्वपृष्ठभागमारोप्य स्थितवानिति गम्यते । उदयस्थरविप्रभमित्यनेन हनुमतः काञ्चनाकृतित्वं लक्ष्मणस्य रविवर्णत्वं चोक्तम् ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -297,6 +317,24 @@ sky, as discharged from my bow in the battle-field."
 
 **6:** —and those tigers among monkeys: “Behold my valor (_parākramam_)! Today [witness] the unassailable shower of arrows (_śaravarṣaṃ durāsadam_) loosed from my bow!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तं सविभीषणं लक्ष्मणम् । अलंकृतं स्वतेजोभूषितम् ।
+
+उवाचेत्यादिनाब्रवीत्परुषं वाक्यमिति प्रागुक्तस्यैव विवरणम् ।
+
+तांश्च वानरशार्दूलानुवाचेत्यनुकर्षः ।
+
+मुक्तवर्षं मेघोत्सृष्टवर्षम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उवाचैनमिति त्रिपादश्लोक एकान्वयः ॥ एतत् अब्रवीत्परुषं इति पूर्वोक्तस्य विवरणं नभवति । तद्विभीषणमात्रंप्रति । इदं तु सर्वान्प्रति । तच्च परुषं । इदं तु पराक्रमविषयं । समारब्धः संरब्धः ॥ ५ ॥
+
+मुक्तं मेघमुक्तं । वारयिष्यथेत्येतत् सापहासोक्तिः ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -350,6 +388,11 @@ consumes a pile of cotton."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Will you withstand in battle [this] torrent loosed as if in the sky (_muktavarṣam ivākāśe_)? Today my arrows, issuing from my great bow, shall scatter your limbs (_vidhamiṣyanti gātrāṇi_) as fire scatters a heap of cotton (_tūlarāśim ivānalaḥ_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वः युष्माकं । विधमिष्यन्ति धक्ष्यन्ति ॥ ७ ॥
 </details>
 </details>
 
@@ -406,6 +449,11 @@ you with my sharp arrows and hurling the pikes, javelins and lances on you."
 
 “Pierced through by sharp shafts—along with pikes, lances, swords, and javelins (_śūlaśaktyṛṣṭitomaraiḥ_)—today I shall dispatch all of you to the abode of Yama (_yamakṣayam_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तीक्ष्णसायकेति लुप्तविभक्तिकं पदं । तीक्ष्णसायकैरित्यर्थः । शूलशक्त्यष्टितोमरैरित्यत्र शक्तियष्टितोमरैरित्यर्थः । सन्धिरार्षः । तीक्ष्णसायकैः शूलशक्त्यष्टितोमरैश्च निर्भिन्नान् वः युष्मान् । यमक्षयं यमनिलयं । गमयिष्यामीत्यन्वयः ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -451,6 +499,13 @@ battle, thundering like a cloud?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “As I, swift of hand (_kṣiprahastasya_), loose showers of arrows in battle, roaring like a thundercloud (_jīmūtasyeva nadataḥ_), who shall stand before me?
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जीमूतस्येति नादमात्रे दृष्टान्तः ॥ ९ ॥
+
+आग्रहातिशयेन मयेति द्विरुक्तिः ॥ १० ॥
 </details>
 </details>
 
@@ -528,6 +583,26 @@ serpent."
 
 **11:** “Either you have no memory (_smṛtir na te &#x27;sti vā_), I think, or you are manifestly bound for Yama&#x27;s abode (_vyaktaṃ yāto yamakṣayam_), since you have come forward to fight me when I am enraged like a venomous serpent (_āśīviṣasamam_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सपुरःसरौ सुग्रीवादिप्रधानसहितौ । युवां भ्रातराविति शेषः ।
+
+रावणीयाद्दोषाद्भवतां सर्वेषां नाश इत्याह-महर्षीणामिति । अभिमानो गर्वः । वैरत्वं दीर्घवैरम् । प्रतिकूलता हितवक्तृषु प्रतिकूलबुद्धिता ।  
+२४ ॥ गुणानभिजनविद्याबलवत्त्वादिगुणान् ।  
+२५ ॥ नेयमस्तीति । इदं मया पुरैवोक्तमिति शेषः ।  
+२६ ॥ यद्यत् । परुषमित्यर्थः ।  
+२७ ॥ यन्मां परुषमुक्तवांस्त्वं पुरा तस्मात्तेऽद्य व्यसनं प्राप्तम् । संप्रत्युच्यमानपारुष्यफलं तु कालान्तरे भविष्यतीति शेषः । व्यसनं प्राप्तमित्येतदेव द्रढयति-प्रवेष्टुमिति । पुनरभिचारायेति शेषः ।  
+२८ ॥ अत्र हतो यमक्षयं यमगृहं गतः सन्देवताकार्यं सर्वदेवानां संतोषरूपं करिष्यसि ।  
+३० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे सप्ताशीतितमः सर्गः ।  
+८७ ॥ अब्रवीत्परुषमिति । विभीषणमिति शेषः । तच्च वक्ष्यमाणम् ।  
+एवमपि यन्मां योद्धु-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यन्मां योद्धुं व्यवस्थितः अतः स्मृतिर्नास्तीति वा मन्ये । अथवा यमसदनं यमप्रापणं । व्यक्तं प्रत्यक्षं प्रत्यासन्नमिति यावत् । यद्वा सादनं सदनं । स्वार्थेण् प्रत्ययः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -573,6 +648,11 @@ words, with a courageous countenance.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing that roaring boast (_garjitam_) of the lord of _rākṣasas_, Rāghava [Lakṣmaṇa] then, with an unperturbed countenance (_abhītavadanaḥ_), enraged, spoke these words to Rāvaṇa&#x27;s son:
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभीतवदनः भयविकृतिशून्यवदनः ॥ १२ ॥
 </details>
 </details>
 
@@ -637,6 +717,16 @@ undertakings in practice."
 
 “O _rākṣasa_, the further shore of undertakings (_pāraḥ kāryāṇām_), which you have merely spoken of, is hard to reach (_durgamaḥ_); he alone is wise (_buddhimān_) who reaches the further shore of undertakings through action (_karmaṇā_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+च यस्मात्त्वया कार्याणां शत्रुवधादिकार्याणां पारोऽन्तः समाप्तिरुक्तो वाचा जल्पितः, स पारस्त्वया कर्मणा दुर्गम एव दुष्प्राप एव । कुतस्तत्राह - कार्याणामिति । यः कार्याणां पारं कर्मणा गच्छति स बुद्धिमान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दुर्गमः दुर्लभः । कार्याणां यमप्रापणादीनां । पारः निर्वाहः । उक्तश्च उक्त एव, न कृतः । अतो दुर्बुद्धिरसीत्यर्थः । कस्तर्हि बुद्धिमानित्यत आह् – कार्याणामिति । कार्याणां कर्मणां, आचरणेनेत्यर्थः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -695,6 +785,11 @@ anyone, though you, as such, lack in capacity to achieve your purpose."
 
 “Devoid of true achievement (_hīnārthaḥ_) regarding an object difficult for anyone to attain (_duravāpasya_), by merely uttering words (_vācā vyāhṛtya_) you fancy, O fool (_durmate_), ‘I have accomplished my purpose (_kṛtārtho &#x27;smi_)’!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अर्थस्येति तादर्ध्थसंबन्धे षष्ठी । अर्थस्य वचः प्रयोजनार्थं वचः ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -748,6 +843,16 @@ battle-field, is the one trodden by thieves and is not the path followed by vali
 
 “That course which you pursued in battle back then while remaining invisible (_antardhānagatena_) is the path trodden by thieves (_taskarācarito mārgaḥ_), not one frequented by heroes (_naiva vīraniṣevitaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ शायिताविति यत्त्वयोक्तं सा तेऽपकीर्तिरेवेत्याह - अन्तरिति । आजौ रणेऽन्तर्धानगतेन त्वया यद्य आचरित एष तस्करादिचरितो मार्गो न वीरनिषेवितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दृष्टेप्यस्मत्पराक्रमे कथमित्थं कथ्यत इत्याशङ्क्य मायामयत्वान्न स वीरसंमत इत्याह – अंतर्धानेति ॥ आजौ युद्धे ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -794,6 +899,11 @@ Therefore show your prowess today. Why should you brag with your words?
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Since I now stand having come within the range of your arrows (_bāṇapathaṃ prāpya_), O _rākṣasa_, display that prowess today—why do you boast with mere words (_vācā tvaṃ kiṃ vikatthase_)?”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रत्यक्षेणापि योद्धुं शक्तोस्मीत्यत आह – यथेति ॥ यथा स्थितोस्मि तथैव, तत्तेजः पूर्वकृतंतेजः । दर्शयस्वेत्यन्वयः ॥ १६-१७ ॥
 </details>
 </details>
 
@@ -887,6 +997,16 @@ speed and were as deadly as the venom of serpents, fell like the hissing of snak
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Those arrows of tremendous speed, loosed by him and resembling serpent venom (_sarpaviṣopamāḥ_), reached Lakṣmaṇa and fell like hissing serpents (_śvasanta iva pannagāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लक्ष्मणं संप्राप्य पेतुः । कवचेनाहता इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्पविषोपमाः सर्पविषवत् घोराः । पेतुः । भूमाविति शेषः ॥ १८ ॥
 </details>
 </details>
 
@@ -1009,6 +1129,11 @@ arrows which can torment the enemies.
 
 With his limbs deeply pierced by arrows (_atividdhāṅgaḥ_) and bathed in blood (_rudhireṇa samukṣitaḥ_), radiant Lakṣmaṇa shone like a smokeless fire (_vidhūma iva pāvakaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शरैरिति । अतिविव्याधेत्यन्वयः । व्यवहिताश्च इति व्यवहितप्रयोगः ॥ १९-२० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1060,6 +1185,15 @@ an exceedingly loud roar, spoke the following words:
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding and appraising his own feat (_ātmanaḥ karma prasamīkṣya_) and advancing closer, Indrajit uttered a tremendous roar (_sumahānādam_) and spoke these words:
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अधिगम्य फलवत्त्वेन दृष्ट्वा ॥ २१-२५ ॥
+
+विशस्तेति । विशस्तं भिन्नं कवचं यस्य तं त्वां रामो द्रक्ष्यतीत्यनुषङ्गेण योजना ॥ २६-२७ ॥
+
+अथ इदानीम् ॥ २८-३१ ॥
 </details>
 </details>
 
@@ -1209,6 +1343,11 @@ class only for a name sake), ever ignoble and his devoted brother, killed by me.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Rāma, of supreme folly (_paramadurmatiḥ_)—that mere nominal _kṣatriya_ (_kṣatrabandhum_), ever ignoble (_sadānāryam_)—shall this very day behold you, his devoted brother, slain by me—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वामद्येति । द्रक्ष्यतीत्यनुकर्षः ।
 </details>
 </details>
 
@@ -1370,6 +1509,11 @@ work."
 
 “Abandon verbal bluster (_vāgbalaṃ tyaja_), O crooked-minded _rākṣasa_ of cruel deeds (_krūrakarman_)! Why then do you prattle this? Accomplish it through noble action (_sampādaya sukarmaṇā_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्रूरकर्मन्कूटयुद्धव्यापारकर्तः, एतद्भूथावचनं कस्माद्वदसि । सर्वं सुकर्मणैव संपादय ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1473,6 +1617,11 @@ you and without bragging myself, Lo! I will kill you."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Without uttering a harsh word (_anuktvā paruṣaṃ vākyam_), without reviling in the least (_anavakṣipan_), and without boasting (_avikatthan_), I shall slay you—behold, O man-eater (_puruṣādana_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनवक्षिपन्नीषदपि निन्दामकुर्वन् । अविकत्थन्स्वश्लाघामकुर्वन् ।
 </details>
 </details>
 
@@ -1580,6 +1729,16 @@ sun-rays in that demon's chest.
 
 Those arrows, sped by fine feathers (_supatravājitā bāṇāḥ_) like blazing serpents (_jvalitā iva pannagāḥ_), shone upon the _rākṣasa_&#x27;s chest like the rays of the sun (_savitū raśmayo yathā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुपत्रवाजिताः सुपत्त्रैः कङ्कादिपन्नैः संजातवेगाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुपत्रवाजिताः सुपत्रैः संजातवेगाः ॥ ३२-३३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1673,6 +1832,16 @@ demons, who wished to conquer one over the other in battle, was most terrific an
 
 Then there arose a tumultuous, terrifying clash (_vimardas tumulaḥ_) in battle between that lion among men and that lion among _rākṣasas_ (_nararākṣasasiṃhayoḥ_), each desiring victory over the other (_parasparajayaiṣiṇoḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विमर्दः संघर्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विमर्दः संघर्षः ॥ ३४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1724,6 +1893,16 @@ were exceedingly difficult to conquer and peerless in strength and courage.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Both were valiant and endowed with strength, both resplendent in valor (_vikramaśālinau_); both were supremely invincible (_paramadurjayau_) and possessed of peerless might and fiery energy (_atulyabalatejasau_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विक्रान्तौ कृतपराक्रमौ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उभौ हीत्यादिसार्धश्लोक एकान्वयः ॥ सुविक्रान्तौ सुष्ठुपराक्रमौ ॥ ३५ ॥
 </details>
 </details>
 
@@ -1812,6 +1991,19 @@ Those two heroes fought then like two planets in the firmament (_grahāv iva nab
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Those two great-souled warriors fought then like two lions (_kesariṇāv iva_), steadfastly discharging dense multitudes of arrows (_mārgaṇaughān_); filled with exultation, those two chiefs of men and _rākṣasas_ battled on (_abhyayudhyatām_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुपस्थितोऽसि तत्प्रायः पूर्वस्य ते स्मृतिर्नास्ति । वाथवा व्यक्तं यातो यमक्षयम् । आदिकर्मणि क्तः । यमक्षयं यमगृहं प्रयातुमुपक्रान्तोऽसि ।  
+११ ॥ अभीतवदनो निर्भयप्रवृत्ताभिवदनव्यवहारः ।  
+१३ ॥ स त्वं हीनार्थः क्रियाकार्यनिष्पादनाससमर्थः केनचिदपि दुरवापस्य मद्द्विजयरूपस्यार्थस्य सिद्धिं वाचा व्याहृत्य दुर्मते कृतार्थोऽस्मीति जानीषे ।  
+बलवृत्तौ । बल
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+युयुधाते इत्याद्यर्थम् ॥ ३६ ॥
 </details>
 </details>
 
@@ -2173,6 +2365,16 @@ _________________
 
 Regaining his consciousness within a moment, with his senses restored, that Indrajit
 saw the valiant Lakshmana engaged in the battle.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रथमे तद्युद्धे नागपाशबन्धनके तस्मिन्युद्धे । यत्र भ्रात्रा सह निबद्धस्त्वं तत्किं न स्मरसि । यदद्यायुध्यायोधने विचेष्टसे शरपातादि करोषि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बलशब्दो बलशत्र्विन्द्रपरः । नामैकदेशे नामग्रहणात् ॥ ३७-३८ ॥
 </details>
 </details>
 
@@ -2660,6 +2862,22 @@ streamed forth; *sharaiH* = with arrows; *tam* = on him.
 
 "Warriors, who wish to win in battle, do not fight like this." Thus speaking,
 Lakshmana the wielder of a bow, streamed forth arrows on him.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इन्द्रः ।  
+३५ ॥ ऽनरराक्षसमुख्यौ तौ प्रहृष्टावभ्ययुध्यताम्ऽ इत्युत्तरं श्लोकद्वयं भिन्नवृत्तं प्रक्षिप्तम् । तदुत्तरं सर्गाविच्छेदश्चासंप्रदायः । तयोर्युद्धस्यैवाग्रे सत्त्वेन प्रकरणान्तराभावादिति कतकः ।  
+३६ ॥ ततः शरानिति ।  
+३८ ॥ युद्धसंयुक्तं युद्धजनकहर्षयुक्तम् ।  
+३९ ॥ निमित्तानि मुखवैवर्ण्यादिदुर्निमित्तानि । यान्यनुभूतपराजयसूचकत्वानि तेनैतद्वधे त्वर शीघ्रमुद्यमं कुरु ।  
+४१ ॥ सर्वसंक्षुभितेन्द्रियः संक्षुभितसर्वेन्द्रियः ।  
+४४ ॥ तदेव पुनराह—युवामिति ।  
+४५ ॥ यमसादनं यमगृहम् ।  
+४९ ॥ नैतत्किंचिदिति ब्रुवन् । एतन्न किंचित् । अकिंचित्करमिति ब्रुवन्नित्यर्थः ।  
+५१ ॥ अकिंचित्करत्वमेव विवृणोति—नैवमिति । एवंशब्दार्थः—लघव इति । पुष्पमालावल्लघव इमे तव शरा मे सुखाः, न तु क्लेशदा इत्यर्थः ।  
+प्रत्यूषे भानुमानिव । क्षतजरक्तवर्णत्वादिति भावः ।  
+५६ ॥ अन्योन्यं कृतप्रतिकृता । आर्षो डा । कृतप्रतिकृते यत्तौ
 </details>
 </details>
 
@@ -3647,6 +3865,11 @@ shone very much like blazing fires.
 <details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
 
 श्रीवाल्मीकि विरचित आर्षरामायण आदिकाव्यद युद्धकाण्डदल्लि ऎम्भत्तॆण्टनॆय सर्ग पूर्णवायितु.॥88॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शरौघः मेघपक्षे जलौघः । शरशब्दो हि जलवाची । शरधिरिति समुद्रपर्यायात् ॥ ३९-४० ॥
 </details>
 </details>
 

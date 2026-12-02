@@ -76,6 +76,12 @@ women went away.
 
 Having spoken thus to Maithilī and having instructed all the rākṣasīs, King Rāvaṇa, who makes his enemies wail (_śatrurāvaṇaḥ_), then departed (_nirjagāma ha_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रावणगमनानन्तरकालिकं वृत्तं वर्णयितुमाह इतीति । शत्रुरावणो रावणः  
+मैथिलीमित्युक्त्वा राक्षसीः संदिश्य च निर्जगाम
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -108,6 +114,12 @@ Having spoken thus to Maithilī and having instructed all the rākṣasīs, King
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 When the lord of the rākṣasas had gone forth and re-entered his inner apartments (_antaḥpuraṃ gate_), those rākṣasīs of dreadful form (_bhīmarūpāḥ_) rushed (_samabhidudruvuḥ_) upon Sītā.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निष्क्रन्त इति । निष्क्रन्ते अन्तःपुरान्निर्गते रावणे पुनरन्तःपुरं च गते  
+सति भीमरूपा राक्षस्यः सीतां समभिदुद्रुवुः जग्मुः
 </details>
 </details>
 
@@ -178,6 +190,22 @@ words to Seetha.
 
 Then approaching Sītā, the rākṣasīs, beside themselves with rage (_krodhamūrcchitāḥ_), spoke this word to Vaidehī in an exceedingly harsh voice (_paruṣayā vācā_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततः परं रावणगमनादनन्तरम् । लोकोक्तौ वा परमिति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ततः परं रावणगमनानन्तरम् लोकोक्तौ वा परमिति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततो रावणगमनात्पमरनन्तरं क्रोधमूर्च्छिता राक्षस्यः सीतामुपागम्य  
+परुषया वाचा इदमब्रुवन्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -226,6 +254,33 @@ among men, a great soul with ten heads."
 
 “O Sītā, do you not esteem (_na bahu manyase_) becoming the wife (_bhāryātvam_) of the high-souled ten-necked Rāvaṇa, the foremost descendant of Pulastya (_paulastyasya variṣṭhasya_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भार्यात्वं भार्याभावं न बहु मन्यसे । मोहादिति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भार्यात्वं भार्याभावम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अस्मिन् सर्गद्वये ऽपि विद्यमानभार्याशब्दस्य वास्तवार्थस्तु भार्या भर्तव्या, भार्यात्वं भर्तव्यात्वमित्यर्थः । शत्रून् रावयति महाशब्दं कारयति स शत्रुरावणः ॥ ५।२३।१,२ ॥
+
+ततः परं रावणगमनानन्तरम् लोकोक्तौ वा परमिति
+
+भार्यातवं भार्याभावम् । न बहुमन्यसे, मोहादिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह पौलस्त्यस्येत्यादिभिः । हे सीते पौलस्त्यस्य दशग्रीवस्य  
+भार्या मन्दोदर्यादिः त्वं बहु न मन्यसे तत्कर्तृकपूजां न  
+स्वीकरोषीत्यर्थः, तत्कुतः, तत्कुत इति शेषः । सुबन्तस्य कर्मतया अन्वयान्न  
+द्वितीया यत्तदोरध्याहारो वा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -235,6 +290,12 @@ among men, a great soul with ten heads."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then round the helpless Sítá drew 
+With fiery eyes the hideous crew,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -278,6 +339,34 @@ can be held by palm of the hand, spoke these words.
 
 Then a rākṣasī named Ekajaṭā, her eyes coppery-red with rage (_krodhatāmrākṣī_), addressed Sītā, whose waist could be spanned by the palm of a hand (_karatalodarīm_), and spoke:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततः सर्वसाधारणैतद्वाक्यप्रयोगोत्तरमेकजटा विशिष्ट्याब्रवीत् । करतलोदरीम् । अतुन्दिलामित्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विदधाति, अस्या दिव्यभोगे भाग्यं नास्तीत्यर्थः ॥ ४१-४५ ॥ सर्गार्थं संग्रहेण दर्शयाति-स इति ।  
+४६ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे शृङ्गार० सुन्दरकाण्डव्याख्याने द्राविंशः सर्गः ।  
+२२ ॥ इत्युक्त्वेत्यादि ॥ १-५ ॥ एवमिति । राक्षस्या धान्यमालिन्या ॥ ४३-४५ ॥ मदनेन मोहित इति तस्य स्वरूप कथनम् ।  
+४६ ॥ इति श्रीमहे० श्रीरामायणतत्त्व० सुन्दरकाण्ड० द्राविंशः सर्गः ।  
+२२ ॥ अस्मिन् सर्गद्वयेऽपि विद्यमानभार्याशब्दस्य वास्तवार्थस्तु-भार्या भर्तव्या, भार्यात्वं भर्तव्यात्वमित्यर्थः । शत्रून् रावयति महाशब्दं कारयति स शत्रुरावणः ।  
+ततस्सर्वसाधारणैतद्वाक्यप्रयोगोत्तरम् एकजटा विशिष्याब्रवीत् । करतलोदरीम् अतुन्दिलमध्यामित्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ततस्सर्वसाधारणैतद्वाक्यप्रयोगोत्तरम् एकजटा विशिष्याब्रवीत् । करतलोदरीम् अतुन्दिलमध्यामित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु राक्षसीकर्तृकपूजामहं न ग्रहीष्यामीत्युत्थापितसीताशङ्कां निवर्तयितुं  
+वचनान्तरमुपक्रमते तत इति । ततः तदुक्त्यनन्तरं करतलोदरीं  
+सूक्ष्मोदरविशिष्टामित्यर्थः, सीतामामन्त्र्य संबोध्य क्रोधताम्राक्षी  
+एकजटानाम राक्षसी अब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -287,6 +376,12 @@ Then a rākṣasī named Ekajaṭā, her eyes coppery-red with rage (_krodhatām
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And thus assailed her, all and each, 
+With insult, taunt, and threatening speech:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -336,6 +431,37 @@ _________________
 
 “Among the six Prajāpatis (_prajāpatīnāṃ ṣaṇṇām_), the fourth Prajāpati is this mind-born son (_mānasaḥ putraḥ_) of Brahmā, renowned as Pulastya.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऽमरीचिरत्र्यङ्गिरसौ पुलस्त्यः पुलहः क्रतुःऽ इत्यनुक्रान्तषट्प्रजापतीनां चतुर्थः पुलस्त्यः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रजापतीनामिति । "मरीचिरत्र्यङ्गिरसौ पुलस्त्यः पुलहः क्रतुः" इति षट् प्रजापतयः, तेषां चतुर्थः पुलस्त्यः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रजापतीनामिति । "मरीचिरत्र्यङ्गिरसौ पुलस्त्यः पुलहः क्रतुः" इति षट्  
+प्रजापतयः । तेषां चतुर्थः पुलस्त्य
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रजापतीनामिति "मरीचिरत्र्यङ्गिरसौ पुलस्यः पुलहः क्रतुः" इति षट् प्रजापतयः, तेषां चतुर्थः पुलस्त्यः ॥ ५।२३।६,७ ॥
+
+तस्य पुत्र इत्यनेन कुलीनत्वं सूचितम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह प्रजापतीनामित्यादिभिः । पुलस्त्य इति नाम्ना विश्रुतो  
+विख्यातः अयमेतद्वंशप्रवर्तकः ब्रह्मणो मानसः पुत्रः षण्णां  
+"मरीचिरत्र्यङ्गिरसः पुलस्त्यः पुलहः क्रतुः" इत्यत्रोक्तानां प्रजापतीनां  
+मध्ये चतुर्थः प्रजापतिः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -353,6 +479,24 @@ Concluding her pedigree of Viśravas’s son Rāvaṇa, Ekajaṭā yields to cat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'What! can it be thou prizest not 
+This happy chance, this glorious lot,
+
+To be the chosen wife of one 
+So strong and great, Pulastya's son?
+
+Pulastya--thus have sages told-- 
+Is mid the Lords of Life enrolled.
+
+Lord Brahmá's mind-born son was he, 
+Fourth of that glorious company.
+
+Vis'ravas from Pulastya sprang,-- 
+Through all the worlds his glory rang.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -395,6 +539,11 @@ is the son born from the thought of Pulastya.
 
 And of Pulastya there was a glorious, mind-born son (_mānasaḥ sutaḥ_), a great sage named Viśravas by name, equal in radiance to a Prajāpati (_prajāpatisamaprabhaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पुलस्त्यस्येति । पुलस्त्यस्य मानसः सुतो विश्रवा नाम
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -405,6 +554,19 @@ And of Pulastya there was a glorious, mind-born son (_mānasaḥ sutaḥ_), a gr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And of Vis'ravas, large-eyed dame! Our king the mighty Rávan came.
+
+His happy consort thou mayst be: 
+Scorn not the words we say to thee'
+
+One awful demon, fiery-eyed, 
+Stood by the Maithil queen and cried:
+
+'Come and be his, if thou art wise. Who smote the sovereign of the skies,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -454,6 +616,19 @@ wife. O one with all beautiful limbs! Why will you not agree words spoken by me.
 
 His son, O large-eyed lady (_viśālākṣi_), is Rāvaṇa, who makes his foes wail; you ought to become the wife of that lord of the rākṣasas!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्य पुत्र इत्यनेन कुलीनत्वं सूचितम् ।
+
+किं किमर्थम् । ततः कुलनिरूपणानन्तरम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तस्य विश्रवसः पुत्रो रावणः तस्य रावणस्य भार्याः पत्नीः भवितुं  
+पूज्यात्वेन प्राप्तुं त्वमर्हसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -465,6 +640,16 @@ His son, O large-eyed lady (_viśālākṣi_), is Rāvaṇa, who makes his foes 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And made the thirty Gods and three, 
+O'ercome in furious battle, flee. [^gr5_5_23_p1_n1] [^gr5_5_23_p1_n2]
+
+[^gr5_5_23_p1_n1]: Prajápatis are the ten lords of created beings first created by Brahmá; somewhat like the Demiurgi of the Gnostics.
+
+[^gr5_5_23_p1_n2]: "This is the number of the Vedic divinities mentioned in the Rig-veda. In Ashtaka I. Súkta XXXIV. the Rishi Hiranyastúpa invoking the As'vins says: À Násatyá tribhirekádasair iha devebniryátam: "O Násatyas (As'vins) come hither with the thrice eleven Gods," And in Súkta XLV. the Rishi Praskanva addressing his hymn to Agni (ignis, fire), thus invokes him: "Lord of the red steeds, propitiated by our prayers lead hither the thirty-three Gods." This number must certainly have been the actual number in the early days of the Vedic religion: although it appears probable enough that the thirty-three Vedic divinities could not then be found co-ordinated in so systematic a way as they were arranged more recently by the authors of the Upanishads. In the later ages of Bramanism the number went on increasing without measure by successive mythical and religious creations which peopled the Indian Olympus with abstract beings of every kind. But through lasting veneration of the word of tha Veda the custom regained of giving the name of "the thirty-three Gods" to the immense phalanx of the multiplied deities." GORRESIO.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -507,6 +692,20 @@ the wife of that lord of ogres.
 
 **10:** rolling her eyes in wrath (_vivṛtya nayane kopāt_), with eyes resembling a cat’s (_mārjārasadṛśekṣaṇā_): “He by whom the thirty-three gods (_devās trayastriṃśat_) and the king of the gods [Indra] were vanquished—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+येनेत्यनेन पराक्रमातिशयसूचनम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मयेति । मयोक्तं किं किमर्थं न अनुमन्यसे । अर्धं पृथक् । ततो ऽनन्तरं  
+मार्जारसदृशेक्षणा हरिजटानाम राक्षसी अब्रवीत् । अर्धद्वयमेकान्वयि
+
+तद्वचनाकारमाह येनेत्यादिभिः । येन देवा देवराजश्च निर्जिताः तस्य भार्याः  
+पत्नीः भवितुं पूज्यात्वेन प्राप्तुं त्वमर्हसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -516,6 +715,27 @@ the wife of that lord of ogres.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thy lover turns away with scorn 
+From wives whom grace and youth adorn.
+
+Thou art his chosen consort, thou 
+Shall be his pride and darling now."
+
+Another, Vikatá by name, 
+In words like these addressed the dame:
+
+The king whose blows, in fury dealt, 
+The Nágas and Gandharvas felt,
+
+In battle's fiercest brunt subdued, 
+Has stood by thee and humbly wooed.
+
+And wilt thou in thy folly miss 
+The glory of a love like this?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -574,6 +794,18 @@ word.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 of that lord of the rākṣasas you ought to become the wife! Why do you not desire (_kiṃ na lipsase_) to become the wife of that mighty, heroic warrior, proud of his valour (_vīryotsiktasya_) and unretreating in battles (_saṃgrāmeṣv anivartinaḥ_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न लिप्ससे । नेच्छसीत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वीर्येति । वीर्योत्सिक्तस्य उद्धतवीर्यस्य रावणस्य भार्या  
+मन्दोदरीप्रभृतिः किं किमर्थं न लिप्स्यसे वाञ्छसि । द्वितीयानुत्पत्तिः  
+पूर्ववत्
 </details>
 </details>
 
@@ -655,6 +887,32 @@ obtain you."
 
 **13:** Forsaking that inner apartment (_antaḥpuram_) thronged with a thousand women (_strīsahasreṇa_) and resplendent with manifold jewels, Rāvaṇa will come to you!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वासां मध्ये बहुमतां महाभागामतिभाग्यवतीं मन्दोदरीमपि त्यक्त्वा त्वामुपैष्यति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रियामिति । सर्वासां मध्ये बहुमतां प्रियां भार्यां मन्दोदरीमपि
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रियामिति । सर्वासां मध्ये बहुमतां प्रियां भार्यां मन्दोदरीमपि त्यक्त्वा त्वामुपैष्यतीति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्र हेतुमाह प्रियामिति । प्रियामतिप्रीतिविषयीभूतां बहुमतां  
+बहुभिराकाङ्क्षितां भार्यामतिदीप्तिहेतुभूतां राजलक्ष्मीमित्यर्थः,  
+त्यक्त्वा सर्वासां लक्ष्म्यादीनां मध्ये महाभागां त्वां रावण उपैष्यति  
+प्रापयिष्यति
+
+समृद्धमिति । स्त्रीसहस्रेण समृद्धमन्तःपुरमुत्सृज्य स्वाधीनत्वं निवर्त्य  
+त्वामुपैष्यति प्रापयिष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -713,6 +971,30 @@ you.
 
 **15:** Why, O vile woman (_adhame_), do you not desire to become the wife of that high-souled Rāvaṇa, the lord of the rākṣasas, who is endowed with every affluence (_sarvasamṛddhasya_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यस्य भीतः
+
+नेनावशप्राप्तस्त्रीप्रहारापकीर्तिपरिहारेण च प्रसन्न इत्यर्थः ।  
+४४ ॥ प्रविशुः प्रविविशुः ।  
+४६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीये आदिकाव्ये सुन्दरकाण्डे द्वाविंशः सर्गः ।  
+२२ ॥ शत्रून्त्रावयति हाहाशब्दं कारयति स शत्रुरावणः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति गोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने त्रयोविंशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+असकृदिति । येन गन्धर्वदानवा असकृन्निर्जिताः स रावणः ते पार्श्वं  
+चरणसमीपमुपागतः अतिभाग्यं तवेत्यर्थः
+
+तस्येति । तस्य भार्यात्वं किमर्थं नेच्छसे सेविकात्वेन वाञ्छसि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -731,6 +1013,24 @@ Durmukhī warns Sītā that even the sun, wind, trees, mountains, and clouds obe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Scared by his eye the sun grows chill, 
+The wanderer wind is hushed and still.
+
+The rains at his command descend, 
+And trees with new-blown blossoms bend.
+
+His word the hosts of demons fear. And wilt thou, dame, refuse to hear?
+
+Be counselled; with his will comply, 
+Or, lady, thou shalt surely die.' [^gr5_5_23_p2_n1] [^gr5_5_23_p2_n2]
+
+[^gr5_5_23_p2_n1]: Serpent-Gods who dwell in the regions under the earth.
+
+[^gr5_5_23_p2_n2]: In the mythology of the epics the Gandharvas are the heavenly singers or musicians who form the orchestra at the banquets of the Gods, and they belong to the heaven of India in whose battles they share.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -751,6 +1051,17 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then a rākṣasī named Durmukhī spoke a word to her: “He out of fear of whom (_yasya bhītaḥ_) the sun does not scorch (_sūryo na tapati_) and the wind does not blow (_māruto na vāti sma_)—O lady with long outer eye-corners (_āyatāpāṅgi_), why do you not abide by him (_tasya na tiṣṭhase_)?
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यस्य यस्मात् । तस्य न तिष्ठसे, वश इति शेषः । तस्मै न तिष्ठस इति वा ऽर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यस्येति । यस्य यस्माद्भीतः सूर्यो न तपति मारुतो न वाति च तस्य पूजायामिति  
+शेषः, त्वं किं किमर्थं न तिष्ठसे आस्थां करोषि
 </details>
 </details>
 
@@ -833,6 +1144,26 @@ a great soul and lord of ogres.
 
 **18:** why, O spirited woman (_bhāmini_), do you not set your mind (_na kuruṣe buddhim_) on becoming the wife (_bhāryārthe_) of that Rāvaṇa, the king of the nairṛtas and king of kings (_rājarājasya_)?
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रजापतीनामिति । "मरीचिरत्र्यङ्गिरसौ पुलस्त्यः पुलहः क्रतुः" इति षट् प्रजापतयः । तेषां चतुर्थः पुलस्त्यः ॥ ६-१२ ॥ प्रियामिति । सर्वासां मध्ये प्रियां बहुमतां महाभागां च भार्यां मन्दोदरीत्यक्त्वा त्वामुपैष्यति ॥ १३-१७ ॥ न बहुमन्यसे, मोहादिति शेषः ।  
+७ ॥ तस्य पुत्र इत्यनेन कुलीनत्वं सूचितम् ॥ ८-११ ॥ किं किमर्थम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पुष्पेति । यस्य भयात् यदा इच्छति तदैव तरवो पुष्पवृष्टिं मुमुचुः शैलाः  
+गिरयः जलदाश्च पानीयं सुस्रुवुः तस्य भार्यार्थे तद्भार्याणां कल्याणार्थं  
+बुद्धिं निश्चयं त्वं किं कथं न कुरुषे । अर्धचतुष्टयमेकान्वयि ॥  
+५।२३।१७,१८ ॥
+
+साध्विति । हे भामिनि तत्त्वतः यथार्थं साधु कथितं वाक्यं मद्वचनं साधु  
+गृहाण स्वीकुरु अन्यथा न भविष्यसि राक्षस्यो हनिष्यन्तीत्यर्थः
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ सुन्दरकाण्डे  
+त्रयोविंशः सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -912,6 +1243,11 @@ who is the king of ogres and king of kings."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Rightly (_sādhu_) has this been told to you in truth (_tattvataḥ_), O queen! Rightly accept (_gṛhāṇa_) this word, O spirited lady of lovely smile (_susmite_); otherwise you shall not live (_na bhaviṣyasi_)!”
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+साधु कथितं साधु गृहाण चेति सम्बन्धः
 </details>
 </details>
 

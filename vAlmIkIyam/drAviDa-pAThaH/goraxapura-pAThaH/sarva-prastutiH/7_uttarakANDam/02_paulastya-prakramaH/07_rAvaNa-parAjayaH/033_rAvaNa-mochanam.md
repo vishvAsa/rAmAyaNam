@@ -84,6 +84,16 @@ _________________
 
 Thereupon, trembling with affection for his son’s offspring (_putra-kṛta-snehāt kampyamānaḥ_), that great sage of supreme steadfastness (_mahādhṛtiḥ ... mahān ṛṣiḥ_) came to behold the lord of Māhiṣmatī (_māhiṣmatī-patiṃ draṣṭum ājagāma_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कम्प्यमानोऽनुकम्पया युज्यमानः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कम्प्यमानः अनुकम्पायुक्ततया संपद्यमानः । यद्वा पौत्रस्नेहात्कम्पित इत्यर्थः । महाघृतेरपि कम्पितं हृदयमित्यर्थः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -114,6 +124,16 @@ Thereupon, trembling with affection for his son’s offspring (_putra-kṛta-sne
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Taking to the path of the wind (_sa vāyu-mārgam āsthāya_), that twice-born sage swift as the wind (_vāyu-tulya-gatir dvijaḥ_) and endowed with the speed of thought (_manaḥ-sampāta-vikramaḥ_) reached the city of Māhiṣmatī (_purīṃ māhiṣmatīṃ prāptaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मनःसंपातविक्रमो मनस्तुल्यगतिः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मनःसंपातविक्रमः मनोगतिः । वायुतुल्यगतिः वायुसमानवेगः ॥ ३ ॥
 </details>
 </details>
 
@@ -146,6 +166,16 @@ Taking to the path of the wind (_sa vāyu-mārgam āsthāya_), that twice-born s
 
 He entered that city resembling Amarāvatī (_so ’marāvati-saṅkāśām_), teeming with joyful and thriving citizens (_hṛṣṭa-puṣṭa-janākulām_), just as Brahmā enters Indra’s celestial capital Amarāvatī (_praviveśa purīṃ brahmā indrasyevāmarāvatīm_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अमरावतिसंकाशाम् । आर्षो ह्रस्वः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अमरावतिसंकाशामित्यत्र ङयापोः संज्ञाछन्दसोर्बहुलं इति ह्रस्वः ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -177,6 +207,11 @@ He entered that city resembling Amarāvatī (_so ’marāvati-saṅkāśām_), t
 
 Recognizing him as he descended (_tatas te pratyabhijñāya ... niṣpatantam_), hard to gaze upon like the sun walking on foot (_pāda-cāram ivādityaṃ ... sudurdaśam_), [the attendants] announced his arrival to Arjuna (_arjunāya nivedayan_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुदुर्द्दशम् । सुदुर्दर्शमित्यर्थः । प्रत्यभिज्ञाय द्वाःस्था मन्त्रिणो वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -207,6 +242,16 @@ Recognizing him as he descended (_tatas te pratyabhijñāya ... niṣpatantam_),
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Learning from their report that it was Pulastya (_pulastya iti vijñāya vacanāt_), the Haihaya king placed his joined palms upon his head (_śirasy añjalim ādhāya_) and went forth to meet the ascetic (_pratyudgacchat tapasvinam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रत्युद्गच्छत्प्रत्युदगच्छत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुदुर्दशं दुर्दर्शमिति यावत् । प्रत्युद्गच्छत् प्रत्युद्गच्छत । ईश्वरं ब्रह्माणम् ॥ ५-११ ॥
 </details>
 </details>
 
@@ -277,6 +322,11 @@ His royal priest, bearing the guest-offering and honey-mixture (_purohito ’sya
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, beholding that approaching sage radiant as the rising sun (_tam ṛṣim āyāntam udyantam iva bhāskaram_), Arjuna bowed down in reverent haste (_arjuno dṛśya sambhrānto vavande_), as Indra bows before the Supreme Lord (_indra iveśvaram_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ईश्वरं ब्रह्माणम् ।
 </details>
 </details>
 
@@ -385,6 +435,16 @@ _________________
 
 **12:** “This kingdom, these sons, these wives, and our very selves [are yours] (_idaṃ rājyam ime putrā ime dārā ime vayam_): O Brahmin, what shall I do? What task is to be done? Command us, revered sir (_brahman kiṃ kurmi kiṃ kāryam ājñāpayatu no bhavān_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शिवं कुशलम् । पुलस्त्योवाचेति संधिरार्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किं कुर्मि किं करवाणि किं वा कार्यं मया ॥ १२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -426,6 +486,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having inquired after that king’s well-being (_śivaṃ pṛṣṭvā ca pārthivam_) regarding dharma, his sacred fires, and his sons (_taṃ dharme ’gniṣu putreṣu_), Pulastya then spoke to Arjuna, sovereign of the Haihayas (_pulastyovāca rājānaṃ haihayānāṃ tathārjunam_):
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शिवं कुशलं । पुलस्त्योवाचेति सन्धिराषः ॥ १३-१५ ॥
 </details>
 </details>
 
@@ -489,6 +554,11 @@ Having inquired after that king’s well-being (_śivaṃ pṛṣṭvā ca pārt
 
 “He out of dread of whom the ocean and the wind stand motionless (_bhayād yasyopatiṣṭhetāṃ niṣpandau sāgarānilau_)—that very grandson of mine, invincible in combat (_so ’yaṃ ... pautro me raṇa-durjayaḥ_), has been bound by you in battle (_mṛdhe tvayā baddhaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यस्य
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -520,6 +590,11 @@ Having inquired after that king’s well-being (_śivaṃ pṛṣṭvā ca pārt
 
 “You have drunk up the renown of my dear boy (_putrakasya yaśaḥ pītam_) and spread your own name far and wide (_nāma viśrāvitaṃ tvayā_); entreated by my word today, O dear one, release Daśānana (_mad-vākyād yācyamāno ’dya muñca vatsaṃ daśānanam_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुत्रकस्य मदीयबालकस्य । नाम विश्रावितं रावणजिदिति नाम त्वया त्रैलोक्ये विश्रावितं । वत्सं बालम् ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -550,6 +625,11 @@ Having inquired after that king’s well-being (_śivaṃ pṛṣṭvā ca pārt
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Receiving Pulastya’s command (_pulastyājñāṃ pragṛhya_), Arjuna uttered not a single word (_ūce na kiñcana vaco ’rjunaḥ_); filled with gladness (_prahṛṣṭavat_), that king of kings forthwith set free the lord of rākṣasas (_mumoca vai pārthivendro rākṣasendram_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किंचिद्वचोपि नोवाच किंचन अविद्यमानं किंचिद्वचनं न किंचिद्वप्यवददित्यर्थः । अपि तु क्रिया केवलमुत्तरमिति मुमोचेत्यर्थः । प्रहृष्टवत् ब्रह्मणा प्रार्थनीयोस्मीति संतोषयुक्तः सन् ॥ १७ ॥
 </details>
 </details>
 
@@ -624,6 +704,15 @@ Dismissed in shame by Pulastya—who ascends back to Brahmaloka—Rāvaṇa’s 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Dismissed by Pulastya as well (_pulastyenāpi santyaktaḥ_), that mighty lord of rākṣasas (_rākṣasendraḥ pratāpavān_)—embraced, accorded hospitality, and thoroughly vanquished (_pariṣvaktaḥ kṛtātithyo ... vinirjitaḥ_)—[departed] hanging his head in shame (_lajjamānaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+६७ ॥ आतपापाये वर्षाकाले ।  
+६८ ॥ सोत्ससर्जेत्यार्षम् । सहैव त्यक्तवन्त इत्यर्थः ।  
+६९ ॥ अप्राप्तान्येव स्वसमीपमनागतान्येवान्तरिक्षस्थान्येवामरारीणां तान्यायुधानि रावणग्राहिकरव्‍यतिरिक्तकरैराशु जग्राह ।  
+७३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये उत्तरकाण्डे द्वात्रिंशः सर्गः ।  
+३२ ॥ अथ पुलस्त्येन रावणमोचनम् — रावणेति ।
 </details>
 </details>
 

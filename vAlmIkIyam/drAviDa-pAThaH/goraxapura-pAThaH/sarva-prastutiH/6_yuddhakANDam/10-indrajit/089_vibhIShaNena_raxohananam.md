@@ -101,6 +101,19 @@ there at the battle-front, with an intent to behold their combat.
 
 **2:** Hearing the twang of his bowstring against his gauntlet (_jyātalanirghoṣam_), that lord of _rākṣasas_ turned pale of face (_vivarṇavadano bhūtvā_) and stared at Lakṣmaṇa.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+७१ ॥ संनिपातं युद्धम् ।
+
+७३ ॥ अवगाढैर्गाढमग्नैः । प्ररूढौ प्ररूढवृक्षौ ।
+
+७६ ॥ समरपरिश्रमं युद्धजश्रमम् ।
+
+७७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डेऽष्टाशीतितमः सर्गः ।
+
+८८ ॥ युध्यमानाविति । प्रभिन्नौ मत्तौ मातंगाविव युद्धाय प्रसक्तावतएव युध्यमानौ दृष्ट्वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -189,6 +202,14 @@ Seeing the _rākṣasa_, the son of Rāvaṇa, pale of face, Vibhīṣaṇa spok
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “By the omens that I perceive (_nimittāny upapaśyāmi_) in this son of Rāvaṇa, make haste (_tvara_), O mighty-armed one—he is broken (_bhagna eṣa_), there is no doubt!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वज्रा वज्रपाताः ।  
+स्तुन्वान इत्यार्षम् । स्तुवन्नित्यर्थः ।
+
+बहुलेन तमसा इमा दिशः संसक्ताः संवृताः । एवं चास्माकं बलकरी रात्रिरागता ।
 </details>
 </details>
 
@@ -297,6 +318,12 @@ young tuskers.
 
 Struck by Lakṣmaṇa with arrows whose impact matched Śakra&#x27;s thunderbolt (_śakrāśanisamasparśaiḥ_), he became stunned for a moment (_muhūrtam abhavan mūḍhaḥ_), with all his senses violently agitated (_sarvasaṃkṣubhitendriyaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राक्षसैस्तैः सचिवरूपैः ।  
+अतो भवन्तो धृष्टं निर्भयं युध्यन्तु । मोहनाय मद्गमनापरिज्ञानाय । त्वया किमर्थं गम्यते तत्राह-अहं त्विति ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -358,6 +385,12 @@ demons, the following opportune words duly inspiring them.
 
 Regaining consciousness after a moment (_upalabhya muhūrtena saṃjñām_), with his senses restored (_pratyāgatendriyaḥ_), he beheld the heroic son of Daśaratha standing firm in battle; and with eyes bloodshot in rage (_saṃraktalocanaḥ_), he advanced against the son of Sumitrā.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संचोदमानः संचोदयमानः ।  
+प्रविष्टे प्रवेष्टुमुपक्रान्ते न युध्येयुः । मम नगरप्रवेशविघ्नार्थं यथा वानरा मया सह न युध्येरंस्तथा भवन्तः कुर्वन्त्वित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -410,6 +443,11 @@ He is all that is left in his force. Why do you stand idle?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Approaching him, he once again spoke harsh words: “Do you not remember my prowess in the first battle (_yuddhe prathame matparākramam_), when, bound alongside your brother (_nibaddhas tvaṃ saha bhrātrā_), you writhed in the fray (_yudhi viceṣṭase_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परायणं परा गतिः । उत्तमः । योद्धेति यावत् । तस्य रावणस्य बलं सेना । एतच्छेषं दृश्यमानबलमात्रावशेषम् । तत्किं तिष्ठत । तद्धननानुद्यमेनेति शेषः ।
 </details>
 </details>
 
@@ -585,6 +623,12 @@ mighty Devantaka were also killed."
 
 **14:** Seeing that feat performed by Indrajit, Rāma&#x27;s younger brother then paid it no heed (_acintayitvā_), laughing aloud (_prahasan_) and saying, “This is nothing (_naitat kiṃcit_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतन्मात्रशेषत्वमेवाह—प्रहस्त इति ।  
+हयज्ञेनाश्वहृदयज्ञेन । आप्तं हितमुपदेष्टुं शी-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -630,6 +674,11 @@ the tiny puddle be crossed.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And that bull among men, Lakṣmaṇa, with an unperturbed countenance (_abhītavadanaḥ_), enraged in battle, grasped dreadful arrows and loosed them at Rāvaṇa&#x27;s son:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बाहुभ्यां सागरं तीर्त्वावास्थितैर्युष्माभिरिदं लघ्ववशिष्टबलरूपं गोष्पदं लङ्घ्यताम् ।
 </details>
 </details>
 
@@ -683,6 +732,11 @@ who were proud of their strength, having come to the battle-field here, were kil
 
 “Heroes who have entered the battlefield do not strike thus (_naivaṃ raṇagatāḥ śūrāḥ praharanti_), O night-stalker! For these arrows of yours are light (_laghavaḥ_), of scant potency (_alpavīryāś ca_), and pleasant to feel (_sukhāḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समागम्य युद्धं प्राप्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -730,6 +784,12 @@ death."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Heroes who desire battle do not fight thus in combat!” Speaking thus to him, the bowman rained down arrows upon him (_śarair abhivavarṣa ha_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जनितुर्जनयितुर्भ्रातुः पुत्रस्य निधनं नाशः कर्तुमयुक्तम्, तथापि घृणां दयामपास्य रामार्थे भ्रातुरात्मजं निहन्याम् । हननोपायप्रवर्तनेनेति भावः ।  
+समरकोपेन रावणिसमरजन्यकोपेन ।
 </details>
 </details>
 
@@ -789,6 +849,12 @@ standing beside him."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thoroughly shattered by his arrows (_tasya bāṇaiḥ suvidhvastam_), his [Indrajit&#x27;s] great golden armor (_kavacaṃ kāñcanaṃ mahat_) fell in fragments upon the chariot-platform like a cluster of stars from the sky (_tārājālam ivāmbarāt_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हन्तुकामस्य साक्षात्प्रहर्तुकामस्य । बाष्पं कर्तृ । निरुध्यति निरुणद्धि । तं लक्ष्मण एवेत्यन्वयः ।  
+त्वरन्निव शीघ्रमैव । तदपि द्वितीयं धनुरपि ।
 </details>
 </details>
 
@@ -1114,6 +1180,11 @@ the monkeys and the demons as between enraged celestials and demons.
 
 Thus covered over with floods of arrows (_śaraughais tathākīrṇau_), with their armor and banners sheared away (_nikṛttakavacadhvajau_), they poured forth hot blood like two mountain springs pouring forth water (_prasravaṇāv iva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संदर्शयामास । स्वपौरुषमिति शेषः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1158,6 +1229,15 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 As those two loosed a dreadful shower of arrows (_śaravarṣaṃ tato ghoram_) of terrible roar (_bhīmaniḥsvanam_), [the sound was] like that of two dark storm-clouds in the sky accompanied by driving rain (_sāsārayor ivākāśe nīlayoḥ kālameghayoḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हनूमानपीति । पर्वतात्सानुं शिखरमुत्पाट्य लक्ष्मणं पृष्ठादवरोप्य विश्रामार्थं स्वारूढं  
+ननु कथं सर्वराक्षसा इन्द्रजिति युध्यति त्रिभिस्त्रिभिर्बाणैर्विद्धुं शक्यास्तत्राह—शीघ्रास्त्रमिति । प्रयोगमात्रेण सर्ववेधकमस्त्रं शीघ्रास्त्रम् । यद्वा भावप्रधानो निर्देशः । अस्त्रविषयकशीघ्रप्रयोगसामर्थ्यरूपं शीघ्रास्त्रत्वं संप्रदर्शयन्नित्यर्थः ।
+
+अतएव ततो विस्फारयामासेति । अवस्थितः । भूमाविति शेषः ।  
+असक्तमविरतम् ।
 </details>
 </details>
 
@@ -1264,6 +1344,12 @@ to his uncle, yet again rushed towards Lakshmana.
 
 Displaying divine missiles (_astrāṇi_) again and again, those two foremost of missile-masters (_astravidāṃ śreṣṭhau_) wove arrows of manifold forms in midair (_śarān uccāvacākārān antarikṣe babandhatuḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रयुद्धौ योद्धुमुपक्रान्तौ ।  
+रथसत्तमो लक्ष्मणः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1310,6 +1396,14 @@ battle, then began to strike each other, showering a multitude of arrows on thei
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Shooting faultlessly (_vyapetadoṣam asyantau_)—swiftly, wondrously, and deftly (_laghu citraṃ ca suṣṭhu ca_)—both the man and the _rākṣasa_ waged a tumultuous, dreadful battle.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शरजालैः परस्परप्रयुक्तैः परस्परमन्तर्दधतुः ।  
+असूता असारथयः । अविक्कवाः अनाकुलाः ।
+
+उष्णान्ते वर्षारम्भे । संधानं संयोजनम् । धनुषो वा परिग्रहः सव्यापसव्येन कार्मुकग्रहणम् ।
 </details>
 </details>
 
@@ -1364,6 +1458,12 @@ summer.
 **29:** Distinctly from each of the two (_pṛthak pṛthak_) was heard the terrible slap of bowstring against arm-guard (_talanisvanaḥ_); like a dreadful hurricane-blast (_nirghāta iva dāruṇaḥ_), it caused a tremor (_sa kampaṃ janayāmāsa_).
 
 **30:** That sound of those two, frenzied with battle (_samaramattayoḥ_), resounded like that of two terrifying clouds thundering in the sky (_niṣṭanator gagane meghayor iva_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दुरासादः । परैर्दुरासद इत्यर्थः ।  
+विग्रहो बाणानां विभागः । ऽविग्रहः समरे काये विरोधप्रविभा गयोःऽ इति कोशः । प्रतिसंधानं दृढतया मुष्टिसंयोजनम् । लक्ष्यप्रतिपादनं लक्ष्यभेदनम् ।
 </details>
 </details>
 
@@ -1475,6 +1575,14 @@ force by them both, was shrouded in darkness.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Those gold-feathered arrows (_rukmapuṃkhāḥ śarāḥ_), striking their limbs in battle, passed clean through smeared with blood (_asṛgdigdhā viniṣpetuḥ_) and entered the surface of the earth (_viviśur dharaṇītalam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कवचमागत्य प्राप्य विलयं जग्मुः । पूर्वंकवचस्य विशरणेऽपि कवचान्तरं धृतमित्यवगम्यते ।
+
+अभिसंपन्ने व्याप्ते । रूपाणि रूपवद्वस्तूनि न चकाशिरे । न दृग्गोचराणीति भावः । रावणिश्चापि लक्ष्मणं प्राप्यायुध्यतामिति शेषः ।  
+एवं दर्शनात्तमभेद्यकवचं मत्वा कवचरहिते स्थाने ललाटेऽविध्यत् ।
 </details>
 </details>
 
@@ -1651,6 +1759,12 @@ setting down, encircling darkness all over, large streams of blood in plenty pou
 
 **36:** Indrajit and Lakṣmaṇa, each desiring victory over the other (_parasparajayaiṣiṇau_), engaged again and again in a tumultuous, terrifying clash (_saṃnipātaṃ muhur muhuḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतिभयं भयंकरम् ।  
+शरासनं विकृष्येन्द्रजितो वदने शरैर्विव्याधेति संबन्धः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1704,6 +1818,12 @@ did not blow at that time nor the wind blazed up.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Lakṣmaṇa striking Rāvaṇa&#x27;s son in battle, and Rāvaṇa&#x27;s son striking Lakṣmaṇa—smiting each other (_anyonyaṃ tāv abhighnantau_), neither of them yielded to fatigue (_na śramaṃ pratipadyatām_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वाग्भिर्वागिन्द्रियैः । क्रव्यादा गृध्रादयः ।  
+विशिखैर्विशिष्टशिखैः । शितैर्बाणैरिति यावत् ।
 </details>
 </details>
 
@@ -1844,6 +1964,13 @@ Drenched in blood (_rudhirasiktāni_) and densely covered with arrows (_saṃv�
 
 **41:** Then, in order to dispel the battle-fatigue (_samarapariśramaṃ nihantum_) of Lakṣmaṇa, who was unconquered in the van of battle (_samaramukheṣv ajitasya_), great-souled Vibhīṣaṇa, furthering what was dear and beneficial to him (_priyahitam upapādayan_), approached the fray and took his stand (_samaram upetya vibhīṣaṇo &#x27;vatasthe_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पीतेन स्वर्णखचितेन । संपूर्णायतमुक्तेन संपूर्णमाकर्णपर्यन्तमायतेनाकृष्टेन ततो मुक्तेन ।
+
+विचरिष्यतो रथसंचारं करिष्यतः । तलशब्दानुनादिना तलं ज्याघातवारणं तस्य ज्याघट्टनजो यः शब्दस्तस्यानुनादो यस्यास्ति तेन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1968,6 +2095,11 @@ For them, who saw his capability in that battle, it looked wonderful. When he wa
 driving his horses, Lakshmana struck him with sharp arrows. When he was attending to his bow, he
 released arrows on horses.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हयेषु हयप्रेरणविषये व्यग्रहस्तं दृष्ट्वा । तत्समय इति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2072,6 +2204,19 @@ thunderbolts; would cleave); *mahaagiriin* = large mountains.
 Falling in exact spot, those arrows, hitting like fire, tore the demons into peices,
 as thunderbolts would cleave large mountains.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समरोद्धर्षं समरोत्साहं प्रजहौ त्यक्तवान्
+
+लक्ष्मणं भूमावस्थाप्य विभीषणसाहाय्यार्थं हनूमन्कदनं चक्रे ।  
+३२ ॥ उग्राव्यवस्था तत्तद्बाणैरयुध्यद्वानरराक्षसवधरूपा भवति । अभवदित्यर्थः । यत्तु अयमेनं निगृह्णाति स एनं वेत्यनिश्चयरूपा व्यवस्थेति व्याख्यानं तच्चिन्त्यम् । तस्या अव्यवस्थाया उग्रत्वस्य निरूपयितुमशक्यत्वात् । उग्रेति विशेषणवैयर्थ्याच्च ।  
+५० ॥ ते निहत्येति । ऋषभआदय इत्यर्थः ।  
+५३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्ड एकोननवतितमः सर्गः ।  
+१ ॥ विजयेन विजयप्राप्तिरूपेण हेतुना । अभिमुखतया युद्धार्थं प्रवृत्तावभूतामिति शेषः । गजवृषौ गजश्रेष्ठौ ।  
+२ ॥ निबर्हयन्तो मारयन्तः । भर्तारं स्वस्वभर्तारम् । संपतन्तः संगच्छमानाः ।  
+बाणशब्दोऽर्धर्चादिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2117,6 +2262,13 @@ as thunderbolts would cleave large mountains.
 
 Seeing Indrajit with a despondent face, the monkey-chiefs were very much dejected
 and then acclaimed Lakshmana.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संहितौ योजितौ ।
+
+बाणसंनिपाताज्जातस्तजः ।
 </details>
 </details>
 
@@ -2164,6 +2316,13 @@ and then acclaimed Lakshmana.
 Then, four monkey-leaders named Pramathi, Rabhasa, Sharabha and Gandhamadana,
 getting impatient, acted hastily.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्रीडितौ स्वस्वप्रयुक्तशरस्य मोघत्वदर्शनेन संजातव्रीडौ । यद्यपि रावणेरेव व्रीडा युक्ता, लक्ष्मणस्य तु तद्वाणनिवारणाय प्रयोक्तुः सार्थक्यसत्त्वेन व्रीडाभावः, तथापि तन्निराकरणपूर्वकं रिपुवधपर्यन्तव्यापारेणोपादानात्तदभावेन तस्यापि लज्जेति बोध्यम् । छत्रिन्यायेन द्विवचनप्रयोग इति कतकः । जातरुषौ रामाविशेषे विभीषणे बाणः प्रमुक्त इति लक्ष्मणस्य रोषः । लक्ष्मणस्तं परिहृतवानिति रावणे रोषः ।
+
+लोकं संक्षिपन्निव संहरन्निव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2207,6 +2366,11 @@ hayamukhyeShu = on his excellent horses.
 Those four mokeys, having a great might and terrible prowess, quickly bounced and
 descended on his ecellent horses.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+५० ॥ संनिपेततुः संघर्षं प्राप्तुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2246,6 +2410,11 @@ blood; *samavartata* = started flowing.
 
 Blood started flowing from the mouths of those horses pressed under the weight of
 those monkeys, as huge as mountains.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तपनीयनिभत्वे उपपत्तिः-रुधिरोक्षितमिति ।
 </details>
 </details>
 
@@ -2373,6 +2542,16 @@ attacked; saumitrim= Lakshmana; sharavarSheNa= with streams of arrows.
 <details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
 
 श्रीवाल्मीकि विरचित आर्षरामायण आदिकाव्यद युद्धकाण्डदल्लि ऎम्भत्तॊम्भत्तनॆय सर्ग पूर्णवायितु.॥89॥
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+६१ ॥ भैरवमभिरुतं यस्मिंस्तादृशे । भूतैः प्राणिभिः ।  
+६३ ॥ संनिहितैतदस्त्रेणैवायं वध्य इति निश्चित्यैन्द्रास्त्रं संदध इत्याह-अथेति । अत्र प्रत्यस्त्रं रावणेर्ब्रह्मशापवशान्न बुद्ध्यारूढम् । वस्तुतोऽस्य प्रत्यस्त्रं नास्त्येवेति कतकः ।  
+६४ ॥ अनुवृत्ताङ्गमानुपूर्व्यात्तनुत्ववद्वृत्तत्वगुणयुक्तमङ्गं यस्य । सुसंस्थितं शोभनसंस्थानम् । सुवर्णविकृतं स्वर्णभूषितम् ।  
+६५ ॥ दुरावारमस्त्रान्तरैर्वारयितुमशक्यम् । आशीविषत्वगुणकं यद्विषं महासर्पस्तत्प्रख्यं तत्सदृशम् । देवसङ्घैः समर्चितं पूजितं देवराजीयत्वादेव ।  
+६८ ॥ अर्थसाधनमात्मनः कार्यसिद्धिहेतुभूतमिदं वक्ष्यमाणवचनमस्त्राधिष्ठात्रीं देवतां प्रत्यब्रवीत् ।  
+व्यपास्तो विशेषधर्मैः, अतएव गतजीवितः ।
 </details>
 </details>
 

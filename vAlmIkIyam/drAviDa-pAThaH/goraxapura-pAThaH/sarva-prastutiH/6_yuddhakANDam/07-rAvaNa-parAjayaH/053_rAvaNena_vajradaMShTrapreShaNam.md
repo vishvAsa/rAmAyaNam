@@ -57,6 +57,11 @@ Incensed by the slaying of Dhūmrākṣa, Rāvaṇa dispatches the illusion-wiel
 
 Hearing that Dhūmrākṣa had been slain (_dhūmrākṣaṃ nihataṃ śrutvā_), Rāvaṇa, lord of the _rākṣasas_, was seized by mighty wrath (_krodhena mahatāviṣṭaḥ_), hissing like a serpent (_niḥśvasann urago yathā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ वज्रदंष्ट्रयुद्धं त्रिपञ्चाशे – धूम्राक्षमित्यादि ॥ आविष्टः अभूदिति शेषः ॥ १-२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -160,6 +165,11 @@ as also Sugreeva and his monkeys!"
 
 “Go, O hero (_vīra_), march forth surrounded by _rākṣasas_ (_rākṣasaiḥ parivāritaḥ_), and slay Rāma, son of Daśaratha, together with Sugrīva and the Vānaras!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गच्छ त्वं वीर निर्याहीति ॥ इतो गच्छ पुरान्निर्याहीत्यर्थः ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -190,6 +200,11 @@ as also Sugreeva and his monkeys!"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Saying “So be it!” (_tathety uktvā_), that lordly _rākṣasa_, a master of illusion (_māyāvī_), swiftly went forth accompanied by his forces and surrounded by numerous [commanders] (_bahubhiḥ parivāritaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बहुभिः बलाध्यक्षैरिति शेषः ॥ ४ ॥
 </details>
 </details>
 
@@ -241,6 +256,11 @@ himself was well-prepared.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Equipped with elephants, horses, mules, and camels (_nāgair aśvaiḥ kharair uṣṭraiḥ_), deeply composed (_susamāhitaḥ_), and richly adorned with many variegated pennants and banners (_patākādhvajacitraiś ca_),
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रथैरित्यस्य संयुक्त इत्यनेनान्वयः । समलंकृतः चन्दनकुसुमादिभिरलङ्कृतः । तनुत्राणि कवचतलत्रकण्ठत्रशिरस्त्राणानि । संरुध्य संबध्य धृत्वेत्यर्थः ॥ ५- ७ ॥
 </details>
 </details>
 
@@ -414,6 +434,11 @@ and sharp axes.
 
 **9:** as well as sabers, discus-quoits (_cakraiḥ_), maces, and whetted battle-axes (_paraśvadhaiḥ_), diverse foot-soldiers (_padātayaḥ_) marched forth with weapons in hand (_śastrapāṇayaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यष्टिभिरित्यादिसार्धश्लोकद्वयम् ॥ ८–९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -523,6 +548,13 @@ strength and mounted on elephants furious with rut, resembled moving mountains.
 
 Those [elephants], skilled in battle (_yuddhakuśalāḥ_), were mounted by [mahouts] holding lances and goads (_tomarāṅkuśapāṇibhiḥ_), while other [steeds] of mighty strength, endowed with auspicious marks (_lakṣaṇasaṃyuktāḥ_), were ridden by heroes.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गजा इति । अत्र निर्यान्तीत्यनुषज्यते । गजानेव विशिनष्टि-ते युद्धेत्यादिना । तोमराङ्कुशपाणिमिः यन्तृभिः । रूढाः आरूढा इत्यर्थः ॥ १० ॥
+
+अन्ये लक्षणसंयुक्ता इति ॥ अत्रापि गजा निर्यान्तीत्यनुषङ्गः ॥ ११-१३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -578,6 +610,11 @@ Angada is stationed.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Marching forth (_viprasthitam_), that entire _rākṣasa_ army shone like thundering clouds flashing with lightning (_meghā nardamānāḥ savidyutaḥ_) in the monsoon season (_prāvṛṭkāle_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विधनात् घनशून्यात् ॥ १४-१५ ॥
 </details>
 </details>
 
@@ -761,6 +798,11 @@ shored up courage and being fond of battle, set out for the combat.
 
 Even after beholding these portentous omens (_etān autpātikān dṛṣṭvā_), the fiery Vajradaṃṣṭra of mighty strength summoned up his fortitude (_dhairyam ālambya_) and marched forth eager for battle (_raṇotsukaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+औत्पातिकान् अशुभसूचकान् ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -813,6 +855,11 @@ shouts which echoed every quarter.
 
 Seeing them charging forth (_vidravataḥ_), the Vānaras of victorious bearing (_jitakāśinaḥ_) uttered tremendous roars (_praṇeduḥ sumahānādān_), filling the quarters with their clamor (_diśaḥ śabdena pūrayan_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूरयन् अपूरयंश्चेत्यर्थः । केचित्तु पूरयन् पूरयन्त इत्यर्थः, वचनव्यत्यय आर्ष इत्याहुः ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -858,6 +905,11 @@ cruel, of ferocious form and desirous of each other's destruction.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then a tumultuous melee (_tumulam_) broke out between the monkeys and the _rākṣasas_—dreadful, of terrifying aspect (_bhīmarūpāṇām_), and eager to slay one another (_anyonyavadhakāṅkṣiṇām_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तुमुलं रणसङ्कुलं । तुमुलं रणसङ्कुले इत्यमरः ॥ १८-२२ ॥
 </details>
 </details>
 
@@ -1142,6 +1194,11 @@ feet, fists, trees and knees. Some demons were crushed to powder with rocks.
 
 **24:** Terrifying the monkeys exceedingly with his arrows in battle (_bhṛśaṃ bāṇai raṇe vitrāsayan harīn_), Vajradaṃṣṭra ranged the field like Death noose in hand (_pāśahasta ivāntakaḥ_) at the dissolution of the worlds (_lokasaṃhāre_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्त्राणि संसृज्य सर्वाण्यस्त्राणि प्रयुज्य । तदनन्तरमस्त्राभावात् बाहुयुद्धमकुर्वतेत्यर्थः ॥ २३ – २५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1251,6 +1308,11 @@ the army of monkeys in that battle, with their increased anger.
 
 Doubly possessed by wrath (_krodhena dviguṇāviṣṭaḥ_), the bold son of Vālin [Aṅgada] (_dhṛṣṭo vālisutaḥ_) struck down all those _rākṣasas_ in battle, like the fire of universal dissolution (_saṃvartaka ivānalaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्त्रविदुषः अस्त्रविद्वांसः । प्रथमार्थे द्वितीया ॥ २६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1299,6 +1361,11 @@ demons in the battle, like a world-destroying fire.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Raising a tree (_vṛkṣam udyamya_), the valiant Aṅgada, his eyes copper-red with rage (_krodhatāmrākṣaḥ_), [crushed] all those _rākṣasa_ troops as a lion crushes petty beasts (_siṃhaḥ kṣudramṛgān iva_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निघ्नत इत्यादिश्लोकद्वयमेकान्वयम् ॥ संवर्तके प्रलयकाले । तान्राक्षसगणानित्यत्र निजघानेति विपरिणामः ॥ २७-३० ॥
 </details>
 </details>
 
@@ -1501,6 +1568,11 @@ horses, bodies of monkeys and demons with streams of blood flowing there.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 the earth shone in that battle like an autumnal night (_śāradīva yathā niśā_). And through Aṅgada&#x27;s impetuosity (_aṅgadasya ca vegena_), that great _rākṣasa_ army trembled there like a cloud shaken by the wind (_pavanenāmbudo yathā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शारदीव यथा निशेत्यत्र इव शब्दयथाशब्दावेकार्थकौ अपिचेतिवत् । इवशब्दः पादपूरण इत्येके ॥ ३१ – ३२ ॥
 </details>
 </details>
 

@@ -79,6 +79,16 @@ When Vedavatī had entered the sacrificial fire (_praviṣṭāyāṃ hutāśa�
 
 Then, arriving at the region of Uśīrabīja (_uśīrabījam āsādya_), Rāvaṇa beheld King Marutta (_maruttaṃ nṛpatim_) performing a sacrifice in the company of the gods (_yajantaṃ saha daivataiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उशीरबीजमिति देशनाम ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उशीरबीजमिति देशनाम ॥ २-८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -109,6 +119,11 @@ Then, arriving at the region of Uśīrabīja (_uśīrabījam āsādya_), Rāva�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 A brahmarṣi named Saṃvarta (_saṃvarto nāma brahmarṣiḥ_), the full brother of Bṛhaspati (_sākṣād bhrātā bṛhaspateḥ_) and knower of dharma (_dharmajñaḥ_), was officiating at the sacrifice (_yājayām āsa_), surrounded by all the hosts of gods (_sarvair devagaṇair vṛtaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवगणैर्वृतः । अपरोक्षतया हविर्भागार्थमवस्थितैरिति शेषः ।
 </details>
 </details>
 
@@ -209,6 +224,11 @@ _________________
 
 When the other gods too had departed in this same manner (_anyeṣv api gateṣv evaṃ deveṣu_), O slayer of foes (_ariniṣūdana_), Rāvaṇa entered the sacrifice (_prāviśad yajñam_) like an impure hound (_sārameya ivāśuciḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्येष्वपि देवेष्वेवंगतेषु । तिर्यग्योनिरूपं गतेष्वित्यर्थः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -279,6 +299,21 @@ Approaching that king, Rāvaṇa, overlord of the rākṣasas (_rāvaṇo rāk�
 
 Thereupon King Marutta said to him, “Who are you (_ko bhavān_)?” Letting out a derisive laugh (_apahāsaṃ tato muktvā_), Rāvaṇa then spoke these words:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यर्थः ।  
+३० ॥ व्ययः । ब्रह्मवरदानादिदानीं तव मरणाभावेन वृथा व्यय इत्यर्थः ।  
+३१ ॥ अयोन्रिजा भूत्वा धर्मिणो धर्मिष्ठस्य न्यायतः सुता भवेयम् ।  
+३२ ॥ अत्रापि पुष्पवर्षं रावणनाशनिश्चयजसंतोषात् ।  
+३३ ॥ सैषा । कृतरावणवधप्रतिज्ञा । वेदवत्येवेत्यर्थः । विष्णुस्त्वमिति । अनेन सीताया लक्ष्मीत्वं स्फुटमेवोक्तम् । तदुक्तं पराशरेण—ऽराघवत्वेऽभवत्सीता रुक्मिणी कृष्णजन्मनिऽ इति ।  
+३४ ॥ यथा वेदवत्या पूर्वं तदवतारे क्रोधहतो यः शत्रुः सोऽसौ शैलाभः पुनस्तयैव यथाप्रतिज्ञं त्वां पतिं प्राप्य पतिभूतस्य तवामानुषं वीर्यमुपाश्रयित्वोपाश्रित्य निहतः । अनेन सीतैव रावणवधे मुख्यं कारणम्, रामे तु हन्तृत्वमारोपितमिति सूचितम् ।  
+३५ ॥ भाविकल्पेष्वप्येवमेवावतारादिकल्पेन ऽकल्पो व्याख्याएयःऽ इति न्यायादित्याह—एवमिति । एषा महाभागा एवमेव मर्त्येषु भाविषु हलमुखोत्कृष्टे क्षेत्रे पुनःपुनरुत्पत्स्यते । उक्तप्रोजनायेति शेषः । उत्पत्तिरत्राविर्भावः । एतेन भगवतोऽपि तथावतारः सूचित एव ।  
+३६ ॥ सीताविर्भावो वैशाखे शुक्ललवमयामिति महासुन्दरीतन्त्रे उक्तम्--ऽवैशाखे शुक्लनवम्यामुत्पन्ना सावनिंसुता । सीतामुखात्सा संजाता पालिता जनकेन च ॥ रामपत्नी महाभागा सीता नामेति विश्रुता । तस्मिन्दिने रामभक्ताः श्रद्धाभक्तिसमन्विताः ॥ महोत्सवेपराः सर्वे वित्तशाठ्यविवर्जिताः । गीतवादित्रनृत्याद्यै रामभक्तिपरायणाः ॥ वैशखसितनवम्यां पुराणपठनं तथा । लक्ष्मीसूक्तं पठंस्तत्र याति रामं सनातनम् ॥ सौभाग्यं धनधान्यं च पुत्रसंततिविस्तृतम् । रामप्रसादाल्लभते मुच्यते सर्वपातकात् ॥ ऽ इति । उपसंहरति—एषेति । ऽआसीत्कृते युगेऽ इत्यनन्तरं त्रेतायुगमिति । जनकस्योत्पन्ना । न्यायतः पुत्रित्वेनोत्पन्नेत्यर्थः ।  
+३७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे सप्तदशः सर्गः ।  
+१७ ॥ प्रविष्टायामिति ।  
+मुक्त्वा कृत्वा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -309,6 +344,16 @@ Thereupon King Marutta said to him, “Who are you (_ko bhavān_)?” Letting ou
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “I am delighted with your unawed indifference, O lord of earth (_akutūhala-bhāvena prīto ’smi tava pārthiva_), that you do not recognize me—Rāvaṇa, the younger brother of the Giver of Wealth (_dhanadasyānujaṃ ... rāvaṇam_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अकुतूहलभावेन मां दृष्ट्वाप्यविस्मयनिर्भयानादरभावेन यो नावगच्छसि तस्य तव प्रीतोऽस्मि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अकुतूहुलभावेनमां दृष्ट्वाऽप्यविस्मय- निर्भयानादरभावेनेत्यर्थः । यो नावगच्छसि तस्य तवेत्यन्वयः ॥ ९-१२ ॥
 </details>
 </details>
 
@@ -341,6 +386,11 @@ Thereupon King Marutta said to him, “Who are you (_ko bhavān_)?” Letting ou
 
 “Who else exists across the three worlds (_triṣu lokeṣu ko ’nyo ’sti_) who does not know my might (_yo na jānāti me balam_), by whom my brother was conquered and this aerial car carried off (_bhrātaraṃ yena nirjitya vimānam idam āhṛtam_)?” Then that king Marutta addressed Rāvaṇa thus:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कोऽन्योऽस्ति न कोऽपि । सर्वेऽपि जानन्तीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -372,6 +422,11 @@ Thereupon King Marutta said to him, “Who are you (_ko bhavān_)?” Letting ou
 
 “Blessed indeed are you (_dhanyaḥ khalu bhavān_), by whom an elder brother was conquered in battle (_yena jyeṣṭho bhrātā raṇe jitaḥ_)! No one as praiseworthy as you (_na tvayā sadṛśaḥ ślādhyaḥ_) exists in all the three worlds!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ मरुत्तो व्याजस्तुत्याह—धन्य इति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -402,6 +457,11 @@ Thereupon King Marutta said to him, “Who are you (_ko bhavān_)?” Letting ou
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “No deed bound up with unrighteousness is praiseworthy (_nādharma-sahitaṃ ślādhyam_) or esteemed throughout the world (_tal lokaṃ pratisaṃhitam_); having committed an act of sheer wickedness (_karma daurātmyakaṃ kṛtvā_), you boast of conquering your own brother (_ślāghyase bhrātṛ-nirjayāt_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्राक् पूर्वं । त्वं केवलं धर्मं दोषहीनं धर्मं चरित्वा किमपि वरं लब्धवानिति श्रुतपूर्वं । इदानीं यादृशं भ्रातृविजयरूपमधर्मं भाषसे तन्न श्रुतपूर्वमित्यर्थः ॥ १३-१४ ॥
 </details>
 </details>
 
@@ -475,6 +535,18 @@ Taunting Rāvaṇa for his unheard-of shamelessness, Marutta seizes his bow to s
 
 “Stand fast now—you shall not depart alive from me, O evil-minded wretch (_na me jīvan pratiyāsyasi durmate_)! This very day I shall dispatch you with keen shafts (_niśitair bāṇaiḥ_) to the abode of Yama (_preṣayāmi yamakṣayam_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मार्गमावृणोत् । रणायागतस्य रावणस्येति भावः ।
+
+महार्षभिः संवर्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मार्गमावृणोत् । निर्यातस्येति शेषः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -505,6 +577,11 @@ Taunting Rāvaṇa for his unheard-of shamelessness, Marutta seizes his bow to s
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon, seizing his bow and arrows (_śarāsanaṃ gṛhya sāyakāṃś ca_), that lord of men (_narādhipaḥ_) sallied forth in wrath for combat (_raṇāya niryayau kruddhaḥ_), when Saṃvarta blocked the path (_saṃvarto mārgam āvṛṇot_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महानृषिः । तत्पुरोहित इत्यर्थः ॥ १६-२१ ॥
 </details>
 </details>
 
@@ -539,6 +616,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 That great sage spoke with affection (_sneha-saṃyuktam_) to Marutta: “If my word is to be heeded (_śrotavyaṃ yadi mad-vākyam_), combat is not fitting for you (_samprahāro na te kṣamaḥ_); this sacrificial session of Maheśvara (_māheśvaram idaṃ satram_), left unfinished, would burn your entire lineage (_asamāptaṃ kulaṃ dahet_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+माहेश्वरं तद्दैवल्यम् । सत्रं यागः ।
 </details>
 </details>
 
@@ -685,6 +767,11 @@ _____________
 
 Concluding the sarga, the deities depart for their celestial realm after rewarding their animal hosts at Marutta’s sacrificial festival. Strikingly, both **Rāma Varmā** and **Govindarāja** (_Bhūṣaṇa_) take सह राज्ञा स्वभवनं गताः literally as escorting King Marutta himself to heaven (मरुत्तेन सह स्वर्गमित्यर्थः)—a fitting vindication of the monarch who set sacrificial _dharma_ above injured martial pride. **Śivasahāya** construes the Parimal/CE locative निवृत्ते with यज्ञोत्सवे: ‘when the sacrificial festival had concluded, the gods returned with the king to heaven.’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मखमुखो मखसमाप्त्युन्मुखः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -755,6 +842,11 @@ Thereupon, deeming him vanquished (_taṃ nirjitaṃ matvā_), Śuka loudly proc
 
 Having devoured the great sages assembled there (_tān bhakṣayitvā tatrasthān maharṣīn_) who had come to the sacrifice (_yajñam āgatān_), and sated to the full with their blood (_vitṛpto rudhirais teṣām_), Rāvaṇa set forth once more across the earth (_punaḥ samprayayau mahīm_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वितृप्तो विशेषेण तृप्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -785,6 +877,16 @@ Having devoured the great sages assembled there (_tān bhakṣayitvā tatrasthā
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 When Rāvaṇa had departed (_rāvaṇe tu gate_), the gods—the sky-dwellers led by Indra (_devāḥ sendrāś caiva divaukasaḥ_)—then resumed their own proper forms (_svāṃ yonim āsādya_) and addressed those creatures (_tāni sattvāni cābruvan_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वां योनिं स्वस्वप्रकृतिमासाद्य तानि सत्त्वानि प्राक्कार्यवशगृहीतभूतिजातीयप्राणिनः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वां योनिं स्वस्वप्रकृतिमासाद्य । तानि सत्त्वानि । प्राक्कार्यवशगृहीतमूर्तिसजातीय -प्राणिनइत्यर्थः ॥ २२-२३ ॥
 </details>
 </details>
 
@@ -856,6 +958,16 @@ _________________
 
 **24:** Formerly, O lord of men (_narādhipa_), the tail-feathers of peacocks were simply dark blue (_nīlāḥ kila purā barhā mayūrāṇām_); upon receiving that boon from the sovereign of the gods (_surādhipād varaṃ prāpya_), all of them became truly splendid-plumed (_gatāḥ sarve ’pi barhiṇaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रीतिलक्षणं मत्प्रीतिचिह्नम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रीतिलक्षणां मत्प्रीतिचिह्नभूताम् ॥ २४ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -895,6 +1007,11 @@ Dharmarāja blesses the crow with immunity from disease and spontaneous death an
 
 Dharmarāja then spoke, O Rāma, to the crow perched upon the eastern sacrificial pavilion (_prāgvaṃśe vāyasaṃ sthitam_): “O bird, I am greatly pleased with you (_pakṣiṃs tavāsmi suprītaḥ_)—hear now the word of one who is pleased (_prītasya vacanaṃ śṛṇu_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नीलाः किलेति । नेत्ररहिताः केवलं नीला इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -928,6 +1045,11 @@ Dharmarāja then spoke, O Rāma, to the crow perched upon the eastern sacrificia
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Those manifold diseases by which other living creatures are afflicted by me (_yathānye vividhai rogaiḥ pīḍyante prāṇino mayā_)—they shall never prevail over you (_te na te prabhaviṣyanti_) while I am pleased, of that there is no doubt (_mayi prīte na saṃśayaḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्राग्वंशे प्राग्घविर्गेहे ।
 </details>
 </details>
 
@@ -963,6 +1085,11 @@ _________________
 
 “You shall have no fear from death (_mṛtyutas te bhayaṃ nāsti_) by my boon, O sky-ranger (_varān mama vihaṅgama_); so long as men do not slay you (_yāvat tvāṃ na vadhiṣyanti narāḥ_), so long shall you live (_tāvad bhaviṣyasi_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते रोगास्ते तव मयि प्रीते सति न प्रहविष्यन्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -996,6 +1123,12 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And these mortals abiding in my realm (_ete mad-viṣayasthā vai mānavāḥ_), tormented by hunger and dread (_kṣud-bhayārditāḥ_)—when you have eaten (_tvayi bhukte tu_), they together with their kinsmen shall become completely satisfied (_tṛptās te bhaviṣyanti sabāndhavāḥ_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+११ ॥ ऽलोकेषु विद्यतेऽ इत्युत्तरम् ऽनाधर्मसहितं श्लाघ्यं न लोकप्रतिसंहितम् । कर्म दौरात्म्यकं कृत्वा श्लाघसे भ्रातृनिर्जयात् ॥ ऽ इत्येकः श्लोकः प्रक्षिप्तः । उक्तार्थत्वादिति कतकः । कं त्वमिति । केवलं पूज्यपूजारहितं कं धर्मं प्राक्चरित्वा वरं लब्धवानसि । तथाविधोऽपि कश्चिद्धर्म इति चेन्न श्रुतपूर्व इत्याह—श्रुतेति । यादृशं भाषसे ज्येष्ठपीडारूपं समाचारम् ।  
+२५ ॥ मृत्योरशक्यपरिहारत्वादाह—यावदिति ।
 </details>
 </details>
 

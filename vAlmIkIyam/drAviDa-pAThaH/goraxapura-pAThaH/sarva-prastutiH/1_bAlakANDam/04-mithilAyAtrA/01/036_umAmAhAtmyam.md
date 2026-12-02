@@ -46,6 +46,13 @@ Asked by Rāma and Lakṣmaṇa how Gaṅgā sanctifies the three worlds, Viśv�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+When the ascetic had spoken thus, both the heroes, Rāma and Lakṣmaṇa, saluting that first of anchorites, said,
+
+O Brāhmaṇa, you have delivered this noble narration fraught with morality.
+</details>
+
 <details><summary>मूलम्</summary>
 
 उक्तवाक्ये मुनौ तस्मिन्नुभौ राघवलक्ष्मणौ ।  
@@ -102,6 +109,24 @@ When that sage had finished speaking (_uktavākye munau tasmin_), both heroic br
 
 **Govindarāja (_Bhūṣaṇa_)** notes that _ubhau_ in v. 1 shows that Rāma’s question in Sarga 35 also represented Lakṣmaṇa. Having heard Gaṅgā’s ascent to the firmament and heaven, the brothers now ask for her full history across both the divine and mortal worlds (_divyaloke mānuṣaloke ca sambhavam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+"भगवन् श्रोतुमिच्छामि गङ्गां त्रिपथगां नदीम्" इति  
+गङ्गायास्त्रिपथगात्वप्रकारे पृष्टे अन्तरिक्षस्वर्गगमनयोः  
+प्रत्युक्तत्वात्तत्र तृतीयपथगमनं कथमित्याशयेन पुनः पृच्छन्तं श्रीरामं  
+प्रत्याह षट्त्रिंशे--उक्तवाक्य इत्यादि । मुनौ उक्तवाक्ये उक्तोत्तरे सति  
+। अत्रोभावित्युक्तेः पूर्वसर्गे रामपदं लक्ष्मणस्याप्युपलक्षणं वेदितव्यम्  
+। कथां पूर्वोक्ताम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सामान्यतो गङ्गाकथाश्रवणानन्तरं विशेषं जिज्ञासोः रामस्य प्रश्नं  
+पुनर्वर्णयन्नाह उक्तेति । तस्मिन् प्रसिद्धे मुनौ उक्तवाक्ये सति वीरौ  
+अतिपराक्रमविशिष्टौ उभौ राघवलक्ष्मणौ कथां हिमवत्कन्यावृत्तान्तमभिनन्द्य  
+प्रशस्य मुनिपुङ्गवं विश्वामित्रमूचतुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -112,6 +137,11 @@ When that sage had finished speaking (_uktavākye munau tasmin_), both heroic br
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Now it behoves you to speak about the elder daughter of the mountain-king. You are extensively conversant with everything relative to men or gods.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -162,6 +192,45 @@ When that sage had finished speaking (_uktavākye munau tasmin_), both heroic br
 
 “O Brāhmaṇa, this supreme narrative fraught with _dharma_ (_dharmayuktam idaṃ paramam_) has been recounted by you! Since you know all things in full detail (_vistarajño ’si_), pray recount at length the divine and human origin and deeds (_divyamānuṣasambhavam vistaram_) of the eldest daughter of the lord of mountains (_duhituḥ śailarājasya jyeṣṭhāyāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वक्तुमर्हसीत्यस्य विस्तरमित्यनेनान्वयः । दिव्यमानुषसंभवं दिव्यलोकनिबन्धनं च ।
+
+शुश्रूषितं विस्तरमाह-त्रीनित्यादि । भूर्भुवःस्वर्मार्गानित्यर्थः । प्लावयेद्व्याप्नुयात् । इत्येको विस्तरः । द्वितीयमाह-कथमिति । त्रिपथगेति प्रसिद्धिः किं निबन्धनेति द्वितीयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धर्मेति अर्द्धत्रयम् । धर्मयुक्तम्, धर्मफलकश्रवणमित्यर्थः । इदं वृत्तं  
+ज्येष्ठाया दुहितुः वृत्तं त्वया कथितम् । तस्या दिव्यमानुषसम्भवं  
+दिव्यलोके मानुषलोके च सम्भवं विस्तरं वक्तुमर्हसि
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+धर्मयुक्तमिति । शैलराजस्य ज्येष्ठाया दुहितुरिदं कथितमित्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह धर्मेति । ब्रह्मन् हे मुने धर्मयुक्तं धर्मनिष्पादकमत एव  
+परममतिश्रेष्ठमिदं शैलसुताचरितं त्वया कथितम् । शैलराजस्य ज्येष्ठायाः  
+पूर्वजायाः दुहितुः कन्याया दिव्यमानुषसम्भवं
+
+दिव्यलोकमानुषलोकसम्बन्धिं विस्तरं विस्तारसहितं यतो विस्तरज्ञो ऽसि  
+अतस्त्वं वक्तुमर्हसि सार्धश्लोक एकान्वयी । सम्भवशब्दः  
+सम्पूर्वकप्राप्त्यर्थकभूधातुप्रकृतिकाबन्तः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं गङ्गोमयोरुत्पत्त्यादिके संक्षेपत उक्ते पुनस्तद्विषयकविस्तारप्रश्ने तत्प्रतिपादनं--उक्तवाक्य इत्यादि । तस्मिन्नित । उपरत इति शेषः
+
+विस्तरं, विस्तरज्ञो ऽसि, दिव्यमानुषसम्भवम् ।
+
+शैलराजस्य ज्येष्ठाया दुहितुर्दिव्यमानुषसम्भवंद्युलोकनिबन्धनं मानुषलोकनिबन्धनं च विस्तरं वक्तुमर्हसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -171,6 +240,13 @@ When that sage had finished speaking (_uktavākye munau tasmin_), both heroic br
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Why is it that purifier of the worlds lave three directions? And why is that foremost of streams, Gaṅgā, famous as wending in three ways
+
+And, O you cognizant of morality, what are her performances in the three worlds?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -230,6 +306,44 @@ When that sage had finished speaking (_uktavākye munau tasmin_), both heroic br
 
 **Rāma Varmā (_Tilaka_)** and **Govindarāja** distinguish three nested inquiries: (1) by what cause did Gaṅgā flood the three paths of earth, atmosphere, and heaven (_bhūr-bhuvaḥ-svarmārgān_)? (2) how did she acquire the title _Tripathagā_? and (3) with what sacred deeds (_karmabhiḥ kaiḥ_) is she celebrated across the three worlds?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वर्तमानापदेशेन । स्वेच्छामात्रेण प्रवाहादिवायुमार्गमनशीलाम् ।  
+१७ ॥ त्रिलोकार्थं तारकतो भीतत्रिलोकरक्षकपुत्रोत्पत्त्यर्थम् । अगच्छन्ब्रह्मलोकम् । ऽतत्र ब्रह्मशापवशाज्जलरूपताप्राप्तिरितिऽ इत्यादिवामनपुराणोक्तदिशामध्ये ऊह्यम् । वामनपुराणवृत्तान्तस्य प्रायेणात्र प्रत्यभिज्ञानात् । एवं हि तत्रारूख्यायिका--उमा ज्येष्ठा कुटिलानाम हिमवत्कन्या देवैः शिववीर्यधारणाय हिमवन्तं प्रार्थिता । तेन दत्तया तया सह देवा ब्रह्मलोकं गत्वा ब्रह्मणे निवेदितवन्तः । ब्रह्मणा च ऽअसमर्थेयं तद्धारणेऽ इत्युक्ता ऽअवश्यं धारयामिऽ इति कथितवाक्यावज्ञानेन ब्रह्मणा ऽजलरूपा भवऽ इति शप्ता । तत्रैव ब्रह्माण्डोर्ध्वकटाहो जलरूपेण लग्ना स्थिता । तस्यामेवाग्निना शिववीर्यं क्षिप्तमिति । ऽविष्ण्वङ्घ्रिणा प्रसरता कटाहे भेदितेऽम्बरात् । कुटिला विष्णुपादान्तात्पपाताकुलिता ततः ॥ तस्माद्विष्णुपदी ख्याताऽ इति वामनपुराणोक्तेरेव ब्रह्माण्डोर्ध्वकटाहे लग्नेति ज्ञायते । पतनसमये च ब्रह्माण्डबाह्यजलेन सहैव पतितं तज्जलं ब्रह्मणा कमण्डलुधृतं बाह्यजलं च शिवानन्दबाष्पजातं नारायणात्मकमिति कामिकासंहितादौ स्पष्टम् । ततो भगवता पदारोपणे तेनैव कमण्डलुजलेन तत्पादप्रक्षालनं कृत्वा तज्जलं कमण्डलावेव क्षिप्तम् । शंकरसंहितोक्तरीत्या गौरीविवाहोत्तरं लीलया गौर्या पाणिभ्यां शिवनयनाच्छादने कृते शिवेन ललाटनेत्रं प्रकाशितम् । ततो भयाद्गौरी पाणिश्वेदजलं स्रुतं तदपि ब्रह्मणा कमण्डलौ स्थापितमित्यप्यत्रोह्यम् । गौरीविवाहकथनेन सूचितं च । भगीरथप्रार्थनया च ब्रह्मरूपः सर्वपवित्रजलसमूहस्तस्मै दत्तः । सर्वमुक्तजलमुपक्रम्य पुराणेषु भगीरथसंबन्धश्रवणात् । विस्तरस्त्वस्मत्कृतगङ्गामाहात्म्यप्रकाशे द्रष्टव्यः ।  
+१८ ॥ कन्या अवृतपतिः । अग्रे शिववीर्यस्खलनादि वक्तुं चैतद्वर्णनम् । उग्रं सुव्रतं पर्णभोजनस्यापि त्यागसंकल्परूपम् । तपः शिवध्यानरूपम् ।  
+२१ ॥ यथा त्रिपथगामिनी गङ्गा । तथा प्रतिपादयामीति शेषः । तदेव विवृणोति-खमित्यादि । प्रथमं खं गताकाशमार्गं गता । पश्चात्सुरलोकं समारूढाभवत् । जलवाहिनी तत्स्वभावा जाता । विपापा सकलपापहन्त्री ।  
+२२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे पञ्चत्रिंशः सर्गः ।  
+३५ ॥ उक्तवाक्ये इति । उपरते इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्रीनिति । त्रीन् पथः भूर्भुवःस्वर्मार्गान् । केन हेतुना प्लावयेत्  
+प्लुता । भावयेदित्यपि पाठः । लकारव्यत्ययः । इतरयोः पूर्वसर्ग  
+एवोक्तत्वात्केन हेतुना तृतीयपथं गतेति द्वितीयप्रश्नार्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्रीन् पथ इत्यादिना पृष्टस्यैव पुनः प्रश्नो गङ्गाकथाश्रवणकुतूहलातिशयादिति द्रष्टव्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रश्नस्य विशेषाकारमाह त्रीनिति । लोकपावनी गङ्गा त्रीन् पथः केन हेतुना  
+प्लावयेत् अप्लावयत्
+
+कथमिति । हे धर्मज्ञ त्रिपथगा गङ्गा त्रिषु लोकेषु सरिदुत्तमा कथं विश्रुता  
+ख्याता कैः कर्मभिः समन्विता युक्ता आसीदिति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+को युष्मच्छुश्रूषितो विस्तर इत्यतः--त्रीनित्यादि । त्रीन् पथः--भूर्भुवस्स्वर्मार्गान् केन हेतुना प्लावयेत् ? इत्येतद्विषयक एकः शुश्रूषितविस्तरः द्वितीयस्त्रिपथगेति प्रसिद्धिः किं निबन्धना, त्रिलोक्यां गङ्गायाः कर्म चरितं च कीदृशमित्येतद्विषयकश्च विस्तरश्शुश्रूषित इत्यर्थः
+
+कथमिति प्रश्नस्याग्रिमसर्गैरुत्तरं भविष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -240,6 +354,11 @@ When that sage had finished speaking (_uktavākye munau tasmin_), both heroic br
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereat Viśvāmitra having asceticism for this wealth, began to relate to Kākutstha that history in detail in the midst of the ascetics.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -279,6 +398,36 @@ When Kakutstha-s have enquired that way, the ascetically-wealthy sage
 
 “O knower of _dharma_, with what sacred deeds is she endowed across the three worlds (_triṣu lokeṣu karmabhiḥ kaiḥ samanvitā_)?” As Kākutstha spoke thus, Viśvāmitra, rich in asceticism,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निखिलेन कार्त्स्न्येन । विस्तरेणेति यावत् । उद्वाहो विवाहः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रथमप्रश्नोत्तरमाहेत्याह--तथेति । काकुत्स्थ इति लक्ष्मणस्याप्युपलक्षणम्  
+। निखिलेन विस्तरेण । सर्वां दिव्यसम्भवां मानुषसम्भवां च
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कर्मभिः व्यापारविशेषैः
+
+तथेति । निखिलेन विस्तरेण
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तथेति । काकुत्स्थे रामे तथा तेन प्रकारेण ब्रुवति पृच्छति सति तपोधनो  
+विश्वामित्रः निखिलेन कार्त्स्न्येण विस्तरेणेत्यर्थः सर्वां कथां ऋषिमध्ये  
+न्यवेदयत् अवर्णयत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+निखिलेनकार्त्स्न्येनविस्तरेणेति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -288,6 +437,11 @@ When Kakutstha-s have enquired that way, the ascetically-wealthy sage
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+In days of yore, O Rāma, the blue-throated one of mighty asceticism, having entered into matrimony, commenced upon knowing the goddess.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -337,6 +491,20 @@ recounted the entire narrative in full detail (_nikhilena kathāṃ sarvām_) in
 
 Why does Viśvāmitra begin with Śiva’s marriage to Umā? **Tilaka** and **Govindarāja** explain that Gaṅgā’s glory is first revealed in bearing Rudra’s fiery seed (_vakṣyamāṇagaṅgāvaibhavakathanopayogitvena_). **Govindarāja** notes that _kṛtodvāhaḥ_ underscores lawful wedlock before conjugal union (_maithunāya_), while **Śiromaṇi** glosses _śitikaṇṭhaḥ_ as dark-throated and _dhīmataḥ_ as firm in fortitude throughout a hundred celestial years of sport.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निखिलेनेत्युक्तं गाङ्गेयसम्भवमाह--पुरेति । कृतोद्वाह इति  
+परपरिग्रहव्यावृत्तिः । दृष्ट्वा स्पृहया महातपोनिष्ठत्वे ऽपि कामबाणवशात्  
+तस्यामभिलाषेण । मैथुनाय मिथुनकर्म कर्तुं उपचक्रमे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वर्णनमेवाह पुरेत्यादिभिः । हे राम कृतोद्वाहः महातपाः अतिविचारशीलः  
+शितिकण्ठो महादेवः स्पृहया मैथुनेच्छया देवीं दृष्ट्वैव मैथुनाय मैथुनं  
+कर्तुमुपचक्रमे प्रारेभे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -346,6 +514,13 @@ Why does Viśvāmitra begin with Śiva’s marriage to Umā? **Tilaka** and **Go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And as that intelligent blue-throated god, Mahādeva, was thus engaged in sport, a divine hundred years passed away.
+
+And yet, O Rāma, chastiser of foes, no son was born of her.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -401,6 +576,39 @@ The hundred divine years are said to be 36,000 mortal years and this
 
 “beheld the Goddess and entered upon conjugal union (_maithunāyopacakrame_); and as that wise Great God, the blue-throated Lord, sported with her (_tasya saṃkrīḍamānasya_), a hundred divine years passed away (_divyaṃ varṣaśataṃ gatam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गतम् । क्रीडयेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शितिकण्ठस्य देवस्य दिव्यं वर्षशतं गतम् ।
+
+\[तस्य सङ्क्रीडमानस्य महादेवस्य धीमतः ।
+
+एवं मन्मथयुद्धे तु तयोर्नासीत्पराजयः ॥ \]
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शितिकण्ठस्येति । देवस्य क्रीडतः । भावलक्षणे षष्ठी । दिव्यम् अमानुषम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । शितिः कृष्णत्वं कण्ठे यस्य देवस्य दीप्तिमतः धीमतः  
+परमधैर्यविशिष्टस्य तस्य सर्वलोकप्रसिद्धस्य सङ्क्रीडमानस्य महादेवस्य  
+दिव्यं वर्षशतं गतं व्यतीतम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शितिकण्ठस्य देवस्य दिव्यं वर्षशतं गतम् ।
+
+कृतोद्वाहःकृतोमापरिणयः । देवीं दृष्ट्वा तया सह मैथुनायेति योजना । गतमिति । क्रीडयेति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -418,6 +626,11 @@ Dreading that no creature could endure a child born of Śiva and Umā after a ce
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereat all the gods with the Grand-sire at their head became exceedingly anxious.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -475,6 +688,36 @@ Dreading that no creature could endure a child born of Śiva and Umā after a ce
 
 **Rāma Varmā (_Tilaka_)** addresses the seeming paradox that the gods, having themselves arranged Śiva and Umā’s marriage to obtain a war-leader, now strive (_samudyuktāḥ_) to halt their union: after a hundred divine years without seminal emission (_tanayaprāpakaretovisargaḥ_, **Govindarāja**), the accumulated potency would produce an offspring so overwhelming that no world could endure him (_kas tat pratisahiṣyate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समुद्युक्ताः सेनानीप्राप्त्यर्थं परमयत्नेन रुद्रोमयोः संयोजनं कृत्वापि तस्यां रौद्रतेजसो मोचनं वारयितुं समुद्युक्ता बभूवुरित्यर्थः । ऽसमुद्विग्नाःऽ इति पाठस्तु सुगम एव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । पितामहपुरोगमाः देवाः समुद्विग्ना भीताः । पाठान्तरेसमुद्युक्ताः  
+उद्योगं चक्रुः । किमर्थम् ? इह पार्वत्यां यद्भूतं पुत्रः उत्पद्यते  
+उत्पत्स्यते । वर्तमानसामीप्ये वर्तमानवत्प्रयोगः । तत् कः प्रतिसहिष्यत  
+इति विचार्य तन्निवर्त्तनाय समुद्युक्ता इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+न चेति । हे राम परन्तप तस्यां देव्यां तनयः चकारेण तनयापि नासीत् ततः  
+दिव्यवर्षशतक्रीडयापि तनयाभावानन्तरमभूतं दिव्यवर्षशते ऽपि अप्रादुर्भूतं  
+तेजो यदि उत्पद्यते तर्हि तत्तेजः कः प्रसहिष्यते इति विचाररूपहेतोः  
+पितामहपुरोगमाः देवाः समुद्युक्ताः उद्योगं चक्रुः हशब्द इत्यर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+न चापि तनयो राम तस्यामासीत् परंतप
+
+तनय इति । रुद्रपुत्राय उमासंयोजनपरमयत्नपूर्वं प्रार्थितप्रादुर्भावस्वसेनासेनानीचिकीर्षितो रुद्रतेजोमयस्त्वसह्यः पुत्र इत्यर्थः
+
+तत इत्यादि । समुद्युक्ता इति । वर्षशतक्रीडा वशान्मुमुक्षाकाले रौद्रतेजसो मोचनं वारयितुं समुद्युक्ता बभूवुरित्यर्थः । एवं व्याख्यानं तु ऽयस्मान्निवारिता चैव संगतिः पुत्रकाम्ययाऽ इति ईश्वरीवचनात् वक्ष्यमाणात्स्पष्टम् । कथं रुद्रपुत्राय उमासंयोजनादियत्नं कुर्वद्भिः रुद्रतेजोमोचननिवारणोद्योगः ? इत्यत्रोच्यतेतदित्यादि । इहअस्यामुमायां अतः परमपि कियत्कालक्रीडानन्तरमीश्वरेच्छया विमुक्तं रौद्रतेजो ऽस्यां भूतंगर्भत्वेन सम्भूतंसिद्धं, पश्चाद्यथोचितकालानन्तरं यदि लोकवदेव पुत्ररूपं उत्पद्येत कस्तत्प्रतिसहिष्यते ? न को ऽपि देवो ऽन्यो वा तत्पुरस्तात् स्थातुं, अन्ततो निरीक्षितुमपि शक्नोति । यतो रुद्रकोपजस्वेदबिन्दुमात्रजो रुद्रकुमारो वीरभद्रो ऽशेषदेवैरपि दुस्सहो दुर्निरीक्ष्यश्चेत्यनुभवसिद्धम् । अतो माभूदस्माकमौरसरुद्रकुमारोत्पत्तिरिति निश्चित्य देव्यां तेजस्त्यागं निवारयितुं उद्युक्ता इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -484,6 +727,11 @@ Dreading that no creature could endure a child born of Śiva and Umā after a ce
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Who will be able to bear the offspring of this union? And thereupon the celestials repairing to Mahādeva, thus addressed him, saluting low,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -506,6 +754,16 @@ Dreading that no creature could endure a child born of Śiva and Umā after a ce
 
 reflecting: ‘If a being is born here (_yad ihotpadyate bhūtam_), who will be able to withstand it (_kas tat pratisahiṣyati_)?’ Approaching and bowing low in prostration (_abhigamya praṇipatya_), all the gods spoke these words:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुत्रार्थं संयोजनोद्योगवतां तन्निवारणोद्योगोऽनुचितस्तत्राह-यदिहेति । इहोमायाम् । उत्पद्यत उत्पत्स्यते । अब्रुवन् । इति विचार्येत्यादि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । इह पार्वत्याम् । यद्भूतमुत्पद्यते कस्तत्प्रतिसहिष्यत इति भयोद्विग्नाः भयेन भीत्या उद्विग्नाः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -515,6 +773,11 @@ reflecting: ‘If a being is born here (_yad ihotpadyate bhūtam_), who will be 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O god of gods! O mighty deity! ever engaged in the welfare of all, it behove you to be propitious at the humble salutations of the celestials.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -567,6 +830,27 @@ This prolonged act of copulation is an act of yoga called *mahaa-
 
 “‘O God of gods, O Mahādeva, ever devoted to the welfare of this world (_lokasyāsya hite rata_)! Moved by the prostration of the gods (_surāṇāṃ praṇipātena_), pray grant us your grace (_prasādaṃ kartum arhasi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रसादविषयमाह-न लोका इति । भूरादिलोकाः । तत्स्थप्रजाश्चेत्यर्थः । ब्राह्मेण तपसा । ब्रह्मानन्यता लक्षणेन तपसेत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदुद्योगमेवाह अभिगम्येति । सर्वे सुराः अभिगम्य महादेवसम्मुखं प्राप्य  
+प्रणिपत्य नमस्कृत्य इदं वचनमब्रुवन् । तद्वचनमेवाह हे देवदेव  
+सर्वदेवनियन्तः । अत एव महादेव यतस्त्वमस्य लोकस्य हिते रतः अतः सुराणां  
+प्रणिपातेन सुरकर्तृकप्रणामेन प्रसादं सुरविषयकप्रसन्नतां कर्तुं  
+निष्पादयितुमर्हसि योग्यो ऽसि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं निश्चित्य तदमोकस्य चाचिन्त्यशक्तिवैभवभगवदेकसाध्यत्वात्तमेव तत्र परमं शरणं जग्मुरित्युच्यतेअभिगम्येति
+
+प्रणिपातःअनन्यगतिकतया तत्पादमूलपतनम्, तेन अस्माकं प्रसादं कर्तुमर्हसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -576,6 +860,13 @@ This prolonged act of copulation is an act of yoga called *mahaa-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The worlds, O foremost of celestials, are incapable of bearing your energy. Therefore, for the welfare of the three worlds, do you, being furnished with Brahmā asceticism, in company with the goddess practise austerities, and rein in your energy by your native indomitableness.
+
+Do you preserve these worlds; for it become you not to destroy all.’
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -605,6 +896,25 @@ This prolonged act of copulation is an act of yoga called *mahaa-
 **36.10 (brāhmeṇa tapasā yuktaḥ)**
 
 The gods entreat Mahādeva to desist from amorous sport and practice Vedic yoga with Umā as his spiritual consort (**Govindarāja**: _brāhmeṇa vedāvagatena tapasā yogena yuktaḥ san tadaṅgatayā devyā saha tapaś cara_; **Tilaka**: _brahmānanyatālakṣaṇena tapasā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नेति । तेजः तेजस्समुद्भूतं पुत्रं न धारयिष्यन्ति न सहिष्यन्ते, अतो  
+ब्राह्मेण वेदावगतेन तपसा योगेन युक्तः सन्, तदङ्गतया देव्या सह तपश्चर । न  
+तेजः पार्वत्यां मोक्तुमर्हसीति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । हे सुरोत्तम तव तेजः त्वत्तेजोजनितसुतं लोका न धारयिष्यन्ति  
+धारयितुं समर्था न भविष्यन्ति अतः ब्राह्मेण वेदबोधितेन तपसा युक्तस्त्वं  
+देव्यासह तपश्चर कुरु क्रीडातो निवर्तस्वेति भावः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+किं विषयकः प्रसाद इत्यतः--न लोका इत्यादि । भूरादिलोकान्तर्लौकिकसकलप्रजाश्चेत्यर्थः । न धारयिष्यन्तिअनन्तकोटिवीरभद्रतुल्यं स्मृत्वा च हृदयविदारकं मनस्यपि धर्तुमपि न शक्नुयुः । तेज इति । मुक्त्वा यथावद्गर्भादुत्पन्नमिति शेषः । तर्हि किमस्माभिः कर्तव्यमित्यतः--ब्राह्मेणेत्यादि । ब्राह्मेणश्रीमदादिगुरुतुर्यब्रह्मगोचरेण तपसा अकृतकतदनन्यतायोगलक्षणेन युक्तो भूत्वा देव्या सह तदङ्गभूतं तप एव चर
 </details>
 </details>
 
@@ -684,6 +994,39 @@ The word *tejas* also means semen, or offspring, besides resplendence
 
 On v. 11, **Śiromaṇi** and **Govindarāja** explain _tejas tejasi dhāraya_ as retaining the seminal energy (_retaḥ_) within his own luminous body (_tejomayasvaśarīre_). **Tilaka** cites the Śruti _‘yad etat puruṣe reto bhavati ādityasya tad rūpam’_ (seminal virility is the form of the Sun): by holding his seed within, Śiva sustains the solar orb and preserves the cosmos from dissolution into void (_alokam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तेजो रेतः । तेजस्यात्मनि । मत्तेजसि मया धृते को लाभस्तत्राह-रक्ष सर्वानिति । धृत्वेति शेषः । ननु रुद्रेण स्वतेजोधरणे कथं लोकरक्षेति चेच्छृणु । ऽयदेतत्पुरुषे रेतो भवति आदित्यस्य तद्रूपम्ऽ इति श्रुतेस्तद्रेतोरूपं तेज एवादित्यमण्डलं तद्धृतौ सकलं जगद्रक्षितं भवति, विपर्यये विपर्यय इत्याहुः । तदेवाह-नालोकमिति । आदित्यविनाशे हि सर्वलोकविनाशप्रसङ्ग इति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+\[रक्ष सर्वानिमाल्ँलोकान्नालोकं कर्तुमर्हसि ।\]
+
+त्रैलोक्येति । त्रैलोक्यहितमेव कामः काम्यमानः पुरुषार्थः तदर्थम् । तेजः  
+रेतः, तेजसि तेजोमयनिजशरीरे धारय, न मुञ्चेत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्रैलोक्येति । तेजस्तेजसि धारय तेजः रेतः, तेजः आत्माः तस्मिन्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु स्वतेजसैव मत्सुतः स्थास्यति युष्माकं किमकार्यमित्यत आहुः  
+त्रैलोक्येति । त्रैलोक्यहितकामार्थं लोकत्रयहितेच्छया तेजः  
+अतितेजस्विसुतजनकीभूतं रेतः तेजसि तेजोमयस्वशरीरे धारय सुतं  
+नोत्पादयेत्यर्थः । एनेन तादृशसुतोत्पत्तौ तत्तेजसा सर्वलोकदाहः स्यात् इति  
+वारणे हेतुर्ध्वनितः अतः इमान्सर्वांल्लोकान् रक्ष  
+पुत्रोत्पत्तिनिरोधनद्वारा पालय तत्र हेतुः अलोकं लोकाभावं कर्तुं नार्हसि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कीदृशमुख्यब्राह्मतपो ऽङ्गभूतमस्मच्चरितव्यमित्यतः तन्नियोगःतेजस्तेजसि धारयेति । ऽपुरुषो ह वा अयमादितो गर्भो भवति । यदेतत्तद्रेतस्त्तदेतत् सर्वेभ्यो ऽङ्गेभ्यस्तेजस्सम्भूतमात्मन्येवात्मानं बिभर्तिऽ इति न्यायेन निजतेजःपारदरूपं निजतेजसिसहजाष्टाङ्गयोगरूपे धारय । ननु मत्तेजसि मया धृते मुक्ते वा को लाभः ? का हानिर्वा वः ? इत्यत्रोच्यते--रक्ष सर्वानिमान् लोकानिति । धृत्वेति शेषः । भवति किल धारणे लोकरक्षा, कथम् ? ऽअथ यदेतत् पुरुषे रेतो भवत्यादित्यस्य तद्रूपम्ऽ इति श्रुतेः सम्राट्पुरुषस्य ब्रह्मणो रेतोरूपं तेज एवादित्यमण्डलान्तर्यद्धृतं तन्मूलया ऽत्र सकलमपि जगद्रक्षितं भवति । अथ विपर्यये विपर्ययश्च भवतीत्याहुः । नालोकं कर्तुमर्हसीति । निजतेजः पातयित्वा ऽ ऽदित्यं विनाश्य अलोकंसर्वलोकास्तमयं कर्तुं नार्हसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -695,6 +1038,11 @@ On v. 11, **Śiromaṇi** and **Govindarāja** explain _tejas tejasi dhāraya_ a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing the words of the deities, the great god of the worlds said to them, ‘So be it!’ And addressing them again he said,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -734,6 +1082,24 @@ On v. 11, **Śiromaṇi** and **Govindarāja** explain _tejas tejasi dhāraya_ a
 
 “Hearing the words of the deities, the Supreme Lord of all the worlds (_sarvalokamaheśvaraḥ_) said to them all, ‘So be it!’ (_bāḍham ity abravīt_), and then spoke again as follows:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+देवतानामिति । सर्वलोकमहेश्वरः सर्वलोकानां परमनियन्ता । सर्वलोकपितामह इति  
+पाठान्तरम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+देवतानामिति । सर्वलोकमहेश्वरो महादेवः देवतानां वचः प्रार्थनां श्रुत्वा  
+बाढं भवत्प्रार्थितमङ्गीकृतमित्यब्रवीत् पुनश्च पुनरपि  
+सर्वान्सुरानिदमुदवाच । ह प्रसिद्धमेतत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं सर्वदेववचनं श्रुत्वा, सर्वदेवतावयविनस्तस्य च, स्वावयवसर्वदेवतानाशे स्वस्य च छिन्नाशेषशाखास्थाणुताप्रसङ्गात्, अवश्यं देववचनं कर्तव्यमङ्गीकरोतीत्याहदेवतानां वचःश्रुत्वा बाढमित्यब्रवीदिति । बाढमित्यङ्गीकृतांश एव प्रतिपाद्यतेततश्चैवमुवाच ह
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -753,6 +1119,13 @@ Restraining his unshaken energy within himself, Śiva releases upon the Earth th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+You gods, by my own energy I will assisted by Umā bear my virile vigour, therefore let the creation find rest!
+
+But tell me, you foremost of celestials, who will sustain my potent virility rushing out from its receptacle?’
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -804,6 +1177,29 @@ Restraining his unshaken energy within himself, Śiva releases upon the Earth th
 
 **Tilaka**, **Śiromaṇi**, and **Govindarāja** explain that while Śiva agrees to restrain his unaroused virility (_akṣubhitavīryam_) and Umā restrains her own generative energy (_śoṇitarūpaṃ tejaḥ_, citing Śruti _‘yad etasyāṃ lohitaṃ bhavati agnes tad rūpam’_), the portion already dislodged from its seminal receptacle (_kṣubhitaṃ sthānāt_) cannot be recalled and requires a bearer so that the worlds may find peace (_nirvāṇaṃ śarma_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धारयिष्यामीति । सहोमयोमापि स्वरजोरूपं तेजोग्निं स्वस्वरूपेण तेजसा धारयिष्यति । ऽयदेतत्स्त्रियां लोहितं भवति अग्नेस्तद्रूपम्ऽ इति श्रुतेः । भो त्रिदशाः, अनेन तेजोधारणेन पृथिवी, चकारात्सर्वे लोकः, निर्वाणं सुखं प्राप्नोतु । अन्यथैश्वरतेजोजन्यस्य दुर्धार्यत्वेन दुर्दर्शत्वेन च पृथिव्या लोकस्य च पीडा स्यादिति भावः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+धारयिष्याम्यहं तेज इति । स्थानादक्षुभितमिति भावः । उमया सह वर्तमान इति शेषः । तेजसि आत्मनि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धारयिष्यामीति । हे त्रिदशाः तेजः अक्षुभितवीर्यं तेजसि तेजोरूपशरीरे एव  
+उमया सहैव अहं धारयिष्यामि । अतः पृथिवी तदुपलक्षितसर्वलोकः निर्वाणं  
+भयत्यागजनितसुखमधिगच्छतु प्राप्नोतु । चशब्दो हेत्वर्थे सहोमयेत्युक्त्या  
+अक्षुभितवीर्यनिरोधकरणं शिवस्य अक्षुभितशोणितनिरोधकरणमुमाया इति सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+धारयिष्यामीत्यादि । उमया सहेति । उमा ऽपि स्ववीर्यं रजोमये ऽग्नौ स्वतेजसि बिभर्त्तु । ऽतद्यदेतत् स्त्रियां लोहितं भवति अग्नेस्तद्रूपम्ऽ इति श्रुतेः मातृरजो ऽग्निरेव । अहमपि स्ववीर्यं सृतं सत्त्वमये रसे भरिष्यामि । एवं च । त्रिदशाः पृथिवी चैव निर्वाणंसौख्यं अधिगच्छतु । ईश्वरयोस्तेजसोर्भुवि पाते दाहदुर्भरत्वाभ्यां पृथिवी पीडाऽयदेतद्रेतः, तदेतत् सर्वेभ्यो ऽङ्गेभ्यस्तेजस्सम्भूतम्ऽ इति श्रुतेः । तस्य यथान्यायं योगेन शोधनक्षमपात्रसम्पादनं विना प्राकृतवत्पातने सर्वे ऽपि देवा नाशिता भवन्ति । अत एत स्वाविशेषतया सर्वानुग्रहार्यं स्ववीर्यं धारयिष्याव इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -853,6 +1249,38 @@ Restraining his unshaken energy within himself, Śiva releases upon the Earth th
 
 “‘Yet as for this peerless fiery seed of mine that has already been stirred from its seat (_yad idaṃ kṣubhitaṃ sthānān mama tejo hy anuttamam_), who shall bear it? Let the foremost of the gods declare that to me (_dhārayiṣyati kas tan me bruvantu surasattamāḥ_).’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिव्यवर्षशतभोगवशात्स्थानतश्च्युतस्य शुक्रांशस्य धारणासंभवेन तद्धारणसमर्थं मोक्षस्थानं निरूपयन्त्वित्याह-यदिदमिति । स्थानाद्धृदयपुण्डरीकलक्षणात् । क्षुभितं चिरकालभोगवशात्स्खलितम् । अनुत्तमं देवकार्यार्हसुतसमर्थत्वेन सर्वोत्तमम् । भवत्प्रार्थनयोमागर्भानर्हं को धारयिष्यति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बाढमित्यङ्गीकृतांशमाहधारयिष्यामीति । तेजः अक्षुभितांशम् । उमया  
+उमाप्यक्षुभितं शोणितरूपं तेजो धारयत्वित्यर्थः । पृथिवीशब्देन लोका  
+उच्यन्ते । निर्वाणं सुखम्
+
+ऽपुनश्चेदमुवाचऽ इत्युक्तमंशं दर्शयतियदिदमिति । स्थानात्  
+रेतःस्थानहृदयसम्पुटात् । अनुत्तमं दुर्भरम् । मे मह्यं ब्रुवन्तु
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदिदमिति । धारयिष्यति धारयितुं शक्नुयात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदिति । हे सुरसत्तमाः अनुत्तमं भवत्कार्यसाधकत्त्वेनात्युत्तमं स्थानात्  
+क्षुभितं यत् इदं मम तेजस्तत्कः धारयिष्यति इति मे मह्यं ब्रुवन्तु ।  
+हिशब्दो इत्यर्थे भवन्त इति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ दिव्यवर्षशतसम्भोगवशतो लोकवदेव क्षुभितं क्लेदरूपं यत्तेजः तस्य च गलितस्य स्वावयवधृतस्यामोघस्य चातः परं देवकार्याय सुसहशक्तिसुतसिद्धये मोचनीयस्य किं क्षेममिति भगवान्महेश्वरः पृच्छति--यदिदमित्यादि । स्थानात्हिरण्यमयभूमहृदयपुण्डरीकलक्षणात् शाश्वतस्थानात् क्षुभितंचिरकालभोगोपाधेरेकदेशे सञ्चलितं अनुत्तमंदेवकार्यार्हसुतसमर्थत्वेन सर्वोत्तमं यदिदं तेजःक्लेदरूपमस्ति अमोघमिदमपि वा को धारयिष्यति ? च्युतत्वादेवोमागर्भानर्हं ऽकुम्भे रेतस्सिषिचतुस्समानं । ततोहमानमुदियाय मध्यात्ततो जातमृषिमाहुर्वसिष्ठम्ऽ इति न्यायेन क्कचिदयोनिरूपे क्षेत्रविशेष एव सेचनीयम् । तथा सिक्तं तत् को धारयिष्यति ? तत् विचार्य मह्यं ब्रुवन्तु हे सुरसत्तमाः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -862,6 +1290,11 @@ Restraining his unshaken energy within himself, Śiva releases upon the Earth th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Being thus addressed, the gods answered him having the bull for his mark, ‘The earth will today bear your vital flow.’
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -913,6 +1346,24 @@ _________________
 
 Naming the Earth _dharā_ (‘the all-bearing one’, _sarvadhāraṇaśaktimatī_, **Govindarāja**), the gods nominate her to receive the seed. Yet when Śiva releases it, it floods the entire globe with its mountains and forests; the gods therefore command Agni—as presiding deity of Pṛthivī (_pṛthivyadhipatitvena_, **Tilaka**)—together with Vāyu as the kinetic force (_cālanalakṣaṇaḥ praveśopāyaḥ_) to enter and gather the dispersed Rudra-energy.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उत्तरमाहुः- एवमिति । धरा धारयिष्यतीति । तस्या अशेषधारणशक्तिमत्त्वादिति भावः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । ततः शिवोक्त्यनन्तरमेवमनेन प्रकारेण उक्ताः कथिताः देवाः  
+वृषभध्वजं शिवं प्रत्यूचुः तद्वचनमेवाह यत्तेजः अद्य अस्मिन्काले क्षुभितं  
+तत्तेजः धरा धारयिष्यति अद्येत्युक्त्या इतः प्रभृति अधिकं वीर्यं च्युतं  
+चेत् तद्धारणे न कश्चन समर्थो भवितेति ध्वनितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं पृष्टे उत्तरम्--एवमित्यादि । धरा धारयिष्यतीति । तस्या अशेषसंसारधारणशक्तित्वादेवेत्याशयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -922,6 +1373,11 @@ Naming the Earth _dharā_ (‘the all-bearing one’, _sarvadhāraṇaśaktimat�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus assured, the mighty lord of the celestials let go his vital fluid; and thereat the earth containing mountains and forests was overspread with the energy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -962,6 +1418,36 @@ Naming the Earth _dharā_ (‘the all-bearing one’, _sarvadhāraṇaśaktimat�
 
 “Thus addressed, the mighty Lord of the gods released it (_surapatiḥ pramumoca mahābalaḥ_), and by that fiery energy the entire Earth, with her mountains and forests, was pervaded (_tejasā pṛthivī yena vyāptā sagirikānanā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पृथिव्यां मुक्तस्य तेजसो धारणार्थमग्नेः पृथिव्यधिपतित्वेन पृथिव्यभिमानित्वाच्च नियुञ्जते-तत इति । पुनःशब्दो वाक्यालंकारे । हुताशनं देवीक्रीडोऽशरूपम् । अन्यादृशामे
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमिति । सुरपतिः रुद्रः । प्रमुमोच तेज इति सिद्धम् । येन तेजसा पृथिवी  
+व्याप्ता तत्प्रमुमोच
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमिति । येन तेजसा पृथिवी व्याप्ता तत् प्रमुमोच
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमनेन प्रकारेण उक्तः देवैः प्रार्थितो महाबलः सुरपतिः शिवः  
+प्रमुमोच क्षुभितं तेजः तत्याज येन त्यक्तेन तेजसा सगिरिकानना  
+गिरिकाननसहिता पृथिवी व्याप्ता
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवमुक्तः सुरपतिःरुद्रः येन तेजसास्कन्नेनावरेण तेजसा ऽपि सगिरिकाना पृथिवी शक्त्या व्याप्ता भवति, तादृशं तेजः प्रमुमोच ह । हः प्रसिद्धौ
+
+अथ पृथिवीमुक्तस्य तेजसो रक्षार्थं ऽअग्निः पृथिव्या अधिपतिःऽ इति पृथिव्यभिमान्यग्निं नियुञ्जतेतत इत्यादि । हुताशनमिति । देवीक्लेर्दो ऽशरूपमिति शेषः । अन्यादृशाग्नेः रौद्रतेजस्स्रोतःप्रवेशायोगाद्रसबलसाध्यश्वेतपर्वतायोगाच्च । वायुसमन्वितः इत्यनेन चारणलक्षणप्रवेशोपाय उक्तः । पुनश्शब्दो वाक्यालङ्कारे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -971,6 +1457,11 @@ Naming the Earth _dharā_ (‘the all-bearing one’, _sarvadhāraṇaśaktimat�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then the gods spoke to the Fire, saying, ‘Do you in company with the Wind entrain to this fierce an mighty energy!’
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1011,6 +1502,30 @@ Naming the Earth _dharā_ (‘the all-bearing one’, _sarvadhāraṇaśaktimat�
 
 “Thereupon the gods spoke once more to Hutāśana (Agni): ‘Accompanied by Vāyu, enter into this mighty, fierce energy of Rudra (_āviśa tvaṃ mahātejo raudraṃ vāyusamanvitaḥ_)!’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कर्मभिश्चरितैः समन्वितेति तृतीयः । द्वयोर्हिमवत्कन्ययोः प्रस्तावेऽपि स्ववंशोद्धारकत्वाद्वङ्गाविषयक एव भगवतः प्रश्न इत्याह्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततः पृथिव्यां व्याप्तत्वादेव हेतोः । पृथिवी भग्ना भविष्यतीति हुताशनमूचुः  
+। पुनरूचुरित्यनेनाग्नेः प्रवेशभीतत्वं गम्यते, अग्निचारणहेतुतया  
+वायुसमन्वित इत्युक्तम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । प्रविश सङ्गृहाण
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः पृथिव्यां तेजोव्याप्त्यनन्तरं देवाः हुताशनमग्निमपीदं  
+पुनरूचुः तद्वचनमेवाह रौद्रं शिवोद्भूतं महातेजः वायुसमन्वित एव त्वं  
+प्रविश आत्मनि प्रवेशय अन्तर्भावितणिजर्थः । चशब्द एवार्थकः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1020,6 +1535,13 @@ Naming the Earth _dharā_ (‘the all-bearing one’, _sarvadhāraṇaśaktimat�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+When the Wind had entered into it, it was developed into a white hill, and a forest of glossy reeds, resembling fire or the Sun.
+
+Here sprang from Fire Kārtikeya of mighty energy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1086,6 +1608,35 @@ Because Kumara, or Skanda took birth through Fire-god from the great-potence
 
 Concentrated by Vāyu and infused by Agni, the white mass of Rudra’s seed solidifies into the silver-bright White Mountain (_kevalaraupyamayarūpaṃ śvetaparvatam_, **Tilaka**) and the divine reed-grove _Śaravaṇa_, whose splendor **Śiromaṇi** analyzes as an _abhūtopamā_—comparable only if the Sun itself were stationed inside blazing fire (_pāvakasthitādityasadṛśam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदिति अर्द्धत्रयम् । तत्तेजः अग्निना व्याप्तं सत् श्वेतपर्वतः सञ्जातः ।  
+ततः कालपरिपाकेन शरवणं च सञ्जातं । शराणां वनं शरवणम् । "प्रनिरन्तश्शर--"  
+इति णत्वम् । शरवणं विशेषयति--यत्रेति । कृत्तिकानामपत्यं पुमान्  
+कार्तिकेयः । "स्त्रीभ्यो ढक्" । स्तन्यदानात्कृत्तिका पुत्रत्वम् ।  
+अग्निना धृत्वा मुक्तत्वादग्निसम्भवः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदिति । पुनर्व्याप्तं पुनः पुनः सङ्गृहीतम्
+
+क्रियमाणामपि पूजामुमा देवी नाङ्गीकरोति स्म, प्रत्युत क्रुद्धैवाभूदित्याह अथेति
+
+किमवददित्याह अशपदिति । शापरूपं वचो ऽब्रवीदित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । पुनरग्निना व्याप्तं पावकादित्यसन्निभं पावकस्थितादित्यसदृशं  
+तत्तेजः श्वेतपर्वतः सञ्जातः दिव्यं विलक्षणं शरवणं च सञ्जातम् यत्र  
+यस्मिन् शरवणे तदेव तेजः महातेजाः परमतेजस्वी कार्तिकेयो जातः अत एव  
+अग्निसम्भव उच्यते इति शेषः कृत्तिकया धृतत्वात्तदपत्यत्वेन कार्तिकेय इति  
+व्यवहारो बोध्यः पावकादित्यसन्निभमित्यनेन यदि आदित्यः पावके स्थितः स्यात्  
+तर्हि तेन सहोपमीयेत इति पर्यवसन्नाभूतोपमालङ्कारेण तस्यानुपमत्वं ध्वनितम्  
+। सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1104,6 +1655,11 @@ Though the gods and sages worship Umā and Śiva in relief, the incensed daughte
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And thereupon the celestials and the saints, with gratified hearts, began to pay enthusiastic adorations to Umā and Śiva.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1158,6 +1714,27 @@ Though the gods and sages worship Umā and Śiva in relief, the incensed daughte
 
 **Govindarāja** and **Tilaka** note that Skanda is called _agnisambhavaḥ_ because Agni bore and cast the seed into the reed-grove, and _kārtikeyaḥ_ because the Kṛttikās nursed him. Why does v. 19 name Umā before Śiva (_athomāṃ ca śivaṃ caiva_)? **Śiromaṇi** observes that the gods worshipped Umā first out of dread of her impending wrath at having her maternal union interrupted (_pūrvam umāṃ pūjayām āsur ity anena umātaḥ surā bhītā iti dhvanitam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । तदा स्वप्रार्थितसिद्धिकाले सुप्रीतमनसः सर्षिगणाः ऋषिगणसहिताः  
+देवाः उमां देवीम् अथ मङ्गलं यथा स्यात्तथा अत्यर्थं पूजयामासुः तथैव शिवं  
+च पूजयामासुः । पूर्वमुमां पूजयामासुरित्यनेन उमातः सुरा भीता इति ध्वनितम्  
+तेन देव्याः कोपचेष्टा जातेति व्यक्तम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यत्र जातो महातेजाः कार्तिकेयो ऽग्निसंभवः ।
+
+तत्तेजः उक्ताग्निचारणजारणबलात् बद्धं सदुपरि क्रियारहितं केवलं श्वेतपर्वतात्मनावस्थितमभूत् । तच्च श्वेतपर्वतात्मना ऽवस्थिततेजः तत्प्रदेशे तन्महिम्ना दिव्यं पावकादित्यसन्निभं शरवणं चाभूत् । ऽप्रनिरन्तरश्शरऽ इति णत्वम् । यत्र जात इति । जातः भविष्यतीति यावत् । अग्निना कियत्कालं धृत्वा मोक्ष्यमाणत्वादग्निसन्निभत्वं कार्तिकेयत्ववत्
+
+पूजयामासुरत्यर्थं सुप्रीतमनसस्तदा ।
+
+देवास्सुप्रीतमनसस्तदेति । लोकानुग्रहाय मूलतेजसो धृतत्वात्, देवकार्याय स्कन्नतेजसश्च दत्तत्वात् सन्तोषः
+
+उमां च शिवं चैव पूजयामासुरित्युक्तम् । तदा उमादेवी पूजां नाङ्गीकरोति स्म, प्रत्युत क्रुद्धैवाभूदित्याह--अथ शैलेत्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1167,6 +1744,11 @@ Though the gods and sages worship Umā and Śiva in relief, the incensed daughte
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then the Mountain’s daughter, O Rāma, addressed the celestials, cursing them with eyes reddened in wrath.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1206,6 +1788,12 @@ Though the gods and sages worship Umā and Śiva in relief, the incensed daughte
 
 with their minds supremely gladdened (_suprītamanasaḥ_), worshipped both Umā and Śiva exceedingly (_pūjayām āsur atyartham_). Thereupon the daughter of the Mountain, O Rāma, spoke thus to the thirty gods:
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । हे राम अथ देवकृतपूजानन्तरं समन्युः मन्युसहिता अत एव संरक्तलोचना  
+शैलसुता सर्वान् त्रिदशानिदमब्रवीत् किमब्रवीदित्यत आह अशपत् शापमददात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1216,6 +1804,11 @@ with their minds supremely gladdened (_suprītamanasaḥ_), worshipped both Umā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+While in association with Mahādeva for obtaining sons, I was broken in upon by you, for this, you shall not be able yourselves to beget offspring on your wives. And from this day forth, your wives shall remain without issue.’
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1292,6 +1885,49 @@ Thus the celestials do not directly breed. They take the agency of humans
 
 Rejecting their propitiation, the mountain’s daughter pronounces a twofold curse in v. 22: **Śiromaṇi** explains that the first half-verse bars legitimate issue begotten by the gods themselves (_aurasaputrotpattiṃ saṃnivārya_), while _aprajāḥ santu patnayaḥ_ bars even levirate or surrogate offspring (_kṣetrajaputrotpattim api_). Moreover, _putrakāmyayā_ proves that Pārvatī’s union was solely for a son, not sensual pleasure, establishing her nature as supreme bliss (_paramānandasvarūpatā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यस्मादिति । पुत्रकाम्यया मया । सङ्गतिः भर्तृसंयोगो मैथुनरूपः सा  
+यस्मान्निवारिता, तस्मात् यूयमपि स्वेषु दारेषु अपत्यं पुत्रं  
+नोत्पादयिष्यथ
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मन्युकारणमाह यस्मादिति । शापस्वरूपमाह अपत्यमित्यादि
+
+अद्येति । अप्रजाः प्रजोत्पादनशक्तिरहिताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शापस्वरूपं वर्णयन्नाह यस्मादिति । पुत्रकाम्यया सङ्गतिः सम्यक् गतिः  
+पतिसंयोगो यस्याः सा अहं यस्मात् हेतोर्निवारिता भवद्भिः  
+त्याजितपत्यत्यन्तसंयोगा तस्मात् अद्यप्रभृति इतः कालादारभ्य स्वेषु दारेषु  
+अपत्यमुत्पादयितुं यूयं नार्हथ अत एव युष्माकं पत्नयः पत्न्यः अप्रजाः  
+सन्तु । शापेन औरसपुत्रोत्पत्तिं संनिवार्य क्षेत्रजपुत्रोत्पत्तिं  
+निवारयन्ती आह अद्यप्रभृति युष्माकं पत्न्यः आत्मजानृ पुत्रान्नैव  
+जनयिष्यन्ति पत्यन्तरादपि नोत्पादयिष्यन्तीत्यर्थः । चशब्द एवार्थे ।  
+द्वयोरेकत्रान्वयः । पत्न्यो न जनयिष्यन्तीति श्लोकार्धं  
+भट्टटीकाङ्कितपुस्तकेषु न दृश्यते तत्र हेतुर्लेखकप्रमादो बोध्यः । अत्र  
+शापेन देवपुत्रनिवारणमेव कृतमित्यनेन पुत्रोत्पादनार्थमेव पार्वत्या रतिः न  
+तु सुखार्थमिति ध्वनितम् तेन तस्याः परमानन्दस्वरूपता व्यक्ता ॥  
+१।३६।२१,२२ ॥
+
+रतिनिवारणसाक्षात्कारणभूतान्सुरान् शप्त्वा वीर्यधारणस्वीकारकर्तृत्वेन  
+कारणीभूतां पृथ्वीमपि शशापेति वर्णयन्नाह एवमिति । एवमनेन प्रकारेण सर्वान्  
+सुरान् उक्त्वा शप्त्वेत्यर्थः पृथिवीमपि शशाप । तत् शापस्वरूपं वर्णयन्नाह  
+हे अवने बहुभार्या अनेकवीरभोग्या त्वं भविष्यसि नैकरूपा ऊषराद्यनेकरूपवती च  
+भविष्यसि । विनापि चं समुच्चयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अपत्यं स्वेषु दारेषु तस्मान्नोत्पादयिष्यथ ।
+
+किन्निमित्तः क्रोधः, कीदृशश्च तच्छाप इत्यतः--यस्मादित्यादि । यस्मात् मया ईश्वरादौरसपुत्रकाम्ययैव क्रियमाणा सङ्गतिर्निवारिता, तस्मात् हेतोः स्वेषु दारेषु औरसं अपत्यं नोत्पादयिष्यथ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1301,6 +1937,11 @@ Rejecting their propitiation, the mountain’s daughter pronounces a twofold cur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having thus spoke to the celestials, she cursed the Earth also, saying, ‘O Earth, you will have multiform surface and many husbands.’
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1331,6 +1972,21 @@ Rejecting their propitiation, the mountain’s daughter pronounces a twofold cur
 
 Turning upon the Earth for consenting to bear the seed, Umā curses her to be _naikarūpā_—yielding disparate crops in a single field (**Tilaka**) or scarred with barren alkaline wastes (_ūṣarādirūpeṇa nānāvidhā_, **Govindarāja**, **Śiromaṇi**)—and _bahubhāryā_, the simultaneous consort of many kings (_anekabhūpatibhogyā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अवन इति सार्द्धश्लोकः । नैकरूपा ऊषरत्वादिरूपेण नानाविधा । बहुभार्या  
+बहूनां राज्ञां भार्या । मम पुत्रम् अनिच्छती अनिच्छन्ती त्वं मत्क्रोधेन  
+शापरूपेण कलुषीकृता विपर्यस्तप्रकृतिः सती, पुत्रकृतां प्रीतिं न  
+प्राप्स्यसीति भावः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवमुक्त्वा सुरान् सर्वान् शशाप पृथिवीमपि ।
+
+अत एवअद्यप्रभृतीत्यादि । मच्छापादेव पत्नयः इत्यादि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1348,6 +2004,11 @@ Condemning the Earth never to know the joy of a son, Umā ceases; beholding the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Nor, stained because of my ire, shall you experience the pleasure that is felt on obtaining a son, O you of wicked understanding, O you that do not wish me a son!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1415,6 +2076,22 @@ The sin of earth to bear the curse of Uma Devi is to accept the semen
 
 Why did Umā accuse the Earth of not wishing her a son (_mama putram anicchatī_)? **Tilaka** explains that had the Earth refused to receive the dislodged seed, that child would have been born to Umā herself (_yady eṣā tattejodhāraṇaṃ nānumanyeta tarhi sa putro mamaiva syāt_). Because of this curse, even when Bhūmi later bore Narakāsura to Varāha, she suffered the grief of seeing him slain by Kṛṣṇa in his avatāra (**Tilaka**). Grammatically, **Tilaka** vindicates the Southern vocative _sudurmedhaḥ_ via Pāṇini 5.4.122 (_asIC_-suffix).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शापान्तरमाह न चेति । हे सुदुर्मेधे मम पुत्रमनिच्छती अत एव  
+मत्क्रोधकलुषीकृता त्वं पुत्रकृतां प्रीतिं नैव प्राप्स्यसि । चशब्द  
+एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+न च पुत्रकृतां प्रीतिं मत्क्रोधकलुषीकृता ।
+
+प्राप्स्यसि त्वं, सुदुर्मेधे मम पुत्रमनिच्छती ॥ २५ ॥
+
+पृथिवीमपि शशापेत्यत्र हेतुःमम पुत्रमनिच्छतीति । अविघ्नसम्भोगसुखं यथाकालं सम्प्राप्तनिजभर्तृजोगर्भभरणरूपं पूर्वं लोकवदौरसं पुत्रं मम ईप्सितं अनिच्छतीअननुकुर्वती, देवेप्सितं चान्याय्यमनुकुर्वती, चासीरिति यतः, अतः अनेन हेतुना एकरूपा अपि त्वं भहुभार्या भविष्यसि । पुत्रकृतांऔरसपुत्रकृतां न प्राप्यसीति । मद्वदिति शेषः । सुदुर्मेधे इति । ऽनित्यमसिच् प्रजामेधयोःऽ इत्यसिच् ॥ १।३६।२४,२५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1424,6 +2101,11 @@ Why did Umā accuse the Earth of not wishing her a son (_mama putram anicchatī_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Witnessing the gods, thus distressed, the lord of the celestials set out in the direction presided over by Varuṇa (The West).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1472,6 +2154,31 @@ Why did Umā accuse the Earth of not wishing her a son (_mama putram anicchatī_
 
 Since a beloved consort’s curse cannot be revoked and the gods’ shame (_vrīḍitān_, **Govindarāja**) and anguish (_pīḍitān_, **Tilaka**, **Śiromaṇi**) were painful to witness, Śiva departed toward Varuṇa’s western quarter and ascended the northern peak called _Himavatprabhava_ to observe lifelong ascetic vows with Umā.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तानिति । सुरपतिः रुद्रः । तान्सुरान् स्वकीयशापेन व्रीडितान् लज्जितान् ।  
+दृष्ट्वा प्रियाशापस्य दुष्परिहरत्वात् स्वीयशापदुःखस्य  
+द्रष्टुमशक्यत्वाच्च वरुणपालितां दिशं हिमवतः प्रतीचीं प्रति ।  
+गमनायोपचक्राम । परस्मैपदमार्षम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तानिति । उपचक्राम पादन्यासं कृतवान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तानिति । तदा शापोत्तरकाले सुरपतिः शिवः व्यथितान् शापेन दुःखितान् तान्  
+सर्वान्सुरान्दृष्ट्वा वरुणपालितां दिशं पश्चिमां गमनाय गमनं  
+कर्तुमुपचक्राम
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तानित्यादि । पीडितान्देवीशापात् दुःखितांस्तान् दृष्ट्वा, तस्य चाशक्यपरिहारत्वात्तद्दर्शनपरिहाराय तपश्चरणविषयकनियोगसम्पादनाय च ततो देशात् वरुणपालितां दिशंपश्चिमदेशं प्रति गमनायोपचक्राम, छान्दसं परस्मैपदम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1481,6 +2188,11 @@ Since a beloved consort’s curse cannot be revoked and the gods’ shame (_vrī
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And having repaired to the north side of that mountain, Maheśvara along with the goddess became engaged in austerities on the peak Himavatprabhava.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1530,6 +2242,30 @@ Here some say the mountain on which Shiva settled for ascesis as *
 
 “Going thither to the northern flank of that mountain (_pārśve tasyottare gireḥ_), upon the peak sprung from Himavān (_himavatprabhave śṛṅge_), Maheśvara practiced austerity together with the Goddess (_tapa ātiṣṭhat saha devyā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । हिमवत्प्रभवे तस्य हिमवतो गिरेरुत्तरपार्श्वभूते शृङ्गे देव्या सह  
+तप आतिष्ठत्, सदा तपोव्रतमसङ्कल्पयदित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स गत्वेति । उत्तरे गिरौ हिमवति । तस्य पार्श्वे पार्श्वस्थे हिमवत्प्रभवे श्रृङ्गे तप आतिष्ठदित्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स महेश्वरः महादेवः तस्य हिमालयस्य गिरेः उत्तरे पार्श्वे  
+हिमवत्प्रभवे
+
+हिमवत्प्रभवाख्यश्रृङ्गे देव्या सह गत्वा तपः आतिष्ठत
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं हिमवतः पश्चिमप्रदेशं गत्वा तत्रापि तत्र गिरेरुत्तरपार्श्वे, तत्रापि हिमवद्भवे शृङ्ग एव देव्या सह तप अतिष्ठत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1539,6 +2275,11 @@ Here some say the mountain on which Shiva settled for ascesis as *
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+I have now related to you, O Rāma, the spread of the Mountain’s daughter, (Gaṅgā). Do you now together with Lakṣmaṇa listen to the narration of Bhāgīrathī’s potency.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1599,6 +2340,42 @@ _________________
 **36.27 (Transition to Gaṅgā’s Prabhāva)**
 
 **Tilaka** and **Govindarāja** note the Vedic shortening in _prabhavam_ for _prabhāvam_: having completed the prelude of Umā (_śailaputryāḥ_), Viśvāmitra now turns to Gaṅgā’s supreme feat—bearing Rudra’s fiery seed.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे षट्त्रिंशः सर्गः ॥  
+३६ ॥
+
+ननु ऽदुहितुः शैलराजस्य ज्येष्ठाया वक्तुमर्हसिऽ इति पार्वती  
+वृत्तान्तमुपेक्ष्य गङ्गावैभव एव मया पृष्टे तद्विहायोपेक्षितमेव  
+पार्वतीवृत्तान्तं किमर्थं कथितवानसीति रामस्य शङ्कां परिहरति--एष इति ।  
+शैलपुत्र्याः पार्वत्याः सम्बन्धी कथाविस्तरो निवेदितः ।  
+वक्ष्यमाणगङ्गावैभवकथनोपयोगित्वेनोक्तः । गङ्गायाः प्रभवं प्रभावं त्वं  
+शृणु । चः प्राधान्ये
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शैलपुत्र्या इति गङ्गाया विशेषणम् । विस्तरः निवेदितः । प्रभवं कुमारोत्पत्तिं च
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एष इति । शैलपुत्र्याः कनिष्ठाया एष विस्तरः ते तुभ्यं मया निवेदितः  
+गङ्गाया अपि प्रभवं मे मत्त एव श्रृणु चशब्दो ऽप्यर्थे
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ बालकाण्डे षट्त्रिंशः  
+सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे षट्त्रिंशः सर्गः
+
+--
+
+उपसंह्रियते--एष त इत्यादि । शैलपुत्र्या विस्तरः--चरितविस्तारो निवेदितः । ऽत्रिषु लोकेषु धर्मज्ञ कर्मभिः कैस्समन्विताऽ इति प्रश्नोत्तरणीय्यस्य देवगर्भधारणरूपगङ्गाचरितस्योपदेशशेषतयेति शेषः । अथ शेषप्रकृतप्रश्नोत्तरं वक्तुं प्रतिजानीतेगङ्गाया इत्यादि । प्रभवमिति । छान्दसो ह्रस्वः । ऐशतेजोधारणरूपं प्रभावमित्यर्थः
 </details>
 </details>
 

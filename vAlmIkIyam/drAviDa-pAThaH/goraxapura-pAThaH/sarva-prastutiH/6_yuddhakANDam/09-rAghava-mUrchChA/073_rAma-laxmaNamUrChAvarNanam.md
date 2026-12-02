@@ -96,6 +96,16 @@ Atikaya and other foremost of demons had been killed.
 
 Then those hosts of Rākṣasas (_rakṣogaṇāḥ_) who survived the slaughter there hastened and reported to Rāvaṇa that those bulls among Rākṣasas—headed by Devāntaka, together with Triśiras and Atikāya—had been slain.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत इति । देवान्तकादयश्च त्रिशिरोऽतिकायौ च तान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ ब्रह्मास्त्रबन्धस्त्रिसप्ततितमे – ततो हतानित्यादि ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -146,6 +156,15 @@ Hearing all at once that they had been slain, the king, his eyes flooded with he
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+But Indrajit the fierce and bold 
+With words like these his sire consoled:
+
+'Dismiss, O King, thy grief and dread, 
+And be not thus disquieted.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततस्तु राजानमुदीक्ष्य दीनं  
@@ -177,6 +196,16 @@ Hearing all at once that they had been slain, the king, his eyes flooded with he
 
 Then, beholding the wretched king floundering in an ocean of grief (_śokārṇave samparipupluvānam_), Indrajit, the son of the Rākṣasa king and foremost of chariot-warriors (_ratharṣabhaḥ_), spoke these words to him:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+२ ॥ संपरिप्लवमानम् । लिटः कानच् । शोकार्णवमग्नमित्यर्थः । रथर्षभोः रथस्थानां श्रेष्ठः । महारथ इत्यर्थः । तं रावणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संपरिपुप्लुवानं । लटः शानजादेशः ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -188,6 +217,12 @@ Then, beholding the wretched king floundering in an ocean of grief (_śokārṇa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 4–9)</summary>
+
+Against this numbing sorrow strive, 
+For Indrajit is yet alive;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -240,6 +275,16 @@ alive. Anyone who is struck by Indrajit's arrows cannot indeed protect his life.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O father (_tāta_), O lord of the Nairṛtas (_nairṛteśa_), you ought not to yield to delusion while Indrajit lives; for no one struck by the arrows of Indra&#x27;s foe (_indrāribāṇābhihataḥ_) is able to preserve his life-breaths in battle.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३ ॥ हे तात, तस्मान्मोहं गन्तुं नार्हसि । यत्र यस्मादिन्द्रजिज्जीवति । इन्द्रारिरिन्द्रजित् । समरे इन्द्रजिद्द्बाणाभिहतः प्राणानभिपातुं कश्चिदपि समर्थो नास्ति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यत्र यदा । इन्द्रारिः इन्द्रजित् ॥ ४-५ ॥
 </details>
 </details>
 
@@ -299,6 +344,11 @@ scattered and dead, lying down on the floor, with their limbs diffused all over.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Behold today Rāma, together with Lakṣmaṇa, his body cleft and scattered by my shafts (_madbāṇanirbhinnavikīrṇadeham_), bereft of life (_gatāyuṣam_), lying upon the surface of the earth with all his limbs bristling with sharp arrows.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+४ ॥ मद्द्बाणनिर्भिन्नः, अतएव विकीर्णो देहो यस्य तम् ।
 </details>
 </details>
 
@@ -364,6 +414,16 @@ blessing. Now itself, I will overwhelm Rama together with Lakshmana unfailing fl
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Hear this firmly resolved vow (_pratijñām_) of Śakra&#x27;s foe, backed by manly valor and divine favor (_pauruṣadaivayuktām_): this very day I shall satiate Rāma, together with Lakṣmaṇa, with my unfailing shafts!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+५ ॥ पौरुषदैवयुक्तां पौरुषेण सहजशौर्यबलेन दैवबलेन भगवद्ब्रह्मबलेन च युक्तां क्रियमाणाम् । आदिकर्मणि क्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पौरुषदैवयुक्तां पुरुषबलदैवबलयुक्तां । सन्तर्पयिष्यामि पूरयिष्यामि ६-७ ॥
 </details>
 </details>
 
@@ -495,6 +555,16 @@ donkeys.
 
 Having spoken thus and taken leave of the king, that foe of the lord of the thirty gods (_tridaśendraśatruḥ_), undaunted in spirit (_adīnasattvaḥ_), mounted his chariot matching the wind in speed and yoked with the finest mules and implements of war (_kharaśreṣṭhasamādhiyuktam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+७ ॥ खरश्रेष्ठैः, समाधीयते युद्धमेभिरिति समाधयो धनुःखड्गादयस्तैश्च युक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+खरश्रेष्ठसमाधियुक्तं खरश्रेष्ठसंबन्धयुक्तं । खरश्रेष्ठैः समाधिना समाधानेन च युक्तमिति वा ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -542,6 +612,16 @@ chariot looking like the chariot of the sun, quickly went to the battle-front.
 
 Mounting that chariot which resembled the chariot of Hari (_harirathopamam_), the mighty-splendored tamer of foes (_ariṃdamaḥ_) sped swiftly to the place where the battle was to be waged.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+८ ॥ हरिरथ इन्द्ररथः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हरिरथः सूर्यरथः । यमानिलेन्द्रचन्द्रार्कविष्णुसिंहांशुवाजिषु । शुकाहिकपिभेकेषु हरिर्ना कपिले त्रिषु इत्यमरः । युद्धमिति । कर्तव्यमिति शेषः ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -551,6 +631,12 @@ Mounting that chariot which resembled the chariot of Hari (_harirathopamam_), th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 10–12)</summary>
+
+And none in battle may withstand 
+The fury of his strong right hand.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -572,6 +658,32 @@ Mounting that chariot which resembled the chariot of Hari (_harirathopamam_), th
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 As that great-souled warrior set forth, many heroes of mighty strength, rejoicing (_saṃharṣamāṇāḥ_) and holding the finest bows in their hands (_dhanuḥpravarapāṇayaḥ_), followed after him.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संहर्षमाणा इत्यार्षम् । हृष्यमाणा इत्यर्थः ।  
+१२ ॥ आजिं युद्धम् ।  
+१३ ॥ शङ्खस्य शशिनश्च वर्ण इव वर्णो यस्य तत् ।  
+१४ ॥ हेमैर्हिरण्मयदण्डैः ।  
+१६ ॥ युद्धभूमिं युद्धजयसंपादकहोमसाधनभूमिम् । निकुम्भिलास्थानमित्यर्थः ।  
+१७ ॥ हुतभोक्तारमग्निम् । विधिवत्तत्कल्पोक्तप्रकारः ।  
+१८ ॥ गन्धमाल्यपुरस्कृतैर्लाजसत्कारैर्लाजैः पावकं सत्कृत्य तत्र पावके वक्ष्यमाणसंस्कारसंस्कृतैर्हविर्वक्ष्यमाणच्छागरूपं जुहाव ।  
+१९ ॥ शस्त्राण्येव शरपत्राणि, काशविशेषाः परिस्तरणभूताः, बिभीतका बिभीतकवृक्षसंबन्धिन्यः समिधः, रक्तवस्त्राणि । अभिचारकर्मणि तेषामेव विनियोगात् । आसन्निति शेषः । स्रुवमित्यत्रासीदिति ।  
+२० ॥ शरपत्रैः प्रागुक्तरूपैः । जीवतो गलं जग्राह । सजीवस्य होमार्थमिति शेषः ।  
+२१ ॥ सकृदेवेति । सजीवस्य समग्रावयवस्य च्छागस्य सकृदेव महाहुत्या समिद्धस्य महाचिषोऽग्नेः सकाशात्तानि लिङ्गानि बभूवुः । यानि पुरा स्वस्य विजयमदर्शयन् ।  
+२२ ॥ तान्येवाह-प्रदक्षिणेति ।  
+२३ ॥ अस्त्रविशारदः स ब्राह्ममस्त्रमाहारयामास ब्रह्मणा पुनब्रह्मास्त्रोपदेशमकारयत् । अथ धनुरादिकं सिद्धब्रह्मास्त्रमन्त्रेणाभ्यमन्त्रयत् ।  
+२४ ॥ तस्मिन्नस्त्र आहूयमाने तदस्त्रमन्त्रदैवते त्रिमूर्तिरहस्यलक्षणे क्रियमाणावाहने । तदुद्देशेन तन्मन्त्रेण पावके हूयमाने च सति सार्कादिकं नभःस्थलं तत्रासेति । नायमर्थवादः ।  
+२५ ॥ अन्तर्दधेऽत्मानमित्यत्राकारलोपश्चान्दसः ।  
+२६ ॥ तत इति । यागसमाप्त्यनन्तरम् । तयागभूमेरित्यर्थः ।  
+२८ ॥ निशाचरान्समीक्ष्य । आहेति शेषः । किमाह तदाह-हृष्टा इति ।  
+रक्षोभिः संवृतो रा-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तं प्रस्थितमित्यादिश्लोकद्वयमेकान्वयम् ॥ १०-१५ ॥
 </details>
 </details>
 
@@ -632,6 +744,12 @@ Armed with diverse weapons and shaded by a moon-white parasol, Indrajit marches 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This day, O sire, thine eyes shall see 
+The sons of Raghu slain by me.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -696,6 +814,12 @@ Bearing lances, _paṭṭiśa_ spears, swords, battle-axes, and maces (_prāsapa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 14–18)</summary>
+
+He ceased: he bade the king farewell: 
+Clear, mid the roar of drum and shell,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -843,6 +967,11 @@ gold ornaments, was being fanned then with supremely charming whisks with handle
 
 Adorned with gold (_hemavibhūṣaṇaḥ_), that hero, the foremost of all bowmen (_mukhyaḥ sarvadhanuṣmatām_), was fanned with the finest yak-tail chowries set in gold (_haimaiḥ cārucāmaramukhyaiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हैमैः हेमदण्डैः । हेमविभूषितैः हेमशलाकायुक्तैः ॥ १६–१९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -969,6 +1098,18 @@ Receiving Rāvaṇa's blessings, Indrajit reaches the sacrificial ground of Niku
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 19–20)</summary>
+
+The clash of sword and harness rang 
+As to his car the warrior sprang.
+
+Close followed by his Rákshas train 
+Through Lanká's gate he reached the plain.
+
+Then down he leapt, and bade a band 
+Of giants by the chariot stand:
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथोक्तो राक्षसेन्द्रेण प्रत्यगृह्णान्महाशिषः ।  
@@ -1057,6 +1198,11 @@ stationed his demons around his chariot.
 
 —shone through that hero of peerless valor (_aprativīryeṇa_) just as the heaven shines with the radiant sun (_dyaur ivārkeṇa bhāsvatā_). Having reached the sacrificial battle-ground (_yuddhabhūmim_), that mighty-splendored tamer of foes—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रथं प्रति रथसिद्धिमुद्दिश्य ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1068,6 +1214,18 @@ stationed his demons around his chariot.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then with due rites, as rules require, 
+Did worship to the Lord of Fire.
+
+The sacred oil, as texts ordain, 
+With wreaths of scented flowers and grain,
+
+Within the flame in order due 
+That mightiest of the giants threw.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1139,6 +1297,13 @@ pounded sandalwood, including clarified butter and parched grain.
 
 **22:** —as that foremost of Rākṣasas offered oblations according to rule with the most potent _mantras_ (_vidhivan mantrasattamaiḥ_). With offerings of oblations and parched grain (_havirlājasatkāraiḥ_) preceded by garlands and fragrant pastes—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विधिवत् क्रमवत् ॥ २१ ॥
+
+हविर्लाजसंस्कारैः संस्कृतहविर्लाजैः ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1148,6 +1313,16 @@ pounded sandalwood, including clarified butter and parched grain.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There on the ground were spear and blade 
+And arrowy leaves and fuel laid;
+
+An iron ladle deep and wide,
+
+And robes with sanguine colours dyed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1192,6 +1367,11 @@ iron.
 
 —that powerful lord of Rākṣasas offered oblations into the fire there. Weapons, arrow-feathers (_śarapatrāṇi_), and fuel-sticks of _bibhītaka_ wood (_samidho &#x27;tha bibhītakāḥ_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शस्त्राणि आयुधानि । शरपत्राणि काशपत्रस्थानीयानि । तानि परिस्तरणान्यासन्नित्यर्थः । शरमयं बर्हिस्तृणातीत्यभिचारे काशश्चोदितः । अत्र त्वभिचारविशेषे तत्स्थाने शस्त्राणि कृतानीति बोध्यं । विभीतकाः कलिद्रुमविकाराः । वैभीतक इध्मः इति श्रुतेः । वासांसि स्वधार्याणि । यद्वा शस्त्राणि तोमरादीनि शरपत्राणि च । बर्हींष्यासन्निति शेषः । शरपत्रैः सतोमरैरित्यनुवादात् । कार्ष्णायसं स्रुवं । कृतमिति शेषः ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1201,6 +1381,14 @@ iron.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Beside him stood a sable goat:
+
+The giant seized it by the throat, 
+And straight from the consuming flame
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1246,6 +1434,11 @@ oblation).
 
 —as well as red garments (_lohitāni ca vāsāṃsi_) and a ladle of black iron (_sruvaṃ kārṣṇāyasam_) [were prepared]; and having strewn the fire round about there with arrow-blades and iron lances (_śarapatraiḥ satomaraiḥ_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र युद्धभूमौ । आस्तीर्य परिस्तीर्य ॥ २४ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1263,6 +1456,11 @@ Offering a live black goat into the smokeless fire, Indrajit receives Agni's aus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Auspicious signs of victory came.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1301,6 +1499,11 @@ it acting at once without smoke, appeared such signs as had beckoned victory (of
 
 —he seized by the throat a live goat of black hue (_chāgasya kṛṣṇavarṇasya jīvataḥ_); and from that fire, kindled at a single stroke (_sakṛd eva samiddhasya_), smokeless and fiercely blazing—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सकृत्समिद्धस्य एकदा समिद्भिर्ज्वलितस्य । लिङ्गानि उक्तसकृत्समिद्धत्वविधूम -त्वमहार्चिष्ट्वानि । विजयं यान्यदर्शयन् । पूर्वमिति शेषः ॥ २५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1310,6 +1513,16 @@ it acting at once without smoke, appeared such signs as had beckoned victory (of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For swiftly, curling to the right,
+
+The fire leapt up with willing light 
+Undimmed by smoky cloud, and, red
+
+Like gold, upon the offering fed. They brought him, while the flame yet glowed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1347,6 +1560,11 @@ revolving from left to right, accepted that oblation.
 
 —there appeared those auspicious signs (_liṅgāni_) which heralded victory. With flames curling clockwise (_pradakṣiṇāvartaśikhaḥ_) and gleaming like refined gold (_taptakāñcanasaṃnibhaḥ_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रदक्षिणेति । प्रदक्षिण आवर्तो भ्रमिर्यासां ताः शिखा यस्येति विग्रहः । स्वयमास्थितः स्वयमास्थावान् । स्वयमुत्थित इति पाठे पुरुषरूपेणोत्थित इत्यर्थः ॥ २६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1356,6 +1574,12 @@ revolving from left to right, accepted that oblation.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 27–28)</summary>
+
+The dart by Brahmá's grace bestowed, 
+And all the arms he wielded well
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1399,6 +1623,11 @@ presided over by Brahma and charged it on his bow, chariot and all.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —the fire-god [Agni], rising up in person (_svayam utthitaḥ_), accepted that oblation (_havis tat pratijagrāha_). Skilled in missiles (_astraviśāradaḥ_), he [Indrajit] invoked the missile of Brahmā (_astram brāhmam_)—
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आहारयामास आजुहाव । अभ्यमन्त्रयत् अभिमन्त्रितवान् ॥ २७ ॥
 </details>
 </details>
 
@@ -1455,6 +1684,11 @@ firmament including the sun, the moon, other planets and lunar mansions trembled
 
 —and consecrated with _mantras_ (_abhyamantrayat_) his bow and his own chariot, and everything there. While that missile was being invoked and the fire was being offered oblations, the firmament with the sun, planets, moon, and constellations trembled (_vitatrāsa nabhastalam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वितत्रास चचाल ॥ २८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1466,6 +1700,11 @@ firmament including the sun, the moon, other planets and lunar mansions trembled
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Were charmed with text and holy spell.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1535,6 +1774,11 @@ son as also the death of his brothers, contemplated for long.
 
 Having offered oblations to the fire, that warrior of fire-bright splendor (_pāvakadīptatejāḥ_), matching Mahendra in might and of inconceivable valor (_acintyavīryaḥ_), concealed himself in the sky (_khe &#x27;ntardadhe &#x27;tmānam_) together with his bow, arrows, sword, chariot, steeds, and charioteer.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आत्मानं अन्तर्दधे अन्तर्धापयामास । अन्तर्भावितव्यथोयं । खेऽन्तर्दघेत्मानमित्यत्र आर्षं पूर्वरूपत्वं । अचिन्त्यरूपः अचिन्त्यमन्त्रशक्तिः ॥ २९ – ३१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1544,6 +1788,12 @@ Having offered oblations to the fire, that warrior of fire-bright splendor (_pā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 30–33)</summary>
+
+Then fiercer for the fight he burned, 
+And at the foe his chariot turned,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1687,6 +1937,11 @@ Seeing those demons, the most enraged Indrajit on his part spoke to them as foll
 
 Beholding those night-stalkers (_niśācarān_), the fiercely wrathful son of Rāvaṇa (_rāvaṇiḥ_) [said]: “Fight joyfully, all of you, with the desire to slay the Vānaras (_vānarāṇāṃ jighāṃsayā_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रावणिस्त्विति ॥ उवाचेति शेषः ॥ ३२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1749,6 +2004,12 @@ Then all those Rākṣasas, roaring and eager for victory (_jayakāṅkṣiṇa�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 34–42)</summary>
+
+While all his followers lifting high 
+Their maces charged with furious cry.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] स तु नालीकनाराचैर्गदाभिर्मुसलैरपि ।  
@@ -1807,6 +2068,11 @@ Ravana's son, the best among charioteers, spoke to him as follows:
 
 Surrounded by Rākṣasas (_rakṣobhiḥ saṃvṛtaḥ_) in the fray, he [Indrajit] tore the Vānaras apart (_vānarān vicakarṣa ha_) with broad-tipped _nālīka_ shafts, iron _nārāca_ arrows, maces, and clubs.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नालीकः विशालाग्रशरः । रक्षोभिः संवृतः रक्षोगणमध्यत उपरिस्थित इत्यर्थः । अन्यथा खेन्तर्दध इति पूर्वोक्तं विरुध्येत । विचकर्त हिंसितवान् ॥ ३४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1852,6 +2118,16 @@ quickly rained mountains and trees on Indrajit.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Being slaughtered in battle, those Vānaras whose weapons were trees (_pādapāyudhāḥ_) suddenly showered Rāvaṇa&#x27;s son with crags and trees (_śailapādapaiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभ्यवर्षन्त । तत्सैन्यस्थित्यनुमितस्थितिकदिग्गुद्देशेनेति शेषः । अन्यथान्तर्धानगतत्वेनैतदसम्भवात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रावणिं रावणिमुक्तायुधागमनप्रदेशम् ॥ ३५ – ३८ ॥
 </details>
 </details>
 
@@ -2051,6 +2327,16 @@ down with their aspirations shaken, like the great demons fallen down by the cel
 
 Tormented by arrows in battle with their limbs cleft (_bhinnagātrāḥ_), those Vānaras fell with their resolve shattered (_mathitasaṃkalpāḥ_), like great Asuras struck down by the gods (_surair iva mahāsurāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मथितसंकल्पाः संहतयुद्धसंकल्पाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मथितसंकल्पाः नाशितमनोरथाः ॥ ३९–४१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2102,6 +2388,11 @@ the sun with his terrific ray-like the sun with his terrific ray-like arrows.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Filled with wrath in the fray, those bulls among Vānaras (_vānararṣabhāḥ_) rushed toward him as he blazed like the sun with dreadful arrow-rays (_ghorair bāṇagabhastibhiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभ्यधावन्त । तद्दिगभिमुखेनेति शेषः ।
 </details>
 </details>
 
@@ -2201,6 +2492,16 @@ without turning back, abandoned their lives, showing their courage for the sake 
 
 Yet exerting their valor for Rāma&#x27;s sake (_rāmasyārthe parākramya_) and abandoning all regard for their lives (_tyaktajīvitāḥ_), those roaring Vānaras, armed with boulders (_saśilāyudhāḥ_), did not turn back in battle (_anivṛttās tu samare_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्यक्तजीवितास्त्यक्तजीवितेच्छाः । सशिलायुधाः शिलारूपायुधैः सहिताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यक्तजीविताः त्यक्तजीवितेच्छाः । अभिवृत्ताः अभिमुखं प्रवृत्ताः । तुरवधारणे ॥ ४२ – ४३ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2218,6 +2519,12 @@ Dispelling the Vānaras' massive volley of trees and boulders, Indrajit pierces 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 43–44)</summary>
+
+Dire, yet more dire the battle grew, 
+As rocks and trees and arrows flew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2301,6 +2608,16 @@ of deadly hail of trees and rocks.
 
 That mighty-splendored son of Rāvaṇa, victorious in battle (_samitiṃjayaḥ_), dispelled (_vyapohata_) that great, life-destroying shower (_varṣaṃ prāṇaharaṃ mahat_) of trees and boulders.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्यपोहतापसारयति स्म ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यपोहत वारयामास ॥ ४४–४५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2310,6 +2627,12 @@ That mighty-splendored son of Rāvaṇa, victorious in battle (_samitiṃjayaḥ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 45–47)</summary>
+
+The giant shot his shafts like rain, 
+And Vánars fell in myriads slain,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2399,6 +2722,11 @@ was standing at a far-away place, with nine arrows.
 
 Having pierced Gandhamādana with eighteen sharp arrows (_aṣṭādaśaśarais tīkṣṇaiḥ_), he also pierced Nala from afar (_dūrād avasthitam_) with nine.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अष्टादशेत्यादिसार्धश्लोकत्रयमेकान्वयम् ॥ दत्तवरैः वरदत्तैः ॥ ४६ – ४८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2456,6 +2784,12 @@ With seven vitals-cleaving shafts (_marmavidāraṇaiḥ_), that warrior of migh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 48–50)</summary>
+
+Sugríva, Angad, Níla felt 
+The wounds his hurtling arrows dealt,
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] जाम्बवन्तं तु दशभिर्नीलं त्रिंशद्भिरेव च ।  
@@ -2502,6 +2836,11 @@ made them breathless.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 He [pierced] Jāmbavān with ten and Nīla with thirty (_triṃśadbhir eva ca_), and likewise Sugrīva, Ṛṣabha, Aṅgada, and Dvivida—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दत्तवरैर्वरलब्धैः ।
 </details>
 </details>
 
@@ -2566,6 +2905,11 @@ world, tormented other chiefs of monkeys too with many arrows.
 
 —he rendered breathless then (_niṣprāṇān akarot tadā_) with dreadful, sharp, boon-endowed shafts (_ghorair dattavarais tīkṣṇaiḥ_), and [he struck] other foremost Vānaras as well with many arrows.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्यानिति ॥ मूर्च्छितः प्रवृद्धः ॥ ४९-५० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2628,6 +2972,12 @@ Enraged like the intensified fire of universal dissolution (_kālāgnir iva mūr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 51–58)</summary>
+
+His shafts the blood of Gaya drank; 
+Hanúmán reeled and Mainda sank.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] आकुलां वानरीं सेनां शरजालेन पीडिताम् ॥ ५१ ॥  
@@ -2663,6 +3013,11 @@ monkeys, drenched in blood and tormented by a multitude of arrows.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 In that great battle he churned (_nirmamantha_) the divisions of the Vānaras; and [beholding] the Vānara army thrown into confusion (_ākulām_) and tormented by his net of arrows—
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परया प्रीत्या हृष्टः उद्धतः ॥ ५१ ॥
 </details>
 </details>
 
@@ -2719,6 +3074,11 @@ generating a terrific rain of arrows and weapons, destroyed the army of monkeys 
 **52:** —drenched in blood (_kṣatajokṣitām_), that mighty and glorious son of the Rākṣasa king looked on again with supreme delight (_hṛṣṭaḥ sa parayā prītyā_).
 
 **53:** Unleashing a shower of arrows and a dreadful shower of missiles (_śastravarṣaṃ ca dāruṇam_), the mighty Indrajit crushed the Vānara host on every side (_paritas tv indrajid balī_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुनरेवेत्यादिसार्धश्लोकमेकं वाक्यम् ॥ खङ्गादीनि शस्त्राणि । अत्र द्वितीयबलिशब्दो वरदानबलवत्तावाचकः । प्रथमो वीर्यवत्तावाचकः ॥ ५२ ॥
 </details>
 </details>
 
@@ -2780,6 +3140,18 @@ as black cloud downpours the rain.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Leaving his own army behind (_svasainyam utsṛjya_) and advancing swiftly into the Vānara hosts (_vānaravāhinīṣu_) in that great battle, while remaining unseen (_adṛśyamānaḥ_), he rained down a fierce net of arrows as a dark rain-cloud pours down water (_nīlāmbudharo yathāmbu_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वसैन्यं स्वसैन्योपरिभागमुत्सृज्य ।
+
+क्षससैन्योपरि प्रत्यासन्नाकाशदेशे स्थितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वसैन्यं स्वसैन्योपरिभागम् ॥ ५३–५४ ॥
 </details>
 </details>
 
@@ -2912,6 +3284,11 @@ by his conjuring trick.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 In the battle they saw only (_te kevalaṃ saṃdadṛśuḥ_) the sharp-pointed arrows falling among the Vānara hosts; they did not behold that Rākṣasa at all, concealed by illusion (_māyāvigūḍham_), that foe of the lord of the gods.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मायानिगूढं अतएव आवृतं अप्रकाशम् ॥ ५५-५७ ॥
 </details>
 </details>
 
@@ -3047,6 +3424,14 @@ Upon the army of the monkey chiefs he fiercely rained down pikes, swords, and ba
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 59–60)</summary>
+
+Bright as the glances of the sun 
+Came the swift darts they could not shun.
+
+Caught in the arrowy nets he wove.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततो ज्वलनसङ्काशैर्बाणैर्वानरयूथपाः ।  
@@ -3091,6 +3476,11 @@ then looked like Kimshuka trees bearing crimson flowers.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, struck by the flame-bright arrows (_jvalanasaṃkāśair bāṇaiḥ_) of Śakra&#x27;s conqueror, the Vānara troop-leaders [shone] like _kiṃśuka_ trees in full crimson bloom (_praphullā iva kiṃśukāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततो ज्वलनेत्यादिश्लोकद्वयमेकान्वयम् ॥ शरैः तीक्ष्णैरित्यर्थः ॥ ५८-५९ ॥
 </details>
 </details>
 
@@ -3156,6 +3546,11 @@ Blinding the monkeys who gaze skyward and piercing twenty-one Vānara commanders
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 61–65)</summary>
+
+In vain the sons of Raghu strove;
+</details>
+
 <details><summary>मूलम्</summary>
 
 उदीक्षमाणा गगनं केचिन्नेत्रेषु ताडिताः ।  
@@ -3191,6 +3586,22 @@ other and fell down on the floor.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Looking up at the sky (_udīkṣamāṇā gaganam_), some were struck in the eyes by arrows (_netreṣu tāḍitāḥ śaraiḥ_); they stumbled into one another (_viviśur anyonyam_) and fell upon the surface of the earth.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+५५ ॥ प्रफुल्लाः किंशुका इव । आसन्निति शेषः ।  
+५६ ॥ शनैर्नेत्रेषु ताडिता इत्यन्वयः । अन्योन्यं विविशुरन्योन्यगात्रं समाश्लिष्य तस्थुः ।  
+६३ ॥ प्रसक्तं प्रकृतं प्राप्तं ब्रह्मास्त्रमाश्रित्यास्मानावामेवार्दयति ।  
+६४ ॥ नष्टदेहोऽदृष्टदेहः ।  
+६५ ॥ नन्वदृष्टदेहस्यापि संहारसाधनैः शब्दवेध्यादिदिव्यास्त्रैर्हननं कार्यमिति चेन्न, भगवतो ब्रह्मण आज्ञाया मारुतिनेवास्माभिरपि पालनौचित्येनेतत्सहनस्यानौचित्यादित्याशयेनाह-मन्ये इति । अचिन्त्योऽचिन्त्यवैभवः । योऽस्य सकलसंसारस्य प्रभवः स्रष्टा । चकारात्संहर्ता च । स्वयंभूर्हिरण्यगर्भोऽस्ति तस्य भगवत एतदस्त्रमेतदस्त्रवैभवमित्येव मन्ये जानामि, अतस्तत्प्रवृत्तमिमं बाणावपातं मया सहाव्यग्रमना भगवद्ध्यानैकाचित्तो भूत्वा भगवद्ध्यानबलेन सहस्व । धीमन्निति हेतुगर्भविशेषणम् । यतस्त्वमपि ब्रह्मध्यानसंपन्नस्तस्मात्सहस्व । एवं हि भगवदनुग्रहादस्माकमपि जयो भविष्यति, नान्यथेत्यर्थः ।  
+६६ ॥ पतिताग्र्यशूरं पतिता भुवि पतिता अग्र्यशूराः प्रशस्तवोरा यस्मिंस्तत् ।  
+६७ ॥ एतत्सहनस्यानैतदुपरमोपायत्वमपीत्याह- आवामिति । हतहर्षरोषावप्रकाशितहर्षरोषविकारौ, अतएव विसंज्ञाविवावां पतितौ दृष्ट्वा रणाग्र्यलक्ष्मीं समासाद्य ध्रुवमसावमरारिवासं लङ्कां प्रवेक्ष्यति । पश्चाद्यदस्माभिरनुष्ठेयं तत्करिष्याव इति शेषः । रणाग्र्येत्यादिना समूलनाशाक्तिः सूचिता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विविशुरन्योन्यं अन्योन्योपर्यालम्बनार्थं पेतुरित्यर्थः ॥ ६० ॥
 </details>
 </details>
 
@@ -3290,6 +3701,13 @@ also a monkey named Kumuda.
 
 **65:** With lances, pikes, and sharp arrows charged with _mantras_ (_mantrasaṃhitaiḥ_), Indrajit, that foremost of Rākṣasas, pierced all those tigers among monkeys (_hariśārdūlān sarvāṃs tān_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हनुमन्तमित्यादिचतुः-श्लोक्येकान्वया ॥ ६१ ॥
+
+केसरिमित्यार्षम् ॥ ६२ – ६४ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -3309,6 +3727,15 @@ Pelted by Indrajit's sun-bright arrow-showers, Rāma regards them as mere raindr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Ráma, by the darts oppressed, 
+His brother chieftain thus addressed:
+
+'See, first this giant warrior sends 
+Destruction, mid our Vánar friends,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3359,6 +3786,11 @@ and Lakshmana.
 
 Having pierced the foremost Vānara troop-leaders with maces (_gadābhiḥ_) and golden-hued arrows (_bāṇais tapanīyavarṇaiḥ_), he rained upon Rāma and Lakṣmaṇa (_salakṣmaṇam_) networks of arrow-showers gleaming like the rays of the sun (_bhāskararaśmikalpaiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गदाभिरित्येतत् पूर्वोक्तप्रासादीनामुपलक्षणम् ॥ ६५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3370,6 +3802,12 @@ Having pierced the foremost Vānara troop-leaders with maces (_gadābhiḥ_) and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 67–68)</summary>
+
+And now his arrows thick and fast 
+Their binding net around us cast.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3423,6 +3861,11 @@ follows:
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Being rained upon by those showers of arrows, Rāma, of supremely wondrous majesty (_paramādbhutāśrīḥ_), disregarded them as mere drops of rain (_dhārānipātān iva tān acintya_), and looking meaningly at Lakṣmaṇa (_samīkṣamāṇaḥ_), spoke thus:
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बाणवर्षैः बाणनिरन्तरपातैः । अभिवर्ष्यमाणः अभितः पात्यमानः स रामः । तान् बाणवर्षान् । धारानिपातानिव लघूनचिन्त्य । बाणवर्षं तृणीकृत्येत्यर्थः । अत्र हेतुमाह – परमेति । अत्यन्ताश्चर्यकरधैर्य समृद्धिः सन् लक्ष्मणं समीक्षमाणः स्वस्वभावावलम्ब नेन ब्रह्मास्त्रप्रतिक्रियां कर्तुमुद्युक्तमिङ्गितैरभिवीक्षमाणः सन्नित्युवाच ॥ ६६ ॥
 </details>
 </details>
 
@@ -3483,6 +3926,11 @@ monkeys and tormenting us incessantly with his sharp arrows."
 
 “O Lakṣmaṇa, having recourse once again to the missile of Brahmā (_brahmāstram āśritya_) and striking down the Vānara army, this lord of Rākṣasas, the foe of the lord of the gods, relentlessly torments us (_asmān ardayati prasaktam_) with sharp arrows.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+असौ ब्रह्मास्त्रं ब्रह्मास्त्रमत्रं । आश्रित्य । प्रहरन्निति शेषः ॥ ६७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3494,6 +3942,12 @@ monkeys and tormenting us incessantly with his sharp arrows."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To Brahmá's grace the chieftain owes 
+The matchless power and might he shows;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3544,6 +3998,11 @@ visible be killed in the battle today?
 
 “Granted boons by the Self-born [Brahmā] (_svayaṃbhuvā dattavaraḥ_), composed and keeping his dreadful body concealed (_antarhitabhīmakāyaḥ_), how indeed can Indrajit, whose form is unseen (_naṣṭadehaḥ_) and whose missile is upraised, be slain in battle today?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नष्टदेहः अदृष्टदेहः । तत्र हेतुः –अन्तर्हितभीमकाय इति ॥ ६८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3555,6 +4014,12 @@ visible be killed in the battle today?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And mortal strength in vain contends 
+With him whom Brahmá's self befriends.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3610,6 +4075,11 @@ with me today the hail of arrows here."
 
 “I deem the blessed Self-born Lord [Brahmā] to be of inconceivable might (_svayaṃbhūr bhagavān acintyaḥ_); this missile belongs to him, who is the creator of this universe (_prabhavaś ca yo &#x27;sya_). Endure here today with me, O wise one (_dhīman_), with an unruffled mind (_avyagramanāḥ_), this shower of arrows (_bāṇāvapātam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तर्हि तत्र प्रतिक्रिया कर्तव्येत्यत्राह – मन्य इति ॥ स्वयम्भूः अचिन्त्यः अचिन्त्यप्रभाव इति मन्ये । तत्र हेतुमाह — यस्येति । एतदस्त्रं यस्य यद्देवताकं । यः अस्यास्त्रस्य प्रभवः उत्पत्तिकारणं । सोचिन्त्यः । तर्ह्यावाभ्यां किं कर्तव्यमित्यत्राह – बाणेति । धीमन् आपत्सु न चलितव्यमिति ज्ञानिन् ॥ ६९-७० ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -3629,6 +4099,12 @@ Foretelling that Indrajit will retire to Laṅkā once he sees them fallen motio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 71–72)</summary>
+
+Then let us still with dauntless hearts 
+Endure this storm of pelting darts.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3739,6 +4215,11 @@ laurels of battle in its beginning itself."
 
 “When he sees the two of us fallen unconscious (_patitau visaṃjñau_), ceased from battle (_nivṛttayuddhau_), and bereft of joy and wrath (_hataharṣaroṣau_), he will surely enter the abode of the gods&#x27; foes [Laṅkā] (_amarārivāsam_), having won the supreme glory of battle (_raṇāgryalakṣmīm_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गतरोषहर्षौ मूर्च्छिताविति यावत् । अमरारिवासं लङ्कां । रणाग्रलक्ष्मीं विजयलक्ष्मीं । अग्रपदेन रणमूललक्ष्मीर्न ग्रहीतुं शक्येत्युच्यते । एतेन मूलघातः कर्तुं न शक्यत इत्युच्यते ॥ ७१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3750,6 +4231,12 @@ laurels of battle in its beginning itself."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Soon must we sink bereaved of sense; 
+And then the victor, hurrying hence,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4041,6 +4528,11 @@ _____________
 
 _Tilaka_ glosses विशस्तौ as afflicted (पीडितौ) and _Śiromaṇi_ as seemingly slain (हिंसितसदृशौ बभूवतुः), whereupon Indrajit roared in triumph and returned to Laṅkā.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विशस्तौ पीडितौ । तौ पतितौ विदर्शयित्वा दृष्ट्वा ननाद ॥ ७२-७४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4054,6 +4546,21 @@ _Tilaka_ glosses विशस्तौ as afflicted (पीडितौ) and _Ś
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Will seek his father in his hall 
+And tell him of his foemen's fall.'
+
+He ceased: o'erpowered by shaft and spell 
+The sons of Raghu reeled and fell.
+
+The Rákshas on their bodies gazed; 
+And, mid the shouts his followers raised,
+
+Sped back to Lanká to relate 
+In Rávan's hall the princes' fate.
+</details>
 
 <details><summary>मूलम्</summary>
 

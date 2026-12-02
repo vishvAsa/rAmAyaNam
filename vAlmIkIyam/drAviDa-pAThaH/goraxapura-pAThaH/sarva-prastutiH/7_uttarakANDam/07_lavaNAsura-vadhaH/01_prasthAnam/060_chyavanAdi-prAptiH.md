@@ -46,6 +46,11 @@ As Rāma and Lakṣmaṇa converse through a temperate spring night, Rāma enter
 
 While Rāma and Lakṣmaṇa were thus conversing together (_tayoḥ saṃvadator evam_), there arrived a vernal night (_vāsantikī niśā prāptā_), neither cold nor oppressive with heat (_na śītā na ca gharmadā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तयोरित्यादि ॥ वासन्तिकी वसन्ते भवा । एवं । प्रतिदिवसं संवदतोर्धर्मसंवादं कुर्वतोः । तत्पूर्वं प्रजारक्षणं कुर्वतोरिति शेषः । वासन्तिकी निशा प्राप्तेति । कालान्तर इति शेषः । एतेन वसन्ते समानीता देवी पुनर्वसन्ते त्यक्तेति सूचयति । इदं च कालवचनमृषिकार्योचितत्वप्रदर्शनार्थम् ॥ १-२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -71,6 +76,11 @@ While Rāma and Lakṣmaṇa were thus conversing together (_tayoḥ saṃvadato
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, at stainless dawn (_prabhāte vimale_), having performed his morning rites (_kṛta-paurvāhṇika-kriyaḥ_), Kākutstha, well versed in the affairs of his citizens (_paura-kāryavit_), proceeded to the hall of public audience (_abhicakrāma ... darśanam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दर्शनमभिचक्राम । प्रजा दृश्यन्ते यत्र स्थाने तत्स्थानं दर्शनमभिचक्राम जगाम ।
 </details>
 </details>
 
@@ -104,6 +114,20 @@ Then, at stainless dawn (_prabhāte vimale_), having performed his morning rites
 
 **4:** “Placing Cyavana of Bhṛgu’s line at their head (_bhārgava-cyavanaṃ caiva puraskṛtya_), these great sages, dwellers upon the banks of the Yamunā (_yamunā-tīra-vāsinaḥ_), filled with eager haste (_kṛta-tvarāḥ_) and delight (_prīyamāṇāḥ_), O tiger among men, are pressing for an audience with you, the great king (_darśanaṃ te mahārājñaś codayanti_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतिहताः । द्वारि निरुद्धा इत्यर्थः ।
+
+भृगुगोत्रापत्यं च्यवनं पुरस्कृत्य हे महाराज, तव दर्शनं प्रत्यस्मांश्चोदयन्ति प्रेरयन्ति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्वारि प्रतिहताः निरुद्धा इत्यर्थः ॥ ३ ॥
+
+भृगोर्गोत्रापत्यं भार्गवः स चासौ च्यवनश्च तं । महाराज्ञः महाराजस्य । दर्शनं प्रति अस्मदादीन चोदयन्ति प्रेरयन्ति । महाराज्ञश्चोदयन्तीति च पाठः ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -131,6 +155,16 @@ Then, at stainless dawn (_prabhāte vimale_), having performed his morning rites
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing those words of his, Rāma, knower of dharma (_dharmavit_), declared: “Let those illustrious twice-born ones, headed by Bhārgava [Cyavana] (_bhārgava-pramukhā dvijāḥ_), be ushered in (_praveśyantām_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भार्गवप्रमुखाश्च्यवनप्रमुखाः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भार्गवप्रमुखाः च्यवनप्रमुखाः ॥ ५-६ ॥
 </details>
 </details>
 
@@ -198,6 +232,22 @@ More than a hundred radiant ascetics enter Rāma’s palace bearing sacred tīrt
 
 **8:** Those twice-born ones, bearing full pitchers consecrated with waters from all sacred fords (_pūrṇa-kalaśaiḥ sarva-tīrthāmbu-satkṛtaiḥ_), brought along abundant fruits and roots (_gṛhītvā phala-mūlaṃ ca ... bahu_) and presented them to Rāma (_rāmasyābhyāharan_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ लवणासुरपीडितऋषीणां रामसमीपागमनम् — तयोरिति । एवं संवदतोः प्रतिदिनसं धर्मसंवादं कुर्वतोः । तत्पूर्वं प्रजारक्षणं कुर्वतोरिति यावत् । वासन्तिकी वसन्तकालभवा निशा प्राप्ता । कालान्तरे इति शेषः । इदं कालवचनं ऋषिकार्योचितत्वप्रदर्शनाथंम् ।
+
+६ ॥ समधिकं किंचिदधिकं शतम् ।
+
+७ ॥ पूर्णकलशैरुपलक्षिताः ।
+
+८ ॥ फलमूलं गृहीत्वा रामस्याभ्याहरन् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समधिकं अधिकसहितम् ॥ ७-१२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -255,6 +305,13 @@ More than a hundred radiant ascetics enter Rāma’s palace bearing sacred tīrt
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing Rāma’s words (_rāmasya bhāṣitaṃ śrutvā_), all those great sages sat down (_niṣeduḥ_) upon those golden ascetic seats of lovely splendor (_bṛsīṣu rucirākhyāsu ... kāñcanīṣu_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१० ॥ उपविश्यताम् । एषु भवद्भिरिति शेषः ।
+
+११ ॥ रुचिराख्यासु रुचिरशोभासु ।
 </details>
 </details>
 
@@ -316,6 +373,16 @@ Declaring himself completely at the sages’ command and pledging his kingdom an
 
 “What is the purpose of your coming (_kim āgamana-kāryaṃ vaḥ_)? What may I do with concentrated mind (_kiṃ karomi samāhitaḥ_)? I stand ready to be commanded by the great sages (_ājñāpyo ’haṃ maharṣīṇām_), happily fulfilling every wish (_sarva-kāmakaraḥ sukham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१२ ॥ किं करोमि किं कुर्याम् । सर्वकामकरः सर्वाभीष्टसाधकः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किं करोमि किं कुर्यां । सर्वकामकरः सर्वाभीष्टसाधकः ॥ १३-१४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -341,6 +408,11 @@ Declaring himself completely at the sages’ command and pledging his kingdom an
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “This entire kingdom (_idaṃ rājyaṃ ca sakalam_) and the very life abiding within my heart (_jīvitaṃ ca hṛdi sthitam_)—all of this exists for the sake of the twice-born (_dvidārtham_, i.e., _dvijārtham_); this truth I speak to you (_satyam etad bravīmi vaḥ_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१३ ॥ हृदि स्थितम् । हृत्पुण्डरीकप्रदेशे स्थितमित्यर्थः ।
 </details>
 </details>
 
@@ -368,6 +440,16 @@ Declaring himself completely at the sages’ command and pledging his kingdom an
 
 Hearing those words of his (_tasya tad vacanaṃ śrutvā_), a mighty shout of “Well said!” (_sādhukāro mahān abhūt_) arose from those sages of fierce austerity (_ṛṣīṇām ugra-tapasām_) dwelling upon the Yamunā’s banks.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१४ ॥ साधुकारः साधुसाध्विति शब्दप्रयोगः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+साधुकारः साधु साध्विति संभाषणम् ॥ १५
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -394,6 +476,16 @@ Hearing those words of his (_tasya tad vacanaṃ śrutvā_), a mighty shout of �
 
 And filled with great joy (_harṣeṇa mahatā vṛtāḥ_), those high-souled ones declared: “Fitting indeed is this (_upapannam_), O best of men, for you alone upon this earth, and for no other (_tavaiva bhuvi nānyataḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१५ ॥ तवैवोपपन्नं त्वय्येवेदृशं वचो युक्तं नान्यतो नान्यस्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+॥ नान्यतः नान्यस्य ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -419,6 +511,18 @@ And filled with great joy (_harṣeṇa mahatā vṛtāḥ_), those high-souled 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Many mighty kings of old (_bahavaḥ pārthivā ... atikrāntā mahābalāḥ_), O monarch, weighing the gravity of the task (_kāryasya gauravaṃ matvā_), would not consent to make a vow (_pratijñāṃ nābhyarocayan_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१६ ॥ कार्यस्य गौरवं मत्वा तच्छ्रवणादुत्तरमपि करिष्यामीति प्रतिज्ञां नाभ्यरोचयन्न कुर्वन्ति । अशक्यत्वेनेति भावः । भवांस्त्वर्थमश्रुत्वैव प्रतिज्ञातवानित्याश्चर्यम् ।
+
+१७ ॥ तदाहत्वयेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कार्यस्य गौरवं मत्वा ततः पूर्वं करिष्यामीति प्रतिज्ञां नाभ्यरोचयन् न कुर्वन्ति । अशक्यनियोगापत्तिभयादिति शेषः ॥ १७-१८ ॥
 </details>
 </details>
 
@@ -455,6 +559,13 @@ And filled with great joy (_harṣeṇa mahatā vṛtāḥ_), those high-souled 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “You, however, out of reverence for brahmins (_brāhmaṇa-gauravāt_), have made this pledge without even considering the cause (_kṛtā pratijñā hy anavekṣya kāraṇam_); therefore you will surely accomplish it—there is no doubt (_tataś ca kartā hy asi nātra saṃśayaḥ_)—and it befits you to deliver the sages from great peril (_mahābhayāt trātum ṛṣīṃs tvam arhasi_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+६० ॥ अथ ऋषिभिः स्वकार्यनिवेदनम्—एवं ब्रुवद्भिः । भयत्राणमिति शेषः । ऋषिभिः । प्रेरित इति शेषः । किं कार्यम् । किं जन्यभयत्राणं कार्यमित्यर्थः ।
+
+२ ॥ लोलायाः पुत्रो लोलापुत्रः ।
 </details>
 </details>
 

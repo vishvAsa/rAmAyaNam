@@ -81,6 +81,11 @@ Roaring aloud, those rākṣasa-clouds (_rākṣasāmbudāḥ_) showered upon th
 
 Dark-hued yet stainlessly radiant (_śyāmāvadātaḥ_), Viṣṇu—hemmed in by those blue-black foremost night-rovers (_nīlair naktañcarottamaiḥ_)—shone like a peak of collyrium (_añjana-girīva_) ringed by rain-pouring clouds (_varṣamāṇaiḥ payodharaiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+श्यामः सन्नवदातः शुभ्रः श्यामावदातः निर्मल इत्यर्थः । अञ्जनगिरीवेति विभक्तिलोपश्छान्दसः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -122,6 +127,13 @@ _________________
 **3:** As locusts swarm upon a grain-field (_śalabhā iva kedāram_), as gnats gather about a mountain (_maśakā iva parvatam_), as gadflies flock to a jar of nectar (_amṛta-ghaṭaṃ daṃśāḥ_), and as sea-monsters plunge into the ocean—
 
 **4:** —even so did the arrows loosed from rākṣasa bows (_rakṣo-dhanur-muktāḥ_), swift as thunderbolts, wind, and thought (_vajrānila-manojavāḥ_), enter into Hari, just as all the worlds merge into him at cosmic dissolution (_lokā iva viparyaye_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनृतघटं मधुघटं । दंशाः वनमक्षिकाः ॥ ३ ॥
+
+वज्राः वज्रधारा इव स्थिताः अनिलमनोजवाश्च । विपर्यये संहारकाले । हरिं लोकाः प्रजा इव ॥ ४-५ ॥
 </details>
 </details>
 
@@ -184,6 +196,11 @@ Charioteers mounted in their chariots (_syandanaiḥ syandana-gatāḥ_), elepha
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Those mountain-like chiefs of the rākṣasas (_rākṣasendrā giri-nibhāḥ_), assailing him with arrows, spears, swords, and javelins (_śakty-ṛṣṭi-tomaraiḥ_), left Hari without room to breathe (_nirucchvāsaṃ hariṃ cakruḥ_), even as breath-restraints (_prāṇāyāmāḥ_) check a twice-born sage.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हरिं निरुच्छ्वासं चक्रुः उच्छ्वासा नवसरवन्तं कृतवन्तः ॥ ६-७ ॥
 </details>
 </details>
 
@@ -419,6 +436,11 @@ On 7.7.53, reading असिप्रहारैः (‘by sword-strokes’), b
 
 With whetted arrows (_niśitaiḥ śaraiḥ_) drawn to the full stretch of the bow (_pūrṇāyatotsṛṣṭaiḥ_), thunderbolt-tipped and swift as thought (_vajra-vaktrair manojavaiḥ_), Viṣṇu cut them down by hundreds and by thousands.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्णायततया उत्सृष्टैः वज्रवक्त्रैः वज्रमिवाकुण्ठं वक्रं येषां तैः ॥ ८-९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -484,6 +506,11 @@ _________________
 
 Blown by Hari with all the force of his breath (_sarva-prāṇena_), that water-born king of conches (_ambujaḥ śaṅkha-rāṭ_) roared with a dreadful reverberation (_bhīma-nirhādaḥ_), as though making the three worlds tremble (_trailokyaṃ vyathayann iva_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अम्बुजः शङ्खः । सर्वप्राणेन सर्वबलेन । ध्मातः आध्मानितः ॥ १०-११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -545,6 +572,11 @@ That roar of the king of conches (_śaṅkha-rāja-ravaḥ_) then struck terror 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Horses could no longer keep their footing (_na śekur aśvāḥ saṃsthātum_); elephants lost their rutting fury (_vimadāḥ_); and heroes toppled from their chariots (_syandanebhyaś cyutāḥ_), sapped of strength by the conch&#x27;s blast (_śaṅkha-rāvita-durbalāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुञ्जराभवन्नित्यार्षः संधिः । भवन्निति वा च्छेदः । शङ्करावितेन शङ्खध्वनिना । स्वार्थे णिः ॥ १२-१८ ॥
 </details>
 </details>
 
@@ -768,6 +800,11 @@ _________________
 
 **19:** —even so did shafts (_śarāḥ_), loosed from the Śārṅga bow and sped by Nārāyaṇa (_nārāyaṇeritāḥ_), rush swiftly forth as arrows (_nirdhāvantīṣavas tūrṇam_) by the hundreds and the thousands.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शार्ङ्गविनिर्मुक्ता इत्येतद्विवृणोति – निर्धावन्तीति ॥ १९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -811,6 +848,13 @@ _________________
 
 **22:** —even so did all those rākṣasas (_te rākṣasāḥ sarve_), put to flight by the almighty Viṣṇu (_viṣṇunā prabhaviṣṇunā_), scatter in rout (_dravanti drāvitāḥ_), while others lay stretched out lifeless upon the earth (_śāyitāś ca mahītale_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्वीपिनः क्षुद्रव्याघ्राः ॥ २० ॥
+
+आखवो मूषिकाः ॥ २१-२२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -842,6 +886,11 @@ _________________
 
 Having slain thousands of rākṣasas (_rākṣasānāṃ sahasrāṇi nihatya_), Madhusūdana filled his water-born conch with breath (_vārijaṃ pūrayām āsa_), even as Indra, king of the gods, fills a rain-cloud (_toyadaṃ surarāḍ iva_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुरराडिवेति इन्द्रस्य मेघनियन्तृत्वात्तथोक्तम् ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -872,6 +921,11 @@ Having slain thousands of rākṣasas (_rākṣasānāṃ sahasrāṇi nihatya_)
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Terrified by Nārāyaṇa&#x27;s arrows (_nārāyaṇa-śara-trastam_) and utterly dazed by the conch&#x27;s roar (_śaṅkha-nāda-suvihvalam_), the shattered rākṣasa army (_prabhagnaṃ rākṣasaṃ balam_) fled headlong toward Laṅkā (_laṅkām abhimukham_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राक्षसं रक्षःसंबन्धि ॥ २४-२८ ॥
 </details>
 </details>
 
@@ -1036,6 +1090,11 @@ Flung aloft his arm with its dangling ornaments (_utkṣipya lambābharaṇam_),
 
 Even as Sumālī roared (_sumāler nardataḥ_), Viṣṇu severed the head of his charioteer (_śiro yantuḥ_) with its gleaming earrings (_jvalita-kuṇḍalam_); and the horses of that rākṣasa bolted wildly astray (_bhrāntāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यन्तुः सारथेः । भ्रान्ताः नष्टसारथिकत्वादनवस्थितगतिका इत्यर्थः ॥ २९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1066,6 +1125,11 @@ Even as Sumālī roared (_sumāler nardataḥ_), Viṣṇu severed the head of h
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 By those panicked, stampeding steeds (_tair aśvair bhrāntaiḥ_) was Sumālī, lord of the rākṣasas, whirled helplessly about (_bhrāmyate_), even as a man devoid of steadfastness (_dhṛti-hīnaḥ_) is swept astray by runaway sense-steeds (_indriyāśvaiḥ paribhrāntaiḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इन्द्रियार्थैरश्वैः धृतिहीनो नरः यथा तथा सुमाली बभ्रामेत्यर्थः ॥ ३०-३३ ॥
 </details>
 </details>
 
@@ -1204,6 +1268,11 @@ _________________
 
 Then, sounding the twang of his bowstring (_maurvī-svanaṃ kṛtvā_), the Blessed Lord, creator of all beings (_bhagavān bhūta-bhāvanaḥ_), the slayer of foes (_ari-niṣūdanaḥ_), unleashed floods of arrows (_bāṇaughān_) against Mālī.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मौर्वीस्वनं श्रुत्वेत्यनेन मालिशरस्याच्छिन्नगतिर्गम्यते ॥ ३४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1234,6 +1303,11 @@ Then, sounding the twang of his bowstring (_maurvī-svanaṃ kṛtvā_), the Ble
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Reaching Mālī&#x27;s body (_māli-deham āsādya_), those arrows—gleaming like thunderbolts and lightning (_vajra-vidyut-prabhāḥ_)—drank deep of his blood (_pibanti rudhiraṃ tasya_), even as serpents drink the essence of nectar (_nāgā iva sudhā-rasam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नागाः सर्पाः । सुधारसं अमृतं गरुडानीतम् ॥ ३५ ॥
 </details>
 </details>
 
@@ -1268,6 +1342,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having forced Mālī to turn his face away (_mālinaṃ vimukhaṃ kṛtvā_), the Bearer of Conch, Discus, and Mace (_śaṅkha-cakra-gadādharaḥ_) struck down Mālī&#x27;s diadem (_māli-maulim_), his banner, his bow, and his steeds (_vājinaś ca_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मालिमौलिं मालिमुकुटम् ॥ ३६-३७ ॥
 </details>
 </details>
 
@@ -1436,6 +1515,13 @@ When Lord Viṣṇu was thus turned away by Garuḍa on account of Mālī (_par�
 
 **42:** Gleaming like the orb of the sun (_sūrya-maṇḍalābhāsam_) and illuminating the whole sky with its own radiance (_sva-bhāsā bhāsayan nabhaḥ_), that discus, resembling the wheel of Time (_kāla-cakra-nibham_), sheared off the head of Mālī (_māleḥ śīrṣam apātayat_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गरुडाः पक्षिणः तदीशानं वैनतेयम् ॥ ३८-४० ॥
+
+हरिहयानुजः इन्द्रानुजः ॥ ४१-४४ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1536,6 +1622,11 @@ Thereupon the overjoyed gods (_suraiḥ saṃsahṛṣṭaiḥ_), crying ‘Well
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding Mālī slain (_mālinaṃ nihataṃ dṛṣṭvā_), both Sumālī and Mālyavān, scorched by grief (_śoka-santaptau_), fled with their armies straight back toward Laṅkā (_laṅkām eva pradhāvitau_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वप्राणसमीरितः सर्वबलेन प्रवर्तितः ॥ ४५-४९ ॥
 </details>
 </details>
 
@@ -1707,6 +1798,11 @@ With bow-loosed thunderbolts of choicest arrows (_bāṇa-varāśanībhiḥ_), N
 
 Its parasols shattered (_bhinnātapatram_), its missiles tumbling down (_patamānam astram_), its orderly attire stripped away by arrows (_apadhvasta-vinīta-veṣam_), with entrails spilling out (_vinissṛtāntram_) and eyes rolling in terror (_bhaya-lola-netram_), that army grew utterly frenzied (_unmattataram_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अशनीभिरित्यार्षो दीर्घः ॥ ५० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1741,6 +1837,11 @@ Its parasols shattered (_bhinnātapatram_), its missiles tumbling down (_patamā
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Alike in pitch and panic (_samaṃ babhūvuḥ_) were the cries and stampedes (_ravāś ca vegāś ca_) of the night-rovers and their elephants—crushed by the Primeval Lion (_purāṇa-siṃhena vimarditānām_)—and those of elephants mauled by a lion (_siṃhārditānām_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उन्मत्ततरं अतिशयेन विस्मृतस्वपरविवेकम् ॥ ५१ ॥
 </details>
 </details>
 
@@ -1777,6 +1878,11 @@ Alike in pitch and panic (_samaṃ babhūvuḥ_) were the cries and stampedes (_
 
 Hemmed in by dense nets of Hari&#x27;s arrows (_hari-bāṇa-jālaiḥ_) and flinging aside their own bundles of shafts (_sa-bāṇa-jālāni samutsṛjantaḥ_), those night-rover storm-clouds (_naktañcara-kāla-meghāḥ_) fled like dark rain-clouds rent apart by the wind (_vāyu-prabhinnāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुराणासिंहेन नरसिंहेन ॥ ५२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1812,6 +1918,11 @@ Hemmed in by dense nets of Hari&#x27;s arrows (_hari-bāṇa-jālaiḥ_) and fli
 
 Their heads lopped off by discus-blows (_cakra-prahārair vinikṛtta-śīrṣāḥ_), their limbs pulverized by mace-strokes (_gadā-prahāraiḥ_), and cloven in twain by fierce onslaughts (_abhiprahārair dvividhā vibhinnāḥ_), the rākṣasa chiefs crashed down like mountains (_patanti śailā iva_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समुत्सृजन्तः व्यक्तवन्तः ॥ ५३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1846,6 +1957,11 @@ Their heads lopped off by discus-blows (_cakra-prahārair vinikṛtta-śīrṣā
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With those night-rovers resembling dark blue clouds (_nīla-balāhakopamaiḥ_), their jeweled necklaces and earrings dangling loose (_vilambamānair maṇi-hāra-kuṇḍalaiḥ_), falling ceaselessly like felled blue mountains (_nipātyamānair iva nīla-parvataiḥ_), the expanse appeared seamlessly strewn (_dadṛśe nirantaram_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्विविधया द्विप्रकारेण विभिन्नाः । खण्डिता इत्यर्थः ॥ ५४-५५ ॥
 </details>
 </details>
 

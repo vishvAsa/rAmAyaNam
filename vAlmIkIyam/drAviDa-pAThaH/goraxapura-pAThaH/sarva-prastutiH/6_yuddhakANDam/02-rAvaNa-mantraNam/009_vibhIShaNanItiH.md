@@ -110,6 +110,20 @@ _________________
 
 **5:** all those rākṣasas, filled with supreme wrath and blazing as it were with fiery energy (_pradīptā iva tejasā_), sprang up (_samutpatya_) and spoke to Rāvaṇa:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुबाणानीति बहुव्रीहिः । विपुलाम्बुभान्निर्मलजलकान्तीन् ।
+
+किमब्रुवंस्तदाह—अद्येति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ निकुम्भमतमेवानुसरन्तः सर्वेपि प्रधाना अहमहमिकया समुत्थाय शत्रुवधोद्युक्ताः । तमुद्योगं नीतिशास्त्रज्ञो विभीषणः प्रतिषिद्धवानित्याह । तत इत्यादि श्लोकषट्कमेकं वाक्यम् ॥ आदौ निकुम्भोपादानं निकुम्भमतानुसरणसूचनार्थम् ॥ १-४ ॥
+
+समुत्पत्य आसनेभ्यः समुत्थाय ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -155,6 +169,11 @@ pitiable Hanuma by whom Lanka was attacked."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Today we shall slay Rāma, and Sugrīva together with Lakṣmaṇa, and that wretched Hanūmān by whom Laṅkā was ravaged (_laṅkā yena pradharṣitā_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रधर्षितेत्यनन्तरमितिकरणं द्रष्टव्यम् ॥ ६ ॥
 </details>
 </details>
 
@@ -219,6 +238,16 @@ seize weapons, were made to sit again by saluting them with joined palms and spo
 
 Restraining (_vārayitvā_) all those warriors who had seized their weapons, and making them sit down once more (_punaḥ pratyupaveśya_), Vibhīṣaṇa joined his palms and spoke these words:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विभीषणस्तान्सर्वान्वारयित्वा पुनः प्रत्युपवेश्य स्थापयित्वा रावणं प्रति प्राञ्जलिर्भूत्वा वाक्यमब्रवीत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्रियाभेदात्तानित्यस्य न पुनरुक्तिः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -273,6 +302,27 @@ prowess, as stated by wise men."
 
 “Even regarding an objective (_yo &#x27;rthaḥ_) that cannot be achieved through the three peaceful expedients [conciliation, gifts, and dissension] (_upāyais tribhiḥ_), O dear sire (_tāta_), wise statesmen declare that the occasions for using force (_vikramakālān_) are appropriate only at specific junctures (_tān yuktān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इदंपदार्थमाह—उपायेति ।  
+१२ ॥ ततः किं तत्राह—कामेति । कामरूपेत्यादिषु पुंस्त्वमार्षम् ।  
+१३ ॥ ततोऽपि किं तत्राह—काकुत्स्थमिति । विवृतं स्पष्टम् । वपुः । धृतेति शेषः ।  
+१४ ॥ भरतप्रेषितत्ववचनेनापि किं तत्राह—स हीति । सेनां वानरसेनां समुत्थाप्य युङ्क्त्वा स्वीकबुद्ध्या क्षिप्रमेवोपयास्यति । अस्मानिति शेषः ।  
+१५ ॥ ततः किमिति प्रश्ने । मध्येमार्गं प्रहरामेति बकवद्धरणमन्त्रमाह—तत इति । यामेति लोडुत्तमः ।  
+१७ ॥ उक्तमन्त्रात्कार्यसिद्धिमाह—एवं चेदिति । एवमस्मदुक्तमुपश्रुत्य यद्येषोऽनुजानाति तदा सर्वथास्मदीयमनयं कैतवमुपसर्पेतां प्राप्नुयाताम्, ततश्चापनीतेन कैतवकृतप्रहारेणावश्यमेव जीवितं जहताम् । जहेतामिति यावत् ।  
+१८ ॥ कौम्भकर्णिः कुम्भकर्णापत्यम् ।  
+२० ॥ अत्र वानरान् । अस्यां सेनायां स्थितान्वानरानित्यर्थः ।  
+२१ ॥ सृक्कामोष्ठप्रान्तम् ।  
+२२ ॥ वारुणं मधु मद्यम् । एतेन क्षौद्रव्यावृत्तिः ।  
+२४ ॥ कतकरीत्यात्र सर्गाविच्छेदः ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डेऽष्टमः सर्गः ।  
+४ ॥ समुत्पत्योत्थाय ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रहस्तादीनां प्रधानानां संनिहितत्वाद्रावणि वा रावणं वा प्रत्युक्तिः । मध्ये कचित्सचिवान्प्रति वोक्तिः । विक्रमस्य नायमवसर इति दर्शयितुं सामान्येन विक्रमकालानाह–अप्युपायैरिति ॥ तातेत्यभिमुखीकरणाय संबोधनं । त्रिभिः सामदानभेदरूपैः । उपायैरपि योर्थः लब्धुं न शक्यते तस्य सिद्धये । तान् नीतिशास्त्रप्रसिद्धान् । विक्रमकालान् युक्तानाहुः । तदुक्तं कामन्दकेन – सामादीनामुपायानां त्रयाणां विफले नये । विनयेन्नयसंपन्नो दण्डं दण्ड्येषु दण्डभृत् इति ॥ तथाच नायं दण्डस्य काल इत्युक्तम् ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -326,6 +376,17 @@ an enemy or who stand struck down by fate."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Acts of martial force (_vikramāḥ_), O sire, succeed only when undertaken according to rule after careful examination (_parīkṣya vidhinā kṛtāḥ_) against foes who are heedless (_pramatteṣu_), assailed by others (_abhiyukteṣu_), or stricken by adverse fate (_daivena prahateṣu ca_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत इति । कौम्भकर्णिरेवायं निकुम्भः परैः सहितस्तं पुनराह ।  
+तानेव कालानाह—प्रमत्तेष्वसावधानेषु, अभियुक्तेषु शत्र्वन्तराक्रान्तेषु । दैवेन प्रहतेषु । महारोगादिनेति शेषः । परीक्ष्य । उक्तविक्रमप्रवृत्तिनिमित्तसत्तां परीक्ष्येत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं दण्डस्याकालिकत्वं दण्ड्यत्वं च ते शत्रोर्नास्तीत्यभिप्रायेणाह – प्रमत्तेष्विति ॥ प्रमत्तेषु अनवधानेषु । विषयासक्तेष्वित्यर्थः । अभियुक्तेषु ज्ञानिषु । विरक्तेष्विति यावत् । यद्वा सामन्तैराक्रान्तेषु । दैवेन भाग्येन । प्रहृतेषु क्षीयमाणसंपत्स्वित्यर्थः । चकाराद्बालवृद्धादिषु । विधिना नीतिशास्त्रोक्त रीत्या । परीक्ष्य मन्त्रिभिर्विचार्य । कृताः विक्रमाः विग्रहाः सिध्यन्ति । नान्यत्रेत्यर्थः । यथाह कामन्दकः— बालो वृद्धो दीर्घरोगी तथा ज्ञातिबहिष्कृतः । भीरुको भीरुकजनो लुब्धो लुब्धजनस्तथा ॥ विरक्तप्रकृतिश्चैव विषयेष्वतिसक्तिमान् । अनेकचित्तमन्त्रश्च देवब्राह्मणनिन्दकः ॥ दैवोपहतकश्चैव दैवचिन्तक एव च । दुर्भिक्षव्यसनोपेतो बलव्यसनसंयुतः ॥ अदेशस्थो बहुरिपुर्युक्तोऽकालेन यश्च सः । सत्यधर्म व्यपेतश्च विंशतिः पुरुषा अमी ॥ एतैः सन्धि न कुर्वीत विगृह्णीयात्तु केवलं इति ॥ ९ ॥
 </details>
 </details>
 
@@ -382,6 +443,16 @@ conquered."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “How then do you wish to overpower (_dharṣayitum icchatha_) that Rāma, who is ever vigilant (_apramattam_), bent on victory (_vijigīṣum_), established in strength, master of his wrath (_jitaroṣam_), and impossible to assail?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रकृतो विक्रमार्नहं एव काल इत्याह—अप्रमत्तमिति । विजिगीषुम् । अनेन शत्र्वन्तरराहित्यम् । बले दैवबले स्थितम् । जितरोषमित्यनेन मौर्यराहित्यम् । दुराधर्षत्वेन दिव्यास्त्रसंपदुक्ता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामस्तु न तादृश इत्याह – अप्रमत्तमिति । अप्रमत्तं सावधानं । तुशब्दोऽवधारणे । बले स्थितं स्थिरबलमित्यर्थः । जितरोषं अकाले रोषरहितमित्यर्थः । इच्छथेति । पूर्व रावणंप्रतिवचनं । अत्र सर्वान्प्रतीति बहुवचनम् ॥ १० ॥
 </details>
 </details>
 
@@ -459,6 +530,20 @@ measured. They cannot be treated with contempt hastily by any means."
 
 **12:** “Immeasurable are the forces and valorous deeds (_balāny aparimeyāni vīryāṇi ca_) of our foes, O night-stalkers; rash contempt for one&#x27;s enemies (_pareṣāṃ sahasāvajñā_) must never be entertained on any account!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+को विद्यान्मनसापि कः प्राप्नुयात् । तर्कयेत हनूमत्येवं चेष्टां संभावयेत् ।
+
+एवमेव हनूमदादेर्बलान्यपरिमेयानि वीर्याणि पराक्रमाश्च सर्वलोकातिगा इति जानीथेति शेषः । आतो हे निशाचराः, परेषां सहसा द्रागवज्ञा न कार्या ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राम इदानीं दैवानुपहत इत्यत्र उदाहरणमाह—समुद्रमिति ॥ ११ ॥
+
+परेषां रामादीनाम् ॥ १२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -519,6 +604,18 @@ wife that he bore away from Janasthana?"
 
 “And what wrong was ever done of old by Rāma to the king of the rākṣasas (_kiṃ ca rākṣasarājasya rāmeṇāpakṛtaṃ purā_), from Janasthāna whose illustrious consort he carried off?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं चास्मास्वेवान्यायो न रामे इत्याह—किं चेति । यशस्विनो यस्य भार्या जनस्थानादाजहार तेन रामेण राक्षसराजस्य पुरा पूर्वं किमपकृतं कोऽपकारः कृतो न कोऽपि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनपराधिनि निष्कारणवैरकरणमध्यपरमनुचितमित्याह – किं चेत्यादि । खरवध एव प्रथमापराध इत्याशङ्कयाह –खर इति ॥ दुर्वृत्ततया स्ववधप्रवृत्तखरवधे रामस्य नापकारगन्धोपीति भावः । निहतो यदि तत्र को दोष इति शेषः । दोषाभाषमाह – अवश्यमिति ॥ १३ – १४ ॥
+
+प्रथमं रामेणापकृतत्वेप्यनेकदोषमूलं सीतापहरणं न कार्यमित्याह – अय शस्यमिति ॥ पुनर्भवं जन्मान्तरं । मूर्त्यन्तरमितियावत् ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -574,6 +671,11 @@ Lives are certainly to be protected, according to one's own strength, by living 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “If Khara, having transgressed all bounds (_ativṛttas tu_), was slain by Rāma in battle, living beings must surely protect their own lives (_prāṇināṃ prāṇā rakṣitavyāḥ_) according to their strength (_yathābalam_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु खरादिहननरूपोऽपकारः कृत इति चेत्तत्राह—खर इति । खरो रामेण निहत इति यद्युच्यते तदा शृणु—अतिवृत्तस्तु स इति । स्वस्थानमतिक्रम्य तद्देशं गत्वा तत्पीडायै प्रवृत्त इति तेन स हतः । तादृशस्य हननं च न्याय्यमेवेत्याह—अवश्यमिति ।
 </details>
 </details>
 
@@ -632,6 +734,16 @@ end?"
 
 “Because of this [abduction], Vaidehī will become a source of immense peril to us (_bhayaṃ naḥ sumahad bhavet_); she who was carried off must be relinquished (_parityājyā_)! What is gained by acting for the sake of strife (_kalahārthe kṛte nu kim_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतन्निमित्तं खरादिवधनाइमित्तमाहृता वैदेही यदि तदैतन्निमित्तमेव वैदेह्या हरणनिमित्तमेव नः सुमहद्भयं भवेदद्रावि । एतन्निमित्तमित्यत्र तन्त्रम्, अतो भयहेतुः सा परित्याज्या । कलहार्थे कलहफलके कस्मिंश्चित्कर्मणि कृते । किं नु फलमिति शेषः । अनर्थ एवेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं सामान्यतः परदाराभिमर्शनस्यानर्थहेतुत्वमुक्त्वा प्रकृते तदर्शयति – एतदिति ॥ एतस्मान्निमित्तादित्यर्थः । निमित्तकारणहेतुषु सर्वासां प्रायदर्शनम् इति पञ्चम्यर्थे प्रथमा । अयशस्यत्वादिहेतोर्वैदेह्याः सकाशात्सुमहद्भयं भवेत् । तर्हि किमिदानीं कर्तव्यं तत्राह — आहृतेति ॥ उत्तमं वस्तु कथं त्यक्तव्यं तत्राह – कलहार्थे कृतेन किमिति । कलहार्थे विषये कृतेन कर्मणा किमित्यर्थः । अर्थः स्याद्विषये मोक्षे शब्दवाच्ये प्रयोजने । व्यवहारे धने शास्त्रवस्तुहेतु निवृत्तिषु इति वैजयन्ती ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -684,6 +796,11 @@ follows righteousness. Let Seetha be given away to him."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “It is not fitting for us to wage a fruitless feud (_vairaṃ nirarthakaṃ kartum_) with that valiant follower of dharma (_dharmānuvartinā_); let Maithilī be given back to him!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बहुदोषप्रदर्शनपूर्वकं सीताप्रदानस्यावश्यकर्तव्यतामाहन नः क्षममित्यादिना ॥ १७ ॥
 </details>
 </details>
 
@@ -740,6 +857,11 @@ arrows, let Seetha be given away to him."
 
 “Before he cleaves asunder with his arrows (_yāvan na dārayate bāṇaiḥ_) this city teeming with elephants, horses, and abundant jewels, let Maithilī be given back to him!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यावद्दारयते दारयिष्यति । यावत्पुरानिपातयोर्लट् इतिभविष्यदर्थे लट् । राम इति शेषः ॥ १८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -792,6 +914,11 @@ attacks our Lanka, let Seetha be given away."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Before that most dreadful, vast, and unassailable monkey host (_sudhorā mahatī durdharṣā harivāhinī_) storms our Laṅkā (_nāvaskandati no laṅkām_), let Sītā be restored!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यावत् यदा । तावत् तदा । नावस्कन्दति न रुणद्धि ॥ १९ ॥
 </details>
 </details>
 
@@ -854,6 +981,11 @@ will indeed perish. All our valiant demons too will Perish."
 
 “For the city of Laṅkā will surely perish, along with all our heroic rākṣasas (_vinaśyed dhi purī laṅkā śūrāḥ sarve ca rākṣasāḥ_), if Rāma&#x27;s beloved consort is not voluntarily restored (_na svayaṃ yadi dīyate_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शूरा इति । विनश्येयुरिति व्यत्ययेन योजनीयं । स्वयं न यदि दीयत इति पाठः ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -906,6 +1038,11 @@ beneficial as well as truthful word. Let Seetha be given away to him."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Out of fraternal kinship (_bandhutvāt_) I implore your grace (_prasādaye tvām_): act upon my words! What I speak is salutary and true (_hitaṃ tathyaṃ tv ahaṃ brūmi_)—let Maithilī be given back to him!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ब्रूमि ब्रवीमि । अस्य अस्मै ॥ २१ ॥
 </details>
 </details>
 
@@ -973,6 +1110,16 @@ given away to Rama."
 
 “Before the prince lets fly (_purā sṛjati_) for your destruction his unerring shafts (_amoghān viśikhān_), blazing like the rays of the autumn sun (_śaratsūrya-marīci-saṃnibhān_), with brand-new tips and feathered shafts (_navāgrapuṅkhān_) and exceeding firm, let Maithilī be restored to the son of Daśaratha!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नवाग्रपुङ्खान्वान्यौज्ज्वलान्यग्राणि फलभागाः पुङ्खभागाश्च येषाम् । पुरा सृजति स्रक्ष्यति । ततः पुरा प्राक्मैथिली दीयताम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अयं शल्यं पुङ्गं शरमूलं नवे अग्रपुङ्खे *यषां* ते । अतएव सुदृढान् पुरा सृजति स्रक्ष्यति । दशरथस्यायं दाशरथः । तस्येदम् इति संबन्धार्थे अण् । संबन्धश्चात्र पुत्रत्वं । दाशरथाय दाशरथये ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1033,6 +1180,16 @@ relatives. Let Seetha be given away to Rama."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Cast off swiftly this wrath that destroys happiness and dharma (_kopaṃ sukhadharmanāśanam_); cleave unto dharma, which enhances joy and renown (_ratikīrtivardhanam_)! Be gracious, so that we may live with our sons and kinsmen (_jīvema saputrabāndhavāḥ_)—let Maithilī be restored to the son of Daśaratha!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये युद्धकाण्डे नवमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रतिः सुखम् ॥ २३ ॥
 </details>
 </details>
 
@@ -1133,6 +1290,11 @@ glory, those demons rose up and spoke to Ravana (as follows).
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing the words of Vibhīṣaṇa, Rāvaṇa, lord of the rākṣasas, dismissed all those counselors (_visarjayitvā tān sarvān_) and entered his own palace (_praviveśa svakaṃ gṛham_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विभीषणेति । सर्व प्रातरालोचयिष्याम इति विभीषणप्रमुखान् विसृज्येत्यर्थः ॥ २४ ॥
 </details>
 </details>
 

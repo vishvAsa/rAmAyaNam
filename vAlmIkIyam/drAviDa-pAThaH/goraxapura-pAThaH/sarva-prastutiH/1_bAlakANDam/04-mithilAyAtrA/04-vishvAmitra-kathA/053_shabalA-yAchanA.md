@@ -41,6 +41,20 @@ At Vasiṣṭha’s command, the wish-milking cow Śabalā brings forth mountain
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Thus addressed by Vasiṣṭha, that bestower of all that was desired, Śabala, O destroyer of your foes, brought forth everything that was desired by everyone.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thus charged, O slayer of thy foes, 
+The cow from whom all plenty flows,
+
+Obedient to her saintly lord, 
+Viands to suit each taste, outpoured.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवमुक्ता वसिष्ठेन शबला शत्रुसूदन ।  
@@ -90,6 +104,44 @@ Thus addressed by Vasiṣṭha, O destroyer of foes (_śatrusūdana_), the wish-
 
 Both **Śiromaṇi** and **Govindarāja (_Bhūṣaṇa_)** note the epic masculine accusative plural _madhūn_ (‘honeys’). Distinguishing the fermented cordials in v. 2, **Śiromaṇi** quotes Mādhava: _‘sīdhur ikṣurasaiḥ pakvair apakvair āsavo bhavet / maireyaṃ dhātakīpuṣpaguḍadhānāmlasaṃhitam’_ (_āsava_ is distilled from unboiled sugarcane juice, while _maireya_ is infused with _dhātakī_ blossoms, jaggery, and grain), and **Govindarāja** cites _Vaijayantī_ (_‘maireyam āsavo dhātrīdhātakīguḍavāribhiḥ’_; cf. **Rāma Varmā (_Tilaka_)**: _dhātrīdhātakīguḍavāribhiḥ kṛtaṃ madyam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+८ ॥ बलेषु चतुरङ्गेषु । कोषेष्वर्थसमूहेषु । पुत्रपौत्रे । गवाश्वप्रभृतित्वादेकवत्त्वम् ।  
+९ ॥ एको वसिष्ठशब्दो वरिष्ठवाची ।  
+१० ॥ तावुक्तविशेषणकौ वसिष्ठविश्वामित्रौ । ताः कथा अन्योन्यकुशलप्रश्नोत्तरादिरूपाः । प्रीयेताम् । अडभाव आर्षो लङि ।  
+११ ॥ प्रहसन्निवोत्तमतिथिलाभजहर्षेण ।  
+१२ ॥ संप्रतीच्छ मे मत्कृतमातिथ्यमङ्गीकुरु ।  
+१३ ॥ हेतुगर्भं विशेषणमतिथिश्रेष्ठ इति ।  
+१४ ॥ पूजावाक्येनातिथ्यं करिष्यामीत्येवंरूपेणैव मम पूजनं कृतमिति राजाऽब्रवीत् ।  
+१५ ॥ विद्यते यत्तवाश्रमे फलमूलं तेन पूजित इत्यनेन राजभोज्याभावादनेनैव वयं संतुष्टा इति ध्वनिः ।  
+१६ ॥ पूजार्हेण । त्वयेति शेषः । मैत्रेण स्नेहयुक्तेन । मत्वर्थीयाजन्तम् ।  
+१७ ॥ निमन्त्रणं भोजनाङ्गीकाराय प्रार्थनम् ।  
+१८ ॥ बाढमित्यस्य विवरणम्-यथाप्रियमित्यादि ।  
+१९ ॥ तेन विश्वामित्रेण । कल्माषीं चित्रवर्णां होमधेनुम् ।  
+२० ॥ शबले तन्नामे, अस्य राजर्षेर्महार्हेण भोजनेन सत्कारं कर्तुं व्यवसितोऽस्म्युद्युक्तोऽस्मि । तं मे व्यवसायं संविधत्स्व संपादय । तदुपयोगिपदार्थदानेनेति शेषः ।  
+२१ ॥ षड्रसेषु मधुरादिषु यस्य यस्य यदभिपूजितमभीष्टम्, तत्सर्वं यथाकामं तत्प्रीत्यनतिक्रमेण मम कृते मत्तोषार्थम् ।  
+२२ ॥ रसेनान्नेन रसयुतान्नेन भक्ष्यशष्कुल्यादिना । रसेनेति सर्वान्वयि । पानेन पानकरसादिना । लेह्यं जिह्वाग्राह्यं क्षौद्रादि । चोष्यमधरपुटग्राह्यमाम्रफलादि । अन्नानां शाल्यन्नादीनां निचयं राशिम् ।  
+२३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे द्विपञ्चाशः सर्गः ।  
+५२ ॥ यस्य यस्य यथा यथेप्सितम् । तथा तथा सर्वान्कामान्विदधे इत्यर्थः ।  
+तदेव प्रपञ्चयति-इक्षूनिति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमिति । यस्य यस्य यथा यथोप्सितम्, तथा तथा कामान् काङ्क्षितान् विदधे निर्ममे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । हे शत्रुसूदन एवमनेन प्रकारेण वशिष्ठेन उक्ता कामधुक् शबला  
+वशिष्ठधेनुः यस्य यस्य यथा ईप्सितं तस्य तस्य कामान् तथा विदधे उत्पादयामास
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ यथानियोगानुष्ठानोपदेशःएवमित्यादि । यस्य यस्य यथा यथा ईप्सितं तथा तथा तस्य तस्य सर्वान् कामान् विदधे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -99,6 +151,15 @@ Both **Śiromaṇi** and **Govindarāja (_Bhūṣaṇa_)** note the epic masculi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Honey she gave, and roasted grain, 
+Mead sweet with flowers, and sugar-cane.
+
+Each beverage of flavour rare, 
+And food of every sort, were there:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -150,6 +211,37 @@ diverse and verily apposite to royalties and army-men. [1-53-2]
 
 sugarcanes, honeys, and parched grains (_ikṣūn madhūṃs tathā lājān_), spiced _maireya_ cordials and choice _āsava_ spirits (_maireyāṃś ca varāsavān_), costly beverages (_pānāni ca mahārhāṇi_), and manifold dishes of every kind (_bhakṣyāṃś coccāvacān api_);
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तमेव प्रपञ्चयति--इक्षूनित्यादि । मधूनिति पुल्ँलिङ्गत्वमार्षम् ।  
+मैरेयाः मद्यविशेषाः
+
+मैरेयाख्यानित्यर्थः । "मैरेयमासवो धात्रीधातकीगुडवारिभिः" इति वैजयन्ती ।  
+अत्र कृतमिति शेषः । पानानि पानकादीनि, भक्ष्यान् अपूपविशेषान्, उच्चावचान्  
+नानाप्रकारान् । "उच्चावचं नैकभेदम्" इत्यमरः । विदध इत्यनुषज्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इक्षूनिति । उच्चावचान् अनेकविधान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उत्पादितपदार्थान्नामशो निर्दिशन्नाह इक्षूनित्यादित्रिभिः । इक्षून् मधून्  
+क्षौद्रादीन् च पुंस्त्वमार्षम् । लाजांश्च मैरेयान्  
+मैरेयाभिधधातकीपुष्पगुडधानावारिकृतमद्यविशेषांश्च वरासवान्  
+अपक्वेक्षुरसकृतोत्तममद्यविशेषान् तथा हि ऽसीधुरिक्षुरसैः पक्वैरपक्वैरासवो  
+भवेत् । मैरेयं धातकीपुष्पगुडधानाम्बुसंहतम्ऽ इति माधवः । महार्हाणि  
+बहुमूल्यकानि पानिनि पानकरसादीनि च उच्चावचान् अनेकविधान् भक्ष्यांश्च  
+विदधे इति पूर्वेणान्वयः । तथाशब्दौ चार्थे ऽउच्चावचं नैकविधम्ऽ इत्यमरः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अस्यैव प्रपञ्चःइक्षूनित्यादि । इक्षून्तद्विकारान्, मधून्ऽमकरन्दस्य मद्यस्य माक्षिकस्य च वाचकःऽ अर्धर्चादिषु दृष्टत्वात् पुंनपुंसकयोः मधुःक्षौद्रमैरेयाख्यानासवविशेषान् । ऽमैरेयमासवो धात्रीधातकीगुडवारिभिःऽ । कृतमिति शेषः । भक्षयान्अपूपविशेषान्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -159,6 +251,12 @@ sugarcanes, honeys, and parched grains (_ikṣūn madhūṃs tathā lājān_), s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Hills of hot rice, and sweetened cakes, 
+And curdled milk and soup in lakes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -189,6 +287,36 @@ mountain-like heaps of piping-hot boiled rice (_uṣṇāḍhyasyaudanasyātra r
 
 **Tilaka**, **Śiromaṇi**, and **Govindarāja** gloss _uṣṇāḍhyasya_ as rice rich in warmth (_uṣṇatvaguṇayuktasya_), _mṛṣṭāny annāni_ as sweet milk-rice puddings (_pāyasabhedāḥ_), and _sūpān_ as seasoned split-pea and pulse broths (_paripakvāḍhakīdvidalādayaḥ_, **Śiromaṇi**). By metonymy (_upalakṣaṇam_), _dadhikulyāḥ_ (‘canals of curds’) includes streams of milk and clarified butter as well (**Tilaka**, **Śiromaṇi**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उष्णाढ्यस्योष्णत्वगुणयुक्तस्य । राशयः । आसन्निति शेषः । मृष्टान्यन्नानि पायसभेदाः । दधिकुल्या इत्युपलक्षणं दुग्धादेरपि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उष्णेति । आसन्निति शेषः । मृष्टान्नानि इष्टान्नानि, पायसभेदा इति यावत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उष्णेति । उष्णाढ्यस्य उष्णस्पर्शवतः । मृष्टान्नानि इष्टान्नानि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उष्णेति । उष्णाढ्यस्य उष्णत्वगुणविशिष्टस्य ओदनस्य पेर्वतोपमाः  
+पर्वतसदृशाः राशयः अत्र अस्मिन्विश्वामित्रातिथ्ये आसन्निति शेषः । तथा तेन  
+प्रकारेण मृष्टान्नानि पाय सविशेषाश्च सूपाः परिपक्वाढकीद्विदलादयश्च  
+दधिकुल्याश्चासन् । एवो ऽनुक्तसमुच्चयार्थः तेन घृतकुल्यापयःकुल्यादेः
+
+सङ्ग्रहः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पर्वतोपमा इति । आसन्निति शेषः । मृष्टान्नानिपायसभेदाः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -198,6 +326,20 @@ mountain-like heaps of piping-hot boiled rice (_uṣṇāḍhyasyaudanasyātra r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And she produced sugarcanes, and honies, and fried rice, and excellent Maireyas, (A kind of wine prepared from molasses). A preparation of milk rice, and costly drinks, and various viands, and heaps of warm rice resembling hills, and other kinds of edibles, and soups, and Dadhikalyas, together with silver plates by thousands filled with meats of diverse tastes.
+</details>
+
+<details><summary>Griffith</summary>
+
+Vast beakers foaming to the brim 
+With sugared drink prepared for him,
+
+And dainty sweetmeats, deftly made, 
+Before the hermit's guests were laid.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -252,6 +394,48 @@ and by the thousands, silver banquet vessels brimful of confections and candied 
 
 Citing _Kataka_ (_‘rajate guḍaḥ’ ity abhidhānam_), **Tilaka** and **Śiromaṇi** gloss _gauḍāni bhojanāni_ as thousands of silver banquet vessels (_rājatāni bhojanapātrāṇi_) filled with _khāṇḍavānām_ (sugar-candies), whereas **Govindarāja** reads _ṣāḍavānāṃ ... bhājanāni ... gauḍāni_ (vessels filled with six-taste confections and jaggery sweets, _guḍavikārāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनेकविधस्वादुरसयुतानां खाण्डवानां भक्ष्यविशेषाणाम् । शेषे षष्ठी । तैः पूर्णानि भोजनानि भोजनपात्राणि । गौडानि राजतानि । आसन्निति शेषः । ‘रजते गुडःऽ इत्यभिधानमिति कतककृत ।
+
+हर्षश्चित्तसंतोषपुष्टिर्देहपुष्टिस्तद्युक्तजनैरा समन्ताद्युक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नानेति । नानाविधाः स्वादवो रुच्या रसाः माधुर्यादयो येषां तेषाम् । षाडवाः  
+षड्रसविकृताः भक्ष्यविशेषाः । शैषिको ऽण् । तेषां पूर्णानि तैः  
+पूर्णानीत्यर्थः । "पूरणगुण--" इत्यादिना तृतीयार्थे षष्ठी । गौडानि  
+गुडविकाराः । अत्राप्यासन्निति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नानेति । नानाविधाः स्वादवो रुच्या रसा माधुर्यादयो येषां तेषां षाडवानां षड्रसकृतभक्ष्यविशेषाणां सम्पूर्णानि । तैः पूर्णानीत्यर्थ । गौडानि गुडकृतानि । उष्णाढ्यस्येत्यादिना गौडानि च सहस्रशः इत्यन्तस्य अभूवन्नित्यध्याहृतक्रिययान्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नानेति । नानास्वादुरसानामनेकविधस्वादुविशिष्टपुष्पादिरसविशेषणां तथा तेन  
+प्रकारेण खाण्डवानां भक्ष्यविशेषाणां च सम्बन्धीनि भोजनानि भोजनपात्राणि  
+गौडानि गुडनिर्मितभक्ष्यविशेषपात्राणि च सहस्रशो ऽपि सुपूर्णान्येवासन्निति  
+शेषः एकश्चशब्दो ऽप्यर्थे । किञ्च नानास्वादुरसानां तथैव खाण्डवानां च  
+गौडानि रजतनिर्मितानि सहस्रश एव भोजनानि भोजनपात्राणि  
+सुपूर्णान्येवासन्निति शेषः । चद्वयमेवार्थे ऽरजते गुडऽ इत्यभिधानमिति  
+कतककृदिति भट्टाः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+षाडवानामिति । षण्णां रसानां विकाराः, शैषिको ऽण्, गुणप्रधानस्फुरत्षड्रसको भक्ष्यविशेषः । औत्तरीत्या ऽ ऽहुः । भोजनानिभोजनपात्राणि । गौडानिराजतानि, ऽप्राणिरजतादिभ्यो ऽञ्ऽ ऽरजतं गुडःऽ ॥ ४ ॥
+
+(षाडवाः भक्ष्यविशषाःतेषां पूर्णानितैः पूर्णानीत्यर्थः ऽपुरणगुणऽ इत्यादिना तृतीयार्थे षष्ठी । गौडानि--गुडविकाराः । अत्रापि आसन्निति शेषःगो।)
+
+(१ षड्ररसानां, खाण्डवानांङ।ज।)
+
+(२ भागजनानिङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -261,6 +445,20 @@ Citing _Kataka_ (_‘rajate guḍaḥ’ ity abhidhānam_), **Tilaka** and **Śi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O Rāma, the tarry of Viśvāmitra being superbly entertained by Vasiṣṭha, heartily filled, became exceedingly gratified.
+</details>
+
+<details><summary>Griffith</summary>
+
+So well regaled, so nobly fed, 
+The mighty army banqueted,
+
+And all the train, from chief to least, 
+Delighted in Vas'ishtha's feast.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -299,6 +497,26 @@ by Sage Vashishta, in which they rejoiced and regaled, for a good measure. [1-53
 
 Thoroughly feasted and gratified by Vasiṣṭha, O Rāma (_vasiṣṭhena sutarpitam_), the entire army of Viśvāmitra was supremely content, its men joyous and well-nourished (_sarvam āsīt susaṃtuṣṭaṃ hṛṣṭapuṣṭajanāyutam_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सर्वमिति । पुष्टजनायुतं पुष्टजनाश्रितम्
+
+विश्वामित्र इति । तुष्टः आदरेण । पुष्टः भोजनादिना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्वमिति । हे राम सुसन्तुष्टं  
+विश्वामित्रसत्कारहेतुकात्यन्तसन्तोषविशिष्टं हृष्टपुष्टजनायुतं  
+हृष्टपुष्टजनैरायुतं व्याप्तं सर्वं विश्वामित्रबलं वशिष्ठेन  
+सुतर्पितमासीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हृष्टपुष्टजनैरासमन्ताद्युतंआयुतम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -316,6 +534,23 @@ Honored together with his queens, priests, and ministers, King Viśvāmitra offe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the royal saint, Viśvāmitra himself, together with the priests and Brāhmaṇas and the inmates of the inner apartment, was also heartily filled.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then Vis'vámitra, royal sage, 
+Surrounded by his vassalage,
+
+Prince, peer, and counsellor, and all 
+From highest lord to lowest thrall,
+
+Thus feasted, to Vas'ishtha cried 
+With joy, supremely gratified:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -368,6 +603,37 @@ The royal sage Viśvāmitra himself became joyous and well-satisfied then (_viś
 
 **Govindarāja** explains that Viśvāmitra was _hṛṣṭaḥ_ (delighted) by Vasiṣṭha’s courteous regard (_ādareṇa_) and _puṣṭaḥ_ (nourished) by the banquet (_bhojanādinā_). How do _amātya_ and _mantrin_ differ in v. 7? **Tilaka**, **Govindarāja**, and **Śiromaṇi** explain that _amātyas_ are executive ministers assisting in state affairs (_karmasacivāḥ_), whereas _mantrins_ are privy counselors deliberating on secret policy (_mantrasya sacivāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्तःपुरश्रेष्ठैः सहितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विश्वामित्र इति । हृष्टः आदरेण, पुष्टः भोजनादिना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विश्वामित्र इति । तदा आतिथ्यकाले सान्तःपुरवरः वरान्तःपुरसहितः  
+सब्राह्मणपुरोहितः ब्राह्मणपुरोहिताभ्यां सहितः सामात्यः अमात्यसहितः  
+मन्त्रिसहितः मन्त्रियुक्तः सभृत्यः भृत्यसहितः हृष्टपुष्टः दृष्टेन  
+स्वाभाविकहर्षेण पुष्टः प्रवृद्धो राजर्षिर्विश्वामित्रः पूजितो ऽतिसत्कृतो  
+ऽभवत् अत एव परमहर्षेण युक्तो विश्वामित्रः तदा वशिष्ठमिदमब्रवीत् ।  
+श्लोकद्वयमेकान्वयि विश्वामित्र इत्यावृत्त्या उभयत्रान्वेति । अपिर्हेतौ  
+अमात्यः कर्मसाहाय्यकर्ता मन्त्री मन्त्रप्रद इति भेदः ॥ १।५३।६,७ ॥
+
+तद्वचनमेवाह पूजित इति सार्धश्लोकद्वयेन । हे ब्रह्मन् हे वाक्यविशारद  
+पूजार्हेण अस्मत्कर्तृकपूजायोग्येन त्वया पूजितः भोजनादिना तोषितः अत एव  
+सुसत्कृतः भवत्कर्तृकात्यन्तसत्कारविशिष्टो ऽहं अभिधास्यामि कथयिष्यामि अतः  
+वाक्यं मद्वचनं त्वया श्रूयताम् त्वयेत्युभयान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हर्षःअन्तश्चित्तसन्तोषः । पुष्टिःदेहपुष्टिः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -377,6 +643,19 @@ The royal sage Viśvāmitra himself became joyous and well-satisfied then (_viś
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And being hospitably entertained with his courtiers and counsellors and retainers, he, exceedingly de-lighted, spoke to Vasiṣṭha, saying.
+
+Received and excellently entertained have I been by you, O Brāhmaṇa, who thyself art worthy of being honoured.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Richh honour I, thus entertained, 
+Most honourable lord, have gained:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -414,6 +693,26 @@ king Vishvamitra then in high admiration spoke this to Vashishta. [1-53-7]
 
 Honored together with his executive ministers, privy counselors, and attendants (_sāmātyo mantrisahitaḥ sabhṛtyaḥ pūjitas tadā_), Viśvāmitra, filled with supreme joy, spoke this word to Vasiṣṭha (_yuktaḥ paramaharṣeṇa vasiṣṭham idam abravīt_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अमात्याः कर्मसचिवाः । मन्त्रिणो मन्त्रस्य सचिवाः । पूजित आतिथ्येन सत्कृतः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सामात्य इति । अमात्याः कर्मणि सहायाः । मन्त्रिणः मन्त्रसहायाः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सामात्य इति । सामात्यः अमात्याः कर्मसहायाः । पूजितः बहूकृतः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अमात्यःकर्मसचिवः । मन्त्रीमन्त्रसचिवः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -423,6 +722,17 @@ Honored together with his executive ministers, privy counselors, and attendants 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you, O you conversant with speech, listen to me. I will tell you a word.
+</details>
+
+<details><summary>Griffith</summary>
+
+Now hear, before I journey hence, 
+My words, O skilled in eloquence.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -469,6 +779,27 @@ in sententiousness, now I wish to say for myself to which you may please listen.
 
 In v. 8, **Tilaka** notes that _susatkṛtaḥ_ either explicates _pūjitaḥ_ or repeats it without fault out of overflowing joy (_harṣād vā punaruktir adoṣaḥ_). In v. 9, all three commentators gloss _gavāṃ śatasahasreṇa_ as an instrumental of purchase price (_niṣkrayabhūtena_). **Govindarāja** cites _Amarakośa_ (_‘ratnaṃ svajātiśreṣṭhe'pi’_) to explain why a cow is called a _ratnam_ (anything supreme of its kind), while **Śiromaṇi** notes that the pronoun _etad_ takes neuter gender by attraction to the predicate _ratnam_.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूजार्हेण मादृशपूजाकरणयोग्थेन । पूजित इत्यस्यैव विवरणमादरातिशयद्योतनाय । सुसत्कृत इति । हर्षाद्वा पुनरुक्तिरदोषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूजित इति । पूजार्हेण अस्मदादिभिरिति शेषः । पूजितः बहूकृतः । सुसत्कृतः  
+आतिथ्येन सत्कृतः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पूजित इति । सुसत्कृतः आतिथ्येन सत्कृतः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पूजार्हेणअस्मदादिभिरिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -479,6 +810,17 @@ In v. 8, **Tilaka** notes that _susatkṛtaḥ_ either explicates _pūjitaḥ_ o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you bestow on me Śabala for an hundred thousand kine. O worshipful one, verily this one is a jewel; and as it is the function of kings to acquire jewels, do you confer on me Śabala; for, O twice-born one, this one by right belongs to me.
+</details>
+
+<details><summary>Griffith</summary>
+
+Bought for a hundred thousand kine, 
+Let Dapple-skin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -520,6 +862,45 @@ this cow to me. As rule this cow also belongs to me.' Thus Vishvamitra said to V
 
 “In exchange for a hundred thousand cows, let Śabalā be given to me (_gavāṃ śatasahasreṇa dīyatāṃ śabalā mama_)! For this cow, O venerable Lord, is a veritable jewel, and the sovereign of the earth is by right the taker of jewels (_ratnaṃ hi bhagavann etad ratnahārī ca pārthivaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शतसहस्रेण । निष्क्रयभूतेनेति शेषः ।
+
+धर्मतो न्यायतः । पार्थिवस्य रत्नस्वामित्वादद्रत्नहरत्वाच्च ममैषा योग्येति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रत्नं हीति । हि यस्मात् एतत् रत्नं स्वजातिश्रेष्ठम् । "रत्नं  
+स्वजातिश्रेष्ठे ऽपि" इत्यमरः । यतः पार्थिवो रत्नहारी तस्माद्धर्मतः  
+न्यायतः ममैषा मे देहीत्यन्वयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रत्नं हीत्यादि । यस्मादेतद्रत्नं यतः पार्थिवो रत्नहारी तस्माच्छबलां देहि । धर्मतो न्यायतः । एषा मम मदीया
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गवामिति । गवां शतसहस्रेण निष्क्रयीभूतशतसहस्रसङ्ख्याकगवीभिः मम योग्या इयं  
+शबला दीयताम् । तत्र हेतुः हे भगवन् हि यतः एतत् शबला गौः रत्नं रत्नहारी  
+रत्नग्रहणशीलः पार्थिव एव चशब्द एवार्थे । उपसंहरन्नाह हे द्विज तस्मात्  
+उक्तहेतोः मे मह्यं शबलां देहि यतः धर्मतः न्यायतः एषा शबला ममैव सर्वं  
+वाक्यं सावधारणं भवतीतिन्यायादेवकारलाभः ।  
+सर्वनाम्नामुद्देश्यविधेयान्यतरलिङ्गतेति सिद्धान्तादेतच्छब्दस्य  
+नपुंसकत्वम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+रत्नं हि भगवन्नेतत् रत्नहारी च पार्थिवः ।
+
+तस्मान्मे शबलां देहि ममैषा धर्मतौ द्विज ॥ १० ॥
+
+शतसहस्रेणेति । निष्क्रयभूतेनेति शेषः । धर्मतो ममैषा योग्येति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -529,6 +910,30 @@ this cow to me. As rule this cow also belongs to me.' Thus Vishvamitra said to V
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus addressed by Viśvāmitra, the righteous and adorable Vasiṣṭha best of ascetics, replied to that lord of earth.
+</details>
+
+<details><summary>Griffith</summary>
+
+O Saint, be mine.
+
+A wondrous jewel is thy cow, 
+And gems are for the monarch's brow.
+
+To me her rightful lord resign 
+This Dapple-skin thou callest thine.' [^gr1_1_53_p1_n1]
+
+[^gr1_1_53_p1_n1]: 'Of old hoards and minerals in the earth, the king is entitled to half by reason of his general protection, and because he is the lord paramount of the soil.'
+
+The great Vas'ishtha, thus addressed, 
+Arch-hermit of the holy breast,
+
+To Vis'vamitra answer made, 
+The king whom all the land obeyed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -580,6 +985,12 @@ eminent saint, on his part replied the king in this way. [1-53-10b, 11a]
 
 Why does Viśvāmitra claim that Śabalā belongs to him ‘by _dharma_’ (_dharmataḥ nyāyataḥ_)? **Tilaka** and **Govindarāja** explain the royal syllogism: since the king is the rightful lord and collector of all jewels produced in the earth (_pārthivasya ratnasvāmitvād ratnaharatvāc ca_), this jewel-cow rightfully belongs to the monarch.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । भगवान् अतिशयसामर्थ्यविशिष्टः विश्वामित्रेण एवमनेन प्रकारेणोक्तः  
+धर्मात्मा मुनिसत्तमो वशिष्ठः महीपतिं विश्वामित्रं प्रत्युवाच
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -598,6 +1009,22 @@ Vasiṣṭha refuses to give up Śabalā even for hundreds of crores of cows or 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O king, neither for an hundred thousand nor for an hundred Koṭi of kine, nor yet for heaps of silver, will I part with Śabala. O subduer of enemies, this one deserves not to be separated from my side.
+</details>
+
+<details><summary>Griffith</summary>
+
+Not for a hundred thousand,--nay, 
+Not if ten million thou wouldst pay,
+
+With silver heaps the price to swell,-- 
+Will I my cow, O Monarch, sell.
+
+Unmeet for her is such a fate. That I my friend should alienate.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -663,6 +1090,33 @@ mine, as with the everlasting and inseparable respectability of a self-respectfu
 
 Rejecting even hundreds of crores of cows or heaps of silver, Vasiṣṭha compares Śabalā to the eternal fame of an _ātmavān_. **Rāma Varmā (_Tilaka_)** glosses _ātmavataḥ_ as one endowed with royal yoga and self-mastery (_rājayogavataḥ_), whose fame born of learning and austerity is forever inseparable from him (_nityasaṃbaddhā_); even so, Śabalā, bestowed upon Vasiṣṭha by Brahmā (_brahmadattā_), can never be parted from him.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुत इयं परित्यागं नार्हेत्यत्राह—शाश्वतीति । यथात्मवतो राजयोगवतो विद्यादिजा कीर्तिः शाश्वती नित्यसंबद्धा एवं मह्यं ब्रह्मदत्ता शबला नित्यं मत्संबद्धा । एवमादरे बीजमाह—हव्यं दैवम् । कव्यं पित्र्यम् । प्राणयात्रा जीवनम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रतिवचनमेवाह नेति । हे राजन् गवां शतसहस्रेण शतसहस्रसङ्ख्याकगवीभिः  
+गवां कोटिशतैः कोटिशतसङ्ख्याकगवीभिर्वा रजतस्य राशीभिर्वा अहं शबलां न  
+दास्यामि । अपिशब्दो वार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नाहं शतसहस्रेण नापि कोटिशतैर्गवाम् ।
+
+राजन् दास्यामि शबलां राशिभी रजतस्य वा ॥ १२ ॥
+
+न परित्यागमर्हेयं मत्सकाशमंरिदम
+
+शाश्वती शबला मह्यं कीर्तिरात्मवतो यथा ॥ १३ ॥
+
+कुतः परित्यागानर्हेत्यतःशाश्वातीत्यादि । आत्मवतः--राजयोगवतो यथा विद्यादिजा कीर्तिः शाश्वतीनित्या, एवं मह्यं ब्रह्मदत्ता शबला शाश्वतीमन्निनित्यसम्बद्धा ॥ १३ ॥
+
+(पारत्यागं प्रत्यर्हा, यद्वा परित्यागं प्राप्तुमर्हा न इत्यर्थः ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -672,6 +1126,35 @@ Rejecting even hundreds of crores of cows or heaps of silver, Vasiṣṭha compa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Even like to the fame of the mighty, this Śabala is ever joined with me. my oblations to the gods and the Pitṛs as well as my subsistence itself are established even in her. And my Agnihotras, (Maintenance of the perpetual fire). bali, (Offering to the spirits of air) and Homa (Burnt offerings) depend upper her.
+</details>
+
+<details><summary>Griffith</summary>
+
+As glory with the virtuous, she 
+For ever makes her home with me.
+
+On her mine offerings which ascend 
+To Gods and spirits all depend:
+
+My very life is due to her, 
+My guardian, friend, and minister.
+
+The feeding of the sacred flame, 
+The dole which living creatures claim.
+
+The mighty sacrifice by fire, 
+Each formula the rites require,
+
+And various saving lore beside, 
+Are by her aid, in sooth, supplied.
+
+The banquet which thy host has shared, 
+Believe it, was by her prepared.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -732,6 +1215,42 @@ darshapaurNamaasi, all are dependent on her. [1-53-13b, 14a]
 
 **Govindarāja** and **Tilaka** distinguish each ritual category resting upon Śabalā: _havyam_ (oblations to the gods), _kavyam_ (offerings to the Pitṛs), _prāṇayātrā_ (bodily sustenance or the internal _prāṇāgnihotra_), _agnihotram_ (the morning and evening fire-oblations), _baliḥ_ (_bhūtabali_ offerings to all creatures), and _homaḥ_ (_vaiśvadeva_ and fortnightly rites).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमित्यादि षट् । परित्यागं विश्लेषम् प्राप्तुं नार्हा । आत्मवतः मनस्विनः  
+। कीर्तिरिव । मह्यं मम । शबला शाश्वती नित्यसम्बन्धा
+
+हव्यं देवार्थम् । कव्यं पित्रर्थम् । प्राणयात्रा प्राणाग्निहोत्रम् ।  
+अग्निहोत्रं सायं प्रातः कर्तव्यो होमविशेषः । बलिः भूतबलिः । होमः  
+दर्शपूर्णमासादिः । एतत्सर्वम् अस्याम् आयत्तम् एतदधीनम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमिति । परित्यागं विश्लेषं प्राप्तुं नार्हा, आत्मवतः मनस्विनः । कीर्तिरिव शबला मह्यं मम । शाश्वती नित्यसम्बन्धा
+
+अस्यामित्यादि । हव्यं देवार्थम् । कव्यं पित्रर्थम् । प्राणयात्रा प्राणधृतिः । अग्निहोत्रं प्रतिदिनं सायम्प्रातः कर्तव्यो होमविशेषः । बलिः भूतबलिः । होमो दर्शपूर्णमासादिः, एतत्सर्वमस्यामायत्तमेतदधीनम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दानाभावे हेतुं वदन्नाह न परीति । हे अरिदम आत्मवतो मनस्विनः शाश्वती  
+नित्या कीर्तिरिव मह्यं प्रिया इयं शबला मत्सकाशात्परित्यागं वियोगं  
+प्राप्तुं नार्हा । प्रिया प्राप्तुमिति चाध्याहृतम्
+
+एतत्त्यागे मम निर्वाहो नैव भविष्यतीति बोधयन्नाह अस्यामित्यादिश्लोकत्रयेण  
+। हव्यं देवतोद्देश्यकं कव्यं पित्रुद्देश्यकं च प्राणयात्रा  
+शरीरनिर्वाहश्च तथा अग्निहोत्रं च तथाबलिर्भूतबलिश्च तथा होमश्च अस्यां  
+शबलायामेवायत्तम् शबलाधीनमेवेत्यर्थः । एक एवशब्दस्तथार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कथमस्यामेवं अत्यादर इत्यतःअस्यां हव्यमित्यादि । प्राणयात्राजीवनं आयत्तंअधीनम् । अस्य सर्वत्रानुकर्षः । बलिःबलिहरणं । होमःवैश्वदेवादिः ॥ १४ ॥
+
+(अस्यआयत्तपदस्य)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -741,6 +1260,21 @@ darshapaurNamaasi, all are dependent on her. [1-53-13b, 14a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O royal saint, my Svāhākāras and Vaṣaṭkāras[^dutt_53_n1] as well as my various lore depend upon her.
+
+[^dutt_53_n1]: Sacrifice performed with the exclamation of svadhā and Vaṣaṭ respectively.
+
+All this is so: there is no doubt about it. Verily she is my all; and in her do I find my delight.
+</details>
+
+<details><summary>Griffith</summary>
+
+In her mine only treasures lie, 
+She cheers mine heart and charms mine eye.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -805,6 +1339,36 @@ at wish, without a hassle, either to the teacher or to the taught.
 
 How do the ritual calls _svāhākāra_ and _vaṣaṭkāra_ and the manifold Vedic sciences (_vidyāś ca vividhāḥ_) depend on a cow? **Tilaka**, **Śiromaṇi**, and **Govindarāja** explain that _svāhā_ and _vaṣaṭ_ denote the sacrifices accomplished through those calls (_tatsādhyayajñau_), while the Vedic sciences depend on mental purity, vital satisfaction, and bodily vigor—all of which arise from partaking of Śabalā’s pure milk (_etatpayaḥprāśanena cittaśuddheḥ prāṇatṛpter dehapāṭavāc ca tatsādhyavidyānām etadāyattatvam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आयत्तमधीनम् । बलिर्भूतबलिः । होमो वैश्वदेवादिः । आयत्त इत्यस्य सर्वत्रानुकर्षः । स्वाहाकारवषट्कारौ तत्साध्ययज्ञौ विद्या इति । एतत्पयःप्राशनेन चित्तशुद्धेः प्राणतृप्तेर्देहपाटवाच्च तत्साध्यविद्यानामेतदायत्तत्वम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वाहाकारः स्वाहेति मन्त्रः, वषट्कारो वषडिति मन्त्रः । विविधाः विद्याः  
+वेदाद्याश्च अस्यामायत्ताः । एतत्पय आदिप्राशनेन चित्तशुद्धेः  
+प्राणतृप्तेर्देहबलादेश्च साध्यत्वात्तदेकमूलत्वम् । अत्रार्थे न संशयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्वाहाकार इत्यादि । स्वाहाकारः स्वाहेति मन्त्रः । वषट्कारः वषडिति मन्त्रः । विविधा विद्या वेदत्रयी । दधिपयःप्रभृतीनां हव्यकव्यादीनां तत्साध्यकर्मणां तद्विनियुक्तमन्त्राणां च सम्भवादेतदधीनत्वम् । अत्रार्थे न संशयः सत्येन वदामीति शेषः । बहुभिरुक्तैरनुक्तैश्च
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वाहेति । हे राजर्षे स्वाहाकारवषट्कारौ मन्त्रविशेषौ तथा विविधा  
+अनेकप्रकारा विधाश्च एतत्सर्वं अत्र अस्यां गवि आयत्तं  
+मन्त्रग्रहणमूलभूतानां प्राणतृप्तिबलादीनामेतज्जनितपयस्साध्यत्वेन  
+सर्वमेतदधीनमित्यर्थः । अत्र अस्मिन्विषये संशयो न अत्रेत्युभयान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विविधा विद्याश्चास्यामायत्ताः । एतत्पयआदिप्रदानेन चित्तशुद्धेः, प्राणतृप्तेर्देहबलादेव साध्यत्वात्तदेकमूलशब्दविद्विद्यासिद्धिश्चास्यामायत्तैव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -815,6 +1379,11 @@ How do the ritual calls _svāhākāra_ and _vaṣaṭkāra_ and the manifold Ved
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And many are the reasons, O king, why I cannot give to you Śabala.’
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -853,6 +1422,26 @@ I cannot afford Shabala to you or to anyone." So said Vashishta to Vishvamitra. 
 
 “All this without doubt depends upon her, O royal sage (_āyattam atra rājarṣe sarvam etan na saṃśayaḥ_); in truth she is my entire wealth, and she ever brings delight to my heart (_sarvasvam etat satyena mama tuṣṭikarī tathā_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतत्सर्वमातिथ्यादि । एतच्छबलास्वरूपमेव मे सर्वस्वम् । सत्येन । शपे इति शेषः । तथा दर्शनादिना मम तुष्टिकरी च ।
+
+कारणैरूक्तैः साभिप्रायं चैतद्बोध्यम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेवोपसंहरन्नाह सर्वस्वमिति । हे राजन् एतच्छबलारूपं वस्तु मम सर्वस्वं  
+सत्येन ब्रवीमीति शेषः । तत्र हेतुः यतः सदा मम तुष्टिकरी अतो  
+बहुभिरनेकविधैः कारणैः अहं शबलां तव न दास्ये । सम्बन्धसामान्यविवक्षया  
+षष्ठी
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मम सर्वस्वमेतदेवशबलास्वरूपमेव । कारणान्युक्तरूपाणि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -870,6 +1459,26 @@ When Vasiṣṭha refuses, an increasingly agitated Viśvāmitra escalates his o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus addressed by Vasiṣṭha, that one versed in speech, Viśvāmitra, eagerly rejoined.
+</details>
+
+<details><summary>Griffith</summary>
+
+And reasons more could I assign 
+Why Dapple-skin can ne'er be thine.' [^gr1_1_53_p3_n1] [^gr1_1_53_p3_n2] [^gr1_1_53_p3_n3]
+
+[^gr1_1_53_p3_n1]: Ghí or clarified butter, 'holy oil,' being one of the essentials of sacrifice.
+
+[^gr1_1_53_p3_n2]: A Brahman had five principal duties to discharge every day: study and teaching the Veda, oblations to the manes or spirits of the departed, sacrifice to the Gods, hospitable offerings to men, and a gift of food to all creatures. The last consisted of rice or other grain which the Bráhman was to offer every day outside his house in the open air. MANU, Book III. 70.' GORRESIO.
+
+[^gr1_1_53_p3_n3]: These were certain sacred words of invocation such a sváhá, vashat, etc., pronounced at the time of sacrifice.
+
+The royal sage, his suit denied, 
+With eloquence more earnest cried:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -915,6 +1524,29 @@ compellingly and argumentatively. [1-53-16b, 17a]
 
 **Tilaka** and **Govindarāja** gloss Vasiṣṭha’s phrase _kāraṇair bahubhiḥ_ as ‘for many reasons yet unspoken’ (_kāraṇair anuktaiḥ_), and **Tilaka** remarks that it is pregnant with hidden significance (_sābhiprāyaṃ caitad bodhyam_), foreshadowing how Śabalā will shortly rout Viśvāmitra’s army. Speaking with heightened insistence (_saṃrabdhataram atyāgrahayuktam_, **Tilaka**), Viśvāmitra offers 14,000 elephants with golden girths (_kakṣā / kakṣyā_, citing _Amarakośa_: _‘kakṣyā prakoṣṭhe harmyādeḥ kāñcyāṃ madhyebhabandhane’_, **Govindarāja**, **Śiromaṇi**) and golden neck-chains (_graiveyān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संरब्धतरमत्याग्रहयुक्तम् । हैरण्या हिरण्यविकाराः कक्षा घण्टोपेतमध्यबन्धनाथंशृङ्खलाः । ग्रैवेयं ग्रीवालंकारशृङ्खलादि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वसिष्ठेनेति । संरब्धतरम् अत्यन्ताभिनिवेशयुक्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वसिष्ठेनेति । एवमनेन प्रकारेणैव वशिष्ठेन उक्तः वाक्यविशारदः  
+वाक्यार्थज्ञाने निपुणः विश्वामित्रः तदा वसिष्ठोक्त्यनन्तरसमये एव  
+संरब्धतरमत्यन्ताभिनिवेशसूचकं अत्यर्थं उत्कृष्टार्थकं वाक्यमब्रवीत् ।  
+तुशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+संरब्धतरंअत्यन्ताग्रहयुक्तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -924,6 +1556,20 @@ compellingly and argumentatively. [1-53-16b, 17a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+I shall confer upon you fourteen thousand elephants decked in gold chains and gold neck-omaments and hooks.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Tusked elephants, a goodly train, 
+Each with a golden girth and chain.
+
+Whose goads with gold well fashioned shine-- 
+Of these be twice seven thousand thine.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -970,6 +1616,34 @@ goads. [1-53-17b, 18a]
 
 —words of far greater agitation and insistence, skilled as he was in speech (_saṃrabdhataram atyarthaṃ vākyaṃ vākyaviśāradaḥ_): “Adorned with golden girths and neck-chains and equipped with golden goads (_hairaṇyakakṣagraiveyān suvarṇāṅkuśabhūṣitān_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हैरण्येति । हैरण्यानि हिरण्मयानि कक्ष्या ग्रैवेयाणियेषां ते । कक्ष्या  
+मध्यबन्धनार्था रज्जुः । "कक्ष्या प्रकोष्ठे हर्म्यादेः काञ्च्यां  
+मध्येभबन्धने" इत्यमरः । ग्रैवेयाणि ग्रीवाबन्धनरज्जवः । "ग्रीवाभ्यो ऽण्  
+च" इति चाड्ढञ् । सहस्राणीत्यस्य पुल्ँलिङ्गविशेषणमार्षम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+हैरण्यकक्ष्येत्यादि । सहस्रशब्दस्य नित्यनपुंसकत्वान्न सामानाधिकरण्यविरोधः । हैरण्याः हिरण्मयाः कक्ष्याः मध्यबन्धनार्था रज्जुविशेषाः । ग्रैवेयाः ग्रीवाबन्धनरज्जवश्च येषां ते तथोक्ताः । कुञ्जराणां कुञ्जरान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह हैरण्येत्यादिपञ्चभिः । हैरण्यकक्षाग्रैवेयान् हैरण्यानि  
+हिरण्यनिर्मितानि कक्षाग्रैवेयानि मध्यबन्धनग्रीवाबन्धनरज्जवो येषां तान्  
+सुवर्णाङ्कुशभूषितान् सुवर्णनिर्मिताङ्कुशसहितान् कुञ्जराणां सहस्राणि  
+चतुर्दश चतुर्दशसहस्रसङ्ख्यातकुञ्जरान् ते तुभ्यमहं दास्यामि ऽकक्षा  
+प्रकोष्ठे हम्र्यादेः काञ्च्यां मध्येभबन्धनेऽ इत्यमरः । ग्रैवेयानित्यादौ  
+पुँस्त्वमार्षम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हैरण्यानि--हिरण्यविकाराणि कक्ष्याग्रैवेयाणि येषां ते तथा । कक्ष्याघण्टोपेतमध्यबन्धनशृङ्खलाविशेषः । ग्रैवेयंग्रीवाभूषणभूतस्वर्णशऋङ्खलादिः, "ग्रीवाभ्यो ऽण् च" इति चात् ढञ्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -983,6 +1657,29 @@ goads. [1-53-17b, 18a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+I will confer upon you eight hundred golden cars furnished with bells and reins, and each yoked with four white horses; and, O you of auspicious vows, I will confer upon you one thousand and ten high-mettled horses of noble breeds; and I will confer upon you a koṭi of youthful and variegated kine, do you grant to me Śabala.
+</details>
+
+<details><summary>Griffith</summary>
+
+And four-horse cars with gold made bright, 
+With steeds most beautifully white,
+
+Whose bells make music as they go, 
+Eight hundred, Saint, will I bestow.
+
+Eleven thousand mettled steeds 
+From famous lands, of noble breeds--
+
+These will I gladly give, O thou 
+Devoted to each holy vow.
+
+Ten million heifers, fair to view, 
+Whose sides are marked with every hue--
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1073,6 +1770,56 @@ _____________
 
 Escalating his initial offer of 100,000 cows (v. 9) a hundredfold to one crore (10,000,000 cows), Viśvāmitra specifies that they are _nānāvarṇavibhaktānām_ (distinctly variegated in color) and _vayaḥsthānām_—youthful prime milk-cows (_taruṇīnām_), citing the lexicon _‘vayaḥsthas taruṇo yuvā’_ (**Tilaka**, **Śiromaṇi**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्वेताश्वानां चतुर्युजाम् । चतुःसंख्याकश्वेताश्वयुतानामित्यर्थः । आर्षः समासः । ऽरथानां चऽ इति
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हैरण्यानामिति । चतुर्युजां चतुर्भिरश्वैर्युक्तानाम् । गमकत्वात्समासः ।  
+सङ्ख्यानियमपरत्वान्नपुनरुक्तिः । किङ्किणीकैर्विभूषितान्
+
+हयानामिति । देशाः काम्भोजबाह्लीकादयः । कुलजानां गन्धर्वकुलजातानाम्  
+"गन्धर्वकुलजातस्त्वम्" इति पुराणवचनात्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+हैरण्यानामिति । चतुर्युजाम् चतुर्भिरश्वैर्युक्तानाम् । अश्वानां सङ्ख्यानियमार्थं चतुर्युजामितिविशेषणम् । किङ्किणीकविभूषितानिति षष्ठ्यर्थे द्वितीया
+
+हयानामिति । देशजातानाम् देशः काम्भोजबाह्लीकादिः । कुलजातानाम् गन्धर्वकुलजातानाम् "गन्धर्वकुलजातस्त्वम्" इति पुराणवचनात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हैरण्यानामिति । हैरण्यानां हिरण्यनिर्मितानां श्वेताश्वानां  
+चतुर्भिश्चतुर्भिर्युक् योगो येषु तेषां किङ्किणीकविभूषितान्  
+किङ्किणीकैर्विभूषितानां रथानामष्टौ शतान् ते तुभ्यं दास्याम्येव  
+चतुर्युजामित्येतद्घटकीभूतचतुःशब्दस्य नित्यसापेक्षत्वे ऽपि चैत्रस्य  
+गुरुकुलमित्यादिवत्समासः । किङ्किणीकविभूषितानित्यत्र षष्ठ्यर्थे द्वितीया  
+। चशब्द एवार्थे
+
+हयानामिति । हे सुव्रत देशजातानां काम्बोजबाह्लीकादिदेशोत्पन्नानां  
+कुलजातानां गन्धर्वकुलप्रसूतानामत एव महौजसां हयानामेकं सहस्रं दश च  
+दास्यामि तव तुभ्यम्
+
+नानेति । नानावर्णविभक्तानां नानावर्णैर्विभक्तानां परस्परं भेदविशिष्टानां  
+वयःस्थानां तरुणीनां गवामेकं कोटिं ददाम्येव अतः श्ाबला ममैव दीयताम् ।  
+तथाशब्दो हेतौ । चशब्दः एवार्थे । ऽवयस्थस्तरुणो युवाऽ इति कोशः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+चतुर्भिर्युक्ताः चतुर्युजः । गमकत्वात् समासः । किङ्किणीकैर्विभूषितांस्तथा ॥ १९ ॥
+
+(श्वेताश्वानां चतुर्भिः युजः ।)
+
+देशःबाह्वीकादिः । कुलंउच्चैश्रवआदेः
+
+वयस्स्थाःतरुण्यः" वयस्स्थस्तरुणो युवा"
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1090,6 +1837,25 @@ Though Viśvāmitra offers unlimited gold and jewels, Vasiṣṭha replies that 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And as much of gems and gold, O best of regenerate ones, as you will ask for, shall I bestow upon you: do you grant me Śabala.’
+</details>
+
+<details><summary>Griffith</summary>
+
+These in exchange will I assign; 
+But let thy Dapple-skin be mine.
+
+Ask what thou wilt, and piles untold 
+Of priceless gems and gleaming gold,
+
+O best of Bráhmans, shall be thine; 
+But let thy Dapple-skin be mine.'
+
+The great Vas'ishtha, thus addressed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1135,6 +1901,17 @@ much as you can yearn, let Shabala be given to me." Thus Vishvamitra entreated a
 
 In the Southern Recension stanza v. 21, Viśvāmitra offers unlimited treasure beyond the specified crores (_ito'py adhikaṃ vā yāvad icchasi_, **Rāma Varmā (_Tilaka_)**). Answering Viśvāmitra’s claim in v. 9 that Śabalā is a royal jewel, Vasiṣṭha declares in four parallel clauses (_etad eva hi..._) that she alone is his jewel (_ratnaṃ maṇyādi_), his gold and silver (_dhanam_), his property (_sarvasvam_), and his very life-breath (_jīvitam_, **Śiromaṇi**).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यावदिति । यावत्प्रमाणमिच्छसि तावत्प्रमाणं सर्वं ददामि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपसंहरन्नाह यावदिति । हे द्विजोत्तम यावद्रत्नं हिरण्यं वेच्छसि  
+तावत्सर्वं ददामि तत् तस्मात् शबला ममैव दीयताम् । एको वाशब्द एवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1144,6 +1921,16 @@ In the Southern Recension stanza v. 21, Viśvāmitra offers unlimited treasure b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus besought by the intelligent Viśvāmitra, that adorable one replied, saying, ‘O king, Śabala I will not by any means give.’
+</details>
+
+<details><summary>Griffith</summary>
+
+Made answer to the king's request:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1181,6 +1968,50 @@ When the shrewd king Vishvamitra spoke to the reverential sage Vashishta, that s
 
 Thus addressed by the wise Viśvāmitra, the venerable Vasiṣṭha replied: “Under no circumstances, O King, will I give away Śabalā (_na dāsyāmīti śabalāṃ prāha rājan kathaṃcana_)!
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमिति । हे राजन् शबलां न दास्यामीति प्राहेत्यन्वयः
+
+एतत् शबलारूपं वस्तु
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । धीमता विश्वामित्रेण एवमनेन प्रकारेणोक्तः भगवान्वशिष्ठः हे राजन्  
+अहं शबलां कथञ्चनापि न दास्यामीति प्राह । तुशब्दो ऽप्यर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवमुक्तस्तु भगवान् विश्वामित्रेण धीमता ।
+
+न दास्यामीति शबलां प्राह, राजन् कथञ्चन ॥ २३ ॥
+
+एतदेव हि मे रत्नमेतदेव हि मे धनम् ।
+
+एतदेव हि सर्वस्वमेतदेव हि जीवितम् ॥ २४ ॥
+
+दर्शश्च पूर्णमासश्च यज्ञाश्चैवाप्तदक्षिणाः ।
+
+एतदेव हि मे राजन् विविधाश्च क्रियास्तथा ॥ २५ ॥
+
+१अदोमूलाः क्रियाः सर्वा मम राजन् न संशयः ।
+
+बहुना किं प्रलापेन न दास्ये कामदोहिनीम् ॥ २६ ॥
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे त्रिपञ्चाशः सर्गः
+
+--
+
+अदोमूला इति । एतन्मूला इत्यर्थः । कामान् दोग्धुं शीलमस्या इतिकामदोहिनी"सुप्यजातौ" इति णिनिः । तरु (२६) मानः सर्गः ॥ २६ ॥
+
+(हे राजन् कथञ्चन शबलां न दास्यामीति भगवान् प्राह--इति योजना ।)
+
+(१ अतोमूलाःच।ज)
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे त्रिपञ्चाशः सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1190,6 +2021,23 @@ Thus addressed by the wise Viśvāmitra, the venerable Vasiṣṭha replied: “
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This is verily my jewel: this is verily my riches: this is verily my all: this is verily my subsistence.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Ne'er will I give my cow away, 
+My gem, my wealth, my life and stay.
+
+My worship at the moon's first show, 
+And at the full, to her I owe;
+
+And sacrifices small and great, 
+Which largess due and gifts await.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1234,6 +2082,13 @@ cannot separate me from myself. [1-53-23]
 
 “For she alone is my jewel, and she alone is my wealth (_etad eva hi me ratnam etad eva hi me dhanam_); she alone is my entire possession, and she alone is my very life (_etad eva hi sarvasvam etad eva hi jīvitam_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दानाभावे हेतुं वदन्नाह एतदित्यारभ्यासर्गम् । जीवितम् । एतच्छबलैव मे  
+रत्नं मण्यादि एतदेव मे धनं स्वर्णरजतादि एतदेव मे सर्वस्वं अन्नादि अत एव  
+एतदेव मे जीवनम् । हिशब्दाः स्वस्वान्वयिनां प्रसिद्धिं द्योतयन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1243,6 +2098,22 @@ cannot separate me from myself. [1-53-23]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And this is my Darśa.[^dutt_53_n2] Gifts to Brāhmaṇas on occasions of sacrifice, and this my Paurṇamāsa,[^dutt_53_n3] and this my various sacrifices with dakṣiṇās; and, O king, this my various rites.
+
+[^dutt_53_n2]: Bi-monthly sacrifice, performed at change of the moon by persons maintaining a perpetual fire.
+
+[^dutt_53_n3]: A ceremony performed at the full moon by persons maintaining a perpetual fire.
+</details>
+
+<details><summary>Griffith</summary>
+
+From her alone, their root, O King,
+
+My rites and holy service spring. What boots it further words to say?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1289,6 +2160,17 @@ activities of mine. [1-53-24]
 
 Why does Vasiṣṭha specify _yajñāś caivāptadakṣiṇāḥ_ (sacrifices with abundant priestly gifts)? **Tilaka** explains that just as the _havya_ and _kavya_ oblations come from Śabalā, even the sacrificial gifts (_dakṣiṇā_) required to complete his Vedic _yajñas_ depend on her wish-fulfilling power (_havyādivad dakṣiṇāpy etadadhīneti sūcitam_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आप्तदक्षिणा इत्यनेन हव्यादिवद्दक्षिणाप्येतदधीनेति सूचितम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दर्श इति । दर्शादयः विविधाः अनेकप्रकाराक्रियाश्च तथा तेन प्रकारेण  
+एतच्छबलैव । श्लोकद्वयं सम्मिलितान्वयि । एतदिति सामान्ये नपुंसकम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1298,6 +2180,17 @@ Why does Vasiṣṭha specify _yajñāś caivāptadakṣiṇāḥ_ (sacrifices w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This, O king, is without doubt, the root of all my rites. And what need of dilating? This one bestowing everything that is desired will I not part with.
+</details>
+
+<details><summary>Griffith</summary>
+
+I will not give my cow away
+Who yields me what I ask each day.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1363,6 +2256,28 @@ Shataananda continued his narration of the legend of Sacred Cow. [1-53-25]
 **53.25 (atomūlāḥ kriyāḥ sarvāḥ & kāmadohinīm)**
 
 **Tilaka** and **Śiromaṇi** note that _atomūlāḥ_ (‘having their root in her’) justifies why v. 24 identified Śabalā with the sacrifices themselves. **Govindarāja** derives _kāmadohinīm_ by Pāṇini 3.2.78 (_‘supy ajātau—’ iti ṇiniḥ_), while **Śiromaṇi** notes that _bahunā kiṃ pralāpena_ warns the king to abandon all hope of obtaining her.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे त्रिपञ्चाशः सर्गः  
+॥ ५३ ॥
+
+एतदित्यादित्रयम् । अदोमूलाः एतन्मूलाः । प्रलापेन, भवत इति शेषः । कामान्  
+दोग्धुं शीलमस्त्यस्या इति कामदोहिनीम् । "सुप्यजातौ णिनिस्ताच्छील्ये" इति  
+णिनिः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+क्रियास्तथेत्यस्यैव विवरणम् अदोमूला इति । सर्वथा दानाभावे हेतुगर्भविशेषणम् । कामदोहिनीम् इच्छाविषयदोहनशीलाम् । काव्यलिङ्गमलङ्कारः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपसंहरन्नाह अद इति । हे राजन् अदः शबला मूलं यासां ताः मम सर्वाः क्रियाः  
+अत्र संशयो न अतः कामदोहिनीं शबलामहं न दास्ये बहुना प्रलापेन किं एतेन  
+अस्याः प्राप्तौ वाञ्छां त्यजेति ध्वनितम्, तेन पुनर्न याचेति व्यञ्जितम्
 </details>
 </details>
 

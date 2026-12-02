@@ -66,6 +66,11 @@ Shaken by the news of Atikāya's death at Lakṣmaṇa's hands, Rāvaṇa lament
 
 Hearing that Atikāya had been slain by high-souled Lakṣmaṇa, the king was seized with agitation (_udvegam agamat_) and spoke these words:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ रावणचिन्ता – अतिकायमित्यादि ॥ १-४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -257,6 +262,23 @@ by their power or by their sorcery or by their marvel I do not know that."
 **6:** “—those two brothers were bound at that time with dreadful boon-granted shafts (_dattavaraiḥ śaraiḥ_)—a bond that could not be loosed by all the gods or mighty asuras—”
 
 **7:** “—nor even by yakṣas, gandharvas, and serpents (_yakṣagandharvapannagaiḥ_) could that dreadful bond be loosed (_moktuṃ tadbandhanaṃ ghoram_). I do not know whether by their own powers (_prabhāvaiḥ_), by illusion (_māyayā_), or by stupefying magic (_mohanena_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१०८ ॥ इष्टभागिनमिष्टस्य भागः प्राप्तिस्तद्वन्तम् । इष्टमतिकायवधं प्राप्तवन्तमित्यर्थः ।  
+१०९ ॥ त्रिशिरोऽतिकायदेवान्तकनरान्तकमहोदरमहापार्श्वानां षड्भिर्दिनैर्भाद्रआश्विनकृष्णषष्ठ्यन्तेन वध इत्यग्रे स्पष्टम् ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्ड एकसप्ततितमः सर्गः ।  
+अतिकायमिति ।  
+५ ॥ दत्तवरैर्वरदत्तैः शरैर्यौ खरादिहन्तारौ भ्रातरौ तौ बद्धौ । यच्छरबन्धनं सुरादिभिरपि मोक्तुं न शक्यं तस्मादपि शरबन्धनाद्यद्विमुक्तौ तत्प्रभावैः सहजस्वबलादिवैभवैरथवा मायया प्रतिमायाबलेन वा मोहनेन वा बन्धकरनागानां मोहनेन वेति न जान इत्युत्तरेण संबन्धः ।  
+१० ॥ अप्रमत्तैश्चेति । रक्ष्याः । युष्माभिरवशिष्टराक्षसैरीति शेषः । अशोकवनिका चेति । विशिष्य रक्षेयति शेषः ।  
+११ ॥ निष्कामो वेति । पुरेऽशोकवनिकायां चेति शेषः । नो युष्माकम् । युष्माभिरिति यावत् । यत्र यत्र गुल्म इति । पृथक्स्थापित इति शेषः ।  
+१२ ॥ पदं गतागतम् ।  
+१४ ॥ द्रष्टव्यं च पदमित्युक्तम् तत्र, दर्शनप्रकारमाह-द्विषतामिति । उद्युक्तमुद्यमवत्किमापतदागमनशीलं किम् । लङ्कायामिति शेषः । यथायथा पूर्वं
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रख्यातेत्यादिश्लोकत्रयमेकं वाक्यम् ॥ वीरौ यौ भ्रातरौ खरदूषणादिवधेन प्रसिद्धौ तावपि बद्धौ । तदेव बन्धनं वर्णयति – यदिति ॥ यद्बन्धनं सुरादिभिः मोक्तुं मोचयितुं । अशक्यं तद्बन्धनं घोरं । भ्रातरौ तौ शरबन्धाद्विमुक्ताविति यत् तत्प्रभावादिषु केन वा जातं न जान इत्यन्वयः । प्रभावः सामर्थ्यं । माया व्यामोहकारिणी विद्या । मोहनं औषधादिकम् ॥ ५९ ॥
 </details>
 </details>
 
@@ -464,6 +486,11 @@ Seetha is being guarded, vigilantly on all sides."
 
 “—encountering whose prowess (_yasya vikramam āsādya_) the rākṣasas have met their death (_nidhanaṃ gatāḥ_). I deem that heroic Rāghava to be the imperishable Nārāyaṇa himself (_nārāyaṇam anāmayam_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अहो न्वित्यादिश्लोकद्वयमेकान्वयम् ॥ पिहितद्वारतोरणा द्वारं अन्तर्द्वारं तोरणंबहिर्द्वारम् ॥ १०-११ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -525,6 +552,13 @@ are exiting and entering at all times, again and again.
 
 “Out of fear of him, the city of Laṅkā has had its gates and arched portals barred (_pihitadvāratoraṇā_). Therefore this city must be guarded at every garrison post (_sarvatra gulme_) by vigilant warriors (_apramattaiḥ_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं रामप्रभावं सप्रपञ्चमुक्त्वा सैन्यं प्रति पुरीरक्षणं नियमयति — अप्रमत्तैरित्यादिना ॥ गुप्तैः स्वयं कृतरक्षणैः । गुल्मैरिति वा पाठः ॥ १२ ॥
+
+यत्र सीता अभिरक्ष्यते तत्र अशोकवनिकायां । निष्क्रामः निर्गमः प्रवेशो वा । नः अस्माभिः । ज्ञातव्यः । मदनुज्ञां विना न कोपि जनो निर्गमयितव्यो नापि प्रवेष्टव्य इत्यर्थः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -578,6 +612,11 @@ those monkeys are to be watched."
 **13:** “—and the Aśoka grove as well, where Sītā is guarded (_yatra sītābhirakṣyate_). Every exit or entry (_niṣkramo vā praveśo vā_) must always be known by us (_jñātavyaḥ sarvadaiva naḥ_).
 
 **14:** “Wherever there is a garrison post (_yatra yatra bhaved gulmaḥ_), there again and again stand fast on every side (_sarvataś cāpi tiṣṭhadhvam_), surrounded by your respective troops (_svaiḥ svaiḥ parivṛtā balaiḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गुल्मः सेनासन्निवेशः ॥ १४ ॥
 </details>
 </details>
 
@@ -691,6 +730,11 @@ forthwith in its totality.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Never at any time must those monkeys be treated with disdain (_nāvajñā tatra kartavyā_): [you must ever watch] whether the marshaled host of the enemy (_dviṣatāṃ balam udyuktam_) is advancing to attack (_āpatat kim_) or how it stands (_sthitaṃ yathā_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्रष्टव्यमित्यादिश्लोकद्वयमेकान्वयम् ॥ पदं व्यवसितं । दर्शनप्रकारमाह — द्विषतामिति । द्विषतां बलं स्थितं किं । उद्युक्तं उद्यतं किं । आपतन्तं । लिङ्गादिव्यत्यय आर्षः । आपतत् किमिति सदा द्रष्टव्यमित्यर्थः । आपतत्किमिति पाठः सुशोभनः ॥ १५ – १९ ॥
 </details>
 </details>
 

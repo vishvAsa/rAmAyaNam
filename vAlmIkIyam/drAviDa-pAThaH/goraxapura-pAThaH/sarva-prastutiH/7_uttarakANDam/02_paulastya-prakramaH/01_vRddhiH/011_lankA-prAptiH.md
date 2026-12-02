@@ -174,6 +174,16 @@ Surrounded by his ministers and foremost rākṣasa champions (_vṛto rākṣas
 
 “That great terror wrought by Viṣṇu (_mahad viṣṇu-kṛtaṃ bhayam_), on account of which we abandoned Laṅkā and departed to Rasātala (_laṅkāṃ tyaktvā yātā rasātalam_), has now vanished from us, O mighty-armed one (_tad gataṃ no mahābāho_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्कृते यद्विष्णुभयनिमित्ततस्तद्द्वयं नोऽस्माकं गतम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महद्विष्णुकृतं यद्भयं तन्निरस्तमित्यर्थः ॥ ५-७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -247,6 +257,11 @@ Sumālī urges Rāvaṇa to reclaim Laṅkā from Kubera by diplomacy, gifts, or
 
 “This city of Laṅkā, which is ours and befitting the rākṣasas (_asmadīyā ... nagarī rākṣasocitā_), has been occupied (_niveśitā_) by your wise brother, the Lord of Wealth (_dhanādhyakṣeṇa dhīmatā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निवेशिता अधिष्ठिता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -277,6 +292,16 @@ Sumālī urges Rāvaṇa to reclaim Laṅkā from Kubera by diplomacy, gifts, or
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O sinless, mighty-armed one (_anagha ... mahābāho_), if indeed it were possible to bring it back (_śakyaṃ syāt ... pratyānetum_) by conciliation, by gifts, or by sheer force (_sāmnā dānena vā ... tarasā vā_), our purpose would be achieved (_kṛtaṃ bhavet_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सामादिना लङ्कां प्रत्यानेतुं यदि नाम शक्यं स्यात्तदा नः कार्यं कृतं भवेत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सामादिना लङ्का प्रचालयितुं यदि नाम शक्यं स्यात्तदा नः कार्यं भवेदित्यर्थः ॥ ८-१३ ॥
 </details>
 </details>
 
@@ -341,6 +366,11 @@ Sumālī urges Rāvaṇa to reclaim Laṅkā from Kubera by diplomacy, gifts, or
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon Daśagrīva spoke to his maternal grandfather standing before him (_mātāmaham upasthitam_): “The Lord of Wealth is our elder (_vitteśo gurur asmākam_); you ought not to speak in such a manner (_nārhase vaktum īdṛśam_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नार्हसे । ज्येष्ठनिरसनं वक्तुं नार्हसीत्यर्थः ।
 </details>
 </details>
 
@@ -645,6 +675,16 @@ Declaring that heroes know no brotherly sentiment, Prahasta cites the precedent 
 
 “Aditi gave birth to the gods, the lords of the three worlds (_devāṃs tribhuvaneśvarān_), whereas Diti brought forth sons (_ajanayat putrān_) who were likewise the self-begotten offspring of Kaśyapa (_kaśyapasyātma-sambhavān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अदितिदिती भिन्नोदरभगिन्यौ । ते सहिते हिते परस्परानुरक्ते भूत्वा कश्यपस्य भार्ये अभूतामिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सहिते हिते अन्योन्यानुरक्ते ॥ १४-१७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -738,6 +778,11 @@ Declaring that heroes know no brotherly sentiment, Prahasta cites the precedent 
 
 “You alone will not be enacting this reversal of brotherly ties (_naitad eko bhavān eva kariṣyati viparyayam_); it has been practiced by both gods and asuras (_surāsurair ācaritam_)—therefore carry out my counsel (_tat kuruṣva vaco mama_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते दैत्याः पुरा प्रभविष्णवोऽभवन्पश्चाद्विष्णुना तान्दैत्यान्निहत्य ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -776,6 +821,16 @@ Delighted by Prahasta’s argument, Rāvaṇa consents, marches that very day wi
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Spoken to thus, Daśagrīva reflected for a moment (_cintayitvā muhūrtaṃ vai_) with a deeply delighted inner heart (_prahṛṣṭenāntarātmanā_) and replied, “So be it!” (_bāḍham ity eva so ’bravīt_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विपर्ययं भ्रातृद्रोहरूपम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विपर्ययं भ्रातृद्रोहरूपं । सुरासुरैराचरितं मार्गम् ॥ १८-१९ ॥
 </details>
 </details>
 
@@ -839,6 +894,16 @@ Animated by that very joy (_tenaiva harṣeṇa_), the valorous Daśagrīva set 
 
 Stationed then upon Mount Trikūṭa (_trikūṭasthaḥ sa tu tadā_), that night-roamer Daśagrīva dispatched Prahasta, skilled in speech (_prahastaṃ vākya-kovidam_), on an embassy (_preṣayāmāsa dautyena_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्मिन्नहनि प्रहस्तोक्तपदेशदिन एव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्मिन्नहनि प्रहस्तोपदेशाहनि । वनं श्लेष्मातकवनम् ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -869,6 +934,16 @@ Stationed then upon Mount Trikūṭa (_trikūṭasthaḥ sa tu tadā_), that nig
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Prahasta, go swiftly (_śīghraṃ gaccha_) and speak in my name (_vacasā mama_) these conciliatory words (_sāma-pūrvam idaṃ vacaḥ_) to the Lord of Wealth, bull among the Nairṛtas (_nairṛta-puṅgavam_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वनं लङ्कासमीपवनं गतस्त्रिकूटस्थो भूत्वा प्रहस्तं दौत्येन प्रेषयामास ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्रिकूटस्थो भूत्वा प्रहस्तं दूत्येन प्रेषयामास ॥ २१ ॥
 </details>
 </details>
 
@@ -901,6 +976,11 @@ Stationed then upon Mount Trikūṭa (_trikūṭasthaḥ sa tu tadā_), that nig
 
 “‘O King, this city of Laṅkā belongs to the high-souled rākṣasas (_rākṣasānāṃ mahātmanām_); it has been occupied by you (_tvayā niveśitā_), O gentle one—this is not fitting for you, O sinless lord (_naitad yuktaṃ tavānagha_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नैर्ऋतपुङ्गवं कुबेरं । लङ्कायां पूर्वस्थितनैर्ऋताधिपत्यात् ॥ २२-३५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -931,6 +1011,11 @@ Stationed then upon Mount Trikūṭa (_trikūṭasthaḥ sa tu tadā_), that nig
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Therefore, O hero of unequaled prowess (_atula-vikrama_), if you would grant it to us today (_yadi no hy adya dadyāt_), my pleasure would be accomplished (_kṛtā bhaven mama prītiḥ_) and dharma as well would be upheld (_dharmaś caivānupālitaḥ_)!’”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वया निवेशिताधिष्ठिता । तां यदि भवान्नो दद्यात्तर्हि मम प्रीतिः
 </details>
 </details>
 
@@ -1044,6 +1129,11 @@ _________________
 
 **28:** “‘This delightful city (_iyaṃ kila purī ramyā_), O broad-eyed lord (_viśālākṣa_), was formerly enjoyed (_bhukta-pūrvā ... purā_) by rākṣasas of dreadful prowess headed by Sumālī (_sumāli-pramukhaiḥ ... rākṣasair bhīma-vikramaiḥ_).’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दशाननो यद्ब्रवीति तद्वचनं मम मुखाच्छृण्विति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1080,6 +1170,11 @@ _________________
 **29:** “Therefore this plea is now respectfully submitted by him (_tena vijñāpyate so ’yaṃ sāmpratam_), O son of Viśravas (_viśravātmaja_): pray give up this city peacefully, dear lord (_tad eṣā dīyatāṃ tāta ... sāmataḥ_), unto him who asks for it (_yācatas tasya_)!”
 
 **30:** Having thoroughly heard those words from Prahasta (_prahastād abhisaṃśrutya_), the divine Vaiśravaṇa, skilled in speech (_vākya-viśāradaḥ_), spoke these words in reply to Prahasta:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तेनेति । येन पूर्वं राक्षसैर्भुक्ता तेन हेतुना सांप्रतं दीयताम् । सोऽयमर्थो विज्ञाप्यते ।
 </details>
 </details>
 
@@ -1219,6 +1314,11 @@ Having spoken thus, the Lord of Wealth went into his father’s presence (_jagā
 
 “‘Let the city of Laṅkā, formerly inhabited by rākṣasa hosts (_pūrvaṃ rakṣo-gaṇoṣitā_), be given up!’ Pray instruct me, O observer of noble vows (_tan mamācakṣva suvrata_), as to what ought to be done by me in this matter (_mayātra yad anuṣṭheyam_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मम राज्यं वसु च त्वयाविभक्तमस्त्विति शेषः । एवं त्वदीयमाप मयेति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1333,6 +1433,20 @@ Explaining that Rāvaṇa—deluded by boons and hardened by his father’s nata
 
 “Deluded by the granting of boons (_vara-pradāna-sammūḍhaḥ_), that wicked-minded one (_sa durmatiḥ_) does not discern who is worthy of reverence and who is not (_mānyā-’mānyān ... na vetti_), and through my curse (_mama śāpāc ca_) he has taken on a fierce nature (_prakṛtiṃ dāruṇāṃ gataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बहुशोक्त इति संधिरार्षः ।
+
+ध्वंससे । ध्वस्तधर्मन्यायमर्यादो जायसे इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बहुशोक्त इति संधिः छान्दसः ॥ ३६ ॥
+
+ध्वंसते ध्वस्तधर्मन्यायमर्यादो जायते ॥ ३७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1368,6 +1482,11 @@ Explaining that Rāvaṇa—deluded by boons and hardened by his father’s nata
 
 **40:** “There flows the enchanting Mandākinī, foremost among rivers (_nadīnām uttamā nadī_), its waters overspread with golden lotuses radiant as the sun (_kāñcanaiḥ sūrya-saṅkāśaiḥ paṅkajaiḥ saṃvṛtodakā_), as well as white night-lotuses, blue water-lilies, and other fragrant blossoms (_kumudair utpalaiś caiva tathānyaiś ca sugandhibhiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मम शापात् । तन्मातृदर्शनकालकृतादिति शेषः ॥ ३८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1398,6 +1517,16 @@ Explaining that Rāvaṇa—deluded by boons and hardened by his father’s nata
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “There the gods, together with Gandharvas, Apsarasas, Uragas, and Kiṃnaras (_sa-gandharvāḥ sāpsaroraga-kiṃnarāḥ_), ever given to delight (_vihāra-śīlāḥ_), continually take refuge and sport in joy (_satataṃ ramante sarvadāśritāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निवासार्थं निवेशय । पुरमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निवासार्थं निवेशय निवेशनं पुरं कुरु ॥ ३९-४९ ॥
 </details>
 </details>
 
@@ -1439,6 +1568,11 @@ Warned by Viśravas that enmity with boon-armored Rāvaṇa is unwise, Kubera du
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For enmity with this rākṣasa is by no means advisable for you, O Dhanada (_na hi kṣamaṃ tavānena vairaṃ dhanada rakṣasā_), since you well know how a supreme boon has been obtained by him (_jānīṣe hi yathānena labdhaḥ paramako varaḥ_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सूर्यसंकाशैः सूर्यवदुज्ज्वलैः ।
 </details>
 </details>
 
@@ -1552,6 +1686,11 @@ _________________
 
 Just as the lord of the gods ascends heaven (_svargaṃ devādhipo yathā_), that foe of the gods (_sa devāriḥ_) ascended Laṅkā—vacated by Dhanada (_dhanadena parityaktām_) and graced with well-divided boulevards (_suvibhakta-mahāpathām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं प्रहस्तवचः श्रुत्वा रावणः प्रहृष्टात्माभवदिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1585,6 +1724,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Consecrated king then by the night-roamers (_abhiṣiktaḥ kṣaṇadācarais tadā_), Daśānana populated the city (_niveśayāmāsa purīm_); and that citadel became filled to the brim (_nikāma-pūrṇā ca babhūva_) with night-roamers dark as blue rain-clouds (_niśācarair nīla-balāhakopamaiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यतस्त्यक्त्वैनां गतस्ततोऽस्माभिः सह सा तां प्रविश्य धर्मं प्रतिपालयेति प्रहस्तेनोक्तो रावणस्तां प्रविवेश ।
 </details>
 </details>
 
@@ -1650,6 +1794,15 @@ Meanwhile, out of reverence for his father’s word (_pitṛ-vākya-gauravāt_),
 
 आग निशाचररु दशमुख रावणनिगॆ राज्याभिषेक माडिदरु. नोडु, नोडुत्तिरुवन्तॆ इडी लङ्कॆय नीलमेघदन्तॆ राक्षसरिन्द तुम्बिहोयितु.॥51॥
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निकामपूर्णात्यन्तपूर्णा ।
+
+कृता भवेत् ।  
+३८ ॥ मम शापात्तन्मातृदर्शनकालकृतात् ।  
+शशिविमले गिरौ कैलासे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1694,6 +1847,11 @@ _________________
 <details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
 
 श्रीवाल्मीकि विरचित आर्षरामायण आदिकाव्यद उत्तरकाण्डदल्लि हन्नॊन्दनॆय सर्ग पूर्णवायितु. ॥11॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शशिविमले गिरौ कैलासे । पुरीं अलकां । अत्र छन्दोभङ्ग आर्षो ज्ञेयः ॥ ५० ॥
 </details>
 </details>
 

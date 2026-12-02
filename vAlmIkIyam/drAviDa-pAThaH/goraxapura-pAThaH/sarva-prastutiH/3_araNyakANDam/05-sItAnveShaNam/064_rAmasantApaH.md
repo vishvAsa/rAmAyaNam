@@ -43,6 +43,18 @@ With a piteous voice Rāma sends the swift-striding Lakṣmaṇa to search the b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+With piteous voice, by woe subdued, 
+Thus Raghu's son his speech renewed:
+
+'Thy steps, my brother, quickly turn 
+To bright Godávarí and learn
+
+If Sítá to the stream have hied 
+To cull the lilies on its side.'
+</details>
+
 <details><summary>मूलम्</summary>
 
 स दीनो दीनया वाचा लक्ष्मणं वाक्यमब्रवीत् ।  
@@ -90,6 +102,23 @@ lotuses..." [3-64-1, 2a]
 
 Wretched (_sa dīnaḥ_), he spoke a word unto Lakṣmaṇa in a piteous voice (_dīnayā vācā_): “Go quickly to the river Godāvarī (_gatvā godāvarīṃ nadīm_), O Lakṣmaṇa, and ascertain (_śīghraṃ... jānīhi_)
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स दीन इति स्पष्टोर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पूर्वसर्गान्ते दुःखं महदुपागमदित्युक्तं तदाकारं वर्णयितुमाह--स इति ।  
+दीनः स रामः दीनया वाचा लक्ष्मणमब्रवीत् । तद्वचनाकारमाह--हे लक्ष्मण  
+गोदावरीं नदीं गत्वा ऽन्विष्येत्यर्थः, जानीहि सीतामिति शेषः
+
+सीतायाः तत्र गमने हेतुं वदन्नाह--अपीति । पद्मानि आनयितुम् आनेतुं  
+गोदावरीं सीता गता स्यात् इति शेषः, संभावनार्थको ऽपिः । अर्धं  
+पृथक्--एवमिति । रामेण एवं पुनरुक्तः लघुविक्रमः अतिशीघ्रपादप्रक्षेपवान्  
+लक्ष्मणः गोदावरीं नदीं जगाम । अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -99,6 +128,12 @@ Wretched (_sa dīnaḥ_), he spoke a word unto Lakṣmaṇa in a piteous voice (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Obedient to the words he said, 
+His brother to the river sped.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -142,6 +177,11 @@ quickening his pace. [3-64-2b, 3a]
 
 “Whether Sītā has gone to the Godāvarī to fetch lotuses (_padmāny ānayituṃ gatā_).” Thus addressed by Rāma, Lakṣmaṇa once again (_punar eva hi_)
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+लघुविक्रमः अविलम्बितपदन्यासः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -151,6 +191,15 @@ quickening his pace. [3-64-2b, 3a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The shelving banks he searched in vain, 
+And then to Ráma turned again.
+
+'I searched, but found her not,' he cried; 
+'I called aloud, but none replied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -196,6 +245,38 @@ shouted for her. [3-64-3b, 4a]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Went with swift strides (_jagāma laghu-vikramaḥ_) to the lovely river Godāvarī (_nadīṃ godāvarīṃ ramyām_). Having searched that river rich in sacred bathing-fords (_tāṃ... tīrthavatīṃ vicitvā_), Lakṣmaṇa spoke to Rāma:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+२ ॥ लघुविक्रमोऽविलम्बितपादन्यासः । तीर्थवतीमवतारवतीं पुण्योदकवतीं च ।
+
+३ ॥ न शृणोति मे । वाक्यमिति शेषः । क्लेशनाशिनी । सति दर्शन इति भावः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एवमिति । लघुविक्रमः त्वरितपदविन्यासः ।  
+लघुविक्रमः अविलम्बितपदन्यासः ।
+
+तीर्थवतीम् अवतारवतीम् ।  
+तीर्थ वतीं जलावतरणयोग्यस्थलवतीम् । यद्वा पुण्योदकवतीम् ।
+
+क्रोशतः आह्वयतः । मे मत्तः । न शृणोति, सेति शेषः ।  
+नैनामिति । एनां सीताम् । तीर्थेषु न पश्यामि । क्रोशतः आह्वयतः मे मम । न शृणोति, वाक्य मिति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तीर्थवतीं जलावतरणयोग्यस्थलवतीम् । यद्वा पुण्योदकवतीम्
+
+नैनामिति । एनां सीताम् । तीर्थेषु न पश्यामि । क्रोशतः आह्वयतः मे मम । न श्रृणोति, वाक्यमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तामिति । तीर्थवतीं प्रशस्तावतरणमार्गविशिष्टां तां गोदावरीं विचित्वा  
+विचित्य लक्ष्मणो राममबव्रीत्
 </details>
 </details>
 
@@ -252,6 +333,33 @@ Vaidehi, has got round to, or where that frailty is, that place is really incomp
 
 “I do not see her at the bathing-fords (_naināṃ paśyāmi tīrtheṣu_); though I cry out, she does not hear me (_krośato na śṛṇoti me_). What region can she have reached (_kaṃ nu sā deśam āpannā_), that Vaidehī who dispels all distress (_kleśa-nāśinī_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+४ ॥ तं देशम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विमार्गणे अन्वेषणे ।  
+१९ ॥ उदग्रपौरुषं श्रेष्ठपराक्रमम् । इतीव ब्रुवन्तं सौमित्रिं न चिन्तयामास तद्वचनं नाहृतवानित्यर्थः । धृतिं च मुक्तवान् ।  
+२० ॥ इति श्रीगो° श्रीरामा° रत्नमे° आरण्यकाण्ड°व्याख्याने त्रिषष्टितमः सर्गः ।  
+६३ ॥ अथ चिह्नाविशेषैः सीताहरणनिश्चयश्चतुःषष्टितमे-स दीन इत्यादि । लोके कश्चिद्दीनोपि दीनां वाचं न व्याहरति । इदमर्धमेकं वाक्यम् ।
+
+शोकविधेयदेहं शोकविधेयः शोकाधीनो देहो यस्य सः । कालयुतं कालोचितम् ॥ १८-२० ॥ इति श्रीमहे° श्रीरामायणतत्त्वदीपिका° आरण्यकाण्ड° त्रिषष्टितमः सर्गः ६३ स दीन इति स्पष्टोर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+क्लेशनाशिनी सति दर्शन इति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--नेति । एनां सीतां तीर्थेषु न पश्यामि क्रोशतो ऽपि मे  
+क्लेशनाशिनी वैदेही न शृणोति अतः कं नु कंचित् देशं देशान्तरम् आपन्ना  
+प्राप्ता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -261,6 +369,18 @@ Vaidehi, has got round to, or where that frailty is, that place is really incomp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where can the Maithil lady stray, 
+Whose sight would chase our cares away?
+
+I know not where, her steps untraced, 
+Roams Sítá of the dainty waist.'
+
+When Ráma heard the words he spoke 
+Again he sank beneath the stroke,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -283,6 +403,19 @@ Vaidehi, has got round to, or where that frailty is, that place is really incomp
 
 “For I do not know that place (_nahi taṃ vedmi_), O Rāma, where that slender-waisted lady abides (_yatra sā tanu-madhyamā_).” Hearing Lakṣmaṇa&#x27;s words, wretched and bewildered by anguish (_dīnaḥ saṃtāpa-mohitaḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+५ ॥ तां गोदावरीम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु कं देशं गता इत्यत आह--नेति । यत्र यस्मिन्देशे तनुमध्यमा सा सीता  
+आस्ते इति शेषः, तं देशं नैव वेद्मि । अर्धं पृथक्--लक्ष्मणस्येति ।  
+लक्ष्मणस्य वचः श्रुत्वा गोदावरीं नदीं रामः स्वयं समभिचक्राम अत एव तां  
+गोदावरीम् उपस्थितः स रामः सीता क्व इत्येवमब्रवीत् । अर्धत्रयमेकान्वयि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -301,6 +434,21 @@ Though urged by the forest creatures to speak, the river Godāvarī stays silent
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And wiih a bosom anguish-fraught 
+Himself the lovely river sought.
+
+There standing on the shelving side, 
+'O Sítá, where art thou?' he cried.
+
+No spirit voice an answer gave, 
+No murmur from the trembling wave
+
+Of sweet Godávarí declared 
+The outrage which the fiend had dared
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -365,6 +513,22 @@ which is now being asked has not informed Rama about Seetha. [3-64-7]
 
 **7:** Though she had been carried off by the lord of _rākṣasas_ who deserved death (_rākṣasendreṇa vadhārheṇa hṛtām api_), the living beings (_bhūtāni_) did not declare her unto Rāma (_na tāṃ śaśaṃsū rāmāya_), nor did the river Godāvarī (_tathā godāvarī nadī_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+६ ॥ भूतान्युक्तरूपेण पृच्छ्यमानानि । राक्षसेन्द्रेण हृतां ज्ञात्वापि रक्षोभयाद्रामाय न शशंसुः । तथा गोदावरी च न शशंसेत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भूतानि वन्यानि । सत्त्वानि दृष्टान्तार्थ मिदम् । यथा पूर्वं पृच्छचमानानि भूतानि न शशंसुः तथा गोदावरी च न शशंसेत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भूतानीति । वधार्हेणापि राक्षसेन्द्रेण रावणेन हृतां सीतां भूतानि अपि यतो  
+रावणभीतेः हेतोः तां सीतां न शशंसुः तथा तत एव हेतोः गोदावरी नद्यपि न शशंस
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -374,6 +538,15 @@ which is now being asked has not informed Rama about Seetha. [3-64-7]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'O speak!' the pitying spirits cried, 
+But yet the stream their prayer denied,
+
+Nor dared she, coldly mute, relate 
+To the sad chief his darling's fate
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -419,6 +592,27 @@ about Seetha. [3-64-8]
 
 Then, though urged by the creatures (_pracoditā bhūtaiḥ_), “Declare his beloved unto him (_śaṃsa cāsmai priyām iti_)!”, she did not speak of Sītā (_na ca sā hy avadat sītām_) when questioned by the grieving Rāma (_pṛṣṭā rāmeṇa śocatā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+७ ॥ तथाभूतैरस्मै सीतां शंसेति प्रचोदितापि गोदावरी पृष्टापि नावदत् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स्वयं न शशंस भूतैः प्रचोदितापि न शशंसेत्यर्थः । अस्मत् अस्मदर्थे पञ्चमी ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । सा गोदावरी । भूतैः पञ्चमहाभूतैः । प्रचोदितापि नावददित्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । भूतैः पृथिव्यादिभिः अस्मै रामाय प्रियां शशंस इति प्रचोदिता  
+रामेण पृष्टा च सा गोदावरी सीतां न अवदत् । ऽअस्मत्ऽ इति भूषणपाठः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -428,6 +622,15 @@ Then, though urged by the creatures (_pracoditā bhūtaiḥ_), “Declare his be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Of Rávan's awful form she thought, 
+And the dire deed his arm had wrought,
+
+And still withheld by fear dismayed, 
+The tale for which the mourner prayed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -475,6 +678,23 @@ recalling the mien and manoeuvres of malefic-minded Ravana, lest Ravana may drai
 
 Calling to mind that dreadful form of the evil-souled Rāvaṇa and his deeds as well (_rāvaṇasya ca tad-rūpaṃ karmāpi ca durātmanaḥ dhyātvā_), out of fear (_bhayāt tu_) that river did not tell of Vaidehī (_vaidehīṃ sā nadī na śaśaṃsa ha_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+८ ॥ तत्र हेतुः—रावणस्येति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अकथने हेतुमाह-रावणस्येति ।  
+सा नदी गोदावरी ॥ १०-१४ ॥ मन्दाकिनीमिति । मन्दाकिनी नाम काचिन्नदी ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव सहेतुकमाह--रावणस्येति । दुरात्मनो रावणस्य तत् अतिभयंकरं रूपं कर्म च  
+ध्यात्वा संस्मृत्य भयात् सा गोदावरी वैदेहीं न शशंस
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -484,6 +704,15 @@ Calling to mind that dreadful form of the evil-souled Rāvaṇa and his deeds as
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When hope was none, his heart to cheer, 
+That the bright stream his cry would hear
+
+While sorrow for his darling tore 
+His longing soul he spake once more:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -529,6 +758,22 @@ Seetha, and such a Rama spoke to Saumitri. [3-64-10]
 
 Rendered hopeless by that river in the matter of beholding Sītā (_nirāśas tu tayā nadyā sītāyā darśane kṛtaḥ_), Rāma, wasted by not seeing Sītā (_sītā-darśana-karśitaḥ_), spoke unto Sumitrā&#x27;s son:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+९ ॥ नद्या सीतामशंसन्त्या रामः सीतादर्शने निराशः कृतः । इयं गोदावरी
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निराशः कृतः इत्यन्वयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निराश इति । सीताया दर्शने तया गोदावर्या निराशः कृतः सीतादर्शनकर्शितः  
+सीताया अदर्शनेन प्राप्तकृशत्वो रामः सौमित्रिमुवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -539,6 +784,18 @@ Rendered hopeless by that river in the matter of beholding Sītā (_nirāśas tu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Though I have sought with tears and sighs 
+Godárvarí no word replies,
+
+O say, what answer can I frame 
+To Janak father of my dame?
+
+Or how before her mother stand 
+Leading no Sítá by the hand?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -589,6 +846,14 @@ father king Janaka, also thus to Vaidehi's mother-in-law and my mother Kausalya,
 
 “This Godāvarī, O gentle one, answers naught whatever (_kiṃcin na pratibhāṣate_)! What word, O Lakṣmaṇa, shall I speak when I meet Janaka (_kiṃ nu lakṣmaṇa vakṣyāmi sametya janakaṃ vacaḥ_),
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एषेत्यादिभिः । हे सौम्य एषा गोदावरी किंचिन्न प्रतिभाषते  
+सीतावृत्तान्तलेशमपि न कथयतीत्यर्थः । अतः जनकं मिथिलाधिपं वैदेह्या मातरं  
+च समेत्य प्राप्य तां सीतां विना ऽहं किम् अप्रियं वक्ष्यामि । सार्धश्लोक  
+एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -598,6 +863,12 @@ father king Janaka, also thus to Vaidehi's mother-in-law and my mother Kausalya,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where is my loyal love who went 
+Forth with her lord to banishment?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -644,6 +915,17 @@ surviving in forests on forest produce, such as she is, where has she gone, real
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And Vaidehī&#x27;s mother as well (_mātaraṃ caiva vaidehyāḥ_), [returning] without her—a word most unwelcome (_vinā tām aham apriyam_)? She who, when I was bereft of my kingdom and living in the forest on forest fare (_vane vanyena jīvataḥ_)—
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वन्येन फलादिना ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+येति । राज्यविहीनस्य त्यक्तराज्यस्य अत एव वन्येन फलादिना वने जीवतो मे या  
+वैदेही सर्वं शोकं व्यपनयत् सा क्व गता
 </details>
 </details>
 
@@ -709,6 +991,18 @@ sleepless nights would be lengthy. [3-64-13b, 14a]
 
 “Dispelled all my sorrow (_sarvaṃ vyapānayac chokam_)—whither has that Vaidehī gone (_vaidehī kva nu sā gatā_)? Bereft of my circle of kinsmen (_jñāti-varga-vihīnasya_) and not beholding Vaidehī either (_vaidehīm apy apaśyataḥ_),
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ज्ञातयश्च तत इति । सा गोदावरी । भूतैः पञ्चमहाभूतैः । प्रचोदितापि नावददित्यन्वयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ज्ञातीति । ज्ञातिपक्षविहीनस्य ज्ञातिभिः पक्षैः सहायैश्च विहीनस्य  
+राजपुत्रीमपश्यतः अत एव जाग्रतः निद्रामलभमानस्य मम रात्रयः दीर्घा बृहत्यो  
+भविष्यन्ति अतिदुःखेन व्यत्येष्यन्तीत्यर्थः, इत्यहं मन्ये
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -718,6 +1012,35 @@ sleepless nights would be lengthy. [3-64-13b, 14a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Her faith to me she nobly held 
+Though from my realm and home expelled,--
+
+A hermit, nursed on woodland fare,-- 
+She followed still and soothed my care.
+
+Of all my friends am I bereft, 
+Nor is my faithful consort left.
+
+How slowly will the long nights creep 
+While comfortless I wake and weep!
+
+O, if my wife may yet be found, 
+With humble love I'll wander round
+
+This Janasthán, Pras'ravan's hill, 
+Mandákini's delightful rill.
+
+See how the deer with gentle eyes 
+Look on my face and sympathize.
+
+I mark their soft expression: each 
+Would soothe me, if it could, with speech.'
+
+A while the anxious throng he eyed. And 'Where is Sítá, where?' he cried.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -770,6 +1093,22 @@ River Ganga.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “I think the nights will be long for me as I lie awake (_dīrghā bhaviṣyanti rātrayo mama jāgrataḥ_)! The Mandākinī, Janasthāna, and this Mount Prasravaṇa (_imaṃ prasravaṇaṃ girim_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्दाकिनी काचिन्नदी । प्रस्रवणस्तदाख्यो गिरिः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मन्दाकिनीमिति । मन्दाकिनी नाम काचिन्नदी
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मन्दाकिनीमिति । यदि कदाचित् सीता दृश्यते तर्हि सर्वाणि  
+मन्दाकिनीप्रभृतीति अनुचरिष्यामि
 </details>
 </details>
 
@@ -826,6 +1165,23 @@ oh, brave Lakshmana, this I reckon with their body language as it were. [3-64-15
 
 “All of them shall I wait upon (_sarvāṇy anucariṣyāmi_), if only Sītā is found (_yadi sītā hi labhyate_)! Look, O hero, these great deer gaze at me again and again (_ete mahā-mṛgā vīra mām īkṣante punaḥ punaḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एषामिङ्गितानि तथोपलक्षये यथा वक्तुकामा इवेमे इत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एत इति । मे मम वक्तुकामा इव मैथिलीवृत्तान्तमिति शेषः । मामीक्षन्ते । कुतः? यथा इङ्गितानि हृदयगताभिप्रायान् उपलक्षये, मृगाणामिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एते इति । वीर हे लक्ष्मण मे मह्यं वक्तुका मा इवैते महामृगाः मां पुनः  
+पुनः ईक्षन्ते । वक्तुकामत्वे गमकमाह--इङ्गितानि चेष्टितानि उपलक्षये  
+जामामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -837,6 +1193,18 @@ oh, brave Lakshmana, this I reckon with their body language as it were. [3-64-15
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus while hot tears his utterance broke 
+The mourning son of Raghu spoke.
+
+The deer in pity for his woes 
+Obeyed the summons and arose.
+
+Upon his right thy stood, and raised 
+Their sad eyes up to heaven and gazed
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -884,6 +1252,36 @@ with a voice stifled with tears, "where is Seetha?" [3-64-16b, 17a]
 
 **17:** Looking intently at them (_nirīkṣan vai_), he asked with a voice choked with tears (_bāṣpa-saṃruddhayā girā_), “Where is Sītā (_kva sīteti_)?” Thus addressed by the lord of men, those deer sprang up all at once (_te mṛgāḥ sahasotthitāḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निरीक्षन्मृगचेष्टाज्ञानाय सूक्ष्मदृष्टिं कुर्वन् । एवमुक्ता एवं पृष्टाः ।
+
+नभःस्थलं दर्शयन्तः । उन्मुखतयाकाशविलोकनेङ्गितेनेत्यर्थः । ह्रियमाणा सीतायां दिशमभ्यपद्यत ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तः पृष्टः । नभःस्थलं दर्शयन्तः आकाशावलोकनेङ्गितेन सीतागमनमार्गं  
+दर्शयन्त इत्यर्थः । उत्थिताः प्रस्थिताः आकाशमार्गेण दक्षिणां दिशं गता  
+सीतेत्यसूचयन्निति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तानिति । निरीक्षन्निति । मृगचेष्टाग्रहणार्थं सूक्ष्मदृष्टिं कुर्वन्नित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तानिति । नरव्याघ्रो राघवो रामः तान् वक्तुकामान् मृगान् दृष्ट्वा  
+निरीक्षन् उत्तरदानोद्देश्यकमृगचेष्टां विचारयन् सन् बाष्पसंरुद्धया गिरा  
+क्व सीतेति प्रत्युवाच
+
+एवमिति । नरेन्द्रेण रामेण एवमुक्ताः अत एव सहसोत्थिताः सर्वे ते मृगाः  
+नभस्थलं दर्शयन्तः सन्तः दक्षिणाभिमुखाः बभूवुरिति शेषः । अनया चेष्टया  
+आकाशमार्गेण दक्षिणदिशं वैदेही गतेति सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -893,6 +1291,15 @@ with a voice stifled with tears, "where is Seetha?" [3-64-16b, 17a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each to that quarter bent her look 
+Which Rávan with his captive took.
+
+Then Raghu's son again they viewed, 
+And toward that point their way pursued.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -936,6 +1343,26 @@ are repeatedly running, stopping and staring at Rama. [3-64-17b, 18, 19a]
 
 All facing the south (_dakṣiṇābhimukhāḥ sarve_) and pointing toward the vault of the sky (_darśayanto nabhaḥ-sthalam_)—toward that quarter which Maithilī had reached while being carried off (_maithilī hriyamāṇā sā diśaṃ yām abhyapadyata_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अमुमेवार्थं स्पष्टयति मैथिलीति । ह्रियमाणा सा मैथिली यां दिशमन्वपद्यत  
+प्राप । तेन मार्गेण तया दिशा धावन्तः सन्तः नराधिपं निरीक्षन्ते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमित्यादि श्लोकद्वयमेकं वाक्यम् । अत्र श्लोके यत्तच्छब्दावध्याहार्यौ । अत्रैवमन्वयक्रमः नरेन्द्रेण श्रीरामेण एवमुक्ताः पृष्टास्ते मृगाः सहसोत्थिता दक्षिणाभिमुखास्सन्तो नभस्थलं दर्शयन्तस्सन्तः ह्रियमाणा सा मैथिली यन मार्गेम यां दिशमन्वपद्यत तस्यां दिशि तेन मार्गेण धावन्तो नराधिपं निरीक्षन्त इत्यन्वयः ॥ ३।६४।१८,१९ ॥
+
+मृगकर्तृकनिरीक्षणेन किमत आह येनेति । येन कारणेन एते मृगाः मार्गं दक्षिणां दिशम् भूमिं च दक्षिणदिग्भूमिं च निरीक्षन्ते पुनश्च मार्गं दक्षिणां दिशम् इच्छन्तः गन्तुमिच्छन्तः तेन कारणेन ते मृगाः लक्ष्मणेनोपलक्षिताः गृहीतचेष्टार्था अभवन्निति शेषः । अयञ्चोपलक्षितश्चेष्टार्थः दक्षिणदिशि दूरे भूमौ स्थापिता सीतेति दक्षिणदिग्धावनदक्षिणभूनिरीक्षणशब्दैर्व्यज्यत इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव स्पष्टमाहमैथिलीति । ह्रियमाणा मैथिली यां दिशमभ्यपद्यत तेन मार्गेण  
+दक्षिणदिशेत्यर्थः, गच्छन्तो धावन्तो मृगाः नराधिपं रामं निरीक्षन्ते दिश  
+एव मार्गशब्देन ग्रहणान्न यत्तदोर्भिन्नविषयत्वम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -954,6 +1381,15 @@ Observing the deer running southward while glancing alternately at the sky and t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Lakshman watched their looks intent 
+As moaning on their way they went,
+
+And marked each sign which struck his sense 
+With mute expressive influence,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1020,6 +1456,45 @@ information. [3-64-20b, 21a]
 
 **20:** And went on crying out again and again (_punar nadanto gacchanti_), they were noted by Lakṣmaṇa (_lakṣmaṇenopalakṣitāḥ_); and he perceived their gesture, which held the whole substance of speech (_teṣāṃ vacana-sarvasvaṃ lakṣayāmāsa ceṅgitam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उक्तमनुवदन्नाह-तेषामिति । वचनसर्वस्वं तत्सदृशं मिङ्गितमित्यर्थः । लक्ष्यामास मृगचेष्टार्थं वचनोक्तमिव ज्ञातवानित्यर्थः । उवाच चेत्यन्वयः । आर्तवत् आर्तमिति क्रियाविशेषणम् । क्रवतुप्रत्ययः ।  
+मृगचेष्टाग्रहणेन किं जातमत आह-तेषामिति । वचनसर्वस्वं वचनसारमिव इङ्गितं चेष्टाभिप्रायं लक्ष्यामास लक्ष्मण इति शेषः । यद्वा तेषां वचनसर्वस्वमिङ्गितं स्वयं लक्ष्मणो लक्ष्यामास ज्ञातवान् पश्चाज्ज्येष्ठभ्रातरं प्रति तेषामिङ्गितम् उवाचेत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+येन कारणेन मार्गम् आकाशमार्गं भूमिं च निरीक्षन्ते स्म पुनश्च मार्गं  
+दक्षिणमार्गम् इच्छन्ति स्म, गन्तुमिति शेषः । तेन कारणेन मृगाः उपलक्षिताः  
+गृहीतचेष्टार्था आसन्
+
+उक्तमनुवदन्नाह तेषामिति । वचनसर्वस्वं तत्सदृशमिङ्गितमित्यर्थः ।  
+लक्षयामास मृगचेष्टार्थं वचनोक्तमिव ज्ञातवानित्यर्थः । उवाच चेत्यन्वयः ।  
+आर्तवत् आर्तमिति क्रियाविशेषणम् । क्तवतुप्रत्ययः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मृगचेष्टाग्रहणेन किं जातमत आह तेषामिति । वचनसर्वस्वं वचनसारमिव इङ्गितं चेष्टाभिप्रायं लक्षयामास लक्ष्मण इति शेषः । यद्वा तेषां वचनसर्वस्वमिङ्गितं स्वयं लक्ष्मणो लक्षयामास ज्ञातवान् पश्चाज्ज्येष्ठभ्रातरं प्रति तेषामिङ्गितम् उवाचेत्यन्वयः ॥ ३।६४।२१,२२ ॥
+
+नैऋतिं दक्षिणं दिशम् । दक्षिणाशागमने आगमः सीताज्ञापक उपायः चिह्नमिति यावत् स्यात् सम्भवेत् अथवा आर्या सीता वा लक्ष्यते ॥ ३।६४।२३,२४ ॥
+
+पुष्पमार्गं पुष्पचिह्रितं मार्गम् पुष्पपरम्परां वा ॥ ३।६४।२५,२६ ॥
+
+अभिजानामीति । अपिनद्धानि केशपाशे बद्धानि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+येनेति । येन हेतुना मार्गमाकाशरूपाध्वानं भूमिं च ते पृष्टाः मृगाः  
+निरीक्षन्ते स्म नदन्तः पुनर्गच्छन्ति स्म तेन हेतुना लक्ष्मणेन ते  
+मार्गप्रदर्शकाः मृगा उपलक्षिता ज्ञाताः तन्मार्गप्रदर्शनमवबुद्धमित्यर्थः
+
+तेषामिति । वचनस्य उक्तस्य सर्वस्वः सर्वार्थो यस्मिन् तत्तेषामिङ्गितं  
+लक्षयामास तात्पर्यं बुबुधे इत्यर्थः, अत एव ज्येष्ठं भ्रातरं लक्ष्मण  
+आर्तवत् वच उवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1032,6 +1507,27 @@ information. [3-64-20b, 21a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then as again his sorrow woke 
+Thus to his brother chief he spoke:
+
+'Those deer thy eager question heard 
+And rose at once by pity stirred:
+
+See, in thy search their aid they lend, 
+See, to the south their looks they bend.
+
+Arise, dear brother, let us go 
+The way their eager glances show,
+
+If haply sign or trace descried 
+Our footsteps in the search may guide.'
+
+The son of Raghu gave assent, 
+And quickly to the south they went;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1090,6 +1586,37 @@ information about her, or else, even that noble lady herself may be available th
 
 **22:** “And point out the earth and the southern quarter (_darśayanti kṣitiṃ caiva dakṣiṇāṃ ca diśaṃ mṛgāḥ_), let us rightly proceed, O lord (_sādhu gacchāvahe deva_), toward this southwestern quarter (_diśam etāṃ ca nairṛtīm_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततो ज्ञात्वा भ्रातरमप्युवाचेत्यर्थः । आर्तवदार्तार्हम् ।
+
+तस्यागमः । तस्या आगम इत्यर्थः । आर्षो दीर्घः । ज्ञापकं वस्तु दृश्येतेत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+क्त्यादिश्लोकद्वयमेकान्वयम् । यथा येन प्रकारेण दर्शयन्ति तथा गच्छावहै इत्यन्वयः । आर्षमात्मनेपदम् । नैरृतिं दक्षिणपश्चिमां राक्षसाधिष्ठितां तस्याश्च दक्षिणैकदेशत्वाद्दक्षिणां दिशामिति व्यपदेशः ।
+
+आगमः सीतादर्शनो पायः ।  
+नैरृतिं दक्षिणां दिशम् । दक्षिणाशागमने आगमः सीताज्ञापक उपायः चिह्नमिति यावत् यदि स्यात् सम्भवेत् अथवा आर्या सीता वा लक्ष्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्वेत्यादिश्लोकद्वयमेकान्वयम् । यथा येन प्रकारेण दर्शयन्ति तथा गच्छावहै  
+इत्यन्वयः । आर्षमात्मनेपदम् । नैर्ऋतिं दक्षिणपश्चिमां राक्षसाधिष्ठितां  
+तस्याश्च दक्षिणैकदेशत्वाद्दक्षिणां दिशमिति व्यपदेशः । आगमः  
+सीतादर्शनोपायः ॥ ३।६४।२२,२३ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--क्वेति । सीता क्व इति त्वया पृष्टा अत एव सहसोत्थिता इमे  
+मृगाः क्षितिं नभोभूमिं दक्षिणां नैर्ऋतीं दिशं च यत् यतो दर्शयन्ति अतः  
+एतां नैर्ऋतीं दिशं साधु गच्छावहे यदि तस्य सीतादर्शनस्य आगम उपायः सा  
+सीतैव वा लक्ष्यते लक्ष्येत संभावनार्थको यदिः । अर्धचतुष्टयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1099,6 +1626,15 @@ information about her, or else, even that noble lady herself may be available th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With eager eyes the earth he scanned, 
+And Lakshman followed close at hand.
+
+An each to other spake his thought, 
+And round with anxious glances sought,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1143,6 +1679,17 @@ southern direction followed by Lakshmana, scrutinising the earth on his walkway.
 
 “[To see] whether some trace of her may be found, or whether that noble lady herself may be seen (_yadi tasyāgamaḥ kaścid āryā vā sātha lakṣyate_).” Saying simply “So be it (_bāḍham ity eva_)!”, Kākutstha set forth toward the southern quarter (_prasthito dakṣiṇāṃ diśam_),
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+श्रीमान् सीताधिगमनेहतुदर्शनश्रीमान् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बाढमिति । बाढमित्येवोक्तेति शेषः । लक्ष्मणानुगतः काकुत्स्थो रामः  
+वसुन्धरां वीक्षमाणः सन् दक्षिणां दिशं प्रस्थितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1152,6 +1699,18 @@ southern direction followed by Lakshmana, scrutinising the earth on his walkway.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Scattered before them in the way, 
+Blooms of a fallen garland lay.
+
+When Ráma saw that flowery rain 
+He spoke once more with bitterest pain:
+
+'O Lakshman every flower that lies 
+Here on the ground I recognize.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1194,6 +1753,23 @@ the walkway bestrewn with flowers fallen from a person. [3-64-24b, 25a]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Followed by Lakṣmaṇa, the glorious prince scanned the earth (_lakṣmaṇānugataḥ śrīmān vīkṣamāṇo vasuṃdharām_). Conversing thus with one another, both those brothers (_evaṃ sambhāṣamāṇau tāv anyonyaṃ bhrātarāv ubhau_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पतितपुष्पमार्गं पतितपुष्पयुतं मार्गम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एवं साध्वित्या द्युक्तरीत्या । पुष्पमार्गं पुष्पयुक्तमार्गम् । मध्यमपदलोपिसमासः ।  
+पुष्पमार्गे पुष्पचिह्नितं मार्गम् पुष्पपरम्परां वा ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवं पूर्वोक्तरीत्या अन्योन्यं संभाषमाणौ तावुभौ भ्रातरौ  
+वसुन्धरायां पृथिव्यां पतितपुष्पमार्गं स्खलितपुष्परूपं पन्थानमपश्यताम्
 </details>
 </details>
 
@@ -1249,6 +1825,12 @@ surface of earth spoke this word to Lakshmana who is equally anguished. [3-64-25
 
 Beheld upon the earth a path strewn with fallen flowers (_vasuṃdharāyāṃ patita-puṣpa-mārgam apaśyatām_). Seeing that shower of flowers fallen upon the surface of the earth (_puṣpa-vṛṣṭiṃ nipatitāṃ dṛṣṭvā... mahī-tale_), Rāma,
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पुष्पेति । महीतले निपतितां पुष्पवृष्टिं दृष्ट्वा दुःखितो वीरो रामः  
+दुःखितं लक्ष्मणमुवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1258,6 +1840,12 @@ Beheld upon the earth a path strewn with fallen flowers (_vasuṃdharāyāṃ pa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I culled them in the grove, and there 
+My darling twined them in her hair.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1304,6 +1892,24 @@ them to Vaidehi and she tucked these very flowers in her bun. [3-64-26b, 27a]
 
 The hero, afflicted with sorrow, spoke a sorrowful word unto Lakṣmaṇa (_uvāca lakṣmaṇaṃ vīro duḥkhito duḥkhitaṃ vacaḥ_): “I recognize these very flowers here, O Lakṣmaṇa (_abhijānāmi puṣpāṇi tānīmānīha lakṣmaṇa_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभिजानामि प्रत्यभिजानामि ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तानीमानि पुष्पाणि दिग्धावनदक्षिणभूनिरीक्षणशब्दैर्घ्यज्यत इति ।  
+अभिजानामीति । अपिनद्धानि केशपाशे बद्धानि ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--अभीति । हे लक्ष्मण कानने वने मया दत्तानि वृक्षेभ्य आहृत्य  
+समर्पितानि अत एव वैदेह्या अपिनद्धानि धृतानि यानि तानीमानि पुष्पाणि  
+अभिजानामि बुद्ध्या निश्चिनोमि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1313,6 +1919,14 @@ The hero, afflicted with sorrow, spoke a sorrowful word unto Lakṣmaṇa (_uvā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The sun, the earth, the genial breeze 
+Have spared these flowers my soul to please.'
+
+Then to that woody hill he prayed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1358,6 +1972,25 @@ that these naturals, sun, air, and earth are really proffering a helping hand to
 
 “Which were given by me in the forest and braided by Vaidehī [in her hair] (_apinaddhāni vaidehyā mayā dattāni kānane_)! I think the Sun, the Wind, and the glorious Earth (_sūryaś ca vāyuś ca medinī ca yaśasvinī_)
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अम्लानीकरणात् सूर्यः अनुत्क्षेपणात् वायुः धारणात् भूमिश्च रक्षन्तीति  
+भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अम्लापनेन सूर्यः अनपनयनेन वायुः धारणेन वसुन्धरा एवं मत्प्रियचिकीर्षया एते पुष्पाणि रक्षन्तीत्यर्थः ॥ ३।६४।२८,२९ ॥
+
+कच्चिदिति । सर्वाङ्गसुन्दरी प्रत्यवयवशोभायुक्ता
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नन्वेतावत्कालपर्यन्तं कथं तथैव स्थितानीत्यत आह--मन्ये इति । मम प्रियं  
+प्रकुर्वन्तः सूर्यादयो ऽभिरक्षन्तीति मन्ये निश्चिनोमि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1367,6 +2000,15 @@ that these naturals, sun, air, and earth are really proffering a helping hand to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whence flashed afar each wild cascade: 
+'O best of mountains, hast thou seen
+
+A dome of perfect form and mien 
+In some sweet spot with trees o'ergrown,-
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1410,6 +2052,16 @@ asked the mountain that is uproarious with rapids. [3-64-28b, 29a]
 
 “Are guarding these flowers (_abhirakṣanti puṣpāṇi_), doing what is dear to me (_prakurvanto mama priyam_)!” Having spoken thus to Lakṣmaṇa, that bull among men (_lakṣmaṇaṃ puruṣarṣabham_), the mighty-armed,
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+महाबाहुमित्यनेन बलवत्सहायत्वम् पुरुषर्षभ इत्यनेन स्वतः पराक्रमशालित्वमुक्तम् । तथापि धर्मात्मा सहसा गिरेरविनाशकरणात् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । महाबाहुः रामः लक्ष्मणमेवमुक्त्वा प्रस्रवणाकुलं तदभिधं गिरिमुवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1419,6 +2071,11 @@ asked the mountain that is uproarious with rapids. [3-64-28b, 29a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+My darling whom I left alone?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1481,6 +2138,26 @@ next lines.
 
 Righteous-souled Rāma addressed the mountain (_uvāca rāmo dharmātmā girim_) that was filled with cascading streams (_prasravaṇākulam_): “O lord of mountains (_kṣiti-bhṛtāṃ nātha_), hast thou perchance seen her who is lovely in every limb (_kaccit... dṛṣṭā sarvāṅga-sundarī_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मया विरहिता कच्चिद्रम्ये वनोद्देशे सर्वाङ्गसुन्दरी दृष्टा ।
+
+क्रुद्धस्तदधिष्ठातृदेवतोद्देशेन क्रोधः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कच्चिदिति । रामा स्त्री ।  
+कच्चिदिति । सर्वाङ्गसुन्दरी प्रत्यवयव शोभायुक्ता ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--कच्चिदिति । क्षितिभृतां नाथ हे पर्वतश्रेष्ठ रम्ये रमणीये  
+वनोद्देशे मया विरहिता सर्वाङ्गसुन्दरी रामा स्त्री त्वया कच्चित् दृष्टा  
+कच्चिदिति प्रश्ने
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1499,6 +2176,16 @@ Threatening to burn Mount Prasravaṇa to ashes and dry up the Godāvarī, the w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then as a lion threats a deer
+
+He thundered with a voice of fear: 
+'Reveal her, mountain, to my view
+
+With golden limbs and golden hue.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1554,6 +2241,35 @@ mountain, no sooner than I devastate all your apices, apiece..." [3-64-30b, 31]
 
 **31:** “Show me that gold-complexioned, golden-limbed Sītā, O mountain (_tāṃ hema-varṇāṃ hemāṅgīṃ sītāṃ darśaya parvata_), before I shatter all thy ridges (_yāvat sānūni sarvāṇi na te vidhvaṃsayāmy aham_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हेमाङ्गीमि-
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तूष्णीं तिष्ठन्तं प्रति क्रुद्ध आह-क्रुद्ध इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्रुद्धो ऽब्रवीद्गिरिं तत्र सिंहः क्षुद्रमृगं यथा
+
+अदर्शनादाह क्रुद्ध इति । एकमर्धम्
+
+तां हेमवर्णां हेमाभां सीतां दर्शय पर्वत ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदुत्तरादानानन्तरकालिकं रामवचनमाह--क्रुद्ध इति । तत्र तदुत्तराप्रदानसमये  
+क्रुद्धः क्रोधवत्त्वेन प्रतिभासमानो रामः क्षुद्रमृगं सिहं इव अब्रवीत्
+
+तद्वचनाकारमाह--तामिति । सर्वाणि ते सानूनि शिलाः यावदहं न विध्वंसयामि  
+तावदेव हे पर्वत हेमवर्णा सुवर्णवर्णसदृशवर्णविशिष्टाम् अत एव हेमाङ्गीं  
+हेममयाङ्गीत्वेन प्रतीयमानां सीतां दर्शय
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1563,6 +2279,13 @@ mountain, no sooner than I devastate all your apices, apiece..." [3-64-30b, 31]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where is my darling Sítá? speak
+
+Before I rend thee peak from peak.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1615,6 +2338,36 @@ it to his arrows atrocity, now itself.
 
 Thus addressed by Rāma concerning Maithilī, the mountain, though seeming to point out that Sītā (_darśayann iva tāṃ sītām_), did not show her directly unto Rāghava (_nādarśayata rāghave_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिव्यदेवता न ब्रूते, अतस्तद्दर्शनं दुर्लभमिति निराशोडभूत् ।  
+१० ॥ तदेवाह—एषेति ।  
+१४ ॥ सर्वाण्यनुचरिष्याम्यनुचरवत्सेविष्यामि ।  
+१८ ॥ तेन मार्गेण दिङ्‌मार्गेण गच्छन्तो धावन्तो नराधिपं रामं निरीक्षन्ते । एवमिङ्गितं लक्ष्मणोऽपश्यदित्याह—येनेति । येन हेतुना मार्गमाकाशमार्गं पुनर्भूभौ गमनाय भूमिं च निरीक्षन्ते ।  
+१९ ॥ पुनश्च मार्गं दर्शयितुमिच्छन्तो लक्ष्मणेनोपलक्षितास्तेषामिङ्गितं लक्ष्मणे लक्षयामासेत्यर्थः । आकाशमार्गेण गत्वा दक्षिणदिशि दूरे स्थापिता सीता दक्षिणदिशि गच्छतेत्येवं तदिङ्गितम् । तेषां च वचनसर्वस्वभूतं स्वयं लक्षयामास ।  
+२६ ॥ अपिनद्धानि केशपाशे बद्धानि । अम्लानत्वेन रविरपनयनेन वायुर्धारणेन वसुंधरा मत्प्रियं सीताज्ञापनरूपं प्रकुर्वन्तो रक्षन्तीति मन्ये ।  
+दर्शयन्निव वक्ष्यमाणलिङ्गद्वारा । नादर्शयत् । वाग्राहित्येन साक्षादिति शेषः । राघवे तद्विषये ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शंसन्निव प्रतिध्वनिना कथयन्निव, स्वपृष्टस्यैवानुवादेनानादरोक्तिं रामो  
+ऽमन्यतेति भावः । ततः अनादरोक्त्या राघवे विषये सीतां नादर्शयत ॥ "णिचश्च"  
+इत्यात्मनेपदम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तूष्णीं तिष्ठन्तं प्रति क्रुद्ध आह क्रुद्ध इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । मैथिलीं प्रति रामेण एवमुक्तः पर्वतः तां सीतां दर्शयन् जानन्नपि  
+राघवे रावणसमीपे नादर्शयत अबोधयत् । एतेन ज्ञापनसमये रावणस्मृतिर्भवतीति  
+ध्वनितं तेन रावणभीतेरतिप्राबल्यं व्यञ्जितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1625,6 +2378,21 @@ Thus addressed by Rāma concerning Maithilī, the mountain, though seeming to po
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The mountain seemed her track to show,
+
+But told not all he sought to know. Then Das'aratha's son renewed
+
+His summons as the mount he viewed: 
+'Soon as my flaming arrows fly,
+
+Consumed to ashes shall thou lie 
+Without a herb or bud or tree,
+
+And birds no more shall dwell in thee. And if this stream my prayer deny,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1678,6 +2446,20 @@ becoming so... [3-64-33, 34a]
 
 Then Rāma, son of Daśaratha, spoke to the mountain (_śiloccayam_): “Consumed by the fire of my arrows (_mama bāṇāgni-nirdagdhaḥ_), thou shalt be reduced to ashes (_bhasmī-bhūto bhaviṣyasi_),
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तामिति । हेमाभामित्यनेन लावण्यनिर्देशः । हरिद्रादौ हेमवर्णसद्भावेपि लावण्याभावादुभयनिर्देशः
+
+एवमिति । अत्र शंसन्निवेति प्रतिशब्देन कथयन्निवेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । शिलोच्चयं पर्वतं दाशरथिरुवाच । अर्धं पृथक् । तद्वचनाकारमाह--मम  
+बाणाग्निनिर्दग्धः पर्वतस्त्वं भस्मीभूतो भविष्यसि अत एव  
+निस्तृणद्रुमपल्लवः सन् असेव्यश्च भविष्यसि । अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1687,6 +2469,12 @@ Then Rāma, son of Daśaratha, spoke to the mountain (_śiloccayam_): “Consume
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+My wrath this day her flood shall dry, 
+Because she lends no aid to trace
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1733,6 +2521,17 @@ moonshine-faced Seetha, now I will dry her up... [3-64-34b, 35a]
 
 “Unfit to be resorted to on every side (_asevyaḥ sarvataś caiva_), stripped of grass, trees, and shoots (_nistṛṇa-druma-pallavaḥ_)! Or I shall dry up this river today, O Lakṣmaṇa (_imāṃ vā saritaṃ cādya śoṣayiṣyāmi lakṣmaṇa_),
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इमां सरितं गोदावरीम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पर्वतं प्रत्युक्त्वा लक्ष्मणं प्रत्याह--इमामिति । हे लक्ष्मण यदि सीतां  
+नाख्याति तर्हि सरितमिमां गोदादरीं शोषयिष्यामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1742,6 +2541,14 @@ moonshine-faced Seetha, now I will dry her up... [3-64-34b, 35a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+My darling of the lotus face.' Thus Ráma spake as though his ire
+
+Would scorch them with his glance of fire; 
+Then searching farther on the ground
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1766,6 +2573,29 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “If she does not declare to me today Sītā of moon-like face (_yadi nākhyāti me sītām adya candra-nibhānanām_)!” Thus fiercely enraged (_evaṃ praruṣito rāmaḥ_), as though desiring to burn [all things] with his glance (_didhakṣann iva cakṣuṣā_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिधक्षन्निव । न तु वास्तवो दिधक्षेति भावः ।
+
+निष्क्रान्तं प्रवृत्तविक्षेपम् । महदत्यायतविस्तृतम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दिधक्षन्निव, सर्वं जगदिति शेषः । निष्क्रान्तं प्रवृत्तनिक्षेपम्, महदत्यायतविस्तृतमित्यर्थः । पदं चरणन्यासस्थानं ददर्शेत्यन्वयः ॥ ३।६४।३७,३८ ॥
+
+स इति । राक्षसस्य सीतायाश्च परिक्रान्तं प्रवृत्तं पदं समीक्ष्य भ्रातरं शशंसेत्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवं प्ररुषितः आश्रितप्ररोषो रामः चक्षुषा दिधक्षन् दग्धुमिच्छन्  
+सन्निव भूमौ पर्वतगोदावरीसमीपदेशे निष्क्रान्तं राक्षसस्य  
+जटायुनिपातितरावणस्य महत् पदं पदाकृतिरेखां त्रस्तायाः रामवियोगात् भीतायाः  
+अत एव रामकाङ्क्षिण्याः अत एव इतस्ततः प्रधावन्त्या राक्षसेन अनुसृप्तायाः  
+अनुगताया वैदेह्याः पदानि च ददर्श । अर्धचतुष्टयमेकान्वयि
 </details>
 </details>
 
@@ -1820,6 +2650,30 @@ arrival of Rama, and which footprints are heavily trodden by a demon who followe
 
 Rāma beheld upon the ground the huge footprint of a _rākṣasa_ (_dadarśa bhūmau niṣkrāntaṃ rākṣasasya padaṃ mahat_), and [the footprints] of the terrified lady who, yearning for Rāma, had run to and fro (_trastāyā rāma-kāṅkṣiṇyāḥ pradhāvantyā itas tataḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनुसृप्ताया अनुगम्यमानायाः । जटायुयुद्धसमये सीताया रावणेन भूमौ विसृज्य पुनर्ग्रहणादेवमुक्तिः । परिक्रान्तं परिवृत्तम् । एतत्सर्वं समीक्ष्य भ्रातरं शशंसेत्यन्वयः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तामिति । हेमाभामित्यनेन लावण्यनिर्देशः । हरिद्रादौ हेमवर्णसद्भावेपि लावण्याभावादुभय निर्देशः ।
+
+एवमिति अत्र शंसन्निवेति प्रतिध्वनिना कथयन्निवेत्यर्थः ॥ ३३-३५ ॥
+
+मया दत्तानि वैदेह्या केशपाशे पिनद्धानि बद्धानीत्यभिजानामि ।  
+२७ ॥ अम्लानीकरणात् सूर्यः अनुत्क्षेपणात् वायुः धारणात् भूमिश्च रक्षन्तीति भावः ।  
+अम्लापनेन सूर्यः अनपनयनेन वायुः धारणेन वसुन्धरा एवं मत्प्रियचिकीर्षया एते पुष्पाणि रक्षन्तीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निष्क्रन्तं प्रादुर्भूतम् । इतः पूर्वमदर्शनादेवमुक्तम्, त्रस्तायाः  
+रावणाद्भीतायाः रामकाङ्क्षिण्याः रामाश्रमं प्रयातुमुद्युक्तायाः अत एव  
+राक्षसेनानुवृत्तायाः अनुगतायाः अत एवेतस्ततो धावन्त्याः ।  
+ददर्शेत्यनुवर्तते ॥ ३।६४।३७,३८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1838,6 +2692,26 @@ Beholding Sītā's fleeing footprints, a shattered bow, quivers, and chariot, sc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The footprint of a fiend he found, 
+And small light traces here and there,
+
+Where Sítá in her great despair, 
+Shrieking for Ráma's help, had fled
+
+Before the giant's mighty tread. His careful eye each trace surveyed
+
+Which Sítá and the fiend had made,-- 
+The quivers and the broken bow
+
+And ruined chariot of the foe,-- 
+And told, distraught by fear and grief,
+
+His tidings to his brother chief: 
+'O Lakshman, here,' he cried 'behold
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1888,6 +2762,24 @@ and said to his dear brother Lakshmana. [3-64-37b, 38]
 
 **38:** The broken bow, the quivers, and the chariot scattered in many pieces (_bhagnaṃ dhanuś ca tūṇī ca vikīrṇaṃ bahudhā ratham_), Rāma, his heart bewildered with alarm (_sambhrānta-hṛdayo rāmaḥ_), spoke to his dear brother:
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दिधक्षन्निव, सर्वं जगदिति शेषः । निष्क्रान्तं प्रवृत्तनिष्क्रमम्, महदत्यायतविस्तृतमित्यर्थः । पदं चरणन्यासस्थानं ददर्शेत्यन्वयः ॥ ३७-३८ ॥ स इति । राक्षसस्य सीताया श्च परिक्रान्तं प्रवृत्तं पदं समीक्ष्य भ्रातरं शशंसेत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स समीक्ष्येति सार्धश्लोक एकान्वयः । परिक्रान्तं परिक्रमम् पदन्यासमिति  
+यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सीताया राक्षसस्य च परिक्रान्तमितस्ततो गमनं समीक्ष्य भग्नं धनुः  
+भग्नौ तूणी च बहुधा विकीर्णम् अवयवशः प्रक्षिप्तं रथं च समीक्ष्य  
+संभ्रान्तहृदयः उद्विग्नचित्तो रामः भ्रातरं शशंस
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1897,6 +2789,13 @@ and said to his dear brother Lakshmana. [3-64-37b, 38]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+My Sítá's earrings dropped with gold. Here lie her garlands torn and rent,
+
+Here lies each glittering ornament. O look, the ground on every side
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1940,6 +2839,28 @@ indeed fallen down, and oh, Soumitri, they are strewn around... [3-64-39]
 
 “Behold, O Lakṣmaṇa, the scattered gold beads of Vaidehī&#x27;s ornaments (_vaidehyāḥ kīrṇāḥ kanaka-bindavaḥ bhūṣaṇānāṃ hi_), O Saumitri, and garlands of diverse kinds (_mālyāni vividhāni ca_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कनकबिन्दवो भूषणावयवीभूतस्वर्णशकलानि । भूषणानामिति पूर्वान्वयि ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पश्येति । कनकबिन्दवः कनकस्य भूषणस्य सम्बन्धिनो बिन्दवः शकलानि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पश्येति । कनकबिन्दवः कनकस्य भूषणस्य सम्बन्धिनो बिन्दवः शकलानि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शंसनप्रकारमाह--पश्येति । हे लक्ष्मण कीर्णाः भूमौ प्रक्षिप्ताः  
+भूषणानामाभरणानां कनकबिन्दवः स्वर्णमयबिन्दुरूपावयवाः विविधानि माल्यानि  
+पुष्पाणि च पश्य । वाक्यस्य कर्मत्वान्न द्वितीया
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1949,6 +2870,11 @@ indeed fallen down, and oh, Soumitri, they are strewn around... [3-64-39]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With blood-like drops of gold is dyed. The fiends who wear each strange disguise
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1991,6 +2917,29 @@ drops that are akin to golden droplets, you see them Saumitri... [3-64-40]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And behold, O Saumitri, the surface of the earth covered on every side (_āvṛtaṃ... sarvato dharaṇī-talam_) with variegated drops of blood (_citraiḥ kṣataja-bindubhiḥ_) gleaming like drops of molten gold (_tapta-bindu-nikāśaiś ca_)!
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तप्तेति । तप्तबिन्दुनिकाशैः तपनीयबिन्दुतुल्यैः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तप्तेति । तप्तबिन्दुनिकाशैः तपनीयबिन्दुतुल्यैः ॥ ३।६४।४१,४२ ॥
+
+तस्या इति । तस्या निमित्तं तस्या आहरणार्थमित्यर्थः ॥ ३।६४।४५,४६ ॥
+
+तरुणेति । वैडूर्यगुलिकाचितं वैडूर्यमणिभिरलङ्कृतमित्यर्थः ॥ ३।६४।४५,४६ ॥
+
+काञ्चनोरश्छदाः काञ्चनमयतनुत्राणवन्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तप्तेति । तप्तबिन्दुनिकाशैः प्रतप्तस्वर्णबिन्दुसदृशैः चित्रैः  
+ह्रस्वलध्वादिभेदेनानेकविधैः क्षतजबिन्दुभिः रुधिरपृषतैः सर्वत आवृतं  
+धरणीतलं पश्य । एतेन सीताङ्गजनितानीमानि किमिति संशयः सूचितः
 </details>
 </details>
 
@@ -2039,6 +2988,14 @@ divided her into pieces, or they might have gluttonised her. [3-64-41]
 
 “I think, O Lakṣmaṇa, that Vaidehī has been torn apart piece by piece (_bhittvā bhittvā_), divided up, or devoured (_vibhaktā vā bhakṣitā vā bhaviṣyati_) by shape-shifting _rākṣasas_ (_rākṣasaiḥ kāma-rūpibhiḥ_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वस्तुतस्तु रुधिराणि सीताङ्गजन्यानि न संभवन्तीति बोधयन्नाह--मन्य इति । हे  
+लक्ष्मण कामरूपिभिः राक्षसैः भित्त्वा भित्त्वा विभक्ता सती भक्षिता अनैव  
+भविष्यति इति मन्ये । एको वा एवार्थे अपर इत्यर्थे । एतेन तस्या नित्यात्वं  
+सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2048,6 +3005,15 @@ divided her into pieces, or they might have gluttonised her. [3-64-41]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Have seized, I ween, the helpless prize. My lady, by their hands o'erpowered,
+
+Is slaughtered, mangled, and devoured. Methinks two fearful giants came
+
+And waged fierce battle for the dame.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2094,6 +3060,24 @@ themselves on account of Vaidehi... [3-64-42]
 
 “For the sake of that Sītā (_tasyā nimittaṃ sītāyāḥ_), O Saumitri, a dreadful battle took place here (_babhūva yuddhaṃ... ghoraṃ... iha_) between two contending _rākṣasas_ (_dvayor vivadamānayoḥ... rākṣasayoḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्ये इति । सीताया वा इमे रुधिरबिन्दवः सीतानिमित्तं सुन्दोपसुन्दवद्युद्ध्यमानयो रक्षसोर्वेति विकल्पालंकारः श्लोकद्वयेनोक्तः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तस्या निमित्तं सुन्दोपसुन्दवत् परिग्रहार्थमित्यर्थः । विवदमानयोः वैमत्यं प्राप्तयोः । "भासनोपसम्भाषा-" इत्यादिना आत्मनेपदम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु कस्याङ्गजानीमानि रुधिराणीत्यत आह--तस्या इति । सीताया निमित्तं  
+विवदमानयोः द्वयोः राक्षसयोः इह युद्धं बभूव । एतेन तयोरन्यतरशरीरजमिति  
+व्यञ्जितं बलवत्त्वेन राक्षससदृशपरैकराक्षसशब्देनैकशेषात् न  
+मृषावाचित्वसंसर्गः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2111,6 +3095,18 @@ Surveying the wreckage of Rāvaṇa's equipage, Rāma points out a pearl-inlaid 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whose, Lakshman, was this mighty bow
+
+With pearls and gems in glittering row 
+Cast to the ground the fragments lie,
+
+And still their glory charms the eye. A bow so mighty sure was planned
+
+For heavenly God or giant's hand.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2158,6 +3154,18 @@ may perhaps belong to demons, or else to gods... [3-64-43, 44a]
 
 “And whose is this great bow (_kasya... mahad dhanuḥ_), inlaid with pearls and gems (_muktā-maṇi-citam_), lovely and richly adorned (_ramaṇīyaṃ vibhūṣitam_), lying shattered upon the earth, O gentle one (_dharaṇyāṃ patitaṃ saumya... bhagnam_)?
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मुक्तामणिमयं मुक्तामणिप्रचुरम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मुक्तेति । मुक्तामणिचितं मुक्ताभिर्मणिभिश्च चितं संरचितं तपनीयविभूषितं  
+स्वर्णनिर्मितिविशेषेण राजितं भग्नं धरण्यां पतितम् इदं महद्धनुः कस्य  
+धनुषो ऽतिविचित्रत्वाद्रक्षःसामान्यस्य न संभवतीति प्रश्ने बीजम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2167,6 +3175,16 @@ may perhaps belong to demons, or else to gods... [3-64-43, 44a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whose was this coat of golden mail
+
+Which, though its lustre now is pale, 
+Shone like the sun of morning, bright
+
+With studs of glittering lazulite? Whose, Lakshman, was this bloom-wreathed shade
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2210,6 +3228,23 @@ sun in its shine, but it is splintered and fallen to earth... [3-64-44b, 45a]
 
 “[Does this belong] to the _rākṣasas_, O dear brother, or else to the gods (_rākṣasānām idaṃ vatsa surāṇām athavāpi vā_)? Resembling the newly risen sun (_taruṇāditya-saṃkāśam_) and studded with cat&#x27;s-eye gems (_vaidūrya-gulikācitam_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वैदूर्यगुलिकाचितं वैदूर्यमण्यलंकृतम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वैदूर्यगुलिकाचितं वैदूर्यमणिखचितम् ।  
+तरुणेति । वैदूर्यगुलिकाचितं वैदूर्यमणिभिरलंकृतमित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राक्षसानामिति । वैदूर्यगुलिकाचितं वैदूर्यमण्यलंकृतम् इदं धनुः राक्षसानां  
+राक्षसविशेषाणां वा सुराणां देवविशेषाणां वा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2220,6 +3255,13 @@ sun in its shine, but it is splintered and fallen to earth... [3-64-44b, 45a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With all its hundred ribs displayed? This screen, most meet for royal brow,
+
+With broken staff lies useless now.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2270,6 +3312,21 @@ but oh, gentle Lakshmana, its central-shaft is wrecked and it is felled to earth
 
 “Whose is this golden corselet (_kavacaṃ kasya kāñcanam_) lying shattered upon the ground (_viśīrṇaṃ patitaṃ bhūmau_)? And this parasol with a hundred ribs (_chatraṃ śata-śalākaṃ ca_), graced with celestial garlands (_divya-mālyopaśobhitam_)—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सम्यक् ज्ञातधा भग्नदण्डमित्यन्वयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विशीर्णमिति । विशीर्णम् अत एव भूमौ पतितं काञ्चनं कवचं दिव्यमाल्योपशोभितं  
+शतशलाकं शलाकाशतविशिष्टम् इदं छत्रं च कस्य
+
+भग्नेति । भूमौ निपातितम् इदं भग्नदण्डं काञ्चनीरच्छदाः  
+स्वर्णमयोरच्छदविशिष्टाः पिशाचवदनाः रणे निहिताः भीमरूपाः इमे खरा  
+गर्दभविशेषाश्च कस्य । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2279,6 +3336,16 @@ but oh, gentle Lakshmana, its central-shaft is wrecked and it is felled to earth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And these tall asses, goblin-faced,
+
+With plates of golden harness graced, 
+Whose hideous forms are stained with gore
+
+Who is the lord whose yoke they bore?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2325,6 +3392,17 @@ frame, but they are hewed down in war, whose are they, either... [3-64-46b, 47a]
 
 “Whose is it, cast down upon the ground with its staff broken, O gentle one (_bhagna-daṇḍam idaṃ saumya bhūmau kasya nipātitam_)? And these goblin-faced mules (_piśāca-vadanāḥ kharāḥ_) clad in golden breastplates (_kāñcanoraś-chadāś ceme_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+काञ्चनोरश्छदाः काञ्चनमयतनुत्राणाः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+काञ्चनमयाः उरश्छदाः तनुत्राणि येषां ते । खराः अश्वतराः रासभविशेषा वा ।  
+काञ्चनोरश्छदाः काञ्चनमयतनुत्राणवन्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2334,6 +3412,16 @@ frame, but they are hewed down in war, whose are they, either... [3-64-46b, 47a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whose was this pierced and broken car
+
+That shoots a flame-like blaze afar? Whose these spent shafts at random spread,
+
+Each fearful with its iron head,-- 
+With golden mountings fair to see,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2381,6 +3469,37 @@ with a war-pennon, but it is broken and battered down, as well... [3-64-47b, 48a
 
 “Of dreadful aspect and huge body—whose are they, slain in battle (_kasya vā nihatā raṇe_)? Gleaming like a blazing fire (_dīpta-pāvaka-saṃkāśaḥ_) and resplendent with its battle-standard (_dyutimān samara-dhvajaḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समरे स्वामिप्रकाशको ध्वजो यत्र स समरध्वज इति रथविशेषणम् । तादृशो रथोऽपविद्धः परिवृत्य पातितो भग्नश्चेत्युत्तरेणान्वयः । केचित्तु - ध्वजोपविद्धो ध्वस्तो रथो भग्न इत्यन्वयमाहुः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+द्युतिमत्त्वादेव दीप्तपावकसङ्काशाः समरे नायक सूचको ध्वजः समरध्वजः अपविद्धः रथश्च भग्न इति सम्बन्धः । साङ्ग्रामिकः समरोचितः ।  
+ध्वजः अपविद्धः ध्वस्तः । रथो भग्न इत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मन्य इति । इति मन्य इति योज्यम्
+
+द्युतिमत्त्वादेव दीप्तपावकसङ्काशः समरे नायकसूचको ध्वजः समरध्वजः अपविद्धः  
+रथश्च भग्न इति सम्बन्धः । साङ्ग्रामिकः समरोचितः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ध्वजः अपविद्धः ध्वस्तः । रथो भग्र इत्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दीप्तेति । दीप्तपावकसंकाशः प्रदीप्तज्वलनसदृशः समरध्वजः समरे ध्वजः  
+स्वामिप्रकाशकश्चिह्नविशेषः यस्मिन्सः सांग्रामिकः अपविद्धः पातितः अत एव  
+भग्नः रथः कस्य । अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2390,6 +3509,11 @@ with a war-pennon, but it is broken and battered down, as well... [3-64-47b, 48a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Long as a chariot's axle-tree?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2444,6 +3568,39 @@ axle...' Some others said the size of arrow is eighty-four inches according to s
 
 “Whose is this war-chariot (_kasya sāṅgrāmiko rathaḥ_), overturned and shattered (_apaviddhaś ca bhagnaś ca_)? And these arrows as long as a chariot-axle (_rathākṣa-mātrā viśikhāḥ_), adorned with gold (_tapanīya-vibhūṣaṇāḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रथाक्षमात्राश्चतुःशताङ्गुलदीर्घा विशिखाः फलभागा इत्यर्थः ।
+
+निहताः परेण योधेन । शरावरौ तूणीरौ ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रथस्याक्षः आधारदण्डः तन्मात्राः तद्वद्दीर्घप्रमाणाः । तस्या इति । तस्या निमित्तं तस्या आहरणार्थमित्यर्थः ।  
+विशिखाः मुण्डाग्राः खण्डिताग्रा इति यावत् । अपहताः ध्वस्ताः रथाक्षमात्राः चतुरशताङ्गुलपरिमिताः । तपनीयविभूषणाः अष्टाशीतिशतमिभा तिर्यगक्षश्वत
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रथस्याक्षः आधारदण्डः तन्मात्राः तद्वद्दीर्घप्रमाणाः । प्रमाणे मात्रच् ।  
+विगतशिखाः मुण्डाग्रा इत्यर्थः । विगतफलभागा इति वा । अभिहताः भग्नाः  
+प्रकीर्णाः इतस्ततो विप्रकीर्णाः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विशिखाः मुण्डाग्राः खण्डिताग्रा इति यावत् । अपहताः ध्वस्ताः रथाक्षमात्राः चतुश्शताङ्गुलपरिमिताः । तदुक्तं शिल्पिप्रश्ने "अष्टाशीतिशतमिभा तिर्यगक्षश्चतुश्शतः ।" इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रथेति । रथाक्षमात्रा रथाधारप्रमाणकाः चतुःशताङ्गुलायता इत्यर्थः, विशिखाः  
+विगताः शिखाः फलभागा येषां ते तपनीयविभूषणाः सुवर्णशोभिताः घोरदर्शनाः  
+निहताः केनचिद्भग्नाः अत एव प्रकीर्णाः इतस्ततः प्रक्षिप्ताः इमे बाणाः  
+कस्य
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2461,6 +3618,15 @@ Seeing shattered quivers, a slain charioteer, and demon footprints, Rāma declar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+These quivers see, which, rent in twain,
+
+Their sheaves of arrows still contain. Whose was this driver? Dead and cold,
+
+His hands the whip and reins still hold. See, Lakshman, here the foot I trace
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2521,6 +3687,36 @@ the above verse may somewhat be,
 
 “Whose are these shattered arrows (_kasyeme nihatā bāṇāḥ_) of dreadful aspect, scattered about (_prakīrṇā ghora-darśanāḥ_)? Behold, O Lakṣmaṇa, two quivers full of arrows, smashed to pieces (_śarāvarau śaraiḥ pūrṇau vidhvastau_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मन्य इति । इति मन्य इति योज्यम् ।  
+शरानावृणुत इति शरावरौ निपङ्गौ । प्रतोदः तोत्रम् । अभीषवः रश्मयः । "अभीषुः प्रग्रहे रश्मौ" इति शाश्वतः ।  
+शरावरौ तूणीरौ । प्रतोदाभीषुहस्तः प्रतोदः तोत्रम् अभी षवः प्रग्रहाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शरानावृणुत इति शरावरौ निषङ्गौ । प्रतोदः तोत्रम् । अभीषवः रश्मयः । "अभीषु  
+प्रग्रहे रश्मौ" इति शाश्वतः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शरावरौ तूणीरौ । प्रतोदाभीषुहस्तः प्रतोदः तोत्रम् अभीषवः प्रग्रहाः ॥ ३।६४।५०,५१ ॥
+
+पदवीति । एषा पुरुषस्य पदवी तत्रापि कस्यचिद्रक्षस इत्यनेन निश्चयाभाव उक्तः । अत एव राक्षसैस्सह जीवितान्तकं जीवितस्यान्तं करोतीति तथा, रक्षसामेवेति शेषः । शतगुणमत्यन्तं मम वैरमासीत् पश्येति सम्बन्धः ॥ ३।६४,५२ ॥
+
+वैरहेतुमाह सुघोरहृदयैरिति । अतो वैरं पश्येति पूर्वेण सम्बन्धः । मम वैरं पश्येत्याग्रहोक्तिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शरावराविति । शरैः पूर्णौ विध्वस्तौ शरावरौ इषुधी पश्य प्रतोदाभीषुहस्तः  
+प्रतोदस्तोत्रम् अमीषवः प्रग्रहरश्मयः हस्ते यस्य सो ऽयं कस्य पुरुषस्य  
+सारथिर्हतः । एषा पदवी प्रपतितरथादिसूचितमार्गः कस्यापि रक्षस एव व्यक्तं  
+स्फुटमेतत् ऽअभीषुः अग्रहे रश्मौऽ इति शाश्वतः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2531,6 +3727,19 @@ the above verse may somewhat be,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Of man, nay, one of giant race. The hatred that I nursed of old
+
+Grows mightier now a hundred fold 
+Against these giants, fierce of heart,
+
+Who change their forms by magic art. Slain, eaten by the giant press,
+
+Or stolen is the votaress, 
+Nor could her virtue bring defence
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2587,6 +3796,33 @@ eliminated...'
 
 **51:** “Behold, O gentle one, how my enmity with those shape-shifting _rākṣasas_ of most cruel heart (_sughora-hṛdayaiḥ... rākṣasaiḥ kāma-rūpibhiḥ_) has grown a hundredfold (_vairaṃ śata-guṇaṃ paśya_) and will end their lives (_jīvitāntakam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतो मम तै राक्षसैः सह एतन्निमित्तजं वैरं पूर्ववैराच्छतगुणं सत्तेषां जीवितान्तकं जीवितस्यान्तक मन्तरूपं संपन्नं पश्य ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एषा पदवी मार्गः पुरुषस्य जघनभागनिम्नत्वाद्यभावात्, तत्रापि रक्षसः पदवी विषम रूपत्वात् । एवञ्च मम राक्षसैः सह इदं वैरं ज्ञातगुणं सत्त्वेषां जीवितमन्तयाति विनाशयतीति जीवितान्तकं सम्पन्नं पश्य । एतावत्पर्यन्तं राक्षसैस्तीव्रवैराकरणा त्तदपराधः सोढः संप्रति तान् समूलं नाशयिष्यामीति भावः ।  
+पदवीति । एषा पुरुषस्य पदवी तत्रापि कस्यचिद्रक्षस इत्यनेन निश्चयाभाव उक्तः । अत एव राक्षसैः सह जीवितान्तकं जीवितस्यान्तं करोतीति तथा, रक्षसामेवेति शेषः । ज्ञातगुणमत्यन्तं मम वैरमासीत् पश्येति सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एषा पदवी मार्गः पुरुषस्य जघनभागनिम्नत्वाद्यभावात्, तत्रापि रक्षसः पदवी  
+विषमरूपत्वात् । एव़ञ्च मम राक्षसैः सह इदं वैरं शतगुणं सत्तेषां  
+जीवितमन्तयति विनाशयतीति जीवितान्तकं सम्पन्नं पश्य । एतावत्पर्यन्तं  
+राक्षसैस्तीव्रवैराकरणात्तदपराघः सोढः सम्प्रति तान् समूलं नाशयिष्यमीति  
+भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वैरमिति । सुघोरहृदयैस्तैः सीतापहारिभिः राक्षसैः सह जीवितान्तकं  
+राक्षसजीवनविघातकं शतगुणं पूर्वापेक्षया अत्यधिकं मम वैरं पश्य जानीहि ।  
+ऽममासीत्ऽ इति तीर्थपाठः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2596,6 +3832,13 @@ eliminated...'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To Sítá seized and hurried hence. O, if my love be slain or lost
+
+All hope of bliss for me is crossed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2644,6 +3887,37 @@ rightness safeguards?' is the ensuing dilemma.
 
 “Whether the poor ascetic Vaidehī has been carried off, is dead, or has been devoured (_hṛtā mṛtā vā vaidehī bhakṣitā vā tapasvinī_), _dharma_ did not protect Sītā as she was being carried off in the great forest (_na dharmas trāyate sītāṃ hriyamāṇāṃ mahā-vane_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं रक्षोभिः सीतावपत्तिं निश्चित्य धर्मे निन्दति - नेति । यतः सीतां धर्मो न त्रायते ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मृता मारिता ।  
+वैरहेतुमाह-सुघोरहृदयैरिति । अतो वैरं पश्येति पूर्वेण सम्बन्धः । मम वैरं पश्येत्याग्रहोक्तिः ।
+
+अस्यामवस्थायामरक्षकत्वाद्धर्मेपि रोषो जात इत्याह—न धर्म इति । इदमर्थैकम् ।  
+"आपत्बु रक्षको धर्मः" इति न्यायोक्तिः सोप्यस्मिन्नवसरे नास्तीत्याह—न धर्म इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्यामवस्थायामरक्षकत्वाद्धर्मे ऽपि रोषो जात इत्याह न धर्म इति  
+इदमर्धमेकम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+"आपत्सु रक्षको धर्मः" इति न्यायोस्ति सोप्यस्मिन्नवसरे नास्तीत्याह न धर्म इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हृतेति । यतः अमृता मरणधर्मरहिता अत एव न भक्षिता वैदेही हृतैव महावने  
+ह्रियमाणां सीतां धर्म एव त्रायते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2653,6 +3927,16 @@ rightness safeguards?' is the ensuing dilemma.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The power of all the worlds were vain
+
+To bring one joy to soothe my pain. The spirits with their blinded eyes
+
+Would look in wonder, and despise 
+The Lord who made the worlds, the great
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2702,6 +3986,35 @@ other...' Govindaraja.
 
 “When Vaidehī has been devoured or even carried off, O Lakṣmaṇa (_bhakṣitāyāṃ hi vaidehyāṃ hṛtāyām api_), what lords in the world, O gentle one, are able to do aught dear to me (_ke hi loke priyaṃ kartuṃ śaktāḥ saumya mameśvarāḥ_)?
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+न केवलं धर्मे तत्फलप्रददेवेषु च रोषो जात इत्याह—भक्षितायामिति । के वा ईश्वराः मम अप्रियं कर्तुं शक्ता इत्यन्वयः । इशातः । " इति ।  
+देवाश्च रक्षन्तीत्येतदपि नास्ती
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं धर्मे तत्फलप्रददेवेषु च रोषो जात इत्याह भक्षितायामिति । के वा  
+ईश्वराः मम अप्रियं कर्तुं शक्ता इत्यन्वयः । आद्यो हिः पादपूरणे, द्वितीयः  
+प्रसिद्धौ
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+देवाश्च रक्षन्तीत्येतदपि नास्तीत्याह भक्षितायामिति । ईश्वराः देवाः के वा मम प्रियं कर्तुं शक्ताः आसक्तिमन्तः, न केपीत्यर्थः । देवादयो यदि मम प्रियं कर्तुं शक्तास्तर्हि सीताहरणादेः पूर्वमेव रक्षेरन् अतस्त्वेतादृशा न भवन्तीति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भक्षितायामिति । भक्षितायां रुद्रादिद्वारा सकललोकसंहारकर्त्र्यां  
+वैदेह्यां हृतायां सत्यां मम प्रियं कर्तुं लोके के ईश्वराः  
+ब्रह्मविष्णुमहेशाद्यन्यतमाः समर्थाः न के ऽपीत्यर्थः । अत्र  
+रुद्रादिद्वारा सकललोकसंहारकर्त्र्यां हृतायामित्युक्त्या अपहरणमपि  
+कस्मैचिन्निमित्ताय तदिच्छयैव जातमिति सूचितं  
+तेनापहरणकर्तुस्तत्परिकरवर्तित्वं सूचितम् । भक्षिताशब्दः कर्तृनिष्ठान्तः  
+कर्माविवक्षितत्वेनाकर्मकत्वात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2711,6 +4024,14 @@ other...' Govindaraja.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Creator when compassionate. And so, I ween, the Immortals turn
+
+Cold eyes upon me now, and spurn 
+The weakling prompt at pity's call,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2755,6 +4076,33 @@ unenlightenment of those beings... [3-64-54]
 
 “Even the Creator of the worlds (_kartāram api lokānām_), though heroic, if he is tender with compassion (_śūraṃ karuṇa-vedinam_), all beings would despise out of ignorance, O Lakṣmaṇa (_ajñānād avamanyeran sarva-bhūtāni lakṣmaṇa_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रमाणं मात्रच् । विगतशिखाः मुण्डाग्रा इत्यर्थः । विगतफलभागा इति वा । अभिहताः भग्नाः । प्रकीर्णाः इतस्ततो विप्रकीर्णाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तर्हीदानीं कथमप्रियं तैः कृतमित्यत्राह कर्तारमिति । लोकानां कर्तारमपि  
+शूरमपि संहारकरणसमर्थमपि । करुणवेदिनं कारुण्यपरं पुरुषं सर्वभूतानि  
+अज्ञानादवमन्येरन् नाद्रियेरन् । लोकस्वभावो ऽयमितिभावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अयं स्वयंकृतानर्थ इत्यभिप्रायेणाह कर्तारमिति । करुणवेदिनं कारुण्यपरं लोकानां कर्तारमपि सर्वभूतानि अज्ञानात् तत्स्वभावापरिज्ञानादशक्तो ऽयमित्यवमन्येरन्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नन्वपहरणकर्तुः सीतापरिकरस्थत्वे त्वत्परि करस्थत्वमर्थसमाजग्रस्तमिति कथं  
+भवन्तमनादृत्य भवत्प्रियामपहृतवान् इत्यत आह--कर्तारमिति । लोकानां  
+कर्तारम् उत्पत्त्यादिविधातारं शूरम् अतिशौर्यवन्तं करुणवेदिनं करुणो  
+दयालुरेव वेदी दयालुत्वसमानाधिकरणसकलविष्ायकज्ञानवन्तमित्यर्थः ।  
+परमात्मानम् अज्ञानात् सर्वभूतानि अवमन्येरन् नाद्रियन्ते इत्यर्थः । एतेन  
+अज्ञानस्य अतिप्राबल्यं सूचितम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2772,6 +4120,11 @@ Declaring that the gods mistook his gentleness for weakness, Rāma vows to unlea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Devoted to the good of all.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2826,6 +4179,41 @@ Gita.
 
 “Because I am gentle (_mṛdum_), devoted to the welfare of the world (_loka-hite yuktam_), self-controlled (_dāntam_), and tender with compassion (_karuṇa-vedinam_), the lords of the thirty gods surely deem me valorless (_nirvīrya iti manyante nūnaṃ māṃ tridaśeśvarāḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदेवमतः—मृदुमिति । लोकहिते प्राणिसौख्यसंपादने युक्तं युक्तचित्तम् । अतएव मृदुस्वभावम् । दान्तं नानाप्रकारेण दुर्विषयप्रवृत्तिरहितेन्द्रियवर्गम् । मां त्रिदशेश्वरा इन्द्रादयो निर्वीर्यं मन्यन्ते यतः सीतात्राणं न कृतवन्त इत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अस्तु प्रकृते किमायात मत आह-मृदुमिति । मृदुं मार्दवादिधर्मयुक्तं मां त्रिदशेश्वराः निर्वीर्यं मन्यन्ते, अज्ञत्वाविशेषादिति भावः ।
+
+मामिति । गुणः कारुण्यादिः मां प्राप्य दोषः संवृत्तः अनिष्टसाधनत्वेन संवृत्तः । तस्मादस्मदवमानहेतुतया दोषरूपेण गुणेन किं प्रयोजनमित्यर्थः । यद्वा सर्वभूतानां रक्षसां च अभवाय नाशाय गुणः दोषः संवृत्तः, दयां त्यक्त्वा क्रोधं करिष्यामीत्यर्थः ।  
+मामिति । अत एव मां प्राप्य गुणोपि दोषः अनिष्टसाधनत्वेन संवृत्त इत्यर्थः । अतो मृदुत्वं विसृज्य अतःपरमेवं करिष्यामीत्याह-अद्यैवेत्यादि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विशष्य गर्विता देवाः मां नाद्रियेरन्नित्याह मृदुमिति । लोकहिते युक्तं  
+सक्तम्, अत एव मृदुं कोमलहृदयम्, अत एव करुणवेदिनम्, दान्तं विषयचापलरहितं  
+मां निर्वीर्यं मन्यन्ते । अज्ञत्वाविशेषादिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अस्तु प्रकृते किमायातमत आह मृदुमिति । मृदुं मार्दवादिधर्मयुक्तं मां त्रिदशेश्वराः निर्वीर्यं मन्यन्ते, अज्ञत्वाविशेषादिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु तत्परिकरस्थत्वेनैव तस्यां हृतायां किमर्थं भवतो विषाद इत्यत  
+आह--मृदुमिति । मृदुं सरलस्वभावं लोकहिते युक्तं सज्जनप्रियार्थे निरतं  
+करुणवेदिनं करुणत्वसमानाधिकरणसकलविषयकज्ञानवन्तं मां त्रिदशेश्वराः  
+ब्रह्मप्रभृतयः निर्वीर्यः पराक्रमरहितो ऽयमिति मन्यन्ते मंस्यन्ते  
+"वर्तमानसामीप्ये--" इति भविष्यति लट् एतेन मदेकनिवर्तनीयराक्षसोपद्रुतानां  
+महान् खेदो भविष्यतीति सूचितं तेन तन्निवर्तनोपायः कर्तव्य इति ध्वनितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2837,6 +4225,20 @@ Gita.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But from this day behold me changed,
+
+From every gentle grace estranged. Now be it mine all life to slay,
+
+And sweep these cursed fiends away. As the great sun leaps up the sky,
+
+And the cold moonbeams fade and die, 
+So vengeance rises in my breast.
+
+One passion conquering all the rest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2893,6 +4295,62 @@ proactive to demons, inclusive of demons. [3-64-56, 57]
 
 **57:** “Just as the mighty sun, when risen, swallows up the moonlight (_saṃhṛtyaiva śaśi-jyotsnāṃ mahān sūrya ivoditaḥ_), so my fiery splendour blazes forth, withdrawing all my gentle virtues (_saṃhṛtyaiva guṇān sarvān mama tejaḥ prakāśate_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्मात्पौरुषमेवावलम्बनीयामित्याह—मामिति । गुणोऽपि मार्दवादिर्मां प्राप्य दोषोऽनिष्टसाधनं वृत्त इति हेतोरेतं त्यक्त्वा पौरुषमवलम्बे । पश्य । अद्य मम तेज एव प्रकाशते । सर्वभूतानामभवाय नाशाय । शशिज्योत्स्नां संहृत्यैव प्रलयकालोदितो महासूर्य इव । शशिज्योत्स्ना तुल्यान्मामकान्गुणान्संहृत्यैव रविवत्तेजो मदीयं प्रकाशते पश्येत्यन्वयः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शशिज्योत्स्नां चन्द्रचन्द्रिकां संहत्य अभिभूय
+
+आद्यो हिः पादपूरणे, द्वितीयः प्रसिद्धौ ।  
+तहींदानीं कथमप्रियं तैः कृतमित्यत्राह-कर्तारमिति । लोकानां कर्तारमपि शूरमपि संहारकरणसमर्थमपि । करुणवेदिनं कारुण्यपरं पुरुषं सर्वभूतानि अज्ञानादेवमन्येरन् नाद्रिये रन् । लोकस्वभावोयमिति भावः ।  
+विशिष्य गर्विता देवाः मां नाद्रियेरन्नित्याह-मृदुमिति । लोकहिते युक्तं सक्तम्, अत एव मृदुं कोमलहृदयम्, अत एव करुणवेदिनम्, दान्तं विषयचापलरहितं मां निर्वीर्यं मन्यन्ते । अज्ञत्वाविशेषादिति भावः ।  
+त्याह-भक्षितायामिति । ईश्वराः देवाः के वा मम प्रियं कर्तुं शक्ताः आसक्तिमन्तः, न केपीत्यर्थः । देवादयो यदि मम प्रियं कर्तुं शक्तास्तर्हि सीताहरणादेः पूर्वमेव रक्षेरन् अतस्त्वेतादशा न भवन्तीति भावः ।  
+अयं स्वयंकृतानर्थ इत्यभिप्राये णाह-कर्तारमिति । करुणवेदिनं कारुण्यपरं लोकानां कर्तारमपि सर्वभूतानि अज्ञानात् तत्स्वभावापरिज्ञानादशक्तोयमित्यवमन्येरन् ।  
+देवाविषयः कोपस्तत्सम्बन्धिष्वपि प्रवर्ततामित्याह—नैवेति ।  
+उदितो रविरिव सर्वगुणान् तेजांसि संहत्याभिभूय मम तेजः प्रतापः प्रकाशात इत्य न्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मामिति । गुणः कारुण्यादिः मां प्राप्य दोषः संवृत्तः अनिष्टसाधनत्वेन  
+संवृत्तः ।
+
+तस्मादस्मदवमानहेतुतया दोषरूपेण गुणेन किं प्रयोजनमित्यर्थः । यद्वा  
+सर्वभूतानां रक्षसां च अभवाय नाशाय गुणः दोषः संवृत्तः, दयां त्यक्त्वा  
+क्रोधं करिष्यामीत्यर्थः
+
+संहृत्येति । यथा उदितः सूर्यः शशिज्योत्स्नां शीतलचन्द्रचद्रिकां  
+संहृत्यैव प्रकाशते तथा मम तेजः गुणान् मृदुत्वादीन् संहृत्यैव प्रकाशते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मामिति । अत एव मां प्राप्य गुणोपि मार्दवादिगुणोपि दोषः अनिष्टसाधनत्वेन संवृत्त इत्यर्थः । अतो मृदुत्वं विसृज्यं अतःपरमेवं करिष्यामीत्याह अद्यैवेत्यादि
+
+शशिज्योत्स्नां चन्द्रचिन्द्रिकां संहृत्य अभिभूय उदितो रविरिव सर्वगुणान् तेजांसि संहृत्याभिभूय मम तेजः प्रतापः प्रकाशत इत्यन्वयः ॥ ३।६४।५९,६० ॥
+
+ममेति । निस्सम्पातं निस्सञ्चारम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मामिति । हे लक्ष्मण गुणः सौशील्यादिः दोषः संवृत्तः संपन्न इति त्वं पश्य  
+जानीहि । एतेन यदि सौशील्यादिगुणो न स्यात् तर्हि राक्षसप्रवृद्धिर्न  
+स्यादिति व्यञ्जितम् । अर्धं पृथक्-- अद्येति । सर्वभूतानाम् अभवाय  
+चिन्तानिवृत्तये रक्षसां अभवाय परमकल्याणाय च  
+अतिप्रभावविशिष्टशरस्पर्शहेतुकराक्षसत्वनिवृत्तिपूर्वकमोक्षायेत्यर्थः ।  
+शशिज्योत्स्नां संहृत्यैव उदितो महान् सूर्य इव सर्वान्  
+दण्डदानविरोधिगुणान् सौशील्यादीन् संहृत्य एव इव मम तेजः अद्यैव प्रकाशते  
+तत्पश्येति तात्पर्यम् । सार्धंश्लोक एकान्वयी
+
+तेजसः प्रकाशाभावे दोषमाह--नैवेति । यक्षादयः तेजसः प्रकाशाभावे इति शेषः  
+सुखं न प्राप्स्यन्ति । अत्र राक्षसा विभीषणादयः सुखशब्देन  
+पारलौकिकसुखस्यापि ग्रहणे राक्षससामान्यग्रहे ऽपि न क्षतिः । वौ निषेधार्थौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2902,6 +4360,16 @@ proactive to demons, inclusive of demons. [3-64-56, 57]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Gandharvas in their radiant place,
+
+The Yakshas, and the giant race, 
+Kinnars and men shall look in vain
+
+For joy they ne'er shall see again. The anguish of my great despair,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2956,6 +4424,14 @@ vaa* = kinnaraa-s, either; *manuSyaa vaa* = humans, or.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+O Lakshman, fills the heaven and air; 
+And I in wrath all life will slay
+
+Within the triple world to-day. Unless the Gods in heaven who dwell
+</details>
+
 <details><summary>मूलम्</summary>
 
 ममास्त्रबाणसम्पूर्णमाकाशं पश्य लक्ष्मण ।  
@@ -2999,6 +4475,25 @@ an impassable sphere for the treaders in the triad of worlds... [3-64-59]
 
 “Behold the sky filled with my missile-arrows, O Lakṣmaṇa (_mamāstra-bāṇa-sampūrṇam ākāśaṃ paśya lakṣmaṇa_)! This very day I shall render it impassable for all who course through the three worlds (_asampātaṃ kariṣyāmi hy adya trailokya-cāriṇām_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ममेति । अस्त्राणि ब्रह्मास्त्रादीनि । पश्य, उत्तरक्षण इति शेषः । त्रैलोक्यचारिणां निःसम्पातं बाणप्रचारतोऽशक्यसञ्चारम् ।  
+ममेति । निःसम्पातं निःसञ्चारम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ममेति । अस्त्राणि ब्रह्मास्त्रादीनि । पश्य, उत्तरक्षण इति शेषः ।  
+त्रैलोक्यचारिणां निस्सम्पातं बाणप्रचारतो ऽशक्यसञ्चारम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ममेति । अस्त्रबाणसंपूर्णम् अस्त्रैर्ब्रह्मास्त्रादिभिः बाणैश्च संपूर्णं  
+व्याप्तमाकाशं पश्य । अद्य त्रैलोक्यचारिणां राक्षसानामसंपातं  
+क्रियाराहित्यं करिष्यामि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -3019,6 +4514,23 @@ Churning mountain peaks and drying up seas, Rāma vows that unless the gods rest
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Restore my Sítá safe and well, 
+I armed with all the fires of Fate.
+
+The triple world will devastate. The troubled stars from heaven shall fall,
+
+The moon be wrapped in gloomy pall, 
+The fire be quenched, the wind be stilled,
+
+The radiant sun grow dark and chilled; 
+Crushed every mountain's towering pride,
+
+And every lake and river dried, 
+Dead every creeper, plant, and tree,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3091,6 +4603,49 @@ the task of Time in extinguishing an era... [3-64-60, 61, 62a]
 
 **61:** “With mountain peaks churned to pieces (_vinirmathita-śailāgram_), reservoirs of water drying up (_śuṣyamāṇa-jalāśayam_), trees, creepers, and thickets shattered (_dhvasta-druma-latā-gulmam_), and the oceans destroyed (_vipraṇāśita-sāgaram_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संनिरुद्धप्रचारो ग्रहगणो यत्र तन्नैलोक्यम् । विप्रनष्टा अनलादिद्युतयो यत्र तच्च तत्संवृतम् । तमसा संवृतमित्यर्थः ।
+
+कालकर्मणा कालसाध्यं कर्म नाशस्तेन । ऽकालधर्मणाऽ इति पाठेऽपि तद्रूपेण कालधर्मेणेत्यर्थः । तत्पुरुषेऽनिजार्यः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सन्निरुद्धेत्यादिसार्धश्लोकद्वयम् एकान्वयम् । सन्निरुद्धः ग्रहगणः ग्रहगणसञ्चारः यस्य । आवारितः आच्छादितः । विप्रनष्टानलमरुत् नष्टाग्निवातं भास्करद्युतिसंवृतं संवृतभास्करद्युति । आहिता व्यादित्वान्निष्ठायाः परनिपातः । कालसाध्यो धर्मः कालधर्मः विनाशः तेन काल धर्मणा । अनिजार्षः ।  
+सन्निरुध्येत्यादि सार्ध श्लोकद्वयमेकं वाक्यम् । विप्रनष्टानलजलमरुद्भास्करसंवृतम् इति पाठः । विप्रनष्टाः अनलजलमरुतो यस्मिन्तत्तथा भास्करसंवृतं भास्करस्य संवृतं संवरणं यस्मिन् तत्, लीनभास्करमित्यर्थः । विप्रनष्टाखिलमहद्भास्करद्युतीत्यपि पाठः । तस्यायमर्थः— विप्रनष्टाः अखिलमहतां भास्करस्य च द्युतयो यस्मिन् तत् । अत एव संवृतम्, तम सेति शेषः । कालधर्मणा विनाशेन संयुक्तं करिष्यामीत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सन्निरुद्धेत्यादिसार्धश्लोकद्वयमेकान्वयम् । सन्निरुद्धः ग्रहगणः  
+ग्रहणसञ्चारः यस्य । आवारितः आच्छदितः । विप्रनष्टानलमरुत् नष्टाग्निवातं  
+भास्करद्युतिसंवृतं संवृतभास्करद्युति । आहिताग्न्यादित्वान्निष्ठायाः  
+परिनिपातः । कालसाध्यो धर्मः कालधर्मः विनाशः तेन कालधर्मणा । अनिजार्षः ॥  
+३।६४।६२,६३ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सन्निरुध्येत्यादि सार्धश्लोकद्वयमेकं वाक्यम् । विप्रनष्टानलजलमरुद्भास्करसंवृतम् इति पाठः । विप्रनष्टाः अनलजलमरुतो यस्मिंस्तत्तथा भास्करसंवृतं भास्करस्य संवृतं संवरणं यस्मिन् तत्, लीनभास्करमित्यर्थः । विप्रनष्टाखिलमहद्भास्करद्युतीत्यपि पाठः । तस्यायमर्थः विप्रनष्टाः अखिलमहतां भास्करस्य स द्युतयो यस्मिन् तत् । अत एव संवृतम्, तमसेति शेषः । कालधर्मणा विनाशेन संयुक्तं करिप्यामीत्यन्वयः ॥ ३।६४।६२,६३ ॥
+
+न तामित्यत्र यदिशब्दो ऽध्याहार्यः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह--समित्यादिभिः । कालकर्मणा कालस्य इव कर्म व्यापारो  
+यस्य तेन रावणतेजसेत्यर्थः । संनिरुद्धा आच्छादिता ग्रहगणा यस्मिन् अत एव  
+आवारितनिशाकरम् आच्छादितनिशाकरविशिष्टमत एव विप्रनष्टानलमरुद् विप्रनष्टौ  
+स्वाभाविकप्रकाशाभावेन स्वाभाविकगत्यभावेन च विप्रनष्टप्रायौ अनलमरुतौ  
+यस्मिंस्तत् अत एव भास्करद्युतिसंवृतं संवृतभास्करद्युतिकमत एव  
+विनिर्मथितशैलाग्रं विनिर्मथितानि विलोडितानि शैलाग्राणि यस्मिन् तत् अत एव  
+शुष्यमाणजलाशयं शुष्यज्जलाशयविशिष्टमत एव ध्वस्तद्रुमलतागुल्मं  
+ध्वस्तद्रुमादिविशिष्टमत एव ध्वस्तद्रुमलतागुल्मं ध्वस्तद्रुमादिविशिष्टमत  
+एव विप्रनाशितः इतस्ततश्चालितः सागरो यस्मिन् तत् त्रैलोक्यं संयुक्तं  
+बाधकविध्वंसेन तत्तत्प्रभावविशिष्टं करिष्यामि । सार्धश्लोकद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3100,6 +4655,14 @@ the task of Time in extinguishing an era... [3-64-60, 61, 62a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And lost for aye the mighty sea. Thou shalt the word this day behold
+
+In wild disorder uncontrolled, 
+With dying life which naught defends
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3143,6 +4706,13 @@ see what my blitzkrieg is, at this very moment... [3-64-62b, 63a]
 
 “I shall unite the three worlds with the work of all-destroying Time (_trailokyaṃ tu kariṣyāmi saṃyuktaṃ kāla-karmaṇā_)! If those lords do not restore Sītā safe and sound to me (_na te kuśalinīṃ sītāṃ pradāsyanti mameśvarāḥ_),
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । ईश्वराः सीतासमर्पणे समर्थाः ते राक्षसाः कुशलिनीं नित्यं  
+कुशलविशिष्टां मम सीतां यदि न दास्यन्ति तर्हि अस्मिन् लोके मुहूर्ते  
+कस्मिंश्चित् समये मम विक्रमं द्रक्ष्यन्ति । अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3152,6 +4722,11 @@ see what my blitzkrieg is, at this very moment... [3-64-62b, 63a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From the fierce storm my bowstring sends.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3195,6 +4770,27 @@ of my arrows released from my bowstring, minus an intercolumniation... [3-64-63b
 
 “In this very hour, O Saumitri, they shall behold my valor (_asmin muhūrte saumitre mama drakṣyanti vikramam_)! No living beings shall fly up into the sky, O Lakṣmaṇa (_nākāśam utpatiṣyanti sarva-bhūtāni lakṣmaṇa_),
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+न तामिति । तस्मादस्मिन् मुहूर्ते  
+न तामित्यन
+
+नाकाशमिति । गुणो मौर्वी ।  
+नेति । निरन्तरं नीरन्ध्रम् । आकाशो नोत्पतिष्यन्तीत्यन्वयः ॥ ६५-६८ ॥ नैवेति । न भविष्यन्तीत्यर्थः ।  
+विधिः दैवम् । न प्रतिहन्यन्ते न निवार्यन्ते ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नेति । निरन्तरं नीरन्ध्रम् आकाशे नोत्पतिष्यन्तीत्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । हे लक्ष्मण मम चापमुखात् धनुरप्रभागात् मुक्तैः बाणजालैः निरन्तरम्  
+अन्तररहितम् आकाशं सर्वभूतानि न उत्पतिष्यन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3204,6 +4800,13 @@ of my arrows released from my bowstring, minus an intercolumniation... [3-64-63b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+My shafts this day, for Sítá's sake,
+
+The life of every fiend shall take.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3484,6 +5087,24 @@ _____________
 
 On पुरेव मे चारुदतीम्, **Govindarāja** (_Bhūṣaṇa_) recalls Sītā's parting smile showing her lovely teeth when Rāma chased the golden deer (यत् स्मितं कृतवती). **Rāma Varmā** (_Tilaka_) explains that Rāma's threat to overturn the universe (परिवर्तयाम्यहम्) stems from assumed dramatic wrath (आरोपितक्रोधमूलकत्वात्), which is why Lakṣmaṇa can pacify him in the next canto without Rāma violating a true vow.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अमर्यादं त्यक्तस्वस्वप्रकृत्यवस्थानम् । जीवलोकेन दुरावरैर्दुर्निवारैः । दुरावरशब्दः खलन्तः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अर्दितं हिंसितम् । समाकुलं सम्यग्व्यग्रम् । अमर्यादं त्यक्त स्वस्वप्रकृत्यवस्थानम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मर्दितमिति । मम नाराचैः बाणविशेषैः समाकुलं व्याप्तमत एव मर्दितं  
+प्राप्तक्षोदमत एव ध्वस्तभ्रान्तमृगद्विजं ध्वस्ताः अधःपतिताः भ्रान्ताश्च  
+मृगद्विजाः यस्मिन् अत एव अमर्यादं चित्तस्वास्थ्यरहितत्वेन  
+स्वस्वपरिपाटीरहितजन्तुविशिष्टं जगत्पश्य
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3493,6 +5114,14 @@ On पुरेव मे चारुदतीम्, **Govindarāja** (_Bhū�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Gods this day shall see the force
+
+That wings my arrows on their course, 
+And mark how far that course is held,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3541,6 +5170,20 @@ force-stretching my unstoppable arrows up to my ears to release them forcefully.
 
 “Behold the world today, O Lakṣmaṇa, thrown into tumult and cast beyond all bounds (_samākulam amaryādaṃ jagat paśyādya lakṣmaṇa_)! With arrows drawn right to the ear and irresistible to the world of living beings (_ākarṇa-pūrṇair iṣubhir jīva-loka-durāvaraiḥ_),
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दुरावरैः दुर्वारैः । जीवलोकं ब्रह्माण्डम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु राक्षसहेतोः सर्वेषां विनाशं कथं करिष्यसीत्यत आह--आकर्णेति ।  
+जीवलोकदुरावरैः जीवलोके नियम्यनियामकयोर्भुवने दुरावरं दुर्वारणं येषां तैः  
+आकर्णपूरैः इषुभिः बाणैः अपिशाचं पिशाचरहितम् । अराक्षसं राक्षसरहितं जगत्  
+मैथिलीहेतोः करिष्ये । एतेन राक्षसतदनुयाय्यतिरिक्तानां भीतिमात्रं  
+भविष्यति न ध्वंस इति ध्वनितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3550,6 +5193,13 @@ force-stretching my unstoppable arrows up to my ears to release them forcefully.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+By my unsparing wrath impelled. No God, not one of Daitya strain,
+
+Goblin or Rákshas shall remain. My wrath shall end the worlds, and all
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3597,6 +5247,21 @@ mine, projected by my wrath and released by my irascibility... [3-64-66b, 67a]
 
 “For Maithilī&#x27;s sake I shall render [the world] devoid of _piśācas_ and _rākṣasas_ (_kariṣye maithilī-hetor apiśācam arākṣasam_)! Today the gods shall behold the might of my shafts impelled by wrath (_mama roṣa-prayuktānāṃ viśikhānāṃ balaṃ surāḥ_)—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रोषप्रयुक्तानां रोषसंप्रयुक्तानाम्, ममेति शेषः । अतिदूरातिगामिनाम् अतिदूरा तिपातिनाम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ममेति । अमर्षात् राक्षसकृतबहुदुष्कृतासहनात् हेतोः रोषप्रयुक्तानां  
+क्रोधात्त्यक्तानां
+
+विमुक्तानां विशेषेण मुक्तं संसारान्मोक्षो यैः तेषां दूरगामिनां विशिखानां  
+बाणानां बलं सुराः द्रक्ष्यन्ति । एतेन सुरकार्यार्थमेवायमुद्योग इति  
+ध्वनितम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -3614,6 +5279,11 @@ Vowing to shatter the worlds of gods and demons unless Sītā is restored unharm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Demons and Gods therewith shall fall.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3661,6 +5331,16 @@ be gods, no; demons - no; phantoms - no, none can survive... [3-64-67b, 68a]
 
 “Loosed in fury and coursing afar (_vimuktānām amarṣād dūra-gāminām_)! Neither gods, nor _daityas_, nor _piśācas_, nor _rākṣasas_ (_naiva devā na daiteyā na piśācā na rākṣasāḥ_)
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+६५ देवादयो न भविष्यन्ति । प्रत्येकं सर्वे न शिष्यन्तीत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+न भविष्यन्ति नशिष्यन्तीत्यर्थः । पूर्वं दुःखप्रातिरेवोक्ता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3670,6 +5350,16 @@ be gods, no; demons - no; phantoms - no, none can survive... [3-64-67b, 68a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each world which Gods, the Dánav race,
+
+And giants make their dwelling place, 
+Shall fall beneath my arrows sent
+
+In fury when my bow is bent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3715,6 +5405,21 @@ be splintered and falling down apiece by the fusillades of my arrows... [3-64-68
 
 “Shall survive when the three worlds are destroyed through my wrath (_bhaviṣyanti mama krodhāt trailokye vipraṇāśite_)! Whatever worlds belong to the gods, _dānavas_, and _yakṣas_, and those of the _rākṣasas_ as well (_deva-dānava-yakṣāṇāṃ lokā ye rakṣasām api_),
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+देवेति । बहुधा शकलीकृता इत्यन्वयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु बहूनां रक्षसां पुलस्त्यवंशत्वात् तद्द्रोहे तद्वंशीयकुबेरादिभिरपि  
+भवतां द्रोहः संपद्येतेत्यत आह--नेति । प्रणाशिते  
+अस्मन्नियम्यरुद्रादिद्वारा अनेकवारमदर्शनं प्रापिते त्रैलोक्ये विद्यमाना  
+देवादयो मम क्रोधात् न भविष्यन्ति अस्मद्द्रोहबुद्धिमत्त्वे  
+विनङ्क्ष्यन्तीत्यर्थः । अत एव मद्बाणैः शकलीकृताः खण्डत्वं प्रापिताः  
+देवादीनां लोकाः बहुधा अनेकविधं निपतिष्यन्ति । अर्धचतुष्टयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3724,6 +5429,17 @@ be splintered and falling down apiece by the fusillades of my arrows... [3-64-68
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The arrows loosened from my string
+
+Confusion on the worlds shall bring. For she is lost or breathes no more,
+
+Nor will the Gods my love restore. Hence all on earth with life and breath
+
+This day I dedicate to death.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3773,6 +5489,32 @@ not going to give back my Seetha I will now jeopardise these worlds with my arro
 
 “Shall fall down in manifold ways, broken into fragments by floods of arrows (_bahudhā nipatiṣyanti bāṇaughaiḥ śakalī-kṛtāḥ_)! Today with my shafts I shall strip these worlds of all their bounds (_nirmaryādān imāṃl lokān kariṣyāmy adya sāyakaiḥ_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निर्मर्यादान् स्वस्व व्यवस्थारहितान् । न दास्यन्ति न दास्यन्ति यदि ।  
+निर्मर्यादानिति । न दास्यन्ती त्यत्र यदीत्यध्याहार्यम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नैवेति । न भविष्यन्तीत्यर्थः ॥ ३।६४।६९,७० ॥
+
+निर्मर्यादानिति । न दास्यन्तीत्यत्र यदीत्यध्याहार्यम् ॥ ३।६४।७१,७२ ॥
+
+इतीति । निष्पीड्य दृढमुष्टिबन्धेन गृहीत्वा ॥ ३।६४।७३।७४ ॥
+
+विधिः दैवम् । न प्रतिहन्यन्ते न निवार्यन्ते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निरिति । मृतां रुद्रादिद्वारा सकलजगद्विध्वंसिनीं हृतां मम प्रियामिति  
+शेषः । ईश्वराः सीतासमर्पणे समर्थाः राक्षसाः यदि न दास्यन्ति तर्हि सायकैः  
+इमान् राक्षसत्वं प्राप्तान् लोकान् जनान् निर्मर्यादान्  
+त्यक्तराक्षसस्वभावान् करिष्यामि । मृताशब्दः अविवक्षितकर्मकत्वात्  
+कर्तृप्रत्ययान्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3783,6 +5525,11 @@ not going to give back my Seetha I will now jeopardise these worlds with my arro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+All, till my darling they reveal,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3835,6 +5582,32 @@ am not going to get a glimpse of her." Thus Rama gave a vent to his feelings. [3
 
 **71:** “I shall destroy the entire universe, the three worlds with all their moving and unmoving beings (_nāśayāmi jagat sarvaṃ trailokyaṃ sacarācaram_); and until she is seen, I shall scorch [all things] with my shafts (_yāvad darśanam asyā vai tāpayāmi ca sāyakaiḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं च भक्षितायां हृतायां वा वैदेह्यां के हि लोके मम प्रियं कर्तुं शक्ताः, न केऽपि । धर्मासाध्ये तेषामकिंचित्करत्वादिति भावः ।  
+५३ ॥ अथ पौरुषमेवावलम्बितुं तच्छेषतया कांचिल्लोकस्थितिमाह—कर्तारमिति । सर्वलोकोत्पत्तिस्थितिसंहारकर्तारमपि श्रुत्यादिप्रसिद्धं शूरं त्रिपुरसंहारादिविषयकात्यन्तशौर्यवन्तं महेश्वरमपि करुणवेदिनं करुणं यथा तथा वेदितुं शीलमस्य तम् । दयादृष्ट्या तूष्णीं स्थितमज्ञानात्तद्वैभवाज्ञानादवमन्येरन् । किमयं कुपितोऽपि करिष्यतीति न गणयन्तीत्यर्थः ।  
+५८ ॥ पश्य । अचिरादेवेति शेषः । त्रैलोक्यचारिणामसंपातं बाणावरणात्क्रियाराहित्यं यथा भवति तथा करिष्यामि ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हतां मृतां वेत्यत्र सूचितमाह-तथारूपामिति । जगत्सर्वं सर्वे जनमित्यर्थः । अन्यथा त्रैलोक्य मित्यनेन पुनरुक्तिः सचराचरमित्यनुवादः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हृतां मृतां वेत्यत्र सूचितमाह तथारूपामिति । जगत्सर्वं सर्वं जनमित्यर्थः  
+। अन्यथा त्रैलोक्यमित्यनेन पुनरुक्तिः सचराचरमित्यनुवादः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु रावणभिया सर्वे लोकास्तत्साहाय्यं करिष्यन्तीति कथं प्रियायाः  
+प्राप्तिर्भविष्यतीत्यत आह--तथेति । प्रियां वैदेहीं यदि न दास्यन्ति तर्हि  
+सचराचरं रावणसहायीभूतचराचरसहितं त्रैलोक्यं लोकत्रयात्मकं सर्वं जगत्  
+नाशयामि नाशयिष्यामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3844,6 +5617,15 @@ am not going to get a glimpse of her." Thus Rama gave a vent to his feelings. [3
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The fury of my shafts shall feel.' Thus as he spake by rage impelled,
+
+Red grew his eyes, his fierce lips swelled. His bark coat round his form he drew
+
+And coiled his hermit braids anew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3888,6 +5670,22 @@ spasmodically, he girded up his jute-cloths and deerskin and twined up the mass 
 
 Having spoken thus, his eyes copper-red with wrath (_krodha-tāmrākṣaḥ_) and his lips quivering (_sphuramāṇoṣṭha-sampuṭaḥ_), he girded his bark-garment and deerskin tightly (_valkalājinam ābaddhya_) and bound up his mass of matted locks (_jaṭā-bhāram abandhayat_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+इत्युक्त्वेति श्लोकद्वय यदिशब्दोऽध्याहार्यः ।  
+इतीति । निष्पीड्य दृढमुष्टिबन्धेन गृहीत्वा ७३-७४
+
+इत्युपस्कार्यम् । कुशालिनीं क्षेमयुक्ताम् अक्षतामित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । इत्यनेन प्रकारेण उक्त्वा क्रोधताम्राक्षः  
+स्वीकृतराक्षसत्वनिवर्तनहेतुककोपजनितात्यरुणनयनः रामः कार्मुकं निष्पीड्य  
+दृढमुष्टिना परिगृह्य आशीविषोपमम् अतिविषवत्कृष्णसर्पसदृशं शरमादाय धनुषि  
+संदधे
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -3905,6 +5703,13 @@ Blazing like Rudra destroying Tripura, Rāma grips his bow, nocks a serpent-like
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Like Rudra when he yearned to slay
+
+The demon Tripur in the fray.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3962,6 +5767,21 @@ The form of that wise Rāma, thus filled with wrath (_tasya kruddhasya rāmasya 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+So looked the hero brave and wise,
+
+The fury flashing from his eyes. Then Ráma, conqueror of the foe,
+
+From Lakshman's hand received his bow, 
+Strained the great string, and laid thereon
+
+A deadly dart that flashed and shone,
+
+And spake these words as fierce in ire 
+As He who ends the worlds with fire:
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] लक्ष्मणादथ चादाय रामो निष्पीड्य कार्मुकम् ।  
@@ -4016,6 +5836,21 @@ enemies fastnesses, who looked like the Ear-End-Fire, spoke this sentence. [3-64
 
 **75:** The glorious Rāma, conqueror of hostile citadels, fitted it to his bow (_saṃdadhe dhanuṣi śrīmān rāmaḥ para-purañjayaḥ_); enraged like the fire at the end of a cosmic age (_yugāntāgnir iva kruddhaḥ_), he spoke this word:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हरं कालाग्निरुद्रम् ।
+
+अदृष्टपूर्वं पूर्वमेवं कदाप्यदृष्टसंहारशक्त्यावेशं संक्रुद्धं रामं दृष्ट्वा राममब्रवीदिति रामपदद्वयसंबन्धः । मुखपरिशोषो लोकविनाशभयेन ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+युगान्ते इति । युगान्ताग्निरिव क्रुद्धो रामः इदमब्रवीत् । अर्धं पृथक् ।  
+तद्वचनाकारमाह--यथेति । हे लक्ष्मण सर्वभूतेषु प्राप्ताः जरादयो यथा न  
+प्रतिहन्यन्ते परमात्मातिकृपापात्रातिरिक्तैर्न निवार्यन्ते तथा  
+क्रोधसंयुक्तो ऽहम् असंशये यथा भवति तथा न निवार्यो ऽस्मि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4026,6 +5861,18 @@ enemies fastnesses, who looked like the Ear-End-Fire, spoke this sentence. [3-64
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'As age and time and death and fate 
+All life with checkless power await,
+
+So Lakshman in my wrath to-day 
+My vengeful might shall brook no stay,
+
+Unless this day I see my dame 
+In whose sweet form is naught to blame,--
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4081,6 +5928,33 @@ sarva vinaashaaya kaalo asau na ati vartate | mahaa bhaarata - dk
 
 “Just as old age, just as death, just as Time, and just as Fate (_yathā jarā yathā mṛtyur yathā kālo yathā vidhiḥ_) are never checked among all living beings, O Lakṣmaṇa (_nityaṃ na pratihanyante sarva-bhūteṣu lakṣmaṇa_), even so, filled with wrath, I can without doubt never be turned back (_tathāhaṃ krodha-saṃyukto na nivāryo &#x27;smy asaṃśayam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रकृतिं सर्वभूतहितत्वरूपाम् ।
+
+एतच्च उक्तचतुष्टयं च अनुत्तमं यशश्च त्वयि नियतमित्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यथेत्यादिः सार्धश्लोकः । विधिः अदृष्टं जरादयो यथा न प्रतिहन्यन्ते तथाहं न निवार्यः । अन्ये यथाशब्दाः पादपूरणार्थाः । यद्वा बहुवचनमविवक्षितम् । प्रतिहन्यत इति प्रत्येकमन्वयः ।
+
+तनि०-अनेन अप्रतिहतसङ्कल्पत्वं परैरनभिभवनीयत्वं च कथितम् । अत्र यथेति पदावृत्त्या न प्रतिहन्यन्त इत्यप्रतिक्रिया स्वरूपावृत्तिः । दीपकालङ्कारः ।  
+पुरेव मे चारुदतीं मायामृगं प्रति गमनात् पूर्वं कान्तं मां प्रति इमं मृगं गृहीत्वा मह्यं देहीति हर्षेण यत् स्मितं कृतवती तेन सहैव न दास्यन्ति चेत् अनिन्दितां तामलब्ध्वा जगदुपसंहारं करिष्यामि चेदपि इदं निन्दितमिति न केऽपि वक्ष्यन्तीति भावः । वक्ष्यते हि-"यदि रामः समुद्रान्तां मेदिनीं परिवर्तयेत् । अस्या हेतोर्विशालाक्ष्या युक्तमित्येव मे मतिः ॥ " इति सर्वज्ञेन हनुमता । चारुदतीमित्यत्र "छन्दसि" इति सूत्रेण दन्तशब्दस्य दत्रादेशः । "अघ्नान्त-" इति सूत्रस्थचकारेण वा दत्रादेशः । सीताम् अयोनिजतया मत्तोऽपि अतिशायिताम् । मैथिलीं वीरश्रेष्ठजनकचक्रवर्तिपुत्रीत्वेन मत्सहशीम् । सदेवेत्यादि । सर्वलोकस्य सम्भूतमरणमेव करिष्यामीति भावः । परिवर्तयामि नाशयामि अन्यथाकरिष्यामीति वा । अस्मिन् सर्गे साधपञ्चसप्ततिश्लोकाः ।  
+पुरेति । परिवर्तयामि नाशयामि ।
+
+मेकान्वयम् । निष्पीडेन च हढमुष्टिबलेन गृहीत्वा ।  
+इति श्रीगो० श्रीरा०रत्नमे० आरण्यकाण्डव्याख्याने चतुःषष्टितमः सर्गः ।  
+इति श्रीमहे० श्रीरामा० आरण्यकाण्ड०चतुषष्टितमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथेत्यादिसार्धश्लोकः । विधिः अदृष्टं जरादयो यथा न प्रतिहन्यन्ते तथाहं न  
+निवार्यः । अन्ये यथाशब्दाः पादपूरणार्थाः । यद्वा बहुवचनमविवक्षितम् ।  
+प्रतिहन्यत इति प्रत्येकमन्वयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4092,6 +5966,18 @@ sarva vinaashaaya kaalo asau na ati vartate | mahaa bhaarata - dk
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Yea, as before, my love behold 
+Fair with bright teeth and perfect mould,
+
+This world shall feel a deadly blow 
+Destroyed with ruthless overthrow,
+
+And serpent lords and Gods of air, 
+Gandharvas, men, the doom shall share.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4157,6 +6043,48 @@ whatnot... [3-64-77]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “If today they do not restore to me the blameless Maithilī Sītā of lovely teeth, just as she was before (_pureva me cārudatīm aninditāṃ diśanti sītāṃ yadi nādya maithilīm_), I shall overturn the entire universe together with its mountains, gods, _gandharvas_, men, and serpents (_sadeva-gandharva-manuṣya-pannagaṃ jagat saśailaṃ parivartayāmy aham_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एकस्यापराध इति कथं ज्ञायते तत्राह- नन्विति । ननु जानाम्येक एवापराद्ध इति कुतस्त-
+
+वाम् । अत्र न दास्यन्तीति पौनरुक्त्यं क्रोधातिशयान्न दोषाय ।  
+७२ ॥ निष्पीड्य दृढमुष्टिबन्धेन गृहीत्वा ।  
+७४ ॥ यथा जरादयोऽनिवार्यास्तथाहमस्मात्कर्मणः केनापि वारयितुमशक्यः । विधिर्दैवम् । ऽविधिर्विधाने दैवेऽपिऽ इति कोशः ।  
+७५ ॥ पुरे वेति । अत्र पुरेत्यावर्तते । पुरेव पूर्वरूपसदृशरूपवर्ती पुरा न दिशन्ति । न दास्यन्तीत्यर्थः । परिवर्तयामि नाशयामि । नन्वेवंविधः क्रोधः कथमस्य किमर्थं चेति चेच्छृणु । मनुष्यदेहधारणेन तद्व्यवहारनटनमेवैतत् । किंच । ईदृशदुःखकालेऽस्य क्रोधाभावे रावणो मनुष्यबुद्धिं कुर्यात् । तथा च तद्वधो शक्यः स्यादित्येतदर्थं च सः । मृत्युं मरणधर्मेण योजयामि इत्यादि वचोऽपि रावणवचोवदेव । आरोपितक्रोधमूलकत्वात् । अतएव शरैर्विधमिष्यामीत्युक्तिः । लक्ष्मणस्तु तत्त्वज्ञोऽपि तद्द्वेवातत्त्वज्ञ इव तन्मायामोहितो वा प्रलयकालिकरौद्रशक्त्यावेशं संभाव्यानुनयति स्म । किंचास्य क्रोधस्यारोपितत्वाभावेऽथ सीताया अलाभे सर्वजगत्परिवर्तनं प्रतिज्ञाय कथं लक्ष्मणप्रार्थनयापि तामन्यथयेत् । अन्यथा कैकेय्यग्रे कृतां वनवासप्रतिज्ञां कथं कौसल्यावचसा न त्यक्तवान् । तस्मात्सा यथार्था, इयं तु आरोपितेत्येव सारम् । अनेन व्यवहारेण क्रोधादिकाले कृताया अयुक्ताया अपि प्रतिज्ञाया अपालनेऽत्यन्तदोषाभाव इत्यपि सूचितम् ।  
+७६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽरण्यकाण्डे चतुःषष्टितमः सर्गः ।  
+६४ ॥ अभवे नाशे । युक्तमुद्युक्तम् । सांवर्तकं प्रलयकालिकम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमदारण्यकाण्डे  
+चतुःषष्टितमः सर्गः ॥ ६४ ॥
+
+पुरेव मे चारुदतीं मायामृगं प्रति गमनात् पूर्वं कान्तं मां प्रति इमं मृगं  
+गृहीत्वा मह्यं देहीति हर्षेण यत् स्मितं कृतवती तेन सहैव न दास्यन्ति चेत्  
+अनिन्दितां तामलब्ध्वा जगदुपसंहारं करिष्यामि चेदपि इदं निन्दितमिति न के  
+ऽपि वक्ष्यन्तीति भावः । वक्ष्यते हि "यदि रामः समुद्रान्तां मेदिनीं  
+परिवर्तयेत् । अस्या हेतोर्विशालाक्ष्या युक्तमित्येव मे मतिः ॥ " इति  
+सर्वज्ञेन हनुमता। चारुदतीमित्यत्र "छन्दसि" इति सूत्रेण दन्तशब्दस्य  
+दत्रादेशः। "अग्रान्त" इति सूत्रस्थचकारेण वा दत्रादेशः। सीताम् अयोनिजतया  
+मत्तोप्यतिशयिताम्। मैथिलीं वीरश्रेष्ठजनकचक्रवर्तिपुत्रीत्वेन मत्सदृशीम्।  
+सदेवेत्यादि। सर्वलोकस्य सम्भूतमरणमेव करिष्यामीति भावः। परिवर्तयामि  
+नाशयामि अन्यथाकरिष्यामीति वा। अस्मिन् सर्गे सार्धपञ्चसप्ततिश्लोकाः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पुरेति । परिवर्तयामि नाशयामि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पुरेति । पुरा इव अरुदतीं क्लेशरहितामित्यर्थः । अनिन्दितां नित्यं  
+निन्दारहितां सीतां यदि न दिशन्ति अपहरणकर्तारो न दास्यन्ति तर्हि  
+देवादिसहितं शैलसहितं जगत् परिवर्तयामि । एतेन राक्षसभिया  
+देवादिभिस्तत्साहाय्यं न कार्यमिति ध्वनितम्
 </details>
 </details>
 

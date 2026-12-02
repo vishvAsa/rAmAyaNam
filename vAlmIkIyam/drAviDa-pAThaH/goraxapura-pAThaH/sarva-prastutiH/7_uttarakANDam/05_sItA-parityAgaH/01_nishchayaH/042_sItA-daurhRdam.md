@@ -112,6 +112,11 @@ Beautified on every side (_samantād upaśobhitām_) by sandalwood, aloe-wood, a
 
 Adorned with _campaka_, _aśoka_, _punnāga_, _madhūka_, jackfruit (_panasa_), and _asana_ trees, and with _pārijāta_ coral-trees radiant as smokeless fire (_vidhūma-jvalana-prabhaiḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तुङ्गः पुंनाग-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -177,6 +182,13 @@ _________________
 
 Graced with _priyaṅgu_, _kadamba_, and _vakula_ trees as well, and beautified with rose-apple (_jambū_), pomegranate (_dāḍima_), and _kovidāra_ orchid-trees;
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नीपः कदम्बः । अर्जुनः ककुभः । नागो नागकेसरः ।
+
+कदम्बो धूलीकदम्बः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -210,6 +222,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —All perpetually lovely with blossoms (_sarvadā kusumai ramyaiḥ_), charming and laden with fruit (_phalavadbhir manoramaiḥ_), endowed with celestial fragrance and savor (_divya-gandha-rasopetaiḥ_), and crowned with tender sprouts and young leaves (_taruṇāṅkura-pallavaiḥ_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वदा कुसुमैर्नित्यं कुसुमयुक्तैः । दिव्यगन्धरसोपेतैर्दिव्यगन्धरसपुष्पफलयुतैः ।
 </details>
 </details>
 
@@ -250,6 +267,11 @@ Tended by divine artisans and alive with koels, drongos, and jewel-bright trees 
 
 —And likewise with celestial trees arranged by divine artisans (_tarubhir divyaiḥ śilpibhiḥ parikalpitaiḥ_), rich in lovely foliage and blossoms (_cāru-pallava-puṣpāḍhyaiḥ_) and thronging with intoxicated bees (_matta-bhramara-saṅkulaiḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिव्यैः शिल्पिभिर्वृक्षारोपणादिशिल्पवद्भिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -280,6 +302,11 @@ Tended by divine artisans and alive with koels, drongos, and jewel-bright trees 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Adorned by hundreds (_śobhitāṃ śataśaḥ_) with koels, _bhṛṅgarāja_ drongos, and birds of varied plumage (_nānāvarṇaiś ca pakṣibhiḥ_), and made picturesque with mango-tree ornaments (_citrāṃ cūtavṛkṣāvataṃsakaiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चूतवृक्षपुष्परजोऽवतंसभूतं येषां तैः पक्षिभिः ।
 </details>
 </details>
 
@@ -450,6 +477,11 @@ _________________
 
 —And adorned with boundary walls of varied designs (_prākārair vividhākāraiḥ_) and smooth stone slabs (_śilātalaiḥ_). And in that very woodland tract (_tatraiva ca vanoddeśe_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परमोपेतामत्यन्तसंयुक्ताम् । संघर्षात्स्पर्धया जातानां जातपुष्पाणाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -480,6 +512,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 He beheld the grove richly carpeted with lawns resembling cat’s-eye gems (_vaiḍūryamaṇi-sannibhaiḥ śādvalaiḥ paramopetām_), with thickets of blossoming trees (_puṣpita-druma-kānanām_); and there, beneath flowering trees that grew in dense, rivalrous profusion (_saṅgharṣa-jātānāṃ vṛkṣāṇām_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रस्तराः पाषाणाः । पुष्पैर्नानावर्णैर्वृक्षेभ्यः पतितैः । शबलाः शबलवर्णाः प्रस्तरास्तारागणैर्नभ इव रेजुः । ब्राह्मं ब्रह्मनिर्मितम् । चैत्ररथं कुबेरस्य ।
 </details>
 </details>
 
@@ -548,6 +585,13 @@ The stone slabs dappled with fallen petals (_prastarāḥ puṣpa-śabalāḥ_) 
 **16:** Entering that flourishing Aśoka grove (_aśokavanikāṃ sphītām_), furnished with many sitting pavilions (_bahvāsana-gṛhopetām_) and encircled by vine-bowers (_latāgṛha-samāvṛtām_), the delight of the Raghus
 
 **17:** Seated himself (_sanniṣasāda ha_) upon a handsome couch (_āsane ca śubhākāre_) adorned with heaps of blossoms (_puṣpa-prakara-bhūṣite_) and spread over with a mat of _kuśa_ grass (_kuśāstaraṇa-saṃstīrṇe_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संनिवेशनं समीचीनसंस्थानोपेतम् । बह्वासनगृहोपेतां बहुनामवस्थानोचितगृहयुतां लतासनसमावृतां लतानामासनं परिक्षेपो येषु तैर्लतासनैर्लतागृहैः समावृतामुपेताम् ।
+
+कुशास्तरणं नामोपर्यास्तरणम् । मैरेयकं मधु मैरेयकसंज्ञकं मधु मद्यम् । ऽमैरेयमाधवो धात्री धातकी गुडवारिभिःऽ इति वैजयन्ती ।
 </details>
 </details>
 
@@ -650,6 +694,11 @@ Attendants swiftly brought (_kiṅkarās tūrṇam āharan_) well-dressed meats 
 
 And lovely young women (_bālāś ca rūpavatyaś ca striyaḥ_), skilled in dance and song (_nṛtyagīta-viśāradāḥ_) and exhilarated under the sway of drink (_pānavaśānugāḥ_), danced before the king (_upānṛtyaṃś ca rājānam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राजानमुपानृत्यन्राजसमीपेऽनृत्यन् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -684,6 +733,11 @@ _________________
 
 Those heart-enchanting maidens (_manobhirāmā rāmās tāḥ_) the righteous-souled Rāma, foremost of those who bring delight (_rāmo ramayatāṃ varaḥ_), ever splendidly adorned (_parama-bhūṣitaḥ_), delighted continually (_ramayām āsa nityam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दक्षिणाः कुशलाः । पानवशं गताः पानजमदवशं गताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -714,6 +768,11 @@ Those heart-enchanting maidens (_manobhirāmā rāmās tāḥ_) the righteous-so
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seated together with that Sītā (_sa tayā sītayā sārdham āsīnaḥ_), he shone resplendent (_virarāja ha_), like Vasiṣṭha glowing in spiritual radiance seated beside Arundhatī (_arundhatyā sahāsīno vasiṣṭha iva tejasā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रमयामास तोषयामास ।
 </details>
 </details>
 
@@ -881,6 +940,14 @@ And Sītā too, having performed the morning rites to the gods (_devakāryāṇi
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And then approached Rāma (_abhyagacchat tato rāmam_), arrayed in varied ornaments and fine robes (_vicitrābharaṇāmbarā_), even as Śacī approaches thousand-eyed Indra seated in heaven (_triviṣṭape sahasrākṣam upaviṣṭaṃ yathā śacī_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विशेषः । कालेयकं रक्तचन्दनम् ।  
+९ ॥ माल्यानि पुष्पगुच्छाः ।  
+१० ॥ स्फाटिकेति । स्फटिकरत्ननिबद्धान्तरे मध्ये कुट्टिमा बद्धभूमिया̍सु ताः ।  
+ऽसीताराघवयोश्चिरम्ऽ इत्यनन्तरम्
 </details>
 </details>
 

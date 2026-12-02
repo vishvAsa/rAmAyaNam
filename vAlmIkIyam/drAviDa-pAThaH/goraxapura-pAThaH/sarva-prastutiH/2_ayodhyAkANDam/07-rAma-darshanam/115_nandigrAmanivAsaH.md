@@ -43,6 +43,15 @@ Having settled his mothers in Ayodhyā, the grief-stricken Bharata asks his prec
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then when the pious chief had seen 
+Lodged in her home each widowed queen,
+
+Still with his burning grief oppressed 
+His holy guides he thus addressed:
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततो निक्षिप्य मातॄस्ता अयोध्यायां दृढव्रतः ।  
@@ -86,6 +95,24 @@ stricken with grief, spoke to Vasishta and the elders (as follows)
 
 Then, having settled his mothers in Ayodhyā, that prince of firm vow (_tato nikṣipya mātṝḥ sa ayodhyāyāṃ dṛḍha-vrataḥ_), Bharata, tormented by grief, spoke these words to his preceptors (_bharataḥ śoka-santapto gurūn idam athābravīt_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अत्रायोध्यायाम् । तेन सहागमनकारितं राघवं विना दुःखम् । पितृभ्रातृवियोगजं दुःख-
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भरतकर्तृकगृहप्रवेशानन्तरकालिकं वृत्तान्तमाह-- तत इत्यादिभिः । ततः  
+गृहप्रवेशानन्तरं ताः सहगताः मातृ़ः अयोध्यायां निक्षिप्य संस्थाप्य  
+दृढव्रतः अनिवार्यसङ्कल्पः शोकसन्तप्तो भरतः गुरून् वशिष्ठप्रभृतीन्  
+अथाब्रवीत् समङ्गलमुच्चारयामास
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ भरतस्य तत्रैव मातृस्थापनानन्तरं नन्दिग्रामे राज्यपरिपालनम्। ततो निक्षिप्येत्यादि ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -95,6 +122,15 @@ Then, having settled his mothers in Ayodhyā, that prince of firm vow (_tato nik
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'I go to Nandigrám: adieu, 
+This day, my lords to all of you:
+
+I go, my load of grief to bear, 
+Reft of the son of Raghu, there.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -139,6 +175,43 @@ able to endure all this woe, occasioned by Rama's absence."
 
 “I shall go to Nandigrāma; I take leave of you all today (_nandigrāmaṃ gamiṣyāmi sarvān āmantraye &#x27;dya vaḥ_). There I shall endure all this grief without Rāghava (_tatra duḥkham idaṃ sarvaṃ sahiṣye rāghavaṃ vinā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शरावैः संवृताम् । हतशौण्डां हतमद्यपाम् ।  
+१४ ॥ वृक्णभूमितलां भिन्नचत्वराम् । भिन्नपात्रैर्युक्ताम् । भग्नां भग्नस्तम्भाम् । उपयुक्तोदकां समाप्तोदकाम् ।  
+१५ ॥ विपुलां विशालाम् । विततां धनुष्याताताम् । युक्तपाशां धनुष्कोट्योर्ज्याबन्धनार्थपाशयुताम् । तरस्विनां बाणैर्विनिकृतां छिन्नाम् । आयुधाद्धनुषः पतिताम् ।  
+१६ ॥ सहसा बलात्कारेण वाहितां प्रधाविताम् । प्रतिसैन्येन निहतामत एव पातिताम् ।  
+१८ ॥ यथापुरं यथापूर्वं न निशाम्यते खलु । अत्र किं कुर्म इति योजना ।  
+१९ ॥ मदकरो गन्धो मदगन्धः । मूर्च्छितो व्याप्तः ।  
+२३ ॥ मम भ्रात्रा । सहेति शेषः ।  
+२४ ॥ अर्जुनी शारदी शुक्लपक्षसंबन्धिनी वा । सास्रारा वेगवद्वृष्टिधारासहिता । महोत्सव इव ग्रीष्मेऽम्बुद इव च ।  
+२५ ॥ उन्नतगामिभिः संतोषादुद्धतगामिभिः ।  
+२८ ॥ सुरैरूत्कृष्टं कृतशोकमभास्करं दिनमिव । एवं हि श्रूयते—पुरा देवासुरे युद्धेऽसुरैर्देवाः पराजिताः । राहुणा च भानुः पातितः । तदा दिवारात्रिविभागरहिते काले स्वस्वलोकाङ्कङ्गश्लोकं गतैर्देवैः प्रार्थितस्य ब्रह्मणो नियोगादत्रिः सप्तरात्रं सूर्याधिपत्यं चकारेति तीर्थः । देवैरूत्कृष्टं भास्करहीनं दिनम् । कविकल्पितमत्रोपमानमिति कतकः । विभक्तं विगतसंस्कारम् । भक्तं सेवितं संस्कृतं तद्भिन्नमिति यावत् ।  
+२९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽयोध्याकाण्डे चतुर्दशोत्तरशततमः सर्गः ।  
+११४ ॥ तत इति ।  
+तदेवाह—गतश्चेति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नन्दिग्राममिति । राघवं विना दुःखं राघवं विना प्राप्तं दुःखम् । रामविश्लेषजनितदुःखमिति यावत् । सुभृशं श्लाघनीयं चेति पाठः । सदृशं श्लाघनीयमिति पाठे कुलस्य सदृशमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- नन्दिग्राममिति । अहं नन्दिग्रामं गमिष्यामि अत्र अस्मिन्  
+विषये वो युष्मान् आमन्त्रये प्रार्थयामि, तद्गमनाय भवदाज्ञां  
+वाञ्छामीत्यर्थः । गमने प्रयोजनमाह-- तत्र नन्दिग्रामे राघवं रामं विना गतो  
+ऽहमिदमनुभूयमानं सर्वं दुःखं सहिष्ये
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अत्रअयोध्यायाम्। सर्वमिदं दुःखमिति। पितृवियोगरामवियोगादिजदुःखमित्यर्थः ॥ २ ॥
+
+राघवं विनारामवियोगेन यद्दुःखं तत् सहिष्य इत्यर्थः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -148,6 +221,19 @@ able to endure all this woe, occasioned by Rama's absence."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The king my sire, alas, is dead. And Ráma to the forest fled;
+
+There will I wait till he, restored, 
+Shall rule the realm, its lightful lord.'
+
+They heard the high-souled prince's speech, 
+And thus with ready answer each
+
+Of those great lords their chief addressed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -195,6 +281,18 @@ for Rama to return to the kingdom; since verily he alone is the celebrated Lord 
 
 For the king has gone to heaven, and my revered elder brother abides in the forest (_gataś ca hi divaṃ rājā vana-sthaś ca gurur mama_); I await Rāma for the kingdom, for he of great renown is alone the king (_rāmaṃ pratīkṣe rājyāya sa hi rājā mahā-yaśāḥ_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दुःखहेतुं वदन्नाह-- गत इति । राजा दिवं ब्रह्मादिस्तुतं साकेतं गतः, गुरुः  
+ममातीव पूज्यः स रामः वनस्थो ऽस्तीति शेषः, अतः राज्याय राज्यं प्राप्तुं  
+रामं प्रतीक्षे यतः महायशाः स राम एव राजा
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तदेव प्रकाश्यतेगतश्चेत्यादि ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -204,6 +302,12 @@ For the king has gone to heaven, and my revered elder brother abides in the fore
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With saint Vas'ishtha and the rest: 
+'Good are the words which thou hast said,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -248,6 +352,12 @@ and all the ministers spoke as follows:
 
 Hearing this auspicious speech of the high-souled Bharata (_etac chrutvā śubhaṃ vākyaṃ bharatasya mahātmanaḥ_), all the ministers and the family priest Vasiṣṭha spoke (_abruvan mantriṇaḥ sarve vasiṣṭhaś ca purohitaḥ_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतदिति । महात्मनो भरतस्य एतच्छुभं वाक्यं श्रुत्वा सर्वे मन्त्रिणः  
+पुरोहितो वसिष्ठश्च अब्रुवन्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -257,6 +367,12 @@ Hearing this auspicious speech of the high-souled Bharata (_etac chrutvā śubha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+By brotherly affection led, 
+Like thine own self, a faithful friend,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -301,6 +417,30 @@ very much appreciable. It is worthy of you alone."
 
 “Exceedingly praiseworthy is the word that you have spoken out of fraternal affection, O Bharata (_subhṛśaṃ ślāghanīyaṃ ca yad uktaṃ bharata tvayā vacanaṃ bhrātṛ-vātsalyāt_); that is worthy of you alone (_anurūpaṃ tavaiva tat_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- सुभृशमिति । हे भरत भ्रातृवात्सल्यात् यत् त्वयोक्तं तत्  
+इदं तवैव अनुरूपमतः सुभृशमत्यन्तं श्लाघनीयम् । एतेनेदं गमनमस्माकमनुमतमिति  
+सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+१सुभृशे श्लाघनीयं च यदुक्तं, भरत त्वया।
+
+वचनं भ्रातृवात्सल्यात् अनुरूपं तवैव तत् ॥ ५ ॥
+
+नित्यं ते बन्धुलुब्धस्य तिष्ठतो भ्रातृसौहृदे।
+
+मार्गमार्यं प्रपन्नस्य नानुमन्येत कः पुमान् ॥ ६ ॥
+
+बन्धुलुब्धस्येति। बन्धुजनपरिपालनाधिकस्पृहावत् इत्यर्थः। नानुमन्येतेति। त्वद्वचनमिति शेषः ॥ ६ ॥
+
+सदृशमिति पाठे कुलस्य सदृशमित्यर्थःगो।
+
+१सदृशंङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -310,6 +450,14 @@ very much appreciable. It is worthy of you alone."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+True to thy brother to the end: 
+A heart like thine must all approve,
+
+Which naught from virtue's path can move,'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -355,6 +503,25 @@ elders?"
 
 What man would not approve the words of you who are ever devoted to your kinsmen (_nityaṃ te bandhu-lubdhasya nānumanyeta kaḥ pumān_), who abide steadfastly in affection for your brother, and who have betaken yourself to the path of the noble (_tiṣṭhato bhrātṛ-sauhṛde ārya-mārgaṃ prapannasya_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बन्धुलुब्धस्य बन्धुजनपरिपालनेऽधिकस्पृहावतः । आर्यं श्रेष्ठम् । नानुमन्येत । त्वद्वचनमिति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नित्यमिति । आर्यं श्रेष्ठं नानुमन्येत, तव वचनमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्वानुमतौ हेतुं वदन्नाह-- नित्यमिति । बन्धुलुब्धस्य  
+बन्धुप्राप्तिविषयकातीच्छावतः अत एव भ्रातृसौहृदे भ्रातृसौहार्दसम्पादने  
+तिष्ठतः अत एव आर्यमत्युत्तमं मार्गं पन्थानं प्रपन्नस्य प्राप्तस्य ते तव  
+आर्यं मार्गं कः पुमान् नानुमन्येत सर्वो ऽपि अनुमन्येतेत्यर्थः,  
+मार्गमित्युभयान्वयि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -372,6 +539,15 @@ Gladdened by the ministers’ approval, Bharata bows to all his mothers and moun
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Soon as the words he loved to hear 
+Fell upon Bharat's joyful ear,
+
+Thus to the charioteer he spoke: 
+'My car witn speed, Sumantra, yoke.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -416,6 +592,24 @@ Bharata said to his charioteer, "Let my chariot be made ready!"
 
 Hearing the welcome speech of the ministers that accorded with his own heart’s wish (_mantriṇāṃ vacanaṃ śrutvā yathābhilaṣitaṃ priyam_), he spoke these words to his charioteer: “Let my chariot be yoked!” (_abravīt sārathiṃ vākyaṃ ratho me yujyatām iti_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथाभिलषितं स्वाभिलषितमनतिक्रम्य प्रवृत्तम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मन्त्रिणामिति । यथाभिलषितमभिलषितमनतिक्रम्य प्रियं मन्त्रिणां वचनं  
+श्रुत्वा मे रथो युज्यतामिति वाक्यं सारथिमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यथाऽभिलषितंस्वाभिलषितमनतिक्रम्य प्रवृत्तम् ॥ ७ ॥
+
+यथाऽभिलषितं, अत एव प्रियम् अत एव प्रहृष्टवदनः (अनन्तरश्लोके)।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -425,6 +619,12 @@ Hearing the welcome speech of the ministers that accorded with his own heart’s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Tnen Bharat with delighted mien 
+Obeisance paid to every queen,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -469,6 +669,12 @@ mothers, entered his chariot along with Shatrughna.
 
 Having reverently saluted all his mothers with a gladdened countenance (_prahṛṣṭa-vadanaḥ sarvā mātṝḥ samabhivādya saḥ_), the glorious prince mounted his chariot accompanied by Śatrughna (_āruroha rathaṃ śrīmān śatrughnena samanvitaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रहृष्टेति । प्रहृष्टवदनो भरतः मातृ़ः समभिभाष्य समभिभाषणपूर्वकाज्ञां  
+गृहीत्वा रथमारुरोह
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -478,6 +684,15 @@ Having reverently saluted all his mothers with a gladdened countenance (_prahṛ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And with S'atrughna by his side 
+Mounting the car away he hied.
+
+With lords, and priests in long array 
+Tne brothers hastened on their way.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -521,6 +736,35 @@ rejoiced, set out, accompanied by ministers and family-priests.
 
 Mounting the chariot swiftly, both Śatrughna and Bharata (_āruhya ca rathaṃ śīghraṃ śatrughna-bharatāv ubhau_), supremely pleased, set forth surrounded by the ministers and family priests (_yayatuḥ parama-prītau vṛtau mantri-purohitaiḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आरुह्येति । क्षिप्रं शीघ्रं रथमारुह्य मन्त्रिपुरोहितैर्वृतौ उभौ  
+शत्रुघ्नभरतौ ययतुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आरुह्य तु रथं ३क्षिप्रं शत्रुघ्नभरतावुभौ।
+
+ययतुः परमप्रीतौ वृतौ मन्त्रिपुरोहितैः ॥ ९ ॥
+
+अग्रतो गुरवः सर्वे वसिष्ठप्रमुखाः द्विजाः।
+
+प्रययुः प्राङ्मुखाः सर्वे ४नन्दिग्रामो यतो भवेत् ॥ १० ॥
+
+नन्दिग्रामो यतो भवेदिति। येन मार्गेण प्राप्तो भवेत् तेन प्रययुरित्यर्थः ॥ १० ॥
+
+१मनसःङ।
+
+२शीघ्रंङ।
+
+३शीघ्रं, दीप्तंङ।
+
+प्राङ्मुखगमने उद्देशमाहनन्दिग्रामो यतो भवेदिति।
+
+४नन्दिग्रामं समन्ततःङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -530,6 +774,15 @@ Mounting the chariot swiftly, both Śatrughna and Bharata (_āruhya ca rathaṃ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And the great pomp the Bráhmans led 
+With Saint Vas'ishtha at their head.
+
+Then every face was eastward bent 
+As on to Nundigrám they went.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -577,6 +830,27 @@ forefront, proceeded eastward, in which direction Nandigrama village was situate
 
 In front, the preceptors and all the twice-born Brāhmaṇas headed by Vasiṣṭha (_agrato guravas tatra vasiṣṭha-pramukhā dvijāḥ_) proceeded facing eastward toward where Nandigrāma lay (_prayayuḥ prāṅ-mukhāḥ sarve nandigrāmo yato &#x27;bhavat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नन्दिग्रामो यतो भवेद्येन मार्गेण स प्राप्तो भवेत्तेन ययुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अग्रतो गुरवस्तत्र वसिष्ठप्रमुखा द्विजाः ।
+
+अग्रतो गुरवस्तत्र नन्दिग्रामो यतो  
+ऽभवत् इति पाठः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गमनप्रकारमाह-- अग्रत इति । वसिष्ठप्रमुखा गुरवः सर्वे द्विजाश्च  
+प्राङ्मुखाः सन्तः यतः येन मार्गेण सर्वे नन्दिग्रामः सर्वेषां कामानाम्  
+प्राप्तिर्यस्मात् स एव नन्दिग्रामः भवेत् प्राप्नुयादित्यर्थः, तेन  
+प्रययुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -586,6 +860,15 @@ In front, the preceptors and all the twice-born Brāhmaṇas headed by Vasiṣ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Behind the army followed, all 
+Unsummoned by their leader's call,
+
+And steeds and elephants and men 
+Streamed forth with every citizen.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -629,6 +912,23 @@ marched unbidden. The residents of the city also followed suit.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 When Bharata set forth, that army thronged with elephants, horses, and chariots marched along unsummoned (_balaṃ ca tad anāhūtaṃ gajāśva-ratha-saṅkulam prayayau bharate yāte_), and so did all the citizens of the capital (_sarve ca pura-vāsinaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदनाहूतं भरतेनाकृताह्वानमपि ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बलमिति । अनाहूतमपि गजादिसङ्कुलं बलं सैन्यं प्रययौ पुरवासिनश्च प्रययुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तदनाहूतमिति। तेन भरतेनाकृताह्वानमपि स्नेहवशादिति शेषः ॥ ११ ॥
+
+१तद्बलं च यथाभूतङ।
 </details>
 </details>
 
@@ -686,6 +986,11 @@ Rama on his head, set out for Nandigrama.
 
 Standing in his chariot, that righteous-souled Bharata, devoted to his brother (_ratha-sthaḥ sa hi dharmātmā bharato bhrātṛ-vatsalaḥ_), went swiftly to Nandigrāma, having placed the two sandals upon his head (_nandigrāmaṃ yayau tūrṇaṃ śirasy ādhāya pāduke_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रथस्थ इति । शिरसि पादुके आदाय रथस्थो भरतस्तूर्णं ययौ
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -703,6 +1008,18 @@ Entering Nandigrāma and alighting from his chariot, Bharata proclaims to his pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As Bharat in his chariot rode 
+His heart with love fraternal glowed,
+
+And with the sandals on his head 
+To Nundigrám he quickly sped.
+
+Within the town he swiftly pressed, 
+Alighted, and his guides addressed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -747,6 +1064,39 @@ and spoke to his preceptors as follows:
 
 Then, having swiftly entered Nandigrāma, that Bharata (_tatas tu bharataḥ kṣipraṃ nandigrāmaṃ praviśya saḥ_) alighted quickly from his chariot and spoke these words to his preceptors (_avatīrya rathāt tūrṇaṃ gurūn idam uvāca ha_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नन्दिग्रामं ययौ तूर्णं शिरस्याधाय पादुके  
+इत्यतःपरं ततस्तु भरतः क्षिप्रं नन्दिग्रामं प्रविश्य सः । अवतीर्य  
+रथात्तूर्णं गुरूनिदमुवाचहेति श्लोकः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भरत इति । स भरतः क्षिप्रं नन्दिग्रामं प्रविश्य रथादवतीर्य गुरूनिदमभाषत
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+भरतस्तु ततः क्षिप्रं नन्दिग्रामं प्रविश्य सः।
+
+अवतीर्य रथात्तूर्णं गुरूनिदमभाषत ॥ १३ ॥
+
+एतद्राज्यं मम भ्रात्रा दत्तं सन्न्यास १वत् स्वयम्।
+
+योगक्षेमवहे २चेमे पादुके हेमभूषिते ॥ १४ ॥
+
+एतदिति। एतदयोध्याराज्यं मम भ्रात्रा स्वयंसाक्षात् सन्न्यासवत्समीचीननिक्षेपवत् मयि दत्तंस्थापितम्।
+
+कालान्तरे ग्रहणाय स्वविस्रम्भास्पदपुरुषे रक्षणार्थं स्थापितस्तु निक्षेपः। एवं निक्षेपभूतस्य रामराज्यस्य रक्षणमप्यचिन्त्यवैभवभगवत्पादुकाधीनमित्याहयोगेत्यादि। पादुके एव योगक्षेमवहे चेत्युवाचिति पूर्वेणान्वयः ॥ १४ ॥
+
+१मुत्तमम्च।
+
+निक्षेपवत् दत्तस्य राज्यस्य रक्षणादिस्वातन्त्र्यमपि नास्तीति दर्शयतियोगक्षेमवहे चेतिगो।
+
+२तस्यङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -756,6 +1106,21 @@ Then, having swiftly entered Nandigrāma, that Bharata (_tatas tu bharataḥ k�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'To me in trust my brother's hand 
+Consigned the lordship of the land,
+
+When he these gold-wrought sandals gave 
+As emblems to protect and save.'
+
+Then Bharat bowed, and from his head 
+The sacred pledge deposited,
+
+And thus to all the people cried 
+Who ringed him round on every side:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -801,6 +1166,31 @@ embellished with gold diffuse gain and security to the people."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “This kingdom was given to me by my brother himself like a sacred deposit in trust (_etad rājyaṃ mama bhrātrā dattaṃ sannyāsavat svayam_), and these two gold-adorned sandals are the bearers of its acquisition and preservation of welfare (_yoga-kṣema-vahe ceme pāduke hema-bhūṣite_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतदयोध्याराज्यम् । मम भ्रात्रा संन्यासवत्समीचीनवस्तुनिक्षेपवन्मयि दत्तं स्थापितम् । कालान्तरे ग्रहणाय विश्वस्तपुरुषे रक्षणार्थं वस्तुस्थापनं न्यासो निक्षेप इति च । न्यासस्यापि राज्यस्य रक्षणं भगवत्पादुकाधीनमेव । न मदधीनमित्याह—योगेत्यादि । इत्युवाचेति पूर्वेणान्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मातृवरव्याजेन पित्रा दत्तं राज्यं भरतः करोतीति जनवादो माभूदिति धिया  
+वदति--एतदित्यादिना । संन्यासवत् सम्यक्निक्षिप्तद्रव्यमिव अनेनान्यूनतया  
+प्रत्यर्पणीयत्वं ध्वन्यते । निक्षेपवद्दत्तस्य राज्यस्य  
+रक्षणादिस्वातन्त्र्यमपि स्वस्य नास्तीति दर्शयति योगक्षेमवहे चेति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मातृवरव्याजेन पित्रा दत्तं राज्यं भरतः करोतीति जनापवादो माभूदित्याहएतदिति । संन्यासवत् सम्पङ्निक्षिप्तद्रव्यमिव । अनेन अनृणतया प्रत्यर्पणीयत्वं ध्वन्यते । निक्षिप्तवद्दत्तस्य राज्यस्य रक्षणादिस्वातन्त्र्यमपि स्वस्य नास्तीति दर्शयति योगक्षेमवहे चेति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्भाषणप्रकारमाह-- एतदिति । यत् एतत् उत्तमं राज्यं संन्यासं यथा  
+स्यात्तथा भ्रात्रा दत्तं तस्य राज्यस्य योगक्षेमवहे हेमभूषिते इमे पादुके  
+एव
 </details>
 </details>
 
@@ -848,6 +1238,29 @@ anguish, spoke to the entire body of his ministers as follows:
 
 Having reverently placed upon his head the two sandals that were that sacred trust (_bharataḥ śirasā kṛtvā sannyāsaṃ pāduke tataḥ_), Bharata, tormented by grief, addressed the entire assembly of his subjects (_abravīd duḥkha-santaptaḥ sarvaṃ prakṛti-maṇḍalam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पादुके संन्यासं पादुकात्मकं सद्बस्तुन्सासम् । ‘वेदाः प्रमाणम्’ इतिवत्साधु । शिरसा कृत्वा । प्रणम्येति यावत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भरत इति । संन्यासं पादुके स्वप्रतिनिधित्वेन न्यस्ते पादुके
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भरत इति । पादुके उद्दिश्य संन्यासं राज्यसमर्पणं शिरसा  
+प्रणतमूर्ध्नोपलक्षितो भरतः कृत्वा सर्वं प्रकृतिमण्डलं प्रजासमूहमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+भरत इत्यादि। स भरतः पादुके न्यासं, वेदाः प्रमाणमितिवत्, पादुकात्मकन्यासं शिरसा कृत्वा अङ्गीकृत्य, प्रणम्येति यावत् ॥ १५ ॥
+
+१सन्न्यासंङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -857,6 +1270,21 @@ Having reverently placed upon his head the two sandals that were that sacred tru
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Haste, for these sandals quickly bring 
+The canopy that shades the king.
+
+Pay ye to them all reverence meet 
+As to my elder brother's feet,
+
+For they will right and law maintain 
+Until King Ráma come again.
+
+My brother with a loving mind 
+These sandals to my charge consigned:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -902,6 +1330,33 @@ brother here, a piety has been established in the kingdom."
 
 “Hold the royal umbrella swiftly over them, for these two are revered as the very feet of the noble one (_chatraṃ dhārayata kṣipram ārya-pādāv imau matau_)! By these two sandals of my revered elder brother, Dharma stands firm in the kingdom (_ābhyāṃ rājye sthito dharmaḥ pādukābhyāṃ guror mama_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इमौ पादुकारूपार्यार्यपादाविति । पादशब्दः पूजावाची । विधेयाभिप्रायेण चेमाविति पुंलिङ्गनिर्देशः । ‘शैल्यं हि यत्सा प्रकृतिर्जलस्य’ इति । तत्परमपूज्यरामभावनाविषये इमे पादुके इत्यर्थः । राज्येऽपेक्षितो मम गुरोधर्मव्यवहारोऽनयोरेव स्थितः, अत आभ्यां पादुकाभ्यां छत्रं धारयत । एतस्संनिधानादेव तत्तद्व्यवहारे धर्मव्यवहारांशज्ञानं ममेति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+छत्त्रमित्येतच्चामरादीनामुपलक्षणम् । अत एव धारयतेति बहुवचनम् ।  
+आर्यपादाभेदभावनया पादुकयोरिमाविति पुल्ँलिङ्गनिर्देशः । पादुकाभ्यामिति  
+हेतौ तृतीया
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- छत्रमिति । यतः इमौ पादुकारूपपदार्थौ आर्यपादावभिमतौ  
+रामपादत्वेन स्वीकृतौ अतः छत्रं तदुपलक्षितचामरादि च धारयत पादुकयोरुपरीति  
+शेषः, तत्र हेतुः आभ्यां मम गुरोः रामस्य पादुकाभ्यामेव राज्ये धर्मः  
+स्थितः स्थापितः अन्तर्भावितणिजर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इमौ आर्यपादाविति। विधेयाभिप्रायेण पादुकावाचिन इदं शब्दस्य पुल्लिङ्गनिर्देशः शैत्यं हि यत् सा प्रकृतिर्जलस्यऽ इतिवत्। पादशब्दः पूज्यवाची। आर्य इति रामः, परमपूज्यरामभावनास्पदभूते इमे पादुके इत्यर्थः। अत एवानयोरेव राज्येऽपेक्षितो धर्मः व्यवहारश्च स्थितःप्रतिष्ठितः। अत आभ्यां पादुकाभ्यां क्षिप्रं छत्रं धारयत ॥ १६ ॥
+
+छत्रमित्येतत् चामरादीनामप्युपलक्षणम्। अत एव धारयतेति बहुवचनम्। पादुकाभ्यामिति हेतौ तृतीयागो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -911,6 +1366,12 @@ brother here, a piety has been established in the kingdom."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I till he come will guard with care 
+The sacred trust for Raghu's heir.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -955,6 +1416,31 @@ There trust as such will be preserved till his return."
 
 For this sacred deposit was entrusted to me by my brother out of affection (_bhrātrā hi mayi sannyāso nikṣiptaḥ sauhṛdād ayam_); I shall guard this trust until the return of Rāghava (_tam imaṃ pālayiṣyāmi rāghavāgamanaṃ prati_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अयं राज्यरूपः संन्यासो निक्षेपो निक्षिप्तः । राघवागमनं प्रति तावत्पर्यन्तम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भ्रात्रेति । सौहृदाद्धेतोः भ्रात्रा मयि निक्षिप्तः संस्थापितः अयं  
+पादुकारूपपदार्थः संन्यासः भ्रातृप्रतिनिधिभूत इत्यर्थः, अतः तमिमं  
+पादुकारूपपदार्थं राघवागमनं प्रति रामागमननिमित्तं
+
+पालयिष्यामि सेविष्ये
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अयमिति। देश इत्यर्थः ॥ १७ ॥
+
+१मम भ्रात्रा हि ङ।
+
+अयंसन्न्यासःपादुकारूपप्रतिनिधिःगो।
+
+२भ्रातुरागमनंङ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -972,6 +1458,15 @@ Bharata longs for the day when he will place the sandals back upon Rāma’s fee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+My watchful task will soon be done, 
+The pledge restored to Raghu's son;
+
+Then shall I see, his wanderings o'er, 
+These sandals on his feet once more.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1010,6 +1505,24 @@ his return, I shall behold those feet of Rama along with these sandals."
 
 “Having swiftly placed them once again with my own hands upon Rāghava’s feet (_kṣipraṃ saṃyojayitvā tu rāghavasya punaḥ svayam_), I shall behold those two feet of Rāma shod with the sandals (_caraṇau tau tu rāmasya drakṣyāmi saha-pādukau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संयोजयित्वा चरणयोः पादुके ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्षिप्रमिति । राघवस्य चरणयोः पादुके इति शेषः "संयोजयित्वा संयोज्य  
+सहपादुकौ मत्संयोजितपादुकासहितौ तौ रामस्य चरणौ पुनर्द्रक्ष्यामि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पुनः संयोजयित्वेति। मयि न्यासीकृतदेशमिति शेषः। पादुकाभ्यामाभ्यां सहितौ सहपादुकौ ॥ १८ ॥
+
+१स्त्वहम्ङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1019,6 +1532,15 @@ his return, I shall behold those feet of Rama along with these sandals."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+My brother I shall meet at last, 
+The burthen from my shoulders cast,
+
+To Ráma's hand the realm restore 
+And serve my elder as before.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1063,6 +1585,45 @@ laying down the burden, I shall then assume the role of a servant of my elder br
 
 Then, reunited with Rāghava and relieved of my burden (_tato nikṣipta-bhāro &#x27;haṃ rāghaveṇa samāgataḥ_), having restored the kingdom to my revered elder brother, I shall betake myself to humble service of my elder (_nivedya gurave rājyaṃ bhajiṣye guru-vṛttitām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समागतो मिलितः । निवेद्य प्रत्यर्प्य । गुरुवर्तितां गुरुचितशुश्रूषाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राघवेण समागतः सङ्गतः । गुरवे राज्यं निवेद्य रामाय राज्यं प्रत्यर्प्य ।  
+ततः गुरुवृत्तितां भजिष्ये पितरीव शुश्रूषां करिष्यामीत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+संन्यासं पादुके स्वप्रतिनिधित्वेन न्यस्तपादुके । छत्रमित्येतच्चामरादीनामुपलक्षणम् । मम गुरोराभ्यां पादुकाभ्यां राज्ये धर्मः स्थित इति सम्बन्धः ॥ २।११५।१५,१६ ॥
+
+भ्रात्रेति । अयं संन्यासः पादुकाप्रतिनिधिः । तं पादुकाप्रतिनिधिं पालयिष्यामि रक्षिष्यामि ॥ २।११५।१७,१८ ॥
+
+राघवेण समागतस्सङ्गतः गुरवे रामाय राज्यं निवेद्य प्रप्त्यर्प्य गुरुवृत्तितां भजिष्ये पितरीव शुश्रूषां करिष्यामीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । राघवेण समागतो ऽहं गुरवे रामाय राज्यं निवेद्य समर्प्य ततः  
+समर्पणात् निक्षिप्तभारः सन् गुरुवर्तितां गुरुसेवां भजिष्ये करिष्यामि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गुरौपितरि कर्तव्या वृत्तिः यस्य स तथा, तस्य भावः, ताम् ॥ १९ ॥
+
+१पादोऽहंङ।
+
+राघवेण समागतःसङ्गतःगो।
+
+गुरवेरामाय राज्यं निवेद्यप्रत्यर्प्यगो।
+
+२गुरुवर्तिताम्च।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1072,6 +1633,15 @@ Then, reunited with Rāghava and relieved of my burden (_tato nikṣipta-bhāro 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When Rama takes again this pair 
+Of sandals kept with pious care,
+
+And here his glorious reign begins, 
+I shall be cleansed from all my sins,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1115,6 +1685,24 @@ as well as the City of Ayodhya to Rama, I shall be washed of all my sins."
 
 And having given back to Rāghava this sacred trust—these two excellent sandals (_rāghavāya ca sannyāsaṃ dattveme vara-pāduke_), this kingdom, and Ayodhyā—I shall be cleansed of all sin (_rājyaṃ cedam ayodhyāṃ ca dhūta-pāpo bhavāmi ca_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+राघवायेति । संन्यासं वरपादुके रामप्रतिनिधिरूपश्रेष्ठपादुके राज्यमयोध्यां च दत्त्वा धूतपापो भवामीति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राघवायेति । संन्यासं न्यासत्वेन मयि संस्थापितं राज्यमयोध्यां च पादुके च  
+राघवाय दत्त्वा धूतपापः निवृत्तवियोगजनितदुःखो ऽहं भवामि भवितास्मि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सन्न्यासंराज्यं, इमे पादुके चायोध्यायां दत्त्वा ॥ २० ॥
+
+१मयोध्यां चङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1124,6 +1712,15 @@ And having given back to Rāghava this sacred trust—these two excellent sandal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When the glad people's voices ring 
+With welcome to the new-made king,
+
+Joy will be mine four-fold as great 
+As if supreme I ruled the state.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1171,6 +1768,11 @@ fame and happiness for me than that having obtained from the kingdom."
 
 When Kakutstha is consecrated and the people are thrilled and joyful (_abhiṣikte tu kākutsthe prahṛṣṭa-mudite jane_), my delight and my renown shall be fourfold greater than from ruling a kingdom (_prītir mama yaśaś caiva bhaved rājyāc catur-guṇam_).”
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+हृष्टे पुलकितगात्रे । मुदिते सञ्जातमानसहर्षे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1180,6 +1782,12 @@ When Kakutstha is consecrated and the people are thrilled and joyful (_abhiṣik
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus humbly spoke in sad lament 
+The chief in fame preëminent:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1242,6 +1850,15 @@ Clad in bark-cloth and matted locks in the guise of an ascetic, Bharata dwells w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Thus, by his reverent lords obeyed, 
+At Nandigrám the kingdom swayed.
+
+With hermit's dress and matted hair 
+He dwelt with all his army there.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स वल्कलजटाधारी मुनिवेषधरः प्रभुः ।  
@@ -1283,6 +1900,16 @@ hero Bharata dwelt in Nandigrama, protected by the army.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Wearing bark-cloth and matted locks, clad in the guise of an ascetic (_sa valkala-jaṭā-dhārī muni-veṣa-dharaḥ_), the heroic lord Bharata dwelt then at Nandigrāma together with his army (_prabhuḥ nandigrāme &#x27;vasad vīraḥ sa-sainyo bharatas tadā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अवसद्धीरो धीमान् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । वल्कलजटाधारी मुनिवेषधरः स भरतः नन्दिग्रामे ऽवसत्
 </details>
 </details>
 
@@ -1346,6 +1973,15 @@ for the return of Rama.
 
 Awaiting the return of Rāma, Bharata—devoted to his brother (_rāmāgamanam ākāṅkṣan bharato bhrātṛ-vatsalaḥ_), obedient to his brother’s word, and fulfilling his vow to the very end (_bhrātur vacana-kārī ca pratijñā-pāragas tathā_)—
 </details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अवसत् धीरःधीमान् ॥ २१ ॥
+
+१वसद्वीरःङ।
+
+२एतदनन्तरंरामागमनमाकाङ्क्षन् भरतो भ्रातृवत्सलः। भ्रातुर्वचनकारी च प्रतिज्ञापारगस्तथा। पादुके त्वभिषिच्याथ नन्दिग्रामेऽवसत्तदाइत्यधिकम्ङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1355,6 +1991,12 @@ Awaiting the return of Rāma, Bharata—devoted to his brother (_rāmāgamanam �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The sandals of his brother's feet 
+Installed upon the royal seat,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1398,6 +2040,23 @@ canopy together with the chowrie to those sandals.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 consecrated the two sandals and dwelt then at Nandigrāma (_pāduke tv abhiṣicyātha nandigrāme &#x27;vasat tadā_); and Bharata reported every royal command to the two sandals (_bharataḥ śāsanaṃ sarvaṃ pādukābhyāṃ nyavedayat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वालव्यजनेन सहितं छत्रम् । स भरतः । सर्वं शासनं ताभ्यां निवेदयन्नुक्तविशेषणं
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सर्वं शासनं सर्वं कृत्यमित्यर्थः । न्यवदेयत् विज्ञापयामास
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । सर्वं शासनं पादुकाभ्यां निवेदयन् तदनुसारणे कुर्वन्सन्नित्यर्थः  
+भरतः सवालव्यजनं वालव्यजनसहितं छत्रं स्वयं धारयामास पादुकयोरुपरीति शेषः ।  
+"न्यवेदयत्" इति भूषणपाठः
 </details>
 </details>
 
@@ -1445,6 +2104,45 @@ thereafter carried out the state administration, always maintaining his subservi
 
 Then, having consecrated the two sandals of the noble one, the glorious Bharata (_tatas tu bharataḥ śrīmān abhiṣicyārya-pāduke_), remaining ever subordinate to them, caused the governance of the kingdom to be carried out (_tad-adhīnas tadā rājyaṃ kārayām āsa sarvadā_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आर्यपादुके अभिषिच्य राज्याभिषेकमार्यपादुकयोः कृत्वेत्यर्थः । तदधीनः पादुकापरतन्त्रः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः नन्दिग्रामस्थितिकालादनन्तरम् आर्यपादुके अभिषिच्य  
+आर्यपादुकयोः राज्याभिषेकं कृत्वेत्यर्थः, सर्वदा तदधीनः पादुकायत्तो भरतः  
+राज्यं कारयामास
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ततस्तु भरतः श्रीमान् अभिषिच्यार्यपादुके।
+
+तदधीनस्तदा राज्यं कारयामास सर्वदा ॥ २३ ॥
+
+तदा हि यत्कार्यमुपैति किञ्चित्
+
+उपायनं चोपहृतं महार्हम्।
+
+स पादुकाभ्यां प्रथमं २निवेद्य
+
+चकार पश्चात् भरतो यथावत् ॥ २४ ॥
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये अयोध्याकाण्डे पञ्चदशोत्तरशततमः सर्गः।
+
+यथावदिति। विनियोगमिति शेषः। वीर(२४)मानः सर्गः ॥ २४ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायाम् अयोध्याकाण्डे पञ्चदशोत्तरशततमः सर्गः
+
+१इदमर्धमधिकंङ।
+
+तदापादुके पुरस्कृत्य राज्यपालनसमयेगो।
+
+२निवेदयन्च।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1456,6 +2154,18 @@ Then, having consecrated the two sandals of the noble one, the glorious Bharata 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He, all his powers to them referred, 
+Affairs of state administered.
+
+In every care, in every task, 
+When golden store was brought,
+
+He first, as though their rede to ask, 
+Those royal sandals sought.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1508,6 +2218,39 @@ the proper way afterwards.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Whatever affair of state arose then, or whatever costly tribute-gift was presented (_tadā hi yat kāryam upaiti kiñcid upāyanaṃ copahṛtaṃ mahārham_), Bharata first reported it to the two sandals and afterwards dealt with it in due order (_sa pādukābhyāṃ prathamaṃ nivedya cakāra paścād bharato yathāvat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मिति यावत् ।
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्येऽयोध्याकाण्डे पञ्चदशाधिकशततमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे० वाल्मी० श्रीमदयोध्याकाण्डे पञ्चदशोत्तरशततमः सर्गः  
+॥ ११५ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे पीताम्बराख्याने  
+अयोध्याकाण्डव्याख्याने पञ्चदशोत्तरशततमः सर्गः ॥ ११५ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यत्कार्यं राज्यपरिपालनकृत्यं यदुपायनं वस्त्रपुष्पफलादिकं पादुकाभ्यां प्रथमं निवेद्य पश्चाद्यथावच्चकार, सर्वं कृत्यमिति शेषः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां अयोध्याकाण्डव्याख्यायां पञ्चदशोत्तरशततमः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेति । तदा पादुकायत्तपालनसमये यत्किञ्चित्कार्यमुपैति तदुपहृतं  
+केनचित्प्रापितमुपायनं च प्रथमं पादुकाभ्यां निवेद्य पश्चात् यथावत्  
+यथायोग्यं भरतश्चकार विनियोजयामासेत्यर्थः
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावयोध्याकाण्डे  
+पञ्चदशाधिकशततमः सर्गः
 </details>
 </details>
 

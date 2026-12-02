@@ -83,6 +83,11 @@ with anger.
 
 Through the slaughter of his own army (_svabalasya ca ghātena_) and because of Aṅgada&#x27;s might (_aṅgadasya balena ca_), the _rākṣasa_ Vajradaṃṣṭra of mighty strength was filled with wrath (_krodham āviṣṭaḥ_);
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ वज्रदंष्ट्रवधश्चतुःपञ्चाशे – बलस्य चेत्यादिलोकद्वयमेकान्वयम् ॥ १-३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -130,6 +135,11 @@ battalions with a flood of arrows.
 
 and drawing taut his dreadful bow (_visphārya ca dhanur ghoram_), whose splendor equaled Śakra&#x27;s thunderbolt (_śakrāśanisamaprabham_), he strewed the Vānara ranks (_vānarāṇām anīkāni_) with showers of arrows.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वानराणामिति निर्धारणे षष्ठी ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -139,6 +149,12 @@ and drawing taut his dreadful bow (_visphārya ca dhanur ghoram_), whose splendo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The giant leader fiercely rained 
+His arrows and thee fight maintained.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -191,6 +207,12 @@ Stationed upon their chariots (_ratheṣu samavasthitāḥ_), those principal _r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Etime the clanging cord he drew 
+His certain shaft a Vánar slew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -282,6 +304,11 @@ foremost of monkeys.
 
 There in that renowned battle (_tasminn āyodhane_), the _rākṣasas_ rained down thousands of weapons (_āyudhasahasrāṇi_) thick and fast (_bhṛśam_) upon the monkey chiefs (_kapimukhyeṣu_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र कपिमुख्येष्वित्यन्वयः । आयोधने युद्धे ॥ ५-६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -336,6 +363,11 @@ trees and huge lumps of rock on the demons.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And the foremost Vānara heroes (_pravīrāḥ_), resembling rutting elephants (_mattavāraṇasaṃnibhāḥ_), hurled mountain trees and huge boulders (_girivṛkṣān mahāśilāḥ_) down upon the _rākṣasas_.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्र वीरक्षयकारणे । तस्मिन्प्रसिद्धे । आयोधने युद्धे ।
 </details>
 </details>
 
@@ -397,6 +429,16 @@ in battle, a tremendous struggle ensued.
 
 That fierce battle raged on (_suyuddhaṃ samavartata_) between those heroic [Vānaras] fighting without ever retreating in combat (_samareṣv anivartinām_) and the _rākṣasa_ troops (_tad rākṣasagaṇānāṃ ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तद्राक्षसगणानाम् । तच्छब्देन वानराः । वानरराक्षसगणानामित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तद्राक्षसगणानां चेति । ते च राक्षसगणाश्च तद्राक्षसगणाः तेषां । तच्छब्देन वानरा उच्यन्ते । युध्यमानानां सुयुद्धं समवर्ततेत्यनेन उत्तरोत्तरयुद्धाधिक्यमुच्यते ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -430,6 +472,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Some had their heads split open (_prabhinnaśirasaḥ_), with severed feet and arms (_chinnaiḥ pādaiś ca bāhubhiḥ_), while others, their bodies mangled by weapons (_śastrair arditadehāḥ_), were drenched in blood (_rudhireṇa samukṣitāḥ_);
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+छिन्नैः पादैर्बाहुभिरुपलक्षिताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पादैश्च बाहुभिरित्युपलक्षणे तृतीया । अर्पितदेहाः आरोपितदेहाः । गां भूमिं । कङ्कः अवटः स च श्येनविशेषः । गृध्रः दूरदर्शी । बलः श्येनविशेषः काकञ्च तैराढ्याः व्याप्ताः ॥ ८-९ ॥
 </details>
 </details>
 
@@ -480,6 +532,11 @@ and crows or devoured by troops of jackals.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 monkeys and _rākṣasas_ alike lay stretched upon the earth (_śerate gāṃ samāśritāḥ_), swarming with herons, vultures, and crows (_kaṅkagṛdhrabalāḍhyāḥ_) and thronged by packs of jackals (_gomāyukulasaṃkulāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बला वायसाः कङ्कादिभिराढ्याः । व्याप्ता इत्यर्थः ।
 </details>
 </details>
 
@@ -534,6 +591,11 @@ of all the fearful, their limbs hacked to pieces in the combat.
 
 Headless trunks (_kabandhāni_), terrifying to cowards (_bhīrūṇāṃ bhīṣaṇāni_), sprang up; and with arms, hands, and heads severed (_bhujapāṇiśiraśchinnāḥ_) and torsos cloven (_chinnakāyāḥ_),
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुनः केषांचित्पतनमाह – भुजेति ॥ भुजपाणिशिरस्सु छिन्नाः छिन्नकायाः छिन्नमध्यकायाः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -582,6 +644,18 @@ broken up by the monkey-troops.
 
 Vānaras and _rākṣasas_ fell there upon the ground. Then, as the night-stalker host (_niśācaram_) was being struck down by the Vānara army (_vānarasainyena hanyamānam_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निशाचरम् । नैशाचरमित्यर्थः ।
+
+प्राभज्यत भग्नमभूत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निशाचरं निशाचरसंबन्धि । अण्वृद्ध्यभाव आर्षः । यद्वा निशायां चरतीति योगमात्रविवक्षा ॥ १२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -612,6 +686,11 @@ Vānaras and _rākṣasas_ fell there upon the ground. Then, as the night-stalke
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 that entire force broke and fled (_prābhajyata balaṃ sarvam_) while Vajradaṃṣṭra looked on (_vajradaṃṣṭrasya paśyataḥ_). [Beholding] the _rākṣasas_ terrified with fear and being slaughtered by the leapers,
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भयवित्रस्तान भयहेतुभ्यो वित्रस्तान् ॥ १३–१४ ॥
 </details>
 </details>
 
@@ -726,6 +805,18 @@ nine or five of his opponents simultaneously, thus destroying them.
 
 With straight-flying arrows fletched with heron feathers (_śarair ... kaṅkapatrair ajihmagaiḥ_), he tore the Vānaras apart, piercing seven, eight, nine, and five at a time (_saptāṣṭau nava pañca ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सप्ताष्टौ नव पञ्च च । वानरानेकेनैव शरेण बिभेदेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सप्ताष्ठौ नव पञ्च चेति एकैकप्रयोगेणेति शेषः ॥ १५–१६ ॥
+
+सो वज्रदंष्ट्रधृता गदा । आक्षिप्ता अपहृता सः अङ्गदक्षिप्तशैलः ॥ २४-२५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -735,6 +826,18 @@ With straight-flying arrows fletched with heron feathers (_śarair ... kaṅkapa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, as the creatures he has made 
+Fly to the Lord of Life for aid,
+
+To Angad for protection fled 
+The Vánar hosts dispirited.
+
+Then raged the battle fiercer yet 
+Then Angad and the giant met.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -771,6 +874,11 @@ sought refuge with Angada, as all creatures with Brahma the Lord of Creation.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Supremely enraged, the mighty Vajradaṃṣṭra pierced them. Terrified, with their bodies gashed by arrows (_śaraiḥ saṃkṛttadehinaḥ_), all the monkey troops ran to Aṅgada for refuge, like creatures fleeing to Prajāpati (_prajāpatim iva prajāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संप्रधावन्ति धावन्ति स्म ।
 </details>
 </details>
 
@@ -817,6 +925,11 @@ exchanged glances of hatred with Vajradamshtra.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seeing the monkey troops broken then (_harigaṇān bhagnān dṛṣṭvā_), Vālin&#x27;s son [Aṅgada] glared in wrath at Vajradaṃṣṭra, who was glaring back at him (_tam udīkṣantam udaikṣata_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्रोधेनोदीक्षन्तं क्रोधेनोदैक्षत ।
 </details>
 </details>
 
@@ -870,6 +983,11 @@ in rut. They strolled din a tremendous fury.
 
 Both Vajradaṃṣṭra and Aṅgada fought each other with intense fury (_yoyudhyete parasparam_); supremely enraged, the two maneuvered like a lion and a rutting elephant (_harimattagajāv iva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+योयुध्येते । पुनःपुनर्युद्धमकुरुतामित्यर्थः । हरिमत्तगजाविव । हरिरिह शार्दूलः । सिंहेन गजस्य युद्धासंभवात् । स्वप्नेऽपि सिंहदर्शनेन गजानां मरणादिति कतकः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -879,6 +997,15 @@ Both Vajradaṃṣṭra and Aṅgada fought each other with intense fury (_yoyud
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A hundred thousand arrows, hot 
+With flames of fire the giant shot;
+
+And every shaft he deftly sent 
+His foeman's body pierced and rent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -934,6 +1061,18 @@ When Vajradaṃṣṭra slices Aṅgada's hurled tree in midair, Aṅgada crushe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+From Angad's limbs ran floods of gore: 
+A stately tree from earth he tore,
+
+Which, maddened as his gashes bled, 
+He hurled at his opponent's head.
+
+His bow the dauntless giant drew; 
+To meet the tree swift arrows flew,
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] रुधिरोक्षितसर्वाङ्गो वालिसूनुर्महाबलः ।  
@@ -985,6 +1124,15 @@ With all his limbs drenched in blood (_rudhirokṣitasarvāṅgaḥ_), Vālin&#x
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Checked the huge missile's onward way, 
+And harmless on the earth it lay.
+
+A while the Vánar chieftain gazed, 
+Then from the earth a rock he raised
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1039,6 +1187,12 @@ Seeing that tree hurtling toward him (_patantaṃ taṃ vṛkṣam_), the unpert
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Rent from a thunder-splitten height, 
+And cast it with resistless might.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] तं दृष्ट्वा वज्रदंष्ट्रस्य विक्रमं प्लवगर्षभः ।  
@@ -1084,6 +1238,12 @@ Beholding that feat of valor by Vajradaṃṣṭra (_vajradaṃṣṭrasya vikra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The giant marked, and, mace in hand, 
+Leapt from his chariot to the sand,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1132,6 +1292,12 @@ Seeing it hurtling toward him (_tam āpatantaṃ dṛṣṭvā_), the valiant de
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Ere the rough mass descending broke 
+The seat, the wheel, the pole and yoke.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] अङ्गदेन शिला क्षिप्ता गत्वा तु रणमूर्धनि ।  
@@ -1177,6 +1343,15 @@ Speeding to the forefront of battle (_gatvā tu raṇamūrdhani_), the boulder h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Angad seized a shattered hill, 
+Whereon the trees were flowering still,
+
+And with full force the jagged peak 
+Fell crashing on the giant's cheek.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1231,6 +1406,18 @@ Stunned by the mountain peak, Vajradaṃṣṭra recovers to strike Aṅgada's c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He staggered, reeled, and fell: the blood 
+Gushed from the giant in a flood.
+
+Reft of his might, each sense astray, 
+A while upon the sand he lay.
+
+But strength and wandering sense returned 
+Again his eyes with fury burned,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1287,6 +1474,18 @@ Vomiting blood (_śoṇitodgārī_) and deeply stunned (_sumūrcchitaḥ_), Vajr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And with his mace upraised on high 
+He wounded Angad on the thigh.
+
+Then from his hand his mace he threw, 
+And closer to his foeman drew.
+
+Then with their fists they fought, and smote 
+On brow and cheek and chest and throat.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स लब्धसञ्ज्ञो गदया वालिपुत्रमवस्थितम् ।  
@@ -1331,6 +1530,11 @@ Angada full on the chest with his mace.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Regaining consciousness (_sa labdhasaṃjñaḥ_), that supremely enraged night-stalker struck Vālin&#x27;s son squarely on the chest (_vakṣodeśe_) with his mace as he stood firm (_avasthitam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शोणितोद्गारी रक्तोद्गारी । गदां अन्यां । यद्वा जघान परमक्रुद्धो वक्षोदेशे निशाचर इत्यस्यानन्तरं, साङ्गदेन गदाक्षिप्ता गत्वा तु रणमूर्धनीत्यर्धं योज्यम् ॥ २६–२७ ॥
 </details>
 </details>
 
@@ -1388,6 +1592,15 @@ Casting aside the mace there (_gadāṃ tyaktvā tatas tatra_), they engaged in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Worn out with toil, their limbs bedewed, 
+With blood, the strife they still renewed,
+
+Like Mercury and fiery Mars 
+Met in fierce battle mid the stars.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] रुधिरोद‍्गारिणौ तौ तु प्रहारैर्जनितश्रमौ ।  
@@ -1440,6 +1653,12 @@ Vomiting blood (_rudhirodgāriṇau_) and exhausted by blows (_prahārair janita
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+A while the deadly fight was stayed: 
+Each armed him with his trusty blade
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] ततः परमतेजस्वी अङ्गदः प्लवगर्षभः ।  
@@ -1485,6 +1704,11 @@ tree full with many flowers and fruits and stood waiting.
 
 Then the supremely fiery Aṅgada, that bull among leapers (_plavagarṣabhaḥ_), uprooted a tree (_utpāṭya vṛkṣam_) and stood firm, decked with its blossoms and fruits (_āsīt puṣpaphalair yutaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततः परमतेजस्वीत्यादिश्लोकद्वयमेकान्वयम् ॥ वृक्षोत्पाटनार्षभचर्मखण्डग्रहणा -दिकमङ्गदस्योच्य- मानमितरस्याप्युपलक्षणं । विचित्रांश्चेरतुर्मार्गानित वक्ष्यमाणयुद्धस्य उभयोरविशेषेण वर्णनात् । अङ्गदेन वृक्षे गृहीते राक्षसोपि वृक्षं जग्राह । अङ्गदेन खड्गादौगृहीतेराक्षसोपि खङ्गादिकं जग्राहेति भावः । आर्षभं चर्म ऋषभचर्मपिनद्धं फलकं । चर्मणा खङ्गकोशेन ॥ ३० – ३१ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1502,6 +1726,15 @@ Trading blows with bell-decked shield and burnished sword until both sink to the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whose sheath with tinkling bells supplied, 
+And golden net, adorned his side;
+
+And grasped his ponderous leather shield 
+To fight till one should fall or yield.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1598,6 +1831,11 @@ about in different ways and collided with each other.
 
 The monkey and the _rākṣasa_ executed wondrous and graceful sword-maneuvers (_citrāṃś ca rucirān mārgāṃś ceratuḥ_); roaring and eager for victory (_nardantau jayakāṅkṣiṇau_), they struck at one another then.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मार्गान् पूर्वोक्तमण्डलादिमार्गान् । निर्दयं जन्नतुरित्यन्वयः ॥ ३२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1607,6 +1845,15 @@ The monkey and the _rākṣasa_ executed wondrous and graceful sword-maneuvers (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Uunumbered wounds they gave and took: 
+Their wearied bodies reeled and shook.
+
+At length upon the sand that drank 
+Streams of their blood the warriors sank,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1651,6 +1898,11 @@ Exhausted were both of them while fighting and they sank their knees on the eart
 
 With their bleeding wounds (_vraṇaiḥ sāsraiḥ_), the two shone like two blossoming _kiṃśuka_ trees (_puṣpitāv iva kiṃśukau_); exhausted as they fought (_yudhyamānau pariśrāntau_), both sank to the earth upon their knees (_jānubhyām avanīṃ gatau_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सास्त्रैः सरुधिरैः । अस्रमश्रुणि शोणिते इत्यमरः । अवनीं गतौ अभूतामिति शेषः ॥ ३३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1660,6 +1912,12 @@ With their bleeding wounds (_vraṇaiḥ sāsraiḥ_), the two shone like two bl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But as a serpent rears his head 
+Sore wounded by a peasant's tread,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1703,6 +1961,11 @@ rose up like a serpent struck with a stick.
 
 Within the mere blink of an eye (_nimeṣāntaramātreṇa_), Aṅgada, that elephant among monkeys (_kapikuñjaraḥ_), sprang back up with blazing eyes (_udatiṣṭhata dīptākṣaḥ_), like a serpent struck with a staff (_daṇḍāhata ivoragaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निमेषान्तरमात्रेण निमेषावकाशमात्रेण ॥ ३४ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1720,6 +1983,17 @@ With a burnished sword Aṅgada lops off Vajradaṃṣṭra's head, routing the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+So Angad, fallen on his knees, 
+Yet gathered strength his sword to seize;
+
+And, severed by the glittering blade, 
+The giant's head on earth was laid. [^gr6_6_54_p4_n1]
+
+[^gr6_6_54_p4_n1]: I omit Cantos LV., LVI., LVII., and LVIII. which relate how Akampan and Prahasta sally out and fall. There is little novelty of incident in these Cantos and the result are exactly the same as before. In Canto LV. Akampan, at the command of Rávan, leads forth his troops. Evil omens are seen and heard. The enemies meet, and many fall on each side, the Vánars transfixed with arrows, the Rákshases crushed with rooks and trees.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1756,6 +2030,11 @@ and stainless sword.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With a spotless, well-burnished sword (_nirmalena sudhautena khaḍgena_), Vālin&#x27;s son of mighty strength (_vālisūnur mahābalaḥ_) lopped off the massive head of this Vajradaṃṣṭra (_asya mahac chiraḥ jaghāna_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुधौतेन शाणोल्लिखितेन । अतएव निर्मलेन । अस्य वज्रदंष्ट्रस्येत्यन्वयः । केचित्तु स जग्राहार्षभं चर्मेति पठित्वा सः वज्रदंष्ट्रः खड्गं जग्राह अङ्गदो वृक्षं जग्राहेति व्याख्याय, खङ्गेनास्य महच्छिर इत्यत्र वृक्षे प्रतिहतेङ्गदोपि चर्मासी जग्राहेति अनेनावगम्यत इत्यपि वर्णयन्ति ॥ ३५-३६ ॥
 </details>
 </details>
 
@@ -1839,6 +2118,20 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seeing Vajradaṃṣṭra slain (_vajradaṃṣṭraṃ hataṃ dṛṣṭvā_), the _rākṣasas_, bewildered with fear (_bhayamohitāḥ_) and terrified, fled toward Laṅkā as they were cut down by the leapers—downcast in face, wretched, and hanging their heads slightly in shame (_hriyā kiṃcid avāṅmukhāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+२७ ॥ तान्राक्षसगणान् । निजघानेति शेषः ।  
+३० ॥ भयकरी भयंकरी । अभूदिति शेषः । मुमभाव आर्षः ।  
+३१ ॥ पवनेनाम्बुदो यथेत्युत्तरं सर्गच्छेदः । क्वचित्सोऽयुक्तो वृत्तभेदप्रकरणभेदाद्यभावादिति कतकः ।  
+३२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे त्रिपञ्चाशः सर्गः ।  
+स्वबलस्य चेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विषण्णवदनाः शुष्कवदनाः तृतीयायां वज्रदंष्ट्रवधः ॥ ३७-३८ ॥
 </details>
 </details>
 

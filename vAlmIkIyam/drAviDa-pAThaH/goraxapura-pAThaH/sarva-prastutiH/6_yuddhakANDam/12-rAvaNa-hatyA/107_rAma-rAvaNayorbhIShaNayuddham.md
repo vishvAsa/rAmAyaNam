@@ -132,6 +132,11 @@ weapons held fast in their hands.
 
 the revered sage Agastya (_agastyo bhagavān_), who had come together with the gods (_daivataiś ca samāgamya_) to witness the battle, approached Rāma and spoke to him then:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रगृहीतप्रहरणमपि निश्चेष्टं समवर्तत निवृत्तोद्योगमेवातिष्ठत । तयोर्युद्धदर्शनपारवश्यादिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -184,6 +189,11 @@ demon, both in full strength engaged in a fight, all for their part experienced 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O Rāma, O mighty-armed Rāma, hearken to this eternal mystery (_guhyaṃ sanātanam_), whereby, my child, you shall conquer (_vijayiṣyase_) all foes in battle:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह—संप्रयुद्धाविति । सम्यग्युद्धारम्भ-
 </details>
 </details>
 
@@ -283,6 +293,27 @@ amazement appeared as though they were paintings.
 
 the auspiciousness of all auspicious things (_sarva-maṅgala-māṅgalyam_), the destroyer of all sins, the allayer of anxiety and grief (_cintā-śoka-praśamanam_), and the supreme enhancer of longevity (_āyur-vardhanam uttamam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तानाह—ववर्षेति । मण्डलिनो वाताः । वात्यारूपा इत्यर्थः । तीव्रास्तीव्रवेगाः । व्यपसव्यं विगतमपसव्यं प्रदक्षिणं यथा तथा । वामावर्ता इत्यर्थः ।  
+२१ ॥ येनयेनेति । मार्गेणेत्यर्थः । गृध्रकुलस्य मृतमांसभोजिनो रावणेन सहागमनेन रावणस्यासन्नमरणं सूच्यते ।  
+२२ ॥ जपापुष्पनिकाशया संध्यया वृता लङ्का संप्रदीप्तेव दृश्यते । अकालेऽपीति शेषः । तदेवाह—दिवसेऽपीति । वसुंधरेति लङ्काविशेषणम् ।  
+२३ ॥ संपेतुः । रावणस्य पुरस्तादिति शेषः । तदा तस्मिन्काले । अहिता अनर्थसूचकाः ।  
+२४ ॥ वसुंधरा लङ्कापर्यन्तभूः गृहीता इवेति । भयात्स्तब्धा इति शेषः ।  
+२५ ॥ पर्वतस्य धातव इव ताम्रादिरूपाः सूर्यस्य रश्मयो रावणस्याग्रे पतिताः सन्तो दृश्यन्त इति संबन्धः ।  
+२६ ॥ अस्य मुखमीक्षन्त्य इत्यन्वयः ।  
+२७ ॥ दृष्टिविलोपनमशक्योद्वीक्षणत्वम् ।  
+२८ ॥ इन्द्राशनय इत्यनेनायुधाशनिव्यावृत्तिः ।  
+३० ॥ तद्रथं रावणरथं प्रति ।  
+३१ ॥ तुल्यमग्निं च वारि च । जघनेभ्य इत्याद्युक्तप्रकारेणेति शेषः ।  
+३४ ॥ परमसंहृष्टो लक्ष्मणो मातलिर्वेति शेषः ।  
+३६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे षडुत्तरशततमः सर्गः ।  
+१०६ ॥ तत इति । द्वैरथं व्याख्यातम् । सुमहदनेकदिनव्यापि ।  
+भुजैरुपलक्षिता इति शेषः । नाभिजग्मुः । प्रहर्तुं परस्परमिति शेषः ।
+
+विस्मिताक्षाणां विस्मयपरवशेन्द्रियाणाम् । हरिरक्षसामिति शेषः । चित्रमिव चित्रलिखितमिव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -322,6 +353,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Worship the ray-crowned (_raśmimantam_) rising Sun (_samudyantam_), revered by gods and _asuras_ alike (_devāsura-namaskṛtam_)—Vivasvat, the maker of light (_bhāskaram_), the lord of the worlds (_bhuvaneśvaram_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कृतबुद्धी युद्धविषये निश्चितबुद्धी । अभीतवदभीताईम् ।
 </details>
 </details>
 
@@ -377,6 +413,11 @@ occasion.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For he is the embodiment of all the gods (_sarva-devātmakaḥ_), resplendent, the sustainer through his rays (_raśmi-bhāvanaḥ_); by his beams (_gabhastibhiḥ_) he protects the worlds together with the hosts of gods and _asuras_.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निश्चयमाह-जेतव्यमिति मर्तव्यमिति । मृत्युरूपशत्रौ प्रहर्तव्यमित्यर्थ इति कतकः । इतिधृतौ एवंनिश्चयवन्तौ । अदर्शयतामिति च्छेदः ।
 </details>
 </details>
 
@@ -480,6 +521,11 @@ supported the banner of the chariot, the arrows fell on the ground.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 the Ancestors (_pitaraḥ_), the Vasus, the Sādhyas, the twin Aśvins, the Maruts, and Manu; Vāyu, Agni (_vahniḥ_), created beings (_prajāḥ_), the Vital Breath (_prāṇaḥ_), the maker of the seasons (_ṛtu-kartā_), and the shedder of light (_prabhākaraḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रथशक्तिं दिव्यरथवैभवं रथावयवविशेषं वा परामृश्य प्राप्य तन्महिम्ना केवलं धरणीतले पेतुः ।
 </details>
 </details>
 
@@ -769,6 +815,13 @@ were just struck with lotus-stalks.
 
 Sovereign lord of lunar mansions, planets, and stars (_nakṣatra-graha-tārāṇām adhipaḥ_), creator of the universe (_viśva-bhāvanaḥ_), resplendent even among splendors (_tejasām api tejasvī_)—O twelve-souled one (_dvādaśātman_), obeisance be to you!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्खलनाद्यभावे स्वस्थहृदयत्वे च हेतुः - दिव्या इति ।
+
+पद्मनालैः पद्मदण्डैः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -857,6 +910,11 @@ missiles as a creation of magic and also thousands of arrows.
 
 **18:** Obeisance to the fierce one (_ugrāya_), the heroic one (_vīrāya_), the swift-moving one (_sāraṅgāya_), obeisance, obeisance! Obeisance to the awakener of lotuses (_padma-prabodhāya_); to the fiercely blazing one (_pracaṇḍāya_), obeisance be to you!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गिरिशृङ्गादीनां पातनं कुतस्तत्राह- मायाविहितमिति । एतद्विरिवृक्षादिवर्षम् । शस्त्रवर्षं मुक्तगदादिशस्त्रवर्षम् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -917,6 +975,11 @@ fear, terrific and attended with a terrible echo, descended.
 
 “Obeisance to the lord of Brahmā, Īśāna (Śiva), and Acyuta (Viṣṇu) (_brahmeśānācyuteśāya_), to the Sun (_sūrāya_) of Āditya-splendor (_āditya-varcase_), to the radiant one (_bhāsvate_), the all-consuming (_sarva-bhakṣāya_), the fierce-bodied form (_raudrāya vapuṣe_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भीमः प्रतिस्वनो यस्मिंस्तत् । नैकशस्त्रमयं नानाशस्त्रप्रचुरम् । तद्वर्षं प्रागुक्तशस्त्रवर्षम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -970,6 +1033,13 @@ sides, thus wholly covering the sky.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Obeisance to the destroyer of darkness (_tamoghnāya_), the melter of snow (_himaghnāya_), the slayer of foes (_śatrughnāya_), the immeasurable Soul (_amitātmane_), the slayer of the ungrateful (_kṛtaghnaghnāya_), the effulgent god, the lord of lights (_jyotiṣāṃ pataye_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राघवरथं विमुच्य क्रोधातिशयेन युक्तत्वालक्ष्यभूतं रामरथमतिक्रम्य वानरे बलेऽपतत् ।
+
+निःसङ्गेन प्राणाशासङ्गरहितेन । तत्परं तदनन्तरम् । व्यायच्छमानं व्यायच्छन्तं प्रवर्त्तयन्तम् ।
 </details>
 </details>
 
@@ -1071,6 +1141,12 @@ thousands.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Abiding within all beings (_bhūteṣu pariniṣṭhitaḥ_), he remains awake when they are asleep (_supteṣu jāgarti_); he alone is both the _agnihotra_ sacrifice (_agnihotram_) and the fruit enjoyed by the _agnihotra_ sacrificers (_agnihotriṇām_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रवृत्तौ ।  
+शरबद्धम् । शररचितं द्वितीयमम्बरमित्यर्थः । भास्वद्भासमानम् । नानिमित्तो निमित्तं लक्ष्यमप्राप्य वर्तमानो नास्ति । न निष्फलो लक्ष्यवेधपरप्रयुक्तवारणान्यतरप्रयोजनहीनो नाभवत् । नानिर्भित्ताभेत्ता न ।
 </details>
 </details>
 
@@ -1259,6 +1335,11 @@ struck at each other, doing anything before and after.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 In this very moment (_asmin kṣaṇe_), O mighty-armed hero, you shall slay (_jahiṣyasi_) Rāvaṇa!” Having spoken thus, the sage Agastya departed just as he had come (_yathā-gatam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कृतस्यानुकृतं प्रतिक्रिया तत्करणशीलौ ।
 </details>
 </details>
 
@@ -1827,6 +1908,11 @@ arrows on Rama.
 Rama, who was severely struck by the mighty Ravana, did not get upset nor was even
 tottered.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चिक्षेप रावणः क्षिप्तवान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1876,6 +1962,11 @@ with a sound similar to that of a thunder-bolt.
 Directing towards Matali, Indra's charioteer, Ravana hurled arrows with a sound
 similar to that of a thunder-bolt.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मातलेर्व्यथां न प्रददुः । देवत्वेन दिव्यशक्तिमत्त्वात् । अपसर्पणकाले रावणेन प्रक्षिप्तानामतिवेधसामर्थ्यायोगाच्च । यथा मातलेर्धर्षणया क्रुद्धस्तथात्मनो धर्षणया न क्रुद्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1921,6 +2012,11 @@ bewilderment; *vyathaam vaa* = or hurt (on him); *yudhi* = in the battle.
 
 Arrows of great speed, fallen on Matali's body, did not cause even a pretty little
 of bewilderment or hurt on him in that battle.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अत एव रिपुं विमुखं चकार ।
 </details>
 </details>
 
@@ -2057,6 +2153,17 @@ varSheNa* = by showering maces and mallets (on him); *raNe* = in the battle.
 
 Thereupon, even Ravana, the enraged king of demons, who was seated in the chariot,
 tormented Rama, by showering maces and mallets on him in the battle.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऽनातियत्नःऽ इति पाठे परप्रयुक्तनिवारणाय यत्नातिक्रान्तो न । निवारणाय प्रयुक्तो निवारयत्येवेत्यर्थः ।  
+२४ ॥ बाणान्विसृजतोस्तयोर्बाणा अन्योन्यमभिसंहत्य स्वस्वप्रयोगकार्यं कृत्वैव धरणीतले निपेतुः ।  
+२५ ॥ सव्यं च दक्षिणं च सव्यदक्षिणम् । अत्यन्तसंयोगे द्वितीया । उभयपार्श्वयोरविच्छिन्नं शरानस्यन्तौ । निरुच्छ्वासं नीरन्ध्रम् ।  
+२८ ॥ तुमुलं रोमहर्षणम् । एतदनन्तरम् ऽप्रयुध्यमानौ समरे महाबलौ शितैः शरै रावणलक्ष्मणाग्रजौ । ध्वजावपातेन स राक्षसाधिपो भृशं चुक्रोध तदा रघूत्तमे ॥ ऽ इत्येकं श्लोकं प्रक्षिप्यात्र सर्गावच्छेदं कुर्वन्ति, तदयुक्तम् । पश्चादपि तुमुलयुद्धस्यैव सत्त्वादेकप्रकरणत्वाच्च । अनवच्छेदस्यैव बहुषु पुस्तकेषु दर्शनाच्चेति कतकः ।  
+३१ ॥ सारथ्यजां सूतकर्मनैपुण्यजाम् । अर्दयन् । बभूवेति शेषः ।  
+३३ ॥ सासारौ धारासंपात आसारस्तत्सहितौ ।  
+३६ ॥ प्रत्यपसर्पयत् । प्रत्यपसर्पणं नामात्यक्ताभिमुख्यानामेव पश्चार्धेनापसर्पणम् ।
 </details>
 </details>
 
@@ -2298,6 +2405,10 @@ the cows and Brahmanas, May all the worlds endure forever, May Rama conquer Rava
 terrific battle between Rama and Ravana, which caused one's hair to stand on end.
 </details>
 
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वचनप्रकारमाह-गन्धर्वाप्सरसामिति । अनूपममिति दीर्घ आर्षः । ऽदृष्ट्वा युद्धमनूपमम्ऽ इत्युत्तरं ऽसागरं चाम्बरप्रख्यमम्बरं सागरोपमम्ऽ इति पाठे सागरं नैल्यवैपुल्यादिनाम्बरप्रख्यमाकाशतुल्यमिति वक्तुं शक्यम् । एवमम्बरमपि सागरोपममिति शक्यम् । रामरावणयोर्युद्धं तु तदतिरिक्ततादृशयुद्धासंभवात्स्वतुल्यमित्येव वक्तुं शक्यम् । तेनानुपमत्वं फलतीयनन्वयोऽत्रालंकारः । पूर्वार्धे तूपमेयोपमेति कतकः । सागरशब्दे लिङ्गव्यत्यय आर्षः, अर्धर्चादिर्वा सः । ऽगगनं गगनाकारं सागरः सागरोपमःऽ इति पाठेऽर्धद्वयेऽप्यनन्वय एवेति बोध्यम् । एवं ब्रुवन्तो गन्धर्वादिस्सङ्घास्तद्युद्धं ददृशुः । रामरावणम् । तत्कर्तृकमित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2351,6 +2462,13 @@ Seeing that matchless struggle and observing that the sky is its own compeer and
 ocean is its own analogue, the battle between Rama and Ravana can be likened only to the battle
 between Rama and Ravana, the hosts of Gandharvas the celestial musicians and Apsaras, the heavenly
 lymphs, looked on that battle between Rama and Ravana.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततस्तद्वाक्यश्रवणानन्तरम् ।
+
+शिरोऽच्छिन्दत् । एकैकश इति शेषः । सकृद्दशशिरसां छेदे तु न पुनः प्ररोह इति कतकः ।
 </details>
 </details>
 
@@ -2491,6 +2609,13 @@ battle; *tat shiirSham chhinnamaatram* = soon after that head was chopped off;
 
 The second head of Ravana was cut off by arrows in that battle. Soon after that head
 was chopped off, it again rose into view.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऽएवमेव शतं च्छिन्नम्ऽ इति पाठः । तुल्यवर्चसां तुल्याकाराणां शिरसां शतं रामेण च्छिन्नम् । एवं च भगवतः सर्वतोभद्रचक्रपदशतं रामेण रावणयिशरःशतकमलैः पूजितमिति कतकः ।
+
+रावणस्य जीवितक्षयेऽन्तो निश्चयो न दृश्यते ।
 </details>
 </details>
 
@@ -2633,6 +2758,11 @@ mountains were burst, by which Vali was killed and the ocean shaken up all these
 provided immediate succour to me in battle, have proved of little efficacy in the case of
 Ravana."
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्रौञ्चावटे क्रौञ्चवनसंबन्धिन्यवटे श्वभ्रे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2754,6 +2884,11 @@ mountain.
 That great tumultuous battle, which caused one's hair to stand on end, took place in
 the sky, on the ground and furthermore on the mountain.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्तरिक्षे चेत्यादिरथयोः कामगत्वात्तत्र तत्र कियत्कालं स्थितैरिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2799,6 +2934,16 @@ battle; *avartata* = occurred; *saptaraatram* = for seven days.
 
 While the gods, the demons, Yakshas the super-natural beings, the devils, the
 serpents and the ogres were witnessing, that great battle occurred for seven days.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वरात्रम् । जातावेकवचनम् । तेनानेकाहोरात्रानित्यर्थः ।
+
+क्षुब्धानां सागराणामधोदेशवर्तिपातालवासिनो व्यथिता जाता इति शेषः ।  
+४९ ॥ जपन्तो वदन्तः ।  
+५४ ॥ तस्यैव सदृशम् । यद्भूतौ पतितं तस्यैव सदृशमित्यर्थः ।  
+६० ॥ प्रात्ययिका अमोघत्वेन निश्चिताः ।
 </details>
 </details>
 

@@ -79,6 +79,28 @@ Then, having vanquished Yama, foremost among the thirty gods (_yamaṃ tridaśa-
 
 Seeing Rāvaṇa with his limbs drenched in blood (_rudhira-siktāṅgam_) and shattered by blows (_prahārair jarjarīkṛtam_), the rākṣasas drew near to him as to one exceedingly dear (_hy aṣṭavat samupāgaman_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विस्मयमिति । यमादपि मुक्त इति विस्मयः ।
+
+पार्थे इत्यनुषङ्गः ।  
+३५ ॥ तस्मात्कालदण्डाञ्चस्तास्तत्र रणाजिरे वर्तमानाः सर्वे प्राणिनो विदुद्रुवुः । दण्डोद्यतमुद्यतदण्डम् ।  
+३६ ॥ पितामहो यमं साक्षाद्दर्शयित्वा स्वदिव्यमूर्त्या प्रत्यक्षो भूत्वा ।  
+३७ ॥ नञ्द्वयेन न हन्तव्यो न हन्तव्य इत्यावृत्तिः ।  
+३८ ॥ वरो देवगणावध्यत्वरूपः ।  
+३९ ॥ अनृतमनृतवचनं कुर्यात् । मदाज्ञामुल्लङ्घयेति शेषः । त्रैलोक्यमिति । सर्वसमष्टित्वान्ममेति भावः ।  
+४० ॥ ननु त्वद्दत्तवरतया तव प्रियो यदि रावणस्तर्हि मुक्तोऽपि कालदण्डः किं कुर्यात्तत्राहक्रुद्धेनेति । प्रियाप्रिये । समाहारद्वन्द्वः । मम्प्रियाप्रियप्राणिविषये क्रुद्धेन त्वयायं विप्रमुक्तः स्वविषयभूतास्ताः सर्वाः प्रजा निर्विशेषं यथा भवति तथा संहरत एव ।  
+४१ ॥ सर्वेषां प्राणिनां ब्रह्मसृष्टप्राणिमात्रस्य विनिपातन इत्यर्थः । सर्वमृत्युपुरस्कृतः । तत्पुरुषो बहुव्रीहिश्च ।  
+४३ ॥ उभयत इति । दण्डपातेऽपि रावणजीवने दण्डस्यानृतत्वं रक्षोमरणे मदुक्तवरवचनस्यानृतत्वमित्यर्थः ।  
+४५ ॥ प्रभविष्णुः स्वामी ।  
+४६ ॥ यतो मया हन्तुं न शक्यस्तस्मादिदानीं मया किं नु कर्तुं शक्यं योग्यम् । इति संचिन्त्येति शेषः ।  
+४७ ॥ अस्य रक्षसो दर्शनाच्चक्षुष्पथात्प्रणश्याभ्यन्तर्हितो भविष्यामीत्युक्त्वा । ब्रह्मणमिति शेषः ।  
+४८ ॥ तं जित्वा । भगवत्कृपयेति शेषः ।  
+४९ ॥ हृष्टः । ब्रह्मणः सत्यपरिपालनं संवृत्तमिति यमादीनां हर्षः ।  
+५० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे द्वाविंशः सर्गः ।  
+२२ ॥ तत इति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -144,6 +166,16 @@ Congratulating him upon his victory (_jayena vardhayitvā_), Mārīca and the ot
 
 Then, journeying toward Rasātala (_rasātalaṃ gacchan_), he entered the ocean, the storehouse of waters (_payasāṃ nidhim_), inhabited by hosts of Daityas and serpents (_daityoraga-gaṇādhyuṣṭam_) and well guarded by Varuṇa (_varuṇena surakṣitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रसातलं जिगमिषुः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रसातलं गच्छन् पयसां निधिं प्रविष्टः । मार्गवशादिति शेषः ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -174,6 +206,16 @@ Then, journeying toward Rasātala (_rasātalaṃ gacchan_), he entered the ocean
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Proceeding to the city of Bhogavatī, ruled by Vāsuki (_bhogavatīṃ ... purīṃ vāsuki-pālitām_), and bringing the Nāgas under his sway (_kṛtvā nāgān vaśe_), he went joyfully onward to the jeweled city of Maṇimayī (_yayau maṇimayīṃ purīm_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भोगवती समुद्रादधः पाताललोकवर्तिनी नागानां पुरी । तस्यां नागान्वशे कृत्वा स्वीयत्वेन स्थापयित्वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भोगवती नाम समुद्राधः पाताललोकवर्तिनी नागपुरी । तत्र नागान् स्ववशे कृत्वा स्वीयत्वेन स्थापयित्वा ॥ ५ ॥
 </details>
 </details>
 
@@ -208,6 +250,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 There dwelt the boon-endowed Daityas known as the Nivātakavacas (_nivātakavacās tatra daityā labdha-varā vasan_); approaching those beings, the rākṣasa challenged them to combat (_yuddhāya samupāhvayat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वसन्नित्यडभाव आर्षः । लब्धवराः । ब्रह्मणः सकाशादिति भावः । अत एवाग्रे भगवता तैः सह रावणस्य सख्यकारणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वसन् अवसन् । लब्धवराः । ब्रह्मणइतिशेषः ॥ ६-१० ॥
 </details>
 </details>
 
@@ -375,6 +427,16 @@ Thereupon Grandfather Brahmā, the imperishable refuge of the three worlds (_pit
 
 Halting that martial combat of the Nivātakavacas (_nivātakavacānāṃ tu nivārya raṇa-karma tat_), the ancient Grandfather spoke words laden with clear and certain meaning (_vākyam uvāca viditārthavat_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वृद्धोऽनादिवृद्धः । सर्वदेवासुरकूटस्थ इत्यर्थः । विदितार्थवत्सुस्पष्टावगताभिधेयम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वृद्धः सर्वदेवासुरकूटस्थः । विदितार्थवत् वाक्यमित्यन्वयः ॥ ११-१२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -444,6 +506,20 @@ At Brahmā’s counsel, Rāvaṇa seals a fire-witnessed alliance with the Nivā
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Therefore, friendship between this rākṣasa and yourselves pleases me (_rākṣasasya sakhitvaṃ ca bhavadbhiḥ saha rocate_); and among friends all possessions are held undivided (_avibhaktāś ca sarvārthāḥ suhṛdām_)—of this there is no doubt!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रोचते । कर्तव्यत्वेन ममेति शेषः । सख्यफलमाह-अविभक्ताश्चेति । सर्वार्था धनधान्यादिसमस्तभोगोपकरणपदार्था जयाजयाद्यभिमानाश्च सुहृदामविभक्ताः साधारणभूताः ।
+
+ततो भगवद्वचनानन्तरम् ।
+
+उपधार्य सखित्वेनानुसृत्य । समाप्तवान्प्राप्तवान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रोचते । कर्तव्यत्वेन ममेति शेषः । सख्यप्रयोजनं दर्शयति- अविभक्ता इति ॥ १३-१५ ॥
 </details>
 </details>
 
@@ -538,6 +614,13 @@ Duly honored with wealth and hospitality by them according to custom (_arthatas 
 
 Then, having mastered and acquired one hundred of their illusions (_upadhārya māyānāṃ śatam ekaṃ samāptavān_), he roamed through Rasātala in search of the city of the Lord of Waters (_salilendra-purānveṣī bhramati sma rasātalam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपधार्य अनुसृत्य । मायानां असुरमायायोगविद्यानाम् ॥ १६ ॥
+
+तत इत्यादि श्लोकचतुष्कमेकं वाक्यम् ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -576,6 +659,18 @@ Then, having mastered and acquired one hundred of their illusions (_upadhārya m
 **17:** Next, proceeding to the city named Aśmanagara, held by the Kālakeyas (_aśmanagaraṃ nāma kālakeyair adhiṣṭhitam_), he slew the fiercely mighty Kālakeyas there (_hatvā tatra balotkaṭān_),
 
 **18:** And with his sword he cut down Śūrpaṇakhā’s husband (_śūrpaṇakhyāś ca bhartāram asinā prācchinat_)—his own powerful, exceedingly mighty brother-in-law Vidyujjihva (_śyālaṃ ca balavantaṃ ca vidyujjihvaṃ balotkaṭam_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्यालत्वादिगुणकमपि विद्युज्जिह्वमच्छिनत् । श्यालोऽत्र भगिनीपतिः ।
+
+नृशंसत्वाद्रावणीयान्‌राक्षसाञ्जिह्वया संलिहन्तमास्वादयन्तम् । भक्षयन्तमिति यावत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+श्यालस्य च्छेदे निमित्तमाह । राक्षसान् स्वकीयान् जिह्वया संलिहन्तं आस्वादयन्तं भक्षयन्तमिति यावत् ॥ १८-२० ॥
 </details>
 </details>
 
@@ -651,6 +746,16 @@ After cutting down Vidyujjihva and four hundred Daityas in an instant, Rāvaṇa
 
 And there he saw stationed the cow Surabhi, pouring forth milk (_kṣarantīṃ ca payas tatra surabhiṃ gām avasthitām_), from the streaming flow of whose milk arose the ocean named Kṣīroda, the Sea of Milk (_yasyāḥ payobhiniṣyandāt kṣīrodo nāma sāgaraḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्र वरुणालये स्थितां सुरभिं गां चापश्यदित्यनुकर्षः । सागर इति । समभवदिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुरभिमित्यत्रापि अपश्यदित्यनुकर्षः । सागर इति । समभवदिति शेषः ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -681,6 +786,11 @@ And there he saw stationed the cow Surabhi, pouring forth milk (_kṣarantīṃ 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Rāvaṇa beheld there that supreme fire-stick—the very mother—of the lord of bulls (_govṛṣendra-varāraṇim_), [and that Sea of Milk] from which springs the cool-rayed moon, maker of night (_yasmāc candraḥ prabhavati śīta-raśmir niśākaraḥ_),
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गोवृषेन्द्रस्य रुद्रवृषभस्य वरारणिं साक्षान्मातरं । यस्माच्चन्द्र इति । इन्दूत्पादकः क्षीरसमुद्र इत्यर्थः । एवमुत्तरत्रापि यच्छब्दा व्याख्येयाः ॥ २२ ॥
 </details>
 </details>
 
@@ -877,6 +987,11 @@ _____________
 
 Just as he proclaimed his name when departing Yama’s city at the close of Sarga 22, Rāvaṇa broadcasts his identity (_nāma viśrāvya_) and lets loose a triumphant roar before exiting Varuṇa’s submarine realm. **Śivasahāya** paraphrases 7.23.52–53 cleanly: hearing the minister’s speech, Rāvaṇa emerges from Varuṇa’s palace, retraces his exact route back to the sky (_nabhastala-gataḥ_), and heads homeward toward Laṅkā—a return journey that in Sarga 24 will bring the fateful curse of the abducted women upon his head.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वधभोजिनामिति । ह्रस्व आर्षः । स्वधाभोजिनां पितॄणां । स्वधा पितृभक्षं कव्यम् ॥ २३-२४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -909,6 +1024,11 @@ Just as he proclaimed his name when departing Yama’s city at the close of Sarg
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 She whom men in the world call by name Surabhi (_yāṃ bruvanti narā loke surabhiṃ nāma nāmataḥ_); having reverently circumambulated that most wondrous cow (_pradakṣiṇaṃ tu tāṃ kṛtvā ... paramādbhutām_), Rāvaṇa—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यं क्षीरसमुद्रम् । स्वधभोजिनामित्यार्षो ह्रस्वः । स्वधाभोजिनां पितॄणाम् । स्वधा पितृभक्ष्यं कव्यम् । देवानाममृतवत् ।
 </details>
 </details>
 
@@ -949,6 +1069,16 @@ Entering Varuṇa’s cloud-white, cascade-ringed citadel, Rāvaṇa slaughters 
 
 —entered that dread abode, guarded by manifold forces (_praviveśa mahāghoraṃ guptaṃ bahuvidhair balaiḥ_); thereupon he beheld Varuṇa’s supreme mansion (_dadṛśe varuṇasya gṛhottamam_), brimming with hundreds of water-cascades (_dhārā-śatākīrṇam_), gleaming like an autumn cloud (_śāradābhra-nibham_), and ever filled with joy (_nitya-prahṛṣṭam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१ वारुणो वरुणस्यायम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धाराशताकीर्णं जलधाराशतैराकीर्णम् ॥ २५-२६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -980,6 +1110,11 @@ Entering Varuṇa’s cloud-white, cascade-ringed citadel, Rāvaṇa slaughters 
 
 Then, though struck by them in combat, he slew the army commanders (_hatvā balādhyakṣān samare taiś ca tāḍitaḥ_), and thereupon said to the warriors (_abravīc ca tato yodhān_): “Let your king be swiftly informed (_rājā śīghraṃ nivedyatām_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तैर्वरुणबलाध्यक्षैस्ताडितस्तांश्च समरे हत्वाभिताड्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1010,6 +1145,16 @@ Then, though struck by them in combat, he slew the army commanders (_hatvā bal�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Say: ‘Rāvaṇa has arrived seeking battle (_yuddhārthī rāvaṇaḥ prāptaḥ_)—let combat be granted to him (_tasya yuddhaṃ pradīyatām_), or else declare with joined palms (_sāñjaliḥ_), “I am vanquished (_nirjito ’smi_),” and you shall have no fear (_na bhayaṃ te ’sti_)!’”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+युद्धं वा दीयतां साञ्जलिर्निर्जितोऽस्मीति वा वद । एवं चेत्ते भयं नास्तीति रावणोऽब्रवीदिति वो राजा निवेद्यतामित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निर्जितोस्मीति वद । एवं चेत्ते भयं नास्तीत्यब्रवीदिति निवेद्यतामित्यन्वयः ॥ २७ ॥
 </details>
 </details>
 
@@ -1044,6 +1189,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 In the meantime, the enraged sons and grandsons of high-souled Varuṇa sallied forth (_kruddhā varuṇasya mahātmanaḥ putrāḥ pautrāś ca niṣkrāman_), along with Gau and Puṣkara as well (_gauś ca puṣkara eva ca_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गौश्च पुष्करश्चेति पुत्राणां पौत्राणां च बलाध्यक्षौ ॥ २८-३३ ॥
 </details>
 </details>
 
@@ -1107,6 +1257,11 @@ Endowed with valorous virtues (_vīrya-guṇopetāḥ_) and surrounded by their 
 
 Thereupon a dreadful, hair-raising battle broke out (_yuddhaṃ samabhavad dāruṇaṃ romaharṣaṇam_) between the sons of the Lord of Waters (_salilendrasya putrāṇām_) and the sagacious Rāvaṇa (_rāvaṇasya ca dhīmataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वरुणपुत्राणां रावणस्य च रोमहर्षणं युद्धं समभवदित्यन्वयः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1146,6 +1301,11 @@ When Rāvaṇa’s airborne ministers scatter Varuṇa’s army, Varuṇa’s so
 
 By the exceedingly valorous ministers of the ten-necked rākṣasa (_amātyaiś ca mahāvīryair daśagrīvasya rakṣasaḥ_), that entire army of Varuṇa was struck down in an instant (_vāruṇaṃ tad balaṃ kṛtsnaṃ kṣaṇena vinipātitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रावणामात्यैश्च वारुणं बलं सर्वं पातितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1179,6 +1339,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seeing their own army thus afflicted in battle (_samīkṣya sva-balaṃ saṅkhye_), the sons of Varuṇa, tormented by a net of arrows (_arditāḥ śara-jālena_), drew back from the ground engagement (_nivṛttā raṇa-karmaṇaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वरुणस्य सुताः प्रथमं महीतलगता एव रावणेन युद्धमकुर्वन् । तत्र रावणामात्यैराकाशस्थैर्निपातितं स्वबलं दृष्ट्वा तादृशयुद्धस्थाननुरूपतां विचार्य युद्धानिवृत्ता महीं त्यक्त्वा स्वयमप्याकाशमेव गता इत्यर्थः ।
 </details>
 </details>
 
@@ -1244,6 +1409,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having reached that equal vantage ground (_tulyaṃ sthānam avāpya tat_), a mighty, tumultuous aerial battle ensued between them (_mahad āsīt ... ākāśa-yuddhaṃ tumulam_), like that between gods and Dānavas (_deva-dānavayor iva_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तुल्यं स्थानमाकाशलक्षणम् । आकाशे युद्धमाकाशयुद्धम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्थानं आकाशरूपं । आकाशे युद्धं आकाशयुद्धम् ॥ ३४-३९ ॥
 </details>
 </details>
 
@@ -1445,6 +1620,16 @@ Those chariots of theirs, together with their horses and slain charioteers (_rat
 
 Yet abandoning their chariots, those heroic sons of high-souled Varuṇa (_tyaktvā rathān putrā varuṇasya mahātmanaḥ_) remained poised in the sky through their own power (_ākāśe viṣṭhitāḥ śūrāḥ sva-prabhāvāt_) and felt no distress (_na vivyathuḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आकाशे विष्ठिताः सहजदेवतात्वप्रयुक्तवैभवेनाकाश एव स्थिता न विव्यथुश्च व्यथिताश्च नाभवन् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वप्रभावात् देवतात्वप्रभावात् ॥ ४०-४५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1549,6 +1734,11 @@ _________________
 
 Then the enraged Ten-Neck, bursting forth like the fire of cosmic dissolution (_kālāgnir iva nirgataḥ_), struck them in their vital spots (_teṣāṃ marmasv atāḍayat_) with exceedingly terrible showers of arrows (_śara-varṣair mahāghoraiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तेनैव रावणप्रयुक्तशरवर्षेण । षष्टिहायनाः षष्टिवर्षाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1617,6 +1807,11 @@ Thereupon, overwhelmed by that very onslaught, those foot-warriors suddenly sank
 
 **46:** Shattered and hurled aside, those heroic foot-warriors collapsed (_apaviddhās tu te vīrā viniṣpetuḥ padātayaḥ_), like sixty-year-old bull elephants sunk into a deep mire (_mahāpaṅkam ivāsādya kuñjarāḥ ṣaṣṭihāyanāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+षष्टिहायनं परिमाणं येषां ते षष्टिहायनाः ॥ ४६-४९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1651,6 +1846,11 @@ _________________
 
 Beholding those exceedingly mighty sons sinking and distraught (_sīdamānān sutān dṛṣṭvā vihvalān sumahaujasaḥ_), Rāvaṇa roared aloud in exultation like a great raincloud (_nanāda rāvaṇo harṣān mahān ambudharo yathā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुतान्वरुणस्येति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1681,6 +1881,14 @@ Beholding those exceedingly mighty sons sinking and distraught (_sīdamānān su
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, loosing mighty roars (_mahānādān muktvā_), the rākṣasa struck down Varuṇa’s sons (_hanti sma vāruṇān_) with showers of varied weapons (_nānā-praharaṇopetaiḥ_), as a cloud lashes the earth with streaming downpours (_dhārāpātair ivāmbudaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वारुणान्वरुणपुत्रान् ।
+
+शतैराकीर्णं व्याप्तम् । प्रहृष्टं प्रहृष्टजनम् ।  
+२७ ॥ गौश्च पुष्करश्च पुत्राणां पौत्राणां च बलाध्यक्षौ ।
 </details>
 </details>
 
@@ -1786,6 +1994,11 @@ _________________
 
 “—Varuṇa, whom you challenge in battle, has gone to listen to Gandharva music (_gāndharvaṃ varuṇaḥ śrotuṃ yaṃ tvam āhvayase yudhi_); therefore, O hero, what does it avail you to toil in vain now that the king is gone (_tat kiṃ tava vṛthā vīra pariśramya gate nṛpe_)? As for the heroic princes who were present here, they have been vanquished by you (_ye tu sannihitā vīrāḥ kumārās te parājitāḥ_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वरुणस्यायं वारुणः ॥ ५०-५४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1819,6 +2032,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing those words, the lord of rākṣasas proclaimed his own name aloud (_tac chrutvā nāma viśrāvya cātmanaḥ_), and loosing a roar of exultation (_harṣān nādaṃ vimuñcan vai_), departed from Varuṇa’s abode (_niṣkrānto varuṇālayāt_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्तस्माद्धे वीर, नृपे तथागते इह वृथा परिश्रम्य तव किम्, न किमपि ।
 </details>
 </details>
 

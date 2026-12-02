@@ -41,6 +41,12 @@ Dispatched by Sugrīva to find Vaidehī, the monkey chieftains tirelessly search
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Thus forth in quest of Sitá 
+The legions King Sugríva.
+</details>
+
 <details><summary>मूलम्</summary>
 
 दर्शनार्थं तु वैदेह्याः सर्वतः कपिकुञ्जराः ।  
@@ -83,6 +89,18 @@ everywhere with post-hast for a glimpse of Vaidehi. [4-47-1]
 
 Commanded (_vyādiṣṭāḥ_) by the monkey king to go in every direction in order to find Vaidehī (_darśanārthaṃ tu vaidehyāḥ_), those elephant-like monkeys sped straightway (_añjasā_) as instructed (_yathoktam_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथ प्रस्थितानां वानराणां वृत्तान्तमाह दर्शनार्थमिति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दक्षिणातिरिक्तदिग्गतानां वानराणां वृत्तान्तं वर्णयितुमाह-- दर्शनार्थमिति  
+। ये कपिकुञ्जराः वैदेह्याः दर्शनार्थं कपिराजेन सर्वतः सर्वदिक्षु  
+व्यादिष्टा नियुक्तास्ते यथोक्तमुक्तमनतिक्रम्य अञ्जसा अनायासेन जग्मुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -92,6 +110,15 @@ Commanded (_vyādiṣṭāḥ_) by the monkey king to go in every direction in o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To many a distant town they hied 
+By many a lake and river's side.
+
+As their great sovereign's order taught, 
+Through valleys, plains, and groves they sought.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -139,6 +166,31 @@ mountains. [4-47-2]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 On all sides they searched lakes, river-thickets (_sarit-kakṣān_), open clearings (_ākāśam_), cities, regions rendered impassable by rivers (_nadī-durgān_), and lands.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आकाशम् । वनगिर्यनावृतप्रदेशमित्यर्थः । नदीदुर्गा नीति । नदीप्रवाहैर्गन्तुमशक्या देशा नदीदुर्गास्तान् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तदेव विवृणोति-सरांसीत्यादिना । कक्षान् गुल्मान् । लतागृहानित्यर्थः । आकाशं वृक्षगुल्मादिरहितप्रदेशम् । नदीदुर्गान् नदीभि दुर्गमान् ।  
+स सरांसि सरित्कक्षान् इति पाठः । सरित्कक्षान् नदीकुञ्जान । नदीदुर्गान् नदीभिर्दुर्गमान् प्रदेशान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदेव विवृणोति सरांसीत्यादिना । कक्षान् गुल्मान् । लतागृहानित्यर्थः ।  
+आकाशं वृक्षगुल्मादिरहितप्रदेशम् । नदीदुर्गान् नदीभिर्दुर्गमान् ॥  
+४।४७।२,३ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स सरांसि सरित्कुक्षान् इति पाठः । सरित्कुक्षान् नदीकुञ्जान् । नदीदुर्गान् नदीभिर्दुर्गमान् प्रदेशान् ॥ ४।४७।२,३ ॥
+
+धृता नियुक्ताः
 </details>
 </details>
 
@@ -196,6 +248,14 @@ woodlands, and thick forests of those provinces. [4-47-3]
 
 All the monkey troop-leaders, thoroughly instructed (_samākhyātāḥ_) by Sugrīva, searched the regions there along with their mountains, woods, and deep forests (_sa-śaila-vana-kānanān_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । ते प्रेषिता वानराः सरःप्रभृतीन् विचिन्वन्ति व्यचिन्वन्
+
+तदेव भङ्यन्तरेणाह-- सुग्रीवेणेति । सुग्रीवेण समाख्याताः सम्यगुपदिष्टाः  
+सर्वे वानरयूथपाः विचिन्वन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -205,6 +265,12 @@ All the monkey troop-leaders, thoroughly instructed (_samākhyātāḥ_) by Sugr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They toiled unresting through the day: 
+At night upon the ground they lay
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -252,6 +318,27 @@ earth by day, and at nighttimes they used to come together onto earth at schedul
 
 Having searched throughout the day (_vicitya divasam_), all those monkeys, firmly intent upon finding Sītā (_sītādhigamane dhṛtāḥ_), came together upon the ground at nightfall (_niśā-kāleṣu_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिवसमित्यत्यन्तसंयोगे द्वितीया । धृता उद्युक्ताः । मेदिन्यां सर्वाधारभूतायाम् । निद्रासौकर्यार्थमिति भावः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विचित्येति । धृताः तत्पराः ।  
+धृता नियुक्ताः ।
+
+विचित्येति श्लोकोक्तं विवृणोति-सर्वेति । सर्वर्तुकामान् काम्यन्त इति कामाः पुष्पफलादयः, सर्वर्तु एवमिति । गुहां मतङ्गाश्रमस्थऋश्यमूकगुहां सीताभरणनिक्षेपस्थानभूताम् ।  
+ते वानराः सर्वेष्वहःसु दिवसेषु सीतां विचित्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रकारमाह-- विचित्येति । सीताधिगमने सीतादर्शने धृता निश्चिताः सर्वे  
+वानराः दिवसं विचित्य पृथक् पृथग्गत्वा अन्वीक्ष्य निशाकालेषु मेदिन्यां  
+सर्वसंमतिविषयीभूतभूमौ समायान्ति संघीभूय प्राप्नुवन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -261,6 +348,12 @@ Having searched throughout the day (_vicitya divasam_), all those monkeys, firml
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where the tall trees, whose branches swayed 
+Beneath their fruit, gave pleasant shade.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -316,6 +409,33 @@ which is intolerable and then they are driven out.
 
 Reaching trees in those regions that bore blossoms of every season and were laden with fruit (_saphala-drumān_), those monkeys made their nightly beds (_rajanīṃ śayyāṃ cakruḥ_) there on every single day (_sarveṣv ahaḥsu_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तेषु देशेषु सर्वर्तुकान्नित्यसंनिहितसर्वर्तुयुक्तान्, अत एव सदासफलद्रुमान्सर्वेष्वहःसु विचयनसमये समासाद्य कामं प्राप्य, रजनीं रजन्यां शय्यां चक्रुः । तादृशवृक्षवत्त्वं च देशस्य रामप्रसादात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विचित्येति श्लोकोक्तं विवृणोति सर्वेति । सर्वर्तुकामान् काम्यन्त इति  
+कामाः पुष्पफलादयः, सर्वर्तुसम्भवफलपुष्पादियुक्तानित्यर्थः । सफलान्  
+वानरैरुपभूज्यमानत्वेन सफलान् द्रुमानासाद्य सर्वेष्वहस्सु  
+एकमासान्तर्गतसर्वदिनेषु रजनीं रजन्यामेव शय्यां चक्रुः ।  
+अनेनाहारविश्रमादिकमहस्सु नास्तीत्यवगम्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ते वानराः सर्वेष्वहस्सु दिवसेषु सीतां विचित्य सर्वर्तुकामान् सार्वकालिकपुष्पफलयुक्तान् सफलान् तत्तत्कालीनफलयुक्तांश्च द्रुमानासाद्य फलादिभक्षणार्थं रजनीं रजन्यां शय्यां चक्रुरिति योजना । अनेन आहारविश्रमादिकम् अहस्सु नास्तीत्यवगम्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह-- सर्वर्तुकानिति । ते वानराः सर्वेषु देशेषु अहस्सु  
+विचित्येति शेषः, सर्वर्तुकान् सर्वकालं संनिहितसर्वऋतून् सफलाः  
+सर्वऋतूचितफलसहिताः ये द्रुमास्तान् रजनीं रजन्यामासाद्य प्राप्य शय्यां  
+शयनं चक्रुः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -333,6 +453,15 @@ When the appointed month expires on the thirtieth day, Vinata from the east, Śa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, when a weary month was spent, 
+Back to Prasravan's hill they went,
+
+And stood with faces of despair 
+Before their king Sugrívae.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -378,6 +507,42 @@ with Rama awaiting the return of monkeys. [4-47-6]
 
 Counting that day [of departure] as the first (_tad ahaḥ prathamaṃ kṛtvā_), when the month was complete (_māse_), those elephant-like monkeys returned to Mount Prasravaṇa in despair (_nirāśāḥ_) and met with the monkey king.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदहः प्रस्थानादिवसं प्रथमं कृत्वा गताः । पुनर्मासे गते निराशाः सीतालाभे प्रस्रवणं गता आगताः, कपिराजेन संगम्य स्थिता इत्यन्वयः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अस्य ऋश्यमूकस्य गुहां सीताभरणस्थानभूताम् ।  
+२५ ॥ इति श्रीगोविन्द° श्रीरामा°मुक्ताहारा°किष्किन्धाकाण्डव्याख्याने षट्चत्वारिंशः सर्गः ।  
+४६ ॥ अथ दक्षिणेतरदिग्गतवानरागमनं सप्तचत्वारिंशे-दर्शनार्थं त्वित्यादि । यथोक्तं देशम् ।  
+२५ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां चट्चत्वारिंशः सर्गः ।  
+४६ ॥ अथ प्रस्थितानां वानराणां वृत्तान्तमाह-दर्शनार्थमिति ।  
+तदहः प्रस्थानदिनं प्रथमं कृत्वा तदारभ्य मासे पूर्णे सति । निराशाः सीतान्वेषणे निरुत्साहाः सन्तः । कपिराजेन सङ्गम्य तस्मै स्वागमनं निवेद्येत्यर्थः । प्रस्रवणं माल्यवन्तं गताः ।  
+तदहः इति । प्रस्थानविशिष्टमहः । निराशाः, अभवन्निति शेषः ॥ टीका-इदानीं तेषां प्रतिप्रयाणमाह-तदह इति । सङ्गम्य कपिराजेन ण्यादिष्टां इति शेषः । प्रस्थानदिवसं प्रथममादिमं कृत्वा मासे संपूर्णे इति शेषः । सीतादर्शनाभावेन निराशाः सन्तः, प्रस्रवणपृष्ठ्यमूकं गताः प्राप्ता इति सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदहः प्रस्थानदिनं प्रथमं कृत्वा तदारभ्य मासे पूर्णे सति निराशाः  
+सीतान्वेषणे निरुत्साहाः सन्तः कपिराजेन सङ्गम्य तस्मै स्वागमनं  
+निवेद्येत्यर्थः, प्रस्नवणं माल्यवन्तं गताः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदह इति । प्रस्थानविशिष्टमहः । निराशाः, अभवन्निति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । तत् अन्वेषणाज्ञापनसंबन्धि अहो दिनं प्रथमं कृत्वा प्रथमत्वेन  
+परिगणय्य मासे मासान्तदिवसे त्रिंशत्तमे इत्यर्थः, प्रस्रवणं गताः निराशाः  
+सीतादर्शनविषयकाशारहिताः अप्राप्तसीतावृत्तान्ता इत्यर्थः, कपिकुञ्जराः  
+कपिराजेन संगम्य अतिष्ठन्निति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -387,6 +552,12 @@ Counting that day [of departure] as the first (_tad ahaḥ prathamaṃ kṛtvā_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus, having wandered through the east, 
+Great Vinata his labours ceased,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -429,6 +600,29 @@ Sugreeva had advised, but without finding Seetha there. [4-47-7]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having searched the eastern quarter as instructed (_yathoktām_) together with his ministers, Vinata of mighty strength returned without having seen Sītā (_adṛṣṭvā sītām_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एवं सामान्येन वानरागमनमुक्त्वा प्रत्येकं च दर्शयति-विचित्येद्यादिना । सचिवैः सहायभूतैः ।  
+एकैकस्यागमनमाह-विचित्येत्यादिना ॥ ७-११ ॥ लतावितततन्तताः लताभिर्विततताः सन्तताश्च तिर्यगूर्ध्वं च व्याप्ताः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं सामान्येन वानरागमनमुक्त्वा प्रत्येकं च दर्शयति विचित्येद्यादिना ।  
+सचिवैः सहायभूतैः ॥ ४।४७।७,८ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एकैकस्यागमनमाह विचित्येत्यादिना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदागमनप्रकारमाह-- विचित्येत्यादिभिः । महाबलो विनतः उक्तामादिष्टां  
+पूर्वां दिशं यथावत् विचित्य सीतामदृष्ट्वा आजगाम
 </details>
 </details>
 
@@ -486,6 +680,12 @@ direction along with his army, but he too came back as Seetha is undiscovered th
 
 And having thoroughly searched the entire northern quarter (_diśam apy uttarāṃ sarvām_), that great monkey Śatabali likewise returned at that time with his army, seized with fear (_bhītaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दिशमिति । शतबलिर्वीरः उत्तरां दिशं विविच्य विचित्य सीतामदृष्ट्वेति शेषः,  
+आगतः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -495,6 +695,20 @@ And having thoroughly searched the entire northern quarter (_diśam apy uttarā�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And weary of the fruitless pain 
+Returned to meet the king again,
+
+Brave S'atabali to the north 
+Had led his Vánarons forth.
+
+Now to Sugríva he sped 
+With all his host dispirited.
+
+Sushen the western realms had sought. And homeward now his legions brought.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -540,6 +754,22 @@ approached Sugreeva. [4-47-9]
 
 Suṣeṇa too, having searched the western quarter together with his monkeys, returned when the month was fulfilled (_māse pūrṇe_) and approached Sugrīva (_sugrīvam upacakrame_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपचक्रमे प्राप्तः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उपचक्रमे उपागतः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुषेण इति । सुषेणः पश्चिमां दिशं विविच्य सीतामलब्ध्वेति शेषः,  
+सुग्रीवमुपचक्रमे प्राप
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -549,6 +779,18 @@ Suṣeṇa too, having searched the western quarter together with his monkeys, r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+All to Sugriva came, where still 
+He sat with Ráma on the hill.
+
+Before their sovereign humbly bent 
+And thus addressed him reverent:
+
+'On every hill our steps have been, 
+By wood and cave and deep ravine;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -595,6 +837,17 @@ with Rama on the peak of Mt. Prasavana and spoke this to him. [4-47-10]
 
 Approaching and saluting (_abhivādya ca_) Sugrīva, who was seated together with Rāma upon the ridge of Mount Prasravaṇa (_prasravaṇa-pṛṣṭha-stham_), they spoke these words:
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रस्रवणपृष्ठस्थं प्रस्रवणाग्रस्थम् । रामेण सहासीनम्, रामेण सहितमित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । रामेण सह आसीनं प्रस्रवणगिरिस्थं तं सुग्रीवं समासाद्य अभिवाद्य च  
+इदमब्रवीत्, यूथत्रयमिति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -614,6 +867,12 @@ Reporting that they have searched every mountain, forest, cavern, and giant crea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And all the wandering brooks we know 
+throughout the land that seaward flow,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -686,6 +945,39 @@ and immense shrubby hutches that are thickly entwined with climber plants have a
 
 **12:** “All the caverns that were proclaimed by you (_yāś ca te parikīrtitāḥ_) have been searched, and searched too are the vast thickets overspread with tangled creepers (_latā-vitata-saṃtatāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सागरान्ताः सागरमध्यवर्तिद्वीपाः ।
+
+लताविततैर्ल-
+
+वित इति शेषः ।  
+१९ ॥ मेरुं महामेरुम् । न विन्दे न लभे ।  
+२० ॥ किमब्रवीत्तदाह - इदानीमिति । मे मया स्मृतम् । किं स्मृतं तदाह - यथेति ।  
+२१ ॥ तदा पूर्वकाले । अस्मिन्नाश्रममण्डले वाली यदा प्रविशेत्तदास्य मूर्धा शतधा भवेदिति हरीश्वरो मतङ्गेन शप्तः ।  
+२२ ॥ तत्र मतङ्गाश्रमे । निरुद्विग्नो निर्भयः । आसाद्य स्थितस्य मम । समीपमिति शेषः । न विवेशेत्यन्वयः ।  
+२३ ॥ तदा । जातशापकृतादिति शेषः । गुहाम् । ऋष्यमूकस्थेति शेषः ।  
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे षट्चत्वारिंशः सर्गः ।  
+यथोक्तम् । स्वस्वान्वेषणीयतयोक्तं देशमनतिक्रम्येत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वनानि क्षुद्रवनानि । गहनानि महावनानि । सागरान्ताः समुद्रतीराणि । लताविततसन्तताः लताभिर्वितताआः व्याप्ताः सन्तताः सर्वेर्तुकामान् सार्वकालिकपुष्पफलयुक्तान् सफलान् तत्तत्कालीनफलयुक्तांश्च द्रुमा नासाद्य फलादिभक्षणार्थं रजनीं रजन्यां शय्यां चक्रुरिति योजना । अनेन आहार विश्रमादिकम् अहस्सु नास्तीत्यवगम्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वनानि क्षुद्रवनानि गहनानि महावनानि सागरान्ताः समुद्रतीराणि  
+लताविततसन्तताः लताभिर्वितताः व्याप्ताः निरन्तरा इति महागुल्मविशेषणम् ॥  
+४।४७।११,१२ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+लताविततसन्तताः लताभिर्वितताः सन्तताश्च तिर्यगूर्ध्वं च व्याप्ता इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -696,6 +988,18 @@ and immense shrubby hutches that are thickly entwined with climber plants have a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Our feet by thy command have traced 
+the tangled thicket and the waste,
+
+and dens and dingles hard to pass 
+for creeping plants and matted grass
+
+Well have we searched with toil and pain, 
+And monstrous creatures have we slain
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -748,6 +1052,37 @@ shapes, and the impassable provinces are searched high and low, time and again. 
 
 “In impenetrable, scarcely accessible, and rugged tracts (_durgeṣu viṣameṣu ca_), creatures of gigantic proportions (_sattvāny atipramāṇāni_) have been inspected and slain; and whatever dense regions exist have been searched again and again (_punaḥ punaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सम्भवफलपुष्पादियुक्तानित्यर्थः । सफलान् वानरैरुपभुज्यमानत्वेन सफलान् । द्रुमानासाद्य । सर्वेष्वहस्सु एकमासान्तर्गतसर्वादिनेषु । रजनीं रजन्यामेव । शय्यां चक्रुः । अनेनाहारविश्रमादिकमहस्सु नास्तीत्यवगम्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गहनेषु दुष्प्रवेशेषु, नानाद्वीपेष्वित्यर्थः । दुर्गेषु दुःखेन  
+गन्तव्येषु, निम्नोन्नतेष्वित्यर्थः । अतिप्रमाणानि अतिमात्रशरीराणि  
+विचितानि, किमयं रावणः उत नेतीति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सत्त्वान्यतिप्रमाणानि, रावणभ्रान्त्येति भावः । तर्हि को वा सीतां द्रक्ष्यतीत्यपेक्षायामाह उदारेति ॥ ४।४७।१३,१४ ॥
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां सप्तचत्वारिंशः सर्गः ॥ ४७ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह विचिता इति । पर्वतादयो विचिता अस्माभिरिति शेषः ।  
+श्लोकद्वयमेकान्वयि ॥ ४।४७।११,१२ ॥
+
+गहनेष्विति । गहनादिविद्यमानानि अतिप्रमाणानि अतिबृहच्छरीराणि सत्त्वानि  
+अन्वेषणप्रतिबन्धकीभूतप्राणिजातानि विचितानि च
+
+ये इति । ये गहना वृक्षादिपिहितत्वादिना दुर्गमास्ते देशाः पुनः  
+पुनर्विचिताः । अर्धं पृथक्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -759,6 +1094,15 @@ shapes, and the impassable provinces are searched high and low, time and again. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But Hanumánoblest mind 
+The Maithil lady yet will find;
+
+For to his quarter of the sky 
+The robber fiend was seen to fly,'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -823,6 +1167,30 @@ which Seetha is taken away." Thus, monkey chiefs reported to their king Sugreeva
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O lord of monkeys, Hanūmān of noble strength and lineage (_udāra-sattvābhijanaḥ_) will surely discover Maithilī; for Hanūmān, son of the Wind-god, has taken that very quarter (_diśaṃ tu yām eva_) to which Sītā went!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमत्किष्किन्धाकाण्डे  
+सप्तचत्वारिंशः सर्गः ॥ ४७ ॥
+
+उदारसत्त्वः श्रेष्ठसत्त्वो ऽभिजनो वंशो यस्य स उदारसत्त्वाभिजनः ।  
+महाबलवतः पुत्र इति सीतादर्शने प्रथमो हेतुः । महात्मा महाधैर्य इति  
+द्वितीयः । दिशं त्वित्यादिना तृतीयो हेतुः । इति अब्रुवन् वानरा इति  
+पूर्वेणान्वयः । अस्मिन् सर्गे चतुर्दशश्लोकाः
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने सप्तचत्वारिंशः सर्गः ॥ ४७ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु कथं सीतावृत्तान्तलाभ इत्यत आह-- उदारेति । यां दिशं सीता गता तां दिशं  
+हनुमान् एवास्थितः अतः उदाराः अधिकाः सत्त्वाभिजना यस्य स हनुमान् मैथिलीं  
+ज्ञास्यति
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ किष्किन्धाकाण्डे  
+सप्तचत्वारिंशः सर्गः
 </details>
 </details>
 

@@ -47,6 +47,15 @@ With his demonic missile foiled, a doubly enraged Rāvaṇa hurls the Raudra wea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 1–5)</summary>
+
+But Ráma, pride of Raghu's race, 
+Gazed tenderly on Lakshman's face,
+
+And, as the sight his spirit broke, 
+Turned to Sushen and sadly spoke:
+</details>
+
 <details><summary>मूलम्</summary>
 
 शक्त्या निपातितं दृष्ट्वा रावणेन बलीयसा ।  
@@ -107,6 +116,11 @@ Rama spoke as follows to Sushena, even while releasing a multitude of arrows (at
 **786.1–2 (The Raudra Weapon of Maya)**
 
 Marking the transition to the fateful duel culminating in Lakṣmaṇa's fall (अथ लक्ष्मणस्य शक्त्या पतनम्), Govindarāja and Rāma Varmā note that the verb चक्रे carries over elliptically into the final quarter of verse 1 (क्रोधाच्चास्त्रमनन्तरमित्यत्रापि चक्रे इत्यनुषज्यते). Śivasahāya explains that upon the defeat of his prior demonic weapon, Rāvaṇa doubled both his fury and his martial effort (तस्मिन्पूर्वोक्ते अस्त्रे प्रतिहते सति रावणः द्विगुणं क्रोधं चक्रे). Regarding the second missile crafted by Maya, Govindarāja glosses _raudram_ as presided over by Rudra (रौद्रं रुद्रदेवताकम्).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बाणौघान्विसृजन्रावणस्य तुमुलं युद्धं दत्त्वा तस्मिन्पलायिते लक्ष्मणपीडानिवृत्त्यर्थं सुषेण-
 </details>
 </details>
 
@@ -169,6 +183,11 @@ Then from his bow (_kārmuka_) issued forth blazing lances (_śūlāni_), maces 
 
 Govindarāja construes verses 3 and 4 as a single syntactic unit (ततः शूलानीत्यादिश्लोकद्वयमेकान्वयम्) cataloging the lethal projectiles pouring from Rāvaṇa's bow. Śivasahāya specifies that these lances and clubs issued directly from the demon king's bow (कार्मुकात् रावणचापात् शूलादीनि निश्चेरुः). Govindarāja clarifies that _kūṭapāśāḥ_ denotes deceptive, hidden snares (कूटपाशाः कपटपाशाः) hurtling alongside hammers and lightning bolts like apocalyptic gales at the end of an eon.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शोकममुदीरयन्नयनन् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -222,6 +241,22 @@ to me than life, bathed in blood, my mind being greatly disturbed."
 
 Hammers (_mudgarāḥ_), treacherous nooses (_kūṭapāśāḥ_), and flaming thunderbolts (_dīptāḥ aśanayaḥ_) likewise flew forth—varied and sharp, like tempestuous winds at the dissolution of the world-age (_yugakṣaye_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्राणैः प्राणेभ्यः ।
+
+श्नातकः समौऽ इत्यमरात् ।  
+४७ ॥ प्रतिश‍ऋणोमि प्रतिजाने । नचिरादित्यस्य शीघ्रमित्यर्थकस्य रावणमित्यादिनान्वयः ।  
+४९ ॥ राज्यनाशादिकृतं घोरं दुःखं मानसं प्राप्तम् । निरयोपमो यातनोपमः क्लेशः कायक्लेशश्च प्राप्तः ।  
+५२ ॥ दृष्टिविषस्य दर्शनमात्रेण संहारकरमहाविषवतः सर्पस्य दृष्टिं प्राप्तो मनुष्य इव न रावणो जीवितुमर्हति ।  
+५४ ॥ रामस्य रामत्वं त्रींल्लोकान्सर्षिदेवान्धर्मेण सत्येन शौर्येण च रमयतीत्यन्वर्थं रामत्वम् । तदुचितं कर्माद्य करिष्यामीति भावः ।  
+५५ ॥ यावद्भूमिर्धरिष्यति प्राणिनस्तावन्ममे कर्म सचराचराः सदेवा लोका जनाः कथयिष्यन्ति तादृशं कर्म करिष्यामि ।  
+५८ ॥ वराणां शराणां श्रेष्ठनां शराणाम् । चान्मुसलानाम् ।  
+६१ ॥ भयाद्धातृपीडाजनितकोपेन । सर्वथा मां हनिष्यत्येवेति भयादित्यर्थः । इदं पलायनममासायंकाले ।  
+६२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे शततमः सर्गः ।  
+१०० ॥ शक्येति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -271,6 +306,22 @@ The illustrious Rāghava, foremost among knowers of supreme missiles (_uttamāst
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'Where is my power and valour? how 
+Shall I have heart for battle now,
+
+When dead before my weeping eyes 
+My brother, noblest Lakshman, lies?
+
+My tears in blinding torrents flow, 
+My hand unnerved has dropped my bow
+
+The pangs of woe have blanched my cheek. My heart is sick, my strength is weak.
+
+Ah me, my brother!
+</details>
+
 <details><summary>मूलम्</summary>
 
 लज्जतीव हि मे वीर्यं भ्रश्यतीव कराद् धनुः ।  
@@ -311,6 +362,11 @@ arrows are dropping down. My vision has been overcome with tears."
 
 When that missile too was repulsed by the great-souled Rāghava, Rāvaṇa, his eyes copper-red with rage (_krodhatāmrākṣa_), discharged the solar missile (_sauram astram_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लज्जतीवेति परस्मैपदमार्षम् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -330,6 +386,12 @@ Radiant discs burst from Rāvaṇa's bow to illuminate the sky, but Rāma severs
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 7–11)</summary>
+
+Ah, that I 
+By Lakshman's side might sink and die
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -398,6 +460,13 @@ vital parts, afflicted with agony and groaming."
 **787.7–8 (The Blazing Solar Discs)**
 
 Describing the manifestation of Rāvaṇa's Saura missile, Śivasahāya explains that the firmament grew incandescent with the hurtling missile-discs (संपतद्भिः तैरस्त्रचक्रैर्गगनं दीप्तमासीत्). Govindarāja and Śivasahāya note the simile comparing the falling fiery wheels to the luminaries of heaven—moon, sun, and planets—falling simultaneously across the quarters (चन्द्रसूर्यग्रहैरिवेति), while Govindarāja's text reads इतस्ततः ('hither and thither') in place of समन्ततः.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वप्रयाने । स्वप्ने इत्यर्थे आर्षमस्य साधुत्वम् ।
+
+भ्रातरं निहतामित्यादि सार्धश्लोकः कविवाक्यम् । विष्टनन्तं विकृतशब्दं कुर्वन्तम् ।
 </details>
 </details>
 
@@ -524,6 +593,11 @@ Seeing that missile destroyed, Rāvaṇa, lord of the night-stalkers, pierced R�
 
 Śivasahāya narrates the ensuing archery duel: seeing his celestial weapon baffled, Rāvaṇa struck Rāma across all his vital points with ten shafts (दशभिर्बाणैः सर्वेषु मर्मसु रामं विव्याध). Yet Rāghava stood wholly unshaken despite the impact (रावणेन दशभिर्बाणैर्विद्धस्ताडितोऽपि राघवः न प्राकम्पत), retaliating immediately by riddling every limb of Rāvaṇa with countless arrows (राघवः रावणं सर्वेषु गात्रेषु बहुभिः शरैर्विव्याध).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रणपांसुषु । लुठन्तमिति शेषः । तादृशं भ्रातरं दृष्ट्वा विजयोऽपि मे न प्रियायेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -580,6 +654,12 @@ Though pierced by Rāvaṇa with ten arrows sped from his mighty bow (_mahākār
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 12–20)</summary>
+
+Life, war and conquest, all are vain 
+If Lakshman lies in battle slain.
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं मे युद्धेन किं प्राणैर्युद्धकार्यं न विद्यते ।  
@@ -618,6 +698,11 @@ lies killed in the forefront of battle here, I have no use for the war."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Rāghava, victorious in battle (_samitiṃjayaḥ_) and fiercely incensed (_susaṃkruddhaḥ_), pierced Rāvaṇa across all his limbs (_gātreṣu sarveṣu_) with a multitude of shafts.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्रायमिति । यतः कारणादित्यर्थः ।
 </details>
 </details>
 
@@ -1081,6 +1166,17 @@ Even before it reached him (_aprāptām eva_), Lakṣmaṇa severed that lance w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Why will those eyes my glances shun? Hast thou no word of answer, none?
+
+Ah, as thy noble spirit flown 
+And gone to other worlds alone?
+
+Could thou not let thy brother seek 
+Those worlds with thee? O speak, O speak!
+</details>
+
 <details><summary>मूलम्</summary>
 
 विलपन्तं च मां भ्रातः किमर्थं नावभाषसे ॥ २१ ॥  
@@ -1127,6 +1223,16 @@ Cut into three pieces (_tridhā chinnā_), the lance garlanded with gold (_kāñ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Rise up once more, my brother, rise, 
+Look on me with thy loving eyes.
+
+Were not thy steps beside me still
+
+In gloomy wood, on breezy hill?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1183,6 +1289,11 @@ Turning to the second, far deadlier weapon, the three commentators offer complem
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Did not thy gentle care assuage
+</details>
+
 <details><summary>मूलम्</summary>
 
 राममेवं ब्रुवाणं तु शोकव्याकुलितेन्द्रियम् ॥ २३ ॥  
@@ -1228,6 +1339,19 @@ Brandished with velocity (_vegitā_) by the mighty and wicked-souled Rāvaṇa, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thy brother's grief and fitful rage? Didst thou not all his troubles share,
+
+His guide and comfort in despair?'
+
+As Ráma, vanquished, wept and sighed 
+The Vánar chieftain thus replied:
+
+'Great Prince, unmanly thoughts dismiss, 
+Nor yield thy soul to grief like this,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1291,6 +1415,15 @@ Baffled by Lakṣmaṇa's arrow-shower from striking Vibhīṣaṇa, Rāvaṇa t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In vain those burning tears are shed: 
+Our glory Lakshman is not dead.
+
+Death on his brow no mark has set, 
+Where beauty's lustre lingers yet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1365,6 +1498,13 @@ not changed, nor has it become dark."
 
 Rāma Varmā, Śivasahāya, and Govindarāja converge on the force of _vimukhīkṛtavikramaḥ_: pelted by Lakṣmaṇa's relentless shower of shafts (महात्मना लक्ष्मणेन विसृष्टेन शरौघेण कीर्यमाणः), Rāvaṇa found his determination to slay his brother blunted (कुण्ठितभ्रातृवधविषयोत्साहः; विमुखीकृतविभीषणविषयपराक्रमः), and so could no longer resolve to hurl the lance at Vibhīṣaṇa (विमुखीकृतविक्रमो रावणः प्रहर्तुं मनो न चक्रे).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बाणैः शत्रुप्रेषितैस्तुल्यां न पञ्चत्वं मृतिमापन्नः । श्वासाद्यनुभवात् ।
+
+नापि मरिष्यति लक्षणाभावादित्याह-नह्यस्येति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1374,6 +1514,12 @@ Rāma Varmā, Śivasahāya, and Govindarāja converge on the force of _vimukhīk
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 27–28)</summary>
+
+Clear is the skin, and tender hues 
+Of lotus flowers his palms suifuse.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1424,6 +1570,11 @@ Seeing his brother rescued by Lakṣmaṇa, Rāvaṇa stood facing Lakṣmaṇa 
 **790.27–28 (Rāvaṇa Shifts His Target to Lakṣmaṇa)**
 
 Turning to face Lakṣmaṇa, Rāvaṇa taunts him as _balaślāghin_ ('boaster of strength'). Śivasahāya paraphrases his declaration: because Vibhīṣaṇa has been saved by you (ते त्वया), I now spare the rākṣasa and direct this lethal lance straight at you (यस्मात् विभीषणस्त्वया मोक्षितस्तस्मात् राक्षसं विभीषणं विमुच्य इयं शक्तिः त्वयि विनिपात्यते).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पद्मपत्रतलौ पद्मपत्रवद्रक्तवर्णकरतलवन्तौ ।
 </details>
 </details>
 
@@ -1484,6 +1635,11 @@ of enemies! He is all with his life. Do not worry."
 
 “Since Vibhīṣaṇa has thus been rescued by you, O boaster of your own might (_balaślāghin_), leaving the rākṣasa aside, this lance is now cast upon you!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भूतले प्रसुप्तस्य स्रस्तगात्रस्येव मुहुर्मुहुः कम्पमानस्य हृदयममुं सोच्छ्वासमाख्याति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1493,6 +1649,12 @@ of enemies! He is all with his life. Do not worry."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 29–32)</summary>
+
+O Ráma, cheer thy trembling heart; 
+Not thus do life and body part,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1617,6 +1779,11 @@ following words to Hanuma the great monkey, who was standing nearby:
 
 Śivasahāya notes that verses 30 and 31 form a single syntactic sentence (श्लोकद्वयमेकान्वयि) culminating in Rāvaṇa's roar as he hurls the lance. As the weapon hurtles toward Lakṣmaṇa, Rāma addresses the presiding deity of the lance (आपतन्तीं तां शक्तिं शक्त्यधिष्ठातृदेवतामुद्दिश्यानुव्याहरत्), commanding it to become fruitless in taking Lakṣmaṇa's life (मोघा लक्ष्मणप्राणास्पर्शेन निष्फला; हतोद्यमा नष्टहननोद्योगा मोघा भवेति). Rāma Varmā observes that neutralizing a lethal weapon by mere word reveals Rāma's divine status as _satyasaṃkalpa_ (स्ववाक्येन मोघीकरणेन तस्य सत्यसंकल्पत्वं सूचितम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+योऽसौ जाम्बवता ते कथितस्तमोषधिपर्वतं
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1626,6 +1793,24 @@ following words to Hanuma the great monkey, who was standing nearby:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now, Hanumán, to thee I speak: 
+Hie hence to tall Mahodaya's peak
+
+Where herbs of sovereign virtue grow 
+Which life and health and strength bestow
+
+Bring thou the leaves to balm his pain, 
+And Lakshman shall be well again.'
+
+He ceased: the Wind-God's son obeyed 
+Swift through the clouds his way he made.
+
+He reached the hill, nor stayed to find 
+The wondrous herbs of healing kind,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1686,6 +1871,11 @@ with the property of joining a fractured bone.
 
 Rāghava pronounced an imprecatory benediction (_anuvyāharat_) over that oncoming lance: “May it be well with Lakṣmaṇa (_svasty astu lakṣmaṇāya_)! Become vain (_moghā bhava_), your lethal effort destroyed!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अजानंस्ता महौषधीरिरित । पूर्वदृष्टानामध्यपरिचये पुराणान्तरोक्तकालनेमियुद्धकृतचित्तचाञ्चल्यं हेतुरिति बोध्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1695,6 +1885,12 @@ Rāghava pronounced an imprecatory benediction (_anuvyāharat_) over that oncomi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 34–39)</summary>
+
+From its broad base the mount he tore 
+With all the shrubs and trees it bore,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1801,6 +1997,11 @@ Blazing and of great radiance, like the tongue of the king of serpents (_jihvevo
 
 Govindarāja explains that a weapon capable of reducing its target to ashes in an instant, once neutralized by Rāma's word, merely struck and felled Lakṣmaṇa without slaying him (क्षणादेव भस्मीकरणक्षमा शक्तिः रामेण मोघीकृता सती केवलमपतत्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्मिंस्तु शिखरे इति । अस्मिन्नेव शिखरे जातां तामोषधीं प्रतर्केणावगच्छामि, हि यतः सुषेण एवमेवंलक्षणशिखरे तामब्रवीत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1852,6 +2053,11 @@ mountain-peak. Sushena indeed has said so."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, with his chest riven (_vibhinnahṛdayaḥ_) by the lance that had plunged deep through Rāvaṇa&#x27;s force (_sudūram avagāḍhayā_), Lakṣmaṇa fell upon the earth.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अगृह्येति । अत्र शिखरेऽस्तीत्येतावन्मात्रमेव जानामि, इयं विशल्यकरणीति विशिष्य न जानामि । अनुभवाभावात् । अतस्तां विशल्यकरणीं लक्ष्मणस्य सप्राणत्वादवश्यमपेक्षितां यद्यगृहीत्वान्यां वा तदाभासां गृहीत्वा गच्छामि तदा महद्वैकल्यमचतुराङ्गतत्वादिदोषः स्यात् । विचारकरणे तु कालात्ययेन लक्ष्मणस्य प्राणनाशो दोषः स्यात् ।
 </details>
 </details>
 
@@ -1926,6 +2132,11 @@ great perplexity may arise."
 
 Glossing Rāma's momentary pause (मुहूर्तमिव ध्यात्वा), Rāma Varmā and Govindarāja explain that he weighed the immediate duty required by the crisis (किमिदानीं कर्तव्यमिति पर्यालोच्येत्यर्थः; तत्कालकर्तव्यं चिन्तयित्वा). Śivasahāya and Rāma Varmā note that Rāma thereupon blazed with redoubled martial zeal (संरब्धतरो युद्धेऽधिकोत्साहवान्) like the apocalyptic fire at the end of an eon (युगान्तः पावक इव संरब्धतरः अतिक्रुद्ध इव बभूव).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्येवमादिकं संचिन्त्य त्रिः प्रकंप्य । स्वेन पुरा स्थापितस्यापि पुनरुत्पाटनार्थं त्रिः कम्पनम् । पूर्वं संगृहीतौषधीनां मूर्च्छितयूथपेषु व्ययात्पुनरस्य प्रेषणमिति बोध्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1986,6 +2197,11 @@ Thinking, “This is no time for despondency (_na viṣādasya kālo &#x27;yam_)
 
 Govindarāja construes verse 39 and its third line as a single sentence (सार्धश्लोकमेकं वाक्यम्), while Rāma Varmā sees it as a synopsis of the ensuing action (अयं च वक्ष्यमाणार्थसंक्षेपः). Witnessing Lakṣmaṇa's heroic sacrifice steels Rāma's resolve to slay Rāvaṇa (तदानीं लक्ष्मणस्य तादृशं शौर्यदर्शनं रावणवधनिश्चयकारणं भवतीत्याशयः). Śivasahāya explains the simile comparing the golden-limbed, blood-streaked Lakṣmaṇa pierced by the serpent-like lance to a mountain coiled by a great snake (सपन्नगमचलमिव लक्ष्मणं ददर्श).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गिरेः शिखरं गृहीत्वा स्थलान्नभ उत्पपात ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1995,6 +2211,12 @@ Govindarāja construes verse 39 and its third line as a single sentence (सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 40–43)</summary>
+
+Sped through the clouds again and showed 
+To wise Sushen his woodv load.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2031,6 +2253,11 @@ up into the sky.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then in that great battle Rāma beheld Lakṣmaṇa riven by the lance and smeared with blood (_rudhirādigdham_), looking like a mountain with a great serpent (_sapannagam ivācalam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संन्यस्य । सुषेणसमीप इति शेषः ।
 </details>
 </details>
 
@@ -2222,6 +2449,12 @@ Rāma Varmā reverses the narrative sequence of _babhañja_ and _vicakarṣa_ by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Sushen in wonder viewed the hill, 
+And culled the sovereign salve of ill.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः सङ्क्षोदयित्वा तामोषधीं वानरोत्तमः ।  
@@ -2264,6 +2497,11 @@ feat of Hanuma.
 
 As he was drawing out that lance (_tasya niṣkarṣataḥ śaktim_), the mighty Rāvaṇa rained down vitals-piercing arrows (_śarāḥ marmabhedinaḥ_) upon all his limbs.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संक्षोद्यित्वा । संमर्द्येत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2273,6 +2511,18 @@ As he was drawing out that lance (_tasya niṣkarṣataḥ śaktim_), the mighty
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 45–56)</summary>
+
+Soon as the healing herb he found, 
+The fragrant leaves he crushed and ground.
+
+Then over Lakshman's face he bent, 
+Who, healed and strengthened by the scent
+
+Of that blest herb divinely sweet, 
+Rose fresh and lusty on his feet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2434,6 +2684,11 @@ applauded Lakshmana, saying, "Excellent, excellent!".
 **793.47–48 (The Cātaka Bird Simile and Solemn Vow)**
 
 Both Govindarāja and Rāma Varmā cite the _Amarakośa_ (स्तोककश्चातकः समौ इत्यमरात्) to equate the variant _stokaka_ with the rain-thirsting _cātaka_ bird awaiting the monsoon cloud (घर्मान्ते चातकस्य मेघदर्शनमिव). Glossing _pratiśṛṇomi_ as 'I solemnly vow' (प्रतिशृणोमि प्रतिजाने), Śivasahāya highlights Rāma's pledge that the world shall imminently be seen without Rāvaṇa or without Rāma (अरावणं रावणरहितमरामं वा जगत् न चिरात् शीघ्रं द्रक्ष्यथ).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एह्येहीति । उत्थितं लक्ष्मणं राम एह्येहीत्यब्रवीत् ।
 </details>
 </details>
 
@@ -2602,6 +2857,11 @@ have attained demise, tell me what significnace is there for it to me?"
 
 “All this most dreadful sorrow (_duḥkhaṃ mahāghoram_) that I have endured, and this torment resembling hell (_kleśaś ca nirayopamaḥ_)—all of it I shall cast off today (_adya sarvam ahaṃ tyakṣye_) after slaying Rāvaṇa in battle!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शिथिलया वाचा खिन्नः । को हि मे जीवितेनार्थ इत्येवंरूपया रावणवधविभीषणराज्यदानप्रतिज्ञाशैथिल्यकरया वाचा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2745,6 +3005,11 @@ have attained demise, tell me what significance is there for it to me?"
 **794.53 (The Double Simile of Inevitable Doom)**
 
 Śivasahāya synthesizes both similes in verse 53: just as a mortal meeting the gaze of a venom-eyed serpent or a snake falling under the eye of Vinatā's son Garuḍa cannot live, so Rāvaṇa cannot survive having entered Rāma's sight (वैनतेयस्य दृष्टिं प्राप्तो भुजंगम इव च मम चक्षुर्विषयमागम्य अयं रावणो जीवितुं नार्हति).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गत्वा तस्य दक्षिणशिखरे जातामोषधीमानय ।
 </details>
 </details>
 

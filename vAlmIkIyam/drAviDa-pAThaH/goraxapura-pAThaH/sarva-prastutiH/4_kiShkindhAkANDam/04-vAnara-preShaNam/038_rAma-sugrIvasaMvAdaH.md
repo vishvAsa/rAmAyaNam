@@ -44,6 +44,12 @@ Accepting the Himalayan tribute and dismissing the monkey couriers, Sugrīva dee
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Thus all the princely Vánars, true 
+To their appointed tasks, withdrew.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रतिगृह्य च तत् सर्वमुपायनमुपाहृतम् ।  
@@ -86,6 +92,13 @@ On receiving all those gifts brought in by the Vanara-s from Himalayas, Sugreeva
 
 Having accepted all that tribute brought before him (_upāyanam upāhṛtam_), and having spoken kindly (_sāntvayitvā_) to all the monkeys, he dismissed them.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपायनप्रग्रहणानन्तरकालिकं सुग्रीववृत्तान्तमाह प्रतिगृह्येत्यादिभिः ।  
+उपाहृतं वानरैः प्रापितमुपायनं प्रतिगृह्य वानरान् सान्त्वयित्वा  
+व्यसर्जयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -95,6 +108,12 @@ Having accepted all that tribute brought before him (_upāyanam upāhṛtam_), a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Suigríva deemed already done 
+The work he planned for Raghu's son.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -138,6 +157,17 @@ deemed that his own aspirations and as well as those of that great-mighty Rama a
 
 Having dismissed those thousands of monkeys who had accomplished their task (_kṛtakarmaṇaḥ_), he deemed both himself and mighty Rāghava to have achieved their purpose (_kṛtārtham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राघवं च कृतार्थमित्यनुषङ्गः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विसर्जयित्वेति । स सुग्रीवः कृतकर्मणः बहुवारं साधितकृत्यान् हरीन्  
+विसर्जयित्वा विसर्ज्य राघवमात्मानं च कृतार्थं मेने
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -147,6 +177,14 @@ Having dismissed those thousands of monkeys who had accomplished their task (_k�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Lakshman gently spoke and cheered 
+Sugríva for his valour feared:
+
+' Now, chieftain, if thy will be so.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -196,6 +234,18 @@ courteous words to him, "oh, gentle one, if it please you, make an exit from Kis
 
 Then Lakṣmaṇa, gladdening Sugrīva of formidable might (_bhīmabalam_), best of all monkeys, spoke a courteous speech:
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स लक्ष्मण इति सार्धश्लोकमेकं वाक्यम् । अत्रेतिकरणं द्रष्टव्यम् ॥ ३-६ ॥ एत आगच्छत ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दूतागमनानन्तरं सुग्रीवः किमकार्षीदित्याह प्रतिगृह्येति ॥ ४।३८।१,२ ॥
+
+स लक्ष्मण इति सार्धश्लोकमेकं वाक्यम् । अत्रेतिकरणं द्रष्टव्यम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -206,6 +256,17 @@ Then Lakṣmaṇa, gladdening Sugrīva of formidable might (_bhīmabalam_), best
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Forth from Kishkindhá let us go.'
+
+Sugríva's heart swelled high with pride 
+As to the prince he thus replied:
+
+'Come, speed we forth without delay: 
+'Tis mine thy mandate to obey.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -229,6 +290,18 @@ Then Lakṣmaṇa, gladdening Sugrīva of formidable might (_bhīmabalam_), best
 
 ‘Come forth (_viniṣkrāma_) from Kiṣkindhā, O gentle one, if it pleases you.’ Hearing that well-spoken utterance (_subhāṣitam_) of Lakṣmaṇa,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विनिष्क्रामेति । प्रार्थने लोट् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । लक्ष्मणः सुग्रीवं संप्रहर्षयन् हे सौम्य यदि तव रोचते तर्हि  
+किष्किन्धाया विनिष्कामः विनिष्क्रमणं भवेदिति शेषः, इति प्रश्रितं  
+वाक्यमब्रवीत् । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -239,6 +312,12 @@ Then Lakṣmaṇa, gladdening Sugrīva of formidable might (_bhīmabalam_), best
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sugríva bade the dames adieu, 
+And Tárá and the rest withdrew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -298,6 +377,16 @@ female vanara-s. [4-38-6]
 
 **6:** Having spoken thus to Lakṣmaṇa of auspicious marks (_śubhalakṣaṇam_), Sugrīva then dismissed Tārā and the other women.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । सुभाषितं लक्ष्मणस्य वचनं श्रुत्वा त्वच्छासने यतो मया स्थेयम्  
+अतः एवं भवदुक्तं भवतु सिध्यतु वयं गच्छामः । एतत् वाक्यं परमप्रीतः  
+सुग्रीवः उवाच । सार्धश्लोक एकान्वयी ॥ ४।३८।४,५ ॥
+
+तमिति । सुग्रीवो लक्ष्मणमेवमुक्त्वा ताराद्या योषितः विसर्जयामास तत्तत्  
+गृहं प्रापयामास
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -316,6 +405,18 @@ Summoning his trusted attendants permitted to enter the women's quarters, Sugrī
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then at their chieftain's summons came 
+The Vánars first in rank and fame,
+
+A trusty brave and reverent band, 
+Meet e'en before a queen to stand.
+
+They at his call made haste to bring 
+The litter of the glorious king.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -363,6 +464,36 @@ in supplication. [4-38-7]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Sugrīva called out aloud, ‘Come here (_ehi_)!’ to the foremost of monkeys; hearing that summons of his, the monkeys came swiftly.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्त्रीदर्शनक्षमाः स्त्रीसमूहेऽपि राजदर्शनक्षमाः । अन्याप्ता इति यावत् ।
+
+३२ ॥ ते तु सर्वे दूतरूपा यूथानामग्रतः । स्वप्रेरितबलानामागसेत्तिन्ग्मनात्पूर्वमित्यर्थः ।  
+३४ ॥ ते हनुमत्प्रेष्यसहिनानीलप्रेषिता दूताः ।  
+३७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे सप्तत्रिंशः सर्गः ।  
+३७ ॥ प्रतिगृह्येति ।  
+४ ॥ स्थेयम् । तन्न हातव्यमित्यर्थः ।  
+११ ॥ हरिभिर्वाहकैः । सलक्ष्मण इत्यनेनैकवाहनारोहणात्सख्यातिशयः सूचितः ।  
+१६ ॥ वानराश्च तथाभवन् । कृताञ्जलिपुटामवन्नित्यर्थः । आह्लादकत्वात्तटाकोपमा । तदुपमेयं वानराणां महत्सैन्यम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+श्रीदर्शन क्षमाः अन्तःपुरयुवतिदर्शनयोग्याः वशीकृतेन्द्रिया इत्यर्थः । अर्कसदृशप्रभ इति च्छेदः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्त्रीदर्शनक्षमाः अन्तःपुरयुवतिदर्शनयोग्याः वशीकृतेन्द्रिया इत्यर्थः । अर्कसदृशप्रभ इति च्छेदः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एहीति । सुग्रीवो हरिवरान् एहीत्युच्चैः समुदाहरत । अर्धं पृथक् । तस्येति  
+। ये स्त्रीदर्शने क्षमाः तारादिसमीपस्य सुग्रीवदर्शनयोग्याः स्युः  
+बद्धाञ्जलिपुटास्ते हरयः वचनं श्रुत्वा शीघ्रमाययुः । अर्धद्वयमेकान्वयि
 </details>
 </details>
 
@@ -415,6 +546,18 @@ there, "oh, vanara-s, immediately position my palanquin before me." [4-38-8b, 9a
 
 With cupped hands joined in reverence (_baddhāñjalipuṭāḥ_), all those who were privileged to behold the royal women (_strīdarśanakṣamāḥ_) arrived; to them the king, resplendent as the sun, then spoke:
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उपस्थापयत आनयत ।  
+उपस्थापयत आनयत ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तानिति । अर्कसदृशप्रभो राजा हे वानराः मम शिबिकां क्षिप्रमुपस्थापयत इति  
+प्राप्तान् वानरान् उवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -460,6 +603,24 @@ and readily started to position it at his nearby. [4-38-9b, 10a]
 
 ‘Bring forth (_upasthāpayata_) my palanquin swiftly, O monkeys!’ Hearing his command, the monkeys of swift stride
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+श्रुत्वेति । शीघ्रविक्रमाः सत्वरपादविन्यासाः ।  
+श्रुत्वेति । शीघ्रविक्रमाः सत्वरपादविन्यासाः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+श्रुत्वेति । शीघ्रविक्रमाः सत्वरपादविन्यासाः, राज्ञां कालविलम्बस्यासहिष्णुत्वादिति भावः ॥ ४।३८।१०,११ ॥
+
+हरिभिः वाहकैः । युक्तम् अवलम्बितम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+श्रुत्वेति । हरयस्तस्य सुग्रीवस्य वचनं श्रुत्वा शिबिकां समुपस्थापयामासुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -469,6 +630,11 @@ and readily started to position it at his nearby. [4-38-9b, 10a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+' Mount, O my friend.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -512,6 +678,12 @@ Lakshmana, be quick." [4-38-10b, 11a]
 
 brought near the lovely palanquin (_śibikāṃ priyadarśanām_); and seeing that palanquin brought ready, the overlord of monkeys
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तामिति । वानराधिपः सुग्रीवः शिबिकां समुपस्थापितां दृष्ट्वा हे लक्ष्मण  
+त्वया आरुह्यतामिति सौमित्रिमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -521,6 +693,17 @@ brought near the lovely palanquin (_śibikāṃ priyadarśanām_); and seeing th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sugríva cried, 
+And straight Sumitrá's son complied.
+
+Then took by Lakshman's side his place 
+The sovereign of the woodland race,
+
+Upraised by Vánars, fleet and strong. Who bore the glittering load along.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -566,6 +749,27 @@ along with Lakshmana. [4-38-11b, 12a]
 
 said to the son of Sumitrā, ‘O Lakṣmaṇa, pray mount (_āruhyatām_) swiftly!’ Having spoken thus, Sugrīva mounted the sun-like golden conveyance (_kāñcanaṃ yānam_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपकर्तृत्वं तव सहजधर्म एवेति भगवान्सुग्रीवं स्तौति—यदिति । वर्षत इति यत्तन्न चित्रम् । स्वाभाविकत्वादिति शेषः ।
+
+निर्मलां रविकिरणजतापरहिताम् । त्वद्विधः सात्त्विको मित्राणां
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हरिभिः वाहकैः । राज्ञां कालविलम्बस्यासहिष्णुत्वाद्भावः ।  
+हरिभिः वाहकैः ।
+
+अथ रामेण सुग्रीवसमागमो ऽष्टात्रिंशे—प्रतिगृह्येत्यादि । उपायनम् उपदाम् ॥ १-६ ॥ एतेति । एत आगच्छत ॥ ७-११ ॥ इत्युक्त्वेति । हरिभिः ॥ १-६ ॥ एतेति । एत आगच्छत ॥ ७-११ ॥ इत्युक्त्वेति । हरिभिः दूतागमनानन्तरं सुग्रीवः किमकार्षीदित्याह—प्रतिगृह्येति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । इत्युक्त्वा बहुभिर्हरिभिर्वानरैः युक्तं विमानं सलक्ष्मणो  
+लक्ष्मणसहितः सन्नारुरोह
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -585,6 +789,27 @@ Fanned with white chowries amid conches and drums, Sugrīva rides to Rāma's abo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On high above his royal head 
+A paly canopy was spread,
+
+And chouries white in many a hand 
+The forehead of the monarch fanned,
+
+And shell and drum and song and shout 
+Pealed round him as the king passed out.
+
+About the monarch went a throng 
+Of Vánar warriors brave and strong,
+
+As onward to the mountain shade 
+Where Ráma dwelt his way he made.
+
+Soon as the lovely spot he viewed 
+Where Ráma lived in solitude,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -643,6 +868,37 @@ over, and while conch-shells are blowing loud and drums are drumming high. [4-38
 
 **13:** and with white yak-tail chowries (_vālavyajanaiḥ_) being waved on every side, greeted by the blasts of conches and kettle-drums and by panegyrists (_bandibhiḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+२१ ॥ वृक्षाग्रे सुप्तः पतितः सन्यथा प्रतिबुध्यते, तथा कामपरो राज्यभ्रष्टः सन्प्रतिबुध्यत इत्यर्थः ।  
+२२ ॥ त्रिवर्गो धर्मार्थकामलक्षणस्तस्य तत्फलस्य च यथाकालं भोक्ता ।  
+२३ ॥ संचिन्त्यताम् । सीतान्वेषणादिप्रतिज्ञापरिपूय्युपायश्चिन्त्यतामित्यर्थः ।  
+२५ ॥ हे देव, तव प्रसादात्तव भ्रातुः । प्रसादाच्चेत्यर्थः । पुरुषाणां मध्ये स एव दूषकः । धर्मनाशक इत्यर्थः ।  
+२६ ॥ आदायाहूय ।  
+२९ ॥ शतैरित्यादौ ‘केचित्’ इत्यध्याहारः । परिवृता इत्यर्थकम् ‘आवृताः’ इति च सर्वत्र योज्यम् । शतसहस्रं लक्षम् । लक्षशतं कोटिः । दशसहस्रमयुतम् । कोटिलक्षं शङ्कुः ।  
+३० ॥ शङ्कुसहस्रमर्बुदम् । अर्बुदादशगुणं मध्यम् । तस्माद्दशगुणोऽन्त्यः । ततो विंशतिगुणः समुद्रः । ततस्त्रिंशद्गुणः परार्धस्तेनासंख्यत्वमुक्तम् ।  
+३२ ॥ ये आनयिष्यन्ति ते त्वामभिगमिष्यन्तीत्यन्वयः ।  
+३३ ॥ प्रबुद्धनीलोत्पलतुल्यदर्शनो विकसितनीलोत्पलसदृशनेत्रः ।  
+३४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डेऽष्टत्रिंशः सर्गः ।  
+३८ ॥ इतीति ।  
+एवं त्वयि मित्रप्रत्युपकारार्थं सेनामेलनं यत्तन्न चित्रम् । हे सौम्य, शोभनं भद्रं जातम् ।
+
+संख्ये युद्धे ।
+
+यथा पौलोमीपितरं वञ्चयित्वा कृतानुमतिकं कृत्वा शचीं योऽनुह्लादो जहारात्मविनाशाय । इन्द्रस्तत्पितरमनुमन्तारं हर्तारं चानुह्लादं हत्वा शचीं प्रत्यानीतवानिति पुराणगाथा । एवं य आत्मविनाशाय मैथिलीं जहार मारीचेन मां वञ्चयित्वा तं न चिराच्छीघ्रमरिहेन्द्र इव वधिष्यामि । पौलोम्याः पितरमिवेत्यनेन रावणकृतो जानक्यतिक्रमाभावः सूचितः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पाण्डुरेणेति । मूर्धनि ध्रियमाणेन पाण्डुरेण पाण्डुरवर्णविशिष्टेन  
+आतपत्रेण छत्रेण समन्ततो धूयमानैर्वालव्यजनैश्चामरैश्च शङ्खभेरीनिनादैश्च  
+बन्दिभिश्च अभिनन्दितः प्राप्तानन्दः सुग्रीवः उत्तमां राज्यश्रियं प्राप्य  
+निर्ययौ । अर्धचतुष्टयमेकान्वयि ॥ ४।३८।१२,१३ ॥
+
+स इति । तीक्ष्णैः बहुभिः परिकीर्णो युक्तः सः सुग्रीवः यत्र रामो  
+व्यवस्थितः संस्थितस्तत्र ययौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -652,6 +908,12 @@ over, and while conch-shells are blowing loud and drums are drumming high. [4-38
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Vánar monarch, far-renowed, 
+With Lakshman, lightly stepped to ground,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -694,6 +956,13 @@ to the place where Rama is staying. [4-38-14b, 15a]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Sugrīva set forth, having attained peerless royal fortune (_rājyaśriyam anuttamām_). Surrounded by many hundreds of fierce monkeys bearing weapons in their hands (_śastrapāṇibhiḥ_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभिवर्तताभ्यवर्तत ।
+
+उक्तमेव प्रपञ्चयति - निमेषेति ।
 </details>
 </details>
 
@@ -768,6 +1037,35 @@ other monkeys stood still with palm-fold. [4-38-16b, 17a]
 
 **16:** he of great splendor alighted (_avātarat_) from the palanquin together with Lakṣmaṇa; and approaching Rāma, he stood with cupped hands joined in reverence (_kṛtāñjalipuṭaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वनवासिभिरुक्ततालादिवनवासिभिः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आसाद्येति । तथा अभवन् कृताञ्जलिपुटा अभवन् ॥ १७-२३ ॥ आमित्राणामिति । त्रिवर्गफलभोक्ता धर्मार्थकामफलाधिष्ठाता इत्यर्थः । अयथाकालानुष्ठानवैषम्यद्योतकः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स इति । पौरकीर्णः परिवेष्टितः ॥ ४।३८।१५,१६ ॥
+
+आसाद्येति । तथा अभवन् कृताञ्जलिपुटा अभवन्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सलक्ष्मणः सुग्रीवः रामनिषेवितं तं देशमनुप्राप्य शिबिकायाः  
+अवातरत् । ततो राममासाद्य कृताञ्जलिपुटो ऽभवत् । सार्धश्लोक एकान्वयी ॥  
+४।३८।१५,१६ ॥
+
+कृतेति । स्थिते तस्मिन् सुग्रीवे कृताञ्जलौ सति वानराश्च तथा कृताञ्जलयो  
+ऽभवन् । अर्ध पृथक्-- तटाकमिति । कु़ड्मलपङ्कजं मुकुलीभूतपङ्कजविशिष्टं तं  
+प्रसिद्धं तटाकमिव वानराणां महत्सैन्यं रामो दृष्ट्वा सुग्रीवे  
+प्रीतिमानभूत् । अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -778,6 +1076,21 @@ other monkeys stood still with palm-fold. [4-38-16b, 17a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And to the son of Raghu went 
+Joining his raised hands reverent.
+
+As their great leader raised his hands, 
+So suppliant stood the Vánar bands.
+
+Well pleased the son of Raghu saw 
+Those legions, hushed in reverent awe,
+
+Stand silent like the tranquil floods 
+That raise their hands of lotus buds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -829,6 +1142,12 @@ Sugreeva contains these many prayerful devotees who are praying with lotus-bud-l
 
 While he stood with joined palms (_kṛtāñjalau sthite tasmin_), the monkeys too did likewise. Beholding that vast army of monkeys resembling a lake full of lotus-buds (_kuḍmalapaṅkajam_),
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०-तटाकमिव तं दृष्ट्वा रामः कुण्डलपङ्कजमिति पाठः ।  
+पादयो रिति । पूर्वं दूरादञ्जलिः कृतः संप्रति समीपे पादयोः पतनम् ॥ १९-२३ ॥ अमित्राणामिति । त्रिवर्गफलभोक्ता यथाकालं धर्मार्थकामरूपफलभोक्ता । युक्तम् अवलम्बितम् ॥ १२-१४ ॥ स इति । परिकीर्णः परिवेष्टितः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -838,6 +1157,15 @@ While he stood with joined palms (_kṛtāñjalau sthite tasmin_), the monkeys t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But Ráma, when the king, to greet 
+His friend, had bowed him at his feet,
+
+Raised him who ruled the Vanar race, 
+And held him in a close embrace:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -880,6 +1208,22 @@ the feet of Rama, with care and credit. [4-38-18b, 19a]
 
 Rāma felt deep affection toward Sugrīva (_sugrīve prītimān abhūt_); and raising up that lord of monkeys who had fallen with his head at his feet,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हेमा हेमाचलः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पादयोरिति । मूर्ध्ना पादयोः पतितं हरीश्वरं प्रेम्णा बहुमानात्  
+अतिसत्काराच्च धर्मात्मा राघवः परिषस्वजे परिष्वज्य निषीद तिष्ठ  
+इत्यब्रवीच्च । सार्धश्लोक एकान्वयी ॥ ४।३८।१८,१९ ॥
+
+निषण्णमिति । क्षितौ पृथिव्यां निषण्णं स्थितं तं सुग्रीवं दृष्ट्वा रामो  
+ऽब्रवीत् । अर्धं पृथक् । तद्वचनाकारमाह धर्ममिति । यः पुरुषः धर्मादीन्  
+विभज्य काले यथोचितसमये सततं सेवते स एव राजा । अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -897,6 +1241,12 @@ Embracing Sugrīva and seating him beside him, Rāma discourses on the balanced 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, when his arms he had unknit, 
+Besought him by his side to sit,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -955,6 +1305,18 @@ Rāghava embraced him out of affection (_premṇā_) and high esteem (_bahumān�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And thus with gentle words the best 
+Of men the Vánar king addressed:
+
+'The prince who well his days divides, 
+And knows aright the times and tides
+
+To follow duty, joy, or gain, 
+He, only he, deserves to reign.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1028,6 +1390,20 @@ and tender leaves available on the infirm treetop, called his pleasuring area, a
 
 **21:** ‘duly apportioning them (_vibhajya_) at all times, O hero, he alone is a true king, O best of monkeys. But he who, abandoning righteousness and wealth, pursues pleasure alone—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तारापिता सुषेणः ।
+
+रुमापिता तारः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हित्वेति । यः पुरुषः धर्ममर्थं च हित्वा काममेव सेवते सः पुरुषः पतितः  
+अर्थादिभ्यः च्युतः सन् प्रतिबुध्यते प्रश्चात्तापं करोतीत्यर्थः । तत्र  
+दृष्टान्तः वृक्षाग्रे सुप्तः अत एव पतितः जनो यथा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1037,6 +1413,21 @@ and tender leaves available on the infirm treetop, called his pleasuring area, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But he who wealth and virtue leaves, 
+And every hour to pleasure cleaves,
+
+False from his bliss like him who wakes 
+From slumber on a branch that breaks.
+
+True king is he who smites his foes, 
+And favour to his servants shows,
+
+And of that fruit makes timely use 
+Which virtue, wealth, and joy produce.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1083,6 +1474,18 @@ and at appreciable limits, unlike Sugreeva who is indulgent in only one among th
 
 ‘he awakens only after he has fallen (_patitaḥ pratibudhyate_), like a man asleep at the top of a tree (_vṛkṣāgre yathā suptaḥ_). Intent upon the destruction of enemies and devoted to the winning of friends,
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अमित्राणामिति । त्रिवर्गफलभोक्ता धर्मार्थकामफलाधिष्ठाता इत्यर्थः । अयथाकालानुष्ठानवैषम्यद्योतकस्तुशब्दः । धर्मेण राजधर्मेण
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अमित्राणामिति । अमित्राणां शत्रूणां वधे युक्तः नियतचित्तः मित्राणां  
+संग्रहे संपादने रतो राजा धर्मेण युज्यते अत एव त्रिवर्गफलभोक्ता च भवतीति  
+शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1092,6 +1495,12 @@ and at appreciable limits, unlike Sugreeva who is indulgent in only one among th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The hour is come that bids thee rise 
+To aid me in my enterprise.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1135,6 +1544,20 @@ monkey-ministers." Thus Rama spoke to Sugreeva. [4-38-23b, 24a]
 
 ‘a king who enjoys the fruits of the triad of human aims (_trivargaphalabhoktā_) is united with royal merit (_dharmeṇa yujyate_). Now this season of martial exertion (_udyogasamayaḥ_) has arrived, O slayer of foes;
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वाहकहरिभिः ॥ १२-१६ ॥ आसाद्येति । तथाऽभवन् कृताञ्जलिपुटा अभवन् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उद्योगेति । हे शत्रुनिषूदन एषः उद्योगसमयः उद्योगकालः प्राप्तः अतः  
+मन्त्रिभिर्हरिभिर्वानरैः सह संचिन्त्यताम् उद्योगः क्रियतामित्यर्थः,  
+एवमुक्तः सुग्रीवः राममब्रवीत् । सार्धश्लोक एकान्वयी ॥ ४।३८।२३,२४ ॥
+
+तद्वचनाकारमाह प्रनष्टेति । अयमित्थमेव पूर्वमपि पठितः अतो न व्याख्यायते
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1153,6 +1576,12 @@ Acknowledging that he regained his kingdom and glory through Rāma and Lakṣma�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then call thy nobles to debate, 
+And with their help deliberate.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1206,6 +1635,13 @@ I have repossessed prosperity, popularity and this everlasting kingdom of monkey
 
 **25:** ‘My vanished royal fortune (_śrīḥ_), renown, and eternal monkey kingdom—all this has been regained by me, O mighty-armed one, through your grace (_tvatprasādāt_),
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रनष्टेति सार्धश्लोकमेकं वाक्यम् । हे देव त्वत्प्रसादात् तव भ्रातुः प्रसादाच्च इदं राज्यादिकं पुनः प्राप्तमिति सम्बन्धः ॥ ४।३८।२७,२८ ॥
+
+स्वस्योपकारविस्मरणं नास्तीति द्योतयितुमाह एत इति । आदाय आहूय
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1215,6 +1651,12 @@ I have repossessed prosperity, popularity and this everlasting kingdom of monkey
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Lost was my power,' the king replied, 
+'All strength had fled, all hope had died
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1262,6 +1704,12 @@ and he who does not requite the favour that has been done for him will become th
 
 ‘and through the grace of your brother, O lord, best of conquerors! Whoever does not repay a benefit done to him (_kṛtaṃ na pratikuryāt_) is indeed the defiler of men (_puruṣāṇāṃ hi dūṣakaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तवेति । प्रसादात् प्रीतेः तव भ्रातुर्लक्ष्मणस्य च कृतमुपकारं यो न  
+प्रतिकुर्यात् स पुरुषाणां महात्मनां दूषकः महात्मविघातदोषं लभते इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1271,6 +1719,21 @@ and he who does not requite the favour that has been done for him will become th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Vánars owned another lord, 
+But by thy grace was all restored.
+
+All this, O conqueror of the foe, 
+To thee and Lakshman's aid I owe
+
+And his should be the villain's shame 
+Who durst deny the sacred claim.
+
+These Vánar chiefs of noblest birth 
+Have at my bidding roamed the earth,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1295,6 +1758,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 ‘Here these mighty monkey chiefs (_vānaramukhyāḥ_) by the hundreds, O slayer of foes, have arrived after summoning (_ādāya_) all the monkeys upon the earth.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एते इति । शतशः एते वानरमुख्याः पृथिव्यां सर्ववानरानादाय प्राप्ताः
 </details>
 </details>
 
@@ -1342,6 +1810,26 @@ the forceful vanara-s on earth. [4-38-27]
 
 ‘Heroic bears (_ṛkṣāḥ_), monkeys, and cow-tailed _golāṅgūla_ apes (_golāṅgūlāḥ_), O Rāghava, well acquainted with wildernesses and forest fastnesses (_kāntāravanadurgāṇām_), formidable in appearance,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गोलाङ्गूलो वानरावान्तरजातिः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ऋक्षा इति । कान्तारवनदुर्गाणामभिज्ञाः स्वैः स्वैः सैन्यैः परिवृताः  
+ऋक्षादयः देवादिपुत्राश्च वानराः पथि वर्तन्ते । श्लोकद्वयमेकान्वयि ॥  
+४।३८।२८,२९ ॥
+
+शतैरिति । हरियूथपाः हरयः शतादिभिर्वानरैरावृता वर्तन्ते, तत्र शतसहस्रे  
+प्रसिद्धे । कोटिर्लक्षशतमयुतं दशसहस्रं, शङ्कुः कोटिलक्षम्, अर्बुदं  
+शङ्कुसहस्रं, मध्यम्, अर्बुदाद्दशगुणं, अन्त्यः मध्याद्दशगुणः, समुद्रः  
+अन्त्याद्दशगुणः, परार्धः समुद्रात्त्रिंशद्गुण इति । श्लोकद्वयमेकान्वयि  
+॥ ४।३८।३०,३१ ॥
+
+आगमिष्यन्तीति । ते उक्तसंख्याकाः वानरा आगमिष्यन्ति शीघ्रं प्राप्स्यन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1351,6 +1839,23 @@ the forceful vanara-s on earth. [4-38-27]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And brought from distant regions all 
+Our legions at their monarch's call:
+
+Fierce bears with monkey troops combined, 
+And apes of every varied kind,
+
+Terrific in their forms, who dwell 
+In grove and wood and bosky dell:
+
+The bright Gaudharvas' brood, the seed 
+Of Gods, they change their shapes at need. [^gr4_4_38_p2_n1]
+
+[^gr4_4_38_p2_n1]: See Book I. Canto XVI.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1435,6 +1940,20 @@ _________________
 
 ‘Surrounded by hundreds, by hundreds of thousands (_śatasahasraiḥ_), and by crores, as well as by tens of thousands (_ayutaiḥ_) and by _śaṅkus_, O hero, scorcher of foes,
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शतैरित्यादि । अत्र केचित्पदमध्याहर्तव्यम् । केचित् प्लवङ्गमाः शतैः  
+कपिशतैः आवृता आगमिष्यन्ति । केचिच्छतसहस्रैरावृता आगमिष्यन्ति ।  
+केचित्कोटिभिरावृता आगमिष्यन्ति । केचिदयुतैरावृता आगमिष्यन्ति ।  
+केचिच्छङ्कुभिः । केचिदर्बुदैः । केचिन्मध्यैः । केचिदन्तैरावृता  
+आगमिष्यन्ति । केचिद्धरयः समुद्रैरावृता आगमिष्यन्ति । केचित्परार्धैरावृता  
+आगमिष्यन्तीति योजना । सङ्ख्यालक्षणमुक्तं ज्योतिःशास्त्रे "एकं दश  
+शतमस्मात्सहस्रमयुतं ततः परं लक्षम् । प्रयुतं कोटिमथार्बुदवृन्दे खर्वं  
+निखर्वं च । तस्मान्महासरोजं शङ्कुं सरितां पतिं त्वन्तम् । मध्यं  
+परार्धमाहुर्यथोत्तरं दशगुणं तथा ज्ञेयम्" इति । हरियूथपा  
+इत्येतत्प्रथमान्तविशेषणत्वेन सर्वत्र सम्बध्यते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1472,6 +1991,17 @@ _________________
 
 ‘and by _arbudas_, hundreds of _arbudas_, _madhyas_, and _antyas_, the monkeys and monkey troop-leaders (_hariyūthapāḥ_)—themselves numbering in _samudras_ and _parārdhas_—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एत इति । आदाय आहूय ॥ २९–३१ ॥ शतैरित्यादि । अत्र केचित्पदमध्याहर्तव्यम् । केचित् प्लवङ्गमाः शतैः कपिशतैः आवृता आगमिष्यन्ति । केचिच्छतसहस्रैरावृता आगमिष्यन्ति । केचित्कोटिभिरावृता आगमिष्यन्ति । केचिदयुतैरावृता आगमिष्यन्ति ।  
+स्वस्योपकारविस्मरणं नास्तीति द्योतयितुमाह-एत इति । आदाय आहूय ॥ २९–३१ ॥ शतैरित्यादि । अत्र केचित्पदमध्याहर्तव्यम् । केचित् प्लवङ्गमाः शतैः कपिशतैः आवृता आगमिष्यन्ति । केचित्सहस्रैरावृताः केचिदर्बुदैः केचित् बुदशतैः केचिन्मध्यैः कचिदन्तैः केचित्समुद्रैः केचित्पराधैरावृता आगमिष्यन्तीति गोजना । हरियूथपा इत्येतत् प्रथमान्तविशेषणत्वेन सर्वत्र सम्बध्यते । शतसहस्रं लक्षम्, शतलक्षं कोटिः, अयुतं दशसहस्रम्, कोटिलक्षं शङ्कुः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शतैरित्यादि । अत्र केचित्पदमध्याहर्तव्यम् । केचित् प्लवङ्गमाः शतैः कपिशतैः आवृता आगमिष्यन्ति । केचित्सहस्रैरावृताः, केचिदर्बुदैः, केचिदर्बुदशतैः, केचिन्मध्यैः, केचिदन्तैः, केचित्समुद्रैः, केचित्परार्धैरावृता आगमिष्यन्तीति योजना । हरियूथपा इत्येतत् प्रथमान्तविशेषणत्वेन सर्वत्र सम्बध्यते । शतसहस्रं लक्षम्, शतलक्षं कोटिः, अयुतं दशसहस्रम्, कोटिलक्षं शङ्कुः, शङ्कुसहस्रमर्बुदम्, अर्बुदाद्दशगुणं मध्यम्, अस्माद्दशगुणो ऽन्तः, अस्माद्विंशतिगुणस्समुद्रः, अस्मात्रिंशद्गुणः परार्धः । शतादयः परार्धान्ताः शब्दाः सङ्ख्यावाचकाः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1481,6 +2011,21 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each with his legions in array, 
+Hither, O Prince, they make their way,
+
+They come: and tens of millions swell 
+To numbers that no tongue may tell.
+
+For thee their armies will unite 
+With chiefs, Mahendra's peers in might.
+
+From Meru and from Vindhya's chain 
+They come like clouds that bring the rain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1573,6 +2118,15 @@ related to the principal units as powers of ten [units, tens, hundreds, thousand
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+These round thee to the war will go, 
+To smite to earth thy demon foe;
+
+Will slay the Rákshas and restore 
+Thy consort when the fight is o'er."
+</details>
+
 <details><summary>मूलम्</summary>
 
 ते त्वामभिगमिष्यन्ति राक्षसं योद्धुमाहवे ।  
@@ -1614,6 +2168,12 @@ be approaching you soon." Thus Sugreeva informed Rama. [4-38-33]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 ‘They will approach you in order to fight the Rākṣasa in battle; having slain Rāvaṇa in combat, they will surely bring back Maithilī (_ānayiṣyanti maithilīm_).’
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । ये वानरास्त्वामभिगमिष्यन्ति ते सबान्धवं रावणं निहत्य  
+मैथिलीमानयिष्यन्ति आनेष्यन्ति
 </details>
 </details>
 
@@ -1691,5 +2251,35 @@ his control, the eyes of valorous prince Rama are widened in jubilance, like the
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, beholding the mighty martial preparation (_samudyogam_) of that foremost of monkey heroes who abided by his command (_nideśavartinaḥ_), the valiant son of the lord of the earth became out of joy like a newly opened blue lotus in appearance (_prabuddhanīlotpalatulyadarśanaḥ_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अयथाकालानुद्यानवैषम्यं द्योतयति तुशब्दः । धर्मेण राजधर्मेण ॥ २४–२६ ॥ प्रनष्टेत्यादि सार्धश्लोकमेकं वाक्यम् । देव ! त्वत्प्रसादात्तव भ्रातुः प्रसादाच्च कपिराज्यादिकं पुनश्च प्रातम् ।  
+तुशब्दः । धर्मेण राजधर्मेण ॥ २४–२६ ॥ प्रनष्टेति सार्धश्लोकमेकं वाक्यम् । हे देव ! त्वत्प्रसादात् तव भ्रातुः प्रसादाच्च इदं राज्यादिकं पुनः प्रातमिति सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमत्किष्किन्धाकाण्डे  
+अष्टात्रिंशः सर्गः ॥ ३८ ॥
+
+तत इति । प्रबुद्धनीलोत्पलतुल्यदर्शनः विकसितनीलोत्पलदर्शनीयवर्णः
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने अष्टात्रिंशः सर्गः ॥ ३८ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । प्रबुद्धनीलोत्पलतुल्यदर्शनः विकसितनीलोत्पलवद्दर्शनीयवर्णः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायाम् अष्टात्रिंशः सर्गः ॥ ३८ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । वीर्यवान् वसुधाधिपात्मजः रामः हरिप्रवीरस्य समुद्योगमवेक्ष्य  
+हर्षात् प्रबुद्धनीलोत्पलतुल्यदर्शनो बभूव
 </details>
 </details>

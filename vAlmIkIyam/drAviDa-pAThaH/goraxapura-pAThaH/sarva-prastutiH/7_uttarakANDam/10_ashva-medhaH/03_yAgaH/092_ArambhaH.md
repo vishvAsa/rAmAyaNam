@@ -50,6 +50,11 @@ Dispatching all ritual provisions ahead, Rāma releases the auspicious dark stal
 
 Swiftly dispatching all that equipment in its entirety (_tat sarvam akhilenāśu prasthāpya_), the elder brother of Bharata (_bharatāgrajaḥ_) released the black-dappled stallion (_hayaṃ ... kṛṣṇasāram_) endowed with auspicious marks (_lakṣaṇa-sampannam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कृष्णसारं कृष्णप्रधानं । प्रायशः कृष्णवर्णमित्यर्थः । कृष्णशारमिति च पाठः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -83,6 +88,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Appointing Lakṣmaṇa together with the officiating priests (_ṛtvigbhir lakṣmaṇaṃ sārdham_) to the charge of the horse-ritual (_aśva-tantre niyojya ca_), Kākutstha then proceeded with his army (_saha sainyena_) to Naimiṣa.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऋत्विग्भिरिति । तं चतुःशता रक्षन्ति यज्ञस्याघाताय । तथा ऽशतेन राजपुत्रैः सहाध्वर्युः पुरस्तात्प्रत्यङ् तिष्ठन्प्रोक्षतिऽ इति श्रुतेरिति भावः ।
 </details>
 </details>
 
@@ -145,6 +155,18 @@ Beholding the supremely wondrous sacrificial enclosure (_yajña-vāṭaṃ ... p
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 As he dwelt in Naimiṣa (_naimiṣe vasatas tasya_), all the lords of men (_sarva eva narādhipāḥ_) brought forth royal tributes (_āninyur upahārāṃś ca_), and Rāma honored them in return (_tān rāmaḥ pratyapūjayat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपहारानुपदाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अश्वतन्त्र इति । चतुश्शता रक्षन्ति यज्ञस्याघाताय तथा शतेन राजपुत्रैः सहाध्वर्युः पुरस्तात्प्रत्यङ् तिष्ठन् प्रोक्षति इति श्रुतेः । अश्वरक्षादिसंबन्धयज्ञप्रयोगनिर्वर्तनार्थमित्यर्थः ॥ २-३ ॥
+
+उपहाराः उपदाः ॥ ४-५ ॥
 </details>
 </details>
 
@@ -210,6 +232,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And food, drink, and garments (_annapānāni vastrāṇi_) for those great-souled guests with their attendants, Bharata swiftly distributed (_bharataḥ sandadāv āśu_), accompanied by Śatrughna (_śatrughna-sahitas tadā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राजपूजामाह-अन्नेत्यादि । राजसत्कारे भरतशत्रुघ्ननियोगः सुग्रीवादीनां विप्रपरिवेषणे विभीषणस्य ब्रह्मर्षिसत्कारे नियोग इत्याह – भरत इत्यादि ॥ ६-८ ॥
 </details>
 </details>
 
@@ -281,6 +308,11 @@ And the great-souled vānaras together with Sugrīva (_vānarāś ca mahātmāna
 
 And Bibhīṣaṇa, surrounded by many garlanded rākṣasas (_rakṣobhir bahubhiḥ sragvibhir vṛtaḥ_), rendered worshipful service to the great-souled sages of fierce austerity (_ṛṣīṇām ugra-tapasāṃ pūjāṃ cakre_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तेषामेव स्वरूपकथनम् - अन्नेत्यादि । अथ राजसत्कारे भरतशत्रुघ्ननियोगः सुग्रीवादीनां विप्रपरिवेषणे विभीषणस्य ऋषिसत्कारे विनियोग इत्याह- भरत इत्यादि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -315,6 +347,16 @@ _________________
 
 Thus the well-ordered horse sacrifice went forward (_evaṃ suvihito yajño hayamedho ’bhyavartata_), and the horse-observance protected by Lakṣmaṇa proceeded (_lakṣmaṇenābhiguptā ca hayacaryā pravartata_); such was the supreme, foremost sacrifice of the lion among kings (_īdṛśaṃ rājasiṃhasya yajña-pravaram uttamam_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हयचर्याश्वमेधयागानुष्ठानमित्यर्थ इति तीर्थकतकौ । हयमार्गगमनमित्यर्थमन्ये ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हयचर्या अश्वमेधयागानुष्ठानम् ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -348,6 +390,24 @@ Thus the well-ordered horse sacrifice went forward (_evaṃ suvihito yajño haya
 **10:** —no other cry was heard there at the horse sacrifice of the great-souled one (_nānyaḥ śabdo ’bhavat tatra hayamedhe mahātmanaḥ_) save: “Give freely at will, without hesitation (_chandato dehi visrabdhaḥ_), until the petitioners are satisfied (_yāvat tuṣyanti yācakāḥ_)!”
 
 **11:** All things were given in full measure in the midst of the great-souled one’s sacrifice (_tāvat sarvāṇi dattāni kratu-madhye mahātmanaḥ_), together with varied jaggery delicacies (_vividhāni ca gauḍāni_) and candied confections as well (_khāṇḍavāni tathaiva ca_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यज्ञप्रवरमुत्तमम् । अभवदिति शेषः । याचका यावत्तुष्यन्ति तावद्देहिदेहीति शब्दादन्यः शब्दो नाभवत् ।
+
+तस्याः प्रतिनिधिप्रक्रिया ॥ ऽ इत्येवंविधे विषये प्रतिनिधिरनुमतत्वात् । ऽअन्ये कुशमयीं पत्नीं कृत्वा तु गृहमेधिनः । अग्निहोत्रमुपासन्ते यावज्जीवमनुव्रताः ॥ सौवर्णी वा षोडशपलैर्माषकैः षोडशैरपि ॥ ऽ इति स्मृतेश्च । ऽमृतायामपि भार्यायां वैदिकं न त्यजेद्विजः । उपाधिनापि तत्कर्म यावज्जीवं समापयेत् ॥ ऽ इति विष्णुस्मृतेश्च । वस्तुतस्त्वेषां सौवर्णी न प्रतिनिधिः । देवताप्रतिमास्विव तत्त्वबुद्धिरेव, न तु सादृश्यबुद्धिरत्रेति प्रतिनिधित्वाभावात्, किंतु भगवत ऋषीणां चावासुभ्नादिसामर्थ्येन घटनाकौशलेन च तत्त्वबुद्धेरेवोत्पादात् । पत्नीकर्मनिर्वाहकत्वं च तत एव । अतएव ऽकाञ्चनीं मम पत्नीम्ऽ इति संगच्छते । एतेन काम्येष्वश्वमेधादिषु कथं प्रतिनिधिरिति परास्तमित्याहुः ।  
+२९ ॥ उपकार्या वासस्थानानि ।  
+२९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे एकनवतितमः सर्ग ।  
+९१ ॥ अथाश्वमेधप्रवृत्तिः - तत्सर्वमिति । यागोपकरणं सर्वमित्यर्थः । अखिलेनान्यूनतया जनेन वा । कृष्णसारं कृष्णसारमृगसमानवर्णम् । यद्वा कृष्णवर्णं सर्वयज्ञपशुभ्यः सारभूतं चेत्यर्थः ।  
+११ ॥ सर्वाणि दत्तानीत्यस्यैव प्रपञ्चः - विविधानीति । यावदर्थिमुखाद्देहीति वचनं न
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+याचकाः यावत्तुष्यन्ति तावद्देहि देहीति शब्दादन्यः शब्दो नाभवत् ॥ १० ॥
+
+सर्वाणि दत्तानीत्यस्यैव प्रपञ्चनं-विविधानीत्यादि । गौडानि गुडविकाररूपाणि ॥ ११ ॥
 </details>
 </details>
 
@@ -387,6 +447,11 @@ Supplicants receive their wishes before a request can leave their lips, leaving 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hardly had a word of request issued from the lips of the supplicants (_na niḥsṛtaṃ bhavaty oṣṭhād vacanaṃ yāvad arthinām_), than it was already seen bestowed by the vānaras and rākṣasas (_tāvad vānara-rakṣobhir dattam evābhyadṛśyata_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अर्थिनां मुखाद्देहीति वचनं यावन्न निस्सृतं, तावद्दत्तमेवाभ्यदृश्यत ॥ १२-१३ ॥
 </details>
 </details>
 
@@ -449,6 +514,11 @@ No one there was soiled (_na kaścin malinas tatra_), downcast, or emaciated (_d
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Even the great-souled, long-lived sages present there (_ye ca tatra mahātmāno munayaś cirajīvinaḥ_) recalled no such sacrifice (_nāsmaraṃs tādṛśaṃ yajñam_), nor had there ever been one like it at any time (_nāpy āsīt sa kadācana_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चिरजीविनो मुनयः तादृशं यज्ञं । इतः पूर्वं तादृशो नासीदित्याहुरिति शेषः ॥ १४-१६ ॥
 </details>
 </details>
 
@@ -557,6 +627,11 @@ _________________
 
 “Neither of Śakra, nor of the Lord of Wealth, nor of Yama or Varuṇa (_na śakrasya dhaneśasya yamasya varuṇasya vā_) has such a sacrifice ever been seen before (_īdṛśo dṛṣṭa-pūrvo na_)!”—thus spoke those rich in austerity (_evam ūcus tapodhanāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्त एवार्थ आदरादभ्यस्यते -न शक्रस्येत्यादि ॥ १७-१८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -624,6 +699,11 @@ Everywhere stood vānaras and everywhere indeed rākṣasas (_sarvatra vānarās
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thus this sacrifice of the lion among kings, endowed with every excellence (_īdṛśo rājasiṃhasya yajñaḥ sarva-guṇānvitaḥ_), continued for a full year and more (_saṃvatsaram atho sāgraṃ vartate_) and did not diminish (_na ca hīyate_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संवत्सरं वर्तते न च हीयते । संवत्सरात्परमपीति शेषः । पुनः पुनरश्वमेधः प्रावर्ततेत्यर्थः ॥ १९ ॥
 </details>
 </details>
 

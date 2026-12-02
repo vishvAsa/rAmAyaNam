@@ -50,6 +50,18 @@ Having walked a yojana and a half to the westward-flowing Sarayū, Rāma arrives
 
 Having proceeded a yojana and a half (_adhyardha-yojanaṃ gatvā_), the delight of the Raghus beheld the sacred-watered river Sarayū (_sarayūṃ puṇya-salilām_), which turned its course westward (_nadīṃ paścān-mukhāśritām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं रौद्रशक्तिसेवा दर्शिता ।
+
+७ ॥ अथ हैरण्यगर्भशक्तिसेवां दर्शयति - वेदा इति । गायत्री सर्वरक्षिणी सर्ववेदतन्मूलयज्ञयज्ञाधिकृताशेषजगद्रक्षिका तस्या अपि मूलमोङ्कारोऽप्यनुगतः । अनेन सर्वज्ञानयोगो दर्शितः । वषट्कारः कर्मयोगः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अर्धाधिकं योजनमध्यर्धयोजनं । पश्चान्मुखाश्रितां पश्चान्मुखेन स्वेनाश्रिताम् ॥ १-४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -80,6 +92,19 @@ Having proceeded a yojana and a half (_adhyardha-yojanaṃ gatvā_), the delight
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Following along every bend of that river teeming with swirling eddies (_tāṃ nadīm ākulāvartāṃ sarvatrānusaran_), King Rāma, the delight of the Raghus, arrived together with his subjects at that sacred spot (_āgataḥ saprajo rāmas taṃ deśam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१२ ॥ प्रहृष्टवत् । देहविसर्जने समीपावस्थानलाभजः प्रहर्षः पुत्रांस्तु तल्लब्धमिति ।
+
+१५ ॥ दृढं दृढानुगमननिश्चयं किलकिलाशब्दैरुपलक्षितं सर्वं वानरबलमिति शेषः ।
+
+१६ ॥ दीनो दीनाकृतिः । व्रीडितः । गते रामे कथमहं तिष्ठामीति लज्जावशान्न रामानुगमनम्, किं तु संतोषणैवेत्यर्थः । समुदितं मिलितं सर्वं परमाद्भुतं परलोकगमनायैवंविधहर्षयुक्तमित्याश्चर्यकरमभूदित्यर्थः ।
+
+१९ ॥ अन्तर्धानगतानि भूतप्रेतपिशाचादीनि भद्रकाल्यादीनि च ।
+
+२० ॥ स्थावराणीति । स्थावराणामनुगमनं भगवतो रामस्य सदयावलोकनेन तदानीं ज्ञानक्रियाशक्त्युद्भावादुपपद्यते ।
 </details>
 </details>
 
@@ -118,6 +143,17 @@ Following along every bend of that river teeming with swirling eddies (_tāṃ n
 
 **4:** descended to the place where Kākutstha stood ready for heaven (_āyayau yatra kākutsthaḥ svargāya samupasthitaḥ_), encircled by a hundred crores of divine aerial cars (_vimāna-śata-koṭībhir divyābhir abhisaṃvṛtaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+२२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे नवाधिकशततमः सर्गः ।
+
+१०९ ॥ अथ रामेण स्वस्वरूपं प्राप्य पश्चात्सर्वजन्तूनां पितामहानुमत्या ब्रह्मलोकादर्वाचीने ब्रह्मलोकसमे संतानक-
+
+तस्मिन्मुहूर्ते लोकपितामहो ब्रह्मा आययौ इत्युत्तरेणान्वयः । रामपरिकरस्य यथोचितलोकप्रापणार्थमिति शेषः ।
+
+स्वर्गाय स्वर्गं गन्तुम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -149,6 +185,16 @@ Following along every bend of that river teeming with swirling eddies (_tāṃ n
 
 Overspread with divine effulgence (_divya-tejovṛtam_), the firmament became a peerless mass of pure radiance (_vyoma jyotir-bhūtam anuttamam_) through the self-luminous splendors of the righteous heaven-dwellers (_svayamprabhaiḥ svatejobhiḥ svargibhiḥ puṇya-karmabhiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रथमतो᳙ दिव्यतेजसा व्याप्तं व्योम स्वयंप्रभैः स्वयमेव प्रकाशान्तरनैरपेक्ष्येण प्रकाशमानैः स्वर्णिभिः स्वतेजोभिः किरणैरनुत्तममतिशयेन ज्योतिर्भूतं ज्योतिर्मयमभूदित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वयंप्रभैः स्नेहं विना स्वयमेव प्रकाशमानैः ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -179,6 +225,16 @@ Overspread with divine effulgence (_divya-tejovṛtam_), the firmament became a 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Pure, fragrant, and soothing breezes blew (_puṇyā vātā vavuś caiva gandhavantaḥ sukhapradāḥ_), and a shower of flowers released by the gods rained down like a mighty flood (_papāta puṣpa-vṛṣṭiś ca devair muktā mahaughavat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महौघवत् । महासमृद्धिमतीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महौघवत् महासमृद्धार्था ॥ ६ ॥
 </details>
 </details>
 
@@ -219,6 +275,16 @@ Amid hundreds of heavenly instruments and throngs of gandharvas and apsarases, R
 
 In that hour filled with hundreds of celestial instruments (_tasmiṃs tūrya-śataiḥ kīrṇe_) and thronged with gandharvas and apsarases (_gandharvāpsara-saṅkule_), Rāma stepped on foot into the waters of the Sarayū (_sarayū-salilaṃ rāmaḥ padbhyāṃ samupacakrame_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तूर्यशतैः संकीर्णे । तस्मिन्काले इत्यर्थः । गन्धर्वाप्सरसंकेले । गन्धर्वाप्सरःसंकुल इति यावत् । पद्भ्यां समुपचक्रमे । गन्तुमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गन्धर्वाप्सरसंकुले गन्धर्वाप्सरः-संकुले । पद्भ्यां समुपचक्रमे गन्तुमिति शेषः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -249,6 +315,16 @@ In that hour filled with hundreds of celestial instruments (_tasmiṃs tūrya-ś
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon the Grandfather spoke a voice from the sky (_pitāmaho vāṇīm antarikṣād abhāṣata_): “Come, O Viṣṇu—auspiciousness be yours! By good fortune have you arrived, O Rāghava (_āgaccha viṣṇo bhadraṃ te diṣṭyā prāpto ’si rāghava_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्तरिक्षात्समीपमागत्य । अभाषतेत्यर्थः । हे विष्णो, लोकानुग्रहाय गृहीतविष्णुशरीर ब्रह्मन्द्राघव, दिष्ट्या प्राप्तोऽसि मायागृहीतदुःखमयनटनयोग्यमनुष्यशरीरविसर्जनकालं प्राप्तोऽसि । ते भद्रमस्तु कल्याणमस्तु । अद्यागच्छ । यतो लोकान्मनुष्यलोकं गतस्तं लोकमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्तरिक्षादभ्याशमागत्याभाषतेत्यर्थः ॥ ८ ॥
 </details>
 </details>
 
@@ -323,6 +399,18 @@ _________________
 
 **11:** “You are the inconceivable, the vast Being, the imperishable, the all-encompassing (_tvām acintyaṃ mahad bhūtam akṣayaṃ sarva-saṅgraham_); whichever form you desire, O greatly resplendent one, enter that body of yourself (_yām icchasi mahātejas tāṃ tanuṃ praviśa svayam_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तर्हि किमज्ञेय एव सर्वथा नेत्याह - ऋते इति । मायां ज्ञानशक्तिरूपां विनान्ये न जानन्तीत्यर्थः । विशालाक्षीमित्यनेन तस्याः सर्वविषयता सूचिता । पूर्वपरिग्रहाम् । तेन सहजत्वं सूचितम् । श्रवणमनननिदिध्या-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्विकां तनुमिति । त्वं विष्णुतनुं लक्ष्मणः शेषतनुं भरतो गरुडतनुं शत्रुघ्नो विष्वक्सेनतनुमित्यर्थः । तद्वाऽऽकाशं सनातनं । ऋचो अक्षरे परमे व्योमन् इति श्रुत्युक्तपरमाकाशं विष्ण्ववतारकुलस्थानं वैकुण्ठं वा प्रविशेत्यर्थः ॥ ९ ॥
+
+अनन्तरोक्तपक्षं विवृणोति – त्वं हीत्यादिना । मायां लक्ष्मीं । पूर्वपरिग्रहां अनादितया परिगृह्यमाणां । नित्यानपायिनीमित्यर्थः । सर्वसंग्रहं सर्वानुग्राहकं । अक्षयं चाजरं तथेति च पाठः ॥ १०-१५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -353,6 +441,15 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing the words of the Grandfather and resolving firmly in mind (_pitāmaha-vacaḥ śrutvā viniścitya mahāmatiḥ_), he entered the Vaiṣṇava effulgence in his very body together with his younger brothers (_viveśa vaiṣṇavaṃ tejaḥ saśarīraḥ sahānujaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लोके प्रापणम्-अध्यर्धेतिति । अर्धाधिकं योजनं गत्वेत्यर्थः । पश्चान्मुखाश्रितां पश्चान्मुखेन खेनाश्रिताम् ।  
+१ ॥ तं देशं स्वर्गप्रापकं देशम् ।  
+८ ॥ तदर्थं च देवाभैर्देवस्य तव सदृशैर्भ्रातृभिः सह स्विकां तनुं स्वतन्रुवदत्यन्तप्रियं लोकं प्रविश । अत्र भ्रातृभिरिति बहुवचनेन लक्ष्मणस्यापि तदानीं तत्रागमनं सूचयतीति तीर्थः । कतकस्तु यद्यपि शत्रुघ्न एक एव सहगच्छति तथापि पुरोगतस्य सह गच्छतः पश्चादागमिष्यतश्च भ्रातुस्तत्र प्रवेशः सामान्येनायतनप्रवेश इत्युच्यते इति न विरोध इति व्याचख्यौ । भरतानुगमनं भगवद्देहविसर्जनदर्शनपर्यन्तमिति च पूर्वसर्गे ऽसान्तःपुरश्च भरतः शत्रुघ्नसहितो ययौऽ इति पद्ये व्याख्याति स्म च । तत्र भरतस्य पश्चाद्गमने मूलमन्वेष्टव्यम् । पूजायां बहुवचनमित्यन्ये । ननु मदीयतनुनामनेकत्वात्क्वचित्प्रविशेत्युच्यते तत्राह- यामिति ।  
+९ ॥ तदेव विशदयति-वैष्णवीमिति । हे महातेजः, वैष्णवीमौपेन्द्रीम् । यतो मनुष्यदेहस्तां वा प्रविश । यद्वाकाशं सनातनम् । यद्वा सनातनमाकाशं शुद्धब्रह्मरूपं वा प्रविश । तद्रूपेण वा तिष्ठेत्यर्थः । आकाशशब्दो हि ब्रह्मणि तत्र तत्र श्रुतिषु प्रसिद्धः । कतकस्तु - ऽवैष्णवीं तां महातेजः स्वां तनुं प्रविश स्वयम्ऽ इति पाङ्कः पाठः । यामिच्छसीत्येतत्प्राक्तनमर्धं च प्रामादिकमित्याह । अग्रे च पितामहवच इति श्लोक इति तत्स्वरसः । तीर्थस्तु यद्वाकाशं सनातनमिति व्याख्यायातःपरं ब्रह्मा स्तौति - त्वं हीति । लोकगतिः । लोकानां स्वर्गादिकं गमयिता लोकैर्गम्यश्च त्वमेवेत्यर्थः । त्वां केचिदतिशयिततपःसंपन्ना अपि न प्रजानते ।  
+अथ स्वसालोक्यकाङ्क्षिणो जनान्संतानापरपर्यायं स्वलोकं प्रापय्य क्रमेण परमं पदं नेतुकामो दयालुर्भगवान्स्वतोऽप्यस्मानुत्तमं लोकं प्रापितवानिति तत्तोषायौपेन्द्रं लोकमेव गच्छति स्मेत्याह—पितामहेति । महामतिः सर्वज्ञो भगवान्विनिश्चित्य प्रागुक्तं निश्चयं कृत्वा सशरीरो वैष्णवं तेजो यज्ञज्वालावत्तेजोमयमौपेन्द्रं विवेश । अनेन तेजोमय एव देहो मायया मनुष्यदेहादिभिर्मनुष्यदेहत्वेन गृहीत इति ध्वनितम् । तेजःप्रवेशे जले जलवद्विवेकेनाग्रहणात्सहानुज इत्यनेनानुजशरीराणामपि तथैव तेजोमयत्वं सूचितम् । सशरीरशब्दबोधितस्वसाहचर्येण तेषामपि सशरीरप्रवेशबोधनात् ।
 </details>
 </details>
 
@@ -392,6 +489,11 @@ Gods headed by Indra and Agni, Sādhyas, Maruts, divine sages, gandharvas, apsar
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon the deities worshipped the Lord now united with Viṣṇu (_viṣṇu-mayaṃ devaṃ pūjayanti sma devatāḥ_)—the Sādhyas and the hosts of Maruts, together with Indra and headed by Agni (_sādhyā marud-gaṇāś caiva sendrāḥ sāgni-purogamāḥ_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततस्तत्प्रवेशात् । विष्णुमयमपेन्द्राभेदमपन्नं देवं देवताः पूजयन्ति स्म । कास्ता देवतास्तत्राह—साध्या इत्यादि ।
 </details>
 </details>
 
@@ -458,6 +560,11 @@ _________________
 
 The entire threefold heaven became fulfilled, overjoyed, with every desire completely satisfied (_sarvaṃ puṣṭaṃ pramuditaṃ susampūrṇa-manoratham_), and cleansed of all taint as those gods cried out, “Well done, well done!” (_sādhu sādhv iti tair devais tridivaṃ gata-kalmaṣam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वमिति । त्वय्यत्रागते सर्वमिदं त्रिदिवस्थजनजातं पुष्टं प्रमुदितं सुसंपूर्णमनोरथं गतकल्मषं च जातमिति तैर्देवैः साधुसाध्विति भाषितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -488,6 +595,16 @@ The entire threefold heaven became fulfilled, overjoyed, with every desire compl
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the greatly resplendent Viṣṇu spoke to the Grandfather (_atha viṣṇur mahātejāḥ pitāmaham uvāca ha_): “O you of noble vows, you ought to grant a fitting realm to these vast multitudes of people (_eṣāṃ lokaṃ janaughānāṃ dātum arhasi suvrata_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ विष्णुर्विष्णुशरीरसंक्रान्तशरीरो महातेजा रामः पितामहमुवाच । किमुवाच तदाह—एषां लोकमिति । त्वल्लोकप्राप्तिद्वारा प्रतिसंचरे त्वया सह मोक्षप्रापकं लोकमेषां दातुमर्हसि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विष्णुः विष्णुत्वं प्राप्तः रामः । लोकं दातुमर्हसि । आतिवाहिकतया दातुमर्हसीत्यर्थः ॥ १६ ॥
 </details>
 </details>
 
@@ -522,6 +639,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For all these illustrious ones have followed me out of sheer love (_ime hi sarve snehān mām anuyātā yaśasvinaḥ_); devotees indeed deserve to be cherished (_bhaktā hi bhajitavyāś ca_), and they have given up their very lives for my sake (_tyaktātmānaś ca matkṛte_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किमर्थमेवमेतन्मुक्तये यतस्तत्राह—इमे हीति । यतो मम स्नेहादेते मामनुयाता अनुगमनं प्राप्ताः । भक्ताः, अतएव मे भजितव्या भजनीयाः । मत्कृते मद्योग्यासहिष्णुत्तया त्यक्तात्मानस्त्यक्तशरीराः । अत एषां तादृशलोकदानमुचितमिति भावः । ऽभक्ता हि भाषितव्या मेऽ इति पाठे यत इमे भक्ताः, अत इमे भाषितव्याः । एतत्प्रयोजनार्थं भवन्तं प्रत्यवश्यं मया वक्तव्या इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कथं ब्रह्मविद्यारहितानामेषां ब्रह्मलोकप्राप्तिरित्यत्राह-इमे हीति ॥ भक्ताः भक्तिमन्तः मत्कृते त्यक्तात्मानश्च ॥ १७ ॥
 </details>
 </details>
 
@@ -565,6 +692,16 @@ _________________
 
 Hearing those words of Viṣṇu, Brahmā, the sovereign preceptor of the worlds, [replied] (_tac chrutvā viṣṇu-vacanaṃ brahmā loka-guruḥ prabhuḥ_): “These who have come with you shall attain the realms named Sāntānika (_lokān sāntānikān nāma yāsyantīme samāgatāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लोकगुरुः सर्वजगतकर्ता वेदादिसर्वविद्याओपदेष्टा च । प्रभुर्निंत्यनैमित्तिकविहितनिषिद्धकर्मणां फलप्रापणे समर्थः । इमे त्वया सह समागताः संतानकान्नाम लोकान्क्रमेण ब्रह्मलोकप्राप्तिद्वारा मुक्तिजनकान्यास्यन्ति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सान्तानिकान् सान्तानिकाख्यान लोकान् संप्राप्ताः सन्तः यास्यन्ति । त्वल्लोकमिति शेषः ॥ १८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -601,6 +738,17 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And even any creature born in an animal womb (_yac ca tiryag-gataṃ kiñcit_) that relinquishes its vital breaths in devotion meditating thus on you (_tvām evam anucintayat prāṇāṃs tyakṣyati bhaktyā vai_) shall dwell in that realm of Santāna (_tat santāne nivatsyati_), endowed with all the qualities of Brahman and immediately adjoining Brahmaloka (_sarvair brahma-guṇair yukte brahma-lokād anantare_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सनादिनेदृशी ज्ञानशक्तिर्येषां प्रादुर्भवति त एव त्वां जानन्तीति तात्पर्यम् । तत्र तादृशज्ञानविषयं स्वरूपमाह—त्वामिति । अचिन्त्यं देशतः परिच्छेदशून्यम् । अत एव महद्भूतं प्राप्तम् । अविशेषात्सर्ववस्तुभिरिति शेषः । तेन वस्तुपरिच्छेदशून्यम् । अक्षयं कालपरिच्छेदशून्यम् । अजरमविकारिणम् । एवं स्तुत्वा प्रकृतिं विज्ञापयति—यामिति ।  
+१८ ॥ ननु कथं ब्रह्माविद्भ्यो ब्रह्मलोको वानरप्राप्यस्तत्राह—यच्चेति । तिर्यग्गतमपि यत्किंचिद्यत्र क्वापि पदार्थे त्वामेव विष्णुमिति चिन्तयद्यत्किंचित्पदार्थं विष्णुत्वेन भावयत्तवयि विष्णौ भक्त्या युक्तं प्राणांस्त्यक्ष्यति तत्संतानकनामकेषु वत्स्यति । किं पुनर्वक्तव्यं य एते त्वदनुरागेण त्वदनुगमनपूर्वं प्राणांस्त्यजन्ति ते संतानकेषु वत्स्यन्तीति ॥ १९ कोऽसौ संतानकलोकस्तत्राह—सर्वैरिति । सर्वैर्ब्रह्मगुणैः सत्यसंकल्पत्त्वादिब्रह्मगुणैर्युक्ते । ब्रह्मलोकादनन्तरे तत्त्समीपस्थे । अनेन तत्र स्थितानामपि क्रमेण ब्रह्मलोकप्राप्त्या ब्रह्मणा सह मुक्तिः सूचिता । एवं सामान्यतो वानराणां सांतनिकलोकप्राप्तिमुपदिश्य देवाद्यंशानां सुग्रीवादीनां तत्तद्देवादिस्वरूपप्राप्तिमाह—वानराश्चेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलमेत एव इतः परमपि ये रामभक्तास्तेपि विष्णुलोकं प्राप्नुवन्तीत्याह—यच्चेति ॥ ब्रह्मलोकादनन्तरे अव्यवहितोपरिदेशस्थे सर्वैर्गुणैर्युक्ते । एषु सर्वतः प्रतिष्ठेष्वनुत्तमेषूत्तमेषु इति श्रुतेः । सर्वगुणैर्नित्ययुक्ते सान्तानिके निवत्स्यतीत्यनुकर्षः ॥ १९-२० ॥
 </details>
 </details>
 
@@ -644,6 +792,11 @@ _________________
 
 **21:** Among them, Sugrīva entered the solar orb (_teṣu praviviśe caiva sugrīvaḥ sūrya-maṇḍalam_); and as all the gods looked on (_paśyatāṃ sarva-devānām_), they rejoined their own celestial sires (_svān pitṝn pratipedire_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वानराणां तु आधिकारिकदेवांशत्वात्तत्तद्देवशरीरप्रवेश एवेत्याह-वानराश्चेत्यादिना ॥ २१-२२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -674,6 +827,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 When the Lord of the Gods had spoken thus (_tathoktavati deveśe_), all those who had arrived at Gopratāra (_gopratāram upāgatāḥ_) entered the waters of the Sarayū, overcome with tears born of overflowing joy (_bhejire sarayūṃ sarve harṣa-pūrṇāśru-viklavāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गोप्रतारं गोप्रताराख्यं तीर्थं । हर्षपूर्णाश्रुविक्लबाः आनन्दाश्रुपूर्णतया विक्लबदृष्टयः ॥ २३-२५ ॥
 </details>
 </details>
 
@@ -780,6 +938,11 @@ Whichever living creature plunged joyfully into the water (_avagāhya jalaṃ yo
 
 And the bears, monkeys, and rākṣasas who had entered that very river (_tasminn api samāpannā ṛkṣa-vānara-rākṣasāḥ_)—they too, laying down their bodies in the waters (_dehān nikṣipya cāmbhasi_), entered heaven (_te ’pi svargaṃ praviviśuḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्तोयविक्लेदं तत्तोयसेचनम् ॥ २६-२७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -846,6 +1009,11 @@ Thereupon, having established all those who had assembled in heaven (_samāgatā
 <details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
 
 श्रीवाल्मीकि विरचित आर्षरामायण आदिकाव्यद उत्तर काण्डदल्लि नूरहत्तनॆय सर्गपूर्णवायितु. ॥110॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दिवं परमाकाशं वैकुण्ठं । त्रिदशैर्नित्यसूरिभिः सदा हृष्टैरिति विशेषणात् । हृष्टैः प्रमुदितो देवैर्जगाम त्रिदिवं महदिति च पाठः ॥ २८ ॥
 </details>
 </details>
 

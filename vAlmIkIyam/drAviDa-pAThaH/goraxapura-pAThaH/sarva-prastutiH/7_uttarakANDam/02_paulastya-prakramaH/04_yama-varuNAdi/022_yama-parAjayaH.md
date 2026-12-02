@@ -81,6 +81,11 @@ Hearing that mighty roar of his (_tasya tu mahānādaṃ śrutvā_), Lord Vaivas
 
 Realizing that his warriors had been slain (_yodhān hatān matvā_), with eyes blood-red in wrath (_krodha-saṃrakta-locanaḥ_), he swiftly commanded his charioteer (_abravīt tvaritaṃ sūtam_): “Let this chariot be brought forth (_ratho ’yam upanīyatām_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपनीयतामित्यब्रवीदित्यन्वयः ॥ २-३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -142,6 +147,11 @@ Then his charioteer brought up that great divine chariot (_divyam upasthāpya ma
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 he by whom this entire imperishable triple world is gathered in (_yena saṅkṣipyate sarvaṃ trailokyam idam avyayam_)—and at his side stood the incarnate Staff of Time (_kāladaṇḍas tu pārśvastho mūrtimān asya cābhavat_), Yama’s divine weapon blazing with fiery splendor (_yama-praharaṇaṃ divyaṃ tejasā jvalad-agnimat_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+येन मृत्युना । युगान्ते सर्वं सकृदेव संह्रियत इत्यर्थः । अव्ययं प्रवाहनित्यम् ॥ ४ ॥
 </details>
 </details>
 
@@ -207,6 +217,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon the three worlds were thrown into turmoil (_tato lokatrayaṃ kṣubdham_) and the celestials trembled (_akampanta divaukasaḥ_), beholding Time thus enraged (_kālaṃ dṛṣṭvā tathā kruddham_), terrifying to all the worlds (_sarva-loka-bhayāvaham_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निश्छिद्राः निरन्तराः ॥ ५-६ ॥
 </details>
 </details>
 
@@ -278,6 +293,11 @@ Then the charioteer, urging on those steeds of radiant sheen (_pracodayan sūtas
 
 In a single moment (_muhūrtena_), those horses equal to Indra’s steeds (_hayā hari-hayopamāḥ_) and swift as thought (_manasas tulyāḥ_) bore Yama to where that battle had been joined (_yatra tat prastutaṃ raṇam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततः प्रचोदयन्सूतस्तान्हयान्रुधिरप्रभानित्यत्र चो इति गायत्री ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -308,6 +328,11 @@ In a single moment (_muhūrtena_), those horses equal to Indra’s steeds (_hay�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding that monstrous chariot attended by Death (_dṛṣṭvā tathaiva vikṛtaṃ rathaṃ mṛtyu-samanvitam_), the ministers of the rākṣasa lord (_sacivā rākṣasendrasya_) suddenly fled in every direction (_sahasā vipradudruvuḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मनस्तुल्याः मनस्तुल्यवेगा इत्यर्थः ॥ ८ ॥
 </details>
 </details>
 
@@ -340,6 +365,11 @@ Beholding that monstrous chariot attended by Death (_dṛṣṭvā tathaiva vik�
 
 Of slight courage (_laghu-sattvatayā_), bereft of their wits and racked with terror (_naṣṭa-sañjñā bhayārditāḥ_), crying, “We are unable to fight here!” (_neha yoddhuṃ samarthāḥ sma_), they fled to the four quarters (_prayayur diśaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विकृतं घोरसन्नाहरूपविकारवन्तम् ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -370,6 +400,11 @@ Of slight courage (_laghu-sattvatayā_), bereft of their wits and racked with te
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Yet even upon beholding such a world-terrifying chariot (_taṃ tādṛśaṃ dṛṣṭvā rathaṃ loka-bhayāvaham_), Daśagrīva neither trembled (_nākṣubhyata daśagrīvaḥ_) nor admitted any fear (_na cāpi bhayam āviśat_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लघुसत्त्वतया अल्पवीर्यतया ॥ १०-२६ ॥
 </details>
 </details>
 
@@ -1034,6 +1069,15 @@ _________________
 
 **29:** “This is no empty boast of my strength (_balaṃ mama na khalv etat_)—such is the fixed ordinance by nature (_maryādaiṣā nisargataḥ_): he upon whom I gaze lives not even a single moment longer (_sa dṛṣṭo na mayā kālaṃ muhūrtam api jīvati_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दम्भुर्नाम कश्चिदसुरः ॥ २७-२९ ॥
+
+विनिपन्नाः विनाशं प्राप्ताः । दृष्टाः दृष्टमात्राः ॥ ३० ॥
+
+यावन्निहन्मि निहनिध्यामीत्यर्थः । यावद्योगे भविष्यदर्थे लट् ॥ ३१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1104,6 +1148,11 @@ With eyes bloodshot in fury, Yama poises the infallible Staff of Time, whose ver
 
 Then, eyes blood-red in wrath (_saṃrakta-nayanaḥ kruddhaḥ_), Lord Vaivasvata (_vaivasvataḥ prabhuḥ_) poised in his hand the infallible Staff of Time (_kāladaṇḍam amoghaṃ tu tolayām āsa pāṇinā_),
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मयां दृष्टो मुहूर्तमपि न जीवतीत्येतत् मद्वचनं बलं न खलु बलप्रकाशनं न भवति । किंतु निसर्गतः स्वभावतः सिद्धा मर्यादा एषा । अनादिसृष्टिरेवंविधेत्यर्थः । उक्तमर्थमुपसंहरति स दृष्ट इति ॥ ३२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1134,6 +1183,11 @@ Then, eyes blood-red in wrath (_saṃrakta-nayanaḥ kruddhaḥ_), Lord Vaivasva
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 at whose flanks were arrayed all the Nooses of Time (_yasya pārśveṣu nikhilā kālapāśāḥ pratiṣṭhitāḥ_), and beside which stood the embodied Mace, dazzling like fire and the thunderbolt (_pāvakāśani-saṅkāśo mudgaro mūrtimān sthitaḥ_),
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अयमेनं निहन्म्यहं अहमेनमयं निहन्मि । अविलम्बेन हन्मीत्यर्थः ॥ ३३-४१ ॥
 </details>
 </details>
 
@@ -1490,6 +1544,13 @@ _________________
 
 “For if, when this Staff falls (_yadi hy asmin nipatite_), this rākṣasa should not die (_na mriyetaiṣa rākṣasaḥ_), or if Daśagrīva does die (_mriyate vā daśagrīvaḥ_), even then falsehood ensues on either side (_tadāpy ubhayato ’nṛtam_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनृतं असत्यवादिनं कुर्यात् । मृत्युपुरस्कृतः मृत्युना पुरस्कृतः। बहुव्रीहिश्च ॥ ४२-४५ ॥
+
+उभयतोनृतं मया कालदण्डस्य मोघत्वसंपादने दण्डस्यानृतत्वं रक्षोमरणोपेक्षणे वरवचनस्यानृतत्वमिति ॥ ४६-४७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1622,6 +1683,11 @@ Declaring that nothing remains for him on the field against a boon-guarded foe, 
 
 “Therefore here and now I vanish from this rākṣasa’s sight (_eṣa tasmāt praṇaśyāmi darśanād asya rakṣasaḥ_)!” Having spoken thus (_ity uktvā_), with his chariot and steeds (_sarathaḥ sāśvaḥ_), he disappeared right on that very spot (_tatraivāntaradhīyata_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रभविष्णुः स्वामी ॥ ४८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1652,6 +1718,11 @@ Declaring that nothing remains for him on the field against a boon-guarded foe, 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having thus prevailed over him (_daśagrīvas tu taṃ jitvā_) and proclaimed his own name aloud (_nāma viśrāvya cātmanaḥ_), Daśagrīva once again mounted Puṣpaka (_āruhya puṣpakaṃ bhūyaḥ_) and departed from Yama’s abode (_niṣkrānto yama-sādanāt_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यद्यस्मान्मया न हन्तव्यस्तस्मादिदानीं मया किंतु शक्यं कर्तुमिति । संचिन्त्येति शेषः ॥ ४९ ॥
 </details>
 </details>
 

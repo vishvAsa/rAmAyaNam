@@ -39,6 +39,15 @@ With the monkey army encamped by Nīla on the northern shore of the ocean, Rāma
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+There on the coast in long array 
+The Vánars' marshalled legions lay,
+
+Where Níla's care had ordered well 
+The watch of guard and sentinel,
+</details>
+
 <details><summary>मूलम्</summary>
 
 सा तु नीलेन विधिवत्स्वारक्षा सुसमाहिता ।  
@@ -81,6 +90,11 @@ shore of the ocean.
 
 Then that [army] (_sā tu_), well-guarded on all sides (_svārakṣā_) and thoroughly marshaled (_susamāhitā_), was duly and admirably encamped by Nīla (_nīlena vidhivat... sādhu sā viniveśitā_) upon the northern shore of the ocean (_sāgarasyottare tīre_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं कृतज्ञत्वमित्रानुरोधित्वपरीक्ष्यकारित्वमहोत्सा हत्वादयः शरण्यत्वौपयिका रामगुणा दर्शिताः । अथ रामस्य कारुण्यरूपं प्रधानगुणं दर्शयितुं सर्गान्तरमारभते – सा त्विति ॥ स्वारक्षा आसमन्ताद्रक्षन्तीत्यारक्षाः शोभनाः आरक्षाः यस्याः सातथोक्ता । विधिवत् नीतिशास्त्रोक्तरीत्या । सुसमाहिता निराकुला । निवेशिता ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -90,6 +104,12 @@ Then that [army] (_sā tu_), well-guarded on all sides (_svārakṣā_) and thor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Mainda moved from post to post 
+With Dwivid to protect the host.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -133,6 +153,11 @@ through that army, for the purpose of vigilance.
 
 And the two bulls among monkeys, Mainda and Dvivida (_maindaś ca dvividaś cobhau_), patrolled that army on every side (_viceratuś ca tāṃ senāṃ... sarvato-diśam_) for its protection (_rakṣārtham_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दिशमिति जात्येकवचनं । दिश इत्यर्थः । उभसर्वतसो ः- इत्यादिना द्वितीया । सर्वत इति सप्तम्यर्थे तसिः । दिशां सर्वेषु प्रदेशेष्वि- त्यर्थः ॥ २ – ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -142,6 +167,11 @@ And the two bulls among monkeys, Mainda and Dvivida (_maindaś ca dvividaś cobh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Ráma stood by Lakshman's side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -198,6 +228,14 @@ When the army had encamped (_niviṣṭāyāṃ tu senāyām_) on the shore of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And mastered by his sorrow cried:
+
+'My brother dear, the heart's distress, 
+As days wear on, grows less and less.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शोकश्च किल कालेन गच्छता ह्यपगच्छति ।  
@@ -239,6 +277,32 @@ seeing my beloved is getting increased every day."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Grief, they say (_śokaś ca kila_), passes away with the passing of time (_kālena gacchatā hy apagacchati_); yet for me, not beholding my beloved (_apaśyataḥ kāntām_), it grows day after day (_ahany ahani vardhate_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ समुद्रवेलावनाद्युद्दीपकदर्शनात्परतीरस्थसीतास्मृत्या शोचति—शोकश्चेति । गच्छता कालेनेष्टान्तरवियोगजः शोकोऽपि ग-
+
+ऊर्मिभिर्नृत्यन्तमिव स्थितम् ।  
+११० ॥ समुद्भूतं वृद्धम् । ऊर्मिस्थप्रतिचन्द्रैः समाकुलं व्याप्तम् । चण्डानिलतुल्यवेगैर्जलचरैर्महाग्राहैः । तिमिः ऽअस्ति मत्स्यस्तिमिर्नाम शतयोजनमायतःऽ इति लक्षितः । तिमिंगिलस्तन्निगरणशक्तः । तैः कीर्णं व्याप्तम् ।  
+१११ ॥ दीप्तभोगैरुज्ज्वलदेह्रैर्भुजंगैराकीर्णं वरुणालयं पातालमिव ।  
+११२ ॥ सुदुर्गं शोभनानि लङ्कादीनि दुर्गाणि यस्मिन् । दुर्गमार्गं दुष्प्रापमार्गम् । दुष्प्रापपरपारप्राप्त्युपायमित्यर्थः ।  
+११३ ॥ जलराशय ऊर्मिरूपाः । भास्वराः फणामणिभिर्भासमाना अम्बुमहोरगा जलसर्पा यस्मिंस्तम्, अतएवाग्निचूर्णं विस्फुलिङ्गरूपमाविद्धं क्षिप्तमिवात्र दृश्यत इति शेषः । सदा पातालविषयं पातालगोचरं सागरम् ।  
+११४ ॥ अम्बरप्रख्यं वैपुल्यातलत्वैः । तैरेव चाम्बरं सागरोपमम् । उपमेयोपमालंकारः । एवं सति यत्फलति तद्व्याचष्टेत्याह—निर्विशेषं परस्परातिरिक्तसदृशरहितम् ।  
+११५ ॥ तयोरेव समानधर्मान्तरमाह—संपृक्तमिति । संसृष्टम् । तुल्यमित्यर्थः । नभोऽम्भसोस्तुल्यरूपत्वात्तारारत्नसमाकुले मुक्ताश्रेष्ठैर्नक्षत्रश्रेष्ठैश्च समाकुले समुद्रनभसी तादृग्रूपे परस्परसदृशरूपे दृश्येते ।  
+११६ ॥ समुत्पतितमेघस्याम्बरस्य वीचिमालाकुलस्य सागरस्य चेत्यन्वयः ।  
+११७ ॥ सक्ता निरन्तराः ।  
+११८ ॥ वायुना विषक्तं संबद्धम्, अतएव रत्नौघक्षेपकोर्मिमयजलसंनादवन्तम्, अतएव क्रुद्धमुत्पतन्तमिव स्थितम् ।  
+११९ ॥ जलाशयः समुद्रः ।  
+१२० ॥ भ्रान्तानां घूर्णतामूर्भिनालानां संनादो यत्र तम्, अतएव प्रलोलं प्रचलदिव स्थितम् ।  
+१२१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे चतुर्थः सर्गः ।  
+स्वारक्षासु कृतमासमन्ताद्रक्षणं यस्याः सा । सुसमाहिता सम्यग्रचिता ।  
+नन्वाचिरात्प्रत्याहरिष्यामः किं शोकेनेत्यत्र तत्रैव विन्नाचिन्तया दुःखमित्याह - न मे इति । प्रिया दूरे स्थितेति मे दुःखं नास्ति । स्त्रीधर्मदिवसवत् । तथा हृतेत्यपि न दुःखम् । प्रबलदुष्कर्मवशं प्राप्तत्वात् । अपि त्वस्या वयः प्राणावस्थितिकालेओऽतिवर्तते । मासद्वयमात्रं जीवनमित्युक्तेः । तत्रापि बहुदिवसात्ययात् । यद्वा वयो यौवनमिति प्राकृतवद्वादः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समुद्रवेलावनाद्युद्दीपकदर्शनादुद्भूतं विरहशोकं सोढुमशक्नुवन् सौमित्रिं प्रत्याह- शोकश्चेत्यादिना ॥ प्रथमश्चकारोऽवधारणे। द्वितीयस्त्वर्थः । शोकः इष्टवस्त्वन्तरवियोगजनितः शोकः । गच्छता कालेन अपगच्छति । किलेत्यैतिह्ये । गच्छत्येवेति प्रसिद्धमिति लौकिका वदन्ति । कान्तामपश्यतो मम तु शोकः । अहन्यहनि वर्धते । लौकिकशोकविलक्षणोमम शोक इतिभावः ॥ ४ ॥
 </details>
 </details>
 
@@ -370,6 +434,11 @@ _____________
 
 On स्मरन् in 6.5.23, Rāma Varmā notes that the present participle (लक्षणहेत्वोः क्रियायाः — हेतौ शतृप्रत्ययः) expresses the cause of Rāma's agitation (तत्स्मरणाद्धेतोः शोकाकुलीकृतः). Govindarāja explains the archaic verb उपासत as उपास्त and defends the propriety (नानौचित्यम्) of Rāma's amorous lament before his younger brother Lakṣmaṇa on the ground that Lakṣmaṇa is his all-in-all confidential servant (सर्वविधसेवकत्वात्).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ननु शत्रुहृताया दूरे स्थितायास्तस्याः प्रत्याहरणसमर्थस्य तव किं शोकेनेत्याशङक्य न तद्विषयोयं शोकः किंतूपभोगयोग्यस्य प्रियावयसो वैफल्यानुस्मरणादित्याह – न म इति ॥ प्रिया दूरे स्थितेति मे न दुःखं । सुग्रीवेण प्रस्थानेन तस्य निवर्त्यत्वात् । प्रबलरक्षसा हृतेति मे दुःखं नास्ति । तस्य तच्छिरः कृन्तनापनोद्यत्वात् । एतदेवानुशोचामि । इदमेकमेव शोकनिमित्तं । वयोस्या ह्यतिवर्तते गतं यौवनं न प्रत्याहर्तुं शक्य मितिभावः । अत्र यौवनमतिवर्तत इति नार्थः । नित्ययौवनत्वात्तस्याः । किंतु वयोतिवर्तते । व्यर्थतयैवयातीतिभावः । मानुषभावानुसारेण चेदं वचनम् ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -379,6 +448,15 @@ On स्मरन् in 6.5.23, Rāma Varmā notes that the present participle 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But my deep-seated grief, alas, 
+Grows fiercer as the seasons pass.
+
+Though for my queen my spirit longs, 
+And broods indignant o'er my wrongs,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -424,6 +502,16 @@ eyes."
 
 “Blow, O wind, where my beloved dwells (_vāhi vāta yataḥ kāntā_); having touched her, touch me also (_tāṃ spṛṣṭvā mām api spṛśa_)! In you lies the contact of my limbs with hers (_tvayi me gātra-saṃsparśaḥ_), and in the moon the union of our glances (_candre dṛṣṭi-samāgamaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यतो यस्यां दिशि कान्ता तद्दिशि वाहि गच्छ । तत्र स्थितां तां स्पृष्ट्वा मामपि स्पृश । किमेतावता तवेत्यत्राह-त्वयीति । कान्तास्पर्शवति त्वयि मे गात्रसंस्पर्शो निदाघतप्तदृष्टेश्चन्द्रे समागमो यथाखिलदृष्टितापशामक एवं त्वत्स्पर्शो गात्रीयाखिलतापशामक इत्यर्थः । निदर्शनात्रालंकारः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रियास्पृष्टद्रव्यस्पर्शस्य विनोदहेतुत्वात्तत्संपादनार्थं वायुं प्रार्थयते-वाहीति ॥ हे वात मेकान्ता यतः यत्र वसति तत्र वाहि गच्छ । तन्त्रगत्वाकिंकरणीयमित्यत्राह- तामिति । न चैतदन्यतः सेत्स्यतीति सदृष्टान्तं दर्शयति — दृष्टिसमागमः चन्द्रे यथा चन्द्राधीनः । तथा मे तद्गात्रसंस्पर्शोपि । त्वयि त्वदधीनः । तथा तदवलोकितं चन्द्रं पश्यन् तत्प्रणालिकया तां दृष्टवानस्मि । तद्वत् तदङ्गस्पृष्टं । त्वां स्पृशन् तामेव स्पृष्टवान्भवेयमित्यर्थः ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -441,6 +529,24 @@ Haunted by Sītā's cry when she was abducted and consumed day and night by the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Still wilder is my grief to know 
+That her young life is passed in woe.
+
+Breathe, gentle gale, O breathe where she 
+Lies prisoned, and then breathe on me,
+
+And, though my love I may not meet, 
+Thy kiss shall be divinely sweet.
+
+Ah, by the giant's shape appalled, 
+On her dear lord for help she called,
+
+Still in mine ears the sad cry rings 
+And tears my heart with poison stings.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -488,6 +594,16 @@ That thought is like poison gulped by me, hovering in my stomach and scorching m
 
 “That cry burns my limbs (_tan me dahati gātrāṇi_) like poison drunk into the stomach (_viṣaṃ pītam ivāśaye_)—when my beloved, as she was being carried off (_priyā sā māṃ hriyamāṇā_), cried out to me, ‘Alas, my lord!’ (_hā nātheti yad abravīt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ हेत्वन्तरेण शोकः- तन्मे इति । ह्रियमाणा सा हा नाथेति यदब्रवीत्तदेव । अनुमानेन मे आशये चित्ते स्थितमिति शेषः । पीतविषमिव मे गात्राणि दहति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं वयोतिवर्तनस्मरणमेव व्यथाहेतुः किंतु कारणान्तरमप्यस्तीत्याह – तदिति ॥ तद्वचनं मे आशये हृदये । स्थितं सत् । सदा स्मर्यमाणंसदित्यर्थः । पीतं विषमिव गात्राणि प्रत्यवयवं । दहति । किं तद्वचनं तत्राह – हा नाथेति । सा सर्वान्भोगान्परित्यज्य मया सहागता । ह्रियमाणा सती रावणेन हरणसमये न त्वां कुर्मि दशग्रीव भस्म भस्मार्ह तेजसा इत्युक्तरीत्या पातिव्रत्याग्निना भस्मीकर्तुं समर्थापि तत्तस्य सदृशं भवेत् इत्युक्तरीत्या हा नाथेति मन्नाथत्वमेव पुरस्कृत्य मां यदब्रवीत् तन्मे गात्राणि दहति । एतेन रामशोकः सीताविषयकारुण्य मित्यवगम्यते । परदुःखदुःखित्वं हि कारुण्यम् ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -497,6 +613,15 @@ That thought is like poison gulped by me, hovering in my stomach and scorching m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Through the long daylight and the gloom 
+Of night wild thoughts of her consume
+
+My spirit, and my love supplies 
+The torturing flame which never dies.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -543,6 +668,16 @@ separation from her and my thoughts of her flaring into shimmering flames."
 
 “Day and night my body is consumed (_rātriṃdivaṃ śarīraṃ me dahyate_) by the fire of love (_madanāgninā_), which has separation from her as its fuel (_tad-viyogendhanavatā_) and anxious thought of her as its bright-flaming blaze (_tac-cintā-vimalārciṣā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रात्रिंदिवमिति निपातः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ संतापो जलप्रवेशं विना न शाम्यतीति वक्तुं तस्याग्नित्वं सावयवं रूपयति—तद्वियोगेति ॥ मदनाग्निवर्धकत्वेन वियोगस्येन्धनरूपत्वं । संततत्वेन चिन्ताया ज्वालात्वरूपणं । रात्रिंदिवमिति । अचतुर — इत्यादिना सूत्रेण साधुत्वं । शीतलाशीतलकालाविशेषेण दह्यत इत्यर्थः ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -552,6 +687,15 @@ separation from her and my thoughts of her flaring into shimmering flames."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Leave me, my brother; I will sleep 
+Couched on the bosom of the deep.
+
+For the cold wave may bring me peace 
+And bid the fire of passion cease.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -599,6 +743,16 @@ flaming passion will not thus scorch me, lying down in water.
 
 “Plunging into the ocean (_avagāhyārṇavam_), I shall sleep alone without you, O Saumitri (_svapsye saumitre bhavatā vinā_); then perhaps blazing love will not burn me as I lie asleep in the water (_evaṃ ca prajvalan kāmo na mā suptaṃ jale dahet_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सौमित्रे त्वमत्रैव । तिष्ठेति शेषः । भवता विनाहमेक एवार्णवमवगाह्य स्वप्स्ये । एवं सति प्रज्वलन्कामो जले सुप्तं न दहेत् । जलस्याग्निविरोधित्वात् । मनोमूलकामस्य सुप्तौ मन उपरमेणोपरमाच्चेति भावः । भवता विनेत्युक्तिरेकाकित्वेन निद्राप्राप्त्यै ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सौमित्रे कान्तास्मारकेण भवता विना अर्णवमवगाह्य स्वप्स्ये । अनेन लक्ष्मणस्य शेषावतारत्वमुक्तं । अर्णवशयनं हि शेषिणैव किं प्रयोजनमित्यत्राह – कथंचिदिति । इदानीं प्रज्वलन् स कामः जले सुप्तं मां कथंचिद्दहेत् कृच्छ्राद्दहेत् मन्दीभवेदित्यर्थः ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -608,6 +762,12 @@ flaming passion will not thus scorch me, lying down in water.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+One only thought my stay must be, 
+That earth, one earth, holds her and me,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -655,6 +815,16 @@ are resting on one the same earth and on this fact I am able to survive."
 
 “Yet for a lover (_kāmayānasya_), this much is a great solace (_bahv etat_), and by this alone can I live (_śakyam etena jīvitum_): that I and that fair-thighed lady (_yad ahaṃ sā ca vāmorūḥ_) rest upon the selfsame earth (_ekāṃ dharaṇim āśritau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यद्यस्मादहं सा च वामोरूरेकां धरणिमाश्रितावेतत्कामयानस्य बहु । एतेन जीवितुं शक्यम् । कामुक एव शय्यासनेन यथा जीवति तथैतेनापि जीवितुं शक्यम् । एकभूलोकस्थत्वेन लाभसंभवसत्त्वादिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं दुःसहदुःखाक्रान्तस्यापि मम जीवनधारणशक्तिस्तया सह एकधरण्याश्रयणात्तज्जीवनप्रवृत्त्युपलम्भाच्च जायत इत्याह-बह्वित्यादिना श्लोकद्वयेन ॥ अहं सा वामोरूश्च एकां धरणिमाश्रिताविति यत् एतद्बहु भूरि जीवनसाधनं । अतः एतेन कामयानस्य विरहिणो मम जीवितुं शक्यं । एकशय्याश्रयणन्यायेन कामिनोरेकधरण्याश्रयणमपि जीवनसाधनं भवतीत्यभिप्रायः ॥ जीवन्तीं तां शृणोमीति यत् तेन । निरूदकः निरुदकः । केदारः वनं । सोदकस्य केदारस्य उपस्नेहेन उपक्लेदेनेव जीवामि ॥ १० – १२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -664,6 +834,12 @@ are resting on one the same earth and on this fact I am able to survive."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To hear, to know my darling lives 
+Some life-supporting comfort gives,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -709,6 +885,11 @@ paddy-field under water, I also survive since I am hearing her as surviving.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Like a waterless rice-field (_kedāraḥ... nirūdakaḥ_) [sustained] by the seeping moisture of a watered field nearby (_kedārasyeva sodakasya upasnehena_), I live because I hear that she is alive (_jīvāmi jīvantīṃ yac chṛṇomi tām_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथा सोदकस्य केदारस्योपस्नेहेन संबन्धेन निरुदकोऽपि केदारस्तत्स्थं धान्यं जीवति न शुष्यति तद्वत्तस्या जीवनवार्ताश्रवणेनाहमपि जीवामि ।
 </details>
 </details>
 
@@ -763,6 +944,11 @@ flourishing as prosperity, by conquering the enemies?"
 
 “When indeed (_kadā nu khalu_), having vanquished the foes (_vijitya śatrūn_), shall I behold Sītā of shapely hips and lotus-petal-wide eyes (_suśroṇīṃ śata-patrāyatekṣaṇām_), like burgeoning royal Fortune herself (_sphītām iva śriyam_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्फीतां श्रियमिव समृद्धां राज्यलक्ष्मीमिव ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -780,6 +966,21 @@ Rāma yearns to drink the elixir of Sītā's lotus-face and laments her wasting 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As streams from distant fountains run 
+O'er meadows parching in the sun.
+
+Ah when, my foeman at my feet, 
+Shall I my queen, my glory, meet,
+
+The blossom of her dear face raise 
+And on her eyes enraptured gaze,
+
+Press her soft lips to mine again, 
+And drink a balm to banish pain!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -826,6 +1027,11 @@ lips, shall I drink as a sick man the sovereign drink of remedy?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “When shall I slightly tilt up (_īṣad unnāmya_) her face, which is like a lotus (_tasyāḥ padmam ivānanam_) with lovely teeth and lips (_sucāru-dantoṣṭham_), and drink of it (_pāsyāmi_), as a sick man drinks the elixir of life (_rasāyanam ivāturaḥ_)?
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रसायनं शरीरसिद्धिकर मौषधविशेषं । आतुरः रोगी । आतुरोभ्य मितोभ्यान्तः इत्यमरः ॥ १३ ॥
 </details>
 </details>
 
@@ -881,6 +1087,11 @@ like palmary fruits, indeed press me?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “When indeed (_kadā nu khalu_) will her two close-set, full breasts (_tau tasyāḥ sahitau pīnau stanau_), resembling palmyra fruits (_tāla-phalopamau_) and trembling with emotion (_sotkampau_), press against me as she embraces me (_śliṣyantyā māṃ bhajiṣyataḥ_)?
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संहतौ श्लिष्टौ ॥ १४-१६ ॥
 </details>
 </details>
 
@@ -947,6 +1158,18 @@ not getting any defender, she resembling an orphan, though I am her support."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Alas, alas! where lies she now, 
+My darling of the lovely brow?
+
+On the cold earth, no help at hand, 
+Forlorn amid the Rákshas band,
+
+King Janak's child still calls on me, 
+Her lord and love, to set her free.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] कथं जनकराजस्य दुहिता मम च प्रिया ।  
@@ -1002,6 +1225,14 @@ is sleeping among ogresses?"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+But soon in glory will she rise 
+A crescent moon in autumn skies,
+
+And those dark rovers of the night. Like scattered clouds shall turn in flight.'
+</details>
+
 <details><summary>मूलम्</summary>
 
 अविक्षोभ्याणि रक्षांसि सा विधूयोत्पतिष्यति ।  
@@ -1047,6 +1278,16 @@ driving away black clouds by a digit of the moon, in autumn."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Shaking off the unshakable Rākṣasas (_avikṣobhyāṇi rakṣāṃsi sā vidhūya_), she shall rise up (_utpatiṣyati_), just as the crescent moon in the autumn nights (_śaśi-lekhā śaratsv iva_) shakes off the dark rain-clouds (_vidhūya jaladān nīlān_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अविक्षोभ्याणि दुराधर्षाणि रक्षांसि विधूय मह्रारा तेषां विधूननं कृत्वोत्पतिष्यतीति संबन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अविक्षोभ्यरक्षांसीत्येकं पदं । अविक्षोभ्याणि । दुराधर्षाणि रक्षांसि ॥ १७ ॥
 </details>
 </details>
 
@@ -1099,6 +1340,19 @@ her anguish, her abstinence from food and her adverse position of time and place
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Slender by her very nature (_svabhāva-tanukā_), Sītā has surely grown far more emaciated still (_nūnaṃ... bhūyas tanutarā_) through grief, fasting (_śokenānaśanena ca_), and the adverse change of place and season (_deśa-kāla-viparyayāt_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+च्छतीति प्रसिद्धिः । मम प्रियाविरहजे शोके तु विपरीतमित्याह- मम चेति । चस्त्वर्थे ।  
+१२ ॥ रसायनं पारदादि ।  
+१७ ॥ स्वभावतनुका प्रकृत्या कृशशरीरा । देशकालविपर्ययात्प्राचीनदुष्कर्मवशप्राप्तदुःखसाधनदेशकालसंबन्धात् ।  
+प्रत्याहरिष्यामि । जानक्या इति शेषः । मानसं मनसि वर्तमानम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+देशकालविपर्ययात् देशकालयोर्व्यत्यासात् । सुखावहयोर्देशकालयोरपगमा -त्तद्विरुद्धयोरुपगमाच्चेत्यर्थः ॥ १८ ॥
 </details>
 </details>
 
@@ -1162,6 +1416,11 @@ abandoned this mental agony?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “When indeed, having lodged my arrows in the chest of the lord of Rākṣasas (_rākṣasendrasya nidhāyorasi sāyakān_), shall I remove her sorrow [or: recover Sītā] (_śokaṃ [sītāṃ] pratyāhariṣyāmi_), casting away this mental anguish (_śokam utsṛjya mānasam_)?
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सीतां प्रत्याहरिष्यामि शोकमुत्सृज्य मानसमिति । सीतां प्रत्याहृत्य कदा नु शोकमुत्स्रक्ष्यामीत्यर्थः । आस्यं व्यादाय स्वपितीतिवत्साधुः ॥ १९-२० ॥
 </details>
 </details>
 
@@ -1270,6 +1529,11 @@ from Seetha so soon, as we abandon a soiled clothing?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “When shall I suddenly cast off (_sahasā vipramokṣyāmi_) this dreadful grief born of separation from Maithilī (_śokam imaṃ ghoraṃ maithilī-viprayogajam_), just as one casts off a soiled garment (_vāsaḥ śukletaraṃ yathā_)?”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शुक्लेतरं मलिनम् ॥ २१-२२ ॥
 </details>
 </details>
 
@@ -1388,6 +1652,11 @@ lotus-eyed Seetha. Thereafter, Rama worshipped the evening-twilight.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Consoled by Lakṣmaṇa (_āśvāsito lakṣmaṇena_), Rāma worshipped the evening twilight (_rāmaḥ saṃdhyām upāsata_), remembering lotus-petal-eyed Sītā (_smaran kamala-patrākṣīṃ sītām_) and overwhelmed with sorrow (_śokākulīkṛtaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपासत उपास्त । भ्रातुरपि लक्ष्मणस्य पुरतो रघुनाथस्यैवंविधवचनप्र- योगस्तस्य सर्वविधसेवकत्वात् । अतो नानौचित्यम् ॥ २३ ॥
 </details>
 </details>
 

@@ -43,6 +43,11 @@ Accompanied by Gaṅgā, King Bhagīratha descends to the subterranean abyss whe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Then having arrived at the Ocean, the king wending in Gaṅgā’s wake, entered underneath the Earth, at that spot where those (sons of Sagara) had been reduced to ashes. And, O Rāma, on the ashes being washed by the waters of Gaṅgā, Brahmā, the lord of all creatures thus spoke to the monarch.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स गत्वा सागरं राजा गङ्गयानुगतस्तदा ।  
@@ -112,6 +117,38 @@ While the waters of Ganga are inundating those ashes, oh, Rama, then
 
 **Govindarāja (_Bhūṣaṇa_)** and **Rāma Varmā (_Tilaka_)** note that Sarga 44 expands what was concisely summarized at the close of Sarga 43 (_pūrvasargānte saṃkṣepeṇoktaṃ vistṛṇīte_), while **Śiromaṇi** explains that the poet repeats the inundation of the ashes here specifically to introduce Lord Brahmā’s colloquy with Bhagīratha. Both **Tilaka** and **Govindarāja** gloss _talaṃ bhūmeḥ_ as Pātāla/Rasātala.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्वसर्गान्ते सङ्ग्रहेणोक्तं विस्तृणीते चतुश्चत्वारिंशे--स गत्वेत्यादि  
+। भूमेस्तलं पातालम् । भस्मसात्कृताः सर्वात्मना भस्मस्वभावापत्तये  
+सम्पादिताः । "विभाषासाति कार्त्स्न्ये" इतिसातिः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स गत्वेति । भूमेस्तलम् पातालम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ब्रह्मसंवादं वर्णयितुं पुनस्तदेव वर्णयन्नाह स इति । तदा गङ्गाया  
+जह्नुसुतात्वप्राप्त्युत्तरकाले गङ्गायानुगतः स राजा भगीरथः सागरं गत्वा  
+प्राप्य यत्र ते सगरसुता भस्मसात् कृतास्तद्भूमेस्तलं प्रविवेश भस्मसमीपं  
+प्रापेत्यर्थः । गङ्गयानुगत इत्युक्त्या गङ्गापि तत्तत्स्थलं प्रापेति  
+फलितार्थः
+
+भस्मनीति । अथ भस्मसमीपप्राप्त्यनन्तरं हे राम गङ्गायाः सलिलेन भस्मनि  
+आप्लुते सत्येव सर्वलोकप्रभुर्ब्रह्मा राजानं भगीरथमिदमब्रवीत् । वैशब्द  
+एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ ऽप्लावयत् पूतपाप्मानःऽ इति प्राक् सङ्क्षोपोक्तबीजार्थस्य विस्तरःस गत्वेत्यादि । भस्मसात्कृताःसर्वात्मना भस्मभावापत्तये सम्पादिताः । ऽविभाषा साति कार्त्स्न्येऽ इति सातिः
+
+सर्वलोकानांसर्वभूवनानां सर्वभुवनवर्तिप्राणिनां च प्रभुःअसङ्कोचोपचारेण ईश्वरः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -121,6 +158,11 @@ While the waters of Ganga are inundating those ashes, oh, Rama, then
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O most puissant of men, the sixty thousand sons of the high-souled Sagara have been delivered and they have ascended heaven like to celestials themselves.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -169,6 +211,25 @@ Oh, tigerly-man Bhageeratha, the sixty thousands sons of great souled
 
 **Tilaka** and **Govindarāja** gloss _tāritāḥ_ as liberated from their spectral condition (_pretatvān mocitāḥ_), **Tilaka** observing that if Gaṅgā’s contact with mere ashes bestows heaven, how much more potent is the immersion of bones or living bodies (_bhasmano ’pi gaṅgāsparśasya pāvanaṃ kim utāsthipuṃprakṛteḥ_). Because Gaṅgā herself filled Sagara’s ocean-basin, their heavenly residence is coextensive with the ocean’s waters (**Tilaka**).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तारिता इति । तारिताः प्रेतभावान्मोचिताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह तारिता इति । हे नरशार्दूल भगीरथ महात्मनः सगरस्य षष्टिः  
+पुत्रसहस्राणि तारिताः कपिलापराधजनितशोकसागरान्निःसारिताः अत एव देववत्  
+दिवं स्वर्गं याताः प्राप्ताः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तारिताःप्रेत्यभावादुत्तारिताः देववत्
+
+स्वर्गप्राप्तेर्विशेषं चानुगृह्णातिसागरस्येत्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -178,6 +239,11 @@ Oh, tigerly-man Bhageeratha, the sixty thousands sons of great souled
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O lord of earth, as long as the waters of the ocean shall endure in the world. Sagara’s sons shall reside in heaven like to celestials.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -219,6 +285,17 @@ As long as the water of the ocean abides in the world, oh, king,
 
 “So long as the waters of the ocean shall endure in the world (_sāgarasya jalaṃ loke yāvat sthāsyati_), O lord of earth (_pārthiva_), all the sons of Sagara shall abide in heaven like the celestials (_divi sthāsyanti devavat_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सागरस्य जलं लोके यावत् स्थास्यति पार्थिव ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सागरस्येति । हे पार्थिव सागरस्य जलं यावल्लोके स्थास्यति तावत् सर्वे  
+सगरस्यात्मजा देववत् स्वर्गे स्थास्यन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -228,6 +305,11 @@ As long as the water of the ocean abides in the world, oh, king,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This Gaṅgā shall become your eldest daughter; and she shall attain celebrity among all, being called after your name.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -281,6 +363,19 @@ Otherwise, 'by your fatherhood she will be called Bhaageerathi and your
 
 Because Bhagīratha laboured for her descent, Gaṅgā becomes his eldest daughter (_duhitā jyeṣṭhā_) and bears the patronymic _Bhāgīrathī_. **Śiromaṇi** explains _trīn patho bhāvayantī_ as coursing through and purifying the paths of all three worlds (_lokatrayavartinaḥ patho mārgān bhāvayantī_) or leading Bhagīratha along her course.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तवाप्यतिकीर्तिर्भविष्यतीति बोधयन्नाह इयमिति । इयं गङ्गा तवापि ज्येष्ठा  
+दुहिता भविष्यत्येव त्वत्कृतेन तव कृतं ज्ञानविषयीभूतप्रयत्नो यस्मात् पतेन  
+नाम्नैव विश्रुता ख्याता सती लोके स्थास्यति । हिशब्दो ऽप्यर्थे  
+चवैशब्दावेवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+त्वत्कृतेनेति । त्वन्मूलत्रिपथगत्वधर्मकृतेनेति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -290,6 +385,11 @@ Because Bhagīratha laboured for her descent, Gaṅgā becomes his eldest daught
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And Gaṅgā is called both Tripathagā and Bhāgīrathī. And she is know as Tripathagā, is consequence of her proceeding in three directions.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -339,6 +439,34 @@ Henceforth heavenly Ganga will be renowned as 'Triple-path-cruiser'
 
 “This divine Gaṅgā shall be called _Tripathagā_ and _Bhāgīrathī_ (_gaṅgā tripathagā nāma divyā bhāgīrathīti ca_); because she sanctifies and courses through the three paths (_trīn patho bhāvayantīti_), she is remembered as _Tripathagā_ (_tasmāt tripathagā smṛtā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदेव नामद्वयं दर्शयन् त्रिपथगाशब्दं व्युत्पादयति--गङ्गेति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इयमित्यादि । दिव्या गङ्गानाम सा त्रिपथगेति भागीरथीति च त्वत्कृतेन नाम्ना विश्रुता स्थास्यति । त्रिपथगाशब्दं निर्वृक्ति त्रीनित्यादिना । यतः त्रीन् पथः स्वर्गादीन् भावयन्ती प्रववृते, ततो हेतो स्त्रिपथगेति स्मृता
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तन्नाम बोधयन्नाह गङ्गेति । त्रिपथगा नाम भागीरथीतिनाम च दिव्येति नाम च  
+गङ्गा भविष्यतीति शेषः । ऽरामेति द्व्यक्षरं नाम मानभङ्गः पिनाकिनःऽ  
+इत्यादाविव
+
+शब्दार्थयोस्तादात्म्यान्नामगङ्गार्थयोरभेदः । तत्र त्रिपथगानामार्थं  
+वर्णयन्नाह ततो विस्तृतान् त्रीन् लोकत्रयवर्तिनः पथो मार्गान् भावयन्ती  
+भगीरथेन सह गच्छन्ती भगीरथं स्वाग्रे गमयन्तीवेति त्रिपथगा स्मृता ।  
+द्वितीयपक्षे अन्तर्भावितणिजर्थः । त्रिपथगाघटकीभूतो गमिः हेतुमतिचेति  
+सूत्रविहितणिच्सन्नियोगान्न भूप्राप्तावात्मनेपदीति नियमप्रसक्तिः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तत्कृतनामादिविश्रुतत्वमेव प्रकाशयति--गङ्गा त्रिपथगेत्यादि । तत्कृतनाम्नो ऽन्वर्थत्वं दर्शयति--त्रीनित्यादि । अनेन कथं गङ्गा त्रिपथगा श्रुतेत्यस्योत्तरं संवृत्तम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -356,6 +484,11 @@ Lord Brahmā bids Bhagīratha offer ancestral water-libations in Gaṅgā’s st
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you now, O lord of men, her offer oblations of water to your grand-sires, and thereby, O king, make good your promise.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -404,6 +537,24 @@ You may now offer water-oblations to all of your forefathers in the
 
 **Tilaka** explains why the ancestral water-libations (_udakakriyā_) could only now be performed: until Gaṅgā’s waters washed away the taint of Kapila’s curse, the slain princes lacked the expiation required to receive obsequial water (_gaṅgājalasekato jātaprāyaścittatvāt saliladānayogyatāsaṃpatteḥ_). To ‘discharge the pledge’ (_pratijñām apavarjaya_) is to bring to completion the vow inherited from Garuḍa’s counsel.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कुरुष्वेति । प्रतिज्ञां गङ्गासलिलप्रदानेन सागरांस्तारयिष्यामीत्येवंरूपाम्, अपवर्जय समापय
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पितामहानामिति । हे मनुजाधिप हे राजन् लोकरञ्जक सर्वेषां  
+पितामहानामत्रास्मिन् जले सलिलं सलिलक्रियां त्वं कु रुष्व तेन प्रतिज्ञां  
+गङ्गाजलप्रदानेन सगरपुत्रांस्तर्पयिष्ये इति ।  
+स्वपूर्वजादिकृतप्रतिश्रुतिमपवर्जय समापय
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कुरुष्वेति । गङ्गाजलसेकतः कृतप्रायश्चित्तत्वेन सलिलदानार्हतस्सलिलदानाद्युत्तरक्रियानुमतिः । अपवर्जय । अपवर्गस्समाप्तिः । गरुत्मदुपदिष्टस्य गङ्गोदकेन सलिलक्रियाप्रतिज्ञानोपदेशस्यानुष्ठानसमाप्तिं कुर्वित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -413,6 +564,11 @@ You may now offer water-oblations to all of your forefathers in the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O king, that foremost of righteous ones, your ancestor of exceeding renown, had failed to attain his desire.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -461,6 +617,19 @@ Your ancestor Sagara is a highly glorious one and a best one
 **44.8–11 (Three Generations of Unfulfilled Longing)**
 
 Brahmā magnifies Bhagīratha’s achievement by contrasting it with his three great forebears: Sagara (_pūrvakeṇa_, where **Tilaka** detects a faint diminutive nuance in _-ka_), Aṃśumān (_apratimatejasā_), and Dilīpa, whom Brahmā praises as equal to himself in penance (_mattulyatapasā = brahmatulyatapasā_, **Tilaka**). On _na śaṅkitā netum_ (v. 11), **Govindarāja** glosses ‘could not even be conceived of as brought’ (_na vicāritā_), while **Śiromaṇi** reads _na śakitā_ (‘could not be brought’).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दुष्प्रापं त्वया प्राप्तमिति बोधयन्नाह पूर्वकेणेतिषड्भिः । राजन् हे  
+भगीरथ अतियशसा यशस्विश्रेष्ठेन तथैव धर्मिणां प्रवरेण श्रेष्ठेन तेन  
+प्रसिद्धेन ते पूर्वकेण सगरेण मनोरथः ईप्िसतगङ्गा नैव प्राप्ता । हिशब्द  
+एवार्थे स च तथोत्तरत्र द्रष्टव्यः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पूर्वकेणेति । सागरेणेति यावत् । तस्य गङ्गा ऽलाभदुःखित्वकुत्सा कप्रत्ययेन द्योत्यते
 </details>
 </details>
 
@@ -517,6 +686,21 @@ Like that, your grandfather Amshuman, who is unequalled in his resplendence
 
 **10:** “And by the royal sage endowed with noble virtues (_rājarṣiṇā guṇavatā_), equal in splendour to the great sages (_maharṣisamatejasā_), equal to myself in austerity (_mattulyatapasā caiva_), and steadfast in Kṣatriya _dharma_ (_kṣatradharmasthitena ca_)—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तथेति । वत्स हे प्रिय लोके ऽप्रतिमतेजसा तथैव त्वया इव गङ्गामानेतुं  
+प्रार्थयतांशुमता प्रतिज्ञा नापवर्जिता न समापिता
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+राजर्षिणा गुणवता महर्षिसमतेजसा ।
+
+मत्तुल्यतपसा चैव क्षत्रधर्मस्थितेन च ॥ १० ॥
+
+क्षत्रधर्मे स्थितेनापि मत्तुल्यतपसा । तपः--स्वाध्यायः । अयं ब्रह्मवद्बर्मर्षिवच्च दुर्लभः क्षत्रियेणेति स्तुतिः । महर्षिसमतेजसेति । अनेन पूर्णतपस्त्वं स्वाध्यायातिरिक्तमुक्तमेव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -526,6 +710,15 @@ Like that, your grandfather Amshuman, who is unequalled in his resplendence
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O child Aṃśumat likewise unparalleled in the worlds in energy, had failed in realising his cherished promise of bringing down Gaṅgā.
+
+Then again that royal saint, crowned with qualities; of austerities like to mine, ever abiding by his Kṣatriya duties, even Dilīpa’s self, your exceedingly puissant sire.
+
+O eminently righteous one, had failed in bringing down Gaṅgā according to his cherished resolve, O sinless one.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -577,6 +770,36 @@ The content of verse 10 at times will be attributed to verse 9, viz.,
 
 “Even by your father Dilīpa of exceeding radiance (_dilīpena mahābhāga tava pitrātitejasā_), O sinless and illustrious one, though he repeatedly prayed to bring Gaṅgā down (_punar na śaṅkitā netuṃ gaṅgāṃ prārthayatānagha_), she could not even be conceived of as won.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दिलीपेनेति । गङ्गामानेतुं न शङ्किता न विचारिता । प्रतिज्ञेति शेषः । चिन्ताविषयमपि न
+
+प्रापितेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राजर्षिणेति । हे महाभाग हे अनघ राजर्षिणा राजश्रेष्ठेन गुणवता  
+प्रशस्तगुणविशिष्टेन महर्षिसमतेजसा वशिष्ठतुल्यप्रतापेन मत्तुल्यतपसा  
+मत्सदृशतपोविशिष्टेन क्षत्रधर्मस्थितेन अतितेजसा अत्यन्तकान्तिमता  
+गङ्गामानेतुमेव पुनः पुनः प्रार्थयता तव पित्रा दिलीपेनापि आनेतुं गङ्गा न  
+शकिता । आनेतुं विभक्तिविपरिणामेन गङ्गेति चोभ्ायान्वयि श्लोकद्वयमेकान्वयि  
+एकश्चकारः पुनरर्थः अपरो ऽप्यर्थकः ॥ १।४४।१०,११ ॥
+
+सेति । हे पुरुषर्षभ सा अन्यासमतिक्रमणीया प्रतिज्ञा त्वया समतिक्रान्ता  
+परिपालिता अतः परमसम्मतं परमाणामुत्कृष्टजनानां  
+सम्मतमत्यन्तेच्छाविषयीभूतमत एव परममुत्कृष्टं यशः लोके त्वं प्राप्तो ऽसि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गङ्गां पुनर्नेतुं प्रार्थयता ऽपि सा पुनर्नेतुं न शकिता सौ नामतेतस्येद्यत्वट् । अशक्या भूदित्यर्थः । कश्चित् शङ्कितेति मृषोक्तिव्याख्याने प्रायतिष्ट । तथा ऽग्रेपि ॥ ११ ॥
+
+(१ न शङ्कितान विचारितागो)
+
+(महेश्वरतीर्थः गोविन्दराजो वा।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -586,6 +809,11 @@ The content of verse 10 at times will be attributed to verse 9, viz.,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And now, O foremost of men, that promise having been fulfilled by you, you shall attain signal glory in the world by the common consent of all.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -633,6 +861,18 @@ But, you have accomplished that pledge, oh, the best one among men,
 
 Both **Tilaka** and **Govindarāja** gloss _samatikrāntā_ as ‘crossed over, fulfilled to the end’ (_nistīrṇā_), earning Bhagīratha glory esteemed by the highest sages (_paramasaṃmatam_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सेति । सागरादिभिर्दुस्तरा प्रतिज्ञा समतिक्रान्ता निस्तीर्णा
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+समनुक्रान्तासमनुतिष्ठितपारा ॥ १२ ॥
+
+(१ समतिक्रान्ताङ)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -650,6 +890,11 @@ Bidding Bhagīratha bathe in the ever-pure stream and offer libations to his anc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O vanquisher of your foes, having brought about Gaṅgā’s dissension, you shall from this act of your also attain the regions of Brahmā.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -698,6 +943,19 @@ That 'Descent of Ganga' is perfected by you, oh, enemy-represser,
 
 **Tilaka** glosses _dharmasyāyatanaṃ mahat_ as the supreme abode won by righteousness, namely Brahmaloka (_dharmaprāpyasthānaṃ mahad brahmalokarūpam_), while **Govindarāja** takes _āyatanam_ as the firm foundation (_pratiṣṭhām_) of _dharma_. On _sadocite salile_ (‘in ever-fitting water’), both **Tilaka** and **Govindarāja** explain the ritual point: terrestrial rivers suffer a two-month seasonal impurity (_rajodoṣa_) during the monsoon onset, whereas celestial Gaṅgā remains perpetually pure for bathing even in _Siṃha_ and _Karkaṭa_ (_anyāsām eva hi nadīnāṃ rajodoṣa iti bhāvaḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यच्च गङ्गेति । आयतनम् आयतनसमम् । यद्वा धर्मस्यायतनं धर्मप्राप्यस्थानम् । महत् ब्रह्मलोकरूपम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यशःप्राप्तिकारणं स्पष्टं कथयन्नाह यच्चेति । अरिन्दम हे शत्रुसूदन यद्  
+गङ्गावतरणं त्वया कृतं तेनानेन प्रसिद्धेनावतरणेनैव धर्मस्य महत्  
+उत्कृष्टमायतनं गृहमेव भवान् प्राप्तः । एतेन पुरुषार्थसिद्धिस्तव जातेति  
+ध्वनितम् । चद्वयमेवार्थकम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -707,6 +965,11 @@ That 'Descent of Ganga' is perfected by you, oh, enemy-represser,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you, O best of me, lave thyself in these waters worthy of the pious, O prime of men, and thereby become purified, and attain sanctity.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -756,6 +1019,35 @@ The waters of other rivers have a blemish called *rajasvala doSa*
 
 “Bathe yourself, O best of men (_plāvayasva tvam ātmānaṃ narottama_), in this ever-fitting water (_sadocite salile_), O foremost of men (_puruṣaśreṣṭha_); become pure and enjoy the fruit of holy merit (_śuciḥ puṇyaphalo bhava_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्लावयस्वेति । प्लावयस्व स्नानं कुर्वित्यर्थः । सदोचिते सदा स्नानयोग्ये  
+। अन्यासामेव हि नदीनां रजोदोष इति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यथास्या ब्रह्मलोकप्रापकत्वं तदाह प्लावयस्वेति । आत्मानं स्वदेहम् । सदोचिते सिंहकर्कटमध्ये ऽपि स्नानादिव्यवहारोचिते, भूप्रवहन्नदीनामेव तत्काले भौमत्वमूलरजःसम्बन्धात् स्नानाद्यनर्हत्वम् अनेन स्नानमात्रेण गङ्गा ब्रह्मलोकप्राप्तिकरीति सूचितम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लोकशिक्षार्थं कर्तव्यमुपदिशन्नाह प्लावयस्वेति । नरोत्तम पुरुषश्रेष्ठ  
+शुचिरपि त्वमुचिते सदा स्नानादियोग्ये सलिले आत्मानं स्वदेहं सदा प्लावयस्व  
+तेन पुण्यफलः लोकानां पुण्यनिष्पादकस्त्वं भव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्लावयस्वं त्वमात्मानं नरोत्तम सदोचिते ।
+
+सलिले, पुरुषव्याघ्र शुचिः पुण्यफलो भव ॥ १४ ॥
+
+प्लावयस्वेत्यादिरूपसंहारेम वादः । अत्मानंत्वद्देहं । सदोचित इति । कर्कटकमध्ये ऽपि स्नानोचिते भूप्रभवनदीनामेव तत्काले भौमत्वमूलरजस्सम्बन्धात् स्नानाद्यनर्हत्वम् । पुण्यफल इति । मत्वर्थीयो ऽजन्यः ॥ १४ ॥
+
+(बहुव्रीहिर्वाति)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -765,6 +1057,11 @@ The waters of other rivers have a blemish called *rajasvala doSa*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you perform the watery rites of your grand-sires. May luck be your, I shall now repair to my own regions: do you depart, O king.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -813,6 +1110,17 @@ The waters of other rivers have a blemish called *rajasvala doSa*
 
 Why does Brahmā repeat _kuruṣva salilakriyām_ in v. 15 after v. 7? **Tilaka** explains that the repetition dispels any lingering doubt that Sagara’s cursed sons were fully absolved (_jātaprāyaścittatvasaṃdehāpanuttaye_) and commands Bhagīratha to return afterward to his royal duties (_rājadharmaparipālanāya_). Brahmā then returns to _devaloka_ (Brahmaloka, **Tilaka**).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपसंहरन्नाह पितामहानामिति । हे नृप सर्वेषां पितामहानां सलिलक्रियां त्वं  
+कुरुष्व ते स्वस्ति अस्तु अहं स्वं लोकं गमिष्यामि त्वयापि गम्यताम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स्वं लोकं गमिष्यामि इति । त्वया च गम्यतां स्वपुरं, कृतोदकक्रियेणेति शेषः । अयं नियोगो राजधर्मपरिपालनाय
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -822,6 +1130,11 @@ Why does Brahmā repeat _kuruṣva salilakriyām_ in v. 15 after v. 7? **Tilaka*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having said this, the illustrious lord of the celestials the Grand-sire of all creatures, went to the celestial regions.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -861,6 +1174,12 @@ On saying in this way, the forefather of all the worlds, and the great
 
 Having spoken thus, the Lord of the gods, the Grandsire of all the worlds (_deveśaḥ sarvalokapitāmahaḥ_), of glorious renown, returned to the celestial realm just as he had come (_yathāgataṃ tathāgacchad devalokaṃ mahāyaśāḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । देवेशः देवनियन्ता महायशाः सर्वलोकपितामह ब्रह्मा वचः एवमनेन  
+प्रकारेण उक्त्वैव यथा येन प्रकारेण आगतं तथा तेन प्रकारेण देवलोकमगच्छत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -872,6 +1191,11 @@ Having spoken thus, the Lord of the gods, the Grandsire of all the worlds (_deve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The royal saint king Bhagīratha also of high fame having performed his ablutions and purified himself, and duly and in proper order offered oblations of water to the sons of Sagara, entered his capital. And attaining exceeding prosperity, that foremost of men ruled his kingdom.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -935,6 +1259,50 @@ On according those best water-oblations that endow superior realms
 
 Bhagīratha offers libations in strict order of seniority (_yathākramaṃ jyeṣṭhādikramam anatikramya_, **Tilaka**, **Śiromaṇi**) and scriptural rule (_yathānyāyam_), and returns purified to govern his realm.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भगीरथ इति श्लोकद्वयम् । यथाक्रमं कृतोदकः, अन्येषामपीति शेषः । प्रशशास ह  
+प्रशशास चेत्यर्थः ॥ १।४४।१७,१८ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कृतोदक इति । अन्येषामपीति शेषः । सागराणां कृत्वा सलिलमिति पूर्वमुक्तत्वात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ब्रह्मगमनौत्तरकालिकं भगीरथवृत्तमाह भगीरथ इति । राजर्षिः महायशाः  
+भगीरथस्तु सागराणां यथाक्रमं ज्येष्ठादिक्रममनतिक्रम्य यथान्यायं  
+यथाशास्त्रमुत्तमं सलिलं सलिलक्रियां कृत्वा स्वपुरं प्रविवेश
+
+ह अनन्तरं कृतमुदकमुदकक्रिया येन सः अत एव शुचिः अत एव समृद्धार्थः समृद्धः  
+सम्पन्नः अर्थः प्रयोजनं यस्य सः अत एव नरश्रेष्ठः उत्तमपुरुषः राजा भगीरथः  
+स्वे राज्यं प्रशशास । प्रथमो हकार हेत्वर्थः सचावृत्त्या उक्तेष्वन्वेति  
+श्लोकद्वयं सम्मिलितान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+भगीरथो ऽपि राजर्षिः कृत्वा सलिलमुत्तमम् ।
+
+यथाक्रमं यथान्यायं सागराणां महायशाः ॥ १७ ॥
+
+कृतोदकः शुची राजा स्वपुरं प्रविवेश ह ।
+
+समृद्धार्थो नरश्रेष्ठ स्वराज्यं प्रशशास ह ॥ १८ ॥
+
+प्रमुमोद च लोकस्तं नृपमासाद्य राघव
+
+नष्टशोकः समृद्धार्थो बभूव विगतज्वरः ॥ १९ ॥
+
+एष ते, राम गङ्गाया विस्तरो ऽभिहितो मया ।
+
+स्वस्ति प्राप्नुहि, भद्रं ते, सन्ध्याकालो ऽतिवर्तते ॥ २० ॥
+
+उपसंहारःएष त इत्यादि । स्वस्ति प्राप्नुहिभद्रं प्राप्नुहि । भद्रं तवास्तु । सन्ध्याकालःसायंसन्ध्याकालः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -952,6 +1320,11 @@ With his people rejoicing under his restored rule, Viśvāmitra concludes the sa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O descendant of Raghu, having him as their sovereign, the people rejoiced greatly; and with their griefs removed and prosperity secured, they lived in peace of mind.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1004,6 +1377,13 @@ Having regained that monarch, O Rāghava, the people rejoiced exceedingly (_pram
 
 **Tilaka** distinguishes the two epithets describing Bhagīratha’s subjects upon his return from his thousand-year asceticism: they became _naṣṭaśokaḥ_ because the grief of separation from their king ended (_naṣṭatadviyogajaśokaḥ_), and _vigatajvaraḥ_ because their anxious dread over how the realm would be protected vanished (_katham asmatpālanaṃ bhaviṣyatīti vigatacintaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भगीरथप्रजावृत्तमाह प्रेति । हे राघव तं भगीरथं नृपमासाद्य प्राप्यैव  
+समृद्धार्थः सम्प्राप्तैश्वर्यः अत एव विगतज्वरः विगतशरीरसन्तापः अत एव  
+नष्टशोकः लोको जनः प्रमुमोद । चशब्दो हेत्वर्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1013,6 +1393,11 @@ Having regained that monarch, O Rāghava, the people rejoiced exceedingly (_pram
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus, O Rāma, have I ḍefailed to you the history of Gaṅgā. Auspiciousness may you obtain! Good betide you, the evening draw nigh.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1062,6 +1447,25 @@ Oh, Rama, this way I described to you about 'The Decent of Ganga' in
 
 Concluding the ten-sarga cycle of narratives begun at the Śoṇa and Gaṅgā (Sargas 35–44), Viśvāmitra blesses Rāma twice (_svasti_ and _bhadraṃ te_) out of overflowing affection (_atiprītyādarasūcanārtham_, **Tilaka**). **Śiromaṇi** explains _svasti prāpnuhi_ as a call to perform the evening twilight worship (_saṃdhyopāsanādi kuru_), while **Govindarāja** notes the pragmatic hint: because twilight is passing, Rāma should ask no further questions tonight (_itaḥ paraṃ na praṣṭavyam iti bhāvaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपसंहरति--एष इति । भद्रं तेस्त्विति वचनपरिपाटी । सन्ध्याकालो ऽतिवर्तते,  
+इतः परं न प्रष्टव्यमिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उपसंहरति एष इति । स्वस्तिभद्रयोर्ग्रहणं तत्प्रीत्यादरसूचनार्थम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपसंहरन्नाह एष इति । हे राम एषा गङ्गायाः विस्तरः ते मयाभिहितः कथितः अतः  
+ते भद्रं कल्याणं सन्ध्याकालः अतिवर्तते अत्यन्तं प्राप्नोति अतः त्वं  
+स्वस्ति मङ्गलमूलं सन्ध्योपासनादि प्राप्नुहि कुरु । एतेन अहमपि  
+सन्ध्योपासनादि करिष्यामीति ध्वनितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1073,6 +1477,11 @@ Concluding the ten-sarga cycle of narratives begun at the Śoṇa and Gaṅgā (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+He that recite this story conferring prosperity, fame, long life, and heaven to Vipras, Kṣatriyas, and other, attain the good graces of his ancestors and the celestials.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1129,6 +1538,50 @@ This legend is conducive to achieve prosperity, fame, longevity, progeny
 
 **Śiromaṇi** construes vv. 21–23 as a single syntactic unit (_trayāṇām ekatrānvayaḥ_), while **Govindarāja** notes that v. 21c–22b states the fruit for the reciter (_śrāvayituḥ phalam_) and v. 22c–23d states the fruit for the listener (_śrotuḥ phalam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ गङ्गावतारश्रावणफलमाह--धन्यमिति । धनादिप्रदमित्यर्थः । सर्वत्र  
+साधुत्वार्थे यत्प्रत्ययः । इदमाख्यानमित्यनुषज्यजे । अर्धत्रयम्
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने चतुश्चत्वारिंशः सर्गः ॥ ४४ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एतदाख्यानश्रावयितुः फलमाह धन्यमिति
+
+अथ श्रोतुः फलमुच्यते इदमिति । अव्यग्रः सावधानमनाः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां चतुश्चत्वारिंशः सर्गः ॥ ४४ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गङ्गाविस्तर श्रावणादिफलमाह धन्यमित्यादिश्लोकत्रयेण । धन्यं  
+धन्यतासम्पादकं यशस्यं यशःप्रदमायुष्यं आयुषः प्रदं पुत्र्यं  
+पुत्रप्रदमिदमाख्यानमव्यग्रः एकाग्रचित्तः यः पुरुषः विप्रेषु विप्रसभासु  
+अथापि क्षत्रियेषु अथापि इतरेषु वैश्येषु चकारेण शूद्रसभासु श्रावयति तस्य  
+पितरः प्रीयन्ते दैवतानि च प्रीयन्ते चकारान्तरेण परमात्मापि प्रीयते ।  
+द्वयोरेकत्रान्वयः अथापीत्यावर्तते ॥ १।४४।२१,२२ ॥
+
+श्रावणफलमुक्त्वा श्रवणफलमाह य इति । काकुत्स्थ हे राम इदमाख्यानं यः  
+शृणोति स सर्वान्कामानवाप्नुयात् तस्य सर्वपापानि नश्यन्ति आयुः कीर्तिश्च  
+वर्धते किञ्च यो विप्रादिषु श्रावयति यश्च शृणोति स सर्वान् कामा  
+नवाप्नुयात् तस्य पित्रादयः प्रीयन्ते आयुरादिश्च वर्द्धते । त्रया  
+णामेकत्रान्वयः
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ बालकाण्डे  
+चतुश्चत्वारिंशः सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स्कन्दाख्यानस्येव गङ्गावतरणाख्यानस्य च श्रवणादिफलंधन्यमित्यादि । ऽगोव्द्यचो ऽसङ्ख्यापरिमाणाश्वादेर्यत्ऽ इति यत् । इतरेषुविट्शूद्रेष्वति यावत् ।
+
+प्रीयन्तेप्रीञ् प्रणिने । पितरः प्रीयन्ते--प्रीता भवन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1138,6 +1591,11 @@ This legend is conducive to achieve prosperity, fame, longevity, progeny
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Kākutstha, he that listen to the sacred history of Gaṅgā’s descent, conferring length of days, attain all his desires, and all his sins are destroyed, and his life and fame increase.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1191,6 +1649,19 @@ This legend is conducive to achieve prosperity, fame, longevity, progeny
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And whoever listens to it, O Kākutstha, shall obtain all cherished desires (_yaḥ śṛṇoti ca kākutstha sarvān kāmān avāpnuyāt_); all his sins perish utterly (_sarve pāpāḥ praṇaśyanti_), and his span of life and renown increase (_āyuḥ kīrtiś ca vardhate_).”
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यः श्रुणोति च काकुत्स्थ सर्वान् कामानवाप्नुयात् ।
+
+सर्वे पापाः प्रणश्यन्ति आयुः कीर्तिश्च वर्धते ॥ २३ ॥
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे चतुश्चत्वारिंशः सर्गः
+
+--
+
+गिरि(२३)मानः सर्गः
 </details>
 </details>
 

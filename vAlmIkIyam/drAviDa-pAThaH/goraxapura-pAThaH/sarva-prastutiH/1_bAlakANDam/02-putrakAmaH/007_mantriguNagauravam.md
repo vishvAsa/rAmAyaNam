@@ -48,6 +48,11 @@ King Daśaratha is served by eight illustrious, incorruptible executive minister
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+That high-souled one of Ikṣvāku’s line had competent counsellors, capable of administering business, of diving into the motives of others, and ever intent upon the good of the monarch.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] तस्यामात्या गुणैरासन्निक्ष्वाकोः सुमहात्मनः ।  
@@ -183,6 +188,51 @@ _____________
 
 The concluding _Upajāti_ verse (`1.7.24`) compares King Daśaratha surrounded by his ministers to the rising Sun surrounded by its blazing rays (तेजोमयैर्गोभिरिवोदितोऽर्कः). Here गोभिः means `by rays of light' (किरणैः). Rāma's _Tilaka_ refutes an inferior interpretation that took तेजोमयैः as a merely pleonastic (_svārthika_) epithet of rays (`luminous rays'), explaining instead that _mayaṭ_ denotes abundance of enemy-overpowering energy (प्रचुरतेजोवद्भिः, तेजः पराभिभवसामर्थ्यम्): just as the Sun illuminates and sustains the world through its own projected rays, so the King illuminates and governs the earth through ministers who are extensions of his own royal splendor.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथोक्तगुणसम्पन्नस्य दशरथस्य धर्मानुष्ठानसहायसाधिष्ठसचिवसम्पत्तिं दर्शयति  
+सप्तमे तस्येत्यादि । महात्मनः महामतेः तस्य इक्ष्वाकोः, दशरथस्य  
+तद्वंशजत्वात्तच्छब्दः । मन्त्रज्ञाः कार्यविचारज्ञाः । इङ्गितं  
+पराभिप्रायः तं मुखविकाससङ्कोचव्यङ्ग्यवचनादिभिर्जानन्तीति इङ्गितज्ञाः ।  
+अमात्याः अमा राज्ञः सर्वराज्यव्यापारेषु सह भवन्तीत्यमात्याः ।  
+"अव्ययात्त्यप्" । गुणैः वक्ष्यमाणमन्त्रिगुणैः उपेता आसन्
+
+"मन्त्रिणः सप्त वाष्टौ वा प्रकुर्वीत परीक्षितान्" इति मनुनोक्तरीत्याह  
+अष्टाविति । शुचयः सर्वात्मना स्वामिद्रोहचिन्तारहिताः, नित्यशः  
+राजकृत्येषु तदनुष्ठानेषु अनुरक्ताः तत्पराः, अष्टावमात्या बभूवुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्यामात्या इति । गुणैः प्रज्ञादिभिः मन्त्रज्ञा राजकार्यविचारात्मकं मन्त्रं जानन्तीति तथा । प्रियस्य राज्ञः हिते रताः । इङ्गितज्ञाः मुखविकासादिलिङ्गैः पराभिप्रायवेदिनः
+
+अष्टाविति । शुचयश्चानुरक्ताश्च राज्यकार्येषु नित्यशः इत्यनेन स्वप्रयोजनं विहाय स्वामिकार्यनिरतत्वमुच्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मन्त्रिसम्पत्तिमाह तस्येत्यादिभिः । महात्मनः सर्वपूज्यस्वरूपकस्य गुणैः  
+इक्ष्वाकोस्तु इक्ष्वाकुसदृशस्य तस्य महाराजाधिराजदशरथस्य अमात्याः  
+मन्त्रज्ञाः मन्त्रः कार्याकार्यविचारः तं जानन्तीति इङ्गितज्ञाः  
+पराभिप्रायवेदितारश्च प्रियस्य स्वामिनो हिते नित्यं रताश्चासन् । तुशब्द  
+इवार्थे । किञ्च इक्ष्वाकोरेवामात्यास्तस्य दशरथस्यामात्या आसन्नित्यन्वयः  
+। अत्रार्थे तुरेवार्थे । अत एव तस्यास्तां तस्य पौर्वका  
+इत्येतद्घटकतच्छब्दाभ्यां दशरथग्रहणं न विरूपम्
+
+धर्मशास्त्रोक्तसङ्ख्याका मन्त्रिणः सन्तीति बोधयन्नाह अष्टाविति । शुचयः  
+स्वामिकार्ये कापट्यसंसर्गरहिता अत एव राजकृत्येषु एव नित्यशो ऽनुरक्ताः ।  
+अत एव यशस्विनः कीर्तिमन्तः । वीरस्य तस्य महाराजाधिराजस्यामात्याः अष्टौ  
+एव बभूवुः । ऽमन्त्रिणः सप्त वाष्टौ वा प्रकुर्वीत परीक्षितान्ऽ इति मनुः ।  
+चशब्दौ एवार्थौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथेदानीं सन्मन्त्रिसम्पत्तिरूपो राज्ञो विशेषधर्म उपदिश्यतेतस्येत्यादि । अमात्याः । राज्ञा सर्वराज्यव्यापारेषु सह वसन्तीत्यमात्याः । ऽअव्ययात्त्यप्ऽ । गुणैःअमात्यापेक्षितैर्वक्ष्यमाणैरुपेताः । इक्ष्वाकोःदशरथस्य, तद्वंशजत्वात्ताच्छब्द्यम् । मन्त्रःकार्यविचारः । इङ्गितंपौराभिप्रायः, तत् मुखसङ्कोचव्यङ्ग्यवचनादिभिः जानन्तीति तथा
+
+शुचयःअसत्यस्वामिद्रोहादिरूपवाङ्मनसाशुचिरहिताः । नित्यशो राजकृत्येषुतदनुष्ठानेषु अनुरक्ताःतत्पराः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -192,6 +242,13 @@ The concluding _Upajāti_ verse (`1.7.24`) compares King Daśaratha surrounded b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And that heroic king had eight famous counsellors, pure and devoted to the royal service.
+
+They were, Dhṛṣṭi, Jayanta, and Vijaya, and Surāṣṭra, and Rāṣṭravardhana, and Akopa and Dharmapāla, and Sumantra the eight, conversant with profit.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -244,6 +301,34 @@ Dhristi, Jayantha, Vijaya, Suraashtra, Raashtravardhana, Akopa, Dharmapaala, are
 
 They were Dhṛṣṭi, Jayanta, Vijaya, Surāṣṭra, Rāṣṭravardhana, Akopa, Dharmapāla, and Sumantra the eighth, deeply versed in Artha (statecraft and treasury).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अष्टाविति । शुचयोऽसत्यस्वामिद्रोहादिरूपवाङ्मनसा शुचित्वरहिताः । नित्यश आत्मप्रयोजनसमयेऽपि राजकृत्येषु तदनुष्ठानेष्वनुरक्तास्तत्पराः ।
+
+तान्नामत आह—धृष्टिरित्यादि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेषां नामानि दर्शयति धृष्टिरिति । धृष्टिः प्रथमो ऽभवत् जयन्तो द्वितीयो  
+ऽभूत् इति क्रमेण योजयित्वा सुमन्त्रो ऽष्टमो ऽभवदिति योज्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्तन्नामान्याह धृष्टिरिति । धृष्टिः प्रथमः, जयन्तश्च द्वितीयः, विजयश्च  
+तृतीयः, सिद्धार्थश्च चतुर्थः, अर्थसाधकश्च पञ्चमः, अशोकश्च षष्ठः,  
+मन्त्रपालश्च सप्तमः, सुमन्त्रश्च अष्टमो ऽभवत् । हिश्चार्थः ।  
+सचान्यत्राप्यन्वेति । ऽसुराष्ट्रो राष्ट्रवर्द्धनः । अकोपो धर्मपालश्च  
+सुमन्त्रश्चाष्टमो ऽर्थवित्ऽ इति भट्टटीकाङ्कितपुस्तकेषु पाठः । तत्र तेषां  
+नामान्तराणि बोध्यानि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+के च ते ऽष्टावित्यत आह--धृष्टिरित्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -255,6 +340,24 @@ They were Dhṛṣṭi, Jayanta, Vijaya, Surāṣṭra, Rāṣṭravardhana, Ako
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And he had two family priests beloved to him; viz. those foremost of saints. Vasiṣṭha and Vāmadeva.
+</details>
+
+<details><summary>Griffith</summary>
+
+Two sages, holy saints, had he,
+His ministers and priests to be:
+Vasishtha, faithful to advise. And Vámadeva, Scripture-wise.
+
+Eight other lords around him stood, 
+All skilled to counsel, wise and good;
+
+Jayanta, Vijay, Dhrishti bold 
+In fight, affairs of war controlled:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -328,6 +431,43 @@ Suyajna, Jabaali, Kaashyapa, Gautama, Maarkandeya, Deerghaayu, and then Kaatyaya
 
 **5:** Suyajña, and Jābāli, Kāśyapa, and Gautama, long-lived Mārkaṇḍeya, and the twice-born Kātyāyana.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभिमतौ ऋत्विजौ मुख्यर्त्विजौ । अपरे उक्ताष्टप्रधानमन्त्रिव्यतिरिक्ता इत्येके । परे मन्त्रिण इत्युक्त्या वसिष्ठवामदेवयोर्मन्त्रित्वमपि सूच्यत इति तीर्थः । तन्न । ऽमन्त्रिणश्च तथाऽ इति पाठे परेषामृत्विकत्वलाभेऽपि वसिष्ठवामदेवयोर्मन्त्रित्वस्य शब्दमर्यादया व्यङ्ग्यमर्यादया चालाभात् । वस्तुतः ऽतथापरेऽ इत्यस्य ऋत्विज इत्यर्थः । मन्त्रिणश्चेत्यस्य वसिष्ठाद्या इति शेषः । अमात्या देशादिकार्यनिर्वाहकाः । मन्त्रिणो व्यवहारद्रष्टार इति भेदः ।
+
+परान्नेवाह—सुयज्ञ इत्यादि । सुयज्ञ ऋषिविशेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऋत्विजाविति । वसिष्ठः वामदेवश्च द्वौ ऋषिसत्तमौ ऋत्विजौ पुरोहितौ अभिमतौ  
+प्रधानौ आस्ताम्, तथा अभिमताः अपरे मन्त्रिणः ऋत्विजः जाबालिप्रभृतयश्चासन्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऋत्विजाविति । प्रधानऋत्विजोर्वसिष्ठवामदेवयोरपि मन्त्रिमध्ये पाठात्, मन्त्रपर्यालोचनायामप्यन्तर्भावो द्योत्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ऋत्विजो गणयन्नाह ऋत्विजावित्यादि श्लोकद्वयेन । तस्य महाराजाधिराजदशरथस्य  
+अभिमतौ सकलज्ञानविशिष्टौ अत एव ऋषिसत्तमौ सर्वऋषिश्रेष्ठौ वसिष्ठो  
+वामदेवश्चेत्यतौ द्वौ । अथ मङ्गलप्रदौ ऋत्विजौ नित्यमास्तामभवताम् ।  
+तथाशब्दो नित्यार्थकः
+
+अथापरे ताभ्यां भिन्नाः मन्त्रिणः वेदमन्त्रद्रष्टारः सुयज्ञः जाबालिश्च  
+काश्यपश्च गौतमश्च दीर्घायुर्मार्कण्डेयश्च द्विजः अनेकद्विजविशिष्टः  
+कात्यायनश्च । ऋत्विजो ऽभवन्निति शेषः । द्विजशब्दस्यावृत्त्या  
+प्रत्येकमन्वये तु नार्शआद्यजन्तत्वकल्पना । अपिद्वयं तथातुशब्दौ चार्थौ ।  
+अथशब्दो मङ्गलार्थकः । श्लोकद्वयमेकान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ऋत्विजौपुरोहिताविति यावत् । अपर इति । उक्ताष्टप्रधानमन्त्रिव्यतिरिक्ता इति यावत् । कश्चिदपरः--"मन्त्रिणः मन्त्रविदःऋत्विजः आसन्" इत्याह । तदसत् । उत्तरत्र मन्त्रिगुणवर्णने "प्राप्तकालं च ते दण्डान् धारयेयुस्सुतेष्वपि" इत्यादीनां ब्राह्मणेष्वसम्भावितत्वात्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -349,6 +489,24 @@ Modest in sacred learning, endowed with moral shame, smiling in speech, and neve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Siddhárth and Arthasádhak true 
+Watched o'er expense and revenue,
+
+And Dharmapál and wise Aœok 
+Of right and law and justice spoke.
+
+With these the sage Sumantra, skilled 
+To urge the car, high station filled.
+
+All these in knowledge duly trained 
+Each passion and each sense restrained:
+
+With modest manners, nobly bred 
+Each plan and nod and look they read,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -414,6 +572,72 @@ All the ministers are well versed in scriptures, they shun bad deeds, skilful
 
 **8:** Possessed of majesty, forbearance, and fame, speaking always with a welcoming smile, they would never utter an untrue word out of anger, desire, or greed for wealth.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऽएतैर्ब्रह्मर्षिभिर्नित्यं सहितास्तस्य ऋत्विजःऽ इत्यनेन सर्वथा कर्मसाङ्गुण्यं दर्शितम् । पौर्वकाः परम्परागता इत्यर्थकममात्यर्त्विजां विशेषणम् । विद्येति । विद्यया सह विनीताः । विद्याविनयोभयसंपन्ना इत्यर्थः । यथायोगं वक्ष्यमाणानि विशेषणान्यमात्येषु मन्त्रिषु च योजनीयानि ।
+
+शस्त्रज्ञाः शस्त्रप्रतिपादकधनुर्वेदविदः । प्रणिहिताः सर्वराजकार्येषु सावधानाः । यथावचनकारिणः । राज्ञ इति शेषः ।
+
+कामार्थहेतोरिति द्वंद्वगर्भः कर्मधारयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ मन्त्रिगुणान् प्रपञ्चयति सर्गशेषेण विद्येति । विद्यासु  
+आन्वीक्षिकीप्रभृतिषु विनीताः शिक्षिताः, ह्रीमन्तः अकृत्यकरणेषु  
+लज्जावन्तः, कुशलाः नीतौ समर्थाः, नियतेन्द्रियाः अविहितविषयेभ्यो  
+निवृत्ताः, श्रीमन्तः लक्ष्मीसमृद्धाः, महात्मानः महाबुद्धयः, शास्त्रज्ञाः  
+नीतिशास्त्रज्ञाः, दृढविक्रमाः अप्रतिहतपराक्रमाः
+
+कीर्तिमन्त इति । प्रणिहिताः राजकृत्येष्वप्रमत्ताः, यथावचनकारिणः  
+यथोक्तवन्तस्तथैव कुर्वन्ति, न तु "मनस्यन्यद्वचस्यन्यत् कर्मण्यन्यत्" इति  
+न्यायत इति भावः । तेजःक्षमायशांसि प्राप्ताः । "द्वितीया श्रित "  
+इत्यादिना समासः । अत्र यशः प्रतापक्षमाजन्या प्रथा । कीर्तिमन्त इत्यत्र  
+कीर्तिस्तु मन्त्रज्ञताकृता प्रथा । स्मितपूर्वाभिभाषिण इत्यनेन  
+निर्मत्सरत्वमुच्यते । आसन्, मन्त्रिण इति श्लोकद्वयशेषः । क्रोधादिति  
+अर्द्धमेकान्वयम् । क्रोधाद्वा कामहेतोरर्थहेतोर्वा अनृतमसत्यं वचो न  
+ब्रूयुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विद्येति । विद्याविनीताः विद्यया विनीताः । शस्त्रज्ञाः शस्त्रप्रयोगप्रतिपादकधनुर्वेदविद इत्यर्थः । दृढविक्रमाः शास्त्रप्रयोगादिना दृढपराभिभवसामर्थ्यवन्तः । प्रणिहिताः सर्वेष्वपि कार्येषु सावधानाः । कामार्थहेतोः कामहेतोरर्थहेतोरिति हेतुशब्दः प्रत्येकं सम्बध्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतैरिति । तस्य महाराजाधिराजदशरथस्य पौर्वकाः पित्रादयः एतैः प्रसिद्धैः  
+ब्रह्मर्षिभिः वसिष्ठादिभिर्नित्यम् ऋत्विजः यागकर्तारः आसन् ।  
+पौर्वकगुणान्वर्णयन्नाह विद्येत्यादिभिः । विद्याविनीताः प्राप्तसकलविद्यया  
+विनीताः सरलाः । किञ्च विद्यासु विनीताः शिक्षिताः अत एव ह्रीमन्तः  
+जनापवादविषयीभूतकर्मवैगुण्याल्लज्जावन्तः अत एव कुशला सर्वसत्कर्मनिपुणाः  
+अत एव नियतेन्द्रियाः नियमितान्तर्बहिरुभयकरणाः
+
+श्रीमन्त इति । श्रीमन्तः लक्ष्मीविशिष्टाः । महात्मानः पूज्यस्वरूपाः ।  
+शस्त्रज्ञाः धनुर्वेदप्रतिपादितशस्त्रविषयकज्ञानवन्तः । दृढविक्रमाः  
+अचलपराक्रमविशिष्टाः । शास्त्रज्ञा इति पाठे शस्त्रप्रतिपादकशास्त्रनिपुणा  
+इत्यर्थः । कीर्तिमन्तः प्रशस्तयशोयुक्ताः । प्रणिहिताः  
+निखिलकर्मस्वनवधानतारहिताः । किञ्च प्रणः सद्धर्मप्रतिज्ञा अस्ति येषां ते  
+प्राणनः । तेषां हितास्तद्धर्मसाधका इत्यर्थः । प्रणशब्दस्य  
+प्रतिज्ञावाचकत्वं कोशे प्रसिद्धम् । यथावचनकारिणः यथावचनं वचनमनतिक्रम्य  
+कुर्वन्ति तच्छीलाः । सत्यप्रतिज्ञा इत्यर्थः
+
+तेज इति । तेजःक्षमायशःप्राप्ताः तेजश्च क्षमा च यशश्च तानि प्राप्ताः ।  
+"द्वितीयाश्रिता" इत्यादिना समासः । प्रतापपरो वा । अतो न पौनरुक्त्यम् ।  
+स्मितपूर्वाभिभाषिणः स्मितं पूर्वं यस्मिँस्तदभिभाषन्ते तच्छीलाः ।  
+क्रोधात् क्रोधहेतोः कामार्थहेतोः कामरूपार्थरूपहेतोर्वा ऽनृतं सत्यभिन्नं  
+वचो न ब्रूयुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विद्याविनीता इति । विद्यायाः विनयः किल फलम्
+
+प्रमिहिताः--राजकृत्येषु सावधानाः । यथावचनकारिण इति । राज्ञ इति शेषः
+
+तेजआदीनि प्राप्ताः । ऽद्वितीयाश्रितऽ इत्यादिना समासः । स्मितेति । स्मितपूर्वतया पूर्वभाषिण इत्यर्थः । कामार्थयोर्हेतुस्तथा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -423,6 +647,21 @@ All the ministers are well versed in scriptures, they shun bad deeds, skilful
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And he had other counsellors besides, viz; Suyajña, and Jāvālī, and Kāśyapa, and Gautama, and the long-lived Markaṇḍeya, and the regenerate Kātyāyana.
+
+Fver associated in counsel with these Brahmarṣis, his priests and counsellors serving the dynasty from father to son, were learned yet modest, and bashful, and conversant with policy, and of subdued-sense, and auspicious, and high-souled, and accomplished in the art of arms, and of high renown, and cautious, and acting according to their word, and possessing energy, forgiveness and fame and ever precluding their speech with a smile, and never committing themselves to a lie either from anger or interest or desire.
+
+And they were not unknown to what was done or sought to be done in the midst of their own or a hostile party.
+</details>
+
+<details><summary>Griffith</summary>
+
+Upon their neighbours' good intent, 
+Most active and benevolent:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -466,6 +705,37 @@ They never speak untruthful words in anger or in greed or for monetary reasons
 
 Nothing whatever—whether currently being done, already done, or even intended in the future—remained unknown to them, whether among their own people or among hostile states, through their network of spies (Cāra).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वेषु मित्रेषु । परेषु शत्रुषु । चारेण करणेन कृतं क्रियमाणमपि वा । अपि चिकीर्षितं च तेषां न किंचिदविदितमभूदिति शेषः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेषामिति । तेषां मन्त्रिणां स्वेषु स्वराष्ट्रीयवृत्तान्तेषु परेषु  
+परराष्ट्रीयवृत्तान्तेषु च, कृतं क्रियमाणम्, चिकीर्षितं कर्त्तुमिष्टम्,  
+करिष्यमाणमिति यावत् । यत्किञ्चिदपि वा वृत्तं चारेण चारमुखेन अविदितं  
+नास्ति, सर्वो ऽपि स्वराष्ट्रपरराष्ट्रवृत्तान्तभेदस्तैर्ज्ञात इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तेषामिति । चारेण हेतुना अविदितं किञ्चिन्नास्तीति सम्बन्धः । स्वेषु नास्ति परेषु वा स्वकीयेषु शत्रुषु वा दूतमुखेन सर्वं जानन्तीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेषामिति । तेषां पौर्वकानां स्वेषु आत्मीयेषु परेषु ततो भिन्नेषु च  
+क्रियमाणं वर्तमानकालिकवृत्तं कृतम्, भूतकालिकवृत्तं च यच्चिकीर्षितं  
+भविष्यत्कालिकवृतं तच्च चारेण करणभूतेन अविदितं विदितभिन्नं नास्ति । शरैः  
+शातितपत्र इतिवदेकदेशान्वयः वाप्यथाः चार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अविदितं किं नास्तीत्यतः--क्रियमाणमित्यादि । सन्धिविग्रहादिकमिति शेषः । चारेण, चरसञ्चरेण, चारेण कृतक्रियमाणचिकीर्षितसन्ध्यादिसर्वव्यापारः स्वपरगोचरस्तदज्ञातो नास्तीत्यर्थः । तेषामविदितं इत्यत्र ऽमतिबुद्धिऽ इत्यादिना अविदितमिति कर्तरि क्तस्य योगे "क्तस्य च वर्तमान" इति तेषामिति षष्ठी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -475,6 +745,25 @@ Nothing whatever—whether currently being done, already done, or even intended 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And they were adept in intercourse with people, and well-tried in friendship by the monarch.
+</details>
+
+<details><summary>Griffith</summary>
+
+As sit the Vasus round their king. They sate around him counselling.
+
+They ne'er in virtue's loftier pride 
+Another's lowly gifts decried.
+
+In fair and seemly garb arrayed, 
+No weak uncertain plans they made.
+
+Well skilled in business, fair and just, 
+They gained the people's love and trust,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -514,6 +803,40 @@ They are efficient in administration and their friendships are well examined by
 
 Skilled in judicial and administrative transactions, and thoroughly tested in their loyalty across manifold trials, they would mete out timely punishment according to law even upon their own sons.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+२६ ॥ नित्येति । द्वियोजने द्वयोर्योजनयोः । अत्यन्तसंयोगे द्वितीया । भूयोऽभ्यधिकं सत्यनामा योद्धुमशक्येत्यन्वर्थनामा । राज्ञो मूलधाम एतावत् ।  
+२६ ॥ तामिति । शमिता नाशिता अमित्रा येन । नक्षत्राणि नक्षत्रलोकान् ।  
+२७ ॥ तामिति । अर्गलं नाम कपाटावष्टम्भकतिर्यक्स्थापितदारुविशेषः ।  
+२८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे षष्ठः सर्गः ।  
+अथ तस्य मन्त्रिसंपदुच्यते—तस्येति । गुणैरमात्यापेक्षितैर्गुणैर्युक्ताः । इक्ष्वाकोस्तद्वंशजस्य दशरथस्य । गुणानाह—मन्त्रज्ञाः । मन्त्रः कार्यविचारः । इङ्गितं पराभिप्रायम् । प्रियस्य राज्ञो हिततत्पराः ।  
+सौहृदं विषयविशेषगतदोपान्दोषत्वेनागृह्णिश्चित्तवृत्तिविशेषस्तत्र परीक्षिताः । राज्ञेति शेषः । प्राप्तः सापराधत्वलक्षणः कालो यस्य तं धारयेयुः । कुर्युउरित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुशला इति । व्यवहारेषु निश्चितार्थप्रतिपादनेषु कुशलाः समर्थाः । सौहृदेषु  
+विषयेषु परीक्षिताः राज्ञा बहुधा परीक्षितास्ते मन्त्रिणः सुतेष्वपि  
+प्राप्तकालं प्राप्तसापराधत्वलक्षणकालम्, दण्डं धारयेयुः प्रवर्त्तयेयुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कुशला इति । सौहृदेषु मित्रभावेषु । प्राप्तकालम् अवसरप्राप्तं दण्डम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कुशला इति । व्यवहारेषु कुशलाः निपुणा सौहृदेषु परीक्षिताः ।  
+मित्रवर्गौरिति शेषः । पौर्वकाः प्राप्तकालं प्राप्तः कालो यस्य तं दण्डं  
+सुतेषु अपि यथावत् धारयेयुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+परीक्षिताः । राज्ञेति शेषः । परीक्षा तु बहुशस्स्वेष्टप्रवृत्तिपरा निष्टा ऽप्रवृत्त्यादिविषयिणी । प्राप्तः सापराधत्वलक्षणः कालो यस्य स तथा । धारयेयुरिति । प्रवर्तयन्तीत्यर्थः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -531,6 +854,12 @@ Replenishing the treasury and maintaining the fourfold army without oppressing B
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And thus without oppression stored 
+The swelling treasury of their lord,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -575,6 +904,32 @@ In collections to their treasury and to militarise their armies they are dutiful
 
 Diligent in replenishing the royal treasury and in maintaining and testing the fourfold army, they would never harm even a hostile man so long as he had committed no offense.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कोशेति । कोशस्य अर्थनिचयस्य, सङ्ग्रहणे सम्पादने । बलस्य चतुर्विधसैन्यस्य  
+। परिग्रहे अर्थप्रदानेन संरक्षणे च युक्ता अवहितास्सन्तः अहितं शत्रुमपि,  
+अदूषकम् अनपराधिनं न विहिंस्युः न पीडयेयुः । शकि लङ्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कोशोति । कोशसङ्ग्रहणे अर्थसम्पादने अहितमप्यदूषकम् अनपराधिनम्, न विहिंस्युः, शत्रुमप्यनपराधिनं न दण्डयन्तीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कोशेति । कोशसङ्ग्रहणे कोशस्य अर्थसमूहस्य सङ्ग्रहणे अर्जने युक्ताः ।  
+बलस्य चतुरङ्गसैन्यस्य परिग्रहे परिज्ञाने । तत्तद्गुणपरीक्षणे चेत्यर्थः ।  
+युक्ताः उद्युक्ताः पौर्वकाः अदूषकं
+
+दोषरहितमहितमपि पुरुषं न विहिंस्युः पीडयेयुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कोशसङ्ग्रहणं बलपरिग्रहहेतुः । बलंचतुरङ्गबलम् । तस्य परिग्रहःपुनःपुनरश्वादेस्सङ्ग्रहः । अहितमिति स्वहिताचरणरहितमुदासीनमिति यावत् । अविदूषकमिति । दोषःअपराधः, तदकर्तारमिति यावत् । ऽदोषो णौऽ इत्यत्वम् । तस्मात् स्वार्थण्यन्तात् ण्वुल्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -584,6 +939,17 @@ Diligent in replenishing the royal treasury and in maintaining and testing the f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And they were ever busy in replenishing the exchequer and in levying troops. And they did not cherish ill will even towards enemies, when innocent.
+</details>
+
+<details><summary>Griffith</summary>
+
+Bound in sweet friendship each to each, 
+They spoke kind thoughts in gentle speech.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -629,6 +995,32 @@ They are valiant ones with engineered enthusiasm, administrators of political
 
 Heroic and of unflagging energy, following the canons of statecraft (Rājaśāstra), they were ever the protectors of the upright and pure citizens dwelling throughout the realm.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वीराश्चेति । वीराः शत्रुनिवारणक्षमाः । नियतोत्साहाः शत्रुजये  
+नित्योत्साहाः । राजशास्त्रं नीतिशास्त्रम् अनुष्ठिताः अनुष्ठितवन्तः, अत  
+एव विषयवासिनां स्वराज्यवासिनाम्, शुचीनां साधूनां नित्यं रक्षितारः,  
+अशुचीनां तु निहन्तार इति च सिद्धम् । ते आसन्नित्यनुषज्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वीराश्चेति । राजशास्त्रमनुष्ठिताः नीतिशास्त्रानुसारिणः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वीरा इति । वीराः शूरतावन्तः अत एव नियतोत्साहाः  
+तात्विकयुद्धोत्साहविशिष्टाः राजशास्त्रं राजनीतिमनुष्ठिताः तदनुष्ठानवन्तः  
+शुचीनां शुद्धान्तःकरणानां विषयवासिनां देशवासिनां चकारेण पुरवासिनां  
+नित्यं रक्षितारश्चासन्निति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+राजशास्त्रं--"राज्ञस्तु विशेषणान् वक्ष्यामः । दक्षिणद्वारं वेश्म पुरं च मापयेत् । अन्तरस्यां पुरीं वेश्म" इत्यादिना धर्मशास्त्रेण विशिष्यराज्ञ उपदिश्यमानं शास्त्रं राजशास्त्रम्, कामन्दकादिप्रणीतं सामादि विषयकनीतिशास्त्रं राजनीतिशास्त्रं च । स्तेयानृतरहिताश्शुचयः । विषयो देशः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -638,6 +1030,52 @@ Heroic and of unflagging energy, following the canons of statecraft (Rājaśāst
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And they were heroic, and ever high-spirited, following policy, and protecting those citizens that were pure.
+
+And not bearing ill will towards Brāhmaṇas and Kṣatriyas, and filling the treasury, by inflicting punishments according to the offences of the persons guilty.
+</details>
+
+<details><summary>Griffith</summary>
+
+They looked alike with equal eye 
+On every caste, on low and high.
+
+Devoted to their king, they sought, 
+Ere his tongue spoke, to learn his thought.
+
+And knew, as each occasion rose, 
+To bide their counsel or disclose.
+
+In foreign land--or in their own 
+Whatever passed, to them was known.
+
+By secret spies they timely knew 
+What men were doing or would do.
+
+Skilled in the grounds of war and peace 
+They saw the monarch's state increase,
+
+Watching his weal with conquering eye 
+That never let occasion by,
+
+While nature lent her aid to bless 
+Their labours with unbought success.
+
+Never for anger, lust, or gain, 
+Would they their lips with falsehood stain.
+
+Inclined to mercy they could scan 
+The weakness and the strength of man.
+
+They fairly judged both high and low, 
+And ne'er would wrong a guiltless foe;
+
+Yet if a fault were proved, each one 
+Would punish e'en his own dear son.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -677,6 +1115,42 @@ They do not persecute Brahman-s and Kshatriya-s to fill-up the treasury, and hig
 
 Without oppressing the Brāhmaṇas and Kṣatriyas, they replenished the royal treasury;administering stern punishment where warranted, they first weighed the strength and weakness—and the gravity of the offense—of every man.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ब्रह्मेति । ऽअभिपूरयन्ऽ इति पाठेऽडभाव आर्षः । सुतीक्ष्णेति । बलाबलमपराधतारतम्यम् । पुरुषस्येत्युपलक्षणम् । देशादीनां च बलाबलं संप्रेक्ष्येत्यर्थः । ऽदेशकालवयःशक्तीः संचिन्त्य दण्डकर्मणिऽ इति वचनात् । अयं कोशपूरणहेतुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ब्रह्मेति । ब्रह्म ब्राह्मणान् क्षत्रं क्षत्रियांश्च अहिंसन्तः विनापराधं  
+तत्स्वमनपहरन्तः । सत्यप्यपराधे पुरुषस्य अपराधिनः, बलाबलम् अपराधतारतम्यं  
+शक्तितारतम्यं वा सम्प्रेक्ष्य अपराधगुरुत्वे सुतीक्ष्णदण्डाः,  
+अपराधाल्पत्वे मृदु दण्डाश्च । शक्तत्वे सुतीक्ष्णदण्डाः अशक्तत्वे  
+मृदुदण्डाश्च कोशं समपूरयन्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ब्रह्मेति । अभिपूरयन्निति अडभाव आर्षः । पुरुषस्य बलाबलं सम्प्रेक्ष्य, सुतीक्ष्णदण्डाः "देशकालवयःशक्तीस्सञ्चिन्त्या द्दण्डकर्मणि" इति वचनात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ब्रह्मेति । पुरुष्ास्यापराधिजनस्य बलाबलमपराधतारतम्यं सम्प्रेक्ष्य  
+सुविचार्य ब्रह्मक्षत्रं ब्रह्मणो वेदस्य क्षत् अप्रामाण्यप्रतिपादकत्वेन  
+हिंसनं येषां ते नास्तिकास्तेभ्यस्त्रायन्ते  
+वेदाप्रामाण्यवादनिवर्तनपूर्वकवेदप्रामाण्यव्यवस्थापकत्वेन जनान् रक्षतीति  
+ब्रह्मक्षत्रम् । ब्राह्मणकुलमित्यर्थः । तत् अहिंसन्तः  
+अपीडयन्तस्सुतीक्ष्णदण्डाः सन्तस्ते तत्पौर्वकाः कोशं समपूरयन् ।  
+दानाधिक्यादिना कोशव्यये ऽपि पुनःपुनरपूरयन्नित्यर्थः । अभिपूरयन्निति पाठे  
+अडभाव आर्ष इति भट्टः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ब्रह्मक्षत्रमिति । सर्वो द्वन्द्वो विभाषेत्येकत्वम् । पुरुषस्यदण्ड्यपुरुषस्य । बलाबलंअपराधतारतम्यम् । सम्प्रेक्ष्य तदनुसारेणसुतीक्ष्णदण्डाः निर्घृणप्रवृत्तदण्डाः । अयं कोशपूरणहेतुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -688,6 +1162,26 @@ Without oppressing the Brāhmaṇas and Kṣatriyas, they replenished the royal 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And during the time when those pure ones of one mind presided over the justice of the kingdom, there was neither in the city nor the provinces any that was a liar, or wicked, or going after others’ wives. And peace reigned all around the city and the provinces.
+</details>
+
+<details><summary>Griffith</summary>
+
+But there and in the kingdom's bound 
+No thief or man impure was found:
+
+None of loose life or evil fame, 
+No temper of another's dame.
+
+Contented with their lot each caste 
+Calm days in blissful quiet passed;
+
+And, all in fitting tasks employed, 
+Country and town deep rest enjoyed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -753,6 +1247,53 @@ None with an evil-mind or with an interest in other man's wife is there, and thu
 
 **15:** Nowhere in that realm was there a wicked man, nor one who coveted another&#x27;s wife; utterly peaceful and free from all disturbance were both the countryside and that supreme capital city.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रेति । मन्त्रिणां नीत्या सर्वं प्रशान्तं निर्बाधमासीदित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ मन्त्रिगुणसम्पत्तिफलं दर्शयति शुचीनामित्यादिश्लोकद्वयेन् । शुचीनाम्  
+एकरूपकरणत्रयवताम् । एकबुद्धीनाम् एककण्ठानां सर्वेषां मन्त्रिणां  
+सम्प्रजानतां राज्यतन्त्रं विचारयताम् । भावलक्षणसप्तम्यर्थे षष्ठी ।  
+"षष्ठीचानादरे" इत्यत्र योगविभागेन । सर्वेषु मन्त्रिषु राज्यतन्त्रं  
+विचारयत्स्वित्यर्थः । पुरे वा राष्ट्रे वा क्वचित्कोणे ऽपि मृषावादी  
+असत्यवादी नरो नासीत्
+
+कश्चिन्न दुष्टस्तत्रासीत् परदाररतो नरः ।
+
+कश्चिदिति । किञ्च तत्र पुरराष्ट्रेषु कश्चिन्नरः दुष्टः कुटिलः परदाररतश्च  
+नासीत्, प्रत्युत यद्राष्ट्रं पुरवरं च तत् सर्वं प्रशान्तमेव आसीत् ।  
+नगरजनपदवासिनः सर्वे ऽप्यन्यायाधर्मरहिता एवासन् इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शुचीनामित्यादौ भावलक्षणे सप्तम्यर्थे षष्ठी । एकबुद्धीनामैकमत्यवतां सर्वेष्वमात्येष्वैकमत्यमुपगतेषु सत्सु पुरे राष्ट्रे वा मृषावादी नरो नास्तीति योजना
+
+प्रशान्तम् निर्बाधम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शुचीनामिति । शुचीनां शुद्धानामेकबुद्धीनां मन्त्रिसमानबुद्धीनां  
+सम्प्रजानतां प्रजापालनविषयकसम्यग्विचारवतां सर्वेषां तत्पौर्वकाणां पुरे  
+राष्ट्रे च क्वचित्कदाचिदपि मृषावादी नरो जनः नासीत् । एको वाशब्दो  
+ऽप्यर्थे, अपरश्चार्थे
+
+कश्चिदिति । तत्र पौर्वकराज्ये दुष्टो धर्मदूषकः अत एव परदाररतिः  
+कश्चिन्नरो नासीत् । अत एव राष्ट्रं पुरवरं च यत् तत्सर्वं प्रशान्तं  
+समूलसर्वोपद्रवरहितमेवासीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शुचीनामित्यादि । शुचिशब्दो व्याकृतः । एकबुद्धीनांअन्योन्यमेककण्ठानाम्, तथा सम्प्रजानतांपुरराष्ट्रवृत्तान्तं विचारयतां तेषां मन्त्रिणां विचारविषये पुरादौ मृषावादी कश्चन नासीत् । एवं पाङ्क्ते स्थिते शुचिषु सम्प्रजानत्सु अनृतवादी नासीत् इति भावलक्षणे षष्ठी च भवति, "षष्ठी चानादरे" इति योगविभागात्, अनादराभावे षष्ठीत्यस्माभिरुच्यत इति मिथ्यापाण्डित्यं प्राचीकटत्
+
+प्रशान्तंप्रशान्तान्यायाधर्मकम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -770,6 +1311,11 @@ Keeping vigil with the eye of statecraft (naya-cakṣus), masters of peace-treat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the ministers wore excellent raiment, aṇd ornaments, and were engaged in observing pure vows, and ever kept their eye of policy open in the interest of the monarch.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -820,6 +1366,27 @@ Well-dressed and well-decorated and they the ministers of King Dasharatha, obser
 
 Clad in fair garments and nobly adorned, all of them observed pure vows; devoted to the welfare of their Sovereign, they kept unceasing watch with the eye of policy (Naya-cakṣuṣā).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुनस्तान्विशेषयति सुवासस इत्यादिना सार्द्धश्लोकत्रयेण । सुवाससः  
+शुभ्रवाससः, सुवेषाः शोभनालङ्काराः, सुशीलिनः सुसद्वृत्ताः, नरेन्द्रस्य  
+स्वामिनः हितार्थं नयचक्षुषा जाग्रतः जागरूकाः, सर्वदा नीतिषु दत्तावधाना  
+इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अमात्यानेव विशिनष्टि सुवासस इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुवासस इति । नरेन्द्रस्य पूर्वप्रवृत्तराज्यस्य हितार्थाः हितप्रयोजनकाः  
+सुवाससः शोभनवस्त्राः सुवेषा समीचीनालङ्कारकाश्च सुशीलिनः  
+समीचीनस्वभावास्ते प्रसिद्धाः सर्वे मन्त्रिणश्च नयचक्षुषा नीतिनेत्रेण ।  
+जाग्रता आसन् इति शेषः । नरेन्द्रस्येत्यत्रैकत्वं जात्यभिप्रायेण
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -829,6 +1396,13 @@ Clad in fair garments and nobly adorned, all of them observed pure vows; devoted
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the king considered them as crowned with virtues; and they were famed on account of their prowess, concluding unerringly in consequence of their intelligence of other countries. And in all climes and times they could manifest their noble qualities.
+
+They inculcated noble qualities in all aspects and were not devoid of virtues.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -883,6 +1457,40 @@ They acquired good qualities from their mentors and they are renowned by their
 
 Cherished by their preceptor and king for their virtues, and celebrated for their valorous deeds, they were renowned even in foreign lands through the unerring decisiveness of their intellect in all matters.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गुराविति । गुरौ गुरुषु । जात्येकवचनम् । गुणगृहीताः गृहीतगुणाः,  
+गुणमात्रग्राहिणो दोषमपश्यन्त इत्यर्थः । पराक्रमे विषये प्रख्याताः,  
+विदेशेषु देशान्तरेष्वपि सर्वतः सर्वत्रातीतानागतविषयेषु, बुद्धिनिश्चयात्  
+निश्चयरूपबुद्धेर्हेतोः विज्ञाताः विख्याताः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गुणेति । गुणागुणगृहीताः गृहीतगुणदोषाः । अयं गुणवान् अयं दोषवानिति ज्ञानवन्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गुराविति । गुरौ महात्मनि गुणगृहीताः गुणमात्रदर्शिनः । गुरुदोषादर्शका  
+इत्यर्थः । पराक्रमे विषये विदेशेष्वपि प्रख्याताः सर्वतो विज्ञाताः  
+सर्वविषयकज्ञानवन्तः । तत्र हेतुः बुद्धिनिश्चयाः बुद्ध्या  
+बुद्धिपूर्वकविचारेण निश्चयः गुरुशास्त्रवाक्यादौ विश्वासो येषां ते  
+मन्त्रिण आसन्निति शेषः । गुरोर्गुणगृहीताश्चेति भट्टसम्मतः पाठः । तत्र  
+गुरुणा गुणवत्तया गृहीता इत्यर्थः । गुरोरिति सम्बन्धसामान्ये षष्ठी । गुण  
+इति अर्शआद्यजन्तः । गुणागुणगृहीता इति पाठे गुणदोषग्रहीतार इत्यर्थ इति  
+तैर्व्याख्यातम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गुरौ गुणगृहीताश्च प्रख्याताश्च पराक्रमे ।
+
+विदेशेष्वपि विख्याताः सर्वतो बुद्धिनिश्चयात् ॥ १६ ॥
+
+गुरौस्वस्वाचार्ये गुणगृहीताःअर्थतः कार्यतश्शुश्रूषागुणेन विद्याग्रहणादौ सौबुद्ध्यादिगुणेन च आप्ततच्छिष्यतया परिगृहीताः । एतेन सर्वमूलसद्गुर्वनुग्रहप्राप्तसर्वविद्यात्वमुपदिष्टम् । कश्चित् गुणगृहीताःगृहीतगुणदोषाःआहिताग्निवदित्यादिना मिथ्यामुक्त्वा तस्य व्याख्यानं चाह । तेन गुराविति पदमनन्वितमिव उपेक्षणीयम् । न च गुरावेव गृहीतगुणदोषा इति शान्तं पापं, अलमेतन । प्रख्याताश्च पराक्रम इति । अयं सर्वतो विदेशेष्वपि विज्ञातत्वे हेतुः । बुद्धिनिश्चयात्--बुद्ध्या सम्पन्नसन्ध्यादिशास्त्रविषयको निश्चयस्तथा, तस्मात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -892,6 +1500,11 @@ Cherished by their preceptor and king for their virtues, and celebrated for thei
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And they were cognizant of war and peace, and possessed of goodness, passion and ignorance.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -930,6 +1543,39 @@ Versatile and virtuous are they the ministers and there is none who discarded
 
 Possessed of noble qualities in every time and place—never devoid of virtue—they knew the true principles of peace-treaties and war (Sandhi and Vigraha), and by their very nature were endowed with three-guna excellence and royal fortune.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१० ॥ कोशसंग्रहणं चतुरङ्गबलपरिग्रहे हेतुः । अहितं स्वहिताचरणरहितं शत्रुमध्यविदूषकमनपराधिनं न हिंस्युः ।  
+११ ॥ राजशास्त्रं नीतिशास्त्रम् । अनुष्ठिता अनुसारिणः । शुचीनामिति । स्तेयान्यन्तरहिताः शुचयः । विषयो देशः ।  
+१३ ॥ एकबुद्धीनां परस्परमेकबृद्धीनाम् । संप्रजानतां पुरराष्ट्रवृत्तान्तं विचारयताम् । तेषां विचारविषये पुरादौ मृषावादित्वगुणविशिष्टः कोऽपि नासीत् ।  
+१५ ॥ नरेन्द्रस्य हितार्था हितप्रयोजनाः । सर्वत्रासन्निति शेषः ।  
+१६ ॥ गुरोः । संबन्धसामान्ये षष्ठी । गुरुणा स्वस्वाचार्येण राज्ञा च । अर्शआद्यजन्तगुणशब्देन गुणवत्तया गृहीता इत्यर्थः । तेन गुर्व्नुग्रहप्राप्तसर्वैश्वर्यत्वं च सूचितम् । ऽगुणागुणगृहीताःऽ इति पाठे गुणदोषग्रहीतार इत्यर्थः । बहुव्रीहिः । आहिताग्न्यादित्वात्परनिपातो निष्ठान्तस्य । विदेशेष्वपि सर्वतो विज्ञातत्वे हेतुः । बुद्धिनिश्चया बुद्धिसंपन्नाः ।  
+१७ ॥ अभितो गुणवन्तः सर्वदेशे सर्वकाले च गुणवन्तः । संधीति । संध्यादिविषयकशास्त्रतत्त्वज्ञाः । प्रकृत्या त्रिगुणया संपदान्विताः । तत्र सात्विक्या संपदा शिष्टपालने, तामस्या संपदा दुष्टनिग्रहकाले, भोगकाले राजस्या संपदा धनधान्यदासीदासशिबिकाश्वगजादिरूपया ।  
+१८ ॥ संवरणं रक्षणम् । बुद्धिषु विचारेषु ।  
+ईदृशैः प्रागुक्तरूपैरमात्यैश्च । चादृग्विद्वान्मन्त्रिभिः । अतएव गुणोपेतैरुपपन्न इति योजना ।  
+२१ ॥ अतो हेतोर्विश्रुतः । सत्यसंगरो रणे सत्यप्रतिज्ञः । तत्रायोध्यायाम् ।  
+२२ ॥ अधिगमः प्राप्तिः । नताः सा-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सन्धीति । सन्धिः सामन्तैः समाधानम्, विग्रहः तैः कलहः, तयोस्तत्त्वं  
+देशकालाद्युचितत्वम्, तज्जानन्तीति तथा । उक्तं च मनुना "यदा त्वेवाल्पिका  
+पीडा तदा सन्धिं समाश्रयेत् । अभ्युच्छ्रयो यदात्मानं तथा मन्येत विग्रहम्  
+॥ " इति। प्रकृत्या स्वभावेन, सम्पदा ऐश्वर्येण अन्विताः, सम्पदभावे  
+तच्चापलेनान्यथा कुर्युरिति भावः। मन्त्रो राष्ट्रकार्यचिन्ता, तस्य संवरणे  
+बहिरप्रकटने शक्ताः, सम्पत्कार्यमिदम्। सूक्ष्मासु बुद्धिषु  
+सूक्ष्मार्थविशेषविचारेषु श्लक्ष्णाः अपरुषाः, सद्यःप्रतिभावन्त इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभित इति । अभितः सर्वकालं गुणवन्तः । किञ्च अभितश्चतुर्दिक्षु ये  
+गुणास्तद्वन्तः आसन् । अत एव गुणवर्जिताः न, अत एव सन्धिविग्रहतत्त्वज्ञाः  
+सन्धिर्मेलनं विग्रहः कलहः तयोस्तत्त्वं जानान्तीति । प्रकृत्या च  
+स्वभावेनैव दुस्त्यजया सम्पदा सम्पत्त्या अन्विता युक्ताः । चशब्द इवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -939,6 +1585,17 @@ Possessed of noble qualities in every time and place—never devoid of virtue—
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And they could keep their counsel and judge of things finely, and were well-versed in the art of policy, and ever fair-spoken.
+</details>
+
+<details><summary>Griffith</summary>
+
+With these wise lords around his throne 
+The monarch justly reigned,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1004,6 +1661,36 @@ They are capable to keep up the confidentialities of strategies, and also capabl
 
 Capable of guarding the secrecy of state counsel, discerning in subtle and intricate deliberations, deeply versed in the special canons of political science (Nītiśāstra), they spoke always what was pleasant and salutary.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नीतिशास्त्रेति । नीतिशास्त्रविशेषज्ञाः नीत्या शासनविशेषज्ञाः  
+"ग्रन्थशासनयोः शास्त्रम्" इति भास्करः । सततं राज्ञः प्रियवादिनः,  
+हितवचनस्यैव राज्ञः प्रियत्वात् । आसन्निति पूरणीयम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सन्धीति । मन्त्रसंवरणे मन्त्ररक्षणे सूक्ष्मासु बुद्धिषु शक्ताः सूक्ष्मार्थविषयेषु निश्चयेषु शक्ताः
+
+अवेक्षमाण इति । स्वेषु परेषु च वृत्तान्तमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मन्त्रेति । मन्त्रसङ्ग्रहणे मन्त्रस्य देशस्वास्थ्यसम्पादकविचारस्य  
+यत्सङ्ग्रहणं मन्त्र्यतिरिक्तैर्वाचानुद्घाटनं तत्र शक्ताः । संवरणे इति  
+पाठे ऽपि स एवार्थः । सूक्ष्मासु दुर्लक्ष्यासु अपि बुद्धिषु विचारेषु  
+श्लक्ष्णाः पारुष्यस्वभावरहिताः नीतिशास्त्रविशेषज्ञाः सततं प्रियवादिनः ।  
+ते आसन्निति शेषः । शक्ताः सूक्ष्मासु इति पाठकपाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नीतिशास्त्रविशेषज्ञाः सततं प्रियवादिनः ॥
+
+सन्ध्यादितत्त्वज्ञाः प्रकृत्याराजस्वभावत्वादेव, सम्पदाधनधान्यदासीदासादिशिबिकाद्यैहिकसम्पदा ऽन्विताः । इदमेव च सर्वतस्समर्थत्वे मूलम् । न हि दरिद्रवचः सभामारुरुक्षति । मन्त्रो राष्ट्रायव्ययादिविचारः, तद्ग्रहणेतत्साधनसङ्ग्रहणे इत्यर्थः । सूक्ष्मासु बुद्धिषुविचारेषु सक्ताः, श्लक्षणाःअरूक्षस्वभावाः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1013,6 +1700,11 @@ Capable of guarding the secrecy of state counsel, discerning in subtle and intri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Surrounded by such counsellors endowed with various qualities, the faultless king Daśaratha ruled the earth.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1057,6 +1749,34 @@ Accompanied with such of those effectual and good-natured ministers the exalted
 
 Endowed with such ministers as these, rich in every virtue, the sinless King Daśaratha ruled over the earth.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ईदृशैरिति । ईदृशैः उक्तगुणविशिष्टैः गुणोपेतैः उक्तगुणातिरिक्तगुणोपेतैः  
+तैः अमात्यैः उपपन्नः । अनघः व्यसनरहितः । उक्तं मनुना "दश कामसमुत्थानि  
+तथाष्टौ क्रोधजानि च । व्यसनानि दुरन्तानि प्रयत्नेन विवर्जयेत् ॥ " इति।  
+व्यसनस्वरूपं चोक्तम् "मृगयाक्षो दिवास्वापः परिवादः स्त्रियो मदः।
+
+तौर्यत्रिकं वृथाट्यं च कामजो दशको गुणः ॥ पैशुन्यं साहसं द्रोह  
+ईर्ष्यासूयार्थदूषणे । वाग्दण्डनं च पारुष्यं क्रोधजो ऽपि गुणो ऽष्टकः ॥ "  
+इति। दशरथो राजा वसुन्धरा भूमिम्। अन्वशासदिति लुङ्।  
+"सर्तिशास्त्यर्तिभ्यश्च" इत्यङ्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ईदृशैरिति । ईदृशैः विद्याविनीतत्वादिना वर्णितपौर्वकसदृशैः गुणोपेतैः  
+निखिलमन्त्रिगुणयुक्तैः तैः पूर्ववर्णिताष्टभिः अमात्यैः उपपन्नः युक्तः ।  
+चकारेण ऋत्विग्भिरुपपन्नः । अनघः स्वाश्रिताघनिवर्तकः राजा महाराजाधिराजो  
+दशरथः वसुन्धरामन्वशासत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+उपपन्नो गुणोपेतैरन्वशासद्वसुन्धराम् ।
+
+ईदृशैःऽविद्याविनीताःऽ इत्याद्यारम्भोपदिष्टविशेषणविशिष्टैः । अत एव गुणोपेतैः समग्रामात्यगुणोपेतैःतैः अमात्यैः उपपन्न इति योजना । अन्वशासत्लुङि ऽसर्तिशास्तिऽ इत्यङ्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1074,6 +1794,11 @@ Surrounded by his devoted, capable ministers and with all thorns of the realm er
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And gathering intelligence by means of spies, and righteously protecting the subjects, and preserving the people, and not sacrificing his duties.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1105,6 +1830,35 @@ _________________
 
 Observing all things through his intelligence network (Cāra), protecting (and gladdening) his subjects through Dharma, cherishing the people, and shunning all unrighteousness—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अवेक्षमाण इति श्लोकद्वयमेकान्वयम् । चारेण चक्षुःस्थानीयेन अवेक्षमाणः  
+स्वपरराष्ट्रवृत्तान्तान् पश्यन् । जात्येकवचनमिदम्,  
+अनेकचारैर्ज्ञेयत्ववचनात् । यथाह मनुः "वने वनचराः कार्याः श्रमणाटविकादयः  
+। परप्रवृत्तिज्ञानार्थं शीघ्राश्चारपरम्पराः ॥ "इति। धर्मेण  
+दण्ड्यदण्डनादिना प्रजा रञ्जयन् आह्लादयन्,  
+पालनमनिष्टनिवृत्तिपूर्वकेष्टप्रापणम्। अधर्मम् अदण्ड्यदण्डनादि, विश्रुतः  
+दानविक्रमादिभिः प्रसिद्धः। वदान्यः दानशीलः। सत्यसङ्गरः सत्यप्रतिज्ञः।  
+"सङ्गरो ना क्रियाकाले प्रतिज्ञाविपदोर्युधि।" इति यादवः। सः पुरुषव्याघ्रः  
+पुरुषश्रेष्ठः। तत्र अयोध्यायाम्, वसन्निति शेषः ॥ १।७।१९,२० ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अवेक्षमाण इति । चारेण चारचक्षुषा अवेक्षमाणः निखिललोकवृत्तान्तं विजानन्  
+धर्मेण धर्माचरणेन प्रजा रञ्जयन् प्रजानुरागमुत्पादयन् प्रजानां पालनं  
+कुर्वन् अधर्मं
+
+परिवर्जयन्धर्मविरुद्धप्रवृत्तिं निवारयन्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रजानां पालनं कुर्वन्नधर्मं परिवर्जयन् ।
+
+अवेक्षमाणःस्वपरदेशवृत्तान्तमिति यावत् । अधर्मं परिवर्जयन्निति हेतौ शता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1114,6 +1868,20 @@ Observing all things through his intelligence network (Cāra), protecting (and g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Famed over the three worlds, and munificent, and firm in promise in battle, the tiger among men ruled over this earth.
+</details>
+
+<details><summary>Griffith</summary>
+
+And making every heart his own 
+The love of all men gained.
+
+With trusty agents, as beseems, 
+Each distant realm he scanned,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1157,6 +1925,26 @@ He that most generous one among men, Dasharatha, while observing through spies,
 
 Renowned across the three worlds, munificent in charity, and true to his word in battle, that tiger among men ruled over this earth from Ayodhyā.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विश्रुत इति । सत्यप्रतिज्ञः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अत एव त्रिषु लोकेषु विश्रुतः ख्यातः वदान्यः सयुक्तिकवदनशीलः सत्यसङ्गरः  
+कापट्यरहितसङ्ग्रामकर्ता पुरुषव्याघ्रः पुरुषसिंहः स प्रसिद्धो  
+महाराजाधिराजदशरथः तत्र तस्यामयोध्यायाम् । वसन्निति शेषः । इमां पृथिवीं  
+शशास पालयामास । द्वयोरेकत्रान्वयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स तत्र पुरुषव्याघ्रश्शशास पृथिवीमिमाम् ।
+
+अत एव हेतोःविश्रुत इत्यादि । तत्रअयोध्यायाम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1167,6 +1955,23 @@ Renowned across the three worlds, munificent in charity, and true to his word in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Nor did he ever meet with a foe that was either his equal or superior. And possessed of friends, and having obedient commanders, and extricating his thorns by his might, that king ruled the earth, even as the lord of celestials rules heaven.
+</details>
+
+<details><summary>Griffith</summary>
+
+As the sun visits with his beams 
+Each corner of the land.
+
+Ne'er would he on a mightier foe 
+With hostile troops advance,
+
+Nor at an equal strike a blow 
+In war's delusive chance.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1220,6 +2025,37 @@ Emperor Dasharatha has not encountered either a superior or an equal in his king
 
 Never did he encounter a foe superior or even equal to himself; surrounded by loyal allies, with tributary kings bowing at his feet and all thorns of the realm destroyed by his valor, that King ruled the world just as the Lord of the Gods (Indra) rules in heaven.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नाध्यगच्छदिति । विशिष्टमधिकं तुल्यं वा आत्मनः शत्रुं नाध्यगच्छत् न  
+ज्ञातवान् । तत्र हेतुमाह मित्रवान् नतसामन्तः पादानतसमानसीमाधिपतिकः ।  
+प्रतापेन हताः कण्टकाः शत्रवो यस्य स तथा । "वेणौ द्रुमाङ्गे रोमाञ्चे  
+क्षुद्रशत्रौ च कण्टकः ।" इति यादवः । स इति शेषः । उक्तमर्थं  
+सदृष्टान्तमाह स इति अर्द्धमेकम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नेति । नाध्यगच्छत् न ज्ञातवान् । प्रतापाहतकण्टकः इति पाठे प्रतापेन समन्तान्निहतकण्ठक इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । विशिष्टं तुल्यं वा आत्मनः शत्रुं  
+नाध्यगच्छन्मित्रवान्परस्परैकमत्यापन्नबहुमित्रविशिष्टः अत एव नतसामन्तः  
+नताः सामन्ता राजानो यस्य अत एव प्रतापहतकण्टकः प्रतापेन हताः कण्टकाः  
+कण्टकतुल्याः शत्रवो यस्य स राजा जगच्छशास । तत्र दृष्टान्तः देवपतिर्यथेति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मित्रवान्नतसामन्तः प्रतापहतकण्टकः ।
+
+स शशास जगद्राजा दिवि देवपतिर्यथा ॥ २२ ॥
+
+मित्रवान् । नताः सामन्ताः यस्मै स तथा । कण्टकाःशत्रवश्चोराश्च । यथेतिदिवमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1231,6 +2067,28 @@ Never did he encounter a foe superior or even equal to himself; surrounded by lo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And surrounded by those counsellors studious of his welfare, and bearing affection towards him, and clever, and competent, that king, by virtue of his prowess in subduing others, resembled the sun surrounded by his rays.
+</details>
+
+<details><summary>Griffith</summary>
+
+These lords in council bore their part 
+With ready brain and faithful heart,
+
+With skill and knowledge, sense and tact, 
+Good to advise and bold to act.
+
+And high and endless fame he won 
+With these to guide his schemes,
+
+As, risen in his might, the sun 
+Wins glory with his beams. [^gr1_1_7_p2_n1]
+
+[^gr1_1_7_p2_n1]: Attendants of Indra, eight Gods whose names signify fire, light aud its phenomena.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1447,6 +2305,42 @@ In the company of those ministers, who are conducive to the strategies, interest
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Surrounded by those ministers—devoted to salutary counsel, steadfast in their posts, deeply attached to him, skilled, and capable—that Sovereign attained resplendent glory, even as the risen Sun united with its blazing rays.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे सप्तमः सर्गः ॥ ७  
+॥
+
+सर्गार्थं सङ्ग्रहेण दर्शयति तैरिति । मन्त्रहिते मन्त्रे हिते च  
+नियुक्तैः, कुशलैः बुद्धिकुशलैः, समर्थैः कार्यकरणसमर्थैः मन्त्रिभिर्वृतः  
+नृपः । तेजोमयैः, स्वार्थे मयट् । गोभिः किरणैर्युक्तः उदितो ऽर्कः  
+बालसूर्य इव दीप्तिमवाप । त्रिष्टुबुपजातिवृत्तम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तैरिति । मन्त्रहिते निविष्टैः मन्त्रे हिते च निविष्टैः कुशलैः, सूक्ष्मार्थदर्शननिपुणैः समर्थैस्तत्साधनशक्तैः गोभिर्मयूखैस्तेजोमयैः पराभिभवसामर्थ्यप्रचुरैर्मन्त्रविशेषमेतत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपसंहरन्नाह तैरिति । मन्त्रहिते मन्त्रस्य  
+कार्याकार्यविषयकविचारजन्यनिश्चयस्य हिते प्राप्तये निविष्टैः स्थापितैः  
+अनुरक्तैः राजविषयकानुरागविशिष्टैः कुशलैः निपुणैः समर्थैः  
+राजकार्यविषयकसामर्थ्यविशिष्टैः तैः पूर्वोक्तमन्त्रिभिर्वृतः सः प्रसिद्धः  
+पार्थिवो महाराजाधिराजदशरथः तेजोमयैर्गोभिः किरणैरुदितः अर्क इव दीप्तिमवाप
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे सप्तमः सर्गः
+
+--
+
+मन्त्र इति । मन्त्रो विचारः, तत्साध्यं हिते तथा । कुशलैःमन्त्रप्रयोगकुशलैः । समर्थैःमन्त्रतत्त्ववेदनसमर्थैः, तेजोमयैःस्वार्थिको मयट् । गोभिःकिरणैः युक्तः उदितःप्राप्तोदयो ऽर्क इवेति योजना ॥ १।७।२२,२३ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे सप्तमः सर्गः
 </details>
 </details>
 

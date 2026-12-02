@@ -104,6 +104,47 @@ rolling on ground, Seetha rolled on the ground.
 
 **2:** Grieving like one possessed (_unmatteva_), like one distraught (_pramatteva_), like one whose mind is bewildered (_bhrāntacitteva_), she writhed upon the ground (_viceṣṭantī mahītale_) like a rolling filly (_upāvṛttā kiśorīva_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उन्मत्ता भूताविष्टा । प्रमत्ता पित्तोद्रेकादिना । भ्रान्तचित्तेव । दिङ्मोहादिना मूर्च्छितचित्तेव । शोचती शोचन्ती । उपावृत्ता श्रमापनयनाय परिवर्तनशीला । किशोरीव वडवेव ।  
+एकार्थम् । वाक्यमिति शेषः । अनर्थार्थं स्वेषामनर्थमात्रप्रयोजनकम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उन्मत्तेव भूताविष्टेव । प्रमत्तेव मद्करद्रव्यसेवनात् प्रकर्षेण मत्तेव । भ्रान्तचित्तेव व्यामूढचित्तेव । उपावृत्ता किशोरीव श्रमापनोदनार्थं वेष्टिता बडवेव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रसक्तेत्यादि । उन्मत्ता चित्तविभ्रमवती । "उन्मादश्चित्तविभ्रमः"  
+इत्युक्तेः । प्रमत्ता अनवधाना । "प्रमादो ऽनवधानता" इत्यमरः ।  
+भ्रान्तचित्ता अनवस्थितचित्ता । उपावृत्ता श्रमापनोदनार्थं वेष्टिता ।  
+किशोरीव बडवेव
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रसक्ताश्रुमुखी प्रसक्तानि प्रवृत्तानि अश्रूणि मुखे यस्यास्सा । एवं ब्रुवन्ती वक्ष्यमाणरीत्या ब्रुवन्ती । विलप्तुं विलपितुम्
+
+उन्मत्तेव भूताविष्टेव । प्रमत्तेव मदकरद्रव्यसेवनात् प्रकर्षेण मत्तेव । भ्रान्तचित्तेव व्यामूढचित्तेव । उपावृत्ता किशोरीव श्रमापनोदनार्थं वेष्टिता बडवेव
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सीतावृत्तान्तमेवाह प्रसक्तेत्यादिभिः । प्रसक्तानि प्रवृत्तानि अश्रूणि  
+मुखे यस्याः सा अत एव अधोगतमुखी जनकात्मजा एवं ब्रुवती उन्मत्ता  
+भूतैराविष्टेव प्रमत्ता पित्तादिदोषदूषितात्वेन प्रमादविशिष्टेव  
+भ्रान्तचित्ता दिग्भ्रमादिजनितभ्रान्तिविशिष्टचित्तविशिष्टेव शोचती शोचन्ती  
+उपावृत्ता श्रमापनोदाय लुण्ठितुं प्रवृत्ता किशोरी अश्वकन्येव महीतले  
+विचेष्टन्ती जनकात्मजा विलप्तुं विलपितुमुपचक्रमे । श्लोकद्वयमेकान्वयि ॥  
+५।२६।१,२ ॥
+
+विलापाकारमाह राघवस्येत्यादिभिः । तस्य प्रसिद्धस्य राघवस्य प्रमत्तस्य  
+तत्सामर्थ्यादिविज्ञात्री अहं रावणेन प्रमथ्य संन्यासिवेषेण संक्लेश्य  
+क्रोशती क्रोशन्ती सती बलादानीता ऽ ऽहृता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -149,6 +190,27 @@ overpowered by the ogre Ravana who can wear desired form."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “While Rāghava was off his guard (_rāghavasya pramattasya_), I was forcibly carried off, crying aloud (_ānītā krośatī balāt_), after being harassed (_pramathya_) by the rākṣasa Rāvaṇa, who assumes any form at will (_kāmarūpiṇā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कामरूपिणा रक्षसा मारीचेन प्रमत्तस्यासंनिधानं प्राप्तस्य राघवस्य संबन्धिन्यहं रावणेन प्रमथ्य प्रपीड्य क्रोशन्ती बलादानीतास्मि ।  
+तदेव वाक्यमाह — अद्येदानीमिति । अद्य दिने इदानीमस्मिन्क्षणे पापनिश्चये कृतमरणनिश्चयेऽस्मासु रक्षिकास्विदानीं तदसंभवान्मासं मासमात्रम् । इदमवधिकालोपलक्षणम् । भयातिशयार्थमेवमुक्तिः । यथासुखं स्थितायास्तदनन्तरं रावणाज्ञयैतत्तव शरीरं राक्षस्यो भक्षयिष्यन्ति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+राघवस्येत्यादि । प्रमत्तस्य अनवहितस्य ।  
+प्रमत्तस्य अनवहितस्य ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रमत्तस्य अनवहितस्य ॥ ५।२६।३,४ ॥
+
+अर्थैः धनैः ॥ ५।२६।५,६ ॥
+
+असतीम् असतीवत्परगृहस्थाम्
 </details>
 </details>
 
@@ -198,6 +260,18 @@ by grief, I do not desire to live."
 
 Fallen under the power of the ogresses (_rākṣasīvaśam āpannā_) and reviled most cruelly (_bhartsyamānā ca dāruṇam_), brooding and sorely afflicted with sorrow, I cannot bear to live (_nāhaṃ jīvitum utsahe_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं च राक्षसीवशमापन्ना, भर्त्स्यमाना राक्षसीभिः, चिन्तयन्ती रामम् ।  
+अनार्याभिः क्रूराभिः । वृद्धा धर्मज्ञानयोगवयोभिर्वृद्धा । प्रबुद्धेत्यनेन तावत्पर्यन्तं सुप्तवतीति गम्यते ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राक्षसीति । राक्षसीवशमापन्ना अत एव सुदुःखार्ता चिन्तयन्ती राममिति शेषः,  
+अहं जीवितुं नोत्सहे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -243,6 +317,32 @@ to me; not with wealth, not with ornaments."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 For I have no use for life (_nahi me jīvitenārthaḥ_), nor for riches, nor for ornaments (_naivārthair na ca bhūṣaṇaiḥ_), while dwelling in the midst of ogresses without the great-charioteer Rāma.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अर्थैर्र्धनैः ।  
+आत्मानं स्वशरीरं भक्षयिष्यथेति । अवधिकालात्परमपीति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+न हीति । मे जीवितैर्जीवनैः कोऽप्यर्थो नास्ति । केवलजीवितस्यानपेक्षितत्वेप्यर्थसहितत्वेन तदपेक्षा स्यात् नेत्याह नैवार्थैर्न च भूषणैः । भूषणैरर्थैश्च सहितैर्जीवनैर्मे नार्थः । कुत इत्यत्राह वसन्त्या इति । राक्षसीमध्यवासाद्रामविरहाच्च सर्वोपकरणसहित प्रसक्ताश्रुमुखी प्रसक्तानि प्रवृत्तानि अश्रूणि मुखे यस्यास्सा । एवं ब्रुवन्ती वक्ष्यमाणरीत्या ब्रुवन्ती । विलपुं विलपितुम् ।  
+अर्थैः धनैः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न हीति । मे जीवितैर्जीवनैः को ऽप्यर्थो नास्ति ।  
+केवलजीवितस्यानपेक्षितत्वेप्यर्थसहितत्वेन तदपेक्षा स्यात् नेत्याह  
+नैवार्थैर्न च भूषणैः । भूषणैरर्थैश्च सहितैर्जीवनैर्मेनार्थः । कुत  
+इत्यत्राह वसन्त्या इति । राक्षसीमध्यवासाद्रामविरहाच्च सर्वोपकरणसहितमपि  
+जीवितं नापेक्षितमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नहीति । रामं विना वसन्त्या मे जीवितादिना अर्थो न
 </details>
 </details>
 
@@ -298,6 +398,12 @@ it not destroying with sorrow?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Surely this heart of mine is fashioned of stone (_aśmasāram idaṃ nūnam_), or else is ageless and immortal (_ajarāmaram_), since it does not shatter with grief (_na duḥkhena viśīryate_)!
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अश्मसारेति । येन ममेदं हृदयं दुःखेन न विदीर्यते तेन हेतुना  
+इदमश्मसारमजरामरं वा मन्ये इति शेषः
 </details>
 </details>
 
@@ -362,6 +468,18 @@ me who am ignoble, who am bad wife, shame on me."
 
 “Fie upon me, ignoble and unchaste (_dhig mām anāryām asatīm_), I who, bereft of him (_tena vinā kṛtā_), continue to live my life even for a moment, subsisting on sin (_pāpajīvikā_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+असतीम् असतीबत्परगृहस्थाम् ॥ ७-१० ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धिगिति । तेन रामेण विना रहिता कृता अत एव पापः दुःखप्रदः जीवो जीवनं  
+यस्याः सा ऽहं मुहूर्तमपि जीवितं जीवनं जीवामि धारयामि अतो  
+नार्यामार्यहीनामत एवासतीमविद्यमानप्रायां मां धिक्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -410,6 +528,18 @@ is the interest to me in life or in comfort."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 I would not touch that night-stalker Rāvaṇa (_na spṛśeyaṃ niśācaram_) even with my left foot (_caraṇenāpi savyena_)—how much less could I desire (_kiṃ punar ahaṃ kāmayeyam_) that execrable wretch (_vigarhitam_)!
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रसक्तेत्यादि । उन्मत्ता चित्तविभ्रमवती । "उन्मादश्चित्तविभ्रमः" इत्युक्तेः । प्रमत्ता अनवधाना । "प्रमादोऽनवधानता" इत्यमरः । भ्रान्तचित्ता अनवस्थितचित्ता । उपावृत्ता श्रमापनोदनार्थं वेष्टिता । किशोरीव बडवेव ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु रावणसमर्पितैश्वर्येण शोकः किमर्थं न कथञ्चिन्निवार्यते इत्यत आह  
+चरणेनेति । निशाचरं निशाचराधिपत्यं सव्येन चरणेनापि न स्पृशेयम् अतः  
+विगर्हितं निन्दितरावणं रावणैश्वर्यं किं कथं कामयेयम्
 </details>
 </details>
 
@@ -467,6 +597,22 @@ not tolerate sorrow for a long time."
 
 He does not understand my rejection (_pratyākhyānaṃ na jānāti_), nor does he know himself nor his own lineage (_nātmānaṃ nātmanaḥ kulam_), he who in his cruel nature (_nṛśaṃsasvabhāvena_) seeks to woo me!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुतोऽवगतमेतत्तत्राहस्वप्न इति । दारुणः क्रूरः । राक्षसानामभावाय दृष्टः । तथा रोमहर्षणोऽत्यद्भुतो रोमाञ्चकरः । अन्योऽस्या भर्तुर्भवाय । दृष्ट इत्यर्थः ।
+
+असतीमसतीवत्परगृहस्थाम् । जीवामि । जीवितं रक्षामीत्यर्थः । ऽपाकं पचतिऽ इतिवत्प्रयोगः ।  
+पूर्वं क्रोधमूर्च्छिताः पश्चात्त्रिजटावचनाद्भीता इत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रत्याख्यानमिति । नृशंसस्वभावेनोपलक्षितो यो रावणः मां प्रार्थयितुं  
+मन्नित्यस्थितिं याचितुमिच्छति सः प्रत्याख्यानं राक्षसदेशो मया  
+स्थातुमशक्य इति मदुक्तिं न जानाति गृह्णातीत्यर्थः, अत एव आत्मानं रामं  
+आत्मनः कुलं च न जानाति विचारयति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -520,6 +666,14 @@ desiring him."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Whether hacked (_chinnā_), split (_bhinnā_), or torn limb from limb (_prabhinnā vā_), or blazing and cast into the fire (_dīptā vāgnau pradīpitā_), I will never wait upon Rāvaṇa (_rāvaṇaṃ nopatiṣṭheyam_); what is the use of your prattling so long (_kiṃ pralāpena vaś ciram_)?
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+छिन्नेति । छिन्ना शूलादिना कृतच्छिद्रा वा भिन्ना खड्गादिना द्विधाभावं  
+प्रापिता वा प्रभिन्ना कुठारादिना अवयवशः खण्डिता वा अग्नौ दीप्ता भक्षणाय  
+भर्जिता वा प्रदीप्ता अत्यन्तं दाहिता वा ऽहं रावणं रावणैश्वर्यं  
+नोपतिष्ठेयं राक्षसपुरे न वसेयमित्यर्थः
 </details>
 </details>
 
@@ -577,6 +731,23 @@ be refused; he does not know his race."
 
 Renowned (_khyātaḥ_), wise (_prājñaḥ_), grateful (_kṛtajñaś ca_), and compassionate is Rāghava (_sānukrośaś ca rāghavaḥ_); yet I suspect that he of noble conduct has become pitiless (_niranukrośaḥ_) through the exhaustion of my good fortune (_madbhāgyasaṃkṣayāt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रत्याख्यानं मया क्रियमाणं निराकरणं न जानाति । काममोहादिति शेषः । नृशंसस्वभावेन क्रूरस्वभावेन । मां प्रार्थयितुं राक्षसीद्वारा स्वानुकूलां कर्तुम् ।  
+काले प्रातःकाले । स्वप्नसंश्रितं प्रातःकालदृष्टस्वप्नदृष्टार्थविषयकम् । अनेन स्वप्नस्य शीघ्रफलदत्वं सूचितम् । तत्र सीतायाः पीडानिवृत्तये तदभ्युदयसूचकं स्वप्नं प्रथममाह— गजदन्तेति । शिबिकां वाजसहस्रयुक्तत्वविशेषणाद्विमानमित्यर्थः । तामास्थाय गच्छन्मया दृष्टः । समागतः सहितः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रत्याख्यातं निराकरणम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ख्यात इति । ख्यातत्वादिविशिष्टो राघवः मद्भाग्यसंक्षयात् निरनुक्रोशः  
+दयारहितः इति शङ्के नेत्यर्थः काकुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -632,6 +803,21 @@ with your prattling for a long time?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Fourteen thousand rākṣasas (_rākṣasānāṃ sahasrāṇi caturdaśa_) were vanquished in Janasthāna by him alone (_ekenaiva nirastāni_)—why then does he not come to my rescue (_sa māṃ kiṃ nābhipadyate_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+छिन्ना रज्जुवत्, भिन्ना भित्तिवत्, प्रभिन्ना घटवत्, दीप्ता अग्नौ दीप्तशूल्यमांसवत्, प्रदीपिता प्रदीप्ता गृहादिवत्, वश्चिरं प्रलापेन किम् । रावणं नोपतिष्ठेयमित्येव निश्चयसत्त्वात् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+छिन्ना लूना । भिन्ना विदारिता । विभक्ता शीर्णा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राक्षसानामिति । येन निरस्तानि स रामः मां किं किमर्थं नाभिपद्यते
 </details>
 </details>
 
@@ -696,6 +882,36 @@ of my fortune, I doubt He became hard hearted."
 
 “I am held captive by Rāvaṇa, a rākṣasa of paltry valor (_alpavīryeṇa rakṣasā_); yet my husband is assuredly capable (_samarthaḥ khalu me bhartā_) of slaying Rāvaṇa in battle (_rāvaṇaṃ hantum āhave_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एवं पातित्रत्यदाढर्यमुक्त्वा रामस्यानागमने कारणानि बहुधा शङ्कते-ख्यात इत्यादिना । प्राज्ञः दोषवत्यपि गुणदर्शी । "न तेऽम्बा मध्यमा माता गर्हितव्या कथंचन" इत्युक्तम् । कृतज्ञः "कथंचिदुपकारेण कृतेनैकेन तुष्यति" इत्युक्तरीत्या स्वाश्रितैः कृतं किंचित्कारं सर्वदा मनसि कुर्वीत्यर्थः । सानुक्रोशः किंचित्कार करणे "भृशं भवति दुःखितः" इत्युक्तरीत्या तेषां व्यसने सति अतिदुःखितः राघवः, जनित्वार्जितानां गुणान्तराणामुपसंग्रहणमिदम् । सद्वृत्तः परसमृद्धचेक प्रयोजनः । ख्यातः एवं शत्रुगोष्ठचामपि प्रसिद्धः । निरनुक्रोशः शङ्के अस्यामप्यवस्थायां सुखप्रदानाभावात् नृशंसमाशङ्के । मद्भाग्यसंक्षयात् मद्भाग्यविपर्ययेणैवं वैपरीत्यं जातम् ।  
+माज्ञत्वादियुणो रामः मद्भाग्यसंक्षयान्निरनुक्रोश इति शङ्के इति सम्बन्धः ॥ १३-१४ ॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं पातिव्रत्यदार्ढ्यमुक्त्वा रामस्यानागमने कारणानि बहुधा शङ्कते-- ख्यात  
+इत्यादिना । प्राज्ञः दोषवत्यपि गुणदर्शी । "न ते ऽम्बा मध्यमा माता  
+गर्हितव्या कथंचन" इत्युक्तम् । कृतज्ञः "कथंचिदुपकारेण कृतेनैकेन तुष्यति"  
+इत्युक्तरीत्या स्वाश्रितैः कृतं किंचित्कारं सर्वदा मनसिकुर्वन्नित्यर्थः  
+। सानुक्रोशः किंचित्कारकरणे "भृशं भवति दुःखितः" इत्युक्तरीत्या तेषां  
+व्यसने सति अतिदुःखितः राघवः, जनित्वार्जितानां गुणान्तराणामुपसंग्रहणमिदम्  
+। सद्वृत्तः परसमृद्ध्येकप्रयोजनः । ख्यातः एवं शत्रुगोष्ठ्यामपि प्रसिद्धः  
+। निरनुक्रोशः शङ्के अस्यामप्यवस्थायां सुखप्रदानाभावात् नृशंसमाशङ्के ।  
+मद्भाग्यसंक्षयात् मद्भाग्यविपर्ययेणैवं वैपरीत्यं जातम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्राज्ञत्वादिगुणो रामः मद्भाग्यसंक्षयान्निरनुक्रोश इति शङ्क इति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निरुद्धेति । यद्यपि मे भर्ता रावणं हन्तुं समर्थः तथापि अहं निरुद्धा  
+एतेनात्र कारणं दुरूहमिति ध्वनितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -749,6 +965,32 @@ _________________
 
 He by whom Virādha, that bull among rākṣasas (_rākṣasapuṃgavaḥ_), was slain in battle in the Daṇḍaka forest (_daṇḍakāraṇye_)—why does that Rāma not come to my rescue (_sa māṃ kiṃ nābhipadyate_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सागरेण क्षीरसागरेण । परिक्षिप्तमावृतम् ।
+
+न च तस्य मद्दिमोक्षणाशक्तिरित्याह-राक्षसानामिति । नाभिपद्यते न प्राप्नोति ।  
+संगता । तत्रैव पर्वत इति शेषः । एतेन लङ्कायामेव रामस्य सीतादर्शनं सूचितम् । स्वप्नान्तरमाह— राघवश्चेति । पुनः । स्वप्नान्तर इत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एकमात्रसहायः स किं करिष्यति? इत्यत्राह-राक्षसानामिति । जनस्थाने रक्षसां चतुर्दश सहस्राणि एकेन येन रामेण निरस्तानि घातितानि सः नाभिपद्यते न रक्षति ।
+
+प्रबलो रावणः प्रत्याख्यातं निराकरणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एकमात्रसहायः स किं करिष्यतीत्यत्राह राक्षसानामिति । जनस्थाने रक्षसां  
+चतुर्दशसहस्राणि एकेन येन रामेण निरस्तानि घातितानि सः नाभिपद्यते न रक्षति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विराध इति । येन विराधो निहतः स रामः मां नाभ्यवपद्यते किमर्थमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -796,6 +1038,25 @@ Ravana in a war."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Granted that this Laṅkā, standing in the midst of the ocean (_madhye samudrasya_), is hard to assail (_duṣpradharṣaṇā_); yet there will be no obstruction to the flight of Rāghava&#x27;s arrows (_rāghavabāṇānāṃ gatirodho bhaviṣyati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतदुत्तरम् कामं मध्ये इति । मध्ये ऽनिरुद्धा रावणेनाहमल्पवीर्येण रक्षसा । समर्थः खलु मे भर्ता रावणं हन्तुमाहवे ॥ विराधो दण्डकारण्य येन राक्षसपुंगवः । रणे रामेण निहतः स मां नाभ्यवपद्यते ॥ ऽ इति श्लोकौ प्रक्षिप्ताविति कतकः । काममन्येषां दुष्प्रधर्षणा भवतु, न तु रामबाणानां गतिरोधो भविष्यति । आब्रह्मलोकं रामबाणगत्यप्रतिरोधस्य भार्गवादिविषये प्रसिद्धतरत्वादिति भावः । एतेनातिदुर्गस्थानस्थितत्वान्न मोक्षणमित्यपास्तम् ।  
+चकास शुशुभे ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मपि जीवितं नापेक्षितमित्यर्थः ॥ ५-१० ॥ प्रत्याख्यातं प्रत्याख्यानम् । भावे निष्ठा । आत्मानं स्वस्वरूपम् ।
+
+अस्तु रामः समर्थः, तथापि समुद्रमध्यस्था लङ्का दुष्प्रधर्षा त्याशङ्कयाह-कामामिति । गतिरोधि गतिप्रतिबन्धकम्, किंचिदिति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+काममिति । समुद्रस्य मध्ये इयं लङ्का यद्यपि कामं दुष्प्रधर्षणा तथापि  
+रामबाणानां गतिरोधो न भविष्यति
 </details>
 </details>
 
@@ -846,6 +1107,16 @@ He not saving me?"
 
 What then can be that reason (_kiṃ nu tat kāraṇam_) whereby Rāma of firm valor (_dṛḍhaparākramaḥ_) does not rescue his beloved wife (_bhāryām iṣṭām_) carried off by a rākṣasa?
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एतत्कलितमाह-किन्त्विति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+किमिति । येन कारणेन अपहृतां भार्यां रामो नाभ्युपपद्यते तत्कारणं किम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -894,6 +1165,25 @@ be an obstacle to flying of Rama's arrows."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 I suspect that Lakṣmaṇa&#x27;s elder brother does not know that I am here (_ihasthāṃ māṃ na jānīte_); for even if he knew, would that fiery hero tolerate this outrage (_dharṣaṇāṃ marṣayiṣyati_)?
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+इहेति । लक्ष्मणपूर्वज इत्यनेन निरनुक्रोशत्वादिप्रसक्त्यभावः सूच्यते । मर्षयिष्यतीत्यत्र काकुरनुसन्धेया ।
+
+सामर्थ्यं निदर्शयति-विराध इति ।  
+इहास्तीत्यज्ञाने हेतुमाह-हतेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सामर्थ्यं निदर्शयति--विराध इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इहेति । तेजस्वी रामः इहस्थां मां न जानीते । तत्र हेतुः जानन्नपि धर्षणां  
+रावणप्रागल्भ्यं सहिष्यति काक्वानेत्यर्थः इति शङ्के
 </details>
 </details>
 
@@ -949,6 +1239,24 @@ by an ogre."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Even that king of vultures (_gṛdhrarājo &#x27;pi saḥ_), who, having learned that I was abducted (_hṛteti mām adhigatya_), would have reported it to Rāghava (_rāghavāya nivedayet_), was struck down in battle by Rāvaṇa (_raṇe rāvaṇena nipātitaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जानकीं पर्युपस्थितौ जानकीसमीपं प्राप्तौ । नगस्य श्वेतपर्वतस्य । दन्तिनः स्कन्धमाश्रितौ । तदुक्तम्- ऽआरोहणं गोवृषकुञ्जराणां प्रासादशैलाग्रवनस्पतीनाम् । ध्रुवमर्थलाभदम्ऽ इति ।
+
+तस्मादत्र मत्स्थित्यज्ञानमेव मद्दिमोक्षणप्रवृत्त्यभावे कारणमित्याह-इहस्थामिति । मर्षयिष्यतीत्यत्र काकुः । जानंश्चेद्भवेत्तदा मर्षयिष्यति । अपि तु न सहिष्यत्येवेत्यर्थः ।  
+इत्युक्ता मरिष्य इत्युक्ताः । तदाख्यातुं मरणनिश्चयं कथयितुम् ।  
+प्रथमं भर्तुरङ्के गत्वा ततः समुत्पत्य संकूऊर्य भर्त्रा परिगृहीतस्य धृतालानस्य गजस्य स्कन्धमाश्रिता । सूर्याचन्द्रमसौ पाणिभ्यां परिमार्जती । तदुक्तम्—ऽआदित्यमण्डलं वापि चन्द्रमण्डलमेव वा । स्वप्ने गृह्णाति हस्ताभ्यां महद्राज्यं समाप्नु-
+
+संभावितं ज्ञानकारणं च विहृतमित्याह-हृतेति । हृतेत्यधिगत्य ज्ञात्वा यो मां राघवाय निवेदयेत्सोऽपीत्यन्वयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इहस्थितिविषयकज्ञानाभावे हेतुमाह-- हृतेति । यो ऽधिगत्य ज्ञात्वा हृतेति  
+मां राघवाय निवेदयेत् स गृध्रराजो ऽपि निपातितः अतः को मद्वृत्तं  
+श्रावयेदिति तात्पर्यम्
 </details>
 </details>
 
@@ -1013,6 +1321,40 @@ Rama tolerate this outrage?"
 
 “A mighty deed was performed (_kṛtaṃ karma mahat_) by that aged Jaṭāyus (_vṛddhenāpi jaṭāyuṣā_), who came to my rescue then (_māṃ tathābhyavapadyatā_) and stood firm to slay Rāvaṇa (_tiṣṭhatā rāvaṇavadhe_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभ्यवपद्यतानुगृह्णानेन । रावणवधे तिष्ठता रावणवधार्थं यतता । ऽरावणद्वन्द्वेऽ इति पाठे रावणेन सह द्वन्द्वयुद्ध इत्यर्थः ।  
+शुक्लमाल्याम्बरधरो रामो लक्ष्मणेन सहेहागत इत्यन्वयः । अन्यत्र स्वप्नान्तरे ।
+
+मामिति । इहस्थां माम् ।  
+आरुह्य पुष्पक मियेतद्भावि स्पष्टमेव दृष्टम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रसङ्गादाह-कृतमिति । अभ्यवपद्यता रक्षता । रावणद्वन्द्वे रावणद्वन्द्वयुद्धे ॥ २१-२३ ॥ अहं यथा एवं रुदती रुदन्त्यास्मि । तथा निहतनाथानां राक्षसीनां गृहे गृहे भूयः इहस्थामिति । मर्षयिष्यतीत्यत्र काकुरनुसन्धेया । तथा च न सहिष्यतीत्यर्थः ।  
+मां तथाऽभ्यवपद्यता मन्मोचनार्थमागतेन । रावणद्वन्द्वे रावणयुद्धे ॥ २१-२३ ॥ यथाऽहमेवं रुदत्यास्मि तथा तासां गृहे गृहे रुदन्त्यो राक्षस्यो भूयो भूयिष्ठं
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इहेति । लक्ष्मणपूर्वज इत्यनेन निरनुक्रोशत्वादिप्रसक्त्यभावः सूच्यते ।  
+मर्षयिष्यतीत्यत्र काकुरनुसन्धेया
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इहस्थामिति । मर्षयिष्यतीत्यत्र काकुरनुसन्धेया । तथा च न सहिष्यतीत्यर्थः ॥ ५।२६।१९,२० ॥
+
+मां तथा ऽभ्यवपद्यता मन्मोचनार्थमागतेन । रावणद्वन्द्वे रावणयुद्धे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रसङ्गत्या आह कृतमिति । मामभ्यवपद्यता अत एव रावणवधे तद्वधार्थं तिष्ठता  
+वृद्धेनापि जटायुषा महत् कर्म कृतम् । "रावणद्वन्द्व" इति पाठान्तरम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1067,6 +1409,11 @@ has been killed by Ravana in war."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 If indeed Rāghava knew that I was abiding here (_yadi mām iha jānīyād vartamānām_), today in his wrath he would rid the world of rākṣasas (_kuryāl lokam arākṣasam_) with his arrows!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अत्र मध्ये ऽसाण्डं भुवनम्ऽ इत्यादयो बहवः श्लोका रामानुजसंप्रदायपुस्तकेषु दृश्यन्ते ते प्रक्षिप्ता इति कतकादयोऽन्ये च । अथ रावणानर्थसूचकः स्वप्नः- रावणश्चेति । मुण्डो मुण्डितमुण्डः ।
 </details>
 </details>
 
@@ -1145,6 +1492,28 @@ _________________
 
 Then, in every house (_gṛhe gṛhe_) of the ogresses whose lords have been slain (_nihatanāthānāṃ rākṣasīnām_), even as I weep thus today, so shall they weep yet more (_tathā bhūyo na saṃśayaḥ_)—there is no doubt!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथाहमिदानीमेवं रुदती वर्ते, भूयो मत्तोऽधिकं मृतभर्तृकत्वाद्राक्षस्यो रुदत्यो भविष्यन्तीत्यत्र न संशय इत्यर्थः ।  
+पाण्डुरर्षभेति । पाण्डुरवृषभाष्टकयुक्तेन रथेन ।  
+पिबन्निति । तैलमिति शेषः । करवीरकृतस्रज इति विमानादित्यस्य विशेषणम् । करवीरत्यारभ्य स्वप्नान्तरम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यथा ऽहमेवं रुदत्यस्मि तथा तासां गृहे गृहे रुदन्त्यो राक्षस्यो भूयो भूयिष्ठं भविष्यन्तीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदीति । इह वर्तमानां मां राघवो यदि जानीयात् तदा अभिक्रुद्धः सन् लोकं  
+राक्षसपुरमराक्षसं राक्षसरहितं कुर्यात् लङ्कां निर्दहेच्च अत एव रावणस्य  
+कीर्तिं नाम च नाशयेच्च । श्लोकद्वयमेकान्वयि ॥ ५।२६।२०,२१ ॥
+
+तत इति । ततो राक्षसविध्वंसानन्तरं रुदती या ऽहं तस्या रोदनं यथा तथा गृहे  
+गृहे निहतनाथानां राक्षसीनां रोदनं भविष्यतीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1170,6 +1539,18 @@ Then, in every house (_gṛhe gṛhe_) of the ogresses whose lords have been sla
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having searched out Laṅkā, Rāma together with Lakṣmaṇa (_rāmaḥ salakṣmaṇaḥ_) would work the destruction of the rākṣasas (_rakṣasāṃ kuryāt_); for no foe beheld by those two (_tābhyāṃ ripur dṛṣṭaḥ_) lives even for an hour (_muhūrtam api jīvati_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु ज्ञाने खल्विदं संभाव्येत, ज्ञानमेव तु दुर्लभं तत्राह-अन्विष्येति । अचिन्त्यसामर्थ्यत्वाद्दैवानुग्रहाच्च लङ्कामप्यन्विष्य मां ज्ञात्वा रक्षसां कुर्यात् । विनाशमिति शेषः । विनाशस्येष्टकरत्वमाह-नहीति ।  
+रथेनेत्यादि स्वप्नान्तरम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अन्विष्येति । हि यतः ताभ्यां रामलक्ष्यणाभ्यां दृष्टो रिपुः मुहूर्तमपि न  
+जीवति अतः लङ्कामन्विष्य रक्षसां विध्वंसमिति शेषः, कुर्यात्
 </details>
 </details>
 
@@ -1262,6 +1643,19 @@ will cry again and again. There is no doubt in this."
 
 With its thoroughfares choked by funeral-pyre smoke (_citādhūmākulapathā_) and decked with flocks of vultures (_gṛdhramaṇḍalamaṇḍitā_), within no long time (_acireṇaiva kālena_) [Laṅkā] would become like a cremation ground (_śmaśānasadṛśī bhavet_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कथं निरस्य इत्यत्राह-निरुद्धेति ।  
+अन्विष्येति । रक्षसां लङ्कामन्विष्य कुर्यात्, रिपुनाशनमिति शेषः ।  
+नन्वज्ञाने खल्विदं सम्भाव्येत, ज्ञानमेव दुर्लभम्, तत्राह- अन्विष्येति । अचिन्त्यसामर्थ्यत्वादेवानुग्रहाच्च लङ्कामप्यन्विष्य मां ज्ञात्वा रक्षसां कुर्यात्, विनाशनमिति शेषः । विनाशस्येषत्करत्वमाह नहीति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चितेति । चिताधूमैराकुला व्याप्ताः पन्थानो यस्यां सा अचिरेणैव कालेन  
+श्मशानसदृशी भवेत् लङ्केति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1319,6 +1713,27 @@ those two will indeed not live even for a moment."
 
 “Within no long time I shall attain this heart&#x27;s desire (_prāpsyāmy enaṃ manoratham_)! This impending ruin of all of you (_sarveṣāṃ vo viparyayaḥ_), born of evil conduct (_duṣprasthānaḥ_), clearly appears before me.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दुष्प्रस्थानः दुर्मार्गः, दुराचार इति यावत् ।  
+अचिरेणेति । कुतः दुष्प्रस्थानः दुर्मार्गवर्तनं कर्तृ विपर्ययमाख्याति ।  
+इति । मर्तुं श्रेयः, मरणमेव श्रेय इत्यर्थः ॥ ४५-४८ ॥ प्रियाप्रिये इष्टानिष्टे ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ननु ज्ञाने खल्विदं सम्भाव्येन, ज्ञानमेव दुर्लभम्, तत्राह अन्विष्येति । अचिन्त्यसामर्थ्यत्वाद्दैवानुग्रहाच्च लङ्कामप्यन्विष्य मां ज्ञात्वा रक्षसां कुर्यात्, विनाशनमिति शेषः । विनाशस्येषत्करत्वमाह नहीति ॥ ५।२६।२५,२६ ॥
+
+अचिरेणेति । कुतः दुष्प्रस्थानः दुर्मार्गवर्तनं कर्तृ विपर्ययमाख्याति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राक्षसीरुद्दिश्याह अचिरेणेति । वो युष्माकं विपर्ययः शास्त्रविरुद्धः  
+दुष्प्रस्थानः दुर्मार्गो भाति अतः एनमुक्तं मनोरथमचिरेणैव कालेन  
+प्राप्स्यामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1372,6 +1787,23 @@ crowded with a group of vultures."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Such are the inauspicious portents (_yādṛśāni ... aśubhāni_) now seen in Laṅkā that within no long time she shall be stripped of her splendor (_bhaviṣyati hataprabhā_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निश्चित एवायमर्थ
+
+एतदुत्तरम्- चरणेनेति । मध्ये द्वौ श्लोकौ प्रक्षिप्तौ । सव्येन वामेन ।  
+१० ॥ अथ स्वापस्थैर्ये कारणानि संभावयति-ख्यात इति । प्रसिद्धः प्रशस्तगुणः । ईदृशोऽपि राघवो मद्भाग्यसंक्षयादेव मयि निरनुक्रोशो दयाहीनः । संपन्न इति शेषः । इति शङ्के ।  
+रक्षोऽनर्थवन्ममार्थोऽपि निश्चित एवेत्याह—अचिरेणेति । युष्माकमनर्थोऽपि निश्चित इति च राक्षसीः प्रत्याह—दुष्प्रस्थान इति । दुर्निमित्तप्रवृत्तिरयं विपर्ययः, एतद्विपरीतज्ञानमिति भाति ।
+
+तामेवाह—यादृशानीति । यादृशानि दृश्यन्ते । तैरेव हतप्रभा भविष्यतीति ज्ञायत इत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यादृशानीति । लङ्कायां यादृशानि अशुभानि कर्माणि दृश्यन्ते तैः अचिरेणैव  
+कालेन लङ्का हतप्रभा भविष्यति
 </details>
 </details>
 
@@ -1428,6 +1860,23 @@ all."
 
 Surely, when wicked Rāvaṇa, overlord of the rākṣasas, is slain (_hate pāpe rāvaṇe_), unassailable Laṅkā shall wither away (_śoṣam eṣyati durdharṣā_) like a widowed woman (_pramadā vidhavā yathā_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शोषम् । ऐश्वर्यादेरिति शेषः ।  
+मलानि पङ्कानि च यस्मिंस्तत्तिमिरम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दुष्प्रस्थानः दुर्मार्गः, दुराचार इति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नूनमिति । पापे रावणे हते सति विधवा पतिरहिता प्रमदा इव दुर्धर्षा ऽपि  
+लङ्का शोषं विनाशमेष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1483,6 +1932,36 @@ will become deprived of glory."
 
 Once rich in auspicious festivals (_puṇyotsavasamṛddhā ca_), the city of Laṅkā, together with her rākṣasas (_sarākṣasā_), shall become bereft of her lord (_naṣṭabhartrī_), like a woman who has lost her husband (_naṣṭabhartrī yathāṅganā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुण्योत्सवसमृद्धा च । अद्येति शेषः ।  
+अकर्दमं जलकर्दमेनापि रहितम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अशुभानि अशुभसूचकानि । हतप्रभेत्यत्र लङ्केत्यनुकर्षः । लङ्का अचिरेण कालेन हतप्रभा भविष्यतीत्यत्र याहशानि सूचकानि स्युः इह लङ्कायां ताहश्न्यशुभानि दृश्यन्त इत्यन्वयः ।  
+याहशानीति । याहशानि दृश्यन्ते तैरेव हतप्रभा भविष्यतीति ज्ञायत इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अशुभानि अशुभसूचकानि । हतप्रभेत्यत्र लङ्केत्यनुकर्षः । लङ्का अचिरेण कालेन  
+हतप्रभा भविष्यतीत्यत्र यादृशानि सूचकानि स्युः इह लङ्कायां  
+तादृशान्यशुभानि दृश्यन्त इत्यन्वयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यादृशानीति । यादृशानि दृश्यन्ते तैरेव हतप्रभा भविष्यतीति ज्ञायत इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह पुण्येति । नष्टभत्रीं अङ्गना इव लङ्का नष्टभर्त्री  
+भविष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1537,6 +2016,23 @@ will get drying up like a woman who lost husband."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Surely before long (_nacirād eva_) I shall hear in every house (_gṛhe gṛhe_) the wailing sound (_dhvanim_) of rākṣasa maidens weeping here, afflicted with grief (_duḥkhārtānām iha_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ध्वनिं रोदनशब्दम् । ऽदुःखार्तानामिवऽ इति पाठः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नूनमिति । दुर्धर्षेति लङ्काविशेषणम् ।  
+शोषम्, ऐश्वर्यादिरिति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नूनमिति । रुदतीनां राक्षसकन्यानां ध्वनिं गृहे गृहे श्रोष्याम्येव । इव  
+एवार्थे
 </details>
 </details>
 
@@ -1594,6 +2090,16 @@ become like a woman with lost husband."
 
 Plunged into darkness (_sāndhakārā_), her radiance extinguished (_hatadyotā_) and her foremost rākṣasa warriors slain (_hatarākṣasapuṃgavā_), the city of Laṅkā shall be burned down by Rāma&#x27;s arrows (_nirdagdhā rāmasāyakaiḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सान्धकारालक्ष्मीसहिता ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पुण्योत्सवेभ्यस्समुत्था निकृत्तपुण्योत्सवेत्यर्थः । सराक्षसी राक्षसीजनमात्रयुक्तेत्यर्थः । इयं लङ्कापुरी । नष्टभर्त्री सराक्षसी अर्थात् हतराक्षसा नष्टभर्त्री अङ्गना यथा अङ्गनेव पुण्योत्सवसमुत्था भविष्यति भविष्यन्तीत्यर्थः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1650,6 +2156,40 @@ tormented by grief."
 
 —if only that heroic Rāma of red-cornered eyes (_rāmo raktāntalocanaḥ_) knew that I was abiding in the dwelling of the rākṣasa (_rākṣasasya niveśane_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदि राक्षसस्य निवेशने वर्तमानां यां मां रामो जानीयात्तदा लङ्कापुरी रामसायकैर्निर्दग्धा भविष्यतीत्यन्वयः ।  
+वैहायसं खेचरत्वम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ध्वनिं रोदनशब्दम् । दुःखार्तानामिवेति
+
+भूरि रुदन्त्यः भविष्यन्तीत्यर्थः ।  
+यदीति । सः रामः मां रावणस्य निवेशने वर्तमानां जानीयाद् यदि तर्हि लङ्का रामसायकैर्विदग्धा भविष्यतीति पूर्वेण सम्बन्धः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शोषम्, ऐश्वर्यादेरिति शेषः ॥ ५।२६।२९,३० ॥
+
+ध्वनिं रोदनशब्दम् । दुःखार्तानामिवेति च पाठः ॥ ५।२६।३१,३२ ॥
+
+यदीति । सः रामः मां रावणस्य निवेशने वर्तमानां जानीयाद्यदि तर्हि लङ्का रामसायकैर्विदग्धा भविष्यतीति पूर्वेण सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । रक्तान्तलोचनो रामः राक्षसस्य निवेशने वर्तमानां मां यदि जानीयात्  
+तदा लङ्का रामसायकैर्दग्धा अत एव दग्धा राक्षसपुङ्गवा यस्याम् अत एव  
+हतद्योता अत एव सान्धकारा भविष्यति । श्लोकद्वयमेकान्वयि ॥ ५।२६।३०,३१  
+॥
+
+अनेनेति । अधमेन रावणेन यः समयः मद्विघाताय द्वादशमासरूपकालः निर्दिष्टः  
+तस्य कालः समाप्तिः अयं समीपस्थः सन्नागतः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1678,6 +2218,24 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The time of that respite (_samayo yas tu nirdiṣṭas tasya kālo &#x27;yam āgataḥ_) which was appointed for me by this cruel, base Rāvaṇa has now arrived.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु लङ्कानाशोऽपि मम जीवनं कथं स्यादिति चिन्तयति—अनेनेति । समयो द्वादशमासरूपः तस्य कालः । किंचिदधिकमासद्वयावशिष्टत्वादत्यासन्नकाल इत्यर्थः ।  
+एतदग्रे श्लोकद्वयं प्रक्षिप्तमिति कतकः । गीतवादित्रनिःस्वन इति बहुव्रीहिः । अयमपि विभीषणविषयो भाव्यर्थः स्पष्टमनुभूतः । पिबतां तैलादिपिबतां रक्षसां वासभूता लङ्का सागरे पतितेत्यन्वयः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+समयः द्वादशमासात्मकः सङ्केतः । तस्य कालः आगतः सन्निहितः, मासद्वयमात्रपरिशेषादिति भावः ।  
+तर्हि जितं त्वयेत्याशङ्कच सत्यम्, किन्तु ततः प्रागेव मामयं मारयिष्यतीत्याह-अनेनेत्यादिश्लोकत्रयेण । समयः "मासान् द्वादश भामिनि" इत्युक्तसमयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यदीति । रामः रावणस्य निवेशने मां वर्तमानाम् जानीयाद्यदि तदा लङ्का  
+निर्दग्धा भविष्यतीति पुर्वेण सम्बन्धः
 </details>
 </details>
 
@@ -1746,6 +2304,12 @@ with killed best ogres."
 
 And my death, ordained by that wicked one (_sa ca me vihito mṛtyur asmin duṣṭena vartate_), is now at hand among night-stalkers, evildoers who do not know what ought not to be done (_akāryaṃ ye na jānanti_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । दृष्टेन रावणेन यो मे मृत्युर्विहितः स मृत्युः ये नैर्ऋताः  
+अकार्यं न जानन्ति तेषां समीपे इति शेषः । अस्मिन् काले वर्तते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1784,6 +2348,27 @@ _________________
 
 From their unrighteousness a great calamity (_adharmāt tu mahotpāto bhaviṣyati hi sāmpratam_) shall surely arise now; for these flesh-eating rākṣasas (_rākṣasāḥ piśitāśanāḥ_) do not know dharma.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्मिन्काले दुष्टेन रावणेन स कालो मे मृत्युर्विहितः । वर्तत इत्यर्थः । ननु ततः परमपि स्त्रीत्वात्त्वां न हिंस्युस्तत्राह—अकार्यमिति । ये राक्षसा अकार्यमिदं कर्तव्यमिदमकर्तव्यमिति न जानन्ति ते नैरृताः पापकारिणः स्युः ।
+
+अपि च सांप्रतं संपादितात्परदारहरणलक्षणादधर्मात्त्वधर्मादेव योऽयं महोत्पातो वर्तते तेनैते सर्वथा न भविष्यन्ति । नञोऽत्रानुकर्ष इति कतकः । यदेवमतः—नैत इति । यतो न विजानन्ति न गणयन्ति ।  
+भस्मरूक्षायां भस्मना रूक्षायाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समयः द्वादशमासात्मकः सङ्केतः । तस्य कालः आगतः सन्निहितः  
+मासद्वयमात्रपरिशेषादिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अधर्मादिति । ये एते राक्षसाः धर्मं न विजानन्ति तेषाम् अधर्मात्  
+मद्वधोपायजनितपापात् महोत्पातः सकलराक्षसविनाशकारकः शकुनविशेषः सांप्रतं  
+शीघ्रमेव भविष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1811,6 +2396,31 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Assuredly the rākṣasa will prepare me for his morning meal (_dhruvaṃ māṃ prātarāśārthaṃ rākṣasaḥ kalpayiṣyati_)! What then shall I do (_sāhaṃ kathaṃ kariṣyāmi_) without that lord of pleasing aspect (_taṃ vinā priyadarśanam_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निवसनं न्यग्भूतम् । कुत्सितं वस्त्रमित्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पापकारिणः ये नैरृताः अधर्माद्धेतोः अकार्यं न जानन्ति, तैर्महोत्पातःभविष्यति ।  
+नन्तु, विभीषिकामात्रमेतत् कथमकार्यं करिष्यतीत्यत आह-अकार्यमिति । ये पापकारिणो नैरृताः अधर्माद्धेतोरकार्यं न जानन्ति, तैर्महोत्पातः महद्धरूपमहानर्थः साम्प्रतं भविष्यति हि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तर्हि जितं त्वयेत्याशङ्क्य सत्यम्, किन्तु ततः प्रागेव मामयं मारयिष्यतीत्याह अनेनेत्यादिश्लोकत्रयेण । समयः "मासान् द्वादश भामिनि" इत्युक्तसमयः
+
+ननु, विभीषिकामात्रमेतत् कथमकार्यं करिष्यतीत्यत आह अकार्यमिति । ये पापकारिणो नैर्ऋताः अधर्माद्धेतोरकार्यं न जानन्ति, तैर्महोत्पातः मद्वधरूपमहाननर्थः साम्प्रतं भविष्यति हि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ध्रुवमिति । राक्षसः प्रातराशार्थे प्रातःकालिकभोजनार्थे मां ध्रुवं  
+कल्पयिष्यति । अर्धं पृथक् सेति । सा प्राप्तराक्षसकर्तृकविघातसमये  
+राममपश्यन्ती अहं रामं विना कथं करिष्यामि । अर्धद्वयमेकान्वयि
 </details>
 </details>
 
@@ -1878,6 +2488,25 @@ there will be a great calamity. These meat eating ogres do not know virtue."
 
 Not beholding Rāma of red-cornered eyes (_raktāntanayanam apaśyantī_) and sorely afflicted with grief, may I swiftly behold the god Vaivasvata [Yama] (_kṣipraṃ vaivasvataṃ devaṃ paśyeyam_), bereft as I am of my husband (_patinā vinā_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एतदेव विवृणोति-नैत इति ।  
+तदेव विवृणोति-नैत इति ॥ ३६-३८ ॥ तदेवं महाबीरस्य मध्यनुरक्तस्य रामस्य ममानन्वेषणे कारणं मज्जीवनापरिज्ञानं वा स्वविपत्तिर्वा
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदेव विवृणोति नैत इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदीति । अद्य राक्षसकर्तृकविघातात्पूर्वमेव यदि कश्चित् पतिना पत्या  
+पतिनाविना विद्यमानायाः मे मह्यं विषं प्रदाता भवेत् विषादानादिना  
+विघातसमर्थो भवेदित्यर्थः, तदा वैवस्वतं विवस्वतो ध्येयं देवं नित्यप्रमोदं  
+राममहं पश्येयम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1923,6 +2552,26 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “That Rāma, elder brother of Bharata (_bharatapūrvajaḥ_), does not know that I am alive (_nājānāj jīvatīṃ mām_); for if those two knew (_jānantau tu_), they would not fail to make a thorough search over the earth (_na kuryātāṃ norvyāṃ hi parimārgaṇam_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदेवम्, अतोऽपगच्छत तत्क्लेशदानं त्यक्त्वान्यतोऽपसरत । राघवश्च सीतामाप्नोत्येव पश्यध्वम् । अनपगमे बाधकमाह-घातयेदिति । युष्मान्सीताक्लेशदात्रीः ।
+
+तदेवं वीरतरस्य रामस्य स्वानन्वेषणे कारणान्युत्प्रेक्षते—नाजानादिति । स रामो लक्ष्मणश्च प्रायेण मां जीवतीं जीवन्तीं नाजानात् । यदि जानीयातां तदा जानन्तौ तावुर्व्यां भूमौ परिमार्गणं न कुर्यातामिति न, किं तु कुर्यातामेव । अतो मृतेति मत्वा तूष्णीं तिष्ठत इति भावः ।  
+भ-
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदेवं महावीरस्य मय्यनुरक्तस्य रामस्य ममानन्वेषणे कारणं मज्जीवनापरिज्ञानं वा स्वविपत्तिर्वातात्त्विकवैराग्यं वा प्रवासदोषान्मयि प्रेमनाशो वा मामकगुणहीनता वा मद्भाग्यविपर्ययो वेति षट्कारणान्युत्प्रेक्षते नाजानादित्यादिश्लोकषट्केन
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । जीवतीं जीवन्तीं मां जानन्तौ तौ रामलक्ष्मणौ परिमार्गणमन्वेषणं न  
+कुर्यातां नो कुर्यातामेवेत्यर्थः, अतः मां जीवतीं लक्ष्मणपूर्वजः स रामः  
+नाजानात्
 </details>
 </details>
 
@@ -1996,6 +2645,27 @@ the god Yama."
 
 Surely out of grief for me alone (_nūnaṃ mamaiva śokena_), that heroic elder brother of Lakṣmaṇa (_sa vīro lakṣmaṇāgrajaḥ_) has departed hence to the world of the gods (_devalokam ito yātaḥ_), having abandoned his body on the earth!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं च देवलोकस्था धन्या इत्याह—धन्या इति । मम वीरमित्यन्वयः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यदीति । पतिनेति नाभावः आर्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यदीति । पतिनेति नाभावः आर्षः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नूनमिति । मम शोकेन देहम् ऐश्वर्यवृद्धिं महीतले त्यक्त्वा इतो महीतलात्  
+देवलोकं लक्ष्मणाग्रजो यातः नूनमित्याशङ्कायाम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2052,6 +2722,24 @@ it cannot be said that they will not do my search on earth."
 
 Blessed are the gods together with the gandharvas, the siddhas, and the supreme sages (_dhanyā devāḥ sagandharvāḥ siddhāś ca paramarṣayaḥ_), who now behold my heroic, lotus-eyed Rāma (_mama paśyanti ye vīraṃ rāmaṃ rājīvalocanam_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नाजानादिति । जीवतीं जीवन्तीम् । न न कुर्यातां कुर्यातमेव । तदाह वामनः-"संभाव्यनिषेध च पाठः ।
+
+इत्यन्वयः ॥ ३०-३२ ॥ यदीति । रामः रावणस्य निवेशने मां वर्तमानाम् जानीयाद्यदि तदा लङ्का निर्दग्धा भविष्यतीति पूर्वेण सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नाजानादिति । जीवतीं जीवन्तीम् । न न कुर्यातां कुर्यातामेव । तदाह वामनः  
+"संभाव्यनिषेधनिवर्तने द्वौ प्रतिषेधौ" इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धन्या इति । मम रामं ये पश्यन्ति ते देवादयो धन्याः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2106,6 +2794,19 @@ earth has gone to celestial world. This is certain."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Or else, that wise royal sage Rāma (_rāmasya rājarṣeḥ_), whose sole desire is dharma (_dharmakāmasya dhīmataḥ_) and who is the Supreme Self (_paramātmanaḥ_), has no need of me as a wife (_nahi tasyārtho ... mayā ... bhāryayā_)!
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथवा नहीत्यादि सार्धश्लोकमेकं वाक्यम् । धर्मकामस्य न तु कामपरस्य । परमात्मनः आत्मारामस्येत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु नित्यपरिपूर्णकामस्य रामस्य त्वया किं साध्यं यतस्त्वदर्थं यतेत इत्यत  
+आह अथेति । परमात्मनः धर्मकामस्य नित्यं धर्ममनस्कस्य रामस्य अथ भार्यया  
+माङ्गलिकस्त्रिया अर्थः प्रयोजनं नहि नास्त्येवेत्यर्थः, एतेन भार्या विना  
+धर्मसिद्धिर्न भवतीति ध्वनितम् । तथाच श्रुतिः"यत् कर्तव्यं तदनया सह" इति
 </details>
 </details>
 
@@ -2162,6 +2863,26 @@ with Gandharvas and great sages are fortunate."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Affection exists toward one who is seen (_dṛśyamāne bhavet prītiḥ_); there is no attachment for one who does not see (_sauhṛdaṃ nāsty adṛśyataḥ_). Yet only the ungrateful destroy [affection] (_nāśayanti kṛtaghnās tu_); Rāma will never destroy it (_na rāmo nāśayiṣyati_)!
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दृश्यमान इति । सौहृदं नास्त्यपश्यतः अदृश्यमाने प्रीतिर्न भवति । तस्माददृश्यायां मयि रामस्य किं प्रीतिर्नासीदित्यर्थः । एवमाशङ्कितं प्रति षेधति-नाशयन्तीति । कृतघ्नाः प्रथममुत्पन्नां प्रीतिं नाशयन्ति । न तु रामो नाशयिष्यति, मयि प्रीतिमिति शेषः ।  
+अथ रामगुणाभिज्ञतया प्रेमनाशपक्षस्तत्रासम्भावित इति स्वयमेवाह-दृश्यमान इति । केषाञ्चिद् दृश्यमाने, वस्तुनीति शेषः । सौहृदं यथा भवति तथा प्रीतिर्भवेत् । अपश्यतः अदृश्यमाने सति प्रीतिर्न भवेत् । कुतः? कृतघ्नाः नाशयन्ति, प्रीतिमिति शेषः । रामस्तु न नाशयतीति सम्बन्धः । यद्वा सौहृदं स्नेहम् अपश्यतः पुंसः दृश्यमानेऽपि, सुहृदीति शेषः । प्रीतिर्न भवेत् किमुत अदृश्यमाने, कुतः? कृतघ्नाः नाशयन्ति सौहृदमित्यनुकर्षः । कृतज्ञो रामस्तु न नाशयतीति सम्बन्धः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथ रामगुणाभिज्ञतया प्रेमनाशपक्षस्तत्रासम्भावित इति स्वयमेवाह दृश्यमान इति । केषाञ्चिद् दृश्यमाने, वस्तुनीति शेषः । सौहृदं यथा भवति तथा प्रीतिर्भवेत् । अपश्यतः अदृश्यमाने सति प्रीतिर्न भवेत् । कुतः ? कृतघ्नाः नाशयन्ति, प्रीतिमिति शेषः । रामस्तु न नाशयतीति सम्बन्धः । यद्वा सौहृदं स्नेहम् अपश्यतः पुंसः दृश्यमाने ऽपि, सुहृदीति शेषः । प्रीतिर्न भवेत् किमुत अदृश्यमाने, कुतः ? कृतघ्नाः नाशयन्ति सौहृदमित्यनुकर्षः । कृतज्ञो रामस्तु न नाशयतीति सम्बन्धः ॥ ५।२६।४३।४४ ॥
+
+अथास्यामवस्थायां स्वकर्तव्यमाह श्रेय इति । मर्तुं श्रेयः, मरणमेव श्रेय इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु बहुकालतस्त्वददर्शनात् रामस्य त्वय प्रीतिर्नास्तीत्यत आह-- दृश्यमान  
+इति । कृतघ्नाः अदृश्यतः अदृश्यमानस्य सौहृदं नाशयन्ति अतः दृश्यमाने एव  
+प्रीतिः कृतघ्नमैत्री भवेत् रामस्तु सौहृदं न नाशयिष्यति
 </details>
 </details>
 
@@ -2227,6 +2948,12 @@ there is no use with me, his wife."
 
 “Or are there some faults in me (_kiṃ vā mayy aguṇāḥ kecit_), or is it indeed the exhaustion of my good fortune (_kiṃ vā bhāgyakṣayo hi me_), that I, Sītā, a spirited lady (_bhāminī_), am bereft of Rāma, who is worthy of the choicest boons (_varārheṇa hīnā rāmeṇa_)?
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आशङ्कान्तरमाह किमिति । या सीता अहं रामेण हीना तस्यां मयि केचित् अगुणाः  
+दोषाः किं वा भाग्यक्षयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2282,6 +3009,26 @@ not see. Ungrateful ones destroy frindship. But Rama will not destroy friendship
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Better for me is dying than living (_śreyo me jīvitān martum_), bereft as I am of the great-souled Rāma (_vihīnāyā mahātmanā rāmāt_), of unblemished conduct (_akliṣṭacāritrāt_), heroic, the destroyer of foes (_śūrāc chatrunibarhaṇāt_)!
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+श्रेय इति । मर्तुमिति भावार्थे तुमुन्, मरणमित्यर्थः । महात्मनः  
+अथास्यामवस्थायां स्वकर्तव्यमाह-श्रेय
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दृश्यमान इति । सौहृदं नास्त्यपश्यतः अदृश्यमाने प्रीतिर्न भवति ।  
+तस्माददृश्यायां मयि रामस्य किं प्रीतिर्नासीदित्यर्थः । एवमाशङ्कितं  
+प्रतिषेधति नाशयन्तीति । कृतघ्नाः प्रथममुत्पन्नां प्रीतिं नाशयन्ति । नतु  
+सामो नाशयिष्यति, मयि प्रीतिमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+श्रेय इति । महात्मनः रामात् विहीनायाः मे जीवितात् मर्तुं प्रयतनमेव  
+श्रेयः
 </details>
 </details>
 
@@ -2339,6 +3086,17 @@ or has my fortune diminished."
 
 Or else those two brothers, best of men (_bhrātarau hi naraśreṣṭhau_), have laid aside their weapons in the forest (_nyastaśastrau tau vane_) and wander as forest-dwellers subsisting on roots and fruits (_mūlaphalāśanau ... vanagocarau_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथवेति । अथवा न्यस्तशस्त्रौ त्यक्तशस्त्रास्त्रौ सन्तौ भ्रातरौ  
+रामलक्ष्मणौ वनगोचरौ अभवतामिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2394,6 +3152,17 @@ great soul, more than living, death is good."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Or else those two heroic brothers Rāma and Lakṣmaṇa (_śūrau bhrātarau rāmalakṣmaṇau_) have been slain by treachery (_chadmanā ghātitau_) by the wicked-souled Rāvaṇa, lord of the rākṣasas (_rākṣasendreṇa rāvaṇena durātmanā_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+श्रेय इति । मर्तुमिति भावार्थे तुमुन्, मरणमित्यर्थः । महात्मनः  
+रामाद्विहीनायाः महात्मना रामेण हीनायाः । तृतीयार्थे प़ञ्चमी
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शङ्कान्तरमाह अथवेति । अथवा रावणेन छद्मना कापट्येन शूरौ घातितौ
 </details>
 </details>
 
@@ -2459,6 +3228,20 @@ of forest eating roots and fruits."
 
 “At such a time as this (_evaṃvidhe kāle_), I wish by all means to die (_martum icchāmi sarvataḥ_); yet death is not ordained for me (_na ca me vihito mṛtyuḥ_) even while this grief exceeds all bounds (_asmin duḥkhe &#x27;tivartati_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निवर्तने द्वौ प्रतिषेधौ" इति ॥ ३९-४१ ॥ अथवेति । धर्मकामस्य तस्य कामानपेक्षिण इत्यर्थः । मया भार्यया कोऽर्थः । परमात्मनः उत्कृष्टस्वभावस्य ।  
+तात्त्विकवैराग्यं वा प्रवासदोषान्मयि प्रेमनाशो वा मामकगुणहीनता वा मद्भाग्य विपर्ययो वेति षट्कारणान्युत्प्रेक्षते-नाजानादित्यादिश्लोकषट्केन ॥ ३९-४१ ॥ अथवा नहीत्यादि सार्धश्लोकमेकं वाक्यम् । धर्मकामस्य न तु कामपरस्य । परमात्मनः आत्मारामस्येत्यर्थः ।  
+अथवेति । न्यस्तशस्त्रौ संवृत्तौ किमिति संबन्धः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । सा रामवियुक्ता ऽहम् अकाले प्रक्षेपाभाववति अस्मिन् दुःखे अतिवर्तति  
+अत्यन्तं वर्तमाने सति सर्वतः सर्वथा मर्तुमिच्छामि परं तु मे मृत्युर्न  
+विहितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2512,6 +3295,30 @@ Ravana by deceit."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Blessed indeed are the great-souled sages (_dhanyāḥ khalu mahātmāno munayaḥ_), revered for truth (_satyasammatāḥ_), who have conquered their minds (_jitātmānaḥ_) and are supremely fortunate (_mahābhāgāḥ_), for whom neither the dear nor the undear exists (_yeṣāṃ na staḥ priyāpriye_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्याह—जितेति । भवेत् । लङ्केति शेषः ।  
+३२ ॥ राक्षसस्तस्मादयं रावणोऽपि मां ध्रुवं प्रातराशार्थं कल्पयिष्यति, साहं कथं करिष्यामि । प्राप्तविशसनकाला । तत्काल इति शेषः ।  
+३३ ॥ उक्तमेवाह—राममिति । कथं करिष्यामीति शेषः ।  
+३५ ॥ अथ वा मद्वियोगेन रामो देहं न्यस्तवानित्याह—नूनमिति ।  
+सर्वदा जीवन्मुक्तेनाङ्गीकार एव न कृतः स्यात्, तादृशे कृतेऽङ्गीकारे त्वेवंविधस्त्यागोऽनुचित इत्यतो दूरवासात्स्नेहनाशेनाप्रवृत्तिरित्याह—दृश्यमान इति । सौहृदं प्रीतिः । नास्त्यदृश्यतो ममादृश्यत्वान्मयि तन्नास्ति । नष्टमित्यर्थः । अयमपि पक्षोऽसंगतः । ईदृशगुणवता कृतप्रीतेर्नाशानायोगादित्याह---नाशयन्तीति । कृतघ्ना एव प्रपन्नजनस्नेहमसंनिकर्षान्नाशयन्ति, नैवं रामोऽकृतघ्नत्वात्स्वस्य प्रकृतित्वेन प्राकृतप्रपञ्चभोक्तृत्वेन च तस्याकृतघ्नतौचित्यं वनवासादौ सङ्गदानाच्च ।
+
+भाग्यक्षयनिश्चयस्य कर्तुमशक्यत्वात्पक्षान्तरमथवेति । शस्त्रग्रहणमूलत्वात्सर्वथानर्थस्य हिंसारहिते तपस्येव यावज्जीवं वर्तितव्यमिति धिया न्यस्तशस्त्रौ जातौ ।
+
+इदमप्यसंभावितं रक्षोभिः कृतवैरेण क्षत्रियेण तत्त्यागायोगादतः पक्षान्तरम्—अथवेति । छद्म वञ्चना । सा रक्षांसां प्रसिद्धैव ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रियाप्रिये इष्टानिष्टे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धन्या इति । येषां प्रियाप्रिये न स्तः ते सत्यसंमताः ब्रह्ममात्रनिष्ठाः  
+मुनयो धन्याः
 </details>
 </details>
 
@@ -2569,6 +3376,47 @@ death is not bestowed on me."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 From the dear no sorrow arises [for them], nor from the undear does greater [sorrow] arise (_priyān na sambhaved duḥkham apriyād adhikaṃ bhavet_); for they are disjoined from both (_tābhyāṃ hi te viyujyante_)—salutations to those great-souled ones (_namas teṣāṃ mahātmanām_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतिवर्तत्यतिशयेन वर्तमाने ।
+
+अथ तस्या दुःखनाशकारणं विवेकज्ञानमेवेत्याह-धन्या इति । सत्यं ब्रह्मसंमतमात्मत्वेन येषां ते । अनेन संसारतरणसामर्थ्यं दर्शितम्, अतएव जितात्मनो जितान्तःकरणाः, अतएव महात्मानः प्राप्तमहात्मैक्याः, अतएव महाभागाः पूर्वजन्मार्जितनिष्कामधर्मरूपमहाभाग्यवन्तः । मुनयो ध्यानशीलास्ते धन्याः । तत्र हेतुः--येषां कर्मजन्ये प्रियाप्रिये न स्तः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सादितौ हतौ ।
+
+वर्तति वर्तमाने ।
+
+महात्मानः महाधैर्याः । त्यक्तकिल्बिषाः त्यक्तपापाः । जितात्मानः जितान्तःकरणाः । महाभागाः महाभाग्याः ।
+
+प्रियान्न संभवेद्दुःखं किंतु सुखमेव भवेदित्यर्थः । प्रियात् अनुकूलवस्तुनः । अप्रियात् प्रतिकूलवस्तुनः । अधिकं भयम् अधिकं दुःखम् । ताभ्यां प्रियाप्रियाभ्याम् । नमस्तेषां त एव सर्वोत्तमा इत्यर्थः ।  
+प्रियादभिमताद्वस्तुनः दुःखं न सम्भवेत् किन्तु सुखं भवेत । अप्रियादनभिमताद् वस्तुनः । अधिकं भयं भवेत । ताभ्यां प्रियाप्रियरूपविषयजन्यसुखभयाभ्यामित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रियान्न संभवेद्दुःखं किंतु सुखमेव भवेदित्यर्थः । प्रियात्  
+अनुकूलवस्तुनः । अप्रियात् प्रतिकूलवस्तुनः । अधिकं भयम् अधिकं दुःखम् ।  
+ताभ्यां प्रियाप्रियाभ्याम् । नमस्तेषां त एव सर्वोत्तमा इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रियादभिमताद्वस्तुनः दुःखं न सम्भवेत् किन्तु सुखं भवेत् । अप्रियादनभिमताद्वस्तुनः । अधिकं भयं भवेत् ताभ्यां प्रियाप्रियरूपविषयजन्यसुखभयाभ्यामित्यर्थः ॥ ५।२६।५०,५१ ॥
+
+इति श्रीहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां षड्विंशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु प्रियाप्रियाभावेन किमित्यत आह-- प्रियादिति । प्रियात् अधिकं दुःखम्  
+अवश्यं भाविवियोगे सति क्लेशः न संभवेत् अप्रियात् अवश्यंभाविसंयोगे सत्यपि  
+न भवेत् । प्रियाप्रिययोरभावादिति शेषः, अतः ताभ्यां प्रियाप्रियाभ्यां ये  
+वियुज्यन्ते तेषां महात्मनां तेभ्यो महात्मभ्यो नमः
 </details>
 </details>
 
@@ -2635,6 +3483,34 @@ are indeed fortunate to whom there is no pleasure and displeasure."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Forsaken by my beloved Rāma himself, who knows the Self (_tyaktā priyeṇaiva rāmeṇa viditātmanā_), and fallen under the power of wicked Rāvaṇa (_pāpasya rāvaṇasya gatā vaśam_), I shall now abandon my life-breaths (_prāṇāṃs tyakṣyāmi_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रामेण त्यक्तानन्विष्य न मोचिता प्रियेणैव संतोषेणैव प्राणांस्त्यक्ष्यामि । रावणे त्यक्तायाः प्राणत्यागस्यैव परमप्रियत्वात् ।
+
+त्वज्जीवनाभावनिश्चयप्रमाणोपलम्भं विना कथं रामेण देहस्त्यक्त इत्यतः पक्षान्तरमाह—अथ वेति । धर्मकामस्य हि भार्यार्थः । अयं तु न तथा । तदेवाह—धीमत आत्मानात्मविवेकवतः, अतएव परमात्मनः परमात्मब्रह्मात्मना स्थितस्य जीवन्मुक्तस्य तस्य मया नार्थः । अनेन वैराग्यादप्रवृत्तिरिति सूचितम् ।  
+३९ ॥ अतः पक्षान्तरम्—किं वेति । मयि तदुपेक्षाहेतवः केचनागुणा दोषाः स्युः । अयमपि पक्षो न युक्तः । स्वापरिज्ञातस्वापचाराभावात् । तस्मात्प्राग्भवीयदुकर्मजो भाग्यक्षय एव हेतुरित्याह-किं वेति । अतोऽक्लिष्टचारित्रादिगुणाद्रामाद्याहं त्राणार्हा सीताख्या भामिनी, एतावत्पर्यन्तं सा हि यत इदानीं वराहेणोत्तमवस्तुयोग्थेन रामेण हीनास्मि, अतस्तस्या मम तेन महात्मना हीनाया भर्तुं श्रेयो मरणं ज्यायः ।  
+४५ ॥ प्रियाप्रियाभावं विवृणोति-प्रियादिति । येषां मुक्तानां प्रियाद्वियुज्यमानाद्दुःखं न संभवेत् । अप्रियात्संयुज्यमानादधिकं प्रियवियोगादप्यधिकं दुःखं न भवेत् । ऽअप्रियादधिकं भयम्ऽ इति पाठे संयुज्यमानादप्रियादधिकं महद्भयमपि न भवेदित्यर्थः । ताभ्यां प्रियवियोगजदुःखाप्रियसंयोगजदुःखभयान्यतराभ्यां ये वियुज्यन्ते तेषां महात्मनां मामिका नमस्क्रियास्तु । तेषां नमस्कारेण तत्तुल्यता ममापि स्यादित्याशयः ।  
+इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्डे षड्विंशः सर्गः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+साऽहमिति । साऽहं तद्विलक्षणा अहम्, केवलप्रियपरेत्यर्थः । प्रियेण त्यक्ता अप्रियं प्राप्ता, प्राणांस्त्यक्ष्यामीत्यर्थः ।
+
+रामादिहीनायाः महात्मना रामेण हीनायाः । तृतीयार्थे पञ्चमी ।  
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे शृङ्गारतिलकाव्याने सुन्दरकाण्डव्याख्याने षड्विंशः सर्गः ।  
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाव्याख्यायां सुन्दरकाण्डव्याख्यायां षड्विंशः सर्गः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । प्रियेण रामेण त्यक्ता अत एव रावणस्य वशं गता प्राप्ता ऽहं प्राणान्  
+त्यक्ष्यामि त्यक्तुमिच्छामि
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ सुन्दरकाण्डे षड्विंशः  
+सर्गः
 </details>
 </details>
 

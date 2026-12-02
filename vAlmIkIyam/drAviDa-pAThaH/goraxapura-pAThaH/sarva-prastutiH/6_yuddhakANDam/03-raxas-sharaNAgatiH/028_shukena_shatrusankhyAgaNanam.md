@@ -41,6 +41,12 @@ Hearing Sāraṇa's account, Śuka points out the remaining Kiṣkindhā monkey 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+There Sáran ceased: then S'uka broke 
+The silence and to Rávan spoke:
+</details>
+
 <details><summary>मूलम्</summary>
 
 सारणस्य वचः श्रुत्वा रावणं राक्षसाधिपम् ।  
@@ -76,6 +82,11 @@ Having heard Sāraṇa&#x27;s speech, Śuka then pointed out (_ādiśya_) all th
 
 Rāma Varmā (_Tilaka_) and Govindarāja (_Bhūṣaṇa_) note that Śuka now describes the remainder of the army left unmentioned by Sāraṇa (सारणानुक्तं कंचिच्छुको वक्तीत्याह), pointing them out with his finger (आदिश्य अङ्गुल्या निर्दिश्य) and addressing Rāvaṇa deferentially as राक्षसाधिपम् (सविनयोक्तिद्योतनाय). All three commentators gloss गाङ्गेयान् as growing on the Gaṅgā's banks (गङ्गातटरुहान्), न्यग्रोधान् as banyans (वटान्), and हैमवतान् as Himālayan (हिमवत्पर्वतोद्भवान्).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं सारणेनोक्तं श्रुत्वाशुकस्तेन कार्त्स्न्येनानुक्तेः स्वयं तत्सर्वं दर्शयत्यष्टाविंशे सर्गे-सारणस्येति ॥ शुकः सारणस्य वचः श्रुत्वा तेन कार्त्स्न्येनानुक्तेः स्वयं तत्सर्वं बलं आदिश्य अङ्गुल्या निर्दिश्य । रावणं । अथ कार्त्स्न्येन । अब्रवीत् । मङ्गलानन्तरारम्भप्रश्नकार्त्स्न्येष्वथो अथ इत्यमरः । सविनयोक्तिद्योतनाय राक्षसाधिपमित्युक्तम् ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -87,6 +98,18 @@ Rāma Varmā (_Tilaka_) and Govindarāja (_Bhūṣaṇa_) note that Śuka now de
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'O Monarch, yonder chiefs survey: 
+Like elephants in size are they,
+
+And tower like stately trees that grow 
+Where Gangá's nursing waters flow;
+
+Yea, tall as mountain pines that fling 
+Long shadows o'er the snow-crowned king.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -148,6 +171,18 @@ with the valour of the gods."
 
 **3:** —these, O king, are irresistible (_duṣprasahāḥ_), mighty, and capable of assuming any form at will (_kāmarūpiṇaḥ_); resembling Daityas and Dānavas, they possess the valor of the gods in battle (_yuddhe devaparākramāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गाङ्गेयान्गङ्गातटोत्पन्नान् । अनपत्येऽपि ढगार्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न्यग्रोधान् वटान् । गाङ्गेयान् गङ्गातटरुहान् । हैमवतान् हिमवत्पर्वतोद्भवान् ॥ २ ॥
+
+दैत्यदानवसंकाशाः दैत्यदानवतुल्यबलाः ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -159,6 +194,15 @@ with the valour of the gods."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They all in wild Kishkindhá dwell 
+And serve their lord Sugríva well.
+
+The Gods' and bright Gandharvas' seed, 
+They take each form that suits their need.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -239,6 +283,18 @@ musicians, are able to change their form at will and always stay in Kishkindha."
 
 Both _Tilaka_ and _Bhūṣaṇa_ remark that Śuka himself will define the numerical units शङ्कु and वृन्द at the close of this Sarga (शङ्कुवृन्दादिस्वरूपमुत्तरत्र स्वयमेव वक्ष्यति). Citing _Amarakośa_ (मन्त्री सहायः सचिवः), Govindarāja glosses सचिवाः as companions (सुग्रीवसहायाः) and explains that repeating कामरूपिणः in 5b after 3a avoids tautology by specifying that their shape-shifting power is innate from birth (उत्पत्तिकालत्वमुच्यत इति न पुनरुक्तिः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एषां कोटीति सुग्रीवसचिवसंख्या । सर्वबलसंख्यां तु सर्गान्ते वक्ष्यति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शङ्खबृन्दादिस्वरूपमुत्तरत्र स्वयमेव वक्ष्यति । वृन्दशतादिसंख्याः सन्तीति शेषः ॥ ४ ॥
+
+सुग्रीवसचिवाः सुग्रीवसहायाः । सहायः सचिवः इत्यमरः । देवगन्धर्वैः देषेभ्योगन्धर्वेभ्यश्चेत्यर्थः । उत्पन्नाः कामरूपिणइति कामरूपित्वेनोत्पन्ना इत्यर्थः । पूर्वं कामरूपित्वमुक्तं तस्येदानीमौत्पत्तिकत्वमुच्यत इति न पुनरुक्तिः ॥ ५ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -258,6 +314,18 @@ Both _Tilaka_ and _Bhūṣaṇa_ remark that Śuka himself will define the numer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now farther look, O Monarch, where 
+Those chieftains stand, a glorious pair,
+
+Conspicuous for their godlike frames; 
+Dwivid and Mainda are their names.
+
+Their lips the drink of heaven have known, 
+And Brahmá claims them for his own.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -337,6 +405,18 @@ _____________
 
 Explaining why Mainda and Dvivida are peerless in battle, Govindarāja (_Bhūṣaṇa_) and Śivasahāya (_Śiromaṇi_) note that by Brahmā's leave both drank divine ambrosia (समनुज्ञातौ सन्तौ अमृतप्राशिनावित्यर्थः). Rāma Varmā (_Tilaka_) cites Śākalya's rule (लोपः शाकल्यस्य) for the hiatus in समनुज्ञाता अमृतप्राशिनौ, while _Śiromaṇi_ glosses यथा as `just as she stands' (यथावत्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यौ ताविति मैन्दद्विविदविषयम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुमारौ युवानौ । देवेति रावणंप्रति संबुद्धिः । रूपिणौ प्रशस्तरूपौ । प्रशंसायां मत्वर्थीय इनिप्रत्ययः । यौ पश्यसि तौ मैन्दश्च द्विविदश्चेत्युच्येते इत्यर्थः ॥ ६ ॥
+
+युधि ताभ्यां समो नास्तीत्यत्र हेतुं दर्शयति- ब्रह्मणेति ॥ समनुज्ञातौ सन्तौ अमृतप्राशिनावित्यर्थः ॥ ७-८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -350,6 +430,18 @@ Explaining why Mainda and Dvivida are peerless in battle, Govindarāja (_Bhūṣ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+That chieftain whom thine eyes behold 
+Refulgent like a hill of gold,
+
+Before whose wrathful might the sea 
+Roused from his rest would turn and flee,
+
+The peerless Vánar, he who came 
+To Lanká for the Maithil dame,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -440,6 +532,22 @@ _____________
 
 Govindarāja reconciles केसरिणः पुत्रः with वातात्मजः by explaining that Hanumān is Kesarī's _kṣetraja_ son sired by Vāyu (तस्य क्षेत्रजः पुत्रः). He explains बलरूप via the praise-suffix _rūpap_ (`wondrous strength', प्रशस्तबलसमन्वितः प्रशंसायां रूपप् प्रत्ययः) and glosses सततगः as the Wind (वायुः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हनूमन्तं वर्णयति—यं त्विति । प्रभिन्नं मत्तम् ।
+
+एष लङ्कायां वैदेह्यास्तव चाभिगन्तान्वेषी । समीपमागतश्चेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हनुमन्तं वर्णयति—यं त्वित्यादिना ॥ प्रभिन्नं मत्तं । प्रभिन्नो गर्जितो मत्तः इत्यमरः ॥ ९ ॥
+
+अभिगन्तेति । वैदेहीपक्षे अभिगमनं अन्वेषणं । रावणपक्षे दर्शनम् ॥ १० ॥
+
+ज्येष्ठ इति । अत्र एष इत्यध्याहार्यं । केसरिणः पुत्रः तस्य क्षेत्रजः पुत्रः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -449,6 +557,12 @@ Govindarāja reconciles केसरिणः पुत्रः with वात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Wind-God's son Hamúmán; thou 
+Hast seen him once, behold him now.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -491,6 +605,11 @@ strength and form always moving like the wind-god, having an uninterrupted mobil
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Able to assume any form at will (_kāmarūpaḥ_), this best of monkeys is endowed with strength and comeliness (_balarūpasamanvitaḥ_), and is of irresistible course (_anivāryagatiḥ_) like the ever-moving lord, the Wind (_satatagaḥ prabhuḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बलरूपसमन्वितः प्रशस्तबलसमन्वितः । प्रशंसायां रूपपू प्रत्ययः । यथा सततगः । सततग इव । सततगः वायुः ॥ १२ ॥
 </details>
 </details>
 
@@ -575,6 +694,18 @@ intoxicated as he was with his own strength."
 
 Explaining the child Hanumān's resolve (आदित्यमाहरिष्यामि), Rāma Varmā (_Tilaka_) and Śivasahāya (_Śiromaṇi_) note that because terrestrial fruits could not appease his hunger (फलादिभिर्न निवर्तिष्यते), he mistook the rising sun for a fruit and thought his hunger would not return once he seized it (मे क्षुत् न प्रतियास्यति). Falling upon the Sunrise Mountain (भास्करोदयने गिरौ), one jaw was slightly chipped on a rock, earning the firm-jawed hero the name हनूमान्.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतियास्यति । भूलोकवर्तिफलैरिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बालः बाल्यावस्थः । किलेत्यैतिह्ये । पिपासितः स्तन्यापेक्षः । क्षुधित इति यावत् । त्रियोजनसहस्रं त्रियोजनसहस्रपरिमाणं । द्विगोर्नित्यं इति प्रमाणप्रत्ययस्य लुक् । हनुमत्पितुः केसरिणः कनकाचलवासित्वात्तस्य चात्युन्नतत्वादादित्यस्य तच्छिखरस्य च मध्यमाद्वा त्रिसहस्रयोजनपरिमित इत्युक्तं । अतएव अवतीर्येत्युक्तं नतूत्पत्येति । यद्वा आदित्यस्य भूमेरुपरि लक्षयोजनान्तरत्वात् त्रियोजनसहस्रमित्येतदनेकसहस्रोपलक्षणम् ॥ १३ ॥
+
+आहरिष्यामि भक्षयिष्यामि इति संचिन्त्य मनसा पुरैष बलदर्पितः इत्यनन्तरं त्रियोजनसहस्रमित्यर्धं योज्यम् ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -646,6 +777,16 @@ spoke the following words to Ravana the Lord of Demons.
 
 Without even reaching that god (_anāsādyaiva devam_), who is most unassailable (_anādhṛṣyatamam_) even by gods, sages, and Rākṣasas, he fell upon the mountain where the sun rises (_bhāskarodayane girau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनासाद्य । भास्करमिति शेषः । भास्करोदयने इति बहुव्रीहिः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+देवं सूर्य । भास्कर उदयतेऽस्मिन्निति भास्करोदयनः तस्मिन्गिरौ । हनुः तालुप्रदेशः । अनासाद्येत्यत्र तत्तेजसेत्युपस्कार्यं । तेजसा तस्य निर्धूत इति किष्किन्धाकाण्डोक्तेः । यद्यप्युत्तरकाण्डे इन्द्रवज्रेण पतनमुक्तं । तथापि तदपि हेत्वन्तरमिति ज्ञेयम् ॥ १५- १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -711,6 +852,12 @@ As this monkey fell upon a rocky slab (_śilātale_), one jaw of his (_hanur ek�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Still nearer let thy glance be bent, 
+And mark that prince preëminent
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -788,6 +935,22 @@ whom this fire was lighted and is still blazing up Lanka."
 
 Śuka affirms that he knows Hanumān's immeasurable might through authoritative tradition (आगमयोगेन) and reminds Rāvaṇa that the conflagration (धूमकेतुः, fire) kindled by Hanumān in Laṅkā still blazes before his eyes today (जाज्वल्यते).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आगमयोगेन सह हनूमन्नाम-
+
+४८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे सप्तविंशः सर्गः ।  
+२७ ॥ सारणोक्तं किंचिच्छुको वक्तीत्याह—सारणस्येति । तत्सर्वं बलमादिश्य तूष्णीं स्थितवतः सारणस्य वचः श्रुत्वा स्थितं रावणं शुकोऽब्रवीत् ।  
+६ ॥ समनुज्ञाता इत्यत्र ‘लोपः शाकल्यस्यऽ इति लोपः । समनुज्ञातावित्यर्थः ।  
+१० ॥ सततगो वायुः ।  
+धूमकेतुरग्निर्यैन जाज्वल्यते प्रज्वलितः कृतः त्वत्तेजोरुद्धोऽपि यत्पुच्छं प्राप्य प्रज्वलितः, लङ्कायां निहितो निक्षिप्तश्च ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कथमियं कथा त्वया विदितेत्यत्राह – सत्यमिति ॥ आगमः आप्तवाक्यं तदेव योग उपायः तेन । यद्वा आप्तवाक्यश्रवणेन मम मया रूपं वपुः भाषितुं न शक्यं । कामरूपदर्शनादितिभावः ॥ १७-१८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -797,6 +960,15 @@ whom this fire was lighted and is still blazing up Lanka."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Mid chieftains for his strength and size 
+And splendour of his lotus eyes.
+
+Far through the worlds his virtues shine, 
+The glory of Ikshváku's line.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -827,6 +999,11 @@ And he who stands next to him (_yaś caiṣo &#x27;nantaraḥ_), a dark-complexi
 
 Turning from Hanumān to the warrior standing immediately beside him (अनन्तरः), Śuka introduces Rāma as dark-complexioned (श्यामः), lotus-eyed (पद्मनिभेक्षणः), and the supreme chariot-warrior (अतिरथः) of the Ikṣvāku line.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ रामं वर्णयति – यश्चैष इत्यादिना ॥ अनन्तरः अन्तरं अवकाशः तद्रहितः । स्कन्धारूढत्वेन पूर्वोक्तहनुमतोत्यन्तसन्निहितइत्यर्थः । शूरः हनुमदारूढत्वेन प्रकटितशौर्यः । श्यामः कनकमयशिखरारूढ कालाम्बुदकमनीयविग्रहः । पद्मनिभेक्षणः दिव्यवि- ग्रहमहातटाकस्थविकसितकमललोभनीयविलोचनः । अनरण्यादिवयं न मन्तव्यः । किंत्विक्ष्वाकूणां मध्ये अतिरथः अतिशयितरथः । अपराजितरथइत्यर्थः । अत्र न वयमेव प्रमाणं । लोके विख्यातपौरुषः खरवधादिना ख्यातं भवद्वैरिवालिवधेन विशेषेण ख्यातं पौरुषं यस्य तथोक्तः ॥ १९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -844,6 +1021,15 @@ Turning from Hanumān to the warrior standing immediately beside him (अनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The path of truth he never leaves, 
+And still through all to duty cleaves.
+
+Deep in the Vedas, skilled to wield 
+The mystic shafts to him revealed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -877,6 +1063,11 @@ _________________
 
 Completing the portrait of Rāma, Śuka emphasizes both his absolute fidelity to _dharma_ (यस्मिन् न चलते धर्मो यो धर्मं नातिवर्तते) and his mastery of the _brahmāstra_ and the Vedas (ब्राह्ममस्त्रं वेदांश्च वेद). Pairing Rāma's cosmic martial power to cleave the sky and rend the earth with Rāvaṇa's abduction of Sītā from Janasthāna (जनस्थानात् सीता चापि हृता त्वया), Śuka warns that this very Rāma now marches upon Rāvaṇa.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं पौरुषं धर्मोप्यस्यैव स्वमित्याह – यस्मिन्निति ॥ यस्मिन्धर्मो न चलति जाबालिप्रभृतिभिराकुलितोप्यप्रकम्पितः यो धर्मं नातिवर्तते भरतसीतादिभिः कृतेपि प्रतिबन्धे पितृवचनमुनिप्रतिज्ञाधर्मं नातिवर्तते । खरयुद्धेऽपसर्पण बाणपातावकाशलाभार्थं । छद्मना वालिवधस्त्वन्यथानुपपत्त्यावश्यमाश्रितविषयप्रतिज्ञाया निर्वोढव्यतया च । न केवलं पौरुषधर्मो अस्रबलं चास्यैवेत्याह –य इति । ब्राह्ममस्त्रं ब्रह्मास्त्रमन्त्रं । वेदांश्च वेद जानाति । ब्रह्मास्त्रमन्त्रस्य वेदान्तर्गतत्वेपि प्राधान्यात्पृथगुक्तिः । वेदविदां वेदार्थविदां वरः उपदेष्टृभ्यो वसिष्ठादिभ्योप्युत्कृष्टः ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -886,6 +1077,15 @@ Completing the portrait of Rāma, Śuka emphasizes both his absolute fidelity to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whose flaming darts to heaven ascend, 
+And through the earth a passage rend:
+
+In might like him who rules the sky; 
+Like Yama, when his wrath grows high:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -907,6 +1107,18 @@ Completing the portrait of Rāma, Śuka emphasizes both his absolute fidelity to
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —who could cleave the sky with his arrows (_bhindyād gaganaṃ bāṇaiḥ_) or rend the earth asunder (_medinīṃ vāpi dārayet_), whose wrath is like Death&#x27;s (_mṛtyor iva krodhaḥ_) and whose valor is like Śakra&#x27;s (_śakrasyeva parākramaḥ_),—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रामं वर्णयति—यस्यैष इति । यस्य दर्शितस्य हनूमतोऽनन्तरः समीपवर्ती ।
+
+गगनं बाणैर्भिन्द्यात् । सर्वदुष्करमपि तस्य सुकरमिति तात्पर्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तं पौरुषमेव प्रपञ्चयति — यो भिन्द्यादित्यादि । गगनं गगस्थविमानादि । आदिशब्देन पातालादिकमुच्यते ॥ २१ ॥
 </details>
 </details>
 
@@ -978,6 +1190,11 @@ Rama who has come to wage war on you, O king!"
 
 —and whose wife Sītā was abducted by you from Janasthāna (_janasthānāt sītā hṛtā tvayā_)—he is this Rāma, O king, advancing to fight against you (_tvāṃ yoddhuṃ samabhivartate_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संप्रति कोपोद्भवे मूलमाह – यस्य भार्येति ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -989,6 +1206,23 @@ Rama who has come to wage war on you, O king!"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whose queen, the darling of his soul. Thy magic art deceived and stole:
+
+There royal Ráma stands and longs 
+For battle to avenge his wrongs.
+
+Near on his right a prince, in hue 
+Like pure gold freshly burnished, view:
+
+Broad is his chest, his eye is red, 
+His black hair curls about his head:
+
+'Tis Lakshman, faithful friend, who shares 
+His brother's joys, his brother's cares.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1052,6 +1286,13 @@ among the wielders of all weapons."
 
 Introducing Lakṣmaṇa at Rāma's right side (दक्षिणे पार्श्वे), Śuka contrasts Rāma's dark hue with Lakṣmaṇa's luster of pure Jāmbūnada gold (शुद्धजाम्बूनदप्रभः), broad chest, copper-red eyes, and dark curling hair (नीलकुञ्चितमूर्धजः), highlighting his twin mastery of statecraft and battle (नये युद्धे च कुशलः).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ लक्ष्मणं वर्णयति- यस्यैष इत्यादिना ॥ दक्षिणे रामस्येति शेषः । शुद्धजाम्बूनदप्रभः स्वर्णवर्णः । ताम्राक्षः त्वद्विषयकोपेनेति भावः ॥ २३ ॥
+
+सर्वेति । शास्त्रशब्दो नीतिशास्त्रव्यतिरिक्तपरः २४
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1112,6 +1353,11 @@ Unforgiving (_amarṣī_), invincible (_durjayaḥ_), a conqueror (_jetā_), val
 **24.**
 
 The acumulatio of martial epithets—अमर्षी दुर्जयो जेता विक्रान्तश्च जयी बली—culminates in the celebrated metaphor of Lakṣmaṇa as Rāma's right arm (रामस्य दक्षिणो बाहुः) and his very life-breath moving outside his body (प्राणो बहिश्चरः).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्राणो बहिश्चर इत्यनेन प्राणसंरक्षकत्वमुच्यते ॥ २५–२६ ॥
 </details>
 </details>
 
@@ -1193,6 +1439,21 @@ Concluding Lakṣmaṇa's description in 25, Śivasahāya (_Śiromaṇi_) notes 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+By Ráma's side he loves to stand 
+And serve him as his better hand,
+
+For whose dear sake without a sigh 
+The warrior youth would gladly die
+
+On Ráma's left Vibhíshan view, 
+With giants for his retinue:
+
+King-making drops have dewed his head, 
+Appointed monarch in thy stead.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यस्तु सव्यमसौ पक्षं रामस्याश्रित्य तिष्ठति ।  
@@ -1265,6 +1526,22 @@ kings, is enraged really with you and is to attack us in the battle."
 
 All three commentators identify श्रीमता राजराजेन as Rāma (रामेणाभिषेचितः). Govindarāja explains that Rāma is called श्रीमान् because, having all desires fulfilled, he does not covet Laṅkā's throne (अवाप्तसमस्तकामत्वेन लङ्काराज्यानभिलाषिणा), and राजराजः (`King of kings') because his imperial status requires installing kings like Vibhīṣaṇa (विभीषणादिराजत्वानिर्वहणे स्वस्य राजराजत्वं न निर्वहेदिति मन्वानेन).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यस्य प्राग्वर्णितस्य रामस्य सव्यं पक्षमाश्रित्य तिष्ठतीत्यन्वयः । रक्षोगणेन परिक्षिप्तो व्याप्तः । गणशब्देन चत्वार एव ।
+
+राजराजेन रामेणाभिषेचित इत्यन्वयः । एषोऽसौ त्वां प्रतियुद्धायाभिवर्तते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पक्षं पार्श्वं । रक्षोगणेति । चतुर्णामेव रक्षसां गणतुल्यविक्रमत्वात्तथोक्तं । राजा त्वद्राज्यस्येतिशेषः । अत्र हीति गायत्र्याः षोडशाक्षरम् ॥ २७ ॥
+
+राजवं कुत इत्यत्राह – श्रीमतेति ॥ श्रीमता अवाप्तसमस्तकामत्वेनलङ्काराज्यान -भिलाषिणेत्यर्थः । राजराजेन विभीषणादिराजत्वानिर्वाहे स्वस्य राजराजत्वं न निर्वहेदिति मन्वानेन । लङ्कायां निमित्ते । लङ्कायां राजेतिवान्वयः ॥ २८ ॥
+
+अथ सुग्रीवं वर्णयति—मध्ये रामविभीषणयोर्मध्ये । अचलं निचलम् ॥ २९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1274,6 +1551,21 @@ All three commentators identify श्रीमता राजराजेन a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Behold that chieftain sternly still, 
+High towering like a rooted hill,
+
+Supreme in power and pride of place, 
+The monarch of the Vánar race.
+
+Raised high above his woodland kind, 
+In might and glory, frame and mind,
+
+His head above his host he shows 
+Conspicuous as the Lord of Snows.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1303,6 +1595,11 @@ And he whom you see standing in the center like an immovable mountain (_madhye g
 **28–30.**
 
 Introducing Sugrīva (अथ सुग्रीवं वर्णयति), Govindarāja glosses मध्ये as standing between Rāma and Vibhīṣaṇa (रामविभीषणयोर्मध्ये) and distinguishes innate discernment (बुद्ध्या) from scriptural learning (ज्ञानेन शास्त्रजन्यज्ञानेन).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुग्रीववर्णनम्—यं त्विति ।
 </details>
 </details>
 
@@ -1335,6 +1632,16 @@ Introducing Sugrīva (अथ सुग्रीवं वर्णयति), Go
 
 —who by his splendor, renown, intelligence, strength, and noble lineage (_abhijanena ca_) outshines all monkeys (_kapīn atibabhrāja_) as Mount Himavān outshines all mountains,—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतिबभ्राज । अतिक्रम्यातिशयेन बभ्राजेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बुद्ध्या ऊहापोहरूपज्ञानेन । ज्ञानेन शास्त्रजन्यज्ञानेन । अभिजनेन कुलेन । अतिबभ्राज अतिशय्य बभ्राज ॥ ३० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1344,6 +1651,15 @@ Introducing Sugrīva (अथ सुग्रीवं वर्णयति), Go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His home is far from hostile eyes 
+Where deep in woods Kishkindhá lies.
+
+A glistering chain which flowers bedeck 
+With burnished gold adorns his neck.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1366,6 +1682,11 @@ Introducing Sugrīva (अथ सुग्रीवं वर्णयति), Go
 
 —and who, together with his principal troop-commanders (_pradhānaiḥ saha yūthapaiḥ_), inhabits the cavern-citadel of Kiṣkindhā (_kiṣkindhāṃ guhāṃ samadhyāste_), thick with impenetrable trees (_sagahanadrumām_), impregnable (_durgām_), and situated in a mountain fastness (_parvatadurgamyām_),—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गहनं वनं । दुर्गां । प्राकारादिना दुर्गमां । पर्वतदुर्गस्थां पर्वतरूपदुर्गे स्थिताम् ॥ ३१ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1383,6 +1704,12 @@ Introducing Sugrīva (अथ सुग्रीवं वर्णयति), Go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Queen Fortune, loved by Gods and kings, 
+To him her chosen favourite clings.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1413,6 +1740,16 @@ Introducing Sugrīva (अथ सुग्रीवं वर्णयति), Go
 
 Both Rāma Varmā (_Tilaka_) and Govindarāja (_Bhūṣaṇa_) gloss पुष्करम् as lotus (शतपुष्करा शतपद्मा). Govindarāja identifies the लक्ष्मीः abiding in the golden garland as Martial Fortune (वीरलक्ष्मीः): tradition holds that Vālin never suffered defeat while wearing it, which is why Rāma slew Vālin from cover rather than face to face (तद्धारणादेव हि रामस्तदनभिमुख एव वालिनं हतवान्). Śivasahāya (_Śiromaṇi_) construes हत्वा as causative (घातयित्वा, `having caused Vālin to be slain by Rāma') or directly with the agent रामेण.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुष्करं पद्मम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शतपुष्करा शतपद्मा । कान्ता काम्यमाना । लक्ष्मीः वीरलक्ष्मीः । तद्धारणे कदाचिदपि पराजयो न भवतीति सदा वाली तां वहति स्मेति प्रसिद्धिः । तद्धारणादेव हि रामस्तदनभिमुख एव वालिनं हतवान् ॥ ३२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1422,6 +1759,15 @@ Both Rāma Varmā (_Tilaka_) and Govindarāja (_Bhūṣaṇa_) gloss पुष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+That chain he owes to Ráma's grace, 
+And Tárá and his kingly place.
+
+In him the great Sugríva know, 
+Whom Ráma rescued from his foe.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1482,6 +1828,11 @@ having killed Vali (Sugreeva's brother)."
 
 —having slain Vālin, Rāma bestowed upon this Sugrīva (_sugrīvo rāmeṇa pratipāditaḥ_) this garland, Tārā, and the everlasting sovereignty of the monkeys (_kapirājyaṃ ca śāśvatam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रतिपादितः प्रापितः ॥ ३३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1515,6 +1866,11 @@ A hundred hundred-thousands (_śataṃ śatasahasrāṇām_) the wise declare to
 **33–34.**
 
 Turning to the enumeration of the entire Vānara host (अथ सर्वबलसंख्यां दर्शयितुं संख्यास्वरूपं निरूपयति), Govindarāja notes that because numbers up to a hundred thousand (लक्ष) are familiar, Śuka defines the higher powers (शतपर्यन्तसंख्यायाः सुगमत्वात्तदूर्ध्वसंख्या अत्र संकीर्त्यन्ते): 100 _lakṣas_ = 1 _koṭi_ ((10^7)); (10^5) _koṭis_ = 1 _śaṅku_ ((10^12)); (10^5) _śaṅkus_ = 1 _mahāśaṅku_ ((10^17)); and (10^5) _mahāśaṅkus_ = 1 _vṛnda_ ((10^22)).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तानुक्तसकलवानरसंख्यां वक्तुं प्रथमतः संख्यामेव दर्शयति – शतमित्यादिना ॥ शतपर्यन्तसंख्यायाः स्फुटत्वात्तदूर्ध्वसंख्या अत्र संकीर्त्यन्ते । शतसहस्राणां लक्षाणां शतं कोटिरित्याहुः ॥ ३४ – ३९ ॥
 </details>
 </details>
 
@@ -1800,6 +2156,23 @@ one Mahaugha."
 
 Śivasahāya (_Śiromaṇi_) construes महाबलवृतः either as surrounded by a mighty army or as accepted in alliance by the mighty Rāma (महाबलेन रामेण वृतः स्वीयत्वेन स्वीकृतः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ बलसंख्यामाह—एवं कोटीति ।
+
+निमित्तभूतपूर्ववृत्तान्तेन सहेत्यर्थः ।  
+३२ ॥ अथ सर्वबलसंख्यां दर्शयितुं संख्यास्वरूपं निदर्शयति—शतमिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं कोटिसहस्रेणेत्याद्यवान्तरसंख्याभेदकीर्तनंअवान्तरसेनापति -भेदात् ॥ ४०-४१ ॥
+
+समुद्रसदृशेन सागरसदृशेन ॥ ४२ ॥
+
+सचिवैः राक्षसैरुपलक्षितेन विभीषणेन परिवारितः सुग्रीवः त्वामभि त्वांप्रति । युद्धार्थं वर्तते ॥ ४३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1887,6 +2260,16 @@ Having surveyed this army (_imāṃ vāhinīṃ samīkṣya_) that has drawn nea
 **42.**
 
 Rāma Varmā (_Tilaka_) glosses प्रज्वलितग्रहोपमाम् as resembling the flames of a blazing planet (प्रज्वलितग्रहज्वालोपमाम्), and Govindarāja glosses it as a fierce malign planet (क्रूरग्रहोपमाम्), discerning a covert warning (ध्वन्यते) that without peace Rāvaṇa faces certain defeat (परैः पराजय एव स्यात्).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रज्वलितग्रहो-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ज्वलितग्रहोपमां क्रूरग्रहोपमां । यथा ते जयो न स्यात् प्रत्युत परैः पराजय एव स्वात् तथा यत्नः क्रियतामिति ध्वन्यते ॥ ४४ ॥
 </details>
 </details>
 

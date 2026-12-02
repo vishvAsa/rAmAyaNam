@@ -42,6 +42,15 @@ Appeased by Tārā's gentle counsel, Lakṣmaṇa relents, whereupon Sugrīva ca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+She ceased: and Lakshman gave assent, 
+Won by her gentle argument.
+
+So Tárá's pleading, just and mild, 
+His softening heart had reconciled.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इत्युक्तस्तारया वाक्यं प्रश्रितं धर्मसंहितम् ।  
@@ -85,6 +94,17 @@ Saumitri gave assent to her perspective as he is soft by his nature. [4-36-1]
 
 Addressed thus by Tārā with a humble speech endowed with righteousness (_dharmasaṃhitam_), the gentle-natured son of Sumitrā accepted those words of hers.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्मिंस्तारानुनयवाक्ये ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ताराप्रार्थनानन्तरकालिकवृत्तान्तमाह-- इतीत्यादिभिः । तारया इति  
+वाक्यमुक्तः सौमित्रिः तद्वचः तारावचनं जग्राह कोपं त्यक्तवानित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -94,6 +114,15 @@ Addressed thus by Tārā with a humble speech endowed with righteousness (_dharm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His altered mood Sugríva saw, 
+And cast aside the fear and awe
+
+Like raiment heavy with the rain 
+Which on his troubled soul had lain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -146,6 +175,24 @@ water on squeezing it. But here there is no squeezing.
 
 When that speech was accepted, the lord of the monkey hosts (_harigaṇeśvaraḥ_) cast off his immense terror arising from Lakṣmaṇa, just as one discards a drenched garment (_vastraṃ klinnam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तस्मिन्निति । सुमहत्त्रासमिति "आन्महतः०" इत्याकाराभाव आर्षः । क्लिन्नम् तवेति । हरिवरवनिताः तवेदं मुखं निरीक्ष्य प्रथमभयस्य शाङ्किताः वालिवधजनितभयशाङ्किताः सत्यः रोषाद्वेतोः क्षतजसमे नयने निरीक्षमाणाः शान्तिं न यान्ति हि न यान्त्येव । प्रथमभयस्येति कर्मणि षष्ठी ।  
+तस्मिन्निति । स्नानानन्तरं क्लिन्नमार्द्रं वस्त्रमिव ।  
+सुमहात्रासम् अतिमहाभयम् । सुमहत्त्रासमितिपाठे–सुमहदिति व्यस्तं सद्वत्रपदेनान्वेति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्मिन्निति । स्नानानन्तरं क्लिन्नमार्द्रं वस्त्रमिव
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्मिन्निति । तस्मिन् लक्ष्मणे वाक्ये प्रतिगृहीते सति हरिगणेश्वरः  
+सुग्रीवः लक्ष्मणात् प्रकुपितलक्ष्मणावलोकनात् जातं सुमहस्त्रासमत्यजत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -155,6 +202,15 @@ When that speech was accepted, the lord of the monkey hosts (_harigaṇeśvara�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then quickly to the ground he threw 
+His flowery garland, bright of hue,
+
+Which round his royal neck he wore, 
+And, sobered, was himself once more.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -199,6 +255,41 @@ became sober as though the insobriety is ripped from his mind. [4-36-3]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Sugrīva, lord of the Vānaras, tore away the wondrous, richly virtue-endowed [and intoxicating] great garland (_mālyam_) resting around his neck and became free from intoxication (_vimadaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+माल्यं मालाम् । बहुगुणं बहुविधकाममदकरम्, अत एव तच्छेदफलं विमदश्चासीदिति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तैरागन्तव्यम् ।  
+२२ ॥ तव हीति । हिशब्दः पादपूरणे । सर्वाः हरिवरवनिताः तवेदं मुखं निरीक्ष्य प्रथम भयस्य शाङ्किताः वालिवधजनितभयशाङ्किताः सत्यः । रोषाद्वेतोः । क्षतजसमे नयने निरीक्षमाणाः शान्तिं न यान्त्येव हि न यान्त्येव । प्रथमभयस्येति कर्मणि षष्ठी । "न लोकाव्यय०—" इत्यादिना षष्ठीप्रतिषेधेपि तत्प्रयोग आर्षः ।  
+२३ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायण • मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने पञ्चत्रिंशः सर्गः ।  
+अथ लक्ष्मणसुग्रीवसौहृदभाषणं षट्त्रिंशे–इत्युक्त इत्यादि ।  
+२३ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां पञ्चत्रिंशः सर्गः ।  
+इति सो–धर्मसंहिते प्रश्रितं वचः अवाक्यं यथा भवति तथा प्रतिजग्राह, प्रत्युत्तरं नोक्तवानिति यावत् । इति वाक्यम् उक्तः श्रावित इति वा ।  
+रामानु०-सुमहत् सुमहान्तम् ।  
+तत इति । बहुगुणं बहुविधभोगप्रदम् । महत् दिव्यम् ।
+
+प्रनष्टेति । इदं पूर्वोक्तं सर्वम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । बहुगुणं बहुविधभोगप्रदम् । महत् दिव्यम् ॥ ४।३६।३,४ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+बहुगुणं बहुविधभोगप्रदम् । महत् दिव्यम् । चिच्छेद तत्याज, विनयेनेति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः त्रासत्यागानन्तरं सुग्रीवः बहुगुणं विपुलकाममदयोगकारकं  
+कण्ठगतं माल्यं चिच्छेद
 </details>
 </details>
 
@@ -245,6 +336,17 @@ this humble sentence to Lakshmana, whose prowess is most formidable. [4-36-4]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Gladdening Lakṣmaṇa of formidable might (_bhīmabalam_), Sugrīva, best of all monkeys, spoke a humble speech:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लक्ष्मणं संप्रहर्षयन्नित्यन्वयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सर्ववानरसत्तमः सुग्रीवः लक्ष्मणं प्रहर्षयन् सन् प्रश्रितं  
+वाक्यमब्रवीत्
 </details>
 </details>
 
@@ -299,6 +401,12 @@ but oh, Soumitri, I regained all this just by the beneficence of Rama. [4-36-5]
 
 ‘My vanished royal fortune (_śrīḥ_), renown, and eternal monkey kingdom—all this has been regained by me, O Saumitri, through the grace of Rāma (_rāmaprasādāt_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- प्रनष्टेति । श्रीप्रभृतिः पूर्वं प्रनष्टा इदं श्र्यादि  
+रामप्रसादात् मया पुनः प्राप्तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -308,6 +416,24 @@ but oh, Soumitri, I regained all this just by the beneficence of Rama. [4-36-5]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then turning to the princely man 
+In soothing words the king began:
+
+'My glory, wealth, and royal sway 
+To other hands had passed away:
+
+But Ráma to my rescue came, 
+And gave me back my power and fame.
+
+O Lakshman, say, whose grateful heart 
+Could nurse the hope to pay in part,
+
+By service of a life, the deed 
+Of Ráma sprung of heavenly seed?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -356,6 +482,34 @@ bravery, unless he is prepared to tread that kind of path on which Vali has gone
 
 ‘Who is capable, O prince, of repaying (_pratikurvīta_) even by a fraction (_aṃśenāpi_) such a benefaction of that divine lord, renowned by his own heroic deeds?’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शक्तः समर्थः । तस्य देवावतारस्य । स्वेन कर्मणा धनुर्भङ्गालिवधादिना ख्यातस्य । तादृशं तज्जनितोपकारसदृशम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+क इति । ताहशं विक्रमं प्रतिकर्तुम्, ताहशस्य विक्रमस्य प्रतिकर्तुमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क इति । तादृशं विक्रमं प्रतिकर्तुम्, तादृशस्य विक्रमस्य  
+प्रतिकर्तुमित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+क इति । कः शक्तः को दक्षः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क इति । स्वेन कर्मणा ख्यातस्य देवस्य नित्यप्रमोदवतस्तस्य रामस्य तादृशं  
+तत्कर्मसदृशं कर्म अंशेन एककलया ऽपि कः शक्तः समर्थः प्रतिकुर्वीत न को  
+ऽपीत्यर्थः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -373,6 +527,15 @@ Acknowledging himself as a mere attendant beside Rāma's world-shaking archery, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His foeman Rávan shall be slain, 
+And Sítá shall be his again.
+
+The hero's side I will not leave, 
+But he the conquest shall achieve.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -410,6 +573,34 @@ with his own resplendence, while I and my assistance remain only in name. [4-36-
 
 ‘Righteous-souled Rāghava will recover Sītā and slay Rāvaṇa by his own radiance (_svena tejasā_), with me serving as a mere nominal companion (_sahāyamātreṇa_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सहायमात्रेणोपलक्षितम् । स्वयमेवार्थनिर्वाहकः, अहं तु परिकरमात्रमित्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सीतामिति । सहायमात्रेण मयेत्युपलक्षणे तृतीया । स्वयमेवार्थसाधकः अहं तु तस्य परिकरमात्रमिति भावः ॥ ७-१० ॥ यदीति । बहुगुणं बहुविधभोगप्रदम् । महत् दिव्यम् । चिच्छेद तत्त्याज, विनयेनेति भावः ॥ ३-५ ॥ क इति । कः शक्तः को दक्षः ।  
+सहायमात्रेण मयेति उपलक्षणे तृतीया । स्वयमेवार्थसाधकः अहं तु तस्य परिकरमात्रमिति भावः ॥ ७-९ ॥ अन्विति । नरेन्द्रस्य रामस्य । अनु अनुसृत्य यात्रां करिष्ये ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सीतामिति । सहायमात्रेण मयेत्युपलक्षणे तृतीया । स्वयमेवार्थसाधकः अहं तु  
+तस्य परिकरमात्रमिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सहायमात्रेण मयेति उपलक्षणे तृतीया । स्वयमेवार्थसाधकः, अहं तु तस्य परिकरमात्रमिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सीतामिति । राघवः स्वेन तेजसैव सहायमात्रेण मया रावणं वधिष्यति सीतां च  
+प्राप्स्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -419,6 +610,15 @@ with his own resplendence, while I and my assistance remain only in name. [4-36-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+What need of help has he who drew 
+His bow, and one great arrow flew
+
+Trough seven tall trees, a mountain rent, 
+And cleft the earth with force unspent?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -462,6 +662,17 @@ seven gigantic-trees, a mountain, and even the earth, all just with one arrow! [
 
 ‘What need is there to be accomplished by allies (_sahāyakṛtyam_) for him by whom seven mighty trees, a mountain, and the earth itself were cleft with a single arrow?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सहायकृत्यं सहायसाध्यं कृत्यम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सहायसंग्रहो ऽपि तस्य लीलैवेति बोधयन्नाह सहायेति । येन एकेन बाणेन  
+द्रुमादयो दारिताः तस्य रामस्य सहायकृत्यं सहायैः साध्यं किम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -471,6 +682,17 @@ seven gigantic-trees, a mountain, and even the earth, all just with one arrow! [
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+What aid needs he who shook his bow, 
+And at the sound the earth below
+
+With hill and wood and rooted rock 
+Quaked feverous with the thunder shock?
+
+Yet all my legions will I bring.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -508,6 +730,12 @@ quakes, oh, Lakshmana, to him these aides are really of what aid, indeed! [4-36-
 
 ‘As he twanged his bow (_dhanur visphāramaṇasya_), O Lakṣmaṇa, at the sound of which the earth trembled along with its mountains—what need indeed does he have of allies?
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धनुरिति । धनुर्विस्फारमाणस्य यस्य शब्देन सशैला भूमिः कम्पिता तस्य सहायैः  
+किम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -517,6 +745,11 @@ quakes, oh, Lakshmana, to him these aides are really of what aid, indeed! [4-36-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And follow close the warrior king
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -561,6 +794,17 @@ eliminate enemy Ravana along with all of his vanguards, that's all. [4-36-10]
 
 ‘O bull among men, I shall simply perform the rear-march (_anuyātrām_) behind the lord of men as he sets forth to slay his enemy Rāvaṇa along with his vanguard (_sapurassaram_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अन्विति । नरेन्द्रस्य रामस्य । अनु अनुसृत्त्य यात्रां करिष्ये
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अन्विति । वैरिणं सपुरस्सरं पुरस्सरसहितं रावणं हन्तुं गच्छतो नरेन्द्रस्य  
+रामस्य अनुयात्रां तेन सहानुगमनं करिष्ये
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -570,6 +814,15 @@ eliminate enemy Ravana along with all of his vanguards, that's all. [4-36-10]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Marching on his impetuous way 
+Fierce Rávan and his hosts to slay.
+
+If I be guilty of offence, 
+Careless through love or negligence,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -632,6 +885,24 @@ you leave off, and at the end who are they that remain to be protected by you?' 
 
 ‘If anything has been transgressed (_atikrāntam_) out of trust or out of affectionate familiarity (_praṇayena_), it should be forgiven me, his servant (_preṣyasya_); for there is no one who never offends.’
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अतिक्रान्तम् अतिक्रमणम् । विश्वासात् आश्रितमपराधिनमपि न बाधत इति ज्ञानादित्यर्थः ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अतिक्रान्तम् अतिक्रमणम् । विश्वासात् आश्रितमपराधिनमपि न बाधत इति ज्ञानादित्यर्थः । प्रेष्यस्य परिचारकस्य क्षमितव्यम् । तत्र हेतुमाह कश्चिदिति । कश्चिदपि नापराध्यतीति न, परिचारकेषु मध्ये सर्वोप्यपराधी, तस्मात्क्षन्तव्यमिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदीति । विश्वासात् विश्वासं प्रापय्य यदि किंचिन्मया अतिक्रान्तं तत्  
+प्रेष्यस्य भृत्यस्य मे प्रणयेन भृत्यविषयकस्वाभाविकस्नेहेन क्षमितव्यं  
+कश्चिन्नापराध्यतीति न सर्वो ऽपि यत्किंचिदपराध्यतीत्यर्थः, तेनापराधं  
+दृष्ट्वा तव श्रमाया अभावे तव भृत्यस्नेहो निर्विषयो भविष्यतीति व्यञ्जितम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -649,6 +920,12 @@ Deeply pleased by Sugrīva's humility, Lakṣmaṇa affectionately praises his p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Let him his loyal slave forgive; 
+For error cleaves to all who live.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -692,6 +969,17 @@ this he said to him, indeed, in friendliness. [4-36-12]
 
 As high-souled Sugrīva was speaking thus (_iti tasya bruvāṇasya_), Lakṣmaṇa became pleased and out of affection (_premṇā_) spoke these words:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति तस्य ब्रुवाणस्य सुग्रीवस्य महात्मनः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । इत्यनेन प्रकारेण ब्रुवाणस्य सुग्रीवस्य प्रेम्णा प्रीतो ऽभवत् अत  
+एव इदमुवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -701,6 +989,21 @@ As high-souled Sugrīva was speaking thus (_iti tasya bruvāṇasya_), Lakṣma�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus king Sugriva, good and brave, 
+In humble words his answer gave,
+
+Softened was Lakshman's angry mood 
+Who thus his friendly speech renewed:
+
+'My brother, Vánar King, will see 
+A champion and a friend in thee.
+
+So strong art thou, so brave and bold, 
+So pure in thought, so humble-souled,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -739,6 +1042,13 @@ Sugreeva, especially you, who are a defender of your own word and a deferential 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 ‘In every way indeed my brother possesses a true protector (_sanāthaḥ_), O lord of monkeys, having you as an ally, O Sugrīva—especially one so humble (_praśritena_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- सर्वथेत्यादिभिः । विशेषतः प्रश्रितेन स्नेहयुक्तेन अत एव  
+नाथेन अभिलाषप्रापकेण त्वया मम भ्राता सर्वथा सनाथो ऽभिलाषप्रापकसहितो  
+ऽभवदिति शेषः
 </details>
 </details>
 
@@ -796,6 +1106,24 @@ only merited one to enjoy this unexcelled kingdom of monkeys. [4-36-14]
 
 ‘Given such martial potency (_prabhāvaḥ_) as is yours, O Sugrīva, and such purity of heart (_śaucam_) as is yours, you are truly worthy to enjoy the peerless royal fortune of the monkey kingdom.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यस्ते प्रभावः सुग्रीव य़च्च ते शौचमार्जवम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यस्ते प्रभावस्सुग्रीव यच्च ते शौचमार्जवम् इत्यत्र तेनेत्यध्याहार्यः ॥ ४।३६।१४,१५ ॥
+
+धर्मज्ञस्येति । उपपन्नमर्हम् । युक्तं युक्तियुक्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+य इति । हे सुग्रीव यस्ते प्रभावः प्रतापः यच्च ते ईदृशं शौचं मनश्शुद्धिः  
+ताभ्यां कपिराज्यस्य श्रियं भोक्तुं त्वमर्हः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -851,6 +1179,25 @@ as his supporter, there is no doubt about it. [4-36-15]
 
 ‘And with you as his companion, O Sugrīva, valiant Rāma will slay his enemies in battle before long (_acirāt_); of this there is no doubt.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भावः । यत्तु तीर्थः—सुग्रीवेण सहायेन ते राक्षसा हन्तुमशक्याः, रावणश्च हन्तुमशक्यः, इत्यन्वयं कृत्वा वाली किलोक्तवान्रावणवधाय सुग्रीवं वृथा प्रार्थयते रामस्तस्यासाव चन् बे रेअद् हेरे: रामस्तस्यासाव शक्य इति कथां च कल्पयति, तदपार्थकम् । रामस्य सहायापेक्षामर्थनस्यैव प्रस्तुतत्वात् ।  
+१७ ॥ नन्वेषा रक्षःसंख्या त्वया कथं ज्ञाता तत्राह—एवमिति । आगमस्तु न मे व्यक्तः, रावणस्यैवं बलप्राप्तिप्रकारस्तु न मया ज्ञातः । संख्यामात्रं प्रसङ्गात्पूर्वं श्रुतम् । तस्य श्रवात्तन्मुखतो वाक्यश्रवणात् ।  
+१८ ॥ ननु सहायसंपत्तिप्रवृत्तेरस्मिन्नदर्शनात्कोपो नस्तत्राह—त्वदिति ।  
+१९ ॥ राघवार्थं तान्प्रतीक्षमाणस्तिष्ठति, अतएवेदानीं न निर्याति ।  
+२० ॥ ते तर्हि कदागमिष्यन्ति तत्राह—कृतेति । सुसंस्था शोभनागमनकालमर्यादा पुरा पूर्वं दूतप्रेषणसमये यथा कृता तथा तैः सर्वैरागन्तव्यम् ।  
+२१ ॥ रक्षःसेनापेक्षया स्वसेनाधिक्यमाह—ऋक्षेति । शतकोटिर्मध्यं तद्द्शगुणात्मिका सहस्त्रकोटिस्तत्संख्या ऋक्षाः । गोलाङ्गूलानां शतानि च शतकोटिः । अन्ये कपयोऽनेकाः कोट्यः । असंख्या इत्यर्थः ।  
+२२ ॥ प्रथमभयस्य तत्सदृशभयस्य बालिवधवत्सुग्रीववधभयस्य । षष्ठ्यार्षी ।  
+२३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे पञ्चत्रिंशः सर्गः ।  
+३५ ॥ इतीति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सहायेनेति । हे सुग्रीव त्वया सहायेन युक्तो रामः शत्रून् न चिरात् शीघ्रं  
+वधिष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -860,6 +1207,18 @@ as his supporter, there is no doubt about it. [4-36-15]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+That thou deservest well to reign 
+And all a monarch's bliss to gain.
+
+Lend thou my brother aid, and all 
+His foes beneath his arm will fall.
+
+Full well the words thou speakest suit 
+A chieftain wise and resolute.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -903,6 +1262,11 @@ battlegrounds, or, on your own word, thus what you have said is conclusive as we
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 ‘Of you who know righteousness (_dharmajñasya_), who remember benefits received (_kṛtajñasya_), and who never retreat in battles, this speech, O Sugrīva, is both fitting (_upapannam_) and well-reasoned (_yuktam_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धर्मज्ञस्येति । धर्मज्ञस्य तव भाषितमुपपन्नं युक्तिसहितमत एव युक्तमुचितम्
 </details>
 </details>
 
@@ -966,6 +1330,23 @@ among Vanara-s, who is he that behoves outspokenly, excepting my elder brother a
 
 ‘Recognizing his own fault (_doṣajñaḥ_) even while possessing martial power (_sati sāmarthye_), who else could speak thus, excepting my elder brother and you, O best of monkeys?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दोषज्ञः स्वदोषज्ञः । लोके हि समर्थः पुरुषः स्वदोषमपह्नते नतु प्रकाशयति,  
+न तथा त्वामिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दोषज्ञः विद्वान् । "विद्वान् विपश्चिद्दोषज्ञः" इत्यमरः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दोषज्ञ इति । सामर्थ्ये सति भाषितुम् एवं कथयितुं मम ज्येष्ठं रामं त्वां च  
+वर्जयित्वा अन्यः को दोषज्ञो ऽर्हति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -975,6 +1356,12 @@ among Vanara-s, who is he that behoves outspokenly, excepting my elder brother a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With grateful heart that loves the right, 
+And foot that never yields in tight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1026,6 +1413,12 @@ advise of demon Kabandha.
 
 ‘You are equal to Rāma in valor (_vikrameṇa_) and in strength, O bull among monkeys, and have been granted by the gods for a long time (_cirāya_) as his ally.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सदृश इति । यस्त्वं दैवतैर्देवैः सहायो दत्तः दैवयोगात्सहायत्वेन प्राप्त  
+इत्यर्थः, स त्वं विक्रमेण बलेन च रामेण सदृशो ऽसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1035,6 +1428,12 @@ advise of demon Kabandha.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O come, and my sad brother cheer 
+Who mourns the wife he holds so dear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1081,6 +1480,24 @@ your friend who is anguishing in the despoilment of his wife. [4-36-19]
 
 ‘Yet come forth (_niṣkrama_) swiftly from here with me, O hero, and console your friend who is stricken with grief by the abduction of his wife (_bhāryāharaṇaduḥkhitam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमत्किष्किन्धाकाण्डे  
+षट्त्रिंशः सर्गः ॥ ३६ ॥
+
+स्वोक्तपरुषवाक्यानां रामोक्तत्वशङ्का मा भूदिति स्वेनैवोक्तत्वमुपपादयन्  
+स्वापराधं शमयति यच्चेति । भाषितं सीतोद्देशेन श्रवणासह्यं विलापम्
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने षट्त्रिंशः सर्गः ॥ ३६ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+किमिति । किंतु इदमिदानीं कर्तव्यमित्यर्थः । मया सह इतः अस्मात् पुरात्  
+शीघ्रं निष्क्रम । तत्प्रयोजनमाह भार्याहरणदुःखितं वयस्यं सान्त्वयस्व
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1092,6 +1509,12 @@ your friend who is anguishing in the despoilment of his wife. [4-36-19]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O pardon, friend, my harsh address, 
+And Ráma's frantic bitterness.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1180,6 +1603,26 @@ but to embolden Rama saying that there is a real adherent in Sugreeva.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 ‘And whatever harsh words (_paruṣāṇi_) you were spoken to by me after hearing the lament of grief-overwhelmed Rāma—forgive that of me, O my friend.’
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स्वोक्तपरुषवाक्यानां रामोक्तत्वशङ्का मा भूदिति स्वेनैवोक्तत्वमुपपादयन् स्वापराधं शमयति-यच्चेति । भाषितं सीतोद्देशेन श्रवणासह्यं विलापम् ।  
+विद्वान् । "विद्वान् विपश्चिदोषज्ञः" इत्यमरः ॥ १७-१९ ॥ स्वोक्तपरुषवाक्यानां रामोक्तत्वशङ्का मा भूदिति स्वेनैवोक्तत्वमुपपादयन् स्वापराधं शमयति-यच्चेति । रामस्य भाषितं सीतोद्देशेन श्रवणासह्यविलापम् ।  
+इति श्रीमहेश्वरतीर्थविर चितायां श्रीरामायणतत्त्वदीपिका० किष्किन्धाकाण्डव्याख्यायां षट्त्रिंशः सर्गः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्वोक्तपरुषवाक्यानां रामोक्तत्वशङ्का मा भूदिति स्वेनैवोक्तमुपपादयन् स्वापराधं शमयति यच्चेति । रामस्य भाषितं सीतोद्देशेन श्रवणासह्यविलापम्
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां षट्त्रिंशः सर्गः ॥ ३६ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदिति । शोकाभिभूतस्य रामस्य भाषितं विलापमित्यर्थः, श्रुत्वा मया परुषाणि  
+त्वमुक्तस्तन्मे क्षमस्व
 </details>
 </details>
 

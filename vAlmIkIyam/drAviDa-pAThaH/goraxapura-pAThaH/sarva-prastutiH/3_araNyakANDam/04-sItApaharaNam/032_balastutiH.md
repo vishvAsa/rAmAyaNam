@@ -42,6 +42,21 @@ Beholding the fourteen thousand demons along with Khara, Dūṣaṇa, and Triśi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+But Súrpanakhá saw the plain 
+Spread with the fourteen thousand slain,
+
+Doers of cruel deeds o'erthrown 
+By Ráma's mighty arm alone,
+
+Add Tris'iras and Dúshan dead, 
+And Khara, with the hosts they led.
+
+Their death she saw, and mad with pain, 
+Roared like a cloud that brings the rain,
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः शूर्पणखा दृष्ट्वा सहस्राणि चतुर्दश ।  
@@ -94,6 +109,20 @@ a thundercloud. [3-32-1, 2]
 
 **2:** And having seen Dūṣaṇa, Khara, and Triśiras slain in battle (_raṇe_), Śūrpaṇakhā, resembling a thundercloud (_jaladopamā_), roared mighty roars once again (_punar mahā-nādān nanāda_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महानादान्ननाद । शोकादिति शेषः ।  
+कामभोगेषु प्रमत्तोऽतिशयप्रसक्तः । निरङ्कुशः सन्बोद्धव्यं नावबुद्ध्यस इत्यन्वयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मारीचोपदिष्टरावणकर्तृकस्वगृहगमनानन्तरकालिकं वृत्तान्तमाह--तत इत्यादिभिः  
+। जलदोपमा शूर्पणखा एकेन रामेण रक्षसां चतुर्दशसहस्राणि हतानि दृष्ट्वा  
+दूषणादिकं च हतं दृष्ट्वा ततस्तस्माद्धेतोः महानादं यथा भवति तथा ननाद  
+शोकसूचकशब्दं चकार । श्लोकद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -103,6 +132,12 @@ a thundercloud. [3-32-1, 2]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And fled in anger and dismay 
+To Lanká, seat of Rávan's sway.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -146,6 +181,31 @@ Lanka ruled by Ravana. [3-32-3]
 
 Having witnessed that feat of Rāma (_karma rāmasya_), most difficult for others to accomplish (_anyaiḥ suduṣkaram_), she went in utter terror (_paramodvignā_) to Laṅkā, ruled over by Rāvaṇa (_rāvaṇa-pālitām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हेयोपादेयराजगुणानाह रावणस्य गुणहीनत्वं वक्तुम्—सक्तमिति । ग्राम्यभोगः स्त्र्यादिभोगः । तदेवाह—कामवृत्तमिति । कामचेष्टापरम् । लुब्धं भोगलोलुपम् । श्मशानाग्निमिव । अस्पृश्यत्वेन सादृश्यम् ।
+
+तैः कार्यैरननुष्ठितैः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कृतं कर्म पर्यातं कर्म । परमोद्विग्ना अत्यन्तभीता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तपोबाहुबलोपेतं सर्वभूतभयङ्करम् । यो हनिष्यति दुर्बुद्धिं रावणं सो ऽस्तु  
+मे मुदे ॥ तत इति । शूर्पणखीत्यार्षो ङीषादिः । महानादमिति क्रियाविशेषणम्  
+॥ ३।३२।१,२ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । सा शूर्पणखा अन्यैः सुदुष्करं रामस्य कृतं कर्म दृष्ट्वा  
+रावणपालितां लङ्कां परमोद्विग्ना सती जगाम
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -155,6 +215,15 @@ Having witnessed that feat of Rāma (_karma rāmasya_), most difficult for other
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There on a throne of royal state 
+Exalted sat the potentate,
+
+Begirt with counsellor and peer, 
+Like Indra with the Storm-Gods near.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -212,6 +281,24 @@ and it came be used as just 'sitting...' Thus, the tautological tendencies were 
 
 She beheld Rāvaṇa of blazing splendour (_dīpta-tejasam_) atop his aerial palace (_vimānāgre_), seated amidst his ministers (_upopaviṣṭaṃ sacivaiḥ_) like Vāsava [Indra] amidst the Maruts—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विमानाग्रे पुष्पकविमानाग्रे । उपोपविष्टम् उपोपेत्येकनिपातः । उपनिविष्टमित्यर्थः । मरुद्भिः देवैः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+॥ १३ ॥
+
+विमानाग्रे पुष्पके
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । सा शूर्पणखा मरुद्भिर्देवैर्वासवमिन्द्रमिव सचिवैः उपोपविष्टं  
+दीप्ततेजसं रावणं विमानाग्रे ददर्श
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -221,6 +308,15 @@ She beheld Rāvaṇa of blazing splendour (_dīpta-tejasam_) atop his aerial pal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Bright as the sun's full splendour shone 
+The glorious throne he sat upon,
+
+As when the blazing fire is red 
+Upon a golden altar fed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -285,6 +381,40 @@ making him to glow to the bedazzlement of all the worlds. And how he got that In
 
 Seated upon a supreme golden throne bright as the sun (_sūrya-saṃkāśe kāñcane paramāsane_), like a blazing sacrificial fire (_jvalantam iva pāvakam_) fed with abundant oblation upon a golden altar (_rukma-vedi-gataṃ prājyam_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रुक्मवेदिं प्राप्तं हिरण्येष्टकचितां वेदिं प्राप्तम् । प्राज्यं भूर्याज्यहोमवन्तम् । अतएव ज्वलन्तम् ।  
+अयुक्तचारमनियोजितचारम् । दुर्दर्शमुचिते काले प्रजाभ्यो दर्शनदानरहितम् । अस्वाधीनं स्त्र्यादिपरतन्त्रम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रुक्मवेदिगतं हिरण्येष्टकाचितवेदिगतम् । तदुक्तमापस्तम्बेन "सावित्रं स्वर्गकामश्चिन्वीत पञ्चाशीतिशतं हिरण्येष्टकाः" इत्यादिना । प्रभूतमाज्यं यस्य तं प्राज्यम्, प्रभूतेनाज्येन वर्धितमित्यर्थः । अत एव भवेति पुनःपुनराह ।  
+रुक्मं हिरण्यम् । तन्मयीभिरिष्टकाभिश्चिता वेदिः रुक्मवेदिः तां गतं मातम् । प्राज्ये प्रभूतमाज्यं यस्य तम्, प्रभूतेनाज्येन वर्धित
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रुक्मवेदिगतं हिरण्येष्टकाचितवेदिगतम् । तदुक्तमापस्तम्बेन "सावित्रं  
+स्वर्गकामश्चिन्वीत पञ्चाशीतिशतं हिरण्येष्टकाः" इत्यादिना । प्रभूतमाज्यं  
+यस्य तं प्राज्यम्, प्रभातेनाज्येन वर्धितमित्यर्थः । अत एव ज्वलन्तम् ॥  
+३।३२।५,६ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रुक्मं हिरण्यम् । तन्मयीभिरिष्टकाभिश्चिता वेदिः रुक्मवेदिः तां गतं प्राप्तम् । प्राज्यं प्रभूतमाज्यं यस्य तम्, प्रभूतेनाज्येन, वर्द्धितमित्यर्थः ॥ ३।३२।५,६ ॥
+
+देवासुराणां विमर्देशु युद्धेषु । उत्कृष्टकिणवक्षसमिति पाठः । उत्कृष्टमुल्लिखितं क्षतं किणयुक्तं वक्षो यस्य तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रावणं वर्णयन्नाह--आसीनमित्यादिभिः । काञ्चने स्वर्णनिर्मिते सूर्यसंकाशे  
+परमासने आसीनं रुक्मवेदिगतं हिरण्येष्टकाचितां वेदिप्राप्तां प्राज्यं  
+बह्वाज्यहोमवन्तमत एव पावकमिव ज्वलन्तम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -304,6 +434,18 @@ Seated upon a supreme golden throne bright as the sun (_sūrya-saṃkāśe kāñ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Wide gaped his mouth at every breath, 
+Tremendous as the jaws of Death.
+
+With him high saints of lofty thought, 
+Gandharvas, Gods, had vainly fought.
+
+The wounds Were on his body yet 
+From wars where Gods and demons met.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -371,6 +513,29 @@ the lordly elephant of Indra, gored his chest, at such a Ravana Shuurpanakha saw
 
 **7:** Bearing wounds inflicted by the thunderbolt and lightning-flash (_vajrāśani-kṛta-vraṇam_) in the clashes of gods and _asuras_ (_devāsura-vimardeṣu_), his chest marked with scars ploughed open by the tips of Airāvata&#x27;s tusks (_airāvata-viṣāṇāgrair utkṛṣṭa-kiṇa-vakṣasam_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विषयं देशम् । अस्वाधीनं स्वभिन्नाधीनम् । पूर्वं स्वाधीनं देशं पश्चात्परायत्तं ये न रक्षन्ति । स्वाधीनीकरणेनेति शेषः । ते न प्रकाशन्ते । सागरे मग्ना गिरय इव ।
+
+विमर्दो युद्धम् । वज्राशनिकृतव्रणमित्यनेन तदवध्यत्वमुक्तम् । ऐरावतदन्ताग्रैरूत्कृष्टं विलेखनं तेन जातो यः किणस्तदङ्कितवक्षसम् ।  
+आत्मवद्भिर्वशीकृतान्तर्बहिरिन्द्रियैः । विगृह्य विरुध्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विमर्देषु युद्धेषु वज्राशनिकृतव्रणमित्यनेन तदवध्यत्वमुक्तम् । उद्घृष्टम्  
+उल्लेखम् । भावे क्तः । तेन जातो यः किणः तदङ्कितवक्षसम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+देवादीनां समरे अजेयं व्यात्ताननं प्रसारितवदनमन्तकमिव घोरं भयङ्करम्
+
+देवासुरविमर्देषु देवरक्षःसङ्ग्रामेषु वज्राशनिकृतव्रणं  
+मणिविशेषसंलग्नाशनिकृतव्रणविशिष्टम् ऐरावतविषाणाग्रैः ऐरावतदन्ताग्रभागैः  
+उत्कृष्टेन भेदनेन यः किणः दन्ताकारव्रणः तद्युक्तं वक्षो यस्य तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -382,6 +547,24 @@ the lordly elephant of Indra, gored his chest, at such a Ravana Shuurpanakha saw
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And scars still marked his ample chest 
+By fierce Airávat's tusk impressed.
+
+A score of arms, ten necks, had he, 
+His royal gear was brave to see.
+
+His massive form displayed each sign 
+That marks the heir of kingly line.
+
+In stature like a mountain height, 
+His arms were strong, his teeth were white,
+
+And all his frame of massive mould 
+Seemed lazulite adorned with gold.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -459,6 +642,38 @@ he is mountainous, and Shuurpanakha saw such a Ravana. [3-32-9]
 
 **9:** Gleaming like mounted cat&#x27;s-eye gems (_naddha-vaidūrya-saṃkāśam_) and adorned with ornaments of refined gold (_tapta-kāñcana-bhūṣaṇam_), comely-armed (_subhujam_), white-toothed (_śukla-daśanam_), wide-mouthed (_mahāsyam_), and huge as a mountain (_parvatopamam_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिच्छदच्छत्रचामरालंकरणादीनि ।
+
+वैदूर्य श्यामरक्तम् । श्याममित्यन्ये । स्वशरीरनस्रद्वैदूर्यकान्तिसदृशशरीरकान्तिमित्यर्थः । ऽस्निग्धवैदूर्यऽ इति पाठो बहुलम् ।  
+प्राकृतै राजव्यवहारानर्हदामीदासजनैः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विंशद्भुजं विंशतिभुजम् । दर्शनीयपरिच्छदं दर्शनीयच्छत्रचामरा दिकम् ।
+
+स्निग्धवैडूर्यैः कान्तियुक्तैवैडूर्यरत्नैः आभरणस्थैः सङ्काशं भास मानम् । सुभुजं दीर्घवृत्तभुजम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दर्शनीयाः परिच्छदाः छत्रचामरादयो यस्य तम्
+
+स्निग्धवैडूर्यसङ्काशं स्निग्धानि कान्तियुक्तानि वैडूर्याणि प्राचुर्येण येष्वाभरणेषु तेषां सङ्काशाः प्रभाविशेषाः यस्य तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विंशद्भुजं विंशतिसंख्याकभुजविशिष्टं दशग्रीवं दशसंख्याकग्रीवाविशिष्टं  
+दर्शनीयाः परिच्छदाः छत्रचामरादयो यस्य तम्
+
+नद्धम् आभरणतया शरीरे संलग्नं यत् वैदूर्यमणिविशेषः तत्संकाशं  
+तद्वर्णसदृशवर्णविशिष्टं महास्यं बृहदाननविशिष्टम् । ऽस्निग्धवैदूर्य--ऽ  
+इति पाठो बहुलमिति भट्टाः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -468,6 +683,12 @@ he is mountainous, and Shuurpanakha saw such a Ravana. [3-32-9]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A hundred seams impressed each *limb* 
+Where Vishnu's arm had wounded him,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -527,6 +748,17 @@ on such a winning spree, ineradicably.
 
 Struck hundreds of times (_śataśaḥ tāḍitam_) by the falls of Viṣṇu&#x27;s discus (_viṣṇu-cakra-nipātaiś ca_) in the battle with the gods (_deva-saṃyuge_), and by other weapons and blows in mighty wars—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विष्णुचक्रनिपातैरित्यत्र ताडितमित्य नुषज्यते ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+देवसंयुगे महायुद्धेषु विष्णुमात्रसङ्ग्रामेषु च शतशो विष्णुचक्रनिपातैः  
+अन्यैश्चक्रभिन्नैः शस्त्रप्रहारैश्च ताडितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -536,6 +768,18 @@ Struck hundreds of times (_śataśaḥ tāḍitam_) by the falls of Viṣṇu&#x
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And chest and shoulder bore the print 
+Of sword and spear and arrow dint,
+
+Where every God had struck a blow 
+In battle with the giant foe.
+
+His might to wildest rage could wake 
+The sea whose faith naught else can shake,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -580,6 +824,24 @@ ocean at his wish, at such Ravana Shuurpanakha saw. [3-32-11]
 
 Him whose limbs remained unharmed (_ahatāṅgaiḥ_) by all those weapons of the gods (_samastair deva-praharaṇaiḥ_), the churner of the unshakeable oceans (_akṣobhyāṇāṃ samudrāṇāṃ kṣobhaṇam_), swift in action (_kṣipra-kāriṇam_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्षोभणं क्षोभकर्तारम् ।  
+स्वजनं स्वस्य जना यस्मिंस्तत् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+क्षोभणं क्षोभकर्तारम् । योक्तारं प्रयोक्तारम् । यज्ञेति । उच्छेत्तारमित्यत्र उच्छास्त्रवर्तित्वमुक्तम् । अत्र परयज्ञध्वंसकत्वम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समस्तैः देवप्रहरणैः देवानामायुधैः आहताङ्गम् आहतानि ताडितानिन अङ्गानि  
+यस्य तम्, अक्षोभ्याणां क्षोभयितुमशक्यानां समुद्राणां क्षोभणं  
+क्षिप्रकारिणं झटिति सर्वकार्यप्रवर्तकम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -589,6 +851,18 @@ Him whose limbs remained unharmed (_ahatāṅgaiḥ_) by all those weapons of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Hurl towering mountains to the earth, 
+And crush e'en foes of heavenly birth.
+
+The bonds of law and right he spurned: 
+To others' wives his fancy turned.
+
+Celestial arms he used in fight, 
+And loved to mar each holy rite.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -633,6 +907,17 @@ a molester of others wives, Shuurpanakha saw. [3-32-12]
 
 The hurler of mountain peaks (_kṣeptāraṃ parvatāgrāṇām_) and crusher of the gods (_surāṇāṃ ca pramardanam_), the uprooter of righteous laws (_ucchettāraṃ ca dharmāṇām_) and violator of others&#x27; wives (_para-dārābhimarśanam_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परदाराभिमर्शनं विवृणोति-पुरीमिति ।  
+कृतं क्षेमं येषु ते कृतक्षेमाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धर्माणामुच्छेत्तारं निवर्तकमत एव परदाराभिमर्शनम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -651,6 +936,15 @@ She beholds the conqueror who defeated Vāsuki in Bhogavatī, abducted Takṣaka
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He went to Bhogavatí's town, 
+Where Vásuki was beaten down,
+
+And stole, victorious in the strife, 
+Lord Takshaka's beloved wife.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -699,6 +993,27 @@ wives. [3-32-13, 14a]
 
 The wielder of all celestial weapons (_sarva-divyāstra-yoktāram_), ever the disruptor of sacrifices (_yajña-vighna-karaṃ sadā_), who went to the city of Bhogavatī and defeated Vāsuki—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भोगवतीं सर्पनगरीं पराजित्य बलात्कृत्येति यावत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्षोभणं क्षोभकर्तारम् । योक्तारं प्रयोक्तारम् । यज्ञेति ।  
+उच्छेत्तारमित्यत्र उच्छास्त्रवर्तित्वमुक्तम् । अत्र परयज्ञध्वंसकत्वम् ॥  
+३।३२।११,१२ ॥
+
+भोगवतीं सर्पनगरीं पराजित्य बलात्कृत्येति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्वदिव्यास्त्रयोक्तारं सर्वदिव्यास्त्राणां तत्प्रयोगाणां योक्तारं  
+कर्तारम्, यः भोगवतीं नागस्वामिकां पुरीं गत्वा वासुकिं पराजित्य तक्षकस्य  
+तक्षकं च पराजित्य तक्षकस्य प्रियां भार्यां जहार । तक्षकस्येत्युभयान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -708,6 +1023,15 @@ The wielder of all celestial weapons (_sarva-divyāstra-yoktāram_), ever the di
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Kailása's lofty crest he sought, 
+And when in vain Kuvera fought,
+
+Stole Pushpak thence,the car that through 
+The air, as willed the master, flew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -746,6 +1070,12 @@ Shuurpanakha saw such a grabber of others possessions. [3-32-14b, 15a]
 
 Who, having defeated Takṣaka, carried off his beloved wife (_takṣakasya priyāṃ bhāryāṃ jahāra_), and having gone to Mount Kailāsa and conquered Kubera, whose mount is man (_nara-vāhanam_)—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कैलासं गत्वा नरवाहनं कुबेरं विजित्य कामगं तस्य पुष्पकं नाम विमानं यो  
+जहार
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -755,6 +1085,15 @@ Who, having defeated Takṣaka, carried off his beloved wife (_takṣakasya priy
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Impelled by furious anger, he 
+Spoiled Nandan's shade and Naliní,
+
+And Chaitraratha's heavenly grove, 
+The haunts where Gods delight to rove.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -800,6 +1139,29 @@ along with other paradisiacal gardens of gods, Shuurpanakha saw such an envious 
 
 Carried off his aerial chariot Puṣpaka that courses at will (_vimānaṃ puṣpakaṃ kāma-gam_); and who, mighty in valor (_vīryavān_), destroys in wrath the celestial grove Caitraratha, the lotus-lake Nalinī, the Nandana grove—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नलिनीं चैत्ररथवनमध्यवर्तिनीं सरसीम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नलिनीं कुबेरस्य पुष्करिणीम् । नन्दनं वनम् इन्द्रोद्यानं देवोद्यानानि नन्दनवनादन्यानि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नलिनीं चैत्ररथवनमध्यवर्तिनीं सरसीमित्यर्थः ॥ ३।३२।१५,१६ ॥
+
+उत्तिष्ठन्तौ उदयन्तौ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चैत्ररथं तत्संज्ञकं वनं कुबेरकाननं नलिनीं तदन्तर्वर्तिसरसीं च नन्दनं  
+तत्संज्ञकं वनमिन्द्रकाननं च देवोद्यानानि च यो निनाशयति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -809,6 +1171,15 @@ Carried off his aerial chariot Puṣpaka that courses at will (_vimānaṃ puṣ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Tall as a hill that cleaves the sky, 
+He raised his mighty arms on high
+
+To check the blessed moon, and stay 
+The rising of the Lord of Day.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -859,6 +1230,21 @@ and stay / The rising of the Lord of Day. - Griffith.
 
 And the pleasure-gardens of the gods (_devodyānāni_); who, towering like a mountain peak (_śaila-śikharopamaḥ_), checks with his two arms (_nīvārayati bāhubhyām_) the glorious, foe-tormenting moon and sun as they rise (_candra-sūryāv uttiṣṭhantau_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उत्तिष्ठन्तावुदयन्तौ ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उत्तिष्ठन्तौ उद्यन्तौ ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चन्द्रेति । शैलशिखरोपमो यःउत्तिष्ठन्तौ चन्द्रसूर्यौ बाहुभ्यां निवारयति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -868,6 +1254,15 @@ And the pleasure-gardens of the gods (_devodyānāni_); who, towering like a mou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ten thousand years the giant spent 
+On dire austerities intent.
+
+And of his heads an offering, laid 
+Before the Self-existent, made.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -912,6 +1307,23 @@ a Ravana with such ten heads. [3-32-17b, 18a]
 
 Who, resolute (_dhīraḥ_), having practiced austerity (_tapas taptvā_) for ten thousand years (_daśa-varṣa-sahasrāṇi_) in the great forest—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपजहारोपहारत्वेन दत्तवान् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उपजहार पूजोपकरणानि चकार ।  
+उत्तिष्ठन्तौ उद्यन्तौ ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दशवर्षसहस्राणि तपस्तप्त्वा स्वयम्भुवे ब्रह्मणे शिरांसि य उपजहार बलित्वेन  
+प्रापयामास
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -929,6 +1341,15 @@ Having offered his own heads to Svayambhū and won immunity from death at the ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No God or fiend his life could take, 
+Gandharva, goblin, bird, or snake:
+
+Safe from all fears of death, except 
+From human arm, that life was kept.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -972,6 +1393,30 @@ devils, birds, or reptiles, excepting humans, and Shuurpanakha saw such an unimp
 
 Offered up his own heads (_śirāṃsy upajahāra_) of old to Svayambhū [Brahmā]—him who in battle has immunity from death (_abhayaṃ mṛtyutaḥ_) at the hands of gods, _dānavas_, _gandharvas_, _piśācas_, birds, and serpents—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यस्य सङ्ग्रामे मृत्यतोऽभयम् । मनुष्यातिरिक्ततो मरणभयहीन इत्यर्थः । मन्त्रैः प्रातरनुवाकग्रावस्तोत्रादिभिर-
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+देवदानवेति देवादिभिः कर्तृभिः । मृत्युतः मृत्योः । षष्ठचर्थे तसिः ।  
+शिरांस्युपजहार पूजोपकरणानि चकार । देवदानवेति मानुषाहते देवा दिभिः कर्तृभिः अस्य मृत्युतो भयं मरणभयं नास्तीत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शिरांस्युपजहार पूजोपकरणानि चकार । देवदानवेति मानुषादृते देवादिभिः कर्तृभिः अस्य मृत्युतो भयं मरणभयं नास्तीत्यर्थः ॥ ३।३२।१८,१९ ॥
+
+हविर्धानेषु सोमाभिषवशालासु । मन्त्रैः प्रातरनुवाकग्रावस्तोत्रादिभिः । अभिष्टुतं सोममुपहन्ति नाशयति । प्राप्तयज्ञहरं दक्षिणकालप्राप्तयज्ञहरमित्यर्थः । आप्तयज्ञहरमिति पाठे आप्तपदस्य पर्याप्तत्वमर्थः । सर्वभूतानां रावणं रावकम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मानुषात् नित्यनराकृतिपरमात्मनः ऋते विना मृत्युतो मरणात् यस्याभयमत एव  
+देवादिभिश्चाभयम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -981,6 +1426,21 @@ Offered up his own heads (_śirāṃsy upajahāra_) of old to Svayambhū [Brahm�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Oft when the priests began to raise 
+Their consecrating hymns of praise,
+
+He spoiled the Soma's sacred juice 
+Poured forth by them in solemn use. [^gr3_3_32_p1_n1] [^gr3_3_32_p1_n2] [^gr3_3_32_p1_n3]
+
+[^gr3_3_32_p1_n1]: Indra's elephant.
+
+[^gr3_3_32_p1_n2]: Bhogavatí, in Pátála in the regions under the earth, is the capital of the serpent race whose king is Vásuki.
+
+[^gr3_3_32_p1_n3]: The grove of Indra.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1026,6 +1486,27 @@ since it is intended and shall belong to Indra and other divinities, and she saw
 
 Save from man alone (_mānuṣād ṛte_); who, of mighty strength (_mahā-balaḥ_), destroys the sacred _soma_ juice (_puṇyaṃ somam upahanti_) consecrated with Vedic chants (_mantrair abhiṣṭutam_) by twice-born priests in sacrifices (_adhvareṣu dvijātibhiḥ_)—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अभयं भयाभावः अस्तीति गम्यमानत्वाद् प्रयोगः मनुष्याहते मनुष्यं विना, मनुष्याच्च भयमस्तीत्यर्थः । अध्वरेषु यागेषु हविर्धानेषु सोमाभिषवशालासु । मन्त्रैः प्रातरनुवाकग्रावस्तोत्रादिभिः करणैः । द्विजातिभिः कर्तृभिः । अभिष्टुतं क्षरितं सोमम् उपहन्ति होमकाले नाशयतीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+देवदानवेति देवादिभिः कर्तृभिः । मृत्युतः मृत्योः । षष्ठ्यर्थे तसिः ।  
+अभयं भयाभावः अस्तीति गम्यमानत्वादप्रयोगः । मनुष्यादृते मनुष्यं विना,  
+मनुष्यात्तु भयमस्तीत्यर्थः । अध्वरेषु यागेषु हविर्धानेषु सोमाभिषवशालासु  
+। मन्त्रैः प्रातरनुवाकग्रावस्तोत्रादिभिः करणैः । द्विजातिभिः कर्तृभिः ।  
+अभिष्टुतं क्षरितं सोमम् उपहन्ति होमकाले नाशयतीत्यर्थः । आप्तयज्ञहरम्  
+आप्तान् दक्षिणाकालं प्राप्तान् यज्ञान् हरतीति तथा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हविर्धानेषु सोमसवनकर्मविशिष्टेषु अध्वरेषु यागेषु द्विजातिभिः कर्तृभिः  
+मन्त्रैरभिष्टुतं सोमं चन्द्रमसं यो महाबलः उपहन्ति तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1035,6 +1516,13 @@ Save from man alone (_mānuṣād ṛte_); who, of mighty strength (_mahā-bala�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The sacrifice his hands o'erthrew,
+And cruelly the Bráhmans slew. His was a heart that naught oould melt,
+Joying in woes which others felt.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1091,6 +1579,40 @@ who dare to conduct rituals for Indra and other divinities.
 
 Within the _havirdhāna_ pavilions; the spoiler of sacrifices that have reached completion (_prāpta-yajña-haram_), wicked (_duṣṭam_), a slayer of Brahmans (_brahma-ghnam_), doer of cruel deeds (_krūra-kāriṇam_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुखे वडवामुखरूपे । प्रस्कन्दितुं पतितुम् ।  
+५० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽरण्यकाण्ड एकत्रिशः सर्गः ।  
+३१ ॥ तत इति ।  
+भिष्टुतम् ।  
+सोमं हविर्धानेषु सोमाभिषवशालासूपहन्ति नाशयति । प्राप्तानदक्षिणाकालं प्राप्तान्यज्ञान्हरति तम् ।  
+२१ ॥ राक्षसी शूर्पणखा ।  
+२२ ॥ काले प्रलयकाले । पौलस्त्या राक्षसाः ।  
+२४ ॥ उपगम्याब्रवीदित्युक्तं तस्य विवरणम्—तमिति । प्रदर्शयित्वा । स्वकं वैरूप्यमिति शेषः । भयं राक्षसवधेन रामजम् । लोभस्तत्सौन्दर्यात्तद्विषयस्ताभ्यां मोहिता । अभीतं यथा भवति तथा सर्वलोकेषु चरति तच्छीला ।  
+२५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽरण्यकाण्डे द्वात्रिंशः सर्गः ।  
+३२ ॥ तत इति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आतयज्ञहरम् आतान् दक्षिणाकालं प्रातान् यज्ञान् हरतीति तथा ।  
+हविर्धानेषु सोमाभिषवशालासु । मन्त्रैः प्रातरनुवाकग्रावस्तोत्रादिभिः । अभिष्टुतं सोममुपहन्ति नाशयति । प्रातयज्ञहरं दक्षिणकालप्रातयज्ञहरमित्यर्थः । आतयज्ञहरमिति पाठेसओ-देवदानवादिभिस्सह मृत्युतो भयम् । तत्रापवादमाह मानुषाहते मक्ष्यत्वेनालक्ष्यत्वात्ततोऽवध्यत्वं । प्रार्थनादिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कर्कशं निर्दाक्षिण्यम् । निरनुक्रोशं निर्दयम् । रावणं रावकं सा ददर्श  
+महाबलमित्युपसंहारः, अतो न सर्गादिस्थेन ददर्शेतिपदेन पौनरुक्त्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्राप्तयज्ञहरम् आसन्नसमाप्तिकालिकयागविध्वंसकमत एव क्रूरकारिणम् अत एव  
+कर्कशम् अतिरूक्षम् अत एव निरनुक्रोशं दयारहितम् अत एव जनानामहिते रतम् अत  
+एव सर्वलोकभयावहं क्रूरं भ्रातरं रावणं राक्षसी सा शूर्पणखा ददर्श? ।  
+सार्धसप्तदशश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1100,6 +1622,18 @@ Within the _havirdhāna_ pavilions; the spoiler of sacrifices that have reached 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+She saw the ruthless monster there, 
+Dread of the worlds, unused to spare.
+
+In robes of heavenly texture dressed, 
+Celestial wreaths adorned his breast.
+
+He sat a shape of terror, like 
+Destruction ere the worlds it strike.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1159,6 +1693,17 @@ apatyam pumaan raavaNaH* 'Ravana's son is Raavana.'
 
 Harsh (_karkaśam_), pitiless (_niranukrośam_), delighting in the harm of creatures (_prajānām ahite ratam_)—Rāvaṇa, who makes all beings cry out and brings terror to all the worlds (_sarva-bhūtānāṃ sarva-loka-bhayāvaham_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वभूतानां रावणमाक्रोशशब्दकारिणम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नरवाहनं कुबेरम् ।  
+नलिनीं चैत्ररथवनमध्यवर्तिनीं सरसीमित्यर्थः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1177,6 +1722,18 @@ Approaching her resplendent brother seated like Death at cosmic dissolution amid
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+She saw him in his pride of place, 
+The joy of old Pulastya's race,
+
+Begirt by counsellor and peer, 
+Rávan, the foeman's mortal fear,
+
+And terror in her features shown, 
+The giantess approached the throne.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1220,6 +1777,13 @@ for the Eventual-Time. [3-32-22b, 23a]
 **22:** That _rākṣasī_ beheld her cruel brother of mighty strength (_bhrātaraṃ krūraṃ mahā-balam_), adorned with celestial garments and ornaments (_divya-vastrābharaṇam_) and graced with celestial garlands (_divya-mālyopaśobhitam_)—
 
 **23:** Seated royally upon his throne (_āsane sūpaviṣṭam_) like Death upraised at the time of cosmic dissolution (_kāle kālam ivodyatam_), that lord of _rākṣasas_, of high fortune (_mahā-bhāgam_), the delight of Pulastya&#x27;s race (_paulastya-kula-nandanam_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । काले प्रलयसमये उद्यतं प्राप्तं प्रसिद्धं कालं महामृत्युमिव आसने  
+सूपविष्टं राक्षसेन्द्रं मन्त्रिभिः परिवारितं तं रावणम् उपगम्याब्रवीत् ।  
+सार्धश्लोकद्वयमेकान्वयि
 </details>
 </details>
 
@@ -1281,6 +1845,21 @@ Approaching (_upagamya_) Rāvaṇa, the slayer of foes (_śatru-hantāram_), who
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then Súrpanakhá bearing yet 
+Each deeply printed trace
+
+Where the great-hearted chief had set 
+A mark upon her face,
+
+Impelled by terror and desire, 
+Still fierce, no longer bold,
+
+To Rávan of the eyes of fire 
+Her tale, infuriate, told,
+</details>
+
 <details><summary>मूलम्</summary>
 
 तमब्रवीद् दीप्तविशाललोचनं  
@@ -1339,6 +1918,38 @@ Shuurpanakha spoke this very caustic sentence to Ravana, whose eyes are broad an
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having displayed [her mutilation] (_pradarśayitvā_), Śūrpaṇakhā—who was wont to roam without fear (_abhīta-cāriṇī_), but had been disfigured by the high-souled hero (_mahātmanā virūpitā_) and was infatuated by fear and passion (_bhaya-lobha-mohitā_)—spoke to him of blazing, wide eyes (_dīpta-viśāla-locanam_) a most terrible speech (_sudāruṇaṃ vākyam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमदारण्यकाण्डे द्वात्रिशं  
+सर्गः ॥ ३२ ॥
+
+पुनः सर्गान्ते सङ्ग्रहश्लोकः तमिति । प्रदर्शयित्वा स्वकं वैरूप्यमिति  
+शेषः । विरूपितेत्युक्तेः अभीततया सर्वपुरुषेषु सर्वलोके चारो ऽस्या  
+अस्तीति सा
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे रत्नमेखलाख्याने  
+आरण्यकाण्डव्याख्याने द्वात्रिंशः सर्गः ॥ ३२ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रदर्शयित्वा स्वकं वैरूप्यमिति शेषः । अभीतचारिणी भयराहित्येन सर्वपुरुषगामिनी
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायामारण्यकाण्डव्याख्यायां द्वात्रिंशस्सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह--तमिति । दीप्ते प्रकाशिते विशाले लोचने यस्य तं रावणं  
+भयलोभमोहिता भयेन राक्षसविनाशजनितभीत्या लोभेन  
+अतिसुन्दररामविषयकप्राप्त्युत्कटेच्छया च मोहिता कर्तव्यविषयकाविवेकं  
+प्राप्ता अभीतचारिणी अभीताचरणशीला महात्मना विरूपिता शूर्पणखा  
+प्रदर्शयित्वा रामकृतं स्ववैरूप्यं प्रदर्श्य सुदारुणं वाक्यमब्रवीत्
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावारण्यकाण्डे  
+द्वात्रिंशः सर्गः
 </details>
 </details>
 

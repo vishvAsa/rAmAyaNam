@@ -99,6 +99,25 @@ way."
 
 To them spoke Hanūmān, foremost of monkeys and bull among Vānaras (_tān uvāca hariśreṣṭho hanūmān vānararṣabhaḥ_): “With minds free from anxiety (_avyagramanaso yūyam_), do you enjoy the honey, O monkeys (_madhu sevata vānarāḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आवर्जयिष्यामि निवारयिष्यामि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तानित्यादि । तान् दधिमुखकलहव्याकुलितान् । अन्ये तु तानुवाचेत्यादिना  
+पूर्वसर्गोक्तं संक्षोपेणानूद्य उपरि गच्छतीत्याचक्षते । अपरे तु सर्गमुखे  
+केचिच्छ्लोकाः पतिताः इत्याहुः ॥ ५।६२।१,२ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वानरकर्तृकरक्षकपराभवानन्तरकालिकं वृत्तान्तमाह-- तामित्यादिभिः । हे  
+वानराः युष्माकं परिपन्थिनः रिपून् अहम् आवर्जयिष्यामि अतो यूयं मधु सेवत  
+पिबत इति वचो हनूमान् तान् वानरान् उवाच । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -178,6 +197,28 @@ certainly by me. Wherefore then, moreover, on such an occasion?"
 
 **3:** replied with a pleased spirit (_pratyuvāca prasannātmā_): “Let the monkeys drink the honey (_pibantu harayo madhu_)! Surely the word of Hanūmān, who has accomplished the task (_avaśyaṃ kṛtakāryasya vākyaṃ hanumato_), must be fulfilled by me (_mayā_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ईदृशमेतन्मात्रार्थकम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पुनरुक्तमेव विस्तरेणाह तानिति
+
+श्रुत्वेति । पिबन्त्विति प्रत्युवाचेति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+श्रुत्वेति । हनूमतो वाक्यं श्रुत्वा अङ्गदः प्रत्युवाच । तदाकारमाह--  
+कृतकार्यस्य हनूमतः अकार्यमपि वाक्यम् अस्माभिरवश्यं कर्तव्यम् । ईदृशं  
+कार्यं कर्तव्यमिति किम् अतः मधु पिबत । अर्धचतुष्टयमेकान्वयि ॥ ५।६२।२,३  
+॥
+
+अङ्गदस्येति । वानराः वचनं प्रत्यपूजयन्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -229,6 +270,11 @@ among the monkeys were delighted and answered with reverence, saying 'good, good
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 even if it were an improper deed, it ought to be done (_akāryam api kartavyam_), how much more then a matter such as this (_kim aṅgaṃ punar īdṛśam_)!” Having heard the speech from Aṅgada’s mouth (_aṅgadasya mukhāc chrutvā vacanam_), the bulls among monkeys (_vānararṣabhāḥ_)—
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अङ्गेति सम्बोधने निपातः ।
 </details>
 </details>
 
@@ -284,6 +330,37 @@ the grove abounding in honey, like the rush of a river towards a tree.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 thoroughly delighted, applauded him in return (_saṃhṛṣṭā vānarāḥ pratyapūjayan_), crying “Well said! Well said!” (_sādhu sādhv iti_). Having honored Aṅgada, the bull among monkeys (_pūjayitvāṅgadaṃ vānararṣabham_), all the monkeys (_sarve vānarāḥ_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्र मधुवनं यत्र मार्गे गमनेन मधुवनं प्राप्यते तेन मार्गेण जग्मुः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सम्यक् ।  
+१८ ॥ नखैरिति । निर्विषयं निर्गतमधुमूलादिभोग्यवस्तुकं चक्रुरित्यर्थः ।  
+२३ ॥ रामानु०-इयं संग्रहोक्तिः ।  
+२३ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे शृङ्गारतिलका० सुन्दरकाण्ड० एकषष्टितमः सर्गः ।  
+६१ ॥ तानित्यादि । तान् दधिमुखकलहव्याकुलितान् । अन्ये तु तानुवाचेत्यादिना पूर्वसर्गोक्तं संक्षेपेणानूद्य उपरि गच्छतीत्याचक्षते । अपरे तु सर्गमुखे केचिच्छ्लोकाः पतिता इत्याहुः ।  
+स तैरिति । तेन दधिमुखेन । बलाच्च प्रतिवार्यमाणैस्त्यक्तभयैः समेत्य सम्परिवार्य मदाद्वाक्यैः प्रधर्षणदोषमनवेक्ष्य प्रकृष्यत इति सम्बन्धः ।  
+२२ ॥ निर्विषयं चक्रुः निर्गतमधुफलादिभोज्यं चक्रुरित्यर्थः ।  
+२३ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायाम् एकषष्टितमः सर्गः ।  
+६१ ॥ पुनरुक्तमेव विस्तरेणाह-तानिति ।
+
+जग्मुर्मधुवनमिति प्रदेश भेदविवक्षया । यद्वा दधिमुखनिवारणेन भीतानां हनुमदङ्गदाभ्यां पुनरनुज्ञाप नेन पुनर्जग्मुरित्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+जग्मुर्मधुवनमिति पुनर्वचनं प्रदेशभेदविवक्षयेति द्रष्टव्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पूजयित्वेति । अङ्गदं पूजयित्वा यत्र मधुवनं तत्र वानरर्षभाः सर्वे वानराः  
+नदीवेग इव जग्मुः
 </details>
 </details>
 
@@ -357,6 +434,41 @@ with their prowess, drank honey and the partook juicy fruits there.
 
 **7:** Having seen and heard of Maithilī (_dṛṣṭvā śrutvā ca maithilīm_), and through the prince’s license (_atisargāc ca_), those agile monkeys (_paṭavaḥ_) all drank the honey then (_papuḥ sarve madhu tadā_) and took the juicy fruit (_rasavat phalam ādaduḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते पटवो हनूमांश्च मैथिलीं दृष्ट्वान्ये तन्मुखात्तां लङ्कास्थां श्रुत्वा महत्कार्यकरणेन भयराहित्यादतिसर्गादङ्गदानुज्ञानान्मधुवनं प्रविष्टाः पालान्बलादाक्रम्य बद्ध्वा मधु पपु रसवत्फलं चाददुः । भक्षणार्थमिति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वीर्यतः बलात् । अतिसर्गादङ्गदाभ्यनुज्ञानात् । दृष्ट्वा श्रुत्वा च मैथिलीं दर्शनश्रवणाभ्यां च हेतुना । वनपालानाक्रम्य आक्षिप्य ।  
+ते प्रविष्टाः पटवः समर्थाः हरयः मैथिलीं दृष्ट्वा स्ववर्गस्थहनुमद्दर्शनेन सर्वे हृष्टवन्तः श्रुत्वा हनुमन्मुखेन अतिसर्गादङ्गदाभ्यनुज्ञानात् मधुवनं प्रविष्टाः वीर्यतः बलात् पालानाक्रम्य मधु पपुः रसवत्फलमाददुरिति योजना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वीर्यतः बलात् । अतिसर्गादङ्गदाभ्यनुज्ञानात् । दृष्ट्वा श्रुत्वा च  
+मैथिलीं दर्शनश्रवणाभ्यां च हेतुना । वनपालानाक्रम्य आक्षिप्य ॥ ५।६२।६,७  
+॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ते प्रविष्टाः पटवः समर्थाः हरयः मैथिलीं दृष्ट्वा स्ववर्गस्थहनुमद्दर्शनेन सर्वे हृष्टवन्तः श्रुत्वा हनुमन्मुखेन अतिसर्गादङ्गदाभ्यनुज्ञानात् मधुवनं प्रविष्टाः वीर्यतः बलात्पालानाक्रम्य मधु पपुः रसवत्फलमाददुरिति योजना ॥ ५।६२।६,७ ॥
+
+मधुवने सक्तान् मधुरक्षणार्थं लग्नान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । मैथिलीं दृष्ट्वा श्रुत्वा च आगताः सर्वे वानराः अतिसर्गात्  
+अङ्गदाज्ञातः शक्तितः सामर्थ्यात् पालान् मधुवनरक्षकान् आक्रम्य  
+त्वितरकर्तृकमिति विवेकः । सार्धश्लोक एकान्वयी ॥ ५।६२।६,७ ॥
+
+उत्पत्येति । समागतान् शतशो वनपालान् ताडयन्तः सर्वे वानराः ततस्तस्मिन्  
+मधुवने सक्ता बभूवुरिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -411,6 +523,17 @@ together and banged them.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And springing up then (_utpatya ca tataḥ_), all of them, intent upon the honey-grove (_sarve saktā madhuvane tadā_), began beating by the hundreds (_te tāḍayantaḥ śataśaḥ_) the grove-keepers who had gathered there (_vanapālān samāgatān_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मधुवने सक्ता भक्षणार्थं लग्नाः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सक्तान् वनपालने रतान् ।  
+मधुवने सक्तान् मधुरक्षणार्थं लग्नान् ।
 </details>
 </details>
 
@@ -473,6 +596,12 @@ Drona= A wooden vessel containing 1024 Mushtis/fists of honey.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Scooping up with their arms (_bāhubhiḥ parigṛhya_) honeycombs the size of a _droṇa_ (_madhūni droṇamātrāṇi_), some monkeys there in bands (_te kapayaḥ kecit saṅghaśas tatra_) drink joyfully (_pibanti hṛṣṭavat_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मधूनीति । संघशो विद्यमानाः केचित्कपये द्रोणमात्राणि अष्टाढकप्रमाणानि  
+मधूनि बाहुभिः परिगृह्य हृष्टवत् संतोषकारकं यथा भवति तथा पिबन्ति
 </details>
 </details>
 
@@ -558,6 +687,44 @@ were highly intoxicated, laid down spreading leaves on the ground.
 
 **11:** And some, wild with intoxication (_kecic cotkaṭāḥ_), pelted one another with the beeswax (_madhūcchiṣṭena jaghnur anyonyam_); others, seizing branches (_apare śākhā gṛhya_), stationed themselves at the roots of the trees (_vṛkṣamūleṣu vyavasthitāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपविध्यन्ति प्रक्षिपन्ति । मधूनि मधुपटलानि ॥ १०
+
+तुदन्तं व्यथयन्तम् । समाकुलमुत्कटमत्तचेष्टम् । दृप्तोऽतिमत्तः ।  
+२० ॥ प्रवृद्धैः प्रवृद्धमदैः ।  
+२२ ॥ मदादप्रतिवार्यो निवारयितुमशक्यो वेगो येषां तैः । तेन दधिमुखेन बलात्प्रतिवार्यमाणैः । प्रधर्षणे दोषं राजदण्डमनवेक्ष्य, अत एव त्यक्तभयैः समेत्य प्रकृष्यते स्म ।  
+२३ ॥ समापयन्तो मृतकत्पं कुर्वन्तः । महावनं निर्विषयं निर्गतमधुफलादिभोज्यम् ।  
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्ड एकषष्टितमः सर्गः ।  
+६१ ॥ पुनरुक्तमेव विस्तरेणाह-तानिति ।  
+उन्मत्तवेगा उन्मत्तानां वेगो येषां ते । यद्वातिशयितवेगा इत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मधूनि मधुपटलानि । द्रोणमात्राणि द्रोणप्रमाणानि आढकप्रमाणानि । निघ्नन्ति स्म पीतावशिष्टानि मधुपटलानि भिन्दन्ति स्म ।  
+मधूनि मधुपटलानि । निघ्नन्ति छिन्दन्ति ।
+
+अपविध्यन्ति अवक्षिपन्ति । मधूच्छिष्टेन सिक्थकेन । "मधूच्छिष्टं तु सिक्थकम्" इत्यमरः । उत्कटाः मत्ताः ।  
+अपविध्यन्ति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मधूनि मधुपटलानि । निघ्नन्ति छिन्दन्ति
+
+अपविध्यन्ति क्षिपन्ति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+घ्नन्तीनि । मधुपिङ्गलाः सहिताः सर्वे वानराः मधूनि मधुपटलानि घ्नन्ति  
+ताडयन्ति अपरे भक्षयन्ति पिबन्ति केचित्पीत्वा अपविध्यन्ति प्रक्षिपन्ति
+
+मध्विति । उत्कटाः मधुमत्ताः केचित् मधूच्छिष्टेन उच्छिष्टमधुना अन्योन्यं  
+जघ्नुः अपरे शाखाः गृह्य गृहीत्वा वृक्षमूले व्यवस्थिताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -611,6 +778,30 @@ pushing one another cheerfully and some others began to stumble.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And deeply languid from intoxication (_atyarthaṃ ca madaglānāḥ_), having spread out leaves, they lie down (_parṇāny āstīrya śerate_)—leapers of frenzied impetuosity (_unmattavegāḥ plavagāḥ_), drunk on honey and full of glee (_madhumattāś ca hṛṣṭavat_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अङ्गदस्य स्वामिनः मुखाद्वचनं हनुमदुक्तं श्रुत्वा ।  
+सम्बन्धः ॥ २-४ ॥ जग्मुर्मधुवनमिति पुनर्वचनं प्रदेशभेदविवक्षयेति द्रष्टव्यम् ।  
+मधुमत्ताः अत एव उन्मत्तभूताः उन्मत्तसहशा इत्यर्थः । हृष्टवत् हृष्टाः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मधुमत्ताः अत एव उन्मत्तभूताः उन्मत्तसदृशा इत्यर्थः । हृष्टवत् हृष्टाः ॥ ५।६२।१२,१३ ॥
+
+अद्य किञ्चिदवाच्यं कर्म कृत्वा हसन्ति । केचित् इतरत् ग्राम्यकर्म कुर्वन्ति । केचित् अन्यत्कर्म कृत्वा तद्वदन्ति । केचिदन्यत्कर्म बुद्ध्यन्ति मनसा सङ्कल्पयन्ति ॥ ५।६२।१४,१५ ॥
+
+प्रकृष्टाः प्रहृता इत्यर्थः । देवमार्गम् अपानं दर्शिताः ॥ ५।६२।१६,१७ ॥
+
+तान् स्वसम्बन्धिनः पालान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अत्यर्थमिति । मधुमत्ताः अत एव मदग्लानाः मदहेतुकग्लानिविशिष्टाः अत एव  
+उन्मत्तभूताः उन्मत्तत्वं प्राप्ताः प्लवगाः पर्णानि आस्तीर्य शेरते
 </details>
 </details>
 
@@ -674,6 +865,18 @@ as they were by drinking honey, simply slept on the floor.
 
 Some even push and toss one another (_kṣipanty api tathānyonyam_), and others likewise stumble (_skhalanti ca tathāpare_); some utter lion-roars (_kecit kṣveḍān prakurvanti_), and some coo joyfully like birds (_kecit kūjanti hṛṣṭavat_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+क्ष्वेलां सिंहनादम् । "क्ष्वेला तु सिंहनादः स्यात्" इत्यमरः । कूजन्ति पक्षिवच्छन्दायन्ते ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्षिपन्तीति । केचित् अन्योन्यं क्षिपन्ति क्षेपयन्ति अपरे स्खलन्ति केचित्  
+क्षेडान् विलासान् प्रकुर्वन्ति केचित् हृष्टवत् हर्षकारकं यथा भवति तथा  
+कूजन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -727,6 +930,35 @@ Some were telling what they were doing, while some others were understanding som
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Some monkeys, intoxicated with honey, fell asleep on the surface of the earth (_harayo madhunā mattāḥ kecit suptā mahītale_); some bold ones laugh (_dhṛṣṭāḥ kecid dhasanti_), and some others do something else (_anye kecit kurvanti cetarat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+केचिदन्यत्कृत्वान्यद्रदन्ति । केचिदुक्तवचनार्थं विद्यमानं परित्यज्यान्यमेव बुध्यन्ते ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अन्ये अवाच्यं किंचिद् ग्राम्यं कर्म कृत्वा हसन्ति । इतरत् तद्विलक्षणं ग्राम्यं कर्म केचित्कुर्वन्ति । केचिदन्यत् ग्राम्यं कर्म कृत्वा अस्माभिरिदं कृतमिति वदन्ति उच्चारयन्ति । केचिदितरद्बुध्यन्ति एवं करिष्यामीति सङ्कल्पयन्तीत्यर्थः ।  
+अद्य किंचिदवाच्यं कर्म कृत्वा हसन्ति । केचित् इतरत् ग्राम्यकर्म कुर्वन्ति । केचित् अन्यत्कर्म कृत्वा तद्रदन्ति । केचिदन्यत्कर्म बुध्यन्ति मनसा सङ्कल्पयन्ति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्ये अवाच्यं किंचिद्ग्राम्यं कर्म कृत्वा हसन्ति । इतरत् तद्विलक्षणं  
+ग्राम्यं कर्म केचित्कुर्वन्ति । केचिदन्यत् ग्राम्यं कर्म कृत्वा  
+अस्माभिरिदं कृतमिति वदन्ति उच्चारयन्ति । केचिदितरद्रुव्यन्ति एवं  
+करिष्यामिति सङ्कल्पयन्तीत्यर्थः ॥ ५।६२।१४,१५ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हरय इति । मधुना मत्ताः केचित् हरयः हसन्ति अन्ये इतरत् रोदनादि कुर्वन्ति
+
+कृत्वेति । केचित् कृत्वा किंचित्कर्म संपाद्य वदन्ति अन्ये केचित् इतरत्  
+कृतकार्यात् भिन्नं कार्यं बुध्यन्ति । अर्धं पृथक् । ये इति । अत्र मधुवने  
+दधिमुखस्य प्रेष्याः भृत्याः ये मधुपालाः स्युः अतिष्ठन् ते ऽपि  
+भीमैर्वानरैः प्रतिषिद्धाः सन्तः दिशो गताः पलायिताः । अर्धद्वयमेकान्वयि
 </details>
 </details>
 
@@ -812,6 +1044,12 @@ very much depressed, went to Dadhimukha and complained as follows:
 
 **16:** they too, repulsed by those terrible monkeys (_te &#x27;pi tair vānarair bhīmaiḥ pratiṣiddhāḥ_), fled in all directions (_diśo gatāḥ_), dragged about by their knees (_jānubhiś ca praghṛṣṭāś ca_) and shown the pathway of the gods (_devamārgaṃ ca darśitāḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+जानुभिः प्रकृष्टाः । जानून्यवलम्ब्य कृष्टा इत्यर्थः । देव मार्गम् अपानद्वारम् । देवशब्दो वायुवाची, उपनिषदि वायुलोके देवलोकशब्द प्रयोगात् । दर्शिताः दर्शनं कारिताः । हृशेरुपसङ्ग्रचानादाणिकर्तुः कर्मत्वम् । "ण्यन्ताతकर्तुश्च कर्मणः" इति तस्यैवाभिधेयत्वं च ॥ १६-१८ ॥ क्षिपन्ति ।  
+प्रकृष्टाः प्रहता इत्यर्थः । देवमार्गम् अपानं ति०–जानुभिः प्रघृष्टाः जानुषु गृहीत्वा आकृष्टाः । देवमार्गं दर्शिताः पादौ गृहीत्वोर्ध्वं प्रक्षिप्ता इत्यर्थः ॥ स०–जानुभिः प्रघृष्टाः पश्चात्ताडितास्सन्तो देवमार्गं सुरवर्म दर्शिताः पश्चाज्जानुसन्ताडने मुखोर्ध्वीभवनेन आकाशावलोकनस्य जायमानत्वादेवमुक्तिः । पायुद्वारं वा । कपीनां हेलनसमये गुदप्रदर्शनस्य भागवतदशमोत्तरार्धे बलरामद्विविदप्रस्तावे अन्यत्रापि बहुशो दृष्टत्वात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -870,6 +1108,18 @@ by our knees and further tossed up in the air."
 
 Supremely terrified, having gone to Dadhimukha, they spoke this word (_abruvan paramodvignā gatvā dadhimukhaṃ vacaḥ_): “By those to whom Hanūmān granted license (_hanūmatā dattavaraiḥ_), Madhuvana has been violently devastated (_hataṃ madhuvanaṃ balāt_), and we ourselves were dragged by the knees (_vayaṃ ca jānubhir ghṛṣṭāḥ_) and shown the pathway of the gods (_devamārgaṃ ca darśitāḥ_)!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जानुभिरिति । जानुभिः जानुग्रहणैः प्रघृष्टाः आकृष्टा अनन्तरं देवमार्गम्  
+आकाशं दर्शिताः प्रक्षेपेण प्रापिता इत्यर्थः । अत एव परमोद्विग्नाः केचित्  
+रक्षकाः दधिमुखं गत्वा प्राप्य हनूमता दत्तः वरः यथेच्छं मूलफलादिस्वीकारो  
+येभ्यः तैः मधुवनं हतं विनाशितं वयं च जानुभिर्घृष्टाः सन्तः देवमार्गं  
+प्रदर्शिताः इति वचः अब्रुवन् । अर्धचतुष्टयमेकान्वयि ॥ ५।६२।१६,१७ ॥
+
+तदेति । तदा रक्षकगमनानन्तरकाले मधुवनं हतं श्रुत्वा क्रुद्धो वनपो दधिमुखः  
+तानागतान् हरीन् सान्त्वयामास
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -924,6 +1174,11 @@ and thereafter consoled those monkeys (as follows):
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the monkey Dadhimukha, the guardian of the grove there (_tadā dadhimukhaḥ vanapas tatra vānaraḥ_), enraged upon hearing that Madhuvana was devastated (_kruddho hataṃ madhuvanaṃ śrutvā_), consoled those monkeys (_sāntvayāmāsa tān harīn_):
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततो दधिमुखः क्रुद्धो वनपस्तत्र वानरः ।
 </details>
 </details>
 
@@ -988,6 +1243,17 @@ their strength and are consuming the honey."
 
 “Come, come here, let us go (_etāgacchata gacchāmaḥ_)! By force I shall ward off (_balenāvarayiṣyāmi_) those overly arrogant monkeys (_vānarān atidarpitān_) who are feasting upon our choicest honey (_prabhuñjānān madhūttamam_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतागच्छत । अग्रे इति शेषः । गच्छामः । वयमप्यागच्छाम इत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सान्त्वप्रकारमाह-- एतेति । यूयम् एत वानरान् गच्छत वयं गच्छामः मधूत्तमं  
+प्रभुञ्जानान् वानरान् वयमावारयिष्यामः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1039,6 +1305,12 @@ heroism, quickly went again to madhuvana along with him.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having heard this speech of Dadhimukha (_śrutvā dadhimukhasyedaṃ vacanam_), those heroic bulls among monkeys (_vānararṣabhāḥ vīrāḥ_) went once again to Madhuvana (_punar madhuvanaṃ yayuḥ_) accompanied by him (_tenaiva sahitāḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+श्रुत्वेति । दधिमुखस्य वचनं श्रुत्वा तेन दधिमुखेन सह वानरर्षभाः मधुवनं  
+पुनर्ययुः
 </details>
 </details>
 
@@ -1094,6 +1366,15 @@ in Madhuvana. All his follower-monkeys also ran with him.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And in their midst Dadhimukha (_madhye caiṣāṃ dadhimukhaḥ_), firmly grasping a huge tree (_supragṛhya mahātarum_), rushed forward with speed (_samabhyadhāvan vegena_), and with him all those leapers as well (_sarve te ca plavaṃgamāḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मध्य इति । तेषां प्रेष्याणां मध्ये स्थितः दधिमुखः महातरुं सुप्रगृह्य  
+वेगेन समभ्यधावत् प्लवङ्गमाश्च समभ्यधावन् ॥ ५।६२।२१,२२ ॥
+
+तत्प्रकारमाह-- ते इति । पाणिभिः शिलापादपांश्च गृहीत्वा यत्र कपिकुञ्जराः  
+तत्र क्रुद्धाः सन्तो ऽभ्यगमन्
 </details>
 </details>
 
@@ -1204,6 +1485,17 @@ trees, palm trees and rocks as their weapons.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Forcibly seeking to restrain them (_balān nivārayantaś ca_), biting their lips in rage (_saṃdaṣṭauṣṭhapuṭāḥ kruddhāḥ_), and threatening them again and again (_bhartsayanto muhur muhuḥ_), the monkeys fell upon the monkeys (_āsedur harayo harīn_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हरयः पालाः । हरीन्हनुमदादीन् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बलादिति । क्रुद्धाः अत एव संदष्टौष्ठपुटाः अत एव मुहुर्मुहुर्भर्त्सयन्तः  
+वारयन्तो हरयः हरीन् आसेदुः प्रापुः
 </details>
 </details>
 
@@ -1322,6 +1614,21 @@ with speed.
 
 As that mighty-armed and powerful monkey rushed at him with speed, tree in hand (_savṛkṣaṃ taṃ mahābāhum āpatantaṃ mahābalaṃ vegavantam_), the enraged Aṅgada seized him with both arms (_vijagrāha bāhubhyāṃ kupito &#x27;ṅgadaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जानुभिः प्रकृष्टाः । जानून्यवलम्ब्य कृष्टा इत्यर्थः । देवमार्गम्  
+अपानद्रारम् । देवशब्दो वायुवाची । उपनिषदि वायुलोके देवलोकशब्दप्रयोगात् ।  
+दर्शिताः दर्शनं कारिताः । दृशेरुपसङ्ख्यानादणिकर्तुः कर्मत्वम् ।  
+"ण्यन्तात्कर्तुश्च कर्मणः " इति तस्यै वाभिधेयत्वं च
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । दधिमुखं दृष्ट्वा हनुमत्प्रमुखाः अभ्यधावन्त
+
+सेति । सवृक्षं वृक्षसहितमापतन्तं तं दधिमुखम् अङ्गदो विजग्राह
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1378,6 +1685,12 @@ in his hand.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Blinded by intoxication (_madāndhaḥ_), he showed no compassion (_na kṛpāṃ cakre_), thinking “This is my venerable elder” (_āryako &#x27;yaṃ mameti saḥ_); instead, he swiftly slammed him down with force upon the surface of the earth (_athainaṃ niṣpipeṣāśu vegena vasudhātale_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मदान्धा इति । मदान्धो दधिमुखः ममायमार्यकः स्वामीति बुद्ध्या कृपां न  
+चक्रे अथातः सो ऽङ्गदः एनं दधिमुखं वेगेन वसुधातले निष्पिपेष
 </details>
 </details>
 
@@ -1436,6 +1749,11 @@ the ground.
 
 With his arms, thighs, and face shattered (_sa bhagnabāhūrumukhaḥ_), bewildered and drenched in blood (_vihvalaḥ śoṇitokṣitaḥ_), that mighty hero, the elephant among monkeys (_mahāvīro kapikuñjaraḥ_), swooned away for a moment (_pramumoha muhūrtam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । भग्नबाहूरुमुखः अत एव शोणितोक्षितो दधिमुखः प्रमुमोह
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1491,6 +1809,12 @@ arms, thighs and shoulders, drenched as he was in blood, lost his consciousness 
 
 Released somehow by those monkeys (_sa kathaṃcid vimuktas tair vānaraiḥ_), that bull among monkeys (_vānararṣabhaḥ_) withdrew to a solitary spot (_ekāntam āgatya_) and spoke to his own attendants who had gathered round (_uvāca svān bhṛtyān samupāgatān_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । तैः अङ्गदप्रमुखैः कथंचिद्विमुक्तः स दधिमुखः एकान्तमागत्य स्वान्  
+भृत्यानुवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1539,6 +1863,16 @@ and resisted those monkeys, who were highly intoxicated because of drinking of h
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Come, come here, let us go (_etāgacchata gacchāmaḥ_) to where our lord, the monkey Sugrīva (_bhartā no yatra vānaraḥ sugrīvaḥ_) of broad neck (_vipulagrīvaḥ_), abides together with Rāma (_saha rāmeṇa tiṣṭhati_)!
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आर्यकः सुग्रीवमातुलत्वात्पूज्यः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदाकारमाह-- एत इति । यत्र सुग्रीवः तत्र गच्छामः
 </details>
 </details>
 
@@ -1603,6 +1937,16 @@ to a solitary place and spoke to his messengers who came there (as follows):
 
 We shall report the entire offense of Aṅgada (_sarvaṃ caivāṅgade doṣaṃ śrāvayiṣyāma_) before the King (_pārthive_); hearing our word, the wrathful monarch (_amarṣī vacanaṃ śrutvā_) will have the monkeys put to death (_ghātayiṣyati vānarān_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हृष्टवत् हर्षयुक्तमिति क्रियाविशेषणम् । हृष्टाहमिति वार्थः । क्षिपन्ति उत्क्षिप्य पातयन्ति । स्खलन्ति पादेन नुदन्तीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गच्छाम इति तैः साहित्येन बहुवचनम् । आत्मनि बहुवचनं वा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1651,6 +1995,13 @@ our lord of the monkeys stays together with Rama."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 For this Madhuvana is dearly beloved of the high-souled Sugrīva (_iṣṭaṃ madhuvanaṃ hy etat sugrīvasya mahātmanaḥ_)—an ancestral heritage from father and grandfather (_pitṛpaitāmahaṃ divyam_), heavenly and unassailable even by the gods (_devair api durāsadam_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तान् स्वसम्बन्धिनः पालान् ॥ १८-२६ ॥ आर्यकः सुग्रीव
+
+गच्छाम इति तैः साहित्येन बहुवचनम् । आत्मनि बहुवचनं वा ॥ १९-३३ ॥ दर्शिताः ।
 </details>
 </details>
 
@@ -1707,6 +2058,12 @@ king will get the monkeys killed."
 
 Sugrīva will have all these honey-greedy monkeys (_sa vānarān imān sarvān madhulubdhān_), whose life-span is spent (_gatāyuṣaḥ_), put to death with punishment (_ghātayiṣyati daṇḍena sugrīvaḥ_) along with their friends and kinsmen (_sasuhṛjjanān_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्व इति । वयं सर्वे अङ्गदे दोषं पार्थिवे सुग्रीवसमीपे श्रावयिष्याम  
+श्रावयिष्यामः अतः अमर्षी सुग्रीवः वानरान् अङ्गदादीन् घातयिष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1762,6 +2119,43 @@ from his father and grand father. It is so charming, but is dangerous to be appr
 
 For these evil-souled ones who flout the king’s command deserve death (_vadhyā hy ete durātmāno nṛpājñāparipanthinaḥ_); thus my wrath, born of righteous indignation (_amarṣaprabhavo roṣaḥ_), will bear fruit (_saphalo me bhaviṣyati_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१३ ॥ इतरद्रोदनम् ।  
+१५ ॥ प्रतिषिद्धास्ताडनादिना निरस्ताः । जानुभिः प्रघृष्टा जानुषु गृहीत्वा आकृष्टाः । देवमार्गमपानद्वारमिति तीर्थः । देवमार्गं दर्शिताः । पादौ गृहीत्वोर्ध्वं प्रक्षिप्ता इत्यर्थः । कर्णावङ्गुलिभिर्घृष्ट्वोर्ध्वंकृता इति वार्थ इत्यन्ये ।  
+१७ ॥ तान्स्वसंबन्धिनः पालान् ।  
+२० ॥ सर्वे ते च । समभ्यधावन्निति शेषः ।  
+२५ ॥ आर्यकः सुग्रीवमातुलत्वात्पूज्यः ।  
+२८ ॥ भर्ता राजा ।  
+नृपाज्ञापरिपन्थिनस्तदाज्ञाविरुद्धकर्तारः । अमर्षप्रभवोऽक्षमाजन्यः
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वध्या ह्येत इति । अमर्षप्रभवः अक्षमा जन्यः । रोषस्य तज्जन्यत्वं च यो यस्मै न सहते तस्मै क्रुद्ध्यतीति प्रसिद्धम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वध्या ह्येत इति । अमर्षप्रभवः अक्षमाजन्यः । रोषस्य तज्जन्यत्वं च यो  
+यस्मै न सहते तस्मै क्रुद्ध्यतीति प्रसिद्धम् ॥ ५।६२।३५,३६ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अमर्षप्रभवः अक्षमाजन्यः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह-- इष्टमिति । हि यतएतत् विनाशितं मधुवनं सुग्रीवस्य  
+इष्टम् अतः इमान् वानरान् सुग्रीवो घातयिष्यति । अर्धचतुष्टयमेकान्वयि ॥  
+५।६२।३२,३३ ॥
+
+वध्या इति । नृपाज्ञया परिपन्थिनः विरोधिनः एते वध्या अत एव मे रोषः सफलो  
+भविष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1816,6 +2210,11 @@ That Sugreeva can get these monkeys together with their companions, killed as a 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having spoken thus to the grove-keepers (_evam uktvā vanapālān_), Dadhimukha of mighty strength (_dadhimukho mahābalaḥ_) sprang up suddenly and departed through the sky (_jagāma sahasotpatya_), accompanied by the grove-keepers (_vanapālaiḥ samanvitaḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । दधिमुखः एवमुक्त्वा जगाम
 </details>
 </details>
 
@@ -1880,6 +2279,11 @@ punished. Our wrath, springing from our impatience, will indeed become fruitful.
 
 Within the mere space of a twinkling of an eye (_nimeṣāntaramātreṇa_), that forest-dweller (_sa hi vanālayaḥ_) reached the spot where the wise monkey Sugrīva, son of the thousand-rayed Sun (_sahasrāṃśusuto dhīmān sugrīvo yatra vānaraḥ_), was abiding.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निमेषान्तरेति । निमेषान्तरमात्रेण निमेषावकाशमात्रेण । वनालयः वानरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1934,6 +2338,14 @@ once, went (to Kishkindha) together with the garden-guards.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding Rāma and Lakṣmaṇa and Sugrīva as well (_rāmaṃ ca lakṣmaṇaṃ caiva dṛṣṭvā sugrīvam eva ca_), he dropped down from the sky (_ākāśān nipapāta ha_) onto the level surface of the earth (_samapratiṣṭhāṃ jagatīm_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामं चेति । समप्रतिष्ठां समतलाम् । जगतीं भूमिम् ।
+
+गतायुष इत्यधिक्षेपवचनम् ।  
+मातुलत्वात्पूज्यः ॥ २७-३० ॥ भर्ता राजा ॥ ३१-३४ ॥ अमर्षप्रभवः अक्षमाजन्यः ॥ ३५-३७ ॥ समप्रतिष्ठां समस्थदां समतलाम् । जगतीं भुवम् ।
 </details>
 </details>
 
@@ -2028,6 +2440,34 @@ sky.
 **37:** Having alighted (_sa nipatya_), that mighty hero, the monkey Dadhimukha (_mahāvīraḥ harir dadhimukhaḥ_), supreme lord of the guards (_pālānāṃ parameśvaraḥ_), surrounded by all those guards (_sarvais taiḥ parivāritaḥ pālaiḥ_)—
 
 **38:** assuming a downcast face (_sa dīnavadano bhūtvā_) and placing his folded hands upon his head (_kṛtvā śirasi cāñjalim_), swiftly pressed those two feet of Sugrīva with his head (_sugrīvasyāśu tau mūrdhnā caraṇau pratyapīḍayat_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलके  
+सुन्दरकाण्डव्याख्याने द्विषष्टितमः सर्गः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+समप्रतिष्ठां समास्पदां समतलाम् । जगतीं भुवम्
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां द्विषष्टितमः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निमेषेति । स दधिमुखः यत्र सुग्रीवः तत्र निमेषान्तरमात्रेण प्राप्तः
+
+राममिति । रामप्रभृतिं दृष्ट्वा समप्रतिष्ठां समतलां जगतीं भूमिं निपपात  
+प्राप्नोत्
+
+समिति । तैः भृत्यैः परिवारितः दधिमुखः संनिपत्य दीनवदनो भूत्वा शिरसि  
+अञ्जलिं कृत्वा मूर्ध्ना सुग्रीवस्य चरणौ प्रत्यपीडयत् ।  
+अर्धचतुष्टयमेकान्वयि ॥ ५।६२।३८,३९ ॥
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ सुन्दरकाण्डे  
+द्विषष्टितमः सर्गः
 </details>
 </details>
 

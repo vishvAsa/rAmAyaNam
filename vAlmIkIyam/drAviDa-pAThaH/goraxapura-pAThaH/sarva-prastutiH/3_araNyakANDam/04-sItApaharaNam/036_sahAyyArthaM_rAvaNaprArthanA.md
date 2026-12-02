@@ -44,6 +44,15 @@ Appealing to Mārīca as his supreme refuge in distress, Rāvaṇa recounts how 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'Hear me, Márícha, while I speak, 
+And tell thee why thy home I seek.
+
+Sick and distressed am I, and see 
+My surest hope and help in thee.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मारीच श्रूयतां तात वचनं मम भाषतः ।  
@@ -87,6 +96,12 @@ addressing Maareecha. [3-36-1]
 
 ‘O Mārīca, dear friend (_tāta_), listen to my words as I speak (_vacanaṃ mama bhāṣataḥ_); I am in distress (_ārto &#x27;smi_), and for me in my distress you indeed are the supreme refuge (_paramā gatiḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रावणोक्तिप्रकारमाह--मारीचेत्यादिभिः । हे मारीच हे तत भाषतो मम वचनं  
+श्रूयताम् । तत्र हेतुः अहमार्तो ऽस्मि आर्तस्य मम भवानेव परमा गतिः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -98,6 +113,17 @@ addressing Maareecha. [3-36-1]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Of Janasthán I need not tell, 
+Where Súrpanakhá, Khara dwell,
+
+And Dúshan with the arm of might. And Tris'iras, the fierce in fight,
+
+Who feeds on human flesh and gore, 
+And many noble giants more,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -124,6 +150,35 @@ addressing Maareecha. [3-36-1]
 
 **3:** And the mighty-armed, flesh-eating (_piśitāśanaḥ_) _rākṣasa_ Triśiras, along with many other valiant night-roamers (_niśācarāḥ_) of unerring aim (_labdha-lakṣāḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जानीषे इति । भ्रात्रादयो मन्नियोगाज्जनस्थानं प्राप्य वसन्तीति त्वं जानीषे किलेत्यन्वयः ।
+
+लब्धलक्षा लब्धयुद्धोत्साहाः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कर्तव्यं वक्ष्यन् पूर्ववृत्तं स्मारयति–जानीष इत्यादिना, अनुवर्तिनामित्यन्तमेकं वाक्यम् । खरा दूषश्चतुर्दशसहस्रराक्षसान्ताः जनस्थाने नित्यवासं यथा तथा वसन्तीति जानीष इत्यन्वयः । रतिवासमिति पाठे–रत्या प्रीत्या वासो यस्मिन् कर्मणि तत्तथा ॥ २–५ ॥ ते त्विति । वसमानाः । ताच्छील्ये शानच् । संयुगे रामेण सह सङ्गताः रामेण सह युद्धमकुर्वन्नित्यर्थः । परम् अत्यन्तम् । आयत्ताः सन्नद्धाः । प्रहरणं आयुधम् ।
+
+लब्धलक्षाः लब्धावसराः । प्रातयुद्धोत्साहा इति यावत् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+॥ १,२ ॥
+
+लब्धलक्षाः लब्धावसराः । प्राप्तयुद्धोत्साहा इति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जानीष इति । यत्र खरादयः लब्धलक्षाः प्राप्तयुद्धोत्साहा अन्ये च बहवः  
+शूराः महारण्ये ये धर्मचारिणः तान्मुनीन्बाधमानाः बाधयितुं  
+मन्नियोगेनाधिवासं निरन्तरं वासं वसन्ति कुर्वन्ति तं जनस्थानं त्वं जानीषे  
+। श्लोकत्रयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -133,6 +188,15 @@ addressing Maareecha. [3-36-1]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who roam in dark of midnight through 
+The forest, brave and strong and true.
+
+By my command they live at ease 
+And slaughter saints and devotees.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -179,6 +243,16 @@ righteous path to torture, of course, all this as assigned by me. [3-36-2, 3, 4]
 
 Dwell in permanent residence (_adhivāsaṃ ca_) by my command (_man-niyogena_), those _rākṣasas_ harassing (_bādhamānāḥ_) the sages who practice _dharma_ (_munīn ye dharma-cāriṇaḥ_) in the great forest—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ तत्र स्थित्वा क्रियमाणं वृत्तं च जानीषे इत्याह—अधिवासं चेति । मुनीन्बाधमाना बाधहेतवे । हेतौ शानच् । अधिवासं च कुर्वन्ति । मन्नियोगादिति शेषः । अधिवास उपद्रव इति कतकः । ‘रतिवासम्’ इति पाठे रतिवासं रत्या प्रीत्या वासो यत्र कर्मणि तथा ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रतिवासं च राक्षसाः इति पाठः–रत्या प्रीत्या वासो यस्मिन् कर्मणि तत्तथोक्तम् । चतुर्दश सहस्राणि वसन्तीत्यनुषज्यते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -188,6 +262,12 @@ Dwell in permanent residence (_adhivāsaṃ ca_) by my command (_man-niyogena_),
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Those twice seven thousand giants, all 
+Obedient to their captain's call,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -235,6 +315,32 @@ are the troublemakers to the sages of Dandaka forest or to the intruders therein
 
 Fourteen thousand (_caturdaśa sahasrāṇi_) _rākṣasas_ of terrible deeds (_bhīma-karmaṇām_), valiant, of unerring aim (_labdha-lakṣāṇām_), and obedient to Khara&#x27;s will (_khara-cittānuvartinām_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कर्तव्यं वक्ष्यन् पूर्ववृत्तं स्मारयति जानीष इत्यादिना,  
+अनुवर्तिनामित्यन्तमेकं वाक्यम् । खरादयश्चतुर्दशसहस्रराक्षसान्ताः  
+जनस्थाने नित्यवासं यथा तथा वसन्तीति जानीष इत्यन्वयः । रतिवासमिति पाठे  
+रत्या प्रीत्या वासो यस्मिन् कर्मणि तत्तथा
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रतिवासं च राक्षसाः इति पाठः रत्या प्रीत्या वासो यस्मिन् कर्मणि तत्तथोक्तम् । चतुर्दशसहस्राणि वसन्तीत्यनुषज्यते ॥ ३।३६।४,५ ॥
+
+संयुगे रामेण सह सङ्गताः तेन सह समरमकार्षुरित्यर्थः । वसमाना वसन्तः । परमत्यर्थम् । आयत्ताः सन्नद्धाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चतुर्दशेति । लब्धलक्षाणां प्राप्तयुद्धोत्साहानां खरचित्तानुवर्तिनां  
+खरानुयायिनां येषां रक्षसां चतुर्दशसहस्राणि इदानीं जनस्थाने सन्तीति शेषः,  
+ते वसमानाः वसन्तः महाबलाः नानाशस्त्रप्रहरणाः खरप्रमुखराक्षसाः परमायत्ताः  
+सन्तः संयुगे रामेण सह संगताः येन हेतुना संजातरोषेण मानुषेण पदातिना रामेण  
+परुषमपि किंचिदनुक्त्वा तूष्णीमेवेत्यर्थः, शरैर्धनुर्व्यापारितम् अत एव  
+दीप्तैः शरै रक्षसां चतुर्दशसहस्राणि निहतानि खरश्च निहतो दूषणश्च निपातितः  
+त्रिशिरसं च हत्त्वा दण्डका निर्भयाः कृताः । सार्धश्लोकपञ्चकमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -244,6 +350,24 @@ Fourteen thousand (_caturdaśa sahasrāṇi_) _rākṣasas_ of terrible deeds (_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Joying in war and ruthless deeds 
+Follow where mighty Khara leads.
+
+Those fearless warrior bands who roam 
+Through Janasthán their forest home,
+
+In all their terrible array 
+Met Ráma in the battle fray.
+
+Girt with all weapons forth they sped 
+With Khara at the army's head.
+
+The front of battle Ráma held: 
+With furious wrath his bosom swelled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -297,6 +421,23 @@ another point to discuss whether Akampana's episode is an original work or an in
 
 Now those mighty ones (_mahā-balāḥ_) dwelling (_vasamānāḥ_) in Janasthāna met in battle (_saṅgatāḥ... saṃyuge_) with Rāma, fully prepared (_paramāyattāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चतुर्दश सहस्राणि यानि सन्ति ते त्विदानीमित्यन्वयः । वसमाना वसन्तः । रामेण संयुगे संगताः । तेन सह समरमकार्षुरित्यर्थः । परमप्यर्थमायत्ताः संनद्धाः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+संयुगे रामेण सह सङ्गताः तेन सह समर मकार्षुरित्यर्थः । वसमाना वसन्तः । परमत्यर्थम् । आयत्ताः सन्नद्धाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ते त्विति । वसमानाः । ताच्छील्ये शानच् । संयुगे रामेण सह सङ्गताः रामेण  
+सह युद्धमकुर्वन्नित्यर्थः । परम् अत्यन्तम् । आयात्ताः सन्नद्धाः ।  
+प्रहरणं आयुधम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -315,6 +456,12 @@ Rāvaṇa reports how Rāma, fighting on foot without uttering a harsh word, sle
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Without a word his hate to show 
+He launched the arrows from his bow.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -363,6 +510,23 @@ that Rama brought his bow into play with arrows in the van of the combat. [3-36-
 
 Those _rākṣasas_ headed by Khara (_khara-pramukha-rākṣasāḥ_), wielding manifold weapons and missiles (_nānā-śastra-praharaṇāḥ_)—by that Rāma, whose wrath was aroused (_saṃjāta-roṣeṇa_) at the forefront of battle (_raṇa-mūrdhani_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किंचिदपि परुषमनुक्त्वा शरैः शरमोक्षणव्यापारैर्व्यापारितं संजातव्यापारं कृतम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेनेति । अनुक्त्वा परुषं किञ्चिदित्यनेन गाम्भीर्यं विवक्ष्यते ।  
+व्यापारितं सन्धानमोक्षणव्यापारविशिष्टं कृतम् । सङ्ख्ये युद्धे ।  
+"युद्धमायोधनम्" इत्यारभ्य "मृधमास्कन्दनं सङ्ख्यम्" इत्यमरः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तेन रामेण किञ्चिदपि परुषमनुक्त्वा धनुः शरैः शरमोक्षव्यापारैः व्यापारितं सञ्जातव्यापारं कृतम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -374,6 +538,23 @@ Those _rākṣasas_ headed by Khara (_khara-pramukha-rākṣasāḥ_), wielding 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On the fierce hosts the missiles came, 
+Each burning with destructive flame,
+
+The twice seven thousand fell o'erthrown 
+By him, a man, on foot, alone.
+
+Khara the army's chief and pride, 
+And Dúshan, fearless warrior, died,
+
+And Trisiras the fierce was slain, 
+And Dandak wood was free again.
+
+He, banished by his angry sire.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -453,6 +634,12 @@ thereof that Dandaka forest is rendered free from the fear of demons. [3-36-9b, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Roams with his wife in mean attire. This wretch, his Warrior tribe's disgrace
+Has slain the best of giant race.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पित्रा निरस्तः क्रुद्धेन सभार्यः क्षीणजीवितः ॥ १० ॥  
@@ -491,6 +678,20 @@ lifespan is diminished. [3-36-10b, 11a]
 
 And having slain Triśiras as well, the Daṇḍaka forests were rendered free of fear (_nirbhayā daṇḍakāḥ kṛtāḥ_). Banished with his wife (_sabhāryaḥ_) by his wrathful father (_pitrā nirastaḥ kruddhena_), his livelihood ruined (_kṣīṇa-jīvitaḥ_)—
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पित्रेत्यादिश्लोकद्वयस्य प्रातीतिकार्थः स्पष्टः । वस्तुतस्तु क्रुद्धेन पित्रा निरस्तः निष्कासितः किम्? किन्तु कैकेयीवरदानसमये हि तेन पित्रा प्रार्थितः सन् वनमागतस्सभार्यः सभायामार्यः सभ्यः क्षीणजीवितः किम्? किन्तु तस्य खरस्य सैन्यस्य संहर्ता । कुतः क्षत्रियपांसनः क्षत्रियान् पातीति क्षत्रियपः सचासावंसनश्च शत्रुनाशकः । "अंस समाघाते" इति धातुः । अत एव अशीलः किम् किन्तु सद्वृत्तः तथापि कर्कशः कठिनः, शत्रुविषय इति शेषः । तीक्ष्णः क्रौर्येष्वनलसः अत एव अमूर्खः अलुब्धः जितेन्द्रिय इति छेदः । त्यक्त धर्मः त्यक्ता विरुद्धा धर्मा येनेति मध्यमपदलोपिसमासः । अत एवाधर्मात्मा किम्? किन्तु धार्मिक एव, अत एव भूतानामहिते रतः सर्वभूतदयापर इत्यर्थः ॥ ३।३६।१०,११,१२ ॥
+
+तस्य भार्यामिति यथाश्रुतार्थः स्पष्टः । वस्तुतस्तु सनत्कुमारवचनाद्विष्णुरूपश्रीरामाद्वधं प्राप्य तत्पदं प्राप्तुं तस्य भार्यामानयिष्यामि न तु द्रोहबुद्ध्येति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पित्रेति । क्षत्रियपांसनः क्षत्रियान् पाति रक्षति स एव अंसनः  
+अतिप्रकाशवान् अशीलः संयुगे शीलरहितः अत एव कर्कशः अत एव तीक्ष्णः अमूर्खो  
+वेदशास्त्रसंपन्न इत्यर्थः, अलुब्धः लोभरहितः जितेन्द्रियः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -512,6 +713,27 @@ Vowing to avenge Śūrpaṇakhā's mutilation by abducting Sītā, Rāvaṇa fla
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Harsh, wicked, fierce and greedy-souled, 
+A fool, with senses uncontrolled,
+
+No thought of duty stirs his breast: 
+He joys to see the world distressed.
+
+He sought the wood with fair pretence 
+Of truthful life and innocence,
+
+But his false hand my sister left 
+Mangled, of nose and ears bereft.
+
+This Ráma's wife who bears the name 
+Of Sítá, in her face and frame
+
+Fair as a daughter of the skies,-- 
+Her will I seize and bring the prize
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -630,6 +852,40 @@ Dandaka forest. [3-36-12b, 13, 14a]
 
 **13:** My sister was disfigured (_bhaginī me virūpitā_) through the lopping off of her ears and nose (_karṇa-nāsāpahāreṇa_). His wife Sītā, who resembles a daughter of the gods (_sura-sutopamām_), from Janasthāna—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ भगिनीवैरूप्यं निष्कारणं मन्यमानः क्रोधाद्दूषयति रामम्—पित्रेत्यादिना । क्षीणजीवितः । निरपराधं स्त्रीवैरूप्यकरणादेव तथात्वं मन्यते ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सत्त्वं केवलमाश्रित्य नतु धर्म मित्यर्थः । "सत्त्वं बले च जन्तौ च" इति विश्वः । आनयिष्यामि आने ष्यामि । इडार्षः ।  
+टीका-येनेति । सत्त्वं बलम् आश्रित्य प्राप्य ।
+
+तस्य भार्यामिति यथाश्रुतार्थः स्पष्टः । वस्तुतस्तु-सनत्कुमारवचनादिष्वक्षपुश्रीरामादयं प्राप्य तत्पदं प्राप्तुं तस्य भार्या
+
+गाम्भीर्यं विवक्ष्यते । व्यापारितं सन्धानमोक्षणव्यापारविशिष्टं कृतम् । सङ्गे युद्धे । "युद्धमायोधनम्" इत्यारभ्य "मृधमास्कन्दनं सङ्गचम्" इत्यमरः ॥ ७-१० ॥ कर्कशः कठिनहृदयः ।  
+रामेण किञ्चिदपि परुषमनुक्त्वा धनुः शरैः शरमोक्षव्यापारैः व्यापारितं सङ्गात व्यापारं कृतम् ॥ ७-९ ॥ पित्रेत्यादिश्लोकद्वयस्य प्रातीतिकार्थः स्पष्टः । वस्तुतस्तुक्रुद्धेन पित्रा निरस्तः निष्कासितः किम्? किन्तु कैकेयीवरदानसमये हि तेन पित्रा प्रार्थितः सन् वनमागतस्सभार्यः सभायामार्यः सभ्यः क्षीणजीवितः किम्? किन्तु तस्य खरस्य सैन्यस्य संहर्ता । कृतः क्षत्रियपांसनः क्षत्रियान् पातीति क्षत्रियपः सचासावंसनश्च शत्रुनाशकः । "अंस समाघाते" इति धातुः । अत एव अशीलः किम् किन्तु सद्वृत्तः तथापि कर्कशः कठिनः, शत्रुविषय इति शेषः । तीक्ष्णः क्रौर्ये ऽनलसः अत एव अमूर्खः अलुब्धः जितेन्द्रिय इति छेदः । त्यक्तधर्मः त्यक्ता विरुद्धा धर्मा येनेति मध्यमपदलोपिसमासः । अत एवाधर्मात्मा किम्? किन्तु धार्मिक एव, अत एव भूतानामहिते रतः सर्वभूतदयापर इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सत्त्वं बलं केवलमाश्रित्य न तु धर्ममित्यर्थः । "सत्त्वं बले च जन्तौ च"  
+इति विश्वः । आनयिष्यामि आनेष्यामि । इडार्षः ॥ ३।३६।१२,१३ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्यक्तधर्मा त्यक्तः त्याजितो धर्मो राक्षसकर्म येन अत एव अधर्मात्मा  
+राक्षसधर्मामनस्कः अत एव भूतानामस्मदादीनामहिते रतः अत एव तस्य सैन्यस्ये  
+हन्ता यो रामः स सभार्यः क्रुद्धेन पित्रा निरस्तः अत एव क्षीणजीवितः  
+प्रजापालनरहितो ऽस्तीति शेषः । श्लोकद्वयमेकान्वयि
+
+येनेति । येन रामेण वैरं विना केवलमसत्वं प्राणिविरोधमास्थाय  
+कर्णनासापहारेण मे भगिनी विरूपिता अस्य भार्या विक्रम्य आनयिष्यामि  
+आनेष्यामि तत्र त्वं सहायो भव । अर्धचतुष्टयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -640,6 +896,21 @@ Dandaka forest. [3-36-12b, 13, 14a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Triumphant from the forest shade: 
+For this I seek thy willing aid
+
+If thou, O mighty one, wilt lend 
+Thy help and stand beside thy friend,
+
+I with my brothers may defy 
+All Gods embattled in the sky.
+
+Come, aid me now, for thine the power 
+To succour in the doubtful hour.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -693,6 +964,22 @@ aide in this venture. [3-36-14b, 15]
 
 **15:** And with my brothers (_bhrātṛbhiś ca_), I do not reckon even all the gods (_surān sarvān nāham atrābhicintaye_) in this matter; therefore, be my ally, O _rākṣasa_, for you are truly capable (_samartho hy asi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भ्रातृभिः कुम्भकर्णादिभिः । नाभिचिन्तये न गणयामि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्वया भ्रातृभिश्च सहायभूतैर्नाभिचिन्तये न गणयामि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्वयेति । पार्श्वस्थेन सहायेन त्वया भ्रातृभिश्च सहायैः सर्वान् सुरान्  
+अहं नानुचिन्तये न गणये । सहायशब्दः वचनविपरिणामेनान्यत्राप्यन्वेति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -702,6 +989,15 @@ aide in this venture. [3-36-14b, 15]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thou art in war and time of fear, 
+For heart and hand, without a peer.
+
+For thou art skilled in art and wile, 
+A warrior brave and trained in guile.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -746,6 +1042,17 @@ in trickery, and a matchless expert in illusive-tricks. [3-36-16]
 
 In valor, in battle, and in martial pride (_vīrye yuddhe ca darpe ca_), there is none equal to you (_na hy asti sadṛśas tava_); in stratagems (_upāyataḥ_) you are a great hero, an expert in great illusions (_mahā-māyā-viśāradaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपायतः । उपायेष्वित्यर्थः । तत्रैव हेतुगर्भं विशेषणम्—महामायेत्यादि ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । यतः वीर्यादौ ते सदृशो न अतः त्वं समर्थो ऽसि तत् तस्माद्धेतोः  
+उपायतः मत्कल्पितयत्नेषु महामायाविशारदस्त्वं मे सहायो भव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -755,6 +1062,15 @@ In valor, in battle, and in martial pride (_vīrye yuddhe ca darpe ca_), there i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With this one hope, this only aim, 
+O Rover of the Night, I came.
+
+Now let me tell what aid I ask 
+To back me in my purposed task.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -799,6 +1115,28 @@ deed which you have to do in the course of helping me as I detail you. [3-36-17]
 
 For this purpose I have come to your presence (_tvat-samīpam_), O night-roamer; hear that deed which is to be performed at my word (_yat kāryaṃ vacanān mama_) by way of assistance (_sāhāyye_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मम साहाय्ये यत्कर्म त्वया कार्यं तत्कर्म शृण्वित्यन्वयः ॥ १७
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शृणु तत् कर्मेत्यत्र तदिति भिन्नं पदम् । प्रकृते कार्यसाहाय्ये यत्कर्म  
+कार्यं कर्तव्यं तन्मम वचनाच्छृण्विति सम्बन्धः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदिति भिन्नं पदम् । प्रकृते कार्यसाहाय्ये यत्कार्यं यत्कर्तव्यं तन्मे वचनात् श्रृण्विति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतदर्थमेव त्वत्समीपमहं प्राप्तः । ननु मया किं साहाय्यं कर्तव्यमित्यत  
+आह--साहाय्ये साहाय्यार्थं यत्कर्म कार्यं कर्तव्यं तत् मे वचनात् श्रृणु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -808,6 +1146,15 @@ For this purpose I have come to your presence (_tvat-samīpam_), O night-roamer;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In semblance of a golden deer 
+Adorned with silver spots appear.
+
+Go, seek his dwelling: in the way 
+Of Ráma and his consort stray.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -851,6 +1198,17 @@ in the hermitage of that Rama. [3-36-18]
 
 Becoming a golden deer (_sauvarṇas tvaṃ mṛgo bhūtvā_) dappled with silver spots (_citro rajata-bindubhiḥ_), roam before Sītā&#x27;s eyes (_sītāyāḥ pramukhe cara_) at the hermitage of that Rāma!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रमुखे अग्रे ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--सौवर्ण इति । रजतबिन्दुभिः उपलक्षितः अत एव चित्रः सौवर्णो  
+मगो भूत्वा तस्य रामस्याश्रमे सीतायाः प्रमुखे संमुखे चर
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -868,6 +1226,15 @@ Rāvaṇa explains how he will abduct Sītā once Rāma and Lakṣmaṇa are lur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Doubt not the lady, when she sees 
+The wondrous deer amid the trees,
+
+Will bid her lord and Lakshman take 
+The creature for its beauty's sake.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -914,6 +1281,19 @@ forthwith, and even Lakshmana, saying, 'lay hold of it.' [3-36-19]
 
 Beholding you in the form of a deer (_mṛga-rūpiṇam_), Sītā will without doubt (_niḥsaṃśayam_) say to her husband and to Lakṣmaṇa (_bhartāraṃ lakṣmaṇaṃ cābhidhāsyati_): ‘Let him be caught (_gṛhyatām iti_)!’
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गृह्यतामिति अयमिति शेषः ।
+
+तयोः रामलक्ष्मणयोः । अपाये अपगमे सति शून्ये प्रदेशे । निराबाधः अप्रतिबन्धः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु किमनेनेत्यत आह--त्वामिति । मृगरूपिणं त्वां दृष्ट्वा गृह्यतामिति  
+भर्तारं लक्ष्मणं च सीता निःसंशयमभिधास्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -923,6 +1303,12 @@ Beholding you in the form of a deer (_mṛga-rūpiṇam_), Sītā will without d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then when the chiefs have parted thence, 
+And left her lone, without defence,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -969,6 +1355,18 @@ unimpededly abduct Seetha in that lonely place, as planet Rahu abducts the shine
 
 Then, upon the departure of those two (_tayor apāye tu_), in the deserted [hermitage] (_śūnye_), I shall abduct Sītā at ease (_yathā-sukham_) and without hindrance (_nirābādhaḥ_), as Rāhu [seizes] the moonlight (_rāhuś candra-prabhām iva_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तयोरपाये अपगमे सति शून्ये इत्यत्राश्रम इत्यनुषज्यते । निराबाधः प्रतिबन्धरहितः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः तस्मात्स्थानात् तयोः रामलक्ष्मणयोः अपाये अपगमे सति शून्ये  
+रामलक्ष्मणरहितदेशे निराबाधः आबाधारहितो ऽहं राहुश्चन्द्रप्रभामिव यथासुखं  
+हरिष्याभि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -978,6 +1376,18 @@ Then, upon the departure of those two (_tayor apāye tu_), in the deserted [herm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As Ráhu storms the moonlight, I 
+Will seize the lovely dame and fly.
+
+Her lord will waste away and weep 
+For her his valour could not keep.
+
+Then boldly will I strike the blow 
+And wreak my vengeance on the foe.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1049,6 +1459,24 @@ all-illuminating Moon/Seetha by force.
 
 Thereafter, when Rāma is wasted with grief over the abduction of his wife (_bhāryā-haraṇa-karśite_), I shall strike him down at ease (_sukham_) and with full confidence (_viśrabdhaṃ prahariṣyāmi_), my inner soul having achieved its purpose (_kṛtārthenāntarātmanā_).’
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विश्रब्धः मानयिष्यामि न तु द्रोहबुद्धचेति भावः ।
+
+भ्रातृभिः कुम्भकर्णादिभिः । समग्रान् सम्पूर्णान् । नाभिचिन्तये न गणयामि ॥ १४-१६ ॥ शृणु तत् कर्मेत्यत्र तदिति भिन्नं पदम् । प्रकृते कार्यसाहाय्ये यत्कर्म कार्यं कर्तव्यं तन्मम वाचनाच्छृणिवाति सम्बन्धः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति प्रातीतिकोर्थः स्पष्टः । वस्तुतस्तु रामे भार्याहरणकर्शिते राम एवेभः रामेभस्य आर्या सीता तस्याः आहरणम् तेन हेतुना कर्शिते नाशिते सति रामेण मच्छरीर इति शेषः । ततः कृतार्थेनान्तरात्मना उपलक्षितस्सन् पश्चाद्विस्रब्धं निष्कलङ्कं सुखं परमानन्दसुखं मोक्षमिति यावत् । प्रहरिष्यामि प्रकर्षेणाहरिष्यामि, प्राप्स्यामीत्यर्थः । इदमात्मगतम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः पश्चात् भार्यापहरणकर्शिते विश्रब्धं यथा भवति तथा ऽहं  
+कृतार्थेन अन्तरात्मना मनसा सुखं प्रहरिष्यामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1058,6 +1486,12 @@ Thereafter, when Rāma is wasted with grief over the abduction of his wife (_bh�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When wise Márícha heard the tale 
+His heart grew faint, his cheek was pale,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1101,6 +1535,17 @@ completely dried up, and he is fully frightened. [3-36-22]
 
 Hearing that account of Rāma (_tasya rāma-kathāṃ śrutvā_), the mouth of the high-souled Mārīca went dry (_śuṣkaṃ samabhavad vaktram_), and he became utterly terrified (_paritrasto babhūva ca_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रामकथां श्रुत्वा मारीचः परित्रस्तो बभूव तेन परित्रासेन तस्य वक्त्रं शुष्कं समभवदिति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । रामकथां श्रुत्वा परित्रस्तो बभूव मारीच इति शेषः, अत एव तस्य  
+प्रसिद्धस्य महात्मनो मारीचस्य वक्रं शुष्कं समभवत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1110,6 +1555,18 @@ Hearing that account of Rāma (_tasya rāma-kathāṃ śrutvā_), the mouth of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He stared with open orbs, and tried 
+To moisten lips which terror dried,
+
+And grief, like death, his bosom rent 
+As on the king his look he bent.
+
+The monarch's will he strove to stay, 
+Distracted with alarm,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1162,6 +1619,24 @@ Maareecha to his own end, of which he is perfectly aware.
 
 Licking his parched lips (_oṣṭhau parilihan śuṣkau_), with eyes that seemed unblinking (_netrair animiṣair iva_), he—stricken and like one dead (_mṛta-bhūta ivārtas tu_)—stared up at Rāvaṇa (_rāvaṇaṃ samudaikṣata_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भयकार्यान्तरमाह ओष्ठाविति । शुष्कौ ओष्ठौ परिलिहन् सः । अनिमिषैः  
+निमेषरहितैः नैत्रैः नेत्रव्यापारैः । मृतभूत इव मृतजन्तुरिवार्तः सन्  
+रावणं समुदैक्षत
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नेत्रैः नेत्रव्यापारैः । मृतभूत इव मृतसदृशः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ओष्ठाविति । शुष्कौ ओष्ठौ परिलिहन् सन् अनिमिषैः निमेषरहितैरिव नेत्रैः  
+मृतभूत इव आर्तो मारीचः रावणं समुदैक्षत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1173,6 +1648,18 @@ Licking his parched lips (_oṣṭhau parilihan śuṣkau_), with eyes that seem
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For well he knew the might that lay 
+In Ráma's matchless arm.
+
+With suppliant hands Marícha stood 
+And thus began to tell
+
+His counsel for the tyrant's good, 
+And for his own as well.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1234,6 +1721,37 @@ heedful of it. [3-36-24]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With a terrified and dejected heart (_trasta-viṣaṇṇa-cetāḥ_), knowing Rāma&#x27;s valor in the great forest (_mahā-vane rāma-parākrama-jñaḥ_), he joined his palms in reverence (_kṛtāñjaliḥ_) and spoke to Rāvaṇa a true word (_tattvam uvāca vākyam_)—beneficial both to him and to himself (_hitaṃ ca tasmai hitam ātmanaś ca_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमदारण्यकाण्डे षट्त्रिंषः  
+सर्गः ॥ ३६ ॥
+
+उत्तरसर्गार्थं सङ्गृह्णाति स इति । त्रस्तविषण्णचेताः भीतदुःखितमनाः ।  
+तत्र हेतुः रामपराक्रमज्ञ इति । पूर्वं दण्डकारण्ये यो रामपराक्रम आसीत्  
+तज्ज्ञ इत्यर्थः । तस्मै रावणाय । हितम् अनपायम् । "हितयोगे च" इति  
+वार्तिकेन चतुर्थी
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे रत्नमेखलाख्याने  
+आरण्यकाण्डव्याख्याने षट्त्रिंशः सर्गः ॥ ३६ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्रस्तविषण्णचेताः त्रस्तः विषण्णचेताः खिन्नमानससञ्चारो यस्य । कुतः? रामपराक्रमज्ञः
+
+इति श्रीमहेश्वरतीर्थकृतायां श्रीरामायणतत्त्वदीपिकाख्यायामारण्यकाण्डव्याख्यायां षट्त्रिंशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । महावने रामपराक्रमज्ञः अत एव त्रस्तेन त्रासेन विषण्णं चेतो यस्य स  
+मारीचः कृताञ्जलिः सन् तस्मै रावणाय हितम् आत्मनश्च हितं तत्त्वं  
+वाक्यमुवाच
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावारण्यकाण्डे  
+षट्त्रिंशः सर्गः ॥ ३६ ॥
 </details>
 </details>
 

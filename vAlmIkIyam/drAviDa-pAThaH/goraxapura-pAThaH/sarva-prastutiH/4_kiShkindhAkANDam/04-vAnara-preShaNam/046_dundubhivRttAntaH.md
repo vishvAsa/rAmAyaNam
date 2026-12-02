@@ -44,6 +44,70 @@ Questioned by Rāma as to how he knows the entire terrestrial globe, Sugrīva re
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Away, away the Vánars 
+Like locusts o'er the land outspread.
+
+To northern realms where rising high 
+The King of Mountains cleaves the sky,
+
+Fierce S'atabal with vast array 
+Of Vánariors led the way.
+
+Far southward, as his lord decreed, 
+Wise Hanumán Wind-God's seed,
+
+With Angad his swift way pursued, 
+And Tára's warlike multitude,
+
+Strong Vinata with all his band 
+Betook him to the eastern land,
+
+And brave Sushen in eager quest 
+Sped swiftly to the gloomy west.
+
+Each Vánarftain sought with speed 
+The quarter by his king decreed,
+
+While from his legions rose on high 
+The shout and boast and battle cry:
+
+'We will restore the dame and beat 
+The robber down beneath our feet.
+
+My arm alone shall win the day 
+From Rávanin single fray,
+
+Shall rob the robber of his life, 
+And rescue Ráma's captive wife
+
+All trembling in her fear and woe. Here, comrades, rest: no farther go:
+
+For I will vanquish hell, and she 
+Shall by this arm again be free.
+
+The rooted mountains will I rend, 
+The mightiest trees will break and bend.
+
+Earth to her deep foundations cleave, 
+And make the calm sea throb and heave.
+
+A hundred leagues from steep to steep 
+In desperate bound my feet shall leap.
+
+My steps shall tread unchecked and free. Through woods, o'er land and hill and sea,
+
+Range as they list from flood to fell, 
+And wander through the depths of hell.
+
+'How, King,' cried Ráma, 'didst thou gain 
+Thy lore of sea and hill and plain?
+
+'I told thee how,' Sugríva, 
+From Báli's arm Máyáví
+</details>
+
 <details><summary>मूलम्</summary>
 
 गतेषु वानरेन्द्रेषु रामः सुग्रीवमब्रवीत् ।  
@@ -87,6 +151,13 @@ the globe of earth in its entirety?" [4-46-1]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 When the monkey chiefs had departed (_gateṣu vānarendreṣu_), Rāma said to Sugrīva: “How do you know so thoroughly the entire circle of the earth (_sarvaṃ maṇḍalaṃ bhuvaḥ_)?”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुग्रीववृत्तान्तं श्रोतुकामस्य रामस्योक्तिमाह-- गतेष्विति । सर्वं भुवो  
+मण्डलं भवान्कथं विजानीते इति वचः वानरेन्द्रेषु गतेषु सत्सु रामः  
+सुग्रीवमब्रवीत्
 </details>
 </details>
 
@@ -138,6 +209,23 @@ Then Sugreeva bowing down before Rama said, "I will narrate all vividly, and let
 
 Then Sugrīva, his body bowed in humility (_praṇatātmavān_), spoke to Rāma: “Hear my words! I shall relate everything at length (_vistareṇa_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रणत आत्मा देहो यस्यास्तीति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रणतात्मवान् प्रणतदेहवान् ।  
+प्रणतात्मवान् प्रणतश्चासावात्मा देहश्च सोऽस्यास्तीति तथा । एकदेशिनेयादिनिर्देशात् "न कर्मधारयात्" इति नञा निर्देशाच्च मत्वर्थीयनिषेधोऽनित्य इति प्रणतात्मवानिति साधुः । आत्मा मनोऽस्यास्तीत्यात्मवान् । प्रणतश्चासावात्मवांश्चेति वा ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुग्रीव इति । ततः रामप्रश्नश्रवणानन्तरं सुग्रीवो राममुवाच ।  
+तद्वचनाकारमाह-- सर्वमहमाख्यास्ये मम वचः श्रूयताम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -149,6 +237,15 @@ Then Sugrīva, his body bowed in humility (_praṇatātmavān_), spoke to Rāma:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To Malaya's hill, and strove to save 
+His life by hiding in the cave.
+
+I told how Báli sought, to kill 
+His foe, the hollow of the hill;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -222,6 +319,64 @@ Maayaavi and Dundubhi.
 
 **4:** “then the buffalo entered into a cavern of Malaya (_malayasya guhāṃ prati_); and Vālī too entered Malaya there with the desire of slaying him (_taj-jighāṃsayā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दुन्दुभिं नामेति । अत्र दुन्दुभिशब्देन महिषशब्देन च तत्पुत्रो मायाविनामा दानव उच्यते । तद्वृत्तान्तस्यैवाग्रे वक्ष्यमाणत्वात् । ऽमायावी नाम तेजस्वी दुन्दुभेः पूर्वजः सुतःऽ इति प्रागुक्तेस्तस्य तत्पुत्रत्वम्, पितुर्महिषाकारत्वात्तत्पुत्रस्य च तदाकारत्वमिति च बोध्यम् ।
+
+मलयं मलयगुहाम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यदेति । केचिदत्र दुन्दुभिशब्देन उपचारान्मायाव्येवोच्यते मायाविनो वृत्तान्तस्यानुवादा दित्याहुः । तन्न, महिषाकृतिमित्यस्य विरोधात् । ऽतदा विवेश महिषः । महिषो इतीति । ऊचुश्च । अत्र चकारः प्रस्थानवीरवाद्योस्समुच्चयवाचकः । उक्त्वा प्रत स्थिर इत्यर्थः ।  
+यदा तु दुन्दुभिर्नामेति पूर्वोक्त मायाविवृत्तान्तस्यैवेदानीमनूद्यमानत्वात् अत्र दुन्दुभिशब्देनाभेदोपचारात्तत्पुत्रो सओ—अव्ययानामनेकार्थत्वात् वै इत्यर्थे । ततश्च इत्यब्रवीदित्यन्वयः ।  
+दुन्दुमिरिति जनक इत्यादिवत्कुलनाम । मायावीति तन्मात्रनामेति दुन्दुभेः पितृत्वात्कथंमायाविनि पुत्रे तत्तामेति निरस्तम् । अथवा पितृनाम्ना लक्षणया पुत्रो गृह्यते ।
+
+१५ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने पञ्चचत्वारिंशः सर्गः ।  
+४५ ॥ अथ रामाय सुग्रीवेण स्वस्य सर्वभूमण्डलज्ञानमूलकथनं षट्चत्वारिंशो-गतेष्वित्यादि ।  
+१५ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां पञ्चचत्वारिंशस्सर्गः ।  
+४५ ॥ गतेष्विति । अत्रेतिकरणं द्रष्टव्यम् ।  
+तत्रापि गुहायामपि । तज्जि-घांसया मलयं विवेश ।  
+विवेशेति । तत्रापि गुहायामपि । तज्जिघांसया मलयं मलय-गुहां विवेशेति सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यदेति । केचिदत्र दुन्दुभिशब्देन उपचारान्मायाव्येवोच्यते मायाविनो  
+वृत्तान्तस्यानुवादादित्याहुः । तन्न, महिषाकृतिमित्यस्य विरोधात् । "तदा  
+विवेश महिषः । महिषो विन शेदिति" इति पुनः पुनरुक्तेश्च रामेण  
+विदितवृत्तान्तश्च न वचनमर्हति । तर्हि कथमुपपत्तिरिति चेत्? उच्यते पूर्वं  
+मायाविवृत्तान्ताभिधानादत्र महिषवृत्तान्ताभिधानाच्च तदानीमुभावप्यागताविति  
+वेदितव्यम् । तत्र महिषः कथञ्चित् स्वात्मानं गोपयित्वा वालिनि विनिर्गते  
+पुनः मत्तः कदाचिदागत्य वालिना हत इत्यविरोधः । वक्ष्यत्येवमन्यत्रापि  
+विषये । यथा रावणेन सीतोपप्लवे उद्युक्ते मन्दोदरीधान्यमालिन्यौ  
+निवारिण्यौ, तत्रैका पूर्वमुक्ता अन्या वानरसन्निधावनुवादे । तस्मादयमृषेः  
+स्वभाव इति बोध्यम् । परिकालयते पलाययति । कलतेर्मितो वृद्धिरार्षी
+
+तत्रापि गुहायामपि । तज्जिघांसया मलयं विवेष
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गतेष्विति । अत्रेतिकरणं द्रष्टव्यम् ॥ ४।४६।१,२ ॥
+
+यदा तु दुन्दुभिर्नामेति पूर्वोक्तमायाविवृत्तान्तस्यैवेदानीमनूद्यमानत्वात् अत्र दुन्दुभिशब्देनाभेदोपचारात्तत्पुत्रो मायाव्येवोच्यते
+
+विवेशेति । तत्रापि गुहायमपि । तज्जिघांसया मलयं मलयगुहां विवेशेति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदभिधानप्रकारमाह-- यदेत्यादिभिः । यदा महिषाकृतिं दुन्दुभिः लक्षणया  
+दुन्दुभिपुत्रं मायाविनं तन्नामदानवं मलयं पर्वतं प्रति प्रतिकालयते  
+प्राद्रावयत् तदा महिषो मायावी मलयस्य गुहामाविवेश वाली अपि तज्जिघांसया  
+मलयं मलयगुहामाविवेश । श्लोकद्वयमेकान्वयि ॥ ४।४६।३,४ ॥
+
+तत इति । ततो ऽनन्तरं विनीतवत् विशेषनीतियुक्तं यथा भवति तथा ऽहं  
+निक्षिप्तः गुहाद्वारि संस्थापितः संवत्सरे गते ऽपि वाली न निष्क्रमते  
+निरक्रमत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -273,6 +428,22 @@ after one full year. [4-46-5]
 
 “Placed there at the entrance of the cavern, I stood humbly waiting (_vinītavat_); yet when a full year had passed (_saṃvatsare gate_), Vālī still did not come forth.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विनीतवत् विनययुक्तमिति क्रियाविशेषणम् ।  
+विनीतवत् भृत्यवत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततो ऽहं तत्र निक्षिप्तो गुहाद्वारि विनीतवत् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विनीतवत् भृत्यवत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -282,6 +453,12 @@ after one full year. [4-46-5]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Nor need I, King, again unfold 
+The wondrous tale already told.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -324,6 +501,29 @@ loss of my brother agonised me. [4-46-6]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Then at that time the cavern was filled (_āpupūre_) with a rushing torrent of blood (_kṣataja-vegena_); beholding that, I was struck with dismay and tormented by the poison of grief for my brother (_śoka-viṣārditaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आपूपूरे पूर्णम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भ्रातृशोक एव विषं तेन अर्दितः, अभवमिति शेषः ।  
+तत इति । तद्रक्तपूर्णं बिलं दृष्ट्वा विस्मितः भ्रातृशोकविषार्दितश्चाभूवमिति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । तद्रक्तपूर्णं बिलं दृष्ट्वा विस्मितः भ्रातृशोकविषार्दितश्चाभूवमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः क्षतजवेगेन वेगवद्रुधिरेण बिलम् आपुपूरे । तद्रुधिरं दृष्ट्वा  
+विस्मितो ऽहं भ्रातुः शोकविषादितः भ्रातृमरणसंशयजनितशोकविषादयुक्तो ऽभवमिति  
+शेषः
 </details>
 </details>
 
@@ -389,6 +589,36 @@ within that cave itself. [4-46-7, 8a]
 
 “Then, having reached the conviction (_gata-buddhiḥ_): `My elder brother (_guruḥ_) has clearly been slain!&#x27; I placed a crag resembling a mountain at the entrance of the cavern,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निहत इति । गतबुद्धिः प्राप्तबुद्धिः । जात इति शेषः । ततः-मयेत्यादि ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अथेति । अहं गुरुर्निहत इति कृतबुद्धिः, अभवमिति शेषः । विनशेत् विनश्ये दित्यर्थः ।  
+अथानन्तरम् । गुरुः वाली सुव्यक्तं निहत इति गतबुद्धिः प्राप्तबुद्धिः आसमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेति । अहं गुरुर्निहत इति कृतबुद्धिः, अभवमिति शेषः । विनशेत्  
+विनश्येदित्यर्थः ॥ ४।४६।७,८ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथानन्तरम् । गुरुः वाली सुव्यक्तं निहत इति गतबुद्धिः प्राप्तबुद्धिः आसमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथानन्तरं गुरुर्भ्राता सुव्यक्तं निहतः इति गतबुद्धिः  
+प्राप्तनिश्चयो ऽहमासमिति शेषः । अतः महिषो निष्क्रमितुमशक्नुवन् सन्  
+विनशिष्यति इति बुद्ध्या पर्वतसंकाशा शिलागुहाद्वारि मया कृता । सार्धश्लोक  
+एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -398,6 +628,12 @@ within that cave itself. [4-46-7, 8a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, wandering forth, my way I took 
+By many a town and wood and brook.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -419,6 +655,21 @@ within that cave itself. [4-46-7, 8a]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “[thinking:] `Unable to come forth (_aśaknuvan niṣkramitum_), the buffalo will perish (_vinaśiṣyati_)!&#x27; Despairing of Vālī&#x27;s life (_nirāśas tasya jīvite_), I then returned to Kiṣkindhā.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विनशिष्यतीत्यस्येति बुद्धयेति शेषः । तस्य वालिनः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विनशेत् विनश्येदित्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विनशेत् विनश्येदित्यर्थः
 </details>
 </details>
 
@@ -467,6 +718,34 @@ and also Ruma along with Tara, I was peaceably staying there with friends. [4-46
 
 “Having obtained the vast kingdom and Tārā along with Rumā, I dwelt (_vasāmi_) there free of feverish anxiety (_vigata-jvaraḥ_), surrounded by my friends.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तारां च प्राप्येति संबन्धः । वसाम्यवसम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वसामि अवसम् । दानवर्षभं मायाविनम् ।  
+वसामि अवसम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वसामि अवसम् ॥ ४।४६।९,१० ॥
+
+स मामिति । परिकालयते निरकासयत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । तस्य वालिनो जीविते जीवने निराशो ऽहं सुमहत् राज्यं रुमया सह  
+तारां च प्राप्य मित्रैः सह तव किष्किन्धायां वसामि अवसम् । सार्धश्लोक  
+एकान्वयी ॥ ४।४६।८,९ ॥
+
+आजगामेति । ततो ऽनन्तरं तं मायाविनं हत्वा वाली आजगाम । ततस्तदागमनानन्तरं  
+गौरवाद्वालिनो गुरुत्वात् हेतोः भययन्त्रितः भयेन संकुचितः सन् राज्यमददाम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -476,6 +755,12 @@ and also Ruma along with Tara, I was peaceably staying there with friends. [4-46
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I roamed the earth from place to place, 
+Till, like a mirror's polished face,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -517,6 +802,11 @@ me, and I gave back the kingdom to Vali owing to my deference to him. [4-46-10]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Then that bull among monkeys, Vālī, returned after slaying that demon; thereupon, out of reverence (_gauravāt_) and constrained by fear (_bhaya-yantritaḥ_), I surrendered the kingdom.
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सानुबन्धः सामात्यः
 </details>
 </details>
 
@@ -569,6 +859,23 @@ even though I was running away from him with my ministers, as he wished to kill 
 
 “Yet that wicked-souled Vālī, his senses sorely agitated (_pravyathitendriyaḥ_) and desiring to slay me (_māṃ jighāṃsuḥ_), chased me as I fled together with my ministers (_sacivaiḥ saha_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिकालयते सचिवैः सह धावन्तमनुधावति स्म ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+परिकालयते निरकासयत् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । प्रव्यथितेन्द्रियः गुहामुखपिधानपूर्वकमदागमनेन दुःखितचित्तः अत एव  
+दुष्टात्मा चञ्चलचित्तो वाली मां जिघांसुः सन् सचिवैः सह धावन्तं पलायन्तं  
+मां परिकालयते अन्वधावत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -588,6 +895,12 @@ Racing around the earth until it seems like a mirror, a whirling firebrand, and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The whole broad disk, that lies between 
+Its farthest bounds, mine eyes had seen.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -658,6 +971,33 @@ the mirror, called my perception. [4-46-13]
 
 **13:** “Then indeed the earth was beheld by me as resembling the surface of a mirror (_ādarśa-tala-saṃkāśā_) and the circle of a whirling firebrand (_alāta-cakra-pratimā_), and was made by me like a cow&#x27;s hoofprint (_goṣpadavat kṛtā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततस्तेन वालिना सोऽहमनुबद्धोऽनुद्रुतः प्रधावितः ।
+
+ततो वै तदनुधावनहेतोर्मया गोष्पदवत्परिश्राम्यमाणेयं पृथिव्यलातचक्रप्रतिमादर्शतलसंकाशा च दृष्टा । गोष्पदवदित्यनेन लङ्घनेऽप्रयास उक्तः । अलातचक्रेत्यनेन स्वीयो भ्रमणवेगः । आदर्शतलेत्यनेन भूतचक्रवर्तिपदार्थस्य स्पष्टमनुभव उक्तः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सानुबन्धः सामात्यः । नदीः पश्यन्नहं प्रधावित इत्यन्वयः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अलातचक्रप्रतिमा अग्नियुक्तकाष्ठभ्रमणसमा, गैरिकादिधातुचित्रितचक्रवालपरिवृतत्वाद्भूमेरलातचक्रसाम्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततस्तेन वालिना प्रधावितः अनुद्रुतः सानुबन्धः अमात्यसहितो ऽहं  
+नद्यादीन् पश्यन् सन् आगच्छमिति शेषः
+
+आदर्शेति । ततः प्रधावनाद्धेतोः मया पृथिवी आदर्शतलसंकाशा स्पष्टं  
+सर्वदर्शनेन आदर्शतलसदृशी अलातचक्रप्रतिमा अतिवेगवत्स्वगमनेन अलातचक्रसदृशी  
+च दृष्टा, गोष्पदवत् भ्रमणे श्रमाभावेन गोष्पदसदृशी च कृता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -667,6 +1007,15 @@ the mirror, called my perception. [4-46-13]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I wandered first to eastern skies 
+Where fairest trees rejoiced mine eyes,
+
+And many a cave and wooded hill 
+Where lilies robed the lake and rill.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -712,6 +1061,25 @@ ca* = numerous, lakes, also; *pashyaami* = I saw.
 
 “Having gone then to the eastern quarter (_pūrvāṃ diśam_), I beheld manifold trees, lovely mountains with caverns (_parvatān sa-darīn_), and diverse lakes.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उक्तमेव विवृणोति-पूर्वी दिशमिति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पश्यामि अपश्यम् ।
+
+रामानु०—पर्वतांश्च नदी रम्याः इति पाठः साधुः ।  
+अप्सरसा अप्सरसाम् । पूर्वसवर्णदीर्घः । वालिनाभिद्रुतः परिकालयमानोऽहं द्रुमादिकमपश्यमिति पूर्वेणान्वयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भ्रमणप्रकारमाह-- पूर्वामित्यादिभिः । पूर्वां दिशं गत्वा द्रुमादीन्  
+पश्यामि अपश्यम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -721,6 +1089,15 @@ ca* = numerous, lakes, also; *pashyaami* = I saw.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There metal dyes that hill adorn 
+Whence springs the sun to light the morn.
+
+There, too, I viewed the Milky sea, 
+Where nymphs of heaven delight to be.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -763,6 +1140,17 @@ Water Oceans which is forever an abode for apsara-s. [4-46-15]
 
 “There I beheld Mount Udaya decked with mineral ores (_dhātu-maṇḍitam_), and the Milk Ocean (_kṣīrodaṃ sāgaram_), the perpetual abode of the Apsarases (_nityam apsarasālayam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उदयं तत्र पश्यामि पर्वतं धातुमण्डितम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उदयमिति । तत्र पूर्वदिशि उदयपर्वतादि पश्यामि अपश्यम् । अप्सरसशब्दः  
+अदन्तो ऽप्यत एव बुध्यते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -772,6 +1160,12 @@ Water Oceans which is forever an abode for apsara-s. [4-46-15]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then to the south I made my way 
+From regions of the rising day,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -818,6 +1212,32 @@ travel - chased to flee.
 
 “Driven onward (_parikālyamānaḥ_) and closely pursued by Vālī at that time, O lord, I wheeled round (_punar āvṛtya_) and straightway sped forth again.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिकाल्यमानः परिकालयमानः । पलायमान इत्यर्थः । अकारलोप आर्षः । पुनरावृत्योदयगिरिमुखः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०—उदयमित्याद्यर्धत्रयमेकं वाक्यम् । एतदनन्तरम् पुनरावृत्य सहसा प्रस्थितोऽहं तदा विभो । पुनरावर्तमानस्तु वालिनाभिद्रुतो द्रुतमिति पाठः ।  
+पुनरित्यादि श्लोकद्वयमेकान्वयम् । अस्याः पूर्वस्याः दिशः पुनरावृत्य प्रस्थितोऽस्मि । आवर्तमानोऽहं पुनर्वालिनाभिद्रुतोऽस्मि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुनरित्यादिश्लोकद्वयमेकान्वयम् । अस्याः पूर्वस्याः दिशः पुनरावृत्य  
+प्रस्थितो ऽस्मि । आवर्तमानो ऽहं पुनर्वालिनाभिद्रुतोस्मि ।  
+विन्ध्यपादपेत्यनेन किष्किन्धाया दक्षिणतो ऽपि विन्ध्यपर्वतशेषो ऽस्तीति  
+गम्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+परीति । वालिना परिकाल्यमानः पलायमानः अत एव अभिद्रुतः शीघ्रं प्रचलितो ऽहं  
+पुनरावृत्य निवर्त्य प्रस्थितः मार्गान्तरेण पश्चाद्भागं प्रचलितो  
+ऽहमासमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -827,6 +1247,12 @@ travel - chased to flee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And roamed o'er Vindhya, where the breeze 
+Is odorous of sandal trees.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -869,6 +1295,26 @@ diverse trees, especially with sandalwood trees. [4-46-17]
 
 “Turning away from that quarter, I next set forth toward the southern quarter, crowded with Vindhya trees (_vindhya-pādapa-saṃkīrṇām_) and graced with sandalwood forests.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्या दिशस्तां दिशं त्यक्त्वा ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दिश इति । तस्याः पूर्वस्याः दिशः पुनरावर्तमानः । विन्ध्यपादपसङ्कीर्णां दक्षिणां दिशं प्रस्थित इति सम्बन्धः ॥ ४।४६।१७,१८ ॥
+
+प्राप्येति । सम्पश्यन्नित्यनुषज्यते । हिमवन्तं च मेरुं च उत्तरसमुद्रं च सम्पश्यन् उत्तरां दिशं सम्प्रधावित इति सम्बन्धः । हिमवन्तं च सम्पश्यन्नित्यभिधानात् पश्चिमदिशो ऽपि हिमवत्पर्यन्तं पुनरावृत्य उत्तरां दिशं प्रधावित इत्यवगम्यते ॥ ४।४६।१९,२० ॥
+
+यदा शरणं रक्षितारं न विन्दं नाविन्दम् । अडभाव आर्षः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दिश इति । ततो ऽनन्तरं तस्याः पूर्वस्याः दिशः विन्ध्यपादपसंकीर्णां  
+दक्षिणां दिशं प्रस्थितो ऽहमभवमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -878,6 +1324,12 @@ diverse trees, especially with sandalwood trees. [4-46-17]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Still in my fear I found no rest: 
+I sought the regions of the west,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -924,6 +1376,17 @@ me from within the interiors of those forests and mountains, and then I reached 
 
 “Beholding Vālī again behind me (_aparam_) amid the trees and mountains in the south, and closely pursued by Vālī, I reached the western quarter (_aparāṃ diśam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भययन्त्रितः भयपरवशाः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+द्रुमेति । वालिना समभिद्रुतो ऽहं दक्षिणतो दक्षिणस्यां दिशि द्रुमशैलान्  
+पश्यन् सन् अपरां तद्भिन्नां पश्चिमां दिशं प्राप्तः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -941,6 +1404,15 @@ Finding no refuge at Mount Asta, Himavān, Meru, or the northern ocean, Sugrīva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And gazed on Asta, where the sun 
+Sinks when his daily course is run
+
+Then from that noblest hill I fled 
+And to the northern country sped,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -984,6 +1456,22 @@ Dusk also, and since Vali is at my heel, I took to my heels, by a long way to no
 
 “Beholding manifold lands and that best of mountains, Asta, and having reached Mount Asta, foremost of peaks, I sped onward toward the north (_uttaraṃ sampradhāvitaḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गिरिसत्तमम् । अभिधा-
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्राप्येति । सम्पश्यन्नित्यनुषज्यते हिमवन्तं च मेरुं च उत्तरसमुद्रं च संपश्यन् उत्तरां दिशं सम्प्रधावित इति सम्बन्धः । हिमवन्तं च सम्पश्यन्नित्यभिधानात् पश्चिम दिशोऽपि हिमवत्पर्यन्तं पुनरावृत्य उत्तरां दिशं प्रधावित इत्यवगम्यते ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+संपश्यन्निति । विविधान् देशान् गिरिसत्तममस्तं च संपश्यन् सन्  
+गिरिश्रेष्ठमस्तं प्राप्य उत्तरां दिशं संप्रधावितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -994,6 +1482,15 @@ Dusk also, and since Vali is at my heel, I took to my heels, by a long way to no
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Saw Himavánt and Meru'Meru'sp, 
+And stood beside the northern deep.
+
+But when, by Báli's might oppressed, 
+E'en in those wilds I could not rest,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1046,6 +1543,18 @@ said a word to me. [4-46-20, 21a]
 
 “[beholding] Himavān, Meru, and the northern ocean as well (_samudraṃ ca tathottaram_). When, closely pursued by Vālī, I could find no refuge (_na vinde śaraṇam_),
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शरणं रक्षणम् । न विन्दं नाविन्दम् ।  
+यदा शरणं रक्षितारं न विन्दं नाविन्दम् । अडभाव आर्षः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हिमवन्तमिति । वालिना समभिद्रुतो ऽहं हिमवत्प्रभृतिं शरणं रक्षकं यदा न  
+विन्दे ततस्तदा हनूमान् वाक्यमब्रवीत् । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1056,6 +1565,18 @@ said a word to me. [4-46-20, 21a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Came Hanumánwise and brave, 
+And thus his prudent counsel gave:
+
+'I told thee how Matanga cursed 
+Thy tyrant, that his head should burst
+
+In pieces, should be dare invade 
+The precincts of that tranquil shade.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1110,6 +1631,40 @@ in sage Matanga's hermitage will be peaceful and imperturbable for us.' Thus Han
 
 **22:** “`was formerly cursed by Mataṅga (_mataṅgena tadā śaptaḥ_) regarding this hermitage precinct (_āśrama-maṇḍale_): should Vālī enter here, his head would split into a hundred pieces (_śatadhā bhavet_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+इदानीमित्यादि । राजन् ! अस्मिन्नाश्रममण्डले वाली प्रविशेद्यदि तदास्य मूर्धा शतधा भवेदिति मतङ्गेन पुरा हरीश्वरो यथाभिशप्तः तथा इदानीं मे स्मृतमिति योजना । निरुद्विग्नः निर्भयः । भावे निष्ठा । इति हनुमान् वाक्यमब्रवीदिति सम्बन्धः ।  
+इदानीमित्यादि साईश्लोकमेकं वाक्यम् । राजन् अस्मिन्नाश्रममण्डले वाली प्रविशेद्यदि अस्य मूर्द्धा शतधा भवेदिति मतङ्गेन पुरा हरीश्वरोऽभिशप्तः । तदिदानीं मे स्मृतमिति योजना ॥ २२-२४ ॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इदानीमित्यादि । राजन् अस्मिन्नाश्रममण्डले वाली प्रविशेद्यदि तदा ऽस्य  
+मूर्धा शतधा भवेदिति मतङ्गेन पुरा हरीश्वरो यथाभिशप्तः तथा इदानीं मे  
+स्मृतमिति योजना । निरुद्विग्नः निर्भयः । भावे निष्ठा । इति हनुमान्  
+वाक्यमब्रवीदिति सम्बन्धः ॥ ४।४६।२२,२३ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इदानीमित्यादिसार्धश्लोकमेकं वाक्यम् । राजन् अस्मिन्नाश्रममण्डले वाली प्रविशेद्यदि अस्य मूर्द्धा शतधा भवेदिति मतङ्गेन पुरा हरीश्वरो ऽभिशप्तः । तदिदानीं मे स्मृतमिति योजना
+
+एवमिति । गुहां मतङ्गाश्रमस्थऋश्यमूकगुहां सीताभरणनिक्षेपस्थानभूताम्
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां षट्चत्वारिंशः सर्गः ॥ ४६ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- इदानीमिति । अस्मिन्नाश्रममण्डले यदि वाली प्रविशेत् तदा  
+अस्य मूर्धा शतधा भवेत् इति मतङ्गेन यथा वाली शप्तः तथा इदानीं मे मया  
+स्मृतम् । सार्धश्लोक एकान्वयी ॥ ४।४६।२१,२२ ॥
+
+तत्रेति । तत्र मतङ्गाश्रमे निरुर्द्विग्नः उद्वेगरहितः अत एव सुखः अस्माकं  
+वासो भविष्यति । तत्र तस्यां हनुमदुक्तौ सत्याम् ऋष्यमूकमासाद्य प्राप्य  
+विद्यमानस्य मम समीपे मतङ्गस्य भयात् वाली न विवेश । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1120,6 +1675,12 @@ in sage Matanga's hermitage will be peaceful and imperturbable for us.' Thus Han
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There may we dwell in peace and be 
+From thy oppressor's malice free.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1147,6 +1708,11 @@ _________________
 
 “`There our dwelling will be happy and free from alarm (_nirudvignaḥ_)!&#x27; Having then reached Mount Ṛṣyamūka, O prince,
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आसाद्य, स्थितोऽहमिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1156,6 +1722,21 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+We went to Rishyamúka's, 
+And spent our days secure from ill
+
+Where, with that curse upon his head, 
+The cruel Báli durst not tread.' [^gr4_4_46_p1_n1] [^gr4_4_46_p1_n2] [^gr4_4_46_p1_n3]
+
+[^gr4_4_46_p1_n1]: Canto IX.
+
+[^gr4_4_46_p1_n2]: Udayagiri or the hill from which the sun rises.
+
+[^gr4_4_46_p1_n3]: Asta is the mountain behind which the sun sets.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1207,6 +1788,18 @@ its entirety, and then I came into the cave of Rishyamuka and did not stir out."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Vālī did not enter there at that time out of fear of Mataṅga. Thus, O king, the entire circle of the earth was beheld by me firsthand (_pratyakṣam upalakṣitam_), and thereafter I came to this cavern.”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने षट्चत्वारिंशः सर्गः ॥ ४६ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपसंहरन्नाह-- एवमिति । एवमुक्तप्रकारेण पृथिवीमण्डलं प्रत्यक्षं मया  
+उपलक्षितं दृष्टं ततो ऽनन्तरं गुहामागतो ऽस्मि
 </details>
 </details>
 

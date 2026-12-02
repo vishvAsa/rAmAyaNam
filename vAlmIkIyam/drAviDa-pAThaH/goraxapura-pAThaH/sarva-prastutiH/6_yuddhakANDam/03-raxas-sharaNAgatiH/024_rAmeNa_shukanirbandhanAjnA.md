@@ -41,6 +41,12 @@ Arrayed by the king like an autumnal full-moon night, the monkey host exchanges 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+As shine the heavens with autumn's moon 
+Refulgent in the height of noon,
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] सा वीरसमिती राज्ञा विरराज व्यवस्थिता ।  
@@ -83,6 +89,11 @@ moon night in autumn presided over by the moon and illuminated by bright stars.
 
 Arrayed in order by the king, that assembly of heroes (_vīrasamitiḥ_) shone brightly, like an autumnal night of the full moon (_paurṇamāsīva śāradī_) graced with auspicious constellations and the moon.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ रावणस्य वानरसेनागमनश्रवणं – सेत्यादि ॥ राज्ञा रामेण । व्यवस्थिता शीतोदकादिकं परिगृह्य स्थिता । वीरसमितिः वीरसङ्घः । सङ्घे सभायां समितिः इत्यमरः । शशिना व्यवस्थिता कृतमर्यादा ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -92,6 +103,18 @@ Arrayed in order by the king, that assembly of heroes (_vīrasamitiḥ_) shone b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+So shone with light which Ráma gave 
+That army of the bold and brave,
+
+As from the sea it marched away 
+In war's magnificent array,
+
+And earth was shaken by the beat 
+And trampling of unnumbered feet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -129,6 +152,11 @@ sea, was trembled with fear by the rapid movement of that army.
 
 Pressed down by that mighty flood of forces (_balaughena_) possessing the splendor of the ocean (_sāgaravarcasā_), the terrified earth (_vasuṃdharā_) trembled violently under their impetus.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तेन बलौघेन पीड्यमाना वसुंधरा सेनाया वेगेन प्रचचाल वित्रस्ता च ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -138,6 +166,12 @@ Pressed down by that mighty flood of forces (_balaughena_) possessing the splend
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then to the giants' ears were borne, 
+The mingled notes of drum and horn,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -184,6 +218,15 @@ kettledrums and tabours, which caused their hair to stand on end.
 
 Then the forest-dwellers (_kānanaukasaḥ_) heard an uproar (_ākruṣṭam_) inside Laṅkā—a tumultuous, hair-raising (_lomaharṣaṇam_) clamor echoing with kettledrums and tabors (_bherīmṛdaṅgasaṃghuṣṭam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भयं भयनिमित्तम् ।  
+आक्रुष्टमाक्रोशम् ।
+
+कलुषा रजोव्याप्ताः ।  
+घोषवत्तरमतिशयितध्वनिमत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -193,6 +236,18 @@ Then the forest-dwellers (_kānanaukasaḥ_) heard an uproar (_ākruṣṭam_) i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And clash of tambours smote the sky, 
+And shouting and the battle cry.
+
+The sound of martial strains inspired 
+Each chieftain, and his bosom fired:
+
+While giants from their walls replied, 
+And answering shouts the foe defied,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -288,6 +343,25 @@ sounded like thundering of clouds in the sky.
 
 Those rākṣasas too heard that roaring (_garjitam_) of the monkeys, sounding like the rumble of proud, thundering rain-clouds (_dṛptānāṃ meghānām_) in the sky.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्रव्यादाः गृध्रगोमायुश्येनादिसदृशास्तद्वद्धूसरवणाः, अतएव परुषाश्चक्षुरुद्वेजकाः ।  
+अम्बरे मेघानां स्वनमिव तेऽपि राक्षसाः
+
+गोलाङ्गूलवानरविभागं कृत्वा । तस्य व्यूहं च कृत्वेत्यर्थः ।  
+७ ॥ चन्द्रमाः संतापयति । सोष्णकिरण इत्यर्थः । कृष्णरक्तेत्यादिना परिवेषविशेष उक्तः ।  
+८ ॥ ह्रस्वत्वादिगुणकः परिवेष आदित्ये दृश्यते ।  
+९ ॥ नक्षत्राणि हतानीति । रात्रिकाल इति शेषः ।  
+१० ॥ महाभयान्महाभयजनकान्नादान् ।  
+११ ॥ अधुना दृश्यमाननिमित्तानां फलमाह—शैलैरित्यादि ।  
+१३ ॥ रामो जनरमणो राम इत्यन्वयः ।  
+१४ ॥ धृतानां निश्चितबुद्धीनाम् ।  
+१५ ॥ कर्मणा धैर्येण परं प्रति प्रस्थानलक्षणेन, चेष्टाभिः कायव्यापारैश्च तुतोषेत्यन्वयः ।  
+१६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे त्रयोविंशः सर्गः ।  
+सेति । सा वीराणां समितिः समागमो राज्ञा व्यवस्थिता रामेण कृतव्यूहा विरराज । शुभनक्षत्रा शारदी पौर्णमासी शशिनेव ।  
+मनसा जगाम । सस्मारेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -297,6 +371,14 @@ Those rākṣasas too heard that roaring (_garjitam_) of the monkeys, sounding l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Ráma looked on Lanká where 
+Bright banners floated in the air,
+
+And, pierced with anguish at the view.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -361,6 +443,17 @@ Grieving for Sītā held captive like Rohiṇī eclipsed by Mars, Rāma steadies
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+His loving thoughts to Sitá flew.
+
+'There, prisoned by the giant, lies 
+My lady of the tender eyes,
+
+Like Rohini the queen of stars 
+O'erpowered by the fiery Mars.'
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] अत्र सा मृगशावाक्षी रावणेनोपरुध्यते ।  
@@ -413,6 +506,12 @@ Rohini star is overshadowed by the red bodied planet (mars)."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then turned he to his brother chief 
+And cried in agony of grief:
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] दीर्घमुष्णं च निःश्वस्य समुद्वीक्ष्य च लक्ष्मणम् ।  
@@ -450,6 +549,14 @@ words, which were beneficial for him at that time :-
 
 Heaving a long and burning sigh (_dīrgham uṣṇaṃ ca niḥśvasya_) and looking toward Lakṣmaṇa, the hero spoke words suited to his own welfare at that moment (_tatkālahitam ātmanaḥ_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रत्यादित्यं सूर्यसंमुखम् ।  
+स्मरणप्रकारः- अत्र सेति । उपरुध्यते उपरद्धा तिष्ठति । लोहिताङ्गोऽङ्गारकः ।
+
+आत्मनस्तत्कालहितं लङ्कादर्शनकाले आत्मनः प्रीतिकरम् । दिव्यपुरीदर्शनसंतोषद्योतकमिति यावत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -459,6 +566,15 @@ Heaving a long and burning sigh (_dīrgham uṣṇaṃ ca niḥśvasya_) and loo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'See on the hill, divinely planned 
+And built by Vis'vakarmá's hand,
+
+The towers and domes of Lanká rise 
+In peerless beauty to the skies.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -503,6 +619,11 @@ by Visvakarma with his imagination and so elevated scraping the sky."
 
 “Behold, O Lakṣmaṇa, Laṅkā rising aloft (_utthitām_) on the mountain peak (_nagāgre_), as though scraping the sky (_ālikhantīm ivākāśam_), fashioned as if by mind alone (_manaseva kṛtām_) by Viśvakarman.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह-आलिखन्तीमित्यादि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -512,6 +633,15 @@ by Visvakarma with his imagination and so elevated scraping the sky."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Bright from afar the city shines 
+With gleam of palaces and shrines,
+
+Like pale clouds through the region spread 
+Bv Vishnu's self inhabited.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -556,6 +686,11 @@ appears like a sky the abode of Vishnu (the all pervaded), covered with white cl
 
 Crowded with manifold seven-storied palaces (_vimānair bahubhiḥ saṃkīrṇā_), Laṅkā was built of old, resembling the sky—the stride of Viṣṇu (_viṣṇoḥ padam_)—overspread with pale white clouds (_pāṇḍubhir ghanaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विमानैः सप्तभूमिकप्रासादैः संकीर्णा निबिडा । तत्रोपमा-पाण्डुभिर्घनैः संकीर्णं विष्णोर्व्यापनशीलस्य वायुमयस्य ब्रह्मणः पदं प्रचारस्थानमाकाशमिव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -565,6 +700,15 @@ Crowded with manifold seven-storied palaces (_vimānair bahubhiḥ saṃkīrṇ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Fair gardens grow, and woods between 
+The stately domes are fresh and green,
+
+Where trees their bloom and fruit display, 
+And sweet birds sing on every spray.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -622,6 +766,14 @@ Laṅkā is graced with blossoming groves resembling Kubera&#x27;s Citraratha ga
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Each bird is mad with joy, and bees 
+Sing labouring in the bloomy trees
+
+On branches by the breezes bowed.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पश्य मत्तविहङ्गानि प्रलीनभ्रमराणि च ।  
@@ -667,6 +819,11 @@ swarm and where the birds are excited with joy."
 
 Behold how the auspicious breeze (_śivo &#x27;nilaḥ_) sways to and fro (_dodhavīti_) the thickets thronged with cuckoos (_kokilākulakhaṇḍāni_), where birds are intoxicated (_mattavihaṃgāni_) and bees cling motionless (_pralīnabhramarāṇi_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कोकिलाकुलखण्डानि तदाकुलवृक्षखण्डानि । दोधवीति कम्पयति ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -684,6 +841,14 @@ Dividing the monkey host according to strategic treatises, Rāma assigns Aṅgad
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where the gay Koïl's voice is loud.'
+
+This said, he ranged with warlike art 
+Each body of the host apart.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -731,6 +896,11 @@ divided into battalions according to the procedure found in scriptures.
 
 Thus spoke Rāma, the son of Daśaratha, to Lakṣmaṇa; and there he divided (_vibhajat_) the army by the procedure prescribed in the treatises on statecraft (_śāstradṛṣṭena karmaṇā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विभजद्व्यभजत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -740,6 +910,12 @@ Thus spoke Rāma, the son of Daśaratha, to Lakṣmaṇa; and there he divided (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'There in the centre,' Ráma cried, 
+'Be Angad's place by Níla's side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -785,6 +961,11 @@ formation.
 
 The mighty hero commanded that monkey army: “Taking a contingent from the main force (_balād ādāya_), let invincible Aṅgada along with Nīla stand at the chest (_tiṣṭhed urasi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बलाद्वानरबलात्, आदाय स्वबलं गृहीत्वा नीलेन सहाङ्गद उरस्युच्यमानपुरुषव्यूहस्योरसि तिष्ठेदिति कपिसेनां शशास ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -794,6 +975,12 @@ The mighty hero commanded that monkey army: “Taking a contingent from the main
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Let Rishabh of impetuous might 
+Be lord and leader on the right,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -838,6 +1025,11 @@ recourse to the right side of the army."
 
 Let the monkey named Ṛṣabha, surrounded by a multitude of monkeys (_vānaraughasamāvṛtaḥ_), stand occupying the right flank (_dakṣiṇaṃ pārśvam_) of the monkey host.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वानरौघसमावृतऋषभो वानरवाहिन्या दक्षिणं पार्श्वमाश्रितस्तिष्ठेदित्यन्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -847,6 +1039,12 @@ Let the monkey named Ṛṣabha, surrounded by a multitude of monkeys (_vānarau
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Gandhamádan, next in rank, 
+Be captain of the farther flank.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -890,6 +1088,11 @@ his position superintending the left side of the monkey troops."
 
 Let swift Gandhamādana, unassailable like a scent-elephant in rut (_gandhahastīva durdharṣaḥ_), stand posted upon the left flank (_savyaṃ pārśvam adhiṣṭhitaḥ_) of the monkey host.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्तः सावधानः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -900,6 +1103,15 @@ Let swift Gandhamādana, unassailable like a scent-elephant in rut (_gandhahast�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Lakshman and I the hosts will lead, 
+And Jámbaván of ursine breed,
+
+With bold Sushen unused to fear, 
+And Vegadarsí, guide the rear.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1000,6 +1212,11 @@ earth."
 
 let those three great-souled bear-chiefs (_ṛkṣamukhyāḥ_) guard the belly (_kukṣiṃ rakṣantu_); and let the king of monkeys [Sugrīva], girt with splendor, guard the rear (_jaghanam_) of the monkey army, as Pracetas [Varuṇa] guards the western half of the world (_paścārdham iva lokasya_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जाम्बवदादयस्त्रयोऽपि ऋक्षा जघनं पश्चार्ध लोकस्य भूलोकस्य पश्चार्ध पश्चिमादेशं तेजसा वृतः प्रचेता इव ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1017,6 +1234,15 @@ With the monkey host arrayed in its great formation and eager to crush Laṅkā 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus Ráma spoke: the chiefs obeyed; 
+And all the Vánar hosts arrayed
+
+Showed awful as the autumn sky 
+When clouds embattled form on high.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1064,6 +1290,12 @@ With its great battle-array well-divided (_suvibhaktamahāvyūhā_) and guarded 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Their arms were mighty trees o'erthrown 
+And massy blocks of mountain stone.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] प्रगृह्य गिरिशृङ्गाणि महतश्च महीरुहान् ।  
@@ -1106,6 +1338,11 @@ and gigantic trees, reached Lanka.
 
 Seizing mountain peaks (_giriśṛṅgāṇi_) and huge trees (_mahīruhān_), the monkeys advanced upon Laṅkā, eager to crush it (_mimardayiṣavaḥ_) in battle.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मर्दयितुमिच्छवो मिमर्दिषवः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1115,6 +1352,15 @@ Seizing mountain peaks (_giriśṛṅgāṇi_) and huge trees (_mahīruhān_), t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+One hope in every warlike breast, 
+One firm resolve, they onward pressed,
+
+To die in fight or batter down 
+The walls and towers of Lanká's town.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1159,6 +1405,11 @@ of mountains or with our bare fists even, we shall shatter this Lanka into piece
 
 “With mountain peaks, or with our very fists (_muṣṭibhir eva vā_), let us scatter (_vikirāma_) this Laṅkā to pieces!”—so did all the bull-like monkeys resolve in their minds (_dadhire sarve manāṃsi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शिखरैर्गिरिशिखरैर्विकिराम विक्षिपाम । नाशयामेति यावत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1168,6 +1419,15 @@ of mountains or with our bare fists even, we shall shatter this Lanka into piece
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Those marshalled legions Ráma eyed, 
+And thus to King Sugríva cried:
+
+'Now, Monarch, ere the hosts proceed, 
+Let S'uka, Rávan's spy, be freed.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1205,6 +1465,11 @@ properly marshaled. Let this Shuka be released."
 
 Then Rāma of great splendor spoke thus to Sugrīva: “The troops are well arrayed (_suvibhaktāni sainyāni_); let this Śuka now be released (_śuka eṣa vimucyatām_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शुक एष विमुच्यतामिति । पूर्वं मुच्यतां दूत आगत इत्यत्र ताडनादिदुःखान्मुच्यतामित्येवार्थः । तेन बद्ध्वा स्थापित इत्यवगम्यते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1214,6 +1479,12 @@ Then Rāma of great splendor spoke thus to Sugrīva: “The troops are well arra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He spoke: the Vánar gave consent 
+And loosed him from imprisonment:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1260,6 +1531,12 @@ Hearing Rāma&#x27;s words, the mighty lord of monkeys (_vānarendraḥ_) had th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And S'uka, trembling and afraid, 
+His homeward way to Rávan made.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1316,6 +1593,15 @@ Mocked by Rāvaṇa over his bound and clipped wings, the trembling Śuka explai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Loud laughed the lord of Lanká's isle: 
+'Where hast thou stayed this weary while?
+
+'Why is thy plumage marred, and why 
+Do twisted cords thy pinions tie?
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] रावणः प्रहसन्नेव शुकं वाक्यमुवाच ह ।  
@@ -1338,6 +1624,14 @@ Mocked by Rāvaṇa over his bound and clipped wings, the trembling Śuka explai
 
 Laughing outright (_prahasann eva_), Rāvaṇa spoke these words to Śuka: “Why are these two wings of yours bound (_sitau pakṣau_), and why do you appear with clipped wings (_lūnapakṣaḥ_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रहसन्नेव । लूनपक्षत्वादिविकृताकारं दृष्ट्वा प्रहासः । इमौ ते पक्षौ सितौ बद्धौ किम्,
+
+प्लवंगानां तद्गर्जितं शुश्रुवुः ।  
+अनेकचित्तानां चञ्चलचित्तानां वानराणाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1347,6 +1641,12 @@ Laughing outright (_prahasann eva_), Rāvaṇa spoke these words to Śuka: “Wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Say, comest thou in evil plight 
+The victim of the Vánars' spite?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1418,6 +1718,11 @@ I hope you did not fall into the power (_vaśam āgataḥ_) of those fickle-mind
 
 “On the northern shore of the ocean (_sāgarasyottare tīre_), conciliating them with gentle speech (_sāntvayan ślakṣṇayā girā_), I delivered your message (_yathā saṃdeśam_) unimpaired (_akliṣṭam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अहं तथाब्रुवम् । लोप्तुं पक्षभागे छेत्तुं मुष्टिभिर्हन्तुं चारब्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1427,6 +1732,15 @@ I hope you did not fall into the power (_vaśam āgataḥ_) of those fickle-mind
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He ceased: the spy his fear controlled, 
+And to the king his story told:
+
+'I reached the ocean's distant shore, 
+Thy message to the king I bore,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1482,6 +1796,21 @@ No sooner was I seen (_dṛṣṭamātraḥ_) than those enraged monkeys (_krudd
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+In sudden wrath the Vánars rose, 
+They struck me down with furious blows;
+
+They seized me helpless on the ground, 
+My plumage rent, my pinions bound.
+
+They would not, headlong in their ire, 
+Consider, listen, or inquire;
+
+So fickle, wrathful, rough and rude 
+Is the wild forest multitude.
+</details>
+
 <details><summary>मूलम्</summary>
 
 न ते सम्भाषितुं शक्याः सम्प्रश्नोऽत्र न विद्यते ।  
@@ -1524,6 +1853,11 @@ started beating and plucking me with their fists."
 
 They cannot even be spoken to (_na te saṃbhāṣituṃ śakyāḥ_), nor is any questioning (_sampraśnaḥ_) possible among them; by nature (_prakṛtyā_), O lord of rākṣasas, monkeys are wrathful and fierce (_kopanās tīkṣṇāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते कृतपरिभवाः संभाषितुं न शक्याः । अत्र परिभवे संप्रश्नो विचारो नास्ति । इदमेतावत्कार्यमिति मर्यादा नास्तीत्यर्थः । तदेव स्मारयति-प्रकृत्येति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1533,6 +1867,12 @@ They cannot even be spoken to (_na te saṃbhāṣituṃ śakyāḥ_), nor is an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There, marshalling the Vánar bands, 
+King Ráma with Sugríva stands,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1595,6 +1935,14 @@ Warning that Rāma stands bow in hand with thousands of monkey legions, Śuka ur
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Ráma the matchless warrior, who 
+Virádha and Kabandha slew,
+
+Khara, and countless giants more. And tracks his queen to Lankás shore.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] स कृत्वा सागरे सेतुं तीर्त्वा च लवणोदधिम् ।  
@@ -1631,6 +1979,11 @@ place of Sita."
 
 Having built a causeway (_setum_) across the ocean and crossed the briny sea (_lavaṇodadhim_), here stands Rāghava, bow in hand (_dhanvī_), treating the rākṣasas like blades of grass (_rakṣāṃsi nirdhūya_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रक्षांसि निर्धूय तृणीकृत्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1640,6 +1993,12 @@ Having built a causeway (_setum_) across the ocean and crossed the briny sea (_l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A bridge athwart the sea was cast, 
+And o'er it have his legions passed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1795,6 +2154,18 @@ Before they reach the city ramparts (_purā prākāram āyānti_), quickly do on
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Hark I heralded by horns and drums 
+The terrible avenger comes.
+
+E'en now the giants' isle he fills 
+With warriois huge as clouds and hills,
+
+And burning with vindictive hate 
+Will thunder soon at Lanká's gate.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] शुकस्य वचनं श्रुत्वा रावणो वाक्यमब्रवीत् ।  
@@ -1856,6 +2227,15 @@ Vowing never to surrender Sītā even if all the worlds attack him, Rāvaṇa bo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Yield or oppose him: choose between 
+Thy safety and the Maithil queen.'
+
+He ceased: the tyrant's eyeballs blazed 
+With fury as his voice he raised:
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] यदि मां प्रति युद्धेरन् देवगन्धर्वदानवाः ।  
@@ -1901,6 +2281,18 @@ he would consume him with his glance, said as follows:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'No, if the dwellers of the sky, 
+Gandharvas, fiends assail me, I
+
+Will keep the Maithil lady still, 
+Nor yield her back for fear or ill.
+
+When shall my shafts with iron bail 
+My foeman, Raghu's son, assail,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1957,6 +2349,12 @@ When will my arrows (_māmakāḥ śarāḥ_) rush upon Rāghava, like intoxicat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Thick as the bees with eager wing 
+Beat on the flowery trees of spring?
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] कदा शोणितदिग्धाङ्गं दीप्तैः कार्मुकविच्युतैः ।  
@@ -1998,6 +2396,11 @@ upon a tree in bloom at spring time?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 When, with blazing arrows loosed from my bow (_dīptaiḥ kārmukavicyutaiḥ śaraiḥ_), shall I set him ablaze (_ādīpayiṣyāmi_), his limbs smeared with blood (_śoṇitadigdhāṅgam_), like an elephant torched with firebrands (_ulkābhir iva kuñjaram_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आदास्ये तिरस्करिष्यामि ।
 </details>
 </details>
 
@@ -2116,6 +2519,18 @@ Likening his bow to a dread lute played with arrow-plectrums across the enemy ho
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+O, let me meet my foe at length, 
+And strip him of his vaunted strength,
+
+Fierce as the sun who shines afar 
+Stealing the light of every star.
+
+Strong as the sea's impetuous might 
+My ways are like the tempest's flight;
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] न मे तूणीशयान् बाणान् सविषानिव पन्नगान् ।  
@@ -2171,6 +2586,12 @@ Rāma has never beheld in battle my quiver-couched arrows (_tūṇīśayān bā�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+But Ráma knows not this, or he 
+In terror from my face would flee.'
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] न जानाति पुरा वीर्यं मम युद्धे स राघवः ।  
@@ -2211,6 +2632,24 @@ is why, he desires to fight with me."
 **42:** That Rāghava has not previously known (_na jānāti purā_) my valor in battle, nor my bow-formed lute (_mama cāpamayīṃ vīṇām_) sounded with arrow-plectrums (_śarakoṇaiḥ pravāditām_)—
 
 **43:** tumultuous with the twang of the bowstring (_jyāśabdatumulām_), dreadful, having the wails of the afflicted for its loud melody (_ārtagītamahāsvanām_) and the clash of iron shafts and gauntlets for its accompaniment (_nārācatalasaṃnādām_); plunging into the river of the enemy host (_nadīm ahitavāhinīm_) as my grand concert-hall (_mahāraṅgam_), I shall play it in battle!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुरा पूर्वं मम वीर्यं न जानाति नाज्ञासीत् । शरकोणैः शररूपवादनदण्डैः प्रवादिताम् ।
+
+अतो लूनपक्षश्च दृश्यसे ।  
+२६ ॥ सागरस्योत्तरे तीरे स्थित्वा । श्लक्ष्णया गिरा वानरान्सान्त्वयन् । अक्लिष्टं ते वचनं यथासंदेशं तथाब्रुवम् ।  
+२९ ॥ अधुना विज्ञाप्यमाह-स चेति । विराधादिहन्तेत्यनेन तवापि हन्तेति सूचितम् । पदं स्थानमन्विष्यागतः प्राप्तः ।  
+३२ ॥ संधिः संधानं नास्त्येव ।  
+३३ ॥ पुरा आयान्त्यायास्यन्ति । पुरायोगे भविष्यति लट् । एकतरं वक्ष्यमाणयोरन्यतरत् ।  
+३५ ॥ सर्वस्य राक्षसलोकस्य । रणभयप्राप्तेरपीत्यर्थः ।  
+३६ ॥ समभिधावन्ति धाविष्यन्ति ।  
+३९ ॥ वेद जानाति ।  
+४० ॥ पश्यति दृष्टवान् ।  
+ज्याशब्द एव तुमुलः शब्दो यस्यास्ताम् । आर्त आर्तशब्दरूपो हा हतोऽस्मीत्यादिको गीतरूपो महास्वनो यस्यास्ताम् । नाराचतलरव एव संनादो यस्यास्ताम् । अत्र तुमुलमहास्रनसंनादशब्दैर्वीणाया मन्द्रमध्यताराः शब्दा उक्ताः । नदीरूपा या-
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये युद्धकाण्डे चतुर्विंशः सर्गः ।
 </details>
 </details>
 

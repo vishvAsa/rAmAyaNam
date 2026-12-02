@@ -90,6 +90,20 @@ Then, when the night had brightened into dawn (_rajanyāṃ vyuṣṭāyām_), L
 
 **3:** “For at the king’s command (_rāja-vacanāt_), Sītā must be conducted by me (_mayā neyā_) to the hermitage of the great sages of holy deeds (_āśramaṃ puṇya-karmaṇām maharṣīṇām_); let the chariot be brought at once (_śīghram ānīyatāṃ rathaḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सीतायाः शुभमासनं राजभवनादानीय स्वास्तीर्णं रथं कुरु ।
+
+किमर्थं सीताया आसनं तत्राह—सीता हीति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वास्तीर्णमिति । सीतायाश्च शुभमासनं राजभवनादानीय स्वास्तीर्णं रथं कुरु ॥ २ ॥
+
+कुत इत्यत्राह-सीता हीत्यादि ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -120,6 +134,16 @@ Then, when the night had brightened into dawn (_rajanyāṃ vyuṣṭāyām_), L
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Saying “So be it,” Sumantra brought forth that chariot, yoked with supreme steeds (_yuktaṃ parama-vājibhiḥ_), radiant in wondrous beauty (_surucira-prakhyam_), and smoothly spread with a comfortable couch (_svāstīrṇaṃ sukha-śayyayā_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुरुचिरप्रख्यं सुन्दरशोभनम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुरुचिरप्रख्यं सुन्दरशोभम् ॥ ४-१३ ॥
 </details>
 </details>
 
@@ -222,6 +246,11 @@ Told that Rāma has granted her wish to visit the Gaṅgā hermitages, Sītā re
 
 “You indeed asked a boon of this sovereign lord (_varaṃ vai yācitaḥ prabhuḥ_), and it has been promised by the king (_nṛpeṇa ca pratijñātam_), and I have been commanded (_ājñaptaś ca_) regarding the hermitage (_āśramaṃ prati_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एष नृपती रामः प्रतिज्ञातमङ्गीकृतम् । आश्रमं प्रति नयनमिति शेषः । आज्ञप्तः । आश्रमं नेतुमिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -258,6 +287,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O noble lady, having gone swiftly to the auspicious hermitages of the sages on the bank of the Gaṅgā (_gaṅgātīre ... ṛṣīṇām āśramāñ chubhān_), O Vaidehī, at the decree of our king (_śāsanāt pārthivasya naḥ_), you are to be conducted by me (_mayā ... apaneyā bhaviṣyasi_) into the forest frequented by ascetics (_araṇye munibhir juṣṭe_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शीघ्रं गत्वा । गङ्गातीरमिति शेषः । मुनीनामाश्रमान्प्रत्यवनेयावरोप्य प्रापणीया ।
 </details>
 </details>
 
@@ -358,6 +392,11 @@ Spoken to thus by the high-souled Lakṣmaṇa (_lakṣmaṇena mahātmanā_), V
 
 Saying “So be it,” Saumitri helped Maithilī ascend the chariot (_ratham āropya maithilīm_) and set out with swift steeds (_prayayau śīghra-turagaiḥ_), keeping Rāma’s command ever in mind (_rāmasyājñām anusmaran_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तथेत्युक्त्वा यथेष्टं प्रयच्छेत्युक्त्वा ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -401,6 +440,11 @@ Struck by evil omens—a throbbing eye, trembling limbs, and a vision of an empt
 
 **14:** “My eye throbs today (_nayanaṃ me sphuraty adya_), a trembling seizes my limbs (_gātrotkampaś ca jāyate_), and my very heart, O Saumitri, I feel as though unsettled (_hṛdayaṃ caiva ... asvastham iva lakṣaye_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नयनं दक्षिणम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -432,6 +476,18 @@ Struck by evil omens—a throbbing eye, trembling limbs, and a vision of an empt
 
 “Extreme restlessness (_autsukyaṃ paramam_) and utter loss of composure (_adhṛtiś ca parā_) beset me, and I behold the whole earth as though empty (_śūnyām eva ca paśyāmi pṛthivīm_), O wide-eyed one (_pṛthu-locana_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हृदयं मनः । औत्सुक्यं नगरविषयं रामविषयं वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हृदयं मनः ॥ १४ ॥
+
+औत्सुक्यं पुण्याश्रमदर्शनविषयजं । शून्यां सुखशून्याम् ॥ १५ -१६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -462,6 +518,11 @@ Struck by evil omens—a throbbing eye, trembling limbs, and a vision of an empt
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “May all be well (_api svasti bhavet_) with that brother of yours, O brother-devoted one (_bhrātṛ-vatsala_), and with all my mothers-in-law without exception (_śvaśrūṇāṃ caiva me ... sarvāsām aviśeṣataḥ_), O hero!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शून्यां सुखशून्याम् ।
 </details>
 </details>
 
@@ -530,6 +591,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing that portentous speech (_arthaṃ tataḥ śrutvā_), Lakṣmaṇa bowed his head in reverence to Maithilī (_śirasā vandya maithilīm_) and answered “All is auspicious!” (_śivam ity abravīt_), appearing cheerful (_hṛṣṭaḥ_) even as his heart withered within (_hṛdayena viśuṣyatā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अञ्जलिकृता कृताञ्जलिः ॥ १७ ॥
 </details>
 </details>
 
@@ -743,6 +809,17 @@ Beholding Lakṣmaṇa thus afflicted (_dṛṣṭvā lakṣmaṇam āturam_), S
 
 **26:** “Ever do you abide at Rāma’s side (_nityaṃ tvaṃ rāma-pārśveṣu vartase_), O bull among men (_puruṣarṣabha_); can it be that, parted from him for two nights (_kaccid vinākṛtas tena dvirātram_), you have fallen into grief (_śokam āgataḥ_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ममाहिता नाम अहिता इति प्रसिद्धम् ।  
+२१ ॥ किं तर्हि कर्तव्यं तत्राह—मानयन्त्विति ।  
+२२ ॥ ननु सीते, विसर्जनाथ वनं चेलेति कथं वक्तुं शक्यं तत्राह—पूर्वमिति । संवर्त्यतामनुष्ठीयताम् ।  
+२३ ॥ भ्रातृभिः परिवारितः प्रविवेश । तान्विसृज्य । स्ववेश्मेति शेषः ।  
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे पञ्चचत्वारिंशः सर्गः ।  
+अथ लक्ष्मणेन सीतानयनम्—तत इति ।  
+अञ्जलिरुता कृताञ्जलिः । अर्थं दुनिमित्तवस्तु ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -942,6 +1019,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Desiring to cross the Gaṅgā (_titīrṣur lakṣmaṇo gaṅgām_), Lakṣmaṇa approached the auspicious vessel (_śubhāṃ nāvam upāruhat_), and with composed concentration (_samāhitaḥ_) Lakṣmaṇa ferried her across the Gaṅgā (_gaṅgāṃ santārayāmāsa ... tām_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्य उत्तरकाण्डे षट्चत्वारिंशः सर्गः ।
 </details>
 </details>
 

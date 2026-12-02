@@ -53,6 +53,11 @@ _________________
 
 On the very night that Śatrughna entered the leaf-hut (_yām eva rātriṃ śatrughnaḥ parṇaśālām upāviśat_), on that very night Sītā too gave birth to a pair of sons (_tām eva rātriṃ sītāpi prasūtā dāraka-dvayam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यामेवेत्यादि ॥ यस्यां राज्यामित्यर्थः । दारकद्वयं पुत्रद्वयं । प्रसूता प्रसूतवती ॥ १-२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -86,6 +91,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then at the midnight hour (_tato ’rdharātra-samaye_), the young boys, sons of the sages (_bālakā muni-dārakāḥ_), announced to Vālmīki the joyful news (_vālmīkeḥ priyam ācakhyuḥ_) of Sītā’s auspicious delivery (_sītāyāḥ prasavaṃ śubham_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुनिदारका मुनिपुत्राः ।
 </details>
 </details>
 
@@ -121,6 +131,16 @@ _________________
 
 “O Blessed One, that wife of Rāma has given birth to twin boys (_bhagavan rāma-patnī sā prasūtā dāraka-dvayam_); therefore, O greatly effulgent one, perform the protective rite that destroys evil spirits (_tato rakṣāṃ mahātejaḥ kuru bhūta-vināśinīm_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भूतविनाशिनीं चतुःषष्टिबालग्रहविनाशिनीम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भूतविनाशिनीं बालग्रहविनाशिनीम् ॥ ३-५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -154,6 +174,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing those words of theirs (_teṣāṃ tad vacanaṃ śrutvā_), the great sage came forth (_maharṣiḥ samupāgamat_) [to see the twins] resembling young moons, like sons of the gods, of mighty splendor (_bālacandra-pratīkāśau devaputrau mahaujasau_);
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवपुत्रौ तत्सदृशौ । द्रष्टुमिति शेषः ।
 </details>
 </details>
 
@@ -189,6 +214,11 @@ _________________
 
 he went thither with delighted heart (_jagāma tatra hṛṣṭātmā_) and beheld the two young boys (_dadarśa ca kumārakau_), and wrought for them a spirit-slaying protection that destroys rākṣasas (_bhūtaghnīṃ cākarot tābhyāṃ rakṣāṃ rakṣo-vināśinīm_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भूतघ्नीं रक्षोविनाशिनीं च रक्षामकरोदित्युकम्, तत्प्रकारमाह—कुशमुष्टिमिति । कुशमुष्टिं लवं चोपादाय रक्षां प्रददौ । लूनकुशानामग्रभागः कुशमुष्टिरित्युच्यते, तेषामधोभागो लव इति । तत्र कतिपयसाग्रकुशान्गृहीत्वा मध्ये द्विधा च्छित्त्वा तदग्राधोभागाभ्यां क्रमाज्ज्येष्ठकनिष्ठयोः प्रमार्जनफलकं तद्रूपं रक्षादानं वृद्धानां स्त्रीणां हस्ते इति बोध्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -222,6 +252,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Taking a fistful of _kuśa_ grass tips and its lower cuttings as well (_kuśa-muṣṭim upādāya lavaṃ caiva tu_), that twice-born sage Vālmīki bestowed upon them the spirit-destroying protection (_pradadau tābhyāṃ rakṣāṃ bhūta-vināśinīm_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लवं चैवेति । अधःप्रदेशलूनकुशमुष्ट्येकदेशमित्यर्थः । कुशमुष्ट्यग्राधोभागाभ्यां क्रमाज्ज्येष्ठकनिष्ठयोः प्रमार्जनमिति द्रष्टव्यम् ॥ ६ ॥
 </details>
 </details>
 
@@ -278,6 +313,20 @@ _________________
 
 **8:** “And he who is the younger of the two (_yaś cāvaro bhavet tābhyām_) is to be wiped attentively by the elderly women with the _lava_ stalks (_lavena sa samāhitaḥ nirmārjanīyo vṛddhābhiḥ_), and thus by name he shall be Lava (_lava ityeva nāmataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निर्मार्जनीयो निर्मार्जनाहों यतो जातस्ततोऽस्य कुश इति नाम भविष्यतीत्यर्थः ।
+
+ताभ्याम् । तयोर्मध्ये इत्यर्थः । सलवेन कुशाधोभागमुष्टिना वृद्धाभिर्निर्मार्जनीयः सूतीगृहे ऋषेः प्रवेशाभावाद्वृद्धाभिरिति । सलवेति । नामतो भविष्यतीति शेषः । जातकर्मण एवाद्य दिवसे कर्तव्यता, न तु नामकरणस्यापीति भविष्यतीति शेषपूरणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निर्मार्जनीयः निर्मार्जनार्हो यतो जातः ततः कुश इति नामाकरोदिति शेषः ॥ ७ ॥
+
+ताभ्यां तयोः कुमारयोर्मध्य इत्यर्थः । लवेन लूनकुशमुष्ट्यधोभागेन । वृद्धाभिर्मार्जनीय इति । सूतिका-गृहमध्ये ऋषिप्रवेशाभावात् ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -312,6 +361,16 @@ _________________
 
 “Thus both those twin-born boys (_tāv ubhau yamajātakau_) shall be Kuśa and Lava by name (_evaṃ kuśa-lavau nāmnā_), and through the names bestowed by me (_mat-kṛtābhyāṃ ca nāmabhyām_) they shall become endowed with renown (_khyāti-yuktau bhaviṣyataḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यमजातकौ यमलौ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ख्यातियुक्तौ भविष्यत इति । यमजातकौ यमलौ ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -345,6 +404,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Self-composed and free from stain (_samāhitāḥ ... vigata-kalmaṣāḥ_), those [elderly women] received that protective offering from the sage’s hand (_tāṃ rakṣāṃ jagṛhus tāś ca muni-hastāt_) and thereupon performed the protective rite for the two infants (_akurvaṃś ca tato rakṣāṃ tayoḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समाहिता वृद्धास्ता मुनिहस्तान्मुनिना दीयमानां रक्षां जगृहुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततः अनन्तरं । समाहितास्ता वृद्धाः मुनिहस्तात्तां मुनिना दीयमानां रक्षां च जगृहुः । पुत्रयोः प्रदानार्थमिति शेषः । रक्षामकुर्वन्निति । वृद्धा इति शेषः ॥ १० ॥
 </details>
 </details>
 
@@ -393,6 +462,22 @@ _________________
 
 **12:** at midnight Śatrughna heard that exceedingly joyful news (_ardharātre tu śatrughnaḥ śuśrāva sumahat priyam_); then, going to the leaf-hut (_parṇaśālāṃ tato gatvā_), he exclaimed: “O Mother, by good fortune (_mātar diṣṭyeti cābravīt_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गोत्रनाम च गोत्रं च नाम च । तत्र नाम्नः करिष्यमाणत्वेन श्रवणम् । रामस्य संकीर्तनम् । भगवन्पत्नती सा प्रसूतेति मुनिदारकवचनश्रवणात् ।
+
+कल्माषपाद इति मित्रसहस्यैव नामान्तरम् ।  
+३८ ॥ विवेश । शत्रुघ्नः स्वप्तुमिति शेषः ।  
+३९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये उत्तरकाण्डे पञ्चषष्टितमः सर्गः ।  
+६५ ॥ अथ शत्रुघ्नस्य तद्दिने एव सीताप्रसवज्ञानपूर्वकसृषिभिः सह मधुवनप्रस्थानम्—यामेवेति । यस्यां रात्र्यां प्रसूता प्रसूतवती ।  
+११ ॥ ततस्तच्छ्रवणानन्तरम् । पर्णशालां सीतायाः प्रसवपर्णशालां गत्वा मातर्दिष्ट्या दैवयोगेन ते पुत्रजन्मेति शेष इत्यब्रवीदित्यर्थ इति कतकः । ऽपर्णशालां गतो रात्रौ दिष्ट्या दिष्ट्येति चाब्रवीत्ऽ इति पाठे स्वपर्णशालास्थः सर्वमिदं श्रुत्वा स्वात्मन्येव भाग्यं भाग्यमित्यब्रवीदित्यर्थः । आद्यपाठेऽपि वाल्मीकिदत्तपर्णशालां पूर्वमेव गत्वा स्थितः, ततः श्रवणानन्तरं मातर्भाग्येनेदं तव पुत्रजन्मेति स्वात्मन्येवाब्रवीदित्यर्थो वक्तुं शक्यः । रामानुज्ञां विना रामव्यक्तसंभाषणस्यानौचित्यादिति तीर्थः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जन्म च नाम चेति । यद्यपि जातकर्म पुत्रजन्मदिवसे कर्तव्यं न तु नामकरणं तथाप्येवंनामकौ भविष्यत इति ऋपिवचनात्तच्छ्रवणमात्रमिति मन्तव्यं । संकीर्तनं च रामस्येति । रामपत्नीप्रसूतेति मुनिदारकवचः श्रवणात् । वाल्मीकेः पर्णशालां गत्वा सामान्यतो दिष्ट्या दृष्टेति सूचयन्मुनिं प्रति हर्षेणाह – अर्धरात्र इत्यादिना ॥ अनेन सीता विसृष्टेति रामादित्रयव्यतिरिक्तैर्न ज्ञातमिति सूचितम् ॥ ११-१२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -435,6 +520,11 @@ _________________
 
 Thus for that deeply gladdened, high-souled Śatrughna (_tathā tasya prahṛṣṭasya śatrughnasya mahātmanaḥ_), swift in stride (_laghu-vikramaḥ_), that rainy-season night of Śrāvaṇa passed away (_vyatītā vārṣikī rātriḥ śrāvaṇī_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वर्षासु भवा वार्षिकी तत्रापि श्रावणी श्रावणमासवर्तिनी काचिद्रात्रिरिति । लघुविक्रम इत्यग्रेण संबन्धः । लघुविक्रमेति पाठे शीघ्रगमनेति रात्रि विशेषणम् ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -468,6 +558,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 At dawn, the exceedingly mighty hero (_prabhāte sumahāvīryaḥ_), having performed the morning rites (_kṛtvā paurvāhṇikīṃ kriyām_), took leave of the sage with joined palms (_muniṃ prāñjalir āmantrya_) and set out westward once more (_yayau paścānmukhaḥ punaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मुनिं वाल्मीकिम् ॥ १४-१५ ॥
 </details>
 </details>
 
@@ -537,6 +632,11 @@ _________________
 
 There that greatly famed prince (_sa tatra ... nṛpaḥ ... mahāyaśāḥ_), together with the sages headed by the Bhārgava [Cyavana] (_munibhiḥ sārdhaṃ bhārgava-pramukhaiḥ_), spent his stay amidst edifying discourses (_kathābhir abhirūpābhir vāsaṃ cakre_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मुनिभिः सार्धमित्यनेन सेना गङ्गातीर एव स्थापितेति सूचितम् ॥ १६-१७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -585,6 +685,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Joined with the sages headed by Kāñcana [Cyavana] (_sa kāñcanādyair munibhiḥ sametaḥ_), that foremost hero of the Raghus (_raghu-pravīraḥ_), the great-souled son of the king (_mahātmā ... narendra-sūnuḥ_), brought that night to a close with manifold kinds of discourses (_rajanīṃ tadānīṃ kathā-prakārair bahubhir ... virāmayāmāsa_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्य उत्तरकाण्डे षट्षष्टितमः सर्गः ।
 </details>
 </details>
 

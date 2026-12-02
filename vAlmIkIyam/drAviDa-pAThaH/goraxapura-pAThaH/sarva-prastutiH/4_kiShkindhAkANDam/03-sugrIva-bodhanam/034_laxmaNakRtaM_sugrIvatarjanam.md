@@ -41,6 +41,15 @@ Stricken in his senses at the sight of Lakṣmaṇa blazing with wrath, Sugrīva
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Sugríva started from his rest 
+With doubt and terror in his breast.
+
+He heard the prince's furious tread 
+He saw his eyes glow fiercely red.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तमप्रतिहतं क्रुद्धं प्रविष्टं पुरुषर्षभम् ।  
@@ -68,6 +77,12 @@ Stricken in his senses at the sight of Lakṣmaṇa blazing with wrath, Sugrīva
 
 Beholding that bull among men (_puruṣarṣabham_), Lakṣmaṇa, who had entered unopposed (_apratihatam_) and enraged (_kruddham_), Sugrīva became Perturbed in his senses (_vyathitendriyaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुग्रीववृत्तान्तमाह-- तमित्यादिभिः । क्रुद्धमत एव अप्रतिहतं  
+केनाप्यनिवारितं लक्ष्मणं सुग्रीवो दृष्ट्वा व्यथितेन्द्रियो बभूव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -79,6 +94,12 @@ Beholding that bull among men (_puruṣarṣabham_), Lakṣmaṇa, who had enter
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Swift sprang the monarch to his feet 
+Upstarting from his golden seat.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -145,6 +166,29 @@ wobbly before it is thrown to ground after the ritual. [4-34-2, 3]
 
 **3:** The best of monkeys sprang up (_utpapāta_), leaving his golden seat (_hitvā sauvarṇam āsanam_), like the great, richly adorned banner of Mahendra (_mahendrasya dhvajaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महान्महेन्द्रध्वजो यथालंकृतः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+क्रुद्धमित्यादि । महेन्द्रस्य ध्वज इव उत्पपात । स्वलङ्कृत इत्युभयविशेषणम्२ ।
+
+रामानु०-उत्पपातेति । महेन्द्रस्य ध्वजो यथा स्वलंकृतः तथा स्वलंकृतः हरिश्रेष्ठः सौवर्णमासनं हित्वा महाध्वज इवोत्पपातेति संबन्धः ।  
+उत्पतन्तमिति । अनूत्पेतुः पश्चादुत्पेतुः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्रुद्धमिति । तेजसा प्रदीप्तमिव दशरथात्मजं लक्ष्मणं दृष्ट्वा स्वलङ्कृतो  
+महेन्द्रस्य ध्वज इव आसनं हित्वा हरिश्रेष्ठः उत्पपात भूमौ न्यपतत् ।  
+श्लोकद्वयमेकान्वयि ॥ ४।३४।२,३ ॥
+
+उत्पतन्तमिति । रुमाप्रभृतयः स्त्रियः उत्पतन्तं सुग्रीवमनूत्पेतुः । तत्र  
+दृष्टान्तः-- गगने उत्पतन्तं पूर्णं चन्द्रं तारागणा इव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -154,6 +198,15 @@ wobbly before it is thrown to ground after the ritual. [4-34-2, 3]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Rose Rumá and her fellows, too, 
+And closely round Sugríva drew,
+
+As round the moon's full glory stand 
+Attendant stars in glittering band.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -198,6 +251,17 @@ emergence of full moon in sky. [4-34-4]
 
 As Sugrīva rose up, the women headed by Rumā (_rumāprabhṛtayaḥ striyaḥ_) rose up after him (_anūtpetuḥ_), like clusters of stars (_tārāgaṇā iva_) following the full moon in the sky.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनूत्पेतुः पश्चादुत्थितवत्यः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०-उत्पतन्तमनूत्पेतुरिति सम्यक् ।  
+संरक्तनयनः, मदेनेति समदाभिरिन्द्रम् इति पाठे-अरिन्द्रमः अरिषड्वर्गजेता ॥ ६१-६४ ॥ सुग्रीवस्य तदानीन्तनावस्थामाह--रुमामित्यादि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -207,6 +271,15 @@ As Sugrīva rose up, the women headed by Rumā (_rumāprabhṛtayaḥ striyaḥ_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sugríva glanced with reddened eyes, 
+Raised his joined hands in suppliant guise
+
+Flew to the door, and rooted there 
+Stood like the tree that grants each prayer.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -260,6 +333,25 @@ here Sugreeva is the giver and Lakshmana is the taker, so this belongs to Sugree
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With reddened eyes (_saṃraktanayanaḥ_), the illustrious one stepped forward with folded hands (_saṃcacāla kṛtāñjaliḥ_) and stood there like a great wish-granting tree (_kalpavṛkṣo mahān iva_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संचचार संमुखमाजगाम । अवस्थितो बभूवेत्यस्य लक्ष्मण इति शेषः । कल्पवृक्षोपमया सर्वहितत्वं व्यङ्ग्यम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अत एव रक्ताक्ष्श्च ॥ ६१-६५ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायण० मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने त्रयस्त्रिंशः सर्गः ।  
+३३ ॥ अथ सुग्रीवं प्रति रामसन्देशकथनं चतुस्त्रिंशो-तमप्रतिहतमित्यादि ।  
+६५ ॥ इति श्रीमहेश्वरतीर्थ० श्रीरामायण तत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां त्रयस्त्रिंशः सर्गः ।  
+३३ ॥ टीका-तमिति । लक्ष्मणस्तारया प्रसादितोपि क्रुद्धो वर्तते ममापराधेनेति सुग्रीवो व्यथितेन्द्रियो बभूव ॥ १-५ ॥ टी०-रुमाद्वितीयं सत्यपि स्त्रीसमूह प्रधान्यादिवमुक्तम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समिति । संरक्तनयनः श्रीमान् लक्ष्मणः संचचार इतस्ततो ऽगच्छत् तत्र  
+लक्ष्मणसंनिधौ महान् कल्पवृक्ष इव कृताञ्जलिः सुग्रीवा ऽवस्थितो बभूव
 </details>
 </details>
 
@@ -316,6 +408,17 @@ with his wife Ruma at his side amid other vanara females. [4-34-6]
 
 To Sugrīva, who stood in the midst of his women (_nārīmadhyagatam sthitam_) with Rumā at his side (_rumādvitīyam_) like the moon accompanied by the star Tārā (_satāram śaśinam yathā_), enraged Lakṣmaṇa spoke:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सतारं शशिनमिव स्थितम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रुमेति । नारीमध्यगतं नारीणां मध्ये प्राप्तं रुमा द्वितीया यस्य तं सतारं  
+शशिनमिव स्थितं सुग्रीवं लक्ष्मणो ऽब्रवीत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -333,6 +436,17 @@ Lakṣmaṇa contrasts a righteous, grateful king with a cruel promise-breaker, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Lakshman saw, and, fiercely moved, 
+With angry speech the king reproved: [^gr4_4_34_p1_n1]
+
+[^gr4_4_34_p1_n1]: The Kalpadruma or Wishing-tree is one of the trees of Svarga or Indra's Paradise: it has the power of granting all desires.
+
+'Famed is the prince who loves the truth, 
+Whose soul is touched with tender ruth,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -377,6 +491,17 @@ faithful one and an advocate of truth, he alone thrives as a king in the world. 
 
 “A king who is endowed with courage and noble lineage (_sattvābhijanasampannaḥ_), compassionate (_sānukrośaḥ_), master of his senses (_jitendriyaḥ_), grateful (_kṛtajñaḥ_), and truthful in speech (_satyavādī_) is revered in the world (_loke mahīyate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सत्त्वाभिजनाभ्यां संपन्नः । तल्लक्षणानि सानुक्रोशत्वादीनि ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह सत्त्वेति । सत्त्वाभिजनाभ्यां संपन्नः सानुक्रोशः सदयः  
+सत्यवादी राजा लोके महीयते पूज्यते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -386,6 +511,18 @@ faithful one and an advocate of truth, he alone thrives as a king in the world. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who, liberal, keeps each sense subdued, 
+And pays the debt of gratitude.
+
+but all unmeet a king to be, 
+The meanest of the mean is he
+
+Who basely breaks the promise made 
+To trusting friends who lent him aid.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -431,6 +568,23 @@ assurances to helpful friends, who can be more ruthless than him? [4-34-8]
 
 “But what king, standing in unrighteousness (_sthito&#x27;dharme_), makes a false promise (_mithyā pratijñām kurute_) to benefactor friends (_mitrāṇām upakāriṇām_) — who is more cruel than he (_ko nṛśaṃsataras tataḥ_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अधर्मे स्थित इत्यन्वयः । अधर्ममार्गस्थः । नृशंसतरः क्रूरतरः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यस्त्विति । अधर्मे इति च्छेदः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+य इति । अधर्मे स्थितः यो राजा उपकारिणां मित्राणामग्रे प्रतिज्ञां  
+स्वप्रतिश्रवं मिथ्या कुरुते ततस्तस्मादधिकः नृशंसतरः अतिघातुकः कः, स एव  
+महाहिंसक इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -440,6 +594,21 @@ assurances to helpful friends, who can be more ruthless than him? [4-34-8]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He sins who for a steed has lied, 
+As if a hundred steeds had died:
+
+Or if he lie, a cow to win, 
+Tenfold as heavy is the sin.
+
+But if the lie a man betray, 
+Both he and his shall all decay.
+
+O Vánar King, the thankless man 
+Is worthy of the general ban.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -509,6 +678,36 @@ beings and committing suicide.
 
 “By a falsehood regarding a horse (_aśvānṛte_), a man slays a hundred (_śatam hanti_); by a falsehood regarding cows (_gavānṛte_), a thousand (_sahasram_); [but] by a falsehood regarding a person (_puruṣānṛte_), a man slays himself and his own kinsmen (_ātmānam svajanam hanti_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रकृतोपयुक्तमसत्यदोषमाह — शतमिति । एकाश्वनिमित्तकेऽनृते दानादिप्रतिज्ञाविधाते सति सोऽनृतवाक् । शतं हन्ति शताश्वहननदोषभाक् । गोविषयानृते गोसहस्रहननभाक् । एवं पुरुषानृते पुरुषविषयकिंचित्प्रतिज्ञाहानौ स पुरुषः प्रथममात्मानं हन्यात्मघातदोषभाक् । निजं पुण्यलोकं नाशयति वा । तथा स्वजनस्य पित्रादेः पुण्यलोकं च नाशयति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शतमिति । पुरुषः अश्वानृते अश्वविषयानृते । शतं हन्ति, शताश्वहननदोषभाग् भवेदित्यर्थः । एवं गवानृते गोविषयानृते सहस्रं हन्ति सहस्रगोहननदोषभाग् भवेत् । पुरुषानृते आत्मानं स्वजनं हन्ति, आत्मस्वजनहननदोषभाग् भवेदित्यर्थः । महापुरुषरामविषयानृते तु सर्वहननदोषभाग् भवेदिति भावः ।  
+पुरुषः अश्वानृते अश्वविषयानृते शतं हन्ति शताश्वहननदोषभाग्भवेदित्यर्थः । एवं गवानृते गोविषयानृते सहस्रं हन्ति, सहस्रगोहननदोषभाग्भवेत । पुरुषानृते आत्मानं स्वजनं हन्ति आत्म स्वजनहनन दोषभाग्भवेदित्यर्थः । महापुरुषरामविषयानृते तु सर्वहननदोषभाग्भर्व दिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शतमिति । पुरुषः अश्वानृते अश्वविषयानृते शतं हन्ति, शताश्वहननदोषभाग्  
+भवेदित्यर्थः । एवं गवानृते गोविषयानृते सहस्रं हन्ति सहस्रगोहननदोषभाग्  
+भवेत् । पुरुषानृते आत्मनं स्वजनं हन्ति, आत्मस्वजनहननदोषभाग् भवेदित्यर्थः  
+। महापुरुषरामविषयानृते तु सर्वहननदोषभाग् भवेदिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विषयभेदेन मिथ्याभेदमुपपादयति शतमिति । अश्वानृते अश्वनिमित्तकमिथ्यावादे  
+सति शतं हन्ति शताश्वहननजनितदोषं प्राप्नोति । गवानृते गोविषयकानृतवादे  
+सहस्रं हन्ति सहस्रसंख्याकगवीहननजनितदोषं प्राप्नोति । पुरुषानृते  
+पुरुषविषयकानृतवादे
+
+स्वजनमात्मानं च हन्ति स्वजनविघातजनितमात्मघातजनितं च दोषं प्राप्नोति ।  
+एतेन परमपुरुषविषयकानृतभाषिणः दोषस्य न इतत्तेति सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -518,6 +717,12 @@ beings and committing suicide.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who takes assistance of his friends, 
+And in his turn no service lends.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -557,6 +762,23 @@ them, oh, king of monkeys, such a treacherous one is eliminable for all beings. 
 
 “He who, having first had his own purpose accomplished by friends (_pūrvam kṛtārtho mitrāṇām_), does not repay that [favor] (_na tat pratikaroti yaḥ_), is an ingrate (_kṛtaghnaḥ_) deserving to be slain by all beings (_sarvabhūtānām sa vadhyaḥ_), O lord of leapers.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ कृतघ्नदोषमाह — पूर्वमिति । कृतार्थः । मित्रैरिति शेषः । सर्वभूतानां सर्वलोकानां वध्यः । सर्वलोकबहिष्कार्य इत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पूर्वमिति । तन्मित्रकार्यं न प्रतिकरोति पुनर्न करोति ।  
+अनृतवादिनो दोषमभिधाय कृतघ्नस्य दोषमाह-पूर्वमिति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पूर्वमिति । पूर्वं कृतार्थो मित्रेण साधितस्वप्रयोजनो यो जनः मित्राणां  
+तत्प्रयोजनं न करोति सः कृतघ्नः अत एव सर्वभूतानां वध्यः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -566,6 +788,15 @@ them, oh, king of monkeys, such a treacherous one is eliminable for all beings. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This verse of old by Brahmá sung 
+Is echoed now by every tongue.
+
+Hear what He cried in angry mood 
+Bewailing man's ingratitude:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -618,6 +849,24 @@ Svayambhu Manu who constructed the
 
 “This verse (_ślokaḥ_), revered by all the worlds (_sarvalokanamaskṛtaḥ_), was sung of old by Brahmā (_gīto&#x27;yam brahmaṇā_) when enraged at beholding an ingrate (_dṛṣṭvā kṛtaghnam kruddhena_); understand it (_tan nibodha_), O leaper:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नायमर्थः स्वकल्पनामात्रकल्पित इत्याह — गीत इति । ब्रह्मणा हिरण्यगर्भेणायं श्लोकः पूर्वोक्तः सर्वलोकनमस्र्कृतः । ब्रह्मवदेव सर्वस्मर्तृसंमत इत्यर्थः । अथ रामवचनमाह — त्वां कृतघ्नं दृष्ट्वा क्रुद्धेन रामेण यदुक्तं तच्छृणु ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गीतोऽयमिति । ब्रह्मणा स्वायम्भुवमनुना ।  
+उक्तार्थे सम्मतिमाह-गीत इति । अयं श्लोकः कृतघ्नं दृष्ट्वा ब्रह्मणा गीतः तं निबोधेत्यन्वयः । नमस्कृतः आहतः इत्यर्थः ॥ ११-१३ ॥ कर्तव्यं प्रत्युपकारमाह-ननिवति । कृत
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नन्विदं स्वयं प्रकल्प्योच्यते इत्यत आह-- गीत इति । कृतघ्नं दृष्ट्वा  
+क्रुद्धेन ब्रह्मणा सर्वलोकनमस्कृतः सर्वैर्मन्तव्य इत्यर्थः, अयमुक्तः  
+श्लोको गीतः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -635,6 +884,15 @@ Reciting Brahmā's verse that no expiation exists for an ingrate, Lakṣmaṇa d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'For draughts of wine for slaughtered cows, 
+For treacherous theft, for broken vows
+
+A pardon is ordained: but none 
+For thankless scorn of service done.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -680,6 +938,23 @@ person. [4-34-12]
 
 “ `For a slayer of cows (_goghne_), and likewise for a drinker of spirituous liquor (_surāpe_), for a thief (_caure_), and for one who has broken a sacred vow (_bhagnavrate_), expiation has been ordained by the wise (_niṣkṛtir vihitā sadbhiḥ_); [but] for an ingrate there is no expiation (_kṛtaghne nāsti niṣkṛtiḥ_).&#x27;
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं तत्तत्राह — गोघ्न इति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निष्कृतिः प्रायश्चित्तम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु प्रायश्चित्तमनुक्त्वा वध्यत्वमेव किमर्थमुक्तमित्यत आह-- गोध्न इति ।  
+गोध्नादौ निष्कृतिः प्रायश्चित्तं सद्भिर्विहिता कृतघ्ने तु  
+निष्कृतिर्नास्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -689,6 +964,15 @@ person. [4-34-12]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ungrateful, Vánar King, art thou, 
+And faithless to thy plighted vow.
+
+For Ráma brought thee help, and yet 
+Thou shunnest to repay the debt:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -734,6 +1018,26 @@ your word of honour. [4-34-13]
 
 “You are ignoble (_anāryas tvam_), and ungrateful (_kṛtaghnaś ca_), and a speaker of falsehood (_mithyāvādī ca_), O monkey, inasmuch as (_yat_), having first had your purpose accomplished by Rāma (_pūrvam kṛtārtho rāmasya_), you do not repay that [service] (_na tat pratikaroṣi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुतोऽहं कृतघ्नस्तत्राह — पूर्वमिति ।
+
+मिथ्यावादित्वं दर्शयति — नन्विति । यतः प्राक्प्रतिज्ञातः । कृतमिच्छता कृतस्य प्रतिकृतं कर्तुमिच्छता ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कृत-
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु किमर्थमिदमुच्यते इत्यत आह-- अनार्य इति । हे वानर पूर्वं कृतार्थः  
+रामेण साधितस्वप्रयोजनस्त्वं यद्यस्माद्धेतोः रामस्य तत् स्वप्रतिज्ञातं  
+प्रयोजनं न प्रतिकारोषि अतस्त्वं कृतघ्नः मिथ्यावादी च अत एव अनार्यः अधमः  
+असीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -743,6 +1047,12 @@ your word of honour. [4-34-13]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Or, grateful, thou hadst surely pressed 
+To aid the hero in his quest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -787,6 +1097,31 @@ endeavour through you, and I wonder whether the search for Seetha is not your du
 
 “Surely indeed (_nanu nāma_), by you whose purpose has been accomplished (_kṛtārthena tvayā_) and who ought to cherish what was done for you (_kṛtam icchatā_), an effort (_yatnaḥ_) ought to be made in the search for Rāma&#x27;s Sītā (_rāmasya sītāyā mārgaṇe_), O monkey!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमत्किष्किन्धाकाण्डे  
+चतुस्त्रिंशः सर्गः ॥ ३४ ॥
+
+रामस्य सन्दिष्टं वाक्यमभिधाय प्रकृतकार्योचितं स्ववाक्यमाह न नूनमिति ।  
+इक्ष्वाकुवरस्य कार्मुकच्युतान् बाणान् वज्रसन्निभान् न पश्यति नाद्राक्षीः  
+नूनम् । ततो नाम तस्मात् खलु सुखं निषेवसे, सुखी सन् रामकार्यं मनसा ऽपि  
+नावेक्षस इति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मिथ्यावादित्वमेव भङ्ग्यन्तरेणाह नन्विति । कृतार्थेन अत एव कृतं  
+प्रतिकरणमिच्छता येन त्वया सीताया मार्गणे अन्वेषणे यत्नः कर्तव्यः स त्वं  
+ग्राम्येषु भोगेषु सक्तः अत एव मिथ्याप्रतिश्रवो ऽसीति शेषः । त्वां रामो न  
+विजानीते एतद्दोषविशिष्टत्वेन न जानाति । तत्र दृष्टान्तः मण्डूकराविणं  
+स्वयं गृहीतस्वमुखस्थापितदद्रुरशब्देन शब्दवन्तं सर्प लोक इव यथा  
+सर्पमुखस्थितदर्दुरशब्देन दर्दुरमेव जानाति न तु सर्पं तथा  
+त्वन्मधुरभाषणादिना त्वां सज्जनमेव जानाति न तु  
+त्वत्स्वरूपभूतदुर्जनत्वमित्यर्थः । श्लोकद्वयमेकान्वयि ॥ ४।३४।१४,१५ ॥
+
+महाभागेनेति । करुणवेदिना रामेण दुरात्मा त्वं हरीणां राज्यं प्रापितो ऽसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -796,6 +1131,18 @@ endeavour through you, and I wonder whether the search for Seetha is not your du
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thou art, in vulgar pleasures drowned, 
+False to thy bond in honour bound.
+
+Nor yet has Ráma's guileless heart 
+Discerned thee for the thing thou art--
+
+A snake who holds the frogs that cries 
+And lures fresh victims as it dies.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -836,6 +1183,20 @@ realised that you are a serpent with the croaking of a frog. [4-34-15]
 
 “Yet you, being attached to vulgar pleasures (_grāmyeṣu bhogeṣu saktaḥ_), are false to your promise (_mithyāpratiśravaḥ_); Rāma did not recognize you [for what you are], like a snake croaking with the cry of a frog (_sarpam maṇḍūkarāviṇam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मण्डूकराविणं स्वगृहीतमुखस्थमण्डूकशब्देन शब्दवन्तं सर्पं यथा जनोऽनवलोकनान्मण्डूकमेव जानीते, न तु सर्पम्, तथा तव स्वरूपं रामो नाज्ञासीदिति भावः । कश्चित्तु — मण्डूकग्रहणार्थं सर्पो मण्डूकवद्रौति तेन स्वरेण स्वगण इति विस्रब्धः स्वसमीपमागताए मण्डूकस्तेन गृह्यते । एवं वञ्चकं त्वां नाज्ञासीदित्यर्थ इत्याह । तत्तु तथालोकाप्रसिद्धयोपेक्ष्यम् ।
+
+तमिति । अप्रतिहतं केनाप्यप्रतिबद्धम् ।  
+१५ ॥ पापस्त्वमित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने चतुस्त्रिंशः सर्गः ॥ ३४ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -853,6 +1214,12 @@ Warning Sugrīva that the path taken by slain Vālī is not closed, Lakṣmaṇa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Brave Ráma, born for glorious fate, 
+Has set thee in thy high estate,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -901,6 +1268,18 @@ monkeys, and it is a gain of an evil-soul from a noble-soul. [4-34-16]
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And to the Vánars' throne restored, 
+Great-souled himself, their mean-souled lord.
+
+Now if thy pride disown what he, 
+High thoughted prince, has done for thee,
+
+Struck by his arrows shalt thou fall, 
+And Báli meet in Yama's hall.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कृतं चेन्नातिजानीषे राघवस्य महात्मनः ।  
@@ -946,6 +1325,12 @@ instantly killed with incisive arrows enabling you to see Vali. [4-34-17]
 
 “If you do not acknowledge the service done (_kṛtam cen nātijānīṣe_) by the high-souled Rāghava, slain at once by sharp arrows (_sadyas tvam niśitair bāṇair hataḥ_), you shall behold Vālī (_drakṣyasi vālinam_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कृतमिति । राघवस्य कृतं चेद्यदि न जानीषे तर्हि बाणैर्हतस्त्वं वालिनं  
+द्रक्ष्यसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -955,6 +1340,15 @@ instantly killed with incisive arrows enabling you to see Vali. [4-34-17]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Still open, to the gloomy God, 
+Lies the sad path thy brother trod.
+
+Then to thy plighted word be true, 
+Nor let thy steps that path pursue.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1003,6 +1397,13 @@ reproducing the same.
 
 “That path by which slain Vālī went (_yena vālī hato gataḥ_) is not narrowed or closed (_na sa saṃkucitaḥ panthā_); stand firm in your covenant (_samaye tiṣṭha_), O Sugrīva — do not follow the path of Vālī (_mā vālipatham anvagāḥ_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+न चेति । येन यथा वाली गतः स पन्थाः न संकुचितः आच्छन्नः अतः समये  
+स्वकृतसंकेते तिष्ठ तं संस्मरेत्यर्थः । किंच समयं सम्यक् शुभावहकार्ये  
+तिष्ठ कुर्वित्यर्थः, वालिपथं मरणं मान्वगाः प्राप्नुहि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1014,6 +1415,17 @@ reproducing the same.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Me thinks the shafts of Ráma, shot 
+Like thunderbolts, thou heedest not,
+
+Who canst, absorbed in sensual bliss, 
+Thy promise from thy mind dismiss.' [^gr4_4_34_p2_n1]
+
+[^gr4_4_34_p2_n1]: The meaning is that if a man promises to give a horse and then breaks his word he commits a sin as great as if he had killed a hundred horses.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1074,6 +1486,32 @@ a thought to Rama's mission even at your heart. [4-34-19]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Surely you do not behold those thunderbolt-like arrows (_śarāṃś ca tān vajrasaṃnibhān_) [sped] from the bow of the best of the Ikṣvākus (_ikṣvākuvarasya kārmukāt_); therefore (_tataḥ_), being at ease (_sukhī_), you indulge in pleasure (_sukham nāma viṣevase_) and do not regard Rāma&#x27;s business even in your mind (_na rāmakāryam manasāpy avekṣase_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शरान्नूनं न पश्यसि । यतो ग्राम्यसुखं निषेवसे
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शेषः ॥ ५-७ ॥ यस्त्विति । अधर्मे इति च्छेदः ।  
+य इति । यस्तु राजा स्थितो धर्म इत्यत्र अधर्म इति छेदः ।  
+स त्वमिति । मण्डूकराविणं मण्डूक ग्रहणार्थं मण्डूकवद्रौति तमिव वश्चकं त्वां न जानातीत्यर्थः ॥ १५-१८ ॥ रामस्य सन्दिष्टं वाक्यमाभिधाय प्रकृतकार्योचितं स्ववाक्यमाह–न नूनमिति । इक्ष्वाकुवरस्य कार्मुकच्युतान् बाणान् वज्रसन्निभान् । न पश्यसि नाद्राक्षीः नूनम् । ततो नाम तस्मात् खलु । सुखं निषेवसे, सुखी सन् रामकार्यं मनसापि नावेक्षस इति योजना ।  
+सर्पं मण्डूकराविणं मण्डूकग्रहणार्थं सर्पो मण्डूक बद्रौति तमिव वश्चकं त्वां नाज्ञासीदित्यर्थः ॥ १५-१८ ॥ रामसन्दिष्टं वाक्यमभि धाय प्रकृतकार्योचितं स्ववाक्यमाह–न नूनमिति । इक्ष्वाकुवरस्य कार्मुकात् च्युतान् बाणान् वज्रसन्निभान् न पश्यसि, नाद्राक्षीः नूनम्, ततो नाम तस्मात् खलु सुखं निषेवसे सुखी सन् रामकार्यं मनसापि नावेक्षस इति योजना ।
+
+मिच्छता उपकारं स्मरता ।  
+रामानु०-नूनं त्वमिति । न नूनमिति वा पाठः ।  
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने चतुस्त्रिंशः सर्गः ।  
+मिच्छता उपकारं स्मरता ।  
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाव्याख्यायां किष्किन्धाकाण्ड व्याख्यायां चतुस्त्रिंशः सर्गः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । रामकार्यं मनसा ऽपि त्वं नावेक्षसे अतः इक्ष्वाकुवरस्य कार्मुकात्  
+धनुषः च्युतान् वज्रसंनिभान् शरान् पश्यसि द्रक्ष्यम्येवेत्यर्थः,  
+ततस्तद्बाणदर्शनानन्तरं सुखं न निषेवसे निषेविष्यसे
 </details>
 </details>
 

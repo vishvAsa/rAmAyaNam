@@ -145,6 +145,29 @@ became a little perturbed and spoke to Shardula as follows:
 
 Hearing from the spies (_cārāṇāṃ śrutvā_) that Rāma of mighty strength had arrived (_prāptaṃ rāmaṃ mahābalam_), Rāvaṇa became somewhat agitated (_jātodvego &#x27;bhavat kiṃcit_) and spoke these words to Śārdūla:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चाराणाम् । वचनादिति शेषः । तद्वचनाद्रामं प्रति प्राप्तं लङ्कासमीपमागतं श्रुत्वे-
+
+अपध्वंसत मत्सन्निप्रवेशाद्भ्रष्टा भवत । मे संनिकर्षान्नश्यध्वमदर्शनं गच्छत । क्रोधवशाद्वचनव्यत्यासो न दोषाय । हतावेव । विनापि शिरश्छेदं धिक्कारादेवेति शेषः ।  
+१४ ॥ प्रतिनन्द्याभिनिःसृतौ । अयमेव तयो राक्षसत्वप्रापकशापस्यान्त इत्यन्यत्र स्पष्टम् ।  
+१७ ॥ चरांश्चारान् । प्रत्यायिकान्प्रत्यय एव प्रत्यायस्तद्वत इत्यर्थः । ऽअत इनिठनौऽ । विश्वासोपेतानित्यर्थः ।  
+१८ ॥ मन्त्रेषु विचारेषु । अभ्यन्तराः परमान्तरङ्गमन्त्रिणः ।  
+२५ ॥ शार्दूलः प्रधानचारो ग्राहितः । विभीषणेनेति शेषः । एको ग्राहित इत्यत्र हेतुः - पापोऽयमिति । अतिदुष्ट इत्यर्थः ।  
+२६ ॥ सोऽपि शार्दूलोऽपि । परे शार्दूलसहायभूतास्ते च मोचिताः ।  
+२८ ॥ बहिर्निस्रचराः स्वदेशाद्बहिः परवृत्तान्तपरिज्ञानाय नित्यप्रवृत्ताः । सुवेलसमीपवासिरामबलं तं रावणं न्यवेदयन् ।  
+२९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे एकोनत्रिंशः सर्गः ।  
+२९ ॥ तत इति ।  
+अमित्राणां वशमागतोऽसि कच्चिदिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ शार्दूलादिचारवचनं त्रिशे-तत इति ॥ सुवेले सुवेलसमीपे । सामीप्ये सप्तमी । सुवेलस्य समीप इति पूर्वमुक्तत्वात् ॥ १ ॥
+
+चाराणां चारेभ्यः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -258,6 +281,16 @@ following words to Ravana the tiger among demons:
 
 Thus questioned by him (_iti tenānuśiṣṭas tu_), Śārdūla, overwhelmed with fear (_bhayaviklavaḥ_), then slowly uttered these words (_vācaṃ mandam udīrayan_) to that tiger among Rākṣasas (_rākṣasaśārdūlam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तेनानुशिष्टः । पृष्ट इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनुशिष्टः पृष्टः । उदीरयत् अडभाव आर्षः ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -318,6 +351,16 @@ of being spied upon."
 
 Govindarāja glosses चारयितुम् as to make the object of espionage (चारविषयीकर्तुम्). _Tilaka_ and _Śiromaṇi_ explain that because one cannot even strike up a conversation (संभाषितुमशक्याः) with the mountain-like Vānara sentries guarding every path, no opportunity for probing inquiries (संप्रश्नो विचारहेतुपृच्छायोगः) can be found.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चारयितुं चारैर्विचारयितुम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चारयितुं चारविषयीकर्तुं । न शक्याः चारसंचारविषया न भवन्तीत्यर्थः ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -370,6 +413,16 @@ with them. The entire path is being protected by the monkeys looking like mounta
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Nor is it possible even to converse with them (_nāpi sambhāṣituṃ śakyāḥ_); no questioning can be conducted there (_sampraśno &#x27;tra na labhyate_), for on every side the path is guarded (_sarvato rakṣyate panthāḥ_) by mountain-like Vānaras (_vānaraiḥ parvatopamaiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यतः संभाषितुमशक्या, अतोऽत्र संप्रश्नो विचारहेतुपर्यनुयोगो न लभ्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संप्रश्नः परीक्षणं । अत्र वानरेषु ॥ ६ ॥
 </details>
 </details>
 
@@ -442,6 +495,18 @@ The moment that army was entered (_praviṣṭamātre bale tasmin_) and begun to
 
 All three commentators identify the रक्षोभिः who unmasked Śārdūla as Vibhīṣaṇa's Rākṣasa attendants (विभीषणपरिवारैः, विभीषणसचिवैः). Rāma Varmā (_Tilaka_) glosses the first विचारिते as `when begun to be spied out' (विचारयितुं प्रक्रान्ते) and the second विचारितः as `tossed about by blows' (बहुप्रहारगत्या चालितः), whereas Govindarāja (_Bhūṣaṇa_) reads अचारिते (`before it was even reconnoitered') and विचालितः (`rolled on the ground'). Both note that the monkeys paraded him (परिणीतः) proclaiming `Here is an enemy spy!' (शत्रुचारोऽयमिति घोषणपूर्वकम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विचारिते विचारयितुं प्रक्रान्ते । रक्षोभिर्विभीषणपरिवारैर्विचारितो बहुप्रकारगत्या चालितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रविष्टमात्रे प्रविष्ठ एव । अचारिते चाराविषयीकृते ॥ ७ ॥
+
+रक्षोभिः विभीषणसचिवैः । विचालितः भुवि परिवर्तितः ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -494,6 +559,11 @@ monkeys. I was also paraded round in the midst of their army."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Fiercely beaten (_abhihato bhṛśam_) with knees, fists, teeth, and open palms (_jānubhir muṣṭibhir dantais talaiś ca_), I was paraded around in the midst of the army (_pariṇīto &#x27;smi balamadhye_) by the wrathful monkeys (_haribhir amarṣaṇaiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिणीतोऽस्मि हनूमानिव घोषणार्थमितस्ततो नीतोऽस्मि ।
 </details>
 </details>
 
@@ -556,6 +626,16 @@ And after parading me everywhere (_pariṇīya ca sarvatra_), I was led into Rā
 
 _Tilaka_ and Śivasahāya (_Śiromaṇi_) analyze रुधिरस्राविदीनाङ्गः as a _karmadhāraya_ (रुधिरस्रावी चासौ दीनाङ्गश्च) and explain मा मेति as Rāma's merciful command `Do not strike him!' (मा मा वध्यतामिति). Reading जीवामीति यदृच्छया, Govindarāja takes इति as Śārdūla pointing to his own battered body (स्वशरीरप्रदर्शनम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह—परिणीय च सर्वत्रेति । रुधिरस्रावी चासौ दीनाङ्गश्चेति कर्मधारयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परिणीतः परितो नीतः । सर्वतः परिणीय सर्वेषां निकटे चारोयमिति घोषणपूर्वकं परिणीयेत्यर्थः । रामसंसद रामसभां । विह्वलः मूर्च्छितः । मूर्च्छानिवृत्तावपि चलितेन्द्रियः ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -607,6 +687,18 @@ was saved fortunately by Rama, saying �stay!stay!'
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 As I was being beaten by the monkeys (_haribhir vadhyamānaḥ_) and imploring mercy with joined palms (_yācamānaḥ kṛtāñjaliḥ_), I was rescued by Rāghava (_rāghaveṇa paritrātaḥ_) out of his spontaneous grace (_yadṛcchayā_) with the cry, “Stop! Stop!” (_mā meti_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदृच्छया पृष्टेन रामेण मा मा वध्यतामिति परित्रातः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+याचमानः त्राणमिति शेषः । परित्रात इत्यनुवादात् ॥ १० ॥
+
+राघवेणेत्यर्धम् ॥ जीवामीति यदृच्छया इदानीं जीवनं यादृच्छिकमित्यर्थः । यद्वा इतीति स्वशरीरप्रदर्शनं । अयथावच्च ते वर्णो दीनश्चासि निशाचरेति युक्तम् ॥ ११ ॥
 </details>
 </details>
 
@@ -669,6 +761,11 @@ Having filled up the great ocean with mountains and boulders (_śailaśilābhis 
 
 Govindarāja explains the present द्वारमाश्रित्य तिष्ठति as denoting imminent proximity (वर्तमानसामीप्ये वर्तमानवत्प्रयोगः), while _Tilaka_ notes that Rāma shifts from the stationary पुरुषव्यूह to the eagle formation (गरुडव्यूह) for the advance.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्वारमाश्रित्य तिष्ठतीति वर्तमानसामीप्ये वर्तमानप्रयोगः ॥ १२ – १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -724,6 +821,11 @@ approaching; *laN^kaameva* = towards Lanka.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Arraying his host in the Garuḍa formation (_garuḍavyūham āsthāya_) and surrounded on all sides by monkeys (_sarvato haribhir vṛtaḥ_), that hero of mighty splendor released me (_māṃ visṛjya_) and now marches straight upon Laṅkā (_laṅkām evātivartate_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गरुडव्यूहमास्थायेति प्रस्थानार्थम् । पूर्वे तु स्थितिकालत्वात्पुरुषव्यूह आसीत् ।
 </details>
 </details>
 
@@ -793,6 +895,16 @@ Before he reaches the rampart (_purā prākāram āyāti_), swiftly do one of th
 
 All three commentators note that the present tense आयाति with the particle पुरा expresses the near future (आयास्यतीत्यर्थः), Govindarāja (_Bhūṣaṇa_) citing Pāṇini (यावत्पुरानिपातयोर्लट्) and explaining एकतरम् as one of the two courses (द्वयोरेकम्) specified in 13b: restoring Sītā or giving battle.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुरा यातायास्यति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुराप्राकारमायाति आयास्यतीत्यर्थः । यावत्पुरानिपातयोर्लट् । एकतरं द्वयोरेकं । एकाच्च प्राचां इति तरप् । एकतरमित्युक्तं विवृणोति – सीतामिति ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -854,6 +966,11 @@ Having heard that and pondered it then in his mind (_manasā tat tadā prekṣya
 
 Pondering Śārdūla's dilemma, Rāvaṇa categorically rejects the first option of surrendering Sītā (सीतामस्मै प्रदीयतामित्यस्योत्तरमाह यदीति) even against the combined might of gods, Gandharvas, and Dānavas.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मनसा प्रेक्ष्य आलोच्य । तं शार्दूलमुवाचेत्यन्वयः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -905,6 +1022,11 @@ musicians or the demons were to fight against me or even under danger from all b
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Even if gods, Gandharvas, and Dānavas (_devagandharvadānavāḥ_) fight against me (_māṃ pratiyudhyante_), I shall never surrender Sītā (_naiva sītāṃ pradāsyāmi_), even out of fear of all the worlds (_sarvalokabhayād api_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सीतास्मैप्रदीयतामित्यस्योत्तरमाह – यदीति युध्येरन् तथापि सीतां न प्रदास्यामि । सर्वलोकेभ्यो भयापि न प्रदास्यामीतियोजना ॥ १६ ॥
 </details>
 </details>
 
@@ -967,6 +1089,18 @@ Having spoken thus, Rāvaṇa of great splendor spoke again (_punar abravīt_): 
 
 Adopting the second alternative of war (द्वितीयपक्षं करिष्यमाणः), Rāvaṇa asks for the enemy leaders' divine parentage. Rāma Varmā (_Tilaka_) savors the dramatic irony of चरिता भवता सेना (`the army has been traversed by you'): Śārdūla indeed toured the entire camp when dragged around by the monkeys for public proclamation (दैवगत्या घोषणार्थं प्रणयनेनेति भावः). Govindarāja glosses active प्रतिपत्स्यामि as middle प्रतिपत्स्ये (`I shall determine what to do', कृत्यं ज्ञास्यामि).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चरिता भवता । दैवगत्या घोषणार्थं प्रणयनेनेति भावः ।
+
+गद्गदो जाम्बवतः क्षेत्रद्वारा पिता । यद्यपि ऽजाम्बवाञ्जृम्भमाणस्य मम वक्रादजायतऽ इति भगवन्मुखादस्योत्पत्तिः श्रुता, तथापि जृम्भणसमय उद्गताया भगवच्छक्तेर्गद्गदक्षेत्रमाविश्य तेन रूपेण परिणामाददोषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं प्रथमपक्षस्यानुपपत्त्या द्वितीयपक्षंकरिष्यमाणः तत्र ज्ञातव्यविशेषं पृच्छति – एवमित्यादि लोकत्रयम् ॥ भवता सेना चारिता चारविषयीकृता । सम्यग्दृष्टेत्यर्थः । अत्र सेनायां । के शूराः ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1021,6 +1155,11 @@ information."
 
 Of what luster and of what sort (_kiṃprabhāḥ kīdṛśāḥ_), gentle sir (_saumya_), are those Vānaras who are so unassailable (_durāsadāḥ_)? Whose sons and grandsons are they (_kasya putrāś ca pautrāś ca_)? Tell me the truth of it (_tattvam ākhyāhi_), O Rākṣasa!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ये दुरासदाः ते कीदृशाः कीदृशाकाराः । किंप्रभाः किंप्रभावाः । कस्य पुत्राः कस्य पौत्राश्च । तत्त्वं तेषां वानराणां भावं । आख्याहि ॥ १८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1074,6 +1213,11 @@ battle?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having learned their strength and weakness (_jñātvā teṣāṃ balābalam_), I shall take measures accordingly in this matter (_tathātra pratipatsyāmi_); for a reckoning of forces (_saṃkhyānam_) must certainly be made by one who desires battle (_yuddham icchatā_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कथने किं प्रयोजनमित्याह —तथेति ॥ तथा एवमाख्याते सति । तेषां बलाबलं ज्ञात्वा अत्र वानरेषु । प्रतिपत्स्यामि प्रतिपत्स्ये । कर्तव्यं ज्ञास्यामीत्यर्थः ॥ १९ – २० ॥
 </details>
 </details>
 
@@ -1199,6 +1343,11 @@ battle. Here is the son of Gadgada, famously called as Jambavan."
 
 “First, there is the son of Ṛkṣarajas [Sugrīva], most invincible in battle (_yudhi sudurjayaḥ_), O king; and there is the son of Gadgada, renowned as Jāmbavān (_jāmbavān iti viśrutaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेत्युत्तरवचनारम्भे । द्वितीयोथशब्दः पादपूरणे । राजा सुग्रीवः । पाञ्चालीन्यायेन गद्गदेन पोषितत्वात्तत्पुत्रो जाम्बवान् । तस्य ब्रह्मणो जृम्भारम्भसंभूतत्वात् ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1261,6 +1410,16 @@ And there is another son of Gadgada [Dhūmra], as well as [Kesarī,] the son of 
 
 All three commentators distinguish two heroes in 21a: `another son of Gadgada' (अन्यः पुत्रः) is Jāmbavān's brother Dhūmra (धूम्रः), while `the son of Indra's preceptor Bṛhaspati' (शतक्रतोर्गुरोः बृहस्पतेः पुत्रः) is Kesarī (स केसरी), whose son Hanumān single-handedly slaughtered Akṣa and the Rākṣasas in Laṅkā (यस्य केसरिणः पुत्रेण हनुमतैकेन रक्षसां कदनं कृतम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्यः पुत्रो धूम्रः । शतक्रतोर्गुरुपुत्रः । बृहस्पतिपुत्र इत्यर्थः । अयं केसरीति शेषः । यस्य केसरिणः पुत्रेण हनूमतैकेन रक्षसां कदनं कृतं पूर्वमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्यः पुत्रः धूम्रः । जाम्बवान् धूम्रश्चेति गद्गदस्य द्वौ पुत्रावित्यर्थः । यस्य पुत्रेणैकेन महता रक्षसां अक्षादीनां कदनं हननं । कृतं । स केसरी शतक्रतोर्गुरुः बृहस्पतिः तस्य पुत्रः । सापेक्षत्वेपि गमकत्वात्समासः ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1322,6 +1481,11 @@ Here too is the righteous-souled and valorous Suṣeṇa, son of Dharma (_putro 
 
 On Suṣeṇa being called son of Dharma here versus son of Varuṇa in the _Bālakāṇḍa_, Govindarāja suggests that Varuṇa is called Dharma as lord of truth, or that the terrified Śārdūla misspoke (भयाकुलोऽन्यथा शंसति), or that this is a namesake (अन्योऽयं सुषेणः), adding that dual paternity (e.g. Vāyu and Kesarī for Hanumān) reflects divine progenitor (बीजित्वात्) versus marital father (क्षेत्रित्वात्).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धर्मस्य देवतायाः । ननु वरुणो जनयामास सुषेणं नाम वानरं इति बालकाण्डोक्तं । सत्यमुक्तं । स एवात्र धर्मशब्देनोच्यते । शार्दूलो वा भयाकुलोन्यथा श्रुतवान् । अन्योयं सुषेण इत्यप्याहुः । एवमन्यत्रापि ज्ञेयम् ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1373,6 +1537,18 @@ death in the form of monkeys, created by Brahma, the Lord of creation."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Here are Sumukha, Durmukha, and the Vānara Vegadarśī, who were surely created by the Self-existent Brahmā (_nūnaṃ sṛṣṭaḥ svayaṃbhuvā_) as Death himself in monkey form (_mṛtyur vānararūpeṇa_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्यन्वयः ।  
+१७ ॥ तथा तदनुसारेण ।  
+२२ ॥ मृत्युः सृष्टः । सुमुखादयो मृत्युतुल्या इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मृत्युरेव स्वयंभुवा सुमुखादिवानररूपेण सृष्टः । सुमुखादयो मृत्युतुल्या इत्यर्थः । यद्वा सुमुखादयो मृत्युपुत्रा इत्यर्थः ॥ २४ ॥
 </details>
 </details>
 
@@ -1428,6 +1604,13 @@ the son of Vayu the Lord of Wind well- known as Hanuman."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Here is the son of the Fire-god (_putro hutavahasya_), Nīla, the commander-in-chief himself (_senāpatiḥ svayam_); and here is the son of the Wind-god (_anilasya tu putraḥ_), renowned as Hanūmān.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनिलस्य पुत्रः औरसः । एवं तत्र तत्र पितृद्वयनिर्देशो बीजित्वक्षेत्रित्वाभ्यामिति मन्तव्यम् ॥ २५ ॥
+
+नप्तेति । अत्र नप्तृशब्दोर्थसामर्थ्यात्पौत्रे वर्तते ॥ २६-२७ ॥
 </details>
 </details>
 
@@ -1581,6 +1764,16 @@ And there are ten crores of Vānaras (_daśa vānarakoṭyaś ca_)—heroic, eag
 
 All three commentators explain how the genitive plurals शूराणां युद्धकाङ्क्षिणां श्रीमतां देवपुत्राणाम् construe with वानर- in वानरकोट्यः: _Tilaka_ and _Śiromaṇi_ treat वानर as a separate word with elided genitive plural ending (लुप्तषष्ठीबहुवचनान्तम्), while Govindarāja cites Pāṇini's _vārttika_ (लुप्ताद्वा) for the stem-form standing for वानराणाम्, and glosses शेषम् as their remaining details such as habitat (जन्मस्थानादि).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये युद्धकाण्डे त्रिंशः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वानरकोट्य इत्यत्र वानरेत्यविभक्तिकनिर्देशः । सुपां सुलुक् इत्यादिना षष्ठ्या लुक् । वानराणामित्यर्थः । शेषं जन्मस्थानादि । नोत्सहे न शक्नोमि ॥ २८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1641,6 +1834,11 @@ Here is this youthful son of Daśaratha (_putro daśarathasyaiṣa_), lion-frame
 **28–30.**
 
 Turning to Rāma, Govindarāja cites _Amarakośa_ to gloss सिंहसंहननः as having a symmetrically knit frame (वराङ्गरूपोपेतो यः सिंहसंहननो हि सः) and explains यावन्तः ... तावन्तः as denoting the entirety (साकल्ये) of the Janasthāna Rākṣasas.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सिंहसंहननः रमणीयावयवसन्निवेशवान् । वराङ्गरूपोपेतो यः सिंहसंहननो हि सः इत्यमरः ॥ २९-३० ॥
 </details>
 </details>
 
@@ -1743,6 +1941,11 @@ demons staying in Janasthana were killed."
 
 No man upon the earth is able to recount the virtues of Rāma (_vaktuṃ na śakto rāmasya guṇān_), by whom all those Rākṣasas stationed in Janasthāna were slain (_janasthānagatā yena tāvanto rākṣasā hatāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ये जनस्थानगताः ते यावन्तः ते सर्वेपि हता इत्यर्थः । यावत्तावच्च साकल्ये इत्यमरः ॥ ३१ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1790,6 +1993,11 @@ And here is the righteous-souled Lakṣmaṇa, like a bull among elephants (_mā
 **31–33.**
 
 Govindarāja (_Bhūṣaṇa_) notes that the particle च in लक्ष्मणश्चात्र carries over पुत्रो दशरथस्य from verse 28 (चशब्देन दशरथस्य पुत्र इत्यनुकृष्यते), and glosses मातङ्गानामिवर्षभः as standing like a lordly elephant (गजर्षभ इव स्थितः). Reading सुदुर्धरः in 33b, he takes `Sudurdhara' as the proper name of the Vasus' monkey son (सुदुर्धरनामा).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चशब्देन दशरथस्य पुत्र इत्याकृष्यते । मातङ्गानामिवर्षभः गजश्रेष्ठ इव स्थितः ॥ ३२ – ३३ ॥
 </details>
 </details>
 
@@ -1906,6 +2114,11 @@ mighty and swift Durdhara the son of Vasus are all here."
 
 Here is the heroic Nala, son of Viśvakarman (_viśvakarmasuto vīraḥ_) and foremost of leapers (_plavagasattamaḥ_); and here is that valorous and swift son of the Vasus (_vasuputraḥ_), Durdhara.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुदुर्धरः सुदुर्धरनामा ॥ ३४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1969,6 +2182,11 @@ And your brother Vibhīṣaṇa, the noblest of Rākṣasas (_rākṣasānāṃ 
 **34.**
 
 Both Śivasahāya (_Śiromaṇi_) and Govindarāja explain प्रतिगृह्य पुरीं लङ्काम् as having received the sovereignty of Laṅkā from Rāma (लङ्कां रामात् प्रतिगृह्य) and therefore devoting himself to Rāma's cause.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लङ्कां रामात् परिगृह्य तस्य हिते । रतो विभीषणस्तव भ्रातेत्यन्वयः ॥ ३५ ॥
 </details>
 </details>
 
@@ -2042,5 +2260,10 @@ Thus has this entire Vānara host (_sarvaṃ vānaraṃ balam_), stationed upon 
 **35.**
 
 All three commentators gloss भवान् गतिः as `you are the sole authority and judge of what remains to be done' (प्रमाणम् निर्णायक इति यावत्). Addressing why Suṣeṇa, Śarabha, and Gandhamādana are assigned different divine fathers here than in the _Bālakāṇḍa_, Rāma Varmā (_Tilaka_, citing Maheśvara Tīrtha) and _Śiromaṇi_ explain that multiple monkey chiefs bore those names (तत्तत्संज्ञकानामनेकेषामपि सत्त्वादविरोध इति तीर्थः), while Govindarāja notes that some regard this Sarga as a secondary insertion (प्रायशो विनापि पूर्वोत्तरकथासंबन्धमेष सर्गोऽयं कल्पित इत्याहुः).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गतिः प्रमाणं । अत्र वानरजन्मोक्ते प्रायशो बालकाण्डोक्तविरोधादेतत्सर्गं विनापि पूर्वोत्तरकथासंघट्टनाच्च सर्गोयं कल्पित इत्याहुः ॥ ३६ ॥
 </details>
 </details>

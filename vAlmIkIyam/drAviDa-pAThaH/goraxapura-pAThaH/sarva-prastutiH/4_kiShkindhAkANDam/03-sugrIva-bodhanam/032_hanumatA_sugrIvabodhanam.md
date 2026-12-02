@@ -83,6 +83,39 @@ also on knowing that Lakshmana is angered, that sensible Sugreeva stirred from s
 
 Having heard the words of Aṅgada along with his ministers, and hearing that Lakṣmaṇa was enraged (_kupitam_), the self-possessed (_ātmavān_) Sugrīva left his seat.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सचिवानिति । मन्त्रकुशलः मन्त्रप्रयोगकुशलः ।  
+मन्त्रकुशलः
+
+यस्य भीताः यस्मात् भीताः ॥ ४४-४६ ॥ वाक्यसारथिः रामवाक्यप्रेरित इत्यर्थः । कथमिदं दुर्गमेकः प्रविष्टवानित्यत्राह व्यवसायरथ इति । प्रतिपक्षनिरासाध्यव सायरथः । तस्य तस्मै ॥ ४७-५० ॥ रामानु०—रोषो ह्यस्य निवर्त्यतामिति पाठः ।  
+५० ॥ स्वसमये स्वमर्यादायाम् । सत्यप्रतिश्रवः सत्यप्रतिज्ञो भव ।  
+५१ ॥ इति श्रीगो० श्रीरामायण० मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने एकत्रिंशः सर्गः३१ ॥ अथ हनुमता हितोपदेशो द्वात्रिंशो-अङ्गदस्येत्यादि । अङ्गदस्य प्राधान्या दङ्गदस्यवचः श्रुत्वेत्युक्तम् । आसनं मुमोच भयेनासनादुदतिष्ठादित्यर्थः ।  
+रामानु०—सचिवानब्रवीद् वाक्यसारथिः वाक्यमेव सारथिवत् प्रवर्तकं यस्य सः ॥ ४७-५१ ॥ इति श्रीमहेश्वर० श्रीरामायणतत्त्व० किष्किन्धाकाण्डव्याख्यायाम् एकत्रिंशः सर्गः ।  
+३१ ॥ अङ्गदस्येति । अङ्गदस्य प्राधान्यादङ्गदस्य श्रुत्वेत्युक्तम् ।  
+दुर्व्याहृतं परुषभाषणम् । दुरनुष्ठितम् अपकारः । किं किमर्थम् ? ।  
+लक्ष्मणक्रोध निमित्ताभावानाह-न म इति । मे मयेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ हनुमता हितोपदेशो द्वात्रिंशे अङ्गदस्येत्यादि । अङ्गदस्य  
+प्राधान्यादङ्गदस्य वचः श्रुत्वेत्युक्तम् । आसनं मुमोच  
+भयेनासनादुदतिष्ठदित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अङ्गदस्येति । अङ्गदस्य प्राधान्यादङ्गदवचः श्रुत्वेत्युक्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मन्त्रिप्रार्थनानन्तरकालिकं सुग्रीववृत्तान्तमुपक्रमते अङ्गदस्येत्यादिभिः  
+। अङ्गदस्य अङ्गदप्रेरितमन्त्रिणोर्वचः श्रुत्वा आत्मवान्  
+धैर्यवान्सुग्रीवः आसनं मुमोच । शयनासनाद्बहिस्तस्थौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -135,6 +168,24 @@ an expert in strategies and a diligent one in carrying out those strategies. [4-
 
 Having weighed the gravity and lightness (_gurulāghavam_) [of the matter], he who was skilled in counsel and thoroughly grounded in statecraft (_mantreṣu pariniṣṭhitaḥ_) spoke these words to those ministers versed in policy:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गुरुलाघवम् । गुरुत्वलघुत्वे इत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मन्त्रकुशलः मन्त्रप्रयोगकुशलः । मन्त्रेषु परिनिष्ठितः नीतिप्रयोगनिपुण इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । गुरलाघवं गुरुत्वलघुत्वे रामे गुरुत्वं स्वस्मिन् लघुत्वं  
+चेत्यर्थः, निश्चित्य मन्त्रेषु परिनिष्ठितः तद्विषयकातीवज्ञानवान् अत एव  
+मन्त्रकुशलः मन्त्रप्रयोगे निपुणः स सुग्रीवः मन्त्रज्ञान् तान् मन्त्रिणः  
+वाक्यमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -186,6 +237,23 @@ why should Raghava's brother Lakshmana take offence at me? [4-32-3]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Nothing has been harshly spoken (_durvyāhṛtam_) by me, nor has anything been ill-performed (_duranuṣṭhitam_) by me; why then is Lakṣmaṇa, the brother of Rāghava, enraged? Thus do I ponder.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दुर्व्याहृतमनुचितवचनमुक्तम् । दुरनुष्ठितमनुचितं कृतम् । कृतमिति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+लक्ष्मणक्रोधनिमित्ताभावानाह न म इति । मे मयेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह नेति । मे मया किंचिन्न दुर्व्याहृतं दुरुक्तं रामायेति  
+शेषः, नापि किंचिन्मे दुरनुष्ठितमनिष्टं कृतं रामस्येति शेषः, अतः लक्ष्मणः  
+किं किमर्थं क्रुद्धः इत्यहं चिन्तये विचारयामि
 </details>
 </details>
 
@@ -240,6 +308,30 @@ the fabricated faults of mine. [4-32-4]
 
 “By my ill-wishers and enemies (_amitraiḥ_), who are ever watching for a flaw (_antaradarśibhiḥ_), the younger brother of Rāghava has been made to hear non-existent faults (_doṣān asambhūtān_) of mine.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कोपकारणमुन्नयति-असुहृद्भिरिति । असुहृदः शत्रवः । अमित्रा अपकारिणः । अन्तरं छिद्रम् । असंभूताननुत्पन्नान् । श्रावितः । नूनमिति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+असुहृद्भिरिति । असुहृद्भिः अशोभनहृदयैः ।  
+असुहृद्भिः अशोभनहृदयैः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+असुहृद्भिः अशोभनहृदयैः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वनिश्चितमाह असुहृद्भिः मलिनान्तःकरणैः अत एव नित्यमन्तरदर्शिभिः  
+स्वबुद्धिप्रकल्पितक्षुद्रबोधनशीलैः ममामित्रैः रिपुभिः असंभूतान् मया  
+अनिष्पादितान् मम दोषान् राघवानुजः श्रावितः कारणमन्तरा लक्ष्मणक्रोधो न  
+संभवतीति तात्पर्यम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -291,6 +383,34 @@ about the attitude of Lakshmana, along with a steady but diligent determination 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “In this matter, first of all, according to your judgment (_yathābuddhiḥ_) and in due form (_yathāvidhi_), the certainty of his inner intent (_bhāvasya niścayaḥ_) must first be skilfully and gently ascertained by all of you.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अत्रेति । तावत् प्रथमम् । यथाविधि यथाक्रमम् । भावस्य चेष्टायाः । निश्चयः अध्यवसायः ।  
+तावत् प्रथमम् । भावः चेष्टा । निश्चयः अध्यवसायः । तावत् साकल्येन ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अत्र तावद्यथाबुद्धि सर्वैरेव यथाविधि ।
+
+अत्रेति । तावत् प्रथमम् । यथाविधि यथाक्रमम् । भावस्य चेष्टायाः । निश्चयः  
+अध्यवसायः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तावत् प्रथमम् । भावः चेष्टा । निश्चयः अध्यवसायः । तावत् साकल्येन ॥ ४।३२।५,६ ॥
+
+मित्रस्यास्थानकोपसम्भावनायां लोकन्यायमाह सर्वथेति । अल्पेप्यपराधे सतीति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अत्रेति । अत्र अस्मिन् समये भावस्य मच्चित्तान्तकस्य लक्ष्मणस्य निश्चयो  
+ऽभिप्रायः यथाबुद्धिः स्वस्वबुद्ध्यनुरूपं यथाविधि विधिमनातिक्रम्य निपुणं  
+यथा भवति तथा सर्वैः भवद्भिः तावन्मत्सङ्गमात्पूर्वमेव शनैर्विज्ञेयः
 </details>
 </details>
 
@@ -352,6 +472,47 @@ of virtue in his heart of hearts for he reposed full confidence in Rama and thus
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Indeed I have no fear (_trāsaḥ_) from Lakṣmaṇa, nor even from Rāghava; yet a friend enraged over his own station — or without just cause (_svasthānakupitam_) — certainly engenders agitation (_sambhramam_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अत्र लक्ष्मणकोपाविषये । तावत्प्रथमतः । यथा तत्त्वात्मिका बुद्धिर्ज्ञानं यस्मिन्निश्चये स भावस्य कोपस्य निश्चयस्ताविक-
+
+किला । तं लक्ष्मणम् ।  
+३९ ॥ ते लक्ष्मणं दृष्ट्वा महौघनिभं तच्छब्दसदृशशब्दं वज्रादिसदृशशब्दं च समं सह सिंहनादं चक्रुः । सुग्रीवोध्वोधनायेति शेषः ।  
+४१ ॥ अथेति । वानरशब्देन प्रबुद्धस्य वानरेन्द्रस्य सुग्रीवस्य समीपमङ्गदवचः श्रुत्वा तेनाङ्गदेनैव सहमन्त्रिणौ वानरेन्द्रस्य समीपमागतौ । संमतौ च तावुदारदर्शनौ च संमतोदारदर्शनौ ।  
+४२ ॥ कौ तौ तत्राह—यक्ष इत्यादि । अर्थधर्मयोर्विषय उच्चावचं खराङ्गे वक्तुं प्राप्तं लक्ष्मणं शशंसतुः ।  
+४३ ॥ सार्थनिश्चितैरर्थनिश्चयसहितैर्वचनैः प्रसादयित्वा शशंसतुरित्यन्वयः ।  
+४४ ॥ राज्यार्हौ त्रिलोकीराज्यार्हौ । राज्यदायिनौ । तवेति शेषः । मनुष्यभावं प्राप्तावित्यनेन वस्तुतो न मनुष्याविति सूचितम् ।  
+४५ ॥ यस्य भीता यस्माद्भीताः ।  
+४६ ॥ वाक्यं रामवाक्यं सारथिर्यस्य । व्यवसायः कर्तव्यार्थनिश्चयः स रथो यस्य ।  
+५० ॥ धर्मात्मा । वदतीति शेषः । सत्यप्रतिश्रवः सत्यप्रतिज्ञः ।  
+५१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्ड एकत्रिंशः सर्गः ।  
+३१ ॥ अङ्गदस्येति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निजभयकृतमासनचलनमपहृते—न खल्विति ।
+
+मित्रस्या स्थानकोपसंभावनायां लोकन्यायमाह-सर्वथेति । अल्पे, वैषम्य इति शेषः ।  
+मित्रस्यास्थानकोपसम्भावनायां लोकन्यायमाह-सर्वथेति । अल्पेप्यपराधे सतीति शेषः ॥ टीओ—मैत्रीमात्रं सुकरम्, तद्रक्षणन्तु न शक्यमिति लोकन्यायमाह-सर्वथेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मित्रस्यास्थानकोषसम्भावनायां लोकन्यायमाह सर्वथेति । अल्पे, वैषम्य इति  
+शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । राघवात् रामान्न मम त्रासः अत एव लक्ष्मणादपि न त्रासः  
+अस्थानकुपितमपराधाभावेन अनवसरकोपविशिष्टं तु संभ्रमं भयं जनयत्येव । एतेन  
+अयं मित्रद्रोहीति लोकोक्तेर्बिभेमीति सूचितम् । न त्रास इत्यनेनापराधे ऽपि  
+राघवः शरणागतं न त्यजतीति सुग्रीवनिश्चयः सूचितः । कथंचिदुपकारेण कृतेनैकेन  
+तुष्यति ॥ न स्मरत्यपकाराणां शतमप्यात्मवत्तया ॥  
+इत्यादिवचनमत्रानुसंधेयम्
 </details>
 </details>
 
@@ -416,6 +577,19 @@ splits off that friendliness for sentiments are transient. [4-32-7]
 
 “In every way a friend is easily won (_sukaram mitram_), [yet] maintaining [that friendship] is difficult (_duṣkaram pratipālanam_); because of the inconstancy of minds (_anityatvāt tu cittānām_), affection is ruptured even over a trifle (_alpe&#x27;pi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रिपुजपजापपरिहारेण सख्यपालनं दुष्करमित्याह - सर्वथेति । अल्पेऽपि । उपजापे इति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्वथेति । मित्रं सर्वथा सर्वप्रकारेण सुकरमनायासेन मित्रं लभ्यते  
+इत्यर्थः, प्रतिपालनं मित्रस्य रक्षणं तु दुष्करं तत्र हेतुः  
+चित्तानामनित्यत्वात्प्रतिक्षणं विषयान्तरवर्तित्वाद्धेतोः अल्पे जने  
+प्रीतिर्भिद्यते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -466,6 +640,34 @@ has been done to me." So said Sugreeva to his ministers. [4-32-8]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For this reason I am apprehensive (_trasto&#x27;ham_), since that benefit (_upakṛtam_) which was done for me by the high-souled Rāma cannot possibly be repaid (_pratikartum_) by me.”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतोनिमित्तमस्मान्निमित्तात् । अथ स्वदोषशङ्कानिवृत्तये कृतज्ञतां मन्त्रिभ्यो दर्शयतिरामेण त्विति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अत इति । महात्मना रामेण । मम यदुपकृतं तन्मया प्रतिकर्तुं न शक्यम् । अतो निमित्तम् अस्मान्निमित्तात् । त्रस्तोऽहमिति संबन्धः ।  
+अत इति । महात्मना रामेण यदुपकृतं तत्तु मया प्रतिकर्तुं न शक्यम्, अतो स्मान्निमित्तात् त्रस्तोहमिति सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अत इति । महात्मना रामेण । मम यदुपकृतं तन्मया प्रति कर्तुं न शक्यम् । अतो  
+निमित्तम् अस्मान्निमित्तात् त्रस्तो ऽहमिति सम्बन्धः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अत इति । महात्मना रामेण यदुपकृतं तत्तु मया प्रतिकर्तुं न शक्यम्, अतो ऽस्मान्निमित्तात् त्रस्तोहमिति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अत इति । महात्मना रामेण यत् ममोपकृतं तत्प्रतिकर्तुं मया न शक्यमतः इदं  
+निमित्तं त्रस्तो ऽहम्
 </details>
 </details>
 
@@ -521,6 +723,23 @@ the Vanara ministers. [4-32-9]
 
 When it had been spoken thus by Sugrīva, Hanūmān, that bull among monkeys (_haripuṅgavaḥ_), spoke according to his own reasoning (_svena tarkeṇa_) in the midst of the monkey ministers:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ मुख्यमन्त्री हनूमान्कोपनिमित्तं निश्चिल्याह - सुग्रीवेणेति । तर्को युक्तिः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तर्केण ऊहेन ।  
+तर्केण ऊहेन ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुग्रीवेणेति । सुग्रीवेण एवमुक्ते सति हरिपुङ्गवो हनुमान् वानरमन्त्रिणां  
+मध्ये स्वेन स्वकीयेन तर्केण अनुमानेन उवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -575,6 +794,18 @@ the advantageous help rendered to you, since it is natural for you. [4-32-10]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “In every respect this is no wonder (_naitad āścaryam_), O lord of the monkey hosts, that you do not forget the auspicious benefit (_upakāram kṛtam śubham_) performed out of deep affection (_susnigdham_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सर्वथेति । उपकारं न विस्मरसीति यत् नैतदाश्चर्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्वथेति । हे हरिगणेश्वर अविस्रब्धमतिविश्वस्तं यथा भवति तथा कृतमुपकारं  
+यत् सर्वथा त्वं न विस्मरसि तदेतत् आश्चर्यं न, महात्मनां स्वभाव एवायमिति  
+तात्पर्यम्
 </details>
 </details>
 
@@ -654,6 +885,29 @@ Lakshmana, whose disposition in effect to is enhance prosperity. [4-32-12]
 
 **12:** “In every way Rāghava is angered out of affection (_praṇayāt kruddhaḥ_) — of this there is no doubt — and he has dispatched his brother Lakṣmaṇa, the enhancer of fortune (_lakṣmivardhanam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्रासः । मदपराधमूल इति शेषः । कुतस्तर्हि त्रासोऽत आहमित्रमिति । अस्थानेऽकाण्डे वास्तवोपराधाभावेऽपि रिपुक्कृतमिथ्योपजापेन कुपितं संजातकोपं मित्रं संभ्रमं भयं जनयत्येव ।  
+अथ निश्चयं विवक्षुः स्वस्य गुणग्राहित्वरूपं मन्त्रिलक्षणं प्रकटयति - सर्वथेति ।
+
+उपकारमेवाह - राघवेणेति । भयं वालिपराक्रमजं वालिनश्छलेन वधकृतं लोकापवादजं वा ।
+
+प्रणयात्क्रुद्धः । न तु त्वद्रिपूपजायत इत्यर्थः ।
+
+प्रणयकोपस्यापि निमित्ताभासं दर्शयति - त्वमिति । कालं प्रतिज्ञातं सीतान्वेषणकालम् । प्रवृत्ता प्रकर्षेण वृत्ता । गतप्रायेति यावत् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राघवेणेति । राघवेण भयं दूरतः उत्सृज्य वाली हतः, एतेन राघवस्य त्वय्यतीव  
+कृपेति सूचितम्
+
+सर्वथेति । सर्वथा सर्वप्रकारेण प्रणयात् त्वद्विषयकस्नेहादेव राघवः  
+क्रुद्धः त्वद्विघातकापराघजनितदोषं निवर्तयितुं  
+क्रोधाभासमाश्रितवानित्यर्थः, तत्र संशयो न । अत एव भ्रातरं संप्रहितवान्  
+प्रेषितवान्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -722,6 +976,14 @@ a Sanskrit phrase still ruling high, is an inalienable, do-or-die order for the 
 
 “Being heedless (_pramattaḥ_), you do not recognize the season, O best of those who know the times (_kālavidām vara_); auspicious autumn (_śarac chubhā_), dark-green with blooming seven-leaved _saptacchada_ trees (_phullasaptacchadaśyāmā_), has set in.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अपराधमेव बोधयति त्वमिति । हे कालविदांवर प्रमत्तः असावधानचित्तस्त्वं कालं  
+स्वप्रतिज्ञातान्वेषणसमयं न जानीषे स्मरसि । ननु कः स काल इत्यत आह  
+फुल्लसप्तच्छदश्यामा पुष्पितसप्तच्छदहेतुकश्यामत्वविशिष्टा शुभागमनयोग्या  
+शरत् प्रवृत्ता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -772,6 +1034,12 @@ and the rivers and lakes too are equable. [4-32-14]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “The sky has cloudless expanses (_praṇaṣṭabalāhakā_) and spotless planets and stars (_nirmalagrahanakṣatrā_); all the quarters are clear, and so too the rivers and lakes.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तल्लक्षणमाह निर्मलेति । प्रनष्टाः बलाहकाः मेघाः यस्यां सा अत एव  
+निर्मलग्रहनक्षत्रा द्यौः प्रकाशते इति शेषः, अत एव दिक्प्रभृतयः प्रसन्नाः
 </details>
 </details>
 
@@ -825,6 +1093,17 @@ not got the drift of it, as such Lakshmana must have come here, and it is obviou
 
 “Yet you do not perceive that the time for exertion (_udyogakālam_) has arrived, O bull among monkeys; thinking, `You are heedless,&#x27; it is evident (_vyaktam_) that this Lakṣmaṇa has come here.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्यक्तम् । ज्ञात्वेति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्राप्तमिति । हे हरिपुङ्गव प्राप्तमुद्योगकालं यतो नावैषि अतस्त्वं  
+प्रमत्तः इति व्यक्तम् अत एव अयं लक्ष्मणं इहागतः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -877,6 +1156,31 @@ another person, namely Lakshmana. [4-32-16]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “The harsh speech (_paruṣam vacanam_) of the high-souled Rāghava, who is afflicted (_ārtasya_) and robbed of his wife (_hṛtadārasya_), conveyed through another person (_puruṣāntarāt_), ought to be endured (_marṣaṇīyam_) by you.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुरुषान्तराल्लक्ष्मणाच्छ्रुतं परुषं वचनं ते त्वया मर्षणीयम् । तत्संभावनमालक्ष्यायमुपदेशः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आर्तस्येति । पुरुषान्तरात् लक्ष्मणात्, आगतमिति शेषः । अत्र मर्षणीयत्वे  
+बहवो हेतव उपन्यस्यन्ते । हृतदारस्य परुषवचनं मर्षणीयम् ।  
+एवमार्तस्येत्यादौ । राघवस्य महात्मनः परमात्मनः, सर्वस्वामिन इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आर्तस्येति । पुरुषान्तरात् लक्ष्मणात्, आगतमिति शेषः ॥ ४।३२।१६,१७ ॥
+
+मत्परुषवचनेन त्वया आग्रहो न कार्य इत्याशयेनाह नियुक्तैरिति । पार्थिवः राजा । अवधृतं निश्चितम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आर्तस्येति । पुरुषान्तरात् लक्ष्मणात् श्रुतमिति शेषः । हृतदारस्य राघवस्य  
+परुषं परुषाभासं वचनं ते त्वया मर्षणीयं क्षन्तव्यम्
 </details>
 </details>
 
@@ -937,6 +1241,36 @@ soulfully...'
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For you who have committed an offense (_kṛtāparādhasya_), I see nothing else fitting (_kṣamam_) apart from (_antareṇa_) folding your hands in reverence (_añjalim baddhvā_) and propitiating Lakṣmaṇa.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अथापराधप्रायश्चित्तं विदधाति-कृतेति । कृतापराधस्य न त्वारब्धापराधस्य । अपराधारम्भकाले सानुतापो यदि लघुप्रायश्चित्तेन तदा तस्य परिहारः स्यात् । न तथाऽभूः किन्तु निश्चयेन कृतापराधोसि । तेन अञ्जलिं बद्धा लक्ष्मणस्य प्रसादनादन्तरेण प्रसादनं विना । अन्यत् क्षमम् अपराधपरिहारक्षमं साधनं न पश्यामि । "अञ्जलिः परमा मुद्रा क्षिप्रं देवप्रसादिनी" इति शास्त्रात् । लक्ष्मणस्येत्यनेन तदीयं प्रत्यञ्जलिरेव भगवदपचारपरिहारक इत्युक्तम्, "त्वदङ्घ्रिमुद्दिश्य" ॥ १०-१९ ॥ आर्तस्येति ।
+
+उपकारकृतम् उपकारकारिणम् ॥ १०-१६ ॥ आर्तस्येति । पुरुषान्तरात् लक्ष्मणात्, आगतमिति शेषः । अत्र मर्षणीयत्वे बहवो हेतव उपन्यस्यन्ते । हतदारस्य परुषवचनं मर्षणीयम् । एवमार्तस्येत्यादौ । राघवस्य महात्मनः परमात्मनः, सर्वस्वामिन इत्यर्थः ।  
+सर्वथेति । उपकारं न विस्मरसीति यत् नैतदाश्चर्यम् ॥ १०-१९ ॥ आर्तस्येति । पुरुषान्तरात् लक्ष्मणात्, आगतमिति शेषः ।  
+तनि०—लक्ष्मणज्याघोषं श्रुत्वा कृतकापेयचेष्टेन सुग्रीवेण ताहशावस्थायां कर्तव्यं किमिति प्रश्ने कृते सुग्रीवं प्रति हनुमानाह—कृतापराधस्येति । अपराधारम्भ एवानुतापो यदि लघुप्रायश्चित्तेन परिहारः स्यात्, इदानीं तावन्मात्रेण न परिहर्तुं शक्यते । किंतु सान्त्वनं कार्यम् । ततश्चाञ्जलिः कर्तव्यः । अनेन भगवदपचारे तदीयप्रसादनं प्रायश्चित्तमिति व्यञ्जितम् । "अनुतप्तस्तु तापेन क्षामयेन्नान्यथा शमः । भगवत्यप चारेपि चैषा शान्तिरनुत्तमा ॥ " इति स्मरणात् ।  
+किमेवं मां प्रति हीनवृत्तमुपदिष्टवानसीत्यत्राह—नियुक्तैरिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथापराधप्रायश्चितं विदधाति कृतेति । कृतापराधस्य न त्वारब्धापराधस्य  
+अपराधारम्भकाले सानुतापो यदि लघुप्रायश्चितेन तदा तस्य परिहारः स्यात्, न  
+तथा ऽभूः किन्तु निश्चयेन कृतापराधो ऽसि, तेन अञ्जलिं बद्ध्वा लक्ष्मणस्य  
+प्रसादनादन्तरेण प्रसादनं विना अन्यत् क्षमम् अपराधपरिहारक्षमं साधनं न  
+पश्यामि । "अञ्जलिः परमा मुद्रा क्षिप्रं देवप्रसादिनी" इति शास्त्रात् ।  
+लक्ष्मणस्येत्यनेन तदीयं प्रत्यञ्जलिरेव भगवदपचारपरिहारक इत्युक्तम्,  
+"त्वदङ्घ्रिमुद्दिश्य" इतिवत् । ते इत्यनेनात्राधिकरिनियमो नास्तीत्युच्यते  
+। अञ्जलिमित्येकवचनेन सकृत्करणमेवालमित्युक्तम् । बद्ध्वेत्यनेन  
+देशकालनियमाभावः सूचितः । बद्ध्वा लक्ष्मणस्य प्रसादनादित्यनेन क्षिप्रं  
+देवप्रसादिनीत्यस्यार्थः उक्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कृतेति । अञ्जलिं बद्ध्वा लक्ष्मणस्य प्रसादनात् अन्तरेण विना कृतापराधस्य  
+ते अन्यत् क्षमं योग्यं न पश्यामि
 </details>
 </details>
 
@@ -1001,6 +1335,18 @@ what I hold fast discarding fear. [4-32-18]
 
 “By appointed ministers (_niyuktair mantribhiḥ_) a monarch must necessarily be told what is salutary (_hitam_); therefore, casting aside fear (_bhayam tyaktvā_), I speak these well-ascertained words (_avadhṛtam vacaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नियुक्तैः हितोपदेशे इति शेषः । भयं त्यक्त्वा ब्रवीमि राजानमपि कार्यवशात्परस्मा अञ्जलिं कुर्विति वचोऽवधृतं निश्चितं वदामि ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु मद्भयरहित इव त्वं कथं ब्रवीषीत्यत आह नियुक्तैरिति । नियुक्तैः  
+युक्तार्थबोधने नियोजितैः पार्थिवो ऽवश्यं हितं वाच्यः इत एव भयं त्यक्त्वा  
+अवधृतं हितत्वेन निश्चितं वचो ब्रवीमि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1051,6 +1397,24 @@ just on hitching up his bow, isn't it! [4-32-19]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For when thoroughly enraged (_abhikruddhaḥ_), Rāghava, taking up his bow (_cāpam udyamya_), is capable of placing the world together with the gods, _asuras_, and _gandharvas_ under his control (_vaśe sthāpayitum_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कथमिदं हितम्? तत्राह—अभिक्रुद्ध इति ।  
+उक्तानङ्गीकारे बाधकसूचनाय रामसामर्थ्यमाह—अभिक्रुद्ध इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कथमिदं हितम्? तत्राह अभिक्रुद्ध इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राघवस्य प्रसादने तवैव हितं तत्कार्य त्वन्यथापि सेत्स्यतीत्याह अभीति ।  
+अभिक्रुद्धो राघवः चापमुद्यम्य सदेवासुरगन्धर्वं देवादिसहितं जगत् स्ववशे  
+स्थापयितुं समर्थः । एतेन रावणमपि स्ववशे स्थापयितुं समर्थ एवेति बोधितम्
 </details>
 </details>
 
@@ -1103,6 +1467,17 @@ beneficence to you and when you are beholden to him. [4-32-20]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “He is not fit to be provoked to anger (_na sa kṣamaḥ kopayitum_) who must afterwards be propitiated again (_yaḥ prasādyaḥ punar bhavet_) — especially by a grateful man (_kṛtajñena_) who remembers a prior benefit (_pūrvopakāram smaratā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यः पुनः प्रसाद्यो भवेत्स कोपयितुं न क्षमो न युक्तः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । यो रामः पुनः निरन्तरं प्रसाद्यः सर्वैरिति शेषः, सः कृतज्ञेन अत एव  
+पूर्वोपकारं स्मरता त्वया विशेषतः प्रसाद्यः अत एव कोपयितुं न क्षमः
 </details>
 </details>
 
@@ -1160,6 +1535,12 @@ by your own accord you made with him remaining under his auspices, like a wife a
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Bowing with your head (_mūrdhnā praṇamya_) to him together with your son and your friends and kinsmen (_saputraḥ sasuhṛjjanaḥ_), O king, stand firm in your covenant (_svasamaye_), subject to his will like a wife to her husband (_bhartur bhāryeva tadvaśe_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रसादनोपायमाह तस्येति । तस्य राघवस्य पादौ मूर्ध्ना प्रणम्य समये  
+प्राप्तकाले भ्रातुर्भार्येव तद्वशे तिष्ठस्व तिष्ठ
 </details>
 </details>
 
@@ -1238,6 +1619,48 @@ divine expeditions are to be known by you.'
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Neither the command of Rāma nor of Rāma&#x27;s younger brother (_rāmarāmānujaśāsanam_), O lord of monkeys, is fitting for you to set aside (_apohitum_) even in mind; for your own mind knows the humanly manifest strength (_mānuṣam balam_) of this Rāghava who possesses the splendor of the lord of gods (_surendravarcasaḥ_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपोहितुमुपेक्षितुम् । सराघवस्य सलक्ष्मणस्यास्य रामस्य मानुषं मनुष्यमतिक्रान्तं बलं ते मनो ज्ञास्यति जानात्येव । वालिवधादिनेति भावः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हेत्वन्तरमाह—न स इति ।
+
+अञ्जलिं बद्ध्वेत्युक्तं विवृणोति—तस्येति । स्वसमये तिष्ठ तद्वशे च तिष्ठ ।  
+तस्येति । तद्वश इति प्रथमान्तपाठस्साधुः । सप्तम्यन्तपाठे स्वसमय इत्यत्र वर्तमान इति शेषः ।
+
+सुरेन्द्रवर्चसः मत्पुरुषवचनेन त्वया आग्रहो न कार्य इत्याशयेनाह—नियुक्तैरिति । पार्थिवः राजा । अवधृतं निश्चितम् ।  
+न रामेति । सुरेन्द्रवर्चसः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमत्किष्किन्धाकाण्डे  
+द्वात्रिंशः सर्गः ॥ ३२ ॥
+
+सुरेन्द्रवर्चसः सराघवस्व सलक्ष्मणस्य अस्य रामस्य मानुषं बलं  
+दिव्यास्त्रादिबलमन्तरेण केवलं स्वाभाविकं बलं ते मनो ज्ञास्यति हि  
+जानात्येव, सालगिरिभेदनादौ दृष्टचरत्वादिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उक्तानङ्गीकारे बाधकसूचनाय रामसामर्थ्यमाह अभिक्रुद्ध इति ॥ ४।३२।१९,२० ॥
+
+तस्येति । तद्वश इति प्रथमान्तपाठस्साधुः । सप्तम्यन्तपाठे स्वसमय इत्यत्र वर्तमान इति शेषः । ४।३२।२१ ॥
+
+न रामेति । सुरेन्द्रवर्चसः सराघवस्य सलक्ष्मण्य अस्य रामस्य मानुषं बलं दिव्यास्त्रादिबलमन्तरेण केवलं स्वाभाविकं बलमित्यर्थः । ते मनो ज्ञास्यति हि जानात्येव, सालगिरिभेदनादौ दृष्टचरत्वादिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपसंहरन्नाह नेति । रामरामानुजयोः शासनं मनसा ऽपि अपोहितुं त्यक्तुं त्वया  
+न शक्यम् । तत्र हेतुः सराघवस्य रामसहितस्य अस्य लक्ष्मणस्य मानुषं मः  
+इयत्ताया अनुषः विध्वंसो यस्मिन् तद्बलं ते मनो ज्ञास्यति जानाति
 </details>
 </details>
 

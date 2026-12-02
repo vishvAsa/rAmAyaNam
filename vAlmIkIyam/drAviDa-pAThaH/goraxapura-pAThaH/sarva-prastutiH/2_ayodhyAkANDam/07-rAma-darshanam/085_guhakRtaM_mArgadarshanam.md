@@ -44,6 +44,15 @@ Praising Guha’s magnanimous hospitality as already fulfilled by his goodwill, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Thus tho Nishadas' king besought: 
+The prince with spirit wisdom-fraught
+
+Replied in seemly words that blent 
+Deep matter with the argument:
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवमुक्तस्तु भरतो निषादाधिपतिं गुहम् ।  
@@ -80,6 +89,25 @@ in words that were full of reason and meaning.
 
 Thus addressed, the supremely wise Bharata replied to Guha, lord of the Niṣādas, in words fraught with reason and purpose (_evam uktas tu bharato niṣādādhipatiṃ guham pratyuvāca mahā-prājño vākyaṃ hetv-artha-saṃhitam_):
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमिति । हेत्वर्थसंहितम् उत्पत्तिप्रोजनाभ्यां युक्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निषादप्रार्थनानन्तरकालिकं वृत्तमाह-- एवमित्यादिभिः । एवमुक्तो भरतः  
+हेत्वर्थसंहितं हेतुरुपपत्तिः । अर्थः प्रयोजनं ताभ्यां संहितं युक्तं  
+वाक्यं प्रत्युवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ गुहस्य भरतविस्रंभः। एवमित्यादि। हेत्वर्थाभ्यांउपपत्तिप्रयोजनाभ्यां संयुतं तथा ॥ १ ॥
+
+१संहितम्ङ।च।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -89,6 +117,15 @@ Thus addressed, the supremely wise Bharata replied to Guha, lord of the Niṣād
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Thou, friend of him whom I revere, 
+With honours high hast met me here,
+
+For thou alone wouldst entertain 
+Aud feed to-day so vast a train."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -133,6 +170,40 @@ such a magnitude, is great.?
 
 “Lofty indeed is your desire, O friend of my elder brother, and it has already been fulfilled by you, in that single-handed you wish to entertain such a vast army of mine (_ūrjitaḥ khalu te kāmaḥ kṛto mama guroḥ sakhe yo me tvam īdṛśīṃ senām eko &#x27;bhyarcitum icchasi_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऊर्जितो महांस्तेऽयं कामः कामनाविषयो मत्त्कारो मम कृत एव खलु । कथं तत्राह—यो मे इति । तव श्रद्धयैव सर्वं कृतमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऊर्जित इति । स्वस्य रामविषयभक्तिं द्योतयितुं मम गुरोः सखे इत्युक्तम् ।  
+यस्त्वमेक एव ईदृशीमपरिच्छिन्नां सेनामभ्यर्चितुमिच्छसि तस्य ते ऊर्जितः  
+अभिवृद्धः कामः अर्चनामनोरथः कृतः खलु कृत एव, तवादरेणैव वयमर्चिता इति  
+भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऊर्जित इति । यस्त्वं मे मम ईदृशीं सेनाम् एको ह्यर्चितुमिच्छसि, तस्य ते ऊर्जितः कामः कृतः खलु तव श्रद्धया सर्वं कृतमेवेत्यर्थः ॥ २।८५।२,३ ॥
+
+कतरेणेति । कतरेण केन मार्गेण । गहनः अत्यन्तदुष्प्रवेशः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वाक्याकारमाह-- ऊर्जित इति । यस्त्वमीदृशीं महतीं सेनामभ्यर्चयितुमिच्छसि  
+तेन ते त्वया ऊर्जितः महान् कामः स्वेच्छाविषयीभूतसत्कारः कृतः अतः परं न  
+किञ्चित्कर्तव्यमस्तीत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ऊर्जितःस्थिरनिष्पादनेच्छोस्ते कामःअस्मत्सत्काराभिलाषः, स तु मम कृत एव खलु। कथमित्यतःयो म इत्यादि ॥ २ ॥
+
+स्वस्य रामविषयकभक्तिं द्योतयितुंमम गुरोः सखेत्युक्तम्गो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -142,6 +213,12 @@ such a magnitude, is great.?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In such fair words the prince replied, 
+Then, pointing to the path he cried:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -185,6 +262,23 @@ of great splendor, said again to Guha the kingof Nishadas (as follows):
 
 Having spoken these excellent words to Guha, the glorious Bharata of great splendor again addressed the lord of the Niṣādas (_ity uktvā tu mahā-tejā guhaṃ vacanam uttamam abravīd bharataḥ śrīmān niṣādādhipatiṃ punaḥ_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पन्थानं दर्शयन्गन्तव्यपथि संमुखं हस्तं कुर्वन्पुनः पुनरब्रवीदित्यन्वयः । आदरेण वारंवारं कथनम् । ‘गुहं वचनमुत्तमम्,’ ‘निषादाधिपतिं पुनः’ इति द्वितीयचतुर्थपादौ पाठान्तरे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इतीति । महातेजा इति गाम्भीर्यद्योतनम् । उत्तममित्यनेनार्चनोद्योगमात्रेण  
+तृप्तत्वकथनादवाप्तसमस्तकामत्वमुक्तम् । श्रीमानिति तात्कालिकहर्षः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । स महातेजाः भरतः इत्युक्त्वा पन्थानं स्वगन्तव्यमार्गं  
+दर्शयन्नङ्गुल्या बोधयन्पृच्छन्नित्यर्थः, पुनरब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -194,6 +288,15 @@ Having spoken these excellent words to Guha, the glorious Bharata of great splen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Which way aright will lead my feet 
+To Bharadvája's calm retreat;
+
+For all this land near Gangá's streams 
+Pathless and hard to traverse seems?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -237,6 +340,39 @@ engulfed in waters of Ganga River is not very much easy to negotiate and is diff
 
 “By which of the two routes, O Guha, shall I go to the hermitage of Bharadvāja? Exceedingly dense is this watered tract along the Gaṅgā, and hard to traverse (_katareṇa gamiṣyāmi bharadvājāśramaṃ guha gahano &#x27;yaṃ bhṛśaṃ deśo gaṅgānūpo duratyayaḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कतरेण पथा । गहनो दुष्प्रवेशः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रकारमाह-- कतरेणेति । भरद्वाजाश्रमं कतरेण मार्गेण गमिष्यामि अयं  
+गङ्गानूपः गङ्गातीरदेशः गहनः वृक्षैर्निबिडः अत एव दुरत्ययः मार्गमन्तरा  
+गन्तुमशक्यः । कतरेणेत्यनेन द्वौ मार्गौ दृश्यमानाविति सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कतरेण गमिष्यामि भरद्वाजाश्रमं ३पथा।
+
+गहनोऽयं भृशं देशः गङ्गानूपे दुरत्ययः ॥ ४ ॥
+
+गहनःदुष्प्रवेशः ॥ ४ ॥
+
+१मर्थवत्ङ।
+
+पन्थानं दर्शयन् (पा।)गन्तव्यपथि संमुखं हस्तं कुर्वन्ति।
+
+२पन्थानं दर्शयन्च।
+
+पूर्वमेव ५७ सर्गारम्भे, रामस्य भरद्वाजाश्रमगमनपूर्वकचित्रकूटप्राप्तिपर्यन्तवृत्तान्तस्य सुमन्त्रेणावगतत्वकथनात्, तन्मुखावगतवृत्तान्तः भरतोऽपि भरद्वाजाश्रममार्गं पृच्छति।
+
+३गुहङ।
+
+॥ २।८५।३,४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -246,6 +382,15 @@ engulfed in waters of Ganga River is not very much easy to negotiate and is diff
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus spoke the prince: King Guha heard 
+Delighted every prudent word,
+
+And gazing on that forest wide, 
+Raised suppliant hands, and thus replied:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -289,6 +434,27 @@ answered as follows:
 
 Hearing those words of the wise prince, Guha, who roamed those dense forests, joined his palms and spoke this reply (_tasya tad vacanaṃ śrutvā rāja-putrasya dhīmataḥ abravīt prāñjalir vākyaṃ guho gahana-gocaraḥ_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गहनगोचरो गहनं वनं गोचरो देशो यस्य सः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्येति । गहनगोचरः दुष्प्रवेशप्रदेशसञ्चरणशीलः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । राजपुत्रस्य भरतस्य वचनं श्रुत्वा गहनगोचरः वनाभिज्ञः गुहः  
+अब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गहनंवनं गोचरःदेशः यस्य स तथा ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -298,6 +464,12 @@ Hearing those words of the wise prince, Guha, who roamed those dense forests, jo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'My servants, all the ground who know, 
+O glorious Prince, with thee shall go
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -344,6 +516,41 @@ certainly accompany you. I too will follow you (inperson).?
 
 “Well-composed boatmen armed with bows shall follow you, and I myself shall accompany you, O prince of great renown (_dāśās tvānugamiṣyanti dhanvinaḥ su-samāhitāḥ ahaṃ tv ānugamiṣyāmi rāja-putra mahā-yaśaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दाशास्त्विति । अतो गहनविषया न काचिच्छङ्केति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दाशा इति । अहमनुगमिष्यामि अतो न मार्गविषयविचारः कर्त्तव्य इति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दाशास्त्विति । अतो गहनविषया न काचिच्छङ्केति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- दाशा इति । देशज्ञाः सुसमाहिताः एकाग्रचित्ताः दाशाः  
+धीवराः अनुगमिष्यन्ति अहं चानुगमिष्यामि त्वामिति शेषः, एतेन  
+मार्गप्रश्नस्य न प्रयोजनमिति सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अहं च त्वाऽनुगमिष्यामि। अतो गहनविषयको न कश्चन विचार इति शेषः ॥ ६ ॥
+
+१स्त्वनुङ।
+
+२धन्विनःङ।
+
+३त्वाऽनुङ।
+
+४महायशःङ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -361,6 +568,12 @@ When Guha voices his misgiving at the vast army, Bharata, pure as the sky, solem
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With constant care thy way to guide, 
+And I will journey by thy side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -404,6 +617,41 @@ of yours is begetting an apprehension in my mind.?
 
 “I hope you are not marching with hostile intent against Rāma of unwearying deeds; this vast army of yours awakens a certain misgiving in me (_kaccin na duṣṭo vrajasi rāmasyākliṣṭa-karmaṇaḥ iyaṃ te mahatī senā śaṅkāṃ janayatīva me_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपि त्वाक्लिष्टकर्मणो रामस्य विषये दुष्टो दुष्टभावो न व्रजसि कच्चिद्रामद्रोहं कर्तुं न व्रजसि कच्चिदित्यर्थः । ननु का ते दोषशङ्का तत्राह—इयं ते इति । रामसंदर्शनमात्राय गमने एतावत्सेनाया व्यर्थत्वान्मम संदेह इति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कच्चिदिति । न दुष्टः अदुष्टः । सुप्सुपेति समासः । रामस्य रामविषये  
+अदुष्टो व्रजसि कच्चित् दुष्टो न व्रजसि कच्चिदिति वा सम्बन्धः ।  
+अक्लिष्टकर्मण इत्यनेन निरपायत्वमुक्तम् । शङ्काप्रसक्तौ हेतुमाह इयमिति ।  
+अनुकूलो व्रजसि चेत् सेना व्यर्थेति भावः । इवशब्दः शङ्काया ईषत्त्वं  
+द्योतयति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कच्चिदिति । रामस्य दुष्टः न व्रजसि कच्चित् रामस्य द्रोहं कर्तुं न व्रजसि कच्चिदित्यर्थः ॥ २।८५।७,८ ॥
+
+माभूदिति । यत् यस्मिन् काले त्वया आशङ्कितं कष्टं रामे द्रोहरूपं जायते स कालो ऽपि माभूत् । कुतः ? राघवः मे ज्येष्ठो भ्राता, अत एव मम पितृसमः अतो मां शङ्कितुं नार्हसीति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कच्चिदिति । अक्लिष्टकर्मणो रामस्य दुष्टः दूषकः सन् कच्चिन्न व्रजसि  
+कच्चिदिति शङ्कायाम् । ननु कुत एवमाशङ्कसे इत्यत आह-- महती अतिप्रवृद्धा  
+इयं ते सेनाशङ्कां जनयति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अपि तु अक्लिष्टकर्मणो रामस्य विषये दुष्टःदुष्टभावो भूत्वा न व्रजसि कच्चित्? ननु का ते दोषशङ्केत्यत्राहइयमित्यादि। रामसन्दर्शनार्थगमने तु एतावत्सन्नाहस्य व्यर्थत्वात् अयमेव सन्नाहः मे शङ्कां जनयतीव ॥ ७ ॥
+
+इवशब्दः शङ्काया ईषत्त्वं द्योतयतिगो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -413,6 +661,21 @@ of yours is begetting an apprehension in my mind.?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But this thy host so wide dispread 
+Wakes in my heart one doubt and dread,
+
+Lest, threatening Ráma good and great, 
+Ill thoughts thy journey stimulate."
+
+But wheu King Guha, ill at ease, 
+Declared his fear in words like these,
+
+As pure as is the cloudless sky 
+With soft voice Bharat made reply:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -456,6 +719,24 @@ to that Guha, who confessed his doubt asaforesaid.
 
 To Guha who was speaking thus, Bharata, pure as the sky, spoke these words in a gentle voice (_tam evam abhibhāṣantam ākāśa iva nirmalaḥ bharataḥ ślakṣṇayā vācā guhaṃ vacanam abravīt_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आकाश इवेत्युपमया त्रैकालिकमलसंबन्धाभावो द-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तमिति । आकाश इव निर्मल इत्यनेन तच्छङ्कितदोषस्य तत्र प्रसक्तिरेव  
+नास्तीत्युच्यते । आकाशे हि पङ्कानुलेपे स तत्र न प्रसज्जति किन्तु स्वहस्त  
+एव मलिनो भवति । श्लक्ष्णया स्वस्मिन्दोषालेपेप्यक्रोधया
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । एवमभिभाषन्तं तं गुहमाकाश इव निर्मलः सर्वकालं दोषसंसर्गरहितः भरतः  
+अब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -465,6 +746,18 @@ To Guha who was speaking thus, Bharata, pure as the sky, spoke these words in a 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Suspect me not: ne'er come the time 
+For me to plot so foul a crime!
+
+He is my eldest brother, he 
+Is like a father dear to me.
+
+I go to lead my brother thence 
+Who makes the wood his residence.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -508,6 +801,46 @@ Rama my elder brother is indeed regarded as my father.?
 
 “May that time never come when such a grievous thing should happen! You ought not to suspect me; for Rāghava is my eldest brother and is regarded by me as equal to my father (_mā bhūt sa kālo yat kaṣṭaṃ na māṃ śaṅkitum arhasi rāghavaḥ sa hi me bhrātā jyeṣṭhaḥ pitṛ-samo mataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इति च्छेदः ।  
+११ ॥ स्थपतिः प्रभुः । दण्डकारण्ये कुशलो निग्रहानुग्रहसमर्थश्चौरैस्तत्रत्यवृत्तान्तज्ञः ।  
+१२ ॥ अपि चानेन प्रयोजनमस्तीत्याह—असंशयमिति ।  
+१५ ॥ अयं देशो निष्कुटो गृहारामकल्पः । वयं वञ्चिताः । प्रस्थानसमयेऽप्रेषितनियोगदेशत्वात् । इयमुपचारोक्तिः । सर्वं राज्यं ते निवेदयाम, वयं त्वदीयाः, अतः स्वीयदाशगृहे वस ।  
+१६ ॥ वन्यं नीवारश्यामाकादि ।  
+१७ ॥ स्वाशिता सुष्ठु भोजिता वत्स्यतीत्याशंसे प्रार्थये । ‘वसत्वेनाम्ऽ इति पाठान्तरम् । तत्राशंसे इति पुनरुक्तम् ।  
+१८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽयोध्याकाण्डे चतुरशीतितमः सर्गः ।  
+एवमिति । हेत्वर्थसंहितं हेत्वर्थाभ्यामुपपत्तिप्रयोजनाभ्यां संयुक्तम् ।  
+यद्यत्र काले । कष्टं त्वदाशङ्कितं रामद्रोहरूपं जायते स कालो मा भूत् । हि यतो राघवो ज्येष्ठो भ्राता पितृसमः, अतो मां शङ्कितुं नार्हसि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+माभूदिति । यत् यस्मिन् काले । कष्टं त्वया आशङ्कितं कष्टं जायते स कालो  
+माभूत् । कलिकाले हि तादृशप्रसङ्गः, अतो मां शङ्कितुं नार्हसि । तत्र हेतुः  
+राघव इत्यादि । न ते कार्या त्वया न कार्या
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मेति । यद्यस्मिन् काले कष्टं त्वदाशङ्कास्पदीभूतदुःखमूलं भ्रातृद्रोह  
+इत्यर्थः, स कालो मा भूत् । विरोधायोग्यतां बोधयन्नाह-- ज्येष्ठो मे भ्राता  
+राघवो रामः मम पितृसमः, एतेन तत्र विरोधाशङ्का कदाचिन्न कर्तव्येति सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मा भूत् स कालो यत् कष्टं, न मां शङ्कितुमर्हसि।
+
+राघवः स हि मे भ्राता ज्येष्ठः पितृसमो मतः ॥ ९ ॥
+
+मा भूदिति। यत्ऽ इत्यव्ययम्, यस्मिन् काले कष्टंपरस्परोपमर्दलक्षणं भ्रातृकश्मलं भवति तादृशः स कालःतादृशदुष्प्रवृत्तिसाधनभूतकालशङ्का मा भूत्न कर्तव्य इत्यर्थः। कुत इत्यतःराघव इत्यादि। पितृसम इतितद्बुद्ध्यास्पदभूतः ॥ ९ ॥
+
+आकाश इव निर्मलःऽ इत्यनेन तच्छङ्कितदोषस्य तत्र प्रसक्तिरेव नास्तीत्युच्यतेगो।
+
+॥ २।८५।८,९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -517,6 +850,12 @@ Rama my elder brother is indeed regarded as my father.?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No thought but this thy heart should frame: 
+This simple truth my lips proclaim.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -560,6 +899,17 @@ should be made by you. I am telling you the truth.?
 
 I am going in order to bring back that Kākutstha who dwells in the forest; no other thought should be entertained by you, O Guha—I tell you the truth (_taṃ nivartayituṃ yāmi kākutsthaṃ vana-vāsinam buddhir anyā na te kāryā guha satyaṃ bravīmi te_)!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु किमर्थं गमनमित्यत आह-- तमिति । वनवासिनं तं रामं निवर्तयितुं यामि ते  
+तुभ्यं सत्यं ब्रवीमि अतः अन्या विरोधविषयिणी बुद्धिर्न कार्या
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अतो न दुश्शङ्कावकाश इत्याहतं निवर्तयितुमित्यादि ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -569,6 +919,12 @@ I am going in order to bring back that Kākutstha who dwells in the forest; no o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then with glad cheer King Guha cried, 
+With Bharat's answer gratified:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -612,6 +968,11 @@ again to Bharata as follows:
 
 Hearing Bharata’s speech, Guha, with a joyful countenance, rejoiced and spoke again to Bharata (_sa tu saṃhṛṣṭa-vadanaḥ śrutvā bharata-bhāṣitam punar evābravīd vākyaṃ bharataṃ prati harṣitaḥ_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । भरतभाषितं श्रुत्वा संहृष्टवदनः स गुहः भरतं पुनरब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -621,6 +982,12 @@ Hearing Bharata’s speech, Guha, with a joyful countenance, rejoiced and spoke 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Blessed art thou: on earth I see 
+None who may vie, O Prince, with thee,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -664,6 +1031,32 @@ empire you acquired now, even without effort.?
 
 “Blessed are you! Upon the face of the earth I see no one equal to you, since you wish here to relinquish a kingdom that has come to you without effort (_dhanyas tvaṃ na tvayā tulyaṃ paśyāmi jagatī-tale ayatnād āgataṃ rājyaṃ yas tvaṃ tyaktum ihecchasi_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- धन्य इति । यस्त्वमयत्नात्प्रयत्नमन्तरा आगतं  
+पित्राद्याज्ञया प्राप्तं राज्यं त्यक्तुमिच्छसि स त्वं धन्यः त्वया तुल्यं  
+सदृशं जगतीतले न पश्यामि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+धन्यस्त्वं न त्वया तुल्यं पश्यामि २जगतीतले।
+
+अयत्नादागतं राज्यं यस्त्वं त्यक्तुमिहेच्छसि ॥ १२ ॥
+
+शाश्वती खलु ते कीर्तिः लोकाननु चरिष्यति।
+
+यस्त्वं कृच्छ्रगतं रामं प्रत्यानयितुमिच्छसि ॥ १३ ॥
+
+चरिष्यतिप्रचरिष्यति ॥ १३ ॥
+
+संहृष्टवदनःप्रसन्नवदनःगो। अन्तः हृष्टत्वात् संहृष्टवदन इति।
+
+१हृदयःङ।
+
+२जगतीपतेङ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -681,6 +1074,18 @@ Guha prophesies eternal fame for Bharata as night falls; retiring to his couch w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who canst of thy free will resign 
+The kingdom which unsought is thine.
+
+For this, a name that ne'er shall die, 
+Thy glory through the worlds shall fly,
+
+Who fain wouldst balm thy brother's pain 
+And lead the exile home again.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -727,6 +1132,17 @@ who wishes to bring back Rama from his terribleplight.
 
 “Eternal indeed shall be your fame, coursing through the worlds, since you wish to bring Rāma back from his distress (_śāśvatī khalu te kīrtir lokān anucariṣyati yas tvaṃ kṛcchra-gataṃ rāmaṃ pratyānayitum icchasi_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चरिष्यति प्रचरिष्यति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शाश्वतीति । यस्त्वं कृछ्रगतं वनवासजनितक्लेशवन्तं रामं प्रत्यानयितुं  
+प्रत्यानेतुमिच्छसि तस्य ते शाश्वती कीर्तिः लोकाननुचरिष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -736,6 +1152,18 @@ who wishes to bring back Rama from his terribleplight.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As Guha thus, and Bharat, each 
+To other spoke in friendly speech,
+
+The Day God sank with glory dead, 
+And night o'er all the sky was spread.
+
+Soon as King Guha's thoughtful care 
+Had quartered all the armv there,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -778,6 +1206,26 @@ While Guha was talking thus to Bharata, the sun diffused lesslight and the night
 
 While Guha was conversing thus with Bharata, the sun grew dim in luster and night drew on (_evaṃ sambhāṣamāṇasya guhasya bharataṃ tadā babhau naṣṭa-prabhaḥ sūryo rajanī cābhyavartata_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नष्टप्रभो मन्दीभूतरश्मिः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । भरतमेवं सम्भाषमाणस्य गुहस्य संबन्धी सूर्यः नष्टप्रभः सन् बभौ ।  
+अत एव रजनी रात्रिः अभ्यवर्तत । सूर्ये गुहसम्बन्धस्तु  
+तात्कालिकपरिदृश्यमानत्वरूपः । यदि तु "षष्ठी चानादरे" इति षष्ठी तदा नैवं  
+सम्बन्धकल्पना
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नष्यप्रभ इति। मन्दीभूतरश्मिरित्यर्थः। १४ ॥
+
+एवं भरतं सम्भाषमाणस्यप्रशंसतः गुहस्यगुहे प्रशंसतीति यावत्।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -787,6 +1235,12 @@ While Guha was conversing thus with Bharata, the sun grew dim in luster and nigh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Well honoured, Bharat laid his head 
+Beside S'atrughna on a bed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -833,6 +1287,33 @@ returned to his camp and took rest along withShatrughna.
 
 Having encamped that army, the glorious Bharata, gratified by Guha, retired to his couch together with Śatrughna (_sanniveśya sa tāṃ senāṃ guhena paritoṣitaḥ śatrughnena saha śrīmāñ śayanaṃ samupāgamat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+‘गुहेन परिरक्षितः’ इति पाठे परिहृतचोरबाध इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संनिवेश्येति । शयनं पुनरागमदिति अत्र पुनःशब्देन गुहागमनात् पूर्वं शान्तः  
+शयने स्थित इति गम्यते । समुपागमदिति वा पाठः । पुनः परितोषित इति वा  
+सम्बन्धः । वाक्यालङ्कारो वा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समिति । गुहेन परितोषितः भरतः तां सेनां संनिवेश्य संनिवेशयितुमाज्ञाप्य  
+शत्रुघ्नेन समं शयनमागमत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गुहेन परिरक्षितस्सन्परिद्रुताटविकचोरबाधस्सन् ॥ १५ ॥
+
+१परितोषितःच।
+
+अत्र पुनश्शब्देन, गुहागमनात् पूर्वं श्रान्तः शयने स्थित इति गम्यते। समुपागमदिति वा पाठः। पुनः परितोषितः (पा।) इति वा सम्बन्धःगो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -842,6 +1323,15 @@ Having encamped that army, the glorious Bharata, gratified by Guha, retired to h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But grief for Ráma yet oppressed 
+High-minded Bharat's faithful breast--
+
+Such torment little was deserved 
+By him who ne'er from duty swerved.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -884,6 +1374,37 @@ sorrow, indeed felt grief, born of anguish for Rama.
 
 Then a grief born of anxiety for Rāma came upon the high-souled Bharata, who had his eye fixed on righteousness and did not deserve such sorrow (_rāma-cintāmayaḥ śoko bharatasya mahātmanaḥ upasthito hy anarhasya dharma-prekṣasya tādṛśaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनर्हस्य दुःखानर्हस्य । धर्मप्रेक्ष्यस्य धर्मदृष्टेः ! तादृशो वाग्गोचरः । उपस्थितः प्राप्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामेति । अनर्हस्य गर्भैश्वर्येण शोकानर्हस्य । महात्मनः महाधीरस्यापि  
+धर्मप्रेक्षस्य शोकमूलपापशून्यस्य । तादृशः अवाङ्मनसगोचरः ।  
+भ्रातृभक्तस्येति भरतविशेषणं वा
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रामेति । अनर्हस्य शोकानर्हस्य । धर्मं प्रेक्षत इति धर्मप्रेक्षः तस्य, धर्मदृष्टेरित्यर्थः । तादृशः वाचामगोचरः शोक उपस्थितः प्राप्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामेति । धर्मप्रेक्षस्य धर्ममात्रदृष्टेः अत एव अनर्हस्य शोकायोग्यस्य  
+महात्मनो भरतस्य तादृशः अतिदुःसहः रामचिन्तामयः रामचिन्ताप्रचुरः शोकः  
+उपस्थितः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अनर्हस्येति। दुःखानर्हस्येत्यर्थः ॥ १६ ॥
+
+शयनं प्राप्तस्यापि निद्रा नाजगामेत्युच्यतेरामेत्यादिना।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -893,6 +1414,19 @@ Then a grief born of anxiety for Rāma came upon the high-souled Bharata, who ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The fever raged through every vein 
+And burnt him with its inward pain:
+
+So when in woods the flames leap free
+
+The fire within consumes the tree. From heat of burning anguish sprung
+
+The sweat upon his body hung, 
+As when the sun with fervid glow
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -936,6 +1470,37 @@ of anguish burn with in his heart.
 
 Burning with an inward blaze, that fire of grief tormented Rāghava, just as a fire hidden in the hollow torments a tree already scorched by a forest conflagration (_antar-dāhena dahanaḥ santāpayati rāghavam vana-dāhābhisantaptaṃ gūḍho &#x27;gnir iva pādapam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दहनः शोकाग्निः । राघवं भरतम् । वनदाहकोऽग्निर्वैनदाहाग्निर्मावाग्निस्तेन संतप्तं शुष्कम् । गूढोऽग्निः कोटरसंसक्तोऽग्निः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्तर्दाहेनेति । दहनः शोकाग्निः । अन्तर्दाहेन चिन्ताग्निना तप्तं राघवं  
+भरतं सन्तापयति सम्यक् ग्लापयति स्म । वनदाहाभिसन्तप्तं वनदाहेन  
+पर्यन्तवनाग्नेरूष्मणा सन्तप्तं शुष्कं पादपं गूढोग्निरिव कोटराग्निरिव  
+अन्तरारभ्य बहिरदहत् अन्तःस्थोप्यात्मा दह्यते, अदाह्यत्वं केवलाग्नेर्हि
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अन्तरिति । दहनः शोकाग्निः । राघवं भरतं वनदावाघ्निसन्तप्तं पर्यन्तवनदावोष्मणा शुष्कम् । गूढो ऽग्निः कोटरसक्तो ऽग्निः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अन्तरिति । दहनः शोकवह्निर्दाहेन शोकाग्निना सन्तप्तं राघवं भरतमन्तः  
+सन्तापयति, तत्र दृष्टान्तः वनदाहाग्निना वनदाहकवह्निना सन्तप्तं पादपं  
+वृक्षं गूढः कोटरादौ केनचित्प्रक्षिप्तः अग्निरिव, अत्र  
+वनदाहकाग्निस्थानापन्नो दशरथशोको बोध्यः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+दहनःशोकाग्निः। वनदाहकोऽग्निःवनदाहाग्निःदावाग्निरिति यावत्, तेन सन्तप्तंशुष्कमिति यावत्। गूढोऽग्निःकोटरान्तर्गतः ॥ १७ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -953,6 +1518,11 @@ Bathed in sweat born of the fire of grief like Himavān melting in the sun, and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On high Himalaya melts the snow.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -995,6 +1565,41 @@ by solar rays melts and flows from Himavat mountain.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 From all his limbs he shed sweat born of the fire of grief, just as Himavān, heated by the rays of the sun, sheds melting snow (_prasṛtaḥ sarva-gātrebhyaḥ svedaṃ śokāgni-sambhavam yathā sūryāṃśu-santapto himavān prasṛto himam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वेदं प्रस्रुतः । कर्तरि निष्ठा । गत्यर्थत्वात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रसृत इति । शोकाग्निसम्भवं स्वेदं प्रसृतः, भरत इति शेषः । स्वेदः  
+शोकाग्निसम्भव इति पाठस्तु न दृष्टान्तानुरूपः । स्वेदं प्रसृतः हिमं  
+प्रसृतः इत्यत्र गत्यर्थत्वात् कर्त्तरि क्तः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रसृत इति । शोकाग्निसम्भवं स्वेदं प्रसृतः, भरत इति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रस्रुत इति । सर्वगात्रेभ्यः शोकाग्निसम्भवं स्वेदं प्रस्रुतः  
+प्रस्रावयामास, भरत इति शेषः । कर्तरि निष्ठा । तत्र दृष्टान्तः  
+सूर्याग्निसन्तप्तो हिमं प्रस्रुतो हिमवान् यथा
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हिमं प्रसृत इति। कर्तरि निष्ठा, गत्यर्थत्वात् ॥ १८ ॥
+
+हिमं प्रसृतो हिमवान्ऽ इतिवत् स्वेदं प्रसृतः भरतःऽ इत्यन्वयः।
+
+१स्वेदःङ।
+
+२सम्भवःङ।
 </details>
 </details>
 
@@ -1061,6 +1666,64 @@ fatigue, countless wild beasts in the shape of swoons, herbs and bamboos inthe f
 
 **20:** and stupor for its countless wild beasts and burning torment for its herbs and bamboos—by that mighty mountain of sorrow Kaikeyī’s son was overwhelmed (_pramohānanta-sattvena santāpauṣadhi-veṇunā ākrānto duḥkha-śailena mahatā kaikayī-sutaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दुःखै पर्वतरूपकम् । रामविषयध्यानान्येव निर्दरशैला विदारणरहितशिलासमूहा यस्मिन् । निःशेप्रतो दीर्णशिला समूहा यस्मिन्निति वा । विनिःश्वसितमेव गैरिकादिधातुर्यस्मिन् । श्वाससंपर्केण भूषणानामन्यवर्णजननात् । दैन्यं करणानां स्वस्वविषयप्रवृत्तिवैमुख्यं स एव पादपसङ्घो यस्मिन् । शोकजा आयासाश्चित्तश्रान्तयस्ता एवाध्यधिरूढानि शृङ्गाणि तद्वता ।
+
+प्रमोहा एवानन्तसत्त्वानि वन्यप्राणिनो यस्मिंस्तेन । संतापोऽन्तर्बहिःकरणसंताप एव ओषधयो वेणवश्च यस्मिन् । मजता मग्नं कुर्वता सकरणग्राममात्मानमधो नयता । एवंभूतेन दुःखरूपशैलेनाक्रान्तः । अभूदिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भरतस्य दुःखं शैलत्वेन रूपयति--ध्यानेत्यादिना । ध्याननिर्दरशैलेन दरो  
+गर्त्तः तस्मान्निर्गतं निर्दरं शिलानां समूहः शैलं रामविषयध्यानमेव  
+निर्दरशैलं यस्मिन् तेन । ध्यानस्य निरन्तरत्वेन  
+दरीविदीर्णशिलापङ्क्तिसाम्यम् । विविधं निश्वसितं विनिश्वसितं तदेव  
+धातुर्यस्मिन् । विविधत्वसाम्यात् । दैन्यं करणानां  
+स्वस्वविषयप्रवृत्तिवैमुख्यं तस्य पादपसाम्यमबोधरूपतया ।  
+शोकायासाधिश्रृङ्गिणा शोकादय एव श्रृङ्गिणः कृष्णसारादयो यस्मिन् तेन ।  
+यद्वा शोकायासाधिभिः श्रृङ्गिणा श्रृङ्गवता दृढत्वसाम्यात् ।  
+प्रमोहानन्तसत्त्वेन प्रमोहा एव अनन्तानि सत्त्वानि जन्तवो यस्मिन् तेन ।  
+"द्रव्यासुव्यवसायेषु सत्त्वमस्त्री तु जन्तुषु" इत्यमरः ।  
+प्राणभयशङ्काकरत्वात् । सन्तापौषधिवेणुना सन्तापा एव ओषधयो वेणवश्च यस्मिन्  
+तेन । ओषधिवेणुसाम्यं दुष्प्रवेशत्वात् । आक्रान्तः अभूदिति शेषः । महता  
+अतिगुरुणा । मज्जतेति पाठे--मज्जता अवयवेषु प्रविशता
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ध्याननिर्दरेत्यादिश्लोकद्वयमेकं वाक्यम् । ध्याननिर्दरशैलेन दरो विदारणं तस्मान्निर्गतं निर्दरं शिलानां समूहः शैलः, विदारणरहितस्थूलपाषाण इत्यर्थः । ध्यानमेव निर्दरशैलं यस्मिन् तेन । शोकायासाधिश्रृङ्गिणा शोकश्च आयासश्च आधिश्च ता एव श्रृङ्गाणि यस्मिन् तेन । प्रमोहानन्तसत्त्वेन प्रमोह एवानन्तसत्त्वानि जन्तवो यस्मिन् । सन्तापौषधिवेणुना सन्ताप एवौषधयश्च वेणवो यस्मिन् । मज्जता अवयवेषु प्रविशता दुःखशैलेन दुःखरूपपर्वतेन आक्रान्तः, अभूदिति शेषः । महतेति वा पाठः ॥ २।८५।१९,२० ॥
+
+विनिःश्वसन्निति । यूधहतः हतयूधः । यूथगत इति पाठेयूथान्निर्गत इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वियोगदुःखस्य पर्वतरूपकत्वं वर्णयन्नाह-- ध्यानेति द्वाभ्याम् ।  
+ध्यानमुत्कण्ठापूर्वकरामस्मरणमेव निर्दरशैलः निच्छिद्रप्रस्तरो यस्मिँस्तेन  
+विनिःश्वसितमुच्छ्वास एव धातुर्गैरिकादिर्यस्मिँस्तेन, दैन्यं दीनता एव  
+पादपसङ्घः वृक्षसमूहो यस्मिँस्तेन, शोकायासः शोकजनितखेद एव अधि अधिरूढं  
+श्रृङ्गं तद्वता, प्रमोहा एव अनन्तसत्त्वानि व्याघ्रादयो यस्मिन् तेन,  
+सन्तापा एव ओषधिवेणवो यस्मिन् तेन, महता अतिप्रवृद्धेन दुःखशैलेन  
+दुःखपर्वतेन आक्रान्तः कैकेयीसुतः अभवदिति शेषः । "मज्जता" इति भट्टपाठः ।  
+मग्नं कुर्वतेति तद्व्याख्या । श्लोकद्वयमेकान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रमोहानन्तसत्त्वेन सन्तापौषधिवेणुना।
+
+आक्रान्तो दुःखशैलेन १मज्जता कैकयीसुतः ॥ २० ॥
+
+ध्यानेत्यादिना दुःखस्य पर्वतसमाधिः। रामविषयकध्यानान्येव निर्दरशैलाःविदीर्णशिलासमूहाः यस्मिन् स तथा। धातुः गैरिकादिः। दैन्यंदीनता, करणानां स्वस्वविषयप्रवृत्तिवैमुख्यरूपा, सा एव पादपसङ्घः यस्मिन्। शोकजः यः आयासःचित्तश्रान्तिः सैवाधिरूपाणि शृङ्गाणि यस्य स तथा। सत्त्वंआटविकप्राणिजातम्। सन्तापाःअन्तर्बहिःकरणपरितापा एव ओषधयः वेणवश्च यस्मिन्। मज्जताअन्तर्भावितणिः, मग्नं कुर्वता, सकरणग्राममात्मानमधो नयता। एवंरूपेण दुःखशैलेनाक्रान्तोऽभूत् ॥ १९२० ॥
+
+ध्याननिर्दरशैलेन। दरःगर्गः, तस्मान्निर्गतंनिर्दरं शिलानां समूहः शैलम् रामविषयध्यानमेव निर्दरशैलं यस्मिन्, तेन। ध्यानस्य निरन्तरत्वेन दरीविदीर्णशिलापङ्क्तिसाम्यम्। विविधं निश्वसितंविनिश्वसितं, तदेव धातुः यस्मिन् विविधत्साम्यात्। दैन्यंकरणानां स्वस्वविषयप्रवृत्तिवैमुख्यं, तस्य पादपसाम्यं अबोधरूपतया। शोकायासाधिशृङ्गिणाशोकादय एव शृङ्गिणःकृष्णसारादयः यस्मिन् तेन। यद्वा शोकायासाधिभिः शृङ्गिणा-- श्रृङ्गवता दृढत्व(दुरारोहत्व)साम्यात्। प्रमोहानन्तसत्त्वेनप्रमोहा एव अनन्तानि सत्त्वानि जन्तवः यस्मिन्, तेन द्रव्यासुव्यवसायेषु सत्त्वमस्त्री तु जन्तुषुऽ इत्यमरः प्राणभयशङ्काकरत्वात्। सन्तापौषधिवेणुनासन्तापा एव ओषधयो वेणवश्च यस्मिन्, तेन ओषधिवेणुसाम्यं दुष्प्रवेशत्वात्। आक्रान्तः, अभूदिति शेषः। महताअतिगुरुणा। मज्जताऽ इति पाठेअवयवेषु प्रविशतागो।
+
+१महताङ।
+
+॥ २।८५।१९,२० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1072,6 +1735,19 @@ fatigue, countless wild beasts in the shape of swoons, herbs and bamboos inthe f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As, banished from the herd, a bull
+
+Wanders alone and sorrowful. Thus sighing and distressed,
+
+In misery and bitter grief, 
+With fevered heart that mocked relief,
+
+Distracted in his mind, the chief 
+Still mourned and found no rest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1126,6 +1802,40 @@ in his breast and likea bull strayed from its herd, found no peace.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Sighing heavily and exceedingly dejected, his senses bewildered and fallen into supreme calamity, that bull among men, afflicted by the fever of his heart, found no peace, like a bull separated from its herd (_viniḥśvasan vai bhṛśa-durmanās tataḥ pramūḍha-saṃjñaḥ paramāpadaṃ gataḥ śamaṃ na lebhe hṛdaya-jvarārdito nararṣabho yūtha-hato yatharṣabhaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रकर्षेण मूढा संज्ञा चेतना यस्य । यूथहतो यूथभ्रष्टः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विनिःश्वसन्निति । विनिःश्वसन् चिन्तातिरेकेण श्वासं कुर्वन् । भृशदुर्मनाः  
+अत्यन्तकलुषहृदयः । प्रमूढा तष्टा संज्ञा यस्य सः प्रमूढसंज्ञः । अत एव  
+परमापदं मरणायार्थसम्पत्तिरूपां मूर्च्छां गतः । शमं ज्वरशान्तिम् ।  
+अयूथगतः यूथाद्भ्रष्ट इत्यर्थः । यूथहत इति पाठे--हतयूथ इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विनिःश्वसन्निति । ततः तस्माद्दुःखपर्वताद्धेतोः भृशदुर्मनाः अत एव  
+प्रमूढसञ्ज्ञः प्रमूढा विवेकरहिता सञ्ज्ञा बुद्धिर्यस्य सः अत एव  
+परमापदमत्यापत्तिं गतः प्राप्तः अत एव हृदयज्वरेण आर्तः पीडितः नरर्षभो  
+भरतः विनिःश्वसन्सन् शमं शान्तिं न लेभे, तत्र दृष्टान्तः यूथहतः यूथच्युतः  
+ऋषभो वृषभ इव "यूथगतः" इति भूषणपाठः । यूथगतः यूथाद्गतः यूथाद्भ्रष्ट  
+इत्यर्थः, इति तद्व्याख्या
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रकर्षेण मूढा संज्ञाचेतना यस्य स तथा प्रमूढसंज्ञः। यूथहतःयूथविभ्रष्टः ॥ २१ ॥
+
+१भृशदुःखितःङ।
+
+अयूथगतः(पा।)यूथात् भ्रष्ट इत्यर्थः। यूथहत इति पाठेहतयूथ इत्यर्थःगो।
+
+२ऽयूथगतोङ।
 </details>
 </details>
 
@@ -1196,6 +1906,57 @@ reassured Bharata again as regards his elderbrother.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Accompanied by his people and self-composed, the high-souled Bharata had met with Guha; deeply dejected himself, Guha then once more consoled that grieving Bharata concerning his elder brother (_guhena sārdhaṃ bharataḥ samāgato mahānubhāvaḥ sa-janaḥ samāhitaḥ su-durmanās taṃ bharataṃ tadā punar guhaḥ samāśvāsayad agrajaṃ prati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समाहित एकाग्रचित्तः । सजनः सपरिवारः । गुहेन सार्धं समागतो मिलितो भरतोऽग्रजं प्रति सुदुर्मना बभूव । तादृशं तं भरतं गुहः पुनराश्वासयत् ।
+
+र्शिताः ।  
+९ ॥ तदेवाह—तमिति । मे मयि । ‘न ते कार्या’ इति पाठान्तरम् ।  
+इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽयोध्याकाण्डे पञ्चाशीतितमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गुहेन सार्द्धं भरतः समागतो महानुभावः सजनः समाहितः ।
+
+अथ गुहः समागत इत्याह--गुहेनेति । सजनः सपरिवारः । समाहितः एकाग्रचित्तः ।  
+भरतः गुहेन सार्द्धं सह समागतः सङ्गतः । अथ गुहः सुदुर्मनाः  
+भरतक्लेशदर्शनेन भरतादपि भृशं दुर्मनाः सन् । भरतम् अग्रजं प्रति अग्रजं  
+लक्षीकृत्य समाश्वासयत्
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये० श्रीमदयोध्याकाण्डे पञ्चाशीतितमः सर्गः  
+॥ ८५ ॥
+
+इति श्रीगो० श्रीरामायणभूषणे पीता० अयोध्याकाण्डव्याख्याने पञ्चाशीतितमः  
+सर्गः ॥ ८५ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गुहेनेति । समाहितः एकाग्निचित्तः । सजनः सपरिचारः । अग्रजं प्रति समागतो भरतः गुहेन सार्धं सुदुर्मनाः सुदुःखितः, अभूदिति शेषः । तं भरतम् । गुहः पुनः गुहस्तु तदा सामश्वासयदिति सम्बन्धः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां अयोध्याकाण्डव्याख्यायां पञ्चाशीतितमः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गुहेनेति । गुहेन सार्धं समागतः आलिङ्गितो यो भरतः अग्रजं प्रति दुर्मनाः  
+तं भरतं सजनः स्वजनसहितः समाहितः एकाग्रचित्तः गुहः शनैः पुनः समाश्वासयत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये अयोध्याकाण्डे पञ्चाशीतितमः सर्गः
+
+अग्रजं प्रति सुदुर्मना बभूव। तादृशं तं गुहः पुनराश्वासयदिति योजना। रात्रि(२२)मानः सर्गः ॥ २२ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायां अयोध्याकाण्डे पञ्चाशीतितमः सर्गः
+
+अथ गुहः समागत इत्याहगुहेनेति। सजनःसपरिवारः समाहितःएकाग्रचित्तः भरतः गुहेन सार्धंसह समागतःसङ्गतः। अथ गुहः सुदुर्मनाःभरतक्लेशदर्शनेन भरतादपि भृशं दुर्मनाः सन् भरतं अग्रजं प्रतिअग्रजं लक्षीकृत्य समाश्वासयत्गो। अग्रजं प्रति समागतः भरतः गुहेन सार्धं सुदुर्मनाःसुदुःखितः, अभूदिति शेषः। तं भरतं गुहःपुनः गुहस्तु समाश्वासयदिति सम्बन्धःती। अथवायत्तदोर्नित्यसम्बन्धात्, अग्रजं प्रति सुदुर्मनाः यः भरतःइतिपर्यन्तं वृत्तानुवादः तदा पुनः तं गुहः समाश्वासयदितिउत्तरसर्गसङ्ग्रहः। रामे निरतिशयप्रेमवतः तदीयकथाश्रवणं परमाश्वास एव। अथवा पूर्वसर्गादारभ्य पञ्चानां सर्गाणां सङ्ग्रहरूपोऽयं निष्कृष्टः श्लोकः। अत एव ८९सर्गारम्भे व्युष्य रात्रिंऽ इत्युपक्रमः। भरते गुहस्य प्रत्ययात्, गुहः रामविषयककथां सर्वां कथयामास। तेन च भरतः सुदुर्मना बभूव। तं गुहः समाश्वास्य स्वगृहं गतः। पुनः प्रातरागतवान् गुह इति प्रतीयते। ८९ सर्गस्य ४ श्लोकोऽत्रावधेयः।
+
+१शनैःङ।
 </details>
 </details>
 

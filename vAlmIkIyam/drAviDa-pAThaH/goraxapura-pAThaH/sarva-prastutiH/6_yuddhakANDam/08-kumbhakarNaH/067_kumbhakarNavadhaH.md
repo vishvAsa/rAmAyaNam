@@ -133,6 +133,11 @@ Hearing the words of Aṅgada then, those gigantic [monkeys] turned back; adopti
 
 Their valor roused (_samudīrita-vīryāḥ_) and their prowess instilled, they were rallied by the mighty Aṅgada with his words.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समुदीरितवीर्याः समुदीरितविक्रमाः कथितात्मीयपूर्वपराक्रमाः । समारोपितविक्रमा इति गृहीतविक्रमाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -142,6 +147,15 @@ Their valor roused (_samudīrita-vīryāḥ_) and their prowess instilled, they 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus from their flight the Vánars turned, 
+And every heart for battle burned,
+
+Determined on the spot to die 
+Or gain a warrior's meed on high.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -164,6 +178,11 @@ Their valor roused (_samudīrita-vīryāḥ_) and their prowess instilled, they 
 
 Advancing and filled with ardor, resolved upon dying [if need be], the monkeys cast aside their lives (_tyaktajīvitāḥ_) and waged a most tumultuous battle.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ते निवृत्ता इत्यादि, वानरास्त्यक्तजीविता इत्यन्तमेकं वाक्यम् ॥ नैष्ठिकीं निष्ठा नाशः तत्संबन्धिनीं । मरणव्यवसायिनीमित्यर्थः । समुदीरितवीर्याः कथितात्मपराक्रमाः । समारोपितविक्रमाः समवलम्बितपराक्रमाः । मरणनिश्चयहेतुमाह-यक्तजीविता इति । जीवनाशारहिता इत्यर्थः ॥ १-४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -173,6 +192,15 @@ Advancing and filled with ardor, resolved upon dying [if need be], the monkeys c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Again the Vánars stooped to seize 
+Their weapons, rocks and fallen trees;
+
+Again the deadly fight began, 
+And fiercely at the giant ran.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -220,6 +248,12 @@ Then the gigantic monkeys swiftly hoisted trees and immense mountain ridges (_s�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Unmoved the monster kept his place: 
+He raised on high his awful mace,
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुम्भकर्णः सुसङ्क्रुद्धो गदामुद्यम्य वीर्यवान् ।  
@@ -266,6 +300,11 @@ frightening his enemies, diffused them on all sides.
 
 Deeply enraged, the valiant and colossal Kumbhakarṇa raised his mace (_gadām_) and, overwhelming them, hurled his foes in all directions.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्याक्षिपत् अपातयत् ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -275,6 +314,15 @@ Deeply enraged, the valiant and colossal Kumbhakarṇa raised his mace (_gadām_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whirled the huge weapon round his head 
+And laid the foremost Vánars'dead.
+
+Eight thousand fell bedewed with gore, 
+Then sank and died seven hundred more.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -312,6 +360,11 @@ scattered on the ground.
 
 Struck down by Kumbhakarṇa, seven hundred and eight thousand monkeys lay scattered (_prakīrṇāḥ_) upon the ground.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रकीर्णाः शिथिलावयवाः । पोथिताः हिंसिताः । कुम्भकर्णस्यैकेन व्यापारेण शतादिसंघरूपेण पतिता इत्यर्थः ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -330,6 +383,15 @@ As Kumbhakarṇa devours monkeys by the score like Garuḍa eating serpents, Dvi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then thirty, twenty, ten, or eight 
+At each fierce onset met their fate,
+
+And fast the fallen were devoured 
+Like snakes by Garud's beak o'erpowered.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -383,6 +445,11 @@ bird devouring the serpents in lots, ran about the battle-field.
 
 Clasping sixteen, eight, ten, twenty, or thirty [monkeys] at a time with both arms, he raced about devouring (_khādan_) them—consuming them in fierce rage as Garuḍa [devours] serpents (_pannagān_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परिक्षिप्य परिगृह्य खादन् भक्षयन् । पन्नगान् भक्षयन्निवेति गरुडविशेषणम् ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -414,6 +481,11 @@ Clasping sixteen, eight, ten, twenty, or thirty [monkeys] at a time with both ar
 
 Recovering their breath with difficulty (_kṛcchreṇa_) and rallying from every side, the monkeys stood at the forefront of the battle (_saṃgrāmamūrdhani_) with trees and boulders in hand.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हरयः बलवन्त इति शेषः । संगम्य संभूय ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -423,6 +495,14 @@ Recovering their breath with difficulty (_kṛcchreṇa_) and rallying from ever
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Dwivid from the Vánar van. Armed with an uptorn mountain, ran,
+
+Like a huge cloud when fierce winds blow, 
+And charged amain the mountain foe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -460,6 +540,16 @@ the monkeys, ran towards Kumbhakarna, who resembled a mountain-peak.
 
 Then Dvivida, foremost of leapers (_plavagarṣabhaḥ_), tore up a mountain peak and charged at him who resembled a mountain summit, looking like a low-hanging raincloud (_vilamba iva toyadaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विशेषेण लम्बते इति विलम्बः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विशेषेण लम्बत इति विलम्बः । पचाद्यच् । गिरिशृङ्गाभं गिरिशृङ्गवदुन्नतम् ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -469,6 +559,12 @@ Then Dvivida, foremost of leapers (_plavagarṣabhaḥ_), tore up a mountain pea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With wondrous force the hill he threw: 
+O'er Kumbhakarna's head it flew,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -513,6 +609,33 @@ reaching the colossal bodied Kumbhakarna, it however fell on his army.
 
 Plucking it up, the monkey hurled it at Kumbhakarṇa; failing to reach that colossal demon (_mahākāyam_), it crashed then into his army.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तमप्राप्य तं कुम्भकर्णम् । तस्य
+
+हवे निहत्वा निहत्य कीर्तिं वा प्राप्नुयामः । उक्तमर्थं दाढर्याय पुनराह-निहता इति । निहताश्चेद्वीरलोकस्य वीरैः सूर्यद्वारा प्राप्यस्य ब्रह्मलोकस्य वसु धनं हिरण्यगर्भभूमानन्दं भोक्ष्यामोऽनुभविष्यामः । ऽजीवितं वीरलोकस्य मोक्ष्यामःऽ इति पाठोऽपाङ्गः, नापि तत्रार्थसामञ्जस्यम् । तत्र हि ब्रह्मलोकस्य वसु मूल्यभूतं जीवितं मोक्ष्याम इत्यर्थं तीर्थ आह ।  
+२९ ॥ ननु कथमपि जयप्रत्याशाभावेन स्थित्या न प्रयोजनमत आहन कुम्भकर्ण इति ।  
+२६ ॥ उद्दिष्टा महावीरैषु गणिता बहवो वयमेकेन भग्नाः पलायनेन यदि प्राणान्रक्षामहे तदा यशो नाशं गमिष्यति । यद्वोद्दिष्टा एते पलायिता इति जनैर्निद्दिष्टा इत्यर्थः ।  
+३० ॥ अनुमानैर्नागपाशमुक्तिसप्ततालभेदरूपैर्जयस्यानुमापकैः ।  
+३१ ॥ आज्ञाप्रतीक्षा युद्धानुज्ञाप्रतीक्षाः ।  
+३२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे षट्षष्टितमः सर्गः ।  
+६६ ॥ अत्र सर्गावच्छेदोऽसांप्रदायिकः । एकप्रकरणत्वाद्वृत्तभेदाभावाच्चेति कतकः ॥ उक्तार्थानुवादः-ते निवृत्ता इति । नैष्ठिकीं स्थिराम् । निष्ठानाशस्तत्संबन्धिनीं मरणपर्यवसायिनीमित्यर्थ इति तीर्थः ।  
+तानि प्रसिद्धानि च रक्षांस्युद्दिश्यान्यदेकं गिरेः शिरः शृङ्गं चिक्षेप ।
+
+कुम्भकर्णस्य सैन्ये ।  
+१२ ॥ रथिनो राक्षसाः शरैर्वानरेन्द्राणां शिरांसि जह्रुः ।  
+१६ ॥ हरीणामनीकं कर्म । तस्य कुम्भकर्णस्य पुरस्तात् ।  
+१७ ॥ तेन हनुमन्मुक्तगिरिशृङ्गेण संचिक्षुभे ।  
+१९ ॥ ननाद भीमम् । शूलाभिघातजरुजेति शेषः । युगान्ते मेघस्तनितस्य यः स्वनस्तदुपमम् ।  
+२५ ॥ स्पर्शानिव मालादिस्पर्शानिव वेद्यानो जानन् ।  
+२६ ॥ प्रमुखेति । प्रकर्षेण मुखे आगतं शोणितं यस्य सः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तं कुम्भकर्णं । समुत्पत्य समीपमागत्य । कुम्भकर्णस्य कुम्भकर्णाय ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -522,6 +645,12 @@ Plucking it up, the monkey hurled it at Kumbhakarṇa; failing to reach that col
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And falling on his host afar 
+Crushed many a giant, steed, and car.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -549,6 +678,11 @@ Plucking it up, the monkey hurled it at Kumbhakarṇa; failing to reach that col
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 It crushed horses, elephants, and chariots—along with the finest elephants and those other rākṣasas; and thus he [hurled] another mountain peak (_gireḥ śiraḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ममर्देत्यादि त्रिपादश्लोकः ॥ तानि प्रसिद्धानि । रक्षांसि ममर्देति पूर्वेणान्वयः । पुनश्चेति पादश्लोकः । अन्यत् गिरेःशृङ्गं चिक्षेपेति योज्यम् ॥ ११ ॥
 </details>
 </details>
 
@@ -602,6 +736,11 @@ horses and charioteers killed, became dampened with blood.
 
 Struck by the momentum of those crags (_śailavegābhihatam_), with its horses and charioteers slain, the vast battlefield of the rākṣasas became drenched in blood (_rudhiraklinnam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तच्छेलशृङ्गाभिहतं अनन्तरप्रयुक्तशैलशृङ्गाभिहतसैन्यं । आयोधनं युद्धम् ॥ १२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -640,6 +779,11 @@ After Kumbhakarṇa shatters the boulders and trees rained down from the sky by 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With arrows resembling Time the Destroyer (_kālāntakopamaiḥ_), the chariot-warriors suddenly severed the heads of the roaring monkey-chiefs, raising a dreadful din (_bhīmaniḥsvanāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कालान्तकः प्रलयकालरुद्रः ॥ १३ ॥
 </details>
 </details>
 
@@ -687,6 +831,11 @@ Camels and demons.
 
 And the great-souled monkeys, uprooting giant trees (_mahādrumān_), crushed chariots, horses, elephants, camels, and rākṣasas.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभ्यसूदयन् अघ्नन् ॥ १४-१६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -696,6 +845,27 @@ And the great-souled monkeys, uprooting giant trees (_mahādrumān_), crushed ch
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Rocks, trees, by fierce Hanúmán sped, 
+Rained fast on Kumbhakrna's head.
+
+Whose spear each deadlier missile stopped, 
+And harmless on the plain it dropped.
+
+Then with his furious eyes aglow 
+The giant rushed upon the foe,
+
+Where, with a woody hill upheaved, 
+Hanúmán's might his charge received.
+
+Through his vast frame the giant felt 
+The angry blow Hanúmán dealt.
+
+He reeled a moment, sure distressed, 
+Then smote the Vánar on the breast,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -748,6 +918,15 @@ Stationed in the sky (_ambaram āsthitaḥ_), Hanūmān rained down mountain pea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As when the War-God's furious stroke 
+Through Krauncha's hill a passage broke.
+
+Fierce was the blow, and deep and wide 
+The rent: with crimson torrents dyed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -852,6 +1031,11 @@ Kumbhakarna.
 
 Grasping his whetted lance, he then charged into that fierce army of monkeys; seizing a mountain crest (_mahīdharāgram_), Hanūmān stood directly in front of him as he rushed forward.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दुद्राव द्रावयामास ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -912,6 +1096,11 @@ was stumbled with a sprinkling of blood and with his limbs succulent with flesh.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Enraged, he struck Kumbhakarṇa—whose dreadful body matched the loftiest mountain—with great force; overwhelmed by that [blow], the demon reeled (_saṃcukṣubhe_), his limbs slick with fat and drenched in blood (_rudhirāvasiktaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मेदार्द्रेत्यत्र संघिरार्षः ॥ १८ ॥
 </details>
 </details>
 
@@ -982,6 +1171,11 @@ mountain with his powerful javelin.
 
 Whirling (_āvidhya_) his lightning-bright lance—like a mountain with a blazing fiery peak—he struck Māruti across the chest (_bāhvantare_), as Guha [struck] Mount Krauñca with his fierce spear (_ugraśaktyā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आविध्य भ्रामयित्वा । गुहः स्कन्दः ॥ १९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -993,6 +1187,12 @@ Whirling (_āvidhya_) his lightning-bright lance—like a mountain with a blazin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Hanúmán, maddened by the pain, 
+Roared like a cloud that brings the rain,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1035,6 +1235,11 @@ clouds at the time of dissolution of the world.
 
 His broad chest cloven by the lance (_śūlanirbhinnamahābhujāntaraḥ_), Hanūmān reeled and, vomiting blood from his mouth, let out a dreadful roar in the great battle like the thunderous rumble of doomsday clouds (_yugāntameghastanitasvanopamam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रविह्वलः प्रमुह्यन् । युगान्तेति । युगान्तमेघस्य स्तनितरूपो यः स्वनः तत्तुल्यमिति क्रियाविशेषणम् ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1046,6 +1251,12 @@ His broad chest cloven by the lance (_śūlanirbhinnamahābhujāntaraḥ_), Han�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And from each Rákshas throat rang out 
+Loud clamour and exultant shout.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1088,6 +1299,11 @@ battle-field.
 
 Seeing him distressed (_vyathitam_), the rākṣasa hosts suddenly roared in jubilation, while the terrified monkeys, stricken with fear, fled in battle from Kumbhakarṇa.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुम्भकर्णात् भयार्ता इत्यन्वयः । संयति युद्धे ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1097,6 +1313,12 @@ Seeing him distressed (_vyathitam_), the rākṣasa hosts suddenly roared in jub
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Nila hurled with mustered might 
+The fragment of a mountain height;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1134,6 +1356,11 @@ mountain-top on the intellectual Kumbhakarna.
 
 Then the mighty Nīla, rallying (_paryavasthāpayan_) the army, hurled a mountain peak at the sagacious Kumbhakarṇa.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पर्यवस्थापयन्बलमिति । पलायमानान् सन्निवर्तयन्नित्यर्थः ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1144,6 +1371,15 @@ Then the mighty Nīla, rallying (_paryavasthāpayan_) the army, hurled a mountai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Nor would the rock the foe have missed, 
+But Kumbhakarna raised his fist
+
+And smote so fiercely that the mass 
+Fell crushed to powder on the grass.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1196,6 +1432,11 @@ with sparks of fire and blaze.
 
 Seeing it hurtling toward him, he struck it with his fist (_muṣṭinā_); shattered by the blow of his fist, that mountain peak broke apart and fell to the ground shooting sparks and flames (_savisphuliṅgaṃ sajvālam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यशीर्यत शीर्णमभूत् ॥ २३–२५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1205,6 +1446,12 @@ Seeing it hurtling toward him, he struck it with his fist (_muṣṭinā_); shat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Five chieftains of the Vánar race 
+Charged Kumbhakarna face to face,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1260,6 +1507,12 @@ Shrugging off the blows of the five monkey commanders as mere caresses, Kumbhaka
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And his huge frame they wildly beat 
+With rocks and trees and hands and feet.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शैलैर्वृक्षैस्तलैः पादैर्मुष्टिभिश्च महाबलाः ।  
@@ -1303,6 +1556,11 @@ crags, trees, palms of their hands, feet and fists in battle.
 
 With boulders, trees, open palms (_talaiḥ_), feet, and fists, those mighty [monkey chiefs] struck the colossal Kumbhakarṇa from all sides in battle.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पादैः प्रहारोद्यतैः । सर्वत्रोपलक्षणे तृतीया ॥ २६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1312,6 +1570,12 @@ With boulders, trees, open palms (_talaiḥ_), feet, and fists, those mighty [mo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Round Rishabh first the giant wound 
+His arms and hurled him to the ground,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1349,6 +1613,11 @@ perturbed. He enfolded the greatly agitated Rishabha in his arms.
 
 Feeling (_vedayānaḥ_) those blows as mere touches (_sparśān iva_), he did not flinch; instead, he crushed the swift Ṛṣabha in the embrace of his arms (_bāhubhyāṃ pariṣasvaje_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्पर्शानिव सुखस्पर्शनिव । सुखमर्दनमिव जानन्नित्यर्थः ॥ २७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1358,6 +1627,12 @@ Feeling (_vedayānaḥ_) those blows as mere touches (_sparśān iva_), he did n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where speechless, senseless, wounded sore, 
+He lay his face besmeared with gore.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1395,6 +1670,11 @@ fell down with blood coming out of his mouth.
 
 Squeezed by Kumbhakarṇa&#x27;s arms, the formidable Ṛṣabha, bull among monkeys (_vānararṣabhaḥ_), collapsed with blood gushing from his mouth (_pramukhāgataśoṇitaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रेति छेदः । मुखात् वान्तशोणितः प्रणिपपातेत्यन्वयः। व्यवहिताश्च इत्युपसर्गस्य व्यवहितप्रयोगः । वान्तशोणितः उद्गीर्णरक्तः ॥ २८-३१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1405,6 +1685,15 @@ Squeezed by Kumbhakarṇa&#x27;s arms, the formidable Ṛṣabha, bull among mon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Níla with his fist he slew, 
+And S'arabh with his knee o'erthrew,
+
+Nor could Gaváksha's strength withstand 
+The force of his terrific hand.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1548,6 +1837,12 @@ Swarming over the mountain-like Kumbhakarṇa like trees upon a peak, thousands 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+At Gandhamádan's eager call 
+Rushed thousands to avenge their fall,
+</details>
+
 <details><summary>मूलम्</summary>
 
 तं शैलमिव शैलाभाः सर्वे तु प्लवगर्षभाः ।  
@@ -1589,6 +1884,11 @@ thousands of monkeys ran towards Kumbhakarna.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Leaping up and climbing upon him as upon a mountain, all those mighty bulls among monkeys—themselves resembling mountains (_śailābhāḥ_)—bit him fiercely (_dadaṃśuḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समारुह्य समुत्पत्य । समुत्पत्य समारुह्येति क्रमः ॥ ३२-३३ ॥
 </details>
 </details>
 
@@ -1649,6 +1949,18 @@ With their claws, teeth, fists, and arms, those foremost of monkeys battered the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Nor ceased those Vánars to assail 
+With knee and fist and tooth and nail.
+
+Around his foes the giant threw 
+His mighty arms, and nearer drew
+
+The captives subject to his will: 
+Then snatched them up and ate his fill.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स वानरसहस्रैस्तु विचितः पर्वतोपमः ।  
@@ -1691,6 +2003,11 @@ teeth, fists and arms.
 
 Covered (_vicitaḥ_) by thousands of monkeys, that mountain-like tiger among rākṣasas shone like a mountain [covered] with its own trees (_ātmaruhair iva_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आचितः व्याप्तः । आत्मरुहैः वृक्षैः ॥ ३४–३६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1700,6 +2017,12 @@ Covered (_vicitaḥ_) by thousands of monkeys, that mountain-like tiger among r�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There was no respite then, no pause: 
+Fast gaped and closed his hell-like jaws:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1753,6 +2076,12 @@ Seizing all those monkeys with both arms, that mighty demon devoured them in fie
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Yet, prisoned in that gloomy cave, 
+Some Vánars still their lives could save:
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रक्षिप्ताः कुम्भकर्णेन वक्त्रे पातालसन्निभे ।  
@@ -1799,6 +2128,12 @@ Thrown by Kumbhakarṇa into his cavernous mouth that resembled the netherworld 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Some through his nostrils found a way, 
+Some through his ears resought the day.
+</details>
+
 <details><summary>मूलम्</summary>
 
 भक्षयन् भृशसङ्क्रुद्धो हरीन् पर्वतसन्निभः ।  
@@ -1840,6 +2175,11 @@ monkeys again came out from his nostrils and ears.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Devouring the monkeys in fierce rage, the mountain-like foremost of rākṣasas furiously crushed all the monkeys.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भक्षयन् बभञ्ज । भक्षणार्थं बभञ्जेत्यर्थः ॥ ३७ ॥
 </details>
 </details>
 
@@ -1897,6 +2237,11 @@ enraged and mutilated the monkeys angrily, before devouring them.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Making the earth mire-wet with flesh and blood (_māṃsaśoṇitasaṃkledām_), that rākṣasa raged through the monkey ranks like the doomsday fire (_kālāgnir iva_) waxing in fury (_mūrcchitaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मांसशोणितसंक्लेदां मांसशोणितसंसिक्तामित्यर्थः ॥ ३८-३९ ॥
 </details>
 </details>
 
@@ -1959,6 +2304,18 @@ Like Śakra thunderbolt in hand, or like the Ender (_antakaḥ_) noose in hand (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Like Indra with his thunder, like [^gr6_6_67_p2_n1] [^gr6_6_67_p2_n2]
+
+[^gr6_6_67_p2_n1]: Karttikeya the God of War, and the hero and incarnation Paras'urama are said to have cut a passage through the mountain Krauncha, a part of the Himálayan range, in the same way as the immense gorge that splits the Pyrenees under the towers of Marboré was cloven at one blow of Roland's sword Durandal.
+
+[^gr6_6_67_p2_n2]: Rishabn, S'arabh, Níla, Gaváksha, and Gandhamádan.
+
+The God of Death in act to strike, 
+The giant seized his ponderous spear,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2023,6 +2380,11 @@ in a tumultuous battle.
 
 Just as fire consumes dry forests in summer (_grīṣme_), so did Kumbhakarṇa consume the monkey armies.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विनिर्दहत् विनिरदहत् ॥ ४० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2079,6 +2441,11 @@ Then, being slaughtered, their troop-ranks shattered (_hatayūthāḥ_), the ter
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And charged the foe in swift career.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अनेकशो वध्यमानाः कुम्भकर्णेन वानराः ।  
@@ -2131,6 +2498,13 @@ Slaughtered in their multitudes by Kumbhakarṇa, the agonized and broken-hearte
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Before his might the Vánars fell,
+
+Nor could their hosts his charge repel. Then trembling, nor ashamed to run,
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] प्रभग्नान् वानरान् दृष्ट्वा वज्रहस्तात्मजात्मजः ।  
@@ -2173,6 +2547,11 @@ refuge in Rama, with their distressed minds.
 
 Seeing the monkeys routed (_prabhagnān_), the grandson of the thunderbolt-wielder (_vajrahastātmajātmajaḥ_) [Aṅgada] rushed with speed at Kumbhakarṇa in the great battle.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वज्रहस्तात्मजस्य वालिनः पुत्रोऽङ्गदः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2191,6 +2570,11 @@ Aṅgada smashes a mountain peak onto Kumbhakarṇa's head, nimble-footedly dodg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They turned and fled to Raghu's son. When Báli's warrior son beheld
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2291,6 +2675,13 @@ demons following Kumbhakarna's heels, hurled the mountain-top on Kumbhakarna's h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Their flight, his heart with fury swelled. He rushed, with his terrific shout,
+
+To meet the foe and stay the rout.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] कुम्भकर्णो महानादस्त्रासयन् सर्ववानरान् ।  
@@ -2338,6 +2729,13 @@ Roaring with a mighty bellow and terrifying all the monkeys, the powerful Kumbha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+He came, he hurled a mountain peak,
+
+And smote the giant on the cheek. His ponderous spear the giant threw:
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] तदापतन्तं बलवान् युद्धमार्गविशारदः ।  
@@ -2374,6 +2772,11 @@ spike at Angada with anger.
 
 Perceiving it hurtling toward him, the mighty bull among monkeys, skilled in the ways of warfare (_yuddhamārgaviśāradaḥ_), dodged (_mokṣayāmāsa_) it through his agility (_lāghavāt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदा पतन्तम् । पुंस्त्वमार्षम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2383,6 +2786,14 @@ Perceiving it hurtling toward him, the mighty bull among monkeys, skilled in the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Fierce was the cast, the aim was true; 
+But Angad, trained in war and tried,
+
+Saw ere it came, and leapt aside.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2444,6 +2855,13 @@ Recovering from Aṅgada's blow, Kumbhakarṇa knocks Vālin's son senseless wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then with his open hand he smote
+
+The giant on the chest and throat.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स लब्धसञ्ज्ञोऽतिबलो मुष्टिं सङ्गृह्य राक्षसः ।  
@@ -2493,6 +2911,13 @@ Regaining consciousness (_labdhasaṃjñaḥ_), that exceedingly mighty rākṣa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+That blow the giant scarce sustained;
+
+But sense and strength were soon regained. With force which nothing might resist
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2545,6 +2970,14 @@ When that tiger among monkeys had fallen senseless to the ground, [Kumbhakarṇa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He caught the Vánar by the wrist, 
+Whirled him, as if in pastime, round,
+
+And dashed him senseless on the ground.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2644,6 +3077,11 @@ Plucking up a mountain peak and whirling it (_samāvidhya_), that great monkey c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+There low on earth his foe lay crushed:
+</details>
+
 <details><summary>मूलम्</summary>
 
 तमापतन्तं सम्प्रेक्ष्य कुम्भकर्णः प्लवङ्गमम् ।  
@@ -2680,6 +3118,11 @@ sturdy Kumbhakarna with speed.
 
 Seeing that monkey hurtling toward him, Kumbhakarṇa stood facing (_saṃmukhaḥ_) the lord of the monkeys, all his limbs braced and expanded (_vivṛttasarvāṅgaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समुन्मुखः अभिमुखः ॥ ५४–५८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2689,6 +3132,12 @@ Seeing that monkey hurtling toward him, Kumbhakarṇa stood facing (_saṃmukha�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+At King Sugríva next he rushed, 
+Who, waiting for the charge, stood still,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2751,6 +3200,17 @@ Challenging Kumbhakarṇa to leave the common troops and withstand a single blow
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And heaved on high a shattered hill, 
+He looked on Kumbhakarna dyed
+
+With streams of blood, and fiercely cried: 
+'Great glory has thine arm achieved,
+
+And thousands of their lives bereaved.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2824,6 +3284,11 @@ devoured the armies. You obtained a great fame."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Now leave a while thy meaner foes,
+</details>
+
 <details><summary>मूलम्</summary>
 
 तद् वाक्यं हरिराजस्य सत्त्वधैर्यसमन्वितम् ।  
@@ -2871,6 +3336,11 @@ Hearing that speech of the monkey king, imbued with courage and fortitude (_satt
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And brook the hill Sugríva throws.'
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रजापतेस्तु पौत्रस्त्वं तथैवर्क्षरजःसुतः ।  
@@ -2906,6 +3376,16 @@ Kumbhakarna, the foremost of demons, spoke the following words:
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “You are the grandson of Prajāpati and likewise the son of Ṛkṣarajas, endowed with steadfastness and valor (_dhṛtipauruṣasampannaḥ_); therefore you roar [so boldly], O monkey!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रजापतेः पौत्रश्चतुर्मुखजृम्भणजनितर्क्षराजः पुत्रत्वात्सुग्रीवस्य ब्रह्मपौत्रत्वम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रजापतेरिति । इदमत्रैतिह्यमनुसंधेयं । पुरा किल ब्रह्मणो जृम्भमाणस्य वदनादृक्षरजा नाम वानरो जातः । स कदाचित्पर्यटन् ब्रह्मलोकेप्सरोरूपकारिणि निमज्याप्सरोरूपमभजत् । तां दृष्ट्वा काममोहिताविन्द्रादित्यौ हस्तेन युगपद्गृह्णीतां । तत्रान्तरे तयोः क्षुभितं रेतोऽपतत् । तत्र द्वौकुमारावभवतां । वाले पतनाद्वाली ग्रीवायां पतनात्सुग्रीवः । तं दृष्ट्वा प्रहस्य ब्रह्मा अप्सरोरूपधारिणमृक्षरजसं यथापूर्वरूपप्राप्तये कुमारौ गृहीत्वा अन्यस्मिन्वानररूपकारिणि सरसि निमज्जेत्यभ्यधात् । सोपि तथा कृत्वा कुमाराभ्यां सह वानररूपमभजदृक्षरजाः । तत्पुत्रौ वालिसुग्रीवाविति । तदनेन प्रकारेण सुग्रीवः प्रजापतेः पौत्रः ऋक्षरजसः पुत्रश्च । काश्यपात्प्रजापतेर्विवस्वान् विवस्वतः सुग्रीव इत्यन्ये ॥ ५९ ॥
 </details>
 </details>
 
@@ -2964,6 +3444,11 @@ raajaH sutaH* = the son of Riksharaja (sprung from the yawn of Brahama);
 
 Hearing Kumbhakarṇa&#x27;s words, he whirled (_vyāvidhya_) the crag and suddenly let it fly; with that thunderbolt-like mountain he struck Kumbhakarṇa on the chest (_urasi_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्याविध्य तोलयित्वा ॥ ६० – ६३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2975,6 +3460,14 @@ Hearing Kumbhakarṇa&#x27;s words, he whirled (_vyāvidhya_) the crag and sudde
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He spoke, and hurled the mass he held:
+
+The giant's chest the stroke repelled, 
+Then on the Vánars fell despair,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3037,6 +3530,11 @@ When Kumbhakarṇa hurls his iron lance at Sugrīva, Hanūmān leaps into the ai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And Rákshas clamour filled the air.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स शैलशृङ्गाभिहतश्चुकोप  
@@ -3089,6 +3587,11 @@ the monkeys were suddenly distressed. The troops of demons roared with rejoice.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Struck by that mountain peak, he flew into a rage and, opening his mouth wide (_vivṛtya vaktram_), roared in fury; whirling his lightning-bright lance, he hurled it to slay the lord of monkeys and bears (_haryṛkṣapateḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्याविध्य संतोत्य ।
 </details>
 </details>
 
@@ -3166,6 +3669,13 @@ Leaping up swiftly, the son of the Wind-god (_suto &#x27;nilasya_) caught with b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The giant raised his arm, and fast
+
+Came the tremendous spear he cast. Hanúmán caught it as it flew,
+</details>
+
 <details><summary>मूलम्</summary>
 
 कृतं भारसहस्रस्य शूलं कालायसं महत् ।  
@@ -3212,6 +3722,11 @@ wreaths, and propelled by Kumbhakarna's arms, wreaths, and smashed it rapidly.
 
 Placing that huge lance of black iron (_kālāyasam_), forged from a thousand _bhāras_ [of metal], across his knee (_jānum āropya_), the delighted monkey snapped it in two.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भारसहस्रस्य भारसहस्रेण कृतं जानुन्यारोप्य बभञ्जेत्यन्वयः ॥ ६४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3221,6 +3736,11 @@ Placing that huge lance of black iron (_kālāyasam_), forged from a thousand _b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And knapped it on his knee in two.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3264,6 +3784,11 @@ weighing twenty thousand Tulas, broke it.
 
 Seeing the lance broken by Hanūmān, the monkey army roared repeatedly in joy and rushed forward from every side.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वतः सर्वस्मात्प्रदेशात् । दुद्रुवे आजगाम ॥ ६५-६६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3274,6 +3799,11 @@ Seeing the lance broken by Hanūmān, the monkey army roared repeatedly in joy a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The giant saw the broken spear:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3325,6 +3855,12 @@ Then the rākṣasa grew frightened (_paritrastaḥ_) and turned away (_vimukho 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+His clouded eye confessed his fear; 
+Yet at Sugríva's head he sent
+</details>
+
 <details><summary>मूलम्</summary>
 
 स तत् तथा भग्नमवेक्ष्य शूलं  
@@ -3365,6 +3901,11 @@ made a lion's roar. Seeing the fate of spike in such a broken condition, they ad
 
 Seeing that lance broken thus, the great-souled lord of rākṣasas flew into a rage; tearing up a peak from Laṅkā&#x27;s Malaya mountain (_laṅkāmalayāt_), he approached Sugrīva and struck him with it.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुग्रीवमुपेत्य तेन शृङ्गेण जघान । त्रिकूटशिखरस्थलङ्काद्वारे स्थित्वा युध्यतः कुम्भकर्णस्य प्रदेशान्तरस्थलङ्कामलयशृङ्गोत्पाटनं कथमुपपद्यत इति चेत् तदनुगुणप्रमाणशरीरत्वान्न दोषः । लङ्कामलयशब्देन त्रिकूटं वोपचर्यते ॥ ६७-६९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -3384,6 +3925,15 @@ Knocking Sugrīva unconscious with the crag, Kumbhakarṇa carries the cloud-dar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A peak from Lanká's mountain rent. [^gr6_6_67_p3_n1] [^gr6_6_67_p3_n2]
+
+[^gr6_6_67_p3_n1]: Angad. The text calls him the son of the son of him who holds the thunderbolt, i.e.. the grandson of Indra.
+
+[^gr6_6_67_p3_n2]: Literally, weighing a thousand bháras. The bhára is a weight equal to 2000 palas, the pala, is equal to four kars'as, and the kars'a to 11375 French grammes or about 176 grains troy. The spear seems very light for a warrior of Kumbhakarna's strength and stature and the work performed with it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3446,6 +3996,12 @@ Struck by that mountain peak, the lord of the monkeys fell senseless (_visaṃj�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The rushing mass no might could stay: 
+Sugriva fell and senseless lay.
+</details>
+
 <details><summary>मूलम्</summary>
 
 समभ्युपेत्याद्भुतघोरवीर्यं  
@@ -3495,6 +4051,11 @@ cried out loudly.
 
 Approaching that lord of the monkeys of wondrous and dreadful valor in battle, Kumbhakarṇa seized Sugrīva and carried him off (_jahāra_), as a fierce wind [carries off] a cloud.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभिगृह्य कक्षपुटे कृत्वा जहार सैन्यमध्यादन्यदेशं निनाय ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3506,6 +4067,12 @@ Approaching that lord of the monkeys of wondrous and dreadful valor in battle, K
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The giant stooped his foe to seize, 
+And bore him thence, as bears the breeze
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3559,6 +4126,16 @@ Kumbhakarna took him away, as an impetuous wind takes away a cloud.
 
 Plucking up (_utpāṭya_) him whose form resembled a great cloud and striding along in battle, Kumbhakarṇa—whose form matched Mount Meru—shone like Meru with a lofty, formidable peak (_vyucchritaghoraśṛṅgaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विशेषेणोच्छ्रितान्युन्नतानि घोराणि शृङ्गाणि यस्य सः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभ्युच्छ्रितं उन्नतं । स्वाकारसादृश्याय प्रथमं मेरुपादानं । द्वितीयं तु सुग्रीवधारणकालिकसादृश्याय ॥ ७० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3570,6 +4147,11 @@ Plucking up (_utpāṭya_) him whose form resembled a great cloud and striding a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A cloud in autumn through the sky.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3617,6 +4199,16 @@ forward, Kumbhakarna shone like Mount Meru, distinguished by its very high and f
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, taking him, the heroic lord of rākṣasas strode off, being praised in battle [by the demons] and hearing the cries of the dwellers of heaven (_tridivālayānām_) who were astonished at the capture of the monkey king (_plavaṅgarājagrahavismitānām_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततस्तमादाय जगामेति । लङ्कामिति शेषः । त्रिदिवालयानां निनादं दुःखजं शृण्वन् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उत्पाट्य उद्धृत्य । त्रिशालयानां स्वर्गिणाम् ॥ ७१ ॥
 </details>
 </details>
 
@@ -3684,6 +4276,11 @@ Kumbhakarna the valiant chief of demons, sallied forth.
 
 Taking that Indra-like lord of monkeys then, he of Indra&#x27;s valor—that foe of Indra (_indraśatruḥ_)—thought: “When this one is slain (_asmin hate_), this entire army along with Rāghava will be destroyed!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बलवान्कुंभकर्णो युद्धे पतितं सुग्रीवं किमर्थं हृतवानित्यत्राह-ततस्तमादायेति ॥ ७२–७६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -3703,6 +4300,11 @@ Hanūmān first resolves to swell to mountain size and slay Kumbhakarṇa to fre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He heard the sad Immortals sigh,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3790,6 +4392,12 @@ follows:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And shouts of triumph long and loud 
+Went up from all the Rákshas crowd.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3927,6 +4535,16 @@ battle."
 
 “Or rather (_athavā_), this monkey [king] will win release by himself—even if he were captured by the thirty gods together with the _asuras_ and serpents (_sāsuroragaiḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथवैष वानरो वानरराजो महाबलत्वात्स्वयमेव कुम्भकर्णान्मोक्षं प्राप्स्यति । यदि न मोचयिष्यत्यात्मानं तदा मोचयितव्यो मयेति क्षणमात्रं प्रतीक्ष्य स्थितः । सास्रोरगैस्त्रिदशैर्गृहीतोऽपि यद्ययं भवेत्तथापि महाबलत्वात्स्वयमेव मोक्षं प्राप्स्यति । किं पुनरनेन राक्षसापसदेनेति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सासुरोरगैः सुरैः गृहीतोप्ययं मोक्षं प्राप्तुं शक्नोति । किं पुनरनेन राक्षसापसदेनेति भावः ॥ ७७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3978,6 +4596,16 @@ by celestials including demons and serpent-demons."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “I think the lord of the monkeys, struck by Kumbhakarṇa with the blow of that crag in battle, is simply not yet conscious of himself (_na tāvad ātmānaṃ budhyate_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कथं तर्हि नेदानीं मोचयतीत्यत्राह- मन्ये इति । मोहवशादात्मानं परेण गृहीतं न बुध्यत इति मन्ये इत्यर्थः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तर्हि मोचयित्वात्मानं किमिति न निवर्तत इत्यत्राह – मन्य इत्यादिना तावदित्यवधारणे । आत्मानमेव न बुध्यतइत्यर्थः । पथ्यं हितम् ॥ ७८–७९ ॥
 </details>
 </details>
 
@@ -4080,6 +4708,18 @@ will do what is good for himself and for his monkeys."
 
 “Moreover, if this great-souled Sugrīva were rescued by me (_mayā tu mokṣitasyāsya_), great displeasure (_aprītiḥ kaṣṭā_) would arise for him, and an everlasting loss of renown (_kīrtināśaś ca śāśvataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लङ्कामलयाल्लङ्कासमीपवर्तिमलयात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कृच्छ्रगतः स्वामी भृत्येनावश्यं मोचनीय एवेत्याशङ्क्याह-मया त्विति ॥ ८० ॥
+
+तावत् सुग्रीवागमनपर्यन्तम् ॥ ८१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4134,6 +4774,11 @@ and a perpetual in fame."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Therefore I shall await for a moment (_muhūrtaṃ kāṅkṣiṣye_) the valor of our liberated [king], and meanwhile I shall rally (_āśvāsayāmi_) the shattered monkey army.”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+काङ्क्षिष्ये प्रतीक्षिष्ये । ऽतस्मात्क्षणं प्रतीक्षिष्येऽ इति पाठान्तरम् । मोक्षितस्य कृतमोक्षग्स्य । विक्रमं तु द्रक्ष्यामीति शेषः ।
 </details>
 </details>
 
@@ -4202,6 +4847,11 @@ sides, stood in the battle-front, with trees and rocks in their hands.
 
 Having reflected thus, Hanūmān, son of Māruta, once again steadied (_saṃstambhayāmāsa_) the great army of the monkeys.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संस्तम्भयामास गमनान्निवर्तयामास ॥ ८२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4263,6 +4913,16 @@ large army of monkeys.
 
 Then that Kumbhakarṇa entered Laṅkā carrying that struggling (_sphurantam_) great monkey, while being honored with showers of choicest flowers (_puṣpāgryavarṣaiḥ_) by [citizens] stationed on aerial palaces, promenades, mansions, and gate-towers (_vimānacaryāgṛhagopurasthaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुष्पाग्र्यवर्षैरूत्तमपुष्पवर्षैः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुष्पाग्र्यवर्षैः श्लाध्यपुष्पवृष्टिभिः॥ ८३—८५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4272,6 +4932,12 @@ Then that Kumbhakarṇa entered Laṅkā carrying that struggling (_sphurantam_)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Through Lanka's gate the giant passed 
+Holding his struggling captive fast,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4331,6 +4997,18 @@ Sprinkled little by little (_śanaiḥ śanaiḥ_) with showers of parched grain
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+While from each terrace, house, and tower 
+Fell on his haughty head a shower
+
+Of fragrant scent and flowery rain, 
+Blossoms and leaves and scattered grain.
+
+By slow degrees the Vánars' lord 
+Felt life and sense and strength restored.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4396,6 +5074,12 @@ Clawing off Kumbhakarṇa's ears and biting off his nose, Sugrīva is dashed to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+He heard the giants' joyful boast: 
+He thought upon his Vánar host.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं गृहीतेन कथं नु नाम  
@@ -4436,6 +5120,11 @@ repeatedly thought (as follows):
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Held captive thus, how indeed can I retaliate (_sampratikartum_) today? I shall act in such a way that the deed will be both welcome and salutary (_iṣṭaṃ ca hitaṃ ca_) for the monkeys!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संप्रतिकर्तुं सम्यक् प्रतिकर्तुं अन्यथा अद्येति पुनरुक्तिः स्यात् ॥ ८६ ॥
 </details>
 </details>
 
@@ -4488,6 +5177,11 @@ now which is desirable and beneficial to the monkeys."
 
 Then, suddenly reaching up with his fingertips (_karāgraiḥ_), the king of the monkeys tore the two ears of the foe of the lord of immortals (_amarendraśatroḥ_) with his sharp nails, bit off his nose with his teeth (_daśanaiḥ_), and ripped open his flanks (_pārśvau_) with his feet.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+खरैः तीक्ष्णैः । कराग्रैः कर्णौ समेत्य संहृत्य दशनैः नासांचदंश । पार्श्वेषु कपोलयोरंसयोरुदरान्तरयोश्च पादाभ्यां विददारेति शेषः ॥ ८७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4499,6 +5193,11 @@ Then, suddenly reaching up with his fingertips (_karāgraiḥ_), the king of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His teeth and feet he fiercely plied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4557,6 +5256,14 @@ His ears and nose torn off (_hṛtakarṇanāsaḥ_) and his flanks lacerated by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And bit and rent the giant's side,
+
+Who, mad with pain and smeared with gore, 
+Hurled to the ground the load he bore.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4617,6 +5324,15 @@ Smashed upon the ground with dreadful force and struck by those foes of the gods
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Regardless of a storm of blows 
+Swift to the sky the Vánar rose,
+
+Then lightly like a flying ball 
+High overleapt the city wall,
+</details>
+
 <details><summary>मूलम्</summary>
 
 कर्णनासाविहीनस्तु कुम्भकर्णो महाबलः ।  
@@ -4653,6 +5369,11 @@ Sugreeva moved with speed like a ball towards the sky and got united with Rama.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Bereft of ears and nose (_karṇanāsāvihīnaḥ_), the mighty Kumbhakarṇa, streaming with blood (_śoṇitotsiktaḥ_), shone like a mountain with cascading torrents (_giriḥ prasravaṇair iva_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रस्रवणैः निर्दरैः ॥ ९० ॥
 </details>
 </details>
 
@@ -4706,6 +5427,11 @@ mountain with its streaming cascades.
 
 Drenched in blood, that colossal rākṣasa of dreadful aspect (_bhīmadarśanaḥ_)—the night-stalker—once again set his mind (_manaś cakre_) upon turning back to battle.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभिमुखः सन् युद्धाय मनश्चक्र इति संबन्धः ॥ ९१-९५ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -4723,6 +5449,15 @@ Crimsoned with blood like a twilight storm-cloud, Kumbhakarṇa seizes a dreadfu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And joyous for deliverance won 
+Regained the side of Raghu s son.
+
+And Kumbhakarna, mad with hate 
+And fury, sallied from the gate,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4744,6 +5479,11 @@ Crimsoned with blood like a twilight storm-cloud, Kumbhakarṇa seizes a dreadfu
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Vomiting blood out of fury (_amarṣāt_), Rāvaṇa&#x27;s younger brother shone like a rain-cloud tinged with twilight, resembling a heap of black collyrium (_nīlāñjanacayaprakhyaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नीलाञ्जनेत्यनेन निध्यञ्जनादिव्यावृत्तिः ।
 </details>
 </details>
 
@@ -4935,6 +5675,20 @@ the world.
 
 Famished and greedy for blood and flesh (_śoṇitamāṃsagṛdhnuḥ_), Kumbhakarṇa plunged into that formidable Vānara host and, out of delusion (_mohāt_), chewed up rākṣasas, monkeys, piśācas, and bears in battle; just as Death carries off [beings] at the dissolution of the age, so did he devour the foremost monkeys.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+८२ ॥ लाजगन्धोदवर्षैः सिच्यमानः । दैवगत्या मोहनिवृत्तये । सुग्रीव इति शेषः ।  
+८४ ॥ संप्रति कर्तुं सम्यक्प्रतिकर्तुम् ।  
+८५ ॥ खरैस्तीक्ष्णैः कराग्रैर्नखैः । कर्णौ । लुलुञ्चेति शेषः । पादैः पादनखैः ।  
+८७ ॥ सुरारिभी राक्षसैः ।  
+९३ ॥ रक्षाआदेरपि खादने हेतुः-मोहादिति । मद्यादिनेव रक्तपानजमहद्वैवश्यादिति भावः । यथा मृत्युर्हरते तथा स भक्षया-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शोणितमांसगृध्रुः शोणितमांसलोलुपः ॥ ९६-९७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5044,6 +5798,16 @@ demons, in one's two's, three's or in many and hurled them into his mouth
 
 Streaming then with fat and blood (_medaḥ śoṇitaṃ ca_), the mighty one, even while being battered with the peaks of great mountains, continued to devour the Vānaras.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संप्रस्रवत् । अङभाव आर्षः । भक्षितवानरसंबन्धिशोणितादि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संप्रस्रवन् तालुभ्यामुद्वमन् । शोणितं मेदश्च भक्षितवानरसंबन्धि ॥ ९८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -5103,6 +5867,18 @@ forth his flesh and blood, devoured the monkeys.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Being devoured, those monkeys then went to Rāma as their refuge (_gatim_); furiously enraged, Kumbhakarṇa ran about devouring the monkeys.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गतिं शरणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त इत्यर्थम् ॥ गतिं शरणम् ॥ ९९ ॥
+
+कुम्भकर्ण इत्यर्धम् ॥ प्रधावति प्राधावत् । उत्तरश्लोकेप्येवमेव ॥ १०० – ११९ ॥
 </details>
 </details>
 
@@ -5216,6 +5992,11 @@ Kumbhakarna was devouring the monkeys and running about in the battle-field.
 
 His limbs smeared with fat, marrow, and blood (_medovasāśoṇitadigdhagātraḥ_), and garlands of knotted entrails clinging to his ears (_karṇāvasaktagrathitāntramālaḥ_), the sharp-fanged monster rained down darts like Time swollen at the end of the world-age.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कर्णावसक्तेत्यनेनाधोभागे एव कर्णलुञ्चनं सुग्रीवेण कृतमिति गम्यते । कर्णावसक्ता ग्रथिताः परस्परसंलग्ना अन्त्रमाला यस्य सः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5282,6 +6063,30 @@ At that moment, Sumitrā&#x27;s son Lakṣmaṇa, crusher of enemy hosts and con
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The carnage of the foe renewed 
+And filled his maw with gory food.
+
+Slaying, with headlong frenzy blind, 
+Both Vánar foes and giant kind.
+
+Nor would Sumitra's valiant son 
+The might of Kumbhakarna shun,
+
+Who through his harness felt the sting 
+Of keen shafts loosened from the string.
+
+His heart confessed the warrior's power, 
+And, bleeding from the ceaseless shower
+
+That smote him on the chest and side, 
+With words like these the giant cried:
+
+'Well fought, well fought, Sumitra's son; 
+Eternal glory hast thou won,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5592,6 +6397,15 @@ following words disrespectfully to Lakshmana.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+For thou in desperate fight hast met 
+The victor never conquered yet,
+
+Whom, borne on huge Airávat's back, 
+E'en Indra trembles to attack,
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] प्रगृहीतायुधस्येह मृत्योरिव महामृधे ।  
@@ -5753,6 +6567,12 @@ and accompanied by all celestials, did not ever stand before me in battle."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Go, son of Queen Sumitrá, go: 
+Thy valour and thy strength I know.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] यत् तु वीर्यबलोत्साहैस्तोषितोऽहं रणे त्वया ।  
@@ -5862,6 +6682,19 @@ killed."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Now all my hope and earnest will 
+Is Ráma in the fight to kill.
+
+Let him beneath my weapons fall, 
+And I will meet and conquer all.' [^gr6_6_67_p4_n1] [^gr6_6_67_p4_n2]
+
+[^gr6_6_67_p4_n1]: The custom of throwing parched or roasted grain, with wreaths and flowers, on the heads of kings and conquerors when they go forth to battle and return is frequently mentioned by Indian poets.
+
+[^gr6_6_67_p4_n2]: Lakshman.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] इत्युक्तवाक्यं तद् रक्षः प्रोवाच स्तुतिसंहितम् ।  
@@ -5908,6 +6741,12 @@ To that rākṣasa who had spoken thus in words mingled with praise (_stutisaṃ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The chieftain, of Sumitrá born, 
+Made answer as he laughed in scorn:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5970,6 +6809,18 @@ Bypassing Lakṣmaṇa to charge Rāma, Kumbhakarṇa is struck in the chest by 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'Yea, thou hast won a victor's fame 
+From trembling Gods and Indra's shame.
+
+There waits thee now a mightier foe 
+Whose prowess thou hast yet to know.
+
+There, famous in a hundred lands, 
+Ráma the son of Raghu stands.'
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] इति श्रुत्वा ह्यनादृत्य लक्ष्मणं स निशाचरः ॥ ११४ ॥  
@@ -6023,6 +6874,12 @@ son of Dasaratha, standing here unmoving like a mountain."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Straight at the king the giant sped, 
+And earth was shaken at his tread.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6122,6 +6979,11 @@ mountain-top, when hurled, crushed the other demons.
 
 As he rushed forward impetuously, pierced by Rāma and enraged, flames mingled with live coals (_aṅgāramiśrāḥ... arciṣaḥ_) shot forth from his mouth.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अर्चिषः ज्वालाः ॥ १२० – १२१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6131,6 +6993,15 @@ As he rushed forward impetuously, pierced by Rāma and enraged, flames mingled w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His bow the hero grasped and strained, 
+And deadly shafts in torrents rained.
+
+As Kumbhakarna felt each stroke 
+From his huge mouth burst fire and smoke;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6171,6 +7042,13 @@ Kumbhakarna, who was thus struck and who was running quickly towards Rama.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Pierced by Rāma&#x27;s missile and roaring terribly, the bull among rākṣasas charged in fury, routing (_vidrāvayan_) the monkeys in battle.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभ्यधावत । तं रामं विसृज्येति शेषः ।
+
+ते रौद्रास्त्रप्रयोजिताः शराः ।
 </details>
 </details>
 
@@ -6225,6 +7103,11 @@ making the monkeys to run away in battle, ran himself towards Rama.
 
 Those arrows feathered with peacock plumes (_barhiṇavāsasaḥ_) sank deep into his chest, and his mace, slipping from his hand, fell to the earth.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बर्हिणवाससः बर्हिणं बर्हिपत्रं वासो वासस्थानं येषां ते तथोक्ताः ॥ १२२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6235,6 +7118,18 @@ Those arrows feathered with peacock plumes (_barhiṇavāsasaḥ_) sank deep int
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His hands were loosed in mortal pain 
+And dropped his weapons on the plain.
+
+Though reft of spear and sword and mace 
+No terror changed his haughty face.
+
+With heavy hands he rained his blows 
+And smote to death a thousand foes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6282,6 +7177,11 @@ dropped off from his hand and fell on the ground.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And all his weapons were scattered upon the ground; when that mighty one deemed himself weaponless (_nirāyudham_)—
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आयुधानि खड्गादीनि ॥ १२३ ॥
 </details>
 </details>
 
@@ -6348,6 +7248,11 @@ that mighty Kumbhakarna then fought fiercely with his fists and arms.
 
 [When he deemed himself weaponless,] he wrought a great slaughter with both his fists and his open hands (_muṣṭibhyāṃ ca karābhyāṃ ca_); his limbs deeply pierced by arrows and drenched with blood, he streamed with gore like a mountain [pouring forth] a cascade (_prasravaṇam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रस्रवणं निर्झरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6357,6 +7262,12 @@ that mighty Kumbhakarna then fought fiercely with his fists and arms.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where'er the furious monster strode 
+While down his limbs the red blood flowed
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6403,6 +7314,13 @@ poured forth blood, even as a mountain would pour forth a cascade.
 
 Overwhelmed by fierce wrath and by blood (_mūrcchitaḥ_), he ran about in all directions, devouring Vānaras, rākṣasas, and bears.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कदनं वानराणामिति शेषः ॥ १२४-१२५ ॥
+
+मूर्च्छितः व्याप्तः ॥ १२६–१२८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6412,6 +7330,12 @@ Overwhelmed by fierce wrath and by blood (_mūrcchitaḥ_), he ran about in all 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Like torrents down a mountain's side, 
+Vánars and bears and giants died.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6580,6 +7504,11 @@ gold.
 
 **126:** Resembling a peak of Mount Meru and blazing, as it were, with splendor, that [crag], as it fell (_patamānam_), crushed down two hundred Vānaras.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्वे शते उद्दिश्य पतमानं गच्छन्तं । अपातयत् । शरैरिति शेषः ॥ १२९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -6633,6 +7562,16 @@ splendour, while falling, caused two hundred monkeys to fall.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 At that moment, righteous-souled Lakṣmaṇa, intent upon the slaying of Kumbhakarṇa and pondering many stratagems (_yogān parimṛśan bahūn_), spoke to Rāma:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+योगानुपायन् । अनेन वधकाले लक्ष्मणासाहित्यं रामस्य गम्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+योगान् परिमृशन् उपायान् विचारयन् ॥ १३०-१३१ ॥
 </details>
 </details>
 
@@ -6727,6 +7666,13 @@ Intoxicated with the smell of blood, he is devouring his own persons and also ot
 
 “Let the bulls among the Vānaras mount upon him from every side, and let the foremost troop-commanders station themselves all around him as is fitting (_yathā_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथा यथायोग्यम् ॥ १३२ ॥
+
+भारः वानरारोहणरूपः ॥ १३३–१३५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6792,6 +7738,12 @@ commanders of their troops, let the monkey-leaders stand, surrounding him."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+High o'er his head a rock he swung, 
+And the huge mass at Ráma flung.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6947,6 +7899,16 @@ violence, as a vicious elephant would shake off its mahout.
 
 Seeing them shaken off (_nirdhutān_) and thinking regarding the rākṣasa, ‘This one is enraged,’ Rāma sprang forward swiftly and took up his supreme bow.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राक्षसं रुष्टोऽयमिति मत्वा वेगेन समुत्पपात ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निर्धुतानिति ह्रस्व आर्षः ॥ १३६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7006,6 +7968,11 @@ jumped up speedily towards the demon and took an excellent bow.
 
 His eyes red with wrath, the resolute Rāghava, consuming [him], as it were, with his gaze, rushed swiftly with full speed at the rākṣasa, gladdening all the troop-commanders who were afflicted by Kumbhakarṇa&#x27;s might.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्रोधताम्रेत्यादिसार्धश्लोकमेकं वाक्यम् ॥ १३७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7017,6 +7984,12 @@ His eyes red with wrath, the resolute Rāghava, consuming [him], as it were, wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But Ráma's arrows bright as flame 
+Shattered the mountain as it came.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7058,6 +8031,11 @@ death at the time of universal dissolution.
 
 Taking up his formidable, taut-bowstringed bow that resembled a serpent and was variegated with gold (_tapanīyacitram_), and reassuring the monkeys, Rāma—with his finest quivers and arrows bound fast (_nibaddhottamatūṇabāṇaḥ_)—sprang forth.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निबद्धोत्तमतूणबाणः निबद्धोत्तमबाणतूण इत्यर्थः ॥ १३८-१३९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7067,6 +8045,12 @@ Taking up his formidable, taut-bowstringed bow that resembled a serpent and was 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Raghu's son, his eyes aglow 
+With burning anger, charged the foe,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7108,6 +8092,11 @@ were tormented with the fear of Kumbhakarna and quickly marched towards the demo
 
 Surrounded by those supremely invincible hosts of Vānaras and attended by Lakṣmaṇa (_lakṣmaṇānucaraḥ_), the mighty hero set forth.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लक्ष्मणानुचरः । बहुव्रीहिः । लक्ष्मणसहितः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7119,6 +8108,15 @@ Surrounded by those supremely invincible hosts of Vānaras and attended by Lak�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And as his bow he strained and tried 
+With fearful clang the cord replied.
+
+Wroth at the bowstring's threatening clang 
+To meet his foe the giant sprang.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7178,6 +8176,11 @@ duly marched forward, surrounded by those troops of monkeys.
 
 **138:** —charging at everyone like an enraged quarter-elephant (_diśāgajam_), hunting down the monkeys in fury, and surrounded by rākṣasas,—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स दर्शेत्यादिचतुःश्लोक्येकान्वया ॥ १४० – १४२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -7195,6 +8198,12 @@ Completing his survey of the blood-licking colossus, Rāma twangs his bow to pro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+High towering with enormous frame 
+Huge as a wood-crowned hill he came.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7248,6 +8257,12 @@ crown and his eyes blood-red with anger.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+But Ráma firm and self-possessed 
+In words like these the foe addressed:
+</details>
+
 <details><summary>मूलम्</summary>
 
 जिह्वया परिलिह्यन्तं सृक्किणी शोणितोक्षिते ।  
@@ -7287,6 +8302,16 @@ of the quarters, searching for the monkeys, enraged as he was and surrounded by 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —licking with his tongue the corners of his mouth (_sṛkkiṇī_) wet with blood, crushing the Vānara host, and resembling Kāla, Antaka, and Yama (_kālāntakayamopamam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कालान्तकयमानामवस्थाकृतो भेद इति तीर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कालान्तकयमोपमं । रुद्रस्त्रिनेत्रस्त्रिपुरान्तको वेतिवदेकस्यैवावस्थाभेदात्काला -दिनामभेदः । यद्वा काले युगान्तकाले अन्तको नाशको यमः उपमा यस्य स तथोक्तः ॥ १४३-१४६ ॥
 </details>
 </details>
 
@@ -7343,6 +8368,12 @@ Beholding that chief of rākṣasas who blazed with the luster of a kindled fire
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Draw near, O Rákshas lord, draw near, 
+Nor turn thee from the fight in fear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7462,6 +8493,11 @@ Rama, the excellent of men, then stretched his bow.
 
 Thereupon Rāma, whose arms resembled the supreme coils of the king of serpents (_bhujaṃgarājottamabhogabāhuḥ_), spoke in battle to that mountain-like Kumbhakarṇa who was rushing toward him like a wind-tossed cloud:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भुजंगराजस्य शेषस्योत्तमो भोगस्तद्वद्वाहूयस्य सः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7517,6 +8553,16 @@ tolerating that sound, ran towards Rama.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Come on, O lord of rākṣasas! Feel no despondency (_mā viṣādam_)! Here I stand with bow in hand; know me to be the destroyer of the rākṣasa race, through whom within an hour (_muhūrtāt_) you shall become lifeless (_vicetāḥ_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हे रक्षोधिप, विषादं मा आगच्छ । योऽहं प्रगृहीतचापः स्थितस्तं मां राममवेहि । तस्मान्मामेवागच्छ । मुहूर्तात्त्वं विचेता निर्जीवो मृतो भवितेति युधि रामः कुम्भकर्णमुवाचेत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मा मां । अविषादं आगच्छेत्यन्वयः । यद्वा विषादं मा गच्छ । मरणेन शरीरभरणक्केशं त्यजेत्यर्थः । आङ् उपसर्गमात्रम् ॥ १४७-१४८ ॥
 </details>
 </details>
 
@@ -7594,6 +8640,20 @@ Recognizing, ‘This is Rāma,’ he laughed with a hideous roar (_vikṛtasvana
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Thou meetest Ráma face to faoe, 
+Destroyer of the giant race.
+
+Come, fight, and thou shalt feel this hour. Laid low in death, thy conqueror's power.'
+
+He ceased: and mad with wrath and pride 
+The giant champion thus replied:
+
+'Come thou to me and thou shalt find 
+A foeman of a different kind.
+</details>
+
 <details><summary>मूलम्</summary>
 
 दारयन्निव सर्वेषां हृदयानि वनौकसाम् ।  
@@ -7652,6 +8712,11 @@ enraged towards the monkeys, driving them away in the battle-field.
 
 **147:** —Kumbhakarṇa of mighty splendor spoke these words to Rāghava: “I am not to be mistaken for Virādha, nor Kabandha, nor Khara, nor Vālī, nor Mārīca—it is Kumbhakarṇa who has come!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विकृतमित्यादिविशेषणत्रयं क्रियाविशेषणम् ॥ १४९-१५० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7707,6 +8772,11 @@ monkeys, laughed unnaturally as also awfully and spoke the following words to Ra
 
 “Behold my dreadful, huge club, wrought wholly of black iron (_kālāyasam_); with this the gods and Dānavas were vanquished by me of old!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पश्य मे मुद्गरमिति । यद्यपि निरायुधत्वं पूर्वमुक्तं तथाप्यद्य मुद्गरं गृहीतवानिति ज्ञेयं । सर्वकालायसं बहुलायसमयमित्यर्थः ॥ १५१–१५२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7716,6 +8786,12 @@ monkeys, laughed unnaturally as also awfully and spoke the following words to Ra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No Khara, no Virádha,--thou 
+Hast met a mightier warrior now.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7760,6 +8836,11 @@ Maricha. It is Kumbhakarna who arrived here."
 
 “You ought not to disdain me thinking, ‘He is earless and noseless (_vikarṇanāsaḥ_)’; for I feel not even the slightest pain from the loss of my ears and nose!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विकर्णनास इत्येतावन्मात्रेण मामवज्ञातुं दुर्बल इत्यवगन्तुं नार्हसि । नहि विदेफ़ादिवदहं लीलया त्वया सुयोधः, अतो मयि यत्नवान्भवेत्यर्थः । ननु कथं न दुर्बलस्तत्राह—स्वल्पापीति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7769,6 +8850,12 @@ Maricha. It is Kumbhakarna who arrived here."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The strength of Kumbhakarna fear, 
+And dread the iron mace I rear
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7811,6 +8898,11 @@ the demons were conquered by me before."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Display your prowess upon my limbs, O sinless tiger of the Ikṣvākus; thereafter, once I have witnessed your manly valor (_dṛṣṭapauruṣavikramam_), I shall devour you!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लघु क्षिप्रं । दृष्टपौरुषविक्रमं दृष्टबलपराक्रमम् ॥ १५३ ॥
 </details>
 </details>
 
@@ -7876,6 +8968,16 @@ there is no agony even indeed a little, for having lost the ear and the nose."
 
 Hearing Kumbhakarṇa&#x27;s words, Rāma discharged well-feathered arrows; struck by those shafts whose speed equaled the thunderbolt (_vajrasamapravegaiḥ_), the enemy of the gods neither trembled nor felt pain.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न व्यथते न विव्यथे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चुक्षुभ इति । क्षोभोत्र मानसः ॥ १५४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7887,6 +8989,17 @@ Hearing Kumbhakarṇa&#x27;s words, Rāma discharged well-feathered arrows; stru
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This mace in days of yore subdued 
+The Gods and Dánav multitude.
+
+Prove, lion of Ikshváku's line. Thy power upon these limbs of mine.
+
+Then, after trial, shalt thou bleed, 
+And with thy flesh my hunger feed.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7932,6 +9045,16 @@ limbs. After seeing your strength and prowess, I will be devouring you."
 
 Those very thunderbolt-like arrows by which the great sāla trees had been pierced through and Vālī, the bull among Vānaras, had been slain, caused no pain (_na vyathayāmpracakruḥ_) to Kumbhakarṇa&#x27;s body then.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्यथयांप्रचकुरित्यार्ष आमन्तस्य व्यवहितप्रयोगः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यैः सायकैरिति । सालभेदकस्य वालिविनाशकस्य च बाणस्यैकत्वेपि बहुवचनं तद्वर्ग्याणामनेकत्वादुपपद्यते ॥ १५५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7943,6 +9066,12 @@ Those very thunderbolt-like arrows by which the great sāla trees had been pierc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He ceased and Ráma, undismayed, 
+Upon his cord those arrows laid
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -7993,6 +9122,16 @@ afflicted.
 
 Drinking in those arrows with his body just as [a mountain drinks in] showers of rain (_vāridhārā iva_), that enemy of Mahendra whirled that club of terrible impetus and beat down the onrush of Rāma&#x27;s shafts.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वारिधाराः पर्वत इव सायकांश्शरीरेण पिबन्निति योजना । एतेन सर्वे सायकाः शरीरे मग्ना अपि न व्यथयन्तीति दर्शितम् । उग्रवेगं तं मुद्गरं व्याविध्य भ्रामयित्वा रामस्य शरप्रवेगं जघान ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शरीरेण पिबन् । शरीरनिमग्नबाण इत्यर्थः । जधान मोघीचकार ॥ १५६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8004,6 +9143,15 @@ Drinking in those arrows with his body just as [a mountain drinks in] showers of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Which pierced the stately Sál trees through, 
+And Báli king of Vánars slew.
+
+They flew, they smote, but smote in vain 
+Those mighty limbs that felt no pain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -8045,6 +9193,11 @@ monkeys, could not torment Kumbhakarna's body which was like a thunderbolt.
 
 Thereupon the rākṣasa, whirling that blood-smeared club of terrible velocity—the terror of the great armies of the gods—routed the host of the monkeys.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततो रामं मुक्त्वा हरीणां चमूं विद्रावयामास ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8056,6 +9209,12 @@ Thereupon the rākṣasa, whirling that blood-smeared club of terrible velocity�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Ráma sent with surest aim 
+The dart that bore the Wind-God's name.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -8102,6 +9261,11 @@ arrows.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Taking up next another missile, the Vāyavya [weapon of the wind-god] (_vāyavyam_), Rāma hurled it at the night-stalker; with it he severed his arm together with the club (_samudgaram_), and with his arm shorn off he roared tumultuously.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समुद्गरं मुद्गरसहितम् । तेन वायव्यास्त्रेण ।
 </details>
 </details>
 
@@ -8174,6 +9338,12 @@ As battered monkeys watch from the sidelines, Rāma severs Kumbhakarṇa's remai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The missile from the giant tore 
+His huge arm and the mace it bore,
+</details>
+
 <details><summary>मूलम्</summary>
 
 ते वानरा भग्नहतावशेषाः  
@@ -8223,6 +9393,16 @@ Kumbhakarna roared tumultuously.
 
 Those Vānaras who survived the rout and slaughter (_bhagnahatāvaśeṣāḥ_), dejected and with battered limbs, took refuge on the outskirts (_paryantam āśritya_) and watched the exceedingly dreadful clash between the lord of men and the lord of rākṣasas.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भग्नहतावशेषा भग्नसमुद्गरपतितबाहुहतावशिष्टाः । पर्यन्तमाश्रित्य समुद्गरबाहुपातप्रदेशसमीपमाश्रित्य । विषण्णाः स्थिताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सन्निपातं द्वन्द्वयुद्धम् ॥ १६०-१६१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8234,6 +9414,12 @@ Those Vānaras who survived the rout and slaughter (_bhagnahatāvaśeṣāḥ_),
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Which crushed the Vánars where it fell: 
+And dire was Kumbhakarna's yell.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -8274,6 +9460,11 @@ monkeys.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 His arm severed by the missile—resembling a lordly mountain whose peak has been lopped off by a great sword (_mahāsikṛttāgra ivācalendraḥ_)—Kumbhakarṇa uprooted a tree with his [remaining] hand and then rushed at the lord of men in battle.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+करेण कृत्तेतरेण ।
 </details>
 </details>
 
@@ -8341,6 +9532,11 @@ between Rama and Kumbhakarna.
 
 With a gold-inlaid arrow charged with the Aindra missile (_aindrāstrayuktena_), Rāma struck off that upraised arm of his—which resembled the body of a serpent—together with the palmyra tree (_sahatālavṛkṣam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऐन्द्रास्त्रयुक्तेन ऐन्द्रास्त्रमन्त्राभिमन्त्रितेन ॥ १६२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8352,6 +9548,18 @@ With a gold-inlaid arrow charged with the Aindra missile (_aindrāstrayuktena_),
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The giant seized a tree, and then 
+Rushed madly at the lord of men.
+
+Another dart, Lord Indra's own, 
+To meet his furious onset thrown,
+
+His left arm from the shoulder lopped, 
+And like a mountain peak it dropped.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -8407,6 +9615,16 @@ towards Rama the lord of men in that battle-front.
 
 That severed arm of Kumbhakarṇa, resembling a mountain, fell to the ground and, writhing convulsively (_viceṣṭamānaḥ_), crushed trees, hills, boulders, Vānaras, and rākṣasas.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१५८ ॥ विचेष्टमानः । भूमाविति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विवेष्टमानः विवर्तमानः ॥ १६३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8418,6 +9636,15 @@ That severed arm of Kumbhakarṇa, resembling a mountain, fell to the ground and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then from the bow of Ráma sped 
+Two arrows, each with crescent head;
+
+And, winged with might which naught could stay, 
+They cut the giant's legs away.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -8467,6 +9694,11 @@ of a serpent along with his uprooted palm-tree.
 
 Seeing him rushing forward impetuously, roaring with both arms severed, Rāma seized two sharp crescent-headed arrows (_ardhacandrau_) and sliced off the rākṣasa&#x27;s feet in battle.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रगृह्य युगपत्संधाय ॥ १६४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8478,6 +9710,12 @@ Seeing him rushing forward impetuously, roaring with both arms severed, Rāma se
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They fell, and awful was the sound 
+As those vast columns shook the ground;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -8522,6 +9760,16 @@ the ground. Wallowing hither and thither, it dashed with trees, rocks, monkeys a
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And those two feet of his crashed down, making the intermediate quarters, the cardinal directions, the mountain caverns, the great ocean, Laṅkā, and the armies of monkeys and rākṣasas resound (_vinādayantau_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१६० ॥ विनादयन्तौ दिगादीन्प्रतिध्वनयन्तौ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विनाशयन्तौ दिगादीन् प्रतिध्वनयन्तौ ॥ १६५ ॥
 </details>
 </details>
 
@@ -8589,6 +9837,11 @@ demon in that battle.
 
 With his arms severed and his feet sliced off, opening wide his mouth that resembled the submarine mare-fire (_vaḍavāmukhābham_), he rushed impetuously at Rāma, roaring, just like Rāhu [rushing at] the moon in the sky.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दुद्राव राममिति । ऊरुशेषाभ्यामिदं । अन्यथेदं गमनं वक्ष्यमाणं पतनं च न संभवतः । राहुर्यथेति । चन्द्रमिव स्थितं रामं राहुर्यथा तथा कुम्भकर्ण इत्यर्थः ॥ १६६ – १६७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8600,6 +9853,12 @@ With his arms severed and his feet sliced off, opening wide his mouth that resem
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And sky and sea and hill and cave 
+In echoing roars their answer gave.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -8640,6 +9899,11 @@ ocean, in Lanka as also in the armies of monkeys and demons, Kumbhakarna's feet 
 
 Rāma filled his mouth with sharp-pointed arrows whose shafts were bound with gold (_hemapinaddhapuṅkhaiḥ_); with his mouth crammed full, he could not speak, but groaned with difficulty (_cukūja kṛcchreṇa_) and fainted away.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१६२ ॥ चुकूज । अव्यक्तेन शब्देनेति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8655,6 +9919,12 @@ Rāma filled his mouth with sharp-pointed arrows whose shafts were bound with go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then from his side the hero drew 
+A dart that like the tempest flew--
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -8730,6 +10000,16 @@ difficulty and even became unconscious.
 
 **166:** Rāma hurled at the night-stalker that shaft whose handsome butt was inlaid with diamonds and Jāmbūnada gold (_vajrajāmbūnadacārupuṅkham_), which blazed like the flaming sun and fire, and whose speed equaled Mahendra&#x27;s thunderbolt and lightning.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१६३ ॥ अरिष्टं रिपूणामशुभदम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अरिष्टं रिपूणामशुभप्रदं । अरिष्टे तु शुभाशुभे इत्यमरः ॥ १६८-१६९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8748,6 +10028,15 @@ That missile impelled by the rAghava's arm,
 illuminating the 10 quarters with its own blaze,  
 appearing like a flash of smokeless fire,  
 proceeded with energy equal to shakra's thunderbolt
+</details>
+
+<details><summary>Griffith</summary>
+
+No deadlier shaft has ever flown 
+Than that which Indra called his own--
+
+Nor could the giant's mail-armed neck 
+The fury of the missile check.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8791,6 +10080,16 @@ creation as also the destructive Kala, the Time-Spirit, and having its speed equ
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Propelled by Rāghava&#x27;s arm and illuminating the ten directions with its own radiance, that arrow—dreadful to behold like smokeless fire (_vidhūmavaiśvānarabhīmadarśanaḥ_) and terrible in its might like Śakra&#x27;s thunderbolt—sped forth.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१६५ ॥ शक्राशन्योरिव शक्राशनेरिव वा भीमो विक्रमो यस्य तं कुम्भकर्णं जगाम ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वैश्वानरः अग्निः ॥ १७०-१७१ ॥
 </details>
 </details>
 
@@ -8866,6 +10165,11 @@ of Indra's thunderbolt.
 
 Then he [Rāma] severed that head of the rākṣasa lord—which resembled the peak of a great mountain, had well-rounded fangs, and wore swinging, handsome earrings (_calacārukuṇḍalam_)—just as Purandara [Indra] of old [severed the head] of Vṛtra.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१६६ ॥ चले गते चारुणी रमणीये कुण्डले यस्मात्तच्चलचारुकुण्डलम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8922,6 +10226,16 @@ splendour, proceeded forward.
 
 Adorned with earrings, Kumbhakarṇa&#x27;s huge head shone like the moon standing in mid-sky at night-break when the sun has risen (_āditye &#x27;bhyudite_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१६७ ॥ कुम्भकर्णशिर इति । कुण्डलाभ्यामलंकृतं विनाकृतम् । ऽअलं भूषणपर्याप्तिशक्तिवारणवाचकम्ऽ इत्यमरः । कुम्भकर्णस्य शिरः । अरात्रौ प्रातःकाले आदित्ये उदिते गगनमध्यस्थचन्द्रमा इव निष्प्रभं भातीत्यर्थः । अयं श्लोकः प्रक्षिप्त इति बहवः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुंभकर्णेति । कर्तनवेगादुद्गतं गगने स्थितं । रात्रौ आदित्ये अदितिदेवताके पुनर्वसुनक्षत्रे तारकाद्वयात्मके । अभ्युदिते तन्मध्यगतश्चन्द्रमा इव बभावित्यर्थः ॥ १७२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8933,6 +10247,12 @@ Adorned with earrings, Kumbhakarṇa&#x27;s huge head shone like the moon standi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Through skin and flesh and bone it smote 
+And rent asunder head and throat.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -8975,6 +10295,16 @@ strong-holds, in the past, chopped off the head of Vritra, the demon of darkness
 
 Struck off by Rāma&#x27;s arrow, that mountain-like head of the rākṣasa fell; it smashed street-side mansions and city gates (_caryāgṛhagopurāṇi_) and brought down that lofty rampart (_prākāram uccam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१६८ ॥ उच्चं प्राकारं लङ्काया इति शेषः । शिरःकर्तनवेगोत्थितं लङ्कायां पपात । देहस्तु कर्तनवेगविलुठन्समुद्रे पपात पतितः । यद्यपि ऽतं ब्रह्मास्त्रेण सौमित्रिर्दर्दारारिद्विरोपमम् । स पपात महावीरो दिव्यास्त्राभिहतो रणे ॥ तं दृष्ट्वा वृत्रसंकाशं कुम्भकर्णं तरस्विनम् । गतासुं पतितं भूमौ राक्षसाः प्राद्रवन्भयात् ॥ ऽ इति महाभारतोक्त्या लक्ष्मणतः कुम्भकर्णवधः प्रतीयते तथापि न विरोधः । रामलक्ष्मणाभ्यां मिलित्वा तद्धनकरणात्, अतएव पूर्वं लक्ष्मणारानुचर इत्यत्र लक्ष्मणसहित इति व्याख्यातम् । प्राधान्याच्चात्र रामस्यैव तद्धन्तृत्वोक्तिः । लक्ष्मणसाहित्येन हननात्तु व्यासो लक्ष्मणस्य हन्तृत्वमुक्तवान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चर्याः प्राकारोपान्तकृप्तभटसंचारार्हप्रदेशाः ॥ १७३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8986,6 +10316,12 @@ Struck off by Rāma&#x27;s arrow, that mountain-like head of the rākṣasa fell
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Down with the sound of thunder rolled 
+The head adorned with rings of gold,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -9032,6 +10368,11 @@ consisting of twin-stars) has risen at the night.
 
 And that colossal rākṣasa [torso], towering like Himavat, then fell into the ocean (_toyanidhau_); it crushed huge crocodiles, prime fishes, and sea-serpents, and sank into the earth [on the ocean floor].
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रक्षः कबन्धरूपं । भूमिं तदा विवेश । भूमिमस्पृशदित्यर्थः ॥ १७५–१७८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -9043,6 +10384,12 @@ And that colossal rākṣasa [torso], towering like Himavat, then fell into the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And crushed to pieces in its fall 
+A gate, a tower, a massive wall.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -9104,6 +10451,15 @@ Shining like the sun freed from Rāhu's jaws while celestials rejoice and lotus-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Hurled to the sea the body fell: 
+Terrific was the ocean's swell,
+
+Nor could swift fin and nimble leap 
+Save the crushed creatures of the deep.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -9225,6 +10581,12 @@ Distressed by that mighty slaying of his, those proud kinsmen of the rākṣasa 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Thus he who plagued in impious pride
+The Gods and Bráhmans fought and died.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] स देवलोकस्य तमो निहत्य  
@@ -9272,6 +10634,11 @@ Vibhandaka.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Just as the sun, freed from the jaws of Rāhu (_rāhumukhād vimuktaḥ_), shines forth after dispelling the darkness of the celestial realm, so did Rāma shine forth in the midst of the Vānara army after slaying Kumbhakarṇa in battle.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वानरौघे वानरौघमध्ये ॥ १७९ ॥
 </details>
 </details>
 
@@ -9339,6 +10706,11 @@ lion.
 
 And the multitudinous Vānaras attained great joy; with faces that seemed to wear the form of awakened lotuses (_prabuddhapadmapratimair ivānanaiḥ_), they honored the prince Rāghava, who had achieved his desired triumph (_iṣṭabhāginam_), now that the foe of terrible might was slain.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रबुद्धपद्मप्रतिमैरिति । प्रतिमाशब्दोत्र रूपवचनः नतु सदृशवचनः इवशब्दप्रयोगात् । इष्टभागिनं जयरूपेष्टभाजम् ॥ १८० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -9350,6 +10722,14 @@ And the multitudinous Vānaras attained great joy; with faces that seemed to wea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Glad were the hosts of heaven, and long
+The air re-echoed with their song. [^gr6_6_67_p6_n1]
+
+[^gr6_6_67_p6_n1]: I have abridged this long Canto by omitting some vain repetitions, commonplace epithets and similes and other unimportant matter. There are many verses in this Canto which European scholars would rigidly exclude as unmistakeably the work of later rhapsodists. Even the reverent Commentator whom I follow ventures to remark once or twice: Ayam s'loka prak shipta iti bahavah, 'This s'loka or verse is in the opinion of many interpolated.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -9410,6 +10790,11 @@ darkness, duly getting delivered from the mouth of Rahu.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having slain in battle Kumbhakarṇa, the crusher of the armies of the gods, who had never at any time been vanquished in great wars (_kadācanājitam_), the elder brother of Bharata rejoiced, just like the lord of the immortals after slaying the great Asura Vṛtra.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पराजितश्रमं व्यक्तश्रमं । अत्र सर्गे अधिकाः केचन श्लोकाः क्वापि क्वापि दृश्यन्ते ते न व्याख्याताः । अस्मिन्सर्गे सार्धषट्षष्ट्युत्तरशतश्लोकाः ॥ १८१ ॥
 </details>
 </details>
 

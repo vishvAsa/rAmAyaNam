@@ -44,6 +44,23 @@ Standing on the tip of his big toe for a full year, Bhagīratha propitiates Lord
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+When that god of gods had gone away, Bhagīratha, O Rāma, pressing the earth with his thumb, spent a year in adoring Śiva.
+</details>
+
+<details><summary>Griffith</summary>
+
+The Lord of life the skies regained: 
+The fervent king a year remained
+
+With arms upraised, refusing rest 
+While with one toe the earth he pressed,
+
+Still as a post, with sleepless eye, 
+The air his food, his roof the sky.
+</details>
+
 <details><summary>मूलम्</summary>
 
 देवदेवे गते तस्मिन् सोऽङ्गुष्ठाग्रनिपीडिताम् ।  
@@ -99,6 +116,24 @@ Bhageeratha stood on one big-toe with an unwavering intent and bodily
 
 After Brahmā’s departure, Bhagīratha stands for a year supporting his weight solely on the tip of his left big toe (_vāmapādāṅguṣṭhāgramātrāśritām_, **Śiromaṇi**) while meditating upon Śiva (_samupāsata = samupāsta_, **Tilaka**). **Govindarāja** and **Śiromaṇi** note that the twin titles _umāpatiḥ paśupatiḥ_ indicate that Śiva appeared accompanied by Goddess Umā and Nandīśvara, promising to receive Himavān’s daughter upon his head.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+देवदेव इति । उपासत उपास्त । उमापतिमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ब्रह्मगमनोत्तरकालिकं भगीरथवृत्तमाह देवेति । देवदेवे देवपूज्ये तस्मिन्  
+ब्रह्मणि गते सति हे राम स भगीरथः अङ्गुष्ठाग्रनिपीडितां  
+वामपादाङ्गुष्ठाग्रमात्राश्रितां वसुमतीं पृथिवीं कृत्वा संवत्सरमुपासत ।  
+गणकार्यस्यानियत्वात् शप्श्रुतिः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ भगीरथस्य गङ्गावतरणयात्राशेषकथनम्--देवदेव इत्यादि । आजानजानामपि देवानां देवः, सर्वालङ्कारोपचारभूतिकृत्यविमुक्ततानीत्यादियोगाद्देवतानामीशस्स्वेशित्रनुग्रहादित्युच्यमानदिविदेवधर्मत्वसम्पादकः । अङ्गुष्ठाग्रेति । एकाङ्गुष्ठाग्रेणेति यावत् । उपासतेति । छान्दसं बहुवचनम् । उमापतिमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -108,6 +143,22 @@ After Brahmā’s departure, Bhagīratha stands for a year supporting his weight
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And when the yea was complete, Umā’s lord, Paśupati, worshipped of all the worlds, spoke to the king, saying,
+
+O foremost of men, I am well pleased with you: I will do what will before your welfare.
+</details>
+
+<details><summary>Griffith</summary>
+
+Tho year had past. Then Umá's lord, 
+King of creation, world adored,
+
+Thus spoke to great Bhagirath: 'I 
+Well pleased thy wish will gratify,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -149,6 +200,13 @@ On completion of one year, he who is venerated by all worlds, the consort
 
 “Then, when a full year had been completed (_atha saṃvatsare pūrṇe_), the Lord of Umā, the Lord of all beings, who is bowed to by all the worlds (_sarvalokanamaskṛtaḥ umāpatiḥ paśupatī_), spoke thus to the king (_rājānam idam abravīt_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथ उपासनानन्तरं संवत्सरे पूर्णे सति सर्वलोकनमस्कृतः उमापतिः  
+पशुपतिः शिवो राजानं भगीरथमिदमब्रवीत् उमापतिः पशुपतिरित्युक्त्या  
+उमानन्दीश्वरयोः साहित्यं शिवस्य सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -158,6 +216,17 @@ On completion of one year, he who is venerated by all worlds, the consort
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+I will hold the Mountain’s daughter on my head.
+</details>
+
+<details><summary>Griffith</summary>
+
+And on my head her waves shalll fling 
+The daughter of the Mountains' King!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -197,6 +266,37 @@ Oh, best one among humans, I am delighted with your unwavering effort,
 
 “‘I am pleased with you, O best of men, and I shall accomplish what is dear to you (_prītas te ’haṃ naraśreṣṭha kariṣyāmi tava priyam_): upon my head I shall sustain the daughter of the king of mountains (_śirasā dhārayiṣyāmi śailarājasutām aham_)!’
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रीत इति । प्रियं करिष्यामीत्येतद्विवृणोति--शिरसेति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह प्रीत इति । हे नरश्रेष्ठ अहं ते प्रीतः  
+त्वद्विषयकप्रीतिमानतस्तव प्रियमीप्सितं करिष्यामि । प्रियमेव निर्दिशन्नाह  
+शैलज्येष्ठसुतां गङ्गामहं शिरसा धारयिष्यामि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रीतस्ते ऽहं नरश्रेष्ठ करिष्यामि तव प्रियम् ।
+
+\[तमब्रवीन्नृपवरो गङ्गां धारय वै हर ॥
+
+इत्युक्तो वचनं भर्गः करिष्यामि प्रियं तव ।\]
+
+शिरसा धारयिष्यामि शैलराजसुतामहम् ॥ ३ ॥
+
+१ततो हैमवती ज्येष्ठा सर्वलोकनमस्कृता ।
+
+तथा सतिमहद्रूपं कृत्वा वेगं च दुस्सहम् ॥ ४ ॥
+
+आकाशादपतद्राम शिवे शिवशिरस्युत ।
+
+तथा सतीति । ईश्वरेण धारणाङ्गीकारे सतीत्यर्थः । शिवेशोभने । उतअनन्तरम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -207,6 +307,17 @@ Oh, best one among humans, I am delighted with your unwavering effort,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then, O Rāma. that one bowed to by all creatures, the elder daughter of Himavat, assuming an exceedingly mighty shape, with irresistible impetus precipitated herself from the welkin upon Śiva’s gracious head.
+</details>
+
+<details><summary>Griffith</summary>
+
+He stood upon the lofty crest 
+That crowns the Lord of Snow,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -259,6 +370,37 @@ Afterwards, she who is reverenced by all the worlds and who is the
 
 Both **Tilaka** and **Govindarāja** gloss the first _śive_ as ‘auspicious’ or ‘pure’ (_śobhane, śuddhe_), qualifying Śiva’s head (_śivaśirasi_). Why did Gaṅgā assume a colossal form and unbearable speed? As vv. 5cd–6ab explain, she was _paramadurdharā_ (‘impossible for anyone else to sustain’) and plotted to carry Śaṅkara himself down into Pātāla.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदा सातीति । ईश्वरेण धारणाङ्गीकारे कृते । गर्वादित्यर्थः ।
+
+शिवे शोभने । तादृशरूपकरणे हेतुमाह—अचिन्तयदिद्यादि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति, अर्द्धत्रयमेकान्वयम् । हैमवती हिमवत्कन्या । शिवे शुद्धे । उतेति  
+प्रसिद्धौ
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदेति ईश्वरेण धारणाङ्गीकारे कृते, गर्वादित्यर्थः । शिवे शोभने
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । तदा धारणप्रतिज्ञानन्तरकाले सर्वलोकनमस्कृता ज्येष्ठा हैमवती  
+हिमवत्कन्या स प्रसिद्धा गङ्गा अतिमहद्रूपं दुःसहं महद्वेगं च कृत्वा ततः  
+गङ्गाभवनत्वेन प्रसिद्धादाकाशात् शिवे सकलकल्याणमूलभूतशिवशिरसि उत  
+वितर्केणापतत् । सार्धश्लोक एकान्वयी
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ननु महद्रूपं वेगं दुस्सहं च किमर्थमकरोदित्यतः--अचिन्तयदित्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -268,6 +410,17 @@ Both **Tilaka** and **Govindarāja** gloss the first _śive_ as ‘auspicious’
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And that divine one, Gaṅgā, exceedingly difficult to sustain, thought, ‘I will enter the nether regions, carrying off Śaṅkara by my streams.’
+</details>
+
+<details><summary>Griffith</summary>
+
+And bade the river of the Blest 
+Descend on earth below.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -313,6 +466,13 @@ She who is an extremely unendurable river that goddess Ganga even speculated
 
 “—and plunged from the sky, O Rāma, upon the auspicious head of Śiva (_ākāśād apatad rāma śive śivaśirasy uta_). For that goddess Gaṅgā, supremely difficult to sustain, thought to herself (_acintayac ca sā devī gaṅgā paramadurdharā_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वितर्कमेव निर्दिशन्नाह अचिन्तयदिति । स्रोतसा शङ्करमागृह्यैव पातालमहं  
+विशामीति परमदुर्धरा सा देवी गङ्गा अचिन्तयत् । चकार इत्यर्थकः हिरेवार्थकः  
+। एतेन गङ्गायाः शिवे प्रीत्यतिशयः खेलनेच्छा च सूचिता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -322,6 +482,11 @@ She who is an extremely unendurable river that goddess Ganga even speculated
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Knowing her proud intention, the adorable Hara waxed wroth; and the three-eyed deity set his heart upon enveloping Here
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -372,6 +537,38 @@ Discerning her egotism god Shiva is infuriated, and then on his part
 
 **Tilaka** and **Govindarāja** point out the archaic double sandhi in _tasyāvalepanam_ (_tasyāḥ_ + _avalepanam_, ‘her pride’, _garvam_, with **Govindarāja** citing _Amarakośa_), which prompts Hara to humble her.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्यावलेपनमिति संधिरार्षः । अवलेपनं स्वस्यापि स्रोतसाभिभवनचिन्तारूपं गर्वम् ।
+
+तिरोभावयितुं जटामण्डले तिरोधानेनाभिभूतां कर्तुम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्या इति । वलेपनं गर्वम् । वष्टि भागुरिः--"इत्यल्लोपः । तिरोभावयितुं  
+तिरोहितां कर्त्तुम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्या इति । तस्या वलेपनं गर्वम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्या इति । तदा गङ्गाविचारसमये एव तस्याः गङ्गायाः लेपनं खेलनेच्छावृद्धिं  
+ज्ञात्वा क्रुद्धो व क्रुद्ध इव भगवान् अतिसामर्थ्यविशिष्टस्त्रिनयनो हरः  
+तिरोभावयितुं स्वशिरसि गङ्गां गोपयितुं बुद्धिं निश्चयं चक्रे एतेन  
+शिवस्यापि खेलनेच्छा सूचिता । तुशब्द एवार्थे वशद इवार्थे अत एव सन्धौ  
+नार्षकल्पना
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तस्यावलेपनमिति । छान्दसस्सन्धिः । अवलेपनंस्वस्यापि स्रोतसा ऽभिभवनचिन्तारूपं गर्वम् । तिरोभावयितुंतिरोहितांअभिभूतां कर्तुम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -390,6 +587,39 @@ Resolving to conceal her, the three-eyed Rudra traps Gaṅgā for many years wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Rāma, as that sacred one plunged upon Rudra’s holy head of tangled locks, resembling Himavat she could by no means reach the earth, despite all her endeavours; nor did she obtain egress from under the matted locks.
+</details>
+
+<details><summary>Griffith</summary>
+
+Himálaya's child, adored of all, 
+The haughty mandate heard,
+
+And her proud bosom, at the call, 
+With furious wrath was stirred.
+
+Down from her channel in the skies 
+With awful might she sped
+
+With a giant's rush, in a giant's size. On S'iva's holy head.
+
+'He calls me,' in her wrath she cried, 
+'And all my flood shall sweep
+
+And whirl him in its whelming tide 
+To hell's profoundest deep.
+
+He held tne river on his head, 
+And kept her wandering, where,
+
+Dense as Himalaya's woods, were spread 
+The tangles of his hair. [^gr1_1_44_p1_n1]
+
+[^gr1_1_44_p1_n1]: S'iva.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -461,6 +691,35 @@ Though she strove hard in one way or another to reach the earth that
 
 Trapped inside the Himavān-like cavern of Rudra’s matted locks (_jaṭāmaṇḍalam eva gahvaraṃ guhā_, **Govindarāja**), Gaṅgā wanders for many years. On _jaṭāmaṇḍalam antataḥ_, **Tilaka** explains that even when she reached the outer edge (_tatprāntam āgatāpi_), the Lord’s _māyā_ created the illusion that she was still in the middle (_prāntabhāge ’pi tanmadhyatvabhramasya māyayā bhagavatotpādanāt_)—a divine _līlā_ humbling her pride.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जटामण्डलेन गह्वरे दुष्प्रवेशे । निर्गमे यत्नमास्थितापि महीं गन्तुं नाशक्नोदित्यन्वयः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सेति । जटामण्डलगह्वरे जटामण्डलेन । हिमवत् हिमबिन्दुवत् पतिता
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । हे राम पुण्या परमपवित्रत्वहेतुभूता सा गङ्गा पुण्ये  
+अतिपवित्रत्वहेतुभूते हिमवत्प्रतिमे
+
+हिमवान् प्रतिमा सदृशो यस्य तस्मिन् जटामण्डलगह्वरे तस्मिन्प्रसिद्धे  
+रुद्रस्य शिवस्य मूर्धनि पतिता
+
+सेति । यत्नमास्थिता सा गङ्गा महीं गन्तुं कथञ्चिन्नाशक्नोत् । तत्र हेतुः  
+यतः जटामण्डलमोहिता सा गङ्गा निर्गमं मार्गं नैव लेभे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+जटामण्डलेन गह्वरेदुष्प्रवेशनिर्गमे
+
+यत्नमास्थिता ऽपि महीं गन्तुं नाशक्नोत् । अन्ततः निर्गमनंजटामण्डलाद्बहिर्निर्गमनमपि न लभे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -470,6 +729,26 @@ Trapped inside the Himavān-like cavern of Rudra’s matted locks (_jaṭāmaṇ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And she wandered there for many a year.
+</details>
+
+<details><summary>Griffith</summary>
+
+No way to earth she found, ashamed, 
+Though long and sore she strove,
+
+Condemned, until her pride were tamed, 
+Amid his locks to rove.
+
+There, many lengthening seasons through, 
+The wildered river ran:
+
+Bhagirath saw it, and anew 
+His penance dire began.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -517,6 +796,30 @@ Goddess Ganga whirled round and round in the coils of tufts alone for
 
 “Unable to find any outlet even from the outer edge of that circle of matted locks (_naiva sā nirgamaṃ lebhe jaṭāmaṇḍalam antataḥ_), the goddess wandered round and round right there for many cycles of years (_tatraivābabhramad devī saṃvatsaragaṇān bahūn_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नैवेति । जटामण्डलं भ्रान्त्वा प्रान्तमागताप्यन्ततस्तत्प्रान्तभागतोऽपि निर्गमं न लेभे । प्रान्तभागेऽपि तन्मध्यत्वभ्रमस्य मायया भगवतोत्पादनात् । यद्यपि ब्रह्मैव मायया गङ्गाजलरूपमिति पुराणेतिहासादिषु प्रसिद्धम्, तस्य चाहं ममेत्यभिमानहीनस्यायमहंकारः, शिवस्य च तादृशस्य तत्पराभवाहंकारोऽत्यन्तममुचितस्तथा तादृश्या गङ्गायाः प्रान्तभागे मध्यत्वभ्रमोऽप्यत्यन्तममुचितः, अतएवोक्तमन्यत्र—ऽपरमात्मा शिवो ह्यन्यस्तस्मादन्या च जाह्नवी । इति यः सेवते गङ्गां न स मोक्षस्य भाजनम् ॥ ऽ इति, तथापि लीलामात्रत्वाददोषः । शिवविष्ण्वोः परस्परमुपास्योपासकभाववदिति बोध्यम् । तर्हि किं कृतवती तत्राह— तत्रैवेति । अबभ्रमत् । आर्षत्वात्सन्वद्भावं न ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्रैवाबम्भ्रमद्देवी संवत्सरगणान् बहून् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्रेति । देवी गङ्गा बहून्संवत्सरगणान् तत्र शिवसूर्धन्येव अबभ्रमत्  
+अवाभ्रमत् आगमशास्त्रस्यानित्यत्वादड्विरहः तां देवीं तत्र शिवशिरस्येव  
+अपश्यत् अत एव परमं तपः पुनः आस्थितः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तर्हि किं कृतवतीत्यत्रोच्यते--तत्रैवेत्यादि । अबभ्रमदिति । भ्रान्ता ऽभूत् । सन्वदित्वाभावः छान्दसः । अथ जटया तिरोहितां गङ्गां अपश्यन् भगीरथः पुनश्च तत्र तत्प्राप्तिविषये हरमुद्दिश्य परमं तप आस्थितः ॥ ९ ॥
+
+(१ बभ्रमत्ङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -526,6 +829,17 @@ Goddess Ganga whirled round and round in the coils of tufts alone for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And finding Gaṅgā in this plight, Bhagīratha became again engaged in high austerities. And thereupon Śiva, O descendant of Raghu, was exceedingly gratified; and cast Gaṅgā off in the direction of the Binḍu lake.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then S'iva, for the hermit's sake, 
+Bade her long wanderings end,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -579,6 +893,24 @@ Oh, Rama, the legatee of Raghu, with that ascesis of Bhageeratha god
 
 Seeing Gaṅgā hidden inside the forest of Śiva’s locks (_jaṭāṭavītirohitām_, **Tilaka**), Bhagīratha performs supreme penance again until Hara releases her toward _Bindusaras_—which all three commentators identify as a sacred lake on Mount Himavān fashioned by Brahmā (_himavatsthitabrahmanirmitasaroviśeṣam_)—where she parts into seven streams.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ तां जटाटवीतिरोहितां गङ्गां भगीरथोऽपश्यत् । पुनश्च तत्र तत्प्राप्तिविषये हरमुद्दिश्य परमं तप आस्थितः । स हरः । तेन तपसा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्रेति । अबम्भ्रमत् पुनःपुनरभ्रमत् । यङ्लुगन्ताल्लङ् । आस्थितः राजेति  
+शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अनेनेति । हे रघुनन्दन । अनेन भगीरथतपसा हरः अत्यर्थमत्यन्तं तोषितः आसीत्  
+अत एव ततः स्वजटातः बिन्दुसरः ब्रह्मनिर्मितहिमवदेकदेशवर्ति सरोविशेषं  
+प्रति गङ्गां विससर्ज
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -588,6 +920,20 @@ Seeing Gaṅgā hidden inside the forest of Śiva’s locks (_jaṭāṭavītiro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And as she was let off seven streams branched out from her.
+</details>
+
+<details><summary>Griffith</summary>
+
+And sinking into Vindu's lake 
+Her weary waves descend.
+
+From Gangá, by the God set free, 
+Seven noble rivers came;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -610,6 +956,26 @@ Seeing Gaṅgā hidden inside the forest of Śiva’s locks (_jaṭāṭavītiro
 
 “Thereupon Hara released Gaṅgā toward the lake Bindusaras (_visasarja tato gaṅgāṃ haro bindusaraḥ prati_); and as she was being released, seven streams sprang forth (_tasyāṃ visṛjyamānāyāṃ sapta srotāṃsi jajñire_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततस्तुष्टः सन्हरो बिन्दुसरः प्रति हिमवत्स्थितब्रह्मनिर्मितसरोविशेषं प्रति गङ्गां विससर्जेत्यन्वयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्यामिति । तस्यां गङ्गायां विसृज्यमाणायां सत्यां सप्तस्रोतांसि जज्ञिरे  
+तेषां स्रोतसां नामानि निर्दिशन् वृत्तमाह ह्रादिनीनामा तथैव पावनीनामा च  
+तथैव नलिनीनामा अ आसीदिति शेषः । गङ्गा शिवजलाः गङ्गैव शिवानि जलानि यासु  
+ताः अत एव शुभाः सकलशुभहेतुभूताः तिस्रः ह्रादिन्यादयः प्राचीं दिशं जग्मुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ततः अनेन तपसा हरः तोषितश्चासीत् । ततस्तुष्टस्सन् हरो बिन्दुसरः प्रति, हिमवति ब्रह्मनिर्मितसरोविशेषो बिन्दुसरः, तत्प्रति विससर्ज
+
+तस्यामित्यादिना त्रिपथगमनं भगीरथतपोहेतुकमुक्तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -619,6 +985,15 @@ Seeing Gaṅgā hidden inside the forest of Śiva’s locks (_jaṭāṭavītiro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Hládiní, Pávaní, and she 
+Called Naliní by name:
+
+These rolled their lucid waves along 
+And sought the eastern side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -687,6 +1062,20 @@ While Sucakṣuḥ, Sītā, and Sindhu flow westward, the seventh stream follows
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+And the three streams of the excellent Gaṅgā of auspicious waters took an easterly direction; while the Sucakṣu, the Sītā, and that mighty river the Sindhu flowed on the auspicious west.
+</details>
+
+<details><summary>Griffith</summary>
+
+Suchakshu, Sítá fair and strong, 
+And Sindhu's mighty tide--
+
+These to the region of the west 
+With joyful waters sped:
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] सुचक्षुश्चैव सीता च सिन्धुश्चैव महानदी ।  
@@ -739,6 +1128,24 @@ Also thus Sucakshu, Seetha, and the excellent river Sindhu are the
 
 With three streams flowing east (v. 12), three flowing west (_Sucakṣuḥ_, _Sītā_, and _Sindhu_), and the seventh following Bhagīratha south toward the ocean, **Tilaka** and **Govindarāja** observe that vv. 12–15 answer Rāma’s earlier question (Sarga 35) as to why Gaṅgā is called _Tripathagā_: both because she courses in three directions (_diktrayagamanāt_) and because she traverses three cosmic realms—heaven, Śaṅkara’s head, and earth (_svargākāśabhūmigamanāt_, v. 15cd).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुचक्षुरिति । प्रसिद्धा सुचक्षुः प्रसिद्धा सीता च प्रसिद्धा सिन्धुश्च  
+महानदी आसीदिति शेषः । एताः प्रसिद्धाः शुभोदकास्तिस्रो ऽपि प्रतीचीं  
+दिशमेव जग्मुः । तुचैवशब्दाः प्रसिद्धार्थाः । एकस्तुशब्दो ऽप्यथर्कः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+१ तिस्रस्त्वेता दिशं जग्मुः प्रतीचीं तु शुभोदकाः ।
+
+सप्तमी चान्वगात्तासां भगीरथमथो नृपम् ॥ १३ ॥
+
+एतेन त्रीन् पथः केन हेतुनेत्यस्योत्तरं जातमेव ॥ १३ ॥
+
+(१ एतदनन्तरं--ऽतथैव चालिका नाम विश्रुता लोकपावनी ।ऽ इत्यधिकं क्कचित्ङ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -750,6 +1157,19 @@ With three streams flowing east (v. 12), three flowing west (_Sucakṣuḥ_, _S�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the seventh followed Bhagīratha’s car. And that royal saint, the exceedingly puissant Bhagīratha, mounted on a superb car, went before; and Gaṅgā followed him. And she descended from the welkin upon Śaṅkara’s head, thence alighting upon the earth.
+
+And there her waters flowed with thundering sounds.
+</details>
+
+<details><summary>Griffith</summary>
+
+The seventh, the brightest and the best, 
+Flowed where Bhagírath led.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -832,6 +1252,43 @@ The River Ganga is also called as *tripathagaa* 'she courses
 
 **15:** “—drove ahead, resplendent with great energy, while Gaṅgā followed after him (_prāyād agre mahātejā gaṅgā taṃ cāpy anuvrajat_). Having descended from the sky onto Śaṅkara’s head, and from there onto the earth (_gaganāc chaṅkaraśiras tato dharaṇim āgatā_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतेन भगीरथरथपोहेतुकं त्रिपथगमनमुक्तम् । अथ चरितप्रश्नोत्तरमाह—भगीरथोऽपीति ।
+
+अनुव्रजदित्यडभाव आर्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भगीरथो ऽपीति । स्यन्दनं रथम् । अनुव्रजत् अन्वव्रजत् । अत्र  
+स्वर्गाकाशभूमिगमनात् त्रिपथगात्वमित्येके, दिक्त्रयगमनादित्यपरे
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत्रेति । अबम्भ्रमत् पुनः पुनरभ्रमत् । अनेन भगीरथेन अनुव्रजत् । अडभाव आर्षः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सप्तमीति । अथो ऽनन्तरं तासां सप्तानां स्रोतोव्यक्तीनां मध्ये सप्तमी तु  
+भगीरथं नृपमन्वगात् । दिव्यं स्यन्दनमास्थितो महातेजाः राजर्षिः भगीरथो ऽपि  
+अग्रे गङ्गायाः पुरतः प्रायात् गङ्गा तं रथस्थमपि अनुव्रजत्  
+आगमशास्त्रस्यानित्यत्वादड्विरहः । सार्धश्लोक एकान्वयी । एकश्चस्त्वर्थे  
+द्वितीयश्चकारो ऽप्यर्थकः
+
+गङ्गागमनप्रकारं वर्णयन्नाह गगनादिति । गगनात् शङ्करशिर आगता ततः  
+शङ्करशिरसो धरणिं पृथिवीमागता तत्र धरण्यां तीव्रशब्दपुरस्कृतं  
+तीव्रोत्युग्रः शब्दः पुरस्कृतः अग्रे गतो यस्य तत् जलं गङ्गातोयं व्यसर्पत  
+विशेषतो ऽचलत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अतः परं ऽकर्मभिः कैस्समन्विताऽ इति बहुवचनदर्शितचरितभेदप्रश्नस्योत्तरम्--भगीरथो ऽपीत्यादि । तं चापीति । प्रागुत्तरदिशीव दक्षिणाञ्जिगमिषुञ्चाप्यनुव्रजत् । अडभाव आर्षः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -842,6 +1299,26 @@ The River Ganga is also called as *tripathagaa* 'she courses
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And earth looked beautiful with swarms of fallen and falling fishes, and tortoises, and porpoises.
+</details>
+
+<details><summary>Griffith</summary>
+
+On S'iva's head descending first 
+A rest the torrents found:
+
+Then down in all their might they burst 
+And roared along the ground.
+
+On countless glittering scales the beam 
+Of rosy morning flashed,
+
+Where flsh and dolphins through the stream 
+Fallen and falling dashed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -892,6 +1369,32 @@ The earth then verily shone forth with the shoals of fish, schools
 
 **Tilaka** notes that her double drop from heaven to Śiva’s head and thence to earth explains why her waters surge with a deafening roar (_tīvraśabdapuraskṛtam_). **Śiromaṇi** distinguishes _patadbhiḥ_ (aquatic creatures currently cascading in mid-air) from _patitaiḥ_ (those already fallen upon the ground).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तीव्रशब्दपुरस्कृतमित्यत्र हेतुर्गगनादित्यादिनोक्तः । शिशुमारः कप्याकारो जलचरविशेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मत्स्येति । शिंशुमारः अम्बुकरी । "शिंशुमारस्त्वम्बुकरी" इति वैजयन्ती ।  
+अन्यैः जलजन्तविशेषैः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मत्स्येति । पतद्भिः वर्तमानकालिकपतनाश्रयैः पतितैर्भूतकालिकपतनाश्रयैश्च  
+मत्स्यादिसङ्घैः शिंशुमारगणैः शिंशुमारो ऽम्बुकरी तत्समूहैश्च  
+तथान्यैरनेकविधैर्जलचरैर्वसुन्धरा पृथ्वी व्यरोचत ऽशिंशुमारो ऽम्बुकरीऽ इति  
+वैजयन्ती
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तीव्रशब्दपुरस्कृतमित्यत्र हेतुः--गगनादित्यादि
+
+"शिंशुमारस्त्वम्बुकपिः" इति वैजयन्ती । कप्याकारो जलचरविशेष इत्यार्थः । पतद्भिरिति वर्तमानप्रयोगः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -902,6 +1405,23 @@ The earth then verily shone forth with the shoals of fish, schools
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then celestials and saints and Gandharvas and Yakṣas and Siddhas mounted on excellent elephants and horses and cars resembling cities, looked on Gaṅgā descending upon earth.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then bards who chant celestial lays 
+And nymphs of heavenly birth
+
+Flocked round upon that flow to gaze 
+That streamed from sky and earth.
+
+The Gods themselves from every sphere, 
+Incomparably bright,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -981,6 +1501,36 @@ Some of the gods with aircrafts that are like cities in their shape
 
 **Tilaka** and **Govindarāja** gloss _gaganāt_ here specifically as ‘from the sky of Rudra’s matted locks’ (_rudrajaṭāgaganāt_) and _gām_ as the earth (_bhūmim_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गगनाद्द्द्वां गताम् । रुद्रजटाकाशाद्भुवमित्यर्थः । विमानैरित्यादेश्चरन्त इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । गगनात् रुद्रजटागगनात् । गां भूमिम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । तदा गङ्गागमनकाले ततः गङ्गालोकत्वेन प्रसिद्धात् गगनात् गां  
+पृथ्वीं गतां प्राप्तां गङ्गां तत्र गगने स्थितास्ते देवादयस्तथा  
+यक्षसिद्धगणाः व्यलोकयन्त
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गगनात् गां गतामिति । रुद्रजटाकाशात् भुवमित्यर्थः
+
+गजवरैरिति । चरन्त इति शेषः । गगनशब्देन मेधा लक्ष्यन्ते । पारिप्लवो यानभेदः (शिबिकादिभेदः) शिबिकादिरूपः कुबेरादेः तं गताः । द्वितीयासमासः ॥ १८ ॥
+
+(घारिप्लवं संभ्रमं गतैरिति विमानादिविशेषणम्गो)
+
+(१ र्नगराकारैःङ)
+
+(गतैःङ)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -999,6 +1549,17 @@ Eager deities gather in the cloudless sky, which blazes like a hundred suns from
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the celestials stationed on cars were struck with surprise; and all creatures marvelled at the excellent descent of Gaṅgā.
+</details>
+
+<details><summary>Griffith</summary>
+
+Borne in their golden cars drew near 
+To see the wondrous sight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1058,6 +1619,42 @@ The gods whose animation is unlimited, and who are anxious to see the
 
 On _pāriplavagatāḥ_, **Tilaka** records two views: either the deities were ‘seized with excited flurry’ (_saṃbhramaṃ gatāḥ_, adopted by **Govindarāja** and **Śiromaṇi** as an adjective to _vimānaiḥ_) or they rode in palanquins (_śibikādiyānasthāḥ_). As the gods streak across the cloudless sky (_gatatoyadam_), the brilliance of their ornaments makes the firmament blaze like a hundred suns.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पारिप्लवगताः संभ्रमं गताः । संभ्रमं प्राप्ता इत्यर्थ इत्येके । पारिप्लवो यानभेदः शिबिकादिरूपः । शिबिकादियानस्था इत्यर्थ इत्यन्ये ।
+
+देवगणा वस्वादयः । संपतद्भिरागच्छद्भिः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विमानैरिति । नगराकारैः नगरवद्विपुलैः । पारिप्लवगतैः पारिप्लवं सम्भ्रमं  
+गतैरिति विमानादिविशेषणम् । तत्र गङ्गापतनप्रदेशे । विष्ठिताः विशेषेण  
+स्थिताः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विमानैरिति । गगनाकारैः गगनवद्विपुलैरित्यर्थः । पारिप्लवगताः पारिप्लवं सम्भ्रमम्, गताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विमानैरिति । पारिप्लवगतैः पारिप्लवः सम्भ्रमः स गतः प्राप्तो येभ्यः  
+गगनाकारैः विपुलत्वेन गगनसदृशैर्विमानैस्तथा हयैः गजवरैरपि तत्र आकाशे एव  
+विष्ठिताः गङ्गादर्शनकामनया संस्थिताः । चशब्द एवार्थे
+
+तदिति । अद्भुततममत्यन्तविलक्षणमत एव उत्तमं सर्वश्रेष्ठं किञ्च  
+उत्तममुत्कर्षेण दर्शनाकाङ्क्षोत्पादकं तत् प्रसिद्धं लोके गङ्गापतनं  
+दिदृक्षवः अमितौजसः अपरिमेयपराक्रमाः देवगणाः समीयुः स्वस्ववाहनेभ्यः  
+उत्तीर्य गङ्गासमीपं प्रापुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अमितौजसो देवगणाः इत्यनेन वस्वादय उच्यन्ते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1067,6 +1664,20 @@ On _pāriplavagatāḥ_, **Tilaka** records two views: either the deities were �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And eager to witness the spectacle, celestial hosts of immeasurable energy thither and the effulgence of their ornaments, the firmament free from clouds, shone as if with an hundred suns.
+</details>
+
+<details><summary>Griffith</summary>
+
+The cloudless sky was all aflame 
+With the light of a hundred suns
+
+Where'er the shining chariots came 
+That bore those holy ones.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1107,6 +1718,23 @@ On _pāriplavagatāḥ_, **Tilaka** records two views: either the deities were �
 
 “—the hosts of gods of immeasurable splendor assembled together, eager to watch (_didṛkṣavo devagaṇāḥ samīyur amitaujasaḥ_). With the thronging hosts of gods and the blazing radiance of their ornaments (_sampatadbhiḥ suragaṇais teṣāṃ cābharaṇaujasā_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तन्मूलिकामुपमामाह—शतादित्यमिवेति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सम्पतद्िभरिति । सम्पतद्भिं द्रुतमागच्छद्भिः सुरगणैस्तेषामाभरणौजसा च  
+गततोयदं अभ्ररहितं गगनं शतादित्यं शतमादित्या यस्मिन् तदिव आभाति अशोभत  
+"वर्तमानसामीप्ये " इति भूते लट्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+उक्तविशेषणमूलमुपमानं--सम्पतद्भिरित्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1116,6 +1744,20 @@ On _pāriplavagatāḥ_, **Tilaka** records two views: either the deities were �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the sky was graced with fast-fleeting porpoises and serpents and fishes resembling playing lightning; and the welkin scattered with pale foam-flakes by thousands, appeared as if it was scattered with autumnal clouds swarming with cranes.
+</details>
+
+<details><summary>Griffith</summary>
+
+So flashed the air with crested snakes 
+And fish of every hue
+
+As when the lightning's glory breaks 
+Through fields of summer blue.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1164,6 +1806,28 @@ At that time, with the falling and rising of scores of porpoises and
 
 All three commentators admire Vālmīki’s cascade of similes: leaping dolphins, serpents, and flashing fish flung into the air (_vikṣiptair niḥsṛtaiḥ_) look like bolts of lightning (_vidyudbhir iva_), while white crests of foam (_pāṇḍuraiḥ salilotpīḍaiḥ phenaiḥ_) scattered a thousandfold by the wind resemble autumn clouds (_śāradābhraiḥ_) and flying flocks of swans (_haṃsasamplavaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विक्षिप्तैर्निःसृतैः । विद्युच्छब्दः पुंलिङ्गोऽप्येतत्त्रामाण्यात् । सलिलोत्पीडैः फेनै सहस्रधाकरणं वाय्वाद्युपाधित आकाशमभवत् । व्याप्तमिति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शिंशुमारेति । शिंशुमारः नक्रः । विक्षिप्तैः परितः स्रुतैः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शिंशुमारेति । तदा तस्मिन् काले एव विद्युद्भिरिव शिंशुमारोरगगणैः  
+अम्बुकरिसर्पसमूहैः चञ्चलैः मीनैरपि विक्षिप्तं व्याप्तमाकाशमभवत् । चशब्द  
+एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विक्षिप्तैः--निस्सृतैरिति यावत् । विद्युच्छब्दो ऽपि पुल्लिङ्गः, लिङ्गमशास्यमिति प्रयोगैकावसेयत्ववादाल्लिङ्गस्य । कथं तर्हि विद्युदादेर्नियतलिङ्गपाठः ? प्रायो ऽभिप्रायादित्येव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1173,6 +1837,20 @@ All three commentators admire Vālmīki’s cascade of similes: leaping dolphins
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And white foam-clouds and silver spray 
+Were wildly tossed on high,
+
+Like swans that urge their homeward way 
+Across the autumn sky.
+
+Now ran the river calm and clear 
+With current strong and deep: [^gr1_1_44_p2_n1]
+
+[^gr1_1_44_p2_n1]: The lake Vindu does not exist. Of the seven rivers here mentioned two only, the Ganges and the Sindhu or Indus, are known to geographers. Hládiní means the Gladdener, Pávaní the Purifier, Naliní the Lotus-Clad, and Suchakshu the Fair-eyed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1213,6 +1891,31 @@ Spattered innumerably with the whitish froth from the splashes of Ganga,
 
 “—the sky then appeared as though strewn with flashes of lightning (_vidyudbhir iva vikṣiptair ākāśam abhavat tadā_). And with white crests of foaming water scattered a thousandfold (_pāṇḍuraiḥ salilotpīḍaiḥ kīryamāṇaiḥ sahasradhā_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शारदाभ्रैरिव हंससंप्लवैर्हंससमूहैः संकीर्णं गगनमभवदिति पूर्वेणान्वयः । आयतं विस्तृतप्रवाहम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पाण्डरैरिति । कीर्यमाणैः सलिलोत्पीडैः सलिलसमूहैः । हंससम्प्लवैः हंससञ्चारैश्चाकीर्णं व्याप्तम् अभवत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पाण्डुरैरिति । शारदाभ्रैरिव शरत्कालिकमेघसदृशैः हंससंप्लवैरिव  
+प्लवमानहंससदृशैश्च पाण्डुरैः श्वेतैः सहस्रधा वायुवेगादिनानेकप्रकारं  
+कीर्यमाणैः सलिलोत्पीडैः फेनैः आकीर्णं व्याप्तं गगनमभवदित्यनुकृष्यते ।  
+इवशब्द आवृत्त्या उभयत्रान्वेति विनापि चं समुच्चयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सलिलोत्पीडःफेनः । सहस्रधा कीर्यमाणैरिति । वाय्वाद्युपाधित इति शेषः । अत एव आकीर्णैश्शारदाभ्रैरिव हंससंप्लवैः हंससमूहैरिव च गगनं आभातीति पूर्वेणान्वयः । एवं पाङ्क्ते पाठे अर्थे च स्थिते आकीर्णमिति पठति । सलिलोत्पीडो जलपिण्ड इति च १व्याकरोति ॥
+
+(१ मज्ञेश्वरतीर्थः)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1223,6 +1926,18 @@ Spattered innumerably with the whitish froth from the splashes of Ganga,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now slowly broadened to a mere, 
+Or scarcely seemed to creep.
+
+Now o'er a length of sandy plain 
+Her tranquil course she held:
+
+Now rose her waves and sank again, 
+By refluent waves repelled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1312,6 +2027,43 @@ Somewhere her water repeatedly knocking against her own water is recurrently
 
 **Tilaka**, **Govindarāja**, and **Śiromaṇi** gloss _āyatam_ as broad-streamed, _vinatam_ as contracted in deep gorges (_agādhadeśe saṃkucitam_), and _uddhūtam_ as leaping upward over rocks (_pāṣāṇaskhalanādinā ūrdhvacalam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विनतमगाधदेशे संकुचितम् । उद्धूतं पाषाणादियोगात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्वचिदिति । अत्र गङ्गेत्यनुषज्यते । द्रुततरमित्यादि क्रियाविशेषणम् ।  
+आयतम् ऋजु, विनतं निम्नेन सङ्कुचितम् । उद्भूतं पाषाणस्खलनादिना  
+ऊर्ध्वमुखम् । सर्वत्र व्यत्ययेन भूते लट्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+क्वचिदिति । आयतम् ऋजु । विनतं नम्रम् । उद्भूतम् ऊर्ध्वमुखम् । एतानि क्रियाविशेषणानि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गङ्गासम्बन्धेनाकाशं संवर्ण्य गङ्गागमनप्रकारमाह क्वचिदिति ।  
+क्वचित्कदाचिद्द्रुततरं यथा भवति तथा याति गच्छति क्वचित्कुटिलं याति  
+क्वचित् आयतं विस्तृतं याति क्वचित् विनीतं अगाधताप्राप्त्या सङ्कुचितं  
+याति क्वचिदुद्भूतं पाषाणस्खलनादिना ऊर्ध्वमुखं याति क्वचिच्छनैः शनैः याति
+
+सलिलेनेति । क्वचित्कदाचित्सलिलेनैव अभ्याहतं सलिलमूर्ध्वगतिं गत्वा  
+वसुधातलं पुनः पपात
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+क्वचिद्दूततरं यातीति । ३गङ्गासलिलमिति शेषः । आयतं--बहुप्रेदेशव्यापितया विस्तृतप्रवाहं, क्वचिद्विनतंअगाधदेशे सङ्कुचितप्रवाहं । उद्धूतमिति । पाषाणादिताडनादिति शेषः । इदमेवोर्ध्वपथगमने ऽपि निमित्तम् ॥ २३ ॥
+
+(२ क्वचिदुद्भूतम्--ङ)
+
+(३ गाङ्ग सलीलमित्यार्षःग)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1330,6 +2082,17 @@ Having fallen from Śaṅkara’s head onto the earth, the crystal-clear, sin-de
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the river proceeded sometimes rapidly, and sometimes awry, and sometimes in volumes and sometimes sloping, and sometimes ascending and sometimes languidly; and sometimes water clashed with water.
+</details>
+
+<details><summary>Griffith</summary>
+
+So falling first on S'iva's head, 
+Thence rushing to their earthly bed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1383,6 +2146,46 @@ That impeccable and immaculate water of Ganga then became outstanding
 
 Why is Gaṅgā’s water both physically crystal-clear (_nirmalam_) and sin-destroying (_gatakalmaṣam_)? **Tilaka** explains that her twofold fall—first onto Śaṅkara’s head and thence to the earth (_prāguktabhraṃśadvayaṃ hetuḥ_)—freed her from all earthy turbidity and empowered her to destroy the sins of all who touch her.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुहुरिति । ऊर्ध्वपथगमने सलिलयोरभ्याघातो निमित्तम् । शंकरशिरसि भ्रष्टम् ।
+
+निर्मलम् । नैर्मल्ये प्रागुक्तभ्रंशद्वयं हेतुः । गतकल्मषं स्वजलस्पर्शवतां प्राणिनां नाशितपापम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदिति । शङ्करशिरः शङ्करशिरसि, भ्रष्टं पतितम् । गतकल्मषं कल्मषापहम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पातकालिकशोभां वर्णयन्नाह तदिति । निर्मलं शिलासु पातेन पङ्कादिरूपमलरहितं  
+किञ्च निर्गतो यो मः परिमाणं घञर्थे कविधानमिति माधातोः कः तं लाति  
+गृह्णातीति निर्मलं इयत्तारहितप्रभाववदित्यर्थः । गतकल्मषं गतानि  
+निवृत्तानि कल्मषानि आश्रितानां पापानि यस्मात् तत्  
+क्तप्रत्ययोपस्थितकालस्यात्राविवक्षा कर्तुरीप्सिततममिति  
+सूत्रघटकीभूतक्तप्रत्ययोपात्तवर्तमानत्वस्येव आश्रिता चाविवक्षा ऽगन्ता  
+विदेशं पथिकः प्रियो मे त्वद्वाक्यमात्रावधिरेव यात्रा । अतो ऽतिमौनं कुरु  
+ताम्रचूड त्वां स्वर्णचूडाख्यमहं वदिष्येऽ ऽरात्रिर्गमिष्यति भविष्यति  
+सुप्रभातं भास्वानुदेष्यति हसिष्यति पङ्कजश्रीः । इत्थं विचिन्तयति कोशगते  
+द्विरेफे हा हन्त हन्त नलिनीं गज उज्जहारऽ इत्यादौ तेन यदैव गङ्गादर्शनादि  
+तदैव तत्कर्तृ़णां पापक्षय इति फलितं तेन यदि दर्शनादिकर्तृ़णां न  
+पातकसम्बन्धस्तर्हि तत्र नेति किं वक्तव्यमिति काव्यार्थापत्तिरलङ्कारो  
+ध्वनितः । शङ्करशिरोभ्रष्टं शङ्करशिरश्च्युतं पुनरनन्तरं भूमितलं भ्रष्टं  
+तत् तङ्गाजलं तदा पतनादिकाले व्यरोचत लोकविलक्षणमशोभत तेन गङ्गाया  
+ईश्वरत्वं बोधितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तच्छङ्करशिरोभ्रष्टं भ्रष्टं भूमितले पुनः ।
+
+व्यरोचत तदा तोयं निर्मलं गतकल्मषम् ॥ २५ ॥
+
+निर्मलत्वे हेतुः भ्रंशद्वयम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1392,6 +2195,46 @@ Why is Gaṅgā’s water both physically crystal-clear (_nirmalam_) and sin-des
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Sometimes ascending an upland, it descended it no a dell. And the pellucid and pure water first descending upon Śaṅkara’s head, and thence on to the earth, appeared exceedingly beautiful.
+
+And there the saints and the Gandharvas, as well as the inhabitants of the earth, touched the sacred water flowing from Bhava’s body.
+</details>
+
+<details><summary>Griffith</summary>
+
+In ceaseless fall the waters streamed, 
+And pure with holy lustre gleamed.
+
+Then every spirit, sage, and bard, 
+Condemned to earth by sentence hard,
+
+Pressed eagerly around the tide 
+That S'iva's touch had sanctified.
+
+Then they whom heavenly doom had hurled, 
+Accursed, to this lower world,
+
+Touched the pure wave, and freed from sin 
+Resought the skies and entered in
+
+And all the world was glad, whereon 
+The glorious water flowed and shone,
+
+For sin and stain were banished thence 
+By the sweet river's influence.
+
+First, in a car of heavenly frame, 
+The royal saint of deathless name,
+
+Bhagírath, very glorious rode, 
+And after him fair Gangá flowed.
+
+God, sage, and bard, the chief in place 
+Of spirits and the Nága race,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1433,6 +2276,76 @@ And asserting that the water as holy, because it descended touching
 
 “—that water shone forth then, crystal-clear and free from all stain of sin (_vyarocata tadā toyaṃ nirmalaṃ gatakalmaṣam_). Thereupon hosts of sages, Gandharvas, and dwellers upon the surface of the earth (_tatrarṣigaṇagandharvā vasudhātalavāsinaḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भवाङ्गं शिवमूर्धा । पस्पृशुः सस्नुः । न केवलं पापसंहारमात्रं गङ्गायाः कृत्यम्, अपि तु पुण्यलोकप्रापणमपीत्याह—शापादित्यादि । गगनादुच्चस्थानात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र देवर्षिगन्धर्वा वसुधातलवासिनः ।
+
+तत्रेति । पवित्रं पावनम्, तत्र ज्ञापकहेतुमाह भवाङ्गपतितमिति । भवेन  
+रुद्रेण शिरसा धृतत्वात् पवित्रमिति ज्ञात्वा पस्पृशुरित्यर्थः ।  
+पवित्रमिति सामान्योक्त्या भवस्यान्येषां च पवित्रमित्युक्तम्, अत एव  
+"हरस्य गात्रसंस्पर्शात् पवित्रत्वमुपागता" इत्यत्रापि हरस्य  
+शुद्धिप्रदत्वमुपागतेत्यर्थः । अन्ये ऽप्यृषय ऊचुः श्रीमद्भागवते--  
+"यच्छौचनिःसृतसरित्प्रवरोदकेन तीर्थेन मूर्ध्नि विधृतेन शिवः शिवो ऽभूत्"  
+इति । भारते-- "तदम्बु पतितं दृष्ट्वा दधार शिरसा हरः । पावनार्थं जटामध्ये  
+योग्यो ऽस्मीत्यवधारणात् ॥ " इति। अत्राप्ययोध्याकाण्डे वक्ष्यति--  
+"विष्णुपादोद्भवां दिव्याम्" इति। गङ्गाया विष्णुपादोद्भवत्वेन  
+पवित्रत्वरूपं दिव्यत्वं भवाङ्गात्पतितमिति वार्थः।  
+"द्वितीयाश्रितातीतपतित--" इति द्वितीयासमासविधानात्  
+पञ्चमीसमासानुपपत्तेश्च भवेन धृतत्वात्। अस्माभिरपि धार्यमिति  
+पस्पृशुरित्येवार्थः। यद्वा भवाङ्गपतितत्वात् पवित्रम्, न तु  
+पूर्ववदतिपवित्रम्, अत एव पस्पृशुः, न तु सस्नुः। यद्वा यद्यपि भवाङ्गात्  
+पतितं तथापि विष्णुपादोद्भूतत्वात्पवित्रमिति वा "नदी वेगेन शुद्ध्यति" इति  
+न्यायात्। भवसम्पर्कविगमे पवित्रमिति वा पस्पृशुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत्रेति । तोयं पस्पृशुः, सस्नुरित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्रेति । तत्र गङ्गापतनकाले ऋषिगणगन्धर्वाः वसुधातलवासिनश्च भवाङ्गपतितं  
+भवाङ्गात् पतितमित्यतः पवित्रमतिशुद्धं तोयं पस्पृशुरेव । सर्वं वाक्यं  
+सावधारणं भवतीति न्यायेनैवकारलाभः । अत्र पस्पृशुरेवेत्युक्त्या च  
+सस्नुरिति फलितं तेन अवगाहानर्हवेगवत्त्वं तज्जलस्य सूचितम् । पञ्चमीतियोग  
+विभागेन सम्बन्धसामान्यषष्ठ्या वा समासः । पूर्वविधावनल्विधावित्यादाविव ।  
+अतिपवित्रमित्यनेन स्वतः पविब्रत्वे सिद्धे ऽपि भवाङ्गस्पर्शद्वारा लोकानपि  
+पावयिष्यतीति हेतुर्ध्वनितः । एतेनानुशासनविरहात् पञ्चमीसमासानुपपत्तिरिति  
+प्रत्युक्तम् यत्तु सामान्योक्त्या शिवस्यापि पवित्रत्वकारकमिति  
+भूषणकृद्भिरुक्तं तच्चिन्त्यं हरस्येश्वरत्वेन तत्र मलसम्बन्धस्यासम्भवेन  
+तत्पवित्रत्वकारकस्य दुर्वचत्वात् यदि ईश्वरे ऽपि मलसम्बन्धः स्वीक्रियते  
+तर्हि हर्यनुक्तेर्न्यूनता तेषां स्यात् किञ्च हरिहरभक्तानां  
+तीर्थपावनसामर्थ्यमस्तीति स्मृत्यादिसिद्धमत एव ऽसाधवो न्यासिनः शान्ता  
+बलिष्ठा लोकपावनाः । हरन्त्यघं ते ऽङ्गसङ्गात्तेष्वस्ति ह्यघभिद्धरिःऽ इति  
+गङ्गागमनसमये गङ्गां प्रति भगीरथवचनं ऽभवद्विधा भागवतास्तीर्थभूताः स्वयं  
+प्रभो । तीर्थीकुर्वन्ति तीर्थानि स्वान्तस्थेन गदाभृताऽ इत्यादिविदुरं  
+प्रति युधिष्ठितवचनं सङ्गच्छते । एतेन गङ्गाजलसम्बन्धाद्धरः शुद्धः  
+हराङ्गसम्बन्धाच्च गङ्गामतिपवित्रता तत्याजेति वचनं श्रेयस्कामैर्दूरतः  
+परिवर्जनीयम् आदरणीयं चेदं हरगात्रस्पर्शादतिपवित्रत्वं प्राप्ता गङ्गेति  
+अत एव हरस्य गात्रसंस्पर्शात्पवित्रत्वमुपगतेत्यादीनि
+
+सङ्गच्छन्ते सङ्गच्छते च विष्णुपादोद्भवां  
+दिव्यामित्यादिपवित्रत्वमुपागतेत्यत्र पवित्रशब्दो ऽतिपवित्रपरः ।  
+ऽयच्छौचनिः सृतसरित्प्रवरोदकेन तीर्थेन मूर्ध्यधिकृत्तेन शिवः शिवोभूत् इति  
+भागवतस्य तु अयमर्थः शिव स्वतः सिद्धकल्याणस्वरूपः शिवः लोकानां  
+कल्याणप्रदो ऽभूदिति अयं भावः यदि शिवो गङ्गां न धारयेत् तर्हि गङ्गा  
+पृथिव्यां नोपलभ्येत तथा च लोककल्याणं न स्यात् धारणे तु सर्वं सिद्धमिति  
+अत ऽएव तदम्बु पतितं स्पृष्ट्वा दधार शिरसा हरः । पावनार्थं जटामध्ये गतो  
+ऽस्मीत्यवधारणात्ऽ इति भारतपद्ये पूप्रकृतिकणिजन्तप्रकृतिकल्युडन्तप्रयोगः  
+लोकानां पावनार्थमित्यर्थः । अन्यथा ऽतदम्बु पतितं स्पृष्ट्वा दधार शिरसा  
+हरः । पूतो ऽभूत्स जटामध्ये गतो ऽस्मीत्यवधारणात्ऽ इत्येव वदेत् ।  
+हरस्येश्वरत्वे प्रमाणं तु ऽसत्त्वं रजस्तम इति प्रकृतेर्गुणास्तैऽ  
+रित्यादि । ऽधारयिष्यति ते वेगं रुद्रस्त्वात्मा शरीरिणाम् ।  
+यस्मिन्नोत्तमिदं प्रोतं विश्वं शाटीव तन्तुषु । अहं ब्रह्मा च शर्वश्च  
+जगतः कारणं परम्ऽ इत्यादि भागवतादिवचनमिति दिक्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1444,6 +2357,11 @@ And asserting that the water as holy, because it descended touching
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And those that had fallen from the sky to the earth in consequence of some curse of other, having bathed there, and thereby having their sins washed an removed by that sanctifying water, again ascended the sky and entered the celestial regions.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1524,6 +2442,42 @@ _____________
 
 **Tilaka** observes that Gaṅgā-snāna not only removes even a Brāhmaṇa’s curse (_brahmaśāpaparihāraḥ_), but restores fallen celestials to their heavenly worlds; on v. 29cd, people were joyful (_muditaḥ_) merely at seeing her and rejoiced again (_mumude_) upon bathing and drinking.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गतकल्मषा मुक्तशापाः । अनेन ब्रह्मशापपरिहारोऽपि गङ्गास्नानफलमिति कृतपापानां तज्जलस्पर्शो तत्पापनाशपूर्वकं स्वर्गप्राप्तिः कैमुतिकन्यायेनैव सिद्धेति बोध्यम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शापादिति । शापाद्धेतोः गगनात् स्वस्थानात् । गतकल्मषाः शापविमुक्ताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गङ्गाप्रभावं वर्णयन्वृत्तान्तरमाह शापादिति । चशब्द एवार्थे । ये देवादयः  
+गगनाद्वसुधातलं शापात्प्रपतितास्ते तत्र गङ्गायाममिषेकं कृत्वैव गतकल्मषाः  
+शापादिहेतुककल्मषरहिता बभूवुः
+
+पापापगमानन्तरकालिकं वृत्तमाह धूतेति । ततः अभिषेकानन्तरं सुभास्वता  
+अत्यन्तप्रकाशमानेन तेन पृथिवीं प्राप्तेन तोयेन अभिषिक्तगङ्गाजलेनैव  
+धूतपापाः विगतकल्मषास्ते शापवशेन पृथिवीं प्राप्ताः देवादयः आकाशं पुनः  
+आविश्य प्रविश्य आकाशमार्गेण गत्वेत्यर्थः स्वान् लोकान् पुनः प्रतिपेदिरे  
+प्रापुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+१ धूतपापाः पुनस्तेन तोयेनाथ २शुभान्विताः ।
+
+पुनराकाशमाविश्य स्वांल्लोकान् प्रतिपेदिरे ॥ २८ ॥
+
+न केवलं पापसंहारमात्रं कृत्यं गङ्गायाः अपि तु पुण्यलोकप्रापणमपीत्युच्यते--पुनराकाशमित्यादि ॥ २८ ॥
+
+(१ धूतशापाः--ज)
+
+(२ सुभास्वता--ङ। ज)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1533,6 +2487,11 @@ _____________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And through the agency of that shining water, all beings, feeling delight, rejoiced, and having bathed in Gaṅgā, became cleansed from sin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1579,6 +2538,35 @@ With her splendorous water people are blissful, and on taking dip-baths
 
 “—they re-entered the sky and regained their own heavenly worlds (_punar ākāśam āviśya svāṃl lokān pratipedire_). The joyful world rejoiced exceedingly in that radiant water (_mumude mudito lokas tena toyena bhāsvatā_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुदितो दर्शनमात्रेण । मुमुदे स्नानपानादिना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मुमुद इति । मुदितः मुमुदे, पुनःपुनर्जहर्षेत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मुमुद इति । मुदितो मुमुदे, पुनः पुनर्जहर्षेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मुमुदे इति । मुदितः गङ्गागमनश्रवणेन प्रमोदं प्राप्तः लोकः  
+तात्कालिकतद्देशसम्बन्धिजनः भास्वता प्रकाशमानेन तेन शापादिदोषनिवर्तकत्वेन  
+दृष्टेन गङ्गायां विद्यमानेन तोयेन कृताभिषेकः सन् विगतक्लमः विगतो  
+निवृत्तः क्लमः कल्मषादिहेतुकग्लानिर्यस्य स बभूव अत एव मुमुदे परमं  
+प्रमोदं प्राप
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+दर्शनमात्रेण मुदितो लोकः विशिष्य स्नानपानादिना मुमुदे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1588,6 +2576,23 @@ With her splendorous water people are blissful, and on taking dip-baths
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And stationed on an excellent car that mighty king, the royal saint Bhagīratha, went first, and Gaṅgā went at his back.
+</details>
+
+<details><summary>Griffith</summary>
+
+Nymph, giant, fiend, in long array 
+Sped where Bhagírath led the way;
+
+And all the hosts the flood that swim 
+Followed the stream that followed him.
+
+Where'er the great Bhagírath led, 
+There ever glorious Gangá fled,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1640,6 +2645,13 @@ This verse is almost similar to the verse No. 14 above. But here, the
 
 “—and having bathed in Gaṅgā, became free from all stain of sin (_kṛtābhiṣeko gaṅgāyāṃ babhūva gatakalmaṣaḥ_). And the royal sage Bhagīratha, mounted upon his celestial chariot (_bhagīratho hi rājarṣir divyaṃ syandanam āsthitaḥ_)—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रसङ्गतः गङ्गाप्रभावं संवर्ण्य प्रकृतभागीरथवृत्तमाह भगीरथ इति । दिव्यं  
+स्यन्दनमास्थितः राजर्षिः महातेजाः भगीरथः अग्रे प्रायात् तं भगीरथं  
+गङ्गापि पृष्ठत अन्वगात्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1659,6 +2671,20 @@ Followed by gods, sages, Gandharvas, and Apsarases, Gaṅgā courses wherever Ki
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The gods, and the saints, and the Daityas, and the Dānavas, and the Rākṣasas, and the foremost of Gandharvas and Yakṣas, and the Kinnaras, and the mighty Uragas, and the Serpents, and the Apsaras, O Rāma, and the acquatic animals in a body following Bhagīrahta’s car, with glad hearts went in the wake of Gaṅgā.
+</details>
+
+<details><summary>Griffith</summary>
+
+The best of floods, the rivers' queen, 
+Whose waters wash the wicked clean.
+
+It chanced that Jahnu, great and good, 
+Engaged with holy offering stood;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1724,6 +2750,39 @@ Oh, Rama, all of the gods along with the assemblages of sages, ogres,
 
 As Bhagīratha drives ahead in his celestial chariot, Gaṅgā follows behind him, attended by a cosmic procession of gods, sages, Daityas, Gandharvas, and Apsarases. Both **Tilaka** and **Śiromaṇi** explain _yato ... tataḥ_ as instrumental (_tṛtīyāntāt tasiḥ_): by whatever path King Bhagīratha travelled, by that very path flowed the all-sin-destroying Gaṅgā.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भगीरथरथानुगाः सन्तो गङ्गामन्वगमन्नित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+देवा इति श्लोकद्वयम् । भगीरथरथानुगां गङ्गामन्वगमन् ॥ १।४३।३२,३३ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+देवा इति । हे राम प्रीताः सर्षिगणाः ऋषिगणसहिताः सर्वे देवाः  
+दैत्यदानवराक्षसाश्च सकिन्नरमहोरगाः किन्नरमहोरगैः सहिताः  
+गन्धर्वयक्षप्रवराश्च सर्वा अप्सरसश्च सर्वे ये जलचरास्ते च भगीरथरथानुगाः  
+सन्तः गङ्गाम् अन्वगमन् अगच्छन् । द्वयोरेकत्रान्वयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+देवाः सर्षिगणाः सर्वे दैत्यदानवराक्षसाः ।
+
+गन्धर्वयक्षप्रवराः सकिन्नरमहोरगाः ॥ ३१ ॥
+
+सर्वाश्चाप्सरसो राम भगीरथ ३रथानुगाः ।
+
+गङ्गामन्वगमन् प्रीताः सर्वे जलचराश्च ये ॥ ३२ ॥
+
+भगीरथरथानुगास्सन्तो गङ्गामन्वगमन् । एतेन स्वस्वपुरुषार्थप्रयोजना गङ्गासेवोपदिष्टा ॥ ३२ ॥
+
+(३ रथानुगाम्घ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1733,6 +2792,17 @@ As Bhagīratha drives ahead in his celestial chariot, Gaṅgā follows behind hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Whither soever king Bhagīratha went, the famous Gaṅgā, foremost of streams, capable of destroying all sins, went.
+</details>
+
+<details><summary>Griffith</summary>
+
+The river spread her waves around 
+Flooding his sacrificial ground.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1774,6 +2844,14 @@ In whichever direction king Bhageeratha has advanced, that glorious
 
 “—joyfully followed after Gaṅgā, along with all aquatic creatures (_gaṅgām anvagaman prītāḥ sarve jalacarāś ca ye_). Whithersoever King Bhagīratha went, thither went the glorious Gaṅgā (_yato bhagīratho rājā tato gaṅgā yaśasvinī_)—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यत इति । राजा महाराजाधिराजो भगीरथः यतः येन पथा गच्छतीति शेषः ततः तेन पथा  
+यशस्विनी समाधिकरहितयशोविशिष्टा सर्वपापविनाशिनी  
+स्वाश्रितसमूलदोषनिवर्तनशीला सरितां श्रेष्ठा गङ्गा गच्छति  
+तृतीयान्तात्तसिः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1783,6 +2861,11 @@ In whichever direction king Bhageeratha has advanced, that glorious
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And Gaṅgā flooded the sacrificial ground of the high-souled Jahnu of wonderful deeds, as he was performing a sacrifice.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1837,6 +2920,25 @@ While in flow she started to completely inundate the field of Vedic-ritual
 
 Why is the sacrificing royal sage Jahnu called _adbhutakarmaṇaḥ_ (‘of wondrous deed’)? Both **Tilaka** and **Govindarāja** note that this epithet anticipates his miraculous act of drinking up the entire Gaṅgā (_vakṣyamāṇagaṅgāopasaṃhārābhiprāyam_, **Tilaka**; _vakṣyamāṇagaṅgāpānābhiprāyam_, **Govindarāja**) when she floods his sacrificial enclosure (_yajñavāṭaṃ yajñakṣetram_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततो हीति । अद्भुतकर्मण इति वक्ष्यमाणगङ्गापानाभिप्रायम् । यज्ञवाटं  
+यज्ञक्षेत्रम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः उक्तक्रियादिविशिष्टत्वाद्धेतोः अद्भुतकर्मणः महात्मनः  
+यजमानभ्य जह्नोः यज्ञवाटं यज्ञशालां गङ्गा संप्लावयामास हि विद्वत्समाजे  
+प्रसिद्धमेतत् । अत्र प्रार्थनां विनैव गङ्गा यज्ञशालां प्राप्तेत्यनेन  
+जह्नोर्गङ्गोपासकत्वं सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अद्भुतकर्मण इति वक्ष्यमाणगङ्गोपसंहाराभिप्रायकम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1846,6 +2948,17 @@ Why is the sacrificing royal sage Jahnu called _adbhutakarmaṇaḥ_ (‘of wond
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereat, O Rāghava, reading her insolence, Jahnu, waxing wroth, drank up all her wonderful waters.
+</details>
+
+<details><summary>Griffith</summary>
+
+The saint in anger marked her pride, 
+And at one draught her stream he dried.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1884,6 +2997,40 @@ But on knowing her hubris, oh, Raghava, that sage Jahnu has become
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “—Gaṅgā flooded the sacrificial enclosure of that high-souled sage (_gaṅgā samplāvayām āsa yajñavāṭaṃ mahātmanaḥ_). Perceiving her arrogant pride, O Rāghava, Jahnu grew wrathful (_tasyāvalepanaṃ jñātvā kruddho jahnuś ca rāghava_)—
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्या इति । वलेपनं गर्वम् । परमाद्भुतमिति क्रियाविशेषणम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्या इति । परमाद्भुतं यथा भवति तथा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्या इति । हे राघव तस्याः गङ्गाया वले यागशालाया आच्छादने प्लावने  
+इत्यर्थः । पनमहोभाग्यमेतस्य यस्य यज्ञशालां गङ्गा प्राप्तेति स्वकीयां  
+स्तुतिमेव ज्ञात्वा अत एव अक्रुद्धः क्रोधरहित एव जह्नुः परमाद्भुतं  
+लौकिकविलक्षणं सर्वं गङ्गाया जलमपिबत् तेन जह्नोर्गङ्गाविषयकप्रीत्यतिशयः  
+सूचितः । तुशब्दौ एवार्थौ । यत्तु क्रुद्ध इति छित्त्वा  
+गङ्गासम्प्रदानककोपं वर्णयन्ति तच्चिन्त्यम् गङ्गाया भगीरथानुगमनशीलत्वेन  
+कोपाविषयत्वात्
+
+भगीरथसम्प्रदानककोपावर्णनाच्च
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+१ तस्यावलेपनं, प्राग्वत् । सर्वं जलं अपिबत् इति । अगस्त्यस्समुद्रजलमिव योगशक्त्येति शेषः । परमाद्भुतमिति । तदभवल्लोकस्येति शेषः ॥ ३५ ॥
+
+(परमाद्भुतमिति क्रियाविशेषणम्गो।)
+
+( सन्धिरार्ष इति भावः)
+
+(१ तस्यावलेपनं ज्ञात्वाग)
 </details>
 </details>
 
@@ -1927,6 +3074,20 @@ _________________
 
 **Tilaka** compares Jahnu’s feat to Agastya’s sipping of the ocean through yogic power (_agastyaḥ samudrajalam iva yogaśaktyā_). While **Tilaka** and **Govindarāja** take _kruddhaḥ_ straightforwardly as ‘wrathful’ at her pride (_tasyāvalepanam_), **Śiromaṇi** proposes splitting _jñātvā_ and _akruddhaḥ_ (_krodharahita eva_)—claiming Jahnu drank her without anger out of devotion to make her his daughter!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । सगन्धर्वाः देवाः ऋषयश्च सुविस्मिताः सन्तः महात्मानं पुरुषसत्तमं  
+जह्नु पूजयन्ति अपूजयन् । "वर्तमानसामीप्ये" इति भूते लट् । महात्मनः  
+जह्नोः दुहितृत्वे जह्नुनिरूपितकन्यात्वे गङ्गां च नयन्ति स्म यदि  
+भवच्छरीरात् गङ्गा निस्सरिष्यति तर्हि भवत्कन्या भविष्यतीत्यूचुरित्यर्थः ।  
+अपिशब्दः प्रसिद्धार्थकः इदं प्रसिद्धमित्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पूजयन्ति । स्तोत्रादिद्वारेति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1945,6 +3106,28 @@ Honoring Sage Jahnu, the gods bestow Gaṅgā upon him as his daughter, whereupo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon, the deities, and the Gandharvas, and the saints, struck with amazement fell to worshipping that foremost of men, the high-souled Jahnu.
+
+And that highly energetic lord, being propitiated, let Gaṅgā off through his ears.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then God, and sage, and bard, afraid, 
+To noble high-souled Jahnu prayed,
+
+And begged that he would kindly deem 
+His own dear child that holy stream.
+
+Moved by their suit, he soothed their fears 
+And loosed her waters from his ears.
+
+Hence Gangá through the world is styled 
+Both Jáhnavi and Jahnu's child.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2018,6 +3201,44 @@ That greatly radiant and godly sage Jahnu is then delighted and released
 
 Appeasing Jahnu with hymns, the gods promise that if Gaṅgā issues from his body, she will be renowned as his daughter (_duhitṛtve nayanti sma = duhitaraṃ kurvanti_, **Govindarāja**). Why did Jahnu release her specifically through his two ears (_śrotrābhyām_)? **Govindarāja** explains: because among all limbs of the human body, the ear is the purest (_narāvayaveṣu śrotrasyātipāvanatvāt_). Reborn from Jahnu, she is celebrated as _Jāhnavī_.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति सार्द्धश्लोकः । दुहितृत्वे नयन्ति स्म, दुहितरमकुर्वन्नित्यर्थः
+
+तत इति । ततः दुहितृत्वप्रापणात् । श्रोत्राभ्याम्, नरावयवेषु  
+श्रोत्रस्यातिपावनत्वादिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । जह्नुं पूजयन्ति स्तुवन्ति स्म । दुहितृत्वे नयन्ति दुहितृत्वमनयन्निति यावत्
+
+तत इति । यतो दुहितृत्वमनयत् तस्माद्धेतोः जह्नुसुता जाह्नवीति नामद्वयं समासवृत्त्या तद्धितवृत्या च
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः दुहितृत्वप्रापणानन्तरं तुष्टो महातेजा जह्नुः श्रोत्राभ्यां  
+पुनरसृजत् गङ्गा प्रादुश्चकारेत्यर्थः । तस्मात्  
+जह्नुश्रोत्रप्रादुर्भावात् गङ्गां जह्नुसुता जाह्नवी इति च प्रोच्यते  
+तुष्ट इत्यनेन गङ्गारूपसुतार्थमेवैतस्य यागे प्रवृत्तिरिति ध्वनितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+दुहितृत्वेदुहितृभावापत्तौ । शैलराजदुहिता ऽहं कथमन्यस्य दुहिता स्यामिति विमतिवशादनुनयो गङ्गायाः । ततस्तुष्ट इति । गङ्गाया देवैस्स्वदुहितृत्वप्रापणादित्यर्थः ॥ ३७ ॥
+
+(२ चापि नयन्तिङ)
+
+\[विसृज्य गङ्गां राजेन्द्रो ज्ञात्वा प्राप्तं भगीरतम् ।\]
+
+\[पूजयित्वा यथान्याय यज्ञवाटमुपागमत् ॥ \]
+
+तस्माञ्जह्नुसुता गङ्गा प्रोच्यते जाह्नवीति च ।
+
+यतः पीतां पुनश्चासृजत् तस्मादेव हेतोः जह्नुसुतेति समासवृत्त्या, जाह्नवीति तद्धितवृत्त्या च गङ्गा अपत्यतया जह्नोरुच्यते ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2028,6 +3249,85 @@ Appeasing Jahnu with hymns, the gods promise that if Gaṅgā issues from his bo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Therefore it is that Gaṅgā goes by the name of Jahnu’s daughter.
+
+Then Gaṅgā again began to follow Bhagīratha’s car. And having reached the ocean, that foremost of streams, with the object of accomplishing that work, entered into the subterranean regions.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then onward still she followed fast, 
+And reached the great sea bank at last.
+
+Thence deep below her way she made 
+To end those rites so long delayed.
+
+The monarch reached the Ocean's side, 
+And still behind him Gangá hied.
+
+He sought the depths which open lay 
+Where Sagar's sons had dug their way.
+
+So leading through earth's nether caves 
+The river's purifying waves.
+
+Over his kinsmen's dust the lord 
+His funeral libation poured.
+
+Soon as the flood their dust bedewed, 
+Their spirits gained beatitude,
+
+And all in heavenly bodies dressed 
+Rose to the skies' eternal rest.
+
+Then thus to King Bhagírath said 
+Brahmá, when, coming at the head
+
+Of all his bright celestial train, 
+He saw those spirits freed from stain:
+
+'Well done! great Prince of men, well done! Thy kinsmen bliss and heaven have won.
+
+The sons of Sagar mighty-souled, 
+Are with the Blest, as Gods, enrolled,
+
+Long as the Ocean's flood shall stand 
+Upon the border of the land,
+
+So long shall Sagar's sons remain, 
+And, godlike, rank in heaven retain.
+
+Gangá thine eldest child shall be. Called from thy name Bhágirathí;
+
+Named also--for her waters fell 
+From heaven and flow through earth and hell--
+
+Tripathagá, stream of the skies. Because three paths she glorifies,
+
+And, mighty King, 'tis given thee now 
+To free thee and perform thy vow.
+
+No longer, happy Prince, delay 
+Drink-offerings to thy kin to pay,
+
+For this the holiest Sagar sighed, 
+But mourned the boon he sought denied.
+
+Then Ans'umán, dear Prince! although 
+No brighter name the world could show,
+
+Strove long the heavenly flood to gain 
+To visit earth, but strove in vain.
+
+Nor was she by the sages' peer, 
+Blest with all virtues, most austere,
+
+Thy sire Dilipa, hither brought, 
+Though with fierce prayers the boon he sought.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2086,6 +3386,23 @@ Some take the word *saagaram* as the netherworld dug by the sons
 
 **Tilaka** glosses _sāgaram_ as the vast basin excavated by Sagara’s sons (_sagarasutakhātam_), which Gaṅgā fills before descending into _Rasātala_ (Pātāla) to fulfill Bhagīratha’s ancestral vow (_tasya karmaṇaḥ = bhagīrathasya svavaṃśoddhārakarmaṇaḥ_), adding that the ocean’s salinity (_kṣāratvam_) arose later when Agastya drank and discharged its waters.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जगामेति । गङ्गा भगीरथरथानुगा सती पुनर्जगाम अनन्तरं सा सरित्वप्रवरा गङ्गा  
+सागरं सम्प्राप्ता तदा सागरप्राप्त्युत्तरकाले एव तस्य भगीनरथप्रार्थितस्य  
+कर्मणस्तत्पितृतारणकार्यस्य सिद्ध्यर्थं रसातलमप्युपागच्छत् । एकश्चशब्द  
+एवार्थकः अपरो ऽनन्तरार्थकः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सागरं चापि सम्प्राप्ता सा सरित्प्रवरा तदा ।
+
+रसातलमुपागच्छत् सिद्ध्यर्थं तस्य कर्मणः ॥ ३९ ॥
+
+तस्य कर्मणः सिद्ध्यर्थमिति । भगीरथस्य स्वंवंश्योद्धारकर्मसिद्ध्यर्थम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2095,6 +3412,17 @@ Some take the word *saagaram* as the netherworld dug by the sons
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having carefully brought Gaṅgā, that royal saint, Bhagīratha, beheld his grand-fathers deprived of senses, and reduced to ashes.
+</details>
+
+<details><summary>Griffith</summary>
+
+But thou, O King, earned success, 
+And won high fame which God will bless.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2140,6 +3468,22 @@ Even kingly-sage Bhageeratha making every effort ushered Ganga to netherworld,
 
 “—entered the subterranean realm of Rasātala for the accomplishment of that sacred task of his (_rasātalam upāgacchat siddhyarthaṃ tasya karmaṇaḥ_). And the royal sage Bhagīratha, having conducted Gaṅgā there with strenuous effort (_bhagīratho ’pi rājarṣir gaṅgām ādāya yatnataḥ_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भगीरथ इति । भस्मकृतान् भस्मत्वेन कृतान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भगीरथ इति । राजर्षिर्भगीरथो ऽपि यत्नतः गङ्गामादाय भस्मकृतान् पितामहान्  
+दीनचेतनः सन् अपश्यत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यत्नत इति । यत्नाः प्रागुक्तलक्षणाः । भस्मत्वेन कृताःभस्मकृताः, कपिलकोपवह्निनेति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2149,6 +3493,60 @@ Even kingly-sage Bhageeratha making every effort ushered Ganga to netherworld,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The excellent waters of Gaṅgā overflowed that heap of ashes; and thereupon, O best of the Raghus, they their sins purged; attained heaven.
+</details>
+
+<details><summary>Griffith</summary>
+
+Through thee, O victor of thy foes, 
+On earth this heavenly Gangá flows,
+
+And thou hast gained the meed divine 
+That waits on virtue such as thine.
+
+Now in her ever holy wave 
+Thyself, O best of heroes, lave:
+
+So shalt thou, pure from every sin, 
+The blessed fruit of merit win.
+
+Now for thy kin who died of yore 
+The meet libations duly pour.
+
+Above the heavens I now ascend: 
+Depart, and bliss thy steps attend.'
+
+Thus to the mighty king who broke 
+Hie foemens' might, Lord Brahmá spoke,
+
+And with his Gods around him rose 
+To his own heaven of blest repose.
+
+The royal sage no more delayed,
+
+But, the libation duly paid, 
+Home to his regal city hied
+
+With water cleansed and purified. There ruled he his ancestral state,
+
+Best of all men, most fortunate. And all the people joyed again
+
+In good Bhagírath's gentle reign. Rich, prosperous, and blest were they,
+
+And grief and sickness fled away. Thus, Ráma, I at length have told
+
+How Gangá came from heaven of old. Now, for the evening passes swift,
+
+I wish thee each auspicious gift. This story of the flood's descent
+
+Will give--for' tis most excellent-- 
+Wealth, purity, fame, length of days,
+
+And to the skies its hearers raise.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2213,6 +3611,29 @@ Even kingly-sage Bhageeratha making every effort ushered Ganga to netherworld,
 **43.41 & Colophon (plāvayat pūtapāpmānaḥ)**
 
 As Gaṅgā’s supreme water drenches (_plāvayat = aplāvayat_) the heap of ashes consumed by Kapila’s wrath, all sixty thousand sons of Sagara are cleansed of sin (_pūtapāpmānaḥ_) and ascend to heaven.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । हे रघूत्तम उत्तमं तत् गङ्गासलिलं भस्मनां राशिं प्लावयत्  
+अप्लावयत् । अथानेन हेतुना पूतपाप्मानः सागराः स्वर्गं प्राप्ताः ।  
+आगमशास्त्रस्यानित्यत्वादड्विरहः । ऽप्लावयेत्ऽ इति भूषणपाठः । आप्लावयदिति  
+तद्व्याख्या
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यधिकंङ झ।)
+
+इति श्रीमद्रामायणे बालकाण्डे त्रिचत्वारिंशः सर्गः
+
+--
+
+प्लावयत्--सेचयति स्म । ततः पूतपाप्मान इत्यादि । पर्व(४१)मानः सर्गः ॥ ४१ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे त्रिचत्वारिंशः सर्गः
+
+--
 </details>
 </details>
 

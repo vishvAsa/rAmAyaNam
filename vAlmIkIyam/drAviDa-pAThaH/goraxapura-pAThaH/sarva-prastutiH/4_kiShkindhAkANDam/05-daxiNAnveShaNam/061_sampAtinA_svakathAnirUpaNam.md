@@ -87,6 +87,13 @@ well..." Thus Sampaati continued his legend. [4-61-1]
 
 Then he recounted (_ācacakṣe_) to the sage all that terrible deed (_dāruṇaṃ karma_), hard to accomplish, rashly performed (_sahasā kṛtam_), and so too the following after the sun (_sūryānugamanam_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मुनिकर्तृकप्रश्नानन्तरकालिकं वृत्तान्तमाह तत इत्यादिभिः । ततः  
+ऋषिकृतप्रश्नश्रवणानन्तरं दुष्करम् अन्यैः कर्तुमशक्यं तत्  
+इन्द्रकर्तृकपराभवरूपं दारुणं कर्म सूर्यानुगमनं च मुनेः समीपे आचचक्षे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -96,6 +103,16 @@ Then he recounted (_ācacakṣe_) to the sage all that terrible deed (_dāruṇa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Ah me I o'erwhelmed with shame and weak
+With wounds,' I cried, 'I scarce can speak. My hapless brother once and I
+Our strength of flight resolved to try.
+
+And by our foolish pride impelled 
+Our way through realms of ether held.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -139,6 +156,19 @@ incapable to speak on, elaborately... [4-61-2]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 `O reverend one (_bhagavan_), my senses bewildered by shame (_lajjayā cākulendriyaḥ_) and through being afflicted with wounds (_vraṇayuktatvāt_), exhausted (_pariśrāntaḥ_), I am unable to speak forth my speech (_vacanaṃ paribhāṣitum_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह-भगवन्निति । व्रणयुक्तत्वादिन्र्द्युद्धे वज्रप्रहारजव्रणयुक्तत्वात्परिश्रान्तस्तथा पक्षनाशफलकानुचितकर्मकरणजलज्जयाकुलितेन्द्रियश्चाहं परिभाषितुं सम्यगुत्तरं दातुं न शक्नोमि, तथापि कथंचिद्ब्रवीमीति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्कथनप्रकारमाह-- भगवन्नित्यादिभिः । भगवन् हे मुने व्रणयुक्तत्वात्  
+इन्द्रयुद्धे तत् वज्रकृतव्रणवत्त्वाद्धेतोः परिश्रान्तः प्राप्तखेदः अत एव  
+लज्जया आकुलेन्द्रियो ऽहं वचनं परिभाषितुमत्यन्तं वक्तुं न शक्नोमि ।  
+अत्यन्तं वक्तुं न शक्नोमीत्यनेन किंचद्ब्रवीमीति सूचितम्
 </details>
 </details>
 
@@ -192,6 +222,30 @@ Jataayu competitively flew up far-away on the sky... [4-61-3]
 
 `Both I and Jaṭāyus, deluded by pride (_garvamohitau_) out of rivalry (_saṃgharṣāt_), flew up into the sky from afar (_dūrāt_), seeking to test [each other&#x27;s] valor (_jijñāsantau parākramam_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संघर्षात्पतनविषयस्पर्धातः । गर्वमोहिताविन्द्रजयगर्वमोहितौ ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+। ॥ ४।६१।१,२ ॥
+
+अहमिति । आकाशं पतितौ प्राप्तौ । सङ्घर्षात् मत्सरात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह अहमिति । गर्वमोहितौ इन्द्रजयजनितगर्वविशिष्टौ अहं जटायुश्च  
+संघर्षात् परस्पराभिभवेच्छातः पराक्रमं स्वस्वबलं जिज्ञासन्तौ सन्तौ अस्तं  
+महागिरिं रविः यावत् स्यात् यायात् तावदेव अनुयातव्यः आवाभ्यां प्राप्यः  
+इति पणं कैलासशिखरे मुनिनामग्रतः बद्धा दूरादाकाशं पतितौ गतौ ।  
+श्लोकद्वयमेकान्वयि ॥ ४।६१।३,४ ॥
+
+अथेति । अथ गमनानन्तरं युगपत् एककालावच्छेदेन प्राप्तौ आकाशं गतौ आवां  
+महीतले विद्यमानानि पृथक् पृथक् नगराणि चक्रप्रमाणानि अपश्याव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -201,6 +255,18 @@ Jataayu competitively flew up far-away on the sky... [4-61-3]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+We vowed before the saints who tread 
+The wilds about Kailása's head,
+
+That we with following wings would chase 
+The swift sun to his resting place.
+
+Up on our soaring pinions through 
+The fields of cloudless air we flew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -245,6 +311,16 @@ shall follow the Sun till he reaches the great westerly mountain, namely Mt. Dus
 
 `having bound a wager (_बद्ध्वा पणम्_) before the sages on the peak of Kailāsa (_kailāsaśikhare_): ’The sun must be followed (_raviḥ syād anuyātavyaḥ_) until [he reaches] the great mountain Asta (_astaṃ mahāgirim_).’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पणं बद्ध्वा प्रतिज्ञां कृत्वा । प्रतिज्ञामेवाह-रविरिति । रवियावदस्तं महाद्रिं यायात्ततः प्रागावाभ्यां रविरनुयातव्योऽनुप्राप्तव्य इति प्रतिज्ञा ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कैलासेति । पणबन्धनप्रकारमाह रविरिति । यावदस्तं महागिरिम् अस्ताचलावधिकमावाभ्यां रविरनुसृत्य यातव्यस्स्यादित्येवंरूपं पणं बद्ध्वा युगपत् प्राप्तौ महीतले नगराण्यपश्यावेति सम्बन्धः । "यावत्तावच्च साकल्ये" इत्यमरः । यावदस्तं याति तावत्पर्यन्तमिति भावः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -254,6 +330,15 @@ shall follow the Sun till he reaches the great westerly mountain, namely Mt. Dus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Beneath us far, and far away, 
+Like chariot wheels bright cities lay,
+
+Whence in wild snatches rose the song 
+Of women mid the gay-clad throng,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -301,6 +386,11 @@ townships on the surface of earth, separately and singly, in the size of a chari
 
 `Moreover, having simultaneously reached [the sky] (_yugapat prāptau_), we two beheld upon the surface of the earth (_mahītale_) cities separately (_pṛthak pṛthak_), of the measure of chariot-wheels (_rathacakrapramāṇāni_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+युगपत्प्राप्तौ । आकाशमिति शेषः । अपश्यावदृष्टवन्तौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -310,6 +400,18 @@ townships on the surface of earth, separately and singly, in the size of a chari
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With sounds of sweetest music blent 
+And many a tinkling ornament.
+
+Then as our rapid wings we strained 
+The pathway of the sun we gained,
+
+Beneath us all the earth was seen 
+Clad in her garb of tender green,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -352,6 +454,17 @@ jewellery, and elsewhere singing of many ladies dressed in red... [4-61-6]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 `Somewhere there was the sound of musical instruments (_vāditraghoṣaḥ_), somewhere the tinkling of ornaments (_bhūṣaṇaniḥsvanaḥ_); we two beheld many women clad in red garments (_raktavāsasaḥ_) singing (_gāyantīḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्वचिदूर्ध्वदिक्प्रदेशविशेषे ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्वचिदिति । क्वचित् वादित्रघोषादिः शुश्रूम इति शेषः । क्वचित् रक्तवाससः  
+बह्वीः अङ्गनाः पश्यावः
 </details>
 </details>
 
@@ -416,6 +529,23 @@ forest is positioned just as a patch of pasture on earth... [4-61-7]
 
 `And having swiftly flown up (_tūrṇam utpatya_) into the sky, stationed in the region of the sun (_ādityapadam āsthitau_), we two looked down (_ālokayāvaḥ_) upon that forest appearing like a grassy lawn (_śādvalasaṃsthitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आकाशमाकाशपथदवार्क्तनं भूर्वर्तिवनम् । शाद्वलसंस्थितं शाद्वलानां बालतृणवद्देशानामिव संस्थानं यस्य तत् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तूर्णमिति । तत्स्थूलोन्नतवृक्षाधारत्वेन प्रसिद्धं वनम् । शाद्वलस्येव संस्थितिरवस्थानं यस्य तत् शाद्वलसंस्थितिः । स्थूलोन्नतवृक्षनिकरोपि भूप्रदेशगततृणगणरूपेण प्रतीयत इत्यर्थः । एतादृशप्रतीतिरतिविप्रकर्षनिबन्धनेत्यवगन्तव्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तूर्णमिति । आकाशम् आकाशपथादधोदेशं तूर्णम् उत्पत्य उल्लङ्घ्य आदित्यपदम्  
+आस्थितौ आवां शाद्वलसंवृतं शाद्वलैर्बालतृणैः संवृतमाच्छादितमिव वनम्  
+आलोकयावः, महातरवः दूर्वादलवद्दृश्यन्ते इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -425,6 +555,12 @@ forest is positioned just as a patch of pasture on earth... [4-61-7]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And every river in her bed 
+Meandered like a silver thread.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -471,6 +607,18 @@ and interwoven with yarn like rivers the surface of the earth is thready... [4-6
 
 `The earth (_bhūḥ_) with its mountain-ranges (_śiloccayaiḥ_) was seen as though covered with pebbles (_upalair iva saṃchannā_), and the earth encompassed by rivers (_āpagābhiḥ saṃvītā_) as though by threads (_sūtrair iva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपलैः सूक्ष्मपाषाणैः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपलैरिति । शिलोच्चयैः पर्वतैः संछन्ना भूः उपलैः सूक्ष्मप्रस्तरैरिव  
+संच्छन्ना दृश्यते आपगाभिर्नदीभिः संवीता आच्छादिता वसुन्धरा सूत्रैरिव  
+संवीता दृश्यते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -482,6 +630,20 @@ and interwoven with yarn like rivers the surface of the earth is thready... [4-6
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+We looked on Meru far below. And Vindhya and the Lord of Snow,
+
+Like elephants that bend to cool 
+Their fever in a lilied pool.
+
+But fervent heat and toil o'ercame 
+The vigour of each yielding frame,
+
+Our weary hearts began to quail, 
+And wildered sense to reel and fail.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -552,6 +714,32 @@ invading both of us, we two underwent a severe vertigo... [4-61-10]
 
 **10:** `Then fierce sweat (_tīvraḥ svedaḥ_), and exhaustion (_khedaḥ_), and fear arose in us two; and delusion (_mohaḥ_) entered in, and thereafter a dreadful swoon (_mūrcchā ca dāruṇā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नागा गजाः ।
+
+तदा सवितरि मध्यं प्राप्ते मोहो दिङ्मोहस्ततो मोहादनन्तरं दारुणा मूर्च्छा । सेन्द्रियमन उपप्लवो मूर्च्छा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तीव्र इति । मोहः चित्तविभ्रमः । मूर्च्छा इन्द्रियैः सह मनस उपप्लवः । तमः  
+अज्ञानम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तीव्र इति । मोहः चित्तविभ्रमः । अत्र मूर्च्छा नाम इन्द्रियैस्सह मनस उपप्लवः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हिमवानिति । हिमवदादयः जलाशये नागा गजा इव भूतले संप्रकाशन्ते
+
+तीव्र इति । तदा तादृशदर्शनसमये स्वेदाद्यासीत् ततस्तस्माद्धेतोः मोहो  
+मूर्छा च समाविशत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -561,6 +749,12 @@ invading both of us, we two underwent a severe vertigo... [4-61-10]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+We knew not, fainting and distressed, 
+The north or south or east or west.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -629,6 +823,23 @@ That viewless path / Shall scarce be trod by man bearing the flesh! - S. M. Arno
 
 `Neither the southern direction (_yāmyā_) was recognized, nor the southeastern (_āgneyī_), nor the western (_vāruṇī_); the ordered world (_niyato lokaḥ_) [appeared] destroyed, as if burnt by fire at the end of a cosmic age (_yugānte_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नेति । याम्येत्यादिकं दिगन्तराणामुपलक्षणम् । नियतो लोकः नियतसन्निवेशो लोकः । युगान्ते अग्निना दग्धो हत इव, अदृश्यतेति शेषः ।  
+नियतस्थानविशेषा याम्या दिक् न विज्ञायते । किमिव ? पूर्वं नियतः नियतस्थानविशेषः । युगान्ते अग्निना दग्धो हतो लोक इव ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नियतस्थानविशेषा याम्या दिक् न विज्ञायते । किमिव? पूर्वं नियतः नियतस्थानविशेषः । युगान्ते अग्निना दग्धो हतो लोक इव
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । याम्यादिर्दिग् न ज्ञायत अत एव नियतः नियमेन स्थितो ऽपि लोकः  
+युगान्ते अग्निना दग्धः अत एव हतः निवृत्त इव ज्ञायते
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -648,6 +859,15 @@ Seeing the sun appear as vast as the earth, Sampāti plunges after the falling J
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With a great strain mine eyes I turned 
+Where the fierce sun before me burned,
+
+And seemed to my astonished eyes 
+The equal of the earth in size.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -701,6 +921,47 @@ seen the Sun. Then the Sun appeared in a size equal to the earth. [4-61-12, 13]
 
 **13:** `with great effort (_yatnena mahatā_) the sun (_bhāskaraḥ_) was gazed upon again (_bhūyaḥ pratilokitaḥ_); the sun appeared to us two equal to the measure of the earth (_tulyapṛthvīpramāṇena_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मनश्चेत्यादि । संश्रयम् आश्रयभूतं चक्षुरिन्द्रियम् । सन्निवर्त्य स्वेन विप्रयुज्य भूयो भृशं हतं मे मनः महता यत्नेन अस्मिन् चक्षुषि पुनः संधाय महता यत्नेन भूयो रविः समवलोकित इति सम्बन्धः ।  
+मन इति । संश्रयम् अवलोकनाश्रयभूतं चक्षुरिन्द्रियम् सन्निवर्त्य स्वेन विप्रयुज्य भूयो भृशम् हतं मूढं मे मनः महता यत्नेन अस्मिन् चक्षुषि पुनः सन्धाय महता यत्नेन भूयो रविः समवलोकित इति योजना ।
+
+रामानु०—मनश्च
+
+तीव्र इति । मोहः चित्तविभ्रमः । मूर्च्छा इन्द्रियैः सह मनस उपप्लवः । तमः अज्ञानम् ।  
+मे हतं भूयः सन्निवर्त्य तु संश्रयम् । यत्नेन महता ह्यस्मिन् पुनः सन्धाय चक्षुषि । यत्नेन महता निकरोपि भूप्रदेशगततृणगणरूपेण प्रतीयत इत्यर्थः । एतादृशप्रतीतिरतिविप्रकर्ष निबन्धनेत्यवगन्तव्यम् ॥ ७-९ ॥ तीव्र इति । मोहः चित्तविभ्रमः । अत्र मूर्च्छानाम इन्द्रियैःसह मनस उपप्लवः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मनश्चेत्यादि । संश्रयम् आश्रयभूतं चक्षुरिन्द्रियं सन्निवर्त्य स्वेन  
+विप्रयुज्य भूयो भृशं हतं मे मनः महता यत्नेन अस्मिन् चक्षुषि पुनः सन्धाय  
+यत्नेन भूयो रविः समवलोकित इति सम्बन्धः "हतं भूयः सन्निवर्त्य तु संश्रयम्  
+। यत्नेन महता ह्यस्मिन् पुनः सन्धाय चक्षुषि ॥ यत्नेन महता भूयो रविः  
+समवलोकितः" इति पाठः ॥ ४।६१।१२,१३ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मन इति । संश्रयम् अवलोकनाश्रयभूतं चक्षुरिन्द्रियम् सन्निवर्त्य स्वेन विप्रयुज्य भूयो भृशं हतं मूढं मे मनः महता यत्नेन अस्मिन् चक्षुषि पुनः सन्धाय महता यत्नेन भूयो रविः समवलोकित इति योजना ॥ ४।६१।१२,१३ ॥
+
+जटायुः महीं प्रति निपपात । तं पतन्तं दृष्ट्वा आकाशात् पूर्वाधिष्ठिताकाशप्रदेशात् आत्मानं तूर्णं मुक्तवान् जटायुषो रक्षणार्थं तदुपरि सत्वरमागच्छमित्यर्थः । प्रमादादिति । पक्षयोर्विवृतत्वे सूर्यो धक्ष्यतीति बुद्ध्यभावात्
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायाम् एकषष्टितमः सर्गः ॥ ६१ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मन इति । चक्षुःसंश्रयं नेत्ररूपमाश्रयं प्राप्य मे मनः भूयो हतं चक्षुषा  
+सह शैथिल्यं प्राप्तमित्यर्थः, अतः महता यत्नेन मनः चक्षुषी च संधाय  
+सूर्योन्मुखे कृत्वा महता यत्नेन भास्करः प्रतिलोकितः भास्करः नौ आवयोः  
+पृथ्वीप्रमाणेन तुल्यः प्रतिभाति । श्लोकद्वयमेकान्वयि ॥ ४।६१।१२,१३ ॥
+
+जटायुरिति । जटायुर्मामनापृच्छ्य अपृष्ट्वा महीं पपात । तन्निपतन्तं  
+जटायुषमहं दृष्ट्वा आकाशात् सूर्यसमीपवर्तिगगनात् आत्मानं स्वशरीरं  
+मुक्तवान् अहमप्यपतमित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -710,6 +971,15 @@ seen the Sun. Then the Sun appeared in a size equal to the earth. [4-61-12, 13]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+At length, o'erpowered, Jatáyus fell 
+Without a word to say farewell,
+
+And when to earth I saw him hie 
+I followed headlong from the sky.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -754,6 +1024,24 @@ I too let myself loose from the sky... [4-61-14]
 
 `Then Jaṭāyus, without taking leave of me (_mām anāpṛcchya_), fell down toward the earth (_nipapāta mahīm_); seeing him, I swiftly cast myself down from the sky (_ākāśād ātmānaṃ muktavān aham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रोम्णां वैकल्यं दृष्ट्वा नावगम्यते । न प्रत्यभिज्ञायते भवानित्यर्थः । वैकल्यमेवाह-अग्निदग्धौ ताविव । अतएव शरीरकेऽल्पे शरीरे । प्राणाः । चाद्विक्रमबलेऽपि ते दग्धकल्पाः ।  
+१८ ॥ अथ प्रत्यभिज्ञानामुलामभिज्ञामाहगृध्राविति ।  
+१९ ॥ अवितो ज्ञातः । गृहीतामगृह्णीताम् ।  
+२० ॥ किं कीदृशम् । व्याधिसमुत्थानमिति षष्ठीतत्पुरुषः । अयं दण्डोः व्रणकरः प्रहारः केन धृतः केन कृतः ।  
+२१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे षष्टितमः सर्गः ।  
+तद्दारुणं कर्मेन्द्रेण युद्धरूपमनेन दुष्करं सहसा दर्पात्कृतं प्रथममाचचक्षे । तथा तदनन्तरकृतं सूर्यानुगमनं सर्वं प्रकृतविन्ध्यपतनप्रयोजनत्वेनाचचक्षे ।  
+मोह्मूर्च्छे एव प्रकाशयति-न चेति । युगान्ते नियतो नियतदाहोऽपि लोक आवाम्यां तत्कालेऽग्निना दग्धो हत इव दृ-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जटायुरिति । निपपात महीम्, महीं प्रति निपपातेत्यर्थः । पतन्तं दृष्ट्वा  
+अहमाकाशात् पूर्वाधिष्ठिताकाशप्रदेशात् आत्मानं तूर्णं मुक्तवान्, जटायुषो  
+रक्षणार्थं तदुपरि सत्वरमागच्छमित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -765,6 +1053,21 @@ I too let myself loose from the sky... [4-61-14]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With sheltering wings I intervened 
+And from the sun his body screened,
+
+But lost, for heedless folly doomed, 
+My pinions which the heat consumed.
+
+ln Janasthán, I hear them say, 
+My hapless brother fell and lay.
+
+I, pinionless and faint and weak, 
+Dropped upon Vindhya's woody peak.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -822,6 +1125,23 @@ Vindhya, as a wing-burnt and insensate eagle... [4-61-16]
 
 **16:** `I surmise (_āśaṅke_) that Jaṭāyus fell down in Janasthāna; I, however, fell upon Vindhya, my wings burnt off (_dagdhapakṣaḥ_), rendered paralyzed (_jaḍīkṛtaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने एकषष्टितमः सर्गः ॥ ६१ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु जटायुः कथं न दग्ध इत्यत आह पक्षाभ्यामिति । मया पक्षाभ्यां गुप्तः  
+जटायुर्न प्रदह्यत प्रादह्यत । प्रमादात् अनवधानतया तत्र सूर्यसमीपे  
+निर्दग्धः वायुपथात् पतन्नहं जनस्थाने निपतितं जटायुषमाशङ्के कथंचित्  
+अजानाम् । सार्धश्लोक एकान्वयी
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ किष्किन्धाकाण्डे  
+एकषष्टितमः सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -831,6 +1151,19 @@ Vindhya, as a wing-burnt and insensate eagle... [4-61-16]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now with my swift wings burnt away, 
+Reft of my brother and my sway.
+
+From this tall mountain's summit I 
+Will cast me headlong down and die. [^gr4_4_61_p2_n1] [^gr4_4_61_p2_n2]
+
+[^gr4_4_61_p2_n1]: Of course not equal to the whole earth, says the Commentator, but equal to Janasthán.
+
+[^gr4_4_61_p2_n2]: This appears to be the Indian form of the stories of Phaethon and Daedalus and Icarus.
+</details>
 
 <details><summary>मूलम्</summary>
 

@@ -44,6 +44,15 @@ Having passed the night on Mount Suvela, the vānara chieftains gaze in wonder a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+They slept secure: the sun arose 
+And called the chieftains from repose.
+
+Before the wondering Vánars, gay 
+With grove and garden, Lanká lay,
+</details>
+
 <details><summary>मूलम्</summary>
 
 तां रात्रिमुषितास्तत्र सुवेले हरियूथपाः ।  
@@ -85,6 +94,11 @@ the garden and groves in Lanka.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having passed that night (_tāṃ rātrim uṣitāḥ_) there upon Suvela, the heroic _vānara_ troop-leaders beheld in Laṅkā the natural forests and artificial pleasure-groves (_vanāny upavanāni ca_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ लङ्कादर्शनमेकोनचत्वारिंशे — तामिति ॥ ता रात्रिमित्यत्यन्तसंयोगे द्वितीया । ददृशुः प्रातरिति सिद्धं । वनानि अकृत्रिमाणि । उपवनानि कृत्रिमाणि ॥ १ ॥
 </details>
 </details>
 
@@ -138,6 +152,16 @@ enchanting to look at, they became astonished.
 
 Beholding those level and tranquil (_samasaumyāni_), lovely, vast, and expansive [woodlands], delightful to the eye (_dṛṣṭiramyāṇi_), they were filled with wonder.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समसौम्यान्यायामविस्तराभ्यां समानि समभूतलानि च दुष्टमृगाद्युपद्रवराहित्येन सौम्यानि, अत एव क्रीडादौ रम्याणीत्यर्थ इति तीर्थः । ‘समसाम्यानि’ इति पाठः । समप्रदेशे साम्यसंस्थानानि, रम्याणि मृगाद्युपद्रवराहित्यादिति कतकः । विशालानि विपुउलानि । आयतानि दीर्घाणि । दृष्टिरम्याणि चक्षुःप्रियाणि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समानि च तानि सौम्यानि च समसौम्यानि निम्नोन्नतत्वरहितानि स्निग्धानि चेत्यर्थः । अत एव रम्याणि रमणीयानि । विशालानि विपुलानि । आयतानि दीर्घाणि । दृष्टिरम्याणि नयनाकर्षणानि । वनान्युपवनानि चेत्याकृष्यान्वयः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -151,6 +175,12 @@ Beholding those level and tranquil (_samasaumyāni_), lovely, vast, and expansiv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where golden buds the Champak showed, 
+And bright with bloom As'oka glowed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -188,6 +218,18 @@ _________________
 
 **5:** —Laṅkā shone with manifold celestial trees (_bahuvidhair divyaiḥ_) whose crests were in blossom and which were twined about with creepers, just like Indra&#x27;s Amarāvatī—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चम्पकेत्यादिलङ्काविशेषणम् । नागमाला नागवृक्षपङ्क्तिः ।
+
+द्रुमैरुपलक्षिता दृश्यैर्हृद्यैप्रियवस्तुभिरुपलक्षिता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चम्पकेत्यादि श्लोकचतुष्टयमेकान्वयम् ॥ नागमाला नागकेसरमाला । हिन्तालैरित्यादि । उपलक्षितेतिशेषः । दिव्यैः पारिजातादिभिः । अत्राप्युपलक्षितेतिशेषः । विचित्रेत्यादि पदद्वयमपि दिव्यद्रुमविशेषणं । शाद्वलैरित्यादावप्युपलक्षणे तृतीया । लङ्काशब्दश्चात्र सुवेलपरः । उत्तरत्र वानरप्रवेशोक्तेः । शुशुभे शोभमाना दृश्यत इत्यन्वयः ॥ ३–६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -197,6 +239,17 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And palm and Sál and many a tree 
+With leaf and flower were fair to see.
+
+They looked on wood and lawn and glade, 
+On emerald grass and dusky shade,
+
+Where creepers filled the air with scent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -248,6 +301,11 @@ intertwined with climbers laden with multi-coloured flowers and red tender leave
 
 —and with [trees] bearing variegated flowers and tender crimson shoots (_raktakomalapallavaiḥ_), with dark-green grassy meadows (_śādvalaiḥ_), and with picturesque rows of woodland groves.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दृश्यान्येवाह-विचित्रेति ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -265,6 +323,11 @@ Like Caitraratha and Nandana, the all-season groves teem with fragrant flowers, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And luscious fruit the branches bent,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -307,6 +370,16 @@ as human beings were laden with ornaments.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 There the trees (_agamāḥ_) bear fragrant and exceedingly lovely flowers and fruits, just as men wear ornaments (_bhūṣaṇānīva mānavāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अगमा वृक्षाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र वनेषु । धारयन्ति अधारयन् । अगमाः वृक्षाः ॥ ७ ॥
 </details>
 </details>
 
@@ -362,6 +435,16 @@ of bees, like chaitraratha (garden of Kubera, the god of riches), was quite char
 
 Resembling Caitraratha, charming, and comparable to Nandana, that lovely woodland where all seasons abide (_sarvartukam_) shone, teeming with bees (_ṣaṭpadāyutam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वे ऋतवो यस्मिंस्तत्सर्वर्तुकम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वे ऋतवो यस्मिन् तत्सर्वतुंक । शेषाद्विभाषा ” इति कप्प्रत्ययः । षट्पदायुतं षट्पदैरासमन्ताद्युतं ।॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -414,6 +497,16 @@ lapwings(small white cranes), dancing peacocks and cuckoos were heard.
 
 In the mountain-stream groves (_vananirjhare_), accompanied by gallinules, lapwings, and herons (_dātyūhakoyaṣṭibakaiḥ_) and by dancing peacocks, the cooing of cuckoos (_parabhṛtānām_) was heard.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बर्हिणैर्मयूरैः । परभृताः कोकिलाः । वननिर्झरे निर्झरयुते वने । राजदन्तादिः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वननिर्झरे नत्यूहैः कोयष्टिभकैः जलकुकुटविशेषैः । नृत्यमानैः नृत्यद्भिः। बर्हिणैश्च सहितानां परभृतानां रुतं शुश्रुवुरिति योजना ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -426,6 +519,12 @@ In the mountain-stream groves (_vananirjhare_), accompanied by gallinules, lapwi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where bees inebriate loved to throng, 
+And each sweet bird was loud in song.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -459,6 +558,13 @@ _________________
 
 **11:** —were sung over by _bhṛṅgarāja_ shrikes, resounded with the cries of ospreys (_kurarasvanitāni_), were noisy with _koṇālaka_ waterbirds, and echoed with cranes; then they entered those forests and pleasure-groves—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कोकिलैराकुलाः खण्डा वृक्षखण्डा येषु तानि वनोपवनानि । अग्रेऽपि बहुव्रीहिरेव ।
+
+प्राणसमत्वेन मन्दता । अन्ये तु वनोपवनप्रवेष्टृव्यतिरिक्ता यूथान्निष्क्रम्य लङ्कां जग्मुः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -479,6 +585,12 @@ Greeted by a fragrant breeze, vanguard vānara leaders charge toward bannered La
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The wondering Vánars passed the bound 
+That circled that enchanting ground,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -544,6 +656,11 @@ flowery fragrance, delightful to the nose, blew.
 
 **13:** —a breeze fragrant from contact with flowers (_puṣpasaṃsargasurabhiḥ_) and pleasant to the sense of smell blew gently; meanwhile other troop-leaders, emerging from the host of monkey heroes and granted leave by Sugrīva, advanced toward bannered Laṅkā (_laṅkāṃ patākinīm_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वारणा वनगजाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -553,6 +670,15 @@ flowery fragrance, delightful to the nose, blew.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And as they came a sweet breeze through 
+The odorous alleys softly blew.
+
+Some Vánars, at their king's behest, 
+Onward to bannered Lanká pressed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -715,6 +841,15 @@ Frightened by that din, bears, lions, buffaloes, wild elephants (_vāraṇāḥ_
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+While, startled by the strangers' tread, 
+The birds and deer before them fled.
+
+Earth trembled at each step they took, 
+And Lanká at their shouting shook.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शिखरं तु त्रिकूटस्य प्रांशु चैकं दिविस्पृशम् ।  
@@ -813,6 +948,21 @@ Perched on Trikūṭa's inaccessible peak, Laṅkā gleams with cloud-white gate
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Bright rose before their wondering eyes 
+Trikata's * peak that kissed the skies,
+
+And, clothed with flowers of every hue, 
+And its golden alin * thr *.
+
+More fair to see the * mountain's head 
+A hundred leagues in length was spread.
+
+There Rávan's town, securely placed, 
+The summit of Trikúta graced.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मनसापि दुरारोहं किं पुनः कर्मणा जनैः ।  
@@ -871,6 +1021,12 @@ by people may, even by the mind-how much more by an act of walking?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O'er leagues of land she stretched in pride, 
+A hundred long and twenty wide.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -932,6 +1088,15 @@ Ten _yojanas_ wide and twenty _yojanas_ long, that city shines with lofty gatewa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+They saw a lofty wall enfold 
+The city, built of blocks of gold,
+
+They saw the beams of morning fall 
+On dome and fane within the wall,
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रासादैश्च विमानैश्च लङ्का परमभूषिता ।  
@@ -978,6 +1143,14 @@ clouds as well as with golden and silver ramparts.
 
 Supremely adorned with palaces and seven-storied mansions (_prāsādaiś ca vimānaiś ca_), Laṅkā [shines] like the middle step of Viṣṇu [the sky] (_madhyamaṃ vaiṣṇavaṃ padam_) adorned with clouds at the close of summer (_ātapāpāye_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बोध्यम् । ‘सुवेलाग्रे रामः सैन्यं न्यवेशयत्’ इत्यग्निवेश्योक्तेः । अत्र पूर्णचन्द्रत्वोक्तिः पूर्णकल्पत्वादिति ।  
+१४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डेऽष्टत्रिंशः सर्गः ।  
+तामिति ।  
+१६ ॥ एकमखण्डम् । दिविस्पृशं दिविस्पृक् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -987,6 +1160,12 @@ Supremely adorned with palaces and seven-storied mansions (_prāsādaiś ca vim�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Bright with the shine that mansion gives 
+Where Vishnu in his glory lives.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1041,6 +1220,18 @@ In her is seen a palace adorned with a thousand pillars (_stambhasahasreṇa_), 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+White-created like the Lord of Snows 
+Before them Rávan's palace rose.
+
+High on a thousand pillars raised 
+With gold and precious stone it blazed,
+
+Guarded by giant warders, crown 
+And ornament of Lanká's town.
+</details>
 
 <details><summary>मूलम्</summary>
 

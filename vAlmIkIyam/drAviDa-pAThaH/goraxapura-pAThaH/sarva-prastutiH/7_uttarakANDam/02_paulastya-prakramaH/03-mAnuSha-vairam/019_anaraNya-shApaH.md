@@ -92,6 +92,11 @@ _________________
 
 **3:** “Or else declare, ‘We are vanquished’ (_nirjitāḥ smeti vā brūta_)—for this is my firm resolve (_eṣa me hi suniścayaḥ_)! For those who act otherwise (_anyathā kurvatām_), no release whatsoever is possible (_mokṣo naivopapadyate_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवमकुर्वतां युद्धं निर्जिताः स्मेति वचनं वाकुर्वताम् । अन्यथा प्रकारान्तरेण मोक्षो मदुपरोधान्नास्तीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -128,6 +133,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon those fearless, wise monarchs (_abhīravaḥ prājñāḥ pārthivāḥ_), steadfast in dharma (_dharmaniścayāḥ_) and endowed with exceeding might, having taken counsel with one another (_mantrayitvā tato ’nyonyam_), declared, “We are vanquished,” knowing the power of their adversary’s boon (_jñātvā varabalaṃ ripoḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभीरवः सन्तोऽपि राजानः पार्थिवाः पृथवीपतयो निर्जिताः स्मेत्यभाषन्त ।
 </details>
 </details>
 
@@ -271,6 +281,16 @@ Indignantly rejecting Rāvaṇa’s demand for surrender, Ayodhyā’s sovereign
 
 Then that vast army (_sumahad balam_) which had already been appointed for victory (_pūrvaṃ śrutārthena nirjitam_) by the king—who had previously heard news of Rāvaṇa—marched forth (_niṣkrāmat_), intent upon slaying the rākṣasa (_rakṣo-vadhodyatam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अहं चैवं भवामि । आयत्तो भवामीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संतिष्ठ । एवमहं भवामीति । आयत्तो भवामीत्यर्थः ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -301,6 +321,16 @@ Then that vast army (_sumahad balam_) which had already been appointed for victo
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Ten thousand elephants (_nāgānāṃ daśa-sāhasram_), a hundred thousand steeds (_vājināṃ niyutam_), and many thousands of chariots and foot-soldiers (_rathānāṃ bahu-sāhasraṃ pattīnāṃ ca_), O foremost of men,
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वं श्रुतार्थेन श्रुतरावणवृत्तान्तेन निर्जितम् । भावे क्तः । निर्जयं प्रति यत्सुमहद्वलं नियुक्तं तन्नरेन्द्रस्य बलं
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्वं रावणगमनात्पूर्वं । श्रुतार्थेन श्रुतरावणवृत्तान्तेन । तन्नरेन्द्रस्य बलं । निष्क्रामत् निरक्रामत् ॥ १०-१३ ॥
 </details>
 </details>
 
@@ -405,6 +435,18 @@ Anaraṇya’s vast host perishes against Rāvaṇa’s force like oblations in 
 
 —all of it perished then (_prāṇaśyata tadā sarvam_), like an oblation poured into fire (_havyaṃ hutam ivānale_), though it had fought for a very long time (_yuddhvā ca suciraṃ kālam_) and displayed supreme valor (_kṛtvā vikramam uttamam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मद्विषयस्था यमलोकस्थाः ।  
+२९ ॥ मच्छरीरं जलम् । जलमूर्तित्वात्तस्य ।  
+३० ॥ नीलेन नीलवर्णेनाग्रेऽग्रदेशे संवीताः प्राप्ताः । शष्पं बालतृणं तदग्रवन्निर्मलाः । कोमलश्यामवर्णा इत्यर्थः । क्रोडं भुजान्तरम् ।  
+३२ ॥ शिरो नित्यं सद्रव्यम् । स्वर्णवर्णमित्यर्थः । तदेवाह-एष काञ्चनक इति । पूर्वं हि कृकलासा अञ्जनवर्णा इत्याहुः ।  
+३३ ॥ राज्ञा सह स्वभवनं गताः । मरुत्तेन सह स्वर्गमित्यर्थः ।  
+३४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डेऽष्टादशः सर्गः ।  
+१८ ॥ अथेति ।  
+४ ॥ तानाह-दुष्कन्त इति । भिन्नभिन्नकालवर्तिनो दुष्कन्तादयः स्वस्वकाले रावणं प्रति जितत्ववादं वरदानादुक्तवन्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -443,6 +485,13 @@ _________________
 **15:** Reaching that blazing foe (_prajvalantaṃ tam āsādya_), the swiftly diminished remnant (_kṣipram evāvaśeṣitam_) plunged into the tumult there (_prāviśat saṅkulaṃ tatra_) like moths into a fire (_śalabhā iva pāvakam_); and there the army perished like an oblation poured into flame.
 
 **16:** Then that lord of men beheld his mighty host perishing (_naśyamānaṃ mahābalam_), like a hundred water-filled rivers (_vanāpaga-śataṃ yathā_) upon reaching the great ocean (_mahārṇavaṃ samāsādya_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समासाद्येति । तं रावणमासाद्य क्षिप्रमेवावशेषितं अल्पावशिष्टमभवदित्यर्थः ॥ १४ ॥
+
+तत्र रणे शलभाः पावकमिव संकुलं समूहनाशनं । प्राविशत् प्रापत् ॥ १५-२२ ॥
 </details>
 </details>
 
@@ -821,6 +870,11 @@ When Rāvaṇa boasts that none in the three worlds can match him and accuses An
 
 “In all the three worlds there is none (_trailokye nāsti_) who could grant me single combat (_yo dvandvaṃ mama dadyāt_), O lord of men; engrossed in pleasures, I suppose (_śaṅke prasakto bhogeṣu_), you have not heard of my might (_na śṛṇoṣi balaṃ mama_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इक्ष्वाकुं इक्ष्वाकुवंश्यं । किं फलं प्राप्तं । निर्जितोस्मीति वचनमनुक्त्वेति शेषः ॥ २३-२५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -917,6 +971,11 @@ As he spoke thus (_tasyaivaṃ bruvataḥ_), the king, with failing breath (_man
 
 “Yet what can I do now at the ebbing of my vital breaths (_prāṇa-parikṣaye_)? Assuredly, O rākṣasa, I did not turn my back in flight (_na hy ahaṃ vimukhī_), but was slain by you while fighting (_yudhyamānas tvayā hataḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्वया ननिर्जित इति । अपि तु प्राप्तेनैव कालेन विपन्न इत्यर्थः ॥ २६-२७ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -991,6 +1050,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “In this very lineage of the high-souled Ikṣvākus (_kule hy asminn ikṣvākūṇāṃ mahātmanām_) there shall be born (_utpatsyate_) one named Rāma, son of Daśaratha (_rāmo dāśarathir nāma_), who will take away your life-breaths (_yas te prāṇān hariṣyati_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इक्ष्वाकुपरिभावित्वात् तत्कुलपरिभावित्वादित्यर्थः ॥ २८-३० ॥
 </details>
 </details>
 
@@ -1089,6 +1153,11 @@ Then that king, O lord of kings (_rājendra_), departed to the abode of heaven (
 <details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
 
 श्रीवाल्मीकि विरचित आर्षरामायण आदिकाव्यद उत्तर काण्डदल्लि हत्तॊम्भत्तनॆय सर्ग पूर्णवायितु. ॥19॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अपसर्पत अपासर्पत् । अपगतवानित्यर्थः ॥ ३१ ॥
 </details>
 </details>
 

@@ -56,6 +56,15 @@ Tormented by Kākutstha, the battle-proud Rāvaṇa blazes with rage and deluges
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+There faint and bleeding fast, apart 
+Stood Rávan raging in his heart.
+
+Then, moved with ruth for Ráma's sake, 
+Agastya came and gently spake:
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततो युद्धपरिश्रान्तं समरे चिन्तया स्थितम् ।  
@@ -116,6 +125,11 @@ foolows:
 
 **2:** With eyes blazing from indignation (_amarṣāt_), that valorous warrior raised his bow and, fiercely enraged, assailed Rāghava in the supreme combat (_paramāhave_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दैवतैः समागम्य मिलित्वा रणं द्रष्टुमभ्यागतो भगवानगस्त्योऽन्तर्यामिभगवत्प्रेरणया देवनियोगतश्चोक्ताविशेषणं राममुपागम्योद्यति भास्करेऽब्रवीत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -125,6 +139,12 @@ foolows:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Bend, Ráma, bend thy heart and ear 
+The everlasting truth to hear
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -162,6 +182,11 @@ conquer all the enemies in battle, my child!"
 
 With thousands of arrow-torrents (_bāṇa-dhārā-sahasraiḥ_), like a rain-cloud pouring down from the sky, Rāvaṇa deluged Rāghava with shafts as though filling a reservoir (_taṭākam iva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किमब्रवीत्तदाह-रामरामेत्यादि । येन स्तोत्रेण सर्वानरीन्विजेष्यसि तद्गुह्यं रहस्यम्, सनातनं प्रवाहानादिभूतम् । अनेन स्वकल्पितत्वनिरासः । शृणु ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -173,6 +198,12 @@ With thousands of arrow-torrents (_bāṇa-dhārā-sahasraiḥ_), like a rain-cl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Which all thy hopes through life will bless 
+And crown thine arms with full success.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -227,6 +258,11 @@ prashamanam* = allay all anxiety and grief; *uttamam* = excellent;
 
 **5:** Standing firm in battle and warding off those nets of arrows with his own shafts, the valorous hero absorbed them as though receiving the rays of the sun (_gabhastīn iva sūryasya_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आदित्यहृदयम् ऽय एषोऽन्तरादित्ये हिरण्मयःऽ इत्याद्यशेषश्रुतिप्रसिद्धम् । ब्रह्म तद्देवताकत्वात्तदाख्यं स्तोत्रम्, पुण्यं पुण्यजनकम् । अनेन पारत्रिकं फलमुक्तम् । सर्वशत्रुविनाशनं जयावहमित्यैहिकं फलम् । जपं जप्यत इति जपं स्तोत्रम् । परमफलमाह-अक्षयं परमम् । शिवमपवर्गरूपम् । तत्प्रदमित्यर्थः । कदा तत्राह-नित्यम् । यदि नित्यवत्फलनिरपेक्षं तदा तत्फलमिति भावः । ऽजपेन्नित्यम्ऽ इति पाठान्तरम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -236,6 +272,17 @@ prashamanam* = allay all anxiety and grief; *uttamam* = excellent;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The rising sun with golden rays, 
+Light of the worlds, adore and praise:
+
+The universal king, the lord 
+By hosts of heaven and fiends adored.
+
+He tempers all with soft control.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -275,6 +322,16 @@ all other lights and brings light to the world."
 
 Then the swift-handed (_kṣipra-hastaḥ_) night-stalker, enraged, struck thousands of arrows upon the chest of the high-souled Rāghava.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निमित्तं विना मया यदिदं कृतं तद्भर्तृस्नेहपरीतेन तद्ख्यातेनैव कृतम् ।  
+२२ ॥ यथा त्वं तत्कार्यस्वरूपं वक्ष्यसि तत्करिष्यामि । गतानुण्येन दत्तऋणत्रयेण क्वापि मनो न बध्यतेत्यर्थः ।  
+२६ ॥ महारथ इति कर्मधारयः । रणाग्रतो रणेऽग्रतः । संमुख इत्यर्थः । ऽरणेऽग्रतःऽ इति पाठान्तरम् ।  
+२७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे चतुरधिकशततमः सर्गः ।  
+१०४ ॥ अथ रावणवैभवं दृष्ट्वा त्रस्तमिव भगवन्तं रामं भगवद्ब्रह्मदत्तरावणवैभवनिवर्तनस्य भगवद्ब्रह्मानुग्रहै कसाध्यत्वात्तदनुग्रहसिद्धये विद्यामण्डलऋषिरगस्त्यो ब्रह्मरूपादित्यहृदयदेवताकत्वादादित्यहृदयाख्यं स्तोत्रमुपदिशति स्मेत्याह-ततो युद्धेत्यादि । अस्य स्तोत्रस्यागस्त्यऋषिरनुष्टुप्छन्दः, आदित्यहृदयभूतो भगवान्ब्रह्मा देवता, निरस्ताशेषविघ्नतया ब्रह्मविद्यासिद्धौ सर्वत्र जयसिद्धौ च विनियोगः । अस्य षडङ्गं प्रणवेन ऽरश्मिमते नमःऽ इत्यनेन वा । गायत्र्या षडङ्गमित्यन्ये । ततो युद्धेत्यादि त्वरस्वेत्यन्तं स्तोत्रम् । एवं भयनाटनं तन्मूलकमगस्त्यादुपदेशग्रहणं लोकानुग्रहाय । लोकस्य जयसाधनवस्तुप्रकाशनायैमिति तत्त्वम् । युद्धपरिश्रान्तमनेकाहोरात्रयुद्धपरिश्रान्तं तमिव स्थितम् । समरे समरविषये । चिन्तया प्रबलोऽयमरः कथं जेतव्य इति चिन्तया युक्तम् । सारथिनापवाहितं रावणं प्रातर्युद्धायाग्रतो रामसंमुखे समुपस्थितं दृष्ट्वा । स्थितं धनुरवष्टभ्य स्थितं रामम् ।  
+रश्मिमन्तं पञ्चेन्द्रियद्वारानेकज्ञानरश्मिमन्तं ज्योतिरूपरश्मिमन्तं च । रश्मिशब्दो भक्तवाची तद्वन्तं तन्मध्ये भासमानमित्यर्थं तीर्थ आह । रश्मिमते नमः । समुद्यन्तं लोकान्वियासु प्रवर्तयन्तम्, उदयगिरावुदयं प्राप्तं च । समुद्यते नमः । एवं नमोऽन्ता एतेऽस्य नमस्कारार्चनमन्त्रा इत्युच्यन्ते । देवैः सात्त्विकवृत्तिभिरसुरै राजसतामसवृत्तिभिश्च नमस्कृतम्, साक्षिचैतन्यत्वेन नित्यमुपजीवितम्, इन्द्रविरोचनादीनामविशेषादुपास्यं च । देवासुरनमस्कृताय नमः । विवस्वान्विशेषेण वसुमान् । पृषोदरादित्वाद्दुकारलोपः । वसूनिधिरित्यर्थः । सकलव्यवहाराधिष्ठानत्वाद्वसुमन्तम् । स्वोदयेन सकलव्यवहारप्रवर्तकत्वाच्च वसुऊमत्त्वम् । विवस्वते नमः । भास्करं ज्ञानज्ञेयभासः करोतीति भास्करम् । ऽतस्य भासा सर्वमिदं विभातिऽ इति श्रुतेः । भास्कराय नमः । भुवनानां मूलादिब्रह्मरन्ध्रान्तयोगाधारभूमीनामीश्वरमधिष्ठातारम्, भूराद्यशेषभुवनानां प्रकाशकतयेश्वरं च । भुवनेश्वराय नमः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -292,6 +349,14 @@ Crimsoned with blood like a blossoming kiṃśuka tree, Rāma seizes shafts blaz
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He is the Gods' diviner soul;
+
+And Gods above and fiends below 
+And men to him their safety owe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -338,6 +403,11 @@ protects the multitude of gods and demons as well as their worlds by his rays."
 
 Besmeared all over with blood (_śoṇita-samādigdhaḥ_) in battle, the elder brother of Lakṣmaṇa appeared like a mighty _kiṃśuka_ tree (_kiṃśuka-drumaḥ_) in full crimson blossom in the forest.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रश्मिमदादिशब्दप्रतिपाद्यस्य ब्रह्मत्वं स्फुटयन्नाह-सर्वति । हि यस्मात्सर्वदेवोपादानकारणत्वादेष सर्वदेवात्मकः । इदं सर्वात्मकत्वोपलक्षणम् । सर्वदेवात्मकाय नमः । तेजस्वी सर्वभासनसमर्थतेजोयुक्तः । तेजस्विने नमः । रश्मिभिर्ज्ञानरश्मिभिः सर्वं वस्तुजातं भावयति सत्तास्फूर्तिमत्संपादयति सः । रश्मिभिर्योगिनो भावयति ब्रह्मलोकं प्रापयतीत्यर्थ इत्यन्ये । रश्मिभावनाय नमः । एष एतन्मण्डलवर्ती देवासुरगणांस्तेषां लोकांश्च गभस्तिभिर्ज्ञानज्ञेयरश्मिभिः पाति । ऽयाभिरादित्यस्तपति रश्मिभिस्ताभिः पर्जन्यो वर्षतिऽ इति श्रुतेर्वृष्टिद्वारान्नहविरादिदानेन देवादिंगणांल्लोकान्मनुष्यादींश्च यः पाति । देवासुरगणलोकपालाय नमः । अत्रैष पातीत्युक्त्या सूर्यस्य पुरतः स्थितत्वानिर्देशेन सूर्योदयकाले एतत्स्तोत्रदानमिति लभ्यते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -349,6 +419,43 @@ Besmeared all over with blood (_śoṇita-samādigdhaḥ_) in battle, the elder 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He Brahmá, Vishnu, S'iva, he 
+Each person of the glorious Three,
+
+Is every God whose praise *?? tell, 
+The King of Heaven, the Lord of Hell:
+
+Each God revered from times of old, 
+The Lord of War, the King of Gold: [^gr6_6_106_p1_n1] [^gr6_6_106_p1_n2] [^gr6_6_106_p1_n3] [^gr6_6_106_p1_n4] [^gr6_6_106_p1_n5]
+
+[^gr6_6_106_p1_n1]: The celebrated saint who has on former occasions assisted Ráma with his gifts and counsel.
+
+[^gr6_6_106_p1_n2]: Indra.
+
+[^gr6_6_106_p1_n3]: Yama.
+
+[^gr6_6_106_p1_n4]: Kartikeva.*
+
+[^gr6_6_106_p1_n5]: Kuvera.
+
+Mahendra, Time and Death is he, 
+The Moon, the Ruler of the Sea.
+
+He hears our praise in every form,-- 
+The manes, Gods who ride the storm,
+
+The As'vins, Manu, they who stand 
+Round Indra, and the Sádhyas' band
+
+He is the air, and life and fire, 
+The universal source and sire:
+
+He brings the seasons at his call, 
+Creator, light, and nurse of all.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -416,6 +523,11 @@ seasons and the store-house of light."
 
 **9:** Then in that battle darkened by arrows (_śarāndhakāre samare_), both Rāma and Rāvaṇa, fiercely enraged, could not discern (_nopalakṣayatām_) each other at that time.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एषः ऽएषोऽन्तरादित्ये हिरण्मयः पुरुषःऽ इति श्रुतेर्योगजनितसाक्षात्कारविषयः पुरोदृश्यमानश्च ब्रह्मा निस्तुलैश्वर्यविद्यास्रष्टृत्वशक्तिः । ब्रह्मणे नमः । विष्णुः स्वसृष्टपरिपालनप्रयोजकत्या परिगृहीतविष्णुमूर्तिर्नारायणः । विष्णवे नमः । शिवोऽपरिमितकल्याणपुण्यस्वभावः, मृगपरश्वादिचिह्नो भगवान्महादेवश्च । शिवाय नमः । जीवज्योतिर्द्वारा सर्वाणीन्द्रियाणि स्कन्दतीति स्कन्दः, भगवान्मयूरवाहनश्च । स्कन्दाय नमः । प्रजानां जन्यवस्तूनां स्वामी । स्वशक्तिद्वारा सर्वोपादानत्वात् । दशयज्ञायुधचिह्नो भगवान्यज्ञेश्वरश्च । प्रजापतये नमः । महेन्द्रः । ऽइदि परमैश्वर्येऽ तृन्सर्वधातुभ्यः । परमैश्वर्यकाष्ठां प्राप्तः, वज्रहस्तत्वादिचिह्नो देवराजश्च । महेन्द्राय नमः । धनं चैतन्यं सर्वानुग्रहाय सर्वस्यान्तर्ददाति स्थापयतीति धनदः । ऽअन्नादो वसुदानःऽ इत्युक्तसकलफलदः कुबेरश्च । धनदाय नमः । कालो बुद्धिवृत्तिजातमपरोक्षतया कलयतीति कालः, मण्डलस्पन्दानुमेयः क्रियापरिच्छेदकश्च कालः । कालाय नमः । यमयतीति यमः सर्वान्तर्यामी । ऽयमो वैवस्वतो राजा यस्तवैष हृदि स्थितः । तेन चेदविवादस्ते मा गङ्गां मा कुरून्गमः ॥ ऽ अविवादोऽभेदाभाव इति मनुः । पितृपतिश्च । यमाय नमः । सोमः । उमा । उः केवलनिपातः । मा प्रभा । उ सर्वदा प्रभया सहितः सोमो भगवानर्धनारीश्वरश्च । ऽसोमः पवते जनिता मतीनाम्ऽ इति श्रुतेः सर्वकारणं सोमशब्दवाच्यम् । उमया शक्त्या प्रकृत्याख्यया सहित इत्यर्थमन्ये । सोमाय नमः । आपः सत्त्वं चित्तात्मकं तस्यान्तःकरणोपाधिवशतोऽनन्तस्य पतिः, वरुणश्च । अपांपतये नमः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -443,6 +555,27 @@ With biting irony, Rāma castigates the shameless Rāvaṇa as a thief who preys
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His heavenly course he joys to run, 
+Maker of Day, the golden sun.
+
+The steeds that whirl his car are seven, 
+The flaming steeds that flash through heaven.
+
+Lord of the sky, the conqueror parts 
+The clouds of night with glistering darts.
+
+He, master of the Vedas' lore, 
+Commands the clouds' collected store:
+
+He is the rivers' surest friend; 
+He bids the rains, and they descend.
+
+Stars, planets, constellations own 
+Their monarch of the golden throne.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -602,6 +735,23 @@ months in a year), hail to you."
 
 **15:** By you—a ‘hero,’ the brother of Kubera (_dhanada-bhrātrā_), and endowed with mighty forces—what a praiseworthy (_ślāghanīyam_), great, and glorious deed has been performed!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+फलान्तराणि । सर्वमङ्गलमाङ्गल्यं सर्वमङ्गलरूपाणामपि मङ्गलप्रदम् ।  
+८ ॥ पितरो बीजप्रदास्तद्रूपोऽयं सर्वेषां बीजप्रदः । ऽतासां ब्रह्म महद्योनिरहं बीजप्रदः  
+ऽयस्मात्सर्वमादत्ते एतस्मादादित्यःऽ ईशोपनिषद्व्युत्पत्त्याशेषविषयभोक्ता आदित्यः, मण्डलादित्यो मण्डलाभिमानी, अदितिपुत्रश्च । आदित्याय नमः । सविता ऽषूङ् प्राणिप्रसवेऽ अन्तःकरणोपाधिनापरिमितचिदात्मवर्गस्रष्टा । रश्मिभिः पर्जन्यादिप्रवृत्त्या तत्तदन्नादिस्रष्टा । सवित्रे नमः । सर्तेः सूर्यः सर्वगः । ऽसूर्य एकाकी चरतिऽ इति श्रुतेः । कर्मप्रेरको वा । सूर्याय नमः । खं परमाकाशं हृदयाकाशं च गच्छतीति खगः । खगाय नमः । पुष्णातीति पूषा स्थितिकर्ता । पूष्णे नमः । गभस्तिमान्रश्मिवत्समानार्थः । शब्दभेदान्मूर्तिभेदः । यद्वा गभस्तिभिः सर्वव्यापिनी लक्ष्मीस्तद्वान् । ऽयथा सर्वगतो विष्णुस्तथैवेयं द्विजोत्तमऽ इति पराशरस्मृतेः । गभस्तिमते नमः । सुवर्णसदृशः । ऽआत्मलाभान्न परं विद्यतेऽ इति श्रुतेः । सुवर्णसदृशनिधिलाभतुल्यलाभः । ऽआप्रणखात्सर्व एव सुवर्णःऽ इति श्रुतेः । सुवर्णसदृशमूर्तिंश्च । सुवर्णसदृशाय नमः । ऽसुपर्णस्तपनःऽ इति पाठे ऽद्वासुपर्णा--ऽ इति श्रुतेः सुपर्णत्वं ब्रह्मणः । तपतीति तपन इति तीर्थः । भानुर्भासकः । भानवे नमः । हिरण्यं तेजः प्रज्ञारूपं तद्रेतो जगदुत्पत्तिबीजं यस्य सः । यद्वा हिरण्यं रेतोऽण्डोत्पादकं द्रव्यं यस्य सः । यद्वा हिरण्यं तत्ंसाधनं पारद एव रेतो यस्येत्यर्थः । हिरण्यरेतसे नमः । अक्षराधिक्यमार्षम् । दिवेत्यव्ययं प्रकाशवाचकम् । प्रकाशं करोतीति दिवाकरः । दिवाकराय नमः ।
+
+पिताऽ इत्युक्तेः । बहुत्त्वं पूजार्थम् । कव्यवाहनादयः पितृदेवताश्च । पितृदेवतायै नमः । वसुरहमर्थः, अष्टौ वसवश्च । वसुमूर्तये नमः । साध्याः प्राधान्येन योगिनः । प्रसाधनीयत्वात्साध्याः, देवगणविशेषाश्च साध्याः । साध्यमूर्तये नमः । अश्विनौ । अश्नोतेर्वन्प्रत्ययान्तोऽश्वशब्दः । सर्वव्याप्तौ देवभिषजौ च । अश्विमूर्तये नमः । मरुत् । ऽमृङ् प्राणत्यागेऽ अस्य धातोस्प्रत्ययान्तं रूपम् । अनर्थमारक एकोनपञ्चाशत्संख्यमरुद्गणश्च । मरुन्मूर्तये नमः । मनुत इति मनुः सर्वज्ञ आदिराजश्च । मनवे नमः । वातीति वायुः । ऽवा गतिगन्धनयोःऽ गतिर्ज्ञानं ज्ञापनं च, ज्ञाता ज्ञापकश्च, पञ्चवृत्तिः प्राणश्च । वायुमूर्तये नमः । वह्नेर्निः वह्निः । स्वे महिम्नि स्वयं प्रतिष्ठितो भूत्वा स्वस्मिन्सर्वं सारं वहतीति वह्निः, अग्निश्च । वह्नये नमः । प्रजायन्ते जीवात्मनेति प्रजाः, प्रकृष्टजनिमन्तो विभूत्यध्यायोक्ता देवाश्च । प्रजारूपाय नमः । प्राणयतीति प्राणः । ऽन प्राणेन नापानेन मर्त्यो जीवति कश्चन । इतरेण तु जीवन्ति यस्मिन्नेता उपाश्रिताः ॥ ऽ इति श्रुतेः । प्राणयात्राप्रवर्तकः प्राणः । प्राणाय नमः । ऋतूनां ज्ञानानां कर्ता उपादानम्, वसन्ताद्युतुकर्ता संवत्सरात्मा कालश्च । ऋतुकर्त्रे नमः । ऽऋतुः सुदर्शनः कालःऽ इति सहस्रनामसु पाठात् । ऽऋतुःऽ इति पाठे भिन्नं पदमिति तीर्थः । कर्ता सकलजगत्कर्ता । प्रभाकरो भास्करवत् । शब्दस्याप्यर्थतादात्म्येन देवतास्वरूपत्वाद्भास्करप्रभाकरयोः शब्दयोः शब्दभेदेन मूर्त्यन्तरत्वं ज्ञेयम् । प्रभाकराय नमः ।  
+१० ॥ हरितो दिशोऽश्नोति व्याप्नोतीति हरिदश्वः, श्यामवर्णाश्वश्च । हरिदश्वाय नमः । सहस्राण्यनन्तान्यर्चीषि ज्ञानानि यस्य सः । यद्वा सहस्रसंख्याकान्यर्चीषि रश्मयो यस्य । सहस्रार्चिषे नमः । ऽसप्तसप्तिः सप्तशीर्षण्याः प्राणा इन्द्रियाणि द्वे चक्षुषी द्वे श्रोत्रे द्वे नासिके वाक्चैकेति सप्त प्राणाः प्रभवन्ति तस्मात्ऽ इति श्रुतेः । सप्तप्राणानां सप्तिः प्रवृत्तियर्तः सः, सप्तसंख्याश्वश्च । ऽहयसैन्धवसप्तयःऽ इति कोशः । सप्तसप्तये नमः । मरीचिमच्छब्दो गभस्तिमच्छब्देन व्याख्यातः । मरीचिमते नमः । अज्ञानलक्षणं तिमिरमुन्मथ्नातीति तिमिरोन्मथनः, अन्धकारनाशनश्च । तिमिरोन्मथनाय नमः । शमपवर्गादिरूपं सुखमस्माद्भवतीति शंभुः । शंभवे नमः । त्वक्षाति तनूकरोति भक्तानामुत्पत्तिप्रलयरूपानर्थप्रवाहदुःखमिति त्वष्टा, देववर्धकिश्च । त्वष्ट्रे नमः । मृतमचेतनमण्डं ब्रह्माण्डं जीवयतीति  
+हिरण्यगर्भः सकलजगदुत्पत्तिस्थितिलयकर्ता ब्रह्मविष्णुरुद्ररूपो हिरण्यगर्भः । भगवते हिरण्यगर्भाय नम इति द्वादशाक्षरी आदित्यहृदयरहस्यमिति कतकः । शिशिरः शीतः सुखस्वभावः । शिशिराय नमः । तपनः ऽतप ऐश्वर्येऽ । स्वभावत एव सर्वेश्वर इत्यर्थः । तपनाय नमः । अहस्करो दिवाकरपर्यायः । अहस्कराय नमः । रौत्युपदिशति हिरण्यगर्भादिभ्य इति रविः । ऽयो वेदांश्च प्रहिणोति तस्मैऽ इति श्रुतेः । रवये नमः । अग्निः कालाग्निरुद्रो गर्भे यस्य सोऽग्निगर्भः । ऽनारायणाद्रुद्रोऽजायतऽ इति श्रुतेः । अग्निगर्भाय नमः । दितिर्नाशो न विद्यते यस्याः सादितिर्ब्रह्मविद्या तस्याः पुत्रस्तल्लभ्यत्वात्, आदित्यश्च । अदितेः पुत्राय नमः । शं च खं च शङ्खः । परमानन्दगगनात्मेत्यर्थः । शङ्खाय नमः । शिशिरं जाड्यं मन्दबुद्धित्वं नाशयतीति शिशिरनाशनः, हिमनाशकश्च । शिशिरनाशनाय नमः ।
+
+व्योमनाथ आकाशकर्ता । ऽआत्मन आकाशः सम्भूतःऽ इति श्रुतेः । व्योमनाथाय नमः । तमोभेदी तिमिरोन्मथनपर्यायः । तमोभेदिने नमः । ऋगादीनां पारस्तत्तदुपनिषत्तद्गतस्तदेकप्रतिपाद्यः । ऋग्यजुःसामपारगाय नमः । घनाधिका वृष्टिः सकलकर्मफलदानरूपा यस्मात्सः, घना संपूर्णा वृष्टिर्यस्मादिति च । घनवृष्टये नमः । अपां सात्त्विकानां मित्रश्चैतन्यदानेनोपकर्तापां मित्रः, जलानामुत्पादकश्च । अपां मित्राय नमः । विन्ध्यं गहनं दुर्गम् । एवंच दुर्गे सौषुम्ने ब्रह्मनाडीमार्गे प्लवंगमः शीघ्रगन्ता । किं च विन्ध्यवीथी सूर्यमार्गस्तेन शीघ्रगन्ता च । विन्ध्यवीथीप्लवंगमाय नमः ।
+
+आतपी आ समन्तातत्तपो जगन्निर्माणसंकल्पः सोऽस्यास्तीत्यातपी । ऽतप आलोचनेऽ । आतपिने नमः । मण्डलं किरणसमूहस्तद्वान् । यद्वा मण्ड्यतेऽनेनेति मण्डलं कौस्तुभादि तद्वान् । मण्डलिने नमः । मृत्युः सर्वमृत्युसंपादकः । ऽअमुमाहुः परं मृत्युम्ऽ इति श्रुतेः । मृत्यवे नमः । पिङ्गलः । पिङ्गलनाडीप्रवर्तनेन कर्ममार्गप्रवर्तक इत्यर्थः । पीतवर्णश्च । पिङ्गलाय नमः । सर्वतापनः सर्वसंहर्ता । ऽतप दाहेऽ । सर्वतापनाय नमः । कविः सर्वज्ञः, कवयिता च । कवये नमः । विश्वो विश्वरूपः । ऽविश्वमेवेदं पुरुषःऽ इति श्रुतेः । विश्वस्मै नमः । महत्तेजः स्वरूपं यस्य सः । महातेजसे नमः । रक्तः पालनेन सर्वरञ्जकः, रक्तवर्णश्च । रक्ताय नमः । सर्वभवोद्भवः सर्वकार्यवर्गोत्पत्तिहेतुः । सर्वभवोद्भवाय नमः ।
+
+नक्षत्रादीनामन्तर्यामितयाधिपः प्रवर्तकः । नक्षत्रग्रहताराधिपाय नमः । विश्वभावनः सर्वोद्भवपर्यायः । विश्वभावनाय नमः । तेजसामग्न्यादितेजसामपि सत्तास्फूर्तिसाधकचिन्मयतेजोरूपः । ऽयेन सूर्यस्तपति तेजसेद्धःऽ इति श्रुतेः । तेजसामपि तेजस्विने नमः । द्वादशात्मन्द्र्वादशमासस्वरूप । प्रागनुक्रान्तसर्वमूर्तिरूपाय तुभ्यं नम इत्यर्थः । द्वादशात्मने नमः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -611,6 +761,12 @@ months in a year), hail to you."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Lord of twelve forms, to thee I bow, 
+Most glorious King of heaven art thou.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -647,6 +803,11 @@ to the lord of host of luminaries and hail to the lord of the day."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Reap now today the tremendous fruit (_sumahat phalam_) of that reprehensible (_garhitasya_) and ruinous action undertaken out of haughtiness (_utsekena_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वाय गिरये । तदन्तर्यामिण इत्यर्थः । पूर्वाय गिरये नमः । एवं पश्चिमायाद्रये इति । पश्चिमायाद्रये नमः । ज्योतिर्गणानां पतये । नक्षत्रग्रहताराधिपपर्यायः । ज्योतिर्गणानां पतये नमः । दिनाधिपतय इति दिवाकरपर्यायः । दिनाधिपतये नमः ।
 </details>
 </details>
 
@@ -701,6 +862,11 @@ Aditi!
 
 Evil-minded one (_durmate_), you regard yourself thinking, ‘I am a hero,’ yet you have no shame at all in dragging Sītā away like a thief (_cauravad vyapakarṣataḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जयाय ब्रह्मलोकान्तसकलजयप्रदाय, जयाख्यब्रह्मद्वारपालमूर्तये च । जयमूर्तये नमः । जयभद्राय
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -746,6 +912,12 @@ variegated colours! Hail to you, the awakener of the louts, hail to you, the fur
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Had Sītā been forcibly violated by you in my presence (_mat-saṃnidhau_), then, slain by my shafts, you would have gone to see your brother Khara!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मार्तण्डः स एव मार्तण्डकः । मार्तण्डकाय नमः । अंशुमान्मरीचिमत्पर्यायः । अंशुमान्सर्वव्यापकः । ऽअशू व्याप्तौऽ इति धातुः । ऽअन्तर्बहिश्च तत्सर्वं व्याप्य नारायणः स्थितःऽ इति श्रुतेरिति तीर्थः । अंशुमते नमः ।  
+उग्रायेन्द्रियनिग्राहकाय, रुद्ररूपाय च । उग्राय नमः । वीरायेन्द्रियप्रवर्तने स्वतन्त्राय, त्रिपुरसंहारक्षमपराक्रमयुताय च । वीराय नमः । सारं प्रणवस्तत्प्रतिपाद्याय । सारंगाय नमः । पद्मं हृदयकमलं बाह्यं च पद्मं तद्बोधकाय । पद्मप्रबोधाय नमः । प्रचण्डाय सर्वसमर्थायातिकोपनाय च । प्रचण्डाय नमः ।
 </details>
 </details>
 
@@ -809,6 +981,11 @@ form of Rudra."
 
 “By good fortune (_diṣṭyā_), O dull-witted one (_mandātman_), you have come within range of my sight (_cakṣur-viṣayam_); today with sharp shafts I shall dispatch you to the abode of Yama!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ब्रह्मेशानाच्युतानां सृष्टिसंहारस्थितिकर्तॄणामीशाय स्वामिने । ‘सृष्टिस्थित्यन्तकरणीं ब्रह्मविष्णुशिवात्मिकाम् । स संज्ञां याति भगवान्नेक एव जनार्दनः ॥ ’ इति स्मृतेः । प्रातरादौ ब्रह्माच्युतेशाय । ब्रह्मेशानाच्युतेशाय नमः । सूरः सूर्यपर्यायः । सूराय नमः । आदित्यस्यान्तरं वर्चो ज्ञानं तद्रूपाय । आदित्यवर्चसे नमः । भास्वते चिद्वित्प्रकाशवते । भास्वते नमः । सर्वभक्षाय सर्वं विषयजातं भक्षयतीति सर्वभक्षस्तस्मै । ‘यस्य ब्रह्म च क्षत्रं चोभे भवत ओदने’ इति श्रुतेः । सर्वभक्षाय नमः । रुद्दुःखं तन्मूलौ रागद्वेषौ तन्मूलाज्ञानं च विद्रावयतीति रुद्रस्तस्येदं रौद्रम् । अज्ञानसंहारसमर्थज्ञानाकारायेत्यर्थः । रौद्रवपुषे नमः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -863,6 +1040,11 @@ ruler of all lights."
 
 Today let carrion-eaters (_kravyādāḥ_) drag about your head with its blazing earrings (_jvalita-kuṇḍalam_), severed by my arrows and strewn in the dust of the battlefield!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तमोघ्नहिमघ्नौ तिमिरोन्मथनाशिशिरनाशनपर्यायौ । तमोघ्नाय नमः । हिमघ्नाय नमः । शत्रुर्दृढाहंभावः । निजतत्त्वभगवदनुसंधानजसौख्येन तस्य शातनात्तस्य हन्ता, रिपुऋणगदादिहन्ता च । शत्रुघ्नाय नमः । अमितात्मने कालदेशपरिच्छेदरहितस्वरूपाय । अमितात्मने नमः । कृतघ्नघ्नाय कृतं चेतनत्वलक्षणं भगवत्कृतमुपकारं घ्नन्ति विस्मरन्ति ते कृतघ्ना भगवद्विमुखा अज्ञाः संसारिणस्तान्संसारानर्थप्रापणेन हन्ति तादृशाय । कृतघ्नघ्नाय नमः । देवाय चिदानन्दज्योतिःस्वरूपाय । अजागतकृत्यस्य निजोदयेन प्रवर्तनशीलश्च । देवाय नमः । ज्योतिषां पतय इति ज्योतिर्गणानां पतये इत्येतत्पर्यायः । ज्योतषां पतये नमः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -910,6 +1092,11 @@ world!'"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Swooping down upon your chest as you lie hurled upon the ground, O Rāvaṇa, let vultures (_gṛdhrāḥ_) drink in their thirst (_tarṣāt_) the blood welling up from the openings torn by my arrow-barbs (_bāṇa-śalyāntarotthitam_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तप्तचामीकराभाय सुवर्णसदृशायेत्येतत्पर्यायः । तप्तचामीकराभाय नमः । हरत्यशेषमज्ञानं तत्कार्यं चेति हरिरस्तस्मै । हरये नमः । विश्वं सर्वं कर्म यस्य तस्मै । ‘सर्वकर्मा सर्वकामः’ इति स्मृतेः । विश्वकर्मणे नमः । तमोभिनिघ्नस्तमोनिघ्नपर्यायः । तमोभिनिघ्नाय नमः । रुचये चिलक्षणदीप्तिमते । रुचये नमः । लोक्यत इति लोको दृश्यप्रपञ्चस्तत्साक्षिणे साक्षात्तद्द्रष्ट्रे, लोकानां पापपुण्यकर्मसाक्षिणे च । लोकसाक्षिणे नमः ।
 </details>
 </details>
 
@@ -963,6 +1150,11 @@ radiates heat by his rays. He sends the rain."
 
 Today, as you lie fallen and lifeless (_gatāsoḥ_), pierced by my arrows, let birds of prey drag out your entrails (_antrāṇi_) as eagles (_garutmantaḥ_) drag serpents!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एष इत्युक्तार्थः । भूतं प्रपञ्चं प्रतिसृष्टि नाशयति भूतं प्राणिजातं तत्तदायुरन्ते नाशयति स्वदिनान्ते च नाशयति तेन । भूतनाशाय नमः । तमेवोक्तमेवोक्तभूतं जागरादावहरादौ च सृजति । भूतस्रष्ट्रे नमः । प्रभुः प्रकर्षेण स्वशक्तिवैभवेन सकलप्रपञ्चात्मना भवतीति प्रभुः, सकलप्रपञ्चस्य साक्षादधिष्ठाता च । प्रभवे नमः । पायति शोषयति गभस्तिभिः । पायते नमः । तपति नाशयति । तपते नमः । वर्षति सृजति । वर्षते नमः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1008,6 +1200,11 @@ alone is the oblation to the fire-god and the fruit attained by those who pour s
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Speaking thus, the heroic Rāma, destroyer of foes (_śatru-nibarhaṇaḥ_), covered the lord of _rākṣasas_ standing nearby with showers of arrows (_śara-varṣaiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एष करणेषु सुषुप्तेषूपरतेषु स्वयमनुपरतशक्तिर्नित्यचिद्रूपो जागर्ति । निजमण्डलादर्शनतः प्राणिषु सुप्तेषु तदगोचरदेशस्थे
 </details>
 </details>
 
@@ -1123,6 +1320,39 @@ All the celestial missiles manifested themselves (_prādurbabhūvuḥ_) before t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O Ráma, he who pays aright 
+Due worship to the Lord of Light
+
+Shall never fall oppressed by ill, 
+But find a stay and comfort still.
+
+Adore with all thy heart and mind 
+This God of Gods, to him resigned;
+
+And thou his saving power shalt know 
+Victorious o'er thy giant foe. [^gr6_6_106_p2_n1] [^gr6_6_106_p2_n2] [^gr6_6_106_p2_n3] [^gr6_6_106_p2_n4] [^gr6_6_106_p2_n5] [^gr6_6_106_p2_n6] [^gr6_6_106_p2_n7] [^gr6_6_106_p2_n8] [^gr6_6_106_p2_n9]
+
+[^gr6_6_106_p2_n1]: Varun.
+
+[^gr6_6_106_p2_n2]: The Pitris, forefathers or spirits of the dead, are of two kinds, either the spirits of the father, grandfathers and great- grandfathers of an individual or the progenitors of mankind generally, to both of whom obsequial worship is paid and oblations of food are presented.
+
+[^gr6_6_106_p2_n3]: The Maruts or Storm-Gods.
+
+[^gr6_6_106_p2_n4]: The Heavenly Twins, the Castor and Pollux of the Hindus.
+
+[^gr6_6_106_p2_n5]: The Man par excellence, the representative man and father of the human race regarded also as God.
+
+[^gr6_6_106_p2_n6]: The Vasus, a class of deities originally personifications of natural phenomena.
+
+[^gr6_6_106_p2_n7]: A class of celestial beings who dwell between the earth and the sun.
+
+[^gr6_6_106_p2_n8]: The seven horses are supposed to symbolize the seven days of the week.
+
+[^gr6_6_106_p2_n9]: One for each month in the year.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1246,6 +1476,13 @@ With his spirit faltering as the hour of death approaches, Rāvaṇa can neither
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+[^gr6_6_106_p2_n10]
+
+[^gr6_6_106_p2_n10]: This Canto does not appear in the Bengal recension. It comes in awkwardly and may I think be considered as an interpolation, but I paraphrase a portion of it as a relief after so much fighting and carnage, and as an interesting glimpse of the monotheistic ideas which underlie the Hindu religion. The hymn does not readily lend itself to metrical translation, and I have not attempted here to give a faithful rendering of the whole. A literal version of the text and the commentary given in the Calcutta edition will be found in the Additional Notes.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतच्छ्रुत्वा महातेजा नष्टशोकोऽभवत् तदा ।  
@@ -1319,6 +1556,11 @@ Ravana, with an intense and all-sided effort.
 **29:** and the arrows and manifold weapons swiftly hurled by him served only for his own destruction (_maraṇārthāya vartante_) as the hour of death drew near (_mṛtyu-kālo &#x27;bhyavartata_),
 
 **30:** then his charioteer (_sūtaḥ_), the driver of his car, beholding him in that condition, calmly (_asambhrāntaḥ_) and slowly guided his chariot away from the battle (_yuddhād ... apavāhayat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ब्रह्मलोकादिजयप्राप्यं यद्व्रतं भूमानन्दस्तदात्मकाय, जयभद्राख्याद्वितीयद्वारपालमूर्तये च । जयभद्राय नमः । इमावेव शापवशतोऽवतीर्णौ रावणकुम्भकर्णौ । हर्यश्वो हरिदश्वपर्यायः । हर्यश्वाय नमः । सहस्रांशो इति सहस्रार्चिःपर्यायः । सहस्रमनन्ता जीवा अंशवोंऽशा यस्य सः । ‘ममैवांशो जीवलोके जीवभूतः’ इति स्मृतेः । सहस्रांशवे नमः । आदरातिशयाय नमःशब्दस्य द्विरुक्तिः । आदित्येति नाम्नः प्राधान्यबोधनाय तस्य द्विरुक्तिः । आदित्याय नमः ।
 </details>
 </details>
 

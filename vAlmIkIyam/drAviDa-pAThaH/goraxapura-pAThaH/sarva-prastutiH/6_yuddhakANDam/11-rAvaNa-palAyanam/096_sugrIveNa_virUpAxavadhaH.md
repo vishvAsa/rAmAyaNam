@@ -136,6 +136,11 @@ any more than moths would bear a blazing fire.
 
 Sighing deeply and long (_dīrghaṃ viniḥśvasya_) and remaining absorbed in thought for a moment (_muhūrtaṃ dhyānam āsthitaḥ_), Rāvaṇa of dreadful aspect became supremely enraged (_parama-kruddhaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एकत एकैकस्मिन्प्रदेशे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -348,6 +353,11 @@ charge of his army and quickly threw his mind into the fight.
 
 Hearing that command of his, those rākṣasas, tormented by fear (_bhayārditāḥ_), urged on (_codayāmāsuḥ_) those unhesitating rākṣasas at the king&#x27;s command (_nṛpājñayā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गुल्मे सेनासंनिवेशे ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -408,6 +418,11 @@ with the tree as a weapon, marched forward towards the enemy.
 
 Saying “So be it!” (_tathety uktvā_), all those rākṣasas of dreadful aspect, having performed auspicious rites (_kṛta-svastyayanāḥ_), went forth facing the battle (_raṇābhimukhā yayuḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आत्मनः सदृशमात्मतुल्यं सुषेणं निक्षिप्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -459,6 +474,11 @@ Sugreeva at his side and behind.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having duly paid homage (_pratipūjya yathā-nyāyam_) to Rāvaṇa, all those great chariot-warriors (_mahā-rathāḥ_) stood with joined palms (_prāñjalayaḥ_), eager for their lord&#x27;s victory (_bhartur vijaya-kāṅkṣiṇaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वे वानरयूथपाः । सुषेणं विनेति शेषः । महाशैला नित्यादेर्गृहीत्वेति शेषः ।
 </details>
 </details>
 
@@ -526,6 +546,13 @@ by the wind at the time of dissolution of the world.
 **9:** Then Rāvaṇa, convulsed with wrath (_krodha-mūrcchitaḥ_), laughed aloud (_prahasya_) and spoke to those [three]—Mahodara, Mahāpārśva, and the rākṣasa Virūpākṣa:
 
 **10:** “Today, with arrows loosed from my bow (_bāṇair dhanur-muktaiḥ_) resembling the sun at the end of an aeon (_yugāntāditya-saṃnibhaiḥ_), I shall dispatch Rāghava and Lakṣmaṇa to the abode of Yama (_yama-sādanam_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्यानवशिष्टानुत्तमराक्षसान्बलाध्यक्षराक्षसान् ।
+
+अगमान्वृक्षान् ।
 </details>
 </details>
 
@@ -676,6 +703,11 @@ elephant.
 
 **14:** Today, from my chariot swift as the wind (_pavanaujasā_), I shall churn (_mathiṣyāmi_) the monkey armies with billows of arrows (_śarormibhiḥ_) surging from the ocean of my bow (_dhanuḥ-samudrād udbhūtaiḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संक्षीयमाणेषु हिंस्यमानेषु ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -783,6 +815,11 @@ army. He strengthened his support to the worried demons, by cheering them up.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Today in battle, the monkey troop-leaders (_vānara-yūthapāḥ_) shall adorn the earth (_maṇḍayiṣyanti vasudhām_) with their arrow-transfixed faces (_saśarair vadanaiḥ_), as if with lotuses upon their stalks (_sanālair iva paṅkajaiḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उद्विग्नान्पलायनकृतोत्साहान्स्थापयामास पलायनान्निवर्तयामास ।
 </details>
 </details>
 
@@ -1007,6 +1044,11 @@ Sugreeva his enemy, approached him, who stood firm, threatening him as it were.
 
 **21:** Let my chariot be made ready (_kalpyatām_) quickly! Let my bow be brought (_ānīyatām_) swiftly! Let whatever night-roamers remain here (_ye &#x27;tra śiṣṭā niśācarāḥ_) follow after me (_anuprayāntu mām_) in battle!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आर्षभमृषभकृत्तिपरिवीतं चर्म फलकम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1059,6 +1101,11 @@ threw it on Virupaksha.
 
 Hearing that speech of his, Mahāpārśva spoke this word to the troop-marshals (_balādhyakṣān_) standing there: “Let the army be hastened (_balaṃ saṃtvaryatām_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्यापि तेनापि दत्तं प्रहारं संगृह्य गृहीत्वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1104,6 +1151,11 @@ away, struck him with a sword.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the troop-marshals, intent on their charge (_saṃyuktāḥ_) and swift in valor (_laghu-parākramāḥ_), went round Laṅkā (_pariyayur laṅkām_), urging on those rākṣasas in house after house (_gṛhe gṛhe_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स तामिति । अपक्रम्य शिलाप्रहारमोघीकरणार्थं पार्श्वतोऽपसृत्य
 </details>
 </details>
 

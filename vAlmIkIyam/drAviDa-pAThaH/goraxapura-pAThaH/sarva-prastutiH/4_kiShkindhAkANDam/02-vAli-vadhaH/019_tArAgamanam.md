@@ -41,6 +41,15 @@ As Vālin lapses into unconsciousness at life's close, Tārā hears of his fall 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+No answer gave the Vánar king 
+To Ráma's prudent counselling.
+
+Battered and bruised by tree and stone, 
+By Ráma's arrow overthrown,
+</details>
+
 <details><summary>मूलम्</summary>
 
 स वानरमहाराजः शयानः शरपीडितः ।  
@@ -83,6 +92,15 @@ words did not find any other reply to be given to Rama. [4-19-1]
 
 Lying there tormented by the arrow (_śayānaḥ śarapīḍitaḥ_), that great king of monkeys (_vānaramahārājaḥ_), though answered with well-reasoned words (_pratyukto hetumadvākyaiḥ_), made no further reply (_nottaraṃ pratyapadyata_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वालिकर्तृकरामप्रार्थनानन्तरकालिकं वालिवृत्तान्तमाह स इति । शरपीडितः  
+विद्धः रामबाणेन व्यथितः अत एव शयानः स रामदृष्टिपथं गतो वानरमहाराजो वाली  
+हेतुमद्वाक्यैः युक्तिविशिष्टवचनैः प्रत्युक्तस्त्वद्दोष इदानीं परिभ्रष्ट  
+इत्यादिप्रत्युत्तरितो ऽपि उत्तरं न प्रतिपद्यते प्रत्यपद्यत विशेषतो  
+नाशृणोदित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -92,6 +110,12 @@ Lying there tormented by the arrow (_śayānaḥ śarapīḍitaḥ_), that great
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Fainting upon the ground he lay, 
+Gasping his troubled life away.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -135,6 +159,30 @@ arrow finally vanquished, that Vali fainted at the time of his breathing his las
 
 His limbs mangled by boulders (_aśmabhiḥ paribhinnāṅgaḥ_), fiercely battered by trees (_pādapair āhato bhṛśam_), and overcome by Rāma&#x27;s arrow (_rāmabāṇena cākrāntaḥ_), he swooned at the close of his life (_jīvitānte mumoha saḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जीविन्ताते तत्समये । मुमोह विसंज्ञोऽभूत् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मुमोह मुमूर्च्छे ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मुमोह मुमूर्च्छ ॥ ४।१९।२,३ ॥
+
+सेति । विविधात् विचित्रान्तःप्रदेशात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्र हेतुमाह अश्मभिरिति । अश्मभिः शिलाभिः परिभिन्नाङ्गः भृशमत्यन्तं  
+पादपैरप्याहतः रामबाणेन च आक्रान्तः आविद्धः स वाली जीवितान्ते  
+प्राणापगमसमये मुमोह
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -144,6 +192,15 @@ His limbs mangled by boulders (_aśmabhiḥ paribhinnāṅgaḥ_), fiercely batt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But Tárá in the Vánar's hall 
+Heard tidings of her husband's fall;
+
+Heard that a shaft from Ráma's bow 
+Had laid the royal Báli low.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -183,6 +240,12 @@ moksheNa*, but it is said to be a squeezed meaning according to the style of old
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 His wife Tārā heard (_bhāryā tārā śuśrāva_) that Vālin, that tiger among leapers (_plavagaśārdūlam_), had been slain in battle by the discharge of an arrow loosed by Rāma (_bāṇamokṣeṇa rāmadattena_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । भार्या तारा रामदत्तेन रामकृतेन बाणमोक्षेण हतं तं प्रसिद्धं  
+प्लवगशार्दूलं वानरश्रेष्ठं वालिनं शुश्राव
 </details>
 </details>
 
@@ -237,6 +300,18 @@ rushed out of Kishkindha along with Angada. [4-19-4]
 
 Hearing the unwelcome and most dreadful slaying of her husband (_apriyaṃ śrutvā vadhaṃ bhartuḥ sudāruṇam_), she, together with her son (_saputrā_), rushed forth in great agitation from that mountain cave (_niṣpapāta bhṛśaṃ tasmād udvignā girikandarāt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अप्रियमिति च्छेदः । सपुत्रा । पुत्रोऽङ्गदः । गिरिकंदरं गिरिगुहरं किष्किन्धाख्यम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । सपुत्रा पुत्रसहिता सा तारा अप्रियम् अत एव सुदारुणं भर्तुर्वधं  
+श्रुत्वा भृशमुद्विग्ना सती तस्मात्पुरभूतात् गिरिकन्दरात्  
+किष्किन्धाभिधगिरिगुहातः निष्पपात निर्जगाम
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -246,6 +321,18 @@ Hearing the unwelcome and most dreadful slaying of her husband (_apriyaṃ śrut
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Her darling Angad by her side, 
+Distracted from her home she hied.
+
+Then nigh the place of battle drew 
+The Vánars, Angad's retinue.
+
+They saw the bow-armed Ráma: dread 
+Fell on them, and they turned and fled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -292,6 +379,20 @@ and they very quickly fled from there towards Kishkindha. [4-19-5]
 
 Those mighty monkeys who formed Aṅgada&#x27;s escort (_ye tv aṅgadaparīvārā vānarā hi mahābalāḥ_), catching sight of Rāma with his bow (_sakārmukam ālokya rāmam_), fled in terror (_trastāḥ pradudruvuḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सेति । विविधात् विचित्रान्तःप्रदेशात ॥ ४-६ ॥
+
+रामानु०-विविधाद्रिचित्रान्तःप्रदेशात् ।  
+ये त्वित्यादिश्लोकद्वयमेकान्वयम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ये इति । महाबलाः अङ्गदपरीवारा ये वानरास्ते तु सकार्मुकं धनुःसहितं  
+राममालोक्य प्रदुद्रुवुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -301,6 +402,14 @@ Those mighty monkeys who formed Aṅgada&#x27;s escort (_ye tv aṅgadaparīvār
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Like helpless deer, their leaders slain, 
+So wildly fled the startled train.
+
+But Tárá saw, and nearer pressed. And thus the flying band addressed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -346,6 +455,27 @@ like those animals that have wandered off from their herd when their master is k
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 She then beheld the terrified monkeys rushing headlong (_trastān harīn āpatato drutam_), like deer scattered from their herd (_yūthād eva paribhraṣṭān mṛgān_) when their herd-leader has been slain (_nihatayūthapān_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सा तारा । आपततः पलायमानान् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उक्तमर्थं सर्गान्ते श्लोकाभ्यां पुनः संगृह्णाति-स तस्येति । समाहितं समाधानरूपम् ।  
+६८ ॥ श्रेरेति । प्रदूषित इति यत् इदं मे अपचरितम् । क्षम क्षमस्व । अस्मिन् सर्गे सार्धसप्तषष्टिश्लोकाः ।  
+६९ ॥ इति श्रीगोविन्द॰ श्रीरामा॰ मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने अष्टादशः सर्गः ।  
+१८ ॥ तारागमनमेकोनविंशे-स वानरमहाराज इत्यादि । विक्षतः विशेषेण क्षतः । जीवितान्ते जीवितान्तकाले ॥ १-३ ॥ सा सपुत्राप्रियमिति । अप्रियमिति च्छेदः । विविधात्रानाकध्यात् गिरिगह्वराद्रिगुहातः गुहारूपा हि किष्किन्धेत्युक्तम् ।  
+६९ ॥ इति श्रीमहेश्वरतीर्थ० श्रीरामा० किष्किन्धाकाण्ड० अष्टादशः सर्गः ।  
+पूर्वं सामान्यतो विदितवृत्तान्तापि विशेषजिज्ञासया पृच्छति-तानिति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । यूथात् परिभ्रष्टान् निहतयूथपान् वा मृगानिव त्रस्तान् अत एव  
+द्रुतमापततः प्रदुद्रुवतः हरीन् वानरान् सा तारा ददर्श
 </details>
 </details>
 
@@ -408,6 +538,28 @@ of them, distressed as she is. [4-19-7]
 
 Approaching all those distressed monkeys (_duḥkhitān_), who were terrified of Rāma (_rāmavitrāsitān_) and seemed as if pursued at their heels by arrows (_anubaddhān iveṣubhiḥ_), that virtuous and grieving lady spoke to them (_tān uvāca_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इषुभिरनुबद्धानिवानुसृतानिव । रामवित्रासि-
+
+वधरूपाकृत्यकारित्वेन चिन्याः । नाप्यात्मा भ्रातृभार्यापहरणरूपाकृत्यकारित्वेन । तत्र हेतुः-वयमित्यादि । भवद्विशेषेण त्वदपेक्षया विशेषेण विशेषज्ञत्वेन । धर्मतो धर्मशास्त्रमार्गेण । कृते त्वत्कृतपापे स्वकृतवधयोतक्तस्वरूपे व्यापारे च निश्चयोऽत्र पापेऽयमेव दण्ड इति निश्चयो येषां तादृशाः ।  
+६० ॥ अत्रार्थे स्मृतिमुपन्यस्यति-दण्ड्ये य इति । कार्यकारणेति भावप्रधानो निर्देशः । कार्यत्वं दण्ड्यत्वम्, कारणत्वं दण्डयितृत्वम्, ताभ्यां सिद्धार्थौ निष्पन्नपरलोकप्रयोजनौ, अतएव नावसीदतः । एवं न्याय्यदण्डकर्तृत्वान्नाहमकृत्यकारी, जातदण्डत्वाच्च त्वमपि न तथेति भावः ।  
+६१ ॥ तदेवाह-स्वां प्रकृतिं स्वकीयं शुद्धस्वभावत्वम् । दण्डदिष्टेन दण्डबोधकशास्त्रोक्तेन मार्गेण ।  
+६२ ॥ भयं भ्रातृभार्याहरणकर्मजनितनरकभयं महूषणनिमित्तपरलोकभयं च । दण्डेन कर्मणो नाशान्मद्दूषणस्य मया क्षान्तत्वाच्च । शोकमोहौ तारांतारेयविषयौ । विधानं प्राग्भवीयं कर्म । अत्रान्ते दण्डस्यैव संहारात्तिरश्चामपि ज्ञानवतां शास्त्रार्थेऽधिकारो दृढः कृत इति बोध्यम् ।  
+६३ ॥ तथा वर्तेत । पितृवदेव तं पालयिष्याव इति भावः । अस्मत्तस्तथा वृत्तिं प्राप्नुयादित्यक्षरार्थः ।  
+६४ ॥ तस्य वाक्यमात्मनः सुगतेः पुत्रपालनस्य च प्रतिपादकम् ।  
+६५ ॥ इदं प्रभाषणम् ।  
+६६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डेऽष्टादशः सर्गः ।  
+१८ ॥ हेतुमद्वाक्यैर्हेतूपन्यासयुतैर्वाक्यैः । प्रत्युक्त उक्तप्रत्युत्तरः ।  
+वचनमाह - वानरा इति । यस्य वालिनः । दुर्गता वस्त्रादिकमपश्यन्तः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तानिति । रामवित्रासितान् अत एव इषुभिर्बाणैः अनुविद्धानिव अत एव दुःखितान्  
+सर्वान् तान् वानरान् समासाद्य प्राप्य उवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -417,6 +569,12 @@ Approaching all those distressed monkeys (_duḥkhitān_), who were terrified of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'O Vánars, ye who ever stand 
+About our king, a trusty band,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -454,6 +612,25 @@ king to whom all of you are ushers?" Thus Tara enquired with the monkeys. [4-19-
 
 “O monkeys, why do you abandon that lion among kings whose vanguard you were (_rājasimhasya yasya yūyaṃ puraḥsarāḥ_), and flee in utter terror, reduced to such a plight (_kasmād dravata durgatāḥ_)?
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वानरा इत्यादिश्लोकद्वयमेकान्वयम् । दुर्गताः अगतिकाः । राज्यलाभाय सुग्रीवेण वाली हतश्चेद्वतां किं भयमित्यर्थः । मार्गणैरिति बहु वचनं संभावनयोक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वानरा इत्यादिश्लोकद्वयमेकान्वयम् । दुर्गताः अगतिकाः राज्यलाभाय सुग्रीवेण  
+वाली हतश्चेद्भवतां किं भयमित्यर्थः । मार्गणैरिति बहुवचनं सम्भावनयोक्तम्  
+॥ ४।१९।८,९ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह वानरा इति । हे वानराः । यस्य राजसिंहस्य वालिनो यूयं  
+पुरःसरास्तं विहाय सुवित्रस्ताः अत एव दुर्गताः दुर्मार्गगमनशीलाः सन्तः  
+कस्मात् द्रवत द्रवथ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -463,6 +640,21 @@ king to whom all of you are ushers?" Thus Tara enquired with the monkeys. [4-19-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where is the lion master? why 
+Forsake ye thus your lord and fly?
+
+Say, lies he dead upon the plain, 
+A brother by a brother slain,
+
+Or pierced by shafts from Ráma's bow 
+That rain from far upon the foe?'
+
+Thus Tárá questioned, and was still: 
+Then, wearers of each shape at will,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -517,6 +709,32 @@ in information and orderliness of monkeys.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 If for the sake of the kingdom that brother has been felled by his cruel brother (_sa ced bhrātā bhrātrā krūreṇa pātitaḥ_) through far-flying arrows shot from afar by Rāma (_rāmeṇa prahitair dūrān mārgaṇair dūrapātibhiḥ_)—[what cause of fear have you]?”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भ्राता प्रयोजककर्ता । रामः प्रयोज्यकर्ता । बाणाः करणम् । दूराद्दूरे स्थित्वा तैः स पातितश्चेत्किं युष्माभिः पलायितमिति शेषः । तत्सेवयेव भवज्जीवनसंभवादिति भावः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+राज्यहेतोरित्यत्र एकेनैव बाणेन वालिहनने सत्यपि वालिविषये बहुबाणप्रयोगसम्भावनया मार्गणैरिति बहुवचननिर्देशः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तानिति । इषुभिः अनुबद्धानिव इषुभिः प्रोतानिव ॥ ४।१९।७,८ ॥
+
+राज्यहेतोरित्यत्र एकेनैव बाणेन वालिहनने सत्यपि वालिविषये बहुबाणप्रयोगसम्भावनया मार्गणैरिति बहुवचननिर्देशः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राज्येति । क्रूरेण भ्रात्रा सुग्रीवेण प्रयोजकेन रामेण प्रयोज्यभूतेन  
+प्रसृतैः अतिवेगवद्भिः दूरपातिभिः दूरगतस्यापि लक्ष्यस्य विघातकैरित्यर्थः,  
+मार्गणैः बाणैः करणैः राज्यहेतोः भ्राता स वाली चेत् यदि पातितस्तर्हि  
+भवत्पलायनं न युज्यते इति शेषः, सुग्रीव एव सेव्यतामिति तात्पर्यम् ।  
+मार्गणैरित्यत्र बहुवचनं तु स्वप्रतीत्यभिप्रायेण
 </details>
 </details>
 
@@ -573,6 +791,35 @@ lady Tara, befitting to present time of chaos. [4-19-10]
 
 Hearing the speech of the monkey king&#x27;s wife (_kapipatnyā vacaḥ śrutvā_), the monkeys capable of assuming any form at will (_kapayaḥ kāmarūpiṇaḥ_) spoke unto that lady a timely and coherent reply (_prāptakālam aviśliṣṭam ūcur vacanam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्राप्तकालं कालोचितम् । अविश्लिष्टं सर्वसंमतिपूर्वमेकरूपम् । ऽअविक्लिष्टम्ऽ इति पाठे व्यक्तमित्यर्थः । अङ्गनाम् । वालिन इति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अविक्लिष्टं सयुक्तिकमिति यावत् ।  
+कपिपत्न्या इति । अविक्लिष्टम् एकरूपम् ॥ १०-१२ ॥ अभिद्रुतमिति । अभिद्रुतं किष्किन्धामिमुख्येन द्रुतम् । विद्रुतं विधावितम् । प्रसृतं विषम०–भ्राता प्रयोजककर्ता । रामः प्रयोज्यकर्ता । बाणाः करणम् । दूरात् दूरे स्थित्वा मार्गणैः पातितश्चेत् किं युष्माभिः, पलायितमिति शेषः । तत्सेवयैव भवज्जीवनसम्भवादिति भावः । वालिविषये बहुबागप्रयोगसम्भावनया मार्गणैरिति बहुवचननिर्देशः ।  
+स०–ननु कथं कपिपत्न्या इति । "पत्युर्नो यज्ञसंयोगे" इति यज्ञसंयोग एव पत्नीत्वविधानात् वालिनश्च तिर्यग्जातीयत्वेन यज्ञाधिकाराभावादिति चेत्; सत्य देवत्वेन देवानां च देवताधिकरणेऽधिकारस्य समर्थितत्वात्परिदृश्यमानकपित्वं न यज्ञाधिकारविलोपकमिति भावः । अधिकारनिषेधस्तु प्रसिद्धपामरतिर्यग्विषय इति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अविक्लिष्टं सयुक्तिकमिति यावत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कपिपत्न्या इति । अविश्लिष्टम् ऐकरूप्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कपीति । कपिपत्न्यास्तारायाः वचः श्रुत्वा प्राप्तकालं कालप्राप्तिबोधकम्  
+अविश्लिष्टं स्पष्टं वचनम् अङ्गनां तारामूचुः । "अविक्लिष्टम्" इति  
+पाठान्तरं सुयुक्तिमदिति तदर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -582,6 +829,18 @@ Hearing the speech of the monkey king&#x27;s wife (_kapipatnyā vacaḥ śrutvā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Vánars thus with one accord 
+Answered the Lady of their lord:
+
+'Turn, Tárá turn, and half undone 
+Save Angad thy beloved son.
+
+Tnere Ráma stands in death's disguise, 
+And conquered Báli faints and dies.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -625,6 +884,30 @@ taking away Vali on killing. [4-19-11]
 
 “O you whose son still lives (_jīvaputre_), turn back and protect your son Aṅgada (_nivartasva putraṃ rakṣasva cāṅgadam_)! Death himself in the form of Rāma (_antako rāmarūpeṇa_), having slain Vālin, is bearing him away (_hatvā nayati vālinam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुत्रं रक्षस्व । रामादिति शेषः । कुतः पुत्रस्य भयं तत्राह-अन्तक इत्यादि । नयति । यमपुरमिति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+जीवपुत्रे इति । अपुत्रायाः खलु मृतभर्तुरनुगमनमिति भावः । नयति लोकान्तरमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जीवपुत्रे इति । अपुत्रायाः खलु मृतभर्त्रनुगमनमिति भावः । नयति  
+लोकान्तरमिति शेषः ॥ ४।१९।११,१२ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह जीवेति । जीवः सप्राणः पुत्रो यस्यास्तत्संबोधनम् । अन्तकः  
+कालः रामरूपेण वालिनं हत्वा नयति स्वलोकमिति शेषः, अतो निवर्तस्य  
+किष्किन्धां प्रविशेत्यर्थः । तत्प्रयोजनमाह अङ्गदं स्वपुत्रं रक्षस्व ।  
+एतेन सपुत्रायाः पत्यनुगमनं नोचितमिति सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -634,6 +917,15 @@ taking away Vali on killing. [4-19-11]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He by whose strong arm, thick and fast, 
+Uprooted trees and rocks were cast,
+
+Lies smitten by a shaft that came 
+Resistless as the lightning flame.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -685,6 +977,18 @@ monkey is multiplying one arrow to become many. Rumours multiply thus.
 
 Piercing right through the trees that were hurled and the massive boulders as well (_kṣiptān vṛkṣān samāvidhya vipulāś ca tathā śilāḥ_), Vālin has been struck down by thunderbolt-like arrows as if by Indra&#x27;s thunderbolt itself (_vajrasamair bāṇair vajreṇeva nipātitaḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वृक्षान्वालिप्रहितान् । अयं सर्वोऽपि संभाव्यवादः । एवं बहुबाणत्यागवादोऽपि ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वधप्रकारमाह क्षिप्तानिति । क्षिप्तान् रिपुवधाय वालिना संत्यक्तान्  
+वृक्षान् विपुलाः बहुशिलाश्च वज्रसमैर्वज्रसदृशैर्बाणैर्वज्रेणवज्रिणेव  
+रामेणेति शेषः, समाविध्य वाली निपातितः । वज्रशब्दः अर्शआद्यजन्तः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -702,6 +1006,15 @@ Though the fleeing monkeys urge Tārā to fortify Kiṣkindhā and crown Aṅgad
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When he, whose splendour once could vie 
+With Indra's, regent of the sky,
+
+Fell by that deadly arrow, all 
+The Vánars fled who marked his fall.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -747,6 +1060,37 @@ felt defenceless and fled. [4-19-13]
 
 “‘Now that this tiger among leapers (_asmin plavagaśārdūle_), equal in splendour to Śakra (_śakrasamaprabhe_), has been slain, this entire monkey host (_idaṃ sarvaṃ vānaraṃ balam_) is overwhelmed and routed (_abhibhūtaṃ vidrutam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभिभूतमिव द्रुतम् । वानरं वानराणामिदम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विद्रुतं पूर्वं किष्किन्धातो निर्गतमिदं बलं प्रसृतं तानिति । इषुभिः अनुबद्धानिव इषुभिः प्रोतानिव ।
+
+रामानु०–"सा ददर्श ततस्तस्तान् हरीनापततो द्रुतम् । यूथाधिपपरिभ्रष्टान्मृगानिव हतयूथपान्" इति पाठः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विद्रुतं पूर्वं किष्किन्धातो निर्गतमिदं बलं प्रसृतं प्रकीर्णं सत्  
+अभिद्रुतं किष्किन्धाभिमुख्येन द्रुतम् ॥ ४।१९।१३,१४ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अभिद्रुतमिति । अभिद्रुतं किष्किन्धाभिमुख्येन द्रुतम् । विद्रुतं विधावितम् । प्रसृतं प्रकीर्णम् ॥ ४।१९।१३,१४ ॥
+
+अथवेति । ते तव । इह किष्किन्धायाम् । स्थानम् अवस्थानम् । अरुचितम् अनभिमतम् । हि यस्मात्कारणात् । वानराः शत्रुभूताः दुर्गाणि किष्किन्धादुष्प्रवेशस्थलानि आविशन्ति आक्रमिष्यन्ति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभीति । प्लवगशार्दूले श्रेष्ठे अस्मिन् वालिनि हते सति वानरसंबन्धि वानरम्  
+इदं सर्वं बलमभिभूतं रामेण पराभूतमत एव विद्रुतं पलायितमस्तीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -756,6 +1100,15 @@ felt defenceless and fled. [4-19-13]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Let all our chiefs their succours bring, 
+And Angad be anointed king:
+
+For all who come of Vánar race 
+Will serve him set in Báli's place.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -798,6 +1151,18 @@ enthroned all the fly-jumpers will stand by him. [4-19-14]
 
 Let the city be guarded by heroes (_rakṣyatāṃ nagarī śūraiḥ_), and let Aṅgada be consecrated (_aṅgadaś cābhiṣicyatām_); the leapers will rallying serve the son of Vālin once he is installed in royal office (_padasthaṃ vālinaḥ putraṃ bhajiṣyanti plavaṃgamāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पदस्थं वानरराज्यपदस्थं पुत्रमङ्गदं भजिष्यन्ति । अन्यथाराजकेऽत्रास्माभिरवस्थातुमशक्यमिति भावः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वानरपलायननिवृत्तौ यत्नमाह रक्ष्यतामिति । शूरैः पलायनरहितैरित्यर्थः,  
+वानरैः नगरी रक्ष्यताम् अङ्गदो ऽभिषिच्यतां च । पदस्थं राज्यासने स्थितं  
+वालिनः पुत्रमङ्गदं प्लवङ्गमाः भजिष्यन्ति भक्ष्यन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -809,6 +1174,23 @@ Let the city be guarded by heroes (_rakṣyatāṃ nagarī śūraiḥ_), and let
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Or else our conquering foes to-day 
+Within our wall will force their way,
+
+Polluting with their hostile feet 
+The chambers of thy loved retreat.
+
+Great fear is on us. all and one. Those who have wives and who have none,
+
+They lust for power, are fierce and bold, 
+Or hate us for the strife of old.'
+
+She heard their speech as, sore afraid, 
+Arrested in their flight, they stayed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -885,6 +1267,55 @@ of individuals reported to Tara.
 
 **16:** Here dwell forest-ranging monkeys, both wifeless and accompanied by wives (_abhāryāḥ sahabhāryāś ca_); from those greedy and aggrieved ones (_lubdhebhyo vipralabdhebhyaḥ_) there is very great peril for us (_sumahad bhayam_)!’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथवेति । सरामे सुग्रीवे किष्किन्धामार्गच्छत्यभिषिक्तेनाप्यङ्गदेनास्मत्पालनमशक्यमेवेति नेह स्थातुं योग्यमिति शेषः । हे रुचिरानने, यद्यपीदं स्थानं ते तुभ्यं रुचितमभीष्टम्, तथापीह किष्किन्धायां विद्यमानानि दुर्गाण्यद्यैव वानराः सुग्रीवहनुमदादय आविशन्ति । वर्तमानसामीप्ये लट् । तेषु प्रविष्टेषु येऽभार्याः सभार्याश्च वानराः सुग्रीवावलम्बिनः प्रागस्माभिः कृतवैरास्ते च प्रवेक्ष्यन्ति । ततश्च लुब्धेभ्यो राज्यादिविषये विप्रलब्धेभ्यः पूर्वमस्माभिर्वञ्चितेभ्योऽस्माकं तुमुलं महद्भयमस्ति । यत इति शेषः । केचित्तु - इह ते स्थानमस्माकमरुचितमनभिमतम् । इतरत्पूर्ववदित्याहुः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अथवेति । हे रुचिरानने । ते इह किष्किन्धायाम् । स्थानम् अवस्थानम् । अरुचितम् अनभिमतम् । अत्र स्थातुम् अस्माकं न रोचते इत्यर्थः । हि यस्मात्कारणात् वानराः शत्रुभूताः । दुर्गाणि किष्किन्धायाः दुष्प्रवेशस्थलानि । आविशन्ति आक्रमिष्यन्ति । अन्यानि अस्मदावासस्थलाभिन्नानीत्यर्थः ।  
+एवमकरणे बाधकमाह-अथवेति । ते तव । इह किष्किन्धायाम् । स्थानमवस्थानम् । अरुचितम् अनभिमतम् । हि यस्मात्कारणात् । वानराः शत्रुभूताः दुर्गाणि किष्किन्धादुष्प्रवेशस्थलानि आविशन्ति आक्रमिष्यन्ति ।
+
+अस्त्वा क्रमणम्, ततः किमित्यत्राह-अभार्या इति । अभार्याः भार्याविरहिताः सभार्याः समानभार्याः साधारणभार्या इत्यर्थः । ये वालिना विप्रवासिताः वन चारिणः सन्ति तेभ्यः विप्रयुक्तेभ्यः स्वभार्याविरहिभ्यः । लुब्धेभ्यः साधारणभार्या न्तराभिलाषिभ्यः । स्वेभ्यः ज्ञातिभ्यः सुग्रीवादिभ्यः । नः अस्माकम् । अत्र किष्किन्धास्थाने । तुमुलं निरन्तरम् । भयं भवति । अनेन भाविसुग्रीवव्यापारः सूचितः । रुचिरानन इत्यादिसंबोधनात्तस्याः सहमरणसाहसं द्योत्यते ।  
+अत्रावस्थाने भयमवश्यं भावीति प्रतिपाद्यन्ति-अभार्या इति । अभार्याः भार्याविरहिताः, सभार्याश्च वालिना विप्रकृता ये वनचारिणः सन्ति तेभ्यः विप्रयुक्तेभ्यो लुब्धेभ्यः स्वेभ्यः सुग्रीवादिज्ञातिभ्यः नः अस्माकम् अत्र किष्किन्धावस्थाने तुमुलं भयं भवतीति योजना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथवेति । हे रुचिरानने ते इह किष्किन्धायां स्थानम् अवस्थानम् । अरुचितम्  
+अनभिमतम्, अत्र स्थातुम् अस्माकं न रोचते इत्यर्थः । हि अस्मात्कारणात्  
+वानराः शत्रुभूताः दुर्गाणि किष्किन्धायाः दुष्प्रवेशस्थलानि । आविशन्ति  
+आक्रमिष्यन्ति । अन्यानि अस्मदावासस्थलभिन्नानीत्यर्थः
+
+अस्त्वाक्रमणम् । ततः किमित्यत्राह अभार्या इति । अभार्याः भार्याविरहिताः  
+सभार्याः समानभार्याः, साधारणभार्या इत्यर्थः । ये वालिना विप्रवासिताः  
+वनचारिणः सन्ति तेभ्यः विप्रयुक्तेभ्यः स्वभार्याविरहिभ्यः लुब्धेभ्यः  
+साधारणभार्यान्तराभिलाषिभ्यः स्वेभ्यः ज्ञातिभ्यः सुग्रीवादिभ्यः । नः  
+अस्माकम् अत्र किष्किन्धास्थाने तुमुलं निरन्तरं भयं भवति । अनेन  
+भाविसुग्रीवव्यापारः सूचितः । रुचिरानन इत्यादिसम्बोधनात्तस्याः सहमरणसाहसं  
+द्योत्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अत्रावस्थाने भयमवश्यं भावीति प्रतिपादयन्ति अभार्या इति । अभार्याः भार्याविरहिताः, सभार्याश्च वालिना विप्रकृता ये वनचारिणः सन्ति तेभ्यः विप्रयुक्तेभ्यो लुब्धेभ्यः स्वेब्यः सुग्रीवादिज्ञातिभ्यः नः अस्माकम् अत्र किष्किन्धावस्थाने तुमुलं भयं भवतीति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पक्षान्तरमाह अथवेति । हे रुचिरानने अथवा यदि इह अस्यां किष्किन्धायां  
+स्थानं स्थितिस्ते रुचितं प्रीतिविषयीभूतं न तदा अभार्याः सहभार्याश्च ये  
+वनचारिणो वानरा अत्र सन्ति ते अद्य अस्मिन् काले क्षिप्रं शीघ्रं दुर्गाणि  
+किष्किन्धादुर्गमस्थानानि आविशन्ति आविशन्तु । तत्र हेतुः--  
+विप्रलुब्धेभ्यः अस्माभिर्वञ्चितेभ्यः अत एव लुब्धेभ्यः  
+अस्मद्धनाद्याकाङ्क्षिभ्यः तेभ्यः प्रविष्टेभ्यो नः सुमहद्भयमस्ति ।  
+श्लोकद्वयमेकान्वयि ॥ ४।१९।१५,१६ ॥
+
+अल्पेति । अल्पान्तरगतानां किंचित् दूरे वर्तमानानां वानराणां वचः श्रुत्वा  
+अङ्गना वालिस्त्री सा तारा आत्मनः प्रतिरूपं सदृशं वचनं बभाषे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -894,6 +1325,12 @@ of individuals reported to Tara.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And gave her answer as became 
+Tne spirit of so true a dame:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -943,6 +1380,24 @@ her. She paced still ahead, gained a pause and then started to speak to them.
 
 Hearing the words of those monkeys who stood at a short distance (_alpāntaragatānāṃ tu_), that lady of lovely smile (_cāruhāsinī_) spoke a reply worthy of herself (_ātmanaḥ pratirūpaṃ sā babhāṣe_):
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अल्पेति । अल्पान्तरगतानां किंचिदवकाशं प्राप्तानाम् । संभाषणाय कियन्मात्रा मकीर्णम् ।  
+अल्पेति । अल्पान्तरगतानां नातिदूरवर्तिनाम् आत्मनः प्रतिरूपम् आत्मानुरूपम् । अल्पान्तरगतानां नातिदूरवर्तिनाम् एवं भयेन किंचिद्वेद प्राप्तानामिति वा ॥ १७-२१ ॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अल्पेति । अल्पान्तरगतानां किञ्चिदवकाशं प्राप्तानाम्, सम्भाषणाय  
+कियन्मात्रावकाशं प्राप्तानामित्यर्थः । आत्मनः प्रतिरूपं  
+स्वबुद्ध्यनुगुणम्, यद्वा आन्तरं बुद्धिः अल्पबुद्धीनामित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अल्पेति । अल्पान्तरगतानां नातिदूरवर्तिनाम् आत्मनः प्रतिरूपम् आत्मानुरूपम् । अल्पान्तरगतानां नातिदूरवर्तिनाम् एवं भयेन किञ्चिद्भेदं प्राप्तानामिति वा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -952,6 +1407,15 @@ Hearing the words of those monkeys who stood at a short distance (_alpāntaragat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Nay, what have I to do with pelf, 
+With son, with kingdom, or with self,
+
+When he, my noble lord, who leads 
+The Vánars 'like a loin, bleeds?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -995,6 +1459,12 @@ honour perished. [4-19-18]
 
 ‘What use have I for a son, what for a kingdom, or what even for my own self (_putreṇa mama kiṃ kāryaṃ rājyenāpi kim ātmanā_), when that noble lion among monkeys, my husband, is perishing (_tasmin bhartari naśyati_)?’”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह पुत्रेणेति । कपिसिंहे भर्तरि नश्यति सति पुत्रादिना मम किं  
+कार्यं न किमपीत्यर्थः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1012,6 +1482,12 @@ Beating her head and breast in grief, Tārā rushes to Vālin's side and beholds
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His high-souled victor will I meet, 
+And throw me prostrate at his feet.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1055,6 +1531,12 @@ by Rama." So said Tara to fleeing monkeys. [4-19-19]
 
 “‘I shall go to the very feet (_pādamūlaṃ gamiṣyāmi_) of that great-souled one (_tasyaivāhaṃ mahātmanaḥ_) who has been struck down by the arrow loosed by Rāma (_rāmaprayuktena śareṇa vinipātitaḥ_)!’
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पादेति । यो ऽसौ पतिः रामप्रयुक्तेन रामत्यक्तेन शरेण विनिपातितस्तस्यैव  
+पादमूलमहं गमिष्यामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1064,6 +1546,15 @@ by Rama." So said Tara to fleeing monkeys. [4-19-19]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+She hastened forth, her bosom rent 
+With anguish, weeping as she went,
+
+And striking, mastered by her woes, 
+Her head and breast with frantic blows.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1110,6 +1601,12 @@ hands while she speedily rushed towards Vali. [4-19-20]
 
 Having spoken thus (_evam uktvā_), she ran forth weeping and swooning with grief (_pradudrāva rudatī śokamūrcchitā_), beating her head and breast with both arms in anguish (_śiraś coraś ca bāhubhyāṃ duḥkhena samabhighnatī_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमुक्त्वा दुःखेन रुदन्ती अत एव शोकमूर्छिता प्रवृद्धशोका अत एव  
+शिर उरश्च समभिघ्नती तारा प्रदुद्राव वालिसमीपं जगाम
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1119,6 +1616,15 @@ Having spoken thus (_evam uktvā_), she ran forth weeping and swooning with grie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+She hurried to the field and found 
+Her husband postrate on the ground,
+
+Who quelled the hostile Vánars' might, 
+Whose bank was never turned in flight:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1165,6 +1671,27 @@ and Dundubhi, and who never retreated in combats, but now fallen down on ground.
 
 Proceeding thus (_sā vrajantī_), she then beheld her husband fallen upon the ground (_dadarśātha patiṃ nipatitaṃ bhuvi_)—him who was the slayer of Dānava lords that never turned back in battles (_hantāraṃ dānavendrāṇāṃ samareṣv anivartinām_),
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रकीर्णं सत् अभिद्रुतं किष्किन्धाभिमुख्येन द्रुतम् ।
+
+दानवेन्द्राणां मायाविप्रभृतीनाम् । वज्राणामिति प्रयोगबाहुल्या पेक्षया बहुवचननिर्देशः । महावातसमाविष्टं समाविष्टमहावातमिव स्थितम् । समावेशः संघीभावः । यद्वा समाविष्टमिति भावे निष्ठा । महावातसमावेशमिव स्थितम् । पराक्रान्तं पराक्रमः । नर्दतां मध्ये भीमं नर्दन्तम् । शार्दूलेन सिंहेन "सिंहो मृगेन्द्रः पञ्चास्यो हर्यक्षः श्वेतपिङ्गलः । व्यादीर्णास्यो महानादः शार्दूलो ऽतुलविक्रमः ॥ " इति वैजयन्ती । यद्वा असंभावितत्वद्योतनाय शार्दूल हिंसितसिंहमिवेत्यभूतोपमा । अर्चितमिति । अत्र भागवताद्युक्तकालीयनाग प्रहरणवेलायां बलिस्थानं चैत्यमप्युन्मथितमित्यवगन्तव्यमित्याहुः । सर्व लोकस्य सर्वलोकेन । अर्चितं सपताकम् अलंकृतमित्यर्थः । सवेदिकं श्रमहरवेदिका क्षेत्तारमिति । वज्राणामिति किङ्करवज्रादिभेद विवक्षया बहुवचननिर्देशः, महा वातसमाविष्टम् । भावे निष्ठा । महावातस्येव समाविष्टं समावेशनं यस्य स तथोक्तः तम् । युद्धे महावातसदृशावेगमित्यर्थः ॥ नर्दन्तमिति । नर्दतां मध्ये भीमं नर्दन्तम् । शार्दूलेन सिंहेन । "सिंहो मृगेन्द्रः पञ्चास्यो हर्यक्षः श्वेतपिङ्गलः । व्यादीर्णास्यो महानादः शार्दूलः" इति वैजयन्ती । अर्चितमिति । सर्वलोकस्य सर्वलोकेन ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । व्रजन्ती सा तारा समरेषु अनिवर्तिनां दानवेन्द्राणां मायाव्यादीनां  
+हन्तारं वज्राणां वज्रैः पर्वतेन्द्राणां क्षेप्तारं वासवमिव महावातेन समं  
+सदृशमाविष्टमावशो वेग इत्यर्थः, यस्य स तं, महामेघौघस्य निःस्वन इव  
+निःस्वनो यस्य तं, शक्रतुल्यं पराक्रान्तं पराक्रमो यस्य तं, नर्दतां  
+नानराणां मध्ये भीमं नर्दन्तं, वृष्ट्या वृष्टेः उपरतं निवृत्तं घनमिव  
+आमिषस्य मांसस्यार्थे शार्दूलेन व्याघ्रेण आहतं मृगराजं विपुलमांसवत्तया  
+मृगश्रेष्ठं गजमिव सर्वलोकस्य अर्चितं पूजितं, सपताकं पताकासहितं सवेदिकं  
+वेदिकासहितं नागहेतोः नागग्रहणाय सुपर्णेन गरुडेन उन्मथितं चैत्यं  
+देवालयमिव शूरेण रामेण पातितमत एव भुवि निपतितं पतिं ददर्श ।  
+सार्धश्लोकचतुष्टयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1182,6 +1709,18 @@ Proceeding thus (_sā vrajantī_), she then beheld her husband fallen upon the g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whose arm a massy rock could throw 
+As Indra hurls his bolts below:
+
+Fierce as the rushing tempest, loud 
+As thunder from a labouring cloud:
+
+Whene'er he roared his voice of fear 
+Struck terror on the boldest ear:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1260,6 +1799,48 @@ pi~NgalaH vyaadiirnaasyo mahaanaadaH shaarduulo amita vikrama*
 
 **23:** Equal to Śakra in valor (_śakratulyaparākrāntam_), like a rain-cloud that has ceased after pouring down its rain (_vṛṣṭvevoparataṃ ghanam_), who used to roar dreadfully among roaring warriors (_nardantaṃ nardatāṃ bhīmam_), a hero felled by a hero (_śūraṃ śūreṇa pātitam_), like a king of beasts struck down by a tiger for the sake of meat (_śārdūlenāmiṣasyārthe mṛgarājam ivāhatam_)—”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पर्वतेन्द्राणां क्षेप्तारम् । रणेष्विति शेषः । रणभेदमपेक्ष्य वज्राणामिति बहुवचनप्रयोगः । महता वातेन समं तुल्यमाविष्टमावेशो यस्य रणेषु तम् ।
+
+शक्रतुल्यं पराक्रान्तं पराक्रमो यस्य तम् । वृष्ट्वेव जलमुत्सृज्याविरतं । नर्दतां मध्ये भीमं नर्दन्तं मृगराजं प्रभूतमांसादिमत्त्वेन मृगश्रेष्ठम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वकाशं प्राप्तानामित्यर्थः । आत्मनः प्रतिरूपं स्वबुद्ध्यनुगुणम् । यद्वा आन्तरं बुद्धिः अल्पबुद्धीनामित्यर्थः ॥ १७-१९ ॥ एवमिति । बाहुभ्याम् हस्ताभ्या मित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दानवेन्द्राणां मायाविप्रभृतीनाम् । वज्राणामिति प्रयोगबाहुल्यापेक्षया  
+बहुवचननिर्देशः । महावातसमाविष्टं समाविष्टमहावातमिव स्थितम् । समावेशः  
+सङ्घीभावः, यद्वा समाविष्टमिति भावे निष्ठा । महावातसमावेशमिव स्थितम् ।  
+पराक्रान्तं पराक्रमः । नर्दतां मध्ये भीमं नर्दन्तम् । शार्दूलेन सिंहेन  
+"सिंहो मृगेन्द्रः पञ्चास्यो हर्यक्षः श्वेतपिङ्गलः । व्यादीर्णास्यो  
+महानादः शार्दूलो ऽतुलविक्रमः ॥ " इति वैजयन्ती। यद्वा  
+असम्भावितत्वद्योतनाय शार्दूलहिसितसिंहमिवेत्यभूतोपमा। अर्चितमिति। अत्र  
+भागवताद्युक्तकालीयनागप्रहरणवेलायां बलिस्थानं  
+चैत्यमप्युन्मथितमित्यवगन्तव्यमित्याहुः। सर्वलोकस्य सर्वलोकेन अर्चितं  
+सपताकम् अलङ्कृतमित्यर्थः। सवेदिकं श्रमहरवेदिकासम्पन्नम्। एवं वर्तमानमपि  
+तत्र निगूढनागग्रहणाय गरुडोन्मथितं चैत्यमिव स्थितमित्यर्थः।  
+शौर्यादिसम्पन्नोऽपि भ्रातृभार्यापहरणपापवत्त्वेन हत इत्यत्र  
+दृष्टान्तोऽयम्। अवष्टभ्येति। ऊर्जितं दृढं धनुरवष्टभ्य तिष्ठन्तम्,  
+अनेनाकर्षकाकार उच्यते। चकारेण तादृशसंस्थानविशेषेणाकर्षकता कथ्यते।  
+भर्तारं हतवन्तं रामं तत्साहाय्यकृतं तदनुजं तेन संहारयितारं सुग्रीवं च  
+ददर्श। शुभा तत्र शत्रुत्वबुद्धिं विहाय शुभहृदया बभूव। न रामस्य दोषोऽस्ति  
+किन्तु वालिन एव। पानीयपानाय तटाके खाते तत्र कण्ठे गुर्वीं शिलां बद्ध्वा  
+पतित्वा म्रियमाणस्यैव हि दोषः, अयमप्यनुकूलश्चेत् कथमेतं न रक्षेत्। किञ्च  
+"मम प्राणा हि पाण्डवाः" इत्युक्तरीत्या स्वप्राणभूते स्वाश्रिते हिंसां  
+कुर्वन्तं कथं मृष्येत्। अत एव हि प्रथमयुद्धे न हिंसितवान् किन्तु  
+स्वाश्रितापराधं दृष्ट्वैव पुनर्युद्धे वालिनं हतवानित्यमन्यतेति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+क्षेप्तारमिति । वज्राणामिति किङ्करवज्रादिभेदविवक्षया बहुवचननिर्देशः, महावातसमाविष्टम् । भावे निष्ठा । महावातस्येव समाविष्टं समावेशनं यस्य स तथोक्तः तम् । युद्धे महावातसदृशवेगमित्यर्थः । नर्दन्तमिति । नर्दतां मध्ये भीमं नर्दन्तम् । शार्दूलेन सिंहेन । "सिंहो मृगेन्द्रः पञ्चास्यो हर्यक्षः श्वेतपिङ्गलः । व्यादीर्णास्यो महानादः शार्दूलः" इति वैजयन्ती । अर्चितमिति । सर्वलोकस्य सर्वलोकेन चैत्यमुन्मथितं यथा गरुडेन कालियप्रहरणवेलायां बलि स्थानचैत्यमप्युन्मथितमित्यवगन्तव्यम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1284,6 +1865,21 @@ Seeing Vālin lying like a shrine uprooted by Garuḍa and Rāma leaning on his 
 
 A peculiar simile with an early allusion to temple worship in the rAmAyaNa.  
 vAlin felled by rAma is compared to chaitya equipped with flags & altars ravaged by an eagle in hunting a snake. Evidently, it implies a small shrine that a snake might seek as shelter & or for prey & the eagle chasing it damages the shrine going after it. Perhaps hard to picture unless one has seen something like that.
+</details>
+
+<details><summary>Griffith</summary>
+
+Now slain, as, hungry for the prey, 
+A tiger might a lion slay:
+
+Or when, his serpent foe to seek, 
+Suparna with his furious beak
+
+Tears up a sacred hillock, long 
+The reverence of a village throng,
+
+Its altar with their offerings spread, 
+And the gay flag that waved o erhead.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1347,6 +1943,15 @@ onto ground.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+She looked and saw the victor stand 
+Renting upon his bow his hand:
+
+And fierce Sugriva she descried, 
+And Lakshman by his brother's side,
+</details>
+
 <details><summary>मूलम्</summary>
 
 अवष्टभ्यावतिष्ठन्तं ददर्श धनुरूर्जितम् ।  
@@ -1394,6 +1999,22 @@ is appearing behind Rama while Sugreeva, over dying Vali.
 
 She beheld Rāma standing leaning upon his mighty bow (_avaṣṭabhyāvatiṣṭhantaṃ dhanur ūrjitam_), and Rāma&#x27;s younger brother [Lakṣmaṇa], as well as the younger brother of her husband [Sugrīva] (_bhartuś caiva tathānujam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तान्रामाद्वित्रस्तान् ।  
+१६ ॥ अल्पान्तरगतानां नातिदूरवर्तिनाम् । ऽअवान्तरगतानाम्ऽ इति पाठे मध्यैमार्गमार्गतानामित्यर्थः । तेषां वानराणां वचनं श्रुत्वात्मनः प्रतिरूपं कालोचितं बभाषे ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अवष्टभ्येति । ऊर्जितं धनुरवष्टभ्य गृहीत्वा अवतिष्ठन्तं रामं रामानुजं च  
+भर्तुरनुजं सुग्रीवं च ददर्श । अर्धद्वयमेकान्वयि ॥ ४।१९।२५,२६ ॥
+
+तानिति । तान् रामादीन् अतीत्य अतिक्रम्य भर्तारं समासाद्य समीपं प्राप्य  
+समीक्ष्य च व्यथिता दुःखिता अत एव संभ्रान्ता उद्विग्नचित्ता तारा भूमौ  
+निपपात
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1403,6 +2024,17 @@ She beheld Rāma standing leaning upon his mighty bow (_avaṣṭabhyāvatiṣ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+She passed them by, nor stayed to view, 
+Swift to her husband's side she flew;
+
+Then as she looked, her strength gave way. And in the dust she fell and lay.
+
+Then, as if startled ere the close 
+Of slumber, from the earth she rose.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1446,6 +2078,13 @@ fell down on earth as she is distraught and dumbfounded. [4-19-26]
 
 Passing beyond them (_tān atītya_) and reaching her husband slain in battle (_samāsādya bhartāraṃ nihataṃ raṇe_), upon beholding him she fell bewildered to the ground in anguish (_vyathitā bhūmau sambhrāntā nipapāta ha_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तमिममर्थं व्यञ्जयन्नाह तानिति । अतीत्येति नातिक्रम उच्यते । सर्वेषां  
+समीपस्थत्वात् । किन्तु तत्र दोषबुद्धिमकृत्वेत्यर्थः । भर्तारं  
+समासाद्येति उपसर्गेण स्वाज्ञानेनायं हत इति बुद्धवतीति ज्ञाप्यते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1455,6 +2094,15 @@ Passing beyond them (_tān atītya_) and reaching her husband slain in battle (_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Upon her dying husband, round 
+Whose soul the coils of Death were wound,
+
+Her eyes in agony she bent 
+And called him with a shrill lament.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1502,6 +2150,20 @@ and then she wailingly addressed him as, "oh, nobleman's son..." [4-19-27]
 
 Rising again as if from sleep (_supteva punar utthāya_) and crying ‘O noble lord!’ (_āryaputreti vādinī_), she wept upon seeing her husband bound fast in the nooses of Death (_saṃvītaṃ mṛtyudāmabhiḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सुप्त्वेति । सन्दितं बद्धम् । मृत्युदामाभिः मृत्युपाशैः; आसन्न प्राणमित्यर्थः ।
+
+संपन्नम् । एवं वर्तमानमपि तत्र निगूढनागग्रहणाय गरुडोन्मथितं चैत्यमिव स्थितमित्यर्थः । शौर्यादिसंपन्नोऽपि भ्रातृभार्यापहरणपापवत्त्वेन हत इत्यत्र हेत्वन्तोऽयम् । अवष्टभ्येति । अर्जितं दृढम् । धनुरवष्टभ्य तिष्ठन्तम् अनेन आकर्षकाकार उच्यते । चकारेण ताहशसंस्थानविशेषेणाकर्षकता कथ्यते । भर्तारं हतवन्तं रामं तत्साहाय्यकृतं तदनुजं तेन संहारयितारं सुग्रीवं च ददर्श । शुभा तत्र शत्रुत्वबुद्धिं विहाय शुभहृदया बभूव । न रामस्य दोषोऽस्ति किंतु वालिन एव । पानीयपानाय तटाके स्याते तत्र कण्ठे गुर्वीं शिलां बद्ध्वा पातित्वा म्रियमाणस्यैव हि दोषः; अयमप्यनुकूलश्चेत् कथमेनं न रक्षेत् । किंच "मम प्राणा हि पाण्डवाः" इत्युक्तरीत्या स्वप्राणभूते स्वाश्रिते हिंसां कुर्वन्तं कथं मृष्येत्? अत एव हि प्रथमयुद्धे न हिंसितवान् । किंतु स्वाश्रितापराधं दृष्ट्वैव पुनर्युद्धे वालिनं हतवानित्यमन्यतेति भावः ॥ २१-२५ ॥ रामानु०-क्षेत्रारमिति । वज्राणामिति । किङ्करवज्रादिभेदविवक्षया बहुवचननिर्देशः । प्रयोगबाहुल्या पेक्षया वा । नर्दन्तमिति । नर्दतां मध्ये भीमं नर्दन्तम् । शूरं शूरेण पातितमित्युभयोः समत्वाभिधानादत्र शार्दूलशब्देन सिंह उच्यते ॥ २१-२५ ॥ तमिममर्थं व्यञ्जयन्नाह--तानिति । अतीत्येति नातिक्रम उच्यते । सर्वेषां समीपस्थत्वात् । किंतु तत्र दोषबुद्धिमकृत्वेत्यर्थः । भर्तारं समासाद्येति । उपसर्गेण स्वाज्ञानेनायं हत इति बुद्धवतीति ज्ञाप्यते ।  
+रामानु०-सन्दितं बद्धम् । "बद्धे सन्दानितं मूतमुहितं सन्दितं
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुप्तेति । सुप्ता पुनरुत्थाय इव विद्यमाना सा तारा मृत्युदामभिः  
+मृत्युरूपपाशनेन संवीतं बद्धं पतिं दृष्ट्वा आर्यपुत्रेति वादिनी सती रुरोद
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1511,6 +2173,17 @@ Rising again as if from sleep (_supteva punar utthāya_) and crying ‘O noble l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sugriva, when he heard her cries, 
+Aud saw the queen with weeping eyes, [^gr4_4_19_p3_n1]
+
+[^gr4_4_19_p3_n1]: A name of Garuda the king of birds, the great enemy of the Serpents.
+
+And youthful Angad standing there,
+His load of grief could hardly bear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1564,6 +2237,12 @@ a miserable remorse came upon Sugreeva. [4-19-28]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding her crying out like an osprey (_krośantīṃ kurarīm iva_) and seeing Aṅgada arrived there (_dṛṣṭvā cāṅgadam āgatam_), Sugrīva sank into bitter despondency (_viṣādam agamat kaṣṭam_).”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तामिति । कुररीमिव क्रोशन्तीं तां तारामवेक्ष्य आगतमङ्गदं च दृष्ट्वा  
+सुग्रीवः कष्टं विषादमगमत्
 </details>
 </details>
 

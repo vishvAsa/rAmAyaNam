@@ -85,6 +85,18 @@ reports to Angada and others what that is said by Sage Nishaakara to him. [4-62-
 
 “Having spoken thus to the foremost of sages (_muniśreṣṭham_), I wept (_arudam_), sorely afflicted with grief (_bhṛśaduḥkhitaḥ_); then, having meditated for a moment (_dhyātvā muhūrtam_), the reverend one spoke this:
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमिति । एवं स्वव्यापारमुक्त्वा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+संपातिवृत्तान्तनिवेदनान्तरकालिकं वृत्तान्तमाह एवमित्यादिभिः ।  
+मुनिश्रेष्ठमेवमुक्त्वा भृशदुःखितो ऽहमरुदम् । अथ मद्रोदनदर्शनानन्तरं  
+मुहूर्तं ध्यात्वा भगवान् अतिसमर्थो मुनिरिदमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -139,6 +151,28 @@ power, and life-force will comeback...' Thus Sage Nishaakara started to console 
 
 `Both your two wings (_pakṣau_) and your two wing-tips (_prapakṣau_) shall arise again anew (_punar anyau bhaviṣyataḥ_), and so too your two eyes (_cakṣuṣī_), vital breaths (_prāṇāḥ_), valor (_vikramaḥ_), and strength!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पक्षप्रपक्षौ सूक्ष्मपक्ष्ममहापक्षौ । प्राणाः पुष्टप्राणाः । चक्षुषी उद्भूतशक्तिके ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्राणादयश्च भविष्यन्तीति वचनव्यत्ययः कर्तव्यः । प्रपक्षौ प्रधानपक्षौ । पूर्ववत्सर्वव्यवहारसमर्थावित्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्राणादयश्च भविष्यन्तीति वचनव्यत्ययः कर्तव्यः । प्रपक्षौ प्रधानपक्षौ । पूर्ववत्सर्वव्यवहारसमर्थावित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह पक्षाविति । प्रपक्षौ तवात्यन्तस्वीकारविषयौ अन्यौ पक्षौ  
+चक्षुषी च भविष्यतः प्राणादयश्च भविष्यन्ति भविष्यत इत्यस्य  
+वचनविपरिणामेनान्यत्राप्यन्वयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -184,6 +218,27 @@ and it is known to me as I perceived it ascetically... [4-62-3]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 `For in the ancient lore (_purāṇe_) a very great future deed (_sumahat kāryaṃ bhaviṣyam_) has been heard by me; and it has been seen by me through austerity (_dṛṣṭaṃ me tapasā_), and having heard it, it is known to me.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुराणे नारदादिभिरुच्यमाने भविष्यरामचरितरूपे पुराणे श्रुत्वा विदितं तपसा दृष्टं च ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पुराणे इति । पुराणे शास्त्ररहस्ये श्रुत्वा स्थितस्य मम च तपसा दृष्टमिति सम्बन्धः ॥ ३–६ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पुराण इति । पुराणे शास्त्ररहस्ये श्रुत्वा स्थितस्य मम च तपसा दृष्टमिति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्र गमकमाह पुराण इति । भविष्यं भविष्यत्कालिकं सुमहत् अत्यधिकं कार्यं  
+मया श्रुतं श्रुत्वा च विदितं निश्चितं तपसा तपोबलेन दृष्टं साक्षात्कृतम्
 </details>
 </details>
 
@@ -236,6 +291,22 @@ there will be a great-resplendent a son who will be known as Rama... [4-62-4]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 `There shall be a certain king named Daśaratha, an increaser of the Ikṣvākus (_ikṣvākuvardhanaḥ_); to him shall be born a son of great splendor (_mahātejāḥ_) named Rāma.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भूयो गविः समवलोकितः । इति पाठः ।  
+१३ ॥ जटायुरिति । निपपात महीम्, महीं प्रति निपपात्यर्थः । पतन्तं दृष्ट्वा अहमाकाशात् पूर्वाधिष्ठिताकाशप्रदेशात् आत्मानं तूर्णं मुक्तवान्, जटायुषो रक्षणार्थं तदुपरि सत्वरमागच्छामित्यर्थः ।  
+१४ ॥ पक्षाभ्यामिति । प्रमादात् सूर्यो धक्ष्यतीति बुद्ध्यवधानाभावात् ॥ १५-१७ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने एकषष्टितमः सर्गः ।  
+६१ ॥ एवमुक्त्वेत्यादि ॥ १-४ ॥  
+जटायुः महीं प्रति निपपात । तं पतन्तं दृष्ट्वा आकाशात् पूर्वाधिष्ठिताकाशप्रदेशात् आत्मानं तूर्णं मुक्तवान् जटायुषो रक्षणार्थं तदुपरि सत्वरमागच्छमित्यर्थः । प्रमादा दिनि । पक्षयोर्विवृतत्वे सूर्यो धक्ष्यतीति बुद्धचभावात् ॥ १४–१७ ॥ इति श्रीमहे० श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायामेकषष्टितमः सर्गः ।  
+एवमिति । एवं स्वव्यापारमुक्त्वा ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु किं तन्महत्कार्यमित्यत आह राजेत्यादिभिः । दशरथो नाम कश्चिद्राजा  
+भविष्यति तस्य पुत्रः रामो भविष्यति
 </details>
 </details>
 
@@ -291,6 +362,19 @@ truth-valiant Rama goes to forests along with his brother Lakshmana... [4-62-5]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 `And he of true valor (_satyaparākramaḥ_), being enjoined (_niyuktaḥ san_) in that matter by his father, shall go to the forest (_araṇyam_) together with his brother Lakṣmaṇa.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं तत्तत्राह— राजेत्यादि ।
+
+तस्मिन्नर्थेऽरण्यगमनरूपे ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अरण्यमिति । सत्यपराक्रमो रामः तस्मिन् वनगमनरूपे अर्थे नियुक्तः सन्  
+अरण्यं गमिष्यति
 </details>
 </details>
 
@@ -352,6 +436,12 @@ demons abducts Rama's wife from Janasthaana... [4-62-6]
 
 `A Nairṛta named Rāvaṇa, lord of the Rākṣasas (_rākṣasendraḥ_), invulnerable to gods and Dānavas (_avadhyaḥ suradānavaiḥ_), shall carry off his wife in Janasthāna.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नैऋ़त इति । नैऋ़तो निऋ़तिकुलोद्भवः सुरदानवैरवध्यः रावणो नाम  
+राक्षसेन्द्रः तस्य रामस्य भार्यां हरिष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -406,6 +496,33 @@ sorrow... [4-62-7]
 
 `And she, Maithilī, of great fortune (_mahābhāgā_) and illustrious (_yaśasvinī_), though being enticed (_pralobhyantī_) with objects of desire (_kāmaiḥ_) and with foods to be chewed and savored (_bhakṣyair bhojyaiś ca_), immersed in grief (_duḥkhamagnā_), shall not eat (_na bhokṣyati_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रलोभ्यन्ती प्रलोभ्यमाना ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+काम्यन्त इति कामैः अपेक्षणीयैः । प्रलोभ्यन्ती प्रलोभ्यमाना ।  
+प्रलोभ्यन्ती प्रलोभ्यमाना । प्रलोभयितुं योग्याः प्रलोभ्याः, तद्वदाचरन्ती । वस्तुतस्तु न प्रलोभनीयेत्यर्थः । महाभागाऽदुःखमग्ना इति पाठः । अदुःखमग्ना भोज्याभावप्रयोज्यदुःखरहिता । नित्यतृप्तत्वात्तस्य दुरन्तत्वाद्वाऽभोजनमिति मन्तव्यम् । भोक्ष्यति भोक्ष्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+काम्यन्त इति कामैः अपेक्षणीयैः । प्रलोभ्यन्ती प्रलोभ्यमाना
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सा चेति । काम्यन्त इति कामाः अपेक्षणीयाः तैः प्रलोभ्यन्ती
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । कामैः अन्येच्छाविषयभूतैः भक्ष्यैर्भोज्यैश्च प्रलोभ्यन्ती रावणेन  
+प्रलोभ्यमाना दुःखमग्रा सा रामभार्या न भोक्ष्यति भोक्ष्यते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -458,6 +575,25 @@ is renowned to be Nectarous and unattainable even by gods... [4-62-8]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 `And knowing [her fast], Vāsava [Indra] shall give supreme food (_paramānnam_) for Vaidehī—food resembling nectar (_amṛtaprakhyam_), hard to obtain even for the gods (_surāṇām api durlabham_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+परमान्नमिति । ज्ञात्वा, सा चेति । काम्यन्त इति कामाः अपेक्षणीयाः तैः प्रलोभ्यन्ती ।  
+परमान्नमिति । ज्ञात्वा, अनशान(आ)मिति शेषः ।  
+नित्यतृप्तापि वासवसेवां न लङ्घयाञ्चकारेत्याह— परमान्नमिति । ज्ञात्वा सेवा भवित्विति ज्ञात्वेति शेषः । सर्वान् सुपर्वणो विहाय व्यवहारसिद्ध्यै इन्द्रस्य प्रतिकृतिप्रविष्टत्वात्पायसप्रदो वासव इति चोक्त्युक्तिमतीति वासवग्रहणेन द्योतयति कविरित्यवधेयम् । सीताप्रकृतित्वमात्रत एव सेवेय्यध्यवसेयम् । तदन्नं प्राप्य । इन्द्रादिति पञ्चमी हेतौ । इन्द्रहेतुकमिदं दास्यतीति प्रकृतं दानं विज्ञाय ज्ञात्वा निर्वपिष्यति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+परमान्नमिति । ज्ञात्वा, अनशन(ना)मिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+परमेति । वासव इन्द्रः ज्ञात्वा रावणदत्तं वैदेहीं न भुङ्क्ते इति विज्ञाय  
+सुराणामपि यद्दुर्लभम् अमृतप्रख्यं यदन्नं तत्परमान्नं पायसं वैदेह्याः  
+वैदेह्यै दास्यति
 </details>
 </details>
 
@@ -512,6 +648,29 @@ the first morsel and dispenses it on the surface of earth for Rama, saying... [4
 
 `Having received that food and recognized (_vijñāya_), ’This is from Indra (_indrād idam_),’ Maithilī, lifting up the first portion (_agram uddhṛtya_) for Rāma, shall offer it upon the surface of the earth (_bhūtale nirvapiṣyati_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इन्द्रादिन्द्रपुरुषात्, न तु रावणपुरुषादिति विज्ञायाभूतलस्पर्धित्वादिरूपैर्देवचिह्न्रै राम आगत्यैनं हत्वा त्वां नेष्यति । संवत्सरतृप्तिकरमिदमन्नं भुक्त्वा देवकार्यसिद्धये मनुष्यभावं धृतवत्या प्राणा धर्तव्याः । ‘देवैरपि मनुष्यभावे आहारं विना जीवितुं न शक्यते’ इत्यादिवचनैश्च निश्चिलेत्यर्थः । निर्वपिष्यति दास्यति । ननु त्रेतायामस्थि प्रांणत्रासस्योक्तत्वाज्जीवितुं शक्यत एवेति चेन्न, तथा सत्यपि क्षीणतायां देहवैरूप्ये रावणस्यानुरागभङ्गे-
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तदिति । इन्द्रादिदं त्विति विज्ञानं पातिव्रत्य महिम्नेति भावः । प्रकारान्तरेण रावणादागतं चेत्तत्परिहरतीति तात्पर्यम् । ऽअग्रमुद्धृत्य रामाय भूतले निर्वपिष्यतिऽ इत्यनेन पातिव्रताचार उक्तः । "भुक्तवत्येव स०-सुरदानवैः सुरैः सहिता दानवास्तैः । एतेन "येषां च विरोधः शाश्वतिकः" इत्येकवद्भावाभावः कथमिति निरस्तम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदिति । इन्द्रादिदं त्विति विज्ञानं पातिव्रत्यमहिम्नेति भावः । प्रकारान्तरेण रावणादागतं चेत्तत्परिहरतीति तात्पर्यम् । ऽअग्रमुद्धृत्य रामाय भूतले निर्वपिष्यतिऽ इत्यनेन पतिव्रताचार उक्तः । " भुक्तवत्येव भुञ्जीयात्स्वपत्यथ शयीत च" इति स्मरणात् ॥ ४।६२।१०,११ ॥
+
+सर्वथेति । देशकालप्रतीक्षणस्य फलमाह पक्षाविति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । तत् इन्द्रप्रेषितमन्नं मैथिली प्राप्य इदमिन्द्रादागतमिति विज्ञाय  
+अग्रम् अग्रभागमुद्धृत्य रामाय रामं तर्पयितुं भूतले निर्वपिष्यति दास्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -565,6 +724,13 @@ offers oblation to them... [4-62-10
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 `’If my husband lives (_yadi jīvati me bhartā_), or my brother-in-law Lakṣmaṇa (_lakṣmaṇo vāpi devaraḥ_), or even if they two have gone to godhood (_devatvaṃ gacchator vāpi_), let this food be theirs (_tayor annam idam_)!’
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दानमन्त्रमाह यदीति । मे भर्ता लक्ष्मणश्च यदि जीवति इहैव  
+प्राणधारणानुकूलव्यापारं करोति तर्हि इहैव तयोः इदमन्नं प्राप्नुयादिति  
+शेषः, देवत्वं नित्यविहारवत्साकेतं गच्छतोर्वा इदमन्नं प्राप्नुयात्
 </details>
 </details>
 
@@ -628,6 +794,32 @@ the queen of Rama... [4-62-11]
 
 `Dispatched [by Sugrīva], monkeys, the envoys of Rāma (_rāmadūtāḥ plavaṃgamāḥ_), shall come there; Rāma&#x27;s queen (_rāmamahiṣī_) must be declared (_ākhyeyā_) by you to them, O bird (_vihaṅgama_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ष्टोऽभूत् ।  
+११ ॥ मनश्च मे भूयोऽभ्यधिकं संशयं चक्षुः प्राप्य तेन सह हतं सौरतेजसा प्रतिहतदर्शनशक्तिकमभूत् । अस्मिन्सूर्ये पुनश्चक्षुषी मनश्च संधाय ।  
+१२ ॥ कथं सूर्यो दृष्ट इत्यत्र तत्प्रकारमाह—तुल्य इति । पृथ्‍व्यत्र जम्बूद्वीपावच्छिन्ना बोध्या ।  
+१३ ॥ ततः सूर्यदर्शनानन्तरम् । अनापृच्छ्य । मोहवशादिति शेषः । तं दृष्ट्वेति । मोहात्पतन्तं जटायुं दृष्ट्वाकाशादात्मानं मुक्तवानिति सूर्यसमीपवर्त्याकाशप्रदेशादात्मानं स्वशरीरं जटायुरक्षणार्थं मुक्तवान् । पक्षौ विस्तार्य पतितवानित्यर्थः ।  
+१४ ॥ प्रमादाज्जटायुपरित्राणविषयचित्ताभिषङ्गात् । तत्र तस्मिन्काले । निर्दग्धो निर्दग्धपक्षः । अथ वायुपथात्पतन्नहमाशङ्केऽनुमितवान्, न तु प्रत्यक्षतो दृष्टवानित्यर्थः ।  
+१६ ॥ सर्वथा मर्तुमेवेच्छन् । शिखरात्पतिष्य इत्याहेति शेषः ।  
+१७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्ड एकषष्टितमः सर्गः ।  
+एवमिति ।  
+७ ॥ परमान्नं पायसम् । ज्ञात्वा । निराहारतामिति शेषः । वासवो दास्यति । स्वपुरुषद्वारेति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एष्यन्तीति । विहङ्गम हे संपाते प्रेषिताः रामदूताः प्लवङ्गमाः एष्यन्ति  
+अतः तेभ्यः राममहिषी त्वया आख्येया बोधितव्या तत्र तस्मिन्काले त्वं  
+स्वपक्षौ प्रतिपत्स्यसे प्राप्स्यसि अतः देशकालौ प्रतीक्षस्व ईदृशः  
+पक्षादिहीनस्त्वं क्व गमिष्यसि ते गमनयोग्यो देशो नास्तीत्यर्थः । अतः  
+सर्वथा त्वया न गन्तव्यम् । श्लोकद्वयमेकान्वयि ॥ ४।६२।११,१२ ॥
+
+उत्सहेयमिति । यद्यपि त्वां सपक्षकं कर्तुम् अद्यैव उत्सहेयं तथापि न  
+करोमीति शेषः । तत्र हेतुः इहस्थस्त्वं लोकानां हितं सीतावृत्तान्तबोधनरूपं  
+कार्यं करिष्यसि । एतेन पक्षप्राप्तौ तव निश्चला स्थितिर्न भवितेति सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -681,6 +873,11 @@ where you wish to go... await the times and scenes, you will regain both of your
 
 `By no means must you go (_sarvathā tu na gantavyam_); being such (_īdṛśaḥ_), where will you go? Await the place and time (_deśakālau pratīkṣasva_); you shall regain your two wings (_pakṣau tvaṃ pratipatsyase_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अरण्यमिति । अस्मिन्नर्थे अरण्यगमने ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -733,6 +930,28 @@ and do an agreeable deed to the worlds! So you have to wait. [4-62-13]
 
 `I would be able (_utsaheyam aham_) to make you winged (_sapakṣakam_) this very day (_adyaiva_); [yet I do not,] for abiding right here (_ihasthas tvam_), you shall accomplish a deed beneficial to the worlds (_lokānāṃ hitaṃ kāryam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे द्विषष्टितमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमत्किष्किन्धाकाण्डे  
+द्विषष्टितमः सर्गः ॥ ६२ ॥
+
+त्वयापीति । नृपपुत्रयोः तत्प्रयोजनं त्वयापि कार्यं कर्तव्यम् ।  
+ब्राह्मणादीनां च कार्यमिति सम्बन्धः ॥ ४।६२।१४,१५ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने द्विषष्टितमः सर्गः ॥ ६२ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तव पक्षसम्पादनसामर्थ्यं किमिदानीं नास्तीत्यत्राह नोत्सहेयमिति । अधुनैव पक्षसम्पादनं मया कृतं चेत्तवात्रावस्थानासम्भवादिहस्थेन त्वया कर्तव्यं न सिद्ध्यतीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -784,6 +1003,19 @@ of Brahmans, teaches, sages and also of Indra is to be done by you alone, isn't 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 `Indeed, that task must be done by you as well (_tvayāpi khalu tat kāryam_), and it is [the task] of those two king&#x27;s sons (_tayor nṛpaputrayoḥ_), of the Brāhmaṇas, of the elders (_gurūṇām_), of the sages, and of Vāsava.
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्वयापीति । नृपपुत्रयोस्तत्प्रयोजनं त्वयापि कार्यं कर्तव्यं ब्राह्मणादीनां च कर्तव्यमिति सम्बन्धः ॥ ४।६२।१४,१५ ॥
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां द्विषष्टितमः सर्गः ॥ ६२ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्वयेति । नृपपुत्रादीनां तत् हितं त्वया ऽपि कार्यं तेन संपातेः  
+परमसज्जनत्वं सूचितम्
 </details>
 </details>
 
@@ -859,6 +1091,14 @@ narration in this way. [4-62-15]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 `I too desire to behold (_icchāmy aham api draṣṭum_) the two brothers Rāma and Lakṣmaṇa; [yet] I do not wish to bear my vital breaths for long (_necche ciraṃ dhārayituṃ prāṇān_)—I shall cast off my body (_tyakṣye kalevaram_).&#x27; Thus spoke the great sage who had beheld the vision of ultimate truth (_dṛṣṭatattvārthadarśanaḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामदर्शनस्य दुर्लभत्वं बोधयन्नाह इच्छामीति । रामलक्ष्मणौ द्रष्टुं  
+यद्यप्यहमपीच्छामि तथापि प्राणान् चिरं धारयितुं नेच्छे अतः कलेवरं  
+त्यक्ष्ये । दृष्टे साक्षात्कृते तत्त्वार्थदर्शने ब्रह्मवेदौ येन स  
+महर्षिः एवमब्रवीत् । सार्धश्लोक एकान्वयी
 </details>
 </details>
 

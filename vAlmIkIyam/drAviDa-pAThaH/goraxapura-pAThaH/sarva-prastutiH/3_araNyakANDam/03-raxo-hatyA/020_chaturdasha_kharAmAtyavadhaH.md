@@ -84,6 +84,18 @@ along with Seetha to the fourteen demons. [3-20-1]
 
 Then the dreadful Śūrpaṇakhā, having arrived at Rāghava&#x27;s hermitage (_rāghavāśramam_), pointed out (_ācacakṣe_) to the _rākṣasas_ those two brothers together with Sītā.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सहसीतया वर्तमानमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+खरप्रेषितचतुर्दशराक्षसागमनानन्तरकालिकं वृत्तान्तमाह--तत इत्यादिभिः । ततः  
+चतुर्दशराक्षसागमनानन्तरं राघवाश्रममागता प्राप्ता शूर्पणखा सीतया सह  
+भ्रातरौ रामलक्ष्मणौ राक्षसान् राक्षसेभ्यः आचचक्षे कथयामास
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -134,6 +146,11 @@ attending to him. [3-20-2]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 They beheld Rāma of mighty strength (_mahā-balam_) seated inside the leaf-thatched cottage (_parṇa-śālāyām_) along with Sītā, and attended (_sevitam_) by Lakṣmaṇa as well.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । ते शूर्पणखया बोधिताः राक्षसाः पर्णशालायामुपविष्टं रामं ददृशुः
 </details>
 </details>
 
@@ -188,6 +205,12 @@ dynasty said to the radiantly brilliant Lakshmana. [3-20-3]
 
 Beholding her and those _rākṣasas_ who had arrived (_āgatān_), the glorious Rāghava—Rāma—spoke to his brother Lakṣmaṇa of blazing splendour (_dīpta-tejasam_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तामिति । श्रीमान् राघवो रामः आगतां तां शूर्पणखां तानागतान् राक्षसांश्च  
+दृष्ट्वा लक्ष्मणमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -239,6 +262,32 @@ the path of that demoness to here. [3-20-4]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For a moment (_muhūrtam_), O Saumitri, remain right beside Sītā (_praty-anantaraḥ_); I shall slay these [demons] who have come here following in her footsteps (_asyāḥ padavīm āgatān_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रत्यनन्तरः प्रत्यासन्नः । पालक इति यावत् । अस्याः पदवीं मार्गम् । अस्याः पक्षपातेनास्मद्वधार्थमागतानिति यावत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मुहूर्तमिति । प्रत्यनन्तरः प्रत्यासन्नः, रक्षक इति यावत् । अस्याः  
+पदवीमागतानित्यन्वयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रत्यनन्तरः प्रत्यासन्नः पालक इति यावत् । अस्याः पदवीम् अस्या मार्गम् । अस्या रक्षणार्थमागतानित्यर्थः ॥ ३।२०।४,५ ॥
+
+चामीकरं सुवर्णम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--मुहूर्तमिति । हे सौमित्रे सीतायाः प्रत्यनन्तरः रक्षणार्थं  
+समीपवर्ती मुहूर्तं भव । तत्प्रयोजनमाह--अस्या राक्षस्याः पदवीं  
+मार्गमागतान् तत्सहायत्वेन प्राप्तान् इमान् राक्षसान् इह अस्मिन्काले  
+वधिष्यामि
 </details>
 </details>
 
@@ -295,6 +344,17 @@ be it." [3-20-5]
 
 Having then heard this speech of Rāma, the knower of the Self (_viditātmanaḥ_), Lakṣmaṇa honored (_prapūjayan_) Rāghava&#x27;s command, saying, “So be it (_tatheti_).”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रत्यपूजयत् परिपालितवान् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वाक्यमिति । विदितात्मनो रामस्य एतत् कथितं वाक्यं श्रुत्वा लक्ष्मणः  
+रामस्य वाक्यं तथेति प्रत्यपूजयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -346,6 +406,23 @@ the demons as a forewarning. [3-20-6]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And Rāghava too, whose soul is fixed on _dharma_ (_dharmātmā_), strung (_cakāra sajyam_) his great bow adorned with gold (_cāmīkara-vibhūṣitam_) and spoke to those _rākṣasas_:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चामीकरं स्वर्णम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+चामीकरं स्वर्णम् ।  
+चामीकरं स्वर्णम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राघव इति । राघवो रामः चामीकरविभूषितं महच्चापं सज्यं ज्यासहितं चकार  
+रक्षांसि अब्रवीच्च
 </details>
 </details>
 
@@ -434,6 +511,31 @@ sages resident in Dandaka forest what for you outrage us. [3-20-8]
 
 **8:** Why do you seek to harm (_upahiṃsatha_) [us two] who subsist on fruits and roots (_phala-mūlāśanau_), self-controlled (_dāntau_), ascetics observing celibacy (_brahmacāriṇau_), dwelling in the Daṇḍaka forest?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपहिंसथ यूयम् । अस्मानिति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स्वस्य कपटवेषत्वं परिहरन्नाह-पुत्रावित्यादि । आवां किमर्थमुपहिंसथ ।  
+पुत्रावित्यादिश्लोकद्वयमेकं वाक्यम् । दण्डकारण्यं प्रविष्टो आवां दण्डकारण्ये वसन्तो सन्तो किमर्थमुपहिंसथ । मुनीनिति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पुत्रावित्यादिश्लोकद्वयमेकं वाक्यम् । दण्डकारण्यं प्रविष्टौ आवां दण्डकारण्ये वसन्तौ सन्तौ किमर्थमुपहिंसथ । मुनीनिति शेषः ॥ ३।२०।७,८ ॥
+
+तेषां विचारे तव किं कार्यमित्यत आह युष्मानिति । विप्रकारान् मुनिविप्रकारान् । ऋषिणां नियोगेन युष्मान् हन्तुमेव प्राप्त इति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--पुत्राविति । दुश्चरं दण्डकावनं प्रविष्टौ अत एव  
+दण्डकारण्ये वसन्तौ दशरथस्य पुत्रौ आवां किमर्थमुपहिंसथ, एतेन  
+अनपराधिकर्मकहिंसनं न युक्तमिति सूचितम् । श्लोकद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -489,6 +591,31 @@ beings in a crucial clash. [3-20-9]
 
 By the mandate of the sages (_ṛṣīṇāṃ tu niyogena_), however, I have arrived armed with my bow (_sa-śarāsanaḥ_) to slay in great battle (_mahā-have_) you of sinful nature (_pāpātmakān_) who work manifold offences (_viprakārān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनपकारिणामस्माकं हिंसाथंया युष्मत्प्रवृत्त्या युष्मद्वधार्थमस्मदपेक्षितनिमित्तं संपन्नमित्याह—युष्मानिति । विप्रकारान्मवत्कृतपीडारूपनिमित्ताज्जातनियोगेन युष्मान्हन्तुं सशरासनोऽहं संप्राप्तः संप्राप्तनिमित्तः । यद्वा विप्रकारानित्यर्शआद्यजन्तम् । अस्मात्त्वस्मदीयेषु च वृथा वैरवतो युष्मानित्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रत्युत युष्मानेवाहं हन्तुमागत इत्याह-युष्मानिति । विप्रकारान् हिंसकान् । सहसीतया वर्तमानमिति शेषः ॥ १-३ ॥ प्रत्यनन्तरः प्रत्यासन्नः पालक इति यावत । अस्याः पदवीम् अस्या मार्गम् । अस्या रक्षणार्थमागतानित्यर्थः ।  
+तेषां विचारे तत्र किं कार्यमित्यत आह-युष्मानिति । विप्रकारान् मुनिविप्रकारान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रत्युत युष्मानेवाहं हन्तुमागत इत्याह युष्मानिति । विप्रकारान् हिंसकान्  
+। भवतां प्रथमप्रवृत्तिमाकाङ्क्षन् स्थितो ऽस्मीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नन्वस्मदपराधादर्शने ऽपि त्वया किमर्धं धनुः सज्यीकृतमित्यत आह--युष्मानिति  
+। विप्रकारात् युष्मत्कृतानेकविधब्राह्मणापराधात् हेतोः ऋषीणां नियोगेन  
+ऋषिकर्तृकभवद्वधनियोजनेन पापात्मकान् युष्मान् हन्तु सशरासनः शरासनसहितो  
+ऽहं संप्राप्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -540,6 +667,38 @@ you may return now. [3-20-10]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Remain right here contented (_saṃtuṣṭāḥ_)—you ought not to advance further (_nopavartitum arhatha_)! If you have any use for your lives (_yadi prāṇair ihārtho vaḥ_) here, turn back (_nivartadhvam_), O night-roamers!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतः संतुष्टा मत्तः प्राप्तयुद्धसंतोषा यूयमत्र तिष्ठतैव । नोपावर्तितुमर्हथ । ऽउपसर्पितुम्ऽ इति पाठेऽप्ययमेवार्थः । इहार्थः । इहलोके देहे चेत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अथ चतुर्दशराक्षसवधो विंशे-ततः शूर्पणखेत्यादि ॥ १-३ ॥ मुहूर्तमिति । प्रत्यनन्तरः प्रत्यासन्नः, रक्षक इति यावत् । अस्याः पदवीमागतानित्यन्वयः ।  
+अत्रैव सन्तुष्टाः अभीता इति यावत् । तिष्ठत नोपावर्तितुमर्हथेति मा पलायध्वमित्यर्थः । यदिवा प्राणैः अर्थः प्रयोजनं प्राणापेक्षास्ति चेन्निवर्तध्वमित्यर्थः ।  
+हे संदुष्टाः अतिदुष्टाः ! उपासर्पितुं समीपमागन्तुं नाईथ । यद्यागमिष्यथ तर्हि हनिष्यामीत्यर्थः ( सन्दुष्टा नोपासर्पितुम् इति पाठः ) ॥ १०--१२ ॥ क्रोधमुत्पाद्येत्यादिश्लोकत्रयस्य पातीतिकार्थः स्पष्टः । वस्तुतस्तु-सुमहात्मनः सुमहानात्मा शरीरं यस्य सः । भर्तुः राज्ञः खरस्य क्रोधमुत्पाद्य तत्प्रेरितैरस्माभिरिति तुच्छैर्हतस्ताडितोपि प्राणात्रो हास्यस्येव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अत्रैव सन्तुष्टाः अभीता इति यावत् । तिष्ठत नोपावर्तितुमर्हथेति मा  
+पलायध्वमित्यर्थः । यदि वा प्राणैः अर्थः प्रयोजनं प्राणापेक्षास्ति  
+चेन्निवर्तध्वमित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+हे संदुष्टाः अतिदुष्टाः उपसर्पितुं समीपमागन्तुं नार्हथ । यद्यागमिष्यथ तर्हि हनिष्यामीत्यर्थः (सन्दुष्टा नोपासर्पितुम् इति पाठः )
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नन्विममेव भवदपराधं ज्ञात्वा वयं युद्धे प्रवृत्ता इत्यत आहतिष्ठतेति ।  
+अत्र संग्रामे यदि संतुष्टाः यूयं तर्हि तिष्ठत उपसर्पितुं पलायितुं नार्हथ  
+यदि च इह लोके वो युष्माकं प्राणैरर्थः प्रयोजनं तर्हि निवर्तध्वम् ।  
+यदीत्युभयान्वयि
 </details>
 </details>
 
@@ -606,6 +765,29 @@ talker, and whose valour is yet unseen by those fourteen demons. [3-20-11, 12]
 
 **12:** With bloodshot eyes (_saṃrakta-nayanāḥ_), dreadful, harsh (_paruṣāḥ_), and exultant (_hṛṣṭāḥ_), [they addressed] the gentle-spoken (_madhurābhāṣam_) Rāma, whose eyes were reddened and whose valor they had never yet witnessed (_adṛṣṭa-parākramam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ब्रह्मघ्ना इत्यर्थः (?) ।
+
+अदृष्टपराक्रममिति छेदः । संधिरार्षः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ब्रह्मघ्नाः ब्राह्मणघ्नाः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तस्य रामस्य तद्वचनं श्रुत्वा संक्रुद्धाः ब्रह्मघ्नाः  
+संरक्तनयनाः रामवचनश्रवणजनितकोपहेतुकारुण्यविशिष्टनेत्रवन्तः घोराः क्रूराः  
+परुषाः रूक्षस्वभावाः ते खरप्रेषिताः चतुर्दश राक्षसाः संरक्तनयनं  
+स्वाभाविकारुण्यविशिष्टनयनविशिष्टं, मधुराभाषं मधुरमाभाषणं यस्य तं,  
+दृष्टपराक्रमं दृष्टः स्वबुद्ध्या इयत्तीकृतः पराक्रमः राक्षसबलं येन तं  
+राममूचुः । एतेन अदृष्टपराक्रममिति छेदः सन्धिरार्ष इति  
+भट्टोक्तिश्चिन्त्या । श्लोकद्वयमेकान्वयि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -667,6 +849,17 @@ souled lord Khara. [3-20-13]
 
 “Having provoked the wrath (_krodham utpādya_) of our supremely mighty lord Khara, you yourself shall instantly (_sadyaḥ_) forfeit your life-breaths (_hāsyase prāṇān_), slain by us in battle!
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+क्रोधमुत्पाद्येत्यादिश्लोकत्रयस्य प्रातीतिकार्थः स्पष्टः । वस्तुतस्तु सुमहात्मनः सुमहानात्मा शरीरं यस्य सः भर्तुः राज्ञः खरस्य क्रोधमुत्पाद्य तत्प्रेरितैरस्माभिरिति तुच्छैर्हतस्ताडितोपि प्राणान्नो हास्यस्येव
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--क्रोधमिति । सुमहात्मनो नो ऽस्माकं भर्तुः स्वामिनः खरस्य  
+क्रोधमुत्पाद्य अस्माभिर्युधि हतस्त्वं प्राणान् सद्यः हास्यसे एव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -718,6 +911,34 @@ and why tell again about your battling ability in a given battle. [3-20-14]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 For what power (_śaktiḥ_) do you have, standing alone (_ekasya_), to stand before us who are many at the forefront of battle (_raṇa-mūrdhani_)—how much less to fight in combat (_kiṃ punar yoddhum āhave_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्थातुमपि का ते शक्तिरिति योजना ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शक्तिः बलम् । "शक्तिर्बले प्रभावादौ" इति विश्वः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शक्तिः बलम् । "शक्तिर्बले प्रभावादौ" इति विश्वः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अत्र हेतुः का हीति । रणमूर्द्धन्येकस्य ते अग्रतः स्थातुं बहूनामप्यस्माकं का शक्तिः? शक्तिर्नास्ति तदा किं पुनर्योद्धुमिति योजना । अत एव खरनिर्बन्धेनागतानामस्माकमित्यत्राप्याकृष्यते । परिघादिभिरुपलक्षितानामस्माकं प्राणान् । वीर्यमित्यादि जात्येकवचनम् । वीर्यादिकं च त्यक्ष्यसि । गर्भितो णिच् । त्याजयिष्यसि न सन्देहः अत एव हीति सम्बन्धः । इतः परावृत्य गतानामस्माकं खरहस्तवधाद्वरं त्वद्धस्तेन वध इति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु युद्धे जयपराजययोरीश्वराधीनत्वात्कथं ममैव हतिरुच्यते इत्यत आह--केति ।  
+रणमूर्धनि महासङ्ग्रामे बहूनामस्माकमग्रतः स्थातुमेकस्य तव का शक्तिः  
+नैवेत्यर्थः । आहवे योद्धुं नैवेति किमु वक्तव्यम्, एतेन  
+काव्यार्थापत्त्यलङ्कारेण द्रुतं त्वया पलायितव्यमिति सूचितम्
 </details>
 </details>
 
@@ -775,6 +996,18 @@ bow now clasped in your hand." So said the demons to Rama. [3-20-15]
 
 By these iron-bound clubs (_parighaiḥ_), pikes, and sharp-edged spears (_śūla-paṭṭiśaiḥ_) hurled by our arms (_bāhu-prayuktaiḥ_), you shall abandon your life-breaths, your valor, and the bow gripped in your hand (_kara-pīḍitam_)!”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+परिघैः गदाभेदैः । पट्टिशैः असिभेदैः ।  
+अत्र हेतुः-का हीति । रणमूर्धन्येकस्य ते अग्रतः स्थातुं बहूनामप्यस्माकं का शक्तिः ? शक्तिर्नास्ति तदा किं पुनर्योद्धुमिति योजना । अत एव खरनिर्बन्धेनागतानामस्माक मित्यत्राप्याकृष्यते । परिघादिभिरुपलक्षितानामस्माकं प्राणान् । वीर्यमित्यादि जात्येकवचनम् । वीर्यादिकं च त्यक्ष्यसि । गार्भितो णिचू । त्याजयिष्यसि न सन्देहः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विपक्षे दोषमाह--एभिरिति । बाहुप्रयुक्तैः अस्मद्बाहुभ्यः प्रक्षिप्तैः  
+परिघादिभिः करपीडितं करेण दृढं गृहीतं धनुः वीर्यं च प्राणांश्च त्यक्ष्यसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -829,6 +1062,14 @@ rushed towards Rama alone, and they hurled lances towards that unconquerable Rag
 
 Having spoken thus in fury (_saṃrabdhāḥ_), those fourteen _rākṣasas_, with weapons and swords upraised (_udyatāyudha-nistriṃśāḥ_), rushed straight toward Rāma (_rāmam evābhidudruvuḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । संरब्धाः प्राप्तयुद्धविषयकावेशाः अत एव उद्यतायुधनिस्त्रिंशाः  
+उद्यतानि आयुधानि निस्त्रिंशाः खड्गाश्च येषां ते राक्षसाः राममेवमुक्त्वा  
+अभिदुद्रुवुः । खड्गस्य आयुधत्वे ऽपि पृथगुपादानं गोबलीवर्दन्यायेन  
+वैशिष्ट्यबोधनाय
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -881,6 +1122,30 @@ Rama in turn shredded all of those fourteen lances only with as many arrows that
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 They hurled those pikes toward the invincible (_durjayam_) Rāghava; [and] Kākutstha [intercepted] all fourteen of those pikes together (_samastāni caturdaśa_)—
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तानि शूलपाणय इति पूर्व ऋषीणां नियोगेन युष्मान् हन्तुमेव प्राप्त इति सम्बन्धः ।
+
+भवतां प्रथमप्रवृत्तिमाकाङ्क्षन् स्थितोऽस्मीत्यर्थः ।  
+नाराचान् अफलकान् बाणान् । शिलाशितान् शिलास्वपि शितान्, शिलानिर्भेदक्षमानित्यर्थः । शाणोपलसन्निघृष्टानित्य प्याहुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तानि शूलपाणय इति पूर्वमुक्तानि ॥ ३।२०।१५,१६ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे रत्नमेखलाख्याने  
+आरण्यकाण्डव्याख्याने विंशः सर्गः ॥ २० ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चिक्षिपुरिति । दुर्जयं जेतुमशक्यं राघवं प्रति तानि उद्यतानि शूलानि  
+चिक्षिपुः । काकुत्स्थो रामस्तु समस्तानि युगपदागतानि चतुर्दश शूलानि  
+तावद्भिः चतुर्दशसंख्यापरिच्छिन्नैः काञ्चनभूषितैः शरैः चिच्छेद ।  
+सार्धश्लोक एकान्वयी
 </details>
 </details>
 
@@ -969,6 +1234,34 @@ would release his Thunderbolts. [3-20-19b, 20a]
 **18:** —and severed them with just as many (_tāvadbhir eva_) arrows adorned with gold (_kāñcana-bhūṣitaiḥ_). Thereafter, the hero of mighty splendour (_mahā-tejāḥ_) [took] sun-bright iron shafts (_nārācān sūrya-saṃnibhān_)—
 
 **19:** —fourteen [of them], whetted on stone (_śilā-śitān_), did he seize in supreme wrath (_parama-kruddhaḥ_). Having seized them, drawn his bow (_dhanur āyamya_), and aimed at the _rākṣasas_ as his targets (_lakṣyān uddiśya_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शिलाशिताञ्शाणोपलनिघृष्टान् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गृहीत्वेति । लक्ष्यान् वेध्यान् । वज्त्रानित्यभूतोपमा ।  
+टीका—आयम्य कर्णान्तमाकृष्य ॥ १८-२१ ॥ उपगम्येति । सनिर्यासा वल्लरी निर्यासस हिता लतेव । किंचित्संशुष्कं किंचिदार्द्रं शोणितं यस्याः सा । सनिर्यासा वल्लीव ॥ २२-२४ ॥
+
+न्यमज्जन्त न्यमज्जन्त चेत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शिलाशितान् शाणोपले तीक्ष्णीकृतान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः पश्चात् शूलच्छेदानन्तरं परमक्रुद्धः महातेजाः रामः  
+शिलाशितान् शाणोपलसंस्कृतान् सूर्यसंनिभान् चतुर्दश नाराचान् बाणान् जग्राह  
+। अर्धद्वयमेकान्वयि
+
+गृहीत्वेति । धनुः गृहीत्वा आयम्य शरैः संयोज्य राक्षसान् लक्ष्यानुद्दिश्य  
+राघवो रामः वज्रान् शतक्रतुरिव मुमोच
 </details>
 </details>
 
@@ -1118,6 +1411,17 @@ _____________
 
 Both **Rāma Varmā** (_Tilaka_) and **Govindarāja** (_Bhūṣaṇa_) remark that the closing _Vaṃśastha_ stanza summarizes the canto's action while introducing the detailed report in the next Sarga (उत्तरसर्गार्थस्य संक्षेपतः कथनम्, _Tilaka_; पुनः सर्गार्थं संक्षेपेणाह, _Bhūṣaṇa_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विनिष्पेतुर्विर्निष्पत्य च निममज्जुः । वल्मीकाद्वल्मीकं प्राप्य पन्नगा इव । निमग्ना इत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । ते राममुक्ताः शराः वेगात् रक्षसां वक्षांसि भित्त्वा  
+रुधिरप्लुताः सन्तः वल्मीकात्पन्नगाः कृष्णसर्पा इव विनिष्पेतुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1172,6 +1476,17 @@ trees they fell onto the ground. [3-20-21b, 22a]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —emerged and plunged into the earth (_viniṣpetus tadā bhūmau_) like serpents (_pannagāḥ_) [entering] an anthill (_valmīkād iva_); [and] with their hearts shattered by those [arrows] (_tair bhagna-hṛdayāḥ_), like trees with their roots severed (_chinna-mūlā iva drumāḥ_), upon the ground—
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विकृताः विरूपाः । विगतासवः विगतप्राणाः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तैरिति । तैः रामबाणैः भग्नहृदयाः अत एव शोणितस्नाताः रुधिरालिप्ताः अत एव  
+विगतासवः गतप्राणास्ते राक्षसाः छिन्नमूला द्रुमा इव भूमौ विनिष्पेतुः
 </details>
 </details>
 
@@ -1245,6 +1560,18 @@ on incision, and fell before him as before. [3-20-22b, 23]
 
 **23:** approached Khara, the blood upon her slightly dried (_kiṃcit-saṃśuṣka-śoṇitā_), and fell down once again in distress (_ārtā_), like a creeper oozing resin (_saniryāseva vallarī_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नासाकर्ण-
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तानिति । भूमौ पतितांस्तान् राक्षसान् दृष्ट्वा क्रोधमूर्छिता किंचित्  
+संशुष्कशोणिता सा राक्षसी खरमुपागम्य प्राप्य सनिर्यासा निर्याससहिता  
+वल्लरी लता इव पुनः पपात
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1296,6 +1623,25 @@ spilled tears attuning the strains of a whiner. [3-20-24]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beside her brother, stricken with grief (_śokārtā_), she let loose a mighty roar (_ninadaṃ mahat_); pale-faced (_vivarṇa-vadanā_), she then shed tears with loud wailing (_sasvaraṃ mumuce bāṣpam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत इति । सह सीतया । वर्तमानाविति शेषः ।  
+१७ ॥ तावद्भिश्चतुर्दशरक्षोविमुक्तचतुर्दशशूलसंख्याकैः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भैरवस्वनान् भयङ्करशब्दान् ।
+
+महानादं नदन्ती कुर्वन्तीत्यर्थः । निर्यासः क्षतप्रसृतवृक्षरसः । सल्लकी लताविशेषः ॥ २२-२४ ॥ अत एव हीति सम्बन्धः । इतः परावृत्य गतानामस्माकं खरहस्तवधाद्रं त्वद्वस्तेन वध इति भावः ॥ १४-१६ ॥ शिलाशितान् शाणोपले तीक्ष्णीकृतान् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भ्रातुरिति । तदा पतनसमये विवर्णवदना विकृतमुखा शोकार्ता राक्षसी सस्वरं  
+बाष्पमश्रु मुमोच महत् निनदं शब्दं च ससर्ज चकार
 </details>
 </details>
 
@@ -1367,6 +1713,21 @@ of those demons, in its entirety. [3-20-25]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having seen the _rākṣasas_ struck down in battle, Śūrpaṇakhā had run back again from that place; and that sister of Khara recounted (_śaśaṃsa_) in full (_nikhilena_) the slaying of those _rākṣasas_ and everything [that had transpired].
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+निपातितानित्युत्तरसर्गसङ्ग्रहश्लोकः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निपातितानिति । रणे निपातितान् रामबाणहतान् राक्षसान् प्रेक्ष्य प्रधाविता  
+प्रद्रुता खरस्य भगिनी शूर्पणखा तेषां रक्षसां निखिलेन साकल्येन वधं सर्वं  
+तत्रत्यवृत्तं च शशंस
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावारण्यकाण्डे विंशतितमः  
+सर्गः
 </details>
 </details>
 

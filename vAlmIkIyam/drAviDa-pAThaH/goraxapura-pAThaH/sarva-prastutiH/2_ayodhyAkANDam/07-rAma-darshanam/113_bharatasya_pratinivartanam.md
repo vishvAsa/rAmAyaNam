@@ -45,6 +45,15 @@ Placing the two sandals upon his head, Bharata mounts his chariot with Śatrughn
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Bearing the sandals on his head 
+Away triumphant Bharat sped,
+
+And clomb, S'atrughna by his side, 
+The car wherein he wont to ride.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः शिरसि कृत्वा तु पादुके भरतस्तदा ।  
@@ -87,6 +96,34 @@ chariot along with Shatrughna.
 
 Then, placing the two sandals upon his head (_tataḥ śirasi kṛtvā tu pāduke_), Bharata, filled with joy, mounted his chariot accompanied by Śatrughna (_bharatas tadā āruroha rathaṃ hṛṣṭaḥ śatrughnena samanvitaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ भरतस्यायोध्याप्रवेशः त्रयोदशोत्तरशततमे--तत इत्यादि । पादुके शिरसि  
+कृत्वा शत्रुञ्जयमूर्ध्नि निक्षिप्ते पादुके सादरमादाय  
+स्वमूर्ध्न्याधायेत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । पादुके शिरसि कृत्वा शत्रुञ्जयनागमूर्ध्नि निक्षिप्ते पादुके सादरमादाय स्वमूर्ध्नि निधायेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामकर्तृकस्वकुटीप्रवेशानन्तरकालिकं वृत्तान्तमाह-- तत इत्यादिभिः । ततः  
+पादुकास्थापितशत्रुञ्जयगजात् पादुके आहृत्येति शेषः, शिरसि स्वमूर्धनि  
+कृत्वा संस्थाप्य हृष्टो भरतः रथमारुरोह
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ पादुकादानेन कृतराज्यनियोगस्य भरतस्य अयोध्यां प्रति निवृत्तिः। तत इत्यादि ॥ १ ॥
+
+पादुके शिरसि कृत्वाशत्रुञ्जयमूर्ध्नि निक्षिप्ते पादुके सादरमादाय स्वमूर्ध्निवाधायेत्यर्थः। पादुके शिरसि कृत्वा हृष्टः यावन्न चरणौ भ्रातुः पार्थिवव्यञ्जनान्वितौ। शिरसा धारयिष्यामि न मे शान्तिर्भविष्यतिऽ इति स्वप्रार्थितानुगुणकिरीटधारणं कृत्वा हृष्टःगो। यद्वा शिरसीत्यस्य गजशिरसीत्येवार्थःति। अत्र ११५१२ श्लोको इष्टव्यः।
+
+१शीघ्रंङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -96,6 +133,15 @@ Then, placing the two sandals upon his head (_tataḥ śirasi kṛtvā tu pāduk
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Before the mighty army went 
+The lords for counsel eminent,
+
+Vas'ishtha, Vámadeva next, 
+Jáváli, pure with prayer and text.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -139,6 +185,26 @@ distinguished for their counsels, went ahead.
 
 Vasiṣṭha, Vāmadeva, and Jābāli of firm vow (_vasiṣṭho vāmadevaś ca jābāliś ca dṛḍha-vrataḥ_), together with all the ministers honored for their counsel, proceeded in front (_agrataḥ prayayuḥ sarve mantriṇo mantra-pūjitāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्त्रे गाढकार्यविचारे निश्चेतृत्वेन पूजिता इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वसिष्ठ इति । मन्त्रपूजिताः अमोघकार्यविचारनैपुण्यात्पूजिताः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मन्त्रपूजिताः अमोघकार्यविचारनैपुण्येन पूजिताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वसिष्ठ इति । मन्त्रपूजिता मन्त्रैः सत्कृताः वसिष्ठादयः अग्रतः प्रययुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -148,6 +214,15 @@ Vasiṣṭha, Vāmadeva, and Jābāli of firm vow (_vasiṣṭho vāmadevaś ca 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then from that lovely river they 
+Turned eastward on their homeward way:
+
+With reverent steps from left to right 
+They circled Chitrakúta's height,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -191,6 +266,41 @@ of Chitrakuta Mountain.
 
 Facing eastward, they went along the lovely river Mandākinī (_mandākinīṃ nadīṃ ramyāṃ prāṅ-mukhās te yayus tadā_), performing a clockwise circumambulation of the great mountain Citrakūṭa (_pradakṣiṇaṃ ca kurvāṇāś citrakūṭaṃ mahā-girim_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्दाकिनीं चित्रकूटोत्तरपार्श्ववर्तिनीम् । प्रदक्षिणमिति । उत्तरपार्श्वस्थां मन्दाकिनीं प्राप्य प्राङ्मुखतया गमनात्सिद्धं तस्य प्रदक्षिणकरणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मन्दाकिनीमिति । सीतारामयोर्जलक्रीडादिभिः रम्यां मन्दाकिनीं रामनिवासत्वेन  
+महाप्रभावं चित्रकूटं गिरिं च प्रदक्षिणं कुर्वाणास्सन्तः प्राङ्मुखा ययुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मन्दाकिनीं उद्दिश्येति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मन्दाकिनीमिति । मन्दाकिनीं नदीं चित्रकूटं गिरिं च प्रदक्षिणं कुर्वाणाः  
+प्राङ्मुखास्ते भरतादयो ययुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मन्दाकिनीं नदीं रम्यां प्राङ्मुखास्ते ययुस्तदा।
+
+प्रदक्षिणं च कुर्वाणाः चित्रकूटं महागिरिम् ॥ ३ ॥
+
+मन्दाकीनींचित्रकूटोत्तरपार्श्ववर्तिनीं, प्राप्येति शेषः। प्रदक्षिणं च कुर्वाणा इति। उत्तरपार्श्ववर्तिमन्दाकिनीं प्राप्य प्राङ्मुखतया गमनादेव सिद्धं प्रदिक्षिणतया गमनम् ॥ ३ ॥
+
+मन्त्रपूजिताःअमोघकार्यविचारनैपुण्यात् पूजिताःगो।
+
+॥ २।११३।२,३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -200,6 +310,12 @@ Facing eastward, they went along the lovely river Mandākinī (_mandākinīṃ n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And viewed his peaks on every side 
+With stains of thousand metals dyed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -244,6 +360,27 @@ with his troops along the side of the mountain.
 
 Beholding thousands of lovely and varied mineral veins (_paśyan dhātu-sahasrāṇi ramyāṇi vividhāni ca_), Bharata together with his army marched along the flank of that mountain (_prayayau tasya pārśvena sa-sainyo bharatas tadā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पार्श्वेनोत्तरपार्श्वेन ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गमनमेव भङ्ग्यन्तरेणाह-- पश्यन्निति । विविधानि अनेकप्रकाराणि रम्याणि  
+मनोहराणि धातुसहस्राणि पश्यन् सन् तस्य गिरेः चित्रकूटस्य पार्श्वेन  
+ससैन्यो भरतः प्रययौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पार्श्वेनेति। उत्तरपार्श्वेनेति यावत् ॥ ४ ॥
+
+अनेन आगमनकाल इव त्वराभावः सूच्यते।
+
+१सानुङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -253,6 +390,12 @@ Beholding thousands of lovely and varied mineral veins (_paśyan dhātu-sahasrā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Bharat saw, not far away, 
+Where Bharadwája's dwelling lay,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -299,6 +442,23 @@ Bharadwaja resided.
 
 Not far from Citrakūṭa, Bharata then beheld (_adūrāc citrakūṭasya dadarśa bharatas tadā_) the hermitage where that sage Bharadvāja had made his abode (_āśramaṃ yatra sa munir bharadvājaḥ kṛtālayaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्र यमुनादक्षिणकूले । अतएव चित्रकूटस्यादूरात् । अनेन यमुनादक्षिणतटेऽपि कचिद्भरद्वाजाश्रम इति ज्ञायते । अतएवाग्रे भरद्वाजामन्त्रणोत्तरं ततस्ते यमुनां तीर्वेति वक्ष्यति । संप्रति तत्र स्थितिरतु रामभरतयोः संवादं शिष्यद्वारा झटिति श्रोतुमिति बो-
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्य चित्रकूटस्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अदूरादिति । यत्र भरद्वाजो मुनिः कृतालयः कृतस्थितिः तमाश्रमं चित्रकूटस्य  
+अदूरात्समीपतः भरतो ददर्श, एतेन भरतरथस्य भरद्वाजाश्रमस्य च अत्युन्नतत्वं  
+व्यञ्जितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -308,6 +468,15 @@ Not far from Citrakūṭa, Bharata then beheld (_adūrāc citrakūṭasya dadar�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And when the chieftain bold and sage 
+Had reached that holy hermitage,
+
+Down from the car he sprang to greet 
+The saint, and bowed before his feet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -352,6 +521,42 @@ descended from his chariot and bowed down to the feet of Bharadwaja in saluation
 
 Arriving at that hermitage of Bharadvāja, the wise Bharata (_sa tam āśramam āgamya bharadvājasya buddhimān bharatas tadā_) alighted from his chariot and bowed to the sage’s feet (_avatīrya rathāt pādau vavande_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । भरद्वाजस्य पादौ ववन्द इत्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स कुलनन्दनो भरतः भरद्वाजस्य आश्रममागम्य प्राप्य रथात् अवतीर्य  
+भरद्वाजस्य पादौ ववन्दे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स तमाश्रम १मागम्य भरद्वाजस्य २बुद्धिमान्।
+
+अवतीर्य रथात् पादौ ववन्दे ३भरतस्तदा ॥ ६ ॥
+
+ततो हृष्टो भरद्वाजः भरतं वाक्यमब्रवीत्।
+
+अपि कृत्यं कृतं, तात रामेण च ४समागतम् ॥ ७ ॥
+
+कृत्यंकर्तव्यं कर्म कृतमपि? अपिः प्रश्ने। तदपि कृत्यमाहरामेणेत्यादि ॥ ७ ॥
+
+अदूरादिति। चित्रकूटसौन्दर्यदर्शनाकृष्टचित्ततया अदूरादिव भासमानम्गो। यत्रयमुनादक्षिणकूले, अत एव चित्रकूटस्यादूरादिति। अनेन यमुनादक्षिणतटेऽपि क्वचित् भरद्वाजाश्रम इति ज्ञायते। अत एवाग्रे भरद्वाजामन्त्रणोत्तरं ततस्ते यमुनां तीर्त्वाऽ इति वक्ष्यतिति। उत्तरत्र २१ श्लोकटिप्पणी द्रष्टव्या।
+
+१मासाद्यङ।
+
+२वीर्यवान्च।
+
+३कुलनन्दनःच।
+
+किं रामेण समागतम्? भवदिष्टं च साधितम्? इति प्रश्नद्वयं वा।
+
+४समागतःङ৷৷
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -369,6 +574,12 @@ Questioned by the delighted Bharadvāja, Bharata recounts how Rāma remained fir
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+High rapture filled the hermit's breast, 
+Who thus the royal prince addressed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -415,6 +626,32 @@ purpose been accomplished? Have you met Rama?"
 
 Then the delighted Bharadvāja spoke these words to Bharata (_tato hṛṣṭo bharadvājo bharataṃ vākyam abravīt_): “Has your purpose been accomplished, dear son, and have you met with Rāma (_api kṛtyaṃ kṛtaṃ tāta rāmeṇa ca samāgatam_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्यर्थः । भरतस्तु पाञ्चजन्यावतारत्वादाच्छादितसार्वज्ञ्य इत्यनेन सूचितम् । भगवत्स्पर्शेनाचेतनेऽपि सार्वज्ञ्यदानशक्तिमत्त्वमिति भगवन्माहात्म्यातिशयद्वारा रामस्येश्वरत्वं च सूचितम् ।  
+२२ ॥ जटाचीरधर इत्यादिना राज्यकृतभोगाभावः सूचितः ।  
+२४ ॥ राज्यतन्त्रं राज्यव्यापारं न्यस्य त्वद्बुद्ध्या विनिवेद्य । चतुर्दशे वर्षे संपूर्णे पञ्चदशवर्षाद्यदिवसे यदि त्वां न द्रक्ष्यामि तदाग्निं प्रवेक्ष्यामि ।  
+२७ ॥ शप्तोऽसि । रोषाकरणायेति शेषः ।  
+२८ ॥ संपरिगृह्य । शिरसेति शेषः । उत्तमनागमूर्धनि राजोपवाह्यगजमस्तके । तत्कालाभिषिक्तराजाधिरोहणधियेति शेषः । सर्वलोकप्रख्यापनार्थमेतत् ।  
+३० ॥ सर्वाः सकैकेयीकाः । अनेन कैकेय्या दोषराहित्यं सूचितम् । रुदन्नुदन्निव ।  
+३१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽयोध्याकाण्डे द्वादशोत्तरशततमः सर्गः ।  
+११२ ॥ तत इति । पूर्वं सर्वलोकज्ञानाय गजमस्तके स्थापयित्वा पुनः सादरं तत आदाय स्वमस्तके कृत्वेत्यर्थः । यद्वा शिरसीत्यस्य गजाशिरसीत्येवार्थः ।  
+कृत्यं कर्तव्यं कृतमपि । अपिः प्रश्ने । कृत्यमेवाह—रामेण चेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । अपिशब्दः प्रश्ने । रामेण किं समागतं सङ्गतम् । भवता रामेण कृत्यं  
+भवत्प्रयोजनं किं कृतमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः भरतप्रणामानन्तरं दृष्टो भरद्वाजः हे तात कृत्यं कर्तव्यं  
+रामेण समागतं समागमनं कृतं निष्पादितमपि इति वाक्यं भरतमब्रवीत् । अपिः  
+प्रश्ने
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -424,6 +661,11 @@ Then the delighted Bharadvāja spoke these words to Bharata (_tato hṛṣṭo b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Say, Bharat, is thy duty done?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -467,6 +709,11 @@ towards his brothers, replied to Bharadvaja (as follows)
 
 Addressed thus by the wise Bharadvāja (_evam uktaḥ sa tu tato bharadvājena dhīmatā_), Bharata, devoted to his brother, replied to Bharadvāja (_pratyuvāca bharadvājaṃ bharato bhrātṛ-vatsalaḥ_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । भरद्वाजेन एवमुक्तः स भरतः तं प्रत्युवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -476,6 +723,23 @@ Addressed thus by the wise Bharadvāja (_evam uktaḥ sa tu tato bharadvājena d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Hast thou with Ráma met, my son?'
+
+The chief whose soul to virtue clave 
+This answer to the hermit gave:
+
+'I prayed him with our holy guide: 
+But Raghu's son our prayer denied,
+
+And long besought by both of us 
+He answered Saint Vas'ishtha thus:
+
+'True to my vow, I still will be 
+Observant of my sire's decree:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -519,6 +783,51 @@ resolve and most cheerfully spoke the following words to Vasishta.
 
 “Though entreated by our preceptor and by me, Rāghava of firm valor (_sa yācyamāno guruṇā mayā ca dṛḍha-vikramaḥ rāghavaḥ_), supremely pleased, spoke these words to Vasiṣṭha (_parama-prīto vasiṣṭhaṃ vākyam abravīt_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गुरुणा वसिष्ठेन मात्रा च परमप्रीतः । सत्यपरिपालनविषये इति शेषः । या कैकेयीनिमित्तं मम पितुः प्रतिज्ञां चतुर्दशवर्षाणि रामेण वने वस्तव्यमिति, तामेव पितुः प्रतिज्ञां पालयिष्यामीति संबन्धः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गुरुणा वसिष्ठेन
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रतिवचनाकारमाह-- स इति । गुरुणा मया च याच्यमानः दृढविक्रमः स रामः  
+वसिष्ठं वाक्यमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स याच्यमानो गुरुणा मया च दृढविक्रमः।
+
+राघवः परमप्रीतः वसिष्ठं वाक्यमब्रवीत् ॥ ९ ॥
+
+परमप्रीत इति। पितुः सत्यपरिपालनविषय इति शेषः ॥ ९ ॥
+
+१तदाङ।
+
+२धर्मवत्सलःच
+
+रामनिष्ठायाः न्याय्यत्वात् आज्ञातुमशक्त्या गुरुणा याच्यमानःऽ इति।
+
+॥ २।११३।८,९ ॥ ॥ २।११३।१०,११ ॥
+
+पितुः प्रतिज्ञां तामेव पालयिष्यामि तत्त्वतः।
+
+चतुर्दश हि वर्षाणि या प्रतिज्ञा पितुर्मम ॥ १० ॥
+
+एवमुक्तो महाप्राज्ञः वसिष्ठः प्रत्युवाच ह।
+
+वाक्यज्ञो वाक्यकुशलं राघवं वचनं महत् ॥ ११ ॥
+
+एवमुक्त इति। रामेणेति शेषः ॥ ११ ॥
+
+॥ २।११३।१०,११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -528,6 +837,12 @@ resolve and most cheerfully spoke the following words to Vasishta.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Till fourteen years complete their course 
+That promise shall remain in force.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -571,6 +886,25 @@ fourteen years as I promised him."
 
 ‘I shall faithfully keep that very promise of my father (_pituḥ pratijñāṃ tām eva pālayiṣyāmi tattvataḥ_)—the promise of my father for fourteen years (_caturdaśa hi varṣāṇi yā pratijñā pitur mama_).’
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चतुर्दशवर्षाणि वने वस्तव्यमिति कैकेयीनिमित्तं कृत पितुर्या प्रतिज्ञास्ति  
+तामेव पितुः प्रतिज्ञां तत्त्वतः पालयिष्यामीत्यब्रवीदिति सम्बन्धः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मम चतुर्दशवर्षाणि पितुर्या प्रतिज्ञा, अस्तीति शेषः । मया चतुर्दशवर्षाणि वने वस्तव्यमिति कैकेयीनिमित्तं कृता पितुर्या प्रतिज्ञास्ति तामेव पालयिष्यामि तत्त्वत इति सम्बन्धः ॥ २।११३।१०,११ ॥
+
+एते इति । अप्राप्तस्य प्राप्तिर्योगः, प्राप्तस्य परिपालनं क्षेमः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- पितुरिति । मम पितुः या प्रतिज्ञा तां पितुः प्रतिज्ञां  
+तत्त्वतः पालयिष्याम्येव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -580,6 +914,15 @@ fourteen years as I promised him."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The saint in highest wisdom caught, 
+These solemn words with wisdom fraught,
+
+To him in lore of language learned 
+Most eloquent himself returned:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -627,6 +970,17 @@ expression, replied to Rama who is the most skilful of orators, in the following
 
 Addressed thus, the sagacious Vasiṣṭha, knower of speech (_evam ukto mahā-prājño vasiṣṭhaḥ vākyajñaḥ_), spoke in reply a weighty word to Rāghava, skilled in speech (_pratyuvāca ha vākya-kuśalaṃ rāghavaṃ vacanaṃ mahat_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवमुक्तः । रामेनेति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमनेन प्रकारेण उक्तः रामेण प्रार्थितः वाक्यज्ञो वसिष्ठः राघवं  
+रामं प्रत्युवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -636,6 +990,15 @@ Addressed thus, the sagacious Vasiṣṭha, knower of speech (_evam ukto mahā-p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Obey my rede: let Bharat hold 
+This pair of sandals decked with gold:
+
+They in Ayodhyá shall ensure 
+Our welfare, and our bliss secure.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -679,6 +1042,34 @@ yours on us and ensure peace and harmony in Ayodhya."
 
 ‘Joyfully bestow these two gold-adorned sandals (_ete prayaccha saṃhṛṣṭaḥ pāduke hema-bhūṣite_), O you of great wisdom, which shall secure acquisition and preservation of welfare for you in Ayodhyā (_ayodhyāyāṃ mahā-prājña yoga-kṣema-kare tava_).’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रयच्छ । प्रतिनिधित्वेनेति शेषः । अप्राप्तप्राप्तियोगः, प्राप्तस्य परिपालनं क्षेमः, तत्करो भवेति । एतद्द्वारा भरते सर्वज्ञसंपादनेनेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमित्यादि । हेमभूषिते इत्यनेन रामाय प्रीत्या समर्पयितुमभिनवतया निर्माय  
+नगरात् भरतेनानीते इति गम्यते । योगक्षेमकरे अपूर्ववस्तुलाभो योगः, लब्धस्य  
+परिपालनं क्षेमः, एते पादुके प्रयच्छेति वासिष्ठः प्रत्युवाच हेति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रतिवचनाकारमाह-- एते इति । हे महाप्राज्ञ संहृष्टस्त्वं हेमभूषिते एते  
+पादुके प्रयच्छ भरताय देहि, अयोध्यायां योगक्षेमकरो भव पादुकाद्वारेति  
+शेषः, तत्र अलभ्यलाभो योगः, लब्धस्य परिपालनं क्षेमः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रयच्छेति। प्रतिनिधित्वेनेति शेषः। भवेति। एतत्प्रतिनिधिद्वारेति शेषः ॥ १२ ॥
+
+हेमभूषितेऽ इत्यनेन रामाय प्रीत्या समर्पयितुम् अभिनवतया निर्माय नगरात् भरतेनानीते इति गम्यतेगो। वने सज्जीकृतायाः पादुकाया हेमभूषितत्वं न स्वरसमिति भावः। केचित्तु यदि त्वार्थं न शक्ष्यामि विनिवर्तयितुं वनात्ऽ (८२१८) इत्याद्युक्त्या रामपुनरावृत्तिं सन्दिहानो भरतः उद्देशपूर्वकमेव हेमभूषिते पादुके सज्जाकृत्याऽऽददौ इत्यप्याहुः। परन्तु रामेण वनवासप्रस्थानकाले सहैवानीतत्वमेव स्वरसम्। एते प्रयच्छऽ इति च तदैव स्वरसम्। अधिरोहार्य पादाभ्यांऽ इति च सभासमक्षं तादात्विकभावपूर्वकपादसंयोगप्रदशनाय। मुनिवृत्त्या वनं गच्छतः हेमभूषितपादुकाऽऽनयनं कथमिति चेत्, अङ्गुलीयकवत् (किष्कि। ४४१२) सम्भवः द्रष्टव्यः। नगरादानीतत्वराजार्हत्वादिकमेव वा हेमभूषितेऽ इति सूचयति।
+
+१करे तवङ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -696,6 +1087,12 @@ Bharata relates how Rāma faced east, stepped onto the sandals, and gave them fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When Ráma heard the royal priest 
+He rose, and looking to the east
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -739,6 +1136,29 @@ feet in those sandals and gave them to me as a sign of regency."
 
 “Addressed thus by Vasiṣṭha, Rāghava stood facing eastward (_evam ukto vasiṣṭhena rāghavaḥ prāṅ-mukhaḥ sthitaḥ_), stepped onto these two sandals, and gave them to me for the governance of the kingdom (_pāduke adhiruhyaite mama rājyāya vai dadau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हेमविकृते हेम्ना विचित्रतया कृते । मम राज्याय । मम राज्यरक्षाशक्त्यनुग्रहार्थमित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । वसिष्ठेन एवमुक्तः प्राङ्मुखः पूर्वाभिमुखं स्थितः राघवो रामः  
+हेमविकृते पादुके मम राज्याय ददौ । न च पूर्वं भरतप्रार्थनया  
+रामकर्तृकपादुकादानस्योक्तत्वेनेदं विरुद्धमिति वाच्यं,  
+"गुरावीश्वरत्वबुद्ध्या कर्तृत्वं करणत्वं च" इत्यादिश्रुत्या कर्तृत्वस्य  
+ईश्वरे पर्यवसन्नत्वेन वसिष्ठस्यैव मुख्यकर्तृत्वेनादोषात्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हेम्ना विचित्रतया कृते तथा। ते इति स्त्रीलिङ्ग द्वितीयाद्विवचनान्तम्। मम राज्यायेति। राज्यरक्षाशक्त्यनुग्रहार्थमित्यर्थः ॥
+
+१अधिरुह्यैतेङ।
+
+मममयि न्यासत्वेन मह्यम्।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -748,6 +1168,18 @@ feet in those sandals and gave them to me as a sign of regency."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Consigned the sandals to my hand 
+That they for him might guard the land.
+
+Then from the high-souled chief's abode 
+I turned upon my homeward road,
+
+Dismissed by him, and now this pair 
+Of sandals to Ayodhyá bear.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -791,6 +1223,11 @@ auspicious sandals. Now, I am proceeding to Ayodhya."
 
 Given leave by the high-souled Rāma, I have turned back (_nivṛtto &#x27;ham anujñāto rāmeṇa sumahātmanā_) and am going to Ayodhyā itself, taking the two auspicious sandals (_ayodhyām eva gacchāmi gṛhītvā pāduke śubhe_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निवृत्त इति । रामेण अनुज्ञातो पादुके गृहीत्वा अयोध्यामेव गच्छामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -800,6 +1237,15 @@ Given leave by the high-souled Rāma, I have turned back (_nivṛtto &#x27;ham a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To him the hermit thus replied, 
+Bv Bharat's tidings gratified:
+
+'No marvel thoughts so just and true, 
+Thou best of all who right pursue,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -843,6 +1289,54 @@ to him the following words.
 
 Hearing this auspicious speech of the high-souled Bharata (_etac chrutvā śubhaṃ vākyaṃ bharatasya mahātmanaḥ_), the sage Bharadvāja spoke to him an even more auspicious word (_bharadvājaḥ śubhataraṃ munir vākyam uvāca tam_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतदिति । भरतस्य एतद्वाक्यं श्रुत्वा भरद्वाजो मुनिः शुभतरं वाक्यमुदाहरत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एतच्छ्रुत्वा शुभं वाक्यं भरतस्य महात्मनः।
+
+भरद्वाजः १शुभतरं मुनिर्वाक्यमुदाहरत् ॥ १५ ॥
+
+नैतच्चित्रं, २नरव्याघ्र शीलवृत्तविदां वरे।
+
+यदार्यं त्वयि तिष्ठेत्तु ३निम्ने वृष्टमिवोदकम् ॥ १६ ॥
+
+नैतदित्येतच्छाब्दार्थःयदार्यमित्यादि। आर्यंशोभनचरित्रम्। आर्यं त्वयि तिष्ठेदिति यत् तदेतत्तु वृष्टमुदकं निम्न इव न चित्रमित्यन्वयः ॥ १६ ॥
+
+१तु भरतंङ।
+
+२नरव्याघ्रेच।
+
+आर्यंज्येष्ठानुवर्तनरूपं श्रेयःगो।
+
+३निम्ने सृष्टङ। निम्नोत्सृष्टच।
+
+॥ २।११३।१४,१६ ॥ ॥ २।११३।१७,१८ ॥
+
+१अनृणः स महाबाहुः पिता दशरथस्तव।
+
+यस्य त्वमीदृशः पुत्रः २धर्मात्मा धर्मवत्सलः ॥ १७ ॥
+
+तमृषिं तु ३महात्मानम् उक्तवाक्यं कृताञ्जलिः।
+
+आमन्त्रयितुमारेभे चरणावुपगृह्य च ॥ १८ ॥
+
+उक्तवाक्यमिति। उक्तरीत्येति शेषः। आमन्त्रयितुमारेभ इति। आमन्त्रणं कृतवानित्यर्थः ॥ १८ ॥
+
+प्रजामनु प्रजायसे। तदु ते मर्त्यामृतम्ऽ इति श्रुत्युक्तरीत्या सत्पुत्रलाभात् मृतोऽपि दशरथः अमृतःऽ (पाठान्तरं) इत्याहगो।
+
+१अमृतङ।
+
+२धर्मज्ञोङ।
+
+३महाप्राज्ञंच।
+
+आमन्त्रयितुमारेभेविनयेन आमन्त्रणोद्युक्त इव स्थित इत्यर्थःगो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -852,6 +1346,12 @@ Hearing this auspicious speech of the high-souled Bharata (_etac chrutvā śubha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Should dwell in thee, O Prince of men, 
+As waters gather in the glen.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -900,6 +1400,23 @@ to go, always settles downwards."
 
 “This is no wonder, O tiger among men, O best of those endowed with noble character and conduct (_naitac citraṃ nara-vyāghra śīla-vṛttavatāṃ vara_), that noble rectitude abides in you, even as water poured forth gathers in low ground (_yad āryaṃ tvayi tiṣṭhet tu nimne sṛṣṭam ivodakam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदार्यं शोभनचरित्रं त्वयि तिष्ठेदिति यत्तदुत्सृष्टमुदकं निम्ने तिष्ठेदितिवन्न चित्रम् । निम्नेति लुप्तसप्तम्यन्तम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नैतदिति । आर्यं ज्येष्ठानुवर्तनरूपं क्षेयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वाक्याकारमाह-- नेति । शीलवृत्तविदां वरे श्रेष्ठे नरव्याघ्रे त्वयि  
+निम्नोत्सृष्टं निम्नदेशे तडागादौ स्थापितमुदकमिव यदार्यमार्यानुवर्तनं  
+तिष्ठेत् तत् एतत् चित्रं न "निम्नोसृष्टम्" इति भूषणपाठः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -909,6 +1426,15 @@ to go, always settles downwards."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He is not dead,we mourn in vain: 
+Thy blessed father lives again,
+
+Whose noble son we thus behold 
+Like Virtue's self in human mould.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -953,6 +1479,18 @@ knower of righteousness and loving peity."
 
 Immortal is that mighty-armed father of yours, Daśaratha (_amṛtaḥ sa mahā-bāhuḥ pitā daśarathas tava_), who has a son like you, a knower of Dharma and devoted to Dharma (_yasya tvam īdṛśaḥ putro dharmajño dharma-vatsalaḥ_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+"प्रजामनु प्रजायसे तदुते मर्त्यामृतम्" इति श्रुत्युक्तरीत्या  
+सत्पुत्रलाभात् मृतो ऽपि दशरथः अमृत इत्याह--अमृत इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अनृण इति । यस्य त्वमीदृशो धर्मात्मा पुत्रः स तव पिता दशरथः अनृणः  
+ऋणविनिर्मुक्तः आसीदिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -962,6 +1500,12 @@ Immortal is that mighty-armed father of yours, Daśaratha (_amṛtaḥ sa mahā-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He ceased: before him Bharat fell 
+To clasp his feet, and said farewell:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1007,6 +1551,17 @@ salutation and began taking leave from him.
 
 Clasping the feet of that high-souled sage after he had spoken (_tam ṛṣiṃ tu mahātmānam ukta-vākyaṃ caraṇāv upagṛhya ca_), Bharata with folded hands proceeded to take leave of him (_kṛtāñjaliḥ āmantrayitum ārebhe_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उक्तवाक्यम् । उक्तरीत्येति शेषः । आमन्त्रयितुमारेभे आमन्त्रणं कृतवान् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । महाप्राज्ञमुक्तवाक्यं तमृषिं भरद्वाजं चरणावुपगृह्य आमन्त्रयितुं  
+गमनाय प्रार्थयितुं कृताञ्जलिः भरत आरेभे
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1024,6 +1579,12 @@ Circumambulating Bharadvāja repeatedly, Bharata marches back with his vast army
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His reverent steps around him bent, 
+And onward to Ayodhyá went.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1068,6 +1629,22 @@ proceeded to Ayodhya along with hims ministers.
 
 Then, having circumambulated Bharadvāja again and again (_tataḥ pradakṣiṇaṃ kṛtvā bharadvājaṃ punaḥ-punaḥ_), the glorious Bharata set forth for Ayodhyā together with his ministers (_bharatas tu yayau śrīmān ayodhyāṃ saha mantribhiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततस्तदनुज्ञानन्तरम् । अत्र पुनःपुनरित्यनेन एकं प्रदक्षिणं न  
+कार्यमित्युक्तम् । प्रदक्षिणविशेषणेन प्रणामस्तु सकृदेवेत्युक्तं  
+भवतीत्याचार्याः । केचित्तु एकहस्तप्रणामैकप्रदक्षिणयोरिव एकप्रणामस्यापि  
+निषिद्धत्वात् पुनःपुनरिति विशेषणस्यात्रार्थिके वा  
+पूर्वश्लोकोक्ताभिवादनबललब्धे वा प्रणामेप्यन्वयेन न कोपि विरोध इत्याहुः ।  
+अयोध्यामुद्दिश्य ययावित्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः भरद्वाजाज्ञापनानन्तरं भरद्वाजं पुनः पुनः प्रदक्षिणं कृत्वा  
+मन्त्रिभिः सह भरतः अयोध्यां ययौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1077,6 +1654,15 @@ Then, having circumambulated Bharadvāja again and again (_tataḥ pradakṣiṇ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His host of followers stretching far 
+With many an elephant and car,
+
+Waggon and steed, and mighty train, 
+Traversed their homeward way again.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1120,6 +1706,32 @@ turned back again towards Ayodhya.
 
 With its carriages, carts, horses, and elephants, that vast army following in Bharata’s train (_yānaiś ca śakaṭaiś caiva hayair nāgaiś ca sā camūḥ vistīrṇā bharatasyānuyāyinī_) turned back once more (_punar nivṛttā_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भरतगमनमुक्त्वा भरतसैन्यगमनप्रकारमाह-- यानैरिति । विस्तीर्णा अनुयायिनी  
+पश्चाद्गमनशीला यानादिभिः उपलक्षिता भरतस्य सा चमूः पुनर्निवृत्ता  
+चित्रकूटात् परावृत्ता बभूवेति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यानैश्च शकटैश्चैव हयैर्नागैश्च सा चमूः।
+
+पुनर्निवृत्ता विस्तीर्णा भरतस्यानुयायिनी ॥ २० ॥
+
+ततस्ते यमुनां दिव्यां नदीं तीर्त्वोर्मिमालिनीम्।
+
+ददृशुस्तां पुनः सर्वे गङ्गां १शिवजलां नदीम् ॥ २१ ॥
+
+यमुनां तीर्त्वा गङ्गां ददृशुरिति। यमुनां तीर्त्वा, तस्मिन्नेव दिवसे भरद्वाजं च दृष्ट्वा गङ्गां च ददृशुरित्यर्थः ॥ २१ ॥
+
+अत्र पुनःपुनरित्यनेन एकं प्रदक्षिणं न कार्यमित्युक्तम्। प्रदक्षिणविशेषणेन प्रणामस्तु सकृदेवेत्युक्तं भवतीत्याचार्याः। केचित्तु एकहस्तप्रणामैकप्रदक्षिणयोरिव एकप्रणामस्यापि निषिद्धत्वात् पुनःपुनरितिविशेषणस्य अत्र आर्थिके वा पूर्वश्लोकोक्ताभिवादनबललब्धे वा प्रणामेऽप्यन्वयेन न कोऽपि विरोध इत्याहुःगो।
+
+भरतमनुसृत्य सेनानुयानप्रकारमाहतत इति। यमुनां तीर्त्वा गच्छन्तस्ते सर्वे गङ्गां ददृशुरिति सम्बन्धःगो। यमुनां तीर्त्वा तस्मिन्नेव दिने भरद्वाजं दृष्ट्वा गङ्गां ददृशुरित्यर्थ इति कश्चित्। तत्तु पूर्वोक्तरीत्या असामञ्जस्यात् हेयम्ति।
+
+१शुभजलांङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1129,6 +1741,18 @@ With its carriages, carts, horses, and elephants, that vast army following in Bh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O'er holy Yamuná they sped, 
+Fair stream, with waves engarlanded,
+
+And then once more the rivers' queen, 
+The blessed Gangá's self was seen.
+
+Then making o'er that flood his way, 
+Where crocodiles and monsters lay,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1173,6 +1797,24 @@ moreover saw the River Ganga with its pure water.
 
 Then, having crossed the celestial river Yamunā garlanded with waves (_tatas te yamunāṃ divyāṃ nadīṃ tīrtvormi-mālinīm_), they all beheld once again that river Gaṅgā of auspicious waters (_dadṛśus tāṃ punaḥ sarve gaṅgāṃ śubha-jalāṃ nadīm_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यमुनां तीर्त्वा गङ्गां ददृशुरिति । यमुनां तीर्त्वा तस्मिन्नेव दिने भरद्वाजं दृष्ट्वा गङ्गां ददृशुरित्यर्थ इति कश्चित् । तत्तु पूर्वोक्तरीत्यासामञ्जस्याद्धेयम् । जलस्य शिवत्वं रम्यत्वं च दर्शनमात्रेण सकलपापापहन्तृत्वं मधुरत्वं च ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भरतमनुसृत्य सेनानुयानप्रकारमाह--तत इति । यमुनां तीर्त्त्वा गच्छन्तस्ते  
+सर्वे गङ्गां ददृशुरिति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ते सर्वे भ्ारतसैनिकाः उर्मिमालिनीं लहरीसमूहविशिष्टां दिव्यां  
+यमुनां नदीं तीर्त्वा शिवजलामूर्मिमालिनीं दिव्यां गङ्गानदीं पुनर्ददृशुः ।  
+विशेषणान्युभयान्वयीनि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1182,6 +1824,12 @@ Then, having crossed the celestial river Yamunā garlanded with waves (_tatas te
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The king to S'ringavera drew 
+His host and royal retinue.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1229,6 +1877,12 @@ again.
 
 Having crossed that river brimming with lovely waters, together with his kinsmen and troops (_tāṃ ramya-jala-sampūrṇāṃ santīrya saha-bāndhavaḥ sa-sainikaḥ_), he entered the lovely city of Śṛṅgiberapura (_śṛṅgiberapuraṃ ramyaṃ praviveśa_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तामिति । सहबान्धवः शत्रुघ्नसहितः ससैनिकः सेनासहितो भरतः रम्यजलसम्पूर्णां  
+तां गङ्गां सन्तीर्य रम्यं श्रृङ्गवेरपुरं प्रविवेश
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1239,6 +1893,21 @@ Having crossed that river brimming with lovely waters, together with his kinsmen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His onward way he thence pursued, 
+And soon renowned Ayodhyá viewed.
+
+Then burnt by woe and sad of cheer 
+Bharat addressed the charioteer:
+
+'Ah, see, Ayodhyá dark and sad, 
+Her glory gone, once bright and glad:
+
+Of joy and beauty reft, forlorn, 
+In silent grief she seems to mourn.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1282,6 +1951,27 @@ tormented with grief, spoke the following words to the charioteer:
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 From Śṛṅgiberapura he beheld Ayodhyā once again (_śṛṅgiberapurād bhūyas tv ayodhyāṃ sandadarśa ha_); and beholding Ayodhyā bereft of his father and brother (_ayodhyāṃ ca tato dṛṣṭvā pitrā bhrātrā vivarjitām_), Bharata, tormented by grief, spoke these words to his charioteer (_bharato duḥkha-santaptaḥ sārathiṃ cedam abravīt_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शृङ्गवेरपुरादिति । निर्गत्येति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शृङ्गेति । शृङ्गवेरपुरात् आगत्य अयोध्यां भूयः सन्ददर्श ।  
+पित्रादिवर्जितामयोध्यां दृष्ट्वा तु दुःखसन्तप्तो भरतः सारथिमब्रवीत् ।  
+सार्धश्लोक एकान्वयी
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शृङ्गिबेरपुरात् भूयः अयोध्यां सन्ददर्श ह।
+
+भूय अयोध्यामिति छान्दसम् ॥ २२ ॥
+
+१रम्यां तां जलंङ।
 </details>
 </details>
 
@@ -1339,5 +2029,63 @@ miserable, and with an impeded voice."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Behold, O charioteer: ruined and stripped of her comely form, joyless, wretched, and her sounds hushed (_sārathe paśya vidhvastā nirākārā nirānandā dīnā pratihata-svarā_), yonder Ayodhyā does not shine (_sāyodhyā na prakāśate_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विध्वस्ता विध्वस्तशोभा । निराकारा निरलङ्कारा ।
+
+ध्यम् ।  
+इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽयोध्याकाण्डे त्रयोदशाधिकशततमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सारथ इति । निराकारा निर्गतशोभनाकारा
+
+इत्यार्षे० श्रीरामायणे वाल्मीकीये श्रीमदयोध्याकाण्डे त्रयोदशोत्तरशततमः  
+सर्गः ॥ ११३ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे पीताम्बराख्याने अयोध्याकाण्ड०  
+त्रयोदशोत्तरशततमः सर्गः ॥ ११३ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भरद्वाजाश्रमागमनात्पूर्वमेव भरतस्य सेनायाश्च आगमनप्रकारमाहतत इति । यमुनां तीर्त्वा गच्छन्तः ते सर्वे ततो गङ्गां ददृशुरिति सम्बन्धः
+
+सारथ इति । विध्वस्ता रामवियोगजदुःखेन पीडितेत्यर्थः । निराकारा निर्गतशोभनाकारा
+
+इति श्रीमहेश्वरतीर्थविरचितायां रामायणतत्त्वदीपिकाख्यायां अयोध्याकाण्डव्याख्यायां त्रयोदशोत्तरशततमः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- सारथे इति । हे सारथे विध्वस्ता तिरोहितशोभा अत एव  
+निराकारा निर्गतः आकारः शुभाकारो यस्याः सा निरानन्दा आनन्दरहिता दीना  
+क्षीणात्वेन प्रतीयमाना प्रतिहतस्वना निवृत्तशब्दा अयोध्या न प्रकाशते इति  
+पश्य । अर्धद्वयमेकान्वयि
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावयोध्याकाण्डे  
+त्रयोदशाधिकशततमः सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+भरतो दुःखसन्तप्तः सारथिं चेदमब्रवीत्।
+
+सारथे पश्य विध्वस्ता अयोध्या न प्रकाशते ॥ २४ ॥
+
+निराकारा निरानन्दा दीना प्रतिहतस्वना।
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये अयोध्याकाण्डे त्रयोदशोत्तरशततमः सर्गः।
+
+विध्वस्ताविध्वस्तशोभा। निराकारानिरलङ्कारा। अवर (२४ १२)मानः सर्गः ॥ २४ १२ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायाम् अयोध्याकाण्डे त्रयोदशोत्तरशततमः सर्गः।
+
+निराकारानिर्गतशोभनाकारागो।
+
+॥ २।११३।२३,२४ ॥
 </details>
 </details>

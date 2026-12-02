@@ -50,6 +50,11 @@ Tracing the royal lineage of his own ancestors, Viśvāmitra recounts how Brahm�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Once upon a time there was a mighty son of Brahmā, of high austerities, named Kuśa. And he was cognizant of duty, and ever engaged in observing vows and honouring good men.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ब्रह्मयोनिर्महानासीत् कुशो नाम महातपाः ।  
@@ -99,6 +104,39 @@ Tracing the royal lineage of his own ancestors, Viśvāmitra recounts how Brahm�
 
 Answering Rāma’s inquiry regarding the Śoṇā valley, Viśvāmitra reveals that this land belongs to his own royal forebears (_madvaṃśyānām ayaṃ deśaḥ_, **Tilaka**, **Govindarāja**). All three commentators gloss _brahmayoniḥ_ as a mind-born son of Brahmā (_ayonijo brahmaputraḥ_). **Govindarāja** offers an etymology of _Kuśa_ (“he who dwells upon the earth”): unlike Nārada and other celestials who remained in Brahmaloka, Kuśa descended to dwell upon the earth (_ku_) out of devotion to protecting creatures, thereby inaugurating the kṣatriya vocation (_kṣatriyavyāpārāt kṣatriyo ’yam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं शोणकूलदेशवैभवे पृष्टे अयं मद्वंश्यानां देश इति विवक्षन् स्वान्वयं  
+प्रदर्शयति द्वात्रिंशे ब्रह्मयोनिरित्यादि । ब्रह्मा योनिः कारणं यस्य सः  
+ब्रह्मयोनिः अयोनिजो ब्रह्मपुत्रः । महान्
+
+ज्ञानशौर्यादिभिरितरब्रह्मपुत्रविलक्षणः । कौ भूमौ शेत इति कुशः ।  
+नारदादिवत् ब्रह्मलोके ऽनवस्थाय प्रजापालने दत्तादरतया भूमाववस्थानात् कुश  
+इत्यस्य नाम, अत एव क्षत्रियव्यापारात् क्षत्रियो ऽयम् । अक्लिष्टं  
+निर्बाधं व्रतं यस्य सो ऽक्लिष्टव्रतः अक्लिष्टव्रतश्चासौ धर्मज्ञश्चेति  
+कर्मधारयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ब्रह्मयोनिरिति । आक्लिष्टव्रतः अभङ्गव्रतः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विश्वामित्रकथनमेवाह ब्रह्मयोनिरिति । ब्रह्मा हिरण्यगर्भः योनिः  
+उत्पत्तिकारणं यस्य सः ब्रह्मपुत्र इत्यर्थः । अत एव महायशाः  
+उत्तमयशोविशिष्टः अक्लिष्टव्रतधर्मज्ञः अक्लिष्टं बाधारहितं व्रतं सङ्कल्पो  
+यस्य स सत्यसङ्कल्प इत्यर्थः । धर्मं जानाति धर्मज्ञः स एव स इति कर्मधारयः  
+। अत एव सज्जनप्रतिपूजकः महात्मप्रतिपूजनस्य कर्ता अत एव महान्सर्वश्रेष्ठः  
+कुशो नामासीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं शोणाकूलप्रदेशवैभवप्रश्ने, अयं देशो मद्वश्यानामिति प्रतिपादनशेषतया निजान्वयः प्रकाश्यते--ब्रह्मयोनिरित्यादि । ब्रह्मयोनिः--ब्रह्मपुत्रःप्राजापत्यः, मन्वादिवत् क्षत्रक्षेत्रप्राधान्यात् क्षत्रियत्वम् । ऽक्लिशूविबाधनेऽ, अक्लिष्टंनिर्बाधं व्रतं धर्मश्च यस्य स तथा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -108,6 +146,11 @@ Answering Rāma’s inquiry regarding the Śoṇā valley, Viśvāmitra reveals 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+That high-souled one beget on Vaidarbha, sprung from a respectable line and endowed with all noble qualities, four sons like to himself, and possessed of extraordinary prowess—Kuśāmba, and Kuśanābha, and Asūrtarajas, and Vasu, resplendent and breathing exhaustless spirits.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -164,6 +207,29 @@ Answering Rāma’s inquiry regarding the Śoṇā valley, Viśvāmitra reveals 
 
 On his high-born Vidarbha queen—glossed as endowed with every womanly virtue (_aśeṣastrīguṇayuktāyām_, **Tilaka**) and worthy of him (_ātmasadṛśāyām_, **Śiromaṇi**, **Govindarāja**)—Kuśa begot four sons to further the kṣatriya duty of protecting subjects (_kṣatradharmacikīrṣayā_). For the third son’s name, **Tilaka** explains the Southern reading _Asūrtarajas_ as “one in whom passion (_rajas_) is never engendered (_sūrtam = prasūtam_),” whereas **Govindarāja** (with Baroda CE) reads _Ādhūrtarajas_ and **Śiromaṇi** reads _Amūrtirajas_.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+युक्तायाम् । अशेषस्त्रीगुणयुक्तायामित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति सार्द्धश्लोकः । युक्तायाम् अनुरूपायाम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स इति । युक्तायाम् अनुरूपायाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । महात्मा स कुशनामा कुलीनायामुत्कृष्टकुलविशिष्टायां  
+युक्तायामात्मसदृशायां वैदर्भ्यां सुमहाबलान् अत्यन्तबलविशिष्टान् कुशाम्बं  
+कुशनाभं च अमूर्तिरजसं च वसुं च चतुरः सदृशान्सुतान् जनयामास । एक एव चः  
+स्वहीनयोरप्यन्वेति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -175,6 +241,11 @@ On his high-born Vidarbha queen—glossed as endowed with every womanly virtue (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And with the desire of enhancing Kṣetrya (Kṣatra?) merit, Kuśa said to his truthful and virtuous sons—‘You sons! do you engage in the task of governing, and thereby acquire immense merit.’
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -243,6 +314,38 @@ _________________
 
 Charged by their father to rule righteously and earn abundant merit (_puṣkalaṃ sampūrṇaṃ dharmam_), the four princes establish four great capitals (_niveśaṃ nirmāṇaṃ cakrire_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अमूर्तरजसम् । न विद्यते सूर्तं प्रसूतं रजो यस्य तम् । अजिति योगविभागादच् । क्षत्रधर्मचिकीर्षया तद्धर्मवृद्धिकरणेच्छया ।
+
+पालनं प्रजापालनम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दीप्तियुक्तानिति । दीप्तियुक्तानतिप्रकाशविशिष्टान् धर्मिष्ठान्  
+अतिशयधर्मविशिष्टान्सत्यवादिनः सत्यवचनांस्तान् चतुरः सुतान्  
+क्षत्रधर्मचिकीर्षया क्षत्रियधर्मप्रवृत्तीच्छया उवाच
+
+तद्वचनमेवाह क्रियतामित्यर्धेन । हे पुत्राः पालनं प्रजारक्षणं क्रियतां  
+तेन पुष्कलं सम्पूर्णं धर्मं प्राप्स्यथ । तदा तस्मिन् काले लोकसम्मताः  
+नृवराः नरश्रेष्ठाः सर्वे ते चत्वारः पुत्राः पितुर्वचनं श्रुत्वा पुराणां  
+निवेशं निर्माणं चक्रिरे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कुशाम्बं कुशनाभं च असूर्तरजसं वसुम् ।
+
+युक्तायांअशेषोत्तमस्त्रीगुणयुक्तायाम् । असूर्तेति । ऽप्रतूर्तसूर्तऽ इति निपातनम् विद्यते, सूर्तंनिस्सृतं रजो यस्य स तथा । ऽअच्ऽ इति योगविभागादच्
+
+तानुवाच कुशः पुत्रान् धर्मिष्ठान् सत्यवादिनः ।
+
+क्रियतां पालनं पुत्राः धर्मं प्राप्स्यथ पुष्कलम् ॥ ४ ॥
+
+पालनंक्षत्रधर्मपरिपालनम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -252,6 +355,11 @@ Charged by their father to rule righteously and earn abundant merit (_puṣkala�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing Kuśa’s words, those four foremost of men and best of sons addressed themselves to founding seats for their government.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -296,6 +404,16 @@ Charged by their father to rule righteously and earn abundant merit (_puṣkala�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Hearing the words of Kuśa (_kuśasya vacanaṃ śrutvā_), all four of those foremost of men, the best in the world (_catvāro lokasattamāḥ sarve nṛvarāḥ_), thereupon founded royal cities (_niveśaṃ cakrire purāṇāṃ tadā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निवेशं संनिवेशम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऋषेरिति । निवेशं सन्निवेशम्
 </details>
 </details>
 
@@ -360,6 +478,39 @@ While Kuśāmba founds Kauśāmbī, Kuśanābha Mahodaya, and Asūrtarajas Dharm
 
 Each of Kuśa’s four sons founds a famed capital: Kuśāmba builds Kauśāmbī, Kuśanābha Mahodaya (later Kānyakubja), Asūrtarajas Dharmāraṇya, and Vasu Girivraja. Pointing to the landscape around them, Viśvāmitra identifies _eṣā vasumatī_ (the territory of Girivraja, **Tilaka**) ringed by five mountain peaks rising from the city’s base (_girivrajasaṃlagnamūlāḥ pañca śailavarāḥ_, **Govindarāja**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महोदयं महोदयनामकम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+महोदयं महोदयनामकम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रकारमाह कुशाम्ब इति । महातेजाः कुशाम्बस्तु कौशाम्बीं पुरीमकरोत् ।  
+धर्मात्मा कुशनाभस्तु महोदयं नाम पुरं चक्रे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कुशाम्बस्तु महातेजाः कौशाम्बीमकरोत् पुरीम् ।
+
+कुशनाभस्तु धर्मात्मा पुरं चक्रे महोदयम् ॥ ६ ॥
+
+असूर्तरजसो राम धर्मारण्यं महीपतः ।
+
+चक्रे पुरवरं राजा वसुश्चक्रे गिरिव्रजम् ॥ ७ ॥
+
+एषा वसुमती राम वसोस्तस्य महात्मनः ।
+
+एते शैलवराः पञ्च प्रकाशन्ते समन्ततः ॥ ८ ॥
+
+एषेति । गिरिव्रजपर्यायेत्यर्थः । एषा इत्यपरोक्षनिर्देशः ॥ १।३२।५,६,७,८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -369,6 +520,11 @@ Each of Kuśa’s four sons founds a famed capital: Kuśāmba builds Kauśāmbī
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the highly energetic Kuśāmba founded the city of Kauśāmbī; and the righteous Kuśanābha, the metropolis of Mahoḍaya; and the magnanimous Asūrtarajas, Dharmāraṇya;.and king Vasu, Girivraja, best of capitals.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -493,6 +649,17 @@ It is believed that the city Kaushambii is the present day Kannauj and
 
 “The monarch named Asūrtarajas built the supreme city of Dharmāraṇya (_asūrtarajaso nāma dharmāraṇyaṃ mahīpatiḥ cakre puravaram_), and King Vasu built Girivraja (_rājā vasunāma girivrajam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एषा गिरिव्रजापरपर्याया ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अमूर्तिरजस इति । हे राम महीपतिः अमूर्तिरजसः धर्मारण्यं पुरवरं चक्रे राजा  
+वसुः गिरिव्रजं पुरवरं चक्रे पुरवरमित्युभयान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -502,6 +669,11 @@ It is believed that the city Kaushambii is the present day Kannauj and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This city (otherwise) called Vasumatī belongs to the high-souled Vasu.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -544,6 +716,12 @@ It is believed that the city Kaushambii is the present day Kannauj and
 
 “This fertile land, O Rāma, belonged to that high-souled Vasu (_eṣā vasumatī rāma vasos tasya mahātmanaḥ_); and here shine on every side these five foremost mountains (_ete śailavarāḥ pañca prakāśante samantataḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एषेति । हे राम महात्मनः तस्य वसोः एषा वसुमती पृथ्वी समन्ततः एते पञ्च  
+शैलवराश्च प्रकाशन्ते । विनापि चं समुच्चयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -553,6 +731,11 @@ It is believed that the city Kaushambii is the present day Kannauj and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the river known by the name of Sumāgadhī flows through the Māgadhas. And in the midst of the five foremost of hills, it looks like a garland.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -607,6 +790,22 @@ This river is said to be the present day River Son
 
 Winding through the five hills like a garland (_māleva śobhate_) flows the river Sumāgadhī (Māgadhī). **Govindarāja** holds that Māgadhī designates the Śoṇa emerging from Magadha (_magadhadeśād āgatā māgadhīti śoṇa evocyate_) and glosses _pūrvābhicaritā_ as “flowing westward from the eastern country,” whereas **Tilaka** and **Śiromaṇi** gloss _pūrvābhicaritā_ as “flowing eastward” (_pūrvadiggāminī_) and identify her as the river Śoṇā/Sumāgadhī of Vasu’s realm, lined with fertile grain-fields (_sukṣetrā sasyamālinī_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुमागधी तत्संज्ञा । आययाविति पदच्छेदः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुमागधीति । पञ्चानां शैलमुख्यानां मध्ये माला इव या शोभते सा विश्रुता  
+प्रसिद्धा रम्या रमणीया सुमागधी नदी मगधान् ययौ । येति सेति चाध्याहृतम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सुमागाधीतत्संज्ञा । आययौ इति पदम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -616,6 +815,11 @@ Winding through the five hills like a garland (_māleva śobhate_) flows the riv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And this Māgadhī, O Rāma, belongs to the high-souled Vasu, taking, O Rāma, an easterly course, and flowing through fertile fields furnished with com.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -683,6 +887,35 @@ The confluence of this river with Ganga is said as the one now available
 
 “This very river Māgadhī, O Rāma, belonged to that high-souled Vasu (_saiṣā hi māgadhī rāma vasos tasya mahātmanaḥ_); flowing toward the east, O Rāma (_pūrvābhicaritā rāma_), she is blessed with fertile fields and crowned with garlands of grain (_sukṣetrā sasyamālinī_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सा मागधी मगधादागततया मागधीत्वेन प्रसिद्धा सैषा शोणा । तस्य मद्दंश्यस्य स वसोर्भवति । पूर्वाभिचरिता पूर्वदिग्गामिनी । सुक्षेत्रा । पार्श्वद्वयेऽपीति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सैषेति । पूर्वाभिचरिता पूर्वदेशात् प्रत्यङ्मुखवाहिनी । सुक्षेत्रा  
+उभयपार्श्वत इति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सैषेति । पूर्वाभिचरिता पूर्ववाहिनी
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । हे वीर पूर्वाभिचरिता पूर्वदिग्वाहिनी सुक्षेत्रा शोभनानि  
+क्षेत्राणि उभयकूलवर्तीनि यस्या अत एव सस्यमालिनी सस्याभिन्नमालास्ति अस्या  
+"व्रीह्यादिभ्यश्च" इतीनिः एषा मागधीनामनदी अपि महात्मनस्तस्य वसोः  
+सम्बन्धिनी । हिशब्दो ऽप्यर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हे राम एषा मागधीमगधादागतत्वेन तथासंज्ञा, एषा शोणा एतद्देशश्च मद्वंश्यस्य वसोर्भवति । सापूर्वां दिशमभि चरितंगमनं यस्यास्सा तथा, पूर्ववाहिनीति यावत् । सुक्षेत्रेति उभयपार्श्वयोरिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -692,6 +925,11 @@ The confluence of this river with Ganga is said as the one now available
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O descendant of Raghu, the Rājarṣi Kuśanābha beget an hundred godly daughters on Ghṛtācī.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -745,6 +983,31 @@ Children begotten through celestial maidens are of superior nature for
 
 Turning to his ancestor Kuśanābha, Viśvāmitra relates that the royal sage begot a hundred daughters on the Apsaras Ghṛtācī—derived by **Govindarāja** as “she who melts like clarified butter (_ghṛtavat_) upon beholding a hero.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+घृताच्यां तन्नामिकाप्सरस्रसु ।
+
+ताः शतं कन्याः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कुशनाभ इति । घृताच्यामप्सरसि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कुशनाभ इति । हे रघुनन्दन धर्मात्मा धर्मस्वभावः राजर्षिः कुशनाभस्तु  
+अनुत्तमं सर्वश्रेष्ठं
+
+कन्याशतं शतसङ्ख्याककन्याः घृताच्यामप्सरस्सु जनयामास
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+घृताच्यांअप्सरस्स्त्रियाम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -764,6 +1027,11 @@ As Kuśanābha’s hundred youthful daughters sing, dance, and play lutes in the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And it came to pass that they endowed with youth, beautiful and like to the lighting in the rainy season, decked in excellent ornaments, coming to their garden were merrily singing and dancing and playing on musical instruments, O Rāghava!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -829,6 +1097,50 @@ As Kuśanābha’s hundred youthful daughters sing, dance, and play lutes in the
 
 Construing vv. 12–13 as a single syntactic unit (_ślokadvayam ekānvayi_, **Govindarāja**, **Śiromaṇi**), the commentators distinguish _svalaṅkṛtāḥ_ (adorned with flowers and sandal-paste) from _varābharaṇabhūṣitāḥ_ (decked with jewelled anklets). Playing lutes (_vīṇāḥ_), singing, and dancing in the grove, the hundred princesses dazzle like lightning (_śatahradāḥ vidyutaḥ_) in the rains and shine like stars among parted clouds (_ghanāntare meghamadhye tārā iva rejuḥ_, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आमोदं संतोषम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तास्त्विति श्लोकद्वयम् । उद्यानभूमिमागम्य शतह्रदा इव स्थिताः । शतह्रदाः  
+विद्युतः । नृत्यमानाः नृत्यन्त्यः वादयन्त्यः, वीणा इति शेषः । आमोदं  
+सन्तोषम् । स्वलङ्कृताः, कुसुमचन्दनतिलकादिभिः ॥ १।३२।११,१२ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गायन्त्य इति । आमोदं सन्तोषम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ता इति । यौवनशालिन्यः प्राप्तयौवनावस्था अत एव रूपवत्यः  
+प्रशस्तरूपविशिष्टाः स्वलङ्कृताः शोभनकुङ्कुमकस्तूर्यादिभिः  
+प्राप्तालङ्काराः उद्यानभूमिमागम्य प्रावृषि ऋतौ शतह्रदा इव शतह्रदसदृश्यः  
+वराभरणभूषिताः वराभरणैः नूपुरादिभिः भूषिताः शतं कन्याः गायन्त्यः  
+नृत्यमानाश्च वादयन्त्यश्च सत्यः परमामोदं जग्मुः । श्लोकद्वयमेकान्वयि ।  
+तुर्हेतौ ॥ १।३२।११,१२ ॥
+
+अथेति । चारुसर्वाङ्ग्यः भुवि रूपेण अप्रतिमाः न प्रतिमाः प्रतिनिधयो  
+यासामनुपमरूपविशिष्टा इत्यर्थः । अथ मङ्गलदर्शनाः ताः शतकन्याः  
+उद्यानभूमिमागम्य घनान्तरे तारा इव शुशुभिरे इति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गायन्त्यो नृत्यमानाश्च वादयन्त्यश्च सर्वशः ।
+
+आमोदं परमं जग्मुर्वराभरणभूषिताः ॥ १३ ॥
+
+अथ ताश्चारुसर्वाङ्ग्यो रूपेणाप्रतिमा भुवि ।
+
+उद्यानभूमिमागम्य तारा इव घनान्तरे ॥ १४ ॥
+
+आमोदंसन्तोषम् । उद्यानभूमिमागम्य धनान्तरेमेधमध्येताराःतारका इव रेजुः ॥ १।३२।१३,१४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -838,6 +1150,11 @@ Construing vv. 12–13 as a single syntactic unit (_ślokadvayam ekānvayi_, **G
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And as they perfect in every limb, and unparalleled on earth in beauty, and endowed with all qualities, and furnished with youth and grace, were in the garden, like to stars embossed among clouds, that life of all (the air, beheld them and said.)
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -876,6 +1193,16 @@ Construing vv. 12–13 as a single syntactic unit (_ślokadvayam ekānvayi_, **G
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Then those maidens of faultless limbs, matchless in beauty upon the earth (_atha tāś cārusarvāṅgyo rūpeṇāpratimā bhuvi_), having entered the pleasure-garden, shone like stars amidst a rift in the clouds (_udyānabhūmim āgamya tārā iva ghanāntare_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+घनान्तरे मेघमध्ये तारा इव । रेजुरिति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथेति । उद्यानभूमिमागम्य, विरेजुरिति शेषः
 </details>
 </details>
 
@@ -945,6 +1272,18 @@ Construing vv. 12–13 as a single syntactic unit (_ślokadvayam ekānvayi_, **G
 
 **Govindarāja** glosses _sarvātmakaḥ_ as “moving everywhere.” On Vāyu’s plea _mānuṣas tyajyatāṃ bhāvaḥ_, **Govindarāja** and **Śiromaṇi** interpret _bhāvaḥ_ as “affection for mortal suitors” (_manuṣyaviṣayako ’nurāgaḥ_), whereas **Tilaka** takes it ontologically: by consenting to wed a god, a miraculous power will manifest in them, casting off their mortal state and conferring divinity (_mad-aṅgīkāramātreṇa vilakṣaṇaśaktyāvirbhāvān mānuṣabhāvatyāge svata eva devāmartyatvaṃ bhaviṣyati_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ता इति । सर्वगुणसम्पन्नाः सर्वालङ्कारसम्पन्नाः । सर्वत्र आत्मा स्वरूपं  
+यस्य सः सर्वात्मकः, सर्वत्र सञ्चारीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ता इति । सर्वगुणसम्पन्नाः रूपयौवनसंयुताः ताः शतं कन्याः सर्वात्मको  
+वायुर्दृष्ट्वा इदं वचनमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -954,6 +1293,11 @@ Construing vv. 12–13 as a single syntactic unit (_ślokadvayam ekānvayi_, **G
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+I seek for you: do you become my wives. Do you renounce this human guise, and attain long lives.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -993,6 +1337,44 @@ Construing vv. 12–13 as a single syntactic unit (_ślokadvayam ekānvayi_, **G
 
 “‘I desire you all (_ahaṃ vaḥ kāmaye sarvāḥ_); you shall become my wives (_bhāryā mama bhaviṣyatha_)! Let your mortal state be cast aside (_mānuṣas tyajyatāṃ bhāvaḥ_), and you shall attain long life (_dīrgham āyur avāpsyatha_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मत्कामनापूरणे मम देवस्य मानुष्योऽपि भार्या भविष्यथेत्यादिर्वशीकरणायार्थवादः । ननु मानुषीणां देवसंबन्धोऽनुचितस्तत्राह-मानुषस्त्यज्यतां भाव इति । मदङ्गीकारमात्रेण विलक्षणशक्त्याविर्भावान्मानुषभावत्यागे स्वत एव भवतीनां सामर्थ्यं भविष्यति । तत्फलमाह-दीर्घमिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अहमिति । वः भवतीः । मानुषे भवो मानुषः । भावः अनुरागः । त्यज्यतां तथा सति  
+दीर्घमायुरवाप्स्यथ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह अहमिति । वः युष्मान्सर्वा अहं कामये अतो मम भार्या यूयं  
+भविष्यथ । अतः मानुषः मनुष्यविषयको भावो ऽनुरागः त्यज्यतामत एव  
+दीर्घमायुर्यूयमवाप्स्यथ । मम भार्या भविष्यथेत्यनेन मम कामनावैफल्यं न  
+भवतीति हेतुर्ध्वनितः । मानुषशब्दो ऽर्शआद्यजन्तः "तस्येदम्" इत्यणन्तो वा
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अहं वः कामये सर्वा भार्या मम भविष्यथ ।
+
+मानुषस्त्यज्यतां भावो दीर्घमायुरवाप्स्यथ ॥ १६ ॥
+
+वायोर्वशीकरणार्थवादः--मानुषस्त्यज्यतामित्यादि । यदा भविष्यथ--तदा मानुष इति योज्यम् ॥ १।३२।१५,१६ ॥
+
+॥ १।३२।१७,१८ ॥ चलं हि यौवनं नित्यं मानुषेषु विशेषतः ।
+
+अक्षयं यौवनं प्राप्ता अमर्यश्च भविष्यथ ॥ १७ ॥
+
+तस्य तद्वचनं श्रुत्वा वायोरक्लिष्टकर्मणः ।
+
+अपहास्य ततो वाक्यं कन्याशतमथाब्रवीत् ॥ १८ ॥
+
+वायोर्वाक्यमपहास्येति । ऽतत्करोतिऽ इति ण्यन्ताल्ल्यप्, अपहासं कृत्वा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1002,6 +1384,11 @@ Construing vv. 12–13 as a single syntactic unit (_ślokadvayam ekānvayi_, **G
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Youth verily is unstable, specially with the human beings: do you attaining unfading youth, become immortal!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1054,6 +1441,19 @@ Construing vv. 12–13 as a single syntactic unit (_ślokadvayam ekānvayi_, **G
 
 In v. 17 (preserved in the Southern Recension), Vāyu tempts the princesses with unfading youth and the status of immortal goddesses (_amaryaḥ_; **Śiromaṇi** notes the variant _amarīḥ = amarītvam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चलमिति । नित्यं सर्वदा अक्षयमिति मद्भार्यात्व इति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मत्स्वीकारो ऽवश्यं भवतीभिः कर्तव्य इति बोधयन्नाह चलमिति । मानुषेषु यौवनं  
+विशेषतो नित्यं चलं हि यदि यूयममरीः अमरीत्वं भविष्यथ प्राप्स्यथ तर्हि  
+अक्षयं क्षयरहितं यौवनं प्राप्ता भविष्यथ । अमरीशब्दो भावप्रधानः । अमर्य  
+इति पाठे तु भावप्रधाननिर्देशकल्पना नेति बोध्यम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1071,6 +1471,13 @@ Dismissing Vāyu’s proposal with derisive laughter, the hundred daughters of K
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing this speech of the Air of ever fresh energy, the damsels ridiculing it, said.
+
+You range the hearts of all creatures, O foremost of celestials, and we also know your influence.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1118,6 +1525,13 @@ Dismissing Vāyu’s proposal with derisive laughter, the hundred daughters of K
 
 Laughing off Vāyu’s advances in derision (_apahāsya hāsapūrvakam apamānya_, **Tilaka**), the princesses remind him that he moves within all creatures as the vital breath (_prāṇarūpeṇa_, **Govindarāja**). **Śiromaṇi** unpacks the subtle _dhvani_: “Because you move within all beings, you are the inner witness of our hearts and already know we bear no passion for you; knowing this, it is unworthy of you to insult us!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । अथ वायुवचनकथनानन्तरमक्लिष्टकर्मणः अबाधितक्रियस्य ततः  
+मोहकवचनविस्तारकर्तुः तस्य प्रसिद्धस्य वायोः तन्मोहकं वचनं श्रुत्वा  
+अपहस्य संस्मित्य कन्याशतं वाक्यमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1127,6 +1541,11 @@ Laughing off Vāyu’s advances in derision (_apahāsya hāsapūrvakam apamānya
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Wherefore, then, do you dishonour us?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1179,6 +1598,22 @@ Laughing off Vāyu’s advances in derision (_apahāsya hāsapūrvakam apamānya
 
 “‘You move within all living beings, O best of gods (_antaś carasi bhūtānāṃ sarveṣāṃ surasattama_), and all of us know well your mighty power (_prabhāvajñāś ca te sarvāḥ_); why then do you treat us with such disrespect (_kim artham avamanyase_)?
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वाक्यमेवाह अन्तरिति । हे सुरोत्तम वायो सर्वेषां भूतानामन्तर्मध्ये  
+त्वं चरसि । एतेन यः सर्वान्तश्चारी स सर्वान्तर्ज्ञातापीति सूचितम् ।  
+तेनास्मदन्तर्ज्ञातृत्वमपि त्वय्यप्यस्तीति ध्वनितम् । तेन एतासां  
+मय्यनुरागो नास्तीति मदनुचितोक्तिं न करिष्यन्तीति  
+ज्ञात्वाप्यनुचिताज्ञापनं तव नोचितमिति व्यञ्जितम् । अतः ते तव प्रभावज्ञाः  
+सर्वा अस्मान् किमवमन्यसे किमर्थमवमानयसि । अवमन्यसे इत्यत्र  
+अन्तर्भावितणिजर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सर्वाः वयं ते प्रभावज्ञाः स्म, स्येत्यव्ययमिति प्रागेवोक्तम् । त्वं चास्मत्प्रभावज्ञःकिमस्मानवमन्यसे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1188,6 +1623,11 @@ Laughing off Vāyu’s advances in derision (_apahāsya hāsapūrvakam apamānya
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O foremost of celestials, we are the daughters of Kuśanābha O divine one. And god as you are, we can dislodge you from your place; but we refrain from doing so, lest thereby we lose our ascetic merit.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1251,6 +1691,27 @@ _________________
 
 Under the Southern reading _samastāḥ_, **Tilaka** supplies _samarthāḥ_ (explicit in Baroda CE and **Govindarāja**): as Kuśanābha’s daughters, they can hurl even Vāyu down from his cosmic office (_vāyupadāc cyāvayitum_), yet refrain from cursing him because a curse expends ascetic merit (_śāpena tathākaraṇe hi tadvyayaḥ syāt_, **Tilaka**, **Śiromaṇi**).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कुशनाभेति । स्थानात् अधिकारात् । देवमिन्द्रम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु ज्ञातप्रभावान्मत्तः कुतो न बिभिथेत्यत आहुः कुशनाभेति । हे सुरोत्तम  
+सधर्माः धर्मसहिताः सर्वाः कुशनाभसुताः वयं देवं भवन्तं स्थानात्  
+प्राप्ताधिकारात् च्यावयितुं पातयितुं समर्थाः स्मः । ननु अनुचितवचनं  
+श्रुत्वा कुतो न मां पातयथ इत्यत आहुः वयं तपः स्वार्जितधर्ममेव रक्षामः  
+शापेन स्थानात् च्यावने तपो विनष्टं स्यादिति शापो न दीयत इति भावः ।  
+तुशब्द एवार्थे । समर्था इत्यध्याहृतम् । सुता देव समस्ताः सुरसत्तम इत्यपि  
+पाठः क्वचित्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+को भवतीनां प्रभाव इत्यतः--कुशेत्यादि । यस्माद्राजर्षेः कुशनाभस्य सर्वा वयं सुताः, अतः त्वां देवमपि स्थानात्वायुपदात् च्यावयितुं समर्था एव । अपि च सर्वा वयं तु तपःअक्षतयोनित्वरूपकन्याधर्मं रक्षामः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1260,6 +1721,11 @@ Under the Southern reading _samastāḥ_, **Tilaka** supplies _samarthāḥ_ (ex
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+May, O foolish one, that time never come, when disregarding our truthful sire, we following our inclination, shall resort to self choice.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1308,6 +1774,34 @@ Under the Southern reading _samastāḥ_, **Tilaka** supplies _samarthāḥ_ (ex
 
 On v. 21c, **Tilaka** defends the Southern reading _avamanya svadharmeṇa_ (“May that day never come, O fool, when, despising our truth-speaking father, we choose a groom by our own willful impulse!”), rejecting _nāvamanyasva dharmeṇa_ (**Govindarāja**, Baroda CE) as a corruption (_apapāṭhaḥ_). Verse 22 crowns their reply with the maxim of _pitṛ-paratantratā_.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+माभूदिति । सः नः पिता ते कालः मृत्युः माभूत् । हे दुर्मेधः दुर्बुद्धे  
+पितरं नावमन्यस्व । धर्मेण पितृप्रदानरूपेण । वरं स्वयमुपास्महे  
+प्रतीक्षामहे, पिता स्वयं यस्मै दास्यति तं प्रतीक्षामह इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+माभूदित्यादि । सः पिता ते कालो मृत्युः माभूत् । तेन तं नावमन्यस्व, धर्मेण पितृप्रदानरूपेण वरं पतिमुपास्महे प्रतीक्षामहे । प्रभुः वायुः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मेति । हे दुर्मेधः दुष्टबुद्धिकारक यस्मिन्काले सत्यवादिनं  
+पितरमवमन्यानादृत्य स्वधर्मेण शोभनो अतिशयितो यो ऽधर्मः पितरि सति  
+स्वातन्त्र्याचरणं तेन वरं स्वयमुपास्महे स्वीकुर्मः । सकालो मा भूत्  
+नावमन्यस्वेति पाठे तु यं सत्यवादिनमत एव वरं सर्वश्रेष्ठं पितरं स्वधर्मेण  
+वयमुपास्महे सेवामहे । तं पितरं स्वयं त्वं नावमन्यस्व । यतः स पिता कालः  
+शापादिना त्वद्विघातको मा भूत् । एतेन नावमन्यस्वेति पाठो ऽपाठ इति  
+भट्टोक्तिश्चिन्त्या
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हे दुर्मेधः स कालःमृत्युस्ते मा भूत् । धर्मेण स्वयमिति । पित्रा स्वयंस्वेच्छया क्रियमाणेन कन्यादानरूपेण यो वर आयाति तं वरमुपास्महे । वर्तमानसामीप्ये लट्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1317,6 +1811,11 @@ On v. 21c, **Tilaka** defends the Southern reading _avamanya svadharmeṇa_ (“
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Our father verily is our lord an prime god. Of him even shall we become the wives to whom our father give us away.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1371,6 +1870,20 @@ On v. 21c, **Tilaka** defends the Southern reading _avamanya svadharmeṇa_ (“
 
 “‘For our father is our sovereign lord (_pitā hi prabhur asmākam_), and he is our supreme deity (_daivataṃ paramaṃ ca saḥ_); to whomsoever our father shall give us in marriage (_yasya no dāsyati pitā_), he alone shall be our husband (_sa no bhartā bhaviṣyati_)!’
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पिता नावमन्तव्य इत्यत्र हेतुं वदन्त्य आहुः पितेति । अस्माकं प्रभुः  
+नियन्ता परमं दैवतं देवता च सः प्रसिद्धः पितैव अतो नः पिता नो ऽस्मान्  
+यस्य यस्मै दास्यति स नो ऽस्माकं भर्ता भविष्यति
+
+हिशब्द एवार्थे यस्येति सम्बन्धसामान्ये षष्ठी
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अयमेवार्थः स्पष्टं व्याख्यायते--पिता हीत्यादि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1389,6 +1902,11 @@ Incensed by their refusal, the mighty Wind-god enters their bodies and bends all
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+At these words of theirs, that lord and adorable one, the Air, exceedingly enraged, then entered into their bodies, and brake all their limbs.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1442,6 +1960,14 @@ On hearing their sentence of rejection, Vayu, the Air-god whose impact
 
 In the Southern reading _hariḥ_, **Tilaka** and **Śiromaṇi** note that _Hari_ is a classical lexicon name for Vāyu (_harir vāyuḥ_), who entered the interior of the maidens’ bodies (_tac-charīrāntaḥ prāpya_) and bent their frames crooked without killing them (_babhañja_, **Govindarāja**).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तासामिति । तासां कन्यानां तत्स्वास्वीकारबोधकं वचनं श्रुत्वा परमकोपनो  
+भगवान् माहात्म्यविशिष्टः प्रभुः समर्थो हरिः सर्वव्यापको वायुः प्रविश्य  
+तच्छरीरान्तः प्राप्य सर्वगात्राणि बभञ्ज । ऽभगं श्रीकाममाहात्म्य ऽ इति  
+कोशः । क्वचिद्वायुरिति पाठः । तत्रान्ते हरिरिति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1451,6 +1977,11 @@ In the Southern reading _hariḥ_, **Tilaka** and **Śiromaṇi** note that _Har
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Their bodies being thus broken by Air, those damsels, exceedingly agitated and overwhelmed with shame, with tears in their eyes entered the residence of the king.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1513,6 +2044,27 @@ _________________
 
 Bowed down to the measure of a cubit (_aratnimātrākṛtayaḥ_), the hundred princesses return weeping to the palace. Why are they “overcome with shame” (_salajjāḥ_) when innocent? **Govindarāja** attributes their shame to bodily disfigurement (_śarīravairūpyāt_), while **Tilaka** observes that they feared bystanders might suspect their punishment stemmed from some unchaste transgression (_anyasyāsatītvaprasaṅgataḥ salajjāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ता इति । सलज्जाः शरीरवैरूप्यादिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ता इति । वायुना भग्ना अत एव सम्भ्रान्ताः उद्विग्नाः सलज्जाः लज्जासहिताः  
+साश्रुलोचनाः अश्रुयुक्तलोचनविशिष्टास्ताः कन्याः नृपतेर्गृहं विविशुः ।  
+भुवि प्रापतंश्च । विनापि चं समुच्चयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ताः कन्या वायुना भग्ना विविशुर्नृपतेर्गृहम् ।
+
+प्रापतन् भुवि संभ्रान्ताः सलञ्जाः साश्रुलोचनाः ॥ २४ ॥
+
+सलज्जा इति । अन्याय्यपतिप्रसङ्गतस्सलज्जाः ॥ १।३२।२३,२४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1522,6 +2074,13 @@ Bowed down to the measure of a cubit (_aratnimātrākṛtayaḥ_), the hundred p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And finding his supremely beautiful and favourite daughters with their limbs broken, and woebegone, the king bewildered, spoke.
+
+You daughters, what is this?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1561,6 +2120,24 @@ Bowed down to the measure of a cubit (_aratnimātrākṛtayaḥ_), the hundred p
 
 “And beholding those beloved and supremely beautiful daughters of his now bent crooked and wretched (_sa ca tā dayitā bhagnāḥ kanyāḥ paramaśobhanāḥ dṛṣṭvā dīnāḥ_), the king, deeply agitated, spoke these words (_tadā rājā sambhrānta idam abravīt_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने द्वात्रिंशः सर्गः ॥ ३२ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । तदा कन्याप्रवेशनसमये भग्नाः वायुकृतशरीरकुटिलतां प्राप्ताः अत एव  
+दीनाः परमशोभनाः अतिकान्तिमतीः दर्षिताः प्रियाः ताः कन्याः दृष्ट्वैव  
+सम्भ्रान्तः उद्विग्नचित्तः स राजा इदमब्रवीत् । चशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+संभ्रान्तःपर्याकुलचित्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1571,6 +2148,11 @@ Bowed down to the measure of a cubit (_aratnimātrākṛtayaḥ_), the hundred p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Who is it that thus disregards virtue? By whom have you all come by this crooked form? And why demonstrating your grief, do you not answer me?’ Having said this, the king heaved a deep sigh and became eager to hear all about it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1652,6 +2234,37 @@ _________________
 **32.26 (ko dharmam avamanyate & samādhiṃ saṃdadhe)**
 
 **Tilaka** and **Govindarāja** gloss _dharmam avamanyate_ as “commits violent outrage” (_balātkāraṃ karoti_). Seeing them gesturing in tears without speaking (_rodanādinā ceṣṭantyaḥ_), Kuśanābha sighs and enters _samādhi_—fixed attention to hear their explanation (_tadvacaḥśravaṇaikāgracitto ’bhūt_, **Tilaka**, **Govindarāja**), or meditative reflection (**Śiromaṇi**).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमिति । एवं विनिश्वस्य व्यथित्वा समाधिं सन्दधे, समाधिर्व्यथितस्य मनसः समाधानम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह किमिति । हे पुत्र्यः धर्मं को ऽवमन्यते तिरो ऽकरोत् ननु को  
+ऽपि नावमन्यते इत्यत आह कुब्जाः केन हेतुना यूयं कृताः चेष्टन्त्यः सर्वा  
+यूयं किं किमर्थं नाभिभाषथ इदं कथ्यताम् । को धर्ममवमन्यते इत्यनेन  
+केनचिदिमाः अवश्यमवमानिताः इति चेष्टादिना ज्ञातमिति ध्वनितम् । अवमन्यते  
+इत्यत्र वर्तमानसामीप्य इति भूते लट्
+
+एवमिति । राजा एवमनेन प्रकारेण पृष्ट्वा ततः तद्विकलताहेतोः विनिःश्वस्य  
+शोकसूचकोर्ध्वश्वासं प्राप्य समाधिं चित्तैकाग्र्यं सन्दधे विचारतः  
+कारयामासेत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+को धर्ममवमन्यत इति । बलात्कारं करोतीति यावत्
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे द्वात्रिंशः सर्गः
+
+--
+
+एवमिति । पृष्ट्वेति शेषः । समाधिमकरोदिति । किं वक्ष्यन्तीति तद्वचनश्रवणैकाग्रचित्तो ऽभूदित्यर्थः । इतर(२६ १२)मानः सर्गः
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे द्वात्रिंशः सर्गः
 </details>
 </details>
 

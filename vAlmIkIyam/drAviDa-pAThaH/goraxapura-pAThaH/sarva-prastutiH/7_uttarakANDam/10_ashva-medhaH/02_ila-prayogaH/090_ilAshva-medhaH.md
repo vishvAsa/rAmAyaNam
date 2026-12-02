@@ -82,6 +82,16 @@ When Rāma had thus recounted that wondrous birth of his (_tathoktavati rāme tu
 
 “Having dwelt a full year with the son of Soma (_ilā sā somaputrasya saṃvatsaram athoṣitā_), what did Ilā then do, O foremost of men (_akarot kiṃ nara-śreṣṭha_)? Be pleased to tell us the truth (_tattvaṃ śaṃsitum arhasi_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सोमपुत्रस्य । समीप इति शेषः । किमकरोत् संवत्सरानन्तरमिति शेषः । पुरूरवसः शशबिन्दोश्च तत्पुत्रतया पश्चाज्जातपुरूरवसो राज्यमभून्न वेति प्रश्नार्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किमिति । संवत्सरात्परमिति शेषः । इलस्य पुरूरवसोपि पुत्रस्य सत्त्वाच्छशबिन्दोः पूर्वपुत्रस्य च सत्त्वात्पुरूरवसो राज्यप्राप्तिरभून्न वेति प्रश्नाशयः ॥ २-५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -112,6 +122,11 @@ When Rāma had thus recounted that wondrous birth of his (_tathoktavati rāme tu
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing the sweet words of those two questioning brothers (_tayos tad vākya-mādhuryaṃ niśamya paripṛcchatoḥ_), Rāma resumed this narrative (_rāmaḥ punar uvācemām ... kathām_) concerning the son of the Prajāpati (_prajāpati-sute_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रजापतिसुते तद्विषयाम् ।
 </details>
 </details>
 
@@ -206,6 +221,11 @@ Hearing the sweet words of those two questioning brothers (_tayos tad vākya-mā
 
 “Having brought all these together (_etān sarvān samānīya_), that master of speech and seer of truth (_vākyajñas tattva-darśanaḥ_) addressed all those dear friends, steadfast in composure (_sarvān suhṛdo dhairyeṇa susamāhitān_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुहृदः स्वसखीभूतान् ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -244,6 +264,18 @@ Budha introduces Kardama’s son Ila and asks the sages to devise his deliveranc
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘This mighty-armed king is Ila, the son of Kardama (_ayaṃ rājā mahābāhuḥ kardamasya ilaḥ sutaḥ_); know him as he truly is (_jānītainaṃ yathā-bhūtam_), and let what is best be ordained for him here (_śreyo hy atra vidhīyatām_)!’
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुहृदः स्वमित्रभूतान् ।
+
+यथाभूतमिश्वराज्ञानुभवसिद्धं स्त्रीपुंसस्रूपप्रकारद्वयं प्राप्तमेनं जानीत ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथाभूतमिलस्य वृत्तान्तम् ॥ ७-११ ॥
 </details>
 </details>
 
@@ -409,6 +441,25 @@ _________________
 
 “‘I see no other remedy save the Bull-Bannered Lord (_nānyaṃ paśyāmi bhaiṣajyam antarā vṛṣabha-dhvajam_); no sacrifice is higher than the Aśvamedha (_nāśvamedhāt paro yajñaḥ_), and it is most dear to that Great-Souled One (_priyaś caiva mahātmanaḥ_); therefore let us all perform that hard-to-attain rite for the king’s sake (_tasmād yajāmahe sarve pārthivārthe durāsadam_)!’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वृषभध्वज एव स्वकृतशापनिवर्तनसमर्थ-
+
+न शक्ष्यामि । इह स्थातुमिति शेषः । यदेवमतो मां प्रति किंचिदप्यशुभमिह वासनियोगलक्षणानिष्टं वक्तुं नार्हसीति शेषः ।  
+१८ ॥ अद्भुतमागभ्याद्भुतकर्मसिद्धिजनकं परमं वचः सान्त्वपूर्वं तव किंचित्कालवासेन सुखं भविष्यतीत्येवंवादपूर्वं ते इह वासो रोचतामित्युवाच ।  
+२० ॥ यदुक्तं ब्रह्मवादिना तस्य तद्वचनं श्रुत्वेति संबन्धः ।  
+२२ ॥ नवमे मासीति । न चैवं मध्ये पुरुषत्वावस्थायां गर्भदर्शनेन पूर्वावस्थास्मरणाभावरूपपार्वतीवरान्यथाभावापत्तिः । तद्वरबलादेव विद्यमानस्यापि गर्भस्यानेनाज्ञानमिति कल्पनेनादोषात् । एतददुपपत्तयैव बुधस्य समागममारभ्य नवमे मासि सद्य एव गर्भग्रहणप्रसवाविति तीर्थः ।  
+२३ ॥ जातमात्रं तत्क्षण एव पितृसमानाकारं पितृहस्ते उपनयनादिकृत्यार्थं न्यवेदयत्स्थापितवती ।  
+२४ ॥ संवत्सरान्तरं संवत्सरान्तरप्राप्त्यपेक्षितावशिष्टमासत्रयपर्यन्तम् ।  
+२५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्ड एकोननवतितमः सर्गः ।  
+८९ ॥ तस्य पुरूरवसो जन्म ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वृषध्वज एव स्वकृतशापनिवर्तकः । तत्प्रीतिश्चाश्वमेधेन सर्वदेवताप्रीतिकरेणैवेति भावः । नाश्वमेधात्पर इति । राज्ञां ब्रह्महत्यान्तसर्वपापनिवारक इति शेषः । प्रियश्चैव महात्मन इति । यद्यपि प्रजापतिदेवताकः प्रजापतिप्रीतिकरोश्वमेधः तथापि सर्वदेवताप्रीतिकरत्वादस्य रुद्रप्रीतिकरत्वमपि सिद्धं । वस्तुतस्तु यज्ञो वै विष्णुः इति श्रुतिवचनाद्यज्ञपुरुषाराधनमश्वमेधः । विष्ण्वाराधनमित्युपक्रमे लक्ष्मणोक्त्या विष्ण्वाराधनमेवाश्वमेधः । तदाराधनत्वेनैव हरस्यापि प्रियत्वं । प्रकृतब्रह्महत्यावारकत्वेन तस्य प्रशंसार्थं पुनरपि रामेण तद्विषयार्थवाद उक्तः । एतेन यत्केनचिदुक्तं लक्ष्मणेन विष्ण्वाराधनयज्ञे प्रस्तुते पुनः रामेण रुद्राराधनत्वप्रदर्शनं विष्ण्वपेक्षया रुद्राधिक्यस्य प्रतिपादनार्थमिति, तद्दूरोत्सारितं । ब्रह्महत्यावारकप्रदर्शनार्थत्वाद्रामोक्तस्य ॥ १२-१३ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -480,6 +531,11 @@ Approving Kardama’s proposal, the sages enlist Saṃvarta’s royal disciple M
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And the royal disciple of Saṃvarta, conqueror of hostile cities (_saṃvartasya tu rājarṣeḥ śiṣyaḥ pura-purañjayaḥ_), famed by the name of Marutta (_marutta iti vikhyātaḥ_), furnished all requisites for that sacrifice (_taṃ yajñaṃ samupāharat_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समुपाहरत् संभारजातमुपहृतवान् ॥ १४-२० ॥
 </details>
 </details>
 
@@ -715,6 +771,13 @@ _________________
 
 “Then the king, relinquishing Bāhli (_rājā tu bāhlim utsṛjya_), founded in the Middle Country (_madhyadeśe ... niveśayām āsa_) the peerless, fame-bringing city of Pratiṣṭhāna (_puraṃ pratiṣṭhānaṃ yaśaskaram_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बाह्लिमुत्सृज्येति । ज्येष्ठपुत्रशशबिन्द्वधिष्ठितमिति शेषः ॥ २१ ॥
+
+बाह्लिमिति । अध्युवासेति शेषः ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -779,6 +842,13 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “In due time that King Ila attained the unsurpassed world of Brahmā (_sa kāle prāptavāṃl lokam ilo brāhmam anuttamam_), and King Purūravas, son of Ilā (_ailaḥ purūravā rājā_), inherited Pratiṣṭhāna (_pratiṣṭhānam avāptavān_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+काले शरीरावसानकाले । ब्राह्मं ब्रह्मसंबन्धिनम् ॥ २३ ॥
+
+यच्चान्यदिति । उक्तब्रह्मलोकादित्यर्थः ॥ २४ ॥
 </details>
 </details>
 

@@ -42,6 +42,15 @@ Marveling all night at Viśvāmitra’s sacred narrative of Gaṅgā’s descent
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+High and more high their wonder rose 
+As the strange story reached its close,
+
+And thus, with Lakshman, Ráma, best 
+Of Raghu's sons, the saint addressed:
+</details>
+
 <details><summary>मूलम्</summary>
 
 विश्वामित्रवचः श्रुत्वा राघवः सहलक्ष्मणः ।  
@@ -87,6 +96,25 @@ Hearing the words of Viśvāmitra, Rāghava together with Lakṣmaṇa (_rāghav
 
 **Govindarāja (_Bhūṣaṇa_)** opens Sarga 45 with a structural overview: having demonstrated in the preceding ten sargas (35–44) the subordinate status of the other gods through the birth of Skanda and the descent of Gaṅgā, Viśvāmitra will now demonstrate in three sargas (45–47) the subordinate status of Mahendra himself (_tribhiḥ sargaiḥ mahendrasyāvaratvam upapādyate_). **Tilaka** supplies ‘at the close of night’ at v. 1 (_abravīt_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं दशभिः सर्गैर्गङ्गागाङ्गेयसम्भ्ाववर्णनव्याजेन  
+धातुमोक्षणगङ्गापूतत्वनिमित्तकं देवतान्तरावरत्वं दर्शितम् । अथ त्रिभिः  
+सर्गैः महेन्द्रस्यावरत्वमुपपाद्यते--विश्वामित्रेत्यादि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विश्वामित्रवचनश्रवणानन्तरकालिकं वृत्तमाह विश्वामित्रेति । अथ  
+विश्वामित्रोक्त्यनन्तरं सहलक्ष्मणो राघवो रामः विश्वामित्रवचः श्रुत्वा  
+परमं विस्मयं गत्वा विश्वामित्रमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ महेन्द्रचरितपुण्यकथा च प्रसङ्गात्सर्गत्रयेण--विश्वामित्रवच इत्यादि । विश्वामित्रमब्रवीत् । रात्रिकाले इति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -96,6 +124,20 @@ Hearing the words of Viśvāmitra, Rāghava together with Lakṣmaṇa (_rāghav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Brāhmaṇa, wonderful is the story that you have recited to us, viz; that of Gaṅgā’s sacred dissension and the replenishing of the Ocean.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Most wondrous is the tale which thou 
+Hast told of heavenly Gangá, how
+
+From realms above descending she 
+Flowed through the land and filled the sea.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -134,6 +176,18 @@ is sacrosanct and even highly amazing. [1-45-2]
 
 “Utterly marvellous, O Brāhmaṇa, is this supreme narrative recounted by you (_atyadbhutam idaṃ brahman kathitaṃ paramaṃ tvayā_)—the sacred descent of Gaṅgā and the filling of the ocean as well (_gaṅgāvataraṇaṃ puṇyaṃ sāgarasyāpi pūraṇam_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विश्वामित्रेत्यादि । पूरणं गङ्गयेति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह अतीति । हे ब्रह्मन् अत्यद्भुतं परमं मनोहरं पुण्यं  
+पवित्रत्वहेतुभूतमिदं गङ्गावतरणं सागरस्य पूरणं गङ्गया पूर्तिरपि त्वया  
+कथितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -143,6 +197,17 @@ is sacrosanct and even highly amazing. [1-45-2]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O afflicter of foes, as we had been reflecting upon all this at length, the night has passed away as if it were as moment.
+</details>
+
+<details><summary>Griffith</summary>
+
+In thinking o'er what thou hast said 
+The night has like a moment fled,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -192,6 +257,15 @@ while we were thinking about the episode you have narrated in its entirety. [1-4
 
 Both **Govindarāja** and **Śiromaṇi** note that in their manuscripts v. 3 (_kṣaṇabhūteva..._) stands immediately after v. 6ab (_gatā bhagavatī rātriḥ_), matching Baroda CE 1.44.5, whereas **Tilaka** comments on it as v. 3 and explains v. 4 as the poet’s own reiteration to emphasize Rāma’s reverent absorption (_uktasyaivārthasyādarātiśayabodhanāya punar upādānam_).
 </details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+क्षणभूतैव नौ रात्रिः संवृत्तेयं महातपः
+
+इमां चिन्तयतस्सर्वां निखिलेन कथां तव ॥ ३ ॥
+
+तव कथामिति । वोपदेशश्रुतार्थमित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -201,6 +275,11 @@ Both **Govindarāja** and **Śiromaṇi** note that in their manuscripts v. 3 (_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the live-long night has passed away as I in company with Sumitrā’s son, was pondering over Viśvāmitra’s auspicious speech.’
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -247,6 +326,20 @@ insofar as Rama's speech is concerned. Other versions have a continuity of narra
 
 That entire night passed away for Rāma along with Sumitrā’s son (_tasya sā śarvarī sarvā mama saumitriṇā saha jagāma_), as he reflected upon the auspicious discourse of Viśvāmitra (_cintayānasya viśvāmitrakathāṃ śubhām_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सन्तुष्टमिति । अत एव हे ब्रह्मन् मे मनः सन्तुष्टं इत्युक्त्वा विरराम ।  
+हकारः हेत्वर्थः । तस्येति सह सौमित्रिणा सह ते निद्रादिवेगं क्षमते इति  
+सहः स एव सौमित्रिरिति कर्मधारयः तेन सह शुभां विश्वामित्रकथां चिन्तयानस्य  
+तस्य रामस्य सर्वा सा शर्वरी रात्रिर्जगाम एतेन गङ्गाचरितस्य  
+सहृदयहृदयापहारकत्वं व्यक्तम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तस्य रामस्य चिन्तयानस्य जगामेति । तच्चिन्तोपेततया अतीतेत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -256,6 +349,29 @@ That entire night passed away for Rāma along with Sumitrā’s son (_tasya sā 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then in the morning which happened to be bright, that subduer of his foes, Raghu’s descendant, addressed the ascetic Viśvāmitra, who had finished his devotion.
+</details>
+
+<details><summary>Griffith</summary>
+
+Whose hours in musing have been spent 
+Upon thy words most excellent:
+
+So much, O holy Sage, thy lore 
+Has charmed us with this tale of yore.'
+
+Day dawned. The morning rites were done 
+And the victorious Raghu's son
+
+Addressed the sage in words like these, 
+Rich in his long austerities:
+
+'The night is past: the morn is clear; 
+Told is the tale so good to hear:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -303,6 +419,18 @@ Then, when the clear dawn broke (_tataḥ prabhāte vimale_), the tamer of foes,
 
 Why does Rāma call the night _bhagavatī_ (‘revered, blessed’)? Both **Tilaka** and **Govindarāja** explain that the night itself became worthy of worship because it was spent listening to the sanctifying story of Gaṅgā (_gaṅgākathāśravaṇāt pūjyā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । विमले प्रभाते सम्यक्प्रभात इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः विश्वामित्रोक्तिचिन्तनानन्तरं कृताह्निकं कृतमाह्निकं  
+सन्ध्योपासनादि येन तं महामुनिं विश्वामित्रमरिन्दमो राघवः विमले प्रभाते  
+ऽत्यन्तप्रभातसमये वाक्यमुवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -312,6 +440,17 @@ Why does Rāma call the night _bhagavatī_ (‘revered, blessed’)? Both **Tila
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The auspicious night is past, and we shall (again) listen to your wonderful narrations. Let us now cross over this sacred stream, foremost of rivers, wending in three ways.
+</details>
+
+<details><summary>Griffith</summary>
+
+Now o'er that river let us go, 
+Three-pathed, the best of all that flow.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -357,6 +496,46 @@ same prominent and merited River Ganga, the tri-path-cruiser. [1-45-6]
 
 “The blessed night has departed, and that supreme account worthy of being heard has been heard (_gatā bhagavatī rātriḥ śrotavyaṃ paramaṃ śrutam_). Let us now cross the foremost of rivers, the holy stream _Tripathagā_ (_tarāma saritāṃ śreṣṭhāṃ puṇyāṃ tripathagāṃ nadīm_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वत्कृतनामादिविश्रुतत्वमेव दर्शयति-गङ्गेत्यादि । त्रिपथगेति नाम्नोऽन्वर्थत्वं दर्शयति-त्रीनित्यादि । अनेन कथं गङ्गा त्रिपथगेत्यस्यो-  
+भगवती गङ्गा कथाश्रवणात्पूज्या ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गतेति । भगवती रात्रिः गङ्गावतरणानुचिन्तनादिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वाक्यमेवाह गतेति । यतः श्रोतव्यं श्रवणार्हं परममत्युत्कृष्टमावाभ्यां  
+श्रुतमतः गता व्यतीता रात्रिः भगवती अत्यैश्वर्यप्रापिका अभवदिति शेषः ।  
+अतो हे महातपः पुण्यामिमां तव कथां त्वदुक्तगङ्गागाथां निखिलेन निःशेषतः  
+चिन्तयतोः नौ आवयोः इयं रात्रिः क्षणभूता इव संवृत्ता जाता अतः सरिता  
+श्रेष्ठां पुण्यां पवित्रत्वहेतुभूतां त्रिपथगां नदीं गङ्गां तराम ।  
+श्लोकद्वयमेकान्वयि ॥ १।४५।५,६ ॥
+
+तरणस्यावश्यकत्वं बोधयन्नाह नौरिति । सुखास्तीर्णा सुखमास्तीर्णमास्तरणं  
+यस्यां सा पुण्यकर्मणामृषीणामेषां नौः भगवन्तं त्वामिह प्राप्तं ज्ञात्वैव  
+त्वरितमागता एतेन द्रुतं तरणीयमिति
+
+ध्वनितम् । हिशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+उवाच राघवो वाक्यं कृताह्निकमरिन्दमः ।
+
+गता भगवती रात्रिः श्रोतव्यं परमं श्रुतम् ॥ ६ ॥
+
+तराम सरितां श्रेष्ठां पुण्यां त्रिपथगां नदीम् ।
+
+नौरेषा हि सुखास्तीर्णा ऋषीणां पुण्यकर्मणाम् ॥ ७ ॥
+
+राघववचनप्रकारः--गतेत्यादि । तरामःतरणं कुर्मः । शुभमास्तीर्णंआस्तरणं यस्यास्सा तथा । ऋषीणां नौस्त्वरितमागतेति योजना
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -374,6 +553,17 @@ Crossing the sacred Gaṅgā in the comfortable ferry-boat sent by the sages of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And learning that you have arrived at this place, the pious ascetics have speedily come hither, and have also brought this barque with a spacious carpet.
+</details>
+
+<details><summary>Griffith</summary>
+
+This boat stands ready on the shore 
+To bear the holy hermits o'er,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -423,6 +613,30 @@ it." Thus Rama spoke to Vishvamitra. [1-45-7]
 
 **Śiromaṇi** explains _sukhāstīrṇā_ as a boat comfortably furnished with cushions and seating (_sukham āstīrṇam āstaraṇaṃ yasyāṃ sā_), sent by the sages of the northern bank as soon as they heard of Viśvāmitra’s arrival. On _kārayām āsa_ (v. 8), **Tilaka** takes the causative literally, supplying ‘by means of the boatmen’ (_nāvikair iti śeṣaḥ_), whereas **Govindarāja** and **Śiromaṇi** read _sarṣisaṃghaḥ sarāghavaḥ_ and take the causative in a non-causative sense (_svārthe ṇic_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यतो येन मार्गेण ।  
+३३ ॥ अद्भुतकर्मणः । वक्ष्यमाणगङ्गोपसंहाराभिप्रायमेतत् ।  
+३४ ॥ तस्यावलेपनं तस्या अवलेपनम् । गर्वमित्यर्थः ।  
+३५ ॥ अपिबत् । अगस्त्यः समुद्रजलमिव योगशक्त्येति भावः । परमाद्भुतं तदभवत् । लोकस्येति शेषः ।  
+३६ ॥ पूजयन्ति । स्तोत्रादिनेति शेषः । ऽअनुनयन्तिऽ इति पाठे शैलराजदुहितुः कथमन्यदुहितृत्वमिति विमतिवारणाय गङ्गानुनयः ।  
+३७ ॥ तुष्टो गङ्गायाः स्वदुहितृत्वप्रापणात् । तस्माद्यतः पीतां पुनरसृजत्तस्मादित्यर्थः ।  
+३८ ॥ सागरं सगरसुतखातं संप्राप्ता । तत्पूरणायेति शेषः । क्षारत्वं तु तस्यागस्त्येन पानोत्तरमित्यन्यत्र स्फुटम् ।  
+३९ ॥ तस्य कर्मणः सिद्ध्यर्थं भगीरथस्य स्ववंशोद्धारककर्मणः । यत्नतः प्रागुक्तयत्नैः ।  
+४० ॥ भस्मसात्कृतान्कपिलकोपाग्निना भस्मभावं प्राप्तान् । प्लावयत्सेचयति स्म । अतएव पूतपाप्मानः ।  
+४१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे त्रिचत्वारिंशः सर्गः ।  
+४३ ॥ उक्तमेव विस्तरेणाह-स गत्वेति । भस्मसात्कृताः कात्स्न्यैन भस्मकृताः । भूमेस्तलं पातालम् ।  
+२ ॥ तारिताः प्रेतत्वात् । देववत्स्वर्गं प्राप्ताश्च । अनेन प्रेतत्वविमुक्तिस्वर्गप्राप्ती । भस्मनोऽपि गङ्गास्पर्शस्य फलं किमुतास्थिपुद्गलादेरित्युक्तम् ।  
+३ ॥ यावत्सागरस्य जलं स्थास्यति तावद्दिवि स्थास्यन्तीत्यर्थः । तन्निमित्तमपि तया गङ्गया तत्खातस्य सागरस्य पूरणमिति भावः ।  
+कुरुष्वेति । गङ्गाजलसेकतो जातप्रायश्चित्तत्वात्स लिलदानयोग्यतासंपत्तेः । प्रतिज्ञां गङ्गासलिलप्रदानेन सागरांस्तारये इत्येवंरूपां गरुत्मदुपदिष्टाम् । अपवर्जय । समाप्तां कुर्वित्यर्थः ।  
+सुखास्तीर्णा सुखं शुभमास्तीर्णं यस्यां सा । त्वरितमागता । सर्वैस्तव सेवार्थमित्याशयः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तरामेति । भगवन्तमिह प्राप्तं ज्ञात्वा ये प्राप्ताः तेषामृषीणां शेषभूता इयं नौस्त्वरितमागता तराम, अनयेति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -432,6 +646,11 @@ it." Thus Rama spoke to Vishvamitra. [1-45-7]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing those words of the high-souled Rāghava, Kauśika crossed over the crowds of ascetics; and on reaching the north bank, he paid homage to the saints.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -471,6 +690,29 @@ the Raghava-s. [1-45-8]
 
 Hearing those words of the high-souled Rāghava (_tasya tad vacanaṃ śrutvā rāghavasya mahātmanaḥ_), Kauśika caused the crossing to be made along with the company of sages (_saṃtāraṃ kārayām āsa sarṣisaṃghasya kauśikaḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्येति । सन्तारं कारयामास, नाविकैरिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । महात्मनः तस्य राघवस्य तत्तरणबोधक वचनं श्रुत्वा सर्षिसङ्घः  
+ऋषिसङ्घसहितः सराघवः राघवसहितः विश्वामित्रः सन्तारं गङ्गासन्तरणं कारयामास  
+चकार । स्वार्थे णिच् प्रयोजकाविवक्षा वा
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कारयामासेति । स्वार्थे णिः । अकरोदिति यावत् । । ८ ॥
+
+(कोशिक इति शेषः)
+
+सम्पूज्यर्षिगणमिति । नावानायकमिति शेषः ॥ ९ ॥
+
+(१ सर्षिसङ्घस्य कौशिकःङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -480,6 +722,32 @@ Hearing those words of the high-souled Rāghava (_tasya tad vacanaṃ śrutvā r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And when they had landed on the banks of the Gaṅgā, they beheld a city named Viśālā.
+</details>
+
+<details><summary>Griffith</summary>
+
+Who of thy coming warned, in haste, 
+The barge upon the bank have placed.'
+
+And Kas'ik's son approved his speech, 
+And moving to the sandy beach,
+
+Placed in the boat the hermit band, 
+And reached the river's further strand.
+
+On the north bank their feet they set, 
+And greeted all the (illegible) they met.
+
+On Gangá's shore they lighted down, 
+And saw Vis'ada's lovely town.
+
+Thither, the princes by his side, 
+The best of holy hermits hied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -533,6 +801,29 @@ Reaching the northern bank and paying honour to the assembly of sages there (_ut
 
 Upon reaching the northern bank (_uttaraṃ tīram_), they honour and bid farewell to the sages who had brought the ferry-boat (_nautāraṇārtham āgataṃ saṃpūjya pūjāpūrvakaṃ visṛjya_, **Govindarāja**), rest briefly on the bank, and behold the celestial city of Viśālā before walking swiftly toward it.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गङ्गां नेतुं भूलोकं प्रापयितुं प्रार्थयता प्रतिज्ञा नापवर्जिता न फलपर्यवसायिनी कृता ।  
+संपूज्यर्षिगणम् । तत्तीरस्थमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । विशालां प्रतीति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उत्तरमिति । सम्पूज्यर्षिगणमिति । यैर्नौर्नीता तेषां गणं सम्पूज्य निविष्टाः स्थिताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उत्तरमिति । ततः गङ्गासन्तरणानन्तरमुत्तरमग्रिमं कूलमासाद्य प्राप्य ऋषिगणं  
+तत्रत्यऋषिसमूहं सम्पूज्य गङ्गाकूले निविष्टाः कञ्चित्कालं स्थितास्ते  
+विश्वामित्ररामलक्ष्मणाः विशालां पुरीं ददृशुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -542,6 +833,17 @@ Upon reaching the northern bank (_uttaraṃ tīram_), they honour and bid farewe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And thereupon speedily that that foremost of ascetics in company with Rāghava, went towards Viśālā, beautiful and elegant like to the celestial regions.
+</details>
+
+<details><summary>Griffith</summary>
+
+It was a town exceeding fair 
+That might with heaven itself compare.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -580,6 +882,18 @@ the charming and admirable city Vishaala, which in comparison is like heaven. [1
 
 Then the foremost of sages, accompanied by the two Rāghavas (_tato munivaras tūrṇaṃ jagāma saharāghavaḥ_), swiftly proceeded to the lovely and celestial city of Viśālā, which resembled heaven itself (_viśālāṃ nagarīṃ ramyāṃ divyāṃ svargopamāṃ tadā_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । तदा पुरीदर्शनानन्तरकाले सहराघवः राघवसहितः मुनिवरो विश्वामित्रः  
+दिव्यां प्राकृतविलक्षणां रम्यां रमणीयां स्वर्गोपमां स्वर्गसदृशीं विशालां  
+नगरीं तूर्णं शीघ्रं ततो गङ्गाकूलात् जगाम
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+दृष्ट्वा विशालां जगामेति योजना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -589,6 +903,22 @@ Then the foremost of sages, accompanied by the two Rāghavas (_tato munivaras t�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then the highly wise Rāma, with folded hands, asked that mighty ascetic Viśvāmitra concerning the excellent city of Viśālā.
+
+O mighty ascetic, what royal line reside in yonder large city?
+</details>
+
+<details><summary>Griffith</summary>
+
+Then, suppliant palm to palm applied, 
+Famed Ráma asked his holy guide:
+
+'O best of hermits, say what race 
+Of monarchs rules this lovely place.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -636,6 +966,20 @@ Thereupon Rāma of profound wisdom, joining his palms in reverence (_papraccha p
 
 Both **Govindarāja** and **Śiromaṇi** observe that Rāma asks two distinct questions: first in v. 11 concerning the ancient origin and greatness of the city itself (_viśālām_), and second in v. 12 concerning the royal lineage currently reigning there (_viśālāyāṃ vartamāno rājavaṃśaḥ katara iti dvitīyaḥ praśnaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथ गमनानन्तरं महाप्राज्ञं महामुनिं विश्वामित्रं  
+प्राञ्जलिर्भूत्वा रामः उत्तमां विशालां पुरीं पप्रच्छ किमस्या महत्त्वमिति  
+प्रश्नं कृतवानित्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विशालां पप्रच्छेति । विशालाविषयं प्रश्नं कृतवानित्यर्थः
+
+विशालां पप्रच्छेति । विशालाविषयं प्रश्नं कृतवानित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -645,6 +989,17 @@ Both **Govindarāja** and **Śiromaṇi** observe that Rāma asks two distinct q
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+I desire to hear this, good betide you; and great is my curiosity.
+</details>
+
+<details><summary>Griffith</summary>
+
+Dear master, let my prayer prevail, 
+For much I long to hear the tale.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -684,6 +1039,23 @@ about it." Thus Rama spoke to Vishvamitra. [1- 45-12]
 
 “Which royal lineage is this that rules in Viśālā, O great sage (_katamo rājavaṃśo ’yaṃ viśālāyāṃ mahāmune_)? I wish to hear of it—may all be well with you—for great indeed is my curiosity (_paraṃ kautūhalaṃ hi me_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विशालायां वर्तमानो राजवंशः कतर इति द्वितीयः प्रश्नः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कतर इति । विशालायां यो ऽधिकत्वेन वर्तते अयं राजवंशः कतर इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+द्वितीयं प्रश्नमाह कतर इति । हे महामुने विशालायामयं प्रसिद्धः कतरः कः  
+राजवंशो ऽस्तीति श्रोतुमिच्छामि मे परं कौतूहलमस्ति ते भद्रं एतेन  
+प्रश्नद्वयोत्तरं वदेति ध्वनितम् । हिशब्द इत्यर्थः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -701,6 +1073,17 @@ To explain the sacred history of Viśālā, Viśvāmitra recounts how in the K�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing those words of Rāma, that foremost of ascetics began to relate the history of Viśālā, saying,
+</details>
+
+<details><summary>Griffith</summary>
+
+Moved by his words, the saintly man 
+Vis'álá's ancient tale began:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -752,6 +1135,35 @@ Hearing those words of Rāma, the bull among sages (_tasya tad vacanaṃ śrutv�
 
 **Tilaka** explains _viśālāyāḥ purātanam_ as the ancient history of the region prior to the founding of the city, while **Govindarāja** and **Śiromaṇi** (reading _viśālasya purātanam_) explain that Viśvāmitra answers Rāma’s two questions in order: first the prehistory of the land where Indra performed penance after slaying Diti’s embryo (Sargas 45–46), and then the founding of Viśālā by King Viśāla (Sarga 47). Thus the _Śakrakathā_ (Indra’s story) is the indispensable prelude to Viśālā’s history (_indrakathā viśālākathopayoginīti sūcitam_, **Śiromaṇi**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गङ्गां नेतुं प्रार्थयता सा गङ्गा नेतुं न शकितेत्यर्थः । यत्तु गङ्गामानेतुं न शकिता न विचारिता । प्रतिज्ञेति शेषः । चिन्ताविषयमपि न प्रापितेत्यर्थ इति, तत्प्रार्थयतेति पदस्वरसविरोधाच्चिन्त्यम् ।  
+विशालां परिपप्रच्छ । विशालान्विषये प्रश्नं कृतवानित्यर्थः ।
+
+समतिक्रान्ता निस्तीर्णा । परमसंमतं परममुत्कृष्टं च तत्संमतम् । सर्वलोकसंमतमित्यर्थः ।  
+विशालायाम् । संप्रति वर्तत इति शेषः ।
+
+धर्मस्यायतनं धर्मप्राप्यस्थानम् । महद्ब्रह्मलोकरूपम् ।  
+ऽविशालायाः पुरातनम्ऽ इति पाठः । पुरातनं तत्पुरीनिर्मितेः प्राक्तनं वृत्तान्तम् । ऽविशालस्यऽ इति पाठे तन्नगरीनिर्माता राजा विशालो नाम । यद्वा विशालस्य । विशालालगर्यधिष्ठानदेशस्येत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्येति । विशालस्य पुरातनमिति विशालो नाम तन्नगरस्य निर्माता राजा तस्य पुरातनं प्राक्तनं वृत्तमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तस्य रामस्य तद्वचनं श्रुत्वा मुनिपुङ्गवो विश्वामित्रः विशालस्य  
+विशालाभिधनगरस्य तत् प्रसिद्धं पुरातनं पूर्वप्रश्नमाख्यातुमुत्तरत्वेन  
+कथयितुं समारेभे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं प्रश्ने सम्प्रत्ययं वर्तत इत्युत्तरशेषतया विशालाया महादेवतासिद्धिश्रेत्रत्वेन महाक्षेत्रत्वं, पश्चात्काले विशालपुरीनिर्मितिश्चोच्यतेआख्यातुमित्यादिना । विशालस्येति । विशालापुर्यधिष्ठानदेशस्येत्यर्थः । तस्य पुरातनमिति । विशालापुरीनिर्मितेः प्राक्तनं वृत्तान्तमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -761,6 +1173,20 @@ Hearing those words of Rāma, the bull among sages (_tasya tad vacanaṃ śrutv�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you listen, O Rāma to what I had heard from Śakra relating this history; and, O descendant of Raghu, do you listen to all that befell in this city.
+</details>
+
+<details><summary>Griffith</summary>
+
+'List, Rama, list, with closest heed 
+The tale of Indra's wondrous deed,
+
+And mark me as I truly tell 
+What here in ancient days befell.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -803,6 +1229,25 @@ of what has happened in this country. [1-45-14]
 
 “Hearken, O Rāma, to the narrative of Śakra (Indra) as I recount what I myself heard (_śrūyatāṃ rāma śakrasya kathāṃ kathayataḥ śrutām_); hear in its true essence what transpired in this region, O Rāghava (_asmin deśe hi yad vṛttaṃ śṛṇu tattvena rāghava_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथास्या ब्रह्मलोकप्रापकत्वं तदाह - प्लावयस्वेति । आत्मानं स्वदेहम् । सदोचिते सिंहकर्कटमध्येऽपि स्नानादिव्यवहारोचिते । भूप्रवहनदीनामेव तत्काले भौमत्वमूलरजःसंबन्धात्स्नानाद्यनर्हत्वम् । पुण्यफल इति मत्वर्थीयाजन्तो बहुव्रीहिर्वा । अनेन स्नानमात्रेण गङ्गा ब्रह्मलोकप्राप्तिकरीति सूचितम् ।  
+शक्रस्य कथां विशालवैभवप्रतिपादिकां कथां कथयतः सकाशान्मया श्रुताम् । अस्मिन्देशे विशालानगर्यधिष्ठानदेशे यद्वृत्तं पुरातनं तद्विषयां तत्त्वेन शृण्विति योजना ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्समारम्भमेवाह श्रूयतामिति । हे राघव हे राम शक्रस्य इन्द्रस्य शुभां  
+कथां कथयतः प्रसङ्गसङ्गत्या वदतो मत्तः श्रूयतामेतेनेन्द्रकथा  
+विशालाकथोपयोगिनीति सूचितम् अत एवास्मिन् देशे यद्वृत्तं तदपि तत्त्वेन  
+श्रृणु अहं कथयामीत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शक्रस्य कथां विशालावैभवप्रतिपादनशेषतया कथयतो मत्तः सकाशात् कथा श्रूयतां । अस्मिन् देशेविशालपुर्यधिष्ठानदेशे । यद्वृत्तमिति । पुरातनं भूतत्वेन श्रृण्विति योजना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -812,6 +1257,28 @@ of what has happened in this country. [1-45-14]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Formerly in the Krita age, O Rāma, Diti’s highly powerful sons, as well as those of Aditi, possessed of prowess, and virtuous and pious, high-souled ones both.
+</details>
+
+<details><summary>Griffith</summary>
+
+Ere Krita's famous Age had fled. Strong were the sons of Diti bred;
+
+And Aditi's brave children too 
+Were very mighty, good, and true.
+
+The rival brothers fierce and bold 
+Were sons of Kas'yap lofty-souled.
+
+Of sister mothers born, they vied, 
+Brood against brood, in jealous pride.
+
+Once, as they say, band met with band, 
+And, joined in awful council, planned
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -866,6 +1333,24 @@ gave birth to the progeny of sura-s, later generally called as
 
 **Tilaka** notes that the epithet _sudhārmikāḥ_ (‘eminently righteous’) applies specifically to the sons of Aditi (_aditiputraviśeṣaṇam_), foreshadowing why Viṣṇu will ultimately favour them. Seeking freedom from death (_amarāḥ_), old age (_vijarāḥ_), and disease (_nirāmayāḥ_), both cousin-clans deliberate together.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सागराणां जातप्रायश्चित्तत्वसंदेहापनुत्तये गङ्गाजलसंबन्धस्य सर्वपापप्रायश्चित्तत्वबोधनाय च पुनस्तेषां सलिलं कार्यमित्याह - पितामहानामित्यादि । स्वं लोकं ब्रह्मलोकम् । गम्यताम् । कृतोदकक्रियेण स्वपुरमिवि शेषः । अयं नियोगो राजधर्मपरिपालनाय ।  
+सुधार्मिका इत्यादिदितिपुत्रविशेषणम् । आसन्निति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रतिज्ञातमाह पूर्वमिति । हे राम कृतयुगे पूर्वं महाबलाः दितेः पुत्रा  
+आसन्निति शेषः । ततः महाभागाः वीर्यवन्तः सुधार्मिकाः अदितेः पुत्रा आसन् ।  
+तुशब्दो ऽनन्तरार्थकः पुत्रा इत्युभयान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अदितिपुत्राणामभ्यधिकं विशेषणंसुधार्मिका इति । आसन्निति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -875,6 +1360,20 @@ gave birth to the progeny of sura-s, later generally called as
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O foremost of men, fell to reflecting, ‘How can we become exempt from decrepitude and disease, and immortal.’
+</details>
+
+<details><summary>Griffith</summary>
+
+To live, unharmed by age and time, 
+Immortal in their youthful prime.
+
+Then this was, after due debate, 
+The counsel of the wise and great,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -923,6 +1422,31 @@ without ageing, illness, and likewise without death.' [1-45-16]
 
 “Then, O tiger among men, this thought arose in the minds of those high-souled beings (_tatas teṣāṃ naravyāghra buddhir āsīn mahātmanām_): ‘How may we become deathless, ageless, and free from all disease (_amarā vijarāś caiva kathaṃ syāmo nirāmayāḥ_)?’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथा आगतमिति च्छेदः । देवलोकं ब्रह्मलोकम् ।  
+अमरा मरणरहिताः । विजरा जरारहिताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । म्रियन्त इति मराः । पचाद्यच् । अमराः मरणरहिताः, अजराः  
+जरारहिताः, तेषां देवासुराणाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः उत्पत्त्यनन्तरं हे नरव्याघ्र महात्मनां तेषां  
+देवासुराणाममराः मरणरहिताः विजराः जरारहिताश्च निरामयाः रोगरहिताश्च वयं  
+कथं स्याम इति बुद्धिः चिन्ता आसीत् । एवश्चार्थकः । इतीत्यध्याहृतम् ।  
+ऽस्यामोऽ इति पाठो यदि प्रामाणिकस्तर्हि उरित्यर्थकः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+म्रियन्त इति मराः पचाद्यच् । अमराःमरणधर्मरहिता इति यावत् । जराकालवशावर्ज्यप्राप्तदुःखं, आमयाःशक्याशक्यप्रतिक्रिया व्याधयः । एतावदेव सांसारिकदुःखम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -932,6 +1456,17 @@ without ageing, illness, and likewise without death.' [1-45-16]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And as they reflected, it struck them, ‘By churning the ocean of milk, we must obtain ambrosia.’
+</details>
+
+<details><summary>Griffith</summary>
+
+To churn with might the milky sea 
+The life-bestowing drink to free.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -978,6 +1513,39 @@ them up, 'we indeed can get elixir of life by churning the Milky Ocean.' [1-45-1
 
 All three commentators gloss _rasam_ as the elixir of immortality (_amṛtarūpaṃ rasāyanam_, **Tilaka**), _yoktram_ as the churning-rope (_mathanarajjum_), and _manthānam_ as the churning-rod (_mathanadaṇḍam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथाक्रमं ज्येष्ठक्रमेण । यथान्यायं स्मृत्युक्तक्रमेण । उत्तममुत्तमलोकप्रापकम् ।  
+२३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे चतुश्चत्वारिंशः सर्गः ।  
+४४ ॥ अब्रवीत् । रात्र्यन्त इति शेषः ।  
+१ ॥ पूरणम् । गङ्गयेति शेषः ।  
+२ ॥ इमां तव कथां त्वदुक्तां कथां चिन्तयतो मम रामस्य रात्रिः क्षणभूतेव संवृत्तातीता । एवमाश्चर्यभूता त्वदुक्ता गङ्गाकथेति भावः ।  
+३ ॥ विश्वामित्रेति संबोधनम् । उक्तस्यैवार्थस्यादरातिशयबोधनाय पुनरुपादानम् ।  
+रसममृतरूपं रसायनम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेषामिति । रसम् अमृतम् । तत्र क्षीरोदे
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तेषामिति । रमम् अमृतम् प्राप्स्याम इत्यत्र इतिश्ब्दो द्रष्टव्यः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेषामिति । हे राम चिन्तयतां विपश्चितां पण्डितानां तेषां देवासुराणां  
+क्षीरोदमथनं कृत्वा रसममरत्वादिहेतुभूतममृतं प्राप्स्याम प्राप्स्यामः इति  
+बुद्धिः निश्चयस्तत्र तस्मिन्समये आसीत् । वैशब्द इत्यर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तत्र वैक्षीरोदे प्रसिद्धं रसंसारममृतरूपरसायनमित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -987,6 +1555,23 @@ All three commentators gloss _rasam_ as the elixir of immortality (_amṛtarūpa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then deciding upon churning (the ocean), those ones of immeasurable. energy making Vasuki the cord, and the Mandara (hill), the stick, began to chum the deep.
+</details>
+
+<details><summary>Griffith</summary>
+
+This planned, they seized the Serpent King, 
+Vásuki, for their churning-string,
+
+And Mandar's mountain for their pole, 
+And churned with all their heart and soul.
+
+As thus, a thousand seasons through, 
+This way and that the snake they drew,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1026,6 +1611,22 @@ energy is unlimited have started churning the Milky Ocean thoroughly. [1-45-18]
 
 “Having resolved upon the churning, those beings of immeasurable energy made the serpent Vāsuki their churning-rope (_yoktraṃ kṛtvā ca vāsukim_) and Mount Mandara their churning-staff, and began to churn (_manthānaṃ mandaraṃ kṛtvā mamanthur amitaujasaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । योक्त्रं मथनरज्जुं । मन्थानं मथनदण्डम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । योक्त्रम् मथनरज्जुम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः प्रयत्नविस्तारकर्तारः अमितौजसः देवासुराः मथनं निश्चित्य  
+वासुकिं योक्रं मथनरज्जुं कृत्वा मन्दरं मन्थानं च कृत्वा ममन्थुः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1043,6 +1644,17 @@ After a thousand years of churning, Vāsuki’s fangs bite the rocks of Mandara 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+After a thousand years had gone by, the hoods (of the serpent) serving as the churning cord, began to vomit virulent venom and to bite at the crags, with their fangs.
+</details>
+
+<details><summary>Griffith</summary>
+
+Biting the rocks, each tortured head, 
+A very deadly venom shed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1098,6 +1710,66 @@ the holocaustic poison called *haalaahala*. [1-45-19]
 
 At the close of this sarga, **Rāma Varmā (_Tilaka_)** records a crucial philological note: many authorities regard the thirteen stanzas from _atha varṣasahasreṇa_ (v. 19) to _āyurvedamayaḥ pumān_ (v. 31) as an interpolation (_trayodaśa ślokāḥ prakṣiptā iti bahavaḥ_), arguing that just as Vālmīki omits Rāhu’s decapitation, he originally omitted the Hālāhala and Kūrma episodes; nevertheless both **Tilaka** and **Śiromaṇi** comment on every verse. In v. 19, **Tilaka** notes that the rock-fragments bitten by Vāsuki’s fangs themselves turned into the blazing Hālāhala poison (_daṣṭaśilākhaṇḍā eva mahāviṣarūpaṃ bhūtvotpapāta_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथ मन्थनप्रारम्भानन्तरं वर्षसहस्रेण अतिविषं वमन्त एव  
+योक्रसर्पशिरांसि दशनैर्दंष्ट्राभिस्तत्र विद्यमानाः शिला ददंशुः । वमन्त  
+इति पुंस्त्वमार्षम् । चशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+योक्त्रंमथनरज्जुः । ऽवशाखे मन्थमन्थानौऽ ॥ १८ ॥
+
+(१ एतदनन्तरं--
+
+अथ वर्षसहस्रेण योक्त्रसर्पशिरांसि च । वमन्त्यतिविषं तत्र ददंशुः दशनैश्शिलाः ॥
+
+उत्पपाताग्निसङ्काशं हालाहलमहाविषम् । तेन दग्धं जगत्सर्वं सदेवासुरमानुषम् ॥
+
+अथ देवा महादेवं शङ्कर शरणार्थिनः । जग्मु पशुपतिं रुद्रं त्राहि त्राहिति तुष्टुवुः ॥
+
+एवमुक्तस्ततो देवैर्देवदेवेश्वरः प्रभुः । प्रादुरासीत्ततोत्रैव शङ्खचक्रधरो हरिः ॥
+
+उवाचैनं स्मितं कृत्वा रुद्रं शूलभूतं हरिः । दैवतैर्मथ्यमाने तु यत्पूर्वं समुपस्थितम् ॥
+
+तत्त्वदीयं सुरश्रेष्ठ सुराणामग्रजोसि यत् । अग्रपूजामिमां मत्वा गृहाणेदं विषं प्रभो ॥
+
+इत्युक्त्वा च सुरश्रेष्ठस्तत्रैवान्तरधीयत । देवतानां भयं दृष्ट्वा श्रुत्वा वाक्यं तु शाङ्गिणः ॥
+
+हालाहलविषं घोरं स जग्राहामृतोपमम् । देवान्निमृज्य देवेशो जगाम भगवान् हरः ॥
+
+ततो देवाः सगन्धर्वारतुष्टुवुर्मधुसूदनम् । त्वं गतिः सर्वभूतानां विशेषेण दिवौकसाम् ॥
+
+पालयास्मान् महाबाहो गिरिमुद्धर्तुमर्हसि । इति श्रुत्वा हृवीकेशः कामठं रूपमास्थितः ॥
+
+पर्वंतं पृष्ठतः कृत्वा शिश्ये तत्रोधर्धौ हरिः । पर्वताग्रं तु लोकात्मा हस्तेनाक्रम्य केशवः ॥
+
+देवानां मध्यतः स्थित्वा ममन्थ पुरुषोत्तमः । उदतिष्ठत्स धर्मात्मा आयुर्वेदमयः पुमान् ॥
+
+इत्यधिकम्ङ एतच्श्लोकस्थाने कुत्रचिदेवं पाठःङ। अथ दीर्घेण कालेन कालाग्निसदृशं विषम् । उदतिष्ठन्नरश्रेष्ठ हालहलमिति श्रुतम् ॥
+
+सुरासुराश्च वित्रस्ताः दग्धास्तेन विषाग्निना । शरण्यं जग्मुर्भगवन्तं महेश्वरम् ॥
+
+कृत्वा ऽल्पपिण्डं पाणिस्थं तद्विषं भगवान् हरः । सर्वलोकहितार्थाय भगवान् परमेश्वरः ॥
+
+कण्ठस्थमकरोत् प्राश्य लीलया लोकपूजित । प्रणम्य विज्वरा जग्मुः देवदेवं वृषध्वजम् । ।
+
+मन्दरं पूर्ववत् कृत्वा ममन्थुरमितौजसः । ततः पर्वतमूलं तु पातालं तु प्रवेशितम् ॥
+
+सुरासुराश्च निश्चेष्टाः बभूवुः क्लेशविक्लवाः । देवदुःखनिवृत्त्यर्थं आगतः पुरुषोत्तमः ॥
+
+भयं त्यजत भद्रं वः उद्धरिष्याम्यहं गिरिम् । इत्युक्त्वा कूर्मरूपेण विशेश क्षीरवारिधौ ॥
+
+मन्दरं पृष्ठतः कृत्वा ववृधे कूर्मरूपधृत् । सुरासुरैरनाक्रान्तमुद्गतो ऽथ नरोत्तम ॥
+
+नगाग्रं पीडयामास वामहस्तेन माधवः । ममन्थ देवतानां च मध्ये नारायणो हरिः ॥
+
+अथ वर्षसहस्रेण ज्येष्ठा नाम वराङ्गना । उत्पपात वरारोहा सागरेरेव कल्पिता ॥
+
+अभवत् पारिजाताख्यः वृक्षः इन्द्राय कल्पितः ॥ )
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1107,6 +1779,17 @@ At the close of this sarga, **Rāma Varmā (_Tilaka_)** records a crucial philol
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And thereat there came out powerful poison like to fire; and in consequence the entire universe with celestials, and Asuras, and men, began to bum.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thence, bursting like a mighty flame, 
+A pestilential poison came,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1145,6 +1828,23 @@ therefrom, by which whole universe of gods, non-gods and humans is burnt down. [
 
 “Thereupon leaped forth the great poison Hālāhala, blazing like fire (_utpapātāgnisaṃkāśaṃ hālāhalamahāviṣam_), by which the entire universe—together with its gods, asuras, and mortals—was scorched (_tena dagdhaṃ jagat sarvaṃ sadevāsuramānuṣam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपसंहरति - एष इति । स्वस्ति भद्रयोः । तत्प्रीत्यादरसूचनार्थं ग्रहणम् ।  
+उत्पपातेति । तत इत्यादिः । शिलादशनादित्यर्थः । दष्टशिलाखण्डा एव महाविश्वरूपं भूत्वोत्पपात ।
+
+आख्यानश्रवणफलमाह - धन्यमित्यादि ॥ २१
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विषप्रभावं वर्णयन्नाह उत्पपातेति ।  
+अग्निसङ्काशमग्न्यनुयोगिकसादृश्यप्रतियोगि हालाहलमहाविषं  
+हालाहलजातिकविषोत्तममुत्पपात समुद्रादूर्ध्वमगच्छत् तेन हालाहलमहाविषेण  
+सदेवासुरमानुषं देवासुरमानुषसहितं सर्वं जगत् दग्धं दग्धुमारेभे ।  
+आदिकर्मणि निष्ठा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1154,6 +1854,25 @@ therefrom, by which whole universe of gods, non-gods and humans is burnt down. [
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And thereupon, intending to seek refuge, they appeared before that mighty god, Śaṅkara, or Paśupati, or Rudra, hymning him.
+
+‘Save us, Save us.’
+</details>
+
+<details><summary>Griffith</summary>
+
+Consuming, as it onward ran, 
+The home of God, and fiend, and man.
+
+Then all the suppliant Gods in fear 
+To S'ankar, mighty lord, drew near.
+
+To Rudra, King of Herds, dismayed, 
+'Save us, O save us, Lord!' they prayed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1201,6 +1920,28 @@ and they prayed to him saying 'save, save us.' [1-45-21]
 
 **Śiromaṇi** takes _dagdham_ in v. 20 as an inceptive past participle (_dagdhum ārebhe_—‘began to burn’, Pāṇini 3.4.71), prompting the gods’ mental flight to Śaṅkara (_jagmuḥ manaseti śeṣaḥ_), whereupon both Śiva (_prabhuḥ_) and Viṣṇu holding conch and discus manifest on the spot.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्तरं संवृत्तम् ।  
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये बालकाण्डे चतुश्चत्वारिंशः सर्गः ।  
+प्रभुर्महादेवः । ततो महादेवप्रादुर्भावानन्तरम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथ देवा महादेवमिति सार्द्धश्लोकमेकं वाक्यम् । प्रादुरासीदित्यर्धमेकं वाक्यम् ॥ अथ वर्षेति । अप्सराः । अजन्तत्वामार्षम् । उत्पेतुरिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथ विषकर्तृकदाहप्रारम्भानन्तरं शरणार्थिनः रक्षणप्रयोजनवन्तः  
+देवाः शङ्करं
+
+कल्याणकर्तारं पशुपतिं नन्दीश्वररक्षाशीलं रुद्रं सर्वरुद्रनियन्तारं  
+महादेवं जग्मुः मनसेति शेषः त्राहि त्राहीति कृत्वा तुष्टुवुश्च । विनापि  
+चं समुच्चयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1210,6 +1951,17 @@ and they prayed to him saying 'save, save us.' [1-45-21]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+When that master, the lord of the celestials, was being thus addressed by the deities, there appeared before them Hari bearing the conch and the discus.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then Vishnu, bearing shell, and mace, 
+And discus, showed his radiant face,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1249,6 +2001,13 @@ handling his disc and conch-shell Vishnu has also revealed himself at that place
 
 “When he was thus implored by the gods, the Sovereign Lord of the gods of gods appeared (_evam uktas tato devair devadeveśvaraḥ prabhuḥ_); and right there at that very moment appeared Hari, bearing the conch and discus (_prādur āsīt tato ’traiva śaṅkhacakradharo hariḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । ततः त्राहि त्राहीति वचनश्रवणानन्तरमेवमनेन प्रकारेण देवैरुक्तः  
+देवदेवेश्वरः प्रभुः शिवः प्रादुरासीत् । ततः शिवप्रादुर्भावानन्तरं  
+शङ्खचक्रधरो हरिः अत्रैव प्रादुरासीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1260,6 +2019,39 @@ handling his disc and conch-shell Vishnu has also revealed himself at that place
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Smiling Hari said to the trident-bearing Rudra, ‘O chief of the celestials, since you are the foremost of the gods, this that has come out of the ocean churned by the celestials, in your. Remaining here, O lord, do you receive the first offering in the form of this poison.’
+
+Having said this, that best of celestials vanished there.
+</details>
+
+<details><summary>Griffith</summary>
+
+And thus addressed in smiling glee 
+The Trident wielding deity:
+
+What treasure first the Gods upturn 
+From troubled Ocean, as they churn,
+
+Should--for thou art the eldest--be 
+Conferred, O best of Gods, on thee. [^gr1_1_45_p3_n1] [^gr1_1_45_p3_n2] [^gr1_1_45_p3_n3] [^gr1_1_45_p3_n4]
+
+[^gr1_1_45_p3_n1]: The first or Golden Age.
+
+[^gr1_1_45_p3_n2]: Diti and Aditi were wives of Kas'yap, and mothers respectively of Titans and Gods.
+
+[^gr1_1_45_p3_n3]: One of the seven seas surrounding as many worlds in concentric rings.
+
+[^gr1_1_45_p3_n4]: S'ankar and Rudra are names of S'iva.
+
+Then come, and for thy birthright's sake, 
+This venom as thy firstfruits take.'
+
+He spoke, and vanished from their sight. 
+When Siva saw their wild affright,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1328,6 +2120,34 @@ to your godhood'. [1-45-23, 24]
 
 **Tilaka** notes the subtle irony in Viṣṇu’s smile (_chalena viṣadānāt smitam_): addressing Rudra as foremost of the gods (_surāṇām agrataḥ_), Hari honors him with the deadly venom as the ‘first-offering’ (_agrapūjā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्मितं कृत्वा । छलेन विषदानात्स्मितम् ।
+
+यद्यतो भवान्सुराणामग्रतः । तेषां मध्ये श्रेष्ठ इत्यर्थः ।
+
+सुरश्रेष्ठो विष्णुः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उवाचेति । हरिर्विष्णुः स्मितं कृत्वा शूलभृतमेनं रुद्रमुवाच । तद्वचनमेवाह  
+दैवतैर्मथ्यमाने समुद्रे यत्पूर्वं समुपस्थितं निःसृतं तत् त्वदीयमेव तत्र  
+हेतुः हे सुरश्रेष्ठ यद्यस्मात् त्वं सुराणामग्रतः अग्र्यः श्रेष्ठः अग्रत  
+इत्यत्र प्रथमान्तात्तसिः अतः हे विभो सकलसामर्थ्यविशिष्ट इहैव स्थित्वा  
+इदं विषं गृहाण । श्लोकद्वयमेकान्वयि । तु हि शब्दौ एवार्थौ ॥ १।४५।२३,२४  
+॥
+
+इतीति । सुरश्रेष्ठो विष्णुः इति अनेन प्रकारेण उक्त्वा तत्रैव अन्तरधीयत ।  
+देवेशः भगवान् सकलसामर्थ्यविशिष्टः हरः देवतानां भयं दृष्ट्वा शार्ङ्गिणः  
+विष्णोः वाक्यं च श्रुत्वा घोरं हालाहलविषममृतोपमं यथा स्यात्तथा सञ्जग्राह  
+कण्ठे दधार देवान्विसृज्वय जगाम च । श्लोकद्वयमेकान्वयि तुशब्दश्चार्थे ॥  
+१।४५।२५,२६ ॥
+
+तत इति । हे रघुनन्दन ततः रुद्रगमनानन्तरं सर्वे देवासुराः ममन्थुः । अथ  
+अनन्तरं मन्थानः पर्वतोत्तमो मन्दरः पातालं प्रविवेश । बहुत्वमार्षम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1347,6 +2167,20 @@ Beholding the terror of the gods and hearing Viṣṇu’s words, Lord Hara swal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Witnessing the dismay of the celestials, and hearing also the words of Śārṅgiṇa, Śiva took in that dreadful poison as if it were nectar; and then leaving the deities, the worshipful Hara wen away.
+</details>
+
+<details><summary>Griffith</summary>
+
+And heard his speech by whom is borne 
+The mighty bow of bending horn,
+
+The poisoned flood at once he quaffed 
+As 'twere the Amrit's heavenly draught.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1422,6 +2256,11 @@ the Milky Ocean. [1-45-26b, 27a]
 
 Both **Tilaka** and **Śiromaṇi** identify _suraśreṣṭhaḥ_ in v. 25a as Viṣṇu (_śārṅgiṇaḥ_). Moved by the gods’ terror and Hari’s words, Lord Hara swallows the dreadful venom so that it becomes harmless as nectar in his throat (_amṛtopamaṃ yathā syāt tathā saṃjagrāha kaṇṭhe dadhāra_, **Śiromaṇi**). Why does Śiva then leave the churning (_devān visṛjya jagāma_)? **Tilaka** explains that although he had been assisting the gods, the burning fever of the venom caused him to withdraw to the cool waters of Amṛtakuṇḍa (_viṣapānānantaraṃ tatpīḍayā tāṃs tyaktvā jagāma amṛtakuṇḍam iti śeṣaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अमृतोपमं यथा भवति तथा संजग्राहेत्यन्वयः । पूर्वं देवेषु मन्थनसहायतया स्थितोऽपि विषपानानन्तरं तत्पीडया तांस्त्यक्त्वा जगाम । अमृतकुण्डमिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1431,6 +2270,20 @@ Both **Tilaka** and **Śiromaṇi** identify _suraśreṣṭhaḥ_ in v. 25a as 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And then, O descendant of Raghu, as the celestials resumed the churning, that foremost of hills serving as the cord, entered the subterranean regions.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then from the Gods departing went 
+S'iva, the Lord pre-eminent.
+
+The host of Gods and Asurs still 
+Kept churning with one heart and will.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1483,6 +2336,11 @@ to Madhusuudana, the other name of Vishnu. [1-45-27b, 28a]
 
 As the gods and asuras churn again without support beneath the mountain, Mount Mandara plunges into the subterranean abyss (_pātālaṃ praviveśa_), prompting the celestials to invoke Madhusūdana as the sole refuge of the heaven-dwellers.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्थानः पर्वतोत्तमो मन्दरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1493,6 +2351,25 @@ As the gods and asuras churn again without support beneath the mountain, Mount M
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon the gods and the Gandharvas felt to extolling the slayer of Madhu, saying, ‘You are the way of all beings, of the celestials in especial, do you, O mighty-armed one, protect us, and recover the mountain.’
+</details>
+
+<details><summary>Griffith</summary>
+
+But Mandar's mountain, whirling round. Pierced to the depths below the ground.
+
+Then Gods and bards in terror flew 
+To him who mighty Madhu slew.
+
+'Help of all beings! more than all, 
+The Gods on thee for aid may call.
+
+Ward off, O mighty-armed! our fate, 
+And bear up Mandar's threatening weight.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1532,6 +2409,17 @@ mountain.' So prayed gods to Vishnu. [1-45-28b, 29a]
 
 “Then the gods together with the Gandharvas praised Madhusūdana (_tato devāḥ sagandharvās tuṣṭuvur madhusūdanam_): ‘You are the refuge of all beings, and especially of the dwellers in heaven (_tvaṃ gatiḥ sarvabhūtānāṃ viśeṣeṇa divaukasām_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः पर्वतस्य पातालगमनानन्तरं सगन्धर्वा देवाः मधुसूदनं तुष्टुवुः  
+। स्तुतिमेवाह सर्वभूतानां दिवौकसां च विशेषेण गतिस्त्वमेव विनापि चं  
+समुच्चयः । सर्वं वाक्यं सावधारणं भवतीति न्यायेन एवकारलाभः
+
+पालयेति । हे महाबाहो अस्माँस्त्वं पालय । पालनमेवाह गिरिमुद्धर्तुं  
+त्वमर्हसि । हृषीकेशः विष्णुः इति देववचः श्रुत्वा कामठं कमठरूपसदृशं  
+रूपमास्थितः प्रकटितवान्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1541,6 +2429,20 @@ mountain.' So prayed gods to Vishnu. [1-45-28b, 29a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having heard this, Hṛṣīkeśa, or Hari, assuming the form of a tortoise, stood in the sea, supporting the hill on his back.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then Vishnu, as their need was sore, 
+The semblance of a tortoise wore,
+
+And in the bed of Ocean lay 
+The mountain on his back to stay.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1593,6 +2495,13 @@ he lay recumbent at the bottom of Milky Ocean as a base to the stirrer. [1-45-29
 
 Assuming the form of a cosmic Tortoise (_kāmaṭhaṃ kācchapam_, **Tilaka**), Hari lies beneath the ocean bearing Mandara on His shell while simultaneously stabilizing the mountain’s peak with His upper hand (_parvatāgraṃ hastenākramya_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कामठं काच्छपम् ।
+
+शिश्ये स्थितवान् । जलेशय इत्यादौ स्थित्यर्थस्य शेतेर्दर्शनात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1602,6 +2511,25 @@ Assuming the form of a cosmic Tortoise (_kāmaṭhaṃ kācchapam_, **Tilaka**),
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+That Soul of all, Keśava, best of male beings, taking hold of the top of the hill by his hand, began to chum the deep, stationed in the midst of the celestials.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then he, the soul pervading all, 
+Whose locks in radiant tresses fall,
+
+One mighty arm extended still, 
+And grasped the summit of the hill.
+
+So ranged among the Immortals, he 
+Joined in the churning of the sea. [^gr1_1_45_p4_n1]
+
+[^gr1_1_45_p4_n1]: S'árigin, literally carrying a bow of horn, is a constantly recurring name of Vishnu. The Indians also, therefore, knew the art of making bows out of the hons of antelopes or wild goats, which Homer ascribes to the Trojans of the heroic age.' SCHLEGEL.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1641,6 +2569,19 @@ ocean by holding the stirring mountain upright. [1-45-30b, 31a]
 
 “Placing the mountain upon His back, Hari lay there in the ocean (_parvataṃ pṛṣṭhataḥ kṛtvā śiṣye tatrodadhau hariḥ_); and the Soul of the universe, Keśava, pressing down the summit of the mountain with His hand (_parvatāgraṃ tu lokātmā hastenākramya keśavaḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ममन्थ पुरुषोत्तमः । अनेन शक्तिवैचित्र्यं प्रकटीकृतम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कमठरूपप्रकटनप्रयोजनं वदन्नाह पर्वतमिति । हरिः कमठरूपधारी विष्णुः तत्र  
+मथ्यमाने उदधौ पर्वतं पृष्ठतः पृष्ठे कृत्वा शिश्ये । अनन्तरं लोकात्मा  
+केशवः पुरुषोत्तमः पर्वताग्रं हस्तेनाक्रम्य देवानां मध्यतः स्थित्वा ममन्थ  
+। सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1659,6 +2600,20 @@ With Puruṣottama Himself churning in the midst of the gods, after a thousand y
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+After a thousand years, had rolled on, arose a male being impregnated with the Āyurveda, of exceedingly righteous soul, called Dhanvantari, bearing in his hands a stick, and a Kamaṇḍalu And there arose also, from the cream of the churning waters, those magnificent dames the shining Apsaras.
+</details>
+
+<details><summary>Griffith</summary>
+
+A thousand years had reached their close, 
+When calmly from the ocean rose
+
+The gentle sage with staff and can, 
+Lord of the art of healing man.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1717,6 +2672,28 @@ from the Milky Ocean. [1-45-31b, 32]
 
 **Tilaka** highlights the marvel in vv. 30–31: Viṣṇu simultaneously lies beneath the ocean as the Tortoise, presses down the mountain’s peak from above, and stands among the gods pulling the churning-rope—manifesting His inconceivable omnipotence (_anena śaktir acintyā prakaṭīkṛtam_). First to rise from the churned depths is Dhanvantari, the personification of Āyurveda, holding staff and water-pot (_sadaṇḍaḥ sakamaṇḍaluḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धन्वन्तरिरुदतिष्ठदित्यन्वयः । अप्सरा इत्यार्षम् । उदतिष्ठन्नित्यनुकर्षः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथानन्तरं वर्षसहस्रेण आयुर्वेदमयः धर्मात्मा सदण्डः दण्डसहितः  
+सकमण्डलुः कमण्डलुसहितः स धन्वन्तरिर्नाम पुमानृ उदतिष्ठत् । पूर्वमिति  
+पूर्वं धन्वन्तरिः अनन्तरं सुवर्चसः अप्सरा अप्सरसश्च उदतिष्ठन् ।  
+अर्धमेकान्वयि चो ऽनन्तरार्थकः ॥ १।४५।३१,३२ ॥
+
+अप्सरश्शब्दार्थं विवृण्वन्नाह अप्स्विति । अप्सु तस्मात्प्रसिद्धात्  
+निर्मथनादेव जातात् रसाद्वरस्त्रियः उत्पेतुः तस्माद्धेतोः हे मनुजश्रेठ  
+अप्सरसो ऽप्सरस्सञ्ज्ञा अभवन् ता इति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+धन्वन्तरिरिति । उत्पपातेति योजना । अप्सरा इत्याकारान्तात् बहुवचनम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1726,6 +2703,26 @@ from the Milky Ocean. [1-45-31b, 32]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O foremost of men, as they had emerged from water, they are called Apsaras.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then as the waters foamed and boiled. As churning still the Immortals toiled,
+
+Of winning face and lovely frame, 
+Forth sixty million fair ones came.
+
+Born of the foam and water, these 
+Were aptly named Apsarases. [^gr1_1_45_p5_n1] [^gr1_1_45_p5_n2]
+
+[^gr1_1_45_p5_n1]: Dhanvantari, the physician of the Gods.
+
+[^gr1_1_45_p5_n2]: The poet plays upon the word and fancifully derives it from apsu, the locative case plural of ap, water, and rasa, taste.... The word is probably derived from ap, water, and sri, to go, and seems to signify inhabitants of the water, nymphs of the stream; or, as Goldstücker thinks (Dict. s.v.) these divinities were originally personifications of the vapours which are attracted by the sun and form into mist or clouds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1776,6 +2773,30 @@ Apsara-s. [1-45-33]
 
 All three commentators explain the nirukti of _apsaras_: here _apsu_ denotes the milk of the Milk Ocean as a modification of water (**Tilaka**, **Govindarāja**), and because these fair women sprang from the essence (_rasāt_) of its churning, they are named _Apsarases_ (formed by _pṛṣodarādi_ sandhi). Sixty crores are principal nymphs (_pradhānabhūtānām_), attended by unnumbered handmaidens.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अप्सु क्षीररूपासु । तस्मात् । क्षीरोदसारभूतादित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अप्स्विति । अप्सरःशब्दं निर्वक्तिअत्राप्शब्देन तद्विकारभूतं  
+क्षीरमुपलक्ष्यते । अप्सु यन्निर्मथनं तस्माद्यो रसस्तस्माद्रसाद्यत  
+उत्पेतुस्तस्मादप्सरसो ऽभवन् । पृषोदरादित्वात्साधुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अप्सराः । अजन्तत्वामार्षम् ।
+
+अप्स्विति । निर्मथनादप्सु यो रसः तस्माद्रसाद्यत उत्पेतुस्तस्मादप्सरसो ऽभवन्नित्यन्वयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अप्सु निर्मिथनादिति । अव्विकारक्षीरनिर्मथनादित्यर्थः । अलुक् छान्दसः । तस्मादिति । मथ्यमानात् क्षीरोदलवणादपां सरसो रसादुत्पन्नत्वादेवेत्यर्थः । पृषोदरादित्वात्साधुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1785,6 +2806,16 @@ All three commentators explain the nirukti of _apsaras_: here _apsu_ denotes the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+There sprang sixty koṭis of shining Apsaras And, O Kākutstha, the female attendants of those are numberless.
+</details>
+
+<details><summary>Griffith</summary>
+
+Each had her maids.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1828,6 +2859,24 @@ emerged along with them are innumerable. [1-45-34]
 
 “Sixty crores were born of those radiant Apsarases (_ṣaṣṭiḥ koṭyo ’bhavaṃs tāsām apsarāṇāṃ suvarcasām_); and countless, O Kākutstha, were the damsels who became their handmaidens (_asaṃkhyeyās tu kākutstha yās tāsāṃ paricārikāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+षष्टिः कोट्यः षष्टिकोटिसंख्याः प्रधाना अप्सरसामभवन् । अपरिमितपरिचारिकोपेताः षष्टिकोट्यप्सरसो जाता इत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अप्सरसां सङ्ख्यां कुर्वन्नाह षष्टिरिति । सुवर्चसां तासामप्सराणामप्सरसां  
+षष्टिः कोट्यः अभवन् यास्तासां परिचारिकास्तास्तु हे काकुत्स्थ असङ्ख्येयाः  
+अभवन् । षष्टिः कोट्यः इत्यनयोः सङ्ख्येयत्वे अप्सरसामित्यत्र षष्ठी राहोः  
+शिर इत्यादाविव बोध्या
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तासामिति । षष्ठिकोटिसङ्ख्यानां प्रधानाप्सरसामित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1837,6 +2886,11 @@ emerged along with them are innumerable. [1-45-34]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And neither the deities nor the Dānavas would accept them, and in consequence of this non-acceptance, they are known as women belonging to all.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1897,6 +2951,34 @@ Pt. Satya Vrat - Ramayana - A Linguistic Study.
 
 Because the Apsarases did not seek exclusive marriage with any single husband (_viśiṣya patyanicchayaiva sthitvāt_, **Tilaka**; _ko vā mama patir iti mārgaṇākaraṇāt_, **Govindarāja**), neither the gods nor the Dānavas wedded them exclusively, leaving them _sādhāraṇāḥ_ (courtesans common to all).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वारुणी सुराधिदेवता । परिग्रहं केनचिदसाधारण्येनाङ्गीकारम् ।
+
+निरामया रोगरहिताः ।  
+३४ ॥ ता उक्ताप्सरसो न प्रतिगृह्णन्ति ममैवेमा नान्यस्येति नाङ्गीकुर्वन्ति । सर्वे देवा दानवाश्चेत्यर्थः । तासां विशिष्यपत्न्यनिच्छयैव संमुग्धाकारतया स्थितवत्तासां विशिष्यप्रतिग्रहाभावः । अतएव तासां साधारण्यम् ।  
+आदितिसुताङ्गी-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न ताः स्मेति । न ताः स्म प्रतिगृह्णन्ति न साधारण्येन प्रतिगृह्णन्ति  
+स्मेत्यर्थः । कुतः अप्रतिग्रहणात्, को वा मम पतिरिति मार्गणाकरणादित्यर्थः  
+। तेनासाधारण्येन परिग्रहाकरणेन
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । ते तत्र वर्तमानाः सर्वे देवदानवास्ताः परिचारिकासहिताः अप्सरसः न  
+प्रतिगृह्णन्ति स्म तेन देवासुरसमूहेन तासामप्रतिग्रहणादेव ताः साङ्गाः  
+अप्सरसः साधारणाः स्मृताः । ता इत्युभयान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+न ताः प्रतिगृह्णन्ति स्मेति । अपरिमितपरिचारकोपेतषष्टिकोट्यप्सरस इति यावत् । ममैवमा नान्यस्येत्यसाधारण्येन न प्रतिगृह्णन्ति स्म, देवा दानवाश्चेत्यर्थः । किं विरक्ताः ? उत ताः दुर्भगाः ? यतो ऽप्रतिग्रहःउच्यते--तासां देवदानवमध्ये विशिष्य वारुणीवत् किञ्चित्पतिमार्गणाभावेन य आयाति स आयातु न इति सम्मुग्धाकारतया स्थितत्वादेव विशिष्य तासां प्रतिग्रहाभावः । तदेवोक्तम्--अप्रतिग्रहणादित्यादि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1914,6 +2996,17 @@ When Varuṇa’s daughter Vāruṇī (Surā) rises seeking espousal, Diti’s s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And then, O Raghu’s descendant, arose the eminently pious daughter of Vāruṇa, Vāruṇī who fell to looking for acceptance.
+</details>
+
+<details><summary>Griffith</summary>
+
+The tongue would fail-- 
+So vast the throng--to count the tale,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1961,6 +3054,24 @@ who incidentally is the presiding deity of hard liquors and also called as *sura
 
 Unlike the Apsarases who sought no exclusive spouse (v. 35), Varuṇa’s daughter Vāruṇī—the presiding deity of wine (_surādhidevatā_)—rises actively seeking acceptance (_mārgamāṇā parigraham_). Why does Vālmīki call her _aninditām_ (‘blameless’) when scripture forbids wine? **Tilaka** and **Govindarāja** explain that the Vedic prohibition against liquor applies only to mortals and flour-distilled spirits (_piṣṭādivikṛtir eva surā nindyā_, **Govindarāja**; whereas deities fall outside that prohibition, **Tilaka**), not to the celestial goddess.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वरुणस्येति । वारुणी सुराधिदेवता । परिग्रहं केनचित्स्वीकारम्
+
+असुरा इति । तेन सुराया अपरिग्रहेणासुराः । अर्श आदित्वादच्प्रत्ययः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वरुणस्येति । हे रघुनन्दन महाभागा परिग्रहं स्वस्वीकर्तारं मार्गमाणा  
+वारुणी सुराभिमानिनी देवता वरुणस्य कन्या ततः समुद्रादुत्पपात निस्सार
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वरुणस्येति । क्षीरार्णवाधिष्ठातृदेवताया इत्यर्थः । परिग्रहमिति । केनचित् पत्या असाधारण्येन परिग्रहमित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1970,6 +3081,17 @@ Unlike the Apsarases who sought no exclusive spouse (v. 35), Varuṇa’s daught
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And Diti's sons, O Rāma, did not accept the daughter of Vāruṇa and Aditi’s sons, O hero accepted that one of blameless limbs.
+</details>
+
+<details><summary>Griffith</summary>
+
+But when no God or Titan wooed 
+A wife from all that multitude,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2012,6 +3134,19 @@ espoused that impeccable Vaaruni. [1-45-37]
 
 “The sons of Diti, O Rāma, did not accept that daughter of Varuṇa (_diteḥ putrā na tāṃ rāma jagṛhur varuṇātmajām_); the sons of Aditi, however, O hero, accepted that blameless maiden (_adites tu sutā vīra jagṛhus tām aninditām_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दितेरिति । हे राम तां वरुणात्मजां दितेः पुत्रा न जगृहुः हे राम अदितेः  
+सुतास्तु
+
+अनिन्दितां तां जगृहुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अदितिसुतैर्वारुणीपरिग्रहे हेतुः--अनिन्दितामिति । कथं एतत् ?--शास्त्रेणाधिकारिविशेषविषये ऽविगानात् शास्त्रस्य च देवतानधिकारात् स्वरूपतस्तद्ग्राहिणां सुखहेतुत्वश्रवणाच्च अनिन्दितत्वम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2021,6 +3156,32 @@ espoused that impeccable Vaaruni. [1-45-37]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hence Diti’s son go by the name of Asuras and Aditi’s by that of Suras. And the celestials became exceeding glad, on having accepted Vāruṇī.
+</details>
+
+<details><summary>Griffith</summary>
+
+Refused by all, they gave their love 
+In common to the Gods above.
+
+Then from the sea still vext and wild 
+Rose Surá, Varun's maiden child.
+
+A fitting match she sought to find: 
+But Diti's sons her love declined.
+
+Their kinsmen of the rival brood 
+To the pure maid in honour sued.
+
+Hence those who loved that nymph so fair 
+The hallowed name of Suras bear.
+
+And Asurs are the Titan crowd 
+Her gentle claims who disallowed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2068,6 +3229,30 @@ called *suraa*-s, and gods are delighted and rejoiced on espousing Vaaruni.
 
 From rejecting Surā, Diti’s sons became _Asuras_ (bahuvrīhi), and from accepting her, Aditi’s sons became _Suras_ (_arśa-ādi ac_ suffix). **Śiromaṇi** ingeniously reconciles this with _Bhāgavata Purāṇa_ 8.8.11 (_asurā jagṛhus tāṃ vai_) by splitting _asurāḥ = a-surāḥ_ or taking _jagṛhuḥ = surair grāhayām āsuḥ_.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रसङ्गात्सुरासुरशब्दौ निर्वक्ति--असुरा इति । तेन सुरायाः परिग्रहणेन  
+सुराः । अर्श आदित्वादजन्तः । पिष्टादिविकृतिरेव सुरा निन्द्या । हृष्टाः  
+पुलकिताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+असुरा इति । तेन सुराधिष्ठातृदेवतावरुणकन्याग्रहणाभावेन दैतेया असुरनामानो  
+ऽभवन्निति शेषः । तेन सुराधिष्ठातृदेवताग्रहण्ोन अदितेः सुताः सुराः अभवन्  
+। तत्र असुरशब्दे बहुव्रीहिः । सुरशब्दो ऽर्श आद्यजन्तः । एतदनुरोधेन  
+ऽअथासीद्वारुणी देवी कन्या कमललोचना । असुरा जगृहुस्तां वै हरेरनुमते न तेऽ  
+इति भागवतस्य त्वयमर्थः । हरेरनुमते स्थिता असुरास्तां वारुणीं कन्यां न  
+जगृहुः सुरा एव जगृहुरित्यर्थः । किञ्च असुराः जगृहुः  
+सुरैर्ग्राहयामासुरिति सुराः अदितिसुताः वारुणीग्रहणाद्धेतोः हृष्टाः  
+आनन्दविशिष्टाः अत एव प्रमुदिताः पुलकिताश्चासन्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सुरास्तेनेति मत्वर्थीयाजन्तः । येन सुरापरिग्रह एषामस्ति तेनेत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2077,6 +3262,60 @@ From rejecting Surā, Diti’s sons became _Asuras_ (bahuvrīhi), and from accep
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O foremost of men, next arose ucchaiśravā best of horses, and also Kaustubha; and next, the excellent ambrosia.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then from the foamy sea was freed 
+Uchchaihs'ravas, the generous steed,
+
+And Kaustubha, of gems the gem, 
+And Soma, Moon God, after them. [^gr1_1_45_p6_n1] [^gr1_1_45_p6_n2]
+
+[^gr1_1_45_p6_n1]: 'Surá, the feminine comprehends all sorts of intoxicating liquors, many kinds of which the Indians from the earliest times distilled and prepared from rice, sugar-cane, the palm tree, and various flowers and plants. Nothing is considered more disgraceful among orthodox Hindus than drunkenness, and the use of wine is forbidden not only to Bráhmans but the two other orders as well.... So it clearly appears derogatory to the dignity of the Gods to have received a nymph so pernicious, who ought rather to have been made over to the Titans. However the etymological fancy has prevailed. The word Sura, a God, is derived from the indeclinable Svar heaven.' SCHLEGEL.
+
+[^gr1_1_45_p6_n2]: Literally, high-eared, the horse of Indra. Compare the production of the horse from the sea by Neptune.
+
+At length when many a year had fled, 
+Up floated, on her lotus bed,
+
+A maiden fair and tender-eyed, 
+In the young flush of beauty's pride.
+
+She shone with pearl and golden sheen, 
+And seals of glory stamped her queen.
+
+On each round arm glowed many a gem, 
+On her smooth brows, a diadem,
+
+Rolling in waves beneath her crown 
+The glory of her hair flowed down.
+
+Pearls on her neck of price untold, 
+The lady shone like burnisht gold.
+
+Queen of the Gods, she leapt to land, 
+A lotus in her perfect hand,
+
+And fondly, of the lotus-sprung, 
+To lotus-bearing Vishnu clung.
+
+Her Gods above and men below 
+As Beauty's Queen and Fortune know.
+
+Gods, Titans, and the minstrel train 
+Still churned and wrought the troubled main.
+
+At length the prize so madly sought, 
+The Amrit, to their sight was brought.
+
+For the rich spoil,'twixt these and those 
+A fratricidal war arose,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2123,6 +3362,17 @@ Supreme ambrosial elixir of gods, have also emerged. [1-45-39]
 
 **Śiromaṇi** notes that because war broke out solely over the Amṛta (_tasya kṛte_), Uccaiḥśravas and Kaustubha had already been amicably apportioned (Uccaiḥśravas to the Asuras/Indra, Kaustubha to Viṣṇu).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उच्चैःश्रवा इति । उत्तमं पूर्वोत्पन्नेभ्यः श्रेष्ठम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उच्चैरिति । हे नरश्रेष्ठ हरिश्रेष्ठः अश्ववरः उच्चैश्रवाः उदतिष्ठत् ।  
+मणिरत्नं मणिश्रेष्ठं कौस्तुभं च उदतिष्ठत् तथैव उत्तमममृतमुदतिष्ठत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2132,6 +3382,20 @@ Supreme ambrosial elixir of gods, have also emerged. [1-45-39]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Rāma, tremendous was the carnage for the possession thereof (ambrosia); and Aditi’s and Diti’s sons fought together.
+</details>
+
+<details><summary>Griffith</summary>
+
+And, host 'gainst host in battle, set, 
+Aditi's sons and Diti's met.
+
+United, with the giants' aid, 
+Their fierce attack the Titans made,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2176,6 +3440,41 @@ sons of Diti. [1-45-40]
 
 “Then, on account of that Nectar, O Rāma, there befell a mighty destruction of both races (_atha tasya kṛte rāma mahān āsīt kulakṣayaḥ_); and thereupon the sons of Aditi fought with the sons of Diti (_adites tu tataḥ putrā ditiputrān ayodhayan_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । हे राम अथ अमृतोत्थानानन्तरं तस्य अमृतस्य कृते प्राप्तिप्रयत्ने  
+महान्कुलक्षयः देवासुरकुलध्वंसः आसीत् ततः बहुदेवासुरध्वंसानन्तरमदितेः  
+पुत्राः दितेः पुत्रान् असूदयन् । अमृतस्यार्थे कुलक्षयो जात इयत्नेन  
+उच्चैश्रवः कौस्तुभयोः उभयसम्मत्यैव यथायोग्यं विभागो जात इति ध्वनितम् ।  
+योग्यता च पूर्वं सुराणां वारुणीग्रहणादसुराणामेव उच्चैः श्रवोग्रहणं  
+युक्तं कौस्तुभस्य चोर्वरितत्वाद्विष्णुग्रहणं युक्तमिति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ तस्य कृते राम महानासीत् कुलक्षयः ।
+
+अदितेस्तु ततः पुत्रा दितेः पुत्रानसूदयन् ॥ २७ ॥
+
+अथ तस्य कृत इति । तस्यामृतस्य ग्रहणनिमित्तमित्यर्थः । ततः--कलहप्रवृत्यनन्तरं ॥ २७ ॥
+
+(१ एतदनन्तरं--
+
+उदातेष्टन्नरश्रेष्ठ सोमदेवस्तथैव च । तुरगं देवराजाय कौस्तुभं केशवाय च ॥
+
+धन्वन्तरिर्महातेजा लोकरक्षणतत्परः । आयुर्वेदमयो राम तथा साधारणः स्मृतः ॥
+
+सुरासुराश्च गन्धर्वाः क्षोभयामासुरम्बुधिम् । ततो दीर्घेण कालेन चोत्पन्ना कमलालया ॥
+
+अतीव रूपसम्पन्ना प्रथमे वयसि स्थिता । सर्वाभरणपूर्णाङ्गी सर्वलक्षणलक्षिता ॥
+
+मकुटाङ्गदचित्राङ्गी नीलकुञ्चितमूर्धजा । तप्तहाटकसङ्काशा मुक्ताभरणभूषिता ॥
+
+चतुभुजा महादेवी पद्महस्ता वरानना । सा च देवी तथोत्पन्ना पद्मा श्रीर्लोकपूजिता ॥
+
+सा पद्मा पद्मनाभस्य ययौ वक्षःस्थलं हरेः । इत्यधिकं क्वचित्ङ)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2193,6 +3492,20 @@ When the Asuras unite with the Rākṣasas in a world-bewildering war, Lord Vi�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the Asuras assembled together with the Rākṣasas; and, O hero, mighty was the battle that was fought, striking terror into the three worlds.
+</details>
+
+<details><summary>Griffith</summary>
+
+And wildly raged for many a day 
+That universe-astounding fray.
+
+When wearied arms were faint to strike, 
+And ruin threatened all alike,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2239,6 +3552,28 @@ real and surreal spheres. [1-45-41]
 
 Depleted by the initial clash (_kulakṣayaḥ_, v. 40), the Asuras ally with the Rākṣasas to reinforce their ranks (_balavṛddhyartham_, **Tilaka**, **Govindarāja**). When all the gods grow exhausted (**Śiromaṇi**), Viṣṇu assumes His enchanting _mohinī māyā_—either the form of a bewitching woman who beguiles the Daityas with amorous infatuation (_kāmamohajananīṃ divyayoṣidākṛtim_, **Tilaka**, **Govindarāja**) or an all-bewildering power of invisibility (**Govindarāja**)—and carries off the Amṛta.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एकत इति । अनन्तरमसुरा एकतः एकतामभ्यागमन् बलवृद्धय इति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एकत इति । एकतो ऽभ्यागमनबलवृद्धये इति भावः । वीरेति रामसम्बोधनम् । मोहनम्, भयावहम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दितिसुतसूदनप्रकारं वर्णयन्नाह एकत इति । राक्षसैः सह सर्वे असुराः एकतः  
+एकस्मिन्देशे एव अभ्यगमन् प्रापुः । हिशब्द एवार्थे तेन सुरा एव एकत्र इति  
+ध्वनितम् । हे वीर महाघोरमतिभयङ्करमत एव त्रैलोक्यमोहनं युद्धमासीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+असुरा राक्षसैः सह एकतामगमन् । अदितिपुत्रसूद्यमानानां स्वेषां बलसिद्ध्यर्थमिति शेषः । वीरेति सम्बुद्धिः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2248,6 +3583,25 @@ Depleted by the initial clash (_kulakṣayaḥ_, v. 40), the Asuras ally with th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And when a great havoc had been committed the highly powerful Viṣṇu, assuming a captivating form speedily stole away the ambrosia.
+
+And those that came forward before that best of male beings, Viṣṇu, knowing no deterioration, were crushed in conflict by Viṣṇu in a different form.
+</details>
+
+<details><summary>Griffith</summary>
+
+Vishnu, with art's illusive aid, 
+The Amrit from their sight conveyed.
+
+That Best of Beings smote his foes 
+Who dared his deathless arm oppose:
+
+Yea, Vishnu, all-pervading God, 
+Beneath his feet the Titans trod
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2300,6 +3654,40 @@ recognising this as Vishnu's Maya, illusory power.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “When all was nearing utter destruction, then Viṣṇu of mighty strength (_yadā kṣayaṃ gataṃ sarvaṃ tadā viṣṇur mahābalaḥ_), resorting to His enchanting illusion (_māyām āsthāya mohinīm_), swiftly carried off the Nectar (_amṛtaṃ so ’harat tūrṇam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यदेति । मोहिनीं काममोहजननीम् । मायाम् आश्चर्यशक्तिम् । आस्थाय अवलम्ब्य ।  
+स्वमाययाद्भुतयोषिदाकृतिं परिगृह्य तद्रूपेण तान् वञ्चयित्वा तेभ्यो  
+ऽमृतमहरदित्यर्थः । यद्वा  
+सर्वमोहकरीमन्तर्द्धानशक्तिमास्थायामृतमाहरदित्यर्थः ।  
+पुराणान्तरवृत्तान्तः कल्पभेदेनेतिबोध्यम्
+
+य इति । अत्र सन्धिरार्षः । ये असुराः अक्षयम् अस्ति जायते परिणमते  
+विवर्द्धते अपक्षीयते विनश्यतीत्युक्तषड्भाव विकारैः शून्यम् । पुरुषोत्तमं  
+सर्वपुरुषेषूत्तमम् । विष्णुमभिमुखं गताः अभिमुखतया प्रातिकूल्येन गताः ।  
+ते विष्णुना सम्पिष्टाः चूर्णिताः । संविष्टा इति पाठेये अमुमभिमुखं गताः  
+शरणागताः देवास्ते युद्धे संविष्टाः आविष्टाः, आप्यायितबला आसन्नित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदेति । मोहिनीं मोहजननीम्, मायामास्थाय स्वमाययाद्भुतयोषिदाकृतिं परिगृह्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदेति । यदा यस्मिन्काले सर्वे देवासुराः क्षयं क्षीणबलतां गताः  
+प्राप्तास्तदा महाबलः सः विष्णुः मोहनीं मायां तूर्णमास्थाय स्वमोहिनीरूपं  
+प्रकटय्येत्यर्थः । अमृतमहरत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सर्व इति । परस्परप्रहारेण सामान्यात् सर्वदेवासुरा अमृता?मानिनो यदा क्षयं गताःक्षयप्रायं गताः, तदा अमृतस्य सुहरवात् सःप्रसिद्धः विष्णुः मध्यस्थत्वबुद्ध्युत्पादनाय मोहिनींकाममोहजननीं मायांमायातनुमास्थाय तूर्णममृतमहरत् ॥ २९ ॥
+
+(१ क्षयं गतं सर्वम्ङ)
 </details>
 </details>
 
@@ -2358,6 +3746,29 @@ has pulverised him. [1-45-43]
 
 On the Ārṣa sandhi _ye gatābhimukham_, **Govindarāja** and **Śiromaṇi** record three rich manuscript readings in pāda c: (1) _saṃpiṣṭāḥ_—the Asuras who attacked Viṣṇu in hostility were ‘crushed to powder’; (2) _saṃviṣṭāḥ_—the gods who approached Viṣṇu for refuge ‘entered into renewed strength’ (_āpyāyitabalā āsan_); and (3) _saṃdiṣṭāḥ_—the friendly gods were ‘assigned’ the Amṛta to drink.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+य इति । अक्षयम्, षड्भावविकारशून्यम् । पुरुषोत्तमं क्षराक्षरपुरुषेभ्यः उत्तमम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+य इति । अक्षयं विनाशरहितं पुरुषोत्तमं विष्णुं युद्धे ये ऽभिमुखं गताः  
+बलादमृतजिघृक्षया प्राप्तास्ते तदागमनसमये प्रभविष्णुना  
+स्वसामर्थ्यप्रकटनेच्छावता विष्णुना सम्पिष्टाः सं चूर्णिताः । सन्दिष्टा  
+इति पाठे तु ये मित्रभावादिनाभिमुखं गताः ते सन्दिष्टाः अमृतपानाय आदिष्टा  
+तेभ्यो ऽमृतं दत्तवानित्यर्थः । अस्मिन् पाठे पूर्वोक्तपाठार्थो  
+व्यङ्ग्यमर्यादया लभ्यते । पूर्वोक्तपाठे एतत्पाठार्थस्तथा लभ्यत इति  
+बोध्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ ये गताभिमुखं, सवर्णदीर्घ आर्षः, ये सुरा असुरा वा मायामूर्त्या गृहीतामृतं विष्णुमभिमुखा अमृतजिघृक्षया गताः--प्राप्ताः, ते सर्वे तदा सूर्त्यन्तरास्थानेन प्रभविष्णुना विष्णुना युद्धे (सर्वे) सम्पिष्टाः । उभयेषां मध्ये ये जितास्तेभ्य इदं अमृतं २दास्यति, बलात्कारेणास्यामृतादितृनहं हन्मीत्युक्त्वा सामान्यतस्सर्वे सुरा निवारिता इत्यर्थः ॥ ३० ॥
+
+(२ दास्यामि, इति स्यात् )
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2367,6 +3778,17 @@ On the Ārṣa sandhi _ye gatābhimukham_, **Govindarāja** and **Śiromaṇi** 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And in that exceedingly dreadful battle between the sons of Diti and Aditi, those heroic ones viz., Aditi’s heroic sons slaughtered those of Diti.
+</details>
+
+<details><summary>Griffith</summary>
+
+Aditi's race, the sons of light, 
+slew Diti's brood in cruel fight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2413,6 +3835,34 @@ demonic sons of Diti. [1-45-44]
 
 Aided by Viṣṇu’s grace because of their righteousness (_dhārmikatvād viṣṇvanugrahāc ca_, **Tilaka**), Aditi’s sons vanquish the surviving Daityas, and Purandara assumes joyful sovereignty over the three worlds.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अदितिरिति । दितेः पुत्रान्, अवशिष्टानिति शेषः । यद्वा अदितेरात्मजा  
+आप्यायितबलाः सन्तः तस्मिन् दैतेयादित्ययोर्देवासुरयोर्युद्धे  
+असुरान्निजघ्निरे
+
+अस्मिन्सर्गे द्वात्रिंशत् श्लोकाः । अन्ये कल्पिताः । यद्यप्यत्र  
+कालकूटाद्युत्पत्तिरपेक्षिता तथाप्युत्तरकथाशेषत्वेन सर्वासुरक्षय एव  
+प्रधानतयोपात्त इति बोध्यम् ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे  
+मणिमञ्जीराख्याने बालकाण्डव्याख्याने पञ्चचत्वारिंशः सर्गः ॥ ४५ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अदितेरिति । दैतेयादित्ययोः असुरसुरवर्गयोः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अदितेरिति । हे वीर अदितेरात्मजा दितेः पुत्रान् दैतेयादित्ययोः महाघोरे  
+तस्मिन् युद्धे भृशं निजघ्निरे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ततश्चामृतजिघृक्षया जयाय दैतेयादित्ययोः--दितिशब्द औणादिककृतीकारान्तः । तस्मात् ऽकृतिकारादक्तिनःऽ इति ङीषि ऽस्त्रीभ्यो ढक्ऽ इति ढकि दैतेयाः, ऽदित्यदित्यादित्यऽ इत्यदितिशब्दात् ण्यःआदित्याः तयोरुभयोः भृशं प्रवृत्ते तस्मिन् युद्धे अदितेरात्मजाः दितेः पुत्रान्निजघ्निरे । धार्मिकत्वतो भगवद्विष्ण्वनुग्रहवत्त्वादिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2422,6 +3872,20 @@ Aided by Viṣṇu’s grace because of their righteousness (_dhārmikatvād vi�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having slaughtered the sons of Diti’s and regained his kingdom, he happily began to rule the worlds, containing saints and Cāraṇas.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then town-destroying Indra gained 
+His empire, and in glory reigned
+
+O'er the three worlds with bard and sage 
+Rejoicing in his heritage.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2478,6 +3942,31 @@ city and its emergence. [1-45-45]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Having slain the sons of Diti and gained the sovereignty of heaven (_nihatya ditiputrāṃs tu rājyaṃ prāpya puraṃdaraḥ_), Purandara (Indra) joyfully ruled the worlds together with their hosts of sages and Cāraṇas (_śaśāsa mudito lokān sarṣisaṃghān sacāraṇān_).”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निहत्येति । पुरन्दरः इन्द्रः दितिपुत्रान्निहत्य राज्यं प्राप्य च मुदितः  
+सन् सर्षिसङ्घानृषिसङ्घसहितान् सचारणान् चारणसहिताल्ँलोकान् शशास ।  
+अत्रास्मिन्सर्गे द्वात्रिंशत् श्लोकाः अन्ये कल्पिताः इति  
+भूषणकृद्भिरुक्तं तत्रान्यकल्पितत्वं मूलयुक्तेरभावात्  
+श्लोकार्थानामबाधकत्वाच्च भारतादिप्रसिद्धविषयबोधकत्वाच्च  
+सर्वपुस्तकेषूपलम्भाच्च तदप्रमाणमिति प्रमाणिकाः अत एव ममन्थुरमितौजस इति  
+श्लोकानन्तरं अथ वर्षेत्यादिआयुर्वेदमयः पुमानित्यन्तं त्रयोदशश्लोकाः  
+प्रक्षिप्ता इत्यादिनात्र त्रयोदशानामेव प्रक्षिप्तत्वं भट्टैरुक्तं तन्मते  
+ऽपि एकोनविंशतेः श्लोकानां कल्पितत्वाभाववत्त्वं  
+सिद्धमेवोक्तत्रयोदशश्लोककल्पितत्त्वे ऽपि प्रमाणमलब्ध्वा बहव इत्युक्तम्  
+एतेन तन्मने ऽपि सर्वेषां कल्पितत्वाभाववत्त्वमर्थतः फलितमत एव  
+तीर्थादिव्याख्यासु कल्पितत्वप्रसङ्गानुत्थानमिति दिक्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे पञ्चचत्वारिंशः सर्गः
+
+--
+
+दितिपुत्रांश्च राज्यमित्यत्र चकारेण राज्यममृतं च प्राप्येत्यर्थः । अत्र ऽममन्थुरमितौजसःऽ इत्यनन्तरं हालाहलोत्पत्त्यादिप्रतिपादकं पुराणान्तरस्थमत्र प्रक्षिप्य अन्यस्तद्व्याचकार । नास्माभिः प्राचीनसुशुद्धपुस्तकेषु ते श्लोका दृश्यन्ते । ननु कथं तत्प्रसङ्गस्येहावर्णनं ? अमृतप्रदानराहुशिरच्छेदप्रसङ्गस्य वा कुतो न वर्णनं ? सङ्क्षेपादिति चेत्सा दृष्टिरत्रापि दीयताम् । खल(३२)मानः सर्गः ॥ ३२ ॥
 </details>
 </details>
 

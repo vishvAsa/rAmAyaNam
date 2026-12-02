@@ -184,6 +184,11 @@ He rushed toward Kākutstha as Svarbhānu [Rāhu] rushes at the sun; standing in
 
 **Śivasahāya** traces the reciprocal volley: standing high on his fresh chariot, Rāvaṇa assaults Rāma like Rāhu charging the sun and a storm-cloud battering a mountain peak (रथस्थो दशग्रीवः रामं शरैराजघान), while Rāma, unwavering in concentration, counters with a fiery rain of gold-feathered shafts (रामः दशग्रीवं शरैरभ्यवर्षत्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अम्बरात्पतिताभिर्धाराभिस्तोयदस्तटाकमिव स रावणो राघवं बाणधारासहस्रैः पूरयन् । अभ्यर्दयदिआत शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -509,6 +514,11 @@ was shrouded in darkness by the arrows.
 
 “Swiftly shall I go, O lord of the gods, and I shall serve as charioteer (_sārathyaṃ ca karomy aham_)!” Then, having yoked that supreme chariot with green-bay steeds (_haritaiḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्योन्यं नोपलक्षयतामित्यन्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -566,6 +576,11 @@ Then that supreme chariot of the king of the gods—its body wondrously wrought 
 
 **Govindarāja** (_Bhūṣaṇa_) and **Śivasahāya** unite verses 10–12 into a single period (तत इत्यादि सार्धश्लोकत्रयमेकान्वयम्). Citing _Amarakośa_, Govindarāja explains कूबरः as the wooden shaft supporting the yoke (कूबरः युगाधारदारु कूबरस्तु युगंधर इत्यमरः) and श्वेतप्रकीर्णकैः as white yak-tail plumes (श्वेतचामरैः चामरं तु प्रकीर्णकमित्यमरः), while **Rāma Varmā** similarly glosses काञ्चनापीडैः स्वर्णाभरणैः श्वेतप्रकीर्णकैः सितचामरालंकारवद्भिः. Govindarāja renders हरिभिः as emerald-bay steeds (हरितवर्णैः) and रुक्मवेणुध्वजः as bearing a golden-staffed standard (कनकदण्डध्वजः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रहस्येति । कोपविकारजोऽयं प्रहासः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -612,6 +627,11 @@ Janasthana, hence you are not a person of prowess."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —with sun-bright bay horses (_haribhiḥ_) decked in golden netting, and bearing a banner on a golden bamboo staff (_rukmaveṇudhvajaḥ_), glorious and peerless—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अज्ञानादविवेकन्मत्स्वरूपज्ञानाच्च । तस्मात्त्वं वीर्यवान्नासि च । मत्क्रोधदीपेकन तेन पापेन शीघ्रं विनङ्क्ष्यसीत्यर्थः ।
 </details>
 </details>
 
@@ -742,6 +762,11 @@ Standing on the chariot with goad in hand (_sapratodaḥ_), Mātali, the chariot
 
 **Govindarāja** (_Bhūṣaṇa_) defines प्रतोदः as the wooden goad used for urging horses (प्रतोदः अश्वप्रेरणकाष्ठम्), and **Śivasahāya** (_Śiromaṇi_) pictures Indra's charioteer standing respectfully with goad in hand and palms joined in _añjali_ as he addresses Rāma (सप्रतोदः तोत्रसहितः सहस्राक्षस्य सारथिः प्राञ्जलिस्सन् राममब्रवीत्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विनाथास्वसंनिहितनाथासु स्त्रीषु शूरत्यन्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -856,6 +881,11 @@ brother of Kubera, the god of wealth, rich in strength!"
 
 Here is Indra&#x27;s great bow (_aindraṃ mahac cāpam_), and armor gleaming like fire, and arrows bright as the sun, and a spotless, auspicious spear (_śaktiś ca vimalā śivā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऽश्लाघनीयं यशस्यं च महत्कर्म कृतं त्वयाऽ इति व्यङ्ग्योक्तिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -901,6 +931,11 @@ perpetrated through sheer vanity."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Mounting this chariot, O hero, slay the rākṣasa Rāvaṇa with me as your charioteer (_mayā sārathinā_), O lord, even as Mahendra slew the Dānavas!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेव स्पष्टमाह-उत्सेकेनेति । गर्वेणाभिपन्नस्यानुष्ठितस्य । अहितस्येहामुत्रानर्यरूपस्य ।
 </details>
 </details>
 
@@ -959,6 +994,14 @@ Thus addressed, Rāma circumambulated (_samparikramya_) that chariot and saluted
 **17–18.**
 
 Honoring the divine gift through circumambulation and reverence, Rāma mounts the chariot, inaugurating a true _dvairatha_ (chariot-to-chariot) combat.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बाणवद्भिः शब्दायमानैः ।  
+६८ ॥ गात्रेभ्यः प्रस्रुतं शोणितं यस्य सः । समूहस्थः समूहतया स्थितः । बहुशिरःपाणित्वात्तथात्वम् ।  
+७० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे द्व्यधिकशततमः सर्गः ।  
+स तु तेनेति ।
 </details>
 </details>
 

@@ -47,6 +47,12 @@ Hearing Sugrīva's eloquent appeal, mighty Rāma releases a single gold-decked a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then Ráma, that his friend might know 
+His strength unrivalled, grasped his bow,
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतच्च वचनं श्रुत्वा सुग्रीवस्य सुभाषितम् ।  
@@ -91,6 +97,18 @@ And having heard this eloquent (_subhāṣitam_) speech of Sugrīva, Rāma of mi
 
 Commenting on **12.1c** (प्रत्ययार्थं), **Śiromaṇi** explains Rāma took up his bow strictly to instill confidence in Sugrīva (सुग्रीवविश्वासार्थं). On **12.3**, **Tilaka** and **Śiromaṇi** note that although aimed at a single tree (एकसालोद्देशेनैव क्षिप्तोऽपि), the gold-feathered arrow (स्वर्णपुङ्खालंकृतः, **Bhūṣaṇa**) pierced all seven _sālas_, their mountain plateau (तदाश्रयगिरिप्रस्थमपि), and the seven subterranean realms (सप्तभूमिरसातलं विवेशेत्यर्थः).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ प्रत्ययपूर्वकं वालिवधाय गमनं द्वादशे एतच्चेत्यादि ॥ ४।१२।१,२ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुग्रीवप्रार्थितरामकर्तृकसप्ततालभेदनं वर्णयितुमाह एतदिति । सुग्रीवस्य  
+सुभाषितमेतद्वचनं श्रुत्वा महातेजा रामः प्रत्ययार्थं सुग्रीवविश्वासार्थं  
+कार्मुकं धनुर्जग्राह
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -100,6 +118,15 @@ Commenting on **12.1c** (प्रत्ययार्थं), **Śiromaṇi** 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+That mighty bow the foe's dismay,-- 
+And on the string an arrow lay.
+
+Next on the tree his eye he bent, 
+And forth the hurtling weapon went.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -144,6 +171,18 @@ bowstring. [4-12-2]
 
 Having grasped his dreadful bow and a single arrow (_śaram ekam_), that bestower of honor (_mānadaḥ_) aimed at a _sāla_ tree and shot it, filling the directions with reverberations (_ravaiḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मानं बहुमानं ददातीति मानदः ।  
+रामानु०-भास्करोस्ततटादिति । अस्माक मुदयपर्वतः सिद्धपुरवासिनामस्तगिरिरिति तदपेक्षया अस्ततटादित्युक्तम् । "उदयो यो लङ्कायां सोऽस्तमयः सवितुरेव सिद्धपुरे" इत्यार्यभटोक्तेः । एतच्छ्लोकानन्तरम्—ततः सुतुमुलं युद्धं वालि सुग्रीवयोरभूत् । गगने ग्रहयोर्घोरं बुधाङ्गारकयोरिव ॥ तलैरशनिकल्पैश्च वज्रकल्पैश्च मुष्टिभिः । जघ्नतुः समरेऽन्योन्यं भ्रातरौ क्रोधमूर्च्छितौ ॥ इति पाठक्रमः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स रामः धनुरेकं शरं च गृहीत्वा सरवैः रवत्वविशिष्टैः रवैरित्यर्थः  
+। दिशः पूरयन् सन् सालमुद्दिश्य चिक्षेप
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -153,6 +192,15 @@ Having grasped his dreadful bow and a single arrow (_śaram ekam_), that bestowe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Loosed from the matchless hero's hold, 
+That arrow, decked with burning gold,
+
+Cleft the seven palms in line, and through 
+The hill that rose behind them flew:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -193,6 +241,40 @@ and even the levelled areas of mountain, and then entered the earth. [4-12-3]
 
 Loosed by that mighty warrior, that arrow adorned with gold (_svarṇapariṣkṛtaḥ_) pierced the seven _sāla_ trees, the mountain plateau (_giriprastham_), and the seven subterranean realms (_saptabhūmim_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स एकसालोद्देशेनैव क्षिप्तोऽपि बाणः सप्तसालान्भित्त्वा तदाश्रमगिरिप्रस्थमपि भित्त्वा तदाधारभूमिमपि भित्त्वा सप्तभूमिरसातलं विवेशेत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स इति । सः एकसालोद्देशेन विसृष्टः । स्वर्णपरिष्कृतः स्वर्णपट्टालंकृतः । अनेन सर्वोत्तमत्वमुक्तम् । सालानिति । सप्त सालान् भित्त्वा । गिरिप्रस्थे गिरिप्रस्थमार्गेण भूमिं विवेश । इत्थं चोक्तमभियुक्तैः-"सालांश्च सप्त सगिरीन् सरसातलान्" इति । संक्षेपे च "गिरिं रसातलं चैव" इति । अन्यस्त्वपपाठः ।  
+स विसृष्ट इति । सः एकसालोद्देशेन विसृष्टः शरः सप्त सालान् गिरिप्रस्थे च भित्त्वा भूमिं विवेश । सप्त सालान् भित्त्वा गिरिप्रस्थं पर्वतमपि भित्त्वा भूमिं विवेशेत्यर्थः ॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । सः एकसालोद्देशेन विसृष्टः स्वर्णपरिष्कृतः स्वर्णपट्टालङ्कृतः ।  
+अनेन सर्वोत्तमत्वमुक्तम् । सालानिति । सप्त सालान् भित्त्वा गिरिप्रस्थे  
+गिरिप्रस्थमार्गेण भूमिं विवेश । इत्थं ह्युक्तमभियुक्तैः "सालांश्च सप्त  
+सगिरीन् सरसातलान्" इति । संक्षेपे च "गिरिं रसातलं चैव" इति ।  
+अन्यस्त्वपपाठः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स विसृष्ट इति । सः एकसालोद्देशेन विसृष्टः शरः सप्त सालान् गिरिप्रस्थे च भित्त्वा भूमिं विवेश । सप्त सालान् भित्त्वा गिरिप्रस्थं पर्वतमपि भित्त्वा विवेशेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । बलवता रामेण विसृष्टः त्यक्तः स्वर्णपरिष्कृतो बाणः सालान्  
+तदभिधसप्ततरुन् गिरिप्रस्थं तदाश्रयीभूतगिरिखण्डं च सप्तभूमिम्  
+अधस्सप्तलोकावरकांश्च भित्त्वा विवेश उद्देश्यातिरिक्तभेदनस्य  
+सामर्थ्यसूचकत्वान्न प्रयोक्तृनैपुण्यहानिः उपलक्षणतया  
+ऽन्यस्याप्युद्देश्यता वा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -202,6 +284,15 @@ Loosed by that mighty warrior, that arrow adorned with gold (_svarṇapariṣk�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Six subterranean realms it passed, 
+And reached the lowest depth at last,
+
+Whence speeding back through earth and air 
+It sought the quiver, and rested there.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -263,6 +354,37 @@ Having pierced the _sāla_ trees in an instant (_muhūrtena_), that shaft of tre
 
 On **12.4c–d** (निष्पत्य च पुनस्तूणं), **Tilaka** remarks that the arrow traveled to Rasātala, slew the subterranean demons (तत्रत्यासुरान्हत्वा), and re-entered its original quiver (पूर्वाधारं तूणम्), demonstrating that Rāma's arrows are presided over by sentient deities (चेतनपराक्रमदेवताधिष्ठितत्वं सूचयति). **Bhūṣaṇa** attributes the inanimate shaft's return to mantra-power (मन्त्रप्रभावेनाचेतनस्यापि पुनरागमनम्), while on **12.5** noting Sugrīva saw only the cloven trees.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निष्पत्य रसातलपर्यन्तं गत्वा तत्रत्यासुरान्हत्वा तमेव तूणं पूर्वाधारं तूणम् । अनेन रामबाणानां चेतनपरशक्तिमद्देवताधिष्ठितत्वं सूचयति । तदुक्तम्- ऽयुगपत्सप्ततालांश्च रघुनाथो बिभेद ह । पातालदानवान्हत्वा पुनस्तूणं विवेश च ॥ ऽ इति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रविष्ट इति । धरां भित्त्वा प्रविष्टः स शरः महाजवत्वान्मुहूर्तेन । निष्पत्य निर्गत्य पुनस्तां तूर्णीं प्रविवेश । मन्त्रप्रभावेनाचेतनस्यापि पुनरागमनम् ।  
+प्रविष्ट इति प्रविष्टः शरोत्तमः मुहूर्तेन पुनर्धरां भित्त्वा स्थाने तूणीरे प्रपातेति योजना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रविष्ट इति । धरां भित्त्वा प्रविष्टः स शरः महाजवत्वान्मुहूर्तेन  
+निष्पत्य निर्गत्य पुनस्तां तूणीं प्रविवेश । मन्त्रप्रभावेनाचेतनस्यापि  
+पुनरागमनम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रविष्ट इति । प्रविष्टः शरोत्तमः मुहूर्तेन पुनर्धरां भित्त्वा स्थाने तूणीरे पपातेति योजना ॥ ४।१२।४,५ ॥
+
+प्रलम्बगतभूषणः प्रलम्बत्वंप्राप्तभूषणः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सायक इति । महाजवः सायकः सालान् उपलक्षणतया तत्प्रभृतीन् मुहूर्तेन  
+भित्त्वा निष्पत्य बहिरागत्य स्वतूणीमिषुधिं प्रविवेश
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -272,6 +394,11 @@ On **12.4c–d** (निष्पत्य च पुनस्तूणं), **T
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Upon the cloven trees amazed. The sovereign of the Vánars gazed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -309,6 +436,23 @@ Sugreeva went into a stunning astonishment at the rapidity of Rama's arrow. [4-1
 
 Beholding those seven _sāla_ trees cloven through (_nirbhinnān_) by the velocity of Rāma&#x27;s arrow (_śaravegena_), the bull among Vānaras (_vānarapuṅgavaḥ_) entered into supreme wonder (_vismayam paramam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तानिति । दृष्ट्वेत्यनेनालपज्ञत्वात्सुग्रीवः सालानेव भिन्नान् ददर्श । सप्तभूमिप्रवेशं त्वहमेव धर्मवीर्येण पश्यामीति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तानिति । दृष्ट्वेत्यनेनाल्पज्ञत्वात्सुग्रीवः सालानेव भिन्नान् ददर्श ।  
+सप्तभूमिप्रवेशं त्वहमेव धर्मवीर्येण पश्यामीति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तानिति । वानरपुंगवः सुग्रीवः निर्भिन्नान् सप्तसालान् दृष्ट्वा परमं  
+विस्मयं गतः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -318,6 +462,15 @@ Beholding those seven _sāla_ trees cloven through (_nirbhinnān_) by the veloci
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With all his chains and gold outspread 
+Prostrate on earth he laid his head.
+
+Then, rising, palm to palm he laid 
+In reverent act, obeisance made,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -371,6 +524,31 @@ Supremely delighted (_paramaprītaḥ_), Sugrīva folded his hands in reverence 
 **12.6 (The Etiquette of Prostration Before the Lord)**
 
 Glossing **12.6b** (प्रलम्बीकृतभूषणः), **Tilaka** and **Śiromaṇi** explain that as Sugrīva fell flat in prostration (साष्टाङ्गप्रणामवशाल्लम्बमानावस्थापनोःकण्ठादिवर्तिसकलभूषणः), his forest-garlands and neck-ornaments hung loosely down. **Bhūṣaṇa** adds that this indicates his belly did not touch the ground (उदरास्पर्श उक्तः), thereby teaching the proper mode of bowing before the Lord (भगवद्विषये प्रणामप्रकारः शिक्षितो भवति).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रलम्बी कृतभूषणः । साष्टाङ्गप्रणामवशाल्लम्बमानावस्थापन्नोरःकण्ठादिवर्तिसकलभूषणः । कृताञ्जलिः । उत्थानानन्तरमिति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स इति । स सुग्रीवः परमप्रीतः सन् राघवाय कृताञ्जलिः मूर्ध्ना भूमौ न्यपतत् । शिरसा भूमिं स्पृष्ट्वा प्रणनामेत्यर्थः । प्रलम्बीकृतभूषण इत्यनेन उदरास्पर्श उक्तः । अनेन भगव  
+प्रलम्बगत
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । स सुग्रीवः परमप्रीतः सन् राघवाय कृताञ्जलिः मूर्ध्ना भूमौ न्यपतत्  
+। शिरसा भूमिं स्पृष्ट्वा प्रणनामेत्यर्थः । प्रलम्बीकृतभूषण इत्यनेन  
+उदरास्पर्श उक्तः । अनेन भगवद्विषये प्रणामप्रकारः शिक्षितो भवति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । परमप्रीतः स सुग्रीवः प्रलम्बीकृतभूषणः  
+दण्डायमानप्रणामहेतुकप्रलम्बीभूतवनमालादिभूषणविशिष्टः सन् भूमौ मूर्ध्रा  
+राघवाय न्यपतत्
 </details>
 </details>
 
@@ -441,6 +619,12 @@ Thrilled by that feat (_karmaṇā tena harṣitaḥ_), he spoke this word to R�
 
 On **12.7**, **Śiromaṇi** notes that Sugrīva, exhilarated by the feat of cleaving the _sāla_ trees (तेन सालादिभेदनरूपेण कर्मणा हर्षितः), addressed righteous Rāma. On **12.8**, **Śiromaṇi** unpacks the _arthāpatti_ (a fortiori reasoning): since Rāma can slay all the gods together with Indra in battle (सेन्द्रान् सर्वान् सुरानपि समरे बाणैर्हन्तुं त्वं समर्थः), slaying Vālī requires no effort (तर्हि वालिनं हन्तुं समर्थ इति किम्).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इदमिति । तेन तालादिभेदनरूपेण कर्मणा हर्षितः सुग्रीवः धर्मज्ञं  
+राममिदमुवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -450,6 +634,20 @@ On **12.7**, **Śiromaṇi** notes that Sugrīva, exhilarated by the feat of cle
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And joyously to Ráma, best 
+Of war-trained chiefs, these words addressed:
+
+'What champion, Raghu's son, may hope 
+With thee in deadly fight to cope,
+
+Whose arrow, leaping from the bow. Cleaves tree and hill and earth below?
+
+Scarce might the Gods, arrayed for strife 
+By Indra's self, escape, with life
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -496,6 +694,12 @@ gods including Indra, oh, lord, then why to speak of Vali. [4-12-8]
 
 “O bull among men (_puruṣarṣabha_), with your arrows you are capable (_samarthaḥ_) of slaying in battle (_samare_) all the gods together with Indra (_sendrān api surān sarvān_)—how much more so Vālī, O lord (_prabho_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- सेन्द्रानिति । सेन्द्रान् सर्वान् सुरानपि समरे  
+बाणैर्हन्तुं त्वं समर्थः तर्हि वालिनं हन्तुं समर्थ इति किम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -505,6 +709,15 @@ gods including Indra, oh, lord, then why to speak of Vali. [4-12-8]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Assailed by thy victorious hand: 
+And how may Báli hope to stand?
+
+All grief and care are past away, 
+And joyous thoughts my bosom sway,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -560,6 +773,17 @@ only one arrow, oh Kakutstha, who then can stand up to you in the vanguard of wa
 
 On **12.9b** (गिरिर्भूमिश्च), **Tilaka** explains that the particle च includes the seven netherworlds and their inhabitants (चात्सप्तपातालस्तद्वर्तिनोऽसुराश्च), while **Śiromaṇi** glosses भूमिः as the envelopes of the seven lower worlds (सप्ताधोलोकावरणानि). On **12.10–11**, **Śiromaṇi** notes that beholding Rāma's supreme valor dispelled Sugrīva's grief (भवदतिपराक्रमदर्शनसमये मे शोको विगतः), prompting his folded-hand plea against his brother-shaped foe.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भूमिश्च । चात्सप्तपातालास्तद्गर्तनोऽसुराश्च ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+येनेति । येन भवता सप्तमहासाला गिरिः भूमिः सप्ताधोलोकावरणानि दारिताः तस्य  
+ते रणाग्रतः कः स्थाता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -569,6 +793,11 @@ On **12.9b** (गिरिर्भूमिश्च), **Tilaka** explains that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who have in thee a friend, renowned. As Varun or as Indra, found.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -612,6 +841,12 @@ Rain-god who accord favour on their own, my distress is gone and my joy is heigh
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Today my grief has vanished (_vigataḥ śokaḥ_), and today my joy is supreme (_prītir adya parā mama_), having gained you as a friend (_suhṛdam_) who are equal to Mahendra and Varuṇa (_mahendravaruṇopamam_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अद्येति । सुहृदं त्वां समासाद्य प्राप्य अद्य भवदतिपराक्रमदर्शनसमये मे  
+शोको विगतः अत एव अद्य मम परा प्रीतिर्भवतीति शेषः
 </details>
 </details>
 
@@ -665,6 +900,12 @@ for my happiness, for which I adjoin my palms in supplication." Thus Sugreeva re
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Today itself (_adyaiva_), for my pleasure (_priyārtham me_), slay that enemy wearing the form of a brother (_vairiṇam bhrātṛrūpiṇam_), Vālī, O Kākutstha! Here are my hands folded in supplication (_baddho &#x27;yam añjaliḥ_).”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । हे काकुत्स्थे मे प्रियार्थं भातृरूपं मे वैरिणं वालिनं जहि अत  
+एवायमञ्जलिर्मया बद्धः
 </details>
 </details>
 
@@ -721,6 +962,26 @@ Thereupon Rāma of great wisdom (_mahāprājñaḥ_), having embraced (_pariṣv
 
 On **12.12d** (लक्ष्मणानुगतं), **Tilaka** offers two interpretations: either Rāma spoke words shared equally by Lakṣmaṇa (तत्सममित्यर्थः), or Rāma embraced Sugrīva, whom he had accepted as dear as Lakṣmaṇa (लक्ष्मणवत्प्रियत्वेनानुगतं स्वीकृतं सुग्रीवमित्यर्थः). **Śiromaṇi** similarly explains that through friendship Sugrīva had attained Lakṣmaṇa's own brotherly status (मैत्र्या लक्ष्मणतुल्यत्वं प्राप्तं), while **Bhūṣaṇa** reads लक्ष्मणानुमतम् as an adverbial modifier (क्रियाविशेषणम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लक्ष्मणानुगतम् । तत्समामित्यर्थः । यद्वा लक्ष्मणवत्प्रियत्वेनानुगतं स्वीकृतम् । सुग्रीवमित्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अथ प्रत्ययपूर्वकं वालिवधाय गमनं द्वादशे-एतच्चेत्यादि ।  
+टीका०-प्रत्ययार्थं विश्वासजननार्थम् ।  
+टी०-सः एकसालोद्देशेन विसृष्टः शरः सप्त सालान् भित्त्वा गिरिप्रस्थं पर्वतमपि भित्त्वा भूमिं प्रविश्य तामपि भित्त्वा रसातलं गत इति द्रष्टव्यम् ऽगिरिं रसातलं चऽ इत्युक्तत्वात् । तथा च स्कान्दे-"सप्तभूमीस्सप्त गिरीन् सप्तसालान्महाबलान् । स बाणो वेगसम्पन्नो भित्त्वा तूणीमाविशत् ॥ " इति ।  
+रामानु०-प्रलम्बगतभूषणः प्रलम्बत्वं प्रणतभूषण इत्यर्थः ।  
+॥ ७–११ ॥ तत इति । लक्ष्मणानुमतमिति क्रियाविशेषणम् । भ्रातृगन्धिनं भ्रातृहिंसकम् । "गन्धनावक्षेपण–" इत्यत्र तथा प्रयोगात् । इति रामः सुग्रीवं प्रत्युवाचेति पूर्वेणान्वयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः सुग्रीवप्रार्थनाश्रवणानन्तरं महाप्राज्ञो रामः लक्ष्मणानुगतं  
+मैत्र्या लक्ष्मणतुल्यत्वं प्राप्तं सुग्रीवं प्रत्युवाच
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -738,6 +999,25 @@ At Rāma's command, the party hastens to Kiṣkindhā where Rāma conceals himse
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then on! subdue,--'tis friendship's claim,-- 
+My foe who bears a brother's name.
+
+Strike Báli down beneath thy feet: 
+With suppliant hands I thus entreat,'
+
+Sugríva ceased, and Ráma pressed 
+The grateful Vánar to his breast;
+
+And thoughts of kindred feeling woke 
+In Lakshman's bosom, as he spoke:
+
+'On to Kishkindhá, on with speed! Thou, Vánar King, our way shalt lead,
+
+Then challenge Báli forth to fight. Thy foe who scorns a brother's right.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -803,6 +1083,32 @@ of cruelty alone, but not any brotherliness. Rama Tilaka.
 
 Glossing **12.13d** (भ्रातृगन्धिनम्), **Tilaka** explains the epithet as one whose title of brother is futile (अनर्थकभ्रातृव्यपदेशम्), whereas **Bhūṣaṇa** derives it from the verbal root गन्धनावक्षेपणे (`to injure or revile') to mean `brother-destroyer' (भ्रातृहिंसकम्). On **12.14c** (आत्मानम्), **Tilaka** and **Bhūṣaṇa** note the singular functions distributively (स्वं स्वमित्यर्थः), while **Śiromaṇi** explains they hid to adopt a hunter's ambush (मृगयुव्यापारं कृत्वा).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्मादृष्यमूकात् । भ्रातृगन्धिनमनर्थकभ्रातृव्यपदेशम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । लक्ष्मणानुमतमिति क्रियाविशेषणम् । भ्रातृगन्धिनं भ्रातृहिंसकम् ।  
+"गन्धनावक्षेपण" इत्यत्र तथा प्रयोगात् । इति रामः सुग्रीवं प्रत्युवाचेति  
+पूर्वेणान्वयः ॥ ४।१२।१२,१३ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भ्रातृगन्धिनं गन्धस्सम्बन्धः । भ्रातृत्वमात्रेण सम्बन्धी नतु दानमानादिनेति भावः ॥ ४।१२।१३,१४ ॥
+
+सुग्रीव इति । गाढं परिहितः वाससा दृढं संवीतः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदाकारमाह-- अस्मादिति । अस्मात् पर्वतात् किष्किन्धां गच्छाम अतस्त्वं  
+ममाग्रतः क्षिप्रं गच्छ गत्वा च भ्रातृगन्धिनं भ्रातृशब्दबोध्यं  
+वालिनमाह्वय
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -812,6 +1118,12 @@ Glossing **12.13d** (भ्रातृगन्धिनम्), **Tilaka** exp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They sought Kishkindhá's gate and stood 
+Concealed by trees in densest wood,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -855,6 +1167,23 @@ thickets of forest trees and waited. [4-12-14]
 
 Having gone swiftly (_tvaritam gatvā_) to Kiṣkindhā, the city of Vālī (_vālinaḥ purīm_), all of them concealed themselves (_ātmānam āvṛtya_) among the trees and stood in the dense forest (_gahane vane_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सर्व इति । आत्मानं स्वं स्वमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्व इति । आत्मानं स्वं स्वमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्वे इति । ते रामाज्ञप्ताः सर्वे सुग्रीवभृतयः वालिनः पुरीं किष्किन्धां  
+गत्वा तन्निष्ठसंयोगानुकूलव्यापारं कृत्वा वृक्षैरात्मानमावृत्य उपगूह्य  
+गहने दुर्गमे वने किष्किन्धासमीपकानने अतिष्ठन्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -864,6 +1193,15 @@ Having gone swiftly (_tvaritam gatvā_) to Kiṣkindhā, the city of Vālī (_v�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sugríva, to the fight addressed, 
+More closely drew his cinctured vest,
+
+And raised a wild sky-piercing shout 
+To call the foeman Báli out.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -916,6 +1254,28 @@ Tightly girded (_gāḍham parihitaḥ_), Sugrīva too uttered a dreadful roar (
 
 On **12.15c** (गाढं परिहितो), **Tilaka** explains that Sugrīva bound his waist-cloth tightly for combat (वाससा दृढं कटिं बद्ध्वेत्यर्थः) and roared to summon Vālī (आह्वाननिमित्तं). On **12.16d** (भास्करोऽस्ततटादिव), the commentators note Vālī rushed forth from Kiṣkindhā like the blazing sun emerging from the western mountain ridge (अस्तगिरिरिव), portending his imminent setting in death.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ह्वानकारणादाह्वाननिमित्तं गाढं परिहितं वस्त्रं येनेत्यर्थः । वाससा दृढं कटिं बद्ध्वेत्यर्थः । वेगान्नादकारणप्राणवेगात् । उत्पन्नैरिति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सुग्रीव इति । ह्वानम् आह्वानम् । गाढं परिहितः बलवृद्ध्ये दृढबद्धपरिधानः ।  
+सुग्रीव इति । गाढं परिहितः वाससा दृढं संवीतः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुग्रीव इति । ह्वानम् आह्वनम् । गाढं परिहितः बलवृद्धये दृढबद्धपरिधानः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुग्रीव इति । गाढं परिहितः वस्त्रेण दृढं बद्धकटिः सुग्रीवः  
+वालिनोह्वानकारणात् ह्वानार्थं नादैरम्बरं भिन्दन्निव घोरमनदत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -925,6 +1285,18 @@ On **12.15c** (गाढं परिहितो), **Tilaka** explains that Sug
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Forth came impetuous Báli, stirred 
+To fury by the shout he heard.
+
+So the great sun, ere night has ceased, 
+Springs up impatient to the east.
+
+Then fierce and wild the conflict raged 
+As hand to hand the foes engaged,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -981,6 +1353,36 @@ like blazing sun from behind the black cloud.'
 
 Hearing that roar of his brother (_ninadam bhrātuḥ_), Vālī of mighty strength (_mahābalaḥ_) grew enraged (_kruddhaḥ_) and rushed forth in utmost fury (_susaṃrabdhaḥ_), like the sun from the western mountain ridge (_bhāskaro &#x27;stataṭād iva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भास्कराएऽस्ततटादातिदूरमप्युदयपर्वतमल्पल्पेन कालेन याति, एवमदृश्यस्थानतया तत्तुल्यगुहातः क्षणेन बहिरागत इत्यर्थः । यत्त्वस्तपदेनोदयगिरिलक्षणम्, यदपि मेरूत्तरवासिनोऽधिकृत्यैयमुक्तिरिति व्याख्यानं तत्क्लिष्टमसंगतं चेति स्पष्टं सुधियाम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भास्करोस्ततटादिवेति । यथा सूर्यास्त भूषणः प्रलम्बत्वंप्रणतभूषणः ॥ ६–१२ ॥ भ्रातृगन्धिनं गन्धस्सम्बन्धः । भ्रातृत्व मात्रेण सम्बन्धी नतु दानमानादिनेति भावः ।  
+तमिति । भास्करः अस्ततटादिव
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भास्करो ऽस्ततटादिवेति । यथा सूर्यो ऽस्ततटादवतरन्नदृष्टरश्मिर्भवति  
+तथेदानीं किष्किन्धानिर्गमनं वालिनो ऽल्पकालेन नाशहेतुरिति  
+द्योतनार्थमस्ततटादित्युक्तम् । अस्मद्देशोदयगिरिः प्रदेशान्तरापेक्षया  
+अस्तगिरिरित्युक्तमित्यप्याहुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तमिति । भास्करः अस्ततटादिव निष्पपात । मेरोरुत्तरवासिन अधिकृत्येदमुच्यते । अस्माकमस्तमयपर्वतो मेरोरुत्तरपार्श्वस्थानामुदयगिरिः । तेषामस्तगिरिरस्माकमुदयगिरिः । अतो ऽस्तगिरेरपि भोनोर्निर्गमनं सम्भवति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । महाबलो वाली भ्रातुः निनदं श्रुत्वा सुसंरब्धः यातयुद्धोत्साहः सन्  
+अस्ततटात् अस्ताचलसमीपात् भास्करः सूर्य इव निष्पपात
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -990,6 +1392,12 @@ Hearing that roar of his brother (_ninadam bhrātuḥ_), Vālī of mighty streng
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As though in battle mid the stars 
+Fought Mercury and fiery Mars.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1047,6 +1455,27 @@ Then a tumultuous battle (_sutumulam yuddham_) arose between Vālī and Sugrīva
 
 On **12.17d** (बुधाङ्गारकयोरिव), **Śiromaṇi** and **Bhūṣaṇa** compare the brothers' fierce aerial clash to a planetary conjunction of Mercury and Mars (बुधाङ्गारकाख्ययोर्ग्रहयोरिव), while **Tilaka** notes a variant comparing them to Mounts Vajra and Gokarṇa (वज्रगोकर्णौ तदाख्यपर्वतौ). On **12.18a**, **Tilaka** glosses अशनिः as the thunderbolt (दम्भोलिः), while **Bhūṣaṇa** takes it as lightning (मेघज्योतिः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऽसि । भवसीत्यर्थः । सालभेदने सतीति शेषः ।  
+९३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्ड एकादशः सर्गः ।  
+१३ ॥ आत्मानं स्वदेहान् ।  
+१६ ॥ बुधाङ्गारकयोरिव । ऽवज्रगोकर्णयोर्यथाऽ इति पाठान्तरम् । वज्रगोकर्णौ तदाख्यपर्वतौ ।  
+अशनिर्दम्भोलेइः । वज्रं वज्रायुधम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+द्विषये प्रणामप्रकारः शिक्षितो भवति ।  
+ततः सुतुमुलमिति । बुधाङ्गारकाख्ययोर्ग्रहयोरिव ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः वाल्यागमनान्तरं गगने बुधाङ्गारकयोर्ग्रहयोरिव वालिसुग्रीवयोः  
+घोरं सुतुमुलं युद्धमभूत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1056,6 +1485,12 @@ On **12.17d** (बुधाङ्गारकयोरिव), **Śiromaṇi** a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To highest pitch of frenzy wrought 
+With fists like thunderbolts they fought,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1102,6 +1537,17 @@ with their thunderbolt-like palms, and lightning-like fists. [4-12-18]
 
 With open palms like lightning-bolts (_talair aśanikalpaiś ca_) and with fists like Indra&#x27;s thunderbolt (_vajrakalpaiś ca muṣṭibhiḥ_), the two brothers, beside themselves with wrath (_krodhamūrchitau_), struck one another (_jaghnatuḥ samare &#x27;nyonyam_) in battle.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अशनिः मेघज्योतिः" ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तलैरिति । अशनिकल्पैः वज्रोपमैस्तलैः करपादतलैः वज्रकल्पैः मुष्टिभिश्च  
+भ्रातरौ अन्योन्यं जघ्नतुः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1119,6 +1565,20 @@ Unable to distinguish between the twin-like combatants resembling the Aśvins, R
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+While near them Ráma took his stand, 
+And viewed the battle, bow in hand.
+
+Alike they stood in form and might, 
+Like heavenly As'vins paired in fight,
+
+Nor might the son of Raghu know 
+Where fought the friend and where the foe;
+
+So, while his bow was ready bent. No life-destroying shaft he sent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1175,6 +1635,19 @@ Then Rāma, bow in hand (_dhanuṣpāṇiḥ_), observed (_samudaikṣata_) thos
 
 Commenting on **12.19–20**, **Bhūṣaṇa** reads समुदीक्ष्य तु to construe both verses as a single sentence (श्लोकद्वयमेकान्वयम्): seeing both warriors looking identical like the twin Aśvins (उभावश्विनौ देवाविव स्थितौ), Rāma could not distinguish them (विविच्येति शेषः, **Tilaka**) and therefore did not resolve to loose his lethal shaft (तस्माद्रामः शरं मोक्तुं बुद्धिं न कृतवानित्यन्वयः).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इत्यादिश्लोकद्वयमेकान्वयम् । उभावश्विनौ देवाविव तावुभौ समुदीक्ष्य  
+सुग्रीवं वालिनं वा विशेषतो यन्नावगच्छत् ततः तस्मात् रामः शरं मोक्तुं  
+बुद्धिं न कृतवानित्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः युद्धप्रवृत्त्यनन्तरं धनुष्पाणिः रामः उभौ अश्विनौ देवाविव  
+अन्योन्यसदृशौ उभौ वालिसुग्रीवौ समुदैक्षत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1184,6 +1657,12 @@ Commenting on **12.19–20**, **Bhūṣaṇa** reads समुदीक्ष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Crushed down by Báli's mightier stroke 
+Sugríva's force now sank and broke,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1236,6 +1715,25 @@ Because Rāghava could not distinguish (_yan nāvagacchat_) either Sugrīva or V
 
 Offering a deeper psychological reading on **12.20**, **Śiromaṇi** suggests that because the two brothers were locked together and identical in form (मिलितत्वात्समानाकारत्वाच्च), Rāma wished not to separate them (विविच्य बोद्धुं नेच्छत्), subtly revealing his affection even for Vālī (एतेन वालिनि रामस्य स्नेहः सूचितः) and his unspoken wish that if the brothers reconciled even now, he would not slay Vālī (यदि द्वयोर्मैत्री स्यात्तर्हि न हनिष्यामीति रामाभिप्रायो व्यक्तः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नावगच्छत् । विविच्येति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तत इत्यादिश्लोकद्वयमेकान्वयम् । उभावश्विनौ देवाविव स्थितौ तावुभौ समुदीक्ष्य सुग्रीवं वालिनं वा विशेषतो यन्नावगच्छत् ततः तस्मात् रामः शरं मोक् बुद्धिं न कृतवानित्यन्वयः ॥ १९–२१ ॥ जर्जरीकृतः परुषत्वकृतः ॥ २२–२४ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदिति । यद् यस्माद्धेतोः राघवो रामः नावगच्छत् मिलितत्वात्समानाकारत्वाच्च  
+विविच्य बोद्धुं नैच्छत् ततस्तस्माद्धेतोः अन्तकरं शरं मोक्तुं बुद्धिं  
+निश्चयं न कृतवान् ॥ एतेन वालिनि रामस्य स्नेहः सूचितः तेन  
+सुग्रीवविषयकस्नेहस्य पराकाष्ठा व्यञ्जिता तेनेदानीमपि यदि द्वयोर्मैत्री  
+स्यात्तर्हि न हनिष्यामीति रामाभिप्रायो व्यक्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1245,6 +1743,12 @@ Offering a deeper psychological reading on **12.20**, **Śiromaṇi** suggests t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who, hoping naught from Ráma's aid, 
+To Rishyamúka fled dismayed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1299,6 +1803,17 @@ In the meantime (_etasminn antare_), routed (_bhagnaḥ_) by that Vālī and not
 
 On **12.21–24**, the commentators explain that when Sugrīva was battered by Vālī's blows and could not see his protector Rāma (अपश्यन् राघवं नाथम्), he fled bleeding into the great forest of Ṛṣyamūka, where Vālī stopped out of fear of Mataṅga's curse (शापभयात्) before Rāma rejoined Sugrīva.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राघवं नाथं रक्षमकमित्यपश्यन्नजानन् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतस्मिन्निति । एतस्मिन्नन्तरे समये वालिना भग्नः भग्नकरादिमान् सुग्रीवः  
+नाथं स्वस्वामिनं राघवमपश्यन् सन् ऋष्यमूकं प्रदुद्रुवे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1308,6 +1823,15 @@ On **12.21–24**, the commentators explain that when Sugrīva was battered by V
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Weary, and faint, and wounded sore, 
+His body bruised and dyed with gore,
+
+From Báli's blows, in rage and dread, 
+Afar to sheltering woods he fled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1351,6 +1875,12 @@ blood, and he entered the great forest of Rishyamuka as Vali chased him. [4-12-2
 
 Exhausted (_klāntaḥ_), his limbs drenched in blood (_rudhirasiktāṅgaḥ_), and battered by blows (_prahārair jarjarīkṛtaḥ_), he was pursued in wrath by Vālī (_vālinābhidrutaḥ krodhāt_) and entered the great forest (_mahāvanam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्लान्त इति । रुधिरेण सिक्तमङ्गं यस्य वालिना प्रहारैर्जर्झरीकृतः अत एव  
+क्लान्तः ग्लानिं प्राप्तः अत एव अभिद्रुतः सुग्रीवः महावनं प्रविवेश
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1360,6 +1890,12 @@ Exhausted (_klāntaḥ_), his limbs drenched in blood (_rudhirasiktāṅgaḥ_),
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Nor Báli farther dared pursue, 
+The curbing curse too well he knew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1404,6 +1940,17 @@ of Sage Matanga. [4-12-23]
 
 Seeing him enter that forest (_tam praviṣṭam vanam dṛṣṭvā_), Vālī of mighty strength stopped out of fear of the curse (_śāpabhayāt tataḥ_) and turned back (_nivṛttaḥ_), exclaiming, “You are spared (_mukto hy asi tvam_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वनं प्रविष्टम् । ऋष्यमूकस्येति शेषः । स निवृत्तः परावृत्तः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । वनं प्रविष्टं तं सुग्रीवं दृष्ट्वा त्वं मुक्तो ऽसीत्युक्त्वा  
+शापभयात् ततस्तस्मात् महावनात् संनिवृत्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1413,6 +1960,21 @@ Seeing him enter that forest (_tam praviṣṭam vanam dṛṣṭvā_), Vālī o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Fled from thy death!' the victor cried, 
+And home the mighty warrior hied.
+
+Hanúmán, Lakshman, Raghu's son 
+Beheld the conquered Vánar run.
+
+And followed to the sheltering shade 
+Where yet Sugríva stood dismayed.
+
+Near and more near the chieftains came, 
+Then, for intolerable shame,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1456,6 +2018,12 @@ Hanuma, where that monkey Sugreeva fled. [4-12-24]
 
 Rāghava too, together with his brother [Lakṣmaṇa] (_saha bhrātrā_) and together with Hanūmān (_saha caiva hanūmatā_), came to that very forest (_tad eva vanam āgacchat_) where the Vānara Sugrīva was.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राघव इति । भ्रात्रा लक्ष्मणेन हनुमता च सह राघवो ऽपि यत्र वानरः सुग्रीवः  
+तदेव वनमागच्छत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1473,6 +2041,29 @@ Downcast and ashamed after his beating, Sugrīva reproaches Rāma for urging him
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Not daring yet to lift his eyes, 
+Sugríva spoke with burning sighs:
+
+'Thy matchless strength I first beheld, 
+And dared my foe, by thee impelled.
+
+Why hast thou tried me with deceit 
+And urged me to a sure defeat? [^gr4_4_12_p2_n1] [^gr4_4_12_p2_n2] [^gr4_4_12_p2_n3] [^gr4_4_12_p2_n4]
+
+[^gr4_4_12_p2_n1]: The Bengal recension makes it return In the form of a swan.
+
+[^gr4_4_12_p2_n2]: Varuna is one of the oldest of the Vedic Gods, corresponding in name and partly in character to the οὐρανός of the Greeks and is often regarded as the supreme deity. He upholds heaven and earth, possesses extraordinary power and wisdom, sends his messengers through both worlds, numbers the very winkings of men's eyes, punishes transgressors whom he seizes with his deadly noose, and pardons the sins of those who are penitent. In later mythology he has become the God of the sea.
+
+[^gr4_4_12_p2_n3]: Budha, not to be confounded with the great reformer Buddha, is the son of Soma or the Moon, and regent of the planet Mercury. Angára is the regent of Mars who is called the red or the fiery planet. The encounter between Michael and Satan is similarly said to have been as if
+
+[^gr4_4_12_p2_n4]: The As'vins or Heavenly Twins, the Dioskuri or Castor and Pollux of the Hindus, have frequently been mentioned. See p. 36, Note
+
+Thou shouldst have said, 'I will not slay 
+Thy foeman in the coming fray.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1524,6 +2115,17 @@ Seeing that Rāma had arrived together with Lakṣmaṇa (_sahalakṣmaṇam_), 
 
 On **12.25c–d**, **Tilaka** and **Śiromaṇi** explain Sugrīva was abashed due to his defeat (पराभवहेतुकलज्जावान्), while **Bhūṣaṇa** notes that gazing down at the earth is the physical symptom of shame (वसुधामवलोकयन्निति लज्जानुभावः). On **12.26d** (किमिदानीं त्वया कृतम्), **Tilaka** glosses the rhetorical question as `you have done what was improper' (अनुचितमेव कृतमित्यर्थः).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वसुधामवलोकयन्निति लज्जानुभावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । सहलक्ष्मणमागतं तं रामं समीक्ष्य ह्रीमान् पराभवहेतुकलज्जावान्  
+सुग्रीवः वसुधामवलोकयन्सन् दीनमिदमुवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1535,6 +2137,12 @@ On **12.25c–d**, **Tilaka** and **Śiromaṇi** explain Sugrīva was abashed d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For had I then thy purpose known 
+I had not waged the fight alone.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1607,6 +2215,57 @@ not kill Vali, then I would not have come here, to Kishkindha. [4-12-27]
 
 Glossing **12.27a** (तामेव वेलां), **Tilaka** and **Śiromaṇi** take the accusative in the sense of the locative (सप्तम्यर्थे द्वितीया, `at the moment of my departure'), whereas **Bhūṣaṇa** explains it as continuous extent (अत्यन्तसंयोगे द्वितीया, `throughout the time of my plea'). On **12.28c**, **Bhūṣaṇa** glosses करुणं as `compassionately' (सदयम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ह्रीमान्पराभूतत्वात् ।
+
+विक्रमं सालभेदनेन । घातयित्वा युद्धप्रेरणद्वारा । किं कृतम् । अनुचितमेव कृतमित्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तटादवतरन्नहष्टरश्मिर्भवति तथेदानीं किष्किन्धानिर्गमनं वालिनोल्पकालेन नाशहेतुरिति द्योतनार्थमस्ततटादित्युक्तम् । अस्मदेशोदयगिरिः प्रदेशान्तरा पेक्षया अस्तगिरिरित्युक्तमित्यप्याहुः ।  
+निष्पपात । मेरोरुत्तरवासिन अधिकृत्येदमुच्यते । अस्माकमस्तमयपर्वतो मेरोरुत्तर पार्श्वस्थानामुदयगिरिः । तेषामस्तगिरिरस्माकमुदयगिरिः । अतोऽस्तगिरेरपि भानो
+
+आह्वयस्वेति । दर्शयित्वा च विक्रममिति व्यतिरेकोक्तिः । त्वया किं कृतं किं चिन्तितमित्यर्थः । कृतिरनेकार्थः ।
+
+रामानु०–आह्वयस्वेति । विक्रमं दर्शयित्वा, सालभेदनादिनेति शेषः ।  
+तामेव वेलामिति अत्यन्तसंयोगे द्वितीया । ऽवालिनं जहि काकुत्स्थऽ इति प्रार्थनवेलाया मित्यर्थः । ततः तथोक्तं चेत् ।  
+तामेव वेला तस्यामेव वेलायाम् “ वालिनं जहि काकुत्स्थ मया बद्धोऽयमञ्जलिः ” इति मत्प्रार्थनवेलायामित्यर्थः ॥ २७-२९ ॥ अलङ्कारेणेति । अलङ्कारेण हाराद्याभरणेन ।
+
+रामानु०–तामेव वेलां वेलायाम् । ऽवालिनं जहि काकुत्स्थ मया बद्धोयमञ्जलिःऽइति प्रार्थनावेलायाम् वालिनं न निहन्मीति वक्तव्यम् । कुतः शक्तेन त्वया स न हन्यते । ततो नाहमितो व्रज इति वा पाठः ।  
+तस्येति । करुणं सदयम् । अब्रवीत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आह्वयस्वेति मामुक्त्वा दर्शयित्वा च विक्रमम् ।
+
+आह्वयस्वेति । दर्शयित्वा च विक्रममिति व्यतिरेकोक्तिः । त्वया किं कृतं,  
+किं चिन्तितमित्यर्थः । कृतिरनेकार्थः
+
+तामेव वेलामिति । अत्यन्तसंयोगे द्वितीया । "वालिनं जहि काकुत्स्थ" इति  
+प्रार्थनवेलायामित्यर्थः । ततः तथोक्तं चेत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आह्वयस्वेति । विक्रमं सालभेदनम्
+
+तामेव वेलां तस्यामेव वेलायाम् "वालिनं जहि काकुत्स्थ मया बद्धो ऽयमञ्जलिः" इति मत्प्रार्थनवेलायामित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह आह्वयस्वेति । विक्रमं स्वपराक्रमं दर्शयित्वा तालभेदादिना  
+संप्रदर्श्य मामाह्वयस्व इत्युक्त्वा अरिणा घातयित्वा च त्वया किं कृतम्  
+इष्टमनिष्टं वा कृतमिति न विद्म इति तात्पर्यम्
+
+तामिति । तां वेलां मद्गमनसमये वालिनमहं न निहन्मीति तत्त्वतः यथार्थतः  
+त्वया वक्तव्यं ततस्तदा इतो ऽहं न व्रजे व्रजेयम् । तां वेलामित्यत्र  
+सप्तम्यर्थे द्वितीया
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1616,6 +2275,12 @@ Glossing **12.27a** (तामेव वेलां), **Tilaka** and **Śiroma�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Vánar sovereign, lofty-souled, 
+In plaintive voice his sorrows told.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1658,6 +2323,12 @@ in this way. [4-12-28]
 
 As great-souled Sugrīva was speaking thus piteously (_karuṇam_) in a distressed voice (_dīnayā vācā_), Rāghava replied once more (_punar abravīt_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । दीनया वाचा एवं करुणं ब्रुवाणस्य सुग्रीवस्य समीपे राघवः पुनः  
+अब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1667,6 +2338,15 @@ As great-souled Sugrīva was speaking thus piteously (_karuṇam_) in a distress
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Ráma spake: 'Sugríva, list, 
+All anger from thy heart dismissed,
+
+And I will tell the cause that stayed 
+Mine arrow, and withheld the aid.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1718,6 +2398,23 @@ reason may be heard and let the anger be discarded. [4-12-29]
 
 On **12.29**, **Tilaka** specifies that `that arrow' (स बाणः) means the shaft destined to destroy Vālī (वालिसंहारको बाणः). On **12.30**, **Bhūṣaṇa** glosses वेषेण as outward guise (आकल्पेन), प्रमाणेन as stature (औन्नत्येन), and गतेन as gait (गमनेन), showing why Rāma could not tell the two apart.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स बाणो वालिसंहारको बाणः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सुग्रीवेति । येन कारणेन बाणो न विसर्जितः तत्कारणं श्रूयताम्, श्रुत्वा क्रोधश्चापनीयतामिति योजना ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह सुग्रीवेति । हे सुग्रीव येन कारणेन सो ऽयं बाणः मया न  
+विसर्जितस्त्यक्तः तत्कारणं श्रूयताम् अत एव क्रोधः  
+बाणप्रक्षेपाभावजनितकोपः व्यपनीयतां त्यज्यताम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1727,6 +2424,12 @@ On **12.29**, **Tilaka** specifies that `that arrow' (स बाणः) means th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In dress, adornment, port, and height, 
+In splendour, battle-shout, and might,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1764,6 +2467,47 @@ sthaH* = to each other, resemble, you both are there.
 
 “In ornament (_alaṃkāreṇa_), in attire (_veṣeṇa_), in stature (_pramāṇena_), and in gait (_gatena ca_), O Sugrīva, both you and Vālī are identical to one another (_sadṛśau sthaḥ parasparam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेव कारणमाह—अलंकारेणेति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०–कारणं येन अलंकारेण । त्वं च । स्वरेण । विक्रमेण । ततोहम् । इति पाठक्रमः ।  
+वेषेण आकारेण । प्रमाणेन औन्नत्येन । गतेन गमनेन ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अलङ्कारेणेति । अलङ्कारेण हाराद्याभरणेन । वेषेण सुवर्णालङ्करणकृतशोभया । वर्चसा कान्त्या ॥ ४।१२।३०,३१ ॥
+
+नोत्सृजामीत्यादिश्लोकमेकं वाक्यम् । अत्रेतिकरणं द्रष्टव्यम् । द्वयोरपि नौ मूलघातो न स्यादिति हि शरं नोत्सृजामीति सम्बन्धः । उत्सृजामीति भूते लट्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्कारणमेवाह अलङ्कारेणेति । हे सुग्रीव त्वं वाली च अलङ्कारादिना  
+स्वरादिना च परस्परं सदृशौ स्थः अतः व्यक्तिं द्वयोर्विभिन्नलोकप्राप्तिं न  
+उपलक्षये अनुमिनोमि वालिनि मृते त्वमपि तत्स्नेहान्मरिष्यसीति तात्पर्यम् ।  
+वाक्यैः वचनरचनाविशेषैः अत एव वचसा इत्यनेन न पौनरुक्त्यम् ।  
+श्लोकद्वयमेकान्वयि ॥ ४।१२।३०,३१ ॥
+
+तत इति । ततस्तस्मात् रूपसादृश्यात् हेतोः मोहितः मान ऊहितं तर्कितं येन सो  
+ऽहं महावेगं जीवितान्तकरं घोरं शरं नोत्सृजामि । ननु ममापि मरणे तव का  
+क्षतिरित्यत आह सादृश्यात् वालिनिष्ठसुग्रीवप्रतियोगिकसदृशत्वात्  
+तन्मूलकात्तवापि मरणादित्यर्थः, हेतोर्नौ आवयोर्द्वयोर्मूलघातः मूलयोः  
+राज्यप्राप्तिस्त्रीप्राप्तिरूपहेत्वोर्विघातो विनाशो न स्यात् इति  
+विशङ्कितो ऽहमभवमिति शेषः । सदृशभ्रातृमरणे तज्जनितदुःखेन यदि सुग्रीवमृतिः  
+स्यात्तर्हि तद्राज्यप्राप्तिविघातः स्यात् । अतः  
+तद्व्यापारसाध्यसीताप्राप्तिविरहो भवेदिति तात्पर्यम् । अत एव मया कृतः  
+प्रक्षेपाभाव इति शेषः । श्लोकद्वयमेकान्वयि ॥ ४।१२।३२,३३ ॥
+
+त्वयीति । हे वीर अज्ञानात् सदृशभ्रातृवधे सुग्रीवो मरिष्यतीति  
+विचाराभावपूर्वकवालिवधात् लाघवात् अल्पकालतः त्वयि विपन्ने तच्छोकेन मृते  
+सति मम मौढ्यं बाल्यं च ख्यापितं स्यात्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1781,6 +2525,15 @@ Rāma explains that slaying Sugrīva by mistake would have ruined both their cau
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No shade of difference could I see 
+Between thy foe, O King, and thee.
+
+So like was each, I stood at gaze, 
+My senses lost in wildering maze,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1832,6 +2585,22 @@ speech, oh monkey, I could not mark any difference. [4-12-31]
 
 On **12.32a** (मोहितः), **Tilaka** and **Bhūṣaṇa** address the theological objection: how could the omniscient Lord be bewildered, or why did Vālī not wear his golden necklace (काञ्चनमालारूपो वालिनो विशेषोऽस्ति)? **Bhūṣaṇa** answers that Vālī had left his divine necklace behind in haste, while **Tilaka** notes Vālī's lifespan was not yet exhausted (वालिन आयुर्दायाप्त्या) and Rāma spoke thus to console Sugrīva.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वर्चः शरीरकान्तिः । वां युवयोः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वर्चसा तेजसा । प्रेक्षितेन निर्गमनं सम्भवति ॥ १६-२९ ॥ आह्वयस्वेति । विक्रमं सालभेदनम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वर्चसा तेजसा प्रेक्षितेन वीक्षणेन वाक्यैः भाषणैः व्यक्तिं विशेषम् । तत  
+इति । मोहितः सञ्जातमोहः, विशेषानभिज्ञ इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1841,6 +2610,15 @@ On **12.32a** (मोहितः), **Tilaka** and **Bhūṣaṇa** address the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Nor loosened from my straining bow 
+A deadly arrow at the foe,
+
+Lest in my doubt the shaft should send 
+To sudden death our surest friend.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1883,6 +2661,11 @@ annihilating arrow of mine as I was confused in the similarity of your personali
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Therefore, O best of Vānaras (_vānarottama_), bewildered by your similarity of form (_rūpasādṛśyān mohitaḥ_), I did not loose (_notsṛjāmi_) this dreadful arrow of mighty speed (_mahāvegam śaram_) that destroys foes (_śatrunibarhaṇam_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मोहित इति । नन्विदमनुचितं यद्भगवतो मोहः । अमोहे मोह इत्यनृतकथनं च । किं च पलायनसमये ऋष्यमूकाभिमुखधावनेन व्यक्तिरस्त्येवेति चेन्न । वालिन आयुर्दायासामर्थ्या तथाकारणेऽपि सुग्रीवसंतोषाय स्वस्मिन्मानुष्यबुद्ध्यनुत्पादाय चात्मनि मोहोत्प्रेक्षया समाधानादक्षतेः । मोहित इत्यस्येवेति शेषः । ईदृशे विषय एवंविधानृतवचनं न दोषायेत्यप्यनेन ध्वनितम् । नोत्सृजामि नोदसृजम् ।
 </details>
 </details>
 
@@ -1947,6 +2730,29 @@ life-taking arrow, otherwise the basic object of ours will be ruined, isn't it. 
 
 On **12.33c** (मूलघातो न नौ स्याद्धि), **Tilaka** and **Bhūṣaṇa** explain that if Sugrīva had been slain by mistake, the root cause of both their goals—Sugrīva's kingdom and Rāma's recovery of Sītā—would have been destroyed (तव नाशेन मूलघातो न स्यान्मा भूदित्येतदर्थं). On **12.34b**, **Tilaka** glosses लाघवात् as rashness (चापल्यात्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विशङ्कितः शङ्कावान् । हि निश्चयेन नावावयोर्द्वयोरपि त्वन्नाशेन मूलघातो न स्यान्मा भूदित्येतदर्थं मया कृतः शरानुत्सर्ग इति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वसुधामवलोकयन्निति लज्जानुभावः ।  
+नोत्सृजामीत्यादि श्लोकमेकं वाक्यम् । अत्रेतिकरणं द्रष्टव्यम् । द्वयोरपि नौ मूलघातो न स्यादिति हि शरं नोत्सृजामीति सम्बन्धः । उत्सृजामीति भूते लट् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नोत्सृजामीत्यादिसार्धश्लोक एकान्वयः । अन्ते इतिकरणं द्रष्टव्यम् ।  
+द्वयोपरि नौ मया मूलघातो न कृतः स्यादिति हि शरं नोत्सृजामि  
+नोत्सृष्टवानस्मीति योजना । ननु काञ्चनमालारूपो वालिनो विशेषो ऽस्ति ।  
+सत्यम्, तस्मिन् दिने तन्न धृत्वा गतवानिति ज्ञेयम् । यद्यप्यत्र  
+मत्तत्वभोगचिह्नाश्रान्तत्वपुरनिर्गतत्वादिकं वाल्यसाधारणमस्ति, समीपस्था  
+हनुमदादयश्च प्रष्टुं शक्याः, स्वयं च सूक्ष्मज्ञः, "प्रेक्षितज्ञास्तु  
+कोसलाः" इत्युक्तेः । तथापि "त्वया मया च कुन्त्या च" इति न्यायेन  
+साधारण्यं परिहर्तुं दृष्टहेतून् कांश्चिदुक्तवान् राम इति ज्ञेयम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1956,6 +2762,12 @@ On **12.33c** (मूलघातो न नौ स्याद्धि), **Til
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O, if this hand in heedless guilt 
+And rash resolve thy blood had spilt,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2016,6 +2828,18 @@ isn't it. [4-12-34]
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Through every land, O Vánar King, 
+My wild and foolish act would ring,
+
+Sore weight of sin on him must lie 
+By whom a friend is made to die;
+
+And Lakshman, I, and Sítá, best 
+Of dames, on thy protection rest.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] दत्ताभयवधो नाम पातकं महदद्भुतम् ।  
@@ -2072,6 +2896,29 @@ are our shelterer in this forest. [4-12-35, 36a]
 
 On **12.35–36**, **Tilaka** and **Śiromaṇi** note that slaying one who has been granted sanctuary is a notorious mortal sin (दत्तमभयं यस्मै स दत्ताभयस्तस्य वधो महत्पातकमिति नाम प्रसिद्धम्), and since Rāma, Lakṣmaṇa, and Sītā all depend on Sugrīva (त्वदधीना वयं सर्वे), Sugrīva must not doubt Rāma.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मा माशङ्कीरित्याबाधायां द्वित्वम् ॥ ३६
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+टी०-विपक्षे बाधक माह-मूलवात इति । मूलम् आवयोरशत्रुनिबर्हणकलत्रप्रातिलक्षणम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दोषान्तरमाह दत्तेति । दत्तमभयं यस्मै तस्य वधः महत्पातकम् अत एव अद्भुतं  
+सर्वेषामाश्चर्यं भविष्यति । अर्धं पृथक् । न केवलं पातकमेव त्वद्वधे  
+ऽस्मत्कार्यध्वंसो ऽपि भवेदित्याह अहमिति । लक्ष्मणः सीता च वयं च सर्वे  
+त्वदधीनाः अत एव अस्मिन्वने अहं न जहाति तत् शरणं रक्षको भवान् । एतेन  
+त्वदभावे ऽस्माकं रक्षापि न स्यादिति सूचितम् । "अस्मदो द्वयोश्च"  
+इत्यनुशासनादेकस्मिन्नपि रामे बहुवचनप्रयोगः । अर्धद्वयमेकान्वयि
+
+तस्मादिति । तस्मात् वालिकर्तृकवैरत्यागाभावात् हेतोः भूयस्त्वं युध्यस्व  
+मा मां मा शङ्कीः अयं नागमिष्यतीत्याशङ्कां न कृथाः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2089,6 +2936,18 @@ Promising to fell Vālī with a single arrow within the hour, Rāma has Lakṣma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On, warrior! for the fight prepare; 
+Nor fear again thy foe to dare.
+
+Within one hour thine eye shall view 
+My arrow strike thy foeman through;
+
+Shall see the stricken Báli lie 
+Low on the earth, and gasp and die.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2140,6 +2999,20 @@ squirming on the ground. [4-12-36, 37],
 
 On **12.37**, **Śiromaṇi** explains that within this very hour of renewed combat (तत्कर्तृकपुनर्युद्धसमये), Sugrīva will behold Vālī struck down by a single shaft and writhing on the ground (महीतले चेष्टमानं). On **12.38**, **Bhūṣaṇa** glosses अभिज्ञानम् as a distinguishing mark (चिह्नम्) for close combat.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथा । तथेति शेषः ।  
+२६ ॥ तामेव वेलाम् । सप्तम्यर्थे द्वितीया । वालिना युद्धप्रेरणवेलायाम् । ततस्तदेत्यर्थः । इतः । ऋष्यमूकवनादित्यर्थः ।  
+३३ ॥ मूलघातमेव दर्शयति—त्वयीति । मया विपन्ने मद्व्यापारतो नाशिते । अज्ञानमनिश्श्वयप्रवृत्तिः । लाघवाच्चापल्यात् ।  
+३४ ॥ बाधकान्तरमाह—दत्तमभयमस्मै स दत्ताभयस्तस्य वधो महत्पातकमिति नाम प्रसिद्धम् । स्वमूलघातमप्याह—अहमिति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतदिति । एतन्मुहूर्ते त्वत्कर्तृकपुनर्युद्धसमये मया एकेनेपुणा निरस्तमत  
+एव महीतले चेष्टमानं वालिनं त्वं पश्य
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2149,6 +3022,15 @@ On **12.37**, **Śiromaṇi** explains that within this very hour of renewed com
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But come, a badge about thee bind, 
+O monarch of the Vánar kind.
+
+That in the battle shock mine eyes 
+The friend and foe may recognize.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2192,6 +3074,19 @@ identified when you are engaged in duel. [4-12-38]
 
 “Make a token of recognition (_abhijñānam kuruṣva_) for yourself (_ātmanaḥ_), O lord of Vānaras, whereby I may recognize you (_yena tvām abhijānīyām_) when you have entered into single combat (_dvandvayuddham upāgatam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नोत्सृजामीत्यादिसार्धश्लोक एकान्वयः । अन्ते इतिकरणं द्रष्टव्यम् । द्वयोरपि नौ मया मूलघातो न कृतः स्यादिति हि शरं नोत्सृजामि नोत्सृष्टवानस्मीति योजना । ननु काञ्चनमालारूपो वालिनो विशेषोस्ति । सत्यम्; तस्मिन् दिने तन्न धृत्वा गतवानिति ज्ञेयम् । यद्यप्यत्र मत्तत्वभोगचिह्नाश्रान्तत्वपुरनिर्गतत्वादिकं बाल्यसाधारणमस्ति । समीपस्था हनुमदादयश्च प्रष्टुं शक्याः स्वयं च सूक्ष्मज्ञः, ऽप्रेक्षितज्ञास्तु कोसलाःऽ इत्युक्तेः । तथापि ऽत्वया मया च कुन्त्या चऽ इति न्यायेन साधारण्यं परि हर्तु दृष्टहेतून् कांश्चिदुक्तवान् राम इति ज्ञेयम् ॥ ३२-३६ ॥ तस्मादिति । मा मा शाङ्कीरिति, मा मां प्रति मा शाङ्कीः शाङ्कां मा कुरु । व्यत्ययेन परस्मै पदम् ।  
+अभिज्ञानं चिह्नम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभिज्ञानमिति । येन द्वन्द्वयुद्धमुपागतं त्वामहमभिजानीयां भ्रातृमरणजनितं  
+महत् दुःखमस्मिन्न भविष्यतीति निश्चिनुयां तत् आत्मनो ऽभिज्ञानम्  
+अतिशोकानुत्पत्त्यभिज्ञापकचिह्नं कुरुष्व
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2201,6 +3096,15 @@ identified when you are engaged in duel. [4-12-38]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Come, Lakshman, let that creeper deck 
+With brightest bloom Sugríva's neck,
+
+And be a happy token, twined 
+Around the chief of lofty mind.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2255,6 +3159,21 @@ this noble souled Sugreeva be garlanded with that." So said Rama to Lakshmana. [
 
 On **12.39a–b** (गजपुष्पीमिमां फुल्लां), **Tilaka** and **Bhūṣaṇa** identify the _gajapuṣpī_ as the flowering _nāgapuṣpī_ creeper (नागपुष्पी लता), which is called `auspiciously marked' (शुभलक्षणाम्) because it heralds imminent victory (शुभं सम्यक्सूचयतीति). On **12.40d** (व्यसर्जयत्), all three commentators note the verb means Lakṣmaṇa tied or draped the garland (समर्पितवानित्यर्थः, **Tilaka**; अबध्नात्, **Śiromaṇi**; बद्धवान्, **Bhūṣaṇa**).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गजपुष्पीं नागपुष्पीं नाम लताम् ।
+
+धीक्षणेन । वाक्यैः भाषणैः । व्यक्तिं विशेषम् । तत इति । मोहितः सञ्जातमोहः; विशेषानभिज्ञ इत्यर्थः ।  
+वेषेण सुवर्णालङ्करणकृतशोभया । वर्चसा कान्त्या ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रकारमाह गजपुष्पीमिति । हे लक्ष्मण फुल्लां  
+शुभलक्षणामतिशोकानुत्पादकत्वेन शुभप्रापिकां गजपुष्पीं महात्मनः सुग्रीवस्य  
+कण्ठे कुरु । एतेन गजपुष्पीनिबद्धानामतिशोको न भवतीति सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2264,6 +3183,15 @@ On **12.39a–b** (गजपुष्पीमिमां फुल्लां
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Upon the mountain slope there grew 
+A threading creeper fair to view,
+
+And Lakshman plucked the bloom and round 
+Sugríva's neck a garland wound,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2310,6 +3238,13 @@ mountain, and slung it like a garland around the neck of that Sugreeva. [4-12-40
 
 Thereupon Lakṣmaṇa plucked that flower-laden _gajapuṣpī_ creeper (_kusumāyutām gajapuṣpīm tām_) growing on the mountain slope (_giritaṭe jātām_) and draped it around his neck (_tasya kaṇṭhe vyasarjayat_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः रामाज्ञापनानन्तरं गिरितटे जातां कुसुमायुतां  
+पुष्पैर्व्याप्तां तां शुभां गजपुष्पीं लक्ष्मण उत्पाट्य तस्य कण्ठे  
+व्यसर्जयत् अबध्नात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2319,6 +3254,18 @@ Thereupon Lakṣmaṇa plucked that flower-laden _gajapuṣpī_ creeper (_kusum�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Graced with the flowery wreath he wore, 
+The Vánar chief the semblance bore
+
+Of a dark cloud at close of day 
+Engarlanded with cranes at play,
+
+In glorious light the Vánar glowed 
+As by his comrade's side he strode.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2374,6 +3321,21 @@ With that creeper clinging to his neck (_latayā kaṇṭhasaktayā_), that glor
 
 On **12.41**, **Tilaka** explains the double simile: tawny-bodied Sugrīva wearing the white-blossomed _nāgapuṣpī_ creeper (शुक्लपुष्पनागपुष्पीलतया) around his neck shone like a dark rain-cloud tinged with red twilight (संध्यानुषहिततोयद इव) encircled by a white garland of cranes (बलाकानां मालयेव) as they marched back to Kiṣkindhā.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमत्किष्किन्धाकाण्डे  
+द्वादशः सर्गः ॥ १२ ॥
+
+ससन्ध्य इव तोयद इति । सुग्रीवस्य हेमपिङ्गलत्वादिति भावः । अस्मिन् सर्गे  
+सार्धद्विचत्वारिंशच्छ्लोकाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स सुग्रीवः कण्ठसक्तया कण्ठे संबद्धया तया गजपुष्पीलतया बलाकानां  
+मालया ससंध्यः संध्यारागसहितः तोयदो मेघ इव शुशुभे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2383,6 +3345,12 @@ On **12.41**, **Tilaka** explains the double simile: tawny-bodied Sugrīva weari
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, still on Ráma's word intent, 
+His steps to great Kishkindhá bent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2431,6 +3399,26 @@ emboldened by Rama's words, and he again advanced to Kishkindha with Rama, and r
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Resplendent in bodily form (_vibhrājamāno vapuṣā_) and composed by Rāma&#x27;s words (_rāmavākyasamāhitaḥ_), he went together with Rāma (_jagāma saha rāmeṇa_) and reached Kiṣkindhā once more (_kiṣkindhām punar āpa saḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने द्वादशः सर्गः ॥ १२ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां द्वादशः सर्गः ॥ १२ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विभ्राजमान इति । रामवाक्यसमाहितः रामवचने आस्थावान् वपुषा विभ्राजमानः  
+सुग्रीवः रामेण सह किष्किन्धां पुनर्जगाम
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ किष्किन्धाकाण्डे  
+द्वादशः सर्गः
 </details>
 </details>
 

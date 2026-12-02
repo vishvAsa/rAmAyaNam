@@ -66,6 +66,11 @@ _________________
 
 Hearing that Nikumbha had been slain and Kumbha struck down (_vinipātitam_), Rāvaṇa, filled with supreme indignation (_paramāmarṣī_), blazed up like a fire.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ मकराक्षनिर्गमोष्टसप्ततितमे, प्रथमपक्षे अयं दशम्यां प्रातः, द्वितीयपक्षे तु दशम्यां प्रातरारभ्य कम्पनवधप्रहस्तवधरावणमुकुटभङ्गकुम्भकर्णप्रबोधतद्वधाः, अथापराह्ने ब्रह्मास्त्र -बन्धः रात्रौ तन्मोक्षलङ्कादहनकुम्भनिकुम्भयूपाक्षशोणिताक्षप्रजङ्घ कम्पनमकराक्षवधाः- निकुम्भं चेत्यादि ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -105,6 +110,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Overwhelmed (_parimūrcchitaḥ_) by both wrath and grief, the _rākṣasa_ lord (_nairṛtaḥ_) urged on Khara&#x27;s broad-eyed son, Makarākṣa:
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परिमूर्च्छितः व्याप्तः ॥ २-५ ॥
 </details>
 </details>
 
@@ -276,6 +286,11 @@ to bring a chariot and the army swiftly.
 
 Khara&#x27;s son spoke these words to the commander of the forces (_balādhyakṣam_) standing nearby: “Let a chariot be brought swiftly (_tūrṇam_), and let the army be led forth in haste (_tvarāt_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्वरातूत्वरया ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -329,6 +344,11 @@ to his proximity.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing those words of his, the night-ranging commander of the army (_balādhyakṣaḥ_) brought both the chariot (_syandanam_) and the troop right before him.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रत्यपादयत् प्रापयत् ॥ ७ ॥
 </details>
 </details>
 
@@ -385,6 +405,11 @@ charioteer to drive forward the chariot quickly to the battle-field.
 
 Circumambulating the chariot and mounting it (_samāruhya_), the night-ranger urged on his charioteer (_sūtam_): “Drive the chariot swiftly forward!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आवह चोदय । अत्रेतिकरणं द्रष्टव्यम् ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -430,6 +455,11 @@ begin your fight before my presence."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Makarākṣa spoke thus to all those _rākṣasas_: “Do all of you fight (_prayudhyadhvam_) in front of me (_purastān mama_), O _rākṣasas_!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथतानित्यादिचतुःश्लोक्येकान्वया ॥ ९ – १२ ॥
 </details>
 </details>
 
@@ -695,6 +725,13 @@ Makaraksha.
 
 **15:** —those huge-bodied demons surrounded the huge-bodied son of Khara (_kharātmajam_) and marched forth in joy, making the earth tremble (_cālayanto vasundharām_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समागताः समाजग्मुः ॥ १३ ॥
+
+ते कामरूपिण इत्यादिश्लोकद्वयमेकान्वयम् ॥ १४–१६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -817,6 +854,11 @@ flag-staff of that demon also suddenly fell down by the will of the province.
 
 Then the goad (_pratodaḥ_) slipped from his charioteer&#x27;s hand, and by fate (_daivāt_) that _rākṣasa_&#x27;s banner-staff suddenly fell down.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+करात्तस्य आत्तकरस्य वशीकृतकरस्य । लघुहस्तस्येति यावत् ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -865,6 +907,11 @@ with flurried feet and went timidly, with tears in their eyes.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 His horses yoked to the chariot lost their spirited stride (_vikramavarjitāḥ_); stumbling with faltering hooves (_caraṇair ākulaiḥ_), they plodded on dejectedly with tearful faces (_sāsramukhāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विक्रमवर्जिताः विविधपदन्यासविरहिताः । प्रथममाकुलैश्चरणैर्गत्वा पश्चाद्ययुरित्यर्थः ॥ १८ ॥
 </details>
 </details>
 
@@ -915,6 +962,11 @@ fearful dust-storm blew forth.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 At the marching forth (_niryāṇe_) of that fierce and evil-minded Makarākṣa, a harsh and dreadful wind (_kharadāruṇaḥ pavanaḥ_) blew, laden with dust (_sapāṃsuḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सपांसुः अतएव खरदारुणः खरः परुषः दारुणो भयंकरश्च ॥ १९ ॥
 </details>
 </details>
 
@@ -1050,6 +1102,11 @@ son of Khara (as follows):
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Dark in hue as rain-clouds, elephants, or buffaloes (_ghanagajamahiṣāṅgatulyavarṇāḥ_), and scarred repeatedly in the van of battle by maces and swords, those battle-skilled night-rangers roamed about again and again, shouting, “I first! I first (_aham aham iti_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तानीत्यादिश्लोकद्वयमेकान्वयं । असकृद्गदासिभिन्ना इत्यनेन शौर्यातिशयः सूचितः । युद्धकौशलाः युद्धकुशलाः । स्वार्थेण् । अहमहमिति वदन्तः । अचिन्त्य निर्गता इति पूर्वेण संबन्धः ॥ २० – २१ ॥
 </details>
 </details>
 

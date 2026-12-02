@@ -50,6 +50,11 @@ Vālmīki arrives at Naimiṣa with his disciples, builds secluded leafy huts st
 
 While that supremely wondrous sacrifice of such splendor was in progress (_vartamāne tathābhūte yajñe ca paramādbhute_), the eminent sage Vālmīki (_vālmīkir munipuṅgavaḥ_) swiftly arrived together with his disciples (_saśiṣya ājagāmāśu_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तथाभूते प्रागुक्तप्रकारं प्रवृत्ते ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -81,6 +86,16 @@ While that supremely wondrous sacrifice of such splendor was in progress (_varta
 
 Beholding that divine-looking sacrifice of marvelous aspect (_divya-saṅkāśaṃ yajñam adbhuta-darśanam_), he built auspicious leafy huts (_cakāra uṭajāñ chubhān_) in a secluded spot beside the sages’ enclosures (_ekānte ṛṣi-vāṭānām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+‘एकान्ते ऋषिवाटानाम्’ इति पाठे समीपे इति शेषः । ‘ऋषिसङ्घातः’ इति पाठे वाल्मीकिना सहागतो ऋषिसमूह इत्यर्थः । उटजानिति बहुवचनं बहुशिष्यत्वात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऋषिवाटानामिति । समीप इति शेषः । उटजानिति बहुवचनं बहुशिष्यत्वात् ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -111,6 +126,16 @@ Beholding that divine-looking sacrifice of marvelous aspect (_divya-saṅkāśa�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And many fine carts filled with fruits and roots (_śakaṭāṃś ca bahūn pūrṇān phala-mūlaiś ca śobhanān_) were stationed not far away in Vālmīki’s lovely enclosure (_vālmīki-vāṭe rucire sthāpayann avidūrataḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शकटानन्नादिपूर्णान्फलमूलांश्च शोभनान्सर्वतोरुचिरे वाल्मीकिवाटेऽस्थापयन्नित्यर्थः । रुचिरोऽभूदिति शेष इति कतकव्याख्यानुसारो पाठो मृग्यः कचित् । ‘शकटैर्बहुभिः पूर्णैः फलमूलैश्च शोभनैः । वाल्मीकिवाटो रुचिरः शोभयन्निव सर्वतः ॥ ’ इति पाठः स इत्यन्ये ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रुचिर इति । अभूदिति शेषः ॥ ३-६ ॥
 </details>
 </details>
 
@@ -177,6 +202,11 @@ _________________
 
 He spoke to his two delighted disciples (_sa śiṣyāv abravīd dhṛṣṭau_): “Go forth, both of you, with collected minds (_yuvāṃ gatvā samāhitau_), and sing the entire Rāmāyaṇa poem (_kṛtsnaṃ rāmāyaṇaṃ kāvyam_) with supreme joy (_gāyethāṃ parayā mudā_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शिष्यौ कुशलवौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -207,6 +237,11 @@ He spoke to his two delighted disciples (_sa śiṣyāv abravīd dhṛṣṭau_)
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “—in the sacred enclosures of the sages (_ṛṣi-vāṭeṣu puṇyeṣu_), in the dwellings of brahmins (_brāhmaṇāvasatheṣu ca_), along the streets and royal highways (_rathyāsu rājamārgeṣu_), and in the pavilions of the kings (_pārthivānāṃ gṛheṣu ca_)—”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रथ्यासूउपमार्गेषु ।
 </details>
 </details>
 
@@ -247,6 +282,16 @@ Vālmīki directs the boys to sing especially at Rāma’s gate and before the p
 
 “At the gate of Rāma’s pavilion (_rāmasya bhavana-dvāri_) and where they perform the sacrificial rite (_yatra karma ca kurvate_), and right before the officiating priests (_ṛtvijām agrataś caiva_)—there especially must you sing (_tatra geyaṃ viśeṣataḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्र कर्म । अश्वमेधयाग इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यत्र कर्म चेति । अश्वमेधयाग इत्यर्थः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -277,6 +322,16 @@ Vālmīki directs the boys to sing especially at Rāma’s gate and before the p
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Tasting again and again (_āsvādyāsvādya_) these varied, sweet fruits (_imāni ca phalāny atra svādūni vividhāni ca_) grown upon the mountaintops here (_jātāni parvatāgreṣu_), let the two of you sing (_gāyatām_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अत्रास्मद्व्राटसमीपपर्वताग्रे विद्यमानानि फलान्यास्वाद्य गायताम् । लोट्प्रथमपुरुषद्विवचनम् । यदायदा श्रमस्तदातदा भवन्ताविति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अत्रास्माकं वाटे । विद्यमानान्यास्वाद्य । गायतामिति लोट् प्रथमपुरुषद्विवचनं । यदा यदा श्रमः तदा तदैवं कुरुतं । भवन्ताविति शेषः ॥ ८ ॥
 </details>
 </details>
 
@@ -312,6 +367,16 @@ _________________
 
 “Having eaten these fruits and savory roots (_bhakṣayitvā phalāni vai mūlāni ca sumṛṣṭāni_), dear boys, you shall feel no fatigue (_na yāsyathaḥ śramaṃ vatsau_), and you shall lodge outside the city (_nagarād bahir āsyathaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+फलानि भुक्त्वा न श्रमं यास्यथो नापि रागात्कण्ठमाधुर्यात्परिहास्यथः । ‘नगराद्वहिरास्थथः’ इति पाठे रात्रिकाले इति शेषः । उटजेष्वित्यर्थः । आस्यथोऽवतिष्ठेताम् । आसेरार्षे श्यन्परस्मैपदे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नगराद्बहिरास्यथः । क्षत्रियकुलेष्विति शेषः । नगराद्बहिः उटज इत्यर्थः । आस्यथः अधितिष्ठतमिति यावत् । आसेच्छान्दसः श्यन् परस्मैपदं च ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -346,6 +411,16 @@ _________________
 
 “If King Rāma should summon you to listen (_yadi śabdāpayed rāmaḥ śravaṇāya mahīpatiḥ_), then in the presence of the seated sages (_ṛṣīṇām upaviṣṭānām_) let your singing commence (_tato geyaṃ pravartatām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शब्दापयेदाह्वययेत् । ऋषीणामग्रे इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शब्दापयेत् आह्वयेत् ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -379,6 +454,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Twenty sargas each day (_divase viṃśatiḥ sargāḥ_) are to be sung with a sweet voice (_geyā madhurayā girā_), in the manifold measures (_pramāṇair bahubhis tatra_) just as I instructed you of old (_yathoddiṣṭā mayā purā_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र रामायणे । बहुभिः सर्गप्रमाणैर्यथा मया पुरा सर्गा उद्दिष्टाः तेषु सर्गेषु दिवसे दिवसे विंशतिसर्गा गेयाः ॥ ११-१२ ॥
 </details>
 </details>
 
@@ -453,6 +533,11 @@ _________________
 
 “If Kākutstha should ask, ‘Whose boys are you two?’ (_yadi pṛcchet sa kākutstho yuvāṃ kasyeti dārakau_), speak thus to the lord of men (_brūtam evaṃ narādhipam_): ‘We are disciples of Vālmīki’ (_āvāṃ vālmīki-śiṣyau svaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आवां वाल्मीकिशिष्यौ स्व इत्येवं ब्रूतं नामुकदारकाविति ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -487,6 +572,11 @@ _________________
 
 “Modulating these sweet lute-strings (_imās tantrīḥ sumadhurāḥ_) and the fret-board of wondrous resonance (_sthānaṃ vāpūrva-darśanam mūrcchayitvā_), sing most sweetly (_sumadhuraṃ gāyatām_), free from all anxiety (_vigata-jvarau_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इमास्तन्त्रीरिति । वीणाशिरा इत्यर्थः । अपूर्वदर्शनं अपूर्वस्वराणां दर्शनं यत्र तत्तथा तादृशं स्थानं षड्जादिस्वरभेदसिद्धये वीणादण्डोपरि कल्पितं शिराणां स्पर्शविशेषसिद्धिप्रयोजनस्थानपङ्किः स्थानमित्युच्यते । तद्वा मूर्च्छयित्वा तत्र वा नादव्याप्तिं कृत्वा ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -517,6 +607,22 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “The singing should proceed from the very beginning (_ādi-prabhṛti geyaṃ syāt_), and never in disregard of the king (_na cāvajñāya pārthivam_); for by dharma a king is indeed the father of all beings (_pitā hi sarva-bhūtānāṃ rājā bhavati dharmataḥ_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निःसृतं भवति ।  
+१२ ॥ तावद्दत्तमेवाभ्यदृश्यत ।  
+१४ ॥ ‘नास्मरंस्तादृशं यज्ञं न चाप्यासीत्कदाचन’ इति पाठे तादृशयज्ञ इतः पूर्वं नासीदित्याहुरिति शेषः ।  
+१६ ॥ उक्त एवार्थ आदरादभ्यस्यते—न शक्रस्येति ।  
+१८ ॥ वर्तते न च हीयते । संवत्सरात्परमपीति शेषः । पुनः पुनरश्वमेधः प्रावर्ततेत्यर्थः । तावत्पर्यन्तमेकाश्वमेधदीक्षेत्यन्ये ।  
+१९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये उत्तरकाण्डे द्विनवतितमः सर्गः ।  
+अथ यज्ञार्थमागतेन वाल्मीकिना कुशलवयो रामायणगाने नियोगः-वर्तमाने इति । तथाभूत उक्तप्रकारे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आदिप्रभृतीति संक्षेपमारभ्येत्यर्थः । पार्थिवं न चावज्ञायेति । तत्समीपे स्थलान्तर इव लीलापरिहासादिकं न कर्तव्यमित्यर्थः । तत्र हेतुः-पिता हि सर्वभूतानामिति ॥ १५-१८ ॥
 </details>
 </details>
 
@@ -667,6 +773,11 @@ Thus directed by that sage (_sandiṣṭau muninā tena_), both those sons of Ma
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Receiving into their hearts that wondrous utterance spoken then by the sage (_tām adbhutāṃ tau hṛdaye kumārau niveśya vāṇīm ṛṣi-bhāṣitāṃ tadā_), those two eager princes passed the night together (_samutsukau tau samam ūṣatur niśām_), just as the twin Aśvins received the treatise of Bhārgava’s wisdom (_yathāśvinau bhārgava-nīti-saṃhitām_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नीतिसंहितां अश्विनाविव तौ तां वाणीं हृदये निवेश्य । श्वो गातव्यां स्मृत्वेत्यर्थः । निशां निशायां । सममिति । ऋषिभिरित्यर्थः । सममूषतुरिति च पाठः । भार्गव-नीतिसंस्कृतौ इति पाठान्तरे तु वाल्मीकिशिक्षितावित्यर्थः ॥ १९ ॥
 </details>
 </details>
 

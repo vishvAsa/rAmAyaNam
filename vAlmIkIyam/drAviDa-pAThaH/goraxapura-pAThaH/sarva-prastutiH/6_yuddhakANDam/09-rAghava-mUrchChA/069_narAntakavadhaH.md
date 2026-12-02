@@ -132,6 +132,16 @@ and uncles) has been killed. But good persons like you do not lament as you are 
 
 “Truly indeed (_evam eva_) our middle father (_nas tātamadhyamaḥ_) of mighty valor has been slain; yet noble men (_satpuruṣāḥ_), O King, do not lament as you do!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवमेव देवदानवदर्पहा कालाग्निप्रतिम इत्यायुक्तप्रकारेण महावीर्यो हतः । दैवादिति शेषः । सत्पुरुषाः शूराः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तातमध्यमः तातेषु मध्यमः मध्यमपितेत्यर्थः । एवमेव महावीर्यः त्वदुक्तप्रकारेणैव महावीर्यः । हतः । दैवादिति शेषः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -183,6 +193,16 @@ lamenting about yourself, as a common person?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Surely you alone are a match even for the three worlds (_tribhuvanasyāpi paryāptas tvam asi_), O Lord! Why then, like an ordinary man (_prākṛta iva_), do you grieve over yourself in such a manner (_śocasy ātmānam īdṛśam_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ईदृशं त्रैलोक्यविजयसमर्थम् । शोचसि शोकवन्तं करोषि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ईदृशमिति शोकक्रियाविशेषणं । आत्मानं उद्दिश्येति शेषः ॥ ३ ॥
 </details>
 </details>
 
@@ -237,6 +257,13 @@ cloud."
 
 Yours is the javelin bestowed by Brahmā (_brahmadattāsti te śaktiḥ_), your armor, shaft, and bow, and your chariot yoked with a thousand mules (_sahasrakharasaṃyuktaḥ_) and thundering like a storm-cloud (_meghasamasvanaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ब्रह्मदत्तेत्यादिश्लोकद्वयमेकान्वयम् ॥ विशस्त्रेण निरायुधेन ॥ ४–६ ॥
+
+नरकोत्र सिंहिकायां विप्रचित्तेर्जातेषु वातापिप्रमुखेष्वन्यतमः । वातापिर्नमुचिश्चैव इल्वलः सृमरस्तथा । अन्धको नरकश्चैव कालनाभस्तथैव च इत्युक्तेः ॥ नतु कृष्णहतो भूसुतो नरकासुरः । तस्य वाल्मीकिप्रबन्धनिर्माणकाले असंजातत्वात् ॥ ७-८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -289,6 +316,22 @@ various types of weapons. As such, you can punish Rama, when endowed with all we
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 For time and again (_asakṛd hi_) gods and dānavas have been slaughtered by you with your weapons (_tvayā śastreṇa viśastāḥ_); endowed with every weapon (_sarvāyudhasampannaḥ_), you ought to chastise Rāghava (_rāghavaṃ śāstum arhasi_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+असकृत्त्वया विशस्ता इत्यन्वयः । ऽवित्रस्ताःऽ इति
+
+दृष्ट्येत्यन्वयः ।  
+११ ॥ अहं नास्मि । अहमपि मृतप्राय इत्यर्थः । सुरासुरात्सुरासुरेभ्यः ।  
+१३ ॥ वज्रनिष्पेषस्तदाघातोऽपि यस्य व्यसनं दुःखं न कुर्यात् ।  
+१५ ॥ लब्धलक्षा लब्धावस्राः ।  
+१६ ॥ जीविते नास्ति मे मतिः । सजीवतावस्थाने बुद्धिर्नास्तीत्यर्थः ।  
+१८ ॥ भ्रातृनित्यनेन खरादयोऽप्यनुस्मृता इति ज्ञायते ।  
+२१ ॥ यावद्यदारभ्य कुम्भकर्णप्रहस्तयोर्दारुणोऽयं विनाश उत्पन्नस्तावत्तदारभ्य विभीषणवचो मां व्रीडयतीत्यर्थः । इष्टं भ्रातृवचो न गृहीतमिति लज्जितोऽस्मीत्यर्थः ।  
+२२ ॥ अपि च धार्मिकस्य निष्कासनफलमिदमित्याह—तस्यायमित्यादि ।  
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डेऽष्टषष्टितमः सर्गः ।  
+एवमिति । विलपमानस्य विलपतः । श्रुत्वा । विलापमिति शेषः ।
 </details>
 </details>
 
@@ -396,6 +439,11 @@ Namuchi, Ilwala, Shrimara, Andhaka and Kalanabha.
 
 “Just as Śambara [was felled] by the king of the gods (_śambaro devarājena_) and Naraka by Viṣṇu (_narako viṣṇunā yathā_), so today shall Rāma lie low (_tathādya śayitā rāmaḥ_), struck down by me in battle (_mayā yudhi nipātitaḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नरको विष्णुनेति । अयं सिंहिकायां विप्रचित्तेर्जातो नरको भौमान्नरकात्कृष्णहतादन्य इति तीर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -432,6 +480,11 @@ Namuchi, Ilwala, Shrimara, Andhaka and Kalanabha.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing the words of Triśiras, Rāvaṇa, lord of the rākṣasas, impelled by Time (_kālacoditaḥ_), deemed himself as though reborn (_punar jātam ivātmānaṃ manyate_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुनर्जातमिवात्मानं मन्यते । त्रिशिरसो वचनमात्रेण संतुष्टो बभूव । ननु कुम्भकर्णसाध्येऽर्थे कथं रावणस्य तस्माज्जयप्रत्याशया संतोषस्तत्राह-कालचोदित इति । तन्नाशप्रवृत्तकालात्मकभगवत्प्रेरणया पुनस्तस्य युद्धबुद्ध्यनुपरम इत्यर्थः ।
 </details>
 </details>
 
@@ -484,6 +537,11 @@ rejoiced of war.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing the words of Triśiras, Devāntaka and Narāntaka, and the fiery Atikāya as well (_atikāyaś ca tejasvī_), became jubilant for battle (_babhūvur yuddhaharṣitāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+श्रुत्वा त्रिशिरस इत्यादि । त्रिशिरसो वचनं स्वेषामपि तुल्यत्वाद्देवान्तकादयोपि युद्धोद्युक्ता बभूवुरित्यर्थः ॥ ९-१० ॥
 </details>
 </details>
 
@@ -589,6 +647,16 @@ had humbled the pride of gods. All were fierce in battle.
 
 all of them coursing through the sky (_antarikṣagatāḥ sarve_), all skilled in illusion (_māyāviśāradāḥ_), all crushers of the pride of the thirty gods (_tridaśadarpaghnāḥ_), all ferocious in battle (_samaradurmadāḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्तरिक्षे गतं गमनं येषां ते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्तरिक्षे गतं गमनं येषां तेऽन्तरिक्षगताः ॥ ११ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -679,6 +747,20 @@ war-fare. All were greatly knowledgeable and all had obtained boons.
 
 **13:** even by the gods together with the Gandharvas, Kiṃnaras, and great serpents (_devair api sagandharvaiḥ sakiṃnaramahoragaiḥ_). All were heroes learned in missiles (_sarve&#x27;straviduṣo vīrāḥ_), all skilled in warfare (_yuddhaviśāradāḥ_), all possessed of supreme knowledge (_pravaravijñānāḥ_), and all recipients of boons (_labdhavarās tathā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विस्तीर्णकीर्तयो विशालकीर्तयः ।
+
+प्रवरविज्ञानाः श्रेष्ठज्ञानवन्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+देवादिभिः सह समरमासाद्य पराजिता न श्रूयन्त इत्यन्वयः ॥ १२ ॥
+
+विदुषः विद्यावन्तः । प्रवरविज्ञानाः उत्कृष्टशास्त्रज्ञानाः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -739,6 +821,16 @@ can destroy the pride of gigantic demons.
 
 Surrounded by those sons of his, whose splendor equaled the sun (_bhāskaratulyavarcasaiḥ_) and who crushed the strength and glory of their foes (_śatrubalaśriyārdanaiḥ_), the king shone as Maghavan shines surrounded by the immortals who shatter the pride of the great dānavas (_mahādānavadarpanāśanaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शत्रूणां बलस्य श्रीणां चार्डनैस्त्यर्थे श्रियार्दनैरित्यार्षम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तुल्यवर्चसैरित्यत्र समासान्त आर्षः ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -790,6 +882,16 @@ Ravana sent them to battle.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Embracing his sons closely (_sa putrān sampariṣvajya_), adorning them with ornaments (_bhūṣayitvā ca bhūṣaṇaiḥ_), and [blessing them] with auspicious benedictions (_āśīrbhiś ca praśastābhiḥ_), he dispatched them into battle (_preṣayāmāsa vai raṇe_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आशीर्भिरित्यस्य संयुज्येति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आशीर्भिः सहेति शेषः ॥ १५ ॥
 </details>
 </details>
 
@@ -843,6 +945,11 @@ Mahodara and Mahaparshva), his brothers to the battle.
 
 And Rāvaṇa also dispatched into the fray his two brothers, Yuddhonmatta [Mahodara] and Matta [Mahāpārśva] (_yuddhonmattaṃ ca mattaṃ ca bhrātarau_), for the protection of the princes (_rakṣaṇārthaṃ kumārāṇām_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+युद्धोन्मत्तं च मत्तं च भ्रातरौ चापि रावण इति । अत्र युद्धोन्मत्तौ महोदरमहापार्श्वपर्यायनामानौ रावणभ्रातरौ । एतौ परत्र प्रकाशयिष्येते ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -894,6 +1001,11 @@ Those demons with colossal bodies, paid obeisance (by circumambulating) to Ravan
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having bowed in salutation (_te&#x27;bhivādya_) to the great-souled Rāvaṇa, the roarer of the worlds (_rāvaṇaṃ lokarāvaṇam_), and having circumambulated him clockwise (_kṛtvā pradakṣiṇaṃ caiva_), those huge-bodied warriors set forth (_mahākāyāḥ pratasthire_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रिपून् रावयतीति रिपुरावणः ॥ १७ ॥
 </details>
 </details>
 
@@ -985,6 +1097,18 @@ overcome with grief, Trishira (one of his sons) spoke as follows:
 **18:** Having anointed themselves with all-healing herbs and fragrant unguents (_sarvauṣadhībhir gandhaiś ca samālabhya_), those six foremost of Nairṛtas (_nairṛtaśreṣṭhāḥ ṣaḍ ete_), mighty and eager for battle (_yuddhakāṅkṣiṇaḥ_), marched out (_nirjagmuḥ_).
 
 **19:** Triśiras and Atikāya, Devāntaka and Narāntaka, and Mahodara and Mahāpārśva marched forth, impelled by Time (_nirjagmuḥ kālacoditāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+युद्धोन्मत्तमत्तशब्दौ महोदरमहापार्श्वयोः पर्यायानामनी ।
+
+सर्वौषधीभिरायुधप्रहारनिवारकौषधिविशेषैः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वौषधीभिः । कुष्टं मांसी हरिद्रे द्वे मुरा शैलेय चन्दने । वचाचम्पकमुस्ताश्च सर्वौषध्यो दश स्मृताः इत्युक्ताभिः आयुधप्रहारनिवर्तिकाभिः ओषधीभिरित्याहुः । समालभ्य समालिप्य ॥ १८-२० ॥
 </details>
 </details>
 
@@ -1090,6 +1214,16 @@ the elephant, shone like the sun on the peak of Ashtachala mountain.
 
 Equipped with every weapon (_sarvāyudhasamāyuktaḥ_) and decked with quivers (_tūṇībhiś cāpy alaṃkṛtaḥ_), he shone upon mounting that elephant (_rarāja gajam āsthāya_) like the sun upon the crest of the western mountain (_savitevāstamūrdhani_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सवितेवास्तमूर्धनीत्यनेन शीघ्रं नाशः सूचितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्तमूर्धनीत्येतदुत्तरक्षणे विनाशसूचनाय ॥ २१ – २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1194,6 +1328,11 @@ glittering meteors, illuminations and a rain-bow.
 
 Standing upon his chariot, bow in hand (_dhanurdharaḥ_), Triśiras shone forth like a storm-cloud flashing with lightning and meteors (_savidyudulkaḥ_), blazing with flame (_sajvālaḥ_), and spanned by Indra&#x27;s rainbow (_sendracāpa ivāmbudaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विद्युद्भिरूल्काभिः सहितः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1249,6 +1388,16 @@ Himavat, the king of mountains with its three golden hills.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With three diadems (_tribhiḥ kirīṭaiḥ_), Triśiras shone upon that finest of chariots (_śuśubhe sa rathottame_) like Himavān, lord of mountains (_himavān iva śailendraḥ_), with three golden peaks (_tribhiḥ kāñcanaparvataiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+काञ्चनपर्वतैः शिखरभूतैर्युक्तो हिमवानिव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्रिभिः काञ्चनपर्वतैः शिखरभूतैर्हिमवानिवेत्यर्थः ॥ २४ ॥
 </details>
 </details>
 
@@ -1371,6 +1520,16 @@ maces.
 
 fitted with fine wheels and axles (_sucakrākṣam_), finely yoked with steeds (_susaṃyuktam_), having a fine under-axle timber and chariot-pole (_svanukarṣaṃ sukūbaram_), blazing with quivers and bows (_tūṇībāṇāsanair dīptam_), and crowded with lances, swords, and iron clubs (_prāsāsiparighākulam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुसंयुक्तं सुसंयुक्ताश्वम् । सानुकर्षं रथाक्षोपरि कूबराधारातया स्थापितो दारुविशेषोऽनुकर्षः । ऽअनुकर्षो
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अतिकाय इत्यादिश्लोकद्वयमेकान्वयम् ॥ सुसंयुक्तं सुदृढं । स्वनुकर्षं । अनुकर्षो दावेधस्स्थं इत्यमरः । सुकूबरं शोभनयुगंधरं । कूबरस्तुयुगंघरः इत्यमरः ॥ २५–२६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1422,6 +1581,11 @@ Mount Meru, causing to shine with its splendours (by the sun).
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With his resplendent diadem variegated with gold (_kāñcanavicitreṇa kirīṭena virājatā_) and with his ornaments (_bhūṣaṇaiś ca_), he shone like Mount Meru illuminating [the world] with its rays (_meruḥ prabhābhir iva bhāsayan_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किरणैः भासयन् भासमानः । मेरुरिव बभावित्यन्वयः ॥ २७-३० ॥
 </details>
 </details>
 
@@ -1640,6 +1804,16 @@ Vishnu holding Mandara-mountain in his arms.
 
 Devāntaka, taking up a gold-adorned iron club (_samādāya parighaṃ hemabhūṣaṇam_), [shone] as though mimicking the form of Viṣṇu (_vapur viṣṇor viḍambayan_) grasping the [Mandara] mountain with both arms (_parigṛhya giriṃ dorbhyām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिघं समादाय स्थितो देवान्तको दोर्भ्यां गिरि समुद्रमथने मन्दरगिरिं परिगृह्य स्थितस्य विष्णोर्वपुर्विडम्बयन्विरराजेत्यनुकर्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+देवान्तक इति । अत्रापि विरराजेति संबध्यते । देवान्तकः परिघमादाय समुद्रमथने गिरिं मन्दरगिरिं । परिगृह्य तिष्ठतो विष्णोर्वपुर्विडम्बयन् विरराज ॥ ३१-३६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1749,6 +1923,11 @@ chariots making sounds of rumbling clouds.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Those great-souled ones set forth like the gods from Amarāvatī (_amarāvatyāḥ surā iva_); and behind them, with elephants, steeds, and chariots rumbling like storm-clouds (_rathaiś cāmbudaniḥsvanaiḥ_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अमरावत्याः सुरा इव लङ्कायाः प्रतस्थुरित्यन्वयः ।
 </details>
 </details>
 
@@ -1910,6 +2089,13 @@ forward, thus making their courageous resolve, eager to fight.
 
 like an autumn cloud (_śaradabhrapratīkāśā_) or a line of wild geese in the sky (_haṃsāvalir ivāmbare_)—as they resolved upon either death or the defeat of their foes (_maraṇaṃ vāpi niścitya śatrūṇāṃ vā parājayam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मरणं वेत्यर्धे निर्जग्मुरित्युपस्कार्यम् ॥ ३७ ॥
+
+इति कृत्वेत्यर्धम् ॥ इत्थं कर्तव्यमित्येवंरूपां मतिं कृत्वेत्यर्थः ॥ ३८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1972,6 +2158,16 @@ reverberatory sound, took up arrows and dispatched them.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having formed this resolve (_iti kṛtvā matim_), the heroes marched out eager for battle (_saṃjagmuḥ saṃyugārthinaḥ_); they roared, shouted aloud, and also hurled taunts (_cikṣipuś cāpi_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चिक्षिपुः शत्रुविषयाक्षेपवचनान्युचुः । सायकानित्यस्य जगृहुरित्यनेनान्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जगर्जुः मेघध्वनिं चक्रुः । प्रणेदुः सिंहनादंचक्रुः । चिक्षिपुः क्षेपवचनान्यूचुः । सायकान् जगृहुरित्यन्वयः ॥ ३९-४३ ॥
 </details>
 </details>
 
@@ -2076,6 +2272,11 @@ monkeys having uplifted rocks as their weapons.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 and from the lion-roars of the rākṣasas (_rakṣasāṃ siṃhanādaiś ca_) the sky seemed rent asunder (_saṃsphoṭitam ivāmbaram_). Having issued forth (_te&#x27;bhiniṣkramya_), those jubilant and mighty lords of rākṣasas (_rākṣasendrā mahābalāḥ_)
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समुद्यतशिलानगं समुद्यताः शिला नगा वृक्षाश्च येन तत् ।
 </details>
 </details>
 
@@ -2214,6 +2415,16 @@ the demons, thus shouted, standing opposite to them.
 
 **43:** Holding huge crags aloft (_samudyatamahāśailāḥ_), the monkeys roared again and again (_sampraṇedur muhur muhuḥ_); unable to brook the rākṣasas (_amṛṣyamāṇā rakṣāṃsi_), they thundered back in defiance (_pratinardanta vānarāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतिनर्दन्त प्रत्यनर्दन्त ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लब्धलक्षाः लब्धपराक्रमविषयाः ॥ ४४-४६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2273,6 +2484,11 @@ more terribly.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then hearing the loud uproar of the monkey troop-leaders (_samutkṛṣṭaravaṃ niśamya vānarayūthapānām_), the mighty rākṣasa hosts, unable to brook the fierce exultation of their foes (_amṛṣyamāṇāḥ paraharṣam ugram_), roared even more terribly (_bhīmataraṃ praṇeduḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परहर्ष शत्रुहर्षममृष्यमाणाः ।
 </details>
 </details>
 
@@ -2385,6 +2601,16 @@ and rocks as their weapons, wandered among the army of demons.
 
 Some monkeys coursed through the sky (_kecid ākāśam āviśya_) and some upon the earth (_kecid urvyāṃ plavaṅgamāḥ_); some, enraged among the rākṣasa ranks (_rakṣaḥsainyeṣu saṃkruddhāḥ_), [ranged] armed with trees and boulders (_drumaśilāyudhāḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+केचिद्रुमशिलायुधा इति स्वभावोक्तिः । तादृशाः प्लवंगमा रक्षः सैन्येषु संक्रुद्धा आकाशमाविश्य चेरुः । केचिद्विपुलस्कन्धान्द्रुमान्गृहीत्वोर्व्यां चेरुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संचारप्रकारमेवाह—केचिदित्यादिसार्धश्लोक एकान्वयः ॥ द्रुमशिलायुधा इति स्वभावोक्तिः ॥ ४७-४८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2457,6 +2683,11 @@ matchless rain of trees, rocks and mountains.
 **47:** while the bulls among monkeys seized trees with massive trunks (_drumāṃś ca vipulaskandhān gṛhya_). That battle, crowded with rākṣasas and monkeys (_rakṣovānarasaṃkulam_), grew terrible (_tad yuddham abhavad ghoram_).
 
 **48:** Though being checked by torrents of arrows (_bāṇaughair vāryamāṇāś ca_), those monkeys of terrible valor (_harayo bhīmavikramāḥ_) loosed a peerless shower of trees, boulders, and crags (_pādapaśilāśailaiś cakrur vṛṣṭim anūpamām_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनूपमां अनुपमाम् ॥ ४९-५६ ॥
 </details>
 </details>
 
@@ -2635,6 +2866,11 @@ their bodies were attacked by mountain-peaks and blows of fists, down and roared
 
 Leaping up suddenly (_sahasāplutya_), the monkeys struck down the yātudhānas (_nijaghnuḥ yātudhānān plavaṅgamāḥ_); and with their limbs crushed by mountain crags (_śailaśṛṅgānvitāṅgāḥ_) and by fists, [the rākṣasas] had their eyes starting from their sockets (_muṣṭibhir vāntalocanāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शैलशृङ्गान्विताङ्गा गिरि-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2738,6 +2974,13 @@ foes, mowed each other with a desire to conquer each other.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 and struck them with pikes, mallets, swords, lances, and javelins (_śūlamudgarakhaḍgaiś ca jaghnuḥ prāsaiś ca śaktibhiḥ_). Eager for victory over one another (_parasparajayaiṣiṇaḥ_), they felled each other (_anyonyaṃ pātayāmāsuḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दार्वधस्थम्ऽ इत्यमरः । सकूबरम् । ऽकूबरस्तु युगंधरःऽ ।  
+३५ ॥ निश्चित्य निश्चयेन मरणं शत्रु पराजयं वा । करिष्याम इति शेषः ।  
+३७ ॥ क्ष्वेडितास्फोटितानां च । तैरित्यर्थः ।
 </details>
 </details>
 
@@ -2911,6 +3154,16 @@ their limbs, arms and legs.
 
 Dragged to and fro, hurled about, and having their crags shattered (_ākṣiptāḥ kṣipyamāṇāś ca bhagnaśailāś ca_), the monkeys drew at close quarters and fought a wondrous battle with their bare limbs (_punar aṅgais tadā cakrur āsannā yuddham adbhutam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आक्षिप्ताः क्षिप्यमाणा इति नियुद्धप्रकारकथनम् । भग्नशैलैश्च वानरै राक्षसभास्वयुद्धसाधनशैलादिभिः । अतएव पुनरङ्गैर्हस्तपादादिभिरासन्ना भूत्वा युद्धं चक्रुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आक्षिप्ताः क्षिप्यमाणाश्चेति नियुद्धप्रकारकथनं । अङ्गैः हस्तपादादिभिः ॥ ५७-६० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3014,6 +3267,11 @@ The apes too, snatching away their weapons, struck the titans.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Snatching away their boulders and crags (_ākṣipya ca śilāḥ śailān_), those rākṣasas struck [the monkeys] then; and wrenching away their weapons (_teṣāṃ cācchidya śastrāṇi_), the monkeys struck the rākṣasas.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आक्षिप्य बलाद्गृहीत्वा ।
 </details>
 </details>
 
@@ -3120,6 +3378,16 @@ that place, like trees oozing their sap.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With their mail and body-armor cloven (_chinnavarmatanutrāṇāḥ_), the rākṣasas struck by the monkeys exuded blood there (_rudhiraṃ prasṛtās tatra_) as trees exude sap (_rasasāram iva drumāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रस्रुताः स्रुतवन्तः । रससारो निर्यासः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+छिन्नवर्मतनुत्राणाः छिन्नवर्मरूपतनुत्राणाः। रुधिरं प्रस्रुताः स्रुतवन्तः । मुमुचुरिति यावत् । रससारं निर्यास ॥ ६१–६४ ॥
 </details>
 </details>
 
@@ -3234,6 +3502,11 @@ their hoe-shaped head, those arrows with crescent-shaped head and those with spe
 
 With razor-edged arrows, crescent-tipped shafts, broad-headed _bhallas_, and whetted arrows (_kṣuraprair ardhacandraiś ca bhallaiś ca niśitaiḥ śaraiḥ_), the rākṣasas split the trees and boulders of the monkey chiefs (_bibhiduḥ pādapān śilāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शिलाः शिलाश्चेत्यर्थः ॥ ६५-६६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3289,6 +3562,11 @@ and titans, became difficult to be traversed.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Strewn with shattered mountains and cloven trees in the fray (_vikīrṇāḥ parvatās taiś ca drumacchinnaiś ca saṃyuge_), and with slain monkeys and rākṣasas (_hataiś ca kapirakṣobhiḥ_), the earth became impassable (_durgamā vasudhābhavat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पर्वतास्तैर्निरस्तपर्वतैः । द्रुमच्छिन्नैश्छिन्नद्रुमैः । विकीर्णा व्याप्ता ।
 </details>
 </details>
 
@@ -3351,6 +3629,16 @@ teeth and nails) and unrepressed in spirit, carried out battle with the demons.
 
 Entering the battle and casting off fear (_saṃgrāmam āsādya bhayaṃ vimucya_), all those monkeys of proud and exultant bearing (_garvitahṛṣṭaceṣṭāḥ_), undaunted in spirit (_adīnasattvāḥ_) and wielding manifold weapons (_nānāyudhāḥ_), fought with the rākṣasas.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गर्वितहृष्टचेष्टाः संजातगर्वा हृष्टाश्चेष्टा येषां ते । नानायुधा द्रुमशैलदन्तनखादिनानाप्रहरणयुताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गर्वितं हृष्टं च यथा भवति तथा चेष्टन्त इति गर्वितहृष्टचेष्टाः । नानायुधाः गृहीतराक्षसायुधा इत्यर्थः ॥ ६७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3409,6 +3697,16 @@ demons falling down, the great sages and troop of celestials emitted shouts of t
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 As that tumultuous melee raged on (_tasmin pravṛtte tumule vimarde_), while the monkeys rejoiced (_prahṛṣyamāṇeṣu valīmukheṣu_) and the rākṣasas were being struck down (_nipātyamāneṣu ca rākṣaseṣu_), the great sages and hosts of gods shouted in triumph (_maharṣayo devagaṇāś ca neduḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रहृष्यमाणेषु प्रहृष्यत्सु । वलीमुखेषु वानरेषु ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विमर्दे युद्धे ॥ ६८-६९ ॥
 </details>
 </details>
 
@@ -3548,6 +3846,11 @@ foremost of monkeys.
 
 With his blazing lance (_prāsena dīptena_), that hero pierced seven hundred monkeys (_vānarān sapta śatāni vinirbibheda_); single-handed and in a single moment (_ekaḥ kṣaṇena_), that great-souled foe of Indra (_indraripur mahātmā_) slaughtered the host of the bulls among monkeys.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जघानेति । इत्थमिति शेषः ॥ ७०-७३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3667,6 +3970,13 @@ Garuda the eagle eradicates the serpents."
 
 His path was seen to be a mire of flesh and blood (_māṃsaśoṇitakardamaḥ_), thickly strewn with fallen monkeys huge as mountains (_patitaiḥ parvatākārair vānarair abhisaṃvṛtaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मार्गो युद्धार्थं गमनमार्गः । पतितैर्वानरैरभिसंवृतो मांसशोणितकर्दमः सन्ददृशे दृष्टः ।
+
+शिखरैर्व्याप्तदेहाः । मुष्टिभिर्मुष्टिप्रहारैर्वान्तलोचना बहिर्निर्गतलोचनाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3778,6 +4088,11 @@ as mountains riven by lightning.
 
 Brandishing his blazing lance (_jvalantaṃ prāsam udyamya_) in the forefront of battle (_saṃgrāmāgre_), Narāntaka burned up the monkey hosts as fire burns up forests (_dadāha harisainyāni vanānīva vibhāvasuḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ज्वलन्तं ज्वलन्तमिव स्थितं । विभावसुः वह्निः ॥ ७४–७५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3869,6 +4184,11 @@ earth in a rainy season.
 
 Mighty Narāntaka coursed through all directions (_dikṣu sarvāsu balavān vicacāra_), crushing [all] on every side in battle (_pramṛdnan sarvato yuddhe_) like the wind in the monsoon season (_prāvṛṭkāle yathānilaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रमृद्गन् मर्दयन् ॥ ७६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3921,6 +4241,11 @@ his javelin, having the sun's splendour and they fell down on the earth.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Out of fear (_bhayāt_), the heroes were unable to flee, or to stand still, or even to stir (_na śekur dhāvituṃ vīrā na sthātuṃ spandituṃ bhayāt_); whether leaping up, standing still, or fleeing (_utpatantaṃ sthitaṃ yāntam_), the valiant warrior pierced them all (_sarvān vivyādha vīryavān_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न शेकुरिति । यतो हेतोरुत्पतन्तं स्थितं यान्तं च विव्याध अतः स्पन्दनादौ न शेकुरित्यर्थः ॥ ७७-८० ॥
 </details>
 </details>
 
@@ -4133,6 +4458,11 @@ Kumbhakarna, regained their self and approached Sugreeva.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Meanwhile, those great-souled foremost of monkeys who had previously been felled by Kumbhakarṇa (_ye tu pūrvaṃ mahātmānaḥ kumbhakarṇena pātitāḥ_), having recovered their strength (_te svasthāḥ_), waited upon Sugrīva (_sugrīvam upatasthire_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुम्भकर्णेन पातितानां नीलादीनामुत्तरत्र पौरुषकथनसांगत्यायैषां लब्धसंज्ञत्वमाह—ये त्विति ॥ ८१-८५ ॥
 </details>
 </details>
 
@@ -4403,6 +4733,11 @@ from his army, as the sun coming out of a cloud.
 
 Hearing the command of his lord (_sa bhartur vacanaṃ śrutvā_), the valiant Aṅgada sprang forth at once (_niṣpapātāṅgadas tadā_) from the cloud-like army (_anīkān meghasaṃkāśāt_), like the radiant sun (_aṃśumān iva vīryavān_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मेघसंकाशादिति निबिडत्वलक्षणसमानधर्मप्रयुक्तेयमुपमा । मेघानीकादित्यत्र तु निष्क्रमणापादानत्वधर्मप्रयुक्तेत्युपमाद्वयस्य निर्वाहः ॥ ८६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4454,6 +4789,11 @@ upper arms, looked brilliant like a mountain with its metallic streaks.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Resembling a mass of crags (_śailasaṃghātasaṃkāśaḥ_), Aṅgada, foremost of monkeys (_harīṇām uttamo&#x27;ṅgadaḥ_), equipped with his armlets (_aṅgadasaṃnaddhaḥ_), shone like a mountain streaked with mineral ores (_sadhātur iva parvataḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संघातः निबिडसंवेशः । अङ्गदसन्नद्धः सन्नद्धाङ्गदः ॥ ८७-९० ॥
 </details>
 </details>
 
@@ -4602,6 +4942,11 @@ sensation equal to a thunderbolt, towards my chest."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing Aṅgada&#x27;s words, Narāntaka blazed with wrath (_pracukrodha narāntakaḥ_); biting his lip with his teeth (_saṃdaśya daśanair oṣṭham_) and hissing like a serpent (_niḥśvasya ca bhujaṃgavat_), the enraged Narāntaka closed with Vālin&#x27;s son Aṅgada (_abhigamyāṅgadaṃ kruddhaḥ_),
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभिगम्येति । अयमुत्तरशेषः ॥ ९१-९७ ॥
 </details>
 </details>
 
@@ -5050,6 +5395,11 @@ thundr-bolt.
 
 With his chest split open and caved in by that fist (_sa muṣṭinirbhinnanimagnavakṣāḥ_), vomiting flames [of blood] (_jvālā vaman_) and his limbs drenched in gore (_śoṇitadigdhagātraḥ_), Narāntaka crashed to the surface of the earth like a mountain shattered by the stroke of the thunderbolt (_yathācalo vajranipātabhagnaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ज्वालारूपेण वमता उद्गच्छता शोणितेन दिग्धगात्रः ॥ ९८-९९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5186,6 +5536,11 @@ terrible acts, was infused with vigour and again showed enthusiasm in battle.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 For Aṅgada had accomplished that exceedingly difficult feat of valor (_suduṣkaraṃ taṃ kṛtavān hi vikramam_) which gladdened the heart of Rāma (_rāmamanaḥpraharṣaṇam_); and [Rāma] too was struck with wonder (_visismiye so&#x27;py atha_), while Aṅgada of terrible deeds became jubilant once more for battle (_punaś ca yuddhe sa babhūva harṣitaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्कृतवानित्यत्र तदित्यव्ययं पदं । तस्मादित्यर्थः । अङ्गदः हि यस्मात् । सुदुष्करं अतएव राममनःप्रहर्षणं विक्रमं कृतवान् । तस्मादित्यर्थः । विसिष्मिये । सोपीत्यत्र तच्छब्देन राममनः प्रहर्षणमित्यत्र गुणीभूतो रामशब्दः परामृश्यते हर्षितः विस्मितेन रामेण श्लाघया तोषितः । स च अङ्गश्च पुनः युद्धे बभूव । युद्धविषये सन्नद्धो बभूवेत्यर्थः ॥ १०० ॥
 </details>
 </details>
 

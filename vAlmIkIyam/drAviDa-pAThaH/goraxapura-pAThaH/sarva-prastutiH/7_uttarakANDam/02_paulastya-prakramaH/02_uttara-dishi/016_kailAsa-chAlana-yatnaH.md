@@ -50,6 +50,11 @@ Having vanquished Kubera and seized Puṣpaka, Rāvaṇa flies to the radiant go
 
 Having vanquished his brother Dhanada [Kubera], O Rāma, that sovereign of the Rākṣasas (_rākṣasādhipaḥ_) journeyed unto that great reed-forest (_śaravaṇaṃ mahat_), the birthplace of Mahāsena [Skanda] (_mahāsena-prasūtim_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महासेनप्रसूतिं स्कन्दप्रसूतिस्थानं । अपश्यदित्यादि पूर्वसर्गान्तोक्तसंक्षेपप्रपञ्चनम् ॥ १-२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -112,6 +117,11 @@ Then Daśagrīva beheld (_athāpaśyad_) that vast golden reed-forest (_raukma�
 
 Having ascended near a certain mountain graced with lovely woodland glades (_ramya-vanāntaram_), he beheld the Puṣpaka aerial car there, O Rāma, suddenly brought to a standstill (_viṣṭambhitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विष्टम्भितं निरुद्धसंचारम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -149,6 +159,20 @@ Having ascended near a certain mountain graced with lovely woodland glades (_ram
 
 **5:** “For what reason (_kin-nimittam_) does this Puṣpaka not move at my will (_icchayā me_)? This must surely be the doing (_karmedaṃ ... bhavet_) of someone dwelling atop this mountain (_parvatasyopariṣṭhasya_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कामगं स्वामिचित्तानुकूलसंचारवत्कृतं निर्मितमिदं विष्टब्धं किम् । तदेवाह-कस्मान्नागमदित्यचिन्तयत् ।
+
+मे ममेच्छया पुष्पकं न गच्छति तदिदं किंनिमित्तमिति विचिन्त्य स्वयमेव हेतुं तर्कयति— पर्वतस्येति । पर्वतोपरि स्थितस्येत्यर्थः । कस्यचित्पुरुषस्येदं कर्म स्तम्भनकर्म भवेत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विष्टम्भितं रुद्राज्ञयारुद्धसंचारं । कामगं पुष्पकं अगममिति राक्षसश्चिन्तयामासेत्यन्वयः ॥ ३-४ ॥
+
+कस्य कस्य पुरुषस्य । इदं कर्म भवेत् ॥ ५-२४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -182,6 +206,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon, O Rāma, the shrewd-minded Mārīca (_mārīco buddhi-kovidaḥ_) spoke to him: “It is not without cause (_nedaṃ niṣkāraṇam_), O King, that this Puṣpaka refuses to go forward (_puṣpakaṃ yan na gacchati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मारीचोऽपि तदुक्तमेवानुवदति-तत इति । पुष्पकं न गच्छतीति यन्नेदं निष्कारणम् ।
 </details>
 </details>
 
@@ -224,6 +253,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Or else (_athavā_), this Puṣpaka will serve as the vehicle of none save Dhanada (_dhanadān nānya-vāhanam_); therefore, deprived of the Lord of Wealth (_dhanādhyakṣa-vinākṛtam_), it has become motionless (_niṣpandam abhavat_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कारणमूहयित्वाह—अथवेति । धनदान्नान्यवाहनम् । धनदादन्यस्य वाहनं नेत्यर्थः ।
 </details>
 </details>
 
@@ -299,6 +333,11 @@ _________________
 
 “Turn back, O Daśagrīva (_nivartasva daśagrīva_)! Upon this mountain Śaṅkara is sporting (_śaile krīḍati śaṅkaraḥ_). To Suparṇas, Nāgas, and Yakṣas, to gods, Gandharvas, and Rākṣasas—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कृतः । ईश्वरेच्छयेति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -333,6 +372,11 @@ _________________
 **11:** “To all created beings alike (_sarveṣām eva bhūtānām_), this mountain has been rendered impassable (_agamyaḥ parvataḥ kṛtaḥ_)!” Hearing those words of Nandī (_iti nandi-vacaḥ śrutvā_), his earrings quivering with wrath (_krodhāt kampita-kuṇḍalaḥ_),
 
 **12:** With eyes reddened by fury (_roṣāt tu tāmra-nayanaḥ_), he alighted from Puṣpaka (_puṣpakād avaruhya_), exclaiming, “Who is this Śaṅkara (_ko ’yaṃ śaṅkaraḥ_)?” and came down to the foot of the mountain (_śaila-mūlam upāgataḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शैलमूलमुपागतः । अन्तरिक्षात्पर्वतं प्राप्त इत्यर्थः ।
 </details>
 </details>
 
@@ -403,6 +447,17 @@ There he beheld Nandī (_so ’paśyan nandinaṃ tatra_), standing not far from
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seeing that monkey-faced one (_vānara-mukham_), that Rākṣasa treated him with contempt (_avajñāya_) and burst out there into thunderous laughter (_prahāsaṃ mumuce_), like a rain-laden cloud (_satoya iva toyadaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रहासं मुमुचे । कृतवानित्यर्थः ।
+
+जयलक्षणं जयचिह्नम् । ख्यापयन्निति शेषः ।  
+३७ ॥ ब्रह्मणा विश्वकर्मणा ।  
+४१ ॥ कतकस्तु त्रयस्त्रिंशच्छ्लोकसंख्यामत्र सर्गे लिखेख ॥ इति श्रीरामाभिरामे श्रीरामये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे पञ्चदशः सर्गः ।  
+स जित्वेति । महासेनस्य स्कन्दस्य प्रसूतिर्यस्मिंस्तच्छ्रवणं ययौ ।  
+८ ॥ पार्श्वे । रावणस्येति शेषः । अशङ्कित उपागम्याजवीदित्यन्वयः ।
 </details>
 </details>
 
@@ -833,6 +888,16 @@ Disregarding Nandī’s words altogether (_acintayitvā ... nandi-vākyam_), tha
 
 “This mountain on whose account (_yat-kṛte_) the flight of my Puṣpaka was cut short as I journeyed (_puṣpakasya gatiś chinnā ... mama gacchataḥ_)—this very mountain of yours I shall tear up by its roots (_śailam unmūlaṃ karomi_), O lord of bulls (_gopate_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्कृते यदाश्रयक्रिंडानिमित्तं गच्छतो मम पुष्पकस्य गतिश्छिन्ना त्वया । हे गोपते रुद्र, तवेमं पर्वतमून्मूलं करोमि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गोपते हे वृषभपते रुद्र ॥ २५-२९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -902,6 +967,11 @@ Thrusting his twenty arms beneath Kailāsa, Rāvaṇa lifts and shakes the peak,
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having spoken thus, O Rāma, he thrust his arms beneath the mountain (_bhujān vikṣipya parvate_) and swiftly heaved it aloft (_tolayām āsa taṃ śīghram_); and that mountain trembled violently (_sa śailaḥ samakampata_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पर्वते पर्वताधस्तात् ।
 </details>
 </details>
 
@@ -996,6 +1066,11 @@ Thereupon, O Rāma, Mahādeva—Hara, foremost of the gods (_devānāṃ pravaro
 
 Crushed thereby (_pīḍitās tu tataḥ_) were his arms pinned beneath the mountain (_śailasyādhogatā bhujāḥ_); and filled with astonishment (_vismitāś cābhavan_) were the counselors of that Rākṣasa standing there (_sacivās tasya rakṣasaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अधोगताः पर्वतस्याधोभागगताः । भुजाः पीडिता आसन् ॥ ३०-४४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1060,6 +1135,11 @@ Out of fury (_roṣāc ca_) and from the crushing of his arms (_bhujānāṃ pī
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 His ministers took it for the thunderbolt’s crash at the end of a cosmic age (_vajra-niṣpeṣaṃ ... yuga-kṣaye_); and at that sound, the gods led by Indra (_devā indra-purogamāḥ_) were shaken from their heavenly courses (_vartmastha-calitāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्यामात्यास्तदीयं शब्दं युगक्षये जायमानं वज्रनिष्पेषं मेनिरे । तदा तच्छब्दश्रवणकाले । वर्त्मस्विति । वर्त्मसु स्थिता देवा वर्त्मभ्यः प्रचलिता इत्यर्थः ।
 </details>
 </details>
 
@@ -1342,6 +1422,24 @@ _________________
 
 “Gods, mortals, Yakṣas, and whatever other beings dwell upon the surface of the earth (_ye cānye jagatī-tale_) shall address you thus (_evaṃ tvām abhidhāsyanti_): Rāvaṇa, the crier-maker of the worlds (_rāvaṇaṃ loka-rāvaṇam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१८ ॥ दर्प आन्तरः । उत्सेधः शारीरः ।  
+१९ ॥ किं त्विति । हे निशाचर, त्वां हन्तुं यद्यपि मया शक्यमथापीदानीं न हन्तव्यः । भगवद्वचनानुपालनायेति शेषः । किं च त्वं पूर्वमेव स्वकर्मभिः स्वदुष्कृतैर्हत एवासि । कालान्तरे मद्ग्रूपैरेव हन्तव्यो भविष्यसीति भावः ।  
+२० ॥ तद्वाक्यसमनन्तरं देवदुन्दुभ्यादिप्रवृत्तिस्तु तच्छापेन रावणवधनिश्त्रयजसंतोषात् ।  
+२५ ॥ आश्लिष्टाश्लिष्टवती । कर्तरि क्तः ।  
+२७ ॥ तस्य पर्वताधोभागगता भुजाः पीडिताः । अभवन्निति शेषः ।  
+३१ ॥ अथ तन्मन्त्रिण आहुः-तोषयस्वेति ।  
+३५ ॥ शौटीर्यात् । चात्स्तुतेः ।  
+३६ ॥ रावितं शब्दितम् ।  
+मयाभ्यनुज्ञातः । पुष्प-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मया त्वमभ्यनुज्ञातः । पुष्पकेण गमनायेति शेषः ॥ ४५-४७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1445,6 +1543,13 @@ Boasting of his invulnerability from Brahmā while dismissing mortals as negligi
 
 “Invulnerability (_avadhyatvam_) has been obtained by me against gods, Gandharvas, and Dānavas, against Rākṣasas, Guhyakas, and Nāgas, and against whatever other mightier beings exist (_ye cānye balavattarāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न गणे न गणयामि । ब्रह्मदत्तदीर्घायुष्याद्यो भागोगतस्तस्माच्छेषमवशिष्टं वाञ्छितं इदानीमेव दुष्कर्मणा केनाप्यविनष्टं संप्रयच्छ ॥ ४८ ॥
+
+आयुषश्चेति । ब्रह्मा दीर्घायुष्यंतावद्दत्तवान् तत्रास्यापमृत्यवो देवतादिभ्यः प्राप्ताः परिहृता भवन्तु । रामेण वध इति स्थित्वा मत्वेत्यर्थः ॥ ४९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1510,6 +1615,11 @@ Boasting of his invulnerability from Brahmā while dismissing mortals as negligi
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —bestowed upon him a fiercely blazing sword renowned as Candrahāsa (_khaḍgaṃ mahādīptaṃ candrahāsam iti śrutam_), and granted too the full remainder of his lifespan (_āyuṣaś cāvaśeṣaṃ ca_); pausing there, the Lord of Beings (_sthitvā bhūta-patis tadā_),
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इदं खड्गरूपास्त्रं नावज्ञेयं । एकस्मिन्नपि दिने पूजौदासीन्यं न कर्तव्यमित्यर्थः । अवज्ञातं यदि ॥ ५०-५५ ॥
 </details>
 </details>
 

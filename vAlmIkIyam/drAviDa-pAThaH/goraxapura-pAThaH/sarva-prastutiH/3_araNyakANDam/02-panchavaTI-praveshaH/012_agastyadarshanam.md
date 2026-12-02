@@ -42,6 +42,15 @@ Lakṣmaṇa enters Agastya’s hermitage ahead of Rāma and Sītā, introduces 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+He spoke: the younger prince obeyed: 
+Within the bounds his way he made,
+
+And thus addressed, whom first he met, 
+A pupil of the anchoret:
+</details>
+
 <details><summary>मूलम्</summary>
 
 स प्रविश्याश्रमपदं लक्ष्मणो राघवानुजः ।  
@@ -83,6 +92,13 @@ spoke this sentence to him. [3-12-1]
 
 Having entered the hermitage precincts (_āśrama-padam_), Lakṣmaṇa, the younger brother of Rāghava (_rāghavānujaḥ_), approached a disciple of Agastya (_agastya-śiṣyam_) and spoke these words:
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लक्ष्मणाज्ञापनानन्तरकालिकं वृत्तान्तमाह--स इत्यादिभिः । स लक्ष्मणः  
+अश्रमपदं श्रमनिवर्तकं स्थानं प्रविश्य अगस्त्यशिष्यमासाद्य प्राप्य  
+एतद्वाक्यमुवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -92,6 +108,15 @@ Having entered the hermitage precincts (_āśrama-padam_), Lakṣmaṇa, the you
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Brave Ráma, eldest born, who springs, 
+From Das'aratha, hither brings
+
+His wife the lady Sítá: he 
+Would fain the holy hermit see.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -134,6 +159,12 @@ his wife Seetha to see the sage. [3-12-2]
 
 “There is a king named Daśaratha; his eldest and mighty son (_jyeṣṭhas tasya suto balī_), Rāma, has arrived to behold the sage (_muniṃ draṣṭum_) together with his wife Sītā.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--राजेति । दशरथो नाम यो राजा तस्य ज्येष्ठः सुतो बली रामः  
+सीतया भार्यया सह मुनिं द्रष्टुं प्राप्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -143,6 +174,15 @@ his wife Seetha to see the sage. [3-12-2]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Lakshman am I--if happy fame 
+E'er to thine ears has brought the name--
+
+His younger brother, prompt to do 
+His will, devoted, fond, and true.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -186,6 +226,37 @@ us. [3-12-3]
 
 “And I am his younger brother (_avarajaḥ_) named Lakṣmaṇa, devoted to his welfare (_hitaḥ_), compliant (_anukūlaḥ_) and faithful (_bhaktaḥ_)—if perchance my name has reached your ears (_śrotram āgataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हितः शुभकारी । अनुकूलस्तदिच्छावशवर्ती । पूज्यविषयानुरागो भक्तिस्तद्वान्भक्तः । यदीति संभावनायाम् । बहुदिनं वने वासादस्मच्छ्रवणं तवापि संभावितमित्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हितः हितकारी । अनुकूलः प्रियकरः । प्रियहितकरत्वे हेतुः भक्त इति । भक्तः प्रीतिमान् । यदीतिसम्भावनायाम् । अहं रामश्च ते श्रुतौ भवेत्यर्थः । अध्रजत्वादि सिद्धाः तपस्सिद्धाः । नवैर्दैर्हैदिव्यदेहैः ।  
+हितः शुभोदर्ककारी । अनुकूलः तदिच्छाकरणशीलः । भक्तः पूज्यविषयकानुरागो भक्तिः तद्वान् । यदि ते श्रोत्रमागतः । यदिशब्दस्सम्भावना
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हितः हितकारी । अनुकूलः प्रियकरः । प्रियहितकरत्वे हेतुः भक्त इति । भक्तः  
+प्रीतिमान् । यदीति सम्भावनायाम् । अहं रामश्च ते श्रुतौ भवेवेत्यर्थः ।  
+अग्रजत्वादिविशेषणानि रामेण तुल्यप्रतिपत्तिवारणाय
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+॥ १,२ ॥
+
+हितः शुभोदर्ककारी । अनुकूलः तदिच्छाकरणशीलः । भक्तः पूज्यविषयकानुरागो भक्तिः तद्वान् । यदि ते श्रोत्रमागतः । यदिशब्दस्सम्भावनायाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु त्वं को ऽसीत्यत्र आह--लक्ष्मणो नाम तस्य रामस्य अवरजो भ्राता अहं यदि  
+कदाचित् श्रोत्रं रामकथाप्रसङ्गेन श्रवणपथमागतः प्राप्तः स्यामिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -195,6 +266,15 @@ us. [3-12-3]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+We, through our royal sire's decree, 
+To the dread woods were forced to flee.
+
+Tell the great Master, I entreat, 
+Our earnest wish our lord to greet."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -241,6 +321,42 @@ sage, let this be informed to him." Said Lakshmana to the disciple of Agastya. [
 
 “Having entered the terrible forest (_vanam atyugram_) at our father’s command (_pitṛ-śāsanāt_), all of us wish to behold the revered sage (_bhagavantam_); let this be announced (_nivedyatām_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भगवन्तं द्रष्टुमिच्छामहे, अतो दर्शनार्थमागता इति निवेद्यतामित्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ध्यायन्तः । छान्दस इष्णुच् ।  
+९२ ॥ सिद्धास्तपस्सिद्धाः । नवैः दिव्यैः ।  
+९३ ॥ भूतैः प्राणिभिः । देवाः ब्रह्मादयः । अगस्त्योपासनकृतनित्यसान्निध्यादिति भावः । शुभैः सत्कर्मनिरतैः ।  
+९४ ॥ आगता इति । सीतया सह प्रात मित्यन्वयः । अनेन रावणवधोद्युक्तत्वं द्योतयति । अत्र चतुर्नवतिः श्लोकाः ।  
+९५ ॥ इति श्रीगो० श्रीरामायण०रत्नमे०आरण्यकाण्ड०व्याख्याने एकादशः सर्गः ॥ ११ रुद्रस्यापूज्यत्वमाह-स प्रविश्येत्यादि ।  
+९३ ॥ अत्राश्रमे । देवाः भूतैः प्राणिभिः कर्तृभिः शुभैः सत्कर्मभिराराधितास्सन्तः राज्यादीनि शीघ्रं प्रयच्छन्तीति सम्बन्धः ।  
+९५ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिका ख्यायामारण्यकाण्डव्याख्यायामेकादशः सर्गः ।  
+निवेद्यताम् अस्मद्दर्शनेच्छेति षेशः । एतद्वाक्यमुवाचेति पूर्वेणान्वयः । ते वयमित्यस्मिन् श्लोके यमिति गायत्र्या अष्टमाक्षरम् । सप्तसहस्रसङ्ख्याकाः श्लोका गताः ।  
+यमिति गायत्र्या अष्टमाक्षरं ते वयमितिश्लोकस्थयमित्यनेन तृतीया क्षरेण सङ्गृह्यते । भगवन्तं द्रष्टुमिच्छामहे अयमर्थो मुनये निवेद्यतामिति सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निवेद्यताम् अस्मद्दर्शनेच्छेति शेषः । एतद्वाक्यमुवाचेति पूर्वेणान्वयः ।  
+ते वयमित्यस्मिन् श्लोके यमिति गायत्र्या अष्टमाक्षरम् ।  
+सप्तसहस्रसङ्ख्याकाः श्लोका गताः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यमिति गायत्र्या अष्टमाक्षरं ते वयमितिश्लोकस्थयमित्यनेन तृतीयाक्षरेण सङ्गृह्णाति । भगवन्तं द्रष्टुमिच्छामहे अयमर्थो मुनये निवेद्यतामिति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । ते रामादयो वयं पितृशासनादत्युग्रं वनं प्रविष्टास्ते वयं भगवन्तं  
+द्रष्टुमिच्छामहे अतः निवेद्यतामुदं वृत्तमुच्यतां गुरुसन्निधाविति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -250,6 +366,21 @@ sage, let this be informed to him." Said Lakshmana to the disciple of Agastya. [
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He spoke: the hermit rich in store 
+Of fervid zeal and sacred lore,
+
+Sought the pure shrine which held the fire, 
+To bear his message to the sire.
+
+Soon as he reached the saint most bright 
+In sanctity's surpassing might,
+
+He cried, uplifting reverent hands: 
+'Lord Ráma near thy cottage stands.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -299,6 +430,28 @@ coming verses.
 
 Hearing those words of Lakṣmaṇa, that ascetic rich in austerity (_tapodhanaḥ_) said, “So be it” (_tatheti_), and entered the fire-sanctuary (_agni-śaraṇam_) to announce them.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अग्निशरणमग्निहोत्रगृहम् । निवेदितुं निवेदयितुम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तस्येति । अग्निं शरणम् अग्निगृहम् ।  
+अग्निशरणम् अग्निशालाम् । निवेदितुं निवेदयितुम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अग्निशरणम् अग्निशालाम् । निवेदितुं निवेदयितुम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तपोधनो ऽगस्त्यशिष्यस्तस्य लक्ष्मणस्य तद्वचनं श्रुत्वा  
+तथेत्युक्त्वा अग्निशरणमग्निगृहं यागशालामित्यर्थः, प्रविवेश
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -309,6 +462,12 @@ Hearing those words of Lakṣmaṇa, that ascetic rich in austerity (_tapodhana�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then spoke Agastya's pupil dear 
+The message for his lord to hear:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -356,6 +515,26 @@ and said this to the eminent sage about about the arrival of Rama, exactly as sa
 
 Entering before that foremost of sages (_muni-śreṣṭham_), who was unassailable by virtue of his austerity (_tapasā duṣpradharṣaṇam_), he spoke with joined palms (_kṛtāñjaliḥ_) and promptly reported Rāma’s arrival (_rāmāgamanam añjasā_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अञ्जसा शीघ्रम् ।
+
+संमत इष्टः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अञ्जसा आशु । यथोक्तमित्यस्य उवाचेत्यनेन नान्वयः । सम्मतः शिष्येषु मान्यत्वेन सम्मतः ।  
+अञ्जसा शीघ्रम् ॥ ६–८ ॥ तत इति प्रातीतिकार्थः स्पष्टः । वस्तुतस्तु अस्मत्कुलदैवतं सीतालक्ष्म णोपेतः श्रीराम आगत इति शिष्यादुपश्रुत्य स्वयं श्रवणानन्दमनुभूय पश्चादब्रवी दित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सो ऽगस्त्यशिष्यः प्रविश्य यागशालां गत्वा दुष्प्रधर्षणं  
+मुनिश्रेष्ठमगस्त्यस्य संमतः शिष्यः इदं रामागमनं लक्ष्मणेन यथोक्तमञ्जसा  
+शीघ्रमुवाच । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -375,6 +554,26 @@ Agastya’s disciple announces Rāma, Lakṣmaṇa, and Sītā inside the fire-s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Ráma and Lakshman, chiefs who spring 
+From Das'aratha, glorious king,
+
+Thy hermitage e'en now have sought, 
+And lady Sítá with them brought.
+
+The tamers of the foe are here 
+To see thee, Master, and revere.
+
+'Tis thine thy further will to say: 
+Deign to command, and we obey.'
+
+When from his pupil's lips he knew 
+The presence of the princely two.
+
+And Sítá born to fortune high. The glorious hermit made reply:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -439,6 +638,32 @@ order what next is to be done in this regard." Said disciple to the sage. [3-12-
 
 **8:** “—have entered the hermitage precincts (_āśrama-padam_) together with his wife Sītā; those two tamers of foes (_ariṃdamau_) have come to behold you for the sake of rendering service (_śuśrūṣārtham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्रष्टुं तदनन्तरं कियत्कालं शुश्रूषार्थं सेवार्थं चागतौ ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शुश्रूषार्थं सेवार्थं चेत्यर्थः । अत्र अस्मिन् रामे विषये । अनन्तरं तदागमनानन्तरम् । यद्वक्तव्यं तत्त्वं तस्य भावं प्रकारम् आज्ञापयितुमर्हसि ॥ ७–९ ॥ दिष्ट्या यदृच्छया । चिरस्य याम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शुश्रूषार्थं सेवार्थं चेत्यर्थः । अत्र अस्मिन् रामे विषये । अनन्तरं  
+तदागमनानन्तरम् । यद्वक्तव्यं तत्त्वं तस्य भावं प्रकारम् आज्ञापयितुमर्हसि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकरमाह--पुत्राविति । भवन्तं द्रष्टुं शुश्रूषार्थं च तौ आयातौ रामो  
+लक्ष्मणश्च दशरथस्य पुत्रौ आश्रमपदं प्रविष्टौ
+
+यदिति । अत्र रामादिविषये यत्तत्त्वं निर्णीतमित्यर्थः । तदनन्तरं  
+शीघ्रमाज्ञापयितुमर्हसि । अर्धं पृथक्-- तत इति । रामं प्राप्तं वैदेहीं च  
+प्राप्तां शिष्यान् उपश्रुत्य इदं वचनमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -448,6 +673,12 @@ order what next is to be done in this regard." Said disciple to the sage. [3-12-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Great joy at last is mine this day 
+That Ráma hither finds his way,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -491,6 +722,16 @@ the sage said this to him. [3-12-9b, 10a]
 
 “Deign to command (_ājñāpayitum arhasi_) what is to follow next (_yad atrānantaram_) in this matter.” Then, upon hearing from his disciple that Rāma had arrived with Lakṣmaṇa—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनन्तरं तत्त्वं वक्तव्यतत्त्वमुपश्रुत्य । भगवदागमनश्रवणानन्दमनुभूयेत्यर्थ इति तीर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति प्रातीतिकार्थः स्पष्टः । वस्तुतस्तु अस्मत्कुलदैवतं सीतालक्ष्मणोपेतः श्रीराम आगत इति शिष्यादुपश्रुत्य स्वयं श्रवणानन्दमनुभूय पश्चादब्रवीदित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -502,6 +743,28 @@ the sage said this to him. [3-12-9b, 10a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For long my soul has yearned to see 
+The prince who comes to visit me.
+
+Go forth, go forth, and hither bring 
+The royal three with welcoming:
+
+Lead Ráma in and place him near: 
+Why stands he not already here?'
+
+Thus ordered by the hermit, who, 
+Lord of his thought, all dutv knew.
+
+His reverent hands together laid. The pupil answered and obeyed.
+
+Forth from the place with speed he ran,
+
+To Lakshman came and thus began: 
+'Where is he? let not Ráma wait,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -574,6 +837,44 @@ Tirtha.
 
 **11:** “For his arrival was eagerly desired by me as well in my heart (_manasā kāṅkṣitaṃ hy asya_). Go! Let Rāma, duly honored (_satkṛtaḥ_), together with his wife and Lakṣmaṇa—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मां द्रष्टुं समागत इति यत्तद्दिष्ट्या मम भाग्येन । किं चान्तर्भावितण्यर्थो दृशिः । मामात्मानं दर्शयितुम् । यद्वने वसतश्चिरस्य चिरकालस्य गमनेऽप्यागतस्तद्दिष्ट्या मद्भाग्येन । उद्बुद्धेनेत्यर्थः ।
+
+तदेवाह—मनसेति । एतदागमनमुद्दिश्य काङ्क्षितम् । इच्छा कृतेति यावत् । सत्कृतः । आचारोपचारव्यवहारैरित्यर्थः ।
+
+किमसौ न प्रवेशितः । कस्माद्धेतोर्विलम्बः कृत इत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामः दिष्ट्या दैवात् । चिरस्य चिरकालस्य । अद्य द्रष्टुं मां प्रति समु स०–चिरस्य बहुकालक्षेपं कृत्वा । चिरस्यति । अस्म क्षेपणे पूरयत् । संज्ञापूर्वकत्वाद्द्रव्यभावः । शाकन्ध्वादिवात् परत्वम् । "चिरस्याद्याश्चिरार्थकाः" इत्यमरः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दिष्ट्या यदृच्छया । चिरस्य चिरात् प्रतिकाङ्क्षितमित्यन्वयः ।  
+प्रतिर्वीप्सायाम् । सत्कृतः सत्कारार्हः । किञ्चासौ न प्रवेशितः कुतो  
+विलम्बित इत्यर्थः ॥ ३।१२।१०,११ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रामः दिष्ट्या दैवात् । चिरस्य चिरकालस्य । अद्य द्रष्टुं मां प्रति समुपागतः । हि यस्मात् । अस्य रामस्यागमनं मयापि मनसा काङ्क्षितमिति योजना । वस्तुतस्तु मयाप्यन्तरङ्गभूतया लक्ष्म्यापि यस्य अस्य विष्णोः "अकारो ब्रह्मविष्ण्वीशेषु" इति निघण्टुः । आगमनं ज्ञानम् "सर्वे गत्यर्था ज्ञानार्थाः" इति वचनात् । मनसा काङ्क्षितं खलु "दृश्यते त्वग्र्यया बुद्ध्या सूक्ष्मया सूक्ष्मदर्शिभिः" इति श्रुतेः । स एव सर्वलोकैकशरण्यः श्रीरामः भीषणामयपीडितस्य भिषगिव चिरस्य चिरकालस्याद्य द्रष्टुं मां प्रति मामुद्दिश्य दिष्ट्या मद्भाग्यवशेन समुपागतः मम पुरत आविर्भूत इत्यहो मम भाग्यं किं वर्णनीयमित्यर्थः । एतदात्मगतम् ॥ ३।१२।१०,११ ॥
+
+एवमिति । तथेति आनयिष्यामीत्यब्रवीदित्यर्थः । लक्ष्मणः काकुस्थं दर्शयामास । शिष्यमिति शेषः । गतिबुद्धीत्यादिना द्विकर्मकत्वम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--दिष्ट्येति । चिरस्य बहुकालान्मां द्रष्टुम़द्य समुपागतः  
+दिष्ट्या भाग्यमेतत् । तत्र हेतुः-- यतः अस्य आगमनं प्रति मया ऽपि मनसा  
+आकाङ्क्षितम्
+
+गम्यतामिति । गम्यतां रामः प्रवेश्यतां मम समीपमयं किं किमर्थं न प्रवेशितः  
+मामपृष्ट्वैवेति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -583,6 +884,11 @@ Tirtha.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But speed, the sage to venerate.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -756,6 +1062,11 @@ _____________
 
 On the simile of Indra receiving the thunderbolt, **Rāma Varmā** (_Tilaka_) and **Govindarāja** (_Bhūṣaṇa_) highlight the suggestive implication (_dhvani_): Rāma is simply reclaiming his own divine weapons as Viṣṇu (तदीयमेव त्वया स्वीक्रियत इति ध्वनितम्, _Tilaka_; तावकं त्वमेव गृहाणेत्युक्तम्, _Bhūṣaṇa_), and _Tilaka_ glosses वरायुधम् as the weaponry of Vara, i.e., Viṣṇu (वरस्य विष्णोरायुधं च).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । मुनिना एवमुक्तः शिष्यः अभिवाद्य प्रणम्य तथेति अब्रवीत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -773,6 +1084,14 @@ Hurrying back to Lakṣmaṇa, the disciple escorts Rāma, Sītā, and Lakṣma�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then with the pupil Lakshman went
+
+Across the hermit settlement, 
+And showed him Ráma where he stood
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -818,6 +1137,19 @@ He may come to see the sage and let him enter hermitage on his own." Said that d
 
 —the disciple saluted him (_abhivādya_) with folded hands (_niyatāñjaliḥ_) and replied, “So be it”; then, hurrying out in haste (_niṣkramya sambhrāntaḥ_), the disciple spoke to Lakṣmaṇa:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभिवाद्येति विलम्बकरणापचारनिवृत्त्यर्थे वन्दनम् अत एव सम्भ्रान्त इति  
+वक्ष्यति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेति । तदा गुर्वाज्ञापनकाले निष्क्रम्य यागशालायाः निःसृत्य संभ्रान्तः  
+आदृतः शिष्य असौ रामः कः मुनिं द्रष्टुमेतु आगच्छतु प्रविशतु इति  
+लक्ष्मणमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -827,6 +1159,16 @@ He may come to see the sage and let him enter hermitage on his own." Said that d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With Janak's daughter in the wood. The pupil then his message spake
+
+Which the kind hermit bade him take; 
+Then led the honoured Ráma thence
+
+And brought him in with reverence.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -869,6 +1211,12 @@ Rama and Janaka's daughter Seetha. [3-12-14b, 15a]
 
 “Where is that Rāma (_ko ’sau rāmaḥ_)? Let him come and enter in person (_praviśatu svayam_) to behold the sage!” Then going to the hermitage precincts with the disciple, Lakṣmaṇa—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । शिष्येण सह लक्ष्मणः आश्रमः पदमाश्रमप्रान्तदेशं गत्वा काकुत्स्थं  
+दर्शयामास । शिष्यमिति प्रयोज्यमाक्षिप्यते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -878,6 +1226,11 @@ Rama and Janaka's daughter Seetha. [3-12-14b, 15a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As nigh the royal Ráma came
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -921,6 +1274,38 @@ on receiving him well. [3-12-15b, 16a]
 
 —pointed out Kākutstha (_darśayām āsa kākutstham_) and Sītā, daughter of Janaka (_janakātmajām_). Speaking courteous words (_praśritaṃ vākyam_) conveying Agastya’s message, the disciple—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नृशंसो धातुकः । तथाविधो दुर्वृत्तासहिष्णुः ।  
+९० ॥ पतगा गरुडादयः । धर्मं स्वर्गादिजनकम् ।  
+९१ ॥ अत्राश्रमे । सिद्धाः । तपसेति शेषः । नैर्वेदैर्हृदिंव्यदेहौः ।  
+९२ ॥ अत्राश्रमे । भूतैः प्राणिभिः कर्तृभिः शुभैः सत्कर्मभिराराधिता देवादय आश्रममाहात्म्यादल्पकालेनैव राज्यादीनि प्रयच्छन्तीत्यर्थः ।  
+९४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽरण्यकाण्ड एकादशः सर्गः ।  
+अभिवाद्यागमनानियोगप्रयुक्तं पुनरभिवादनं
+
+लक्ष्मणः काकुत्स्थं रामं प्रदर्शयामास । शिष्यमिति शेषः । तं दृष्टं रामं शिष्योऽगस्त्यवचनमुच्यत इति वचनमगस्त्योक्तं वाक्यं प्रश्रितं प्रीतियुक्तं ब्रुवन्प्रावेशयदित्यान्वयः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अभिवाद्येतिविलम्ब करणापचारनिवृत्त्यर्थं वन्दनम् अतएव सम्भ्रान्त इति वक्ष्यति ॥ १२-१४ ॥ अगस्त्येनोच्यत इत्यगस्त्यवचनम्, अगस्त्योक्तमित्यर्थः । सुसत्कृतं सविनय वाक्येन बहुमतम् ।  
+एवमिति । तथेति आनयिष्यामित्यब्रवीदित्यर्थः । लक्ष्मणः काकुत्स्थं दर्शयामास । शिष्यमिति शेषः । गतिबुद्धीत्यादिना द्विकर्मकत्वम् ॥ १२-१४ ॥ तमिति । अगस्त्यवचनं ब्रुवन् अगस्त्येनोक्तं वाक्यं ब्रुवन् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तमिति । अगस्त्यवचनं ब्रुवन् अगस्त्येनोक्तं वाक्यं ब्रुवन् ॥ ३।१२।१५,१६ ॥
+
+अगस्त्या श्रमाधिष्ठितदेवतास्थानान्याह स तत्रेत्यादिना । तत्र अगस्त्याश्रमे सः श्रीरामः ब्रह्मादिदेवतास्थानानि पश्यतीत्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । अगस्त्यस्य वचनं संदेशो यस्मिन् तत् प्रश्रितं नम्रीभूतं वाक्यं  
+ब्रुवन् सन् सत्कारार्हं तं रामं सुसत्कृतं यथा स्यात्तथा यथान्यायं  
+प्रावेशयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -931,6 +1316,14 @@ on receiving him well. [3-12-15b, 16a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With Lakshman and the Maithil dame, 
+He viewed the herds of gentle deer
+
+Roaming the garden free from fear. As through the sacred grove he trod
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -970,6 +1363,33 @@ docile deer. [ 3-12-16b, 17a]
 
 **17:** —beholding the hermitage filled with tranquil deer (_praśānta-hariṇākīrṇam_). There he [beheld] the sacred sanctuary of Brahmā (_brahmaṇaḥ sthānam_) and likewise the sanctuary of Agni,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अगस्त्याश्रमस्थदेवतास्थानदर्शनमाह—स तत्रेति । तत्राश्रमे स रामः । ब्रह्मणो हिरण्यगर्भस्य कल्पितं स्थानम् । अग्निरत्र रुद्रः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आश्रमं मुनिगृहम् ।
+
+अयं तत्र देवपूजा पागतः । हि यस्मात् । अस्य रामस्यागमनं मयापि मनसा काङ्क्षितमिति योजना । वस्तुतस्तु मयाप्यन्तरङ्गभूतया लक्ष्म्यापि यस्य अस्य विष्णोः "अकारो ब्रह्म विष्णवीशेषु" इति निघण्टुः । आगमनं ज्ञानम् "सर्वे गत्यर्था ज्ञानार्थाः" इति वचनात् । मनसा काङ्क्षितं हि मनसा कांक्षितं खलु "दृश्यते त्वग्रया बुद्ध्चा सूक्ष्मया सूक्ष्मदर्शिभिः" इति श्रुतेः । स एव सर्वलोकैकशरण्यः श्रीरामः भीषणामयपीडि तस्य भिषगिव चिरस्य चिरकालस्याद्य द्रष्टुं मां प्रति मामुद्दिश्य दिष्ट्या मद्भाग्य वशेन समुपागतः मम पुरत आविर्भूत इत्यहो मम भाग्यं किं वर्णनीयमित्यर्थः । एत दात्मगतम् ।  
+अगस्त्य
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स तत्र ब्रह्मणः स्थानमग्नेः स्थानं तथैव च ।
+
+अयं तत्र देवपूजागृहाण्यपश्यदित्याह स तत्रेत्यादि । तत्र अगस्त्यगृहे ।  
+ब्रह्मणः चतुर्मुखस्य । अग्नेः पावकस्य । तथैव चेति निपातसमुदायस्समुच्चये
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रविवेशेति । प्रशान्तहरिणैः आकीर्णं व्याप्तमाश्रममवलोकयन् सन् सीतया सह  
+रामः प्रविवेश
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -992,6 +1412,30 @@ After surveying the remaining divine sanctuaries in the hermitage, Rāma sees Sa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He viewed the seat of many a God, 
+Brahmá and Agni, Sun and Moon,
+
+And His who sends each golden boon; 
+Here Vishnu's stood, there Bhaga's shrine,
+
+And there Mahendra's Lord divine; 
+Here His who formed this earthly frame,
+
+His there from whom all beings came. Váyu's, and His who loves to hold
+
+The great noose, Varim mighty-souled: 
+Here was the Vasus' shrine to see,
+
+Here that of sacred Gáyatrí, 
+The king of serpents here had place,
+
+And he who rules the feathered race. Here Kártikeya, warrior lord,
+
+And there was Justice' King adored.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1073,6 +1517,44 @@ As such Rama wanted an entry in to hermitage.
 
 **20:** —and likewise the sanctuary of Gāyatrī (_gāyatryāḥ_), the sanctuary of the Vasus (_vasūnāṃ sthānam_), the sanctuary of the King of Nāgas (_nāga-rājasya_), and the sanctuary of Garuḍa (_garuḍa-sthānam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भगः स्थूलमण्डलाभिमानी ।
+
+गायत्रीति सरस्वतीसावित्र्योरप्युपलक्षणम् ।
+
+एषां स्थानानि पश्यतीत्यन्वयः । एतेन पूजास्थाने एतावतां देवानां पूजावश्यकीति सूचितम् । अभिनिष्पतत् । अडभाव आर्षः । अभ्युत्थानं कृतवानित्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पाशहस्तस्येत्यादिविशेषणानि तत्र मुनेरगस्त्यस्य भक्तिविशेषद्योतनार्थम् । इमे ब्रह्मादयः पूर्वसर्गे फलप्रदत्वेनोक्ताः । अन्ये अगस्त्योपासकत्वेनोक्ताः । एते ब्रह्माग्निविष्णुमहेन्द्रविवस्वत्सोमभगकुबेरधातृ विधातृवायुनन्तगायत्रीवसुवरुणकार्तिकेयधर्माख्याः सप्तदश देवाः । "यो वै सप्तदशम्" इत्यनुवाकोक्तसप्तदशाक्षरदेवताः यायजूकेन मुनिना पूजार्थं प्रतिष्ठिता इति बोध्यम् । अत्र पूज्यदैवतेषु रुद्रस्यानुपादानादपूज्यत्वमुक्तम् । अधुना जनैः कैश्चित् पूज्यमानता तु तामसशास्त्रानुरोधेनेति बोध्यम् । ननु विष्णोः स्थानं महेशस्येति पाठात् स्थानानुक्त्यसम्भव इति चेत्, तदा पूर्वरामेण "अगस्त्यं नियताहारं सततं पर्युपासते" इत्युक्तावपि स्थाननिर्देशो उपास्योपासकयोरुभयोरपि निर्देशो न विरुध्यते । यद्वा उपासनं समीपावस्थानं नत्वाराधनम्, धर्ममाराधयिष्यंव इत्युक्तेः । धर्मस्याराधनं परिपालनमेव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पाशहस्तस्येत्यादिविशेषणानि तत्र मुनेरगस्त्यस्य भक्तिविशेषद्योतनार्थम् ।  
+इमे ब्रह्मादयः पूर्वसर्गे फलप्रदत्वेनोक्ताः । अन्ये  
+अगस्त्योपासकत्वेनोक्ताः । एते ब्रह्माग्निविष्णुमहेन्द्र  
+विवस्वत्सोमभगकुबेरधातृविधातृवाय्वनन्तगायत्रीवसुवरुणकार्तिकेयधर्माख्याः  
+सप्तदशः देवाः । "यो वै सप्तदशम्" इत्यनुवाकोक्तसप्तदशाक्षरदेवताः यायजूकेन  
+मुनिना पूजार्थे प्रतिष्ठिता इति बोध्यम् । अत्र पूज्यदैवतेषु  
+रुद्रस्यानुपादानादपूज्यत्वमुक्तम् । अधुना जनैः कैश्चित् पूज्यमानता तु  
+तामसशास्त्रानुरोधेनेति बोध्यम् । ननु विष्णोः स्थानं महेशस्येति पाठात्  
+स्थानानुक्त्यसम्भव इति चेत्, तदा पूर्वं रामेण "अगस्त्यं नियताहारं सततं  
+पर्युपासते" इत्युक्तावपि स्थाननिर्देशे उपास्योपासकयोरुभयोरपि निर्देशो न  
+विरुध्यते । यद्वा उपासनं समीपावस्थानं नत्वाराधनम्, धर्ममाराधयिष्णव  
+इत्युक्तेः । धर्मस्याराधनं परिपालनमेव
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । तत्र अगस्त्याश्रमे ब्रह्मादीनां स्थानानि स रामः पश्यति अपश्यत् ।  
+तत्राग्निशब्देन शंभुरुच्यते । अत एव ब्रह्मविष्णुवाचकशब्दयोरन्तरा पाठः ।  
+धाताविधातारौ प्रजापतिविशेषौ । गायत्रीशब्देनोपलक्षणविधया  
+सावित्रीसरस्वत्योरपि ग्रहणमिति भट्टसंमतिः । श्लोकचतुष्टयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1083,6 +1565,14 @@ As such Rama wanted an entry in to hermitage.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then with disciples girt about
+
+The mighty saint himself came out: 
+Through fierce devotion bright as flame
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1137,6 +1627,42 @@ tatra agni shabdena shambhuH ucyate* By the nomenclature of Fire, Shiva is to be
 
 **22:** Rāma beheld him at the head of those sages of blazing splendour (_munīnāṃ dīpta-tejasām_), and the hero spoke these words to Lakṣmaṇa, enhancer of auspicious fortune (_lakṣmi-vardhanam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुनीनामग्रतः । स्थितमिति शेषः । ईदृशं तमगस्त्यं ददर्शेत्यन्वयः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अभिनिष्पतत् अभ्युत्थानं कृतवान् । अडभाव आर्षः । मुनीनामग्रतः स्थित
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभिनिष्पतत् अभ्युत्थानं कृतवान् । अडभावः आर्षः । मुनीनामग्रतः स्थितमिति  
+शेषः ॥ ३।१२।२१,२२ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अभिनिष्पतत् अभ्युत्थानं कृतवान् मुनीनामग्रतः स्थित इति शेष । तमगस्त्यं ददर्शेत्यन्वयः ॥ ३।१२।२१,२२ ॥
+
+औदार्येण तेजोविशेषजनित गाम्भीर्येण इममगस्त्यमित्यवगच्छामि निश्चिनोमीत्यर्थः ॥ ३।१२।२३,२४ ॥
+
+अभिवाद्येति । योगरूढिभेदेन रामस्यापौनरुक्त्यम् ॥ ३।१२।२५,२६ ॥
+
+प्रथममग्निं हुत्वा वैश्वदेवं कृत्वा पश्चादर्घ्यदानेन अतिथीन् प्रतिपूज्य ब्राह्मणातिथीन् पूजयित्वा वानप्रस्थधर्मेण तेषामतिथीनां भोजनं ददावित्यर्थः ॥ ३।१२।२७,२८ ॥
+
+ननु निरपेक्षेण पूजनीयो न क्षत्रियः अहं किमर्थं पूजित इत्याशङ्कायां वानप्रस्थ इति मयैवमनुष्ठितं नान्यथेति समाधित्सुराह अन्यथेति । तपस्वी वानप्रस्थः । अन्यथा समुदाचरन् पूज्यपूजातिक्रमं कुर्वन् परे लोके स्वानि मांसानि भक्षयेत् । किञ्च दुस्साक्षी कूटसाक्ष्यपि परलोके स्वानि मांसानि भक्षयेत् अतः प्रत्यवायपरिहाराय त्वां पूजयामीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः रामालिङ्गनहेतोः मुनिरपि अभिनिष्पतत्  
+आगमशास्त्रस्यानित्यत्वादडभावः । मुनीनां मध्ये दीप्ततेजसं तमगस्त्यं रामो  
+ददर्श
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1146,6 +1672,12 @@ tatra agni shabdena shambhuH ucyate* By the nomenclature of Fire, Shiva is to be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Before the rest the Master came: 
+And then to Lakshman, fortune blest,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1185,6 +1717,25 @@ a depository of all ascesis." [3-12-22b, 23]
 
 “O Lakṣmaṇa, the revered sage Agastya (_agastyo bhagavān ṛṣiḥ_) is coming forth outside (_bahir niṣkrāmati_); by his majestic dignity (_audāryeṇa_) I recognize him as a very treasury of austerities (_nidhānaṃ tapasām_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+औदार्येण तेजोविशेषजनितोन्नत्येन ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+औदार्येण तेजोविशेषरूपौन्नत्येन । इममवगच्छामि अगस्त्यत्वेनेति शेषः । इति  
+वचनमब्रवीदित्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अब्रवीदिति । वीरो रामः लक्ष्मणमब्रवीत् । अर्धं पृथक् ।  
+तद्वचनाकारमाह--बहिरिति । हे लक्ष्मण अगस्त्यऋषिः औदार्येण  
+तपोजनिततेजोविशेषोत्कर्षेण बहिर्निष्क्रामति अतः तपसां निदानं  
+कारणमवगच्छामि जानामि ऋषिमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1194,6 +1745,22 @@ a depository of all ascesis." [3-12-22b, 23]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ráma these hasty words addressed: 
+'Behold, Agastya's self draws near,
+
+The mighty saint, whom all revere: 
+With spirit raised I meet my lord
+
+With richest wealth of penance stored.' The strong-armed hero spake, and ran
+
+Forward to meet the sunbright man. Before him, as he came, he bent
+
+And clasped his feet most reverent, 
+Then rearing up his stately height
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1237,6 +1804,28 @@ fell on the feet of Agastya touching them reverentially. [3-12-24]
 
 Having spoken thus, the mighty-armed delighter of the Raghus (_raghu-nandanaḥ_) clasped the feet (_jagrāha pādau_) of that Agastya of solar splendour (_sūrya-varcasam_) as he approached (_āpatataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवमगस्त्यमुक्त्वा लक्ष्मणं प्रति बोधयित्वा । आपतत आश्रमादागच्छतस्तस्य ऋषेः पादौ जग्राह । हस्ताभ्यां मूर्ध्ना च पादौ स्पृष्ट्वा नमश्चकारेत्यर्थः ।
+
+योगरूढिभ्यां रामशब्दद्वयापौनरुक्त्यम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गृहाण्यपश्यदित्याह-स तत्रेत्यादि । तत्र अगस्त्यगृहे । ब्रह्मणः चतुर्मुखस्य । अग्नेः पावकस्य । तथैव चेति निपातसमुदायस्समुच्चये ।  
+श्रमाधिष्ठितदेवतास्थानान्याह-स तत्रेत्यादिना । तत्र अगस्याश्रमे सः श्रीरामः ब्रह्मादिदेवतास्थानानि पश्यतीत्यन्वयः ॥ १७-२० ॥ अभिनिष्पतत अभ्युत्थानं कृतवान् मुनीनामग्रतः स्थित इति शेषः । तमगस्त्यं ददर्शेत्यन्वयः ।  
+औदार्येण तेजोविशेषरूपौन्नत्येन । इममवगच्छामि अगस्त्यत्वेनेति शेषः । इति वचनमब्रवीदित्यन्वयः ।
+
+अगस्त्यम् उद्दि श्येति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । महाबाहू रघुनन्दनो रामः अगस्त्यमवमुक्त्वा आपततः आगच्छतः तस्य  
+पादौ जग्राह
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1254,6 +1843,41 @@ Agastya welcomes Rāma, Sītā, and Lakṣmaṇa with forest hospitality, perfor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Stood suppliant by the anchorite, 
+While Lakshman's strength and Sítá's grace
+
+Stood by the pride of Raghu's race. [^gr3_3_12_p2_n1] [^gr3_3_12_p2_n2] [^gr3_3_12_p2_n3] [^gr3_3_12_p2_n4] [^gr3_3_12_p2_n5] [^gr3_3_12_p2_n6] [^gr3_3_12_p2_n7] [^gr3_3_12_p2_n8] [^gr3_3_12_p2_n9] [^gr3_3_12_p2_n10] [^gr3_3_12_p2_n11] [^gr3_3_12_p2_n12]
+
+[^gr3_3_12_p2_n1]: The God of fire.
+
+[^gr3_3_12_p2_n2]: Kuera, the God of riches.
+
+[^gr3_3_12_p2_n3]: The Sun.
+
+[^gr3_3_12_p2_n4]: Brahma, the creator.
+
+[^gr3_3_12_p2_n5]: Siva.
+
+[^gr3_3_12_p2_n6]: The Wind-God.
+
+[^gr3_3_12_p2_n7]: The God of the sea.
+
+[^gr3_3_12_p2_n8]: A class of demi-gods, eight in number.
+
+[^gr3_3_12_p2_n9]: The holiest text of the Vedas, deified.
+
+[^gr3_3_12_p2_n10]: Vásaki
+
+[^gr3_3_12_p2_n11]: Garnd *
+
+[^gr3_3_12_p2_n12]: The War-God.
+
+The sage his arms round Rama threw 
+And welcomed him with honours due,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1291,6 +1915,17 @@ and Seetha, the princess from Videha, stood aside with his palms adjoined. [3-12
 
 Having saluted him (_abhivādya_), the righteous-souled Rāma stood with joined palms (_kṛtāñjaliḥ_), together with Sītā Vaidehī and accompanied by Lakṣmaṇa (_salakṣmaṇaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामः अभिवाद्य रामस्तस्थावित्यन्वयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभिवाद्येति । तदा मुनिसङ्गमकाले धर्मात्मा आरामः सर्वाभिरामदाता रामः  
+अभिवाद्य तस्थौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1300,6 +1935,17 @@ Having saluted him (_abhivādya_), the righteous-souled Rāma stood with joined 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Asked, was all well, with question sweet. And bade the hero to a seat.
+
+With holy oil he fed the flame, 
+He brought the gifts which strangers claim,
+
+And kindly waiting on the three 
+With honours due to high degree,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1343,6 +1989,12 @@ to him, "please be seated." [3-12-26]
 
 Receiving Kākutstha (_pratigṛhya ca kākutstham_), honoring him with a seat and water (_arcayitvāsanodakaiḥ_), and inquiring after his welfare (_kuśala-praśnam uktvā_), he said, “Please be seated” (_āsyatām iti_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रतीति । काकुत्स्थं रामं प्रतिगृह्य हस्तेन गृहीत्वा आसनोदकैः अर्चयित्वा  
+कुशलप्रश्नं तद्बोधकवाक्यं चोक्त्वा सो ऽगस्त्यः आस्यतामित्यब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1352,6 +2004,24 @@ Receiving Kākutstha (_pratigṛhya ca kākutstham_), honoring him with a seat a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He gave with hospitable care 
+A simple hermit's woodland fare.
+
+Then sat the reverend father, first 
+Of hermits, deep in duty versed.
+
+And thus to suppliant Ráma, bred 
+In all the lore of virtue, said:
+
+'Did the false hermit, Prince, neglect 
+To hail his guest with due respect,
+
+He must,--the doom the perjured meet,-- 
+His proper flesh hereafter eat.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1401,6 +2071,27 @@ light the fire, cook his own food to the chanting of hymns, like Agastya which i
 
 Having offered oblations into the sacred fire (_agniṃ hutvā_), presented _arghya_ (_pradāyārghyam_), and duly honored his guests (_atithīn pratipūjya ca_), he gave them food according to the rule of forest-dwellers (_vānaprasthena dharmeṇa_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रति जग्राह अतिथित्वेनेति शेषः । उदकानि पाद्यानि ।
+
+तस्मिन्नासीने अग्निं हुत्वा वैश्वदेवं कृत्वा । तेभ्यः अर्घ्यं दत्त्वा अतिथीन् तान् प्रतिपूज्य आचमनीय पुष्पादिभिः पूजयित्वा । वानप्रस्थेन धर्मेण सिद्धं भोजनं कन्दमूलादिकं ददौ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्मिन्नासीने अग्निं हुत्वा वैश्वदेवं कृत्वा । तेभ्यः अर्घ्यं दत्त्वा  
+अतिथीन् प्रतिपूज्य आचमनीयपुष्पादिभिः पूजयित्वा । वानप्रस्थेन धर्मेण  
+सिद्धं भोजनकन्दमूलादिकं ददौ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अर्चनप्रकारमाह--अग्निमिति । अग्निं वैश्वदेवविधिप्राप्तवह्निं हुत्वा  
+अर्घ्यम् अर्धजलं प्रदाय अतिथीन् प्रतिपूज्य वानप्रस्थेन वानप्रस्थोचितेन  
+धर्मेण विधिना भोजनं ददौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1413,6 +2104,12 @@ Having offered oblations into the sacred fire (_agniṃ hutvā_), presented _arg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A car-borne king a lord who sways 
+The earth, and virtue's law obeys,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1490,6 +2187,39 @@ the case with the host, who does not perform his daily chores to entertain his g
 
 **29:** “Having offered oblations into the fire and presented _arghya_, one should honor a guest (_atithiṃ pratipūjayet_); otherwise (_anyathā_), O Kākutstha, an ascetic acting contrary to this rule (_tapasvī samudācaran_) would feed upon his own flesh (_svāni māṃsāni bhakṣayet_) in the next world like a false witness (_duḥsākṣīva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अर्चनस्यैव विस्तरोपदेशः—अग्निमिति । वैश्वदेवहोमं कृत्वेत्यर्थः । अतिथीन्त्रामादीन् ।
+
+आसीनं पश्चादासीनमित्यर्थ इति प्राञ्चः । मम तु भाति—प्रथममिति भोजनं ददावित्यनेनान्वेति । अथोपविश्य । अतिथिपूजाव्यग्रतया तावत्पर्यन्तमनुपवेशनमिति ।
+
+एवं क्षत्रियपूजानुचितेत्याशङ्कां समाधित्सुः प्रकृतं धर्ममुवाचेत्याह—अन्यथेति । अन्यथा समुदाचरन् । एवमतिथिपूजनमकुर्वन्नित्यर्थः । दुःसाक्षी कूटसाक्षी । एवं च प्रत्यवायपरिहारायैवमतिथिपूजावश्यकीत्याशयः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स्वयं प्रथममुपविश्य आसीनं रामुवाच ।
+
+अयं रामव्याजेन सीतां प्रत्युपदेशः । धर्मकोविदमित्युक्तस्य रामस्य हि नेदं वक्तव्यम् । अतएव सीता रावणं सत्करिष्यति । अन्यथा समुदाचरन् होममतिथिसत्कारं चाकुर्व
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अयं रामव्याजेन सीतां प्रत्युपदेशः । धर्मकोविदमित्युक्तस्य रामस्य हि नेदं  
+वक्तव्यम् । अत एव सीता रावणं सत्करिष्यति । अन्यथा समुदाचरन्  
+होममतिथिसत्कारञ्चाकुर्वन्नित्यर्थः । दुःसाक्षी कूटसाक्षी
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भोजनानन्तरकालिकवृत्तान्तमाह--प्रथममिति । प्रथमं रामोपवेशनात्पूर्वं  
+धर्मजो मुनिपुङ्गवः उपविश्य आसीनं पश्चात् स्थितिमन्तं राममुवाच
+
+तद्वचनाकारमाह--अन्यथेति । हे काकुत्स्थ अन्यथा सत्कृतिविधिविपरीतं  
+समुदाचरन् कुर्वन् तपस्वी परे लोके दुःसाक्षी अन्यथा वस्तुनिर्णेतेव परे  
+लोके स्वानि मांसानि भक्षयेत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1507,6 +2237,12 @@ Extolling Rāma as the lord of the entire universe and a beloved guest, Agastya 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Worthy of highest honour, thou 
+Hast sought, dear guest, my cottage now.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1560,6 +2296,38 @@ in the household. Here that deity himself is the real guest, i.e., Narayana.
 
 “You are the king of the entire world (_rājā sarvasya lokasya_), a follower of _dharma_ (_dharma-cārī_), and a mighty car-warrior (_mahā-rathaḥ_); worthy of worship and veneration (_pūjanīyaś ca mānyaś ca_), you have arrived as a beloved guest (_priyātithiḥ_).”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मिति शेषः ।  
+भवांस्तु विशिष्टातिथिरित्याह— राजेति । राजपक्षे स्पष्टोऽर्थः । तत्त्वार्थस्तु-सर्वस्य लोकस्य भुवनत्रयस्य । राजा स्वामी । "पतिं विश्वस्य" इति श्रुतेः । अतएव लोकस्य पूजनीयः कर्मभिराराध्यः । "इष्टापूर्तं बहुधा जातं जायमानं विश्वं बिभर्ति भुवनस्य नाभिः" इति श्रुतेः । मान्यः मुक्तये योगिभिश्चिन्त्यः । प्रियातिथिः लौकिकातिथिभ्यो विलक्षणः । एवमुवाचेति पूर्वेणान्वयः ।  
+मम पूज्यत्वं कथमित्यत आह-राजेति । सर्वस्य लोकस्य राजा अतः पूजनीयश्च मान्यश्च किञ्च प्रियातिथिश्च सन् सम्प्रातः अतः पूज्यता तवेत्यर्थः । तस्तु सर्वलोकस्य ब्रह्माण्डस्य राजा प्रभुः तथापि धर्मचारी लोकशिक्षार्थं धर्मान् चरत्याचरतीति तथा । महारथः महान् महात्मा गरुडो रथो यस्य सः तथोक्तः । किञ्च पूजनीयस्सत्कर्मभिराराध्यः । मान्यः मुक्तिसिद्ध्ये मन्तव्यश्चेति योजना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भवांस्तु विशिष्टातिथिरित्याह राजेति । राजपक्षे स्पष्टो ऽर्थः ।  
+तत्त्वार्थस्तु सर्वस्य लोकस्य भुवनत्रयस्य । राजा स्वामी । "पतिं  
+विश्वस्य" इति श्रुतेः । अत एव लोकस्य पूजनीयः कर्मभिराराध्यः ।  
+"इष्टापूर्तं बहुधा जातं जायमानं विश्वं बिभर्ति भुवनस्य नाभिः" इति  
+श्रुतेः । मान्यः मुक्तये योगिभिश्चिन्त्यः । प्रियातिथिः लौकिकातिथिभ्यो  
+विलक्षणः । एवमुवाचेति पूर्वेणान्वयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मम पूज्यत्वं कथमित्यत आह राजेति । सर्वस्य लोकस्य राजा अतः पूजनीयश्च मान्यश्च किञ्च प्रियातिथिश्च सन् सम्प्राप्तः अतः पूज्यता तवेत्यर्थः । वस्तुतस्तु सर्वलोकस्य ब्रह्माण्डस्य राजा प्रभुः तथापि धर्मचारी लोकशिक्षार्थं धर्मान् चरत्याचरतीति तथा । महारथः महान् महात्मा गरुडो रथो यस्य सः तथोक्तः । किञ्च पूजनीयस्सत्कर्मभिराराध्यः । मान्यः मुक्तिसिद्धये मन्तव्यश्चेति योजना ॥ ३।१२।३०,३१ ॥
+
+इदमिति । हेमरत्नविभूषितं हेम्ना रत्नैश्च विभूषितम् । ब्रह्मणा दत्तो ब्रह्मदत्तः तदाख्यश्च (तूणी च दत्ताविति शेषः) महारजतकोशः हेमकोशः । वैष्णवं त्वदीयम् । तद्धनुः परशुरामाद् गृहीत्वा देवेषु तिष्ठत्विति वरुणे न्यस्तं, खरादिवधः प्रत्यासन्न इति मत्वा इन्द्रेणागस्त्ये विहितमिति वेदितव्यम्
+
+इति श्रीमहेश्वरतीर्थविचितायां श्रीरामायणतत्त्वदीपिकाख्यायां आरण्यकाण्डे द्वादशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राजेति । यतः सर्वस्य लोकस्य राजा अत एव पूजनीयो मान्यश्च  
+प्रियातिथिर्भवान् प्राप्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1569,6 +2337,15 @@ in the household. Here that deity himself is the real guest, i.e., Narayana.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He spoke: with fruit and hermit fare, 
+With every bloom the branches bare,
+
+Agastya graceed his honoured guest, 
+And thus with gentle words addressed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1616,6 +2393,17 @@ and then he said this to Rama. [3-12-31]
 
 Having spoken thus and honored Rāghava to his heart’s content (_pūjayitvā yathā-kāmam_) with fruits, roots, flowers, and other offerings, Agastya then spoke to him:
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एवमिति । पुनः फलादिदानं सीतायाः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमुक्त्वा फलादिभिः पूजयित्वा च ततः तस्मिन् समये अगस्त्यस्तं  
+राममब्रवीत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1644,6 +2432,26 @@ Recalling how Viṣṇu of yore slew the great Asuras with this bow to recover t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Accept this mighty bow, divine. Whereon red gold and diamonds shine;
+
+'Twas by the Heavenly Artist planned 
+For Vishnu's own almighty hand:
+
+This God-sent shaft of sunbright hue, 
+Whose deadly flight is ever true,
+
+By Lord Mahendra given of yore: 
+This quiver with its endless store.
+
+Keen arrows hurtling to their aim 
+Like kindled fires that flash and flame:
+
+Accept, in golden sheath encased, 
+This sword with hilt of rich gold graced.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1726,6 +2534,39 @@ Indra. [3-12-33b, 34]
 
 **34:** “—filled with whetted shafts (_saṃpūrṇau niśitair bāṇaiḥ_) like blazing fires (_jvaladbhir iva pāvakaiḥ_); and here is a sword adorned with gold (_asir hema-vibhūṣitaḥ_), encased in a scabbard of fine gold (_mahā-rājata-kośaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+इदमिति परशुरामात् गृहीत्वा वरुणहस्ते दत्तं रामेण । तदेव वरुणः खरादिवधसन्निहित इति अगस्त्यहस्ते निक्षितवानित्यवगम्यते, वैष्णव शब्दप्रत्यभिज्ञानात् ।  
+इदमिति । हेमरत्नविभूषितं हेम्ना रत्नैश्च विभूषितम् । ब्रह्मणा दत्तो ब्रह्मदत्तः ॥
+
+ब्रह्मदत्तः ब्रह्मणा दत्तः अयमितिशेषः । परलोके स्वानि मांसानि भक्षयेत् अतः प्रत्यवायपरिहाराय त्वां पूजयामीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इदमिति परशुरामात् गृहीत्वा वरुणहस्ते दत्तं रामेण । तदेव वरुणः  
+खरादिवधसन्निहित इति अगस्त्यहस्ते निक्षिप्तवानित्यवगम्यते,  
+वैष्णवशब्दप्रत्यभिज्ञानात् ॥ ३।१२।३२,३३ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे रत्नमेखलाख्याने  
+आरण्यकाण्डव्याख्याने द्वादशः सर्गः ॥ १२ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--इदमिति । हेमवज्रविभूषितं हेमभिर्वज्रैश्च विभूषितं  
+विश्वकर्मणा निर्मितमिदं महच्चापं धनुरस्तीति शेषः
+
+अमोघ इति । अमोघः फलरहितप्रहारशून्यः सूर्यसंकाशः ब्रह्मदत्तः शरोत्तम  
+उत्तमबाणः महेन्द्रेण दत्तौ अक्षयसायकौ ज्वलद्भिः पावकैरिव निशितैः  
+तीक्ष्णैर्बाणैः संपूर्णौ तूणी च सन्तीति शेषः । सार्धश्लोक एकान्वयी
+
+महारजतेति । महारजतेन सुवर्णनिर्मितमुष्टिविशेषेण युक्तः कोशो यस्य स  
+हेमविभूषितोपमश्चा ऽस्तीति शेषः । अर्धं पृथक् । धनुषः प्रभावमाह--अनेनेति  
+। संख्ये संग्रामे अनेन धनुषा महासुरान् हत्वा पुरा पूर्वं दिवौकसां  
+देवानां श्रियं विष्णुराजहार
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1741,6 +2582,21 @@ Indra. [3-12-33b, 34]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Armed, whilom, with this best of bows 
+Lord Vishnu slew his demon foes,
+
+And mid the dwellers in the skies 
+Won brilliant glory for his prize.
+
+The bow, the quivers, shaft, and sword 
+Received from me, O glorious lord:
+
+These conquest to thine arm shall bring, 
+As thunder to the thunder's King.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1809,6 +2665,11 @@ them to triumph over the demons as Indra would wield Thunderbolt. [3-12-36]
 
 **36:** “That bow, those two quivers, the arrow, and the sword, O bestower of honor (_mānada_), do you accept for victory (_jayāya pratigṛhṇīṣva_), just as the wielder of the thunderbolt (_vajradharaḥ_) [accepts] the thunderbolt!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । जयाय जयं लब्धुं वज्रं वज्रधर इन्द्र इव धनुरादीनि प्रतिगृह्णीष्व
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1820,6 +2681,15 @@ them to triumph over the demons as Indra would wield Thunderbolt. [3-12-36]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The splendid hermit bade him take 
+The noble weapons as he spake,
+
+And as the prince accepted each 
+In words like these renewed his speech:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1872,6 +2742,24 @@ and again spoke to Rama [3-12-37]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having spoken thus and bestowed upon Rāma (_dattvā rāmāya_) that entire peerless panoply of weapons (_samastaṃ tad varāyudham_), the revered Agastya of great splendour (_mahā-tejāḥ_) spoke again (_punar abravīt_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कृत्वा । तथेत्यानयामीत्येवम् ।  
+१३ ॥ स्वयं प्रविशतु । भगवतावगतवृत्तान्तत्वान्नास्य शिष्यमुखापेक्षेति भावः । आश्रमपदमाश्रमप्रान्तदेशम् ।  
+१५ ॥ सुसत्कृतं पाद्यार्घ्यादिभिरग्रे गत्वा मार्गप्रदर्शनेन च सत्कृतम् ।  
+१८ ॥ धाता कार्यप्रजापतिः । विधाता विश्वकर्मेति कतकः ।  
+२५ ॥ प्रतिगृह्य । उत्थापनपूर्वकमालिङ्ग्येत्यर्थः ।  
+२९ ॥ त्वदधिकोऽतिथिश्च नास्ती-
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । महातेजा अगस्त्यः समस्तं तद्वरायुधं रामाय दत्त्वा पुनरब्रवीत्
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावारण्यकाण्डे द्वादश  
+सर्गः
 </details>
 </details>
 

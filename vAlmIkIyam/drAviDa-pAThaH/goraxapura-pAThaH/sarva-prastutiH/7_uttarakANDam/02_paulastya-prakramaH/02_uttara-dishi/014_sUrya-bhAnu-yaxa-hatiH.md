@@ -129,6 +129,18 @@ Passing over cities, rivers, mountains, forests, and pleasure-groves (_purāṇi
 
 **5:** The Yakṣas could not stand forth to confront that Rākṣasa (_yakṣā na śekuḥ saṃsthātuṃ pramukhe tasya rakṣasaḥ_); recognizing him as their king’s own brother (_rājño bhrāteti vijñāya_), they repaired to where the Lord of Wealth was (_gatā yatra dhaneśvaraḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समन्त्रिणं महोदरादिषण्मन्त्रिसहितम् ।
+
+न शेकुरित्यत्र हेतुः - राज्ञो भ्रातेति । कुबेरस्य भ्रातेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न शेकुरित्यत्र हेतुमाह – राज्ञो भ्रातेति ॥ ५-८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -199,6 +211,11 @@ Kubera’s hosts surge forth like an ocean shaking Kailāsa and unsettle Rāva�
 
 Then the surging tumult of the armies of that lord of the Nairṛtas [Kubera] (_balānāṃ saṅkṣobhaḥ ... tasya nairṛta-rājasya_) swelled like that of the mighty ocean (_vyavardhata mahodadheḥ_), as though making the mountain quake (_śailaṃ sañcālayann iva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्य नैरृतराजस्य
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -261,6 +278,16 @@ Thereupon a tumultuous battle erupted, thronged with Yakṣas and Rākṣasas (_
 
 Beholding such a vast army (_sa dṛṣṭvā tādṛśaṃ sainyam_), the night-roamer Daśagrīva (_daśagrīvo niśācaraḥ_) uttered repeated roars of fierce exultation (_harṣa-nādān bahūn kṛtvā_) and charged forward in wrath (_krodhād abhyadhāvata_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हर्षनादान्हर्षजसिंहनादान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हर्षनादं सिंहनादम् ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -291,6 +318,16 @@ Beholding such a vast army (_sa dṛṣṭvā tādṛśaṃ sainyam_), the night
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 As for those dreadfully valorous ministers of the Rākṣasa lord (_rākṣasendrasya sacivā ghora-vikramāḥ_), a thousand Yakṣas engaged each single one of them in combat (_teṣāṃ sahasram ekaikaṃ yakṣāṇāṃ samayodhayan_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ये रावणसचिवास्तेषामेकैकस्तेषां सहस्रसंख्यानां यक्षाणां सहस्रमयोधयत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सहस्राणां यक्षाणामेकैकं सहस्रं प्रत्येकमयोधयन् ॥ १०-१८ ॥
 </details>
 </details>
 
@@ -370,6 +407,13 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Struck by the weapons of the Yakṣas (_yakṣa-śastraiḥ samāhataḥ_), he felt no pain whatsoever (_na cakāra vyathāṃ caiva_), like a mountain drenched by hundreds of torrents from rainclouds (_mahīdhara ivāmbhodair dhārā-śata-samukṣitaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धाराभिः शस्त्रसमूहैः ।
+
+धाराशतसमुक्षितः शस्त्रक्षतजन्यरुधिरधाराशतसमुक्षितः ।
 </details>
 </details>
 
@@ -525,6 +569,11 @@ Witnessing their stalwart gatekeeper obliterated in a single stroke, the survivi
 
 Like a fire fanned fiercely by the wind (_vātenāgnir ivāyattaḥ_) consuming a wide expanse of dry brushwood (_kakṣam iva vistīrṇam_) dense with parched kindling (_śuṣkendhanam ivākulam_), he burned up that Yakṣa army (_yakṣa-sainyaṃ dadāha tat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कक्षं तृणं तद्वद्विस्तीर्णम् । शुष्केन्धनमिवाकुलम् । शुष्केन्धने आकुलत्वं च झटिति वह्निव्याप्यत्वम् । यक्षसैन्यं वातेनादीप्तोऽग्निरिव रावणो ददाह ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -555,6 +604,11 @@ Like a fire fanned fiercely by the wind (_vātenāgnir ivāyattaḥ_) consuming 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And by those great ministers there, headed by Mahodara and Śuka (_mahāmātyair mahodara-śukādibhiḥ_), those Yakṣas were reduced to a scant remnant (_alpāvaśeṣās te yakṣāḥ kṛtāḥ_), like rainclouds scattered by fierce winds (_vātair ivāmbudāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रावणेन सह वर्तमानैस्तैरमात्यैर्यक्षा अल्पावशेषाः कृताः ।
 </details>
 </details>
 
@@ -587,6 +641,11 @@ And by those great ministers there, headed by Mahodara and Śuka (_mahāmātyair
 
 Some, struck hard and shattered in limb (_kecit samāhatā bhagnāḥ_), fell upon the ground of battle (_patitāḥ samara-kṣitau_), and in their fury bit their own lips with sharp teeth (_oṣṭhāṃś ca daśanais tīkṣṇair adaśan kupitā raṇe_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भग्ना भग्नगात्राः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -617,6 +676,11 @@ Some, struck hard and shattered in limb (_kecit samāhatā bhagnāḥ_), fell up
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Exhausted (_śrāntāḥ_), with their weapons fallen from their hands (_bhraṣṭa-śastrāḥ_), embracing one another upon the battlefield (_anyonyam āliṅgya ... raṇājire_), the Yakṣas sank down then (_sīdanti ca tadā yakṣāḥ_) indeed like riverbanks undercut by rushing water (_kūlā iva jalena ha_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कूला इति लिङ्गव्यत्ययः ।
 </details>
 </details>
 
@@ -656,6 +720,11 @@ With the heavens crowded by ascending heroes and watching sages, Kubera sends fo
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Between the slain warriors ascending to heaven (_hatānāṃ gacchatāṃ svargam_), those fighting upon the surface of the earth (_yudhyatāṃ pṛthivī-tale_), and the throngs of sages looking on (_prekṣatām ṛṣi-saṅghānām_), there remained no empty space in the sky (_na babhūvāntaraṃ divi_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पृथिवीतले युध्यतां हतानामत एव स्वर्गस्थानां तथा व्योम्नि स्थित्वा युद्धं प्रेक्षतां प्रेक्षमाणानामृषिसंघानां च । दिवि आकाशे । अन्तरमवस्थातुमवकाशः न बभूव । व्योन्नि निबिडमभूदित्यर्थः ॥ १९-२८ ॥
 </details>
 </details>
 
@@ -753,6 +822,11 @@ In the meantime, O Rāma (_etasminn antare rāma_), dispatched with an expansive
 
 Struck in battle by him with a discus (_tena cakreṇa ... raṇe hataḥ_), as though by Viṣṇu himself (_viṣṇuneva_), Mārīca fell from the mountain down to the earth below (_patito bhūtale śailāt_) like a celestial orb whose merit is exhausted (_kṣīṇa-puṇya iva grahaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तेन संयोधकण्टकाख्येन यक्षेण चक्रेण हतः पीडितो मारीचः शैलात्कैलासाद्भूतले पतितः । संयोधानां समक्षयोद्धृणां कण्टकः संहर्तेति संयोधकण्टकः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -784,6 +858,11 @@ Struck in battle by him with a discus (_tena cakreṇa ... raṇe hataḥ_), as 
 
 Yet regaining consciousness within a moment (_sasañjñas tu muhūrtena_) and resting briefly (_viśramya_), that night-roamer (_niśācaraḥ_) engaged that Yakṣa in combat (_taṃ yakṣaṃ yodhayāmāsa_), and the Yakṣa, broken, fled away (_sa ca bhagnaḥ pradudruve_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स च यक्षश्च ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -814,6 +893,11 @@ Yet regaining consciousness within a moment (_sasañjñas tu muhūrtena_) and re
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon he [Rāvaṇa] entered the interior of the grand gateway (_toraṇāntaram āviśat_), adorned with gold (_kāñcana-citrāṅgam_) and dusted with cat’s-eye gems (_vaiḍūrya-rajasokṣitam_)—the boundary line guarded by the gatekeepers (_maryādāṃ pratihārāṇām_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मर्यादां जनप्रवेशावधिं प्रतीहाराणां तोरणान्तरं द्वारमध्यमिति तीर्थः । आविशत् । रावण इति शेषः ।
 </details>
 </details>
 
@@ -891,6 +975,11 @@ As that night-roamer Daśagrīva was entering (_daśagrīvaṃ praviśantaṃ ni
 
 **27:** Thereupon, uprooting the gateway arch-beam (_tatas toraṇam utpāṭya_), that Yakṣa struck him with it (_tena yakṣeṇa tāḍitaḥ_); streaming with blood (_rudhiraṃ prasravan_), Rāvaṇa shone like a mountain streaked with streams of mineral ore (_bhāti śailo dhātu-sravair iva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धातुस्रवैर्युतः शैल इव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -955,6 +1044,21 @@ Though struck hard by that gateway beam massive as a mountain crest (_śaila-śi
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon that Yakṣa was struck back by him with that very same gateway beam (_tenaiva toraṇenātha yakṣas tenābhitāḍitaḥ_), and the Yakṣa was seen no more (_nādṛśyata tadā yakṣaḥ_), his body having been reduced to ash and dust (_bhasmīkṛta-tanus tadā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तोरणेन तोरणस्थदण्डेन ।
+
+भस्मीकृततनुरिति । चूर्णीकृततनुरित्यर्थः
+
+बलानां संक्षोभः शैलं कैलासं चालयन्निव व्यवर्धत । उदधेः क्षोभो यथा ।  
+१८ ॥ भूतले धावतां परैर्हतानामथानन्तरं स्वर्गं गच्छतां गत्वा तत्र स्थितानां व्योम्नि स्थित्वा युद्धं प्रेक्षतां प्रेक्षमाणानामृषिसङ्घानां च दिव्याकाशेऽन्तरं स्थातुमवकाशो न बभूव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भस्मीकृततनुरिति । रावणकृततोरणदण्डसमाहननेन चूर्णित इत्यर्थः ॥ २९-३० ॥
 </details>
 </details>
 

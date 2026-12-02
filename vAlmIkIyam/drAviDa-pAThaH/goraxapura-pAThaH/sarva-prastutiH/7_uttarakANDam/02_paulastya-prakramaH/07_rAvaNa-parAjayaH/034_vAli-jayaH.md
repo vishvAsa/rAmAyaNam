@@ -81,6 +81,11 @@ Released by Arjuna (_arjunena vimuktas tu_), Rāvaṇa, sovereign of the rākṣ
 
 Whenever he hears of any rākṣasa or mortal superior in strength (_rākṣasaṃ vā manuṣyaṃ vā śṛṇute ’yaṃ balādhikam_), Rāvaṇa approaches him (_taṃ samāsādya_) and arrogantly challenges him to battle (_yuddhe hvayati darpitaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+युद्धे द्वयति । युद्धनिमित्तमाह्वयतीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -111,6 +116,11 @@ Whenever he hears of any rākṣasa or mortal superior in strength (_rākṣasa�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then on a certain occasion (_tataḥ kadācit_), having gone to the city of Kiṣkindhā, protected by Vālī (_kiṣkindhāṃ nagarīṃ vālipālitām_), he challenges to combat Vālī, wearer of the golden garland (_hvayati yuddhāya vālinaṃ hemamālinam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+युद्धे युद्धनिमित्तं । ह्वयति आह्वयति स्म ॥ २-३ ॥
 </details>
 </details>
 
@@ -146,6 +156,16 @@ _________________
 
 Thereupon the monkey minister Tāra (_vānarāmātyas tāraḥ_), along with Tārā’s father [Suṣeṇa], the lord [Sugrīva], and the vānara chieftains (_tārāpitā prabhuḥ ... vānaraḥ_), spoke these words to him who had come eager for battle (_uvāca ... vākyaṃ yuddhaprepsum upāgatam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वानरामात्या वालिमन्त्रिणस्तानाह - तार एकः । तारापिता सुषेणः प्रभुर्युवराजः सुग्रीवश्चोवाच ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वानरामात्यः वालिनोमात्यः मन्त्री तार उवाच । तथा तारापिता सुषेणश्चोवाच । प्रभुः युवराजः सुग्रीवश्चोवाच ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -177,6 +197,16 @@ Thereupon the monkey minister Tāra (_vānarāmātyas tāraḥ_), along with Tā
 
 “O lord of the rākṣasas (_rākṣasendra_), Vālī—the one who could be an equal match for you (_yas te pratibalo bhavet_)—has gone away (_gato vālī_); what other monkey is able to stand before you in combat (_ko ’nyaḥ pramukhataḥ sthātuṃ tava śaktaḥ plavaṅgamaḥ_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किमूचुस्तदाह - राक्षसेन्द्रेति । ते तुभ्यं प्रतिबलः । युद्धं दातुमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ते तुभ्यं । प्रतिबल इति । युद्धं दातुमिति शेषः ॥ ५-६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -207,6 +237,13 @@ Thereupon the monkey minister Tāra (_vānarāmātyas tāraḥ_), along with Tā
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Having duly worshipped the twilight across all four oceans (_caturbhyo ’pi samudrebhyaḥ sandhyām anvāsya_), O Rāvaṇa, Vālī returns at this very hour (_imaṃ muhūrtam āyāti vālī_); therefore wait but a brief moment (_tiṣṭha muhūrtakam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चतुर्भ्यः समुद्रेभ्यश्चतुर्षु समुद्रेषु । संध्यां सम्यग्ध्येयदेवतां ब्रह्मरूपामन्वास्य ध्यात्वेदं मुहूर्तमस्मिन्मुहूर्ते आयाति ।
+
+तेन ते युद्धमयोग्यमित्याह - एतानिति ।
 </details>
 </details>
 
@@ -247,6 +284,11 @@ Pointing to conch-white heaps of bones left by past challengers, the ministers w
 
 “Behold these heaps of bones, gleaming pale as conch-shells (_etān asthicayān paśya ya ete śaṅkhapāṇḍurāḥ_)—these belong to warriors eager for battle (_yuddhārthinām ime_), O King, felled by the fiery might of the monkey sovereign (_vānarādhipa-tejasā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+युद्धार्थिनामिति । वानराधिपतेजसा मृतानां युद्धार्थिनामिमे । एवं त्वमपि भविष्यसीति भावः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -280,6 +322,20 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Even if the elixir of immortality has been drunk by you (_yadvā ’mṛtarasaḥ pītas tvayā_), O Rāvaṇa, O rākṣasa, even then, upon encountering Vālī (_tadā vālinam āsādya_), your life will find its end right there (_tadantaṃ tava jīvitam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यद्वेति यद्यप्यर्थे । यद्यप्यमृतरसः पीतो भवति तदा तथापि वालिनमासाद्य तव जीवितं तदन्तं तत्समीपगमनपर्यन्तम् ।
+
+रावणस्य ।  
+१९ ॥ पुत्रकस्य मदीयवालस्य रावणस्य यशः पीतं नाशितम्, स्वीयं नाम च रावणजिद्दित्येवं त्रैलोक्ये विश्रावितम् ।  
+१६ ॥ न किंचिद्वच ऊचे, किं तु ऽक्रियाकेवलमुत्तरम्ऽ इति मुमोचैव । प्रहृष्टवद्ब्रह्मपुत्रो मां प्रार्थितवानिति संतोषयुक्तः सन् ।  
+१७ ॥ अहिंसकं सख्यं परस्परहिंसाप्रवृत्तिनिवारणसाधनम् । साग्निकमग्निसाक्षित्वसहितम् ।  
+१८ ॥ पुलस्त्येनापि संत्यक्तो गच्छ लङ्कामित्यनुज्ञातः । अपिनाऽर्जुनेनापि त्यक्तो बन्धनान्मुक्तः । कृतातिथ्यः । अर्जुनेनेति शेषः ।  
+२१ ॥ बलिभ्योऽपि बलिनः सन्ति । ईश्वरसृष्टेर्विचित्रत्वादित्याशयः । यः श्रेय इच्छेत्तेन परे परस्मिन्नवज्ञा न कार्या ।  
+२३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे त्रयस्त्रिंशः सर्गः ।  
+३३ ॥ अथ रावणस्य वालिदर्शनम् - अर्जुनेनेति । अनिर्विण्णः कृतः । पुलस्त्येन विमोच्यार्जुनसख्यं प्रापय्य तेन पूजयित्वा विसर्जितत्वात्पराभवजनितनिर्वेदरहितः कृत इत्यर्थः ।
 </details>
 </details>
 
@@ -408,6 +464,13 @@ Spurning Tāra with contempt (_sa tu tāraṃ vinirbhartsya_), Rāvaṇa, who ma
 
 There Rāvaṇa beheld Vālī (_tatra ... rāvaṇo vālinaṃ dṛṣṭvā_), resembling a mountain of gold (_hemagiri-prakhyam_), with a countenance glowing like the rising sun (_taruṇārka-nibhānanam_), absorbed in his twilight devotions (_sandhyopāsana-tatparam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तारम् । तारादीनित्यर्थः ।
+
+संध्योपासनतत्परं सम्यग्ध्येयब्रह्मध्यानतत्परम् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -447,6 +510,11 @@ Stepping silently down from Puṣpaka to seize Vālī from behind, black-hued R�
 
 Descending then from Puṣpaka (_puṣpakād avaruhyātha_), Rāvaṇa, dark as collyrium (_rāvaṇo ’ñjanasannibhaḥ_), swiftly crept forward with soundless steps (_tūrṇaṃ niḥśabdapadam āvrajat_) in order to seize Vālī (_grahītuṃ vālinam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निःशब्दपदं निःशब्दः पदविक्षेपो यस्यां क्रियायां तथा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -478,6 +546,11 @@ Descending then from Puṣpaka (_puṣpakād avaruhyātha_), Rāvaṇa, dark as 
 
 By chance that Rāvaṇa was beheld even by Vālī (_yadṛcchayā tadā dṛṣṭo vālināpi sa rāvaṇaḥ_), bent as he was upon wicked intent (_pāpābhiprāyavān_); yet seeing him, Vālī betrayed no agitation whatsoever (_dṛṣṭvā cakāra na tu sambhramam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पापाभिप्रायकं पापाभिप्रायवन्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -508,6 +581,11 @@ By chance that Rāvaṇa was beheld even by Vālī (_yadṛcchayā tadā dṛṣ
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Like a lion eyeing a hare (_śaśam ālakṣya siṃho vā_) or Garuḍa beholding a serpent (_pannagaṃ garuḍo yathā_), Vālī took no anxious thought of that wickedly resolved Rāvaṇa (_na cintayati taṃ vālī rāvaṇaṃ pāpaniścayam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सिंहो वा सिंह इव ।
 </details>
 </details>
 
@@ -543,6 +621,11 @@ _________________
 
 “Making this evil-minded Rāvaṇa, who approaches desiring to seize me (_jighṛkṣamāṇam āyāntaṃ rāvaṇaṃ pāpacetasam_), hang helplessly beneath my armpit (_kakṣāvalambinaṃ kṛtvā_), I shall traverse the remaining three great oceans (_gamiṣye trīn mahārṇavān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जिघृक्षमाणमित्यादिरित्येवमित्यन्तो वालिनो विचारः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -574,6 +657,11 @@ _________________
 
 “The onlookers shall behold my enemy tucked against my side (_drakṣyanty ariṃ mamāṅkastham_), his thighs, arms, and robes dangling loose (_sraṃsad-ūru-karāmbaram_)—Ten-necked Rāvaṇa hanging limp like a serpent in Garuḍa’s grip (_lambamānaṃ daśagrīvaṃ garuḍasyeva pannagam_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्रक्ष्यन्ति । देवादय इति शेषः । ममाङ्कस्थम् । कक्षस्थमित्यर्थः । संसत्संसमानान्यूरूकरावम्बरं वस्त्रं च यस्य तम् । गरुडस्येति । अङ्कस्थमित्यनुकर्षः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -604,6 +692,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Fixing his mind upon this resolve (_ity evaṃ matim āsthāya_), Vālī kept his attention tethered to his ear (_vālī karṇam upāśritaḥ_) and, chanting Vedic mantras (_japan vai naigamān mantrān_), stood immobile like the king of mountains (_tasthau parvatarāḍ iva_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नैगमान्वैदिकान् । बाल्यादयो हि स्वयं प्रतिभातसकलवेदाः । जपंस्तदर्थं ध्यायन् ।
 </details>
 </details>
 
@@ -644,6 +737,11 @@ Gauging Rāvaṇa’s proximity by his faint footsteps, Vālī snatches him with
 
 Both eager to seize one another (_tāv anyonyaṃ jighṛkṣantau_), those two sovereigns of monkeys and rākṣasas (_hari-rākṣasa-pārthivau_), exerting every effort (_prayatnavantau_) and flushed with pride of strength (_baladarpitau_), strove for that very deed (_tat karma īhatuḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्कर्म ग्रहणकर्म ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -674,6 +772,11 @@ Both eager to seize one another (_tāv anyonyaṃ jighṛkṣantau_), those two 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Judging by the sound of his footsteps that Rāvaṇa was closing to lay hands upon him (_hastagrāhaṃ tu taṃ matvā pādaśabdena rāvaṇam_), Vālī, though facing away (_parāṅmukho ’pi_), snatched him up (_jagrāha vālī_) as Garuḍa snatches a serpent (_sarpam ivāṇḍajaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हस्तग्राहं हस्तैर्ग्रहणाभिप्रायवन्तं पादशब्देन मत्वा सूक्ष्मेण पादशब्देन पश्चादायान्तं ज्ञात्वा पराङ्मुखोऽपि तद्विगवलोकनरहितोऽपि । ‘हस्तग्राह्यम्’ इति पाठे रावणपादशब्देन तादृशं मत्वेत्यर्थः । अण्डजो गरुडः ।
 </details>
 </details>
 
@@ -768,6 +871,11 @@ Even as Rāvaṇa squeezed against him (_taṃ cāpīḍayamānaṃ tu_) and rep
 
 Then those rākṣasa ministers (_atha te rākṣasāmātyāḥ_), seeing the Ten-necked one being carried off (_hriyamāṇaṃ daśānanam_), rushed screaming after Vālī (_vāliṃ ravamāṇā abhidrutāḥ_) in their eagerness to rescue him (_mumokṣayiṣavaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुमोक्षयिषव इति । मोक्षशब्दात्तत्करोतीति ण्यन्तात्सन् । रवमाणाः क्रोशन्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -838,6 +946,11 @@ Exhausted by the wind of Vālī’s limbs, the rākṣasa ministers halt in dism
 
 Unable to overtake Vālī (_te ’śaknuvantaḥ samprāptuṃ vālinam_), those foremost rākṣasas (_rākṣasottamāḥ_), worn out by the rushing impetus of his arms and thighs (_tasya bāhūru-vegena pariśrāntāḥ_), came to a halt (_vyavasthitāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अशक्नुवन्त इति पदम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -868,6 +981,11 @@ Unable to overtake Vālī (_te ’śaknuvantaḥ samprāptuṃ vālinam_), those
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Even the lord of mountains drew back from the path of Vālī as he sped onward (_vālimārgād apākrāman parvatendro hi gacchataḥ_)—what then of any mortal creature of flesh and blood longing to keep its life (_kiṃ punar jīvitaprepsur bibhrad vai māṃsa-śoṇitam_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यतः पर्वतेन्द्रा अपि वालिमार्गादपाक्रामन् । मांसशोणितं बिभ्रज्जीवनप्रेप्सुः प्राणी तस्य मार्गादपक्रामतीति किं वक्तव्यम् ।
 </details>
 </details>
 
@@ -900,6 +1018,11 @@ Even the lord of mountains drew back from the path of Vālī as he sped onward (
 
 To all those oceans beyond the flight-range of flocks of birds (_apakṣigaṇa-sampātān ... sāgarān sarvān_) the monkey king of mighty speed (_vānarendro mahājavaḥ_) repaired in due order (_kramaśaḥ_) and worshipped the twilight hour (_sandhyākālam avandata_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपक्षिगणसंपातान्यावता कालेन वाली गच्छति तावता कालेन पक्षिगणैरप्यप्राप्यान्सागरान्क्रमशोऽगच्छन्निति शेषः । संध्याकालं प्रातःसंध्याकालध्येयदेवतारूपं ब्रह्मावन्दत ध्यातवान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -931,6 +1054,11 @@ To all those oceans beyond the flight-range of flocks of birds (_apakṣigaṇa-
 
 Acclaimed by the sky-dwelling beings (_sabhājyamāno bhūtais tu khaicaraiḥ_), that foremost of sky-farers (_khaicarottamaḥ_), Vālī, arrived at the western ocean bearing Rāvaṇa along (_paścimaṃ sāgaraṃ vālī hy ājagāma sarāvaṇaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सरावणः कक्षस्थरावणसहितः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -961,6 +1089,11 @@ Acclaimed by the sky-dwelling beings (_sabhājyamāno bhūtais tu khaicaraiḥ_)
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having performed twilight worship there, bathed, and chanted his prayers (_tasmin sandhyām upāsitvā snātvā japtvā ca_), that vānara set out for the northern ocean (_uttaraṃ sāgaraṃ prāyāt_), still carrying the Ten-necked one (_vahamāno daśānanam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्मिन्संध्यामुपा-
 </details>
 </details>
 
@@ -1436,6 +1569,11 @@ Marveling at Vālī’s strength, speed, and poise—rivaled only by thought, wi
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “To three beings alone belongs such speed as this (_trayāṇām eva bhūtānāṃ gatir eṣā_), O monkey chief (_plavaṅgama_)—to mind, to wind, and to Garuḍa (_mano-’nila-suparṇānām_)—and to you as well, of that there is no doubt (_tava cātra na saṃśayaḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जगच्चित्रं सर्वाश्चर्यभूतम् । इमं वालिनं पश्य । दुर्लभं ते भविष्यति । जीवितमिति शेषः ।
 </details>
 </details>
 

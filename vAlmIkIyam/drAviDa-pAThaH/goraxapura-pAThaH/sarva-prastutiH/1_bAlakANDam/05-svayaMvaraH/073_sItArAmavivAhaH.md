@@ -41,6 +41,23 @@ On the very day King Daśaratha performs his sons’ godāna rite, Bharata’s m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+And it came to pass that the day on which the king made excellent presents of kine, the heroic Yudhājit, son to the lord of the Kekayas and maternal uncle to Bharata, presented himself before Daśaratha. And having seen the king and enquired after his welfare, he said to him.
+</details>
+
+<details><summary>Griffith</summary>
+
+On that same day that saw the king 
+His gift of kine distributing,
+
+The lord of Kekaya's son, by name 
+Yudhájit, Bharat's uncle, came,
+
+Asked of the monarch's health, and then 
+Addressed the reverend king of men:
+</details>
+
 <details><summary>मूलम्</summary>
 
 यस्मिंस्तु दिवसे राजा चक्रे गोदानमुत्तमम् ।  
@@ -102,6 +119,29 @@ asked after the wellbeing of Dasharatha said this to him. [1-73-2]
 
 **Śiromaṇi** construes vv. 1–2 as a single syntactic sentence (_ślokadvayam ekānvayi_). Why does Vālmīki qualify Yudhājit as _sākṣād bharatamātulaḥ_ (“Bharata’s direct maternal uncle”)? **Govindarāja** explains that _sākṣāt_ indicates he was Kaikeyī’s full uterine brother, implying that Bharata also had half-uncles born of his maternal grandfather’s co-wives (_sākṣātpadena bhinnodaramātulo ’py astīti gamyate_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+समुपेयिवान्, दशरथमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यस्मिन्निति । यस्मिन्दिवसे राजा दशरथः उत्तमं गोदानं चक्रे तस्मिन्नेव  
+दिवसे समुपेयिवान् आगतः वीरः केकयराजस्य साक्षादेव पुत्रः भरतमातुलो  
+युधाजित् राजानं दशरथं दृष्ट्वा कुशलं पृष्ट्वा चेदं वचनमब्रवीत् ।  
+श्लोकद्वयमेकान्वयि तुशब्दावेवार्थौ ॥ १।७३।१,२ ॥
+
+तद्वचनमेवाह केकय इति । केकयाधिपतिः । राजा स्नेहात्कुशलं  
+भवत्कुशलमहमाकाङ्क्षे इत्यादिवचनमब्रवीत् । येषां केकयानां अस्माकं त्वं  
+कुशलकामो ऽसि तेषां सम्प्रतीदानीमनामयं कुशलमस्ति । ऽपटोलपत्रं पित्तघ्नं  
+नाडी तस्य कफावहाऽ इतिवत् सर्वनाम्ना विशेषणीभूतकेकयपरामर्शः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ संप्राप्तसर्वबन्धुकस्य दशरथस्य सुतविवाहकर्मनिर्वृत्तिः--यस्मिन्नित्यादि । अभ्युपेयिवानिति । दशरथमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -113,6 +153,20 @@ asked after the wellbeing of Dasharatha said this to him. [1-73-2]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The lord of the Kekayas has from affection enquired after your welfare, sayiing,—‘They of whose peace you are anxious, are at present well.’
+</details>
+
+<details><summary>Griffith</summary>
+
+'The lord of Kekaya's realm by me 
+Sends greeting, noble King, to thee:
+
+Asks if the friends thy prayers would bless 
+Uninterrupted health possess.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -181,6 +235,43 @@ _____________
 
 Glossing _svasrīyam_ as “sister’s son, i.e., Bharata” (_svasrīyaṃ bharatam_, **Tilaka**; _madbhaginīputraṃ bharatam_, **Śiromaṇi**), the commentators note that Yudhājit had first traveled to Ayodhyā to bring Bharata to Kekaya (_tadānayanārtham_, **Śiromaṇi**), and upon hearing there of the princes’ wedding in Mithilā, hastened hither without delay.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+केकयाधिपतिर्युधाजित्पिता कुशलमब्रवीदिति । युष्मान्प्रतीति शेषः । येषामस्माकं त्वं कुशलकामोऽसि तेषामस्माकं संप्रत्यनामयमिति चाब्रवीत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+केकयाधिपतिः स्वपिता । अनामयं कुशलं विद्यत इति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+केकयाधिपतिरिति । अस्मत्पिता केकयाधीश्वरः स्नेहात्त्वां कुशलमब्रवीत् । न तु भयादिति भावः । येषामस्माकं कुशलकामोसि त्वं तेषामनामयं कुशलं विद्यत इति चाब्रवीत्
+
+स्वस्रीयमिति । मम स्वस्रीयं स्वस्रुः पुत्रं भरतम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वस्रीयमिति । हे रघुनन्दन हे राजेन्द्र महीपतिर्मत्पिता मम स्वस्रीयं  
+मद्भगिनीपुत्रं भरतं द्रष्टुकामस्तदर्थं तदानयनार्थमहमयोध्यामुपयातः  
+प्राप्तः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+केकयाधिपती राजा स्नेहात् कुशलमब्रवीत् ।
+
+येषां कुशलकामोसि तेषां संप्रत्यनामयम् ॥ ३ ॥
+
+स्नेहात्कुशलमब्रवीदिति । युष्मान् प्रतीति शेषः । अपि च येषां--अस्माकं त्वं कुशलकामो ऽसि तेषां अस्माकपि संप्रत्यनामयमिति चाब्रवीत् ॥ २ ॥
+
+(१ कैकयङ)
+
+( अब्रवीत्अपृच्छदित्यर्थः)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -191,6 +282,28 @@ Glossing _svasrīyam_ as “sister’s son, i.e., Bharata” (_svasrīyaṃ bhar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O foremost of kings, desirous of seeing (Bharata) together with his wife, that lord of earth repaired to Ayodhyā.
+
+O descendant of Raghu. And learning at Ayodhyā that your sons for the purpose of marriage had, O monarch, come to Mithilā with yourself, I have speedily hide hither, with the intention of seeing my sister’s son.
+</details>
+
+<details><summary>Griffith</summary>
+
+Right anxious, mighty King, is he 
+My sister's princely boy to see.
+
+For this I sought Ayodhyá fair 
+The message of my sire to bear.
+
+There learning, O my liege, that thou 
+With sons and noble kinsmen now
+
+Wast resting here, I sought the place 
+Longing to see my nephew's face.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -236,6 +349,53 @@ Shakuni maama* in Maha Bharata.
 
 “Learning in Ayodhyā, however, O lord of the earth, that your sons had journeyed to Mithilā with you for the purpose of marriage (_vivāhārthaṃ tavātmajān mithilām upayātāṃs tu_),—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अहं भवतोः शिष्योऽस्मि । तथा यथा दशरथश्च युवयोः शिष्यः । स्वस्य शिष्यत्वे कनीयसः कुशध्वजस्य शिष्यत्वमर्थसिद्धम् । आसनमुख्यानि त्रयाणां त्रीणि सिंहासनानि । आस्यतामित्यार्षं परिपालयेतामित्यर्थकम् । राज्यत्रयमपि युष्मदीयमित्यर्थः ।  
+१६ ॥ ननु दशरथसिंहासनं कथं त्वया शक्यदानमत आह—यथेति । यथेयं मिथिला दशरथस्य यथेष्टविनियोगार्हा, एवमयोध्यापुरी मम । अतो युष्माकं त्रिसिंहासनप्रभुत्वे नास्ति संदेहः । अतो यथायोग्यं प्रभुत्वं कर्तुमर्हथ । पूजायां बहुवचनम् । वयं सर्वे भवदधीना इत्याशयः ।  
+१६ ॥ हृष्टः । एवमैक्यवादेनेति शेषः ।  
+१७ ॥ ऋषिरूपा भवद्दृश्या राजसङ्घास्ते भवद्भ्यामभिपूजिता अनेन विनयेन सर्वोत्कर्षं प्रापिताः । भवद्दृश एवैवं विनीतो नायमपूर्वोऽर्थस्त्वयीति भावः ।  
+१८ ॥ क्षत्रियत्वेऽपि प्रतिग्रहीतृत्वादातरि जनके आशीः । स्वस्तीत्यादि ।  
+१९ ॥ आपृष्ट्वापृच्छ्य ।  
+२० ॥ प्रभात उत्थाय काल्यं प्रातःकालकर्तव्यं गोदानाख्यं कर्म चक्रे ।  
+२१ ॥ तदङ्गत्वेन प्रसिद्धगोदानमाह— गवामित्यादि । एकैकश इत्यार्षम् ।  
+२२ ॥ संपन्ना बहुदुग्धाः । ईदृश्यो या गावस्तासां गवां चत्वारि लक्षाणि ददावृत्युत्तरेणान्वयः ।  
+२३ ॥ गोदानं तदाख्यं कर्मविशेषम् । ऽगोदानं चौलवत्कार्यं षोडशेऽब्दे तदुच्यते । अङ्गोपवेशनं नास्ति श्मश्रूणां मुण्डनं भवेत् ॥ स्नात्वा च वाग्यतस्तिष्ठन्नहःशेषं नयेदथ । आदित्येऽस्तमिते वाचं विसृजेतान्तिके गुरोः ॥ अहं वरं ददामीति दद्याद्गोमिथुनं ततः ॥ ऽ इत्याश्वलायनकारिकायाम् । इदं समावर्तनपूर्वाङ्गम् । ऽवेदव्रतानि वापारं नीत्वा ह्युभयमेव वा । गुरवे तु वरं दत्त्वा स्नायीत तदनुज्ञया ॥ ऽ इति याज्ञवल्क्यात्. ।  
+२४ ॥ सौम्यः । सोम इव सोम्यः । सोम्य एव सौम्यः ।  
+२५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे द्विसप्ततितमः सर्गः ।  
+७२ ॥ समुपेयिवान् । दशरथमिति शेषः ।  
+आगम-
+
+अयोध्यायामदृष्ट्वा भरतं द्रष्टुकाम इहाभ्युपयात इत्यन्वयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+श्रुत्वेति । हे महीपते विवाहार्थं त्वया तुशब्देन विश्वामित्रेण सह  
+मिथिलामुपयातान्प्राप्तांस्तवात्मजानयोध्यायां श्रुत्वैव अहं न जहाति  
+चित्तं तत्रैव सर्वदा तिष्ठतीत्यर्थः तं स्वसुः सुतं द्रष्टुकामो ऽहं  
+त्वरया अभ्युपयातः । सार्धश्लोक एकान्वयी तुशब्द एवार्थे नञ्पूर्वकजहातेः  
+कर्तरि कः । न हीयते चित्तेन त्यज्यते ऽसावित्यर्थे तु कर्मणि को बोध्यः अत  
+एवाहमित्यनेन न पौनरुक्त्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+श्रुत्वा त्वहमयोध्यायां विवाहार्थं तवात्मजान् ।
+
+मिथिलामुपयातांस्तु त्वया सह महीपते
+
+२त्वरया ऽभ्युपयातो ऽहं द्रष्टुकामः स्वसुः सुतम् ॥ ५ ॥
+
+स्वसुरपत्यं स्वस्त्रीयः । ऽस्वसुश्छःऽ । --त्वरया ऽभ्युपयातो ऽस्मि, सा ऽयमयोध्यायामदृष्ट्वेह द्रष्टुकाम उपयातो ऽस्मीति योजना । उपयात इति कर्तरि निष्ठा ॥ ५ ॥
+
+( मम स्वस्त्रीयंभरतं द्रष्टुकामः महीपतिः केकयराजो वर्तते । अतः भरतनयनायाहमुपयात इत्यर्थः । अयोध्यायां तु तवात्मजान् विवाहार्थं त्वया सह मिथिलामुपयातान् श्रुत्वा त्वरया ऽत्राभ्युपयात इत्यन्वयः ॥ )
+
+(२ एतदनन्तरं--तस्य त्वं राजशार्दूल प्रीतिं कर्तुमिहार्हसि । तस्य तद्वचनं श्रुत्वा मधुरं मधुराक्षरम् । इत्यधिकंङ)
+
+( भरत इत्यर्थः)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -245,6 +405,20 @@ Shakuni maama* in Maha Bharata.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then king Daśaratha, on having that dear guest with him, rendered to him all the respect that he deserved.
+</details>
+
+<details><summary>Griffith</summary>
+
+The king with kind observance cheered 
+His friend by tender ties endeared,
+
+And every choicest honour pressed 
+Upon his honourable guest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -290,6 +464,12 @@ adored Yudhaajit well, with full observances. [1-73-6b, 7a]
 
 “—I have come here in great haste, eager to behold my sister’s son (_draṣṭukāmaḥ svasuḥ sutam_).” Then King Daśaratha, beholding that dear guest who had arrived (_priyātithim upasthitam_),—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथ युधाजित्सम्भाषणानन्तरं राजा दशरथः उपस्थितं प्राप्तं पूजनार्हं  
+प्रियातिथिं युधाजितं दृष्ट्वा परमसत्कारैरपूजयत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -308,6 +488,20 @@ At the auspicious Vijaya hour on the following morning, Daśaratha and his four 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then having passed the night in company with his high-souled sons, that one versed in men and things arose in the morning, and having disposed of his daily duties, approached the entrance of the sacrificial ground, headed by the saints.
+</details>
+
+<details><summary>Griffith</summary>
+
+That night with all his children spent, 
+At morn King Das'aratha went,
+
+Behind Vas'ishtha and the rest, 
+To the fair ground for rites addressed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -368,6 +562,49 @@ Vedic-ritual hall, thus it is to be assumed.
 
 Completing the sentence begun in v. 6cd, Daśaratha honors Yudhājit and approaches the _yajñavāṭa_ at dawn. **Tilaka** glosses _yajñavāṭam_ as the entrance to the sacrificial hall (_yajñaśālādvāram_), while **Govindarāja** notes that since Janaka’s sacrifice had already concluded, _yajñavāṭa_ here denotes the wedding festival pavilion (_atra yajñavāṭaśabdenotsavavāṭocyate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यज्ञवाटं यज्ञशालाद्वारम् ।
+
+युक्ते इत्यादि सार्धश्लोकस्योपागमदिति पूर्वेणान्वयः । युक्ते शुभलग्नादियुक्ते । विजये तदाख्ये ।
+
+एत्य यज्ञवाटान्तर्वर्तिनं वैदेहम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यज्ञवाटं यज्ञवाटसमीपम् । अत्र यज्ञवाटशब्देनोत्सवशालोच्यते । पूर्वं  
+यज्ञस्यान्त इत्युक्तत्वेन यज्ञस्य समाप्तत्वात् उत्तरसर्गे  
+दशरथानुयानोक्तेश्च
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । यज्ञवाटं यज्ञवाटसमीपमुपागमत्, उत्तरत्र प्रवेशयामासेति तत्प्रवेशस्य वक्ष्यमाणत्वात्
+
+युक्त इत्यादि सार्धश्लोकस्य उपागमदिति पूर्वक्रियापदेन सम्बन्धः । युक्ते योग्ये विजयाख्ये । कृतकौतुकमङ्गलः कृतविवाहसूत्रमङ्गलाचारः
+
+एत्य यज्ञवाटान्तरवर्तिनं वैदेहम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः कृतयुधाजित्सत्कृत्यनन्तरं महात्मभिः पुत्रैः सह तां  
+रात्रिमुषित आसीदिति शेषः
+
+प्रभाते इति । तदा तस्मिन्प्रभाते काले पुनः उत्थाय कर्माणि कृत्वा  
+ऋषीन्पुरस्कृत्य तत्त्वविद्दशरथः यज्ञवाटमुपागमत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ततस्तामुषितो रात्रिं सह पुत्रैर्महात्मभिः ।
+
+प्रभाते पुनरुत्थाय कृत्वा कर्मणि कर्मवित् ॥ ७ ॥
+
+यज्ञवाटंयज्ञशालां । उपागमदिति । तत्समीपं प्राप्तवानित्यर्थः । प्रवेशो जनकानुमत्या ऽग्रे भविष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -379,6 +616,23 @@ Completing the sentence begun in v. 6cd, Daśaratha honors Yudhājit and approac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then at an auspicious moment called Vijaya; Rāma with Vasiṣṭha as well as other Maharṣis at his head, and accompanied by his brothers adorned with various ornaments, who had all performed the rites relative to their nuptials, (approached the entrance of the sacrificial ground). Then the worshipful Vasiṣṭha, coming to Vaideha, spoke as follows.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then when the lucky hour was nigh 
+Called Victory, of omen high,
+
+Came Ráma, after vow and prayer 
+For nuptial bliss and fortune fair,
+
+With the three youths in bright attire, 
+And stood beside his royal sire.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -450,6 +704,42 @@ health wise: *mR^itaa durluptam madhumat suvarNam dhanam jananam ruNam daarayiSu
 
 While **Tilaka** takes _vijaye_ as the specific _muhūrta_ named _Vijaya_ (_vijaye tadākhye_), **Govindarāja** argues that the _Vijaya_ _muhūrta_ falls in the afternoon whereas weddings occur in the forenoon, so _vijaye_ means “victory-bringing” (_vijayāvahe na tu vijayākhye tasyāparāhṇikatvāt_). On _kṛtakautukamaṅgalaḥ_, **Govindarāja** cites _Amarakośa_ on _kautuka_ as the auspicious bridal wrist-cord (_hastasūtre_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+युक्ते विवाहानुरूपे । विजये विजयावहे न तु विजयाख्ये, तस्यापराह्णिकत्वात्  
+। मुहूर्तशब्दस्य घटिकाद्वयपरत्वे विजयः पूर्वाह्ण एव भवति । पुरतः कृत्वा  
+उपागमदिति शेषः । कृतकौतुकमङ्गलः कृतविवाहसूत्रबन्धनरूपमङ्गलाचारः ।  
+"कौतुकं विषयाभोगे हस्तसूत्रे" इत्यमरः ॥ १।७३।८,९ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+युक्ते इति । युक्ते विवाहयोग्ये विजये मुहूर्ते सति सर्वाभरणभूषितैः  
+भ्रातृभिः सहितः कृतकौतुकमङ्गलः कृतं कौतुकमङ्लं यस्य सः रामः  
+वशिष्ठमपरान्महर्षीनपि पुरतः अग्रे कृत्वोपागमदिति पूर्वेणान्वयः
+
+वशिष्ठमिति । भगवान्समर्थो वशिष्ठः वैदेहमेत्य प्राप्य इदमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+भ्रातृभिस्सहितो रामः कृतकौतुकमङ्गलः ।
+
+२वसिष्ठं पुरतः कृत्वा महर्षीनपरानपि ॥ ९ ॥
+
+युक्तेशुभलग्नादिगुणयुक्ते, विजये--विजयप्रदे, विजया३ख्ये च । पुरतः कृत्वा उपागमदित्यनुकर्षः ॥ ९ ॥
+
+भगवानेत्येत्यादि । यज्ञवाटान्तर्वार्तिनमिति शेषः ॥ ९ ॥
+
+(१ भूषितःङ।)
+
+(२ एतदनन्तरं ऽपितुस्समीपमाश्रित्य तस्थौ भ्रातृभिरावृतःऽ इत्यधिकंङ।)
+
+( विजयप्रदे न तु विजयाख्ये तस्यापराह्निकत्वात् ।गो।)
+
+(३ र्थेक।) ॥ १।७३।८,९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -459,6 +749,17 @@ While **Tilaka** takes _vijaye_ as the specific _muhūrta_ named _Vijaya_ (_vija
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+King Daśaratha, O foremost of sovereigns, that chief among the best of men—accompanied with his son, who have performed all the rites relative to their nuptials, stay the orders of the bestower (of the bride); for the meeting of the giver and the receiver is indispensable to every transaction (of this nature). Do you therefore maintain your merit by accomplishing this excellent nuptial ceremony.
+</details>
+
+<details><summary>Griffith</summary>
+
+To Janak then Vas'ishtha sped, 
+And to Videha's monarch said:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -504,6 +805,22 @@ looking forward for the donor... [1-73-10b, 11]
 **73.11–12 (dātāram abhikāṅkṣate)**
 
 Waiting at the threshold, Daśaratha awaits Janaka’s leave to enter (_praveṣṭum_, **Tilaka**) as the giver of the brides (_kanyādānakartāram_, **Śiromaṇi**). On _dātṛpratigrahītṛbhyām_, **Tilaka** and **Govindarāja** supply _yoge_: all fruits of _dharma_ arise only when giver and receiver unite, urging Janaka to fulfill his _svadharma_ by granting entry (_praveśājñādānarūpam_, **Tilaka**) and redeeming his pledge (_pratijñārūpam_, **Govindarāja**).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दातारं दातुस्तवाज्ञां प्रवेष्टुमाकाङ्क्षते ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह राजेति । हे राजन् कृतकौतुकमङ्गलैः पुत्रैः सहितः नरवरश्रेष्ठो  
+राजा दशरथः दातार कन्यादानकर्तारं भवन्तमभिकाङ्क्षते द्रष्टुमिति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कृतेति । कृतकौतुकसूत्रधारणरूपाणि मङ्गळानि यैस्ते तथा । दातारं, त्वामिति शेषः
 </details>
 </details>
 
@@ -557,6 +874,37 @@ is calculated correctly and celebrated sacredly.
 
 “For only through the union of giver and receiver do all desired ends come to pass (_dātṛpratigrahītṛbhyāṃ sarvārthāḥ sambhavanti hi_). Fulfill your bounden duty by performing this supreme marriage alliance (_svadharmaṃ pratipadyasva kṛtvā vaivāhyam uttamam_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दातृप्रतिग्रहीतृभ्याम् । योगे इति शेषः । सर्वार्था दानधर्माः । हि यतोऽत । उत्तमंः वैवाह्यम् । आर्षः ष्यञ् । विवाहोपयोगिलौकिकालौकिकं कर्म कृत्वा ततः स्वधर्मं प्रवेशाज्ञादानरूपं प्रतिपद्यस्व । तावद्भार्यैव तिष्ठाम इति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दातृप्रतिगृहीतृभ्यामिति । योग इति शेषः । सर्वार्थाः दानप्रतिग्रहादयः ।  
+विवाह एव वैवाह्यं कृत्वा । स्वधर्मं प्रतिज्ञारूपम् ॥ १।७३।११,१२ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दात्रिति । दातृप्रतिग्रहीतृभ्यां गुणैः परस्परानुरूपाभ्याम् । विवाह एव वैवाह्यम् । कन्याप्रदानं कृत्वा स्वधर्मं प्रतिज्ञातं धर्मं दातुरनुरूपं धर्मम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभिकाङ्क्षणे हेतुं वदन्नाह दात्रिति । दातृप्रतिग्रहीतृभ्यामेव सर्वार्थाः  
+दानसन्तानाः सम्भवन्ति अतः उत्तमं वैवाह्यं विवाहं कृत्वा स्वधर्मं  
+परमदातृत्वं प्रतिपद्यस्व प्राप्नुहि । हिशब्द एवार्थे  
+ब्राह्मणादित्वात्स्वार्थे ष्यञ्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+दातृप्रतिग्रहीतृभ्यामिति । योग इति शेषः । सर्वार्थाःदानधर्मादयः । हियस्मादेवं तस्मात् स्वसाध्यो धर्मो दानरूपः । विवाहोपयुक्तं कर्म लौकिकालोकिकंवैवाह्यं । ष्यञ् छान्दसः ॥ ११ ॥
+
+(४ श्रेष्ठैःङ)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -574,6 +922,13 @@ Declaring that his kingdom is Daśaratha’s own home and that his four daughter
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus addressed by the high-souled Vasiṣṭha, that exceedingly generous and energetic one versed in morality answered, saying,
+
+Who act as my warder there? And whose commands does he stay?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -619,6 +974,17 @@ Thus addressed by the high-souled Vasiṣṭha, the supremely munificent Janaka 
 
 Replying with courtly warmth (_paramodāraḥ paramadātā_, **Tilaka**), Janaka asks what doorkeeper (_pratihāro dvārapālaḥ_) could bar Daśaratha or whose permission he awaits. **Śiromaṇi** identifies the figure _kāvyārthāpatti_ in _yathā rājyam idaṃ tava_: if my entire kingdom is yours, it goes without saying that this palace is your own home (_yadi rājyaṃ tava tadā gṛham idaṃ taveti kiṃ vaktavyam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परमोदारः परमदाता ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । महात्मना वशिष्ठेन इति अनेन प्रकारेणोकतः परमोदारः महातेजाः  
+परमधर्मवितृ जनकः वाक्यं प्रत्युवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -630,6 +996,36 @@ Replying with courtly warmth (_paramodāraḥ paramadātā_, **Tilaka**), Janaka
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And what need of exercising judgement in such a matter? As this kingdom is mine, so it is verily your.
+</details>
+
+<details><summary>Griffith</summary>
+
+'O King, Ayodhyá's ruler now 
+Has breathed the prayer and vowed the vow,
+
+And with his sons expecting stands 
+The giver of the maidens' hands.
+
+The giver and the taker both 
+Must ratify a mutual oath.
+
+Perform the part for which we wait, 
+And rites of marriage celebrate.'
+
+Skilled in the laws which Scriptures teach, 
+He answered thus Vas'ishtha's speech:
+
+'O Saint, what warder bars the gate? Whose bidding can the king await?
+
+In one's own house what doubt is shown? This kingdom, Sage, is all thine own.
+
+E'en now the maidens may he found 
+Within the sacrificial ground:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -714,6 +1110,46 @@ jets of flames of radiant fire... [1-73-15]
 
 Showing his own eagerness for the wedding (_svasyātīva vivāhāpekṣitatvam_, **Śiromaṇi**), Janaka declares that his daughters, having completed every auspicious bridal rite (_aṅgīkṛtavivāhopayogisarvamaṅgalācārāḥ_, **Govindarāja**), stand at the altar’s base shining like flames of fire, while he himself awaits Vasiṣṭha alone to proceed without delay (_avilambam_, **Tilaka** and **Govindarāja**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतिहारो द्वारपालः । येन राजागमनं प्रतिबध्यते इति शेषः । यथेदं मम राज्यं तथा तव । तत्र स्वगृहे प्रवेशे को विचार इत्यर्थः ।
+
+अपि च कृतस्वकर्तव्येन मयैव युष्मत्प्रतीक्षा क्रियत इत्याह—कृतेति । कृतं कौतुकसर्वस्वं वैवाहिककृत्यमङ्गऌआनुष्ठानं यासां ताः । वेदिमूलं वेदिसमीपम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रतिहारः द्वारपालः । किमर्थं द्रुतमागमनं परिह्रियत इति भावः । यथेति ।  
+त्वदीयं राज्यमिव मदीयमपि राज्यं तवैव तथा च मद्गृहमात्रस्य स्वीयत्वे को  
+विचार इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वाक्यमेवाह क इति । मे मम प्रतिहारो द्वारपालः कः स्थितः यन्निवारितो  
+नेहायातीति शेषः । न प्रतिहारः कश्चिदिति चेत् तर्हि कस्याज्ञां  
+सम्प्रतीक्षते इहागमनायेति शेषः । ननु विचारमन्तरा कथमत्रागमनं स्यादित्यत  
+आह स्वगृहे विचारः को ऽस्ति स्वगृहागमनाय विचारो न कर्तव्पय इत्यर्थः ।  
+स्वगृहत्वं प्रतिपादयति इदं राज्यं यथावत्तवास्ति एतेन यदि राज्यं तव तर्हि  
+गृहं तवेति किं वक्तव्यमिति काव्यार्थापत्तिरलङ्कारो ध्वनितः
+
+स्वस्यातीव विवाहापेक्षितत्वं बोधयन्नाह कृतेति । हे मुनिश्रेष्ठ  
+कृतकौतुकसर्वस्वाः कृतं कौतुकं कौतुकोपलक्षितविवाहोचितबद्धहस्तसूत्राद्येव  
+सर्वस्वं याभिः ता वेदीमूलमुपागताः प्राप्ताः वह्नेरर्चिषा प्रकाशेनेव  
+दीप्ता प्रकाशिता मम कन्याः सन्तीति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कः स्थित इति । कः प्रतिहारः स्थितः । येन द्राग्गमनं परिह्रियत इति शेषः । अपि चागत्य वा कस्याज्ञा संप्रतीक्ष्यते । कुत एवमित्यतः--स्वगृह इत्यादि । स्वगृहत्वमेव कथमित्यतःयथेत्यादि । इमान्यासनमुख्यानि आसेतामिति यथोक्तरीत्या इदं राज्यमेव तव । स्वगृहे मम गृहमात्रस्वीयत्वे को विचार इत्यर्थः ॥ १३ ॥
+
+(प्रतिहारःद्वारपालःगो)
+
+(१ क्षतेङ।ज)
+
+अपि च कृतस्वकर्तव्येन मयैव युष्मत्प्रतीक्षा क्रियत इत्याह--कृतेत्यादि । कृतं कौतुकसर्वस्वंवैवाहिककृत्स्नमंगळानुष्ठानं याभिस्तास्तथा । वेदिमूलंयज्ञवेदिसमीपं
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -723,6 +1159,25 @@ Showing his own eagerness for the wedding (_svasyātīva vivāhāpekṣitatvam_,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O foremost of anchorets, my daughters resembling flames of fire, having performed all the rites relative to the incoming nuptials, are at the foot of the dais; and, sitting beside the dais.
+
+I myself had been expecting you every moment. Do you perform everything without let. What need of delaying further?
+</details>
+
+<details><summary>Griffith</summary>
+
+Each vow is vowed and prayed each prayer, 
+And they, like fire, are shining there.
+
+Here by the shrine my place I took 
+Expecting thee with eager look.
+
+No bar the nuptial rites should stay: 
+What cause have we for more delay?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -773,6 +1228,32 @@ the bride's party on tenterhooks.
 
 “Stationed at this altar right now, I am awaiting you alone (_sadyo ’haṃ tvatpratīkṣo ’smi vedyām asyāṃ pratiṣṭhitaḥ_). Let everything be performed without impediment (_avighnaṃ kriyatāṃ sarvam_); why indeed is there any delay (_kimarthaṃ hi vilambyate_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सद्योऽस्मिन्काले । त्वां प्रतीक्षत इति त्वत्प्रतीक्षः । अविघ्नमविलम्बं यथा तथा सर्वं विवाहकर्म भवता क्रियताम् । किमर्थं द्वार्यवस्थानेन विलम्ब्यते । भवतेति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सद्य इति । सद्यो ऽस्मिन् काले अस्यां वेद्यां प्रतिष्ठितः स्थितः  
+त्वत्प्रतीक्षः त्वत्कर्मकप्रतीक्षावानहमस्मि अतः अविघ्नं यथा भवति तथा  
+सर्वं विवाहसम्बन्धि कर्म क्रियतामेव किमर्थं विलम्ब्यते भवद्भिरिति शेषः ।  
+हिशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अविघ्नं--अविळम्बं यथा तथा कुरुताम्, विवाहकर्मेति शेषः ॥ १५ ॥
+
+(१ सद्यो ऽहंङ।)
+
+श्रुत्वेति । वसिष्ठमुखादिति शेषः ॥ १६ ॥
+
+(२ अविघ्नंकुरुतां ब्रह्मन्ङ)
+
+(३ किमर्थं हि विलम्ब्यतेङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -782,6 +1263,11 @@ the bride's party on tenterhooks.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing those words uttered by Janaka, Daśaratha entered in together with his sons and the body of saints.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -826,6 +1312,12 @@ Hearing those words spoken by Janaka, Daśaratha thereupon caused his sons and a
 
 Receiving Janaka’s message through Vasiṣṭha or his envoy (_vasiṣṭhamukhāt_, **Tilaka**; _vasiṣṭhapreritapuruṣamukhāt_, **Govindarāja**), Daśaratha brings his sons and the sages inside, where Janaka requests Vasiṣṭha to conduct the entire marriage liturgy.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । तदा जनकोक्त्युत्तरकाले जनकेनोक्तं तद्वाक्यं दशरथः श्रुत्वा  
+दूतमुखादवगत्य सर्वान् सुतान् ऋषिगणानपि प्रवेशयामास जनकगृहे इति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -836,6 +1328,11 @@ Receiving Janaka’s message through Vasiṣṭha or his envoy (_vasiṣṭhamuk
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then to the king of the Videhas, Vasiṣṭha spoke as follows,—O saint, do you, O pious one, in company with the saints, perform, O master, the nuptial ceremonies of Rāma charming to all.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -883,6 +1380,43 @@ Thus Janaka spoke to Vashishta. [1-73-18, 19a]
 
 Then the King of the Videhas spoke these words to Vasiṣṭha: “O righteous sage, together with the sages, do you conduct the entire—”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वां वैवाहिकीमित्युत्तरेणान्वयः ।
+
+लोकरामस्य । लोकप्रियस्येति यावत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । लोका रमन्ते ऽस्मिन्निति लोकरामः । तस्य
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । लोकरामस्य लोका अस्मिन् रमन्त इति लोकरामः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः दशरथागमनानन्तरं विदेहानां राजा जनकः वशिष्ठमिदमब्रवीत् ।  
+अर्धं पृथक् । तद्वाक्यमेवाह कारयस्वेति । हे ऋषे हे धार्मिक हे प्रभो  
+लोकरामस्य रामस्य वैवाहिकीं सर्वां क्रियामृषिभिः सह त्वं कारयस्व
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कारयस्व ऋषे सर्वामृषिभिः सह धार्मिक
+
+५ रामस्य लोकरामस्य क्रियां वैवाहिकीं प्रभो ॥ १८ ॥
+
+लोका रमन्ते अस्मिन्निति लोकरामः ॥ २३ ॥
+
+(४ एतदनन्तरं--ऽविश्वामित्रो महातेजा विदेहाधिपतेः करम् । कुशध्वजस्य हस्तं च वसिष्ठो भगवानृषिः । गृहीत्वा प्राविशच्छिष्यैः सहितौ द्विजपुङ्गवो ॥ अथ राजा दशरथः पुत्रैः स्त्रीभिश्च संवृतः । सर्वानृषीन् पुरस्कृत्य प्रविवेश महाद्युतिः ॥ प्रवेश्यमानं राजानं वसिष्ठं गाधिनः सुतम् । सर्वान्नृषवरान् विप्रान् जनको धर्मवत्सलः ॥ वस्त्रैराभरणैश्चैव गन्धपुष्पैश्च साक्षतैः । पूजयामास विधिवद्यथायोग्यं यथाक्रमम् ॥ इत्यधिकं क्कचित्ङ।)
+
+(५ एतदनन्तरं--त्वया न विदितं किंचित् नास्ति ब्रह्मविदां वर । तस्मात्त्वमेब्रह्महर्षे अशेषं कर्तुमर्हसि ॥ इत्यधिकंङ)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -909,6 +1443,11 @@ Placing Viśvāmitra and Śatānanda at the fore, Sage Vasiṣṭha constructs a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon, saying, So be it to Janaka, the worshipful saint Vasiṣṭha of mighty austerities with Viśvāmitra and the pious Śatānanda in his front, constracted a dais agreeably to the scriptures, decking it out with fragrant flowers all around, and golden ladles, and variegated water-pots, and platters with ears of barley, and censers filled with Dhūpa, and conchs, and sacrificial spoons, and vessels furnished with Arghyas, and those containing fried paddy, and sanctified Akṣatas. And over the dais, Vasiṣṭha with due mantras and rites spread an awning consisting of Darbhas of equal proportions. And with prescribed rites and mantras placing fire upon the dais, the highly energetic one commenced upon offering oblations.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1066,6 +1605,79 @@ _____________
 
 **Govindarāja** glosses _saṃskṛtaiḥ_ as unbroken rice consecrated with turmeric paste (_haridrālepanādisaṃskāravadbhiḥ_) and _samaiḥ_ as _darbha_ blades cut to equal scriptural length (_śāstroktaparimāṇaviśiṣṭaiḥ_, **Śiromaṇi**). He notes that Vasiṣṭha’s oblation here is the preliminary _ābhyudayika_ _homa_ performed prior to _pāṇigrahaṇa_ (_atra pāṇigrahaṇāt pūrvaṃ homaḥ ābhyudayikaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रपामध्ये यज्ञशालामध्ये इति कतकः । प्रपामण्डप इत्यन्ये । तृष्णाशामकत्वेन प्रपात्वारोपः । वेदिं विवाहवेदिम् । इयं वेदिस्न्यर्था ।
+
+सुवर्णपालिकाभिः । सांकुराभिरित्यनुकर्षः । चित्रकुम्भैर्नानावर्णादियुतकुम्भैः । ऽअच्छिद्रकुम्भैःऽ इति पाठे स्फुटनादिदोषरहितैः स्वर्णकुम्भैरित्यर्थ इति कतकः । अच्छिद्रकुम्भैः करकैरिति तीर्थः ।
+
+अर्ध्यादिपूजितैस्तद्युक्तैः ।
+
+नप्रयोजनमाह—स्वस्रीयमिति । स्वस्रीयं भरतम् ।  
+१६ ॥ श्रुत्वा वसिष्ठमुखात् ।
+
+विधिना कल्पोक्ततन्त्रकलापेन मन्त्रैश्च पुरस्कृतम् । हविरिति शेषः । विवाहहोमादीनां वरकर्तृकत्वात्तत्पुरोहितो वसिष्ठो जुहाव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तथेत्यादि । प्रपा पानीयशालिका । अभिनवनालिकेरादिपत्ररचितमण्डप इत्यर्थः ।  
+सुवर्णपालिकाभिः साङ्कुराभिरिति लिङ्गविपरिणामेनानुकृष्यते । छिद्रकुम्भैः  
+करकैः । शङ्खपात्रैः शङ्खरूपपात्रैः । स्रुक्स्रुवौ आज्यहोमसाधनपात्रविशेषौ  
+। अर्घ्याभिपूरितैः अर्घ्यार्थजलपूरितैः । लाजपूर्णैः पात्रैरित्यनुषज्यते  
+। पात्रीभिः कार्यान्तरोपयुक्तपात्रान्तरैः । अभिसंस्कृतैः  
+हरिद्रालेपनादिसंस्कारवद्भिः । अलञ्चकारेति पूर्वेणान्वयः
+
+समै समपरिमाणैः । अत्र पाणिग्रहणात्पूर्वं होमः आभ्युदयिकः ॥ १।७३।२२,२३  
+॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तथेति । प्रपामध्ये मण्डपमध्ये । अलञ्चकारेति । सुवर्णपालिकाभिः मङ्गलार्थं सुवर्णरचिताभिः । छिद्रकुम्भैः करकैः । शङ्खा इव पात्राणि । लाजपूर्णैश्च पात्रीभिरित्यार्षम्
+
+समैः समप्रमाणैः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तथेति । भगवान् ऋषिर्महातपा वशिष्ठः जनकं तथा इत्युक्त्वा धार्मिकं  
+विश्वामित्रं शतानन्दं च पुरस्कृत्य प्रपामध्ये  
+प्रपासदृशशैत्यादिविशिष्टमण्डपं तन्मध्ये एव विधिवत् वेदीं कृत्वा समन्ततः  
+चतुर्दिक्षु गन्धपुष्पैः सुवर्णपालिकाभिश्च साङ्कुरैः छिद्रकुम्भैः करकैश्च  
+अङ्कुराढ्यैः अङ्कुरपूर्णैः शरावैश्च सधूपकैर्धूपपात्रैश्च शङ्खपात्रै  
+शङ्खान्येव पात्राणि तैश्च स्रुवैः आज्यहवनसाधनभूतपात्रविशेषैश्च स्रुग्भिः  
+तत्पात्रविशेषैश्च अर्घ्याभिपूरितैः अर्घजलपूर्णैः लाजपूर्णैः पात्रैश्च  
+पात्रीभिस्तत्रा पयुक्ताल्पपात्रैश्च  
+संस्कृतैर्दध्यादिकृतसंस्कारविशिष्टैरक्षतैरपि तां वेदीमलञ्चकार ।  
+श्लोकचतुष्टयमेकान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+१प्रपामध्ये तु विधिवत् वेदिं कृत्वा महातपा ।
+
+अलंचकार तां वेदिं गंधपुष्पैः समन्ततः ॥ २० ॥
+
+प्रपामध्ये । यज्ञशालामध्य इत्यर्थः । वेदिंविवाहवेदिम् ॥ २० ॥
+
+(१ सभामध्येङ)
+
+सुवर्णपालिकाभिरिति । साङ्कुराभिरित्याकर्षः । तथा साङ्कुरैः अच्छिद्रकुम्भैः--अच्छिद्रमष्टापदं स्फुटनादिदोषरहितम् स्वर्णकुम्भैरित्यर्थः ॥ २१ ॥
+
+(२ श्च छिद्रश्च जलङ। चित्रज)
+
+(छिद्रकुंभैःकरकैःगो।ति--चित्रकुंभैःनानावर्णयुक्तकुंभेःति)
+
+अर्ध्यादिपूरितैरिति भावे निष्ठा । अर्ध्यादिदेवपूजाप्रयोजनैरित्यर्थः ।
+
+अभिसंस्कृतैरिति । हरिद्रालेपनादिसंस्कारवद्भिरित्यर्थः ॥ २२ ॥
+
+(३ रपि संङ)
+
+समैःसमप्रमाणैः । समास्तीर्येति । प्रागुक्तविशेषणैरुपलक्षितां वेदिमिति शेषः । विधिनाकल्पोक्तक्रियाकलापेन मन्त्रैश्च पुरस्कृतं तथा । विवाहहोमादीनां वरकृत्यत्वात् तत्पुरोहितो वसिष्ठ एव जुहावेति
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1087,6 +1699,48 @@ Placing Sītā before the sacred fire facing Rāma, King Janaka utters the immor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then bringing Sītā adorned with various ornaments near the fire, and placing her before Rāghava, king Janaka addressed the enchancer of Kausalyā’s joy, saying,—This Sītā, my daughter, to you accept, good betide you, as your partner in the observance of every duty: do you take her hand by yours. May she be of excited piety, and devoted to her husband; ever following you like your shadow!
+</details>
+
+<details><summary>Griffith</summary>
+
+When Janak's speech the monarch heard 
+To sons and saints he gave the word,
+
+And set them in the holy ring. Then to Vas'ishtha spoke the king
+
+Of Mithilá: 'O mighty Sage, 
+Now let this task thy care engage,
+
+And lend thine aid and counsel wise 
+The nuptial rites to solemnize.'
+
+The saint Vas'ishtha gave assent, 
+And quickly to the task he went.
+
+With Vis'vámitra, nothing both, 
+And S'atánanda aiding both.
+
+Then, as the rules prescribe, they made 
+An altar in the midst, and laid
+
+Fresh wreaths of fragrant flowers thereon. The golden ladles round it shone;
+
+And many a vase, which branches hid 
+Fixed in the perforated lid,
+
+And sprays, and cups, and censers there 
+Stood filled with incense rich and rare;
+
+Shell-bowls,and spoons, and salvers dressed 
+With gifts that greet the honoured guest;
+
+Piles of parched rice some dishes bore, 
+Others with corn prepared ran o'er;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1234,6 +1888,100 @@ _____________
 
 How can Rāma clasp Sītā’s hand if a Kṣatriya bride grasps an arrow? **Govindarāja** resolves this by citing _Manusmṛti_ 3.43–44 (_pāṇigrahaṇasaṃskāraḥ savarṇāṣūpadiśyate / asavarṇāsv ayaṃ jñeyo vidhir udvāhakarmaṇi_): the arrow-grasping rule applies only to _asavarṇa_ marriages, whereas _pāṇigrahaṇa_ is prescribed across all four _varṇas_ when the bride is _savarṇā_!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अग्नेः समक्षं राघवाभिमुखदेशे संस्थाप्येत्यन्वयः ।
+
+इयं त्वद्भुजवीर्यनिर्जिता मम सुतेत्याभिजात्यसूचनम् । सहधर्मचरी । अनेन यत्कर्तव्यं तदनया सहेति स्मारितम् ।
+
+प्रतीच्छ प्रतिगृहाण । तदुपयोगित्वेन पाणिना पाणिं गृह्णीष्व । पाणिगृहीती हि सर्वथानतिक्रमणीयेत्येवमुक्तम् । छायेवानुगता भविष्यतीत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ सौन्दर्याभिजात्यादिना सीतायाः प्रतिग्रहार्हतां वदन्  
+प्रतिग्रहमनुजानाति इयमिति । इयम् अपरिच्छेद्य  
+सौन्दर्यसौकुमार्यलावण्यादिकं प्रत्यक्षेण निर्दिशति । न केवलं प्रत्यक्षं  
+सौन्दर्यादिकम् । प्रत्यक्षदृष्टमप्यनुमानेन  
+बुभुत्समानस्यायोनिजत्वेनानुमेयं चेत्याह सीता । ऽसीता लाङ्गलपद्धतिःऽ  
+तज्जन्यतया तथा व्यपदेशः । इयं सीता या सिद्धाश्रमात्प्रभृति  
+धनुर्भङ्गादिना कुतूहलगोचरतामासादिता सेयं सीता । यद्वा सीतादर्शनदशायां  
+विद्युत्स्फुरणसमय इव क्वचिदप्यवयविप्रतिपत्त्यभावेन ससम्भ्रमं रामं  
+प्रत्याह इयं सीतेति । यद्वा "प्रासादे सा पथि पथि च सा पृष्ठतः सा पुरः  
+सा" इत्युक्तरीत्या अनवरतभावनाप्रकर्षेण सर्वत्र सीतायाः प्रतीयमानत्वादाह  
+इयं सीतेति । यद्वा यथा राम आत्मानं मानुषं मन्यते, एवं सीतापि । अतो  
+राघवत्वे भवत्सीतेत्याह इयं सीतेति । न केवलं सौन्दर्यमस्मदपेक्षितम्,  
+किन्त्वाभिजात्यं चेत्यत्राह मम सुतेति ।
+
+आचारप्रधानजनककुलजातायाः किं वक्तव्यमाभिजात्यमिति भावः । यद्वा मम सुता  
+ऽमहता तपसा रामऽ इतिवत् तुभ्यं दातुं विरचितविविधव्रतोपवासादिकस्य मम  
+कन्येत्यर्थः । अस्त्वियं सुन्दरी भोगार्था, धर्माचरणार्थमन्यया  
+भवितव्यमिति मन्येतेत्यत्राह--सहधर्मचरी तवेति । भोगार्थेयमेव  
+धर्माचरणार्थापीति भावः । समानो धर्मः सहधर्मः, तं चरतीति सहधर्मचरी ।  
+"दोषो यद्यपि तस्य स्यात् सतामेतदगर्हितम् ।" इति वक्तुस्तवानुरूपेयम् "न  
+कश्चिन्नापराध्यति" इति वक्तीति भावः । एवं  
+सौन्दर्याभिजात्यधर्माचरणशीलत्वादिमत्त्वे ऽपि त्वदनुमत्यभावान्नैनां  
+प्रतिगृह्णामीत्यत्राहप्रतीच्छ चैनामिति । प्रतीच्छ गृहाण । सीतायाः  
+रामाविनाभूततया तस्याः प्रदानानर्हत्वात् ददामीत्यनुक्तिः । भद्रं  
+ते--स्वतःसिद्धायाः कस्त्वं दातुमिति रामः कुप्येदिति सान्त्वयति । यद्वा  
+निरतिशयकन्यालक्षणशालिन्या अस्याः प्रतिग्रहे भवतः सर्वाणि मङ्गलानि  
+भविष्यन्तीत्यर्थः । यद्वा अनुरूपवधूवरयोः संयोगे दृष्टिदोषो भविष्यतीति  
+मङ्गलमाशास्ते भद्रं त इति । एवं मयानुज्ञाते  
+गान्धर्वराक्षसाभ्यामुद्वहेदिति भीतः प्राह--पाणिं गृह्णीष्वेति । "यदि  
+कामयेत स्त्रीरेव जनयेयमित्यङ्गुलीरेव गृह्णीयात्"  
+इत्याद्युक्तकामव्यावृत्तये पाणिमित्युक्तम् । प्रणयधारायां पादग्रहणमस्तु,  
+सम्प्रति पाणिं गृह्णीष्व पाणिनेति साहित्यकृतशोभाविशेषदर्शनाभिलाषेणोक्तम्  
+। ब्राह्मणस्यैव पाणिग्रहणम्, क्षत्रियादेः शरादिग्रहणं विहितम् अतः कथमिदं  
+सङ्गच्छत इति न शङ्कनीयम्, तस्यासवर्णविषयत्वात् । आह मनुः--  
+"पाणिग्रहणसंस्कारः सवर्णासु प्रदृश्यते । असवर्णास्वयं ज्ञेयो  
+विधिरुद्वाहकर्मणि । शरः क्षत्रियया ग्राह्यः प्रतोदो वैश्यकन्यया ।  
+वासोदशा शूद्रया तु वर्णोत्कृष्टस्य वेदने ॥ " इति। अतः सर्ववर्णानामपि  
+सवर्णासु पाणिग्रहोऽस्त्येव
+
+पतिव्रतेत्यादि । भविष्यतीति शेषः, प्राक्षिपत् रामहस्त इति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इयं सीतेति । तव भुजवीर्यनिर्जिता तवाभिमुखं स्थिता इयं सीता । मम सुतेत्याभिजात्यकथनम् । सहधर्मचरीति यस्त्वयानुष्ठेयो धर्मस्सो ऽनया सह कर्तव्य इत्यर्थः । एनां प्रतीच्छ अङ्गीकुरु । पाणिं गृह्णीष्व पाणिनेति । "गृभ्णामि ते सुप्रजास्त्वाय हस्तम्" इति मन्त्रपूर्वकं पाणिं गृहाणेत्यर्थः
+
+छायेवानुगता नित्यसम्बन्धा, भवत्विति शेषः । प्राक्षिपत् । रामहस्त इति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दर्भैरिति । समैर्न्यूनाधिकरहितैः शास्त्रोक्तपरिमाणविशिष्टैरित्यर्थः ।  
+दर्भैः विधिवन्मन्त्रपूर्वकमेव समास्तीर्य वेद्यां विधिमन्त्रपुरस्कृतं यथा  
+स्यात्तथा अग्निमाधाय महातेजा ऋषिसत्तमो वशिष्ठः अग्नौ जुहाव । तुशब्द  
+एवार्थे ॥ १।७३।२३,२४ ॥
+
+तत इति । तदा हवनानन्तरकाले सर्वाभरणभूषितां सीतां समानीय राघवाभिमुखे  
+रामसम्मुखे अग्नेः समक्षं संस्थाप्य ततः वैवाहिककर्मविस्तारकारयिता राजा  
+जनकः कौशल्यानन्दवर्धनं राममब्रवीत्
+
+तद्वचनमेवाह इयमिति । मम सुता इयं सीता तव सहधर्मचरी सहैव धर्मं चरति सा  
+स्यादिति शेषः । अतः एनां प्रतीच्छ स्वकीयात्वेन स्वीकुरु ।  
+स्वीकारप्रकारमाह पाणिना स्वकरेण पाणिमस्याः करं गृह्णीष्व ते भद्रम् । चो  
+हेतौ
+
+पतिव्रतेति । पतिव्रता महाभागा तव छाया इवानुगता सदा भविष्यतीति शेषः ।  
+राजा जनकः तदा तस्मिन्काले इत्युक्त्वा मन्त्रपूतं कन्यादानमन्त्रेण पूततां  
+प्राप्तं जलं प्राक्षिपद्रामकरे दत्तवान्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अग्नेस्समक्षं राघवाभिमुखेराघवपुरःप्रदेशे । नन्दःहर्षः ॥ २४ ॥
+
+(१ एतदनन्तरं--पद्मां पद्मवियुक्तां वै केशवाङ्कच्युतामिव । विद्युत्प्रभां विशालाक्षी स्निग्धकुञ्चितमूर्धजाम् । हंसाङ्कितेन क्षौमेण किञ्चित्पीतेन संवृताम् । वासितेनोत्तरीयेण सुरक्तेन सुसंवृताम्ऽ इत्यधिकंङ।)
+
+(२ राघवाभिमुखीङ।)
+
+धर्मं चरतीति धर्मचरी । ऽचरेष्टःऽ इति टः, दित्वात् ङीप्, प्रतीच्छ--प्रतिगृहाण, तदर्थं पाणिना पाणिं गृह्णीष्व ॥ २५ ॥
+
+(ब्राह्मणस्यैव पाणिग्रहणं, क्षत्रियादेः शरादिग्रहणं विहितं । अतः कथमिदं इति न शङ्कनीयम् । तस्यासवर्णविषयत्वात् । आह च मनुः--पामिग्रहणसंस्कारः सवर्णासु प्रशस्यते । असवर्णास्वयं शेयो विधरुद्वाहकर्मणिः । शरः क्षत्रियया ग्राह्यः प्रतोदो वैश्यकन्यया । वासोदशा शूद्रया तु इति ।--गो।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1243,6 +1991,13 @@ How can Rāma clasp Sītā’s hand if a Kṣatriya bride grasps an arrow? **Gov
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Saying this, the king sprinkled Rāma’s palm with water sanctified with mantras; with the celestials and saints exclaiming, Excellent! Excellent!
+
+And the celestial kettle-drums sounded, and blossoms began to shower down copiously.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1304,6 +2059,31 @@ Having spoken thus, the king thereupon poured water sanctified by mantras (_prā
 
 Janaka pours water sanctified by the _kanyādāna_ mantra into Rāma’s hand (_rāmahasta iti śeṣaḥ_, **Tilaka**, **Govindarāja**) amid divine acclaim, and calls Lakṣmaṇa to receive Ūrmilā (_udyatāṃ dātuṃ kṛtaniścayām_, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्त्रपूतं कन्यादानमन्त्रेण पूतं जलं प्राक्षिपत् । रामहस्ते इति शेषः । वदताम् । शब्द आसीदिति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+साध्विति । तदा जनककृतकन्यादानोत्तरकाले साधु साधु इति वदतां देवानामृषीणां  
+च देवदुन्दुभिनिर्घोषैः देवसम्बन्धिदुन्दुभिनिःस्वनैः सह महान् पुष्पवर्षो  
+ऽभूत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कल्पोक्तकन्यादानमन्त्रेण पूतं जलं प्राक्षिपत्, रामहस्त इति शेषः ॥ २६ ॥
+
+(४ एतदनन्तरं ऽप्रक्षिप्ते सलिले भूमौ गगने चोत्थिताः स्वनाः, इत्यधिकंङ)
+
+(५ मन्त्रपूर्वङ)
+
+वदतामिति भावलक्षणे षष्ठी, वदत्स्विति यावत् ॥ २७ ॥
+
+(६ निर्घोषैःङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1316,6 +2096,54 @@ Janaka pours water sanctified by the _kanyādāna_ mantra into Rāma’s hand (_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having thus given away his daughter Sītā, with water and mantras, king Janaka, overflowing with delight, said, Come forward, O Lakṣmaṇa, good to you. Receive you Urmilā ready to be bestowed by me upon you. Do you accept her hand: let there be no delay about it.
+</details>
+
+<details><summary>Griffith</summary>
+
+And holy grass was duly spread 
+In equal lengths, while prayers were said.
+
+Next chief of saints, Vas'ishtha came 
+And laid the offering in the flame.
+
+Then by the hand King Janak drew 
+His Sítá, beautiful to view,
+
+And placed her, bright in rich attire, 
+Ráma to face, before the fire,
+
+Thus speaking to the royal boy 
+Who filled Kaus'alyá's heart with joy:
+
+'Here Sítá stands, my daughter fair, 
+The duties of thy life to share.
+
+Take from her father, take thy bride, 
+Join hand to hand, and bliss betide!
+
+A faithful wife, most blest is she, 
+And as thy shade will follow thee.'
+
+Thus as he spoke the monarch threw 
+O'er her young limbs the holy dew,
+
+While Gods and saints were heard to swell 
+The joyous cry, 'Tis well! 'Tis well!
+
+His daughter Sítá thus bestowed, 
+O'er whom the sacred drops had flowed.
+
+King Janak's heart with rapture glowed. Then to Prince Lakshman thus he cried'.
+
+'Take Urmilá thine offered bride, 
+And clasp her hand within thine own
+
+Ere yet the lucky hour be flown.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1379,6 +2207,54 @@ one can be called first on such occasions...'
 
 **30:** —King Janaka, overwhelmed with joy (_harṣeṇābhipariplutaḥ_), spoke: “Come forward, O Lakṣmaṇa—may auspiciousness attend you! This Ūrmilā, held ready by me for bestowal (_ūrmilām udyatāṃ mayā_),—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दानीयमन्त्रोदकाभ्यां पुरस्कृताम् ।
+
+उद्यतां दातुं कृतनिश्चयाम् ।
+
+प्रतीच्छेत्यादि प्राग्व्याख्यातम् । ज्येष्ठाङ्गरतात्पूर्वं लक्ष्मणपाणिग्रहस्तु भिन्नोदरत्वान्न दोषाय ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पर्ययः विलम्ब इत्यर्थः । भिन्नमातृकत्वात् भरतात्पूर्वं लक्ष्मणविवाहो न  
+दुष्यति । "पितृव्यपुत्रे सापत्ने परनारीसुतेषु वा । विवाहदानयज्ञादौ  
+परिवेदो न दूषणम् ॥ " इति स्मरणात्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+लक्ष्मणेति । लक्ष्मणागच्छ पाणिं गृह्णीष्वेति भरतात्पूर्वं लक्ष्मणविवाहकथनं भिन्नोदरत्वान्न विरुद्ध्यते । उद्यतां दातुं निश्चिताम्
+
+आत्ममनोरथः फलोन्मुखो जात इति देवदुन्दुभिनिर्घोषादिरभूदित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । मन्त्रोदकपुरस्कृतां दानकालोचितमन्त्रयुक्तोदकेन पुरस्कृतां तां  
+सीतां सुतामेवमुक्तप्रकारेण दत्त्वा हर्षेण अभिपरिप्लुतः व्याप्तः राजा  
+जनकः अब्रवीत्
+
+तद्वचनमेवाह लक्ष्मणेति । हे लक्ष्मण त्वमागच्छ ते भद्रं मया मत्प्रेरणया  
+उद्यतां भवन्तं स्वीकर्तुमुद्युक्तामूर्मिलां प्रतीच्छ स्वकीयात्वेन  
+स्वीकुरु अत एव प्राणिं गृह्णीष्व स्वीकारसूचकपाणिग्रहणं कुरु कालस्य  
+पर्ययः विरूम्बो मा भूत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मन्त्रेति । दानीयमन्त्रोदकाभ्यां पुरस्कृतां, दानशेषतयेति शेषः
+
+उद्यतांदातुं कृतोद्योगां । अत्र ज्येष्ठात् भरतात् पूर्वं लक्ष्मणपरिग्रहस्तु भिन्नोदरत्वात् । ऽपितृव्यपुत्रे सापत्ने परनारीसुतेषु च । विवाहदानयज्ञादौ परिवेत्राद्यदूषणम्ऽ इति स्मरणाददोषः । तदपि स्वसुताप्रदानम्, अनन्तरमेव कनिष्ठसुतयोः प्रदातव्यत्वात् ॥ २९ ॥
+
+(१ ऊर्मिलां च ममात्मजां--ङ)
+
+( पर्ययःविलम्बः ।)
+
+(२ कालविपर्ययः--ङ)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1396,6 +2272,18 @@ Janaka bestows Ūrmilā upon Lakṣmaṇa, Māṇḍavī upon Bharata, and Śrut
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having addressed Lakṣmaṇa thus, Janaka spoke to Bharata, saying, Do you, O descendant of Raghu, take Māṇḍavya’s hand by yours own.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then to Prince Bharat thus cried he;
+
+'Come, take the hand of Mándavi.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1440,6 +2328,17 @@ palm into your palm... [1-73-31b-32a]
 
 Why is Lakṣmaṇa given Ūrmilā before his elder brother Bharata weds Māṇḍavī? Both **Tilaka** (_jyeṣṭhād bharatāt pūrvaṃ lakṣmaṇapāṇigrahas tu bhinnodaratvān na doṣāya_) and **Govindarāja** explain that because they are born of different mothers (_bhinnamātṛkatvāt_), no fault of _parivedana_ arises, citing the Dharmaśāstra rule: _pitṛvyaputre sāpatne paranārīsuteṣu vā / vivāhadānayajñādau parivedo na dūṣaṇam_.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां त्रिसप्ततितमः सर्गः ॥ ७३ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । तं लक्ष्मणमेवमुक्त्वा जनकः भरतमप्यभ्यभाषत । तद्भाषणमेवाह हे  
+रघुनन्दन माण्डव्याः पाणिं पाणिना स्वहस्तेन गृहाण । चो ऽप्यर्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1451,6 +2350,18 @@ Why is Lakṣmaṇa given Ūrmilā before his elder brother Bharata weds Māṇ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The righteous lord of Mithilā spoke also to Śatrughna, saying, Do you, O you of mighty arms, take Śrutakīrti’s hand by your own. May you all be good, and vowed to excellent life! And be, you Kākutsthas, you united with your wives. Let there be no delay about it.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then to S'atrughna: 'In thy grasp
+
+The hand of S'rutakirti clasp.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1519,6 +2430,52 @@ Kakutstha lineage... without lapse of time take up other ceremonies..." So said 
 
 **Govindarāja** notes that as the elder brother and head of the house, Janaka uttered the formal command (_jyeṣṭhatvād ājñāmātraṃ kṛtam_), while Kuśadhvaja himself poured the _kanyādāna_ water for his two biological daughters Māṇḍavī and Śrutakīrti (_udakaprakṣepaṇaṃ tu māṇḍavīśrutakīrtyoḥ kuśadhvajenaiva_), in accordance with Yājñavalkya’s law of guardianship (_pitā pitāmaho bhrātā..._).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुचरितं व्रतं ब्रह्मचर्यादि यैः ।
+
+पत्नीभिः सहिताः सन्तु । भवन्तु इत्यप्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पत्नीभिः सहिता इति शेषः । अत्रोदकप्रदानमर्थसिद्धम् । जनकेनानुज्ञामात्रं  
+कृतम्, ज्येष्ठत्वात् । उदकप्रक्षेपणं तु माण्डवीश्रुतकीर्त्योः  
+कुशध्वजेनैव । तदाह याज्ञवल्क्यः-- "पिता पितामहो भ्राता सकुल्यो जननी तथा  
+। कन्याप्रदः पूर्वनाशे प्रकृतिस्थः परः परः ॥ " इति ॥ १।७३।३१,३२ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शत्रुघ्नमिति । धर्मात्मा मिथिलेश्वरो जनकः शत्रुघ्नमप्यब्रवीत् ।  
+तद्वचनमेवाह हे महाबाहो श्रुतकीर्त्याः पाणिं पाणिना त्वमपि गृह्णीष्व । चो  
+ऽप्यर्थे
+
+उपसंहरन्नाह सर्व इति । हे काकुत्स्थाः यतः सर्वे भवन्तः सौम्याः सर्वे  
+सुचरितव्रताश्च ततः पत्नीभिः सहिताः सन्तु कालस्य पर्ययो मा भूत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शत्रुघ्नं चापि धर्मात्मा अब्रवी३ज्जनकेश्वरः ।
+
+४श्रुतकीर्त्या महाबाहो पाणिं गृह्णीष्व पाणिना ॥ ३१ ॥
+
+सर्वे भवन्तस्सौम्याश्च सर्वे सुचरितव्रताः ।
+
+पत्नीभिस्सन्तु काकुत्स्था मा भूत् २कालस्य पर्ययः ॥ ३२ ॥
+
+सुचरितव्रता इति । स्वनुष्ठितब्रह्मचर्यव्रता इत्यर्थः । पत्नीभिः सहिताः सन्त्विति योजना ॥ ३२ ॥
+
+( असन्धिरार्षः ।)
+
+(३ न्मिथिलेश्वरःङ)
+
+(४ श्रुतकीर्तर्महा--ङ)
+
+(२ कालविपर्ययः--ङ)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1539,6 +2496,36 @@ Circumambulating the sages and thrice walking clockwise around the nuptial fire 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing Janaka’s speech, those four perpetuators of Raghus’s line, staying by Vasiṣṭha’s opinions, taking the hands of the four brides with their own, went round the sacrificial fire, and the dais, and the king, and the high-souled saints; and in company with their wives, agreeably to direction entered into matrimony in accordance with the ordinance.
+</details>
+
+<details><summary>Griffith</summary>
+
+Now, Raghu's sons, may all of you
+
+Be gentle to your wives and true;
+
+Keep well the vows you make to-day,
+Nor let occasion slip away.'
+
+King Janak's word the youths obeyed; 
+The maidens' hands in theirs they laid.
+
+Then with their brides the princes went 
+With ordered steps and reverent
+
+Bound both the tire and Janak, round 
+The sages and the sacred ground.
+
+A flowery flood of lucid dyes 
+In rain descended from the skies,
+
+While with celestial voices blent 
+Sweet strains from many an instrument,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1635,6 +2622,57 @@ _____________
 
 Why does v. 36 state that the princes performed the marriage rites (_cakrur vivāham_) after v. 34 already described _pāṇigrahaṇa_? **Govindarāja** explains that Vasiṣṭha first offered the preliminary _ābhyudayika_ _homa_ in a single fire on Janaka’s altar, where all four princes clasped their brides’ hands and circumambulated the fire, altar, king, and sages; thereafter, each prince established his own individual nuptial fire according to his _Kalpasūtra_ to perform the _vivāhahoma_ (_svakalpoktavidhānena pratyekam agniṃ pratiṣṭhāpya vivāhahomāṃś cakrur ity arthaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऋषींश्चापि । प्रदक्षिणं कृत्वेति शेषः । यथोक्तेन शास्त्रोक्तेन प्रकारेण । विवाहं तत्कृत्यशेषं होमादि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अग्निमिति । अत्रैकस्यां वेदिकायां एकस्मिन्नेवाग्नौ वसिष्ठो जुहाव  
+तेनैवमेकमग्निं सर्वे स्वस्वभार्यापाणीन् गृहीत्वा प्रदक्षिणीकृत्य  
+चक्रुरित्युत्तरत्रान्वयः । राजानं जनकम्, यथोक्तेन शास्त्रोक्तप्रकारेण ।  
+विधिपूर्वकं कल्पसूत्रपूर्वकम् । विवाहं विवाहकर्म । तदा तस्मिन्काले ।  
+चक्रुः स्वसूत्रानुरोधेन प्रत्येकं पाणिग्रहणहोमं चक्रुरित्यर्थः । पूर्वं  
+वसिष्ठेन होमवचनमाभ्युदयिककर्मपरम् । अग्निप्रतिष्ठापनपूर्वकं विवाहहोमो  
+ऽत्रोच्यते । पाणिग्रहणानन्तरमग्निं ब्राह्मणान् दातारं जनकं च  
+प्रदक्षिणीकृत्य स्वकल्पोक्तविधानेन प्रत्येकमग्निं प्रतिष्ठाप्य  
+विवाहहोमांश्चक्रुरित्यर्थः
+
+सीताप्रदानकालिकशुभं निमित्तमुक्तम् । अथ सर्वसाधारण्येन  
+विवाहकर्मकालिकशुभनिमित्तानि दर्शयति--पुष्पवृष्टिरिति
+
+अथ लाजहोमपूर्वकं स्वस्वाग्निप्रदक्षिणत्रयं दर्शयति--ईदृश इति । ईदृशे  
+पूर्वोक्तरूपे । तूर्याणां नृत्यगीतवाद्यानाम् । उद्घुष्टेन उद्घोषणेन ।  
+निनादिते नादे प्रतिध्वनिरूपे वर्तमाने । अग्निं स्वस्वाग्निं ।  
+त्रिःपरिक्रम्य ऊहुः विवाहं निर्वर्तयामासुः
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने त्रिसप्ततितमः सर्गः ॥ ७३ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जनकस्येति । जनकस्य वचो वचनं श्रुत्वा पाणीन् स्वस्वपत्नीकरान् पाणिभिः  
+स्वस्वकरैः अस्पृशन् लक्ष्मणादय इति शेषः । ततः पाणिस्पर्शानन्तरं  
+सहभार्याः भार्यासहिताः महात्मानः रघत्तमाः यथोक्तेन विधिना अग्निं वेदीं च  
+राजानं च ऋषींश्च प्रदक्षिणं कृत्वा विधिपूर्वकं विवाहमवशिष्टविवाहक्रियां  
+चक्रुः । श्लोकद्वयमेकान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अग्निं प्रदक्षिणीकृत्य वेदिं राजानमेव च ।
+
+ऋषींश्चैव महात्मानः सभार्या रघुसत्तमाः ।
+
+१यथोक्तेन तदा चक्रुर्विवाहं विधिपूर्वकम् ॥ ३४ ॥
+
+वेदिंपालिकाद्युपलक्षितवेदिं । राजाजनकः । यथोक्तेनेति । रामलक्ष्मणभरतशत्रुघ्नलक्षणक्रमेणेत्यर्थः ॥ ३४ ॥
+
+(१ एतदनन्तरं, काकुत्स्थैश्च गृहीतेषु ललितेषु च पाणिषु । इत्यधिकंङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1646,6 +2684,20 @@ Why does v. 36 state that the princes performed the marriage rites (_cakrur viv�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+There was a mighty shower of shining blossoms from the firmament accompanied with the sounds of celestial kettle-drums, and choiring and instrumental music. And the Apsaras, danced and the Gandharvas sang melodiously, at the bridal of the foremost of the Raghus. And this seemed wonderful to witness.
+</details>
+
+<details><summary>Griffith</summary>
+
+And the nymphs danced in joyous throng 
+Responsive to the minstrel's song.
+
+Such signs of exultation they 
+Saw on the princes' wedding day.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1699,6 +2751,42 @@ and because it is the marriage of celebrated bridegrooms from Raghu's dynasty, s
 
 **Govindarāja** notes that while vv. 28–29 described the auspicious portents at Sītā’s _kanyādāna_, vv. 37–38 portray the cosmic celebration for all four weddings (_sarvasādhāraṇyena_). In v. 39, _trir agniṃ parikramya_ refers to the three circumambulations accompanying the _lājāhoma_, culminating in seating the brides on their left side (_ūhuḥ svasvavāmabhāgaṃ ninyuḥ_, **Śiromaṇi**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदद्भुतं दुन्दुभिनिर्घोषादिसहितपुष्पवृष्ट्यादि ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पुष्येति । दिव्यदुन्दुभिनिर्घोषादिभिः सह सुभास्वरा महती पुष्पवृष्टिः  
+अन्तरिक्षादासीत्
+
+ननृतुरिति । रघुमुख्यानां विवाहे अप्सरःसङ्घाः ननृतुः गन्धर्वाश्च कलं  
+मनोहरं जगुः । तत्पुष्पवृष्ट्यादि सर्वमद्भुतं विलक्षणमेवाभवत् । इवशब्द  
+एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ननृतुश्चाप्सरस्सङ्घा गन्धर्वाश्च जगुः कलम् ।
+
+विवाहे रघुमुख्यानां तदद्भुतमदृश्यत ॥ ३६ ॥
+
+तदद्भुतमिति । पुष्पवृष्ट्यादिकमित्यर्थः
+
+तूर्याणां घुष्टैःघोषैः निनादितंतथातादृशकाल इत्यर्थः । अविशब्दनत्वात् ऽघुषिरविशब्दनेऽ इति नेट् । त्रिरग्निमित्यादिः उपसंहारेण वादः ॥ ३७ ॥
+
+(शब्देन स्वाभिप्रायप्रकाशनं विशब्दनम् ।)
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे त्रिसप्ततितमस्सर्गः
+
+--
+
+पश्यन्निति । वधूवरसंसर्गकल्याणमिति शेषः । दण्ड (३८) मानः सर्गः ॥ ३८ ॥
+
+(२ एतदनन्तरं ऽप्रीयमाणो दशरथः पुत्रान् पुत्रवतां वरःऽ इत्यधिकं--ङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1708,6 +2796,20 @@ and because it is the marriage of celebrated bridegrooms from Raghu's dynasty, s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+To the blowing of trumpets, those exceedingly puissant ones, thrice going round the fire, in company with their wives went to the encampment.
+</details>
+
+<details><summary>Griffith</summary>
+
+Still rang the heavenly music's sound 
+When Raghu's sons thrice circled round
+
+The fire, each one with reverent head, 
+And homeward then their brides they led.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1748,6 +2850,24 @@ married their wives on circumabulating the Ritual-fire fire thrice. [1-73-39]
 
 While such festivities were taking place, resounding with the blare and echo of musical instruments (_tūryodghuṣṭaninādite_), those heroes of mighty splendor thrice circumambulated the fire and wedded their brides (_trir agniṃ te parikramya ūhur bhāryā mahaujasaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तूर्याणां यदुद्धुष्टं घोषस्तन्निनादिते काले । त्रिरग्निमित्युपसंहारेण पुनर्वादः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विवाहविधिमुपसंहरन्नाह ईदृश इति । तूर्योर्द्घृष्टनिनादिते तूर्योद्घुष्टं  
+तूर्यशब्दः निनादितं तत्प्रतिध्वनिश्च तयोः समाहारः तस्मिन् ईदृशे वर्तमाने  
+सत्येव अग्निं त्रिः परिक्रम्य महौजसः ते रामादयः भार्याः  
+स्वस्वनित्यपत्नीः ऊहुः स्वस्ववामभागं निन्युः । तुशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे त्रिसप्ततितमः सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1757,6 +2877,20 @@ While such festivities were taking place, resounding with the blare and echo of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The king, having seen that all the auspicious ceremonies were performed, went in their wake accompanied by the sages and his adherents.
+</details>
+
+<details><summary>Griffith</summary>
+
+They to the sumptuous palace hied 
+That Janak's care had seen supplied.
+
+The monarch girt with saint and peer 
+Still fondly gazing followed near.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1819,6 +2953,18 @@ Then those delights of the Raghus, accompanied by their wives, departed to the r
 **73.40 (upakāryaṃ jagmuḥ)**
 
 The newly wedded princes proceed to their royal pavilion (_śibiram_, **Tilaka**; _paṭuracitagṛham_, **Śiromaṇi**), followed by Daśaratha gazing fondly upon the brides and grooms (_vadhūvarasaṃbandhakalyāṇam_, **Tilaka**).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपकार्यां शिविरम् । पश्यन्वधूवरसंबन्धकल्याणम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । सभार्याः ते रघुनन्दनाः उपकार्यां पटरचितगृहमथ जग्मुः मङ्गलगमनं  
+चक्रुः, सर्षिसङ्घः सबान्धवो राजा दशरथो़ ऽपि पश्यन् सदारपुत्रान्  
+अवलोकमानः अनुययौ
 </details>
 </details>
 

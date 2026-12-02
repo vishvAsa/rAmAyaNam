@@ -87,6 +87,14 @@ saying these and many other words of encouragement and after permitting me to ta
 
 “Having praised (_praśasya_) me and granted me leave (_abhyanujñāpya_) with these and many other words, he, skilled in speech (_vākyaviśāradaḥ_), entered his own abode (_svam ālayam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मुनिकर्तृकोपदेशानन्तरकालिकं वृत्तान्तमाह एतैरित्यादिभिः । वाक्यविशारदो  
+मुनिः एतैरुक्तैः रामकार्यसाधकैः अन्यैश्चैतदुपयोगिभिर्बहुभिर्वाक्यैर्मां  
+प्रशस्य सत्कारपूर्वकमुक्त्वा अनुज्ञाप्य वृत्तान्तं बोधयितुं नियुज्य च  
+स्वमालयमाश्रमं प्रविष्टो ऽभवदिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -135,6 +143,19 @@ Mt. Vindhya and I am looking forward for your arrival... [4-63-2]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Having crept out (_visarpitvā_) slowly, slowly from the cavern of the mountain (_kandarāt parvatasya_), I, having climbed up Vindhya, have been awaiting you (_bhavataḥ pratipālaye_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पर्वतकंदरादहं शनैःशनैर्विसर्पित्वा निःसृत्य । विन्ध्यं विन्ध्यशिखरम् ।  
+रावणक्षयं रावणनाशं रावणगृहं चोद्दिश्योक्तं वचनं श्रुत्वा ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कन्दरादिति । पर्वतस्य कन्दरात् शनैः शनैर्विसर्पित्वा विसर्प्य निर्गत्य  
+विन्ध्यशृङ्गं समारुह्य भवतः दिव्यलोकं प्राप्तस्य मुनेः प्रतिपालये  
+वचनामिति शेषः
 </details>
 </details>
 
@@ -205,6 +226,34 @@ after his demise...'
 
 “Today, over a hundred [thousand] years (_varṣaṃ sāgraśatam_) of this time have passed; holding the sage&#x27;s word in my heart (_hṛdi kṛtvā muner vacaḥ_), I have been awaiting the place and time (_deśakālapratīkṣo &#x27;smi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतस्य कालस्य मुनिसंवादानन्तरकालस्य साग्रं वर्षशतं गतम् । शतशब्दोऽनन्तवाची । तेन किंचिदधिकाष्टवर्षसहस्राणीत्यर्थः । प्राक्तथैव तेनोक्तेः ।  
+तं देशं सागरतीररूपं देशमभिगम्य । यत्रेत्यादिः । यत्र महतो लोकस्य सचन्द्रार्कग्रहस्य कृत्स्नं प्रतिबिम्बं स्थितं तं समुद्रं ददृशुः । ‘प्रतिबिम्बमवस्थितम्’ इति प्राचीनः पाठः । ‘प्रतिबिम्बमिव स्थितम्’ इत्याधुनिकपाठो न युक्तः । कृत्स्नलोकप्रतिबिम्बभावाप्रसिद्धेः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अद्य त्विति । पूर्वं निशाकरमुनिप्रयाणानन्तरम् अष्टौ वर्षसहस्राणि  
+व्यतीतानीत्युक्तवान् । अतः साग्रं वर्षशतं  
+गतमित्येतदष्टवर्षसहस्रोपलक्षणम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+॥ ४।६३।१,२ ॥
+
+अद्य त्वेतस्येति । पूर्वं निशाकरमुनिप्रयाणानन्तरम् अष्टौ वर्षसहस्राणि मम व्यतीतानीत्युक्तत्वात् इदानीं साग्रं वर्षशतमित्येतदष्टवर्षसहस्रोपलक्षणम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अद्यत्व इति । अद्यत्वे अस्मिन् काले तस्य मुन्युपदिष्टकालस्य साग्रशतं  
+किंचिदधिकशतसंख्याकं वर्षं गतम् अहं तु मुनेर्वचो हृदि कृत्वा  
+देशकालप्रतीक्षो ऽस्मि । अत्र पूर्वोक्तानुरोधेन शतशब्दस्य अनन्तवाचकत्वं  
+स्वीकृत्य किंचिदधिकाष्टवर्षसहस्राणीति भट्टैर्व्याख्यातम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -256,6 +305,37 @@ voyage to heaven, thus my anguish burned me down... [4-63-4]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “When Niśākara had gone to heaven (_svargate tu niśākare_) after undertaking the Great Departure (_mahāprasthānam āsādya_), anguish burnt me up (_māṃ nirdahati saṃtāpaḥ_), encompassed by many anxious thoughts (_vitarkair bahubhir vṛtam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वितर्कैर्विचारैः । संतापः पक्षादिहीनजीवनजः ।  
+तस्य च दक्षिणसमुद्रस्योत्तरां दिशमाश्रित्य संनिवेशमवस्थितिस्थलं चक्रुः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अनश(ना)नमिति शेषः ॥ ८-१३ ॥ त्वयापीति । नृपपुत्रयोः । तत्प्रयोजनं त्वयापि कार्यं कर्तव्यम् । ब्राह्मणादीनां च कार्यमिति सम्बन्धः ।  
+१५ ॥ इति श्रीगो० श्रीरामायण०मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने द्विषष्टितमः सर्गः ६२ एतैरित्यादि ।  
+भुञ्जीयात्स्वपत्यथ शयीत च ऽऽ इति स्मरणात ।  
+११ ॥ सर्वथेति । देशकाल प्रतीक्षणस्य फलमाह-पक्षाविति ।  
+१२ ॥ त्व पक्षसम्पादनसामर्थ्य किमिदानीं नास्तीत्यत्राह-नोत्सहेयमिति । अधुनैव पक्षसम्पादनं मया कृतं चेत्तवात्राबस्थाना सम्भवादिहस्थेन त्वया कर्तव्यं न सिद्ध्यतीत्यर्थः ।  
+१३ ॥ त्वयापीति । नृपपुत्रयो स्तत्प्रयोजनं त्वयापि कार्यं कर्तव्यं ब्राह्मणादीनां च कर्तव्यमिति सम्बन्धः ।  
+१५ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां द्विषष्टितमः सर्गः ।
+
+वितर्कैः विविधविचारैः ॥ टीका०—महाप्रस्थानसंज्ञकं व्रतम् । वितर्कैः विविध विचारैः । कदा वानरास्समेष्यन्ति कदा पक्षादिकं मम प्रादुर्भविष्यतीत्येवंरूपो विचारः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वितर्कैः विविधविचारैः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+महेति । महाप्रस्थानं पुनरावृत्तिरहितयात्रामासाद्य प्राप्य निशाकरे  
+स्वर्गते सति बहुभिरनेकविधैः वितर्कैः रामकार्यसाधनविषयकविचारैर्वृतं मां  
+संतापो मुनिवियोगजनतखेदो दहति
 </details>
 </details>
 
@@ -315,6 +395,20 @@ taking away my anguish, as a tongue of flaring fire takes away darkness... [4-63
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “By the sage&#x27;s words (_munivākyaiḥ_) I turned back (_nivartaye_) the resolve toward death (_maraṇe buddhim_) that had arisen—the counsel that was given to me by him for the preservation of my vital breaths (_prāṇānāṃ rakṣaṇe mama_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निवर्तये । स्मेति शेषः । मम प्राणानां रक्षणे तेन या मे बुद्धिर्दत्तेत्यन्वयः ।  
+प्रसुप्तमिव चान्यत्र निस्तरङ्गप्रदेशे । अन्यतोऽन्यत्र पर्वतमात्रैस्तत्सदृशैर्जलराशिभिरूर्मिभिः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उदितामिति । मरणे उदितां उत्थितां बुद्धिं मुनिवाक्यैः निवर्तये । अर्धं  
+पृथक् । बुद्धिरिति । मम प्राणानां रक्षणे रक्षणार्थं मुनिना या बुद्धिर्मे  
+मह्यं दत्ता सा तमोन्धकारदीप्ताग्निशिखेव मे दुःखमपनयते दूरीकरोति ।  
+अर्धद्वयमेकान्वयि
 </details>
 </details>
 
@@ -379,6 +473,37 @@ saying, 'how you have not saved Maithili?' [4-63-6b, 7a]
 
 “That [counsel] removes my grief (_sā me &#x27;panayate duḥkham_) as a blazing flame of fire [dispels] darkness (_dīptevāgniśikhā tamaḥ_). And knowing (_budhyatā_) the valor of the wicked-souled Rāvaṇa,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रावणस्य वीर्यं बुध्यता मत्पुत्रवीर्यादल्पमिति जानता ।
+
+न तत्पुण्याक्षये तस्य वधो न स्यादिति रूपलावण्याद्यहानाय तद्दानेनादोषात् । रावणस्य तु तथैव रूपादिदर्शनेन मद्वत्ताहाराग्रहणेऽपि वन्यफलादीन्याहारं करोतीति बुद्ध्या तस्यां नामनुष्यत्वनिश्चयः । एतेनाहारं विनापि पूर्वरूपादिसत्त्वज्ञानेन तस्य तस्याममनुष्यत्वबुद्धौ तत्संबन्धाद्रामेऽपि तत्त्वबुद्धौ रामतो रावणवधो न स्यादित्यपास्तम् ।  
+९ ॥ दानमन्त्रः—यदीति । यदि जीवति तदाप्युपतिष्ठतु । कालान्तरे देवत्वं गच्छतोः प्राप्नुवत्तोरप्युपतिष्ठत्विति शेषः ।  
+१० ॥ तत्र लङ्कायाम् । गन्तुमेष्यन्त्यागमिष्यन्ति । इहेति शेषः ।  
+११ ॥ न गन्तव्यम् । इमं देशं विहायेति शेषः ।  
+१२ ॥ उत्सहेयम् । यदि त्वया देवकार्यार्थिह स्थातव्यं स्यादिति शेषः । पक्षवत्त्वे हि चापल्याद्गन्तव्यमेवेतोऽन्यत्र । त्वयेति भावः ।  
+१३ ॥ लोकानामेवेत्येव न, अपि तु तयोर्नृपपुत्रयोस्तत्कार्यं दूतानां सीताबोधनरूपं त्वयापि कार्यं तवापि कर्तुमर्हम् । तवापि देवांशत्वेन त्वद्धितमपि तदिति भावः । तत्कार्यस्य लोकसंबन्धित्वं दर्शयति—ब्राह्मणानामिति । तत्कार्यमिति शेषः ।  
+१४ ॥ इच्छाम्यहमिति । दृष्टतत्त्वार्थदर्शनो दृष्टं सिद्धं तत्त्वार्थदर्शनं यस्य स महर्षिरेवं भाव्यर्थमब्रवीत, अतो हेतोरहमपि भ्रातरौ रामलक्ष्मणौ द्रष्टुमिच्छामि । यदि महर्षिरेवं मां प्रति नावक्ष्यत्तदा प्राणांश्चिरं धारयितुं नेच्छे नैच्छम्, अपि तु कलेवरं त्यक्ष्ये इत्येवैच्छमित्यर्थ इति कतकः । अन्ये तु—निशाकरवाक्यमेवेदम्, अहं पदार्थोऽपि स एवेत्याहुः ।  
+१५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे द्विषष्टितमः सर्गः ।  
+६२ ॥ एतैरिति । मां प्रशस्य भाविदेवकार्यसाधकत्वेन स्तुत्वाभ्यनुज्ञाप्यामन्र्त्य ।  
+कथं न त्रातेति  
+संताजितः । ननु सीतेत्यज्ञानादरक्षणमत आह—तस्या इति । हा राम हा लक्ष्मणेत्येवमात्मकं तस्या विलपितं श्रुत्वा तौ रामलक्ष्मणौ सीताविनाकृताविति सिद्धानां वचः श्रुत्वानया विना कृतौ रामलक्ष्मणाविति सुज्ञानम् । एषा रामपत्नीति च सुज्ञानमिति भावः ।  
+८ ॥ अरुणच्छदैरुरुणवर्णपत्रैः ।  
+१२ ॥ सिद्धिप्रत्ययः कार्यसिद्धिविश्वासः ।  
+१३ ॥ गतिं जिज्ञासुरुत्थितपक्षैः प्राग्वत्स्वगतिं विज्ञातुमिच्छुः । विक्रमसाध्येऽभ्युदये सीताधिगमनरूपे उन्मुखाः ।  
+१४ ॥ प्रतिलब्धं प्राप्तं पौरुषं पौरुषप्रवृत्तिकाले यैस्ते । अभिजिदभिमुखामभिजिन्नक्षत्रसंमुखां दिशं दक्षिणाम् । यद्वाभिजित् । बाहुलकात्कर्मणि क्विप् । अभिजेतव्यो रावणः संमुखो यस्यां तां दिशम् ।  
+१५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे त्रिषष्टितमः सर्गः ।  
+आख्याता आख्यातसीतावृत्तान्ताः । संगता मिलिताः ।  
+ब्रुवन्नब्रुवन् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बुध्यतेति । रावणस्य वीर्यं बुध्यता मया मैथिली त्वया कथं न  
+त्रातेत्यादिभिर्वाग्भिः पुत्रो मया संतर्जितः । एतेन स्वपुत्रबलापेक्षया  
+रावणबलस्याल्पत्वं व्यञ्जितम्, तेन भवद्भिर्न भेतव्यमिति सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -431,6 +556,25 @@ friendship with Dasharatha..." Thus Sampaati spoke to monkeys. [4-63-7b, 8a]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “my son was sharply rebuked (_saṃtarjitaḥ_) by me with words—`How was Maithilī not rescued (_na trātā maithilī katham_)?&#x27;—having heard her lamentation (_tasyā vilapitaṃ śrutvā_) and that those two were separated from Sītā (_sītāviyojitau_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्माद्दशरथस्नेहादवश्यकर्तव्यं प्रियं मे पुत्रेण नोत्पादितम् ।  
+हरिसत्तमोऽङ्गदः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तस्येति । पक्षाविति पक्षयोरुपलक्षणम् । अन्यथा उत्तरत्र पक्षैरिति बहुवचनायोगात् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वपश्चात्तापमाह तस्या इति । तस्याः सीताया विलपितं श्रुत्वा तौ  
+रामलक्ष्मणौ सीतावियोजितौ श्रुत्वा सिद्धानां वचनादवगत्य मे दशरथस्नेहात्  
+दशरथस्नेहं संस्मृत्य पुत्रेण मे प्रियं मैथिलीत्राणजनितप्रीतिः  
+नोत्पादितमिति संतपामीति शेषः
 </details>
 </details>
 
@@ -485,6 +629,12 @@ monkeys who are clustering around him, while Sampaati is speaking in this way to
 
 “ `Out of affection for Daśaratha (_daśarathasnehāt_), what is dear to me (_me priyam_) was not brought about by my son!&#x27; While he was speaking thus (_tasya tv evaṃ bruvāṇasya_) with the assembled monkeys (_saṃhatair vānaraiḥ saha_),
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तदा तद्वचनकथनावसरे वनचारिणां समक्षं संहतैः संघीभूतैर्वा ऽमरैः  
+सह एवं ब्रुवाणस्य संपातेः पक्षौ उत्पेततुः आरुरुहतुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -537,6 +687,22 @@ Sampaati obtained an incomparable rejoice, and he also said this to vanara-s. [4
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “then his two wings sprang forth (_utpetatus tadā pakṣau_) before the eyes of the forest-roamers (_samakṣaṃ vanacāriṇām_); seeing his own body with risen wings covered in ruddy feathers (_aruṇacchadaiḥ_),
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अरुणच्छदैः अरुणबहिष्पत्रैः । अरुणप्रभैरिति पाठः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्येति । पक्षविति प्रपक्षयोरुपलक्षणम् । अन्यथा उत्तरत्र पक्षैरिति बहुवचनायोगात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । अरुणच्छदैः आरुण्यावृतै रक्तैरित्यर्थः, उद्गतैः पक्षैः उपलक्षितां  
+स्वां तनुं दृष्ट्वा अतुलं प्रहर्षं लेभे वानरान् अब्रवीच्च
 </details>
 </details>
 
@@ -592,6 +758,16 @@ Sampaati that were burnt down by sunrays have resurfaced again. [4-63-10b, 11a]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “he obtained peerless joy (_praharṣam atulaṃ lebhe_) and spoke this to the monkeys: “By the grace (_prasādāt_) of the royal sage Niśākara of boundless splendor (_amitojasaḥ_),
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह निशाकरस्येति । निशाकरस्य प्रसादात् दग्धौ पक्षौ  
+पुनरुपस्थितौ यौवने वर्तमानस्य मम यः पराक्रम आसीत् तं बलं पौरुषं च  
+अवगच्छामि प्राप्नोमि । अर्धचतुष्टयमेकान्वयि ॥ ४।६३।१०,११ ॥
+
+सर्वथेति । अयं मम पक्षलाभः वो युष्माकं सिद्धिप्रत्ययकारकः  
+सिद्धिविषयकविश्वाससंपादकः अतः सर्वथा यत्नः क्रियतां सीतामधिगमिष्यथ
 </details>
 </details>
 
@@ -656,6 +832,20 @@ experiencing them alone... [4-63-11b, 12a]
 
 “The two wings scorched by the sun&#x27;s rays (_ādityaraśminirdagdhau pakṣau_) have appeared again (_punar upasthitau_); whatever valor was mine when abiding in youth (_yauvane vartamānasya_),
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+बलं पौराणमेव च इति पाठः । पुराणमेव पौराणम् । स्वार्थेऽण् । पुराणेषु दिव्यानां
+
+अद्य त्वेतस्येति । पूर्वं निशाकरमुनिप्रयाणानन्तरम् अष्टौ वर्षसहस्राणि मम व्यतीतानीत्युक्तत्वात् इदानीं साग्रं वर्षशतमित्येतदृष्टवर्षसहस्रोपलक्षणम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अरुणच्छदैः अरुणबहिष्पत्रैः । अरुणप्रभैरिति पाठः ॥ ४।६३।९,१० ॥
+
+बलं पौराणमेव च इति पाठः । पुराणमेव पौराणम् । स्वार्थे ऽण् । पुराणेषु दिव्यानां यादृशं बलं श्रूयते तादृसमिति वा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -711,6 +901,12 @@ event of my regaining wings shall be the causer of credibility in you all... [4-
 
 “that very [valor] I experience today (_tam evādyāvagacchāmi_), and strength and manly vigor (_balaṃ pauruṣam eva ca_)! By every means let effort be made (_sarvathā kriyatāṃ yatnaḥ_)—you shall find Sītā (_sītām adhigamiṣyatha_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने त्रिषष्टितमः सर्गः ॥ ६३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -763,6 +959,12 @@ mountaintop to ascertain the plight of a sky-going bird when anew on the wing. [
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “This gaining of wings of mine (_pakṣalābho mamāyam_) is for you a producer of confidence in success (_siddhipratyayakārakaḥ_)!” Having spoken thus to all those monkeys, Sampāti, the best of birds (_patagottamaḥ_),
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । संपातिरिति हरीन् वानरानुक्त्वा खगमः पक्षिणो गतिं पूर्ववद्गमनं  
+जिज्ञासुः सन् गिरेः शृङ्गात् उत्पपात उडुड्ये
 </details>
 </details>
 
@@ -818,6 +1020,12 @@ while their valour inspiriting them they have became proactive towards their tas
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 flew up from the peak of the mountain (_utpapāta gireḥ śṛṅgāt_), the sky-goer desirous of testing his flight (_jijñāsuḥ khagamo gatim_). Having heard that speech of his, with minds gladdened in return (_pratisaṃhṛṣṭamānasāḥ_), the tigers among monkeys (_hariśārdūlāḥ_) became intent upon the rise of valorous success (_vikramābhyudayonmukhāḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तस्य संपातेः तद्वचनं श्रुत्वा प्रतिसंहृष्टमानसाः हरिशार्दूलाः  
+विक्रमाभ्युदयोन्मुखाः विक्रमकारणीभूताभ्युदयविशिष्टाः बभूवुः
 </details>
 </details>
 
@@ -891,5 +1099,23 @@ on to the southern direction, as they are the pioneers in searching Seetha, the 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the foremost of leapers (_plavagavarāḥ_), equal to the wind in valor (_pavanasamānavikramāḥ_), having recovered their manly vigor (_pratilabdhapauruṣāḥ_), proceeded toward the direction facing Abhijit (_abhijidabhimukhāṃ diśam_), intent upon searching thoroughly for the daughter of Janaka (_janakasutāparimārgaṇonmukhāḥ_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अभिजिदभिमुखाः अभिजिन्मुहूर्तप्रतीक्षकाः । "सूर्याच्चतुर्थकं लग्नमभिजित्परिकीर्तितम् । सर्वदोषहरं चैव प्रशस्तं शुभकर्मसु ।" इति ज्योतिश्शास्त्रे
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां त्रिषष्टितमः सर्गः ॥ ६३ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । प्रतिलब्धपौरुषाः सीतावृत्तान्तश्रवणेन प्राप्तस्वस्वबलाः  
+पवनसमानविक्रमा वायुवेगाः अत एव जनकसुतापरिमार्गणोन्मुखाः प्लवङ्गवराः  
+अभिजित् रामकर्तृकसर्वराक्षसविजयः अभिमुखः संमुखं प्रचलितो यां तां  
+दक्षिणां दिशं ययुः
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ किष्किन्धाकाण्डे  
+त्रिषष्टितमः सर्गः
 </details>
 </details>

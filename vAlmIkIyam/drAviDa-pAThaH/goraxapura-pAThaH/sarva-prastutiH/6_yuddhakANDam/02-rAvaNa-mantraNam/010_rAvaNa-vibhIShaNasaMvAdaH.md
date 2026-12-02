@@ -60,6 +60,42 @@ Entering his brother's palace like the sun piercing a vast cloud, Vibhīṣaṇa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Soon as the light of morning broke, 
+Vibhíshan from his slumber woke,
+
+And, duty guiding every thought, 
+The palace of his brother sought.
+
+Vast as a towering hill that shows 
+His peaks afar, that palace rose.
+
+Here stood within the monarch's gate 
+Sage nobles skilful in debate.
+
+There strayed in glittering raiment through 
+The courts his royal retinue,
+
+Where in wild measure rose and fell 
+The music of the drum and shell,
+
+And talk grew loud, and many a dame 
+Of fairest feature went and came
+
+Through doors a marvel to behold, 
+With pearl inlaid on burning gold:
+
+Therein Gandharvas or the fleet 
+Lords of the storm might joy to meet.
+
+He passed within the wondrous pile, 
+Chief glory of the giants' isle:
+
+Thus, ere his fiery course be done, 
+An autumn cloud admits the sun.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] ततः प्रत्युषसि प्राप्ते प्राप्तधर्मार्थनिश्चयः ।  
@@ -213,6 +249,24 @@ brother, Ravana, like the sun with rays outstretched with splendour entering a b
 
 **7:** Radiant with far-spreading beams of splendor (_tejovistṛta-raśmivān_), that hero of mighty effulgence entered his elder brother&#x27;s palace even as the sun enters a vast cloud (_mahābhram ivādityaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शैलाग्राणां शैलशृङ्गाणां च यः समूहस्तत्संकाशम् । बहुप्रासादवत्त्वादेवं वादः ।
+
+ऽअनुष्ठितम्ऽ इति पाठेऽप्यधिष्ठितमित्येवार्थः । आप्तैर्हितैः । पर्याप्तैः कार्यनिर्वहणसमर्थैः ।
+
+व्याकुलीकृतमारुतं मिश्रीकरणेन वात्यारूपमापादितो बाह्यमारुतो यत्र तम् । तूर्याणां संबाधो नैबिड्यं तेन नादितम् ।
+
+प्रजल्पितमहापथम् । आदिकर्मणि क्तः । प्रातःकालत्वात्प्रारब्धजल्पमहामार्गम् । निर्यूहो द्वारम् । ऽनिर्यूहः शिखरे द्वारेऽ इति विश्वः ।
+
+तेजोभिर्विस्तृता रश्मयो येषां सन्ति । तादृशमणिमानित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ हितपरो विभीषणः सत्त्वोत्तरकाले रावणस्योपदेष्टुं तद्गृहं गत इत्याह -तत इत्यादि ॥ प्रविवेश महाद्युतिरित्यन्तमेकं वाक्यं । ततः प्रत्युषसीत्यनेन लङ्कादाहानन्तरमेकमहो गतमित्यवगम्यते । प्राप्तधर्मार्थनिश्चयः सीताप्रदानमेषास्माकं धर्मोर्थश्चेति कृतनिश्चयः । भीमकर्मा । परमार्थतो रावणस्य हितत्वेप्यनभिमतार्थविज्ञापनरूपसाहसकरणात् भीमकर्मेत्युक्तिः । राक्षसाधिपतेः अग्रजस्य । आलयं निवासभूतं । वेश्म प्रविवेशेति संबन्धः । शैलाग्रचयसंकाशं गिरिशिखरचयसदृशं । अनेकशृङ्गयुक्तत्वादितिभावः । शैलशृङ्गमिवोन्नतमित्यौन्नत्ये दृष्टान्तः । सुविभक्तमहाकक्ष्यं सुष्टु विभक्तमहाप्रकोष्ठं । कक्ष्या प्रकोष्ठे हर्म्यादेः काञ्च्यां मध्येभबन्धने इत्यमरः । महाजनै विद्वद्भिः परिगृह्यत इति महाजनपरिग्रहं । तदधिष्ठितमित्यर्थः । महामात्रैः प्रधानैः । महामात्राः प्रधानाः स्युः इत्यमरः । आप्तपर्याप्तैः कार्यकरणदक्षैरिति महामात्र विशेषणं । व्याकुलीकृतमारुतं चक्रवातीकृतवायुं । शङ्खघोषमहाघोषं शङ्खघोषेण महान् घोषो यस्य तथोक्तं । तूर्यनादानुनादितं तूर्यनादेन सञ्जातप्रतिध्वनिं । प्रजल्पितमहापथं सञ्जातमहाक लकलमहामार्ग । तप्तकाश्चननिर्यूहं द्रुतकनकमयमत्तवारणं । निर्यूहो मत्तवारणः इत्यमरः । भूषणोत्तमैः तोरणवितानप्रभृतिभिर्भूषितं । गन्धर्वाणामिवावासं । तौर्यत्रिकमुखरितत्वादितिभावः । मरुतां देवानां । आलयमिव । निरवधिकैश्वर्यसंपन्नत्वादितिभावः। रत्नसंचयैः संबाधं संपूर्णम् । अतएव भोगिनां सर्पाणां भवनमिव स्थितं । तेजोविस्तृतरश्मिवान् तेजः शरीरकान्तिस्तदेव विस्तृतरश्मिरस्यास्तीति तथा । महाद्युतिः महाप्रभः । अभ्रमिवेत्युपमया तद्भवनं विभी षणस्य तेजोपहारकमितिव्यज्यते । एवं गृहोत्कर्षवर्णनं रावणस्यानीत्या सर्वमेकपदे नष्टमिति ज्ञापनाय ॥ १ – ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -222,6 +276,15 @@ brother, Ravana, like the sun with rays outstretched with splendour entering a b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He heard auspicious voices raise 
+With loud accord the note of praise,
+
+And sages, deep in Scripture, sing 
+Each glorious triumph of the king.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -267,6 +330,11 @@ brother.
 
 Endowed with immense fiery energy, he heard auspicious benedictions of a propitious day (_puṇyān puṇyāhaghoṣāṃś ca_) chanted by knower of the Vedas (_vedavidbhir udāhṛtān_) for his brother&#x27;s victory (_bhrātur vijayasaṃśritān_);
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुण्यान् पुण्यकरान् । पुण्याहघोषान् पुण्याहमन्त्रघोषान् । विजयसंश्रितान् विजयफलकानित्यर्थः । उदाहृतान् उच्चारितान् ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -276,6 +344,15 @@ Endowed with immense fiery energy, he heard auspicious benedictions of a propiti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He saw the priests in order stand, 
+Curd, oil, in every sacred hand;
+
+And by them flowers were laid and grain, 
+Due offerings to the holy train.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -321,6 +398,18 @@ and unbroken rice.
 
 and that mighty warrior beheld brāhmaṇas versed in sacred mantras and the Vedas (_mantravedavido viprān_), honored with vessels of curds, clarified butter, flowers, and unbroken rice grains (_sumano-&#x27;kṣataiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुमनोक्षतैः पुष्पाक्षतैः पूजितान् । दधिपात्रैः सर्पिर्भिश्च । युक्तहस्तानिति शेषः । मन्त्रान्वेदं ब्राह्मणं विदन्ति तान् ।
+
+प्रत्युषसि प्रातःकाले प्राप्ते, प्राप्तो धर्मार्थयोर्निश्चयो येन स विभीषणो राक्षसाधिपते रावणस्य वेश्म वासभूतं वक्ष्यमाणविशेषणमग्रजस्यालयं प्रविवेशेति सप्तमश्लोकस्थेनान्वयः । भीमकर्मा रावणसमीपे सीता देयेति दुष्करवचनवक्ता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दधिपात्रै ः दधियुक्तपात्रैः । मत्रवेदविदः मन्त्रब्राह्मणविदः । मन्त्राः कर्मसु विनियुक्ता इषेत्वेत्यादयः । कर्मचोदना ब्राह्मणानि ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -330,6 +419,12 @@ and that mighty warrior beheld brāhmaṇas versed in sacred mantras and the Ved
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Vibhíshan to the monarch bowed, 
+Raised on a throne above the crowd:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -378,6 +473,11 @@ occupied the throne.
 
 Honored by the rākṣasas (_pūjyamāno rakṣobhiḥ_), that mighty-armed prince bowed in reverence (_vavande_) to Kubera&#x27;s younger brother [Rāvaṇa] (_dhanadānujam_), who sat upon his throne blazing with his own splendor.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूज्यमानः श्लाध्यमानः ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -387,6 +487,15 @@ Honored by the rākṣasas (_pūjyamāno rakṣobhiḥ_), that mighty-armed prin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, skilled in arts of soft address, 
+He raised his voice the king to bless,
+
+And sate him on a seat where he 
+Full in his brother's sight should be.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -424,6 +533,16 @@ a seat adorned with gold, as endowed to him by a glance of the king.
 
 Skilled in courtly etiquette (_ācārakovidaḥ_), he offered the customary salutation (_samudācāraṃ prayujya_) and betook himself to a gold-decked seat indicated by the King&#x27;s glance (_rājadrṣṭi-sampannam āsanam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राजदृष्टिसंपन्नं पुरःप्रदेशवर्तिराजदृष्ट्या बोधितपरिग्रहं चासनं जगाम प्राप । तत्रोपविवेशेति यावत् । समुदाचारं विजयी भवेत्यादिविजयप्रयोगादिविनयप्रकाशकमाचारं प्रयुज्य कृत्वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दृष्टिसंपन्नं दृष्ट्या निवेदितमित्यर्थः । समुदाचारं जयशब्दप्रयोगादिसमुदाचारं । जगाम आरुरोह ॥ ११ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -443,6 +562,15 @@ Conciliating his elder brother, Vibhīṣaṇa recounts the portents haunting La
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The chieftain there, while none could hear, 
+Spoke his true speech for Rávan's ear,
+
+And to his words of wisdom lent 
+The force of weightiest argument:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -506,6 +634,22 @@ spoke in consonance with place, time and purpose.
 
 **13:** —conciliating his elder brother with gentle words (_sāntvena_), observing due order of address (_upasthitakramaḥ_), discerning the higher and lower in the world (_dṛṣṭaloka-parāvaraḥ_), [he spoke words] consonant with place, time, and purpose (_deśakālārtha-saṃvādi_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विजने मन्त्रिव्यतिरिक्तजनरहिते । हेतुनिश्चितं युक्तिभिर्निश्चितार्थम् ।
+
+सान्त्वेन भ्रातरं प्रसाद्य, उपस्थितक्रमोऽनुष्ठितवन्दनादिक्रियाक्रमः, दृष्टं लोकपरावरं भावप्राधान्याच्छ्रेष्ठ्याश्रेष्ठ्यं येन सः । देशकालार्थसंवादीति देशकालोचिततत्तदर्थानुसारीत्यर्थकं वचनविशेषणम् ।
+
+तदेव वचनमाह-यदेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विजने मन्त्रिव्यतिरिक्तजनरहिते। हेतुनिश्चितं हेतुभिर्युक्तिभिर्निश्चितम् ॥ १२ ॥
+
+प्रसाद्य स्तुतिवचनेन प्रसन्नं कृत्वा । सान्त्वेनोवाचेत्यन्वयः । उपस्थितक्रमः ज्ञातवचनक्रमः । देशकालार्थसंवादी देशकालप्रयोजनानुसारी । दृष्टलोकपरावरः लोके ये परावरे उत्कृष्टापकृष्टे ते दृष्टे ज्ञाते येन तथोक्तः । रामस्य धार्मिकत्वं रावणस्याधार्मिकत्वं च जानातीत्यर्थः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -515,6 +659,15 @@ spoke in consonance with place, time and purpose.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'O brother, hear! since Ráma's queen 
+A captive in thy house has been,
+
+Disastrous omens day by day 
+Have struck our souls with wild dismay.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -558,6 +711,11 @@ here."
 
 “Ever since Vaidehī arrived here (_yadāprabhṛti vaidehī samprāpteha_), O scorcher of foes, from that very day (_tadāprabhṛti_) inauspicious portents (_nimittāny aśubhāni_) have been seen among us.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रथमं रावणसंवादाय दुर्निमित्तानि दर्शयति – यदेति ॥ यदाप्रभृति यत्कालमारभ्य । क्रिया- विशेषणमिदं । एवं तदाप्रभृतीत्यपि । अशुभानि निमित्तानि अशुभसूचकनिमित्तानि ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -567,6 +725,18 @@ here."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No longer still and strong and clear 
+The flames of sacrifice appear,
+
+But, restless with the frequent spark, 
+Neath clouds of smoke grow faint and dark.
+
+Our ministering priests turn pale 
+To see their wonted offerings fail,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -615,6 +785,16 @@ enveloped in smoke and are coming forth, polluted with soot."
 
 “Though kindled with sacred mantras (_mantrasaṃdhukṣito &#x27;pi_), the sacrificial fire does not blaze up properly (_na samyag abhivardhate_), shooting forth sparks, its flames choked with smoke (_sadhūmārciḥ_), and rising in a murky cloud of soot (_sadhūmakaluṣodayaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तानि निमित्तान्याह-सस्फुलिङ्ग इति । अग्निमंथनादिनोत्पत्तिकाले सधूमकलुषोदयो धूमकलुषो य उदय-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सस्फुलिङ्गः अग्निकणसहितः । सधूमार्चिः धूमाकुलज्वालासहितः । सधूमकलुषोदयः धूमेन कलुषः उदयः आविर्भावो धूमकलुषोदयः तेन सहितः सधूमकलुषोदयः । शान्तः शान्तो ज्वलन्नित्यर्थः । मन्त्रसन्धुक्षितः मन्त्रवद्भिर्हविभिर्योजितः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -624,6 +804,12 @@ enveloped in smoke and are coming forth, polluted with soot."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And ants and serpents creep and crawl 
+Within the consecrated hall.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -672,6 +858,11 @@ in things to be offered as oblations."
 
 “In the kitchen hearths (_agniṣṭheṣu_), in the sacrificial fire-halls (_agniśālāsu_), and in the places of Vedic study (_brahmasthalīṣu ca_), serpents (_sarīsṛpāṇi_) are seen, and ants (_pipīlikāḥ_) swarm in the sacrificial oblations (_havyeṣu_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अग्नयस्ति ष्ठन्त्यत्रेत्यग्निष्ठाः महानसाः तेषु । अग्निशालासु अग्निहोत्रशालासु । ब्रह्मस्थलीषु वेदाध्ययनस्थानेषु । सरीसृपाणि सर्पाः । लिङ्गव्यत्यय आर्षः । हविष्येषु देवताभ्यो देयेषु आज्यपुरोडाशादिषु ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -681,6 +872,15 @@ in things to be offered as oblations."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Dried are the udders of our cows, 
+Our elephants have juiceless brows,
+
+Nor can the sweetest pasture stay 
+The charger's long unquiet neigh.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -727,6 +927,19 @@ neighing miserably and are not rejoiced in eating grass."
 
 “The milk of cows has curdled and dried up (_gavāṃ payāṃsi skannāni_), the noblest elephants are bereft of rut (_vimadā varakuñjarāḥ_), and horses neigh piteously (_dīnam aśvāḥ praheṣante_), taking no delight in fresh fodder (_navagrāsābhinandinaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तान्सर्वान्प्रहस्तादिदुर्मन्त्रिणो विभीषणं च ।  
+२३ ॥ अत्राष्टमसर्गसमाप्तिः कतकरीत्या ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे नवमः सर्गः ।
+
+स्कन्नानि शुष्काणि । ऽस्कन्दिर्गतिशोषगयोःऽ । नवग्रासाभिनन्दिनः । अनेन कृतभोजना अपि बुभुक्षिता इति सूच्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्कन्नानि शुष्काणि स्कन्दिर्गतिशोषणयोः इति धातोर्निष्ठा । रदाभ्यां निष्ठातो नः पूर्वस्य च दः इति नत्वं । वीरकुञ्जराः मत्तगजाः । प्रहेषन्ते द्वेषारवं कुर्वन्ति । हेषा अश्वशब्दः ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -736,6 +949,12 @@ neighing miserably and are not rejoiced in eating grass."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Big tears from mules and camels flow 
+Whose staring coats their trouble show,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -778,6 +997,16 @@ treated asper medical procedures are not getting cured."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Asses, camels, and mules (_kharoṣṭrāśvatarāḥ_), O King, have their hair bristling or shedding (_bhinnaromāḥ_) and shed tears (_sravanti ca_); nor do they return to their natural state (_na svabhāve &#x27;vatiṣṭhante_) even when treated with veterinary remedies (_vidhānair api cintitāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भिन्नरोमा ऊर्ध्वरोमाणः । अदन्तत्वमार्षम् । स्रवन्ति च । अश्रूणीति शेषः । विधानैश्चिकित्साकर्मभिश्चिन्तिताः पर्यालोच्यमाना अपि स्वभावे प्रकृतौ नावतिष्ठन्ते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अश्वतराः महाखराः । भिन्नरोमाः स्वस्थानात् भिन्नरोमाण ः गलितरोमाणः ऊर्ध्वरोमाणो वा । अकारान्तत्वमार्षं । स्रवन्ति अश्रूणि मुञ्चन्ति । विधानैः चिकित्साभिः । चिन्तिताः अनुसंहिताः । चिकित्सिता अपीत्यर्थः । स्वभावे प्रकृतौ । नावतिष्ठन्ते प्रकृतिस्था न भवन्तीत्यर्थः ॥ १८ ॥
 </details>
 </details>
 
@@ -842,6 +1071,11 @@ together on house-tops."
 
 “Flocks of harsh-voiced crows (_vāyasāḥ saṃghaśaḥ krūrāḥ_) caw on every side, and are seen gathered in droves upon the tops of the palaces (_vimānāgreṣu_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संघशो व्याहरन्ति संघशः समवेता इति च संबन्धः ॥ १९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -851,6 +1085,21 @@ together on house-tops."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Nor can the leech's art restore 
+Their health and vigour as before.
+
+Rapacious birds are fierce and bold: 
+Not single hunters as of old,
+
+In banded troops they chase the prey, 
+Or gathering on our temples stay.
+
+Through twilight hours with shriek and howl 
+Around the city jackals prowl,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -891,6 +1140,17 @@ at the approach of both dawn and the dusk."
 
 “Vultures clustered in masses (_gṛdhrāś ca piṇḍitāḥ_) wheel low over the city (_purīm upari parilīyante_), and jackals (_śivāḥ_) approaching at both twilights (_saṃdhye dve_) howl inauspiciously (_vyāharanty aśivam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अग्निष्टेषु महानसादिखु । अग्निशालास्वग्निहोत्रगृहेषु । ब्रह्मस्थलीषु वेदाध्ययनस्थानेषु । सरीसृपाणि सर्पाः । लिङ्गव्यत्यय आर्षः ।  
+पुरीमुपरि पुर्या उपरि । द्वे संध्ये द्वयोः संध्ययोः । उपपन्नाः समीपं प्राप्ताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुरीमुपरि उपर्युपरिगृहेष्वित्यर्थः । पिण्डिताः मण्डलीभूताः सन्तः । परिलीयन्ते श्लिष्यन्ति । सन्ध्ये द्वे, अत्यन्तसंयोगे द्वितीया । शिवाः जम्बुकाः । उपपन्नाः नगरसमीपं प्राप्ताः ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -900,6 +1160,12 @@ at the approach of both dawn and the dusk."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And wolves and foul hyaenas wait 
+Athirst for blood at every gate.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -943,6 +1209,16 @@ thundering noise."
 
 “At the city gates, the loud howls of packs of flesh-eating beasts (_kravyādānāṃ mṛgāṇāṃ ca_) are heard, accompanied by thunderous reverberations (_savisfūrjita-niḥsvanāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्रव्यादा मृगा वृकादयः । चस्त्वर्थे । सविस्फूर्जितनिःस्वना विस्फूर्जितसदृशनिःस्वनाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्रव्यादानां मांसभक्षकाणां । मृगाणां श्वादीनामित्यर्थः । सविस्फूर्जथुनिःस्वनाः विस्फूर्जथुः अशनिघोषः तद्रूपस्वनसहिताः ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -952,6 +1228,12 @@ thundering noise."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+One sole atonement still may cure 
+These evils, and our weal assure.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -998,6 +1280,16 @@ this atonement is appropriate that Seetha be given away to Rama and I like it."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “When ruinous calamity thus confronts us (_tad evaṃ prastute kārye_), this alone is the fitting expiation (_prāyaścittam idaṃ kṣamam_) that I approve, O hero: let Vaidehī be restored to Rāghava!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रावणस्यातिक्रूरत्वाद्वस्तुतो हि तस्यापि तेनानिष्टवद्ग्रहणसंभवात्कोपं क्षमापयति—इदं चेति । मोहः कार्यतत्त्वापरिज्ञानम् । लोभाज्जीवनलोभात् । दोषं मयि दुष्टत्वबुद्धिम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमुपस्थितदुर्निमित्तजातस्य प्रायश्चित्तं सीताप्रदानमेवेत्याह – तदेवमिति ॥ तत् दुर्निमित्तदर्शनात् । तत्सूच्ये कार्ये पराजये । एवं लङ्कादहनादिरूपेण प्रस्तुते प्रसक्ते सति । क्षमं अशुभनिवारणसमर्थं । इदं प्रायश्चित्तम् । इदंशब्दार्थमाह – वैदेहीति ॥ २२ ॥
 </details>
 </details>
 
@@ -1054,6 +1346,11 @@ also, you ought not to find fault with me."
 
 “And even if I have spoken this out of delusion or out of attachment (_mohāl lobhād vā_), even then, O great King, you ought not to impute any fault to me (_na doṣaṃ kartum arhasi_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमनभिमतभाषणेन राजा कुप्यतीति समाधत्ते – इदमिति ॥ मोहात् कार्यतत्त्वापरिज्ञानात् । लोभात् जीवनलोभाद्वापि । यदि व्याहृतं । तत्रापि तथापि । मियि दोषं अपराधं । कर्तुं नार्हसि ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1063,6 +1360,16 @@ also, you ought not to find fault with me."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Restore the Maithil dame, and win 
+An easy pardon for thy sin.' [^gr6_6_10_p2_n1] [^gr6_6_10_p2_n2]
+
+[^gr6_6_10_p2_n1]: The Agnisálá or room where the sacrificial fire was kept.
+
+[^gr6_6_10_p2_n2]: The exudation of a fragrant fluid from the male elephant's temples, especially at certain seasons, is frequently spoken of in Sanskrit poetry. It is said to deceive and attract the bees, and is regarded as a sign of health and masculine vigour.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1106,6 +1413,16 @@ the gynaeceum as well as all these people here."
 
 “For this ominous guilt (_ayaṃ hi doṣaḥ_) is seen to hang over all this people (_sarvasya janasyāsyopalakṣyate_)—over the rākṣasas and rākṣasīs, and over the city and the inner apartments alike.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अयं दोषः सीतापहारदोषः । तन्मूलदुर्निमित्तदोषश्चेत्यर्थः । सर्वस्य जनस्येत्यादि तृतीयार्थे षष्ठी । सर्वेण जनेन रक्षआदिरूपेणोपलक्ष्यते दृश्यते । यद्वा सर्वस्य राक्षसादिरूपस्यैतद्दुर्निमित्तफलमुपलक्ष्यत इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अयं दोषः पूर्वोक्तदुर्निमित्तसूचितोऽनर्थः । सर्वस्योपलक्ष्यते । संबन्धसामान्ये षष्ठी । सर्वेणापि लक्ष्यत इत्यर्थः ॥ २४ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1124,6 +1441,12 @@ Though Vibhīṣaṇa urges the counsel from which other ministers shrank, Rāva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Rákshas monarch heard, and moved 
+To sudden wrath his speech reproved:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1177,6 +1500,18 @@ things for the occasion."
 
 “All your ministers have shrunk back (_nivṛttāḥ sarvamantriṇaḥ_) from conveying this counsel (_prāpaṇe cāsya mantrasya_); yet what has been seen or heard must assuredly be spoken by me (_avaśyaṃ ca mayā vācyam_); weighing it duly according to justice (_sampradhārya yathānyāyam_), Your Majesty ought to act upon it.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु त्वदतिरिक्तः कोऽपीमं मन्त्रं न वदति, त्वमेव कथं ब्रवीषीत्यत आह—प्रापणे इति । अस्य मन्त्रस्य प्रापणे यद्यपि त्वद्भयात्सर्वे मन्त्रिणो निवृत्ताः, तथापि मया भ्रात्रा यद्दृष्टं श्रुतं वा तत्सर्वं हितमवश्यं वाच्यमेव । समानसुखभागित्वात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रहस्तादिपु विद्यमानेषु भवतैव किमुच्यते तत्राह – श्रावणे चेति । तेषां त्वच्चित्तमात्रानुसारित्वादितिभावः । श्रावणे त्वां प्रति विज्ञापने च । त्वं पुनः कथं वक्तुं प्रगल्भसे तत्राह – अवश्यमिति ॥ भ्रातृत्वादिति भावः ॥ २५ ॥
+
+संप्रधार्येत्यर्धम् ॥ यथान्यायं यथा- योग्यं । संप्रधार्य मनस्येव निश्चित्य । तत् संप्रधारितं कार्यम् ॥ २६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1186,6 +1521,21 @@ things for the occasion."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'No danger, brother, can I see: 
+The Maithil dame I will not free.
+
+Though all the Gods for Ráma fight, 
+He yields to my superior might.'
+
+Thus the tremendous king who broke 
+The ranks of heavenly warriors spoke,
+
+And, sternly purposed to resist, 
+His brother from the hall dismissed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1226,6 +1576,11 @@ demons in the midst of his half-brother's ministers.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thus in the midst of his own ministers did his brother Vibhīṣaṇa speak (_ūcivān_) this salutary counsel (_pathyam etat_) to his brother Rāvaṇa, chief of the rākṣasas.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वमन्त्रिणां स्वभ्रातृमन्त्रिणाम् ।
 </details>
 </details>
 
@@ -1315,6 +1670,28 @@ How Rama even along with Indra and the celestials can stand before me in battle?
 **27:** Hearing that speech—which was salutary, of weighty import (_mahārtham_), gentle, supported by reason (_hetusaṃhitam_), and suited to past, future, and present (_vyatītakālāyati-sampratikṣamam_)—Rāvaṇa, seized by the fever of wrath (_upasthitajvaraḥ_) and clinging to his infatuation (_prasaṅgavān_), spoke this reply:
 
 **28:** “I perceive no cause of fear from any quarter whatsoever (_bhayaṃ na paśyāmi kutaścid apy aham_); never shall Rāghava regain Maithilī! Even if accompanied by the gods along with Indra (_suraiḥ sahendraiḥ api_), how shall Lakṣmaṇa&#x27;s elder brother stand before me in battle (_mamāgrataḥ sthāsyati_)?”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्यतीतकाले, आयतावुत्तरकाले, संप्रति वर्तमानकाले च क्षमं हितम् । उपस्थितज्वरः प्राप्तक्रोधः । प्रसङ्गवान्सीताविषयकामप्रसङ्गवान् ।
+
+कुतश्चिद्दुर्निमित्तात्तत्सूच्यशत्रोश्चेत्यर्थः ।
+
+स्तत्सहितः । उत्पत्त्यनन्तरं प्रणयनकाले सस्फुलिङ्गः सधूमार्चिः ।  
+२१ ॥ प्रस्तुते कार्येऽवश्यकर्तव्यदुनिंमित्तशान्तिविधौ प्रायश्चित्तं दुर्निमित्तसूचितपापशोधनम् ।  
+इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे दशमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्येतदूचिवानित्यन्वयः । ऊचिवान् उक्तवान् । कसुश्च इति लिटः कस्वादेशः ॥ २७ ॥
+
+महार्थं प्रयोजनव्याप्तं । मृदु सान्त्वपूर्वं । हेतुसंहितं युक्तियुक्तं । व्यतीतकालायतिसंप्रतिक्षमं व्यतीतकालः भूतकालः । आयतिः भविष्यत्कालः । संप्रति वर्तमानकालः । तत्र क्षमं । अकीर्तिनाशकत्वेन सीतापहरणप्रायश्चित्तत्वेनवाप्यतीत कालक्षमं । सुखवर्धकत्वेन वर्तमानकालक्षमं । धर्मावहत्वेनायतिक्षमं । उपस्थितज्वरः प्राप्तक्रोध इत्यर्थः । प्रसङ्गवान् परिगृहीतार्थेभिनिवेशवान् ॥ २८ ॥
+
+भयं भयजनकं पुरुषं । रामो युद्धेन सीतां प्राप्स्यतीति पूर्वं विभीषणोक्तस्य परिहारमाह – सुरैरिति । कथं तिष्ठति स्थास्यति । स्थातुमेव न शक्तः कुतो योत्स्यति कुतस्तरां सीतां प्राप्स्यतीति भावः ॥ २९ ॥
+
+राघवं तृणीकृत्य कथमेवमाहेत्याशङ्कय तन्निदानं दर्शयति – इतीति ॥ नाशनः हिंसकः । चण्डविक्रमः उग्रविक्रमः । आप्तवादिनं युक्तवादिनम् ॥ ३० ॥
 </details>
 </details>
 

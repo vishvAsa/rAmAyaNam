@@ -40,6 +40,12 @@ Hearing Brahmā's words, the Fire-god Vibhāvasu rises in person from the pyre h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then slept the tamer of his foes 
+And spent the night in calm repose.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तां रात्रिमुषितं रामं सुखोदितमरिन्दमम् ।  
@@ -71,6 +77,12 @@ Hearing that auspicious speech uttered by the Grandsire (_pitāmahasamīritam_),
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Vibhíshan came when morning broke, 
+And hailed the royal chief, and spoke:
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्नानानि चाङ्गरागाणि वस्त्राण्याभरणानि च ।  
@@ -95,6 +107,11 @@ _________________
 
 Scattering that funeral pyre (_vidhūyātha citāṃ tām_), the bearer of oblations swiftly stood forth in bodily form (_mūrtimān_), holding the daughter of Janaka, Vaidehī—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्नानानि स्नानसाधनसुगन्धतैलादीनि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -104,6 +121,15 @@ Scattering that funeral pyre (_vidhūyātha citāṃ tām_), the bearer of oblat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Here wait thee precious oil and scents, 
+And rich attire and ornaments.
+
+The brimming urns are newly filled, 
+And women in their duty skilled,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -135,6 +161,15 @@ Scattering that funeral pyre (_vidhūyātha citāṃ tām_), the bearer of oblat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With lotus-eyes, thy call attend, 
+Assistance at thy bath to lend.'
+
+'Let others,' Ráma cried,'desire 
+These precious scents, this rich attire,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -184,6 +219,15 @@ headed by Sugreeva for the bath."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I heed not such delights as these, 
+For faithful Bharat, ill at ease,
+
+Watching for me is keeping now 
+Far far away his rigorous vow.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -236,6 +280,12 @@ Then Pāvaka, the witness of the world (_sākṣī lokasya_), spoke to Rāma: �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+By Bharat's side I long to stand, 
+I long to see my fatherland.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -300,6 +350,12 @@ Testifying that captive Sītā kept her soul fixed on Rāma alone despite Rāva�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Far is Ayodhvá: long, alas, 
+The dreary road and hard to pass.'
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतत् पश्य यथा क्षिप्रं प्रतिगच्छाम तां पुरीम् ।  
@@ -342,6 +398,11 @@ travel over this path to reach Ayodhya City, so soon."
 
 Separated from you in a lonely place (_nirjane_), wretched and helpless (_dīnā vivaśā_), this chaste lady was carried off by the Rākṣasa Rāvaṇa, puffed up with his valor (_vīryotsiktena_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतिगच्छामेति लोट् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -351,6 +412,12 @@ Separated from you in a lonely place (_nirjane_), wretched and helpless (_dīnā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'One day,' Vibhíshan cried, 'one day 
+Shall bear thee o'er that length of way.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -399,6 +466,18 @@ Imprisoned and closely guarded in the inner apartments, her mind fixed on you an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Is not the wondrous chariot mine, 
+Named Pushpak, wrought by hands divine.
+
+The prize which Rávan seized of old 
+Victorious o'er the God of Gold
+
+This chariot, kept with utmost care, 
+Will waft thee through the fields of air,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -451,6 +530,11 @@ sake."
 
 **10:** Accept Maithilī (_pratigṛhṇīṣva maithilīm_), who is of pure heart (_viśuddhabhāvām_) and sinless; she should not be spoken to harshly in any way—I solemnly enjoin you (_aham ājñāpayāmi te_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वदर्थं पालितं चेदं तिष्ठति । हतेऽपि रावणे इति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -460,6 +544,12 @@ sake."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And thou shalt light unwearied down 
+In fair Ayodhyá's royal town.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -499,6 +589,11 @@ you can reach Ayodhya without any trouble."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the righteous-souled Rāma, foremost of eloquent speakers, delighted at heart (_prītamanāḥ_) upon hearing this, reflected for a moment, his eyes brimming with tears of joy (_harṣavyākulalocanaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदिदमिति । लङ्कायां वर्तमानस्यापि पुष्पकस्यात्युन्नततया शिविरस्थैरपि दृश्यमानत्वादिदमिति प्रत्यक्षवन्निर्देशः । इह लङ्कायाम् ।
 </details>
 </details>
 
@@ -576,6 +671,11 @@ with Lakshmana, your brother and Seetha your consort, shall then depart."
 
 **13:** “Assuredly Sītā required purification (_pāvanam arhati_) before the worlds; for this auspicious lady dwelt for a long time (_dīrghakāloṣitā_) in the inner apartments of Rāvaṇa.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वस तावदिहेति । एकदिवसमिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -622,6 +722,11 @@ friends, my hospitality which has been fixed and arranged by me, full of affecti
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 For had I not purified Jānakī (_jānakīm aviśodhya hi_), the world would say of me: ‘Foolish indeed and governed by lust (_bāliśo bata kāmātmā_) is Rāma, the son of Daśaratha!’
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विहितां शास्त्रविहिताम् मयोद्यतां मयोपकॢप्ताम् । मे मत्तः ।
 </details>
 </details>
 
@@ -671,6 +776,11 @@ am not in any way commanding you to do so."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 I too know (_aham apy avagacchāmi_) Maithilī, the daughter of Janaka, Sītā, to be single-hearted (_ananyahṛdayām_) and ever guarding my own heart&#x27;s wish (_maccittaparirakṣiṇīm_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व खल्वाज्ञापयामि ते । अत्र हेतुः—प्रेष्योऽहमिति ।
 </details>
 </details>
 
@@ -796,6 +906,11 @@ your efforts put forth with your whole soul and more so by your friendship.
 
 Yet in order to instill conviction in the three worlds (_pratyayārthaṃ tu lokānāṃ trayāṇām_), I, whose sole refuge is truth (_satyasaṃśrayaḥ_), looked on passively as Vaidehī entered the fire.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+साचिव्यं मन्त्रसाहाय्यम् । सर्वात्मना च चेष्टाभिरिति । कायवाङ्मनोभिः कृतयुद्धचेष्टाभिः । परेणोत्तमेन । ऽसौहार्देनोत्तमेन चऽ इत्येव क्वचित्पाठः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -857,6 +972,15 @@ hastening to see that Bharata, my brother."
 
 **19:** This chaste lady could never succumb to weakness (_neyam arhati vaiklavyam_) in Rāvaṇa&#x27;s inner apartments; for Sītā is inseparable from me (_ananyā hi mayā sītā_), just like sunlight from the sun (_bhāskarasya prabhā yathā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथाप्येतदत्र स्थित्वा त्वत्सत्कारस्वीकारं न कुर्यामिति न विशिष्यकार्यमेव । परं त्वस्वीकारे हेतुमाह-तं
+
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे विंशत्यधिकशततमः सर्गः ।  
+१२० ॥ तां रात्रिआमिति । यत्र दिने ब्रह्मादयो जग्मुस्तत्संबन्धिन्यां रात्रावित्यर्थः । सुखोदितं सुखप्रबुद्धम् । जयं पृष्ट्वा जयशब्दं प्रयुज्य ।  
+२ ॥ अलंकारविदोऽलंकरणक्रियासमर्थाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -866,6 +990,12 @@ hastening to see that Bharata, my brother."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But yet if aught that I have done 
+Has pleased thee well, O Raghu's son;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -923,6 +1053,21 @@ Purified before the three worlds (_viśuddhā triṣu lokeṣu_), Maithilī, the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+If still thou carest for thy friend, 
+Some little time in Lanká spend;
+
+There after toil of battle rest 
+Within my halls an honoured guest.'
+
+Again the son of Raghu spake: 
+'Thy life was perilled for my sake.
+
+Thy counsel gave me priceless aid: 
+All honours have been richly paid.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1075,6 +1220,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Scarce can my love refuse, O best 
+Of giant kind, thy last request.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पाण्डुराभिः पताकाभिर्ध्वजैश्च समलङ्कृतम् ।  
@@ -1121,6 +1272,15 @@ kinds. They will assist you in bathing O Rama!"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+But still I yearn once more to see 
+My home and all most dear to me;
+
+Nor can I brook one hour's delay: 
+Forgive me, speed me on my way.'
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रकीर्णं किङ्किणीजालैर्मुक्तामणिगवाक्षकम् ।  
@@ -1145,6 +1305,12 @@ kinds. They will assist you in bathing O Rama!"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He ceased: the magic car was brought, 
+Of yore by Vis'vakarmá wrought.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1239,6 +1405,12 @@ coverings.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In sunlike sheen it flashed and blazed; 
+And Raghu's sons in wonder gazed.
+</details>
 
 <details><summary>मूलम्</summary>
 

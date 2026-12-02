@@ -42,6 +42,12 @@ As Kumbhakarṇa steps over the wall roaring louder than thunderclaps and scatte
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+In pomp and pride of warlike state 
+The giant passed the city gate.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] स लङ्घयित्वा प्राकारं गिरिकूटोपमो महान् ।  
@@ -84,6 +90,11 @@ having crossed the rampart, sallied forth from the city.
 
 Stepping over the rampart (_laṅghayitvā prākāraṃ_), the huge Kumbhakarṇa of mighty strength, resembling a mountain peak (_girikūṭopamaḥ_), sallied forth swiftly from the city.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ कुम्भकर्णयुद्धप्रवृत्तिः – स इत्यादि ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -93,6 +104,12 @@ Stepping over the rampart (_laṅghayitvā prākāraṃ_), the huge Kumbhakarṇ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He raised his voice: the hills, the shore 
+Of Lanka's sea returned the roar.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -133,6 +150,16 @@ quake and drowning the thunder-claps, as it were.
 
 And he uttered a mighty roar, making the ocean resound (_samudram abhinādayan_), as though vanquishing thunderclaps (_nirghātān_) and blowing away mountains (_vidhamann iva parvatān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निर्घातानशनिघोषान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विधमन् दुहुन् ॥ २-४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -142,6 +169,15 @@ And he uttered a mighty roar, making the ocean resound (_samudram abhinādayan_)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Vánars saw the chief draw nigh 
+Whom not the ruler of the sky,
+
+Nor Yama, monarch of the dead, 
+Might vanquish, and affrighted fled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -195,6 +231,21 @@ Beholding that dreadful-eyed giant advancing—invulnerable (_avadhyam_) even to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When royal Angad, Báli's son, 
+Saw the scared Vánars turn and run,
+
+Undaunted still he kept his ground, 
+And shouted as he gazed around:
+
+'O Nala, Níla, stay nor let 
+Your souls your generous worth forget,
+
+O Kumud and Gaváksha, why 
+Like base-born Vánars will ye fly?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -293,6 +344,16 @@ trembling with fear like common monkeys?"
 
 “Forgetting those famed exploits and noble lineages of your own (_vīryāṇy abhijanāni ca_), where are you fleeing, terrified with fear like common monkeys (_prākṛtā harayo yathā_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आत्मन आत्मसंबन्धीनि वीर्याणि पराक्रमान्
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभिजनानि प्रशस्तकुलानि ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -346,6 +407,11 @@ demon is not competent for a combat. He is merely a great toy of terror."
 
 Turn back nobly, gentle sirs (_sādhu saumyā nivartadhvam_)! Why do you hoard your lives? This rākṣasa is no match for battle (_nālaṃ yuddhāya vai rakṣaḥ_)—this is a mere huge scarecrow (_mahatīyaṃ vibhīṣikā_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विभीषिका भयजनकः कृत्रिमपुरुषवेषः ॥ ६-८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -363,6 +429,12 @@ Rallied by Aṅgada's words, the Vānaras return and hurl crags and flowering tr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Turn, turn, nor shame your order thus: 
+This giant is no match for us'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -400,6 +472,22 @@ back!"
 
 “By our valor we shall blow away (_vikramād vidhamiṣyāmaḥ_) this huge phantom of terror (_vibhīṣikām_) raised up by the rākṣasas; turn back, O leapers!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+थानि हनिष्यामीत्युक्त्वा निरपराधास्ते न हन्तव्याः, किं तु राम एव सर्वापराधमूलं हन्तव्य इत्याह-नापराध्यन्तीति । ते नापराध्यन्ति । स्वत इति शेषः । किं तु सा जातिर्वानरजातिरस्मद्विधानां पुरोद्यानानां विभूषणमलंकारः ।  
+४४ ॥ अतस्तैः सह पुररोधस्य मूलं राघव एव हन्तव्यः । तस्मिन्हते सर्वं हतं भवति । अतस्तमेव युधि वधिष्यामि ।  
+४५ ॥ रक्षसः । वाक्यं श्रुत्वेति शेषः । नादं चक्रुः । राक्षसा इति शेषः ।  
+४७ ॥ गर्दभारुणा गर्दभधूम्राः ।  
+४८ ॥ सज्जालकवलैः साङ्गारपिण्डैः ।  
+४९ ॥ नयनं वामम् ।  
+५१ ॥ अचिन्तयन्नगणयन् ।  
+५२ ॥ तद्वहनक्षमवाहनाभावात्पद्भ्यामिति ।  
+५६ ॥ विपुलपरिघवानिति । शूलवदिदमप्यस्यायुधम् । किंकरदण्डवान्किंकराः संहारपरिकराः कालदण्डा अस्य सन्ति तथा । युगान्ते प्रभुः कालाग्निरुद्र इव विनिःसृतः ।  
+५७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे पञ्चषष्टितमः सर्गः ।  
+६५ ॥ स इति ।  
+एतद्रक्षो युद्धायास्मानिर्नालं न समर्थम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -409,6 +497,12 @@ back!"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They heard his voice: the flight was stayed; 
+Again for war they stood arrayed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -525,6 +619,20 @@ with blossoms at their ends, stood unshaken.
 
 **10:** Though pelted by those mighty warriors with lofty mountain crags (_prāṃśubhir giriśṛṅgaiś ca_), boulders, and trees crowned with blossoms, he did not waver (_na kampate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निवर्त्य निवृत्ता भूत्वा ।
+
+प्रांशुभिरुच्चैः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परमक्रुद्धा इति कुञ्जरविशेषणम् ॥ ९ ॥
+
+प्रांशुभिः उन्नतैः । महाबलः कुम्भकर्णः ॥ १०- ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -534,6 +642,18 @@ with blossoms at their ends, stood unshaken.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And hurled upon the foe a shower 
+Of mountain peaks and trees in flower.
+
+Still on his limbs their missiles rained: 
+Unmoved, their blows he still sustained,
+
+And seemed unconscious of the stroke 
+When rocks against his body broke.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -587,6 +707,12 @@ Falling upon his limbs, many boulders were shattered to pieces (_bhidyante bahav
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Fierce as the flame when woods are dry 
+He charged with fury in his eye.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सोऽपि सैन्यानि सङ्क्रुद्धौ वानराणां महौजसाम् ।  
@@ -627,6 +753,11 @@ greatly energetic, with his extreme exertion even as a rising fire would consume
 
 He too, thoroughly incensed and exerting himself to the utmost (_paramāyattaḥ_), churned (_mamantha_) the legions of the mighty Vānaras like an uprisen fire consuming forests (_vanāny agnir ivotthitaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ममन्थ । ददाहेत्यर्थः ॥ १२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -644,6 +775,15 @@ Bathed in blood like crimson-flowered trees, the Vānara warriors fall or flee i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Like trees consumed with fervent heat 
+They fell beneath the giant's feet.
+
+Some o'er the ground, dyed red with gore, 
+Fled wild with terror to the shore,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -683,6 +823,11 @@ were, fallen like trees with crimson flowers, when tossed up by the demon.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Drenched in blood (_lohitārdrāḥ_), many bulls among the Vānaras lay stretched upon the ground where they had been flung down (_nirastāḥ patitā bhūmau_), like trees with crimson blossoms (_tāmrapuṣpā iva drumāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निरस्ताः उत्क्षिप्ताः ॥ १३ ॥
 </details>
 </details>
 
@@ -736,6 +881,18 @@ ocean. Some inhabited the sky.
 
 Leaping and fleeing headlong, the Vānaras did not look back (_nāvalokayan_); some plunged into the ocean, while others took to the sky (_gaganam āsthitāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नावलोकयन्नग्रपृष्ठदेशं नालोकितवन्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लङ्घयन्त इत्यर्धम् ॥ नावलोकयन् नावालोकयन् । पृष्ठदेशमित्यर्थः ॥ १४ ॥
+
+केचित्ते वानरा इति योजना ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -745,6 +902,12 @@ Leaping and fleeing headlong, the Vānaras did not look back (_nāvalokayan_); s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, deeming that all hope was lost, 
+Ran to the bridge they erst had crossed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -788,6 +951,16 @@ away by the same route, by which they earlier crossed the ocean.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Slaughtered effortlessly (_līlayā_) by that rākṣasa, those heroes fled back along the very same path (_pathā tenaiva dudruvuḥ_) by which they had crossed the ocean [the Setu bridge]!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्थलानि प्रदुद्रुवुरित्यनुकर्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सागरमित्यर्धम् ॥ ते वानराः ॥ १६ ॥
 </details>
 </details>
 
@@ -845,6 +1018,11 @@ grounds, some bears ascended the trees. Some escaped to a hill.
 
 With faces drained of color from terror (_vivarṇavadanā bhayāt_), they [fled over] high grounds and low hollows; the bears (_ṛkṣāḥ_) climbed up into trees, and some sought refuge on the mountain.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्थलानि अतिधावनयोग्यान्देशान् उन्नतप्रदेशान्वा । आश्रिता इत्यन्वयः ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -855,6 +1033,15 @@ With faces drained of color from terror (_vivarṇavadanā bhayāt_), they [fled
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Some clomb the trees their lives to save, 
+Some sought the mountain and the cave;
+
+Some hid them in the bosky dell, 
+And there in deathlike slumber fell.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -901,6 +1088,11 @@ they were dead.
 
 Some plunged into the sea, some took shelter in caverns; some dropped down, others could not keep their footing at all; some fell flat upon the earth, and some lay motionless as though dead (_suptā mṛtā iva_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निषेदुः भूमौ पतिता इव तस्थुः ॥ १८-१९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -910,6 +1102,15 @@ Some plunged into the sea, some took shelter in caverns; some dropped down, othe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When Angad saw the chieftains fly 
+He called them with a mighty cry:
+
+'Once more, O Vánars, charge once more, 
+On to the battle as before.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -974,6 +1175,12 @@ Aṅgada warns the fleeing monkeys that no refuge exists on earth for deserters,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+In all her compass earth has not, 
+To hide you safe, one secret spot.
+</details>
+
 <details><summary>मूलम्</summary>
 
 भग्नानां वो न पश्यामि परिक्रम्य महीमिमाम् ।  
@@ -1016,6 +1223,16 @@ over the entire earth. Let all of you come back. Why do you safeguard your lives
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Even after traversing this whole earth (_parikramya mahīm imām_), I see no place of refuge (_sthānaṃ_) for you if you flee broken; turn back, all of you! Why do you hoard your lives?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+युद्धे भग्नानां वो युष्माकं सर्वं महीं परिक्रम्यापि गत्वापि स्थानं प्रतिष्ठां न पश्यामि । सुग्रीवाज्ञां विना गतानां वध एव सर्वथेति भावः । अतः सर्वे निवर्तध्वम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परिगम्य प्रदक्षिणीकृत्येत्यर्थः । स्थानं न पश्यामीत्यन्वयः ॥ २० ॥
 </details>
 </details>
 
@@ -1070,6 +1287,11 @@ leaving your weapos aside, will mock at you. It is indeed a death for those who 
 
 O warriors of unobstructed stride and valor (_asaṅgagatipauruṣāḥ_), your wives will laugh in scorn (_dārā hy upahasiṣyanti_) at you fleeing weaponless—and for those who live in comfort, that is verily death (_sa vai ghātaḥ sujīvatām_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+असङ्गगतिपौरुषाः अप्रतिबद्धपराक्रमा इति वानरसंबोधनं । निरायुधानां द्रवतां निरायुधेषु द्रवत्सु । यद्वा निरायुधानां द्रवतां दारास्तान् अपहसिष्यन्तीति । सः अपहास ः घातः मृतिः ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1080,6 +1302,12 @@ O warriors of unobstructed stride and valor (_asaṅgagatipauruṣāḥ_), your 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+What! leave your arms? each nobler dame 
+Will scorn her consort for the shame.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1103,6 +1331,18 @@ O warriors of unobstructed stride and valor (_asaṅgagatipauruṣāḥ_), your 
 
 You are all born in vast and noble lineages (_kuleṣu... vistīrṇeṣu mahatsu ca_); where are you fleeing, terrified with fear like common monkeys? Ignoble indeed are you (_anāryāḥ khalu_), in that you cast aside your valor and run away in fright!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यद्यस्माद्वीर्यं पराक्रमं त्यक्त्वा भीताः सन्तः प्रधावत, ततोऽनार्याः स्वामिद्रोहिणः खलु ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वे । वयमिति शेषः । विस्तीर्णेषु ज्ञातिपरम्परयां विततेषु । महत्सु प्रशस्तेषु ॥ २२ ॥
+
+अनार्या इत्यर्धं । यद्यस्मात् भीताः प्रधावत पलायथ । तस्मादनार्याः खलु ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1112,6 +1352,12 @@ You are all born in vast and noble lineages (_kuleṣu... vistīrṇeṣu mahats
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This blot upon your names efface, 
+And keep your valour from disgrace.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1152,6 +1398,16 @@ you are indeed unworthy of honour."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Where now have gone those proud (_sodagrāṇi_) and salutary boasts (_vikatthanāni_) of yours that were uttered by you in the assembly of the people (_janasaṃsadi_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वो युष्माकं जनसंसदि यानि विकत्थनानि सोद्ग्राणि स्वस्वोदग्रताप्रतिपादनसहितानि च स्वामिहितकराणि च कृतानि तानि सर्वाण्यद्यायुध्यतां क्व यातानि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सोदग्राणि उदग्रतायुक्तानि । महान्ति भूयांसीत्यर्थः ॥ २४ ॥
 </details>
 </details>
 
@@ -1204,6 +1460,13 @@ yourself in front of the people just before coming for the battle?
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Reproaches of cowardice (_bhīroḥ pravādāḥ_) are heard against him who lives on under a curse of shame (_dhikkṛtaḥ_); let the path trodden by noble men (_mārgaḥ satpuruṣair juṣṭaḥ_) be followed—cast off fear!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यस्तु धिक्कृतो जीवति तद्विषये भीरुप्रवादाः । भीरुत्वापवादाः । श्रूयन्ते । सत्पुरुषैः शूरैः । जुष्टः सेवितः ॥ २५ ॥
+
+सत्पुरुषजुष्टो मार्गः क इत्यपेक्षायामाह—शयामह इत्यादि । युद्धमरणं हि सत्पुरुषजुष्टो मार्ग इत्यर्थः । समरान्निवृत्य पलायितानामपि मरणस्यावश्यंभावित्वप्रदर्शनार्थमल्पजीविता इत्युक्तं । समरानिवर्तिनां वीराणां तु मरणजीवनयोरुभयोरपि श्रेयस्करत्वं प्रतिपादयति- दुष्प्रापमिति । निहत्वा निहत्य । जीवितमिति । वीरलोकस्य वीराणां लोको ब्रह्मलोकः तस्य वसु मूल्यभूतं जीवितं मोक्ष्यामः ॥ २६-२७ ॥
 </details>
 </details>
 
@@ -1323,6 +1586,16 @@ by bad warriors."
 
 or let us win renown by slaying the enemy in battle! Or, slain in battle, O Vānaras, we shall enjoy the riches of the heroes&#x27; heaven (_vīralokasya bhokṣyāmo vasu_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शत्रुमा-
+
+१६ ॥ निपेतुः । युद्धार्थमिति शेषः ।  
+१९ ॥ हेऽसङ्गतिपौरुषाः, निरायुधानां पाषाणवृक्षाद्यायुधरहितानां द्रवतां दारा उपहसिष्यन्ति । स खदारापहासो जीवतां युष्माकं घातो मृत्योरप्यधिकदुःखदो भविष्यति ।  
+२२ ॥ यः सत्पुरुषैर्धिक्कृतो जीवति तस्य जीवनं धिगित्येवं भीरूणां वीरैः क्रियमाणाः प्रवादा धिक्काररूपाः श्रूयन्ते मरणादप्यधिकदुःखदाः, अतो भयं त्यज्यताम् । सत्पुरुषैर्जुष्टो मार्गो युद्धं सेव्यताम् ।  
+२३ ॥ ‘हतो वा प्राप्स्यसि स्वर्गं जित्वा वा भोक्ष्यसे महीम्’ इत्याशयेनानाह—शयामहे इति श्लोकद्वयेन । यदि दैवगत्या निहताः शयामहे तदा कुयोधिभिर्दुष्प्रापं ब्रह्मलोकं प्राप्नुयामः । वाशब्दो व्यवस्थितविकल्पे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1370,6 +1643,11 @@ the other hand, we shall enjoy the heaven, attained by the warriors."
 
 Upon beholding Kākutstha [Rāma], Kumbhakarṇa will not depart alive (_na... jīvan gamiṣyati_), any more than a moth (_pataṅgaḥ_) approaching a blazing fire!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दीप्यमानं ज्वलनमिव राममासाद्य कुम्भकर्णः पतङ्गो यथेति यथेवशब्दयोर्निर्वाहः ॥ २८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1415,6 +1693,11 @@ moth meeting a blazing fire."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 If we, who are renowned among heroes (_uddiṣṭāḥ_) and many in number, save our lives by flight after being routed by a single foe (_ekena bahavo bhagnāḥ_), our fame will go to ruin!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उद्दिष्टाः व्यपदिष्टाः । बहवो वयमनेन कुम्भकर्णेन भग्नाः पलायनेन प्राणान् रक्षामहे यदि ततो यशो नाशं गमिष्यतीति योजना ॥ २९ ॥
 </details>
 </details>
 
@@ -1462,6 +1745,11 @@ alone and if we protect our lives by running away, our glory will undergo a dama
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 As that valiant Aṅgada, decked with golden armlets (_kanakāṅgadam_), spoke thus, the fleeing monkeys uttered in reply a speech despised by heroes (_śūravigarhitam_):
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शूरं पराक्रमवन्तं । कनकाङ्गदं उत्साहातिशयेन प्रकाशितस्वर्णाङ्गदम् ॥ ३० ॥
 </details>
 </details>
 
@@ -1518,6 +1806,11 @@ the warriors, to that valiant Angada, who was adorneed with golden armlets.
 
 “A dreadful slaughter (_kadanaṃ ghoraṃ_) has been wrought upon us by the rākṣasa Kumbhakarṇa! This is no time to stand firm—we are leaving, for life is dear to us (_dayitaṃ jīvitaṃ hi naḥ_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कदनं मर्दनं । दयितमिष्टम् ॥ ३१ – ३२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1527,6 +1820,21 @@ the warriors, to that valiant Angada, who was adorneed with golden armlets.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Stay, chieftains; wherefore will ye run, 
+A band of warriors scared by one?'
+
+Scarce would they hear: they would not stay, 
+And barely spoke in wild dismay:
+
+'Have we not fought, and fought in vain 
+Have we not seen our mightiest slain?
+
+The giant's matchless force we fear, 
+And fly because our lives are dear.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1614,6 +1922,11 @@ of monkey-troops, speaking words only thus far, scattered in all directions.
 
 Yet as those valiant monkeys (_balīmukhāḥ_) were fleeing, they were all turned back by Aṅgada through soothing words (_sāntvanaiḥ_) and logical persuasions [or: tokens of honor] (_anumānaiś ca_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनुमानैः सालगिरिभेद्नादिदृष्टान्तपुरस्कृतैर्युक्तिविशेषैः ॥ ३३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1667,6 +1980,11 @@ fleeing commanders of monkeys turned back.
 
 Brought to high spirits (_praharṣam upanītāś ca_) by the wise son of Vālī, all the Vānara troop-leaders stood awaiting his command (_ājñāpratīkṣās tasthuś ca_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आज्ञाप्रतीक्षाः सुग्रीवाद्याज्ञाप्रतीक्षाः ॥ ३४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1678,6 +1996,15 @@ Brought to high spirits (_praharṣam upanītāś ca_) by the wise son of Vālī
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But Báli's son with gentle art 
+Dispelled their dread and cheered each heart.
+
+They turned and formed and waited still 
+Obedient to the prince's will.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1733,6 +2060,11 @@ army-troops stood awaiting his command.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Ṛṣabha, Śarabha, Mainda, Dhūmra, and Nīla; Kumuda, Suṣeṇa, Gavākṣa, Rambha, and Tāra; and the chiefs headed by Dvivida, Panasa, and the son of the Wind-god [Hanumān] marched rapidly straight toward the battle (_tvaritatarābhimukhaṃ raṇaṃ prayātāḥ_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्वरिततराभिमुखं त्वरिततरं अभिमुखं चेति क्रियाविशेषणं । अत्र वायुपुत्रस्तु न पलाय्य निवृत्तः । किंतु ऋषभादिभिर्मिलित्वा कुम्भकर्णेन सह युद्धार्थं निवृत्त इति ज्ञेयम् ॥ ३५ ॥
 </details>
 </details>
 

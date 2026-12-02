@@ -44,6 +44,12 @@ Addressing Hanūmān beside him, Sugrīva begins an eight-verse syntactic period
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+He ceased: and King Sugriva cried 
+To sage Hanúmán by his side:
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवमुक्तस्तु सुग्रीवो लक्ष्मणेन महात्मना ।  
@@ -86,6 +92,17 @@ word to Hanuma who is available at his side. [4-37-1]
 
 Addressed thus by high-souled Lakṣmaṇa, Sugrīva spoke these words to Hanūmān standing at his side (_sthitaṃ pārśve_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१५ ॥ उपपन्नं योग्यम् । युक्तं युक्तियुक्तम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लक्ष्मणाज्ञाश्रवणानन्तरकालिकं सुग्रीववृत्तान्तमाह-- एवमित्यादिभिः ।  
+लक्ष्मणेन एवमुक्तः सुग्रीवः पार्श्वे स्थितं हनुमन्तमिदमब्रवीत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -117,6 +134,56 @@ Completing his geographical command, Sugrīva orders Hanūmān to dispatch swift
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Summon the Vánar legions, those 
+Who dwell about the Lord of Snows:
+
+Those who in Vindhyan groves delight, 
+Kailása's, or Mahendra's height,
+
+Dwell on the Five bright Peaks, or where 
+Mandar's white summit cleaves the air: [^gr4_4_37_p1_n1]
+
+[^gr4_4_37_p1_n1]: Válmíki and succeeding poets make the second vowel in this name long or Short at their pleasure.
+
+Wherever they are wandring free 
+In highlands by the western sea,
+
+On that east hill whence springs the sun, 
+Or where he sinks when day is done.
+
+Call the great chiefs whose legions till 
+The forests of the Lotus Hill,
+
+Where every one in strength and size 
+With the stupendous Anjan vies.
+
+Call those, with tints ot burnished gold 
+Whom Mahás'aila's caverns hold:
+
+Those who on Dhúnira roam, or hide 
+In the wild woods on Meru's side.
+
+Call those who, brilliant as the sun, 
+On high Mahárun leap and run,
+
+Quaffing sweet juices that distil 
+From odorous trees upon the hill,
+
+Call those whom tranquil haunts delight 
+Where dwell the sage and anchorite
+
+In groves that through their wide extent 
+Exhale a thousand blossoms' scent.
+
+Send out, send out: from coast to coast 
+Assemble all the Vánar host:
+
+With force, with words, with gifts of price 
+Compel, admonish and entice.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -269,6 +336,64 @@ for us he takes rest in his palace for the night and continues his next day's ro
 
 **9:** ‘All those monkeys upon the earth do you swiftly have brought here (_ānaya_) through conciliation, gifts, and other expedients (_sāmadānādibhiḥ kalpaiḥ_), by means of monkeys even swifter in speed.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+२ ॥ पर्वतेषूक्तातिरिक्तेषु । तथा पश्चिमास्यां तु ये दिशि । पश्चिमास्यामित्यार्षम् ।
+
+३ ॥ आदित्यभवने गिरौ ये स्थिताः । उदयाचलास्ताचलयोरित्यर्थः । पद्माचलो गिरिविशेषः ।
+
+५ ॥ महाशैलस्तदाख्यपर्वतः ।
+
+७ ॥ तापसाश्रमरम्येषु रम्यतापसाश्रमेषु । यद्वा तै रम्येष्विति वनविशेषणम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+महेन्द्रादय एव पञ्च शैलाः ।  
+महेन्द्रेति । पश्चशैलेषु परितः सौवर्णाः षष्टिसहस्राणि गिरयस्सन्ति तेषु ।
+
+तरुणेति । पश्चिमायां दिशि ये स्थिताः तेषु ये वानराः स्थिता इति योजना । अस्तगिरिपर्यन्तपर्वतेषित्यर्थः ।
+
+आदित्यभवने उदय गिरौ । पद्माः चन्दनविशेषाः ।  
+आदित्यभवन इति । आदित्योऽस्मिन् भवति प्रादुर्भवतीत्यादित्यभवनम् उदयाद्रिः । ये स्थिता इति सम्बन्धः । पद्मतालेति । पद्मः चन्दनभृदाविशेषः । पलाशाख्यो वृक्षो वा ॥ ४-१० ॥
+
+मनःशिलागुहावासा मनःशिला मयगुहावासाः । महारुणे महारुणाख्ये । यत्र यच्छन्दो नास्ति तत्राध्याहर्तव्यः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ सर्ववानरसमानयनं सप्तत्रिंशे एवमित्यादि
+
+तरुणेति । पश्चिमायां दिशि ये स्थिताः तेषु ये वानराः स्थिता इति योजना ।  
+अस्तगिरिपर्यन्तपर्वतेष्वित्यर्थः
+
+मनःशिलागुहावासाः मनःशिलामयगुहावासाः । महारुणे महारुणाख्ये । यत्र  
+यच्छब्दो नास्ति, तत्राध्याहर्तव्यः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+महेन्द्रेति । पञ्चशैलेषु परिगणितमहेन्द्रादिमन्दरान्तेषु । अस्तमयपर्वतं परितः सौवर्णाः षष्टिसहस्राणि गिरयस्सन्ति तेषु ॥ ४।३७।२,३ ॥
+
+आदित्यभवन इति । आदित्यो ऽस्मिन् भवति प्रादुर्भवतीत्यादित्यभवनम् उदयाद्रिः । ये स्थिता इति सम्बन्धः । पद्मतालेति । पद्मः चन्दनवृक्षविशेषः । पालाशाख्यो वृक्षो वा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- महेन्द्रेत्यादिभिः । ये हरिपुङ्गवाः  
+महेन्द्रादिपाण्डुशिखरविशिष्टमन्दरान्तेषु पञ्चशैलेषु स्थितास्तान्  
+पश्चिमस्यां पश्चिमायां दिशि समुद्रान्ते समुद्रपरतीरे विद्यमानेषु नित्यशो  
+भ्राजमानेषु तरुणादित्यवर्णेषु पर्वतेषु  
+अस्ताचलावलम्बिषष्ठिसहस्रसौवर्णगिरिषु ये स्थितास्तांश्च संध्याभ्रसंनिभे  
+सायंकालिकमेघसदृशे आदित्यभवने गिरौ च उदयाचलास्ताचलयोरित्यर्थः, ये स्थिताः  
+ये च पद्माचलवनं पद्माचलाभिधगिरिविशेषसंबन्धिकाननं संश्रिताः ये च  
+प्लवङ्गमाः अञ्जने अञ्जननिभे पर्वते वसन्ति ये च वानराः महाशैलगुहावासाः  
+महाशैलगुहासु आवासो येषां ते ये च मेरुषार्श्वगताः ये च धूम्रगिरिं श्रिताः  
+मैरेयं मधु पिबन्तः महारुणे पर्वते वनादिषु च समन्ततो ये श्रितास्तान्  
+सर्ववानरान् सामदानादिभिः कल्पैः आनेतुं समर्थैः वेगवत्तरैर्वानरैः  
+क्षिप्रं त्वमानयस्व । श्लोकाष्टकमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -278,6 +403,18 @@ for us he takes rest in his palace for the night and continues his next day's ro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Already envoys have been sent 
+To warn them of their lord's intent.
+
+Let others urged by thee repeat 
+My mandate that their steps be fleet.
+
+Those lords who yielding to the sway 
+Of love's delight would fain delay,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -322,6 +459,19 @@ you hasten some more monkey chiefs for the purpose of hastening them. [4-37-10]
 
 ‘And to hasten (_tvaraṇārtham_) those couriers of great speed who were previously tested (_ājñātāḥ_) and dispatched by me at the outset, do you send forth monkey lords once again.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रेषिता इति । प्रेषितदूतत्वरणार्थोक्तिः स्वस्य प्रकृतकार्ये पूर्वमेव  
+सावधानतां लक्ष्मणाय द्योतयितुम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु तदानयनार्थं वानराः पूर्वमेव प्रेषिताः पुनः किमर्थमिदानीमुच्यते इत्यत  
+आह-- प्रेषिता इति । मया ज्ञाता परिक्षिताः ये पूर्वं प्रेषितास्तेषां  
+त्वरणार्थं हरीश्वरान् भूयः संप्रेषय
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -331,6 +481,12 @@ you hasten some more monkey chiefs for the purpose of hastening them. [4-37-10]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Urge hither with the utmost speed, 
+Or with thee to my presence lead:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -377,6 +533,36 @@ dawdlers, you quickly lead all of those monkey chiefs in here. [4-37-11]
 
 ‘And whichever monkeys are absorbed in sensual pleasures (_kāmeṣu_) or are dilatory in action (_dīrghasūtrāḥ_), have all those monkey chiefs brought here swiftly.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कामेषु तद्भोगेषु प्रसक्ता ये च दीर्घसूत्रा विलम्बितव्यापाराः । आनयस्वानायय ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अथ सर्ववानरसमानयनं सप्तत्रिंशे—एवमित्यादि ।  
+प्रेषिता इति । प्रेषित दूतत्वरणार्थोक्तिः स्वस्य प्रकृतकार्ये पूर्वमेव सावधानतां लक्ष्मणाय द्योतयितुम् ।
+
+ये इति । दीर्घसूत्राः चिरक्रियाः उद्योगं कुर्वाणा इव कालयापका इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ये इति । दीर्घसूत्राः चिरक्रियाः उद्योगं कुर्वाणा इव कालयापका इत्यर्थः  
+॥ ४।३७।११,१२ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दीर्घसूत्राः चिरक्रियाः । उद्योगं कुर्वाणा इव कालयापका इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ये इति । ये वानराः कामेषु प्रसक्ताः ये च दीर्घसूत्राः स्वभावतो विलम्बेन  
+कार्यकारिणः तान् शीघ्रमिहानयस्व
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -386,6 +572,17 @@ dawdlers, you quickly lead all of those monkey chiefs in here. [4-37-11]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And those who linger to the last 
+Until ten days be come and passed,
+
+And dare their sovereign to defy. For their offence shall surely die.
+
+Thousands, yea millions, shall there be, 
+Obedient to their king's decree,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -429,6 +626,18 @@ miscreants are eliminable as the abusers of king's decree. [4-37-12]
 
 ‘And those wicked-souled ones who do not arrive within ten days (_ahobhir daśabhiḥ_) at my command are to be slain as violators of the royal decree (_rājaśāsanadūṣakāḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०-अहोभिरिति हेतौ तृतीया ।  
+शता नीति । बहुसङ्ख्याभिधानं लक्ष्मणाय वानरासङ्ख्येयत्वद्योतनार्थम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अहोभिरिति । दशभिः अहोभिः दिनैः ये इह न आगच्छन्ति ते राजशासनदूषकाः  
+ममाज्ञया हन्तव्याः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -446,6 +655,12 @@ Commanded by Sugrīva to send hundreds, thousands, and tens of millions of cloud
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The lions of the Vánar race, 
+Assembled from each distant place.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -492,6 +707,21 @@ to this place in hundreds, thousands, even in millions, by my command. [4-37-13]
 
 ‘Let hundreds, thousands, and tens of millions (_koṭyaś ca_) of monkey-lions who abide under my command (_nideśe mama_) march forth by my decree.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रेषणीयदूतसंख्यामाह—शतानीति । एतेन दूतानन्त्यमुक्तम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०-आनेतृबहुसंख्याभिधानमानेतव्यानामसंख्यातत्वं लक्ष्मणाय द्योतयितुम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शतानीति । ये मम निदेशे स्थितास्तेषां कपिसिंहानां शतादीनि प्रयान्तु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -501,6 +731,12 @@ to this place in hundreds, thousands, even in millions, by my command. [4-37-13]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Forth shall they haste like hills in size, 
+Or mighty clouds that veil the skies,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -545,6 +781,12 @@ sky. [4-37-4]
 
 ‘Resembling clouds and mountains, as though covering the sky (_chādayanta ivāmbaram_), let those foremost of monkeys of formidable form go forth from here at my command.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मेघेति । अम्बरं छादयन्त इव मेघपर्वतसंकाशाः ये कपिश्रेष्ठास्ते  
+मच्छासनादितः यान्तु त्वरणार्थमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -554,6 +796,16 @@ sky. [4-37-4]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And swiftly speeding on their way 
+Bring all our legions in array.' [^gr4_4_37_p2_n1] [^gr4_4_37_p2_n2]
+
+[^gr4_4_37_p2_n1]: Some of the mountains here mentioned are fabulous and others it is impossible to identify. Sugríva means to include all the mountains of India from Kailás the residence of the God Kuvera, regarded as one of the loftiest peaks of the Himálayas, to Mabendra in the extreme south, from the mountain in the east where the sun is said to rise to Astáchal or the western mountain where he sets. The commentators give little assistance: that Mahás'aila, &c. are certain mountains is about all the information they give.
+
+[^gr4_4_37_p2_n2]: One of the celestial elephants of the Gods who protect the four quarters and intermediate points of the compass.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -598,6 +850,37 @@ command." Sugreeva ordered Hanuma that way. [4-37-15]
 
 ‘Knowing the pathways (_gatijñāḥ_), let all those monkeys go to every destination [or dwelling-place, _gatim_] across the earth and swiftly bring all the monkeys at my command.’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गतिं गत्वा वेगवत्तरां गतिं गत्वा ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+त इति । गम्यत इति गतिः वासस्थानम् । पृथिव्यां सर्वान् हरीन् आनयन्तु इति संबन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त इति । गम्यत इति गतिः वासस्थानम् । पृथिव्यां सर्वान् हरीन् आनयन्तु इति  
+सम्बन्धः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ते इति । गतिं गम्यत इति गतिः निलयम्, पृथिव्यां सर्वान् हरीनानयन्त्विति सम्बन्धः ॥ ४।३७।१५,१६ ॥
+
+हरयः पतत्ित्रज्योतिरध्वगाः पक्षिनक्षत्रमार्गगाः । विष्णुविक्रान्तं पदामाकाशं तत्क्षणेन प्रयाता इति सम्बन्धः ॥ ४।३७।१७,१८ ॥
+
+अथ दूतमुखेन सुग्रीवाज्ञाश्रवणानन्तरं सर्वे ऽपि कपयस्समागता इत्याह मृत्युकालेति । मृत्युकालोपमस्य प्रलयकालतुल्यस्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । गतिज्ञाः तत्तत्स्थानाभिज्ञाः सर्ववानराः गतिं तत्तन्निवासं गत्वा  
+सर्वान् हरीन् आनयन्तु गतिशब्दः कर्मसाधनः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -607,6 +890,12 @@ command." Sugreeva ordered Hanuma that way. [4-37-15]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He ceased: the son of Váyu heard, 
+Submissive to his sovereign's word;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -647,6 +936,12 @@ has started to dispatch valorous monkeys in all directions. [4-37-16]
 
 Hearing the speech of that king of monkeys, the son of the Wind-god (_vāyusutaḥ_) dispatched valiant monkeys in all directions.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । वायुसुतो हनुमान् वानरराजस्य वचः श्रुत्वा विक्रान्तान्  
+विक्रमवतो वानरान् सर्वासु दिक्षु प्रेषयामास
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -656,6 +951,18 @@ Hearing the speech of that king of monkeys, the son of the Wind-god (_vāyusuta�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And sent his rapid envoys forth 
+To east and west and south and north.
+
+They bent their airy course afar 
+Along the paths of bird and star,
+
+And sped through ether farther yet 
+Where Vishnu's splendid sphere is set.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -709,6 +1016,24 @@ Thus it is said that the monkeys skyrocketed heavenward, i.e., to skies, but not
 
 Sent forth by the king, those monkeys instantly (_kṣaṇena_) coursed through the sky—the realm stridden across by Viṣṇu (_padaṃ viṣṇuvikrāntam_)—traveling along the pathway of birds and luminaries (_patattrijyotiradhvagāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विष्णुविक्रान्तं पदमाकाशम् । पतत्त्रिज्योतिरध्वगाः पक्षिणां नक्षत्राणां च मार्गगाः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ते पदमिति । पतत्रिज्योतिरध्वगाः पक्षिनक्षत्रमार्गगाः सन्तः । विष्णुविक्रान्तं पदम् आकाशं प्रयाताः ॥ १७-१९ ॥  
+हरयः पतत्रिज्योतिरध्वगाः पक्षिनक्षत्रमार्गगाः । विष्णु
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । राज्ञा प्रहिताः प्रेषितास्ते हरयः पतत्रिज्योतिरध्वगाः  
+पतत्रिज्योतिषां पक्षिणां तारागणानां च अध्वना गच्छन्ति ते सन्तः  
+विष्णुविक्रान्तं विष्णुचरणेन समाक्रान्तं पदं गगनं क्षणेन प्रयाताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -718,6 +1043,12 @@ Sent forth by the king, those monkeys instantly (_kṣaṇena_) coursed through 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+By sea, on hill, by wood and lake 
+They called to arms for Ráma's sake,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -765,6 +1096,11 @@ and motivated all of the monkeys available there towards the cause of Rama. [4-3
 
 Across oceans, mountains, forests, and lakes, those monkeys urged on (_acodayan_) all the monkeys for the sake of Rāma (_rāmahetoḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । ते वानराः समुद्रादिषु विद्यमानान् वानरान् रामहेतोः अचोदयन्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -782,6 +1118,12 @@ Dreading Sugrīva's death-like decree, millions upon billions of monkeys—dark 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As each with terror in his breast 
+Obeyed his awful king's behest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -827,6 +1169,22 @@ haunting them. [4-37-19]
 
 Hearing the command of Sugrīva, king of kings (_rājarājasya_), who was like Death and Time (_mṛtyukālopamasya_) [in punishing transgressors], the monkeys came forth, apprehensive with fear of Sugrīva.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मृत्युकालोपमस्य । निग्रहविषय इति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मृत्युकालेति । मृत्युकालो सुग्रीवाज्ञाश्रवणानन्तरं सर्वेऽपि कपयस्समागता इत्याह-मृत्युकालेति । मृत्युकालोपमस्य प्रलयकालतुल्यस्य ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मृत्य्विमिति । मृत्युकालोपमस्य अस्य सुग्रीवस्याज्ञां श्रुत्वा  
+सुग्रीवभयशङ्किताः सन्तः वानरा आययुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -836,6 +1194,15 @@ Hearing the command of Sugrīva, king of kings (_rājarājasya_), who was like D
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Three million Vánars, fierce and strong 
+As Anjan's self, a wondrous throng.
+
+Sped from the spot where Ráma still 
+Gazed restless from the woody hill.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -881,6 +1248,34 @@ camping, i.e., Mt. Prasravana. [4-37-20]
 
 Then from that mountain [Añjana], three crores (_tisraḥ koṭyaḥ_) of mighty leapers resembling collyrium (_añjanasaṃkāśāḥ_) issued forth to where Rāghava was.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्माद्विरेरञ्जनगिरेः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तत इति । यत्र येन हेतुना राघवो वर्तते ततः तस्माद्धेतोः । तस्मात् गिरेः अञ्जनगिरेः निर्ययुः ॥ २०-२४ ॥ क्षीरोदेति । अत्रापतन् द्रुतमित्यनुषज्यते । सङ्क्षा न विद्यत इति । उत्तरत्र संख्याकीर्तनं प्रधानाभिप्रायेण ।  
+येन हेतुना राघवो वर्तते तस्माद्धेतोः अञ्जनगिरेर्निर्ययुरिति योजना ॥ २०-२४ ॥ सङ्क्षा शाप्लवङ्गमानां तिस्रः कोटयः तस्माद्गिरेरञ्जनगिरेर्निर्ययुरिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । यत्र येन हेतुना राघवो वर्तते ततः तस्माद्धेतोः तस्मात् गिरेः  
+अञ्जनगिरेः निर्ययुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+येन हेतुना राघवो वर्तते तस्माद्धेतोः अञ्जनसङ्काशप्लवङ्गमानां तिस्रः कोट्यः तस्माद्गिरेरञ्जनगिरेर्निर्ययुरिति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः आगमनान्तरं तस्माद्वर्णिताद्गिरेः आगताः प्लवङ्गमानां तिम्नः  
+कोट्यः यत्र राघवस्तत्र निर्ययुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -890,6 +1285,15 @@ Then from that mountain [Añjana], three crores (_tisraḥ koṭyaḥ_) of might
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ten million others, brave and bold, 
+With coats that shone like burning gold,
+
+Came flying from the mountain crest 
+Where sinks the weary sun to rest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -935,6 +1339,12 @@ similar to the refined gold, for dusk has a golden hue, have jumped in. [4-37-21
 
 Delighting in that best of mountains where the sun goes to its setting (_astaṃ gacchati yatrārkaḥ_), ten crores gleaming with the hue of molten gold (_saṃtaptahemavarṇābhāḥ_) streamed down from there.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अस्तमिति । यत्र अर्कः अस्तं गच्छति तस्मिन् गिरिवरे रताः स्थिताः ये  
+संतप्तहेमवर्णाभास्ते दशकोट्यस्तस्मात् गिरेः च्युताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -944,6 +1354,15 @@ Delighting in that best of mountains where the sun goes to its setting (_astaṃ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Impetuous from the northern skies, 
+Wnere Mount Kailása's summits rise,
+
+Ten hundred millions hasted, hued 
+Like manes of lions, ne'er subdued:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -987,6 +1406,11 @@ hundred billion, from the pinnacles of Mt. Kailash. [4-37-22]
 
 And from the peaks of Kailāsa there assembled thousands of crores (_koṭisahasrāṇi_) of monkeys possessing the splendor of lions&#x27; manes (_siṃhakesaravarcasām_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कैलासेति । सिंहकेसरवर्चसां वानराणां कोटिसहस्राणि समागमन्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -996,6 +1420,12 @@ And from the peaks of Kailāsa there assembled thousands of crores (_koṭisahas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The dwellers on Himálaya's side, 
+Whose food his roots and fruit supplied,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1041,6 +1471,12 @@ in a thousand of thousand crores, say a trillion. [4-37-23]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Of those subsisting on fruits and roots (_phalamūlena jīvantaḥ_) who inhabited Himavat, a thousand times a thousand crores (_koṭisahasrāṇāṃ sahasram_) gathered together.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+फलेति । फलमूलेन जीवन्तः हिमवन्तमुपाश्रितास्तेषां कोटिसहस्राणां  
+कोटिसहस्रसंख्याकानां सहस्रं समवर्तत प्राप्नोत्
 </details>
 </details>
 
@@ -1095,6 +1531,13 @@ alighted from Mt. Vindhya. [4-37-24]
 
 From the Vindhya mountain, thousands of crores of terrible monkeys of dreadful deeds, resembling the planet Mars [or glowing embers, _aṅgārakasamānānām_], descended swiftly.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अङ्गारकेति । अङ्गारकसमानानां भौमसदृशानां भीमकर्मणां भयंकरकर्मकारिणामत एव  
+भीमानां वानरकोटीनां कोटिसंख्याकवानराणां सहस्राणि विन्ध्यात् विन्ध्यगिरेः  
+द्रुतमपतन्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1112,6 +1555,15 @@ Countless monkeys from the Milk Ocean's shores pour in as if drinking the sun, w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With rangers of the Vindhyan chain 
+And neighbours of the Milky Main.
+
+Some from the palm groves where they fed, 
+Some from the woods of betel sped:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1171,6 +1623,24 @@ adjacent to *v* .
 
 Those whose abodes were along the shores of the Ocean of Milk (_kṣīrodavelānilayāḥ_), who dwelt in forests of dark _tamāla_ trees and subsisted on coconuts (_nārikelāśanāḥ_)—of them there is no reckoning (_saṃkhyā na vidyate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+असंख्यं बलमित्याह— तेषां संख्या न विद्यत इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्षीरोदेति । अत्रापतन् द्रुतमित्यनुषज्यते । सङ्ख्या न विद्यत इति ।  
+उत्तरत्र सङ्ख्याकीर्तनं प्रधानाभिप्रायेण ॥ ४।३७।२५,२६ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्षीरेति । क्षीरोदवेलानिलयाः क्षीरसागरवप्रनिवासिनस्तमालवनवासिनश्च  
+नारिकेलाशनाः ये वानराः आगता इति शेषः, तेषां संख्या न विद्यते बहुत्वात्ते  
+न परिगणिता इति तात्पर्यम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1180,6 +1650,12 @@ Those whose abodes were along the shores of the Ocean of Milk (_kṣīrodavelān
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In countless numbers, fierce and brave, 
+They came from mountain, lake, and cave.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1232,6 +1708,18 @@ they are going to gorge the sun.
 
 From forests, mountain caverns, and rivers, the mighty monkey army (_vānarī senā_) came pouring in, as though drinking up the sun (_pibantīva divākaram_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ये त्विति । तुशब्दो रामानु०-वनेभ्यो गह्वरेभ्यश्च सरिद्भ्यश्च महाजवेति पाठः ।  
+अथ दूतमुखेन विक्रान्तं पदमाकाशम् तत्क्षणेन प्रयाता इति सम्बन्धः ।  
+ये तु त्वरयितुं याता क्षीरोदेति । अत्र अपतन् द्रुतमित्यनुषज्यते ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वनेभ्य इति । वानरीसेना दिवाकरं पिबन्तीव वनादिभ्य आगच्छत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1241,6 +1729,15 @@ From forests, mountain caverns, and rivers, the mighty monkey army (_vānarī se
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As on their way the Vánars went 
+To rouse each distant armament,
+
+They chanced that wondrous tree to view 
+That on Himálaya's summit grew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1297,6 +1794,26 @@ occurred to Hanuma' in identifying Sanjivini herb among many trees.
 
 Now those heroic monkeys who had gone to hasten (_tvarayitum_) all the monkeys beheld upon the Himavat mountain that celebrated great tree (_mahādrumam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ये च त्वरयितुं याता हनुमत्प्रेषिता महाद्रुममतिप्रसिद्धमगवद्धामभूतं माहेश्वरयज्ञवाटस्थं ददृशुः । पूर्वं नीलप्रेषितान्दूतांश्च ददृशुरिति शेषः । अतस्तेषां तत एव परावृत्तिः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+क्षीरोदेति । अत्र अपतन् द्रुतमित्यनुषज्यते ॥ ४।३७।२५,२६ ॥
+
+ये तु त्वरयितुं याता इत्युक्त्या एते वानराः पूर्वं नीलेन प्रेषिताः, न तु हनुमता । अयं निश्चयो विशेषवाचितुशब्दश्रवणात् लक्ष्मणसन्निधौ तदानीं प्रेषितानां तदानीमेवागमनासम्भवाच्च ॥ ४।३७।२७,२८ ॥
+
+अन्नेति । अन्ननिष्यन्दजातानि होमद्रव्याज्यादिस्रवणाज्जातानि । तत्र यज्ञायतने
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ये इति । सर्ववानरान् त्वरयितुं याता ये वानरास्ते तु तं शिवाश्रमत्वेन  
+प्रसिद्धं महाद्रुमं ददृशुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1306,6 +1823,15 @@ Now those heroic monkeys who had gone to hasten (_tvarayitum_) all the monkeys b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Of old upon that sacred height 
+Was wrought Mahes'var's glorious rite,
+
+Which every God in heaven beheld, 
+And his glad heart with triumph swelled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1349,6 +1875,17 @@ Shiva took place, which pleased the hearts of all gods. [4-37-28]
 
 Upon that sacred best of mountains, in former times, there took place the enchanting sacrifice of Maheśvara (_yajño māheśvaraḥ_), which delighted the minds of all the gods (_sarvadevamanastoṣaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+माहेश्वरो यज्ञो महेश्वरदेवत्यो दिव्योऽश्वमेध इति कतकः । सर्वदेवानां मनस्तोषो यत्र सः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्मिन्निति । पुण्ये तस्मिन् गिरिवरे सर्वदेवमनस्तोषः निखिलदेवतृप्तिकारकः  
+माहेश्वरः महेश्वरदेवताकः सुमनोरमः यज्ञो बभूव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1358,6 +1895,12 @@ Upon that sacred best of mountains, in former times, there took place the enchan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There from pure seed at random sown 
+Bright plants with luscious fruit had grown,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1405,6 +1948,17 @@ have originated from the oblational food material spattered in the Vedic-ritual 
 
 There the monkeys beheld roots and fruits sprung from the overflow of the sacrificial food [or oblations, _annanisyandajātāni_], nearly equal in sweetness to ambrosia (_amṛtasvādukalpāni_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्ननिस्यन्दाद्धोमद्रव्याज्ज्यादिस्स्रवणाज्जातानि ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अन्नेति । तत्र तस्मिन् गिरिवरे अन्ननिष्यन्दात् पायसादिप्रस्रावणात्  
+जातानि अमृतस्वादुकल्पानि मूलानि फलानि च वानराः ददृशुः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1422,6 +1976,12 @@ Gathering those miraculous Himavat fruits, roots, herbs, and fragrant sacrificia
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, sweet as Amrit to the taste, 
+The summit of the mountain graced.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1469,6 +2029,12 @@ month. [4-37-30]
 
 Whoever eats even once (_sakṛd aśnāti_) that divine, enchanting fruit and root sprung from that sacrificial food remains satisfied for an entire month (_māsaṃ bhavati tarpitaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । तदन्नसंभवं फलमूलं सकृदेकवारं यो ऽश्नाति स मासं तर्पितस्तृप्तो  
+भवति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1478,6 +2044,23 @@ Whoever eats even once (_sakṛd aśnāti_) that divine, enchanting fruit and ro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who once should eat the virtuous fruit 
+That sprang from so divine a root,
+
+One whole revolving moon should be 
+From every pang of hunger free. [^gr4_4_37_p3_n1] [^gr4_4_37_p3_n2] [^gr4_4_37_p3_n3] [^gr4_4_37_p3_n4]
+
+[^gr4_4_37_p3_n1]: Va'yu or the Wind was the father of Hanumán.
+
+[^gr4_4_37_p3_n2]: The path or station of Vishnu is the space between the seven Risbis or Ursa Major, and Dhruva or the polar star.
+
+[^gr4_4_37_p3_n3]: One of the seven seas which surround the earth in concentric circles.
+
+[^gr4_4_37_p3_n4]: The title of Mahes'var * or Mighty Lord is sometimes given to Indra, but more generally to S'iva whom it here denotes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1521,6 +2104,16 @@ and even the divine medicinal herbs. [4-37-31]
 
 Those fruit-eating bulls among monkeys (_haripuṃgavāḥ_) gathered those divine roots and fruits, as well as divine medicinal herbs (_auṣadhāni ca divyāni_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+औषधानि संजीवन्त्यादीनि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तानीति । तानि मूलानि फलानि च दिव्यानि औषधानि च हरियूथपाः जगृहः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1530,6 +2123,15 @@ Those fruit-eating bulls among monkeys (_haripuṃgavāḥ_) gathered those divi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Vánars culled the fruit they found 
+Ripe on the sacrificial ground
+
+With rare celestial odours sweet, 
+To lay them at Sugríva's feet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1576,6 +2178,19 @@ vanara-s fetched highly fragrant flowers in order to please Sugreeva. [4-37-32]
 
 And having gone to that sacrificial ground (_yajñāyatanāt_), the monkeys brought back fragrant blossoms out of a desire to please Sugrīva (_sugrīvapriyakāraṇāt_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०-सुग्रीवस्यायययुः श्रुत्वा सुग्रीवभयदर्शिनः इति पाठः ।
+
+अन्नेति । अन्ननिष्यन्दजातानि होमद्रव्याज्यादिस्रवणाजातानि । तत्र यज्ञायतने ॥ २९-३३ ॥ ते वानराकारणार्थं गता यूथपाः । तेन मुहूर्तेन सप्तम्यर्थे तृतीया ॥ ३४-३७ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिका ख्यायां किष्किन्धाकाण्डव्याख्यायां सप्तत्रिंशः सर्गः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्मादिति । तस्मात् गिरिस्थात् यज्ञायतनात् यज्ञभूमेः सुरभीणि पुष्पाणि  
+वानराः गत्वा आनिन्युः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1585,6 +2200,15 @@ And having gone to that sacrificial ground (_yajñāyatanāt_), the monkeys brou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Those noble envoys scoured the land 
+To summon every Vánar band
+
+Then swiftly homeward at the head 
+Of countless armaments they sped.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1630,6 +2254,12 @@ forgather other monkeys, quickly returned to Kishkindha ahead of the forgathered
 
 Having urged on all the monkeys across the earth, all those foremost of monkeys swiftly marched ahead of the troops (_yūthānāṃ jagmur agrataḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । ते सर्वे हरिवराः पृथिव्यां विद्यमानान् सर्ववानरान्  
+अनागतनिखिलकपीन् संचोदयित्वा संचोद्य पृथानामग्रतः त्वरितं जग्मुः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1647,6 +2277,11 @@ Returning to Kiṣkindhā within an instant, the swift monkey couriers present t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They gathered by Kishkindhá's wall. They thronged Sugríva's palace hall,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1685,6 +2320,32 @@ available along with Lakshmana. [4-37-34]
 
 Within that very _muhūrta_ (_tena muhūrtena_), those swift-moving monkeys speedily reached Kiṣkindhā where the monkey Sugrīva was.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमत्किष्किन्धाकाण्डे  
+सप्तत्रिंशः सर्गः ॥ ३७ ॥
+
+ये त्वति । तुशब्दो हनुमत्प्रेरितवानरख्यावर्तकः, नीलेन पूर्वं प्रेरिता  
+इत्यर्थः । तेषामेव लक्ष्मणसन्निधाने समागमनम् । सद्यो हनुमत्प्रेरितानां  
+तदसम्भवात् । तं प्रसिद्धम्
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने सप्तत्रिंशः सर्गः ॥ ३७ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ते वानराकारणार्थं गता यूथपाः । तेन मुहूर्तेन सप्तम्यर्थे तृतीया
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां सप्तत्रिंशः सर्गः ॥ ३७ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । त्वरयोपलक्षितास्ते कपयस्तेन स्वस्वयूथपेन सह यत्र सुग्रीवो  
+वानरस्तां किष्किन्धां मुहूर्तेन प्राप्ताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1694,6 +2355,12 @@ Within that very _muhūrta_ (_tena muhūrtena_), those swift-moving monkeys spee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, richly laden, bare within 
+That fruit of heavenly origin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1740,6 +2407,18 @@ this word to Sugreeva. [4-37-35]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Taking all the medicinal herbs (_auṣadhīḥ sarvāḥ_) and the fruits and roots, those monkeys caused him to accept them (_taṃ pratigrāhayāmāsuḥ_) and spoke these words:
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हनुमत्प्रेरितवानरव्यावर्तकः, नीलेन पूर्वं प्रेरिता इत्यर्थः । तेषामेव लक्ष्मण सन्निधाने समागमनम् । सद्यो हनुमत्प्रेरितानां तदसंभवात् । तं प्रसिद्धम् ॥ २७-२७ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहारा ख्याने किष्किन्धाकाण्डव्याख्याने सप्तत्रिंशः सर्गः ।  
+इत्युक्त्या एते वानराः पूर्वं नीलेन प्रेषिताः, नतु हनुमता । अयं निश्चयो विशेषवाचि तुशब्दश्रवणात्, लक्ष्मणसन्निधौ तदानीं प्रेषितानां तदानीमेवागमनासम्भवाच्च ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । ते वानराः सर्वाः गृहीतौषधीस्तं सुग्रीवं ग्राहयामासुः इदमब्रुवन्  
+च
 </details>
 </details>
 
@@ -1794,6 +2473,12 @@ said to Sugreeva. [4-37-36]
 
 ‘All the mountains, rivers, and forests have been traversed (_parisṛtāḥ_); all the monkeys upon the earth are approaching at your command (_śāsanāt te_).’
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह सर्व इति । शैलादयः परिसृताः अस्माभिर्गताः अत एव सर्वे  
+वानराः तव शासनात् उपयान्ति समीपमागच्छन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1803,6 +2488,24 @@ said to Sugreeva. [4-37-36]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Their gifts before their king they spread, 
+And thus in tones of triumph said:
+
+'Through every land our way we took 
+To visit hill and wood and brook,
+
+And all thy hosts from east to west 
+Flock hither at their lord's behest.'
+
+Sugríva with delighted look 
+The present of his envoys took.
+
+Then bade them go, with gracious speech 
+Rewarding and dismissing each.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1856,6 +2559,11 @@ accepted the gifts brought from Himalayas from all of them. [4-37-37]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing thus, Sugrīva, overlord of the leapers, rejoiced and, well-pleased, accepted all their tribute (_sarvam upāyanam_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवं श्रुत्वा हृष्टः सुग्रीवस्तेषामुपायनं प्रतिजग्राह
 </details>
 </details>
 

@@ -41,6 +41,17 @@ When Paraśurāma departs, serene Śrī Rāma places the Vaiṣṇava bow into V
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+When Rāma had departed, Daśaratha’s son the illustrious Rāma, of serene soul, made over the bow to the hands of Vanina of immeasurable strength.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then Ráma with a cheerful mind 
+The bow to Varun's hand resigned.
+</details>
+
 <details><summary>मूलम्</summary>
 
 गते रामे प्रशान्तात्मा रामो दाशरथिर्धनुः ।  
@@ -88,6 +99,33 @@ When Rāma (Paraśurāma) had departed (_gate rāme_), the illustrious Rāma, so
 
 Why does Śrī Rāma entrust the Vaiṣṇava bow to Varuṇa, and why is Varuṇa called _aprameya_? **Rāma Varmā (_Tilaka_)** explains that Varuṇa was standing invisible in the sky with the gods to witness the marvel, and Rāma handed him the bow in trust (_nyāsātmanā_); Varuṇa is _aprameya_ because, as taught in the _Taittirīyopaniṣad_, he imparted direct knowledge of Brahman to Bhṛgu (_bhṛgave sākṣād brahmavidyāpradatvāt_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ स्वपुरं प्राप्य सीतया रामः सुखमुवासेत्याह सप्तसप्ततितमे--गत इत्यादि ।  
+रामे परशुरामे । वरुणाय न्यासत्वेनेति शेषः । अप्रमेयाय अदृश्यायेत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गत इति । प्रशान्तात्मा प्रशान्तो गतक्रोधः आत्मा मनो यस्य स तथोक्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गते इति । रामे परशुरामे गते सति प्रशान्तात्मा महायशाः दाशरथी रामः  
+अप्रमेयाय अन्यैरयं वरुण इति तस्मिन्काले प्रमातुमशक्याय वरुणाय हस्ते  
+स्वकरे स्थितं धनुः वैष्णवचापं ददौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ संपूर्णकामतया दशरथस्य पुरप्रवेशादिःगते राम इत्यादि । परशुराम इति यावत् । हस्तेस्वहस्ते स्थितं सायकं धनुश्च वरुणाय ददौ, न्यासात्मनेति शेषः । वरुणस्याप्रमेयत्वं" भृगुर्वै वारुणिः । वरुणं पितरमुपससारऽ इत्यादिना साक्षात् शुद्धब्रह्मविद्याप्रवर्तकदेशिकेन्द्रत्वादप्रमेयवैभवत्वम् । तस्य च सत्त्वप्रधानतो ब्रह्मण आन्तरमूर्तित्वात् ब्रह्मणा रामेणाप्ते एतस्मिन् प्रदानम् । एवं वरुणादिमहामहादेवतानामपि स्वेष्टविनियोजकत्वेन भगवान् रामो ब्रह्मा स्वावगमः । वरुणायेत्यादौ षष्ठ्यर्थे चतुर्थ्याश्रये तु पाङ्क्तो ऽर्थः ॥ १ ॥
+
+(वरुणायदेवैस्सह कौतुकदर्शनार्थमन्तरिक्षे स्थितायति, अप्रमेयायअन्यैः अयं वरुण इति तस्मिन् काले प्रमातुमशक्यामशि। अप्रमेयायअदृश्यायगो । अत्र ससायकं धनुरिति वा ऽन्वयः)
+
+(१ महायशाः।ङ।ज)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -97,6 +135,17 @@ Why does Śrī Rāma entrust the Vaiṣṇava bow to Varuṇa, and why is Varu�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then saluting the saints headed by Vasiṣṭha, Rāma, the descendant of Raghu, seeing his son stupefied, addressed him, saying,
+</details>
+
+<details><summary>Griffith</summary>
+
+Due reverence to the saints he paid, 
+And thus addressed his sire dismayed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -150,6 +199,18 @@ Then, having bowed in reverence to the sages headed by Vasiṣṭha (_abhivādya
 
 Both **Tilaka** and **Govindarāja** observe that King Daśaratha remained dazed with terror (_vikalaṃ paraśurāmabhayena_, **Tilaka**; _paravaśam_, **Govindarāja**) because Rāma’s divine _māyā_ veiled the cosmic transaction—Paraśurāma’s recognition of Rāma’s supreme godhead and the handing of the bow to Varuṇa—from the king’s eyes (_dhanurdānavṛttāntasya māyayā tirodhānam anyān prati_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विकलं परशुरामभयेन । धनुर्दानवृत्तान्तस्य मायया तिरोधानमन्यान्प्रति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभिवाद्येति । ततः चापदानानन्तरं रघुनन्दनो रामः वशिष्ठप्रमुखान् ऋषीन्  
+पितरं चाभिवाद्य विकलं वीनां पक्षिणां कलं स्वस्वनीडगमनं यस्मिन् तं  
+सायङ्कालं दृष्ट्वा प्रोवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -159,6 +220,20 @@ Both **Tilaka** and **Govindarāja** observe that King Daśaratha remained dazed
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Now that Jamadagni’s son has gone away, let the fourfold forces maintained by you as their lord, march in the direction of Ayodhyā.
+</details>
+
+<details><summary>Griffith</summary>
+
+'As Bhrigu's son is far from view, 
+Now let the host its march pursue,
+
+And to Ayodhyá's town proceed 
+In four-fold bands, with thee to lead.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -201,6 +276,13 @@ to move on towards Ayodhya..." So said Rama to his father. [1-77-3]
 
 “Rāma, the son of Jamadagni, has departed (_jāmadagnyo gato rāmaḥ_); let the fourfold army (_caturaṅgiṇī senā_), protected by you as its lord (_tvayā nāthena pālitā_), now march onward toward Ayodhyā (_prayātu ... ayodhyābhimukhī_)!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह जामदग्न्य इति । जामदग्न्यो रामो गतः अतो नाथेन त्वया पालिता  
+चतुरङ्गिणी सेना अयोध्याभिमुखी सती प्रयातु सायङ्कालं दृष्ट्वापि  
+चतुरङ्गिणी प्रयात्वित्युक्त्या अयोध्यादर्शनाभिलाषातिशयः सूचितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -212,6 +294,24 @@ to move on towards Ayodhya..." So said Rama to his father. [1-77-3]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing Rāma’s words, king Daśaratha embraced his son with his arms, and smelt Rāghava’s crown; and hearing that Rāma had gone, the monarch became exceedingly delighted, and considered himself and his son as having attained a second birth.
+</details>
+
+<details><summary>Griffith</summary>
+
+King Das'aratha thus addressed 
+His lips to Ráma's forehead pressed,
+
+And held him to his aged breast. Rejoiced in sooth was he to know
+
+That Bhrigu's son had parted so, 
+And hailed a second life begun
+
+For him and his victorious son.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -278,6 +378,54 @@ that he and his sons took a rebirth. [1-77-4, 5]
 
 Only when Rāma announces “Jāmadagnya has departed” does Daśaratha recover his senses, embrace Rāma, and feel that both his son and he himself have been reborn (_punarjātaṃ mene_). On _patākādhvajinīm_ (v. 6), **Tilaka** and **Govindarāja** distinguish _patākā_ (the banner cloth or small pennant) from _dhvaja_ (the staff or tall standard).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हर्ष एवाधिकावस्थः प्रमोदः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गतो राम इति श्रुत्वा हृष्टः प्रमुदितो नृपः
+
+गतो राम इति श्रुत्वा । क्रमेण पुनः स्पष्टं श्रुत्वेत्यर्थः । हृष्टः  
+पुलकितः ॥ १।७७।५,६ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विह्वलं परशुरामभयेन धनुर्दानवृत्तान्तस्य मायया तिरोधानमन्यान् प्रति
+
+गत इति । हृष्टः पुलकितो विस्मितो वा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामस्येति । राजा दशरथः रामस्य तद्वचः श्रुत्वा राघवं सुतं बाहुभ्यां  
+सम्परिष्वज्य मूर्ध्नि आघ्राय प्रमुमुदे इति शेषः
+
+गत इति । तदा रामोक्तिकाले रामः परशुरामो गतः इति श्रुत्वैव आहृष्टः  
+परमहर्षं प्राप्तः प्रमुदितः प्रमुत् प्रकृष्टो हर्षः इता जनान् प्रापिता  
+येन सः नृपो दशरथः पुत्रमात्मानं च पुनर्जातं मेने अत एव तां सेनां  
+चोदयामास गन्तुं प्रेरयामास ततः प्रेरणानन्तरमेव पुरीमयोध्यामाशु जगाम
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विह्वलःपरवशः ॥ २ ॥
+
+( विह्वलंपरवशं । अनेन परशुरामेण कृतां परत्वसूचिकां स्तुतिं वरुणाय धनुर्दानं च दशरथो न ज्ञातवानिति गम्यतेगो। धनुर्दानवृत्तान्तस्य मायया तिरोधानमन्यान् प्रतिति। अत्र विह्वलत्वं भयकृतमिति युक्तम् । पूर्वं परशुरामात् भयाविष्करणात्, ऽगतो राम इति श्रुत्वा हृष्टःऽ इत्यनन्तरमेवोक्तश्च।)
+
+चतुरङ्गिणीति । ऽप्रातिपदिकान्तनुम्ऽ इत्यादिना णत्वम् ॥ ३ ॥
+
+(१ एतदनन्तरंसंदिशस्व महाराज सेनां त्वच्छासने स्थिताम् । शासनं काङ्क्षते सेना चातकालिर्जलं यथा ॥ ४ ॥ इत्यधिकं।ङ।)
+
+गतो राम इति श्रुत्वा हृष्टः प्रमुदितो नृपः ।
+
+पुनर्जातं तदा मेने पुत्रमात्मानमेव च ॥ ५ ॥
+
+तां सेनांप्रथमं क्षुभितां पश्चात् प्राप्तश्वासां चेत्यर्थः । प्रतिबन्धाभावात् पुरीं चाशु जगाम
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -287,6 +435,18 @@ Only when Rāma announces “Jāmadagnya has departed” does Daśaratha recover
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+He urged on his army, and speedily arrived at the city, graced round with standards bearing pennons, and lovely to behold, and resounding with the sounds of trumpets, with its high-ways watered, and beauteous, and sprinkled around with flowers, crowded with citizens looking cheerful on account of the king’s approach, bearing auspicious articles in their hands, and beautified with the vast concourse of people.
+</details>
+
+<details><summary>Griffith</summary>
+
+He urged the host to speed renewed,
+
+And soon Ayodhyá's gates he viewed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -309,6 +469,37 @@ Only when Rāma announces “Jāmadagnya has departed” does Daśaratha recover
 
 He urged that army forward (_codayām āsa tāṃ senām_) and swiftly proceeded to the lovely city of Ayodhyā (_jagāmāśu tataḥ purīm_), adorned with banners and standards (_patākādhvajinīṃ ramyām_) and resounding with the joyous blasts of musical instruments (_tūryodghuṣṭanināditām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तां सेनाम् । प्रथमं क्षुभितां पश्चात्प्राप्ताश्वासां चेत्यर्थः । जगाम । सेनेति शेषः । पताका ध्वजपटः । ध्वजो दण्डः । पताकायुक्तध्वजवतीम् । पताकाः क्षुद्रध्वजाः । ध्वजा महान्त इत्यन्ये । रम्यां स्वभावतः । उद्घुष्टं घोषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रम्यामिति पुनरुक्तिस्तत्तद्विशेषणकृतरमणीयत्वाभिप्रायेण । पताका ध्वजपटः,  
+ध्वजः दण्डः, पताकान्विता ध्वजा अस्यां सन्तीति पताकाध्वजिनीम् ।  
+ह्रस्वदीर्घध्वजभेद इत्यप्याहुः । उद्घुष्टमिति भावे निष्ठा ।  
+तूर्योद्घोषेण सञ्जातनिनादामित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पताकाध्वजिनीमिति । पताकाः श्रेणीकृताः क्षुद्रध्वजाः, इतरे पुनर्महाध्वजाः । रम्यां स्वभावतो रम्याम् । सिक्तराजपथां रम्यां कुसुमोत्कारादिभिरुपाचारैः रम्याम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पताकेति । पताकाध्वजिनीं पताकया ध्वजवस्त्रेण युक्तो यो ध्वजः पताकादण्डः  
+तद्वतीं रम्यां तूर्योद्घुष्टनिनादितां तूर्यजनितशब्दपूरिताम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अस्यैव विस्तरःपताकेत्यादि । पताकाध्वजपटः । ध्वजः--दम्डः । पताकान्विता ध्वजास्सन्ति अस्या इति तथा । उद्धुष्टमिति भावे निष्ठा ॥ ६ ॥
+
+( यद्यप्यत्र पताकाध्वजपटः, ध्वजःदण्डः इति गोविन्दराजैरपि व्याख्यातम्, अथापि तैरेव अन्यत्र (अयो६२३) ध्वजाःसचिहाः, पताकाःचिहरहिताः, इति व्याख्यातम् । तदेवात्रापि युक्तं ग्रहीतुमिति ॥ (ह्रस्वदीर्घध्वजभेद इत्यप्याहुःगो)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -328,6 +519,21 @@ Welcomed by citizens and Brāhmaṇas bearing auspicious offerings along flower-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+High o'er the roofs gay pennons played;
+
+Tabour and drum loud music made; 
+Fresh water cooled the royal road,
+
+And flowers in bright profusion glowed. Glad crowds with garlands thronged the ways
+
+Rejoicing on their king to gaze 
+And all the town was bright and gay
+
+Exalting in the festive day.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -389,6 +595,41 @@ at their king's re-entry, and into such an exhilarating city Ayodhya king Dashar
 
 **Śiromaṇi** glosses _maṅgalapāṇibhiḥ_ as citizens holding auspicious welcoming articles in their hands, while **Govindarāja** (reading _maṅgalavādibhiḥ_) glosses it as uttering auspicious blessings. On v. 9, **Tilaka** explains that the four princes are called _śrīmadbhiḥ_ because they return triumphant over both Hara’s bow and Paraśurāma’s pride (_harapari-grahādāyakulagarvajittvaiḥ_), and the royal palace resembles Himavat by its lofty height, dazzling whiteness, and coolness (_ucchrāyarūpyadhāvalyāc chītyā ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सिक्तेन राजपथेना समन्ताद्रम्याम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जनः सम्बन्धिजनः । गृहे स्थितैरिति शेषः । काम्यन्त इति कामाः,  
+विषयभोगपरिकराः तैः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सिक्तैः राजपथैः रम्यां रमणीयां प्रकीर्णकुसुमोत्करां प्रकीर्णाः विस्तृताः  
+कुसुमोत्कराः पुष्पसमूहा यस्यां तां राजप्रवेशसुमुखैः राजप्रवेशेन शोभनानि  
+प्रफुल्लितानि मुखानि येषां तैः मङ्गलपाणिभिः पौरैः सम्पूर्णां जनौघैः  
+समलङ्कृतामयोध्यायां राजा प्राविशत्
+
+पौरैरिति । पौरैः अयोध्यापुरोद्भवैः पुरवा सिभिः स्वाभीष्टसिद्ध्यर्थं  
+तत्पुरनिवसनशीलैश्च द्विजैः दूरं प्रत्युदग्तः श्रीमद्भिः पुत्रैरनुगतः  
+युक्तः महायशाः राजा दशरथः हिमवत्सदृशं प्रियं गृहं प्रविवेश ॥ १।७७।८,९  
+॥
+
+ननन्देति । स्वजनैः कामैः इच्छाविषयीभूतपदार्थैः सुपूजितः राजा गृहे ननन्द
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मङ्गलंआशीर्वदनं वदितुं शीलमस्त्येषामिति तथा ॥ ७ ॥
+
+(२ सिक्तराजपथैरम्यां, सिक्तराजपथारम्यांज)
+
+( रम्यामिति पुनरुक्तिः तत्तद्द्विशेषणरमणीयत्वाभिप्रायेणगो। सिक्तैः राजपथैः रम्यांशि। सिक्तेन राजपथेन आसमन्तात् रम्यांति।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -398,6 +639,23 @@ at their king's re-entry, and into such an exhilarating city Ayodhya king Dashar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And received by the citizens as well as the regenerate ones inhabiting the city coming forward a long way, and followed by his graceful son, the handsome Majesty of illustrious name entered his own dear residence, like to the Himavat.
+</details>
+
+<details><summary>Griffith</summary>
+
+People and Bráhmans flocked to meet
+
+Their monarch ere he gained the street. The glorious king amid the throng
+
+Rode with his glorious sons along, 
+And passed within his dear abode
+
+That like Himálaya's mountain showed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -447,6 +705,18 @@ four stages of living, 1] celibate scholar, 2] householder, 3] repairing to fore
 
 Followed by his glorious sons (_putrair anugataḥ śrīmān śrīmadbhiś ca_), the illustrious monarch entered his beloved palace, which resembled Mount Himavat in splendour (_praviveśa gṛhaṃ rājā himavatsadṛśaṃ priyam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्रीमद्भिर्दारपरिग्रहादधिकलक्ष्मीवद्भिः पुत्रैः । सुधालेपजधावल्यादौन्नत्याच्च हिमवत्साद्दश्यं गृहे ।
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+श्रीमद्भिरिति । दारपरिग्रहादधिकलक्ष्मीवद्भिः
+
+हिमवत्सदृशमिति । अनेन सुधालेपजधावल्यमौन्नत्यं च लक्ष्यते । सजनःसबन्धुजनः गृहे विद्यमानः । काम्यन्त इति कामाःविषयभोगपरिकरस्रक्चन्दनाभरणादयः तैः सुपूजितःप्राप्तपूजःप्राप्तानन्दइत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -457,6 +727,22 @@ Followed by his glorious sons (_putrair anugataḥ śrīmān śrīmadbhiś ca_),
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And entertained by his own relatives with all objects of enjoyment, the monarch rejoiced exceedingly. And Kausalyā and Sumitrā and the slender waisted Kaikeyī, together with other wives of the king, were busy, receiving the brides, with the necessary ceremonies.
+</details>
+
+<details><summary>Griffith</summary>
+
+And there Kausalyá, noble queen,
+
+Sumitrá with her lovely mien, 
+Kaikeyí of the dainty waist,
+
+And other dames his bowers who graced, 
+Stood in the palace side by side
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -520,6 +806,32 @@ Honored in his palace by his kinsfolk with every wished-for comfort, the king re
 
 **Tilaka** and **Govindarāja** gloss _kāmaiḥ_ as fragrant garlands, sandal-paste, and other means of royal enjoyment (_viṣayabhogaparikarasrakcandanādibhiḥ_). Citing _Amarakośa_ (where _vadhū_ denotes a daughter-in-law, _snuṣā_), they explain _vadhūpratigrahe_ as the ceremonial welcoming of the four new daughters-in-law with auspicious waving of lamps (_maṅgalāratrikāpūrvakaṃ darśanasparśane_, **Tilaka**) and conducting them into their respective inner apartments.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कामैर्विषयभोगपरिकरस्त्रक्चन्दनादिभिः । सुपूजितः प्राप्तपूजो ननन्द ।
+
+वधूनां स्नुषाणां प्रतिग्रहे मङ्गलाचरणपूर्वकं दर्शनस्पर्शने ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कौसल्येति । वधूप्रतिग्रहे वधूनां स्नुषाणां प्रतिग्रहे युक्तास्तत्पराः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कौशल्येति । सुमध्यमा कौशल्यादिः अन्या कौशल्यादिभिन्ना या राजयोषितः ताश्च  
+वधूप्रतिग्रहे
+
+वधूनां स्नुषाणां प्रतिग्रहः आचारपूर्वकस्वस्वगृहनयनं तत्र युक्ताः संसक्ता  
+अभवन्निति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वधूनांस्नुषाणां प्रतिग्रहःआरात्र्यादिमङ्गलाचारपूर्वकः । राजयोषितःदशरथपत्न्यः ताश्च वधूप्रतिग्रहे युक्ताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -530,6 +842,23 @@ Honored in his palace by his kinsfolk with every wished-for comfort, the king re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the royal spouses received the exalted Sītā and the famous Urmilā and both the daughters of Kuśadhvaya, graced with silken apparel, with homas performed and blessings invoked, on their behalf.
+</details>
+
+<details><summary>Griffith</summary>
+
+And welcomed home each youthful bride: 
+Fair Sítá, lofty-fated dame,
+
+Urmilá of the glorious fame, 
+And Kus'adhwaja's children fair,
+
+With joyous greeting and with prayer, 
+As all in linen robes arrayed
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -601,6 +930,46 @@ all these waving, flaring, glaring the couples too appeared as the humanly Ritua
 
 Attired in pure linen-silk robes (_paṭṭavastravatyaḥ_, **Śiromaṇi**), the queens receive Sītā, Ūrmilā, Māṇḍavī, and Śrutakīrti with benedictory chants (_svastivācanaiḥ_) and domestic threshold fire-offerings (_gṛhapraveśanīyahomaiḥ_, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मङ्गलालापनैर्मङ्गलार्थमालापनैराशीर्वादैः । उपलक्षिता इति शेषः । होमैर्गृहप्रवेशनीयहोमैः । प्राप्तशोभनाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मङ्गलालापनैः स्वस्तिवाचनैः, शोभिताः । मङ्गलालम्भनैरितिपाठे--आलम्भनं  
+चन्दनचर्चा ।
+
+देवतायतनानि गृहदेवतानामर्चागृहाणि । प्रत्यपूजयन् गन्धपुष्पादिभिरपूजयन् ।  
+आयतनपूजामात्रे स्त्रीणामधिकारादिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः वधूप्रतिग्रहसंसक्त्यनन्तरं यशस्विनीं महाभागां सीतामूर्मिलां  
+च उभे कुशध्वजसुते च नृपयोषितः कौशल्यादयः जगृहुः
+
+मङ्गलेति । मङ्गलालापनैः स्वस्तिवचनोच्चारणैः होमैश्च शोभिताः क्षौमवाससः  
+पट्टवस्त्रवत्यः ताः सर्वाः देवतायतनानि प्रत्यपूजयन्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कुशध्वजसुते चोभे जगृहुर्नृपपत्नयः ।
+
+मङ्गला१लपनैश्चैव शोभिताः क्षौमवाससः ॥ १२ ॥
+
+मङ्गलार्थमालपनमाशीर्वादः तैरुपलक्षिता इति शेषः । देवतायतनंपुरदैवत३गृहदैवतायतनवेदिः । प्रत्यपूजयन्निति । प्रणमन्ति स्म ॥ १२ ॥
+
+(२ एतदनन्तरंराम च लक्ष्मणं चैव शत्रुघ्नं भरतं तथा । आर्चयन्मङ्गलासीर्भिर्मङ्गलैरभ्यपूजयन् । उपहारैश्च संहृष्टाः कुमारानभिपूज्य च ॥ इत्यधिकंङ।)
+
+( देवतायतनानिगृहदेवतानामर्चागृहाणि, प्रत्यपूजयन्--गन्धपुष्पादिभिरपूजयन् । आयतनपूजामात्रे स्त्रीणामधिकारादिति भावःगो।)
+
+(१ लपनैर्होर्मेःज।, लंभनैश्चैवङ।)
+
+(३ ग्रामग।)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -619,6 +988,25 @@ The princesses worship at the palace shrines and delight with their husbands in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And having paid reverence at the abodes of the gods, and rendered homage to those that deserved the same, the daughters of the kings, well pleased, in private, took joy with all the brothers.
+</details>
+
+<details><summary>Griffith</summary>
+
+With offerings at the altars prayed, 
+Due reverence paid to God above.
+
+Each princess gave her soul to love, 
+And hidden in her inmost bower
+
+Passed with her lord each blissful hour. The royal youths, of spirit high,
+
+With whom in valor none shall vie, 
+Lived each within his palace bounds
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -680,6 +1068,41 @@ All those princesses swiftly offered worship at the temples of the family deitie
 
 **Govindarāja** notes that the newly wedded princesses worship the shrines of the household deities with sandal-paste and flowers (_gṛhadevatānām arcāgṛhāṇi gandhapuṣpādibhir apūjayan_), which falls within women’s ritual competence. On _kṛtāstrāḥ_ (v. 14), **Tilaka** notes the variant _kṛtārthāḥ_ (“having fulfilled their father’s commands”).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवतायतनानि पुरगृहदेवतायतनानि ताः सर्वा राजसुताः स्नुषाः सर्वा राजपत्न्यः प्रत्यपूजयन्प्रणामयन्ति स्म । अभिवाद्यानभिवादनार्हानभिवाद्य नमस्कार्य ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मङ्गलालम्भनैः मङ्गलालङ्करणैः । देवतायतनानि गृहदेवताप्रतिमाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभीति । तदा पूजनकाले अभिवाद्यान् अभिवादनार्हान् अभिवाद्य भर्तृभिः सहिता  
+एव मुदिताः सर्वा राजसुताः रहो रेमिरे । चशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+५रेमिरे मुदिताः सर्वा भर्तृभिः सहिता रहः ।
+
+कृतदाराः ६कृताज्ञाश्च सधनाः ससुहृञ्जनाः ॥ १४ ॥
+
+अभिवादार्हाःअभिवाद्या । कृताज्ञाःअनुष्ठितपितृनियोगाः । सधनाःस्वस्वभोगोपयुक्तजीवाजीवधनसहिताः ॥ १४ ॥
+
+( देवतायतनानिगृहदेवतानामर्चागृहाणि, प्रत्यपूजयन्--गन्धपुष्पादिभिरपूजयन् । आयतनपूजामात्रे स्त्रीणामधिकारादिति भावःगो।)
+
+(२ यथार्हं।घ)
+
+(४ एतदनन्तरं ऽस्वं स्वं गृहमथा ऽ ऽसाद्य कुबेरभवनोपमम् । गोभिर्धनैश्च धान्यैश्च तर्पयित्वा द्विजोत्तमान्ङ।)
+
+(५ एतदनन्तरंकुमाराश्च महात्मानो वीर्येणाप्रतिमा भुवि । अधिकम्ङ)
+
+(६ कृतास्त्राश्चङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -691,6 +1114,24 @@ All those princesses swiftly offered worship at the temples of the family deitie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And having attained brides, and arms, with wealth and friends, those foremost of men, engaged in ministering to their father.
+
+And once on a time that descendant of Raghu, king Daśaratha addressed Bharata, saying,
+</details>
+
+<details><summary>Griffith</summary>
+
+Bright as Kuvera's pleasure-grounds, 
+With riches, troops of faithful friends,
+
+And bliss that wedded life attends: 
+Brave princes trained in warlike skill,
+
+And duteous to their father's will. At length the monarch called one morn
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -754,6 +1195,39 @@ Then after sometime that king Dasharatha, the legatee of Raghu-s, spoke to his a
 
 Both **Govindarāja** and **Śiromaṇi** highlight the poignant delicacy of Daśaratha’s words to Bharata: instead of saying “Go with him,” the king merely says, “Your maternal uncle Yudhājit is staying here, having come to take you” (_ayaṃ ... vasati, tvāṃ netum āgataḥ_), leaving “therefore go” unuttered because his heart shrinks from separation from his son (_gacchety anuktyā putraviyogāsahiṣṇutvaṃ rājñaḥ sūcitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कृतास्त्रा लब्धास्त्राः । ऽकृताज्ञाःऽ इति पाठेऽनुष्ठितपित्रभियोगाः ।
+
+वर्तयन्ति पितृक्तं कुर्वन्ति । नरर्षभा रामादयः । कस्यचित्कालस्य । अत्यये
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कृतदारा इति । पितरं शुश्रूषमाणाः वर्तयन्ति उज्जीवयन्ति, आह्लादयन्तीति यावत् । कृतास्त्राः लब्धास्त्राः । नरर्षभाः रामादयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कृतेति । कृतदाराः प्राप्तभार्याः कतास्त्राः प्राप्तमन्त्रास्त्रशस्त्राः  
+सधना नित्यधनविशिष्टाः ससुहृज्जनाः पितरं शुश्रूषमाणाः नरर्षभाः रामादयः  
+वर्तयन्ति वर्तन्ते णिजर्थो ऽविवक्षितः
+
+कस्यचिदिति । अथ अनन्तरं कस्यचित्कालस्यापगमे सतीति शेषः । रघुसत्तमो राजा  
+दशरथः केकयीपुत्रं सुतं स्वपुत्रं भरतमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कस्यचित्कालस्येति । अत्यय इति शेषः ॥ १५ ॥
+
+(७ एतदनन्तरंकालेकाले तु नीतिज्ञास्तोषयन्तो गुरुं गुणैः । अधिकंङ।)
+
+( वर्तयन्तिवर्तन्ते, णिजर्थो ऽविवक्षितः।शि)
+
+(८ एतदनन्तरंअभिवादयितुं प्राप्तं श्यामं कमललोचनम् । अक्लिष्टकारिणं शूरं परसैन्यविमर्दनम् । विनयं देहयोगेन संप्राप्तमिव संस्थितम् । अधिकम्ङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -763,6 +1237,21 @@ Both **Govindarāja** and **Śiromaṇi** highlight the poignant delicacy of Da�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O son, this son of the king of the Kekayas your uncle, Yudhājit stay here, that hero, having come to take you over.
+</details>
+
+<details><summary>Griffith</summary>
+
+Prince Bharat, of Kaikeyí born, 
+And cried: 'My son, within our gates
+
+Lord Yudhájit thine uncle waits. The son of Kekaya's king is he,
+
+And came, my child, to summon thee.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -800,6 +1289,26 @@ now go with Yudhaajit. [1-77-16b, 17a]
 
 spoke to his son Bharata, the son of Kaikeyī (_bharataṃ kaikayīputram abravīd raghunandanaḥ_): “O my dear son, this son of the King of Kekaya is staying here (_ayaṃ kekayarājasya putro vasati putraka_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ब्रह्मत्वेन सर्वलोकप्रभुत्वम् ।  
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे षट्सप्ततितमः सर्गः ।  
+रामे परशुरामे । प्रशान्तो गतक्रोध आत्मा चित्तं यस्य । हस्ते स्वहस्ते स्थितं धनुर्वरुणाय देवैः सह कौतुकदर्शनार्थमन्तरिक्षे स्थिताय ददौ । न्यासात्मनेति शेषः । वरुणस्याप्रमेयत्वं भृगवे साक्षाद्ब्रह्मविद्याप्रदत्वात् । इदं च तैत्तिरीयोपनिषदि स्पष्टम् ।  
+मातुलस्तवैति । अतस्तन्नगरं गत्वागच्छेति शेषः । एतद्वाक्यम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह अयमिति । हे पुत्रक हे वीर त्वा त्वामानेतुमागतः केकयराजस्य  
+पुत्रः तव मातुलो ऽयं युधाजित् वसति । अत्र गच्छेत्यनुक्त्या  
+पुत्रवियोगासहिष्णुत्वं राज्ञः सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मातुलस्तवेति । अतो गत्वा ऽ ऽगच्छेति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -809,6 +1318,17 @@ spoke to his son Bharata, the son of Kaikeyī (_bharataṃ kaikayīputram abrav�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing these words of Daśaratha, Kaikeyī’s son, Bharata; prepared for the journey, together with Śatrughna.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then Bharat for the road prepared, 
+And with S'atrughna forth he fared.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -854,6 +1374,19 @@ to Kekaya province. [1-77-17b, 18a]
 
 “your heroic maternal uncle Yudhājit has come to take you (_tvāṃ netum āgato vīro yudhājin mātulas tava_).” Hearing these words of Daśaratha, Bharata, the son of Kaikeyī,
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+श्रुत्वेति । तदा राजोक्तिकाले दशरथस्य एतद्वचनं श्रुत्वा शत्रुघ्नसहितः  
+केकयीसुतो भरतः गमनाय अभिचक्राम
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एतदिति । वाक्यमिति शेषः ॥ १७ ॥
+
+(१ एतदनन्तरं ऽप्रार्थितस्तेन धर्मज्ञ मिथिलायामहं तदा । ऋषिमध्ये तु तस्य त्वं प्रीति कर्तुमिहार्हसि ॥ इत्यधिकम्ङ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -863,6 +1396,17 @@ to Kekaya province. [1-77-17b, 18a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having greeted his father, and Rāma of unflagging energy, and his mother, that foremost of men, the heroic (Bharata) departed with Śatrughna.
+</details>
+
+<details><summary>Griffith</summary>
+
+First to his sire he bade adieu, 
+Brave Ráma, and his mothers too.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -918,6 +1462,26 @@ prepared to depart in the company of Śatrughna (_gamanāyābhicakrāma śatrugh
 
 Preparing to depart with Śatrughna, Bharata takes leave of his father and of Śrī Rāma, whom Vālmīki calls _akliṣṭakāriṇam_—one who accomplishes the mightiest deeds without effort or causing distress to anyone (_akliṣṭaṃ kasyāpi duḥkhaṃ yathā na bhavati tathā kartāram_, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अक्लिष्टं कस्यापि दुःखं यथा न भवति तथा कर्तुं शीलमस्य तं रामम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आपृच्छ्येति । वीरः नरश्रेष्ठः शत्रुघ्नसहितो भरतः पितरमक्लिष्टकारिणं रामं  
+च मातृ़श्च आपृच्छ्यैव ययौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अक्लिष्टंकस्यापि दुःखरहितं यथा भवति तथा कर्तुं शीलमस्त्यस्येति तथा ॥ १८ ॥
+
+( १८ सर्गे रामलक्ष्मणयोरिव भरतशत्रुघ्नयोः सौभ्रात्रातिशयः प्रत्यपादि।)
+
+(ऽअक्लिष्टव्रतधर्मज्ञःऽ इत्यादाविव विनैव क्लेशं उत्साहेनानायासतः सर्वं कर्तुं समर्थ इति वा ऽर्थः)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -935,6 +1499,17 @@ After Bharata and Śatrughna depart with Yudhājit to Kekaya, Rāma and Lakṣma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And having Bharata as well as Śatrughna, the heroic Yudhājit, with a delighted heart, entered his own city; and his father rejoiced exceedingly.
+</details>
+
+<details><summary>Griffith</summary>
+
+Lord Yudhájit with joyful pride 
+Went forth, the brothers by his side,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -982,6 +1557,12 @@ and of his mothers as well, that best of men departed accompanied by Śatrughna 
 
 This Southern Recension sequence sets the stage for _Ayodhyākāṇḍa_ by narrating how Bharata and Śatrughna travel with Yudhājit to Kekaya, gladdening their maternal grandfather King Aśvapati (_tasya pitā kekayarājo ’pi tutoṣa_, **Śiromaṇi**), while Rāma and Lakṣmaṇa remain in Ayodhyā serving Daśaratha and administering civic affairs.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+युधाजिदिति । भरतं शत्रुघ्नं च प्राप्पय प्रहर्षितो वीरो युधाजित्स्वपुरं  
+प्राविशत् तेन तस्य पिता तुतोष । हो हेतौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -991,6 +1572,20 @@ This Southern Recension sequence sets the stage for _Ayodhyākāṇḍa_ by narr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And on Bharata having departed Rāma and the exceedingly mighty Lakṣmaṇa, tended their sire resembling a celestial.
+</details>
+
+<details><summary>Griffith</summary>
+
+And reached the city where he dwelt: 
+And mighty joy his father felt.
+
+Ráma and Lakshman honoured still 
+Their godlike sire with duteous will.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1030,6 +1625,12 @@ and programs of his godly father for an ideal-sovereignty. [1-77-20b, 21a]
 
 and entered his own city, whereat his father (King Aśvapati) rejoiced (_svapuraṃ prāviśad vīraḥ pitā tasya tutoṣa ha_). After Bharata had departed (_gate ca bharate_), Rāma and the mighty Lakṣmaṇa (_rāmo lakṣmaṇaś ca mahābalaḥ_)
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गत इति । भरते गते सति महाबलो रामो लक्ष्मणश्च देवसङ्काशं पितरं तदोचितकाले  
+पूजयामासतुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1039,6 +1640,11 @@ and entered his own city, whereat his father (King Aśvapati) rejoiced (_svapura
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And paying the utmost regard to the command of his father, Rāma discharged all the duties of the city, having for his object the pleasure or welfare (of the citizens).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1061,6 +1667,38 @@ and entered his own city, whereat his father (King Aśvapati) rejoiced (_svapura
 
 honored and served their father, who resembled a god (_pitaraṃ devasaṃkāśaṃ pūjayām āsatus tadā_). Placing his father’s command at the forefront (_pitur ājñāṃ puraskṛtya_), Rāma attended in every way to all the affairs of the citizens (_paurakāryāṇi sarvaśaḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रियाणीहितानि । हितानि पर्यन्ते इष्टजनकानि पौराणाम् । परममत्यन्तं यन्त्रितः श्रुतिस्मृतिमर्यादालङ्घी ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रियाणि इष्टप्राप्तिरूपाणि । हितानि अनिष्टनिवर्तकानि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पितुरिति । पितुः आज्ञां पुरस्कृत्यैव प्रियाणि मनोहराणि हितानि अपकारकाणि  
+सर्वशः पौरकार्याणि धर्मात्मा रामो नित्यं चकार । एकश्चकार एवार्थे  
+एकश्चकारो नित्यार्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पितरं देवसंकाशं पूजयामासतुस्तदा ।
+
+पितुराज्ञां पुरस्कृत्य पौरकार्याणि सर्वशः ॥ २० ॥
+
+चकार रामो धर्मात्मा प्रियाणि च हितानि च ।
+
+मातृभ्यो मातृकार्याणि १कृत्वा परमयन्त्रितः ॥ २१ ॥
+
+परमंअत्यन्तं यन्त्रितःश्रुतिस्मृतिमर्यादानतिलंघी । गुरुकार्याणीति । गुरूचितशुश्रूषादिकार्याणीति यावत् ॥ २१ ॥
+
+(१ राज्ञाङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1070,6 +1708,12 @@ honored and served their father, who resembled a god (_pitaraṃ devasaṃkāśa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Two constant guides for Ráma stood, 
+His father's wish, the people's good.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1119,6 +1763,23 @@ accomplishing all that was both pleasing and beneficial to them (_cakāra rāma�
 
 **Tilaka** distinguishes _priyāṇi_—actions that bring immediate joy (_dṛṣṭahitāni_)—from _hitāni_, actions conducive to lasting welfare (_paryante sukhajanakāni_). All three commentators gloss _paramayantritaḥ_ as strictly observant of the bounds of Śruti and Smṛti (_śrutismṛtimaryādānatilaṅghī_, **Tilaka** and **Govindarāja**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गुरूणां तद्विषये परमयन्त्रितः । गुरुकार्याणि गुरुसंवन्धि शुश्रूषादीनि । नैगमा वणिजः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मातृभ्य इति । अन्ववैक्षत अनुसन्दधे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मातृभ्य इति । परमयन्त्रितः शास्त्रानुरोधित्वादतिसङ्कुचितवृत्तिः रामः  
+मातृकार्याणि काले काले कृत्वा गुरूणां गुरुकार्याणि महान्त्यपि कृत्यानि  
+अन्ववैक्षत विचार्याकरोदित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1128,6 +1789,28 @@ accomplishing all that was both pleasing and beneficial to them (_cakāra rāma�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And heedfully rendering every service to his mothers, he on proper occasions observed the duties pertaining to his superiors.
+
+Daśaratha was exceedingly delighted; as also the Brāhmaṇas, and the traders, and the inhabitants generally, at the conduct and behaviour of Rāma.
+</details>
+
+<details><summary>Griffith</summary>
+
+Attentive to the general weal 
+He thought and wrought to please and heal,
+
+His mothers too he strove to please 
+With love and sonly courtesies.
+
+At every time, in every spot, 
+His holy guides he ne'er forgot.
+
+So for his virtues kind and true 
+Dearer and dearer Ráma grew
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1158,6 +1841,27 @@ he attentively oversaw the service due to his preceptors at every proper season 
 
 **Tilaka** and **Govindarāja** gloss _gurukāryāṇi_ as sacrificial rites, pious austerities, and personal attendance upon elders (_gurusaṃbandhīṣṭatapādīni_), and _naigamāḥ_ as the merchant guilds of the city (_vaṇijaḥ_). By his noble disposition (_śīlavṛttena_), Rāma wins the hearts of king, Brāhmaṇas, merchants, and countryfolk alike.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विषयवासिनः । प्रीता इति शेषः । तेषां चतुर्णां पुत्राणां मध्ये सत्यपराक्रमो राम एवातियशाः । भूतानां मध्ये स्वयंभूरिव गुणवत्तरो बभूवेत्युत्तरेणान्वयः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमिति एवंविधेन रामस्य शीलवृत्तेन । नैगमाः पौराः, दशरथादयश्च प्रीताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । रामस्य शीलवृत्तेन दशरथः प्रीतः एवं नैगमा ब्राह्मणाः प्रीताः तथा  
+सर्वे विषयवासिनः प्रीताः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तथा नैगमाःवणिजः । विषयवासिन इति । प्रीता इति विपरिणामः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1167,6 +1871,17 @@ he attentively oversaw the service due to his preceptors at every proper season 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Rāma having truth for prowess, by virtue of his excellence appeared to everyone the most meritorious of (Daśaratha’s son) like to the self create Himself to all being.
+</details>
+
+<details><summary>Griffith</summary>
+
+To Das'aratha, Bráhmans, all 
+In town and country, great and small.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1209,6 +1924,25 @@ and even to all of the living beings in the world, as the Self-Created Brahma. [
 
 and all the inhabitants of the realm by Rāma’s noble character and conduct (_rāmasya śīlavṛttena sarve viṣayavāsinaḥ_). Among them all, Rāma of unfailing prowess shone with preeminent glory in the world (_teṣām atiyaśā loke rāmaḥ satyaparākramaḥ_),
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तेषामिति । तेषां ब्राह्मणादीनां रामो गुणवत्तरः प्रियतरो बभूव
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेषामिति । सत्यपराक्रमः स्वयं भवति प्रादुर्भूततां प्राप्नोतीति स्वयम्भूः  
+रामः लोके भूतानां प्रादुर्भावं प्राप्तानां मध्ये अतियशाः गुणवत्तरश्च  
+बभूव । इवश्चार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तेषां चतुर्णां मध्ये सत्यपराक्रमः राम एव लोके गुणवत्तरःअतिशयेनानन्तकल्याणगुणसम्मतो बभूव । यथा भगवान् स्वयम्भूः देवासुरान्तसकलसंसारिणां साधारण्येन निस्तुलाधिकजाग्रन्निर्मलनिसर्गभूमविद्यैश्वर्यानन्दवैभवेन सज्जनसाधारणनिरयभरणस्वर्गप्रापणपरमापवर्गान्तसकलपुरुषार्थसाक्षात्साधकत्वेन सर्वसम्मतसर्वोपसेव्यानन्तकल्याणगुणो भवति, उपादानत्वेन सर्वात्मकत्वाच्च सर्वसम्मतसच्चिदानन्दतत्त्वतत्स्वरूपत एवाविवादतस्सर्वलोकसम्मतविद्यैश्वर्यादिगुणो भवति तथेत्यर्थः ॥ २३ ॥
+
+(२ वृत्ताभ्यांङ)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1226,6 +1960,20 @@ Like Svayambhū Brahmā among beings, Rāma shines supreme in virtue and delight
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+In the company of Sītā, the wise Rāma, bending his mind to Sītā, with his heart dedicated to her, passed many a season in delight.
+</details>
+
+<details><summary>Griffith</summary>
+
+And Ráma by his darling's side 
+Saw many a blissful season glide,
+
+Lodged in her soul, each thought on her, 
+Lover, and friend, and worshipper.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1292,6 +2040,56 @@ and became preeminent in virtues like the self-existent Brahmā among all living
 
 **Tilaka** notes that _bahūn ṛtūn_ refers to the twelve years of conjugal felicity in Ayodhyā before the exile (_dvādaśavarṣāṇīty arthaḥ_, citing _Padma Purāṇa_). Why is Sītā first dear to Rāma as _dārāḥ pitṛkṛtāḥ_? Because a bride bestowed with a father’s sanction in a _brāhma_-like rite is supremely praiseworthy in _dharma_ (_sa vivāha eva sarvathā ślāghyaḥ_, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बहूनृतून् । द्वादशवर्षाणीत्यर्थ इति बहवः ।
+
+मनस्यनुकूलमनस्कः । अतएव तद्गतमना नित्यं सीतागतमनाः । तस्या हृदि समर्पितः । संबन्धसामान्ये षष्ठी । तयेत्यर्थः । एतेन परस्परानुरागो दर्शितः । पितृकृता ब्राह्मविवाहसदृशविवाहेन पितृदत्ताः । स विवाह एव सर्वथा श्लाघ्य इति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं धर्मपरतां रामस्योक्त्वा धर्माविरुद्धकामाभिरतिं  
+दर्शयति--रामस्त्वित्यादिना श्लोकचतुष्टयेन । रामस्तु तुशब्देन  
+पूर्वस्माद्वैलक्षण्यमुच्यते । पितृशुश्रूषणधर्मप्रवर्तनदेवताराधनादिकं हि  
+पूर्वमुक्तम् । स एवं कर्ता सम्प्रति वात्स्यायनमभ्यस्य कामतन्त्रपरो ऽभूत्  
+। सीतया अयोनिजया "सहयुक्ते ऽप्रधाने" इति तृतीया ।  
+स्वाभाविकसौन्दर्यसमृद्ध्यैवावतीर्णापि भोगस्रोतस्यप्रधानाभूदिति रामस्य  
+प्रावण्यातिशयः(?) प्रदर्शितः । विजहार । परस्मैपदेन फलापर्यवसायितोच्यते ।  
+"स्वरित़ञितः कर्त्रभिप्राये क्रियाफले" इति विहाररूपक्रियाफलस्य  
+कर्तृगामित्वे ह्यात्मनेपदमेव भवेत् । तथा च चिरतरविहारोपि  
+भोगोपोद्घातकेलितां नातिशेत इति भावः । बहूनृतून् । अत्यन्तसंयोगे द्वितीया  
+। तया भोगनैरन्तर्यं सूच्यते । बहून् ऋतूनित्युक्तं न तु वत्सरानिति । तेन  
+तत्तदृतूचितभोगोपकरणैर्भोगान् स बुभुज इत्युक्तम् । मनो ऽस्यास्तीति मनस्वी  
+। भूमार्थे मत्वर्थीयः । तथा च संश्लेषदशायां सीतासङ्कल्पमप्यतिशय्य  
+भोगस्रोतः प्रवर्तयितेत्यर्थः । नित्यं तद्गतः तस्यां गतः "सप्तमी--" इति  
+योगविभागात्समासः । जातिगुणवदपृथक्सिद्धतया तदेकरसो ऽभूदित्यर्थः । सर्वदा  
+तदासक्तचित्तो ऽभूदिति भावः । तस्या हृदि नित्यं समर्पितः, सीतापि  
+रामकृततत्तद्व्यापारेण वशीकृता तदायत्तचित्तासीत् । नित्यं सुचिरं भोगे ऽपि  
+सद्यःसङ्गतेव निरवधिकप्रेमभारभरिताभूदित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+राम इति । तद्गतः तद्गतान्तःकरणः । तस्याः सीतायाः हृदि समर्पितः । यद्वा तद्गतः तद्गतमना रामः तां हृदि समर्पयदित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राम इति । रामः सीतयैव साकं बहून् ऋतून् विजहार । चशब्द एवार्थे
+
+विहाराकारमाह मनस्वीति । तस्यां सीतायामेव गतं नित्यं संलग्नं मनो यस्य अत  
+एव मनस्वी निश्चलचित्तो रामः तस्याः तया सीतया हृदि समर्पितः संस्थापित  
+इवेत्यर्थः । पितृकृताः पित्रा समर्पिताः प्रिया अतिप्रीतिविषयीभूता रामस्य  
+दाराः सीतापि रामस्पय रामेण इत्यनेन प्रकारेण हृदि समर्पितेति  
+लिङ्गविपरिणामेनात्रान्वयः । तुशब्दो ऽप्यर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मनस्वीअनुकूलमनस्कः । अतः तद्गतःतया सीतया अभिगतःनित्यसेव्यमानः आस्थान्यवस्थानादिना असन्निधाने ऽपि तस्य हृदि तया नित्यं समर्पितःसततोत्कण्ठितो भवति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1302,6 +2100,32 @@ and became preeminent in virtues like the self-existent Brahmā among all living
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Rāma’s beloved Sītā, as having been bestowed upon him by his sire, by her loveliness, and her perfections as much as by her loveliness, went on enhancing his joy.
+</details>
+
+<details><summary>Griffith</summary>
+
+He loved her for his father's voice 
+Had given her and approved the choice:
+
+He loved her for each charm she wore 
+And her sweet virtues more and more.
+
+So he her lord and second life 
+Dwelt in the bosom of his wife,
+
+In double form, that, e'en apart, 
+Each heart could commune free with heart.
+
+Still grew that child of Janak's race, 
+More goddess-fair in form and face,
+
+The loveliest wife that e'er was seen, 
+In mortal mould sweet Beauty's Queen.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1370,6 +2194,70 @@ thoughts in their heart of hearts, just by their hearts. [1-77-27b, 28a]
 
 **Govindarāja** explains that while Rāma’s love for Sītā sprang from two sources—filial respect for his father’s choice and her beauty and virtue—Sītā’s love for Rāma was twice as intense (_dviguṇam_) because it arose solely from his nature as her husband. Thus their hearts read each other’s unspoken thoughts (_iṅgitena_, **Govindarāja**) directly through the heart (_svahṛdayena_, **Tilaka**; _buddhyā_, **Śiromaṇi**; _tarkeṇa_, **Govindarāja**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नैतावदेव, किंतु गुणाद्विकतकारित्वपातिव्रत्यादिरूपात, रूपं सौन्दर्यं तद्रूपाद्गुणाच्च, भूयोऽधिकं रामस्य प्रीतिर्वर्धते स्म । तस्याश्च हृदये गुणाद्रूपगुणाच्च भर्ता द्विगुणं परिवर्तते स्म ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रिया तु सीता रामस्य दाराः पितृकृता इति ।
+
+नित्यं तद्गत इत्यत्र हेतुमाह--प्रियात्विति । तुरवधारणे । पितृकृता दारा  
+इति हेतोरेव रामस्य सीता प्रियासीत् । तर्हि सीतावैलक्षण्यमकिञ्चित्करम्,  
+नेत्याह--गुणात् भर्तृशुश्रूषणादिगुणात् । रूपस्य देहस्य गुणात्  
+सौन्दर्यात् । अपिशब्दो ऽनुक्तसमुच्चयार्थः । अभिजात्यादिभिश्च  
+प्रीतिर्भूयो ऽभ्यवर्द्धत । रामस्य सीतायामित्यर्थसिद्धम् । अतो बहूनृतून्  
+विजहारेत्यन्वयः
+
+अथ रामस्येव सीताया अपि रामे निरन्तरानुरागं दर्शयन् तस्या हृदि नित्यं  
+समर्पित इत्युक्तं विवृणोति--तस्याश्चेति । तस्या भर्ता रामश्च । हृदये  
+सीताया हृदये । द्विगुणं यथा भवति तथा परिवर्तते, रामाद्द्विगुणा प्रीतिः  
+सीताया रामे ऽभूदित्यर्थः । यथा रामस्य सीतायां प्रीतिः पितृकृतदारत्वकृता  
+सौन्दर्यकृता च, एवं रामे ऽपि सीतायाः प्रीतिर्नोभयकृता, किन्तु  
+भर्तृत्वमात्रकृता ।
+
+वक्ष्यत्यनसूयां प्रति सीता-- "यद्यप्येष भवेद्भर्ता ममार्ये वृत्तवर्जितः  
+। अद्वैधमुपचर्तव्यस्तथाप्येष मया भवेत् ॥ " इत्यादि। अनेन  
+गुणादित्युक्तरामविषयानुरागो विवृतः। एतादृशानुरागो रामेण कथं विज्ञायत  
+इत्यत्राह अन्तरिति। अन्तर्जातं सीताहृद्गतमपि हृदयगूढभावम्, अनुरागमिति  
+यावत्। हृदा तर्केण, अनुभावैरिति यावत्। व्यक्तमाख्याति जानाति। चक्षिङः  
+ख्याञादेशः सार्वधातुकेऽप्यार्षः। तस्य दर्शनार्थत्वं चख्युरित्यादौ  
+सिद्धम्। परकीयहृदयं कथं व्यक्तीभवतीत्यपेक्षायां तत्रैव सर्वदा  
+परिवर्तमानत्वात् इत्युक्तं पूर्वार्धे
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रिया त्वति । सीता रामस्य पितृकृता दारा इति गौरवेण प्रिया बभूव । पितृकृतविवाहः श्लाघनीयः । गुणाद्रूपगुणाच्चेति । गुणाच्छन्दानुवर्तनात् रूपगुणात् सौन्दर्यातिशयाच्च प्रीतिर्भूयो ऽभ्यवर्द्धत
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गुणादिति । गुणात् परस्परमतिशयसौशील्यसौन्दर्यादेः रूपगुणान्  
+परस्परनिष्ठरूपस्वरूपगुणाच्च प्रीतिः परस्परं प्रेम भूयो ऽत्यन्तमभिवर्धते  
+अत एव भर्ता रामः तस्याः सीतायाः हृदये द्विगुणं द्वयोरुक्तगुणयोः समाहारः  
+परिवर्तते । गुणवत्त्वेनैव रूपेण परिवर्तते चशब्देन सापि तस्य हृदि  
+गुणवत्त्वेनैव रूपेण परिवर्तते इत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सीता रामस्य पितृकृता दारा इति तु विशिष्य प्रिया भवति । उत्तमस्त्रीत्वादेव स्वतः प्राप्ता प्रीतिस्सीतायां पितृकृतत्वेन बहुमाननास्पदभूता चाभूदित्यर्थः । न केवलं पितृकृतेति प्रीतिः, अपि तु गुणात्इष्टशिष्टहितकारित्वादिपातिव्रत्यगुणात् । रूपंआत्मीयनिस्तलाधिकसौन्दर्यात्मकगुणस्तथा । भूयःअभ्यधिकं रामस्यास्यां प्रीतिरवर्धत ॥ २५ ॥
+
+( तस्यां गतःइति वा ऽर्थः)
+
+(३ तद्गतमनाःङ)
+
+(अत्र पितृपदेन दशरथो विवक्षितः । अथवा ऽइयं सीता मम सुताऽ इत्यादिना सीतायाः जनकेन दानात् पिता ऽत्र सीतापिता विवक्षितः । सीताविवाहस्य स्वयंवरत्वव्यावृत्तये इदं विशेषणम् । यद्यपि अयोध्याकाण्डान्ते--अनसूयया सीतां प्रति तत्स्वयंवरवृत्तान्त एव पृष्टः, अथापि सीता ऽमम पित्रा त्वहं दत्ताऽ इत्येवं प्रत्यवोचत् । एवञ्च सीताविवाहः वीर्यशुल्कप्रधानः गौणः स्वयंवर इति ॥ )
+
+(१ इवङ)
+
+तस्याश्च हृदये भर्ता रामः गुणाद्रूपगुणाच्च द्विगुणं परिवर्तते स्म । उभयोः परस्परोङ्गितज्ञानं स्नेहमूलकं प्रदर्श्यते--अन्तरित्यादि । तस्य रामस्यान्तर्जातमपि हृदयंहार्दाभिप्रायं मैथिली हृदास्वहृदयेन ज्ञात्वा भूयःअभ्यधिकं व्यक्तं विशेषेणैव एवमेवेति विविच्य आख्याति स्म । एवं सो ऽपि सीतायाः ॥ २६ ॥
+
+(२ एतदनन्ततरं--तथैव रामस्सीताया प्राणेभ्यो ऽपि प्रियो ऽभवत् । हृदयं त्वेव जानाति प्रीतियोगं परस्परम् ॥ अधिकम्ङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1380,6 +2268,13 @@ thoughts in their heart of hearts, just by their hearts. [1-77-27b, 28a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And her lord came to exercise a double influence on her heart.
+
+And by her own heart, the daughter of Janaka, Mithilā’s lord, resembling a goddess in grace, and like to Śrī (goddess of wealth) herself in loveliness, completely read his inmost sentiments.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1422,6 +2317,51 @@ traits and characteristics, Seetha is rejoicing the heart of Rama. [1-77-28b, c]
 
 Even the unspoken thought hidden within, her heart clearly communicated to his heart by inner intuition (_antargatam api vyaktam ākhyāti hṛdayaṃ hṛdā_); for Maithilī, the daughter of Janaka—equal to the goddesses in beauty, Sītā, like Goddess Śrī herself in bodily form (_devatābhiḥ samā rūpe sītā śrīr iva rūpiṇī_)—knew his innermost heart even more deeply (_tasya bhūyo viśeṣeṇa_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्य रामस्यान्तर्गतं हृदयं हृदयाभिप्रायं मैथिली हृदा स्वहृदयेन भूयोऽधिकं विशेषेण मैथिलीजनकात्मजारूपिणी श्रीरिव रूपे देवताभिः समा सीतातख्याति जानाति । अतो ज्ञायते भर्ता तद्धृदयस्थ इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामवत् सीतापि रामहृदयं विशेषेण व्यक्तं वेत्तीत्याह--तस्येति । तस्य  
+रामस्य हृदयं सीता भूयो विशेषेण रामादतिरिक्तं जानातीत्यर्थः । रामो  
+यादृशभोगमभिलषति तदिङ्गितेन ज्ञात्वा स्वयं तदनुरूपा भवति, नतु  
+तदतिरिक्तभोगमभिलषते । एवं रामो ऽपीति भावः । रामादप्यतिशयेन सीतायाः  
+कान्तेङ्गितपरिज्ञाने हेतुचतुष्टयमाह मैथिलीत्यादि ।  
+देशस्वभावाद्वंशस्वभावाच्च सूक्ष्मज्ञा । देवताभिः समेति प्रागल्भ्यमुच्यते  
+। रूपे विषये रूपिणी सर्वैर्दृश्यमानरूपवती श्रीरिव स्थिता । अनेन  
+सहजबुद्धिविशेषो दर्शितः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्याश्चेति । भर्ता रामः, हृदयम् अभिप्रायम्, हृदा मनसा, व्यक्तमाख्याति जानाति । इदमुत्तरश्लोकस्य शेषः । तस्य हृदये मैथिली भूयो ऽपि विशेषेण अतिशयेन । एतदुक्तं भवति परस्परहृदयान्तर्वर्तनेन परस्परस्वभावमुभौ जानाते इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अन्तर्गतमिति । विशेषेण विशिष्टगुणादिना विशिष्टा सीता किञ्च या विशेषेण  
+लक्ष्म्यादितो ऽपि परतया विद्यमाना मैथिली मिथिलोद्भवा जनकात्मजा सीता रूपे  
+देवताभिः समा श्रीरिव रूपिणी कविभिर्वण्यत इति शपः । सा हृदा बुद्ध्या  
+अन्तर्गतं हृदये निवेशितमप्यभिप्रायं तस्य रामस्य समीपे व्यक्तं यथा भवति  
+तथा भूयो ऽत्यन्तमाख्याति कथयति । हृत् आश्रितसन्तापनाशको ऽयं रामो ऽपि  
+आख्याति । सार्धश्लोक एकान्वयी
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+देवताभिस्समेति । मानुषावतारे ऽपीति शेषः । अत एव श्रीरिवेति उपमा ऽपि श्रिया एव सत्या । अत एवोत्तरश्लोकोपमा ऽप्युभयोः
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये चतुर्विंशतिसहस्रिकायां संहितायां बालकाण्डे सप्तसप्ततितमः सर्गः
+
+समाप्तश्च बालकाण्डः
+
+--
+
+१अदुःखमानः (२८ १२) सर्गः ॥ २८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1433,6 +2373,20 @@ Even the unspoken thought hidden within, her heart clearly communicated to his h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And experiencing delight, Rāma, receiving the Rājarṣi’s daughter, exercising her own will—the excellent princess—looked graceful, even like the lord Viṣṇu the chief of celestials on being joined with Śrī.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then shone the son Kaus'alyá bore, 
+With this bright dame allied,
+
+Like Vishnu whom the Gods adore, 
+With Lakshmi by his side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1502,6 +2456,100 @@ United with that peerless princess who was wholly devoted to him in love (_tayā
 **77.29 (vibhuḥ śriyā viṣṇur ivāmareśvaraḥ — Vaṃśastha Finale)**
 
 Crowning _Bālakāṇḍa_, Vālmīki compares Śrī Rāma and Sītā to Lord Viṣṇu, ruler of the immortals, united with Goddess Śrī—where **Govindarāja** notes that the simile rests solely on their incarnate distinction of form (_mūrtibhedenopamānatvam_), for Rāma and Sītā are none other than Nārāyaṇa and Lakṣmī themselves.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभिकामया स्वविषयेच्छावत्या स्वेच्छाविषयया च समेयिवान्संयुक्तः । विभुर्विभुत्वशक्तिमान् । अमरेश्वरो विष्णुः श्रियेव । ऽतत्र द्वादशवर्षाणि राघवः सह सीतया । रमयामास धर्मात्मा नारायण इव श्रिया ॥ ऽ इति पाद्म उक्तम् । एकोनषोडशवर्षस्य विश्वामित्रेण नयनात्पञ्चदशवर्षसमाप्तौ विवाह इति बोध्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे आदिकाव्ये वाल्मीकीये चतुर्विंशत्सहस्रिकायां  
+संहितायां श्रीमद्बालकाण्डे सप्तसप्ततितमः सर्गः ॥ ७७ ॥
+
+एवमनवधिकमन्योन्यानुरागमुपपाद्य तदनुरूपं भोगं दर्शयति--तयेति ।  
+राजर्षिसुतः महाराजसुतत्वेन निरवधिकभोगोपकरणवान् । उत्तमराजकन्यया ततो  
+ऽप्यधिकतदुपकरण्ावत्या । रामः रमयिता । अभिरामया ततो ऽप्यतिशयेन रमयित्र्या  
+। सः अतिशयितकामः । अतिकामया रामादप्यधिककामयेत्यर्थः । तया सीतया ।  
+समेयिवान् सम्यगेयिवान् । एकीभावेन संश्लिष्टः  
+स्वयङ्ग्रहाश्लेषविषयीभूतःसन् "लीनेव प्रतिबिम्बितेव लिखितेवोत्कीर्णरूपेव  
+च प्रत्युप्तेव च वज्रलेपघटितेवान्तर्निखातेव च । सा नश्चेतसि कीलितेव  
+विशिखैश्चेतोभुवः पञ्चभिश्चिन्तासन्ततितन्तुजालनिबिडस्यूतेव लग्ना प्रिया  
+॥ " इतिवत्। विभुः प्रत्यालिङ्गनादिसमर्थः। अमरेश्वरो विष्णुः आदिविष्णुः।  
+श्रियेव मूर्तिभेदेनोपमानत्वम्। अतीव अतिशयेन शुशुभे रेजे। तुल्यानुरागस्य  
+अतिशयितस्त्रीकामस्य। भोगसमृद्धिहेतुत्वादिति भावः
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने सप्तसप्ततितमः सर्गः ॥ ७७ ॥
+
+॥ इति श्रीमद्बालकाण्डः समाप्तः ॥ ॥ श्रीरस्तु ॥
+
+वेदे शास्त्रेषु वादेप्यनितरसुलभां कीर्तिमाटीकमानः  
+काव्यालङ्कारनाट्यप्रभृतिषु पटुधीः कोपि टीकाविधाने । शुद्धान्तः  
+पद्मशुद्धान्तितमधुमथनः शुद्धसत्त्वैकमूर्तिर्गोविन्दार्यो विचार्य्य  
+व्यतनुत विमलां बालकाण्डस्य टीकाम् ॥ श्रीरघुनन्दनपरब्रह्मणे नमः ॥ ॥ इति  
+श्रीरामायणे बालकाण्डः समाप्तः ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तथा स इति । अभिरामया अभिरूपया अतिकामया अनुरक्तया भर्तरि अतिस्नेहया तया समेयिवान् सङ्गतः । अमरेश्वरो विष्णुः श्रियेव शुशुभ इति सम्बन्धः
+
+इति श्रीपरमहंसपरिव्राजकाचार्य श्रीनारायणतीर्थशिष्यश्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां सप्तसप्ततितमः सर्गः ॥ ७७ ॥
+
+महेशतीर्थरचिता रामपादसमर्पिता । श्रीबालकाण्डव्याख्येयं समाप्ता तत्त्वदीपिका ॥ ॥ इति श्रीरामायणे बालकाण्डः समाप्तः ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तयेति । अभिकामया अभितः कामो यस्यास्तयोत्तमराजकन्यया तया सीतया समेयिवान्  
+रामो ऽतीव शुशुभे तत्र दृष्टान्तः अतिकामया श्रिया अमरेश्वरो  
+विभुर्विष्णुरिव
+
+श्रीमन्मैथिलराजराजतनयासंसेव्यमानं विभुं
+
+सीतापद्ममुखालिमार्यमयतामाज्यात्मजं यः स्वभाः ।
+
+सर्वव्यापकसच्चिदात्मकमयं ब्रह्माव्ययं तं मनो
+
+नित्यं येन तदीयनित्यचरणान् द्रक्ष्यामि मे चक्षुषा ॥ १ ॥
+
+वाल्मीकिरामायणबालाकण्डे टीका समाप्ता सविधे त्रिवेण्याः ।
+
+रामायणादिर्हि शिरोमणिः सा श्रीरामहर्षाय सदैव भूयात् ॥ २ ॥
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ बालकाण्डे  
+सप्तसप्ततितमः सर्गः ॥ ७७ ॥
+
+इति श्रीरामायणे बालकाण्डं समाप्तम् ।
+
+फ़्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+बालकाण्डे तु सर्गाणां कथिता सप्तसप्ततिः ।
+
+श्लोकानां द्वे सहस्रे च साशीतिशतकद्वयम् ॥
+
+यस्सर्वोपनिषव्द्याख्या मङ्गलाभरणं व्यधात् ।
+
+ब्रह्म जिज्ञासतां तस्मै नमो माधवयोगिने ॥
+
+( अमरेश्वरःविष्णुः श्रियेव, मूर्तिभेदेनोपमानत्वम्गो)
+
+( क पुस्तके अन्ते इदं पद्यमधिकं दृश्यते--
+
+दयानिधे राघव रामचन्द्र निरस्य पापानि ममाखिलानि ।
+
+त्वय्येव भक्तिं सुदृढां प्रयच्छ सैव प्रसूते सकलानभीष्टान् ॥ )
+
+(१ अजरमानःग)
+
+इति श्रीमद्रामायणामृतकतकटीकायां श्रीमन्माधवयोगिविरचितायां बालकाण्डे सप्तसप्ततितमः सर्गः
+
+बालकाम्डव्याख्या समाप्ता
 </details>
 </details>
 

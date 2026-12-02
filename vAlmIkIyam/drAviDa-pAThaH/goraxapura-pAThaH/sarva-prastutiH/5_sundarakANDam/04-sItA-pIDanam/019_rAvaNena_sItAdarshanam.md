@@ -82,6 +82,36 @@ tree in wind on seeing Ravana the king of rakshasas endowed with beauty and yout
 
 **2:** Merely upon beholding (_dṛṣṭvaiva_) Rāvaṇa, lord of _rākṣasas_, Vaidehī of fair hips (_varārohā_) trembled violently (_prāvepata_) like a plantain tree in a high wind (_pravāte kadalī yathā_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ततो दृष्ट्वा तत्र दूरदेशे एव दृष्ट्वा । ततः दर्शनानन्तरं प्रावेपतेति सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्मिन्नित्यादिश्लोकद्वयमेकान्वयम् । ततः रावणागमनानन्तरम् । तस्मिन्नेव  
+काले तदागमनानन्तरकाल एव । भूषणोत्तमभूषितं रूपयौवनसम्पन्नं रावणं ततो  
+दृष्ट्वैव तत्र दूरदेश एव दृष्ट्वा प्रावेपतेति संबन्धः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्मिन्नित्यादिश्लोकद्वयमेकं वाक्यम् । तस्मिन्नेव काले आगमनकाल एव । तं रावणम्
+
+ततो दृष्ट्वा तत्र दूरदेशे एव दृष्ट्वा । ततः दर्शनानन्तरं प्रावेपतेति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रावणदर्शनानन्तरकालिकं सीतावृत्तान्तमाह-- तस्मिन्नित्यादिभिः । तस्मिन्  
+हनुमत्प्लवनसंबन्धिनि काले एव राजपुत्री ततः सा सीता भूषणोत्तमभूषितं  
+ततस्तं रावणं दृष्ट्वैव प्रवाते कदली इव प्रावेपत । श्लोकद्वयमेकान्वयि ॥  
+५।१९।१,२ ॥
+
+ऊरुभ्यामिति । वरवर्णिनो सीता ऊरुभ्यामुदरं बाहुभ्यां पयोधरौ च छाद्य  
+आच्छाद्य रुदती सती उपविष्टा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -129,6 +159,21 @@ down crying.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Covering her belly with her thighs (_ūrubhyām udaraṃ chādya_) and her breasts with her arms (_bāhubhyāṃ ca payodharau_), the wide-eyed lady of fair complexion (_varavarṇinī_) sat weeping (_upaviṣṭā rudatī_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रुदत्युपविष्टाभूत् । भीतस्वभावोक्त्या स्वभावोक्तिरत्रालंकारः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रुदन्ती उपविष्टाऽभूत । भीतस्वभावोक्त्या स्वभावोक्तिरलङ्कारः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रुदन्ती उपविष्टा ऽभूत् । भीतस्वभावोक्त्या स्वभावोक्तिरत्रालङ्कारः
 </details>
 </details>
 
@@ -207,6 +252,37 @@ fallen down on earth being torn from the tree.
 
 **5:** Seated upon the bare, uncovered ground (_asaṃvṛtāyām āsīnāṃ dharaṇyām_), strict in her ascetic vows (_saṃśitavratām_), like a bough severed from a great tree and fallen to the earth (_chinnāṃ prapatitāṃ bhūmau śākhām iva vanaspateḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सन्नां शीर्णाम् । शीर्णनौस्थं जनमिवेत्यर्थः ।
+
+असंवृतायामास्तरणरहितायाम् । संशितव्रतां रावणवधाय तीक्ष्णं व्रतमिव कुर्वाणाम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दशग्रीव इति । सन्नां शीर्णाम् नावम् ।
+
+संशितव्रताम् अतितीक्ष्णव्रताम् । मलमण्डनचित्राङ्गीं मलमेव मण्डनं तेन चित्राङ्गीं कर्बुरगात्रीम्, तां ददर्शेति पूर्वेण सम्बन्धः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दशग्रीव इति । सन्नां शीर्णाम् नावम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दशेति । अर्णवे सन्नां निमग्नां नावमिव दुःखार्तां दुःखसागरे निमग्नाम् अत  
+एव दीनां संशितव्रतां देवादिरक्षणाय उग्रसंकल्पाम् अत एव छिन्नां भूमौ  
+प्रपतितां वनस्पतेः शाखामिव असंवृतायां धरण्यामासीनां मलमण्डनेन  
+मलरूपभूषणेन दिग्धं व्याप्तमङ्गं यस्याः अमण्डनां भूषणरहितां वैदेहीं  
+दशग्रीवो ददर्श । सार्धश्लोकद्वयमेकान्वयि ॥ ५।१९।४,५ ॥
+
+मृणालीति । पङ्कदिग्धा मृणाली इव विभाति न विभाति च सीतेति शेषः । अर्धं  
+पृथक्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -263,6 +339,27 @@ also.
 
 Her limbs smeared with grime as her only adornment (_malamaṇḍanadigdhāṅgīm_), worthy of ornaments yet unornamented (_maṇḍanārhām amaṇḍanām_)—like a lotus-stalk smeared with mud (_mṛṇālī paṅkadigdheva_), she both shines and shines not.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मलेन मण्डनस्थानेषु दिग्धाङ्गीं रूषिताङ्गीम् । ऽचित्राङ्गीम्ऽ इति पठित्वा मलरूपेण मण्डनेन चित्राङ्गीं कर्बुरामित्यर्थं तीर्थ आह । संन्यासित्वादुचितैव तस्य मलेऽपि मण्डनत्वबुद्धिः । ईदृशीं यां ददर्श सा पङ्कदिग्धा मृणालीव विभाति न विभाति च । स्वरूपशोभयातिमलावरणाच्च न विभातीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मलमण्डनचित्राङ्गीं मलरूपमण्डनेन चित्राङ्गीम्,  
+मलावृतामप्याश्चर्यावहदेहामित्यर्थः । मृणाली पङ्कदिग्धेवेत्यत्र  
+येत्यध्याहार्यम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+संशितव्रताम् अतितीक्ष्णव्रताम् । मलमण्डनचित्राङ्गीं मलमेव मण्डनं तेन चित्राङ्गीं कर्बुरगात्रीम्, तां ददर्शेति पूर्वेण सम्बन्धः ॥ ५।१९।५,६ ॥
+
+सङ्कल्पहयसंयुक्तैः सङ्कल्पाः एवमेवं करिष्यामीति विचाराः, त एव हयाः तत्संयुक्तैः मनोरथैः रामस्य समीपं यान्तीं गतामिव स्थिताम् ॥ ५।१९।७,८ ॥
+
+आविष्टां मणिमन्त्रादिभिरभिभूताम् । धूप्यमानां सन्तप्यमानाम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -316,6 +413,22 @@ as chariot tied with thoughts as horses.
 
 Journeying, as it were (_yāntīm iva_), to the side (_samīpam_) of Rāma, lion among kings and knower of the Self (_viditātmanaḥ_), by the chariots of her longing (_manorathaiḥ_) yoked with the steeds of her imagination (_saṃkalpahayasaṃyuktaiḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संकल्पस्तच्चिन्तनं तद्रूपाश्वसंयुक्तैर्मनोरथै रामसमीपं यान्तीमिव ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सङ्कल्पहयसंयुक्तैः सङ्कल्पाः एवमेवं करिष्यामीति विचारः, त एव हयाः तत्संयुक्तैः मनोरथैः रामस्य समीपं यान्तीं गतामिव स्थिताम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समीपमिति । संकल्पहयैः संकल्परूपाश्वैः संयुक्तैर्मनोरथैर्विदितात्मनः  
+सामान्यतः प्रसिद्धस्वरूपस्य रामस्य समीपं यान्तीमिव शुष्यन्तीमिव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -361,6 +474,16 @@ and sorrow not seeing the end of grief, following the will of Rama.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Wasting away (_śuṣyantīm_), weeping alone (_rudatīm ekām_), wholly absorbed in meditation and grief (_dhyānaśokaparāyaṇām_), beholding no end to her sorrow (_duḥkhasyāntam apaśyantīm_)—a lovely lady devoted to Rāma (_rāmāṃ rāmam anuvratām_);
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपश्यन्तीं तामिव ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दुःखस्यान्तमपश्यन्तीम्
 </details>
 </details>
 
@@ -416,6 +539,38 @@ like Rohini being fumigated by a smoke colored planet called Ketu.
 
 Writhing (_ceṣṭamānām_) like the bride of a serpent-lord subdued by a spell (_āviṣṭāṃ pannagendravadhūm iva_), and scorched with smoke like the constellation Rohiṇī afflicted by the comet-planet Dhūmaketu (_dhūpyamānāṃ graheṇeva rohiṇīṃ dhūmaketunā_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आविष्ट्रां
+
+पाठेऽप्ययमेवार्थः ।  
+२६ ॥ प्रमदानां क्रीडार्हं वनं प्रमदावनम् ।  
+२७ ॥ शङ्कुकर्णनामा तद्वनरक्षी राक्षसस्तेन विश्रवसः पुत्रो राक्षसो रावणो दृष्टः । नान्येन केनापि पुरुषेणेत्यर्थः ।  
+२९ ॥ यः पुरमध्ये पुरा शेते शायितः सोऽयमेवेत्यन्वयः । तस्माद्रावणोऽयमिति संचिन्त्यावप्लुतः । स्वाश्रितशाखाया अत्यूर्ध्वशाखान्तर इति शेषः ।  
+३० ॥ यद्यपि स समुद्रलङ्घनकर्ता, स मारुतात्मजो हनूमानुग्रतेजा तथापि तस्य रावणस्य तेजसा निर्धूतस्तस्य पुरोऽवस्थातुमशक्नुवन्पत्रे पत्रबहुले अतएव गुह्यान्तरे शाखान्तरे सक्तः स्थितः । तत्राप्यत्यल्पशरीरतया संवृतो गुप्तोऽभवत् । सर्वमायातिरस्कारकमायावतस्तस्य दृष्ट्यग्रे माययाल्पशरीरादिमत्त्वेन स्थातुमशक्यत्वादेवं करणम् ।  
+३१ ॥ उपावर्तत समीपं प्राप्तः ।  
+३२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीये आदिकाव्ये सुन्दरकाण्डेऽष्टादशः सर्गः ।  
+ततो हनूमतः प्लवनानन्तरम् । तस्मिन्नेव कालेऽपररात्ररूपे आगमनकाल एव रावणं दृष्ट्वा ततोऽनन्तरं प्रावेपत ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आविष्टां
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आविष्टां मणिमन्त्राद्यभिभूताम् । धूप्यमानां सन्तप्यमानाम् । धूमः केतुरिव  
+धूमकेतुः , केतुना ग्रहेणेत्यर्थः । यद्वा ग्रहेण ग्राहकेण आच्छादकेनेति  
+धूमकेतुर्विशिष्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आविष्टाम् औषधादिना निरुद्धां चेष्टमानां विविधं चेष्टां कुर्वतीं  
+पन्नगेन्द्रवधूमिव धूमकेतुना ग्रहेण धूप्यमानां संताप्यमानां रोहिणीमिव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -464,6 +619,37 @@ Seetha appeared as if She was born in a bad family.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Born in a pious family of noble conduct, character, and custom (_vṛttaśīle kule jātām ācāravati dhārmike_), yet having undergone a new initiation (_punaḥ saṃskāram āpannām_) as though born in a base family (_jātām iva ca duṣkule_);
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तस्मिन्नित्यादिश्लोकद्वयमेकान्वयम् । ततः रावणागमनानन्तरम् । तस्मिन्नेव काले तदागमनानन्तरकाल एव । भूषणोत्तमभूषितं रूपयौवनसम्पन्नं रावणं ततो दृष्ट्वैव तत्र दूरदेश एव दृष्ट्वा प्रावेपतेति सम्बन्धः ॥ १--५ ॥ मलमण्डन चित्राङ्गीं मलरूपमण्डनेन चित्राङ्गीम्, मलावृतामप्याश्चर्यावहदेहामित्यर्थः । मृणाली पङ्कदिग्धेवेत्यत्र येत्यध्याहार्यम् ॥ ६-८ ॥ आविष्टां मणिमन्त्रा तस्मिन्नित्यादिश्लोकद्वयमेकं वाक्यम् । तस्मिन्नेव काले आगमनकाले एव । तं रावणम् ।  
+वृत्तेति । वृत्तं हढं शीलं स्वभावो यस्य तत् तच्च तत् कुलं च तस्मिन् । आचारवति समयाचारवति । धार्मिके यज्ञादिधर्मप्रधाने एवंभूते कुले जाताम् । संस्कारमापन्नां विवाहरूपसंस्कारमापन्नाम् । अतः संस्कारद्वारा दुष्कुले पुनर्जाता मिव स्थिताम् । कुमाराणामुपनयनमिव कुमारीणां विवाहो द्वितीयं जन्म । "वैवाहिको विधिः स्त्रीणामौपनायनिकः स्मृतः" इति स्मृतेः ।  
+वृत्तशीलकुले जाता वृत्तं मर्यादानुल्लङ्घनम्, शीलंतत्स्वभावः । आचारवति विहितकर्मानुष्ठान वति । दुष्कुले संस्कारमापन्नां दुष्कुले पाणिग्रहणलक्षणं संस्कारं प्राप्ताम् अत एव दुष्कुले पुनर्जातामिव विवाहलक्षणंद्वितीयं जन्म गताम्, सत्कुलप्रसूतां दुष्कुलोढा मित्यर्थः । स्त्रीणां विवाहस्योपनयनस्थानत्वात्तदेव द्वितीयं जन्मेति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वुत्तेति । वृत्तं दृढं शीलं स्वाभावो यस्य तत् तच्च तत् कुलं च तस्मिन् ।  
+आचारवति समयाचारवति । धार्मिके यज्ञादिधर्मप्रधाने एवंभूते कुले जाताम् ।  
+संस्कारमापन्नां विवाहरूपसंस्कारमापन्नाम् । अतः संस्कारद्वारा दुष्कुले  
+पुनर्जातामिव स्थिताम् । कुमाराणामुपनयनमिव कुमारीणां विवाहो द्वितीयं जन्म  
+। "वैवाहिको विधिः स्त्रीणामौपनायनिकः स्मृतः" इति स्मृतेः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वृत्तशीलकुले जातां वृत्तं मर्यादानुल्लङ्घनम्, शीलं तत्स्वभावः । आचारवति विहितकर्मानुष्ठानवति । दुष्कुले संस्कारमापन्नां दुष्कुले पाणिग्रहणलक्षणं संस्कारं प्राप्ताम् अत एव दुष्कुले पुनर्जातामिव विवाहलक्षणं द्वितीयं जन्म गताम्, सत्कुलप्रसूतां दुष्कुलोढामित्यर्थः । स्त्रीणां विवाहस्योपनयनस्थानत्वात्तदेव द्वितीयं जन्मेति भावः ॥ ५।१९।१०,११ ॥
+
+सन्नां क्षीणाम् । विमानिताम् अनादृताम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वृत्तम् अतिशयेन प्रवृत्तं शीलं यस्मिन् तदेव कुलं तस्मिन् जातां दुष्कुले  
+राक्षसकुले जातामिव राक्षसपुरस्थितात्वेन तत्र जातात्वेन  
+प्रतीयमानामित्यर्थः, पुनः संस्कारम् आपन्नां प्राप्तामिव  
+तत्संसर्गाभाववत्स्थित्या कृतसंस्कारात्वेन प्रतीयमानामित्यर्थः
 </details>
 </details>
 
@@ -604,6 +790,55 @@ like vanished river.
 
 **14:** Like radiance obscured by darkness (_prabhām iva tamodhvastām_), like a river with its waters dwindled away (_upakṣīṇām ivāpagām_), like a sacrificial altar desecrated (_vedīm iva parāmṛṣṭām_), like an extinguished tongue of flame (_śāntām agniśikhām iva_);
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सन्त्रां क्षीणाम् । श्रद्धामिव विमानिताम् अवमानितामित्यर्थः । अवमाने हि कृते अवमन्तारि श्रद्धा मन्दीभवति । पूजामिव परिक्षीणां स्वल्पपूजाद्रव्या मित्यर्थः । प्रतिहतां निष्फलाम् ।  
+सन्त्रां क्षीणाम् । विमानितामनादृताम् ।
+
+आयतीं धनलाभम् । विध्वस्तां मन्दीभूताम् । प्रतिहताम् अननुष्ठिताम् । दीतां दाहयुक्ताम् । काले उत्पातकाले । पूजामपहतामिव । अत्र पूजाशब्देन पूजाद्रव्यमुच्यते ।  
+आयतीमागामिफलम् ।
+
+विध्वस्तां हिमादिहतां । तमोध्वस्तां तमस्संवृताम् । उपक्षीणां स्वल्पजलामित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सन्नां क्षीणाम् । श्रद्धामिव विमानिताम् अवमानितामित्यर्थः । अवमाने हि  
+कृते अवमन्तरि श्रद्धा मन्दी भवति । पूजामिव परिक्षीणां  
+स्वल्पपूजाद्रव्यामित्यर्थः । प्रतिहतां निष्फलाम्
+
+आयतीं धनलाभम् । विध्वस्तां मन्दीभूताम् । प्रतिहताम् अननुष्ठिताम् ।  
+दीप्तां दाहयुक्ताम् । काले उत्पातकाले । पूजामपहृतामिव । अत्र पूजाशब्देन  
+पूजाद्रव्यमुच्यते
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने एकोनविंशः सर्गः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आयतीमागामिफलम् । दीप्तां दह्यमानाम् । काले उत्पातकाले ॥ ५।१९।१३,१४ ॥
+
+परामृष्टाम् अपवित्रैरुपहताम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सन्नां दुर्जनेन अन्यथा कथ्यमानां विमानिताम् अनादृतां श्रद्धामिव  
+परिक्षीणां वितण्डादिना अन्यथा कीर्त्यमानां प्रज्ञामिव
+
+प्रतिहतां विषयालाभान्निवृत्तनाशामिव विध्वस्तां कथञ्चिन्निवारिताम् ।  
+उत्तरकालकवृद्धिमिव प्रतिहतां केनचिदकृताम् । आज्ञां राजानुशासनमिव काले  
+उत्पातसमये दीप्तां दिशमिव अपहतां कथञ्चित् अन्यथा कृतां पूजामिव
+
+तमसा राहुणा ग्रस्तमिन्दुमण्डलं यस्यां तां पौर्णमासीं निशामिव विध्वस्तां  
+हिमादिना परिणतां पद्मिनीमिव हतशूरां चमूमिव
+
+तमोध्वस्ताम् अन्धकारावृतां प्रभां सूर्यप्रकाशमिव उपक्षीणां  
+वृष्टिनिवृत्त्या अल्पीभूताम् आपगां गङ्गामिव परामृष्टां चाण्डालेन  
+स्पृष्टां देवीं तत्प्रतिमामिव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -650,6 +885,23 @@ moon devoured by Rahu.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Like a lotus pond (_padminīm_) thrown into turmoil (_ākulām iva_), with its leaves and lotuses torn up (_utkṛṣṭaparṇakamalām_) and its birds frightened away (_vitrāsitavihaṃgamām_), mauled by an elephant&#x27;s trunk (_hastihastaparāmṛṣṭām_);
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उत्कृष्टपर्णकमलाम् उद्धृतपत्रकमलाम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उत्कृष्टपर्णकमलाम् उद्धृतपत्रपद्माम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हस्तिहस्तपरामृष्टाम् अत एव उत्कृष्टानि परिध्वस्तानि पर्णानि कमलानि च  
+यस्यास्ताम् अत एव वित्रासिता विहङ्गमा यस्यां ताम् अत एव आकुलां  
+कलुषीकृतां पद्मिनीं सरसीमिव
 </details>
 </details>
 
@@ -705,6 +957,18 @@ by the trunk of an elephant.
 
 Afflicted with grief for her husband (_patiśokāturām_), like a dried-up river whose waters have been diverted (_śuṣkāṃ nadīṃ visrāvitām iva_), bereft of supreme bodily lustre (_parayā mṛjayā hīnām_) like a night in the dark fortnight (_kṛṣṇapakṣe niśām iva_);
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विस्रावितां रोधोभङ्गादिना अन्यनिर्गमितजलामित्यर्थः । मृजया उद्वर्तनाद्यङ्गशोधनेन ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पतिशोकातुराम् । अत एव विस्राविताम् अन्यत्र वाहिताम् अन्यत्र वाहिताम् अत  
+एव शुष्कां नदीमिव परया शरीरशोभानिष्पादिकया मृजया उद्वर्तनादिना हीनाम् अत  
+एव कृष्णपक्षे निशामिव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -752,6 +1016,18 @@ best washing, was like a new moon night.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Delicate (_sukumārīm_), of finely formed limbs (_sujātāṅgīm_), worthy of a jewel-chambered palace (_ratnagarbhagṛhocitām_), yet scorched as though by heat like a newly uprooted lotus-stalk (_tapyamānām ivoṣṇena mṛṇālīm aciroddhṛtām_);
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सुजाताङ्गीं सुन्दराङ्गीम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विस्रावितां रोधोभङ्गादिना निर्जलीकृताम् । मृजया उद्धर्तनाद्यङ्गपरिशोधनेन ॥ ५।१९।१७,१८ ॥
+
+आलितां बद्धाम्
 </details>
 </details>
 
@@ -810,6 +1086,16 @@ by heat, like a lotus fibre uprooted short time back.
 
 Like the consort of a lordly elephant (_gajarājavadhūm iva_) captured (_gṛhītām_), bound to a post (_ālitāṃ stambhe_), parted from the leader of her herd (_yūthapena vinākṛtām_), sighing heavily (_niḥśvasantīm_), and sorely afflicted with grief (_suduḥkhārtām_);
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आलितां बद्धाम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उष्णेन धर्मादिना तप्यमानाम् आचरोद्धृतां मृणालीमिव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -865,6 +1151,18 @@ herd, sighing, very much tormented by grief.
 
 Shining effortlessly (_śobhamānām ayatnataḥ_) with a single long braid (_ekayā dīrghayā veṇyā_), like the earth (_mahīm iva_) graced with a dark-blue line of forest trees (_nīlayā vanarājyā_) at the departure of the rain-clouds (_nīradāpāye_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये सुन्दरकाण्ड एकोनविंशः सर्गः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यूथपेन विना कृताम् अत एव निःश्वसन्तीं गजराजवधूमिव
+
+नीलया वनराज्या महीमिव एकया वेण्या शोभमाना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -913,6 +1211,12 @@ trees at the end of rainy season.
 
 Wasted away (_parikṣīṇām_), emaciated (_kṛśām_), wretched, subsisting on scant nourishment (_alpāhārām_), and rich in asceticism (_tapodhanām_) through fasting, grief, anxious meditation, and fear (_upavāsena śokena dhyānena ca bhayena ca_);
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपवासादिना कृशां कृशावयवाम् अत एव परिक्षीणां परिक्षीणमनस्काम्  
+अल्पाहाराम् अल्पः अतिसूक्ष्मः वायुरित्यर्थः, आहारो यस्यास्ताम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -941,6 +1245,17 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Afflicted with sorrow and praying with joined palms (_āyācamānāṃ prāñjalim_) like a deity (_devatām iva_), through her inner devotion to the chief of the Raghus (_bhāvena raghumukhyasya_), for the defeat of Daśagrīva (_daśagrīvaparābhavam_)—
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अल्पाहारां तोयमात्राहारामित्यर्थः । यद्वा अल्पाहारां मितभोजिनीमित्युत्तमस्त्रीलक्षणमुच्यते ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दशग्रीवपराभवम् आयाचमानां मनोगतराघवाद्याचयन्तीम् अत एव प्राञ्जलिं देवतां  
+चेष्टाराहित्येन देवप्रतिमामिव रघुमुख्यस्य भावेनातिचिन्तनयोपलक्षिताम्
 </details>
 </details>
 
@@ -1018,6 +1333,31 @@ the defeat of Ravana at the hands of Sri Rama
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Rāvaṇa sought to entice (_pralobhayāmāsa_) unto his own destruction (_vadhāya_) that blameless Maithilī, who was looking all around (_samīkṣamāṇām_) and weeping (_rudatīm_), with fair eyelashes and coppery, wide, white-gleaming eyes (_supakṣmatāmrāyataśuklalocanām_), supremely devoted to Rāma (_anuvratāṃ rāmam atīva_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आयाचमानामिति । रघुमुख्यस्य कर्तुः दशग्रीवपराभवं भावेन मनसा आयाचमानां प्रार्थयन्तीमिव स्थिताम् ।
+
+परामृष्टां, शूद्रादिभिरिति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आयाचमानामिति । प्राञ्जलिं बद्धाञ्जलिम् । रघुमुख्यस्य कर्तुः दशग्रीवविषयकपराभवं भावेन मनसा देवतामायाचमानामिव प्रार्थयन्तीमिवेति सम्बन्धः ॥ ५।१९।२२,२३ ॥
+
+इति श्रीमहेश्वरतीर्थविरचितयां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायामेकोनविंशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समीक्षमाणाम् इतस्ततो राममवलोकयन्तीं सुपक्ष्माणि ताम्रायतानि शुक्लानि  
+रोदनेन शुक्लत्वमापन्नानि लोचनानि यस्यास्तां राममुद्दिश्य अतीव अनुव्रतां  
+मैथिलीं रावणः प्रलोभयामास वञ्चनावचनमुच्चारयामास । षोडशानां  
+श्लोकानामेकत्रान्वयः
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ सुन्दरकाण्डे  
+एकोनविंशः सर्गः
 </details>
 </details>
 

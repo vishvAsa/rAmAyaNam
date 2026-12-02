@@ -81,6 +81,11 @@ While those two were thus conversing together (_tathā tayoḥ saṃvadatoḥ_),
 
 Approaching Saumitri (_so ’bhigamya tu saumitrim_), that foremost of seers spoke (_uvāca ṛṣi-sattamaḥ_): “Show me Rāma at once (_rāmaṃ darśaya me śīghram_), before my errand slips past (_purā me ’rtho ’tivartate_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुरा मेर्थोतिवर्तत इति । यावन्मे प्रयोजनमतिक्रामति ततः पूर्वमेव रामं शीघ्रं दर्शयेत्यर्थः ॥ २-३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -142,6 +147,11 @@ Hearing the speech of the sage (_munes tu bhāṣitaṃ śrutvā_), Lakṣmaṇa
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Say what is to be done, O blessed one (_kiṃ kāryaṃ brūhi bhagavan_), or what is your errand (_ko vā ’rthaḥ_), what may I do (_kiṃ karomy aham_)? For Rāghava is engaged right now, O brahmin (_vyagro hi rāghavo brahman_)—let a brief moment be awaited (_muhūrtaṃ pratipālyatām_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किं कार्य किं कर्तव्यं को वार्थः किं प्रयोजनं अहमस्मिन् काले किं करोमि । वर्तमानसामीप्ये भविष्यति लट् । किं करिष्ये ॥ ४-५ ॥
 </details>
 </details>
 
@@ -226,6 +236,11 @@ _________________
 **6:** “At this very instant, O Saumitri, announce me to Rāma (_asmin kṣaṇe māṃ saumitre rāmāya prativedaya_)! If at this very instant, O Saumitri, you do not announce me (_na nivedayase yadi_)—
 
 **7:** “—I shall curse your realm, you, and the city too (_viṣayaṃ tvāṃ puraṃ caiva śapiṣye_), and Rāghava as well, and Bharata too, O Saumitri (_bharataṃ caiva saumitre_), and whatever progeny is yours (_yuṣmākaṃ yā ca santatiḥ_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मां राघवाय निवेदयेति । न निवेदयसि यदि तर्हि शपिष्य इति ॥ ६-१२ ॥
 </details>
 </details>
 
@@ -421,6 +436,11 @@ Gladly feeding Durvāsas to break his thousand-year fast, Rāma sees the pleased
 
 “Today is the completion of my thousand-year austerity (_adya varṣa-sahasrasya samāptis tapaso mama_); therefore I desire a meal (_so ’haṃ bhojanam icchāmi_), whatever is ready at hand from you, O sinless one (_yathāsiddhaṃ tavānagha_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वर्षसहस्रस्येति । अनशननियमोपगृहीत वर्षसहस्रस्येत्यर्थः । यथासिद्धं यथोपपन्नम् ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -454,6 +474,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing those words, King Rāghava, pleased in mind (_rājā rāghavaḥ prīta-mānasaḥ_), offered to that foremost of sages (_muni-mukhyāya_) a meal just as it was prepared (_yathāsiddham upāharat_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राघवः प्रीतमानस इति । मुनिकोपः परिहृत इति प्राप्तसंतोष इत्यर्थः ॥ १४-१७ ॥
 </details>
 </details>
 
@@ -592,6 +617,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, having thoroughly weighed the words of Time with his intellect (_buddhyā viniścitya kāla-vākyāni_), and concluding “This is no more” (_naitad astīti niścitya_), the greatly renowned Rāghava sat in silence (_tūṣṇīm āsīn mahāyaśāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततोऽनन्तरं कालवाक्यानि बुद्ध्या विनिश्चित्य सभ्रातृपुत्रभृत्यवर्गस्य सर्वोपसंहारकालः प्राप्तः उचित एवेति निश्चित्य सामान्यतो नैतदस्तीति एतन्मम भ्रातृभृत्यादिपरिकरजातं सर्वमपि नास्तीति चोक्त्वा तूष्णीमासीत् । लक्ष्मणस्यापराधं नोद्भावितवानित्यर्थः ॥ १८ ॥
 </details>
 </details>
 

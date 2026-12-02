@@ -87,6 +87,24 @@ Tormented by those rākṣasas (_tair vadhyamānāḥ_), both the gods and the s
 
 **3:** —approaching him, the foe of Kāma (_kāmārim_), destroyer of Tripura, the three-eyed Lord (_trilocanam_), those gods with palms joined in reverence (_prāñjalayaḥ_) spoke, their voices faltering with fear (_bhaya-gadgada-bhāṣiṇaḥ_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+माल्यवद्-आदि-राक्षस-पीडितैः सुरादिभी रुद्र-समीपम् **एत्य**  
+रक्षः-पीडा-निवेदन-पूर्वकं तद्-वध-प्रार्थने  
+तेन तान् प्रति तेषां स्वावध्यत्व-कथन-पूर्वकं  
+श्री-नारायण-**शरणी-करण-चोदना** ॥ १ ॥  
+सुरादिभिः स-प्रणामं प्रार्थितेन हरिणा  
+तान् प्रति रक्षः-**क्षपण-प्रतिज्ञान**-पूर्वकं  
+तेषां स्व-स्वालयान् प्रति **प्रेषणम्** ॥ २ ॥  
+विदित-नारायण-प्रतिज्ञानेन माल्यवता  
+तत्-प्रतिज्ञाया देव-गण-प्रार्थना-मूलकत्व-निर्धारणेन  
+भ्रातृभ्यां रक्षो-गणैश् च सह  
+देव-गण-विध्वंसनाय देव-लोक-गमनेन  
+तैः सह समरारंभः ॥ ३ ॥  
+श्री-नारायणेन सुपर्णारोहणेन सुर-लोकम् एत्य  
+रक्षोभिः सहयुद्धारंभः ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -118,6 +136,12 @@ Tormented by those rākṣasas (_tair vadhyamānāḥ_), both the gods and the s
 
 “By the sons of Sukeśa, O Lord (_bhagavan_), insolent through the Grandsire&#x27;s boon (_pitāmaha-varoddhataiḥ_), all creatures are being oppressed (_prajāḥ sarvā bādhyante_), O Sovereign of Creatures (_prajādhyakṣa_), by those tormentors of foes!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रजाध्यक्षस्य भगवतः प्रजापतेः प्रजा देवनरतिय्र्यगादिरूपाः । रिपुबाधनैः । रिपूणां बाधनं बाधस्तैर्हेतुभिरित्यर्थः ।  
+वज्रानिलमनोजवाः । वज्रसारा अनिलमनोजववो वेगो येषां ते । विपर्यये प्रलयकाले लोका यथा हरिं विशन्ति तद्वत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -148,6 +172,17 @@ Tormented by those rākṣasas (_tair vadhyamānāḥ_), both the gods and the s
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Our hermitages, once places of refuge (_śaraṇyāni_), have been rendered devoid of shelter (_aśaraṇyāni_); and having expelled the gods from heaven (_svargāc ca devān pracyāvya_), they sport in heaven like the gods themselves.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शरण्यानि शरणाणि देवपित्रतिथिपशुपक्ष्यादिरक्षणार्हाणि । देवान्प्रच्याव्य ये सर्वे स्वर्गे देववत्क्रीडन्ति ।  
+स्यन्दनादिभिः सहाम्बरे स्थितास्तद्गताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शरण्यानि शरणार्हाणि देवपित्रतिथिपशुपक्ष्यादि-रक्षणार्हाणि ॥ ५-६ ॥
 </details>
 </details>
 
@@ -412,6 +447,16 @@ _____________
 
 Shifting into stately twelve-syllable _Vaṃśastha_ to close the canto, the poet depicts the rākṣasas' ferocious counter-assault before the battle proper unfolds in Sarga 7. Both **Rāma Varmā** and **Govindarāja** gloss विग्रहः as ‘form or appearance’ (आकारः): the demons' blood-and-flesh-encrusted arrows blaze with the very shape of the world-ending conflagration (युगान्तवैश्वानरतुल्यविग्रहैः). As **Śivasahāya** summarizes, encircling Mādhava on all sides, the night-roamers pierce him with thousands of prime weapons (सम्परिवार्य निर्बिभिदुः), leaving the Lord poised like a storm-lashed peak at the brink of retribution.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समरे सङ्ग्रामे उद्धर्ष उत्साहो येषां ते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समरे उद्धर्षो येषां ते समरोद्धर्षाः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -442,6 +487,17 @@ Shifting into stately twelve-syllable _Vaṃśastha_ to close the canto, the poe
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Therefore, O God (_deva_), it befits you to grant fearlessness to us who are stricken with terror (_bhayārtānām abhayam_); assuming your dread form (_aśivaṃ vapur āsthāya_), slay indeed these thorns to the gods (_devakaṇṭakān_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अशिवमसौम्यम् । रौद्रमिति यावत् । ऽरुद्रो वा एष यदग्निस्तस्यैते तनुवौ घोरान्या शिवान्याऽ इति श्रुतेः ।  
+पूर्णायतोत्सृष्टैः पूर्णकृष्टयतोत्सृष्टैः । वज्रकल्पैर्वज्रवदकुण्ठैः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अशिवं असौम्यं क्रूरमित्यर्थः ॥ ८ ॥
 </details>
 </details>
 
@@ -474,6 +530,16 @@ Shifting into stately twelve-syllable _Vaṃśastha_ to close the canto, the poe
 
 Addressed thus by all the gods, the matted-haired, blue-red Lord (_kapardī nīlalohitaḥ_), retaining fond regard toward Sukeśa (_sukeśaṃ prati sāpekṣaḥ_), spoke to the hosts of gods:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुकेशं प्रति सापेक्षः । सुकेशस्य स्वेनोज्जीवितत्वान्माल्यवदादीनां तत्पुत्रत्वात्स्वकर्तृकतत्संहारस्यानौचित्यं मन्वान इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुकेशं प्रति सापेक्ष इति । सुकेशस्य स्वाश्रितत्वात्तत्पुत्रवधानौचित्य इत्याशङ्क्येत्यर्थः ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -504,6 +570,19 @@ Addressed thus by all the gods, the matted-haired, blue-red Lord (_kapardī nīl
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “I shall not slay them, O gods, for by me they are not to be slain (_mayāvadhyā hi te_); yet I shall impart to you a counsel (_mantram_)—of him who shall surely destroy them.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मयावध्या उक्तहेतोर्वधानर्हाः । मन्त्रमुपायम् ।  
+अम्बुजः शङ्खः । सर्वप्राणेन सर्वबलेन । शङ्खरादिति विशेषणम् । ध्मातो वादितः ।
+
+भवन्नभवन् । शङ्खरावितेन शङ्खशब्देन दुर्बलाः क्षीणबलाः । स्वार्थे णिः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रथमं रुद्रसमीपगमनं कृतोयमनर्थ इति द्योतयितुमाह — अहमिति ॥ मन्त्रमुपायम् ॥ १० ॥
 </details>
 </details>
 
@@ -538,6 +617,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Keeping this very endeavor foremost (_etam eva samudyogaṃ puraskṛtya_), O great sages (_maharṣayaḥ_), go for refuge to Viṣṇu (_gacchadhvaṃ śaraṇaṃ viṣṇum_); that sovereign Lord (_prabhuḥ_) will slay them.”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एतमेव समुद्योगमिति । नतु कालान्तरीयमित्यर्थः । प्रभुर्ममापि प्रभुः ॥ ११-१२ ॥
 </details>
 </details>
 
@@ -611,6 +695,20 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Bowing low and paying high honor (_praṇamya bahumānya ca_) to the God bearing conch and discus (_śaṅkha-cakra-dharam_), they spoke agitated words (_sambhrāntavad vākyam_) concerning the sons of Sukeśa:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संभ्रान्तवत्संभ्रान्तार्हम् । सुकेशतनयान्प्रति । तानुद्दिश्येत्यर्थः ।
+
+स्वर्णधारा गैरिकधराः । ऽगैरिकेऽपि सुवर्ण स्यात्ऽ ।
+
+शिरोधरान्कण्ठान् । धूतान्कम्पितान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संभ्रान्तवत् संभ्रान्ताः सन्तः ॥ १३-१७ ॥
 </details>
 </details>
 
@@ -770,6 +868,16 @@ _________________
 
 “Slaying in battle those wicked, arrogance-swollen rākṣasas together with their followers (_sānubandhān madoddhatān_), dispel our terror, O Lord (_nudaṃ tvaṃ no bhayaṃ deva_), even as the sun scatters the mist (_nīhāram iva bhāskaraḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सानुबन्धान्सानुचरान्राक्षसान् । जहीति शेषः । नो भयं च नुद ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सानुबन्धाः सानुचराः ॥ १८-२४ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -851,6 +959,14 @@ _________________
 
 **21:** “Enraged, I shall strike down (_nihaniṣyāmi saṅkruddhaḥ_) those vilest of rākṣasas who have transgressed every bound of righteousness (_samatikrānta-maryādān_); be free from all feverish distress, O gods (_surā bhavata vijvarāḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विनिर्मुक्ता विनिर्मोक्तुं
+
+अतिक्रान्तमर्यादान् । मर्यादा वध्यावध्यव्यवस्था ॥ २१  
+द्वीपी क्षुद्रव्याघ्रः । आखवो मूषिकाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -916,6 +1032,13 @@ Spoken to thus by the all-powerful Viṣṇu (_viṣṇunā prabhaviṣṇunā_)
 
 Meanwhile, the night-roamer Mālyavān, having heard of the mobilization of the gods (_vibudhānāṃ samudyogam_), spoke these words to his two heroic brothers (_tau bhrātarau vīrau_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ माल्यवदापीडितदेवगणस्य विष्णोनाभयदानं श्रुत्वा नारायणप्रेरकदेवगणवधे तेषां प्रवृत्तिः—तैर्र्वध्यमाना इति ।  
+१० ॥ एतमेव समुद्योगम्, न तु कालान्तरीयामित्यर्थः ।  
+तौ भ्रातरौ सुमालिमालिनौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -949,6 +1072,12 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “The immortals and the sages, having assembled together before Śaṅkara (_saṅgamya kila śaṅkaram_), it is reported, and yearning for our destruction (_asmad-vadhaṃ parīpsantaḥ_), spoke these words:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परीप्सन्त इच्छन्तः ।  
+राक्षसं रक्षःसंबन्धि ।
 </details>
 </details>
 
@@ -989,6 +1118,17 @@ Mālyavān recounts to his brothers how the gods implored three-eyed Śiva to in
 
 “‘The sons of Sukeśa, O Lord, swollen with the power of their boon (_varadāna-baloddhatāḥ_), arrogant and of dreadful aspect (_samuddṛptā ghora-rūpāḥ_), harass us at every step (_pade pade_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पदेपदे प्रतिक्षणम् ।  
+निववार वारयामास ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पदे पदे प्रतिक्षणमित्यर्थः ॥ २५-२७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1019,6 +1159,11 @@ Mālyavān recounts to his brothers how the gods implored three-eyed Śiva to in
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Overpowered by the rākṣasas (_rākṣasair abhibhūtāḥ sma_), we are unable, O Lord of Creatures (_prajāpate_), to remain within our own dwellings (_sveṣu sadmasu saṃsthātum_) for dread of those wicked-souled ones.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रजापते दुष्टनिग्रहद्वारा प्रजारक्षक ।
 </details>
 </details>
 
@@ -1082,6 +1227,17 @@ Mālyavān recounts to his brothers how the gods implored three-eyed Śiva to in
 
 “Addressed thus by the thirty gods, the slayer of Andhaka (_andhaka-sūdanaḥ_), having heard them out, shook his head and hand (_śiraḥ karaṃ ca dhunvānaḥ_) and spoke these words:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शिरः करं च धुन्वानः । ऽविषवृक्षोऽपि-ऽ इति न्यायेन स्ववधानर्हा इत्याशयेनेति भावः ।  
+लम्बाभरणं लम्बमानमाभरणमुत्क्षिप्य विमुच्य । द्विपः करमिव शुण्डादण्डमिव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शिरः करं च धुन्वान इति सुरोक्तस्यासह्यताद्योतनम् ॥ २८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1112,6 +1268,17 @@ Mālyavān recounts to his brothers how the gods implored three-eyed Śiva to in
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Unslayable by me in battle (_avadhyā mama te... raṇe_), O gods, are the sons of Sukeśa; yet I shall impart to you the counsel (_mantram_) of him who shall indeed destroy them.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह—अवध्या इति ।  
+यन्तुः शिरश्चिच्छेद । ततस्तस्याश्वा नष्टसारथित्वादनवस्थितगतिकाः । आसन्नित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अवध्यत्वे हेतुः सुकेशतनया इति ॥ २९-३८ ॥
 </details>
 </details>
 
@@ -1182,6 +1349,14 @@ Concluding his intelligence report with Viṣṇu's pledge to destroy them, Māl
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Having obtained that counsel from Hara (_harād avāpya te mantram_) and paid homage to the foe of Kāma, they reached the abode of Nārāyaṇa (_nārāyaṇālayaṃ prāpya_) and reported everything to him.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भ्राम्यते भ्राम्यते स्म ।
+
+ते देवा मन्त्रमवाप्येत्यन्वयः ।  
+सुमाले रथेऽश्वैर्हते इतस्ततोऽपकृष्यमाणे सति रथादवप्लुत्य विष्णुरथं प्रति धनुः प्रगृह्य युक्तोऽभ्यद्रवत् ।
 </details>
 </details>
 
@@ -1298,6 +1473,13 @@ _________________
 
 **36:** “—all those asuras and dānavas, endowed with heroic mettle and vast might (_sattvavanto mahābalāḥ_), once they encountered him in battle (_samaram āsādya_), are never heard of as having remained unconquered (_na śrūyante &#x27;parājitāḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चिन्तार्हत्वं दर्शयति—हिरण्येत्यादि ।
+
+नागाः सर्पाः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1370,6 +1552,11 @@ Though Mālyavān warns that even sacrifice-performing, weapon-skilled demons fe
 
 “Yet they were struck down by Nārāyaṇa by the hundreds and by the thousands (_śataśo &#x27;tha sahasraśaḥ_); knowing this full well, it befits you to do what is beneficial for all of us here (_sarveṣāṃ kṣamaṃ kartum_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गरुडानां पक्षिणामीशानं गरुडम् । ईशानमन्तक इव । श्वेतारण्ये मार्कण्डेयरक्षणार्थं कस्यचिद्राज्ञो रक्षणार्थं चेशानान्तकयोर्युद्धमभूत्, तदान्तकेन रुद्रोपर्युद्यधप्रक्षेपः कृत इति पुराणप्रसिद्धेयं कथा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1401,6 +1588,11 @@ Though Mālyavān warns that even sacrifice-performing, weapon-skilled demons fe
 
 Thereupon, having heard the words of Mālyavān, Sumālin and Mālin spoke to their eldest brother (_bhrātaraṃ jyeṣṭham_), like Bhaga and Aṃśa addressing Vāsava (_bhagāṃśāv iva vāsavam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अश्विनाविव वासवमिति । ऽभगांशाविवऽ इति पाठे भगस्तदंशोऽर्यमा ताविवेल्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1431,6 +1623,12 @@ Thereupon, having heard the words of Mālyavān, Sumālin and Mālin spoke to th
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “We have studied the Vedas well (_svadhītam_), given charity (_dattam_), offered sacrifices (_iṣṭam_), and guarded our royal sovereignty (_aiśvaryaṃ paripālitam_); we have attained a life free from disease (_āyur nirāmayam_) and established noble dharma upon its path (_sudharmaḥ prāpitaḥ pathi_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निरामयं नीरोगम् । सुधर्मः शोभनो धर्मः । पथि स्थापितः । प्राक्सम्यगनुष्ठितैरध्ययनादिभिरिति शेषः । यतो द्विषो देवा जितास्तत्तस्मादस्माकं मृत्युकृतं भयं नास्तीत्यर्थः । कर्तव्यावशेषाभावान्मृत्यावपि न क्षतिरिति भावः ।  
+मालिना गरुडेन मालिताडनपराङ्मुखगरुडेन देवे पराङ्मुखे कृत इत्यन्वयः ।
 </details>
 </details>
 
@@ -1466,6 +1664,11 @@ _________________
 
 “Having plunged with our weapons into the unshakable ocean of the gods (_devasāgaram akṣobhyam_), we have conquered matchless foes (_jitā dviṣo hy apratimāḥ_); therefore we have no fear born of death (_tan no mṛtyukṛtaṃ bhayam_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भगांशाविव । भगः पूर्वफल्गुनीनक्षत्रदेवता । तदंशः अर्यमा उत्तरफल्गुनीनक्षत्रदेवता ॥ ३९-४२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1496,6 +1699,13 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Nārāyaṇa, Rudra, Śakra, and Yama alike—all of them forever dread (_sarve bibhyati sarvadā_) to stand before our face in battle (_asmākaṃ pramukhe sthātum_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हरिहयानुज इन्द्रानुजः । तिर्यगिति विमुखे पक्षीशे तिर्य-
+
+प्रक्रान्ताः शरा आसन्निति पृथग्योज्यम् । अथ नारायणेरितान्नारायणव्यापारत इषवो निर्धावन्ति । सहस्रशः शतशः ।
 </details>
 </details>
 
@@ -1536,6 +1746,16 @@ Blaming the gods rather than Viṣṇu for inciting hostilities, the rākṣasa 
 
 “Lord Viṣṇu himself has no cause at all for enmity (_viṣṇor devasya nāstyeva kāraṇam_), O king of rākṣasas; solely through the mischief of the gods (_devānām eva doṣeṇa_) has Viṣṇu&#x27;s mind been stirred!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विष्णोर्द्वेषस्य कारणं नास्ति । अस्माभिस्तदपराधाकरणादिति भावः । विष्णोर्दोषश्च नास्त्यत्र कारणम् । ऽराक्षसेश्वरऽ इति पाठे विष्णोरस्मद्वधप्रतिज्ञायां यः कारणं स्यात्तादृशो विष्णोः सहजो दोषो नास्तीत्यर्थः । कथं तर्हीदानीमस्मासु द्वेषो विष्णोरत आह-देवानामिति । दोषेणोपजापेन ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विष्णोद्वेषस्य कारणं नास्तीति । अस्माभिस्तदपकाराकरणादिति भावः ॥ ४३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1569,6 +1789,17 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Therefore today, fully mobilized (_samudyuktāḥ_) and surrounded by all our armies (_sarva-sainya-samāvṛtāḥ_), let us slay those very gods (_devān eva jighāṃsāma_) from whom this evil has arisen!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३५ ॥ अपराजिता इति च्छेदः ।  
+जिघांसामः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जिघांसाम इति स्वार्थे सन्नार्षः ॥ ४४-४७ ॥
 </details>
 </details>
 
@@ -1606,6 +1837,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having thus taken counsel together (_evaṃ sammantrya_), those mighty heroes surrounded by their troops, proclaiming a general mobilization (_udyogaṃ ghoṣayitvā_), all those bulls among nairṛtas sallied forth enraged for battle (_yuddhāya niryayuḥ kruddhāḥ_), like the hosts of Jambha and Vṛtra of old.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+खरादयो वाहनानि ।
 </details>
 </details>
 
@@ -1699,6 +1935,18 @@ _________________
 
 **49:** Abandoning Laṅkā (_tyaktvā laṅkām_), all those rākṣasas, swollen with pride in their might (_balagarvitāḥ_), enemies of the celestials, set forth toward the world of the gods (_prayātā devalokāya_) to wage war.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुमरो गवयः । सुमरचमरयोर्नीलश्वेतपुच्छयोगाद्भेद इति तीर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वाहनान्याह-स्यन्दनैरित्यादिमा ॥ ४८ ॥
+
+सृमरैः गवयैः ॥ ४९-५० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1729,6 +1977,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding the impending ruin of Laṅkā (_laṅkā-viparyayaṃ dṛṣṭvā_), all the beings that dwelt in Laṅkā (_laṅkālayāni bhūtāni_), foreseeing terror, grew utterly dejected (_vimanaskāni sarvaśaḥ_); meanwhile, borne in finest chariots by the hundreds and thousands (_rathottamair uhyamānāḥ_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लङ्काविपर्ययं लङ्कानाशम् । लङ्कालयानि भूतानि तत्रत्यानि दैवतानि विमनस्कान्यासन् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लङ्काविपर्ययं लङ्काविनाशं । दृष्ट्वा यानि लङ्कानिलयानि भूतानि तत्रत्यानि दैवतानि विमनस्कान्यासन्निति शेषः ॥ ५१ ॥
 </details>
 </details>
 
@@ -1769,6 +2027,16 @@ _________________
 
 **52:** Both terrestrial and atmospheric portents (_bhaumāś caivāntarikṣāś ca_), dread-inspiring and dispatched by Time (_kālājñaptā bhayāvahāḥ_), arose for the annihilation (_abhāvāya_) of the rākṣasa lords.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रक्षसामेव मार्गेण तद्यात्रया सहैवापचक्रुमुरपगताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रक्षसां मार्गेण तद्यात्रया सहैवापचक्रमुः ॥ ५२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1802,6 +2070,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Clouds rained down bones and hot blood (_asthīni meghā vavṛṣur uṣṇaṃ śoṇitam_); the oceans overstepped their shores (_velāṃ samudrāś cotkrāntāḥ_), and the mountains trembled (_celuś cāpy atha bhūdharāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कालाङ्गप्ताः कालप्रेरिता भौमादय उत्पाताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कालाज्ञप्ताः कालप्रेरिताः ॥ ५३-५७ ॥
 </details>
 </details>
 
@@ -1873,6 +2151,11 @@ Flame-spewing vultures wheel overhead like a whirling firebrand while ill-omened
 
 Elemental beings were seen colliding in due sequence (_sampatanty atha bhūtāni... yathākramam_), and there hovered a huge wheel of vultures (_gṛdhra-cakraṃ mahat_) with flame-belching beaks (_jvalanodgāribhir mukhaiḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+घननादेन मेघस्वनेन समः स्वनो येषां ते । विमुञ्चन्त इत्यस्य जाता इति शेषः । एवं वाश्यन्त्य इत्यस्यापि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1905,6 +2188,11 @@ Elemental beings were seen colliding in due sequence (_sampatanty atha bhūtāni
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —circling in the sky above the rākṣasas like a whirling firebrand (_bhramate &#x27;lāta-cakravat_); red-footed pigeons (_kapotā raktapādāḥ_) and mynas fled away in panic, while crows and bipedal cats (_biḍālā vai dvipādayaḥ_) shrieked upon that very spot.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गृध्रचक्रं गृध्रसमूहः ।
 </details>
 </details>
 
@@ -1973,6 +2261,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Mālyavān, Sumālin, and Mālin, of exceeding strength (_sumahābalāḥ_), marched at the very van of those hosts (_āsan puraḥsarās teṣām_), like the three sacred fires of Vedic sacrifices (_kratūnām iva pāvakāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मृत्युपाशैरवपाशिताः संजातबन्धनाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मृत्युपाशावपाशिताः संजातबन्धनाः ॥ ५८-५९ ॥
 </details>
 </details>
 
@@ -2050,6 +2348,11 @@ _________________
 
 That army of the rākṣasa lords (_tad balaṃ rākṣasendrāṇām_), roaring like a bank of massive rainclouds (_mahābhra-ghana-nāditam_), marched toward the world of the gods in desire of victory (_jayepsayā_), standing under the command of Mālin (_māli-vaśe sthitam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+माल्यवन्तं पर्वतम् ॥ ६०-६७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2083,6 +2386,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Learning of that mobilization of the rākṣasas (_rākṣasānāṃ samudyogam_) from a messenger of the gods (_devadūtād upaśrutya_), the sovereign Lord Nārāyaṇa then set his mind upon battle (_cakre yuddhe tadā manaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महाभ्रघननादितं महामेघसमूहवन्नादितं संजातनादम् ।
 </details>
 </details>
 
@@ -2179,6 +2487,11 @@ Having bound on two spotless quivers brimful of arrows (_śara-sampūrṇe iṣu
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, mounted upon the mountain-like Suparṇa, son of Vinatā (_suparṇaṃ giri-saṅkāśaṃ vainateyam athāsthitaḥ_), the Lord sped swiftly forth (_yayau tūrṇataram_) for the destruction of the rākṣasas (_rākṣasānām abhāvāya_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्रोणिसूत्रं खङ्गबन्धनभूतम् ।
 </details>
 </details>
 
@@ -2318,6 +2631,24 @@ Thereupon, surrounding Mādhava on every side (_samparivārya mādhavam_), the n
 
 गरुडन पङ्खगळ तीव्र वायुविनिन्द राक्षस सैन्यवु क्षुब्धगॊण्डितु. रथगळ पताकॆगळु हारिहोदवु. राक्षस कैगळल्लिद्द आयुधगळु बीळतॊडगिदवु. नीलपर्वतद शिखरवु नडुगुत्ता, चॆल्लिहोदन्तॆ माल्यवन्तन इडी सैन्य नडुगतॊडगितु.॥69॥
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुपर्णपक्षानिलेन
+
+स्वार्थे सनार्षः । हन्म इत्यर्थः ।  
+५९ ॥ माल्यवन्तमचलं माल्यवदाख्यकुलपर्वतम् ।  
+नुन्नपक्षं क्षोभितबलम् । चलोपलं चला उपला यस्य तत् ।  
+विग्रह आकारः ।  
+अथ राक्षसोपरुद्धेन हरिणा तद्विद्रावणम् - नारायणगिरिमिति । रूपकमिदम् ।  
+५ ॥ हरिं निरुच्छ्वासं चक्रुः ।  
+१५ ॥ रवांश्चापि । अपिना प्राणांश्च । वैष्णवो विष्णूत्पादितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नुन्नपक्षं क्षोभितबलं । चलोपलमिति बहुव्रीहिः ॥ ६८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2362,6 +2693,11 @@ _________________
 <details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
 
 श्रीवाल्मीकि विरचित आर्षरामायण आदिकाव्यद उत्तरकाण्डदल्लि आरनॆय सर्ग पूर्णवायितु. ॥6॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विग्रहः आकारः ॥ ६९ ॥
 </details>
 </details>
 

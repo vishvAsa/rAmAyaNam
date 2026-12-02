@@ -97,6 +97,31 @@ to fighting as well as sitting in front of him.
 
 Hearing that the five army commanders (_senāpatīn pañca_) had been slain (_pramāpitān_) by Hanūmān along with their followers and mounts, the king looked intently (_prasamaikṣata_) at Prince Akṣa, who sat before him (_akṣam_) eager and proud for battle (_samaroddhatonmukham_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ध्वजिनीपतीन् सेनापतीन् । कृतक्षणः दत्तावसरः, अभूदिति शेषः ।  
+३९ ॥ इति श्रीगोविन्दराजविराचिते श्रीरामायणभूषणे शृङ्गारतिलकाख्याने सुन्दरकाण्डव्याख्याने षट्चत्वारिंशः सर्गः ।  
+४६ ॥ सेनापतीनित्यादि । समीक्ष्य विज्ञाय ।  
+रामानु०—सेनापतीनिति । समीक्ष्य इत्यन्वयः । एकत्र स्थितावित्यर्थः ॥ ३२-३८ ॥ ध्वजिनीपतीन् सेनापतीन् परिगृह्य आश्रित्य, स्थित इति शेषः । कृतक्षणः लब्धावसरः ।  
+३९ ॥ इति श्रीमहेश्वर तीर्थ० श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां षट्चत्वारिंशः सर्गः ।  
+४६ ॥ प्रमापितान् मारितान् । समरोद्धतोन्मुखं समरोद्धतश्वासौ समरायोन्मुखश्च तम् । स०—समरोद्धतोन्मुखं समरोद्धताः वैरिणः तदुन्मुखः तदभिमुखः तम् । आक्षम् अक्षाणां नेत्राणामिन्द्रियाणामयं विषयः, आक्षः तम् । नेत्रविषयमिति यावत् । प्रसमैक्षताक्षम् इति पाठः ।  
+द्विजातिमुख्यैः हविषा उदीरितः अभि वर्धितः पावक इवेत्यन्वयः ।  
+द्विजातिमुख्यैर्हविषा उदीरितः पावक इति सम्बन्धः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रमापितान् मारितान् । समरोद्धतोन्मुखं समरोद्धतश्चासौ समरायोन्मुखश्च तम् । आक्षं समक्षमवस्थितम् अक्षाख्यं कुमारम् । निशम्य दृष्ट्वा प्रसमैक्षत युद्धार्थमाज्ञापयामासेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेनापतिविनाशानन्तरकालिकं रावणवृत्तान्तमाह सेनेति । राजा स रावणः  
+पञ्चसेनापतीन् प्रमापितान् विध्वंसितान् निशम्य श्रुत्वा समरोद्धतोन्मुखं  
+समरोद्धताय महासंग्रामाय उन्मुखम् उद्युक्तम् अक्षतं क्षतिरहितम् अक्षम्  
+अक्षाभिधं कुमारं प्रसमैक्षत समवालोकत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -108,6 +133,16 @@ Hearing that the five army commanders (_senāpatīn pañca_) had been slain (_pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 2–3)</summary>
+
+But Rávan, as his fury burned,
+His eyes on youthful Aksha turned,
+Who rose impetuous at his glance
+And shouted for his bow and lance. [^gr5_5_47_p1_n1]
+
+[^gr5_5_47_p1_n1]: Rávan's son.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -156,6 +191,18 @@ to it.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Impelled by the casting of his [father&#x27;s] glance (_dṛṣṭyarpaṇasampracoditaḥ_), that valorous prince with his wondrous golden bow sprang up (_samutpapāta_) at once, like the sacrificial fire (_pāvakaḥ_) kindled with oblations by chief twice-born priests in the assembly (_sadasi_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+द्विजातिमुख्यैर्हविषा उदीरितः पावक इति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । तस्य रावणस्य दृष्ट्यर्पणेन दृष्टिप्रचालनेनैव संप्रचोदितः  
+प्रेरितः प्रतापवान् अक्षकुमारः सदसि यागशालायां  
+द्विजातिमुख्यैर्हविषोदीरितः पावक इव समुत्पपात
 </details>
 </details>
 
@@ -217,6 +264,22 @@ monkey.
 
 Then that great and valiant bull among Rākṣasas (_nairṛtarṣabhaḥ_), mounting a chariot that shone like the newly risen sun (_bāladivākaraprabham_) and was overlaid with lattices ofrefined gold (_prataptajāmbūnadajālasaṃtatam_), set forth toward that great monkey.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+जाम्बूनदजालेन तत्समूहेन सन्ततं व्याप्तम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+जाम्बूनदजालेन तत्समूहेन सन्ततं व्याप्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । प्रतप्तजाम्बूनदस्य जालेन संततं व्याप्तं रथं समास्थाय महान्  
+नैऋतर्षभः महाहरिं हनुमन्तं प्रति ययौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -236,6 +299,18 @@ Then that great and valiant bull among Rākṣasas (_nairṛtarṣabhaḥ_), mou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He rode upon a glorious car 
+That shot the light of gems afar.
+
+His pennon waved mid glittering gold 
+And bright the wheels with jewels rolled.
+
+By long and fierce devotion won 
+That car was splendid as the sun.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -363,6 +438,59 @@ shining like rays of sun.
 
 **6:** Resplendent with complete martial gear (_pratipūrṇavastunā_) together with golden cords (_sahemadāmnā_) and gleaming like the moon and the sun (_śaśisūryavarcasā_)—having mounted that sun-bright chariot, he of valor equal to the immortals went forth.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ततो महदित्यनेनोक्तं विस्तरेणाहततस्तपस्संग्रहेत्यादिना । तपस्सङ्ग्रहसञ्चयार्जितं तपोनुष्ठानसमूहसम्पादितम् ।  
+ततो महदित्यादिश्लोकोक्तमेवार्थ प्रपञ्चयति-ततस्तप इत्यादिश्लोकत्रयेण । तपस्सङ्ग्रहसञ्चयार्जितं तपोनुष्ठानसमूह सम्पादितम् ।
+
+समाहितं सज्जीकृतम् । अष्टासिनिबद्धबन्धुरम् अष्टासिभिर्निबद्धम् अत एव बन्धुरं सुन्दरम् । "बन्धुरं सुन्दरे नम्रे" इति विश्वः । यद्वा अष्टा सिभिर्निबद्धं बन्धुरं यस्य स तथा । बन्धुरं फलकासङ्घाट इत्याहुः । अन्ये घण्टा इत्यप्याहुः । तदानीम् अष्टासिश्चासौ निबद्धबन्धुरश्चेति समासः । यथाक्रमावेष्टितशक्तितोमरं पङ्क्तितया स्थापितशक्तितोमरम् ।  
+समाहितं सज्जीकृतम् । अष्टासिनिबद्धबन्धुरम् अष्टाभिरसिभि र्निबद्धम् अत एव बन्धुरं सुन्दरम् ।
+
+प्रतिपूर्ण वस्तुना समग्रोपकरणेन । शरधनुःकवचादीन्युपकरणानि । प्रतिपूर्णमस्तिनेति आक्षं समक्षमवस्थितम् अक्षाख्यं कुमारम् । निशम्य दृष्ट्वा मसमैक्षत युद्धार्थमाज्ञा पयामासेत्यर्थः ।  
+परिपूर्णवस्तुना समग्रसमरोपकरणेन । सः अक्षः शाशिसूर्यवर्चसा हेमदाम्ना विराजमानं रथमास्थितो निर्जगामेति सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समाहितं सज्जीकृतम् । अष्टासिनिबद्धबन्धुरम् अष्टासिभिर्निबद्धम् अत एव  
+बन्धुरं सुन्दरम् । "बन्धुरं सुन्दरे नम्रे" इति विश्वः । यद्वा  
+अष्टासिभिर्निबद्धं बन्धुरं यस्य स तथा । बन्धुरं फलकासङ्घाट इत्याहुः ।  
+अन्ये घण्टा इत्यप्याहुः । तदानीम् अष्टासिश्चासौ निबद्धबन्धुरश्चेति समासः  
+। यथाक्रमावेशितशक्तितोमरं पङ्क्तितया स्थापितशक्तितोमरम्
+
+प्रतिपूर्णवस्तुना समग्रोपकरणेन । शरधनुः कवचादीन्युपकरणानि ।  
+प्रतिपूर्णमस्तिनेति पाठे अस्तिना घनेनेत्यर्थः । हेमदाम्ना  
+हेममयाश्वादिबन्धनरज्जुना । शशिसूर्यवर्चसा दामसु किञ्चित्सितवर्णं  
+किञ्चित्सूर्यवत्पीतवर्णमित्यर्थः । प्रतिपूर्णवस्तुना शशिसूर्यवर्चसा  
+हेमदाम्ना च विराजमानमित्यन्वयः । यद्वा क्वचिच्छशिवर्चसा  
+क्वचित्सूर्यवर्चसा च विराजमानमित्यन्वयः । वितानादिषु शशिवर्चसा  
+हेममयरथाङ्गेषु सूर्यवर्चसा । दिवाकराभमित्याकाशचारित्वे दृष्टान्तः । अतो  
+न रविप्रभमित्यनेन पुनरुक्तिः । तच्छब्दद्वयं च पूर्वानुस्मरणार्थम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ततो महदित्यादि श्लोकोक्तमेवार्थं प्रपञ्चयति ततस्तप इत्यादिश्लोकत्रयेण । तपस्सङ्ग्रहसञ्चयार्जितं तपोनुष्ठानसमूहसम्पादितम्
+
+समाहितं सज्जीकृतम् । अष्टासिनिबद्धबन्धुरम् अष्टाभिरसिभिर्निबद्धम् अत एव बन्धुरं सुन्दरम्
+
+परिपूर्णवस्तुना समग्रसमरोपकारणेन । सः अक्षः शशिसूर्यवर्चसा हेमदाम्ना विराजमानं रथमास्थितो निर्जगामेति सम्बन्धः । दिवाकराभमित्यादि पुनर्वचनं रविप्रभमित्यस्यानुस्मरणार्थम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । तपःसंग्रहस्य तपश्चर्यायाः संचयेन अर्जितं प्राप्तं रत्नविभूषितो  
+ध्वजो यस्मिन् मनोजवैरष्टभिरश्ववरैः सुयोजितम्
+
+असंगचारिणं निरालम्बगमनशीलम् अत एव व्योमचरम् समाहितं सम्यक् संस्थापितं  
+सतूणमिषुधिसहितम् अष्टभिरसिभिर्निबद्धा बन्धुरा यस्य यथाक्रममावेशितानि  
+शक्तितोमराणि यस्मिन्
+
+सहेमदाम्ना हेमदामसहितेन शशिसूर्यवर्चसा प्रतिपूर्णवस्तुना  
+युद्धनिखिलसामग्र्या विराजमानं दिवाकराभं रथमास्थितः अमरतुल्यविक्रमः सो  
+ऽक्षयकुमारः निर्जगाम । श्लोकत्रयमेकान्वयि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -382,6 +510,18 @@ Filling earth and sky with the din of steeds, elephants, and chariots, Akṣa ap
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 7–11)</summary>
+
+With rows of various weapons stored; 
+And thought-swift horses whirled their lord
+
+Racing along the earth, or rose 
+High through the clouds whene'er he chose.
+
+Then fierce and fearful war between 
+The Vánar and the fiend was seen.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -435,6 +575,17 @@ together with his army, approached the efficient Hanuma the great monkey, standi
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Filling the sky and the mountain-girt earth (_mahīṃ ca sācalām_) with the din of steeds, elephants, and great chariots, he approached with his assembled forces that capable (_samartham_) monkey seated upon the archway (_sahatoraṇasthitam_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तोरणस्थितं तोरणाश्रयम् । आसीनम् उपविष्टम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स कुमारः तुरङ्गादिस्वनैः खादीन् पूरयन् सन् तोरणस्थितं  
+तोरणावलम्बमासीनं कपिमुपागमत्
 </details>
 </details>
 
@@ -500,6 +651,24 @@ him with a great esteem.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Approaching that monkey who stood like the doomsday fire (_yugāntakālāgnim iva_) at the destruction of creatures, lion-eyed (_harīkṣaṇaḥ_) Akṣa, astonished and stirred with excitement (_vismitajātasaṃbhramam_), regarded him with an eye of high esteem (_bahumānacakṣuṣā_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हरीक्षणः सिंहप्रेक्षणः । प्रजाक्षये अवस्थितं प्राणिनाशे प्रवृत्तम् । विस्मितश्चासौ जातसम्भ्रमश्च विस्मितजातसम्भ्रमः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+हरीक्षणः सिंहदृष्टिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । हरीक्षणः सिंहवद्भयंकरदृष्टिः सो ऽक्षकुमारः प्रजाक्षये  
+कालाग्निमिवावस्थितं विस्मितेन कुमारो ऽयं मया कथं योद्धुमिच्छतीति  
+विस्मयेन जातः संभ्रम उद्वेगो यस्मिन् तं हनुमन्तमक्षः बहुमानचक्षुषा  
+अतिगर्वदृष्ट्या ऐक्षत
 </details>
 </details>
 
@@ -567,6 +736,23 @@ like the sun when the frost is faded away.
 
 Pondering (_vicārayan_) the speed of that great-souled monkey and his valor among foes, as well as his own strength, that mighty son of Rāvaṇa grew in radiance (_abhivardhata_) like the sun at the end of a world-age (_yugakṣaye_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स तस्येति । विधारयन् निर्धारयन् । विचारयन्निति च पाठः ॥ ९-१२ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अभिवर्द्धते तेजसा अभ्यवर्धतेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । रावणात्मजः सो ऽक्षः कपेर्वेगम् अरिषु पराक्रमं च स्वं बलं  
+पराक्रमं च विचारयन् न्यूनाधिकभावं चिन्तयन् सन् युगक्षये सूर्य इव  
+अभिवर्धत अभ्यवर्धत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -631,6 +817,21 @@ three sharp arrows towards him.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Filled with wrath (_jātamanyuḥ_) upon beholding his valor, standing firm and resolute (_sthitaḥ sthiraḥ_) and concentrative of mind (_samāhitātmā_), he challenged (_pracodayāmāsa_) Hanūmān, who was hard to check in battle (_saṃyati durnivāraṇam_), with three sharp arrows.
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्थिरं स्थितः सः प्रसमीक्ष्यविक्रमं दर्शनीयपराक्रमम् । संयति रणे । दुःखं निवारणं यस्य तम् । त्रिभिः शरैः प्रचोदयामास युद्धाय प्रेरयामास ॥ ५।४७।१०,११ ॥
+
+आशुपराक्रमः तीक्ष्णपौरुषः । समागमः संप्रहारः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । विक्रमं हनुमत्कर्तृकराक्षसविध्वंसादिं प्रसमीक्ष्य संचिन्त्य  
+जातमन्युः अत एव संयति संग्रामे स्थितः समाहितात्मा एकाग्रचित्तः सो ऽक्षः  
+संयति दुर्निवारणं स्थिरं हनूमन्तं त्रिभिः शरैः प्रचोदयामास युद्धाय  
+प्रेरयामास
 </details>
 </details>
 
@@ -697,6 +898,14 @@ mind.
 
 Then, beholding that monkey proud (_garvitam_), unwearied (_jitaśramam_), worthy of vanquishing foes (_śatruparājayocitam_), and elated in mind (_samudīrṇamānasam_), Akṣa looked upon him, holding arrows in hand and grasping his bow (_pragṛhītakārmukaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः बाणप्रक्षेपानन्तरं जितः श्रमः बाणवेगजनितखेदो येन अत एव  
+समुदीर्णं युद्धाय प्रवृद्धं मानसं यस्य अत एव गर्वितं गर्वितत्वेन  
+प्रतीयमानम् अत एव शत्रुपराजयोचितं शत्रुपराजययोग्यं तं हनूमन्तम् अक्षः  
+गर्वितं प्रसमीक्ष्य विज्ञाय अवैक्षत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -708,6 +917,12 @@ Then, beholding that monkey proud (_garvitam_), unwearied (_jitaśramam_), worth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Gods and Asurs stood amazed, 
+And on the wondrous combat gazed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -757,6 +972,18 @@ demons.
 
 Adorned with a golden chest-medallion, armlets, and lovely earrings (_hemaniṣkāṅgadacārukuṇḍalaḥ_), he of swift valor closed with the monkey; between those two arose a peerless encounter (_apratimaḥ samāgamaḥ_) that inspired awe even in the gods and Asuras (_surāsurāṇām api saṃbhramapradaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पाठे अस्तिना धनेनेत्यर्थः । हेमदाम्ना हेममयाश्वादिबन्धनरज्जुना । शशिसूर्यवर्चसा दामसु किंचिच्छशिवर्णं किंचित्सूर्यवत्पीतवर्णं मित्यर्थः । प्रतिपूर्णवस्तुना शशिसूर्यवर्चसा हेमदाम्ना च विराजमानमित्यन्वयः । यद्वा कचित् शशिवर्चसा कचित्सूर्यवर्चसा च विराजमानमित्यन्वयः । वितानादिषु शशिवर्चसा हेममयरथाङ्गेषु सूर्यवर्चसा । दिवाकराभमित्याकाशचारित्वे हष्टान्तः । अतो न रविप्रभमित्यनेन पुनरुक्तिः । तच्छब्दद्वयं च पूर्वानुस्मरणार्थम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । हेमनिष्काङ्गदाभ्यां सहितं चारु कुण्डलं यस्य सः आशुपराक्रमः स  
+कुमारः कपिं समाससाद । निष्कमुरोभूषणं तयोः अक्षहनूमतोः अप्रतिमः उपमारहितः  
+समागमो बभूव
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -776,6 +1003,15 @@ As earth cries out, the wind stills, and the ocean surges at their clash, Akṣa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A cry from earth rose long and shrill, 
+The wind was hushed, the sun grew chill.
+
+The thunder bellowed from the sky, 
+And troubled ocean roared reply.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -831,6 +1067,17 @@ was agitated.
 
 The earth cried out (_rarāsa bhūmiḥ_), the sun did not blaze, the wind did not blow, and the mountain trembled; [beholding] the valorous combat (_vīryasaṃyugam_) of the monkey and the prince, the sky resounded and the ocean surged (_udadhiś ca cukṣubhe_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ररासेति । अक्षयुद्धसमये सूर्योदयाभावात् देशान्तरस्थो ऽपि सूर्यः एतज्ज्ञात्वा न ततापेति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ररासेति । कपेः, कुमारस्य च वीर्यसंयुगम् । अतिवीर्यहेतुकसंग्रामम्  
+अवलोक्येति शेषः, भूप्रभृतिः रासप्रभृतिं न चकार
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -842,6 +1089,18 @@ The earth cried out (_rarāsa bhūmiḥ_), the sun did not blaze, the wind did n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 14–21)</summary>
+
+Thrice Aksha strained his dreadful bow, 
+Thrice smote his arrow on the foe,
+
+And with full streams of crimson bled 
+Three gashes in the Vánar's head.
+
+Then rose Hanumán in the air 
+To shun the shafts no life could bear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -896,6 +1155,25 @@ having golden shafts and feathers and which resembled venomous serpants.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then that hero, conversant with the true principles of aiming, nocking, and releasing (_samādhisaṃyogavimokṣatattvavit_), struck (_atāḍayat_) three gold-feathered (_suvarṇapuṅkhān_), fine-tipped winged arrows—like venomous serpents—upon the monkey&#x27;s head.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+समाधिसंयोगविमोक्षतत्त्ववित् समाधिः लक्ष्येदृनं संयोगः शरसन्धानं विमोक्षः तद्विसर्गः तेषां तत्त्ववित् यथार्थवित् ।  
+समाधिसंयोगविमोक्षतत्त्ववित् समाधिः लक्ष्ये दृष्टिः, संयोगः शरसन्धानम्, विमोक्षः तद्विसर्गः तेषां तत्त्ववित् तेषु विशारद इत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+समाधिसंयोगविमोक्षतत्त्ववित् समाधिः लक्ष्ये दृष्टिः, संयोगः शरसन्धानम्, विमोक्षः तद्विसर्गः तेषां तत्त्ववित् तेषु विशारद इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । तस्य बाणस्य समाधिसंयोगविमोक्षः तत्त्ववित् समाधिर्लक्ष्यदर्शनं  
+संयोगः शरसंधानं विमोक्षः तस्य त्यागः तेषां तत्त्वस्य याथार्थ्यस्य वेदिता  
+वीरः सो ऽक्षकुमारसुवर्णपुङ्खान् स्वर्णमयपुङ्खविशिष्टान् अत एव सुमुखान्  
+उरगानिव त्रीन् पतत्त्रिणो बाणान् कपिमूर्ध्नि अताडयन्
 </details>
 </details>
 
@@ -963,6 +1241,31 @@ the sun surrounded by a circle of rays, having the arrows as its rays.
 
 Streaming blood (_kṣaran_) from those arrows planted simultaneously upon his head, with his rolling eyes smeared with blood (_asṛgdigdhavivṛttanetraḥ_), he shone like the newly risen sun (_navoditādityanibhaḥ_), having arrows for rays (_śarāṃśumān_) like the ray-garlanded sun (_āditya ivāṃśumālikaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रक्तसिक्तत्वे दृष्टान्तः नवोदितेति । शरांचितत्वे दृष्टान्तः आदित्य इवांशुमालिक इति ।  
+असृग्दिग्धश्चासौ विवृत्तनेत्रश्च । विवृत्तलोचन इति पाठे अवसरोचितचक्षुरित्यर्थः । नवोदितादित्यनिभः रक्तवर्णं इत्यर्थः । शरांशुमान् स्वमस्तकस्थशरूपांशुमान् । अंशुमालावान् सूर्य इव व्यराजत ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रक्तसिक्तत्वे दृष्टान्तः नवोदितेति । शराचितत्वे दृष्टान्तः आदित्य  
+इवांशुमालिक इति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+असृग्दिग्धश्चासौ विवृत्तनेत्रश्च । विवृत्तलोचन इति पाठे अवसरोचितचक्षुरित्यर्थः । नवोदितादित्यनिभः रक्तवर्ण इत्यर्थः । शरांशुमान् स्वमस्तकस्थशररूपांशुमान् । अंशुमालावान् सूर्य इव व्यराजत
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सममेककालावच्छेदेन मूर्ध्नि निपातितैः शरैः असृक् रुधिरं क्षरन्  
+प्रस्रावयन् अत एव दिग्धे असृग्व्याप्ते विवृत्तलोचने स्वाभाविकविशालनेत्रे  
+यस्य शरांशुमान् शररूपकिरणविशिष्टः अत एव नवोदितादित्यनिभः सः हनुमान्  
+अंशुमालिकः चन्द्र इव व्यराजत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1027,6 +1330,24 @@ to fight, grew in size.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then that foremost counselor of the lord of monkeys (_plavaṅgādhipamantrisattamaḥ_), beholding that son of the best of kings in battle with his uplifted wondrous weapons and wondrous bow, rejoiced and expanded in bulk (_āpūryata_), eager for combat (_āhavonmukhaḥ_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आपूर्यत व्यवर्धत ।  
+आपूर्यत व्यवर्द्धत ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आपूर्यत व्यवर्द्धत
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । प्लवगाधिप एव मन्त्रिसत्तमो हनूमान् उदग्राणि अत्युत्तमानि  
+चित्रायुधानि यस्य चित्राणि कार्मुकानि धनूंषि यस्य स एव स इति कर्मधारयः ।  
+तं राजवरात्मजमक्षं समीक्ष्य जहर्ष अपूर्यत अवर्धत च
 </details>
 </details>
 
@@ -1094,6 +1415,27 @@ vehicles, by the rays of fire emnating from his eyes.
 
 Endowed with strength and valor and with his wrath heightened (_vivṛddhakopaḥ_), he, like the ray-garlanded sun standing on the crest of Mount Mandara (_mandarāgrastha ivāṃśumālī_), scorched (_dadāha_) Prince Akṣa along with his troops and mounts with the fire-rays of his eyes (_netrāgnimarīcibhiḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मन्दराग्रस्थः मन्दरो नाम भूमध्यपर्वतः । तदग्रे मध्याह्ने वर्तत इत्यौष्ट्योक्तिः ।  
+मन्दराग्रस्थः मन्दराग्रे मध्याह्नकालीनः सूर्यः इत्यर्थः ।
+
+रामानु०–मन्दराग्रस्थः मन्दरो नाम सालग्राम पर्वतोत्तरभागे भारतखण्डमध्ये वर्तमानः कश्चन पर्वतः तदग्रस्थः । अनेन उत्तरायणे मध्याह्नागतत्व मुक्तं भवति ।  
+ततस्स बाणासनेति । बाणासनचित्रकार्मुकः बाणाः अस्यन्ते ररासेति । अक्षयुद्धसमये सूर्योदयाभावात् देशान्तरस्थोऽपि सूर्यः एतज्ज्ञात्वा न ततापेति भावः ।  
+बाणासनचित्रकार्मुकः बाणाना
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मन्दराग्रस्थः मन्दराग्रे मध्याह्नकालीनः सूर्यः इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । विवृद्धकोपः मन्दराग्रस्थों ऽशुमाली सूर्य इव हनूमान् अक्षं कुमारं  
+नेत्राग्निमरीचिभिः ददाह इव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1158,6 +1500,27 @@ rain on a high mountain.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then in battle that Rākṣasa-cloud (_rākṣasāmbudaḥ_), having his bow for Indra&#x27;s rainbow (_bāṇāsanaśakrakārmukaḥ_) and arrows for his torrential rain (_śarapravarṣaḥ_), swiftly loosed arrows upon the mountain that was the lord of monkeys (_harīśvarācale_), as a storm-cloud pours rain upon the foremost of mountains.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ररासेति । न तताप भानुमान् । सूर्योदयः पूर्वं सूचितः सः न ततापेत्युच्यते ।  
+रामानु०-तत इति । बाणासनचित्रकार्मुकः बाणानामासनं बाणान् क्षिपत् चित्रं च कार्मुकं यस्य स तथोक्तः । बाणासनचक्रकार्मुक इति पाठे बाणान् क्षिपच्चक्राकारं कार्मुकं यस्य सः ।  
+॥ १९-२२ ॥ स तानिति । विमोक्षयन् शरीरे असंयोजयन् । लाघवातिशये नेति भावः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+बाणासनचित्रकार्मुकः बाणानामासनं बाणान् क्षिपच्चित्रं कार्मुकं यस्य स तथोक्तः । बाणासनचक्रकार्मुक इत्यपि पाठः ॥ ५।४७।१८,१९ ॥
+
+तृणैरावृतं महाकूपं गजपातनार्थं कृतगर्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । बाणासनं धनुरेव शक्रकार्मकं यस्य शर एव प्रवर्षः अतिवृष्टिर्यस्य  
+स राक्षसास्बुदः अक्षः हरीश्वराचले शरान् मुमोच । तत्र दृष्टान्तः  
+अचलोत्तमे वृष्टिं बलाहक इव
 </details>
 </details>
 
@@ -1232,6 +1595,12 @@ roared with joy.
 
 Beholding in battle that Prince Akṣa of fierce valor in war (_raṇacaṇḍavikramam_), whose fiery energy, strength, valor, and arrows had surged (_pravṛddhatejobalavīryasāyakam_), the monkey roared with joy (_nanāda harṣāt_), his voice matching the thundercloud (_ghanatulyaniḥsvanaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कपिरिति । रणचण्डविक्रमम् अक्षं कुमारं संयुगे प्रसमीक्ष्य  
+कपिर्हर्षान्ननाद
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1298,6 +1667,18 @@ a well covered with heaps of straw.
 
 Proud of his valor in battle out of youthful rashness (_bālabhāvāt_), his wrath heightened and his eyes resembling blood (_kṣatajopamekṣaṇaḥ_), he approached the peerless monkey in battle just as an elephant [approaches] a great pit covered over with grass (_mahākūpam ivāvṛtaṃ tṛṇaiḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तृणैरावृतं महाकूपं गजपातनार्थं कृतगर्तम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । बालभावात् बालत्वाद्धेतोः वीर्यदर्पितः प्रवृद्धः मन्युर्यस्य  
+क्षतजोपमे ईक्षणे यस्य सः अक्षः रणे अप्रतिमं कपिं तृणैरावृतं कूपमिव  
+समाससाद प्राप
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1362,6 +1743,23 @@ quickly to the sky assuming a terrible sight, stretching out his arms and thighs
 
 Struck forcibly by the arrows loosed by that [prince], he uttered a roar sounding like thunder (_ghananādaniḥsvanaḥ_), swiftly shattering the sky (_nabhaḥ samārujan_) with great ardor (_samutsahena_) and looking dreadful from the flinging about of his arms and thighs (_bhujoruvikṣepaṇaghoradarśanaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+घननादनिस्वनः मेघशब्दसदृशशब्दः । भुजयोरूर्वोर्विक्षेपणेन घोरं दर्शनं यस्य सः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+घननादनिस्वनः मेघशब्दसदृशशब्दः । भुजयोरूर्वोर्विक्षेपणेन घोरं दर्शनं यस्य सः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । तेन कुमारेण प्रसभं निपातितैर्बाणैर्घननादनिःस्वनः भुजोरुविक्षपणेन  
+घोरं दर्शनं यस्य स मारुतिः समुत्सहेन नभः समुत्साहेन नभस्थानपि समारुजन्  
+सन् नादं चकार । ह्रस्व आर्ष इति भट्टाः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1373,6 +1771,15 @@ Struck forcibly by the arrows loosed by that [prince], he uttered a roar soundin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But Aksha in his car pursued, 
+And from on high the fight renewed
+
+With storm of arrows, thick as hail 
+When angry clouds some hill assail.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1428,6 +1835,23 @@ on a mountian.
 
 As he leaped up, that mighty and valorous foremost of Rākṣasas, a chariot-warrior supreme among chariot-fighters (_rathī rathaśreṣṭhataraḥ_), pursued (_samabhidravat_) him, showering him with arrows just as a cloud [pelts] a mountain with showers of hailstones (_aśmavṛṣṭibhiḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+समभि द्रवत् अभ्यद्रवत् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+समभिद्रवत् अभ्यद्रवत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । रथी रथसहितः रथिश्रेष्ठतरः राक्षसानां प्रवरः सो ऽक्षकुमारः  
+अश्मवृष्टिभिः शैलं पयोधर इव उत्पतन्तं तं हनूमन्तं शरैः किरन् सन्  
+समभिद्रवत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1439,6 +1863,12 @@ As he leaped up, that mighty and valorous foremost of Rākṣasas, a chariot-war
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 23–30)</summary>
+
+Impatient of that arrowy shower 
+The Vánar chief put forth his power,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1493,6 +1923,28 @@ arrows, moved in the path visited by wind (the sky).
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Rendering those arrows of his futile (_vimokṣayan_), that heroic monkey coursed along the wind-trodden path (_pathi vāyusevite_), darting forth like the wind through the spaces between the arrows (_śarāntare_), swift as thought and of terrible valor in battle.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शरान् विमोक्षयन् व्यर्थीकुर्वन् । तदुपायः शरान्तरे इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स तानिति । विमोक्षयन् शरीरे असंयोजयन् । लाघवातिशयेनेति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शरान् विमोक्षयन् व्यर्थीकुर्वन् । तदुपायः शरान्तरे इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । शरान्तरे शराणामन्तरं मध्यं यस्मिन् तस्मिन् संयति संग्रामे  
+शरान्तरे शरमध्ये विनिष्पतन्नपि हरिः स हनूमान् तस्य कुमारस्य तान् शरान्  
+विमोक्षयन् स्वकर्मकस्पर्शाभावं प्रापयन् सन् वायुसेविते पथि चचार
 </details>
 </details>
 
@@ -1559,6 +2011,29 @@ and became thoughful.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The son of the Wind looked with an eye of high esteem (_bahumānacakṣuṣā_) upon Akṣa, who held his bow drawn, eager for battle, and was covering the sky (_kham āstṛṇantam_) with diverse excellent arrows; and he fell into thought (_jagāma cintām_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आस्तृणन्तम् आच्छादयन्तम् । विशिखैः विविधाशिखैः । चिन्तां जगाम कथमेतादृशमनं वधिष्यामीत्येवम् ।  
+आस्तृणन्तम् आच्छादयन्तम् ।
+
+इदमेवोपपादयातिमासनं बाणान् क्षिपच्चित्रं कार्मुकं यस्य स तथोक्तः । बाणासनचक्रकार्मुक इत्यपि पाठः ।
+
+क्षिप्यन्तेऽनेनेति बाणासनः बाणविमोक्षकचित्रकार्मुक इत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आस्तृणन्तम् आच्छादयन्तम् ॥ ५।४७।२४,२५ ॥
+
+प्रमापणे हनने
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । आत्तं बाणासनं धनुर्येन तं विविधैः शरोत्तमैः समास्तृणन्तम् अक्षं  
+स हनूमान् बहुमानचक्षुषा सत्कारसूचकावलोकनेन अवेक्षत चिन्तां जगाम
 </details>
 </details>
 
@@ -1633,6 +2108,12 @@ his adversary in battle.
 
 Then, with his chest between the arms pierced (_bhinnabhujāntaraḥ_) by arrows by that foremost and great-souled prince, the mighty-armed monkey, roaring and conversant with the true nature of special martial deeds (_karmaviśeṣatattvavit_), pondered his valor in battle:
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह-- तत इति । शरैर्भिन्नं भुजान्तरं यस्य स कपिः रणे  
+पराक्रमम् अक्षकुमारबलवत्त्वं विचिन्तयामास
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1697,6 +2178,13 @@ as a mature youth. My mind is not conceding here to kill him, who is distinguish
 
 “Shining like the newly risen sun (_bāladivākaraprabhaḥ_), this mighty one performs a great feat unlike a boy (_abālavat_); and my mind does not incline here right now toward slaying (_pramāpaṇe_) this one who excels in all deeds of war (_sarvāhavakarmaśālinaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चिन्ताकारमाह अबालवदिति । बालदिवाकरप्रभः अयं कुमारः अबालवत्कर्म करोति अतः  
+सर्वाहवकर्मशालिनः आहवनिखिलक्रियाविज्ञातुः अस्य प्रमापणे विध्वंसने अत्र  
+अस्मिन्समये मे मतिर्न जायते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1757,6 +2245,25 @@ Nagas the serpent-demons and Yakshas the semi-dviine being."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 This one is great-souled, great in valor (_mahāṃś ca vīryataḥ_), composed (_samāhitaḥ_), and most enduring (_atisahaḥ_) in battle; undoubtedly, from the rising excellence of his martial deeds (_karmaguṇodayāt_), this one is honored by sages along with Nāgas and Yakṣas.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अतिसहः अतिसोढा । कर्मगुणोदयात् युद्धकर्मोत्कर्षाभिवृद्धेः ॥ २७-२९ ॥ परस्य शत्रोः । प्रवेगम् तर्कयन् आलोचयन् । स्वकर्मयोगं विधाय युद्धक्रमं च सङ्कल्प्य । पूर्वमश्वान् हत्वा ततो रथं भङ्क्चामीति निश्चित्येत्यर्थः ।  
+समाहितः अवहितः । अतिसहः अतिसहिष्णुः ॥ २७-२९ ॥ इतीति । स्वकर्मयोगं विधाय स्वकर्तव्यचिन्तां कृत्वा पूर्वमश्वान् हत्वा पश्चाद्रथं भङ्क्चामीति निश्चित्येत्यर्थ ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+समाहितः अवहितः । अतिसहः अतिसहिष्णुः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अयमिति । महान् आत्मा प्रयत्नो यस्य सः वीर्यतो वीर्येण महान् समाहितः  
+सावधानः संयुगे अतिसहः प्रहाराद्यतिसहनशीलः अयमक्षः कर्मगुणोदयात्  
+प्रहारादिक्रियाप्रकाशात् सनागयक्षैर्नागयक्षसहितैर्मुनिभिः पूजितो भवेदिति  
+शेषः
 </details>
 </details>
 
@@ -1823,6 +2330,13 @@ demons."
 
 With his mind swelled by valor and martial ardor (_parākramotsāhavivṛddhamānasaḥ_), he looks upon me, standing foremost (_pramukhaḥ_) in front; for the valor of this swift-acting warrior (_śīghrakāriṇaḥ_) would shake the minds even of gods and Asuras!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पराक्रम इति । पराक्रमोत्साहाभ्यां विवृद्धं मानसं यस्य सः अत एव प्रमुख्यः  
+योद्धूणां मुख्यः अग्रतः स्थितः कुमारः मां समीक्षते अतः शीघ्रकारिणो ऽस्य  
+पराक्रमः सुरासुराणामपि मनांसि कम्पयेत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1887,6 +2401,13 @@ battle. The only option left out for me is to kill him now. It is not proper to 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 If ignored (_upekṣitaḥ_), this one will surely not fail to overpower (_na khalv ayaṃ nābhibhavet_) [me], for his valor increases in battle; therefore slaying him (_pramāpaṇaṃ hy asya_) pleases me today—a growing fire cannot safely be ignored (_na vardhamāno &#x27;gnir upekṣituṃ kṣamaḥ_)!”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । यतो ऽस्य रणे पराक्रमो विवर्धते अत उपेक्षितो ऽयं मां नाभिभवेत्  
+अभिभवेदेवेत्यर्थः । अतः अस्य प्रमापणं नाशनं मम रोचते । हि यतः वर्धमानो  
+ऽग्निः उपेक्षितुं न क्षमः
 </details>
 </details>
 
@@ -1962,6 +2483,32 @@ and also made up his mind to kill him.
 
 Thus reckoning (_tarkayan_) the impetuous might (_pravegam_) of his foe and contriving his own tactical course of action (_svakarmayogaṃ ca vidhāya_), that valiant and mighty one then put forth his speed (_cakāra vegam_) and resolved upon his slaying at that moment.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०-स्वकर्मयोगं विधाय स्वकर्तव्यचिन्तां कृत्वा । मतिं च चक्रेऽस्य वधे महाकपिरिति पाठः ।  
+विवर्तने सव्यापसव्यभ्रमणेऽपि भारसहान् रथभारसहान् ।  
+विवर्तने रथगतिषु सभ्वरणसमये हयान् जघान ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति प्रवेगं तु परस्य तर्कयन् स्वकर्मयोगं च विधाय वीर्यवान् ।
+
+परस्य शत्रोः । प्रवेगम् तर्कयन् आलोचयन् । स्वकर्मयोगं विधाय युद्धक्रमं च  
+सङ्कल्प्य । पूर्वमश्वान् हत्वा ततो रथं भङ्क्ष्यामीति निश्चित्येत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इतीति । स्वकर्मयोगं विधाय स्वकर्तव्यचिन्तां कृत्वा पूर्वमश्वान् हत्वा पश्चाद्रथं भङ्क्ष्यामीति निश्चित्येत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । इति अनेन प्रकारेण परस्य शत्रोः प्रवेगं परस्य वधाय विध्वंसाय  
+स्वकर्मयोगं च तर्कयन् सन् अस्य वधे मतिं चक्रे अत एव वेगं चकार
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1973,6 +2520,12 @@ Thus reckoning (_tarkayan_) the impetuous might (_pravegam_) of his foe and cont
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 31–35)</summary>
+
+Again above his chariot rose 
+And smote him with repeated blows.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2027,6 +2580,18 @@ while turning to different directions.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With blows of his open palm (_talaprahāraiḥ_) along the wind-trodden sky, that heroic monkey, the son of the Wind, slew (_jaghāna_) those eight peerless, great steeds of his, well-trained (_samāhitān_) and able to bear the load in wheeling maneuvers (_vivartane_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विवर्तने रथगतिषु सञ्चरणसमये हयान् जघान
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । विवर्तने अनेकविधमण्डलगमने समाहितान् प्राप्तशिक्षानित्यर्थः ।  
+भारसहान् वरान् तस्य कुमारस्य अष्ट महाहयान् तलप्रहारैः वायुसेविते पथि  
+विद्यमानः कपिः जघान
 </details>
 </details>
 
@@ -2092,6 +2657,32 @@ the sky to the ground.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, struck by his palm and vanquished by the counselor of the lord of tawny monkeys (_piṅgādhipamantrinirjitaḥ_), that great chariot of his, with its interior shattered (_bhagnanīḍaḥ_), its pole wrenched awry (_parivṛttakūbaraḥ_), and its horses slain, fell from the sky to the earth.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तलेनाभिहतः अत एव पिङ्गाधिपमन्त्रि प्रमापणे हनने ।  
+प्रभग्ननीडः प्रभग्न रथगर्तः । कूबरः युगन्धरः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तलेनाभिहतः अत एव पिङ्गाधिपमन्त्रिनिर्जितः, हनुमता निर्जित इत्यर्थः ।  
+प्रभग्ननीडः प्रभग्नरथाङ्गः । कूबरः युगन्धरः । वाजिरिति  
+इकारान्तत्वमार्षम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रभग्ननीडः प्रभग्नरथगर्तः । कूबरः युगन्धरः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । तस्य हनूमतस्तलेनाभिहतः स भग्ननीडः भग्ननीडेन सहितः नीडं  
+रथिस्थानं परिवृत्तः कूबरो यस्य हतवाजिः विध्वंसिताश्वः अत एव  
+पिङ्गाधिपमन्त्रिणा सुग्रीवामात्येन निर्जितः पराभूतो महारथः सो ऽक्षः भूमौ  
+पपात
 </details>
 </details>
 
@@ -2159,6 +2750,18 @@ to heaven because of his Yogic penance.
 
 Abandoning that chariot, that great chariot-warrior, holding bow and sword (_sakārmukaḥ khaḍgadharaḥ_), sprang up into the sky (_kham utpatan_), like a sage of fierce ascetic energy (_ṛṣir ugravīryavān_) rising to the abode of the gods (_marutām ivālayam_) after casting off his body through the power of austerity (_tapo&#x27;bhiyogāt_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ततश्च शैरित्यादिना ।  
+मरुतामालयमुत्पतन् ऋषि रिव, अभवदिति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । तं भग्नं रथं परित्यज्य खमुत्पतन् सन् सो ऽक्षकुमारः तपोभियोगात्  
+तपो ऽतिबलात् देहं विहाय मरुतां देवानामालयमुत्पतन् ऋषिरिव बभूवेति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2224,6 +2827,12 @@ supernatural powers, slowly grasped his feet firmly.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, overtaking (_sametya_) him as he coursed through the sky frequented by Garuḍa, the Wind, and Siddhas (_patatrirājānilasiddhasevite_), the monkey of wind-swift valor (_mārutavegavikramaḥ_) in due course seized him firmly by the feet (_jagrāha ca pādayor dṛḍham_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कपिरिति । पतत्त्रिराजानिलसिद्धानां सेविते ऽम्बरे विचरन्तं तमक्षकुमारं  
+क्रमेण समेत्य कपिर्हनूमान् पादयोर्दृढं जग्राह
 </details>
 </details>
 
@@ -2294,6 +2903,28 @@ in the battle, hurled him down to the floor rapidly.
 
 Whirling him around (_samāvidhya_) a thousand times, like the lord of birds (_aṇḍajeśvaraḥ_) seizing (_gṛhya_) a great serpent (_mahoragam_), that foremost of monkeys, matching his father in valor (_pitṛtulyavikramaḥ_), hurled (_mumoca_) him with force onto the surface of the earth in battle.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गृह्य इवेत्यत्र गुणाभाव आर्षः ।  
+समाविध्य भ्राम यित्वा गृह्य इव । असन्धिल्यबावार्थो । गृहीत्वेत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मरुतामालयमुत्पतन् ऋषिरिव, बभूवेति शेषः ॥ ५।४७।३३,३४ ॥
+
+समाविध्य भ्रामयित्वा गृह्य इव । असन्धिल्यबावार्षौ । गृहीत्वेवेत्यर्थः ॥ ५।४७।३५,३६ ॥
+
+चक्रचरैः ज्योतिश्चक्रवर्तिभिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । वानरोत्तमः कपिः स हनूमान् तमक्षं गृह्य गृहीत्वा सहस्रशो ऽनेकवारं  
+समाविध्य भ्रामयित्वा वेगान्महीतले मुमोच । तत्र दृष्टान्तः  
+महोरगमण्डजेश्वरो गरुड इव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2305,6 +2936,12 @@ Whirling him around (_samāvidhya_) a thousand times, like the lord of birds (_a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 36–37)</summary>
+
+Terrific came each deadly stroke: 
+Breast neck and arm and back he broke;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2357,6 +2994,18 @@ his joints displaced and his sinews shattered, that demon was killed by Hanuma.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With his arms, thighs, hips, and chest shattered (_bhagnabāhūrukaṭīpayodharaḥ_), streaming blood (_kṣarann asṛk_), his bones and eyes crushed (_nirmathitāsthilocanaḥ_), his joints riven (_saṃbhinnasaṃdhiḥ_), and his fastenings scattered (_pravikīrṇabandhanaḥ_), the Rākṣasa lay slain upon the earth by the son of the Wind.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रविकीर्णबन्धनः प्रविकीर्णकक्ष्यादिबन्धनः । प्रभिन्नसन्धिरिति सन्धिबन्ध भङ्गस्योक्तत्वात् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । वायुसुतेन हतः अत एव भग्ना बाह्वादयो यस्य निर्मथितानि  
+अस्थिलोचनानि यस्य भिन्नाः सन्धयो यस्य प्रविकीर्णानि बन्धनानि यस्य  
+राक्षसः क्षितौ अपतदिति शेषः
 </details>
 </details>
 
@@ -2436,6 +3085,27 @@ the serpent-demons and by celestials with Indra the lord of celestials.
 
 Crushing him down (_nipīḍya_) upon the surface of the earth, the great monkey caused great fear to the lord of Rākṣasas (_rakṣo&#x27;dhipater mahad bhayam_). When the prince was slain, that monkey was gazed upon (_nirīkṣitaḥ_) by assembled great sages coursing with the wheel of the stars (_cakracaraiḥ_), by beings gathered with Yakṣas and serpents, and by the gods with Indra, filled with deep amazement (_bhṛśajātavismayaiḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+चक्रचरैः ज्योतिश्चक्रचरैः, नभश्चक्रचरैर्वा ।  
+चक्रचरैः ज्योतिश्चक्रवर्तिभिः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चक्रचरैः ज्योतिश्चक्रचरैः,नभश्चक्रचरैर्वा ॥ ५।४७।३७,३८ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने सप्तचत्वारिंशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+महाकपिरिति । तमक्षं भूमितले निपीड्य रक्षोधिपतेः महद्भयं चकार । अर्धं  
+पृथक् महर्षिभिरिति । कुमारे हते सति जातविस्मयैः महर्षिभृतिभिः कपिः स  
+हनूमान् निरीक्षितो बभूवेति शेषः । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2447,6 +3117,12 @@ Crushing him down (_nipīḍya_) upon the surface of the earth, the great monkey
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Aksha fell to earth, and lay 
+With all his life-blood drained away.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2507,6 +3183,16 @@ way again, like Yama the lord of death expecting in a moment any mortal getting 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having slain in battle that blood-eyed Prince Akṣa, who resembled the son of the thunderbolt-wielder Indra (_vajrisutopamam_), the hero betook himself to that very archway (_tad eva toraṇam_), awaiting the moment (_kṛtakṣaṇaḥ_) like Time at the destruction of creatures.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वज्रिसुतः इन्द्रसुतः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वज्रिसुतः इन्द्रसुतः
 </details>
 </details>
 

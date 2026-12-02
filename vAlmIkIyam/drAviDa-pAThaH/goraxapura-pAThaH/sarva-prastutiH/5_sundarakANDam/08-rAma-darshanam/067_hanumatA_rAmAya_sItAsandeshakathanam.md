@@ -140,6 +140,11 @@ which occurred long ago in Mount Chitrakuta, as a token of recollection."
 
 “Queen Jānakī spoke this, O bull among men, as the token of recognition from the past (_pūrvavṛttam abhijñānam_)—just as it occurred (_yathātatham_) on Citrakūṭa:”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथातथं यथापूर्वं वृत्तं तथोक्तवती ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -249,6 +254,13 @@ torment the princess."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘And in turn (_paryāyeṇa_), O elder brother of Bharata, you fell asleep on the queen&#x27;s lap (_devyaṅke_); and once again that bird caused pain (_janayati vyathām_) to the queen.’”
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमित्यादि ॥ ५।६७।१,२ ॥
+
+पूर्वं सङ्कुचितं विस्तृणीते सुखेत्यादिना । उभावपि पर्यायेण सुप्ताविति त्वया सार्धमित्युक्तम्
 </details>
 </details>
 
@@ -420,6 +432,14 @@ enraged like a hissing snake and spoke to her as follows."
 
 “‘And beholding her, O mighty-armed one, torn between her breasts (_dāritāṃ ca stanāntare_), wrathful as a venomous serpent (_āśīviṣa iva kruddhaḥ_), you then spoke these words (_vākyaṃ tvam ūcivān_):’”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सा ऽभिवीक्ष्य दिश इति । दिगवलोकनं राक्षस्यो दृष्ट्वा रावणाय वक्ष्यन्तीति  
+भयेन । वेण्यामुद्ग्रथ्यत इति वेण्युद्ग्रथनम्, वेणीधार्यमित्यर्थः ।  
+मुक्त्वा वस्त्रादिति । वस्त्राञ्चलेन ग्रथितं मणिं मुक्त्वा ततः  
+ददावित्यर्थः । अस्मिन् सर्गे सार्धसप्तत्रिंशच्छ्लोकाः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -474,6 +494,11 @@ Who is playing with an angry five-hooded serpent?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘“By whom, O timid one (_bhīru_), has the space between your breasts been torn with claw-tips (_nakhāgraiḥ_)? Who is sporting (_kaḥ krīḍati_) with a wrathful, five-hooded serpent (_pañcavaktreṇa bhoginā_)?”’”
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दारितां विदारिताम्
 </details>
 </details>
 
@@ -585,6 +610,11 @@ dwelling in the middle of the mountains and equal in speed to the wind."
 
 “‘That crow, foremost among birds (_patatāṃ varaḥ_), was indeed the son of Śakra [Indra] (_sutaḥ kila sa śakrasya_), who had swiftly come into the interior of the earth (_dharāntaragataḥ_) and was equal to the wind in speed (_pavanasya gatau samaḥ_).’”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धरान्तरगतः पातालस्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -639,6 +669,11 @@ you then harboured a cruel intention against that crow."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Then, O mighty-armed one, your eyes rolling with wrath (_kopasaṃvartitekṣaṇaḥ_), you formed a fierce resolve (_vyadhāḥ krūrāṃ matim_) against that crow, O foremost of the wise!’”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्यधा अकृथाः ।
 </details>
 </details>
 
@@ -696,6 +731,11 @@ end facing the bird."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Taking a blade of _darbha_ grass from the grass-mat (_darbhasaṃstarād gṛhya_), you charged it with the missile of Brahmā (_brahmāstreṇa nyayojayaḥ_); and like the blazing fire of universal dissolution (_dīpta iva kālāgniḥ_), it flamed up facing the bird (_abhimukhaṃ khagam_).’”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दर्भसंस्तरादेकं कुशं गृह्य । गृहीत्वेत्यर्थः ।
 </details>
 </details>
 
@@ -760,6 +800,11 @@ grass for its part followed the crow."
 
 “‘You hurled (_cikṣepa_) that blazing blade of _darbha_ grass (_pradīptaṃ... darbham_) at the crow; and thereupon that blazing _darbha_-blade pursued (_anujagāma_) the crow.’”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चिक्षेप चिक्षेपिथ । आर्षः प्रयोगः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -815,6 +860,11 @@ find a protector even after going round all the three worlds (heaven, earth and 
 
 “‘And forsaken (_samparityaktaḥ_) by all the terrified gods (_bhītaiś ca... suraiḥ sarvaiḥ_), the crow wandered through the three worlds (_trīṃl lokān samparikramya_) and found no protector (_trātāraṃ nādhigacchati_).’”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मधुरा मधुराकारा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -853,6 +903,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Then, O tamer of foes, he came back once more into your presence (_tvatsakāśam_); and you, the protector of the refuge-seeking (_śaraṇyaḥ_), [protected] him who had fallen on the ground seeking refuge (_śaraṇāgatam_)—’”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिपालयः पर्यपालयः । शरीरावधेनेति भावः । इत्येवेति हेतोः ।
 </details>
 </details>
 
@@ -979,6 +1034,24 @@ after offering salutation to you and to king Dasaratha."
 
 “‘—you destroyed the right eye of that crow (_tasyākṣi kākasya hinasti sma sa dakṣiṇam_). Having bowed in homage to you, O Rāma, and to King Daśaratha—’”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततस्तदागमनोत्तरम् । हिनस्ति स्माहिनः ।
+
+इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्डे षट्षष्टितमः सर्गः ।  
+हे राम, रणे तव त्वां प्रति समासितुं न शक्तास्तथा
+
+तद्वाक्यश्रवणरूपेण ।  
+७ ॥ रादितम् । दारितमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने
+
+सुन्दरकाण्डव्याख्याने सप्तषष्टितमः सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1098,6 +1171,13 @@ of fighting with Rama."
 
 “‘Why then, O Rāghava, do you not direct your missile against the Rākṣasas (_kimartham astraṃ rakṣaḥsu na yojayasi_)? Neither Dānavas, nor Gandharvas, nor Asuras, nor the hosts of Maruts—’”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एकदिनवासफलमाह—मम चेति । तव सांनिध्यादल्पभाग्याया ममास्य महतः शोकविपाकस्य शोकरूपस्य पापफलस्य मुहूर्तं मोक्षणं स्यादित्यन्वयः ।
+
+पुनरागमनाय प्रतीक्षमाणाया मम प्राणानामपि संदेहः स्यादिति योजना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1152,6 +1232,11 @@ his exceptionally sharp arrows."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘—are able to stand against you in battle (_tava rāma raṇe śaktās tathā pratisamāsitum_), O Rāma! If you who are so valorous (_tava vīryavataḥ_) have any tender regard for me (_mayi yady asti sambhramaḥ_)—’”
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+न नागा इति । प्रतिसमासितुं प्रतिमुखं स्थातुम्
 </details>
 </details>
 
@@ -1208,6 +1293,15 @@ in Raghu dynasty is not saving me, by taking orders from Rama his brother?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘—let Rāvaṇa swiftly be slain in battle with keen-whetted arrows (_suniśitair bāṇaiḥ_)! Or else, taking his brother&#x27;s command (_bhrātur ādeśam ājñāya_), why does Lakṣmaṇa, the scorcher of foes—’”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उत्तरकार्यविषयामुक्तिमाह—अयं चेति । असंशयो बाधकसंशयरहितः ।
+
+संदेहमेंवाह—कथं न्विति ।
+
+यद्यपि त्वमेव पर्याप्तः । सकलराक्षसवधपूर्वकं मन्मोचन इति शेषः । तथापीदृशो बलोदयस्तवैव यशस्यो यशोवर्धकः स्यात् ।
 </details>
 </details>
 
@@ -1441,6 +1535,11 @@ from you. I swear it to you truly. Rama, being overwhelmed with grief, Lakshmana
 
 “—I spoke these words once again (_punar apy aham... abruvam_) to that noble lady (_āryāṃ tām_): ‘O queen, Rāma is turned away from all else out of grief for you (_tvacchokavimukhaḥ_)—I swear to you by truth (_satyena te śape_)!’”
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्वच्छोकविमुखः त्वच्छोकेन कार्यान्तरविमुखः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1550,6 +1649,11 @@ you. They can reduce Lanka to ashes'."
 
 “‘At this very hour (_asmin muhūrte_), O spirited lady (_bhāmini_), you shall behold the end of your sorrows (_duḥkhānām antaṃ drakṣyasi_)! Both those two tigers among men, the royal princes, scorchers of foes—’”
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भवती मया दृष्टा अतः परं परिशोचितुं न कालः, तव योग्य इति शेष । चिरं लङ्कायां उपासितुं ? न कालो योग्य इति वा । इमं मुहूर्तम् अस्मिन्नेव मुहूर्ते इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1654,6 +1758,11 @@ and which can beget happiness to him."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘—Rāghava, O lady of fair hips, shall surely lead you back to his own city (_svapurīṃ nayitā dhruvam_)! Yet whatever token of recognition (_abhijñānam_) Rāma would know for certain, O blameless one—’”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदि तु रामो रावणं हत्वा मां नयेत, तदा तन्नयनं तस्य यशस्करं स्यात् । अतस्तेनैवागत्य मोचनं युक्तमिति भावः ।
 </details>
 </details>
 
@@ -1770,6 +1879,11 @@ by bowing my head to that venerable Seetha, I was seized with a haste to come ba
 
 “—and untying it from her garment (_muktvā vastrāt_), she gave this jewel to me, O hero of mighty strength! Receiving the jewel with both hands (_pratigṛhya maṇiṃ dorbhyām_) for your sake, O beloved of Raghu—”
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वेण्युद्ग्रथितं शिरसि कतिपयकेशरचितवेण्युद्ग्रथितम् । वस्त्रान्मुक्त्वा वस्त्रान्तग्रथितमुन्मुच्य ददावित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1883,6 +1997,20 @@ together with his ministers and all others about their welfare."
 
 **35:** “‘—inasmuch as you shall behold (_yad drakṣyasi_) the mighty-armed, lotus-eyed Rāma (_rāmaṃ kamalalocanam_), and my illustrious, mighty-armed brother-in-law Lakṣmaṇa (_lakṣmaṇaṃ ca... devaraṃ me yaśasvinam_)!’”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपधिना छलेन ।
+
+यथा तस्यानुरूपं विक्रान्तं भवति तथा त्वमेवोपपादय ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्वरे त्वरावान् जात इत्यर्थः
+
+विवर्धमानम्, समुद्रतरणायेति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1985,6 +2113,11 @@ Comprehending this matter spoken by me, believe that Seetha is completely safe."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Thereupon the queen spoke to me: ‘This is not righteousness (_naiṣa dharmaḥ_), O great monkey, that of my own free will (_svavaśā_) I should mount upon your back (_yat te pṛṣṭhaṃ siṣeve &#x27;ham_), O bull among monkeys!’”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शेषं शिष्टम् ।
 </details>
 </details>
 
@@ -2099,6 +2232,12 @@ _________________
 
 “‘And you ought to report this in such a way (_tathā... tat tvam ākhyātum arhasi_) that the mighty-armed Rāghava rescues me (_māṃ tārayati rāghavaḥ_) from this confining ocean of sorrow (_asmād duḥkhāmbusaṃrodhāt_)!’”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुनरुक्तः ।  
+२८ ॥ पूर्वमुक्त्या मदुक्त्या श्रुतेन
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2189,6 +2328,17 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “That noble lady of yours (_tavāryā_), O king, the self-restrained (_saṃyatā_) Sītā, spoke these words in deep dejection (_viṣādapūrvam_); and having understood this just as it has been told (_gadataṃ yathā_), have faith (_śraddhatsva_) that Sītā is safe and wholly intact (_kuśalāṃ samagrām_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वच्छोकेनातिपीडिताप्यदीनभाषिणी सा मया शिवाभिर्वाग्भिरभिप्रसादिता शान्तिं दुःखानिवृत्तिमुवाह । प्रापेत्यर्थः ।  
+इति श्रीरामाभिरामे श्रीरामये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्डेऽष्टषष्टितमः सर्गः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां सप्तषष्टितमः सर्गः
 </details>
 </details>
 

@@ -87,6 +87,16 @@ _________________
 
 And the greatly resplendent prince (_mahātejāḥ_) spoke to Sumantra, the minister-charioteer (_sumantraṃ mantra-sārathim_): “Behold, O charioteer, the sorrow of Rāma (_duḥkhaṃ paśya rāmasya_), born of his anguish over Sītā (_sītā-santāpajam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्त्रसारथिं मन्त्रसहायभूतं सारथिम् । सीतासंतापजं सीतावियोगजसंतापजम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मन्त्रसहायभूतः सारथिर्मन्त्रसारथिः । सीतासंतापजं सीताविरहसंतापजमित्यर्थः ॥ २-३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -117,6 +127,11 @@ And the greatly resplendent prince (_mahātejāḥ_) spoke to Sumantra, the mini
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “What indeed could be more grievous for Rāghava than this (_tato duḥkhataraṃ kiṃ nu rāghavasya bhaviṣyati_), after abandoning his wife of spotless conduct (_patnīṃ śuddha-samācārām_), the daughter of Janaka?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पत्नीं विसृज्य यत्स्थितः । ततो विसृज्य स्थितेः ।
 </details>
 </details>
 
@@ -149,6 +164,18 @@ And the greatly resplendent prince (_mahātejāḥ_) spoke to Sumantra, the mini
 
 “Clearly I deem this separation of Rāghava from Vaidehī (_rāghavasya vinā-bhavam vaidehyā_) to be the work of destiny (_vyaktaṃ daivād ahaṃ manye_), O charioteer—for fate is ever impossible to transgress (_daivaṃ hi duratikramam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वैदेह्या विनाभवं वैदेहीवियोगेनावस्थानं दैवात्प्राचीनदुरदृष्टवशादहं मन्ये । यतो दैवं दुरतिक्रमम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विनाभवं सीतावियोगेनावस्थानं वैदेह्या सार्धं विनाभवमित्यर्थः । दैवात् प्राग्भवाद्दृष्टादित्यर्थः ॥ ४ ॥
+
+दैवमनुवर्तते नतु तन्निरसितुं शक्नोतीत्यर्थः ॥ ५-६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -180,6 +207,11 @@ And the greatly resplendent prince (_mahātejāḥ_) spoke to Sumantra, the mini
 
 “For that Rāghava who in wrath could slay the gods together with the gandharvas (_devān sa-gandharvān_) and the asuras along with the rākṣasas (_asurān saha rākṣasaiḥ_)—even he submits to destiny (_sa daivam anuvartate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दैवं पर्युपासते दैवमनुवर्तते । न तु तन्निरसितुं शक्नोतीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -210,6 +242,11 @@ And the greatly resplendent prince (_mahātejāḥ_) spoke to Sumantra, the mini
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Of old, at his father’s word (_pitur vākyāt_), Rāma dwelt in the lonely Daṇḍaka forest (_daṇḍake vijane vane_) for nine years and five besides (_nava varṣāṇi pañca caiva_) in the great wilderness—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्पुरा दण्डके उषित्वा दुःखमन्वभूत्तत्पितृवाक्यगौरवादुचितमिति शेषः ।
 </details>
 </details>
 
@@ -250,6 +287,16 @@ Judging Sītā’s banishment on account of base gossip far crueler than the Da�
 
 “Yet far more grievous than that (_tato duḥkhataraṃ bhūyaḥ_) is this banishment of Sītā (_sītāyā vipravāsanam_) upon hearing the talk of citizens (_paurāṇāṃ vacanaṃ śrutvā_); to me it appears utterly cruel (_nṛśaṃsaṃ pratibhāti me_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इदं स्वपरिपाल्यवचसां पौराणां वचनं श्रुत्वापरिमितकालत्वाद्दुःखतरं सीताविप्रवासनं यत्कृतवांस्तन्नृशंसं क्रूरकल्पमिति भाति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततः सीतायाः विप्रवासनं नृशंसं क्रूरकृत्यमिति प्रतिभाति ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -280,6 +327,16 @@ Judging Sītā’s banishment on account of base gossip far crueler than the Da�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “What foundation of dharma, O charioteer (_ko nu dharmāśrayaḥ sūta_), has been gained in this fame-destroying deed (_karmaṇy asmin yaśohare_) against Maithilī, brought about by citizens who speak worthless words (_paurair hīnārtha-vādibhiḥ_)?”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+को न्विति । हीनार्थवादिभिर्न्यायहीनार्थवादिभिः । पौरैर्हेतुभिर्मैथिलीं प्रति यशोहरे
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हीनार्थवादिभिः पौरैर्हेतुभिः । मैथिलीं प्रति यशोहरे साध्वीं वने विसृष्टवानिति अपयशस्करेस्मिन् कर्मणि सीतापरित्यागरूपकर्मण्यनुष्ठिते सति कोनु धर्माश्रयः धर्मपरिग्रहः रामेण संप्राप्तः । प्रत्युत साध्वीत्यागादधर्म एव स्यादिति भावः ॥ ८-९ ॥
 </details>
 </details>
 
@@ -312,6 +369,19 @@ Judging Sītā’s banishment on account of base gossip far crueler than the Da�
 
 Hearing these manifold words spoken by Lakṣmaṇa (_lakṣmaṇa-bhāṣitāḥ_), the wise Sumantra, moved by earnest devotion (_śraddhayā prājñaḥ_), spoke this reply:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेव पुनराह—अपापामिति । ते त्वां मयि वर्तसे । मत्समीपे निवसिष्यसीत्यर्थः ।  
+१० ॥ आश्रमस्याविदूरे समीपे एकान्ते तपश्चरणार्थं तापस्योऽपि स्थिताः सन्ति । तासां निवासोऽस्तीत्यर्थः । यथा वत्सं पुत्रमिव ।  
+११ ॥ यथा स्वगृहमभ्येत्य तिष्ठसि तथैव तिष्ठेति शेषः ।  
+१३ ॥ वैदेह्या सहेति शेषः । मुनिपत्नयस्तापस्यो मुदा युक्ता अब्रुवन्वाल्मीकिम् ।  
+१४ ॥ चिरस्य तवागमनं दृष्ट्वा स्थिता वयमभिवादयामः । अभिवादयाम किं च कुर्महे ।  
+१६ ॥ सदेति । पूर्वे पूर्वावतारेष्वप्येवमेव परिपालितेत्यर्थः ।  
+१८ ॥ परिदाय तापसीनां हस्ते दत्त्वा ।  
+१९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्ड एकोनपञ्चाशः सर्गः ।  
+४९ ॥ अथ लक्ष्मणस्य सुमन्त्रेणाश्वासनम्—दृष्ट्वा त्विति । उदक्कूले स्थित्वा वाल्मीकिकर्तृकसीताप्रवेशदर्शनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -343,6 +413,11 @@ Hearing these manifold words spoken by Lakṣmaṇa (_lakṣmaṇa-bhāṣitā�
 
 “You should not give way to anguish, O Saumitri (_na santāpas tvayā kāryaḥ_), on account of Maithilī; all this was foreseen of old by brahmins (_dṛṣṭam etat purā vipraiḥ_) in the presence of your father, O Lakṣmaṇa (_pitus te ... agrataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दृष्टमिति । पुरा पूर्वस्मिन्काले । तव पितुरग्रत एतत्सीताविप्रवासनादि वक्ष्यमाणं विप्रैर्दृष्टमेव । दृष्टेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -373,6 +448,18 @@ Hearing these manifold words spoken by Lakṣmaṇa (_lakṣmaṇa-bhāṣitā�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Assuredly Rāma shall live mostly in sorrow (_bhaviṣyati dṛḍhaṃ rāmo duḥkha-prāyaḥ_), even while partaking of joy (_api saukhya-bhāk_), and the mighty-armed one shall surely suffer separation from his loved ones (_viprayogaṃ priyair dhruvam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह--भविष्यतीति । दृढं ध्रुवं दुःखप्रायो दुःखबहुलः । अतो विसौख्यभाक्सौख्यवियोगभाक्च भविष्यतीति दृष्टमित्यन्वयः । यदेवमतः--प्राप्स्यते चेत्यादि ।
+
+प्रियैर्वियोगमित्येतदेव विवृणोतित्वां चेति । दुर्वासःसंभाषणनिमित्तके निर्याणकाले लक्ष्मणत्यागः । शत्रुघ्नभरतयोस्तु मधुराराज्यगन्धर्वराज्ययोः करणाय प्रतिष्ठापनमेव त्यागः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दृष्टमिति । हे लक्ष्मण पुरा तव पितुरप्रतः अल्पभाग्यवान्रामः दुःखप्रायो भविष्यतीत्येतद्दृष्टं दृष्ट्वा मह्यमुक्तमित्यर्थः । फलितमाह – प्राप्स्यत इति ॥ १०-१२ ॥
 </details>
 </details>
 
@@ -447,6 +534,16 @@ _________________
 
 “This word which Durvāsas uttered (_durvāsā yad uvāca ha_) when addressed by the king regarding you princes (_rājñā vo vyāhṛtaṃ vākyam_) must never be spoken before you, O Saumitri, nor before Bharata (_tvayi na vaktavyaṃ ... bharate ’pi vā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राज्ञा दशरथेन वो युष्मान्प्रति व्याहृतमेषां कथमग्रे भावीत्येवं प्रश्नवाक्यं श्रुत्वा यद्दुर्वासा उवाच तदिदं त्वयि त्वया सौमित्रे शत्रुघ्ने भरते च न वाच्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इदं रहस्यं त्वयि भरते वा न वक्तव्यं । इदंशब्दार्थमाह-राज्ञेति । राज्ञा दशरथेन । वः तदिदं त्वयि भरतेपि न वक्तव्यमित्यर्थः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -477,6 +574,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “In the presence of that great personage [Daśaratha] (_mahājana-samīpe_), of myself as well (_mama caiva_), O bull among men, and in the presence of Vasiṣṭha (_vasiṣṭhasya ca sannidhau_), those words were uttered by the sage (_ṛṣiṇā vyāhṛtaṃ vākyam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दुर्वासोवाक्यं त्वया कथमवगतं तत्राह--महाजनेति । महान्तो जना यस्य दशरथस्य तस्य मम च संनिधौ । राजसमीपस्थितं मामनुत्थाप्यैव वसिष्ठसंनिधौ च ऋषिणोक्तम् । एवं त्रयाणामग्र एतदुक्तमिति त्रय एतत्परिज्ञा इत्युक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दुर्वाससो वचनं कथं त्वयावगतमित्यत्राह-महाजनेति ॥ महाजनसमीपे दशरथसमीप इत्यर्थः । मम वसिष्ठस्य च सन्निधौ । ऋषिणा दुर्वाससा वाक्यं व्याहृतं । त्रिभिरेवेदं वृत्तं ज्ञातमिति भावः ॥ १४ ॥
 </details>
 </details>
 
@@ -509,6 +616,16 @@ _________________
 
 “Having heard the words of the sage (_ṛṣes tu vacanaṃ śrutvā_), that foremost of men [Daśaratha] said to me: ‘Charioteer, never anywhere must this be spoken by you (_na kvacid evaṃ te vaktavyam_) in the presence of people (_jana-sannidhau_).’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऋषेर्दुर्वाससः पुरुषर्षभो दशरथः । एवं ते श्रुतमतिरहस्यं त्वया न क्वचिद्वक्तव्यमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं ते त्वया श्रुतं रहस्यमित्यर्थः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -539,6 +656,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Ever vigilant (_susamāhitaḥ_), I hold it as my settled conviction (_iti me saumya darśanam_), O gentle one, that the word of that guardian of the world (_tasya ... lokapālasya vākyam_) must never at any time be rendered false (_naiva jātv anṛtaṃ kāryam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्य लोकपालस्य दशरथस्य वाक्यं नानृतं कार्यमिति सुसमाहितः सावधानचित्तो भविष्यामीति मे दर्शनं संकल्पः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समाहितं सम्यग्गुप्तं तस्य वाक्यं मया जातु अनृतं न कार्यमिति मम दर्शनं मतं । तस्मात् त्वयि भरते च न वक्तव्यमिति भावः ॥ १६ ॥
 </details>
 </details>
 
@@ -578,6 +705,16 @@ Though bound to secrecy by Daśaratha, Sumantra agrees to divulge the secret to 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “By no means ought this to be spoken by me before you, O gentle one (_sarvathaiva na vaktavyaṃ mayā saumya tavāgrataḥ_); yet if you have ardent faith to hear it (_yadi te śravaṇe śraddhā_), then listen, O delight of the Raghus (_śrūyatāṃ raghunandana_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदेवमतः--सर्वथेति । तवाग्रे न वक्तव्यम् । रहस्यश्रवणेऽत्युत्कटश्रद्धारहितस्येत्यर्थः । श्रद्धायां तु वक्ष्यामीत्याह--यदि ते इति । लक्ष्मणस्य परमात्मत्वाद्वाजपुत्रत्वाच्च जनसंनिधावेव नरेन्द्रेण प्रतिषेधाच्च दुःखितदुःखनिवारणाय रहस्यप्रकटनेऽपि न दोष इति सुमन्त्राशयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न वक्तव्यमिति । राजरहस्यमिति शेषः । तवातिश्रद्धारहितस्य ॥ १७ ॥
 </details>
 </details>
 
@@ -621,6 +758,18 @@ _________________
 
 **19:** “—that destiny by which this present sorrow fraught with grief has arrived (_yenedam īdṛśaṃ prāptaṃ duḥkhaṃ śoka-samanvitam_); yet never must you speak of it before Bharata (_na tvayā bharate vācyam_), nor even in the presence of Śatrughna (_śatrughnasyāpi sannidhau_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुनस्तदेवाह--यद्यपीति । यद्यपि नरेन्द्रेण रहस्यमप्रकाशयमित्युक्तं तथापि कथनयोग्य काले एकस्य निकटे उदाहरिष्यामि । एवं ज्ञात्वा दुःखं न कार्यमित्याह--दैवं हीति । येन दैवेनेदृशं दुःखं प्राप्तं तद्दैवं दुरतिक्रममिति ज्ञात्वा शोकं त्यजेत्यर्थः । ऽदैवं हि सुमहद्भूतम्ऽ, ऽयेनेदमीदृशं प्राप्यम्ऽ इति च पाठे राज्ञाप्रकाश्यत्वोक्तौ हेतुः-दैवं हीत्यादि । येन दैवेन प्राचीनकर्मणा शोकसम्ममीदृशं दुःखं त्वया प्राप्यं प्रापणीयं तद्दैवं हि यस्मात्सुमहद्भूतं केनापि दुःशकज्ञानम्, अतो राज्ञाऽप्रकाश्यमुक्तम् । यदि तु पूर्वं भवदादीनामग्रे उक्तं स्यात्तदास्यार्थस्यावश्यभावित्वज्ञानात्तवेदृशं दुःखं न स्यादिति कतकादयः । अतो न त्वया भरतादिसंनिधौ वाच्यमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तथाप्यप्रकाश्यस्यापि प्रकाशने हेतुमाह-दैवं हि दुरतिक्रममिति । हि यस्माद्दैवं प्राचीनं कर्म दुरतिक्रमं तस्मादित्यर्थः ॥ १८ ॥
+
+दुरतिक्रमे हेतुः-येनेदमिति ॥ एवं भवदुःखातिशयदर्शनात् श्रद्धालवे तुभ्यं मया वक्तव्यमिति भावः ॥ १९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -662,6 +811,17 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing those weighty words of his, endowed with profound meaning (_gambhīrārtha-padaṃ mahat_), Saumitri then spoke to the charioteer (_sūtaṃ vākyam athābravīt_): “Speak the truth (_tathyaṃ brūhi_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+साध्वीं वने विसृष्टवानित्ययशस्करेऽस्मिन्कर्मणि सीतापरित्यागकर्मण्यनुष्ठिते सति को नु धर्माश्रयो धर्मपरिग्रहः सम्प्राप्तो रामेण । धर्माणां सत्स्त्रीमूलत्वात् । तत्त्यागे सर्वोऽपि धर्मो नाशित एवेत्यर्थः ।  
+गम्भीरार्थपदं प्रागुक्तं सत्यं तथ्यं भाषितं श्रुत्वा सौमित्रिः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गम्भीरार्थपदमिति । पूर्वोक्तं भाषितम् ॥ २० ॥
 </details>
 </details>
 

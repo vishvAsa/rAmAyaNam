@@ -44,6 +44,15 @@ Sharing the grief of Sugrīva, Tārā, and Aṅgada, Rāma consoles the mourners
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then Raghu's son, whose feeling breast 
+Shared the great woe that moved the rest,
+
+Strove with wise charm their grief to ease 
+And gently spoke in words like these:
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] स सुग्रीवं च तारां च साङ्गदां सहलक्ष्मणः ।  
@@ -86,6 +95,20 @@ to Sugreeva, and even to Tara together with Angada. [4-25-1]
 
 Sharing their grief (_samāna-śokaḥ_), that descendant of Kakutstha [Rāma], accompanied by Lakṣmaṇa, consoled Sugrīva as well as Tārā along with Aṅgada, and spoke these words:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ रामः सर्वसान्त्वनपूर्वकं वालिनः संस्कारं कारयति पञ्चविंशे  
+सुग्रीवमित्यदि । साङ्गदमिति सुग्रीवविशेषणम् । समानशोकः  
+ताराङ्गदादिभिस्तुल्यशोकः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामकर्तृकसुग्रीवादिसान्त्वनमुपक्रमन्नाह-- स इति । समानशोकः  
+सुग्रीवमित्रत्वात् तादृशशोकविशिष्टः सहलक्ष्मणः लक्ष्मणसहितः स रामः  
+साङ्गदमङ्गदसहितं सुग्रीवं तारां च सान्त्वयन् इदमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -95,6 +118,15 @@ Sharing their grief (_samāna-śokaḥ_), that descendant of Kakutstha [Rāma], 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'You ne'er can raise the dead to bliss 
+By agony of grief like this
+
+Cease your lament, nor leave undone 
+The funeral task you may not shun.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -138,6 +170,30 @@ work which is subsequent in this matter. [4-25-2]
 
 “A deceased person is not united with spiritual welfare (_śreyasā_) through the torment of grief; therefore, you ought to accomplish whatever rite must be performed next on this occasion.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शोकयुक्तः परितापस्तेन । शोकश्चित्तधर्मः । तावन्मात्रेणैव न मृतस्य श्रेयः । समाधातुममुष्ठातुम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नेति । शोकपरितापेन शोककृतपरितापेन । युष्मदीये नेति शेषः । मृतो वाली श्रेयसा न युज्यते । अत्र वालिनि विषये अनन्तरं मरणानन्तरम् । यत् श्रेयस्करं कार्यम् और्ध्वदैहिकरूपम्, तत्समाधातुं कर्तुम् अर्हथ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नेति । शोकपरितापेन शोककृतपरितापेन, युष्मदीयेनेति शेषः । मृतो वाली  
+श्रेयसा न युज्यते । अत्र वालिनि विषये अनन्तरं मरणानन्तरम् । यत्  
+श्रेयस्करं कार्यम् और्ध्वदैहिकरूपम्, तत्समाधातुं कर्तुम् अर्हथ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह नेति । मृतो जनः शोकपरितापेन करणेन श्रेयसा कल्याणेन न  
+युज्यते अतः अत्र अस्मिन् समये अनन्तरं मरणात्पश्चात् यत्कार्यं तत्  
+समाधातुं सम्यक्कर्तुमर्हथ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -147,6 +203,12 @@ work which is subsequent in this matter. [4-25-2]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As nature orders o'er the dead 
+Your tributary tears are shed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -206,6 +268,29 @@ departed soul...' Maheshvara Tiirtha
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Having shed your tears in accordance with the way of the world (_loka-vṛttam_), you must now carry out what is prescribed; for no rite can be properly performed once its appointed time has passed (_kālād uttaram_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लोकेति । लोकवृत्तं लोकाचारसिद्धम् । अत एव सर्वैरनुष्ठेयं बाष्पमोक्षणम् ।  
+वः युष्माभिः कृतम् । बाष्पमोक्षणादतिरिक्तं किमपि न युष्माभिः कर्तुं  
+शक्यमित्याह कालादिति । कालादुत्तरं कालं विनेत्यर्थः । किञ्चित्कर्म  
+उपासितुं कर्तुं न शक्यम्, देवाज्ञामुल्लङ्घ्य स्वातन्त्र्येण किञ्चिदपि  
+कर्म कर्तुं न शक्यमित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+। ॥ ४।२५।१,२ ॥
+
+लोकवृत्तमिति । बाष्पमोक्षणं कृतम् अलम्, लोकवृत्तं पारलौकिकं कर्मानुष्ठेयम्, कालाद्विहितात् कालादुत्तरम् उत्तरस्मिन् काले किञ्चित्कर्म किमपि कर्म उपासितुम् अनुष्ठातुं न शक्यम्, कालस्यानुपादेयत्वादिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लोकेति । लोकवृत्तं लोकाचारः अत एव अनुष्ठेयं कर्तव्यं बाष्पमोक्षणं वो  
+युष्माभिः कृतं कालादुत्तरं कालप्रापितमरणानन्तरकाले किंचित् कर्म  
+मरणनिवृत्तिसंपादकक्रिया उपासितुं कर्तुं न शक्यम्
 </details>
 </details>
 
@@ -282,6 +367,41 @@ intellect... thus all these are [thought to be the cause, but in vain...] Thus t
 
 “Destiny (_niyatiḥ_) is the supreme cause in the world, destiny is the instrument of action (_karma-sādhanam_), and destiny is the cause of the motivations (_niyogeṣu_) of all beings here.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+लोकेति । लोकवृत्तं लोकाचारसिद्धम् । अत एव सर्वैरनुष्ठेयं बाष्पमोक्षणम् । वः युष्माभिः कृतम् । बाष्पमोक्षणादतिरिक्तं किमपि न युष्माभिः कर्तु शक्यमित्याह-कालादिति । कालादुत्तरम् कालं विनेत्यर्थः । किंचित्कर्मं । उपासितुं कर्तुम् । न शक्यं देवाज्ञामुल्लङ्घ्य स्वातन्त्र्येण किंचिदपि आश्वासितेति । ध्वनता मुखेनोपलक्षिता ।  
+लोकवृत्तमिति । बाष्पमोक्षणं कृतम् अलम्, लोकवृत्तं पारलौकिकं कर्मानुष्ठेयम्, कालादिहितात् कालादुत्तरम् उत्तरस्मिन् काले । किंचित्कर्म किमपि कर्म उपासितुम् अनुष्ठातुम् । न शक्यम्, कालव्यासुलादेत्यादिति भावः ।
+
+प्रभावयुक्तेन अङ्गदयौवराज्यप्रदानसमर्थेन । परंतपेन तद्विरोधिनिरसनसमर्थेन । आश्वासिता अत एव ध्वनता शब्दायमानेन मुखेनोपलक्षिता । सुवेषरूपेत्यनेन समाश्वासनकृतान्तरहर्षवत्त्वं सूचितम् । स्वलंकारयुक्तशरीरेत्यर्थः ।  
+४४ ॥ इति श्रीगो॰श्रीरामायण॰मुक्ताहारा॰किष्किन्धाकाण्डव्याख्याने चतुर्विंशः सर्गः २४ अथ रामः सर्वसान्त्वनपूर्वकं वालिनः संस्कारं कारयति पञ्चविंशे-सुग्रीव मित्यादि । साङ्गदमिति सुग्रीवविशेषणम् । समानशोकः ताराङ्गदादिभि स्तुल्यशोकः ।  
+४४ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां चतुर्विंशः सर्गः ।  
+रामानु०—कालाद्विहितात् कालात् । उत्तरम् उत्तरस्मिन् काले "कालाध्वनोरत्यन्तसंयोगे" इति द्वितीया ।  
+तदेतदुपपादयति--नियति रिति । नियम्यतेऽनेनेति नियतिः ईश्वरः । लोके विषये कारणम् । सर्व लोककर्तेत्यर्थः । क्रियत इति कर्म कार्यम्, तस्य साधनं सहकारीत्यर्थः । सर्वभूतानाम् नियोगेषु प्रेरणेषु । नियतिः कारणम्, सर्वं प्रवर्तकोऽपीश्वर इत्यर्थः । ऽतेन विना तृणाग्रमपि न चलतिऽ इति न्यायात् ईश्वरपरतन्त्रतया लोकः कर्म करोति न तु स्वातन्त्र्येणेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदेतुदुपपादयति नियतिरिति । नियम्यते ऽनेनेति नियतिः ईश्वरः लोके विषये  
+कारणं सर्वलोककर्तेत्यर्थः । क्रियत इति कर्म कार्यम्, तस्य साधनं  
+सहकारीत्यर्थः । सर्वभूतानां नियोगेषु प्रेरणेषु नियतिः कारणम्,  
+सर्वप्रवर्तको ऽपीश्वर इत्यर्थः । "तेन विना तृणाग्रमपि न चलति" इति  
+न्यायात् ईश्वरपरतन्त्रतया लोकः कर्म करोति न तु स्वातन्त्र्येणेत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कालस्य प्राधान्यमेवोपपादयति नियतिरित्यादिना । नियम्यते अनयेति व्युत्पत्त्या नियतिः कालः । नियोगेषु नियमनेषु
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कालस्य प्राबल्यमाह नियतिरित्यादिभिः । नियम्यते तत्तत्कर्मणि प्रवर्त्यते  
+अनयेति, किंच नितरां यतिः ऐहिकभोगान्निवृत्तिः यया सा नियतिः काल एव  
+कर्मसाधनं सकलकर्मप्रवर्तकं नियतिरेव सर्वभूतानां नियोगेषु  
+तत्तज्जातिविषयकाग्रहेषु कारणं हेतुः अतः इह प्राकृते लोके नियतिरेव कारणं  
+निखिलहेतुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -291,6 +411,20 @@ intellect... thus all these are [thought to be the cause, but in vain...] Thus t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But Fate, directing each event, 
+Is still the lord preeminent.
+
+Yes, all obey the changeless laws 
+Of Fate the universal cause,
+
+By Fate, the lives of all proceed, 
+That governs every word and deed,
+
+None acts, none sees his hest obeyed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -343,6 +477,50 @@ but naming Time, Fate etc., instead of using first person and declaring about hi
 
 “No one is an independent agent (_kartā_) of anything, nor is anyone an autonomous master in directing action; the world abides in its own nature (_svabhāve_), and time (_kālaḥ_) is its ultimate support (_parāyaṇam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वया वीर्यबलाहृता । सा सीता मम शापेन न चिरात्त्वयि वत्स्यति ॥ ऽ इति ॥ ऽ३९ ॥ अपनीयमानाम् । प्रिय सकाशादन्यत इति शेषः । अहन्तुं नार्हसि । अपि तु हन्तुमेवेत्यर्थः । तत्र हेतुः-अहं हीति ।  
+४० ॥ वराहोत्तमहेममालिना श्रेष्ठयोग्योत्तमस्वर्णमालावता ।  
+४१ ॥ विमतिं मरणविषयां विरुद्धमतिम् । सर्वो लोको विधात्रा विहितोऽहरादौ सृष्टस्तं लोकं सुखदुःखाभ्यामवर्ज्याभ्यां योगोऽस्य तं तेनैव विधात्रा कृतम् । लोक्यतेऽनेनेति लोको वेदोऽब्रवीत् । ऽन ह वै सशरीरस्य सतः प्रियाप्रिययोरपहतिरस्तिऽ इति श्रुतेः ।  
+४२ ॥ त्रयोऽपि लोका लोकत्रयवासिनोऽपि जना विधातृविहितं विधानं नातिक्रमन्ते । हि यतस्तस्य वशगा ब्रह्मादिस्थावरान्ताः । वाली परां प्रीतिं त्वत्संबन्धां प्राप्स्यति मत्संकल्पात् । किं च भवत्यपि वालिसंबन्धजां प्रीतिं सुग्रीवसंबन्धात्प्राप्स्यसि । ते पुत्रो यौवराज्यं प्राप्स्यति च । चेनाहमपि शापं प्राप्स्याम्येवेति ।  
+४३ ॥ धात्रेद्रं विधानं तथैव विहितम्, यथा मयोक्तं कृतं च । अनेन सर्वज्ञत्वशक्तिराविष्कृता । एवमीश्वरकृतं सर्वं ज्ञात्वा शूरपत्न्यो न शोचन्ति । ध्वनता मुखेनोपलक्षिता विरराम त्यक्तपरिदेवनाभूत् ।  
+४४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे चतुर्विंशः सर्गः ।  
+समानशोकः । सुग्रीवादिभिरिति शेषः ।  
+२ ॥ लोकवृत्तं लोकाचारोऽप्यनुष्ठेय एव । तच्च बाष्पमोक्षणरूपं कृतम् । युष्माभिरिति शेषः । यद्वा कृतं पर्याप्तम् । बाष्पमोक्षणमिति द्वितीया तृतीयर्थि । यतः कालात्तत्तत्कर्मणि विहितात्कालादुत्तरं परम्, तस्मिन्नतिक्रान्त इति यावत् । किंचिदपि परं कर्म विहितं कर्मोपासितुं कर्तुमशक्यम् । कालस्योपादेयकारणत्वात् । अकाले कृतस्याकृतप्रायत्वादिति भावः ।  
+३ ॥ कालस्य मुख्यत्वं  
+कालातिरिक्तं न साक्षात्प्रवर्तकमित्याह—न कर्तेत्यादि । कस्यचित्कृष्यादेः कश्चित्कर्ता न नियतिनिरपेक्षः कर्ता न । तथा नियोगे नियोगानुष्ठानेऽपि नियतिनिरपेक्षः कश्चिदीश्वरो न नियतिनैरपेक्ष्येण समर्थो न । यतो लोको लोकव्यवहारः स्वभावे ईश्वरसहिते प्राक्तनस्वकर्मणि वर्तते तदधीनो वर्तते । तस्य च स्वभावस्य कालः परायणम् । सहकारीत्यर्थः । तदुक्तं सूतसंहितायां शिववाक्येन—ऽस्वभावादेव संभूतं समस्तमिति केचन । तन्न सिध्यति विप्रेन्द्रा देशकालाद्यपेक्षणात् ॥ मत्ततः कर्मानुरूपेण जगज्जन्मादि जायते । एष स्वभावो विप्रेन्द्रा इति वेदार्थनिर्णयः ॥ न मया केवलेनापि न च केवलकर्मणा । प्राणिनां कर्मपाकेन मया च मुनिसत्तमाः ॥ जगतः संभवो नाशः स्थितिश्च भवति द्विजाः ॥ ऽ इति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एव मन्वयमुखेन ईश्वराधीनत्वमुक्त्वा व्यतिरेकमुखेन दर्शयाति--न कर्तेति । कश्चित्पुरुषः कस्यचित् कर्मणः । न कर्ता न स्वातन्त्र्येण कर्ता । नियोगे कस्यचित्प्रेरणे च नेश्वरः । किंतु स्वभावे वर्तते स्वभावाधीनो वर्तते लोकः । तत्र हेतुमाह तस्येति । कालः तस्य परायणं गतिः । अत्र स्वभावनियतिकालादिशब्दैरीश्वर एवाभिधीयते । अन्यथाऽनेकराजत्वापत्तेः । श्वेताश्वतरश्रुतिश्च "स्वभावमेके कवयो वदन्ति" इत्यादिकैवमाह ।  
+न कर्तेति । कस्यचिदपि कश्चिन्न कर्ता । नियोगे च नियमने च कश्चिदपि ईश्वरः स्वतन्त्रो न भवति, किन्तु लोकः स्वभावे काले वर्तते परतन्त्रतया वर्तते, अतस्तस्य कालः परायणम् इष्टप्रापकत्वेनानिष्टवारकत्वेन च परमप्राप्यमित्यर्थः ॥ टी०—किमनया कालादष्टकल्पनया ? प्राणिन एवान्योन्यकर्तारः कारयितारश्च भवन्तीयत आह--न कर्तेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमन्वयमुखेन ईश्वराधीनत्वमुक्त्वा व्यतिरेकमुखेन दर्शयति न कर्तेति ।  
+कश्चित्पुरुषः कस्यचित्कर्मणः न कर्ता न स्वातन्त्र्येण कर्ता नियोगे कस्य  
+चित्प्रेरणे च नेश्वरः किन्तु स्वभावे वर्तते स्वभावाधीनो वर्तते लोकः ।  
+तत्र हेतुमाह तस्येति । कालः तस्य परायणं गतिः । अत्र  
+स्वभावनियतिकालादिशब्दैरीश्वर एवाभिधीयते । अन्यथा ऽनेकराजत्वापत्तेः ।  
+श्वेताश्वतरश्रुतिश्च "स्वभावमेके कवयो वदन्ति" इत्यादिकैवमाह
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+न कर्तेति । कस्याचिदपि कश्चिन्न कर्ता । नियोगे च नियमने च कश्चिदपि ईश्वरः स्वतन्त्रो न भवति, किन्तु लोकः स्वाभावे काले वर्तते परतन्त्रतया वर्तते, अतस्तस्य कालः परायणम् इष्टप्रापकत्वेनानिष्टवारकत्वेन च परमप्राप्यमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु निखिलप्रवृत्तिकारणत्वेन स्वभावस्य प्रसिद्धिरित्यत आह-- नेति । यो  
+लोको जनः स्वभावे वर्तते स्वभावधीनतया तिष्ठति तस्य लोकस्य परायणं  
+परमप्रवर्तकः कालः अत एव कस्यचित्कर्मणः कश्चित्स्वभावादिः कर्ता  
+कालमनपेक्ष्य कारको न अत एव नियोगे जात्यादिविषयकाग्रहे ऽपि ईश्वरः समर्थो  
+न
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -352,6 +530,20 @@ but naming Time, Fate etc., instead of using first person and declaring about hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But each and all by Fate are swayed.
+
+The world its ordered course maintains, 
+And o'er that course Fate ever reigns.
+
+Fate ne'er exceeds the rule of Fate: 
+Is ne'er too swift, is ne'er too late,
+
+And making nature its ally 
+Forgets no life, nor passes by.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -393,6 +585,42 @@ by Time nothing can overstep its own Fate. [4-25-6]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Time does not transgress its own appointed measure (_kālam_), nor does time ever decay (_parihīyate_); and having attained its inherent nature (_svabhāvam_), nothing whatsoever can transcend it.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कालात्मा भगवानैव सर्वकर्मप्रवर्तक इत्याह—न काल इति । कालो भगवान्नीश्वरः कालं स्वकृतां कालव्यवस्थां जन्ममरणादिरूपां नात्येति नातिक्रामति, स भगवान्कालो न परिहीयते । अनुक्षणं जगद्धानिकरस्य हानिकारणाभावात् । स्वभावमुक्तलक्षणं समासाद्य किंचिदत्युत्कृष्टमपि जीवजातं नातिवर्तते । उत्पत्तियोग्यमुत्पद्यते नश्वरं नश्यत्येवेत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+न काल इति । कालः ईश्वरः । कालम् आत्मानम् । नात्येति नातिक्रामति । सः स्वाधीन एव न तु लोकवत् कालस्य प्राधान्यमेवोपपादयति--नियतिरित्यादिना । नियम्यते अनयेति व्युत्पत्त्या नियतिः कालः । नियोगेषु नियमनेषु ।  
+न काल इति । कालः महाकालः कालं प्राणिनां सुखदुःखप्रापकत्वेन दिवसपक्षमासर्त्वादिरूपमौपाधिकं कालम् । नात्येति नाति क्रामति । यस्मिन् काले जन्तुना सुखं दुःखं वा भोक्तव्यं तमतिक्रम्य कालान्तरेण
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न काल इति । कालः ईश्वरः । कालम् आत्मानम् । नात्येति नातिक्रामति । सः  
+स्वाधीन एव न तु लोकवत् कस्यचित्परतन्त्रः । "न चास्य कश्चिज्जनिता न  
+चाधिपः" इति श्रुतेः । न कालः परिहीयते न नश्यति । इदमुपलक्षणं  
+षङ्भावविकाररहित इत्यर्थः । "अपक्षयविनाशाभ्यां" परिणामर्द्धिजन्मभिः ।  
+वर्जितः शक्यते वक्तुं यः सदास्तीति केवलम् ।" इति ह्युक्तम् । स्वस्मिन्  
+भवतीति स्वभाव ईश्वरः । वाशब्दो ऽवधारणे । स्वभावमासाद्यैव वर्तते न तु  
+कश्चित्तमतिवर्तते । निरङ्कुशः स्वतन्त्रः । स्वकृतां व्यवस्थां स्वयमपि  
+नातिवर्तते । तत्परतन्त्रो ऽनीशः किमुतेति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+न काल इति । कालः महाकालः कालं प्राणिनां सुखदुःखप्रापकत्वेन दिवसपक्षमासर्त्वादिरूपमौपाधिकं कालं नात्येति नातिक्रामति । यस्मिन् काले जन्तुना सुखं दुःखं वा भोक्तव्यं तमतिक्रम्य कालान्तरेण भोजयितुं न समर्थ इत्यर्थः । न कालः परिहीयते न न्यूनतां प्राप्नोति । स्वभावं कालं समासाद्य कश्चिन्नातिवर्तते । वाशब्दो ऽवधारणे । निरङ्कुशस्वतन्त्रकालः स्वकृतां व्यवस्थां स्वयमपि नातिक्रामति । तत्परतन्त्रो ऽन्यः किमुतेति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु कालस्यापि कदाचिन्नाशे कः प्रवर्तक इत्यत आह नेति । कालः कालं  
+स्वात्मानं नात्येति उल्लङ्घते असंभवात् न विघातयतीत्यर्थः, अतः कालः न  
+परिहीयते केनचित् निवर्त्यते अतः स्वभावं समासाद्य प्राप्य किंचिदपि वस्तु  
+न अतिवर्तते कालमुल्लङ्घते
 </details>
 </details>
 
@@ -457,6 +685,47 @@ relatives, hence all are equal in its viewpoint. [4-25-7]
 
 “Time has no kinship (_bandhutvam_), no motivating inducement (_hetuḥ_), and no regard for valor (_parākramaḥ_); neither the bond of friends and kinsmen (_mitra-jñāti-sambandhaḥ_) nor one&#x27;s own power holds sway over that ultimate cause.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स च भगवान् पक्षपातस्वभाव इत्याह—न कालस्येति । न कालस्य बन्धुत्वमस्ति । प्राप्तकालं वस्तु सर्वथा संहरत्येव । न तु पक्षपातेन किमपि त्यजतीत्यर्थः । न हेतुः । स्वसृज्ये स्वनाशये वा स्वकृतव्यवस्थातिरिक्तकारणनिरपेक्ष इत्यर्थः । यद्वा प्राप्तकालसंहारनिवर्तनेन कश्चिदपि हेतुर्मन्त्रतन्त्रौषधादिः प्रभवतीत्यर्थः । तस्यैव प्रपञ्चः—न पराक्रमः । महापराक्रमवतामपि काले प्राप्ते संहारो भवत्येव । न मित्रज्ञातिसंबन्धो न बहुमित्रता न बहुज्ञातिता प्राप्तकालसंहारनिवर्तने हेतुः । सोऽपि भगवानात्मनः प्रत्यग्वर्गस्य जीवजातस्य न वशस्तदिच्छाधीनो न, किंतु परमस्वतन्त्र एव । तेन च भगवता कालेन क्रियमाणो नियत्यधीनः स्वस्वकर्मपरिणाम एव सर्वसुखदुःखादिलाभ इत्येव साधु पश्यता सुमतिनां विवेकवता द्रष्टव्यो ज्ञातव्यः । नतु विषादहर्षो कर्तव्यौ नापि स्वसामर्थ्यनिन्देति भावः । एवं धर्मादयोऽपि, चादधर्मादयोऽपि, कालक्रमेणैव समाहिताः संपादिता भवन्ति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कर्म कर्तुं न शक्यमित्यर्थः ।  
+पुनरपीश्वरस्य स्वातन्त्र्यमुपपादयति-न कालस्येति । कालस्येश्वरस्य । बन्धुत्वं नास्ति, पक्षपातो नास्तीत्यर्थः । हेतुश्च नास्ति, वशीकरणोपायश्च नास्ति । तत्प्रसादं विना स्वयत्नेन वशीकर्तुं न शक्यते इत्यर्थः । न पराक्रमः तज्जयहेतुपराक्रमोऽपि नास्ति । पुरुषपराक्रमस्य स न बिभेति इति भावः । न मित्रज्ञातिसंबन्धः न सुहृत्सगोत्रसंबन्धः । अपराधिषु दण्डधरत्वमुक्तम् । "एष सेतुर्विधरण एषां लोकानामसंभेदाय" इति श्रुतेः । अतः कारणमीश्वरः । आत्मनो जीवस्य । न वशः न परतन्त्रः । तत्तत्कर्मानुगुणमेव ईश्वरः सर्वं वर्तयतीत्यर्थः ।  
+कालः केनापि हेतुना वशीकर्तुं न शक्य इत्याह-न कालस्येति । कालस्य पुरुषेण सह वशीकरणहेतुभूतं बन्धुत्वं नास्ति । तथा वशीकरणहेतुमित्रज्ञातिसम्बन्धोऽपि नास्ति । न हेतुः वशीकरणोपायभूतः पुरुषकृतोपकारादिर्नास्ति । न पराक्रमः वशीकरणोपायः पुरुषकृतः पराक्रमोऽपि नास्ति । अतः कारणं सर्वकारणभूतः कालः । आत्मनः पुरुषस्य वशो न भवति पुरुषाधीनो न भवति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुनरपीश्वरस्य स्वातन्त्र्यमुपपादयति न कालस्येति । कालस्येश्वरस्य ।  
+बन्धुत्वं नास्ति, पक्षपातो नास्तीर्यर्थः । हेतुश्च नास्ति, वशीकरणोपायश्च  
+नास्ति । तत्प्रसादं विना स्वयत्नेन वशीकर्त्तुं न श्कयते इत्यर्थः । न  
+पराक्रमः तज्जयहेतुपराक्रमो ऽपि नास्ति । पुरुषपराक्रमस्य स न बिभेति इति  
+भावः । न मित्रज्ञातिसम्बन्धः न सुहृत्सगोत्रसम्बन्धः । अपराधिषु  
+दण्डधरत्वमुक्तम् । "एष सेतुर्विधरण एषां लोकानामसम्भेदाय" इति श्रुतेः ।  
+अतः कारणमीश्वरः आत्मनो जीवस्य न वशः न परतन्त्रः । तत्तत्कर्मानुगुणमेव  
+ईश्वरः सर्वं वर्तयतीत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कालः केनापि हेतुना वशीकर्तुं न शक्य इत्याह न कालस्येति । कालस्य पुरुषेण सह वशीकरणहेतुभूतं बन्धुत्वं नास्ति । तथा वशीकरणहेतुर्मित्रज्ञातिसम्बन्धो ऽपि नास्ति । न हेतुः वशीकरणोपायभूतः पुरुषकृतोपकारादिर्नास्ति । न पराक्रमः वशीकरणोपायः पुरुषकृत पराक्रमो ऽपि नास्ति । अतः कारणं सर्वकारणभूतः कालः । आत्मनः पुरुषस्य वशो न भवति पुरुषाधीनो न भवति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु तर्हि काल एव सर्वैः सेव्यः परमात्मा किमर्थं सेव्यते इत्यत आह नेति ।  
+आत्मनः स्वप्रकाशब्रह्मद्वारा सर्वत्र परिपूर्णस्य परमात्मनो वशो यः  
+कालस्तस्य कालस्य बन्धुत्वं सेवयापि स्नेहो नास्ति अत एव हेतुः तद्वशे  
+कारणं न अत एव पराक्रमस्तद्वशकारकबलं नास्ति अत एव मित्रज्ञातिसंबन्धः  
+मित्रत्वज्ञात्यादिसंसर्गः कालस्य नास्ति अत एव कारणं कस्य सुखस्य अरणं  
+प्राप्तिर्नास्ति । एतेन कालस्य जडत्वं सूचितं तेन परमात्मानमनपेक्ष्य  
+कालमात्राश्रयणे कल्याणं न भवतीति ध्वनितं तेन परमात्मैव सेव्य इति  
+व्यञ्जितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -466,6 +735,12 @@ relatives, hence all are equal in its viewpoint. [4-25-7]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No kith and kin, no power and force 
+Can check or stay its settled course,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -518,6 +793,38 @@ to attain the humanly-means, *puruSa artha* -s. And this is the way to live diff
 
 “Yet the ripening of Time (_kāla-parīṇāmaḥ_) must be perceived by one who sees rightly (_sādhu paśyatā_); for virtue, wealth, and pleasure (_dharmaś cārthaś ca kāmaś ca_) are all governed by the sequence of Time.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तर्ह्यनीशेन जन्तुना किं कर्तव्यं तत्राह-किं त्विति । साधु सम्यक् । पश्यता शास्त्रनिष्कर्षमवगच्छतेत्यर्थः ।  
+किं तर्हीत्यत आह-किंत्विति । साधु पश्यता श्रेयः पश्यता । स्वात्महितं पश्यता, विवेकिने त्यर्थः । सर्वोऽपि लोकव्यवहारः कालपरिणामो द्रष्टव्यः । स्वापेक्षितहेतुभूतः काल-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तर्ह्यनीशेन जन्तुना किं कर्तव्यं तत्राह किं त्विति । साधु सम्यक् पश्यता  
+शास्त्रनिष्कर्षमवगच्छतेत्यर्थः । कालस्य ईश्वरस्य । परीणामः  
+चेतनकर्मानुगुणप्रवृत्तिविशेषो द्रष्टव्यः, ईश्वरकृतव्यापारेषु न शोकः  
+कर्तव्यः, यद्धितं तत्करिष्यतीति, स्थातव्यमिति भावः । धर्मार्थकामास्तु  
+कालक्रमेण ईश्वरमर्यादया समाहिताः समर्पिता भवन्ति । धर्माधिषु यत्  
+प्राप्तव्यं तत्
+
+प्रापयतीश्वर एवेति भावः । अत्र नियतिकालस्वभावपदैः  
+व्यामिश्रतयोक्तिस्तदानीं रहस्यं(स्य) वक्तुमनर्हत्वादिति बोध्यम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+किं तर्हीत्यत आह किन्त्विति । साधु पश्यता श्रेयः पश्यता । स्वात्महितं पश्यता, विवेकिनेत्यर्थः । सर्वो ऽपि लोकव्यवहारः कालपरीणामो द्रष्टव्यः । स्वापेक्षितहेतुभूतः कालपरिणामः प्रेक्षणीयः । प्रेक्षणीयत्वे हेतुमाह धर्मश्चेति । धर्मश्चार्थश्च कामश्च कालक्रमसमाहिताः पूर्वाह्णमध्याह्नापराह्णकालक्रमायत्ताः, यस्मिन्काले यत्कर्म कर्तव्यं स कालो ऽनुल्लङ्घनीय इति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तर्हि किं कालः उपेक्षणीय इत्यत आह किं त्विति । धर्मादयः कालक्रमसमाहिताः  
+कालक्रमेणैव भवन्ति अतः साधु पश्यता सम्यग्जनता जनेन धर्मादिः कालपरीणामः  
+परमात्माधीनकालकृतः द्रष्टव्यः ज्ञातव्यः । कालस्य परमात्मवशत्वे "यः  
+कालकालो गुणी सर्वविद्यः" इत्यादिश्रुतिरनुग्राहिका
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -527,6 +834,15 @@ to attain the humanly-means, *puruSa artha* -s. And this is the way to live diff
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No friend or client, grace or charm, 
+That victor of the world disarm.
+
+So all who see with prudent eyes 
+The hand of Fate must recognize,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -572,6 +888,43 @@ and forgivingness required of a king. [4-25-9]
 
 “Departing from this world, Vālin, lord of the monkeys, has attained his own subtle nature (_svāṃ prakṛtim_) and reaped the pure fruit of his deeds (_kriyā-phalam_) through the union of conciliation, liberality, and royal policy (_sāma-dānārtha-saṃyogaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रकृतमाह—इत इति । सामदानाभ्यामर्जितैरर्थसंयोगैरैश्वर्यैः पवित्रं शुभं क्रियाफलं भोगमिह लोके प्राप्तवान्वाली इतो लोकाद्देहाच्च गतोऽपगतः स्वां प्रकृतिं गतः प्राप्तः । कार्याणां कारणे लयात् । एवं चन्द्रलोकं गतो वालीति सूचितम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कस्यचित्परतन्त्रः । "न चास्य काश्चिज्जनिता न चाधिपः" इति श्रुतेः । न कालः परिहीयते न नश्यति । इदमुपलक्षणम् । षड्भावविकाररहित इत्यर्थः । "अपक्षयविनाशाभ्यां परिणामर्द्धिजन्मभिः । वर्जितः शक्यते वक्तुं यः सदास्तीति केवलम् । " इति हुक्तम् । स्वस्मिन् भवतीति स्वभाव ईश्वरः । वाशब्दोऽवधारणे । स्वभावमासाद्यैव वर्तते न तु कश्चित्तमतिवर्तते । निरङ्कुशः स्वतन्त्रः । स्वकृतां व्यवस्थां स्वयमपि नातिवर्तते । तत्परतन्त्रोऽनीशः किमु तेति भावः ।  
+भोजयितुं न समर्थ इत्यर्थः । न कालः परिहीयते न न्यूनतां प्राप्नोति । स्वभावं कालं समासाद्य कश्चित्नातिवर्तते । वाशब्दोऽवधारणे । निरङ्कुशस्वतन्त्रकालः स्वकृतां व्यवस्थां स्वयमपि नातिक्रामति । तत्परतन्त्रोऽन्यः किमुतेति भावः ।  
+एवमर्थ स्थितिमुक्त्वा तां प्रकृते सङ्गमयति-इत इति । स्वां प्रकृतिं गतः मद्बाण वेधकृतप्रायश्चित्ततया स्वकीयं शुद्धभावं प्राप्तः सन् । प्लवगेश्वरोवाली । इतः अस्माल्लोकात् । धर्मार्थकामसंयोगैः विहितकालानुष्ठितधर्मार्थकामसंबन्धैः । पवित्रं क्रियाफलं स्वर्गं प्राप्तः । सामदानार्थसंयोगैरितिपाठे नीतिशास्त्रानुष्ठानै रित्यर्थः ।  
+इत इति । स्वां प्रकृतिं गतः मद्बाणकृतवधेन कृतप्रायश्चित्ततया स्वकीयं शुद्धभावं प्राप्तः सः प्लवगेश्वरो वाली । इतः अस्माल्लो कात् । धर्मार्थकामसंयोगैः विहितकालानुष्ठितधर्मार्थकामसम्बन्धैः । पवित्रं क्रियाफलं स्वर्गं प्राप्त इति योजना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमर्थस्थितिमुक्त्वा तां प्रकृते सङ्गमयति इत इति । स्वां प्रकृतिं गतः  
+मद्बाणवेधकृतप्रायश्चित्ततया स्वकीयं शुद्धभावं प्राप्तः सन् प्लवगेश्वरो  
+वाली इतः अस्माल्लोकात् धर्मार्थकामसंयोगौः  
+विहितकालानुष्ठितधर्मार्थकामसम्बन्धैः पवित्रं क्रियाफलं स्वर्गं प्राप्तः  
+। "सामदानार्थसंयोगैः" इति पाठे नीतिशास्त्रानुष्ठानैरित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इत इति । स्वां प्रकृतिं गतः मद्बाणकृतवधेन कृतप्रायश्चित्ततया स्वकीयं शुद्धभावं प्राप्तः सः प्लवगेश्वरो वाली । इतः अस्माल्लोकात् । धर्मार्थकामसंयोगैः विहितकालानुष्ठितधर्मार्थकामसम्बन्धैः । पवित्रं क्रियाफलं स्वर्गं प्राप्त इति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रासङ्गिकमुक्त्वा प्रकृतमाह इत इति । स्वां प्रकृतिं चाञ्चल्यं तद्वशात्  
+अधर्ममित्यर्थः, गतः प्राप्तः अतः क्रियाफलमधर्महेतुकमरणं प्राप्तो ऽपि  
+प्लवगेश्वरो वाली इतो ऽस्मिन् समये सामदानार्थसंयोगैः साम्ना दानेन च  
+अर्थस्तेन प्रार्थितः यः संयोगो मद्बाणसंबन्धस्तेन च पवित्रं लोकं प्राप्तः  
+इति शेषः, सामदानप्रभावेण मद्बाणप्रहारप्रार्थना तेन च सल्लोकप्राप्तिरिति  
+तात्पर्यम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -581,6 +934,27 @@ and forgivingness required of a king. [4-25-9]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For virtue rules, or love, or gain, 
+As Fate's unchanged decrees ordain.
+
+Báli has died and won the meed 
+That waits in heaven on noble deed,
+
+Throned in the seats the brave may reach 
+By liberal hand and gentle speech,
+
+True to a warrior's duty, bold 
+In fight, the hero lofty-souled
+
+Deigned not to guard his life: he died, 
+And now in heaven is glorified.
+
+Then cease these tears and wild despair: 
+Turn to the task that claims your care,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -631,6 +1005,37 @@ Vishnu's Milky-Oceanic abode, by no less than Rama himself.
 
 “And through adherence to his own warrior duty (_svadharmasya saṃyogāt_), heaven (_svargaḥ_) has been won and firmly claimed by that great-souled hero who did not spare his own life (_prāṇān aparirakṣatā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वधर्मस्य संयोगात्तेन महात्मना वालिना पूर्वं स्वर्गो जितोऽर्जितः । युद्धे प्राणानपरिरक्षतेदानीं परिगृहीतश्च प्राप्तश्च ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+केन स्वां प्रकृतिं प्राप्त इत्यपेक्षायामुक्तं विशदयति-स्वधर्मस्य चेति । स्वधर्मस्य संयोगात्स्वविहितधर्मानुष्ठानात् । रणे प्राणानपरिरक्षतेत्यनेन शौर्यकृतधर्मोऽप्युक्तः । उभाभ्यां जितः पूर्वं स्ववशीकृतः स्वर्गः इदानीं परि गृहीतश्च ।  
+स्वधर्मस्य चेति । स्वधर्मसंयोगात् स्वविहितकर्मा नुष्ठानात् स्वर्गो जितः पूर्वं स्ववशीकृतः, इदानीं युद्धे प्राणानपरिरक्षता परिगृहीत श्चेति सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+केन स्वां प्रकृतिं प्राप्त इत्यपेक्षायामुक्तं विशदयति स्वधर्मस्य चेति ।  
+स्वधर्मस्य संयोगात्स्वविहितधर्मानुष्ठानात् । रणे प्राणानपरिरक्षतेत्यनेन  
+शौर्यकृतधर्मो ऽप्युक्तः । उभाभ्यां जितः पूर्वं स्ववशीकृतः स्वर्गः इदानीं  
+परिगृहीतश्च
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्वधर्मस्य चेति । स्वधर्मसंयोगात् स्वविहितकर्मानुष्ठानात् स्वर्गो जितः पूर्वं स्ववशी कृतः, इदानीं युद्धे प्राणानपरिरक्षता परिगृहीतश्चेति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वधर्मस्य बाणप्रहारप्रार्थनाहेतुत्वेन प्रशंसां कुर्वन्नाह स्वधर्मस्येति  
+। महात्मना पुरुषेण जितः प्राप्तः स्वर्गः स्वधर्मस्य संयोगाद्धेतोस्तेन  
+वालिना परिगृहीतः प्राप्तः अत एव प्राणा न परिरक्षिताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -640,6 +1045,12 @@ Vishnu's Milky-Oceanic abode, by no less than Rama himself.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For Báli's is the glorious fate 
+Which warriors count most fortunate.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -694,6 +1105,42 @@ individual is also not independent...'
 
 “This indeed is the noblest destiny (_niyatiḥ śreṣṭhā_) to which the leader of the monkey troop has gone; therefore, enough of this torment (_alam paritāpena_)—let what is timely now be attended to.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एषा नियतिः कालकृतव्यवस्थाप्राप्तिः । प्राप्त-
+
+दर्शयति—नियतिरिति । नियतिः । नियम्यतेऽनयेति नियतिः । कालः कालकृता व्यवस्था निमेषादिपरार्धान्ता । कालस्त्वीश्वर एव । लोके लोकसृष्ट्यादिव्यवहारे । कर्मणो लौकिकालौकिककर्मप्रवृत्तेर्दिनादिरूपेण कारणं काल एव । सर्वभूतानां नियोगाधिकृतप्राणिमात्रस्य नियोगेषु ज्योतिष्टोमादिषु नियतिर्वसन्तादिः कारणम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एषेति । हरियूथपः वाली । यां नियतिं गतः सा नियति र्गतिः श्रेष्ठा । तत्तस्मात्कारणात् परितापेनालम् । सद्गतिं प्राप्तं प्रति शोको न कार्यः । प्रातकालम् एतत्कालोचितम् । उपास्यताम् अनुष्ठीयताम् ।  
+नियतिः मृतिः प्रातकालम् एतत्कालोचितम् ॥ ११-१३ ॥
+
+कालस्य ईश्वरस्य । परीणामः चेतनकर्मानुगुणप्रवृत्तिविशेषो द्रष्टव्यः, ईश्वरकृत व्यापारेषु न शोकः कर्तव्यः, यद्धितं तत्करिष्यतीति स्थातव्यमिति भावः । धर्मार्थकामास्तु कालक्रमेण ईश्वरमर्यादया समाहिताः समर्पिता भवन्ति । धर्मा दिषु यत् प्राप्तव्यं तत् प्रापयतीश्वर एवेति भावः । अत्र नियतिकालस्वभावपदैः ष्यामिश्रतयोक्तिस्तदानीं रहस्यस्य वक्तुमनर्हत्वादिति बोध्यम् ।  
+परिणामः प्रेक्षणीयः । प्रेक्षणीयत्वे हेतुमाह धर्मश्चेति । धर्मश्चार्थश्च कामश्च कालक्रम समाहिताः पूर्वाह्णमध्याह्नापराह्णकालक्रमायत्ताः, यस्मिन्काले यत्कर्म कर्तव्यं सकालो ऽनुल्लङ्घनीय इति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एषेति । हरियूथपः वाली यां नियतिं गतः सा नियतिर्गतिः श्रेष्ठा ।  
+तत्तस्मात्कारणात् परितापेनालम् । सद्गितिं प्राप्तं प्रति शोको न कार्यः ।  
+प्राप्तकालम् एतत्कालोचितम् उपास्यताम् अनुष्ठीयताम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नियतिः मृतिः प्राप्तकालम् एतत्कालोचितम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एषेति । यां हरियूथपो वालो गतः प्राप्तः सा एषा युद्धे प्राणापहारिका  
+नियतिः कालः श्रेष्ठा । तत्तस्माद्धेतोः परितापेन तद्विषयकशोकेन अलं शोको न  
+कर्तव्य इत्यर्थः, अतः प्राप्तः कालो यस्य तत् प्रमीतक्रियादि उपास्यतां  
+क्रियताम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -703,6 +1150,11 @@ individual is also not independent...'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When Ráma's speech had found a close. Brave Lakshman, terror of his foes,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -745,6 +1197,17 @@ to the disconcerted Sugreeva. [4-25-12]
 
 At the conclusion of Rāma&#x27;s speech, Lakṣmaṇa, slayer of hostile heroes (_paravīrahā_), spoke courteous words (_praśritaṃ vākyam_) to Sugrīva, who remained bereft of sense in his grief.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गतचेतसम्, दुःखितमिति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वचनान्त इति । रामस्य वचनान्ते उक्त्यवसाने लक्ष्मणः प्रश्रितं नम्रं  
+वाक्यं गतचेतसं नष्टविवेकं सुग्रीवमवदत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -762,6 +1225,18 @@ Lakṣmaṇa instructs Sugrīva to prepare Vālin's cremation with dry timber an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With wise and soothing words addressed 
+Sugríva still with woe oppressed:
+
+'Arise Sugríva,' thus he said, 
+'Perform the service of the dead.
+
+Prepare with Tárá and her son 
+That Báli's rites be duly done.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -805,6 +1280,35 @@ and Angada, and arrange for the cremation of Vali. [4-25-13]
 
 “O Sugrīva, together with Tārā and Aṅgada, perform immediately the funeral rites (_preta-kāryam_) of this Vālin with a view to his cremation (_dahanaṃ prati_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्य प्रेतकार्यं कुर्वित्यन्वयः । दहनं प्रति दहननिमित्तम् । यतस्वेति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कुरु त्वमस्येत्यर्धमेकं वाक्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तारेत्यादि । वालिनो दहनं प्रति ताराङ्गदाभ्यां सहितः सन्  
+वालिसंस्कारकारणात् वालिसंस्कारार्थं चन्दनादीनि काष्ठानि समाज्ञापय ।  
+यच्चात्र समनन्तरं मरणानन्तरं यदानेतव्यमस्ति तत्सर्वमङ्गदः  
+समानयेदित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह कुर्विति । हे सुग्रीव अनन्तरं शीघ्रमित्यर्थः, अस्य वालिनः  
+प्रेतकार्यं ताराङ्गदाभ्यां सहितस्त्वं कुरु अत एव वालिनो दहनं प्रति  
+दहनार्थं बहूनि शुष्कानि काष्ठानि वालिसंस्कारकारणात् दिव्यानि चन्दनानि च  
+समाज्ञापय आनेतुं भृत्यानिति शेषः । श्लोकद्वयमेकान्वयि ॥ ४।२५।१३,१४ ॥
+
+समिति । यतः इदं किष्किन्धाख्यं पुरं त्वदधीनमतो बालिशबुद्धिः  
+अविवेकचित्तस्त्वं मा भूः अत एवाङ्गदं समाश्वासय
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -814,6 +1318,15 @@ and Angada, and arrange for the cremation of Vali. [4-25-13]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A store of funeral wood provide 
+Which wind and sun and time have dried
+
+And richest sandal fit to grace 
+The pyre of one of royal race.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -850,6 +1363,16 @@ exequies of Vali. [4-25-14]
 
 “Command that dry timbers in abundance and celestial sandalwood (_candanāni ca divyāni_) be brought for the purpose of Vālin&#x27;s obsequies (_vāli-saṃskāra-kāraṇāt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वालिसंस्कारनिमित्तं काष्ठान्यानेतुं समाज्ञापयेति संबन्धः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+समाज्ञापयेति । वालिसंस्कारकारणात् काष्ठानि समाज्ञापय, काष्ठानयनार्थं समाज्ञापयेत्यर्थः । वालिसंस्कारकारणात् अङ्गदं च समाश्वासयेति सम्बन्धः । गतचेतसमिति पाठे गतचेतसम् इतिकर्तव्यतामूढम् । अनन्तरं यदानेतव्यं तदानयेति सम्बन्धः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -859,6 +1382,15 @@ exequies of Vali. [4-25-14]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With words of comfort soft and kind 
+Console poor Angad's troubled mind,
+
+Nor let thy heart be thus cast down, 
+For thine is now the Vánars' town.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -901,6 +1433,11 @@ as this city Kishkindha is now dependant on you. [4-25-15]
 
 “Console this wretched Aṅgada, whose heart is afflicted with grief (_dīna-cetasam_); do not be childish in mind (_bāliśa-buddhiḥ_), for this city now depends upon you.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तारेत्यादि । वालिनो दहनं प्रति ताराङ्गदाभ्यां सहितः सन् । वालिसंस्कारकार णात् वालिसंस्कारार्थम् । चन्दनादीनि काष्ठानि समाज्ञापय । यच्चात्र समनन्तरं मर णानन्तरं यदानेतव्यमस्ति तत्सर्वमङ्गदः समानयेदित्यर्थः ॥ १४-१६ ॥ त्वमिति । त्वरा गुणवती अस्मिन्काले विशेपतो युक्ता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -910,6 +1447,15 @@ as this city Kishkindha is now dependant on you. [4-25-15]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Let Angad's care a wreath supply, 
+And raiment rich with varied dye,
+
+And oil and perfumes for the fire, 
+And all the solemn rites require.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -953,6 +1499,17 @@ useful in funeral. [4-25-16]
 
 “Let Aṅgada bring garlands, manifold garments, clarified butter, oil, fragrant substances (_gandhān_), and whatever else is immediately required for this rite.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कः कुत्राज्ञापनीयस्तत्राह-अङ्गदस्त्विति । समनन्तरमपेक्षितत् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अङ्गद इति । माल्यादीनि यदत्र समनन्तरं शीघ्रमपेक्षितं तदन्यत्तिलादि च  
+अङ्गद आनयेत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -962,6 +1519,15 @@ useful in funeral. [4-25-16]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Go, hasten to the town, O King, 
+And Tárá's little quickly bring.
+
+A virtue is despatch: and speed 
+Is best of all in hour of need.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1007,6 +1573,23 @@ which is truly worthwhile, especially at these times. [4-25-17]
 
 “And you, O Tāra, quickly take a palanquin (_śibikām_) and return in haste; for promptness (_tvarā_) is meritorious and especially fitting at this hour.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तारः सचिवः । संभ्रमाद्वेगात् । हि यतोऽस्मिन्काले विशेषतस्त्वरा युक्ता, सैव चेदृशेऽवसरे गुणवतीति संबन्धः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्वमिति । सम्भ्रमाद्वेगात् । गुणवती त्वरा अस्मिन् काले विशेषतो युक्ता हीति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वालिमन्त्रिणं संबोध्याह-- त्वमिति । हे तार संभ्रमात् अतिवेगात्  
+शिबिकामादाय किष्किन्धातो गृहीत्वा शीघ्रमागच्छ हि यतः अस्मिन् काले त्वरा  
+वेगः गुणवती अनेकगुणविशिष्टा, अतः विशेषतो युक्ता कर्तव्येत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1016,6 +1599,15 @@ which is truly worthwhile, especially at these times. [4-25-17]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Go, let a chosen band prepare 
+The litter of the dead to bear.
+
+For stout and tall and strong of limb 
+Must be the cheifs who carry him.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1062,6 +1654,24 @@ to carry away Vali." Thus said Lakshmana to Sugreeva. [4-25-18]
 
 “Let strong and capable monkeys, skilled in bearing a palanquin (_śibikā-vāhanocitāḥ_), make themselves ready; they shall carry Vālin forth to the cremation ground.”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सज्जीभवन्त्विति । ये निर्हरि ष्यन्ति ते सज्जीभवन्त्विति योजना । निर्हारः श्ववहनम् ।  
+सज्जीभवन्त्विति । ये निर्हरिष्यन्ति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सज्जीभवन्त्विति । ये निर्हरिष्यन्ति ते सज्जीभवन्त्वित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सज्जीभवन्त्विति । बलिनः अतिबलवन्तः अत एव समर्था वालिवहनसामर्थ्ययुक्ताः  
+अत एव शिबिकावाहनोचिताः शिबिकानयनयोग्याः ये प्लवगाः वालिनं निर्हरिष्यन्ति  
+चिताभूमिं प्रापयिष्यन्ति ते सज्जीभवन्तु कृतप्रयत्नास्तिष्ठन्तु
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1079,6 +1689,12 @@ Having spoken, Lakṣmaṇa stands beside Rāma while Tāra hastens into the cav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He spoke,--his friends' delight and pride,-- 
+Then stood again by Ráma's side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1121,6 +1737,11 @@ foes, Lakshmana stepped off and stayed behind his brother Rama. [4-25-19]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having spoken thus to Sugrīva, Lakṣmaṇa, enhancer of Sumitrā&#x27;s joy (_sumitrānanda-vardhanaḥ_) and slayer of hostile heroes, stood beside his brother [Rāma].
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । लक्ष्मणः सुग्रीवमेवमुक्त्वा तस्थौ तूष्णीं बभूव
 </details>
 </details>
 
@@ -1177,6 +1798,18 @@ his mood firmed up to get the litter of the dead. [4-25-20]
 
 Hearing the words of Lakṣmaṇa, Tāra, with an agitated mind (_sambhrānta-mānasaḥ_), swiftly entered the cavern-city with his thoughts fixed upon fetching the palanquin (_śibikāsakta-mānasaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गुहां समाज्ञापयेति । वालिसंस्कारकारणात् काष्ठानि समाज्ञापय, काष्ठानयनार्थं समा ज्ञापयेत्यर्थः । वालिसंस्कारकारणात् अङ्गदं च समाश्वासयेति सम्बन्धः । गतचेतस मिति पाठे-गतचेतसम् इतिकर्तव्यतामूढम् । अनन्तरं यदानेतव्यं तदानयेति सम्बन्धः ॥ १४-१६ ॥ त्वमिति । सम्भ्रमाद्वेगात् । गुणवती त्वरा अस्मिन् काले विशेषतो युक्ता हीति सम्बन्धः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लक्ष्मणस्येति । संभ्रान्तमानसः उद्विग्नचित्तस्तारो वालिमन्त्री  
+लक्ष्मणस्य वचः श्रुत्वा शिबिकासक्तमानसः शिबिकानयने आसक्तमनाः सन् गुहां  
+प्रविवेश
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1186,6 +1819,15 @@ Hearing the words of Lakṣmaṇa, Tāra, with an agitated mind (_sambhrānta-m�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When Tára heard the words he said 
+Within the town he quickly sped,
+
+And brought, on stalwart shoulders laid, 
+The litter for the rites arrayed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1229,6 +1871,16 @@ Vanara-s. [4-25-21]
 
 Taking the palanquin, that Tāra returned again (_paryāpatat punaḥ_), while it was borne along by heroic monkeys well-accustomed to carrying it (_udvahanocitaiḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वानरैरित्यादि । भद्रासनयुतां राजासनयुक्ताम् । ( राजाहोन्नतासनयुक्तामिति रामानुजार्यः ) पक्षिकर्मभिराचित्रां कृत्रिमपक्षिभिः समन्तादाश्चर्यभूताम् । क्रियत इति कर्म प्रतिकृतिः । द्रुम कर्मभिः द्रुमप्रतिकृतिभिः विभूपिताम् । आचितां चित्रपत्तीभिः चित्र लेखाभिः । पदातिभिरित्येके । आर्षो दीर्घः । सुनिविष्टां शोभनसन्निवेशवतीम् । जालवातायनावृतां सूक्ष्मरन्ध्रसमूहो जालम्, गोनयनाकृतिरन्ध्रसमूहो गवाक्षम्, तदावृताम् । सुनियुक्तां सुश्लिष्टां सुकृतां सुष्ठुकृताम्, यत्नेन कृतामित्यर्थः । दारुपर्वतकोपेतां दारुनिर्मितक्रीडापर्वतयुक्ताम् । चारुकर्मणा उत्तेजनेन परि ष्कृताम् अलंकृताम् । वराभरणैः हारैश्च युक्तामिति शेषः । गुहागहनसंछन्न
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आदायेति । उद्वहनोचितैर्वानरैः उह्यमानाम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1260,6 +1912,49 @@ Taking the palanquin, that Tāra returned again (_paryāpatat punaḥ_), while i
 
 That celestial palanquin, resembling a chariot (_syandanopamām_) and fitted with an auspicious royal seat (_bhadrāsana-yutām_), was decorated with carvings of birds (_pakṣi-karmabhiḥ_) and adorned with sculpted trees.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भद्रासनयुतां मध्ये राजोचितमहार्हासनवतीम् । पक्षिकर्मभिः पक्षिप्रतिकृतिभिरा समन्ताच्चित्रां चित्रवतीम् । द्रुमकर्मभिर्दुमप्रतिकृतिभिर्भूषिताम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+किष्किन्धाम् ।  
+ते सज्जीभवन्तित्यर्थः ॥ १८-२१ ॥ दिव्यामिति । भद्रासनयुतां राजासनयुक्ताम् । पक्षिकर्मभिराचित्रां पक्षिप्रकृतिकर्मभिः आ समन्तात् चित्राम् । द्रुमकर्मविभूषितां द्रुमप्रकृतिभिः कर्मभिर्भूषिताम् । चित्रपत्तीभिः चित्ररचनाविशेषैर्वा । चित्रपङ्क्तीभिरिति वा पाठः । सुनिविष्टां शोभनसन्निवेशाम् । जालवातायनान्वितां जालैर्वातायनैश्च अन्वितां । कुड्चोपरि तिर्यगवस्थितफलकनिर्मितविविधसन्निवेशरन्ध्राणि जालानि । वातायनानि वायुप्रवेशार्थगवाक्षाकाररन्ध्राणि । सुनियुक्तां सुश्लिष्टाम् ॥ २२-२४ ॥ दारुपर्वतकोपेतां दारुनिर्मितक्रीडापर्वतयुक्ताम् । वराभरणहारैश्च, युक्तामितिशेषः ॥ २५ गुहागहनसञ्छन्नां क्रीडार्थे निर्मितदुष्प्रवेशगुहाकारावरणनिबिडाम् ॥ २६-२९ ॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वानरैरित्यादि । भद्रासनयुतां राजासनयुक्ताम् । (राजार्होन्नतासनयुक्तामिति  
+रामानुजार्यः) पक्षिकर्मभिराचित्रां कृत्रिमपक्षिभिः समन्तादाश्चर्यभूताम्  
+। क्रियत इति कर्मप्रतिकृतिः । द्रुमकर्मभिः द्रुमप्रतिकृतिभिः विभूषिताम्  
+। आचितां चित्रपत्तीभिः चित्रलेखाभिः । पदातिभिरित्येके । आर्षो दीर्घः ।  
+सुनिविष्टां शोभनसन्निवेशवतीं जालवातायनावृतां सूक्ष्मरन्ध्रसमूहो जालम्,  
+गोनयनाकृतिरन्ध्रसमूहो गवाक्षम्, तदावृताम् । सुनियुक्तां सुश्लिष्टां  
+सुकृतां सुष्ठुकृताम्, यत्नेन कृतामित्यर्थः । दारुपर्वतकोपेतां  
+दारुनिर्मितक्रीडापर्वतयुक्तां, चारुकर्मणा उत्तेजनेन परिष्कृताम्  
+अलङ्कृतां, वराभरणैः हारैश्च, युक्तामिति शेषः । गुहागहनसञ्छन्नां  
+कृत्रिमैर्गुहागहनैः गुहाभिः काननैश्च सञ्छन्नां, पुष्पौघैः  
+मुक्तकपुष्पनिचयैः आस्तरणार्थैः समभिच्छन्नां व्याप्तां, पद्मेति  
+चतुर्दिक्षु पुष्पसरोपेतत्वे ऽप्यन्तरान्तरा पद्ममालाभिः  
+पद्मपङ्क्तिभिर्युक्तामित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दिव्यामिति । भद्रासनयुतां राजासनयुक्ताम् । पक्षिकर्मभिराचित्रां पक्षिप्रकृतिकर्मभिः आ समन्तात् चित्राम् । द्रुमकर्मविभूषितां द्रुमप्रकृतिभिः कर्मभिर्भूषिताम् । चित्रपत्तीभिः चित्ररचनाविशेषैर्वा । चित्रपङ्क्तीभिरिति वा पाठः । सुनिविष्टां शोभनसन्निवेशाम् । जालवातायनान्वितां जालैर्वातायनैश्च अन्विताम् । कुड्योपरि निर्यगवस्थितफलकनिर्मितविविधसन्निवेशरन्ध्राणि जालानि । वातायनानि वायुप्रवेशार्थगवाक्षाकाररन्ध्राणि । सुनियुक्तां सुश्लिष्टाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दिव्यां देवलोकात् प्राप्तां भद्रासनयुतां कल्याणकारकासनविशिष्टामत एव  
+शिबिकामारोहकाणां कल्याणप्रदाम् "उदीचां" इतीत्वम् । स्यन्दनोपमाम्  
+अतिविपुलत्वेन रथसदृशीं पक्षिकर्मभिः पक्षिनिर्मापकक्रियाभिः आचित्रां  
+समन्ताच्चित्रितां शिल्पिनिर्मितानेकविधपक्षिविशिष्टामित्यर्थः,  
+द्रुमकर्मभिः कृत्रिमद्रुमैर्विभूषितां  
+शिल्पिनिर्मितानेकविधद्रुमविशिष्टामित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1269,6 +1964,15 @@ That celestial palanquin, resembling a chariot (_syandanopamām_) and fitted wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Framed like a car for Gods, complete 
+With painted sides and royal seat,
+
+With latticed windows deftly made, 
+And golden birds and trees inlaid:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1291,6 +1995,18 @@ That celestial palanquin, resembling a chariot (_syandanopamām_) and fitted wit
 
 Covered on all sides with painted foot-soldiers (_citra-pattībhiḥ_) and equipped with well-set pathways, it resembled an aerial car of the Siddhas (_vimānam iva siddhānām_) and was fitted with latticed windows (_jāla-vātāyanāyutām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चित्रपत्तीभिश्चित्रपदातिभिः । दीर्घ आर्षः । सुनिविष्टां सुसंनिवेशाम् । जालवातायनयुतां जालवनिर्मितवातमार्गयुताम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चित्रपत्तीभिः । चित्रीभूतपदातिभिः आचितां व्याप्तां सुनिविष्टां  
+शोभनप्रवेशमार्गविशिष्टां विमानमिव विमानसदृशीं जालवातायनायुताम्  
+जालवन्निर्मितवायुमार्गविशिष्टाम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1300,6 +2016,15 @@ Covered on all sides with painted foot-soldiers (_citra-pattībhiḥ_) and equip
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Well joined and wrought in every part, 
+A marvel of ingenious art.
+
+Where pleasure mounds in carven wood 
+And many a graven figure stood.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1321,6 +2046,19 @@ Covered on all sides with painted foot-soldiers (_citra-pattībhiḥ_) and equip
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Well-joined and spacious, finely fashioned and crafted by master artisans (_śilpibhiḥ kṛtām_), it was furnished with miniature wooden pleasure-hills (_dāru-parvatakopetām_) and embellished with exquisite workmanship.
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दारुपर्वतकोपेतां दारुनिर्मितक्रीडापर्वतयुक्ताम् । वराभरणहारैश्च, युक्तामिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुनियुक्तां शोभनावयवसंनिवेशविशिष्टां विशालां विस्तीर्णस्थलां शिल्पिभिः  
+सुकृतां शोभनप्रयत्नजनितां कृतामारोहकानां दुःखनिवर्तिकां दारुपर्वतकोपेतां  
+दारुनिर्मितक्रिडापर्वतविशिष्टां चारुकर्मपरिष्कृतां चारु शोभनं कर्म येषां  
+तैरनेकशिल्पिभिरित्यर्थः, परिष्कृतां सेविताम्
 </details>
 </details>
 
@@ -1364,6 +2102,23 @@ _________________
 
 Adorned with choice ornaments and pearl necklaces (_varābharaṇa-hāraiś ca_) and beautified with variegated garlands, it was screened by dense recess-curtains (_guhā-gahana-saṃchannām_) and decked with red sandalwood (_rakta-candana-bhūṣitām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह-वराभरणहारैरिति । युक्तामिति शेषः । गुहागहनशब्देन शिबिकोपरि प्रसार्यमाणं पञ्जरमुच्यते ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गुहागहनसञ्छन्नां क्रीडार्थं निर्मितदुष्प्रवेशगुहाकारावरणनिबिडाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वराभरणहारैर्युक्तामिति शेषः, चित्रमाल्योपशोभिताम्  
+चित्रीभूतानेकविधपुष्पयुक्ताम्, गुहागहनसंछन्नाम्  
+शिल्पिनिर्मितगुहाकाननाभ्यां संछन्नां संयुक्ताम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1373,6 +2128,18 @@ Adorned with choice ornaments and pearl necklaces (_varābharaṇa-hāraiś ca_)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The best of jewels o'er it hung, 
+And wreaths of flowers around it clung,
+
+And over all was raised on high 
+A canopy of saffron dye,
+
+While like the sun of morning shone 
+The billiant blooms that lay thereon.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1442,6 +2209,13 @@ Vrat.].
 
 Completely covered with masses of flowers (_puṣpaughaiḥ_) and with garlands of lotuses as well, it was encompassed by radiant wreaths having the hue of the rising sun (_taruṇāditya-varṇābhiḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पुष्पाढ्यैः बहुपुष्पैः समभिच्छन्नाम्, तरुणादित्यवर्णाभिः अत एव  
+भ्राजमानाभिः पद्ममालाभिः आवृताम् शिबिकामादाय स लक्ष्मणाज्ञप्तस्तारः पुनः  
+पर्यापतत् आगच्छत् । श्लोकषट्कमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1451,6 +2225,14 @@ Completely covered with masses of flowers (_puṣpaughaiḥ_) and with garlands 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+That glorious litter Ráma eyed. And spake to Lakshman by his side:
+
+'Let Báli on the bier be placed 
+And with all funeral service graced.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1494,6 +2276,32 @@ ceremony be undertaken." [4-25-27]
 
 Beholding such a palanquin, Rāma spoke to Lakṣmaṇa: “Let Vālin be borne forth quickly (_kṣipraṃ vinīyatāṃ vālī_), and let his funeral rite be performed.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विनीयताम् । दहनदेशमिति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामा०-क्षिप्रं प्रेतकार्यं विधीयतामिति लक्ष्मणोद्देशोनोक्तार्थस्य सुग्रीवेण क्रियमाणत्वाल्लक्ष्मणेन सुग्रीवोप्याज्ञप्त इत्यव गम्यते ।  
+तत इति । ततः लक्ष्मणं प्रति वाली विनीयतामित्युक्तिश्रवणानन्तरमित्यर्थः । यद्वा लक्ष्मणं प्रत्युक्तिः स्वमुहिश्यैवेति ज्ञात्वेत्यर्थः । आरोपयत आरोपयत् ।
+
+आर्यस्य ज्येष्ठस्य । देहादूर्ध्वं कर्तव्यम् और्ध्वदैहिकम् उत्तरक्रिया । शिबिकासमनन्तरम् आसन्दीसमीपे । अत्रेतिकरणं द्रष्टव्यम् । इत्याज्ञापयदिति पूर्वेण संबन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । ततः लक्ष्मणं प्रति वाली विनीयतामित्युक्तिश्रवणानन्तरमित्यर्थः ।  
+यद्वा लक्ष्मणं प्रत्युक्तिः स्वमुद्दिश्यैवेति ज्ञात्वेत्यर्थः । आरोपयत  
+आरोपयत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ईदृशीमिति । शिबिकां दृष्ट्वा वाली क्षिप्तं विनीयतां चितां प्राप्यताम्  
+प्रेतकार्यं विधीयतामिति रामो लक्ष्मणमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1503,6 +2311,15 @@ Beholding such a palanquin, Rāma spoke to Lakṣmaṇa: “Let Vālin be borne 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sugríva then with many a tear 
+Drew Báli's body to the bier
+
+Whereon, with weeping Angad's aid, 
+The relics of the chief were laid
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1545,6 +2362,17 @@ dead squalling woefully. [4-25-28]
 
 Then, lifting Vālin up (_vālinam udyamya_), Sugrīva placed him upon the palanquin at that time, weeping aloud (_vikrośan_) together with Aṅgada.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उद्यम्य हस्ताभ्यां भूमेरूध्वं कृत्वा ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः रामवचनश्रवणानन्तरम् अङ्गदेन सहैव विक्रोशन् सुग्रीवः उद्यम्य  
+यत्नेनोत्थाप्य वालिनं शिबिकामारोपयत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1554,6 +2382,12 @@ Then, lifting Vālin up (_vālinam udyamya_), Sugrīva placed him upon the palan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Neath many a vesture's varied fold, 
+And wreaths and ornaments and gold.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1579,6 +2413,16 @@ _________________
 
 Having placed the lifeless Vālin (_gata-jīvitam_) upon the palanquin—adorned with manifold ornaments, garlands, and garments—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शिबिकामारोप्य शिबिकायां स्थापयित्वा ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामा०-माल्यैर्वस्त्रैश्च भूषितामिति पाठः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1588,6 +2432,12 @@ Having placed the lifeless Vālin (_gata-jīvitam_) upon the palanquin—adorned
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then King Sugríva bade them speed 
+The obsequies by law decreed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1632,6 +2482,28 @@ this noble brother of mine be undertaken, befitting to his magnificence... [4-25
 
 King Sugrīva, lord of the monkeys (_plavageśvaraḥ_), then gave the command: “Let the post-mortem obsequies (_aurdhvadehikam_) of my noble brother be performed in due accordance with custom (_anukūlataḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आज्ञापनप्रकारः- और्ध्वदेहिकमित्यादि । और्ध्वदेहिकं तत्क्रियायोग्यं स्थानमनुकूलतो नदीतीरसमीपतः क्रियतामित्युत्तरमिति द्रष्टव्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आर्यस्य ज्येष्ठस्य देहादूर्ध्वं कर्तव्यम् और्ध्वदैहिकम् उत्तरक्रिया ।  
+शिबिकासमनन्तरम् आसन्दीसमीपे । अत्रेतिकरणं द्रष्टव्यम् । इत्याज्ञापयदिति  
+पूर्वेण सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आरोप्येति । सुग्रीवः अलंकारादिभिर्भूषितं वालिनं शिबिकामारोप्य आज्ञापयत्  
+। आज्ञापनप्रकारमाह आर्यस्य वालिनः और्ध्वदेहिकम् अनुकूलतो नदीकूलसमीपे  
+शास्त्रानुसारतो वा क्रियताम् । श्लोकद्वयमेकान्वयि ॥ ४।२५।२९,३० ॥
+
+विश्राणयन्त इति । रत्नानि विश्राणयन्तः प्रक्षेपेण ददतः प्लवगा अग्रतो  
+यान्तु, तदनन्तरम् शिबिका यातु
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1649,6 +2521,18 @@ Sugrīva commands the monkeys to scatter gems before the palanquin with royal sp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Let Vánars lead the way and throw 
+Rich gems around them as they go,
+
+And be the chosen bearers near 
+Behind them, laden with the bier.
+
+No costly rite may you deny, 
+Used when the proudest monarchs die:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1693,6 +2577,16 @@ ratnaani vishraaNayantaH* = gems, strewing [on pathway]; *agrataH yaantu* = in v
 
 “Scattering manifold and abundant gems (_viśrāṇayanto ratnāni_), let the monkeys walk in front, and let the palanquin follow immediately behind (_tad-anantaram_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विश्राणयन्तः क्षिपन्तः । इत्याज्ञापयदित्यन्वयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आज्ञापयदित्यस्मिन् श्लोके विश्राणयन्त इति श्लोके च इतिकरणं द्रष्टव्यम् । विश्राणयन्तः विकिरन्तः । श्लोकद्वयस्याज्ञापयदित्यनेन सम्बन्धः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1702,6 +2596,13 @@ ratnaani vishraaNayantaH* = gems, strewing [on pathway]; *agrataH yaantu* = in v
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As for a king of widest sway. Perform his obsequies to-day,' [^gr4_4_25_p2_n1]
+
+[^gr4_4_25_p2_n1]: The Vánar chief, not to be confounded with Tárá.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1747,6 +2648,34 @@ in a similar way the Vanara-s have to immortalise lord Vali now," Sugreeva order
 
 “With such marks of royal affluence (_ṛddhi-viśeṣāḥ_) as are seen on earth among kings, let the monkeys here perform the funerary homage of their lord (_bhartṛ-satkriyām_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कालम् । कर्मेति शेषः ।  
+१४ ॥ त्वं सुग्रीव, अङ्गदं समाश्वासय ।  
+१७ ॥ समर्था बलिनः शिबिकावाहनोचिता ये निर्हरिष्यन्ति ते सज्जीभवन्वित्यन्वयः । निर्हारो दहनदेशनयनम् ।  
+२३ ॥ सुनियुक्तां सुश्लिष्टाम् । शिल्पिभिर्विशालां कृतामेवमुक्तरीत्या सुकृताम् । दारुनिर्मितक्रीडापर्वतयुक्ताम् । चारुकर्मभिः परिष्क्रियाकर्मभिः परिष्कृताम् ।  
+तादृशै ऋद्धिविशेषैः सत्क्रियां कुर्वन्तु ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+राज्ञामिति । ऋद्धिविशेषाः ऋद्धिविशेषानुरूपाः । यादृशाः और्ध्वदैहिकक्रिया प्रकारा दृश्यन्ते तादृशमौर्ध्वदैहिकं क्षिप्रं प्राकुर्वन् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राज्ञामिति । ऋद्धिविशेषाः ऋद्धिविशेषानुरूपाः यादृशाः  
+और्ध्वदैहिकक्रियाप्रकारा दृश्यन्ते तादृशमौर्ध्वदैहिकं क्षिप्रं  
+प्राकुर्वन्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राज्ञामिति । राज्ञां भुवि चिताभूमिसमीपे यादृशा ऋद्धिविशेषा दृश्यन्ते  
+अदृश्यन्त तादृशैः ऋद्धिविशेषैः हे वानरा भर्तृसत्क्रियां  
+समीचीनप्रमीतक्रियां भवन्तः कुर्वन्तु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1757,6 +2686,12 @@ in a similar way the Vanara-s have to immortalise lord Vali now," Sugreeva order
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sugríva gave his high behest; 
+Then Princely Tára and the rest,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1808,6 +2743,24 @@ Vali. [4-25-33, 34a]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Embracing Aṅgada quickly (_aṅgadaṃ parirabhyāśu_), Tāra and the other ministers thereupon promptly commenced such funerary rites (_aurdhvadehikam_) for Vālin.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०-राज्ञामिति ताहशं वालिनः क्षिप्रं प्राकुर्वंचौर्ध्वदैहिकमिति पाठः ।  
+तारप्रभृतया वानरा इति आज्ञापयदित्यस्मिन् श्लोके विश्राणयन्त इति श्लोके च इतिकरणं द्रष्टव्यम् । विश्राणयन्तः विकिरन्तः । श्लोकद्वयस्याज्ञापयदित्यनेन संबन्धः ॥ ३०-३३ ॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तारप्रभृतयो वानरा इति सम्यक्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तादृशमिति । तदा सुग्रीववचनश्रवणानन्तरकाले तारप्रभृतयः अङ्गदं परिरभ्य  
+परिगृह्य तादृशं राजान्तरौर्ध्वदेहिकसदृशमौर्ध्वदेहिकं प्राकुर्वन्  
+कर्तुमारभन्त
 </details>
 </details>
 
@@ -1862,6 +2815,24 @@ and they repeatedly wept thus for their departed dear. [4-25-34b, 35a]
 
 Weeping aloud, all the monkeys whose kinsman had been slain (_hata-bāndhavāḥ_) went forth; and then all the female monkeys who had been subject to his sway (_asya vaśānugāḥ_) gathered near.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रणिहिताः समेताः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रणिहिताः अत्यन्ताप्ताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्रोशन्त इति । हताः राजविघातेन निहतप्राया बान्धवा येषां ते क्रोशन्तो  
+वानराः प्रययुः । ततो ऽनन्तरं प्रणिहिताः समीपं प्राप्ताः अस्य वालिनो  
+वशानुगाः वानर्यः वीरवीरेतिभूयश्चुक्रुशुः । अत एव वानरा अपि भूयः  
+क्रोशन्ति आक्रोशन् । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1871,6 +2842,15 @@ Weeping aloud, all the monkeys whose kinsman had been slain (_hata-bāndhavāḥ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With little Angad weeping, led 
+The long procession of the dead.
+
+Behind the funeral litter came, 
+With Tára first, each widowed dame
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1914,6 +2894,12 @@ in a pathetic tone. [4-25-35b, 36a]
 
 Crying out again and again, “O hero, O hero!” (_vīra vīreti_) toward their beloved lord, all the female monkeys headed by Tārā, bereft of their kinsman, lamented aloud.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तारेति । करुणस्वनाः दयोत्पादकस्वनवत्यः ताराप्रभृतयो नार्यः क्रोशन्त्यः  
+सत्यः भर्तारमनुजग्मुः । अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1923,6 +2909,12 @@ Crying out again and again, “O hero, O hero!” (_vīra vīreti_) toward their
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In tears and shrieks her loss deplored, 
+Add cried aloud, My lord! My lord!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1966,6 +2958,16 @@ its hillocks appeared to be wailing noisily. [4-25-36b, 37a]
 
 And uttering piteous cries (_karuṇa-svanāḥ_), they followed their husband, weeping; and by the sound of the wailing of those female monkeys within the forest—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विक्रोशन्तीव । प्रतिध्वनिनेति शेषः । जलसंवृते समन्ताज्जलावृतभूदेशे ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तासामिति । वनान्तरे वनमध्ये वानरीणां रुदितशब्देन वनादीनि क्रोशन्तीव
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1983,6 +2985,21 @@ As the forests and mountains echo with lamentation, the monkeys build a pyre on 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+While wood and hill and valley sent 
+In echoes back the shrill lament.
+
+Then on a low and sandy isle 
+Was reared the hero's funeral pile
+
+By crowds of toiling Vánars, where 
+The mountain stream ran fresh and fair.
+
+The Vánar chiefs, a noble band, 
+Had laid the litter on the sand,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2029,6 +3046,13 @@ cascades of hills are encircling. [4-25-37b, 38a]
 
 —the forests and the mountains themselves seemed to weep aloud on every side (_vikrośantīva sarvataḥ_). Then, on a secluded sandbank (_puline vivikte_) of a mountain stream, surrounded by water,
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पुलिन इति । विविक्ते जनैरसेविते जलसंवृते जलसमीपे चतुर्दिक्षु  
+जलैराच्छादिते वा गिरिनद्याः पर्वतीयसरितः पुलिने सुबहवो वानराः चितां  
+चक्रुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2038,6 +3062,12 @@ cascades of hills are encircling. [4-25-37b, 38a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And stood a little space apart, 
+Each mourning in his inmost heart.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2080,6 +3110,17 @@ in melancholy. [4-25-38b, 39a]
 
 very many forest-dwelling monkeys constructed a funeral pyre (_citāṃ cakruḥ_); and having lowered the palanquin from their shoulders (_avaropya tataḥ skandhāt_), the foremost of monkeys
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ईदृशीं शिबिकामिति । पुनरुक्तिर्व्यवहितानुस्मरणार्था ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अवेति । ततः चितासमीपप्राप्त्यनन्तरं शोकपरायणाः वानरोत्तमाः शिबिकां  
+स्कन्धादवरोप्य उत्तार्य एकान्तमेकदेशमाश्रित्य तस्थुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2089,6 +3130,15 @@ very many forest-dwelling monkeys constructed a funeral pyre (_citāṃ cakruḥ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But Tára, when her weeping eye 
+Saw Báli, on the litter lie,
+
+Laid his dear head upon her lap, 
+And wailed aloud her dire mishap;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2132,6 +3182,12 @@ his head onto her lap, and wailed painfully. [4-25-39b, 40a]
 
 stood aside in a solitary spot (_ekāntam āśritya_), all wholly absorbed in grief (_śoka-parāyaṇāḥ_). Then Tārā, beholding her husband lying upon the floor of the palanquin (_śibikā-tala-śāyinam_),
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । सुदुःखिता तारा शिबिकातलशायिनं पतिं दृष्ट्वा तस्य शिरः अङ्के  
+आरोप्य तस्याङ्के शिर आरोप्य वा विललाप
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2142,6 +3198,16 @@ stood aside in a solitary spot (_ekāntam āśritya_), all wholly absorbed in gr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'O mighty Vánar, lord and king, 
+To whose fond breast brave, and bold,
+
+Rise, look upon me as of old. Rise up, my sovereign, dost thou see
+
+A crowd of subjects weep for thee?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2191,6 +3257,18 @@ see me... why do not you see this grief-stricken creature, that is me... [4-25-4
 
 **41:** “Alas, O most worthy and mighty-armed one (_mahārha mahābāho_), alas, my beloved, look upon me! Why do you not behold this multitude afflicted with grief (_śokābhipīḍitam_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महार्ह उत्तमभोगार्ह ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विलापप्रकारमाह हेत्यादिभिः । महार्ह हे वीरकर्तृकातिसत्कृत मां पश्य
+
+जनामिति । इमं जनं कस्मात् त्वं न पश्यासि । अर्धं पृथक्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2200,6 +3278,16 @@ see me... why do not you see this grief-stricken creature, that is me... [4-25-4
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Still o'er thy face, though breath has fled.
+
+The joyous light of life is spread: 
+Thus around the sun, although he set,
+
+A crimson glory lingers yet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2243,6 +3331,12 @@ of the sun on dusking mountain, as it had when you were alive. [4-25-42]
 
 “Even though your life-breath has departed (_gatāsor api_), O bestower of honor, your countenance here appears cheerful (_prahṛṣṭam_) just as when you were alive, bearing the hue of the setting sun (_astārka-sama-varṇam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रहृष्टमिति । अस्तार्कसमवर्णम् अस्तकालिकसूर्यवर्णसदृशवर्णविशिष्टं  
+गतासोरपि ते वक्रं जीवतो वक्रमिव प्रहृष्टं दृश्यते
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2260,6 +3354,15 @@ Tārā laments that Time in the form of Rāma drags Vālin away, points out his 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Death clad in Ráma's form to-day
+
+Hast dragged thee from the world away. One shaft from his tremendous bow
+
+Dooms us to widowhood and woe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2303,6 +3406,12 @@ by flinging a single arrow in the fight. [4-25-43]
 
 “O monkey lord, this is Time itself in the form of Rāma (_rāma-rūpeṇa kālaḥ_) that drags you away—he by whose single arrow (_ekeṣuṇā_) in battle we have all been made widows (_vidhavāḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एष इति । येन एकेषुणा एकबाणेन सर्वा वयं विधवाः कृताः स एषः रामरूपेण काल  
+एव त्वां कर्षति लोकान्तरं नयति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2312,6 +3421,16 @@ by flinging a single arrow in the fight. [4-25-43]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Hast thou, O Vánar King, no eyes
+
+Thy weeping wives to recognize, 
+Who for the length of way unmeet
+
+Have followed thee with weary feet?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2359,6 +3478,12 @@ their faces like moonshine are your cherished wives, isn't it! [4-25-44]
 
 “O chief of kings, why do you not perceive these female monkeys of yours—unaccustomed to leaping (_aplavagāḥ_)—who have come a long distance on foot (_pādair vikṛṣṭam adhvānam_)?
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इमा इति । विकृष्टं दूरमध्वानं पादैरागताः तव वानर्यस्तव प्लवगाश्च किं न  
+बुध्यसे जानासि । वाक्यस्य कर्मत्वान्न द्वितीया
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2368,6 +3493,18 @@ their faces like moonshine are your cherished wives, isn't it! [4-25-44]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Yet every moon-faced beauty here
+
+By thee, O King was counted dear. Lord of the Vánar race, hast thou
+
+No eyes to see Sugríva now? About thee stands in mournful mood
+
+A sore-afflicted multitude, 
+And Tára and thy lords of state
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2390,6 +3527,18 @@ their faces like moonshine are your cherished wives, isn't it! [4-25-44]
 
 “Surely these moon-faced wives (_candranibhānanāḥ_) were ever dear to you; why then do you not look now upon Sugrīva, O lord of the monkeys?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रणे सुग्रीवेण सह युद्धे ।
+
+अप्लवगाः प्लुतगतिमजानन्त्यः । विकृष्टं दूरम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तवेति । तवेष्टा ईप्सिता भार्याः सुग्रीवं च इदानीं कस्मात् नेक्षसे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2399,6 +3548,15 @@ their faces like moonshine are your cherished wives, isn't it! [4-25-44]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Around their monarch weep and wait, 
+Arise my lord, with gentle speech,
+
+As was thy wont, dismissing each, 
+Then in the forest will we play
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2441,6 +3599,12 @@ sinking down, why do not you mind them? [4-25-45b, 46]
 
 “Here indeed are your ministers headed by Tāra, O king, and these townsfolk (_puravāsi-janaḥ_) who sit around you in deep dejection (_parivārya viṣīdati_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एते इति । तारप्रभृतयः सचिवाः पुरवासिजनश्च परिवार्य त्वां संवेष्ट्य  
+विषीदन्ति, विषीदति वचनविपरिणामेन पूर्वत्राप्यन्वयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2450,6 +3614,11 @@ sinking down, why do not you mind them? [4-25-45b, 46]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And love shall make our spirits gay.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2494,6 +3663,17 @@ woods in voluptuousness." Thus Tara mourned for Vali. [4-25-47]
 
 “Dismiss these ministers as before (_yathā-puram_), O tamer of foes; thereafter let us all sport in the woods, ardent with love (_madanotkaṭāḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथापुरं यथापूर्वं क्रीडामहे । त्वया सहेति विललापेति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विसर्जयेति । हे अरिन्दम एतान् सचिवान् यथापुरं पूर्वमिव विसर्जय ततो  
+ऽनन्तरं मदनोत्कटा उत्कटमदनवत्यो वयं वनेषु क्रीडामहे, त्वया सहेति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2503,6 +3683,11 @@ woods in voluptuousness." Thus Tara mourned for Vali. [4-25-47]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Vánar dames raised Tára, drowned
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2543,6 +3728,17 @@ who are equally haggard by grief have lifted her up and took her away from the b
 
 Then the female monkeys, themselves emaciated with grief (_śoka-karśitāḥ_), raised up Tārā, who was thus lamenting and overwhelmed with sorrow for her husband (_pati-śoka-parīvṛtām_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विलपतीं विलपन्तीम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । पतिशोकपरीवृताम् अत एव एवं विलपतीं विलपन्तीं तारां वानर्यः  
+उत्थापयन्ति स्म
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2560,6 +3756,18 @@ Weeping Aṅgada places Vālin on the pyre, lights the sacred fire with counterc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In floods of sorrow, from the ground; 
+And Angad with Sugríva's aid,
+
+O'erwhelmed with anguish and dismayed, 
+Weeping for his departed sire,
+
+Placed Bali's body on the pyre: 
+Then lit the flame, and round the dead
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2603,6 +3811,17 @@ as his senses are deluged under grief. [4-25-49]
 
 Then, together with Sugrīva, that weeping Aṅgada, his senses overwhelmed by grief (_śokenābhiplutendriyaḥ_), placed his father upon the funeral pyre (_citām āropayām āsa_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पितरं पितृशरीरम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुग्रीवेणेति । सो ऽङ्गदः सुग्रीवेण सार्धं रुदन् सन् पितरं चितामारोपयामास  
+प्रापयामास, तत्र संस्थापयामासेत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2612,6 +3831,14 @@ Then, together with Sugrīva, that weeping Aṅgada, his senses overwhelmed by g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Paced slowly with a mourner's tread. Thus with full rites the funeral train.
+
+Performed the service for the slain, 
+Then sought the flowing stream and made
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2665,6 +3892,30 @@ other way round, called *apa savya pradakshiNa*.
 
 Then, having duly kindled the fire (_agniṃ vidhivad dattvā_), he performed the counterclockwise circumambulation (_apasavyaṃ cakāra ha_) around his father, who had set out upon the long journey (_dīrgham adhvānam_), his senses distraught.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपसव्यमपसव्यप्रदक्षिणम् ।
+
+विधिवद्देवांशत्वेन स्वयंज्ञातवेदत्वाज्ज्ञानवत् । तिर्यग्देहोचितविधिवदित्यर्थः । विधिवदग्निहोत्रविधिनैल्यर्थ इत्यन्ये ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तत इति । अपसव्यम् अप्रदक्षिणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । अपसव्यम् अप्रदक्षिणम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः आरोपणानन्तरम् अग्निं विधिवत् दत्त्वा संस्थाप्य दीर्घं  
+पथिकानिवर्तकम् अध्वानं प्रस्थितं पितरं वालिनं सो ऽङ्गदः अपसव्यं चकार  
+प्रदक्षिणेन परिक्रमणं चक्रे इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2674,6 +3925,11 @@ Then, having duly kindled the fire (_agniṃ vidhivad dattvā_), he performed th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Libations to the parted shade.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2717,6 +3973,17 @@ waters to offer water oblations to the departed soul. [4-25-51]
 
 Having duly cremated that Vālin (_saṃskṛtya vālinaṃ taṃ tu_), the foremost of monkeys came to the auspicious river of pure water (_śubha-jalāṃ śivām_) to offer water libations (_udakaṃ kartum_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+संस्कृत्येति । वालिनं वालिशरीरम् । उदकं कर्तुं जलतर्पणं कर्तुम् । नदीं किष्किन्धासमीपवर्तिनीम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+संस्कृत्येति । प्लवगर्षभाः वालिनं विधिवत् संस्कृत्य वह्निसंस्कारं  
+कारयित्वा उदकं कर्तुं दातुं नदीमाजग्मुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2726,6 +3993,16 @@ Having duly cremated that Vālin (_saṃskṛtya vālinaṃ taṃ tu_), the fore
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There, setting Angad first in place,
+
+The chieftains of the Vanar race, 
+With Tára and Sugríva, shed
+
+The water that delights the dead.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2771,6 +4048,32 @@ front, they have offered water oblations to the soul of Vali. [4-25-52]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, assembled there together with Sugrīva and Tārā, and placing Aṅgada in front (_aṅgadaṃ sthāpya cāgrataḥ_), they poured out water libations for Vālin (_siṣicur vāline jalam_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ततस्त इति । सुग्रीवतारासहिता इति । तारयापुदकदानं कुलाचारः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततस्ते सहितास्तत्र ह्यङ्गदं स्थाप्य चाग्रतः ।
+
+ततस्त इति । सुग्रीवतारासहिता इति । तारयाप्युदकदानं कुलाचारः
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमत्किष्किन्धाकाण्डे  
+पञ्चविंशः सर्गः ॥ २५ ॥
+
+ततस्त्विति । प्रकाशं प्रसिद्धं प्रदीप्य दग्ध्वा हरिः सुग्रीवः । अन्ये  
+पुरं प्रविविशुरित्यर्थसिद्धम् । यद्यपि निर्यगधिकरणरीत्या तिरश्चां न  
+शास्त्रविहितसंस्काराधिकारः, तथापि देवांशसम्भूतानां तिर्यगवस्थामात्रभाजां  
+वेदाघ्ययनसंयोगाद्देवक्षेत्रजातत्वात् संस्कारार्हतास्तीति बोध्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः सहिताः संघीभूताः सुग्रीवतारासहिताः ते वानरर्षभाः वालिनः  
+वालिने जलं सिषिचुः
 </details>
 </details>
 
@@ -2825,6 +4128,22 @@ great mighty Rama effectuated the funeral rites of Vali. [4-25-53]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Sharing their grief (_samāna-śokaḥ_) and becoming afflicted along with the afflicted Sugrīva, the mighty descendant of Kakutstha [Rāma] caused the funeral rites to be performed (_preta-kāryāṇy akārayat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रेतकार्याणि जलदानादिरूपाण्यकारयत् । तदितिकर्तव्यतामुपदिष्टवानित्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सुग्रीवेणेति । अनेन रामः सहैवागत इत्यवगम्यते ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुग्रीवेणेति । सुग्रीवेण समानशोकः काकुत्स्थो रामः दीनो भूत्वा सुग्रीवेण  
+प्रेतकार्याणि अकारयत्
 </details>
 </details>
 
@@ -2912,6 +4231,19 @@ took birth at the hest of Brahma.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, having cremated (_pradīpya_) that illustrious Vālin of foremost valor (_agrya-pauruṣam_), whose splendor equaled blazing fire and who had been slain by the arrow of the best of the Ikṣvākus, the monkey lord [Sugrīva] approached Rāma along with Lakṣmaṇa.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मित्यादि । मदनोत्कटाः उत्कटमदनाः ।  
+रामानु°—समानशोकः काकुत्स्थ इत्यनेन समानसुखदुःखित्वं सखित्वमित्येतत् प्रकटितं भवति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः प्रेतकृत्यसाधनानन्तरम् अग्र्यपौरुषम् अतिबलवन्तं प्रकाशं  
+प्रसिद्धम् इक्ष्वाकुवरेषुणा हतं तं वालिनं प्रदीप्य विधिवत्संदह्य  
+दीप्ताग्निसमौजसं सलक्ष्मणं रामं हरिः सुग्रीवः उपेयिवान् प्राप
 </details>
 </details>
 

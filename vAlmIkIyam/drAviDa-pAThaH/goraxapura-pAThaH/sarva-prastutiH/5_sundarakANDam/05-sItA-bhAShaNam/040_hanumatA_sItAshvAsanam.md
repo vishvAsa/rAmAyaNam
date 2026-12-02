@@ -84,6 +84,17 @@ spoke the following words beneficial to herself.
 
 Hearing the speech of that great-souled son of the Wind-god (_vāyusūnor mahātmanaḥ_), Sītā, resembling a daughter of the gods (_surasutopamā_), spoke words conducive to her own welfare (_ātmahitaṃ vākyam_):
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आत्महितम् आत्मदुःखोद्धारप्रयोजनम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हनुमद्वचनश्रवणानन्तरं हनुमन्तं प्रति सीतोक्तिमाह श्रुत्वेति । सीता  
+वाक्यमुवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -135,6 +146,17 @@ crop of grain is thrilled by receiving a rain."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Beholding you, a speaker of welcome tidings (_priyavaktāram_), I rejoice exceedingly (_samprahṛṣyāmi_), O monkey, just like the earth with its crops half-sprung (_ardhasaṃjātasasyā vasuṃdharā_) upon receiving rain (_vṛṣṭiṃ prāpya_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अर्धसंजातान्यर्थ वयःप्राप्तानि, ततः परं जलाभावादासन्नशोषानि सस्यानि यस्याः सा यथा दैवात्संपन्नवृष्ट्या संपन्नसस्या भवति । तथाहमपि प्राप्तजीवितनाशामृतोपमात्वद्दर्शनाद्गतजीवितेति भावः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदाकारमाह त्वामित्यादिभिः । वृष्टिं वर्षणं प्राप्य अर्धसंजातसस्या  
+वसुन्धरेव त्वां दृष्ट्वा प्रहृष्यामि
 </details>
 </details>
 
@@ -188,6 +210,16 @@ men. Show mercy on me and fulfill my desire."
 
 “Show compassion toward me (_tathā kuru dayāṃ mayi_) in such a way that I, with my desire fulfilled (_sakāmāham_), may touch (_saṃspṛśeyam_) that tiger among men (_puruṣavyāghram_) with limbs wasted by grief (_gātraiḥ śokābhikarśitaiḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सकामा तत्स्पर्शेच्छावती ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यथेति । सकामा उत्कटेच्छावती अहं यथा संस्पृशेयं तथा मयि दयां कुरु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -240,6 +272,33 @@ remembrance)."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And you should give Rāma this token of recognition (_abhijñānaṃ ca rāmasya dadyāḥ_), O best of monkey hosts (_harigaṇottama_): the reed-missile (_iṣīkām_) cast in wrath (_kopāt kṣiptām_) that destroyed one eye of the crow (_kākasya ekākṣiśātanīm_)—”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभिज्ञानं चूडामण्यात्मकं दद्या देहि । तथा कोपात्काकस्यैकाक्षिशातनीमिषीकां क्षित्त्वा काको रक्षित इत्यपरमभिज्ञानं दद्याः । श्रावयेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभिज्ञानं चेति । काकस्यैकाक्षिशातनीं क्षिप्ताम् इषीकाम्  
+इषीकतृणरूपमभिज्ञानं पूर्वोक्तं दद्याः । अन्यच्च वक्ष्यामीति भावः ।  
+तदेवाह मन इति । तिलके पूर्वतिलके प्रनष्टे सति । गण्डपार्श्वे गण्डस्थले  
+गण्डशैलपार्श्वे वा । मनः शिलायास्तिलकः मनः शिलाकृततिलकः । तत् मनः  
+शिलातिलकनिर्माणं स्मर्तुमर्हसि । इदमप्यभिज्ञानं दद्या इति योजना
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अर्धसञ्जातानि अर्धंवयःप्राप्तानि । ततः परं जलाभावादन्नशेषाणि सस्यानि यस्यास्सा । यथा दैवात्सम्पन्नवृष्ट्या सम्पन्नसस्या भवति तथा अहमपि प्राप्तजीवितनाशा अमृतोपमात्त्वद्दर्शनाद् धृतजीवितेति भावः ॥ ५।४०।२,३ ॥
+
+अभिज्ञानान्तरं दास्यामीत्याह अभिज्ञानमित्यादि । एकाक्षिशातनीं क्षिप्तामिषीकाम् इषीकामनु
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभिज्ञानमिति । अभिज्ञानं चूडामणिं रामस्य रामाय दद्याः अभिज्ञानान्तरमाह  
+काकस्य एकाक्षिनाशिनीमिषीकां चाभिज्ञानं दद्या कथयेरित्यर्थः
 </details>
 </details>
 
@@ -296,6 +355,22 @@ once, another mark with realgar was indeed painted by you on the side of my chee
 
 “—and [repeat to him]: ‘When my forehead-mark had been effaced (_praṇaṣṭe tilake_), a mark of red arsenic (_manaḥśilāyās tilakaḥ_) was painted by you at the side of my cheek (_gaṇḍapārśve niveśitaḥ_); that indeed you ought to remember (_taṃ kila smartum arhasi_)!’”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथाभिज्ञानान्तरमाह संदेशरूपेण-मनःशिलाया इति । पूर्वतने तिलके नष्टे सति त्वया रामेण मम गण्डपार्श्वे मनःशिलातिलको निवेशितः, तं किल । स्वकृततिलकमित्यर्थः । स्मर्तुमर्हसि । इति मयोक्तमिति ब्रूहीति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तिलके प्रनष्टे मनश्शिलायास्तिलकः त्वया गण्डपार्श्वे निवेशितः किल, तं स्मर्तुमर्हसीत्यभिज्ञानं च रामस्य रामाय दत्तं भवतीति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मनः शिलाया इति । मम तिलके प्रनष्टे सति मनश्शिलायास्तिलकः गण्डपार्श्वे  
+गण्डैकदेशे निवेशितः तं तिलकं स्मर्तुमर्हसि इदमप्यभिज्ञानं दद्या इति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -351,6 +426,16 @@ of Universe, ignore Seetha who was taken away and now staying in the midst of th
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘How do you, who are so valorous (_sa vīryavān_), calmly suffer (_samanumanyase_) Sītā to have been abducted (_hṛtām_) and to dwell in the midst of rākṣasas (_vasantīṃ rakṣasāṃ madhye_), O you who equal Mahendra and Varuṇa (_mahendravaruṇopama_)?’”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ केवलसंदेशान्तरमाह-स वीर्यवानिति । अनुमन्यसे । सहस इत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स रामस्त्वं हृतां सीतां कथं समनुमन्यसे सहसे
 </details>
 </details>
 
@@ -412,6 +497,23 @@ me. Seeing this in my distress, I have been getting delighted, as though I have 
 
 “‘This divine crest-jewel (_eṣa cūḍāmaṇir divyaḥ_) has been carefully guarded by me (_mayā suparirakṣitaḥ_); gazing upon it in my calamity (_vyasane_), I rejoice as though beholding you yourself (_tvām iva_), O sinless one (_anagha_)!’”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिव्य एष चूडामणिरेतावत्कालं सुपरिरक्षितः, एतं व्यसने त्वामिव दृष्ट्वा प्रहृष्यामि । एतत्संनिधाने रक्षोभिभवासंभवादिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एष ति । प्रहृष्यामीति । अस्य चूडामणेस्त्वया बहुशो लालितत्वेन  
+त्वत्स्मारकत्वादिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एष इति । एषः पित्रा दत्तः चूडामणिः मया संरक्षितः । तत्र हेतुः व्यसने  
+राक्षसकर्तृकपीडायां सत्यां त्वामिव एतं मणिं दृष्ट्वा प्रहष्यामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -457,6 +559,18 @@ not be able to survive henceforth."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘This glorious, water-born gem (_eṣa śrīmān vārisambhavaḥ_) has now been surrendered by me for you (_niryātitaḥ mayā te_); hereafter (_ataḥ param_), overwhelmed by grief (_śokalālasā_), I shall not be able to live (_na śakṣyāmi jīvitum_).’”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स एष निर्यातितो दत्तः । त्वत्प्रत्यभिज्ञानार्थमिति शेषः । अतः शीघ्रमागसने एव कुशलम्, अन्यथा परमं दुःखमिति भावः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एष इति । वारिसंभवः एषः मणिः मया निर्यातितः त्वत्प्रत्यभिज्ञानार्थं  
+प्रेषितः अतः परम् अवधिकालादुत्तरं शोकलालसा शोकाक्रान्तचित्ताहं जीवितुं न  
+शक्ष्यामि
 </details>
 </details>
 
@@ -513,6 +627,23 @@ and also the words of horrible female demons; which pierce my heart."
 
 “‘Unbearable sorrows (_asahyāni duḥkhāni_), heart-piercing words (_vācaś ca hṛdayacchidaḥ_), and dwelling amidst rākṣasas (_rākṣasaiḥ saha saṃvāsam_) I endure only for your sake (_tvatkṛte marṣayāmy aham_).’”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वत्कृते त्वत्प्राप्तिप्रत्याशया । मर्षयामि सहामि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+असह्यानीति । त्वत्कृते त्वत्प्राप्त्याशया ॥ ५।४०।९,१० ॥
+
+विपद्यन्तमिति पाठे क्लिश्यन्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+असह्यानीति । त्वत्कृते त्वत्प्राप्तिनिमित्तं दुःखादीनि मर्षयामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -564,6 +695,11 @@ I will not survive without you, after a month."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘I shall sustain my life (_dhārayiṣyāmi jīvitam_) for one month (_māsaṃ tu_), O destroyer of foes (_śatrusūdana_); beyond a month (_māsād ūrdhvam_) I shall not live bereft of you (_tvayā hīnā_), O prince (_nṛpātmaja_)!’”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धारयिष्यामीति । मासादूर्ध्वम् अवधिभूतदिनात्परं न जीविष्ये जीवितास्मि
 </details>
 </details>
 
@@ -621,6 +757,18 @@ Hearing that you are causing a delay, I will not survive even for a moment."
 
 “‘Fierce is this king of the rākṣasas (_ghoro rākṣasarājo &#x27;yam_), and his gaze toward me is not benign (_dṛṣṭiś ca na sukhā mayi_); and were I to hear that you are delaying (_tvāṃ ca śrutvā viṣajjantam_), I would not live even a moment (_na jīveyam api kṣaṇam_)!’”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यतोऽयं घोरस्तस्य दृष्टिश्च, चाद्बुद्धिः, न सुखा अधिकालार्ध्वकृतविनाशनिश्चया, अतस्तत्पूर्वमेव मरणौचित्यादवधिकालस्याधिकत्वेऽपि मासादूर्ध्वमेव न जीविष्यामि । किं च त्वां विषज्जन्तं विलम्बं कुर्वन्तं यदि शृणुयां तदा तथा श्रुत्वा मासादर्वागेव क्षणमपि न जीवेयमित्युक्तमिति ब्रूहीति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+घोर इति । अयं राक्षसराजः घोरः अतिक्रूरः अत एव मयि सुखासुखहेतभूता  
+दृष्टिर्न हन्तुमेवेच्छतीत्यर्थः । एतेन जीवनं दुर्लभमिति सूचितम् ।  
+हेत्वन्तरमाह विषज्जन्तं त्वां श्रुत्वा क्षणमपि न जीवेयं जीवितुमिच्छेयम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -675,6 +823,11 @@ with a great splendour, spoke (as follows):
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing Vaidehī&#x27;s piteous speech (_vaidehyā vacanaṃ karuṇam_) spoken with tears (_sāśrubhāṣitam_), Hanūmān of mighty splendor (_mahātejāḥ_), son of the Wind-god (_mārutātmajaḥ_), then spoke:
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वैदेह्या इति । हनूमानब्रवीत्
 </details>
 </details>
 
@@ -751,6 +904,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “You have somehow been found (_dṛṣṭā kathaṃcid bhavatī_); this is no time to lament (_na kālaḥ paridevitum_)! Within this very hour (_imaṃ muhūrtam_) you shall behold the end of your sorrows (_duḥkhānām antaṃ drakṣyasi_), Ospirited lady (_bhāmini_)!”
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इमं मुहूर्तम् अस्मिन्मुहूर्ते
 </details>
 </details>
 
@@ -849,6 +1007,22 @@ the cruel Ravana along with his relatives, Rama and Lakshmana will take you to t
 
 “And having slain in battle the rākṣasa Rāvaṇa together with his kinsmen (_hatvā tu samare rakṣo rāvaṇaṃ sahabāndhavaiḥ_), the two Rāghavas will lead you back to their own city (_svāṃ purīṃ prati neṣyataḥ_), O large-eyed lady (_viśālākṣi_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वथा त्वत्प्राप्तिचिन्तैवास्ते इत्याह-स त्विति ।  
+५२ ॥ सौमित्रिणा समः कश्चित् । कोऽपि नास्तीति शेषः ।  
+५३ ॥ मत्सङ्गमकालमात्रं मया रामस्य यः संगमस्तत्कालमात्रम् । प्रतीक्षस्वेत्यर्थः ।  
+५४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीये आदिकाव्ये सुन्दरकाण्ड एकोनचत्वारिंशः सर्गः ।  
+आत्महितमात्मदुःखोद्धारप्रयोजनम् ।  
+११ ॥ वचनमु-
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह त्वदित्यादिभिः । अयं पूर्वमपि पठितो व्याख्यातश्च  
+एवमुत्तरश्लोका अपि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -903,6 +1077,12 @@ recognise and which creates pleasure to him."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Yet, O blameless lady (_anindite_), you ought to give me once more (_bhūyas tvaṃ dātum arhasi_) such a token of recognition (_yat tv abhijñānam_) as Rāma will unmistakably recognize (_rāmo vijānīyāt_) and as will awaken joy in him (_prītisaṃjananam tasya_).”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदिति । प्रीतिसंजननं प्रीत्युत्पादकं यदभिज्ञानं भूयो विजानीयात् तत् त्वं  
+भूयो दातुमर्हसि
 </details>
 </details>
 
@@ -970,6 +1150,12 @@ jewel for my hair, Rama will trust your words."
 
 She replied: “Why, the supreme token of recognition (_abhijñānam uttamam_) has already been given by me (_dattam evāho mayā_)! For upon carefully beholding this ornament alone (_etad eva hi dṛṣṭvā yatnena bhūṣaṇam_), O Rāma&#x27;s envoy—”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । उत्तममभिज्ञानं भूषणं मया दत्तमेव अतः एतदेव दृष्ट्वा रामस्य  
+श्रद्धेयं तव वाक्यं भविष्यति इति सा सीता अब्रवीत् । सार्थश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1021,6 +1207,11 @@ salutation to Seetha by bowing his head and has set off to go.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “—your speech, O heroic Hanūmān, will be fully worthy of belief (_śraddheyaṃ vākyaṃ tava vīra bhaviṣyati_) to Rāma (_rāmasya_).” Taking that peerless jewel (_sa taṃ maṇivaraṃ gṛhya_), the glorious best of leapers (_śrīmān plavagasattamaḥ_)—
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स हनूमान् गमनायोपचक्रमे । अर्धद्वयमेकान्वयि
 </details>
 </details>
 
@@ -1082,6 +1273,19 @@ in her face filled with tears.
 **20:** —bowed his head in salutation to the princess (_praṇamya śirasā devīm_) and prepared to depart (_gamanāya upacakrame_). Beholding that monkey troop-leader (_tam avekṣya hariyūthapam_) roused with energy for his upward leap (_utpātakṛtotsāham_)—
 
 **21:** —growing in bulk (_vardhamānam_) and of mighty impetus (_mahāvegam_), Janaka&#x27;s daughter (_janakātmajā_), dejected (_dīnā_) and her face filled with tears (_aśrupūrṇamukhī_), spoke in a voice choked with sobs (_bāṣpagadgadayā girā_):
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उत्पातकृतोत्साहम् उत्पाते उत्पतने कृतोत्साहम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । उत्पाते सागरोत्प्लवने कृतः उत्साहो येन अत एव वर्धमानं हनूमन्तम्  
+अश्रुपूर्णमुखी जनकात्मजा उवाच । सार्धश्लोक एकान्वयी ॥ ५।४०।२०,२१ ॥
+
+तद्वचनाकारमाह हनूमन्निति । हे हनूमन् अनामयं कुशलं रामादीन् ब्रूयाः
 </details>
 </details>
 
@@ -1145,6 +1349,16 @@ lions, of Sugreeva together with his ministers and of all other."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O Hanūmān, to the two lion-like brothers Rāma and Lakṣmaṇa (_siṃhasaṃkāśau bhrātarau rāmalakṣmaṇau_), and to Sugrīva together with his ministers (_sahāmātyam_)—to all of them speak my inquiry of good health (_sarvān brūyā anāmayam_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये सुन्दरकाण्डे चत्वारिंशः सर्गः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यथेति । अयं पूर्वं व्याख्यातः
 </details>
 </details>
 
@@ -1260,6 +1474,11 @@ and also about the threatening attitude of these female-demons. Have a happy jou
 
 “And having gone into Rāma&#x27;s presence (_rāmasya gataḥ samīpam_), report (_brūyās tu_) this fierce surge of my grief (_idaṃ ca tīvraṃ mama śokavegam_) and the menacing threats of these rākṣasas (_rakṣobhir ebhiḥ paribhartsanaṃ ca_); and may your journey be auspicious (_śivaś ca te &#x27;dhvāstu_), O foremost of monkey heroes (_haripravīra_)!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इदमिति । रामस्य समीपं गतस्त्वं मम शोकवेगं रक्षोमिः परिभर्त्सनं च ब्रूयाः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1335,6 +1554,23 @@ intellectually sought the northern direction.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 That monkey (_sa kapiḥ_), having had her message communicated by the princess (_rājaputryā prativeditārthaḥ_), his purpose accomplished (_kṛtārthaḥ_) and his heart filled with joy (_parihṛṣṭacetāḥ_), reflected that only a small remainder of his task was left (_tad alpaśeṣaṃ prasamīkṣya kāryam_) and went in thought toward the northern quarter (_diśaṃ hy udīcīṃ manasā jagāma_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । अल्पावशेषम् अल्पावशिष्टम् । प्रसमीक्ष्य विचार्य
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अल्पावशेषम् अल्पावशिष्टम् । प्रसमीक्ष्य विचार्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । राजपुत्र्याः प्रतिपादितः उक्तः अर्थो यस्मै अत एव कृतार्थः अत एव  
+परिहृष्टचेताः स हनूमान् कार्यम् अल्पशेषं किञ्चिदवशिष्टं प्रसमीक्ष्य  
+विचार्य उदीचीं दिशं मनसा जगाम
 </details>
 </details>
 

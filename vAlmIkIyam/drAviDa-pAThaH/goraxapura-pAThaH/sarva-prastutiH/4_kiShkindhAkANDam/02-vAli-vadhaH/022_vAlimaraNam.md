@@ -43,6 +43,12 @@ Reviving briefly as his breath ebbs away, the dying Vālin beholds his victoriou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+There breathing still with slow faint sighs 
+Lay Báli on the ground: his eyes,
+</details>
+
 <details><summary>मूलम्</summary>
 
 वीक्षमाणस्तु मन्दासुः सर्वतो मन्दमुच्छ्वसन् ।  
@@ -85,6 +91,24 @@ firstly saw his brother Sugreeva afore him. [4-22-1]
 
 Looking all around (_vīkṣamāṇas tu sarvataḥ_) with ebbing life-breath (_mandāsuḥ_) and breathing faintly (_mandam ucchvasan_), [Vālin] at the very first (_ādāv eva tu_) beheld his younger brother Sugrīva (_sugrīvam anujam_) standing in front [of him] (_agrataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वतो वीक्षमाणः स आत्मजस्याग्रतः स्थितं सुग्रीवमेवादौ ददर्श ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वीक्षमाण इति । सर्वतो वीक्षमाण इत्यादिना वालिजीवस्य प्रतीयमानत्वेप्यमोघरामबाणघातेन मरणस्य निश्चितत्वात् पूर्वसर्गे "संस्कार्यो हरिराजः" इति हनुमदुक्तेर्न दोषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वाल्युक्तिमुपक्रमते वीक्षमाण इति । मन्दासुः शिथिलप्राणः अत एव  
+मन्दमुच्छ्वसन् सर्वतो वीक्षमाणः अवलोकयन् वाली आदौ प्रथममग्रतः स्थितं  
+सुग्रीवं ददर्श । तत्काले वालिप्राणसत्त्वे ऽपि संस्कार्यो हरिराजो ऽयमिति  
+हनुमदुक्तिर्न विरुध्यते प्राणहारकरामबाणविद्धत्वेन मरणनिश्चयात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -94,6 +118,15 @@ Looking all around (_vīkṣamāṇas tu sarvataḥ_) with ebbing life-breath (_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Damp with the tears of death, he raised, 
+On conquering Sugríva gazed,
+
+And then in clearest speech expressed 
+The tender feelings of his breast;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -137,6 +170,24 @@ amicably spoke this to him in an unambiguous tone. [4-22-2]
 
 Addressing in a clear voice (_ābhāṣya vyaktayā vācā_) that victorious Sugrīva (_prāptavijayam_), lord of the leapers (_plavageśvaram_), Vālin spoke this affectionately (_sasneham_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवममोघरामशराभिघातेन मोहसमाविष्टं वालिनं मृतं निश्चित्य संस्कारादिकरणाय  
+त्वरमाणे हनुमति दैवात्किञ्चित्समाश्वस्तो वाली कर्तव्यभागं नियच्छति  
+द्वाविंशे वीक्षमाण इत्यादि । मन्दासुः अल्पप्राणः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तमिति । आभाष्य सम्बोध्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । प्लवगेश्वरो वाली प्राप्तविजयं सुग्रीवं व्यक्तया वाचा आभाष्य  
+संबोध्य सस्नेहमिदमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -146,6 +197,12 @@ Addressing in a clear voice (_ābhāṣya vyaktayā vācā_) that victorious Sug
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Not to my charge, Sugríva, lay 
+Thine injuries avenged to-day;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -189,6 +246,37 @@ forcibly hauled into this futurity owing to my impropriety and obduracy. [4-22-3
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O Sugrīva, you ought not to hold me in fault (_doṣeṇa na māṃ gantum arhasi_) on account of my offense (_kilbiṣāt_), since I was forcibly (_balāt_) dragged along (_kṛṣyamāṇam_) by an inevitable (_bhaviṣyeṇa_) delusion of mind (_buddhimohena_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+२ ॥ हे सुग्रीव, मां किल्बिषात्प्राग्भवीयदुष्कृतवशाद्भवष्येण भविष्यतावश्यंभाविना बुद्धिमोहेन त्वयि शत्रुबुद्धिरूपेण बलात्कृष्यमाणं मां ज्ञात्वा त्वं दोषेण स्वापकारदोषवत्त्वेन मां गन्तुमवगन्तुं नार्हसि ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सुग्रीवेति । किल्बिषात् राज्यविवासनदारहरणरूपकिल्बिषाद्धेतोः । मां दोषेण गन्तुं दोषसहितं ज्ञातुं नार्हसि, किंतु भविष्येण भाविफलेन हेतुना जातेन बुद्धिमोहेन बलात्कृष्यमाणं मां गन्तुमर्हसि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुग्रीवेति । किल्बिषात् राज्यविवासनदारहणरूपकिल्बिषाद्धेतोः मां दोषेण  
+गन्तुं दोषसहितं ज्ञातुं नार्हसि, किन्तु भविष्येण भाविफलेन हेतुना जातेन  
+बुद्धिमोहेन बालात्कृष्यमाणं मां गन्तुमर्हसि
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सुग्रीवेति । किल्बिषात् राज्यविवासनदारापहरणकिल्बिषाद्धेतोः मां दोषेण गन्तुं दोषसहितं ज्ञातुं नार्हसि, किन्तु भविष्येण भाविफलेन हेतुना जातेन बुद्धिमोहेन बलात्कृष्यमाणं मां ज्ञातुमर्हसीति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह सुग्रीवेति । हे सुग्रीव किल्बिषात्  
+मत्कर्तृकस्वविषयकदोषाचरणं संस्मृत्य दोषेण विशिष्टं मां गन्तुं बोद्धुं  
+नार्हसि । तत्र हेतुः भविष्येण भविष्यता बुद्धिमोहेन बुद्धेर्मोहकेन तव  
+प्रारब्धभोगेनेत्यर्थः, बलात् कृष्यमाणं स्ववशे प्राप्यमाणं मां  
+गन्तुमर्हसि । एतेनायं मद्विरोधीति बुद्धिं त्यजेति सूचितम्
 </details>
 </details>
 
@@ -246,6 +334,39 @@ therefore the amity seemly to brothers has cropped up otherwise. [4-22-4]
 
 I think, dear brother (_tāta_), that happiness (_sukham_) was not ordained (_na vihitam_) for the two of us simultaneously (_yugapat_); for that brotherly affection (_sauhārdaṃ bhrātṛyuktam_) has turned out otherwise (_jātam anyathā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३ ॥ कार्यानुमितं कर्मप्राबल्यं दर्शयति—युगपदिति । भ्रातृयुक्तं भ्रात्रोर्युक्तमुचितं सौहार्दं सुखं च राज्यसुखं चावयोः कर्मणा युगपन्न विहितमिति मन्ये, यतस्तदिदमुचितमपि सौहार्दं सुखं चान्यथा जातम् । विघटितमित्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+युगपदिति । आवयोः भ्रात्रोः भ्रातृयुक्तं भ्रातृत्वप्रयुक्तम् । सौहार्दं सुखं राज्यसुखं च । एतदुभयं दैवेनयुगपन्न विहितम् । मन्ये ध्रुवम् । अन्ययमेतत् । तदिदं दैवकृतं युगपद्विधानम् । अन्यथा न हि अन्यप्रकारं न भवति हि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+युगपदिति । आवयोः भ्रात्रोः भातृयुक्तं भ्रातृत्वप्रयुक्तं सौहार्दं सुखं  
+राज्यमुखं च । एतदुभयं दैवेन युगपन्न विहितं मन्ये ध्रुवम् । अव्ययमेतत् ।  
+तदिदं दैवकृतं युगपदविधानम् अन्यथा न हि अन्यप्रकारं न भवति हि
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मन्य इत्येतदव्ययम् । यः आवयोः भ्रातृसौहार्दं भ्रातृत्वप्रयुक्तं सुखं राज्यसुखं च तदुभयं दैवेन युगपन्न विहितं मन्ये ध्रुवम्, तदिदं दैवकृतं युगपदविधानम् अन्यथा नहि अन्यप्रकारं न भवति हीति ॥ ४।२२।४,५ ॥
+
+जीवितमिति । अगर्हितं यशः वाली केनाप्यवध्यो ऽप्रधृष्यश्चेति प्रसिद्धं यशः ॥ ४।२२।६,७ ॥
+
+सुषेणेति । अर्थसूक्ष्मविनिश्चये दुर्जयकार्यनिश्चय इत्यर्थः । औत्पातिके उत्पातोद्भवज्ञान इत्यर्थः । सर्वतः परिनिष्ठिता सर्वत्र चतुरेत्यर्थः । यदेषेति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह-- युगपदिति । हे तात यस्मात् आवयोः सुखं युगपत्  
+एककालावच्छेदेन न विहितं ब्रह्मणा लिखितं तत्तस्माद्धेतोः भ्रातृयुक्तं  
+भ्रात्रोः उचितम् इदं लोके प्रसिद्धं सौहार्दमन्यथा जातमित्यहं मन्ये
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -255,6 +376,21 @@ I think, dear brother (_tāta_), that happiness (_sukham_) was not ordained (_na
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But rather blame resistless Fate 
+That urged me on infuriate.
+
+Fate ne'er agreed our lives to bless 
+With simultaneous happiness:
+
+To dwell like brothers side by side 
+In tender love was still denied.
+
+The Vánars' realm is thine to-day: 
+Begin, O King, thy rightful sway;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -307,6 +443,25 @@ his nobility high up, as an unrivalled champion and even as an elderly brother.
 
 Assume this very day (_pratipadya tvam adyaiva_) the sovereignty over these forest-dwellers (_rājyam eṣāṃ vanaukasām_), and know that I too am departing this very day (_adyaiva gacchantam_) to the abode of Vaivasvata [Yama] (_vaivasvatakṣayam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+४ ॥ अथ रामशरक्षीणपापत्वात्प्राप्तदिव्यप्रकृतिः स्वयमेव सुग्रीवाय स्वानन्तरं प्राप्तं राज्यं ददाति—प्रतिपद्येति । प्रतिपद्यस्वेत्यर्थः । वैवस्वतक्षयं यमगृहम् । ननु राजनि मृते तत्पुत्र एव राज्याधिकारी, न तु तत्कनीयान्भ्रातेति चेन्न । पुत्रस्य बालत्वेन राज्यरक्षणासामर्थ्याद्बलवदाश्रितत्वाच्च पुत्रनाशो मा भूदिति तथोक्तेः । भगवता रामेणापि राज्यरक्षणासामर्थ्येनाङ्गदस्य सुग्रीवोऽभिषिक्तो राज्ये । यौवराज्ये चाङ्गदः । सुग्रीवानन्तरं त्वङ्गदस्यैव राज्याधिकारः, न तु सुग्रीवपुत्राणामज्येष्ठपुत्रत्वादित्याहुः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रतीति । प्रतिपद्य, पालयेति शेषः । यद्वा प्रतिपद्य प्राप्नुहि । इयन्तोऽयम् । वैवस्वतक्षयं यमगृहम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रतिपद्येति । वैवस्वतक्षयं कालरहितस्थानमित्यर्थः, अद्यैव गच्छन्तं मां  
+विद्धि जानीहि अतः वनौकसां राज्यमद्यैव प्रतिपद्यस्व प्रतिपद्य प्राप्नुहि  
+। न च राजपुत्रसत्त्वे भ्रातुः राज्यानौचित्यात् कथमेवमुक्तमिति वाच्यं,  
+बिलप्रविष्टवालिमरणनिश्चये तदानीं वालिपुत्रस्याभावात् सुग्रीवस्य  
+प्राप्तराज्यत्वेन नवीनराज्यत्वाभावेनादोषात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -316,6 +471,18 @@ Assume this very day (_pratipadya tvam adyaiva_) the sovereignty over these fore
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+for I must go at Yama's call 
+To sojourn in his gloomy hall;
+
+Must part and leave this very hour 
+My life, my realm, my kingly power,
+
+And go instead of these to gain 
+Bright glory free from spot and stain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -354,6 +521,22 @@ and even the unenviable glory which adduces that 'Vali is unkillable,' right awa
 
 For I now swiftly (_tūrṇam_) relinquish (_prajahāmi_) my life (_jīvitaṃ ca_), my kingdom (_rājyaṃ ca_), my vast royal fortune (_śriyaṃ ca vipulām_), and my blameless renown (_agarhitaṃ yaśaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+५ ॥ अगर्हितं यशः प्रशस्तं यशो वाली केनाप्यवध्य इत्येवम् । तच्च प्रजहामि । एकेनैव शरेण रामहतत्वादिति प्राञ्चः । अन्ये तु—चस्त्वर्थे यश इत्युत्तरं बोध्यः । अगर्हितं यशस्तु प्राप्नोमीति शेषः । वाली भगवता रामेण च्छन्नेन हत इत्येवंरूपं च यश इत्याहुः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+जीवितमिति । अगर्हितं यशः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जीवितमिति । एषो ऽहं जीवितादिकमगर्हितमनिन्दितं प्रशस्तमित्यर्थः, यशश्च  
+प्रजहामि त्यजामि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -371,6 +554,12 @@ Entrusting the weeping young Aṅgada to Sugrīva's paternal care, Vālin predic
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now at thy hands one boon I seek 
+With the last words my lips shall speak,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -419,6 +608,33 @@ infeasible. [4-22-7]
 
 “Yet in this [dying] condition (_asyām avasthāyām_), O hero (_vīra_), whatever word I shall speak (_vakṣyāmi yad vacaḥ_), even though it be difficult to perform (_yady apy asukaram_), O king, you ought indeed to fulfill it (_kartum eva tvam arhasi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+६ ॥ अस्यामवस्थायां चरमदशायां यद्यप्यसुकरं मयात्यन्तमपकृतत्वात्, तथापि कर्तुमर्हस्येवेति योजना । सात्त्विकत्वात्सात्त्विकसमाश्रयणाच्चेत्याशयः । स्वयं राज्यस्य दत्तत्वाद्रराजन्निति संबोधनम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नियच्छति द्राविंशो-वीक्षमाण इत्यादि । मन्दासुः अल्पप्राणः ।  
+१ ॥ रामानु०-नन्वश्र वीक्षमाण इत्यादिना वालिनो जीवनं प्रतीयते । पूर्वसर्गे मरणोत्तरकालीनसंस्कारादिविधानं हनुमता कथमुच्यत इति चेत् अमोघरामबाणाभिघातेन मोहसमाविष्टं वालिनं मृतं निश्चित्य तथोक्तवानिति न दोषः ।  
+१ ॥ तमिति । आभाष्य सम्बोध्य ।  
+अस्यामवस्थायां चरमावस्थायां यद्वचो वक्ष्यामि एतद्यप्यसुकरं तथाप्यवश्यं कर्तुमर्हसि । मदुक्तरीत्या राजा भवेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्यां त्वहमवस्थायां वीर वक्ष्यामि यद्वचः ।
+
+अस्यामवस्थायां चरमावस्थायां यद्वचो वक्ष्यामि एतद्यद्यप्यसुकरं  
+तथाप्यवश्यं कर्तुमर्हसि । मदुक्तरीत्या राजा भवेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अस्यामिति । हे वीर हे राजन् अस्यामासन्नमरणायामवस्थायाम् असुकरमपि यद्वचः  
+यदि वक्ष्यामि तदा तत् कर्तुं त्वमर्हसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -428,6 +644,21 @@ infeasible. [4-22-7]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, though it be no easy thing, 
+perform the task I give thee, King.
+
+This son of mine, no foolish boy, 
+Worthy of bliss and nursed in joy,--
+
+See, prostrate on the ground he lies, 
+The hot tears welling from his eyes--
+
+The child I love so well, more sweet 
+Than life itself, for woe unmeet,--
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -476,6 +707,23 @@ comforts, though a boy he is mannerly, and who with his tear-filled face fallen 
 
 Behold (_paśya_) this Aṅgada fallen upon the ground (_bhūmau patitam_) with his face filled with tears (_bāṣpapūrṇamukham_)—worthy of happiness (_sukhārham_), reared in comfort (_sukhasaṃvṛddham_), a boy in years yet not childish in mind (_bālam enam abāliśam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+७ ॥ तदेवाह—सुखार्हमिति । अबालिशं समर्थम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सुखार्हमिति । वयसा बालमप्यबालिशं बालबुद्धिरहितम् ॥ ममेति । प्राणैः प्राणेभ्यः । मम पुत्रं त्वम् औरसम् पुत्रमिव पश्येति संबन्धः ।  
+टी०-अबा लिशं विवेकिनम् । प्राणैः प्राणेभ्यः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुखार्हमिति । सुखार्हं सुखयोग्यमत एव सुखसंवृद्धमबालिशं  
+सुबुद्धिमित्यर्थः, बाष्पपूर्णमुखं भूमौ पतितमङ्गदं बालं पश्य
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -485,6 +733,12 @@ Behold (_paśya_) this Aṅgada fallen upon the ground (_bhūmau patitam_) with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To him be kindly favour shown: 
+O guard and keep him as thine own.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -528,6 +782,23 @@ foster him as if he is your own son, with no resources becoming sparse in every 
 
 Guard (_paripālaya_) in every way (_sarvataḥ_) this son of mine, dearer to me than my own life-breaths (_mama prāṇaiḥ priyataram_), as though he were a son born of your own loins (_putram ivaurasam_)—bereft of me (_mayā hīnam_), yet not bereft of his welfare (_ahīnārtham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+८ ॥ प्राणैः प्राणेभ्यो मम पुत्रं स्वमौरसं पुत्रमिवाहीनार्थमक्षीणैहिकसकलप्रयोजनं यथा तथा सर्वतः सर्वत्र देशे काले च पालय । स्वानन्तरमस्यैव राज्यं देहीति व्यङ्ग्यम् ।
+
+९ ॥ पालनप्रकारमेव दर्शयति—त्वमपीति । सर्वत्र भवेति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दर्शनप्रयोजनमाह ममेति । प्राणैः प्राणेभ्यः प्रियतरं मया हीनं मम औरसं  
+पुत्रं स्वस्यौरसं पुत्रमिव अहीनार्थं यथा भवति तथा सर्वतः सर्वप्रकारेण  
+परिपालय
+
+परिपालनप्रकारं वदन्नाह त्वमिति । अहमिव त्वमपि अस्य अङ्गदस्य  
+पित्रादिर्भवेति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -537,6 +808,15 @@ Guard (_paripālaya_) in every way (_sarvataḥ_) this son of mine, dearer to me
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Retain him ever by thy side, 
+His father, helper, friend, and guide.
+
+From fear and woe his young life save, 
+And give him all his father gave.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -580,6 +860,13 @@ protector from all sides, and also thus an assurer in fear. [4-22-10]
 
 You too are his father (_pitā_), his benefactor (_dātā_), and his protector in all respects (_paritrātā ca sarvaśaḥ_), and the giver of security amidst dangers (_bhayeṣv abhayadaś caiva_), just as I was (_yathāham_), O lord of the leapers (_plavageśvara_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मयेत्यादि । अस्य अङ्गदस्य दाता, वस्त्राभरणादीनामिति शेषः । सर्वतः  
+शत्रुभ्यः परित्राता । भयेष्वभयदः शत्रुपुत्रत्वेन  
+स्थानान्निष्कासनादिभयहेतुषु विषये अभयदः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -589,6 +876,33 @@ You too are his father (_pitā_), his benefactor (_dātā_), and his protector i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Tárá's son in time shall be 
+Brave, resolute, and famed like thee,
+
+And march before thee to the fight 
+Where stricken fiends shall own his might.
+
+While yet a tender stripling, fame 
+Shall bruit abroad his warrior name,
+
+And brigbtlv shall his glory shine 
+For exploits worthy of his line.
+
+Child of Sushen, my Tárá well 
+Obscurest lore can read and tell;
+
+And, trained in wondrous art, divines 
+Each mystery of boding signs.
+
+Her solemn warning ne'er despise, 
+Do boldly what her lips advise;
+
+For things to come her eye can see, 
+And with her words events agree.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -635,6 +949,13 @@ those demons he will be in your advance guard. [4-22-11]
 
 This glorious son of Tārā (_eṣa tārātmajaḥ śrīmān_), equal to you in valor (_tvayā tulyaparākramaḥ_), shall stand at your forefront (_agratas te bhaviṣyati_) in the slaying of those Rākṣasas (_rakṣasāṃ ca vadhe teṣām_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्परिपालने तवापि प्रयोजनं भवितेति बोधयन्नाह एष इति । त्वया  
+तुल्यपराक्रमः एष तारात्मजस्तेषां त्वदीप्सितवधानां रक्षसां वधे ते अग्रतो  
+ऽग्रे भविष्यति भविता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -644,6 +965,16 @@ This glorious son of Tārā (_eṣa tārātmajaḥ śrīmān_), equal to you in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And for the son of Raghu's sake 
+The toil and danger undertake: [^gr4_4_22_p1_n1] [^gr4_4_22_p1_n2]
+
+[^gr4_4_22_p1_n1]: Angad himself, being too young to govern, would be Yuvarája or heir- apparent.
+
+[^gr4_4_22_p1_n2]: Sushena was the son of Varuna the God of the sea,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -687,6 +1018,17 @@ Angada will undertake actions seemly for a son of mine. [4-22-12]
 
 Striding forth (_vikramya_) in battle (_raṇe_), this mighty (_balavān_), radiant (_tejasvī_), and youthful (_taruṇaḥ_) Aṅgada, son of Tārā (_tāreyaḥ_), shall accomplish deeds worthy of himself [and of me] (_anurūpāṇi karmāṇi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनुरूपाणि मदनुरूपाणि ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह अनुरूपाणीति । तरुणः बलवान् तारेयः एषः अङ्गदः रणे  
+विक्रम्य प्राप्य अनुरूपाणि मत्सदृशानि कर्माणि करिष्यति
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -704,6 +1046,12 @@ Vālin commends Tārā's infallible counsel, urges Sugrīva to fulfill Rāma's m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For breach of faith were grievous wrong, 
+Nor wouldst thou be unpunished long.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -730,6 +1078,37 @@ _________________
 
 “Moreover, this daughter of Suṣeṇa (_suṣeṇaduhitā ceyam_) is thoroughly accomplished (_sarvataḥ pariniṣṭhitā_) in the subtle determination of affairs (_arthasūkṣmaviniścaye_) and in diverse portents (_autpātike ca vividhe_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तारारक्षणं तत उपकारमादर्श्य सूचयति - सुषेणेति । तदुहिता तारा । अर्थानां मध्ये सूक्ष्मः परमदुर्ज्ञेयो योऽर्थस्तस्य निश्चये । औत्पातिके विविध नानाकारोत्पातसूचितापत्कालिकानुष्ठेयनिश्चये, सर्वत ऐहिकामुष्मिकनिश्चये च परिनिष्ठितातिसमर्था ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मयेत्यादि । अस्य अङ्गदस्य दाता, वस्त्राभरणादीनामिति शेषः । सर्वतः शत्रुभ्यः परित्राता । भयेष्वभयदः शत्रुपुत्रत्वेन स्थानान्निष्कासनादिभयहेतुषु विपये अभयदः ॥ ९-११ ॥ सुषेणेति । अर्थसूक्ष्मविनिश्चये सूक्ष्मार्थविनि श्चये । औत्पातिके उत्पातविषयज्ञाने च । परिनिष्ठिता सञ्जातनिष्ठा । समर्थेति यावत् ।  
+सर्वतः सर्वेष्वर्थेषु । अहीनार्थं परिपालय पूर्णकामं कुर्वित्यर्थः ॥ ९-११ ॥ सुषेणेति । अर्थसूक्ष्माविनिश्चये दुर्जयकार्यनिश्चय इत्यर्थः । औत्पातिके उत्पातोद्रवज्ञान इत्यर्थः । सर्वतः परिनिष्ठिता सर्वत्र चतुरत्यर्थः ॥ टी०-ननु समुद्रसञ्जाताया स्तारायास्सुषेण दुहितृत्वं कथमिति चेत् ? तत्र क्षीराब्धिमथनसमयोत्पन्नां तारां दृष्ट्वा सुषेणो वामं करमग्रहीत् वाली तु तारायाः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुषेणेति । अर्थसूक्ष्मविनिश्चये सूक्ष्मार्थविनिश्चये औत्पातिके  
+उत्पातविषयज्ञाने च । परिनिष्ठिता सञ्जातनिष्ठा, समर्थेति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुषेणेति । सुषेणदुहिता इयं तारा विविधे अनेकप्रकारके औत्पातिके  
+उत्पातकालोचिते अर्थसूक्ष्मविनिश्चये दुर्ज्ञेयार्थबोधने सर्वतः  
+सर्वप्रकारेण हि यतः परिनिष्ठिता अतिनिपुणा ऽस्तीति शेषः, अतः,  
+किंचित्तारामतमन्यथा न परिवर्तते भवति अतः एषा तारा यत्कर्तव्यं साधु  
+ब्रुयात् तत् मुक्तसंशयं यथा भवति तथा कार्यम् । श्लोकद्वयमेकान्वयि । एतेन  
+तारा ऽवश्यं रक्षणीयेति सूचितम् ॥ ४।२२।१३,१४ ॥
+
+राघवस्येति । राघवस्य कार्यं ते त्वया अविशङ्कया संदेहराहित्येन कर्तव्यं  
+हि यतः अकरणे अधर्मः मिथ्याप्रतिज्ञत्वादिपातकं स्यात्, अमानितः अवमानितो  
+रामस्त्वां हिंस्याच्च
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -739,6 +1118,12 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now, brother, take this chain of gold, 
+Gift of celestial hands of old,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -810,6 +1195,17 @@ contrary happens to her opinions, in the least. [4-22-14]
 
 “Moreover, this daughter of Suṣeṇa (_suṣeṇaduhitā ceyam_) is thoroughly accomplished (_sarvataḥ pariniṣṭhitā_) in the subtle determination of affairs (_arthasūkṣmaviniścaye_) and in diverse portents (_autpātike ca vividhe_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततः किं तत्राह - यदिति । तत्कार्यं त्यक्तसंशयं कार्यमनुष्ठेयम् । तदेव द्रढयति - नहीति । मदनुभवसिद्धमेतदिति भावः । अनेन त्रैवर्णिकेतरत्वेन तरुणत्वेनावश्यं कर्तव्यपुरुषान्तरस्वीकारायास्ताराया देवरत्वात्सुग्रीवस्य स्वीकारोऽप्यनुमत इति गम्यते ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+केनाप्यवध्यो वालीति प्रसिद्धं यशः ।  
+टी०-अबा अगर्हितं यशः वाली केनाप्य वध्योऽप्रधृष्यश्चेति प्रसिद्धं यशः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -864,6 +1260,21 @@ may even be punished for dishonouring him and your given word to him. [4-22-15]
 
 And the mission of Rāghava (_rāghavasya ca kāryam_) must be accomplished by you without hesitation (_aviśaṅkayā_); for in its non-performance there would be unrighteousness (_syād adharmo hy akaraṇe_), and if slighted (_amānitaḥ_), he would slay you (_tvāṃ ca hiṃsyāt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ भ्रात्रे वक्तव्यमुपदेशमाह - राघवस्येति । अकरणेऽधर्मः स्यात् । मिथ्याप्रतिज्ञत्वापत्तेरिति भावः । एवं पारलौकिकमनिष्टं प्रदर्श्यैहिकमपि तदाह - त्वां चेति । मामिव । धर्मभ्रष्टत्वादिति भावः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+इमामिति । संप्रजह्यान्मृते मयि मृतेसति श्रीरिमां काञ्चनीं मालां संप्रजह्यात् । ततः पूर्वमेव मयि जीवति गृहा णाति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राघवस्य चेति । विमानितः, राघव इति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -873,6 +1284,17 @@ And the mission of Rāghava (_rāghavasya ca kāryam_) must be accomplished by y
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Or when I die its charm will flee, 
+And all its might be lost with me.'
+
+The loving speech Sugríva heard. And all his heart with woe was stirred.
+
+Remorse and gentle pity stole 
+Each thought of triumph from his soul:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -923,6 +1345,32 @@ pendant, but Vali has to safeguard it without getting into an insulting touch of
 
 Put on (_ādhatsva_) this divine golden necklace (_imāṃ mālāṃ divyāṃ kāñcanīm_), O Sugrīva; for the exalted royal fortune (_udārā śrīḥ_) abiding in it would utterly depart (_samprajahyāt_) when I am dead (_mṛte mayi_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ राज्यानुमतिं क्रिययापि दर्शयति - इमां चेति । उदारा प्रशस्ता श्रीर्जयलक्ष्मीरस्यां स्थिता । महेन्द्रानुग्रहात् । हि यतो मृते मयि शवस्पर्शादीनां सा श्रीर्जह्यात् । अत इदानीमेवेमां गृहाणेति भावः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०—संप्रजह्याः संप्रजहि । शान्नुनिति शेषः ।  
+इतीति । दीनः अभूदिति शेषः । ग्रहग्रस्तः राहुग्रस्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इमामिति । सम्प्रजह्यान्मृते मयि मृते सति श्रीरिमां काञ्चनीं मालां  
+सम्प्रजह्यात् । ततः पूर्वमेव मयि जीवति गृहाणेति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इमामिति । हे सुग्रीव काञ्चनीं स्वर्णमयीं दिव्यामिमाम् इन्द्रदत्तां मालां  
+त्वमाधत्स्व हि यतः अस्यां मालायामुदारा अत्युत्कर्षां श्रीः  
+विजयादिलक्ष्मीः स्थिता, एतद्धारयिता विजयादिलक्ष्मीः प्राप्नोतीत्यर्थः ।  
+ननु यावज्जीवं त्वय्येव तिष्ठतु इत्यत आह मयि मृते सति श्रीः मालां  
+संप्रजह्यात् शवस्पर्शदोषात् त्यजेत् । मालां श्रीरिति चोभयान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -932,6 +1380,15 @@ Put on (_ādhatsva_) this divine golden necklace (_imāṃ mālāṃ divyāṃ k
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus fades the light when Ráhu mars 
+The glory of the Lord of Stars.
+
+All angry thoughts were staved and stilled 
+And kindly love his bosom filled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -990,6 +1447,20 @@ Head' is Raahu and the 'Dragon with Tail' is Ketu.
 
 Addressed thus by Vālin out of fraternal affection (_bhrātṛsauhṛdāt_), Sugrīva abandoned his joy [at victory] (_harṣaṃ tyaktvā_) and became dejected once more (_punar dīnaḥ_), like the lord of stars [the moon] seized by the planet [Rāhu] (_grahagrasta ivoḍurāṭ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इत्येवमिति । दीनः अभूदिति शेषः
+
+तदिति । तत् तदनन्तरम् । शान्तः त्यक्तवैरः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । वालिना भ्रातृसौहृदात् इत्येवमुक्तः सुग्रीवः हर्षं  
+रिपुवधजनितानन्दं त्यक्त्वा ग्रहग्रस्तः राहुपीडितः उडुराट् चन्द्र इव दीनः  
+द्रोहनिवृत्तिपूर्वकभ्रातृवधहेतुकदैन्यवान् अभवदिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -999,6 +1470,12 @@ Addressed thus by Vālin out of fraternal affection (_bhrātṛsauhṛdāt_), Su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His brother's word the chief obeyed 
+And took the chain as Báli prayed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1044,6 +1521,17 @@ given situation, Sugreeva has then taken that golden chain only when Vali author
 
 Pacified (_śāntaḥ_) by Vālin&#x27;s words and unwearyingly performing what was fitting (_kurvan yuktam atandritaḥ_), he, granted permission (_abhyanujñātaḥ_), accepted that golden necklace (_jagrāha mālāṃ tāṃ caiva kāñcanīm_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तद्वालिवचनात्तादृशवालिवचनेन शान्तः शान्तवैरो युक्तं भ्रातृस्नेहोचितदर्शनादिव्यवहारमतन्द्रितः कुर्वन्मालाम्रहणे वालिनाभ्यनुज्ञातो मालां जग्राह ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । वालिवचनात् शान्तः अत एव अतन्द्रितः स्वस्थचित्तः अभ्यनुज्ञातः स  
+सुग्रीवः युक्तं योग्यं तत् लोके प्रसिद्धं विलापादि कुर्वन् मालां जग्राह
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1061,6 +1549,19 @@ Prepared for the hereafter, Vālin delivers his final counsel of royal service t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On little Angad standing nigh 
+The dying hero fixed his eye,
+
+And, ready from this world to part, 
+Spoke the fond utterance of his heart: [^gr4_4_22_p3_n1] [^gr4_4_22_p3_n2]
+
+[^gr4_4_22_p3_n1]: A demon with the tail of a dragon, that causes eclipses by endeavouring to swallow the sun and moon.
+
+[^gr4_4_22_p3_n2]: The Lord of Stars is the Moon.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1108,6 +1609,18 @@ readying himself towards his end that is setting in, Vali affectionately spoke t
 
 Having given that golden necklace (_tāṃ mālāṃ kāñcanīṃ dattvā_) and beholding his son standing near (_dṛṣṭvā caivātmajaṃ sthitam_), [Vālin], fully prepared for the state hereafter (_saṃsiddhaḥ pretyabhāvāya_), spoke out of affection to Aṅgada (_snehād aṅgadam abravīt_):
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रेत्यभावाय संसिद्धः निश्चितमरण इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तामिति । ताम् इन्द्रदत्तां मालां दत्त्वा सुग्रीवायेति शेषः, प्रेत्यभावाय  
+परलोकप्राप्तये संसिद्धः कृतनिश्चयो वाली आत्मजमङ्गदं स्थितं दृष्ट्वा  
+स्नेहादब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1117,6 +1630,18 @@ Having given that golden necklace (_tāṃ mālāṃ kāñcanīṃ dattvā_) and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Let time and place thy thoughts employ: 
+In woe be strong, he meek in joy.
+
+Accept both pain and pleasure, still 
+Obedient to Sugríva's will.
+
+Thou hast, my darling, from the first 
+With tender care been softly nursed;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1169,6 +1694,23 @@ from now on..."
 
 “Attend today to place and time (_deśakālau bhajasvādya_), patiently enduring what is pleasant and unpleasant (_kṣamamāṇaḥ priyāpriye_); bearing joy and sorrow (_sukhaduḥkhasahaḥ_) at the proper season (_kāle_), be obedient to Sugrīva&#x27;s will (_sugrīvavaśago bhava_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अद्य मत्प्रयाणानन्तरं देशाकालौ भजस्व । गत्यर्था ज्ञानार्थाः । देशाकालौ  
+जानीहि । अस्मिन् देशे अस्मिन् काले च एवं वर्तितव्यम्, एवं न  
+वर्तितव्यमिति विवेचयेत्यर्थः । प्रियाप्रिये क्षममाणः प्रभोः  
+प्रियवचनवदप्रियवचनमपि सोढव्यमित्यर्थः । काले सुखदुःखसहः दुःखकाले सुखं  
+सुखकाले दुःखं च सहमान इत्यर्थः । सुग्रीववशगो भव सुग्रीवपरतन्त्रो भव ॥  
+४।२२।१९,२० ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह देशेति । प्रियाप्रिये वचने क्षममाणः तुल्यत्वेन मन्यमान  
+इत्यर्थः, अत एव सुखदुःखसहस्त्वं देशकालौ भजस्व विचारय अत एव काले अस्मिन्  
+समये सुग्रीववशगो भव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1178,6 +1720,12 @@ from now on..."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But harder days, if thou wouldst win 
+Sugríva's love, must now begin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1216,6 +1764,18 @@ it. [4-22-21]
 
 For as you, O mighty-armed one (_mahābāho_), were constantly indulged (_lālitaḥ satatam_) by me, Sugrīva will not highly regard (_na bahu manyate_) you if you comport yourself in that same manner (_tathā vartamānam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विपक्षे बाधकमाह - यथा हीति । बालतया केवलं लालितो यथा सेवोचितकालेऽपि सेवारहितोऽवर्तिष्ट, तथा सेवाराहित्येन वर्तमानं त्वां सुग्रीवो न बहु मन्येत, अतः सेवां कुर्वित्युपदेशः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुग्रीववशगत्वे हेतुमाह यथेति । यथा येन प्रकारेण  
+अपराधकर्तृत्वेनापीत्यर्थः, वर्तमानस्त्वं सततं निरन्तरं मया पालितस्तथा  
+वर्तमानं त्वां सुग्रीवो न बहुमन्यते पालयिष्यतीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1225,6 +1785,18 @@ For as you, O mighty-armed one (_mahābāho_), were constantly indulged (_lālit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To those who hate him ne'er incline, 
+Nor count his foe a friend of thine.
+
+In all thy thoughts his welfare seek, 
+Obedient, lowly, faithful, meek.
+
+Let no rash suit his bosom pain, 
+Nor yet from due requsts abstain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1270,6 +1842,41 @@ self-control. [4-22-22]
 
 Do not enter into fellowship (_na gataṃ gaccheḥ_) with his non-friends (_asyāmitraiḥ_), nor with his foes (_mā śatrubhiḥ_), O tamer of enemies (_ariṃdama_); self-controlled (_dāntaḥ_) and devoted to your lord&#x27;s interest (_bhartur arthaparaḥ_), be obedient to Sugrīva&#x27;s will (_sugrīvavaśago bhava_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं चास्य सुग्रीवस्यामित्रैरनुपकारकैस्तथा शत्रुभिरपकारकैश्च गतं संगतं सख्यं मा गच्छेः मा गच्छ । भर्तुः सुग्रीवस्यार्थपरः प्रयोजनसाधनपरः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तामिति । प्रेत्यभावाय मरणाय । संसिद्धः कृत निश्चयः ।  
+प्रेत्यभावाय संसिद्धः; निश्चितमरण इत्यर्थः ।
+
+अद्य मत्प्रयाणानन्तरम् । देशकालौ भजस्व । गत्यर्था ज्ञानार्थाः । देशकालौ जानीहि । अस्मिन् देशे अस्मिन् काले च एवं वर्तित व्यम् एवं न वर्तितव्यमिति विवेचयेत्यर्थः । प्रियाप्रिये क्षममाणः । प्रभोः प्रियवचनवदप्रियवचनमपि सोढव्यमित्यर्थः । काले सुखदुःखसहः । दुःखकाले दक्षिणं करमगृह्णातु । तदा अन्योन्यं विवादे सति देवैः सुषेणदुहितृत्वं ताराया: वालिनोजायात्वं च निश्चितम् । तदुक्तं स्कान्दे—"देवैः सुषेणकलहे पुत्रीति प्रतिपादिता । सुषेणो दुहितुस्तस्याः स्वयंवरमकल्पयत् । इत्थमूढा कर्णीन्द्रेण तारा सर्वाङ्गसुन्दरी । सुग्रीवमेकदा रात्रौ रूपसाद्दश्यमोहिता । प्रार्थयामास कामार्ता रन्तुं रति वती प्रभुम् । न मयाऽयोनिजाताया गमनं लोकगर्हितम् ॥ " इति ॥ अत एव यदेषेति ॥ १२-१५ ॥ इत्येवमिति । दीनः अभूदिति शेषः ।  
+प्रियाप्रियो
+
+राघवस्य चेति । विमानितः; राघव इति शेषः ।  
+१६ ॥ तदिति । तत्तदनन्तरम् । शान्तः त्यक्तवैरः ।  
+१६ ॥ तदिति । तत् तदनन्तरम् । शान्तः त्यक्तवैरः ।  
+मास्येति । अस्य सुग्रीवस्यामित्रैर्गतं प्रातं पुरुषं मा गच्छेः । अस्य शत्रुभिः सह च मा गच्छेः ।  
+अस्य अमित्रानमित्रसम्बन्धिनश्च वर्जयेत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रियाप्रियौ अनुकूलप्रतिकूलव्यापारौ ॥ ४।२२।१९,२० ॥
+
+अस्य सुग्रीवस्य अमित्रैर्गतं संसृष्टं पुरुषं मा गच्छ, शत्रुभिश्च सह मा गच्छ । अस्य अमित्रानमित्रसम्बन्धिनश्च वर्जयेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेवाप्रकारमाह नेति । अस्य सुग्रीवस्य अमित्रैः उदासीनैः गतं संगतं  
+सख्यमित्यर्थः, न गच्छेः प्राप्नुयाः, शत्रुभिश्च संगतं मा गच्छे ।  
+हेयमुपदिश्योपादेयमाह दान्तो जितेन्द्रियस्त्वं भर्तुः सुग्रीवस्य अर्थपरः  
+प्रयोजनसाधकः सन् सुग्रीववशगो भव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1279,6 +1886,14 @@ Do not enter into fellowship (_na gataṃ gaccheḥ_) with his non-friends (_asy
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each is a grievous fault, between 
+The two is round the happy mean.' [^gr4_4_22_p4_n1]
+
+[^gr4_4_22_p4_n1]: Or the passage may be interpreted: 'Be neither to obsequious or affectionate, nor wanting in due respect of love.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1323,6 +1938,29 @@ to Angada. [4-22-23]
 
 Neither should excessive familiarity (_atipraṇayaḥ_) be practiced by you, nor should lack of affection (_apraṇayaś ca_) be shown; for both are a grave fault (_ubhayaṃ hi mahādoṣam_)—therefore be one who discerns the middle course (_tasmād antaradṛg bhava_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नातिप्रणयः पुत्रत्वात् । अप्रणयश्च न कार्यः । अस्मद्घादिनान्तरदृक् । ऽअत्यासत्तिर्विनाशाय त्वतिदूरं तु निष्फलम् । सेवा मध्यमभावेन राजवह्निगुरुस्त्रियाम् ॥ ऽ इति न्यायेन मध्यममार्गमवलम्बस्वेत्याशयः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+न चेति । अतिप्रणयः अतिस्नेहः, अप्रणयः स्नेहाभावश्च । अन्तरदृग्भव मध्यमं भावमवलम्बस्वेत्यर्थः ।  
+मा गच्छ, शत्रुभिश्च सह मा गच्छ । अस्य अमित्रानमित्रसम्बन्धिनश्च वर्जयेत्यर्थः । यद्वा उपदेश्यं रहस्यमाह न न चेति । अन्तरदृग्भव मध्यमभावमवलम्बस्वेत्यर्थः ॥ २२-२५ ॥ यस्येति । यस्य चेति । अवसरज्ञानपुरःसरं मध्यमभावमवलम्बस्वेत्यर्थः ॥ २२-२५ ॥ यस्येति । यस्य महता वेगेन कानानि निबिडारण्यानि, वनानि विरलारण्यानि पुष्पौघैः सह
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+न चेति । अन्तरदृग्भव मध्यमभावमवलम्बस्वेत्यर्थः । यद्वा उपदेश्यं रहस्यमाह न चेति । अवसरज्ञानपुरःसरं मध्यमभावमवलम्बस्वेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शिक्षान्तरमाह न चेति । अतिप्रणयः परप्रीतिः न कार्यः क्वचिदपि करणीयः ।  
+अप्रणयः स्नेहनिवर्तकविद्वेष इत्यर्थः, न कर्तव्यः । तत्र हेतुमाह उभयम्  
+अतिप्रीतिविद्वेषं महादोषमतिदोषविशिष्टं तस्मात् अन्तरदृक् मध्यवर्ती भव
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1340,6 +1978,15 @@ Tormented by Rāma's arrow, Vālin breathes his last with rolling eyes, and the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Báli ceased: his eyeballs rolled 
+In stress of anguish uncontrolled
+
+His massive teeth were bared to view, 
+And from the frame the spirit flew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1384,6 +2031,28 @@ to flight from his body. [4-22-24]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having spoken thus (_ity uktvā_), sorely tormented by the arrow (_śarasampīḍito bhṛśam_), with rolling eyes (_vivṛttākṣaḥ_) and dreadful bared fangs (_vivṛtair daśanair bhīmaiḥ_), he became bereft of life (_babhūvotkrāntajīvitaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शेषः ।  
+१० ॥ उक्तं स्वपुत्रस्याबालिशत्वं दर्शयति - एष इति । रक्षसां वधे रामप्रत्युपकारप्रसङ्गाप्तास्ते ।  
+१६ ॥ एवं वालिवचः श्रुत्वा, पूर्वं वाली दुष्ट इति बुद्धया तद्वधे जातं हर्षमिदानीमेव सौमनस्यदर्शनेन त्यक्त्वा दीनः । विषण्णोऽभूदित्यर्थः । ग्रहग्रस्तो राहुग्रस्तः ।  
+१८ ॥ प्रेत्यभावाय संसिद्धो निश्चितमरणः ।  
+१९ ॥ देशकालौ तत्तत्कर्मोचितौ भजस्व जानीहि । प्रियाप्रिये इष्टानिष्टयोगजे काले सेवाकाले सुग्रीववशगस्तत्सेवापरो भव ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+इतीति । विवृत्ताक्षः भ्रामितनेत्रः । विधूतैः प्रकाशितैः, अत एव भीमैः । दशनैः दन्तैरुपलक्षितः । उत्कान्तजीवितः उद्गत प्राणः ।  
+अनुबध्यन्ते अनुबद्धानि क्रियन्ते, तद्य कः करिष्यति ? लघुतरपुष्पौघैस्सह गुरुतरारण्यवनानां स्वानुगमन मिदानीं को वा करिष्यतीत्यर्थः ।  
+स०—आवने सम्यक्प्रक्षके । नन्द्यादिखाल्युः । वालिनि हते सति अचराः जडप्रायास्मन्तः शर्म न लेभिरे । द्वितीयवनेचरशब्दो वानरपरः । गवांपतौ गोपाले । अलुक्समासत्वाद्वा पतिरित्याह्यात इत्यादि रीत्या वा साधुरयं शब्दः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । इत्युक्त्वा भृशं शरसंपीडितः अत एव विवृत्ताक्षः विवृत्तनयनः अत एव  
+भीमैः भयंकरैः विवृतैः दशनैर्दन्तैः उपलक्षितो वाली उत्क्रान्तजीवितो बभूव
 </details>
 </details>
 
@@ -1438,6 +2107,26 @@ chief is dead, and for that matter they have loudly squawked at his death in thi
 
 Then all those foremost of leapers (_sarve plavagasattamāḥ_), the monkeys whose troop-lord was slain (_vānarā hatayūthapāḥ_), cried out aloud (_vicukruśuḥ_) there, lamenting (_paridevayamānāḥ_):
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तत इति । परिदेवयमानाः रुदन्त इत्यर्थः । प्लवगपुङ्गवाः बलेन श्रेष्ठाः । पुनश्च हरियूथपाः यूथस्य निर्वोढारः । वानराः वानरजातयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततो विचुक्रुशुस्तत्र वानरा हरियूथपाः ।
+
+तत इति । परिदेवयमानाः रुदन्त इत्यर्थः । प्लवगपुङ्गवाः बलेन श्रेष्ठाः ।  
+पुनश्च हरियूथपाः यूथस्य निर्वोढारः । वानराः वानरजातयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः उत्क्रान्तजीवनानन्तरं तत्र वालिसमीपे हतयूथपाः अत एव  
+परिदेवयमानाः रुदन्तस्ते प्रसिद्धाः प्लवगसत्तमाः सर्वे वानराः विचुक्रुशुः  
+विलेयुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1447,6 +2136,21 @@ Then all those foremost of leapers (_sarve plavagasattamāḥ_), the monkeys who
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Their lord and leader dead, the crowd 
+Of noblest Vánars shrieked aloud:
+
+'Since thou, O King, hast sought the skies 
+All desolate Kishkindhá lies.
+
+Her woods, where Vánars loved to rove, 
+Are empty now, and hill and grove.
+
+From every eye the light is fled, 
+Since thou, our mighty lord, art dead.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1498,6 +2202,17 @@ fly-jumpers is dead all the vanara-s are rendered up into a lacklustre life. [4-
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Now that the lord of the monkeys has departed to heaven (_svargate vānareśvare_), Kiṣkindhā is today desolate (_śūnyā_), and desolate too are the pleasure-groves (_udyānāni ca śūnyāni_), the mountains, and the forests (_parvatāḥ kānanāni ca_)!
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+परिदेवनमेवाह-किष्किन्धेत्यादिना । शून्या शून्यप्राया ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विलापप्रकारमाह किष्किन्धेत्यादिभिः । वानरेश्वरे वालिनि स्वर्गते सति  
+किष्किन्धा शून्या, उद्यानादीनि च शून्यानि
 </details>
 </details>
 
@@ -1574,6 +2289,33 @@ to some distance into ocean, as though to worship him.
 
 Now that the tiger among leapers is slain (_hate plavagaśārdūle_), the monkeys have been rendered lusterless (_niṣprabhā vānarāḥ kṛtāḥ_)! He by whose mighty impetus [or majesty] (_yasya vegena mahatā_) the forests and groves (_kānanāni vanāni ca_)—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यस्येति । वेगेन पराक्रमेण । काननानि अरण्यानि । वनानि जलानि, सरांसीत्यर्थः । पुष्पौघेण अनुबध्यन्ते सम्बध्यन्ते, सदा पुष्पितानि भवन्तीत्यर्थः । तत्पुष्पानु
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यस्येति । वेगेन पराक्रमेण काननानि अरण्यानि, वनानि जलानि सरांसीत्यर्थः ।  
+पुष्पौघेण अनुबध्यन्ते सम्बध्यन्ते, सदा पुष्पितानि भवन्तीत्यर्थः ।  
+तत्पुष्पानुबन्धनम् अद्य तु वालिमरणानन्तकाले । यद्वा वनानि  
+क्षुद्रारण्यानि यस्मिन् वालिनि गच्छति सति तदूरुवेगेनाविशेषेण सर्वाणि  
+वनानि पुष्पैः सहानुगच्छन्तीत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यस्येति । यस्य महता वेगेन काननानि निबिडारण्यानि, वनानि विरलारण्यानि पुष्पौघैः सह अनुबध्यन्ते अनुबद्धानि क्रियन्ते, तदद्य कः करिष्यति? लघुतरपुष्पौघैस्सह गुरुतरारण्यवनानां स्वानुगमनमिदानीं को वा करिष्यतीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हत इति । प्लवगशार्दूले हते सति वानराः निष्प्रभाः कृताः । अर्धं पृथक् ।  
+यस्येति । यस्य महता वेगेन प्रतापेन काननानि अरण्यानि वनानि जलानि च  
+सकमलसरसीत्यर्थः, पुष्पौघेन पुष्पसमूहेन अनुबध्यन्ते सर्वकालं योज्यन्ते  
+तत् योजनमद्य वालिमरणसमये कः कस्य प्रतापः करिष्यति । अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1595,6 +2337,18 @@ Recalling how Vālin slew the Gandharva Golabha in the sixteenth year, the monke
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thine was the unwearied arm that bore 
+The brunt of deadly fight of yore
+
+With Golabh the Gandharva, when, 
+Lasting through five long years and ten,
+
+The dreadful conflict knew no stay 
+In gloom of night, in glare of day;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1650,6 +2404,31 @@ English like - 'give me a duel.' etc.
 
 **29:** —the mighty-armed Golabha (_golabhasya mahābāhoḥ_), for ten years and five (_daśa varṣāṇi pañca ca_), neither by night nor by day (_naiva rātrau na divase_) did that battle abate (_tad yuddham upaśāmyati_);
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सुखं सुखकाले दुःखं च सहमान इत्यर्थः । सुग्रीववशगो भव सुग्रीवपरतन्त्रो भव ।  
+अस्य सुग्रीवस्य अमित्रैर्गतं संसृष्टं पुरुषं अनुकूलप्रातिकूल्यापारौ ।  
+येनेति । गोलभस्य गोलभार्ख्यस्य । उप शाम्यति उपाशाम्यत् । भूते लट् । दंष्ट्राकरालवान् करालदंष्ट्रावान् । पर निपातः ॥ २७-२९ ॥ रामानु०-दंष्ट्राकरालवान् । भावप्रधानो निर्देशः । दंष्ट्राभ्यां करालवान् ॥ २७--२९ ॥ हत इति । शर्म सुखम् । सिंहयुत इति । सिंहस्थानीयो रामः ।  
+गोलभस्य गोलभार्ख्यस्य । उपशाम्यति । भूते लट् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गोलभस्य गोलभाख्यस्य । उपशाम्यति । भूते लट्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+येनेति । येन वालिना महात्मनो गन्धर्वस्य महाबाहोः गोलभस्य गोलभाभिधस्य दश  
+पञ्च च वर्षाणि महद्युद्धं दत्तं तत्तस्य युद्धं रात्रौ नैवोपशाम्यति  
+निवर्तते दिवसे च नोपशाम्यति ततः दशपञ्चवर्षानन्तरं षोडशमे षोडशे वर्षे  
+गोलभो विनिपातितः वालिना हतः । अर्धचतुष्टयमेकान्वयि ॥ ४।२२।२८,२९ ॥
+
+तमिति । दुर्विनीतं गोलभं हत्वा अस्माकं सर्वाभयंकरः द्रंष्ट्राकरालवान्  
+द्रंर्ष्ट्राकरालत्वविशिष्टः । भावप्रधानो निर्देशः । अत  
+एवान्यवन्नार्षकल्पना, एष वाली कथं निपातितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1663,6 +2442,18 @@ English like - 'give me a duel.' etc.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And when the fifteenth year had past 
+Thy dire opponent fell at last.
+
+If such a foeman fell beneath 
+Our hero's arm and awful teeth
+
+Who freed us from our terror, how 
+Is conquering Báli fallen now?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1716,6 +2507,20 @@ such a Vali is felled now?" Thus the monkeys raised hue and cry. [4-22-30]
 
 Then in the sixteenth year (_tataḥ ṣoḍaśame varṣe_) Golabha was struck down (_golabho vinipātitaḥ_)! Having slain that unruly [foe] (_taṃ hatvā durvinītaṃ tu_), Vālin, dreadful with his terrible fangs (_daṃṣṭrākarālavān_) and the giver of security to us all (_sarvābhayaṃkaro &#x27;smākam_)—how has he been laid low (_katham eṣa nipātitaḥ_)?”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+षोडशो षोडशतमे ।
+
+तं हत्वेति । दंष्ट्राकरालवान् करालदंष्ट्रावानित्यर्थः ॥ २९-३१ ॥ इति श्रीमहेश्वरतीर्थ श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां द्राविंशः सर्गः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तं हत्वेति । दंष्ट्राकरालवान् करालदंष्ट्रावानित्यर्थः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां द्वाविंशः सर्गः ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1727,6 +2532,18 @@ Then in the sixteenth year (_tataḥ ṣoḍaśame varṣe_) Golabha was struck 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then when they saw their leader slain 
+Great anguish seized the Vánar train,
+
+Weeping their mighty chief, as when 
+In pastures near a lion's den
+
+The cows by sudden fear are stirred, 
+Slain the bold bull who led the herd.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1777,6 +2594,21 @@ husbanding bull is killed while moving in a great forest that is riddled with a 
 
 When that heroic overlord of the leapers was slain (_hate tu vīre plavagādhipe tadā_), the leapers (_plavaṅgamāḥ_) found no peace (_na śarma lebhire_) there, like forest-roaming kine (_vanecarāḥ... gāvaḥ_) in a vast lion-infested forest (_siṃhayute mahāvane_) when the lord of the herd [the bull] is slain (_nihate gavāṃ patau_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हते तु वीरे प्लवगाधिपे तदा प्लवङ्गमास्तत्र न शर्म लेभिरे ।
+
+हत इति । शर्म सुखम् । सिंहयुत इति । सिंहस्थानीयो रामः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्विलापं संवर्ण्य तद्वृत्तान्तमाह हत इति । तदा रामबाणप्रविद्धसमये तत्र  
+तस्मिन् प्रसिद्धे वीरप्लवगाधिपे वालिनि हते सति वनेचराः शर्म सुखं न  
+लेभिरे । तत्र दृष्टान्तः गवां पतौ पत्यौ रक्षके निहते सति सिंहयुते महावने  
+वनेचरा गावो यथा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1788,6 +2620,18 @@ When that heroic overlord of the leapers was slain (_hate tu vīre plavagādhipe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And hapless Tárá sank below 
+The whelming waters of her woe,
+
+Looked upon Báli's face and fell 
+Beside him whom she loved go well,
+
+Like a young creeper clinging round 
+A tall tree prostrate on the ground.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1852,6 +2696,23 @@ tree on which it is hinging is hacked down. [4-22-32]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Tārā (_tatas tu tārā_), submerged in an ocean of calamity (_vyasanārṇavaplutā_), gazing upon the face of her dead husband (_mṛtasya bhartur vadanaṃ samīkṣya sā_), sank to the earth (_jagāma bhūmim_) embracing Vālin (_parirabhya vālinam_), like a creeper clinging to a felled mighty tree (_mahādrumaṃ chinnam ivāśritā latā_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ततस्त्विति । व्यसनार्णवे आप्लुता मग्नेति यावत् ।
+
+बन्धनम् । अद्य तु वालिमरणानन्तरकाले । यद्वा वनानि क्षुद्रारण्यानि । यस्मिन् वालिनि गच्छति सति तद्दूरवेगेनाविशेषेण सर्वाणि वनानि पुष्पैः सहानुगच्छन्तीत्यर्थः ।  
+इति श्रीगो०श्रीरामायणभूषणे०मुक्ताहारा०किष्किन्धाकाण्ड०द्राविंशः सर्गः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततस्तत्प्राणापगमे सति व्यसनार्णवप्लुता सा तारा भर्तुर्वदनं मुखं  
+समीक्ष्य वालिनं परिरभ्य छिन्नमहाद्रुममाश्रिता लतेव भूमिं जगाम
+
+श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ किष्किन्धाकाण्डे  
+द्वाविंशः सर्गः
 </details>
 </details>
 

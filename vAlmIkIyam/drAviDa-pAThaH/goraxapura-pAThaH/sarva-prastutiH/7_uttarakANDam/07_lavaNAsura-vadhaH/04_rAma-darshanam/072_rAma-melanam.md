@@ -53,6 +53,11 @@ _________________
 
 Sleep did not come then (_nidrā nābhyāgamat tadā_) to that tiger among men as he lay thinking (_taṃ śayānaṃ ... cintayantam_) upon that peerless song of Rāma, rich with manifold meanings (_anekārthaṃ rāma-gītam anuttamam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्य रामगीतस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -121,6 +126,11 @@ _________________
 
 When that night had dawned into day (_tasyāṃ niśāyāṃ vyuṣṭāyām_), having performed the sequence of morning rites (_kṛtvā paurvāhṇikaṃ kramam_), Śatrughna with joined palms spoke these words to the foremost of sages:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पौर्वाह्निकक्रमं शौचस्नानाद्यंसंध्यावन्दनब्रह्मयज्ञानुष्ठानरूपं पूर्वाह्न संबन्ध्याचारक्रमम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -154,6 +164,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Venerable sir, I long to behold Rāghava, the delight of the Raghus (_bhagavan draṣṭum icchāmi rāghavaṃ raghu-nandanam_); I wish to be granted leave by you (_tvayā ’nujñātum icchāmi_), together with these ascetics of strict vows (_sahaibhiḥ saṃśita-vrataiḥ_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राघवं रघुपोत्रापत्यं रघुनन्दनं रघुकुलस्यानन्दजनकम् । त्वयानुज्ञातं तवानुज्ञाम् । एभिर्मुनिभिः सहेच्छामि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राघवं रघुगोत्रापत्यं । रघुनन्दनं रघुकुलनन्दनं । त्वयानुज्ञातमिति तवानुज्ञामित्यर्थः । एभिरिति । मुनिभिरिति शेषः ॥ ४-१२ ॥
 </details>
 </details>
 
@@ -222,6 +242,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Saluting that best of sages (_so ’bhivādya muni-śreṣṭham_) and mounting his resplendent chariot (_ratham āruhya su-prabham_), he sped swiftly toward Ayodhyā (_ayodhyām agamat tūrṇam_), eager for the sight of Rāghava (_rāghavotsuka-darśanaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुरीमयोध्याम् ।
 </details>
 </details>
 
@@ -346,6 +371,11 @@ _________________
 
 “Whatever was commanded by you, O great king (_yad ājñaptaṃ mahārāja_), all of that I have accomplished (_sarvaṃ tat kṛtavān aham_): that wicked Lavaṇa is slain (_hataḥ sa lavaṇaḥ pāpaḥ_), and his city has been settled (_purī cāsya niveśitā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्य पुरी निवेशिता सर्वप्रजानिवेशनेन प्रतिष्ठायिता ॥ १०
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -455,6 +485,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Embracing Śatrughna as he spoke thus (_evaṃ bruvāṇaṃ śatrughnaṃ pariṣvajya_), [Rāma] said to him: “Do not give way to despondency, O hero (_mā viṣādaṃ kṛthāḥ śūra_)—this is not the conduct of a kṣatriya (_naitat kṣatriya-ceṣṭitam_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्षत्रियचेष्टितं क्षत्र्त्रियविचारः ॥ १३-२१ ॥
 </details>
 </details>
 
@@ -600,6 +635,20 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Therefore stay here, O Kākutstha—dwell seven nights here (_saptarātram ihāvasa_); thereafter (_ūrdhvam_) you shall go back to Mathurā (_gantāsi madhurām_) with your servants, troops, and mounts (_sa-bhṛtya-bala-vāhanaḥ_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विस्मयातिरेकान्मुहुर्मुहुर्निःश्वस्य ।  
+१७ ॥ तस्मिन्गीते यथावृत्तमतीतमपि वर्तमानमिवाशृणोत् । रसावेशादतीता अप्यर्थाः प्रत्यक्षवद्भासन्तीति भावः । ये च राज्ञो मधुरांजस्य शत्रुघ्नस्य पदानुगास्तेऽपि गीतिसंपदं श्रुत्वा ।  
+१८ ॥ एवं रामचरितगायकोऽस्माभिर्न दृश्यत इति खेदादवाङ्मुखत्वत्वादिविशिष्टाः सन्त आश्चर्यमित्यब्रुवन् । यद्वा ये तु गीतिकुशलास्ते स्वस्य तादृशगीतिनैपुण्याभावादवाङ्मुखा इत्यर्थः । ये च सैनिकास्ते परस्परं संबभाषिरे ।  
+१९ ॥ तदेवाह—किमिति । क्व वर्तामः । आश्रमेऽन्यत्र वा योऽर्थो नोऽस्माकमस्माभिः पुरा दृष्टस्तमर्थमाश्रमपदे शृणुमः । किमिदम् । आश्रमवर्तिभिरननुभवेनाशक्यनिबन्धनत्वादिति भावः ।  
+२० ॥ यद्देवमतः स्वप्नेऽस्मदीये एव गीतबन्धमाश्रितो भवेत्तत्र दुर्घटस्यापि सुघटत्वादिति संबभाषिरे इति संबन्धः ।  
+२१ ॥ साधु पृच्छेति । किंकर्तृकं गानमितीति शेषः ।  
+२२ ॥ ईदृशोऽर्थः परिप्रष्टुं न क्षमः ।  
+२३ ॥ अन्वेष्टुमवगन्तुं प्रष्टुं च ।  
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्ड एकसप्ततितमः सर्गः ।  
+७१ ॥ अथ शत्रुघ्नस्य रामं दृष्ट्वा पुनः प्रतिनिवृत्तिः—तमिति ।
 </details>
 </details>
 

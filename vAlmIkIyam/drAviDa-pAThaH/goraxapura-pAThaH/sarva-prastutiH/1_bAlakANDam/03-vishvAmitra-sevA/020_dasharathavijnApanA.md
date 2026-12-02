@@ -45,6 +45,20 @@ Stunned for a moment upon hearing Viśvāmitra’s request, King Daśaratha rega
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Hearing the words of Viśvāmitra, that tiger of a monarch remained insensible for a time, and then regaining his senses, spoke thus.
+</details>
+
+<details><summary>Griffith</summary>
+
+His tortured senses all astray, 
+Awhle the hapless monarch lay,
+
+Then slowly gathering thought and strength 
+To Visvámitra spoke at length:
+</details>
+
 <details><summary>मूलम्</summary>
 
 तच्छ्रुत्वा राजशार्दूलो विश्वामित्रस्य भाषितम् ।  
@@ -94,6 +108,23 @@ Hearing that speech of Viśvāmitra (asking for Rāma to slay the sacrifice-obst
 
 Few verses in the _Rāmāyaṇa_ have received richer exegetical discussion than v. 2. Since Sītā later tells Rāvaṇa in _Araṇyakāṇḍa_ (3.47.4, 10) that she dwelt twelve years in Ayodhyā after her marriage (समा द्वादश तत्राहं राघवस्य निवेशने) and that Rāma was twenty-five at the time of exile (मम भर्ता महातेजा वयसा पञ्चविंशकः), while Kausalyā says seventeen years had passed since Rāma’s _janma_ (2.20.45: दश सप्त च वर्षाणि जातस्य तव पुत्रक) and Mārīca recalls Rāma as twelve years old at Viśvāmitra’s sacrifice (3.38.14: बालो द्वादशवर्षोऽयम्), how are these four statements harmonized? **Tilaka**, **Śiromaṇi**, and **Govindarāja** set forth two principal schools:
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तच्छुत्वेति । निःसञ्ज्ञ इव निष्प्राण इव
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । विश्वामित्रस्य तत् प्रसिद्धं भाषितं श्रुत्वा मुहूर्तं  
+निस्सञ्ज्ञः सञ्ज्ञानरहित एव राजशार्दूलः राजश्रेष्ठः दशरथः सञ्ज्ञावान्  
+प्राप्तपुनःसञ्ज्ञानः सन् इदं वक्ष्यमाणं वचनमब्रवीत् । इवशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवमिर्थितरामदानकस्य नृपतेः, रामे प्राकृतमानवमत्या प्राप्तो लौकिकव्यवहार उपन्यस्यतेतच्छ्रुत्वेत्यादि । अनेन वृत्तानुवादः । इव शब्द एवार्थे । मुहूर्तं निस्संज्ञ एवमूर्च्छित एव स्थित्वेत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -103,6 +134,20 @@ Few verses in the _Rāmāyaṇa_ have received richer exegetical discussion than
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+My lotus-eyed Rāma is not yet turned of sixteen; and I do not perceive his fitness to cope with Rākṣasas in battle.
+</details>
+
+<details><summary>Griffith</summary>
+
+'My son is but a child, I ween; 
+This year he will be just sixteen.
+
+How is he fit for such emprise, 
+My darling with the lotus eyes?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -191,6 +236,128 @@ eliminating the vice. This is again rounded off with Vishvamitra's wording in la
 
 $18
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऊनेति । किंचिदूननि षोडशवर्षाणि यस्य सः । इदं च युद्धायोग्यत्वं प्रतिपादितम् । षोडशवर्षः क्षत्रियकुमार एव कवचधरो युद्धार्ह इति शास्त्रादिति कतककृतः । अन्ये तु ऊनषोडशवर्षशब्दस्य द्वादशवर्ष इत्यर्थः । कौशिकयागरक्षणार्थमागतस्य रामस्य वयोविशेषमुद्दिश्य ऽबालो द्वादशवर्षोऽयमकृतास्त्रश्च राघवःऽ इत्यरण्यकाण्डे रावणं प्रति मारीचोक्तेरित्याहुः । अरण्ये ऽबालः षोडशवर्षोऽयम्ऽ इत्येव पाठो रावणस्य भयातिशयार्थं वा मारीचस्यात्युक्तिः सेति कतकाशयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+"यज्ञे विघ्नकरं हन्याम्" इत्युक्तरीत्या निजयज्ञविघ्ननिवर्तको ऽयं  
+भविष्यतीति मत्वा आगत्य प्रार्थयमाने विश्वामित्रे वत्सलो दशरथः  
+प्रेमान्धतया कलुषितहृदयः अहं वेद्मीति तदुक्तमपि मनस्यकुर्वन् रामस्य  
+बाल्यमेव पुरस्कुर्वन्नाह ऊनेति । ऊनाः असम्पूर्णाः षोडशवर्षा यस्य स  
+तथोक्तः, द्वादशवर्ष इति यावत् । "बालो द्वादशवर्षो यमकृतास्त्रश्च राघवः"  
+इति विशिष्यवक्ष्यमाणत्वात् । परिपूर्णषोडशवर्षो हि युद्धक्षमो भवति ।  
+द्वादशवर्षो बालः कथं युद्धाय प्रभवतीति भावः । एवं वयःस्वरूपे विचार्यमाणे  
+नास्य युद्धयोग्यतेत्युक्तम् । राक्षसैस्तु सुतरां नेत्याह राजीवलोचन इति ।  
+पद्मतुल्यनयनः, पद्मं हि रात्रौ मुकुलीभवति, तत्तुल्यतोक्तौ रात्रौ  
+निद्रालसो रामो रात्रिञ्चरैः कथं योद्धुं शक्नोतीति भावः । मे रामः सदा  
+मदुत्सङ्गपरिवर्तितया मद्विरहासहिष्णुरित्यर्थः । यद्वा पुत्रालाभेन  
+षष्टिवर्षसहस्रणि लालप्यमानस्यातिक्लेशेनोत्पन्नः । रामः "रामो रतिकरः  
+पितुः" इति रतिकरः सर्वस्वभूतः । अस्य काकपक्षधरत्वादिवेषयुतो  
+विद्याभ्यासादपि क्रीडनकस्वीकारकुतूहलीति हस्तेन निर्दिशति । युद्धयोग्यतां  
+न पश्यामि, किन्तु क्रीडनकस्वीकारयोग्यतामेव पश्यामीत्यर्थः ।  
+युद्धयोग्यतां राक्षसशब्दश्रवणमात्रेणैव बिभ्यतां कथं युद्धयोग्यता । सह  
+राक्षसैः मनुष्येणापि युद्धव्यापारमजानतः कथं राक्षसैः युद्धम् । एकेनापि  
+राक्षसेन न योग्यता कुतो बहुभिः । अत्र शङ्क्यते अत्र दशरथेन पित्रा  
+ऊनषोडशवर्ष इत्युक्तम् । ऊनत्वं च मासेन मासत्रयेण षण्मासैर्वा स्यात्, न  
+त्वेकवर्षद्विवर्षादिभिः । तस्मिन्नेव वर्षे सीताविवाहः । तदनु  
+द्वादशवर्षाण्ययोध्यावासः । "समा द्वादश तत्राहं राघवस्य निवेशने ।  
+भुञ्जाना मानुषान् भोगान् सर्वकामसमृद्धिनी" इति सीतया वक्ष्यमाणत्वात् ।  
+तथा च वनप्रवेशकाले रामस्याष्टाविंशतिवर्षाणीति प्रतिभाति । तदनुपपन्नम्  
+"मम भर्ता महातेजा वयसा पञ्चविंशकः । अष्टादश हि वर्षाणि मम जन्मनि गण्यते  
+॥ " इति सीतावचनात्। कौसल्यया च वनप्रवेशसमये प्रोच्यते "दश सप्त च वर्षाणि  
+जातस्य तव पुत्रक। आसितानि प्रकाङ्क्षन्त्या मया दुःखपरिक्षयम् ॥ " इति ।  
+तस्मात् अष्टाविंशतेः पञ्चविंशतेः सप्तदशानां च कथमविरोध इति । अत्र  
+केचित्, कौसल्यावाक्ये जातस्येति द्वितीयं जन्मोच्यते क्षत्रियस्यापि  
+द्विजत्वात् । द्वितीयं जन्म च उपनयनम्, तच्चवृद्धेन दशरथेन  
+काम्यपक्षमाश्रित्य गर्भाष्टम एव कृतम् । तथा च द्वितीयजन्मापेक्षया  
+सप्तदशत्वम् । उपनयनात्पूर्वं सप्तवर्षाणीति "वयसा पञ्चविंशकः" इति  
+सीतावचनमप्युपपन्नम् ।
+
+"ऊनषोडशवर्षः" इत्यत्र पादोनत्वम्, द्वादशवर्ष इत्यन्यत्रोक्तत्वात् । अतः  
+सर्वथा वनप्रवेशकाले पञ्च विंशतिवर्ष एव राम इत्याहुः । अन्ये बहुक्लेशं  
+सहमाना एवं व्याचख्युः अष्टाविंशतिवर्ष एव वनप्रवेशे रामः । ऊनषोडशवर्ष इति  
+यत्किञ्चिन्मासोन षोडशवर्षवयस्क इत्यर्थः । "बालो ह्यकृतविद्यश्च न च  
+वेत्ति बलाबलम्" इति दशरथवचने बाल्ययौवनसन्धौ बाल इति व्यवहर्तुं  
+शक्यत्वात् । "बाल आषोडशाद्वर्षात्पौगण्डश्चेति कीर्त्यते" इति वचनात् ।  
+"बालो द्वादशवर्षो ऽयमकृतास्त्रश्च राघवः । अजातव्यञ्जनः श्रीमान्  
+पद्मपत्रनिभेक्षणः ॥ " इति मारीचवचनन्तु युद्धभीरुतया भ्रान्तिकृतम्,  
+रावणविभीषिकयोक्तं वा, अत एव स्वयं वायव्यास्त्रभग्नोऽप्यकृतास्त्र इत्याह।  
+अजातव्यञ्जनत्वं च निरुदरा कन्येतिवदल्पश्मश्रुत्वम्। "एकवस्त्रधरो धन्वी  
+शिखी कनकमालया" इत्यपि दृढपरिहितोत्तरीयतया सन्नद्धत्वमाह। वयसा पञ्चविंशक  
+इति तु पञ्चविंशतुल्यत्वमाह। इवार्थे कनो विधानात्। तेन नित्ययौवनत्वं  
+ज्ञापयति। देवा हि सदा पञ्चविंशतिवार्षिका इत्युच्यन्ते। कौसल्यावाक्यमपि  
+"गर्भैकादशेषु राजन्यम्" इति विहितोपनयनापेक्षया। तस्मान्न  
+किञ्चिदनुपपन्नमिति। वस्तुतो वयसा पञ्चविंशक इति सीतायाः शापभीतायाः  
+सन्न्यासिनं प्रति वचनमेव यथार्थम्। दश सप्त च वर्षाणीति कौसल्यावाक्ये तु  
+चकारेण सप्तवर्षाणि समुच्चीयन्ते, तेन जन्मापेक्षयैव पञ्चविंशतित्वसिद्धिः।  
+ननु विवाहानन्तरमेव सम्भोगः श्रूयते "रामस्तु सीतया सार्द्धं विजहार  
+बहुनृतून्"इति। स कथं द्वादशवर्षस्य बालस्य सम्भवति ? सम्भवत्येव,  
+सौकुमार्यातिशयेन प्रौढशरीरतया। अत एव हि देव्याश्च षड्वर्ष एव यौवनारम्भः।  
+"अष्टादश हि वर्षाणि मम जन्मनि गण्यते" इति वनप्रवेशेऽष्टादशत्वम्,  
+विवाहकाले सीतायाः षड्वर्षत्वमवगमयतीति सर्वं सुस्थम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऊनषोडशवर्ष इति । ऊनषोडशशब्दस्य द्वादशाब्दे पर्यवसानम् । तत्कथम्? कौशिकयागसंरक्षणार्थमागतरामवयोविशेषमुद्दिश्य "बालो द्वादशवर्षोयमकृतास्त्रश्च राघवः" इत्यारण्यकाण्डे रावणं प्रति मारीचेनोक्तत्वात् । योग्यतां क्षमताम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह ऊनेत्यादिभिः । राजीवलोचनः कमलायतनयनः मे रामः ऊनषोडशवर्षः ऊनः  
+अभावप्रतियोगी षोडशः षोडशानां सङ्ख्यापूरको वर्षो यस्य, पञ्चदशवार्षिक  
+इत्यर्थः । किञ्च ऊनयति स्वाधिकवयस्कमपि न्यूनयति स एव स इति कर्मधारयः ।  
+किञ्च ऊनयति स्वतपसा सर्वान् न्यूनीकरोतीत्यूनो विश्वामित्रः, तत्सम्बोधनम्  
+। अत्रान्तिमपक्षद्वये षोडशशब्दः
+
+प्रारम्भविषयीभूतषोडशसङ्ख्यापूरकवर्षपरः । अपूर्णषोडशवर्षक इत्यर्थः । अतः  
+अस्य बालस्य राक्षसैः सह युद्धयोग्यतां न पश्यामि । अत्र ऊनषोडशवर्षो मे  
+इत्युक्त्या विश्वामित्रसहगमनसमये रामस्य षोडशो वर्षं प्रविष्ट इति फलितम्  
+। तस्मिन्नेव वर्षे रामसीताविवाहस्य प्रसिद्धत्वेन षोडशवार्षिकस्य रामस्य  
+विवाह इति सिद्धम् । ऽसमा द्वादश तत्राहं राघवस्य निवेशनेऽ इति रावणं प्रति  
+वक्ष्यमाणसीतावचनाद्विवाहानन्तरं द्वादशवर्षपर्यन्तं राघवनिकेते सीतानिवासः  
+ततो वनप्रस्थानमिति वनगमनसमये ऽष्टाविशंतिवर्षको राम इति निष्पन्नम् ।  
+एतदनुरोधेन ऽदश सप्त च वर्षाणि जातस्य तव पुत्रकऽ इति  
+कौसल्योक्तिपद्यघटकीभूतदशशब्दस्यैकशेषेण विंशतिरर्थः । चशब्दस्य  
+चन्द्रवाचकत्वेनैकत्वलाभः । तथा च दश सप्त च युक्तान्येव  
+वर्षाणीत्यष्टाविंशतिलाभः । ऽचश्चण्डीशे पुमानुक्तः कच्छपे चन्द्रचौरयोःऽ  
+इति मेदिनी । ऽमम भर्ता महातेजा वयसा पञ्चविंशकःऽ इत्यपि न विरुद्धम् ।  
+पञ्चविंशयुक्ताः कास्त्रयो यस्येति तदर्थात् कशब्दस्य वह्निवाचकत्वेन  
+त्रित्वलाभः । कशब्दस्य वह्निवाचकत्वं तु ऽकः प्रजापतिरुद्दिष्टः को  
+ऽर्कवाय्वनलेष्वितिऽ कोशादवगन्तव्यम् । ऽऊनद्वादशवर्षोयमकृतास्त्रश्च  
+राघवःऽ इति मारीचपद्यघटकद्विशब्देनैकशेषात् षड्लाभस्तेनोनषोडशवार्षिक  
+इत्यर्थः सम्पन्नः । अत एव ऊनषोडशवर्षोयमिति भट्टोक्तपाठान्तरेण न विरोधः ।  
+किञ्च ऽमम भर्ता महातेजा वयसा पञ्चविंशकःऽ इति श्रुतानुरोधात् ऽऊनषोडशवर्षो  
+मेऽ इत्येतद्घटकीभूतोनशब्देन पादोनं गृह्यते । तेन तस्मिन्समये रामस्य  
+द्वादशवार्षिकत्वं फलितम् । ततस्त्रयोदशे वर्षे विवाहः । अत एव मारीचवचनं  
+सानुकूलम् । एवं चोक्तदिशा वनप्रवेशसमये रामस्य पञ्चविंशतिवार्षिकत्वं  
+सिद्धम् । दश सप्त च वर्षाणीत्यत्र सप्तशब्दस्यैवैकशेषेण चतुर्दशलाभ इति न  
+विरोधः । उपनयनादिप्रभृतिवर्षव्यवस्थापनया भूषणादिव्याख्यानं तु चिन्त्यमेव  
+। लोके अप्रसिद्धेः । क्वचिज्जन्मप्रभृतिवर्षपरिगणनम्, क्वचिदुपनयनात्  
+परिगणनमित्यत्र विनिगमनाविरहाच्चेति दिक् । न चेह कस्मान्न भवति एकश्च  
+एकश्च द्वावित्यर्थः । द्वौ च द्वौ च चत्वार इत्यर्थ इति प्रश्ने  
+"सङ्ख्याया अर्थासम्प्रत्ययात् अन्यपदार्थत्वाच्च नैकशेषः" इति  
+सरूपसूत्रस्थभाष्यं विरुध्येतेति वाच्यम् । यत्तावदुच्यते "सङ्ख्याया  
+अर्थासम्प्रत्ययात्" इति । अर्थासम्प्रत्यये ऽपि हि सति एकशेषो भवति ।  
+तद्यथा गार्ग्यश्च गार्ग्यायणश्च गार्ग्यौ न चोच्यते वृद्धयुवानाविति भवति  
+चैकशेषः । यदप्युच्यते अन्यपदार्थत्वाच्चेति । अन्यपदार्थेप्येकशेषो भवति ।  
+तद्यथा "विंशतिश्च विंशतिश्च विंशती चत्वारिंशदित्यर्थः" इति भाष्येण  
+हेतोर्बाधितत्वात् नहि हेतोर्बाधितत्वे साध्यसिद्धिः क्वचिद्दृष्टा । अत एव  
+ह्रदो वह्निमान् धूमादित्यादावनुमितिर्नोत्पद्यते धूमादेर्बाधितत्वात् ।  
+नहि विंशती एकौ इत्यनयोर्वैलक्षण्यमुपलभ्यते  
+ऽएकादिदशान्तसङ्ख्यावाचिनामेकशेषद्वन्द्वावनभिधानान्न भवतःऽ इति  
+शेखरग्रन्थस्तु प्रचुरतरप्रयोगदर्शनाभावमूलकः । अत एव एकद्वित्रिमात्राणां  
+क्रमेण प्रश्लेषनिर्देशो व्याख्यानादित्यादौ न क्लेशकल्पनेति दिक्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ऊनेति । एकेन द्वाभ्यां वा ऊनाः षोडशवर्षाः यस्य स तथा । इदं विशेषणं ऽन युद्धयोग्यतामस्य पश्यामिऽ इत्युक्तिप्रयोजकम् । षोडशवर्षः कुमारः क्षत्रियकुमार एव कवचधरो युद्धार्हः इति शास्त्रम् । अतो रामो विश्वामित्रायतिकाले द्वादशवर्षः पञ्चदशवर्षो वेति काकदन्तपरीक्षायां बहु प्रयतते कश्चित्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -200,6 +367,20 @@ $18
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+I am the lord of this Akṣauhiṇī (A complete army consisting of 1,09,350 foot, 65,610 horse, 21,870 chariots, and 21,870 elephants.) of forces. Marching with this, will I engage with the night-rangers.
+</details>
+
+<details><summary>Griffith</summary>
+
+A mghty army will I bring 
+That calls me master, lord, and king,
+
+And with its countless squadrons fight 
+Against these rovers of the night.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -260,6 +441,53 @@ Here is this full _akṣauhiṇī_ army of which I am the protector and sovereig
 
 All three commentators quote the canonical _Mahābhārata_ (_Ādiparvan_ 1.2.15–18) table of military units (एको रथो गजश्चैको नराः पञ्च पदातयः । त्रयश्च तुरगास्तज्ज्ञैः पत्तिरित्यभिधीयते ... अनीकिनीं दशगुणां प्राहुरक्षौहिणीं बुधाः): 1 chariot, 1 elephant, 5 foot-soldiers, and 3 horses form a _patti_; multiplying successively by 3 yields _senāmukha_, _gulma_, _gaṇa_, _vāhinī_, _pṛtanā_, _camū_, and _anīkinī_, and 10 _anīkinīs_ constitute one _akṣauhiṇī_ (21,870 chariots, 21,870 elephants, 65,610 cavalry, and 109,350 infantry = 218,700 warriors).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इयमिति । ऽएको रथो गजश्चैको नराः पञ्च पदातयः । त्रयश्च तुरगास्तज्ज्ञैः पत्तिरित्याभिधीयते ॥ पंक्तिं तु त्रिगुणामेकं विदुः सेनामुखं बुधाः । त्रीणि सेनामुखान्येको गुल्म इत्याभिधीयते ॥ त्रयो गुल्मा गणो नाम वाहिनी तु गणास्त्रयः । स्मृतास्तिस्रस्तु वाहिन्यः पृतनेति विचक्षणैः ॥ चमस्तू पृतनास्तिस्रश्चम्वस्तिस्रस्त्वनीकिनी । अनीकिनीं दश गुणां प्राहुरक्षौहिणीं बुधाः ॥ ऽ इति । यस्याहमिति संधिरार्षः । पतिः पालकः । ईश्वरः स्वामी । योद्धेत्यस्य अस्मीति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तर्हि तव प्रतिज्ञा व्यर्था स्यात्तत्राह इयमिति । अक्षो रथावयवः, तस्य ऊहः  
+। तद्योगादिनिः । "ऋन्नेभ्यो ङीप्" इति ङीपि "पूर्वपदात्सञ्ज्ञायामगः" इति  
+णत्वम् । "अक्षादूहिन्याम् " इति वृद्धिः । अक्षौहिणी  
+स्वरूपमुक्तमादिपर्वणि "एको रथो गजश्चैको नराः पञ्च पदातयः । त्रयश्च  
+तुरगास्तज्ज्ञैः पत्तिरित्यभिधीयते । पत्तिं तु त्रिगुणामेकं विदुः  
+सेनामुखं वुधाः । त्रीणि सेनामुखान्येको गुल्म इत्यभिधीयते । त्रयो गुल्मा  
+गणो नाम वाहिनी तु गणास्त्रयः । स्मृतास्तिस्रस्तु वाहिन्यः पृतनेति  
+विचक्षणैः । चमूस्तु पृतनास्तिस्रस्ताश्च तिस्रस्त्वनीकिनी । अनीकिनीं  
+दशगुणां प्राहुरक्षौहिणीं बुधाः ॥ " इति। यस्याहं पतिरिति सन्धिरार्षः।  
+पतिः पालयिता। पातेर्डतिः। ईश्वरः नियन्ता। योद्धा योत्स्ये, लुट्।  
+तैर्यज्ञविघ्नकरैः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इयमिति । यस्येति पुँल्लिङ्ग आर्षः । ईश्वरः स्वयं समर्थः । योद्धेत्यत्र अस्मीति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इयमिति । यस्य यस्याः सेनायाः अहं पतिः पालकः ईश्वरो नियन्ता सा  
+इयमक्षौहिणी सेना अस्तीति शेषः । अनया सेनया सहितः युक्तो ऽहं गत्वा  
+तैर्भवद्यज्ञविघ्नकारकैर्निशाचरैः सह योद्धा युद्धं कर्तास्मीति शेषः। एतेन  
+रामगमनस्य न प्रयोजनमिति ध्वनितम् । तेन रामो भवता न नेतव्य इति  
+राजप्रार्थना सूचिता । यस्येति ऽसामान्ये नपुंसकम्ऽ । अत एव संहितायां  
+नार्षकल्पना । अक्षौहिणीस्वरूपं तु ऽएको रथो गजश्चैको नराः पञ्च पदातयः ।  
+त्रयश्च तुरगास्तज्ज्ञैः पत्तिरित्यभिधीयते ॥ पत्तिं तु त्रिगुणामेकं  
+विदुः सेनामुखं बुधाः । त्रीणि सेनामुखान्येको गुल्म इत्यभिधीयते ॥ त्रयो  
+गुल्मा गणो नाम वाहिनी तु गणास्त्रयः । स्मृतास्तिस्रस्तु वाहिन्यः पृतनेति  
+विचक्षणैः ॥ चमूस्तु पृतनास्तिस्रश्चम्वस्तिस्रस्त्वनीकिनी ॥  
+अनीकिनीदशगुणं प्राहुरक्षौहिणीं बुधाःऽ इति
+
+भारतादिपर्वणो ऽवगन्तव्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अक्षोहिणीति । ऽअक्षादूहिन्यां वृद्धिर्वक्तव्याऽ । सा च सङ्ख्यादिपर्वोक्ता--एको रथो गजश्चैको नराः पञ्च पदातयः । त्रयश्च तुरगास्तउज्ञैः पत्तिरित्यभिधीयते ॥ पत्तिं तु त्रिगुणामेकां विदुः सेनामुखं बुधाः । त्रीणि सेनामुखान्येको गुल्म इत्यभिधीयते ॥ त्रयो गुल्मा गणो नाम, वाहिनी तु गणास्त्रयः । स्मृतास्त्रिस्रस्तु वाहिन्याः पृतनेति विचक्षणैः ॥ चमूस्तु पृतनास्तिस्रश्चम्वस्तिस्रस्त्वनीकिनी । अनीकिनीं दशगुणां प्राहुरक्षौहिणीं बुधाःइति । यस्याहमितिसन्धिरार्षः । पतिः, पालयिता--ऽपातेर्डतिःऽ ईश्वरःस्वामी । योद्धेति तृच् । अस्तीति शेषः, तेर्यज्ञविघ्नकरैरिति च शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -269,6 +497,20 @@ All three commentators quote the canonical _Mahābhārata_ (_Ādiparvan_ 1.2.15�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And these servants of mine are Valiant, and warlike, and accomplished in weapons, and capable of fighting the Rākṣasas,—therefore, it behove you not to take Rāma.
+</details>
+
+<details><summary>Griffith</summary>
+
+Mv faithful heroes skilled to wield 
+The arms of war will take the field;
+
+Their skill the demons' might may break: 
+Ráma, my child, thou must not take.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -308,6 +550,24 @@ ones to combat the hordes of demons, but, it will be ungentle of you to take Ram
 
 These heroic and valiant warriors of mine are deeply skilled in missiles (_ime śūrāś ca vikrāntā bhṛtyā me ’straviśāradāḥ_) and are well-fitted to fight against the hordes of rākṣasas; you ought not to take Rāma away (_na rāmaṃ netum arhasi_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इम इति । विक्रान्ताः अक्षतविक्रमाः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इम इति । विक्रान्ताः अक्षतविक्रमाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इमे इति । शूराः शौर्यविशिष्टाः विक्रान्ताः पराक्रमवन्तः अस्त्रविशारदाः  
+अस्त्रोपलक्षितास्त्रशस्त्रनिपुणाः इमे भवन्निकटे स्थिता मे भृत्या एव  
+रक्षोगणैः योद्धुं योग्याः । सुकुमारत्वात् न राम इत्यर्थः । अतो रामं  
+नेतुं त्वं नार्हसि । च शब्द एवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -317,6 +577,20 @@ These heroic and valiant warriors of mine are deeply skilled in missiles (_ime �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And myself bow in hand, stationed at the van of the array, will battle with the rangers of the night as long as life is spared to me.
+</details>
+
+<details><summary>Griffith</summary>
+
+I, even I, my bow in hand, 
+Will in the van of battle stand,
+
+And, while my soul is left alive, 
+With the night-roaming demons strive.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -354,6 +628,45 @@ I war with those nightwalkers staying in the van of war. [1-20-5]
 
 I myself, bow in hand, shall stand as the protector of your sacrifice in the vanguard of battle (_aham eva dhanuṣpāṇir goptā samaramūrdhani_); for so long as I shall hold my vital breaths, I shall fight with the night-prowlers (_yāvat prāṇān dhariṣyāmi tāvad yotsye niśācaraiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गोप्ता । यज्ञस्येति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अहमेवेति । गोप्ता, अध्वरस्येति शेषः । प्राणान् धरिष्यामि, जीविष्यामीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अहमिति । यावत्कालं प्राणान्धरिष्यामि तावत्कालं धनुष्पाणिरहमेव गोप्ता ते  
+यज्ञस्य स्यामिति शेषः । कथं गोप्तासीत्यत आह समरमूर्धनि निशाचरैः  
+विघ्नकारकराक्षसैः सह योत्स्ये । यदा यदा राक्षसभीतिः भवन्तं प्राप्स्यति  
+तदा तदा तत्र गत्वा निशाचरान्हत्वा यज्ञं रक्षितास्मीत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अहमेव धनुष्पाणिर्गोप्ता समरमूर्धनि ।
+
+यावत्प्राणान् धरिष्यामि तावद्योत्स्ये निशाचरैः ॥ ५ ॥
+
+अत एवसमरमूर्धनीत्यादि ॥ १।२०।४,५ ॥
+
+॥ १।२०।६,७ ॥ निर्विघ्ना व्रतचर्या सा भविष्यति सुराक्षिता ।
+
+अहं तत्र गमिष्यामि न रामं नेतुमर्हसि ॥ ६ ॥
+
+बालो ह्यकृतविद्यश्च न च वेत्ति बलाबलम् ।
+
+न चास्रबलसंयुक्तो न च युद्धविशारदः ॥ ७ ॥
+
+न चासौ रक्षसां योग्यः, कूटयुद्धा हि ते भृशम् ।
+
+रामनयने का ऽनुपपत्तिरित्यतस्तद्वर्णनम्बाल इत्यादि । ऊनषोडशवर्षत्वादेव बालत्वम् । अत एवाकृतसर्वविद्यश्च । न हि धनुर्वेदे बालस्याधिकारः । अयमेव हेतुरग्रिमविशेषणानामपि सिद्धौ न चासौ रक्षसां योग्य इति । तत्सम्बन्धिनि रण इति शेषः । कुत इत्यतःकूटेत्यादि । ऽकूटं कपटशालादौऽ ॥ १।२०।६,७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -363,6 +676,20 @@ I myself, bow in hand, shall stand as the protector of your sacrifice in the van
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then well protected, your sacrifice will hold an unimpeded course. Therefore, I will repair thither, and it behoves you not to take Rāma.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thy guarded sacrifice shall be 
+Completed, from all hindrance free.
+
+Thither will I my journey make: 
+Ráma, my child, thou must not take.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -406,6 +733,25 @@ but, taking Rama with you will be ungracious of you. [1-20-6]
 
 Thus guarded well by me, that sacrificial vow of yours shall proceed free of all obstacles (_nirvighnā vratacaryā sā bhaviṣyati surakṣitā_). I myself shall go thither; you ought not to take Rāma away (_ahaṃ tatra gamiṣyāmi na rāmaṃ netum arhasi_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१७ ॥ नापि नातिचिरविप्रयोगस्ते पुत्रेणेत्याह — दशेति । यज्ञसंबन्धि दशरात्रात्मकः काल एव राममपेक्षत इति शेषः । हे राघव, ममायं यज्ञस्य कालो यथा यथोक्तं कालं नात्येति नातिक्रामति । ततोऽधिको विलम्बो न भवतीत्यर्थः ।  
+१८ ॥ तथेति । अत्रापि पूर्वश्लोकान्त्यार्धमावृत्त्या संबध्यते । हे राघव, ममायं यज्ञस्य कालो नात्येति नातिपतेत्तथा कुरुष्वेत्यन्वयः । धर्मार्थसहितम् । अर्थो रामस्यास्त्रादिलाभरूपः ।  
+२० ॥ चलनं कम्पः । ततोत्थायेति च्छान्दसम् । व्यषीदतेत्यप्येवम् । भयान्वितो रक्षोनिमित्तपुत्रवियोगभयान्वितः ।  
+२१ ॥ इतीति । अतीवात्यर्थं हृदयस्य हृदयपुण्डरीकवर्त्यात्मनो मनसोऽन्तःकरणस्य च विदारणं पीडाजनकम् । शुश्रुवाञ्छुश्राव । महान्नरपतिः । सार्वभौम इति यावत् । महात्मा महाबुद्धिः । व्यथितमना मूर्च्छितचित्तः । अभवदवस्थातुमशक्त आसनात्प्रचचाल च । निःसंज्ञः पपातेत्यर्थः ।  
+२२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्ड एकोनविंशः सर्गः ।  
+१९ ॥ तदिति । निःसंज्ञ इव निष्प्राण इव । रामे प्राकृतत्वबुद्ध्या राक्षसेभ्यो भयसंभावनया दानप्रतिज्ञाया च व्याकुलत्वान्मूर्च्छित इत्यर्थः । ततः संज्ञावान्गतमूर्च्छ इदं वक्ष्यमाणमब्रवीत् ।
+
+रामगमनेऽनुपपत्तिमाह—बाल इत्यादि । ऊनषोडशवर्षत्वादेव बालत्वव्यवहारः । स्नेहातिशयेन च । तेनैवाकृतविद्यत्वव्यवहारः । अन्यथा ऽसर्वे वेदविदः शूराः,ऽ ऽसर्वे ज्ञानोपसंपन्नाःऽ इति पूर्वोक्त्या विरोधः स्यात् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निर्विघ्नेति । सुरक्षिता मयात्यन्तं पालिता, अत एव निर्विघ्ना सा  
+भवत्कर्तृका व्रतचर्या भविष्यति, अतः तत्र भवद्यागनिकटे अहं गमिष्यामि, अतः  
+रामं नेतुं नार्हसि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -423,6 +769,22 @@ Pleading that young Rāma is unacquainted with treacherous rākṣasa warfare an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Youthful, and unaccomplished, and not knowing what constitutes strength and what not, and not equipped with the science of missiles, and unskilful in fight,
+
+He is not a match for Rākṣasas,—they being deceitful warriors.
+</details>
+
+<details><summary>Griffith</summary>
+
+A boy unskilled, he knows not yet 
+The bounds to strength and weakness set,
+
+No match is he for demon foes 
+Who magic arts to arms oppose.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -483,6 +845,23 @@ He is still a tender boy, his martial training not yet complete (_bālo hy akṛ
 
 How can Daśaratha call Rāma _akṛtavidyaḥ_ (“untrained in martial science”) when Sarga 18 just declared _sarve vedavidaḥ śūrāḥ_ and _dhanurvede ca niṣṭhitāḥ_ (1.18.25, 37)? **Tilaka**, **Śiromaṇi**, and **Govindarāja** offer two answers: (1) **Tilaka** attributes it to overwhelming paternal affection (_snehātiśayena_), which makes a father view his teenage son as still an untried child, so there is no contradiction with the poet’s objective statement in Sarga 18 (_tena pūrvoktyā na virodhaḥ_); (2) **Govindarāja** and **Śiromaṇi** distinguish general mastery of archery (_dhanurveda_) from initiation into the secret divine _astras_ (_aśikṣitadhanurvidyaḥ / anupadiṣṭa-mantrāstravidyaḥ_), which Rāma will indeed receive from Viśvāmitra Himself in Sarga 27!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बाल इति । बालः ऊनषोडशवर्षः, अत एव अकृतविद्यः अशिक्षितधनुर्विद्यः ।  
+बलाबलम्, शत्रूणामिति शेषः । "येषां च विरोधः शाश्वतिकः" इति एकवद्भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामगमनायोग्यत्वं विशदयन्नाह बाल इत्यादिभिः । बालः ऊनषोडशवार्षिकः, अत एव  
+अकृतविद्यः न कृता गुरूपदेशप्राप्त्या प्रकटिता विद्या येन, अत एव न  
+अस्त्रविद्यासंयुक्तः  
+अस्त्रोपलक्षितगुरूपदिष्टास्त्रशस्त्रादिज्ञानविशिष्टो न, अत एव न  
+युद्धविशारदः गुरूपदिष्टयुद्धनैपुण्यविशिष्टश्च न, अत एव बलाबलं न वेत्ति  
+गणयति । हिश्चत्रयं च हेतौ । एतेन रामनयनमयुक्तमिति ध्वनितम् । अत एव  
+ऽसर्वे वेदविदः शूराःऽ, ऽसर्वे ज्ञानोपसम्पन्नाःऽ इति पूर्वोक्तो न विरोधः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -495,6 +874,20 @@ How can Daśaratha call Rāma _akṛtavidyaḥ_ (“untrained in martial science
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Bereft of Rāma, O tiger among ascetics, I cannot live for a moment. Therefore, it behove you not to take him. If, O Brahman, it is your intention to take Rāma, then O you of excellent vows, do you also take me along with the Caturaṅga forces! (An army consisting of foot, horse, elephants, and cars.)
+</details>
+
+<details><summary>Griffith</summary>
+
+O chief of saints, I have no power, 
+Of Ráma reft, to live one hour:
+
+Mine aged heart at once would break: 
+Ráma, my child, thou must not take.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -564,6 +957,55 @@ The four kinds of troops are: chariots, elephants, cavalry, and foot soldiers.
 
 **Govindarāja** and **Śiromaṇi** highlight the poignant shift in Daśaratha’s argument: “Even setting aside Rāma’s tender age, consider _my_ nature (_tiṣṭhatu rāmasvabhāvaḥ, matsvabhāva evam_): parted from Rāma, I cannot survive for a single _muhūrta_!”—a tragic foreshadowing of _Ayodhyākāṇḍa_. Recognizing in v. 9cd that his refusal might seem to break his promise in Sarga 18, the King proposes a compromise in v. 10ab: “If you must take Rāghava, take him along with me and my fourfold army!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उक्तानुपपत्तिपरिहारायाह—यदि वेति ।
+
+इतोऽपि रामनयनमयुक्तमित्याह—षष्टिरिति । अतीतानीति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न चेति । रक्षसाम्, युद्ध इति शेषः । कूटयुद्धाः कपटयुद्धाः । इदमर्द्धम्
+
+तिष्ठतु रामस्वभावः, मत्स्वभावश्चैवमित्याह विप्रयुक्तः विश्लिष्टः
+
+यदीति । चत्वारि अङ्गानि चतुरङ्गानि । "दिक्सङ्ख्ये सञ्ज्ञायाम्" इति समासः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+न चेति । कूटयुद्धाः कपटयुद्धाः
+
+यदिवेति । चत्वार्यङ्गानिचतुरङ्गानि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु शिक्षयित्वा यागशालां नेष्यामि इत्यत आह नचेति । असौ रामः रक्षसां  
+योग्यो न च । राक्षसैर्योद्धुं नैवार्हतीत्यर्थः । तत्र हेतुः हि यतः  
+राक्षसाः कूटयुद्धाः कपटयुद्धकर्त्तारः । रामो न नेतव्य इत्यत्र  
+हेत्वन्तरमाह हे मुनिशार्दूल मुनिश्रेष्ठ रामेण विप्रयुक्तो विश्लिष्टः अहं  
+जीवितुं मुहूर्तमपि नोत्सहे न समर्थो ऽस्मि । तस्माद्रामं नेतुं त्वं  
+नार्हसि । एतेन स्वगमनेच्छा ऽपि रामेण सहैवेति सूचितम् । सार्धश्लोक  
+एकान्वयी चशब्द एवार्थे
+
+तदेव स्पष्टमाह यदीति । हे ब्रह्मन् हे सुव्रत यदि राघवं रामं  
+नेतुमिच्छस्येव तर्हि चतुरङ्गसमायुक्तं साङ्गसेनायुक्तं मया च सहितं रामं  
+नय स्वाश्रमं प्रापय । वाशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+जीवितुं मुनिशार्दूल न रामं नेतुमर्हसि ।
+
+तिष्ठतु रामस्य क्षमचिन्ता मद्वृत्तान्त एतावानित्याहविप्रयुक्त इत्यादि
+
+चतुरङ्गसमायुक्तं मया च सहितं नय ।
+
+अनन्तरोक्तानुपपत्तिपरिहारःअथवेत्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -573,6 +1015,20 @@ The four kinds of troops are: chariots, elephants, cavalry, and foot soldiers.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Kuśika’s son, I am sixty thousand years old; and (at this age) I have obtained Rāma after undergoing extreme troubles, it therefore, become you not to take Rāma.
+</details>
+
+<details><summary>Griffith</summary>
+
+Nine thousand circling years have fled 
+With all their seasons o'er my head,
+
+And as a hard-won boon, O sage, 
+These sons have come to cheer mine age.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -626,6 +1082,31 @@ Then take him accompanied by a fourfold army and together with me as well (_catu
 
 Having lived for sixty thousand years before obtaining Rāma through the _Aśvamedha_ and _Putreṣṭi_ penances (_kṛcchreṇa = yajñadīkṣādikleśena_), Daśaratha explains why his love is supreme for his eldest son: **Tilaka** points out on _dharmapradhāne_ (v. 12a) that in the _Smṛtis_ the eldest son alone is the chief performer of the father’s _śrāddha_ and royal _dharma_; if anything befell him, the ancestral rites and protection of the subjects would be severed (तदपाये पिण्डदानाद्यभावेन सर्वधर्मविच्छेद एव भवेत्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कृच्छ्रेण दुःखेन । क्वचित् ऽदुःखेनऽ इत्येव पाठः । यज्ञदीक्षादिलक्षणेन । परमिकायतिशयिता । स्वार्थे कः । चतुर्णामिति निर्धारणे षष्ठी । तेषां मध्येऽस्मिन्मम प्रीतिरधिकेत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+षष्टिरिति । दुःखेनोत्पादितः व्रतोपवासयज्ञानुष्ठानप्रयासेनोत्पादित इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामविश्लेषासहिष्णुत्वे कारणं बोधयन्नाह षष्टिरिति । हे कौशिक जातस्य इह  
+प्रादुर्भूतस्य मम वर्षसहस्राणि षष्टिर्व्यतीतानि । अनन्तरं दुःखेन  
+दुःखसाध्ययत्नेन अयं राम उत्पादितः प्रादुर्भावितस्तस्माद्रामं नेतुं त्वं  
+नार्हसि । चो ऽनन्तरार्थे । कृच्छ्रेणोत्पादित इति भ्ाट्टसम्मतः पाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+दुःखेनोत्पादितश्चायं न रामं नेतुमर्हसि ।
+
+इतश्चेतश्च रामनयनमयुक्तमित्याहषष्टिरित्यादि । जातस्य ममेति । अतीतानि तदनन्तरमिति शेषः । दुःखंव्रतोपवासयज्ञदीक्षालक्षणम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -635,6 +1116,26 @@ Having lived for sixty thousand years before obtaining Rāma through the _Aśvam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And among the four sons of mine, I find my highest delight in Rāma, my first-born, and the most virtuous of them all, therefore, it behoves you not to take Rāma.
+</details>
+
+<details><summary>Griffith</summary>
+
+My dearest love amid the four 
+Is he whom first his mother bore,
+
+Still dearer for his virtues' sake: 
+Ráma, my child, thou must not take.
+
+But if, unmoved by all I say, 
+Thou needs must bear my son away,
+
+Let me lead with him, I entreat, 
+A four-fold army all complete.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -674,6 +1175,38 @@ will be unjust of you. [1-20-11b, 12a]
 
 And this son was begotten by me through great hardship and penance (_kṛcchreṇotpāditaś cāyam_); you ought not to take Rāma away! For among all my four sons, my supreme and fondest love (_prītiḥ paramikā mama_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रीत्याधिक्ये कारणमाह—ज्येष्ठ इति । अनेन राज्ययोग्यता ध्वनिला । धर्मप्रधाने त्रिषु पुरुषार्थेषु धर्माधीनप्रवृत्तिके । राक्षसैर्युद्धे हि पाक्षिकनाशसंभावनया राज्याविच्छेद एव भवेत् । धर्मेण प्रजापालनं च नान्यतो निर्वहेत् । अतो रामो नेतुमयोग्यः । अथ रामनयनस्य सर्वथायोग्यत्वं प्रतिपादयितुं रक्षःस्वरूपं पृच्छति—किंवीर्या इति । के च ते किंनामानः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चतुर्णामिति । चतुर्णां पुत्राणां मध्ये रामे परमिका प्रीतिः । स्वार्थे  
+कप्रत्ययः । "प्रत्ययस्थात् कात् " इतीत् । तस्माज्ज्येष्ठत्वादेश्च न  
+नेतुमर्हसीति योजना
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+चतुर्णामिति । प्रीतिः परमिका मम । अस्मिन्निति शेषः । धर्मप्रधानम् धर्मः प्रधानं मुख्यं यस्य स तथोक्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चतुर्णामिति । चतुर्णामात्मजानां मध्ये ज्येष्ठे इति शेषः । मे मम प्रीतिः  
+परमिका अत्यधिका, अतः ज्येष्ठं प्रथमं प्रादुर्भूतं धर्मप्रधानं धर्मरक्षकं  
+रामं नेतुं त्वं नैवार्हसि । चशब्द एवार्थे हिशब्दो हेत्वर्थे । ऽज्येष्ठे  
+धर्मप्रधाने चऽ इति भट्टसम्मतः पाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ज्येष्ठं धर्मप्रधानं च न रामं नेतुमर्हसि ।
+
+परमिका । परमशब्दात्स्वार्थे कः । ऽप्रत्ययस्थात्ऽ इत्यादिना इत्वम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -692,6 +1225,19 @@ In reply to Daśaratha’s inquiry into how those treacherous demons should be c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+What is the prowess of the Rākṣasas? And whose sons are they? And who, pray are they? And what are the proportions of their bodies? And who protects them O foremost of ascetics?
+</details>
+
+<details><summary>Griffith</summary>
+
+What is the demons' might, O Sage? Who are they? What their parentage?
+
+What is their size? What beings lend 
+Their power to guard them and befriend?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -755,6 +1301,47 @@ deceitful militants. [1-20-13b, 14a]
 
 **Govindarāja** and **Tilaka** trace how Viśvāmitra systematically answers every one of Daśaratha’s questions across vv. 16–19: (1) _kasya putrāḥ_ (“Whose sons are they?”) → Rāvaṇa, their overlord, is born in the line of Pulastya as the son of Sage Viśravas (vv. 16a, 18b) and his two lieutenants Mārīca and Subāhu are the sons of Sunda and Upasunda; (2) _ke ca te_ (“Who are they by name?”) → Rāvaṇa (v. 16b), Mārīca, and Subāhu (v. 19c); (3) _kiṃvīryāḥ_ (“Of what valor are they?”) → empowered by Brahmā’s boon, Rāvaṇa afflicts the three worlds (v. 16cd); and (4) _ke caitān rakṣanti_ (“Who backs and protects them?”) → Rāvaṇa himself, the brother of Kubera, instigates and shields them (vv. 17–19). **Śiromaṇi** observes that Daśaratha’s anxious questioning reveals how paternal love (_vātsalya-rasa_) eclipses even his innate heroic ardor (_vīra-rasa_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कथंप्रमाणाः कीदृक्शरीरप्रमाणाः । रक्षन्ति । स्वामित्वेनेति शेषः । प्रतिकर्तव्यं प्रतिविधेयम् । संहारः कथं कर्तव्य इत्यर्थः ।
+
+मया रण इत्यत्र प्रतिकर्तव्यमित्यनुषङ्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ सर्वथा रामनयनमयुक्तमिति वक्तुं योद्धव्यस्वरूपं पृच्छति किमिति । के च  
+किन्नामधेयाः । कथम्प्रमाणाः, कीदृशाकारा इत्यर्थः । के रक्षन्ति, के तेषां  
+प्रधाना इत्यर्थः
+
+किंवीर्या इत्यस्योत्तरमाह स इति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+किमिति । किंवीर्याः कीदृशवीर्याः । ते किन्नामधेयाः कथम्प्रमाणाः कीदृग्विधशरीरप्रमाणाः । एतान् के रक्षन्ति । स्वामित्वेनेति शेषः
+
+कथमिति । प्रतिकर्तव्यम् प्रतिविधेयम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वस्तुतस्तु धर्मयुद्धकर्तृभिरस्माभिः कपटयुद्धकर्तारो राक्षसाः  
+निवारयितुमशक्या इति तत्रास्मद्गमनं निरर्थकमिति मनसि निश्चित्य तदेव  
+मुनिवचनेन द्रढयितुं योद्धव्यस्वरूपं पृच्छति किंवीर्या इत्यादिभिः । हे  
+मुनिपुङ्गव ते भवद्यज्ञविघ्नकर्तारो राक्षसाः किंवीर्याः  
+कीदृक्वीर्यविशिष्टा इत्यर्थः । कस्य पुत्राश्च ते के च । किन्नामान  
+इत्यर्थः । कथंप्रमाणाः कीदृक्प्रमाणविशिष्टाश्च एतान् राक्षसान् के  
+रक्षन्ति च
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कथंप्रमाणाः के चैतान् रक्षन्ति मुनिपुङ्गव ।
+
+अथ सर्वथा रामनयनमन्याय्यमिति प्रतिपादयितुं योद्धव्यरक्षस्वरूपादिप्रश्नःकिंवीर्या इत्यादि । के च त इति । किंनामान इति यावत् । कथंप्रमाणाःकिंवाक्यप्रमाणकाः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -765,6 +1352,16 @@ deceitful militants. [1-20-13b, 14a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And by what means shall either Rāma, or my forces, or, O Brahman, I myself be able to slay in fight those deceitful warriors—the Rākṣasas? Do you tell me, O adorable one, inflated as they are by virtue of their prowess, how can I stand them in fight?
+</details>
+
+<details><summary>Griffith</summary>
+
+How can my son their arts withstand? Or I or all my armed band?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -788,6 +1385,35 @@ deceitful militants. [1-20-13b, 14a]
 
 Or by my armies, O Brāhmaṇa, or by myself in battle against those treacherous fighters (_māmakair vā balair brahman mayā vā kūṭayodhinām_)? Tell me all of this in full, O venerable lord: how am I to stand in battle (_kathaṃ teṣāṃ mayā raṇe_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्थातव्यमिति । दुष्टभावानां तेषां संबन्धिआने रणे कथं स्थातव्यमिति च शंसेति संबन्धः । तत्र हेतुः—वीर्येत्यादि ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कथमिति । हे ब्रह्मन् कूटयोधिनां तेषां रक्ष्ासां रामेण वा मामकैः बलैः  
+सैन्यैर्वा मया वा कथं
+
+प्रतिकर्तव्यम् । शान्तिर्विधेया इत्यर्थः । वार्थश्चकारः
+
+सर्वमिति । हे भगवन् वीर्योत्सिक्ताः ये राक्षसाः तेषां दुष्टभावानां  
+निषिद्धविचारशीलानां रणे मया कथं केन प्रकारेण स्थातव्यम् इति सर्वं मे  
+मह्यं शंस कथय । एतेन तस्य युद्धोत्साहराहित्यं सूचितम् । तेन तस्य  
+वात्सल्यरसमग्नत्वं व्यक्तम् । तेन वीररसाद्वात्सल्यरसस्याधिक्यं सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मामकैर्वा बलैर्ब्रह्मन् मया वा कूटयोधिनाम् ।
+
+तेषां प्रतिकर्तव्यंप्रतिक्रिया संहारश्च कथं स्यात्
+
+स्थातव्यं दुष्टभावानां, वीर्योत्सिक्ता हि राक्षसाः ।
+
+दुष्टभावानां तेषां सम्बधिनि रण इति योजना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -801,6 +1427,35 @@ Or by my armies, O Brāhmaṇa, or by myself in battle against those treacherous
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing that speech of his, Viśvāmitra said, There is a Rākṣasa named Rāvaṇa, sprung from the line of Pulastya.
+</details>
+
+<details><summary>Griffith</summary>
+
+Tell me the whole that I may know 
+To meet in war each evil foe
+
+Whom conscious might inspires with pride.' [^gr1_1_22_p2_n1]
+
+[^gr1_1_22_p2_n1]: Consisting of horse, foot, chariots, and elephants.
+
+And Vis'vámitra thus replied: 
+'Sprung from Pulastya's race there came
+
+A giant known by Rávan's name. Once favoured by the Eternal Sire
+
+He plagues the worlds in ceaseless ire, 
+For peerless power and might renowned,
+
+By giant bands encompassed round. Vis'ravas for his sire they hold,
+
+His brother is the Lord of Gold. King of the giant hosts is he,
+
+And worst of all in cruelty. This Rávan's dread commands impel
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -895,6 +1550,47 @@ thus we hear. [1-20-17b, 18a]
 
 Although Mārīca and Subāhu are the immediate obstructors of the sacrifice at Siddhāśrama, Viśvāmitra begins his reply by describing Rāvaṇa (vv. 16–18). **Śiromaṇi** and **Govindarāja** explain the reason: first, Rāvaṇa is their sovereign instigator (_tena saṃcoditau_, v. 19a); second, by mentioning that Rāvaṇa holds Brahmā’s boon of invulnerability to gods and demons—yet is vulnerable to a human warrior—Viśvāmitra subtly hints why Daśaratha’s conventional armies cannot prevail and why the incarnate human prince Śrī Rāma alone must be sent!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रसिद्धश्चायं रावण इत्याह—श्रूयत इत्यादि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रसिद्धश्चायमित्याह श्रूयत इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तस्य राज्ञः तत्प्रसिद्धं वचनं श्रुत्वा विश्वामित्रः अभ्यभाषत ।  
+तदुक्तिमेवाह पौलस्त्यवंशप्रभवः रावणो नाम राक्षसो ऽस्तीति शेषः
+
+स इति । महाबलः महासैन्यस्वामी महावीर्यः महापराक्रमः, अत एव बहुभिः  
+राक्षसैर्वृतः ब्रह्मणा दत्तः वरः यस्मै स रावणः त्रैलोक्यं भृशं बाधते ।  
+एतेन त्रैलोक्यान्तःपातित्वात्स्वयज्ञस्यापि विघ्नकर्ता रावण इति ध्वनितम्
+
+श्रूयते इति । महावीर्यः साक्षादौरसः विश्रवसः मुनेः । हि यतः पुत्रः अत एव  
+वैश्रवणभ्राता यः रावणो नाम राक्षसः श्रूयते स महाबलः महासेनावान् यदा  
+यज्ञस्य साक्षान्नैव विघ्नकर्ता तदैव तेनैव रावणेन सञ्चोदितौ महाबलौ तौ  
+प्रसिद्धौ मारीचः सुबाहुश्च राक्षसौ एव यज्ञविघ्नं करिष्यतः कुरुतः ।  
+खलुशब्दः साक्षादर्थे वैतुचशब्दाः एवार्थकाः । सार्द्धश्लोकद्वयमेकान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पौलस्त्यवंशप्रभवो रावणो नाम राक्षसः ।
+
+स ब्रह्मणा दत्तवरस्त्रैलोक्यं बाधते भृशम् ॥ १६ ॥
+
+महाबला महावीर्यो राक्षसैर्बहुभिर्वृतः ।
+
+त्रैलोक्यं बाधत इति । इदं किं वीर्या इत्यस्योत्तरम् ॥ १।२०।१५,१६ ॥
+
+साक्षाद्वैश्रवणभ्राता पुत्रो विश्रवसो मुनेः ।
+
+प्रसिद्धश्चायं रावण इत्युच्यतेश्रूयत इति
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -913,6 +1609,21 @@ Hearing that the two mighty demons Mārīca and Subāhu obstruct the sacrifice a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having obtained a boon from Brahmā, he boldly opposes himself to three worlds, being possessed of great strength and prowess, and backed by innumerable Rākṣasas. And, O mighty monarch, I also hear that that lord of the Rākṣasas is the very brother of Vaiśravaṇa and the son of the ascetic Viśravaṇa.
+
+When that one possessed of mighty strength does not stoop to disturb the sacrifice himself, those powerful Rākṣasas, Mārīca and Subāhu, being incited by him, disturb the rites.
+</details>
+
+<details><summary>Griffith</summary>
+
+Two demons who in might excel, 
+Maricha and Suváhu hight,
+
+To trouble and impede the rite.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -967,6 +1678,27 @@ by him." Thus Sage Vishvamitra said to Dasharatha. [1-20-18b, 19]
 
 **Tilaka** and **Govindarāja** explain why Rāvaṇa does not come in person to defile Viśvāmitra’s sacrifice: out of haughty disdain for a mere sage’s rite (_anādarāt_, **Tilaka**) or because he considers such raids beneath his royal dignity (_aśakyatvādinā_, **Govindarāja**), he delegates the task to his mighty generals Mārīca and Subāhu.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यतो महाबलस्ततो यदानादरात्स्वयं यज्ञस्य विघ्नकर्ता न खल्वनादरात्स्वयं विघ्नाय नागच्छति तदा ।
+
+तेन रावणेन प्रेरितौ मारीचसुबाहू यज्ञविघ्नं करिष्यत इति संबन्धः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदेति । यदा स्वयं यज्ञस्य न विघ्नकर्ता स्वयं विघ्नाय नागच्छति तदा तेन रावणेन सञ्चोदितौ मारीचः सुबाहुश्च यज्ञविघ्नं करिष्यत इति सम्बन्धः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तेन सञ्चोदितौ द्वौ तु राक्षसौ वै महाबलौ ।
+
+मारीचश्च सुबाहुश्च यज्ञविघ्नं करिष्यतः ॥ १९ ॥
+
+यदा स्वयं न विघ्नकर्तेति । अलक्ष्यत्वादिनेति शेषः । तेन सञ्चोदिताविति किंप्रमाणा इत्यस्योत्तरम् ॥ १।२०।१८,१९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -976,6 +1708,20 @@ by him." Thus Sage Vishvamitra said to Dasharatha. [1-20-18b, 19]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The ascetic having spoken thus, the king then answered him, I am incapable of standing that wicked-souled one in fight.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then thus the king addressed the sage: 
+'No power have I, my lord, to wage
+
+War with this evil-minded foe; 
+Now pity on my darling show,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1023,6 +1769,21 @@ Thus addressed by that sage, the King then spoke to the sage: “Indeed I am not
 
 Notice the dramatic reversal between Spread 131 (where Daśaratha offered to lead his _akṣauhiṇī_ army in person) and v. 20 here (_na hi śakto ’smi saṃgrāme sthātuṃ tasya durātmanaḥ_): **Tilaka** remarks that the mere mention of Rāvaṇa’s name causes the King to lose all hope of countering the demons even himself (_rāvaṇanāma śrutvā svayam eva naṣṭapratīkārapratyāśo rājāha_)! On _alpabhāgyasya_ (v. 21c), **Tilaka** and **Govindarāja** explain why the King calls himself “of scant fortune”: because out of paternal terror he is failing to carry out the command of a great sage who came to his door (_tvanniyogākaraṇena_), whereas **Śiromaṇi** construes it as “one who obtained the fortune of sons only after a long, painful wait.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ रावणनाम श्रुत्वा स्वयमेव निवृत्तप्रतीकारप्रत्याशो राजाह—इत्युक्त इति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । तेन प्रसिद्धेन मुनिना रामनयनयत्नशीलेन विश्वामित्रेण इति अनेन  
+प्रकारेण उक्तः राजा महाराजाधिराजस्तदा तस्मिन्काले एव मुनिमुवाच ।  
+तदुक्तिमाह दुरात्मनः दुष्टस्वभावस्य दुर्ज्ञेयप्रयत्नस्य वा तस्य  
+राक्षसस्य सङ्ग्रामे स्थातुं नैव शक्तः अस्मि । एतेन वीररसस्य  
+वात्सल्यरसविरोधित्वं सूचितम् तेन तत्सदृशवात्सल्यरसवान्स  
+एवेत्यनन्वयालङ्कारः सूचितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1032,6 +1793,17 @@ Notice the dramatic reversal between Spread 131 (where Daśaratha offered to lea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Therefore, do you, O you versed in morality, extend your favour to my son! Of slender fortune as I am, you are my guide and my god.
+</details>
+
+<details><summary>Griffith</summary>
+
+And upon me of hapless fate, 
+For thee as God I venerate.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1070,6 +1842,34 @@ a god of ours. [1-20-21]
 
 Therefore, O knower of _dharma_, do you show grace toward my little son (_sa tvaṃ prasādaṃ dharmajña kuruṣva mama putrake_)! For to me, of scant fortune as I am, you are my very deity and preceptor (_mama caivālpabhāgyasya daivataṃ hi bhavān guruḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अल्पभाग्यस्य । त्वन्नियोगाकरणादिति शेषः । प्रसादयितुमाह—दैवतमित्यादि ॥ २१
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । अल्पभाग्यस्येति, त्वन्नियोगाकरणेनेति शेषः । प्रसादकरणे हेतुः  
+दैवतमिति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स इति । अल्पभाग्यस्य त्वन्नियोगाकरणेनेति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । हे धर्मज्ञ अल्पभाग्यस्य अल्पात् अल्पकालतः प्राप्तं भाग्यं  
+प्रकटपुत्रप्राप्तिरूपं यस्य तस्य मम दैवतं देवता गुरुश्च यतो भवान्, अतः  
+सः प्रसिद्धस्त्वं मम पुत्रके प्रसादं कुरुष्वैव । हिर्हेतौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अल्पभाग्यस्येति । प्रकृतिनियोगकरणासमर्थत्वादित्याशयः । कथं तर्हि मत्प्रसादप्रसङ्ग इत्यत्राहदैवतं हीत्यादि । देवताःब्रह्मविदः परमाचार्याश्च नित्यकृतार्थत्वतः कुतश्चित्किञ्चिदलाभान्न कोपादिविकृतिं प्राप्नुवन्तीत्याशयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1079,6 +1879,17 @@ Therefore, O knower of _dharma_, do you show grace toward my little son (_sa tva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Even the celestials and the Dānavas and the Gandharvas and the Birds and the Snakes are incapable of bearing Rāvaṇa in battle, what then is man?
+</details>
+
+<details><summary>Griffith</summary>
+
+Gods, spirits, bards of heavenly birth, 
+The birds of air, the snakes of earth
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1124,6 +1935,22 @@ Even the gods, Dānavas, Gandharvas, Yakṣas, birds (Garuda and his race), and 
 
 **Śiromaṇi** points out the figure _kāvyārthāpatti_ in v. 22: if even the celestials, Dānavas, Gandharvas, and Yakṣas cannot withstand Rāvaṇa, how much less mortal men? Because Viśvāmitra said only “granted a boon by Brahmā” (v. 16c) without disclosing that Brahmā omitted human beings from the boon, Daśaratha assumes Rāvaṇa is invincible to all beings alike! On _vīryavatāṃ vīryam ādatte_ (v. 23ab), **Tilaka** and **Govindarāja** explain that Rāvaṇa drains and neutralizes the strength of his opponents in battle, so retreating from him is no dishonor for a warrior (_rāvaṇasaṃgrāmavaimukhyaṃ na doṣāya, sarvāśakyatvāt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शेषः । प्राणान्धारयिष्यामि । जीविष्यामीत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वाशक्तत्वे हेतुमाह देवेति । युधि युद्धे रावणं सोढुं यदि देवादयो न  
+शक्तास्तर्हि मानवा न शक्ताः इति किं वक्तव्यम् । पुनरिति यद्यर्थे । एतेन  
+काव्यार्थापत्त्यलङ्कारेण सामान्याभावे विशेषाभावस्य निश्चितत्वेन यदि  
+सर्वे न शक्तास्तर्हि अहं न शक्त इति किंवक्तव्यमिति  
+काव्यार्थापत्त्यलङ्कारो ध्वनितः । तेन ब्रह्मणा दत्तवर इति  
+विश्वामित्रसामान्योक्त्या सर्वावध्यत्वं रावणस्येति राज्ञा निश्चितमिति  
+वस्तु व्यक्तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1134,6 +1961,25 @@ Even the gods, Dānavas, Gandharvas, Yakṣas, birds (Garuda and his race), and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O foremost of ascetics, whether you are accompanied with my son or my forces, you will not be able to stand him.
+</details>
+
+<details><summary>Griffith</summary>
+
+Before the might of Rávan quail, 
+Much less, can mortal man avail.
+
+He draws, I hear, from out the breast [^gr1_1_22_p4_n1]
+
+[^gr1_1_22_p4_n1]: 'The Gandharvas, or heavenly bards, had originally a warlike character but were afterwards reduced to the office of celestial musicians cheering the banquets of the Gods. Dr. Kuhn has shown their identity with the Centaurs in name, origin and attributes.' GORRESIO.
+
+The valour of the mightiest. No, ne'er can I with him contend,
+
+Or with the forces he may send. How can I then my darling lend,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1176,6 +2022,38 @@ forces, or with him, individually. [1-20-23, 24a]
 
 For that Rāvaṇa snatches away the very valor of the valiant in battle (_sa tu vīryavatāṃ vīryam ādatte yudhi rāvaṇaḥ_). Therefore I am unable to contend in battle either with him or with his forces (_tena cāhaṃ na śakto ’smi saṃyoddhuṃ tasya vā balaiḥ_),
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स हि वीर्यवतामिति । वीर्यमादत्ते स्वीकरोति, नाशयतीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव विशदयन्नाह स इति । हे मुनिश्रेष्ठ हे ब्रह्मन् राक्षसः  
+प्राप्तराक्षसस्वभावः स प्रसिद्धो रावणः युधि वीर्यवतां वीर्यमादत्ते  
+गृह्णाति एव । अतस्तेन रावणेन तस्य बलैः सैन्यैर्वा संयोद्धुं ममात्मजैः  
+स्वभावजनितैः अयोद्धव्ययोधनादिक्षात्रधर्मैरुपलक्षितो ऽहमेकाकी वा सबलः  
+ससैन्यो वा अहं कथमपि न शक्तोस्मि । एतेन स्वगमनानर्हत्वं सूचितम् । अतः  
+अमरप्रख्यं देवविशेषवत्प्रतीयमानं सङ्ग्रामाणामकोविदं  
+गुरूपदिष्टसङ्ग्रामविषयकज्ञानाभाववन्तम्, अत एव  
+बालमतनयमतमयोध्याविशेषशोभावलोकनार्थं मत्सततगमनं नयति प्रापयति तम् । अत एव  
+पुत्रकमित्यनेन न गतार्थता । पुत्रकमनुकम्पितसुतं नैव दास्यामि ।  
+सार्धश्लोकद्वयमेकान्वयि । चशब्दो हेत्वर्थे । हिशब्द एवार्थे ।  
+सत्वितिभट्टपाठः । सबल इत्यत्रापि अहमित्यनुकृष्यते । एतेन  
+मारीचसुबाहुपराभवं श्रुत्वा रावणो ध्रुवं तत्रागन्तेति  
+तस्याप्यस्मदादिकर्तृकवधे ब्रह्मानादरः स्यादिति राज्ञो विचारः सूचितः ।  
+तेन तस्य मर्यादापालकत्वं सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+रावणसङ्ग्रामाद्वैमुख्यमपि न मे दूषणं, अशक्यार्थत्वादित्याहदेवेत्यादि
+
+सबलो वा मुनिश्रेष्ठ सहितो वा ममात्मजैः ।
+
+वीर्यमादत्त इति । आहरतीति यावत् । तस्य वा बलैःमारीचादिभिरिति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1185,6 +2063,17 @@ For that Rāvaṇa snatches away the very valor of the valiant in battle (_sa tu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And how can I, O Brāhmaṇa, make over to you my son, of tender years, resembling an immortal, who is ignorant of warfare? I will not part with my son.
+</details>
+
+<details><summary>Griffith</summary>
+
+Godlike, unskilled in battle? No, 
+I will not let my young child go.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1231,6 +2120,18 @@ Whether accompanied by my army, O foremost of sages, or together with my sons (_
 
 **Tilaka** highlights the poignant force of _amaraprakhyam_ (“resembling an immortal in beauty”): Daśaratha means, “My Rāma only _looks_ like a god in loveliness, he is not actually a god (_amaratulyarūpam eva, na tv amaram iti tātparyam_)—and even if he were a god, v. 22 just proved that the gods themselves cannot withstand Rāvaṇa!”
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कथमिति । पुत्रकं पुन्नाम्नो नरकात् त्रायत इति पुत्रकम्, अनेन पुत्रतनयशब्दयोर्न पौनरुक्त्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+बालं मे तनयं ब्रह्मन् नैव दास्यामि पुत्रकम् ।
+
+अमरप्रख्यंदेवतुल्यरूपादिमन्तम् । तर्हि यज्ञरक्षायै देहि इत्यत्राहसङ्ग्रामाणामित्यादि । पुत्रकमिति । अनुकम्पायां कन् । अनुकम्पाया विषयभूतमिति यावत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1249,6 +2150,20 @@ Repeating in anguish that he will never give up his young son to fight the death
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The sons of Sunda and Upasunda resemble Kāla himself in battle, and it is they who are disturbing your sacrifice. Therefore I will not part with my son. And Mārīca and Subāhu are possessed of prowess, and accomplished in weapons.
+</details>
+
+<details><summary>Griffith</summary>
+
+Foes of thy rite, those mighty ones, 
+Sunda and Upasunda's sons,
+
+Are fierce as Fate to overthrow: 
+I will not let my young child go.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1302,6 +2217,50 @@ no, I cannot spare my son, in any case. [1-20-25b, 26a]
 
 Why does Daśaratha use both _tanayam_ and _putrakam_ in v. 25ab and repeat _naiva dāsyāmi putrakam_ in both v. 25b and v. 26b? **Tilaka** and **Govindarāja** observe that in the mouth of an anguished father stricken with terror for his child, such repetition is a supreme psychological ornament rather than a fault (_atiduḥkhitoktitvāt tanayaputrakaśabdayoḥ paunaruktyaṃ na doṣaḥ_), with the diminutive suffix _-ka_ (_anukampāyāṃ kan_) expressing tender pity. On _sutau sundopasundayoḥ_, **Govindarāja** and **Tilaka** note that Mārīca was the son of the Daitya Sunda (by the Yakṣa maiden Tāṭakā) and Subāhu the son of Upasunda, both transformed into fierce _rākṣasas_ through Sage Agastya’s curse (which Viśvāmitra will narrate in Sarga 25).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेति । अथ शत्रुस्वरूपज्ञानानन्तरं सुन्दोपसुन्दयोः सुतौ मारीचसुबाहू,  
+सुन्दपुत्रः मारीचः उपसुन्दपुत्रः सुबाहुः । पुत्रकम्, अनुकम्पायां कन् ।  
+अतो न दास्यामीत्युपस्कार्यम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथेति । तौ यज्ञविघ्नकरौ युष्मद्यज्ञविघ्नकारिणौ चेति सुतं नैव दास्यामीति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेवोपसंहरन्नाह अथेति । युद्धे कालोपमौ कालसदृशौ सुन्दोपसुन्दयोः सुतौ तौ  
+मारीचसुबाहू यतस्ते यज्ञविघ्नकरौ अतः ते तुभ्यं सुतमहं नैव दास्यामि ।  
+अथशब्दो हेत्वर्थे । एतेन ऽविवाहश्च विवादश्च समयोरेव शस्यतेऽ इति  
+न्यायादतिकठोराङ्गकातिक्रूरचेष्टितराक्षसाभ्यां  
+साकमतिकोमलाङ्गसकारणक्रूरतासंसर्गशून्यमत्सुतस्य युद्धमन्याय्यमिति राज्ञो  
+विचारः सूचितः
+
+ताविति । दैत्यकुलोद्धहौ अत एव वीर्यवन्तौ सुशिक्षितौ शोभनशिक्षायुक्तौ तौ  
+प्रसिद्धौ यक्षस्य कन्यायां जातौ चकारेणागस्त्यशापेन राक्षसत्वं प्राप्तौ  
+यौ मारीचः सुबाहुश्च तयोः सम्बन्धिनमन्यतरमन्यो भिन्नः तरः पराभूतिकारी च स  
+एव स इति कर्मधारयः, तं सम्भावितभवदरिमित्यर्थः योद्धुं ससुहृद्गणः  
+सुहृद्गणसहितः अहं यास्यामि । एतेन मारीचसुबाहू योद्धुं न यास्यामीति  
+व्यञ्जितम् । राक्षसत्वं प्राप्तावित्यनेन ब्रह्मप्राप्तवररावणसम्बन्धः  
+सूचितः । तेन तत्र गमनाभावे हेतुर्व्यक्तः । यक्षस्य कन्यायां जातावित्यनेन  
+तयोर्यक्षत्वं फलितम् । तेन यक्षा न हन्तव्या इति ध्रुवं प्रति मनूक्तेः  
+स्मरणं राज्ञो जातमिति ध्वनितम् । तेनापि तयोर्हनने मन्वनादरः स्यादिति  
+गमनाभावे हेतुर्बोधितः । अन्यथा ताभ्यां युद्धमन्तरापि  
+अस्मदादिगमनस्यावश्यकत्वे सहबान्धवः बान्धवसहितः अहं भवन्तमनुनेष्याम्येव  
+भवद्भिः सह गमिष्याम्येवेत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यज्ञविघ्नकरौ तौ, ते नैव दास्यामि पुत्रकम् ।
+
+तयोरन्यतरेणाहं योद्धा स्यां स सुहृद्गणः ॥ २६ ॥
+
+सुन्दोपसुन्दयोस्तौ सुतौ युद्धे कालोपमौमारीचसुबहू इति यावत् । अतः तद्युद्धस्य पुत्रकं न दास्यामीति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1311,6 +2270,19 @@ Why does Daśaratha use both _tanayam_ and _putrakam_ in v. 25ab and repeat _nai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+But with my friends I will repair to encounter one of them. If you do not consent to this, I beseech you with my friends, (do you desist!)
+</details>
+
+<details><summary>Griffith</summary>
+
+Maricha and Suváhu fell 
+Are valiant and instructed well.
+
+One of the twain I might attack. With all my friends their lord to back.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1360,6 +2332,11 @@ Against either one of those two I shall march forth to fight along with my host 
 
 Even in his final offer, Daśaratha no longer claims he can fight both demons at once: he offers to march with his allies against _one_ of the two at a time (_tayor anyataraṃ yoddhum_), or else (_anyathā_), if Viśvāmitra refuses to accept him in Rāma’s stead, to fall at the sage’s feet with all his kinsmen to beg forgiveness (_anuneṣyāmi bhavantaṃ sahabāndhavaḥ_, **Tilaka**).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मारीच इति । तयोरन्यतरेण योद्धा स्यामिति काकुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1371,6 +2348,11 @@ Even in his final offer, Daśaratha no longer claims he can fight both demons at
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing these words of the lord of men, a mighty ire took possession of that foremost of regenerate ones, Kuśika’s son; and the fire of the Maharṣi’s wrath flamed up even like to a fire fed by fuel and clarified butter.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1442,6 +2424,42 @@ At this wild and incoherent prattle of the monarch (_iti narapatijalpanāt_), a 
 **20.28 (narapatijalpanāt & maharṣivahniḥ)**
 
 All three commentators call attention to the noun _jalpanāt_ (“incoherent prattle”): going back on a solemn royal promise (1.18.58: _kartā cāham aśeṣeṇa_) is unworthy speech (_asaṅgatokteḥ_, **Govindarāja**). In the closing _Puṣpitāgrā_ metaphor (_maharṣivahniḥ_), **Tilaka** and **Govindarāja** explain the two stages of the blaze: Viśvāmitra’s asceticism had already kindled him like dry sacrificial fuel (_ādau śuṣkasamidbhiḥ suhutaḥ_), and Daśaratha’s refusal poured clarified butter (_ājyasiktaḥ_) straight onto that fire!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति नरपतिजल्पनाद्द्विजेन्द्रं कुशिकसुतं सुमहान् विवेश मन्युः ।
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे विंशः सर्गः ॥ २०  
+॥
+
+उत्तरसर्गार्थमन्ते सङ्गृह्णानि इतीति । जल्पनात् असङ्गतोक्तेः ।  
+कोपाविष्टत्वे दृष्टान्तमाह सुहुत इति । आदौ समिद्भिः सुहुतः तत आज्यसिक्तो  
+वह्निरिव महर्षिवह्निर्महर्षिश्रेष्ठः उज्ज्वलितस्समभवत् सञ्जातज्वालो बभूव  
+। मुनिपक्षे क्रोधवृद्धिः । पुष्पिताग्रावृत्तम् "अयुजि नयुगरेफतो यकारो  
+युजि च नजौ जरगाश्च पुष्पिताग्रा" इति लक्षणात्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उज्ज्वलितः रोषजज्वालाख्यचित्तवृत्तियुक्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । द्विजेन्द्रं द्विजश्रेष्ठं कुशिकसुतं विश्वामित्रमित्यनेन  
+प्रकारेण नरपतिजल्पनात् राजभाषणात् सुमहानतिप्रवृद्धः मन्युः कोपः विवेश ।  
+अतः समिद्भिः सुहुत आज्यसिक्तः, अत एव उज्ज्वलितः प्रदीप्तो वह्निरिव  
+महर्षिवह्निः समभवत् । वह्निरित्यध्याहृतम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे विंशः सर्गः
+
+--
+
+सुहुतः प्रथमं शुष्कसमिद्भिः पश्चादाज्यसिक्तो ऽग्निरिवेति योजना । सार (२७) मानः
 </details>
 </details>
 

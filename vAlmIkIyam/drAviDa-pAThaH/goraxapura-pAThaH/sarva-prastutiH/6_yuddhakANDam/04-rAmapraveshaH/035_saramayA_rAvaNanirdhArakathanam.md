@@ -41,6 +41,12 @@ As the thunderous blare of conchs and war-drums announces Rāma's approach, Rāv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The fearful notes of drum and shell 
+Upon the ear of Rávan fell.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तेन शङ्खविमिश्रेण भेरीशब्देन नादिना ।  
@@ -83,6 +89,13 @@ resonant roll of kettle drums, mingled with the blast of couches.
 
 With that resounding roar of war-drums mingled with the blare of conchs, mighty-armed Rāma, the conqueror of enemy citadels (_parapuraṃjayaḥ_), approaches [Laṅkā].
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामसेनारणभेरीशङ्खरवश्रवणखिन्नेनरावणेन सभायांमन्त्रिणःप्रति तदानीमपितेषा मौदासीन्यस्यानौचित्योक्त्यागर्हणम् ॥ १ ॥ माल्यवतारावणंप्रति शास्त्रोदितनीतिप्रदर्शनपूर्वकं विपत्सूचकापशकुननिवेदनेन रामेणसंधानविधानम् ॥ २ ॥
+
+अथ माल्यवदुपदेशः पञ्चत्रिंशे–तेनेति ॥ शङ्खविमिश्रेण शङ्खशब्दविमिश्रेण । उपयाति उपाययौ ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -92,6 +105,15 @@ With that resounding roar of war-drums mingled with the blare of conchs, mighty-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+One moment quailed his haughty look, 
+One moment in his fear he shook,
+
+But soon recalling wonted pride, 
+His counsellors he sternly eyed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -135,6 +157,11 @@ looked towards his ministers.
 
 Hearing that tumult, Rāvaṇa, the lord of _rākṣasas_, plunged into reflection (_dhyānam āsthāya_) for a moment and surveyed his ministers.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ध्यानमास्थाय किं मयेदानीं कर्तव्यमिति ध्यानं कृत्वेत्यर्थः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -145,6 +172,12 @@ Hearing that tumult, Rāvaṇa, the lord of _rākṣasas_, plunged into reflecti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And with a voice that thundered through 
+The council had* began anew:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -192,6 +225,18 @@ none.
 
 Then addressing all those ministers assembled there and making the entire council hall reverberate, Rāvaṇa of mighty strength spoke thus—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आभाष्यामन्त्र्य ।
+
+रामबलमहं जानामीति सचिवांस्तुवन्नाह—जगदिति । जगत्संतापयतीति जगत्संतापनः । अगर्हयन्निति च्छेदः । अस्य रामस्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आभाष्य संबोध्य । सभां आस्थानमण्डपं । उदीक्षणाशयमुद्घाटयति गर्हयन्निति । गर्हयनुवाच गर्हात्मिकांवाचमुवाचेत्यर्थः ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -203,6 +248,24 @@ Then addressing all those ministers assembled there and making the entire counci
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Lords, I have heard--your tongues have told-- 
+How Raghu's son is fierce and bold.
+
+To Lanká's shore has bridged his way 
+And hither leads his wild array.
+
+I know your might, in battle tried, 
+Fighting and conquering by my side.
+
+Why now, when such a foe is near, 
+Looks eye to eye in silent fear?
+
+He ceased, his mother's sire well known 
+For wisdom in the council shown,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -267,6 +330,16 @@ Rama, you too look on each other in silence."
 
 **5:** “What you have spoken regarding Rāma has been heard by me. Even knowing you to be of unfailing valor in battle, I behold you silently (_tūṣṇīkān_) gazing at one another upon learning of Rāma&#x27;s prowess!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तूष्णीकानिति । अद्य रामविक्रमं विदित्वान्योन्यमीक्षतस्तूष्णीकान्निरुत्साहान्पश्यामीदं । किमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गर्हाप्रकारमाह श्लोकद्वयेन – तरणमिति ॥ तूष्णीकान् तूष्णींशीलान् । शीले को मलोपश्च इति कप्रत्ययोमलोपश्च । तूष्णींशीलस्तु तूष्णीकः इत्यमरः । निरुत्साहानित्यर्थः ॥ ४ – ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -276,6 +349,11 @@ Rama, you too look on each other in silence."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Malyaván *, sage and faithful guide. Thus to the monarch's speech replied:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -322,6 +400,16 @@ intelligent demon called Malyavan, answered him thus:
 
 Then, upon hearing the words of Rāvaṇa, a _rākṣasa_ of supreme wisdom named Mālyavān, his maternal grandfather (_mātāmahaḥ_), spoke as follows:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+‘मातुः पैतामहः’ इति पाठे रावणमातुः पितामहपुत्रस्तस्याः पितेत्यर्थ इति तीर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पितामहस्य पुत्रः पैतामहः पितृव्य इत्यर्थः । कैकसी सुमालिपुत्रीत्युत्तररामायणे -भिधानान्माल्यवतस्तद्भातृत्वाच्च पितामहशब्दस्य नियतसापेक्षत्वान्नासामर्थ्यदोषः । पितेत्यर्थइत्येके । वृद्धो मातामहोऽब्रवीदिति कचित्पाठः ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -339,6 +427,14 @@ Expounding the canons of statecraft, Mālyavān counsels Rāvaṇa to conclude p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Long reigns the king in safe repose. Unmoved by fear of vanquished foes,
+
+Whose feet* by saving knowledge led 
+In justice's* path delight to tread:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -388,6 +484,16 @@ constitute fourteen sciences.
 
 “O king, that monarch who is thoroughly schooled in the branches of royal learning (_vidyāsv abhivinītaḥ_) and adheres to sound policy (_nayānugaḥ_) rules over sovereignty for a long time and brings his foes under his sway.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तद्वाक्यमाह—विद्यास्विति । विद्यासु चतुर्दशस्वभिविनीतः शिक्षितः । नयानुगो नीतिमार्गगः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नीतिमार्गपर्यालोचनायां बलवता रामेण संधिः करणीय इत्यभिप्रायेण प्रथमं नयस्य श्रेयोहेतुत्वं दर्शयति — विद्येति ॥ विद्यासु आन्वीक्षिकीत्रयीवार्तादण्डनीत्याख्यासु चतसृषु विद्यासु । अभिविनीतः अभितः शिक्षितः । अतएव नयानुगः नीतिशास्त्रानुसारी योराजा सः चिरं ऐश्वर्यं ईश्वरत्वं । शास्ति अधितिष्ठति । तमिममर्थं विशदमुक्तवान्कामन्दकः – आन्वीक्षिकीं त्रयीं वार्तां दण्डनीतिं च पार्थिवः । तद्विद्भिस्तत्क्रियोपेतैश्चिन्तयोद्विनयान्वितः ॥ आन्वीक्षिक्यात्मविज्ञानं धर्माधर्मौ त्रयीस्थितौ । अर्थानर्थौ तु वार्तायां दण्डनीत्यां नयानयौ ॥ विद्याश्चतस्र एवैता योगक्षेमाय देहिनाम् । विद्याविनीतो नृपतिर्न । कृच्छ्रेष्ववसीदति इति ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -397,6 +503,12 @@ constitute fourteen sciences.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who knows to sheath the sword or wield, 
+To sue for peace*, to strike or yield:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -440,6 +552,16 @@ his own party and attains a great power."
 
 Making peace (_saṃdadhānaḥ_) at the proper season and waging war (_vigṛhṇan_) with enemies [when advantageous], while strengthening his own side, he attains supreme sovereignty.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तां नीतिमेवाह—संदधान इति । कालेन संधानविग्रहोचितकालानुसारेण ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नयानुग इत्युक्तं तत्र नयस्वरूपमाह – संदधान इति ॥ कालेन स्वबलक्षयकालेन । संदधानः संधानं कुर्वन् । स्वबलवृद्धिकालेन विगृहन् । विग्रहं कुर्वन् । ऐश्वर्येच्छुना कालानुरूपं संधिविग्रहौ कार्यावित्यर्थः । एवं कुर्वतः फलमाह – स्वपक्षेति ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -449,6 +571,15 @@ Making peace (_saṃdadhānaḥ_) at the proper season and waging war (_vigṛh�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Prefers, when foes are stronger, peace, 
+And bids a doubtful conflict cease.
+
+Now, King, the choice before thee lies, 
+Make peace with Ráma, and be wise.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -493,6 +624,16 @@ enemy."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Peace (_saṃdhiḥ_) should be concluded by a king who is declining or equal in strength; he should never underestimate an enemy, and only when superior in power (_jyāyān_) should he wage war.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कश्च तयोः कालस्तत्राह—हीयमानेनेति । क्षीयमानेन समेन च कर्त्रा संधिः कार्यः, ज्यायानप्रबलो विग्रहं कुर्वीत । सर्वथा शत्रुं नावमन्येत । नोपेक्षेतेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संधेर्विग्रहस्य च कालं विविच्य दर्शयति–हीयमानेनेति ॥ हीयमानेन हीयमानबलेन । समेन समबलेन च राज्ञा स्वशत्रुणा सह संधि ः कर्तव्यः । ज्यायान् अधिकबलस्तु । शत्रुं नावमन्येत नोपेक्षेत । किंतु तेन सह विग्रहं कुर्वीत । हीयमानः समः संधिं कुर्यात् । अधिको विग्रहं कुर्यादित्यर्थः ॥ ९ ॥
 </details>
 </details>
 
@@ -547,6 +688,16 @@ for whose sake you are being attacked, be restored to him."
 
 Therefore, O Rāvaṇa, peace with Rāma commends itself to me; let Sītā, on whose account you are assailed (_abhiyukto &#x27;si_), be surrendered to him!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं हि स्वपक्षवृद्धिर्भवतीत्युक्तम् । स्वपक्षे वर्धनं कुर्वन्निति । तत्तस्माद्धीयमानस्य तव बलवता रामेण संधिरिह्यं रोचते । संधानोपायमाह—यदर्थमिति । सीतार्थमित्यर्थः । अभियुक्तः परैः स्वयं वाभिनिविष्टोऽसि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्त्वेवं प्रस्तुते किमुपन्यस्तं तत्राह – तदिति ॥ तत् तस्मात् । एवं नीतिशास्त्रस्थितेः हीयमानस्य तव बलवता रामेण संधिर्मह्यं रोचत इत्यर्थः । बलवता संधिर्दानेन विना न फलति । तच्च सीताप्रत्यर्पणादेव सेत्स्यतीत्याह – यदर्थमिति । यदर्थं अभियुक्ताः स्म विरुद्धाः स्म । सा सीता तस्मै रामाय प्रदीयताम् ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -600,6 +751,16 @@ victory of Rama. Do not get an enmity with them. Let alliance with him be accept
 
 All the celestial sages (_devarṣayaḥ_) and _gandharvas_ desire his victory; do not enter into hostility with him—let peace with him please you!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शत्रोर्वृद्धिः स्वक्षयश्च संधानकालः, तत्राद्यः स्पष्ट एवेत्याह— तस्येति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कथं रामस्य बलवत्त्वं तत्राह – यस्येति ॥ देवाश्च ऋषयश्च देवर्षयः । ते तुभ्यं । रामस्य देवबलवत्त्वात् बलवत्वमित्यर्थः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -652,6 +813,16 @@ and the demons. Celestials take refuge in righteousness and demons in unrighteou
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The adorable grandsire Brahmā created two sides alone for the gods and the _asuras_—righteousness and unrighteousness (_dharmādharmau_), which have those two as their respective abodes (_tadāśrayau_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ स्वपक्षक्षयं दर्शयितुं सामान्यतो जगतः क्षयवृद्धिहेतुमाह—असृजदिति । भगवान्पितामहः सुराणामसुराणां च हिताहितप्राप्तिपरिहारार्थौ विधिनिषेधरूपौ द्वावेव पक्षावसृजत् । किंवाविषयौ तौ तत्राह—धर्माधर्मौ तदाश्रयौ तयोर्विधिनिषेधयोः क्रमादाश्रयौ विषयौ । विधिविषयो धर्मो निषेधविषयश्चाधर्मः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+देवादीनां रामजयकाङ्क्षित्वे को हेतुरित्याशय देवादीनां धर्मपक्षपातित्वाद्धर्मस्य रामाश्रयत्वादित्यभिप्रेत्याह- असृजदित्यादिना ॥ भगवान् सर्वज्ञः पितामहः । हि यस्मात् । सुराणां असुराणां च । पक्षौ अवलम्बभूतौ । द्वावेव धर्माधर्मौ । असृजत् । अतः धर्माधर्मौ तदाश्रयौ सुरासुराश्रयौ । असुरशब्देनात्रासुरप्रकृतयो राक्षसादयश्च विवक्षिताः ॥ १२ ॥
 </details>
 </details>
 
@@ -714,6 +885,16 @@ Unrighteousness is indeed on the side of ogres and demons."
 
 Righteousness (_dharmaḥ_), indeed, is declared to be the side of the high-souled immortals, whereas unrighteousness (_adharmaḥ_), O _rākṣasa_, is the side of the _rākṣasas_ and the _asuras_.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्रामराणां धर्मस्तद्विषयो विधिः पक्षः । राक्षसा राजसा असुरास्तामसा इति भेदः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनयोः कतरः केषां पक्ष इत्यत्राह — धर्मो हीति ॥ महात्मनामिति हेतुगर्भविशेषणं । महास्वभावानामित्यर्थः । समीचीनप्रकृतीनामितियावत् । अमहात्मनामित्यसुरादिविशेषणं चार्थसिद्धं । तथाच धर्मस्य देवपक्षत्वाद्रामस्य तदाश्रयत्वाद्देवादयो रामपक्षपातिन इतिभावः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -723,6 +904,12 @@ Righteousness (_dharmaḥ_), indeed, is declared to be the side of the high-soul
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This day the captive queen restore 
+Who brings the foe to Lanká's shore.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -770,6 +957,19 @@ When unrighteousness swallows righteousness, it incites Kali Yuga the fourth age
 
 Righteousness verily swallows up unrighteousness when the Kṛta age (_kṛtam yugam_) comes into being; unrighteousness swallows up righteousness when the Tiṣya [Kali] age (_tiṣyaḥ_) prevails.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नृपस्य रावणस्य दोषादन्यायाच्छ्रेयो न पश्यन्ति । नष्टजीविताशा अभूवन्नित्यर्थः ।  
+२८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे चतुस्त्रिंशः सर्गः ।  
+३४ ॥ उपयाति स्म । लङ्कामिति शेषः ।  
+अथ तयोः कालविशेषाणाभिभवानभिभवौ दर्शयति—धर्मो वै इत्यादि । यदा कृतं युगमभूत्तदा तस्मादेव कालाद्धेतोः प्रवृद्धो धर्मोऽधर्मं ग्रसतेऽभिभवति । वै प्रसिद्धम् । यदा तिष्यः कलिः प्रवर्तते तदा तत एव हेतोरधर्मो धर्मं ग्रसते । कलौ पादेन धर्मस्थितेः । तथाहि—सर्वदा सुखसाधनं धर्म एकरूप एव । अधर्मस्त्रिधा । धर्मान्यस्तद्विरोधी तदभावश्चेति । तत्राद्यः शाक्तादिधर्ममार्गे दृष्टो धर्माभासः । द्वितीयो हत्यादिलक्षणः । अन्त्यः स्वस्वविहितनित्यधर्मलोपात्मा । कृते त्रिविधाधर्माभाव एव । त्रेतादौ क्रमादेकद्वित्रिभिरधर्मैः संवलनं धर्मस्य । एवं च कलावधर्माभिभूतपादत्रयत्वादेकपादेन धर्मस्य वृत्तिरक्षता । एवं च धर्मतो देवत्वमधर्मतो राक्षसत्वादीति सूचितम् । नन्वधर्मस्य रक्षोऽसुरधर्मत्वे रक्षोसुराणां धर्मफलैश्वर्यजयादि कथमिति चेच्छृणु । देवाः केवलधर्मपराः । रक्षोसुराः काम्यराजसतामसधर्ममात्रपराः । तादृशधर्ममनुतिष्ठतोऽपि तानुक्तत्रिप्रकाराधर्मो न मुञ्चत्येव । रजस्तमःप्रकृतित्वात् । अतो धर्मकरणेन सुखिनोऽपि ते काम्यत्वेन सान्ततया धर्मफलान्तेऽधर्मफलभोगभाज इति न दोषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं देवादिपक्षपाताद्रामस्य बलीयस्त्वमुपपाय धर्मस्य प्राबल्यादपि तदाह — धर्म इति । अत्र यदेतिशेषः । धर्मः अधर्म यदा ग्रसते अभिभवति । तदा कृतं युगं अभूत् भवति । पुरुषेषु प्रवर्तते । आर्ष ः कालव्यत्ययः । अधर्मो यदा धर्म ग्रसते तदा तिष्यः कलिः । प्रवर्तते । तिष्यः कलौ च पुष्ये च इत्यमरः ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -779,6 +979,12 @@ Righteousness verily swallows up unrighteousness when the Kṛta age (_kṛtam y
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Sire by whom the worlds are swayed 
+Of yore the Gods and demons made.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -823,6 +1029,16 @@ destroyed and unrighteousness favoured by you. So, the enemies are stronger than
 
 Therefore, as you roamed through the worlds, great righteousness too was struck down by you and unrighteousness was embraced; because of that, our enemies have grown stronger than we.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्तु तावता, प्रकृते किमायातं तत्राह— तत्त्वयेति । तदित्सव्ययम् । तत्तादृशो निखिलैश्वर्यादिसाधनो धर्मो लोकान्दिग्विजय्याय चरता निहतो यज्ञदानतपसां विघ्नं चरता तस्य नाशः कृतः । अधर्मश्च प्रगृहीतः । अनेकद्विजदेवर्व्यादिपीडनेनेति शेषः । तेन कारणेनास्मदस्मत्तः परे शत्रवो बलिनः । धर्महान्यधर्मपरिग्रहयोरभावात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततः किमित्यपेक्षायां त्वय्यधर्मेण कलेः प्रवेशात्कृतापेक्षया कलेर्दुर्बलत्वादस्मदपेक्षया रामो बलवानित्याह – तदिति ॥ लोकान् चरता दिग्विजयार्थमिति शेषः । विनिहतः । परदारपरि ग्रहार्थमिति शेषः । अस्मदिति पञ्चमीबहुवचनं । परे शत्रवो रामादयो धार्मिकाः । यद्वा कृतं युगमिति शब्दसमुदायेन शुभं लक्ष्यते । तिष्य इत्यनेनाशुभं । यदा धर्मः अधर्मं ग्रसते तदा शुभं भवति । यदा अधर्मो धर्म ग्रसते तदा अशुभं भवतीत्यर्थः । एवं भवतु मया किं कृतमित्याह – तदिति ॥ तत् धर्माधर्मयोरेवंरूपत्वात् । त्वया शुभहेतुर्धर्मो विनिहतः अशुभहेतुरधर्मश्च परिगृहीतः । तेन पराजयरूपाशुभहेत्वधर्मकृद्भ्योस्मत्जयरूपशुभहेतुधर्मपराः परे बलिन इत्यर्थः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -832,6 +1048,15 @@ Therefore, as you roamed through the worlds, great righteousness too was struck 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With these Injustice sided; those 
+Fair Justice for her champions chose.
+
+Still Justice dwells with Gods above; 
+Injustice, fiends and giants love.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -876,6 +1101,16 @@ favourable to demons, the sect of demons is thereby getting augmented."
 
 Swollen through your negligence (_pramādāt_), that serpent of unrighteousness (_adharmo &#x27;hiḥ_) now devours us, whereas [righteousness], cherished by the gods (_surabhāvanaḥ_), augments the side of the celestials.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अधर्मजानर्थं दर्शयति—स इति । ते तव प्रमादाच्चित्तदोषात्प्राक्संपादित इदानीं प्रवृद्धोऽधर्मरूपोऽहिर्नोऽस्मान्ग्रसते । सुरैर्भावनं नित्यानुष्ठानं यस्य धर्मस्य सोऽसौ धर्मः सुराणां तदंशभूतानां परेषां पक्षं विवर्धयति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अधर्मं स्वीकृत्य धर्मे निहते तेषां सुराणां बलवत्त्वं कथमित्याशयाधर्मस्याश्रयना -शकत्वादित्यभिप्रायेणाह- स इति ॥ सः अधर्मः । ते प्रमादात् अविमृश्यकरणात् । विवृद्धः । नः अस्मान् । ग्रसते नाशयति । सुरभावनः सुरानुकूलः सन् सुराणां पक्षं विवर्धयति ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -885,6 +1120,15 @@ Swollen through your negligence (_pramādāt_), that serpent of unrighteousness 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thou, through the worlds that fear thee, long 
+Hast scorned the right and loved the wrong,
+
+And Justice, with thy foes allied, 
+Gives might resistless to their side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -931,6 +1175,16 @@ created a great alarm in the sages, having the nature of fire."
 
 By you, addicted to sensual pleasures (_viṣayeṣu prasantena_) and acting recklessly at whim (_yatkiṃcitkāriṇā_), great distress has been caused to the sages who are like blazing fire.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रावणस्याधर्मपरिग्रहं प्रपञ्चयति—विषयेष्विति । विषयेषु स्त्रीवारुण्यादिषु प्रसक्तेन तत एव यत्किंचित्कारिणा निर्मर्यादं यथेष्टं कुर्वता त्वया ऋषीणामुद्वेगः क्रोधो जनितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वकृतस्याधर्मस्य सुरपक्षवृद्धिहेतुत्वं कथमित्याशङ्क्य ऋषीणामुद्वेगजननद्वाराऽधर्म -प्रवर्तकत्यादित्याह-विषयेष्विति ॥ विषयेषु प्रसक्तेन अतएव यत्किञ्चित्कारिणा देवर्षिप्रमुखानां कन्यापत्नीहरणादिकं कुर्वता । ऋषीणामुद्वेगः मनस्तापः । जनितः कृतः ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -940,6 +1194,24 @@ By you, addicted to sensual pleasures (_viṣayeṣu prasantena_) and acting rec
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thou, guided by thy wicked will, 
+Hast found delight in deeds of ill,
+
+And sages in their holy rest* 
+Have trembled, by thy power oppressed.
+
+But they, who check each vain desire, 
+Are clothed with might which burns like fire.
+
+In them the power and glory live 
+Which zeal and saintly fervour give.
+
+Their constant task, their sole delight 
+Is worship and each holy rite,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -962,6 +1234,16 @@ By you, addicted to sensual pleasures (_viṣayeṣu prasantena_) and acting rec
 
 Their spiritual power (_prabhāvaḥ_) is unassailable like a blazing fire; with their souls purified by austerity (_tapasā bhāvitātmānaḥ_), they delight in upholding righteousness.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु किं तेषां क्रोधेन तत्राह—तेषामिति । तेषां प्रभावः क्रोधजस्तापः प्रदीप्तपावक इव दुर्धर्षो दुःसहः । कुतो दुःसहता तत्प्रभावस्य तत्राह—तपसेति । धर्मस्यानुग्रहेऽनुग्रहः संबन्धस्तत्संपादने रताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अग्निकल्पत्वमुपपादयति – तेषामिति । उद्वेगात्किं कृतवन्तस्तत्राह – तपसेति ॥ भावितात्मानः पूतात्मानः । धर्मस्यानुग्रहे संवर्धने । रताः ॥ १८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -979,6 +1261,12 @@ Mālyavān describes how the twice-born sages' Vedic chants, sacrificial smoke, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To chant aloud the Veda hymn, 
+Nor let the sacred fire grow dim.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1001,6 +1289,11 @@ Mālyavān describes how the twice-born sages' Vedic chants, sacrificial smoke, 
 
 Those self-controlled twice-born sages (_dvijātayaḥ_) perform those foremost sacrifices, offer oblations into the sacred fires according to ritual precept, and recite the Vedas aloud.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मुख्यैः श्रेष्ठैः। तैस्तैः अग्निष्टोममारभ्य विश्वसृजामयनपर्यन्तैः ः । अग्नानुद्दिश्य जुह्वति होमं कुर्वन्ति । देवतोद्देशेन द्रव्यत्यागो यागः । त्यक्तस्याग्नौ प्रक्षेपो होम इत्यनयोर्भेदः ॥ १९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1010,6 +1303,15 @@ Those self-controlled twice-born sages (_dvijātayaḥ_) perform those foremost 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now through the air like thunder ring 
+The echoes of the chants they sing.
+
+The vapours of their incense rise 
+And, veil with cloudy pall the skies,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1063,6 +1365,18 @@ all directions, as thundering clouds in a hot season."
 
 Overpowering the _rākṣasas_, they sent forth the reverberations of Vedic chant (_brahmaghoṣān_); [the _rākṣasas_] fled in all directions like thunderclouds at the onset of summer (_uṣṇage_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुख्यैर्यज्ञैर्ध्यानरूपैर्ब्रह्मघोषान्वेदघोषानुदीरयन्नुदैरयन्कृतवन्तः ।
+
+दिशो विप्रद्रुतास्तदुदीरितब्रह्मघोषेण । राक्षसा इति शेषः । ऽस्तनयित्नुर्बलाहकःऽ । उष्णो ग्रीष्मस्तद्गते । रवाविति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभिभूय अगणयित्वा । ब्रह्मघोषान् उदैरयन् । उच्चारयन्ति स्म । वेदांश्चोचैरधीयत इत्यस्य विवरणमिदं । तपःप्रभृतिकर्मणः फलमाह — दिश इत्यादिना सर्वा दिशःप्रतिविद्रुताः । राक्षसा इतिशेषः । उष्णगे ग्रीष्मे । स्तनयित्नुरिव मेघ इव । जातावेकवचनम् ॥ २० – २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1072,6 +1386,12 @@ Overpowering the _rākṣasas_, they sent forth the reverberations of Vedic chan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Rákshas might grows weak and faint 
+Killed by the power of sage and saint.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1179,6 +1499,15 @@ Practiced in those sacred regions by ascetics of firm vows (_dṛḍhavrataiḥ_
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+By Brahmá's boon thy life was screened 
+From God, Gandharva, Yaksha *, fiend;
+
+But Vánars, men and bears* arrayed 
+Against thee now, thy shores invade.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] देवदानवयक्षेभ्यो गृहीतश्च वरस्त्वया ।  
@@ -1201,6 +1530,14 @@ Practiced in those sacred regions by ascetics of firm vows (_dṛḍhavrataiḥ_
 
 Moreover, the boon of invulnerability (_varaḥ_) was obtained by you from gods, _dānavas_, and _yakṣas_ [alone]; yet mighty men, _vānaras_, bears, and _golāṅgūla_ monkeys of firm valor have come here and are roaring!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बलिनोपि देवाः ब्रह्मदत्तवरमहिम्ना न प्रहर्तुं शक्नुयुरिति चेत्तत्राह—देवदानवेत्यादिना  
+देवदानवयक्षेभ्य एवावध्यत्ववरो गृहीतः । न तु मानुषादिभ्य इति भावः ॥ २३ ॥
+
+तर्हि किमायातमित्यत्राह – मानुषा इति ॥ द्वयोरपि बहुवचनं पूजायां । महाबला महासैन्याः । इह लङ्कायाम् ॥ २४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1210,6 +1547,12 @@ Moreover, the boon of invulnerability (_varaḥ_) was obtained by you from gods,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Red meteors, heralds of despair 
+Flash* frequent through the humid* air,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1250,6 +1593,11 @@ are coming hither, roaring like lions."
 
 Beholding manifold, terrible, and diverse portents (_utpātān_) in great numbers, I foresee the destruction of all the _rākṣasas_.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं परागमनेन किं त्वशुभनिमित्तदर्शनेनापि भयमुत्प्रेक्ष्यमित्याह – उत्पातानिति ॥ उत्पातान् विविधान् दिव्यान्तरिक्षभौमभेदभिन्नान् । बहुविधान् भौमादिषुप्रत्येकंविविधान् । अनुपश्यामि तर्कयामि ॥ २५ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1267,6 +1615,12 @@ Mālyavān recounts terrifying portents in Laṅkā: clouds raining hot blood, w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Foretelling to my troubled mind 
+The ruin of the Rákshas kind
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1311,6 +1665,11 @@ things, I am perceiving a destruction of all the demons."
 
 Dreadful, terrifying clouds roaring with harsh thunder (_kharābhistanitāḥ_) rain down hot blood (_śoṇitena uṣṇena_) upon Laṅkā on every side.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+खराभिस्तनिताः परुषगर्जिताः । घोराः विरूपाः । प्रतिभयंकराः । प्रतीत्युपसर्गमात्रं । भयंकरा इत्यर्थः ॥ २६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1320,6 +1679,12 @@ Dreadful, terrifying clouds roaring with harsh thunder (_kharābhistanitāḥ_) 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With awful thundering overhead 
+Clouds black as night are densely spread,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1363,6 +1728,11 @@ Lanka on every side."
 
 Tears fall from the weeping mounts (_vāhanānām_); covered with dust and drained of color (_vivarṇāḥ_), [the quarters and banners] do not shine as before (_yathāpuram_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ध्वस्ताः धूसराः । अतएव विवर्णाः विगतवर्णाः ॥ २७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1372,6 +1742,12 @@ Tears fall from the weeping mounts (_vāhanānām_); covered with dust and drain
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And oozing* from the gloomy pall 
+Great drops of blood on Lanká fall
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1414,6 +1790,11 @@ discoloured, covered with dust and are not shining as before."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Predatory beasts (_vyālāḥ_), jackals, and vultures howl most frightfully and, entering Laṅkā, gather in packs inside the pleasure-groves (_ārāme_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यालाः दुष्टाः । वाश्यन्ति वाशितं कुर्वन्ति । कुत्सितस्तं कुर्वन्तीत्यर्थः । समवायान् सङ्घान् ॥ २८ ॥
 </details>
 </details>
 
@@ -1466,6 +1847,11 @@ are in the groves, forming into groups."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Dark-complexioned women (_kālikāḥ_) standing in front laugh aloud with white teeth (_pāṇḍurair dantaiḥ_), plundering the houses in dreams after speaking [inauspiciously].
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कालिकाः नीलवर्णाः स्त्रियः । पूतनाप्रमुखा इति यावत् । शक्तय इत्येके । पाण्डुरैर्दन्तैरुपलक्षिताः सत्यः । प्रतिभाष्य प्रतिकूलमाभाष्य । गृहाणि गृहस्थितवस्तूनि । मुष्णन्त्यः हसन्ति । एवं दृश्यन्त इत्यर्थः ॥ २९ ॥
 </details>
 </details>
 
@@ -1523,6 +1909,11 @@ in front, laughing loudly with their white teeth."
 
 Dogs devour the ritual offerings (_balikarmāṇi_) of the households; asses are born among cows, and mice among mongooses (_nakuleṣu_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बलिकर्माणि बलिकर्मसाधनानि हवींषि नकुलैः सह । वर्तन्तइतिशेषः ॥ ३० ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1540,6 +1931,12 @@ Mālyavān describes further prodigies: cats mating with leopards, red-footed pa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Dogs roam through house and shrine to steal 
+The sacred oil * and curd and meal.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1586,6 +1983,16 @@ rats of mongoose."
 
 Cats mate with leopards (_dvīpibhiḥ sārdham_), swine with dogs, and _kiṃnaras_ too consort with _rākṣasas_ as well as with humans.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धूमः । उत्तिष्ठतीति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समीयुः संयन्ति । द्वीपिभिः व्याघ्रैः । मानुषैः । राक्षसा इति शेषः । मानुषाश्चात्रोत्पातजनिता एव ॥ ३१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1595,6 +2002,12 @@ Cats mate with leopards (_dvīpibhiḥ sārdham_), swine with dogs, and _kiṃna
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Cats pair with tigers*, hounds with swine, 
+And asses' foals are born of kine.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1639,6 +2052,11 @@ men."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Impelled by Time (_kālacoditāḥ_), pale, red-footed birds—pigeons (_kapotāḥ_)—roam about to herald the destruction of the _rākṣasas_.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कालचोदिताः दैवप्रेरिताः । विनाशाय विनाशसूचनायेत्यर्थः । वाताय कपिला विद्युत् – इत्यादिवत् । कपोताः कपोताख्या विहङ्गा इत्यन्वयः ॥ ३२ ॥
 </details>
 </details>
 
@@ -1695,6 +2113,13 @@ foretelling the extermination of demons."
 
 Screeching ‘_cīcīkūcī_’ (_cīcīkūcīti vāśantyaḥ_), female _śārikā_ mynah birds perched in the houses fall down entangled, vanquished by quarrelsome birds (_kalahaiṣibhiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वेश्मसु मधुरसंल्लापार्थं पोषिताः शारिकाः । मधुरभाषणानि विहाय वीचीकूचीति क्रूरं वाश्यन्तीत्यर्थः ॥ ३३ ॥
+
+पक्षिणः काकादयः । मृगाच पूर्वं निर्जिता अपि पुनः कलहैषिणः सन्तः । ग्रथिताः पुञ्जीभूताः । पतन्ति धावन्ति । प्रत्यादित्यं रुदन्ति चेत्यन्वयः ॥ ३४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1705,6 +2130,12 @@ Screeching ‘_cīcīkūcī_’ (_cīcīkūcīti vāśantyaḥ_), female _śāri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In these and countless signs I trace 
+The ruin of the giant race,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1952,6 +2383,15 @@ _____________
 
 Both _Tilaka_ and _Śiromaṇi_ gloss आयतिक्षमम् as action conducive to future well-being (उत्तरकालसुखदं यत्कर्म तदवधार्य). Having delivered this counsel and observed Rāvaṇa's unyielding disposition, Mālyavān falls silent.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नन्वन्यराक्षांस्तत्तपः संतापयतु, मया तु ब्रह्मणः सकाशादवध्यत्ववरो लब्ध इति चेत्तत्राह—देवेति ।
+
+वानरादयः । न देवादय इति भावः ।
+
+किं च दुर्निमित्तैरप्यस्माकमनर्थ-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1963,6 +2403,18 @@ Both _Tilaka_ and _Śiromaṇi_ gloss आयतिक्षमम् as action c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Tis Vishnu's self who comes to storm 
+Thy city, clothed in Ráma's form;
+
+For, well I ween, no mortal hand 
+The ocean with a bridge has spanned.
+
+O giant King, the dame release, 
+And sue to Raghu's son for peace'
+</details>
 
 <details><summary>मूलम्</summary>
 

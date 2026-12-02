@@ -87,6 +87,19 @@ After the lapse of some time (_kasyacit tv atha kālasya_), Yudhājit, the king 
 
 **3:** And the king gave to Rāma blankets and jewels (_kambalāni ca ratnāni_), wondrous fine garments (_citravastram athottamam_), and auspicious ornaments as well (_śubhāny ābharaṇāni ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+७ ॥ दशवर्षसहस्राणीति यागकालमर्यादेयम्, न तु सीता वियोगानन्तरं तावान्यागकाल इति कतकः । तन्न सीतावियोगानन्तरं तावतो यागकालत्वे किं बाधकमिति चिन्त्यम् । न तु भूमौ सीतागमनोत्तरमिति वक्तुं युक्तम् ।  
+१० ॥ स्थिता स्थितानि । अनुरञ्जन्त्यनुरञ्जयन्ति ।  
+११ ॥ सुभिक्षम् । अभवदिति शेषः ।  
+१३ ॥ पौत्राः कुशलवाद्याः ।  
+१४ ॥ अन्वियाय तस्या अनु पश्चादियाय । कालधर्ममिति शेषः । बहुविधं नानाप्रकारम् ।  
+१५ ॥ सर्वधर्मं सर्वधर्मसाध्यसुखभोगम् ।  
+१७ ॥ पित्र्याणि पितृकर्मापेक्षितानि ब्रह्मरत्नानि ब्राह्मणदेयोत्तमवस्तूनि प्रयच्छति स्मेत्यनुकर्षः । ऽबहुरत्नानिऽ इति पाठान्तरम् । पितॄन्देवानिवर्धयन्पूजयन् । यज्ञांश्चकारेति । पिण्डपितृयज्ञानित्यर्थः ।  
+१८ ॥ वर्धयानस्य वर्धयमानस्य । ऽयज्ञैर्बहुविधैर्देवान्वर्धयानस्यऽ इति पाठान्तरम् । यत्तु ऽएवं प्रशासत्तस्तस्य राघवस्य महेश्वरि । अत्ययाद्दशसाहस्रं रममाणस्य सीतया ॥ ऽ इति पाद्मे उक्तम्, तत्र सीतया भूमौ स्थितया स्थितस्य रममाणस्य राज्यं कुर्वत इत्यर्थः । साहस्रमिति स्वार्थेऽण् । ऽअत्ययादर्धसाहस्रम्ऽ इति पाठे सहस्राणां समूहः साहस्त्रं सहस्रसमूह इत्यर्थकतया दशसहस्रेत्यर्थकमेव । आयुस्तस्यैकादशसहस्रवर्षाणि ।  
+१९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे एकोनशततमः सर्गः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -124,6 +137,11 @@ After the lapse of some time (_kasyacit tv atha kālasya_), Yudhājit, the king 
 
 **5:** —going forth to meet him for the distance of a krośa (_pratyudgamya ... krośamātram_) accompanied by his younger brothers (_sahānujaḥ_), Kākutstha paid utmost homage to Gārgya (_gārgyaṃ sampūjayām āsa_) as Śakra honors Bṛhaspati.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अश्वपतिनः अश्वपतेः ॥ ४-५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -156,6 +174,16 @@ After the lapse of some time (_kasyacit tv atha kālasya_), Yudhājit, the king 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having thus honored that sage and accepted that wealth (_taddhanaṃ pratigṛhya ca_), and having asked step by step about every aspect of his maternal uncle’s welfare (_pṛṣṭvā pratipadaṃ sarvaṃ kuśalaṃ mātulasya ca_), Rāma began to question that illustrious sage once seated (_upaviṣṭaṃ mahābhāgam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतिपदं प्रत्येकं सर्वं सर्वप्रकारं कुशलं पृष्ट्वा मातुलस्य कुशलं पृष्ट्वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रतिपदमिति । प्रत्येकं कुशलं पृष्ट्वेत्यर्थः ॥ ६-९ ॥
 </details>
 </details>
 
@@ -295,6 +323,11 @@ _________________
 
 “‘This Gandharva realm (_ayaṃ gandharvaviṣayaḥ_), adorned with fruits and roots (_phalamūlopaśobhitaḥ_), lies on both banks of the river Sindhu (_sindhor ubhayataḥ pārśve_)—a territory supremely lovely (_deśaḥ paramaśobhanaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सिन्धोः सिन्धुनद्याः । अयं देशः अस्मद्देशसमीप इत्यर्थः ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -325,6 +358,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘And it is guarded by Gandharvas (_taṃ ca rakṣanti gandharvāḥ_), armed and skilled in warfare (_sāyudhā yuddhakovidāḥ_)—three crores of exceedingly mighty warriors (_trikoṭyo vai mahābalāḥ_), the sons of Śailūṣa, O hero.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शैलूषो गन्धर्वराजः । गन्धर्वनगरं च विनिर्जित्येत्यनुकर्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शैलूषः गन्धर्वराजः ॥ ११ ॥
 </details>
 </details>
 
@@ -371,6 +414,18 @@ Declaring that none but Rāma can subdue that splendid land, Gārgya wins Rāma�
 
 **13:** “‘No other has access there (_anyasya na gatis tatra_), and that country is supremely lovely (_deśaḥ paramaśobhanaḥ_); let this please you, O mighty-armed one (_rocatāṃ te mahābāho_), for I do not speak what is unbeneficial to you (_nāhaṃ tvām ahitaṃ vade_).’”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तक्ष इत्यकारान्तः । मातुलेन भरतमातुलेन युधाजिता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वपुरे चेति । तद्देश इति शेषः ॥ १२ ॥
+
+अन्यस्य त्वद्व्यतिरिक्तस्य । तत्र देशे गतिः प्राप्तिप्रसङ्ग एव नास्तीत्यर्थः । तत्साधने फलमुक्तं—देशः परमशोभन इति ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -401,6 +456,11 @@ Declaring that none but Rāma can subdue that splendid land, Gārgya wins Rāma�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing those words of the great sage and of his maternal uncle (_maharṣer mātulasya ca_), the delighted Rāghava said “So be it!” (_uvāca bāḍham ity eva_) and looked meaningfully upon Bharata (_bharataṃ cānvavaikṣata_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भरतं चान्ववैक्षतेति । पर्यालोचनार्थमित्यर्थः ॥ १४-२० ॥
 </details>
 </details>
 
@@ -607,6 +667,16 @@ Then, under a benign asterism (_nakṣatreṇa ca saumyena_), placing the son of
 
 That army, invincible even to the gods (_durādharṣā surair api_), marched forth from the city like a host led by Śakra (_śakrayukteva nagarān niryayāv atha_), escorted a long distance by Rāghava (_rāghavānugatā dūram_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शक्रयुक्तेवेन्द्रनियुक्ता देवसेनेव राघवानुगता रामानुगता । दूरम् । एकद्विवासपर्यन्तमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शक्रयुक्तेव इन्द्रयुक्ता देवसेनेव । नगरान्निर्ययौ दूरमिति । एकद्विवासरपर्यन्तमित्यर्थः ॥ २१-२३ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -708,6 +778,26 @@ And vast throngs of exceedingly fierce flesh-eating spirits (_bhūtagrāmāś ca
 
 Many thousands of lions, tigers, and boars (_siṃha-vyāghra-varāhāṇām_) and of sky-ranging birds (_khecarāṇāṃ ca pakṣiṇām_) went onward in front of the army (_senāyā yayur agrataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सेनाया अग्रतो ययुः । पिशिताशिनामग्रतो यानं सुशकुनम् । अभिमुखागमनमेवापशकुनमिति भावः ।
+
+तिनः । नुमार्षः । अश्वपतेरित्यर्थः ।  
+९ ॥ गन्धर्वविषयो गन्धर्वदेशः ।  
+१० ॥ सिन्धोः सिन्धुनदस्योभयतः पार्श्वे वर्तमानः परमशोभनोऽयं देशोऽस्मद्देशसमीपे वर्तते ।  
+१२ ॥ स्वे पुरे निवेशय । तद्देशे इति शेषः । अन्यस्य त्वद्व्यतिरिक्तस्य तत्र देशे गतिः प्राप्तिप्रसक्तिर्जयप्रसक्तिश्च नास्ति । एवं तत्साधने को लाभस्तत्राह-देशः परमशोभन इति ।  
+१३ ॥ भरतं चान्ववैक्षत । तवायमंश इत्यबोधयदित्यर्थः ।  
+१४ ॥ अथ राघवो रामो द्विजमब्रवीत् ।  
+१७ ॥ पुरवरे निवेश्य निर्मायात्मजौ संनिवेश्य । तयोः पुरयोरिति शेषः । अतिधार्मिको भरतः ।  
+१९ ॥ अङ्गिरःसुतं गार्ग्यम् ।  
+केकयं केकयदेशं युधाजितं वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सेनाया अग्रतो ययुरिति । पिशिताशनादीनामग्रतो यानं सुशकुनं । अभिमुखतः आगमनमेवापशकुनम् ॥ २४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -749,6 +839,11 @@ Many thousands of lions, tigers, and boars (_siṃha-vyāghra-varāhāṇām_) a
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having journeyed on the road for a month and a half (_adhyardhamāsam uṣitā pathi_), that army, free from all affliction (_senā nirāmayā_) and filled with joyous, well-nourished troops (_hṛṣṭapuṣṭa-janākīrṇā_), reached Kekaya (_kekayaṃ samupāgamat_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+केकयं युधाजितमित्यर्थः ॥ २५ ॥
 </details>
 </details>
 

@@ -83,6 +83,32 @@ that Rama replied Janaki. [4-10-1]
 
 Having heard this speech uttered by Vaidehī out of devotion to her husband (_bhartṛ-bhaktayā_), Rāma, steadfast in righteousness (_dharme sthitaḥ_), then replied to Jānakī:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं रामः सत्यप्रतिज्ञः निर्वैरं च रक्षोवधं न करिष्यति तथा च मद्वियोगेन  
+रक्षोवधेन भवितव्यं मद्विरहं च न सहिष्यते,  
+सङ्कटमिदमुपस्थितमित्याकुलचित्ता वैदेही पतिप्रेमान्धा  
+रक्षोवधान्निवर्तयितुमुपक्रान्ता । रामस्तु सीताविरहं सोढ्वापि तन्मूलवैरेण  
+रक्षांसि निहत्य प्रतिज्ञा निर्वोढव्येति समाधत्ते दशमे  
+वाक्यमेतत्त्वित्यादि । भर्तृभक्तयेत्यनेन भर्तृप्रेमपारवश्येन  
+पूर्वमुक्तमिति ज्ञायते । धर्मे स्थित इत्यनेन सीताविरहक्लेशमङ्गीकृत्यापि  
+प्रतिश्रुतनिर्वहणपरता द्योत्यते । यद्यपि खरवध एव दण्डकारण्यवासिभिरर्थितो  
+रामेण प्रतिज्ञातश्च तथापि खरवधो रावणवधमूलमिति खरवधद्वारा रावणवधो  
+ऽप्यर्थित एवेति सीतयोक्तमुपपन्नम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वाक्यमिति । धर्मे स्थितः मुनिपरिपालनात्मके धर्मे स्थितः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सीतावचनश्रवणानन्तरकालिकरामप्रत्युक्तिं वर्णयितुमाह--वाक्यमिति ।  
+भर्तृभक्तया भर्तृसेवापरायणया वैदेह्या व्याहृतं कथितं श्रुत्वा रामः  
+प्रत्युवाच ह
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -92,6 +118,18 @@ Having heard this speech uttered by Vaidehī out of devotion to her husband (_bh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The words that Sítá uttered, spurred 
+By truest love, the hero heard:
+
+Then he who ne'er from virtue strayed 
+To Janak's child his answer made:
+
+'In thy wise speech, sweet love, I find 
+True impress of thy gentle mind,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -135,6 +173,30 @@ are apt to speak of your familial brought up, for you are the daughter of virtue
 
 “Salutary and fitting (_hitam ... sadṛśam_) is the speech spoken by you in affection, O queen, setting forth the duty of our race (_kulaṃ vyapadiśantyā_), O knower of _dharma_, daughter of Janaka.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुलं व्यपदिशन्त्या ऽक्षत्रियाणां तु वीराणाम्ऽ इत्यादिना क्षत्रियकुलधर्मं बोधयन्त्या ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्निग्धया अनुरक्तया । कुलं व्यपदिशन्त्या स्वमहाकुलीनत्वं प्रख्यापयन्त्या  
+त्वया । सदृशम् अनुरागकुलसदृशं हितमुक्तम् । हितोक्तौ हेतुः धर्मज्ञ इति ।  
+कुलव्यपदेशे हेतुः जनकात्मज इति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कुलं व्यपदिशन्त्या क्षत्रियाणां हि वीराणामित्यादिना क्षत्रियकुलधर्मं प्रकाशयन्त्येत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रतिवचनाकारमाह--हितमिति । स्निग्धया मद्विषयकस्नेहयुक्तया कुलं  
+कुलोचितं धर्मं व्यपदिशन्त्या कथयन्त्या त्वया सदृशं स्वयोग्यमित्यर्थः,  
+इदं वचः हितमुक्तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -144,6 +206,21 @@ are apt to speak of your familial brought up, for you are the daughter of virtue
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Well skilled the warrior's path to trace, 
+Thou pride of Janak's ancient race.
+
+What fitting answer shall I frame 
+To thy good words, my honoured dame?
+
+Thou sayst the warrior bears the bow 
+That misery's tears may cease to flow;
+
+And those pure saints who love the shade 
+Of Dandak wood are sore dismayed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -188,6 +265,32 @@ cease to flow...' and this saying is iterated even by you... [4-10-3]
 
 Yet what shall I say, O queen? By your own self has this word been spoken: ‘The bow is borne by _kṣatriyas_ so that there may be no cry of the distressed (_nārta-śabdo bhaved iti_).’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अत्रोत्तरमहं किं नु वक्ष्यामि । त्वयैवोत्तरं दत्तमित्यर्थः । इदंशब्दार्थः—क्षत्रियैरिति । रक्षकाभावकृत आर्तानां शब्दो मा भूदित्यर्थं क्षत्रियैश्चापो धार्यत इत्येषोऽर्थो धनुषा कार्यमेतावदार्तानामभिरक्षणमिति वाक्येनोक्त इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किन्तु वक्ष्याम्यहं देवि त्वयैवोक्तमिदं वचः ।
+
+किन्त्विति । यदि मया हितमुक्तं तर्हि तथैव क्रियतामिति चेत्तत्र वक्ष्यामि  
+। तदेवाह त्वयैवेति । क्षत्ित्रयैर्धार्यते चापो नार्तशब्दो भवेदितीदं वचनं  
+त्वयैवोक्तं खलु, मुनयश्चार्ताः तस्मात्तद्विरोधिवधः कर्तव्य एवेति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+किन्न्विति । हे देवि किन्नु वक्ष्यामि किञ्चिदपि मया न वक्तव्यम्, तत्कुतः ? त्वयैवोक्तमिदं वचः । किं तद्वचनमिति चेत्, धनुषा कार्यमेतावदार्तानामभिरक्षणमितीदं वचनं पूर्वसर्गे त्वयैवोक्तमिति । तद्वचनार्थमेवात्र रचनाभेदेनाह क्षत्रियैरिति । यद्वा किन्नु वक्ष्यामि किञ्चिद्वक्तव्यं मया कुतस्त्वयैवोक्तमिदं वचः । किं तद्वचनमिति चेत् ? "क्षत्रियैर्धार्यते चापो नार्तशब्दो भवेदिति । धनुषा कार्यमेतावदार्तानामभिरक्षणम्" इति पूर्वसर्गे यद्देव्या वचः तदनेन स्मार्यते । किं तु वक्ष्यामीति पाठे त्वया यदुक्तं तत्करणीयम्, किंतु विशेषो ऽस्ति, शरणागतपरित्राणं मया प्रतिज्ञातम् आर्ता मुनयश्च मां शरणागता इत्युपरि प्रतिपादयिष्यते । त्वयाप्युक्तमेवेत्याह क्षत्रियैरिति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+किमिति । यतः आर्तशब्दो न भवेदिति हेतोः क्षत्रियैश्चापो धार्यते इति  
+एतदर्थबोधकं वचस्त्वयैवोक्तमतः किं नु वक्ष्यामि एतेन मत्कर्म  
+त्वत्संमतिविषयीभूतमेवेति सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -197,6 +300,12 @@ Yet what shall I say, O queen? By your own self has this word been spoken: ‘Th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They sought me of their own accord, 
+With suppliant prayers my aid implored:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -240,6 +349,32 @@ thus they came into my refuge... [4-10-4]
 
 And those afflicted sages of strict vows (_munayaḥ saṃśita-vratāḥ_) in the Daṇḍaka forest, O Sītā, having come of their own accord, have sought refuge in me, their protector (_śaraṇyaṃ śaraṇaṃ gatāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वद्वचनस्यायमेवानुष्ठानकाल इत्याह—ते चेति । संशितव्रतास्तीक्ष्णव्रताः । स्वयमागम्य शरणं गता इत्यनेन नाहं गर्वादिदोषेण रक्षोवधार्थं प्रवर्ते, किंत्वस्मच्छरणागतेषु वैरेण ममापि वैरमर्थादायातमिति निर्वैरं वधप्रसक्तिर्न मे इत्युक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ननूक्तं विरोध्युत्सारणेनार्तरक्षणं कर्तव्यम्, नतु निरपराधवध इत्याशङ्क्य  
+तेषां शरणागतत्वेन मत्प्राणभूतत्वात्तेष्वपराधो मदपराध इत्याशयेनाह  
+मामित्यादि । अत्रत्यविशेषणैरात्मनः शऱणागतपक्षपातं स्फोरयति ॥ ३।१०।४,५  
+॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तद्वचनस्यायमवसर इत्याह ते चेति । संशितव्रताः सम्यक् शितं तीक्ष्णं व्रतं येषां ते तथोक्ताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आर्तशब्दवत्त्वं समर्थयन्नाह--ते इति । संशितव्रताः तीक्ष्णव्रतवन्तः शरणं  
+राक्षसकर्तृकहिंसनं गताः प्राप्ताः अत एव आर्ताः पीडिताः दण्डकारण्ये  
+निवासिनो मुनयः शरण्यं शरणहितं मां स्वयमागम्य प्राप्य प्रार्थयन्तेति शेषः  
+ऽशरणं गृहरक्षित्रोर्वधरक्षणयोरपिऽ इति मेदिनी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -250,6 +385,15 @@ And those afflicted sages of strict vows (_munayaḥ saṃśita-vratāḥ_) in t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They, fed on roots and fruit, who spend 
+Their lives where bosky wilds extend,
+
+My timid love, enjoy no rest 
+By these malignant fiends distressed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -297,6 +441,17 @@ as they are scared by the demons with invidious deeds... [4-10-5]
 
 Dwelling at all seasons in the forest and subsisting on roots and fruits (_mūla-phalāśanāḥ_), O timid one, they find no peace because of the _rākṣasas_ of cruel deeds (_krūra-karmabhiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कालकालेषु । सर्वकालेष्वित्यर्थः । राक्षसैऐरित्यस्य वध्यमाना इति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वसन्त इति । कालकालेषु सर्वकालेष्वित्यर्थः वसन्तो मुनयः करकर्मभिः  
+राक्षसैः सुखं न लभन्ते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -306,6 +461,12 @@ Dwelling at all seasons in the forest and subsisting on roots and fruits (_mūla
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+These make the flesh of man their meat: 
+The helpless saints they kill and eat.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -328,6 +489,20 @@ Dwelling at all seasons in the forest and subsisting on roots and fruits (_mūla
 
 They are devoured by dreadful _rākṣasas_ who subsist on human flesh (_nara-māṃsopajīvibhiḥ_); and while being devoured, those sages dwelling in the Daṇḍaka forest—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभ्यवपद्यानुगृहाणेति मामूचुः । पद्यतेरार्षे परस्मैपदम् । एवं रक्षेत्येवम् । तेषां मुखाच्च्युतं वचनं श्रुत्वा ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुखालाभे हेतुं वदन्नाह--भक्ष्यन्त इति । नरमांसोपजीविभिः  
+राक्षसैर्दण्डकारण्यवासिनस्ते प्रसिद्धाः मुनयो भक्ष्यन्ते अत एव एते  
+भक्ष्यमाणा आसन्नभक्षणा द्विजसत्तमाः अस्मान् अभ्यवपद्य रक्ष इति मामूचु  
+अभ्यवपद्येत्यत्र संज्ञापूर्वकविधेरनित्यत्वादात्मनेपदाभावः ।  
+ऽअभ्यवपद्यन्तेऽ इति भूषणपाठः । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -345,6 +520,12 @@ Rāma recounts how the sages of Daṇḍakā implored his protection against fle
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The hermits sought my side, the chief 
+Of Brahman race declared their grief.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -387,6 +568,22 @@ our rescue..." [4-10-6,7a]
 
 —Those foremost of the twice-born (_dvija-sattamāḥ_) said to me: ‘Come to our aid and protect us (_asmān abhyavapadyeti_)!’ Having heard that speech issuing from their mouths,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वचनशुश्रूषां वचनानुपालनलक्षणशुश्रूषां कृत्वा । मनसि कृत्वेत्यर्थः । ऽचरणशुश्रूषाम्ऽ इत्यापि पाठः । यदीदृशैरुपस्थितैरस्माभी रक्षणार्थमुपास्यैरुपस्थितः । रक्षणार्थमिति शेषः । एषा ममाह्रीर्कीर्तिः, अतः प्रसी-
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तेषां मुखाच्च्युतं वचनं त्रायस्वेति वचनमित्यर्थः । वचनशुश्रूषां वचनानुष्ठानलक्षणशुश्रूषामित्यर्थः । कृत्वा मनसिकृत्वेत्यर्थः । चरणशुश्रूषामिति पाठे पादाभिवन्दनमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मयेति । तेषां मुनीनां मुखाच्च्युतं वचनं श्रुत्वा वचनशुश्रूषां वचनेन  
+सत्कृतिं कृत्वा च एतद्वाक्यमुदाहृतं कथितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -397,6 +594,30 @@ our rescue..." [4-10-6,7a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I heard, and from my lips there fell 
+The words which thou rememberest well:
+
+I listened as the hermits cried, 
+And to their prayers I thus replied:
+
+'Your favour, gracious lords, I claim, 
+O'erwhelmed with this enormous shame
+
+That Bráhmans, great and pure as you, 
+Who should be sought, to me should sue.'
+
+And then before the saintly crowd, 
+'What can I do?' I cried aloud.
+
+Then from the trembling hermits broke 
+One long sad cry, and thus they spoke:
+
+'Fiends of the wood, who wear at will 
+Each varied shape, afflict us still.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -460,6 +681,26 @@ Brahmans, whom I should have actually addressed my self, this indeed is a dishon
 
 **9:** That I should be approached as a supplicant by such brahmins whom I myself ought to wait upon (_upastheyair upasthitaḥ_)!’ And in the presence of those twice-born sages I asked, ‘What shall I do (_kiṃ karomīti_)?’
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रसीदन्तु मदपचारं क्षमन्ताम् । ह्रीः लज्जा । अतुला अधिका । तत्र हेतुमाह  
+यदिति । उपस्थेयैरभिगन्तव्यैः । उपस्थितः अभिगतः । किं करोमीति लोडर्थे लट्  
+। किं करवामीत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्वोक्तवाक्यविस्तारः प्रसीदन्त्विति । ईदृशैः महानुभावैः उपस्थेयैः उपास्यैः विप्रैरिति शेषः । अहमुपस्थित इति यज्ञरक्षणार्थं प्रार्थित इति यत् एषा मम ह्रीः, अतः प्रसीदन्त्विति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--प्रसीदन्त्विति । उपस्थेयैः अस्माभिः स्तुत्यैः ईदृशैः  
+तपआदिसंपन्नैः विप्रैः भवद्भिः यदहमुपस्थितः स्तुतः तस्माद्धेतोः अतुला  
+तोलयितुमशक्या एषा मम ह्रीः लज्जा प्राप्नोदिति शेषः अतो मे भवन्तः  
+प्रसीदन्तु इति किं करोमि करवाणीति च द्विजसंनिधौ मया व्याहृतं कथितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -470,6 +711,12 @@ Brahmans, whom I should have actually addressed my self, this indeed is a dishon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To thee in our distress we fly: 
+O help us, Ráma, or we die.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -587,6 +834,21 @@ _____________
 
 Glossing सदृशं चानुरूपं च, **Govindarāja** (_Bhūṣaṇa_) links Sītā’s exaltation of _dharma_ to her Janaka heritage (कर्मणैव हि संसिद्धिमास्थिता जनकादयः) and her mercy toward the unoffending to her own compassionate nature (पापानां वा शुभानां वा). Yet as his सधर्मचारिणी, she must share his vowed _dharma_ as he journeys into the penance-groves bow in hand (धनुष्मान्).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अर्दिताः पीडिताः तत्र तेभ्यः रक्षत्विति । अभ्यवपद्येत्यत्र  
+सामान्येनानुग्रहः प्रार्थितः । इह तु तद्विशेषे पृष्टे विशेष उक्तः ॥  
+३।१०।१०,११ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्वैरिति । सर्वैर्ऋषिभिः समागम्य इयं षाक् समुदाहृता ।  
+तद्वचनाकारमाह--कामरूपिभिः स्वेप्सितरूपधारणसमर्थैः बहुभिः राक्षसैः  
+दण्डकारण्ये वयं भृशमर्दिताः पीडिताः स्म स्मः । आर्षः सलोपः अतः नो  
+ऽस्मान् भवान् रक्षतु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -596,6 +858,15 @@ Glossing सदृशं चानुरूपं च, **Govindarāja** (_Bhū�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When sacred rites of fire are due, 
+When changing moons are full or new,
+
+These fiends who bleeding flesh devour 
+Assail us with resistless power.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -639,6 +910,27 @@ or on propitious times like full or new moons to persecute us... [4-10-11b, 12a]
 
 We are sorely tormented (_arditāḥ sma bhṛśam_), O Rāma; may Your Highness protect us against them (_bhavān nas tatra rakṣatu_)! Whenever the hour of oblation arrives and at the sacred lunar festivals (_parva-kāleṣu_), O sinless one,
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं पीडयन्ति यज्ञविघ्नं च कुर्वन्तीत्याहुः होमेति । "यज्ञविघ्नकरं  
+हन्याम्" इति मद्भोजननिवर्तनात् कः परो ऽपराध इति सीतायै  
+सूचयितुमिदमनूदितम् । होमकालेषु अग्निहोत्रकालेषु । पूर्वकालेषु  
+दर्शपौर्णमासादियज्ञकालेषु । धर्षयन्ति अभिधावन्ति
+
+परमशब्दव्यवच्छेद्यं दर्शयति काममिति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+धर्षयन्ति तिरस्कुर्वन्ति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+होमेति । होमकाले संप्राप्ते सति पर्वकालेषु दर्शपौर्णमासादिषु पिशिताशनाः  
+रुधिरभोजनाः दुराधर्षाः धर्षयितुमशक्याः राक्षसाः मां धर्षयन्ति स्म
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -648,6 +940,15 @@ We are sorely tormented (_arditāḥ sma bhṛśam_), O Rāma; may Your Highness
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They with their cruel might torment 
+The hermits on their vows intent:
+
+We look around for help and see 
+Our surest refuge, Prince, in thee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -691,6 +992,18 @@ as our ultimate course... [4-10-12b, 13a]
 
 Flesh-eating _rākṣasas_ (_piśitāśanāḥ_), exceedingly hard to overpower (_sudurdharṣāḥ_), assail us; and for us ascetics and penitents thus assailed by the _rākṣasas_—
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गतिं गम्यत इति गतिः शरणम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राक्षसैरिति । राक्षसैः धर्षितानां पराभिभूतानामत एव गतिं भयनिवर्तकमाश्रयं  
+मृगयमाणानां तपस्विनां परमात्मविचारशीलानां तापसानां वेदशास्त्रसंपन्नानां  
+नो ऽस्माकं परमा गतिः अभयाश्रयः भवानेव
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -709,6 +1022,27 @@ Unwilling to squander their hard-won penance by cursing the demons, the sages na
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+We, armed with powers of penance, might 
+Destroy the rovers of the night:
+
+But loth were we to bring to naught 
+The merit years of toil have bought.
+
+Our penance rites are grown too hard, 
+By many a check and trouble barred,
+
+But though our saints for food are slain 
+The withering curse we yet restrain.
+
+Thus many a weary day distressed 
+By giants who this wood infest,
+
+We see at length deliverance, thou 
+With Lakshman art our guardian now.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -774,6 +1108,22 @@ oh, Raghava, thus though being eaten away by the demons we are not issuing any c
 
 **14:** Yet we do not wish to squander our penance acquired over a long time (_cirārjitaṃ tapaḥ khaṇḍayitum_); for penance is ever beset with many obstacles (_bahu-vighnam_) and hard to perform (_duścaram_), O Rāghava.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तपःप्रभावेन त्वदुपासनात्मकतपः प्रभावेन
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु समर्थैर्भवद्भिः राक्षसनिवारणं कुतो न क्रियते इत्यत आहुः--काममिति ।  
+तपःप्रभावेण निशाचरान् हन्तुं काममत्यन्तं शक्ताः अपि वयं तथापि चिरार्जितं  
+तपः खण्डयितुं नाशयितुं वयं नेच्छामः एतेन तपस्विकर्तृकहिंसादिकर्मारम्भे  
+तत्तपो नश्यतीति सूचितम्
+
+तपसो विध्वंसनं नोचितमिति बोधयन्त आहुः--बह्विति । यतः तपो बहुविघ्नमत एव  
+दुश्चरं तेन हेतुना राक्षसैः भक्ष्यमाणा अपि वयं शापं न मुञ्चामः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -830,6 +1180,19 @@ Dandaka forest as you alone are the protector of ours in these forests...'so sai
 
 Therefore, though devoured by the _rākṣasas_, we do not hurl a curse (_śāpaṃ na muñcāmaḥ_). Since we are thus tormented by the _rākṣasas_ dwelling in the Daṇḍaka forest,
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपसंहरति तदिति । त्वन्नाथा इति बहुव्रीहिः । इयं वाक् समुदाहृतेति  
+पूर्वेणान्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । यतो वयं त्वन्नाथाः त्वमेव नाथो येषां ते तत्तस्माद्धेतो रक्षोभिः  
+अर्द्यमानान् अस्मान् ज्ञात्वेति शेषः । भ्रात्रा सह रक्षकः त्वं भवेति  
+शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -839,6 +1202,12 @@ Therefore, though devoured by the _rākṣasas_, we do not hurl a curse (_śāpa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As thus the troubled hermits prayed, 
+I promised, dame, my ready aid,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -885,6 +1254,23 @@ to sages; *kaartsnyena paripaalanam samshrutam* = complete, protection, promised
 
 Do you protect us together with your brother, for in the forest we have you alone as our lord and protector (_tvan-nāthā hi vayaṃ vane_)!’ Having heard this speech, complete protection (_kārtsnyena paripālanam_)
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कार्त्स्न्येन परिपालनं रक्षोवधपर्यन्तपरिपालनम् । संश्रुतं प्रतिज्ञातम्,  
+मदाश्रितविरोधिनो मद्विरोधित्वात् मद्भोजनविघातकत्वाच्चेत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मयेति । एतद्वचः मुन्युक्तं वचः श्रुत्वा दण्डकारण्ये ऋषीणां कार्त्स्न्येन परिपालनम् । संश्रुतं प्रतिज्ञातम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मयेति । हे जनकात्मजे एतद्वचो मया श्रुत्वा कार्त्स्न्येन ऋषीणां परिपालनं  
+संश्रुतं प्रतिज्ञातम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -894,6 +1280,12 @@ Do you protect us together with your brother, for in the forest we have you alon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And now--for truth I hold most dear-- 
+Still to my word must I adhere.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -938,6 +1330,26 @@ is dearer to me, isn't it... [4-10-17b, 18a]
 
 Was promised by me (_mayā ... saṃśrutam_) to the sages in the Daṇḍaka forest, O daughter of Janaka; and having promised it, while I live (_jīvamānaḥ_) I shall never be able to falsify my pledge (_pratiśravam_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जीवमानः जीवन् । प्रतिश्रवं प्रतिज्ञाम् । अन्यथा कर्तुं न शक्ष्यामि ।  
+तत्र हेतुः सत्यमिष्टमिति । सत्यं सत्यवचनम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+जीवमानः जीवन् । मुनीनां मुनिभ्यः । प्रतिश्रुतं संश्रुत्य । प्रतिज्ञां प्रतिज्ञाय । अन्यथाकर्तुं प्रतिज्ञातार्थमन्यथाकर्त्तुम्, अनृतं कर्तुमित्यर्थः । न शक्ष्यामि न शक्तो ऽस्मि सत्यं सत्यवचनं मे मम इष्टम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+संश्रुत्येति । मुनीनामग्रे संश्रुत्य प्रतिज्ञाय जीवमानः जीवेन सकलपालनेन  
+मानः सत्कारो यस्य सो ऽहं प्रतिश्रवं प्रतिज्ञामन्यथा  
+प्रतिज्ञाविरुद्धमनपराधिनो ऽपि वधमित्यर्थः, कर्तुं न शक्ष्यामि हि यतः  
+सत्यं मे सदा इष्टमीसिप्तं सदेत्यनेन स्वाभाविको धर्मस्त्यक्तुं न शक्यते  
+इति सूचितम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -955,6 +1367,18 @@ Declaring that he would sooner abandon his own life, Sītā, and Lakṣmaṇa th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+My love, I might endure to be 
+Deprived of Lakshman, life, and thee,
+
+But ne'er deny my promise, ne'er 
+To Bráhmans break the oath I sware.
+
+I must, enforced by high constraint, 
+Protect them all. Each suffering saint
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -999,6 +1423,23 @@ made to Brahmans, and having promised I can never go back... [4-10-18b, 19a]
 
 —To the sages (_munīnām anyathā kartum_), for truth is ever dear to me (_satyam iṣṭaṃ hi me sadā_). I would even abandon my own life (_apy ahaṃ jīvitaṃ jahyām_), or you, O Sītā, together with Lakṣmaṇa (_salakṣmaṇām_),
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तर्ह्यावयोर्विश्लेषो दुर्विषहः स्यात्तत्राह अप्यहमिति । "आत्मानं सर्वदा  
+रक्षेद्दारैरपि धनैरपि" इत्युक्तं जीवितमपि जह्याम् । "भ्राता स्वा  
+मूर्तिरात्मनः" इत्युक्तं लक्ष्मणमपि जह्याम् । "आर्धो वा एष आत्मनो  
+यत्पत्नी" इत्युक्तां त्वां वा जह्यामिति किमाश्चर्यम्, संश्रुत्य यस्मै  
+कस्मैचित् यत्किञ्चित् प्रतिज्ञाय तां प्रतिज्ञां न जह्याम् ।  
+ब्राह्मणेभ्यः ब्रह्मविद्भ्यः कृतां प्रतिज्ञां विशेषतो न जह्याम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रतिज्ञात्याजनयत्नः कदापि न कर्तव्य इति बोधयन्नाह--अपीति । प्रतिज्ञां  
+संश्रुत्य कृत्वा न जह्यां ब्राह्मणेभ्यो ब्राह्मणार्थं संश्रुत्य तु  
+विशेषतो न जह्याम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1008,6 +1449,12 @@ made to Brahmans, and having promised I can never go back... [4-10-18b, 19a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In me, unasked, his help had found; 
+Still more in one by promise bound.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1050,6 +1497,21 @@ how then it is undone when given a promise... [4-10-19b, 20a]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Before I would ever abandon a vow once promised (_na tu pratijñāṃ saṃśrutya_), above all to brahmins (_brāhmaṇebhyo viśeṣataḥ_)! Therefore the protection of the sages must unfailingly be accomplished by me (_avaśyaṃ mayā kāryam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनुक्तेनापीति । ऋषिभिरिति शेषः । उक्तरीत्या रक्षसां मदपराधित्वेन  
+तद्वधस्य मत्कार्यत्वादिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । तत् उक्तहेतोः अनुक्तेन रक्षणप्रतिज्ञारहितेनापि मया ऋषीणां  
+परिपालनमवश्यं कार्यं कर्तव्यं यदि अनुक्तेनापि कर्तव्यं तर्हि प्रतिज्ञाय  
+कार्यमिति कथं किं वक्तव्यम् । कथमिति
+
+किमर्थे
 </details>
 </details>
 
@@ -1103,6 +1565,30 @@ ones do not forewarn, indeed... [4-10-20b, 21a]
 
 Even had I not been petitioned [by the sages], O Vaidehī, [it would had to be done]—how much more so after having solemnly promised it (_pratijñāya kathaṃ punaḥ_)! Out of love and tender-heartedness toward me (_mama snehāc ca sauhārdāt_) have you spoken this word.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं वदन्त्यास्तव हृदयं जानामीत्याह ममेति । मम त्वयि स्नेहात् तव मयि  
+सौहार्दाच्चोक्तम् । विरहो दुस्सहो भविष्यतीत्युक्तमित्यर्थः । अनिष्टः  
+अप्रियः पुरुषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ममेति मयीति विभक्तिव्यत्यय आर्षः । सौहार्दात् शोभनहृदयत्वात् मयि स्नेहात् प्रीतेरित्यर्थः । न ह्यनिष्टो ऽनुशिष्यते । यस्मिन् यस्य प्रीतिर्नास्ति नासावनुशिष्यते हितं नोपदिश्यत इत्यर्थः ॥ नह्यतुष्ट इति पाठे अतुष्टः तोषरहितः, इष्टव्यतिरिक्त इति पूर्ववदेवार्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आनुमानिकानिष्टविज्ञापनशङ्काजनितसीताभीतिं निवारयन्नाह--ममेति । मम  
+स्नेहात् मद्विषयकातिप्रीतेः सौहार्दात् सरलस्वभावाच्च हेतोः कुलस्य सदृशं  
+तव चानुरूपं सदृशं ममेदं वचस्त्वयोक्तमतो ऽहं परितुष्टो ऽस्मि हि यतः  
+अनिष्टः अनीप्सितः न अनुशिष्यते ममेष्ट एव भवत्यानुशिष्ट इत्यर्थः । अत एव  
+सधर्मचारिणी सहधर्माचरणशीला त्वं मे प्राणेभ्यो ऽपि गरीयसी असीति शेषः,  
+एतेन संसर्गप्राप्तानपराधिवधस्त्वयापि यत्नतस्त्याजनीय इति सूचितम् । तेन  
+लङ्कागमनाय सीतामाज्ञापयामासेति ध्वनितम् । नहि लङ्कागमनमन्तरा संग्रामाय  
+विभीषणस्य रावणसहगमनं निवारणार्हमिति तात्पर्यम् । अर्धचतुष्टयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1112,6 +1598,24 @@ Even had I not been petitioned [by the sages], O Vaidehī, [it would had to be d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I know thy words, mine own dear dame, 
+From thy sweet heart's affection came:
+
+I thank thee for thy gentle speech, 
+For those we love are those we teach.
+
+'Tis like thyself, O fair of face, 
+'Tis worthy of thy noble race:
+
+Dearer than life, thy feet are set 
+In righteous paths they ne'er forget.'
+
+Thus to the Maithil monarch's child, 
+His own dear wife, in accents mild
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1158,6 +1662,34 @@ co-pursuer in dharma with me, hence you are loftier to me than my own lives..." 
 
 I am well pleased, O Sītā—for one who is not dear is never counselled (_na hy aniṣṭo ’nuśāsyate_)—and it is worthy and befitting of your noble lineage, O fair one; for you are my partner in righteousness (_sadharma-cāriṇī me tvam_), dearer to me even than my life-breaths (_prāṇebhyo ’pi garīyasī_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धर्मादिति । धर्मादहिंसाप्रधानात् ।  
+३० ॥ सर्वथा धर्म एव संपाद्य इत्याह—आत्मानमिति । आत्मानम् । स्थूलदेहद्वयमित्यर्थः । निपुणैः समर्थैः । सुखं सुखसाधनो धर्मः ।  
+३१ ॥ उपसंहरति—नित्यमिति । त्रैलोक्यमपि त्रैलोक्यवर्तिप्रजापुमर्था । पुमर्थतत्त्वसाधनकलाप इत्यर्थः । तुभ्यं त्वया ।  
+३२ ॥ अथ विनयेन क्षमापयति—स्त्रीति । माचिरेण । विलम्बो मास्त्वित्यर्थः । अत्रेदं गूढं सीतातात्पर्यम्—यदि सकलरक्षःक्षयेण सकलत्रिभुवनवर्त्यार्तरक्षणमनपराधिपीडां विहाय कर्तुं शक्यं तदा क्षात्रधर्मं चर, नो चेच्छुद्धतपोधर्मं चरेति धनुषा कार्यमेतावदार्तानामभिरक्षणमित्यनेनेदं ध्वनितम् । ऽक्षत्रियाणां तु वीराणां वनेषु नियतात्मनाम्ऽ इति पूर्वार्धस्य वनेष्वपि वसतां क्षत्रियाणां वीराणामुत्तरार्धोक्तमावश्यकमिति गूढतात्पर्यम् ।  
+३३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीये आदिकाव्येऽरण्यकाण्डे नवमः सर्गः ।  
+एवं युद्धस्यापाततः सीतया धर्मत्वं प्रतिपादितं तद्वाक्याविरोधेनैव धर्मत्वं प्रतिपादयति रामः—वाक्यमिति । ऽसंवर्धितःऽ इति पाठे संवर्धिततेजाः । ऽधर्मे स्थितःऽ इति पाठान्तरम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तव आत्मनः सदृशं तव कुलस्य चानुरूपमिदं वचः  
+धर्मप्राधान्योक्तिस्त्वत्कुलानुरूपा । "कर्मणैव हि संसिद्धिमास्थिता  
+जनकादयः" इति हि त्वत्कुलपद्धतिः । सापराधेष्वपि निरपराधोक्तिस्तव सदृशी ।  
+"पापानां वा शुभानां वा वधार्हाणां प्लवङ्गम । कार्यं करूणमार्येण न  
+कश्चिन्नापराध्यति ॥ " इति हि तव प्रकृतिः । तथापि त्वं मे प्राणेभ्यो  
+गरीयस्यपि सधर्मचारिणी भव, मया यो धर्मः सङ्कल्पितस्तत्रैव त्वयापि  
+सङ्कल्पयितव्यमिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सदृशमिति त्वयोक्तं वचनमित्यनुषङ्गः । तव स्नेहस्येति शेषः । सदृशं तव कुलस्यानुरूपं चेत्यन्वयः ॥ ३।१०।२२,२३ ॥
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां अरण्यकाण्डव्याख्यायां दशमः सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1169,6 +1701,15 @@ I am well pleased, O Sītā—for one who is not dear is never counselled (_na h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The high-souled hero said: 
+Then to the holy groves which lay
+
+Beyond them fair to see, their way 
+The bow-armed chieftain led.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1226,6 +1767,20 @@ his bow proceeded further with Lakshmana to the picturesque woodlands of hermits
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having spoken these words to his beloved Sītā, the princess of Mithilā, the great-souled Rāma, bearing his bow (_dhanuṣmān_), went forth with Lakṣmaṇa into the delightful penance-groves (_ramyāṇi tapovanāni_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे रत्नमेखलाख्याने  
+आरण्यकाण्डव्याख्याने दशमः सर्गः ॥ १० ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । रामः एवं वचनं सीतामुक्त्वा रम्याणि तपोवनानि जगाम
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावारण्यकाण्डे दशमः  
+सर्गः
 </details>
 </details>
 

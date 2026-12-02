@@ -41,6 +41,18 @@ Rejecting Hanūmān's praise of Sugrīva, Aṅgada indicts his uncle's usurpatio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'What truth or justice canst thou find,' 
+Cried Angad, 'in Sugríva's mind?
+
+Where is his high and generous soul, 
+His purity and self-control?
+
+How is he worthy of our trust, 
+Righteous, and true, and wise, and just,
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्रुत्वा हनुमतो वाक्यं प्रश्रितं धर्मसंहितम् ।  
@@ -82,6 +94,11 @@ Angada said these sentences. [4-55-1]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing Hanūmān&#x27;s courteous speech (_praśritaṃ vākyam_), endowed with righteousness and marked by reverence for his lord (_svāmi-satkāra-saṃyuktam_), Aṅgada spoke these words:
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+श्रुत्वेति । स्वामिसत्कारसंयुक्तं हनुमतो वाक्यं श्रुत्वा अङ्गदो ऽब्रवीत्
 </details>
 </details>
 
@@ -140,6 +157,16 @@ further more cleanliness of heart or soul. [4-55-2]
 
 “Steadfastness (_sthairyam_), purity of soul and mind (_ātma-manaḥ-śaucam_), compassion (_ānṛśaṃsyam_), rectitude (_ārjavam_), valor, and fortitude are not to be found in Sugrīva.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आत्ममनसोः शौचं कामादिदोषराहित्यम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- स्थैर्यमिति । सुग्रीवे स्थैर्यप्रभृतिः नोपपद्यते घटते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -151,6 +178,18 @@ further more cleanliness of heart or soul. [4-55-2]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who, shrinking not from sin and shame, 
+Durst take his living brother's dame?
+
+Who, when, in stress of mortal strife 
+His noble brother fought for life,
+
+Against the valiant warrior barred 
+The portal which he stood to guard?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -212,6 +251,40 @@ is still inside the cavity, thus he is nefarious, how then he can be said as one
 
 **4:** “How can that wicked-souled man know righteousness (_kathaṃ sa dharmaṃ jānīte_), who, when appointed by his brother as a guard while he went forth to battle (_yuddhāyābhiniyuktena_), blocked up the mouth of the cavern (_bilasya pihitaṃ mukham_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदनुपपत्तिमे᳙व दर्शयति—भ्रातुरिति । ज्येष्ठस्य भ्रातुर्भार्यां धर्मेण मातरं धर्ममार्गेण वर्तमानां ज्येष्ठभ्रातृपत्नीं तां मातृ लौर तुल्यां जीवतो मम समक्षम् । अनेन ऽदेवराच्च सुतोत्पत्तिम्ऽ इत्यतोऽपि धर्मत्वं वारितम् । यद्वा जीवतो महिषीमिति महिषयुद्धकालिकस्वीकारपरम् । यः स्वीकरोति कथं स धर्मं जानीत इत्यन्वयः । एतेन हनूमदुक्तं धर्मराजत्वं प्रत्याख्यातम् । एतद्वचोऽङ्गदस्य केवलरोषमूलं त्रैवर्णिकातिरिक्तधर्मस्मरणमूलकम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मनःशौचाभावमुपपादयति भ्रातुरिति । स कथं धर्मं जानीत इति  
+वक्ष्यमाणमाकृष्यते । जीवत इत्यनेन भ्रातुर्मरणानन्तरं तद्भार्यापरिग्रहः  
+कुलधर्म इत्यवगम्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+। ॥ ४।५५।१,२ ॥
+
+धर्मेण मातरं ज्येष्ठभ्रातृपत्नीत्वरूपधर्मप्रयोज्यमातृत्ववतीं भ्रात्रा वालिना नियुक्तेन त्वं बिलद्वारि तिष्ठ अहमन्तः प्रविश्य योत्स्यामीति युद्धायाभिनियुक्तेन दुरात्मना सुग्रीवेण बिलस्य मुखं पिहितम् आच्छादितम् । स कथं धर्मं जानीत इति सम्बन्धः ॥ ४।५५।३,४ ॥
+
+सत्यादिति । पाणिगृहीतः पाणौ गृहीतवान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्र हेतुं वदन्नाह भ्रातुरिति । धर्मेण धर्मबुद्ध्या मातरं ज्येष्ठस्य  
+भ्रातुर्भार्यां जुगुप्सितं यथा भवति तथा यः स्वीकरोति । युद्धाय युद्धं  
+कर्तुं गच्छतेति शेषः । भ्रात्रा अभिनियुक्तेन बिलमुखरक्षणाय नियोजितेन येन  
+च बिलस्य मुखं पिहितं स सुग्रीवः धर्मं कथं जानीते । श्लोकद्वयमेकान्वयि ॥  
+४।५५।३,४ ॥
+
+सत्यादिति । सत्यात्सत्यमवलम्ब्य पाणिगृहीतः पाणिग्रहेण स्वीकृतः कृतकर्मा  
+कृतोपकृतिः राघवः येन विस्मृतः सः सुग्रीवः कस्य सुकृतं स्मरेत् न  
+कस्यापीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -221,6 +294,18 @@ is still inside the cavity, thus he is nefarious, how then he can be said as one
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Can he be grateful--he who took 
+The hand of Ráma, and forsook
+
+That friend who saved him in his woes, 
+To whom his life and fame he owes?
+
+Ah no! his heart is cold and mean, 
+What bids him search for Ráma's queen?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -271,6 +356,11 @@ the upright conduct of Sugreeva?' For that Angada is ready with an answer as.
 
 “Whose good deed would he ever remember (_sa kasya sukṛtaṃ smaret_), by whom Rāghava of mighty renown—who grasped his hand in truth (_satyāt pāṇigṛhītaḥ_) and accomplished his work (_kṛtakarmā_)—was forgotten?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सत्यादग्निसाक्षिकतया पाणिगृहीतो मित्रं कृतो राघवोऽपि येन विस्मृतः, स कस्य सुकृतमुपकारं स्मरेत् । न कस्यापीयतः कथं कृतज्ञ इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -280,6 +370,12 @@ the upright conduct of Sugreeva?' For that Angada is ready with an answer as.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Not honour's law, not friendship's debt, 
+But angry Lakshman's timely threat.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -326,6 +422,30 @@ his own unscrupulousness, how then can scrupulosity be manifest in him? [4-55-6]
 
 “How could righteousness exist in him who ordered [us] here to search for Sītā out of fear of Lakṣmaṇa (_lakṣmaṇasya bhayena_), and not from fear of the peril of unrighteousness (_nādharmabhayabhīruṇā_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु तत्कार्ये प्रवृत्तत्वात्कथं न कृतज्ञोऽत आह—लक्ष्मणस्येति । भयोपाधिक्यैषा प्रवृत्तिर्न धर्ममूलेति भावः । ऽधर्ममस्मिन्ऽ इति पाठे धर्मे धर्मधीमूलं प्रवर्तनमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कथं तर्हि सेनामानीतवान् सुग्रीव इत्याशङ्क्याह लक्ष्मणस्येति ।  
+नाधर्मभयभीरुणा, भयशब्दो ऽत्र भयहेतुपरः, अधर्मरूपभयहेतोर्भीरुणा न च,  
+किन्तु लक्ष्णस्य भयात् लक्ष्मणदण्डनिमित्तभयादित्यर्थः ॥ ४।५५।६,७ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तर्हि सीतागवेषणप्रयत्नः कथमकारीत्यत आह लक्ष्मणस्येति । अधर्मभयभीरुणा अधर्मरूपं भयं हेतुः तस्मात् भीरुणा नादिष्टाः, किन्तु लक्ष्मणस्य भयादेवादिष्टाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु विस्मृतिश्चेत् कथं वयं प्रेषिताः इत्यत आह लक्ष्मणस्येति ।  
+नाधर्मभयभीरुणा अधर्मभयभीतभिन्नेन येन सुग्रीवेण लक्ष्मणस्य भयेन हेतुना  
+सीतां मार्गितुं स्वयमादिष्टास्तस्मिन् सुग्रीवे धर्मः कथं भवेत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -343,6 +463,21 @@ Convinced that Sugrīva will subject his rival's son to secret execution or life
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No prudent heart will ever place 
+Its trust in one so false and base,
+
+Who heeds not friendship, kith or kin, 
+Who scorns the law and cleaves to sin.
+
+But true or false, whate'er he be, 
+One consequence I clearly see;
+
+Me, in my youth anointed heir 
+Against his wish, he will not spare,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -388,6 +523,19 @@ Lakshmana? Will it be possible especially for one like me belonging to his famil
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “What noble man (_āryaḥ_)—and above all one born of that rival lineage (_tatkulīno viśeṣataḥ_)—would ever place trust in that sinful, ungrateful (_kṛtaghne_), law-forsaking (_smṛtibhinne_), and fickle-minded wretch?”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्मृतिभिन्ने स्मृतिमन्वादीनां भिन्ना त्यक्ता येन । चलात्मनि चञ्चलान्तःकरणे । तत्कुलीनो तज्जातिकोटिप्रविष्टः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्मिन्निति । स्मृतिभिन्ने धर्मशास्त्रोक्तधर्मरहिते किंच  
+उपकृतिविषयकस्मरणरहिते अत एव पापादिविशिष्टे तस्मिन् सुग्रीवे आर्यः  
+बुद्धिमत्वादिना श्रेष्ठस्तत्कुलीनः तत् कुलजातः को विशेषतो विश्वसेत् न को  
+ऽपीत्यर्थः
 </details>
 </details>
 
@@ -450,6 +598,24 @@ to Hanuma.
 
 “Whether endowed with virtues or devoid of virtues (_saguṇo nirguṇo &#x27;pi vā_), a son [of one&#x27;s own] is to be established on the throne (_rājye putraḥ pratiṣṭhāpyaḥ_); how then will Sugrīva suffer me, who spring from an enemy&#x27;s stock (_śatrukulīnam_), to live?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इतोऽपि न जीवयिष्यतीत्याह—भिन्नेति । भिन्नो बिलप्रवेशरूपो मन्त्रो यस्य सः । एवं मन्त्रस्य यस्यकस्यापि मुखाच्छ्रवणेऽवश्यंभाविनी स्पष्टमपराध्वश्च भवामि । हीनशक्तिः सुग्रीवापेक्षया हीनबलः । हनुमदुक्तरीत्या सहायबलहीनश्च ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तव यौवराज्यस्थापनं किं विस्मृतो ऽसीत्यत्राह राज्य इति । पुत्रः  
+जनिष्यमाणः स्वपुत्रः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राज्य इति । सगुणो धर्मावान् विगुणः अधर्मवान् तद्विचारेण न  
+किंचित्फलमित्यर्थः, सुग्रीवः पुत्रं जनिष्यमाणस्वतनयं राज्ये प्रतिष्ठाप्य  
+प्रतिष्ठापयितुं विचार्य शत्रुकुलीनं मां कथं जीवयिष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -459,6 +625,24 @@ to Hanuma.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But strike with eager hand the blow 
+That rids him of a household foe.
+
+Shall I of power and friends despoiled, 
+In all my purpose crossed and foiled,--
+
+Shall I Kishkindhá seek, and wait, 
+Like some poor helpless thing, my fate?
+
+The cruel wretch through lust of sway 
+Will seize upon his hapless prey,
+
+And to a prison's secret gloom 
+The remnant of my years will doom.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -502,6 +686,13 @@ Kishkindha, like caitiff turned into a wretch. [4-55-9]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “With my secret counsel betrayed (_bhinnamantraḥ_), guilty of transgression (_aparāddhaḥ_), and my strength shattered (_bhinnaśaktiḥ_), how indeed could I live upon reaching Kiṣkindhā, weak and helpless as an orphan (_anātha iva_)?”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भिन्नेति । भिन्ना विनष्टा शक्तिः अन्वेषणसामर्थ्यं यस्य सः अत एव भिन्नः  
+दूरीकृतो मन्त्रः तदुपदिष्टकालो येन अत एव अपराद्धो ऽहं किष्किन्धां  
+प्राप्य अनाथ इव कथं जीवेयम्
 </details>
 </details>
 
@@ -558,6 +749,17 @@ also barbarous just for the reason of his kingship. [4-55-10]
 
 “For the deceitful, cruel, and ruthless Sugrīva, for the sake of the kingdom (_rājyakāraṇāt_), would consign me to secret execution (_upāṃśudaṇḍena_) or imprisonment (_bandhanena_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपांशुदण्डस्यैव रूपम्—बन्धनेनेति । पुत्र इतिकृत्वा वधाभावः । अपराद्ध इति च बन्धननिश्चयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपांश्विति । सुग्रीवः राजकारणात् उपांशुदण्डेन अल्पवधोपायेन बन्धनेन  
+सर्वकालं निरोधेन उपपादयेत् योजयेत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -609,6 +811,18 @@ go back to your dwellings. [4-55-11]
 
 “Fasting unto death (_prāyopaveśanam_) is better for me than imprisonment and the misery of ruin (_avasādāt_); let all give me leave (_anujānantu māṃ sarve_), and let the Vānaras depart to their homes!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बन्धनाद्वा ऽवसादान्म इति । वेति प्रसिद्धौ । बन्धनरूपावसादात् ॥  
+४।५५।११,१२ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बन्धनादिति । बन्धनात् बन्धनजनितात् अवसादात् खेदात् प्रायोपवेशनमेव श्रेयः  
+अतः सर्वे वानराः मामनुजानन्तु प्रायोपवेशनाय आज्ञापयन्तु गृहं गच्छन्तु च
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -618,6 +832,12 @@ go back to your dwellings. [4-55-11]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Tis better far to fast and die 
+Than hopeless bound in chains to lie,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -660,6 +880,14 @@ death, as death alone is expedient to me. [4-55-12]
 
 “I pledge to you solemnly (_ahaṃ vaḥ pratijānāmi_): I shall not go to the city; right here I shall sit in a fast unto death (_prāyam āsiṣye_), for death alone is better for me!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मत्कर्तृककिष्किन्धागमनाय न यतितव्यमिति बोधयन्नाह अहमिति । इह अस्मिन्  
+समये मरणमेव श्रेयः अतः प्रायं प्रायोपवेशनमासिष्ये प्राप्स्यामि अतः  
+किष्किन्धामहं न गमिष्यामि इति वः युष्माकमग्रे ऽहं प्रतिजानामि प्रतिज्ञां  
+करोमि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -698,6 +926,19 @@ Sending farewell salutations to Rāma, Lakṣmaṇa, Sugrīva, and Rumā, and en
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Preceded by my respectful salutation (_abhivādanapūrvaṃ tu_), the king is to be inquired of regarding his welfare (_kuśalam_), and preceded by my salutation, the two mighty Rāghavas as well.”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभीति । बलशालिनौ राघवौ अभिवादनपूर्वकं प्रणामपूर्वकं कुशलं वाच्यौ  
+वानरेश्वरो वानरेश्रेष्ठः यवीयान् कनिष्ठो वृद्धो राजा सुग्रीवश्च  
+अभिवादनपूर्वं कुशलं वाच्यः । मे मातरं राम् आश्वासयितुमर्हथ ।  
+सार्धश्लोकद्वयमेकान्वयि ॥ ४।५५।१३,१४ ॥
+
+आश्वासने हेतुमाह प्रकृत्येति । प्रकृत्या स्वभावेन प्रियपुत्रा सानुक्रोशा  
+दयावती तपस्विनी सा तारा विनष्टं मां श्रुत्वा जीवितं जीवनं हास्यति  
+त्यक्ष्यति । एतेनाश्वासनस्य प्राणरक्षाहेतुत्वं सूचितम् ।  
+अर्धद्वयमेकान्वयि
 </details>
 </details>
 
@@ -756,6 +997,30 @@ paternal uncle and king may be enquired, only after paying deference to that lor
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Your steps, O Vánars, homeward bend 
+And leave me here my life to end.
+
+Better to die of hunger here 
+Than meet at home the fate I fear
+
+Go, bow you at Sugríva's feet, 
+And in my name the monarch greet.
+
+Before the sons of Raghu bend, 
+And give the greeting that I send
+
+Greet kindly Rumá too, for she 
+A son's affection claims from me,
+
+And gently calm with friendly care 
+My mother Tárá's wild despair;
+
+Or when she hears her darling's fate 
+The queen will die disconsolate.'
+</details>
+
 <details><summary>मूलम्</summary>
 
 मातरं चैव मे तारामाश्वासयितुमर्हथ ।  
@@ -808,6 +1073,18 @@ is she will obviously leave off her life on hearing that I breathed my last." So
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Thus Angad bade the chiefs adieu: 
+Then on the ground his limbs he threw
+
+Where sacred Darbha grass was spread, 
+And wept as every hope had fled.
+
+The moving words of Augad drew 
+Down aged cheeks the piteous dew.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विनष्टमिह मां श्रुत्वा व्यक्तं हास्यति जीवितम् ।  
@@ -851,6 +1128,12 @@ reclined on the sacred grass spread on ground. [4-55-16b, 17a]
 
 “Hearing that I have perished here, she will surely abandon her life (_vyaktaṃ hāsyati jīvitam_).” Having spoken this word and bowed to those elders (_vṛddhāṃs tān abhivādya ca_),
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतावदिति । दुर्मुखः उदासीनवदनो ऽङ्गदः रुदन् वृद्धान् तान् एतावदुक्त्वा  
+अभिवाद्य च भूमौ दर्भेषु विवेश
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -862,6 +1145,12 @@ reclined on the sacred grass spread on ground. [4-55-16b, 17a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, as the chieftains' eyes grew dim, 
+They swore to stay and die with him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -930,6 +1219,29 @@ down for fasting unto death in step with Angada. [4-55-18b, 19a]
 
 **18:** And, stricken with grief, shed hot tears (_uṣṇaṃ vāri_) from their eyes, reviling Sugrīva and praising Vālin.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेव द्रढयन्नाह—बन्ध-
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्मृतिहीने पूर्वोपकारस्मरणशून्ये ॥ ४।५५।७,८ ॥
+
+भिन्नेति । भिन्नमन्त्रः प्रकाशितविगृह्यावस्थानविषयमन्त्रः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । संविशतस्तस्याङ्गदस्य समीपे दुःखिताः अत एव रुदन्तो वानरर्षभाः  
+नयनेभ्यः उष्णं वारि प्रमुमुचुः
+
+सुग्रीवमिति । सुग्रीवं निन्दन्तः यस्य एक एव पुत्रः सो ऽपि मुमूर्षुरिति  
+तस्यातीव दुर्भगत्वमिति वदन्तः वालिनं प्रशंसन्तः वाली अतीव भाग्यवान्  
+युद्धे रामसंमुखे मृतः इति वदन्तः सर्वे वानराः अङ्गदं परिवार्य  
+प्रायमासितुं व्यवसन् व्यवस्यन्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -949,6 +1261,15 @@ Joining Aṅgada on the northern shore of the ocean, the monkeys sit facing east
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On holy grass whose every blade 
+Was duly, pointing southward, laid,
+
+The Vánars sat them down and bent 
+Their faces to the orient,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1003,6 +1324,37 @@ they became recumbent facing eastward. [4-55-19b, 21a]
 **19:** Surrounding Aṅgada, all those bulls among monkeys (_plavagarṣabhāḥ_), comprehending that resolve of Vālin&#x27;s son, determined to sit in a fast unto death (_vyavasan prāyam āsitum_).
 
 **20:** Having sipped water ceremonially (_upaspṛśyodakam_), all of them, resorting to the northern shore [of the ocean] (_udaktīraṃ samāśritāḥ_), sat down facing east (_prāṅmukhāḥ_) upon _darbha_ blades pointing south (_dakṣiṇāgreṣu darbheṣu_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न तु त्वद्वधकामः ।  
+२१ ॥ इतश्च सर्वथैवमेवेत्याह—प्रियकाम इति । अस्य जीवितम् । तदर्थं त्वन्मातुः प्रीतिसंपादनप्रयोजनम् । गम्यताम् । अस्माभिः सार्धमिति शेषः ।  
+२२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे चतुष्पञ्चाशः सर्गः ।  
+५४ ॥ प्रश्रितं विनीतम् । स्वामिसत्कारसंयुक्तं सुग्रीवसन्मानयुक्तमिति हनुमद्वाक्यविशेषणम् ।  
+३ ॥ स उक्तजुगुप्सितकर्मकारी । धर्माज्ञाने उपपत्त्यन्तरमप्याह—युद्धाय युद्धार्थं गच्छता भ्रात्राभिनियुक्तेन । बिलरक्षणनियुक्तेनेत्यर्थः ।  
+७ ॥ तदेव विवृणोति—राज्ये इति । सुग्रीवः सगुणो निर्गुणो वास्तु, न मे तद्विचारेण किंचित्, अपि तु शत्रुकुलीनं मां पुत्रं राज्ये प्रतिष्ठाप्य कथं सुग्रीवो जीवयिष्यति । न कथमपीत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्येति । समीप इति शेषः ॥ ४।५५।१७,१८ ॥
+
+मतमिति । तत्र विन्ध्ये
+
+दक्षिणाग्रेष्विति । उत्तरीयं समाहिता इति कर्तरि निष्ठा । उत्तरीयं संवसितवन्त इत्यर्थः । उदक्तीरं समाश्रिता इति च पाठः ॥ ४।५५।२०,२१ ॥
+
+हरीणां भयमागतं सम्पातिरूपं भयनिमित्तं प्राप्तम् । एतच्चानन्तरसर्गादौ स्पष्टीभविष्यति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । प्लवगर्षभाः वालिपुत्रस्य तत् प्रायोपवेशनविषयकप्रतिज्ञाबोधकं  
+वाक्यं विज्ञाय संस्मृत्य उदकमुपस्पृश्य समुपाविशन्
+
+दक्षिणेति । उदक्तीरं समुद्रस्य उत्तरतटं समाश्रिताः दक्षिणाग्रेषु दर्भेषु  
+संस्थिताः इति शेषः, मुमूर्षवो हरिश्रेष्ठाः एतत् प्रायोपवेशनं क्षमं  
+युक्तमित्यूचुरिति शेषः
 </details>
 </details>
 
@@ -1074,6 +1426,16 @@ is apprehended. Thus, their fasting unto death, as per scriptural sanction is go
 
 **22:** And the slaughter in Janasthāna, and the slaying of Jaṭāyus, and the abduction of Vaidehī, as well as the slaying of Vālin, and Rāma&#x27;s wrath—as the monkeys spoke of these, dread came upon them (_bhayam āgatam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामस्येति । रामस्य वनवासादीन् वदतां हरीणां वानराणां भयं  
+वक्ष्यमाणभीतिरागतं प्राप्तम् । अर्धचतुष्टयमेकान्वयि ॥ ४।५५।२१,२२ ॥
+
+स इति । संविशद्भिः महाद्रिकूटप्रतिमैः महाशैलशृङ्गसदृशैः प्लवङ्गमैः सः  
+वानरसमीपवतीं महीधरः नदद्भिर्जलदैरम्बरमाकाशमिव सन्नादितं निर्झरान्तरं  
+निर्झरमध्यं यस्य सः बभूव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1085,6 +1447,12 @@ is apprehended. Thus, their fasting unto death, as per scriptural sanction is go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+While 'Here, O comrades, let us die 
+With Angad,' was the general cry.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1150,6 +1518,24 @@ with strident clouds about to burst a good fortune. [4-55-23]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With those multitudinous monkeys resembling the peaks of great mountains (_mahādrikūṭa-pratimaiḥ_) sitting down together, that mountain had its interiors and cascades resounding (_saṃnādita-nirjharāntaraḥ_), like the sky with loudly thundering clouds (_nadadbhir jaladair ivāmbaram_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमत्किष्किन्धाकाण्डे  
+पञ्चपञ्चाशः सर्गः ॥ ५५ ॥
+
+आगतं भयं प्रायोपवेशनरूपभयनिमित्तं च वदतां वदत्सु च स महीधरो भृशं  
+सन्नादितनिर्दरान्तरो बभूवेत्युत्तरेणान्वयः । अस्मिन्सर्गे  
+सार्धत्रयोविंशतिश्लोकाः ॥ ४।५५।२२,२३ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने पञ्चपञ्चाशः सर्गः ॥ ५५ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भयनिमित्तागमने हेतुमाह स संविशद्भिरिति । सन्नादितनिर्दरान्तरत्वस्य भयनिमित्तसम्पात्यागमनहेतुत्वात् । नदद्भिः सम्पातिदर्शनजनितभयेन नादं कुर्वद्भिः
 </details>
 </details>
 

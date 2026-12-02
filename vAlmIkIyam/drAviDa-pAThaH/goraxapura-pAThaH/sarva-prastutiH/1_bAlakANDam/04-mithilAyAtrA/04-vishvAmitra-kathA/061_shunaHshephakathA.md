@@ -43,6 +43,11 @@ Deeming the southern quarter obstructed by the passion and fallout of Triśaṅk
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+And, O puissant one, seeing those saints gone, the highly energetic Viśvāmitra addressed those inhabitants of the forest.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विश्वामित्रो महातेजाः प्रस्थितान् वीक्ष्य तानृषीन् ।  
@@ -91,6 +96,32 @@ Seeing those sages preparing to depart (_prasthitān vīkṣya tān ṛṣīn_),
 
 **Govindarāja (_Bhūṣaṇa_)** notes that this new cycle of austerity prepares Viśvāmitra with the spiritual power needed to rescue the supplicant Śunaḥśepa (_śaraṇāgataśunaḥśeparakṣaṇocitaśaktiṃ vaktuṃ tapo’ntaram ācikhyāsuḥ_). On _mahāvighnaḥ_, **Rāma Varmā (_Tilaka_)** explains that Triśaṅku—hanging inverted in the southern sky—had consumed their merit and polluted the region with his shadow (_triśaṅkurūpo mahāvighno ’smākaṃ taponāśakatvād apakṛtas tacchāyākrāntatvāc cāyaṃ deśo ’taḥparaṃ tapo’yogyaḥ_), while **Śiromaṇi** glosses it as the fit of wrath provoked by Triśaṅku’s sacrifice (_triśaṅkuyājanamūlakakrodhāveśaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ शरणागतशुनःशेपरक्षणोचितशक्तिं वक्तुं तपो  
+ऽन्तरमाहैकषष्टितमे--विश्वामित्र इत्यादि । तान् स्वाज्ञया समागतान् ।  
+वनवासिनः स्वतपोवनवासिनः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विश्वामित्र इत्यादि । तान् स्वाज्ञया यज्ञार्थमागतान् ऋषीन् प्रस्थितान् प्रेक्ष्य स्वतपोवनस्थानब्रवीदिति तच्छब्दद्वयस्य निर्वाहः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+देवादिप्रस्थानोत्तरकालिकं वृत्तमाह विश्वामित्र इत्यादिना । नरशार्दूल हे  
+राम अथ प्रस्थानानन्तरं महात्मा विश्वामित्रस्तान् यज्ञार्थं समागतान् तान्  
+चिरञ्जीविनः वनवासिनः सर्वानृषीन् प्रस्थितान् वीक्ष्य अब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ऽवसिष्ठतत्पुत्रयाज्यैः निमित्तैर्घोरशक्तितः । विश्वामित्र क्षीणतपाः पश्चिमे तप्यते तपःऽ । विश्वामित्रो महात्मेत्यादि । वनवासिन इति । स्वतपोवनवासिन इत्यर्थः ॥ १ ॥
+
+(४ शार्दूलःङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -100,6 +131,23 @@ Seeing those sages preparing to depart (_prasthitān vīkṣya tān ṛṣīn_),
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+A mighty disturbance has happened in regard to the southern quarter: let us therefore repairing to another region, carry on austerities.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then Vis'vámitra, when the Blest 
+Had sought their homes of heavenly rest,
+
+Thus, mighty Prince, his counsel laid 
+Before the dwellers of the shade:
+
+'The southern land where now we are 
+Offers this check our rites to bar:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -144,6 +192,30 @@ another direction, and there we continue ascesis. [1-61-2]
 
 “A great impediment to austerity has arisen here (_mahāvighnaḥ pravṛtto ’yam_) and abides in the southern quarter (_dakṣiṇām āsthito diśam_). Let us repair to another direction (_diśam anyāṃ prapatsyāmaḥ_); there we shall practice penance (_tatra tapsyāmahe tapaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दक्षिणां दिशमासमन्ताद्व्याप्यास्थितोऽयं त्रिशङ्कुरूपो महाविघ्नोऽस्माकं तपोनाशकत्वात्प्रवृत्तस्तच्छायाक्रान्तत्वाच्चायं देशोऽतःपरं तपोऽयोग्य इति भावः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+महानिति । महान् विघ्नः प्रवृत्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह महानिति । प्रवृत्तः प्रकृष्टं वृत्तं वृन्तान्तो यस्मिन्सो  
+ऽयं त्रिशङ्कुर्याजनमूलकक्रोधावेशः महान्विघ्नः दक्षिणां दिशं आस्थितः  
+प्राप्तः अतः अन्यां दिशं प्रवत्स्यामः तत्र तस्या दिशि तपस्तप्स्यामहे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आस्थितः यो ऽहं, तस्य मे महान् विघ्नः प्रवृत्त इति योजना ॥ २ ॥
+
+(दक्षिणां दिशमासमन्तात् व्याप्य स्थितः अयं महाविघ्नः प्रवृत्तःति। प्रवृत्तः--प्रकृतं वृत्तंवृत्तान्तो यस्मिन्, सो ऽयं महान् विघ्नः दक्षिणां दिशं आस्थितःप्राप्तः।शि।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -153,6 +225,17 @@ another direction, and there we continue ascesis. [1-61-2]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+You high-souled ones, in the west there are extensive tracts; and there in Puṣkara will we peaceably carry on our austerities.
+</details>
+
+<details><summary>Griffith</summary>
+
+To other regions let us speed, 
+And ply our tasks from trouble freed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -208,6 +291,49 @@ forest, isn't it.' Thus Vishvamitra said to fellow sages in his camp. [1-61-3]
 
 All three commentators gloss _viśālāyāṃ paścimāyām_ as the western quarter endowed with expansive penance-grooves (_viśālatapovanavatyām_), and _puṣkareṣu_ as the groves along the banks of the sacred Puṣkara lakes (_tattīratapovaneṣu_). **Tilaka** and **Govindarāja** take _mahātmanaḥ_ as an archaic vocative plural addressing the fellow sages (_mahātmānaḥ, dīrghābhāva ārṣaḥ_), whereas **Śiromaṇi** construes it as a generic genitive singular qualifying the grove of high-souled ascetics (_jātyabhiprāyeṇaikavacanam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विशालायां विशालत्तपोवनवत्यां पश्चिमायां वर्तमानेषु पुष्करेषु । तत्तीरे तपोवनेष्वित्यर्थः । महा-
+
+अथवा मया सृज्यमानः स्वर्गोऽनिन्द्र एवास्तु । त्रिशङ्कुरेव तंत्रेन्द्रो भवत्वित्याशयः । एवमिन्द्रस्थाने त्रिशङ्कूं प्रतिष्ठाप्य तस्य परिवारभूतदैवतानि स्रष्टुमुपचक्रमे ।  
+२३ ॥ तत इति । देवप्रतिस्वर्गवत्स्वस्यापि प्रतिस्वर्गं कुर्यादिति हेतोः सुरा असुराश्च संभ्रान्ताः । पर्याकुलचित्ता इत्यर्थः ।  
+२४ ॥ अनुनयप्रकारमाह—अयं राजेत्यादि । गुरुशापेन परिक्षतश्चण्डालत्वं प्राप्तः । दिवं ब्रह्मसृष्टं त्वत्सृष्टं वा स्वर्गम् ।  
+२६ ॥ भद्रं व इत्यनेनानु प्लन्: ।  
+२७ ॥ स्वर्गोऽस्तु स्वर्गपदवाच्यसुखविशेषा पोले ऽस्तु ।  
+२८ ॥ लोका भूरादिसत्यान्ताः ।  
+३० ॥ वैश्वानरपथाज्ज्योतिःशास्त्रप्रसिद्धानादिज्योतिश्चक्रमार्गाद्बहिर्बहिर्देश एतानि तानि नक्षत्राणि तिष्ठन्त्विति पूर्वेणान्वयः । तेषु त्वदीयेषु ज्योतिःषु नक्षत्रेषु जाज्वलन्भृशं ज्वलन् ।  
+३१ ॥ अवाक्शिरा अस्मदुक्ता वाक्शिरस्त्वंवानेव त्रिशङ्कुर्देवपुल्यसुखवांस्तिष्ठतु । एतानि तव ज्योतींषि तमनुयास्यन्ति च ।  
+३२ ॥ स्वर्गलोकगतं यथा स्वर्गलोकगतमिवेत्यन्तं पूर्वान्वयि ।  
+३३ ॥ बाढमित्येव । आहेति शेषः । दुराग्रहस्यानर्थहेतुतां प्रतिसंधाय देवतावचनमङ्गीचकार ।  
+३४ ॥ इति श्रीरामाभिरामे श्रीरामये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे षष्टितमः सर्गः ।  
+६० ॥ वनवासिनस्तपोवनवासिनस्तान्स्वाज्ञया यज्ञार्थमागतान्प्रस्थितान्वीक्ष्य सर्वांस्तानब्रवीदित्यन्वयः । वनवासिन इत्यस्य स्थाने ऽविनयान्वितान्ऽ इति पाठान्तरम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पश्चिमायामिति । विशालायां विशालतपोवनवत्यां पश्चिमायां दिशि वर्तमानेषु  
+पुष्करेषु पुष्करतीर्थेषु, तत्तीरेष्वित्यर्थः । महात्मनः हे महात्मानः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विशालायाम् असम्बाधायामिति यावत् । पुष्करेषु तीर्थेषु । महात्मनः हे महात्मानः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कां दिशं गमिष्यसीत्यत आह पश्चिमायामिति । विशालायां विशालतपोभूमिमत्यां  
+पश्चिमायां दिशि वर्तमानेषु पुष्करेषु तीर्थविशेषे महात्मनः  
+अतिप्रयत्नशीलमुनीनां यद्वरं श्रेष्ठं तपोवनं तत्तस्मिंस्तपोवने एव सुखं  
+यथा स्यात्तथा तपश्चरिष्यामः । पुष्करेष्विति बहुवचनमादरार्थं महात्मन  
+इत्येकवचनं जात्यभिप्रायेण । हिरेवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विशालायांविशालतपोवनवत्यां पश्चिमायां वर्तमानेषु पुष्करेषुसोमसूर्याग्नितीर्थेषुतत्तीरदेशतपोवनेष्वित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -217,6 +343,30 @@ All three commentators gloss _viśālāyāṃ paścimāyām_ as the western quar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+That asylum is really pleasant.
+
+Having said this, that exceedingly energetic and mighty Muni (Ascetic) began to perform terrible austerities, subsisting on fruits and roots.
+</details>
+
+<details><summary>Griffith</summary>
+
+Now turn we to the distant west. To Pushkar's wood where hermits rest,
+
+And there to rites austere apply, 
+For not a grove with that can vie.' [^gr1_1_61_p1_n1] [^gr1_1_61_p1_n2]
+
+[^gr1_1_61_p1_n1]: 'This cannot refer to the events just related: for Vis'vámitra was successful in the sacrifice performed for Tris'anku. And yet no other impediment is mentioned. Still his restless mind would not allow him to remain longer in the same spot. So the character of Vis'vámitra is ingeniously and skilfully shadowed forth: as he had been formerly a most warlike king, loving battle and glory, bold, active, sometimes unjust, and more frequently magnanimous, such also he always shows himself in his character of anchorite and ascetic.' SCHLEGEL.
+
+[^gr1_1_61_p1_n2]: Near the modern city of Ajmere. The place is sacred still, and the name is preserved in the Hindí. Lassen, however, says that this Pushkala or Pushkara, called by the Grecian writers Πευκελἀίτις, the earliest place of pilgrimage mentioned by name, is not to be confounded with the modern Pushkara in Ajmere.
+
+The saint, in glory's light arrayed,
+In Pushkar's wood his dwelling made,
+And living there on roots and fruit
+Did penance stern and resolute.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -255,6 +405,12 @@ of holy lakes. [1-61-4]
 
 Having spoken thus, the great sage of mighty splendour (_mahātejāḥ mahāmuniḥ_) performed fierce and unassailable austerity at Puṣkara (_puṣkareṣu tapa ugraṃ durādharṣaṃ tepe_), subsisting on roots and fruits (_mūlaphalāśanaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । महातेजाः महामुनिः विश्वामित्रः एवमनेन प्रकारेणोक्त्वा मूलफलाशनः  
+सन्नुग्रमत्युत्कटं दुराधर्षं पराभवितुमशक्यं तपस्तेपे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -264,6 +420,20 @@ Having spoken thus, the great sage of mighty splendour (_mahātejāḥ mahāmuni
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And it came to pass that at this time that mighty lord of Ayodhyā, Ambarīṣa, prepared for celebrating a sacrifice.
+</details>
+
+<details><summary>Griffith</summary>
+
+The king who filled Ayodhyá's throne, 
+By Ambarísha's name far known,
+
+At that same time, it chanced, began 
+A sacrificial rite to plan.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -309,6 +479,25 @@ At that very time (_etasminn eva kāle tu_), the great lord of Ayodhyā (_ayodhy
 
 **Śiromaṇi** notes that at the very time Viśvāmitra was engaged in fierce penance on roots and fruits at Puṣkara (_viśvāmitratapaścaraṇasamaye eva_), Ambarīṣa, the illustrious sovereign of Ayodhyā revered by all monarchs (_mahān sarvarājapūjyaḥ_), undertook a great Vedic sacrifice.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतस्मिन्निति । एतस्मिन्काले विश्वामित्रतपश्चरणसमये एव अम्बरीष इति ख्यातो  
+महान् सर्वराजपूज्यः अयोध्याधिपतिस्तु यष्टुं यागं कर्तुं समुपचक्रमे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एतस्मिन्नेव काले तु अयोध्याधिपतिर्नृपः ।
+
+अम्बरीष इति ख्यातो यष्टुं समुपचक्रमे ॥ ५ ॥
+
+तस्य वै यजमानस्य पशुमिन्द्रो जहार ह ।
+
+प्रणष्टे तु पशौ विप्रो राजानमिदमब्रवीत् ॥ ६ ॥
+
+विप्र इति । याजकः पुरोहित इत्यर्थः ॥ १।६१।४,५,६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -326,6 +515,20 @@ When Indra abducts Ambarīṣa’s consecrated sacrificial beast, the officiatin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And as he was sacrificing, Indra stole away his sacrificial beast.
+</details>
+
+<details><summary>Griffith</summary>
+
+But Indra took by force away 
+The charger that the king would slay.
+
+The victim lost, the Bráhman sped 
+To Ambarísha's side, and said:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -372,6 +575,18 @@ As that king was performing the sacrifice (_tasya vai yajamānasya_), Indra carr
 
 **Tilaka**, **Śiromaṇi**, and **Govindarāja** identify _vipraḥ_ as the officiating priest (_purohitaḥ_). On _abhyāhṛtaḥ ... praṇaṣṭas tava durnayāt_, **Tilaka** explains that the beast brought by the priests was lost through the carelessness of the guards owing to royal demerit (_tvatpāpavaśāt tāvakarakṣiṇāṃ pramādāt pranaṣṭaḥ_). **Govindarāja** cites _ṇaśa adarśane_ to show that _praṇaṣṭaḥ_ means ‘vanished from sight’, while **Śiromaṇi** takes the negative prefix in _arakṣitāram_ as imperfect protection (_alpārthako nañ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्येति । विप्रः पुरोहितः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । यजमानस्य यागं कुर्वत एव तस्याम्बरीषस्य पशुमिन्द्रो जहार ह  
+प्रसिद्धमेतत् । पशौ यागवृषे प्रनष्टे अदृश्यतां गते सत्येव  
+विप्रस्तत्पुरोहितः राजानमम्बरीषमिदमब्रवीत् । वैतुशब्दौ एवार्थौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -381,6 +596,15 @@ As that king was performing the sacrifice (_tasya vai yajamānasya_), Indra carr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Gone is the steed, O King, and this 
+Is due to thee, in care remiss.
+
+Such heedless faults will kings destroy 
+Who fail to guard what they enjoy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -420,6 +644,35 @@ destructive blemishes for that king who is performing the ritual. [1-61-7]
 
 “The sacrificial beast brought here, O King (_paśur abhyāhṛto rājan_), has been lost through your poor governance (_praṇaṣṭas tava durnayāt_). Grave faults destroy a king who fails to protect (_arakṣitāraṃ rājānaṃ ghnanti doṣā nareśvara_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पशुरिति । दुर्नयात् अनवधानादित्यर्थः । हृतः केनापीति शेषः । प्रणष्टः  
+अदृष्टः । "णश अदर्शने" इति धातोर्निष्ठा । दोषाः पशुनाशादयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पशुरिति । हृतः अपहृतः, तव दुर्नयात् त्वत्प्रमादात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह पशुरिति । हे राजन् तव दुर्णयात् त्वदनवधानात् पशुः अद्य हृतः  
+केनचिदिति शेषः । अत एव प्रनष्टः अदृश्यतां प्राप्तः । ननु  
+पश्वन्तरमानेष्यामीत्यत आह हे नरेश्वर अरक्षितारं सावधानतया  
+यागपशुरक्षारहितं राजानं दोषाः रक्षानवधानताजनितपापानि घ्नन्ति  
+ऽपशुरभ्याहृतःऽ इति भट्टसम्मतः पाठः । अरक्षितारमित्यत्र अल्पार्थको नञ्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अद्या ऽ ऽहृत इति । इदानीमस्माभिरिति शेषः । दुर्नयात्तन्मूलपापवशात्, तावकरक्षिणां प्रसादाच्च ॥ ७ ॥
+
+(पशुः अद्य हृतः, केनचिदिति शेषः । अत एव प्रणष्टःअदृश्यतां प्राप्तःशि।)
+
+(२ रद्य हृतःङ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -429,6 +682,22 @@ destructive blemishes for that king who is performing the ritual. [1-61-7]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And on the beast being stolen, the priest said unto the king.
+
+O king, the beast has been stolen (away); and it has been lost through your dereliction.
+</details>
+
+<details><summary>Griffith</summary>
+
+The flaw is desperate: we need 
+The charger, or a man to bleed.
+
+Quick! bring a man if not the horse, 
+That so the rite may have its course.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -478,6 +747,36 @@ ritual can be continued.' Thus, the priests of the ritual said to king Ambariish
 
 **Tilaka** and **Govindarāja** explain the Vedic _prāyaścitta_ rule: before the principal rite after _paśuvisarjana_ commences (_yāvat karma pravartiṣyate tatpūrvam eva_), the sacrificer must either recover the original consecrated beast or purchase a human victim as its śāstric substitute (_naṣṭaṃ paśum anviṣyānaya tatpratinidhitvena śāstrān naraṃ vā gobhiḥ krītvā paśum ānaya_). **Śiromaṇi** quotes _prāyaḥ pāpam iti proktaṃ cittaṃ tacchodhanaṃ smṛtam_.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रायश्चित्तमिति । प्रायश्चित्तम् एतत् पशुनाशनिमित्तकम् । नरं वा आनयस्व,  
+गोभिः क्रीत्वा पशुप्रतिनिधित्वेनेति शेषः । यावत्प्रवर्तते प्रवर्तिष्यते  
+। "यावत्पुरानिपातयोः" इति लट् । तावत् ततः पूर्वमेव । अश्वमेधे  
+पशुविसर्जनानन्तरं कर्मकालस्य व्यवहितत्वादिति भावः । वाकारेण पशुं  
+वान्विष्यानयस्वेति लभ्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रायश्चित्तमिति । एतत्पशुनाशनिमित्तं प्रायश्चित्तं महद्दुष्करम्, प्रक्रान्तं कर्म यावत्प्रवर्तते प्रवर्त्तिष्यते, तावत्ततःपूर्वमेव नष्टं वा पशुमन्विष्यानय, तत्प्रतिनिधित्वेन क्रीत्वा नरं वा पशुमानयेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु तद्दुरितशान्तिः कथं स्यादित्यत आह प्राय इति । हे पुरुषर्षभ यावत्कर्म  
+प्रवर्तते तावदेव नरं पुरुषं पशुं शीघ्रं झटिति आनयस्व  
+एतदेवास्याघविशिष्टपुरुषस्य प्रायश्चित्तमनवधानताजनितपापशोधनम् ऽप्रायः  
+पापमितिप्रोक्तं चित्तं तच्छोधनं स्मृतम्ऽ इत्यनुशासनम् । एतेनोपायान्तरं  
+नास्तीति सूचितम् । हिवैशब्दौ एवार्थौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नरं वा आनयस्वेति । पशुप्रतिनिधित्वेनेति शेषः । इदं महत्प्रायश्चित्तं पशुनाश इति शेषः । अश्वमेधकर्मणः, पशुविसर्जनानन्तरं कालान्तरभावित्वात् यावत्कर्मकालः प्रवर्तेत, ततः पूर्वं नरं पशुं आनयस्वेत्यर्थः ॥ ८ ॥
+
+(एतत्--पशुनाशरूपं महत् प्रायश्चित्तं--महतः प्रायश्चित्तस्य कारणम् । प्रक्रान्तं कर्म यावत् प्रवर्त्तते--प्रवर्तिष्यते तावत्--ततः प्रागेव नष्टं पशुमिन्विष्यानय तत्प्रतिनिधित्वेन क्रीत्वा नरं वा पशुमानयेत्यर्थःनि। । ऽवाऽ कारेण पशुं वा ऽन्विष्यानयस्वेति लभ्यतेगो।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -487,6 +786,21 @@ ritual can be continued.' Thus, the priests of the ritual said to king Ambariish
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O lord of men, his own fault destroy the king that fail to protect (the beast).
+
+O best of men, even this is the expiation: do you, while the ceremony lasts, speedily bring back the beast, or bring a man in its stead.
+
+Hearing the priest’s words, that highly intelligent king began to range various countries and provinces, cities, forests, and holy asylums, searching for the beast, with a thousand king (as the price thereof.)
+</details>
+
+<details><summary>Griffith</summary>
+
+The glory of Ikshváku's line 
+Made offer of a thousand kine,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -540,6 +854,23 @@ Hearing the words of his preceptor (_upādhyāyavacaḥ śrutvā_), that wise ki
 
 All three commentators gloss _sahasraśaḥ gobhiḥ_ as thousands of cows brought along as the purchase price (_niṣkrayabhūtābhiḥ_, **Tilaka**; _mūlyabhūtābhiḥ_, **Govindarāja**) to buy a human substitute as Ambarīṣa searches through realms, cities, forests, and hermitages.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गोभिर्मूल्यभूताभिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपेति । पुरुषर्षभ हे राम महाबुद्धिः स राजा अम्बरीषः उपाध्यायवचः श्रुत्वा  
+सहस्रशः गोभिः कर्तव्ययागपशुप्रतिनिधिभूतं क्रेतव्यपुरुषमूल्यरूपं सहस्रशः  
+सङ्ख्याकगवीभिः सह सहितः सन् पशुं पशुत्वेन प्रकल्पनीयं पुरुषमन्वियेष
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सहस्रशो गोभिःअनेकाभिः निष्क्रयभूताभिरिति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -559,6 +890,30 @@ At the peak of Bhṛgutuṅga, King Ambarīṣa beholds the radiant sage Ṛcīk
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O child, it came to pass that arriving at Bhṛgutuṅga, (A mountain peak) he beheld Ṛcīka seated there in company with his wife and sons.
+
+O descendant of Raghu.
+</details>
+
+<details><summary>Griffith</summary>
+
+And sought to buy at lordly price 
+A victim for the sacrifice.
+
+To many a distant land he drove, 
+To many a people, town, and grove,
+
+And holy shades where hermits rest, 
+Pursuing still his eager quest.
+
+At length on Bhrigu's sacred height 
+The saint Richika met his sight
+
+Sitting beneath the holy boughs. His children near him, and his spouse.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -614,6 +969,55 @@ with his sons and wife. [1-61-10, 11]
 
 **Tilaka** and **Śiromaṇi** note that _saḥ_ is a separate word referring to Ambarīṣa (_sa iti pṛthakpadam, so ’mbarīṣaḥ_), and gloss _bhṛgutuṅge_ as a sacred mountain peak associated with Bhṛgu (_parvataśṛṅgaviśeṣaḥ_, **Tilaka**; _bhṛgusaṃbandhisthalaviśeṣe_, **Śiromaṇi**). **Govindarāja**, reading _bhṛgutunde_, explains it as the inner heartland of Bhṛgu’s hermitages (_bhṛgvāśramatrayamadhyamasthānapradeśe vā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स पुत्रेति । सं इति पृथक्पदम् । सोऽम्बरीषः । भृगुतुङ्गं पर्वतशृङ्गविशेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति छेदः । भृगुतुन्दे भृगोर्गिरितटस्य तुन्दे अभ्यन्तरे,  
+भृग्वाख्यऋषिवासस्थानप्रदेशे वा
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भृगुतुङ्गे भृगुतुङ्गाख्ये पर्वते (भृगु तुङ्ग इति पाठः)
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+देशानिति । हे तात हे रघुनन्दन देशादीन् मार्गमाणः स महीपतिरम्बरीषः  
+पुत्रसहितं सभार्यं भार्यासहितं भृगुतुङ्गे भृगुसम्बन्धिस्थलविशेषे  
+समासीनमृचीकं मुनिं सन्ददर्श ह प्रसिद्धमेतत् । श्लोकद्वयमेकान्वयि ॥  
+१।६१।१०,११ ॥
+
+तमिति । महातेजाः महत्तेजो यस्मात्सः स्वानुगृहीतपुरुषतेजःसम्पादक इत्यर्थः  
+। अत एवामितप्रभः अमिता परिमातुमशक्या प्रभा यस्य स राजर्षिरम्बरीषः तपसा  
+दीप्तं ब्रह्मर्षिं तं प्रसिद्धमृचीकं प्रणम्य अभिप्रसाद्य च सर्वत्र  
+तपआदिषु कुशलं पृष्ट्वा चेदं वचः उवाच । सार्धश्लोक एकान्वयी । चकार  
+उभयान्वयी ॥ १।६१।१२,१३ ॥
+
+तद्वचनमेवाह गवामिति । हे महाभाग हे भार्गव पशोरर्थे यागपशुकरणाय गवां  
+शतसहस्रेण शतसहस्रसङ्ख्याकगवीभिः सुतं स्वपुत्रं इति विक्रीणीषे त्वमिति  
+शेषः । तर्हि अहं कृतकृत्यः अस्मि भविष्यामि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स पुत्रसहितं १नाम सभार्यं रघुनन्दन
+
+भृगु२तुन्द्रे समासीनमृचीकं संददर्श ह ॥ ११ ॥
+
+ऽसपुत्रेत्यत्रऽ स इति पदं । नामशब्दः प्रसिद्धौ । ऽप्रपातस्तु तटो भृगुःऽ । तुन्दं--अभ्यन्तरप्रदेशः । किञ्चित्पर्वतप्रपाताभ्यन्तरप्रदेश इत्यर्थः ॥ ११ ॥
+
+(भृगुतुङ्गंपर्वतशृङ्गविशेषःति।)
+
+(१ तातङ।च)
+
+(२ पुत्रं, तुङ्गेङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -623,6 +1027,15 @@ with his sons and wife. [1-61-10, 11]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The mighty lord drew near, assayed 
+To win his grace, and reverence paid;
+
+And then the sainted king addressed 
+The Bráhman saint with this request:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -675,6 +1088,12 @@ to that sage. [1-61-12, 13a]
 
 Bowing low and propitiating that great sage blazing with austerity (_praṇamyābhiprasādya ca maharṣiṃ tapasā dīptam_), the royal sage of boundless lustre, endowed with mighty splendour (_mahātejāḥ rājarṣir amitaprabhaḥ_), spoke to him;
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तमिति, सार्द्ध एकान्वयः । तं मुनिम् । इदं वक्ष्यमाणं वच उवाच । (ब्रवीति)  
+ब्रुवतिर्द्विकर्मकः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -685,6 +1104,12 @@ Bowing low and propitiating that great sage blazing with austerity (_praṇamyā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Bought with a hundred thousand kine, 
+Give me, O Sage, a son of thine
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -733,6 +1158,24 @@ Inquiring after his welfare in every respect (_pṛṣṭvā sarvatra kuśalam_)
 
 **Govindarāja** and **Śiromaṇi** construe vv. 12–13ab as a single syntactical unit (_sārdhaśloka ekānvayī_) where _uvāca_ governs two accusatives (_ṛcīkaṃ tam_ and _idaṃ vacaḥ_). Why does Ambarīṣa say _yajñiyaṃ na labhe paśum_ when other animals exist? **Tilaka** and **Śiromaṇi** explain that he searched every land for the specific beast consecrated for his sacrifice (_yajñe pūrvaṃ parikalpitaṃ paśuṃ kvāpi na labhe_), and failing to recover it, seeks a human substitute (_paśupratinidhyartham_, **Govindarāja**) for a hundred thousand cows.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इदं वक्ष्यमाणं वचः अब्रवीदिति शेषः
+
+यदि विक्रीणीषे विक्रीणीथाः तर्हि कृतकृत्यो ऽस्मीति कृतार्थः स्यामित्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गवां शतसहस्रेण विक्रीणीषे सुतं यदि ।
+
+पशोरर्थे महाभाग कृतकृत्यो ऽस्मि भार्गव ॥ १३ ॥
+
+पशोरर्थेप्रयोजनाय सुतं विकीणीषे यदि, तदा कृतकृत्यो ऽस्मि । भार्गवेति गोत्रनाम ॥ १३ ॥
+
+(तमिदं वच उवाचेति पूर्वेणान्वयः ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -780,6 +1223,31 @@ Thus, king Ambariisha bargained with the sage. [1-61-14b, 15a]
 
 “For the purpose of a sacrificial victim (_paśor arthe_), O illustrious descendant of Bhṛgu (_mahābhāga bhārgava_), I shall have fulfilled my sacred obligation (_kṛtakṛtyo ’smi_)! I have traversed all lands, yet I cannot find that sacrificial beast (_sarve parigatā deśā yajñiyaṃ na labhe paśum_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्व इति । परिसृताः सञ्चरिताः । याज्ञीयं यज्ञाय हितम् । "तस्मै हितम्"  
+इति छः । वृद्धिरार्षी । इतः एतेषु सुतेषु । सार्वविभक्तिकस्तसिः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सर्व इति । इतः एतेषु सुतेषु मध्ये एकं सुतम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नन्वपहृतः पशुरेव कुतो नान्विष्यते इत्यत आह सर्व इति । सर्वे देशाः मया  
+परिप्लुताः यज्ञपश्वन्वेषणाय परिगताः तेषु देशेषु यज्ञियं पशुं न लभे इतो  
+हेतोः मूल्येन एकं सुतं मम मह्यं दातुमर्हसि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+याज्ञीयंयज्ञाय हितं । ऽतस्मै हितम्ऽ इति २छः, वृद्धिरार्षि । इतः--सार्वविभक्तिकस्तसिः, एतेष्वित्यर्थः ॥ १४ ॥
+
+(१ यज्ञिंयंङ।ज)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -789,6 +1257,33 @@ Thus, king Ambariisha bargained with the sage. [1-61-14b, 15a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And bowing to that Brahmarṣi flaming in asceticism, and propitiating him, the exceedingly energetic royal saint of unparalleled effulgence having enquired as to his complete welfare, addressed Ṛcīka, saying, ‘0 highly pious one, O Bhṛgu’s son, if in order that I may have a substitute for my sacrificial beast, you sell your son, my desire I shall atain.’
+
+I have ranged every country; but the beast I do not find. Therefore, it behove you to part with one of your sons for price.’
+
+Thus addressed the exceedingly energetic Ṛcīka replied, ‘O best of men, my first-born I will in no wise dispose of.’
+</details>
+
+<details><summary>Griffith</summary>
+
+To be a victim in the rite, 
+And thanks the favour shall requite.
+
+For I have roamed all countries round, 
+Nor sacrificial victim found.
+
+Then, gentle Hermit, deign to spare 
+One child amid the number there.'
+
+Then to the monarch's speech replied 
+The hermit, penance-glorified:
+
+'For countless kine, for hills of gold, 
+Mine eldest son shall ne'er be sold.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -834,6 +1329,26 @@ When that great-resplendent Sage Riciika is addressed thus, he said this word,
 
 **Tilaka** and **Govindarāja** explain the suffix _-tas_ in _itaḥ_ as a pan-case affix bearing a locative sense: ‘one son from among these sons of yours’ (_eteṣu suteṣu, sārvavibhaktikas tasiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमिति । कथञ्चन बहुमूल्येनापि । इतरयोरप्रतिषेधादनुमतिर्गम्यते ।  
+"अप्रतिषिद्धमनुमतं भवति" इति न्यायात् ।  
+शास्त्रेणापत्यदानविक्रययोर्निषेधेपि मूलावसादे  
+धर्मायापत्यदानवद्यज्ञायापत्यविक्रयो न दोषायेति भावः ॥ १।६१।१५,१६ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नाहमिति । ज्येष्ठं कथञ्चन महतापि मूल्येन न विक्रीणीयाम्, अनेनेतरयोरप्रतिषेधादनुमतिर्गम्यते ऽअप्रतिषिद्धमनुमतं भवतिऽ इति न्यायात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमनेन प्रकारेणोक्तः अम्बरीषेण प्रार्थितः महातेजा ऋचीकः वचः  
+अब्रवीत् । तद्वचनमेवाह हे नरश्रेष्ठ ज्येष्ठं सुतमहं कथञ्चन न  
+विक्रीणीयामेतेन ज्येष्ठे तस्य परमानुरागः सूचितः । तुशब्द एवार्थे
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -851,6 +1366,20 @@ Sage Ṛcīka refuses to sell his eldest son under any circumstance, and his wif
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing the words of the high-souled Ṛcīka, their mother spoke to that foremost of men, Ambarīṣa, saying,
+</details>
+
+<details><summary>Griffith</summary>
+
+But, when she heard the saint's reply, 
+The children's mother, standing nigh,
+
+Words such as these in answer said 
+To Ambarisha, monarch dread:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -896,6 +1425,29 @@ this word to the tigerly-man Ambariisha. [1-61-16b, 17a]
 
 Both **Tilaka** and **Govindarāja** gloss _kathaṃcana_ as ‘even for a vast price’ (_bahumūlyenāpi_), and point out the Mīmāṃsā and Nyāya maxim implied by Ṛcīka’s specific refusal of the eldest alone: by prohibiting only the sale of the eldest, the sage tacitly permits the sale of the other two (_itarayor apratiṣedhād anumatir lakṣyate, ‘apratiṣiddham anumatam’ iti nyāyāt_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ऋचीकस्येति । तेषां महात्मनामृचीकषुत्राणां माता ऋचीकस्य वचः श्रुत्वा  
+नरशार्दूलां नरश्रेष्ठमम्बरीषमिदं वचः उवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ऋचीकस्य वचः श्रुत्वा तेषां माता महात्मनाम् ।
+
+उवाच नरशार्दूलमम्बरीषं तपस्विनी ॥ १६ ॥
+
+अविक्रेयं सुतं ज्येष्ठं भगवानाह भार्गवः ।
+
+ममापि दयितं विद्धि कनिष्ठं शुनकं नृप
+
+तस्मात् कनीयसं पुत्रं न दास्ये तव पार्थिव ॥ १७ ॥
+
+शुनक इति कनिष्ठपुत्रनाम ॥ १७ ॥
+
+(कनीयसमित्यार्षंएवमुत्तरत्रापि ॥ )
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -906,6 +1458,20 @@ Both **Tilaka** and **Govindarāja** gloss _kathaṃcana_ as ‘even for a vast 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The worshipful son of Bhṛgu has said that his first-born cannot be disposed of—do you, O lord, also know that the youngest, Śunaka, is my favourite. Therefore my youngest son will I not give to you.
+</details>
+
+<details><summary>Griffith</summary>
+
+'My lord, the saint, has spoken well: 
+His eldest child he will not sell.
+
+And know, great Monarch, that above 
+Tht rest my youngest born I love.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -959,6 +1525,16 @@ my youngest son to you, either. [1-61-17b, 18]
 
 **Tilaka** notes that the youngest son’s name is Śunaka (_śunaka iti kaniṣṭhaputranāma_). To show that her refusal stems from universal human nature rather than miserliness (_kārpaṇyabhramavāraṇāya_, **Śiromaṇi**), the mother states the adage: eldest sons are dearest to fathers and youngest sons to mothers. How could a sage sell his child when Smṛti forbids the gift or sale of offspring? **Govindarāja** explains that just as giving a daughter in the _Brāhma_ marriage is righteous, selling a son in extreme distress or for a Vedic sacrifice incurs no sin (_yajñāyāpatyavikrayo na doṣāyeti bhāvaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह अविक्रेयमिति । भगवान् अतिसामर्थ्यविशिष्टः भार्गवः ज्येष्ठं  
+सुतमविक्रेयमाह
+
+शुनकं शनुकनामानं कनिष्ठं सुतं ममापि दयितं प्रियं त्वं विद्धि जानीहि  
+तस्मात्कारणात् हे प्रभो हे पार्थिव कनीयसं पुत्रमहं तव तुभ्यं न दास्ये ।  
+सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -968,6 +1544,11 @@ my youngest son to you, either. [1-61-17b, 18]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O foremost of men, the eldest sons are generally the best beloved of their fathers; and the youngest, of their mother, therefore the youngest I would retain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1025,6 +1606,19 @@ son...'
 
 “For as a rule, O best of men, eldest sons are dearest to fathers (_prāyeṇa hi naraśreṣṭha jyeṣṭhāḥ pitṛṣu vallabhāḥ_), and youngest sons to mothers (_mātṝṇāṃ ca kanīyāṃsaḥ_); therefore I shall protect the youngest (_tasmād rakṣye kanīyasam_)!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कापट्यभ्रमवारणाय तादृशानुरागे सदाचारं प्रमाणयन्ती आह प्रायेणेति । हे  
+नरश्रेष्ठ ज्येष्ठाः प्रायेण पितृषु वल्लभाः पितृनिष्ठानुरागविषयीभूताः  
+भवन्तीति शेषः । मातृ़णां च कनीयांसः वल्लभास्तस्मात् कनीयसं कनीयांसमेव  
+अहं रक्षे न दास्ये इत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तस्मात् रक्ष्य इति । स्वसमीपवर्तिनमेवेति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1034,6 +1628,11 @@ son...'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And when the ascetic as well as his wife had spoken thus, the second son, Śunaḥsepa, O Rāma, himself said.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1080,6 +1679,13 @@ When that sage had spoken his word, and the sage’s wife likewise (_uktavākye 
 
 When both father and mother had spoken (locative absolute _uktavākye munau tasmin munipatnyāṃ ca_), the middle son Śunaḥśepa spoke of his own accord (_svayam eva_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उक्तेति । हे राम तस्मिन्मुनौ ऋचीके उक्तवाक्ये सति तथा तेन प्रकारेण  
+मुनिपत्न्यां च उक्तवाक्यायां सत्यां मध्यमः शुनःशेफः स्वयमेव  
+वाक्यमब्रवीत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1097,6 +1703,33 @@ Inferring by elimination that the middle son is meant to be sold, Śunaḥśepa 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+My father would not sell the eldest; nor my mother the youngest,—therefore, I consider even the second as disposable. Do you then, O prince, take me.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Tis ever thus: the father's joy 
+Is centred in his eldest boy.
+
+The mother loves her darling best 
+Whom last she reeked upon her breast:
+
+My youngest I will ne'er forsake.'
+
+As thus the sire and mother spake, 
+Young S'unahs'epha, of the three
+
+The midmost, cried unurged and free: 
+'My sire withholds his eldest son,
+
+My mother keeps her youngest one: 
+Then take me with thee, King: I ween
+
+The son is sold who comes between.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1150,6 +1783,38 @@ you may lead me forth. [1-61-21]
 
 **Tilaka** explains that Śunaḥśepa deduces by presumption (_arthād iti śeṣaḥ_) that since his father forbade the sale of the eldest and his mother the youngest, both parents tacitly consent to the sale of the middle son (_madhyamaṃ mātāpitror vikreyatvena saṃmataṃ manye_). Reading _vikrītaṃ madhyamaṃ manye_, **Śiromaṇi** glosses: ‘I consider myself, the middle son, already sold.’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मध्यमं मध्यमपुत्रं विक्रेयं मातापित्रोर्विक्रेयत्वेन संमतं मन्ये । अर्थादिति शेषः ।
+
+त्मन इति महात्मान इत्यर्थकमृषिसंबोधनमदीर्घत्वमार्षम् ।  
+५ ॥ विप्रः पुरोहितः ।  
+६ ॥ अभ्याहृत इदानीमस्माभिरानीतः पशुस्तव दुर्नयात्तवपापवशात्तवावरक्षणां प्रमादाच्च प्रनष्ट इत्यन्वयः । राजपापमाह—अरक्षितारम् । प्रजानामिति शेषः ।  
+७ ॥ एतत्पशुनाशरूपं महत्प्रायश्चित्तं महतः प्रायश्चित्तस्य कारणम् । प्रक्रान्तं कर्म यावत्प्रवर्तते प्रवर्तिष्यते तावत्ततः प्रागेव नष्टं पशुमन्विष्यानय । तत्प्रतिनिधित्त्वेन क्रीत्वा नरं वा पशुमानयेत्यर्थः ।  
+८ ॥ सहस्रशो गोभिः । निष्क्रयभूताभिरित्यर्थः ।  
+१२ ॥ तं प्रसिद्धतपसमृचीकमिदं वक्ष्यमाणं वचः । अब्रवीदिति शेषः । यदि विक्रीणीषे तदा कृतकृत्योऽस्मि भवेयम्, यतो यज्ञियं यज्ञे पूर्वं परिकल्पितं पशुं क्वापि न लभे ।  
+१४ ॥ इत एतेषु । सार्वविभक्तिकस्तसिः ।  
+१५ ॥ कथंचन बहुनापि मूल्येन । अनेनेतरयोरनुमतिः सूचिता । अप्रतिषिद्धमनुमतमिति न्यायात् ।  
+१७ ॥ शुनक इति कनिष्ठपुत्रनाम ।  
+१८ ॥ पितृषु पितॄणाम् । रक्षिष्यामीत्यर्थे रक्षेय इत्यार्षम् ।  
+१९ ॥ रामेति संबुद्धिः ।  
+२१ ॥ ब्रह्मवादिनो मध्यमपुत्रस्य ।  
+गृहीत्वा क्रीत्वा । यद्यप्यपत्यस्य दानक्रयौ शास्त्रनिषिद्धौ, तथाप्यनेन कुलहानौ धर्मार्थमपत्यदानमिव यज्ञायापत्यक्रयो न विगीत इति सूचितम् । पुत्रस्य चैवं पित्रधीनतोचितेति च बोधि-
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह पितेति । ज्येष्ठं सुतमविक्रेयं पिता आह कनीयसमविक्रेयं माता  
+चाह अतः मध्यममात्मानं विक्रीतमहं मन्ये । अतः हे राजपुत्र मां नयस्व
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+रामेति सम्बुद्धिः । मध्यमःमध्यमपुत्रः
+
+विक्रीतं मध्यमं पुत्रं मन्ये । अर्थादिति शेषः । यदेवमतः हे राजन् मा नयस्व । ननु ऽदानं क्रयधर्मश्च अपत्यस्य न विद्यतेऽ इति धर्मशास्त्रे स्थितं कथमृषिणा अपत्यविक्रयः ? उच्यतेयथा कुलावसादे धर्माय अपत्यदानं प्रसिद्धं, एव यज्ञाय अपत्यविक्रयो नातिविगर्हितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1161,6 +1826,18 @@ you may lead me forth. [1-61-21]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+When that one versed in the Veda had ended, that lord of men, O mighty-armed descendant of Raghu, taking possession of Śunaḥsepa, by paying koṭis of kine, and heaps of jewels, and gold and silver by hundreds and thousands, went away exceedingly delighted.
+</details>
+
+<details><summary>Griffith</summary>
+
+The king with joy his home resought,
+
+And took the prize his kine had bought.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1217,6 +1894,40 @@ went away highly gladdened to take Shunashepa with him. [1-61-22, 23]
 
 **Tilaka** identifies _brahmavādinaḥ_ in v. 22 as the middle son Śunaḥśepa (_madhyamaputrasya_), and glosses _gṛhītvā_ in v. 23 as ‘having purchased’ (_krītvā_). Reconciling the transaction with Dharmaśāstra, **Tilaka** remarks that just as giving a daughter for _dharma_ is commended despite the general ban on selling children, selling a son for a sacrifice—and a son’s total submission to his parents’ wish (_putrasya caivaṃ pitradhīnatociteti_)—is blameless here.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने एकषष्टितमः सर्गः ॥ ६१ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां एकषष्ठितमः सर्गः ॥ ६१ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गवामिति । हे रघुनन्दन परमप्रीतो नरेश्वरो ऽम्बरीषः शुनःशेफं गवां  
+शतसहस्रेण गृहीत्वा जगाम
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गवां शतसहस्रेण शुनश्शोफं नरेश्वरः ।
+
+गृहीत्वा परमप्रीतो जगाम रघुनन्दन ॥ २२ ॥
+
+अम्बरीषस्तु राजर्षी रथमारोप्य सत्वरः ।
+
+शुनश्शेफं महातेजाः जगामाशु महायशाः ॥ २३ ॥
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे एकषष्टितमः सर्गः
+
+--
+
+गिरि (२३) मानः सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1226,6 +1937,20 @@ went away highly gladdened to take Shunashepa with him. [1-61-22, 23]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+That royal saint, the exceedingly energetic and highly famous Ambarīṣa, placing Śunaḥsepa on his car, speedily set out.
+</details>
+
+<details><summary>Griffith</summary>
+
+He bade the youth his car ascend,
+
+And hastened back the rites to end. [^gr1_1_61_p8_n1]
+
+[^gr1_1_61_p8_n1]: Ambarisha is the twenty-ninth in descent from Ikshváku, and is therefore separated by an immense space of time from Tris'anku in whose story Vis'vámitra had played so important a part. Yet Richíka, who is represented as having young sons while Ambarísha was yet reigning, being himself the son of Bhrigu and to be numbered with the most ancient sages, is said to have married the younger sister of Vis'vámitra. But I need not again remark that there is a perpetual anachronism in Indian mythology.' SCHLEGEL.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1282,6 +2007,22 @@ Mounting Śunaḥśepa upon his chariot in haste (_ratham āropya satvaraḥ śu
 **61.24 (Ambarīṣa’s Swift Departure)**
 
 **Tilaka** and **Śiromaṇi** construe _śunaḥśepaṃ ratham āropya_ together: placing the boy upon his chariot in haste (_satvaraḥ_), the royal sage Ambarīṣa sped back toward his sacrificial hall (_svālayam iti śeṣaḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गमनप्रकारं वर्णयन्नाह अम्बरीष इति । राजर्षिः महातेजाः सत्वरो ऽम्बरीषः  
+शुनःशेफमाशु रथमारोप्य जगाम स्वालयमिति शेषः ।  
+परमप्रमाणभूतमुनिकर्तृकानापत्कालिकपुत्रविक्रयणेन यज्ञार्थं पुत्रविक्रयणे  
+पुण्याधिक्यं भवतीति ध्वनितम्
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ बालकाण्डे एकषष्टितमः  
+सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे एकषष्टितमः सर्गः
 </details>
 </details>
 

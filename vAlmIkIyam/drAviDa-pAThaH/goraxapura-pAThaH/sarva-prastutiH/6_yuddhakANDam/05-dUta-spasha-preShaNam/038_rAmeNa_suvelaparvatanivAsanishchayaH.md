@@ -42,6 +42,15 @@ Resolving to ascend Mount Suvela to survey Laṅkā and pass the night, Rāma ad
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'Come let us scale,' the hero cried, 
+'This hill with various metals dyed.
+
+This night upon the breezy crest 
+Sugríva, Lakshman, I, will rest,
+</details>
+
 <details><summary>मूलम्</summary>
 
 स तु कृत्वा सुवेलस्य मतिमारोहणं प्रति ।  
@@ -70,6 +79,16 @@ Resolving to ascend Mount Suvela to survey Laṅkā and pass the night, Rāma ad
 
 **2:** —and to Vibhīṣaṇa, the night-roamer who knew righteousness (_dharmajñam_), was devoted, and was conversant with counsel and sacred precept (_vidhijñam_), in a gentle and exalted voice:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विधिज्ञं कार्यविदम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ लङ्कादर्शनार्थं सुवेलारोहणमष्टत्रिंशे–स त्वित्यादिश्लोकद्वयमेकान्वयम् ॥ धर्मज्ञत्वादि सुग्रीवस्यापि विशेषणं । सुवेलो नाम लङ्कासमतुङ्गताको गिरिविशेषः । विधिज्ञं कार्यज्ञम् ॥ १–२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -79,6 +98,15 @@ Resolving to ascend Mount Suvela to survey Laṅkā and pass the night, Rāma ad
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With sage Vibhíshan, faithful friend, 
+His counsel and his lore to lend.
+
+From these tall* peaks each eager eye 
+The foeman's city shall espy,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -141,6 +169,16 @@ All of us will stay on this mountain for this night."
 
 “Let us all ascend (_adhyārohāmahe_) this noble lord of mountains Suvela, streaked with hundreds of mineral ores (_dhātuśataiś citam_), and let us pass this night here!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अध्यारोहामहे आरोक्ष्यामहे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चितं व्याप्तं । अध्यारोहामहे आरोक्ष्यामः । अयंच समुद्रतरणदिवसवृत्तान्तः पूर्वं संग्रहेणोक्तः । अद्य सविशेषमुच्यते ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -150,6 +188,12 @@ All of us will stay on this mountain for this night."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who from the wood my darling stole 
+And brought long anguish on my soul.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -171,6 +215,18 @@ All of us will stay on this mountain for this night."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And we shall gaze upon Laṅkā, the lair (_nilayam_) of that _rākṣasa_—by which wicked-souled wretch my wife was carried off to his own fatal doom (_maraṇāntāya_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मरणान्ताय मरणपर्यन्तदुःखमनुभवितुम् ।
+
+राक्षस्या रक्षःसंबन्धिन्या । नीचया क्रूरया । तत्सीताहरणरूपम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लङ्कामित्यादिश्लोकद्वयमेकान्वयम् ॥ लङ्कालोकने निमित्तमाह – निलयमिति । मे भार्येति । संबन्धः । मरणान्ताय मरणरूपफलाय । तत् प्रसिद्धं । वृत्तं धर्मशास्त्रविहितस्वकुलाचारः । कुलं स्वकुलातिशयः । एतत्सर्वं भार्यापहरणनिवृत्तिहेतुः तन्नासीदित्यर्थः । तर्हि केन हेतुना कृतमित्यत्राह – राक्षस्येति । तत् भार्यापहरणम् ॥ ४ – ५ ॥
 </details>
 </details>
 
@@ -223,6 +279,11 @@ mind."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —by whom neither righteousness (_dharmaḥ_), nor noble conduct (_vṛttam_), nor high lineage (_kulam_) was heeded, and by whom, through his base _rākṣasa_ mentality, that reprehensible deed was committed!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एतादृशस्य निलयदर्शने किं फलं तत्राह – तस्मिन्निति ॥ वर्तते उत्पद्यते । तर्हि तन्मात्रवधे यत्नः क्रियतामित्यत्राह—यस्येति ॥ ६ ॥
 </details>
 </details>
 
@@ -337,6 +398,11 @@ committed by him the vilest, his lineage is destroyed."
 
 For one man alone, fallen under the sway of Time&#x27;s noose (_kālapāśavaśaṃ gataḥ_), commits a sin; yet through that base wretch&#x27;s personal transgression (_ātmāpacāreṇa_), his entire race perishes!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्यस्य दोषेणान्यवधः किमर्थक्रियत इत्यत्राह – एक इति ॥ एकः पापं कुरुते नीचेन तेन कर्त्रा आत्मापचारेण तद्दोषेण कारणेन कुलं तत्संबन्धिनः सर्वे विनश्यन्ति ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -389,6 +455,16 @@ with its conspicuous summits.
 
 While conversing (_sammantrayan_) thus, filled with wrath toward Rāvaṇa, Rāma ascended the variegated plateau (_citrasānum_) of Suvela to pass the night (_vāsāya_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संमन्वयन्संचिन्तयन् । चित्रसानुं सुवेलमित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संमन्त्रयन् वदन् । उपारुहत् उपारुक्षत् ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -398,6 +474,21 @@ While conversing (_sammantrayan_) thus, filled with wrath toward Rāvaṇa, Rām
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus spake the lord of men, and bent 
+His footsteps to the steep ascent,
+
+And Lakshman, true in weal and woe, 
+Next followed with his shafts and bow.
+
+Vibhíshan followed, next in place, 
+The sovereign of the Vánar race,
+
+And hundreds of the forest kind 
+Thronged with impetuous feet, behind.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -445,6 +536,11 @@ the mountain, by following him.
 
 Behind him followed Lakṣmaṇa, vigilant (_samāhitaḥ_), holding aloft his bow fitted with arrows and delighting in supreme valor.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पृष्ठत इत्यादि सार्धश्लोकः ॥ समाहितः सावधानः ॥ ९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -468,6 +564,12 @@ Scaling Mount Suvela by the hundreds with the speed of the wind, Jāmbavān, Su�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The chiefs in woods and mountains bred 
+Fast followed to Suvela's head,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -549,6 +651,16 @@ Rama ascended.
 
 **13:** These and many other swift-going _vānaras_, roamers of the mountains (_giricāriṇaḥ_), endowed with the speed of the wind (_vāyuvegapravaṇāḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वायुवेगप्रवणा वायुवेगगतयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सामात्य इत्युक्तं विवृणोति – हनुमानित्यादिचतुःश्लोकी ॥ हनुमानिति पृथगुक्त्या रामलक्ष्मणौ पद्भ्यामेवारूढाविति गम्यते । ते प्रसिद्धाः । एते चान्ये च । वायुवेगप्रवणाः वायुवेगेन गच्छन्तः । प्रुङ् गतौ इति धातोर्बहुलग्रहणात्कर्तरि युट् । अतएव शीघ्रगामिनः सन्तः अध्यारोहन्त ॥ १०-१५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -601,6 +713,11 @@ the city of Lanka which appeared as though it was hanging in the sky.
 
 —ascended Suvela by the hundreds where Rāghava stood; and having scaled the mountain in no long time (_adīrgheṇa kālena_), they on every side—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्र राघवः । येन राघव आरूढ इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -611,6 +728,18 @@ the city of Lanka which appeared as though it was hanging in the sky.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And gazed on Lanká bright and fair 
+As some gay city in the air.
+
+On glittering gates, on ramparts raised 
+By giant hands, the chieftains gazed.
+
+They saw the mighty hosts that, skilled 
+In arts of war, the city filled,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -655,6 +784,16 @@ gates, enriched with exquisitc ramparts and pervaded all over with demons.
 
 —beheld upon its peak [of Trikūṭa] that fair city [Laṅkā], appearing as though suspended in the sky (_viṣaktām iva khe_), endowed with noble gates and resplendent with superb ramparts (_prākāravaraśobhitām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शिखरे तस्येति । स्थित्वेति शेषः । खे आकाशे विषक्तां रचितामिव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ते रामादयः । तस्य प्रसिद्धस्य त्रिकूटस्य । खे विषक्तां आकाशे लम्बमानामिव स्थितां । पुरीं लङ्कां । सर्वतो ददृशुः ॥ १६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -672,6 +811,18 @@ Beholding the dark rākṣasas massed like a second wall along Laṅkā's rampar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And ramparts with new ramparts lined, 
+The swarthy hosts that stood behind.
+
+With spirits burning for the fight 
+They saw the giants from the height,
+
+And from a hundred throats rang out 
+Defiance and the battle shout.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -734,6 +885,11 @@ while Rama was witnessing the scene.
 
 **17:** Beholding the _rākṣasas_, all those _vānaras_, eager for battle (_yuddhakāṅkṣiṇaḥ_), sent forth manifold war-cries as Rāma looked on (_rāmasya paśyataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रक्षार्थं प्राकारवरसंस्थैर्निशाचरैरपरं प्राकारं कृतमिव ददृशुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -743,6 +899,15 @@ while Rama was witnessing the scene.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then sank the sun with dying flame, 
+And soft the shades of twilight came,
+
+And the full moon's delicious light 
+Was shed upon the tranquil night.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -846,6 +1011,11 @@ happily on the mountain resort of Suvela.
 
 Then that Rāma, the lord of the _vānara_ host, felicitated and honored by Vibhīṣaṇa, passed the night comfortably (_nyavasad yathāsukham_) on the ridge of Suvela together with Lakṣmaṇa and surrounded by troops of troop-leaders.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतिरञ्जितः प्रतिप्रापितरागः । पूर्णचन्द्रप्रदीप्ता क्षपेत्यनेन पौषशुक्लचतुर्दश्यां पूर्णिमायां वा सुवेलारोहणमिति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -885,6 +1055,14 @@ Then that Rāma, the lord of the _vānara_ host, felicitated and honored by Vibh
 <details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
 
 श्रीवाल्मीकि विरचित आर्षरामायण आदिकाव्यद युद्धकाण्डदल्लि मूवत्तॆण्टनॆय सर्ग पूर्णवायितु.॥38॥
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आत्मना पञ्चमः । मन्त्रिचतुष्टयसहितो विभीषण इत्यर्थः ।  
+३५ ॥ रक्षसामपि संस्थानं मनुष्यवदेवेतीत एव ज्ञायते । कतककृत्तु—रक्षोरूपाणामपि तेषां मानुषत्वेन प्रच्छादनं स्वार्थानुरोधेन परेषामपरिज्ञानार्थं च । तदेवाह—कृत्यसिद्ध्यर्थं विभीषणमेवमुक्तेवेति । मानुषरूपेण स्वसमीपे स्थित्वा योद्धव्यमित्युक्त्वेत्यर्थ इत्याह । स वेलारोहणे बुद्धिं चकार । तस्य दुर्गत्वाद्रात्रौ तत्रावस्थानस्य सुखत्वाच्च । ऽमतिमान्मतिम्ऽ इति पाठे मतिमर्थनिर्धारणात्मिकां बुद्धिमित्यर्थः । अर्थनिर्धारणं मतिरिरिति तीर्थः ।  
+३७ ॥ एतदग्रे ऽततस्तु रामःऽ इति पद्यं पठन्ति तन्न । वक्ष्यमाणसंग्रहो नाप्युक्तानुवादो नाप्यत्र प्रकरणविच्छेद इतीमं श्लोकं वृथा प्रक्षिप्यात्र सर्गच्छेदं कुर्वन्ति भ्रान्ता इति कतककृत् ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे सप्तत्रिंशः सर्गः ।  
+३७ ॥ स त्विति ।
 </details>
 </details>
 

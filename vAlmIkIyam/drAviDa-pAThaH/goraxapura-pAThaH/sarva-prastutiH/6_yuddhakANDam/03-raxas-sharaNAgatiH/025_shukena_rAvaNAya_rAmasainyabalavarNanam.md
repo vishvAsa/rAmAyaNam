@@ -42,6 +42,20 @@ Incredulous that Rāma has bridged the impassable ocean and crossed with his ent
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+When Ráma and the host he led 
+Across the sea had safely sped.
+
+Thus Rávan, moved by wrath and pride. To S'uka and to Sáran cried:
+
+'O counsellors, the Vánar host 
+Has passed the sea from coast to coast,
+
+And Das'aratha's son has wrought 
+A wondrous deed surpassing thought.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सबले सागरं तीर्णे रामे दशरथात्मजे ।  
@@ -85,6 +99,11 @@ illustrious Ravana spoke to Shuka and Sarana, his ministers as follows:
 
 When Rāma, the son of Daśaratha, had crossed the ocean with his army (_sabale sāgaraṃ tīrṇe_), the glorious Rāvaṇa spoke to his two ministers (_amātyau_), Śuka and Sāraṇa:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ शुकसारणप्रेषणं पञ्चविंशे – सबल इत्यादि ॥ दशरथात्मजइति मनुष्यत्वोक्तिः । श्रीमानिति मदातिशयोक्तिः । शुकः पूर्वस्मादन्यः । सारणसाहित्यात् ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -94,6 +113,12 @@ When Rāma, the son of Daśaratha, had crossed the ocean with his army (_sabale 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And now in truth I needs must know 
+The strength and number of the foe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -131,6 +156,16 @@ bridge, unprecedented, across the ocean was executed by Rama."
 
 “The entire monkey army (_samagraṃ vānaraṃ balam_) has crossed the impassable ocean (_dustaraṃ sāgaram_), and the building of a causeway (_setubandhanam_) across the sea by Rāma is altogether unprecedented (_abhūtapūrvam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वे वानरबलं तीर्णे सागरे सेतुबन्धनं च कृतमेतदुभयमप्यभूतपूर्वम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समग्र विशालं । दुस्तरं तरितुमशक्यं । सागरं कर्म । वानरं वानरसंबन्धि बलं कर्तृ । तीर्णं अतरत् । कर्तरि क्तः । सेतुबन्धनं रामेण कृतमिति शेषः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -140,6 +175,15 @@ bridge, unprecedented, across the ocean was executed by Rama."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Go ye, to Ráma's host repair 
+And count me all the legions there.
+
+Learn well what power each captain leads 
+His name and fame for warlike deeds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -188,6 +232,16 @@ weight) by me."
 
 I could never by any means have believed (_na śraddadhyāṃ kathaṃcana_) that bridging of the ocean; yet even so, that monkey army must certainly be numbered (_avaśyaṃ saṃkhyeyam_) by me.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सागरे सेतुबन्धनं न श्रद्दध्याम्, समुद्रस्य विराडुदरत्वेन जीवव्रातैरशक्यबन्धनत्वाज्जीवविशेषत्वाच्च रामस्येत्याशयः । रामोऽपि विराडेव नान्य इति बुद्धिरस्तु रजस्तमःप्रधानत्वान्न तस्येति दिक् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सेतुबन्धनं रामेण कृतं । कथंचन आप्तपुरुषोदितत्वेपि । अपिच तथापि । संख्येयं ज्ञातव्यम् ॥ ३ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -213,6 +267,24 @@ Ordered to ascertain Rāma's resolve, weapons, and commander, Śuka and Sāraṇ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Learn by what artist's wondrous aid 
+That bridge athwart the sea was made;
+
+Learn how the Vánar hoat came o'er 
+And halted on the island shore.
+
+Mark Ráma son of Raghu well; 
+His valour, strength, and weapons tell.
+
+Watch his advisers one by one, 
+And Lakshman, Raghu's younger son.
+
+Learn with observant eyes, and bring 
+Unerring tidings to your king.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -321,6 +393,22 @@ have to come back quickly."
 
 **8:** and who is the commander-in-chief (_senāpatiḥ_) of those great-souled monkeys; having learned that according to the truth (_yathātattvam_), you ought to return swiftly.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिमाणं चेत्यादीनां ऽतत्त्वतो ज्ञातुमर्हथःऽ इत्यनेन संबन्धः । ये च मुख्यास्तानिति शेषः ।
+
+ये पूर्वमभिवर्तन्ते । अग्रेसरा इत्यर्थः ।
+
+सागरे संबद्धे सलिलार्णवे लवणजले समुद्रे । निवेशं सेनानिवेशम् ।
+
+प्रहरणान्यायुधानि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भवन्तावित्यादि चतुःश्लोक्येकान्वया ॥ तस्माद्भवन्तौ अनुपलक्षितौ परैरविज्ञातौ सन्तौ । वानरं सैन्यं प्रविश्य । परिमाणं वानराणामियत्तां । तेषां वीर्य बलपरिच्छेदं । ये प्लवङ्गमाःमुख्याः प्रधानभूताः तान् । ये रामस्य सुग्रीवस्य च संमता मन्त्रिणः । ये नासीरभटाः पूर्वमभिवर्तन्ते । ये च प्लवङ्गमाः वस्तुतः शूराः तान्सर्वान् । सागरे सगरखानिते । सलिलार्णवे लवणजलसमुद्रे । स सेतुः वानरतरणार्थसेतुश्च । यथा येन प्रकारेण बद्धः तं प्रकारं । तेषां निवेशं निवासं । उत्पत्तिस्थानं वा । क्लीबत्वमार्षं । यद्यथा यादृशप्रकारः । रामस्य व्यवसायं कर्तव्यविषयनिश्चयं । वीर्यं बलं । प्रहरणानि आयुधानि । लक्ष्मणस्य व्यवसायं बलं च । तत्त्वतः पारमार्थेन । ज्ञातुमर्थ्ये इत्यन्वयः ॥ ४–९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -330,6 +418,12 @@ have to come back quickly."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He ceased: then swift in Vánar guise 
+Forth on their errand sped the spies.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -377,6 +471,18 @@ Thus commanded in detail (_pratisamādiṣṭau_), the two heroic rākṣasas Ś
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+They reached the Vánars, and, dismayed, 
+Their never-ending lines surveyd:
+
+Nor would they try, in mere despair, 
+To count the countless legions there,
+
+That crowded valley, plain and hill, 
+That pressed about each cave and rill.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततस्तद् वानरं सैन्यमचिन्त्यं लोमहर्षणम् ।  
@@ -423,6 +529,16 @@ causing their hair to stand on end.
 
 Then those two, Śuka and Sāraṇa, were unable to reckon (_saṃkhyātuṃ nādhyagacchetām_) that inconceivable (_acintyam_), hair-raising monkey army.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नाध्यगच्छेतां नाशक्नुवताम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नाध्यगच्छेतां नाज्ञासिष्टाम् ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -433,6 +549,15 @@ Then those two, Śuka and Sāraṇa, were unable to reckon (_saṃkhyātuṃ nā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Though sea-like o'er the land were spread 
+The endless hosts which Ráma led,
+
+The bridge by thousands yet was lined, 
+And eager myriads pressed behind.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -455,6 +580,16 @@ Then those two, Śuka and Sāraṇa, were unable to reckon (_saṃkhyātuṃ nā
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Stationed on mountain peaks, by cascades and in caverns (_nirjhareṣu guhāsu ca_), along the shores of the sea, and in forests and pleasure-groves (_vaneṣūpavaneṣu ca_)—some in the act of crossing (_taramāṇam_), some already crossed (_tīrṇam_), and some eager to cross on every side (_tartukāmaṃ ca sarvaśaḥ_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्र हेतुमाहतत्स्थितमित्यादिना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अज्ञानहेतुमाह सार्धश्लोकद्वयेन — संस्थितमिति । निर्दरेषु दलितपर्वतप्रदेशेषु । उपवनेषु आरामेषु । आरामः स्यादुपवनं इत्यमरः ॥ ११ – १२ ॥
 </details>
 </details>
 
@@ -514,6 +649,11 @@ of army.
 
 some already encamped and some still encamping (_niviṣṭaṃ niviśac caiva_), roaring dreadfully and of mighty strength: the two night-roamers beheld that imperturbable ocean of forces (_tad balārṇavam akṣobhyam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ददृशाते ददृशतुः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -531,6 +671,15 @@ Seized by Vibhīṣaṇa despite their disguise and brought trembling before Rā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But sage Vibhíshan's watchful eyes 
+Had marked the giants in disguise.
+
+He gave command the pair to seize, 
+And told the tale in words like these:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -574,6 +723,16 @@ Shuka and Sarana and told Rama as follows:
 
 Vibhīṣaṇa of great splendor spotted those two disguised spies (_praticchannau_); seizing Śuka and Sāraṇa, he reported them to Rāma:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतिच्छन्नौ हरिरूपेण गृहीत्वाचचक्षे गृहीत्वोपनीयाचचक्षे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ विभीषणः ददर्श आचचक्षे चेत्यन्वयः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -583,6 +742,12 @@ Vibhīṣaṇa of great splendor spotted those two disguised spies (_praticchann
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'O Ráma these, well known erewhile, 
+Are giant sons of Lanká's isle.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -625,6 +790,11 @@ the ministers of Ravana and they came here as spies from Lanka."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “These two, Śuka and Sāraṇa, are ministers (_mantriṇau_) of that lord of rākṣasas, arrived from Laṅkā as spies (_cārau_), O conqueror of enemy citadels (_parapuraṃjaya_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लङ्काया इति पञ्चमी । परपुरं जयतीति परपुरंजयः । संज्ञायां भृतृवृजिधारिसहितपिदमः इति खच् ॥ १४ – १६ ॥
 </details>
 </details>
 
@@ -679,6 +849,11 @@ lives and having joined their palms, spoke the following words:
 
 Beholding Rāma, those two trembled (_vyathitau_) and despaired of their lives (_nirāśau jīvite_); terrified and folding their hands in supplication (_kṛtāñjalipuṭau_), they spoke these words:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तौ रामं दृष्ट्वा व्यथितौ जीविते निराशौ चाभूताम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -688,6 +863,15 @@ Beholding Rāma, those two trembled (_vyathitau_) and despaired of their lives (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Two counsellors of Rávan sent 
+To watch the invading armament.'
+
+Vibhíshan ceased: at Ráma's look 
+The Rákshas envoys quailed and shook;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -731,6 +915,11 @@ know everything about your entire army."
 
 “Both of us, O gracious one (_saumya_), have come here dispatched by Rāvaṇa (_rāvaṇaprahitāv ubhau_) to reconnoiter this entire army (_parijñātuṃ balaṃ sarvam_), O delight of the Raghus.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रावणप्रहितौ तत्प्रेषितौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -740,6 +929,21 @@ know everything about your entire army."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then suppliant hand to hand they pressed 
+And thus Ikshváku's son addressed:
+
+'O Ráma, bear the truth we speak: 
+Our monarch Rávan bade us seek
+
+The Vánar legions and survey 
+Their numbers, strength, and vast array'.
+
+Then Ráma, friend and hope and guide 
+Of suffering creatures, thus replied:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -784,6 +988,16 @@ welfare of all beings, smilingly spoke the following words:
 
 Hearing those words of theirs, Rāma, the son of Daśaratha, who delighted in the welfare of all beings (_sarvabhūtahite rataḥ_), smiled (_prahasan_) and spoke this speech:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रहसन्सेतुबन्धनेन जनस्थाने निरपेक्षं खरादिवधेन च न मद्बलज्ञानं वृत्तमिति
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दशरथात्मजः महापुरुषप्रसूतत्वेन सहजकारुण्य ः प्रहसन् रावणबुद्धिमान्द्यस्मरणात् प्रहासः । सर्वभूतहिते रतः रिपूणामपि वत्सलः ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -793,6 +1007,18 @@ Hearing those words of theirs, Rāma, the son of Daśaratha, who delighted in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Now giants, if your eyes have scanned 
+Our armies, numbering every band,
+
+Marked lord and chief, and gazed their fill, 
+Return to Rávan when ye will.
+
+It aught remain, if aught anew 
+Ye fain would scan with closer view,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -837,6 +1063,11 @@ will."
 
 “If the entire army has been inspected (_dṛṣṭaṃ balaṃ sarvam_), or if we ourselves have been well observed (_vayaṃ vā susamāhitāḥ_), and if your assigned task has been accomplished, you may depart at your pleasure (_chandataḥ pratigamyatām_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथोक्तं रावणेन यथोक्तं । छन्दतः यथेच्छातः ॥ १८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -854,6 +1085,12 @@ Offering Vibhīṣaṇa as a guide to show anything they missed, Rāma spares th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Vibhíshan, ready at your call, 
+Will lead you forth and show you all.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -901,6 +1138,11 @@ will show it to you again entirely."
 
 “Or if anything remains unseen (_kiṃcid adṛṣṭaṃ vā_), you two may inspect it further (_bhūyas tad draṣṭum arhathaḥ_); or else Vibhīṣaṇa himself will show it to you again in its entirety (_kārtsnyena punaḥ saṃdarśayiṣyati_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेति पक्षान्तरे । भूयः अतिशयेन ॥ १९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -910,6 +1152,12 @@ will show it to you again entirely."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Think not of bonds and capture; fear 
+No loss of life, no peril here:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -954,6 +1202,11 @@ holding no weapons indeed deserve no killing."
 
 Nor should you fear for your lives (_na bhetavyaṃ jīvitaṃ prati_) upon having been captured thus; being unarmed (_nyastaśastrau_) and seized, you two envoys do not deserve death (_na dūtau vadham arhathaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दूतौ युवामितिशेषः ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -963,6 +1216,12 @@ Nor should you fear for your lives (_na bhetavyaṃ jīvitaṃ prati_) upon havi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For, captive, helpless and unarmed, 
+An envoy never should be harmed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1006,6 +1265,11 @@ two demons. Set them both, who are spies in disguise, free."
 
 Release these two disguised night-roaming spies (_pracchannau cārau rātriṃcarāv ubhau_), O Vibhīṣaṇa, even though they constantly seek to injure (_satataṃ vikarṣiṇau_) their adversary&#x27;s side.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विभीषणं प्रत्याह- पृच्छमानाविति ॥ सततं पृच्छमानत्वदशायामपि शत्रुपक्षस्य विकर्षणौ बाधकाविति यावत् ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1015,6 +1279,21 @@ Release these two disguised night-roaming spies (_pracchannau cārau rātriṃca
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Again to Lanká's town repair, 
+Speed to the giant monarch there,
+
+And be these words to Rávan told, 
+Fierce brother of the Lord of Gold:
+
+'Now, tyrant, tremble for thy sin: 
+Call up thy friends, thy kith and kin,
+
+And let the power and might be seen 
+Which made thee bold to steal my queen.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1062,6 +1341,11 @@ younger half-brother of Kubera and the king of demons."
 
 Once you two have entered great Laṅkā (_praviśya mahatīṃ laṅkām_), the king of rākṣasas, younger brother of Kubera (_dhanadānujaḥ_), must be told my words exactly as spoken (_yathoktaṃ vacanaṃ mama_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुनर्दूतौ प्रत्याह- प्रविश्येति ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1071,6 +1355,12 @@ Once you two have entered great Laṅkā (_praviśya mahatīṃ laṅkām_), the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To-morrow shall thy mournful eye 
+Behold thy bravest warriors die,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1114,6 +1404,11 @@ that force at your will along with your troops and allies."
 
 ‘Whatever strength you relied upon (_yad balaṃ tvaṃ samāśritya_) when you abducted my Sītā (_sītāṃ me hṛtavān asi_), display that now at your pleasure (_tad darśaya yathākāmam_), along with your army and your kinsmen!’”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथाकामं यथेच्छं । शरणं वाऽऽगच्छेति भावः ॥ २३ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1131,6 +1426,15 @@ Warning that at dawn he will shatter Laṅkā and loose his wrath like Indra's t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Lanká's city, tower and wall, 
+Struck by my fiery shafts, will fall.
+
+Then shall my vengeful blow descend 
+Its rage on thee and thine to spend,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1175,6 +1479,11 @@ its ramparts and arches as well as the army of demons."
 
 ‘Tomorrow at daybreak (_śvaḥ kālye_), behold the city of Laṅkā with its ramparts and arched gateways (_saprākārāṃ satoraṇām_), along with the host of rākṣasas, shattered by my arrows (_śarair vidhvaṃsitaṃ mayā_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+श्वः काल्ये परेद्युः प्रातःकाले ॥ २४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1184,6 +1493,12 @@ its ramparts and arches as well as the army of demons."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Fierce as the fiery bolt that flew 
+From heaven against the Dánav crew,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1228,6 +1543,11 @@ army as Indra the Lord of celestials wielding a thunderbolt casts the thunderbol
 
 Tomorrow at daybreak (_śvaḥ kālye_), O Rāvaṇa, I shall unleash my dreadful wrath (_krodhaṃ bhīmam ahaṃ mokṣye_) upon you and your army, just as thunderbolt-wielding Vāsava [Indra] hurls his thunderbolt upon the Dānavas!’”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्रोधं मोक्ष्ये क्रोधकार्यं करिष्य इत्यर्थः । वज्रवान् अभ्यस्तवत्र इत्यर्थः ॥ २५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1261,6 +1581,11 @@ Tomorrow at daybreak (_śvaḥ kālye_), O Rāvaṇa, I shall unleash my dreadfu
 
 Thus commanded in reply, the two rākṣasas Śuka and Sāraṇa hailed (_pratinandya_) that Rāghava, who was devoted to righteousness (_dharmavatsalam_), with the cry, “Be victorious (_jayeti_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इतीत्यादि सार्घश्लोक एकान्वयः ॥ प्रतिनन्द्य अभिष्टुत्य ॥ २६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1270,6 +1595,12 @@ Thus commanded in reply, the two rākṣasas Śuka and Sāraṇa hailed (_pratin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Mid these rebellious demons sent 
+By him who rules the firmament.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1309,6 +1640,11 @@ cried out: "May you be victorious!", reached the city of Lanka and spoke to Rava
 
 Returning to the city of Laṅkā, they addressed the lord of rākṣasas: “Though seized by Vibhīṣaṇa to be slain (_vibhīṣaṇagṛhītau tu vadhārtham_), O lord of rākṣasas,
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मुक्तौ आवामिति शेषः । धर्मात्मना दूतवधमनिच्छतेत्यर्थः । अमिततेजसेत्यनेन अस्मत्यागे भीतिहेतुता न शंक्त्यर्थः ॥ २७ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1330,6 +1666,24 @@ Declaring that Rāma, Lakṣmaṇa, Vibhīṣaṇa, and Sugrīva alone could upr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus spake Ikshváku's son, and ceased: 
+The giants from their bonds released
+
+Lauded the King with glad accord, 
+And hasted homeward to their lord.
+
+Before the tyrant side by side 
+S'uka and Sáran stood and cried:
+
+'Vibhíshan seized us, King, and fain 
+His helpless captives would have slain.
+
+But glorious Ráma saw us; he, 
+Great-hearted hero, made us free.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1383,6 +1737,11 @@ But, Rama, the pious minded wose valour is immeasurable, seeing us, set us free.
 
 **30:** and Sugrīva of great splendor, equal in prowess to Mahendra—these four alone are capable (_ete śaktāḥ_) of taking the city of Laṅkā with its ramparts and arched gateways,
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एकस्थानेत्यादि लोकत्रयमेकान्वयम् ॥ यत्र एकस्थानं ऐकमत्यं । एकप्रदेशं वा गताः एते शक्ताः । पुरीं लङ्कामित्याद्यन्वयः । कृतास्त्राः शिक्षितास्त्राः । छत्रिणो गच्छन्तीतिवदयं निर्देशः । सुग्रीवस्याकृतास्त्रत्वात् । उत्पाट्य उद्धृत्य । संक्रामयितुं अन्यत्र क्षेतुं । सर्वे एतच्चतुष्टयभिन्नाः ॥ २८ – ३० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1392,6 +1751,15 @@ But, Rama, the pious minded wose valour is immeasurable, seeing us, set us free.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There in one spot our eyes beheld 
+Four chiefs on earth unparalleled,
+
+Who with the guardian Gods may vie 
+Who rule the regions of the sky.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1440,6 +1808,19 @@ with its ramparts and arches and transplant it elswhere, even if all the monkeys
 
 uprooting it, and transporting it elsewhere (_utpāṭya saṃkrāmayitum_); let all the other monkeys stand aside (_sarve tiṣṭhantu vānarāḥ_)! Indeed, such are Rāma&#x27;s form and weapons (_rūpaṃ praharaṇāni ca_)
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हितवाहिनी सेना तद्रूपं महारङ्गमवगाह्य रणे वादयिष्यामि ।  
+४३ ॥ न शक्यः । जेतुमिति शेषः ।  
+४४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे चतुर्विंशः सर्गः ।  
+रावणः शुकसारणाख्यावमात्यावब्रवीत् । अमात्यत्वेन विशेषणादयं शुकोऽन्यः, पूर्वप्रेषितशुकोक्तवृत्तान्तज्ञानपूर्वकं प्रेषणाच्चेति कतकादयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यादृशमिति । प्रहरणादिकं यादृशं तदवलोकने राम एको वधिष्यतीति मन्यावहे इत्यर्थः ॥ ३१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1449,6 +1830,27 @@ uprooting it, and transporting it elsewhere (_utpāṭya saṃkrāmayitum_); let
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There Ráma stood, the boast and pride 
+Of Raghu's race, by Lakshman's side.
+
+There stood the sage Vibhíshan, there 
+Sugríva strong beyond compare.
+
+These four alone can batter down 
+Gate, rampart, wall, and Lanka's town.
+
+Nay, Ráma matchless in his form, 
+A single foe, thy town would storm:
+
+So wondrous are his weapons, he 
+Needs not the succour of the three.
+
+Why speak we of the countless train 
+That fills the valley, hill and plain,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1492,6 +1894,11 @@ of Lanka, his three other companious standing by."
 
 that he alone will destroy (_vadhiṣyati ekaḥ_) the city of Laṅkā—let even those other three stand aside (_tiṣṭhantu te trayaḥ_)! Guarded by Rāma and Lakṣmaṇa and by Sugrīva, that army has become utterly unassailable (_durdharṣatarā_) even by all the gods and asuras.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नन्वसहायशूरोपि रामः सेनाहननादनुत्साहः स्यात् तत्क्रियतामित्यत्राह — रामलक्ष्मणेति ॥ सुग्रीवेण च अङ्गदादिना च सहिता सा अपरिच्छिन्ना । हरिवाहिनी चपलकपिसेना । रामलक्ष्मणगुप्ता रामेण रामस्य दक्षिणो बाहुरिति रामदक्षिणबाहुभूतेन लक्ष्मणेन च गुप्ता सती । सुग्रीवस्य रक्ष्यकोटावेवान्वयः न तु रक्षककोटौ । तन्मन्त्रिणा हनुमतैव — जयत्यतिबलो रामो लक्ष्मणश्च महाबलः । राजा जयति सुग्रीवो राघवेणाभिपालितः इत्युक्तेः । दुर्धर्षतरा बभूव । तरसा मनसापि धर्षयितुमशक्येत्यवगम्यते । न केवलं मनुष्यादिभिः किन्तु सुरैरपि । न केवलं सुरैरेव किन्तु सुरासुरैः विरोधं विहाय कृतसौहार्दैरपि । न केवलमनायकैस्तैः किन्तु सेन्द्रैरपि । स्वस्वातन्त्र्यं विहाय नायकाज्ञानुवर्तिभिरित्यर्थः ॥ ३२–३४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1510,6 +1917,15 @@ that he alone will destroy (_vadhiṣyati ekaḥ_) the city of Laṅkā—let ev
 तेन रामस्याप्राकृतत्वं विभिषणेन ज्ञातम् इत्य् ऊह्यम्।  
 
 इति केचित्।  
+</details>
+
+<details><summary>Griffith</summary>
+
+The millions of the Vánar breed 
+Whom Ráma and Sugríva lead?
+
+O King, be wise, contend no more, 
+And Sitá to her lord restore.'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1566,6 +1982,11 @@ unconquerable even by all the gods and demons."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The bannered host (_dhvajinī_) of the great-souled forest-dwellers has its warriors thrilled with joy (_prahṛṣṭayodhā_) and eager to fight at once; enough of hostility (_alaṃ virodhena_)—let peace be made (_śamo vidhīyatām_), and let Maithilī be restored to the son of Daśaratha!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महात्मनां दृढमनस्कानां । संप्रति सद्य एव । योद्धुमिच्छतां । प्रहृष्टरूपा हर्षद्योतकाकारयुक्ता । भवतीति शेषः । अतस्तद्विरोधेनालं । शमः क्रोधनिवृत्तिः । विधीयतां क्रियतां । मैथिली प्रदीयतां च ॥ ३५ ॥
 </details>
 </details>
 

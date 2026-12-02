@@ -46,6 +46,35 @@ Beginning the great narrative from Prajāpati Manu and Emperor Sagara of the Ik�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+This great story of Rāmāyaṇa treats of those victorious kings commencing with Prajāpati, and having Ikṣvāku for their founder, who ruled the entire earth as no other kings had done so before them, and in whose line Sagara was born—Sagara who dug the ocean, and whom, while out in progress, his sixty-thousand sons followed.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Ikshváku's sons from days of old 
+Were ever brave and mighty-souled.
+
+The land their arms had made their own 
+Was bounded by the sea alone.
+
+Their holy works have won them praise, 
+Through countless years, from Manu's days.
+
+Their ancient sire was Sagar, he 
+Whose high command dug out the sea:
+
+With sixty thousand sons to throng 
+Around him as he marched along.
+
+From them this glorious tale proceeds; 
+The great Rámáyan tells their deeds.
+
+This noble song whose lines contain, 
+Lessons of duty, love, and gain,
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वा पूर्वमियं येषामासीत् कृत्स्ना वसुन्धरा ।  
@@ -129,6 +158,89 @@ _____________
 
 On v. 2, **Tilaka** and **Govindarāja** note that among all the kings from Manu onwards, Sagara is singled out because the ocean itself bears his name (_sāgaraḥ_) and because it was to liberate his 60,000 sons that his descendant Bhagīratha brought down the sacred Gaṅgā. On v. 4, the Southern Recension reads the first-person dual _vartayiṣyāvaḥ_ (“we two—Kuśa and Lava—shall recite”) and the instrumental _anasūyatā_ (“by a listener free of envy”), while the Northern/Baroda text and Govindarāja read the singular _vartayiṣyāmi_ (in Vālmīki’s own voice) and _anasūyayā_.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं च येषां वंशे स सगरो नामाभूत् । सागर इत्यादिना समुद्रे सागरशब्दप्रवृत्तिस्तदधीनेति सूचितम् । षष्टिगुणितानि पुत्रसहस्राणि षष्टिपुत्रसहस्राणि । क्वचित्तु ऽषष्टिःऽ इति पृथक्पदपाठः । अनेन तदुद्धारार्थं तद्वंश्येन जगत्पवित्रीकरणसमर्था गङ्गा यद्वंशेऽवतारितेति व्यज्यते । तेन चातिशयितं तद्वंशमाहात्म्यं सूचितम् । तद्वंशस्य गङ्गापरनामकभगवदवतारयोग्यता च तेन सूचिता ।
+
+तेषामिक्ष्वाकूणां वंशे वंशविषये रामायणमिति नाम्ना प्रसिद्धं महदाख्यानमुत्पन्नमिति योजना । इक्ष्वाकपत्येष्विक्ष्वाकुत्वारोपादिक्ष्वाकूणामित्युक्तिः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ परमकारुणिको भगवान् वाल्मीकिः रामायणाख्यं काव्यमारभमाणः  
+प्रारिप्सितप्रबन्धस्य निर्विघ्नपरिसमाप्त्यर्थं प्रचयगमनार्थं च  
+"आशीर्नमस्क्रिया वस्तुनिर्देशो वापि तन्मुखम्" इत्युक्तरीत्या  
+काव्यमुखत्वेनादौ कर्तव्यं वस्तुनिर्देशं कुर्वन् अर्थाद्विषयप्रयोजने च  
+दर्शयन् कर्तव्यं प्रतिजानानः सत्परिग्रहमर्थयते  
+सर्वापूर्वमित्यादिश्लोकचतुष्टयेन । सर्वेति । कृत्स्ना सप्तद्वीपात्मिका  
+इयं वसुन्धरा भूमिः । जयेन शालन्ते भासन्त इति जयशालिनः तेषाम् । येषां  
+नृपाणां प्रजापतिं मनुम् "मनुः प्रजापतिः
+
+पूर्वमिक्ष्वाकुस्तु मनोः सुतः ।" इति वक्ष्यमाणत्वात् । उपादाय आरभ्य  
+सर्वापूर्वं सर्वेषामितरेषां राज्ञामपूर्वं दुर्लभं यथा भवति तथा आसीत्  
+स्वमासीदित्यर्थः
+
+जयशालित्वं कुत्रचिदुदाहृत्य दर्शयति येषामिति । येषां नृपाणां मध्ये सः  
+प्रसिद्धः सगरः । प्रसिद्धिमेवाह सागरस्समुद्रः स्वनामाङ्कितः येन सगरेण  
+खानितः षष्ट्या पुत्रसहस्रैरवदारितः । नाम प्रसिद्धौ । किञ्च यान्तं  
+दण्डयात्रया गच्छन्तं यं षष्टिः पुत्रसहस्राणि पर्यवारयन् परितो ऽगच्छन् ।  
+इक्ष्वाकुप्रभृतिषु विद्यमानेषु सगरमात्रकीर्तनं तेनाखिलायाः भूमेः  
+पुनरुद्धृतत्वात् । षष्टिरिति पङ्क्तिसूत्रे निपातितः । अत एकवचनस्यापि  
+बहुवचनविशेषणत्वम्
+
+इक्ष्वाकूणामिति । महात्मनां महाप्रभावानाम्  
+इक्ष्वाकूणामिक्ष्वाकुवंश्यानाम् । "तद्राजस्य बहुषु तेनैवास्त्रियाम्" इति  
+तद्राजप्रत्ययस्य बह्वर्थत्वाल्लुक् । तेषां राज्ञां वंशे वंश्ये रामे  
+विषये रामायणमिति श्रुतं प्रसिद्धं महत् पूजनीयम् इदमाख्यानं कथाप्रबन्धः  
+उत्पन्नम्, ब्रह्मणः प्रसादादिति शेषः । तत्र निमित्तमात्रमहमिति  
+विनयोक्तिः । अत्र वर्णनीयस्य नायकस्य सर्वापूर्वमित्यनेन महाभाग्यत्वं नाम  
+गुण उक्तः । येषामित्यादिश्लोकद्वयेन महाकुलीनत्वम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवं सर्गचतुष्टयेन उपोद्धातमुक्त्वा "आशीर्नमस्क्रिया वस्तुनिर्देशो वापि तन्मुखम्" इत्यालङ्कारिकोक्तेः काव्यमुखे क्रियमाणं वस्तु निर्दिशति सर्वापूर्वमिति । इयं कृत्स्ना वसुन्धरा प्रजापतिं वैवस्वतमनुमुपादाय आरभ्य येषां नृपाणामधीना पूर्वमासीत्, अविद्यमानः पूर्वो यस्मादपूर्वं सर्वेषां राज्ञामपूर्वम् । प्रथममिति यावत् । क्रियाविशेषणमेतत्
+
+येषामिति । किञ्च येषां राज्ञां मध्ये सगरो नाम । जात इत्यध्याहारेण योजना । ऽसागरो येन खानितःऽ इति समुद्रस्य सागरशब्दप्रवृत्तिरपि यदधीनेति भावः । यान्तं दिग्विजयार्थं गच्छन्तं यं सगरं षष्टिः पुत्रसहस्राणि पर्यवारयन्
+
+तेषामिक्ष्वाकूणां वंशे रामायणमिति महदाख्यानमुत्पन्नमिति योजना । राममयति ज्ञापयतीति रामायणम् । ऽअय पय गतौ । सर्वे गत्यार्था ज्ञानार्थाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्गचतुष्टयेन सप्रसङ्गं सङ्क्षिप्तरामायणं वारत्रयं प्रदर्श्य  
+विस्तीर्णरामायणमुपक्रमते सर्वेत्यादिभिः । प्रजापतिं वैवस्वतमनुमुपादाय  
+आरभ्य जयशालिनां विजययुक्तानां येषां नृपाणां मियं कृत्स्ना निखिला  
+वसुन्धरा पृथ्वी सर्वापूर्वं सर्वेषां जनानामपूर्वं फलं यथा भवति तथा आसीत्  
+। किञ्च वसुन्धरा सर्वमेवापूर्वं फलं येषां राज्ञामासीत् प्रापयत् ।  
+गत्यर्थकासधातुप्रयोगः । किञ्च सर्वमपूर्वं यस्य तमिति प्रजापतिविशेषणम्
+
+येषामिति । यान्तं भोजनाद्यर्थं गच्छन्तं यं षष्टिः पुत्रसहस्राणि  
+पर्यवारयन् सहैवागच्छन् येन सागरः समुद्रजननयोग्या भूमिः खानितः  
+षष्टिसहस्रसङ्ख्याकपुत्रैरवदारितः । सः प्रसिद्धः सगरो नाम नृपो  
+येषामभवदिति शेषः । सगरो नामेत्यनेन नृपतिलाभः शब्दार्थयोस्तादात्म्यात् ।  
+किञ्च नामेति प्रसिद्धार्थकम् । क्वचित् षष्टिरिति व्यस्तः पाठ इति  
+भट्टैरुक्तं स च सूपपन्नः
+
+इक्ष्वाकूणामिति । तेषामिक्ष्वाकूणामिक्ष्वाकुवंशप्रभवाणां महात्मनां  
+राज्ञां वंशे महत्सर्वपूजनीयमिदं रामायणं रामपर्यवसानकमाख्यानमुत्पन्नं  
+प्रकटीभूतमिति श्रुतम् । नारदब्रह्मोक्त्या निश्चितम् । इक्ष्वाकूणां वंशे  
+रामायणमुत्पन्नमित्यनेन रामरामायणयोस्तादात्म्यं सूचितम् । प्रसिद्धं च  
+प्रतिपाद्यप्रतिपादकयोस्तादात्म्यम् फ़्ऽरामेति द्व्यक्षरं नामऽ इत्यादौ ।  
+श्लोकत्रयमेकान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं उपोद्धाततः प्रस्थावितकाव्यस्य प्रस्तावो वस्तुनिर्देशतः क्रियते--दशरथो नाम अयोध्याधिपतिरभूदिति । प्रसङ्गात् काव्यलक्षणं पुरवर्णनं च क्रियते--ऽसर्गबन्धो महाकाव्यमुच्यते तस्य लक्षणम् । आशीर्नमस्क्रियावस्तुनिर्देशो वापि तन्मुखम् ॥
+
+नगरार्णवशैलर्तुचन्द्रार्कोदयवर्णनैः । विप्रलम्भैर्विवाहैश्च कुमारोदयवर्णनैः । उद्यानसलिलक्रीडामधुपानरतोत्सवैः । मन्त्रद्यूतप्रयाणाजिनायकाभ्युदयैरपि ॥ अलङ्कृतमसंक्षिप्तं रसभावनिरन्तरम् । काव्यं कल्पान्तरस्थायि जायते सदलङ्कृति । ऊनमप्यत्र यैः कैश्चित् अङ्गैः काव्यं न दुष्यतिऽ इति पञ्चमेन । सर्वापूर्वमित्यादि । कृत्स्नेयं वसुन्धरा--अरिन्दमवत् ऽसंज्ञायां--ऽ इत्यादिना खच्, प्रजासर्गादिकारित्वात् प्रजापतिः वैवस्वतमनुः, तं उपादायतं उपक्रम्य सन्धायमानानाम् जयषाळिनाम्,शलाभेदष्षळयोः शलगतौ घञि शालो विशालः, तस्मान्मत्वर्थीय इनिः । जये शालीसमृद्धः जयशाली । तथाग्रे ऽपि । येषां नृपाणां सर्वा पूर्वं यथा तथा स्वमासीत् । सर्वे राजानो यस्यां विषये येषां पूर्वे प्रथमभोक्तारो यथा न सम्भवन्ति तथेत्यर्थः । भूमेः प्रथमाधिपतये इत्यर्थः । यद्वा सर्वापूर्वंऐहिकामुष्मिकसर्वापूर्वसाधनमभूत्
+
+अथ असाधारण्यप्रयोजकधर्मान्तरोपदेशः येषामित्यादि । निर्धारणे षष्ठी । सगरो नामाभूदिति शेषः । को ऽस्य विशेष इत्यतःसागर इत्यादि । षष्टिरिति तु निपातो दर्शितः । तेन पुत्रसहस्राणीति सामानाधिकरण्यम्
+
+इक्ष्वाकूणामिति । तद्राजप्रत्ययस्य बह्वर्थतो लुक् । वंश इति विषयप्तमी । महदिदमुत्पन्नमाख्यानम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -138,6 +250,17 @@ On v. 2, **Tilaka** and **Govindarāja** note that among all the kings from Manu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+We shall now chant the entire history of that dynasty from the beginning. Do you, with minds free from ill will, listen to that story conferring merit, profit and pleasure.
+</details>
+
+<details><summary>Griffith</summary>
+
+We two will now at length recite, 
+While good men listen with delight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -183,6 +306,51 @@ seeking... and this be listened without any caviling. [1-5-4]
 
 That entire narrative we two shall now recite from the very beginning in its completeness (_sarvaṃ nikhilam āditaḥ_); fraught with _dharma_, _kāma_, and _artha_ (and culminating in _mokṣa_), it should be listened to by one free from cavil and envy (_śrotavyam anasūyatā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदिति । तदिदं बुद्धिस्थम् । आदित आदिमारभ्य । निखिलमुत्तरकाण्डान्तम् । सर्वम् । सर्वशब्दोऽवयवकात्स्न्र्ये᳙ । सर्वावयवकम् । वर्णपदच्युतिरहितमिति यावत् । धर्मकामार्थाः सहिता यस्मात्तत् । सहिता इत्यत्र केनेत्याकाङ्क्षायां मोक्षेणेति गम्यते । तेन पुरुषार्थचतुष्टयसाधनमिति फलितम् । वर्तयिष्यावो गास्यावः । तदनसूयतासूयामकुर्वता श्रोतव्यम् । अनेनासूयाराहित्यमेवैतच्छ्रवणाधिकारिविशेषणमित्युक्तम् । सर्वपुरुषार्थसाधनत्वाच्च श्रवणेऽत्यादरः सूचितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ब्रह्मप्रसादादेवोत्पन्नत्वे तव किं कृत्यम् ? तत्राह तदिति । तत्  
+ब्रह्मप्रसादोत्पन्नम्, इदं रामायणं वर्तयिष्यामि प्रवर्त्तयिष्यामि ।  
+धर्मकामार्थसहितं तत्प्रतिपादकं तत्फलकं वा सर्वं रामायणम् आदितः  
+तदवतारदेशात्प्रभृति निखिलमन्यूनं यथा भवति तथा । अनसूयया असूयाभिन्नया,  
+श्रद्धयेत्यर्थः । श्रोतव्यं न तु स्वयं लिखितपाठेन निरीक्षितव्यम् ।  
+ब्रह्मण एवोत्पन्नमिदम्, मम तु तत्प्रवर्तन एवाधिकारः । अतः  
+प्रेक्षावद्भिरत्रासूया न कर्तव्या, किन्तु भक्त्येव श्रोतव्यमिति भावः ।  
+अत्र तेषां वंश इत्यनेन विषय उक्तः, धर्मकामार्थसहितमित्यनेन  
+प्रयोजनमुक्तम्, अनसूययेत्यनेन अनसूयवो ऽधिकारिणः, कार्यकारणभावः सम्बन्ध  
+इत्यादि बोध्यम् । अत्र मोक्षस्यापि प्रयोजनत्वं सिद्धम्, "सर्वपापैः  
+प्रमुच्यते" इत्युक्तत्वात्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदिदमिति । धर्मकामार्थसहितं धर्मकामार्थप्रतिपादकम्, इदं तु अवान्तरफलाभिप्रायेणोक्तम्, वस्तुतो मोक्ष एव परमफलम् । सर्वं निखिलं काव्यं प्रतिपाद्यार्थेषु ऐकार्थानुक्तावपि सर्वशब्दप्रयोगसम्भवात् निखिलमित्युक्तम् । वर्तयिष्यामि, श्रोतव्यमिति तव्यप्रत्ययेन रामायणस्य श्रवणविधिः, श्रूयमाणत्वेनाश्रवणे प्रत्यवायसम्भवात् । धर्मकामार्थसहितं धर्मकामार्थप्रदमित्यनेनास्यैव सर्वपुरुषार्थसाधनत्वाच्चान्यत्सर्वं परित्यज्येदमेवात्यादरेण श्रोतव्यमिति तात्पर्यम् । अनसूयया असूयामकुर्वता, अनेन श्रीरामायणश्रवणे असूयाराहित्यमात्रमेव अधिकारिविशेषणमित्युक्तं भवति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । धर्मकामार्थसहितं धर्मश्च कामश्च अर्थश्च तेन वासनात्यागेन सहितः  
+सहो मोक्षः । त्यागार्थकहाधातोः घञर्थे कः । किञ्च समस्तकर्म  
+तदुपलक्षितजन्ममरणादि जहाति हापयति स एव स च ते ते जाता अस्मात् ।  
+तारकादित्वादितच् । धर्मकामार्थमोक्षप्रदमित्यर्थः । किञ्च धर्मकार्मार्थाः  
+सन्ति अस्मिन्निति हितेन मोक्षेण सहितं तदेव तदिति कर्मधारयः ।  
+किञ्चार्थशब्देन लौकिकार्थपुरुषार्थौ गृह्येते । पुरुषार्थश्च मोक्ष एवेति  
+सर्वत्र प्रसिद्धम् । तथा च धर्मश्च कामश्च अर्थौ च तैः सहितं
+
+तत्प्रसिद्धमिदं बुद्धिविषयीभूतं सर्वं विस्तीर्णरामायणमादितः वर्तयिष्यामि  
+प्रकटयिष्यामि । अतः अनसूयया असूयारहितबुद्ध्या निखिलं श्रोतव्यं  
+धर्मकामार्थमोक्षार्थिभिः ग्रहीतव्यम् । अनसूयता इति भट्टसम्मतः पाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तदिदं सर्वंसमग्रमाख्यानं आदितःआदिमारभ्य निखिलं पूर्वमुत्तरं च, वर्तयिष्यामिप्रवर्तयिष्यामि न तु कृतसमग्रकाव्यस्यैकदेशाप्रवर्तनम् । श्रोतव्यत्वे हेतुगर्भं विशेषणंधर्मेत्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -192,6 +360,20 @@ That entire narrative we two shall now recite from the very beginning in its com
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+There is on the banks of the Sarayū a great and flourishing country called Kośala abounding in com and wealth, in which the inhabitants passed their days pleasantly.
+</details>
+
+<details><summary>Griffith</summary>
+
+On Sarjú's bank, of ample size, 
+The happy realm of Kos'al lies,
+
+With fertile length of fair champaign 
+And flocks and herds and wealth of grain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -240,6 +422,45 @@ There was a great, joyous (_muditaḥ_), and densely flourishing country (_sphī
 
 On v. 5, **Govindarāja** observes that there is no redundancy between _sphītaḥ_ and _prabhūtadhanadhānyavān_: since the latter states material and agricultural abundance, _sphītaḥ_ (derived from _sphāyī vṛddhau_ by Pāṇini 6.1.22) specifically denotes a thriving, populous citizenry, while _muditaḥ_ denotes their happiness under the righteous rule of the Ikṣvākus (**Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कोशल इति । मुदितः । राजभिर्धर्मतः परिपालनात् । स्फीत उत्तरोत्तरं वृद्धिं प्राप्तः । सरयूतीरे तदुपलक्षितदेशे । निविष्टः स्थितः । जनपदः । अस्तीति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ रामचरित्रं प्रतिज्ञातं वक्तुं तदवतरणयोग्यदेशवैभवं दर्शयति कोसल इति ।  
+मुदितः सन्तुष्टजनः । ऽमञ्चाः क्रोशन्तिऽ इतिवल्लक्षणा । स्फीतः समृद्धः ।  
+"स्फायः स्फी निष्ठायाम्" इति स्फीभावः । प्रभूतानि बहूनि च तानि  
+धनधान्यानि च तद्वान् । कर्मधारयादपि मत्वर्थीयो दृष्टः । यथा  
+"कोकप्रीतिचकोरपारणपटुज्योतिष्मती लोचने" इत्यादि । प्रभूतधनश्चासौ  
+धान्यवांश्चेति कर्मधारयो वा । अत्र धनधान्यसमृद्धेरुक्तत्वात् स्फीत इति  
+जनसमृद्धिरुच्यते । कोसलो नाम कोसल इति प्रसिद्धः । महान् विस्तीर्णः जनपदो  
+देशः । "नीवृज्जनपदो देशविषयौ" इत्यमरः । सरयूतीरे सरयूनामकनद्या उभयतीरे  
+निविष्टः स्थितः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कोसल इति । परमधार्मिकेक्ष्वाकुवंशराज्यपरिपालनेन प्रभूतधनधान्यवान् अत एव स्फीतः पुष्टः, मुदितः तुष्टः, सरयूतीरे निविष्टः स्थितः जनपदो देशो ऽस्तीति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रतिज्ञातमाह कोशल इति । मुदितः नित्यानन्दविशिष्टः स्फीतः समृद्धः  
+महान्सर्वोत्कृष्टः सरयूतीरे निविष्टः सरयूभयतीरसमीपवर्ती  
+प्रभूतधनधान्यवान् उद्भूतधनधान्यविशिष्टः कोशलो नाम प्रसिद्धः जनपदो देशः ।  
+अस्तीति शेषः । कोशलस्य मुदितत्वोक्त्या तद्देशस्य चेतनत्वं सूचितम् । तेन  
+तस्याप्राकृतत्वं ध्वनितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं सप्रयोजनान्तश्रवणोन्मुखान् प्रति श्रावणम्--कोसल इत्यादि । "स्फायः स्फी निष्ठायां" स्फीतः, समृद्ध इत्यर्थः । सरयूतीर इति । तदुपलक्षितप्रदेशविशेष इत्यर्थः
+
+तत्रेति । कोसलजनपद इति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -249,6 +470,20 @@ On v. 5, **Govindarāja** observes that there is no redundancy between _sphīta�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The capital of that country was Ayodhyā famed among men, which was founded by Manu himself that foremost of men.
+</details>
+
+<details><summary>Griffith</summary>
+
+There, famous in her old renown, 
+Ayodhyá stands, the royal town,
+
+In bygone ages built and planned 
+By sainted Manu's princely hand.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -320,6 +555,29 @@ ruler of mankind. [1-4-6]
 
 Therein stood a city named Ayodhyā, famed throughout the worlds, which had been fashioned of old by Manu himself, the lord of mankind (_manunā mānavendreṇa_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अयोध्थेति । तत्र कोशलजनपदेऽयोध्या नाम लोकविश्रुता नगरीस्त । या मानवेन्द्रेण मनुना स्वयं निर्मितासीत् । पुरी सप्तपुर्यन्तर्ग-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अयोध्या नाम नगरी तत्रासील्लोकविश्रुता ।
+
+तत्रावतारयोग्यनगरं वर्णयति अयोध्येति, श्लोकत्रयमेकं वाक्यम् । अयोध्येति  
+नगरी तत्र कोसले आसीत् अस्ति । लकारव्यत्ययः । लोके विश्रुता प्रसिद्धा या  
+पुरी मानवानां मनुष्याणाम् इन्द्रेण स्वामिना मनुना स्वयं स्वसङ्कल्पेन  
+निर्मिता नाम
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अयोध्येति । तत्र तस्मिन्कोशलदेशे लोकविश्रुता स्वर्गादिलोकप्रसिद्धा या  
+अयोध्या नाम नगरी स्वयमासीत्स्वेच्छया प्रकटीभूता सा मानवेन्द्रेण  
+मानवस्वामिना मनुना पुरी स्वराजधानी निर्मिता कृता । एतेनायोध्याया  
+रामाभिन्नत्वनित्यत्वचेतनत्वानि व्यञ्जितानि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -337,6 +595,35 @@ The imperial architecture and civic grandeur of Ayodhyā: twelve yojanas in leng
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+That beautiful and mighty city was twelve Yojanas in length and Three in breadth; and was intersected outside with spacious roads laid out orderly.
+</details>
+
+<details><summary>Griffith</summary>
+
+Imperial seat! her walls extend 
+Twelve measured leagues from end to end,
+
+And three in width from side to side, 
+With square and palace beautified.
+
+Her gates at even distance stand; 
+Her ample roads are wisely planned.
+
+Right glorious is her royal street 
+Where streams allay the dust and heat.
+
+On level ground in even row 
+Her houses rise in goodly show:
+
+Terrace and palace, arch and gate 
+The queenly city decorate.
+
+High are her ramparts, strong and vast, 
+By ways at even distance passed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -402,6 +689,45 @@ That great and glorious city extended twelve _yojanas_ in length (_āyatā daśa
 
 **Tilaka** and **Govindarāja** note that the twelve-by-three-_yojana_ measurement (approx. 96 by 24 miles) applies to the walled inner metropolis (_mahāpurī = mūlanagaram_) running parallel to the southern bank of the Sarayū; including its outer suburbs (_upanagara-sāhitye_), its extent was even vaster. On v. 9, **Tilaka** and **Govindarāja** explain the active verbal noun _ā-vāsayāmāsa_ (“caused the city to be even more thickly peopled and prosperous than under former kings”) as the fruit of Daśaratha’s righteous administration (_dharmanyāyabalena poṣaṇāt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कस्य लक्ष्मणादीनामेतच्छ्रवणप्रवर्तकार्थकत्वेनैवामेवास्य व्याख्योचितेति द्रष्टव्यम् ।  
+३५ ॥ तत इति । रामवचःप्रेरितौ तौ । मार्गविधानसंपदा । गानं द्विविधम् । मार्गों देशी चेति । तत्र प्राकृतावलम्बि गानं देशी । संस्कृताववलम्बि तु गानं मार्गः । तयोर्मध्ये मार्गाख्यगानमार्गावलम्बनसामग्र्या अगायताम् । परिषद्वतः सभागतः स रामोऽपि बुभूषया स्वचरितस्य चिरकालं स्थितीच्छया प्रबन्धस्य गीतश्रवण आसक्तमना बभूव । शनैःपदेनोत्तमपुरुषत्वात्स्वप्रशंसार्थकेऽत्र काव्ये शनैः प्रवृत्तिरिति ध्वन्यते । स्वयं श्रवणे चोत्तरोत्तरं लोकानामुपादेयत्वबुद्ध्या श्रवणे प्रवृत्तौ तस्य स्थिरत्वं भवतीति तदाशयः । स्वप्रवर्तितकविकृतत्वाच्चैवमिच्छा भगवत इति बोध्यम् । इहामुत्र स्वाभ्युदयेच्छयेति व्याख्यानं त्वयुक्तम् । भगवतः स्वाभ्युदयेच्छाया बाधात् । एतेन राज्ञां कविकृतस्वकाव्यश्रवणमावश्यकमिति सूचितम् ।  
+३६ ॥ इति श्रीरामराभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे चतुर्थः सर्गः ।  
+एवं सर्गचतुष्टयेनोपोद्घातं कृत्वा वस्तु निर्दिशति—सर्वेति । कृत्स्नेयं वसुंधरा प्रजापतिं वैवस्वतं मनुमुपादायोपक्रम्य जयशालिनां जयेन शोभावतां नृपाणां सर्वापूर्वमैहिकामुष्मिकसर्वापूर्वसाधनं यथा भवति तथासीत् । सर्वापूर्वशब्दो ह्युपादेयपरो नियतनपुंसकलिङ्ग इति केचित् ।  
+आयतेति । सरयूतीरोपश्लेषेण द्वादशयोजनदीर्घा । त्रीणि । योजनानीति शेषः । विस्तीर्णा तिर्यग्विस्तारवती । महापथो बहिर्मार्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आयतेति । दश च द्वे च योजनानि द्वादश योजनानि । अत्यन्तसंयोगे द्वितीया ।  
+आयता दीर्घा । मण्डलप्रमाणमिदम् । महापुरी मूलनगरम्, उपनगरसाहित्ये  
+त्वनेकयोजनास्तीति भावः । श्रीमती
+
+कान्तिमती । त्रीणि योजनानि विस्तीर्णा योजनत्रयवैपुल्यवती । सुष्ठु  
+विभक्ताः उभयपार्श्ववृक्षावलीमत्तया क्लृप्ताः महापथाः नानाजनपदगामिमार्गाः  
+यस्यास्सा
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अयोध्येत्यादिश्लोकत्रयमेकं वाक्यम् । तत्र सरयूतीरे आयता दश च द्वे च,द्वादशयोजनायतेति यावत् । पुरीमावासयामास वासं कृतवान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रकटितायोध्याप्रमाणमाह आयतेति । श्रीमती निखिलैश्वर्यशोभाविशिष्टा  
+सुविभक्ता यथोचितगृहादिविन्यस्ता महापथा तत्तद्गृहगमनोचितप्रशंसनीयमार्गा  
+तयोः कर्मधारयः । किञ्च सुविभक्तेभ्यः यथोचितविन्यस्तगृहेभ्यः महापथो  
+यस्यां सा । दश च द्वे च योजनानि आयता द्वादशयोजनदीर्घा त्रीणि योजनानि  
+विस्तीर्णा तिर्यग्विस्तारयुक्ता
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आयतादीर्घा । सरयूतीरोपश्लेषेणेति शेषः । त्रीणीति । योजनानीति शेषः । विस्तीर्णेति । तिर्यग्विस्तारवतीति यावत् । सुविभक्तमहापथेति । महापथःबहिर्मार्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -411,6 +737,11 @@ That great and glorious city extended twelve _yojanas_ in length (_āyatā daśa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And scattered with blown blossoms, and regularly sprinkled with water; the well-arranged broad high-ways looked beautiful.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -448,6 +779,32 @@ and with flowers strewn and scattered on them. [1-5-8]
 
 It was graced by a grand, well-planned royal highway (_rājamārgeṇa mahatā suvibhaktena_), perpetually strewn with loose blossoms (_muktapuṣpāvakīrṇena_) and daily sprinkled with water (_jalasiktena nityaśaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राजेति । राजमार्गः सर्वपण्यशोभितो राजद्वारात्पुरः प्रवृत्तः । मुक्तपुष्पाणि विकसितपुष्पाणि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राजमार्गेणेति । महता आनगरान्तेन सुविभक्तेन ऋजुतया क्लृप्तेन,  
+मुक्तपुष्पावकीर्णेन मुक्तैः असूत्रग्रथितैः पुष्पैरवकीर्णेन । नित्यशः  
+सर्वकाले ऽपि । सप्तम्यर्थे शस्प्रत्ययः । जलसिक्तेन वर्षासु स्वत एव,  
+अन्यदा मनुष्यैः । राजमार्गेण राजगृहद्वारात् प्रवृत्तेन मार्गेण शोभिता
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राजेति । महता विपुलदीर्घविस्तारवता सुविभक्तेन असम्मिलितेन नित्यशो  
+मुक्तपुष्पावकीर्णेन विमानगतदेवाङ्गनादित्याजितपुष्पविशिष्टेन नित्यशो  
+जलसिक्तेन जलसेकविशिष्टेन राजमार्गेण राजगमनोचिताध्वना शोभिता महापुरी  
+अयोध्या । आसीदिति शेषः । द्वयोरेकत्रान्वयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+राजमार्गः । सर्वपण्यशोभितो राजद्वारात् पुरः प्रवृत्तः । मुक्तपुष्पेत्यादिकं राजमार्गविशेषणम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -457,6 +814,28 @@ It was graced by a grand, well-planned royal highway (_rājamārgeṇa mahatā s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+That one bringing prosperity into great kingdoms, King Daśaratha, lived in that city, like that of the lord of the deities inhabiting the celestial regions.
+</details>
+
+<details><summary>Griffith</summary>
+
+With circling moat, both deep and wide, 
+And store of weapons fortified. [^gr1_1_5_p1_n1] [^gr1_1_5_p1_n2] [^gr1_1_5_p1_n3] [^gr1_1_5_p1_n4]
+
+[^gr1_1_5_p1_n1]: This exploit is related in Canto XI.
+
+[^gr1_1_5_p1_n2]: The Sarjú or Ghaghra, anciently called Sarayú, rises in the Himalayas, and after flowing through the province of Oudb, falls into the Gauges.
+
+[^gr1_1_5_p1_n3]: The ruins of the ancient capital of Rama and the Children of the Sun may still be traced in the present Ajudhyá near Fyzabad. Ajudhyá is the Jerusalem or Mecca of the Hindus.
+
+[^gr1_1_5_p1_n4]: A legislator and saint, the son of Brahmá or a personification of Brahmá himself, the creator of the world, and progenitor of mankind. Derived from the root man to think, the word means originally man, the thinker, and is found in this sense in the Rig-veda.
+
+King Das'aratha, lofty-souled, 
+That city guarded and controlled,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -499,6 +878,34 @@ as his abode. [1-5-9]
 
 King Daśaratha, the mighty enhancer of his great empire (_mahārāṣṭravivardhanaḥ_), dwelt in and governed that city, even as Indra, lord of the gods, rules Amarāvatī in heaven.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तां त्विति । दिवि देवपतिरिन्द्रः पुरीममरावतीं यथावासयामास । एवं राजा दशरथस्तां पुरीमावासयामास पूर्वाधिकलोकवसतितीं चकार । धर्मन्यायबलेन पोषणान्महतो राष्ट्रस्य विशेषेण वर्धनकर्ता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ नगर्या महाराजाधिष्ठितत्वरूपं गुणमाह तां त्विति । महच्च तद्राष्ट्रं च  
+महाराष्ट्रम् । "आन्महतः " इत्यात्वम् । तद्विवर्द्धयति धर्मेण पालयतीति  
+महाराष्ट्रविवर्द्धनः । कर्तरि ल्युट् । महांश्चासौ राष्ट्रविवर्द्धनश्चेति  
+वा । पूर्वराजभ्यो ऽधिक इत्यर्थः । दशरथाख्यो राजा दिवं स्वर्गम्, अमरावतीं  
+देवपतिर्यथा इन्द्र इव तां पुरीम् । तु पूर्वनृपवैलक्षण्येन, आवासयामास  
+स्थापयामास । "हेतुमति च" इति णिच्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तामिति । महाराष्ट्रविवर्द्धनः राष्ट्राणि देशान् विवर्द्धयतीति  
+राष्ट्रविवर्द्धनः महानेव स इति कर्मधारयः । राजा महाराजाधिराजो दशरथो ऽपि  
+तां देवलोकादिप्रसिद्धां पुरीमयोध्यां दिवं स्वर्गं देवपतिर्यथा इन्द्र इव  
+आवासयामास । तुशब्दोप्यर्थे । दिवीति भाट्टपाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+महाराष्ट्रविवर्धनः । महद्राष्ट्रं वर्धयतिधर्मन्यायबलेन पोषयतीत्यर्थः । पुरीमावासयामासेति । आवासत्वेनाकरोदित्यर्थः । ऽतत्करोतिऽ इति णिच् । दिवि देवपतिर्यथा पुरींअमरावत्याख्यां आवासयति तथेत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -508,6 +915,11 @@ King Daśaratha, the mighty enhancer of his great empire (_mahārāṣṭravivar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the city was furnished with doors and gates, and well-arranged rows of shops. And it contained all kinds of instruments and arms, and was inhabited by all classes of artizans.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -564,6 +976,39 @@ It was furnished with massive gates and arched outer portals (_kapāṭatoraṇa
 
 The three commentators cite classical lexicons to define each architectural and military feature: (1) _toraṇa_: ornamental outer gateway arches before the massive city doors (_kapāṭa_); (2) _suvibhaktāntarāpaṇām_: market-avenues (_niṣadyāḥ_) laid out with spacious intervals so shops never crowded one another; (3) _sūta_ and _māgadha_: court chroniclers/panegyrists and genealogist bards who awaken the king with recitations of his ancestors’ deeds (_māgadhaḥ syād vāgmī rājaprabodhakaḥ_, **Yādava**); and (4) _śataghnī_: quoting **Yādava Prakāśa’s _Vaijayantī_** (_śataghnī tu catustālā lohakaṇṭakasañcitā_), an iron-spiked defensive column or catapult engine four _tālas_ long stationed atop the ramparts!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कपाटेति । तोरणं बहिर्द्वारांलकारदारुबन्धः । सुविभक्तमन्तरं येषां तादृशा आपणा यस्यां सा । सर्वयन्त्रायुधवतीम् । प्राकारोपरीति शेषः । उषितां कृतवासाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वैलक्षण्यमेव दर्शयन्नयोध्यां वर्णयति सर्गशेषेण कवाटेति । तोरणो  
+बहिर्द्वारालङ्कारदारुबन्धः । प्रशस्तकवाटतोरणयुक्ताम् । प्रशंसायां मतुप्  
+। सुविभक्तं परस्परासंश्लिष्टम् अन्तरं मध्यप्रदेशो येषां तादृशा आपणाः  
+निषद्याः यस्यां सा ताम् । "आपणस्तु निषद्यायाम्" इत्यमरः । सर्वाणि  
+सर्वविधानि यन्त्राणि शिलाक्षेपणीप्रभृतीनि, आयुधानि बाणादयः, लोके यानि  
+यानि यन्त्रायुधानि सन्ति तद्वतीमित्यर्थः । शिल्पिभिश्चित्रकारप्रभृतिभिः  
+उपेतां युक्ताम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तामेव वर्णयति कपाटेत्यादि । यावत्सर्गसमाप्ति । कपाटतोरणवतीं  
+प्रशस्तकपाटतोरणसंयुक्ताम् । तोरणो बहिर्द्वारप्रदेशालङ्कारदारुबन्धः ।  
+सुविभक्तान्तरापणां सुविभक्तानि परस्परमसम्मिलितानि अन्तराणि मध्यानि येषां  
+ते आपणाः निषद्याः यस्यां सा ताम् । सर्वयन्त्रायुधवतीं सर्वाणि  
+लोकप्रसिद्धानि यन्त्राणि शिलाक्षेपणीप्रभृतीनि आयुधानि बाणादयः  
+यथोचितस्थाने सन्ति यस्यां सा ताम् । सर्वशिल्पिभिः  
+कृत्स्नचित्रकारप्रभृतिभिः उपेतां युक्ताम् । ऽआपणस्तु निषद्यायाम्ऽ  
+इत्यमरः । उषितामिति भट्टसम्मतः पाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तोरणं बहिर्द्वारप्रदेशालङ्कारदारु बन्धः । सुविभक्तः अन्तरः परस्परान्तरालो येषां ते तथा, तादृशा आपणा यस्यां सा तथा । सर्वयन्त्रायुधवतीमिति । प्राकारोपरीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -573,6 +1018,11 @@ The three commentators cite classical lexicons to define each architectural and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And that graceful and matchlessly brilliant city abounded in eulogists and genealogists. And it was crowned with stately edifices with flags, and guarded by hundreds of Śatāghnīs. (A weapon commonly described as a stone set round with iron spiles).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -624,6 +1074,39 @@ this *shataghni*, *kshipaNi* are there in *yajuraaraNyaka* .
 
 Thronged with panegyrists and genealogist bards (_sūtamāgadhasambādhām_), resplendent with peerless luster, and crowned with lofty watchtowers and banners (_uccāṭṭāladhvajavatīm_), it bristled with hundreds of _śataghnī_ defensive engines (_śataghnīśatasaṃkulām_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सूतमागधसम्बाधां श्रीमतीमतुलप्रभाम् ।
+
+सूतेति । सूताः बन्दिनः । "सूतो ना तक्ष्णि सारथौ । क्षत्राद्विप्रासुते  
+व्यासशिष्ये पारदबन्दिनोः ॥ " इति भास्करः। मागधाः राजप्रबोधकाः। "मागधः  
+स्याद्वाग्ग्मी राजप्रबोधकः" इति यादवः। तैः सम्बाधां निरन्तरां श्रीमतीं  
+धनधान्यसमृद्धिमतीम् अतुलप्रभां निरुपमकान्तिम्। अट्टाट्टालशब्दौ पर्यायौ।  
+"स्यादट्टः क्षौममस्त्रियाम्" इत्यमरः। मण्डपोपरिनिर्मितगृहाणीत्यर्थः।  
+उन्नतैरट्टालध्वजैर्युताम्। शतघ्नी प्राकारस्थयन्त्रविशेषः। "शतघ्नी तु  
+चतुस्ताला लोहकण्टकसञ्चिता" इति यादवः। शतशब्दोऽनन्तवचनः। "शतं सहस्रमयुतं  
+सर्वमानन्त्यवाचकम्" इत्युक्तेः। अनेकशतघ्नीसंवृताम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सूतेति । सूतमागधसम्बाधाम् सूताः स्तोत्रपाठकाः, मागधाः वंशशंसकाः । शतघ्नीनाम् प्राकारसंरक्षणार्थं निर्मितो यन्त्रविशेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सूतेति । सूतमागधसम्बाधाम् सूताः पौराणिकाः मागधाः वंशशंसकाः तैः सम्बाधाम्  
+। व्याप्तां श्रीमतीं धनधान्यसमृद्धामतुलप्रभां तुलारहितकान्तिविशिष्टाम् ।  
+उच्चाट्टालध्वजवतीमुन्नताट्टध्वजविशिष्टां शतघ्नीशतसङ्कुलां श्ातघ्नीशतै  
+प्रकारस्थयन्त्रविशेषानन्तैः सङ्कुलां विन्यस्ताम् । ऽशतघ्नी तु चतुस्ताला  
+लोहकण्टकसञ्चिताऽ इति यादवः । शतशब्दो ऽनन्तवाची
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सूताःस्तुतिपाठकाः । मागधाःवंशावलीकीर्तकाः । अट्टालाःउपरिगृहाः । उच्चेष्वट्टालप्रदेशेषु ध्वजयुक्ताम् । शतं पुरुषान् हन्तीति शतघ्नीअयोभारनिर्मितः प्राकारोपरि स्थापितो मुसलविशेषः । ऽअमनुष्यकर्तृके चऽ इति हन्तेष्टक् । उपधालोपादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -633,6 +1116,17 @@ Thronged with panegyrists and genealogist bards (_sūtamāgadhasambādhām_), re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the mighty city contained theatres for females, and gardens, and mango-groves; and was enclosed by a wall of sāla trees.
+</details>
+
+<details><summary>Griffith</summary>
+
+With towering Sál trees belted round, 
+And many a grove and pleasure ground,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -685,6 +1179,41 @@ Replete on every side with troupes of actresses and dancers (_vadhūnāṭakasa�
 
 **Tilaka** and **Śiromaṇi** gloss _vadhūnāṭakasaṅghaiḥ_ as theatrical companies performed entirely by women (_vadhūnāṃ nāṭakasamūhaiḥ / strīgītanṛtyasaṅghaiḥ_) for the recreation of the queens and citizens. On _sālamekhalām_, **Tilaka** and **Govindarāja** note the double beauty of _sāla_: both an encircling masonry rampart wall (_prākāro varaṇaḥ sālaḥ_, _Amarakośa_) and a green belt of lofty _śāla_ trees!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वध्विति । वधूनां नाटकशालासमुदायैः सर्वतो युक्ताम् । उद्यानानि क्रीडार्थं पुष्पवाटिकाः । सालः प्राकारः, सालवनं वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वध्विति । सर्वतः पुरीमिति "उभसर्वतसोः " इति द्वितीया । सर्वत्र पुर्यां  
+वधूनां ये नाटकाः नर्तयितारस्तत्सङ्घैः संयुक्ताम् । आम्राणां चूतानां  
+वनमाम्रवणम् । "प्रनिरन्तः " इत्यादिना णत्वम्,  
+आहिताग्न्यादित्वात्परनिपातः । आम्रवणरूपोद्यानोपेताम् । सालः प्राकारः,  
+मेखला मेखलावदावरणभूता यस्यास्ताम् । "प्राकारो वरणः सालः" इत्यमरः ।  
+महतीमिति सालद्वारा नगरविशेषणम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वध्वीति । वधूनाटकसङ्घैश्च नाटयन्तीति नाटकाः नर्तकाः वधूनां नाटकानां सङ्घैश्च । उद्यानाम्रवणोपेताम् क्रीडार्थमसाधारणत्वेन निर्मितान्युद्यानानि, आम्रवणानि तु सर्वजनोपभोग्यत्वेन कल्पितानि । सालमेखलाम्, प्राकारमेखलाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वध्विति । वधूनाटकसङ्घैः स्त्रीनर्तकसमूहैः संयुक्ता सर्वतः चतुर्दिक्षु  
+पुर्यः वाराणस्यादयो यस्यां सा ताम् । तथा च स्मृतिः ऽसाकेतपश्चिमद्वारि  
+वृन्दावनमदूरतःऽ इत्यादि । समासान्तविधेरनित्यत्वात्कबभावः ।  
+उद्यानाम्रवणोपेताम् आम्रवनरूपोद्यानविशिष्टाम् ।  
+आहिताग्न्यादित्वात्परनिपातः । महतीं समाधिकरहितां शालमेखलां शालः प्राकारः  
+शालवनं वा मेखला आवरणं यस्यास्ताम् । ऽप्राकारो वरणः शालःऽ इत्यमरः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वधूनाटकशालासङ्घातैस्तथा । सर्वतो ग्रन्थगौरवभयात् उचितमेवार्थं निश्चित्य लिखामः । न तु यद्वाव्याधिमाश्रयामः । पुरीं सर्वत इति । ऽउभसर्वतसोः कार्याऽ इत्यादिना द्वितीया । आम्रवणेति । ऽप्रनिरन्तःऽ इत्यादिना णत्वम् । सालःप्राकारः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -702,6 +1231,11 @@ Impregnable behind its deep moats, thronged with elephants, horses, tributary mo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And encircled by a deep moat, the city was not accessible for enemies. And it abounded with elephants and horses, and kine and camels and asses.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -756,6 +1290,39 @@ Ringed by a moat vast and fathomlessly deep (_durgagambhīraparikhām_), that im
 
 On v. 13, **Tilaka** and **Govindarāja** point out why _durga-_ appears twice: first in _durgagambhīraparikhām_ (having a wide water-fortress moat, _jaladurga_), and second in _durgām_ (being an impregnable land-fortress, _sthaladurga_, unapproachable even by friends without permission, let alone by foes). On v. 15b, **Śiromaṇi** notes both readings: in the Southern reading _parvatair iva śobhitām_ (endorsed by _Tilaka_ and the Bhaṭṭa recension), the gem-built palaces tower like mountains; in the variant _parvatair upaśobhitām_ (Govindarāja and Baroda CE), _parvataiḥ_ denotes artificial pleasure-hills (_krīḍāparvataiḥ_) alongside the palaces.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दुर्गेति । जलदुर्गेण गम्भीरागाधा परिखा यस्यां ताम् । अतएव दुर्गा भित्रैरपि दुःखगम्याम् । अन्यैः शत्रुभिर्दुरासदामशक्यसमीपगमनामपि । वारणा गजाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दुर्गेति । अत्र दुर्गशब्देन विशालतोच्यते । विशालागाधपरिघां दुर्गां  
+स्थलदुर्गभूताम्, अत एवान्यैः शत्रुभिः दुरासदां दुराक्रमाम् ।  
+वाजिभिर्वारणैश्च सम्पन्नां समृद्धाम्, गोभिरुष्ट्रैः खरैः खरविशेषैश्च  
+तथा, सम्पन्नामित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दुर्गेति । दुर्गगम्भीरपरिघां दुर्गा गम्भीरा परिघा यस्यां ताम् अत एव दुर्गाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दुर्गेति । दुर्गगम्भीरपरिखाम् दुर्गा दुर्गमा गम्भीरा अगाधा परिखा  
+यस्यास्ताम् । अत एव दुर्गां
+
+गमनानर्हामत एव अन्यैः शत्रुभिः दुरासदामश्ाक्यपराभवाम् ।  
+वाजिवारणसम्पूर्णामश्वहस्तिसमृद्धाम् । गोभिरुष्ट्रैः खरैश्च तथा  
+सम्पूर्णाम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+जलदुर्गैः गम्भीराअगाधा परिघा यस्यां सा तथा । अत एवान्यैः दुर्गां, ऽअन्यत्रापिऽ इति डः । दुरासदांअशक्यसमीपगमनामित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -765,6 +1332,11 @@ On v. 13, **Tilaka** and **Govindarāja** point out why _durga-_ appears twice: 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+It was thronged with neighbouring kings come to pay tribute, and inhabited by merchants from various countries.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -809,6 +1381,40 @@ a city Dasharatha dwells. [1-5-14]
 
 Thronged with hosts of tributary kings bearing their royal tribute (_sāmantarājasaṅghaiś ca balikarmabhir āvṛtām_), it was graced by merchants dwelling there from many different lands (_nānādeśanivāsaiś ca vaṇigbhir upaśobhitām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सामन्तेति । समन्ताद्भवै राजसमूहैः । बलिः करस्तदानरूपं कर्म येषां तादृशैः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सामन्तराजसङ्घैरिति । समन्ताद्भवाः सामन्ताः । "सामन्ता राज्यसन्धिस्थाः"  
+इति वैजयन्ती ।
+
+तादृशराजसङ्घैः । कीदृशैः ? बलिकर्मभिः बलिः करः, "भागधेयः करो बलिः"  
+इत्यमरः । बलिशब्देन बलिप्रदानमुच्यते तत्कर्म येषां तैः । नानादेशनिवासैः  
+क्रयविक्रयार्थमागतैः वणिग्भिश्च उपशोभिताम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सामन्तेति । बलिकर्मभिरिति सामन्तराजसङ्घविशेषणम् । बलिकर्मभिः बलिप्रदैरित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सामन्तेति । बलिः करनियमनं कर्म येषां तै बलिकर्मभिः । सामन्तराजसङ्घैः  
+समन्ताद्भवाः सामन्ताः ऽअव्ययानां भमात्रे टिलोपःऽ इत्यनेन आतो लोपः । ते  
+एव राजानः खण्डमण्डलेश्वरास्तेषां सङ्घाः समूहास्तैरावृताम् ।  
+नानादेशनिवासैः वणिग्भिश्च उपशोभिताम् । चकारेण  
+मित्रीभूतखण्डमण्डलेश्वरैश्चावृताम् ऽभागधेयः करो बलिःऽ इत्यमरः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+समन्ताद्भवाः सामन्ताः । बलिःकरः । मूलप्रभवे दशरथाय बलिदानरूपं कर्म येषां ते तथा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -818,6 +1424,17 @@ Thronged with hosts of tributary kings bearing their royal tribute (_sāmantarā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And adorned with mountain like palaces glittering with gems, and filled with sporting-places for females, and like to Indra’s Amarāvatī.
+</details>
+
+<details><summary>Griffith</summary>
+
+As royal Indra, throned on high, 
+Rules his fair city in the sky.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -861,6 +1478,39 @@ she is adorned, and filled with them she is like Amaravati, the capital of Indra
 
 Resplendent with gem-encrusted royal palaces that rose like mountains (_prāsādai ratnavikṛtaiḥ parvatair iva śobhitām_), and filled with peaked upper pavilions (_kūṭāgāraiś ca sampūrṇām_), it resembled Indra’s own celestial capital Amarāvatī.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रत्नविकृतै रत्ननिर्मितैः पर्वतसदृशैः प्रासादैः शोभिताम् । कूटाख्यैरगारैर्गृहैः । स्त्रीणां क्रीडागृहैरिति यावत् । कूटाः शालाः । अगारं गृहमित्यन्ये ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रासादैरिति । रत्नविकृतैः रत्नैः विकृतैः विशेषेण कृतैः । प्रासादैः  
+राजगृहैः, पर्वतैः क्रीडापर्वतैः, कूटागारैः वलभिभिः । "कूटागारं तु वलभिः"  
+इत्यमरः । सम्पूर्णां अत एव इन्द्रस्येवामरावतीम्, इन्द्रपालिताममरावतीमिव  
+स्थितामित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रासादैरिति । रत्नविकृतैः रत्ननिर्मितैः । कूटागारैः कूटाख्यैरगारैः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रासादैरिति । रत्नविकृतैः रत्नैर्विकृतैर्विशेषतो रचितैः प्रासादैः  
+राजगृहैः पर्वतैः क्रीडोपयुक्तगिरिभिश्च उपशोभिताम् । किञ्च रत्नानां वयः  
+पक्षिणः कृताः निर्मिताः येषु तैरित्यर्थः । कूटागारैः बलभीभिश्च  
+सम्पूर्णामत एव इन्द्रस्य अमरावतीमिव इन्द्ररक्षिततत्पुरीसदृशीत्वेन  
+प्रतीयमानामित्यर्थः । पर्वतैरिव शोभितामिति भट्टसम्मतः पाठः । तत्र  
+पर्वतसदृशैः प्रासादैरित्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विशेषेण कृताः विकृताः पर्वताःक्रीडापर्वताः । कूटःशाला । अगारंगृहम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -870,6 +1520,33 @@ Resplendent with gem-encrusted royal palaces that rose like mountains (_prāsād
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The city was wonderful to behold, gleaming with gold-bumished ornaments, and inhabited by troops of courtezans, and abounding in all kinds of gems, and graced with royal palaces.
+</details>
+
+<details><summary>Griffith</summary>
+
+She seems a painted city, fair 
+With chess-board line and even square.
+
+And cool boughs shade the lovely lake [^gr1_1_5_p2_n1] [^gr1_1_5_p2_n2] [^gr1_1_5_p2_n3]
+
+[^gr1_1_5_p2_n1]: The Sál (Shorea Robusta) is a valuable timber tree of considerable height.
+
+[^gr1_1_5_p2_n2]: The city of Indra is called Amarávati or Home of the Immortals.
+
+[^gr1_1_5_p2_n3]: Schlegel thinks that this refers to the marble of different colours with which the houses were adorned. It seems more natural to understand it as implying the regularity of the streets and houses.
+
+Where weary men their thirst may slake. There gilded chariots gleam and shine,
+
+And stately piles the Gods enshrine. There gay sleek people ever throng
+
+To festival and dance and song. A mine is she of gems and sheen,
+
+The darling home of Fortune's Queen.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -925,6 +1602,53 @@ Wondrously laid out in the symmetrical pattern of an eight-by-eight _aṣṭāpa
 
 All three commentators highlight the town-planning compound _aṣṭāpadākārām_ (v. 16): citing _Amarakośa_ (_aṣṭāpadaṃ śāriphalam_) and Pāṇini 6.3.125, **Govindarāja** explains that Ayodhyā was laid out like an eight-by-eight _aṣṭāpada_ chessboard, with the royal palace complex at the center and symmetrical avenues and open squares framing it on all four sides (or, per **Tilaka**, adorned with gold, _aṣṭāpadaṃ suvarṇam_). Quoting the lexicon _Nighaṇṭu_ / **Bhāskara** (_vimāno ’strī devayāne saptabhūmau ca sadmani_), all three explain _vimānagṛha_ specifically as seven-storied residential mansions! In v. 17, **Govindarāja** cites _Vaijayantī_ (_śālayaḥ śvetataṇḍulāḥ_) to distinguish fine white winter _śāli_ rice from ordinary coarse grain.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चित्रामिति । अष्टापदं सुवर्णं तज्जलेन कृत आकारोऽलंकारो यस्या इत्येके । द्यूतफलकाकारामित्यन्ये । विमानगृहं सप्तभूमिगृहम् । ऽविमानोऽस्त्री देवयाने सप्तभूमौ च सद्मनिऽ इति निघण्टुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चित्रामिति । चित्रां नानाराजगृहवतीम् । अष्टौ पदानि स्थानानि यस्य  
+तदष्टापदम्, "अष्टनः सञ्ज्ञायाम्" इति दीर्घः । "अष्टापदं शारिफलम्"  
+इत्यमरः । तदाकाराम्, तत्सदृशसंस्थानामित्यर्थः । मध्ये राजगृहं  
+चतुर्दिक्षु राजवीथयः तन्मध्येष्ववकाशाश्चेत्येवंविधसंस्थानामित्यर्थः ।  
+वरनारीगणैः सुन्दरस्त्रीगणैः युतां संयुक्ताम् । सर्वरत्नैः समाकीर्णां  
+व्याप्ताम् । तानि तु "गारुत्मतं मरकतमश्मगर्भो हरिन्मणिः । शोणरत्नं  
+रोहितकं पद्मरागो ऽरुणोपलः । विद्रुमो ना प्रवालो ऽस्त्री वज्रो ऽस्त्री  
+हीरकः पुमान् । इन्द्रनीलं महानीलं वैडूर्यं वालवायजम् । कुरुविन्दास्तु  
+कल्माषा रत्नभेदास्तु मौक्तिकम् । माणिक्यं पौष्यकं शङ्खः"  
+इत्यादिनिघण्टुपर्यायोक्तानि । विमानाख्यगृहैः शोभिताम् । "विमानो ऽस्त्री  
+देवयाने सार्वभौमिकसद्मनि" इति भास्करः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+चित्रामिति । अष्टापदाकारां द्यूतफलकाकारां स्वर्णाकारां वा । विमानगृहशोभितां विमानतुल्यैर्गृहैरुपशोभिताम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चित्रामिति । चित्राम् नानावर्णविशिष्टाम् । अष्टापदाकाराम् शारिफलाकृतिम्  
+। ऽअष्टापदं शारिफलम्ऽ इत्यमरः । किञ्च अष्टापदस्य सुवर्णस्याकारः  
+आकृतिर्यस्याः अप्राकृतस्वर्णमयीमित्यर्थः । किञ्च अष्टापदस्य सुवर्णस्य  
+आकारः जनग्रहणार्थं प्रतिदिनं राजमार्गे राजकर्त्तृकप्रक्षेपो यस्यां ताम्  
+। विक्षेपणार्थकक्रृ़धातोः प्रयोगः । किञ्च अष्टानां व्यापकानां  
+ब्रह्मविष्णुमहेश्वराणामापस्य व्यापकत्वसदृशव्यापकत्वस्य दः दानं यस्याम् ।  
+आश्रितजनेभ्यः ब्रह्मादिव्यापकत्वादिसदृशव्यापकत्वादिप्रदात्रीमित्यर्थः ।  
+अष्टशब्दो व्याप्तार्थकः अशधातुप्रकृतिककर्तृनिष्ठान्तः । न कारः  
+उत्पत्तिर्यस्याः नित्यामित्यर्थः । सा एव सेति कर्मधारयः । तां  
+वरनारीगणायुतां वरनारीगणैरायुतां व्याप्तां सर्वरत्नसमाकीर्णाम्  
+अनेकजातीयरत्नसम्पूर्णाम्, विमानगृहशोभिताम् विमानगृहैः सप्तभूमिकवेश्मभिः  
+शोभिताम् । ऽविमानो ऽस्त्री देवयाने सप्तभूमौ चऽ इति निघण्टुः । किञ्च  
+विमानगृहैः अपरिमितागारैः शोभिताम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अष्टापदंस्वर्णं, तद्रूपभूषणादिकृतः आकारःअलङ्कारो यस्याः सा तथा । विमानगृहंसप्तभूमिगृहम् । ऽविमानो ऽस्त्री देवयाने सप्तभूमौ च सद्मनिऽ इति भास्करः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -934,6 +1658,31 @@ All three commentators highlight the town-planning compound _aṣṭāpadākār�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And it abounded in paddy and rice, and its water was sweet as the juice of the sugar-cane.
+</details>
+
+<details><summary>Griffith</summary>
+
+With noblest sort of drink and meat,
+
+The fairest rice and golden wheat, 
+And fragrant with the chaplet's scent
+
+With holy oil and incense blent. With many an elephant and steed,
+
+And wains for draught and cars for speed. With envoys sent by distant kings,
+
+And merchants with their precious things, 
+With banners o'er her roofs that play,
+
+And weapons that a hundred slay; 
+All warlike engines framed by man,
+
+And every class of artisan.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -972,6 +1721,41 @@ cane juice. [1-5-17]
 
 —built upon level ground (_samabhūmau niveśitām_), densely arrayed with residences that left no unguarded gap or flaw (_gṛhagāḍhām avicchidrām_), it abounded in pure white _śāli_ rice (_śālitaṇḍulasampūrṇām_) and possessed waters as sweet as the juice of crushed sugarcane stalks (_ikṣukāṇḍarasodakām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गृहेति । गृहैः पौरकुटुम्बिगृहैर्गाढां निबिडाम् । अतएवाविच्छिद्राम् । इक्षुकाण्डरससमानस्वादूदकवतीम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गृहगाढामिति । गृहैः कुटुम्बिगृहैः गाढां निबिडाम्, अविच्छिद्रां  
+निर्दूषणाम्, "छिद्रं रन्ध्रे दूषणे ऽपि" इति भास्करः । समभूमौ  
+अनिम्नोन्नतप्रदेशे निवेशितां निर्मिताम् । शालयः श्वेततण्डुला व्रीहयः ।  
+"शालयः श्वेततण्डुलाः" इति वैजयन्ती । तेषां तण्डुलैः सम्पूर्णाम् ।  
+इक्षुकाण्डस्य इक्षुदण्डस्य
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गृहेति । गृहगाढां गाढगृहाम्, अच्छिद्रां निरन्तराम्, इक्षुकाण्डरसोदकाम् इक्षुकाण्डरससदृशोदकाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गृहेति । गृहगाढाम् कुटुम्बिगृहनिबिडाममामपरिमितप्रभावाम् । विच्छिद्राम्  
+दोषरहिताम् । ज्योतिश्शस्त्रानुकूलामित्यर्थः । त्रयाणां कर्मधारयः ऽछिद्रं  
+रन्ध्रे दूषणेपिऽ इति भास्करः । समभूमौ समा वैषम्यरहिता कान्तिविशिष्टा वा  
+या भूमिः तस्यां निवेशितां प्रकटिताम् । शालितण्डुलसम्पूर्णाम् । ऽशालयः  
+श्वेततण्डुलाःऽ इति वैजयन्ती ।  
+इक्षुकाण्डरसोदकामिक्षुकाण्डरससदृशोदकविशिष्टाम् । किञ्च  
+उदकसदृशव्ययीक्षुदण्डरसविशिष्टाम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गृहैःपौरकुटुम्बिगृहैः गाढांनिबिडाम् । अत एव अविच्छिद्रां--शून्यगृहरहितरथ्याम् । इक्षुकाम्डरससमानस्वादूदकवतीम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -981,6 +1765,24 @@ cane juice. [1-5-17]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And it resounded with the sounds of Dundubhis and Mṛdaṅgas and Vīṇās and Paṇavas.
+</details>
+
+<details><summary>Griffith</summary>
+
+A city rich beyond compare
+
+With bards and minstrels gathered there, 
+And men and damsels who entrance
+
+The soul with play and song and dance. In every street is heard the lute,
+
+The drum, the tabret, and the flute, 
+The Veda chanted soft and low,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1027,6 +1829,37 @@ as a sort of background music, since royalty sponsors these performing arts.
 
 Resounding mightily with kettle-drums (_dundubhībhiḥ_), clay _mṛdaṅga_ drums, _vīṇā_ lutes, and _paṇava_ cymbals, that city was the peerless jewel upon the face of the earth (_pṛthivyāṃ tām anuttamām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भृशं नादितां पृथिव्यामत्यर्थमत्यन्तम् । अनुत्तमामिति बहुव्रीहिः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दुन्दुभीभिरिति । दुन्दुभीभिर्भेरीभिः । ईकारान्तत्वमार्षम् । मृदङ्गैः  
+मृत् अङ्गं येषां तैः, पणवैः मर्द्दलैः । तथेति समुच्चये । भृशं नादिताम्,  
+पृथिव्याम् अत्यर्थमनुत्तमां श्रेष्ठां तां प्रसिद्धाम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दुन्दुभीभिरिति । भृशं नादिताम् अत्यर्थमनुत्तमामिति भृशात्यर्थशब्दयोः सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दुन्दुभीभिरिति । दुन्दुभीभिः भेरीभिः मृदङ्गैः वीणाभिश्च पणवैः मर्दलैः  
+भृशं नादितां पृथिव्यां तथा पृथिव्यामपि अत्यर्थमनुत्तमां ताम् । किञ्च  
+पृथिव्याः अ न अन्तः परिच्छेदो यस्याः सा ताम्मपृथिव्यान्ताम् ।  
+सर्वलोकादूर्ध्वमपि विद्यमानामित्यर्थः । अत एव  
+अत्यर्थमनुत्तमामतिश्रेष्ठाम् । दुन्दुभीत्यत्र दीर्घ आर्षः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+दुन्दुभीभिरिति । ऽअन्येषामपिऽ इति दीर्घः । भृशं नादिताम् । पृथिव्यां अत्यर्थंअत्यन्तमनुत्तमाम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1044,6 +1877,11 @@ Like a celestial vimāna won by tapas, Ayodhyā is guarded by chivalrous mahāra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And that foremost spot of all the earth was like an aerial car obtained in heaven by the Siddhas, through force of ascetic austerities, and thronged with the best specimens of humanity.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1081,6 +1919,38 @@ are well planned and it is teeming with best people. [1-4-19]
 
 Like a celestial aerial palace of the Siddhas won in heaven through austere penance (_vimānam iva siddhānāṃ tapasādhigataṃ divi_), it had finely arrayed mansion-precincts (_suniveśitaveśmāntām_) and was filled with the noblest of men (_narottamasamāvṛtām_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तपसा प्राप्तं दिवि सिद्धानां विमानमिव पृथिव्यामनुत्तमामिति संबन्धः । सुष्ठु निवेशितो वेश्मनामन्तर्बाह्यप्रदेशो यस्यां ताम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विमानमिति । सिद्धानां तपःसिद्धानां पुरुषाणाम्, दिवि स्वर्गे तपसाधिगतं  
+लब्धम्, विमानमिव देवयानसमूहमिव स्थिताम् । जतावेकवचनम् । सुनिवेशिताः  
+सुष्ठु निर्मिताः वेश्मान्ताः गृहप्रान्ता यस्यां सा । सर्वतः  
+सम्यक्निर्मितगृहामित्यर्थः । नरोत्तमैः विद्वद्भिः समावृताम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विमानमिति । सुनिवेशितवेश्मान्ताम्, सुष्ठु निवेशिताः वेश्मनामन्ताः प्रदेशाः यस्यां ताम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विमानमिति । तपसा अधिगतं प्राप्तं दिवि सिद्धानां विमानमिव  
+सकलाभीष्टदात्रीत्वात्तादृशविमानसदृशीत्वेन प्रतीयमानामित्यर्थः ।  
+सुनिवेशितवेश्मान्ताम् सुनिवेशिताः वेश्मान्ताः गृहप्रान्ताः यस्यां ताम् ।  
+नरोत्तमसमावृताम् नरोत्तमैः परमविद्वद्भिः समावृताम् । अत एव  
+राजसङ्घैरावृतामित्यनेन (न) पौनरुक्त्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तपसाधिगतमिति विमानविशेषणम् । सुनिवेशितः वेश्मानामन्तःअन्तर्गेहप्रदेशः यस्यास्सा तथा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1094,6 +1964,24 @@ Like a celestial aerial palace of the Siddhas won in heaven through austere pena
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+That city was filled by king Daśaratha with thousands of such Mahārathas[^dutt_5_n1] light-handed and accomplished in fight, as could by force of arms or sharpened shafts slaughter infuriated lions and tigers and boars roaming in the forest; yet as would not pierce with arrows persons lorn or abandoned or hiding or fugitive.
+
+[^dutt_5_n1]: A warrior coping with ten thousand persons, and protecting both his charioteer and steeds.
+</details>
+
+<details><summary>Griffith</summary>
+
+The ringing of the archer's bow; 
+With bands of godlike heroes skilled
+
+In every warlike weapon, filled, 
+And kept by warriors from the foe,
+
+As Nágas guard their home below.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1201,6 +2089,60 @@ _____________
 
 On v. 22, **Tilaka** and **Govindarāja** quote the classical military definition of a _mahāratha_: _ātmānaṃ sārathiṃ cāśvān rakṣan yudhyeta yo naraḥ, sa mahārathasaṃjñaḥ syāt_ (“he who fights while simultaneously protecting himself, his charioteer, and his horses,” and who can contend single-handedly with ten thousand bowmen). Verse 23 complements this kṣatriya valor with the spiritual radiance of Ayodhyā’s brāhmaṇas—maintainers of the _agnihotra_ fires (_agnimadbhiḥ_), masters of the four Vedas and six _Vedāṅgas_, and donors of thousands of cows (_sahasradaiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ये चेति, श्लोकत्रयमेकान्वयम् । लघुहस्ताः शिक्षितास्त्राः । "लघुहस्तः  
+सुहस्तश्च कृतास्त्रः कृतपुङ्खकः" इति वैजयन्ती । विशारदाः समर्थाः,  
+उपायज्ञा इति यावत् । तथाभूता अपि ये राजानः विविक्तं विजनम्, असहायमिति  
+यावत् । "विविक्तौ पूतविजनौ" इत्यमरः । अपरापरम् अविद्यमानपरापरम् । परे  
+पित्रादयः ।, अपरे पुत्रादयः तैर्हीनम्, वंशस्यैकतन्तुमिति यावत् ।  
+शब्दवेध्यं शब्देन लक्ष्येण वेध्यम्, एतेन प्रच्छन्नवेधनमुपलक्ष्यते ।  
+विततं पलायितं च बाणैश्च न विध्यन्ति न प्रहरन्ति, किंपुनर्यन्त्रादिभिरिति  
+भावः
+
+सिंहेति । मत्तानां वने स्वदेशे नर्दतां गर्वेण गर्जताम्,  
+सिंहव्याघ्रवराहाणां बलात् मनोबलेन बाहुबलैरपि सहकारिभिः निशितैस्तीक्ष्णैः  
+शस्त्रैरायुधैः करणैर्हन्तारः । "शस्त्रमायुधलोहयोः" इत्यमरः
+
+तादृशानामिति । महारथैः "आत्मानं सारथिं चाश्वान् रक्षन् युद्ध्येत यो नरः  
+। स महारथसञ्ज्ञः स्यात्" इत्युक्तलक्षणैः । तादृशानां तेषां सहस्रैः  
+अभिपूर्णां तां तथात्वेन प्रसिद्धां पुरीम् आवासयामास
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ये च बाणैरित्यादि । विविक्तं सहायरहितम् । अपरापरं परे पित्रादयः, अपरे पुत्रादयः तैर्हीनम्, वंशस्यैकतन्तुमिति यावत् । शब्दवेध्यं शब्देन ज्ञात्वा वेद्धुं योग्यम्, अनेन प्रच्छन्नवेधनमुपलक्ष्यते । अपरस्परदर्शिन एव विध्यन्तीत्यर्थः । विततं भीत्या समूहात्पलायितम्, लघुहस्ताः शीघ्रवेधिनः । ये विविक्तादीन् बाणैर्न विध्यन्ति तैर्महारथैरभिपूर्णामित्युत्तरत्र सम्बन्धः । बलात् कायबलात् । बाहुबलैरस्त्रशिक्षालब्धभुजबलैः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ये चेति । लघुहस्ताः शिक्षादिना प्राप्तहस्तलाघवीकाः । शीघ्रवेधिन इति  
+यावत् । अत एव विशारदाः अस्त्रशस्त्रप्रयोगनिपुणाः अपि ये विविक्तं  
+स्वसङ्घाच्युतमपरापरं न परे पित्रादयः अपरे पुत्रादयः यस्य तम् ।  
+स्ववंशतन्तुमित्यर्थः । शब्दवेध्यम् शब्दमात्रलक्षणजनितहननयोग्यम् ।
+
+प्रच्छन्नमित्यर्थः । विततं विगतः ततः युद्धविस्तारो यस्य ।  
+नष्टसामर्थ्यादिना भ्रष्टयुद्धकमित्यर्थः । तं च न विध्यन्ति
+
+ये च मत्तानां मदविशिष्टानामत एव वने नदतां नादयुक्तानां  
+सिंहव्याघ्रवराहाणां बलाद्बलप्रुयक्तैः निशितैस्तीक्ष्णैः शस्त्रैः  
+बाहुबलैः शस्त्रादिरहितबाहुभिश्चेत्यर्थः हन्तारः
+
+तादृशानां सहस्रैः महारथैः अभिपूर्णां तां पुरीमयोध्यां राजा महाराजाधिराजः  
+तथा पित्राद्यावासनप्रकारेणावासयामास संस्थापयामास । पालयामासेत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ये च लघुहस्ताःक्षिप्रकारिणः विशारदाःअस्त्रशस्त्रप्रयोगसमर्थाः शूराः विविक्तंस्वयूथ्यात् विवेकं प्राप्तंभ्राष्टमिति यावत्, तं सुवेधमपि बाणैर्न विध्यन्ति यश्चापरावरःपरकीयो स्वकीयश्च केवलप्रेक्षकः तं न विध्यन्ति । शब्दवेध्यंशब्दमात्रानुमितसत्ताकमनवगतवेध्यावेध्यत्वं न विध्यन्ति । तथा वितथंविरुध्य युद्धं कृत्वा पश्चात्ततः पलायमानं न विध्यन्ति तेषां सहस्रैः पूर्णामित्यग्रेण सम्बन्धः । उक्तविषयकस्सर्वो ऽपि वेधःशास्त्रनिषिद्धः शूरापयशस्करश्च
+
+तादृशानां सहस्रैस्तामभिपूर्णां महारथैः ।
+
+पुरीमावासयामास राजा दशरथस्तदा ॥ २२ ॥
+
+अथ शत्रुविषयकशौर्यप्रकाशः--सिंहेत्यादि । ये च वने मत्ततादिगुणानां सिह्मादीनां, कृद्योगलक्षणा षष्ठी, बलात्अस्त्रशस्त्राभ्यासबलात्, पाणिबलात्, सहजकायबलमूलबाहुबलादपि निशितैर्बाणैर्हन्तारो भवन्ति, तादृशानां सहस्रैरभिपूर्णां । तथा महारथैः--ऽ आत्मानं सारथिं चाश्वान् रक्षन् युध्येत यो नरः । स महारथसंज्ञस्स्यात्ऽ तैश्च पूर्णां तां पुरीं राजा दशरथः आवासयामास । एवं दृष्टबलसंपत्तिरुक्ता ॥ १।५।२१,२२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1212,6 +2154,28 @@ On v. 22, **Tilaka** and **Govindarāja** quote the classical military definitio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+A warrior fighting ten thousand Mahārathas.
+
+It abounded mostly in excellent Brāhmaṇas, lighting the sacrificial fire, and crowned with qualities, and versed in the Vedas and the Vedāṅgas, and giving away thousands, and ever abiding by truth, and high-souled, and resembling might ascetics.
+</details>
+
+<details><summary>Griffith</summary>
+
+There wisest Bráhmans evermore
+
+The flame of worship feed, 
+And versed in all the Vedas' lore,
+
+Their lives of virtue lead. Truthful and pure, they freely give;
+
+They keep each sense controlled, 
+And in their holy fervour live
+
+Like the great saints of old.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1276,5 +2240,64 @@ saints, and who are just like sages that are charitable donors, and that abide b
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And that city was filled with foremost twice-born brāhmaṇas maintaining the sacred Vedic fires (_agnimadbhiḥ_), rich in spiritual virtues, masters of the Vedas together with their six auxiliary sciences (_vedaṣaḍaṅgapāragaiḥ_), bestowers of thousands in charity (_sahasradaiḥ_), devoted to truth, great-souled, equal to Maharṣis, and peerless seers of mantras (_ṛṣibhiś ca kevalaiḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे पञ्चमः सर्गः ॥ ५  
+॥
+
+तामिति । अग्निमद्भिः आहिताग्निभिः । गुणवद्भिः शमदमादिगुणवद्भिः । वेदानां  
+षडङ्गानां च पारमन्तमध्ययनेन गच्छन्तीति तथा । "अन्तात्यन्त " इत्यादिना  
+डप्रत्ययः । सहस्रदैः बहुप्रदैः । सत्ये सत्यवचने रतैः निरतैः । महात्मभिः  
+महामतिभिः । केवलैः ऋषिभिरपि । महर्षिकल्पैः वसिष्ठादिमहर्षितुल्यैः ।  
+ईषदसमाप्तौ कल्पप्प्रत्ययः । द्विजोत्तमैः आवृतां ताम्,  
+आवासयामासेत्यनुषज्यते । अत्र वंशस्थवृत्ते प्रथमचरणे  
+जगणाभावेनोपजातिवृत्तमिति बोध्यम् । आचार्याः प्राहुः "तमेतं वेदानुवचनेन  
+ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसानाशकेन" इति श्रुतिरनेनोपबृंह्यते  
+। द्विजोत्तमैः "अष्टवर्षं ब्राह्मणमुपनयीत" इत्युक्तरीत्या कृतोपनयनैः,  
+वेदषडङ्गपारगैः अधीतसाङ्गसशिरस्कवेदैः, अग्निमद्भिरनुष्ठितयज्ञैः, सहस्रदैः  
+यथाशक्तिब्राह्मणसात्कृतद्रव्यैः, महात्मभिः महायत्नैः, कृततपस्कैरित्यर्थः  
+। गुणवद्भिः शमदमाद्युपेतैः "शान्तो दान्त उपरतस्तितिक्षुस्समाहितो भूत्वा"  
+इत्युक्तशमदमादिमद्भिः । सत्यरतैः "सत्यस्य सत्यम्" इत्युक्ते ब्रह्मणि  
+भक्तिरूपापन्नज्ञानवद्भिः, केवलैः "तस्माद्ब्राह्मणः पाण्डित्यं निर्विद्य  
+बाल्येन तिष्ठासेत्" इत्युक्तरीत्यानाविष्कृतस्वरूपैः । ऋषिभिः "बाल्यं च  
+पाण्डित्यं च निर्विद्याथ मुनिः" इत्युक्तस्वरूपैः । महर्षिकल्पैः  
+"यत्रर्षयः प्रथमजा ये पुराणाः" इत्युक्तरीत्या सूरिसदृशैः, आवृताम्  
+अवतरिष्यति भगवानत्रेति समागम्य संसेवितां तामावासयामास । यद्वा हे  
+केवलपरिशुद्धचित्त ऐः त्वमपि वासाय गच्छेति कविराह, तदुपगतेतिवत्
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने पञ्चमः सर्गः ॥ ५ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तामिति । अग्निमद्भिः आहिताग्निभिः । गुणवद्भिरनसूयादिगुणयुतैः । केवलैः मुख्यैः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां पञ्चमः सर्गः ॥ ५ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तामिति । अग्निमद्भिः अग्निहोत्रिभिः, गुणवद्भिः शमदमादिगुणसम्पन्नैः,  
+वेदषडङ्गपारगैः अधीताध्यापितसाङ्गसर्ववेदैः, सहस्रदैः बहुप्रदैः, सत्यरतैः  
+मिथ्यासम्बन्धशून्यैः, महात्मभिः पूजितस्वरूपैः, द्विजोत्तमैः ब्राह्मणैः,  
+महर्षिकल्पैः वसिष्ठसदृशैः, केवलैः अविद्यासम्बन्धशून्यैः, ऋषिभिश्चावृतां  
+तां पुरीमावासयामासेति पूर्वेणान्वयः
+
+इत्यार्षे श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ बालकाण्डे  
+पञ्चमः सर्गः ॥ ५ ॥
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे पञ्चमः सर्गः
+
+--
+
+अथ काव्यलक्षणं वृत्तभेदेन सर्गसमापनं कुर्वता अदृष्टबलसंम्पत्तिश्चोपदिश्यते--अग्निमद्भिरित्यादि । अग्नयस्त्रेधालक्षणाः, गुणाश्शमदमादयः । वेदानां वेदषडङ्गानां च पारगास्तथा । एवं ब्रह्मसङ्घभूयस्त्वम् । अथ राजर्षिसङ्घभूयस्त्वोपदेशः--सहस्रदैरित्यादि । ऽदानमीश्वरभावश्च क्षात्रं कर्म स्वभावजम्ऽ । महर्षिकल्पैःमहर्षितुल्यवृत्तैश्च, केवलैः ऋषिभिश्च, पूर्णां तां इति पूर्वेणान्वयः । गिरि(२३)मानः ॥ २३ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे पञ्चमः सर्गः
 </details>
 </details>

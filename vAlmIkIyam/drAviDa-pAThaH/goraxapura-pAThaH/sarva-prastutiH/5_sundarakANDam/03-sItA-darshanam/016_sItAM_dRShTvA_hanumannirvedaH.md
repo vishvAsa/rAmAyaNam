@@ -41,6 +41,12 @@ Praising the praiseworthy Sītā and Rāma who delights through his virtues, tea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 1–3)</summary>
+
+Then, all his thoughts on Sítá bent, 
+The Vánar chieftain made lament:
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रशस्य तु प्रशस्तव्यां सीतां तां हरिपुङ्गवः ।  
@@ -83,6 +89,11 @@ pleasing with His virtues, became immersed in thought again.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having praised that praiseworthy Sītā and Rāma, delightful for his virtues (_guṇābhirāmam_), that bull among monkeys again became absorbed in anxious thought (_cintāparaḥ_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रशस्येति । प्रशस्तव्यां प्रशंसितव्याम्
 </details>
 </details>
 
@@ -140,6 +151,22 @@ with tears.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Reflecting for a moment (_muhūrtam iva_), his eyes brimming and agitated with tears (_bāṣpaparyākulekṣaṇaḥ_), the glorious Hanumān lamented on account of Sītā.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सीतामाश्रित्य सीतामुद्दिश्य ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स इति । सीतामाश्रित्य सीतां विषयीकृत्य ।  
+स इति । सीतामाश्रित्य सीता मुद्दिश्य ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स इति । सीतामाश्रित्य सीतामुद्दिश्य
 </details>
 </details>
 
@@ -199,6 +226,22 @@ with grief, destiny is indeed difficult to withstand."
 
 “If even Sītā—worthy of honor from Lakṣmaṇa who is disciplined by his elders (_guruvinītasya_), and dearly beloved of his elder brother [Rāma]—is afflicted with sorrow, then Time (_kālaḥ_) is truly insurmountable (_duratikramaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गुरुभिर्विनीतस्य शिक्षितस्य लक्ष्मणस्य । गुरुप्रिया । गुरो रामस्य पत्नीत्वात् । तद्देव परमोपास्यत्वेनाभीष्टा सीतायोनिजा निःसीमपातिव्रत्या रामपत्न्यपि यदि दुःखार्ता दुःखपीडिता, तर्हि कालो दुरतिक्रम इति हि निश्चितमित्यर्थः । दुःखोपायघटकत्वस्य काल एव प्रसिद्धत्वादिति भावः । ननु न दुःखं सुखं वा कालमात्रजन्यम्, कर्मानुष्ठानवैफल्यापत्तेः । तत्सापेक्षकालजन्यत्वेऽपीश्वरावतारसीतारामयोः कर्माभावात्कथं दुःखमिति चेन्न । वस्तुतस्तु तयोर्दुःखाभावेऽपि लोकानुग्रहाय गृहीतमनुष्यदेहयोस्तेषां मनुष्यत्वाभावबुद्धिप्रतिबन्धाय नटवद्व्यवहारमभिनयतोः सुखदुःखादिकालिकमुखविकासाद्यभिनयेन तन्मायामोहितस्यैव देवांशस्य हनूमतोऽभिनीतकार्यदर्शनेन तत्कारणानुमानाद्दुःखार्त्तवायोक्तेः सामञ्जस्यात् । यथा च परेणोद्बोधनं विना हनूमतः स्वबलपराक्रमांशे मोहः, तथानयोर्भगवत्स्वरूपत्वे इदानीं तस्य मोह इति वक्तुं शक्यत्वात् । पश्चात्तु भगवदिच्छयैव तस्य तयोः स्वरूपज्ञानेऽपि न किंचिदवद्यम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मान्येति । गुरुविनीतस्य गुरुभिः शिक्षितस्य । जीवतीति चित्रमेवेत्यर्थः ।  
+गुरुविनीतस्य गुरुभिः शिक्षितस्य । गुरुप्रिया रामप्रिया । सीतापि सं०–गुरुविनीतस्य बहुनम्रस्य लक्ष्मणस्य गुरुप्रिया ज्येष्ठभ्रातृभार्या मान्या । यद्वा गुरुविनीतस्य ब्रह्मादे–
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गुरुविनीतस्य गुरुभिः शिक्षितस्य । गुरुप्रिया रामप्रिया । सीतापि यदि दुःखार्ता, कालो दुरतिक्रमो हि, सकलजगद्रक्षकरामलक्ष्मणगुप्तायाः सीताया ईदृशं दुःखं प्राप्तं यतः अतः कालो दुरतिक्रम एवेत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -210,6 +253,21 @@ with grief, destiny is indeed difficult to withstand."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 4–7)</summary>
+
+'The queen to Ráma's soul endeared, 
+By Lakshman's pious heart revered,
+
+Lies here,--for none may strive with Fate, 
+A captive, sad and desolate.
+
+The brothers' might full well she knows, 
+And bravely bears the storm of woes,
+
+As swelling Gangá in the rains 
+The rush of every flood sustains.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -252,6 +310,28 @@ in the rainy season."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Knowing the resolute enterprise (_vyavasāyajñā_) of Rāma and of wise Lakṣmaṇa, the noble lady is not excessively agitated (_nātyarthaṃ kṣubhyate_), like the Gaṅgā at the onset of the rain-clouds.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नन्वेवंविधदुःखातिशये जीवनहानिरेव स्यादत आह—रामस्येति । सलक्ष्मणो राम एवंविधे दुर्गे स्थितामपि मां दिव्यास्त्रैः समुद्रमपि येनकेनाप्युपायेनोल्लङ्घ्यागत्यात्रायास्यतीति तस्य व्यवसायज्ञा पराक्रमज्ञा सती नात्यन्तं क्षुभ्यते । नैराश्यमूलकं प्राणत्यागसंपादकं क्षोभं न प्राप्नोतीत्यर्थः । जलदागमे वर्षाकालेऽपि गङ्गा यथेतरक्षुद्रनदीवद्धुर्धरवेगं न प्राप्नोति तद्वत् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एवं दृष्ट्वा मलिनसंवीतत्वोपवासकृशत्वशोकध्यानपरायणत्वादिपतिव्रताधर्मयुक्तां सीतां दृष्ट्वा हृष्टः सन् मनसा रामं जगाम स्मार । तं प्रभुं बुद्धिस्थं रामं प्रशशंस च पुनःप्राप्त्युपयुक्तपतिव्रताधर्मनिष्ठत्वदर्शनात् भाग्योत्तरो राम इत्यस्तौषीत् । यद्वा एतादृशसौन्दर्यवतीं सीतां दृष्ट्वा एतद्विरहितस्य महान् शोकः प्राप्तः अतः युक्तमेव कृतवान् राम इत्यस्तौषीत् ।  
+५५ ॥ इति श्रीगोविन्द० श्रीरामायण० शृङ्गारतिलकाख्याने सुन्दरकाण्डव्याख्याने पञ्चदशः सर्गः ।  
+१५ ॥ प्रशस्य इत्यादि । प्रशस्तव्यां प्रशंसितव्याम् । रामं सीतां च प्रशस्येति । अस्या देव्या इत्यादिनोभयोरपि प्रशंसितत्वात् ।  
+५४ ॥ एवं मलिनसंवीतत्वोपवासकृशत्वशोकध्यानपरायणत्वादिपतिव्रताधर्मयुक्तां सीतां दृष्ट्वाहृष्टस्सन् मनसा रामं जगाम स्मार । तं प्रभुं बुद्धिस्थं रामं प्रशशंस च । पुनःप्राप्युपयुक्तपतिव्रताधर्मनिष्ठत्व दर्शनात् भाग्योत्तरो राम इत्यस्तौषीदिति भावः ।  
+५५ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां पञ्चदशः सर्गः ।  
+१५ ॥ प्रशस्येति । प्रशस्तव्यां प्रशंसितव्याम् ।  
+रामस्येति । व्यवसायज्ञा स्वयत्नं विहाय तद्रचवसायमेव प्रेक्षमाणा ऽएतद्व्रतं मम । अप्यहं जीवितं जह्याम्ऽ इत्येवं रामव्यवसायं जानन्तीत्यर्थः । लक्ष्मणस्य च धीमतः रामे मायामृगानुसारिण्यपि मारीचोऽयमिति तदानीमपि निश्चितवतो लक्ष्मणस्य । यद्वा सर्वेश्वराद्प्याश्रितसंरक्षणे समुद्युक्तस्य । नात्यर्थं क्षुभ्यते अत्यर्थमिति क्षोभाभावविशेषणम्, क्षोभविशेषणत्वे यत्किचित्क्षोभः प्रातः स्यात् । सत्तानाशकाले प्रातेऽपि क्षोभलेशरहितेत्यर्थः । देवी रामेण शिरसा बोढव्यवाह्भ्यवती । गङ्गेव जलदागमे, क्षोभहेतौ सत्यपि यथा गङ्गा न क्षुभ्यते तथेत्यर्थः ।  
+व्यवसायज्ञा अभिप्रायज्ञा, पराक्रमज्ञेत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+व्यवसायज्ञा अभिप्रायज्ञा, पराक्रमज्ञेत्यर्थः
 </details>
 </details>
 
@@ -307,6 +387,24 @@ pedigree and characteristics this black-eyed Seetha is also suited to Him."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Rāghava deserves Vaidehī, who matches him in disposition, age, and conduct (_tulyaśīlavayovṛttām_) and equals him in noble lineage and auspicious marks (_tulyābhijanalakṣaṇām_); and this dark-eyed lady deserves him.”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तुल्यशीलवयोवृत्तां रामतुल्यस्वभाववयश्चारित्राम् । अभिजनः कुलम् । लक्षणं सामुद्रिकोक्तम्, अतएव सीताया रामस्य पुरुषान्तरे ऽन्यन्तरे चाप्रवृत्तिः स्वभावमूलेति सूचितम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तुल्येति । तुल्यशीलवयोवृत्ताम्, शीलं स्वभावः, "अस्या देव्या मनस्तस्मिन्तस्य चास्यां प्रतिष्ठितम्" इति प्रकियया तुल्यस्वभावाम् । तुल्यवयस्काम् षोडशवार्षिकस्य द्वादशवार्षिकी तुल्या अन्यथा वैरस्यापत्तेः शास्त्रविरोधाच्च । अत एव विष्णुः–"वर्षैरेकगुणां भार्यामुद्वहेत् त्रिगुणो वरः । द्विचतुर्वर्षोऽष्टवर्षा वा वयोमात्रावरा च या ॥ " इति । तुल्यवृत्ताम् "दोषो यद्यपि तस्य स्यात् सतामेतदगर्हितम्" इति रामवृत्तम्, "पापानां वा शुभानां वा वधार्हाणां प्लवंगम । कार्यं करुणमार्येण न कश्चित्नापराध्यति ॥ " इत्युक्तवत्यास्सीताया वृत्तेन तुल्यम् । तुल्यश्छन्दो यदि दुःखार्ता, कालो दुरतिक्रमो हि, सकलजगद्रक्षकरामलक्ष्मणगुप्ताया सीताया ईदृशं दुःखं प्रातं यतः अतः कालो दुरतिक्रम एवेत्यर्थः ।  
+तुल्यशीलवयोवृत्तां रामानुरूपस्वभाववगश्चारित्राम् । लक्ष्मणस्य चेति व्यधिकरणषष्ठ्यौ । सर्वमान्या यदि सीता दुःखार्ता सेवाभूत् । हि यतः ततः कालो हि दुरतिक्रमः । देव्या देवेन च स्वसमयावनाय कालो दुरतिक्रमः अनुरूपस्वपराक्रमं इव दर्शित इति भावः । यद्वा सुखार्हापि यद्दुःखार्त्तवदात्मानं दर्शयामास स हि ततः कालः रावणमृत्युः दुरतिक्रमः अनुरूपः रावणेनेति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तुल्यशीलवयोवृत्ता रामानुरूपस्वभाववयश्चारित्रा । तुल्याभिजनलक्षणा अभिजनं कुलम्, लक्षणं सामुद्रिकोक्तम् ॥ ५।१६।५,६ ॥
+
+अस्या हेतोः अनया हेतुनेत्यर्थः
 </details>
 </details>
 
@@ -365,6 +463,16 @@ Hanuma went by heart to Sri Rama spoke these words also.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding her shining like fresh gold (_navahemābhām_), like Śrī herself beloved of the world, he went in thought (_manasā_) to Rāma and spoke this word:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मनसा रामं जगाम । अस्याः स एवानुरूप इति सस्मारेत्यर्थः । नवहेमाभाम् । नवां तरुणीं हेमाभां चेत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गुरुप्रिया रामप्रिया । कालो हि दुरतिक्रमः कालो दुरतिक्रम एवेत्ययमर्थः सिद्धो भवतीत्यर्थः । हिशब्दोऽवधारणे अव्ययानामनेकार्थत्वात् । जगद्रक्षकरां लक्ष्मणगुप्तायास्सीताया अपि यदीदृशं दुःखं प्रातं तदा कालो दुरतिक्रम एवेति भावः ।
 </details>
 </details>
 
@@ -429,6 +537,19 @@ also equalling Ravana in strength has been felled."
 
 “For the sake (_hetoḥ_) of this wide-eyed lady, Vālin of mighty strength was slain, and Kabandha, equal to Rāvaṇa in prowess (_rāvaṇapratimo vīrye_), was struck down.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्या हेतोः । सर्वात्मना स्वसदृश्याः प्राप्त्यर्थमित्यर्थः ।
+
+दूषणान्तरक्षोनिपातश्चैतदासक्त्या शूर्पणखानिरासमूलत्वादन्वेषणप्रतिबन्धसंभावनामूलकत्वाच्चैतन्मूल एव । शम्बरोऽयं
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अस्या हेतोरिति । "सर्वनाम्नस्तृतीया च" इति षष्ठी । अनया हेतुनेत्यर्थः ॥ ७-१० ॥ ऐश्वर्यमिति । अस्या निमित्ते "निमित्तकारणहेतुषु सर्वासां प्रायदर्शनम्" इति षष्ठी सप्तम्यर्थे । अस्यां निमित्ते सत्यामित्यर्थः ।  
+अस्या हेतोः अनया हेतुनेत्यर्थः ॥ ७--१० ॥ ऐश्वर्यमिति । अस्या निमित्त इति सप्तम्यर्थे षष्ठी । अस्यां निमित्तभूतायां सत्यामित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -440,6 +561,12 @@ also equalling Ravana in strength has been felled."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Her lord, for her, fierce Báli slew, 
+Virádha's monstrous might o'erthrew,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -498,6 +625,12 @@ And the terrifyingly valiant _rākṣasa_ Virādha was slain in battle (_saṃkh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For her the fourteen thousand slain 
+In Janasthán bedewed the plain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -565,6 +698,13 @@ great glory also has been killed in war."
 
 **10:** Khara too was slain in battle, Triśiras was felled, and Dūṣaṇa of great fiery energy [was slain] by Rāma, knower of the Self (_viditātmanā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सीतामेवमेवंगुणां तथा मलिनवासःसंवीतत्वोपवासकृशत्वशोकध्यानपरायणत्वादिपातिव्रत्यधर्मवतीं दृष्ट्वा हृष्टः सन्मरामं सस्मार, स्मृतं च तं प्रशशंस । एवं पातिव्रत्यगुणवत्पत्नीलाभेन भाग्योत्तरो रामः । ईदृश्या वियोगेनेदृशी पीडा, ईदृशीप्राप्तय उद्यमश्चोचित एवेति । चात्सीतां च प्रशशंस । बलवता भव्येन प्रभुउणा हृतापि यैवं पातिव्रत्यात्तदेषैव सर्वोत्तमेत्येवं प्रशशंस ।  
+५४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्डे पञ्चदशः सर्गः ।  
+१५ ॥ सीतां प्रशस्य । प्रशंसा च प्रागुक्तरूपा । चिन्तापरः । सीताविषयदुःखेनेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -576,6 +716,15 @@ great glory also has been killed in war."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 11–14)</summary>
+
+And if for her Ikshváku's son 
+Destroyed the world 'twere nobly done.
+
+This, this is she, so far renowned, 
+Who sprang from out the furrowed ground,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -615,6 +764,11 @@ by the world."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And on her account (_asyā nimitte_), the world-renowned Sugrīva obtained the sovereignty over the monkeys (_aiśvaryaṃ vānarāṇām_), guarded by Vālin and hard to win.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्या निमित्ते । सप्तम्यर्थे षष्ठी । अस्यां निमित्तभूतायां सत्यामित्यर्थ इति तीर्थः ।
 </details>
 </details>
 
@@ -734,6 +888,24 @@ universe it is fair, this is my opinion."
 
 “Even if Rāma should overturn (_parivartayet_) the earth bounded by the oceans, and the entire universe too, for her sake, my conviction is that it would be altogether fitting (_yuktam ity eva me matiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिवर्तयेद्धेरात्तरं कुर्यात् । संहरेदिति यावत् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+परि  
+रामः मेदिनीं किंच जगच्च,
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऐश्वर्यमिति । अस्यां निमित्त इति सप्तम्यर्थे षष्ठी । अस्यां निमित्तभूतायां सत्यामित्यर्थः ॥ ५।१६।११,१२ ॥
+
+रामः मेदिनीं किञ्च जगच्च, सर्वलोकानपीत्यर्थः । अस्याः कृते सीतार्थं परिवर्तयेद्यदि अधरोत्तरां कुर्यात्, संहरेदित्यर्थः । युक्तमित्येव मे मतिरिति सम्बन्धः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -789,6 +961,16 @@ kingdom of three worlds will not approach a sixteenth part of Seetha."
 
 Whether it be sovereignty over the three worlds or Sītā, Janaka&#x27;s daughter—the entire sovereignty of the three worlds (_trailokyarājyaṃ sakalam_) could not equal a sixteenth part (_kalām_) of Sītā!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं मतेर्युक्तत्वमुपपादयति—राज्यं वेति । त्रैलोक्यराज्यसीताप्राप्त्योः कतरदुत्कृष्टमिति विचारे आद्यं द्वितीयकोटिशतांशेन सादृश्यमपि नार्हतीत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+राज्यमुत्कृष्टं वा सीता उत्कृष्टा वा ? इति विचार्यमाणे सतीति शेषः । कलां लेशम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -800,6 +982,12 @@ Whether it be sovereignty over the three worlds or Sītā, Janaka&#x27;s daughte
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 15–16)</summary>
+
+Child of the high-souled king whose sway 
+The men of Mithilá obey;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -819,6 +1007,17 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 She is that Sītā, firm in her vow to her husband (_bhartṛdṛḍhavratā_), daughter of the high-souled, righteous-natured Janaka, king of Mithilā (_maithilarājasya_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भर्तृ दृढव्रता भर्तरि दृढव्रता । केदारपांसुभिः यज्ञक्षेत्रपांसुभिः ।  
+भर्तृदृढव्रता भर्तरि दृढव्रता ॥ १५-१८ ॥ भर्तृस्नेहबलात्कृता भर्तुः स्नेहबलाज्जीवतीत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भर्तृदृढव्रता भर्तरि दृढव्रता
 </details>
 </details>
 
@@ -896,6 +1095,15 @@ She arose after cleaving the earth (_medinīṃ bhittvā_) in a consecrated fiel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The glorious lady wooed and won 
+By Das'aratha's noblest son;
+
+And now these sad eyes look on her 
+Mid hostile fiends a prisoner.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विक्रान्तस्यार्यशीलस्य संयुगेष्वनिवर्तिनः ।  
@@ -938,6 +1146,16 @@ the battle."
 
 She is the illustrious eldest daughter-in-law (_snuṣā ... jyeṣṭhā_) of King Daśaratha—valiant, of noble conduct (_āryaśīlasya_), and never retreating in battles (_saṃyugeṣv anivartinaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आर्यशीलस्य पूज्यशीलस्य । अनेन महाकुलीनपाणिग्रहणं दर्शितम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आर्य शीलस्य श्रेष्ठस्वभावस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -949,6 +1167,12 @@ She is the illustrious eldest daughter-in-law (_snuṣā ... jyeṣṭhā_) of K
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 18–19)</summary>
+
+From home and every bliss she fled 
+By wifely love and duty led,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -990,6 +1214,11 @@ of demonesses."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 She is that beloved wife (_dayitā bhāryā_) of Rāma—knower of _dharma_, grateful, and knower of the Self—now fallen under the power of _rākṣasīs_ (_rākṣasīvaśam āgatā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यच्छ्रेषतयैव प्राशस्त्यं दर्शितं तस्य कालस्य दुरतिक्रमत्वमाह—इयं सेति । राक्षसीवशमागता । कालप्राबल्यादिति भावः । ‘फलमत उपपत्तेः’ इति व्याससूत्रेणापि कालात्मनो भगवत एव कर्मफलप्रापणसामर्थ्य दर्शितम् ।
 </details>
 </details>
 
@@ -1035,6 +1264,23 @@ _________________
 
 “Having abandoned all royal pleasures (_sarvān bhogān parityajya_), impelled by the force of love for her husband (_bhartṛsnehabalāt kṛtā_), and taking no thought of hardships, she entered the desolate forest (_nirjanaṃ vanam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भर्तृस्नेहबलात्कृता बलात्प्रवर्तिता ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सर्वान् भोगान्, भुज्यन्ते इति भोगाः शुकसारिकाकन्दुकप्रभृतिभोगसाधनानि मातृप्रभृतींश्च । परित्यज्य परि विशेषेण पुनस्तत्राश्लेशं विनैव त्यक्त्वा । अयं च परित्यागो न स्ववशेनेत्याह भर्तृस्नेहबलात्कृता । अभिमतविषयस्नेहातिरेकस्तादितरमाखिलमपि त्याजयति हि । त्यक्तेषु स्मरणाभावेऽपि गन्तव्यदेशीयदुःखं वा किं स्मरति? नेत्याह अचिन्तयित्वा दुःखानि । रामातिरिक्तवस्त्वनुभवे हि दुःखानुभवसम्भावनेति भावः । प्रविष्टा निर्जनं वनम्, भोगस्यैकान्तस्थलमिति ह्यस्या हृदि लग्नमिति सर्वलोकानपीत्यर्थः । अस्याः कृते सीतार्थं परिवर्तयेद्यदि अधरोत्तरां कुर्यात्, संहरेदित्यर्थः । युक्तमित्येव मे मतिरिति सम्बन्धः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भर्तृस्नेहबलात्कृता भर्तुः स्नेहबलाज्जीवतीत्यर्थः ॥ ५।१६।१९,२० ॥
+
+यातनां तीव्रवेदनाम् । अनर्थानामभागिनी आपदामनर्हा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1046,6 +1292,14 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And heedless of a wanderer's woes, 
+A life in lonely forests chose.
+
+This, this is she so fair of mould.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1071,6 +1325,11 @@ _________________
 
 Contented with fruits and roots (_saṃtuṣṭā phalamūlena_) and intent on serving her husband (_bhartṛśuśrūṣaṇāparā_), she experienced supreme delight (_parāṃ prītim_) even in the forest, just as in her palace.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भर्तृशुश्रूषणपरा । सन्नन्तात्स्वार्थे णिचि ‘ण्यासश्रन्थ-’ इति युच् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1082,6 +1341,15 @@ Contented with fruits and roots (_saṃtuṣṭā phalamūlena_) and intent on s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whose limbs are bright as burnished gold. [^gr5_5_16_p1_n1]
+
+[^gr5_5_16_p1_n1]: Sítá 'not of woman born,' was found by King Janak as be was turning up the ground in preparation for a sacrifice, See Book II. Canto CXVIII.
+
+Whose voice was ever soft and mild. Who sweetly spoke and sweetly smiled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1126,6 +1394,17 @@ a smiling talk, not suited to misfortunes - that this Seetha is bearing all this
 
 That very lady of golden-hued limbs (_kanakavarṇāṅgī_), ever speaking with a gentle smile (_nityaṃ susmitabhāṣiṇī_), now endures this torment (_yātanām_), though wholly undeserving of calamities (_anarthānām abhāginī_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्ववदेवाह—सेयमिति । यातनां राक्षसीभिः संपाद्यमानतीव्रदुःखम् । अनर्थानामापदाम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वर्तयेत् अधरोत्तरां कुर्यात् । अस्याः कृते एतदर्थम् । जगच्चापि, न केवलं मेदिनीं सर्वलोकानपि परिवर्तयेदित्यर्थः ।  
+यातनां तीव्रवेदनाम् । अनर्थानामभागिनी आपदामनर्हा त्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1137,6 +1416,15 @@ That very lady of golden-hued limbs (_kanakavarṇāṅgī_), ever speaking with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 22–28)</summary>
+
+O, what is Ráma's misery! how 
+He longs to see his darling now!
+
+Pining for one of her fond looks 
+As one athirst for water brooks.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1180,6 +1468,16 @@ like a thirsty one for a place where water is available freely."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Rāghava longs to behold (_draṣṭum icchati_) this lady endowed with noble virtue (_śīlasampannām_), ravaged by Rāvaṇa, just as a man parched with thirst (_pipāsitaḥ_) longs for a wayside water-pavilion (_prapām iva_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शीलसंपन्नामीदृशदुःखेऽपि चारित्र्यप्रच्यवरहिताम् । प्रमथितां प्रमथितामपि । प्रपां पानीयशाला ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रपां पानीयशालिकाम् । "प्रपा पानीयशालिका" इत्यमरः ।
 </details>
 </details>
 
@@ -1300,6 +1598,23 @@ with Sri Rama."
 
 “Deprived of desirable pleasures (_kāmabhogaiḥ parityaktā_) and bereft of her kinsfolk (_hīnā bandhujanena ca_), she sustains her own body (_dhārayaty ātmano deham_), yearning solely for reunion with him (_tatsamāgamakāṅkṣiṇī_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+काम्यन्त इति कामाः, भुज्यन्त इति भोगाः स्रक्चन्दनादयः, तैस्त्यक्ता । तत्समागमकाङ्क्षिणी । ‘एति जीवन्तमानन्दो नरं वर्षशतादपि’ इति न्यायेनेति भावः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+काम्यन्त इति कामाः ते च ते भोगाश्च स्रक्चन्दनादयः तैः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रपां पानीयशालाम् ॥ ५।१६।२२,२३ ॥
+
+कामेति । कामभोगैः काम्यन्त इति कामाः ते च ते भोगाः स्रक्चन्दनादयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1353,6 +1668,16 @@ only on Sri Rama - this is sure."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 She sees neither the _rākṣasīs_ nor these trees laden with blossoms and fruits (_puṣpaphaladrumān_); with her heart fixed on one alone (_ekasthahṛdayā_), surely she beholds only Rāma (_rāmam evānupaśyati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राक्षस्यः । राक्षसीरित्यर्थः । एकस्मिंल्लक्ष्ये तिष्ठति तादृशं हृदयं यस्याः सा । किं तदेकं लक्ष्यं तत्राह—नूनं राममेवेति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नैषा पश्यति राक्षस्यः राक्षसीर्न पश्यति । नेमान् पुष्पफलद्रुमान्, रामविरहक्लेशातिशयेन राक्षसीदर्शनवत् सुपुष्पफलवतां द्रुमाणामपि दर्शन मस्यः असह्यमित्यर्थः । एकस्थहृदया एकाग्रचित्ता । राममेवानुपश्यति ध्यायतीत्यर्थः । रामागमनसंभावनावती दिशोऽवलोकयतीति वार्थः । यद्वा निरन्तरेण रामानुभवेन परिसरवर्तीं कोऽपि पदार्थो न दृष्टिपथं गच्छतीत्यर्थः ॥ २५-२७ ॥ इमामिति । असितः केशान्तः यस्यास्ताम् । केशानामग्रे नैल्यं
 </details>
 </details>
 
@@ -1411,6 +1736,11 @@ deserving of decoration, is not looking charming without Sri Rama."
 
 A husband is indeed a woman&#x27;s supreme adornment (_paraṃ śobhanam_), surpassing even jewels (_bhūṣaṇād api_); bereft of him, though worthy of every adornment (_śobhanārhā_), she does not shine.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राममेवेत्यत्र बीजमाह—भर्ता नामेति । शोभनं शोभा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1464,6 +1794,18 @@ and not being depressed by sorrow."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The lord Rāma accomplishes what is hard to do (_duṣkaraṃ kurute_) in that, bereft of her, he sustains his own body and does not sink down in sorrow (_na duḥkhenāvasīdati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतदेकहृदयत्वज्ञानादेव रामः प्रभुर्यज्जीवनरूपं दुःखैनावसादनाभावरूपं च दुष्करं कुरुते ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+राक्षस्यः राक्षसीः । एकस्थहृदया एकाग्रचित्ता ॥ ५।१६।२५,२६ ॥
+
+प्रभुः रामः अनया हीनः सन् आत्मनो देहं धारयति शोकेन नावसीदतीति च यत् एतत् दुष्करं कुरुत इति सम्बन्धः
 </details>
 </details>
 
@@ -1523,6 +1865,11 @@ my mind also is gloomy."
 
 Knowing (_jñātvā_) this lady with dark locks of hair (_asitakeśāntām_) and eyes resembling hundred-petalled lotuses (_śatapatranibhekṣaṇām_)—who deserves happiness—to be thus afflicted, even my mind is deeply distressed (_mamāpi vyathitaṃ manaḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इमामिति । ममापि, किमुत परमदयालो रामस्येति भावः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1542,6 +1889,15 @@ Grieving that Sītā is guarded by hideous rākṣasīs like a frost-blighted lo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 29–32)</summary>
+
+Absorbed in woe the lady sees 
+No Rákshas guard, no blooming trees.
+
+Her eyes are with her thoughts, and they 
+Are fixed on Ráma far away.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1595,6 +1951,12 @@ and Lakshmana, that Seetha now is being guarded by ogresses with crooked eyes at
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “She who is patient as the earth (_kṣitikṣamā_), with eyes resembling lotus blossoms (_puṣkarasaṃnibhekṣaṇā_), and who was once protected by Rāghava and Lakṣmaṇa, is now guarded at the root of a tree (_vṛkṣamūle_) by _rākṣasīs_ with deformed eyes (_vikṛtekṣaṇābhiḥ_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भावः ।  
+क्षितिरिव क्षमा क्षान्त्यर्थस्याः सा क्षितिक्षमा ।
 </details>
 </details>
 
@@ -1659,6 +2021,17 @@ obtained a pitiable condition like a chakravaka bird without a companion."
 
 Bereft of radiance like a lotus pond blighted by frost (_himahatanalinīva naṣṭaśobhā_), tormented by a relentless succession of calamities (_vyasanaparamparayā_), and like a _cakravākī_ bird separated from her mate (_sahacararahiteva_), Janaka&#x27;s daughter has fallen into a pitiable state (_kṛpaṇāṃ daśām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रद्युम्नहतादन्य एव । महेन्द्रपदेन तत्तुल्यप्रद्युम्ने लक्षणा वा ।  
+१४ ॥ आधिक्यमेवोपपादयति—इयमिति । अनेन कुलम्, भर्तृदृढव्रतेत्यनेन चारित्र्यातिशयः । मेदिनीं भित्त्वेत्यनेनायोनिनतयामानुषदिव्यरूपत्वं दर्शितम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हिमहतेति । हिमहतेति विशेषणेन नलिन्याः पूर्वं बहुकालशोभितत्वं सिद्धम्, तद्वन्नष्टशोभा द्वादशवर्षं निष्प्रतिबन्धं भोगान् भुञ्जानाया आगन्तुको हि विश्लेपः तेन हि नष्टशोभेत्युक्तम् । व्यसनपरम्परया विरह इव संश्लेषोपि मध्ये मध्ये नागत्य निवृत्तः व्यसनमेव नैरन्तर्येण वृत्तम् । अतिपीडचमाना अतिक्रम्य पीड्यमाना, आश्रयानुरूपं व्यसनमनुभवन्तीत्यर्थः । सहचररहितेव चक्रवाकी लाभकाल मवगम्य दुःखं सोढुमसमर्था । चक्रवाकीसाम्येनायमर्थो लभ्यते-सा हि रात्रि विरामकालं प्रबुध्य दुःखं सोढुमदक्षेति प्रसिद्धम् । जनकसुता एवं व्यसनं भविष्यतीति ज्ञात्वा न संवर्धिता, केवलं सुखसंवर्धितेत्यर्थः । कृपणां दशां प्रपन्ना । पूर्वोक्तनलिन्यादिकं नोपमानं भवितुमर्हति । किञ्चिदुक्तिमात्रम् । वाङ्मनसापरिच्छेद्यां दुर्दशां प्राप्तेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1718,6 +2091,24 @@ of snow the risen up moon also with thousands of rays is causing grief."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 These _aśoka_ trees with tip-branches bowed down by blossoms (_puṣpāvanatāgraśākhāḥ_) truly generate intense sorrow (_śokaṃ dṛḍham_) for her; and with the passing of winter (_himavyapāyena_), the cool-rayed moon (_śītaraśmiḥ_) of manifold thousand rays has risen on high.”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये सुन्दरकाण्डे षोडशः सर्गः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हिमव्यपायेन वसन्तेन । नैकसहस्ररश्मिरभ्युत्थितः । मन्दरश्मिः सूर्यापेक्षया मन्दकरः, चन्द्र इति यावत् । शोकं किमुत परमदयालो रामस्येति भावः ।  
+अशोकाः शोकं जनयन्ति । हिमव्यपायेन नैकसहस्ररश्मिः मन्दरश्मिश्च अतीक्ष्णरश्मिः, शीतांशुरिति यावत् । अभ्युत्थितः सन्, शोकं जनयतीति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+क्षितिरिव क्षमा क्षान्तिर्यस्याः सा क्षितिक्षमा ॥ ५।१६।२९,३० ॥
+
+अशोकाः शोकं जनयन्ति । हिमव्यपायेन नैकसहस्ररश्मिः मन्दरश्मिश्च अतीक्ष्णरश्मिः, शीतांशुरिति यावत् । अभ्युत्थितः सन्, शोकं जनयतीति शेषः
 </details>
 </details>
 
@@ -1789,6 +2180,18 @@ The mighty one, the best among vanaras, quick one, Hanuma thus observed the subj
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having pondered this matter thus (_ity evam artham anvavekṣya_) and arrived at the firm conviction (_jātabuddhiḥ_), “This is indeed Sītā!”, the mighty, swift bull of monkeys took refuge in that tree and sat down (_niṣasāda_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स्त्रीणां दुर्लभम् । अतस्तदेवाह असितकेशान्तां गुडालकावृतस्यापि व्यामोहकरीम् । शतपत्रनिभेक्षणां यद्यप्यियमसितेक्षणा तथापि संस्थानविशेषे उपमेयम् । कमलपत्राक्षस्यापि व्यामोहदायिनीम् । सुखार्हां रामोत्सङ्गे स्थातुमर्हाम् । दुःखितां राक्षसीमध्ये स्थितां दृष्ट्वा ममापि व्यथितं मनः, शाखामृगस्य ममापि मनो व्यथितम्, किमुत परमदयालो रामस्येति भावः । शोकहर्षयोरपदृस्य ममापि मनो व्यथितम् किंपुनः कामिन इति वा ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इत्येवमिति । सीतेयमित्येव इयं सीतैवेति जातबुद्धिः तामेव बुद्धिं संश्रित्य ततः परानुष्ठेयचिकीर्षया शिंशपावृक्षा एव निषसाद । तद्रात्रिशेषं परदिनं च स्थित इत्यर्थः । एवंच सरावणान्तःपुरा सर्वापि लङ्का यामत्रयेण समुद्रलङ्घनदिनरात्रावेव विचिता । तुर्ये यामे अशोकवनिकाप्रवेश इति बोध्यम्
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां षोडशः सर्गः
 </details>
 </details>
 

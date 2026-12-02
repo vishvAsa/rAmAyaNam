@@ -50,6 +50,11 @@ Having dismissed his companions and resolved upon his course, Rāma dispatches t
 
 Having dismissed the company of his friends (_visṛjya tu suhṛd-vargam_) and resolved in his mind (_buddhyā niścitya_), Rāghava spoke these words to the doorkeeper seated nearby (_samīpe dvāḥstham āsīnam_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निश्चित्येति । कर्तव्यमिति शेषः ॥ १-३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -146,6 +151,11 @@ Hearing Rāma’s command (_rāmasya vacanaṃ śrutvā_), the doorkeeper—his 
 
 Having greeted the high-souled prince with blessings of victory (_vardhayitvā_), he spoke with joined palms (_kṛtāñjaliḥ_): “The king desires to see you (_draṣṭum icchati rājā tvām_); pray go thither without delay (_gamyatāṃ tatra mā ciram_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वर्धयित्वेति । जयाशिषेति शेषः । मा चिरं विलम्बो मा भूत् ॥ ४-५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -210,6 +220,11 @@ Having greeted the high-souled prince with blessings of victory (_vardhayitvā_)
 
 Seeing Lakṣmaṇa setting out (_prayāntaṃ lakṣmaṇaṃ dṛṣṭvā_), the doorkeeper approached Bharata’s presence (_bharatam antikāt_) and, greeting Bharata there with blessings and joined palms (_vardhayitvā kṛtāñjaliḥ_), spoke:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भरतमन्तिकात् भरतस्यान्तिकमित्यर्थः । गत्वेति शेषः । कृताञ्जलिः । भरतायेति शेषः ॥ ६-७ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -248,6 +263,11 @@ Hearing Rāma’s summons, Bharata leaps from his seat and hurries on foot, whil
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —bowing low in humility (_vinayāvanato bhūtvā_)—“The king desires to see you (_rājā tvāṃ draṣṭum icchati_)!” Hearing from the doorkeeper those words sent by Rāma (_vacaḥ śrutvā dvāḥsthād rāma-samīritam_), Bharata—
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उत्पपात उत्थाय जगाम ॥ ८-१० ॥
 </details>
 </details>
 
@@ -342,6 +362,11 @@ Hearing Rāma’s summons, Bharata leaps from his seat and hurries on foot, whil
 
 “For Lakṣmaṇa has already gone (_gato hi lakṣmaṇaḥ pūrvam_), and the greatly renowned Bharata too (_bharataś ca mahāyaśāḥ_)!” Hearing his words (_śrutvā tu vacanaṃ tasya_), Śatrughna, rising from his splendid seat (_paramāsanāt_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शिरसा धरणीं प्राप्य रामाय वन्दित्वेत्यर्थः ॥ ११-१२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -426,6 +451,11 @@ _________________
 
 **13:** “Usher the princes into my presence in haste (_praveśaya kumārāṃs tvaṃ mat-samīpaṃ tvarānvitaḥ_); in them abides my life (_eteṣu jīvitaṃ mahyam_), for they are my dear vital breaths (_ete prāṇāḥ priyā mama_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मह्यं ममेत्यर्थः ॥ १३-१४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -487,6 +517,11 @@ Summoned by the lord of men (_ājñaptās tu narendreṇa_), those princes of In
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding his face (_dṛṣṭvā mukhaṃ tasya_), like the moon seized by an eclipse (_sa-grahaṃ śaśinaṃ yathā_) or like the sun sunk into twilight, bereft of radiance (_sandhyāgatam ivādityaṃ prabhayā parivarjitam_)—
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सग्रहं सोपरागम् ॥ १५-२० ॥
 </details>
 </details>
 
@@ -650,6 +685,11 @@ Embracing them with both arms (_tān pariṣvajya bāhubhyām_) and raising them
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “You have mastered the meaning of the scriptures (_kṛta-śāstrārthāḥ_) and are thoroughly grounded in wisdom (_buddhyā ca pariniṣṭhitāḥ_); united together (_sambhūya_), O lords of men, you must weigh and pursue this affair of mine (_mad-artho ’yam anveṣṭavyaḥ_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कृतशास्त्रार्थाः अनुष्ठितशास्त्रार्थाः ॥ २१-२२ ॥
 </details>
 </details>
 

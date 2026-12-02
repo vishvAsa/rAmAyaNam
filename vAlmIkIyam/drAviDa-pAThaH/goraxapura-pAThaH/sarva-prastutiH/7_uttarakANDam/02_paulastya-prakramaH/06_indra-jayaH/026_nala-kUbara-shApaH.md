@@ -81,6 +81,11 @@ That valiant Ten-Necked One (_daśagrīvaḥ ... vīryavān_), together with his
 
 When the stainless moon had risen (_udite vimale candre_), matching the mountain in radiance (_tulya-parvata-varcasi_), that vast host (_sumahat sainyam_), equipped with manifold weapons and arms (_nānā-praharaṇāyudham_), fell fast asleep (_prasuptam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तुल्यपर्वतवर्चसि स्वनिविष्टकैलासवत्तुल्याभे ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -111,6 +116,11 @@ When the stainless moon had risen (_udite vimale candre_), matching the mountain
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 But Rāvaṇa of mighty prowess (_rāvaṇas tu mahāvīryaḥ_), seated upon the mountain crest (_niṣaṇṇaḥ śaila-mūrdhani_), beheld there all the delights of the peak (_dadarśa guṇāṃs tatra_), graced by the moon and flowering trees (_candra-pādapa-śobhitān_)—
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गुणान् भोगार्हधर्मान् ॥ ३ ॥
 </details>
 </details>
 
@@ -162,6 +172,11 @@ _________________
 
 **6:** And with _āragvadha_, _tamāla_, _priyāla_, and _bakula_ trees (_āragvadhais tamālaiś ca priyāla-vakulair api_)—in that woodland interior illumined by these and other trees (_etair anyaiś ca tarubhir udbhāsita-vanāntare_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कदम्बगहनैः कदम्बवनैः ॥ ४-६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -200,6 +215,20 @@ Enchanted by love-struck kinnaras, reveling vidyādharas, bell-like apsaras chor
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Where lovesick kinnaras (_kinnarā madanenārtāḥ_), impassioned and sweet-voiced (_raktā madhura-kaṇṭhinaḥ_), sang in unison (_samaṃ samprajaguḥ_) melodies that heighten the heart’s delight (_manas-tuṣṭi-vivardhanam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+४० ॥ किं चापीति । अन्यदपि प्रियमित्यर्थः ।  
+४१ ॥ ईदृशं भयं भर्तृवधसमानम् ।  
+४८ ॥ अर्थाय प्रयोजनाय कल्पयितुं साहाय्यं संपादयितुं युक्तम् । स्निग्धस्य मत्प्रेक्षया त्वयि स्निग्धस्य । भजमानस्य त्वयि जामातृभावं भजतः ।  
+४९ ॥ यथान्यायमुपचारपूर्वम् ।  
+५२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे पञ्चविंशः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रक्ताः रागयुक्ताः । मधुरकण्ठिनः मधुकण्ठध्वनयः । समं स्वस्त्रीभिरिति शेषः ॥ ७-९ ॥
 </details>
 </details>
 
@@ -298,6 +327,11 @@ _________________
 
 Shaken by the breeze (_pavana-tāḍitāḥ_), the trees shed showers of blossoms (_puṣpa-varṣāṇi muñcanto nagāḥ_) and seemed to perfume that mountain (_śailaṃ taṃ vāsayantīva_), redolent with the fragrances of Caitra and Vaiśākha (_madhu-mādhava-gandhinaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वासयन्ति अधिवासयुक्तं कुर्वन्ति । मधुमाधवगन्धिनः नित्यमेव मधुमाधवाभ्यां चैत्रवैशाखाभ्यां वसन्तमासाभ्यां गन्धिनः तत्कृतपुष्पगन्धाइत्यर्थः ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -328,6 +362,11 @@ Shaken by the breeze (_pavana-tāḍitāḥ_), the trees shed showers of blossom
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Carrying rich fragrance (_gandham ādāya puṣkalam_) steeped in honey and flower-pollen (_madhu-puṣpa-rajaḥ-pṛktam_), a pleasant breeze blew gently (_pravavau ... sukho ’nilaḥ_), inflaming Rāvaṇa’s desire (_vardhayan kāmaṃ rāvaṇasya_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मधुपुष्परजःपृक्तं मधुना मकरन्देन पुष्परजसा च संपृक्तम् ॥ ११-१४ ॥
 </details>
 </details>
 
@@ -436,6 +475,16 @@ In that very interval (_etasminn antare tatra_), adorned with celestial ornament
 
 Her limbs anointed with celestial sandalpaste (_divya-candana-liptāṅgī_), her tresses adorned with _mandāra_ blossoms (_mandāra-kṛta-mūrdhajā_), setting forth for a heavenly festival of love (_divyotsava-kṛtārambhā_), her face radiant as the full moon (_pūrṇa-candra-nibhānanā_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्दारेति । मन्दारैः कल्पवृक्षकुसुमैः कृतालंकारा मूर्धजाः कचा यस्याः सा । दिव्योत्सवाय दिव्यरत्तये कृत आरम्भो गमनरूपो यया ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मन्दारकृतमूर्धजा मन्दारपुष्पकृतालंकारकेशीत्यर्थः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -466,6 +515,16 @@ Her limbs anointed with celestial sandalpaste (_divya-candana-liptāṅgī_), he
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Bearing her eye-enchanting, full hips (_cakṣur-manoharaṃ pīnaṃ ... jaghanam_), graced with a girdle-garland (_mekhalā-dāma-bhūṣitam_), a supreme tribute to love (_rati-prābhṛtam uttamam_), and with moist decorative markings (_kṛtair viśeṣakair ārdraiḥ_) freshly fashioned from blossoms of all six seasons (_ṣaḍartu-kusumodbhavaiḥ_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रतिप्राभृतं रत्युपायनभूतम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रतिप्राभृतं रत्युपदाभूतं रतिवर्धकमित्यर्थः ॥ १६ ॥
 </details>
 </details>
 
@@ -498,6 +557,16 @@ Bearing her eye-enchanting, full hips (_cakṣur-manoharaṃ pīnaṃ ... jaghan
 
 She shone like another among the goddesses Śrī, Kānti, Dyuti, Mati, and Hrī (_babhāv anyatameva śrī-kānti-dyuti-mati-hriyām_), veiled in a dark-blue garment resembling a rain-laden cloud (_nīlaṃ satoya-meghābhaṃ vastraṃ samavakuṇṭhitā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विशेषकैर्हरिचन्दनादिकल्पितैः कपोलादिषु चित्रकैः । षडर्तुकुसुमोद्भवैः । गुण आर्षः । षडृतुकुसुम कल्पितैरलंकारैः । कान्त्या प्रत्यवयवशोभारूपसौन्दर्येण । श्रियाभरणसंपदा । द्युत्या लावण्येन कीर्त्या च । अन्यतमा । स्वार्थे तमः । अन्या श्रीरिव लक्ष्मीरिव बभावित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+षडर्तुकुसुमोद्भवैः षडृतकुसुमोद्भवैरित्यर्थः । ऋकारस्य गुणश्छान्दसः । विशेषकैरलंकारैरित्यर्थः । श्रीकान्तिद्युतिमतिह्रियां देवस्त्रीविशेषाणामन्यतमेव स्थिता । अभिसान्त्वेन नीलवस्त्रमादाय समवकुण्ठिता प्रावृतवती ॥ १७-१९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -528,6 +597,11 @@ She shone like another among the goddesses Śrī, Kānti, Dyuti, Mati, and Hrī 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 She whose face resembled the moon (_yasyā vaktraṃ śaśi-nibham_), whose lovely brows were shaped like bows (_bhruvau cāpa-nibhe śubhe_), whose thighs matched elephant trunks (_ūrū kari-karākārau_), and whose hands were tender as young shoots (_karau pallava-komalau_)—walking through the midst of the camp (_sainya-madhyena gacchantī_), she was spied by Rāvaṇa (_rāvaṇenopavīkṣitā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समवगुण्ठिता प्रावृतवती ।
 </details>
 </details>
 
@@ -599,6 +673,11 @@ Rising swiftly (_samutthāya_) under the thrall of Cupid’s shafts (_kāma-bā�
 
 “Whither are you bound, O fair-hipped one (_kva gacchasi varārohe_)? Whose fulfillment do you yourself bestow (_kāṃ siddhiṃ bhajase svayam_)? Whose hour of supreme fortune is this (_kasyābhyudaya-kālo ’yam_), that he shall enjoy you (_yas tvāṃ samupabhokṣyate_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गच्छन्तीं तां समुत्थाय करे गृहीत्वाभ्यभाषतेत्यन्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -630,6 +709,16 @@ Rising swiftly (_samutthāya_) under the thrall of Cupid’s shafts (_kāma-bā�
 
 “Who today shall drink his fill (_ko ’dya tṛptiṃ gamiṣyati_) of the nectar of your lips (_tvad-ānana-rasasyādya_), fragrant as red and blue lotuses (_padmotpala-sugandhinaḥ_), as of the immortal draught of ambrosia (_sudhāmṛta-rasasyeva_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कां सिद्धिं कस्य संभोगसिद्धिम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कां सिद्धिं कस्य भोगसिद्धिमित्यर्थः ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -660,6 +749,11 @@ Rising swiftly (_samutthāya_) under the thrall of Cupid’s shafts (_kāma-bā�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “To whose chest shall these two lovely, full, close-set breasts of yours (_pīnau śubhau bhīru nirantarau ... te kucāv imau_), resembling golden pitchers (_svarṇa-kumbha-nibhau_), grant their embrace (_kasyoras-thala-saṃsparśaṃ dāsyataḥ_)?
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुधामृतरसस्येव अमृतादमृतरसस्येवेत्यर्थः । तृप्तियोगे षष्ठी ॥ २१-३१ ॥
 </details>
 </details>
 
@@ -726,6 +820,11 @@ _________________
 
 “What male today is superior to me (_mad-viśiṣṭaḥ pumān ko ’dya_)—whether Śakra, Viṣṇu, or the Aśvins (_śakro viṣṇur athāśvinau_)? That you pass me by (_mām atītya_) to go to another, O timid one, is not seemly (_yaṃ ca tvaṃ yāsi bhīru na śobhanam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वर्गरूपिणं स्वर्गो निरतिशयसुखं तस्य रूपं यस्यास्ति । निरतिशयसुखहेतुभूत मित्यर्थः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -764,6 +863,11 @@ Boasting himself supreme lord of the three worlds, Rāvaṇa begs Rambhā to acc
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Rest here, O broad-hipped beauty (_viśrama tvaṃ pṛthu-śroṇi_), upon this fair stone slab (_śilātalam idaṃ śubham_); for in the three worlds (_trailokye_), there exists no lord other than myself (_yaḥ prabhuś caiva mad-anyo naiva vidyate_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्त्वं यासि तन्न शोभनमित्यन्वयः ।
 </details>
 </details>
 
@@ -1009,6 +1113,11 @@ Hearing the terrifying curse, Rāvaṇa checks his lust toward unwilling women, 
 
 Thus addressed, Rambhā trembled (_vepamānā_) and spoke with joined palms (_kṛtāñjaliḥ_): “Be gracious (_prasīda_)! You ought not to speak such words (_nārhase vaktum īdṛśam_), for you are my elder (_tvaṃ hi me guruḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्रैलोक्यस्य भर्तुरपि भर्ता विधाता च । तं मां भजस्वेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1071,6 +1180,11 @@ Thus addressed, Rambhā trembled (_vepamānā_) and spoke with joined palms (_k�
 
 Then Daśagrīva spoke to her (_athābravīd daśagrīvaḥ_) as she stood with head bowed down toward her feet (_caraṇādhomukhīṃ sthitām_), her hairs standing on end in terror (_roma-harṣam anuprāptām_) at the very sight of him (_dṛṣṭa-mātreṇa tāṃ tadā_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्येभ्योऽपि यदि धर्षणं प्राप्नुयां तदापि त्वया रक्ष्या, अत एवं वक्तुं नार्हसि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1104,6 +1218,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “If you were my son’s wife (_sutasya yadi me bhāryā_), then indeed you would be my daughter-in-law (_tatas tvaṃ hi snuṣā bhaveḥ_)!” “Indeed it is so!” (_bāḍham ity eva_)—thus Rambhā spoke in reply to Rāvaṇa (_prāha rāvaṇam uttaram_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चरणाधोमुखीं चरणावलोकनेनाधोमुखतया स्थिताम् ।
 </details>
 </details>
 
@@ -1147,6 +1266,16 @@ _________________
 
 “By dharma I am the wife of your son, O bull among rākṣasas (_dharmatas te sutasyāhaṃ bhāryā rākṣasa-puṅgava_): the son dearer than life itself (_putraḥ priyataraḥ prāṇaiḥ_) to your elder brother Vaiśravaṇa (_bhrātur vaiśravaṇasya te_), famed throughout the three worlds as Nalakūbara (_vikhyātas triṣu lokeṣu nalakūbara ity ayam_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुतस्य । इन्द्रजित इत्यर्थः ।
+
+मकरन्देन । पुष्परजसा पृक्तं मिलितम् ।  
+२१ ॥ आननरसस्य । अधरामृतेनेत्यर्थः ।  
+२५ ॥ त्रैलोक्ये यः प्रभुः स्यात्स मदन्यो नैवेत्यर्थः । तेन त्रैलोक्यप्रभोर्मन्मान्यार्थमुपेक्षा न युक्तेति भावः ।  
+धर्मतो धर्मानुष्ठानविषये ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1177,6 +1306,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “He who in righteousness is a brahmin (_dharmato yo bhaved vipraḥ_), in valor a kṣatriya (_kṣatriyo vīryato bhavet_), who in wrath is blazing fire (_krodhād yaś ca bhaved agniḥ_) and in forbearance equal to the earth (_kṣāntyā ca vasudhā-samaḥ_)—
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धर्मतः धर्मानुष्ठानविषये ॥ ३२ ॥
 </details>
 </details>
 
@@ -1240,6 +1374,11 @@ _________________
 
 “In like manner his heart—and no other’s—abides fixed upon me (_tathā tasya hi nānyasya bhāvo māṃ prati tiṣṭhati_); by that truth, O King, tamer of foes (_tena satyena māṃ rājan ... arindama_), you ought to release me (_moktum arhasi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कृतसंकेता कृतरतिसंकेता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1270,6 +1409,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For that righteous-souled one waits eagerly (_sa hi tiṣṭhati dharmātmā ... samutsukaḥ_), looking forward to my coming (_māṃ pratīkṣya_); you ought not to raise an obstacle here to your own son (_tatra vighnaṃ sutasyeha kartuṃ nārhasi_)—release me (_muñca mām_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथा तस्य भावो मां प्रति तिष्ठति तथा ममापि भावस्तं प्रति तिष्ठतीति शेषः । नान्यस्य नान्यं प्रतीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कृतसंकेता कृतरतिसंकेता । यथा तस्य भावो मां प्रति नान्यस्य तथा ममापि भावस्तं प्रति तिष्ठतीत्यर्थः ॥ ३३-३६ ॥
 </details>
 </details>
 
@@ -1409,6 +1558,18 @@ _________________
 
 Having spoken thus, that rākṣasa (_sa tāṃ rakṣaḥ_) forced her down upon the stone slab (_niveśya ca śilātale_), and, consumed by sensual craving (_kāma-bhogābhisaṃsaktaḥ_), proceeded to violate her (_maithunāyopacakrame_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्नुषास्मि यदिति । स्नुषास्मीति यदवोच इत्यर्थः । देवलोकस्थितिर्देवलोकमर्यादा ।
+
+इयमितीदंशब्दार्थः - पतिरिति । अप्सरसां नियतः पतिर्नास्ति । सुराणामप्येकाप्सरःपरिग्रहो भार्यात्वेन नास्तीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्नुषास्मि यदवोचः । स्नुषास्मीति यदुवोच इत्यर्थः ॥ ३७-३९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1471,6 +1632,16 @@ Released by him thereafter (_sā vimuktā tato rambhā_), her garlands and ornam
 
 The ends of her tresses tossed and disheveled (_lulitākula-keśāntā_), her tender sprout-like hands trembling (_kara-vepita-pallavā_), she seemed like a flower-laden creeper (_latā kusuma-śālinī_) violently shaken by the wind (_pavanenāvadhūteva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विमुक्ता । संभोगानन्तरमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सा विमुक्तेति ॥ संभोगानन्तरमिति शेषः । गजेन्द्राक्रीडमथिता गजेन्द्राक्रीडेन मथिता ॥ ४० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1501,6 +1672,16 @@ The ends of her tresses tossed and disheveled (_lulitākula-keśāntā_), her te
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Trembling, overwhelmed with shame, and terrified (_vepamānā lajjantī bhītā_), with palms joined in supplication (_kara-kṛtāñjaliḥ_), she reached Nalakūbara (_nalakūbaram āsādya_) and fell down at his feet (_pādayor nipapāta ha_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+करवेपितपल्लवा वेपितकरपल्लवा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+करवेपितपल्लवा वेपितकरपल्लवा ॥ ४१-४४ ॥
 </details>
 </details>
 
@@ -1633,6 +1814,16 @@ Sighing deeply (_niḥśvasamānā tu_), trembling, with joined palms (_vepamān
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “As I was coming into your presence (_āyantī ... tvat-sakāśam_), O subduer of foes (_arindama_), I was seen by him (_tena dṛṣṭā ’smi_); seized by that rākṣasa (_gṛhītā tena ... rakṣasā_), I was questioned, ‘Whose are you?’ (_pṛṣṭā ’smi kasya tvam iti_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिणामिताया पिता इहेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परिणामिता यापितेत्यर्थः । इहेति शेषः ॥ ४५-४९ ॥
 </details>
 </details>
 
@@ -1797,6 +1988,16 @@ Hearing this, the son of Vaiśravaṇa was filled with wrath (_saṅkruddhas tad
 
 Having ascertained that deed of his (_tasya tat karma vijñāya_), the son of Vaiśravaṇa, after a brief moment (_muhūrtāt_), his eyes copper-red with fury (_krodha-tāmrākṣaḥ_), took water in his palm (_toyaṃ jagrāha pāṇinā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ध्यानं संप्रविवेश । एतदुक्तार्थः सत्योऽसत्यो वेति जिज्ञासार्थमिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ध्यानं संप्रविवेशेति । एतदुक्तः सत्यो वाऽसत्यो वेति ज्ञातुमिति शेषः ॥ ५०-५१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1861,6 +2062,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Since you, unwilling, have been forcibly violated by him, O gentle one (_akāmā tena yasmāt tvaṃ balād bhadre pradharṣitā_), therefore he shall never again approach any other unwilling young woman (_tasmāt sa yuvatīm anyāṃ nākāmām upayāsyati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वमुपस्पृश्य । चक्षुरादीन्द्रियगणं सर्वमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपस्पृश्य चक्षुरादीन्द्रियमिति शेषः ॥ ५२-५३ ॥
 </details>
 </details>
 
@@ -1930,6 +2141,16 @@ _________________
 
 As that curse, blazing like kindled fire (_jvalitāgni-samaprabhe_), was pronounced (_tasminn udāhṛte śāpe_), celestial kettledrums resounded (_deva-dundubhayo neduḥ_), a shower of flowers fell from the sky (_puṣpa-vṛṣṭiś ca khāc cyutā_), and all the gods headed by the Grandsire (_pitāmaha-mukhāś caiva sarve devāḥ_) were filled with great joy (_praharṣitāḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सप्तधा तस्येति । सप्तधातुवशात्सप्तप्रकारेण । विशकलीभविता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सप्तधा सप्तप्रकारेण शकलीभविता ॥ ५४-५५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1995,6 +2216,16 @@ Knowing the entire plight of the worlds (_jñātvā loka-gatiṃ sarvām_) and t
 **57:** Hearing that hair-raising curse (_śrutvā tu sa daśagrīvas taṃ śāpaṃ romaharṣaṇam_), Daśagrīva no longer entertained any thought of union with unwilling women (_nārīṣu maithune bhāvaṃ nākāmāsv abhyarocayat_).
 
 **58:** All the devoted wives abducted by him (_tena nītāḥ striyaḥ ... sarvāḥ pativratāḥ_) attained deep joy (_prītim āpuḥ_) upon hearing that heart-gladdening curse (_śāpaṃ śrutvā manaḥ-priyam_) loosed by Nalakūbara (_nalakūbara-nirmuktam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये उत्तरकाण्डे षड्विंशः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लोकगतिं लोकस्य तत्पीडामूलदुर्दशां । इदं च वचनं सीतादेव्या अक्षतत्वस्य सम्यग्रामबोधनार्थम् ॥ ५६-५८ ॥
 </details>
 </details>
 

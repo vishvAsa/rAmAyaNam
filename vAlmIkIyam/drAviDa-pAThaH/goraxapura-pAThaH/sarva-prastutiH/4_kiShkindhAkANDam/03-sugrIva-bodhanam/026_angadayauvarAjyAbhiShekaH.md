@@ -44,6 +44,18 @@ With wet garments after Vālin's water rites, Sugrīva and the monkey ministers 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Each Vánar councillor and peer 
+In crowded numbers gathered near
+
+Sugriva, mournful king, while yet 
+His vesture from the wave was wet,
+
+Before the chief of Raghu's seed 
+Unwearied in each arduous deed,
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः शोकाभिसन्तप्तं सुग्रीवं क्लिन्नवाससम् ।  
@@ -107,6 +119,34 @@ adjoined as with the sages tarrying in the presence of Brahma, the Forefather. [
 
 **2:** Approaching the mighty-armed Rāma of unwearying deeds (_akliṣṭa-kāriṇam_), they all stood with folded hands (_prāñjalayaḥ_) like sages before the Grandsire Brahmā (_pitāmaham ivarṣayaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सर्वे सुग्रीवादयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ सुग्रीवाभिषेकः षड्विंशे तत इत्यादि । क्लिन्नवाससम् आर्द्रवस्त्रम् ।  
+सद्यः स्नानादिति भावः । शाखामृगमहामात्राः वानरूपा मन्त्रिणः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । शाखामृगमहामात्राः वानरप्रधानाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुग्रीवकर्तृकागमनानन्तरकालिकं वृत्तान्तमाह तत इत्यादिभिः । क्लिन्नवाससम्  
+आर्द्रवस्त्रयुक्तं सुग्रीवं शाखामृगमहामात्राः शाखामृगमहस्य  
+सकलवानरपूज्यस्य सुग्रीवस्य अमात्राः मन्त्रिणः परिवार्य उपतस्थिरे  
+सुग्रीवेण सह जग्मुः
+
+अभिगम्येति । अक्लिष्टकारिणं क्लेशाभावेन सकलकर्मप्रवर्तनशीलं रामम्  
+अभिगम्य प्राप्य सर्वे सुग्रीवप्रभृतयः पितामहं ब्रह्माणम् ऋषय इव  
+प्राञ्जलयः प्रणयसूचकबद्धयुगलकराः सन्तः स्थिताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -116,6 +156,18 @@ adjoined as with the sages tarrying in the presence of Brahma, the Forefather. [
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They stood and raised the reverent hand 
+As saints before Lord Brahmá stand,
+
+Then Hanumán of massive mould, 
+Like some tall hill of glistering gold,
+
+Son of the God whose wild blasts shake 
+The forest, thus to Ráma spake:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -162,6 +214,12 @@ of the tender sun in its glint, then spoke this sentence reverently adjoining hi
 
 Then Hanumān, son of the Wind-god (_mārutātmajaḥ_), shining like a mountain of gold (_kāñcana-śailābhaḥ_) and with a countenance like the newly risen sun, spoke these words with folded hands:
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः रामसमीपप्राप्त्यनन्तरं काञ्चनशैलाभः सुमेरुसदृशः  
+तरुणार्कनिभाननः तरुणसूर्यसदृशमुखः हनूमान् अब्रीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -174,6 +232,15 @@ Then Hanumān, son of the Wind-god (_mārutātmajaḥ_), shining like a mountain
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'By thy kind favour, O my lord, 
+Sugríva, to his home restored
+
+Triumphant, has regained to-day 
+His rank and power and royal sway.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -226,6 +293,39 @@ impossible for him to regain, Sugreeva regained such a kingdom with your grace. 
 
 **5:** “so hard to win even for great-souled ones—has now been obtained, O lord. Permitted by you (_bhavatā samanujñātaḥ_), having entered the auspicious city,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कार्याणि राजकार्याणि । यथाविधि स्नातो राज्याभिषेकाभिषिक्तः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भवत्प्रसादादिति । वानराणां राज्यमित्यन्वयः ।
+
+ततस्त्विति । प्रकाशं प्रसिद्धम् । प्रदीप्य दग्ध्वा । हरिः सुग्रीवः । अन्ये पुरं प्रविविशुरित्यर्थसिद्धम् । यद्यपि तिर्यगधिकरणरीत्या तिरश्चां न शास्त्रविहित संस्काराधिकारः, तथापि देवांशसंभूतानां तिर्यगवस्थामात्रभाजां वेदाध्ययन जासंयोगाद्देवक्षेत्रजतत्वात् संस्कारार्हतास्तीति बोध्यम् ।  
+५२ ॥ इति श्रीगो० श्रीरामायण० मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने पञ्चविंशः सर्गः २५ अथ सुग्रीवाभिषेकः षड्विंशो-तत इत्यादि । क्लिन्नवाससम् आर्द्रवस्त्रम् । सद्यः स्नानादिति भावः । शाखामृगमहामात्राः वानररूपा मन्त्रिणः ।  
+रामादेशादेव कर्तव्यकरणानन्तरं पुनस्तत्समीपं जगामेत्युक्तानुवादपूर्वकमाह-तत इति । प्रकाशं प्रभूतम् । प्रदीप्य संस्कार्य ।  
+९२ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिका ख्यायां किष्किन्धाकाण्डव्याख्यायां पञ्चविंशः सर्गः ।  
+२५ ॥ तत इति । शाखामृगमहामात्राः वानरप्रधानाः ॥ १-५ ॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अतिनिपुणतया हनुमान् प्रथमं सङ्ग्रहेण विज्ञाप्य तच्छृण्वति रामे  
+पुनर्विशदमाह स्नात इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमह भवदिति । सुदंष्ट्राणां तीक्ष्णदंष्ट्राविशिष्टानां  
+संपन्नबलशालिनाम् अतिबलवतां महात्मनां वानराणां सुदुष्प्रापं  
+प्राप्तुमशक्यं पितृपैतामहं महदिदं राज्यं भवत्प्रसादात् प्राप्तं  
+सुग्रीवेणेति शेषः । सार्धश्लोक एकान्वयी
+
+भवतेति । भवता समनुज्ञातः ससुहृद्गणः सुग्रीवः नगरं किष्किन्धां प्रविश्य  
+सर्वाणि कार्याणि राज्ञा कर्तव्यानि संविधास्यति
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -245,6 +345,24 @@ Hanumān entreats Rāma to visit the mountain cavern of Kiṣkindhā, but Rāma 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He now will call each faithful friend, 
+Enter the city, and attend
+
+With sage advice and prudent care 
+To every task that waits him there.
+
+Then balm and unguent shall anoint 
+Our monarch, as the laws appoint,
+
+And gems and precious wreaths shall be 
+His grateful offering, King, to thee.
+
+Do thou, O Ráma, with thy friend 
+Thy steps within the city bend;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -307,6 +425,41 @@ way. [4-26-7, 8a]
 
 **7:** “He will honor you especially with garlands and precious gems (_mālyaiś ca ratnaiś ca_); therefore you ought to come to this delightful mountain cavern (_imāṃ giri-guhāṃ ramyām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वामिसंबन्धं वानरस्वामित्वसंबन्धम् । सुग्रीवस्य राज्याभिषेकेनेति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गिरिगुहां किष्किन्धाम् । वानराणां स्वामिना संबन्धं कुरु, सुग्रीवं वानरराजं कुर्वित्यर्थः ॥ ७-११ ॥ भाजनम् योग्यमित्यर्थः ।  
+गिरिगुहां किष्किन्धाम् । स्वामि संबन्धं वानराणां स्वामिना सह संबन्धं कुरुष्व, सुग्रीवं वानरराजं कुर्वित्यर्थः ॥ ७-१२ ॥ अस्तु भवदुक्तप्रकारेणाभिषेकादिकम्, मत्प्रार्थितः त्वया संपादितः सीता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गिरिगुहां किष्किन्धाम् । वानराणां स्वामिना सम्बन्धं कुरु, सुग्रीवं  
+वानरराजं कुर्वित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्नातः अभिषिक्तः । औषधैः अभिषेकद्रव्यैः
+
+गिरिगुहां किष्किन्धाम् । स्वामिसम्बन्धं वानराणां स्वामिना सह सम्बन्धं कुरुष्व, सुग्रीवं वानरराजं कुर्वित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्नात इति । गन्धैरौषधैश्च स्नातो ऽयं सुग्रीवः माल्यैः रत्नैश्च त्वां  
+विशेषतो ऽर्चयिष्यति अतः गिरिगुहां किष्किन्धामितो गन्तुमर्हसि ।  
+सार्धश्लोक एकान्वयी ॥ ४।२६।६,७ ॥
+
+कुरुष्वेति । स्वामिसंबन्धं सुग्रीवे वानरनिरूपितस्वामित्वसंसर्गं कुरुष्व  
+सुग्रीवं राज्ये स्थापयेत्यर्थः, अत एव वानरान् संप्रहर्षय । अर्धं पृथक्  
+एवमिति । हनुमता एवमुक्तो राघवः हनूमन्तं प्रत्युवाच । अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -368,6 +521,21 @@ way. [4-26-8b, 9a]
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Our ruler on his throne install, 
+And with thy presence cheer us all.'
+
+Then, skilled in lore and arts that guide 
+The speaker, Raghu's son replied:
+
+'For fourteen years I might not break 
+The mandate that my father spake;
+
+Nor can I, till that time be fled, 
+The street of town or village tread.
+</details>
+
 <details><summary>मूलम्</summary>
 
 चतुर्दश समाः सौम्य ग्रामं वा यदि वा पुरम् ॥ ९ ॥  
@@ -403,6 +571,12 @@ or a city. [4-26-9b, 10a]
 
 wise and skilled in speech (_vākya-kovidaḥ_)—replied to Hanumān: “For fourteen years (_caturdaśa samāḥ_), O gentle one, neither a village nor a city
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- चतुर्दशेति । हे हनुमन् पितुः निर्देशपारगः आज्ञानिर्वाहको  
+ऽहं चतुर्दश समाः वर्षाणि ग्रामं पुरं च न प्रवेक्ष्यामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -412,6 +586,15 @@ wise and skilled in speech (_vākya-kovidaḥ_)—replied to Hanumān: “For fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Let King Sugríva seek the town 
+Most worthy of her high renown,
+
+There let him be without delay 
+Anointed, and begin his sway.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -456,6 +639,18 @@ he shall be enthroned in the kingdom, immediately and procedurally. [4-26-10b, 1
 
 “shall I enter, O Hanumān, faithfully keeping my father&#x27;s command (_pitur nirdeśa-pālakaḥ_). Let the heroic Sugrīva, foremost of monkeys, having entered the opulent and celestial cavern-city,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभिषिच्यताम् । मदाज्ञया त्वयेति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु तर्हि सुग्रीवो ऽपि इहैव तिष्ठतु इत्यत आह सुसमृद्धामिति । गुहां  
+किष्किन्धां प्रविष्टः मदाज्ञया संप्राप्तः सुग्रीवः क्षिप्रं राज्ये  
+राज्यासने अभिषिच्यतामभिषेकेण प्राप्यताम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -466,6 +661,12 @@ he shall be enthroned in the kingdom, immediately and procedurally. [4-26-10b, 1
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This answered, to Sugríva then 
+Thus spake anew the king of men:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -506,6 +707,15 @@ an imposing one by his might and valour. [4-26-11b, 12a]
 
 **12:** “Knowing right conduct yourself (_vṛttajñaḥ_), consecrate in the office of heir apparent (_yauvarājye &#x27;bhiṣecaya_) this heroic Aṅgada as well, who is endowed with noble conduct and generous in strength and valor (_udāra-bala-vikramam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । हनुमन्तमेवमेवमुक्त्वा रामः सुग्रीवमब्रवीत्
+
+तद्वचनाकारमाह वृत्तज्ञ इति । वृत्तज्ञः  
+लोकशास्त्रवृत्तान्ताभिज्ञस्त्वमुदारबलविक्रमम् उदारौ अधिकावित्यर्थः  
+बलविक्रमौ पराक्रमप्रतापौ यस्य तमङ्गदं यौवराज्ये अभिषेचय
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -523,6 +733,18 @@ Declaring Aṅgada worthy of the crown-princeship, Rāma notes that the four rai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Do thou who knowest right ordain 
+Prince Angad consort of thy reign;
+
+For he is noble, true, and bold, 
+And trained a righteous course to hold
+
+Gifts like his sire's thait youth adorn 
+Born eldest to the eldest born.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -569,6 +791,17 @@ based on this rule till a gruesome war has chanced.
 
 “For this high-souled Aṅgada (_ayam adīnātmā_) is the eldest son of your eldest brother (_jyeṣṭhasya hi suto jyeṣṭhaḥ_), equal to you in valor, and a worthy vessel for the office of heir apparent (_yauvarājyasya bhājanam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यतो ज्येष्ठस्य ज्येष्ठः सुतो विक्रमेण ज्येष्ठस्य सदृशश्च, तस्माद्यौवराज्ये योग्यः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्र हेतुमाह जेष्ठस्येति । जेष्ठस्य भ्रातुः ज्येष्ठः सुतः अत एव विक्रमेण  
+सदृशः अत एव अदीनात्मा अयमङ्गदः यौवराज्यस्य भाजनं पात्रम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -578,6 +811,15 @@ based on this rule till a gruesome war has chanced.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This is the month of Srávana first 
+Of those that see the rain-clouds burst.
+
+Four months, thou knowest well, extends 
+The season when the rain descends.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -630,6 +872,43 @@ calculations vary in themselves. The Hindu seasons are six as detailed in Bala K
 
 “This is Śrāvaṇa, the first month of the rainy season (_pūrvo &#x27;yaṃ vārṣiko māsaḥ_) that brings the waters; the four months designated as the rainy season (_vārṣika-saṃjñitāḥ_) have now set in, O gentle one.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अस्त्वभिषेकः, सीतान्वेपणरावणवधादिकं प्रत्युद्योगः क्रियत इत्याशङ्क्याहपूर्व इत्यादि । पूर्वः वर्षर्त्वपेक्षया प्रथमः । वर्षाः वर्षर्तुः । "स्त्रियां प्रावृट् स्त्रियां भूम्नि वर्षाः" इत्यमरः । तत्र भवो वार्षिकः । "द्वौ द्वौ मार्गादिमासौ स्यादृतुः" इति श्रावणभाद्रपदौ वर्षर्तुः । तदेकदेशत्वाच्छ्रावणो वार्षिक इत्युच्यते । "वर्षाभ्यष्ठक्" इति ठक्प्रत्ययः । वार्षिकसंज्ञकाश्चत्वारो मासा इति । आश्वयुजापाढाभ्यां स्नातः अभिषिक्तः । औषधैः अभिषेकद्रव्यैः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्त्विभिषेकः, सीतान्वेषणरावणवधादिकं प्रत्युद्योगः क्रियत इत्याशङ्क्याह  
+पूर्व इत्यादि । पूर्वः वर्षत्वपेक्षया प्रथमः । वर्षाः वर्षर्तुः ।  
+"स्त्रियां पावृट् स्त्रियां भूम्नि वर्षाः" इत्यमरः । तत्र भवो वार्षिकः ।  
+"द्वौ द्वौ मार्गादिमासौ स्यादृतुः" इति श्रावणभाद्रपदौ वर्षर्तुः ।  
+तदेकदेशत्वाच्छ्रावणो वार्षिक इत्युच्यते । "वर्षाभ्यष्ठक्" इति  
+ठक्प्रत्ययः । वार्षिकसञ्ज्ञाश्चत्वारो मासा इति आश्वयुजाषाढाभ्यां  
+चतुष्ट्वमिति ज्ञेयं छत्ित्रन्यायात् । वर्षमुखत्वाद्वर्षानन्तरकालत्वाच्च  
+चत्वारो ऽपि युद्धेयोग्या न भवन्ति । कश्चित्तु "पक्षा वै मासाः" इति  
+श्रुतिपक्षमाश्रित्य चत्वारो वार्षिका मासा इत्युक्तम् । श्रावणः प्रथमो  
+मास इत्यत्रापि प्रथमः पक्ष इत्यर्थः । "चत्वारो वार्षिका मासा गता  
+वर्षशतोपमाः" इत्युपसंहारादित्याह
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु भवत्कार्यसाधनमन्तरा सुग्रीवाभिषेको नोचित इत्यत आह पूर्व इति ।  
+वार्षिकसंज्ञकाः वार्षिकवृष्टिकर्तृत्वं तस्य संज्ञा ज्ञानं ज्ञाता येषु ते  
+ये चत्वारो मासाः प्रवृत्ताः संप्राप्ताः । किंच प्रकृष्टवृत्तान्तवन्तः  
+राजादियात्रानिवर्तका इत्यर्थः, तेषां मध्ये सलिलागमः अतिवृष्टिप्रवर्तकः  
+वार्षिकः वर्षर्तुसंबन्धी पूर्वो ऽयं श्रावणो मासः वर्तते इति शेषः, अतः  
+अयमुद्योगसमयः सीतान्वेषणोद्योगकालो न अतस्त्वं पुरीं किष्किन्धां प्रविश  
+सलक्ष्मणो ऽहं तु अस्मिन्पर्वते वत्स्यामि । श्लोकद्वयमेकान्वयि ॥  
+४।२६।१४,१५ ॥
+
+इयमिति । विशाला विस्तीर्णा युक्तमारुता नित्यं मारुतयुक्ता प्रभूतसलिला  
+बहुनिर्झरवतीत्वे बहुसलिलविशिष्टा प्रभूतानि अत्यन्तं सञ्जातानि  
+कमलोत्पलानि यस्यां सा अत एव रम्या रन्तुं योग्या इयं गिरिगुहा, अस्तीति  
+शेषः । एतेन तस्याः स्थितियोग्यता सूचिता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -639,6 +918,17 @@ calculations vary in themselves. The Hindu seasons are six as detailed in Bala K
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No time for deeds of war is this. Seek thou thy fair metropolis,
+
+And I with Lakshman, O my friend, 
+The time upon this hill will spend.
+
+An ample cavern opens there 
+Made lovely by the mountain air,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -681,6 +971,11 @@ I for my part will stay on this mountain along with Lakshmana. [4-26-15]
 
 “This is no season for military campaigning (_nāyam udyoga-samayaḥ_); enter you your auspicious city, while I, O gentle one, shall dwell upon this mountain together with Lakṣmaṇa.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अतिनिपुणतया हनुमान् प्रथमं संग्रहेण विज्ञाप्य तच्छृण्वति रामे पुनर्विशाद् माह-स्नात इति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -690,6 +985,12 @@ I for my part will stay on this mountain along with Lakshmana. [4-26-15]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And lotuses and lilies fill 
+The pleasant lake and murmuring rill.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -732,6 +1033,11 @@ and red and blue lotuses are aplenty about this place. [4-26-16]
 
 “This mountain cavern is delightful, spacious, and blessed with temperate breezes (_yukta-mārutā_); it abounds in water, O gentle one, and is rich in day-lotuses and blue water-lilies (_prabhūta-kamalotpala_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+युक्तमारुता । मारुतेन युक्तेत्यर्थः । अस्यां स्थास्यामीति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -742,6 +1048,12 @@ and red and blue lotuses are aplenty about this place. [4-26-16]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When Kártik's month shall clear the skies, 
+Then tempt the mighty enterprise.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -789,6 +1101,25 @@ in kingdom as well, and exhilarate your friends." [4-26-17, 18a]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “When the month of Kārttika has arrived (_kārttike samanuprāpte_), strive toward the slaying of Rāvaṇa; this is our appointed compact (_eṣa naḥ samayaḥ_), O gentle one—enter now your own abode.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत यतस्व । एष नः समय इति । आश्विनेऽतीतयतन्नारम्भरूपः संकेत इत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अस्तु भवदुक्तप्रकारेणाभिषेकादिकम्, मत्प्रार्थितः त्वया सम्पादितः सीतान्वेषणरावणनिरसनोद्योगो ऽद्यैव कर्तव्य इति सुग्रीवाभिप्रायमाशङ्क्याह पूर्वोयमित्यादिना । प्रवृत्ताः प्रवर्तितुमुपक्रान्ताः
+
+तर्हि कदा मदुद्योगकाल इत्यत आह कार्त्तिक इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कार्तिके इति । कार्तिके समनुप्राप्ते सति रावणवधे यत प्रयत्नं कुरु, एष नः  
+समयः अस्मत्कृतः संकेतः बोद्धव्य इति शेषः, अतस्त्वं स्वमालयं प्रविश  
+स्वराज्ये प्रविश्य सुहृदः संप्रहर्षय । सार्धश्लोक एकान्वयी
 </details>
 </details>
 
@@ -844,6 +1175,26 @@ by Vali. [4-26-18b, 19a]
 
 “Have yourself consecrated in the kingdom and gladden your friends (_suhṛdaḥ sampraharṣaya_)!” Thus granted leave by Rāma (_rāmābhyanujñātaḥ_), Sugrīva, foremost of monkeys—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+चतुर्श्चमिति ज्ञेयम् । छत्रिन्यायात् । वर्षमुखत्वाद्वर्षानन्तरकालत्वाच्च चत्वारोऽपि युद्धयोग्या न भवन्ति । कश्चित्तु "पक्षा वै मासाः" इति श्रुतिपक्षमाश्रित्य चत्वारो वार्षिका मासा इत्युक्तम् । श्रावणः प्रथमो मास इत्यत्रापि प्रथमः पक्ष इत्यर्थः । "चत्वारो वार्षिका मासा गता वर्षशतोपमाः" इत्युपसंहारा दित्याह ॥ १३-१९ ॥ कार्त्तिक इति । कार्त्तिके मासि समनुप्राते समीपं प्राप्ते । आश्वयुजान्त इत्यर्थः । यत यतस्व, सेनासंनहनं कुरु । कार्त्तिकशब्दस्य आश्वयुजान्तपरत्वं स्वयमेव वक्ष्यति-"वयमाश्वयुजे मासि पिङ्गाक्षप्रचोदिताः" इति । प्रतिचोदनं संनहनम् नतु निर्गमः । निर्गमस्तु मार्गशीर्षे । स्वसंकेतितकार्त्तिकातिक्रमादेव रामस्य सुग्रीवे कोपो लक्ष्मणप्रेषणं च । स्वयंप्रभाबिलनिर्गमनानन्तरं "द्रुमान् वासन्तिकान् दृष्ट्वा" इत्येतद्वसन्तपुष्पोद्गमो पक्रमभूतपत्रविगलनहेतुफाल्गुनापेक्षया । पक्षान्तरे फाल्गुनचैत्रयोर्वसन्तत्वोक्ते वा । अयमत्र क्रमोऽनुसन्धेयः । "उत्तरस्यादिना पूर्वस्यावधिं जानीयात्" इति न्यायेन उत्तरस्योत्तरस्य ग्रहणात् पूर्वपूर्वकालसंख्याज्ञापनं वाल्मीकेः शैली । तथा च चैत्रे रामस्य साकेतान्निर्गमः । अगस्त्याश्रमागमनात्पूर्वं दश संवत्सरा गता इत्युक्तम् । अथ पञ्चवटचां वर्षत्रयानन्तरं चैत्रे प्राप्ते शूर्पणखा नासिकाच्छेदनखरवधादिकं कृतमित्यवगम्यते । रावणेन च मारीचवचनादिना किंचिद्विलम्ब्य तस्मिन्नेव चैत्रे सीता हृता । सीताविरहेण दूयमानस्य रामस्य वसन्तवर्णने ऽचैत्रवनानिलःऽ इत्युक्तेः लङ्कायां सीतायाः संवत्सरवासोक्तेश्च । पुनः फाल्गुने हि रावणवधः । आषाढे वालिवधः । शरदि सेनासंनहनम् । मार्गशीर्षे वानरप्रस्थापनम् । स्वयंप्रभाबिले बहुकालयापनम् । " कालश्च नो न्वेषणरावणनिरसनोद्योगोऽयैव कर्तव्य इति सुग्रीवाभिप्रायमाशङ्कचाह-पूर्वोय मित्यादिना । प्रवृत्ताः प्रवर्तितुमुपक्रान्ताः ॥ १३-१९ ॥ तर्हि कदा मदुद्योगकाल
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति रामाभ्यनुज्ञातः सुग्रीवो वानराधिपः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रविश्येति । प्रविश्य स्थितमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । इति रामाभ्यनुज्ञातः सुग्रीवः किष्किन्धां प्रविवेश
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -861,6 +1212,25 @@ Sugrīva enters Kiṣkindhā surrounded by thousands of monkeys, raises his pros
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now, chieftain to thy home repair, 
+And be anointed sovereign there.' [^gr4_4_26_p2_n1] [^gr4_4_26_p2_n2]
+
+[^gr4_4_26_p2_n1]: S'rávan: July-August. But the rains begin a month earlier, and what follows must not be taken literally. The text has púrvo' yam várshiko másah S'rávanah ###. The Bengal recension has the same, and Gorresio translates: ' Equesto il mese S'râvana (Inglio-agosto) primo della stagione plovosa, in cui diligano le acque.'
+
+[^gr4_4_26_p2_n2]: Kártik: Ootober-November.
+
+Sugríva heard: he bowed his head: 
+Within the lovely town he sped
+
+Which Bali's royal will had swayed, 
+Where thousand Vánar chiefs arrayed
+
+Gathered in order round their king, 
+And led him on with welcoming.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -904,6 +1274,12 @@ and fenced off that lord of fly-jumpers from all over. [4-26-19b, 20a]
 
 —entered the delightful city of Kiṣkindhā that had been ruled by Vālin (_vāli-pālitām_); and thousands of monkeys, as that lord of monkeys entered,
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । प्रविष्टं प्रवेशाय गच्छन्तं वानरेश्वरं सुग्रीवं प्रहृष्टानि  
+वानरसहस्राणि अभिवाद्य सर्वतः पर्यवारयन्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -913,6 +1289,12 @@ and fenced off that lord of fly-jumpers from all over. [4-26-19b, 20a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Low on the earth the lesser crowd 
+Fell in prostration as they bowed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -959,6 +1341,43 @@ and they have also prostrated before him with an assiduously polite attitude. [4
 
 surrounded the lord of the leaping ones on all sides and entered after him. Then all the subjects (_prakṛtayaḥ sarvāḥ_), beholding the lord of the monkey hosts,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मूर्ध्ना प्रणम्य नम्रीभूय वसुधायां दण्डवत्पतिताः । उत्थाप्य वसुधायां पतिता इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कार्त्तिक इति । कार्त्तिके मासि समनुप्राप्ते समीपं प्रप्ते, आश्वायुजान्त  
+इत्यर्थः । यत यतस्व, सेनासन्नहनं कुरु । कार्त्तिकशबदस्य  
+आश्वयुजान्तपरत्वं स्वयमेव वक्ष्यति "वयमाश्वयुजे मासि  
+पिङ्गाक्षप्रतिचोदिताः" इति । प्रतिचोदनं सन्नहनं न तु निर्गमः ।  
+निर्गमस्तु मार्गशीर्षे । स्वसङ्केतितकार्त्तिकातिक्रमादेव रामस्य सुगीर्वे  
+कोपो लक्ष्मणप्रेषणं च । स्वयम्प्रभाबिलनिर्गमनानन्तरं "द्रुमान्  
+वासन्तिकान् दृष्ट्वा" इत्येतत्  
+वसन्तपुष्पोद्गमोपक्रमभूतपत्रविगलनहेतुफाल्गुनापेक्षया । पक्षान्तरे  
+फाल्गुनचैत्रयोर्वसन्तत्वोक्तेर्वा । अयमत्र क्रमो ऽनुसन्धेयः ।  
+"उत्तरस्यादिना पूर्वस्यावधिं जानीयात्" इति न्यायेन उत्तरस्योत्तरस्य  
+ग्रहणात् पूर्वपूर्वकालसङ्ख्याज्ञापनं वाल्मीकेः शैली । तथा च चैत्रे  
+रामस्य साकेतान्निर्गमः । अगस्त्याश्रमागमनात्पूर्वं दश संवत्सरा गता  
+इत्युक्तम् । अथ पञ्चवट्यां वर्षत्रयानन्तरं चैत्रे प्राप्ते  
+शूर्पणखानासिकाच्छेदनखरवधादिकं कृतमित्यवगम्यते । रावणेन च मारीचवचनादिना  
+किञ्चिद्विलम्ब्य तस्मिन्नेव चैत्रे सीता हृता । सीताविरहेण दूयमानस्य  
+रामस्य वसन्तवर्णने "चैत्रवनानिलः" इत्युक्तेः लङ्कायां सीतायाः  
+संवत्सरवासोक्तेश्च । पुनः फाल्गुणे हि रावणवधः । आषाढे वालिवधः । शरदि  
+सेनासन्नहनम् । मार्गशीर्षे वानरप्रस्थापनम् । स्वयम्प्रभाबिले  
+बहुकालयापनम् । "कालश्च नो महान् यातः" इत्युक्तेः । बहिर्निर्गमनानन्तरं  
+फाल्गुनशुद्धत्रयोदश्यां हनुमतः समुद्रतरणम् । चतुर्दश्यां पुनरागमनम् ।  
+पौर्णमास्यां दण्डयात्रेत्यादि । अन्यद्युद्धकाण्डे वक्ष्यते । समयः  
+सङ्केतः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः सुग्रीवप्रवेशानन्तरं हरिगणेश्वरं सुग्रीवं दृष्ट्वा सर्वाः  
+प्रकृतयः मूर्ध्ना प्रणम्य वसुधायां समाहिताः संस्थिताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -968,6 +1387,21 @@ surrounded the lord of the leaping ones on all sides and entered after him. Then
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sugríva looked with grateful eyes, 
+Spake to them all and bade them rise.
+
+Then through the royal bowers he strode 
+Wherein the monarch's wives abode.
+
+Soon from the inner chambers came 
+The Vánar of exalted fame;
+
+And joyful friends drew near and shed 
+King-making balm upon his head,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1012,6 +1446,23 @@ and highly mighty Sugreeva entered the beautiful palace-chambers of his brother.
 
 bowed with their heads and fell prostrate upon the earth in composed devotion (_samāhitāḥ_). Addressing all the subjects kindly and raising them up (_sambhāṣyotthāpya_), the valiant Sugrīva
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भ्रातुरन्तःपुरं प्रविवेशेति । तारां संमान्य, स्ववशीकरणार्थमिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भ्रातुरन्तःपुरं प्रविवेशेति । तारां सम्मान्य, स्ववशीकरणार्थमिति भावः ॥  
+४।२६।२१,२२ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुग्रीव इति । सुग्रीवः प्रकृतीः प्रजाः संभाष्य संबोध्य उत्थाप्य च  
+भ्रातुः सौम्यमन्तःपुरं प्रविवेश
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1021,6 +1472,12 @@ bowed with their heads and fell prostrate upon the earth in composed devotion (_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Like Gods anointing in the skies 
+Their sovereign of the thousand eyes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1064,6 +1521,12 @@ would anoint the Thousand-eyed Indra. [4-26-22b, 23a]
 
 of mighty strength entered the gentle inner apartments of his brother (_bhrātur antaḥpuraṃ saumyam_). Then, as Sugrīva, foremost of monkeys and of terrible valor, entered [and came forth],
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रविष्टमिति । भीमविक्रान्तं भीमो रिपुभयंकरो विक्रान्तो विक्रमो यस्य तं  
+सुग्रीवं सहस्राक्षममराः इव सुहृदः अभ्यषिञ्चन्त
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1090,6 +1553,41 @@ The monkeys assemble coronation offerings including shoots of milky trees, gold,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then brought they, o'er their king to hold 
+The white umbrella decked with gold,
+
+And chouries with their waving hair 
+In golden handles wondrous fair;
+
+And fragrant herbs and seed and spice, 
+And sparkling gems exceeding price,
+
+And every bloom from woods and leas, [^gr4_4_26_p3_n1]
+
+[^gr4_4_26_p3_n1]: "Indras, as the nocturnal sun, hides himself, transformed, in the starry heavens: the stars are his eyes. The hundred- eyed or all-seeing (panoptês) Argos placed as a spy over the actions of the cow beloved by Zeus, in the Hellenic equivalent of this form of Indras." DE GUBERNATIS, Zoological Mythology, Vol. I, p. 418.
+
+And gum distilled from milky trees; 
+And precious ointment white as milk,
+
+And spotless robes of cloth and silk, 
+Wreaths of sweet flowers whose glories gleam
+
+In grassy grove, on lake or stream. And fragrant sandal and each scent
+
+That makes the soft breeze redolent; 
+Grain, honey, odorous seed, and store
+
+Of oil and curd and golden ore; 
+A noble tiger's skin, a pair
+
+Of sandals wrought with costliest care, 
+Eight pairs of damsels drawing nigh
+
+Brought unguents stained with varied dye. Then gems and cates and robes displayed
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1195,6 +1693,39 @@ Manshila, there arrived sixteen best and cheerful damsels. [4-26-23b, 24, 25, 26
 
 **28:** Taking unguents (_samālambhanam_) along with yellow orpiment and red arsenic (_gorocana-manaḥśilām_), sixteen choice maidens (_varāḥ kanyāś ca ṣoḍaśa_), filled with joy, arrived there.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्षीरवृक्षप्ररोहा
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्ररो हान् पछवान् । अनुलेपनं कर्पूरादि । गन्धाः अगरुप्रभृतयः । अक्षतं जात इत्यत आह-कार्त्तिक इति ॥ १६-२१ ॥ प्रविश्येति । प्रविश्य स्थितमिति शेषः ।  
+शुक्लानीति । श्वेतमनुलेपनं कर्पूरद्रवः । प्रियङ्गु फलिनीपुष्पम् । " प्रियङ्गुः फलिनी फली " इत्यमरः । यद्वा " प्रियङ्गुः सिद्धार्थसमे च " इति विश्वप्रकाशः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्ररोहान् पल्लवान् । अनुलेपनं कर्पूरादि । गन्धाः अगरुप्रभृतयः । अक्षतं  
+जातरूपम् । अक्षततण्डुलं हरिद्रामिश्रम् । प्रियङ्गुः सूक्ष्मधान्यविशेषः ।  
+वाराही वराहचर्मविकृती । "सुपां सुलुक्" इत्यादिना पूर्वसवर्णदीर्घः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शुक्लानीति । श्वेतमनुलेपनं कर्पूरद्रवः । प्रियङ्गुः फलिनीपुष्पम् । "प्रियङ्गुः फलिनी फली" इत्यमरः । यद्वा "प्रियङ्गुः सिद्धार्थसमे च" इति विश्वप्रकाशः । दधि चर्म चेति । समालम्भनमनुलेपनम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रकारमाह तस्येत्यादिभिः । हेमपरिष्कृतं पाण्डुरं छत्रं हेमदण्डे  
+वालव्यजने केशमयव्यजने चामरे चेत्यर्थः, तस्य समीपमाजहुः
+
+तथेति । रत्नादीनि षोडश कन्याश्चादाय आजग्मुः, वानरा इति शेषः । तत्र  
+प्ररोहा अधोजटाः, गन्धाः गन्धद्रव्याणि, जातरूपं सुवर्णं, परार्ध्ये  
+बहुमूल्ये समालम्भनमनुलेपनविशेषः । सार्धश्लोकचतुष्टयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1250,6 +1781,21 @@ the eminent Brahmans with jewels, garments and delicacies. [4-26-29]
 
 Then, in order to consecrate that foremost of monkeys according to rule, having gratified the best of brahmins (_toṣayitvā dvijarṣabhān_) with gems, garments, and food,
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+महान् यातः" इत्युक्तेः । बहिर्निर्गमनानन्तरं फाल्गुनशुद्धत्रयोदश्यां हनुमतः समुद्रतरणम् । चतुर्दश्यां पुनरागमनम् । पौर्णमास्यां दण्डयात्रेत्यादि । अन्यत् युद्धकाण्डे वक्ष्यते । समयः संकेतः ॥ १६-१९ ॥ प्रणम्येति । मूर्ध्ना प्रणम्य वसुधायां पतिताः । समाहिताः अनन्यमनस्काः ।  
+तद्घिमलं जलं कनककुम्भेषु निधाय तेभ्यो वृषभशृङ्गादिभिरुद्धृत्य, शास्त्रदृष्टेन विधिना क्रमेण, महर्षिविहितेन कल्पसूत्रविहितेन च विधिना अभ्यषिञ्चन्त ॥ २८–२७ ॥ सानुक्रोशाः अङ्गदे सदयाः ।  
+विहितेन । शास्त्रं वेदः, महर्षयः मन्वाद्याः ॥ ३०–३८ ॥ राममिति । ताद्दशो सुग्रीवाङ्गदाभिषेकरूपमहोत्सवे वर्तति वर्तमाने सति ॥ ३९–४१ ॥ इति श्रीमहे० श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां षाड्विंशः सर्गः ।
+
+ततस्ते वानरश्रेष्ठमित्यारभ्य वसवो वासवं यथेत्यन्तमेकं वाक्यम् । यथाकालं विहितकालमनतिक्रम्य । यथाविधि यथाक्रमम् । द्विजर्षभान् याजनार्थमाहूतान् । समिद्धं ज्वलितम् । जातवेदसम् अग्निम् । मन्त्रविदः वानरपुरोहिताः । हेमप्रतिष्ठाने हेममयपादयुक्ते । वरासनविशेषणमेतत् । नदीनदेभ्यस्तीर्थेभ्यः समुद्रेभ्यश्च अपः आहत्य आनीय, संहत्य संमिश्रीकृत्य दधि चर्म चेति । समालम्भनमनुलेपनम् ॥ २३-२७ ॥ ततस्त इत्यादि वसवो वासवं यथेत्यन्तमेकं वाक्यम् । द्विजर्षभान् वानरजातीयद्विजर्षभान ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ते हनुमदादयः वानरश्रेष्ठमभिषेक्तुं रत्नाद्यैर्द्विजर्षभान्  
+तोषयित्वा आसन्निति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1259,6 +1805,19 @@ Then, in order to consecrate that foremost of monkeys according to rule, having 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Before the twice-born priests were laid, 
+That they would deign in order due
+
+To consecrate the king anew. The sacred grass was duly spread
+
+And sacrificial flame was fed, 
+Which Scripture-learned priests supplied
+
+With oil which texts had sanctified. Then, with all rites ordained of old,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1296,6 +1855,13 @@ Ritual-fire oblated fire oblations into it duly sanctifying them with hymns. [4-
 
 those men conversant with sacred formulas (_mantravido janāḥ_) next offered oblations with mantra-consecrated ghee (_mantra-pūtena haviṣā_) into the blazing fire strewn around with _kuśa_ grass (_kuśa-paristīrṇam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः प्राप्तसन्तोषानन्तरं मन्त्रविदो जनाः द्विजर्षभाः  
+कुशपरिस्तीर्णं परितः कुशैर्विशिष्टं समिद्धं प्रज्वलितं जातवेदसं वह्निं  
+मन्त्रपूतेन हविषा हत्वा अवर्तन्त इति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1314,6 +1880,12 @@ Seating Sugrīva facing east on a golden-footed throne atop the palace, Gaja, Ga
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+High on the terrace bright with gold, 
+Whereon a glorious carpet lay,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1341,6 +1913,23 @@ _________________
 
 Then, on the delightful summit of the palace (_prāsāda-śikhare ramye_), beautified with variegated garlands and furnished with a golden pedestal (_hema-pratiṣṭhāne_) covered with choice carpets,
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तत इति । हेमप्रतिष्ठाने वरास्तरणसंवृते इत्येतदुभयं वरासनविशेषणम् । हेमप्रतिष्ठाने हेममयपीठयुक्ते । नदीनदेभ्यः तीर्थेभ्यः समुद्रेभ्यश्च अपः संहत्य आहत्य च समिम् लिताः कृत्वा विमलं जलं कनककुम्भेषु निधायेति सम्बन्धः । शास्त्रदृष्टेन महर्षि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । रम्ये प्रासादशिखरे प्रासादाकारशृङ्गे विद्यमाने हेमप्रतिष्ठाने  
+हेम्नः प्रतिष्ठानानि पादाः यस्मिन् वरास्तरणसंवृते आसने राजपीठे सुग्रीवं  
+मन्त्रैः विधिवत् प्राङ्मुखं स्थापयित्वा तीर्थेभ्यः पुण्यहेतुभ्यः  
+नद्यादिभ्यः शुभैः ऋषभशृङ्गादिभिराहृत्य संस्थापितानि अपो जलानि  
+कनककुम्भेषु निधाय प्रसन्नेन प्रसादेनोपलक्षिताः वानरर्षभाः गजादयः  
+शास्त्रदृष्टेन शास्त्रोक्तेन विधिना महर्षिविहितेन महर्षीणामाज्ञया च  
+सुग्रीवमभ्यषिञ्चन्त । तत्र दृष्टान्तः सुगन्धिना सलिलेन सहस्राक्षं  
+सहस्रसंख्याकनयनविक्षिष्टं वासवमिन्द्रं वसवो यथा । श्लोकषट्कमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1357,6 +1946,27 @@ Then, on the delightful summit of the palace (_prāsāda-śikhare ramye_), beaut
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And fresh-culled garlands sweet and gay, 
+Placed on his throne, Sugríva bent
+
+His looks toward the Orient. In horns from forehead of the bull.
+
+In pitchers bright and beautiful, 
+In urns of gold the Vánara took
+
+Pure water brought from stream and brook, 
+From every consecrated strand
+
+And every sea that beats the land. Then, as prescribed by sacred lore
+
+And many a mighty sage of yore, 
+The leaders of the Vánars poured
+
+The sacred water on their lord.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1446,6 +2056,36 @@ horn of rhino is said to be the highest method of *abhiSeka* anointment.
 
 **36:** consecrated Sugrīva (_abhyaṣiñcata sugrīvam_) with clear, fragrant water (_prasannena sugandhinā salilena_), just as the Vasus consecrated Vāsava [Indra], the thousand-eyed lord.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्लिन्नवाससमार्द्रवाससम् । शाखामृगमहामात्रा वानरबलप्रधानाः ।  
+१३ ॥ सीतान्वेषणोद्योगं सुग्रीवस्यालक्ष्याह-पूर्वोऽयमिति । ये चत्वारो वार्षिकसंज्ञकाः प्रवृत्तास्तेषामयं पूर्वं इति योजना ।  
+२१ ॥ प्रविष्टं भीमविक्रान्तमिति । ऽप्रविश्य त्वभिनिष्क्रान्तम्ऽ इति पाठे प्रविश्यान्तःपुरगतशोकादिकं दृष्ट्वाभिषेकाय तु पुनर्निष्क्रान्तं प्रतिनिवृत्तम् । सभामागतमित्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रूपम्, अक्षततण्डुलं हरिद्रामिश्रम् । प्रियङ्गु सूक्ष्मधान्यविशेषः । वाराही वराहचर्मविकृती । "सुपां सुलुक्" इत्यादिना पूर्वसवर्णदीर्घः ॥ २३-२६ ॥ समालम्भनम् अनुलेपनविशेषः । "समालम्भो विलेपनम्" इत्यमरः । रोचनां गोरोचनाम् । समनःशिलां शैलधातुविशेषसंहितं तिलकसाधनं मनःशिला ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततस्ते वानरश्रेष्ठमित्यारभ्य वसवो वासवं यथेत्यन्तमेकं वाक्यम् । यथाकालं  
+विहितकालमनतिक्रम्य । यथाविधि यथाक्रमम् । द्विजर्षभान् याजनार्थमाहूतान् ।  
+समिद्धं ज्वलितम् । जातवेदसम् अग्निम् । मन्त्रिविदः वानरपुरोहिताः  
+हेमप्रतिष्ठाने हेममयपादयुक्ते । वरासनविशेषणमेतत् । नदीनदेभ्यस्तीर्थेभ्यः  
+समुद्रेभ्यश्च अपः आहृत्य आनीय, संहृत्य सम्मिश्रीकृत्य तद्विमलं जलं  
+कनककुम्भेषु निधाय तेभ्यो वृषभशृङ्गादिभिरुद्धृत्य, शास्त्रदृष्टेन विधिना  
+क्रमेण, महर्षिविहितेन कल्पसूत्रविहितेन च विधिना अभ्यषिञ्चन्त
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ततस्त इत्यादि वसवो वासवं यथेत्यन्तमेकं वाक्यम् । द्विजर्षभान् वानरजातीयद्विजर्षभान् ॥ ४।२६।२८,२९ ॥
+
+तत इति । हेमप्रतिष्ठाने वरास्तरणसंवृते इत्येतदुभयं वरासनविशेषणम् । हेमप्रतिष्ठाने हेममयपीठयुक्ते । नदीनदेभ्यः तीर्थेभ्यः समुद्रेभ्यश्च अपः संहृत्य आहृत्य च सम्मिलिताः कृत्वा विमलं जलं कनककुम्भेषु निधायेति सम्बन्धः । शास्त्रदृष्टेन महर्षिविहितेन । शास्त्रं वेदः, महर्षयः मन्वादयः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1463,6 +2103,16 @@ Amid the jubilant roars of hundreds of thousands of monkeys, Sugrīva embraces a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From every Vánar at the close
+
+Of that imperial rite arose 
+Shouts of glad triumph, loud and long
+
+Repeated by the high-souled throng.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1498,6 +2148,12 @@ high hullabaloos while Sugreeva is anointed. [4-26-37]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 When Sugrīva had been consecrated (_abhiṣikte tu sugrīve_), all those great-souled bulls among monkeys, filled with joy, cried out aloud by the hundreds of thousands (_śata-sahasraśaḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभिषिक्त इति । सुग्रीवे अभिषिक्ते सति वानरपुङ्गवाः हृष्टाः सन्तः  
+प्रचुक्रुशुः प्रभूतं स्वजातीयशब्दं चक्रुः
 </details>
 </details>
 
@@ -1550,6 +2206,12 @@ Rama's word. [4-26-38]
 
 Fulfilling the words of Rāma (_rāmasya tu vacaḥ kurvan_), Sugrīva, lord of the monkeys, embraced Aṅgada warmly (_aṅgadaṃ sampariṣvajya_) and consecrated him in the office of heir apparent (_yauvarājye &#x27;bhyaṣecayat_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामस्येति । सुग्रीवः रामस्य वचः रामकर्तृकाज्ञां कुर्वन् सन् अङ्गदं  
+संपरिष्वज्य यौवराज्ये अभ्यषेचयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1559,6 +2221,23 @@ Fulfilling the words of Rāma (_rāmasya tu vacaḥ kurvan_), Sugrīva, lord of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sugríva, when the rite was done,
+
+Obeyed the hest of Raghu's son. Prince Angad to his breast he strained.
+
+And partner of his sway ordained. Once more from all the host rang out
+
+The loud huzza and jovful shout. 'Well done! well done!' each Vánar cried.
+
+And good Sugríva glorified. [^gr4_4_26_p4_n1] [^gr4_4_26_p4_n2]
+
+[^gr4_4_26_p4_n1]: Baudháyana and others.
+
+[^gr4_4_26_p4_n2]: Sugríva appears to hare been consecrated with all the ceremonies that attended the Abhisheka or coronation of an Indian prince of the Aryan race. Compare the preparations made for Rama's consecration, Book II. Canto III. Thus Homer frequently introduces into Troy the rites of Hellenic worship.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1601,6 +2280,22 @@ done, well done.' [4-26-39]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And when Aṅgada was consecrated, the great-souled monkeys, full of tender compassion (_sānukrośāḥ_), praised Sugrīva, crying “Bravo! Bravo!” (_sādhu sādhv iti_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ताद्दशे सुग्रीवाङ्गदा भिषेकरूपोत्सवे । वर्तति वर्तमाने सति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+राममिति । तादृशे सुग्रीवाङ्गदाभिषेकरूपमहोत्सवे वर्तति वर्तमाने सति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अङ्गद इति । अङ्गदे अभिषिक्ते यौवराज्याभिषेकं प्राप्ते सति सानुक्रोशाः  
+दयावन्तः प्लवङ्गमाः साधु साध्विति सुग्रीवमपूजयन्
 </details>
 </details>
 
@@ -1654,6 +2349,12 @@ the great-souled Rama, and even Lakshmana too. [4-26-40]
 
 And while that auspicious festival was taking place there (_tādṛśe tatra vartini_), all of them, delighted at heart, praised the great-souled Rāma and Lakṣmaṇa again and again (_punaḥ punaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राममिति । तादृशे विधिपूर्वके तत्र तस्मिन्नभिषेके वर्तति वर्तमाने सति  
+सर्वे वानराः समं लक्ष्मणं च पुनः पुनस्तुष्टुवुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1663,6 +2364,14 @@ And while that auspicious festival was taking place there (_tādṛśe tatra var
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then with glad voices loudly raised
+Were Ráma and his brother praised;
+And bright Kishkindha shone that day
+With happy throngs and banners gay.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1707,6 +2416,28 @@ and banners is further splendorous with blithe and burly monkeys overspreading i
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thronged with joyful and thriving citizens (_hṛṣṭa-puṣṭa-janākīrṇā_) and beautified with pennons and banners (_patākā-dhvaja-śobhitā_), the delightful city of Kiṣkindhā shone within the mountain cavern.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हृष्टेति । पताकाध्वजयोर्भेद उक्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने षड्विंशः सर्गः ॥ २६ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां षड्विंशः सर्गः ॥ २६ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हृष्टेति । गिरिगह्वरे विद्यमाना किष्किन्धा हृष्टपुष्टनाकीर्णा अत एव  
+पताकाध्वजशोभिता अत एव रम्या बभूव
 </details>
 </details>
 
@@ -1784,6 +2515,22 @@ Indra. [4-26-42]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having reported his grand consecration (_mahābhiṣekam_) to the great-souled Rāma at that time, the valiant lord of the monkey host regained his wife Rumā (_rumāṃ ca bhāryām upalabhya_) and attained the sovereignty like the lord of the thirty gods [Indra].
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निवेद्येति । निवेद्य, रामसमीपमागत्य निवेद्येत्यर्थः ।
+
+इति श्रीगोविन्द० श्रीरामायण० मुक्ता० किष्किन्धा० षाड्विंशः सर्गः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निवेद्येति । कपिवाहिनीपतिः वानरसेनाधीशः सुग्रीवः महाभिषेकं रामाय निवेद्य  
+रुमां भार्यामुपलभ्य प्राप्य त्रिदशाधिप इव राज्यमवाप
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ किष्किन्धाकाण्डे  
+षड्विंशः सर्गः
 </details>
 </details>
 

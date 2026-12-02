@@ -41,6 +41,12 @@ As the long night of lamentation passes after King Daśaratha’s demise, the ro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+That night of sorrow passed away, 
+And rose again the God of Day.
+</details>
+
 <details><summary>मूलम्</summary>
 
 आक्रन्दिता निरानन्दा सास्रकण्ठजनाविला ।  
@@ -83,6 +89,29 @@ with tears in their throats, slowly passed over.
 
 Bereft of all joy through loud lamentations (_ākrandita-nirānandā_) and crowded with people whose throats were choked with tears (_sāsra-kaṇṭha-janākulā_), that long-drawn night (_avatatā śarvarī_) passed away in Ayodhyā.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आक्रन्दितेति । आक्रन्दितेन रोदनेन निरानन्दा । सास्रकण्ठजनाकुला विलापास्रकण्ठजनैः क्षुब्धा । शर्वरी अयोध्यायां ततः विस्तृता दुःखवशाद्दीर्घभूता व्यतीयाय
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दिवावृत्तं वर्णयितुमाह-- आक्रन्दितेति । आक्रन्दिता आसमन्तात्क्रन्दितं  
+परिदेवनं यस्यामत एव सास्रकण्ठैः अश्रुसहितकण्ठविशिष्टैर्जनैराकुला निबिडा  
+अयोध्यायामवतत अतिविस्तृतात्वेन प्रतीयमाना या शर्वरी रात्रिः सा व्यतीयाय
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ मन्त्रिपुरोहितादिभिः सम्मन्त्रणं राजाभिषेकाय।आक्रन्दितेत्यादि। मत्वर्थीयाजन्तः, आक्रन्दितवती अत एव निरानन्दा च तथा। अयोध्यायां अवततादीर्घा ॥ १ ॥
+
+१आक्रन्दिताच।
+
+आक्रन्दितेन हेतुना निरानन्दागो।
+
+आक्रन्दशब्दात् इतज्विवक्षणे, मत्वर्थीयाजन्तत्वाश्रयणं व्यर्थमेव ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -92,6 +121,12 @@ Bereft of all joy through loud lamentations (_ākrandita-nirānandā_) and crowd
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then all the twice-born peers of state 
+Together met for high debate.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -135,6 +170,26 @@ throne, together gathered at the assembly.
 
 When that night had passed away and the sun had risen, the twice-born kingmakers (_rāja-kartāraḥ dvijātayaḥ_) assembled together and entered the royal assembly hall (_sabhām īyuḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+व्यतीतायामिति । राजकर्तारः राजाभिषेककर्तारो द्विजातयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+व्यतीतायामिति । राजकर्तारः राजोचितकर्मनिर्वाहकाः द्विजातयः समेत्य  
+सङ्घीभूय सभामीयुः प्रापुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+राजकर्तारःराजा कर्तासाक्षात् शिक्षणकर्ता येषां ते तथा राज्ञोऽशेषकार्यकर्तारश्च तथा, मन्त्रिपुरोहितादय इति यावत् ॥ २ ॥
+
+सभावसिष्ठसभा।
+
+राजकर्तारःराजाभिषेककार्यकर्तारःगो। वस्तुतस्तु राज्यनिर्वाहकाः अमात्यमन्त्रिप्रभृतय इत्यर्थः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -146,6 +201,23 @@ When that night had passed away and the sun had risen, the twice-born kingmakers
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Jáválí, lord of mighty fame. And Gautam, and Kátyáyan came,
+
+And Márkandeya's reverend age, 
+And Vámadeva, glorious sage:
+
+Sprung from Mudgalya's seed the one, 
+The other ancient Kas'yap's son.
+
+With lesser lords these Bráhmans each 
+Spoke in his turn his several speech,
+
+And turning to Vas'ishtha, best 
+Of household priests him thus addressed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -200,6 +272,29 @@ Vasishta and one by one spoke as follows:
 
 **4:** Turning directly toward Vasiṣṭha (_vasiṣṭham evābhimukhāḥ_), the foremost royal family priest (_śreṣṭhaṃ rāja-purohitam_), those twice-born sages together with the ministers uttered their respective counsels (_pṛthag vācam udīrayan_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+द्विजातीन्निर्दिशन्नाह-- मार्कण्डेय इति द्वाभ्याम् । श्रेष्ठं  
+वशिष्ठमेवाभिमुखाः एते मार्कण्डेयादयो द्विजाः अमात्यैः सह पृथक् भिन्नां  
+वाचमुदीरयन्नकथयन् आगमशास्त्रस्यानित्यत्वादाड्विरहः । श्लोकद्वयमेकान्वयि  
+॥ २।६७।३,४ ॥
+
+तद्वचनान्येवाह-- अतीतेति । नो ऽस्माकं पार्थिवे पञ्चत्वम् ।  
+अप्रकटसाकेतमापन्ने प्राप्ते सति वर्षशतोपमा या एका शर्वरी सा दुःखं यथा  
+स्यात्तथा अतीता
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एते द्विजाः सहामात्यैः पृथग्वाचमुदीरयन्।
+
+वसिष्ठमेवाभिमुखाः श्रेष्ठं राजपुरोहितम् ॥ ४ ॥
+
+पृथग्वाचमिति। भिन्नभिन्नप्रस्थानतया राजकार्यविषये अब्रुवन्। एवञ्च कार्यसिद्ध्ययोगात् वसिष्ठमेव प्रमाणीकृत्य तमेवाभिमुखा बभूवुः ॥
+
+॥ २।६७।३,४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -209,6 +304,15 @@ Vasishta and one by one spoke as follows:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The night of bitter woe has past, 
+Which seemed a hundred years to last,
+
+Our king, in sorrow for his son, 
+Reunion with the Five has won.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -257,6 +361,30 @@ difficulty."
 
 “That night which seemed unto us like a hundred years (_varṣa-śatopamā_) has passed away in sorrow (_duḥkham_), now that this monarch has met his dissolution (_pañcatvam āpanne_) through grief for his son.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अतीतेति । अस्मिन् पार्थिवे पुत्रशोकेन पञ्चत्वमापन्ने सति । या शर्वरी नः  
+अस्माकं वर्षशतोपमा आसीत् । सा शर्वरी दुःखं यथा तथा अतीता
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एत इति । द्विजाः उदीरयन् । अडभाव आर्षः ॥ २।६७।३,४ ॥
+
+अतीतेति । पुत्रशोकेनास्मिन् पार्थिवे पञ्चत्वमापन्ने सति । दुःखं यथातथा वर्षशतोपमा शर्वरी अतीतेति सम्बन्धः ॥ २।६७।५,६ ॥
+
+उभाविति । कैकयेषु केकयदेशेषु । राजगृहे राजगृहनाम्नि पुरे, वर्तते इति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पञ्चत्वंमरणम् ॥ ५ ॥
+
+दुःखं इति क्रियाविशेषणम्।
+
+१दुःखाङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -266,6 +394,15 @@ difficulty."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His soul is where the blessed are, 
+While Ráma roams in woods afar,
+
+And Lakshman, bright in glorious deeds, 
+Goes where his well-loved brother leads.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -309,6 +446,11 @@ Lakshmana followed suit and went along with Rama."
 
 The great king has ascended to heaven (_svargataḥ_), Rāma has betaken himself to the forest (_araṇyam āśritaḥ_), and the radiant Lakṣmaṇa too has gone forth along with Rāma himself.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वर्गेति । महाराजः स्वर्गस्थः अप्रकटसाकेतपुरनिवासी बभूवेति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -326,6 +468,17 @@ Warning that a kingless realm perishes, the sages begin their famous litany: in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Bharat and S'atrughna, they 
+Who smite their foes in battle fray,
+
+Far in the realm of Kekaya stay, 
+Where their maternal grandsire's care
+
+Keeps Rájagriha's city fair.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -369,6 +522,30 @@ beautiful house of their maternal uncle in the city of Rajagriha in the kingdom 
 
 Both Bharata and Śatrughna, the scorchers of foes (_parantapau_), are among the Kekayas in the delightful city of Rājagṛha, in the abode of their maternal grandfather (_mātāmaha-niveśane_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उभाविति । राजगृहे राजगृहनामनि पुरे, वर्तेते इति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उभाविति केकयेषु तदभिधदेशेषु राजगृहे तदभिधे पुरे रम्ये मातामहनिवेशने  
+मातामहस्य गृहे भरतशत्रुघ्नौ आसते इति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+उभौ भरतशत्रुघ्नौ केकयेषु परन्तपौ।
+
+पुरे राजगृहे रम्ये मातामहनिवेशने ॥ ७ ॥
+
+केकयेष्विति। अवान्तरभेदापेक्षया बहुवचनम्। राजगृहेराजगृहाख्ये ॥ ७ ॥
+
+वर्तेते इति। शेषःगो।
+
+॥ २।६७।६,७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -378,6 +555,14 @@ Both Bharata and Śatrughna, the scorchers of foes (_parantapau_), are among the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Let one of old Ikshváku's race
+
+Obtain this day the sovereign's place, 
+Or havoc and destruction straight
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -422,6 +607,20 @@ nation without a king should result in a collapse indeed."
 
 Let someone among the Ikṣvākus be appointed king here this very day (_ihādyaiva_), for without a king (_arājakam_) our realm would utterly perish (_vināśaṃ samavāpnuyāt_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इक्ष्वाकूणामिति । इह अस्यामयोध्यायामिक्ष्वाकूणां मध्ये कश्चिद्राजा  
+रक्षकत्वेन राजसदृशः अद्यैव विधीयताम् । तदभावे दोषमाह--अराजकं  
+नियन्तृरहितं राष्ट्रं विनाशं समवाप्नुयात्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इहअद्य उपदिष्टानां इक्ष्वाकूणां चतुर्णां कुमाराणां मध्ये कश्चित् राजा विधीयताम्। नःअस्माकं राष्ट्रं अराजकं सत् यथा चेन्नाशं नाप्नुयात् तथा विधीयतामित्यन्वयः ॥ ८ ॥
+
+अत्र तिलके तु "राजकं सद्धि राष्ट्रं नो नाशं नावाप्नुयाद्यथा।ऽ इति कतकसम्मतः पाठः। नःअस्माकं राष्ट्राराजकराजयुतं सत् नाशं नाप्नुयाद्यथा तथा कश्चिद्राजा विधीयतामित्यन्वयः। हिर्वाक्यालङ्कार" इत्यनूदितम्।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -431,6 +630,16 @@ Let someone among the Ikṣvākus be appointed king here this very day (_ihādya
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Our kingless land will devastate. In kingless lands no thunder's voice,
+
+No lightning wreaths the heart rejoice, 
+Nor does Parjanya's heavenly rain
+
+Descend upon the burning plain. Where none is king, the sower's hand
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -474,6 +683,24 @@ the land in a country without a king."
 
 In a kingless land (_nārājake janapade_), the loud-thundering rain-cloud (_mahā-svanaḥ parjanyaḥ_), garlanded with lightning (_vidyun-mālī_), does not shower the earth with heavenly water (_divyena vāriṇā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अराजकत्वस्य विनाशहेतुत्वं प्रपञ्चयति--नाराजक इत्यादिना ।  
+विद्युन्मालीत्यादिविशेषणैर्महावर्षो दुर्लभ इति भावः । दिव्येनेत्यनेन  
+शिलावर्षस्तु भविष्यतीति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विनाशे हेतुं वदन्नाह-- नेत्यादिभिः । विद्युत एव माला अस्येति महास्वनः  
+अतिस्वनविशिष्टः पर्जन्यो मेघः अराजके दिव्येन वारिणा नाभिवर्षति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विद्युन्मालीव्रीह्यादित्वादिनिः ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -483,6 +710,14 @@ In a kingless land (_nārājake janapade_), the loud-thundering rain-cloud (_mah
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Casts not the seed upon the land; 
+The son against the father strives.
+
+And husbands fail to rule their wives.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -526,6 +761,31 @@ son is not amenable to the control of a father nor a wife in the authority of he
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 In a kingless land, not a handful of seed (_bīja-muṣṭiḥ_) is scattered upon the field; in a kingless land, neither does a son abide under his father’s command, nor a wife under her husband’s control (_vartate vaśe_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नेति । बीजमुष्टिः न प्रकीर्यते फललाभनिश्चयाभावादिति भावः । भार्या वशे न  
+वर्तते व्यभिचारे शिक्षकाभावादिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इक्ष्वाकूणामिति । इक्ष्वाकूणां मध्ये ॥ २।६७।८,९ ॥
+
+नाराजक इति । बीजमुष्टिर्न प्रकीर्यते बीजवापो न क्रियत इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । बीजमुष्टिः बीजयुक्तकर्षकबद्धकरः न प्रकीर्यते मुच्यते । किञ्च  
+मुष्टेः बीजं बीजमुष्टिः राजदन्तादित्वान्मुष्टेः परत्वं न प्रकीर्यते  
+उप्यते पुत्रः पितुर्वशे भार्या च पत्युर्वशे न वर्तते, प्रत्युरिति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+बीजमुष्टिः न प्रकीर्यत इति। क्षोभात् भयात्, फलप्राप्तौ लुण्टाकशङ्कया, प्रमाणाभावाच्चेत्याशयः। पितुर्वशे पुत्रो न वर्तते इत्यादिकं, अतिक्रमे दण्डयित्रभावात् ॥ १० ॥
 </details>
 </details>
 
@@ -581,6 +841,42 @@ truth? "
 
 In a kingless land there is no wealth, nor is a wife secure in a kingless land; and what is an even greater calamity (_atyāhitam_), whence can there be truth (_kutaḥ satyam_) in a kingless land?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नाराजक इति । धनं नास्ति चोरभयादिति भावः । भार्या नास्ति बन्धुनिग्रहादिति  
+भावः । इदं वक्ष्यमाणम् । अन्यत् पूर्वोक्तभयादन्यत् । अत्याहितं  
+महाभीतिरस्ति । "अत्याहितं महाभीतिः" इत्यमरः । तदेवाह कुत इति । सत्यं  
+क्रयविक्रयादिलक्षणम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इदमत्याहितं च नास्ति "अत्याहितं महाभीतिः" इत्यमरः । अराजके सति अमार्गवर्तिनां न कुत्रापि भयशङ्केति भावः । पुण्यगृहाणि पुण्यसम्पादकानि सत्रगृहाणि, मठादीनि वा ॥ २।६७।११,१२ ॥
+
+सत्राणि दीर्घसत्राणि । नान्वासते न कुर्वन्तीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अराजके इति । धनं नास्ति भार्यापि नास्ति व्यभिचारनिरतात्वाद्गृहे न  
+तिष्ठतीत्यर्थः । इदमुक्तमत्याहितं महद्भयम् "अत्याहितं महाभीतिः" इत्यमरः  
+। तर्हि अन्यदेतद्भिन्नमसत्यं सर्वधर्ममूलसत्प्रभाषणं कुतः न  
+सम्भवतीत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+धनाद्यभावश्च (स्व)परिपालकाभावादेव। इदंउक्तरूपं अत्याहितंमहद्भयं अराजके प्रथमं प्राप्नोति। अन्यत् सत्यमिति। पितापुत्रपतिभार्यारूपप्रधानसत्यात् अन्यत् सत्यंक्रयविक्रयादिलक्षणं कुतः? ॥ ११ ॥
+
+१अराच।
+
+२नास्तिच।
+
+३सौख्यङ।
+
+धनं नास्ति चोरभयात्। भार्या नास्ति बन्धुनिग्रहादिति भावःगो। विटाद्युपद्रवादिति वा हेतुः। एवं धर्ममूलानां भार्यादीनामेवाभावे अन्यत् किं वा व्यवतिष्ठेतेत्याशयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -590,6 +886,11 @@ In a kingless land there is no wealth, nor is a wife secure in a kingless land; 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In kingless realms no princes call
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -633,6 +934,29 @@ erect beautiful parks or temples."
 
 In a kingless land, men do not build assembly halls (_kārayanti sabhām_), nor do they joyfully construct delightful pleasure-gardens (_udyānāni ramyāṇi_) and sacred edifices (_puṇya-gṛhāṇi_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सभां न कारयन्ति मनस्स्वास्थ्याभावात् । उद्यानानि न कारयन्ति छेदनभयात् ।  
+पुण्यगृहाणि देवतायतनादीनि न कारयन्ति दुर्गनिर्माणभयादिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । सभां न कारयन्ति धर्मविचारकारणीभूता सभा न भवतीत्यर्थः ।  
+उद्यानादीनि च न कारयन्ति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यन्तिप्राप्नुवन्ति न्यायविचारायेति शेषः। उद्यानादीनि च न यन्तीतिवस्त्राद्यपहारभयादेव ॥ १२ ॥
+
+स्वमनीषितमेव न्यायं मन्येरन्निति भावः। कारयन्ति इति (गो।) पाठेउद्यानादीनि न कारयन्ति।
+
+१कारयन्तिङ। च।
+
+पुष्यगृहंदेवतायतनम्गो। मठादिर्वाती।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -650,6 +974,14 @@ In a kingless land, self-controlled Brahmins do not perform long Soma sacrifices
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Their friends to meet in crowded hall; 
+No joyful citizens resort
+
+To garden trim or sacred court. In kingless realms no Twice-born care
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -695,6 +1027,24 @@ sacrifices."
 
 In a kingless land, twice-born Brahmins devoted to sacrifice (_yajña-śīlāḥ_), self-controlled (_dāntāḥ_) and strict in their vows (_saṃśita-vratāḥ_), do not sit through long sacrificial sessions (_satrāṇy anvāsate_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ब्रह्म वेदः तदध्येतारो ब्राह्मणाः । "तदधीते तद्वेद" इत्यण् । सत्राणि  
+महायज्ञान् । यत्र सर्वे यजमानाः सर्वे ऋत्विजः । नान्वासते नानुतिष्ठन्ति,  
+विघ्नभयात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । द्विजातयः यज्ञशीलाः यागसम्पादकस्वभाववन्तः अत एव दान्ताः  
+जितेन्द्रियाः संशितव्रताः ब्राह्मणाः सत्राणि महायागान्नान्वासते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सत्रंयत्र सर्वे दीक्षीताः, सर्वे च ऋत्विजः तदेव, तत् नान्वासतेनानुतिष्ठन्ति ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -704,6 +1054,14 @@ In a kingless land, twice-born Brahmins devoted to sacrifice (_yajña-śīlāḥ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To sacrifice with text and prayer, 
+Nor Bráhmans, who their vows maintain,
+
+The great solemnities ordain. The joys of happier days have ceased:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -750,6 +1108,29 @@ sacrificial rites do not bestow proper gifts"
 
 In a kingless land, wealthy (_vasu-sampannāḥ_) sacrificing Brahmins (_yajvanaḥ_) do not distribute munificent sacrificial gifts (_vṛsjanty āpta-dakṣiṇāḥ_) in great sacrifices.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यज्वनः यज्वानः । वसुसम्पन्ना अपि धनसम्पन्ना अपि । आप्तदक्षिणाः  
+भूरिदक्षिणाः । न विसृजन्ति न दिशन्ति । आढ्यत्वव्यञ्जनेन दण्डभयादिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । महायज्ञेषु किञ्चिद्धेतुकोत्कटेच्छाहेतुकप्रवृत्तमहायागेषु  
+वसुसम्पूर्णाः अतिधनवन्तो ऽपि ब्राह्मणाः आप्तदक्षिणाः आप्ताः  
+विधिप्राप्ताः शास्त्रोक्ता इत्यर्थः । दक्षिणाः कर्मधारयः यज्वनः ऋत्विजः  
+उद्दिश्य न विसृजन्ति ददति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वसुभिः सम्पूर्णास्तथा। आप्तदक्षिणाःयथाप्राप्तदक्षिणाः न विसृजन्ति ॥ १४ ॥
+
+यज्वनःयज्वानः वसुसम्पन्ना अपि आप्तदक्षिणाःभूरिदक्षिणाः न विसृजन्ति न दिशन्ति, आढ्यत्वव्यञ्जनेन दण्डभयात्गो। भूरिदक्षिणाः यज्वनःऋत्विजः प्रति न विसृजन्तिति।
+
+१सम्पन्नाःङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -759,6 +1140,14 @@ In a kingless land, wealthy (_vasu-sampannāḥ_) sacrificing Brahmins (_yajvana
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No gathering, festival, or feast 
+Together calls the merry throng
+
+Delighted with the play and song.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -805,6 +1194,30 @@ actors, and dancers exhibit their talents are not frequently arranged"
 
 In a kingless land, neither festivals (_utsavāḥ_) nor public gatherings (_samājāḥ_)—abounding in actors and dancers (_prabhūta-naṭa-nartakāḥ_) and enhancing the prosperity of the realm (_rāṣṭra-vardhanāḥ_)—flourish.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नटाः नाट्याभिनयसमर्थाः, प्रायेणाह राष्ट्रवर्धना इति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उत्सवाः देवताद्युत्सवाः । समाजः परिषदः यात्रा इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । प्रभूताः प्रवृद्धा नटाः अभिनयसमर्थाः नर्तकाः गात्रविक्षेपणकर्तारो  
+येषु ते राष्ट्रवर्धनाः देशवृद्धिकारकाः उत्सवाः देवोद्देश्यकोत्साहाः  
+समाजाः विवाहाद्युत्सवाः न वर्धन्ते न भवन्तीत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नटनर्तकाःसूत्रधारतत्प्रणर्त्यशैलूषाः। उत्सवाः देवानाम्। समाजःतत्तद्राष्ट्रकार्यसिद्धिप्रयोजनः सेन समवायः, उभयं राष्ट्रवर्धनं भवति, दृष्टादृष्टदुरितशान्तिद्वारेण ॥ १५ ॥
+
+१दुष्प्रवर्धनाःङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -814,6 +1227,16 @@ In a kingless land, neither festivals (_utsavāḥ_) nor public gatherings (_sam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In kingless lands it ne'er is well
+
+With sons of trade who buy and sell: 
+No men who pleasant tales repeat
+
+Delight the crowd with stories sweet. In kingless realms we ne'er behold
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -858,6 +1281,40 @@ have a knack for narrating stories do not gratify story- lovers with their tales
 
 In a kingless land, men of business (_vyavahāriṇaḥ_) do not achieve their aims (_siddhārthāḥ_), nor are lovers of sacred lore (_kathā-śīlāḥ_) delighted with narratives told by engaging storytellers (_kathā-priyaiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यवहारिणः कमप्यर्थमुद्दिश्यान्योन्यं विवदमानाः । सिद्धार्थाः  
+लब्धप्रयोजनाः । न भवन्ति निरूपणनियमनकर्तुरभावादुत्कोचप्रायत्वाच्चेति  
+भावः । यद्वा व्यवहारिणः क्रयविक्रयरूपेण व्यापारेण जीवन्तः । कथाशीलाः  
+इतिहासपुराणादिकथावदनशीलाः । कथाप्रियैः कथासु तत्परैः श्रोतृभिः । कथाभिः  
+हेतुभिः । नानुरज्यन्ते अनुरक्ता न क्रियन्ते । श्रोतृ़णां  
+स्वाथ्याभावादिति भावः । यद्वा कथाशीलाः वावदूकाः कथाभिः वादजल्पवितण्डाभिः  
+। कथाप्रियैः सामाजिकैः सह । नानुरज्यन्ते न तुष्यन्ति ।  
+तत्पारितोषिकादिप्रदराजाभावात्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+व्यवहारिणः कमप्यर्थमुद्दिश्य अन्योन्यं विवदमानाः । सिद्धार्था निर्णीतार्था न भवन्ति । यद्वा व्यवहारिणः क्रयविक्रयरूपेण व्यापारेण ये जीवन्ति ते व्यवहारिणः सिद्धार्था निष्पन्नप्रयोजना न भवन्ति । किञ्च कथाशीलाः इतिहासपुराणकथावदनशीलाः । कथाप्रियैः कथा प्रिया येषां तैः जनैः, कथाभिर्नानुरज्यन्ते वक्तृश्रोतृ़णां स्वास्थ्याभावादिति बावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । कथाशीलाः भगवद्वार्ताश्रवणस्वभावा अपि व्यवहारिणः स्वजीविकार्थं  
+क्रयविक्रयकर्तारः जनाः असिद्धार्थाः अनिष्पन्नप्रयोजनाः सन्तः कथा  
+भगवद्वार्ताकथनं प्रिया प्रीतिकारिका येषां तैः पौराणिकैः कथिताभिः कथाभिः  
+नानुरज्यन्ते प्रीयन्ते तेन प्रीतिपरमकारणीभूतचित्तस्वास्थ्याभावः
+
+सूचितः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+व्यवहारिणःवादिनः। कथापुराणादिकथा। नानुरज्यन्त इति। पौराणिकैरिति शेषः ॥ १६ ॥
+
+व्यवहारिणःकमप्यर्थमुद्दिश्य अन्योन्यं विवदमानाः सिद्धार्था न भवन्ति, निरूपणनियमकर्तुरभावात् उत्कोचप्रायत्वाच्चेति भावः। ৷৷। ৷৷। कथाशीलाःवावदूकाः कथामिः नानुरज्यन्तेन तुष्यन्ति तत्पारितोषिकादिप्रदराजाभावात्गो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -867,6 +1324,14 @@ In a kingless land, men of business (_vyavahāriṇaḥ_) do not achieve their a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Young maidens decked with gems and gold, 
+Flock to the gardens blithe and gay
+
+To spend their evening hours in play. No lover in the flying car
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -910,6 +1375,18 @@ play there in the evening."
 
 In a kingless land, maidens adorned with gold (_kumāryo hema-bhūṣitāḥ_), gathering together (_samāgatāḥ_), do not go forth at eventide (_sāyāhne_) to sport in the pleasure-gardens.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समागताः सङ्घीभूताः । न यान्ति पुष्पापचयाद्यर्थं सखीभिः सह न यान्ति ।  
+चोरभयादिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । कुमार्यः समागताः सङ्घीभूताः हेमभूषिताः सत्यः क्रीडितुं  
+विहर्तुमुद्यानानि पुष्पवाटिकाः न यान्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -919,6 +1396,11 @@ In a kingless land, maidens adorned with gold (_kumāryo hema-bhūṣitāḥ_), 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Rides with his love to woods afar. In kingless lands no wealthy swain
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -962,6 +1444,13 @@ moving vehicles"
 
 In a kingless land, amorous men (_narāḥ kāminaḥ_) do not ride forth into the woods alongside their womenfolk in swift-moving vehicles (_vāhanaiḥ śīghra-gāmibhiḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । धनवन्तः कृषिगोरक्षजीविनः वैश्या इत्यर्थः । सुरक्षिताः  
+स्वपरिकरैरत्यन्तं रक्षिता अपि विवृतद्वाराः दिवापि अपिहितकपाटवन्तः सन्तः  
+न शेरते
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -979,6 +1468,14 @@ In a kingless land, householders cannot sleep with open doors, royal elephants d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who keeps the herd and reaps the grain, 
+Lies sleeping, blest with ample store,
+
+Securely near his open door.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1022,6 +1519,38 @@ sleep in their abodes well protected, with their doors open"
 
 In a kingless land, wealthy men (_dhanavantaḥ_) living by agriculture and cattle-rearing (_kṛṣi-gorakṣa-jīvinaḥ_), even when well-guarded, do not sleep with their doors left open (_vivṛta-dvārāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शीघ्रगामिभिर्वाहनैः रथैरित्यर्थः । न निर्यान्ति परिभवशङ्कयेति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । शीघ्रगामिभिः वाहनैः रथादिभिः करणैः नारीभिः सहिताः कामिनः नराः  
+अरण्यानि न निर्यान्ति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नाराजके जनपदे वाहनैः शीघ्रगामिभिः।
+
+नरा निर्यान्त्यरण्यानि नारीभिस्सह कामिनः ॥ १८ ॥
+
+नाराजके जनपदे धनवन्तः सुरक्षिताः।
+
+शेरते विवृतद्वाराः कृषिगोरक्षजीविनः ॥ १९ ॥
+
+नाराजके जनपदे बद्धघण्टा विषाणिनः।
+
+अटन्ति राजमार्गेषु कुञ्जराः षष्टिहायनाः ॥ २० ॥
+
+विषाणिनःप्रशस्तदन्तवन्तः। षष्टिः हायनाः येषां तेषष्टिहायनाः ॥ २० ॥
+
+अरण्यानिवनभोजनाद्यर्थम्।
+
+एतेन राजनि सति विवृतद्वारा एव शेरते स्मेति भाति ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1031,6 +1560,16 @@ In a kingless land, wealthy men (_dhanavantaḥ_) living by agriculture and catt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Upon the royal roads we see
+
+No tusked elephant roaming free, 
+Of three-score years, whose head and neck
+
+Sweet tinkling bells of silver deck. We hear no more the glad applause
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1074,6 +1613,13 @@ tusks, do not roam around on royal high ways
 
 In a kingless land, sixty-year-old tusked elephants (_kuñjarāḥ ṣaṣṭi-hāyanāḥ_), with bells fastened upon them (_baddha-ghaṇṭāḥ viṣāṇinaḥ_), do not roam along the royal highways (_rāja-mārgeṣu_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । षष्टिहायनाः षष्टिवर्षमितावस्थावन्तः बद्धघण्टाः विषाणिनः  
+प्रशस्तदन्तविशिष्टाः कुञ्जराः न अटन्ति घण्टाग्रहणदन्तोत्पाटनशङ्कयेति  
+तात्पर्यं तेन चौराणां बाहुल्यं सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1083,6 +1629,14 @@ In a kingless land, sixty-year-old tusked elephants (_kuñjarāḥ ṣaṣṭi-h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When his strong bow each rival draws, 
+No clap of hands, no eager cries
+
+That cheer each martial exercise.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1128,6 +1682,13 @@ heard."
 
 In a kingless land, the clap of the bowstring against the leather arm-guard (_tala-nirghoṣaḥ_) is never heard from archers ceaselessly shooting arrows (_śarān santatam asyatām_) in the practice of archery (_iṣvastrāṇām upāsane_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । सन्ततं निरन्तरं शरान्बाणान् अस्यतां लक्ष्यमुद्दिश्य त्यजतां  
+वीराणामिष्वस्त्राणामुपासने अभ्यासकाले तलनिर्घोषः  
+युद्धोत्साहजनकज्यासंयुक्तकरतलशब्दः न श्रूयते "स्यादुपासनमभ्यासः" इत्यमरः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1137,6 +1698,17 @@ In a kingless land, the clap of the bowstring against the leather arm-guard (_ta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In kingless realms no merchant bands
+
+Who travel forth to distant lands, 
+With precious wares their wagons load.
+
+And fear no danger on the road, 
+No sage secure in self-control,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1180,6 +1752,43 @@ merchandises, cannot travel safely in their voyages."
 
 In a kingless land, far-traveling merchants (_vaṇijo dūra-gāminaḥ_), heavily laden with abundant merchandise (_bahu-paṇya-samācitāḥ_), cannot travel along the roads in safety (_kṣemam adhvānam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्षेमं क्षेमावहम् । बहुपण्यैः समाचिताः समृद्धाः । यद्वा पण्यानां  
+क्रय्यद्रव्याणां समाचिताः दशभाराः । "आचितो दशभारः स्यात्" इत्यमरः । बहवः  
+पण्यसमाचिताः येषां ते तथोक्ताः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+बहुपण्यसमाचिताः बहुक्रयार्हवस्तुसहिताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । बहुपण्यसमाचिताः बहुपण्यैर्युक्ताः दूरगामिनो वणिजः क्षेमं यथा  
+स्यात्तथा अध्वानं न गच्छन्ति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नाराजके जनपदे वणिजो दूरगामिनः।
+
+गच्छन्ति क्षेममध्वानं बहुपण्यसमाचिताः ॥ २२ ॥
+
+नाराजके जनपदे चरत्येकचरो वशी।
+
+भावयन्नात्मनाऽऽत्मानं यत्र सायंगृहो मुनिः ॥ २३ ॥
+
+एकः असहाय एव चरतीत्येकचरः ॥ २३ ॥
+
+अस्यतांक्षिपतां। उपासनेअभ्यासे स्यादुपासनमभ्यसःऽ इत्यमरः। तलनिर्घोषःज्याकरतलनिर्घोषःगो। सन्तोषात् करतलघोषो वा।
+
+बहुपण्यैः समाचिताःसमृद्धाः, यद्वा पण्यानां क्रय्यद्रव्याणां समाचिताःदशभाराः आचितो दशभारः स्यात्ऽ इत्यमरः, बहवः पण्यसमाचिताः येषां ते तथागो।
+
+यस्मिन् देशे सायंकालो भवति तदेव गृहं यस्यतादृशो वशीजितेन्द्रियो मुनिः असहायः न चरितुं प्रभवति ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1189,6 +1798,14 @@ In a kingless land, far-traveling merchants (_vaṇijo dūra-gāminaḥ_), heavi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Brooding on God with mind and soul, 
+In lonely wanderings finds his home
+
+Where'er at eve his feet may roam.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1237,6 +1854,26 @@ around the city."
 
 In a kingless land, the self-subdued sage (_vaśī muniḥ_), wandering solitary (_eka-caraḥ_), making his home wherever evening falls (_yatra-sāyaṃ-gṛhaḥ_), and meditating upon the Supreme Self with his mind (_bhāvayann ātmanātmānam_), cannot roam in peace.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एको ऽसहायश्चरतीत्येकरचरः । वशी जितेन्द्रियः । आत्मना अन्तःकरणेन ।  
+आत्मानं परमात्मानम् । भावयन् चिन्तयन् । यत्र सायंगृहः यस्मिन्प्रदेशे  
+सायङ्कालो भवति तत्र गृहं निवासो यस्य तथा सन्न चरति अन्नप्रदात्रभावादिति  
+भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वशी जितेन्द्रियः । एकचरः यतिः "अष्टौ मास एकाकी यतिश्चेरत् " इति श्रुतेः । आत्मना मनसा यत्र सायं गृहं यस्मिन् प्रदेशे सायंकालो भवति तत्र गृहं निवासो यस्य सः तथा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । एकचरः असहायचारी वशी जितेन्द्रियः यत्र सायं तदेव गृहं निवासो यस्य  
+स मुनिः आत्मना मनसा आत्मानं परमात्मानं भाषयन् चिन्तयन्सन्न चरति गच्छति  
+अन्नलाभविषयकसंशयहेतुकचित्तस्वास्थ्याभावादिति भावः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1246,6 +1883,13 @@ In a kingless land, the self-subdued sage (_vaśī muniḥ_), wandering solitary
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In kingless realms no man is sure
+
+He holds his life and wealth secure.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1289,6 +1933,23 @@ cannot conquer enemies in battle."
 
 In a kingless land, neither acquisition nor preservation of goods (_yoga-kṣemam_) prevails; nor in a kingless land can an army withstand its enemies (_śatrūn viṣahate_) in battle.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+योगक्षेमम् अलब्धलाभो योगः, लब्धस्य परिपालनं क्षेमः, योगश्च क्षेमश्च  
+योगक्षेमम् । द्वन्द्वैकवद्भावः । विषहते जयति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+योगक्षेमम् अलब्धस्य लाभो योगः, तस्य पालनं क्षेमः । योगश्च योगक्षेमम् । द्वन्द्वैकवद्भावः । संवदन्तः व्याकुर्वन्तः । वनेषु ऋषीणां निवासेषु
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । योगक्षेमः योगेन सहितः क्षेमः न प्रवर्तते भवति अलभ्यलाभो योगः  
+लब्धस्य परिपालनं क्षेमः । सेना शत्रुन्न विषहते पराभावयति
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1306,6 +1967,15 @@ In a kingless land, neither horsemen nor scholars debating in the groves nor pio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In kingless lands no warriors smite
+
+The foeman's host in glorious fight. In kingless lands the wise no more.
+
+Well trained in Scripture's holy lore.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1349,6 +2019,37 @@ excellent horses and chariots."
 
 In a kingless land, finely adorned men (_narāḥ parimaṇḍitāḥ_) do not ride forth briskly (_sahasā saṃyānti_) on spirited, thoroughbred steeds (_hṛṣṭaiḥ parama-vājibhiḥ_) and on chariots.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । प्रतिमण्डिताः भूषिताः नराः हृष्टैः परमवाजिभिरुत्कृष्टाश्वैः  
+युक्तैः रथैः न संयान्ति "प्रतिमण्डितैः" इति पाठान्तरमिति भट्टाः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नाराजके जनपदे हृष्टैः परमवाजिभिः।
+
+नराः संयान्ति सहसा रथैश्च प्रतिमण्डितैः ॥ २५ ॥
+
+प्रतिमण्डितैःअलंकृतैः रथैः ॥ २५ ॥
+
+१योगक्षेमःङ।
+
+॥ २।६७।२४,२५ ॥ ॥ २।६७।२६,२७ ॥
+
+नाराजके जनपदे नराः शास्त्रविशारदाः।
+
+संवदन्तोऽवतिष्ठन्ते वनेषूपवनेषु च ॥ २६ ॥
+
+नाराजके जनपदे माल्यमोदकदक्षिणाः।
+
+देवताऽभ्यर्चनार्थाय कल्प्यन्ते नियतैर्जनैः ॥ २७ ॥
+
+कल्प्यन्तेप्रवर्त्यन्त इति यावत् ॥ २७ ॥
+
+॥ २।६७।२६,२७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1358,6 +2059,13 @@ In a kingless land, finely adorned men (_narāḥ parimaṇḍitāḥ_) do not r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In shady groves and gardens meet
+
+To argue in their calm retreat.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1401,6 +2109,13 @@ together in forests and groves."
 
 In a kingless land, men well-versed in the sacred sciences (_narāḥ śāstra-viśāradāḥ_) do not sit engaged in scholarly disputation (_saṃvadanto ’vatiṣṭhante_) in the woods and pleasure-groves (_vaneṣūpavaneṣu ca_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । शास्त्रविशारदाः शास्त्रेषु निपुणाः नराः वनेषु जलसमीपेषु उपवनेषु  
+आरामेषु वासं वदन्तः स्वस्वगृहीतपक्षस्थापनपूर्वकपरपक्षं निराकुर्वन्तः  
+सन्तः न वसिष्यन्ते शोभिष्यन्ते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1410,6 +2125,16 @@ In a kingless land, men well-versed in the sacred sciences (_narāḥ śāstra-v
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No longer, in religious fear,
+
+Do they who pious vows revere, 
+Bring dainty cates and wreaths of flowers
+
+As offerings to the heavenly powers.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1453,6 +2178,11 @@ offering to the deities, are not arranged by the appointed persons."
 
 In a kingless land, garlands, sweetmeats, and sacrificial offerings (_mālya-modaka-dakṣiṇāḥ_) are not prepared by devout men (_niyatair janaiḥ_) for the worship of the deities (_devatābhyarcanārthāya_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । नियतैः यतचित्तैर्जनैः माल्यादीनि न कल्प्यन्ते सम्पाद्यन्ते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1462,6 +2192,16 @@ In a kingless land, garlands, sweetmeats, and sacrificial offerings (_mālya-mod
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No longer, bright as trees in spring,
+
+Shine forth the children of the king 
+Resplendent in the people's eyes
+
+With aloe wood and sandal dyes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1508,6 +2248,12 @@ not figure brilliantly like trees in a spring time."
 
 In a kingless land, royal princes (_rāja-putrāḥ_), smeared with sandalwood and aloe paste (_candanāguru-rūṣitāḥ_), do not shine resplendent like flowering trees in spring (_vasanta iva śākhinaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । चन्दनादिभिः रूषिताः भूषिताः राजपुत्राः वसन्ते शाखिनो वृक्षा इव न  
+विराजन्ते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1517,6 +2263,16 @@ In a kingless land, royal princes (_rāja-putrāḥ_), smeared with sandalwood a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A brook where water once has been,
+
+A grove where grass no more is green, 
+Kine with no herdsman's guiding hand--
+
+So wretched is a kingless land. The car its waving banner rears,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1561,6 +2317,33 @@ like the cowherd less cows."
 
 Just as rivers are without water (_anudakā nadyaḥ_), or a forest without grass (_atṛṇaṃ vanam_), or kine without a cowherd (_agopālā yathā gāvaḥ_), even so is a kingdom without a king (_rāṣṭram arājakam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथेति । तथा राष्ट्रमिति न शोभत इति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यथेति । अराजकं राजरहितं राष्ट्रमुदकादिरहितनद्यादयो यथा तथा भवतीति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यथा ह्यनुदका नद्यः यथा वाऽप्यतृणं वनम्।
+
+अगोपाला यथा गावः तथा राष्ट्रमराजकम् ॥ २९ ॥
+
+ध्वजो रथस्य प्रज्ञानं धूमो ज्ञानं विभावसोः।
+
+तेषां यो नो ध्वजो राजा स देवत्वमितो गतः ॥ ३० ॥
+
+रथस्य प्रज्ञानंतत्स्थितिज्ञापकं, तथा विभावसोश्च धूमो ज्ञानंतत्स्थितिज्ञापकम्। तेषां राजकर्तृ़णां नःअस्माकं यो राजा ध्वजःअस्मासु राज्यव्यवहारप्रतिष्ठापकः, सः इतो देवत्वं गतः ॥ ३० ॥
+
+वसन्ते शाखिनःवृक्षा इव।
+
+विभावसुःअग्निः।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1578,6 +2361,14 @@ Without a king, men devour one another like fish and even heretics once curbed b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Banner of fire the smoke appears: 
+Our king, the banner of our pride,
+
+A God with Gods is glorified.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1622,6 +2413,20 @@ Dasaratha, like a flag, was an identity for us and he has left the world for a h
 
 The banner is the distinguishing emblem of a chariot (_dhvajo rathasya prajñānam_), and smoke is the sign of fire (_dhūmo jñānaṃ vibhāvasoḥ_); our king, who was the banner of us all, has departed hence to the state of the gods (_devatvam ito gataḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ध्वज इति । ध्वजो रथस्येत्यादिदृष्टान्तार्थं वचः । प्रज्ञानं ज्ञापकम् ।  
+ज्ञानं लिङ्गम् । ध्वजः प्रकाशकः । इतः अस्माल्लोकात्प्रेत्य देवत्वं गत  
+इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ध्वज इति । रथस्य प्रज्ञानमनुमानेन बोधकं ध्वजः विभावसोः वह्नेः  
+ज्ञानमनुमानेन बोधकं धूमः एतेन तेषां प्रसिद्धानां नो ऽस्माकं ध्वजो  
+ज्ञापको यो राजा स इतः निर्गत्येति शेषः । देवत्वमतिप्रमोदं गतः प्राप्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1631,6 +2436,16 @@ The banner is the distinguishing emblem of a chariot (_dhvajo rathasya prajñān
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In kingless lands no law is known,
+
+And none may call his wealth his own, 
+Each preys on each from hour to hour,
+
+As fish the weaker fish devour.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1677,6 +2492,12 @@ persons always eat away each other."
 
 In a kingless land, nothing remains the private property of anyone (_svakaṃ bhavati kasyacit_); like fishes in the water (_matsyā iva_), men constantly devour one another (_bhakṣayanti parasparam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । कस्यचित्पुरुषस्य स्वकं स्वकीयं न भवति किञ्चिदिति शेषः । अत एव  
+परस्परं भक्षयन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1686,6 +2507,16 @@ In a kingless land, nothing remains the private property of anyone (_svakaṃ bh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then fearless, atheists overleap
+
+The bounds of right the godly keep, 
+And when no royal powers restrain,
+
+Pre?inence and lordship gain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1731,6 +2562,48 @@ temperament (due to anarchy)"
 
 Even those atheists who have broken all moral bounds (_sambhinna-maryādā nāstikāḥ_) and were formerly curbed by royal punishment (_rāja-daṇḍa-nipīḍitāḥ_), now freed from all fear and doubt (_chinna-saṃśayāḥ_), rise to dominance (_bhāvāya kalpante_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ये हीति । सम्भिन्नमर्यादाः उल्लङ्घितस्वस्वजातिवर्णाश्रममर्यादाः । अत एव  
+पूर्वं राजदण्डनिपीडिताः ये नास्तिकास्ते इदानीं छिन्नसंशयाः  
+राजदण्डशङ्कारहिताः सन्तः, भावाय सद्भावाय प्रभावाय वा । कल्पन्ते  
+समस्तदैष्टिकपीडासमर्था भवन्तीत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रज्ञानं ज्ञापकम् ध्वजः प्रकाशत इत्यर्थः । यो नो ध्वजः लक्षणम् ॥ २।६७।३०,३१ ॥
+
+एवमरजके दोषानभिधाय सराजके गुणानाहये त्विति । सम्भिन्नमर्यादाः त्यक्तमर्यादाः । छिन्नसंशयाः कृत्याकृत्याविचारशून्याः । राजदण्डनिपीडिताः । भावाय साधुत्वाय कल्पन्ते योग्या भवन्ति । नृपे सतीति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+य इति । सम्भिन्नमर्यादाः सम्भिन्नाः दूरीकृता मर्यादा वैदिकरीतिर्यैस्ते  
+अत एव नास्तिकाः न अस्ति परलोको येषां ते अत एव राजदण्डनिपीडिताः  
+प्राप्तराजदण्डाः ये जनाः ते हि अराजकसमये
+
+छिन्नसंशयाः राजदण्डविषयकसंशयरहिताः सन्तः अतिभावाय अतिभावं  
+मर्यादसत्तातिक्रमं प्रापयितुं कल्पन्ते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ये हि सम्भिन्नमर्यादा नास्तिकाः छिन्नसंशयाः।
+
+तेऽपि भावाय कल्पन्ते राजदण्डनिपीडिताः ॥ ३२ ॥
+
+ये हि सम्भिन्नमर्यादाःउल्लङ्घितस्वस्वजातिवर्णाश्रममर्यादाः, अत एव पूर्वं राजदण्डनिपीडिताःनास्तिकाः सन्ति, तेऽपि च इदानीं छिन्नसंशयाःराजदण्डाशङ्कारहितास्सन्तः भवायप्रभवाय कल्पन्ते समस्त १दैष्टिकपीडासमर्था भवन्तीत्यर्थः ॥ ३२ ॥
+
+प्रबलैः दुर्बलनाश इत्यर्थः।
+
+छिन्नसंशयाःकृत्याकृत्यविचारशून्याः राजदण्डनिपीडिताः भावाय--साधुत्वाय कत्यन्तेयोग्या भवन्ति, नृपे सतीति शेषःती।
+
+१देविकग।
+
+॥ २।६७।३१,३२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1740,6 +2613,18 @@ Even those atheists who have broken all moral bounds (_sambhinna-maryādā nāst
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As in the frame of man the eye
+
+Keeps watch and ward, a careful spy, 
+The monarch in his wide domains
+
+Protects the truth, the right maintains. He is the right, the truth is he,
+
+Their hopes in him the well-born see.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1778,6 +2663,34 @@ so also a king is the cause of existence for truth and righteousness of a countr
 
 Just as sight (_dṛṣṭiḥ_) constantly operates for the preservation of the body (_śarīrasya nityam eva pravartate_), so too the monarch of a realm is the fountainhead of truth and dharma (_prabhavaḥ satya-dharmayoḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथेति । दृष्टिः शरीरस्य यथा प्रवर्तते हितसाधकत्वेनाहितनिवारकत्वेन च सदैव  
+प्रवर्तते । सत्यधर्मयोः प्रभवः कारणं राजापि राष्ट्रस्य तथा प्रवर्तत  
+इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यथेति । दृष्टिः चक्षुर्नित्यं शरीरस्य प्रवर्तते हितसाधनत्वेनाहितनिवर्तकत्वेन चेति शेषः । तथा नरेन्द्रः राष्ट्रस्य धर्माधर्मयोः प्रभव उत्पत्तिस्थानं प्रवर्तकस्सन्नित्यर्थः । प्रवर्तत इति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यथेति । दृष्टिः स्वावलोकनं शरीरस्य हितप्रवर्तनायेति शेषः, नित्यं  
+प्रवर्तते तथा सत्यधर्मयोः प्रभवः कारणं राजा राष्ट्रस्य हितप्रवर्तनाय  
+प्रवर्तते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शरीरस्य हिते दृष्टिः यथा नित्यमेव प्रवर्तते, एवं सत्यधर्मयोः प्रभवः नरेन्द्रोऽपि राष्ट्रस्य हिते नित्यं प्रवर्तते ॥ ३३ ॥
+
+इदं हस्तपादादीनामप्युपलक्षकम्। चक्षुस्तु प्रधानम्। चक्षुरादिकं खलु शरीररक्षणे सदा स्वयमेव जागरूकं वर्तत इत्यनुभवसिद्धम्।
+
+प्रभवःकारणम्।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1787,6 +2700,13 @@ Just as sight (_dṛṣṭiḥ_) constantly operates for the preservation of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On him his people's lives depend,
+
+Mother is he, and sire, nnd friend.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1825,6 +2745,23 @@ people."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The king is truth and dharma; the king is the lineage of those of noble family (_kulavatāṃ kulam_); the king is both mother and father; the king is the benefactor of mankind (_hitakaro nṛṇām_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+राजेति । राजा सत्यं धर्मश्च तयोः प्रवर्तक इत्यर्थः । कुलं कुलाचारप्रवर्तकः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राजेति । नृणां सत्यादिकं राजेव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कुलवतांक्षेत्रबीजशुद्धिमतामिति यावत् ॥ ३४ ॥
+
+वर्णसांकर्यवारक इति वा।
 </details>
 </details>
 
@@ -1888,6 +2825,43 @@ eminent conduct."
 
 Yama, Vaiśravaṇa (Kubera), Śakra (Indra), and Varuṇa of mighty strength are surpassed (_viśeṣyante_) by a monarch through his grand and comprehensive conduct (_vṛttena mahatā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यम इति । नरेन्द्रेण महता वृत्तेन सर्वप्रकाररक्षणरूपचरित्रेण ।  
+विशेष्यन्ते अधःक्रियन्ते । यकि गुणश्छान्दसः । यमस्य दण्डनमात्रम्,  
+कुबेरस्य धनदत्वमेव, इन्द्रस्य पालनमेव वरुणस्य सदाचारनियमनमेव ।  
+एतद्गुणचतुष्टययुक्तत्वान्नरेन्द्रेण यमादयो व्यावर्त्यन्त इत्यर्थः ।  
+यद्वा यतो महता वृत्तेन युक्तः ततो हेतोः एकैक  
+दिग्वर्तिप्रजारक्षकयमादिभ्यः विशेष्यते अतिशीयते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यम इति । नरेन्द्रेण महता वृत्तेन सर्वप्रकाररक्षणरूपचरित्रेण यमादयो विशेष्यन्ते अधःक्रियन्ते । यमस्य दण्डमात्रत्वम्, कुबेरस्य धनप्रदानत्वमेव, इन्द्रस्य पालनमेव, वरुणस्य सदाचारनियमनमेव । एतद्गुणचतुष्टययुक्तत्वान्नरेन्द्रेण यमादयो व्यावर्तन्त इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यम इति । महता अतिप्रशंसनीयेन वृत्तेन  
+यमादिचतुष्टयान्यतमनिष्ठधर्मसदृशसर्वधर्माचरणेन उपलक्षितेन नरेन्द्रेण  
+राज्ञा यमादयो विशिष्यन्ते अप्रधानतां प्राप्यन्ते । अयं भावः यमे  
+दण्डदानमात्रं धर्मः कुबेरस्य धनदत्वमात्रमिन्द्रस्य रक्षणमात्रम् वरुणस्य  
+सदाचारनियमनमात्रं राजनि तु सर्वे इति तेभ्यो राज्ञः आधिक्यमिति, किञ्च  
+महता वृत्तेन युक्तेन नरेन्द्रेणैव यमादयो विशिष्यन्ते ऐश्वर्यविशिष्टा  
+भवन्तीत्यर्थः, एतेन महतां राज्ञां धर्मत्यागे देवानां ह्रास एवेति सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+१यम इत्यादि। यतो महता वृत्तेनअशेषप्रजारक्षणरूपेण महता चरित्रेण नरेन्द्रो युक्तः, तत एव हेतोः एकैकदिग्वर्तिप्रजारक्षणेभ्यो विशिष्यतेअतिशय्यते नरेन्द्रेण, यकि गुणश्छान्दसः ॥
+
+१यतग।
+
+यमस्य दण्डमात्रं, कुबेरस्य धनदत्वमेव, इन्द्रस्य पालनमेव, वरुणस्य सदाचारनियमनमेव। एतद्गुणचतुष्टययुक्त वान्नरेन्द्रेण यमादयो व्यावर्त्यन्त इत्यर्थःगो।
+
+यमादयस्तु तत्तद्दिङ्मात्ररक्षकाः, राजा तु सर्वदिक्ष्वपि रक्षक इत्यर्थः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1897,6 +2871,16 @@ Yama, Vaiśravaṇa (Kubera), Śakra (Indra), and Varuṇa of mighty strength ar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The world were veiled in blinding night,
+
+And none could see or know aright, 
+Ruled there no king in any state
+
+The good and ill to separate.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1941,6 +2925,35 @@ good and evil, this world will be dark and nothing will be clearly perceived."
 
 Alas! This whole world would become like blinding darkness (_tama ivedaṃ syāt_), and nothing whatever would be discerned (_na prajñāyeta kiñcana_), if there were no king in the world distinguishing right from wrong (_vibhajan sādhv-asādhunī_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अहो इति । साध्वसाधुनी लोके विभजन् व्यवस्थापयन् । राजा न स्याच्चेत् ।  
+इदम् अराजकत्वम् । अहो तम इव स्यात् । यतः किंचन कर्तव्याकर्तव्यं न  
+प्रज्ञायेत । यद्वा साध्वसाधुनी विभजन् राजा लोके न भवेत् चेत् इदं जगत्  
+किञ्चन किञ्चिदपि । न प्रज्ञायेत न प्रतीयेत किंतु तम इव स्यात् सूर्याभाव  
+इव तमोरूपमेव स्यात्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अहो इति । साधु असाध्विति विभजन् व्यवस्थापयन् राजा लोके न भवेच्चेत् इदं जगत् । किञ्चिन किञ्चिदपि । न प्रज्ञायेत न प्रतीयेत किन्तु तम इव स्यादित्यर्थः ॥ २।६७।३६,३७ ॥
+
+स न इति । संवृत्तं राज्यस्थापननिष्कासनरूपसामर्थ्यं नृपं विनारण्यभूतं राज्यं च समीक्ष्य इक्ष्वाकुसुतम् इक्ष्वाकुवंशकुमारं अभिषिञ्चेति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अहो इति । साध्वसाधुनी कर्मणी विभजन् यथोचितं शिक्षयन् राजा चेद्यदि लोके न  
+भवेत्तर्हि इदं भूतलं तम इव सूर्याभावहेतुकान्धकारप्रचुरमिव स्यादत एव  
+किञ्चिन स्वकर्तव्यादिकं न प्रज्ञायेत तेन विपरीतप्रवृत्तिः स्यादिति  
+सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अहो इत्यादि। साध्वसाधुनी लोके विभजन् राजा चेन्न स्यात्, इदंअराजकत्वं अहो तम एव स्यात् ॥ ३६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1950,6 +2963,11 @@ Alas! This whole world would become like blinding darkness (_tama ivedaṃ syāt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+We will obey thy word and will
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1996,6 +3014,22 @@ any more than an ocean transgresses its coast."
 
 Even while the great king was alive, we all never transgressed your command (_tavaiva vacanaṃ nātikramāmahe_), just as the ocean never oversteps its shore (_velāṃ prāpyeva sāgaraḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जीवतीति । महाराजे जीवत्यपि वयं तव वचनं नातिक्रमामहे इदानीं किमुतेति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायाम् अयोध्याकाण्डव्याख्यायां सप्तषष्टितमः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वशिष्ठोद्देश्यकप्रवृत्तं सर्ववचनमाह-- जीवतीति । महाराजे दशरथे जीवति  
+अस्मान् पालयत्यपि वयं तव वचनं वेलां प्राप्य सागर इव नैवातिक्रमामहे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2007,6 +3041,19 @@ Even while the great king was alive, we all never transgressed your command (_ta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As if our king were living still: 
+As keeps his bounds the faithful sea,
+
+So we observe thy high decree. O best of Brámans, first in place,
+
+Our kingless land lies desolate: 
+Some scion of Ikshváku's race
+
+Do thou as monarch consecrate.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2072,6 +3119,46 @@ or anyone here as a king."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Therefore, O best of the twice-born (_dvija-varya_), beholding our plight and seeing that the kingdom without a king has become a wilderness (_rājyam araṇya-bhūtam_), do you yourself consecrate as king here (_rājānam ihābhiṣiñca_) a munificent prince, a son of the Ikṣvākus (_kumāram ikṣvāku-sutaṃ vadānyam_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । हे द्विजवर्य वसिष्ठ सः त्वम् । नः अस्माकम् । वृत्तम्  
+अराजकत्वप्रमुषितं सर्वं कृत्यं समीक्ष्य नृपं विना राज्यमरण्यभूतं  
+स्यादित्यपि समीक्ष्य इक्ष्वाकुसुतं दशरथतनयम् अभिषिञ्चेति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । द्विजवर्य हे वसिष्ठ स त्वं नो ऽस्माकं वृत्तं  
+पौर्वकालिकस्वायत्तवृत्तिं समीक्ष्य संस्मृत्य नृपं विना अरण्यभूतं  
+राष्ट्रं च समीक्ष्य विचार्य कुमारं कुमारावस्थापन्नमिक्ष्वाकुसुतमन्यं वा  
+त्वमेव राजानमभिषेचय राज्यपालकत्वेन कञ्चन स्थापयेत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स नः समीक्ष्य, द्विजवर्य वृत्तं
+
+नृपं विना राज्यमरण्यभूतम्।
+
+कुमारमिक्ष्वाकुसुतं २वरेण्यं
+
+त्वमेव राजानमिहाभिषिञ्च ॥ ३८ ॥
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये अयोध्याकाण्डे सप्तषष्टितमः सर्गः
+
+हे द्विजवर्य स त्वं नःअस्माकं वृत्तंअराजकप्रमुषितं सर्वं कृत्यं वीक्ष्य, नृपं विना राज्यमप्यरण्यभूतं स्यादिति समीक्ष्य इक्ष्वाकुसुतंदशरथतनयं वरेण्यंश्रेष्ठं कुमारं त्वमेव राजानं निश्चित्य अभिषिञ्च। जल(३८)मानः सर्गः ॥ ३८ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायामयोध्याकाण्डे सप्तषष्टितमः सर्गः
+
+१सागराःङ।
+
+इदानीं तु किमु वक्तव्यमिति भावः।
+
+२वदान्यंङ, तथान्यंच।
+
+॥ २।६७।३७,३८ ॥
 </details>
 </details>
 

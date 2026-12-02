@@ -50,6 +50,11 @@ At dawn Kuśa and Lava begin singing Vālmīki’s poem; spellbound by its unpre
 
 When the night broke into dawn (_rajanyāṃ prabhātāyām_), those two, bathed and having offered their fire-oblations (_snātau huta-hutāśanau_), sang everything there just as previously instructed by the sage (_yathoktam ṛṣiṇā pūrvaṃ sarvaṃ tatropagāyatām_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हुतहुताशनौ कृतसमिदाधानौ ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -81,6 +86,16 @@ When the night broke into dawn (_rajanyāṃ prabhātāyām_), those two, bathed
 
 Kākutstha listened to that unprecedented melodic composition (_tāṃ sa śuśrāva kākutsthaḥ ... apūrvāṃ pāṭhya-jātiṃ ca_) fashioned by the ancient preceptor (_pūrvācārya-vinirmitām_) and richly adorned with song (_geyena samalaṅkṛtām_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वाचार्यविनिर्मितां गाथकानां गानसिद्धये पूर्वाचार्येण भरतेन निर्मिताम् । ऽपूर्वचर्यां ततस्ततःऽ इति पाठे ततस्ततोऽयोध्यावनादौ कृतं स्वकीयं पूर्वचरितमित्यर्थः । अपूर्वां प्रागश्रुताम् । पाठ्यजातिं पाठ्यस्य गेयस्य जातिं षड्जादिस्वरूपामिति कतकः । ऽपाठ्यजातम्ऽ इति पठित्वा पाठ्यं नाम गानाधारस्य केवलवाक्यस्य स्वरूपोच्चारणमात्रमिति तीर्थ आह । गेयेन गानधर्मेण स्वरविशेषेण समलंकृताम् । प्रमाणैर्ध्वनिपरिच्छेदसाधनैर्द्रुतमध्यविलम्बितावृत्तिभिः प्रागुक्तस्थानैर्वा युक्तां तां गीतिं शुश्राव । बालाभ्यां गीतां तां श्रुत्वा कौतूहलपरः । विस्मयवानित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्वेति । गायकाभ्यां पूर्वमाचार्येण निर्मितां अपूर्वां प्रागश्रुतां पाठ्यस्य गेयस्य जातिः षड्जादिः । गेयेन गानधर्मेण ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -111,6 +126,11 @@ Kākutstha listened to that unprecedented melodic composition (_tāṃ sa śuśr
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 bound by manifold rhythmic measures (_pramāṇair bahubhir baddhām_) and united with lute-strings and tempo (_tantrī-laya-samanvitām_); hearing it from the two boys (_bālābhyāṃ rāghavaḥ śrutvā_), Rāghava was filled with intense wonder (_kautūhala-paro ’bhavat_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रमाणैः ध्वनिपरिच्छेदसाधनैः । कौतूहलपरः विस्मयवान् ॥ ३ ॥
 </details>
 </details>
 
@@ -181,6 +201,24 @@ _________________
 
 **7:** and experts in tonal subdivisions and morae (_kalā-mātrā-viśeṣajñān_), those who have reached the farthest shore of astronomy (_jyotiṣe ca paraṃ gatān_), masters of ritual manuals (_kriyā-kalpa-vidaś caiva_) and men skilled in practical counsel (_tathā kāryavido janān_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कर्मान्तरे । अश्वमेधप्रयोगाणां विरामकाले इत्यर्थः ।
+
+स्वराणां षड्जादिस्वराणाम् । उत्सुकान्रामायणश्रवणोत्सुकान्
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कर्मान्तरे अश्वमेधस्य प्रयोगावसाने ॥ ४ ॥
+
+स्वराणां षड्जादिस्वराणां । उत्सुकान् रामायणश्रवणोत्सुकानित्यर्थः ॥ ५ ॥
+
+गान्धर्वान् गान्धर्वशास्त्रज्ञान् । पादाक्षरसमासज्ञान् पादाक्षराणां गुरुलघुसामान्यज्ञान् । छन्दस्सु वेदेषु ॥ ६ ॥
+
+कलामात्रविभागज्ञान कलाः स्वराः तेषां मात्राः एकद्वित्रिलक्षणाः तेषां विभागज्ञान् । परं पारङ्गतान् । क्रियाकल्पविदः क्रियाकल्पः क्रियाप्रयोगप्रतिपादकं कल्पसूत्रं तद्विदस्तज्ज्ञान् । काव्यविदः काव्यलक्षणलक्ष्यविद इत्यर्थः । काव्यविदो जनानिति च पाठः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -227,6 +265,25 @@ _________________
 **9:** prosodists, knowers of Purāṇas, foremost Vedic brahmins (_chandovidaḥ purāṇajñān vaidikān dvijasattamān_), masters of figured poetry, experts in conduct and sūtras (_citrajñān vṛtta-sūtrajñān_), and connoisseurs of song and dance (_gīta-nṛtya-viśāradān_),
 
 **10:** experts in śāstras, skilled in polity, and expounders of the meaning of Vedānta (_śāstrajñān nīti-nipuṇān vedāntārtha-prabodhakān_)—bringing all these together (_etān sarvān samānīya_), he seated the two singers (_gātārau samaveśayat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लक्षणज्ञान्सामुद्रिकलक्षणज्ञान्, गन्धर्वान्संगीतशास्त्रज्ञान्, नैगमान्पौरान् । पादाक्षराणां गुरुलघुप्रयोगलक्षणं समासं संबन्धं जानन्ति तान् । छन्दःसु वेदेषु गायत्र्यादिछन्दःप्रतिपादकशास्त्रेषु ।  
+कलाः स्वरास्तेषां मात्रा एकाद्वित्रिलक्षणास्तेषां विभागज्ञान् । परंगतानन्तर्ज्ञानवतः । क्रियां तत्प्रतिपादकं कल्पसूत्रं च विदन्ति तान् । कार्यविशारदानावापोद्धारादिकृत्यविशेषज्ञान् ।
+
+हेतूपचारकुशलान्केवलव्यवहारकाले युक्तिप्रयोगसमर्थान् । हैतुकांस्तार्किकान् । छन्दो गायत्र्यादि । वैदिकान्वैदिकपादादिलक्षणज्ञान् ।
+
+चित्रज्ञान्गोमूत्रमुरजादिचित्रश्लोकनिबन्धनचतुरान् । वृत्तज्ञान्धर्मशास्त्रमुखेन सदाचारज्ञान् । सूत्राणि पदवाक्यादिसूत्राणि तज्ज्ञान् । एतानिति । एतेनाशेषविद्यास्थानं रामायणमिति दर्शितम् । समवेशयत् । सर्वपरिषन्मध्ये गानायेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भाषाज्ञान् अष्टादशभाषास्वरूपज्ञान् । इङ्गितज्ञान् अभिप्रायविदः । नैगमान्वणिजः । पूर्वत्रपौरानित्यर्थः । वचने चापि केवलव्यवहारेपि हेतूपचारकुशलान् युक्तिप्रयोगसमर्थान् । हैतुकान् तार्किकान् ॥ ८ ॥
+
+वृत्तज्ञान् वृत्तशास्त्रज्ञान् । चित्रज्ञान् चक्रबन्धादिसहितचित्रकाव्यरचनानिपुणान् ॥ ९ ॥
+
+शास्त्रज्ञान व्याकरणादिशास्त्रज्ञान् । समवेशयत् । सभामध्ये इति शेषः ॥ १०-१५ ॥
 </details>
 </details>
 
@@ -363,6 +420,11 @@ Marveling that without matted locks and bark robes the boys would be indistingui
 
 While they were thus conversing together (_teṣāṃ saṃvadatām evam_), those two sage-boys commenced the song (_geyaṃ pracakratus tatra tāv ubhau muni-dārakau_) that swelled the joy of the listeners (_śrotṝṇāṃ harṣa-vardhanam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बिम्बाद्वेर्बिम्बाद्विविम्बान्तरमिवोद्धृतौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -394,6 +456,11 @@ While they were thus conversing together (_teṣāṃ saṃvadatām evam_), thos
 
 Then began a sweet, superhuman melody (_tataḥ pravṛttaṃ madhuraṃ gāndharvam atimānuṣam_), and none of the listeners reached satiety (_na ca tṛptiṃ yayuḥ sarve śrotāraḥ_) with the splendor of their singing (_gāna-sampadā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जटिलौ वल्कलधरौ यदि न स्यातां तदा राघवस्य गायतोश्च विशेषं नाधिगच्छाम इत्युचुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -424,6 +491,16 @@ Then began a sweet, superhuman melody (_tataḥ pravṛttaṃ madhuraṃ gāndha
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beginning from the very first canto revealed by Nārada (_pravṛttam āditaḥ pūrva-sargaṃ nārada-darśitam_), from that point onward they sang (_tataḥ prabhṛti sargāṃś ca ... agāyatām_) up to twenty sargas (_yāvad viṃśati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्र गेये नारददर्शितं पूर्वसर्गमादितः प्रवृत्तं कृत्वा ततःप्रभृति यावद्विंशतिसर्गानगायताम् । अनेन प्रत्यहं संक्षेपरामायणमादितः कृत्वा यावद्रामायणसमाप्ति विंशतिसर्गाणां गानमिति तीर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रवृत्तमिति तत्र गेयेन नारददर्शितंपूर्वसर्गमादितः प्रवृत्तम् ॥ १६-१८ ॥
 </details>
 </details>
 
@@ -542,6 +619,18 @@ _________________
 
 **21:** As the two of them spoke thus (_tathā tayoḥ prabruvatoḥ_), filled with wonder (_kautūhala-samanvitāḥ_), both the listeners and Rāma—all alike—became utterly amazed (_śrotāraś caiva rāmaś ca sarva eva suvismitāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किमनेनेति क्षेपाशयमेव स्पष्टीकुरुतः-वन्येनेति । निरतौ निरताहारौ । नियताहाराविति यावत् । सुवर्णेन सुवर्णरूपेण हिरण्येन । द्रव्येणेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुशीलवौ विस्मितौ सकृदेव बहुप्रदानतः विस्मयवन्तौ किमनेनेत्येवोचतुश्च ॥ १९ ॥
+
+तदेव स्पष्टीकरोति – वन्येनेत्यादि ॥ निरतौ निरताहारौ ॥ २०-२१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -572,6 +661,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Eager to hear the origin and transmission of that poem (_tasya caivāgamaṃ rāmaḥ kāvyasya śrotum utsukaḥ_), the greatly radiant Rāma questioned both of those sage-boys (_papraccha tau mahātejās tāv ubhau muni-dārakau_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आगमं कुशलवयोरुत्पत्तिकारणम् । तौ ताविति वीप्सा ।
 </details>
 </details>
 
@@ -643,6 +737,16 @@ Kuśa and Lava reveal that the blessed sage Vālmīki—now encamped beside the 
 
 “The blessed Vālmīki is its composer (_vālmīkir bhagavān kartā_), who has arrived right in the vicinity of the sacrifice (_samprāpto yajña-saṃvidham_)—by whom this entire life-story has been displayed for you (_yenedaṃ caritaṃ tubhyam aśeṣaṃ sampradarśitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रथमदिवसश्रुतविंशतिसर्गमध्ये श्रुतस्यैव प्रमाणाद्यर्थस्यादरात्प्रश्न पुनस्ताभ्यां प्रतिपादनं मुनिना च तदीयोत्तरत्वेन तत्प्रतिपादकग्रन्थग्रथनं किंप्र-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किंप्रमाणमिदमित्यादि ॥ का प्रतिष्ठा कियत्पर्यन्तमित्याशयः । काव्यस्य कः कर्तेत्यनुकर्षः । मुनिपुङ्गव इति । आस्त इति शेषः ॥ २३-२४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -680,6 +784,11 @@ _________________
 
 “Indeed, twenty-four thousand verses (_sannibaddhaṃ hi ślokānāṃ caturviṃśat-sahasrakam_) together with a hundred subsidiary narratives (_upākhyāna-śataṃ caiva_) have been composed by that ascetic descendant of Bhṛgu (_bhārgaveṇa tapasvinā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+येन कृतमिदमशेषं चरितं काव्यं तुभ्यं संप्रदर्शितं सोस्य काव्यस्य कर्ता भगवान् वाल्मीकिः । यज्ञसंविधं । बिन्दुश्छान्दसः । यज्ञवाटसविधदेशं प्राप्तः ॥ २५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -711,6 +820,11 @@ _________________
 
 “From the beginning onward, O king, five hundred sargas (_ādi-prabhṛti vai rājan pañca-sarga-śatāni ca_) and six books together with the Uttara (_kāṇḍāni ṣaṭ kṛtānīha sottarāṇi_) have been composed here by the great-souled one.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चतुर्विंशतिसाहस्रमित्यादिकमग्रे स्पष्टीकरिष्यामः । चतुर्विंशतिसाहस्रं श्लोकानां सन्निबन्धनमिति च पाठः । उपाख्यानशतं इलोपाख्यानान्तं । भार्गवेण भृगुवंश्येन । वाल्मीकेरेव भार्गवत्वं प्राचेतसत्वं चाविरुद्धमिति दर्शितं तपस्स्वाध्यायनिरतं इति श्लोकव्याख्याने ॥ २६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -741,6 +855,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Composed by our preceptor, the sage, it is your own life-story (_kṛtāni guruṇāsmākam ṛṣiṇā caritaṃ tava_); its foundation endures over everything as long as life continues (_pratiṣṭhā ājīvitaṃ yāvat tāvat sarvasya vartate_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पञ्च सर्गशतानीति षट्काण्डाभिप्रायेण । चकारादुत्तरकाण्डसर्गसंख्यासमुच्चयः ॥ २७ ॥
 </details>
 </details>
 
@@ -781,6 +900,16 @@ Inviting Rāma to listen with his brothers during sacrificial intervals whenever
 
 “If your mind is set upon hearing it, O great-charioted king (_yadi buddhiḥ kṛtā rājañ chravaṇāya mahāratha_), then in the intervals between rites (_karmāntare_), finding leisure (_kṣaṇī-bhūtaḥ_), listen to it together with your younger brothers (_tac chṛṇuṣva sahānujaḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्मिन्गीते तस्मिन्नेव प्रबन्धे सीतापसववृत्तान्तप्रतिपादककाव्यश्रवणेन कुशलवौ सीतापुत्राविति ज्ञात्वा, न तु ततः पूर्वं कस्यचिन्मुखादित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आजीवितमिति पदं । यावत् काव्यनायकस्य जीवितं तावत्तस्य यत् शुभाशुभं तस्य सर्वस्यात्र प्रतिष्ठानिबन्धनमस्ति ॥ २८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -815,6 +944,16 @@ _________________
 
 “So be it!” said Rāma (_bāḍham ity abravīd rāmaḥ_); and taking leave of Rāghava (_tau cānujñāpya rāghavam_), those two delighted boys went back to the place where that foremost of sages abode (_prahṛṣṭau jagmatuḥ sthānaṃ yatrāste munipuṅgavaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हे दूताः, इतो गच्छध्वम् । भगवतोऽन्तिके गत्वा चैतन्मद्वचो ब्रूत ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हे राजन्यदि तस्य सर्वस्य श्रवणाय बुद्धिः कृता तदा कर्मान्तरे क्षणीभूतः सुखीभूतः शृणु ॥ २९-३२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -845,6 +984,20 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Rāma too, together with the sages and the great-souled monarchs (_rāmo ’pi munibhiḥ sārdhaṃ pārthivaiś ca mahātmabhiḥ_), having heard the sweetness of that song (_śrutvā tad-gīti-mādhuryam_), repaired to the sacrificial hall (_karmaśālām upāgamat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं तदित्यत्राह—यदीति । सीतेति शेषः । शुद्धसमाचारानुपन्नदोषा यदि वेति । तपोवनवासेन विनष्टदोषा वे-
+
+माणमित्यादि । महात्मनः कवेः का प्रतिष्ठा । को विषय इत्यर्थः । ऽमहात्मनोःऽ इति पाठे महात्मनोर्भवतोः प्रतिष्ठा आश्रयः क इत्यर्थः । कर्ता काव्यस्येत्यत्र क इत्यनुकर्षः । क चासौ । आस्ते इति शेषः ।  
+२३ ॥ येन काव्येनाशेषमिदं तुभ्यं तव चरितं संप्रदर्शितं तस्य काव्यस्य कर्ता वाल्मीकिः । कास्ते इत्यस्योत्तरं संप्राप्तो यज्ञसंविधम् । अनुस्वार आर्षः । यज्ञसदः सविधदेशं संप्राप्तः । तत्र तिष्ठतीति भावः । ऽसंविदम्ऽ इति वा पाठ इति कश्चित् ।  
+२४ ॥ चतुर्विंशत्सहस्रकमिति काव्यसंख्या । उपाख्यानशतमिल्योपाख्यानान्तम् । भार्गवः कविः । काव्यनिर्माणे तत्तुल्येनेत्यर्थः । यद्वा प्राचेतसत्वेनास्यापि भार्गवत्वम् । भृगोर्वरुणपुत्रत्वात् । भृगोर्भ्राता भार्गव इत्यर्थ इत्यन्ये ।  
+२५ ॥ यानि सोत्तराणि षट् काण्डानीह कृतानि तत्सर्गसंख्यापञ्चशतानीत्युपलभ्यमानसर्गसंख्याधिक्यं तु केषांचिदेकैकस्य द्विसर्गत्वकरणेन लेखकप्रमादात्पञ्चसर्गशतानीति षट्काण्डसंख्या । चकारादुत्तरकाण्डसर्गसंख्यासमुच्चय इति कश्चित् ।  
+२६ ॥ तव चरितमुद्दिश्यास्माकं गुरुणा कृतानि प्रतिष्ठा आजीवितमिति च्छेदः । काव्यनायकस्य तव जीवितं यावद्यच्छुभाशुभं कर्म तस्य सर्वस्यात्र प्रतिष्ठा निबन्धनं वर्तत इत्यर्थः ।  
+२७ ॥ हे राजन्, अस्य सर्वस्य श्रवणाय श्रवणं कर्तुं यदि बुद्धिः कृता तदा कर्मान्तरे यागप्रयोगविरामसमये क्षणीभूतः सुखीभूतस्तच्छृणु ।  
+३१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे चतुर्नवतितमः सर्गः ।  
+अथ सीतापरिग्रहेच्छया दूतमुखेन कर्तव्यांशप्रतिपादनम्—राम इति ।
 </details>
 </details>
 

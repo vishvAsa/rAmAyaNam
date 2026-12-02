@@ -53,6 +53,96 @@ Comprehending Sugrīva's counsel, Hanūmān bounds from Mount Ṛṣyamūka, ass
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Sugríva moved by wondering awe 
+The high-souled sons of Raghu saw,
+
+In all their glorious arms arrayed; 
+And grief upon his spirit weighed.
+
+To every quarter of the sky 
+He turned in fear his anxious eye,
+
+And roving still from spot to spot 
+With troubled steps he rested not.
+
+He durst not, as he viewed the pair, 
+Resolve to stand and meet them there:
+
+And drooping cheer and quailing breast 
+The terror of the chief confessed.
+
+While the great fear his bosom shook, 
+Brief counsel with his lords he took;
+
+Each gain and danger closely scanned, 
+What hope in flight, what power to stand,
+
+While doubt and fear his bosom rent, 
+On Raghu's sons his eyes he bent,
+
+And with a spirit ill at ease 
+Addressed his lords in words like these:
+
+'Those chiefs with wandering steps invade 
+The shelter of our pathless shade,
+
+And hither come in fair disguise 
+Of hermit garb as Báli's spies.'
+
+Each lord beheld with troubled heart 
+Those masters of the bowman's art,
+
+And left the mountain side to seek 
+Sure refuge on a loftier peak.
+
+The Vánar chief in rapid flight 
+Found shelter on a towering height,
+
+And all the band with one accord 
+Were closely gathered round their lord.
+
+Their course the same, with desperate leap 
+Each made his way from steep to steep,
+
+And speeding on in wild career 
+Filled every height with sudden fear.
+
+Each heart was struck with mortal dread, 
+As on their course the Vánars sped,
+
+While trees that crowned the steep were bent 
+And crushed beneath them as they went.
+
+As in their eager flight they pressed 
+For safety to each mountain crest,
+
+The wild confusion struck with fear 
+Tiger and cat and wandering deer.
+
+The lords who watched Sugríva's will 
+Were gathered on the royal hill,
+
+And all with reverent hands upraised 
+Upon their king and leader gazed.
+
+Sugríva feared some evil planned, 
+Some train prepared by Báli's hand.
+
+But skilled in words that charm and teach, 
+Thus Hanumán began his speech:
+
+Dismiss, dismiss thine idle fear, 
+Nor dread the power of Báli here.
+
+For this is Malaya's glorious hill 
+Where Bálí's might can work no ill.
+
+I look around but nowhere see 
+The hated foe who made thee flee,
+</details>
+
 <details><summary>मूलम्</summary>
 
 वचो विज्ञाय हनुमान् सुग्रीवस्य महात्मनः ।  
@@ -94,6 +184,12 @@ are. [4-3-1]
 
 Understanding the words (_vacaḥ_) of high-souled Sugrīva, Hanūmān leaped forth (_pupluve_) from Mount Ṛṣyamūka to where the two Rāghavas were.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हनुमद्गमनादिवृत्तान्तं बोधयन्नाह वच इत्यादिभिः । हनुमान् सुग्रीवस्य वचो  
+विज्ञाय यत्र राघवौ तत्र ऋष्यमूकात् पर्वतात् पुप्लुवे जगाम
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -103,6 +199,113 @@ Understanding the words (_vacaḥ_) of high-souled Sugrīva, Hanūmān leaped fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Fell Báli, fierce in form and face: 
+Then fear not, lord of Vánar race.
+
+Alas, in thee I clearly find 
+The weakness of the Vánar kind,
+
+That loves from thought to thought to range, 
+Fix no belief and welcome change.
+
+Mark well each hint and sign and scan, 
+Discreet aud wise, thine every plan.
+
+How may a king, with sense denied, 
+The subjects of his sceptre guide?'
+
+Hanúmán, wise in hour of need, 
+Urged on the chief his prudent rede.
+
+His listening ear Sugríva bent, 
+And spake in words more excellent:
+
+'Where is the dauntless heart that free 
+From terror's chilling touch can see
+
+Two stranger warriors, strong as those, 
+Equipped with swords and shafts and bows,
+
+With mighty arms and large full eyes, 
+Like glorious children of the skies
+
+Báli my foe, I ween, has sent 
+These chiefs to aid his dark intent.
+
+Hence doubt and fear disturb me still, 
+For thousands serve a monarch's will,
+
+In borrowed garb they come, and those 
+Who walk disguised are counted foes.
+
+With secret thoughts they watch their time, 
+And wound fond hearts that fear no crime
+
+My foe in state affairs is wise, 
+And prudent kings have searching eyes.
+
+By other hands they strike the foe: 
+By meaner tools the truth they know.
+
+Now to those stranger warriors turn, 
+And, less than king, their purpose learn.
+
+Mark well the trick and look of each; 
+Observe his form and note his speech.
+
+With care their mood and temper sound, 
+And, if their minds be friendly found,
+
+With courteous looks and words begin 
+Their confidence and love to win.
+
+Then as my friend and envoy speak, 
+And question where the strangers seek.
+
+Ask why equipped with shaft and bow 
+Through this wild maze of wood they go.
+
+If does, O chief, as first appear 
+Pure of all guile, in heart sincere,
+
+Detect in speech and look the sin 
+And treachery that lurk within.'
+
+He spoke: the Wind-God's son obeyed. 
+With ready zeal he sought the shade,
+
+And reached with hasty steps the wood 
+Where Ragbu's son and Lakshman stood. [^gr4_4_2_p2_n1] [^gr4_4_2_p2_n2] [^gr4_4_2_p2_n3] [^gr4_4_2_p2_n4]
+
+[^gr4_4_2_p2_n1]: Hanumán, Sugríva's chief general, was the son of the God of Wind. See Book I, Canto XVI.
+
+[^gr4_4_2_p2_n2]: A range of hills in Malabar; the Western Ghats in the Deccan.
+
+[^gr4_4_2_p2_n3]: Válmíki makes the second vowel in this name long or short to suit the exigencies of the verse. Other Indian poets have followed his example, and the same licence will be used in this translation.
+
+[^gr4_4_2_p2_n4]: I omit a recapitulatory and interpolated verse in a different metre, which is as follows:--Reverencing with the words, So be it, the speech of the greatly terrified and unequalled monkey king, the magnanimous Hanúmán then went where (stood) the very mighty Ráma with Lakshman.
+
+The envoy in his faithful breast 
+Pondered Sugrivá's high behest.
+
+From Rishyamúka's peak he hied 
+And placed him by the princes' side.
+
+The Wind-God's son with cautious art 
+Had laid his Vánar form apart,
+
+And wore, to cheat the strangers eyes, 
+A wandering mendicant's disguise.
+
+Before the heroes' feet he bent 
+And did obeisance reverent,
+
+And spoke, the gloirious pair to praise, 
+His words of truth in courteous phrase,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -152,6 +355,58 @@ his original form, as at 4-3-19.
 
 Casting aside his monkey-form (_kapirūpam_), the ape Hanūmān, son of the Wind-god, then assumed the form of a mendicant (_bhikṣurūpam_) owing to his reputation for guile (_śaṭhabuddhitayā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भिक्षुरूपं प्राकृततापसरूपम् । शठबुद्धितयाविश्वस्तबुद्धितया ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कपीति । रूपान्तरपरिग्रहसामर्थ्यमुच्यते मारुतात्मज इति । शठबुद्धितया वञ्चकबुद्धि टी०-उत्तसर्गार्थं सङ्गृह्णाति-तथेति ।  
+कपिरूपमिति । शठबुद्धितया वञ्चकबुद्धितया । टी०-मिक्षुरूपं नैष्ठिकब्रह्मचर्यरूपम् २
+
+यद्येतौ शुद्धात्मानौ तदा पुनरपि जानीहि । किं तेनेत्यत्राह-व्याभाषितौरिति । वाकारश्चार्थः । अदुष्टतोति च्छेदः ।  
+२७ ॥ रामानु०-तावित्यादि । रूपव्याभाषणेन च तयोर्भावं लक्षयस्व । यदि प्रदुष्टमनसौ प्रशंसाभिरिङ्गितैश्च पुनः पुनर्विश्वासयन् ममैवाभिमुखं यया भवति तथा । स्थित्वा स्थापयित्वा । अस्य वनस्य प्रवेशस्य प्रयोजनं पृच्छ । धनुर्धरावेतौ शुद्धात्मानौ यदि तदानीमपि पूर्वोक्तप्रकारेण तौ मर्दायौःकृत्वा आगमनप्रयोजनं जानीहि ॥ २४-२७ ॥ सुग्रीववचनं समीचीनममन्यतेत्याह-इतीति ।  
+२८ ॥ संपूज्य श्लाघयित्वा । सुभीमस्य दुरासदस्येत्येताभ्यां सुनीतित्वं सूचितम् । महानुभावः वेषान्तरधारण समर्थः । सः हनुमान् । यत्र रामो लक्ष्मणश्च तं देशं ययावित्यन्वयः ।  
+२९ ॥ इति श्रीगोवि० श्रीरामा० मुक्ता० किष्किन्धाका० द्वितीयः सर्गः ।  
+प्रथमे सर्गे वैकुण्ठवासिनो भगवतः स्वीयेषु केषांचित् स्वपरत्वे वर्तमाने केषांचिद्विपयान्तरप्रावण्यमवलोक्य दूयमानमानसस्य दयावृत्तिविशेषः प्रतिपादितः । द्वितीये चेतनस्य भगवदपराधदण्डभीतस्य तस्मिन्नाभिमुख्यमुक्तम् । अथ तच्छाभहेत्वाचार्यकृत्यं दर्शयति तृतीये-वच इत्यादि ।  
+२९ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्व दीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां द्वितीयः सर्गः ।  
+तत इति साधः । विनीतवत् सविनयम् । उपागम्य प्रणिपत्य नमस्कृत्य । श्लक्ष्णया अपरुषया । सुमनोज्ञमा अर्थतो अतिरम्यया वाचा आबभाषे । यथावत्परमार्थतया प्रशशंस च । अत्र भिक्षुरूपस्य हनुमतः प्रणामादन्यत्रापि भिक्षोर्गृहस्थादिविषये प्रणामः कर्तव्य एवेति विज्ञायते । संन्यासिनो गृहस्थादिप्रणामनिषेधवचनान्यज्ञविषयाणीति मन्तव्यानि । यदि हि ज्ञानाधिकं दृष्ट्वा कर्ममात्रेणाधिको यतिर्न प्रणमेत् तर्हि "विप्राणां ज्ञानतो ज्यैष्ठ्यम्" इति मनुवचनं विरुद्धचेत । नहि तत्प्रणाम निषेधकं मनुवचनं किञ्चिद्दृश्यते । किं त्वनारभ्याधीतमदृष्टाकरं यत्किञ्चिद् यतिप्रणामनिषेधवचनं किंवदन्तीसिद्धम् । तस्य च विषयोऽज्ञगृहस्थादिरूपः । यत्तु कैश्चिदुक्तम्-अत्यद्भुतरामलक्ष्मणरूपदर्शनसञ्जाताति विस्मयः सन् अङ्गीकृतं भिक्षुरूपं विस्मृत्य "अवज्ञाः प्रतिपेदिरे" इतिवत् प्रणनामेति न विरोध इति । तन्न; उपक्रमविरोधात् । इङ्गितवचनादिभिः परहृदयज्ञानार्थं हि प्रेषितोऽयम् । नहि तथा नियुक्तः सुनिपुणमतिः साचिवधुरन्धरः स्वकार्यविरोधकरं परिगृहीता कारविरुद्धमविश्रम्भहेतुत्वेन परेङ्गितानाविष्कारहेतुभूतं कार्यं कुर्यात् । यदप्युक्तम्-"रूपमेवास्यैतन्महिमानं व्याचष्टे" इति न्यायेन दर्शनमात्रेणैतौ सुग्रीव विरोधिनिरसनदक्षाविति निश्चित्य परिगृहीत वेषान्तरस्य स्वस्य चारत्वं प्रकट यितुं नमस्कारं कृतवानिति न दोष इति । तदपि न; तथा सति सुग्रीवो नामेत्यादिवक्ष्यमाणमेव प्रथमं कथयेत् । केचित्तु-भिक्षुर्त्रह्मचारी, अतो न दोष इत्याहुः । तन्न; ताहशभिक्षुकत्वस्य पूर्वमेव सिद्धत्वेन इदानीमपरिग्राह्य त्वात् । अपरे तु-सर्वथा कपिरूपं परित्यज्येत्युपक्रमात् उपरिष्टात् प्रच्छन्न त्वोक्त्या च मानुषरूपाङ्गीकारावश्यंभावात्तद्रूपविशिष्टं ब्रह्मचर्यमेवात्र भिक्षु श्छन्देनोच्यत इति न विरोध इत्यूचिरे तत्पक्षे तु पूर्वोक्तया दिशा दूषणं  
+अस्मिन् श्लोके प्लवगर्षभ इत्यत्र गकारो गायत्र्याः दशमाक्षरम् । नवसहस्रश्लोका गताः ।  
+ग इति गायत्र्या दशमाक्षरं ततः परमिति श्लोकस्य चतुर्दशाक्षरेण ऽगऽ इत्यनेन सङ्गृह्णाति ।
+
+तया । भिक्षुरूपं संन्यासिवेषम् । "भिक्षुः परिव्राट् कर्मन्दी पाराशर्यपि मस्करी । " इत्यमरः ।  
+तत इति । नमस्कारो विधृताभिक्षुवेषविरुद्ध इति चेत्, मैवम्; हनूमान् "रूपमेवा स्यैतन्महिमानं व्याचष्टे" इति न्यायेन नयदर्शनमात्रेणैव तौ सुग्रीवविरोधिनिरसने  
+रामानु०—ततः स हनुमान् वाचा श्लक्ष्णया सुमनोज्ञयेति पाठः । प्राणिपत्येति । नमस्कारः परिगृहीताभिक्षुवेषविरुद्ध इति चेत् । अत्यद्भुतवस्तुदर्शनसञ्जाताति विस्मयः सन् अङ्गीकृतं भिक्षुरूपं विस्मृत्य "अवज्ञाः प्रतिपेदिरे" इतिवत् प्रणनामेति न विरोधः । यद्वा हनुमान् "रूपमेवास्यैतन्महिमानं व्याचष्टे" इति न्यायेन दर्शनमात्रेणैतौ सुग्रीवविरोधिनिरसन दक्षमहिमानाविति निश्चित्य परिगृहीतवेषान्तरस्य स्वस्य चारत्वं प्रकटयितुं नमस्कारं कृतवानिति न दोषः । अत एव ह्युत्तरत्र तयोः प्रत्युत्तरकथनात्पूर्वमेव सुग्रीवस्वरूपं स्वस्य स्वस्वरूपं सुग्रीव सचिवत्वं भिक्षुरूपप्रतिच्छन्नत्वं सुग्रीवस्य रामसख्याभिलाषं च कथितवान् । वस्तुतस्तु त्रिदण्डादि बाह्यवेषधारणमात्रेण आपादमूलं रोमनिचितस्य सवालस्य वानररूपस्य प्रतिच्छन्नत्वायोगान्मानुषशरीरपरिग्रहपूर्वकमेव बाह्यस्य कस्यचिद्वेषस्य धारणं वक्तव्यम् । अत एव हि कपिरूपं परित्यज्येत्युपक्रान्तम् । तत्र हनुमतः स्वरूपेण वटुत्वेऽपि मानुषरूपेण वटुत्वमेवात्र प्रकरणे भिक्षुशब्देनोच्यत इति न यतेर्गृहस्थवन्दनापत्तिरिति । आवभाषे अभिमुखीचकार ।  
+कामतः सुग्रीवोपदेशाद्विरुद्धस्वेच्छातः ।  
+किमर्थमिति । पम्पा कानने पम्पोपवनेन मण्डितं वनं दण्डकारण्यम् । दण्डकारण्येऽप्येतत्प्रदेशं किमर्थमागत इति भावः । अनुजत्वमाकारसाम्यात्तमभ्यभाषेति नियोजनाच्चेति ।  
+टी०-सामान्याकारेणावगतकार्यवत्त्वं विशेषतः कथयति-राजेत्यादिना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कपीति । रूपान्तरपरिग्रहसामर्थ्यमुच्यते मारुतात्मज इति । शठबुद्धितया  
+वञ्चकबुद्धितया भिक्षुरूपं सन्न्यासिवेषम् । "भिक्षुः परिव्राट् कर्मन्दी  
+पाराशर्यपि मस्करी" इत्यमरः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कपिरूपमिति । शठबुद्धितया वञ्चकबुद्धितया
+
+तत इति । नमस्कारो विधृतभिक्षुवेषविरुद्ध इति चेत्, मैवम् हनूमान् "रूपमेवास्यैतन्महिमानं व्याचष्टे" इति न्यायेन तयोर्दर्शनमात्रेणैव तौ सुग्रीवविरोधिनिरसने क्षमाविति ज्ञात्वा गृहीतवेषान्तरस्य स्वचारत्वं प्रकटयितुं प्रणनामेति न विरोधः । आबभाषे अभिमुखीचकार
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कपीति । अशठबुद्धितया वानरत्वसूचितशठबुद्धित्वाभावेनोपलक्षितो मारुतात्मजो  
+हनुमान् कपिरूपं परित्यज्य तिरोधाय भिक्षुरूपं भेजे प्राप प्रसिद्धं च लोके  
+वानराणां शठबुद्धित्वम् । एतेन वानरत्वसूचितशठबुद्धिं मां विज्ञाय रामो न  
+संभाषेत इति हनुमत्संभावना सूचिता, रूपान्तरमगृहीत्वा भिक्षुरूपं भेजे  
+इत्यनेन इमौ दीनदयालू इति हनुमता ज्ञातमिति व्यञ्जितं तेन तद्बुद्धेः  
+प्रभावातिशयो व्यक्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -165,6 +420,12 @@ Casting aside his monkey-form (_kapirūpam_), the ape Hanūmān, son of the Wind
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+High honour duly paid, the best 
+Of all the Vánar kind addressed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -361,6 +622,72 @@ _____________
 
 **Rāma Varmā** supplies `of Sugrīva' (सुग्रीवस्य) with जयोपपत्तौ and takes ताभ्याम् as between Rāma and Sugrīva (रामसुग्रीवाभ्याम्), while **Govindarāja** specifies victory over Vālin (वालिजयोपपत्तिनिमित्तम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विज्ञाय तात्पर्यतो ज्ञात्वा ।  
+विनीतवद्विनीतयोग्यम् ।
+
+यथावत्प्रशंसं । न तु मिथ्यास्तुतिरित्यर्थः । आबभाषे वक्तुमभिमुखीचकार । संपूज्य वाचा प्रशस्य ।
+
+कामतः सुग्रीवोपदेशाविरुद्धस्वेच्छातः । राजर्षी च देवौ च तत्प्रतिमौ ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०—उवाचेति । कामतः सुग्रीवोपदेशाविरुद्धस्वेच्छातः ।  
+तस्येति । महात्मत्वेन दशरथात्मजत्वेन चाचचक्ष इत्यर्थः ।  
+इति । शोकाभिभूते शोकाविष्टे । शोकार्त्ते शोकपीडिते ॥ २५–३१ ॥ कपिरिति । हे राघव! सम्प्राप्तोऽयं कपिः हृष्टः मद्वाक्यश्रवणात्सञ्जातहर्षः । सोऽपि सुग्रीवोऽपि कृत्यवानिति यथा कथयते अतः कृतकृत्योसीति योजना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति सार्धः । विनीतवत् सविनयम् उपागम्य प्राणिपत्य नमस्कृत्य श्लक्ष्णया  
+अपरुषया समुनोज्ञया अर्थतो ऽतिरम्यया वाचा आबभाषे । यथावत्परमार्थतया  
+प्रशशंस च । अत्र भिक्षुरूपस्य हनुमतः प्रणामादन्यत्रापि  
+भिक्षोर्गृहस्थादिविषये प्रणामः कर्तव्य एवेति विज्ञायते । सन्न्यासिनो  
+गृहस्थादिप्रणामनिषेधवचनान्यज्ञविषयाणीति मन्तव्यानि । यदि हि ज्ञानाधिकं  
+दृष्ट्वा कर्ममात्रेणाधिको यतिर्न प्रणमेत् तर्हि "विप्राणां ज्ञानतो  
+ज्यैष्ठ्यम्" इति मनुवचनं विरुद्ध्यत । नहि तत्प्रणामनिषेधं मनुवचनं  
+किञ्चिद्दृश्यते । किं त्वनारभ्याधीतमदृष्टाकरं  
+यत्किञ्चिद्यतिप्रणामनिषेधवचनं किंवदन्तीसिद्धम् । तस्य च विषयो  
+ऽज्ञगृहस्थादिरूपः । यत्तु कैश्चिदुक्तम्  
+अत्यद्भुतरामलक्ष्मणरूपदर्शनसञ्जातातिविस्मयः सन् अङ्गीकृतं भिक्षुरूपं  
+विस्मृत्य "अवशाः प्रतिपेदिरे" इतिवत् प्रणनामेति न विरोध इति । तन्नः,  
+उपक्रमविरोधात् । इङ्गितवचनादिभिः परहृदयज्ञानार्थं हि प्रेषितो ऽयम् । नहि  
+तथा नियुक्तः, सुनिपुणमतिः सचिवधुरन्धरः, स्वकार्यविरोधकरं  
+परिगृहीताकारविरुद्धमविस्रम्भहेतुत्वेन परेङ्गितानाविष्कारहेतुभूतं कार्यं  
+कुर्यात् । यदप्युक्तम् "रूपमेवास्यैतन्महिमानं व्याचष्टे" इति न्यायेन  
+दर्शनमत्रेणैतौ सुग्रीवविरोधिनिरसनदक्षाविति निश्चित्य परिगृहीतवेषान्तरस्य  
+स्वस्य चारत्वं प्रकटयितुं नमस्कारं कृतवानिति न दोष इति । तदपि न तथा सति  
+सुग्रीवो नामेत्यादिवक्ष्यमाणमेव प्रथमं कथयेत् । केचित्तु  
+भिक्षुर्ब्रह्मचारी, अतो न दोष इत्याहुः । तन्न, तादृशभिक्षुकत्वस्य  
+पूर्वमेव सिद्धत्वेन इदानीमपरिग्राह्यत्वात् । अपरे तु सर्वथा कपिरूपं  
+परित्यज्येत्युपक्रमात् उपरिष्टात् प्रच्छन्नत्वोक्त्या च  
+मानुषरूपाङ्गीकारावश्यंभावात्तद्रूपविशिष्टं ब्रह्मचर्यमेवात्र  
+भिक्षुशब्देनोच्यत इति न विरोध इत्यूचिरे । तत्पक्षे तु पूर्वोक्तया दिशा  
+दूषणं चिन्त्यम्
+
+सम्पूज्येति कामतः भक्त्या । पूर्वोक्तप्रशंसा भक्तिकृता, नतु  
+केवलपरिक्षाकृतेति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कामतः सुग्रीवोपदेशाद्विरुद्धस्वेच्छातः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः भिक्षुरूपधारणानन्तरं श्लक्ष्णया मधुरया अत एव मनोज्ञया  
+मनोहरया वाचा उपलक्षितः विनीतवत् विनीतत्ववत् स्थिरं यस्मिन् स हनुमान्  
+वीरौ तौ राघवौ उपागम्य प्राप्य प्रणिपत्य च आबभाषे यथावत्प्रशशंस च ।  
+सार्धश्लोक एकान्वयी
+
+तदेव भङ्ग्यन्तरेणाह समिति । वीरौ सत्यपराक्रमौ रामलक्ष्मणौ हनूमान्  
+विधिवत्संपूज्य कामतः सुग्रीवेच्छानुसारात् मृदुवाक्यमुवाच ।  
+अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -382,6 +709,32 @@ Praising the golden-hued, lotus-eyed princes who illuminate the mountain lord wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With free accord and gentle grace, 
+Those glories of their warrior race:
+
+'O hermits, blest in vows, who shine 
+Like royal saints or Gods divine,
+
+O best of young ascetics, say 
+How to this spot you found your way,
+
+Scaring the troops of wandering deer 
+And silvan things that harbour here
+
+Searching amid the trees that grow 
+Where Pampá's gentle waters flow.
+
+And lending from your brows a gleam 
+Of glory to the lovely stream.
+
+Who are you, say, so brave and fair. Clad in the bark which hermits wear?
+
+I see you have the frequent sigh, 
+I see the deer before you fly.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -456,6 +809,86 @@ yet you look mighty shouldered... who are you that distress all the beings in th
 
 **8:** “Endowed with fortitude (_dhairyavantau_), gleaming like gold (_suvarṇābhau_), clad in bark-garments (_cīravāsasau_), sighing deeply and possessing noble arms, who are you two that agitate these woodland creatures (_prajāḥ_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मित्रवन्तः । यथा दशरथो गृध्रराजेन मित्रवान्, एवं वालिनापि नरमैल्यं संभावितमिति भावः ।  
+२१ ॥ नन्वथापि तापसाभ्यां कुतो भयम्, तत्राह-अरयश्चेति । यतस्ते छद्मचारिणः, अतो विज्ञेयाः । यतश्च विश्वस्तानां वञ्चनया प्राप्तविश्वासानामरीणां स्वयमविश्वस्ताश्छिद्रेषु प्रहारावकाशेषु प्रहरन्ति । अतो विज्ञेया इत्यर्थः ।  
+२२ ॥ उक्तमुपनयति-कृत्येष्विति । राजानो बहुदर्शिनो नानाविधवञ्चनोपायज्ञाः परहन्तारो भवन्ति । ते एते । प्राकृतैः प्राकृतवेषैश्चारैर्ज्ञेया ज्ञातव्यानन्तराशयाः ।  
+२३ ॥ यत एवमतः-ताविति । प्राकृतेनेव उदासीनेनेव । इङ्गितानां प्रकारैर्विशेषैः । रूपेण सौम्यासौम्याकारेण । व्याभाषणेन तत्तत्प्रसङ्गे दीयमानोत्तरेण च ।  
+२४ ॥ तयोर्मनुष्ययोः । यदि त्वयि समीपस्थिते प्रहृष्टमनसावुत्तरप्रत्युत्तरादौ संतुष्टमनसौ तदा तयोरभिमुखं स्थित्वा ममैव प्रशंसाभिस्तद्बोधकवाक्यैरिङ्गितैर्मामकाभिप्रायबोधनैर्मयि तौ विश्वासयन्नस्य वनस्य प्रवेशस्य प्रयोजनं पृच्छ । यद्वा ममैवाभिमुखं यथा तथा स्थित्वा प्रशंसाभिस्तयोः स्तुतिभिः, इङ्गितैः स्वीयैस्तावात्मनि मयि च विश्वासयन्पृच्छेत्यन्वयः । स्वाभिमुखस्थितिकथनमन्यादृशवचनकथनसंभावनया तन्निरासायेति बोध्यम् ।  
+२६ ॥ प्रश्नावसरं दर्शयति-शुद्धेति । यद्येतौ शुद्धात्मानावस्मासु द्वेषरहितौ जानीहि ज्ञास्यसि । तद्यैव तदभिमतं प्रयोजनं पृच्छ । उपसंहरति-व्याभाषितैरिति । दुष्टतादुष्टता चेति तन्त्रेण पदच्छेदः ।  
+२९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे द्वितीयः सर्गः ।
+
+समन्ततो वीक्षमाणौ । किंचिद्रहस्यमन्वेषमाणाविवेल्यर्थः । इमां नदीमिति । सरस्यपि विस्तृतत्वेन नदीत्वोपचार इति केचित् । नयेवेत्यन्ये ।
+
+शोभनो वर्ण आभा कान्तिश्च ययोस्तौ । निःश्वसन्तौ । किंचिद्दुःखवशेनेति शेषः । इमा वन्याः प्रजाः पीडयन्तौ । स्वरूपमात्रेणेति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०-तस्येति । दशरथात्मजं महात्मानमित्येतद्वयमपि विधेयाविशेषणम् ।  
+पृच्छति-किमर्थमित्यादिना ।
+
+इमां नदीमित्यारभ्य शुभजलां नरर्षभाविति यन्तमेकम्  
+न द्वेष्टीति । सर्वेषु भूतेषु मध्ये पितामह इव श्रेष्ठ इत्यर्थः ।  
+रामानुजेन वेष्ट्या मण्डितमिति वा ।
+
+चिन्त्यम् ।  
+सम्पूज्येति । कामतः भक्त्या । पूर्वोक्तप्रशंसा भक्तिकृता, नतु केवलपरीक्षाकृतेति भावः ।  
+राजर्षीत्यादिश्लोकद्वयम् । मृगगणान् अन्यान् वनचारिणश्च त्रासयन्तौ समन्ततः पम्पातीररुहान् वृक्षान् वीक्षमाणौ च भवन्तौ वरवर्णिनौ स्निग्धरूपवन्तौ । कर्म धारयादपि मत्वर्थीयो दृष्टचरः । अत एव राजर्षिदेवप्रतिमौ । संशितव्रतौ तीक्ष्णव्रतौ । अत एव तापसौ तपस्विवेषौ भूत्वा इमं दुर्गमं देशं कथं प्राप्तौ ॥ ५–६ ॥ रामानु०—वरवर्णिनौ वर्णिनौ प्रशस्तवर्णौ, वरौ च तौ वर्णिनौ चेति विग्रहः । पम्पातीररुहान् वृक्षान् वीक्षमाणौ समन्ततः इत्यन्तस्य भवन्तौ कथं प्राप्तावित्यनेन सम्बन्धः ।  
+इमामित्यादिसार्धश्लोकत्रयमेकान्वयम् । पम्पायाः सरस्त्वेऽपि स्वल्पतया पूर्वा क्षमाविति ज्ञात्वा गृहीतवेषान्तरस्य स्वचारत्वं प्रकटयितुं प्रणनामेति न विरोधः । आवभाषे अभिमुखीचकार ।  
+देशं कथमित्यादिसार्धश्लोकमेकं वाक्यम् । समन्ततो वीक्षमाणौ कथं प्राप्ताविति सम्बन्धः ।
+
+पुत्राणां पुत्राणांमध्ये ।
+
+कृत्यवान् प्रातः, तस्मात् । महात्मनः महाभाग्यस्य । तस्य सुग्रीवस्य । राज्यागमः भव्यः भावी । एतत् कृत्यं राज्यागमनरूपकार्यम् । उपागतं समीपे आगतम् । निष्पन्नप्रायमित्यर्थः ।  
+अयं रामः कृत्यवान् सुग्रीवेण कार्यवान् प्रातो यस्मात् तस्मात्तस्य सुग्रीवस्य राज्यागमो भव्यः भावी । एतदिति षष्ठी । एतस्य रामस्येत्यर्थः । कृत्यं च उपागतम् उप समीपे आगतम्, निष्पन्नप्रायमिति यावत् । टी०-यद्वा एतस्य सुग्रीवस्य राज्यप्राप्तिरूपं कृत्यं सिद्धमेवेत्यर्थः ।  
+विश्वासजननार्थं रामस्य कुलशीलादिमादितः कथयति-राजेत्यादिना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राजर्षीत्यादिश्लोकद्वयम् । मृगगणान् अन्यान् वनचारिणश्च त्रासयन्तौ  
+समन्ततः पम्पातीररुहान् वृक्षान् वीक्षमाणौ च भवन्तौ वरवर्णिनौ  
+स्निग्धरूपवन्तौ । कर्मधारयादपिमत्वर्थीयो दृष्टचरः । अत एव  
+राजर्षिदेवप्रतिमौ संशितव्रतौ तीक्ष्णव्रतौ अत एव तापसौ तपस्विवेषौ भूत्वा  
+इमं दुर्गमं देशं कथं प्राप्तौ ॥ ४।३।५,६ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+देशं कथमित्यादिसार्धश्लोकमेकं वाक्यम् । समान्ततो वीक्षमाणौ कथं प्राप्ताविति सम्बन्धः ॥ ४।३।५,६ ॥
+
+इमां नदीमित्यारभ्य द्युतिमन्तौ नरर्षभावित्यन्तमेकम् । पम्पासरसो नदीत्वव्यपदेशस्तु आयामवत्तया । चापे गृहीत्वेत्येतस्य पीडयन्ताविमाः प्रजा इत्यनेन सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदाकारमाह राजर्षीति । राजर्षीणां देवपूजिता प्रतिमा प्रतिकृतिर्ययोस्तौ  
+वरवर्णिनौ मृगगणान् अन्यांश्च वनचारिणः त्रासयन्तौ स्वतेजसा धर्षयन्तौ  
+भवन्तौ इमं देशं कथं केन प्रकारेण प्राप्तौ । राजर्षीणामित्यत्र  
+द्वन्द्वस्तत्पुरुषो वा । अर्धत्रयमेकान्वयि ॥ ४।३।५,६ ॥
+
+पम्पेति । पम्पातीररुहान् पम्पायास्तीरे जातान् वृक्षान् वीक्षमाणौ इमां  
+नदीं नदीसदृशीं पम्पां शोभयन्तौ तपस्विनौ अतिबलवन्तौ धर्यवन्तौ सुवर्णाभौ  
+सुवर्णसदृशशरीरौ चीरवाससौ खण्डपटधरौ निःश्वसन्तौ वरभुजौ महाबाहू इमाः  
+अदृष्टमानुषाः वन्याः प्रजाः पीडयन्तौ, किं च इमा अस्मत्प्रभृतीन् प्रजाः  
+पीडयन्तौ निःश्वासोपलक्षितस्वदुःखदर्शनेन पीडां प्रापयन्तौ युवां कौ ।  
+नदीशब्द आचारक्विबन्तप्रकृतिककर्तृक्विबन्तः, नद्येव तत्र काचिदिति केचित्  
+। श्लोकद्वयमेकान्वयि । द्रुतसुवर्णस्य श्यामत्वेन दृश्यमानत्वात्  
+अद्रुतस्य च गौरवर्णत्वेन दृश्यमानत्वात् सुवर्णवर्णाभाविति न विरुद्धं  
+सुवर्णशब्देन अवस्थाद्वयापन्नयोर्ग्रहणे बाधकाभावात् ॥ ४।३।७,८ ॥
+
+सिंहेति । सिंहविप्रेक्षितौ सिंहस्येव विप्रेक्षितं प्रेक्षणं ययोस्तौ,  
+सिंहातिबलविक्रमौ सिंहातिक्रामकबलविक्रमविशिष्टौ शक्रचापनिभे  
+इन्द्रधनुस्तुल्ये चापे धनुषी गृहीत्वा शत्रुनाशना रिपुविनाशकौ  
+वृषभश्रेष्ठविक्रमौ वृषभश्रेष्ठस्य श्रेष्ठवृषभस्येव विक्रमः पादन्यासो  
+ययोस्तौ हस्तिहस्तोपमभुजौ शुण्डादण्डसदृशभुजविशिष्टौ अत एव राज्यार्हौ  
+अमरप्रख्यौ देवतुल्यौ ययोः युवयोः प्रभया असौ पर्वतेन्द्रः अवभासितः  
+प्रकाशितः तौ युवामिह अस्मिन्देशे कथं केन हेतुना आगतौ प्राप्तौ ।  
+श्लोकत्रयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -465,6 +898,12 @@ yet you look mighty shouldered... who are you that distress all the beings in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+While you, for strength and valour dread, 
+The earth, like lordly lions, tread,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -496,6 +935,18 @@ yet you look mighty shouldered... who are you that distress all the beings in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each bearing in his hand a bow, 
+Like Indra's own, to slay the foe,
+
+With the grand paces of bull, 
+So bright and young and beautiful
+
+The mighty arms you raise appear 
+Like trunks which elephants uprear,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -537,6 +988,27 @@ elephant's trunks are your arms... and you foremost among men are self-resplende
 
 “Glorious, endowed with beauty (_rūpasampannau_), having the stride of the foremost of bulls (_vṛṣabhaśreṣṭhavikramau_), with arms like elephants&#x27; trunks (_hastihastopamabhujau_), radiant, O bulls among men (_nararṣabhau_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हस्तः शुण्डादण्डः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इमामित्यादिसार्धश्लोकत्रयमेकान्वयम् । पम्पायाः सरस्त्वेपि स्वल्पतया  
+पूर्वापरप्रवाहवत्त्वेन नदीत्वमविरुद्धम् । शोभयन्तौ स्वतेजसेति शेषः ।  
+सुवर्णाभौ रामस्य श्यामत्वे ऽपि लक्ष्मणस्य पीतवर्णत्वाच्छत्ित्रन्यायात्  
+सुवर्णकान्तित्वम् । निःश्वसन्तौ वनसञ्चारायासात् वरभुजौ सुन्दरभुजौ  
+हस्तिहस्तेत्यनेन दैर्ध्यपीवरत्वयोर्वक्षयमाणत्वात् इमाः प्रजाः  
+पक्षिमृगादीन् पीडयन्तौ अपूर्वदर्शनेन विद्रावकावित्यर्थः, सिंहस्येव  
+विप्रेक्षितं वीक्षणं ययोस्तौ सिंहातिबलविक्रमौ सिंहातिशायिबलपराक्रमौ  
+शक्रचापनिभे इन्द्रधनुस्तुल्ये चापे गृहीत्वा शत्रुसूदनौ शत्रुसंहारकौ  
+नीलभेदपरभागतया धनुषोराभरणत्वं शत्रुसंहारकत्वेनायुधकोटिप्रविष्टत्वं च  
+दर्शितमाभ्यां विशेषणाभ्याम् । श्रीमन्तौ कान्तिमन्तौ रूपसम्पन्नौ  
+सौन्दर्ययुक्तौ वृषभश्रेष्ठविक्रमौ वृषभश्रेष्ठगमनौ द्युतिमन्तौ तेजस्विनौ,  
+तेजस्तु श्रियो भिन्नमिति न पुनरुक्तिः । एवम्भूतौ युवां कावित्यन्वयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -546,6 +1018,15 @@ elephant's trunks are your arms... and you foremost among men are self-resplende
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And as you move this mountain-king 
+Is glorious with the light you bring.
+
+How have you reached, like Gods in face, 
+Best lords of earth, this lonely place,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -588,6 +1069,27 @@ divinities, but how you have reached this countryside now... [4-3-11]
 
 “By the splendor (_prabhayā_) of you two, this lord of mountains (_parvatendraḥ_) is illuminated (_avabhāsitaḥ_); worthy of sovereignty (_rājyārhau_) and resembling immortals, how have you come to this region here?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राज्यार्हौ देवतुल्यौ । देशं हित्वा कथमहागतावित्यर्थः । आकारतो महाराजत्वनिश्चयादेवमुक्तिः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+राज्येत्यादित्रय एका न्वयाः । अमरप्रख्यौ देवतुल्यपराक्रमौ । देवलोकादागतौ वीराविव स्थितौ । यद्दच्छया दैवात् वसुन्धरां प्राप्तौ चन्द्रसूर्याविव स्थितौ । देवरूपिणौ देवतुल्य रूपिणौ । वीरौ मानुषौ युवां राज्यार्हावपि राज्यं त्यक्त्वा वीरौ जटामण्डल धारिणौ अविच्छिन्नजटामण्डलधारिणौ भूत्वा । इह देशं वनदेशम् कथं किमर्थम् आगतौ । समस्तराजलक्षणलक्षितयोर्युवयोः राज्यभोग एवोचितः; नतु वनवास पम्पासरसो नदीत्वव्यपदेशस्तु आयामवत्तया । चापे गृहीत्वेत्येतस्य पीडयन्ता विमाः प्रजा इत्यनेन सम्बन्धः ॥ टी०—सिंहविप्रेक्षितौ शत्रुभयङ्करत्वात् ॥ ७-११ ॥ राज्यार्हा वितिति । अमरप्रख्यौ पद्मपत्रेक्षणौ राज्यार्हौ वीरौ युवां जटामण्डलधारिणौ सन्तौ  
+रामानु०—भार्येति । दिवाकरप्रभाया दिवाकरानुगमनस्य सायङ्काल एव सम्यक्प्रतीयमानत्वादिनक्षयपदोपादानम् ।  
+अहमिति । भवानस्य क इत्याकाङ्क्षायामाह—अस्यावरो भ्राता एतदभिप्रायेणभ्राताऽस्मि । अहं तु गुणै र्दास्यमुपागतः गुणवशीकृतहृदयः सन् तस्य दासोऽस्मि । यद्यपि परवानस्मी त्यादौ स्वरूपप्रयुक्तदास्यमुक्तम् । तथापि योग्यताप्रकर्षात् गुणोत्तम्भितं तद्दा स्यमिति तद्विरोधो द्रष्टव्यः । उपेत्यनेन सर्वदेशसर्वकालसर्वावस्थोचितसर्व विधकैङ्कर्यं प्राप्तमित्युच्यते । इदमपि कैङ्कर्यं तन्मुखोल्लासार्थम्, न तु मदर्थ मित्याह—कृतज्ञस्य बहुज्ञस्येति । अल्पमिति कृतं बहुतया जानत इत्यर्थः । इदमपि कैङ्कर्यं सहजमित्याशयेनाह—नाम्ना लक्ष्मणो नामेति । स्वनामतः कैङ्कर्यलक्ष्मीसम्पन्न इति प्रसिद्धः ।
+
+परप्रवाहवत्त्वेन नदीत्वमविरुद्धम् । शोभयन्तौ, स्वतेजसेति शेषः । सुवर्णाभौ रामस्य श्यामत्वेऽपि लक्ष्मणस्य पीतवर्णत्वाच्छत्रिन्यायात् सुवर्णकान्तित्वम् । निःश्वसन्तौ, वनसञ्चारायासात् । वरभुजौ सुन्दरभुजौ । हस्तिहस्तेत्यनेन दैर्घ्यपीवरत्वयोर्विवक्षमाणत्वात् । इमाः प्रजाः पक्षिमृगादीन् । पीडयन्तौ अपूर्व दर्शनेन विद्रावकाविन्यर्थः । सिंहस्येव विप्रेक्षितं वीक्षणं ययोस्तौ । सिंहातिबल विक्रमौ सिंहातिशायिबलपराक्रमौ । शक्रचापनिभे इन्द्रधनुस्तुल्ये चापे गृहीत्वा । शत्रुसूदनौ शत्रुसंहारकौ । नीलभेदपरभागतया धनुषोराभरणत्वं शत्रुसंहारकत्वेनायुधकोटिप्राविष्टत्वं च दार्शितमाभ्यां विशेषणाभ्याम् । श्रीमन्तौ कान्तिमन्तौ । रूपसम्पन्नौ सौन्दर्ययुक्तौ । वृषभश्रेष्ठविक्रमौ वृषभश्रेष्ठगमनौ । द्युतिमन्तौ तेजस्विनौ । तेजस्तु श्रियो भिन्नमिति न पुनरुक्तिः । एवम्भूतौ युवां कावित्यन्वयः ॥ ७-१० ॥ प्रभयेत्यर्धम् ।  
+वनागमनायोग्यतायां हेत्वन्तरमाह-अन्योन्यसदृशा इति । देवलोकादागतौ अन्योन्यसदृशौ वीरौ इह यद्दृच्छया वसुन्धरां प्राप्तौ चन्द्रसूर्याविव स्थितौ कथमिमं देशम् उपागतावित्येतदत्राप्यनुषज्यते ।  
+सुखेत्यादि श्लोकद्वयमेकान्वयम् । यद्वा प्रथमश्लोकस्य पूर्वेणान्वयः । सहजत्वमुपपादयति-सुखेति । महार्हस्य ऐश्वर्यसम्पन्नस्य । वनवासाश्रितस्य दुःखितस्येत्यर्थः । तथा च समृद्धिदशाया मसमृद्धिदशायां च दास्योक्त्या सहजत्वमुपपादितम् । सहजमेव कैङ्कर्यम् । गुणास्तु तद्भर्धका इति भावः ।
+
+महाराजदेवत्वलक्षणोभयाकारप्रतीतेर्वनागमनम् अम्भावितमित्याह-विशालवक्षसा इति । टी०-ऽकथं देशमिहागतौऽ ...
+
+राज्यादित्यादि । भार्येति । ऐश्वर्यभ्रंशादप्यनुवर्तनद्योतनाय दिन क्षय इत्युक्तम् ।  
+दनुरिति । दनुः दनुवंशजः कबन्धः दितेः पुत्रः पुत्रप्रायः तेन सुग्रीवः समर्थ इत्याख्यातः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -597,6 +1099,12 @@ divinities, but how you have reached this countryside now... [4-3-11]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With tresses coiled in hermit guise, 
+And splendours of those lotus eyes?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -622,6 +1130,40 @@ _________________
 
 “Heroic, with eyes like lotus petals (_padmapatrekṣaṇau_), wearing crowns of matted locks (_jaṭāmaṇḍaladhāriṇau_), resembling one another (_anyonyasadṛśau_), you two heroes have come here from the world of the gods (_devalokāt_)—”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवलोकादिह भूतल आगताविव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राज्येत्यादित्रय एकान्वयाः । अमरप्रख्यौ देवतुल्यपराक्रमौ देवलोकादागतौ  
+वीराविव स्थितौ यदृच्छया दैवात् वसुन्धरां प्राप्तौ चन्द्रसूर्याविव स्थितौ  
+देवरूपिणौ देवतुल्यरूपिणौ वीरौ मानुषौ युवां राज्यार्हावपि राज्यं  
+त्वक्त्वा वीरौ जटामण्डलधारिणौ अविच्छिन्नजटामण्डलधारिणौ भूत्वा इह देशं  
+वनदेशं कथं किमर्थम् आगतौ । समस्तराजलक्षणलक्षितयोर्युवयोः राज्यभोग  
+एवोचितः, नतु वनवास इति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+राज्यार्हाविति । अमरप्रख्यौ पद्मपत्रेक्षणौ राज्यार्हौ वीरौ युवां जटामण्डलधारिणौ सन्तौ इहारण्यप्रदेशं कथमागतौ
+
+वनागमनायोग्यतायां हेत्वन्तरमाह अन्योन्यसदृशाविति । देवलोकादागतौ अन्योन्यसदृशौ वीरौ इह यदृच्छया वसुन्धरां प्राप्तौ चन्द्रसूर्याविव स्थितौ कथमिमं देशम् उपागतावित्येतदत्राप्यनुषज्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पद्मेति । पद्मपत्रेक्षणौ अन्योन्यसदृशौ परस्परतुल्यौ यदृच्छया स्वेच्छया  
+देवलोकाद्वसुन्धरां संप्राप्तौ वीरौ चन्द्रसूर्याविव इहागतौ विशालवक्षसौ  
+वीरौ भवद्गुणज्ञानरहितेषु विशेषकं या प्रापकौ वीरौ मानुषौ नित्यमनुष्यौ  
+देवरूपिणौ देवानामप्युत्पादकौ सिंहस्कन्धौ समदौ मदसहितौ वीरौ गोवृषाविव  
+सकिरणवृषसदृशौ उभौ युवां समागरवनां सागरवनसहितां विन्ध्यमेरुविभूषितां  
+कृत्स्नामिमां पृथिवीं रक्षितुं योग्यौ अहं मन्ये अतः आयताः विस्तृताः  
+सुवृत्ताः पुष्टाः परिघोपमाः सर्वभूषणभूषार्हा इमे बाहवः किमर्थं न  
+विभूषिताः । सार्धश्लोकचतुष्टयमेकान्वयि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -639,6 +1181,21 @@ Marveling at the princes' unornamented club-like arms, their sovereignty over th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As God's who leave their heavenly sphere, 
+Alike your beauteous forms appear.
+
+Tne Lords of Day and Night might thus 
+Stray from the skies to visit us.
+
+Heroic youth, so broad of chest, 
+Fair with the beauty of the Blest,
+
+With lion shoulders, tall and strong, 
+Like bulls who lead the lowing throng.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -695,6 +1252,21 @@ Bulls... who you might be... [4-3-12, 13, 14a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Your arms, unmatched for grace and length, 
+With massive clubs may vie in strength.
+
+Why do no gauds those limbs adorn 
+Where priceless gems were meetly worn?
+
+Each noble youth is fit, I deem, 
+To guard this earth, as lord supreme,
+
+With all her woods and seas, to reign 
+From Meru's peak to Vindhya's chain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -785,6 +1357,42 @@ range, and with all her oceans and forests... [4-3-15b, 16a]
 
 **15:** “worthy of being adorned with every ornament (_sarvabhūṣaṇabhūṣārhāḥ_), wherefore are they not adorned? I deem you both worthy to protect (_rakṣitum_) this earth—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समदौ हृष्टौ गौवृषौ तरुणवृषभाविव ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तानि०–सर्वभूषणभूषार्हाः सर्वेषां भूषणानाम् अङ्गद केयूरादीनां भूषायाम् अलङ्करणे अर्हाः । एतेन बाहूनां सर्वभूषणा  
+उभाविति । विन्ध्यमेरुविभूषितामिति दृष्टान्तार्थः-यथा विन्ध्यमेरू भूरक्षकौ तथा भवन्तावपीति ।  
+स इति । स्पष्टम् ।
+
+इति भावः ॥ १२-१४ ॥ आयताः आजानुविलम्बिनः । सुवृत्ताः भुजगभोग वदवृत्ताः । बाहवः "रामस्य दक्षिणो बाहुः" इति लक्ष्मणस्य रामबाहुत्वात्त्र्द्वाभ्यां बहुवचनम् । यद्वा हनुमतो भक्तत्वेन तस्य चतुर्भुजत्वेन द्व्योऽभवत् । यद्वा द्व्योर्बाहुचतुष्ट्वयवत्त्वाद्बहुवचनम् । परिघोपमाः परिघो गदाविशेषः तद्वत् उपमाः, स्वसौन्दर्यानुभवपराणां समस्तविरोधिनिवर्तनक्षमा इत्यर्थः । सर्वभूषणभूषार्हाः "आभरणस्याभरणम्" इत्युक्तरीत्या भूषणान्यपि भूषयितुमर्हाः । किमर्थं न विभूषिताः, इमान् भूषणैरलंकृत्य आभरणाभरणत्वं किमिति न प्रकाशितमित्यर्थः । यद्वा दृष्टिदोषपरिहाराय एतादृशबाहुसौन्दर्यमाच्छादयितव्यम्, तत्किमर्थं नाच्छादितमिति भावः । यद्वा आभरणच्छन्नसौन्दर्यमेवालमस्मद्वशीकरणाय । अधिकं निरावरणसौन्दर्यप्रदर्शनमिति भावः । यद्वा राजकुमाराणां क्षणमात्रं ताम्बूलाभावे म्लानतावत्क्षणमात्रविरहेपि स्थातुमनर्हा भूषाः किमर्थं विश्लेषिता इति भावः । यद्वा एवं भूषणविरहः कस्य वा शत्रोर्मूलघातायेति भावः । अनेन अप्रतिहतसङ्कल्पत्वेपि नित्यसूरीन् विहाय चतुर्धाऽवतरणे को हेतुरित्युक्तम् ।  
+इहारण्यप्रदेशं कथमागतौ ।  
+चित्रे लोके एतादृशधनुषोरदर्शनादद्भुतावहे । वज्रे इत्यभूतोपमा ।  
+एतदिति । ते तुभ्यं याथातथ्येनाख्यातम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आयताः आजानुविलम्बिनः सुवृत्ताः भुजगभोगवद्वृत्ताः बाहवः "रामस्य दक्षिणो  
+बाहुः" इति लक्ष्मणस्य रामबाहुत्वात्तद्बाहुभ्यां बहुवचनम् । यद्वा हनुमतो  
+भक्तत्वेन तस्य चतुर्भुजवेषेण दृश्यो ऽभवत् । यद्वा  
+द्वयोर्बाहुचतुष्टयवत्त्वाद्बहुवचनम् । परिघोपमाः परिघो गदाविशेषः तदुपमाः,  
+स्वसौन्दर्यानुभवपराणां समस्तविरोधिनिवर्तनक्षमा इत्यर्थः,  
+सर्वभूषणभूषार्हाः "आभरणस्याभरणम्" इत्युक्तरीत्या भूषणान्यपि  
+भूषयितुमर्हाः किमर्थं न विभूषिताः इमान् भूषणैरलङ्कृत्य आभरणाभरणत्वं  
+किमिति न प्रकाशितमित्यर्थः । यद्वा दृष्टिदोषपरिहाराय  
+एतादृशबाहुसौन्दर्यमाच्छादयितव्यं तत्किमर्थं नाच्छादितमिति भावः । यद्वा  
+आभरणच्छन्नसौन्दर्यमेवालमस्मद्वशीकरणाय । अधिकं  
+निरावरणसौन्दर्यप्रदर्शनमिति भावः । यद्वा राजकुमाराणां क्षणमात्रं  
+ताम्बूलाभावे म्लानतावत्क्षणमात्रविरहे ऽपि स्थातुमनर्हा भूषाः किमर्थं  
+विश्लेषिता इति भावः । यद्वा एवं भूषणविरहः कस्य वा शत्रोर्मूलघातायेति  
+भावः । अनेन अप्रतिहतसङ्कल्पत्वे ऽपि नित्यसूरीन् विहाय चतुर्धा ऽवतरणे को  
+हेतुरित्युक्तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -794,6 +1402,15 @@ range, and with all her oceans and forests... [4-3-15b, 16a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Your smooth bows decked with dyes and gold 
+Are glorious in their masters' hold,
+
+And with the arms of Indra vie 
+Which diamond splendours beautify.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -837,6 +1454,20 @@ Thunderbolt of Indra. [4-3-16]
 
 “—in its entirety, together with its oceans and forests (_sasāgaravanām_), adorned by the Vindhya and Meru mountains! And these two wondrous, smooth bows with variegated gold-inlay (_citrānulepane_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चित्रमनुलेपनं स्वर्णजलरूपं ययोस्ते ।
+
+हेमभूषिते वज्रे यथा ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इमे इति । चित्रे अनेकचित्रविशिष्टे श्लक्ष्णे चिक्कणे चित्रानुलेपने  
+द्रुतसुवर्णादिनिर्मितचित्ररूपानुलेपनविशिष्टे इमे धनुषी हेमविभूषिते  
+इन्द्रस्य वज्रे इव प्रकाशेते । अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -846,6 +1477,18 @@ Thunderbolt of Indra. [4-3-16]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Your quivers glow with golden sheen, 
+Well stored with arrows fleet and keen,
+
+Each gleaming like a flery snake 
+That joys the foeman's life to take.
+
+As serpents cast their sloughs away 
+And all their new born sheen display,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -889,6 +1532,18 @@ their appearance... [4-3-17b, 18a]
 
 “—shine forth like the two gold-decked thunderbolts of Indra (_indrasya vajre_)! And your handsome quivers (_tūṇāḥ_) are filled with sharp arrows (_śitair bāṇaiḥ_),
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तूणा इति बहुवचनम् एकैकस्य पार्श्वद्वये ऽपि तूणीरद्वयसत्त्वात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+संपूर्णा इति । शितैः तीक्ष्णैः जीवितान्तकरैः रिपुजीवनविध्वंसकैः  
+पन्नगैरिव घोरैः ज्वलद्भिः प्रकाशमानैः बाणैः संपूर्णाः अत एव शुभदर्शनाः  
+तूणा इषुधयः सन्तीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -898,6 +1553,15 @@ their appearance... [4-3-17b, 18a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+So flash your mighty swords inlaid 
+With burning gold on hilt and blade.
+
+Why are you silent, heroes? Why 
+My questions hear nor deign reply?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -943,6 +1607,23 @@ burnt [refined,] gold, decorated with; *khaDagau etau viraajete* = swords, these
 
 “dread, life-ending (_jīvitāntakaraiḥ_) [shafts] that are like blazing serpents (_jvaladbhir iva pannagaiḥ_)! Of immense measure (_mahāpramāṇau_), broad, and decked with refined gold (_taptahāṭakabhūṣaṇau_)—”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निर्मुक्तौ मुक्तकञ्चुकौ । कस्माद्वै कस्माद्धेतोर्नाभिभाषथः । प्रत्युत्तरमिति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+महाप्रमाणाविति दीर्घत्वम् । विस्तीर्णाविति विशालता । तप्तहाटकं द्युतकनकम् । निर्मुक्तौ निर्मुक्तत्वचौ ।  
+परत्वसौशील्ये दर्शयति-एष इति । त्रैलोक्यनाथत्वमेव सुग्रीवनाथत्वेच्छायां हेतुः । परत्वं विना सौशील्यस्यागुणत्वात् । इच्छति लप्स्यते न वा स्वयमभि लषति । अपर्यनुयोज्या हि स्वतन्त्रा इति भावः । चकारेण लब्धा चेत्युच्यते । अनुत्तमं परत्वापेक्षयाऽवतारप्रयुक्तातिशयवत् । लोकनाथः सर्वलोकैर्याच्यमानः सर्वस्वामी च । "नाथृ नाथ याच्ञोपतापैश्वर्याशीःषु" धातुः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+महेति । महाप्रमाणौ अतिप्रमाणविशिष्टौ विपुलौ पुष्टौ तप्तहाटकभूषणौ  
+द्रुतसुवर्णलिखितौ एतौ खड्गौ निर्मुक्तभुजगौ त्यक्तकञ्चुकसर्पाविव विराजेते
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -961,6 +1642,14 @@ Seeing the princes remain silent despite his praise, Hanūmān reveals himself a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sugríva, lord of virtuous mind. The foremost of the Vánar kind.
+
+An exile from his royal state, 
+Roams through the land disconsolate.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1034,6 +1723,30 @@ those two brothers, and is going to reveal himself, with a come-what-may attitud
 
 **20:** “There is a certain righteous-souled (_dharmātmā_) bull among Vānaras named Sugrīva; wronged (_vinikṛtaḥ_) by his brother, that hero wanders the world in sorrow (_duḥkhitaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु कस्त्वं कस्य वा यस्यास्माभिः प्रत्युत्तरं देयम्, तत्राह—सुग्रीव इति । सुग्रीवस्याक्षुद्रत्वबोधनाय तत्स्तुतिपूर्वकमूक्तिः । विनिकृतो निरस्तः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+परिभाषन्तं पुनः पुनर्भाषमाणम् । नाभिभाषथः नाभिभाषेथे । व्यत्यय आर्षः ।
+
+एवं स्ववाक्सौष्ठवेन तूष्णींभूतौ दृष्ट्वा स्वकार्यमावेदयति-सुग्रीव इत्यादिना । विनिकृतः वञ्चितः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमनेन प्रकारेण परिभाषन्तं भवद्गुणान् कथयन्तं मां  
+कस्मान्नाभिभाषथः उत्तरं वदथः । अर्धं पृथक् । ननु त्वद्विषयकज्ञानमन्तरा  
+नोच्यते इत्यत आह-- सुग्रीव इति । वानरपुंगवः वानरश्रेष्ठः भ्रात्रा  
+विनिकृतः निःसारितः अत एव दुःखितः कश्चित्सुग्रीवो नाम धर्मात्मा  
+जगद्भ्रमति ॥ ४।३।१९,२० ॥
+
+प्राप्त इति । वानरमुख्यानां राज्ञा महात्मना तेन सुग्रीवेण प्रेषितः  
+हनूमान्नाम वानरो ऽहं प्राप्तः त्वामिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1043,6 +1756,14 @@ those two brothers, and is going to reveal himself, with a come-what-may attitud
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I Hanumán, of Vánar race, 
+Sent by the king have sought this place,
+
+For he, the pious, just, and true. In friendly league would join with you.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1088,6 +1809,12 @@ I am Hanuma, another Vanara... [4-3-21]
 
 “Sent (_preṣitaḥ_) by that high-souled Sugrīva, king of the foremost of Vānaras, I—a Vānara named Hanūmān—have come here.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+महात्मना महाबुद्धिना ।  
+आवाभ्यां रहितदेशे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1099,6 +1826,15 @@ I am Hanuma, another Vanara... [4-3-21]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Know, godlike youths, that I am one 
+Of his chief lords, the Wind-God's son.
+
+With course unchecked I roam will, 
+And now from Rishyamúka's hill.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1154,6 +1890,36 @@ brothers. [4-3-22, 23]
 
 **23:** “disguised in the form of a mendicant (_bhikṣurūpapraticchannam_) for the sake of doing what is dear to Sugrīva (_sugrīvapriyakāraṇāt_), having come here from Ṛṣyamūka, coursing at will (_kāmagam_) and acting at will (_kāmacāriṇam_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु त्वद्राज्ञास्मत्समीपे प्रेषणं किमर्थम्, तत्राह—युवाभ्यामिति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वित्तम् ।  
+येनेत्यादिश्लोकद्वयमेकान्वयम् । येन सततं सर्वगुणोपेता यथा भवन्ति तथा सदा मानिताः । वानरेन्द्रं वनमात्रप्रसिद्धशाखामृगमिति सौशील्यातिशयध्वनिः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+महाराजदेवत्वलक्षणोभयाकारप्रतीतेर्वनागमनमसम्भावितमित्याहविशालवक्षसाविति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु त्वत्प्रेषणे तस्य किं प्रयोजनमित्यत आह युवाभ्यामिति । धर्मात्मा  
+सुग्रीवः युवाभ्यां सख्यमिच्छति । अर्धं पृथक् । ननु तेन तव कः संबन्धः  
+इत्यत आह-- तस्येति । भिक्षुरूपप्रतिच्छन्नं भिक्षुरूपेण  
+प्रतिच्छन्नमाच्छादितस्ववानरस्वरूपं सुग्रीवप्रियकारणात् इह प्राप्तं कामगं  
+यथेच्छं गमनकर्तारं कामरूपिणमीप्सितरूपधारणसमर्थं तस्य सुग्रीवस्य सचिवं  
+पवनात्मजं वानरं मां विद्धि जानीहि सत्यवृत्तकथनेन रामस्तेन विज्ञात इति  
+सूचितम् । श्लोकत्रयमेकान्वयि ॥ ४।३।२२,२३ ॥
+
+एवमिति । वाक्यज्ञः वाक्यतात्पर्यज्ञाता वाक्यकुशलः वाक्यप्रयोगे निपुणः  
+हनुमान् रामलक्ष्मणौ एवमुक्त्वा पुनः किञ्चन नोवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1163,6 +1929,12 @@ brothers. [4-3-22, 23]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To please his heart, his hope to speed, 
+I came disguised in beggar's weed.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1205,6 +1977,25 @@ further. [4-3-24]
 
 Having spoken thus unto those two heroes, Rāma and Lakṣmaṇa, Hanūmān—knower of speech (_vākyajñaḥ_) and skilled in eloquence (_vākyakuśalaḥ_)—spoke nothing further.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तीतकान्तिमत्त्वमुक्तम् । तमेवार्थं विशदयति-आजानुदीर्घबाहुत्वमायतत्वम् । वृत्तानु पूर्वत्वं सुवृत्तत्वम् । पीवरदृढसंस्थानत्वं परिघोपमत्वम् । किमर्थं न विभूषिताः भूषण धारणेन एतेषां भूषणाधिककान्तिमत्त्वं किमर्थं न प्रकाशितमित्यभिप्रायः ।  
+तार्हि कथं भिक्षुरसीत्यत्राह-भिक्षिवति ।  
+रामानु०-येनेति । सततमित्यस्य सर्वगुणोपेता इत्यनेन सम्बन्धः । अन्यथा पुनरुक्तिः स्यात् ।
+
+नोवाच । तद्वचनश्रवणेच्छयेति भावः ।  
+शोकेनाभिभूते शोकपरतन्त्रे । शोकार्ते शोकपीडिते । कर्मपरतन्त्रं शोकाकुलं स्वजनमालोक्य स्वयं शोकाकुलस्याचार्यमुखं विनो भयशोकानुद्धारादिति भावः ।  
+शोकाभिभूत
+
+एतदिति, हनुमन्तं स्तोतुं लक्ष्मणं प्रत्युक्तिः ।  
+एवमिति । साश्रुलोचनमिति रामदुःख दर्शनाद्दुःखितत्वमुच्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नोवाच तद्वचनश्रवणेच्छयेति भावः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1222,6 +2013,18 @@ Delighted by Hanūmān's speech, Rāma tells Lakṣmaṇa that Sugrīva's counse
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus Hanumán, well trained in lore 
+Of language spoke, and said no more.
+
+The son of Raghu joyed to hear 
+The envoy's speech, and bright of cheer
+
+He turned to Lakshman by his side, 
+And thus in words of transport cried:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1274,6 +2077,12 @@ gauging his master's virtuousness, is made know to Lakshmana in the following ve
 
 Hearing those words of his, glorious Rāma, his countenance beaming with delight (_prahṛṣṭavadanaḥ_), spoke unto his brother Lakṣmaṇa, who stood at his side (_pārśvataḥ sthitam_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतदिति । तस्य हनुमतः एतद्वचः श्रुत्वा प्रहृष्टवदनो रामः पार्श्वतः स्थितं  
+भ्रातरमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1283,6 +2092,25 @@ Hearing those words of his, glorious Rāma, his countenance beaming with delight
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'The counselor we now behold 
+Of King Sugríva righteous souled. [^gr4_4_2_p3_n1] [^gr4_4_2_p3_n2] [^gr4_4_2_p3_n3] [^gr4_4_2_p3_n4] [^gr4_4_2_p3_n5]
+
+[^gr4_4_2_p3_n1]: The semi divine Hanuma'n posseses. like the Gods and demons, the power of wearing all shapes at will, He is one of the Kámarúpís.
+
+[^gr4_4_2_p3_n2]: Himálaya is of course par excellence the Monarch of mountains, but the complimentary title is frequently given to other hills as here to Malaya.
+
+[^gr4_4_2_p3_n3]: Twisted up in a matted coil as was the custom of ascetics.
+
+[^gr4_4_2_p3_n4]: The sun and the moon.
+
+[^gr4_4_2_p3_n5]: The rainbow.
+
+His face I long have yearned to see, 
+And now his envoy comes to me
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1325,6 +2153,22 @@ he himself has drew nigh of me, on his own... [4-3-26]
 
 “This is the minister (_sacivaḥ_) of high-souled Sugrīva, lord of apes; he has come here into my presence (_mamāntikam_) even as I was longing for that very Sugrīva (_tam eva kāṅkṣamāṇasya_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तमेव सुग्रीवमेव । काङ्क्षमाणस्येच्छत इत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कस्य त्वं कस्त्वं किमर्थमागत इत्याकाङ्क्षायामाह सुग्रीव इत्यादिना ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह सचिव इत्यादिभिः । कपीन्द्रस्य सुग्रीवस्य अयं सचिवः तं  
+सुग्रीवमेव काङ्क्षमाणस्य मम अन्तिकं समीपमागतः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1334,6 +2178,14 @@ he himself has drew nigh of me, on his own... [4-3-26]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With sweetest words in courteous phrase 
+Answer this mighty lord who slays
+
+His foemen, by Sugríva sent. This Vánar chief most eloquent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1388,6 +2240,36 @@ usage can be found in this chapter at 4-3-36, *vaajyaj~naH, vaakyaj~nam* etc.
 
 “Address (_abhyabhāṣa_) with sweet words, O Saumitri, that monkey who is Sugrīva&#x27;s minister, a knower of speech (_vākyajñam_), full of affection (_snehayuktam_), and a tamer of foes (_ariṃdamam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तमभ्यभाषामिभाषस्वेति या-
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सचिव इति । उपागतः । स एव सचिव रेति शेषः ।  
+द्रष्टव्याः अन्वेषितव्याः ।
+
+स्नेहयुक्तं मयि सुग्रीवे च प्रीतियुक्तमित्यर्थः । अभ्यभाष अभिभाषस्व । अडागमपरस्मैपदे आर्षे । मन्त्रिणा स्वामिनो वचनं न नीति रिति सौमित्रिं नियोजयति ।  
+रामा०-दिष्ट्या दर्शनमागता इत्यनन्तरं पठ्यमान इत्येवमुक्त्वेति श्लोकः सीताया: परिमार्गण इत्यस्यानन्तरं द्रष्टव्यः ।  
+विनिकृतः वञ्चितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सचिव इति । उपागतः स एव सचिवद्वारेति शेषः
+
+स्नेहयुक्तं मयि सुग्रीवे च प्रीतियुक्तमित्यर्थः । अभ्यभाष अभिभाषस्व ।  
+अडागमपरस्मैपदे आर्षे । मन्त्रिणा स्वामिनो वचनं न नीतिरिति सौमित्रिं  
+नियोजयति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । वाक्यज्ञं तं सुग्रीवसचितं हनुमन्तं स्नेहयुक्तं यथा भवति तथा  
+मधुरैर्वाक्यैः अभ्यभाष अभिभाषस्व
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1397,6 +2279,20 @@ usage can be found in this chapter at 4-3-36, *vaajyaj~naH, vaakyaj~nam* etc.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For one whose words so sweetly flow 
+The whole Rig-veda needs must know,
+
+And in his well-trained memory store 
+The Yajush and the Sáman's lore.
+
+He must have bent his faithful ear 
+All grammar's varied rules to hear.
+
+For his long speech how well he spoke!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1462,6 +2358,59 @@ direct base in the Veda-s.
 
 “For one not trained in the Ṛgveda (_anṛgvedavinītasya_), nor retaining the Yajurveda (_ayajurvedadhāriṇaḥ_), nor learned in the Sāmaveda (_asāmavedaviduṣaḥ_), it is impossible to speak thus (_evaṃ vibhāṣitum_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वरवर्णिनौ ब्रह्मचारिश्रेष्ठौ । अन्यांश्च रक्षोऽसुरादीन् ।  
+२२ ॥ वानरराजसचिवस्य मानुषं रूपं कुतस्तत्राह—भिक्षुरूपेति । अनेन शुद्धं वानरत्वमेव नेत्यपि बोधितम् । ईदृशं वित्तमिति प्राक्तनेनान्वयः ।  
+विनयः प्रातिशाख्यादिज्ञानपूर्वकाभ्यासः । ऋग्वेदविषये तद्धीनो यो न भवति तेन । एकैकानुवाकेऽनुवाकान्तरसांकर्येण तद्धारणस्य दुष्करत्वाद्यजुर्वेदधारणाहीनभिन्नेन । गायनविषयोहादेर्दुर्ज्ञेयत्वात्सामवेदज्ञानहीनभिन्नेनैवं प्रभाषितुं शक्यम् । न तद्धीनेनेत्यर्थः । षष्ठ्यार्थी, शेषे वा । यद्वा तद्धीनेरैवं प्रभाषितुं न शक्यम् । अशक्यमित्यर्थः । तेनायं सर्वथा तज्ज्ञ इति नोपेक्षार्ह इति व्यङ्ग्यम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अथ चेतनोज्जीवनस्याचार्यमुखमन्तरेणा सम्भवादाचार्यलाभं दर्शयति-नानृग्वेदेत्यादिना । "आचार्यो वेदसम्पन्नो विष्णुभक्तो विमत्सरः । मन्त्रज्ञो मन्त्रभक्तश्च सदा मन्त्रार्थदः शुचिः । गुरुभक्ति समायुक्तः पुराणज्ञो विशेषतः । एवं लक्षणसम्पन्नो गुरुरित्यभिधीयते ॥ " भाषयितुं स्वस्वामिनामधेयं कथयति-सुग्रीव इत्यादिना । विनिष्कृतः तिरस्कृतः ॥ २१-२६ ॥ प्रहृष्टवदनः हनुम द्वचनस्य विवक्षितवाक्यानुकूलत्वादिति भावः ॥ .२६-२८ ॥ नानृग्वेदेति । अनृग्वेदविनीतस्य अनृग्वेदेन ऋग्वेदादन्येन विनीतस्य शिक्षितस्य एवं प्रभाषितुं न शक्यम् । अयजु र्वेदधारिणः यजुर्वेदधारणरहितस्यैवं प्रभाषितुं न शक्यम् । असामवेदविदुषः असाम वेदज्ञस्यैवं भाषितुं न शक्यमिति सम्बन्धः । अयमर्थः-प्रतिवर्ण स्वरभूयस्त्वेन सावधानेनोच्चार्यमाणत्वाद्दग्वेदविनीतस्येत्युक्तिः । एकैकानुवाके अनुवाकान्तर वाक्यस्यासाङ्कर्येण धारणस्य दुष्करतां द्योतयितुम् अयजुर्वेदधारिण इत्युक्तम् । ऊह रहस्यादिगार्भितगानविशेषाणां दर्शयितुमभिप्रेत्य असामवेदविदुष इत्युक्तम् ।  
+करिष्यतीति । परिमार्गणे साहाय्यं करिष्यति । ततः परं भवतोरत्रे का शङ्कवार्तेति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ चेतनोज्जीवनस्याचार्यमुखमन्तरेणासम्भवादाचार्यलाभं दर्शयति  
+नानृग्वेदेत्यादिना । "आचार्यो वेदसम्पन्नो विष्णुभक्तो विमत्सरः ।  
+मन्त्रज्ञो मन्त्रभक्तश्च सदा मन्त्रार्थदः शुचिः । गुरुभक्तिसमायुक्तः  
+पुराणज्ञो विशेषतः । एवं लक्षणसम्पन्नो गुरुरित्यभिधीयते ॥ "  
+इत्युक्तमाचार्यलक्षणं दर्शयति। ऋग्वेदेषु विनीतस्य शिक्षितस्य  
+विनयधारणवेदनानि सर्वत्र वेदेषु योज्यानि। यद्वा प्रतिवर्णं स्वरभूयस्त्वेन  
+मनोनियमनेन सावधानोच्चार्यत्वादृग्वेदविनितस्येत्युक्तिः। एकैकानुवाके  
+अनुवाकान्तरवाक्यासाङ्कर्येण धारणस्य दुष्करत्वाद्यजुर्वेदधारिण  
+इत्युक्तम्। ऊहरहस्यादिगर्भितगानविशेषाणां दुर्विज्ञेयत्वात् सामवेदविदुष  
+इति। अथर्वणस्याध्ययनादिनियमाभावादनुक्तिः। एवं प्रभाषितुम् "देशं कथमिमिं  
+प्रप्तौ" इत्यारभ्य उक्तरीत्या व्यक्तं वक्तुं न शक्यमिति।  
+अनृग्वेदविनीतस्य एवं प्रभाषितुं न शक्यम्, अयजुर्वेदधारिण एवं प्रभाषितुं  
+न शक्यम्, असामवेदविदुषः एवं प्रभाषितुं न शक्यमिति प्रत्येकमन्वयः।  
+प्रत्येकं नञ्प्रयोगात् दार्ढ्यार्थं व्यतिरेकमुखेनोक्तिः।  
+अनृग्वेदविनीतस्य "उभौ योग्यावहं मन्ये रक्षितुं पृथिवीमिमाम्।"  
+इत्यादिनोक्तसृष्टिस्थितिसंहारकर्तृत्वं वक्तुं न शक्यम्। ऐतरेयके हि  
+"ब्रह्म वा इदमेक एवाग्र आसीत्" इत्यादिना तथात्वं प्रथमतः प्रतिपाद्यते।  
+अयजुर्वेदधारिणः "मानुषौ देवरूपिणौ" इत्यादिना "अजायमानो बहुधा विजायते"  
+इत्युक्तावताररहस्यं वक्तुं न शक्यम्। असामवेदविदुषः "सुवर्णाभौ  
+पद्मपत्त्रेक्षणौ" इत्येवं भाषितुं न शक्यते। छान्दोग्ये हि "अथ य  
+एषोन्तरादित्ये हिरण्मयः पुरुषो दृश्यते" इत्यारभ्य "तस्य यथा कप्यासं  
+पुण्डरीकमेवमक्षिणी" इत्याम्नायते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नानृग्वेदेति । अनृग्वेदविनीतस्य अनृग्वेदेन ऋग्वेदादन्येन विनीतस्य शिक्षितस्य एवं प्रभाषितुं न शक्यम् । अयजुर्वेदधारिणः यजुर्वेदधारणरहितस्यैवं प्रभाषितुं न शक्यम् । असामवेदविदुषः असामवेदज्ञस्यैवं भाषितुं न शक्यमिति सम्बन्धः । अयमर्थः प्रतिवर्णं स्वरभूयस्त्वेन सावधानेनोच्चार्यमाणत्वादृग्वेदविनीतस्येत्युक्तिः । एकैकानुवाके अनुवाकान्तरवाक्यस्यासाङ्कर्येण धारणस्य दुष्करतां द्योतयितुम् अयजुर्वेदधारिण इत्युक्तम् । ऊहरहस्यादिगर्भितगानविशेषाणां दुर्ज्ञेयतामभिप्रेत्य असामवेदविदुष इत्युक्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अयं सकलवेदशास्त्रसंपन्न इति बोधयन्नाह नेति । अऋग्वेदविनीतस्य  
+साभिप्रायऋग्वेदाभ्यासरहितस्य पुरुषस्य एवंविधं प्रभाषितुं न शक्यम् ।  
+एवमन्यत्रापि योजनीयम् । अऋग्वेदविनीतादिविशेषणविशिष्टस्य न शक्यं न शक्यं  
+न शक्यमित्यन्वयो वा । एतेन हनुमतो निखिलवेदाभिज्ञत्वं सूचितं तेन  
+तस्यागाधबोधत्वं व्यक्तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1524,6 +2473,56 @@ Vedic scholar, because he is a practical one.
 
 “Surely the entire science of grammar (_vyākaraṇaṃ kṛtsnam_) has been heard by him in manifold ways (_bahudhā śrutam_); for though speaking at great length (_bahu vyāharatā_), not a single solecism has been uttered by him (_na kiṃcid apaśabditam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु वेदमात्राध्यायिना न किंचिद्राजमन्त्रादि ज्ञातुं शक्यं तत्राह-नूनमिति । कृत्स्नं पदतदर्थस्वरूपनिर्णयोपयोगिन्यायसहितम् । व्याकरणबोध्यसाधुत्वस्यार्थघटितत्वात् । अनेन सर्वज्ञत्वं सूचितम् । तथा श्रवणे हेतुमाह-बह्विति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विदेलोंटि मध्यमपुरुषद्विवचनम् ।  
+रामानु०–नानृग्वेद इति । विनयधारण वेदनानि प्रतिवेदमस्य सन्तीत्युक्तं भवति ।  
+न केवलं वेदाध्ययनम् अङ्गाध्ययनं च कृतमित्याह–नूनमिति । तत्र हेतुमाह–बहुति । अपशब्दितम् अपकृष्टं न शब्दितम् । अत्रादौ यदित्यध्याहार्यम् । व्याकरणं श्रुतम् अतो नापशब्दितम् । कृत्स्नं श्रुतम् अतो न किञ्चिदपशब्दितम् । प्रकृतिप्रत्ययसमाससन्धिदिषु किञ्चिदपि नापभ्रंशितमित्यर्थः । बहुधा श्रुतम् । एकवारश्रवणे कचिदन्यथाभावोपि स्यात् ।  
+यस्य प्रसाद इति । इमाः प्रजाः सततं प्रसीदेयुः तत्प्रसादलुब्धसकलपुरुषार्थ तया सर्वदा प्रसन्नचित्ता भवेयुः । वानरेन्द्रस्य स्वप्रसाध्यप्रजैकदेशक्षुद्रतरजनस्य प्रसादमभिकाङ्क्षते । स्वतन्त्रेच्छस्य नियन्तुमशक्यत्वादिति भावः ।  
+येनेति । सततं सर्वगुणोपेताः सदा राजा मानिता इति सम्बन्धः ।
+
+इत्युक्तमाचार्यलक्षणं दर्शयति । ऋग्वेदेषु विनीतस्य शिक्षितस्य विनयधारण वेदनानि सर्वत्र वेदेषु योज्यानि । यद्वा प्रतिवर्णं स्वरभूयस्त्वेन मनोनियमनेन सावधानोच्चार्यत्वादृग्वेद विनीतस्येत्युक्तिः । एकैकानुवाके अनुवाकान्तर वाक्यसाङ्कर्येण धारणस्य दुष्करत्वाद्यजुर्वेदधारिण इत्युक्तम् । ऊहरहस्यादि गर्भितगानविशेषाणां दुर्विज्ञेयत्वात् सामवेदविदुष इति । अथर्वणस्याध्ययनादि नियमाभावादनुक्तिः । एवं प्रभाषितुम् ऽदेशं कथिमं प्रातौऽ इत्यारभ्य उक्तरीत्या व्यक्तं वक्तुम् न शक्यमिति । अनृग्वेदविनीतस्य एवं प्रभाषितुं न शक्यम् । अयजुर्वेदधारिण एवं प्रभाषितुं न शक्यम् । असामवेदविदुषः एवं प्रभाषितुं न शक्यमिति प्रत्येकमन्वयः । प्रत्येकं नत्रप्रयोगात् । दाढर्चार्थं व्यतिरेकमुखेनोक्तिः । अनृग्वेदविनीतस्य "उभौ योग्यावहं मन्ये रक्षितुं पृथिवीमिमाम् । " इत्यादिनोक्तसृष्टिस्थितिसंहारकर्तृत्वं वक्तुं न शक्यम् । ऐतरेयके हि "ब्रह्म वा इदमेक एवाग्र आसीत्" इत्यादिना तथात्वं प्रथमतः प्रतिपाद्यते । अयजुर्वेदधारिणः । "मानुषौ देवरूपिणौ" इत्यादिना "अजायमानो बहुधा विजायते" इत्युक्तावताररहस्यं वक्तुं न शक्यम् । असामवेदविदुषः "सुवर्णाभौ पद्मपत्रेक्षणौ" इत्येवं भाषितुं न शक्यते । छान्दोग्ये हि "अथ य एषोन्तरादित्ये हिरण्मयः पुरुषो दृश्यते" इत्यारभ्य "तस्य यथा कप्यासं पुण्डरीकमेवमक्षिणी" इत्याम्नायते ।  
+रामानु०–न किञ्चिदपशब्दितमित्यनेन संस्कृत नूनमिति । न किञ्चिदपशब्दितमित्यनेन संस्कृतभाषयैव व्यवहृतवानिति गम्यते ।  
+शिक्षा चानेन श्रुतेत्याह चतुर्भिः न मुख इत्यादिभिः । लोके केषांचिद्व्यवहारदशायां मुखादिषु सर्वत्र यत्र कुत्रापि वा विकारो दृश्यते न तथात्रेति भावः । दोषः विकृतिः । न संविदित इत्यनेन स्वेन सूक्ष्ममवलोकितमिति गम्यते । तदुक्तं शिक्षायाम्- "गीती शीघ्री शिरःकम्पी तथा लिखितपाठकः । अनर्थज्ञोऽल्पकण्ठश्च षडेते पाठकाधमाः । न शिरः कम्पयेद्वात्रं भ्रुवौ चाप्यक्षिणी तथा । तैलपूर्णमिवात्मानं तत्तद्वर्णैः प्रयोजयेत् ॥ " इति ।  
+यथान्यायं दूतानुरूपम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं वेदाध्ययनम् अङ्गाध्ययनं च कृतमित्याह नूनमिति । तत्र हेतुमाह  
+बह्विति । अपशब्दितम् अपकृष्टं न शब्दितम् । अत्रादौ यदित्यध्याहार्यम् ।  
+व्याकरणं श्रुतम् अतो नापशब्दितम्, कृत्स्नं श्रुतम् अतो न  
+किञ्चिदपशब्दितम् । प्रकृतिप्रत्ययसमाससन्ध्यादिषु किञ्चिदपि  
+नापभ्रंशितमित्यर्थः । बहुधा श्रुतम् एकवारश्रवणे क्वचिदन्यथाभावो ऽपि  
+स्यात्
+
+शिक्षा चानेन श्रुतेत्याह चतुर्भिः न मुख इत्यादिभिः । लोके  
+केषाञ्चिद्व्यवहारदशायां मुखादिषु सर्वत्र यत्र कुत्रापि वा विकारो दृश्यते  
+न तथात्रेति भावः । दोषः विकृतिः न संविदित इत्यनेन स्वेन  
+सूक्ष्ममवलोकितमिति गम्यते । तदुक्तं शिक्षायाम् "गीती शीघ्री शिरःकम्पी  
+तथा लिखितपाठकः । अनर्थज्ञो ऽल्पकण्ठश्च षडेते पाठकाधमाः । न शिरः  
+कम्पयेद्गात्रं भ्रुवौ चाप्यक्षिणी तथा । तैलपूर्णमिवात्मानं तत्तद्वर्णे  
+प्रयोजयेत् ॥ " इति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नूनमिति । न किञ्चिदपशब्दितमित्यनेन संस्कृतभाषयैव व्यवहृतवानिति गम्यते ॥ ४।३।३०,३१ ॥
+
+अविस्तरं विस्तररहितम् । मध्यमे स्वरे, नोच्चैर्न च नीचैः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नूनमिति । बहुधा अनेकप्रकार व्याकरणमनेन श्रुतमधीतम् अत एव बहु अनेकविधं  
+व्याहरता कथयता ऽनेन किंचिन्न अपशब्दितम् अशुद्धं भाषितम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1541,6 +2540,14 @@ Continuing his praise, Rāma extols Hanūmān's composed countenance, his concis
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In all its length no rule he broke.
+
+In eye, on brow, in all his face 
+The keenest look no guile could trace.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1600,6 +2607,17 @@ sorts of worst reciters of Vedic hymns.
 
 “Neither on his face, nor in his eyes, nor on his forehead, nor in his brows, nor in any of his other limbs (_anyeṣv api ca sarveṣu_) is any fault (_doṣaḥ_) perceived anywhere.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इङ्गितेरप्यसौ विश्वासयोग्य इत्याह-न मुखे इति । दोषः संविदितः । व्यवहारकाले इति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । मुखादिषु अन्येषु पाण्यादिषु च दोषः मृषासंसर्गादिः न संविदितः  
+ज्ञातः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1609,6 +2627,12 @@ sorts of worst reciters of Vedic hymns.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No change of hue, no pose of limb 
+Gave sign that aught was false in him.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1673,6 +2697,42 @@ labiovelar, are the fourteen reciting mistakes.
 
 “Free from prolixity (_avistaram_), unambiguous (_asaṃdigdham_), unhesitating (_avilambitam_), and ungrating (_avyatham_), his speech—arising from the chest (_uraḥstham_) and issuing through the throat (_kaṇṭhagam_)—proceeds in a balanced pitch (_madhyamasvaram_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ वचनरचनासौष्ठवमाह-अविस्तरमिति । नातिविस्तारमित्यर्थः । असंदिग्धमसंदिग्धार्थमंसंदिग्धाक्षरं च । अविलम्बितम् । अनेनास्खलद्दीप्यम् । अव्यथं न विद्यते श्रोतृश्रुतेर्व्यथा यस्मात्तादृशम् । तेनाश्रुतिकटुवर्णमित्यर्थः । उरस्थं मध्यमारूपेण, कण्ठगं वैखरीरूपेण, कण्ठविवराच्छ्रोतुःश्रोत्रं गतम्, अतएव मध्यमस्वरं नात्युच्चैर्नातिनीचैः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एवमुच्चारणशक्तिरुक्ता । अथ वाक्यप्रयोगचातुरीं दर्शयति-अविस्तरमिति । अविस्तरं शब्दप्रपञ्चरहितम् । "प्रथने वावशब्दे" इति घञो निषेधात् "ऋदोरप्" इत्यप्प्रत्ययः । असन्दिग्धं पदवर्णसन्देहरहितम् । अविलम्बितं विलम्बितत्वे स्वाशक्तिः प्रकटिता स्यात् । अद्रुतं द्रुतोच्चारणे परप्रत्ययनं न स्यात् । उरःस्थं मन्द्रम् । कण्ठगं मध्यमम्, ताहशं वाक्यं मध्यमे स्वरे वर्तते । न मन्द्रं न मध्यमं न द्रुतं न विलम्बितं चेत्यर्थः । इदं चतुर्दश दोषाभावानामुपलक्षणम् । तथाह शिक्षाकारः- "शङ्कितं भीतमुद्घृष्टमव्यक्तं मनुनासिकम् । काकस्वरं शीर्षगतं तथा स्थानविवर्जितम् । विस्वरं विरसं चैव विश्लिष्टं विपमान्वितम् । व्याकुलं तालुभिन्नं च पाठदोषाश्चतुर्दश ॥ " इति । अन्यत्राप्युक्तम्- "उपांशु दृष्टं त्वरितं निरस्तं विलम्बितं गद्गदितं प्रगीतम् । निष्पीडितं ग्रस्तपदाक्षरं च वदेन्नदीनं नतु सानुनास्यम् ॥ " इति ।  
+कपिरिति । अयं हृष्टः सन् यथा यथार्थं कथयते । यथार्थकथने हृष्टत्वं हेतुः । सीतापरिमार्गणं करिष्यतीति यथार्थमेव । सोऽपि सुग्रीवः कृत्यवान् प्रातः जातः । तस्मात् कृत कृत्योसि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमुच्चारणशक्तिरुक्ता । अथ वाक्यप्रयोगचातुरीं दर्शयति अविस्तरमिति ।  
+अविस्तरं शब्दप्रपञ्चरहितम् । "प्रथने वावशब्दे" इति घञो निषेधात् "ऋ  
+दोरप्" इत्यप्प्रत्ययः । असन्दिग्धं पदवर्णसन्देहरहितम् । अविलम्बितं  
+विलम्बितत्वे स्वाशक्तिः प्रकटिता स्यात् । अद्रुतं द्रुतोञ्चारणे  
+परप्रत्यायनं न स्यात् । उरःस्थं मन्द्रम् । कण्ठगं मध्यमम्, तादृशं वाक्यं  
+मध्यमे स्वरे वर्तते न मन्द्रं न मध्यमं न द्रुतं न विलम्बितं चेत्यर्थः ।  
+इदं चतुर्दशदोषाभावानामुपलक्षणम् । तथाह शिक्षाकारः "शङ्कितं  
+भीतमुद्घुष्टमव्यक्तमनुनासिकम् । काकस्वरं शीर्षगतं तथा तथा  
+स्थानविवर्जितम् । विस्वरं विरसं चैव विश्लिष्टं विषमान्वितम् । व्याकुलं  
+तालुभिन्नं च पाठदोषाश्चतुर्दशा ॥ " इति। अन्यत्राप्युक्तम् "उपांशु दष्टं  
+त्वरितं विलम्बितं गद्गदितं प्रगीतम्। निष्पीडितं ग्रस्तपदाक्षरं च वदेन्न  
+दीनं न तु सानुनास्यम् ॥ " इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वाक्यरचनानैपुण्यमाह अविस्तरमिति । अविस्तरं विस्ताररहितम् असंदिग्धं  
+सन्देहरहितवर्णार्थविशिष्टम् अविलम्बितं संबन्धविघातकविलम्बोच्चारणरहितम्  
+अव्यथं श्रोतृ़णां व्यथानिवर्तकं वर्णतो ऽर्थतश्चातमधुरमित्यर्थः, उरस्थं  
+मध्यमारूपेण उरसि स्थितं कण्ठगं वैखरीत्वेन कण्ठान्निर्गतं मध्यमस्वरम्  
+अत्युच्चैरतिनीचैरुच्चारणरहितं वाक्यं वर्तते एतस्येति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1682,6 +2742,12 @@ labiovelar, are the fourteen reciting mistakes.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Concise, unfaltering, sweet and clear, 
+Without a word to pain the ear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1742,6 +2808,41 @@ confident, and rhythm included are the six best qualities of best reciters.
 
 “He articulates (_uccārayati_) auspicious speech that is endowed with grammatical purity and orderly sequence (_saṃskārakramasampannām_), wondrous, unhurried, and gladdening to the heart (_hṛdayaharṣiṇīm_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संस्कारक्रमसंपन्नां संस्काराणां क्रमे क्रमेण जनने संपन्नां समर्थाम् । ‘विशिष्टानुपूर्वीविशेषरूपेण पदादीनां ग्रहणाय क्रमवत्तत्तद्वर्णाकारसंस्कारानन्तःकरण उत्पाद्य तत्क्रमेण क्रमवद्वर्णाभासपदवाक्यज्ञानम् ऽ इति वाक्यप्रदीपादौ स्पष्टम् । तेन मध्यमवृत्त्योच्चारणं सूचितम् । तदाह-अद्भुतामविलम्बितामिति । अतएव हृदयहारिणीम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एवं पाठदोषा उक्ताः । अथ तद्गुणानाह-संस्कारेति । संस्कारो व्याकरणकृता शब्दशुद्धिः, व्यक्तपदत्वमिति यावत् । क्रमः वर्णानां क्रमिकता व्यक्ताक्षरत्व अविस्तरं विस्तररहितम् । मध्यमे स्वरे, नोच्चैर्नच नीचैः ।  
+संस्कारक्रमसम्पन्नां व्युत्पत्तिसामग्रीसम्पन्नामित्यर्थः । अद्रुतां द्रुतोच्चारपरहितामित्यर्थः ।  
+रामा०–अत्रेतिकरणं द्रष्टव्यम् । हे राघव! संप्राप्तोऽयं कपिर्मारुतात्मजो हृष्टः मद्वाक्य श्रवणात्सञ्जातहर्षः । सोऽपि सुग्रीवोऽपि कृत्यवानिति यथावत् कथयते अतः कृतकृत्योसीति योजना३२ ॥ हृष्टपदसूचितं विवृणोति–प्रसन्नेति । वक्ष्यते वक्ष्यति । अनृतं न वदेदित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं पाठदोषा उक्ताः । अथ तद्गुणानाह संस्कारेति । संस्कारो व्याकरणकृता  
+शब्दशुद्धिः व्यक्तपदत्वमिति यावत् । क्रमः वर्णानां क्रमिकता  
+व्यक्ताक्षरत्वमिति यावत् । कल्याणीम् इतरगुणवतीं हृदयहारिणीं मधुरां  
+वाणीम् उञ्चारयति उञ्चरति । तदिदमुक्तं शिक्षायाम् "माधुर्यमक्षरव्यक्तिः  
+पदच्छेदस्तथा ऽत्वरा । धैर्यं लयसमत्वं च षडेते पाठका गुणाः ॥ " इति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+संस्कारक्रमसम्पन्नां व्युत्पत्तिसामग्रीसम्पन्नामित्यर्थः । अद्रुतां द्रुतोच्चारणरहितामित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह संस्कारेति । संस्कारक्रमेण  
+शिक्षाव्याकरणादिजनितधारणाविशेषानुरोधेन संपन्नां संयुक्ताम् अत एव  
+अद्रुतां यथोक्तवर्णग्रहणध्वंसकातिशीघ्रोच्चारणरहिताम् अविलम्बितां  
+संबन्धविघातकविलम्बोच्चारणरहितां कल्याणीं कल्याणप्रदाम् अत एव  
+हृदयहर्षिणीं वाचमुच्चारयति हनुमानिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1751,6 +2852,24 @@ confident, and rhythm included are the six best qualities of best reciters.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From chest to throat, nor high nor low, 
+His accents came in measured flow.
+
+How well he spoke with perfect art 
+That wondrous speech that charmed the heart,
+
+With finest skill and order graced 
+In words that knew nor pause nor haste!
+
+That speech, with consonants that spring 
+From the three seats of uttering,
+
+Would charm the spirit of a foe 
+Whose sword is raised for mortal blow.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1801,6 +2920,48 @@ namely the training.
 
 “By this wondrous speech resting upon the three vocal registers of manifestation (_tristhānavyañjanasthayā_), whose heart would not be won over (_nārādhyate_)—even that of an enemy with upraised sword (_udyatāser arer api_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्रिस्थानव्यञ्जनस्थया त्रिषु स्थानेषूरःकण्ठशिरःसु यद्व्यञ्जनमभिव्यक्तिस्तया तिष्ठति श्रोतृग्राह्यस्वरूपं लभते तादृश्या । अनेन ‘नित्य एव स्फोटरूपः शब्दःऽ इति सूचितम् । नाराध्यते नानुकूल्यते ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भाषयैव व्यवहृतवान्नित्यवगम्यते ।  
+माधुर्य परकाष्ठामह-अनयेति । चित्रया आश्चर्यावहया । त्रिस्थानानि उरःकण्ठ शिरांसि । व्यज्यन्ते एषु वर्णा इति व्यञ्जनानि । त्रिस्थानरूपव्यञ्जनेषु तिष्ठतीति तथा । तथात्वं च न तदुत्पन्नत्वम् । शिरस्यत्वस्य निषिद्धत्वात् । शीर्षगतं तथेति ह्युदाहृतम् । किंतु उदात्तानुदात्तस्वरितवत्त्वम् । तथोक्तं शिक्षायाम्-‘‘अनुदात्तो हृदि ज्ञेयो मूर्द्धयुदात्त उदाहृतः । स्वरितः कण्ठमूलीयः पार्श्वस्थे प्रचयस्य तु ॥ ’’ इति । नाराध्यते न तोष्यते । कस्येत्यस्य विवरणम् उद्यतासे ररेरपीति । उद्यतासेः छेत्तुमुद्धतासेरित्यतिक्रूरतोक्तिः । अनेन हनुमदादिभिः रामादीनां संस्कृतभाषयैव व्यवहार इति गम्यते ।  
+रामा०–हनूमदुक्तवाक्यस्य याथार्थ्यं समर्थयते–प्रसन्नेति ।  
+हरिराजाय वानरराजाय ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+माधुर्यपराकाष्ठामाह अनयेति । चित्रया आश्चर्यावहया । त्रिस्थानानि  
+उरःकण्ठशिरांसि व्यज्यन्ते एषु वर्णा इति व्यञ्चनानि ।  
+त्रिस्थानरूपव्यञ्जनेषु तिष्ठतीति तथा । तथात्वं च न तदुत्पन्नत्वं  
+शिरस्यत्वस्य निषिद्धत्वात् । शीर्षगतं तथेति ह्युदाहृतम् । किन्तु  
+उदात्तानुदात्तस्वरितवत्त्वम् । तथोक्तं शिक्षायाम् "अनुदात्तो हृदि ज्ञेयो  
+मूर्ध्न्युदात्त उदाहृतः । स्वरितः कण्ठमूलीयः पार्श्वास्ये प्रचयस्य तु  
+॥ " इति। नाराध्यते न तोष्यते। कस्येत्यस्य विवरणम्
+
+उद्यतासेररेरपीति । उद्यतासेः छेत्तुमुद्धृतासेरित्यतिक्रूरतोक्तिः । अनेन  
+हनुमदादिभिः रामादीनां संस्कृतभाषयैव व्यवहार इति गम्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अनया चित्रया विस्मयोत्पादकया । त्रिस्थानव्यञ्जनस्थया त्रिस्थानेषु उरःकण्ठशिरस्सु व्यञ्जनस्थया व्यक्ततया स्थितयेत्यर्थः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां तृतीयः सर्गः ॥ ३ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अनयेति । त्रिस्थानव्यञ्जनस्थया त्रिषु स्थानेषु उरःकण्ठशिरस्सु  
+व्यञ्जनमभिव्यक्तिस्तेन तिष्ठति तया चित्रया अनया वाचा उद्यतासेः वधाय  
+उद्यतखड्गस्यापि कस्यारेः चित्तं नाराध्यते प्रसाद्यते प्रसाद्यत  
+एवेत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1810,6 +2971,15 @@ namely the training.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+How may a ruler's plan succeed 
+Who lacks such envoy good at need?
+
+How fail, if one whose mind is stored 
+With gifts so rare assist his lord?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1849,6 +3019,30 @@ his ways and means... [4-3-34]
 
 “How indeed, O sinless one (_anagha_), could the courses of affairs (_kāryāṇāṃ gatayaḥ_) succeed for a monarch who does not possess an envoy of such a kind (_evaṃvidho dūtaḥ_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कार्याणां गतयः परिपाकाः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एवं हनुमतो वाक्चातुरीमभिनन्द्य बुद्धिचातुरीमभिनन्दति-एवंविध इति । एवंविधः एवंस्प्रष्टा । अस्मत्प्रशंसाव्याजेन कुलगोत्रनामधेयराज्यत्यागकारणादीनां प्रष्टा । गतयः सिद्धयः ।  
+उक्तं विवृणोति–भिक्षिवति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं हनुमतो वाक्चातुरीमभिनन्द्य बुद्धिचातुरीमभिनन्दति एवंविध इति ।  
+एवंविधः एवंप्रष्टा अस्मत्प्रशंसाव्याजेन  
+कुलगोत्रनामधेयराज्यत्यागकारणादीनां प्रष्टा । गतयः सिद्धयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । यस्य पार्थिवस्य एवंविधः एतत्सदृशो दूतो न भवेत् तस्य कार्याणां  
+गतयः प्राप्तयः कथं सिध्यन्ति न सिध्यन्तीत्यर्थः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1866,6 +3060,12 @@ Instructed by Rāma, Lakṣmaṇa assures the learned Hanūmān that they too ar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+What plans can fail, with wisest speech 
+Of envoy's lips to further each?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1906,6 +3106,30 @@ be achieved impelled by such an envoy's words..." Rama thus said to Lakshmana. [
 
 “Surely for one whose accomplishers of affairs (_kāryasādhakāḥ_) are endowed with such multitudes of virtues (_evaṃguṇagaṇair yuktāḥ_), all his purposes succeed, impelled by the words of his envoy (_dūtavākyapracoditāḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दूतवाक्यप्रचोदितास्तद्वाक्यबोधिताः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उक्तमर्थमन्वयमुखेनापि दर्शयति-एवमिति । दूतवाक्यप्रचोदिताः । दूतवाक्यमूला एव सिद्धयन्ति, न प्रधानापेक्षा इति भावः ।  
+विपुलयशाः सर्वो देववरप्रसादेन विशालकीर्तिः । कपिप्रवीरः सुग्रीवमपि नियन्तुं समर्थः । अनेन भगवच्छाभ आचार्याधीन इत्युक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तमर्थमन्वयमुखेनापि दर्शयति एवमिति । दूतवाक्यप्रचोदिताः दूतवाक्यमूला  
+एव सिद्ध्यन्ति, न प्रधानापेक्षा इति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । यस्य राज्ञः कार्यसाधकाः दूताः एवंगुणगुणैर्युक्ता भवन्ति तस्य  
+सर्वे अर्थाः दूतवाक्यप्रचोदिताः सन्त एव सिध्यन्ति । एतेन नृपतिभिरेवंविधो  
+दूतो ऽवश्यं संपादनीय इति व्यञ्जितं तेन हनुमति रामस्य प्रीत्यतिशयः सूचितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1915,6 +3139,12 @@ be achieved impelled by such an envoy's words..." Rama thus said to Lakshmana. [
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus Ráma spoke: and Lakshman, taught 
+In all the art that utters thought,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1958,6 +3188,26 @@ Hanuma, the son of Air-god, who is equally a wise-worded one. [4-3-36]
 
 Thus addressed [by Rāma], the son of Sumitrā (_saumitriḥ_), a knower of speech (_vākyajñaḥ_), spoke unto that monkey, the son of the Wind-god, who was Sugrīva&#x27;s counselor and a knower of speech:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवमुक्तः । रामेणेति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वाक्यज्ञो वाक्यज्ञमित्युक्त्या यथारीत्या हनुमतोक्तं तथैव सौमित्रिणांपीत्युच्यते ।  
+इतीति । बभाषे, पुनरपीति शेषः ।  
+इति श्रीगोविन्द० श्रीरामा० मुक्ता हारारव्याने किष्किन्धाकाण्डव्याख्याने चतुर्थः सर्गः ।  
+इति श्रीमहेश्वरतीर्थविर० श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां चतुर्थः सर्गः ।
+
+मिति यावत् । कल्याणीम् इतरगुणवतीम् । हृदयहारिणीं मधुराम् । वाणीम् उच्चारयति उच्चरति । तदिदमुक्तं शिक्षायाम्-‘‘माधुर्यमक्षरव्यक्तिः पदच्छेदस्तथा ऽत्वरा । धैर्यं लयसमत्वं च षडेते पाठका गुणाः ॥ ’’ इति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमुक्तः रामेणेति शेषः, सौमित्रिः वाक्यज्ञं सुग्रीवसचिवमभ्यभाषत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1967,6 +3217,18 @@ Thus addressed [by Rāma], the son of Sumitrā (_saumitriḥ_), a knower of spee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To King Súgríva's learned spy 
+Thus made his eloquent reply:
+
+'Full well we know the gifts that grace 
+Sugríva, lord of Vánar race,
+
+And hither turn our wandering feet 
+That we that high-souled king may meet
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2010,6 +3272,17 @@ in search of that lord of fly-jumpers Sugreeva alone... [4-3-37]
 
 “The virtues (_guṇāḥ_) of high-souled Sugrīva are known to us both (_viditā nau_), O learned one (_vidvan_); and we two are searching (_mārgāvaḥ_) for that very Sugrīva, lord of leapers.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विदिता इति । विद्वन्निति हनुमत्सम्बोधनम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्भाषणाकारमाह विदिता इति । हे विद्वन् नौ आवयोः सुग्रीवगुणा विदिताः  
+ज्ञाताः अत एव आवां तं सुग्रीवमेव मार्गावः अन्वेषयावः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2019,6 +3292,12 @@ in search of that lord of fly-jumpers Sugreeva alone... [4-3-37]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+So now our pleasant task shall be 
+To do the words he speaks by thee.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2062,6 +3341,19 @@ to do accordingly... [4-3-38]
 
 “Just as you speak here, O Hanūmān, at Sugrīva&#x27;s word (_sugrīvavacanāt_), even so shall we two act (_kariṣyāvaḥ_) in accordance with your word, O best of the virtuous (_sattama_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नावावयोः । तमेव सुग्रीवमेव । मार्गावो मार्गयावः ।
+
+यथा ब्रवीषि सख्यमिच्छतीति यद्वादीः । तत्तथैव करिष्याव इत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यथेति । हे हनुमन् सुग्रीववचनात् यथा यत् त्वमिह ब्रवीषि तत् तव वचनात्  
+त्वदुक्तेः करिष्यावः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2073,6 +3365,19 @@ to do accordingly... [4-3-38]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His prudent speech the Vánar heard, 
+And all his heart with joy was stirred.
+
+And hope that league with them would bring 
+Redress and triumph to his king. [^gr4_4_2_p4_n1] [^gr4_4_2_p4_n2]
+
+[^gr4_4_2_p4_n1]: The Vedas are four in number, the Rich or Rig-veda, the Yajush or Yajur-veda; the Sáman or Sáma-veda*, and the Atharvan or Atharva-veda. See p. 3. Note.
+
+[^gr4_4_2_p4_n2]: The chest, the throat, and the head.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2132,6 +3437,21 @@ friendship between Rama ad Sugreeva, at the earliest. [4-3-39]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing that skillful speech (_vākyaṃ nipuṇam_) of his, the monkey who was the son of the Wind-god wore a joyful aspect (_prahṛṣṭarūpaḥ_); fixing his mind upon the attainment of victory (_jayopapattau_), he then desired to forge friendship (_sakhyam_) between those two.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जयोपपत्तौ । सुग्रीवस्येति शेषः । ताभ्यां रामसुग्रीवाभ्याम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । तत् स्वप्रार्थिताङ्गीकारबोधकं तस्य लक्ष्मणवाक्यं निशम्य श्रुत्वा  
+प्रहृष्टरूपः पवनात्मजः जयोपपतौ सुग्रीवविजयसिद्धौ मनः समाधाय ताभ्यां  
+रामलक्ष्मणाभ्यां सख्यं कर्तुमियेष
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ किष्किन्धाकाण्डे  
+तृतीयः सर्गः
 </details>
 </details>
 

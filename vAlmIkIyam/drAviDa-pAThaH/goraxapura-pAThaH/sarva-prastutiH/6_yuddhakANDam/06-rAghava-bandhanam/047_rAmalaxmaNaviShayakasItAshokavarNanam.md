@@ -42,6 +42,12 @@ While Hanumān and the Vānara chiefs form a vigilant ring around Rāma—suspec
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Still on the ground where Ráma slept 
+Their faithful watch the Vánars kept.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्मिन् प्रविष्टे लङ्कायां कृतार्थे रावणात्मजे ।  
@@ -80,6 +86,11 @@ leading monkeys surrounded Rama in order to watch over him.
 
 When Rāvaṇa&#x27;s son, having accomplished his purpose (_kṛtārthe rāvaṇātmaje_), had entered Laṅkā (_tasmin praviṣṭe laṅkāyām_), the foremost of the Vānaras surrounded Rāghava and stood guard over him (_rāghavaṃ parivāryātha rarakṣur vānararṣabhāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ सीतायै वीरशयनस्थरामलक्ष्मणप्रदर्शनं सप्तचत्वारिंशे – प्रतिप्रविष्ट इत्यादि ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -112,6 +123,18 @@ When Rāvaṇa&#x27;s son, having accomplished his purpose (_kṛtārthe rāva�
 
 **3:** Along with Jāmbavān, Ṛṣabha, Skandha, Rambha, Śatabali, and Pṛthu—having arrayed their troops in battle formation (_vyūḍhānīkāś ca_), vigilant (_yattāś ca_), and grasping trees on every side (_drumān ādāya sarvataḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्यूढानि गरुडाद्याकारव्यूहवन्त्यनीकानि येषां ते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ये ररक्षुस्तानाह – हनुमानित्यादिना ॥ २ ॥
+
+अन्यान्वानरानाहव्यूढानीकाश्चेति ॥ व्यूढानीकाः कृतव्यूहसेनावन्तः। चेष्टत्सु चेष्टमानेषु ॥ ३ –५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -121,6 +144,21 @@ When Rāvaṇa&#x27;s son, having accomplished his purpose (_kṛtārthe rāva�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There Angad stood o'erwhelmed with grief 
+And many a lord and warrior chief;
+
+And, ranged in densest mass around, 
+Their tree-armed legions held the ground.
+
+Far ranged each Vánar's eager eye, 
+Now swept the land, now sought the sky,
+
+All fearing, if a leaf was stirred, 
+A Rákshas in the sound they heard.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -162,6 +200,11 @@ every side and, even if a grass stirred, they exclaimed, "It is a demon!"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Scanned all the directions, horizontally and upward (_vīkṣamāṇā diśaḥ sarvās tiryag ūrdhvaṃ ca_); even when blades of grass stirred (_tṛṇeṣv api ca ceṣṭatsu_), the Vānaras imagined, “They are Rākṣasas!” (_rākṣasā iti menire_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राक्षसा इत्यस्यागता इति शेषः ।
 </details>
 </details>
 
@@ -210,6 +253,11 @@ the female demons who guarded Seetha.
 
 Meanwhile Rāvaṇa, filled with joy, dismissed his son Indrajit (_visṛjyendrajitaṃ sutam_) and summoned the Rākṣasa women who guarded Sītā (_ājuhāva tataḥ sītārakṣaṇī rākṣasīs tadā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सीतारक्षणीः सीतारक्षिका राक्षसीराजुहाव । ता राक्षस्यस्त्रिजटा च तमुपस्थिताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -219,6 +267,12 @@ Meanwhile Rāvaṇa, filled with joy, dismissed his son Indrajit (_visṛjyendra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The lord of Lanká in his hall, 
+Rejoicing at his foeman's fall,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -277,6 +331,12 @@ Rāvaṇa orders the Rākṣasīs to carry Sītā aboard the Puṣpaka aerial ch
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Commanded and the warders came 
+Who ever watched the Maithil dame.
+</details>
+
 <details><summary>मूलम्</summary>
 
 हताविन्द्रजिताख्यात वैदेह्या रामलक्ष्मणौ ।  
@@ -315,6 +375,16 @@ Pushpaka the aeroplane and show her Rama and Lakshman who were killed in battle.
 
 “Announce to Vaidehī (_ākhyāta vaidehyāḥ_) that Rāma and Lakṣmaṇa have been slain by Indrajit (_hatāv indrajitā_); placing her aboard the Puṣpaka aerial chariot (_puṣpakaṃ tat samāropya_), show her the two slain in battle (_darśayadhvaṃ raṇe hatau_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आख्यात कथयत । रणे हतौ राघवौ तस्यै तद्दर्शयध्वम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आख्यात कथयत ॥ ६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -324,6 +394,27 @@ Pushpaka the aeroplane and show her Rama and Lakshman who were killed in battle.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Go,' cried the Rákshas king, 'relate 
+To Janak's child her husband's fate.
+
+Low on the earth her Ráma lies, 
+And dark in death are Lakshman's eyes.
+
+Bring forth my car and let her ride 
+To view the chieftains side by side.
+
+The lord to whom her fancy turned 
+For whose dear sake my love she spurned,
+
+Lies smitten, as he fiercely led 
+The battle, with his brother dead.
+
+Lead forth the royal lady: go 
+Her husband's lifeless body show.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -362,6 +453,11 @@ united with me, lies there killed with his brother in the battle-front."
 
 “That husband of hers, relying upon whom in her pride (_yadāśrayād avaṣṭabdhā_) she does not submit to me (_neyaṃ mām upatiṣṭhate_), has been slain along with his brother at the forefront of the battle (_nihato raṇamūrdhani_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदाश्रयादवष्टब्धा गर्विता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -371,6 +467,12 @@ united with me, lies there killed with his brother in the battle-front."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then from all doubt and terror free 
+Her softening heart will turn to me.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -409,6 +511,16 @@ princess of Mithila kingdom, adorned in all her jewels, will submit herself to m
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Free from apprehension, free from anxiety, and devoid of further expectation (_nirviśaṅkā nirudvignā nirapekṣā ca_), Sītā, the princess of Mithilā, adorned with every ornament (_sarvābharaṇabhūṣitā_), will now wait upon me (_mām upasthāsyate_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निर्विशङ्का रामशङ्कारहिता, निरुद्विग्ना निःशोका, निरपेक्षा रामो मिलिष्यतीत्याशारहिता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अवष्टब्धा गर्विता । निर्विशङ्का निर्विचारा । निरुद्विग्ना निःशोका । भावे निष्ठा । निरपेक्षा रामः समेष्यतीत्याशारहिता ॥ ७-८ ॥
 </details>
 </details>
 
@@ -462,6 +574,16 @@ seek refuge with me!"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Today, beholding Rāma along with Lakṣmaṇa fallen under the sway of Time in battle (_kālavaśaṃ prāptaṃ raṇe_), her hopes turned back (_vinivṛttā sā_) and seeing no other refuge (_anyāṃ gatim apaśyatī_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अवेक्ष्य विनिवृत्ता प्रत्यागता सा च सा त्वन्यां मत्तोऽन्यां रामरूपां गतिं प्राप्यं वस्त्वपश्यन्ती । अनपेक्षा रामापेक्षारहिता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अद्येत्यादिसार्धश्लोक एकान्वयः ॥ अन्यां गतिं चापश्यती । आगमशासनस्यानित्यत्वान्नुमभावः । अन्यां मत्तोन्यां । गम्यत इति गतिः प्राप्यं । विनिवृत्ताशा रामाद्विनिवृत्तभावा ॥ ९-१२ ॥
 </details>
 </details>
 
@@ -520,6 +642,16 @@ where the Pushpaka chariot was.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They heard his speech: the car was brought;
+
+That shady grove the warders sought 
+Where, mourning Ráma night and day,
+
+The melancholy lady lay. They placed her in the car and through
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -625,6 +757,11 @@ Brought that princess of Mithilā, who was dwelling in the Aśoka grove (_aśoka
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The yielding air they swiftly flew.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः पुष्पकमारोप्य सीतां त्रिजटया सह ॥ १४ ॥  
@@ -659,6 +796,16 @@ proceeded to show her Rama and Lakshmana.
 
 **15:** The Rākṣasa women set out to show her Rāma and Lakṣmaṇa (_jagmur darśayituṃ tasyai rāmalakṣmaṇau_). And Rāvaṇa caused [the city of Laṅkā] to be festooned with garlands of pennants and banners (_patākādhvajamālinīm_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पताकाध्वजमालिनीं लङ्कां चारयामास । रणस्थौ तौ द्रष्टुमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्रिजटया सह सीतामारोप्य । उभयोरेव विमानारोहणमनुज्ञायेत्यर्थः । पुत्रीत्वान्निपुणतया च त्रिजटाया विमानारोहणानुज्ञा ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -668,6 +815,11 @@ proceeded to show her Rama and Lakshmana.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The lady looked upon the plain,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -703,6 +855,16 @@ Lakshmana had been slain by Indrajit in battle.
 
 And the delighted lord of the Rākṣasas had it proclaimed throughout Laṅkā (_prāghoṣayata hṛṣṭaś ca laṅkāyām_): “Rāghava and Lakṣmaṇa have been slain in battle by Indrajit (_hatāv indrajitā raṇe_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+घोषणप्रकारः—राघवौ लक्ष्मणश्चेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इन्द्रजिता रण इत्यनन्तरमितिकरणं बोध्यम् ॥ १४–१६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -712,6 +874,12 @@ And the delighted lord of the Rākṣasas had it proclaimed throughout Laṅkā 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Looked on the heaps of Vánar slain, 
+Saw where, triumphant in the fight,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -750,6 +918,11 @@ had been slain.
 
 Journeying by the aerial chariot together with Trijaṭā (_vimānenāpi gatvā tu sītā trijaṭayā saha_), Sītā beheld the entire army of the Vānaras struck down (_dadarśa vānarāṇāṃ tu sarvaṃ sainyaṃ nipātitam_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वम् । बह्वित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -759,6 +932,14 @@ Journeying by the aerial chariot together with Trijaṭā (_vimānenāpi gatvā 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thronged the fierce rovers of the night, 
+And Vánar chieftains, mournful-eyed,
+
+Watched by the fallen brothers' side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -815,6 +996,11 @@ Beholding Rāma and Lakṣmaṇa lying unconscious in the dust with their armor 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+There stretched upon his gory bed
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः सीता ददर्शोभौ शयानौ शरतल्पगौ ।  
@@ -840,6 +1026,14 @@ Then Sītā beheld both Lakṣmaṇa and Rāma lying stretched upon a couch of a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each brother lay as lie the dead, 
+With shattered mail and splintered bow
+
+Pierced by the arrows of the foe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -877,6 +1071,16 @@ shattered, their bows cast aside at a distance and their entire body transfixed 
 
 Two heroes with their armor shattered (_vidhvastakavacau vīrau_), their bows cast far aside (_vipraviddhaśarāsanau_), every limb gashed by arrows (_sāyakaiś chinnasarvāṅgau_), lying upon the earth bristling like clumps of reeds with shafts (_śarastambamayau kṣitau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विप्रविद्धशरासनौ भ्रष्टधनुष्कौ । शरस्तम्बः शरसमूहस्तन्मयौ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततः सीतेत्यादिश्लोकद्वयम् ॥ विप्रविद्धशरासनौ भ्रष्टचापौ । सायकैश्छिन्नसर्वाङ्गौ अतएव शरस्तम्बमयौ शरगुल्ममयौ । स्तम्बः समूह इत्येके । क्षितौ शरतल्पयोः शयानाविति संबन्धः ॥ १७-१८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -888,6 +1092,11 @@ Two heroes with their armor shattered (_vidhvastakavacau vīrau_), their bows ca
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When on the pair her eyes she bent,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -938,6 +1147,13 @@ stricken as she was with a great agony.
 
 **22:** Those two heroic bulls among men reduced to such a plight upon their bed of arrows (_śaratalpagatau vīrau tathābhūtau nararṣabhau_)—Sītā, stricken with grief, lamented most piteously and bitterly (_duḥkhārtā karuṇaṃ sītā subhṛśaṃ vilalāpa ha_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तावित्यादिश्लोकद्वयम् ॥ पावकी पावकपुत्रौ स्कन्दविशाखौ । अत्रोत्तरो वीरशब्दः कुमारावित्यस्य विशेषणम् ॥ १९-२१ ॥
+
+सेति अत्र वीक्षणगदरूपक्रियाभेदात्तच्छब्दद्वयम् ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -947,6 +1163,12 @@ stricken as she was with a great agony.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Burst from her lips a wild lament 
+Her eyes o'erflowed, she groaned and sighed
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -990,6 +1212,11 @@ Seeing her husband and Lakṣmaṇa writhing in the dust (_prekṣya pāṃsuṣ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And thus in trembling accents cried:
+</details>
 
 <details><summary>मूलम्</summary>
 

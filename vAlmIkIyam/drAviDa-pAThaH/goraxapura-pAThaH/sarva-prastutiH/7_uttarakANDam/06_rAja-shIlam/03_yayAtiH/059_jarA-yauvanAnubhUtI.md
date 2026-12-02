@@ -50,6 +50,21 @@ Stricken by Uśanas’s curse of premature old age, King Yayāti pleads with his
 
 Hearing the enraged Uśanas (_śrutvā tūśanasaṃ kruddham_), the distressed son of Nahuṣa (_ārto nahuṣātmajaḥ_), upon being overtaken by extreme old age (_jarāṃ paramikāṃ prāpya_), spoke these words to Yadu (_yaduṃ vacanam abravīt_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पौत्री ।  
+८ ॥ अन्या तूशनसः सुता ययातेः पत्नी देवयानी, सा तु न दयिता नेष्टा ।  
+१० ॥ मातृकृतेन । राजप्रियमातृत्वेनेति शेषः ।  
+१३ ॥ मामनुज्ञातुमर्हसि । अग्निप्रवेशार्थमिति शेषः ।  
+१५ ॥ ऽइङ्गितम्ऽ इति पाठे सखेदरोषभावमित्यर्थः । ऽईप्सितम्ऽ इति पाठान्तरम् ।  
+१६ ॥ अप्रकृतिस्थामस्वस्थाम् । अप्रहृष्टां हर्षहीनाम् । अचेतनां क्षुभितचित्ताम् ।  
+१९ ॥ दुःखितामपमानितां मां त्वं न जानीषे न जानासि । अवप्रयोगो धात्वर्थमात्रे आर्षः । इदं च मदवमाननं राज्ञस्त्वदवगणनमूलमेवेत्यन्यापदेशेनाह-वृक्षस्येति । वृक्षस्यावज्ञया त्रोटनादिलक्षणया वृक्षजीविनो वृक्षाश्रितपुष्पपत्रादयश्छिद्यन्ते नाश्यन्ते ।  
+२० ॥ प्रकृते किं तत्राह-हे भार्गव, राजर्षिस्त्वय्यवज्ञया हेतुभूतया मां परिभूय मय्यवज्ञां प्रयुङ्क्ते ।  
+२५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डेऽष्टपञ्चाशः सर्गः ।  
+५८ ॥ अथ शापसहनमाह-श्रुत्वेति । जरां पलिततामुशनःप्रसादादन्यत्र संक्रमयोग्यां प्राप्य । यदुं देवयानी-  
+संनिकर्षाच्च समीपावस्थानाएपलालनादिकृत्याच्च बहिष्कृतः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -174,6 +189,11 @@ Hearing those words of his, Yadu replied to that bull among men (_pratyuvāca na
 
 “I have been shut out from your riches (_bahiṣkṛto ’ham artheṣu_) and from your nearness as well (_sannikarṣāc ca_), O king (_pārthiva_); O ruler, let him accept it who shares your meals (_pratigṛhṇātu vai rājan kaḥ sahāśnāti bhojanam_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बहिष्कृत इति ॥ सन्निकर्षात् समीपावस्थापनादिकृत्याच्च बहिष्कृतः ॥ ५-७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -278,6 +298,11 @@ _________________
 
 Knowing Pūru’s words (_pūror vacanam ājñāya_), the son of Nahuṣa with supreme gladness (_parayā mudā_) attained matchless joy (_praharṣam atulaṃ lebhe_) and transferred that old age to him (_jarāṃ saṅkrāmayac ca tām_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूरोरिति ॥ जरां संक्रामयदिति । योगबलादिति शेषः ॥ ८-१० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -373,6 +398,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “As a held deposit, O son (_nyāsa-bhūtā ... putra_), this old age was transferred by me into you (_tvayi saṅkrāmitā jarā_); therefore I shall take back that old age (_tasmāt pratigrahīṣyāmi tāṃ jarām_)—feel no distress (_mā vyathāṃ kṛthāḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+‘तस्मात्पूरो मया जातः प्रतिदेहि जरां मम’ इति पाठे यस्मान्मया न्यासभूता जरा त्वयि संक्रामिता तस्मान्मया जातः । मत्तो जात इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न्यासभूतेति ॥ हे पुत्र । त्वयि मया संक्रामिता जरा तस्मान्मया जातः ॥ ११-१३ ॥
 </details>
 </details>
 
@@ -478,6 +513,16 @@ _________________
 
 “You were born of me as a rākṣasa in the guise of a son (_rākṣasas tvaṃ mayā jātaḥ putra-rūpaḥ_), hard to approach (_durāsadaḥ_); since you spurn my command (_pratihaṃsi mamājñāṃ yat_), become fruitless in the aim of progeny (_prajārthe viphalo bhava_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रजार्थे प्रजानामाधिपत्यलक्षणे प्रयोजने विफलो भव । राज्याधिपत्यरहितो भवेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राक्षस इति ॥ प्रजार्थे विफलो भवेति । प्रजया पुत्रेण पितुः सकाशात्प्राप्यार्थः राज्यादिलक्षणरूपः तस्मिन्विफल उक्तप्रयोजनरहित इत्यर्थः ॥ १४-१५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -546,6 +591,11 @@ _________________
 
 “Never shall the lineage of you, fool, stand in the royal line born of the Lunar race (_na tu soma-kulotpanne vaṃśe sthāsyati durmateḥ_); even your progeny shall become undisciplined like yourself (_vaṃśo ’pi bhavatas tulyo durvinīto bhaviṣyati_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दुर्मेतेस्तव । संतान इति शेषः । योऽप्यराक्षसस्तव संतानः सोऽपि क्षत्रियमात्रमेव, न तु सोमवंशराजपदामिषिक्तः । भवतुल्यदुर्विनीतत्वादिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -576,6 +626,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having spoken thus to him (_tam evam uktvā_), the royal sage honored Pūru, the enhancer of the kingdom (_pūruṃ rājya-vivardhanam_), with royal consecration (_abhiṣekeṇa sampūjya_), and entered a hermitage (_āśramaṃ praviveśa ha_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आश्रमं वानप्रस्थाश्रमम् ।
 </details>
 </details>
 
@@ -709,6 +764,16 @@ Yadu, however, excluded from the royal dynasty (_rāja-vaṃśa-bahiṣkṛtaḥ
 
 Thus was this mighty curse released by Uśanas (_eṣa tūśanasā muktaḥ śāpotsargaḥ_) borne by Yayāti in accordance with kṣatriya dharma (_dhāritaḥ kṣatra-dharmeṇa_)—a sage’s curse such as Nimi did not endure (_yan nimiś ca na cakṣame_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यमृषिआशापं निमिर्न चक्षमे न क्षान्तवान् । तादृश उशनसा मुक्तः शापोत्सर्गो महाशापो ययातिना धारितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ययातिवृत्तान्तप्रतिपादनस्य प्रकृतोपयोगमाह-एष तूशनसेति ॥ यमृषिशापं निमिर्न चक्षमे तादृशः शापो ययातिना धारित इत्यर्थः ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -739,6 +804,16 @@ Thus was this mighty curse released by Uśanas (_eṣa tūśanasā muktaḥ śā
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “All this has been related to you (_etat te sarvam ākhyātam_); therefore, O gentle one (_saumya_), we shall constantly attend to the audience of all petitioners (_darśanaṃ sarva-kāriṇām anuvartāmahe_), so that no fault may befall us as it did Nṛga (_doṣo na syād yathā nṛge_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतत्त्वे सर्वं प्रजाकार्यानवलोकने शापः केषांचित्तदक्षमा केषांचित्क्षमेत्यादिकं सर्वमाख्यातम् । अतः कारः कृत्यं तद्येषामस्ति ते कारिणस्तेषां कार्यापेक्षिणां सर्वेषां दर्शनमनुवर्तामहेऽङ्गीकुर्मः । यथा नृगे दोषो जातस्तथा दोषो मम न स्यान्न भवेदित्येतदर्थमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एतदिति ॥ कारः कृत्यमेषामस्तीति कारिणः । कार्यापेक्षिण इत्यर्थः ॥ २२-२३ ॥
 </details>
 </details>
 
@@ -785,6 +860,15 @@ Thus was this mighty curse released by Uśanas (_eṣa tūśanasā muktaḥ śā
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Even as Rāma of moon-like countenance was speaking thus (_iti kathayati rāme candra-tulyānane ca_), the sky just then grew sparse with fading stars (_praviralatara-tāraṃ vyoma jajñe tadānīm_); and the eastern quarter shone crimson with the rays of dawn (_aruṇa-kiraṇa-raktā dig babhau caiva pūrvā_), like a maiden draped in a garment steeped in flower-dye (_kusuma-rasa-vimuktaṃ vastram ākuṇṭhiteva_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विमुक्तं युक्तम् ।
+
+पुत्रम् ।  
+७ ॥ जरां संक्रामयदसंक्रामयत् । योगबलादिति शेषः ।  
+इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्ड एकोनषष्टितमः सर्गः ।
 </details>
 </details>
 

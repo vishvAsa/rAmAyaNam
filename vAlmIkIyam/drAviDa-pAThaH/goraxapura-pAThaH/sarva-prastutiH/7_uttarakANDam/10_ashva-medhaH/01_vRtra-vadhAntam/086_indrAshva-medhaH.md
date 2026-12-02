@@ -50,6 +50,11 @@ Resuming the sequel of Vṛtra’s slaying, Lakṣmaṇa describes Indra writhin
 
 Having thus narrated in its entirety the slaying of Vṛtra (_vṛtra-vadhaṃ sarvam akhilena ... kathayitvā_), that foremost of men, Lakṣmaṇa, then began the remainder of the tale (_kathā-śeṣaṃ pracakrame_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कथाशेषं वक्तुमिति शेषः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -81,6 +86,16 @@ Having thus narrated in its entirety the slaying of Vṛtra (_vṛtra-vadhaṃ s
 
 “Then, when the mighty Vṛtra, terror of the gods, had been slain (_hate mahāvīrye vṛtre deva-bhayaṅkare_), Śakra, the slayer of Vṛtra, beset by brahmin-slaughter, could not regain his consciousness (_brahmahatyāvṛtaḥ śakraḥ sañjñāṃ lebhe na vṛtrahā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न संज्ञां लेभे । ग्रहग्रस्तवत्परवशोऽभूदित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न संज्ञां लेभ इति । ग्रहग्रस्तवदप्रकाशोभूदित्यर्थः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -111,6 +126,16 @@ Having thus narrated in its entirety the slaying of Vṛtra (_vṛtra-vadhaṃ s
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Taking refuge at the very end of the worlds, bereft of sense and awareness (_antam āśritya lokānāṃ naṣṭa-sañjño vicetanaḥ_), he dwelt there for some time, writhing like a serpent (_kālaṃ tatrāvasat kañcid veṣṭamāna ivoragaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कंचित्कालमवसदित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कंचित्कालमित्यन्वयः ॥ ३ ॥
 </details>
 </details>
 
@@ -149,6 +174,20 @@ Having thus narrated in its entirety the slaying of Vṛtra (_vṛtra-vadhaṃ s
 
 **5:** “All those lakes and rivers alike lost their currents (_niḥsrotasaś ca te sarve hradāś ca saritas tathā_), and there arose great distress among all living creatures on account of the drought (_saṅkṣobhaś caiva sattvānām anāvṛṣṭi-kṛto ’bhavat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नष्टेऽदर्शनं प्राप्ते । उद्विग्नम् । अराजकत्वात् । निःस्नेहा इन्द्राभावमूलावृष्ट्यानादीं ।
+
+तदेवाह—निःस्रोतस इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नष्टे अदृष्टे । उद्विग्नमिति अराजकत्वादिति शेषः । निस्नेहा अनार्द्रा ॥ ४ ॥
+
+अनावृष्टिकृत इति । इन्द्राभावमूलानावृष्टिकृत इत्यर्थः ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -179,6 +218,18 @@ Having thus narrated in its entirety the slaying of Vṛtra (_vṛtra-vadhaṃ s
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Seeing this world wasting away, the gods, distressed in mind (_kṣīyamāṇe tu loke ’smin sambhrānta-manasaḥ surāḥ_), brought together the sacrifice that Viṣṇu had ordained of old (_yad uktaṃ viṣṇunā pūrvaṃ taṃ yajñaṃ samupānayan_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समुपानयन्नावेदयन् । स्मृतवन्त इति यावत् ।
+
+तं देवेशं विष्णुमिन्द्रं वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समुपानयन् संपादयन्ति स्म ॥ ६-७ ॥
 </details>
 </details>
 
@@ -249,6 +300,11 @@ Accompanied by sages and preceptors, the gods seek out the fear-bewildered Indra
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Beholding the thousand-eyed one enveloped by brahmin-slaughter (_dṛṣṭvā sahasrākṣam āvṛtaṃ brahmahatyayā_), they placed that Lord of the gods in the forefront and commenced the horse sacrifice (_taṃ puraskṛtya deveśam aśvamedham upākraman_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तं देवेशमिति । विष्णुमित्यर्थः ॥ ८-१० ॥
 </details>
 </details>
 
@@ -346,6 +402,18 @@ _________________
 
 “Pleased and filled with delight, those gods then answered her (_te tām ūcus tadā devās tuṣṭāḥ prīti-samanvitāḥ_): ‘O formidable one, divide yourself into four parts by your own will (_caturdhā vibhajātmānam ātmanaiva durāsade_)!’”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हे दुरासदे ब्रह्महत्ये, आत्मानं चतुर्धा विभजेति तामूचुरित्यन्वयः ।
+
+संदधौ चतुर्धा विभागं संपादितवती । तथा कृत्वा देवेन्द्रादन्यत्र स्थानं वरयामास । दुर्वसा दुःखजनकवासवती ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हे दुरासदे ब्रह्महत्ये इति शेषः ॥ ११ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -385,6 +453,11 @@ Accepting the gods’ command, Brahmahatyā chooses her four abodes: rain-swolle
 
 “Hearing the speech of those great-souled gods (_devānāṃ bhāṣitaṃ śrutvā ... mahātmanām_), Brahmahatyā, grievous to dwell with, chose abodes elsewhere in their presence (_sannidhau sthānam anyatra varayām āsa durvasā_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सन्निधौ देवानां सन्निधौ । संदधाविति पाठे चतुर्धा विभागं संपादितवतीत्यर्थः । अन्यत्र महेन्द्रादन्यत्र । दुर्वसा महेन्द्रे दुर्वसा ॥ १२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -415,6 +488,16 @@ Accepting the gods’ command, Brahmahatyā chooses her four abodes: rain-swolle
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘With one portion I shall dwell in rivers swollen with waters (_ekenāṃśena vatsyāmi pūrṇodāsu nadīṣu vai_) throughout the four months of the rainy season, destroying arrogance and obstructing desires (_caturo vārṣikān māsān darpaghnī kāmavāriṇī_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तानि स्थानान्याह—एकेनेति । चतुरो वार्षिकान्मासान्पूर्णोदासु पूर्णोदकासु । तेनान्यदाल्पोदकासु न क्षुद्रनदीषु वासः । सोऽपि प्रत्यासत्त्या पूर्णोदकत्वकाले एव । स च कालः ऽसिंहकर्कटयोर्मध्ये सर्वा नद्यो रजस्वलाःऽ इत्युक्तः । दर्पघ्नी । पापिनामिति शेषः । तत्रैव वासे हेतुः—कामचारिणीति । तेन गङ्गादिषु न वास इत्युक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चतुर इति । सिंहकर्कटयोर्मध्ये सर्वा नद्यो रजस्वलाः इति स्मरणात् । पक्षा वै मासाः इति पक्षानुसारेण चतुष्ट्वात् । दर्पघ्नी । अपुण्यकृतामिति शेषः । कामवारिणी । स्नातुमिच्छतामिति शेषः । कामचारिणीति च पाठः ॥ १३-१४ ॥
 </details>
 </details>
 
@@ -447,6 +530,11 @@ Accepting the gods’ command, Brahmahatyā chooses her four abodes: rain-swolle
 
 “‘Upon the earth I shall dwell with one portion at all times and forever (_bhūmyām ahaṃ sarva-kālam ekenāṃśena sarvadā | vasiṣyāmi na sandehaḥ_); truthfully do I declare this to you (_satyenaitad bravīmi vaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भूम्यामूषररूपेण वासः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -478,6 +566,16 @@ Accepting the gods’ command, Brahmahatyā chooses her four abodes: rain-swolle
 
 “‘As for this third portion of mine, I shall dwell for three nights in women blooming with youth (_strīṣu yauvana-śāliṣu | trirātraṃ_), proud in their prime, curbing their pride (_darpa-pūrṇāsu vaśiṣye darpa-ghātinī_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दर्पघातिनी पुरुषसंभोगकरणसुखविघातिनी ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दर्पघातिनी । पुरुषसंभोगसुखहारिणीति भावः ॥ १५-२१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -508,6 +606,11 @@ Accepting the gods’ command, Brahmahatyā chooses her four abodes: rain-swolle
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘And as for those who, upon false pretext, slay blameless brahmins (_hantāro brāhmaṇān ye tu mṛṣāpūrvam adūṣakān_), with my fourth share I shall take up my abode in them, O bulls among gods (_tāṃś caturthena bhāgena saṃśrayiṣye surarṣabhāḥ_).’”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अदृषकान्ब्रह्मब्रह्मविद्याब्राह्मणब्रह्मलोकानां मार्गान्तरावलम्बेन दूषणकरणरहितान् । उक्तपदार्थेषु दृढविश्वासान् । मृषापूर्वे मृषावादपूर्वं ये राजस्थानादौ घातं कुर्वन्ति,
 </details>
 </details>
 
@@ -578,6 +681,13 @@ Ratifying Brahmahatyā’s fourfold distribution, the gods hail a newly purified
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Thereupon, filled with joy, the gods paid homage to the thousand-eyed one (_prītyānvitā devāḥ sahasrākṣaṃ vavandire_), and Vāsava became free from anguish and purified of soul (_vijvaraḥ sa ca pūtātmā vāsavaḥ samapadyata_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यादिमन्त्रैश्च तत्तद्देवतान्तर्याम्यहमेव तत्तत्पदैर्बोध्य इति भावः ।  
+२२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे पञ्चाशीतितमः सर्गः ।  
+८५ ॥ अथाश्वमेधतो ब्रह्महत्यानिवृत्तिकथनेनाश्वमेधवैभवकथनेन च तद्यज्ञप्रोत्साहनम्—तदेति । कथाशेषं प्रचक्रमे । वक्तुमिति शेषः ।
 </details>
 </details>
 

@@ -81,6 +81,16 @@ Hearing those dreadful words of Lakṣmaṇa (_lakṣmaṇasya vacaḥ śrutvā 
 
 Lying as though senseless for a moment (_muhūrtam ivāsañjñā_), Janaka’s daughter, her eyes swimming with tears (_bāṣpa-paryākulekṣaṇā_), spoke to Lakṣmaṇa in a broken voice (_dīnayā vācā_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बाष्पपर्याकुलेक्षणा । संज्ञां प्रा-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बाष्पव्याकुलितेक्षणेत्यनेन पुनः संज्ञाप्राप्तिः सूचिता ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -111,6 +121,29 @@ Lying as though senseless for a moment (_muhūrtam ivāsañjñā_), Janaka’s d
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Surely this body of mine (_māmikeyaṃ tanuḥ_) was fashioned by the Creator solely for suffering (_sṛṣṭā duḥkhāya ... dhātrā_), O Lakṣmaṇa, since today the very embodiment of sorrow (_duḥkha-mūrtiḥ_) stands revealed in me (_yasyās tathā me ’dya ... pradṛśyate_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथापि राजनियोगस्य सर्वथा कर्तव्यत्वान्नियोगं करोमीति शेषः ।  
+९ ॥ यदेवमतः—प्रसीदेति । पापं कर्तुम् । दोषं ज्ञातुमित्यर्थः । अञ्जलिकृतः कृताञ्जलिः ।  
+६ ॥ मृत्युं काङ्क्षन्तं परमद्वच्छल्यवशात् ।  
+७ ॥ नावगच्छामि । रोदनादिहेतुमिति शेषः । महीपते रामस्य क्षेममपि सौख्यमपि न पश्यामि ।  
+८ ॥ यस्मात्त्वमेवं संतापमागतस्तस्मात्त्वं नरेन्द्रेण प्रत्युत्तरतया शापपूर्वं क्रूरे कर्मण्याज्ञप्त इति मन्ये इति शेषः । मह्यं मम संनिधावाज्ञापयामि । ते त्वामित्यर्थः ।  
+१० ॥ त्वत्कृतेऽपवादं निन्दां श्रुत्वा संतप्तहृदयो गृहं गत इत्यन्वयः ।  
+११ ॥ कोऽसौ मन्निमित्तः पौरापवादस्तत्राह—न तानीति । यानि वचनानि राज्ञामर्षाद्धृदि न्यस्तानि तानि हे देवि, मया तवाग्रतो न वचनीयानि न वक्तुं शक्यानि, अत एव तेषां वादो मया पृष्ठतः कृतः ।  
+१२ ॥ ननु मदीयनिर्दोपत्वं राजा त्वं च न जानासि । किं तत्राह—निर्दोपेति । यद्यपि त्वं मम संनिधावग्न्यादिभिर्निर्दोषारूयापिता, तथापि पौरापवादभीतेन सा निर्दोषापि त्वं त्यक्ता । अन्यथा वास्तवदोषबुद्धयेति ते त्वया न ग्राह्यम् । यदेवमत आश्रमान्तेष्वाश्रमसमीपेषु ।  
+१४ ॥ दौर्हृदं चाज्ञाय । गर्भिण्या अभिलषितमवश्यं कार्यमिति ज्ञात्वेत्यर्थः ।  
+१५ ॥ पुण्यं रमणीयं तपोवनं प्राप्य मा विषादं कृथाः ।  
+१६ ॥ परमक इत्यनुकम्पायां कन् । अस्य पादच्छायां पादमूलमुपागम्य । एतत्पारतन्त्र्यं प्राप्येत्यर्थः ।  
+१८ ॥ इति श्रीरामाभिरामे श्रीरामिये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे सप्तचत्वारिंशः सर्गः ।  
+४७ ॥ अथ विसृष्टसीतासंदेशं गृहीत्वा लक्ष्मणपरावृत्तिः—लक्ष्मणस्येति ।  
+दुःखमूर्तिः सकलदुःखसमूहः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मामिकेयं तनुः धात्रा दुःखायैव सृष्टा । यस्मात्कारणात् यस्या मे दुःखमूर्तिः प्रदृश्यते ॥ ३-४ ॥
 </details>
 </details>
 
@@ -143,6 +176,11 @@ Lying as though senseless for a moment (_muhūrtam ivāsañjñā_), Janaka’s d
 
 “What sin indeed did I commit in a former life (_kiṃ nu pāpaṃ kṛtaṃ pūrvam_), or whom did I separate from his wife (_ko vā dārair viyojitaḥ_), that I—a faithful wife of pure conduct (_śuddha-samācārā ... satī_)—have been abandoned by the king (_tyaktā nṛpatinā_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सती पतिव्रता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -174,6 +212,16 @@ Lying as though senseless for a moment (_muhūrtam ivāsañjñā_), Janaka’s d
 
 “Formerly, O Saumitri, following close upon Rāma’s footsteps (_rāma-pādānuvartinī_), even though I accepted dwelling in a hermitage (_āśrame vāsam anurudhyāpi_) and moved amidst hardship (_duḥkhe ca parivartinī_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हे सौमित्रे, पुरा पूर्वकाले रामपादानुवर्तिनी भूत्वा दुःखे वनवासदुःखे परिवर्तिनी वर्तमानाप्यनुरुध्य तत्सोढ्वा । आश्रमे वासवरोचयमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनुरुध्यापि सोढ्वापि ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -204,6 +252,16 @@ Lying as though senseless for a moment (_muhūrtam ivāsañjñā_), Janaka’s d
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “How indeed, O gentle one (_saumya_), shall I now dwell in a hermitage left utterly alone (_vatsyāmi vijanīkṛtā_)? And to whom shall I confide my grief (_ākhyāsyāmi ca kasyāhaṃ duḥkham_), given over wholly to sorrow (_duḥkha-parāyaṇā_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+साहमिदानीं विजनीकृतेष्टजनरहिता कृता कथमाश्रमे वत्स्यामि । कस्य च स्वीयं दुःखमहमाख्यास्यामि । विजनवनस्थेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विजनीकृता इष्टजनविरहिता कृता ॥ ६-७ ॥
 </details>
 </details>
 
@@ -275,6 +333,11 @@ Refusing to drown herself in the Gaṅgā lest Rāma’s royal line perish with 
 
 “Yet I cannot indeed cast away my life this very day in the waters of the Jāhnavī (_na khalv adyaiva ... jīvitaṃ jāhnavī-jale tyajeyam_), O Saumitri, for then my husband’s royal lineage would be cut off (_rājavaṃśas tu bhartur me parihāsyate_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपि च जीवितत्यागोऽप्यशक्य इत्याह—न खल्विति । तदत्यागहेतुमाह— राजवंश इति । राजसंतानः परिहास्यते । विच्छिद्यते इत्यर्थः । मयि गर्भस्य विद्यमानत्वादिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -308,6 +371,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Do according to command (_yathājñaṃ kuru_), O Saumitri: leave me here, sharer in sorrow (_tyaja māṃ duḥkha-bhāginīm_)! Abide by the king’s decree (_nideśe sthīyatāṃ rājñaḥ_), and hear these words of mine (_śṛṇu cedaṃ vaco mama_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वं च राजशासनं कुर्व्वेत्याह—यथाज्ञमिति । इदं वचो मत्संदेशरूपम् ।
 </details>
 </details>
 
@@ -489,6 +557,13 @@ _________________
 
 **15:** “‘—whatever merit the citizenry may gain through your righteous rule (_yat tu paurajano rājan dharmeṇa samavāpnuyāt_). As for me, O bull among men (_nararṣabha_), I grieve not for my own body (_ahaṃ tu nānuśocāmi sva-śarīram_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ प्रजाविषये संदेशमाह—वक्तव्यश्चेति ।
+
+एष धर्मः कस्तत्राह—यत्त्विति । धर्मेण धर्मकृतलक्षणेन यदवाप्नुयात्पुण्यं एष एव परमो धर्मः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -553,6 +628,11 @@ _________________
 
 “‘Therefore a husband’s pleasure must above all be fulfilled, even at the cost of one’s life (_prāṇair api priyaṃ tasmād bhartuḥ kāryaṃ viśeṣataḥ_).’ Thus at my word must Rāma be told this summary of my message (_iti mad-vacanād rāmo vaktavyo mama saṅgrahaḥ_). Now look closely upon me—visibly past my courses (_nirīkṣya mādya gaccha tvam ṛtukālātivartinīm_)—and depart!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथा पौराणामपवादं परिहृत्य स्थितिर्भवति तथैव रघुनन्दन, वर्तस्वेति शेषः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -591,6 +671,13 @@ Speechless with grief, Lakṣmaṇa bows to the earth, circumambulates Sītā we
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 As Sītā spoke thus (_evaṃ bruvantyāṃ sītāyām_), Lakṣmaṇa, broken in spirit (_dīna-cetanaḥ_), bowed his head to the earth (_śirasāvandya dharaṇīm_) and could not utter a word (_vyāhartuṃ na śaśāka ha_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मम संग्रहः । मया रामं प्रति वक्तव्यसंदेशस्य संग्रह इत्यर्थः ।
+
+ऋतुकालातिवर्तिनीं गर्भलक्षणवतीं मा मां निरीक्ष्य गच्छ । पुना रामादिकृतापवादप्रसक्तिनिवृत्तये इति भावः ।
 </details>
 </details>
 
@@ -656,6 +743,11 @@ Circumambulating her (_pradakṣiṇaṃ ca tāṃ kṛtvā_) while weeping alou
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Never before have I looked upon your form (_dṛṣṭa-pūrvaṃ na te rūpam_)—only your feet have I beheld (_pādau dṛṣṭau tavānaghe_), O sinless one! How indeed can I gaze upon you here in the forest, parted from Rāma (_katham atra hi paśyāmi rāmeṇa rahitāṃ vane_)?”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं मां वक्ष्यसि । निरीक्ष्य मां गच्छेति किं
 </details>
 </details>
 

@@ -121,6 +121,28 @@ _________________
 
 “The supreme duty for the twice-born has been faithfully accomplished by me (_kṛtaṃ mayā yathā tathyaṃ dvija-kāryam anuttamam_); now furthermore I desire to build a bridge of dharma, O Rāghavas (_dharma-setum atho bhūyaḥ kartum icchāmi rāghavau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्विजकार्यं यथा प्रतिज्ञातं तथा तथ्यं कृतम् । बाल उज्जिवित इत्यर्थः । ऽधर्मसेतुराजा राजसूयेन यजेतऽ इति विधिना राज्ञामसाधारणभूतं धर्ममर्यादारूपमित्यर्थः ।  
+३ ॥ अक्षयः । बहुकालानुभवयोग्यफलत्वात् । अव्ययः । सजातीयधर्मान्तरहेतुत्वात् । राजसूयानुष्ठानमेवंभूतमिति किं वक्तव्यम् । यत्कीर्तनमपि विशिष्टफलमित्याह - एवं धर्मप्रवचनं चेति । मम मर्यादाभूतराजसूयधर्मसंकीर्तनं चेत्यर्थः । ऽय उ चैनमेवं वेदऽ इति श्रुतेः ।  
+४ ॥ तत्र राजसूये शाश्वतो धर्मः । क्षत्रियस्यासाधारणोऽक्षयकीर्तिहेतुर्धर्म इत्यर्थः ।  
+७ ॥ हितमिहलोकसुखम् । आयतियुक्तम् । उत्तरकाले च हितमित्यर्थः ।  
+९ ॥ सर्वा वसुंधरा प्रतिष्ठिता । सार्वभौमत्वादित्याशयः ।  
+१० ॥ प्रजापतिममरा इव परमात्मत्वेन निरीक्षन्त इत्यर्थः ।  
+११ ॥ पुत्राः पितृवत् । पितरमिवेत्यर्थः ।  
+१२ ॥ स त्वं सर्वप्रियः । एवंविधत्वं दर्शयति - पृथिव्यामिति ।  
+१३ ॥ राजसूयस्य सर्वराजविजयपूर्व साधनीयत्वात्तत्र चास्मासु प्रवृत्तेषु पृथिव्यां ये क्षत्रियाः पौरुषमागताः शौर्यं प्राप्तास्तेषां सर्वेषां तत्र राजसूयार्थविजये सर्वप्रकोपजः संक्षयोऽवश्यं भविता । एवंविधं क्षत्रियनाशकं यज्ञं सर्वराजभिः पितृवदुपास्यमानः कथमाहर्तुमर्हसि । सर्वथैवानुचितं तवेत्यर्थः ।  
+१४ ॥ सर्वं तव वशे वर्तत इत्यन्वयः ।  
+१६ ॥ वचने वचनरूपे निमित्ते । अनघेति संबुद्धिः ।  
+१९ ॥ तुरप्यर्थे । बालानामपि यद्वाक्यं युक्तमुचितं साधु शुभावहं च तद्ग्राह्यमेव, हि यस्मात्तस्मात्ते वाक्यमीदृशं शृणोमि ।  
+२० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे त्र्यशीतितमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कृतमिति ॥ द्विजकार्यं यथा प्रतिज्ञातं तत्तथा तथ्यं कृतं । बालो जीवित इत्यर्थः । धर्मसेतुं राजधर्ममर्यादाभूतं राजसूयमित्यर्थः ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -155,6 +177,11 @@ _________________
 
 “Imperishable and undiminishing is this bridge of dharma in my judgment (_akṣayyaś cāvyayaś caiva dharma-setur mato mama_); for this fosters righteousness (_dharma-prasādhakaṃ hy etat_) and destroys all sin (_sarva-pāpa-praṇāśanam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धर्मप्रसाधकं धर्मवर्धकमित्यर्थः । धर्मप्रवचनमिति च पाठः ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -188,6 +215,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Together with you two who are my very self (_yuvābhyām ātma-bhūtābhyāṃ ... sahitaḥ_), I desire to perform the unsurpassed Rājasūya sacrifice (_rājasūyam anuttamaṃ ... yaṣṭum icchāmi_), for eternal dharma abides therein (_tatra dharmo hi śāśvataḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र धर्मो हि शाश्वत इति । तत्र राजसूये । क्षत्रियस्यासाधारणः अक्षयकीर्तिहेतुर्धर्म इत्यर्थः ॥ ५-७ ॥
 </details>
 </details>
 
@@ -299,6 +331,11 @@ _________________
 
 “Let us deliberate together this very day upon what is best (_asminn ahani yac chreyaś cintyatāṃ tan mayā saha_); steadfast in mind, you two ought to enact what is beneficial both now and for the future (_hitaṃ cāyati-yuktaṃ ca prayatau kartum arhathaḥ_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हितं । इह लोके सुखं आयतियुक्तं । उत्तरः काल आयतिः । उत्तरकाले च हितमित्यर्थः ॥ ८-९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -366,6 +403,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “In you abides supreme dharma, O noble one (_tvayi dharmaḥ paraḥ sādho_); in you is established the entire earth, O mighty-armed one (_tvayi sarvā vasundharā pratiṣṭhitā_), and fame as well, O lord of boundless prowess (_yaśaś cāmita-vikrama_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वा वसुंधरा प्रतिष्ठितेति । सार्वभौमत्वादिति भावः ॥ १०-११ ॥
 </details>
 </details>
 
@@ -442,6 +484,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And like sons toward a father, O mighty king, they look upon you (_putrāś ca pitṛvad rājan paśyanti tvāṃ mahābala_); you have become the very refuge of the earth and of all living creatures as well, O Rāghava (_pṛthivyā gati-bhūto ’si prāṇinām api rāghava_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पितृवत्पितरमिव ॥ १२-१४ ॥
 </details>
 </details>
 
@@ -544,6 +591,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “You, O tiger among men, matchless in prowess through your virtues (_guṇair atula-vikrama_), ought not to smite the earth (_pṛthivīṃ nārhase hantum_), for it already abides under your sway (_vaśe hi tava vartate_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तव वशे वर्तते तव स्वाधीने वर्तत इत्यर्थः ॥ १५-१८ ॥
 </details>
 </details>
 
@@ -688,6 +740,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “From that foremost of sacrifices, the Rājasūya, which was about to enter into my resolve (_eṣyad-asmad-abhiprāyād rājasūyāt kratūttamāt_), I now turn back [my intent], O knower of dharma (_nivartayāmi dharmajña_), on account of your well-spoken words (_tava suvyāhṛtena ca_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एष्यदस्मदभिप्रायात् अस्मदभिप्रायमेष्यतः मामकचिकीर्षामागमिष्यत इत्यर्थः ॥ १९-२० ॥
 </details>
 </details>
 

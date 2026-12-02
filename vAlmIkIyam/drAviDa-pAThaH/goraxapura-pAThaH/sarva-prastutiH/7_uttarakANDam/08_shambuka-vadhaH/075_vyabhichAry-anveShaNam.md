@@ -53,6 +53,11 @@ _________________
 
 Hearing those nectar-like words of Nārada (_nāradasya tu tad vākyaṃ śrutvā ’mṛtamayam_), he then experienced matchless joy (_praharṣam atulaṃ lebhe_) and spoke these words to Lakṣmaṇa:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नारदस्येत्यादि ॥ १-३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -134,6 +139,11 @@ _________________
 
 “Act so that the body of the virtuous boy (_śarīro bālasya ... śiṣṭa-karmaṇaḥ_), remaining well-protected (_guptaḥ san_), suffers neither dissolution nor disfigurement (_vipattiḥ paribhedo vā na bhavet_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तार्थस्य विवरणं-यथेत्यादि ॥ बालस्य शरीर इति लिङ्गव्यत्ययः । विपत्तिः स्वरूपनाशः । भेदः सन्धिबन्धादिविनिर्मु क्तिः ॥ ४-५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -167,6 +177,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having thus instructed Lakṣmaṇa of auspicious marks (_lakṣmaṇaṃ śubha-lakṣaṇam_), Kākutstha of great renown (_mahā-yaśāḥ_) meditated in his mind upon Puṣpaka (_manasā puṣpakaṃ dadhyau_), thinking, “Come!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स त्विति । पुष्पकाधिष्ठातृचेतन इत्यर्थः ॥ ६-९ ॥
 </details>
 </details>
 
@@ -347,6 +362,11 @@ _________________
 
 the glorious king set forth toward the western quarter (_prāyāt pratīcīṃ haritam_), searching here and there (_vicinvaṃś ca tatas tataḥ_); then he proceeded to the northern quarter (_uttarām agamad ... diśam_), bounded by the Himālaya (_himavatā vṛtām_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हरितं दिशं विचिन्वन्निति । शूद्रतपस्विनमिति शेषः ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -423,6 +443,11 @@ _________________
 
 From his seat in Puṣpaka, the mighty-armed lord of men then beheld that eastern quarter (_puṣpakastho mahābāhus tadāpaśyan narādhipaḥ_) utterly pure in conduct (_praviśuddha-samācārām_) and spotless as the surface of a mirror (_ādarśa-tala-nirmalām_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अपश्यमानः अपश्यन् ॥ ११-१२
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -456,6 +481,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then that delight of the royal sages pressed on to the southern quarter (_dakṣiṇāṃ diśam ākrāmat_), and on the northern flank of Mount Śaivala (_śaivalasyottare pārśve_) he beheld a vast lake (_dadarśa sumahat saraḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+॥ शैवलाख्यस्य विन्ध्यसमीपवर्तिगिरेः ॥ १३-१६ ॥
 </details>
 </details>
 
@@ -582,6 +612,11 @@ _________________
 
 “What goal is desired by you (_ko ’rtho manīṣitas tubhyam_)—the attainment of heaven or something higher (_svarga-lābhaḥ paro ’thavā_)—dependent upon a boon (_varāśrayaḥ_), for whose sake you perform this exceedingly arduous austerity (_yadarthaṃ tvaṃ tapasyasi su-duṣkaram_)? Relying upon what birth you have practiced this penance, O ascetic, I wish to hear (_yam āśritya tapas taptaṃ śrotum icchāmi tāpasa_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तुभ्यं तव । वराश्रयः तपः-प्रीतदेवतावरलभ्यो मनीषितोभीष्टोर्थः स्वर्भोगो वा अन्यो वा । यमाश्रित्य ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -620,6 +655,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Are you a brāhmaṇa—may good fortune attend you (_brāhmaṇo vā ’si bhadraṃ te_)—or an unconquerable kṣatriya (_kṣatriyo vā ’si durjayaḥ_)? Or are you a vaiśya of the third order (_vaiśyas tṛtīya-varṇo vā_), or a śūdra? Speak the truth (_satya-vāg bhava_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सत्यवाग्भव सत्यं कथयेत्यर्थः ॥ १८-१९ ॥
 </details>
 </details>
 

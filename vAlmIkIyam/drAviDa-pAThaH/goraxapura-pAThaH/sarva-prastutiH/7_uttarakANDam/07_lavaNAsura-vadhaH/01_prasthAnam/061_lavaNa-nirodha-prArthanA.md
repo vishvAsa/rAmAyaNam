@@ -98,6 +98,11 @@ When Kākutstha had spoken thus (_tathā bruvati kākutsthe_), Bhārgava [Cyavan
 
 “Long ago in the Kṛta age (_pūrvaṃ kṛta-yuge_), O King, there lived a Daitya of exceeding might (_daiteyaḥ sumahābalaḥ_), the eldest son of Lolā (_lolā-putro ’bhavaj jyeṣṭhaḥ_), a great asura named Madhu (_madhur nāma mahāsuraḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लोलायाः पुत्रो लोलापुत्रः ॥ ३-६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -176,6 +181,11 @@ When Kākutstha had spoken thus (_tathā bruvati kākutsthe_), Bhārgava [Cyavan
 
 “Rudra grew pleased with him and went forth to grant him a boon (_varaṃ dātuṃ yayau ca saḥ_); and out of high esteem (_bahumānāt_), Rudra bestowed upon him an extraordinary boon (_dattas tasyādbhuto varaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शूलाच्छूलं विनिष्कृष्येति । स्वशूलाच्छक्तिमाकृष्य सृष्ट्वेत्यर्थः ॥ ७-८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -209,6 +219,20 @@ Drawing a blazing weapon from his own trident, Rudra bestows it upon Madhu—pro
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Drawing forth from his own trident (_śūlād viniṣkṛṣya_) a trident of mighty potency and great brilliance (_śūlaṃ ... mahāvīryaṃ mahāprabham_), the great-souled lord, well pleased (_mahātmā suprītaḥ_), gave it to him and spoke these words:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+करो धर्मः कृतः, अत आयुधं ददामि ।  
+७ ॥ यावन्न विरुद्ध्येर्विरोधं न कुर्याः । अन्यथा नाशमदर्शनम् ।  
+१२ ॥ मत्प्रसादकृता मत्प्रसादजसंतोषोक्ता । भविष्यति प्राप्स्यति ।  
+१५ ॥ कुम्भीनसी माल्यवत्सुता, यानलायाः सुता रावणस्वसा पूर्वं मधुना हृतेत्युक्ता । तदेवाह-अनलायामिति । कुम्भीनसी पितरमाह-विश्वावसोरिति ।  
+१८ ॥ वरं यावच्छूलं तव हस्ते तावदवध्यत्वं तवेत्येवंरूपं वरवृत्तान्तं न्यवेदयत् ।  
+२० ॥ त्वं प्रमाणम् । यथोचितकरणे इति शेषः ।  
+२३ ॥ भयजं भयजनकम् ।  
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्ड एकषष्टितमः सर्गः ।  
+६१ ॥ अथ शत्रुघ्नस्य तद्वधार्थं प्रेषणम्-तथोक्ते इति । परित्राणमिच्छाम इत्युक्ते ।  
+४ ॥ ततोऽन्तराणि । अन्यान्यपीत्यर्थः ।
 </details>
 </details>
 
@@ -340,6 +364,11 @@ Drawing a blazing weapon from his own trident, Rudra bestows it upon Madhu—pro
 
 “ ‘O Blessed Lord (_bhagavan_), may this unsurpassed trident (_śūlam etad anuttamam_) abide perpetually with my lineage (_mama vaṃśasya ... bhavet tu satatam_), O God, for you are the supreme sovereign of the celestials (_surāṇām īśvaro hy asi_)!’
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नाशं अदर्शनम् ॥ ९-१३ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -373,6 +402,11 @@ Declining to bind the trident to Madhu’s entire dynasty, Śiva grants that it 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “To Madhu speaking thus (_taṃ bruvāṇaṃ madhum_), the god Śiva, lord of all beings (_sarva-bhūta-patiḥ śivaḥ_), of mighty splendor (_mahātejāḥ_), replied: ‘This shall not come to pass in that manner (_naitad evaṃ bhaviṣyati_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मत्प्रसादकृता मत्प्रसादजसंतोषजनितेत्यर्थः ॥ १४-१६ ॥
 </details>
 </details>
 
@@ -451,6 +485,11 @@ Declining to bind the trident to Madhu’s entire dynasty, Śiva grants that it 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Having thus received that vast and marvelous boon from the god (_devāt sumahad adbhutam_), that foremost of asuras caused a resplendent mansion to be built (_bhavanaṃ ... kārayām āsa suprabham_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुम्भीनसी माल्यवत्पुत्र्याः अनलायाः सुता रावणस्वसा पूर्वं मधुना हृतेति विभीषणेन रावणं प्रत्युक्ता । हिः प्रसिद्धौ ॥ १७-१९ ॥
 </details>
 </details>
 
@@ -537,6 +576,11 @@ Kumbhīnasī bears the cruel and wicked Lavaṇa, whose lifelong depravity drive
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Beholding that ill-disciplined son (_taṃ putraṃ durvinītam_), Madhu, seized with anger (_krodha-samanvitaḥ_), fell into deep grief (_śokam āpede_), yet said nothing at all to him (_na cainaṃ kiñcid abravīt_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वरं न्यवेदयत् यावच्छूलं तव हस्ते तावदवध्यत्वं तवेत्येवंरूपं वरवृत्तान्तम् ॥ २०-२५ ॥
 </details>
 </details>
 

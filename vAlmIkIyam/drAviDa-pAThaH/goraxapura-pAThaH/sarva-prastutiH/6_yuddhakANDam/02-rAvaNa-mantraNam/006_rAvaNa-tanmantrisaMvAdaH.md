@@ -41,6 +41,18 @@ Bowing his head in shame at the devastation wrought in Laṅkā by Hanūmān alo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+But when the giant king surveyed 
+His glorious town in ruin laid,
+
+And each dire sign of victory won 
+By Hanumán the Wind-God's son,
+
+He vailed his angry eyes oppressed 
+By shame, and thus his lords addressed:
+</details>
+
 <details><summary>मूलम्</summary>
 
 लङ्कायां तु कृतं कर्म घोरं दृष्ट्वा भयावहम् ।  
@@ -92,6 +104,11 @@ demons as follows:
 
 Beholding the dreadful and terrifying havoc (_kṛtaṃ karma ghoraṃ... bhayāvaham_) wrought in Laṅkā by the great-souled Hanūmān (_hanumatā... mahātmanā_), even as by Śakra [Indra] himself (_śakreṇeva_), the lord of Rākṣasas, his face slightly bowed with shame (_hriyā kiṃcid avāṅ-mukhaḥ_), spoke to all the Rākṣasas:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं रामवृत्तान्तमुक्त्वा हनुमन्निर्गमकालानन्तरकालिकं रावणवृत्तान्तं वक्तुमुपक्रमते-लङ्कायामिति ॥ घोरं दुर्दर्शम् । शक्रेणेव शक्रतुल्येन । इवेन सह नित्यसमासो विभक्त्यलोपः पूर्वपदप्रकृतिस्वरत्वं च वक्तव्यम् इति विभक्त्येरलोपः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -101,6 +118,21 @@ Beholding the dreadful and terrifying havoc (_kṛtaṃ karma ghoraṃ... bhayā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'The Vánar spy has passed the gate 
+Of Lanká long inviolate,
+
+Eluded watch and ward, and seen 
+With his bold eyes the captive queen.
+
+My royal roof with flames is red, 
+The bravest of my lords are dead,
+
+And the fierce Vánar in his hate 
+Has left our city desolate.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -136,6 +168,17 @@ was over-powered. Seetha the daughter of Janaka was also discovered by him.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “By that mere monkey alone (_tena vānara-mātreṇa_), the unassailable citadel of Laṅkā (_laṅkā duṣprasahā purī_) was entered and violated (_dharṣitā ca praviṣṭā ca_), and Jānakī Sītā was discovered (_dṛṣṭā sītā ca jānakī_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हीबीजमाह — धर्षितेति । आक्रान्तेत्यर्थः । वानरमात्रेण । एकेन निरायुधेन चेत्यर्थः ।  
+तदेवाह—राज-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वानरमात्रेण वानरजातीयेन । वानरेष्वल्पेनेति यावत् ॥ २ ॥
 </details>
 </details>
 
@@ -198,6 +241,16 @@ excellent demons were killed. The entire City of Lanka was made turbid.
 
 “The sacred Caitya palace was wrecked (_prāsādo dharṣitaś caityaḥ_), our foremost Rākṣasas were slain (_pravarā rākṣasā hatāḥ_), and the entire city of Laṅkā was thrown into turmoil and ruin (_āvilā ca purī laṅkā sarvā... kṛtā_) by Hanūmān.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आविला क्षुभिता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चैत्यः प्रासादः नगरप्रधानभूतः प्रासादः । आविला दाहेन आकुला ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -207,6 +260,15 @@ excellent demons were killed. The entire City of Lanka was made turbid.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now ponder well the work that lies 
+Before us, ponder and advise.
+
+With deep-observing judgment scan 
+The peril, and mature a plan.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -251,6 +313,17 @@ next? Please speak that which is well-answering and that, if attempted becomes w
 
 “What shall I do (_kiṃ kariṣyāmi_)? May good fortune attend you (_bhadraṃ vaḥ_)! What next step do you deem fitting (_kiṃ vo yuktam anantaram_)? Declare what is advantageous for us (_ucyatāṃ naḥ samarthaṃ yat_), and which, when done, will prove well done (_kṛtaṃ ca sukṛtaṃ bhavet_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वो भद्रमस्तु, किं करिष्यामि, अनन्तरं वो युष्माकं किं युक्तम् । योग्यानुष्ठानं किं रोचत इति शेषः । यत्कर्मानुष्ठितं नः समर्थं भवेद्यच्च कृतं सुकृतं सम्यगनुष्ठितं श्लाघनीयं भवेत्तदुच्यताम् ।  
+उच्यमानगुणो धनदस्त्वया सुमहत्कदनं युद्धं कृत्वा वश्यः कृतः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनन्तरं किं वा युक्तं यन्नः समर्थं हितं । समर्थस्त्रिपु शक्तिस्थे संबन्धार्थे हितेपि च इत्यमरः । यत्कृतं अनुष्ठितं । सुकृतं स्वनुष्ठितं । भवेत् फलवद्भवेत् । तादृशं किं उच्यतां करिष्यामि । वो भद्रमस्त्वित्यन्वयः ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -260,6 +333,12 @@ next? Please speak that which is well-answering and that, if attempted becomes w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From counsel, sages say, the root, 
+Springs victory, most glorious fruit.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -305,6 +384,17 @@ forethought. Verily for that reason, I desire a deliberation about Rama."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Wise men of resolute mind declare that victory has counsel for its root (_mantra-mūlaṃ ca vijayaṃ pravadanti manasvinaḥ_); therefore, O mighty ones (_mahā-balāḥ_), I desire deliberation regarding Rāma (_rocaye mantraṃ rāmaṃ prati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वतः समर्थस्य तव को विचार इत्यत्र राजनीतिरियमित्याह — मन्त्रमूलमिति । मनस्विनः शूराः ।  
+तदेव प्रपञ्च्यते—स इति । स धनदो महेश्वरसख्येन हेतुना स्वयं श्लाघमानोऽपि लोकपालोऽपि त्वया समरे रोषान्निर्जितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बलवतस्तव किं मन्त्रेणेत्याशंक्य सर्वेषामपि विजयस्य मन्त्रमूलत्वान्मयापि मन्त्रः करणीय इत्याह -मन्त्रमूलमिति ॥ ५ ॥
 </details>
 </details>
 
@@ -414,6 +504,18 @@ _____________
 
 Using the present for the near future again (उच्छोषयति उच्छोषयिष्यति), Rāvaṇa anticipates that Rāma will either dry up the ocean or build a causeway (अन्यत् सेतुबन्धादिकं वा करिष्यति), demanding urgent counsel to safeguard both capital and army (पुरे च सैन्ये च हितम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ कविना हनूमत्प्रतिनिवृत्तिं समुद्रतीरे रामानयनपर्यन्तामुपवर्ण्य तन्निवृत्त्यनन्तरकालिकः सभयरावणव्यापार उपवर्ण्यते वाचः क्रमवृत्तित्वात् — लङ्कायामिति । हनुमता शक्रेणेव कृतं घोरं कर्म दृष्ट्वा राक्षसानब्रवीत् ।  
+स्वस्योत्तमप्रभुत्वप्रत्यायनशेषतया मन्त्रत्रैविध्यात्प्रभुत्रैविध्यमाह — त्रिविधा इति । पुरुषा मन्त्रापेक्षिणः प्रभुपुरुषाः समवेतानां संकीर्णांरूपाणां लक्षणज्ञानं विना विवेक्तुमशक्यानां गुणदोषौ । उत्तमानां गुणो मध्यमानां गुणदोषावधमानां दोषश्चेति विवेकः ।  
+न जयमात्रम्, अपि तु सर्वस्वापहारोऽपीत्याह—विनिपात्येति । इदं विमानं पुष्पकम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मन्त्रस्य करणीयत्वेपि स्वयमेव संमन्त्र्यतां किं बहुभिरित्यांक्शय बहुभिः सह मन्त्रयितुरेवोत्तमत्वं वक्तुं प्रतिज्ञापूर्वकं क्रमेण मन्त्रयितृभेदानाह – त्रिविधा इत्यादिना ॥ समवेतानां संकीर्णस्वरूपाणां । लक्षणज्ञानं विना विवेक्तुमशक्यानामित्यर्थः । गुणदोषौ उत्तमलक्षणं गुणं अधमलक्षणं दोषं । मध्यमलक्षणं मिश्रणम् ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -433,6 +535,15 @@ Rāvaṇa defines the supreme, middling, and base rulers according to how they d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+First ranks the king, when woe impends 
+Who seeks the counsel of his friends,
+
+Of kinsmen ever faithful found, 
+Or those whose hopes with his are bound,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -489,6 +600,19 @@ relatives or who try to get a favour from Providence too."
 
 **8:** “He who, having taken counsel together with them (_sahito mantrayitvā_), sets enterprises in motion (_karmārambhān pravartayet_) and also exerts effort toward divine providence (_daive ca kurute yatnam_), wise men call the noblest of men (_puruṣottamam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यस्य मन्त्र उच्यमानलक्षणैस्त्रिभिः संयुक्तो भवति, यो वा मित्रादिभिस्त्रिभ्योऽधिकैरपि सहितो मन्त्रयित्वा कर्मारम्भान्प्रवर्तयेत् । दैवे दैवसहाये च यत्नं कुरुते तमुत्तमं पुरुषमाहुः ।  
+मयदुहिता मन्दोदरी ।
+
+कुम्भीनसी रावणस्वसेति तीर्थः । तस्याः सुखावहो भर्तेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हितसंयुक्तैः हितपरैः । समानार्थैः समानसुखदुःखैः । कर्मारम्भान् आरम्भणीयकर्माणि । दैवे दैवसमाश्रयणे । कुरुते ॥ ७–८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -498,6 +622,18 @@ relatives or who try to get a favour from Providence too."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then with their aid his strength applies, 
+And triumphs in his enterprise.
+
+Next ranks the prince who plans alone, 
+No counsel seeks to aid his own,
+
+Weighs loss and gain and wrong and right, 
+And seeks success with earnest might.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -541,6 +677,17 @@ solitarily, applies his mind on law and justice all by himself and performs work
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “He who deliberates upon a matter all alone (_eko &#x27;rthaṃ vimṛśet_), fixes his mind upon _dharma_ [or providence] alone (_eko dharme prakurute manaḥ_), and executes undertakings alone (_ekaḥ kāryāṇi kurute_), they call a middling man (_madhyamaṃ naram_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एकोऽर्थमिति । विचारोऽस्य गुणः । इतरनिरपेक्षता दोषः ।  
+जटी नागविशेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धर्मे पूर्वोक्तदैवसमाश्रयणे । मनः मनःपूर्वं यत्नम् ॥ ९ ॥
 </details>
 </details>
 
@@ -596,6 +743,34 @@ among men."
 
 “And he who, without determining the merits and defects (_guṇa-doṣau na niścitya_) and abandoning reliance on providence (_tyaktvā daiva-vyapāśrayam_), says ‘I shall do it’ and then neglects the enterprise (_kāryam upekṣet_), is the lowest of men (_sa narādhamaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गुणदोषौ युक्तायुक्तत्वहिताहितादिकामिष्टैः सह न निश्चिय दैवव्यपाश्रयं त्यक्त्वा दैवोपेक्षां कृत्वा कार्यं करिष्यामीत्युप-  
+दानवाः कालकेयाः । तत्र तैः सह वासान्मायाश्चाधिगताः प्राप्ताः ।
+
+प्रत्याहरणसंभावनया प्रागपि शोकोत्सर्गात्क्त्वः साधुत्वम् ।  
+१९ ॥ मे कण्ठमालम्ब्येत्यन्वयः ।  
+२० ॥ शुक्लेतरं मलिनम् ।  
+२१ ॥ विलपतो रामस्य । विलापं श्रुत्वेत्यर्थः ।  
+२२ ॥ सीतां स्मरन् । हेतौ शतृप्रत्ययः । तत्स्मरणाद्धेतोः शोकाकुलीकृतो रामो लक्ष्मणेनाश्वासितः ।  
+२३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे पञ्चमः सर्गः ।  
+पक्रम्य तदप्यन्ते उपेक्ष्येन्निवर्तयेत्स नराधमः ।  
+यद्वक्षात्प्रभुत्रैविध्यमुक्तं तस्य मन्त्रस्यापीदानीं त्रैविध्यमाह—यथेति ।  
+१२ ॥ बह्वीर्मतीर्गत्वा । बहुविरुद्धमतिविषयतां प्राप्येत्यर्थः । पुनर्वैमत्यानन्तरं राजभीत्याद्युपाधितो यत्र मन्त्र एकतामैकमत्यं प्राप्तः स मन्त्रो मध्यमः ।  
+१३ ॥ अन्योन्यमतिं भिन्नभिन्नमतिमास्थाय यत्र मन्त्रे समन्तात्प्रति प्रतिस्पर्धया भाष्यते, कथंचित्कष्टेनैकमत्येऽपि श्रेयश्च नास्ति स मन्त्रोऽधमः ।  
+१४ ॥ उपसंहरति—तस्मादिति । यत्कार्यं सुमन्त्रितं भवति तदेव साधु भवति । भवन्तश्च मन्त्रे मत्या सत्तमाः श्रेष्ठाः, अतो यत्कार्यं सुमन्त्रितं साधु भवति तत्कार्यं संप्रतिपद्यन्तामैकमत्येन निश्चिन्वन्तु । यदेव भवद्भिर्निश्चितं तदेव मम कृत्यं कर्तुं योग्यम् । मतमिष्टम् ।  
+१५ ॥ विचारप्रयोजिका शत्रुभीतिश्च निश्चितास्माकमित्याह—वानराणामिति । अभ्येतीति वर्तमानसामीप्ये लट् । अचिरादागमिष्यत्येवेत्यर्थः ।  
+१६ ॥ ननु कथं दुस्तरे सागरे स्थिते रामागमनशङ्केत्यत्राह—तरिष्यतीति । सुव्यक्तं सुखं तरिष्यति । प्रथमान्तपाठे सगरस्य गोत्रापत्यं सागर इति रामविशेषणम् । तदा सागरमिति द्वितीयान्तमन्यत्पदमध्याहार्यम् । को वा तरणोपायस्तस्येत्यत्राह—तरसेति । बलेन । तपोबलसहजबलादिव्यास्त्राणामन्यतमेनेत्यर्थः । बलैर्वानरबलैरनुगैः सुग्रीवादिभिश्च सहितः ।  
+१७ ॥ तदेवाह—समुद्रमिति । अन्यत्सेतुबन्धनम् । तस्मिन्नेकस्मिन्वानरे एवंविधे एवंविधव्यापारे सति बहुभिर्वानरैः सह रामे विरुद्धे कार्ये विरुद्धं कर्तुमुद्यते सति यन्मम पुरे सैन्ये च हितं तत्सर्वं संमन्त्र्यताम् ।  
+१८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे षष्ठः सर्गः ।  
+तत्रादौ दुर्मन्त्रिणां दुर्मन्त्रमाह—इत्युक्ता इति । यतो नीतिबाह्याः, अतएवाबुद्धयस्ते राक्षसा द्विषत्पक्षस्य रामसुग्रीवादेर्बलमविज्ञाय ज्ञात्वापि मोहादविगणय्य वा प्राञ्जलयः सन्तो रावणमूचुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गुणदोषौ हिताहिते । अनिश्चित्य दैवव्यपाश्रयं त्यक्त्वा करिष्यामीत्युपक्रम्ययः कार्यमुपेक्षेत् उपेक्षेतन समाप्नुयात् ॥ १० – ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -605,6 +780,12 @@ among men."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Unwisest he who spurns delays, 
+Who counts no cost, no peril weighs,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -658,6 +839,12 @@ the resolution in thought is classified as good bad or mediocre."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Speeds to his aim, defying fate, 
+And risks his all, precipitate.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ऐकमत्यमुपागम्य शास्त्रदृष्टेन चक्षुषा ।  
@@ -701,6 +888,17 @@ view perceived by scriptures, obtain consensus and are satisfied with it."
 
 “Where ministers, having arrived at unanimity of opinion (_aikamatyam upāgamya_) through the eye of scriptural vision (_śāstra-dṛṣṭena cakṣuṣā_), remain firmly devoted to it (_mantriṇo yatra niratāḥ_), that they call supreme counsel (_tam āhur mantram uttamam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तानेव मन्त्रप्रकारानाह—ऐकमत्यमिति । शास्त्रदृष्टेन नीतिशास्त्रप्रतिपादितेन चक्षुषा नयचक्षुषा मन्त्रिणो यत्र मन्त्र ऐकमत्यमुपागम्य निरताः प्रतिष्ठितास्तं मन्त्रमुत्तममाहुः ।  
+चतुर्विधबलं रथगजतुरगपादातरूपम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तत्रैविध्यं मन्त्रेप्यतिदिशति – ऐकमत्यमिति ॥ ऐकमत्यं एकां मतिं उपागम्य । शास्त्रदृष्टेन स्वभ्यस्तशास्त्रेण । राजदन्तादित्वात्परनिपातः । तद्रूपेण चक्षुषा उपलक्षिताः मन्त्रिणः यत्रमन्त्रे निरताः तं उत्तममन्त्रमाहुः ॥ १२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -718,6 +916,24 @@ Defining middling and base counsel, Rāvaṇa urges his ministers to reach a sou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus too in counsel sages find 
+A best, a worst, a middle kind.
+
+When gathered counsellors explore 
+The way by light of holy lore,
+
+And all from first to last agree, 
+Is the best counsel of the three.
+
+Next, if debate first waxes high, 
+And each his chosen plan would try
+
+Till all agree at last, we deem 
+This counsel second in esteem.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -762,6 +978,11 @@ obtained finally by a consensus of the counselors, is called mediocre."
 
 “Where the determination of a matter (_artha-nirṇayaḥ_), even after passing through many divergent views of the ministers (_bahvīr api matīr gatvā mantriṇām_), subsequently reaches unity (_punar yatraikatāṃ prāptaḥ_), that counsel is remembered as middling (_sa mantro madhyamaḥ smṛtaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यत्र मन्त्रे । मन्त्रिणां मतयः बह्वयः बहुधा भूत्वापि । अर्थनिर्णये अर्थनिर्णयरूपफलविषये । एकतां प्राप्ता भवन्ति स मन्त्रो मध्यमः स्मृतः । नीतिज्ञैरितिशेषः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -771,6 +992,12 @@ obtained finally by a consensus of the counselors, is called mediocre."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Worst of the three is this, when each 
+Assails with taunt his fellow's speech;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -814,6 +1041,16 @@ one or the other divergent opinions and in which there is no advantage even afte
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Where debate is carried on in mutual rivalry by clinging to conflicting opinions (_anyonya-matim āsthāya yatra sampratibhāṣyate_), and even in agreement there is no real welfare (_na caikamatyē śreyo &#x27;sti_), that counsel is called base (_mantraḥ so &#x27;dhama ucyate_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतिषेधितः पराङ्मुखः कृतः । ते त्वया सर्वे लोकाः सर्वे राक्षसाः सुतोषिताः प्रीणिताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यत्र मन्त्रे । मन्त्रिभिः अन्योन्यं मतिं स्वां स्वां बुद्धिं । आस्थाय प्रधानीकृत्य । संप्रतिभाष्यते व्यवह्रियते । अनेनोत्तममन्त्रव्यावृत्तिरुक्ता । मध्यममन्त्रव्यावृत्त्यर्थमाह – न चेति । ऐकमत्ये तेषां मन्त्रिणां श्रेयश्च प्रीतिश्च नास्ति स मन्त्रोधम उच्यते ॥ १४ ॥
 </details>
 </details>
 
@@ -871,6 +1108,20 @@ rightful action. To me, this is earnestly to be done."
 
 “Therefore, O foremost of wise counsellors (_bhavanto mati-sattamāḥ_), adopt a course of action that is soundly deliberated and salutary (_sumantritaṃ sādhu kāryaṃ sampratipadyantām_); this I deem my imperative duty (_etat kṛtyaṃ mataṃ mama_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तेऽपि प्रसह्य त्वया हताः । राघवस्तु रणे तेषां वीर्यादिभिर्न समः, अतस्तद्वधे का चिन्तेति भावः ।
+
+एवं रावणं प्रशस्य तत्पुत्रं स्तुवन्ति—तिष्ठ वेति । हे महाराज, तव मनुष्यो लक्ष्यं किम्, तस्मात्त्वं तूष्णीमेव तिष्ठ । तव श्रमेण किं फलम् । वानरानेक एवेन्द्रजित्क्षपयिष्यति । महाराजेति द्विरुक्तिरादरात् ।
+
+कथमस्यैवं सामर्थ्यं तत्राहूः—अनेन चेति । माहेश्वरं महेश्वरप्रीतिकरम् । इष्ट्वा कृत्वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुमन्त्रितं सुनिश्चितं । साधु समीचीनं । कार्य संप्रतिपद्यन्तां ऐकमत्येन जानन्तु । एतत् ऐकमत्येन सुनिश्चितं कार्यं । मम कृत्यं अतिशयेन कर्तव्यम् ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -880,6 +1131,18 @@ rightful action. To me, this is earnestly to be done."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When all debate, and no consent 
+Concludes the angry argument.
+
+Consult then, lords; my task shall be 
+To crown with act your wise decree.
+
+With thousands of his wild allies 
+The vengeful Ráma hither hies;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -926,6 +1189,11 @@ for the purpose of besieging us."
 
 “For surrounded by thousands of resolute monkeys (_vānarāṇāṃ hi dhīrāṇāṃ sahasraiḥ parivāritaḥ_), Rāma is advancing upon the citadel of Laṅkā (_rāmo &#x27;bhyeti purīṃ laṅkām_) to besiege us (_asmākam uparodhakaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गतं तु गतमेव किं मन्त्रकरणे इतः किं नश्छिन्नमित्यत आह -वानराणामिति ॥ अभ्येति अभ्येष्यति । वर्तमानसामीप्ये वर्तमानवद्वा इति वर्तमाननिर्देशः । उपरोधकः उपरोद्धुं । क्रियार्थायां क्रियायां ण्वुल् ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -935,6 +1203,12 @@ for the purpose of besieging us."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With unresisted might and speed 
+Across the flood his troops will lead,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -981,6 +1255,11 @@ brother along with his army and his companions."
 
 “Clearly (_suvyaktam_), Rāghava will cross the ocean with ease (_tariṣyati... sāgaraṃ sukham_) by his fittingly matchless valor (_tarasā yukta-rūpeṇa_), together with his younger brother and his following army (_sānujaḥ sa-balānugaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवबलं सागरत्वेन रूपयति —शक्तीत्यादि । विविकीर्णानि व्याप्तानि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -991,6 +1270,12 @@ brother along with his army and his companions."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Or for the Vánar host will drain 
+The channels of the conquered main.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1046,6 +1331,20 @@ good for the city and my army."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Either he will dry up the ocean (_samudram ucchoṣayati_) or by his prowess he will contrive some other means (_vīryeṇānyat karoti vā_); in this impending conflict with the monkeys (_tasminn evaṃ-vidhe kārye viruddhe vānaraiḥ saha_), deliberate thoroughly upon all that is beneficial for my city and army (_hitaṃ pure ca sainye ca sarvaṃ sammantryatāṃ mama_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महन्महान्तम् ।
+
+पिताम-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सागरे विद्यमाने कथमस्मानुपरोत्स्यति तत्राह – तरिष्यतीति सार्ध- श्लोकः ॥ उच्छोषयति उच्छोषयिष्यति । अन्यत्सेतु- बन्धादिकं वा । करोति करिष्यति ॥ १७-१८ ॥
+
+अस्मिन् लङ्कानिरोधनरूपे कार्ये । एवंगते उक्तरीत्या प्रवृत्ते । वानरैः सह विरुद्धे विरोधे च प्राप्ते । भावे निष्ठा । पुरादिषु हितं यत्तत्सर्वं संमन्त्र्यतामित्यर्थः ॥ १९ ॥
 </details>
 </details>
 

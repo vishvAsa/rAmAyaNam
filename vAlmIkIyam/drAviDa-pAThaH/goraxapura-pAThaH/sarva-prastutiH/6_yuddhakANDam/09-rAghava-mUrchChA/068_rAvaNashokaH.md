@@ -42,6 +42,12 @@ Beholding the mighty Kumbhakarṇa slain by Rāghava, the terrified rākṣasas 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+They ran to Rávan in his hall 
+And told him of his brother's fall:
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुम्भकर्णं हतं दृष्ट्वा राघवेण महात्मना ।  
@@ -84,6 +90,11 @@ to Ravana, the king of demons (as follows):
 
 Beholding Kumbhakarṇa slain by the great-souled Rāghava (_rāghaveṇa mahātmanā_), the rākṣasas reported it to Rāvaṇa, lord of the rākṣasas (_rākṣasendrāya rāvaṇāya_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुम्भकर्णवधश्रवणेन रावणस्य प्रलापः- कुम्भकर्णमित्यादि ॥ अत्र रावणायेत्यत्र यकारो गायत्र्या अष्टादशाक्षरं । सप्तदशसहस्रश्लोका गताः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -93,6 +104,12 @@ Beholding Kumbhakarṇa slain by the great-souled Rāghava (_rāghaveṇa mahāt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Fierce as the God who rules the dead, 
+Upon the routed foe he fed;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -130,6 +147,16 @@ of monkeys and devouring some monkeys, met with death, the time's act."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O King, after routing the monkey army (_vidrāvya vānarīṃ senāṃ_) and devouring the Vānaras, that [hero] who resembled Time itself (_sa kālasaṃkāśaḥ_) has met with the work of Time (_saṃyuktaḥ kālakarmaṇā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कालसंकाशः कुम्भकर्णः । कालकर्म मृत्युः समुद्रमर्धप्रविष्टेन कबन्धरूपेण कायेनोपलक्षितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कालकर्मणा कालस्य मृत्योः कर्मणा । मरणरूपक्रिययेति यावत् । यद्वा काले कर्मणा कालकर्मणा । परिपक्चकर्मणेत्यर्थः ॥ २ ॥
 </details>
 </details>
 
@@ -216,6 +243,18 @@ the main gate of Lanka."
 
 **5:** Your brother Kumbhakarṇa, tormented by Kākutstha&#x27;s shafts (_kākutsthaśarapīḍitaḥ_), lies reduced to a limbless trunk (_agaṇḍabhūtaḥ_) and mangled (_vivṛtaḥ_), like a great tree scorched by a forest fire (_dāvadagdha iva drumaḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निकृत्तनासाकर्णत्वादिगुणेन शरीरेण शिरालक्षणेन लङ्काद्वारं रुद्ध्वा पर्वतोपमः कुम्भकर्णो रामतेजसा प्रशान्त इति पूर्वश्लोकेनान्वयः ।
+
+अगण्डभूतः । ऽअशिरःपाणिपादस्तु कबन्धोऽगण्ड उच्यतेऽ । विवृतो विवृतकायः । अवस्त्रत्वात् । दावदग्धो द्रुम इव प्रशान्त इत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रतपित्वा पराक्रम्य, एतदारभ्य श्लोकत्रयमेकान्वयम् ॥ अर्धप्रविष्टेन अर्धेन कबन्धमात्रेण प्रविष्टेन । कायेन समुद्रं रुद्ध्वा । शरीरेण उन्तमाङ्गेन । द्वारं रुद्ध्वा । लगण्डभूतः पिण्डीभूतः । लगण्डोऽजगर इत्येके । विकृतः विकृतशरीरः । रामतेजसा प्रशान्त इत्यन्वयः ॥ ३–१० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -225,6 +264,21 @@ the main gate of Lanka."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, victor for a while, at length 
+Fell slain by Ráma's matchless strength,
+
+Now like a mighty hill in size 
+His mangled trunk extended lies,
+
+And where he fell, a bleeding mass, 
+Blocks Lanká's gate tbat none may pass.'
+
+The monarch heard: his strength gave way; 
+And fainting on the ground he lay.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -280,6 +334,15 @@ While Devāntaka, Narāntaka, Triśiras, Atikāya, Mahodara, and Mahāpārśva w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Grieved at the giants' mournful tale, 
+Long, shrill was Atikáya's wail;
+
+Aud Tris'iras in sorrow bowed 
+His triple head, and wept aloud,
+</details>
+
 <details><summary>मूलम्</summary>
 
 पितृव्यं निहतं श्रुत्वा देवान्तकनरान्तकौ ।  
@@ -322,6 +385,11 @@ Atikaya were afflicted with sorrow and wept.
 
 Hearing that their paternal uncle had been slain (_pitṛvyaṃ nihataṃ śrutvā_), Devāntaka and Narāntaka, together with Triśiras and Atikāya, wept afflicted with grief (_ruruduḥ śokapīḍitāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवान्तकादयो रावणपुत्राः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -331,6 +399,12 @@ Hearing that their paternal uncle had been slain (_pitṛvyaṃ nihataṃ śrutv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Mahodar, Mahápárs'va shed 
+Hot tears and mourned their brother dead.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -375,6 +449,11 @@ actions, Mahodara and Mahaparshva (step-brothers of Kumbhakarna) were overcome w
 
 Hearing that their brother had been slain by Rāma of unwearying deeds (_rāmeṇākliṣṭakarmaṇā_), Mahodara and Mahāpārśva were overcome with sorrow (_śokākrāntau babhūvatuḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महोदरमहापार्श्वौ विमातृजौ भ्रातरौ तस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -384,6 +463,15 @@ Hearing that their brother had been slain by Rāma of unwearying deeds (_rāme�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+At length, his wandering sense restored, 
+In loud lament cried Lanká's lord:
+
+Ah chief, for might and valour famed, 
+Whose arm the haughty foeman tamed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -439,6 +527,15 @@ Then, recovering consciousness with great difficulty (_kṛcchrāt samāsādya s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Forsaking me, thy friends and all, 
+Why hast thou fled to Yama's hall?
+
+Why hast thou fled to taste no more 
+The slaughtered foeman's flesh and gore?
+</details>
+
 <details><summary>मूलम्</summary>
 
 हा वीर रिपुदर्पघ्न कुम्भकर्ण महाबल ।  
@@ -491,6 +588,12 @@ behind, you have gone by divine will to the abode of Yama the lord of death."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Ah me, my life is done to-day: 
+My better arm is lopped away.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] मम शल्यमनुद‍्धृत्य बान्धवानां महाबल ।  
@@ -532,6 +635,23 @@ me."
 
 Without drawing out the thorn [of grief] from me and our kinsmen (_mama śalyam anuddhṛtya bāndhavānām_), O mighty one, after scorching the enemy host alone (_śatrusainyaṃ pratāpyaikaḥ_), where do you go, abandoning me?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१७२ ॥ भूरिणा महता ।  
+१७३ ॥ देवलोकस्याकाशस्य । मध्ये इति शेषः । व्यभासीद्विशेषेण भाति स्म ।  
+१७४ ॥ प्रबुद्धपद्मप्रतिमैरिव प्रबुद्धपद्मस्वरूपैरिव, अतो नेवशब्दवैयर्थ्यम् । इष्टभागिनमिष्टप्राप्तिमन्तम् ।  
+१७५ ॥ कदाचन न कदाप्यजयवन्तम् ।  
+१७६ ॥ अत्र दिनद्वयेन कुम्भकर्णोत्थानम्, ततः सप्तमवासरे वध इति भाद्रपदपूर्णिमायांमेतद्वध इति पाद्मसंमतिपूर्वकमग्रे स्फुटीभविष्यति ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे सप्तषष्टितमः सर्गः ।  
+६७ ॥ कुम्भकर्णमिति ।  
+२ ॥ मुहूर्तं प्रतपित्वा विक्रम्य ।  
+बान्धवानां च शल्यमनु-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मम बान्धवानां च शल्यं शोकमित्यर्थः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -541,6 +661,12 @@ Without drawing out the thorn [of grief] from me and our kinsmen (_mama śalyam 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whereon in danger I relied, 
+And, fearless, Gods and fiends defied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -585,6 +711,11 @@ when I had no fear of celestials and ogres, has fallen down."
 
 Truly I exist no more today (_idānīṃ khalv ahaṃ nāsmi_), since this right arm of mine (_dakṣiṇo&#x27;yaṃ bhujaḥ_) has fallen—relying upon which (_samāśritya_) I never feared gods or asuras!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुरासुरात् सुरासुरेभ्यः ॥ १२-१५ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -602,6 +733,12 @@ Rāvaṇa marvels that Kumbhakarṇa, who withstood Indra's thunderbolt, has fal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+How could a shaft from Ráma's bow 
+The matchless giant overthrow,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -656,6 +793,12 @@ an image of fire that was to destroy the world, was killed by Rama today in batt
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Whose iron frame so strong of yore 
+The crushing bolt of Indra bore?
+</details>
+
 <details><summary>मूलम्</summary>
 
 यस्य ते वज्रनिष्पेषो न कुर्याद् व्यसनं सदा ।  
@@ -708,6 +851,12 @@ You upon whom even the crashing stroke of the thunderbolt (_vajraniṣpeṣaḥ_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This day the Gods and sages meet 
+And triumph at their foe's defeat.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -765,6 +914,12 @@ Stationed in the sky together with the sages (_sārdham ṛṣibhir gagane sthit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+This day the Vánar chiefs will boast 
+And, with new ardour fired, their host
+</details>
+
 <details><summary>मूलम्</summary>
 
 ध्रुवमद्यैव संहृष्टा लब्धलक्षाः प्लवङ्गमाः ।  
@@ -807,6 +962,11 @@ and now itself will ascend the inaccessible door-ways of Lanka here from all sid
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Surely this very day the exultant monkeys (_saṃhṛṣṭāḥ plavaṃgamāḥ_), having gained their opening (_labdhalakṣāḥ_), will scale the impregnable gateways of Laṅkā (_durgāṇi laṅkādvārāṇi_) on every side.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लब्धलक्षाः लब्धावसराः ॥ १६–१७ ॥
 </details>
 </details>
 
@@ -871,6 +1031,24 @@ I have no use for sovereignty (_rājyena nāsti me kāryam_); what shall I do wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+In fiercer onset will assail 
+Our city, and the ramparts scale.
+
+What care I for a monarch's name, 
+For empire, or the Maithil dame?
+
+What joy can power and riches give, 
+Or life that I should care to live,
+
+Unless this arm in mortal fray 
+The slayer of my brother slay?
+
+For me, of Kumbhakarna reft, 
+Death is the only solace left;
+</details>
+
 <details><summary>मूलम्</summary>
 
 यद्यहं भ्रातृहन्तारं न हन्मि युधि राघवम् ।  
@@ -914,6 +1092,11 @@ death, but in no case this useless life which has no meaning."
 
 If I do not slay Rāghava, the slayer of my brother (_bhrātṛhantāram_), in battle, surely death is preferable for me (_nanu me maraṇaṃ śreyaḥ_), and not this futile life (_na cedaṃ vyarthajīvitam_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भ्रातृहन्तारं न हन्मि यदि तदा इदं व्यर्थजीवितं श्रेयःनच । नैवेत्यर्थः । किंतु मरणमेव श्रेयो नन्विति संबन्धः ॥ १८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -931,6 +1114,12 @@ Remorseful for having spurned the righteous Vibhīṣaṇa's salutary counsel, R
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And I will seek, o'erwhelmed with woes, 
+The realm to which my brother goes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1040,6 +1229,12 @@ For the gods, beholding me who formerly wronged them (_dṛṣṭvā pūrvāpak�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Ah me ill-minded, not to take 
+His counsel when Vibhíshan spake
+</details>
+
 <details><summary>मूलम्</summary>
 
 तदिदं मामनुप्राप्तं विभीषणवचः शुभम् ।  
@@ -1083,6 +1278,11 @@ ignorance, have come true."
 
 Now that salutary counsel of Vibhīṣaṇa (_vibhīṣaṇavacaḥ śubham_) has overtaken me (_mām anuprāptam_)—that [counsel] of the great-souled one which, out of ignorance (_yad ajñānāt_), I did not accept!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भ्रातृनिति बहुवचनं पूजार्थ ॥ १९ – २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1092,6 +1292,12 @@ Now that salutary counsel of Vibhīṣaṇa (_vibhīṣaṇavacaḥ śubham_) ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When he this evil day foretold 
+My foolish heart was overbold:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1135,6 +1341,11 @@ shameful."
 
 Ever since this dreadful destruction (_vināśo&#x27;yaṃ dāruṇaḥ_) of Kumbhakarṇa and Prahasta arose (_kumbhakarṇaprahastayoḥ samutpannaḥ_), Vibhīṣaṇa&#x27;s words put me to shame (_māṃ vrīḍayati_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुम्भकर्णप्रहस्तयोरयं दारुणो विनाशः यावत् यदा समुत्पन्नः ततआरभ्य विभीषणवचो मां व्रीडयतिपीडयतीत्यर्थः ॥ २२ – २५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1144,6 +1355,12 @@ Ever since this dreadful destruction (_vināśo&#x27;yaṃ dāruṇaḥ_) of Kum
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I drove my sage adviser hence, 
+And reap the fruits of mine offence.'
+</details>
 
 <details><summary>मूलम्</summary>
 

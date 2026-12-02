@@ -64,6 +64,26 @@ Prompted by Aṅgada's inquiry, the foremost monkey chieftains—from Gaja and G
 
 Then, having heard the speech of Aṅgada (_aṅgadavacaḥ_), all those bulls among monkeys (_vānararṣabhāḥ_) spoke forth there in due order (_yathākramam_) their respective vigour in leaping (_gatau samutsāham_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । गतौ गमनविषये । स्वं स्वं स्वकीयं स्वकीयम् उत्साहमूचुरिति सम्बन्धः ॥ ४।६५।१,२ ॥
+
+ऽआबभाषे गजस्तत्र प्लवेयं दशयोजनम्ऽ इत्यादिना गजादीनां दशयोजनमात्रविषयस्वस्वप्लवनशक्तिकथनं न वास्तवम् । "भूतले सागरे वापि शैलेषूपवनेषु च । पातालस्यापि वा मध्ये न ममाच्छिद्यते गतिः" इति सुग्रीवसन्निधौ वानरयूथपैः स्वस्वशक्तेः प्रख्यापितत्वात् "नहि वो गमने सङ्गः कदाचित्कस्यचित् क्वचित् । ब्रुवध्वं यस्य या शक्तिर्गमने प्लवर्गषभाः ।" इत्यङ्गदेन यूथपान्प्रति सन्निहितपूर्वसर्गे विधानाच्च । तर्हि प्लवेयं दशयोजनमित्यादिना किमर्थं स्वस्वप्लवनशक्तिन्यूनतामुक्तवन्त इति चेत्? सत्यम्, अधिकशक्तियुक्ता अप्येते रावणाधिष्ठितलङ्काप्रवेशः सीतान्वेषणं च दुष्करमिति मत्वा तादृशकार्यसाधकस्य वीरस्य हनुमतः प्रोत्साहनार्थं तथोक्तवन्त इति सर्वं समञ्जसम् ॥ ४।६५।३,४ ॥
+
+चत्वारिंशत्पञ्चाशच्छब्दयोर्द्वितीयार्थे प्रथमा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अङ्गदवचनश्रवणानन्तरकालिकं वानरकर्तृकस्वस्वपराक्रमवचनमुपक्रमते अथेति ।  
+अङ्गदवचः श्रुत्वा गजादयः सर्वे वानरर्षभाः गतौ गमने स्वस्वं समुत्साहं  
+यथाक्रममूचुः । श्लोकद्वयमेकान्वयि ॥ ४।६५।१,२ ॥
+
+गमनोक्तिक्रममाह आबभाष इत्यादिभिः । तत्र तेषु वानरेषु मध्ये दशयोजनं  
+प्लवेयमेकवारोत्प्लुत्यादशयोजनं स्वभावतो गच्छामीत्यर्थः । गजः तन्नामा  
+आबभाषे एवमुत्तरेष्वप्यर्थो बोध्यः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -170,6 +190,21 @@ over twenty yojana-s..." [4-65-3]
 
 Gaja spoke forth (_ābabhāṣe_) there: “I could leap (_plaveyam_) ten _yojanas_ (_daśayojanam_).” Gavākṣa said: “I shall go (_gamiṣyāmi_) twenty _yojanas_ (_yojanāni viṃśatim_).”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सङ्गः प्रतिहतिः । ब्रुवध्वमित्यार्षो निर्देशः ।  
+२४ ॥ इति श्रीगोविन्दराज॰ श्रीरामा॰ मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने चतुःषष्टितमः सर्गः ।  
+६४ ॥ ततोऽङ्गदवच इत्यादि । गतौ गमनविषये । यद्यपि गजादयोऽपि ज्ञात योजनलङ्घने शक्ताः, "भूतले सागरे वापि शैलेषु च वनेषु च । पातालस्यापि मध्ये वा न ममाच्छिद्यते गतिः । " इति सुग्रीवसन्निधौ वानरयूथपैः स्वस्वशक्तेः ख्यापितत्वात् "नहि वो गमने सङ्गः कदाचित्कस्यचित्कचित्" इति पूर्व मङ्गदोक्तेश्च । तथापि रावणाधिष्ठितलङ्काप्रवेशसीतान्वेषणादिकं दुष्करमन्येनेति तत्साधकहनुमत्प्रोत्साहनाय तथोक्तवन्त इति ध्येयम् ॥ १-९ ॥ रामानु०-स्वं नहि व इति । सङ्गः प्रतिहतिः । ब्रुवध्वमिति निर्देशः छान्दसः ।  
+२४ ॥ इति श्रीमहे० श्रीरामायणतत्त्वदीपिका० किष्किन्धाकाण्डव्याख्यायां चतुःषष्टितमः सर्गः ।  
+६४ ॥ तत इति । गतौ गमनविषये । स्वं स्वं स्वकीयं स्वकीयम् उत्साहमूचुरिति सम्बन्धः ।  
+ऽआवभाषे गजस्तत्र प्लवेयं दशयोजनम्ऽ इत्यादिना गजादीनां दशयोजनमात्रविषयस्वस्वप्लवनशक्तिकथनं न वास्तवम् । "भूतले सागरे वापि शैलेषूपवनेषु च । पातालस्यापि वा मध्ये न ममाच्छिद्यते गतिः" इति सुग्रीवसन्निधौ वानरयूथपैः स्वस्वशक्तेः प्रख्यापितत्वात् "नहि वो गमने सङ्गः कदाचित्कस्य चित् कचित् । ब्रुवध्वं यस्य या शक्तिर्गमने प्लवगर्षभाः ॥ " इत्यनेन यूथपान्पप्राति सन्निहितपूर्वसर्गे विधानाच्च । तर्हि प्लवेयं दशयोजनमित्यादिना किमर्थं स्वस्वप्लवन
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आबभाषे गजस्तत्र प्लवेयं दशयोजनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -200,6 +235,22 @@ Gaja spoke forth (_ābabhāṣe_) there: “I could leap (_plaveyam_) ten _yojan
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The monkey Śarabha spoke to those monkeys there: “O leapers (_plavaṅgamāḥ_), I shall go thirty _yojanas_ (_triṃśataṃ yojanānām_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्रिंशदित्यर्थे त्रिंशतमित्यार्षम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गवयो वानरस्तत्र वानरांस्तानुवाच ह ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+योजनानां विंशतिं गमिष्यामीति गवाक्ष आह । शरभ इति । त्रिंशतं गमिष्यामीति  
+शरभ आह त्रिंशतमित्यार्षमिति भट्टाः
 </details>
 </details>
 
@@ -235,6 +286,11 @@ _________________
 
 The monkey Ṛṣabha spoke to those monkeys there: “I shall go forty _yojanas_ (_catvāriṃśad yojanānām_); of this there is no doubt (_na saṃśayaḥ_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ऋषभ इति । ऋषभः चत्वारिंशत् उवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -265,6 +321,11 @@ The monkey Ṛṣabha spoke to those monkeys there: “I shall go forty _yojanas
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Gandhamādana of great splendour (_mahātejāḥ_) said to the monkeys: “I shall go fifty _yojanas_ (_yojanānāṃ pañcāśat_); of this there is no doubt.”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वानरानिति । गन्धमादनः पञ्चाशत् अब्रवीत्
 </details>
 </details>
 
@@ -305,6 +366,16 @@ Mainda, Dvivida, and Suṣeṇa pledge sixty, seventy, and eighty yojanas respec
 
 Then the monkey Mainda spoke to those monkeys there: “I am able to leap (_plavitum utsahe_) up to sixty _yojanas_ (_yojanānāṃ paraṃ ṣaṣṭim_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मैन्दस्तु वानरस्तत्र वानरांस्तानुवाच ह ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मैन्द इति । मैन्दः षष्टिमाह
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -335,6 +406,16 @@ Then the monkey Mainda spoke to those monkeys there: “I am able to leap (_plav
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon Dvivida of great splendour (_mahātejāḥ_) replied (_pratyabhāṣata_) there: “I shall go seventy _yojanas_ (_saptatiṃ yojanāni_); there is no doubt (_na saṃdehaḥ_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततस्तत्र महातेजा द्विविदः प्रत्यभाषत ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । द्विविदः सप्ततिं प्रत्यभाषत
 </details>
 </details>
 
@@ -401,6 +482,21 @@ eighty yojana-s..." [4-65-4]
 
 And Suṣeṇa of great splendour, possessed of strength (_sattvavān_) and best of monkeys (_kapisattamaḥ_), [said]: “I pledge (_pratijāne &#x27;ham_) eighty _yojanas_ in my stride (_parākrame_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततो ऽङ्गदवच इत्यादि । गतौ गमनविषये । यद्यपि गजादयो ऽपि शतयोजनलङ्घने  
+शक्ताः, "भूतले सागरे वा ऽपि शैलेषु च वनेषु च । पातालस्यापि मध्ये वा न  
+ममाच्छिद्यते गतिः ।" इति सुग्रीवसन्निधौ वानरयूथपैः स्वस्वशक्तेः  
+ख्यापितत्वात् "नहि वो गमने सङ्गः कदाचित्कस्यचित्क्वचित्" इति  
+पूर्वमङ्गदोक्तेश्च । तथापि रावणाधिष्ठितलङ्काप्रवेशसीतान्वेषणादिकं  
+दुष्करमन्येनेति तत्साधकहनुमत्प्रोत्साहनाय तथोक्तवन्त इति ध्येयम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुषेण इति । सुषेणः "अशीतिं प्रतिजाने" इति प्रत्यभाषतेत्यनुकर्षः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -455,6 +551,22 @@ about their jumping capacities, has informed them in this way. [4-65-10]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 While they were speaking (_teṣāṃ kathayatām_) there, the oldest among them (_vṛddhatamas teṣām_), Jāmbavān, having shown due respect (_anumānya_) to them all, replied.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेषां कथयतां तत्र सर्वांस्ताननुमान्य च ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तेषां कथयतां तेषु कथयत्सु
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेषामिति । कथयतां तेषां मध्ये वृद्धतमः जाम्बवान् तान् कथयतः सर्वान्  
+अनुमान्य सत्कृत्य प्रत्यभाषत
 </details>
 </details>
 
@@ -577,6 +689,26 @@ yojana-s, undoubtedly... [4-65-13]
 
 **13:** “Learn (_nibodhata_) what speed is ours at the present time (_sāmprataṃ kālam_): I shall go ninety _yojanas_ (_navatiṃ yojanānām_), of this there is no doubt.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गतिपराक्रमः गत्यतिशय इति यावत् । पारम् अन्तम्
+
+तर्हि उपेक्षणीयं किम्? नेत्याह किंत्विति । तत्र हेतुमाह यदर्थमिति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रतिभाषणप्रकारमाह पूर्वमिति । येषामस्माकं कश्चित् यत्किंचित् परिमितः  
+गतिपराक्रमः पूर्वमासीत् ते वयं वयसः पारं वृद्धत्वमित्यर्थः, अनुप्राप्ताः  
+। एतेन इदानीं गतिपराक्रमस्य अल्पत्वं सूचितम्
+
+किमिति । एवमनेन प्रकारेण गते वयसि व्यतीते ऽपि यदर्थमुद्दिश्य कपिराजो  
+रामश्च कृतनिश्चयौ तत्कार्यमुपेक्षितुमनादर्तुं न शक्यम्
+
+सांप्रतमिति । सांप्रतं कालं संप्रतिकाले या गतिः गमनसामर्थ्यं तां निबोधत  
+। बोध्यमेवाह योजनानां नवतिं गमिष्यामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -656,6 +788,22 @@ Vairocana... [4-65-15]
 
 **15:** “In former times (_pūrvam_), at the sacrifice of Virocana&#x27;s son [Bali] (_vairocane yajñe_), the all-powerful, eternal Lord [_Viṣṇu_] (_prabhaviṣṇuḥ sanātanaḥ_) was circumambulated by me (_mayā pradakṣiṇīkṛtaḥ_) as He strode the three strides (_kramamāṇas trivikramam_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्रिविक्रमं त्रयाणां विक्रमाणां पादविन्यासानां समाहारस्त्रिविक्रमम् । क्रममाणः सनातनः प्रभविष्णुः पूर्वं मया प्रदक्षिणीकृत इति सम्बन्धः । अनेन ब्रह्माण्डप्रदक्षिणमुक्तं भवति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तानिति । तान् उक्तस्वगमनपरिमाणान् हरिश्रेष्ठान् जाम्बवानिदमब्रवीत् ।  
+तद्वचनाकारमाह गमने मे पराक्रमः एतावदेव नासीत् अधिक आसीत्, इत्यर्थः
+
+तदाधिक्यमेवाह मयेति । पूर्वं वैरोचने विरोचनसुतानुष्ठिते यज्ञे  
+त्रिविक्रमं शीघ्रं त्रिलोकीगमनवत् यथा भवति तथा क्रममाणः वर्धमानचरणेन सह  
+गच्छन् प्रभविष्णुः सर्वत्र व्याप्तः सनातनो विष्णुः मया प्रदक्षिणीकृतः,  
+एतेन स्वस्याप्रतिहतगमनवत्त्वं सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -707,6 +855,12 @@ soldier of misfortune, though my energy in youth was unmatchable and unsurpassab
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “That same I am now old (_idānīm ahaṃ vṛddhaḥ_) and slow of stride in leaping (_plavane mandavikramaḥ_); whereas in youth (_yauvane_), my strength at that time was peerless and supreme (_apratimaṃ param_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । यस्य मे अप्रतिमम् उपमारहितं तद्बलमासीत् सो ऽहमिदानीं वृद्धः अत  
+एव प्लवने मन्दविक्रमो ऽस्मीति शेषः
 </details>
 </details>
 
@@ -760,6 +914,13 @@ that much endeavour that task will be unaccomplished..." So said Jambavanta to m
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Now, today, only so much (_etāvad eva_) is possible for me in going of my own accord (_gamane svataḥ_); and by merely this much, the accomplishment of this task (_kāryasyāsya saṃsiddhiḥ_) will not come to pass.”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+संप्रतीति । संप्रति अस्मिन् काले स्वतो गमने एतावत्पूर्वोक्तमेव शक्यं  
+सामर्थ्यमस्तीति शेषः, अतः एतावता अस्य सीतादर्शनरूपस्य कार्यस्य सिद्धिर्न  
+भविष्यति
 </details>
 </details>
 
@@ -817,6 +978,14 @@ nature and behaviour 'nearly' equals that of gorillas, chimps, or even monkeys.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the wise great monkey Aṅgada (_prājño mahākapiḥ_), having shown due honour (_anumānya_) to Jāmbavān, spoke a reply of noble import (_uttaram udārārtham_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथानन्तरमुदारार्थं विपुलार्थकम् उत्तरं श्रेष्ठमिदं वचः महाकपिं  
+जाम्बवन्तमनुमान्य अङ्गदो ऽब्रवीत् । ऋक्षाणामपि कपिजातिविशेषात् न  
+सामानाधिकरण्यविरोधः । आकपिं कपिमभिव्याप्य महः पूजा यस्येत्यर्थो वा  
+महांश्चासौ अकपिः कपिसदृशः ऋक्ष इत्यर्थः, तमिति वा
 </details>
 </details>
 
@@ -878,6 +1047,18 @@ whether I am capable of coming back or not, it is indefinite... [4-65-19]
 
 “I myself shall go this great hundred of _yojanas_ (_yojanānāṃ śataṃ mahat_); yet whether I shall have the strength to return or not (_nivartane tu me śaktiḥ syān na vā_) is not certain (_na niścitam_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह अहमिति । एतत्सागरसंबन्धि योजनानां शतमहं महत्प्रशंसनीयं यथा  
+भवति तथा गमिष्यामि निवर्तने तु मे शक्तिः स्यात् न वा इति न निश्चितम् ।  
+एतेन स्वकर्तृकराक्षसकर्मकजये संशयो ध्वनितः समुद्रान्तरेषु मध्ये मध्ये  
+गिरिद्वीपानां सत्त्वात् एतादृशभयङ्करराक्षसैरासेवितत्वाच्च  
+नान्यदिग्गतवानराणामेवं विचार इत्यूह्यम् । किंचेदं स्वस्य वीर्याणां  
+न्यूनत्वेन वर्णनं हनुमत्पराक्रमदर्शनविषयकोत्कटेच्छया बोध्यम् । अत एव  
+"त्वद्वीर्यं द्रष्टुकामा हि सर्वा वानरवाहिनी" इति  
+वक्ष्यमाणजाम्बवद्वाक्यं सानुकूलम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -930,6 +1111,31 @@ traversal... [4-65-20]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 To that foremost of monkeys Jāmbavān, skilled in speech (_vākyakovidaḥ_), spoke: “Your power in going (_gamane śaktis tava_) is well known, O best of monkeys and bears (_haryṛkṣasattama_)!
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नेत्याह-किंत्विति । तत्र हेतुमाह यदर्थमिति ॥ १२-१४ ॥ त्रिविक्रमम् त्रयाणां विक्रमाणां पादविन्यासानां समाहारस्त्रिविक्रमम् । क्रमाणः सनातनः प्रभविष्णुः पूर्वं मया प्रदक्षिणीकृत इति सम्बन्धः । अनेन ब्रह्माण्डप्रदक्षिणमुक्तं भवति ॥ ॥ १५-१८ ॥ ऽतमुवाच हरिश्रेष्ठो जाम्बवान्वाक्यकोविदःऽ हरिश्रेष्ठ इति जाम्बवतो व्यपदेशो हरिसाधर्म्यात, अल्पमन्तरम् ऋक्षाणां हरीणां च अत एवासौ हर्यृक्षसत्तमे त्यङ्गदं सम्बोधयति । सजातीयस्य हि निर्धारणं भवति "न निर्धारणे" इति षष्ठी समासस्य निषेधेपि मुनिप्रयोगात्साधुत्वम् सप्तमीसमासो वा ।  
+काममिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ज्ञायत इति । हर्यृक्षसत्तमेति । ऋक्षत्वं वानरावान्तरजातिः, अतः  
+सुग्रीवादेः ऋक्षराजत्वमिति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऽतमुवाच हरिश्रेष्ठो जाम्बवान्वाक्यकोविदःऽ हरिश्रेष्ठ इति जाम्बवतो व्यपदेशो हरिसाधर्म्यात्, अल्पमन्तरम् ऋक्षाणां हरीणां च अत एवासौ हर्यृक्षसत्तमेत्यङ्गदं सम्बोधयति । सजातीयस्य हि निर्धारणं भवति "न निर्धारणे" इति षष्ठीसमासस्य निषेधे ऽपि मुनिप्रयोगात्साधुत्वम् सप्तमीसमासो वा ॥ ४।६५।१९,२० ॥
+
+काममिति । भवान् योजनानां शतं सहस्रं वा गन्तुं प्रतिनिवर्तितुं च कामं शक्तः । तथापि एष विधिः भृत्यैः स्वामिप्रस्थापनं नोच्यते न विधीयते हि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । वाक्यकोविदो जाम्बवान् तमङ्गदमुवाच । तद्वचनाकारमाह हे  
+हर्यृक्षसत्तम तव गमने शक्तिर्ज्ञायते अस्माभिरिति शेषः
 </details>
 </details>
 
@@ -986,6 +1192,44 @@ and come back... but this method of our sending you is uncanonical... [4-65-21]
 
 “Granted (_kāmam_), you are able to go and return even a hundred thousand _yojanas_ (_śatasahasraṃ vā yojanānām_); yet this course of action is not prescribed (_nahy eṣa vidhir ucyate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विषादो दोषवत्तर इत्यस्य विवरणम्-विषादो हन्तीत्यादि ।  
+१३ ॥ अनुमान्याभिपूज्य ।  
+१४ ॥ सत्यसंधं सत्या संधा सीताप्रत्यर्पणप्रतिज्ञा यस्य तादृशम् ।  
+२० ॥ व्यपदेशकुले विगतोऽपदेशः कलङ्को यस्मात्तादृशे कुले । पूजिता राज्ञा महाबलत्वेन सत्कृताः ।  
+२१ ॥ सङ्गः प्रतिबन्धः । ब्रुवध्वं ब्रूध्वम् ।  
+२२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे चतुःषष्टितमः सर्गः ।  
+६४ ॥ अथेति ।  
+पराक्रमे गमने ।  
+१० ॥ स्म । स्मः इत्यर्थः ।  
+११ ॥ एवंगते कृच्छ्रप्राप्तौ । यदर्थं कृतनिश्चयावस्मत्प्रतिष्ठिततयैतद्विषये कृतनिश्चयौ ।  
+१२ ॥ सांप्रतं कालं संप्रति काले ।  
+१६ ॥ एतावता प्लवनेन ।  
+२० ॥ काममिति । शतसहस्रमपि योजनानां गन्तुं त्वं कामं समर्थः, तथापि स्वामिनस्तवैष विधिः प्लवनं न युक्तमित्युच्यते । अस्माभिरिति शेषः । इममेवार्थं प्रपञ्चयति-योजनानामिति । शतसहस्रमिति शेषः । गन्तुं प्रतिनिवर्तितुं च शक्त इत्यर्थः ।  
+२१ ॥ प्रेषयिता स्वामी न प्रेष्यः । प्रेष्यैरिति शेषः ।  
+२२ ॥ भवान्कलत्रम् । कलत्रवद्दृढस्नीयत्वबुद्ध्या यावत्स्वप्राणबलं परिपाल्य इत्यर्थः । स्वामिभावे स्वामित्वे । एतेन लोके कलत्रस्य भर्ता संसारव्यवहारविषये आज्ञाप्यस्तत्प्रभुत्वं च कलत्रस्येति दर्शितम् । तस्मात्स्वामी सैन्यस्य कलत्रवत्परिपाल्यः । स्वामिना च कलत्रेण भर्तेव सैन्यमाज्ञाप्यम् । एषा गतिः । लोकस्येति शेषः ।  
+२३ ॥ तदेव स्पष्टमाह-तस्मात्कलत्रवदिति ।  
+२४ ॥ नयो निश्चयः । गुणा गुणभूताः । अप्रधानभूता इति यावत् । तादृशाः फलोदयाः फलोत्पत्तयः सिद्ध्यन्ति ।  
+२५ ॥ साधनपदस्यैव व्याख्या-हेतुरिति ।  
+२६ ॥ गुरुर्युवराजत्वात् ।  
+२८ ॥ यद्यहं न गमिष्यामि, अन्यश्च न गमिष्यति, तदा पुनर्मरणमेव ज्याय इति भावः ।  
+२९ ॥ तस्य धीमतो
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+काममिति । भवान् योजनानां शतं सहस्रं वा गन्तुं प्रतिनिवर्तितुं च कामं  
+शक्तः । एष विधिः भृत्यैः स्वामिप्रस्थापनं नोच्यते न विधीयते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ज्ञानमेवाह काममिति । योजनानां शतसहस्रं शतं सहस्रं वा गन्तुं  
+प्रतिनिवर्तितुं च कामं यथेच्छं भवान् शक्तः तथापि एषः भवन्मात्रोत्प्लवः  
+विधिर्न उच्यते अस्माभिरिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1038,6 +1282,23 @@ fly-jumper, all of these people are assignable by you... [4-65-22]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For the master (_svāmī_), who is the sender forth (_preṣayitā_), must never on any account be sent forth (_na preṣyaḥ kathaṃcana_), O dear one (_tāta_); all this host here is to be commanded by you (_bhavatāyaṃ janaḥ sarvaḥ preṣyaḥ_), O best of leapers!
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तदेव विवृणोति-नहीति ।  
+तदेव विवृणोतिनहीति । हे तात ! प्रेषयिता स्वामी । कथञ्चन केन प्रकारेणापि प्रेष्यो नहि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदेव विवृणोति नहीति । हे तात प्रेषयिता स्वामी । कथञ्चन केन प्रकारेणापि प्रेष्यो नहि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विध्यभावमेव द्योतयन्नाह नहीति । हे तात प्रेषयिता प्रेषणशीलः स्वामी  
+प्रेष्यः कथंचन न अतः सर्वो ऽयं जन एव भवता प्रेष्यः
 </details>
 </details>
 
@@ -1097,6 +1358,19 @@ The word kalatra meaning 'that which need be protected,' has other meanings like
 
 “You, established in the station of lord (_svāmibhāve vyavasthitaḥ_), are our sheltered consort (_kalatram asmākam_); the commander is the sheltered treasure (_kalatram_) of an army—such is the way of the world (_gatir eṣā_), O scorcher of foes!
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भवानिति । कलत्रं रक्षणीयं वस्तु । एषा गतिः लोकस्थितिरित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भवानिति । स्वामिभावे स्वामित्वे व्यवस्थितो भवान् अस्माकं कलत्रं रक्ष्यः  
+किंच कं सुखं लाति ददाति तदेव त्रं रक्षाकर्तृं सुखदाता त्राता चेत्यथः,  
+सामान्ये नपुंसकम् । एवं सैन्यस्य स्वामी सेनाधीशः कलत्रम् अर्थद्वयं  
+पूर्ववत् । एषा गतिः महतां पन्थाः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1148,6 +1422,19 @@ Angada, you are always to be protected like anything that needs safeguarding... 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Moreover, of this undertaking you are the very root (_bhavān mūlam_), O tamer of enemies; therefore, O dear one, like a wife (_kalatravat_), you must always be protected (_pratipālyaḥ sadā bhavān_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कलत्रं रक्षणीयं वस्तु ॥ २३-२३ ॥ रामानु०-तस्मात् कलत्रवत्तात प्रतिपाल्यः इति पाठः ।  
+भवानिति । कलत्रं रक्षणीयं वस्तु । एषा गतिः लोकस्थितिरित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अपीति । एतस्य सीतान्वेषणरूपस्य कार्यस्य भवानेव मूलं तस्माद्धेतोः भवान्  
+कलत्रवत् सदा प्रतिपाल्यः । किंच कलत्रयोः सुखदानत्राणयोर्वत् स्थैर्यं  
+यस्मिन् तत्संबोधनम् । वन्ध्यावद्बवयोरैक्यम्
 </details>
 </details>
 
@@ -1213,6 +1500,19 @@ yield fruits... [4-65-25]
 
 “The root of an enterprise must be guarded (_mūlam arthasya saṃrakṣyam_)—this is the policy of those who know affairs (_kāryavidāṃ nayaḥ_); for when the root exists (_mūle hi sati_), all virtues yielding fruit (_guṇāḥ sarve phalodayāḥ_) are accomplished.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गुणाः पुष्पफलोदयाः इति सम्यक् ।  
+एतस्य कार्यस्य समुद्रलङ्घनस्य । अर्थस्य प्रयोजनस्य । उक्तार्थमर्थान्तरन्यासेनाह मूले हीति । वृक्षस्य चेति शेषः ॥ २४-२७ ॥ यदीति । नान्ये गमिष्यन्तीति व्यत्ययः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मूलरक्षणं शिष्टा? प्रमाणयति मूलमिति । मूले द्रव्यादौ सति फलोदयाः  
+प्रमोदादिफलप्रापकाः सर्वे गुणाः रूपादयः सिध्यन्ति अतः अर्थस्य कार्यस्य  
+मूलं रक्ष्यमेषः कार्यविदां नयः नीतिः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1269,6 +1569,20 @@ searching Seetha... [4-65-26]
 
 “Therefore you are the instrument of this task (_asya kāryasya sādhanam_), O one of true valour (_satyavikrama_); endowed with wisdom and prowess (_buddhivikramasampannaḥ_), you are the cause [of success] here (_hetur atra_), O scorcher of foes!
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एतस्य कार्यस्य समुद्रलङ्घनस्य । अर्थस्य प्रयोजनस्य । उक्तार्थमर्थान्तरन्यासेनाह मूले हीति । वृक्षस्य चेति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निगमयति तदिति । बुद्धिविक्रमसंपन्नो गुर्वादिर्भवान् अस्य कार्यस्य साधनं  
+साधयिता अत एव हेतुरस्तीति शेषः, अत एव भवन्तमाश्रित्य अर्थसाधने वयं  
+समर्थाः । श्लोकद्वयमेकान्वयि ॥ ४।६५।२६,२७ ॥
+
+उक्तेति । जाम्बवन्तमुत्तरं वाक्यमङ्गद उवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1321,6 +1635,11 @@ our task..." So said Jambavanta to Angada. [4-65-27]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For you are both our elder and the son of our elder (_guruś ca guruputraś ca_), O best of monkeys; relying upon you (_bhavantam āśritya_), we are capable of accomplishing the purpose (_arthasādhane_).”
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदीति । नान्ये गमिष्यन्तीति व्यत्ययः । गतिसामर्थ्याभावादित्यर्थः
 </details>
 </details>
 
@@ -1426,6 +1745,12 @@ to undertake self-immolation once again, isn't it! [4-65-29]
 
 “If I myself do not go (_yadi nāhaṃ gamiṣyāmi_), nor any other bull among monkeys (_nānyo vānarapuṅgavaḥ_), then surely we must once again undertake this fast unto death (_prāyopaveśanam_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह यदीति । यदि अहं न गमिष्यामि अन्यो वा नरपुङ्गवो वा न  
+गमिष्यति तर्हि अस्माभिः पुनः प्रायोपवेशनं कार्यम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1478,6 +1803,17 @@ without fulfilling the bidding of that resolute king of monkeys Sugreeva... [4-6
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For without having fulfilled the command (_akṛtvā saṃdeśam_) of that wise lord of monkeys [Sugrīva], on going back there too (_tatrāpi gatvā_) I do not see the preservation of our lives (_prāṇānāṃ na paśye parirakṣaṇam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्रापि गत्वा प्राणानां पश्यामि परिरक्षणम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्र हेतुमाह नहीति । हरिपतेः सुग्रीवस्य संदेशमकृत्वा असंसाध्य तत्र  
+सुग्रीवसमीपे गत्वा प्राणानां परिरक्षणं न पश्ये पश्यामि
 </details>
 </details>
 
@@ -1542,6 +1878,17 @@ our going to Kishkindha trespassing his bidding is as good as our entering into 
 
 “For that monkey [Sugrīva] is the supreme lord (_harir īśvaraḥ_), both in grace and in extreme wrath (_prasāde cātyarthakope ca_); having transgressed his command (_atītya tasya saṃdeśam_), destruction would befall us upon returning (_vināśo gamane bhavet_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कोपे च हरिरीश्वरः इति सम्यक् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह स इति । हरिः सुग्रीवः प्रसादे कोपे च ईश्वरः समर्थः  
+तस्य संदेशमतीत्य अकृत्वा गमने सति विनाशो भवेत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1596,6 +1943,13 @@ Angada said to Jambavanta. [4-65-32]
 
 “Since this matter stands thus (_tat tathā_), there is no other course (_na bhavaty anyathā gatiḥ_) for this task; therefore you yourself, who perceive the true meaning of things (_dṛṣṭārthaḥ_), ought to reflect deeply (_saṃcintayitum arhati_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । तत् तस्मात् हेतोः अस्य सीतादर्शनरूपस्य कार्यस्य अन्यथा  
+असिद्धिर्यथा न भवति तथा दृष्टार्थः विज्ञातसकलपदार्थः अत एव गतिराश्रयो  
+भवानेव तत् कर्तव्यं संचिन्तयितुमर्हति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1648,6 +2002,11 @@ Jambavanta advised him in this best sentence to Angada. [4-65-33]
 
 Thus answered then by Aṅgada, that heroic bull among leapers (_plavagarṣabhaḥ_), Jāmbavān, thereupon spoke this supreme word (_uttamaṃ vākyam_) to Aṅgada:
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । अङ्गदेन प्रत्युक्तो जाम्बवान् अङ्गदं प्रोवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1699,6 +2058,13 @@ motivate him who achieves success of this mission of searching Seetha... [4-65-3
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O hero, not the least part of this task of yours shall suffer loss (_na kiṃcit parihāsyate_); behold, I am rousing (_saṃcodayāmi_) this one here who shall accomplish the task (_yaḥ kāryaṃ sādhayiṣyati_)!”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह तस्येति । यस्ते कार्यं साधयिष्यति तमेनं हनुमन्तमेषो ऽहं  
+संचोदयामि अतस्ते कार्यस्य किंचित् अङ्गं न परिहास्यते गमिष्यति  
+नङ्क्ष्यतीत्यर्थः
 </details>
 </details>
 
@@ -1791,6 +2157,30 @@ raavaNasya balam j~naatvaa tiire nada nadii pateH | skaanda puraaNa*
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then that foremost hero among monkeys [Jāmbavān] roused (_saṃcodayāmāsa_) none other than Hanumān (_hanumantam eva_), the foremost hero among monkeys (_haripravīram_), famous (_pratītam_) and best of leapers (_plavatāṃ variṣṭham_), who was seated comfortably apart (_ekāntam āśritya sukhopaviṣṭam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमत्किष्किन्धाकाण्डे  
+पञ्चषष्टितमः सर्गः ॥ ६५ ॥
+
+तत इति । प्रतीतं प्रख्यातम्
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने पञ्चषष्टितमः सर्गः ॥ ६५ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । प्रतीतं प्रख्यातम् । सुखोपविष्टं प्रकृतकार्यस्यानन्यसाद्ध्यत्वात्स्वस्य सुकरत्वाच्चेति भावः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां पञ्चषष्टितमः सर्गः ॥ ६५ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । प्रतीतमतिविश्वस्तं प्लवतां वरिष्ठं हनुमन्तं हरिवीरो जाम्बवान्  
+संचोदयामास
 </details>
 </details>
 

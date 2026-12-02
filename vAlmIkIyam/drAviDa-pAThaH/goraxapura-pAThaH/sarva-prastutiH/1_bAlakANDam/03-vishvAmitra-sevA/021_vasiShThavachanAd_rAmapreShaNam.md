@@ -43,6 +43,19 @@ Incensed by Daśaratha’s faltering retraction, Sage Viśvāmitra rebukes the m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Hearing those words of Daśaratha’s composed of letters faltering with affection, Kuśika’s son, stirred up with anger, answered the monarch, saying,
+</details>
+
+<details><summary>Griffith</summary>
+
+While thus the hapless monarch spoke, 
+Paternal love his utterance broke.
+
+Then words like these the saint returned.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तच्छ्रुत्वा वचनं तस्य स्नेहपर्याकुलाक्षरम् ।  
@@ -87,6 +100,30 @@ Hearing that speech of his, whose syllables were choked and faltering with pater
 
 **Rāma Varmā (_Tilaka_)** and **Govindarāja (_Bhūṣaṇa_)** gloss _snehaparyākulākṣaram_ as speech whose syllables faltered with paternal affection (_putrasnehena paryākulāni gadgadāni skhalanti akṣarāṇi yasmin_). On v. 2, **Tilaka** highlights the semantic repetition (_āvṛtti_) in _viparyayaḥ_: this breach of promise (_pratijñāhānirūpaḥ_) is unworthy of the Rāghavas because it brings ruin (_kulasyāsya viparyayo nāśaḥ_), while **Śiromaṇi** cites _saṃbhāvitasya cākīrtir maraṇād atiricyate_.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं रामप्रेषणवृत्तान्तव्याकुलं राजानं वसिष्ठः प्रतिबोधयति एकविंशे  
+तच्छ्रुत्वेति । स्नेहेन पुत्रस्नेहेन पर्याकुलानि स्खलन्ति अक्षराणि  
+यस्मिन्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तच्छ्रुत्वेति । स्नेहेन पुत्रस्नेहेन पर्याकुलानि स्कलन्ति अक्षराणि यस्मिन्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राजवचनश्रवणानन्तरकालिकं वृत्तमाह तदिति । स्नेहपर्याकुलाक्षरं  
+परमप्रीतिहेतुकसङ्कलिताक्षरविशिष्टं तस्य दशरथस्य तद्रामगमनाभावप्रतिपादकं  
+वचनं श्रुत्वा समन्युः क्रोधविशिष्टः कौशिकः महीपतिं दशरथं प्रत्युवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं स्नेहपाशात् प्राप्तमह्वानर्थं राजानमन्वर्थपुरोहितस्त्रायत इत्यावेद्यते--तच्छ्रुत्वेत्यादि । स्नेहेन पर्याकुलानिगद्गदान्यक्षराणि यस्मिन् तत्तथा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -96,6 +133,16 @@ Hearing that speech of his, whose syllables were choked and faltering with pater
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having promised me first, you endeavour to renounce that promise of yours. This surely is unworthy of a descendant of Raghu, and this can bring destruction upon the dynasty.
+</details>
+
+<details><summary>Griffith</summary>
+
+And fury in his bosom burned:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -202,6 +249,32 @@ Hearing that speech of his, whose syllables were choked and faltering with pater
 
 “Having first promised the object of my request (_pūrvam arthaṃ pratiśrutya_), you now wish to abandon your solemn pledge (_pratijñāṃ hātum icchasi_)! This reversal (_viparyayaḥ_) is unworthy of the Rāghavas and brings ruin upon this royal house.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अयं विपर्ययः प्रतिज्ञाहानिरूपो राघवाणामयुक्तः । यतोऽयमस्य कुलस्य विपर्ययो नाशः । विपर्ययपदावृत्तिर्बोध्या ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पूर्वमिति । विपर्ययः प्रतिश्रुतार्थत्यागः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदुक्तिमाह पूर्वमित्यादिभिः । पूर्वमर्थं याचितं प्रतिश्रुत्य दास्यामीति  
+प्रतिज्ञाय प्रतिज्ञां हातुं त्यक्तुं त्वमिच्छसि । अयं प्रतिज्ञात्यागः  
+राघवाणां कुलस्य राघवकुलोद्भवस्य अयुक्तः अनुचितः । तत्र हेतुः यतः  
+प्रतिज्ञात्यागादस्य तव विपर्ययः मिथ्यावादित्वं स्यात् । एतेन  
+सत्यवादिकुले ऽयं मिथ्यावादी उत्पन्नः इति तवाकीर्तिर्भवितेति सूचितम् ।  
+तेन ऽसम्भावितस्य चाकीर्तिर्मरणादतिरिच्यतेऽ इत्यादिन्यायेनातिदुःखं  
+भवितेति बोधितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अर्थमिति । प्रार्थितार्थमित्यर्थः । अयं विपर्यय इति । प्रतिज्ञाहानिरूपो ऽयं विपर्ययः राघवाणामस्य कुलस्यायुक्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -211,6 +284,29 @@ Hearing that speech of his, whose syllables were choked and faltering with pater
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+If, O king, in acting thus, you have acted properly, I will then repair to the place whence I had come. O Kākutstha’s descendant false in promise, do you attain happiness, being surrounded by your friends.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Didst thou, O King, a promise make, 
+And wishest now thy word to break?
+
+A son of Raghu's line should scorn 
+To fail in faith, a man forsworn.
+
+But if thy soul can bear the shame 
+I will return e'en as I came.
+
+Live with thy sons, and joy be thine, 
+False scion of Kakutstha's line.'
+
+As Vis'vámitra, mighty sage, 
+Was moved with this tempestuous rage,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -263,6 +359,30 @@ Hearing that speech of his, whose syllables were choked and faltering with pater
 
 All three commentators identify _mithyāpratijñaḥ ... sukhī bhava_ as biting irony (_viparītalakṣaṇayoktiḥ_, **Tilaka**; _vyaṅgyoktiḥ_, **Govindarāja**). Why did the gods fear Viśvāmitra’s wrath in v. 4? **Govindarāja** and **Tilaka** recall his creation of a rival cosmos for Triśaṅku: “What will he do now?” (_pūrvaṃ kopenānyathākṛtajagad ayaṃ kiṃ kariṣyatīti bhayam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदीदं प्रतिज्ञाहानिरूपं क्षमं युक्तम् । इदं तत्फलं च यदि क्षमं सह्यं तदा यथागतं गमिष्यामि । मिथ्यावादी त्वं सुहृद्वृतः सुखी भवेति विपरीतलक्षणयोक्तिः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदिति । इदं प्रतिश्रुतार्थकरणम्, ते क्षमं युक्तं यदि सुखी भवेति व्यङ्ग्योक्तिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदीति । हे राजन् यदीदमकीर्त्तिजनितं दुःखं ते तव क्षमं सह्यं तर्हि  
+यथागतमागतमनतिक्रम्य गमिष्यामि । राममगृहीत्वैव स्वाश्रमं यास्यामीत्यर्थः  
+। हे काकुत्स्थ मिथ्याप्रतिज्ञः सबान्धवः बान्धवसहितः सुखी भव । एतेन  
+सत्यप्रतिज्ञत्वत्यागे ते दुःखमेव भविष्यतीति ध्वनितम् । तेन रामं देहीति  
+बोधितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इदमिति । कुलानुचितार्थानुष्ठानमित्यर्थः । मिथ्याप्रतिज्ञाइत्यादिः व्यङ्ग्योक्तिः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -272,6 +392,17 @@ All three commentators identify _mithyāpratijñaḥ ... sukhī bhava_ as biting
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And when the intelligent Viśvāmitra was exercised with wrath, the entire earth began to tremble, and the gods even were inspired with awe.
+</details>
+
+<details><summary>Griffith</summary>
+
+Earth rocked and reeled throughout her frame, 
+And fear upon the Immortals came.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -318,6 +449,32 @@ When that prudent sage Vishvamitra is thus enwrapped in fury, then the whole ear
 
 As the wise Viśvāmitra was thus seized with wrath (_roṣaparītasya_), the entire earth trembled (_cacāla vasudhā kṛtsnā_), and a great fear arose among the gods (_devānāṃ ca bhayaṃ mahat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धीमत इत्यत्र रोषं दृष्ट्वेति शेषः । जगदन्यथाकरणसमर्थोऽयमद्य क्रुद्धः किं करिष्यतीति देवानां भयम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्य कोपपरीतस्येति सप्तम्यर्थे षष्ठी
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । रोषपरीतस्य क्रोधयुक्तस्य धीमतः धैर्यविशिष्टस्य विश्वामित्रस्य  
+कृत्स्ना निखिला वसुधा पृथिवी चचाल चकम्पे । अत एव सुरान्भयं विवेश । एतेन  
+विश्वामित्रस्य प्रभावातिशयः सूचितः । तेनास्मन्मित्रीभूतदशरथोपरि कोपे  
+ऽस्मदुपरि अपि विश्वामित्रकोपो भविष्यतीति देवभये हेतुः सूचितः । चशब्दो  
+हेत्वर्थे । पृथिव्याः कम्पनं पृथिव्यभिमानिदेवभियेति बोध्यम् । धीमत  
+इत्यनेन राज्ञे भयदानार्थमेव कोपवत्ताप्रीतिः, नतु वास्तवः कोप इति  
+ध्वनितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+धीमत इति । रोषं दृष्ट्वेति शेषः । सुरा भयं विविशुरिति । जगदन्यथाकृतिसमर्थो ऽयमद्य च क्रुद्धः किं करिष्यतीति भयम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -327,6 +484,20 @@ As the wise Viśvāmitra was thus seized with wrath (_roṣaparītasya_), the en
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And knowing that the entire universe was in trepidation, that mighty saint, the sedate Vasiṣṭha of excellent vows, said these words to the king.
+</details>
+
+<details><summary>Griffith</summary>
+
+But Saint Vas'ishtha, wisest seer, 
+Observant of his vows austere,
+
+Saw the whole world convulsed with dread, 
+And thus unto the monarch said:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -373,6 +544,28 @@ Perceiving that the entire universe had grown utterly terrified (_trastarūpaṃ
 
 **Śiromaṇi** notes that _dhīmataḥ_ hints that Viśvāmitra’s wrath was a pedagogical display to sober the king (_rājñe bhayadānārtham eva kopavattvapratītiḥ_). Intervening to calm the crisis, Vasiṣṭha calls Daśaratha _sākṣād dharma ivāparaḥ_—a second Dharma incarnate (_dṛḍhāroparūpakam_, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्रस्तरूपमतिशयेन त्रस्तम् । जगत्त्रैलोक्यम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्रस्तेति । त्रस्तरूपम् अतिशयेन त्रस्तम् । जगत् त्रैलोक्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्रस्तेति । महान् ईश्वरेश्वरपूज्यः ऋषिः सर्वज्ञः सुव्रतः  
+ईश्वरेश्वररामोपदेशरूपव्रतविशिष्टः धीरः निश्चलचित्तः स वसिष्ठः सर्वं जगत्  
+त्रस्तरूपं विज्ञाय वाक्यमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+त्रस्तरूपंभीतस्वरूपं । जगत्त्रिस्रोतोमात्रं । धीरःनिर्भयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -382,6 +575,17 @@ Perceiving that the entire universe had grown utterly terrified (_trastarūpaṃ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Born in the line of Ikṣvāku, you are the very second self of virtue. And endowed with patience, and auspicious, and observing excellent vows, you ought not to renounce virtue.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Thou, born of old Ikshváku's seed, 
+Art Justice' self in mortal weed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -421,6 +625,35 @@ Perceiving that the entire universe had grown utterly terrified (_trastarūpaṃ
 
 “Born in the lineage of the Ikṣvākus, you are like a second Dharma incarnate before our eyes (_sākṣād dharma ivāparaḥ_). Endowed with fortitude (_dhṛtimān_), noble vows (_suvrataḥ_), and royal majesty (_śrīmān_), you ought not to abandon _dharma_ (_na dharmaṃ hātum arhasi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+साक्षाद्धर्म इव । इवशन्द एवार्थे । दृढारोपं रूपकमिदम् ।
+
+२२ ॥ स त्विति । वीर्यमादत्ते । नाशयतीत्यर्थः । अतस्तत्सङ्ग्रामाद्वैमुख्यमपि न दोषायेति भावः । तस्य बलैर्मारीचादिभिः ।  
+२३ ॥ हे मुनिश्रेष्ठ, सबलः ससैन्यः । मम पुत्रैः सहितो वा भवानपि तेन योद्धुं न शक्त इत्यनुषङ्गः । अस्तु वा कथंचिद्भवतस्तथा सामर्थ्यम्, पुत्रं तु सर्वथा न दास्यामीत्याह—कथमपीत्यादि । अमरप्रख्यममरतुल्यरूपमेव । न त्वमरमिति तात्पर्यम् । नैव दास्यामीत्यन्वयः ।  
+२४ ॥ अतिदुःखितोक्तित्वात्तस्य पुत्रकशब्दयोः पौनरुक्त्यं न दोषः । पुत्रकमित्यनुकम्पायां कन् । अदाने हेत्वन्तरमप्याह—अथेत्यादि । यतः सुन्दोपसुन्दपुत्रौ कालोपमौ यमतुल्यौ मारीचसुबाहू दैत्यकुलजसुन्दोपसुन्दाभ्यां यक्षकन्यायां जातत्वेनागस्त्यशापेन चातिक्रूरतमौ राक्षसत्वं प्राप्तौ यतस्तौ यज्ञविघ्नकरौ अतः सुतं नैव दास्यामीत्यन्वयः ।  
+२६ ॥ अन्यथा भवता ममानयने । अनुनेष्यामि । रामाग मनायेति शेषः ।  
+२७ ॥ प्रतीति । सुहुतः प्रथमं शुष्कसमिद्भिर्हुतः पश्चादाज्यसिक्तोऽग्निरिवेति योजना । उज्ज्वलितो रोषज्वालारूपचित्तवृत्तियुक्तः ।  
+२८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे विंशः सर्गः ।  
+तदिति । स्नेहेन पुत्रस्नेहेन पर्याकुलानि गद्गदान्यक्षराणि यस्मिंस्तत्तस्य वचनं श्रुत्वेत्यन्वयः ।  
+स्वधर्मं
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+साक्षाद्धर्म इव, इवशब्द एवार्थे, दृढारोपं रूपकमिदम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वाक्यमेवाह इक्ष्वाकूणामित्यादिभिः । इक्ष्वाकूणां कुले जातः  
+प्रादुर्भूतः, अत एव अपरः सर्वश्रेष्ठः साक्षात् प्रत्यक्षो धर्म इव,  
+धृतिमान् धैर्यविशिष्टः, अत एव सुव्रतः अत्यक्तव्यसङ्कल्पविशिष्टः  
+सत्यप्रतिज्ञ इत्यर्थः अत एव श्रीमान् सर्वसम्पत्तिविशिष्टः त्वं धर्मं  
+नित्यसत्यप्रतिज्ञत्वरूपं स्वस्वभावं हातुं त्यक्तुं नार्हसि योग्योसि ।  
+धर्माधिक्यं बोधयितुं तत्तया निर्देशः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -438,6 +671,23 @@ Vasiṣṭha warns that breaking a pledged word destroys all merit of Vedic sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The descendant of Raghu is famed over the three worlds as righteous-souled. Do you maintain your habit of adhering to promise; for it does not behove you to act unrighteously,
+</details>
+
+<details><summary>Griffith</summary>
+
+Constant and pious, blest by fate, 
+The right thou must not violate.
+
+Thou, Raghu's son, so famous through 
+The triple world as just and true,
+
+Perform thy bounden duty still, 
+Nor stain thy race by deed of ill
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -490,6 +740,40 @@ Vasiṣṭha warns that breaking a pledged word destroys all merit of Vedic sacr
 
 All three commentators gloss _svadharmam_ (v. 7) as fidelity to one’s pledged word (_satyapratijñatvam_) and define _iṣṭāpūrta_ (v. 8): _iṣṭam_ is Vedic sacrifice culminating in the _Aśvamedha_ (_iṣṭam aśvamedhānto yāgaḥ_), while _pūrtam_ is public philanthropy. **Govindarāja** cites the Smṛti: _vāpīkūpataḍāgādipratiṣṭhāsetubandhanam / annapradānam ārāmaḥ pūrtam ity abhidhīyate_. Their _vadhaḥ_ means the total loss and fruitlessness of those merits (**Tilaka**, **Govindarāja**).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्रिषु लोकेषु विख्यातो धर्मात्मा इति राघवः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्रिष्विति । धर्मात्मेति गुणाभाव आर्षः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निषेधमुखेन धर्मः स्वीकर्त्तव्य इत्युक्त्वा एव तदत्र विधिमुखेनाह  
+त्रिष्विति । त्रिषु ऊर्ध्वाधोमध्येषु लोकेषु धर्मात्मा इति विख्यातः राघवः  
+रघुकुलप्रादुर्भूतः स्वधर्मं नित्यसत्यप्रतिज्ञत्वरूपं स्वस्वभावं  
+प्रतिपद्यस्व संस्मर । अतः अधर्मं  
+नित्यसत्यप्रतिज्ञत्वरूपस्वस्वभावविरोधिस्वभावं वोढुमङ्गीकर्त्तुं नार्हसि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+त्रिषु लोकेषु विख्यातो धर्मात्मा इति राघवः ।
+
+स्वधर्मं प्रतिपद्यस्व नाधर्मं वोढुमर्हसि ॥ ७ ॥
+
+संश्रुत्यैवंकरिष्यामीत्यकुर्वाणस्य राघव
+
+इष्टापूर्तवधो भूयात् तस्माद्रामं विसर्जय ॥ ८ ॥
+
+धर्म इवापर इति । इतः पूर्वमिति शेषः । धर्मात्मा इतीति असन्धिश्छान्दसः । स्वधर्मंसत्यप्रतिज्ञत्वम् ॥ ७ ॥
+
+अकुर्वाणस्येति । प्रतिज्ञातार्थमननुतिष्ठत इत्यर्थः । इष्टंअश्वमेधान्तयागः, पूर्तंवापीकूपतडाकादिप्रतिष्ठा, तयोर्वधःनाशः भूयात् । भवेदिति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -499,6 +783,20 @@ All three commentators gloss _svadharmam_ (v. 7) as fidelity to one’s pledged 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+If having promised, I will do so, you do not act up to your word, the merit you have achieved by digging tanks, shall come to naught, therefore do you renounce Rama!
+</details>
+
+<details><summary>Griffith</summary>
+
+If thou have sworn and now refuse 
+Thou must thy store of merit lose.
+
+Then, Monarch, let thy Ráma go, 
+Nor fear for him the demon foe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -544,6 +842,34 @@ In some Vedic rituals activates for social service are undertaken, and they are
 
 “For one who has promised, ‘I shall do so’ (_pratiśrutya kariṣyeti_), yet fails to fulfill his spoken word (_uktaṃ vākyam akurvataḥ_), the merit of all his Vedic sacrifices and charitable public works is destroyed (_iṣṭāpūrtavadho bhūyāt_); therefore, send Rāma forth (_tasmād rāmaṃ visarjaya_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इष्टमश्वमेधान्तयागः, आपूर्तं वापीकूपादिनिर्माणम्, तद्व्र्वस्तफलनाशः । भूयाद्भवेत् । भविष्यतीति यावत् । करिष्ये इति प्रतिश्रुत्य प्रतिज्ञाय । संधिरार्षः । उक्तं वाक्यमकुर्वतोऽननुतिष्ठतः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संश्रुत्येति । एवं करिष्यामीति संश्रुत्य तथा ऽकुर्वाणस्येत्यर्थः ।  
+इष्टमश्वमेधान्तो यागः । पूर्तं वाप्यादिनिर्माणम् । तदुक्तं  
+"वापीकूपतडागादिप्रतिष्ठासेतुबन्धनम् । अन्नप्रदानमारामः पूर्तमित्यभिधीयते  
+॥ " इति तयोर्वधः निष्फलत्वम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+संश्रुत्येति । इष्टापूर्तवधो भूयात् इष्टं यागदेवतार्चनादिकम्, पूर्तं वापीकूपतटाकादिनिर्माणादिकम्, तयोर्वधः निष्फलत्वम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+संश्रुत्येति । हे राघव रघुकुलप्रादुर्भूत दशरथ एवं करिष्यामीति संश्रुत्य  
+प्रतिज्ञाय अकुर्वाणस्य प्रतिज्ञातार्थमकुर्वतस्तव इष्टापूर्त्तवधः  
+इष्टमश्वमेधपर्यन्तयागः आपूर्त्तं वापीकूपतडागादिनिर्माणं तयोर्वधः  
+निष्फलत्वं भूयात्स्यात् । तस्मान्निष्फलत्वभयाद्रामं विसर्जय प्रेषय ।  
+ऽप्रतिश्रुत्य करिष्येति उक्तं वाक्यमकुर्वतःऽ इति भट्टसम्मतः पाठः ।  
+करिष्येति सन्धिरार्ष इति तैरुक्तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -553,6 +879,20 @@ In some Vedic rituals activates for social service are undertaken, and they are
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Accomplished or not accomplished in weapons, the Rākṣasas cannot bear him protected by Kuśika’s son, like ambrosia, by flaming fire.
+</details>
+
+<details><summary>Griffith</summary>
+
+The fiends shall have no power to hurt 
+Him trained to war or inexpert,
+
+Nor vanquish him in battle field, 
+For Kus'ik's son the youth will shield.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -605,6 +945,45 @@ In heaven an unapproachable firewall encircles the vessel of ambrosia protecting
 
 **Govindarāja** and **Śiromaṇi** explain _jvalanenāmṛtaṃ yathā_ via the _Mahābhārata_ (_Ādiparvan_), where the gods’ _amṛta_ is guarded by a blazing wheel of fire (_agnicakrarakṣitatvaṃ bhārate vyaktam_), while _kṛtāstram akṛtāstraṃ vā_ intimates Rāma’s innate mastery of weapons (_rāmasya nityakṛtāstratvaṃ dhvanitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कृतास्त्रं शिक्षितास्त्रम् । शक्ष्यन्ति सहिष्यन्ते । प्रधर्षयितुमिति शेषो वा । अग्निना रक्षितममृतमिवेत्युपमा । अनेन पुत्रविपत्तिभीत्यपनयः ।
+
+न केवलं विश्वामित्रकृतसंरक्षणेनैव रामस्य दुर्धर्षत्वम्, किंतु स्वतोऽपीत्याह रामविश्वामित्रयोः श्लिष्टवर्णनेन-एष इति । एष रामो विश्वामित्रश्च । रामपक्षे विद्याधिकः सहजज्ञानशक्तिः । तपसो मननादेः परायणं प्राप्यः । विश्वामित्रपक्षे तपस आश्रयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कृतेति । कृतास्त्रं शिक्षितास्त्रं न शक्ष्यन्ति धर्षितुमिति शेषः ।  
+ज्वलनेन अग्निचक्रेण । ऽअमृतमग्निचक्रेण सुरक्षितम्ऽ इति भारते व्यक्तम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कृतास्त्रमिति । कृतास्त्रम्, शिक्षितास्त्रम् । न शक्ष्यन्ति न प्रसहिष्यन्ति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामदानावश्यकत्वमुक्त्वा रामो राक्षसान् जेतेति बोधयन्नाह कृतास्त्रमिति ।  
+कृतास्त्रं शिक्षितास्त्रोपलक्षितास्त्रशस्त्रमकृतास्त्रं वा कुशिकपुत्रेण  
+विश्वामित्रेण गुप्तं
+
+रक्षितमेनं रामं स्ववशीकर्त्तुमिति शेषः । राक्षसाः न शक्ष्यन्ति । तत्र  
+दृष्टान्तः ज्वलनेनाग्निचक्रेण गुप्तममृतं यथा अमृतस्य अग्निचक्ररक्षितत्वं  
+भारते व्यक्तम् । कृतास्त्रमकृतास्त्रं वेत्यनेन रामस्य नित्यकृतास्त्रत्वं  
+ध्वनितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ पुत्रविपत्तिभीतिमपनयतिकृतेत्यादि । शक्ष्यन्तीति । प्रधर्षितुमिति शेषः
+
+कुत एवं प्रभावः कुशिकपुत्रस्येत्यतः--एष इत्यादि । परं च तत् अयनंआस्पदं तथा । नातो ऽधिकः क्कचित्तपस्वी भूतो भावी वेति यावत्
+
+अस्त्रानिति पुल्लिङ्गश्छान्दसः । एनंएतदवगतमस्त्रसमूहम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -614,6 +993,20 @@ In heaven an unapproachable firewall encircles the vessel of ambrosia protecting
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This one is Virtue incarnate: this one is the foremost of those possessing prowess.
+</details>
+
+<details><summary>Griffith</summary>
+
+He is incarnate Justice, he 
+The best of men for bravery.
+
+Embodied love of penance drear, 
+Among the wise without a peer.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -665,6 +1058,20 @@ In heaven an unapproachable firewall encircles the vessel of ambrosia protecting
 
 On vv. 10–11, **Tilaka** reveals a _śleṣa_ (_rāmaviśvāmitrayoḥ śliṣṭavarṇanena_) whereby _eṣaḥ_ applies simultaneously to Rāma (innately omniscient, _sahajajñānaśaktiḥ_, and the goal of _tapas_, whom no bound soul, _anyaḥ pumān_, fully knows) and to Viśvāmitra (the abode of asceticism and master of the missile-host denoted by _enam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राज्ञो भयनिवृत्तये विश्वामित्रमाहात्म्यमाह एष इति । परायणं परमस्थानम् ।  
+एतत्सदृशः को ऽपि तपस्वी नास्तीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विश्वामित्रकोपाभासनिवृत्तये तन्माहात्म्यं बोधयन्नाह एष इत्यादिभिः । एषः  
+विश्वामित्रः विग्रहवान् शरीरधारी धर्मः, एषः वीर्यवतां वरः श्रेष्ठः, एषः  
+विद्याधिकः, तपसः परायणं च । एतेन सर्वऋषिभ्यः अयं विशेषऋषिरिति  
+व्यतिरेकालङ्कारो व्यक्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -674,6 +1081,13 @@ On vv. 10–11, **Tilaka** reveals a _śleṣa_ (_rāmaviśvāmitrayoḥ śliṣ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This one surpass all others in learning, and is the refuge of asceticism.
+
+This one is congnizant of all that exist in the three worlds furnished with mobile and immobile things;—but others do not know him,—nor yet shall know him hereafter.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -714,6 +1128,32 @@ On vv. 10–11, **Tilaka** reveals a _śleṣa_ (_rāmaviśvāmitrayoḥ śliṣ
 
 “He knows all the manifold celestial missiles (_eṣo ’strān vividhān vetti_) across the three worlds with all their moving and unmoving beings; no other man knows them as he does (_nainam anyaḥ pumān vetti_), nor shall any ever know them hereafter (_na ca vetsyanti kecana_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रामपक्षेऽन्यः पुमान् । अविद्यावृतः पुमानित्यर्थः । विश्वामित्रपक्ष एनमस्त्रगणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एष इति । अस्त्रानिति पुल्ँलिङ्गत्वमार्षम् । सचराचर इत्यनेन सामस्त्यं  
+गम्यते । एनम् एतदवगतमस्त्रसमूहम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+न केवलं विश्वामित्रकृतसंरक्षणेनैवास्य रघुनाथस्य दुष्प्रसहत्वम्, किन्तु स्वरूपपर्यालोचनयापीत्याह एष विग्रहवानिति । एषः रामभद्रः वीर्यवतां वर इत्यनेन सहजं वीर्यं तस्यैवोक्तं भवति । एष विद्याधिक इत्यनेन सहजज्ञानशक्तिः प्रतिपादिता । परायणं परमप्राप्यम्, तपसः विविदिषासाधनत्वात् "तमेतं वेदानुवचनेन बाह्मणा विविदिषन्ति यज्ञेन दानेन तपसा ऽनाशकेन" इति श्रुतेः । एषो ऽस्त्रान् विविधान् वेत्तीत्यनेन सर्वेश्वरस्य भूतलावतारसमये तदीयानि दिव्यायुधान्यपि सहैवागतानिति गम्यते । तथा च वक्ष्यति "शरा नानाविधाकारा धनुरायतविग्रहम् । अनुव्रजन्ति काकुत्स्थं सर्वे पुरुषविग्रहाः ॥ " इति। "नैनमन्यः पुमान् वेत्ति" इत्यत्र "सहैव सन्तं न विजानन्ति देवाः" इत्यदिश्रुतिः प्रमाणम्। ऽन च वेत्स्यन्तिऽ इत्यनेन न विदुश्चेति गम्यते। यद्वा एवं सहजप्रभावे वर्णितेऽपि पुत्रबुद्ध्या तिरोहितरघुनाथप्रभावापरिज्ञानात् दशरथस्य प्रत्ययो नोत्पद्यत इति विचार्य राज्ञो भयनिवृत्तिं राघवस्य भविष्यच्छ्रेयःप्राप्तिं च हृदि निधाय गोप्तुर्विश्वामित्रस्यापि रक्षणसामर्थ्यमुपपादयितुमाह एष विग्रहवानित्यादिना। एषः विश्वामित्रः। देवादयोऽपि न वेत्स्यन्तीति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एष इति । सचराचरे चराचरसहिते त्रैलोक्ये विविधानस्त्रान् एषः विश्वामित्रो  
+वेत्ति । अन्यः मदतिरिक्तः पुमान् एवं वर्णितगुणविशिष्टं न वेत्ति । अत एव  
+न केचन वेत्स्यन्ति । आगमशास्त्रस्यानित्यत्वादिडभावः । चो हेतौ ।  
+अस्त्रानिति लिङ्गव्यत्यय आर्षः । किञ्च एनं  
+विश्वामित्रज्ञानविषयीभूतास्त्रशस्त्रसमूहमन्यो विश्वामित्रभिन्नः पुमान् न  
+वेत्ति । अन्यत्समानम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -723,6 +1163,20 @@ On vv. 10–11, **Tilaka** reveals a _śleṣa_ (_rāmaviśvāmitrayoḥ śliṣ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And neither the gods, nor the saints, nor the immortals, nor the Rākṣasas, nor the foremost of Gandharvas and Yakṣas, nor the Kinnaras, nor the mighty Serpents can know him.
+</details>
+
+<details><summary>Griffith</summary>
+
+Full well he knows, great Kus'ik's son, 
+The arms celestial, every one,
+
+Arms from the Gods themselves concealed, 
+Far less to other men revealed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -762,6 +1216,22 @@ On vv. 10–11, **Tilaka** reveals a _śleṣa_ (_rāmaviśvāmitrayoḥ śliṣ
 
 “Neither the gods, nor any of the sages, nor the immortals, nor the rākṣasas, nor the chiefs of the gandharvas and yakṣas together with the kinnaras and great serpents (_sakinnaramahoragāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+केचनेत्युक्तं प्रपञ्चयति न देवा इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वेदनकर्त्तृत्वाभाववतः विशिष्य बोधयन्नाह नेति । देवादयो न विदन्तीत्यर्थः  
+। नर्षय इति पाठान्तरम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+केचनेत्यस्यैव प्रपञ्चः--नैवं देवा इत्यादि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -779,6 +1249,17 @@ Vasiṣṭha recounts the divine lineage of the hundred celestial missiles—bor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And formerly while the descendant of Kuśika was ruling his kingdom, Śiva conferred upon him the highly famous sons of Kṛśāśva in the shane of all weapons.
+</details>
+
+<details><summary>Griffith</summary>
+
+These arms to him, when earth he swayed, 
+Mighty Kris'ás'va, pleased, conveyed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -826,6 +1307,40 @@ Vasiṣṭha recounts the divine lineage of the hundred celestial missiles—bor
 
 Explaining how Viśvāmitra possesses missiles unknown even to the gods, Vasiṣṭha traces both their paternal excellence (_pitṛprāśastyam_, v. 13) as sons of Prajāpati Kṛśāśva and their maternal excellence (_mātṛprāśastyam_, v. 14) as grandsons of Prajāpati Dakṣa (_prajāpatisutāsutāḥ_). **Tilaka** and **Śiromaṇi** supply _śivena_ with _dattāḥ_ (Lord Śiva bestowed them upon Kauśika during his royal reign), while **Govindarāja** supplies _kṛśāśvena_ and glosses _paramadhārmikāḥ_ as “never touching or serving a sinful wielder” (_pāpinam aspṛśanta ity arthaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु देवाय्रनवगतसर्वास्त्रप्राप्तिऋर्षेः कथमित्यत आह-सर्वेति । कृशाश्वः प्रजापतिश्वेकः । ऽपरमधार्मिकाःऽ इति पाठे परमधार्मिकप्रतिष्ठावन्त इत्यर्थः । एतेनापि दुर्लभत्वं ध्वनितम् । दत्ताः । शिवेनेति शेषः । प्रशासति । प्रशास्ति स्मेत्यर्थः । शबार्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वाविदितं कथमयं वेत्तीत्यत्राह सर्वेति । कृशाश्वः प्रजापतिष्वेकः ।  
+परमधार्मिकाः परमधर्मनिष्ठाः, पापिनमस्पृशन्त इत्यर्थः । दत्ताः कृशाश्वेन  
+। प्रशासति प्रशास्ति, अयमिति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सर्वास्त्राणीति । प्रशासति प्रशास्तीत्यर्थः । तदा दत्ताः शिवेनेति शेष
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विश्वामित्रस्य देवाद्यवेद्यशस्त्रादिवेदितृत्वे कारणं बोधयन्नाह  
+सर्वास्त्राणीति । सर्वास्त्राणि
+
+परमधार्मिकाः अधर्मसंसर्गशून्याः कृशाश्वस्य प्रजापतेः पुत्राः पुत्रत्वं  
+प्राप्तास्ते सर्वे यदायं विश्वामित्रो राज्यं प्रशासति तदा कौशिकाय  
+विश्वामित्राय पुरा पूर्वं प्रथममित्यर्थः, दत्ताः शिवेनेति शेषः । प्रथमं  
+विश्वामित्राय दत्ता इत्यनेन तत्काले तद्देवाद्यविद्यमानत्वं ध्वनितम् ।  
+तेन ऋषेः परममहत्वं व्यक्तम् । गणकार्यस्यानित्यत्वात् शपो लुगभावः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ननु कथं देवाद्यनवगतसर्वास्त्रप्राप्तिः ऋषेर्विश्वामित्रस्येत्यतःसर्वास्त्राणीत्यादि । कृशाश्वःप्रजापतिष्वेकः । परमधार्मिकाःप्रतिष्ठावन्त इति यावत् । एतेन पापिदुर्लभत्वं सूचितम् । प्रशासतीति बहुवचनं छान्दसं । प्रशासतस्तस्येति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -835,6 +1350,20 @@ Explaining how Viśvāmitra possesses missiles unknown even to the gods, Vasiṣ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Those sons of Kṛśāśva were the offspring of Prajāpati’s daughters.
+</details>
+
+<details><summary>Griffith</summary>
+
+Kris'ás'va's sons they are indeed, 
+Brought forth by Daksha's lovely seed,
+
+Heralds of conquest, strong and bold, 
+Brilliant, of semblance manifold.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -879,6 +1408,31 @@ Explaining how Viśvāmitra possesses missiles unknown even to the gods, Vasiṣ
 
 “Those sons of Kṛśāśva, born of the two daughters of Prajāpati Dakṣa (_prajāpatisutāsutāḥ_), assume manifold forms (_naikarūpāḥ_), possess immense valor (_mahāvīryāḥ_), blaze with splendor (_dīptimantaḥ_), and bring unfailing victory (_jayāvahāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्त्राणां मातृप्राशस्त्यमप्याह-तेऽपीति । प्रजापतिसुते दक्षकन्ये तयोः सुताः । नैकरूपा अनेकरूपाः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ते ऽपीति । प्रजापतिसुतासुताः प्रजापतिसुते दक्षकन्यके तयोः सुताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ऋषिमहत्त्वद्योतनाय तदस्त्राणां महत्वं द्योतयन्नाह ते ऽपीति । नैकरूपाः  
+विलक्षणानेकरूपविशिष्टाः महावीर्याः परमपराक्रमवन्तः दीप्तिमन्तः  
+अतिप्रकाशविशिष्टाः अत एव जयावहाः विजयप्रापकाः प्रजापतिसुतासुताः  
+प्रजापतेर्दक्षस्य ये सुते कन्ये तयोः सुताः प्रादुर्भूताः  
+शस्त्रास्त्रसमूहाः कृशाश्वस्य प्रजापतेः पुत्राः आसन्निति शेषः ।  
+अपिर्हेतौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तेषां मातृप्राशस्त्यमपि प्रतिपाद्यतेते ऽपीत्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -888,6 +1442,19 @@ Explaining how Viśvāmitra possesses missiles unknown even to the gods, Vasiṣ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And they were endowed with various forms, and were effulgent and dreadful.
+
+And Dakṣa’s daughters of elegant waists, Jayā and Suprabhā, brought forth an hundred exceedingly effulgent weapons.
+</details>
+
+<details><summary>Griffith</summary>
+
+Jayá and Vijayá, most fair, 
+And hundred splendid weapons bare.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -943,6 +1510,34 @@ _________________
 
 From Dakṣa’s two daughters Jayā and Suprabhā sprang a hundred personified weapons: Jayā bore fifty offensive missiles—glossed under the _Tilaka_/_Bhaṭṭa_ reading _aprameyān arūpiṇaḥ_ as immeasurable in potency and invisible in form (_adṛśyamānarūpān_), or under _kāmarūpiṇaḥ_ as assuming any form at will.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते सूते । सुवाते इत्यर्थः । शस्त्राणि परविशासनकर्तॄणि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+के प्रजापतिसुते ? तत्राह जया चेति । सुवाते असुवाताम् । शस्त्राणि  
+विशसनकर्तृ़णि । परमभास्वरमिति शताभिप्रायेणैकवचनम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+जयेति । ते सुते सुवाते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अस्त्रसङ्ख्यां तन्मातृनाम च बोधयन्नाह जयेति । सुमध्यमे दक्षकन्ये जया  
+सुप्रभा च परमभास्वरमतिप्रकाशविशिष्टशतमस्त्राणि शस्त्राणि च सुवाते ।  
+वर्त्तमानसामीप्ये इति भूते लट् । परमभास्वरमित्येकवचनं शतापेक्षया
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+के ते प्रजापतिसुते इत्यतःजया चेत्यादि । शस्त्राणिशसेः ष्टन् । परविशसितृणीति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -952,6 +1547,20 @@ From Dakṣa’s two daughters Jayā and Suprabhā sprang a hundred personified 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And by virtue of her boon, Jayā obtained fifty sons of immeasurable strength and endued with the power of becoming invisible for the purpose of slaughtering the hosts of the Asuras.
+</details>
+
+<details><summary>Griffith</summary>
+
+Of Jayá, glorious as the morn, 
+First fifty noble sons were born.
+
+Boundless in size yet viewless too, 
+They came the demons to subdue.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1000,6 +1609,29 @@ _________________
 
 “Having obtained a divine boon (_labdhavarā_), Jayā bore fifty pre-eminent sons (_pañcāśataṃ sutāṃl lebhe varān_) of immeasurable might and transcendent form (_aprameyānurūpiṇaḥ_) for the destruction of the armies of the _asuras_ (_vadhāyāsurasainyānām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वराञ्श्रेष्ठान् । अप्रमेयान्गुणेयत्तयापरिच्छेद्यान् । अरूपिणोऽदृश्यमानरूपान् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पञ्चाशतमिति । परान् अन्यान् । अरूपिणः अदृश्यरूपान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विभज्य तत्तत्सुतान्प्रदर्शयन्नाह पञ्चाशतमिति द्वाभ्याम् । असुरसैन्यानां  
+वधाय वरान् श्रेष्ठानमेयानपरिमेयप्रभावान् कामरूपिणः  
+अभीप्सितरूपधारणसमर्थान् पञ्चाशतं सुतान् जयानाम दक्षकन्या पुरा पूर्वं  
+लेभे । ऽअप्रमेयानरूपिणःऽ इति भट्टसम्मतः पाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+का कति सुतान् इत्यतः--पञ्चाशतमित्यादि । परान्--श्रेष्ठान्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1009,6 +1641,20 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Suprabhā also brought forth fifty sons named Sanhāras, incapable of being borne, and infallible and powerful.
+</details>
+
+<details><summary>Griffith</summary>
+
+And fifty children also came 
+Of Vijayá the beauteous dame,
+
+Samháras named, of mighty force, 
+Hard to assail or check in course.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1061,6 +1707,29 @@ _________________
 
 Suprabhā bore fifty _Saṃhāra_ missiles—an etymological title (_anvarthasaṃhārasaṃjñān_, **Tilaka**, **Govindarāja**) denoting both their power to withdraw deployed missiles and their annihilation of _asura_ hosts. Moreover (v. 18), Viśvāmitra can generate entirely new celestial missiles (_apūrvāṇām astravidyāviśeṣāṇām_, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संहारानन्वर्थसंहारनामकान् । दुर्धर्षान्वरैः सोढुमशक्यान् । दुराक्रामान् । दीर्घ आर्षः । दुराक्रमणमोघान् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सुप्रभेति । दुराक्रामान् अमोघान् । दीर्घ आर्षः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुप्रभेति । दुर्धर्षानतिप्रगल्भान्दुराक्रमान् शत्रुभिः  
+पराभवितुमशक्यान्बलीयसः अतिबलविशिष्टान् संहारान्नाम पञ्चाशतं सुतान् पुनः  
+अनन्तरमेव सुप्रभापि दक्षसुता अजनयत । अपिशब्द एवार्थे । संहारानिति  
+अन्वर्थसञ्ज्ञया असुरसंहारार्थमेतेषामपि जन्मेति ध्वनितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+संहारान्अन्वर्थसंहारनामकान् । दुर्धर्षान्परैस्सोढुमशक्यान् । दुराक्रामान्परैश्चाशक्याक्रमान्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1070,6 +1739,17 @@ Suprabhā bore fifty _Saṃhāra_ missiles—an etymological title (_anvarthasa�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Kuśika’s son is adequately conversant with all those weapons. And that one knowing duty is also capable of creating wonderful weapons.
+</details>
+
+<details><summary>Griffith</summary>
+
+Of these the hermit knows the use, 
+And weapons new can he produce.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1114,6 +1794,28 @@ Suprabhā bore fifty _Saṃhāra_ missiles—an etymological title (_anvarthasa�
 
 “This son of Kuśika knows all those missiles in their true essence (_tāni cāstrāṇi vetty eṣa yathāvat_), and this knower of _dharma_ is furthermore capable of creating entirely new, unprecedented missiles (_apūrvāṇāṃ ca janane śakto bhūyaś ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपूर्वाणाम् । अस्त्रविद्याविशेषाणामिति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तानीति । यथावत् कार्त्स्न्येन । अपूर्वाणाम् अस्त्रविशेषाणामिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तानिति । धर्मविदेषः कुशिकात्मजः विश्वामित्रः तानि शतमस्त्राणि  
+यथावद्वेत्ति एव । चकारेण अन्यान्यपि दिव्यान्यस्त्राणि वेत्ति ।  
+अपूर्वाणां विलक्षणास्त्राणां जनने उत्पादने भूयोत्यन्तं शक्तः समर्थश्च
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अपूर्वाणामिति । विद्याविशेषाणामिति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1131,6 +1833,11 @@ Revealing that Viśvāmitra could easily subdue the rākṣasas himself and has 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O descendant of Raghu, there is nothing present, past, or future which is not known by that foremost of ascetics of high soul, and cognizant of morality.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1178,6 +1885,14 @@ Revealing that Viśvāmitra could easily subdue the rākṣasas himself and has 
 
 Because Viśvāmitra possesses all hundred missiles of Kṛśāśva and can generate new ones at will, nothing in the past or future (_bhūtaṃ bhavyaṃ ca_) lies hidden from his omniscient vision; hence Daśaratha should entertain no doubt regarding Rāma’s safety.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रभाववर्णनमुपसंहरन्नाह तेनेति । हे राघव मुनिमुख्यस्य सर्वज्ञस्य अत  
+एव महात्मनः सर्वपूज्यस्वरूपस्यास्य विश्वामित्रस्य तेन हेतुना भूतं  
+भूतकालकं भव्यं भविष्यत्कालकं च किञ्चिदविदितं नैव अपिरेवार्थे  
+क्रियाविशेषणं वा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1187,6 +1902,23 @@ Because Viśvāmitra possesses all hundred missiles of Kṛśāśva and can gene
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Such is the prowess of that highly famous Viśvāmitra possessed of mighty energy. Therefore, O king, it behove you not to hesitate in the matter of Rāma’s going.
+</details>
+
+<details><summary>Griffith</summary>
+
+All these the mighty saint will yield 
+To Ráma's hand, to own and wield;
+
+And armed with these, beyond a doubt 
+Shall Ráma put those fiends to rout.
+
+For Ráma and the people's sake, 
+For thine own good my counsel take,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1226,6 +1958,22 @@ Because Viśvāmitra possesses all hundred missiles of Kṛśāśva and can gene
 
 “Of such valor (_evaṃvīryaḥ_), great fiery splendor (_mahātejāḥ_), and vast renown (_mahāyaśāḥ_) is Viśvāmitra; therefore, O King, you ought not to harbor any doubt or hesitation regarding Rāma’s departure (_na rāmagamane rājan saṃśayaṃ gantum arhasi_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+(कालिकमिति भाति ।)
+
+एवमिति । हे राजन् । महायशाः महातेजाः विश्वामित्रः यतः एवंवीर्यः  
+वर्णितप्रभावविशिष्टः ततः रामगमने रामप्रेषणे संशयं गन्तुं प्राप्तुं त्वं  
+नार्हसि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यदेवमतःन रामगमन इत्यादि
+
+वस्तुतस्तु त्वदनुग्रहप्रयोजनमेव विश्वामित्रागमनमित्याह--तेषामित्यादि । पुत्रहितार्थायेति । अतिरहस्यानन्यदुर्लभानेकविद्याप्रदानानुग्रहार्थमित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1235,6 +1983,11 @@ Because Viśvāmitra possesses all hundred missiles of Kṛśāśva and can gene
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The descendant of Kuśika is himself capable of repressing the Rākṣasas; and it is in order to your son’s welfare that coming to you, he ask for him of you.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1282,6 +2035,19 @@ Because Viśvāmitra possesses all hundred missiles of Kṛśāśva and can gene
 
 Vasiṣṭha crowns his counsel by answering why Viśvāmitra needs young Rāma at all: **Śiromaṇi** explains the concessive particle _ca_ in the sense of _yady api_—“Even though Kuśika’s son is himself fully capable of subduing those rākṣasas (_teṣāṃ nigrahaṇe śaktaḥ svayaṃ ca_), he approaches and petitions you solely for your son’s supreme benefit (_tava putrahitārthāya_),” intending thereby to bestow his entire treasury of celestial missile-lore upon Rāma (_sakalāṃ svavidyām asmai samarpayiteti dhvanitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वस्तुतो रक्षोनिग्रहे शक्तोऽपि विश्वामित्रस्त्वत्पुत्रानुग्रहायैव तं च याचत इत्याह-तेषामिति । हितमातिरहस्यानन्यदुर्लभानकविद्याप्रदानादिरूपम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इदानीं त्वदनुग्रहार्थमेव एतदागमनमिति बोधयन्नाह तेषामिति । कुशिकात्मजः  
+विश्वामित्रः यद्यपि तेषां राक्षसानां निग्रहणे स्वयं शक्तः समर्थस्तथापि  
+तव पुत्रहितार्थाय त्वामुपेत्य प्राप्य अभियाचते । चशब्दो यद्यपीत्यर्थे ।  
+पुत्रहितार्थायेत्युक्त्या सकलां स्वविद्यामस्मै समर्पयितेति ध्वनितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1293,6 +2059,17 @@ Vasiṣṭha crowns his counsel by answering why Viśvāmitra needs young Rāma 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+At this speech of the ascetic, that foremost of Raghus, the king, well-pleased, became exceedingly delighted. And that famous one, relishing the journey of Rāma, began to reflect in his mind about consigning him to Kuśika’s son.
+</details>
+
+<details><summary>Griffith</summary>
+
+Nor seek, O King, with fond delay, 
+The parting of thy son to stay,'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1360,6 +2137,47 @@ With his heart thus pacified and gladdened by the sage’s words (_iti munivacan
 **21.22 (gamanam abhiruroca rāghavasya — Puṣpitāgrā Finale)**
 
 Reassured by his preceptor’s words (_iti munivacanāt prasannacitto_), King Daśaratha passes from anguish to joy (_mumoda_) and, with his discernment clear (_buddhyā_), gladly approves Rāma’s departure. **Tilaka** notes the Ārṣa active perfect _abhiruroca_ (for ātmanepada _abhiruruce_) and supplies _dātum_ with the dative _kuśikātmajāya_ (“to entrust Rāma to Kuśika’s son”).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुमोदेति परस्मैपदमार्षम् । चस्त्वर्थः । प्रसन्नचित्त इत्युत्तरं योज्यः । राघवस्य रामस्य । कुशिकात्मजाय रामं दातुम् । बुद्ध्या ।
+
+सत्यप्रतिज्ञत्वम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे एकविंशः सर्गः ॥ २१  
+॥
+
+इतीति । भास्वराङ्गः भासनशीलः, प्रसन्नमुख इति यावत् । मुमोद मुमुदे ।  
+व्यत्ययात्परस्मैपदम् । राघवस्य गमनमभिरुरोच राघवं कुशिकात्मजाय दातुं  
+बुद्ध्या चिन्तयदिति उपस्कार्यम् । पूर्ववत्पुष्पिताग्रावृत्तम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इतीति । कुशिकात्मजाय कुशिकात्मजार्थम्, गमनं रुरोच ऐच्छत्
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायाम् एकविंशः सर्गः ॥ २१ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । इत्यनेन प्रकारेण मुनिवचनाद्वसिष्ठोक्त्या प्रसन्नचित्तः अत एव  
+भास्वरः अतिप्रभाविशिष्टः प्रथितयशा अतियशस्वी रघुवृषभः रघुकुलश्रेष्ठः  
+मुमोद मुमुदे । अत एव कुशिकात्मजाय कुशिकात्मजं प्रसादयितुं राघवस्य रामस्य  
+गमनं बुद्ध्या अभिरुरोच स्वीचकार
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे एकविंशः सर्गः
+
+--
+
+भास्वराङ्गः--"स्थेशभास" इति वरच्, भासनशीलाङ्गः, प्रसन्नमुख इति यावत् । मुमोदव्यत्ययात्परस्मैपदम् । अतो राघवस्य गमनं अभिरुरोच । अतो राघवं कुशिकात्मजाय दातुं च बुध्या अचिन्तयदिति शेषः । करि (२१) मानस्सर्गः
 </details>
 </details>
 

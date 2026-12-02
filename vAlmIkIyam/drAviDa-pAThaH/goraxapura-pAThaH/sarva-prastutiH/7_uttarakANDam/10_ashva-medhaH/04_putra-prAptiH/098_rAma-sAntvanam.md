@@ -81,6 +81,11 @@ When Vaidehī had entered Rasātala (_rasātalaṃ praviṣṭāyāṃ vaidehyā
 
 Leaning upon his sacrificial wooden staff (_daṇḍakāṣṭham avaṣṭabhya_), his eyes brimming with tears (_bāṣpa-vyākulitekṣaṇaḥ_), with bowed head (_avākśirāḥ_) and downcast spirit (_dīnamanāḥ_), Rāma became deeply distressed (_suduḥkhitaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दण्डरूपं काष्ठं दण्डकाष्ठम् ॥ २-३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -143,6 +148,11 @@ Having wept for a long while (_sa ruditvā ciraṃ kālam_), shedding tears agai
 
 “My mind seems about to touch a sorrow never known before (_abhūtapūrvaṃ śokaṃ me manaḥ spraṣṭum ivecchati_), since before my very eyes (_paśyato me_) Sītā has vanished like embodied Śrī (_naṣṭā sītā śrīr iva rūpiṇī_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मनः-शोकमिव मनःशोकमेव स्प्रष्टुमिति । पश्यतो मेद्य सा नष्टेति । मामप्यनादृत्य ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -173,6 +183,13 @@ Having wept for a long while (_sa ruditvā ciraṃ kālam_), shedding tears agai
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Of old that Sītā disappeared beyond the great ocean in Laṅkā (_sā ’darśanaṃ purā sītā laṅkāpāre mahodadheḥ_), yet even from there she was brought back by me (_tataś cāpi mayānītā_)—how much more so from the depths of the earth (_kiṃ punar vasudhātalāt_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नीता प्रापितवतीत्यर्थः । सा अदर्शमिति पदच्छेदः ॥ ५-८ ॥
+
+मत्तः प्राप्तमोह इत्यर्थः । महीतल इति । प्रविष्टामिति शेषः ॥ ९-११ ॥
 </details>
 </details>
 
@@ -382,6 +399,13 @@ Even as Kākutstha spoke thus, seized by wrath and sorrow (_krodha-śoka-samanvi
 
 “O Rāma, O Rāma, you ought not to give way to anguish (_na santāpaṃ kartum arhasi_), O observer of noble vows; remember your primordial nature (_smara tvaṃ pūrvakaṃ bhāvam_) and the counsel [taken of old] (_mantraṃ ca_), O vanquisher of foes!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्मर त्वं पूर्वकं भावं पूर्वकं स्वभावं विष्णुत्वमित्यर्थः । मन्त्रं देवैः सहावताराय कृतं विचारम् ॥ १२ ॥
+
+त्वामहं न स्मारयेयं । सर्वज्ञत्वादितिभावः । पूर्वकं भावमित्युक्तं विशिनष्टि-इममिति ॥ १३ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -452,6 +476,11 @@ Disavowing any presumption of instructing the omniscient Lord, Brahmā reminds R
 
 “For spotless, virtuous Sītā, ever devoted to your primordial nature (_tava pūrva-parāyaṇā_), has gone happily to Nāgaloka by the power of austerity rooted in taking refuge in you (_tvadāśraya-tapobalāt_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तव पूर्वपरायणा तव पूर्वभावप्रवणा । तव प्रकृतिप्राप्तिसमुत्सुकेत्यर्थः ॥ १४-१५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -514,6 +543,11 @@ Disavowing any presumption of instructing the omniscient Lord, Brahmā reminds R
 
 “For this very poem (_etad eva hi kāvyam_), the highest of all poems, which you have heard, will expound everything to you in full detail, O Rāma—of this there is no doubt (_sarvaṃ vistarato rāma vyākhyāsyati na saṃśayaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एतत्काव्यमेवोत्तमं श्रुतं तत्सर्वं ज्ञापनीयं । विस्तरतो व्याख्यास्यति ज्ञापयिष्यति ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -544,6 +578,11 @@ Disavowing any presumption of instructing the omniscient Lord, Brahmā reminds R
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “From your birth onward, O hero, your experience of joys and sorrows (_janma-prabhṛti ... sukha-duḥkhopasevanam_), together with what is yet to come thereafter (_bhaviṣyad uttaraṃ ceha_), has all been composed here by Vālmīki.”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदेवाह-जन्मप्रभृतीत्यादि ॥ भविष्यत्युत्तरं चेति । सीतोपसंहारादुत्तरं च यत्ते चरितं भविष्यति तत्सर्वमपि मदनुग्रहात् त्रिकालज्ञेन वाल्मीकिना कृतं कृतनिबन्धनं इह काव्ये । भविष्यत्युत्तरं चेति च पाठः ॥ १७ ॥
 </details>
 </details>
 
@@ -584,6 +623,11 @@ Proclaiming that this Ādikāvya is wholly rooted in Rāma—the sole worthy her
 
 “This Ādikāvya, O Rāma, is wholly established in you (_ādikāvyam idaṃ rāma tvayi sarvaṃ pratiṣṭhitam_); for no one other than Rāghava is worthy to partake of the renown of poems (_na hy anyo ’rhati kāvyānāṃ yaśobhāg rāghavād ṛte_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्वयि त्वच्चरितविषये । राघवादृतेन्यः काव्यप्रकाशितयशोभाक् कश्चिदपि काव्यनायकतां नार्हति । अत-एवाद्यापि सर्वे कवयो रामचरितमेव प्रायेणाश्रयन्ते ॥ १८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -614,6 +658,11 @@ Proclaiming that this Ādikāvya is wholly rooted in Rāma—the sole worthy her
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “All this concerning you was indeed heard of old by me together with the gods (_śrutaṃ te pūrvam etad dhi mayā sarvaṃ suraiḥ saha_)—divine, wondrous in form, true in utterance, and unveiled (_satyavākyam anāvṛtam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सत्यसंपदा स्वस्य सत्यवैभवेन । तस्य यज्ञस्यावसाने सीतानिर्याणोत्तरकाले ।
 </details>
 </details>
 
@@ -679,6 +728,30 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Uttara’ by name is this remaining section of the poem here (_uttaraṃ nāma kāvyasya śeṣam atra_), O greatly famed one; hear that supreme portion, O mighty-splendored one, together with the sages (_ṛṣibhiḥ sārdham uttamam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वच्चरितविषये । त्वत्तो राघवादृतेऽन्यः काव्यानां यशोभाक्कान्व्यप्रकाशयशोभाक्कश्चिदपि नार्हति । काव्यनायकतामिति भावः । अन्येषां वर्णनीयगुणशून्यत्वात्सर्वे कवयोऽद्यापि रामचरितमेव प्रायेणाश्रयन्ति ।  
+१८ ॥ अस्य काव्यस्य महत्त्वं सर्वमहता मयैव परिग्रहादित्याह-श्रुतमिति । ते एतत्त्वत्संबन्धीदं काव्यम् । स्वस्य श्रोतव्यत्वे हेतुः-सत्यवाक्यमिति । तत्रापि हेतुः-अनावृतमिति । अविद्यामूलप्रलापरहितम्, अतएव दिव्यम् । पूर्वं श्रुतं काव्यरूपिण्या देव्या मुखादेवेति शेषः ।  
+१९ ॥ भविष्यं भविष्यद्विषयं शेषं शृणु ।  
+२० ॥ किं तत्राह-उत्तरं नामेति । उत्तराख्यो यः काव्यस्य शेषोऽस्ति तच्छृणुष्व । हे महातेजः, ऋषिभिर्ब्रह्मलोकस्थैरृषिभिः ।  
+२१ ॥ अतिरहस्यत्वाच्च नायमंशः सर्वैः श्रोतव्य इत्याह-नेति । परमऋषिणा परमराजर्षिणा त्वयैव श्रोतव्यम् । नान्येन लक्ष्मणादिनेत्यर्थः । एवं भगवतः परमादरः । काव्यस्य स्वावतारविषयत्वादिति बोध्यम् ।  
+२२ ॥ सबान्धवैर्देवैः सहेत्यर्थः ।  
+२३ ॥ तत्र सदसि । ब्राह्मलौकिका ब्रह्मलोकार्हाः । न्यवर्तन्त । उत्तरं श्रोतुमिति शेषः । ब्रह्मणा सह चालिता अपि पुनर्निवृत्ता इत्यर्थः ।  
+२४ ॥ तदेवाह-उत्तरमिति ।  
+२७ ॥ ऽपर्णशालामुपागमत्ऽ इति पाठे यज्ञावसान एव सीतातर्धानात्ततः परं दीक्षितत्वाभावेनान्यत्र गन्तुं शक्यत्वात्पुत्राभ्यां सह वाल्मीकिपर्णशालां रामः प्राप्तवानित्यर्थः । ऽकर्मशालामुपागमतऽ इति पाठान्तरम् ।  
+२८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डेऽष्टनवतितमः सर्गः ।  
+९८ ॥ अथ राममातॄणां परलोकप्राप्तिः-रजन्यामिति । गीयतामित्युवाच । अविशङ्काभ्यां मत्पुत्रत्वविषयश्शङ्कारहिताभ्यां मातॄवियोगदुःखराहिताभ्यां च ।  
+वित्तपूर्वं वित्तदानपूर्वम् ।  
+६ ॥ यज्ञे यज्ञे प्रतियज्ञम् । भवदभवत्
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये उत्तरकाण्ड एकोनशततमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उत्तरं नामेति उत्तरकाण्डाख्यकाव्यं शेषभूतम् ॥ २१ ॥
 </details>
 </details>
 
@@ -785,6 +858,11 @@ Having spoken thus much (_etāvad uktvā vacanam_), Lord Brahmā, sovereign of t
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And those great-souled, mighty-splendored sages of Brahmaloka who were there (_ṛṣayo brāhmalaukikāḥ_), granted permission by Brahmā (_brahmaṇā samanujñātāḥ_), turned back [remained behind] (_nyavartanta_), eager to hear the future Uttara portion concerning Rāghava (_uttaraṃ śrotumanaso bhaviṣyaṃ yac ca rāghave_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ये च तत्रेति । यज्ञसदसीत्यर्थः । ब्राह्मलौकिकाः ब्रह्मलोकार्हाः ॥ २४-२६ ॥
 </details>
 </details>
 
@@ -898,6 +976,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having made this firm resolve (_evaṃ viniścayaṃ kṛtvā_), taking Kuśa and Lava with him (_sampragṛhya kuśīlavau_) and dismissing that multitude (_taṃ janaughaṃ visṛjyātha_), he repaired to the leaf-hut (_parṇaśālām upāgamat_); and as he grieved for that very Sītā (_tām eva śocataḥ sītām_), that night passed away (_sā vyatīyāya śarvarī_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पर्णशालामुपागमदिति । यज्ञावसान एव सीतान्तर्धानात् ततः परं दीक्षाराहित्येन स्थलान्तरस्य सुगमत्वात् पुत्राभ्यां सह वाल्मीकिपर्णशालामेव रामः प्राप्तवानित्यर्थः ॥ २७ ॥
 </details>
 </details>
 

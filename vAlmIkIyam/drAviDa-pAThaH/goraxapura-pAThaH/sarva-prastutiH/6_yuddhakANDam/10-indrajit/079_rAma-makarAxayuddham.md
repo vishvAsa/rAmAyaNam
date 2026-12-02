@@ -88,6 +88,16 @@ took their positions, with intent to give fight.
 
 Beholding Makarākṣa come forth (_nirgatam_), all those bulls among the Vānaras (_vānarapuṃgavāḥ_) suddenly leaped forward (_āplutya_), standing arrayed in their eagerness to fight (_yoddhukāmāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निर्घातास्तद्वन्महाध्वनयो यन्त्रायुधविशेषाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ मकराक्षवध एकोनाशीतौ – निर्गतमिति ॥ १–३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -253,6 +263,11 @@ arrows on all sides.
 
 **5:** And with nooses, hammers, and staffs (_pāśamudgaradaṇḍaiś ca_), and other thunderous missiles (_nirghātaiś ca_) as well, those night-roamers wrought slaughter (_kadanam_) among the lion-like monkeys.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शक्तीत्यादिश्लोकद्वयमेकान्वयम् ॥ निखातैः आयुधविशेषैः । निर्घातैरिति पाठे अशनिभिरित्यर्थः । केचिन्निशाचराः शक्तिखङ्गादिभिः अपरे रजनीचराः पाशमुद्गरादिभिश्च कदनं चक्रुरिति योजना ॥ ४ – ६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -353,6 +368,16 @@ a triumphant feeling.
 
 Beholding those forest-dwellers (_vanaukasaḥ_) fleeing away, all those proud rākṣasas roared like lions (_siṃhavad dṛptāḥ_), shining in triumph (_jitakāśinaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्रवमाणान्द्रवतः । जितेन जयेन काशन्ते ते जितकाशिनोऽभूवन्निति शेष इति तीर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राक्षसा जितकाशिन इति भिन्नं वाक्यं । जितं जयः तेन काशन्त इति तथोक्ता जितकाशिनः । बभूवुरिति शेषः । अन्यथा द्वितीयराक्षसपदवैयर्थ्यं स्यात् ॥ ७-१० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -404,6 +429,11 @@ intercepted those demons on that occasion.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 While those Vānaras were fleeing away on all sides, Rāma checked (_vārayāmāsa_) those rākṣasas with a shower of arrows (_śaravarṣeṇa_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तान्वानरविद्रावकान्राक्षसान्रामः शरवर्षेण वारयामास ।
 </details>
 </details>
 
@@ -562,6 +592,25 @@ violent, when I think of you engaged in such nefarious acts".
 
 Because you slew my father then in the Daṇḍaka forest, my wrath swells (_roṣo &#x27;bhivardhate_) as I remember you standing since that time in your own deed (_svakarmastham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ग्रतो यूयं सर्वे प्रयुध्यध्वम् । वानरैः सहेति शेषः ।  
+१३ ॥ ध्वस्तकेशा विप्रकीर्णकेशाः, अतएव भयावहाः ।  
+१६ ॥ तस्य ध्वजः पपात । स बद्धोऽपीति शेषः ।  
+१७ ॥ विक्रमरहिता यथापूर्वं विचित्रपादन्यासरहिताः । प्रथममाकुलैश्चरणैर्गत्वा पश्चात्सास्रमुखा ययुः ।  
+१८ ॥ प्रवाति सपांसुः, अतएव खरः । अभिमुख इति शेषः ।  
+२० ॥ असकृच्छत्रूणां गदासिभिर्भिन्नं भेदो येषां ते । अहमहमिति वदन्तः ।  
+२१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डेऽष्टसप्ततितमः सर्गः ।  
+७८ ॥ निर्गतमिति ।  
+१० ॥ यद्यस्मात्पितरं हतवानसि तस्मात्तदग्रतस्तद्दिनादितः स्वकर्मस्थं पितृवधरूपकर्मकर्तारं त्वां स्मृत्वा रोषोऽभिवर्धते । ऽमदग्रतः स्वकर्मस्थं दृष्ट्वाऽ इति पाठे मदग्रतस्तिष्ठन्तमिति शेषः । तीर्थस्तु-स्वकर्मस्थं सुतरामक्रूरयनिरतमित्यर्थ इत्याह ।  
+यद्यस्मात्तस्मिन्काले पितृवधकाले तस्मिन्महावने मया न दृष्टोऽसि तस्मान्ममाङ्गानि दह्यन्ते । तदैव दर्शने तु
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वकर्मस्थं वधकर्मस्थं । यथा पिता हतस्तथा वध्यमित्यर्थः । यद्वा क्षात्रधर्मकर्मानुतिष्ठन्तमित्यर्थः । स्वकर्मस्थमिति सुतरामकृत्यनिरतमिति वार्थः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -608,6 +657,11 @@ large forest, my limbs were getting very much fumed."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 My limbs burn fiercely (_dahyante bhṛśam aṅgāni_), O wicked-souled Rāghava, because you were not seen by me at that time in the great forest!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्मिन्काले महावने यद्यस्मान्न दृष्टोसि तस्मान्ममाङ्गानि दह्यन्ते । तदानीमेव दृष्टश्चेत्प्रतीकारेण तापः शाम्येदित्यर्थः ॥ १२-१५ ॥ ॥
 </details>
 </details>
 
@@ -668,6 +722,11 @@ as a lion in hunger seeks other animal to eat."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “By good fortune (_diṣṭyā_), O Rāma, have you come within my sight here! You are craved by me like another beast (_itaro mṛgaḥ_) by a hunger-stricken lion.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इतरो मृगः सिंहेतरमृगमात्रम् ।
 </details>
 </details>
 
@@ -817,6 +876,16 @@ with a mace or by our arms or by any other means as learnt by you."
 
 Whether with missiles (_astrair vā_), or with the mace, or with bare arms upon the battlefield—by whatever means you are practiced (_abhyastam_), O Rāma, by that let the combat proceed!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+येन वधसाधनेनास्त्रादिष्वन्यतमेन तेऽभ्यस्तं तवाभ्यासोऽस्ति तेन वा तेनैव मृधं युद्धं वर्ततां संपाद्यताम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महाहवे निमित्ते । येन वा अन्येनायुधेनाभ्यस्तं तेनैव युधि वर्ततां । भवानिति शेषः ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -863,6 +932,11 @@ following words to him, who was still talking further and further (without inter
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing the speech of Makarākṣa, Rāma, the son of Daśaratha, smilingly (_prahasan_) spoke a word to him who was boasting more and more (_uttarottaravādinam_):
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उत्तरोत्तरवादिनं । बहुप्रलापिनमित्यर्थः ॥ १७ ॥
 </details>
 </details>
 
@@ -914,6 +988,16 @@ strength of a mere speech."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Why do you boast in vain (_katthase kiṃ vṛthā_), O rākṣasa, uttering many things unsuited to you? One cannot conquer in battle by the force of words (_vāgbalāt_) without fighting!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते त्वया जेतुमित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+युद्धेन विना प्रहारेण विना ॥ १८-१९ ॥
 </details>
 </details>
 
@@ -997,6 +1081,16 @@ goad-like claws will be satiated with your flesh."
 **19:** “Fourteen thousand rākṣasas, and he who was your father, along with Triśiras and Dūṣaṇa too, were slain by me in the Daṇḍaka forest.
 
 **20:** And today, O sinful wretch, vultures, jackals, and crows (_gṛdhragomāyuvāyasāḥ_), whose sharp beaks and talons are like goads (_tīkṣṇatuṇḍanakhāṅkuśāḥ_), shall be well fed (_svāśitāḥ_) with [your] flesh!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वाशिताः सुष्ठु भुक्तवन्तोऽद्य भविष्यन्ति । त्वद्वधेनेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वाशिताः सुष्ठु आशितवन्तः ॥ २०-२४ ॥
 </details>
 </details>
 
@@ -1201,6 +1295,16 @@ battle-front, like the rumbling of clouds in space.
 
 Like the roar of two thunderclouds in the sky (_jīmūtayor ivākāśe_) was the sound of their bowstrings and leather-guarded palms (_jyātalayoḥ_), and the crash loosed from their bows was heard mutually on the battlefield.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आकाशे जीमूतयोः शब्द इव ज्याकालयोर्ज्याकरतलयोः संघर्षाद्धेतोर्धनुर्मुक्तोऽन्योन्यधनुर्मुक्तः स्वनोऽन्योन्यमिश्रो रणाजिरे श्रूयते स्म ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ज्यातलयोः शब्दः ज्यातलयोः संघर्षजः शब्दः । स्वनोत्कृष्टः स्वनेषूत्कृष्टः ॥ २५–२६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1303,6 +1407,16 @@ battle-front and continued the combat.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With piercing inflicted upon each other&#x27;s limbs (_anyonyagātreṣu_), their strength grew twofold (_dviguṇam_); on the battlefield the two performed strike and counterstrike (_kṛtapratikṛtam_) against one another.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्योन्यं गात्रेषु विद्धम् । वेधनमभूदिति शेषः । अथापि द्विगुणं बलं वर्धते स्म । कृतप्रतिकृता कृतप्रतिकृतानि । आर्षोऽडादेशो विभक्तेः । कुरुतामकुरुताम् । अडभाव आर्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विद्धं वेधनं । वर्धते अवर्धत । कृतप्रतिकृतान्योन्यं कृतस्य प्रतिकृतं ययोस्तौ तादृशावन्योन्यं यस्मिन्युद्धकर्मणि तत्तथोक्तं । कुरुतां अकुरुतां । युद्धमिति शेषः ॥ २७ – ३० ॥
 </details>
 </details>
 
@@ -1504,6 +1618,11 @@ down dead. That Makaraksha the demon, bereft of his chariot, stood on the ground
 
 Splitting the chariot with arrows, Rāma slew the steeds and felled them; deprived of his chariot (_virathaḥ_), that night-stalker Makarākṣa stood upon the earth (_vasudhāsthaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भित्त्वा रथम् । भङ्क्त्वेत्यर्थः । हत्वा अश्वानित्यसंधिपाठः । ऽरथादश्वान्ऽ इति पाठान्तरम् । वसुधास्थोऽभूदिति शेषः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1559,6 +1678,18 @@ world.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Standing upon the earth (_tiṣṭhad vasudhām_), that rākṣasa seized with his hand a pike (_śūlam_), the terror of all beings, gleaming like the fire at the end of a world-age (_yugāntāgnisamaprabham_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऽतत्त्तिष्ठद्वसुधाम्ऽ इति पाठः । वसुधां वसुधायां तिष्ठत्तद्रक्षः शूलं जग्राहेति संबन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वसुधां तिष्ठत् वसुधायामतिष्ठत् ॥ ३१ ॥
+
+वसुधां वसुधायाम् ॥ ३२-३६ ॥
 </details>
 </details>
 
@@ -1679,6 +1810,14 @@ great-souled rama.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seeing which, all the deities fled in terror (_bhayārtā vidrutāḥ_) toward the quarters; and whirling (_vibhrāmya_) that great blazing pike, the night-stalker—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शूलोऽर्धर्चादिः ।
+
+प्रतीकारेण तापः शाम्येदित्यर्थः ।  
+१६ ॥ उत्तरोत्तरवादिनं बहुप्रलापिनम् ।
 </details>
 </details>
 
@@ -1826,6 +1965,11 @@ in the air, cried, saying 'Excellent, Excellent!'.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding that pike struck down by Rāma of unwearying deeds (_akliṣṭakarmaṇā_), beings stationed in the sky cried out, “Bravo! Bravo!” (_sādhu sādhv iti_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तच्छूलमिति । नभोगता नभोगतानि । सुपां सुलुक् — इत्यादिना आकारादेशः ॥ ३७ –४१ ॥
 </details>
 </details>
 
@@ -2104,6 +2248,11 @@ lightning.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the delighted deities (_devatāḥ prahṛṣṭāḥ_) beheld that night-stalker, the son of Khara, struck down by the swift arrows of King Daśaratha&#x27;s son, scattered like a mountain struck by the thunderbolt (_girim iva vajrahatam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गिरिमिव वज्रहतं यथेति । द्वे अप्यव्ययपदे संभूयैकार्थमेवाचक्षाते । पक्षद्वयेपि मकराक्षवधेन दशममहः समाप्तम् ॥ ४२ ॥
 </details>
 </details>
 

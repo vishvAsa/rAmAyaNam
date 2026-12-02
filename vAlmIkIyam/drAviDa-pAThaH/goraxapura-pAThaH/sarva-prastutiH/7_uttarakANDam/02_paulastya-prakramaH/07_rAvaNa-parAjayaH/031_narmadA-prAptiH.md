@@ -72,6 +72,11 @@ Then Rāma of mighty radiance (_tato rāmo mahātejāḥ_), filled once more wit
 
 “O revered one (_bhagavan_), O foremost of the twice-born (_dvijottama_), from the time that cruel rākṣasa roamed the earth (_rākṣasaḥ krūro yadāprabhṛti medinīm paryaṭat_), were the worlds then altogether empty (_kiṃ tadā lokāḥ śūnyā āsan_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लोका
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -97,6 +102,26 @@ Then Rāma of mighty radiance (_tato rāmo mahātejāḥ_), filled once more wit
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Was there neither consecrated king nor even a mere chieftain here (_rājā vā rājamātro vā kiṃ tadā nātra kaścana_), such that Rāvaṇa, lord of the rākṣasas (_rāvaṇo rākṣaseśvaraḥ_), met with no humiliation (_dharṣaṇaṃ yatra na prāptaḥ_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मध्यमध्ये भ्रंशादिति भावः ।  
+३९ ॥ विनिध्वंस ध्वस्तसौरूप्या भव ।  
+३६ ॥ यस्मात्त्वमनवस्थिता तस्मादेतावत्कालं त्वमेकैव रूपवतीति यत्स्थितं तन्न भविष्यति ।  
+३७ ॥ किं तु तावकं सुन्दरं रूपं सर्वाः प्रजा गमिष्यति । यद्यस्मादेकमेकस्थं तद्रूपमाश्रित्यायं विभ्रमः कामविकार उपस्थितः । प्रवृत्त इन्द्रस्येति शेषः ।  
+४१ ॥ ब्राह्मणार्थे विश्वामित्रार्थे ।  
+४६ ॥ नान्येन । नान्येन हेतुनेत्यर्थः ।  
+४८ ॥ आर्यकेन पुलोम्ना । यज्ञमिष्ट्वेति । देवानां न यज्ञेष्वधिकार इति जैमिन्युक्तं तु प्रमादादिति निरूपितं प्राक् ।  
+५२ ॥ आश्चर्यं स्मारितोऽस्मीति । यद्यदगस्त्येनोक्तं तत्सर्वं मया दृष्टमिति सत्यमेवागस्त्येनोक्तमिति रामं प्रति विभीषणेनोक्तम् । श्रुतं च मे । विभीषणमुखादिति शेषः ।  
+५४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीये आदिकाव्य उत्तरकाण्डे त्रिंशः सर्गः ।  
+३० ॥ अथ रावणपराजयकथनम्- तत इति । विस्मयाद्भगवत्प्रसादवैभवश्रवणजविस्मयादिव ।  
+तदेवाह—राजेति । राजा क्षत्रियः । राजमात्रोऽक्षत्रियः केवलप्रभुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+येन कारणेन रावणो धर्षणं न प्राप्तः । तस्मात्तदा तत्काले राजाक्षत्रियोवा राजमात्रोवा अक्षत्रियोपि प्रभुर्वा कश्चन नासीत् ॥ ३ ॥
 </details>
 </details>
 
@@ -124,6 +149,16 @@ Then Rāma of mighty radiance (_tato rāmo mahātejāḥ_), filled once more wit
 
 “Or else were those guardians of the earth stripped of valor (_utāho hatavīryās te babhūvuḥ pṛthivīkṣitaḥ_), and, bereft of supreme celestial missiles (_bahiṣkṛtā varāstraiś ca_), were many kings thus vanquished (_bahavo nirjitā nṛpāḥ_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उताहोऽथवा विद्यमाना एव हतवीर्या वीर्यरहिताः । वीर्यवत्त्वेऽपि वरास्त्रैर्दिव्यास्त्रैर्बहिष्कृताः । यद्बहवो नृपा निर्जिता इति वदसीति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उताहो इति पक्षान्तरे वर्तते । अथवा विद्यमानाएव पृथिवीक्षितः हतवीर्याः वीर्यरहिता आसन् । अथवा वीर्यवत्त्वेपि वरास्त्रैर्दिव्यास्त्रैर्बहिष्कृताः सन्तः निर्जिताः इत्युवाचेति पूर्वेणान्वयः ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -149,6 +184,16 @@ Then Rāma of mighty radiance (_tato rāmo mahātejāḥ_), filled once more wit
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing Rāghava’s words (_rāghavasya vacaḥ śrutvā_), the revered sage Agastya (_agastyo bhagavān ṛṣiḥ_) laughed aloud (_prahasan_) and addressed Rāma (_uvāca rāmam_), even as the Grandfather Brahmā addresses Īśvara [Śiva] (_pitāmaha iveśvaram_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रहसन् । केनापि क्षत्रियेण दुरात्मनः कथं पराभवो न जात इति भगवतो रामस्यामर्षं दृष्ट्वागस्त्यहासः । पितामहश्चतुर्मुखो ब्रह्मा । ईश्वरमग्निप्रधानं शौर्यादिक्षत्रगुणं रुद्रम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रावणापजयस्मरणप्रीत्या प्रहसन्नित्युक्तं । रामस्यामर्षो वर्तत इति मुनेर्मन्दहासो वा । ईश्वरं अग्निप्रधानशौर्यादिक्षत्रगुणं रुद्रम् ॥ ५-६ ॥
 </details>
 </details>
 
@@ -210,6 +255,16 @@ Reaching Māhiṣmatī—the fire-guarded capital of the Haihaya king Kārtavīr
 
 “Thereupon he arrived at the city named Māhiṣmatī (_tato māhiṣmatīṃ nāma purīm_), resplendent as the city of heaven (_svargapurī-prabhām_), where the presence of the Fire-god ever abode (_yatra sānnidhyaṃ sadāsīd vasuretasaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वर्गपुर्यमरावती । वसुरेतसः सदा सांनिध्यमग्नेर्नित्यसंनिधानमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वसुरेतसः अग्नेः सान्निध्यं प्राकाररूपेण नित्यसान्निध्यमित्यर्थः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -236,6 +291,16 @@ Reaching Māhiṣmatī—the fire-guarded capital of the Haihaya king Kārtavīr
 
 “There dwelt a king named Arjuna (_arjuno nāma ... nṛpaḥ_), equal to that Fire-god in majesty (_tulya āsīt ... prabhāvād vasuretasaḥ_), in whose realm Agni forever reclined within a pit strewn with _śara_ reeds (_yatrāgniḥ śarakuṇḍeśayaḥ sadā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्याग्नेः प्रभावात्प्रसादाद्वसुरेतसोऽग्नेस्तुल्य आसीत् । यत्रार्जुनराज्यवेलायामग्निः शरकुण्डेशयः शरास्तृतकुण्डे वसति । शत्रूणामभिचारार्थं शरपरिस्तृतकुण्डे नित्यं संनिहितो वर्तत इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शरकुण्डेशयः शरास्तरणवत् कुण्डमग्निकुण्डं तत्र शेत इति तथा । पचाद्यच् शयवासवासिषु इत्यलुक् ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -261,6 +326,11 @@ Reaching Māhiṣmatī—the fire-guarded capital of the Haihaya king Kārtavīr
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “On that very day (_tam eva divasam_), that mighty sovereign of the Haihayas (_haihayādhipatir balī_), Lord Arjuna (_arjuno ... īśvaraḥ_), had gone to the Narmadā to sport there with his womenfolk (_narmadāṃ rantuṃ gataḥ strībhiḥ saha_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तमेव दिवसं यस्मिन्दिने रावणो गतस्तस्मिन्नेव दिवसे नर्मदां रन्तुं नर्मदायां क्रीडितुम् । ईश्वरो राजा ।
 </details>
 </details>
 
@@ -342,6 +412,11 @@ Reaching Māhiṣmatī—the fire-guarded capital of the Haihaya king Kārtavīr
 
 “Addressed thus by Rāvaṇa (_ity evaṃ rāvaṇenoktāḥ_), those deeply learned ministers (_te ’mātyāḥ suvipaścitaḥ_) informed the lord of the rākṣasas of the king’s absence (_abruvan rākṣasapatim asānnidhyaṃ mahīpateḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राक्षसपतिं प्रति महीपतेरसांनिध्यमब्रुवन् । पौराणां मुखादिति शेषः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -376,6 +451,11 @@ Learning from the citizens that Arjuna has gone, Rāvaṇa turns from Māhiṣma
 
 “Hearing from the citizens that Arjuna had departed (_śrutvā ... paurāṇām arjunaṃ gatam_), the son of Viśravas turned back (_apasṛtya_) and came unto the Vindhya mountain (_āgato vindhyam_), resembling Himavat (_himavat-sannibhaṃ girim_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपसृत्य । पुरादिति शेषः । अभ्रं महामेघमिवाविष्टमाकाशसंबद्धं तेनात्युच्चत्वम् । मेदिनीमुद्वान्तमिवोद्भिद्योद्गतमिव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -406,6 +486,11 @@ Learning from the citizens that Arjuna has gone, Rāvaṇa turns from Māhiṣma
 
 **15:** “Endowed with a thousand peaks (_sahasra-śikharopetam_), its caverns haunted by lions (_siṃhādhyuṣita-kandaram_), and resembling a boisterously laughing ocean (_sāṭṭahāsam ivāmbudhim_) with its waters tumbling down from steep cliffs (_prapāta-patitais toyaiḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सहस्रशिखरोपेतमनेकभृङ्गयुतम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -433,6 +518,11 @@ Learning from the citizens that Arjuna has gone, Rāvaṇa turns from Māhiṣma
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Transformed into a very heaven (_svargabhūtam_) of towering loftiness (_mahocchrayam_) by gods, Dānavas, and Gandharvas, together with troops of Apsarases and Kinnaras (_sāpsarogaṇa-kinnaraiḥ_), sporting with their own womenfolk (_svastrībhiḥ krīḍamānaiś ca_);
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+‘प्रपातस्त्वतटो भृगुः’ । ततः पतितैरुदकैः साट्टहासमिव ।
 </details>
 </details>
 
@@ -463,6 +553,11 @@ Learning from the citizens that Arjuna has gone, Rāvaṇa turns from Māhiṣma
 **17:** “Standing like the cosmic serpent Ananta (_anantam iva viṣṭhitam_), with rivers pouring forth crystal-clear water (_nadībhiḥ syandamānābhiḥ sphaṭika-pratimaṃ jalam_) like flickering-tongued serpent hoods (_phaṇābhiś cala-jihvābhiḥ_).
 
 **18:** “Gazing upon that soaring, cavern-filled Vindhya mountain resembling Himavat (_utkrāmantaṃ darīvantaṃ himavat-sannibhaṃ girim paśyamānaḥ_), Rāvaṇa then went unto the sacred Narmadā (_narmadāṃ yayau ... puṇyām_), whose waters dance over pebbles (_calopala-jalām_) as she flows toward the western ocean (_paścimodadhi-gāminīm_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्फटिकप्रतिमं जलं स्यन्दमानाभिर्नदीभिः कृत्वा चलजिह्वाभिः फणाभिरुपलक्षितमनन्तमिव विष्ठितम् । उत्क्रामन्त मूर्ध्वं व्याप्नुवानम् ।
 </details>
 </details>
 
@@ -581,6 +676,29 @@ Delighted by the Narmadā, Rāvaṇa boasts playfully to Śuka, Sāraṇa, and h
 **24:** “Together with his ministers seated close around him (_upopaviṣṭaiḥ sacivaiḥ sārdham_), that bull among rākṣasas (_rākṣasapuṅgavaḥ_); then Rāvaṇa praised the Narmadā, declaring, ‘This is the very Gaṅgā!’ (_prakhyāya narmadāṃ so ’tha gaṅgeyam iti rāvaṇaḥ_).
 
 **25:** “Having obtained delight born of beholding the Narmadā (_narmadā-darśajaṃ harṣam āptavān_), the lord of the rākṣasas (_rākṣasādhipaḥ_) playfully addressed his ministers there, Śuka and Sāraṇa (_uvāca sacivāṃs tatra salīlaṃ śuka-sāraṇau_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चलान्यल्पेषु जलानि यस्यास्ताम् ।
+
+अथ नर्मदां
+
+मनुष्यलोकप्राणिनः । शून्याः शूरत्वगुणशून्याः ।  
+स्त्रीत्वेन वर्णयति—फुल्लेति ।  
+२५ ॥ नर्मदां गङ्गेयमिति प्रख्याय प्रशस्य । अनेन नर्मदायास्तद्‍गतपापनाशकत्वं तत्तत्कृतशिवपूजादेर्महाफलत्वं गङ्गायाः सर्वोत्कृष्टत्वं च सूचितम् ।  
+२६ ॥ सलीलं सविलासम् । काञ्चनं तन्मयम् ।  
+२७ ॥ चन्द्रायति चन्द्र इवाचरति । आर्षं परस्मैपदम् ।  
+२९ ॥ नक्रादियुता ऊर्मयो यस्याः सा ।  
+३१ ॥ अवगाहध्वं स्नानं कुरुत । सार्वभौममुखाः सार्वभौमनामकदिग्गजादयः । ‘महापद्मः’ इति पाठान्तरम् । महापद्मो दिग्गजः ।  
+३४ ॥ राक्षसेन्द्रा एव गजास्तैः ।  
+३५ ॥ वामनाद्या दिग्गजाः । गङ्गा इव महागजैऐरित्यसंधिरार्षः ।  
+३६ ॥ रावणस्य बल्यर्थं रावणकर्तृकशिवपूजार्थम् ।  
+४० ॥ रावणं प्राञ्जलिं नियमेनेश्वरं प्रति कृताञ्जलिम् । तद्गतीवशमित्यार्षो दीर्घः । मूर्तिमन्तः प्राण्याकारवन्तोऽचला इव राक्षसाः ।  
+४१ ॥ तत्रतत्र स्म नीयते । प्रतिदिवसं पूजार्थं राक्षसैरिति शेषः ।  
+४२ ॥ तल्लिङ्गं जाम्बूनदमयं नित्यपूजालिङ्गम् । ऐश्वर्यकामनया हि तल्लिङ्गपूजा रावणस्य । ऐश्वर्यकामस्य सौवर्णलिङ्गपूजायास्तन्त्रेषूक्तेः ।  
+४३ ॥ जगौ । सामानीति शेषः ।  
+४४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्ड एकत्रिशः सर्गः ।
 </details>
 </details>
 

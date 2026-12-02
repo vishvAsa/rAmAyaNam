@@ -41,6 +41,23 @@ At Viśvāmitra’s bidding, King Janaka commands his ministers to bring forth �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Hearing Janaka’s words, the mighty Muni Viśvāmitra said to the king, Do you show the bow to Rāma.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then spoke again the great recluse: 
+'This mighty bow, O King, produce.'
+
+King Janak, at the saint's request, 
+This order to his train addressed:
+
+'Let the great bow be hither borne, 
+Which flowery wreaths and scents adorn.'
+</details>
+
 <details><summary>मूलम्</summary>
 
 जनकस्य वचः श्रुत्वा विश्वामित्रो महामुनिः ।  
@@ -87,6 +104,22 @@ Hearing the words of Janaka (_janakasya vacaḥ śrutvā_), the great sage Viśv
 
 **Rāma Varmā (_Tilaka_)** notes the optional hiatus in _rāmāya iti_ and observes that Viśvāmitra’s concise command carries an implicit assurance: Rāma will string the bow and win Sītā (_āropayiṣyati sītāṃ prāpsyati ceti bhāvaḥ_). Since Janaka sat at the sacrificial enclosure outside, the ministers entered the city (_yajñavāṭād ity arthaḥ_, **Tilaka**) to fetch the bow.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+जनकस्येति । धनुर्दर्शय रामायेति आरोपयिष्यति सीतां प्रतिग्रहीष्यतीति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जनकस्येति । महामुनिर्विश्वामित्रः जनकस्य वचः श्रुत्वा रामाय धनुर्दशय इति  
+पार्थिवं जनकं हर्षतः उवाच । ह इति हर्षद्योतकम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ प्रस्तावितकार्यप्रवृत्तिःजनकस्येत्यादि । ऽरामाय इतिऽ इति असन्धिः छान्दसः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -96,6 +129,11 @@ Hearing the words of Janaka (_janakasya vacaḥ śrutvā_), the great sage Viśv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon the king Janaka commanded his ministers, saying, Do you bring the wonderful bow furnished with unguents and garlands,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -135,6 +173,29 @@ Then king Janaka indeed ordered his ministers, "bring the divine bow which is
 
 Thereupon King Janaka commanded his ministers (_sacivān vyādideśa ha_): “Let the divine bow (_dhanur divyam_), anointed with fragrant sandal-paste and adorned with garlands (_gandhamālyānulepitam_), be brought forth (_ānīyatām_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सचिवान्समीपे विद्यमानान् । अनुलेपितं युक्तम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः विश्वामित्राज्ञापनानन्तरं स राजा जनकः गन्धमाल्यविभूषितं  
+दिव्यं धनुरानीयतामिति सचिवान् हर्षतो व्यादिदेश आज्ञापयामास । ह इति  
+हर्षद्योतकम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सामन्तान्--समीपे विद्यमानसचिवानित्यर्थः ॥ २ ॥
+
+(१ सचिवान्ङ,ज, समेतान्, संयतान्ङ)
+
+( ऽहऽ इति हर्षद्योतकःशि।)
+
+(अनन्तरश्लोकानुसारादेवं व्याख्यातम् ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -144,6 +205,17 @@ Thereupon King Janaka commanded his ministers (_sacivān vyādideśa ha_): “Le
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Commanded by Janaka, the ministers entered the city; and placing the bow in their front, those, endowed with immeasurable energy, came out.
+</details>
+
+<details><summary>Griffith</summary>
+
+Soon as the monarch's words were said, 
+His servants to the city sped,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -169,6 +241,22 @@ _________________
 
 Commanded by Janaka (_janakena samādiṣṭāḥ_), the ministers of boundless vigor (_sacivāḥ amitaujasaḥ_) entered the city (_prāviśan puram_), and placing that bow in front (_tad dhanuḥ purataḥ kṛtvā_), came forth (_nirjagmuḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्राविशन्पुरम् । यज्ञवाटादित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जनकेनेति । जनकेन समादिष्टाः आज्ञप्ताः अमितौजसः सचिवाः पुरं प्राविशन् ।  
+तद्धनुः पुरतः अग्रतः कृत्वा निर्जग्मुः जनकसपीपं प्रापुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पुरीं प्राविशन्निति । यज्ञवाटादिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -178,6 +266,20 @@ Commanded by Janaka (_janakena samādiṣṭāḥ_), the ministers of boundless 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And deposited in a case on a cart borne upon eight wheels, it was with difficulty drawn along by five thousand stalwart persons of well-developed frames.
+</details>
+
+<details><summary>Griffith</summary>
+
+Five thousand youths in number, all 
+Of manly strength and stature tall,
+
+The ponderous eight-wheeled chest that held 
+The heavenly bow, with toil propelled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -233,6 +335,43 @@ Five thousand (_śatāni pañcāśat_) tall and stalwart men of great vigor (_n�
 
 All three commentators gloss _śatāni pañcāśat_ as five thousand (_pañcasahasrāṇīty arthaḥ_) tall, stalwart men (_vyāyatānāṃ dīrghadehānāṃ puṣṭaśarīrāṇām_, **Tilaka**, **Govindarāja**). Even five thousand men could haul (_samūhuḥ_, glossed as _ācakarṣuḥ_, **Govindarāja**) that eight-wheeled wagon-chest (_aṣṭacakravacchakaṭāropitāṃ khaḍgapeṭikām_, **Govindarāja**) only with immense strain (_kathaṃcana mahatā prayatnena_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शतानि पञ्चाशतू । पञ्च सहस्राणीत्यर्थः । अनेन धनुषो दुर्ग्रहत्वादि दर्शितम् । आयता दीर्घाः । महात्मानो हृष्टपुष्टशरीराः । अष्टचक्रां रथाङ्गाष्टयुक्ताम् । तां दृढत्वेन प्रसिद्धाम् । कथंचन । तत्संख्या अपि महता प्रयत्नेनेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नृणामिति । व्यायतानां दीर्घदेहानां नृणाम् । पञ्चाशत्शतानि पञ्चसहस्राणि ।  
+अष्टचक्रां अष्टचक्रवच्छकटारोपितामित्यर्थः । मञ्जूषां धनुष्पेटिकाम् ।  
+समूहुः आचकर्षुः । ते च पञ्चसहस्रसङ्ख्याविशिष्टा अपि कथञ्चन महता  
+प्रयत्नेन समूहुरितियोजना । अन्ये तु अष्टचक्राम्  
+अष्टाधश्चक्ररक्षाबन्धवतीम्, ऊहुः हस्तैरिति शेष इत्याहुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सूचिवान् समीपे विद्यमानान्
+
+नृणामिति । व्यायतानाम्, दीर्घदेहानाम् । पञ्चाशच्छतानि पञ्चसहस्राणि । अष्टचक्रां रथाङ्गाष्टकयुक्ताम् । मञ्जूषां धनुःपेटिकाम् । ऊहुः आचकर्षुः । ते पञ्चसहस्रसङ्ख्याविशिष्टा अपि कथञ्चन महता प्रयत्नेन ऊहुरिति वाक्यभेदः करणीयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आनयनप्रकारं वर्णयन्नाह नृणामिति । व्यायतानां दीर्घशरीराणां महात्मनां  
+प्रशंसनीयप्रयत्नकानां नृणां पञ्चाशत् शतानि पञ्चसहस्रसङ्ख्याकाः जना  
+इत्यर्थः । अष्टचक्रामष्टसङ्ख्याकचक्रविशिष्टां तां धनुरधिष्ठानभूतां  
+मञ्जूषां ते पुण्यस्थाने कथञ्चन अतिप्रयत्नतः समूहुः ऽतश्चौरामृतपुच्छेषु  
+क्रोडेम्लेच्छे च कुत्रचित् । अपुमांस्तरणे पुण्ये कथितः शब्दवेदिभिःऽ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ नायकसङ्ख्याविशेष कथनपूर्वं कथंचिदानयनप्रदर्शनेन धनुषो दुर्ग्रहत्वादिवैभवः प्रकाश्यतेनृणामित्यादि । ऽनृचऽ इति नामि न दीर्घः । पञ्चाशच्छतानीति । पञ्चसहस्राणीति यावत् । व्यायताःदीर्घाः । महात्मानःहृष्टपुष्टशरीराः । मञ्जूषा--आयसी पेटिका । अष्टचक्रां--अष्टायश्चक्ररक्षाबन्धवतीं । समूहुरिति । अनेकैदीर्घबृहद्वंशदण्डैरिति शेषः । कश्चिदष्टचक्रांअष्टचक्रशकटयुक्तामित्याह । तदा नृणां शतान्युहुरिति न सङ्गच्छते । अपि च शकटेनानयने बलीवर्दादय एव नियोज्याः, न तु पञ्चसहस्रपुरुषाः ॥ ४ ॥
+
+(गोविन्दराजः । परन्तु तत्रऽसमूहुःआचकर्षुःऽ इति व्याख्यातम् ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -242,6 +381,17 @@ All three commentators gloss _śatāni pañcāśat_ as five thousand (_pañcasah
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And having brought that bow plaited with iron, placed in its case, the royal counsellors spoke to Janaka resembling an immortal, saying,
+</details>
+
+<details><summary>Griffith</summary>
+
+At length they brought that iron chest, 
+And thus the godlike king addressed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -297,6 +447,22 @@ Having brought that fine iron chest (_tām ādāya sumañjūṣām āyasīm_) wh
 
 **Tilaka** glosses _āyasīm_ as forged of eight metals (_aṣṭalohanirmitām_), while **Śiromaṇi** renders it as iron-wrought (_lohanirmitām_). Addressing Janaka, the ministers announce that the bow revered by all kings has arrived: “If you wish it to be shown, here it is!” (_yadīcchasi darśanīyam iti tad idam ity anvayaḥ_, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आयसीमष्टलोहनिर्मिताम् । सुरोपममिति जनकविशेषणम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आयसीम् अष्टलोहनिर्मिताम् । सुरोपममिति जनकविशेषणम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तामिति । यत्र यस्यां तन्माहेश्वरं धनुरस्ति तामायसीं लोहनिर्मितां  
+मञ्जूषामादाय ते आज्ञप्ताः नृपतिमन्त्रिणः सुरोपमं जनकमूचुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -306,6 +472,20 @@ Having brought that fine iron chest (_tām ādāya sumañjūṣām āyasīm_) wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Here is the best of bow, O king, worshipped of all sovereigns. O foremost of kings, O lord of Mithilā, if it please you, behold the same.
+</details>
+
+<details><summary>Griffith</summary>
+
+'This best of bows, O lord, we bring, 
+Respected by each chief and king,
+
+And place it for these youths to see, 
+If, Sovereign, such thy pleasure be.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -355,6 +535,30 @@ Oh king and sovereign of Mithila, here is the select bow that is reverenced by
 
 “Here, O King, is this supreme bow (_idaṃ dhanurvaraṃ rājan_), worshiped by all monarchs (_pūjitaṃ sarvarājabhiḥ_); O lord of Mithilā, chief of kings (_mithilādhipa rājendra_), it is ready to be shown if you so desire (_darśanīyaṃ yadīcchasi_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदि दर्शनीयमितीच्छसि । तदा दर्शये-
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह इदमिति । हे मिथिलाधिप राजेन्द्र हे राजन् सर्वानुरागविषयीभूत  
+यदीच्छसि तर्हि सर्वराजभिः सर्वराजैः पूजितमिदं धनुर्वरमेनं राघवं दर्शय
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इदं धनुर्वरं राजन् पूजितं सर्वराजभिः ।
+
+मिथिलाधिप राजेन्द्र दर्शनीयं १यदीच्छसि ॥ ६ ॥
+
+दर्शनीयंप्रदर्शनीयं इच्छसि यदि । प्रदर्शयेति शेषः ॥ ६ ॥
+
+(यत् धनुः दर्शनीयमिच्छसि तदिदं धनुः आनीतमिति शेषःगो।)
+
+(१ यदिच्छसिङ)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -372,6 +576,17 @@ Janaka recounts that neither gods, asuras, rākṣasas, gandharvas, yakṣas, no
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing their speech, the king with clasped palms said to the high-souled Viśvāmitra as well as Rāma and Lakṣmaṇa,
+</details>
+
+<details><summary>Griffith</summary>
+
+With suppliant palm to palm applied 
+King Janak to the strangers cried:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -421,6 +636,35 @@ Hearing their words, the king, with joined palms (_kṛtāñjaliḥ_), spoke (_a
 
 **Tilaka** explains that Janaka addresses Viśvāmitra with reference to both princes (_ubhau rāmalakṣmaṇau tadubhayaṃ taddhanuḥpradarśanam uddiśya_). On _aśaktaiḥ pūritam_, **Tilaka** construes the phrase via rhetorical intonation (_kāku_): how could suitors unable even to lift it have drawn it? **Govindarāja** (_pūjitaṃ purā_) notes that defeated suitors merely bowed to it.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जिज्ञासव इत्यस्याभूवन्निति शेषः । उपाहृतम् । दर्शितमानीयेल्यर्थः ।  
+१८ ॥ ग्रहणं धारणम् । तोलनं भारपरीक्षणार्थं हस्तेन चालनम् ।  
+१९ ॥ प्रत्याख्याताः । कन्या न दत्तेति यावत् । तदित्यव्ययम् । ततोऽनन्तरं यद्वृत्तं तन्निबोध जानीहि । तत इत्युत्तरान्वयि ।  
+२० ॥ अरुन्धन्नुपरुद्धवन्तः । वीर्यसंदेहं धनुरारोपणलक्षणवीर्यविषयेऽन्येषां संदेहविषयत्वं गताः । अतो बलेनैव कन्यां ग्रहीष्याम इत्यरुन्धन्नित्यर्थः । ते च सर्वे नृपा आत्मानं स्वं स्वमात्मानं मे मयावधूतं वीर्यशुल्ककरणेन तिरस्कृतं विज्ञाय ।  
+२१ ॥ रोषेणाविष्टा मिथिलामपीडयन् । अडभाव आर्षः । क्षयं यातानि । दुर्गस्थित्या युद्धवशादिति शेषः ।  
+२२ ॥ साधनानि दुर्गरक्षणसाधनानि । प्रसाद्यं प्रसादितवान् । लङ्यडभाव आर्षः ।  
+२३ ॥ सुरा ददुः । जगन्मातृ रक्षणार्थं स्वकार्यसिद्ध्यर्थं चेदं बलदानम् । दिशो ययुः । समूहं विसृज्येति शेषः ।  
+२४ ॥ अवीर्या अल्पवीर्याः । वीर्यसंदिग्धाः संदिग्धस्ववीर्याः । आहिताग्न्यादिवान्निष्ठायाः परनिपातः । तदेतदुक्तवृत्तान्तकम् ।  
+२६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे षट्षष्टितमः सर्गः ।  
+६६ ॥ रामाय इति हेलसंधिरैच्छिकः । आरोपयिष्यति सीतां ग्रहीष्यति चेति भावः ।  
+उभौ रामलक्ष्मणौ तदाश्रयं धनुःप्रदर्शनमुद्दिश्य विश्वामित्रमभाषतेति योजना ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेषामिति । नृपो जनकः तेषां स्वमन्त्रिणां वचः श्रुत्वा कृताञ्जलिः  
+प्रणयसूचकबद्धयुगलकरः सन् महात्मानं विश्वामित्रं तौ प्रसिद्धौ उभौ युगलौ  
+रामलक्ष्मणौ च अभाषत
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+उभौ रामलक्ष्मणौ तद्विषयकधनुःप्रदर्शनमुद्दिश्य विश्वामित्रमभाषतेति योजना ॥ ७ ॥
+
+(महात्मानं विश्वामित्रं तौ रामलक्ष्मणौ च अभाषतशि। परन्तु उत्तरश्लोकेषु विश्वामित्रस्यैव सम्बोधनात् कतककृता ऽन्यथा व्याख्यातम् ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -430,6 +674,12 @@ Hearing their words, the king, with joined palms (_kṛtāñjaliḥ_), spoke (_a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'This gem of bows, O Bráhman Sage, 
+Our race has prized from age to age.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -476,6 +726,29 @@ Here is that exquisite bow, oh, Brahman, which is held as a time-honoured bow by
 
 “This supreme bow, O Brāhmaṇa (_idaṃ dhanurvaraṃ brahman_), has been revered by the Janakas of old (_janakair abhipūjitam_), and even monarchs of mighty valor, proving powerless (_rājabhiś ca mahāvīryair aśaktaiḥ_), could not string it back then (_pūritaṃ tadā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूरितमशक्तैस्तोलनादिवक्ष्यमाणव्यापाराशक्तै राजभिस्तु जनकैरैर्देवरातातिरिक्तैः । पूजितम् । ऐश्वरत्वादीश्वरदेव केवलं पूजितमित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह इदमिति । हे ब्रह्मन् जनकैरभिपूजितं प्रतिदिनमर्चितमिदं  
+धनुर्वरं महावीर्यैः पूरितुं सज्यीकर्तुं धनुश्चालनादियोग्यधैर्यं  
+वर्धयितुं वा ऽशक्तैः राजभिस्तथा पूजितमेवासीत् । चशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+राजभिश्चेति । अन्यैरपीति शेषः । अशक्तैःतोलनादिव्यापाराश्क्तैः । पूजितंऐश्वरत्वादीश्वरवदेव केवलं पूजितं इत्यर्थः ॥ ८ ॥
+
+(जनकैःतद्वंश्यैः । पूरितुमशक्तैः राजभिस्तु जनकैःदेवरातातिरिक्तैः पूजितंति ।
+
+राजभिः सीतार्थिभिः पूजितंअहोमहासारमैश्वरं धनुरितिगो।)
+
+(२ अशक्यं पूरितुंङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -485,6 +758,25 @@ Here is that exquisite bow, oh, Brahman, which is held as a time-honoured bow by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This best of bows, O Brāhmaṇa, has always been worshipped by the Janakas: as also by mighty kings incapable (of wielding and stringing it.)
+
+And neither the celestials, nor the Asuras, nor the Rākṣasas, nor the Gandharvas, nor the Yakṣ as, nor the Kinnaras, nor the mighty Uragas, how shall men fare—have succeeded in stringing or stretching it, or fixing the arrow to it, or pulling its string, or wielding it.
+</details>
+
+<details><summary>Griffith</summary>
+
+Too strong for those who yet have reigned, 
+Though great in might each nerve they strained.
+
+Titan and fiend its strength defies, 
+God, spirit, minstrel of the skies.
+
+And bard above and snake below 
+Are baffled by this glorious bow.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -515,6 +807,11 @@ Here is that exquisite bow, oh, Brahman, which is held as a time-honoured bow by
 
 By _kaimutika-nyāya_ (**Śiromaṇi**), if gods and titans fail, how can mortals succeed? All three commentators distinguish five operations in descending difficulty: (1) _prapūraṇa_ (drawing full circle, _ākarṇākarṣaṇa_ / _namrīkaraṇa_), (2) _āropaṇa_ (stringing, _sajyīkaraṇa_), (3) _samāyoga_ (nocking a shaft, _śareṇa yojanam_), (4) _vepana_ (twanging the string, _jyāsphāṭana_), and (5) _tolana_ (lifting to test its weight, _bhāraparīkṣārthaṃ kampana_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नैतदिति । एतद्धनुः सुरादयो न सज्जीकर्तुं शक्ता इति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -524,6 +821,15 @@ By _kaimutika-nyāya_ (**Śiromaṇi**), if gods and titans fail, how can mortal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then how may human prowess hope 
+With such a bow as this to cope?
+
+What man with valour's choicest gift 
+This bow can draw, or string, or lift?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -575,6 +881,44 @@ None in all the assemblages of gods, inclusive of demigods, demons, gandharva-s,
 
 “what power, then, have mortal men (_kva gatir mānuṣāṇāṃ ca_) to draw this bow to its full circle (_dhanuṣo ’sya prapūraṇe_), or to string it (_āropaṇe_), fit a shaft to it (_samāyoge_), twang its bowstring (_vepane_), or even lift and weigh it (_tolane tathā_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गतिः शक्तिः सामर्थ्यम् । चस्त्वर्थे । प्रपूरणमाकर्णाकर्षणम् । आरोषणं सज्जीकरणम् । समायो᳙गः शरेण योजनम् । वेपनं ज्यास्फालनम् । तोलनमुक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्वेति । प्रपूरणे नम्नीकरणे । आरोपणे मौर्व्या संयोजने । समायोगे शरेण  
+योजने । वेपने मौर्व्याकर्षणे । तोलने भारपरीक्षार्थं कम्पने च । मानुषाणां  
+मध्ये क्व पुरुषे गतिः शक्तिः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नैतदित्यादि । अत्र श्लोके उत्तरश्लोकोक्तान् आरोपणादीन् शब्दान् तुमुनन्तान् कृत्वा एतद्धनुः पूरयितुं कर्णान्तमाक्रष्टुम् आरोपयितुं मौर्य्या संयोजयितुम् शरेण योजयितुम्, मौर्वीमाक्रष्टुं वेपयितुं ज्यां चिक्षेपयितुं तोलयितुं भारपरीक्षार्थं कम्पयितुं देवादयो न शक्ता इति योजनीयम्
+
+क्व गतिरिति । मानुषाणां च गतिः आरोपणादिषु शक्तिर्नैवेत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+क्क गतिर्मानुषाणां च धनुषो ऽस्य प्रपूरणे ।
+
+आरोपणे समायोगे वेपने तोलने ऽपि वा ॥ १० ॥
+
+तदेतद्धनुषां श्रेष्ठमानीतं मुनिपुङ्गव
+
+दर्शयैतन्महाभाग अनयोः राजपुत्रयोः ॥ ११ ॥
+
+प्रपूरणंप्रसज्य धनुष आकर्णाकर्षणम् । इदं पूर्णबलम् । एतदधःयत् आरोपणादि । आरोपणंसज्यकरणं । समायोगःशरेण संयोजनं । वेपनंज्यास्फालनं । तोलनं वर्णितचरम् । तोलनादिकृत्ये मानुषाणां क्क गतिःक्क सामर्थ्यम् । अथापि त्वदाज्ञया आनीतं एतत् धनू राजपुत्रयोः २ प्रदर्शनाय ॥ ११ ॥
+
+(१ श्शक्ताःङ)
+
+( प्रपूरणंआकर्णाकर्षणं, आरोपणंसज्यीकरणं, समायोगःशरेण योजनं, वेपनंज्यास्फालनं, तोलनमुक्तम्ति। प्रपूरणेनम्रीकरणे, आरोपणे मौर्व्याः संयोजने, समायोगेशरेण योजने, वेपनेमौर्व्याकर्षणेगो ।)
+
+(२ प्रदर्शयग।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -584,6 +928,17 @@ None in all the assemblages of gods, inclusive of demigods, demons, gandharva-s,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This foremost of bows has been brought here, O chief of ascetics. Do you, O exalted one, show it to these sons of the king.
+</details>
+
+<details><summary>Griffith</summary>
+
+Yet let the princes, holy Seer, 
+Behold it: it is present here.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -633,6 +988,33 @@ None in all the assemblages of gods, inclusive of demigods, demons, gandharva-s,
 
 Though human strength seems unequal to it, Janaka defers to Viśvāmitra’s command (_tvadājñayānītam_, **Tilaka**), whereupon the sage bids Rāma: “My child Rāma, behold the bow!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आनीतमथापि त्वदाज्ञायेत्यादिः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तथाप्यनयोर्दर्शयेत्याह--तदेतदिति ॥ १।६७।११,१२ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इदानीं कैमुतिकन्यायेन सर्वेषां धनुर्ग्रहणाद्यशक्तत्वं वर्णयन्नाह  
+नेत्यादिश्लोकद्वयेन । एतद्धनुः सुरादयो न प्रपूरयितुं शक्ताः इति शेषः ।  
+अतो ऽस्य धनुषः प्रपूरणे नम्रतां प्रापणे आरोपणे सज्यीकरणे
+
+समायोगे शरमौर्वीसंयोजने वा वेपने प्रत्यञ्चाप्रकम्पने वा तोलने  
+धनुर्भारविज्ञानाय हस्ताभ्यां चालने वा मानुषाणां क्व गतिः । चापिशब्दौ  
+वार्थौ ॥ १।६७।९,१० ॥
+
+तदिति । हे मुनिपुङ्गव हे एतन्महामाग एतेषामत्रत्यानां महान्भागो भाग्यं  
+यस्मात्तत्सम्बोधनम् । धनुषां श्रेष्ठमानीतमस्मदीयरैत्र प्रापितं तदेतत्  
+धनुः अनयो राजपुत्रयोर्दर्शय राजपुत्रयोरित्यत्र दृशेश्चेति  
+कर्मत्वाप्रवृत्तिस्तु सम्बन्धसामान्यविवक्षया । किञ्च राजपुत्रयोः  
+राजपुत्रदर्शनार्थं यदानीतं तदेतत् दर्शय
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -642,6 +1024,19 @@ Though human strength seems unequal to it, Janaka defers to Viśvāmitra’s com
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing Janaka’s words, the righteous Viśvāmitra said to Rāghava, O Rāma, do you, my child, behold the bow.
+
+At the words of the Maharṣi, Rāma, opening the case, took a sight of the bow, and said,
+</details>
+
+<details><summary>Griffith</summary>
+
+Then spoke the hermit pious-souled: 
+'Ráma, dear son, the bow behold.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -683,6 +1078,12 @@ Vishvamitra on listening the sentence of Janaka along with Rama, on his part sai
 
 Hearing Janaka’s speech (_śrutvā janakabhāṣitam_), Viśvāmitra, together with Rāma (_viśvāmitraḥ sarāmas tu_), spoke to Rāghava (_rāghavam abravīt_): “My child Rāma, behold the bow (_vatsa rāma dhanuḥ paśya_)!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विश्वामित्र इति । धर्मात्मा स विश्वामित्रः जनकभाषितं श्रुत्वा हे वत्स हे  
+राम त्वं धनुः पश्येति राघवमब्रवीत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -700,6 +1101,14 @@ Opening the iron chest, Rāma grasps Śiva’s bow in the middle with effortless
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Ráma at his word unclosed 
+The chest wherein its might reposed,
+
+Thus crying, as he viewed it: 'Lo!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -752,6 +1161,32 @@ At the word of the great sage (_maharṣer vacanād_), Rāma opened that chest (
 
 Opening the iron chest (_apāvṛtya = apagatāvaraṇaṃ kṛtvā_, **Govindarāja**; _udghāṭya_, **Śiromaṇi**), Rāma modestly asks permission in the present tense (_saṃspṛśāmi kim ity apṛcchat_, **Tilaka**): “Shall I touch this divine bow and try to lift and draw it?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्र धनुस्तिष्ठति तां मञ्जूषामपावृत्यापगतावरणां कृत्वा ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ब्रह्मर्षेरिति । अपावृत्य विवृतां कृत्वा (ब्रह्मर्षेरिति पाठः)
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+महर्षीति । महर्षिवचनात् विश्वामित्राज्ञातः रामः यत्र यस्यां  
+तद्धनुस्तिष्ठति तां मञ्जूषामपावृत्य उद्घाट्य धनुर्दृष्ट्वा अथाब्रवीत्  
+मङ्गलवचनमकथयत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+महर्षेर्वचनाद्रामो यत्र तिष्ठति तद्धनुः ।
+
+मञ्जूषां तामपावृत्य दृष्ट्वा धनुरथाब्रवीत् ॥ १३ ॥
+
+अपावृत्यअपगतावरणां कृत्वा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -761,6 +1196,19 @@ Opening the iron chest (_apāvṛtya = apagatāvaraṇaṃ kṛtvā_, **Govindar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This divine bow will I touch with my hand, and shall I also strive to wield and draw it?
+</details>
+
+<details><summary>Griffith</summary>
+
+I lay mine hand upon the bow:
+
+May happy luck my hope attend 
+Its heavenly strength to lift or bend.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -812,6 +1260,25 @@ Now I wish to get the feel of this supreme bow, oh, Brahman, and I shall try to
 
 “Shall I touch with my hand right now (_saṃspṛśāmīha pāṇinā_) this divine, supreme bow (_idaṃ dhanurvaraṃ divyam_)? And shall I also make an effort (_yatnavāṃś ca bhaviṣyāmi_) to lift it or even to draw it (_tolane pūraṇe ’pi vā_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्पृशामीति दर्शनौत्सुक्यस्य निवृत्तेः । वाच्चार्थे । यत्नवान्भविष्यामि किमित्यब्रवीत् । अपृच्छदित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह इदमिति । दिव्यमिदं धनुर्वरं पाणिना इहास्मिन् समये संस्पृशामि  
+किम् । ननु संस्पर्शेन किमित्यत आह स्पर्शानन्तरं तोलने पूरणे च यत्नवान्  
+भविष्यामि । अपिश्चार्थे वाशब्दः प्रश्ने
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हे ब्रह्मन् इदं धनुर्वरं दृष्टं । इदं पाणिना च स्पृशामि । एतावता दर्शनौत्सुक्यं निवृत्तं । अतः परमेतद्धनुषि तोलनादवपि यत्नांश्च भविष्यामि किम् ? इत्यपृच्छदिति शेषः ॥ १४ ॥
+
+(३ वेपनेङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -823,6 +1290,23 @@ Now I wish to get the feel of this supreme bow, oh, Brahman, and I shall try to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereat both the king and the ascetic said,—Excellent well. At the words of the anchorite, in the sight of countless thousands of spectators, the righteous son of Raghu with exceeding ease took hold of the bow by the middle, and fixed the string upon it, and having fixed the string, drew it.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Good luck be thine,' the hermit cried: 
+'Assay the task!' the king replied.
+
+Then Raghu's son, as if in sport, 
+Before the thousands of the court,
+
+The weapon by the middle raised 
+That all the crowd in wonder gazed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -920,6 +1404,38 @@ A bow has a definite height and it is a measure of length, from the ages even
 
 Upon Janaka’s and Viśvāmitra’s _bāḍham_ (“Indeed!”), Rāma grasps the bow’s middle effortless as play (_līlayā = anāyāsena_). **Tilaka** cites the _Padma Purāṇa_ (_rāmo ’pi taddhanuṣkoṭiṃ dhṛtvā pādāṅguṣṭhataḥ / unnataṃ cāpam āropya babhañje_): pressing one tip under his toe, he raised and strung it. **Govindarāja** notes that at Rāma’s wondrous touch, the tall bow bowed down (_karasparśād evāvanataṃ dhanuḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तं राजा मुनिश्च बाढमित्येव चाब्रवीत् । समभाषतेति प्रत्येकमन्वयः । मध्ये मध्यप्रदेशे । लीलयानायासेन । जग्राह पादाङ्गुष्ठेनोन्नतं कृत्वा करेण जग्राह । तदुक्तं पाद्मे-‘रामोऽपि तद्धनुःकोटिं स्पृष्ट्वा पादाङ्गुलात्ततः । उन्नतं चापमारोप्य बभञ्जे मोहिता जनाः ॥ ’ इति । अतिभारवद्वस्तुनः पादाङ्गुल्या मध्यभागपर्यन्तमुन्नमनं मध्ये गृहीत्वोद्धारश्च महाबलसाध्य इति महाबलवत्त्वमनेन सूचितम् ।
+
+पश्यताम् । अनादरे षष्ठी ।
+
+पूरणमाकर्षणम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+लीलयेति । लीलया अप्रयत्नेनैव
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बाढमिति । राजा जनको बाढमिति अब्रवीत् मुनिश्च बाढं समभाषत मुनेर्वचनात्स  
+रामो धनुर्मध्ये लीलया जग्राह
+
+पश्यतामिति । बहूनां नृसहस्राणां पश्यतां सतां धर्मात्मा स रघुनन्दनः  
+तद्धनुः सलीलमेवारोपयत् । इवशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ गुर्वनुमतिः--बाढमित्यादि । राजा च समभाषत, स मुनिश्च समभाषतेति प्रत्येकं योजना ॥ १४ ॥
+
+(मध्येमध्यप्रदेशे--जग्राहपादाङ्गुलेनोन्नतं कृत्वा करेण जग्राह । तदुक्तं पाद्मेऽरामो ऽपि तद्धनुः कोटिं स्पृष्ट्वा पादाङ्गुलात्ततः । उन्नतं चापमारोप्य बभञ्जे मोहिता जनाःऽ इतिति।)
+
+मध्येमध्यप्रदेशे भारवस्तुनो मध्यप्रदेशे गृहीत्वोद्धारो महाबलसाध्यः । पश्यतांपश्यत्स्विति यावत् । भावलक्षणा षष्ठी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -929,6 +1445,20 @@ Upon Janaka’s and Viśvāmitra’s _bāḍham_ (“Indeed!”), Rāma grasps t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And that foremost of men enjoying high fame, snapped the bow in the middle.
+</details>
+
+<details><summary>Griffith</summary>
+
+With steady arm the string he drew 
+Till burst the mighty bow in two.
+
+As snapped the bow, an awful clang, 
+Loud as the shriek of tempests, rang.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -994,6 +1524,26 @@ Having strung the bowstring (_āropayitvā maurvīṃ ca_), he drew that bow to 
 
 Drawing the string to his ear (_pūrayāmāsa = ākarṇam ākṛṣṭavān_, **Govindarāja**), Rāma snaps the bow in the middle. Its crash rivals a thunderbolt (_nirghāto ’śanidhvaniḥ_, **Tilaka**, **Śiromaṇi**), shaking the earth like a splitting mountain.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूरयामास आकर्णमाकृष्टवान् । ननु उक्तरीत्या महोन्नतस्य धनुषः कथं  
+बालेनारोपणं सम्भवति ? अग्रस्पर्शाभावादिति चेत् उच्यते--आश्चर्यशक्तिकस्य  
+रामस्य करस्पर्शादेवावनतं धनुः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आरोपयित्वेति । महायशाः नरश्रेष्ठो रामः मौर्वीमारोपयित्वा आरोप्य तद्धनुः  
+पूरयामास तद्धनुर्मध्ये बभञ्ज च । विनापि चं समुच्चयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इव शब्द एवार्थे । सलीलमेव--लीलाधनुर्वदप्रयासमेवेत्यर्थः । पूरयामासेति । आकर्णमाकृष्टवानित्यर्थः । तद्धनुर्मध्ये बभञ्जेति । मध्ये गृहीत्वा ऽ ऽकर्षणात् उभयनमनवेगेनेति शेषः ॥ १७ ॥
+
+( ननु उक्तरित्या महोन्नतस्य धनुषः कथं बालेनारोपणं संभवति ? अग्रस्पर्शाभावादिति चेत्उच्यतेआश्चर्यशक्तिकस्य रामस्य करस्पर्शादेवावानतं धनुःगो।वस्तुतस्तु--धनुष उन्नतत्वे ऽपि ज्याया आकर्षणेन धनुषः नमनं संभवत्येवेति ॥ )
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1003,6 +1553,17 @@ Drawing the string to his ear (_pūrayāmāsa = ākarṇam ākṛṣṭavān_, *
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And mighty was the sound that was heard on the occasion, like to the bursting of a thunder-clap: and the earth trembled terribly, as it does in the vicinity of a mountain splitting; and overwhelmed by the noise, all rolled head over heels, with the exception of that best of ascetics, the king, and the two Rāghavas.
+</details>
+
+<details><summary>Griffith</summary>
+
+The earth, affrighted, shook amain 
+As when a hill is rent in twain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1088,6 +1649,31 @@ And the pacemaker Rama is marrying the world with peace, by stringing the
 
 Mighty was the crash thereof (_tasya śabdo mahān āsīt_), resounding like a clap of thunder (_nirghātasamaniḥsvanaḥ_), and there was a tremendous quaking of the earth (_bhūmikampaś ca sumahān_), as though a mountain were splitting asunder (_parvatasyeva dīryataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निर्घातोऽशनिध्वनिस्तन्निःस्वनसमः शब्द आसीत् । दीर्यतः पर्वतस्य समीपदेशे यथा भूमिकम्पस्तथा भूकम्प आसीत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निर्घातेति । तल्लक्षणमुक्तं ज्योतिषे-- "वायुनाभिहतो वायुर्गगनात्पतति  
+क्षितौ । यदा दीप्तः खगरुतः स निर्घातोतिदोषकृत्" इति । पर्वतस्येव  
+दीर्यतःपर्वते दीर्यति भिद्यति यथा भूमिकम्पः तथा भूमिकम्पश्चासीदित्यर्थः  
+॥ १।६७।१८,१९ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्येति । निर्घातः अशनिध्वनिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । दीर्यतः विदीर्णतां प्राप्नुवतः पर्वतस्य इव तस्य धनुषः  
+निर्घातसमनिस्वनः अशनिध्वनिसदृशप्रतिध्वनिकारकः महान् शब्द आसीत् अत एव  
+सुमहान् भूमिकम्पश्चासीत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1105,6 +1691,12 @@ While all onlookers fall stunned save Viśvāmitra, Janaka, Rāma, and Lakṣma�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, senseless at the fearful sound, 
+The people fell upon the ground:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1159,6 +1751,26 @@ Stunned by that thunderous sound (_tena śabdena mohitāḥ_), all the people fe
 
 Only four figures remain standing amidst the sonic shockwave: Viśvāmitra, Janaka, Rāma, and Lakṣmaṇa. All three commentators offer a penetrating psychological gloss on _vigatasādhvasaḥ_ (“his fear dispelled”): Janaka’s fear was not of the crash, but his anxious dread that if even Rāma failed to string the bow, Sītā would remain forever unwed and Rāma would not become his son-in-law (_rāmeṇa dhanuranāropaṇe kanyā ’vivāhitaiva sthāsyatīti yā bhīḥ_, **Tilaka**; _rāmajāmātṛkatāprāpakaṃ dhanurāropaṇam api na bhaved iti pūrvaṃ bhīto ’bhūt_, **Govindarāja**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुनिवरो विश्वामित्रः । राजा जनकः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निपेतुरिति । अत एव मुनिवरादीन् वर्जयित्वा तेन शब्देन मोहिताः सर्वे नरा  
+निपेतुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+निपेतुश्च नराः सर्वे तेन शब्देन मोहिताः ।
+
+वर्जयित्वा मुनिवरं राजानं तौ च राघवौ ॥ १९ ॥
+
+मुनिवरःविश्वामित्रः । राजाजनकः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1168,6 +1780,23 @@ Only four figures remain standing amidst the sonic shockwave: Viśvāmitra, Jana
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+On the people being reassured, the king conversant with speech, his apprehension removed, with folded hands addressed that puissant ascetic, saying.
+</details>
+
+<details><summary>Griffith</summary>
+
+None save the king, the princely pair, 
+And the great saint, the shock could bear,
+
+When woke to sense the stricken train, 
+And Janak's soul was calm again,
+
+With suppliant hands and reverent head, 
+These words, most eloquent, he said:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1220,6 +1849,25 @@ While the people are being reaccustomed after their undergoing the shock, at tha
 
 When the assembly had recovered its breath (_pratyāśvaste jane tasmin_), the king, his apprehension dispelled (_rājā vigatasādhvasaḥ_), skilled in speech (_vākyajñaḥ_), spoke these words with joined palms to the bull among sages (_uvāca prāñjalir vākyaṃ munipuṃgavam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विगतसाध्वसः । रामेण धनुरनारोपणे कन्याविवाहितैव स्थास्यतीति या भीः स्थिता सा गतेत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रत्याश्वस्य इति । तस्मिन् जने प्रत्याश्वस्ते सति विगतसाध्वसः विगतं  
+निवृत्तं साध्वसं धनुर्भङ्गाभावमूलकविवाहाभावजनतिभयं यस्य स  
+प्राञ्जलिर्वाक्यज्ञो राजा मुनिपुङ्गवं विश्वामित्रं वाक्यमुवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विगतसाध्वस इति । रामेणापि धनुषः अनारोपे अयमपि मे जामाता न सिद्ध्येदिति िया भीस्स्थिता सा गतेत्यर्थः ॥ २० ॥
+
+( ऽवर्जयित्वा राजानंऽ इत्युक्तत्वात् साध्वसमेवंरूपं व्याख्यातम् । प्रथमं रामदर्शनसमय एव जनकस्य ऽअयं मम जामाता स्याद्वाऽ इत्याशा ऽ ऽसीदिति ऽसमुपस्थितयौवनौऽ (५०१९) इत्यादितद्वाक्यैरेवावगम्यते । अत एव धनुर्दिदृक्षामात्रे विश्वामित्रेण कथिते ऽपि जनकः--ऽयद्यस्य धनुषो रामः कुर्यादारोपणंऽ इत्याद्याहेति भावः ॥ )
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1229,6 +1877,11 @@ When the assembly had recovered its breath (_pratyāśvaste jane tasmin_), the k
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O worshipful one, I have beheld the prowess of Daśaratha’s son. This is verily wonderful and inconceivable; and I did not think this was possible.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1287,6 +1940,30 @@ Oh, godly sage, the gallantry of Dasharatha's Rama is evidently seen... and the
 
 **Govindarāja** distinguishes the three epithets: Rāma’s feat is _acintyam_ because it was never seen anywhere before (_anyatrādarśanāt_), _atarkitam_ because it was deemed impossible among mortals (_manuṣyeṣv asaṃbhāvitatvāt_), and _atyadbhutam_ because it was accomplished by a tender youth (_bālena kṛtatvāt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतर्कितमिदं मया । एतदारोपणमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अत्यद्भुतमिति । अचिन्त्यम् अन्यत्रादर्शनात्, न तर्कितं  
+मनुष्येष्वसम्भावितत्वात् । अत्यद्भुतं बालेन कृतत्वात् । इदम्  
+ईशधनुरारोपणम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वाक्यमेवाह भगवन्निति । हे भगवन् दशरथात्मजो राजो मे दृष्टवीर्यः  
+अवलोकितपराक्रमः । वीर्यमेवाह अत्यद्भुतं प्राकृतविलक्षणमत एव अचिन्त्यं  
+चिन्तयितुमशक्यमत एव मया अतर्कितं तर्काविषयीभूतमिदं वीर्यमस्तीति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+न तर्कितमिति । एतदारोपणसंभावनमपीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1296,6 +1973,23 @@ Oh, godly sage, the gallantry of Dasharatha's Rama is evidently seen... and the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+My daughter, Sītā, being united with her lord, Daśaratha’s son, Rāma, will shed lustre on Janaka’s line.
+</details>
+
+<details><summary>Griffith</summary>
+
+'O Saint, Prince Ráma stands alone: 
+His peerless might he well has shown.
+
+A marvel has the hero wrought 
+Beyond belief, surpassing thought.
+
+My child, to royal Ráma wed, 
+New glory on our line will shed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1367,6 +2061,37 @@ This verse explains the advantageous status of Seetha than Rama in her birth
 
 **Govindarāja** notes that Rāma fulfills every traditional criterion of a bridegroom (_bhartāram_ = wealth to sustain, _rāmam_ = beauty desired by the bride, _daśarathātmajam_ = noble lineage prized by kinsmen). On _prāṇair bahumatā_, all three commentators take the instrumental _prāṇaiḥ_ in the ablative sense (_prāṇebhyaḥ priyatamā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आहरिष्यति संपादयिष्यति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जनकानामिति । जनकानाम्-- "अनन्तं बत मे वित्तं यस्य मे नास्ति किञ्चन ।  
+मिथिलायां प्रदीप्तायां न मे किञ्चित्प्रदह्यते ॥ " इति  
+प्रोक्तनिरतिशयकीर्तिमतामपि। कुले "कुलं तारयते तात सप्त सप्त च सप्त च"  
+इतिवत्। कीर्तिमित्येकवचनेनैकरूपत्वं व्यज्यते। आहरिष्यति सद्यः  
+प्रापयिष्यति। सिद्धस्यादानं ह्याहरणम्। सुता सुतश्चेत्स्वार्जितामेव  
+कीर्तिं प्रापयिष्यति। मे सुता स्वसम्बन्धप्रयुक्तातिशयः। सीता  
+जन्मप्रयुक्तातिशयः। भर्तारमासाद्य भर्तृसम्बन्धकृतातिशयः। भर्त्तारं  
+भरणदक्षम्। "वित्तमिच्छन्ति मातरः" इत्युक्तधनवन्तमित्यर्थः। रामं  
+"रूपमिच्छति कन्यका" इत्युक्तरूपवन्तम्। दशरथात्मजम् "बान्धवाः  
+कुलमिच्छन्ति" इत्युक्तरीत्या बन्धुकाङ्क्षितम्। एवं सर्वसम्मतवरप्राप्त्या  
+कीर्तिमाहरिष्यतीति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+जनकानामिति । आहरिष्यति सम्पादयिष्यति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वस्यातीव भाग्यवत्तां बोधयन्नाह जनकानामिति । मे सुता सीता दशरथात्मजं  
+रामं भर्तारमासाद्य प्राप्य जनकानां कुले कीर्तिमाहरिष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1376,6 +2101,20 @@ This verse explains the advantageous status of Seetha than Rama in her birth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+My promise viz., that I will confer Sītā upon him that will bend the bow, has been fulfilled, O son of Kuśika. And this Sītā, this my daughter, dearer to me than life will I confer upon Rāma.
+</details>
+
+<details><summary>Griffith</summary>
+
+And true my promise will remain 
+That hero's worth the bride should gain.
+
+Dearer to me than light and life, 
+My Sitá shall be Ráma's wife.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1418,6 +2157,38 @@ Oh, Kaushika, my commitment that she is the bounty of bravery has also come
 
 “That solemn pledge of mine (_mama satyā pratijñā sā_) that she has valor for her bride-price (_vīryaśulketi_) has come true, O Kauśika! My daughter Sītā, cherished more dearly than my own life-breaths (_sītā prāṇair bahumatā me sutā_), must now be given to Rāma (_deyā rāmāya_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मम प्रतिज्ञा सत्या । जातेति शेषः । प्राणैः प्राणेभ्यः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ममेति । हे कौशिक मम प्राणैः प्राणेभ्यो बहुमता अतीप्सिता मे सुता सीता  
+वीर्यशुल्केति मम प्रतिज्ञा सत्या यथा स्यात्तथा भवतो ऽनुमते सति शीघ्रं  
+देया अतो हे ब्रह्मन् हे कौशिक त्वरिता वेगवन्तो मम मन्त्रिणो ऽयोध्यां  
+रथैः शीघ्रं गच्छन्तु । श्लोकद्वयं सम्मिलितान्वयि ॥ १।६७।२३,२४ ॥
+
+मन्त्रिप्रेषणप्रयोजनमाह राजानमिति । सर्वशो मन्त्रिणः  
+प्रश्रितैर्नम्रैर्वाक्यैर्वीर्यशुल्कायाः मत्कन्यायाः प्रदानं विधिना दानं  
+कथयन्तु अत एव राजानं राजराजं दशरथं मम पुरमानयन्तु । चो
+
+हेतौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मम सत्या प्रतिज्ञा च वीर्यशुल्केति कौशिक
+
+सीता प्राणैर्बहुर्मता देया रामाय मे सुता ॥ २३ ॥
+
+प्राणैरिति पञ्चम्यर्थे तृतीया, प्राणेभ्य इति यावत् ॥ २३ ॥
+
+( जनकानां--ऽअनन्तं बत मे वित्तं यस्य मे नास्ति किञ्चन । मिथिलायां प्रतीप्तायां न मे किञ्चित्प्रदह्यते ॥ ऽ इति प्रोक्तनिरतिशयकीर्तिमतामपि कुले । भर्तारं--भरणदक्षं ऽवित्तमिच्छन्ति मातरःऽ इत्युक्तधनवन्तं--, रामं--ऽरूपमिच्छन्ति कन्याकाः ।ऽ इत्युक्तरूपवन्तं, ऽदशरथात्मजंऽ ऽबान्धवाः कुलमिच्छन्तिऽ इत्युक्तरीत्या बन्धुकांक्षितं चगो।)
+
+(सीता वीर्यशुल्केति मम प्रतिज्ञा सत्या जाता ॥ )
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1437,6 +2208,20 @@ With Viśvāmitra’s blessing, Janaka dispatches swift envoys on chariots to Ay
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Brāhmaṇa, by your permission let my counsellors speedily post hence, O Kauśika, to Ayodhyā, in cars; and with humble speech bring the king to my capital. And let them communicate to him all about the bestowal of’ Sītā upon Rāma, in consequence of his having bent the bow.
+</details>
+
+<details><summary>Griffith</summary>
+
+If thou, O Bráhman, leave concede, 
+My counsellors, with eager speed,
+
+Borne in their flying cars, to fair 
+Ayodhyá's town the news shall bear,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1518,6 +2303,29 @@ With their observant submissions those ministers will narrate in detail about th
 
 **Śiromaṇi** notes that vv. 23–24 form a single syntactic unit (_ślokadvayaṃ saṃmilitānvayi_): Sītā must be given to Rāma with Viśvāmitra’s consent (_bhavato ’numate = bhavadanumatyā_, **Govindarāja**), and therefore Janaka’s counselors should hasten to Ayodhyā to report the promised bestowal of Sītā (_vīryaśulkāyāḥ pradānam_) and invite Emperor Daśaratha with humble words (_praśritair = vinayānvitaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मम मन्त्रिण इत्यन्वयः । अनुमते । अनुमतकृत्यसाधननिमित्तमित्यर्थः । भवतोऽनुम्येति वार्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+राजानमिति । प्रश्रितैः विनयसहितैः
+
+कौशिक इति । कृतशासनान् दत्तविवाहसन्देशपत्रिकान्
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां सप्तषष्टितमः सर्गः ॥ ६७ ॥
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+भवतो ऽनुमते--निमित्तसप्तमीयं--अनुमतकृत्यसाधननिमित्तमित्यर्थः । मन्त्रिणः अयोध्यां गच्छन्त्विति योजना
+
+सर्वशश्चेति । सर्वमप्यत्रत्यवृत्तान्तमिति शेषः ॥ २५ ॥
+
+(प्रश्रितैःविनयसहितैः।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1527,6 +2335,26 @@ With their observant submissions those ministers will narrate in detail about th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Let them acquaint the monarch with the welfare of the Kākutsthas protected by the ascetic; and let them, speedily posting hence, bring the delighted king.
+</details>
+
+<details><summary>Griffith</summary>
+
+With courteous message to entreat 
+The king to grace my royal seat.
+
+This to the monarch shall they tell, 
+The bride is his who won her well:
+
+And his two sons are resting here 
+Protected by the holy seer.
+
+So, at his pleasure, let them lead 
+The sovereign to my town with speed.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1580,6 +2408,13 @@ With their observant submissions those ministers will narrate in detail about th
 
 **Tilaka** and **Śiromaṇi** gloss _muniguptau_ as “protected by Sage Viśvāmitra” (_viśvāmitrarakṣitau_): hearing both that his two sons are safe under the sage’s guardianship and that Rāma has won Sītā, Daśaratha will be filled with joy (_prītiyuktam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मुनीति । काकुत्स्थौ रामलक्ष्मणौ मुनिगुप्तौ विश्वामित्ररक्षितौ इत्यपि  
+नृपाय सुशीघ्रगा दूताः कथयन्तु अतो ऽपि प्रीतियुक्तं राजानमानयन्तु । चकार  
+इतीत्यर्थे वैशब्दः अप्यर्थे तुशब्दः अतो ऽपीत्यर्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1590,6 +2425,19 @@ With their observant submissions those ministers will narrate in detail about th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And thereupon Kuśika’s son said,—So be it. And the righteous king, summoning his counsellors, despatched them to Ayodhyā with his letter, to communicate all duly to the king, and bring him thither.
+</details>
+
+<details><summary>Griffith</summary>
+
+The hermit to his prayer inclined
+And Janak, lord of virtuous mind,
+With charges, to Ayodhyá sent
+His ministers: and forth they went.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1659,6 +2507,44 @@ Kauśika replied, “So be it (_kauśikas tu tathety āha_)!” And the righteou
 **67.27 (kṛtaśāsanān & yathāvṛttaṃ samākhyātum)**
 
 Both **Tilaka** and **Govindarāja** gloss _kṛtaśāsanān_ as envoys furnished with written letters of auspicious tidings (_dattakalyāṇasaṃdeśapatrikān_) and _ābhāṣya_ as summoning and instructing them (_āhūya saṃbodhya ca_), while **Śiromaṇi** notes that the six-pāda verse forms a single unified sentence (_sārdhaśloka ekānvayī_) culminating in the twin infinitives _samākhyātum_ and _ānetum_.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने सप्तषष्टितमः सर्गः ॥ ६७ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कौशिक इति । कौशिकस्तथेत्याह अत एव धर्मात्मा राजा जनकः यथा वृत्तं तथैव  
+समाख्यातुं नृपं दशरथमानेतुं च कृतशासनान्मन्त्रिणः आभाष्य सम्बोध्य  
+अयोध्यां प्रेषयामास । तुशब्दो हेत्वर्थे एकश्च एवार्थे । सार्धश्लोक  
+एकान्वयी
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ बालकाण्डे  
+सप्तषष्टितमः सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कौशिकश्च तथेत्याह राजा चाभाष्य मन्त्रिणः ।
+
+अयोध्यां प्रेषयामास धर्मात्मा कृतशासनान् ॥ २७ ॥
+
+यथावृत्तं समाख्यातुमानेतुं च नृपं तदा ॥ २८ ॥
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे सप्तषष्टितमः सर्गः
+
+--
+
+आभाष्यआहूयेति यावत् । कृतशासनान्दत्तकल्याणसन्देशपत्रिकानिति यावत् । दार(२८)मानः सर्गः ॥ २८ ॥
+
+(१ प्रीतियुक्तं तुङ।च।ज।झ)
+
+( प्रीतियुक्तमिति क्रियाविशेषणम्ति।)
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे सप्तषष्टितमः सर्गः
 </details>
 </details>
 

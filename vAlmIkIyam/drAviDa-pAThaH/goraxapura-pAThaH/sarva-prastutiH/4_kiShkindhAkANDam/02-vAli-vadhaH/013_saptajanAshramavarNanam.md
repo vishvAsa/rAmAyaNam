@@ -41,6 +41,15 @@ Raising his gold-decked bow and sun-bright arrows, Rāma marches from Ṛṣyam�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Thus with Sugríva, from the side 
+Of Rishyamuka, Ráma hied,
+
+And stood before Kishkindhá's gate 
+Where Báli kept his regal state.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ऋष्यमूकात् स धर्मात्मा किष्किन्धां लक्ष्मणाग्रजः ।  
@@ -70,6 +79,13 @@ From Ṛṣyamūka, that righteous-souled (_dharmātmā_) elder brother of Lak�
 
 Commenting on **13.1–3**, **Śiromaṇi** construes the opening three verses as a single syntactic unit (श्लोकत्रयमेकान्वयि) describing Rāma's advance with his gold-adorned bow. On **13.3c** (संहतग्रीवः), **Tilaka** and **Bhūṣaṇa** explain the epithet either as naturally thick-necked (निबिडकण्ठ इत्यर्थः) or as having his neck bound with the _gajapuṣpī_ creeper (गजपुष्पीबन्धनेन वा).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+किष्किन्धाप्रस्थानानन्तरकालिकं रामवृत्तान्तमाह ऋष्यमूकादित्यादिभिः ।  
+सहसुग्रीवः सुग्रीवसहितः लक्ष्मणाग्रजो रामः वालिविक्रमपालितां  
+किष्किन्धाम् । ऋष्यमूकात् जगाम
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -79,6 +95,15 @@ Commenting on **13.1–3**, **Śiromaṇi** construes the opening three verses a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The hero in his warrior hold 
+Raised his great bow adorned with gold,
+
+And drew his pointed arrow bright 
+As sunbeams, finisher of fight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -119,6 +144,14 @@ the valour of Vali, namely Kishkindha. [4-13-1, 2]
 
 —Rāma having raised aloft his great bow adorned with gold (_mahac cāpam kāñcanabhūṣitam_) and having taken up his battle-winning arrows (_śarān raṇasādhakān_) bright as the sun (_ādityasaṃkāśān_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समिति । रामः काञ्चनभूषितं महत् चापं समुद्यम्य रणसाधकान् शरान् गृहीत्वा  
+अग्रतः प्रथमं ययौ । तस्य राघवस्य रामस्य पृष्ठतः सुग्रीवप्रभृतिर्ययौ ।  
+संहतग्रीव इत्यस्य संहता संबद्धा ग्रीवा यस्य स इत्यर्थः ।  
+श्लोकत्रयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -128,6 +161,12 @@ the valour of Vali, namely Kishkindha. [4-13-1, 2]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Strong-necked Sugríva led the way 
+With Lakshman mighty in the fray.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -169,6 +208,23 @@ Stern-necked Sugreeva and the great mighty Lakshmana strode ahead of that great 
 
 Ahead (_agrataḥ_) of that great-souled Rāghava marched compact-necked (_saṃhatagrīvaḥ_) Sugrīva and Lakṣmaṇa of mighty strength (_mahābalaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संहतग्रीवो दृढबन्धबद्धग्रीवः । हरियूथपानामपि यूथं पाति तादृशः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अग्रत इति । संहतग्रीवः निबिडकण्ठ इत्यर्थः । इदं स्वरूपकीर्तनम्, गज लतां, कुन्दलतां वा । उत्पाटच शुभदारुजाम् इति पाठः । देवदारुद्रुमाश्रिताम् "भद्रदारुद्रुकिलिमं देव दारुणि" इत्यमरः ॥ ३९-४२ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकायां किष्किन्धाकाण्डव्याख्यायां द्वादशः सर्गः ।  
+टी०—अग्रत इति । सुग्रीवः प्रस्थानकाले संहतग्रीवः दृढकन्धरः ॥ ३-९ ॥ स०—विपरीत इति । विपरीते रात्रौ । "विपरीतं तु शर्वरी" इत्यभिधानात् । सूर्यः राकामध्यगत श्चन्द्रः । "राकामध्यगतश्चन्द्रः सूर्य इत्यभिधीयते" इत्युक्तः । नक्षत्रमाला सूर्ये इवायमपि शुभ इति विप रीतः अभूतदृष्टान्त इति वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अग्रत इति । संहतग्रीवः निबिडकण्ठ इत्यर्थः । इदं स्वरूपकीर्तनम्,  
+गजपुष्पीबन्धनेन वा ॥ ४।१३।३,४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -178,6 +234,18 @@ Ahead (_agrataḥ_) of that great-souled Rāghava marched compact-necked (_saṃ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Nala and Níla came behind 
+With Hanumán of lofty mind.
+
+And valiant Tára, last in place, 
+A leader of the Vánar race.
+
+They gazed on many a tree that showed 
+The glory of its pendent load,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -239,6 +307,15 @@ On **13.4d** (हरियूथपयूथपः), **Tilaka** explains that T�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And brook and limpid rill that made 
+Sweet murmurs as they seaward strayed.
+
+They looked on caverns dark and deep, 
+On bower and glen and mountain steep,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -316,6 +393,23 @@ divinities - Rama Tilaka.
 
 Glossing the four terms for caves in **13.6** to rule out tautology (इति न पौनरुक्त्यं, **Śiromaṇi**), **Tilaka**, **Śiromaṇi**, and **Bhūṣaṇa** distinguish कन्दराणि as house-shaped mountain caverns (मन्दिराकारपर्वतविवराणि), निर्दराणि as split rock-fissures (स्फुटितशैलरन्ध्रविशेषान्), गुहाः as natural self-formed hollows (देवखातबिलानि), and दरीः as vast or fearsome gorges (महारन्ध्राणि; भयंकरगुहाः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कंदराणि मन्दिराकारपर्वतविवराणि । निर्दराणि शिलाविवराणि । गुहा देवखातगिरिविलानि । दर्यो गह्वराणि ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अथ कार्यसिद्धिसूचकपदार्थानुभवविशेषं दर्शयति-ते वीक्षमाणा इत्यादिना ।
+
+कन्दराणि गृहाकारगुहाविशेषान् । निर्दराणि स्फुटितशैलरन्ध्रविशेषान् । गुहाः देवखातबिलानि । दरीः गुहाविशेषान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ कार्यसिद्धिसूचकपदार्थानुभवविशेषं दर्शयति ते वीक्षमाणा इत्यादिना
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -333,6 +427,12 @@ Along the road they behold beryl-clear lakes echoing with waterbirds and lotus b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And saw the opening lotus stud 
+With roseate cup the crystal flood,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -407,6 +507,19 @@ the unbroken compound and segregated word order are given below for reading plea
 
 Commenting on **13.7b** (आकोशकुड्मलैः), **Tilaka**, **Śiromaṇi**, and **Bhūṣaṇa** explain that the lotuses were adorned with buds extending right to the tip of their sheaths, meaning slightly opened blossoms (ईषद्विकसितमुकुलैः). On **13.8a**, **Tilaka** glosses कारण्डैः as _kāraṇḍava_ ducks (कारण्डवैः), while **Bhūṣaṇa** cites the _Vaijayantī_ lexicon (कारण्डको महापक्षी इति वैजयन्ती).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आकोशमग्रभागपर्यन्तं कुड्मलैर्मुकुलरूपैस्तेनेषद्विकसितैः पद्मैः शोभितानवलोकयन् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आकोशकुड्मलैः ईषद्विकसितमुकुलैः ।
+
+रामानु०-कन्दराणि गुहाश्चैव शैलांस्तानि वनानि च । शिखराणि च मुख्यानि दरीश्च प्रियदर्शनाः । इति बहुकोशेषु पाठः । कन्दराणि मन्दिराकाराकारितशिलाविवरविशेषान् । गुहाः देवखात बिलानि । दरीः स्फुटितशैलरन्ध्रविशेषान् ॥ वैदूर्यविमलैः पर्णैः पद्मैश्वाकोशकुड्मलैः । शोभितान् सजलान्मार्गे तटाकांश्च व्यलोकयन् इति पाठः । अकोशकुड्मलैः अकोशैः विकसितैः कुड्मलैः मुकुलैः ।  
+कारण्डैः । "कारण्डको महापक्षी" इति वैजयन्ती । सारसैः सरोनिवासैः शकुनैरुपनादितान् तटाकान् व्यलोकयन्निति पूर्वेणान्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -416,6 +529,15 @@ Commenting on **13.7b** (आकोशकुड्मलैः), **Tilaka**, **Ś
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+While crane and swan and coot and drake 
+Made pleasant music on the lake,
+
+And from the reedy bank was heard 
+The note of many a happy bird.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -465,6 +587,17 @@ like that with Chakravaaka-s and other birds. [4-13-8]
 
 —[lakes] echoing (_pratināditān_) with _kāraṇḍava_ ducks (_kāraṇḍaiḥ_), _sārasa_ cranes (_sārasaiḥ_), swans (_haṃsaiḥ_), _vañjula_ birds (_vañjulaiḥ_), water-hens (_jalakukkuṭaiḥ_), _cakravāka_ sheldrakes (_cakravākaiḥ_), and other birds as well—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कारण्‍डैः कारण्‍डवैः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कारण्डैः "कारण्डको महापक्षी" इति वैजयन्ती । सारसैः सरोनिवासैः  
+शकुनैरुपनादितान् तटाकान् व्यलोकयन्निति पूर्वेणान्वयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -474,6 +607,15 @@ like that with Chakravaaka-s and other birds. [4-13-8]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In open lawns, in tangled ways, 
+They saw the tall deer stand at gaze,
+
+Or marked them free and fearless roam, 
+Fed with sweet grass, their woodland home.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -530,6 +672,19 @@ in the forest, and else where standing. [4-13-9]
 
 On **13.9a** (मृदुशष्पाङ्कुराहारान्), **Tilaka** and **Śiromaṇi** gloss शष्पं as tender grass-shoots (कोमलतृणाङ्कुरभक्षणकर्तॄन्) eaten by deer standing on dry ground (जलाकृत्रिमभूमिषु). On **13.10**, **Tilaka** and **Bhūṣaṇa** explain the wild tuskers are called `enemies of lakes' (तटाकवैरिणः) because they batter down the embankments (कूलघातित्वादेव तटाकवैरित्वम्) and roam alone (असहायचरान्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शष्पं तृणम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मृदुश्वष्पेति । चरतः स्थितांश्चापश्यन् ।
+
+रामानु०-चरतः सर्वतः पश्यन्निति पाठः ।  
+तटाकवैरिण इत्यादि । तटाकवैरिणः कलुषीकरणात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -543,6 +698,18 @@ On **13.9a** (मृदुशष्पाङ्कुराहारान्), 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+At times two flashing tusks between 
+The wavings of the wood were seen,
+
+And some mad elephant, alone, 
+Like a huge moving hill, was shown.
+
+And scarcely less in size appeared 
+Great monkeys all with dust besmeared.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -653,6 +820,24 @@ cognate word and *khecara* is its adjective, as observed by Dr. Satya Vrat in hi
 
 Glossing **13.10d–11** (द्विरदान्), **Bhūṣaṇa** notes that `two-tusked' excludes four-tusked celestial elephants (चतुर्दन्तन्यावृत्तिः), and explains गिरितटोत्कृष्टान् as those who have gouged the mountain slopes (उल्लिखितगिरितटान्). On **13.11c**, **Tilaka** and **Śiromaṇi** note the forest monkeys looked like walking mountains and elephants because their bodies were powdered with earth-dust (महीरेणुव्याप्तशरीरान्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कूलघातित्वादेव तटाकवैरित्वम् । एकचरानसहायचरान् ।
+
+द्विरदप्रख्यान्गजतुल्यान् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०—तटाकवैरिण इत्यादि । द्विरदवारणशब्दयोस्तत्तत्स्थलावस्थितव्यक्तिभेदवाचकत्वेन न पौनरुक्त्यम् । गिरितटानुत्कर्षन्तीति गिरितटोत्कृष्टाः तान् । कर्तरि क्तः ॥ १०-११ ॥ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तटाकवैरिण इत्यादि । तटाकवैरिणः कलुषीकरणात् । एकचरान् एकाकिनः द्विरदाः  
+द्विदन्ता इति चतुर्दन्तव्यावृत्तिः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -670,6 +855,21 @@ Beholding a cloud-dark grove ringed by plantain trees, curious Rāma asks its hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And various birds that roam the skies, 
+And silvan creatures, met their eyes,
+
+As through the wood the chieftains sped, 
+Anil followed where Sugríva led.
+
+Then Ráma, as their way they made, 
+Saw near at hand a lovely shade,
+
+And, as he gazed upon the trees, 
+Spake to Sugríva words like these;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -720,6 +920,38 @@ As they were advancing swiftly there (_teṣām tu gacchatām tatra tvaritam_), 
 
 On **13.13c** (द्रुमषण्डवनं), **Tilaka** and **Śiromaṇi** gloss षण्डः as a dense cluster of trees (द्रुमसमूहनिबिडं काननं), citing the _Medinī_ lexicon, while **Bhūṣaṇa** notes that specifying `tree-groves' excludes mere creeper-thickets (लतागुल्मव्यावृत्तिः). On **13.14**, **Bhūṣaṇa** remarks the grove is compared to a cloud because of its dark-blue hue (नीलवर्ण उपमा).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्रुमाणां षण्डः समूहो यस्मिंस्तादृशं वनम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तेषां त्विति । द्रुमषण्डं वृक्षषण्डमयमिति लतागुल्मव्यावृत्तिः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । वृक्षादीन् वीक्ष्यमाणाः तत्र कन्दराणि मन्दिरवत्प्रकाशमानानि  
+गिरिविवराणि निर्झराणि पाषाणविवराणि गुहाः देवनिलयीभूतगिरिविवराणि दर्यः  
+भयंकरगुहाः इति न पौनरुक्त्यं वैदूर्यविमलैः वैदूर्यवत्स्वच्छैः पर्णैः  
+उपलक्षितैः आकोशकुड्मलैः अग्रभागपर्यन्तं कुड्मलविशिष्टैः पद्मैः शोभितान्  
+सजलान् जलसहितान् तटाकान् अवलोकयन् अवलोकयन्तः कारण्डाद्यैः शकुनैः  
+प्रतिनादितान् मृदुशष्पाङ्कुराहारान् कोमलतृणाङ्कुरभक्षणकर्तृ़न् स्थलीषु  
+अकृत्रिमभूमिषु स्थितान् हरिणांश्च पश्यन्पश्यन्तः शुक्लदन्तविभूषितान्  
+घोरान् भयङ्करान् एकचरान् सहायराहित्येन गमनकर्तृ़न् कूलघातिनः अत एव  
+तटाकवैरिणः चरतो गच्छतः द्विरदान् गजान् मत्तान् मदविशिष्टान्  
+गिरितटोत्कृष्टान् गिरितटाः उत्कृष्टाः विदारिताः यैस्ते तान् जङ्गमान्  
+गच्छतः पर्वतानिव महीरेणुसमुत्थितान् महीरणुव्याप्तशरीरान् अत एव  
+द्विरदप्रख्यान् गजसदृशान् अन्यांश्च वनचरान् खेचरान् विहङ्गमांश्च  
+पश्यन्तस्ते रामादयः सुग्रीववशवर्तिनश्च त्वरिताः सन्तः जग्मुः ।  
+श्लोकाष्टकमेकान्वयि ॥ ४।१३৷৷५१२ ॥
+
+तेषामिति । गच्छतां तेषां मध्ये रघुनन्दनः द्रुमषण्डवनं  
+द्रुमसमूहनिबिडकाननं दृष्ट्वा सुग्रीवमब्रवीत् "षण्डं पद्मादिसंघाते न  
+स्त्री स्याद्रोपतौ पुमान्" इति मेदिनी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -729,6 +961,12 @@ On **13.13c** (द्रुमषण्डवनं), **Tilaka** and **Śiroma�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Those stately trees in beauty rise, 
+Fair as a cloud in autumn skies,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -772,6 +1010,18 @@ is shining forth like a cloudscape in sky. [4-13-14]
 
 “Here shines a dense cluster of trees (_vṛkṣaṣaṇḍaḥ prakāśate_) like a cloud in the sky (_megha ivākāśe_), vast as a massed bank of clouds (_meghasaṃghātavipulaḥ_) and ringed on its borders by plantain trees (_paryantakadalīvṛtaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वृक्षषण्डो वृक्षसमूहः । मेघेत्याद्युत्तरान्वयि ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह एष इति । मेघसंघातविपुलं मेघसमूहेन व्याप्तं पर्यन्तकदलीवृतं  
+चतुर्दिक्षु कदलीसंयुक्तम् एष वृक्षषण्डः आकाशे मेघ इव प्रकाशते । सामान्ये  
+नपुंसकम् मेघसंघातेत्याद्युत्तरावन्वयि वा, तत्र वनं विशेष्यं बोध्यम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -781,6 +1031,12 @@ is shining forth like a cloudscape in sky. [4-13-14]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I fain, my friend, would learn from thee 
+What pleasant grove is that I see.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -830,6 +1086,18 @@ tvayaa* = inquisitiveness, to be clear, be made, I, wish to, by you.
 
 On **13.15c–d** (कौतूहलापनयनं), **Tilaka** and **Śiromaṇi** explain that Rāma asks Sugrīva to remove his eager curiosity regarding the grove's origin (त्वया कर्त्रा कौतूहलस्यौत्सुक्यस्यापनयनं निवर्तनं). On **13.17**, **Śiromaṇi** notes that Sugrīva describes the vast hermitage while walking (गच्छन्नेव), praising its sweet roots, fruits, and fatigue-dispelling waters.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वया कर्त्रा । कौतूहलस्यौत्सुक्यस्या-
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+किमिति । एतत् एतादृशं किं कथम् एतज्ज्ञातुमहमिच्छामि । तत्र हेतुः यतो मे  
+कौतूहलम् एतत्कारणश्रवणविषयकोत्कटेच्छा अतस्त्वया कौतूहलापनयनं  
+कर्तुमिच्छामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -839,6 +1107,12 @@ On **13.15c–d** (कौतूहलापनयनं), **Tilaka** and **Śiro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus Ráma spake, the mighty souled; 
+And thus his tale Sugríva told:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -881,6 +1155,12 @@ of that forest while proceeding on the way. [4-13-16]
 
 Hearing that speech of great-souled Rāghava, Sugrīva, even as he walked along (_gacchann eva_), recounted the story of that great forest (_ācacakṣe &#x27;tha tan mahad vanam_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । सुग्रीवः गच्छन्नेव राघवस्य वचः श्रुत्वा तद्वनं  
+वनप्रवृद्धिकारणम् आचचक्षे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -890,6 +1170,15 @@ Hearing that speech of great-souled Rāghava, Sugrīva, even as he walked along 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'That, Ráma, is a wide retreat 
+That brings repose to weary feet.
+
+Bright streams and fruit and roots are there, 
+And shady gardens passing fair.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -932,6 +1221,13 @@ remover." Thus Sugreeva started telling Rama. [4-13-17]
 
 “O Rāghava, this is a vast hermitage (_vistīrṇam āśramam_) that dispels all fatigue (_śramanāśanam_), richly endowed with pleasure-gardens and woods (_udyānavanasampannam_) and blessed with sweet roots, fruits, and water (_svādumūlaphalodakam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनकारमाह एतदिति । उद्यानवनसंपन्नमुद्यानवनैर्निबिडं स्वादुमूलफलोदकं  
+स्वादुविशिष्टमूलादियुक्तम् अत एव श्रमनाशनं विस्तीर्णमेतदाश्रममवेहीति  
+शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -941,6 +1237,12 @@ remover." Thus Sugreeva started telling Rama. [4-13-17]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There, neath the roof of hanging boughs, 
+The sacred Seven maintained their vows.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -996,6 +1298,17 @@ the upside-down yogic body posture, and who always reclined in water. [4-13-18]
 
 Commenting on **13.18**, **Tilaka** and **Śiromaṇi** explain that seven ascetics renowned collectively as the _Saptajanas_ (सप्तजना इति प्रसिद्धाः) practiced fierce vows (तीक्ष्णव्रतपरायणाः) here, constantly performing penance with their heads planted downward toward the earth (भूप्रतिष्ठापितशिरसः) and making their beds within the water (विहितजलशयनादिमन्तः).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अत्र सप्तजना नाम मुनयः संशितव्रताः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अत्रेति । संशितव्रतास्तीक्ष्णव्रतपरायणाः नियतमधःशीर्षाः जलशायिनः  
+विहितजलशयनादिमन्तः सप्त तत्संख्याकाः सप्तजना नाम मुनयः आसन्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1013,6 +1326,18 @@ Sugrīva explains how the seven sages subsisted on air, ascended bodily to heave
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Their heads in dust were lowly laid, 
+In streams their nightly beds were made.
+
+Each seventh night they broke their fast, 
+But air was still their sole repast,
+
+And when seven hundred years were spent 
+To homes in heaven the hermits went.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1067,6 +1392,23 @@ they practised their asceticism for seven hundred years and went to heavens with
 
 On **13.19**, **Tilaka**, **Śiromaṇi**, and **Bhūṣaṇa** explain that the sages fed solely on wind once every seven nights (सप्तरात्रस्य एकवारं कृताहाराः) and ascended to heaven in their physical bodies (शरीरसहिताः) after seven hundred years. On **13.21d** (न निवर्तन्ति), **Tilaka** and **Bhūṣaṇa** note that intruding creatures perish on the spot (अत्रैव म्रियन्ते इत्यर्थः).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एष इति । मेघ इवेति नीलवर्णे उपमा ॥ १४-१८ ॥ सप्तरात्रेति । सप्तरात्रकृताहाराः वायुना सप्तरात्रस्य एकवारं कृताहाराः । सप्तभिर्वर्षशतैरित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एष इति । मेघ इवेति नीलवर्णे उपमा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सप्तजननाम्नि निमित्तं बोधयन्नाह सप्तेति । सप्तरात्रे व्यतीते सतीति शेषः,  
+वायुना कृताहाराः अचलवासिनः निश्चलनिवसनशीलाः मुनयः सकलेवराः शरीरसहिताः  
+सप्तमिः वर्षशतैः दिवं याताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1076,6 +1418,15 @@ On **13.19**, **Tilaka**, **Śiromaṇi**, and **Bhūṣaṇa** explain that the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Their glory keeps the garden yet, 
+With walls of stately trees beset.
+
+Scarce would the Gods and demons dare, 
+By Indra led, to enter there.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1121,6 +1472,18 @@ for Indra together with all gods and demons. [4-13-20]
 
 “Through their ascetic power (_teṣām etat prabhāveṇa_), this hermitage, enclosed by a rampart of trees (_drumaprākārasaṃvṛtam_), is utterly unassailable (_sudurādharṣam_) even by the gods and demons together with Indra (_sendraiḥ surāsuraiḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तेषामित्यादि । तत्तत्स्थलावस्थितव्यक्तिभेदवाचकत्वेन न पौनरुक्त्यम् । गिरितटोत्कृष्टान् गिरितानुत्कर्षन्तीति तथा ॥ १०-१९ ॥ गच्छन्नेवेति । शतृप्रत्ययेन कार्यत्वरा सूचिता ॥ १६-१८ ॥ सप्तरात्रकृताहाराः सप्तसु रात्रिषु वायुनैव कृताहारा इति यावत् । सप्तरात्रे सति वायुना कृताहारा इति वा ॥ १९-२१ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेषामिति । तेषां सप्तजनानां प्रभावेण तेजसा द्रमप्राकारसंवृतं  
+द्रुमरूपप्राकारप्रावृतं सेन्द्रैः सुरासुरैरपि सुदुराधर्षं  
+तेषामेतदाश्रमम् अवेहीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1130,6 +1493,18 @@ for Indra together with all gods and demons. [4-13-20]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No beast that roams the wood is found, 
+No bird of air, within the bound;
+
+Or, thither if they idly stray, 
+They find no more their homeward way.
+
+You hear at times mid dulcet tones 
+The chime of anklets, rings, and zones.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1175,6 +1550,19 @@ they do not return. [4-13-21]
 
 “Birds shun this [grove] (_pakṣiṇo varjayanty etat_), and so do other forest-roaming creatures (_tathānye vanacāriṇaḥ_); and those who enter here out of folly (_viśanti mohād ye &#x27;py atra_) never return again (_na nivartanti te punaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेषामित्यादि । विशन्तीति । ये मोहादत्राश्रमे विशन्ति न ते निवर्तन्ते  
+किन्तु तत्रैव नश्यन्तीत्यर्थः ॥ ४।१३।२०,२१ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पक्षिण इति । एतदाश्रमं पक्षिणः अन्ये च वनचारिणः वर्जयन्ति  
+अतितेजोदर्शनजनितभिया न गच्छन्तीत्यर्थः । मोहात् अविवेकात् अत्र अस्मिन्  
+आश्रमे ये विशन्ति ते पुनर्न निवर्तन्ति निवर्तन्ते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1184,6 +1572,12 @@ they do not return. [4-13-21]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+You hear the song and music sound, 
+And heavenly fragrance breathes around,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1235,6 +1629,35 @@ audible, and oh, Raghava, one can sense a divine fragrance too. [4-13-22]
 
 Explaining why ornament-tinklings and music are heard in an empty hermitage (**13.22**), **Bhūṣaṇa** remarks that the sages, though ascended to heaven, return in subtle bodies to sport with celestial nymphs (दिवं गताः शरीराणामन्तरेण पुनरत्रागत्याप्सरोभिः क्रीडन्तीत्याशयेनाह), whose ornament-chimes imply dancing (भूषणरवेण नृत्तमुपलक्ष्यते), accompanied by sweet-syllabled song (सकलाक्षराः) and divine fragrance.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३८ ॥ गजपुष्पी नागपुष्पी लता । शुभं सम्यग्लक्षयतीति शुभलक्षणा ताम् ।  
+३९ ॥ व्यसर्जयन्निसृष्टवान् । समर्पितवानित्यर्थः ।  
+४० ॥ लतया शुक्लपुष्पनागपुष्पीलतया । संध्यारागसहिततोयद इव स्वयं बलाकानां माल्येव तया लतया शुशुभे ।  
+४१ ॥ रामवाक्ये तत्करणे समाहित उद्युक्तः ।  
+४२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीये आदिकाव्ये किष्किन्धाकाण्डे द्वादशः सर्गः ।  
+ऋष्यमूकादिति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दिवं गताः शरीरान्तरेण पुनरत्रागत्याप्सरोभिः क्रीडन्तीत्याशयेनाह-विभूषणेत्यादिना । भूषणरवेण नृत्तमुपलक्ष्यते । सकलाक्षरा इति गीतस्वनविशेषणम् । तूर्यशब्दोत्र गीताभिन्नवाद्यपरः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दिवं गताः शरीरान्तरेण पुनरत्रागत्याप्सरोभिः क्रीडन्तीत्याशयेनाह  
+विभूषणेत्यादिना । भूषणरवेण नृत्तमुपलक्ष्यते । सकलाक्षरा इति  
+गीतस्वनविशेषणम् । तूर्यशब्दो ऽत्र गीतभिन्नवाद्यपरः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विभूषणेति । सकलाक्षराः मधुराक्षरसहिताः विभूषणरवाः विभूषणस्वनाः  
+तूर्यगीतस्वनाश्च श्रूयन्ते दिव्यो गन्धश्च अनुभूयते इति शेषः । एतेन  
+तत्रत्यानामतिसुखं सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1244,6 +1667,18 @@ Explaining why ornament-tinklings and music are heard in an empty hermitage (**1
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There duly burn the triple fires 
+Where mounts the smoke in curling spires,
+
+And, in a dun wreath, hangs above 
+The tall trees, like a brooding dove.
+
+Round brunch and crest the vapours close 
+Till every tree enveloped shows
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1296,6 +1731,32 @@ pigeon is apparent muffling the treetops. [4-13-23]
 
 On **13.23–24**, **Tilaka** observes that the grove remains not merely a realm of celestial enjoyment (_bhogabhūmi_) but also of Vedic ritual (न केवलं भोगभूमिः कर्मभूमिरपीत्याह), for the three sacred fires still blaze, shrouding the emerald-green treetops in dense dove-gray smoke (कपोताङ्गवदरुणो धूसरो घन इव) like cloud-wrapped beryl mountains.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+त्रेतेति । त्रेताग्निदीपने लिङ्गमाह-धूमो हीति । घनः निबिडः ।  
+कपोताङ्गारुणः अरुणोधूसरः तपसा देवत्वं गता अपि स्वसामर्थ्येनेच्छया अमरगणाः पूर्वस्थाने विहर न्तीति भावः ॥ २३-२६ ॥ ततो रामः इति । समुद्दिश्य महात्मानः महात्मनः ॥ २७-३० ॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्रेतेति । त्रेताग्निदीपने लिङ्गमाह धूमो हीति । घनः निबिडः ॥ ४।१३।२३,२४  
+॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+। ॥ ४।१३।१,२ ॥
+
+कपोताङ्गारुणः अरुणो धूसरः तपसा देवत्वं गता अपि स्वसामर्थ्येनेच्छया अमरगणाः पूर्वस्थाने विहरन्तीति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्रेतेति । त्रेताग्नयः । त्रेतायुगस्थापिता वह्नयः गार्हपत्यादयो वा  
+दीप्यन्ते अत एव कपोताङ्गारुणः कपोताङ्गवद्धूसरवर्णविशिष्ट अत एव घन इव  
+मेघसदृशः एष धूमः वृक्षाग्रान्वेष्टयन्निव प्रदृश्यते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1305,6 +1766,15 @@ On **13.23–24**, **Tilaka** observes that the grove remains not merely a realm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A hill of lazulite when clouds 
+Hang round it with their misty shrouds.
+
+With Lakshman, lord of Raghu's line, 
+In reverent guise thine head incline,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1343,6 +1813,12 @@ with clusters of clouds. [4-13-24]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “With their crowns wreathed in smoke (_dhūmasaṃsaktamastakāḥ_), these trees shine forth (_ete vṛkṣāḥ prakāśante_) like mountains of emerald-beryl (_vaiḍūryagirayo yathā_) veiled by banks of clouds (_meghajālapraticchannāḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एते इति । धूमसंसक्तमस्तकाः धूमाविष्टाग्रभागविशिष्टाः एते वृक्षा  
+मेघजालप्रतिच्छन्नाः मेघसमूहैः आच्छादिताः वैदूर्यगिरय इव प्रकाशन्ते
 </details>
 </details>
 
@@ -1412,6 +1888,12 @@ along with brother Lakshmana [4-13-25]
 
 As summarized in the sarga preface and commentary on **13.25–26**, Sugrīva urges Rāma and Lakṣmaṇa to bow with folded hands toward the seven sages (कल्याणकामैरवश्यप्रणम्यानि तान्प्रणमेति रामं प्रवर्तयति), assuring Rāma that no bodily harm or ill fortune (अशुभं किंचिच्छरीरे) ever befalls warriors who salute those purified souls.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कुर्विति । हे धर्मात्मन् तेषां सप्तजनानां प्रीतिमिति शेषः, उद्दिश्य  
+लक्ष्मणेन सह संहताञ्जलिः सन् प्रणामं कुरु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1466,6 +1948,18 @@ the least." Thus said Sugreeva to Rama. [4-13-26]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For those who bow (_praṇamanti hi ye_) to those sages of purified souls (_teṣām ṛṣīṇām bhāvitātmanām_), O Rāma, no inauspicious harm whatsoever (_na teṣām aśubham kiṃcit_) is found in their bodies (_śarīre vidyate_).”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रणम न्तीति । शरीरे अशुभं व्याध्यादिकम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्फलमाह प्रणमन्तीति । हे राम भावितात्मनां परिशीलितपरमात्मनामृषीणां ये  
+प्रणमन्ति तेषां शरीरे अशुभं शुभविरोधि शोकादिकमित्यर्थः, न विद्यते भवति ।  
+ऋषीणामित्यत्र संबन्धसामान्यविवक्षया षष्ठी
 </details>
 </details>
 
@@ -1526,6 +2020,26 @@ Thereupon Rāma, together with his brother Lakṣmaṇa, folded his hands in rev
 
 On **13.27–28**, the commentators note that righteous Rāma, together with his brother Lakṣmaṇa, folded his hands in reverence (कृताञ्जलिः) and bowed in the direction of those great-souled sages (तानृषीनभ्यवादयत्), whereafter Sugrīva and the Vānaras marched onward with joyful hearts (संहृष्टमानसाः), confident of victory.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+महात्मानः महात्मनः ।
+
+अभिवाद्येत्यनेन सर्वेषामभिवादनमनूद्यते । अत्राभिवादनं नमस्कारः, तेषां परोक्षत्वात् । अनेन सज्जनप्रणामो विजयावह इत्ययमर्थः सूचितः । तदिदं द्योत्यते उपरितनश्लोके उदिताग्यतेजस इति । प्रणामेनेति भावः ।
+
+विशन्तीति । ये मोहादत्राश्रमे विशान्ति न ते निवर्तन्ते किंतु तत्रैव नश्यन्ती त्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ततो राम इति । समुद्दिश्य महात्मानः महात्मनः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः सुग्रीवोक्तिश्रवणानन्तरं महात्मानः महात्मनः ऋषीन्समुद्दिश्य  
+अभ्यवादयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1535,6 +2049,23 @@ On **13.27–28**, the commentators note that righteous Rāma, together with his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And with fixt heart and suppliant hand 
+Give honour to the sainted band.
+
+They who with faithful hearts revere 
+The holy Seven who harboured here,
+
+Shall never, son of Raghu, know 
+In all their lives an hour of woe.'
+
+Then Ráma and his brother bent. And did obeisance reverent
+
+With suppliant hand and lowly head, 
+Then with Sugríva onward sped.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1580,6 +2111,19 @@ sages proceeded to Kishkindha well-pleased at heart. [4-13-28]
 
 Having offered salutation (_abhivādya ca_), righteous-souled Rāma, his brother Lakṣmaṇa, Sugrīva, and the Vānaras marched onward (_jagmuḥ_) with joyful hearts (_saṃhṛṣṭamānasāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभिवाद्येत्यनेन सर्वेषामभिवादनमनूद्यते । अत्राभिवादनं नमस्कारः, तेषां  
+परोक्षत्वात् । अनेन सज्जनप्रणामो विजयावह इत्ययमर्थः सूचितः । तदिदं  
+द्योत्यते उपरितनश्लोके उदिताग्र्यतेजस इति । प्रणामेनिति भावः ॥  
+४।१३।२८,२९ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभिवाद्येति । रामादयः अभिवाद्य प्रणम्य संहृष्टमानसाः सन्तः जग्मुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1589,6 +2133,21 @@ Having offered salutation (_abhivādya ca_), righteous-souled Rāma, his brother
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Beyond the sainted Seven's abode 
+Far on their way the chieftains strode,
+
+And great Kishkindhá's portal gained, 
+The royal town where Báli reigned.
+
+Then by the gate they took their stand 
+All ready armed a noble band,
+
+And burning every one 
+To slay in battle, hand to hand,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1640,6 +2199,27 @@ Having gone a long distance (_dūram adhvānam_) from that hermitage of the Sapt
 
 On **13.29–30**, having traversed the remaining distance beyond the Saptajana hermitage (तस्मात् सप्तजनाश्रमात्), Rāma, Lakṣmaṇa, and the Vānaras—blazing with fierce energy (उदितोग्रतेजसः) and grasping their weapons—beheld once more the unassailable city of Kiṣkindhā guarded by the valor of Indra's son Vālī (सुरेशात्मजवीर्यपालितां) for the slaying of their foe.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सकलाक्षराः कलान्यव्यक्तमधुराणि अक्षराणि वाक्यानि । गन्धश्च प्रतीयत इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने त्रयोदशः सर्गः ॥ १३ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां त्रयोदशः सर्गः ॥ १३ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । ते रामादयः सप्तजनाश्रमात् दूरमध्वानं गत्वा किष्किन्धां ददृशुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1651,6 +2231,11 @@ On **13.29–30**, having traversed the remaining distance beyond the Saptajana 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Their foeman, Indra's son,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1710,6 +2295,13 @@ same Vali, the son of Indra. [4-13-30]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Rāma&#x27;s younger brother [Lakṣmaṇa], Rāma, and the Vānaras (_rāmānujarāmavānarāḥ_), blazing with fierce energy (_uditogratejasaḥ_), grasped their weapons (_pragṛhya śastrāṇi_) and arrived here once more (_punar āgatās tv iha_) at the city guarded by the valor of Indra&#x27;s son (_sureśātmajavīryapālitām_) for the slaying of their foe (_vadhāya śatroḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह-- तत इति । उदितोग्रतेजसः रामानुजादयः शस्त्राणि  
+प्रगृह्य सुरेशात्मजवीर्यपालितां वालिपराक्रमरक्षितां पुरीं किष्किन्धां  
+पुनरागताः
 </details>
 </details>
 

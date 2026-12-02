@@ -41,6 +41,15 @@ Mārīca recounts to Rāvaṇa how, undeterred after his earlier escape, he ente
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'I told thee of that dreadful day 
+When Ráma smote and spared to slay.
+
+Now hear me, Rávan, while I tell 
+What in the after time befell.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवमस्मि तदा मुक्तः कथञ्चित् तेन संयुगे ।  
@@ -87,6 +96,26 @@ to Ravana. [4-39-1]
 
 “Thus was I somehow released by him in battle at that time (_tadā_); hear now what befell me even at this time (_idānīm api_), and what followed thereafter (_yad uttaram_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अपराधविहीनेषु नापराधं करोति यः । दयालुं सर्वभूतेषु तमहं राममाश्रये ॥  
+एवमित्यादि । इदानीमपि । यद्वृत्तं मद्विषयमभूत् तत् निरुत्तरं शृणुष्व  
+मध्ये वाक्याविच्छेदाकरणेन शृण्वित्यर्थः । यदुत्तरमिति पाठे  
+यत्सर्वान्तोत्तरं तदतिरिक्तासाध्यं तदपि शृण्वित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमिति । निरन्तरमिति पाठे मध्ये वाक्यविच्छेदाकरणेनेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामवीर्यं वर्णयितुं मारीचः स्ववृत्तान्तरमाह--एवमित्यादिभिः ।  
+एवमुक्तप्रकारेण तेन रामेण कथंचिन्मुक्तो यत् यत्नवान् यो ऽहमस्मि तस्य मे  
+उत्तरं लोकविलक्षणं यद्वृत्तं तच्छृणुष्व अहं वच्मीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -96,6 +125,12 @@ to Ravana. [4-39-1]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+At length, restored to strength and pride, 
+I and two mighty fiends beside
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -143,6 +178,25 @@ together with two more demons who were in the guise of animals. [4-39-2]
 
 “Though reduced to that plight (_tathākṛtaḥ_), I remained undeterred (_anirviṇṇaḥ_); accompanied by two _rākṣasas_ who had assumed the forms of deer (_mṛga-rūpābhyām_), I entered into the Daṇḍaka forest.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वं तथा कृतः प्राणसंकटं प्रापितोऽप्यहमनिर्विण्णोऽप्राप्ततद्विषयप्रवृत्तिवैराग्यः । ताभ्यां मृगरूपाभ्यां सहितोऽहमपि मृगरूपः सन्प्रविष्ट इत्यन्वयः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अनिर्विण्णः तथाकृतः । पूर्वं रामेण प्राणसङ्कटं प्रापितोप्यहमनिर्विण्णः कृतः पुनरपि श्रीरामनिरसनविषयक प्रवृत्तौ निष्फलत्वधीरहितः कृतः, पुनरपि श्रीरामनिरसनाय प्रवृत्तोहमिति यावत् । यद्वा तथाकृतः पूर्वं प्राणसङ्कटं प्रापितोपि अहमनिर्विण्णः अप्राप्तरामविषयप्रवृत्तिवैराग्यः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--राक्षसाभ्यामिति । तथा कृतः प्राप्तरामशरप्रक्षेपो ऽप्यहम्  
+अनिर्विण्णः रामयुद्धेष्वप्राप्तवैराग्यः सन् मृगरूपाभ्यां द्वाभ्यां  
+राक्षसाभ्यां सहितो मृगरूपो ऽहं दण्डकावनं प्रविष्टः । महामृग  
+इत्युत्तरग्रन्थस्वारस्यात् मृगरूपाभ्यामिति  
+विभक्तिवचनविपरिणामेनान्यत्राप्यन्वेति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -152,6 +206,18 @@ together with two more demons who were in the guise of animals. [4-39-2]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Assumed the forms of deer and strayed 
+Through Dandak wood in lawn and glade,
+
+I reared terrific horns: beneath 
+Were flaming tongue and pointed teeth.
+
+I roamed where'er my fancy led, 
+And on the flesh of hermits fed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -198,6 +264,16 @@ getting at Rama. [4-39-3]
 
 “With a blazing tongue (_dīpta-jihvaḥ_), huge fangs, and sharp horns (_tīkṣṇa-śṛṅgaḥ_), of mighty strength, I roamed the Daṇḍaka forest as a great flesh-eating deer (_māṃsa-bhakṣo mahā-mṛgaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दीप्तजिह्वा इत्यादिविशेषणत्रयेण निरपेक्षहननसाधनभूयस्त्वं विवक्ष्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दीप्तेति । दीप्तजिह्वत्वादिविशिष्टो ऽहं दण्डकारण्यं व्यचरम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -207,6 +283,15 @@ getting at Rama. [4-39-3]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In sacred haunt, by hallowed tree, 
+Where'er the ritual fires might be.
+
+A fearful shape, I wandered through 
+The wood, and many a hermit slew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -251,6 +336,11 @@ religious sanctuaries while reaching Rama. [4-39-4]
 
 “Among the fire-sanctuaries (_agnihotreṣu_), sacred bathing-places (_tīrtheṣu_), and sanctuary trees (_caitya-vṛkṣeṣu_), O Rāvaṇa, I roamed about, exceedingly dreadful (_atyanta-ghoraḥ_), assaulting those ascetics.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अग्नीति । अत्यन्तघोरो ऽहं तापसान् प्रधर्षयन् सन् अग्निहोत्रादिषु व्यचरम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -260,6 +350,15 @@ religious sanctuaries while reaching Rama. [4-39-4]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With ruthless rage the saints I killed 
+Who in the grove their tasks fulfilled.
+
+When smitten to the earth they sank, 
+Their flesh I ate, their blood I drank,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -303,6 +402,16 @@ saintliness, and drinking off their blood and feasting on their flesh. [4-39-5]
 
 “Slaying the righteous ascetics (_tāpasān dharma-cāriṇaḥ_) in the Daṇḍaka forest, drinking their blood and devouring their flesh—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निहत्येति । तापसान् निहत्य तेषां रुधिराणि पिबन् मांसानि भक्षयंश्च अत एव  
+वनगोचरान् त्रासयन् ऋषिमांसाशनः ऋषिमांसभक्षकः रुधिरप्रमत्तो ऽहं दण्डकावनं  
+व्यचरम् । श्लोकद्वयमेकान्वयि ३९।५६ ॥
+
+तदेति । तदा तस्मिन् काले धर्मदूषको ऽहं दण्डकारण्ये विचरन् तापसं धर्मम्  
+आश्रितं तदारामं तदः अमृतदाता आरामो विहारो यस्य तं रामम् आसादयम् अपीडयं च
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -312,6 +421,15 @@ saintliness, and drinking off their blood and feasting on their flesh. [4-39-5]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And with my cruel deeds dismayed 
+All dwellers in the forest shade,
+
+Spoiling their rites in bitter hate, 
+With human blood inebriate.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -435,6 +553,30 @@ Vaidehi and top-speeded-chariot-rider Lakshmana. [4-39-7, 8a]
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Once in the wood I chanced to see 
+Ráma again, a devotee,
+
+A hermit, fed on scanty fare, 
+Who made the good of all his care.
+
+His noble wife was by his side, 
+And Lakshman in the battle tried.
+
+In senseless pride I scorned the might 
+Of that illustrious anchorite,
+
+And heedless of a hermit foe, 
+Recalled my earlier overthow.
+
+I charged him in my rage and scorn 
+To slay him with my pointed horn,
+
+In heedless haste, to fury wrought 
+As on my former wounds I thought.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सोऽहं वनगतं रामं परिभूय महाबलम् ।  
@@ -486,6 +628,24 @@ indiscriminately dashed towards him, only to kill him, completely disregarding h
 
 **10:** “Fiercely enraged, sharp-horned, and in the form of a deer (_mṛgākṛtiḥ_), I rushed at him (_abhyadhāvam_), desiring to slay him in my mindless folly (_akṛta-prajñaḥ_) as I remembered that [earlier] blow.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामपराक्रमं जानन्नपि कथं तत्परिभवायोद्युक्त इत्यत्राह तापसो ऽयमिति ।  
+ज्ञात्वेति तापसत्वादहिंसापरेण भवितव्यमिति विश्वस्येत्यर्थः ।  
+एवंविधदुर्व्यापारप्रयोजकं वैरस्मरणम् अकृता अप्रवर्तिता प्रज्ञा  
+बुद्धिर्यस्य सः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वैदेहीमिति । वैदेहीं लक्ष्मणं च तापसं महाबलं रामं च तापसो ऽयम् इदानीं न  
+युद्धनिपुण इत्यर्थः, इति ज्ञात्वा पूर्ववैरमनुस्मरन् सन् परिभूय अनादृत्य  
+आसमिति शेषः । श्लोकद्वयमेकान्वयि
+
+अभीति । तं प्रसिद्धप्रहारं रामबाणकृतप्रनक्षेपमनुस्मरन् सन् सुसंक्रुद्धः  
+जिघांसुः राममिति शेषः, अकृतप्रज्ञः विचाररहितो ऽहमभ्यधावम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -495,6 +655,15 @@ indiscriminately dashed towards him, only to kill him, completely disregarding h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then from the mighty bow he drew 
+Three foe-destroying arrows flew,
+
+Keen-pointed, leaping from the string: 
+Swift as the wind or feathered king.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -540,6 +709,12 @@ enemy eliminating arrows which in their egress match the Air-god and the Divine-
 
 “Drawing his mighty bow (_sumahac cāpam_), he loosed three sharp, foe-destroying arrows (_śitāḥ śatru-nibarhaṇāḥ_) that sped with the swiftness of Garuḍa and the wind (_suparṇānila-tulyagāḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेनेति । सुमहच्चापं विकृष्य सुपर्णानिलतुल्यगाः गरुडवायुसदृशवेगवन्तः  
+शत्रुनिबर्हणाः रिपुध्वंसकाः शितास्त्रयो बाणाः तेन रामेण त्यक्ताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -549,6 +724,18 @@ enemy eliminating arrows which in their egress match the Air-god and the Divine-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Dire shafts, on flesh of foemen fed, 
+Like rushing thunderbolts they sped.
+
+With knots well smoothed and barbs well bent, 
+Shot e'en as one, the arrows went.
+
+But I who Ráma's might had felt, 
+And knew the blows the hero dealt,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -591,6 +778,18 @@ acutely bent at barbs, and that are highly horrendous have come at us in a coord
 
 “Those three dread, blood-drinking arrows (_rakta-bhojanāḥ_), resembling thunderbolts (_vajra-saṅkāśāḥ_) and smooth-knotted (_sannata-parvaṇaḥ_), came flying all together (_sahitāḥ sarve_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वे इति प्रयोगयौगपद्यार्थमुक्तम् । सन्नतपर्वणः सन्नतपर्वाणः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त इति । वज्रसंकाशाः वज्रस्यापि प्रकाशकाः सुघोराः शत्रुभ्यो भयप्रदाः  
+सन्नतपर्वणः सन्नतपर्वाणः सर्वे ते रामप्रयुक्तास्त्रयो बाणाः सहिताः सन्तः  
+आजग्मुः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -608,6 +807,12 @@ Fleeing for his life while his two companions are slain, Mārīca becomes an asc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Escaped by rapid flight. The two 
+Who lingered on the spot, he slew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -672,6 +877,24 @@ clear why pundits did not consider these verses of ancient mms instead of the ab
 
 “Knowing Rāma&#x27;s valour, rogue that I was (_śaṭhaḥ_), and having experienced terror of old (_dṛṣṭa-bhayaḥ purā_), I bolted away (_samutkrāntaḥ_) and escaped, while those two _rākṣasas_ were slain.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दृष्टं भयं येन करणेन स दृष्टभयः । उद्भ्रान्तः पलाय्य गतः । मुक्त इति  
+पलायितेषु रामशराप्रवृत्तेरिति भावः । रामस्येति पदं काकाक्षिन्यायात्  
+पूर्वोत्तरपदयोरन्वेति । यतः मया रामस्य शरः पुरा दृष्टभयः ततः रामस्य  
+पराक्रमज्ञो ऽहं समुद्भ्रान्तः सन् मुक्तः । रामपराक्रमाज्ञौ तावुभौ  
+राक्षसौ तु हतावित्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पराक्रम इति । रामस्य पराक्रमज्ञः शठः अपराधे विनापि हननाय प्रवृत्तः पुरा  
+दृष्टभयः दृष्टं भयं येन सो ऽहं समुत्क्रान्तः पलायित आसमिति शेषः, ततः  
+पलायनात् अहं मुक्तः तौ मया सह गतौ उभौ राक्षसौ हतौ पलायनान्मुक्त इत्यनने  
+पलायनपरं रामबाणो न हन्तीति सूचितं तेन तद्बाणस्यापि परमधर्मज्ञत्वं  
+सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -681,6 +904,15 @@ clear why pundits did not consider these verses of ancient mms instead of the ab
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I fled from mortal danger, freed 
+From the dire shaft by timely speed.
+
+Now to deep thought my days I give, 
+And as a humble hermit live.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -730,6 +962,18 @@ ascetic. [4-39-14]
 
 “Barely escaping Rāma&#x27;s arrow and regaining my life (_prāpya jīvitam_), I have now renounced the world here (_iha pravrājitaḥ_) as a self-controlled (_yuktaḥ_), contemplative (_samāhitaḥ_) ascetic.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रव्राजितः कृतसकलदुष्कृतपरित्याग इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शरेणेति । रामस्य शरेण कथंचिन्मुक्तो ऽहं जीवितं जीवनं प्राप्य इह  
+प्रव्राजितः त्यक्तदुष्कृतकर्मा अत एव युक्तः योगक्रियानिरतः तापसः  
+कृच्छ्रचान्द्रायणादिनिरतः अत एव समाहितः एकाग्रचित्तो ऽहमस्तीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -739,6 +983,18 @@ ascetic. [4-39-14]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In every shrub, in every tree 
+I view that noblest devotee.
+
+In every knotted trunk I mark 
+His deerskin and his coat of bark,
+
+And see the bow-armed Ráma stand 
+Like Yama with his noose in hand.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -786,6 +1042,13 @@ tether. [4-39-15]
 
 “In every single tree (_vṛkṣe vṛkṣe_) I behold Rāma clad in bark and black antelope skin (_cīra-kṛṣṇājināmbaram_), bow in hand (_gṛhīta-dhanuṣam_), like Death himself holding his noose (_pāśa-hastam ivāntakam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वस्यातिरामभीतत्वं द्योतयन्नाह--वृक्षे इति । वृक्षे वृक्षे प्रतिवृक्षं  
+चीरकृष्णाजिनाम्बरं चीरकृष्णाजिने अम्बरे यस्य तं गृहीतधनुषं रामं  
+पाशहस्तमन्तकमिव पश्यामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -795,6 +1058,18 @@ tether. [4-39-15]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I tell thee Rávan, in my fright 
+A thousand Rámas mock my sight,
+
+This wood with every bush and bough 
+Seems all one fearful Ráma now.
+
+Throughout the grove there is no spot 
+So lonely where I see him not.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -838,6 +1113,24 @@ reflecting to me as one entity of Rama. [4-39-16]
 
 “Stricken with terror (_bhītaḥ_), O Rāvaṇa, I behold thousands of Rāmas (_rāma-sahasrāṇi_); this entire forest appears to me to have become Rāma (_rāma-bhūtam idaṃ sarvam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वृक्षे वृक्षे इति । "हृदयान्नापयातो ऽसि दिक्षु सर्वासु दृश्यसे ।"  
+"रामभूतं जगदभूद्रामे राज्यं प्रशासति ।" इत्यादाविव  
+शोकरागभयादिजनितनिरन्तरसन्तन्यमानचिन्तासक्तस्य साक्षात्कारोपपत्तिः ।  
+भयस्योत्तरोत्तरभूमिकाभिप्रायेण दर्शनस्याप्युत्तरोत्तरदशेत्यनुसन्धेयम्
+
+एकस्यैव रामस्य प्रतिवृक्षं गत्वा गत्वा दृश्यमानत्वमुच्यत इति भ्रमं  
+वारयति अपीति । न केवलं प्रतिवृक्षं किन्तु सर्वत्र प्रदेश इत्याह  
+रामभूतमिति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अपीति । हे रावण रामसहस्राण्यपि भीतो ऽहं पश्यामि अत एव इदं सर्वमरण्यं  
+रामभूतं मे प्रतिभाति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -847,6 +1140,12 @@ reflecting to me as one entity of Rama. [4-39-16]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He haunts me in my dreams by night, 
+And wakes me with the wild affright.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -891,6 +1190,25 @@ even if he enters my dream, in fact, I am jolting up and swooning. [4-39-17]
 
 “Even in a solitary place (_rahite_), O lord of _rākṣasas_, I see Rāma alone; beholding Rāma in my dreams (_svapna-gatam_), I start up bewildered, bereft of my senses (_vicetanaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नेदं रामस्य मायाकृतमित्याह राममेवेति । रहिते रामरहिते प्रदेशे । न केवलं  
+जाग्रद्दशायामेव प्रतीतो ऽयं किन्तु स्वप्नदशायामपीत्याह दृष्ट्वेति ।  
+उद्भ्रमामि भ्रान्तं प्रलापं करोमीत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रहिते रामरहिते वन इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राममिति । हे राक्षसेश्वर रहिते रामाभाववत्यपि देशे राममेव पश्यामि अत एव  
+स्वप्नगतं रामं दृष्ट्वा चेतनः प्राप्तजाग्रच्चैतन्य इव उद्भ्रमामि  
+अनेकविधभ्रान्तिं प्राप्नोमि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -908,6 +1226,18 @@ So terrified is Mārīca that even words beginning with the syllable ‘ra’ ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The letter that begins his name 
+Sends terror through my startled frame.
+
+The rapid cars whereon we ride, 
+The rich rare jewels, once my pride,
+
+Have names that strike upon mine ear 
+With hated sound that counsels fear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -961,6 +1291,24 @@ happens to be other than 'ma' then my fear ceases.'
 
 “To me, terrified as I am of Rāma (_rāma-trastasya_), O Rāvaṇa, even words beginning with the syllable ‘_ra_’ (_rakārādīni nāmāni_)—such as jewels (_ratnāni_) and chariots (_rathāḥ_)—strike terror in me.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं दर्शनदशायां भीतिकार्यम्, श्रवणदशायामपीत्याह रकारादीनीति ।  
+कारप्रत्ययश्छान्दसः । रेफादीनि यानि रत्नादीनि नामानि  
+तेषामाद्याक्षरोच्चारणे राममेवायमब्रवीदिति त्रासो जायते ।  
+द्वितीयाक्षरोच्चारणे शनैः स निवर्तत इति भावः ॥ ३।३९।१७,१८ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रकारादीनीति । हे रावण रकारादीनि रत्नरथप्रभृतीनि नामानि रामत्रस्तस्य मे  
+वित्रासं जनयन्ति, एतेन रकारोच्चारणमात्रेण राममेवोच्चारयतीति  
+भ्रान्तिरुत्पद्यते इति सूचितं, तेन रामेतिनाम्ना रामवाच्यमयत्वं बोधितं,  
+तेन यदि रकारोच्चारणमात्रेण भीतिस्तर्हि रामोच्चारणे भीतिरिति किं  
+वक्तव्यमिति काव्यार्थापत्तिरलङ्कारो ध्वनितः, तेन रामसमीपगमनयोग्यता मम  
+नास्तीति सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -970,6 +1318,15 @@ happens to be other than 'ma' then my fear ceases.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His mighty strength too well I know, 
+Nor art thou match for such a foe.
+
+Too strong were Raghus's son in fight 
+For Namu*chi or Bali's might.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1024,6 +1381,13 @@ might of Emperor Bali
 
 “I know his might (_prabhāvajñaḥ_); battle with him is not advisable for you (_na yuddhaṃ tena te kṣamam_), for the scion of Raghu could slay even Bali or Namuci.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अहमिति । तस्य रामस्य अहं प्रभावज्ञः समाधिकरहितप्रभावविज्ञाता अतः तेन  
+रामेण ते युद्धं न क्षमं न योग्यम् । तत्प्रभावमेवाह--रघुनन्दनः बलिं वापि  
+नमुचिं वापि हन्यात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1033,6 +1397,18 @@ might of Emperor Bali
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Ráma to the battle dare, 
+Or else be patient and forbear;
+
+But, wouldst thou see me live in peace, 
+Let mention of the hero cease.
+
+The good whose holy lives were spent 
+In deepest thought, most innocent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1077,6 +1453,27 @@ Rama with me if you wish to see me alive. [4-39-20]
 
 “Either fight with Rāma in open battle or practise forbearance (_kṣamāṃ vā kuru_), O Rāvaṇa; do not even mention the subject of Rāma (_na te rāma-kathā kāryā_) if you wish to see me [alive].
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यदि वैरनिर्यातनं कर्तुमिच्छसि तदा रामेण रणे युद्ध्यस्व । यद्वा क्षमां  
+कुरु खरादिवधं सहस्व सर्वथा चौरव्यापारो न कर्तव्य इति भावः । हितं चाह न त  
+इति । रामकथा रामप्रसङ्गो ऽपि । ते त्वया न कार्या यदि मां द्रष्टुमिच्छसि  
+जीवितुमिच्छसीत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रकारादीनि रेफादीनीति यावत् ॥ ३।३९।१७,१८ ॥
+
+रामकथा न कार्या न कथनीया, मत्पुरत इति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रणे इति । हे रावण रणे रामेण सह युध्यस्व क्षमां वा कुरु यदि मां  
+द्रष्टुमिच्छसि तर्हि ते त्वया रामकथा न कार्या
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1086,6 +1483,12 @@ Rama with me if you wish to see me alive. [4-39-20]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With all their people many a time 
+Have perished through another's crime.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1130,6 +1533,28 @@ righteousness are utterly ruined along with their kith and kin, just by the misd
 
 “Many righteous men in the world (_bahavaḥ sādhavo loke_), self-disciplined and steadfast in _dharma_ (_dharmam anuṣṭhitāḥ_), have perished along with their retinues (_saparicchadāḥ_) through the offence of others (_pareṣām aparādhena_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह—दीप्तेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लोकन्यायमाह बहव इति । युक्ताः सम्यगाचाराः धर्मम् अनुष्ठिताः  
+अनुष्ठितवन्तः साधवो ऽपि परेषामपराधेन विनष्टाः असत्संसर्गदोषेणेत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+युक्ताः नियमितचित्ताः । सपरिच्छदाः सपरिवाराः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बहव इति । धर्ममनुष्ठिताः युक्ताः समाधिमन्तः सपरिच्छदाः परिकरसहिताः बहवः  
+साधवः परेषामपराधेन विनष्टाः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1147,6 +1572,12 @@ Refusing to accompany Rāvaṇa to his doom, Mārīca points out that Khara peri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+So in the common ruin, I 
+Must for another's folly die,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1193,6 +1624,48 @@ whatever that is fair to you, but I am not the one to simply take after you. [4-
 
 “Thus I too would perish through another&#x27;s offence (_parāparādhena_), O night-roamer! Do truly what is suitable for you (_yat te kṣamam_); I shall certainly not follow you (_ahaṃ tvāṃ nānuyāmi vai_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विकारार्थमिति वस्तुतत्त्वम् ।  
+२१ ॥ ये मे सहाया अपरे गतास्ते निपातिता इत्यन्वयः ।  
+२३ ॥ अनर्थं मरणरूपमाहरिष्यसि यत्नात्संपादयिष्यसि ।  
+२५ ॥ सङ्गदोषाद्रक्षःकुलमात्रस्य नाशः प्राप्नोतीत्याह—अकुर्वतोऽपीति । परपापैः परेषां पापात्मनां पापैर्निमित्तैः । नागह्रदे सर्पयुक्तह्रदे सर्पनिग्रहाय प्रविष्टेन राजप्रेरितधीवरादिना गरुडेन वा यथाप्रसङ्गान्मत्स्या नश्यन्ति तद्वत् ।  
+२७ ॥ हतदारानपरिहृतदारान् । त्यक्तदारानिति यावत् ।  
+२९ ॥ तव परिग्रहेऽन्तःपुरे प्रमदानां सहस्राणि, अतस्तास्वेव रमस्व । नान्यत्र मनो घेहीत्यर्थः ।  
+३३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽरण्यकाण्डेऽष्टत्रिंशः सर्गः ।  
+३८ ॥ पुनः स्वानुभवसिद्धं रामवृत्तमाह—एवमिति । तदा विश्वामित्रयज्ञरक्षणसमये तेन कथंचिन्मुक्तोऽस्मि । इदानीं प्रौढावस्थायामपि यद्वृत्तं मद्विषयं यदुत्तरं यत्सर्वलोकोत्तरं तदतिरिक्तासाध्यं तच्छृणुष्व । शृण्विति यावत् ।  
+वनगोचरानृषीनन्यजीवांश्च ।  
+९ ॥ अकृतप्रज्ञोऽकृतविचारः । तं प्रहारं पूर्वं रामदत्तप्रहारम् ।  
+११ ॥ संनतपर्वणः । अदीर्घत्वमार्षम् ।  
+१२ ॥ शठो गूढविप्रियकारी । दृष्टभयः । रामादिति शेषः । समुत्क्रान्तः पलायितः ।  
+१३ ॥ प्रत्राजितः परिव्राजितः कृतसकलदुर्वृत्तपरित्यागः । युक्तो योगाभ्यासरत:, अत एव तापसस्तपोनिष्ठः । समाहितः स्थिरान्तःकरणः ।  
+१६ ॥ रहिते रामरहितेऽपि वने उद्रमामि भीतो भवामीव । चेतनः सुषुप्तौ नष्टचैतन्योऽपि तद्दर्शनवशाल्लब्धचैतन्यः प्रल्पामीत्यर्थः ।  
+१७ ॥ रकारादीनीति । एवं च साक्षाद्दर्शने यस्त्रासः स वक्तुमशक्य इति भावः । तन्नामैकदेशसत्तावदपि नाम भयजनकम्, किं वक्तव्यं सम्पूर्णतन्नाम्नो भयजनकत्वमिति । ऽस्थाने हृषीकेश तव प्रकीर्त्याऽ इति गीताश्लोकार्थोऽत्र व्यङ्ग्यः ।  
+१९ ॥ तस्माद्रामेण रणे युध्यस्वैतदुचितम्, न तु तद्धारापहार उचितः । सर्वकुलनाशकत्वात् । युद्धे एकस्यैव नाशादिति भावः । मुख्यपक्षमाह — क्षमां वेति । यदि मां जीवन्तं द्रष्टुमिच्छसि तदा रामकथा न कार्या । तत्कथाया राक्षस्तेजोपहारकत्वादुभयोरपि तेजोनाशे मरणादप्यधिका दुःखावस्थेति भावः ।  
+२० ॥ साधवोऽकृतपरापचाराः । युक्ता योगवन्तः । अनुष्ठिता इति कर्तरि निष्ठा ।  
+२१ ॥ परापराधेन । तवापराधेनेत्यर्थः । विनशेयं विन शिष्यामि । अतः—हे राक्षस, यत्ते क्षमं रणः क्षमा वा तत्त्वमेव कुरु । अहं तु त्वां नानुयामि । त्वद्बुद्धिं नानुगच्छामीत्यर्थः ।  
+२२ ॥ तत्र हेतुमाह—रामश्च हीति । तेजः पराक्रमः । सत्त्वं बुद्धिक्लम् । बलं शारीरम् । हि यतो महातेजस्त्वादिगुणै रामः प्रसिद्धः, अत ईदृशो रामो राक्षसलोकस्यान्तकरो हि निश्चयेन भवेदित्यपि संभाव्यते, अतो नानुयामि त्वद्बुद्धिम् । सकलराक्षसकुलनाशभियेति भावः ।  
+२३ ॥ खरादिनाशस्य तत्कृतान्या-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सामान्यन्यायं स्वविषये दर्शयति सो ऽहमिति । सो ऽहं साधुभूतो ऽहम् । यत्ते  
+क्षमं यत्त्वया कर्तुं शक्यं तत् त्वमेव कुरु । अहं त्वा त्वां नानुयामि  
+अनर्थस्य निश्चितत्वादित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+क्षमं कुरु सीताहरणोपायं कुरु
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सः ज्ञाततत्त्वो ऽहं परापराधेन विनश्येयम् अतः यत् ते क्षमम् उचितं  
+तत्त्वं कुरु अहं त्वां न अनुयामि अनुगच्छामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1202,6 +1675,18 @@ whatever that is fair to you, but I am not the one to simply take after you. [4-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Do all thy strength and courage can. But ne'er will I approve the plan.
+
+For he, in might supremely great, [^gr3_3_39_p2_n1]
+
+[^gr3_3_39_p2_n1]: The Sanskrit words for car and jewels begin with ra.
+
+The giant world could extirpate, 
+Since, when impetuous Khara sought
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1249,6 +1734,25 @@ extraordinary power, and for sure, he becomes an eradicator of the world of demo
 
 “For Rāma, of mighty splendour, great courage, and immense strength, could indeed become the ender (_antakaraḥ_) even of the entire _rākṣasa_ world (_rākṣasa-lokasya_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र हेतुमाह रामश्च हीति । हिः प्रसिद्धौ । अपिः कामचारकरणे "अपिः  
+सम्भावनाप्रश्नशङ्कागर्हासमु़च्चये । तथा युक्तपदार्थेषु कामचारप्रियासु च"  
+इति विश्वः । द्वितीयो ऽपिशब्दः अवधारणे
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+महातेजाः महापराक्रमः । महासत्त्वः महत् सत्त्वं बुद्धिबलं यस्य स महासत्त्वः । महाबलः महत् बलं शरीरबलं यस्य स महाबलः । एको हिशब्दः प्रसिद्धौ । अपरो ऽवधारणे । राक्षसलोकस्यान्तको न भवेदपि हि अन्तको भवेदेवेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अनुगमने ध्रुवं विनाशो भवितेति बोधयन्नाह--राम इति । हि यतः रामो महातेजा  
+महाबलश्च अतः राक्षसलोकस्य अन्तकरः भवेत् हि निश्चितमेतत् अपि एतदहं  
+संभावयामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1259,6 +1763,16 @@ extraordinary power, and for sure, he becomes an eradicator of the world of demo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The grove of Janasthán and fought 
+For Súrpanakhá's sake, he died
+
+By Ráma's hand in battle tried. How has he wronged thee? Soothly swear,
+
+And Ráma's fault and sin declare.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1309,6 +1823,29 @@ final analysis. [4-39-24]
 
 “If Khara, stationed in Janasthāna, transgressed bounds (_ativṛttaḥ_) on account of Śūrpaṇakhā (_śūrpaṇakhā-hetoḥ_) and was slain earlier by Rāma of unwearying deeds (_akliṣṭa-karmaṇā_), tell me truly in this matter: what transgression (_vyatikramaḥ_) was committed by Rāma?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अत्र ब्रूबि यथातत्त्वं को रामस्य व्यतिक्रमः
+
+खरवधेन नाग्रहः कार्य इत्याह यदीति । सीतापरिभवकरणेन शूर्पणखा विरूपिता  
+खरश्चातिवृत्तो रामस्योपरि गत्वा प्रहारोद्युक्तो रामेण हतः अत्र रामस्य  
+व्यतिक्रमः कः? न कोपीत्यर्थः ॥ ३।३९।२३,२४ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अतिवृत्तः वृत्तमतिक्रान्तः शूर्पणखाहेतोः सीताहननप्रयत्नदोषविरहितशूर्पणखाहेतोः अतिवृत्तः शूर्पणखावाक्यश्रवणजनितरोषवशाद्रामहननार्थमुद्युक्तः खरः हतः
+
+अत्र रामस्य को व्यतिक्रमः, न को ऽपीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदीति । यदि जनस्थानगतः खरः शूर्पणखाहेतोः अतिवृत्तः अत एव अक्लिष्टकर्मणा  
+रामेण पूर्वं हतः तर्हि अत्र अस्मिन्खरादिवधे रामस्य व्यतिक्रमः  
+रामकर्तृकातिवर्तनं कः तत्त्वं यथा यथावत् ब्रूहि । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1320,6 +1857,22 @@ final analysis. [4-39-24]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I warn thee, and my words are wise,
+
+I seek thy people's weal: 
+But if this rede thou wilt despise.
+
+Nor hear my last appeal, 
+Thou with thy kin and all thy friends
+
+In fight this day wilt die, 
+When his great bow the hero bends,
+
+And shafts unerring fly.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1387,6 +1940,29 @@ accelerating arrows of Rama. [4-39-25]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “If you do not heed (_yadi nābhipatsyase_) these words spoken truthfully by me out of a desire for a kinsman&#x27;s welfare (_bandhu-hitārthinā_), you together with your kinsmen (_sabāndhavaḥ_) shall forfeit your life in battle today, slain by Rāma with his straight-flying arrows (_śarair ajihmagaiḥ_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे रत्नमेखलाख्याने  
+आरण्यकाण्डव्याख्याने एकोनचत्वारिंशः सर्गः ॥ ३९ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नाभिपत्स्यसे नाङ्गीकरिष्यसि
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायामारण्यकाण्डव्याख्यायाम् एकोनचत्वारिंशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इदमिति । बन्धुहितार्थिना मया यथा यथावदुच्यमानमिदं वचः यदि न अभिपत्स्यसे  
+ग्रहीष्यसि तर्हि रामेण अजिह्मगैः शरैः हतः सबान्धवस्त्वं जीवितं  
+त्यक्ष्यसि
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावारण्यकाण्डे  
+एकोनचत्वारिंशः सर्गः
 </details>
 </details>
 

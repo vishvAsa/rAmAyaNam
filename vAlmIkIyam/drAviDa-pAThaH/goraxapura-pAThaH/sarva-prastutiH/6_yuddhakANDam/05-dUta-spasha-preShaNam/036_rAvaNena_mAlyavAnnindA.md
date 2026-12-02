@@ -42,6 +42,12 @@ Fallen under the sway of Time, Rāvaṇa angrily spurns Mālyavān's salutary co
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+But Rávan's breast with fury swelled, 
+And thus he spake by Death impelled,
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत् तु माल्यवतो वाक्यं हितमुक्तं दशाननः ।  
@@ -84,6 +90,11 @@ could not brook that beneficial advice tendered by Malyavan.
 
 Wicked-souled Daśānana, however, having fallen under the sway of Time (_kālasya vaśam āgataḥ_), did not brook that salutary speech spoken by Mālyavān.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ लङ्कागुप्तिकरणं षट्त्रिंशे – तत्विति ॥ हितमुक्तं हितं यथा भवति तथा उक्तं । न मर्षयति नामर्षयत् ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -93,6 +104,12 @@ Wicked-souled Daśānana, however, having fallen under the sway of Time (_kālas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+While, under brows in anger bent, 
+Fierce glances from his eyes were sent:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -136,6 +153,11 @@ his eyes in fury and spoke to Malyavan (as follows)
 
 Knitting his brow on his face and overpowered by wrath, he rolled his eyes in indignation (_parivṛttākṣaḥ_) and spoke thus to Mālyavān:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परिवृत्ताक्षः घूर्णिताक्षः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -145,6 +167,12 @@ Knitting his brow on his face and overpowered by wrath, he rolled his eyes in in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'The bitter words which thou, misled 
+By friendly thought, hast fondly said,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -187,6 +215,43 @@ by taking sides with the enemy."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “This harsh and unwholesome speech that is uttered under the guise of salutary intent (_hitabuddhyā_), after having gone over to the enemy&#x27;s side, does not enter my ears!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्राप्तिरनुमीयत इत्याह-उत्पातानिति । बहुविधान्दिव्यान्तरिक्षभौमभेदभिन्नान्बहूननेकान् ।  
+२४ ॥ खराभिस्तनिता दुःश्रवशब्दवन्तः । लङ्कामित्यनेन स्वपक्षानर्थः सूचितः ।  
+२५ ॥ यथापुरं यथापूर्वम् । अनतिक्रमेऽव्ययीभावः । न प्रभान्ति । दिश इति शेषः । वाहनानीत्यन्ये ।  
+२६ ॥ व्याला मांसादाः पशवः । ऽसर्पो मांसात्पशुर्व्यालःऽ इति कोशः । समवायान्यूथान् ।  
+२७ ॥ कालिका महाकाल्यः । स्त्रियः स्वप्नेषु गृहाणि तद्दर्तिद्रव्यजातं मुष्णन्त्योऽग्रतः स्थिताः प्रतिभाष्य प्रतिकूलभाषणं कृत्वा पाण्डुरैर्दन्तैरुपलक्षिताः प्रहसन्ति ।  
+२८ ॥ बलिकर्माणि देवपूजासाधनघृतदध्यन्नपानादीनि श्वभिः स्पृश्यन्ते । बलिहरणानि श्वान एव भुञ्जते, न तु वायसा इत्यर्थ इत्यन्ये ।  
+२९ ॥ द्वीपिभिः शार्दूलैः । समेयुर्मिथुनीभावं जग्मुः ।  
+३० ॥ पाण्डुरत्त्वादिगुणविशिष्टाः कपोता विहगा विचरन्ति । गृहेषु मध्ये इति शेषः ।  
+३१ ॥ चीचीकूचीति शब्दानुकारः । कलहैषिभिः पक्ष्यन्तरैर्निर्जिता ग्रथिताः पतन्ति परस्परमाबध्य पतन्ति ।  
+३२ ॥ प्रत्यादित्यं सूर्याभिमुखीभूय रुदन्ति । रुदन्त इव रटन्तीत्यर्थः ।  
+३३ ॥ कालः कालरूपः स पुरुषः सर्वेषां गृहाणि काले काले संध्याकालेषु सर्वेषां नो गृहाण्यवेक्षते । एतदग्रे ऽरामं मन्यामहे विष्णुं मानुषं रूपमास्थितम् । नहि मानुषमात्रोऽसौ राघवो दृढविक्रमः ॥ येन बद्धः समुद्रे च सेतुः स परमाद्भुतः । कुरुष्व नरराजेन संधिं रामेण रावण ॥ ऽ इत्यादि श्लोकद्वयं प्रक्षिप्तमिति प्राचीनैर्न व्याख्यातमिति कतकः । ज्ञात्वेति । अस्य रामस्य कर्माण्येतानि निमित्तानि च ज्ञात्वा, आयतिक्षममुत्तरकालसुखदं यत्कर्म तदवधार्य यदुचितं तत्क्रियताम् ।  
+३४ ॥ तस्य । तस्मै रावणायेत्यर्थः । मनः परीक्ष्य । मदुक्तमस्मै न रोचत इति ज्ञात्वेत्यर्थः । तूष्णीं बभूव किमपि नोवाच ।  
+३५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे पञ्चत्रिंशः सर्गः ।  
+३५ ॥ तत्विति ।  
+परपक्षं तत्प्राबल्यं प्रविश्यैव परिगृह्यैव, वस्तुतोऽहितं वचः परुषं हितबुद्ध्या  
+यदुक्यते नैतन्मम श्रोत्रगतं मच्छ्रोत्रेण नैव गृहीतम् ।  
+४ ॥ हीनम् । विक्रमैरित्यनुषज्यते ।  
+५ ॥ यत्त्वयाहं परुषाण्युक्तस्तत्तु वीरद्वेषेण वा वीरे मयि द्वेषेण वा, आहोस्विद्रिपौ पक्षपातेन वा, मम प्रोत्साहनेन शत्रुप्रशंसायां क्रोधाद्युद्धाय प्रवर्तिष्यत इति प्रवर्तनेन वा हेतुनेति शङ्के । न तु वाक्यस्य यथाश्रुतार्थे तात्पर्यमित्यर्थः ।  
+६ ॥ तदेव समर्थयन्नाह—प्रभवन्तमिति । प्रभवन्तं युद्धादिसमर्थं पदस्थमव्याहतस्वराज्यस्थं राजानं विना प्रोत्साहनं रिपुवधप्रवृत्तिप्रेरणाप्रयोजनं विना पण्डितत्वादिगुणविशिष्टः कः परुषमभिभाषते । न कोऽपीति निश्चयः । वाशब्दो निश्चये ।  
+७ ॥ पद्महीनामित्यनेन लक्ष्मीत्वाभावबोधनमत्युपादेयत्वबोधनं च ।  
+१० ॥ एवमपि रामस्य महत्त्वेऽपि द्विधा भज्येयमितरवेणुवत् । न नमेयं वेतसवत् । सहज आजानसिद्धः । ननु दोषश्चेत्त्यज्यतां तत्राह—स्वभाव इति । नह्यग्निः कदापि शीतलो भवतीति भावः ।  
+११ ॥ ननु रामः कथं मानुष इत्युच्यते, समुद्रे सेतोर्मनुष्यासाध्यत्वादत आह—यदीति । तावत्प्रथमो रामेण समुद्रे सेतुर्बद्ध इति विस्मयो यदि । कोऽत्र विस्मयः, यतः स यदृच्छया दैवगत्या घुणाक्षरन्यायेन, न तु स्वसामर्थ्येनेत्यर्थः । येन सेतुबन्धनेन ते इदं भयमागतम् ।  
+१३ ॥ संरब्धं युद्धे संरम्भवन्तम् । रुष्टं कुपितम् । उत्तरं वाक्यं न प्रत्यपद्यत ।  
+१४ ॥ अभ्यनुज्ञातो रावणेन ।  
+१६ ॥ गुप्तिप्रकारः—व्यादिदेशेति ।  
+१७ ॥ महामायमित्यादीन्द्रजिद्विशेषणम् ।  
+१८ ॥ व्यादिश्य तन्मुखतो वृत्तान्तश्रवणोत्तरं तौ तिरस्कृत्येत्यर्थः । अत्रोत्तरद्वारे । स्वयं च स्वयमेव गमिष्यामीति तान्मन्त्रिण उवाच ।  
+१९ ॥ वीर्यं क्रमणसामर्थ्यम् । मध्यमे
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परपक्षं प्रविश्यैव शत्रुषु स्नेहमनुसृत्यैव । हितबुद्ध्या हितमित्ययं ज्ञास्यतीति बुद्ध्या । अहितं परुषं च । यद्वच उक्तं । एतत् मम श्रोत्रं न गतमित्यन्वयः ॥ ३ ॥
 </details>
 </details>
 
@@ -241,6 +306,11 @@ monkeys and dwelling in a forest having been abandoned by his father, to be a co
 
 On what ground (_kena_) do you deem Rāma capable—a wretched mortal (_mānuṣaṃ kṛpaṇam_), solitary, relying on monkeys, cast off by his father, and dwelling in the forest?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भवतः परपक्षानुसारश्च न युक्त इत्याह- मानुषमिति ॥ मानुषं जात्या हीनबलं । कृपणं प्रकृत्या हीनं । एकं असहायं । शाखामृगाश्रयं क्षुद्रसहायं । पित्रा व्यक्तं निर्धनं । वनालयं राज्यहीनं । रामं केन कथंप्रकारेण । समर्थं प्रबलं । मन्यसे ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -250,6 +320,27 @@ On what ground (_kena_) do you deem Rāma capable—a wretched mortal (_mānuṣ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Which praise the foe and counsel fear, 
+Unheeded fall upon mine ear.
+
+How canst thou deem a mighty foe 
+This Ráma who, in stress of woe,
+
+Seeks, banished as his sire decreed, 
+Assistance from the Vánar breed?
+
+Am I so feeble in thine eyes, 
+Though feared by dwellers of the skies,--
+
+Whose might in many a battle shown 
+The glorious race of giants own?
+
+Shall I for fear of him restore 
+The lady whom I hither bore,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -292,6 +383,11 @@ in full, to be a weaker person?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And on what ground do you deem me inferior (_hīnam_)—me, the lord of _rākṣasas_, the terror of the gods, who am never lacking in any valor (_ahīnaṃ sarvavikramaiḥ_)?
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वस्मिन् तद्वैपरीत्यमाह – रक्षसामिति ॥ हीनं दुर्बलम् ॥ ५ ॥
 </details>
 </details>
 
@@ -347,6 +443,11 @@ or your partiality towards the enemies or my lenience towards you."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 I suspect that harsh words have been spoken to me by you either out of malice toward heroes (_vīradveṣeṇa_), or out of partiality for the foe, or by way of instigation from the enemy (_paraprotsāhanena_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं परप्राबल्यस्वदौर्बल्ययोरभावेपि परुषोक्तौ हेतुमाशङ्कते- वीरद्वेषेणेति । वीरद्वेषेण सजातीयवीरद्वेषेण । रिपोः पक्षपातेन शत्रौ पक्षपातेन ॥ ६ ॥
 </details>
 </details>
 
@@ -408,6 +509,11 @@ to a mighty person in power, were it not to instigate him?"
 
 For what learned man conversant with the truths of the _śāstras_ (_śāstratattvajñaḥ_) would speak harshly to a mighty monarch firmly established in his sovereignty (_padastham_), without instigation [from the foe]?”,
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परप्रोत्साहनेनेत्येतदुपपादयति — प्रभवन्तमिति ॥ प्रभवन्तं प्रभावयुक्तं । पदस्थं परिपक्कबुद्धिं । परप्रोत्साहनाभावे पण्डितस्य पदस्थविषयकपरुषवचनं नोपपद्यत इत्यर्थः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -417,6 +523,12 @@ For what learned man conversant with the truths of the _śāstras_ (_śāstratat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Exceeding fair like Beauty's Queen 
+Without her well-loved lotus seen?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -460,6 +572,11 @@ lotus, having brought her away from the forest, through fear of Rama?"
 
 “Having brought Sītā from the forest—who is like Śrī without her lotus (_padmahīnām iva śriyam_)—why should I surrender her out of fear of Rāghava?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्तु त्वदुक्तं परमार्थः तथापि दुर्लभवस्तुविशेषः कथं त्याज्य इत्याह – आनीयेति ॥ किंमर्थं केन हेतुना । राघवस्य राघवात् ॥ ८-९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -469,6 +586,18 @@ lotus, having brought her away from the forest, through fear of Rama?"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Around the chief let Lakshman stand, 
+Sugríva, and each Vánar band,
+
+Soon, Malyaván, thine eyes will see 
+This boasted Ráma slain by me.
+
+I in the brunt of war defy 
+The mightiest warriors of the sky;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -522,6 +651,12 @@ Behold Rāghava, though surrounded by tens of millions of _vānaras_ along with 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And if I stoop to combat men, 
+Shall I be weak and tremble then?
+</details>
+
 <details><summary>मूलम्</summary>
 
 द्वन्द्वे यस्य न तिष्ठन्ति दैवतान्यपि संयुगे ।  
@@ -564,6 +699,11 @@ duel, entertain fear in this encounter?"
 
 Before whom even the gods do not stand in single combat (_dvandve_) on the battlefield—how shall that Rāvaṇa feel fear in battle?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्वन्द्वे द्वन्द्वयुद्धे । युद्धे रामयुद्धे ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -575,6 +715,15 @@ Before whom even the gods do not stand in single combat (_dvandve_) on the battl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This mangled trunk the foe may rend, 
+But Rávan ne'er can yield or bend,
+
+And be it vice or virtue, I 
+This nature never will belie.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -618,6 +767,11 @@ it is my nature by difacult and unalterable."
 
 Even if I should break in two (_dvidhā bhajyeyam api_), I would never bend before anyone! This is my innate fault (_sahajo doṣaḥ_); one&#x27;s own nature is impossible to overcome (_duratikramaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अत्यन्तहितपरं वृद्धं मातामहं कथमेवं परुषमुक्तवानस्मीत्यनुतापेनाह-द्विधेति ॥ राम आगत्य भयं जनयिष्यतीति त्वयोक्तं । न केवलं भयमात्रं । द्विधा भज्येयं शिरश्छेदं प्राप्नुयां । एवमपि न नमेयं । कस्यचित् । न केवलं रामस्य ततोपि शतगुणबलवतोपि द्विधा भङ्गादपि कस्यचिन्नमनमत्यन्तदुःसहमित्यर्थः । तर्हि हीयमानेनसन्धिःकार्य इति नीतिशास्त्रविरोधः स्यात्तत्राह — एष मे सहजो दोष इति । यदि दोषत्वमनुमतं तर्हि स त्याज्य एवेत्याशङ्ख्याह – स्वभाव इति । नहि तिक्तो निम्बो मधुरायत इति भावः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -627,6 +781,11 @@ Even if I should break in two (_dvidhā bhajyeyam api_), I would never bend befo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+What marvel if he bridged the sea?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -671,6 +830,11 @@ indeed was constructed by Rama across the ocean."
 
 Even if a bridge has been built across the ocean by Rāma by mere chance (_yadṛcchayā_), what cause for wonder is there in this, whereby fear has come upon you?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ सेतुबन्धेन विस्मयसे चेत् तदपिकाकतालीयं । अतोमाभूत्ते भयमित्याह – यदीति ॥ तावत्समुद्रे स्वल्पसमुद्र इत्यर्थः ॥ १२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -688,6 +852,11 @@ Vowing that Rāma will never return alive, Rāvaṇa silences the abashed Mālya
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Why should this deed disquiet thee?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -731,6 +900,11 @@ alive. It is my true promise to you."
 
 “Having crossed the ocean with the _vānara_ army, that Rāma—I promise you truly—shall not return alive!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अर्णवं तीर्त्वा स्थितो राम इत्यर्थः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -740,6 +914,14 @@ alive. It is my true promise to you."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This, only this, I surely know, 
+Back with his life he shall not go.' [^gr6_6_36_p1_n1]
+
+[^gr6_6_36_p1_n1]: Lakshmi is the Goddess both of beauty and fortune, and is represented with a lotus in her hand.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -783,6 +965,11 @@ did not reply.
 
 Perceiving Rāvaṇa speaking thus, incensed (_saṃrabdham_) and wrathful, the abashed (_vrīḍitaḥ_) Mālyavān offered no word in reply.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संरब्धं अहंकारयुक्तं । व्रीडित इति । स्वोपदेशवैफल्यादितिभावः ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -792,6 +979,18 @@ Perceiving Rāvaṇa speaking thus, incensed (_saṃrabdham_) and wrathful, the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus in loud tones the king exclaimed, 
+And mute stood Malyaván ashamed,
+
+His reverend head he humbly bent, 
+And slowly to his mansion went.
+
+But Rávan stayed, and deep in care 
+Held counsel with his nobles there,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -838,6 +1037,11 @@ and went home.
 
 Having greeted the king with a benediction of victory (_jayāśiṣā_) as was fitting, Mālyavān, granted leave (_abhyanujñātaḥ_), departed to his own abode.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथोचितमिति । प्रत्युत्थानादिनेति भावः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -847,6 +1051,12 @@ Having greeted the king with a benediction of victory (_jayāśiṣā_) as was f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+All entrance to secure and close, 
+And guard the city from their foes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -890,6 +1100,11 @@ to be examined, set about planning the defense of Lanka.
 
 Rāvaṇa the _rākṣasa_, however, having taken counsel and deliberated with his ministers (_sahāmātyaḥ_), then caused the defense (_guptim_) of Laṅkā to be arranged.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मन्त्रयित्वा कर्तव्यं विचार्य । विमृश्य निश्चिय ॥ १६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -909,6 +1124,24 @@ Stationing Indrajit in the west, Śuka, Sāraṇa, and himself in the north, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He bade the chief Prahasta wait 
+Commander at the eastern gate.
+
+To fierce Mahodar, strong and brave, 
+To keep the southern gate, he gave,
+
+Where Mahápárs'va's might should aid 
+The chieftain with his hosts arrayed.
+
+To guard the west--no chief more fit-- 
+He placed the warrior Indrajit,
+
+His son, the giant's joy and boast, 
+Surrounded by a Rákshas host:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -962,6 +1195,11 @@ a powerful conjuror, with considerable force of demons.
 
 **18:** Then at the western gate (_paścimāyāṃ dvāri_) he stationed his son Indrajit, master of great illusion (_mahāmāyam_), surrounded by numerous _rākṣasas_.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यादिदेश रक्षणायेति शेषः ॥ १७-१८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -971,6 +1209,15 @@ a powerful conjuror, with considerable force of demons.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And mighty Sáran hastened forth 
+With Suka to protect the north.
+
+'I will myself,' the monarch cried, 
+'Be present on the northern side.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1016,6 +1263,11 @@ would go there personally.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having appointed Śuka and Sāraṇa at the northern city gate (_uttarasyāṃ puradvāri_), he said to those ministers: “I myself shall also go there (_svayaṃ cātra gamiṣyāmi_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भविष्यामीत्यनन्तरमितिकरणं द्रष्टव्यम् ॥ १९ ॥
 </details>
 </details>
 
@@ -1068,6 +1320,11 @@ of the fort, with a large number of demons.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And in the central garrison (_madhyame gulme_) he stationed the _rākṣasa_ Virūpākṣa of mighty valor and prowess, together with many _rākṣasas_.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मध्यमे गुल्म इति गुल्मो नाम नगरमध्यचैत्यस्थानम् ॥ २० ॥
 </details>
 </details>
 
@@ -1132,6 +1389,15 @@ Having thus arranged the defense in Laṅkā, the bull among _rākṣasas_, impe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+These orders for the walls' defence 
+The tyrant gave, then parted thence,
+
+And, by the hope of victory fired, 
+To chambers far within, retired.
+</details>
 
 <details><summary>मूलम्</summary>
 

@@ -89,6 +89,25 @@ alarmed, Hanuma the monkey became thoughtful.
 
 Beholding (_avekṣya_) the city of Laṅkā blazing fiercely (_saṃdīpyamānām_), terrified, and filled with frightened hosts of _rākṣasas_ (_trastarakṣogaṇām_), the monkey Hanumān fell into deep reflection (_cintayāmāsa_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वरिष्ठामिति, बलवतामिति शेषः ॥ ४७–५० ॥ रामानु०–राज स महाकपिरित्यतः पर मुत्तरसर्गादिभूतो ऽलङ्कां समस्तां संदीप्यऽ इत्ययं श्लोकः केषुचित्कोशेषु प्रमादाल्लिखितः ।  
+४८ ॥ देवाश्चेति । परामित्यस्य विवरणम् अतुल्यरूपामिति । अस्मिन् सर्गे एकपञ्चाश च्छ्लोकाः । ततो महात्मेति श्लोकः स राक्षसानिति श्लोकोक्तार्थकतया बहुकोशे षुदर्शनाच्च क्षिप्तः । बहुकोशेषु वेतत्सर्गसमाप्तिविपर्ययः उत्तरसर्गारम्भविपर्यय श्च दृश्यते ।  
+५१ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे शृङ्गार तिलकाख्याने सुन्दरकाण्डव्याख्याने चतुष्पञ्चाशः सर्गः ।  
+५४ ॥ लङ्कामित्यादि । लाङ्गूलाग्निं समुद्रे निर्वापयामासेत्यन्वयः ।  
+कार्यस्य परिसमाप्तत्वा दुष्रतोद्योगोऽभूदित्यर्थः ॥ ४४–५१ ॥ लङ्कामिति । निर्वा पयामास लांगूलाग्नि शमयामास ।  
+५२ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामा यणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां चतुष्पञ्चाशः सर्गः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लाङ्गूलनिर्वापणानन्तरकालिकं हनुमतो वृत्तान्तमाह संदीप्यमानामित्यादिभिः ।  
+संदीप्यमानाम् अत एव विध्वस्ताम् अत एव त्रस्ता रक्षोगणाः यस्यां तां  
+लङ्कामवेक्ष्य तस्य हनूमतः त्रास उद्वेगो ऽभूत् । अत एव आत्मनि  
+स्वात्मविषये कुत्सा निन्दा अजायत । अत एव चिन्तयामास च । सार्धश्लोक  
+एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -145,6 +164,17 @@ said to himself "What an admonitory act has bee done by me in burning Lanka."
 
 Tremendous dread (_sumahāṃs trāsaḥ_) arose in him, and self-reproach (_kutsā_) sprang up within his soul (_ātmani_): “In burning down Laṅkā (_laṅkāṃ pradahatā_), what sort of shameful deed (_kiṃsvit karma_) is this that I have done?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुत्सा चात्मन्यजायतेत्युक्तां कुत्सामाह—लङ्कामिति । किंस्वित्कर्म कृतम् । कुत्सितमेव कृतमित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तच्चिन्ताकारमाह लङ्कामित्यादि । लङ्कां प्रदहता मया इदं सीतादहनं किं मया  
+कृतम् । अर्धं पृथक्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -200,6 +230,25 @@ men of excellence, who in their wisdom, restrain their elevated fury."
 
 “Blessed indeed (_dhanyāḥ khalu_) are those high-souled ones (_mahātmānaḥ_) who by their wisdom (_buddhyā_) restrain rising anger (_kopam utthitam_)—great-souled ones [who quench it] just like a blazing fire with water (_dīptam agnim ivāmbhasā_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उक्तकुत्सितकार्यमूलं कोप इति निश्चित्य तद्रहितांस्तौति—धन्या इति । दुःखानिशयादेव महात्मपदपौनरुत्त्यं न दोषाय ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उक्तकुत्सितकार्यमूलं कोप इति निश्चित्य तधिताद् स्तौति-धन्या इति । दुःखातिशयादेव महात्मपदपौनरुक्त्यं न दोषाय ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+॥ १,२ ॥
+
+ऽकुत्सा चात्मन्यजायतऽ इत्युक्तां कुत्सामाह लङ्कामिति । किंस्वित् कर्म कृतं कुत्सितमेव कृतमित्यर्थः
+
+उक्तकुत्सितकार्यमूलं कोप इति निश्चित्य तद्रहितान् स्तौति धन्या इति । दुःखातिशयादेव महात्मपदपौनरुक्त्यं न दोषाय
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -248,6 +297,20 @@ elders. An enraged person may insult virtuous men with harsh words."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “What enraged man (_kruddhaḥ kaḥ_) would not commit a sin (_pāpam_)? An enraged man would slay even his preceptors (_gurūn api_); an enraged man would insult righteous men (_sādhūn adhikṣipet_) with harsh speech (_paruṣayā vācā_).”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+क्रुद्रः पापं न कुर्याद्यः इति पाठे-क्रुद्रो यः कश्चित्पापं कुर्यात्न, नञ् काकुः । अपितु कुर्यादेव, अकरणमशक्यमेवेत्यर्थः । तदेव दर्शयति क्रुद्रो हन्यादिति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धन्या इति । ये महात्मानः अतिप्रयत्नशीलाः उत्थितं कोपमम्भसा ऽग्निमिव  
+बुद्ध्या निरुन्धन्ति ते महात्मानः पुरुषश्रेष्ठाः अत एव धन्याः
+
+क्रोधे दोषानाह क्रुद्ध इत्यादिभिः । क्रुद्धः गुरूनपि हन्यात् अतः कः  
+क्रुद्धः पापं न कुर्यात्कुर्यादेवेत्यर्थः
 </details>
 </details>
 
@@ -299,6 +362,16 @@ to be spoken."
 
 “One who is infuriated (_prakupitaḥ_) never discerns (_na vijānāti karhicit_) what ought to be spoken and what ought not (_vācyāvācyam_); for an angry man there is no deed he will not do (_nākāryam asti_), nor anything he will not utter anywhere (_nāvācyaṃ vidyate kvacit_).”
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+क्रुद्धः पापं न कुर्याद्यः इति पाठे क्रुद्धो यः कश्चिन्पापं कुर्यान्न, नञ् काकुः । अपितु कुर्यादेव, अकरणमशक्यमेवेत्यर्थः । तदेव दर्शयति क्रुद्धो हन्यादिति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वाच्येति । प्रकुपितो जनः वाच्यावाच्यं न विजानाति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -347,6 +420,22 @@ him suddenly by virtue of his endurance, he verily is said to be an excellent ma
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “He who casts off (_nirasyati_) surging wrath (_samutpatitaṃ krodham_) solely through forbearance (_kṣamayaiva_), just as a serpent (_uragaḥ_) sheds its worn-out skin (_tvacaṃ jīrṇām_), is truly called a man (_puruṣa ucyate_).”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+न विजानाती त्येतदेव स्पष्टयति नाकार्यमिति । क्रुद्धस्याकार्यमयुक्तबुद्धचा करणीयं न किंचिद्प्यस्ति, अतो गुरुहननाद्यपि करोत्येवेत्यर्थः ॥ ६–८ ॥ यदीति । यदि जानकी दग्धा भर्तुः कार्यं हतमिति सम्बन्धः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+न विजानातीत्येतदेव स्पष्टयति नाकार्यमिति । क्रुद्धस्याकार्यमयुक्तबुद्ध्या करणीयं न किञ्चिदप्यस्ति, अतो गुरुहननाद्यपि करोत्येवेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+य इति । उरगो जीर्णां त्वचमिव समुत्पतितं कोपं यो निरस्यति स एव पुरुष  
+उच्यते
 </details>
 </details>
 
@@ -466,6 +555,18 @@ been burnt. Thus, I have spolt the purpose of my lord inadvertently."
 
 “If this entire city has been burned down (_yadi dagdhā tv iyaṃ sarvā_), surely noble Jānakī too (_nūnam āryāpi jānakī_) has been burned; thereby, through my ignorance (_ajānatā mayā_), my lord&#x27;s mission has been ruined (_bhartur hataṃ kāryam_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धिगस्तु मामित्यनेनोक्तं स्वधिक्कारमाह—यदीति । इयं लङ्का सर्वापि नूनं दग्धैव । यदि जानक्यप्यत्रत्या दग्धा स्यात्तदा तेनाजानता मया भर्तुः कार्यं हतं भवेत् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धिगिति । सीतामचिन्तयित्वा विस्मृत्य अन्यत्रानीत्वेत्यर्थः, अग्निदम्  
+अग्नये ददाति अग्निं ददाति वस्तुमात्रे क्षिपति वा स तम् अत एव  
+स्वामिघातकम् अत एव पापकृत्तमं पापिश्रेष्ठं मां धिगस्तु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -520,6 +621,20 @@ the city, I have not saved Seetha indeed."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “That very purpose (_tat kāryam_) for whose sake this enterprise was undertaken (_yadartham ayam ārambhaḥ_) has been brought to ruin (_avasāditam_); for while burning Laṅkā (_dahatā laṅkām_), I did not safeguard Sītā (_na sītā parirakṣitā_).”
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदीति । यदि जानकी दग्धा भर्तुः कार्यं हतमिति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदीति । यदीयं लङ्का सर्वा दग्धा तर्हि जानक्यपि दग्धा तेन दाहेन मया  
+भर्तुः कार्यं हतम्
+
+यदर्थमिति । यदि मया सीता न रक्षिता तर्हि यदर्थमयमन्वेषणादेरारम्भः  
+तत्कार्यमवसादितं विनाशितम्
 </details>
 </details>
 
@@ -578,6 +693,51 @@ by me. There is no doubt."
 
 “Without a doubt (_na saṃśayaḥ_), this mission had been accomplished with only a small part remaining (_īṣatkāryam idaṃ kāryaṃ kṛtam āsīt_); yet, overcome by wrath (_krodhābhibhūtena_), I have destroyed its very root (_mūlakṣayaḥ kṛtaḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतदेव विवृणोति—यदर्थमिति ।
+
+एतत्कार्यं लङ्कादाहरूपमीषत्कार्यमिवाप्रयाससाध्यकार्यमिव कृतम-
+
+शृङ्गाग्रतले प्रासादाग्रभूमौ प्रदीप्तलाङ्गूलेन कृतार्चिर्माला यस्यास्ति सः ।  
+४८ ॥ समुद्रे निर्वापयामास । लाङ्गूलप्रक्षेपणेनेति शेषः ।  
+५० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्डे चतुःपञ्चाशः सर्गः ।  
+५४ ॥ संददीप्यमानामिति ।  
+३ ॥ ऽक्रुद्धः पापं न कुर्याद्यःऽ इति पाठे क्रुद्धो यः कश्चित्पापं कुर्यान्न । नञि काकुः । अपि तु कुर्यादेव । अकरणमशक्यमेवेत्यर्थः । तदेव दर्शयति—क्रुद्धो हन्यादिति ।  
+४ ॥ न जानातीत्येतदेव स्पष्टयति—नाकार्यमिति । क्रुद्धस्याकार्यमयुक्तबुद्ध्याकरणीयं न किंचिदप्यस्ति । अतो गुरुहननाद्यापि करोत्येवेत्यर्थः ।  
+ननु सीताविनाशनिश्चयस्ते कथं तत्राह- विनष्टेति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एतदेव विवृणोति–यदर्थमिति ।
+
+ईषत्कार्यमिति । इदं कार्यम् अन्वेषणपूर्वकरावणनिलयपरिज्ञानसीतादर्शन ऽकुत्सा चात्मन्यजायतऽ इत्युक्त्वा कुत्सामाह-लङ्कामिति । किंस्वित् कर्म कृतं कुत्सितमेव कृतमित्यर्थः ।  
+ईषदिति । अन्वेषणपूर्वकरावणनिलयपरिज्ञानसीतादर्शनतत्त्रिवेदनरूपं महत् कार्यम्
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ईषत्कर्यमिति । इदं कार्यम्  
+अन्वेषणपूर्वकरावणनिलयपरिज्ञानसीतादर्शनतन्निवेदनरूपं महत्कार्यम्  
+ईषत्कार्यम् ईषदवशिष्टकार्यम् असमग्रप्रायमेव कृतमासीत् ।  
+रामनिवेदनमात्रावशेषं कृतमासीदित्यर्थः । किन्तु इदानीं क्रोधाभिभूतेन  
+क्रोधान्धेन मया तस्य कार्यस्य मूलक्षयः कृतः न संशयः, विफलीकृतमित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एतदेव विवृणोति यदर्थमिति
+
+ईषदिति । अन्वेषणपूर्वकरावणनिलयपरिज्ञानसीतादर्शनतन्निवेदनरूपं महत् कार्यम् ईषत्कार्यं कृतमासीत्, रामनिवेदनमात्रावशिष्टं यथा भवति तथा कृतमासीदित्यर्थः । अतः इदानीं क्रोधाभिभूतेन मया तस्य कार्यस्य मूलक्षयः कृतः न संशय इति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ईषदिति । इदं लङ्कादाहादिकार्यमीषत्कार्यमिव मया कृतमासीत् तस्य  
+रामकार्यस्य तु मूलक्षयः मूलविघातः मया कृतः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -633,6 +793,19 @@ Seetha also must have been surely lost."
 
 “Jānakī has manifestly perished (_vinaṣṭā jānakī vyaktam_), for no spot of Laṅkā (_laṅkāyāḥ kaścid uddeśaḥ_) is seen unburned (_na hy adagdhaḥ pradṛśyate_); the entire city has been reduced to ashes (_sarvā bhasmīkṛtā purī_).”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तस्येति । कुत्सा निन्दा ॥ ३–८ ॥ यदीति । जानक्यपि यदि दग्धेत्यन्वयः ।  
+सीतानाशे तत्तथैव, स एव तु कुत इत्यत्राह—विनष्टेति ।  
+नन्वत्र सीताविनाशनिश्चयस्ते कथम् ? तत्राह—विनष्टेति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विनष्टेति । हि यतः अदग्धः लङ्कायाः कश्चिदुद्देशः न प्रदृश्यते । अतः  
+सर्वा पुरी भस्मीकृता अतः जानकी विनष्टा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -687,6 +860,17 @@ for me, here and now itself, to give up my life."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “If that mission has been ruined by me (_yadi tad vihataṃ kāryaṃ mayā_) through perversity of judgment (_prajñāviparyayāt_), then giving up my life right here today (_ihaiva prāṇasaṃnyāso &#x27;dya_) pleases me as well (_mamāpi hi rocate_).”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यदीति । विहतं यदि सीतानाशाद्विनष्टं यदि । प्राणसंन्यासः प्राणत्यागः ॥ १३–१५ ॥ मयेति । कपित्वं कापेयम् । अनवस्थितं चापलात्मकमित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदीति । प्रज्ञाविपर्ययात् बुद्धिवैपरीत्यात् तत् रामसंबन्धि कार्यं मया  
+यदि विहितं तदा ममापि प्राणसंन्यासः प्राणत्यागः इहैव रोचते
 </details>
 </details>
 
@@ -750,6 +934,22 @@ my body as a feed to the marine animals?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Shall I cast myself into the fire today (_kim agnau nipatāmy adya_), or into the submarine mare-fire (_āhosvid vaḍavāmukhe_), or shall I offer my body here (_śarīram iha dadmi_) to the creatures dwelling in the ocean (_sattvānāṃ sāgaravāsinām_)?”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वडवामुखेऽग्नावित्यन्वयः । दद्मि ददामि ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दद्मि ददामि ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+किमिति । अग्नौ आहोस्वित् वा वडवामुखे वाडवाग्नौ किं निपतामि आहो वा  
+सागरवासिनां सत्त्वानां सत्त्वेभ्यः शरीरं शकलीकृतदेहं दद्मि ददामि वा
 </details>
 </details>
 
@@ -860,6 +1060,11 @@ instability in the three worlds."
 
 “Through the fault of wrath (_roṣadoṣāt_), I have truly exhibited (_pradarśitam_) that very monkey-nature (_tad evedaṃ kapitvam_), notorious across the three worlds (_prathitaṃ triṣu lokeṣu_) as unstable and fickle (_anavasthitam_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कथमिति । कार्यसर्वस्वघातिना मया द्रष्टुं कथं शक्यः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -916,6 +1121,31 @@ passion of anger."
 
 “Fie upon this passion-driven temperament (_dhig astu rājasaṃ bhāvam_), uncontrolled and unsteady (_anīśam anavasthitam_), since because of passion (_yad rāgāt_), though fully capable (_īśvareṇāpi_), Sītā was not protected by me (_mayā sītā na rakṣitā_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवेदं कपित्वमनवस्थितमन्यवस्थितकार्यकारीति त्रिषु लोकेषु प्रसिद्धं दर्शितम् । रोषदोषाद्रक्षोविषयक्रोधदोषात् ।
+
+राजसं रजोगुणमूलम् । भावं चेष्टाविशेषम् । अनीशं कार्यासमर्थम् । अतएवानवस्थितमव्यवस्थितफलजनकं धिक् । यद्यस्मादीश्वरेणापि समर्थेनापि मया रागाद्रजोगुणमूलक्रोधवशात्सीता न रक्षिता, अतो धिक् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अनवस्थितम् अग्न्यवस्थितम् ।
+
+धिग् स्त्विति । राजसं भावं रजोगुणनिबन्धनचेष्टाविशेषम् । अनीशं नियामकरहितम् । स्वतन्त्रमिति यावत् । अनवस्थितं कुर्वत्स्वभावम् । ईश्वरेणापि रक्षणसमर्थेनापि । रागात् मात्सर्यात् । "रागोऽनुरागे मात्सर्ये रक्तवर्णे कुसुम्भके" इति यादवः । यद्वा रागात् रजोगुणात् । आग्रहादिति यावत् ॥ १७–२१ ॥ ईषत्कार्यं कृतमासीत्, रामनिवेदनमात्रावशिष्टं यथा भवति तथा कृतमासीदित्यर्थः । अतः इदानीं क्रोधाभिभूतेन मया तस्य कार्यस्य मूलक्षयः कृतः न संशय इति योजना ।  
+राजसं भावं रजोगुणनिबन्धन चेष्टाविशेषम् । अनीशं नियामकरहितम्, स्वतन्त्रमिति यावत् । ईश्वरेणापि रक्षणसमर्थे नापि । रागात् मात्सर्यात्, आग्रहादिति यावत् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मयेति । त्रिषु लोकेषु प्रथितं प्रख्यातम् अनवस्थितम् अव्यवस्थितं  
+यत्कपित्वं तदेवेदं रोषदोषात् मया प्रदर्शितम्
+
+धिगति । यद्रागात् यद्वशात् मया सीता न रक्षिता तम् अनवस्थितमव्यवस्थितम्  
+अत एव अनीशं कार्यजननासमर्थं राजसं रजोगुणसंबन्धिनं भावम् अनवधानतया  
+स्थितिविशेषं धिगस्तु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -970,6 +1200,31 @@ Sugreeva along with his associates will also die."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “When Sītā has perished (_vinaṣṭāyāṃ tu sītāyām_), those two [Rāma and Lakṣmaṇa] will surely perish (_tāv ubhau vinaśiṣyataḥ_); and upon their death (_tayor vināśe_), Sugrīva together with his kinsmen will perish (_sugrīvaḥ sabandhur vinaśiṣyati_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धिगस्त्विति । राजसं भावं रजोगुणनिबन्धनचेष्टाविशेषम् । अनीशं नियामकरहितम्  
+। स्वतन्त्रमिति यावत् । अनवस्थितं कुर्वत्स्वभावम् । ईश्वरेणापि  
+रक्षणसमर्थेनापि । रागात् मात्सर्यात् । " रागो ऽनुरागे मात्सर्ये  
+रक्तवर्णे कुसुम्भके" इति यादवः । यद्वा रागात् रजोगुणात् । आग्रहादिति  
+यावत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ननु सीताविनाशनिश्चयस्ते कथम् ? तत्राह विनष्टेति ॥ ५।५५।१२,१३ ॥
+
+दद्मि ददामि ॥ ५।५५।१४,१५ ॥
+
+अनवस्थितम् अव्यवस्थितम्
+
+राजसं भावं रजोगुणनिबन्धनचेष्टाविशेषम् । अनीशं नियामकरहितम्, स्वतन्त्रमिति यावत् । ईश्वरेणापि रक्षणसमर्थेनापि । रागात् मात्सर्यात्, आग्रहादिति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अरक्षणे दोषमाह विनष्टायामित्यादिभिः
 </details>
 </details>
 
@@ -1089,6 +1344,11 @@ with anguish and affliction."
 
 “When the most righteous race of Ikṣvāku (_ikṣvākuvaṃśe dharmiṣṭhe_) has undoubtedly gone to ruin (_gate nāśam asaṃśayam_), all the subjects (_prajāḥ sarvāḥ_) will become afflicted with grief and torment (_śokasaṃtāpapīḍitāḥ_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इक्ष्वाकुवंश इति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1143,6 +1403,13 @@ my mind filled with culpability of anger, clearly became the destroyer of the wo
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Therefore I, bereft of good fortune (_bhāgyarahitaḥ_), having ruined my store of righteousness and purpose (_luptadharmārthasaṃgrahaḥ_), my soul overwhelmed by the fault of wrath (_roṣadoṣaparītātmā_), am manifestly the destroyer of the world (_vyaktaṃ lokavināśanaḥ_)!”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । तत् सीतायाः अरक्षणाद्धेतोः लुप्तो विनाशितः धर्मार्थयोः संग्रहो  
+येन अत एव भाग्यरहितः रोषदोषपरीतात्मा ऽहं लोकविनाशनः  
+सकलजनविनाशनजनितपापवान् भविष्यामीति शेषः
 </details>
 </details>
 
@@ -1199,6 +1466,17 @@ been directly experienced by him and again thought (as follows);
 
 As he was reflecting thus (_iti cintayatas tasya_), auspicious omens appeared to him (_nimittāny upapedire_), which had also been experienced previously right before his eyes (_pūrvam apy upalabdhāni sākṣāt_); and he reflected once more (_punar acintayat_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+साक्षादुपलब्धान्यपरोक्षमनुभूतशुभफलान्युपपेदिरे । जातानि दृष्ट्वा पुनरचिन्तयदित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । इति चिन्तयतः तस्य हनूमतः पूर्वमप्युपलब्धानि अनुभूतानि निमित्तानि  
+शुभसूचकदक्षिणनेत्रस्फुरणादीनि उपपेदिरे प्रापुः अतः पुनरचिन्तयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1254,6 +1532,30 @@ by her own effulgence, does not get destroyed. Fire does not indeed destroy fire
 
 “Or rather (_atha vā_), that auspicious lady (_kalyāṇī_) of lovely limbs (_cārusarvāṅgī_), guarded by her own fiery splendor (_rakṣitā svena tejasā_), will not perish (_na naśiṣyati_); for fire does not prevail against fire (_nāgnir agnau pravartate_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चिन्तामेव दर्शयति- अथवेति । नाग्निरग्नौ प्रवर्तते इति । अग्निरग्निं न दहतीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति चिन्तयस्तस्य निमित्तान्युपपेदिरे ।
+
+एवं लोकदृष्ट्या अनर्थमाशङ्क्य तत्त्वदृष्ट्या समाधत्ते अथवेत्यादिना ।  
+नाग्निरग्नौ प्रवर्तते अग्निरग्निं न दहतीत्यर्थः ॥ ५।५५।२३,२४ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इतीति । निमित्तानि शुभशंसीनि । उपपेदिरे प्रादुर्बभूवुः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चिन्ताकारमाह अथवेत्यादिभिः । स्वेन तेजसा तेजोरूपवह्निविशेषेण रक्षिता  
+कल्याणी सीता न नशिष्यति नंक्ष्यति । तत्र हेतुः अग्नौ अग्निर्न प्रवर्तते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1303,6 +1605,13 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Indeed, the fire-god (_pāvakaḥ_) cannot dare to touch (_na hi spraṣṭum arhati_) that wife of that righteous-souled Rāma of boundless splendor (_dharmātmanas tasya bhāryām amitatejasaḥ_), guarded on every side by her own chastity (_svacaritrābhiguptām_).”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह नहीति । स्वचरित्राभिगुप्तां  
+स्वनिष्ठपरमपातिव्रतधर्मेण रक्षितां तस्य रामस्य भार्यां पावकः स्प्रष्टुं  
+नार्हति
 </details>
 </details>
 
@@ -1358,6 +1667,25 @@ of Rama and the benevolence of Seetha."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Surely it was through Rāma&#x27;s power (_nūnaṃ rāmaprabhāveṇa_) and Vaidehī&#x27;s store of merit (_vaidehyāḥ sukṛtena ca_) that this carrier of oblations (_ayaṃ havyavāhanaḥ_), whose very nature is to burn (_dahanakarmā_), did not burn me (_na adahad mām_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दहनकर्मा भस्मीकरणसहजस्वभावे यद्यतस्तत्प्रभावान्मां तत्सेवकं नादहत् । तत एव तां स्प्रष्टुमपि नार्हतीत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नाग्निरग्रौ प्रवर्तते अग्निरग्निं न दहतीत्यर्थः ॥ ५।५५।२३,२४ ॥
+
+नूनमिति । दहनकर्मा भस्मीकरणस्वभावः । अयं हव्यवाहनः । मां तत्किङ्करं मां यत् यतो नादहत् अतस्तां स्प्रष्टुं नार्हतीति पूर्वेण सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नूनमिति । रामप्रभावेण अव्याहतप्रतापेन वैदेह्याः सुकृतेन च अयं हव्यवाहनो  
+ऽग्निः यत् प्रयत्नवन्तं मां न अदहत् । यन्मामित्यत्र कर्मधारयः । यदिति  
+सामान्ये नपुंसकं वा
 </details>
 </details>
 
@@ -1421,6 +1749,33 @@ Bharata and who is dear to the heart of Rama perish?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “How could she perish (_sā kathaṃ vinaśiṣyati_), who is the revered deity (_yā devatā ca_) of the three brothers headed by Bharata (_trayāṇāṃ bharatādīnāṃ bhrātṝṇām_) and the beloved of Rāma&#x27;s heart (_rāmasya ca manaḥkāntā_)?”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्रयाणां भरतलक्ष्मणशत्रुघ्नानां देवतात्वात्तस्यामग्न्यप्रवृत्ते रामभयाच्चेति भावः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उभौ रामलक्ष्मणौ ॥ १८–२१ ॥
+
+तन्निवेदनरूपं महत्कार्यम् ईषत्कार्यम् ईषदवशिष्टकार्यम् असमग्रप्रायमेव कृत मासीत् । रामनिवेदनमात्रावशेषं कृतमासीदित्यर्थः । किन्तु इदानीं क्रोधाभिभूतेन क्रोधान्धेन मया तस्य कार्यस्य मूलक्षयः कृतः न संशयः, विफलीकृतमित्यर्थः ।
+
+एवं लोकदृष्ट्या अनर्थमाशङ्क्य तत्त्वदृष्ट्या समाधत्ते-अथवेत्यादिना । नाग्नि रग्नौ प्रवर्तते अग्निरग्निं न दहतीत्यर्थः ।
+
+दहनकर्मा भस्मीकरण स्वभावः । यत्प्रभावादयं मां नादहत् स तामेव कथं दहतीत्यर्थः ॥ २५-३२ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्रयाणां भरत लक्ष्मणशत्रुघ्नानां देवतात्वात्तस्यामग्न्यप्रवृत्ति रामभयाच्चेति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्रयाणामिति । या भरतादीनां देवता पूज्या रामस्य च मनःकान्ता  
+अत्यन्तमीप्सिता सा कथं विनशिष्यति
 </details>
 </details>
 
@@ -1526,6 +1881,35 @@ in the midst of sea-water there.
 
 Then, struck with wonder (_vismitas tadā_), Hanumān reflected once again there (_punaś cācintayat tatra_) upon the appearance (_pradarśanam_) of the mountain Hiraṇyanābha [Maināka] (_hiraṇyanābhasya gireḥ_) in the midst of the waters (_jalamadhye_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवीप्रभावात्सिन्धौ मद्विश्रान्तिनिमित्तं गिरिदर्शनहेतुनातिप्रभाववतीं तां न दहतीत्याह- पुनश्चेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुनश्चाचिन्तयत्तत्र हनुमान् विस्मितस्तदा ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सर्वत्र प्रभुरपि यत्सेवकत्वान्मे लांगूलं न दहति ततस्तां कथं प्रधक्ष्यति ?
+
+देवीप्रभावात्सिन्धौ मद्विश्रान्तिनिमित्तगिरिदर्शनहेतुनापि देवीमग्निर्न दहतीत्याह पुनश्चेति । तत्र तस्मिन् समये । विस्मितो हनुमान् जलमध्ये सागरान्तर्देशे । हिरण्यनाभस्य गिरेः प्रदर्शनं पुनरचिन्तयत् । एतेन पर्वतादीनामपि सर्वेषां रामाज्ञावशवर्तित्वं सूचितम् । तेन सीताया नाग्नेर्भीतिरिति सूचितम् ॥ ५।५५।२८,२९ ॥
+
+देव्या धर्मपरिग्रहम्, धर्मप्रभावमित्यर्थः । चिन्तयन् हनुमान् चारणानां वाक्यं शुश्रावेति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदिति । यत् यः अयं वह्निः मे लाङ्गूलं न दहति सः आर्यां सीतां कथं  
+प्रधक्ष्यति
+
+पुनरिति । तत्र तस्मिन् समये विस्मितो हनूमान् जलमध्ये सागरान्तर्देशे  
+हिरण्यनाभस्य गिरेः प्रदर्शनं पुनरचिन्तयत् । एतेन पर्वतादीनामपि सर्वेषां  
+रामाज्ञावशवर्तित्वं सूचितं तेन सीतायाः नाग्नेर्भीतिरिति सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1580,6 +1964,17 @@ devotion towards her husband. Fire does not ignite her."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “By her austerity (_tapasā_), her truthful speech (_satyavākyena_), and her exclusive devotion to her lord (_ananyatvācca bhartari_), she could burn up fire itself (_asau vinirdahed agnim_); fire will never burn her (_na tām agniḥ pradhakṣyati_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विनिर्दहेत् । दाहविषयवाक्यप्रयोगेति शेषः । तथा चिन्तयंश्चारणानां वाक्यं शुश्रावेति योजना ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तपसेति । तपआदिना असौ सीता अग्निं विनिर्दहेत् अतः तां सीताम् अग्निर्न  
+प्रधक्ष्यति
 </details>
 </details>
 
@@ -1636,6 +2031,11 @@ to hear the words of the high-souled charanas (heavenly bards).
 
 As Hanumān was thus reflecting there (_sa tathā cintayaṃs tatra_) upon the noble queen&#x27;s embrace of righteousness (_devyā dharmaparigraham_), he heard there (_śuśrāva tatra_) [the voice] of high-souled celestial Cāraṇas (_cāraṇānāṃ mahātmanām_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स तथा चिन्तयंस्तत्र देव्या धर्मपरिग्रहम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1690,6 +2090,31 @@ difficult act."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Oh! Truly an unfathomable feat (_aho khalu kṛtaṃ karma durvigāham_) has been accomplished by Hanumān (_hanūmatā_), unleashing fierce and dreadful fire (_agniṃ visṛjatā tīkṣṇaṃ bhīmam_) upon the abode of the _rākṣasas_ (_rākṣasasadmani_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दुर्विगाहम् । केनाप्यसह्यमित्यर्थः ।
+
+नुष्ठितमासीदत्र न संशयः । भर्तुः कार्यं तु मया सर्वथा नाशितमेवेत्याह- तस्येति । क्रोधाभिभूतेन मया सीतामपरिरक्षता कृतस्य सीतादर्शनरूपस्य कार्यस्य मूलक्षयः कृतः ।  
+२५ ॥ सर्वत्र प्रभुरपि यत्सेवकत्वान्मे लाङ्गूलं न दहति तत्तस्तां कथं धक्ष्यति ।  
+विस्मय आश्च-
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+इतीति । निमित्तान्युपपेदिरे शुभशंसिनिमित्तानि प्रादुर्बभूवुरित्यर्थः ।
+
+देव्या धर्मपरिग्रहम्, धर्मप्रभावमित्यर्थः । चिन्तयन् हनुमान् चारणानां वाक्यं शुश्रावेति सम्बन्धः ॥ ३०-३२ ॥ विस्मयः आश्चर्यम् । अद्भुतः अभूतपूर्व इत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । तत्र तस्मिन् समये देव्याः सीतायाः धर्मपरिग्रहं धर्मे स्थितिं  
+चिन्तयन् हनूमान् चारणानां शुश्राव वचनमिति शेषः
+
+तद्वचनाकारमाह अहो इत्यादिभिः । राक्षससद्मनि अग्निं विसृजता त्यजता हनूमता  
+दुर्विगाहम् अन्यैः कर्तुमशक्यम् अहो आश्चर्यं कर्म कृतम्
 </details>
 </details>
 
@@ -1777,6 +2202,29 @@ ramparts and arched door-ways, was burnt, but Seetha alone was not burnt."
 
 **32:** “This city of Laṅkā has been burned down (_dagdheyaṃ nagarī laṅkā_) together with its watchtowers, ramparts, and arched gateways (_sāṭṭaprākāratoraṇā_), and yet Jānakī has not been burned (_jānakī na ca dagdheti_)—wondrous indeed is our amazement (_vismayo &#x27;dbhuta eva naḥ_)!”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निमित्तैः दक्षिणाक्षिस्पन्दादिभिः । दृष्टार्थैः दृष्टफलसंवादैः । कारणैः सीतापातित्रत्यरामप्रभावादिभिः । ऋषिवाक्यैः चारणवाक्यैः ।  
+निमित्तैः दक्षिणाक्षिस्पन्दनादिभिः । कारणैः सीतापातित्रत्यरामप्रभावादिभिः । ऋषिवाक्यैः चारणवाक्यैरित्यर्थः । दृष्टार्थैः दृष्टफलसंवादैः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दहनकर्मा भस्मीकरणस्वभावः । यत्प्रभावादयं मां नादहत् स तामेव कथं  
+दहतीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्कर्माह प्रपलायितेति । प्रपलायितैः अतिपलायनं प्राप्तैः रक्षःप्रभृतिभिः  
+समाकुला व्याप्ता जनकोलाहलैः ध्माता शब्दिता अत एव क्रन्दती रुदतीव  
+अद्रिकन्दरैः सह इयं लङ्का दग्धा । जानकी तु न दग्धा इति नो ऽस्माकमद्भुतो  
+ऽभूतपूर्व एव विस्मयः । श्लोकद्वयमेकान्वयि ॥ ५।५५।३१,३२ ॥
+
+इतीति । इति वाचं हनुमान् शुश्राव अत एव तत्कालसंभवः तस्मिन् काले योग्यः  
+अस्य हनूमतः मनसो हर्षो बभूव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1831,6 +2279,26 @@ in them and very high qualities of their origin as also the words of those sages
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thus Hanumān heard (_iti śuśrāva hanumān_) that nectar-like speech (_vācaṃ tām amṛtopamām_), and joy sprang up in his heart (_babhūva cāsya manaso harṣaḥ_), born of that very moment (_tatkālasaṃbhavaḥ_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विस्मयोऽद्भुत एव न इति । अयं विस्मयः अद्भुत एव । ऽअद्भुतमाश्चर्यं कल्याणं चऽ इत्युणादिवृत्तिः । यद्वा विस्मयः आश्चर्यम् । अद्भुतः अभूतपूर्व इत्यर्थः । अद्भुतः अद्भुतरसः । तस्य स्थायीभावो विस्मयः । तथा च अद्भुत एव अद्भुतरसतां प्राप्त एव महानयं विस्मयः, न विस्मयमात्र इत्यर्थः ।  
+देवीमग्निर्न दहतीत्याह-पुनश्चेति । तत्र तस्मिन् समये । विस्मितो हनुमान् जलमध्ये सागरान्तर्देशे । हिरण्यनाभस्य गिरेः मदर्शनं पुनरचिन्तयत् । एतेन पर्वतादीनामपि सर्वेषां रामाज्ञावशवार्तित्वं सूचितम् । तेन सीताया नाग्नेभींतिरिति सूचितम् ।  
+स०-सः हनुमान् । धर्मपरिग्रहं धारकत्वाद्धर्मो भगवान् रामः, तत्परिग्रहं भार्याम् । चिन्तयन् देव्या विषये चारणानां शुश्राव, वच इति शेषः । धर्मपरिग्रहं रक्षकधर्मसम्पत्ति वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विस्मयो ऽद्भुत एव न इति । अयं विस्मयः अद्भुत एव । ऽअद्भुतमाश्चर्यं  
+कल्याणं चऽ इत्युणादिवृत्तिः । यद्वा विस्मयः आश्चर्यम् । अद्भुतः  
+अभूतपूर्व इत्यर्थः । अद्भुतः अद्भुतरसः । तस्य स्थायीभावो विस्मयः । तथा च  
+अद्भुत एव अद्भुतरसतां प्राप्त एव महानयं विस्मयः, न विस्मयमात्र इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विस्मयः आश्चर्यम् । अद्भुतः अभूतपूर्व इत्यर्थः
 </details>
 </details>
 
@@ -1890,6 +2358,24 @@ remains uninjured, made up his mind to return only after seeing her personally y
 
 Through auspicious omens of proven import (_nimittaiś ca dṛṣṭārthaiḥ_), through causes endowed with great virtues (_kāraṇaiś ca mahāguṇaiḥ_), and through the words of the celestial sages (_ṛṣivākyaiś ca_), Hanumān became delighted in heart (_abhavat prītamānasaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निमित्तैः दक्षिणाक्षिस्पन्दादिभिः । दृष्टार्थैः दृष्टफलसंवादैः । कारणैः  
+सीतापातिव्रत्यरामप्रभावादिभिः । ऋषिवाक्यैः चारणवाक्यैः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+निमित्तैः दक्षिणाक्षिस्पन्दनादिभिः । कारणैः सीतापातिव्रत्यरामप्रभावादिभिः । ऋषिवाक्यैः चारणवाक्यैरित्यर्थः । दृष्टार्थैः दृष्टफलसंवादैः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । दृष्टः बहुवारमनुभूतः अर्थः फलं येषां तैः निमित्तैः  
+दक्षिणनेत्रस्फुरणादिभिः महागुणैः अद्भुतगुणप्रतिपादकैः कारणैः  
+सीतास्थितिबोधकहेतुभिः ऋषिवाक्यैश्च हनूमान् प्रीतमानसो ऽभवत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1938,6 +2424,30 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the monkey, having attained the object of his heart&#x27;s desire (_prāptamanorathārthaḥ_) upon learning that the princess was unharmed (_tām akṣatāṃ rājasutāṃ viditvā_), and having beheld her once again before his very eyes (_pratyakṣatas tāṃ punar eva dṛṣṭvā_), set his mind upon the return journey (_pratiprayāṇāya matiṃ cakāra_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने पञ्चपञ्चाशः सर्गः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विदित्वा पूर्वं चारणैर्विदित्वा पुनः प्रत्यक्षतो दृष्ट्वा ततः प्रतिप्रयाणाय मतिं चकारेति सम्बन्धः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां पञ्चपञ्चाशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । अक्षताम् अदग्धां तां सीतां विदित्वा ज्ञात्वा प्रत्यक्षतः तां  
+दृष्ट्वा च प्राप्तमनोरथार्थः प्राप्तौ मनोरथार्थौ येन  
+मनोवेगवत्त्वसमानाधिकरणेप्सितार्थवानित्यर्थः । हनूमान् प्रतिप्रयाणाय मतिं  
+चकार
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ सुन्दरकाण्डे  
+पञ्चपञ्चाशः सर्गः
 </details>
 </details>
 

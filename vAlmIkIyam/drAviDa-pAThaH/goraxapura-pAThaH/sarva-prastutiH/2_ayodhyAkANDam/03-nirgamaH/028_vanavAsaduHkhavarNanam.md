@@ -39,6 +39,12 @@ Reflecting upon the hardships of the wilderness, Rāma consoles tearful Sītā a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Thus Sitá spake, and he who knew 
+His duty, to its orders true,
+</details>
+
 <details><summary>मूलम्</summary>
 
 स एवं ब्रुवतीं सीतां धर्मज्ञां धर्मवत्सलः ।  
@@ -82,6 +88,19 @@ fond of righteousness did not form the idea of taking Sita who was speaking as a
 
 Reflecting upon the hardships of the forest (_vane duḥkhāni cintayan_), he who was so tender-hearted toward _dharma_ (_dharma-vatsalaḥ_) did not form the resolve to lead Sītā (_na netuṃ kurute buddhim_), knower of _dharma_ (_dharmajñām_), even though she spoke thus.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामवचनमेव सप्रसङ्गं निरूपयन्नाह-- स इति । धर्मवत्सलः स रामः वने दुःखानि  
+चिन्तयन्विचारयन् सन् सीतां नेतुं बुद्धिं निश्चयं न कुरुते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+निवर्तनाय बहुदुःखोपाधिमाहेत्युक्तं, तदेव प्रपञ्च्यतेएवमित्यादि ॥ १ ॥
+
+१धर्मज्ञांङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -91,6 +110,18 @@ Reflecting upon the hardships of the forest (_vane duḥkhāni cintayan_), he wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Was still reluctant as the woes 
+Of forest life before him rose.
+
+He sought to soothe her grief, to dry 
+The torrent from each brimming eye,
+
+And then, her firm resolve to shake, 
+These words to pious hero spake:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -135,6 +166,12 @@ virtuous Rama spoke again as follows, for the purpose of waking her turn back.
 
 Consoling her then, whose eyes were dimmed with tears (_bāṣpa-dūṣita-locanām_), the righteous-souled prince spoke this word for the purpose of turning her back (_nivartanārthe_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सान्त्वयित्वेति । बाष्पदूषितलोचनामश्रुव्याप्तनेत्रां तां सीतां  
+सान्त्वयित्वा निवर्तनार्थे निवृत्तिरूपप्रयोजनार्थमेतद्वाक्यमुवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -144,6 +181,15 @@ Consoling her then, whose eyes were dimmed with tears (_bāṣpa-dūṣita-locan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'O daughter of a noble line, 
+Whose steps from virtue ne'er decline,
+
+Remain, thy duties here pursue, 
+As my fond heart would have thee do.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -188,6 +234,32 @@ own virtue here, which is agreable to my mind."
 
 “O Sītā, you are born of a noble lineage (_mahā-kulīnāsi_) and are ever steadfastly devoted to _dharma_ (_dharme ca niratā sadā_); practice _dharma_ right here in Ayodhyā (_ihācarasva dharmaṃ tvam_), in such a way as will bring peace to my mind (_yathā me manasaḥ sukham_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महाकुलीनेत्याद्युक्तिः स्ववाक्याङ्गीकारप्रयोजना । इहैव स्थित्वा यथा मे मम मनसः सुखं भवति तथा मदागमनमुद्दिश्य स्वधर्मं चर धर्ममेवाचर ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वाक्यमेवाह-- सीते इति । इह अयोध्यायामेव धर्मं  
+मदाज्ञप्तमत्पित्रादिसेवनं कुरु यथा येन सेवनेन मे मनसः सुखं स्यादिति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सीते महाकुलीनाऽसि धर्मे च निरता सदा।
+
+इहाचर स्वधर्मं त्वं २मा यथामनसस्सुखम् ॥ ३ ॥
+
+महाकुलीनत्वादिवादः स्ववाक्यपरिग्रहप्रयोजनः। स्वधर्मंस्वकुलधर्मं इहैव स्थित्वा यथा मनसः सुखं भवतिस्वशक्त्यनुसारेणेति यावत्, मामदागमनमुद्दिश्याचर। यथा मनसस्सुखं माचरेति शिक्षात्मनापि सुशकयोजनोऽयं ग्रन्थः। अथापि नास्मि सम्प्रति वक्तव्याऽ इति सीतयोक्तत्वाच्छिक्षार्थ उपेक्ष्यते ॥ ३ ॥
+
+१निवर्तनार्थङ।
+
+२मेङ।
+
+यथा मे मम मनसस्सुखं भवति तथाचरति। मनसो यथा सुखं भवति तथा मा चरेत्यर्थःगो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -197,6 +269,12 @@ own virtue here, which is agreable to my mind."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now hear me, Sitá, fair and weak, 
+And do the words that I shall speak.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -241,6 +319,31 @@ forest. Know them from me."
 
 “O Sītā, O delicate lady (_abale_), you must act just as I shall tell you (_yathā tvāṃ vakṣyāmi tathā kāryaṃ tvayā_); for there are many hardships for one dwelling in the forest (_vane doṣā hi bahavo vasataḥ_)—hear them from me (_tān nibodha me_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हि यतो वने बहवो दोषाः क्लेशाः, अतो मदुक्तं कार्यमित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सीते यथा त्वां वक्ष्यामि तथा कार्यं त्वयाबले ।
+
+सीत इति । मा यथा मनसः सुखं मनसो यथा सुखं भवति तथा माचरेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सीते यथेति । वने वसतः पुरुषस्य बहवो दोषाः सन्तीति शेषः । तान्दोषान्मे  
+मत्तः निबोध जानीहि अहं वच्मील्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तानिति। दोषानिति यावत् ॥ ४ ॥
+
+वसतःङ। वसतः पुरुषस्येत्यर्थः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -250,6 +353,21 @@ forest. Know them from me."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Attend and hear while I explain 
+Each danger in the wood, each pain.
+
+Thy lips have spoken: I condemn 
+The foolish words that fell from them.
+
+This senseless plan, this wish of thine 
+To live a forest life, resign.
+
+The names of trouble and distress 
+Suit well the tangled wilderness.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -293,6 +411,36 @@ forest with its wilderness is fraught with many dangers."
 
 “O Sītā, let this resolve of yours fixed upon dwelling in the forest be given up (_vimucyatām eṣā vanavāsa-kṛtā matiḥ_); for an impassable wilderness (_kāntāram_) is declared to be a place of manifold perils and hardships (_bahu-doṣaṃ hi vanam ity abhidhīyate_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कान्तारं गहनत्वादुष्प्रवेशं वनं बहुदोषमित्यभिधीयत इति योजना । सीते इति कलत्रनामग्रहणमपि दुःखकुलचित्तत्वनाटनेन न दोषाय ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सीत इति । बहुदोषम् अहिकण्टकादियुक्तत्वात् । कान्तारं महारण्यम् "महारण्ये  
+दुर्गपथे कान्तारं पुंनपुंसकम्" इत्यमरः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सीत इति । स्वधर्मं स्ववाक्यपरिग्रहप्रयोजनं स्वकुलधर्मम् इहैव स्थित्वा यथा मनसः सुखं भवति, स्वशक्त्यनुसारेणेत्यर्थः । मां मामुद्दिश्याचर । अथवा धर्ममेवाचर, मनसः यथा सुखं भवति तथा माचरेति वार्थः ॥ २।२८।३,४ ॥
+
+सीत इति । बहुदोषमिति बहवो दोषाः क्लेशाः यस्मिन्निति बहुदोषम्, कान्तारं दुष्प्रवेशं वनम् । हि यस्मात् बहुदोषमित्यभिधीयते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सीते विमुच्यतामिति । एषा मत्सन्निधौ बोधिता मतिः वनगमननिश्चयः विमुच्यताम्  
+। तत्र हेतुः कान्तारं निबिडं वनं बहुदोषमनेकदोषविशिष्टमिति अभिधीयते  
+कथ्यते अभिज्ञैरिति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कान्तारंदुर्गमं वनं हियस्मात् बहुदोषमित्यभिधीयते ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -302,6 +450,12 @@ forest with its wilderness is fraught with many dangers."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In the wild wood no joy I know, 
+A forest life is nought but woe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -345,6 +499,29 @@ forest as comfortable. It is always uncomfortable."
 
 “It is truly out of a desire for your welfare that this word is spoken by me (_hita-buddhyā khalu vaco mayaitad abhidhīyate_); I do not know the forest to be ever a place of happiness—on the contrary, the forest is ever sheer suffering (_duḥkham eva sadā vanam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हितबुद्ध्या एतदभिधीयते । न तु त्वद्धरणादिप्रयासोपाधिनेत्यर्थः । सदा सर्वकालं सुखं वने नास्ति । सुखं सुखदं न भवति, किं तु दुःखं दुःखदमेवेत्येव जानामि निश्चिनोमि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+हितबुद्ध्येति । हितबुद्ध्याभिधीयते न तु त्वद्भरणादिप्रयासोपाधिनेत्यर्थः । सदा सर्वकालेपि सुखं नास्तीति जानामि निश्चिनोमि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हितेति । सदा नित्यममुखं सुखविरोधि वनं सदा दुःखं दुःखहेतुमेव जानामि  
+एतद्वचः हितबुद्ध्या त्वद्विषयकातिप्रीत्येत्यर्थः । मया अभिधीयते कथ्यते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हितबुध्याऽभिधीयत इति। न तु त्वद्भरणादिप्रयासोपाधिनेत्यर्थः। सदासर्वकालेऽपि सुखं नास्तीति जानामिनिश्चिनोमि ॥
+
+सुखंसुखदं न भवति, दुःखदमेवति।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -362,6 +539,15 @@ Rāma describes the terrifying roars of cave-dwelling lions, rutting wild beasts
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The lion in his moutain cave 
+Answers the torrents as they rave,
+
+And forth his voice of terror throws: 
+The wood, my love, is full of woes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -405,6 +591,44 @@ caves are unpleasant to hear. That is why living in a forest in uncomfortable."
 
 “Echoing with the roar of mountain torrents (_giri-nirjhara-sambhūtāḥ_), the roars of lions dwelling in mountain caverns (_giri-nirdari-vāsināṃ siṃhānāṃ ninadāḥ_) are painful even to hear (_duḥkhāḥ śrotum_); therefore the forest is full of suffering (_duḥkham ato vanam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गिरिनिर्झरा गिरिनद्यस्तन्निनादैः संभूताः प्रभूताः । गिरिनिर्दरिवासिनां सिंहानां निनदाः श्रोतुं दुःखा अतो वनं दुःखं दुःखजनकम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महावने विद्यमानान् दोषानाह--गिरिनिर्झरेत्यादि । गिरिनिर्झरसम्भूताः  
+गिरिनिर्झरेषु प्रवृद्धाः । श्रोतुं दुःखाः दुःखकराः । अतो वनं दुःखं  
+दुःखकरम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गिरिनिर्झरेति । गिरिनिर्झरसम्भूताः गिरिनिर्झरेभ्यः सम्भूताः प्रभूताः निनदाः तथा गिरिकन्दरवासिनां सिंहानां निनदाश्च श्रोतुं दुःखाः कष्टाः अतो वनं दुःखं दुःखप्रदम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दुःखान्येवाह-- गिरीत्यादिभिः । निगिनिर्झरसम्भूताः पर्वतनदीशब्दप्रवृद्धाः  
+गिरिनिर्दरिवासिनां गिरिदरीनिवसनशीलानां सिंहानां निनदाः शब्दाः श्रोतुं  
+दुःखाः दुःखप्रदाः अतो वनं श्रोतुं प्रवृत्तजनस्येति दुःखं भवतीति शेषः ।  
+"गिरिकन्दरवासिनाम्" इति भूषणटीकाङ्कितपुस्तकपाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+३निर्झरशब्दो गिरिनिर्झरगिरिदरीवाचकः। गिरिनिर्दरसम्भूताःगिरिनिर्झरसम्भूताः निनदाः तथा गिरिनिर्दरवासिनांगिरिदरीवासिनां निनदाश्च श्रोतुं दुःखं यतः अतो वनंवनवासः दुःखमेव ॥ ७ ॥
+
+गिरिनिर्झराःगिरिनद्यः। तन्निनदैः सम्भूताःप्रभूताः गिरिनिर्दरवासिनां सिंहानां निनदाःति।
+
+१कन्दरङ।
+
+२घोरःङ।
+
+३निर्दरक।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -414,6 +638,12 @@ caves are unpleasant to hear. That is why living in a forest in uncomfortable."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There mighty monsters fearless play, 
+And in their maddened onset slay
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -458,6 +688,36 @@ forest; come forward, after seeing. Oh, Sita! That is why living in forest is un
 
 “And sporting fearlessly in the solitary wilderness (_krīḍamānāś ca visrabdhāḥ śūnye_), rutting wild beasts (_mattāḥ mṛgāḥ_), upon catching sight of a traveller, charge straight at him (_dṛṣṭvā samabhivartante_); therefore, O Sītā, the forest is full of suffering!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विस्रब्धा निःशङ्काः । दृष्ट्वा मनुष्यं दृष्ट्वा । समभिवर्तन्ते हन्तुं संमुखमायान्ति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्रीडमाना इति । शून्ये निर्मानुषे प्रदेशे । विस्रब्धाः निःशङ्काः सन्तः ।  
+क्रीडमानाः क्रीडन्तः । अत एव मत्ताः महामृगाः सिंहशार्दूलादयः । अस्मान्  
+दृष्ट्वा अपूर्वदर्शनात्समभिवर्तन्ते हन्तुमभिमुखमागच्छेयुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+क्रीडमानाश्चेति । विस्रब्धाः निरङ्कुशाः, शून्ये निर्मानुषे समभिवर्तन्ते हन्तुमागच्छेयुरित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्रीडमाना इति । विस्रब्धाः शङ्कारहिता इत्यर्थः । महामृगाः वनजन्तुविशेषाः  
+दृष्ट्वा मनुष्यमिति शेषः । समनुवर्तन्ते हन्तुं सम्मुखमायान्तीत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विस्रब्धाःनिश्शङ्का इति यावत्। शून्येनिर्मानुषे। दृष्ट्वा त्वां समभिवर्तन्तेअभिमुखमागच्छन्ति ॥ ८ ॥
+
+शून्येनिर्मानुषे वने विस्रब्धाःनिरुपद्रवत्वात्, अत एव क्रीडमानाः मत्ताश्च महामृगाः अदृष्टपूर्वमनुष्यदर्शनेन सम्भ्रान्ता अभिमुखं पतेयुरिति भावः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -467,6 +727,18 @@ forest; come forward, after seeing. Oh, Sita! That is why living in forest is un
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The hapless wretch who near them goes: 
+The wood, my love, is full of woes.
+
+'Tis hard to ford each treacherous flood, 
+So thick with crocodiles and mud,
+
+Where the wild elephants repose: 
+The wood, my love, is full of woes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -510,6 +782,29 @@ elephants also. Hence dwelling in a forest is always very much uncomfortable.
 
 “And the rivers, teeming with crocodiles and alligators (_sa-grāhāḥ saritaś caiva_) and deep with mire (_paṅkavatyaḥ_), are hard to cross even for rutting elephants (_dustarāḥ mattair api gajair nityam_); therefore the forest is aún more full of suffering (_duḥkhataraṃ vanam_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सग्राहा इति । सग्राहाः सनक्राः । पङ्कवत्यः बहुपङ्काः ।  
+मत्तैर्गजैरुपलक्षिताश्च । अत एव दुस्तराः सरितः सन्ति । अतो दुःखतरं  
+पूर्वोक्तदुःखसम्मेलनादतिशयेन दुःखवत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सग्राहा इति । गजैरपि दुस्तराः सरितः इति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सग्राहा इति । सग्राहाः ग्राहसहिताः पङ्कवत्यः अतिकर्दमविशिष्टाः सरितो  
+नद्यः मत्तैरपि गजैः सुदुस्तराः तरितुमशक्याः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गजैरपि दुस्तरा इति योजना ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -519,6 +814,15 @@ elephants also. Hence dwelling in a forest is always very much uncomfortable.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Or far from streams the wanderer strays 
+Through thorns and creeper-tangled ways,
+
+While round him many a wild-cock crows: 
+The wood, my love, is full of woes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -562,6 +866,33 @@ water-less and very difficult to enter. Hence dwelling in a forest is hardship."
 
 “Choked with creepers and thorns (_latā-kaṇṭaka-saṅkīrṇāḥ_) and echoing with the cries of wild cocks (_kṛkavākūpanāditāḥ_), the pathways are waterless and most grievous to tread (_nirapāś ca su-duḥkhāś ca mārgāḥ_); therefore the forest is full of suffering!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यत्र न निर्झरादयस्तेनैव मार्गेण गमिष्याम इत्यत्राह--लता इति । लताः  
+पदाकर्षिण्यः, कण्टकाः पादवेधकाः । कृकवाकवः वनकुक्कटास्तैरुपनादिताः  
+तन्नादयुक्ता इत्यर्थः । तन्नादा अप्यश्रुतपूर्वत्वात् भयावहा एव । निरपाः  
+निर्गतजलाः । "ऋक्पूरब्धूः--" इत्यादिना समासान्तः अप्रत्ययः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+लतेति । कृकवाकूपनादिताः वनकुक्कुटनादयुक्ताः । निरपाः निर्गतोदकाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लतेति । मार्गाः पन्थानः लताकण्टकसङ्कीर्णाः लताकण्टकैर्व्याप्ताः  
+कृकवाकूपनादिताः कृकवाकुभिः मयूरसरटचरणायुधैः उपनादिताः निरपाः जलरहिताश्च  
+सन्तीति शेषः । "ऋक्पूः--" इत्यप् । अत एव सुदुःखाः अतिदुःखहेतवः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कृकवाकुःवनकुक्कुटः। निरपाःनिर्गतोदकाः, ऋक्पूःऽ इत्यादिना अप् समासान्तः ॥ १० ॥
+
+१सुदुर्गाश्चङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -571,6 +902,18 @@ water-less and very difficult to enter. Hence dwelling in a forest is hardship."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On 'the cold ground upon a heap 
+On gathered leaves condemned to sleep,
+
+Toil-wearied, will his eyelids close: 
+The wood, my love, is full of woes.
+
+Long days and nights must he content 
+His soul with scanty aliment,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -614,6 +957,59 @@ living in a forest is very much a misery."
 
 “At night, exhausted by the day’s toil (_rātriṣu śrama-khinnena_), one must sleep upon the bare ground on beds of leaves that have fallen of themselves (_supyate parṇa-śayyāsu svayaṃ-bhagnāsu bhū-tale_); therefore the forest is full of suffering!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वर्गोऽपि न मे मतः । त्वया विनेति शेषः । तदेव विवृणोति-स्वर्गेऽपि चेति ।  
+२१ ॥ मृगैरायुतं मृगैरा समन्ताद्युतं युक्तम् । वानरवारणैश्च । युक्तमिति शेषः । संमता । तवेति शेषः । त्वदाज्ञावर्तिनीति यावत् ।  
+२२ ॥ त्वया वियुक्तामित्यादि । त्वद्वियोगे मरणविषयनिश्चितमतिम् । याचनां मामिकां वनानुगमनयाचनाम् । साधु कुरुष्व चरितार्थां संपादय । मया क्रियमाणादतोऽनुगमनात्ते गुरुता भारो न भविष्यति ।  
+२३ ॥ तथा न्याययुक्तं न निनीषति स्म न नेतुमैच्छत् । अतएवास्या निवर्तने निवर्तनरूपप्रयोजननिमित्तं वनवासस्य दुःखतां दुःखजनकतां प्रति । सत्संभवत् । बहु हेतुजातमुवाचेत्यर्थः ।  
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽयोध्याकाण्डे सप्तविंशः सर्गः ।  
+स इति । न नेतुं कुरुते बुद्धिं न नेतुं कुरुते इव ।  
+सग्राहत्वं पङ्कवत्त्वं च दुस्तरत्वे हेतुः । नित्यं गजैरिंत्यस्य युक्तमिति शेषः ।  
+१० ॥ स्वयं भग्नासु स्वयंपतितशीर्णपर्णमयशय्यास्विति यावत् । श्रमखिन्नेन दिवाफलाद्यानयनश्रमखिन्नेन सुप्यते । वनवासिना जनेनेति शेषः । तेन तवापि स श्रमस्तदेव शयनं चेति सममेवेति ध्वनितम् ।  
+११ ॥ वृक्षावपतितैर्वृक्षेभ्यः स्वयमेव पतितैः । अहोरात्रं प्रातःसायम् ।  
+१२ ॥ यथाप्राणेन यथाबलानुसारेण । केशसंस्काराभावाजटाभारकरणम् ।  
+१३ ॥ प्रतिपूजनं कार्यम् । तेन तदर्थसामग्रीसंपादनक्लेशो ध्वनितः ।  
+१४ ॥ काले काले प्रातःकालादौ नियमेनैव चरतां कालक्षेपं कुर्वतां त्रिरभिषेकः कार्यः । त्रिषवणस्नानं कर्तव्यमित्यर्थः ।  
+१५ ॥ उपहारः पूजा । आर्षो विधिरुञ्छादिवृत्तिः । वेद्यामित्यनेन तत्करणदुःखं ध्वनितम् ।  
+१६ ॥ तेन वन्यपदार्थेन । यथाहारैर्यथालब्धाहारैः ।  
+१७ ॥ तिमिरम् । रात्रिष्विति शेषः ।  
+१८ ॥ बहुरूपाः सरीसृपाः सन्ति ते च मार्गमध्ये दर्पाच्चरन्ति ।  
+१९ ॥ निलयनं वासस्थानम् । नदीवत्कुटिलगतयः ।  
+२० ॥ अबले इत्यनेन तन्निवारणासामर्थ्यं ध्वनितम् ।  
+२१ ॥ व्याकुलशाखाग्रत्वं यथायोगं द्रुमेषु कुशाकाशयोश्च बोध्यम् ।  
+२३ ॥ भेतव्ये भेतव्यविषये ।  
+२४ ॥ अलं गत्वा । न गन्तव्यमित्यर्थः । विमृशन्दोषान्विचारयन् । तान्दोषानिहस्थोऽपि पश्यामीव । अतो बहुदोषकरं वनमिति ब्रवीमीति शेषः ।  
+२५ ॥ रामेण यदा वने नेतुं मतिर्न कृता बभूव तदा सीता तस्य वचनं न चकार नाङ्गीचकार । ततो हेतोरिदमब्रवीत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुप्यत इति । भूतले न तु पर्यङ्के । तत्रापि वर्णशय्यासु न तु  
+मृदुतूलास्तरणेषु । तत्रापि स्वयं भग्नासु जीर्णतया स्वयमेव पतितासु ।  
+रात्रिषु न त्वहःसु । श्रमखिन्नेन फलमूलाद्याहरणश्रमदुःखितेन, वनवासिना  
+सुप्यते अतो ऽस्माभिरपि तथा स्वपितव्यमिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सुप्यत इति । स्वयं भग्रासुजीर्णतया स्वयमेव पतितासु पर्णशय्यासु "सान्द्रपर्णेष्वेव शयीत " इत्युक्तेः । श्रमखिन्नेन दिवा फलाद्यानयनश्रमखिन्नेन मया उक्तशय्यायां सुप्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुप्यते इति । स्वयं भग्नासु स्वतः पतितासु पर्णशय्यासु पर्णमयतल्पेषु  
+श्रमखिन्नेन फलाद्याहरणादिजनितश्रमजनितखेदविशिष्टेन पुरुषेण रात्रिषु  
+सुप्यते तस्माद्वनमतो वनपर्यटनशीलस्य दुःखम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स्वयं भग्नासुस्वयं पतितशीर्णपर्णकृतास्वित्यर्थः। श्रमखिन्नेनवह्निसमित्कुशपुष्पफलाद्याहरणश्रमखिन्नेन मया उक्तशय्यायां सुप्यते। आगते त्वयापि तत्र स्वपितव्यम्। अतःदुःखेत्यादि ॥ ११ ॥
+
+स्वयं भग्नासुन तु किसलयनिर्मितं शयनमिति भावः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -623,6 +1019,12 @@ living in a forest is very much a misery."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+What fruit the wind from branches blows: 
+The wood, my love, is full of woes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -660,6 +1062,29 @@ ourself with fruits fallen from trees. Hence, living in a forest is a suffering.
 
 “And both by day and by night (_ahorātraṃ ca_), with a self-controlled mind (_niyatātmanā_), one must content oneself with fruits that have fallen from the trees (_santoṣaḥ kartavyo phalair vṛkṣāvapatitaiḥ_); therefore, O Sītā, the forest is full of suffering!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अहोरात्रमिति । अहोरात्रं सायम्प्रातश्च । वृक्षावपतितैः वृक्षात्स्वयं  
+पतितैः फलैः । नियतात्मना नियतमनस्केन, इतरानभिलाषिणेत्यर्थः । वनवासिना  
+सन्तोषः भोजनतृप्तिः कर्त्तव्यः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अहोरात्रमिति । वृक्षावपतितैः वृक्षेभ्यः स्वयमेव पतितैः फलैरेव अहोरात्रं प्रातः सायं च सन्तोषः तृप्तिः कार्यः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अहोरात्रमिति । नियतात्मना यतचित्तेन वृक्षावपतितैः वृक्षेभ्यः  
+पृथिव्यामागतैः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वृक्षावपतितैःवृक्षात्स्वयमेव पतितैः फलैरेव केवलं सन्तोषः कर्तव्यः ॥ १२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -677,6 +1102,15 @@ Rāma recounts the austere obligations of forest ascetics: fasting according to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O Sitá, while his strength may last, 
+The ascetic in the wood must fast,
+
+Coil on his head his matted hair, 
+And bark must be his only wear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -720,6 +1154,33 @@ Clothes of bark are to be worn and mass of matted hair has to be worn on the hea
 
 “And one must observe fasts according to one’s physical strength (_upavāsaś ca kartavyo yathā-prāṇena_), O Maithilī; and one must bear a mass of matted locks (_jaṭā-bhāraś ca kartavyaḥ_) and wear garments of tree-bark (_valkalāmbara-dhāraṇam_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपवास इति । यथाप्राणेन यथाशक्त्या
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उपवासश्चेति । यथाप्राणेन यथाबलानुसारेण ("तृतीया सप्तम्योर्बहुलम्" इत्युक्तेर्नाम्भावः ।) ॥ २।२८।१३,१४ ॥
+
+कार्यस्त्रिरिति । नित्यशः प्रतिदिनं कालेकाले प्रातरादिकाले अभिषेकस्त्रिः कार्यः, त्रिषवणस्नानं कर्तव्यमित्यर्थः । नियमेनैव चरता कालक्षेपं कुर्वता
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपवास इति । यथाप्राणेन यथासामर्थ्यमित्यर्थः । जटाभारः जटायाः भारो धारणम्  
+अभार इति छेदो वा केशसंस्कारस्य निषिद्धत्वेन पोषणाभाव इति तदर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यथाप्राणेनयथाबलानुसारेण ॥ १३ ॥
+
+केशसंस्कारोपयोगितैलाद्यभावादिति भावः।
+
+१धारणम्ङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -729,6 +1190,18 @@ Clothes of bark are to be worn and mass of matted hair has to be worn on the hea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To Gods and spirits day by day 
+The ordered worship he must pay,
+
+And honour with respectful care 
+Each wandering guest who meets him there.
+
+The bathing rites he ne'er must shun 
+At dawn, at noon, at set of sun,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -772,6 +1245,11 @@ according to the preseribed rites."
 
 “And day after day (_nityaśaḥ_), according to ritual precept (_vidhi-pūrvakam_), one must perform the worship of the gods and the ancestral Manes (_devatānāṃ pitṝṇāṃ ca_), as well as the hospitable reception of guests who arrive (_prāptānām atithīnāṃ ca pratipūjanam_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+देवतानामिति । विधिपूर्वकं ब्रह्मचर्यविहितविधिनेत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -781,6 +1259,12 @@ according to the preseribed rites."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Obedient to the law he knows: 
+The wood, my love, is full of woes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -826,6 +1310,32 @@ misery."
 
 “And for those who live strictly by ascetic rule (_caratāṃ niyamenaiva_), ritual bathing must be performed thrice daily at each appointed hour without fail (_kāryas trir abhiṣekaś ca kāle kāle ca nityaśaḥ_); therefore the forest is aún more full of suffering (_tasmād duḥkhataraṃ vanam_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कार्य इति । त्रिरभिषेकश्च नैककाल इत्याह कालेकाल इति ।  
+प्रातर्मध्याह्नसायाह्नेष्वित्यर्थः । एतच्च न कतिपयदिनेषु किन्तु  
+प्रतिदिनमित्याह नित्यश इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कार्य इति । काले काले नियमेनैव चरतां वर्तमानानां जनानां नित्यशः त्रिः  
+त्रिवारमभिषेकः स्नानं कार्यः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कार्यस्त्रिरभिषेकश्च काले काले च नित्यशः।
+
+चरतां नियमेनैव तस्माद्दुःखतरं वनम् ॥ १५ ॥
+
+नियमेनैव चरतामिति। कालक्षेपं कुर्वतामित्यर्थः ॥ १५ ॥
+
+यद्यपि नगरेऽपि देवतादिकार्यं निर्वर्तनीयमेव परन्तु वने तावत्सामग्रीसम्पादनक्लेशः अत्र विवक्षितः।
+
+काले कालेत्रिकालेष्वपि। अत्रापि नगरापेक्षया विशेषे हेतुमाहचरतां नियमेनेति।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -835,6 +1345,12 @@ misery."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To grace the altar must be brought 
+The gift of flowers his hands have sought--
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -880,6 +1396,30 @@ hardship."
 
 “And an offering of worship (_upahāraś ca_) must be made upon the altar with flowers gathered by one’s own hands (_kusumaiḥ svayam āhṛtaiḥ_), according to the ritual ordinance of the sages (_ārṣeṇa vidhinā vedyām_); therefore, O Sītā, the forest is full of suffering!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपहार इति । उपहारो बलिः । "उपहारो बलिर्मतः" इति हलायुधः । आर्षेण  
+ऋषिप्रोक्तेन । विधिना कल्पेन
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उपहार इति । उपहारः पूजा । आर्षेण विधिना वानप्रस्थोचितविधानेन
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपहार इति । स्वयमाहृतैः आनीतैः कुसुमैः पुष्पैः आर्षेण वेदविहितेन विधिना  
+वेद्यां स्वनिर्मितस्थलविशेषे उपहारः पूजा कर्तव्यः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आर्षेण विधिनेति। न तु पौरजानपदपदार्थोपेतविधिनेत्यर्थः ॥
+
+उपहारःबलिःगो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -889,6 +1429,12 @@ hardship."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The debt each pious hermit owes: 
+The wood, my love, is full of woes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -933,6 +1479,24 @@ whatever is obtained there, the restricted food. Hence, living in forest is a mi
 
 “And forest-dwellers of regulated diet (_yatāhārair vanacaraiḥ_) must content themselves with whatever fare happens to be obtained (_yathā-labdhena kartavyaḥ santoṣas tena_), O Maithilī; therefore, O Sītā, the forest is full of suffering!
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यथेति । यथाहारैः वनस्थैः यथालब्धेन यादृशं वस्तु यथा प्राप्नोति तेन रूपेणेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यथेति । यथालब्धेन यथाकालं प्राप्तेन तेन फलादिना यताहारैः  
+नियमिताहारविशिष्टैः वनचरैः सन्तोषः कर्तव्यः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तेनेति। वन्यपदार्थेनेति यावत् ॥ १७ ॥
+
+यथालब्धेनयावल्लब्धेनगो।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -950,6 +1514,21 @@ Rāma warns of fierce winds, darkness, constant hunger, proud serpents blocking 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The devotee must be content 
+To live, severely abstinent,
+
+On what the chance of fortune shows: 
+The wood, my love, is full of woes.
+
+Hunger afflicts him evermore: 
+The nights are black, the wild winds roar;
+
+And there are dangers worse than those: 
+The wood, my love, is full of woes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -996,6 +1575,24 @@ fears too. Hence, dwelling in a forest is very much a misery."
 
 “There is excessive wind and darkness (_atīva vātas timiram_), and fierce hunger continually (_bubhukṣā cāti nityaśaḥ_), and great terrors lurk there (_bhayāni ca mahānty atra_); therefore the forest is aún more full of suffering (_tato duḥkhataraṃ vanam_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अतीति । अत्र वने वाताश्चातीव बहुलाः । तिमिरञ्च रात्रिष्वतीवास्ति ।  
+बुभुक्षा चातीव भवति । भयानि पूर्वोक्तानि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अतीवेति । तिमिरमन्धकारः अत एव महान्ति विपुलानि भयानि सन्तीति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तिमिरमिति। रात्रिष्विति शेषः ॥ १८ ॥
+
+तिमिरंअतिनिबिडत्वात् मध्याह्नेऽपि। बुभुक्षाअपरिचिताहारसेवया।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1005,6 +1602,15 @@ fears too. Hence, dwelling in a forest is very much a misery."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There creeping things in every form 
+Infest the earth, the serpents swarm,
+
+And each proud eye with fury glows: 
+The wood, my love, is full of woes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1048,6 +1654,18 @@ pride. Hence dwelling in a forst is a great misery."
 
 “And many creeping reptiles of diverse shapes (_sarīsṛpāś ca bahavo bahu-rūpāś ca_), O noble lady, roam proudly across the pathway (_caranti pathi te darpāt_); therefore the forest is aún more full of suffering!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सरीसृपा इति । सरीसृपाः गिरिसर्पाः । बहुरूपाः पृथुशरीराः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भयहेतूनाह-- सरीसृपा इति । बहुरूपाः अनेकविधाः बहवः अनेके ते प्रसिद्धाः  
+सरीसृपाः स्थलनिवासिसर्पाः दर्पादस्मन्निहन्ता कश्चन नास्तीति गर्वात्पथि  
+मार्गे चरन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1057,6 +1675,12 @@ pride. Hence dwelling in a forst is a great misery."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The snakes that by the river hide 
+In sinuous course like rivers glide,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1100,6 +1724,36 @@ pathways. Hence, living in forest is a great misery."
 
 “And river-dwelling serpents (_nadī-nilayanāḥ sarpāḥ_), moving in crooked meanders like rivers (_nadī-kuṭila-gāminaḥ_), lie blocking the pathway (_tiṣṭhanty āvṛtya panthānam_); therefore the forest is aún more full of suffering!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नदीनिलयना इति । नदीकुटिलगामिनः नदीवत् कुटिलगामिनः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अतीवेति । तिमिरं, रात्रिष्विति शेषः ॥ २।२८।१८,१९ ॥
+
+नदीति । नदीवत्कुटिलगामिनः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नदीति । नदीनिलयनाः नदीनिवासिनः अत एव नदीकुटिलगामिनः  
+नदीकौटिल्यसदृशकौटिल्यविशिष्टगमनशीलाः सर्पाः पन्थानमावृत्य परिवृत्य  
+तिष्ठन्ति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नदीनिलयनास्सर्पा नदीकुटिलगामिनः।
+
+निष्ठन्त्यावृत्त्य पन्थानं ततो दुःखतरं वनम् ॥ २० ॥
+
+नदीवत्कुटिलगामिनस्तथा ॥ २० ॥
+
+स्सर्वेङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1109,6 +1763,18 @@ pathways. Hence, living in forest is a great misery."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And line the path with deadly foes: 
+The wood, my love, is full of woes.
+
+Scorpions, and grasshoppers, and flies 
+Disturb the wanderer as he lies,
+
+And wake him from his troubled doze: 
+The wood, my love, is full of woes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1153,6 +1819,27 @@ files always annoy every one. Hence, forest is full of hardship."
 
 “Flying locusts (_pataṅgāḥ_), scorpions (_vṛścikāḥ_), worms (_kīṭāḥ_), and gadflies together with mosquitoes (_daṃśāś ca maśakaiḥ saha_) continually torment one, O delicate lady (_bādhante nityam abale_); therefore the forest is altogether full of suffering (_sarvaṃ duḥkham ato vanam_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पतङ्गा इति । पतङ्गा शलभाः । दंशाः वनमक्षिफाः "दंशस्तु वनमक्षिका" इत्यमरः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पतङ्गा इति । पतङ्गः शलभाः । दंशा वनमक्षिकाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पतङ्गा इति । पतङ्गाः शलभादयः कीटाः कृमयः दंशाः वनमक्षिकाः "दंशस्तु  
+वनमक्षिका" इत्यमरः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पतङ्गाःशलभाः ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1162,6 +1849,15 @@ files always annoy every one. Hence, forest is full of hardship."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Trees, thorny bushes, intertwined, 
+Their branched ends together bind,
+
+And dense with grass the thicket grows: 
+The wood, my dear, is full of woes,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1209,6 +1905,32 @@ branches spread on all sides. Hence, living in a forest is a great misery."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And in the forest, O noble lady, the thorny trees (_drumāḥ kaṇṭakinaś caiva_) as well as the _kuśa_ and _kāśa_ grasses have their branch-tips tangled on every side (_vyākula-śākhāgrāḥ_); therefore on that account the forest is full of suffering!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्रुमा इति । कुशकाशयोः शाखाः कुशकाशपर्णान्येव
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+द्रुमा इति । व्याकुलशाखाः व्याकुलाग्राश्चेत्युभयत्र क्रमाद्द्रुमकुशविशेषणम् ॥ २।२८।२२,२३ ॥
+
+क्रोधलोभाविति । भेतव्ये भयहेतुत्वे भयं न कार्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+द्रुमा इति । कण्टकिनः बहुकण्टकविशिष्टाः व्याकुलशाखाग्राः व्याकुलाः  
+व्याप्ताः शाखाग्राः येषां ते कुशादयश्च सन्तीति शेषः । तेन हेतुना अतो वनं  
+प्राप्तस्य जनस्य वनं दुःखं दुःखप्रदम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+व्याकुलशाखाः व्याकुलाग्राश्च तथा। उभयं क्रमात् द्रुमकुशविशेषणम् ॥ २२ ॥
+
+कुशकाशयोश्शाखाः कुशकाशप्रणान्येवगो।
 </details>
 </details>
 
@@ -1270,6 +1992,17 @@ Hence, forest- life is readly a misery."
 
 “Many are the bodily afflictions (_kāya-kleśāś ca bahavaḥ_) and manifold the terrors (_bhayāni vividhāni ca_) for one who dwells in a forest abode (_araṇya-vāse vasataḥ_); the forest is ever sheer suffering (_duḥkham eva sadā vanam_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कायक्लेशा इति । कायक्लेशाः व्रतोपवासादयः । अरण्यवासे अरण्यरूपवासस्थाने
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कायेति । अरण्यवासे वसतः सविधिवनवासिनः पुरुषस्य विविधानि अनेकहेतुकानि  
+भयानि सन्तीति शेषः । अत एव बहवो ऽनेकविधाः कार्यक्लेशाः सन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1279,6 +2012,21 @@ Hence, forest- life is readly a misery."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With many ills the flesh is tried, 
+When these and countless fears beside
+
+Vex those who in the wood remain: 
+The wilds are naught but grief and pain.
+
+Hope, anger must be cast aside, 
+To penance every thought applied:
+
+No fear must be of things to fear: 
+Hence is the wood for ever drear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1324,6 +2072,23 @@ a suffereing."
 
 “Anger and greed must be utterly cast aside (_krodha-lobhau vimoktavyau_), one’s mind must be set upon ascetic austerity (_kartavyā tapase matiḥ_), and one must not fear even before what is fearful (_na bhetavyaṃ ca bhetavye_); therefore the forest is perpetually full of suffering!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्रोधेति । विमोक्तव्यौ अतिशयेन त्यक्तव्यौ मतिर्निश्चयः भेतव्ये  
+भयहेतुभूतोक्तसर्पादौ तत्समीपे इत्यर्थः न भेतव्यं भयं न कार्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+क्रोधलोभौ विमोक्तव्यौ कर्तव्या तपसे मतिः।
+
+न भेतव्यं च भेतव्ये नित्यं दुःखमतो वनम् ॥ २४ ॥
+
+भेतव्येभेतव्यविषये। प्रागुक्तसर्पादिपदार्थविषय इत्यर्थः ॥ २४ ॥
+
+क्रौधमोहौङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1333,6 +2098,12 @@ a suffereing."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Enough, my love: thy purpose quit: 
+For forest life thou art not fit.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1380,6 +2151,31 @@ bearable for you. Reflecting now, I perceive forest as having too many disadvant
 
 “Therefore enough of your going to the forest (_tad alaṃ te vanaṃ gatvā_)! The forest is truly not safe or suitable for you (_kṣemaṃ na hi vanaṃ tava_); reflecting upon it closely (_vimṛśann iva_), I behold the forest to be fraught with manifold evils (_paśyāmi bahu-doṣakaraṃ vanam_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदिति । वनं गत्वा ऽलमिति "अलंखल्वोः--" इतिनिषेधार्थालमुपपदेक्त्वा । न  
+गन्तव्यमित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदलमिति । अलं न गन्तव्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपसंहरन्नाह-- तदिति । तदुक्तहेतोः वनं ते अलं न गन्तव्यं तत्र हेतुः  
+बहुदोषकरं वनमनेकरचनाविषयीभूतं वनं काननं गत्वा प्राप्य तव क्षमं  
+त्वत्कर्तृकवनवासदुःखकर्मकसहनं विमृशन् विचारयन्नपि न पश्यामि । इवो  
+ऽप्यर्थे अलमिति निषेधार्थकम् सम्भक्त्यर्थकवनधातुप्रकृतिककर्मकान्तमेकं  
+वनमिति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वनं गत्वाऽलमिति। अलं खल्वोःऽ इति प्रतिषेधार्थालमुपपदे क्त्वा। वनं न गन्तव्यमित्यर्थः ॥ २५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1391,6 +2187,12 @@ bearable for you. Reflecting now, I perceive forest as having too many disadvant
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As thus I think on all, I see 
+The wild wood is no place for thee.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1450,6 +2252,39 @@ Sita spoke to Rama as follows:-
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 When the high-souled Rāma thus formed no resolve to lead her to the forest (_vanaṃ tu netuṃ na kṛtā matir yadā babhūva rāmeṇa_), Sītā did not accept that word of his (_na tasya sītā vacanaṃ cakāra_); and deeply distressed (_su-duḥkhitā_), she then spoke this word to Rāma.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वनमिति । रामेण वनं नेतुं मतिर्यदा न कृता बभूव तदा सीता तस्य वचनं न चकार  
+नाङ्गीचकार । इदम् उत्तरसर्गे वक्ष्यमाणम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वनं त्विति । रामेण वनं नेतुं मतिर्यदा न कृता तदा सीता तस्य वचनं न चकार ततो हेतोरिदमब्रवीदिति योजना
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपकाख्यायां अयोध्यकाण्डव्याख्यायाम् अष्टाविंशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वनमिति । महात्मना रामेण वनं नेतुं मतिर्निश्चयः यदा न कृता बभूव तदा तस्य  
+रामस्य वचनं वननयननिषेधकवाक्यं सीता न चकार तत्याज भवतैवं न  
+वक्तव्यमित्यनुक्त्वा मौनीभूय तस्थावित्यर्थः । तद्वचने विश्वासं चकारेति  
+तात्पर्यम् । ततो ऽनन्तरमिदं वचः अब्रवीत्
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावयोध्याकाण्डे  
+ऽष्टाविंशः सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये अयोध्याकाण्डे अष्टाविंशः सर्गः
+
+तद्वचनं न चकार। वनाननुगमननियोगं नाङ्गीचकार, तत एव हेतोरिदमब्रवीत्। तरु (२६) मानः सर्गः ॥ २६ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायां अयोध्याकाण्डे अष्टाविंशस्सर्गः
 </details>
 </details>
 

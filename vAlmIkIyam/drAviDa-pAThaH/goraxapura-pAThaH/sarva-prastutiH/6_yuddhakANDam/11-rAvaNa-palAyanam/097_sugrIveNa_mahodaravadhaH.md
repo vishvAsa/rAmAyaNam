@@ -184,6 +184,11 @@ and to see the reversal of his fate.
 
 Tormented by sharpened shafts (_arditā niśitair bāṇaiḥ_), they fled in all directions crying aloud (_krośanto vipradudruvuḥ_), like elephants being scorched (_dahyamānā yathā gajāḥ_) when enveloped by tongues of flame (_pāvakārciḥ-samāviṣṭāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अङ्गदचमूं क्षोभयामास ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -235,6 +240,11 @@ He spoke to Mahodara, the annihilator of enemies, standing beside him (as follow
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Dispersing (_vidhaman_) the ranks of the monkeys with his arrows as the wind scatters great clouds (_mahābhrāṇīva mārutaḥ_), Rāvaṇa advanced (_saṃyayau_) in that battle.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वृन्तं प्रसवबन्धनम् ।
 </details>
 </details>
 
@@ -292,6 +302,12 @@ well."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having swiftly wrought a slaughter (_kadanaṃ tarasā kṛtvā_) of the forest-dwellers, the lord of rākṣasas then quickly approached Rāghava in battle (_āsasāda tato yuddhe tvaritaṃ rāghavam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भर्तृपिण्डस्य स्वामिकृतानादिप्रदानोपकारस्य । निर्वेष्टुं प्रत्युपकारं कर्तुम् ।  
+विषादेन विमुखाः ।
 </details>
 </details>
 
@@ -398,6 +414,12 @@ destroyed the monkeys by dint of his own valour.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having stationed that heroic monkey who was equal to himself (_ātmanaḥ sadṛśaṃ vīram_), Sugrīva, armed with a tree as his weapon (_pādapāyudhaḥ_), set forth facing the foe (_abhimukhaṃ śatruṃ pratasthe_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भर्तृवाक्येन चोदितः सः स्वेन वीर्येण कदनं चक्रे ।  
+ससूतस्यन्दनात् । हतसूतसहितरथादित्यर्थः ।
 </details>
 </details>
 
@@ -606,6 +628,28 @@ Mahodara who was immediately close to him.
 
 Upon the ranks of the rākṣasas he rained a shower of crags (_śaila-varṣaṃ vavarṣa ha_), just as a cloud rains a shower of hailstones (_aśma-varṣaṃ yathā meghaḥ_) upon flocks of birds in a forest (_pakṣi-saṅgheṣu kānane_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऋक्षराजो जाम्बवान् ।
+
+गिरिशृङ्गाभां शिलां गृहीत्वाश्वाञ्जघान, अनन्तरं स्यन्दनं तं बभञ्ज ।
+
+अनन्तरं सं-
+
+सुग्रीवं प्राहरदित्यर्थः ।  
+२६ ॥ अभिहतः सुग्रीवः पद्भ्यामपतत् । आकुञ्चितजानुरभवदित्यर्थः ।  
+२८ ॥ नैपुण्याद्भवनासामर्थ्यान्मोचयित्वा मोघीकृत्य ।  
+२९ ॥ अन्तरं प्रहारावसरम् ।  
+३० ॥ शङ्खदेशे ललाटास्थिप्रदेशे । तलं प्रसृतकरतलप्रहारम् ।  
+३१ ॥ प्रस्रवणो निर्झरमूलस्थानम् । प्रस्रवत्यस्मादिति व्युत्पत्तेः ।  
+३२ ॥ विरूपाक्षतरमतिविरूपाक्षम् ।  
+३३ ॥ पार्श्वेन परिवर्तन्तमित्यन्वयः ।  
+३४ ॥ संप्रयुक्तौ युद्धाय संमुखतया स्थितौ ।  
+३५ ॥ उद्वृत्तगङ्गा । उद्वेलगङ्गेत्यर्थः । वानरबलमानन्देन, राक्षसबलं शोकेनेति शेषः ।  
+३६ ॥ इति श्रीरामाभिरामे श्रीराम्रीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे षण्णवतितमः सर्गः ।  
+९६ ॥ अन्योन्यं हन्यमाने ते बले सूपक्षीणे सुतरामपक्षयवती बभूवतुः । सरसी इव । संधिरार्षः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -652,6 +696,11 @@ who was endowed with a great energy, hurled it with an aim to kill the demon.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Struck by those showers of crags loosed by the monkey king (_kapirāja-vimuktais taiḥ śaila-varṣaiḥ_), the rākṣasas fell with their heads shattered (_vikīrṇa-śirasaḥ petuḥ_), like cloven mountains (_vikīrṇā iva parvatāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दूरस्थितस्य राक्षसस्य वधार्थं परिघं द्वाभ्यां भुजाभ्यां संगृह्य गृहीत्वा भ्रामयित्वा च महापार्श्वाय चिक्षेपेत्यन्वयः ।
 </details>
 </details>
 
@@ -759,6 +808,13 @@ forthwith fell down on earth, like a flock of frightened vultures.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 the unassailable rākṣasa Virūpākṣa, bow in hand (_dhanvī_), proclaiming his own name (_svakaṃ nāma viśrāvya_), leaped from his chariot (_rathād āplutya_) and mounted the shoulder of an elephant (_gaja-skandham upāruhat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आकुलं गृध्रचक्रमिव निपपात । शिलाया अनेकधा भग्नत्वात्तत्सादृश्यम् ।
+
+तस्य रक्षसो हस्तात्सशरं धनुः । चादेकं हस्तं शिरस्त्राणं चापातयत् । अत एवाग्रे वक्ष्यति -एकेन करेणेति
 </details>
 </details>
 
@@ -921,6 +977,11 @@ horses of Mahodara with that iron rod of terrible speed.
 
 Deeply pierced with sharp arrows (_atividdhaḥ śitair bāṇaiḥ_) by that rākṣasa, that lord of monkeys cried aloud in mighty wrath (_cukrośa ca mahā-krodhaḥ_) and set his mind upon his slaying (_vadhe cāsya mano dadhe_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दीप्तं परिघमाविध्य भ्रामयित्वा हस्तलाघवं तस्मै दर्शयंस्तद्वयाञ्जघान ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1028,6 +1089,11 @@ and resembling like two clouds charged with lightning, those two heroes closed i
 
 Struck by that blow (_prahārābhihataḥ_) from Sugrīva, that great elephant recoiled the length of a bow (_apāsarpad dhanur-mātram_), sank down, and trumpeted aloud (_niṣasāda nanāda ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समीयुतुः संगतो बभूवतुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1079,6 +1145,11 @@ which shone like the sun, on Sugreeva.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Stepping clear swiftly (_tūrṇam apakramya_) from the crushed elephant (_gajāt tu mathitāt_), that valiant rākṣasa, facing the foe, advanced against the monkey (_pratyudgamya tataḥ kapim_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भास्करवदाभासते सा भास्कराभासा ताम् ।
 </details>
 </details>
 
@@ -1143,6 +1214,13 @@ iron rod. That iron rod broke off and fell on the ground.
 **21:** and seizing a bull-hide shield and a sword (_ārṣabhaṃ carma khaḍgaṃ ca pragṛhya_), swift in valor (_laghu-vikramaḥ_), he approached the steadfast (_vyavasthitam_) Sugrīva, taunting him as it were (_bhartsayann iva_).
 
 **22:** Incensed at him (_tasyābhisaṃkruddhaḥ_), Sugrīva seized a huge boulder resembling a cloud (_vipulāṃ śilāṃ jaladopamām_) and hurled it at Virūpākṣa (_virūpākṣasya cikṣepa_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आपतन्तीं गदाम् । दृष्ट्वेति शेषः । समुद्यम्य । परिघमिति शेषः ।
+
+गदा पपात । सपरिघश्च भिन्न इत्यर्थः ।
 </details>
 </details>
 
@@ -1474,6 +1552,13 @@ large sword together with a shield, lying there.
 
 **29:** struck him on the chest with his fist (_muṣṭinorasi tāḍayat_). Then Sugrīva, the lord of monkeys, grew still more enraged (_tataḥ saṃkruddhataraḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स सुग्रीवः । तं मुसलम् । सोऽपि महोदरोऽपि ।
+
+जहार जह्रतुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1591,6 +1676,11 @@ enraged with each other and performed circumambulations form left to right, very
 
 Then in wrath he brought down another mighty palm-blow (_anyam pātayat krodhān mahā-talam_) upon his temple (_śaṅkha-deśe_). Struck by that palm-blow resembling Mahendra&#x27;s thunderbolt (_mahendrāśani-kalpena talenābhihataḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दक्षिणमण्डलं च । चकाराद्वामं च । सुतूर्णं संपरीययुरकुरुताम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1642,6 +1732,11 @@ with very high speed, that sword on the heavy shield of Sugreeva.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Virūpākṣa fell to the earth (_क्षितौ पपात_) drenched in blood (_rudhira-klinnaḥ_), spewing forth blood (_śoṇitaṃ hi samudgiran_) from his orifices (_srotobhyaḥ_) like water from a mountain spring (_jalaṃ prasravaṇād iva_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वीर्येण श्लाघत इति वीर्यश्लाघी ।
 </details>
 </details>
 
@@ -1697,6 +1792,11 @@ helmet.
 
 They beheld Virūpākṣa, his eyes rolling in wrath (_vivṛtta-nayanaṃ krodhāt_), bathed in foamy blood (_saphenaṃ rudhirāplutam_), rendered still more ‘deformed-eyed’ (_virūpākṣataraṃ kṛtam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुग्रीवफलके लग्नं खड्गमुत्कर्षतो महोदरस्य शिरः खड्गेन जहार ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1748,6 +1848,11 @@ on seeing it, could no longer be seen on the battle-field.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The monkeys beheld the foe convulsing (_sphurantam_), rolling on his side (_parivartantaṃ pārśvena_), drenched in blood (_rudhirokṣitam_), and groaning piteously (_karuṇaṃ ca vinardantam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निकृत्तशिरसो राक्षसेन्द्रस्य बलं तद्राक्षसेन्द्रशिरो दृष्ट्वा तत्र स्थाने न दृश्यते । पलायितमिति यावत् ।
 </details>
 </details>
 
@@ -1840,6 +1945,11 @@ stricken with fear, all of them ran away from the battle-field.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding that Virūpākṣa (_virūpa-netram_) of mighty strength destroyed by the king of monkeys (_vināśitaṃ prekṣya hari-pārthivena_), the assembled host (_balaṃ sametam_) of monkeys and rākṣasas became like the swollen Gaṅgā (_udvṛtta-gaṅgā-pratimaṃ babhūva_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वे विषण्णवदना दीनचेतसश्च । बभूवुरिति शेषः । भयवित्रस्तचेतसो भयकम्पितचित्ताः । सर्वे विद्रवन्ति
 </details>
 </details>
 
@@ -1952,6 +2062,16 @@ standing on the earth's surface who were all overwhelmed with joy.
 <details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
 
 श्रीवाल्मीकि विरचित आर्षरामायण आदिकाव्यद युद्धकाण्डदल्लि तॊम्भत्तेळनॆय सर्ग पूर्णवायितु.॥97॥
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निहितमित्यर्थ इति तीर्थः ।  
+१५ ॥ स सुग्रीवः ।  
+व्यद्रवन् ।  
+३९ ॥ कीर्णं शीर्णम् ।  
+३७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे सप्तनवतितमः सर्गः ।  
+महोदरे इति । सुग्रीवेण महोदरे निहते सति तद्वधकतारं सुग्रीवं महापार्श्वः समीक्ष्य ।
 </details>
 </details>
 

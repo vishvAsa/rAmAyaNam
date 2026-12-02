@@ -56,6 +56,15 @@ Seeing Sumālin reduced to ashes and his army routed, the enraged Meghanāda ral
 
 **2:** That mighty and enraged son of Rāvaṇa (_balavān kruddho rāvaṇasya sutaḥ_), Meghanāda, then rallied all the rākṣasas (_nivartya rākṣasān sarvān_) and took his stand in the fray (_vyavasthitaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुमालिनः ।
+
+५१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे सप्तविंशः सर्गः ।
+
+२७ ॥ सुमालिनमिति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -86,6 +95,16 @@ Seeing Sumālin reduced to ashes and his army routed, the enraged Meghanāda ral
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Mounted upon a splendid, fire-hued chariot moving at will (_surathenāgni-varṇena kāmagena_), that great car-warrior (_mahārathaḥ_) charged against that host (_abhidudrāva senāṃ tām_) like a blazing fire rushing upon forests (_vanāny agnir iva jvalan_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+२ ॥ तां सेनां देवसेनाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तां सेनां देवसेनाम् ॥ ३-४ ॥
 </details>
 </details>
 
@@ -148,6 +167,16 @@ Then, as he entered the field bearing manifold weapons (_praviśatas tasya vivid
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 There was none then to stand before him as he yearned for battle (_yuyutsor asya sammukhe_); thereupon Śakra, piercing with sharp rebuke all those terrified gods (_sarvān āviddhya vitrastān_), addressed the celestials:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+४ ॥ आविद्ध्य वेधं प्राप्य वित्रस्तान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आविध्य आवेधं प्राप्य वित्रस्तान् ॥ ५-८ ॥
 </details>
 </details>
 
@@ -284,6 +313,16 @@ Thereupon all those thirty gods, surrounding the son of Śacī (_parivārya śac
 
 A well-matched battle (_yuddhaṃ ... sadṛśam_) ensued between those gods and rākṣasas (_deva-rakṣasām_), and between the son of Mahendra (_mahendrasya ca putrasya_) and the son of the rākṣasa lord (_rākṣasendra-sutasya ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+८ ॥ तेषां देवरक्षसां सदृशं बलवीर्यानुरूपं युद्धमभवत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेषां सदृशं बलवीर्यानुरूपमित्यर्थः ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -314,6 +353,11 @@ A well-matched battle (_yuddhaṃ ... sadṛśam_) ensued between those gods and
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the rākṣasa’s son showered gold-decked arrows (_pātayāmāsa śarān kanaka-bhūṣaṇān_) upon Gomukha, the son of Mātali (_mātali-putre tu gomukhe_), who served as charioteer (_sārathau_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गोमुख इति मातलिसुतनाम ॥ १०-१४
 </details>
 </details>
 
@@ -481,6 +525,16 @@ Hundred-killers, pestles, barbed lances, maces, swords, and battle-axes (_śatag
 
 Thereupon the worlds were sorely distressed (_pravyathitā lokāḥ_), and darkness arose and settled over all (_sañjajñe ca tamo ’bhavat_) as that son of Rāvaṇa slaughtered the hostile armies (_śatru-sainyāni nighnataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१४ ॥ प्रव्यथिता लोका भूरादयस्तत्प्रजाश्च । तमः संजज्ञे । रावणपुत्रमाययेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तमः संजज्ञे रावणपुत्रस्य माययेति । शेषः ॥ १५-१६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -512,6 +566,11 @@ Thereupon the worlds were sorely distressed (_pravyathitā lokāḥ_), and darkn
 
 Then that divine host around Śacī’s son (_tad daivata-balaṃ samantāt taṃ śacīsutam_), afflicted by his arrows (_śara-pīḍitam_), became utterly distraught in manifold ways (_bahu-prakāram asvastham abhavat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१५ ॥ तं शचीसुतं हित्वेति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -542,6 +601,16 @@ Then that divine host around Śacī’s son (_tad daivata-balaṃ samantāt ta�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Nor could they recognize one another (_nābhyajānanta cānyonyam_), whether rākṣasa or deity (_rakṣo vā devatā ’thavā_); thrown into utter disorder (_viparyastam_), the host ran hither and thither on every side (_samantāt paridhāvati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१६ ॥ विपर्यस्तं विशीर्णम् । परिधावत पर्यधावत ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विपर्यस्तं विशीर्णम् ॥ १७-१८ ॥
 </details>
 </details>
 
@@ -613,6 +682,13 @@ During the turmoil, the Daitya Puloman rescues his grandson Jayanta and plunges 
 
 Meanwhile, there was a heroic and mighty Daitya lord named Puloman (_pulomā nāma vīryavān daityendraḥ_); by him Śacī’s son was gathered up and spirited away (_saṅgṛhya śacīputro ’pavāhitaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुलोमा नामास्तीति शेषः । तेन पुलोम्ना ॥ १९ ॥
+
+येन सा शचीउत्पादितेति शेषः । तस्मात् शची पौलोमीति नामवती जातेत्यर्थः ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -675,6 +751,18 @@ Taking up that daughter’s son (_saṅgṛhya taṃ tu dauhitram_), he plunged 
 
 Learning then of the disappearance of Jayanta (_jñātvā praṇāśaṃ tu tadā jayantasya_), all the gods, cheerless (_aprahṛṣṭāḥ_) and sorely distressed (_vyathitāḥ_), fled away in rout (_sampradudruvuḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१८ ॥ तेन जयन्तमातामहेन
+
+प्रणाशमदर्शनम् । व्यथिताः, अत एवाप्रहृष्टाः खिन्नाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रणाशं अदर्शनं । व्यथिताः अतएवाप्रहृष्टाः ॥ २१-२४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -736,6 +824,11 @@ Then Rāvaṇi, filled with wrath (_saṅkruddhaḥ_) and surrounded by his own 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding his son’s disappearance (_dṛṣṭvā praṇāśaṃ putrasya_) and the flight among the gods (_daivateṣu ca vidrutam_), the Lord of the Gods said to Mātali: “Let my chariot be brought forth (_rathaḥ samupanīyatām_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विद्रुतं पलायनम् ।
 </details>
 </details>
 
@@ -810,6 +903,16 @@ _________________
 
 Then mighty, lightning-laden clouds (_meghāḥ ... taḍittvanto mahābalāḥ_), driven swiftly by the wind (_vāyu-capalāḥ_) before that chariot (_rathe tasminn ... agrataḥ_), thundered with a stupendous roar (_neduḥ parama-niḥsvanāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत इन्द्रस्य तद्रथारोहणानन्तरम् । वायुचपला वायुप्रवर्तिताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वायुचपलाः वायुचलिताः ॥ २५-३३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -840,6 +943,11 @@ Then mighty, lightning-laden clouds (_meghāḥ ... taḍittvanto mahābalāḥ_
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Attentive Gandharvas played manifold musical instruments (_nānā-vādyāni vādyanta gandharvāś ca samāhitāḥ_), and troops of Apsarases danced (_nanṛtuś cāpsaraḥ-saṅghāḥ_) as the Lord of the Thirty Gods marched forth (_niryāte tridaśeśvare_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वाद्यन्तावाद्यन्त । समाहिता गगने प्रवृत्ताः ।
 </details>
 </details>
 
@@ -1199,6 +1307,11 @@ Surrounded by Daityas and night-roamers (_daityair niśācaraiś caiva_), that c
 
 Restraining that son of his (_putraṃ taṃ vārayitvā_), he took his stand in person (_svayam eva vyavasthitaḥ_); and Rāvaṇi too, withdrawing from the fray (_yuddhād viniṣkramya_), sat quietly aside (_samupāviśat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+युद्धाद्युद्धस्थानात् । समुपाविशत्तूष्णीमास्त ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1260,6 +1373,18 @@ Then a dreadful battle raged (_yuddhaṃ pravṛttaṃ ... ghoram_) between the 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Meanwhile, the wicked-souled Kumbhakarṇa (_kumbhakarṇas tu duṣṭātmā_), with manifold weapons upraised (_nānā-praharaṇodyataḥ_), fought so wildly in that battle that none could tell with whom he was fighting (_nājñāyata tadā yuddhe saha kenāpy ayudhyata_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुम्भकर्णस्त्विति । अस्य जागरितस्य युद्धादिप्रसङ्गेऽनेकदिनमपि जागरणमित्यतो ज्ञायते । नानाप्रहरणोद्यत उद्यतनानाप्रहरणः केनाभ्यपद्यत केन युद्धं कृतवानिति नाज्ञायत । अपि तु प्राप्तेन सर्वेणाप्ययुध्यतेत्यर्थः ।
+
+अपि च प्रहरणनियमोऽपि नास्तीत्याह - दन्तैरिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नानाप्रहरणोद्यतः उद्यतनानाप्रहरणः । नाज्ञायत अयं मया योद्धव्य इत्येको लक्ष्यत्वेन न ज्ञायते । अपि तु केनापि अयुध्यत । येन केनापि प्राप्तेन सर्वेणाप्ययुध्यतेत्यर्थः ॥ ३४ ॥
 </details>
 </details>
 
@@ -1325,6 +1450,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then that night-roamer clashed with the dread Rudras (_rudrair mahāghoraiḥ saṅgamya_) and, fighting fiercely against them in battle (_prayuddhas taiś ca saṅgrāme_), was incessantly wounded by their weapons (_kṣataḥ śastrair nirantaram_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रयुद्धः कृतप्रकृष्टयुद्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रयुद्धः प्रकृष्टयुद्धः ॥ ३६-३९ ॥
 </details>
 </details>
 
@@ -1396,6 +1531,11 @@ With his body bristling with weapons (_śastrācita-tanuḥ_) and streaming with
 
 Thereupon that entire rākṣasa army (_tad rākṣasaṃ sainyaṃ ... sarvam_), locked in combat with [the gods and] the Marut hosts (_prayuddhaṃ sa-marudgaṇaiḥ_), was put to flight in battle (_raṇe vidrāvitam_) by sharp weapons of many kinds (_nānā-praharaṇaiḥ śitaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समरुद्गणैः । देवैरिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1429,6 +1569,13 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Some, struck down and hacked to pieces (_vinihatāḥ kṛttāḥ_), writhed upon the surface of the earth (_ceṣṭanti sma mahītale_), while others remained upright in battle (_sthitā evāpare raṇe_), slumped and clinging to their mounts (_vāhaneṣv avasaktāś ca_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कृत्ताश्छिन्नाः । कैंचिन्मोहाद्वाहनेभ्यो निपतीतदेहा अपि वाहनेष्ववसक्ता एव स्थिता इत्यर्थः ।
+
+तदेवाह - रथानिति ।
 </details>
 </details>
 
@@ -1466,6 +1613,16 @@ Some, struck down and hacked to pieces (_vinihatāḥ kṛttāḥ_), writhed upo
 **40:** Chariots, elephants, asses, camels, serpents, and horses in the fray (_rathān nāgān kharān uṣṭrān pannagāṃs turagān raṇe_), as well as crocodiles, boars, and piśāca-faced beasts (_śiṃśumārān varāhāṃś ca piśāca-vadanān tathā_)—
 
 **41:** Embracing those with both arms (_tān samāliṅgya bāhubhyām_), some stayed rigidly propped upright (_viṣṭabdhāḥ kecid ucchrutāḥ_), while night-roamers cloven by the gods’ weapons (_devais tu śastra-sambhinnāḥ_) perished upon the field (_mamrire ca niśācarāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रथादीन्बाहुभ्यां समालिङ्ग्य विष्टब्धाः केचिदुत्थिता मूर्च्छिताः कालेन गतमूर्च्छा उत्थिताः । ममृरे मृताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रथानित्यादिश्लोकद्वयमेकं वाक्यम् ॥ विष्टब्धाः अवलम्ब्य स्थिताः । केचिदुच्छ्रिताश्च केवलं स्थिताश्च ॥ ४०-४१ ॥
 </details>
 </details>
 
@@ -1505,6 +1662,18 @@ As the strewn rākṣasas lie like a painted tableau beside a blood-swollen rive
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Like a painted tableau (_citrakarma ivābhāti_) appeared that tumultuous battlefield throng (_sa teṣāṃ raṇa-samplavaḥ_) of slain, reckless rākṣasas (_nihatānāṃ pramattānāṃ rākṣasānām_) strewn upon the earth (_mahītale_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुलोम्ना ।  
+१९ ॥ येन सा शची । उत्पादितेति शेषः ।  
+४० ॥ चित्रकर्म इवेत्यसंधिरार्षः । यथा सिद्धमायानिर्मितं चित्रकर्माश्चर्यकरं तथैव तेषां परसंप्लवो रणसंमर्द आभाति स्म ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चित्रकर्म इवेति वाक्ये सन्धिरनित्यः । रणसंघर्षः रणसंमर्दः । चित्रकर्मेवाश्चर्यकर आभातीत्यर्थः ॥ ४२-४८ ॥
 </details>
 </details>
 
@@ -1744,6 +1913,11 @@ And in the very same way, standing firm in battle (_tathaiva ca ... vyavasthita�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, as those two fought fiercely with showers of arrows on every side (_prayudhyator atha tayor bāṇa-varṣaiḥ samantataḥ_), nothing could be discerned at all (_na jñāyate tadā kiñcit_), for everything was shrouded in darkness (_sarvaṃ hi tamasā vṛtam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तमसावृतं उभयशरवर्षसर्वदिक्छादनकृतेनेति शेषः ॥ ४९ ॥
 </details>
 </details>
 

@@ -95,6 +95,11 @@ ogres:
 
 Hearing the speech of the lord of night-stalkers (_niśācarendrasya_) and the thunderous boasts (_garjitāni_) of Kumbhakarṇa, that Vibhīṣaṇa spoke to the chief of the Rākṣasa kings a word that was salutary and grounded in sound policy (_hitam arthayuktam_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं दुर्मन्त्रिभिः प्रभुचित्तानुसारेण कथिते तदसहमानो विभीषणः परमार्थं हितमुपदिशति-निशेति ॥ स कुम्भकर्णस्येत्यत्र स इति च्छेदः । गर्जितानि निरर्थकवचनानि । अर्थयुक्तं कर्तव्यार्थबोधयुक्तम् ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -156,6 +161,16 @@ sharp fangs as her sweet smile and with five hoods as her five fingers."
 
 “Why, O king, have you hung about yourself (_vṛto hi tava kena_) this great serpent that is Sītā (_sītā-mahāhiḥ_)—whose coiled body is her bosom (_bāhvantara-bhogarāśiḥ_), whose venom is the anxiety she breeds (_cintāviṣaḥ_), whose sharp fangs are her gentle smiles (_susmita-tīkṣṇadaṃṣṭraḥ_), and whose five heads and vast frame are her five fingers (_pañcāṅgulī-pañcaśiro-&#x27;tikāyaḥ_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वृत इति । अहिमध्यदेहोऽत्र भोगः । बाह्वन्तरं हृदयभाग एव भोगराशिः शरीरपरिणाहो यस्य सः । चिन्तैव विषं यस्य । शोभनं स्मितमेव तीक्ष्णं दंष्ट्रा यस्य । अनुचितकृत्यदर्शनादिजं स्मितम् । तस्याः पञ्चाङ्गुल्य एव पञ्च शिरांसि यस्य स चासावतिकायश्च । एवंभूतः सीतामहाहिस्तव केन वृतो बद्धः । कण्ठे इति शेषः । यद्वा केन हेतुना वृतः । गृहीत इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अदेया न यथा सीतेति रावणवचनं प्रति वक्तुं सीतामहित्वेन रूपयति – वृत इति ॥ बाह्वन्तरं वक्षः तदेव भोगराशिः फणापरिणाहो यस्य स तथा । यद्वा बाह्वन्तरे वक्षसि भोगराशिः सौख्यसंपत् सैव बाह्वन्तरभोगराशिः तिर्यक्प्रसारितयोर्बाह्वोर्यदन्तरं तत्प्रमाणो भोगराशिः शरीरपरिणाहो यस्येत्यावृत्त्या रूपकनिर्वाहः । चिन्तैव विषं विरोधिप्राणहरत्वात् । तत् यस्य सः चिन्ताविषः । सुस्मितं स्वाभाविकमन्दस्मितं । तदेव शुभ्रत्वेन कामुकहृदयहारित्वेन च तीक्ष्णा दंष्ट्रा यस्य सः सुस्मिततीक्ष्णदंष्ट्रः । चिन्तावशेन वदनोपधानीकृतपाणेः पञ्चाङ्गुल्य एव पञ्चशिरोरूपातिकायो यस्य सः पञ्चाङ्गुलीपञ्चशिरोतिकायः । सीतामहाहिः स्पर्शमात्रेण मारकाहिः । तव त्वया । केन हेतुना वृतः । सर्वथा त्यक्तव्य एवेति भावः । राजन्निति सान्त्वोक्तिः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -215,6 +230,16 @@ and nails as weapons, rush full upon the city of Lanka, give back Sita to Rama."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Before the monkeys (_balīmukhāḥ_), huge as mountain peaks (_parvatakūṭamātrāḥ_) and armed with fangs and claws (_daṃṣṭrāyudhāś caiva nakhāyudhāś ca_), storm Laṅkā (_laṅkāṃ samabhidravanti_), let Maithilī be given back to the son of Daśaratha!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वलीमुखेति वानरनाम । पर्वतकूटमात्राः पर्वतशिखरप्रमाणाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं तवैवानर्थहेतुः सीता किंतु तावकीनस्य सर्वस्येत्याहयावदिति ॥ यावत्पुरानिपातयोर्लट् । इति लट् । तावदिति शेषः ॥ ३-४ ॥
 </details>
 </details>
 
@@ -324,6 +349,13 @@ either Nikumbha or Kumbha or even Atikaya cannot withstand Rama in battle."
 
 “Neither Kumbhakarṇa and Indrajit, O king, nor Mahāpārśva and Mahodara, nor Nikumbha, Kumbha, and Atikāya are capable of standing against Rāghava in battle (_sthātuṃ samarthā yudhi rāghavasya_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तावच्छब्दो वाक्यालंकारे । प्राणान्ते भवाः प्राणान्तिकाः प्राणहारिण इत्यर्थः । साक्षाद्राजानं प्रत्युक्तेरयुक्तत्वात्प्रहस्तं प्रति प्राणहरत्वोक्तिः । विकत्थसे आत्मानं श्लाघसे । कस्थ श्लाघायां इति धातुः ॥ ५ ॥
+
+तर्हि कुम्भकर्णादयो रामं वारयिष्यन्तीत्यत्राह – न कुम्भकर्णेति ॥ इदमपि प्रहस्तं प्रति वचनम् ॥ ६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -390,6 +422,16 @@ the earth you will not be spared by the arrows of Rama."
 
 “And you shall not escape alive from Rāma (_jīvaṃs tu rāmasya na mokṣyase tvam_), even if guarded by Savitṛ [the Sun] or by the Maruts, nor by betaking yourself to the lap of Vāsava [Indra] or of Death (_mṛtyoḥ_), nor by entering the sky or the netherworld (_pātālam anupraviṣṭaḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जीवंस्तु रामस्य न मोक्ष्यसे । संनिधिं प्राप्येति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राज्ञः असामर्थ्यं विशिष्य दर्शयति – जीवन्निति ॥ रामस्य रामात् । विभक्तिव्यत्ययः । जीवन्न विमोक्ष्यसे प्राणपर्यन्तं न त्वां रामो विमोक्ष्यतीति भावः । अङ्कगतोपि पुत्रभावेनाङ्कस्थितोपीत्यर्थः । मृत्योरित्यत्रापि अङ्कगत इत्यनुषज्यते । नभः पातालं वाऽनुप्रविष्टः न मोक्ष्यस इति योजना ॥ ७ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -450,6 +492,11 @@ fear at all. We do not have fear of either celestials or demons at any time."
 
 Hearing the speech of Vibhīṣaṇa, Prahasta then spoke this word: “We never know fear (_na no bhayaṃ vidma_) either from the gods or from the Dānavas at any time (_kadācit_),
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्माकं कुतश्चित् भयं न विद्म । विसर्गलोपश्छान्दसः । एवं सामान्येनोक्त्वा विशिष्य दर्शयति – न दैवतेभ्य इत्यादिना । भयं न विद्म इति सर्वत्रान्वेति ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -502,6 +549,11 @@ the case, how can we have fear from Rama, the son of a human king at any time in
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “nor have we fear in battle (_saṃkhye_) from Yakṣas, Gandharvas, and great serpents (_mahoragebhyaḥ_), or from Garuḍas and reptiles (_patagoragebhyaḥ_). How then shall fear ever arise for us in combat (_kathaṃ nu rāmād bhavitā bhayaṃ naḥ_) from Rāma, the son of a mortal king (_narendraputrāt_)?”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पतगोत्तमेभ्यः गरुडेभ्यः । नरेन्द्रपुत्रात् मानुषबालादित्यर्थः । कथं नो भवितेत्यपि ध्वन्यते ॥ ९ ॥
 </details>
 </details>
 
@@ -564,6 +616,11 @@ words as follows:
 
 Hearing the pernicious speech (_ahitaṃ vākyam_) of Prahasta, Vibhīṣaṇa, who desired the welfare of the king (_rājahitānukāṅkṣī_) and whose intellect was established in duty, policy, and pleasure (_dharmārthakāmeṣu niviṣṭabuddhiḥ_), then spoke a word of great import (_mahārthaṃ vacanam_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महात्मा महाबुद्धिः । धर्मार्थकामेषु । स्वामिन इति शेषः ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -622,6 +679,11 @@ to heaven by wicked minded persons."
 
 “O Prahasta, the things that the king, Mahodara, you, and Kumbhakarṇa declare (_bravīta_) regarding Rāma cannot be accomplished (_tan na śakyam_), just as going to heaven is impossible for one of unrighteous mind (_yathā gatiḥ svargam adharmabuddheḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महोदरोक्तत्वेन पूर्वमनुक्तमप्यनेनावगम्यते पूर्वमुक्तमिति । अर्थजातं यथा ब्रवीथ तथा रामं प्रति तत्कार्यजातं न शक्यं । कर्तुमिति शेषः । अधर्म बुद्धेः स्वर्गं प्रति गतिर्यथा न शक्या तथैवेत्यर्थः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -677,6 +739,11 @@ in all matters, any more than a person without a bark to cross a great ocean."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “How, O Prahasta, could the slaying of Rāma, who is skilled in every purpose (_arthaviśāradasya_), be accomplished by me, by you, or even by all the Rākṣasas—any more than crossing the great ocean is possible for one without a boat (_mahārṇavaṃ tartum ivāplavasya_)?
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अशक्यत्वमेव विशदयति-वधस्त्विति ॥ अर्थविशारदस्य कार्यदक्षस्य । रामस्य वधः । अप्लवस्य नौरहितस्य । महार्णवं तर्तुं तरितुं । शक्तिरिति शेषः । शक्तिरिव कथं भवेत् न कथंचिदपि संभवतीत्यर्थः । एतेन वध्यौ दशरथात्मजावित्युक्तस्योत्तरमुक्तम् ॥ १२ ॥
 </details>
 </details>
 
@@ -738,6 +805,33 @@ capable of accomplishing his objects."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Before such a king—who holds _dharma_ supreme (_dharmapradhānasya_), is a great chariot-warrior (_mahārathasya_), is born in the lineage of Ikṣvāku, and is capable in all undertakings (_kṛtyeṣu śaktasya_)—even the gods become bewildered (_devāś ca bhavanti mūḍhāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दयमेव शापो ब्रह्मास्त्रवदप्रतिक्रियः पाश्चात्य इत्यन्ये ।  
+१५ ॥ अथ महापार्श्वोक्तस्वप्राबल्यमेव श्लाघते—सागरस्येत्यादि । दाशरथिर्हि यस्मादेतन्मे बलं न वेद तेन मामासादयति ।  
+१६ ॥ को हि । ज्ञातमद्बल इति शेषः । गिरिगुहारूप आशये निवासे आसीनमेव सुप्तं सिंहमिव ।  
+१७ ॥ न पश्यति न पश्यति स्म ।  
+१८ ॥ आदी‍पयिष्यामि धक्ष्यामि ।  
+२० ॥ युधा सङ्ग्रामेण न शक्यः । जेतुमिति शेषः । वैश्रवणेन पालितेत्यनेन पुष्पकवल्लङ्कापि भगवता कुबेराय दत्तेति सूचितम् ।  
+२१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे त्रयोदशः सर्गः ।  
+१३ ॥ अथ विभीषणः प्रहस्तादिवचोऽतिदुर्मन्त्र इत्याह—निशाचरेन्द्रस्येति । वाक्यं रावणस्य । गर्जितानि कुम्भकर्णस्य । अर्थयुक्तं वास्तवार्थम् ।  
+दैवतेभ्यो नोऽस्माकं भयमिति वयं न विद्म ।  
+९ ॥ प्रहस्तेति । यथा यादृशमर्थजातं रामं प्रति यूयं ब्रवीत ब्रूत तन्न शक्यम् । कर्तुमिति शेषः । यथाधर्मबुद्धेः स्वर्गमुद्दिश्य गतिरशक्या ।  
+१० ॥ तर्तुम् । शक्तिरिति शेषः ।  
+११ ॥ तथाविधस्योक्तस्वभावस्य । कृत्येषु रणमुखस्थसकललोकसंहारकृत्येषु शक्तस्य पुरो युधि देवाश्च देवा अपि विमूढा भवन्ति ।  
+१२ ॥ यावत्ते कायं भित्त्वा बाणाः पुनस्तदिषुधौ न प्रविशन्ति तेनैव हेतुना तावद्धे प्रहस्त, त्वं विकत्थसे वृथात्मश्लाघां करोषि । रावणस्य पुरस्तादिति शेषः ।  
+१३ ॥ प्राणान्तिकाः प्राणान्तपीडाकरास्ते कायं भित्त्वा यावन्न प्रविशन्तीषुधिं तावद्विकत्थसे ।  
+१४ ॥ त्रिशीर्षस्त्रिशिराः । त्वं वेति प्रहस्तनिर्देशः ।  
+१६ ॥ व्यसनैः कामव्यसनैराभिभूतः । अमित्रप्रतिमैः शत्रुतुल्यैः । राक्षसनाशनाथै राक्षसकुलनाशनिमित्तमन्वास्यते सेव्यते ।  
+१७ ॥ अनन्तभोगेनारिच्छिन्ददेहबलेन परिक्षिप्तं पाशेनेव वेष्टितम् । रघुनाथेन वैरकरणं महासर्पवेष्टनमिवेति निदर्शनालंकारोऽत्र व्यङ्ग्यः ।  
+१८ ॥ यावदिति वाक्यालंकारे । केशग्रहणात्केशग्रहणपर्यन्तमप्यनुचितं कृत्वा निगृह्य राजा रक्षितव्यः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तमर्थं कैमुतिकन्यायेन द्रढयति – धमेति ॥ धर्मप्रधानस्य । अप्यहं जीवितं जह्यां इत्युक्तरीत्या धर्मविरोधे तृणीकृतसकलेतरपुरुषार्थस्य महारथस्य रणे आत्मानं सारथिं च रक्षन् शत्रुसंहारक्षमो महारथः तस्य । आत्मानं सारथिं चाश्वान्रक्षन्युध्येत यो नरः । स महारथसंज्ञः स्यादित्याहुर्नीतिकोविदाः इत्युक्तेः ॥ इक्ष्वाकुवंशप्रभवस्य जन्मसिद्धनिरतिशयपराक्रमस्य । राज्ञः सकलप्रकृतिमण्डलरञ्जकस्य । तथाविधस्य विराधकबन्धवालिप्रभृतिवधविदित -वैभवस्य । शक्तस्य कार्यदक्षस्य । रामस्य कृत्येषु रणव्यापारेषु विषये । देवाश्च मूढा भवन्ति । अविदिततदीयव्यापारा भवन्तीत्यर्थः । किं पुनर्भवादृशा इति भावः ॥ १३ ॥
 </details>
 </details>
 
@@ -807,6 +901,11 @@ That is why, you indulge in a boastful talk."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Sharp, heron-feathered (_kaṅkapatrāḥ_), irresistible arrows loosed by Rāghava (_rāghavavipramuktāḥ_) have not yet pierced your body and entered in, O Prahasta; for that reason alone do you boast (_tenaiva vikatthase tvam_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तीक्ष्णाः तीक्ष्णाग्राः । झटितिभेदनक्षमा इत्यर्थः । नताः नतपर्वाणः ऋजव इत्यर्थः । सपदि भित्त्वा निर्गन्तुं क्षमा इतिभावः । कङ्कपत्राः कङ्कानां पत्राण्येव पत्राणि येषां ते तथोक्ताः । कङ्कपक्षनिबद्धत्वेन महावेगा इत्यर्थः । अतएव दुरासदाः ॥ १४ ॥
 </details>
 </details>
 
@@ -1008,6 +1107,11 @@ battle."
 
 “Neither Rāvaṇa, nor the exceedingly mighty Triśīrṣa [Triśiras], nor Kumbhakarṇa&#x27;s son Nikumbha, nor Indrajit, nor you are capable of withstanding (_pravoḍhuṃ samarthaḥ_) Daśaratha&#x27;s son, who equals Śakra [Indra] in battle.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न रावण इति । रावणादयः सर्वेपि न समर्था इति योज्यम् ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1066,6 +1170,11 @@ Akampana who is mighty as an ocean are not capable to withstand against Rama in 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Neither Devāntaka, nor Narāntaka, nor the huge-bodied (_mahātmā_) super-charioteer Atikāya (_atikāyo &#x27;tirathaḥ_), nor Akampana whose strength matches a mountain (_adrisamānasāraḥ_), are able to stand against Rāghava in battle (_sthātuṃ na śaktā yudhi rāghavasya_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अतिरथः अतिशयितरथः । महात्मा महाशरीरः । अद्रिसमानसारः गिरितुल्यबलः । सारो बले स्थिरांशे च इत्यमरः । देवान्तकादयो रावणपुत्राश्च राघवस्य युधि स्थातुं न शक्ताः ॥ १६ ॥
 </details>
 </details>
 
@@ -1145,6 +1254,11 @@ hunting and gambling.
 
 “And this king—harsh by nature (_tīkṣṇaḥ prakṛtyā_), acting without reflection (_asamīkṣakārī_), and overwhelmed by vices (_vyasanābhibhūtaḥ_)—is waited upon (_anvāsyate_) for the destruction of the Rākṣasas (_rākṣasanāśanārthe_) by you who are friends resembling foes (_mitrair amitrapratimaiḥ_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अमित्रप्रतिभैः कार्यतो रिपुतुल्यैः । नाम्ना मित्रैः भवद्भिः त्वत्प्रमुखैः । व्यसनाभिभूतः सप्तव्यसनैराक्रान्तः। प्रकृत्या तीक्ष्णः उग्रः । असमीक्ष्यकारी अविमृश्यकारी । अयं राजा राक्षसंनाशनार्थं अन्वास्यते अनुस्रियते । अस्य राजत्वासमीक्ष्यकारित्वव्यसनाभिभूतत्वान्यपुरस्कृत्य तीक्ष्णत्वमेव पुरस्कुर्वन्तो भवन्तोभिभवन्ति । सर्वराक्षस -विनाशं न जानन्तीति भावः । सप्तव्यसनस्वरूपमुक्तं कामन्दकेन – वाग्दण्डयोस्तु पारुष्यमर्थदूषणमेव च । पानं स्त्री मृगया द्यूतं व्यसनं सप्तधा प्रभोः इति ॥ १७ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1218,6 +1332,11 @@ free."
 
 “Lift up and rescue (_utkṣipya vimocayantu_) this king, who has been forcibly coiled around (_balāt parikṣiptam_) by a terrible, mighty, thousand-headed serpent (_sahasramūrdhnā nāgena_) of infinite coils (_anantabhogena_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं प्रहस्तप्रमुखान्मन्त्रिमुख्यान्निर्भर्त्स्य संप्रति कर्तव्यमुपदिशति-अनन्तेति ॥ अनन्तभोगेन अपरिच्छिन्नकायेन । सहस्रमूर्ध्ना अतएव भीमेन । न केवलं भीमत्वमात्रं महाबलेन नागेन । शेषेणेत्यर्थः। परिक्षिप्तं परिवेष्टितं । रामद्वेषो महासर्पवेष्टनतुल्य इति भावः ॥ १८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1278,6 +1397,11 @@ taken ossession of by evil spirits with terrific strength, is protected by one's
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Even up to seizing him by the hair (_yāvad dhi keśagrahaṇāt_), all friends whose desires have been fulfilled (_suhṛdbhiḥ sarvaiḥ paripūrṇakāmaiḥ_) must unite, forcibly restrain (_nigṛhya_), and protect the king, just as one possessed by spirits of terrible might (_bhūtair yathā bhīmabalair gṛhītaḥ_) [is restrained].
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ननु समयोतीतः किं कुर्म इत्यत्राह – यावदिति ॥ परिपूर्णकामैः । अवाप्तसर्वाभीष्टैरित्यर्थः । राजतो लब्धकामैः राजकार्येऽवश्यं यतितव्यमिति भावः । सर्वैः सुहृद्भिः समेत्य ऐकमत्यं प्राप्येति यावत् । राजा भीमबलैः भूतैः गृहीतः पुरुष इव निगृह्य बलात्कृत्य । यावत्केशग्रहणात् शत्रुभिः केशग्रहणपर्यन्तं । परिरक्षितव्यः । आकेशप्रहणान्मित्रमकृत्येभ्यो निवर्तयेदिति प्रसिद्धिं दर्शयति हिशब्दः । यद्वा आकेशग्रहणान्निगृह्य परिरक्षितव्यः । अकार्यप्रवृत्तोऽयं राजा केशेष्वाकृष्यापि निवारणीय इत्यर्थः ॥ १९ ॥
 </details>
 </details>
 
@@ -1341,6 +1465,11 @@ Rama, is fit to be rescued united by you."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Being overwhelmed violently by the fair-watered Rāghava-ocean (_suvāriṇā rāghavasāgareṇa pracchādyamānaḥ_), and falling into the submarine-fire jaws of Kākutstha (_kākutstha-pātālamukhe patan_), this [king] ought to be rescued by you uniting together (_bhavadbhiḥ sametya tārayituṃ yuktaḥ_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संहारिणा विनाशकेन । राघवसागरेण लक्ष्मणसमुद्रेण । प्रच्छाद्यमानः । ततः काकुत्स्थपातालमुखे रामबडवाग्निमुखे । पातालं बडबाग्नौ च इति नानार्थरत्नमाला । पतन् सोयं राजा तरसा आरम्भकाल एव । तारयितुं भवद्भिर्हस्तप्रदानेनोत्तारयितुं युक्तः अर्हः । अत्र प्रच्छाद्यमानः पतन्निति प्रयोगौ वर्तमानसामीप्यात् । लक्ष्मणः प्रथमं ग्रहीष्यति ततो रामः अतो न जीवितुं शक्यं । अतः प्रथममेव राजा निवर्तनीय इतिभावः । सुवारिणेति पाठान्तरं । तत्र सागरपक्षे सुजलेनेत्यर्थः । राघवपक्षे वारः स्यन्दनः । शोभनो वारः सुवारः सोस्यास्तीति सुवारी तेन । सूर्यादिदिवसे वृन्दे कुन्दवृक्षे परिक्रमे । मद्यपात्रे स्यन्दने च वारो वरुणसेनयोः इति निघण्टुः ॥ २० ॥
 </details>
 </details>
 
@@ -1478,6 +1607,14 @@ king."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Having ascertained the prowess of the enemy and one&#x27;s own strength (_parasya vīryaṃ svabalaṃ ca buddhvā_), and having reflected with discernment (_anumṛśya buddhyā_) upon stasis, decline, and growth (_sthānaṃ kṣayaṃ caiva tathaiva vṛddhim_) in one&#x27;s own party as well, a minister should speak what is fitting and beneficial to his lord (_kṣamaṃ svāmihitaṃ sa mantrī_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मा दिशतु रामाय राजा वैदेहीं वयमेव बलाद्धि ददामः यदि हितमाकाङ्क्षितमित्याह – इदमिति ॥ स्वमतं स्वस्य सिद्धान्तभूतं । इदंशब्दार्थमाह – नरेन्द्रेति ॥ २१ ॥
+
+वयमपि सम्यगेव ब्रूमः शत्रुर्हन्तव्य इति तत्राह–परस्येति । मन्त्री परस्य शत्रोः । वीर्यं स्वबलं स्वराजबलं च बुद्ध्वा स्वराजपरराजयोर्बलं परीक्ष्येत्यर्थः । तथैव बलाबलपरीक्षावत् । परस्य स्थानं संपदा साम्यं क्षयं वृद्धिं च बुद्ध्वा । तथा परस्येव स्वपक्षेपि बुद्ध्या सूक्ष्मदृष्टया  
+। स्थानक्षयवृद्धीः अनुमृश्य आलोच्य । क्षमं युक्तं । स्वाभिहितं च वदेत् । परस्य क्षये स्ववृद्धौ यानं परस्यवृद्धौ स्वस्य क्षये संधि परस्य स्वस्य च साम्ये आसनंच स्वामिने कथयेदित्यर्थः । अत्र प्रकृते परस्य वृद्धेः रावणस्य नगरदहनतनयनाशादिना क्षयस्य दर्शनाच्च सीताप्रदानेन सन्धिरेव साधुरिति मन्त्रिभिर्भवत्स्वामिने निवेदनीयमितिभावः ॥ २२ ॥
 </details>
 </details>
 

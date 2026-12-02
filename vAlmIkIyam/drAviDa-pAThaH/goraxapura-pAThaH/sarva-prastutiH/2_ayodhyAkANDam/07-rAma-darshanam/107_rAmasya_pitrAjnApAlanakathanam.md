@@ -44,6 +44,15 @@ Honoured in the midst of his kinsmen, Rāma absolves Daśaratha of infatuation b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Thus, by his friends encompassed round, 
+He spoke, and Ráma, far renowned,
+
+To his dear brother thus replied, 
+Whom holy rites had purified:
+</details>
+
 <details><summary>मूलम्</summary>
 
 पुनरेवं ब्रुवाणं तं भरतं लक्ष्मणाग्रजः ।  
@@ -89,6 +98,21 @@ follows) to Bharata who was speaking as aforesaid among his relatives.
 
 Then, honoured in the midst of his kinsmen (_jñāti-madhye ’bhisatkṛtaḥ_), the glorious elder brother of Lakṣmaṇa (_lakṣmaṇāgrajaḥ_) replied once more unto that Bharata who was speaking thus:
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भरतवचनश्रवणानन्तरकालिकरामोक्तिं वर्णयन्नाह-- पुनरित्यादिभिः ।  
+ज्ञातिमध्ये सुसत्कृतो रामः एवं ब्रुवाणं भरतं प्रत्युवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ भरतोक्तं राजनि अधर्मं परिहरन् रामः राजनियोग एव परमो धर्म इति पुनश्च प्रतिष्ठापयति। पुनरित्यादि ॥ १ ॥
+
+१भरताग्रजःङ।
+
+२तिसत्कृतःङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -98,6 +122,12 @@ Then, honoured in the midst of his kinsmen (_jñāti-madhye ’bhisatkṛtaḥ_)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'O thou whom Queen Kaikeyi bare 
+The best of kings, thy words are fair.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -142,6 +172,26 @@ excellent king, born through Kaikeyi."
 
 “Fitting and worthy (_upapannam_) is this speech which you have uttered thus, born as you are as a son in Kaikeyī from Daśaratha, the foremost of kings (_rāja-sattamāt_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इदमुक्तवाक्यम् । उपपन्नं युक्तिमत् । तत्र हेतुः - जात इत्यादि ।
+
+इदानीं त्वया राज्यस्य मया वनवासस्य चाकरणे राज्ञः प्रतिज्ञाहानिकृतो महानधर्म इत्याह - पुरेति । तव पुत्त्र्यां जनिष्यते तस्मै राज्यं दास्यामीति प्रतिज्ञातवानित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदाकारमाह-- उपपन्नमित्यादिभिः । राजसत्तमात् राजश्रेष्ठात् दशरथात्  
+जातस्त्वं यत् वाक्यम् अभाषथाः तत् उपपन्नं युक्तमेव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+उपपन्नमिति। ज्येष्ठपुत्रप्रतिपत्तिमूलम् उक्तवचनजातमित्यर्थः ॥
+
+जातः पुत्रः त्वमित्यन्वयः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -151,6 +201,15 @@ excellent king, born through Kaikeyi."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Our royal father, when of yore 
+He wed her, to her father swore
+
+The best of kingdoms to confer, 
+A noble dowry meet for her;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -195,6 +254,38 @@ maternal grandfather that he would confer his kingdom as an exceptional marriage
 
 In days of yore, O brother, when that father of ours wedded your mother (_mātaraṃ te samudvahan_), he solemnly promised unto your maternal grandfather (_mātāmahe samāśrauṣīt_) the peerless bride-price of the kingdom itself (_rājya-śulkam anuttamam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+काममोहेन पित्रा कृतमिति पितरं निन्दन्तं भरतं प्रति रामो  
+मोहहेतुप्रसक्तिरेव नास्तीति दुष्परिहरं हेत्वन्तरमाह--पुरेत्यादिना ।  
+राज्यशुल्कं समाश्रौषीत् तव पुत्रिकायां यो जनिष्यते तस्मै राज्यं  
+दास्यामीति प्रतिज्ञां
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पुनरिति । अभिसत्कृतः भरतेन स्तोत्रादिना सम्यक्प्रपूजितः ॥ २।१०७।१,२ ॥
+
+को हि धर्मार्थयोर्हीनं कर्म स्त्रियाः प्रियचिकीर्षुस्सन् कुर्यादित्यनेन कामुकेन तातेनोक्तं न कर्तव्यमित्युक्तम् । तत्तथा भवतु, अकामुकेन तेन स्वस्थावस्थायां कृतमवर्जनीयं हेत्वन्तरमप्यस्तीत्याहपुरा भ्रातरित्यादिना । राज्यशुल्कं समाश्रौषीत् ते तव पुत्रिकायां यो जनिष्यते तस्मै राज्यं दास्यामीति प्रतिज्ञां कृतवानित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु मदुक्तस्योपपन्नत्वे तथैव क्रियतामित्यत आह-- पुरेत्यादिभिः । हे  
+भ्रातः नः पिता ते मातरं समुद्वहन् सन् राज्यशुल्कं तव पुत्र्यां यः पुत्रो  
+भविता तस्मै राज्यं दातास्मीति मूल्यं ते मातामहे मातामहसन्निधौ  
+समाश्रौषीत् प्रतिज्ञामकरोत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तर्ह्यागन्तव्यमित्यत्राहपुरेत्यादि। हे भ्रातः भरत नः पिता मातामहेकेकये त्वन्मातृपरिग्रहाय राज्यशुल्कम् अश्रौषीत्, पथि देये शुल्कमस्त्री जामात्रा यच्च दीयतेऽ, त्वद्दौहित्रस्य राज्यं दास्यामीति राज्यमेव शुल्कत्वेन प्रतिज्ञातवानित्यर्थः। ननु कैकेय्या वरणं किमर्थमुपात्तं राज्याय? राज्यस्य स्वशुल्कत्वमेव कुतो न स्मारितम्? उच्यते स्त्रूषु नर्मविवाहे च वृत्त्यर्थे प्राणसङ्कटे। गोब्राह्मणार्थे हिंसायां नानृतं स्याज्जुगुप्सितम्ऽ इति स्मृतेः कौसल्यायां प्रधानमहिष्यां स्थितायां स्वविवाहस्य नर्मार्थविवाहमात्रत्वात् एतन्निमित्तवचनं राज्ञा न दीयेतापि इत्याशङ्कया, साक्षात् स्वोपकारप्रत्युपकारदत्तं वरमेव स्वप्रयोजनाय वृतवती ॥ ३ ॥
+
+काममोहेन पित्रा कृतमिति पितरं निन्दन्तं भरतं प्रति रामः मोहहेतुप्रसक्तिरेव नास्तीति दुष्परिहरं हेत्वन्तरमाहपुनरित्यादिनागो।
+
+उमासंहितायां पार्वतीं प्रति शिववचनं पट्टाभिषेकसमये भवेयं स्मारितो ह्यहम्। त्वया वाऽन्येन भूपाल तथा चेत् करवाण्यहम्। इत्थं प्रतिज्ञामकरोत् आहिताग्न्यग्रणीर्नृपःऽ इति कैकेयीविवाहसमये केकयदशरथसङ्केतस्य विद्यमानत्वाच्चादोषःती। अत्रेदमवधेयम्दशरथस्य पत्न्यः सार्धत्रिशतमिति सुविदितम्। (अयो। ३४१३)। महिष्यस्तु तिस्र एव, कौसल्यासुमित्राकैकेय्यः। अत एव एताभ्य एव पायसदानम्, न सर्वाभ्यः। एतेन कैकेयीविवाहस्य नर्मविवाहत्वं न स्वरसम्। किन्तु कौसल्यायाम् अप्राप्तपुत्रस्य दशरथस्य पुत्रार्थमेव सुमित्राविवाहः। तस्यामपि पुत्रादर्शनात् कैकेयीविवाहः। तदा च, कैकेयीविवाहानन्तरं यदि दैवात् कौसल्यासुमित्रयोः पुत्रोत्पत्तिं शङ्कमानेन कैकेयीपित्रा कैकेयीपुत्राय राज्यशुल्कं प्रार्थितम्। परन्तु कैकेय्यामपि पुत्रो न जात एव। तेन च दशरथश्चिन्ताकुलो बभूव (बाल ८१)। ततः पुत्रकामेष्ट्या देवानुग्रहबलात् सुतानवाप। एवञ्च यथामनीषितं कैकेय्यां पुत्रालाभात्, पुत्रकामेष्ट्या पुत्रप्राप्तेः महिषीत्रयसाधारण्यात्कैकेयीविवाहकालिकी शुल्कप्रतिज्ञा स्वयं दुर्बला जातैव। अत एव कैकेयी न तत् स्मारितवतीति ज्ञायते। अत्रापि रामः अत एव अनन्तरश्लोक एव दैवासुरे च संङ्ग्रामेऽ इति हेत्वन्तरं वदतीति प्रतीयते। किञ्च विवाहकाले भरताभिषेकमात्रस्यैव प्रतिज्ञातत्वेन, तेन रामविवासनं प्रार्थयितुमशक्यमेव। रामविवसनाभावे भरतराज्यप्रतिष्ठा न सम्भाविनी। अतश्च वरद्वयम् अत्यावश्यकमिति जानन्ती मन्थरा न वैवाहिकप्रतिज्ञां बोधितवती, कैकेय्यपि तथैव आचरितवतीति च ज्ञायते ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -204,6 +295,21 @@ In days of yore, O brother, when that father of ours wedded your mother (_mātar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, grateful, on the deadly day 
+Of heavenly Gods' and demons' fray,
+
+A future boon on her bestowed 
+To whose sweet care his life he owed.
+
+She to his mind that promise brought, 
+And then the best of kings besought
+
+To bid me to the forest flee, 
+And give the rule, O Prince, to thee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -249,6 +355,34 @@ gratitude."
 
 And in the battle between the gods and the asuras (_daivāsure ca saṅgrāme_), our lord the king, gratified and filled with joy when tended by her (_ārādhitaḥ_), granted a boon unto your mother (_jananyai tava_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु ऽस्त्रीषु नर्मविवाहे च वृत्त्यर्थे प्राणसंकटे । गोब्राह्मणार्थे हिंसायां नानृतं स्याज्जुगुप्सितम् ॥ ऽ इति स्मृतेः कौसल्यायां विद्यमानायां कैकेयीविवाहस्य नर्मविवाहत्वात्तत्प्रतिज्ञाहानिर्न दोषायेत्यत आह-देवासुरे चेति । देवासुरे तत्सम्बन्धिनि । एवं चोपकारप्रत्युपकाररूपत्वादेतदनृते महान्दोष इति भावः । वरं वरद्वयम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दैवासुर इति । दैवासुरे देवासुरसम्बन्धिनि । वरं वरद्वयम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दैवासुरे देवासुरसम्बन्धिनि । वरं वरद्वयम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+देवेति । देवासुरे सङ्ग्रामे च तव जनन्यै सम्प्रहृष्टः राजा अत्यनुरागवान्  
+पार्थिवः नः पिता वरं वरद्वयं ददौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+देवासुरेतत्सम्बन्धिनि तच्छब्द औपचारिकः ॥ ४ ॥
+
+१दैवासुरेङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -258,6 +392,12 @@ And in the battle between the gods and the asuras (_daivāsure ca saṅgrāme_),
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus bound by oath, the king our lord 
+Gave her those boons of free accord.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -279,6 +419,37 @@ And in the battle between the gods and the asuras (_daivāsure ca saṅgrāme_),
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon that illustrious mother of yours of fair complexion (_vara-varṇinī_), having bound the foremost of men by a solemn pledge (_sampratiśrāvya_), begged two boons of him:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततो हेतोः संप्रतिश्राव्य प्रतिज्ञां कारयित्वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । तव माता सम्प्रतिश्राव्य शपथं कारयित्वा । ततः द्वौ वरौ अयाचतेति  
+सम्बन्धः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+संप्रतिश्राव्य शपथं कारयित्वा ततो द्वौ वरौ अयाचतेति सम्बन्धः । ननु दशरथ उद्वाहकाले कैकेयीपुत्राय प्रतिश्रुतं राज्यं कथं रामाय दातुमुद्युक्तवानिति चेत्, सत्यम् " उद्वाहकाले रतिसम्प्रयोगे प्राणात्यये सर्वधनापहारे । विप्रस्य चार्थे ह्यनृतं वदेयुः पञ्चानृतान्याहुरपातकानि । " इति न्यायेन दोषाभावं हृदि निधाय तथाकृतवानित्यदोषः । तथा च उमासंहितायां पार्वतीं प्रति शिववचनम् " पट्टाभिषेकसमये भवेयं स्मारितो ह्यहम् । त्वया वान्येन भूपाल तथा चेत्करवाण्यहम् । इत्थं प्रतिज्ञामकरोदाहिताग्न्यग्रणीर्नृपः । " इति कैकेयीविवाहसमये केकयदशरथसङ्केतस्य विद्यमानत्वाच्चादोषः । याचनाप्रकारमाहतव राज्यमिति । नियुक्तः कैकेय्येति शेषः ॥ २।१०७।५।६ ॥
+
+अत्र वने दण्डकारण्ये वरदानिकं वरदाननिमित्तकं वासं नियुक्त इति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः वरद्वयप्रदानाद्धेतोः सा यशस्विनी वरवर्णिनी विलक्षणगौराङ्गी  
+किञ्च वरदानवृत्तान्तवर्णनकर्त्री तव माता सम्प्रतिश्राव्यं संस्मार्य  
+किञ्च पूर्वदत्तं वरद्वयमिदानीमवश्यं ददामीति प्रतिज्ञां कारयित्वा  
+नरश्रेष्ठं राजानं तव राज्यं मम प्रव्राजनं च द्वौ वरौ अयाचत वरं  
+नियुक्तस्तया प्रार्थितो राजा तस्यै तव मात्रे प्रददौ । श्लोकद्वयमेकान्वयि  
+। जात्यभिप्रायेणैकवचनम् ॥ २।१०७।५,६ ॥
+
+तेनेति । तेन हेतुना अत्र अस्मिन् दण्डकारण्ये वने वरदानिकं वरदानहेतुकं  
+चतुर्दश वर्षाणि वा सम्प्रति पित्रा ऽहं नियुक्तः
 </details>
 </details>
 
@@ -334,6 +505,40 @@ forest."
 
 The sovereignty for you, O tiger among men, and exile into the forest for me (_mama pravrājanaṃ tathā_); and bound by his pledge (_niyuktaḥ_), the king at that time granted those two boons unto her.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+याचनप्रकारमाह - तवेति । नियुक्तो वरबलेन नियोजितः । तद्वरं तद्रूपवरम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+याच्ञाप्रकारमाह--तवेत्यादिना । ननु कैकेयी स्वोद्वाहकाले कन्याशुल्कत्वेन  
+भरतस्य प्राप्तं राज्यं वरविषयत्वने कथमयाचत ?  
+उच्यते--बाल्यवृत्तान्तत्वाच्चिरकालान्तरितत्वाच्च सन्निहितं वरद्वयमेव  
+याचितवतीति न दोषः । मध्ये प्राप्तस्यापि वरद्वयस्य "किं न स्मरसि कैकेयि"  
+इति मन्थरया स्मारितत्वात् चिरकालवृत्तान्तस्य विस्मरणमुपपन्नमेव । ननु  
+दशरथउद्वाहकाले कैकेयीपुत्राय प्रतिश्रुतं राज्यं रामायदातुं  
+कथमुद्युक्तवान् ? सत्यम्-- "उद्वाहकाले रतिसम्प्रयोगे प्राणात्यये  
+सर्वधनापहारे । विप्रस्य चार्थेप्यनृतं वदेयुः पञ्चानृतान्याहुरपातकानि ॥ "  
+इति न्यायेन दोषाभावं हृदि निधाय तथा कृतवानिति न दोषः। केकयोपि  
+रामगुणानुविद्धतया राज्यं न दौहित्राय याचितवान्। रामोपि सुमन्त्रादिभ्य  
+इदं रहस्यं श्रुतवान् अत एव हि ते श्रृण्वन्तोऽनुमान्य स्थितवन्त इति  
+द्रष्टव्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तव राज्यं, नरव्याघ्र मम प्रव्राजनं तथा।
+
+तौ च राजा तदा तस्यै नियुक्तः प्रददौ वरौ ॥ ६ ॥
+
+नियुक्तःवरबलेन नियोजितः ॥ ६ ॥
+
+१नराधीशंङ।
+
+॥ २।१०७।५,६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -351,6 +556,12 @@ Declaring that he has entered the forest with Lakṣmaṇa and Sītā to uphold 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And bade me, O thou chief of men, 
+Live in the woods four years and ten.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -397,6 +608,22 @@ here in the forest for fourteen years, in accord iwth granting of boon."
 
 By that father I too have been appointed here, O bull among men, to a residence in the forest for fourteen years (_caturdaśa vane vāsaṃ varṣāṇi_) arising from the granting of that boon (_varadānikam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अत्र दण्डकारण्ये वने । चतुर्दश वर्षाणि वरदानिकं वरदाननिमित्तकं वासं नियुक्तः । तं प्रति प्रेरित इत्यर्थः । अत्रायमप्यर्थः- देवेभ्यो महत्तवरदाननिमित्तकम् । अन्तर्यामिणा तथा प्रेरणात । अतएवात्र दण्डकारण्ये । एतत्प्रसङ्गेनैव तत्प्रयोजननिष्पत्तेरिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेन कैकेय्यै प्रतिश्रुतराज्येन । अत्र वने दण्डकारण्ये । वरदानिकं  
+वरदाननिमित्तकं वासं नियुक्त इति सम्बन्धः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वरदाननिमित्तरूपं निमित्तमस्यास्तीति वरदानिकम् ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -406,6 +633,15 @@ By that father I too have been appointed here, O bull among men, to a residence 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I to this lonely wood have hied 
+With faithful Lakshman by my side,
+
+And Si*tá by no tears deterred, 
+Resolved to keep my father's word.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -449,6 +685,31 @@ Lakshmana and Seetha in order to carry out the promise given by our father."
 
 Therefore I—having no rival (_apratidvandvaḥ_) and abiding steadfastly in my father’s truthful word (_satya-vāde sthitaḥ pituḥ_)—have come to this uninhabited forest accompanied by Lakṣmaṇa and by Sītā.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु वने रक्षादिभ्यो नानादुःखसंभावनेत्यतोऽप्रतिद्वन्द्व इति । समाधिकबलशत्रुहीनः । सर्वेऽपि मत्तो हीनबला एवेति न तद्भयावकाश इति व्यङ्ग्योऽर्थः । आपाततस्तु अप्रतिद्वन्द्वः स्पर्द्धारहित इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अप्रतिद्वन्द्वः केनापि वारयितुमशक्य इति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सः पित्राज्ञप्तः पितुः सत्यवादं स्थितः अप्रतिद्वन्द्वः  
+शीतोष्णादिबाधारहितो ऽहमिदं वनं प्राप्तः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अप्रतिद्वन्द्वःकिञ्चित्प्रतिस्पर्धारहितः ॥ ८ ॥
+
+१तस्य वाक्येङ।
+
+कामक्रोधादिरहित इति यावत्।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -458,6 +719,15 @@ Therefore I—having no rival (_apratidvandvaḥ_) and abiding steadfastly in my
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And thou, my noble brother, too 
+Shouldst keep our father's promise true:
+
+Anointed ruler of the state 
+Maintain his word inviolate.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -506,6 +776,24 @@ without any delay.
 
 Your Highness too, O chief of kings, ought in the very same manner (_tathety eva_) to prove our father true to his word (_pitaraṃ satya-vādinam_) by accepting royal consecration without delay (_kṣipram evābhiṣecanāt_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तथैवेव तथैवेति पितृनियुक्त एवेति । अर्हसीत्यार्षम् । ऽअर्हतिऽ इति पाठान्तरम् । अतएव संबोधनम्राजेन्द्रेति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भवानीति । अभिषेचनात् अभिषेचनेन स्वकर्तृकराज्यपालनेन राजेन्द्रं पितरं  
+सत्यवादिनं कर्तुं भवान् क्षिप्रं शीघ्रमेवार्हति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तथेत्येवेति। तथैवेतिपितृनियुक्त एवेति कृत्वा ॥ ९ ॥
+
+१राजेन्द्रंङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -515,6 +803,15 @@ Your Highness too, O chief of kings, ought in the very same manner (_tathety eva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From his great debt, dear brother, free 
+Our lord the king for love of me,
+
+Thy mother's breast with joy inspire, 
+And from all woe preserve thy sire.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -561,6 +858,34 @@ mother and fahter happy."
 
 For my sake (_mat-kṛte_), O Bharata, release our lord the king from his debt (_ṛṇān mocaya rājānam_), satisfy our father who knows dharma, and gladden your mother as well (_mātaraṃ cābhinandaya_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऋणात्कैकेयीसंबन्ध्यृणात् । मत्कृते मत्प्रीत्यर्थम् । त्राहीत्यार्षम् । अभिनन्दय न तु निन्दय । तत्कृतस्यार्थस्य बहुपकारकत्वादिति व्यङ्ग्यम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अप्रतिद्वन्द्वः अप्रतिबन्धः केनापि निवर्त्तयितुमशक्य इत्यर्थः ॥ २।१०७।८,९ ॥
+
+ऋणान्मोचय राजानं स्वाभिषेचनेन कैकेय्या ऋणाद्राजानं मोचयेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ऋणादिति । हे भरत मत्कृते मन्नियोगे सति राजानं पितरं  
+ऋणान्मातृसम्बन्ध्यावश्यदेयात् मोचय अत एव मातरमभिनन्दय पितरं त्राहि  
+सत्यप्रतिज्ञत्वपालनया रक्ष च । त्राहीत्यत्रात्मनेपदाभावः  
+सञ्ज्ञापूर्वकविधेरनित्यत्वात्, व्याख्यानान्तरं च  
+चक्रिँस्त्रायस्वेत्यत्रत्यमनोरमाद्युक्तदिशा ऽवगन्तव्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मत्कृतेमत्प्रीत्यर्थमेवेत्यर्थः। नन्दय, न तु निन्दय ॥ १० ॥
+
+१त्राहि धर्मज्ञच।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -570,6 +895,17 @@ For my sake (_mat-kṛte_), O Bharata, release our lord the king from his debt (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+*Tis said, near Gayá's holy town 
+Gayá, great *saint of high renown,
+
+This text recited when he paid 
+Due rites to each ancestral shade: [^gr2_2_107_p1_n1]
+
+[^gr2_2_107_p1_n1]: Gayá is a very holy city in Behar. Every good Hindu ought once in his life to make funeral offerings in Gayá in honour of his ancestors.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -617,6 +953,38 @@ sacrifice in a place called Gaya in honour of his ancestors, chanted the followi
 
 For there is heard an ancient Vedic adage (_śrutiḥ_), O dear brother, chanted in days of yore by the illustrious King Gaya while performing a sacrifice right at Gayā in honour of the ancestors (_gayeṣv eva pitṝn prati_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वोक्तस्यावश्यकत्वे संमतिमाह - श्रूयते इति । गयेषु गयाप्रदेशेषु यजमानेन यागं कुर्वता । पितॄन्प्रति पितृप्रीतिमुद्दिश्य ।
+
+तां श्रुतिमाहपुन्नाम्न इति । पुदिति नरकनाम । त्रायतेः कः प्रत्ययः । व्युत्पत्त्यन्तरमाह - पितॄनिति । पितॄन्पाति इत्यर्थे पुत्रस्य पृषोदरादित्वात्साधुत्वम् । पितॄनुद्दिश्य कृतेष्टापूर्तादिना स्वर्लोकप्रापणेन तेषां रक्षणमित्याहुः ।
+
+विचित्ताश्च ता अश्रुकला अश्रुप्रचुराश्च ।  
+३९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽयोध्याकाण्डे षडुत्तरशततमः सर्गः ।  
+१०६ ॥ रामो राजनियोगपालनमेव परमो धर्मो बहूनां सुखसाधनत्वादित्याशयेनावददित्याह - पुनरिति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्वोक्तस्यावश्यकत्वे सम्मतिमाहश्रूयत इति । गयेन गयाख्येन । गयेषु गयाख्यप्रदेशेषु
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पितृवचनपालनस्यावश्यकत्वे शिष्टाचारं प्रमाणयन्नाह-- श्रूयत इत्यादिभिः ।  
+गयेषु गयाभिधतीर्थप्रदेशेषु यजमानेन यागं कुर्वता गयेन तदभिधराजेन  
+पितृ़न्प्रति गीता कथिता श्रुतिः प्रमाणिकात्वेन वेदसदृशवचनविशेषः श्रूयते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+श्रूयत इत्यादि। पितृ़न् प्रतिपितृप्रीतिमुद्दिश्य अहं यक्ष्य इति सङ्कल्प्य गयायां पितृ़णां गतिं प्रति यजता यजमानेन यशस्विना गयेन पुरा गीता श्रूयते। हिः प्रसिद्धौ ॥ ११ ॥
+
+गयेनगयाख्येन। गयेषुगयाख्येषु प्रदेशेषुगो।
+
+पितृ़न् पातितदुद्देशकृतेष्टापूर्तादिना स्वर्गलोकं प्रापय्य रक्षतीत्यर्थःगो। व्युत्पत्त्यन्तरमाहपितृ़नितिति।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -634,6 +1002,16 @@ Quoting the sacred etymology of putra as the son who rescues his father from the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'A son is born his sire to free
+From Put's infernal pains:
+Hence, saviour of his father, he
+The name of Puttra gains.' [^gr2_2_107_p2_n1]
+
+[^gr2_2_107_p2_n1]: Put is the name of that region of hell to which men are doomed who leave no son to perform the funeral rites which are necessary to ensure the happiness of the departed. Putra, the common word for a son is said by the highest authority to be derived from Put and tra deliverer.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -681,6 +1059,24 @@ named as 'Putra'- 'he who delivers his ancestors from all dangers'"
 
 “Because a son rescues his father from the hell named Put (_punnāmno narakād yasmāt pitaraṃ trāyate sutaḥ_), therefore he is called a son (_putra iti proktaḥ_)—or else because a son protects his ancestors (_pitṝn yat pāti vā sutaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुन्नाम्नो नरकात्त्रायत इति पुत्रः । पितृ़न् पाति  
+तदुद्देशकृतेष्टापूर्त्तादिना स्वर्लोकं प्रापय्य रक्षतीत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पुन्नाम्नो नरकात् त्रायत इति पुत्रः पितृ़न् पाति पितृ़नुद्दिश्य कृतेष्टापूर्तादिना स्वर्लोकं प्रापय्य रक्षतीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु का सा श्रुतिरित्यत आह-- पुन्नाम्न इति । यस्माद्धेतोः  
+पुन्नाम्नस्तदभिधात् नरकात् पितरं यः सुतस्त्रायते तस्माद्धेतोः स पुत्र  
+इति प्रोक्तः सञ्ज्ञां प्राप्तः अत एव पितृ़न् सर्वतः पाति रक्षति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -690,6 +1086,18 @@ named as 'Putra'- 'he who delivers his ancestors from all dangers'"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus numerous sons are sought by prayer, 
+In Scripture trained with graces fair,
+
+That of the number one some day 
+May funeral rites at Gayá pay.
+
+The mighty saints who lived of old 
+This holy doctrine ever hold.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -733,6 +1141,26 @@ them, who is intimately connected will ocme to Gaya to perform a sacrifice."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Many sons endowed with noble virtues and wide scriptural learning ought to be desired (_eṣṭavyā bahavaḥ putrā guṇavanto bahu-śrutāḥ_), so that at least one among them all assembled together may journey to Gayā (_api kaścid gayāṃ vrajet_)!”
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एष्टव्या इति । बहवः पुत्रा एष्टव्याः प्राप्तव्याः । कुतः ? तेषामिति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एष्टव्या इति । गुणवन्तः सौशील्यादिगुणविशिष्टाः बहुश्रुताः  
+अनेकशास्त्रसम्पन्नाः बहवः पुत्राः एष्टव्या अभिकाङ्क्षणीयाः ।  
+तत्प्रयोजनमाह-- समवेतानां प्राप्तानां तेषां पुत्राणां मध्ये  
+कश्चित्पुत्रो गयां व्रजेत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गयां व्रजेदिति। गयांपितृमुक्तिपरमसाधनवृतगयाक्षेत्रे व्रजेत्, तदा मद्यत्नः सार्थो भवेदिति शेषः। इदं वचनं पितृत्राणं पुत्रेण कर्तव्यमित्यंशे सम्मतम् ॥ १३ ॥
+
+तेषां वै समवेतानांतत्समुदायमध्य इति यावत्।
 </details>
 </details>
 
@@ -787,6 +1215,29 @@ excellent of men! Therefore, save our father from hell.
 
 Thus, O delight of kings, were all the royal sages (_rājarṣayaḥ sarve_) firmly convinced (_pratītāḥ_); therefore, O foremost of men, O lord, rescue our father from hell (_trāhi pitaraṃ narakāt_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवम् उक्तप्रकारेण । प्रतीताः निश्चितवन्तः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अत एव सर्वे राजर्षयः । एवं प्रतीताः एवमुक्तप्रकारेण निश्चितवन्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । हे रघुनन्दन यतः सर्वे राजर्षय एवं प्रतीताः विश्वासं  
+प्राप्तास्तस्माद्धेतोः पितरं नरकात् जनापवादशब्दात् त्राहि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं सर्व इति। पितृरक्षका इत्यर्थः ॥ १४ ॥
+
+१रघुनन्दनच।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -796,6 +1247,18 @@ Thus, O delight of kings, were all the royal sages (_rājarṣayaḥ sarve_) fir
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, best of men, our sire release 
+From pains of hell, and give him peace.
+
+Now Bharat, to Ayodhya* speed, 
+The brave S'atrughna with thee lead.
+
+Take with thee all the twice-born men, 
+And please each lord and citizen.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -839,6 +1302,12 @@ and give joy to the people there."
 
 Go back to Ayodhyā, O heroic Bharata, accompanied by Śatrughna and together with all the twice-born Brāhmaṇas (_saha sarvair dvijātibhiḥ_), and gladden the subjects (_prakṛtīr anurañjaya_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रक्षणप्रकारमाह-- अयोध्यामिति । अयोध्यां गच्छ प्रकृतीः प्रजा उपरञ्जय  
+पालयेत्यर्थः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -856,6 +1325,15 @@ Contrasting Bharata’s rule over men beneath the royal parasol with his own sov
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I now, O King, without delay 
+To Dandak* wood will bend my way,
+
+And Lakshman and the Maithil dame 
+Will follow still, our path the same.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -899,6 +1377,32 @@ Lakshaman."
 
 Without delay (_avilambayan_), I too, O king, shall enter the Daṇḍaka forest (_pravekṣye daṇḍakāraṇyam_), accompanied by these two alone—by Vaidehī and by Lakṣmaṇa.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रवेक्ष्य इति । अहमपि अविलम्बयन् सन् दण्डकारण्यं प्रवेक्ष्ये
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रवेक्ष्ये दण्डकारण्यम् अहमप्यविलम्बयन्।
+
+आभ्यां तु सहितः, १राजन् वैदेह्या लक्ष्मणेन च ॥ १६ ॥
+
+त्वं राजा, भरत भव स्वयं नराणां
+
+वन्यानामहमपि राजराण्मृगाणाम्।
+
+गच्छ त्वं पुरवरमद्य सम्प्रहृष्टः
+
+संहृष्टस्त्वहमपि दण्डकान् प्रवेक्ष्ये ॥ १७ ॥
+
+राजराडिति पृथक्पदम्। राडिति सत्सू৷৷।ऽ इत्यादिना अनुपसर्गेऽपि क्विप्। मृगाणां राट्दुष्टभृगाणां शिक्षक इति यावत् ॥ १७ ॥
+
+१वीरच।
+
+अत्र मृगशब्देन तत्तुल्या मुनयो लक्ष्यन्ते। यद्वा भाविसुग्रीवरञ्जनवालिवधादी। बीजन्यासोऽयम्गो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -910,6 +1414,15 @@ Without delay (_avilambayan_), I too, O king, shall enter the Daṇḍaka forest
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now, Bharat, lord of men be thou, 
+And o'er Ayodhyá reign:
+
+The silvan world to me shall bow, 
+King of the wild domain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -961,6 +1474,25 @@ joy will enter Dankada Forest!"
 
 Do you yourself, O Bharata, become the king of men (_rājā narāṇām_), while I too shall be the sovereign king of the wild beasts of the forest (_vanyānām aham api rājarāṇ mṛgāṇām_); depart today joyfully for the foremost of cities, and I too shall joyfully enter the Daṇḍaka woods!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मृगाणां राजराट् भवामि मृगाणां रञ्जकः शिक्षकश्च भवामीत्यर्थः । अत्र  
+मृगशब्देन तत्तुल्या मुनयो लक्ष्यन्ते । यद्वा  
+भाविसुग्रीवरञ्जनवालिवधादीनां बीजन्यासोयम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भरतस्य राज्याधिपत्यमिव स्वस्य वनाधिपत्वं सम्पादयति त्वमित्यादि । मृगाणां राजराट् भवामि मृगाणां रञ्जकः शिक्षकश्च भवामीत्यर्थः । एतद्भाविसुग्रीवरञ्जनवालिवधादीनां बीजत्वेन प्रतिभाति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह-- त्वमिति द्वाभ्याम् । हे भरत त्वं नराणां राजा भव  
+राजराट् राजराजो ऽप्यहं मृगाणां राजा भवामीति शेषः, अतः सम्प्रहृष्टस्त्वं  
+पुरवरमयोध्यां गच्छ अहमपि दण्डकान् प्रवेक्ष्ये
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -972,6 +1504,21 @@ Do you yourself, O Bharata, become the king of men (_rājā narāṇām_), while
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Yea, let thy joyful steps be bent 
+To that fair town to-day,
+
+And I as happy and content, 
+To Dandak wood will stray.
+
+The white umbrella o'er thy brow 
+Its cooling shade shall throw:
+
+I to the shadow of the bough 
+And leafy trees will go.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1027,6 +1574,34 @@ forest-trees."
 
 Let the royal white parasol (_varṣatram_), warding off the scorching rays of the sun (_dinakara-bhāḥ prabādhamānam_), cast cool shade over your head (_chāyāṃ te karotu mūrdhni śītām_), O Bharata, while I too shall happily resort to the surpassing shade of these forest trees (_kānana-drumāṇām_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+छायामिति । वर्षत्रं छत्रम् । सुखी श्रयिष्य इति पाठः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+छायामिति । वर्षत्रं छत्रम् । दिनाकरभा इति द्वितीया बहुवचनम् । शीतां छायामित्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+छायामिति । हे भरत दिनकरभाः सूर्यतेजांसि प्रबाधमानं पराभावयमानं वर्षत्रं  
+छत्रं ते मूर्ध्नि शीतां छायां करोतु, एतेषां काननद्रुमाणां तां  
+शीतामतिशयनीं निबिडां छायामहमपि श्रयिष्ये
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शीतां छायामित्यन्वयः ॥ १८ ॥
+
+दिनकरभा इति द्वितीयाबहुवचनान्तम्।
+
+तामतिशयिनींछत्रच्छायाऽपेक्षयापि उत्तमां द्रुमच्छायाम्।
+
+१सुखंङ।, शनैःच।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1038,6 +1613,21 @@ Let the royal white parasol (_varṣatram_), warding off the scorching rays of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+S'atrughna, for wise plans renowned, 
+Shall still on thee attend;
+
+And Lakshman, ever faithful found, 
+Be my familiar friend.
+
+Let us his sons, O brother dear, 
+The path of right pursue,
+
+And keep the king we all revere 
+Still to his promise true.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1103,6 +1693,43 @@ promise. Do not get disappointed."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Wise Śatrughna (_śatrughnaḥ kuśala-matiḥ_) is your companion, while Saumitri is known as my chief friend (_mama viditaḥ pradhāna-mitram_); let all four of us foremost sons (_catvāras tanaya-varā vayam_), O Bharata, establish our lord the king in truth (_narendraṃ satyasthaṃ carāma_)—do not give way to despondency (_mā viṣādam_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शत्रुघ्न इति । चराम करवामेत्यर्थः
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमदयोध्याकाण्डे  
+सप्तोत्तरशततमः सर्गः ॥ १०७ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे पीता० अयोध्याकाण्ड०  
+सप्तोत्तरशततमः सर्गः ॥ १०७ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शत्रुघ्न इति । चराम करवामेत्यर्थः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायाम् अयोध्याकाण्डव्याख्यायां सप्तोत्तरशततमः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शत्रुघ्न इति । अतुलमतिः शत्रुघ्नस्ते तव सहायो ऽस्तु, विदितः प्रसिद्धः  
+सौमित्रिः मम प्रधानमित्रमस्तु, अतः हे भरत चत्वारस्तनयवराः पुत्रोत्तमाः  
+वयं नरेन्द्रं पितरं सत्यस्थं सत्यप्रतिज्ञत्वं चराम प्रापयाम अतः मा विषीद
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावयोध्याकाण्डे  
+सप्तोत्तरशततमः सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये अयोध्याकाण्डे सप्तोत्तरशततमः सर्गः ॥
+
+नरेन्द्रं सत्यस्थं चराम, विधौ लोट्, सम्पादयाम। मा विषादं चराम। धैर्य(१९)मानः सर्गः ॥ १९ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायां अयोध्याकाण्डे सप्तोत्तरशततमः सर्गः
 </details>
 </details>
 

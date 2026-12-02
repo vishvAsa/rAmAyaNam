@@ -61,6 +61,11 @@ The Gandharva Grāmaṇī gives his radiant daughter Devavatī in marriage to th
 
 **2:** —whose daughter named Devavatī was like a second Śrī (_dvitīyā śrīr ivātmajā_), renowned throughout the three worlds and graced with beauty and youth (_rūpa-yauvana-śālinī_)—bestowed her righteously upon Sukeśa (_dharmeṇa dadau_), as though conferring the very fortune of the Rākṣasas (_rakṣaḥ-śriyam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुकेशमित्यादि सार्धंद्वयं । वरलब्धं लब्धवरं । गन्धर्व आसीत् स तं सुकेशं दृष्ट्वा तस्मै सुकेशाय ददावित्यन्वयः । रक्षः श्रियं राक्षसश्रियम् ॥ १-३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -92,6 +97,11 @@ The Gandharva Grāmaṇī gives his radiant daughter Devavatī in marriage to th
 
 Having obtained that beloved husband whose sovereignty was forged by a divine boon (_vara-dāna-kṛtaiśvaryam_), Devavatī was filled with joy (_tuṣṭā_), like a pauper upon gaining wealth (_dhanaṃ prāpyeva nirdhanaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वरदानेन कृतमैश्वर्यं यस्य तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -122,6 +132,16 @@ Having obtained that beloved husband whose sovereignty was forged by a divine bo
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 United with her, that night-roamer (_rajanīcaraḥ_) shone resplendent like a great elephant sprung from the quarter-elephant Añjana (_añjanād abhiniṣkrāntaḥ_) accompanied by his mate (_kareṇveva_); and upon Devavatī, O Rāghava, Sukeśa begot offspring—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अञ्जनादञ्जनाख्यदिग्गजादभिनिष्क्रान्त उत्पन्नः । किं जनयामासेत्यत्राह—त्रीन्पुत्रानजनयामासेति । ऽतान्पुत्रान्ऽ इति पाठान्तरम् । तान्प्रसिद्धान्वक्ष्यमाणान्वेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अञ्जनादञ्जनाख्यगजात् अभिनिष्क्रान्तः उत्पन्नः महागजः करेण्वेव रराज ॥ ४-६ ॥
 </details>
 </details>
 
@@ -381,6 +401,16 @@ Growing swiftly like unchecked maladies, Sukeśa's three sons ascend Mount Meru 
 
 Those three sons of Sukeśa, radiant as the three sacrificial fires (_tretāgni-sama-tejasaḥ_), waxed strong there like diseases left unchecked (_vyādhayopekṣitā iva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्त्रा इव । उत्साहप्रभुमन्त्रशक्तिमयास्त्रिमन्त्रास्त्रिवेदाश्च । आमयत्रयं वातपित्तश्लेष्मरूपम् । अत्रोपमाचतुष्टये स्थिरत्वतेजस्वित्वापरिमितसामर्थ्यहिंसकत्वानि साधारणधर्माः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्रयो लोका इत्यादि श्लोकद्वयं । त्रयो मन्त्राः उत्साहप्रभुमन्त्रशक्तयः । त्रयो वेदा वा । त्रय आमयाः वातपित्तश्लेष्मरूपाः । त्रेताग्निसमवर्चस इति तेजोतिशय उक्तः । पूर्वसाहत्यप्रधानात् (१) । व्याधयोपेक्षिता इति संधिरार्षः ॥ ७-१३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -617,6 +647,16 @@ _________________
 
 **15:** Having obtained that boon, O Rāma, all those night-roamers (_rātriṃcarāḥ_) thereupon began oppressing gods and Asuras alike (_surāsurān prabādhante_), rendered utterly fearless by the grant of the boon (_vara-dāna-sunirbhayāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिशसे ददासि । अजेया जेतुमदर्हाः । प्रभविष्णवः । यणार्षः । प्रभव इति यावत् । परस्परमनुव्रताः, अनुरक्ताश्च भवामेत्यनुकर्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रभविष्ण्वः यणार्षः । अनुव्रताः । अनुरक्ताश्च भवामेत्यनुकर्षः ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -647,6 +687,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Harassed and slain by them (_tair vadhyamānāḥ_), the thirty gods together with throngs of sages and Cāraṇas (_sarṣi-saṅghāḥ sacāraṇāḥ_) found no protector (_trātāraṃ nādhigacchanti_), like mortals plunged into hell (_nirayasthā yathā narāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ब्रह्मलोकाय तं प्राप्तुम् । ब्राह्मणवत्सलः । तेषां स्वमुखजत्वाज्ज्येष्ठत्वाच्च तेषु वात्सल्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ब्रह्मलोकाय ब्रह्मलोकं गन्तुं । तुमर्थ-इत्यादिना चतुर्थी ॥ १५-२१ ॥
 </details>
 </details>
 
@@ -791,6 +841,16 @@ When the Rākṣasas ask for a palace rivaling Śiva's upon Himavat, Meru, or Ma
 
 **21:** “Upon the shore of the southern ocean (_dakṣiṇasyodadhes tīre_) stands a mountain named Trikūṭa (_trikūṭo nāma parvataḥ_); and there too stands a second mountain like it, named Suvela (_suvela iti_), O noblest ones (_sattamāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ओजस्तेजोबलवताम्, अतएव महतां देवानां भवानेवात्मतेजसात्मसामर्थ्येन गृहकर्ता स त्वमस्माकमपि हृदये-
+
+वरलब्धं लब्धवरम् ।  
+७ ॥ व्याधयोपेक्षिता इव । उपेक्षिता अचिकित्सिता व्याधय इवेत्यर्थः । संधिरा पिएचे ओफ़् दिर्त्:र्षः ।  
+१७ ॥ अथ ते माल्यवदादयः । अव्ययं चिरजीविनम् ।  
+द्वितीयः । तत्सदृश इत्यर्थः । मध्यमे शिखर इति संबन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -902,6 +962,16 @@ Assured of invincibility in Laṅkā, Mālyavān, Sumālī, and Mālin settle th
 
 **26:** Hearing those words of Viśvakarman (_viśvakarma-vacaḥ śrutvā_), those foremost of Rākṣasas (_rākṣasottamāḥ_), attended by thousands of followers (_sahasrānucarā bhūtvā_), went thither and took up residence in that city (_tām avasan purīm_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शकुनैरपि दुष्प्रापे इत्यत्र हेतुः - टङ्कच्छिन्नचतुर्दिशि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दक्षिणस्येत्यादि सार्धत्रयम् ॥ अम्बुदसन्निभे मेघसमानरूपे मध्यमे शिखरे । शकुनैरपि दुष्प्राप इत्यत्र हेतुः टङ्कच्छिन्नचतुर्दिशीति ॥ २२-२५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -932,6 +1002,16 @@ Assured of invincibility in Laṅkā, Mālyavān, Sumālī, and Mālin settle th
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having reached Laṅkā, furnished with sturdy ramparts and moats (_dṛḍha-prākāra-parikhām_) and filled with hundreds of golden mansions (_haimair gṛha-śatair vṛtām_), those night-roamers dwelt there in great joy (_hṛṣṭā nyavasan_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अमरावतीं समासाद्येति नवाक्षरपादतार्षी ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अमरावतीं समासाद्येति पदवशाक्षराधिक्यम् ॥ २६ ॥
 </details>
 </details>
 
@@ -994,6 +1074,16 @@ At that very time, O Rāghava, living as she pleased (_yathākāmam_), there was
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 She had a triad of daughters (_kanyā-trayam_) whose splendor matched Intelligence, Fortune, and Fame (_dhī-śrī-kīrti-sama-dyuti_); in order of seniority (_jyeṣṭha-krameṇa_), that non-Rākṣasa mother (_arākṣasī_) bestowed them upon those Rākṣasas—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सहस्रमनेकेऽनुचरा येषां ते सहस्रानुचराः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सहस्रमनेके अनुचरा येषां ते सहस्रानुचराः ॥ २७-२९ ॥
 </details>
 </details>
 
@@ -1082,6 +1172,16 @@ _________________
 
 **32:** —sported joyfully with their consorts (_cikrīḍuḥ saha bhāryābhiḥ_), like immortals with Apsarases (_apsarobhir ivāmarāḥ_). Now Mālyavān&#x27;s wife was the fair Sundarī by name (_sundarī nāma sundarī_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अराक्षसी राक्षसजातिभिन्ना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अराक्षसी राक्षसजातिव्यतिरिक्ता ॥ ३०-३१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1112,6 +1212,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Learn now (_nibodha tat_) what offspring he begot upon her (_tasyāṃ janayām āsa_): Vajramuṣṭi, Virūpākṣa, and the Rākṣasa Durmukha,
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मात्रा दत्ताः । मात्रा नर्मदयेच्छया दत्ता इत्यर्थः । भगदैवतं नक्षत्रमुत्तराफाल्गुनी ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भगदैवतनक्षत्रमुत्तरफल्गुनी ॥ ३२-४० ॥
 </details>
 </details>
 
@@ -1373,6 +1483,11 @@ _________________
 
 Wandering the world (_jagad bhramantaḥ_), unapproachable as the wind (_anilavad durāsadāḥ_), rivaling Death himself in fiery might in battle (_raṇeṣu mṛtyu-pratimāna-tejasaḥ_), and exceedingly arrogant through the grant of their boon (_vara-pradānād atigarvitāḥ_), they ever proved the destroyers of sacrificial rites (_kratu-kriyāṇāṃ praśamaṅkarāḥ sadā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वक्षी मधुरदृग्युताक्षी । यक्षीवरा यक्षीश्रेष्ठा तयोपमीयते सा यक्षीवरोपमा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1425,6 +1540,16 @@ _________________
 <details><summary>अनुवाद (कन्नड)</summary>
 
 अनल, अनिल, हर मत्तु सम्पाति हीगॆ नाल्वरु निशाचर मालिय पुत्ररागिद्दरु. इवरु ईग विभीषणन मन्त्रिगळागिद्दारॆ.॥45॥
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मालेयाः । ऽइतश्चानिञःऽ इति ढक् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मालेया इति । इतश्च इति ढक् ॥ ४१-४२ ॥
 </details>
 </details>
 
@@ -1494,6 +1619,19 @@ _________________
 <details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
 
 श्रीवाल्मीकि विरचित आर्षरामायण आदिकाव्यद उत्तरकाण्डदल्लि ऐदनॆय सर्ग पूर्णवायितु. ॥5॥
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रशमंकरा इत्यार्षः खच् ।
+
+प्सितं गृहं कुर्विति संबन्धः ।  
+इति श्रीरामाभिराम श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे पञ्चमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रशमंकराइत्यार्षः खचू ॥ ४३ ॥
 </details>
 </details>
 

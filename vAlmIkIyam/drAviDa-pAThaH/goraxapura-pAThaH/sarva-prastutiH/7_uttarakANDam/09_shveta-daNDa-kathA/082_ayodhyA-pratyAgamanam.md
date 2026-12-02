@@ -121,6 +121,16 @@ _________________
 
 For him Agastya prepared richly endowed tubers and roots, as well as divine herbs (_bahu-guṇaṃ kanda-mūlaṃ tathauṣadhim_), and pure grains beginning with _śāli_ rice (_śālyādīni pavitrāṇi_) for his meal (_bhojanārtham akalpayat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कन्दमूलं कन्दरूपं मूलम् । औषधं जरापलितघ्नं दिव्यौषधम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कन्दमूलं कन्दरूपं मूलं कन्दमूलं । तथा ओषधिं दिव्यौषधिरूपं । जरापलितघ्नमित्यर्थः । एवं बहुगुणप्रयोजनार्थं ददौ । भोजनार्थं तु शालिपवित्राणि पवित्रशाल्यन्नानीत्यर्थः ॥ ३-४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -188,6 +198,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Rising at dawn (_prabhāte kālyam utthāya_) and performing his morning rites (_kṛtvā ’ ’hnikam_), that subduer of foes, foremost of the Raghus, approached the sage in order to depart (_ṛṣiṃ samupacakrāma gamanāya_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रभात उत्थाय काल्यं प्रातःकालिकमाह्निकं कृत्वा गमनायानुज्ञां ग्रहीतुमृषिं तत्समीपं समुपचक्राम जगाम ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+काल्यं प्रातः-कालिकमाह्निकं कृत्वा । गमनायेति । गमनानुज्ञार्थमित्यर्थः ॥ ५-६ ॥
 </details>
 </details>
 
@@ -265,6 +285,16 @@ _________________
 
 “‘Blessed am I and favored am I (_dhanyo ’smy anugṛhīto ’smi_) by the sight of your great-souled self (_darśanena mahātmanaḥ_); and I shall come again to behold you here (_draṣṭuṃ caivāgamiṣyāmi_) for the purification of myself (_pāvanārtham ihātmanaḥ_).’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आगमिष्यामि । अतःपरमपि यदाकाङ्क्षा भविष्यतीति शेषः । महात्मनः सकाशादात्मनः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आगमिष्यामीति । अतःपरमपि यदाऽऽकाङ्क्षा तदा आमनः पावनार्थमागमिष्यामीत्युक्तवानित्यर्थः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -298,6 +328,35 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “As Kākutstha spoke these words of wondrous import (_vākyam adbhuta-darśanam_), the ascetic rich in austerity, whose eye is dharma (_dharma-netras tapodhanaḥ_), spoke in supreme delight (_uvāca parama-prītaḥ_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ निर्जनं वनं कथं तपसे प्रविष्ट इत्यस्योत्तरमाह—स तथेति । वासप्रयोजनमाह—सुसमाहिता । शोभनसमाधिमती भूत्वेत्यर्थः । समाध्यनुष्ठाने निमित्तमाह—दुर्मेधे इति । यस्माद्दण्डधर्षणसहिष्णुर्दुर्मतिरस्रि, अतस्तत्पापनिवृत्तये समाधिरावश्यक इति भावः ।  
+१३ ॥ पांसुवर्षे कथं वासस्तत्राह—इदमिति ।  
+१४ ॥ ये सत्त्वाः पशुपक्ष्यादयो वासमेष्यन्ति । सप्तरात्रमध्येऽपीति शेषः । एवं चोशनोऽनुग्रहेण सरःप्रदेशस्य सुखावात्वादत्र तपसे प्रविष्ट इति भावः ।  
+१७ ॥ तस्यासौ । व्यत्ययात्षष्ठी । सोऽसावित्यर्थः । विन्ध्यशैवलयोः । मध्ये इति शेषः ।  
+१८ ॥ सहिते पूर्णधर्मपूर्णसौख्यसहिते कृते कृतयुगे तेन राज्ञा वैधर्म्ये धर्मवैपरीत्ये कृते सति यो ब्रह्मर्षिणा शप्तः सोऽसावित्यन्वयः ।  
+२१ ॥ कृतोदकाः कृतस्नानादिकर्माणः । स रविर्रह्मवित्तमैः सहितैस्तीर्थसमीपे संगतैरभ्यस्तं ब्राह्मणं ब्राह्मणपठितोपनिषद्वोधितज्ञानाभ्यासं तल्लक्षणां पूजां प्राप्येति शेषः । रविरस्तं गतः ।  
+२२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्ड एकाशीतितमः सर्गः ।  
+ऋषेरिति ।  
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्य उत्तरकाण्डे द्व्यशीतितमः सर्गः ।  
+पावनार्थमित्यर्थः ।  
+तथा वदत्यात्मनः पावनार्थं गमिष्यामीति वदति । परमप्रीतः । एवं विनयवचनादिति शेषः । धर्मो योगधर्मो नेत्रं सर्वज्ञानसाधनं चक्षुर्यस्य सः ।  
+९ ॥ ये त्वां पश्यन्ति । चित्ते स्वतत्त्वब्रह्मतया पश्यन्तीत्यर्थः । तव लीलावतारमूर्तिं विष्णुत्वेन चक्षुषा च ये पश्यन्तीत्यर्थः । ते पाविताः । त्वद्ध्यानदर्शनाभ्यामिति शेषः । अत एव देहान्ते स्वर्गभूताः परमपदं वा स्वर्गं प्राप्ताः, अतएव ते सर्वदैवतैः पूज्याः । एवमनुकूलदृष्टेः फलमुक्तम् ।  
+१० ॥ अथ प्रतिकूलदृष्टेस्तदाह—ये चेति । प्राणिन इति सामान्योक्त्या तपःप्रभावे सत्यापि त्वद्वेषमात्रेण निरयगामितोक्ता । परं तु ते सद्यस्तत्क्षणमेव निरयगामिन इत्युक्त्या कालान्तरे तादृशरीयापि त्वद्दर्शनमाहात्म्यात्ते स्वर्गमोक्षभाज इति सूचितम् ।  
+११ ॥ ईदृशः सकलकल्याणगुणः परमानन्दरूपः सर्वदेहिनां पावनोऽसि, अतः कालान्तरे त्वां कथयन्तस्त्वच्चरितं कीर्तयन्तोऽपि सिद्धिं ब्रह्मतारूपां चित्तशुद्धिद्वारा एष्यन्ति प्राप्स्यन्ति । किं च ईदृशस्त्वं पावन इतरविलक्षणपावनत्वस्वभावः । ये त्वां रागद्वेषकामभयान्यतमैरापि कथयन्तस्ते सिद्धिं मोक्षं गमिष्यन्ति ।  
+१२ ॥ रिष्टं दुःखम् । अरिष्टं सुखम् । गतिः स्वर्गादिगतिसाधनम् ।  
+१३ ॥ प्रग्रह उद्यतबाहुः ।  
+१७ ॥ मध्यकक्षाम् । प्राप्येति शेषः ।  
+१८ ॥ विसृज्य स्वरहितं कृत्वा । विसर्जायित्वा । कुबेरं वहेत्यनुज्ञाय ।  
+१९ ॥ शब्दापयत । दौवारिकेणाह्वयस्वेत्यर्थः । बहुवचनमार्षम् । आह्वानं कारयेत्यर्थः ।  
+२० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे त्र्यशीतितमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परमप्रीत इति । एवं विनयवचनादिति शेषः । धर्मनेत्र इति । धर्मो नेत्रं ज्ञानसाधनं यस्य स तथा ॥ ८-९ ॥
 </details>
 </details>
 
@@ -366,6 +425,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Whosoever behold you, O Rāma, even for a single moment (_muhūrtam api rāma tvāṃ ye ca paśyanti kecana_), purified and raised to heaven (_pāvitāḥ svarga-bhūtāś ca_), become worthy of worship by all the gods (_pūjyās te sarva-daivataiḥ_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वर्गभूताः स्वर्गं प्राप्ताः ॥ १०-११ ॥
 </details>
 </details>
 
@@ -443,6 +507,11 @@ _________________
 
 “‘Such a purifier of all embodied beings are you, O foremost of the Raghus (_īdṛśas tvaṃ raghu-śreṣṭha pāvanaḥ sarva-dehinām_); even those who merely recount your story on earth (_bhuvi tvāṃ kathayanto ’pi_) shall attain supreme perfection, O Rāghava (_siddhim eṣyanti rāghava_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सिद्धिं परमं तत्त्वं ब्रह्मभावम् ॥ १२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -477,6 +546,11 @@ _________________
 
 “‘Go now, unperturbed, along an auspicious path free from fear on every side (_gaccha cāriṣṭam avyāgraḥ panthānam akutobhayam_); govern the kingdom in righteousness (_praśādhi rājyaṃ dharmeṇa_), for you alone are the refuge of the world (_gatir hi jagato bhavān_)!’”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अरिष्टं सुखम् ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -510,6 +584,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thus addressed by the sage (_evam uktas tu muninā_), the wise king, joining his palms with arms uplifted (_prāñjaliḥ pragraho nṛpaḥ_), bowed in salutation to that sage rich in merit (_abhyavādayata ... tam ṛṣiṃ puṇya-śālinam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रग्रहः उद्यतबाहुः ॥ १४-१७ ॥
 </details>
 </details>
 
@@ -650,6 +729,11 @@ _________________
 
 Then, when midday had arrived (_tato ’rdha-divase prāpte_), honored from every quarter (_pūjyamānas tatas tataḥ_), Kākutstha reached Ayodhyā and descended into the middle courtyard (_ayodhyāṃ prāpya ... madhya-kakṣyām avāruhat_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मध्यकक्ष्यां प्राप्येति शेषः ॥ १८-१९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -730,6 +814,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Rāma spoke these words to the doorkeeper stationed in the inner courtyard (_kakṣāntara-vinikṣiptaṃ dvāssthaṃ rāmo ’bravīd vacaḥ_): “Go to Lakṣmaṇa and Bharata, those two of swift stride (_tau laghu-vikramau_), announce my arrival (_mamāgamanam ākhyāya_), and summon them without delay (_śabdāpayata mā ciram_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विनिक्षिप्तं योजितमिति यावत् । शब्दापयतेति पुगार्षः । आत्मानं शब्दवन्तं कुर्वित्यर्थः । बहुवचनमार्षम् ॥ २० ॥
 </details>
 </details>
 

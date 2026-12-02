@@ -41,6 +41,12 @@ Impelled by Rāvaṇa, the seven fire-bright sons of his ministers ride forth in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Forth went the seven in brave attire,
+In glory brilliant as the fire.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततस्ते राक्षसेन्द्रेण चोदिता मन्त्रिणः सुताः ।  
@@ -65,6 +71,23 @@ _________________
 
 Then, impelled by the Lord of the Rākṣasas (_coditā rākṣasendreṇa_), those seven sons of the ministers (_mantriṇaḥ sutāḥ sapta_), radiant as fire (_saptārci-varcasaḥ_), issued forth from that palace.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । सप्तार्चिवर्चसः अर्चीति इकारान्तत्वमार्षम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रावणाज्ञापितामात्यपुत्राणां वृत्तान्तमाह तत इत्यादिभिः । अर्चिवर्चसः  
+वह्नितुल्यतेजसः महान्तः बलपरीवाराः येषां ते कृतास्त्राः  
+शिक्षितास्त्रशस्त्राः ते एव अस्त्रविदः तेषां मध्ये श्रेष्ठाः  
+परस्परजयैषिणः अहमहमिकया स्वस्वविजयाकाङ्क्षिणः चापानि विस्फारयन्तः अत एव  
+तडित्वन्तो ऽम्बुदा इव मन्त्रिणः सप्तसुताः हेमजालपरिक्षिप्तैः ध्वजवद्भिः  
+विशेषध्वजविशिष्टैः पताकिभिः पताकाविशिष्टैः तोयदस्वननिर्घोषैः  
+तोयदस्वनसदृशस्वनविशिष्टैः वाजियुक्तैः रथैः भवनान्निर्ययुः ।  
+चतुर्णामेकत्रान्वयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -74,6 +97,15 @@ Then, impelled by the Lord of the Rākṣasas (_coditā rākṣasendreṇa_), th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Impetuous chiefs with massive bows,
+The quellers of a host of foes:
+
+Trained from their youth in martial lore, 
+And masters of the arms they bore:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -94,6 +126,24 @@ _________________
 
 Attended by a vast army (_mahad-bala-parīvārāḥ_), bearing bows and possessing great strength, they were accomplished in missiles, the foremost of masters of missiles (_kṛtāstrāstra-vidāṃ śreṣṭhāḥ_), and eager to excel one another in victory (_paraspara-jayaiṣiṇaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कृतास्त्राः शिक्षितास्त्राः । आर्षः सन्धिः । कृतास्त्राणामस्त्रविदां च श्रेष्ठा इति वा । ज्ञानशिक्षे उभे अप्येषां स्त इति भावः । परस्परजयैषिणः प्रत्येकं हनुमज्जयैषिण इत्यर्थः ।  
+कृतास्त्रास्त्रविदां श्रेष्ठाः कृतास्त्राणाम् अस्त्रविदां च श्रेष्ठाः । परस्परजयैषिणः अहमहमिकया परस्परोत्कर्षापेक्षाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कृतास्त्राः शिक्षिताश्त्राः । आर्षः सन्धिः । कृतास्त्राणामस्त्रविदां च  
+श्रेष्ठा इति वा । ज्ञानसिक्षे उभे अप्येषां स्त इति भावः । परस्परजयैषिणः  
+प्रत्यकं हनुमज्जयैषिण इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कृतास्त्रास्त्रविदां श्रेष्ठाः कृतास्त्राणाम् अस्त्रविदां च श्रेष्ठाः । परस्पर ज्यैषिणः अहमहमिकया परस्परोत्कर्षापेक्षिण इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -105,6 +155,15 @@ Attended by a vast army (_mahad-bala-parīvārāḥ_), bearing bows and possessi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each emulous and fiercely bold, 
+And banners wrought with glittering gold
+
+Waved o'er their chariots, drawn at speed 
+By coursers of the noblest breed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -167,6 +226,19 @@ their bows inlaid with refined gold and looking colourful like clouds accompanie
 
 **4:** —those warriors of boundless valor, rejoicing (_saṃhṛṣṭāḥ_), twanged their bows variegated with refined gold (_tapta-kāñcana-citrāṇi cāpāni_), looking like clouds flashing with lightning (_taḍidvanta ivāmbudāḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हेमजालपरिक्षिप्तैः सुवर्णजालविनिर्मितैः । स्वासाधारणचिह्नयुक्तं ध्वजम् । केवलचित्रवस्त्रालं कृता पताका । तोयदस्वननिर्घोषैः तोयदस्वनतुल्यनिर्घोषवद्भिः ॥ ३-८ ॥ खरा उच्यन्ते ॥ १७-२० ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकायां सुन्दरकाण्डव्याख्यायां चतुश्चत्वारिंशः सर्गः ।  
+सप्तार्चिवर्चसः सप्तार्चाः प्रतिमारूपाः काली कराली इत्याद्याः अस्य सन्तीति सप्तार्ची वह्निः, तद्वद्वर्चो येषां ते तथा । यद्वा इकारान्तोऽर्चिशब्दोऽर्चिःशब्दपर्यायः । सप्त अर्चयोऽर्चीषि शिखा यस्य सोऽग्निः । “अर्चिर्मयूखशिखयोः” इति विश्वः । इकारान्तोऽप्यस्ति । “अग्नेर्जाजन्ते अर्चयः” इतीति मानुदीक्षितलेखात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हेमजालपरिक्षिप्तैः सुवर्णजालविनिर्मितैः । स्वसाधारणचिह्नयुक्तं ध्वजम् ।  
+केवलचित्रवस्त्रालभ्कृता पताका । तोयदस्वननिर्घोषैः  
+तोयदस्वनतुल्यनिर्घोषवद्भिः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -222,6 +294,13 @@ relatives and friends were tormented with grief.
 
 Thereupon, learning that the Kiṅkaras had been slain (_viditvā kiṃkarān hatān_), their mothers (_jananyas tāḥ_), together with their kinsfolk and friends (_sabāndhava-suhṛj-janāḥ_), became bewildered with grief (_śoka-sambhrāntāḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सिंहावलोकनन्यायेन निहतकिंकरगृहवृत्तान्तमाह जनन्य इति । तेषां पूर्वं  
+निहतकिंकराभिधरक्षसां सबान्धवसुहृज्जनाः जनन्यः किंकरान् हतान् विदित्वा  
+शोकसंभ्रान्ताः बभूवुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -231,6 +310,12 @@ Thereupon, learning that the Kiṅkaras had been slain (_viditvā kiṃkarān ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On through the ruins of the grove 
+At Hannmán they fiercely drove,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -274,6 +359,12 @@ who was ready for battle and who stood on the archy gate-way motionless.
 
 Out of mutual rivalry (_paraspara-saṃgharṣāt_), those warriors decked in ornaments of refined gold (_tapta-kāñcana-bhūṣaṇāḥ_) rushed upon Hanūmān, who stood poised upon the archway (_toraṇastham avasthitam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रकृतमाह ते इति । परस्परसंघर्षाः अग्निमस्वस्वयुद्धविषयकेच्छावन्तः ते  
+मन्त्रिसुताः हनूमन्तमभिपेतुः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -291,6 +382,15 @@ Enveloped in arrow-showers like a mountain in rain, Hanūmān dodges the ministe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And from the ponderous bows they strained 
+A shower of deadly arrows rained.
+
+Then scarce was seen the Vánar's form 
+Enveloped in the arrowy storm.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -337,6 +437,12 @@ discharging a shower of arrows, moved in different directions resembling rainy c
 
 Pouring forth a shower of arrows (_sṛjanto bāṇa-vṛṣṭim_) and thundering with the roar of their chariots (_ratha-garjita-niḥsvanāḥ_), those Rākṣasa-clouds (_nairṛtāmbudāḥ_) coursed about like rain-clouds in the monsoon season (_prāvṛṭ-kāla ivāmbhodāḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सृजन्त इति । प्रावृट्काले अम्भोदाः जलबिन्दुमोचकाः मेघा इव बाणवृष्टिं  
+सृजन्तः रथगर्जितनिःस्वनाः नैऋताम्बुदाः अम्बुदसदृशनैऋताः विचेरुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -346,6 +452,12 @@ Pouring forth a shower of arrows (_sṛjanto bāṇa-vṛṣṭim_) and thunderi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+So stands half veiled the Mountains' King 
+When rainy clouds about him cling.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -390,6 +502,12 @@ is concealed by incessant showers.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Covered over by those showers of arrows (_avakīrṇas tābhiḥ śara-vṛṣṭibhiḥ_), Hanūmān had his form concealed (_abhavat saṃvṛtākāraḥ_), like the king of mountains veiled by showers of rain (_śailarāḍ iva vṛṣṭibhiḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अवकीर्ण इति । ताभिः नैऋतपातिताभिः शरवृष्टिभिः अवकीर्णः आच्छन्नः हनूमान्  
+वृष्टिभिः संवृताकारः शैलराडिव अभवत्
 </details>
 </details>
 
@@ -446,6 +564,23 @@ chariots of those virile demons, useless.
 
 Coursing through the cloudless sky (_vicaran vimale &#x27;mbare_), that swift-moving Vānara (_āśucaraḥ kapiḥ_) eluded their arrows (_śarān vañcayāmāsa_) as well as the onrushing speed of those heroes&#x27; chariots (_ratha-vegāṃś ca vīrāṇām_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वेगं संहारोद्योगम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स शरान् मोघयामास, यथा शराः स्वस्मिन्न पतन्ति तथा चकारेत्यर्थः । रथवेगं च  
+मोघयामासेत्यन्वयः । यथा रथवेगास्स्वप्रहाराय न भवन्ति तथा समचरदित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । आशुचरः स हनूमान् तेषां रक्षसां शरान् रथवेगांश्च अम्बरे विचरन्  
+सन् वञ्चयामास स्वकर्मकस्पर्शरहितान् चकार
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -455,6 +590,20 @@ Coursing through the cloudless sky (_vicaran vimale &#x27;mbare_), that swift-mo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+By nimble turn, by rapid bound 
+He shunned the shafts that rained around,
+
+Eluding, as in air he rose. The rushing chariots of his foes,
+
+The mighty Vánar undismayed 
+Amid his archer foemen played,
+
+As plays the frolic wind on high 
+Mid bow-armed clouds that fill the sky,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -498,6 +647,12 @@ of Wind, playing with clouds brandishing a rain bow.
 
 Sporting in the sky with those bow-wielders (_krīḍan dhanuṣmadbhir vyomni_), that hero shone forth just as the mighty Wind-god (_mārutaḥ prabhuḥ_) sports in the sky with rainbow-decked clouds (_dhanuṣmadbhir meghaiḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । धनुष्मद्भिस्तैः राक्षसैः व्योम्नि क्रीडन् स हनूमान् धनुष्मद्भिः  
+इन्द्रचापविशिष्टैर्मेघैरम्बरे प्रभुर्मारुत इव प्रकाशते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -507,6 +662,15 @@ Sporting in the sky with those bow-wielders (_krīḍan dhanuṣmadbhir vyomni_)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He raised a mighty roar and yell 
+That fear on all the army fell,
+
+And then, his warrior soul aglow 
+With fury, rushed upon the foe,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -550,6 +714,11 @@ those demons.
 
 Uttering a dreadful roar (_kṛtvā ninadaṃ ghoram_) and terrifying that great army (_trāsayaṃs tāṃ mahācamūm_), the valiant Hanūmān made a furious onslaught (_cakāra vegam_) among those Rākṣasas.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स प्रसिद्धो हनूमान् महाचमूं त्रासयन् सन् तेषु रक्षःसु वेगं चकार
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -559,6 +728,12 @@ Uttering a dreadful roar (_kṛtvā ninadaṃ ghoram_) and terrifying that great
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Some with his open hand he beat 
+To death and trampled with his feet;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -585,6 +760,17 @@ _________________
 
 That tormentor of foes (_paraṃtapaḥ_) struck down some with the palm of his hand (_talenābhihanat kāṃścit_), some with his feet, battered some with his fists (_muṣṭibhiś cāhanat_), and tore some apart with his claws (_nakhaiḥ kāṃścid vyadārayat_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पादैः कांश्चिदिति बहुवचनं वानराणां द्विपात्सु चतुष्पात्सु च ग्रहणात् ॥ १२-१४ ॥ नीडं ध्वजा वयवविशेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तलेनेति । परंतपो हनूमान् कांश्चित् राक्षसान् तलेन अभिहनत् अभ्यहन्  
+कांश्चिच्च मुष्टिभिः अहनत् अहन् कांश्चित् नखैर्व्यदारयत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -602,6 +788,18 @@ Crushing the remaining warriors with his chest, thighs, and terrifying roar whil
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Some with fierce nails he rent and slew, 
+And others with his fists o'erthrew;
+
+Some with his legs, as on he rushed, 
+Some with his bulky chest he crushed:
+
+While some struck senseless by his roar 
+Dropped on the ground and breathed no more.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -663,6 +861,11 @@ itself on the ground, just by the roar made by Hanuma.
 
 Some he crushed with his chest (_pramamāthorasā kāṃścit_), and others with his thighs (_ūrubhyām aparān api_); and some fell down upon the ground right there by his roar alone (_tasyaiva nādena_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रममाथेति । कांश्चित् ऊरुभ्यां प्रममाथ केचिन्नादेन भुवि पतिताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -672,6 +875,12 @@ Some he crushed with his chest (_pramamāthorasā kāṃścit_), and others with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The remnant, seized with sudden dread, 
+Turned from the grove and wildly fled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -715,6 +924,12 @@ with fear, fled in ten different directions.
 
 Then, when those [seven ministers&#x27; sons] had perished (_teṣv avasanneṣu_) and fallen upon the ground (_bhūmau nipatiteṣu ca_), that entire army, afflicted with terror (_bhayārditam_), fled toward the ten directions (_diśo daśa_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । तेषु अमात्यपुत्रेषु अवपन्नेषु विहिंसितेषु अत एव भूमौ निपतितेषु  
+सत्सु तत्सैन्यं दशदिशो ऽगमत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -724,6 +939,12 @@ Then, when those [seven ministers&#x27; sons] had perished (_teṣv avasanneṣu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The trampled earth was thickly strown 
+With steed and car and flag o'erthrown,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -770,6 +991,18 @@ earth was filled with chariots which had their seats, banners and canopies broke
 
 The elephants trumpeted discordantly (_vinedur visvaraṃ nāgāḥ_), the steeds fell upon the ground (_nipetur bhuvi vājinaḥ_), and the earth became strewn with chariots whose interiors, standards, and parasols were shattered (_bhagna-nīḍa-dhvaja-cchatraiḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विनेदुरिति । नीडो रथावयवविशेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विनेदुरिति । नागाः गजाः विस्वरं यथा भवति तथा विनेदुः वाजिनो भुवि निपेतुः  
+भग्नानि नीडध्वजच्छत्राणि येषां तैः रथैः कीर्णा व्याप्ता भूरभवत् तत्र  
+नीडं रविस्थितिस्थानम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -779,6 +1012,12 @@ The elephants trumpeted discordantly (_vinedur visvaraṃ nāgāḥ_), the steed
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And the red blood in rivers flowed 
+From slaughtered fiends o'er path and road.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -821,6 +1060,27 @@ kinds of horrible voices.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, by the flowing blood (_sravatā rudhireṇa_), rivers were made visible along the roadways (_sravantyo darśitāḥ pathi_); and with various cries (_vividhaiś ca svanaiḥ_), Laṅkā resounded hideously at that time.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स्रवन्त्यः नद्यः । विकृतं यथा तथा ननाद प्रतिध्वानवती तत्कर्षापेक्षिण इत्यर्थः ॥ २-१४ ॥ विनेदुरिति । नीडो रथावयवविशेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्रवन्त्यः नद्यः । विकृतं यथा तथा ननाद प्रतिध्वानवती बभूव ॥  
+५।४५।१६,१७ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने पञ्चचत्वारिंशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्रवतेति । स्रवता प्रच्युतेन रुधिरेण स्रवन्त्यः नद्यः पथि दर्शिताः  
+दृष्टाः रामो राज्यमचीकरदित्यादाविव णिच् । विविधैः स्वनैः राक्षसनादैः  
+लङ्का विकृतं ननाद
 </details>
 </details>
 
@@ -896,6 +1156,26 @@ and being desirous of a combat with the other demons, again reached that archy d
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having slain those haughty Rākṣasas (_tān pravṛddhān vinihatya rākṣasān_), that heroic Vānara of mighty strength and fierce valor (_mahābalaś caṇḍa-parākramaḥ kapiḥ_), eager to fight with other Rākṣasas (_yuyutsur anyaiḥ punar eva rākṣasaiḥ_), returned once again to that very archway (_tad eva toraṇam_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स शरान् मोघयामास, यथा शराः स्वस्मिन्न पतन्ति तथा चकारेत्यर्थः । रथवेगं च मोघयामासेत्यन्वयः । यथा रथवेगास्स्वप्रहाराय न भवन्ति तथा समचरदित्यर्थः ।  
+सं०—राक्षसानां शरवर्षेण कार्ष्ण्येन च मेघसमता । पूर्वस्वण्डतः शरसारगमनादेकवचनं वृष्टिमिति प्रत्येकं पृथक्पृथग्गमनाद्वृष्टिभिरिति बहुवचनं च सम्भवतः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां पञ्चचत्वारिंशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । महाबलः कपिः तान् राक्षसान् विनिहत्य अन्यैः पुनर्युयुत्सुः सन्  
+तत् पूर्वमधिष्ठितं तोरणम् अभिजगाम
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ सुन्दरकाण्डे  
+पञ्चचत्वारिंशः सर्गः
 </details>
 </details>
 

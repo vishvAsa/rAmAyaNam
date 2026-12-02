@@ -82,6 +82,11 @@ Hearing those words of Lakṣmaṇa, the slayer of foes [Rāma] (_śatru-nibarha
 
 Thus addressed by Rāghava, the increaser of Sumitrā’s joy (_sumitrānanda-vardhanaḥ_), steadfast in vows (_suvrataḥ_), once again narrated that divine story (_bhūya eva kathāṃ divyāṃ kathayām āsa_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिव्यां कथां प्रकृताम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -143,6 +148,16 @@ Thus addressed by Rāghava, the increaser of Sumitrā’s joy (_sumitrānanda-va
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Of old I have been bound by ties of friendship to the great-souled Vṛtra (_pūrvaṃ sauhṛda-baddho ’smi vṛtrasya ha mahātmanaḥ_); therefore, even for your pleasure, I will not myself slay the great asura (_tena yuṣmat-priyārthaṃ hi nāhaṃ hanmi mahāsuram_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वं युष्माभिस्तद्वधप्रार्थनापूर्वम् । सौहृदबद्धः प्रीतिबद्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सौहृदबद्धः भक्तिबद्धः । पूर्वमिति । युष्माभिस्तद्वधप्रार्थनात्पूर्वमित्यर्थः ॥ ४-५ ॥
 </details>
 </details>
 
@@ -209,6 +224,16 @@ _________________
 
 “‘I shall divide myself into three parts, O foremost of gods (_tridhābhūtaṃ kariṣyāmi hy ātmānaṃ sura-sattamāḥ_); through that, the thousand-eyed one will undoubtedly slay Vṛtra (_tena vṛtraṃ sahasrākṣo vadhiṣyati na saṃśayaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्रेधाभूतं त्रेधाविभक्तम् । आत्मानं स्वतेजोमूर्तिम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्रिधाभूतं त्रेधा विभक्तमित्यर्थः ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -253,6 +278,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Let one portion enter Vāsava, the second into the thunderbolt itself (_ekāṃśo vāsavaṃ yātu dvitīyo vajram eva tu_), and the third into the earth (_tṛtīyo bhūtalam_); then Śakra will slay Vṛtra (_śakras tadā vṛtraṃ vadhiṣyati_).’
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तृतीयो भूतं यातु । पतद्वृत्रदेहधारणार्थमित्यर्थः । इन्द्रस्य वृत्रहननजब्रह्महत्यानिवृत्तिं यावद्भूलोकरक्षणार्थं चेत्यपि बोध्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तृतीयो भूतलं यात्विति । वृत्रदेहधारणशक्तिसिद्ध्यर्थं इन्द्रस्य वृत्रहननजब्रह्महत्याबाधानिवृत्तिर्यावद्धरारक्षणार्थं चेत्यर्थः ॥ ७-१० ॥
 </details>
 </details>
 
@@ -355,6 +390,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “They beheld that foremost of asuras blazing with fiery energy as he practiced penance (_te paśyaṃs tejasā bhūtaṃ tapyantam asurottamam_), seeming to drink up the three worlds and scorch the very sky (_pibantam iva lokāṃs trīn nirdahantam ivāmbaram_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तेजसा प्रागुक्तलक्षणेन स्वेन तेजसा भूतं व्याप्तं पिबन्तमित्यादि तपआधिक्यपरम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भूतं व्याप्तं । पिबन्तमित्यादिकं तेजोदुर्धर्षत्वपरम् ॥ ११-१३ ॥
 </details>
 </details>
 
@@ -460,6 +505,16 @@ _________________
 
 “At the falling head of Vṛtra—blazing with great flame like the dreadful fire of doom (_kālāgnineva ghoreṇa taptenaiva mahārciṣā | patatā vṛtra-śirasā_)—the entire universe fell into terror (_jagat trāsam upāgamat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दीप्तेन दीप्यमानेन महार्श्विषा महार्श्विष्मदयःपिण्डादिसदृशेन वज्रेण वज्रकृतच्छेदेन हेतुना पतता वृत्रशिरसा जगत्त्रासमुपागमत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तप्तेन दीप्यमानेन । तप संतापदीत्योः इति धातुः । दीप्तेनेति च पाठः । वज्रेण छेदनहेतुना पतता वृत्रशिरसा जगत्रासमुपागमत् ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -494,6 +549,16 @@ _________________
 
 “Brooding over that unseemly slaying of Vṛtra (_asambhāvyaṃ vadhaṃ tasya vṛtrasya ... cintayānaḥ_), the renowned lord of the gods fled swiftly to the very end of the worlds (_jagāmāśu lokasyāntaṃ mahāyaśāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+असंभाव्यमनपराधीनस्तप्यतस्तूष्णीं स्थितस्य वधमनुचितं चिन्तयानो विबुधाधिपो लोकस्यान्तं लोकालोकात्परं तमःप्रदेशं जगाम ब्रह्महत्याभिया पलायितोऽभूत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+असंभाव्यमनपराधिनस्तप्यतो वृत्रस्य वधमसंभाव्यमनुचितं कृतमिति चिन्तयानो विबुधाधिपः लोकस्यान्तमन्तप्रदेशं लोकालोकात्परं तमःप्रदेशं जगाम । ब्रह्महत्याभिया पलायितोभूत् ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -524,6 +589,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Swiftly the sin of brahmin-slaughter pursued that fleeing Indra (_tam indraṃ brahmahatyā ’ ’śu gacchantam anugacchati_); it descended upon his limbs, and deep anguish entered into Indra (_apatac cāsya gātreṣu tam indraṃ duḥkham āviśat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तमिन्द्रमनुगमनं तदभिमानिदेवतारूपेण । इन्द्रहतपुत्रेण त्वष्ट्रा मुनिना पुत्रेच्छया ऽस्वाहेन्द्रशत्रुर्वर्धस्वऽ इति होमे कृते आहवनीयाज्जातो वृत्रो ब्राह्मण इति । तमिन्द्रं ब्रह्महत्याग्रस्तमिन्द्रम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तं पलायमानमिन्द्रं । ब्रह्महत्या, त्वष्ट्रा मुनिना वृत्रस्योत्पादितत्वात् । अस्य गात्रेष्वपतच्च । ब्रह्महत्येति शेषः । तमिन्द्रं ब्रह्महत्याग्रस्तमिन्द्रमित्यर्थः ॥ १६-२२ ॥
 </details>
 </details>
 
@@ -595,6 +670,13 @@ Praising Viṣṇu as the primeval Father who assumed his preserving form to pro
 
 “‘You are our refuge, O supreme Lord, the first-born Father of the universe (_tvaṃ gatiḥ parameśāna pūrvajo jagataḥ pitā_); for the protection of all living beings you have assumed the state of Viṣṇu (_rakṣārthaṃ sarva-bhūtānāṃ viṣṇutvam upajagmivān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वजो जगतः पिता । ऽअहमस्मि प्रथमजा ऋतस्यऽ इति श्रुतेः । एवं कारणमूर्तिर्हिरण्यगर्भ एव सर्वभूतरक्षोद्देशेन विष्ण्वाकारत्वं पालनशक्तिप्राधान्येन प्राप्तः ।
+
+यदर्थं विष्णुमूर्त्यवलम्बनं तत्कार्यं ते कृतं दुष्टवधेनैव शिष्टपालनादित्याह-हतश्चेति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -656,6 +738,11 @@ Praising Viṣṇu as the primeval Father who assumed his preserving form to pro
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Hearing those words of the gods, Viṣṇu spoke (_teṣāṃ tadvacanaṃ śrutvā devānāṃ viṣṇur abravīt_): ‘Let Śakra worship me alone, and I shall purify the wielder of the thunderbolt (_mām eva yajatāṃ śakraḥ pāvayiṣyāmi vajriṇam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मामौपासैनाग्निहोत्राद्यश्वमेधान्ताशेषयज्ञजनीयं विशिष्याश्वमेधस्य साक्षाद्दैवतं मामेव शक्रो यजताम् । ऽइन्द्राय स्वाहाऽ
 </details>
 </details>
 
@@ -729,5 +816,10 @@ Praising Viṣṇu as the primeval Father who assumed his preserving form to pro
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Having imparted that nectar-like utterance to the gods (_evaṃ sandiśya tāṃ vāṇīṃ devānām amṛtopamām_), Viṣṇu, Lord of the gods, departed to heaven while being extolled by them (_jagāma viṣṇur deveśaḥ stūyamānas triviṣṭapam_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ प्रकृतोपयुक्तशेषकथापूरणम्-लक्ष्मणस्येति ।
 </details>
 </details>

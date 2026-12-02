@@ -41,6 +41,18 @@ Returning from the Godāvarī after his morning rites, Rāma sits conversing wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The bathing and the prayer were o'er; 
+He turned him from the grassy shore,
+
+And with his brother and his spouse 
+Sought his fair home beneath the boughs,
+
+Sitá and Lakshman by his side, 
+On to his cot the hero hied,
+</details>
+
 <details><summary>मूलम्</summary>
 
 कृताभिषेको रामस्तु सीता सौमित्रिरेव च ।  
@@ -82,6 +94,12 @@ Godavari. [3-17-1]
 
 Having completed his ablutions (_kṛtābhiṣekaḥ_), Rāma, together with Sītā and Saumitri, then went from that bank of the Godāvarī back to his own hermitage (_svam āśramam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभिषेकानन्तरकालिकं रामादिवृत्तान्तमाह-- कृताभिषेक इत्यादिभिः । ततः  
+स्नानोत्तरकाले गोदावरीतीरात् स्वमाश्रमं रामादयो जग्मुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -91,6 +109,12 @@ Having completed his ablutions (_kṛtābhiṣekaḥ_), Rāma, together with Sī
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And after rites at morning due 
+Within the leafy shade withdrew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -133,6 +157,49 @@ the cottage. [3-17-2]
 
 Arriving at that hermitage together with Lakṣmaṇa and performing his forenoon rites (_paurvāhṇikaṃ karma_), Rāghava entered the leaf-thatched cottage (_parṇaśālām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पौर्वाहिकं प्रातःकालिकम् । पर्णशाऌआं बाह्याम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शत्रुघ्नेन त्वया च सहितेन भरतेन कदा समेष्यामीति सङ्गतो भविष्यामीति योजनीयम् । चकारेण सीतासमुच्चयः । यावदनुरक्तमेलनेऽपि एकानुरक्तविरहे सर्वानुरक्तविरह इव आर्तिर्जायते । तस्यैकस्यापि मेलने अपूर्वसर्वसुहृज्जनमेलने इवातिहर्षो जायत इति । त्वया चेति लक्ष्मणमेलनस्य सिद्धत्वेऽपि असिद्धवत्कथनं भरतशत्रुघ्नविषयप्रेमातिशयेनेति भावः ।  
+४० ॥ इत्येवं विलपन् भरतस्नेहकृतानि बहूनि वाक्यानि जल्पन्नित्यर्थः । अभिषेकं स्नानम् ।  
+४१ ॥ तर्पयित्वेति ऋषितर्पणस्याप्युपलक्षणम् । स्तुवन्ति स्म उपतस्थिरे "मित्रस्य" इत्यादिमन्त्रैः । सीता त्वमन्त्रेण । देवताः संध्यादि देवताः ।  
+४२ ॥ रुद्रः सनन्दीत्युपमया दुष्प्रधर्षणत्वमुच्यते । रुद्रः सविष्णु भगवानिवेशा इति न कचिदपि कोशे दृश्यते । कश्चिद्दृश्यत इत्याह तदा अभूतोपमेति युक्तमिति ज्ञेयम् ।  
+४२ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायण भूषणे रत्नमेखलाख्याने आरण्यकाण्डव्याख्याने षोडशः सर्गः ।  
+१६ ॥ एवं रामतपोविशेषद्योतनाय हेमन्तं प्रथमप्रवृत्तमुपवर्ण्य ततस्त्रिषु संवत्सरे हृद्यानि हृदयादनपेतानि हृदयप्रियत्वस्य तु प्रागेवोक्तत्वात् । यद्वा हृद्यानि हृदयऋमाणि "बन्धनेचर्षौ" इति यत्प्रत्ययः । वक्ष्यमन्त्रवत्परहृदयबन्धनानीति यावत् । मनःप्रह्लादनानि नितान्तसुखकराणि ॥ ३९-४३ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायाम् आरण्यकाण्डव्याख्यायां षोडशः सर्गः ।  
+१६ ॥ कृतेति । ततः अवगाहनानन्तरम् ।  
+पूर्वाह्णे भवं पौर्वाह्णिकम् ब्रह्मयज्ञादि न त्वग्नि कृत्यम्, अनुदितहोमत्वेन तस्य सूर्योपस्थानानन्तरभावित्वाभावात् । पर्णशाला मुपागमत् आश्रमे पर्णशालातो बहिरेव कर्तव्यमनुष्ठाय वासस्थानमगमदित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं रामतपोविशेषद्योतनाय हेमन्तं प्रथमप्रवृत्तमुपवर्ण्य ततस्त्रिषु  
+संवत्सरेष्वतीतेषु कदाचिच्चैत्रमासे प्रसक्तं भाविसकलराक्षसवधनिदानत्वेन  
+शूर्पणखावृत्तान्तमुक्षिपति सप्तदशे कृताभिषेक इत्यादि । ततः  
+अभिषेकानन्तरभाविकृत्यानन्तरम् । आश्रमं तपोवनम् । "तपोवने मठे  
+ब्रह्मचर्यादावाश्रमो ऽस्त्रियाम्" इति बाणः
+
+पूर्वाह्णे भवं पौर्वाह्णिकं ब्रह्मयज्ञादि न त्वग्निकृत्यम्  
+अनुदितहोमत्वेन तस्य सूर्योपस्थानानन्तरभावित्वाभावात् । पर्णशालामुपागमत्  
+आश्रमे पर्णशालातो बहिरेव कर्तव्यमनुष्ठाय वासस्थानमगमदित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कृतेति । ततः अवगाहनानन्तरम्
+
+पौर्वाह्णिकीं प्रातर्होमादिकम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आश्रममिति । राघवः पौर्वाह्णिकं कर्म कृत्वा आश्रमं तमुपागम्य  
+पर्णशालामुपागमत् प्राविशत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -144,6 +211,21 @@ Arriving at that hermitage together with Lakṣmaṇa and performing his forenoo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, honoured by the devotees, 
+As royal Ráma sat at ease,
+
+With Sítá near him, o'er his head 
+A canopy of green boughs spread,
+
+He shone as shines the Lord of Night 
+By Chitrá's side, his dear delight.
+
+With Lakshman there he sat and told 
+Sweet stories of the days of old,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -170,6 +252,39 @@ Arriving at that hermitage together with Lakṣmaṇa and performing his forenoo
 
 **4:** Seated with Sītā, the mighty-armed prince shone like the moon conjoined with the constellation Citrā (_citrayā candramā iva_), while holding various discourses (_vividhāḥ kathāḥ_) with his brother Lakṣmaṇa.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चित्रया चित्रानक्षत्रेण ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कथाः पुराणेतिहासकथाः । चकार उवाचेत्यर्थः । तथा चोक्तं धातुवृत्तौ "करोतिरभूतप्रादुर्भावे वर्तते अश्मानमितः कुरु पादं जले कुरु यः प्रथमः शकलः परापतत् सस्मरुः कार्यः चोरंकारमाक्रोशतीत्यादौ अवस्थापननिर्मलीकरणोपादानोच्चारणादौ प्रयोगात् । चौरंकारमित्यत्र चोरशब्दमुच्चार्येत्यर्थः । नह्यत्र चोरः क्रियते अर्थनिर्देशस्तूपलक्षणम्" इति ।
+
+चित्रया चित्रा नक्षत्रेण । चित्रापौर्णमास्यामिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उवास सुखितस्तत्र पूज्यमानो महर्षिभिः ।
+
+कथाः पुराणेतिहासकथाः । चकार उवाचेत्यर्थः । तथा चोक्तं धातुवृत्तौ  
+"करोतिरभूतप्रादुर्भावे वर्तते अश्मानमितः कुरु पादं जले कुरु यः प्रथमः  
+शकलः परापतेत् सस्मरुः कार्यः चोरङ्कारमाक्रोशतीत्यादौ  
+अवस्थापननिर्मलीकरणोपादानोच्चारणादौ प्रयोगात् । चोरङ्कारमित्यत्र  
+चोरशब्दमुच्चार्येत्यर्थः । नह्यत्र चोरः क्रियते अर्थनिर्देशस्तूपलक्षणम्"  
+इति
+
+चित्रया चित्रानक्षत्रेण । चित्रापौर्णमास्यामिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उवासेति । लक्ष्मणेन सह सीतया च सह आसीनः महर्षिभिः पूज्यमानः महाबाहुः  
+सुखितः स रामः तत्र पर्णशालायामुवास चित्रया तदभिधतारया चन्द्रमा इव विरराज  
+च कथाश्चकार च । श्लोकद्वयं संमिलितान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -181,6 +296,18 @@ Arriving at that hermitage together with Lakṣmaṇa and performing his forenoo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And as the pleasant time he spent 
+With heart upon each tale intent,
+
+A giantess, by fancy led, 
+Came wandering to his leafy shed.
+
+Fierce S'úrpanakhí,--her of yore 
+The Ten-necked tyrant's mother bore,--
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -243,6 +370,36 @@ the paradisiacal being like Rama. [3-17-6]
 
 **6:** Approaching Rāma, that sister of the ten-necked _rākṣasa_ [Rāvaṇa], Śūrpaṇakhā by name, beheld him shining like an immortal god (_tridaśopamam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शूर्पणखा । ऽनखमुखात्संज्ञायाम्ऽ इति ङीषोऽभावः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामस्यासीनस्य रामे आसीने ।
+
+राक्षसीमृषिर्विशेषयति-सेति । राममासाद्य ददर्श रामं दृष्ट्वा आससादेत्यर्थः । समानकर्तृकत्वमात्रे ल्यप् ।
+
+सिंहोरस्कं सिंहशब्दः श्रेष्ठवाची, विशालो पौर्वाह्णिकीं प्रातर्होमादिकम् ॥ २-४ ॥ कथासंसक्तचेतसः सतः यहच्छया ॥ ५-१० ॥
+
+प्रतीतेषु कदाचिच्चैत्रमासे प्रसक्तं भाविसकलराक्षसवधनिदानत्वेन शूर्पणखा वृत्तान्तमुपाक्षिपति सप्तदशो-कृताभिषेक इत्यादि । ततः अभिषेकानन्तर भाविकृत्यानन्तरम् । आश्रमं तपोवनम् । "तपोवने मठे ब्रह्मचर्यादावाश्रमोऽस्त्रियाम्" इति वाणः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कथासंसक्तवेतसः सतः यदृच्छया
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेति । तदा तस्मिन् काले कथासंसक्तचेतसः आसीनस्य रामस्य तं देशं पर्णशालां  
+काचित् राक्षसी यदृच्छया जगाम
+
+सेति । शूर्पणखा नाम दशग्रीवस्य रक्षसः सा प्रसिद्धा भगिनी राममासाद्य  
+ददर्श
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -260,6 +417,12 @@ Beholding Rāma’s radiant royal features—set against her own hideous rākṣ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Saw Ráma with his noble mien 
+Bright as the Gods in heaven are seen;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -306,6 +469,17 @@ moon while pearl white Seetha is pearl white Chitra star.
 
 [She beheld him] of radiant countenance (_dīptāsyam_), mighty-armed, with eyes long like lotus petals (_padma-patrāyatekṣaṇam_), striding with the majestic gait of an elephant (_gaja-vikrānta-gamanam_), and wearing a crown of matted locks (_jaṭā-maṇḍala-dhāriṇam_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दीप्तास्यं कान्तिमन्मुखम् । गजस्येव मन्दतया विक्रान्तं गमनं यस्य ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दीप्तास्यमिति । दीप्तं प्रकाशितमास्यं मुखं यस्य गजस्य विक्रान्तं गमनमिव  
+गमनं यस्य तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -316,6 +490,24 @@ moon while pearl white Seetha is pearl white Chitra star.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Him from whose brow a glory gleamed, 
+Like lotus leaves his full eyes beamed:
+
+Long-armed, of elephantine gait, 
+With hair close coiled in hermit plait:
+
+In youthful vigour, nobly framed, 
+By glorious marks a king proclaimed:
+
+Like some bright lotus lustrous-hued, 
+With young Kandarpa's grace endued:
+
+As there like Indra's self he shone, 
+She loved the youth she gazed upon.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -343,6 +535,24 @@ _________________
 
 Delicate in youth (_sukumāram_), of mighty strength (_mahā-sattvam_), endowed with the marks of royalty (_pārthiva-vyañjanānvitam_), dark-blue like a blue lotus (_indīvara-śyāmam_), and matching Kandarpa in splendour (_kandarpa-sadṛśa-prabham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्यञ्जनं लक्षणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सिंहोरस्कं सिंहशब्दः श्रेष्ठवाची, विशालोरस्कमित्यर्थः । महासत्त्वं  
+महाबलम् । पार्थिवव्यञ्जनानि राजलक्षणानि । कामकृतमोहहेतवो विशेषणानि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+महासत्त्वं समातिशयरहितबलविशिष्ठं पार्थिवव्यञ्जनानि महाराजलक्षणानि  
+तैरन्वितं युक्तमिन्द्र उपमा उपमेयं यस्य तं रामं दृष्ट्वा राक्षसी  
+शूर्पणखा काममोहिता बभूव । सार्धश्लोकद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -353,6 +563,30 @@ Delicate in youth (_sukumāram_), of mighty strength (_mahā-sattvam_), endowed 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+She grim of eye and foul of face 
+Loved his sweet glance and forehead's grace:
+
+She of unlovely figure, him 
+Of stately form and shapely limb:
+
+She whose dim locks disordered hung, 
+Him whose bright hair on high brows clung:
+
+She whose fierce accents counselled fear, 
+Him whose soft tones were sweet to hear:
+
+She whose dire form with age was dried, 
+Him radiant in his youthful pride:
+
+She whose false lips maintained the wrong, 
+Him in the words of virtue strong:
+
+She cruel-hearted, stained with sin, 
+Him just in deed and pure within.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -398,6 +632,30 @@ seen such a Rama and became lovesick. [3-17-7, 8, 9a]
 **9:** Beholding Rāma, who was equal to Indra (_indropamam_), that _rākṣasī_ became infatuated with lust (_kāma-mohitā_)—foul-faced (_durmukhī_) before the handsome-faced prince (_sumukham_), pot-bellied (_mahodarī_) before the slender-waisted hero (_vṛtta-madhyam_);
 
 **10:** Deformed-eyed (_virūpākṣī_) before the wide-eyed prince (_viśālākṣam_), copper-haired (_tāmra-mūrdhajā_) before the fine-haired one (_sukeśam_), hideous in form (_virūpā_) before thelovely-formed one (_priya-rūpam_), and dreadful-voiced (_bhairava-svanā_) before the melodious-voiced one (_susvaram_);
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुमुखमित्यादि । विषयालंकारोऽत्र ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रीतिरूपं प्रियरूपम् । प्रीयत इति प्रीतिः । विरूपा विकटरूपा । सुस्वरं स्निग्धगम्भीरस्वरम् । तरुणं युवानं सौम्यं चेत्यर्थः । दारुणेति प्रतियोगिनिर्देशात् । दक्षिणम् ऋजुभाषिणम् । वामभाषिणी वक्र भाषिणी ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रीतिरूपम् प्रियरूपम् । प्रीयत इति प्रीतिः । विरूपा विकटरूपा । सुस्वरं  
+स्निग्धगम्भीरस्वरम् । तरुणं युवानं सौम्यं चेत्यर्थः । दारुणोति  
+प्रतियोगिनिर्देशात् । दक्षिणम् ऋजुभाषिणम् । वामभाषिणी वक्रभाषिणी
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुमुखमिति । सुमुखं शोभनवदनवन्तं वृत्तं सूक्ष्मं मध्यं यस्य तम्
+
+प्रियरूपं सर्वप्रीतिविषयीभूतरूपविशिष्टम्
 </details>
 </details>
 
@@ -459,6 +717,29 @@ by Love-god. [3-17-9b, 11, 12a]
 
 Grim and aged (_dāruṇā vṛddhā_) before the youthful prince (_taruṇam_), crooked-spoken (_vāma-bhāṣiṇī_) before the courteous speaker (_dakṣiṇam_), of wicked conduct (_sudurvṛttā_) before the righteous-minded one (_nyāya-vṛttam_), and loathsome to behold (_apriya-darśanā_) before the beloved prince (_priyam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दारुणा । अदारुणमिति शेषः । दक्षिणं सुभाषिणम् । वामभाषिणी दुष्टभाषिणी ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+न्यायवृत्तम् उचिताचारम् । शरीरजो मन्मथः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रीतिरूपम् आनन्दप्रदरूपम् । दारुणा निर्घृणा । तरुणं सघृणम् । दक्षिणम् ऋजुभाषिणम् । वामभाषिणी वक्रोक्तिशीला । न्यायवृत्तं शास्त्रविहिताचारम् । शरीरजसमाविष्टा मदनाकुला
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दक्षिणं शोभनभाषणकुशलं न्यायं न्याय्यविशिष्टं वृत्तं वर्तनं यस्य तं  
+प्रियं सर्वप्रीतिविषयीभूतदर्शनवन्तं राममभिरामदातारं रामं दुर्मुखा  
+दुष्टमुखादिविशिष्टा राक्षसी शूर्पणखा शरीरजसमाविष्टा कामप्रविष्टा सती  
+अब्रवीत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -478,6 +759,24 @@ Questioned by Śūrpaṇakhā about why he has come to the demon-haunted forest,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+She, hideous fiend, a thing to hate, 
+Him formed each eye to captivate:
+
+Fierce passion in her bosom woke, 
+And thus to Raghu's son she spoke:
+
+'With matted hair above thy brows, 
+With bow and shaft and this thy spouse,
+
+How hast thou sought in hermit dress 
+The giant-haunted wilderness?
+
+What dost thou here? The cause explain: 
+Why art thou come, and what to gain?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -530,6 +829,34 @@ coming here, in actuality " [3-17-12b, 13]
 
 **13:** “‘How is it that you have come to this region frequented by _rākṣasas_ (_rākṣasa-sevitam_)? What is the purpose of your coming (_āgamana-kṛtyam_)? You ought to tell me the truth (_tattvam_).’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शरीरजः कामः ।
+
+तत्त्वं यथा तथारख्यातुमर्हसि ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+जटीति तापसरूपेण जटी । कामुकरूपेण सभार्यः । क्षत्रियरूपेण शरचापधृत् । राक्षससेवितम् एतद्रूपासैः सेवितमित्यर्थः ।
+
+शूर्पनख्येति छान्दसो ङीषण्त्वाभावौ । ऋजुबुद्धितया कुटिलेष्वप्यकुटिलबुद्धितया । आश्रमस्थस्य तपोवनस्थस्य ।
+
+यवीयान् कनिष्ठः । अनुव्रतः अनुसरणं व्रतं
+
+रस्कमित्यर्थः । महासत्त्वं महाबलम् । पार्थिवव्यञ्जनानि राजलक्षणानि । काम कृतमोहहेतवो विशेषणानि ॥ ७-९ ॥ तस्यास्तस्मिन् मनःप्रवृत्तिं मुनिः परि हसति-सुमुखमित्यादिना । वृत्तमध्यं तनुमध्यम् । विरूपाक्षी विकटनेत्री । सुकेशं नीलकेशम् ।  
+प्रीतिरूपम् आनन्दप्रदरूपम् । दारुणा निर्घृणा । तरुणं सघृणम् । दक्षिणम् ऋजुभाषि णम् । वामभाषिणी वक्रोक्तिशीला न्यायवृत्तं शास्त्रविहिताचारम् । शरीरजसमा विष्टा मदनाकुला ॥ ११-१७ ॥
+
+वैदेही विदेहराजपुत्री । मातुः कैकेय्याः । यन्त्रितः नियतः, चोदितः इति यावत् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदाकारमाहजटीत्यादिभिः । तापसवेषेणोपलक्षितः अत एव जटी त्वं  
+राक्षससेवितमिमं देशं कथं केन हेतुना आगतो ऽसि ते आगमनकृत्यमागमनेन साध्यं  
+च किमस्ति तत् त्वमाख्यातुमर्हसि । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -539,6 +866,19 @@ coming here, in actuality " [3-17-12b, 13]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As S'úrpanakhá questioned so, 
+Ráma, the terror of the foe,
+
+In answer to the monster's call, 
+With fearless candour told her all. [^gr3_3_17_p2_n1] [^gr3_3_17_p2_n2]
+
+[^gr3_3_17_p2_n1]: A star, one of the favourites of the Moon.
+
+[^gr3_3_17_p2_n2]: The God of love.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -582,6 +922,23 @@ Thus asked by demoness Shuurpanakha that enemy-scorcher Rama started to inform a
 
 Thus addressed by the _rākṣasī_ Śūrpaṇakhā, the scorcher of foes (_paraṃtapaḥ_), out of his innate straightforwardness of mind (_ṛju-buddhitayā_), began to relate everything:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शूर्पनख्येति यौगिकम् । ऋजुबुद्धितया तयेव ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+धर्मकाङ्क्षी पितृवाक्यपालनरूपधर्म काङ्क्षी । धर्मार्थं तपोरूपधर्मसिद्ध्यर्थम् । वनं वस्तुं यन्त्रितः सन्निहागत इत्यन्वयः । कासीति नामजातिप्रश्नः । कस्येति पित्रादिविषयः प्रश्नः ।  
+धर्मकांक्षी पितृवाक्यनिर्वहण रूपधर्माभिलाषी । धर्मार्थं तस्यैव धर्मस्य परिपालनाय । का कित्रामधेया । कस्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । शूर्पणख्या एवमुक्तः परन्तपो रामः ऋजुबुद्धितया  
+सरलस्वभावेनेत्यर्थः, आख्यातुमुपचक्रमे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -591,6 +948,15 @@ Thus addressed by the _rākṣasī_ Śūrpaṇakhā, the scorcher of foes (_para
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'King Das'aratha reigned of old, 
+Like Gods celestial brave and bold.
+
+I am his eldest son and heir, 
+And Ráma is the name I bear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -633,6 +999,13 @@ me by name Rama. [3-17-15]
 
 “There was a king named Daśaratha, whose valour equalled that of thecelestial gods (_tridaśa-vikramaḥ_); I am his eldest son (_agrajaḥ putraḥ_), known among people by the name of Rāma.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदाख्यानमेवाहआसीदित्यादिभिः । त्रिदशेषु देवेषु विक्रमः प्रसिद्धः  
+पराक्रमो यस्य स दशरथो नाम आसीत् । अग्रजो ज्येष्ठः जनैः श्रुतः प्रख्यातः  
+रामो नाम तस्य दशरथस्य पुत्रो ऽहमस्मि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -642,6 +1015,15 @@ me by name Rama. [3-17-15]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This brother, Lakshman, younger born, 
+Most faithful love to me has sworn.
+
+My wife, this princess, dear to fame, 
+Is Sitá the Videhan dame.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -688,6 +1070,17 @@ daughter of Videha's king, well-known as Seetha. [3-17-16]
 
 “This is my younger brother (_yavīyān_) named Lakṣmaṇa, who is devotedly attached to me (_mām anuvrataḥ_); and this is my wife Vaidehī, renowned as Sītā.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नहीति । तावत्कात्स्न्येन । मनोज्ञाङ्गी न भवसि, मां प्रति राक्षसीति प्रति भासि । यद्वा राक्षसंसेवित इति तद्वचनात् राक्षसीत्वमित्याशङ्क्य परिहरति । मनोज्ञाङ्गी त्वं राक्षसीति न प्रतिभासीति रामदर्शनकाले तथारूपं कृतवती कामरूपत्वात् । दुर्मुखीत्यादिकं वास्तवाभिप्रायेण मुनिनोक्तमिति ज्ञेयम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भ्रातेति । यवीयान् कनिष्ठः लक्ष्मणो नामायं भ्राता मामनुव्रतः मदनुचरणशील  
+इत्यर्थः । सीतेति नाम्ना विश्रुता ख्याता इयं वैदेही मम भार्या
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -697,6 +1090,15 @@ daughter of Videha's king, well-known as Seetha. [3-17-16]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Obedient to my sire's behest 
+And by the queen my mother pressed,
+
+To keep the law and merit win, 
+I sought this wood to harbour in.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -834,6 +1236,34 @@ _____________
 
 On 3.17.29, **Śivasahāya** (_Śiromaṇi_) glosses मदिरेक्षणाम् as having rolling, intoxicated eyes (आघूर्णितनयनां), while Rāma laughs (प्रहस्य) before replying.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नियोगादाज्ञाबलाद्यन्त्रितो नियतः । धर्मकाङ्क्षी पितृवाक्यनिर्वहणरूपधर्माभिलाषी । धर्मार्थं तस्यैव धर्मस्य परिपालनाय ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वैदिही विदेहराजपुत्री । मातुः कैकेय्याः । यन्त्रितः नियतः चोदित इति  
+यावत्
+
+धर्मकाङ्क्षी पितृवाक्यपालनरूपधर्मकाङ्क्षी । धर्मार्थं  
+तपोरूपधर्मसिद्ध्यर्थम् । वनं वस्तुं यन्त्रितः सन्निहागत इत्यन्वयः । का  
+ऽसीति नामजातिप्रश्नः । कस्येति पित्रादिविषयः प्रश्नः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नियोगात् आज्ञाबलात् । यन्त्रितः प्रचेदितः
+
+धर्मकांक्षी पितृवाक्यनिर्वहणरूपधर्माभिलाषी । धर्मार्थं तस्यैव धर्मस्य परिपालनाय । का किन्नामधेया । कस्य जन्मादिना सम्बन्धिनी
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नियोगादिति । नरेन्द्रस्य पितुर्मातुश्च धर्मार्थं नियोगात् आज्ञातः अत एव  
+यन्त्रितः एकाग्रचित्तो धर्मकाङ्क्षी अहं वनं वस्तुमिहागतः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -844,6 +1274,14 @@ On 3.17.29, **Śivasahāya** (_Śiromaṇi_) glosses मदिरेक्षण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But speak, for I of thee in turn 
+Thy name, and race, and sire would learn.
+
+Thou art of giant race, I ween. Changing at will thy form and mien.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -908,6 +1346,30 @@ in a fashionable getup or as an old female is another point that remained inconc
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “I wish, however, to know you: whose daughter are you, who are you, and whose wife are you (_kasya tvaṃ kāsi kasya vā_)? For with your comely limbs (_manojñāṅgī_), you appear to me to be a _rākṣasī_.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कस्य त्वम् । कन्येति शेषः । कासि किंनामासि । कस्य । वंशजेति शेषः । राक्षसी । एवं मनोज्ञाङ्गत्वस्य कामरूपत्वं विनासंभवात् । कामरूपत्वं च राक्षसीत्वं विना नेति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नहीति । तावत्कार्त्स्न्येन । मनोज्ञाङ्गी न भवति, मां प्रति राक्षसीति  
+प्रतिभासि । यद्वा राक्षससेवित इति तद्वचनात् राक्षसीत्वमित्याशङ्य परिहरति  
+। मनोज्ञाङ्गी त्वं राक्षसीति न प्रतिभासीति रामदर्शनकाले तथारूपं कृतवती  
+कामरूपत्वात् । दुर्मुखीत्यादिकं वास्तवाभिप्रायेण मुनिनोक्तमिति ज्ञेयम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्वामिति । त्वं कस्य कन्यासि कासि किंनामासि कस्य भार्यासीति त्वां  
+वेदितुं ज्ञातुमिच्छामि । ननु त्वमेव स्वबुद्ध्या मां जानीहीत्यत  
+आह--मनोज्ञाङ्गी राक्षसानां मनोहारिणी राक्षसी त्वं मे प्रतिभासि सामान्यतो  
+मया ज्ञातमिति सूचितं तेन विशेषं ब्रूहीति ध्वनितम्
+
+इहेति । इह मत्समीपे किंनिमित्तं त्वमागता इति तत्त्वतो ब्रूहि वचनमिति  
+रामवाक्यं श्रुत्वा मदनार्दिता सा राक्षसी अब्रवीत्
 </details>
 </details>
 
@@ -992,6 +1454,20 @@ and I will be freely moving in this forest in a solitary manner and unnerving al
 
 **20:** “Listen, O Rāma, to my words: I shall speak the exact truth (_tattvārtham_). I am a _rākṣasī_ named Śūrpaṇakhā, capable of assuming any form at will (_kāma-rūpiṇī_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तत्त्वार्थं परमार्थम् ।
+
+कामरूपिणी इतोप्यधिकरूपधारणे समर्था । सर्व भयङ्करेति वक्ष्यमाणरतिप्रतिबन्धकनिवारणक्षमतोक्ता ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--श्रूयतामिति । हे राम तत्त्वार्थमहं वक्ष्यामि अतो मम वचनं  
+श्रूयताम् । तद्वचनाकारमाह--कामरूपिणी ईप्सितरूपधारणसमर्था शूर्पणखा नाम  
+राक्षसी अहमस्िम
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1001,6 +1477,12 @@ and I will be freely moving in this forest in a solitary manner and unnerving al
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Speak truly, and the cause declare 
+That bids thee to these shades repair.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1044,6 +1526,23 @@ have heard of him. [3-17-21b, 22a]
 
 “Striking terror into all creatures (_sarva-bhayaṅkarā_), I roam this forest all alone (_ekā_). My brother is named Rāvaṇa, if perchance he has come to your ears (_yadi te śrotram āgataḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदि ते श्रोत्रमागतः । प्रायः श्रुत एव भविष्यतीति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कामरूपिणी इतोप्यधिकरूपधारणे समर्था । सर्वभयङ्करेति  
+वक्ष्यमाणरतिप्रतिबन्धकनिवारणक्षमतोक्ता
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अरण्यमिति । एका सहायान्तररहिता सर्वभयङ्करा अहं इदमरण्यं विचरामि यदि  
+कदाचित् राक्षसकथाप्रसङ्गे ते श्रोत्रं श्रवणपथमागतः रावणो नाम मे भ्राता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1053,6 +1552,26 @@ have heard of him. [3-17-21b, 22a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus Ráma spoke: the demon heard, 
+And thus replied by passion spurred:
+
+'Of giant race, what form soe'er 
+My fancy wills, 'tis mine to wear.
+
+Named S'úrpanakhá here I stray, 
+And where I walk spread wild dismay.
+
+King Rávan is my brother: fame 
+Has taught perchance his dreaded name,
+
+Strong Kumbhakama slumbering deep 
+In chains of never-ending sleep:
+
+Vibhíshan of the duteous mind. In needs unlike his giant kind:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1075,6 +1594,18 @@ have heard of him. [3-17-21b, 22a]
 
 “That heroic son of Viśravas, if perchance you have heard of him; and my brother too is the mighty Kumbhakarṇa, who is ever sunk in deep slumber (_pravṛddha-nidraś ca sadā_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सदा प्रवृद्धनिद्र इत्यन्वयः । भ्रातरौ
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कासीति प्रश्नस्योत्तरमुक्त्वा कस्येत्यस्य प्रश्नस्योत्तरमाह-रावण इत्यादिना ।
+
+कुम्भकर्णश्च मे भ्रातेत्यन्वयः । विभीषणस्तु तस्य विशेषोऽस्ति सोऽपि मे भ्राते नियोगाद् आज्ञाबलात् । यन्त्रितः प्रचोदितः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1084,6 +1615,12 @@ have heard of him. [3-17-21b, 22a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Dúshan and Khara, brave and bold 
+Whose fame by every tongue is told:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1123,6 +1660,27 @@ Khara and Duushana who are renowned for their bravery in war. [3-17-22b, 23
 
 “And the righteous-souled (_dharmātmā_) Vibhīṣaṇa, who does not follow _rākṣasa_ ways (_na tu rākṣasa-ceṣṭitaḥ_), as well as my two brothers Khara and Dūṣaṇa, renowned for their valour in battle (_prakhyāta-vīryau ca raṇe_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुम्भकर्णश्च मे भ्रातेत्यन्वयः । विभीषणस्तु तस्य विशेषो ऽस्ति सो ऽपि  
+मे
+
+भ्रातेत्यर्थः । तं विशेषमाह धर्मात्मेति । धर्मात्मा धर्मस्वभावः  
+राक्षसचेष्टितो न, जन्मना राक्षसो ऽपि न राक्षसव्यापार इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धर्मात्मा नित्यं धर्मबुद्धिः अत एव राक्षसचेष्टितः राक्षसाचरणो न विभीषणो  
+ऽपि मे भ्राता, महाबलः प्रवृद्धनिद्रः नित्यं शयनशीलः कुम्भकर्णो ऽपि मे  
+भ्राता । श्लोकद्वयमेकान्वयि
+
+प्रख्यातेति । रणे प्रख्यातवीर्यो खरदूषणौ च मम भ्रातरौ । अर्धं  
+पृथक्--तानिति । तान् रावणादीन् समतिक्रान्ता तेभ्यो ऽपि बलवतीत्यर्थः, अहं  
+अपूर्वदर्शनाद्धेतोः भावेनातिप्रेम्णा पुरुषोत्तमं त्वां त्वां भर्तारं  
+कर्तुं समुपेतास्मि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1132,6 +1690,15 @@ Khara and Duushana who are renowned for their bravery in war. [3-17-22b, 23
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Their might by mine is far surpassed; 
+But when, O best of men, I cast
+
+These fond eyes on thy form, I see 
+My chosen love and lord in thee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1175,6 +1742,33 @@ that you being the choicest among men you alone are my husband, hence I neared y
 
 “Having surpassed and disregarded all of them (_tān ahaṃ samatikrāntā_), O Rāma, from the very first sight of you [or: beholding your peerless form] (_apūrva-darśanāt_), I have approached you with heartfelt passion (_bhāvena_) as my husband, the supreme among men (_puruṣottamam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततोऽवगाहनेओत्तरम् ।  
+१८ ॥ मदनादिंता । रामदर्शनादिति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यस्य सः ।  
+एतद्देशागमने निमित्तमाहप्रख्यातेति । खरदूषणौ जनस्थानस्थाविति शेषः । एवं भ्रातृकथनेन रामस्य स्वपरिग्रहे भीतिमाभूदित्यताह तानहमिति । अतिक्रान्ता अतिक्रम्य वर्तमाना, स्वच्छन्दचारिणीत्यर्थः । त्वा त्वाम् । पूर्वदर्शनात् प्रथमदर्शनमारभ्य । अपूर्व दर्शनादिति वा छेदः । देवदानवमर्त्यैर्षिवतः पूर्वमदृष्टत्वद्रूपदर्शनाद्धेतोः । भावेन हृदयेन रत्याख्यभावेन वा भर्तारं समुपेतास्मि । तत्र हेतुः पुरुषोत्तममिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एतद्देशागमने निमित्तमाह प्रख्यातेति । खरदूशणौ जनस्थानस्थाविति शेषः । एवं  
+भ्रातृकथनेन रामस्य स्वपरिग्रहे भीतिर्मा भूदित्यताह तानहमिति ।  
+अतिक्रान्ता अतिक्रम्य वर्तमाना, स्वच्छन्दचारिणीत्यर्थः । त्वा त्वाम् ।  
+पूर्वदर्शनात् प्रथमदर्शनमारभ्य । अपूर्वदर्शनादिति वा छेदः ।  
+देवदानवमर्त्येष्वितः पूर्वमदृष्टत्वद्रूपदर्शनाद्धेतोः । भावेन हृदयेन  
+रत्याख्यभावेन वा भर्तारं समुपेतास्मि । तत्र हेतुः पुरुषोत्तममिति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तान् रावणादीन् । समतिक्रान्ता त्वदभिसरणे तन्निमित्तभयरहितेत्यर्थः । हे राम त्वा त्वां पूर्वदर्शनात् प्रथमदर्शनमारभ्य । अपूर्वदर्शनादितिपाठे अपूर्वदर्शनात् देवदानवमर्त्त्येष्वितः प्रागदृष्टदिव्यत्वद्रूपदर्शनाद्धतोः त्वां भर्तारं समुपेतास्मीति सम्बन्धः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1192,6 +1786,12 @@ Disparaging Sītā as deformed and unworthy, Śūrpaṇakhā threatens to devour
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Endowed with wondrous might am I: 
+Where'er my fancy leads I fly.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1235,6 +1835,24 @@ my everlasting husband by the way, what can you bring off with Seetha. [3-17-25]
 
 “Endowed with high mystic power (_prabhāva-sampannā_) and moving at my own free will and might (_svacchanda-bala-gāminī_), I have come: be my husband for a long time (_cirāya_)—what will you do with Sītā?
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सीतायां विद्यमानायां किं त्वयेत्यत्राह-अहमिति । स्वच्छन्दबलगामिनी स्वेच्छानुगुणबलगमना च ।  
+प्रभावसम्पन्ना प्रकर्षेण भावेन शृङ्गारास्येन सम्पन्ना स्वच्छन्दबलगामिनी च ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रभावसम्पन्ना प्रकर्षेण भावेन श्रृङ्गाराख्येन सम्पन्ना स्वच्छन्दबलगामिनी च
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अहमिति । प्रभावेण अतितेजसा संपन्ना अत एव स्वच्छन्दबलगामिनी स्वच्छन्दं  
+स्वाधीनं यद्बलं तेन गन्तुं शीला यतो ऽहमस्मि अतः चिराय बहुकालपर्यन्तं मे  
+भर्ता भव सीतया किं सुखं करिष्यसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1244,6 +1862,15 @@ my everlasting husband by the way, what can you bring off with Seetha. [3-17-25]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The poor misshapen Sitá leave, 
+And me, thy worthier bride receive.
+
+Look on my beauty, and prefer 
+A spouse more meet than one like her:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1287,6 +1914,19 @@ am the lone one worthy to be your wife, hence treat me as your wife. [3-17-26]
 
 “Misshapen (_vikṛtā_) and ugly (_virūpā_), this woman is no match for you (_na seyaṃ sadṛśī tava_); I alone am worthy of you (_aham evānurūpā te_)—look upon me as your wife (_bhāryā-rūpeṇa_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सीतां निन्दति-विकृता चेति । विकृतेति विषमशरीरत्वमुच्यते । करालां विकृताम् "कराला दन्तुरे तुङ्गे विशाले विकृ तेपि च" इति वैजयन्ती ।  
+सीतासौन्दर्यदर्शनमोहितापि जगन्मोहनदिव्यमङ्गलाविग्रहश्रीरामदर्शनजनितमदनातुरा आत्मनः श्रीरामपरिग्रहाय शूर्पणखा देवीं दूषयति-विकृतेति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु सीतया कथं न सुखमित्यत आह--विकृतेति । यत इयं सीता विकृता  
+अनेकविकारविशिष्टा विरूपा सुन्दररूपाभाववती अतः तव सदृशी योग्या न, अहं तु  
+ते अनुरूपा योग्या अतः मां भार्यारूपेण स्वभार्यात्वेन पश्य जानीहि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1296,6 +1936,15 @@ am the lone one worthy to be your wife, hence treat me as your wife. [3-17-26]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I'll eat that ill-formed woman there: 
+Thy brother too her fate shall share.
+
+But come, beloved, thou shalt roam 
+With me through all our woodland home;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1344,6 +1993,25 @@ Lakshmana will use the very same wording in the next chapter when retorting Shuu
 
 “This ugly, unchaste (_asatīm_), frightful (_karālām_), sunken-bellied (_nirṇatodarīm_) mortal woman I shall devour right now, together with this brother of yours!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निर्णतं निरतिशयेन नतं निम्नमुदरं यस्याः जन्मादिना सम्बन्धिनी ॥ १९-२४ ॥ तान् रावणादीन् । समातिक्रान्ता त्वदभि सरणे तन्निमित्तभयरहितेत्यर्थः । हे राम ! त्वा त्वां पूर्वदर्शनात् प्रथमदर्शनमारभ्य । अपूर्वदर्शनादितिपाठे-अपूर्वदर्शनात् देवदानवमर्त्यैर्षिवतः प्रागदृष्टदिव्यत्वद्रूपदर्शना द्धेतोः त्वां भर्तारं समुपेतास्मीति सम्बन्धः ।  
+निर्णतोदरीं लम्बोदरीम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सीतां निन्दति विकृता चेति । विकृतेति विषमशरीरत्वमुच्यते । करालां  
+विकृताम् "करालो दन्तुरे तुङ्गे विशाले विकृते ऽपि च" इति वैजयन्ती
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु सीतायाः का गतिरित्यत आह--इमामिति । विरूपां मदीप्सितरूपविहीनामसतीं  
+सूक्ष्माङ्गीत्वेन अविद्यमानामिव अत एव करालां पतनभीत्युत्पादिकां  
+निर्णतोदरीमतुन्दिलीं मानुषीमिमामनेन ते भ्रात्रा सह भक्षयिष्यामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1353,6 +2021,12 @@ Lakshmana will use the very same wording in the next chapter when retorting Shuu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each varied grove with me shalt seek, 
+And gaze upon each mountain peak.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1398,6 +2072,12 @@ mountaintops in the sky and in forests on the earth." So Shuurpanakha said to Ra
 
 “Thereafter, beholding the mountain peaks and manifold forests, you shall roam the Daṇḍaka woods with me in amorous delight (_kāmī_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः मत्स्वीकारानन्तरं विविधानि पर्वतश्रृङ्गाणि वनानि च पश्यन्  
+सन् मया सह कामी त्वं दण्डकान् विचरिष्यसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1407,6 +2087,15 @@ mountaintops in the sky and in forests on the earth." So Shuurpanakha said to Ra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As thus she spoke, the monster gazed 
+With sparkling eyes where passion blazed:
+
+Then he, in lore of language learned, 
+This answer eloquent returned:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1460,6 +2149,31 @@ in lovesickness with this sentence. [3-17-29]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thus addressed, Kākutstha, skilled in speech (_vākya-viśāradaḥ_), laughed (_prahasya_) and began to speak these words to the wine-eyed [or: rolling-eyed] (_madirekṣaṇām_) _rākṣasī_.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमदारण्यकाण्डे सप्तदशः  
+सर्गः ॥ १७ ॥
+
+तां मदिरेक्षणां मदयति दर्पयतीति मदिरम् तादृशमीक्षणं यस्यास्ताम् । "मद  
+दर्पशोभनयोः" इत्यस्माद्धातोः "इषिमदि--" इत्यादिना किरच् प्रत्ययः । अत्र  
+सार्धत्रिंशच्छ्लोकाः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सीतासौन्दर्यदर्शनमोहितापि जगन्मोहनदिव्यमङ्गलविग्रहश्रीरामदर्शनजनितमदनातुरा आत्मनः श्रीरामपरिग्रहाय शूर्पणखा देवीं दूषयति विकृतेति
+
+निर्णतोदरीं लम्बोदरीम् ॥ ३।१७।२८।२९ ॥
+
+मदिरेक्षणां रक्तलोचनाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । इति एवंप्रकारेण उक्तः काकुत्स्थो रामः प्रहस्य  
+मदिरेक्षणामाधूर्णितनयनां शूर्पणखामिदं वक्तुमारेभे
 </details>
 </details>
 

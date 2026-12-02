@@ -42,6 +42,20 @@ Humbly saluting Sage Vasiṣṭha and receiving his offering of forest fruits an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Upon seeing that foremost of these reciting mantras, the highly powerful and heroic Viśvāmitra, exceedingly delighted, bowed to him in humility.
+</details>
+
+<details><summary>Griffith</summary>
+
+Right glad was Vis'vámitra when 
+He saw the prince of saintly men.
+
+Low at his feet the hero bent, 
+And did obeisance, reverent.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तं दृष्ट्वा परमप्रीतो विश्वामित्रो महाबलः ।  
@@ -89,6 +103,26 @@ Beholding him (_taṃ dṛṣṭvā_), the heroic and mighty Viśvāmitra was su
 
 **Rāma Varmā (_Tilaka_)** links vv. 1–2: having bowed to Vasiṣṭha (_vasiṣṭhaṃ praṇataḥ_), Viśvāmitra was greeted with ‘Welcome!’ (_svāgataṃ tavety uktaḥ_), whereas **Govindarāja (_Bhūṣaṇa_)** takes _praṇataḥ_ as a finite verb (_praṇanāma_). **Tilaka** glosses _vyādideśa_ as ‘caused to be given’ (_adāpayat_), and **Śiromaṇi** notes that _ca_ implies Vasiṣṭha extended seats to the king’s attendants as well (_cakāreṇa tatsahacarebhyaḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स इति । प्रणतः कृतप्रणामः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । जपतां वरं श्रेष्ठं तं वसिष्ठं दृष्ट्वा परमप्रीतः  
+अतिप्रीतिविशिष्टः महाबलः विनयात् विनम्रतातः प्रणतः प्रणामं कर्ता वीरः  
+विश्वामित्रः महात्मना वसिष्ठेन स्वागतं तवेत्युक्त आसीदिति शेषः । अत एव  
+भगवान् सकलसामर्थ्यविशिष्टो वसिष्ठः अस्य विश्वामित्रस्य चकारेण  
+तत्सहचरेभ्यश्च
+
+आसनं व्यादिदेश यथायोग्यं ददौ ह प्रसिद्धमेतत् । श्लोकद्वयमेकान्वयि ॥  
+१।५२।१,२ ॥
+
+उपेति । तदा आसनदानोत्तरकाले उपविष्टाय आसने निविष्टाय धीमते विश्वामित्राय  
+चशब्देन तत्सहचरेभ्यः यथान्यायं मुनिवरः वशिष्ठः फलमूलमुपाहरत् प्रापयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -98,6 +132,17 @@ Beholding him (_taṃ dṛṣṭvā_), the heroic and mighty Viśvāmitra was su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having enquired as to the pleasantness of Viśvāmitra’s journey, the high-souled an adorable Vasiṣṭha ordered a seat for the former.
+</details>
+
+<details><summary>Griffith</summary>
+
+The king was welcomed in, and shown 
+A seat beside the hermit's own,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -135,6 +180,25 @@ to Vishvamitra. [1-52-2]
 
 Greeted by the high-souled Vasiṣṭha with the words, “Welcome to you!” (_svāgataṃ tava cety uktaḥ_), he was assigned a seat by the venerable Vasiṣṭha (_āsanaṃ cāsya bhagavān vasiṣṭho vyādideśa ha_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्यादिदेशादापयत् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्वागतमिति । व्यादिदेश ह आज्ञापयति स्म
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स्वागतं तव चेत्युक्तो वसिष्ठेन महात्मना ।
+
+आसनं चास्य भगवान् वसिष्ठो व्यादिदेश ह ॥ २ ॥
+
+अथ वसिष्ठेनाश्रमगतराजर्षिसत्कारः--स दृष्ट्वेत्यादि । आश्रममिति शेषः । वसिष्ठं प्रणतः, वसिष्ठेन तव स्वागतमित्युक्तश्चेति योजना । व्यादिदेशदापयति स्म
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -144,6 +208,17 @@ Greeted by the high-souled Vasiṣṭha with the words, “Welcome to you!” (_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And on the intelligent Viśvāmitra having been seated, that best of ascetics properly entertained him with fruits and roots.
+</details>
+
+<details><summary>Griffith</summary>
+
+Who offered him, when resting there, 
+Fruit in due course, and woodland fare.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -188,6 +263,16 @@ And when the wise Viśvāmitra had taken his seat (_upaviṣṭāya ca tadā vi�
 
 Both **Tilaka** (_jātitvād ekavadbhāvaḥ_) and **Govindarāja** explain the singular _phalamūlam_ by Pāṇini 2.4.6 (_jātir aprāṇinām_: class-singular for inanimate collectives). Following _Dharmaśāstra_ etiquette, Viśvāmitra first inquires after the brāhmaṇa’s three spiritual treasures: his asceticism, his _agnihotra_ fires, and his disciples.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+फलमूलमिति जातित्वादेकवत्त्वम् ।
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+फलमूलमिति । ऽजातिरप्राणिनाम्ऽ इत्येकत्वम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -199,6 +284,26 @@ Both **Tilaka** (_jātitvād ekavadbhāvaḥ_) and **Govindarāja** explain the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And having accepted Vasiṣṭha’s hospitality, that foremost of monarchs, the exceedingly energetic Viśvāmitra then enquired of Vasiṣṭha as to the welfare of his asceticism, his Agnihotras, and his disciples, and his trees.
+</details>
+
+<details><summary>Griffith</summary>
+
+And Vis'vámitra, noblest king, 
+Received Vas'ishtha's welcoming,
+
+Turned to his host, and prayed him tell 
+That he and all with him were well.
+
+Vas'ishtha to the king replied 
+That all was well on every side,
+
+That fire, and vows, and pupils throve, 
+And all the trees within the grove.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -261,6 +366,38 @@ to the matchless king about the all round well-being of every activity. [1-52-4,
 
 Why does the king ask after the hermitage trees (_vanaspatigaṇe_)? **Tilaka** explains that great sages cherish their grove with parental affection just as Kaṇva did in _Śākuntala_ (_kaṇvavat teṣu snehāt tadviṣaye'pi kuśalaṃ paryapṛcchata_), and glosses _japatām_ in v. 6 as ‘ascetics’ (_tapasvinām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वनस्पतिशब्देन वृक्षमात्रं न तु विनापुष्पं फलवन्त एव तद्विषयेऽपि कुशलं पर्यपृच्छत । सर्वत्र तत्पुष्टसर्वविषये ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वनस्पतिशब्देन वृक्षमात्रम्, न तु विना पुष्पं फलवन्त एतद्विषये ऽपि कुशलं पर्यपृच्छत । सर्वत्र तत्पृष्टसर्वविषये
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रतीति । राजसत्तमो महातेजा विश्वामित्रः वसिष्ठात् तां वसिष्ठकर्तृकां  
+पूजां प्रतिगृह्य तपआदिषु त्रिषु तथा वनस्पतिगणे कुशलं पर्यपृच्छत् अत एव  
+वसिष्ठः सर्वत्र विश्वामित्रपृष्टेषु कुशलं राजसत्तमं विश्वामित्रमाह ।  
+चशब्दो हेतौ । श्लोकद्वयमेकान्वयि ॥ १।५२।४,५ ॥
+
+सुखेति । महातपाः अतितपोविशिष्टः जपतां श्रेष्ठः ब्रह्मणः सुतः वसिष्ठः  
+सुखोपविष्टं सुखस्थितिमन्तं राजानं विश्वामित्रं पप्रच्छ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विश्वामित्रो महातेजा वनस्पतिगणे तदा ।
+
+सर्वत्र कुशलं प्राह वसिष्ठो राजसत्तमम् ॥ ५ ॥
+
+विपुष्पफलवन्तो वनस्पतयः । इदं उपलक्षणं वानस्पत्यानां पुष्पपूर्वफलवतामाम्रादीनाम् । तद्विषये ऽपि कुशलं पर्यपृच्छत् । सर्वत्रेति ।
+
+विश्वामित्रपृष्टसर्वविषय इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -270,6 +407,22 @@ Why does the king ask after the hermitage trees (_vanaspatigaṇe_)? **Tilaka** 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon Vasiṣṭha of fierce austerities communicated the welfare of all to that best of king, Viśvāmitra, seated at his ease.
+
+Then Brahmā’s son, Vasiṣṭha, the best of those reciting mantras, asked Viśvāmitra, saying.
+</details>
+
+<details><summary>Griffith</summary>
+
+And then the son of Brahmá, best 
+Of all who pray with voice suppressed,
+
+Questioned with pleasant words like these 
+The mighty king who sate at ease:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -307,6 +460,16 @@ Vishvamitra who is sitting at ease. [1-52-6]
 
 Then Vasiṣṭha, the son of Brahmā (_brahmaṇaḥ sutaḥ_), foremost of prayer-reciters (_japatāṃ śreṣṭhaḥ_) and of mighty austerity (_mahātapāḥ_), questioned King Viśvāmitra, who was seated at his ease (_sukhopaviṣṭaṃ rājānam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जपतां तपस्विनाम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+जपतां तपस्विनाम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -324,6 +487,22 @@ Vasiṣṭha inquires after the welfare of Viśvāmitra’s kingdom, fourfold ro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O king, is it well with you? And, O king, do you rule your subjects pleasing them consistently with morality?
+
+O virtuous one, are your retainers maintained on salaries from the kingdom? Do they abode by your mandates?
+</details>
+
+<details><summary>Griffith</summary>
+
+'And is it well with thee? I pray; 
+And dost thou win by virtuous sway
+
+Thy people's love, discharging all 
+The duties on a king that fall?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -377,6 +556,39 @@ the state, righteously...'
 
 **Govindarāja** cites _Amarakośa_ (_kaccit kāmapravedane_) to note that _kaccit_ expresses an affectionate inquiry. On _rājavṛttena_, all three commentators (**Tilaka**, **Śiromaṇi**, and **Govindarāja**) quote the classical _nīti_ stanza defining the fourfold conduct of a king: _‘nyāyenārjanam arthasya vardhanaṃ pālanaṃ tathā / satpātre pratipattiś ca rājavṛttaṃ caturvidham’_—justly acquiring wealth, increasing it, guarding it, and bestowing it upon worthy recipients.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कच्चिदिति प्रश्ने । हे धार्मिक, धर्मेण तदनुष्ठानेन प्रजा रञ्जयन् । राजवृत्तेन । ऽन्यायेनार्जनमर्थस्य वर्धनं पालनं तथा । सत्पात्रे प्रतिपत्तिश्च राजवृत्तं चतुर्विधम् ॥ ऽ इत्युक्तेन राजवृत्तेन पालयस इत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कच्चिदित्यादित्रयः । कच्चिदिति कामप्रवेदने ऽव्ययम् "कच्चित्कामप्रवेदने"  
+इत्यमरः । तव कुशलं ममेप्सितमित्यमुमर्थं द्योतयति । राजवृत्तेन  
+चतुर्विधेने उपलक्षितः । यथाहुः-- "न्यायेनार्जनमर्थस्य वर्द्धनं पालनं तथा  
+। सत्पात्रे प्रतिपत्तिश्च राजवृत्तं चतुर्विधम् ॥ " इति। सम्भृताः  
+पोषिताः, तिष्ठन्तीति शेषः। बलेषु चतुरङ्गबलेषु। कोशेषु अर्थसमूहेषु।  
+पुत्रपौत्र इति गवाश्वप्रभृतित्वादेकवत्त्वम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रश्नमेवाह कच्चिदिति । हे राजन् हे धार्मिक धर्माचरणकर्तः ते तव कुशलं  
+कच्चिदस्ति । हे राजन् राजवृत्तेन चतुर्विधेन प्रजाः रञ्जयन्सन्  
+कच्चित्पालयसे कच्चिदिति इष्टप्रश्ने । राजवृत्तस्य चतुर्विधत्वं तु  
+ऽन्यायेनार्जनमर्थस्य वर्धनं पालनं तथा । सत्पात्रे प्रतिपत्तिश्च  
+राजवृत्तं चतुर्विधम्ऽ इत्यादिनोक्तम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कच्चित्ते कुशलं राजन् कच्चिद्धर्मेण रञ्जयन् ।
+
+प्रजाः पालयसे वीर राजवृत्तेन धार्मिक ॥ ७ ॥
+
+राजवृत्तेनेति । "न्यायेनार्जनमर्थस्य वर्धनं पालनं तथा । सत्पात्रे प्रतिपत्तिश्च राजवृत्तं चतुर्विधम् ॥ " इति स्मृतेनोपलक्षितस्सन्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -386,6 +598,19 @@ the state, righteously...'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O destroyer of foes, hast you vanquished your enemies?
+</details>
+
+<details><summary>Griffith</summary>
+
+Are all thy servants fostered well? Do all obey, and none rebel?
+
+Hast thou, destroyer of the foe, 
+No enemies to overthrow?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -437,6 +662,19 @@ of adversaries, I hope that you have surely vanquished all of your adversaries. 
 
 In v. 8, **Tilaka** glosses _saṃbhṛtāḥ_ as maintained through timely wages (_vetanadānādinā_; _poṣitāḥ_, **Govindarāja**, **Śiromaṇi**). Why does _vasiṣṭham_ appear twice in v. 10? **Tilaka** explains that one _vasiṣṭham_ is the superlative of _vasu_ meaning ‘most eminent’ (_variṣṭhavācī_), while **Śiromaṇi** derives the second as _ā-vasiṣṭham_ (‘supremely radiant’, from _āṅ + vas_, आङ् + वस्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संभृता वेतनदानादिना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कच्चिदिति । हे रिपुसूदन विश्वामित्र ते तव सुभृताः सुपोषिताः भृत्याः  
+कच्चित्सन्तीति शेषः । भृत्यास्ते तव शासने त्वत्कर्तृकशिक्षायां  
+कच्चित्तिष्ठन्ति । ते भृत्या इत्युभयान्वयि । सर्वे रिपवः कच्चित्ते तव  
+विजिताः । ते इति सम्बन्धसमान्ये षष्ठी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -446,6 +684,20 @@ In v. 8, **Tilaka** glosses _saṃbhṛtāḥ_ as maintained through timely wage
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And O repressor of foes, is it well with you as to, O most powerful of men, your forces; exchequer, and friends, and, O sinless one, sons and grandsons?’
+</details>
+
+<details><summary>Griffith</summary>
+
+Does fortune, conqueror! still attend 
+Thy treasure, host, and every friend!
+
+Is it all well? Does happy fate 
+On sons and children's children wait!'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -493,6 +745,28 @@ of Vishvamitra. [1-52-9]
 
 “Is all well, O scorcher of foes, with your armies, your treasuries, and your allies (_kaccid baleṣu kośeṣu mitreṣu ca paraṃtapa_)—and with your sons and grandsons too, O sinless tiger among men (_kuśalaṃ te naravyāghra putrapautre tathānagha_)?”
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कच्चिदिति । कच्चिदित्यव्ययं कामप्रवेदनपरम्, तव कुशलं ममेप्सितमित्यमुमर्थं द्योतयति । राजवृत्तेन चतुर्विधेन । यथाहुः "न्यायेनार्जनमर्थस्य वर्धनं पालनं तथा । सत्पात्रे प्रतिपत्तिश्च राजवृत्तं चतुर्विधम्" इति । सम्भृताः तोषिताः । बले चतुरङ्गबले । कोशे अर्थसमूहे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कच्चिद्बलेष्विति । हे परन्तप हे नरव्याघ्र हे अनघ ते तव बलेषु सैन्येषु  
+कोशेषु मित्रेषु च तथा पुत्रपौत्रे कच्चित् कुशलमस्ति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कच्चिद्धर्मेषु कोशेषु मित्रेषु च परंतप
+
+कुशलं ते नरव्याघ्र पुत्रपौत्रे तवानघ ॥ ९ ॥
+
+कोशःनानाविधधनधान्यार्थनिचयः । पुत्रपौत्र इति । गवाश्वप्रभृतित्वादेकत्वम् ॥ ९ ॥
+
+(१ सुभृताःङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -502,6 +776,23 @@ of Vishvamitra. [1-52-9]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon the highly powerful king, Viśvāmitra, with humility communicated to Vasiṣṭha his complete welfare.
+</details>
+
+<details><summary>Griffith</summary>
+
+He spoke. The modest king replied
+That all was prosperous far and wide.
+
+Thus for awhile the two conversed, 
+As each to each his tale rehearsed,
+
+And as the happy moments flew, 
+Their joy and friendship stronger grew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -539,6 +830,20 @@ is fine.' [1-52-10]
 
 King Viśvāmitra of great splendor replied to the modest and gracious Vasiṣṭha, most eminent of sages (_vasiṣṭhaṃ pratyudāharat ... vasiṣṭhaṃ vinayānvitam_), that all was well in every sphere (_sarvatra kuśalam_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सर्वत्रेति । ऽवसिष्ठं विनयान्वितम्ऽ इत्यत्र वसिष्ठमतिशयेन वसुमन्तम्, तपोधनसमृद्धमिति यावत् । यद्वा वसिष्ठशब्दो वरिष्ठवचनः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्वत्रेति । महातेजाः अतिशयतेजोविशिष्टः राजा विश्वामित्रः सर्वत्र  
+वसिष्ठकर्तृकप्रश्नविषयीभूतबलादिषु कुशलं वसिष्ठं श्रेष्ठं किञ्च आ  
+वशिष्ठमतिकान्तिमन्तं विनयान्वितं विनयो विश्वामित्रकर्तृकविनम्रता अन्वितः  
+प्राप्तः यस्मै तम् कथयत् । आवशिष्ठशब्द  
+आङ्पूर्वककान्त्यर्थकवशधातुप्रकृतिकौणादिकथन्प्रत्ययान्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -548,6 +853,11 @@ King Viśvāmitra of great splendor replied to the modest and gracious Vasiṣ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having conversed for a long time, those virtuous ones, experiencing exceeding joy, ministered to each other’s delight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -594,6 +904,30 @@ Having conversed thus for a very long time upon those righteous topics (_kṛtv�
 
 **Tilaka** identifies _prīyetām_ as an epic augmentless imperfect (_aḍabhāva ārṣo laṅi_), and explains that Vasiṣṭha’s smile (_prahasann iva_) springs from joy at obtaining so noble a guest (_uttamātithilābhaharṣeṇa_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कृत्वेति । कथा अन्योन्यकुशलप्रश्नोत्तरादिरूपाः परस्परं प्रीयेतां प्रीणयतः स्म
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कृत्वेति । तदा समागमकाले धर्मिष्ठौ वेदविहितानुष्ठाननिष्ठौ परमया मुदा  
+हर्षेण युक्तौ तौ प्रसिद्धावुभौ वशिष्ठविश्वामित्रौ ताः परस्परं  
+कुशलप्रश्नोत्तररूपाः कथाः सुचिरं कालं बहुकालपर्यन्तं कृत्वा निष्पाद्य  
+कथयित्वेत्यर्थः परस्परं प्रीयेताम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कृत्वोभौ सुचिरं कालं धर्मिष्ठौ ताः कथाः शुभाः ।
+
+मुदा परमया युक्तौ प्रीयेतां तौ परस्परम् ॥ ११ ॥
+
+तौ उक्तविशेषणकौ विश्वामित्रवसिष्ठौ उभौ प्रीयेतामिति । अडभाव आर्षः ॥ ११ ॥
+
+(२ विनयान्वितम्ङज)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -603,6 +937,17 @@ Having conversed thus for a very long time upon those righteous topics (_kṛtv�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then, O descendant of Raghu, after the conversation had ended, the adorable Vasiṣṭha, smiling, addressed Viśvāmitra, saying.
+</details>
+
+<details><summary>Griffith</summary>
+
+When such discourse had reached an end, 
+Thus spoke the saint most reverend
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -639,6 +984,25 @@ spoke this sentence to Vishvamitra. [1-52-12]
 
 Then, O delight of the Raghus (_raghunandana_), at the conclusion of their converse (_kathānte_), the venerable Vasiṣṭha, smiling with delight (_prahasann iva_), spoke this word to Viśvāmitra:
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । प्रहसन्निव अयं महानतिथिर्लब्ध इति हर्षेण
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । हे रघुनन्दन ततः परस्परतृप्त्यनन्तरं कथान्ते उभयोक्तवृत्तावसाने  
+भगवान् अतिशयसामर्थ्यविशिष्टो वशिष्टः प्रहसन् सन्नेव इदं वाक्यमुवाच ।  
+इवशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रहस ऽन्निवेति । प्रसन्नमुख इति शेषः ॥ १२ ॥
+
+(प्रहसन्निवोत्तमातिथिलाभजहर्षेणति, इव शब्द एवार्थे, प्रहसन् सन्नेवशि।)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -656,6 +1020,19 @@ Vasiṣṭha begs Viśvāmitra to accept a full banquet for himself and his army
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O highly powerful one, I desire to properly entertain you of immeasurable power, as well as your forces, do you, therefore, accept my hospitality.
+</details>
+
+<details><summary>Griffith</summary>
+
+To royal Vis'vamitra, while 
+His features brightened with a smile:
+
+'O mighty lord of men.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -702,6 +1079,20 @@ one like you and to this military force of yours, kindly accept it from me. [1-5
 
 **Śiromaṇi** glosses _aprameyasya_ as one of immeasurable power (_iyattārahitaprabhāvasya_), noting that _ātithyam_ governs both the army (_balasyāsya_) and the king. In v. 14, **Tilaka** and **Śiromaṇi** explain _atithiśreṣṭhaḥ_ as a causal epithet (_hetugarbhaṃ viśeṣaṇam_): because a king is the foremost of guests, he must be honored with special effort (_prayatnataḥ pūjanīyaḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सम्प्रतीच्छ अङीगकुरु
+
+उद्यतां चिकीर्षताम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वाक्यमेवाह आतिथ्यमिति । हे महाबल अप्रमेयस्य इयत्तारहितप्रभावस्य  
+तवास्य प्रसिद्धस्य बलस्य सैन्यस्य यथार्हमेव आतिथ्यं कर्तुमिच्छामि अतो मे  
+मम आतिथ्यं सम्प्रतीच्छ स्वीकुरु । चो हेतौ आतिथ्यमित्युभयान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -711,6 +1102,28 @@ one like you and to this military force of yours, kindly accept it from me. [1-5
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you receive the hospitality which I extend to you. O king, you are the foremost of guests, and art worthy of assiduous homage.’
+</details>
+
+<details><summary>Griffith</summary>
+
+I fain 
+Would banquet thee and all thy train
+
+In mode that suits thy station high: 
+And do not thou my prayer deny.
+
+Let my good lord with favour take 
+The offering that I fain would make,
+
+And let me honour, ere we part. My royal guest with loving heart.'
+
+Him Vis'vámitra thus addressed: 
+'Why make, O Saint, this new request?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -762,6 +1175,22 @@ evading the so-called hospitality for 'royals' and 'armies' from a poor hermit.
 
 “Let Your Majesty graciously accept this hospitality prepared by me (_satkriyāṃ hi bhavān etāṃ pratīcchatu mayā kṛtām_); for you, O King, are the foremost of guests and must be honored with every effort (_rājaṃs tvam atithiśreṣṭhaḥ pūjanīyaḥ prayatnataḥ_)!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मदातिथ्यमवश्यं स्वीकर्तव्यमित्यत्र हेतुं वदन्नाह सदिति । मया कृतां  
+सम्पादितामेतां सत्क्रियां भवान् प्रतीच्छतु हि यतः हे राजन्  
+त्वमतिथिश्रेष्ठः अतो मया प्रयत्नतः पूजनीयः अतिथित्वेन सत्करणीयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सत्क्रियां हि भवानेतां प्रतीच्छतु मयोद्यताम् ।
+
+राजा त्वमतिथिश्रेष्ठः पूजनीयः प्रयत्नतः ॥ १४ ॥
+
+प्रतीच्छतु--अङ्गीकरोतु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -771,6 +1200,17 @@ evading the so-called hospitality for 'royals' and 'armies' from a poor hermit.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Being thus addressed by Vasiṣṭha, that mighty ascetic, king Viśvāmitra; said, ‘Even by this word of your relative to receiving me, hast you in fact done so.’
+</details>
+
+<details><summary>Griffith</summary>
+
+Thy welcome and each gracious word 
+Sufficient honour have conferred.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -820,6 +1260,27 @@ Thus addressed by Vasiṣṭha, the high-minded King Viśvāmitra (_viśvāmitro
 
 Reluctant to burden a forest hermitage, Viśvāmitra says his hospitality is already accomplished (_kṛtam_) by Vasiṣṭha’s courteous offer (_pūjāvākyena_, **Tilaka**; _priyavākyena_, **Govindarāja**) and by the fruits and roots in the grove. **Tilaka** notes the polite suggestion (_dhvaniḥ_): since royal delicacies are absent in a forest hermitage, we are content with these offerings (_rājabhojyābhāvād anenaiva vayaṃ saṃtuṣṭā iti dhvaniḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमिति । प्रियवाक्येनातिथ्यं कृतम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । वशिष्ठेन एवमनेन प्रकारेण उक्तो महामतिर्विश्वामित्रो राजा  
+प्रियवाक्येन मे आतिथ्यं त्वया कृतं भवदुक्तवचनेनैवास्मत्सन्तोषो जात  
+इत्यर्थः इत्यब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पूजावाक्येनेति । आतिथ्यं करिष्यामीत्येवं पूजावाक्येनैव मम पूजनं कृतमिति राजा ऽब्रवीत् ॥ १५ ॥
+
+(१ महामुनिःङ।)
+
+(२ प्रियवाक्येनङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -829,6 +1290,25 @@ Reluctant to burden a forest hermitage, Viśvāmitra says his hospitality is alr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O worshipful one, even with the fruits and roots that are in your asylum, with the water for washing my feet, and for sipping, you, with the sight of your revered self, have I been.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thou gavest roots and fruit to eat, 
+The treasures of this pure retreat,
+
+And water for my mouth and feet; 
+And--boon I prize above the rest--
+
+Thy presence has mine eyesight blest. Honoured by thee in every way,
+
+To whom all honour all should pay, 
+I now will go. My lord, Good-bye!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -851,6 +1331,26 @@ Reluctant to burden a forest hermitage, Viśvāmitra says his hospitality is alr
 
 “—and by the fruits and roots that are found in your hermitage, O venerable Lord (_phalamūlena bhagavan vidyate yat tavāśrame_), as well as by the water for my feet, water for sipping, and the auspicious sight of Your Reverence (_pādyenācamanīyena bhagavaddarśanena ca_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमिति त्रयः । प्रियवाक्येन आतिथ्यं करिष्यामीत्यनेन वचनेन । आतिथ्यं कृतं  
+तवाश्रमे यद्विद्यते तेन फलमूलेन सुपूजितः हत्यन्वयः । पूजार्हेण त्वयेति  
+शेषः । मैत्रेण स्नेहयुक्तेन । मत्वर्थीयाजन्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव विशदयन्नाह फलेति । हे भगवन् हे महाप्राज्ञ पूजार्हेण पूजायोग्येन  
+यत्तवाश्रमे विद्यते तेन फलमूलेन पाद्येन आचमनीयेन च भगवद्दर्शनेन भगवतस्तव  
+दर्शनेन च सर्वथा सर्वप्रकारेण पूजितो ऽहं गमिष्यामि अतस्ते तुभ्यं नमः  
+अस्तु मैत्रेण चक्षुषा त्वमीक्षस्व मां पश्य । द्वयोरेकत्रान्वयः ॥
+
+१।५२।१६,१७ ॥
+
+एवमिति । एवमनेन प्रकारेण पुनःपुनर्ब्रुवन्तमेव राजानं विश्वामित्रमुदारधीः  
+धर्मात्मा वशिष्ठः पुनरपि न्यमन्त्रयत । हिशब्दो ऽप्यर्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -860,6 +1360,16 @@ Reluctant to burden a forest hermitage, Viśvāmitra says his hospitality is alr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O profoundly wise one, excellently entertained by you, who art yourself worthy of homage. I how to you. I will go now. Do you regard me with a friendly eye.’
+</details>
+
+<details><summary>Griffith</summary>
+
+Regard me with a friendly eye.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -916,6 +1426,20 @@ The reverential salutation *namas te astu* is discussed in the endnote.
 
 **Tilaka** and **Govindarāja** explain _maitreṇa_ (‘affectionate’, _snehayuktena_) as formed with possessive _-aṇ_ (_matvarthīyāṇantam_), and **Govindarāja** notes that despite the king’s repeated refusals (_bahuśaḥ pratyuttare'pi_), Vasiṣṭha pressed his banquet invitation again and again.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मैत्रेण स्नेहयुक्तेन
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सर्वथा च महाप्राज्ञ पूजार्हेण सुपूजितः ।
+
+गमिष्यामि, नमस्ते ऽस्तु, मैत्रेणेक्षस्व चक्षुपा ॥ १७ ॥
+
+पूजार्हेणत्वयेति शेषः । मैत्रेणमत्वर्थीयो ऽजन्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -925,6 +1449,17 @@ The reverential salutation *namas te astu* is discussed in the endnote.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+As the king was speaking thus, the righteous- souled and generous Vasiṣṭha again and again pressed him to accept his hospitality.
+</details>
+
+<details><summary>Griffith</summary>
+
+Him speaking thus Vas'ishtha stayed, 
+And still to share his banquet prayed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -965,6 +1500,24 @@ Vashishta entreated the king repeatedly. [1-52-18]
 
 Even as the king spoke thus (_evaṃ bruvantaṃ rājānam_), the righteous-souled and noble-minded Vasiṣṭha invited and pressed him again and again (_nyamantrayata dharmātmā punaḥ punar udāradhīḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं ब्रुवन्तमिति द्वौ । पुनः न्यमन्त्रयत भोजनार्थं प्रार्थनमकरोत् ।  
+पुनःपुनरित्यत्र न्यमन्त्रयतेत्यनुषज्यते । बहुशः प्रत्युत्तरे ऽपि  
+पुनःपुनर्न्यमन्त्रयतेत्यर्थः । गाधेयः गाधिपुत्रः । बाढमित्यस्यैव विवरणं  
+यथेति ॥ १।५२।१८,१९ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवं ब्रुवन्तमिति । न्यमन्त्रयत भोजनार्थं नियमनं कृतवान्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+निमन्त्रणं--भोजनाय प्रार्थनम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -982,6 +1535,20 @@ When Gādhi’s son consents, Vasiṣṭha joyfully summons his spotless, dapple
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then Gādhi’s son answered Vasiṣṭha, ‘Very well. O potent ascetic, let that be which find favour in your sight.’
+</details>
+
+<details><summary>Griffith</summary>
+
+The will of Gádhi's son he bent, 
+And won the monarch to consent,
+
+Who spoke in answer. 'Let it be, 
+Great Hermit, as it pleases thee.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1033,6 +1600,31 @@ sage. So be it!" [1-52-19]
 
 **Rāma Varmā (_Tilaka_)** and **Govindarāja (_Bhūṣaṇa_)** note that _yathāpriyaṃ bhagavatas tathāstu_ explicates the particle of assent _bāḍham_. In v. 20, **Tilaka** glosses _kalmāṣīm_ as Vasiṣṭha’s dappled _homa_-cow (_citravarṇāṃ homadhenum_) and **Govindarāja** cites _Amarakośa_ (_‘citraṃ kirmīrakalmāṣa—’_), while **Śiromaṇi** explains _dhūtakalmaṣām_ as ‘washed clean of all stain’ (_prakṣālitapaṅkādikām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१९ ॥ अकारयत् । स्वार्थे णिः ।  
+२० ॥ वरूथिनीं चतुरङ्गबलम् । योजयित्वा समुवस्थाप्य तद्रूपाक्षौहिणीसंख्यसेनापरिवृतो भूत्वा ।  
+२३ ॥ तपोतिशयात्प्रशान्तहरिणत्वम् ।  
+२४ ॥ ज्ञानमात्राधिकृता नारदाद्या देवलोकसंचारिणो देवर्षयः । ज्ञानकर्मोभयाधिकृता ब्रह्मर्षयो भूप्रतिष्ठाः । अग्नितुल्यैरृषिभिः संकुलं व्याप्तमित्यन्वयः ।  
+२५ ॥ तथा ब्रह्मकल्पैश्चतुर्मुखतुल्यैः । तस्यैव सहजतपोवैभवात् । अब्भक्षैस्तन्मात्रभक्षैः संकुलम् ।  
+२६ ॥ ब्रह्मरोमनखजा वालखिल्या वैखानसाश्च । ऽये नखास्ते वैखानसाः । ये वालास्ते वालखिल्याःऽ इति श्रुतेरिति कतकः ।  
+२७ ॥ परमकल्याणस्वभावाद्ब्रह्मलोकोपमाश्रमस्य । जयतां शूराणाम् ।  
+२८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्ड एकपञ्चाशः सर्गः ।  
+५१ ॥ वसिष्ठं प्रणतो वसिष्ठेन स्वागतमित्युक्तश्चेति योजना ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बाढमिति । गाधेयो विश्वामित्रः बाढं स्वीकृतमेवेति वशिष्ठं प्रति उवाच ।  
+स्वीकारप्रकारमाह हे मुनिसत्तम भगवतस्तव यथाप्रियं तथैवास्तु । हशब्द  
+एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+बाढमित्यस्यैव विवरणम्--यथा प्रियमित्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1042,6 +1634,20 @@ sage. So be it!" [1-52-19]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This having been said by him, Vasiṣṭha, the best of those reciting mantras, joyfully called his sacrificial dappled cow, capable of purging away sins.
+</details>
+
+<details><summary>Griffith</summary>
+
+When, best of those who breathe the prayer, 
+He heard the king his will declare,
+
+He called the cow of spotted skin, 
+All spot without, all pure within.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1085,6 +1691,29 @@ are laved is gladdened, and started calling his speckled cow, namely Shabala, yc
 
 Thus addressed by him, Vasiṣṭha, foremost of prayer-reciters, was delighted (_tataḥ prītaḥ_) and summoned his dappled sacred cow, cleansed of all blemish (_ājuhāva ... kalmāṣīṃ dhūtakalmaṣām_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमिति । कल्माषीं चित्रवर्णाम्, शबलामिति यावत् । "चित्रं  
+किर्मीरकल्माष--" इत्यमरः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमुक्त इति । कल्माषीं चित्रवर्णाम्, होमधेनुम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । ततः आतिथ्यस्वीकारानन्तरमेवमुक्तः महातेजाः अतिशयतेजोविशिष्टः  
+जपतां वरः प्रीतो वशिष्ठः धूतकल्पमषां प्रक्षालितपङ्कादिकां कल्माषीं  
+चित्रवर्णविशिष्टां स्वधेनुमाजुहाव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवमुक्त इत्यादि । विश्वामित्रेणेति शेषः । कल्माषींविचित्रवर्णां, शबलामिति शेषः, ऽवर्णादनुदात्तात्तोपधात्तो नः" इत्यतो ङीष्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1095,6 +1724,20 @@ Thus addressed by him, Vasiṣṭha, foremost of prayer-reciters, was delighted 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Śabala! do you come soon; and hear my words. I intend to entertain this royal saint together with his forces. Do you enable me to entertain him, by yielding excellent viands.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Come, Dapple-skin,' he cried, 'with speed; 
+Hear thou my words and help at need.
+
+My heart is set to entertain 
+This monarch and his mighty train
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1143,6 +1786,25 @@ me. [1-52-21]
 
 In v. 22, **Tilaka** glosses _ṣaḍraseṣu_ as the six culinary tastes—sweet, sour, salty, pungent, bitter, and astringent (_madhurādiṣu_)—and _yathākāmam_ as ‘in full accordance with each guest’s satisfaction’ (_tatparitṛptyanatikrameṇa_). **Govindarāja** cites the _Nighaṇṭu_ (_arthe kṛte ca tādarthye_) on _kṛte_ (‘for my sake’).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एहीति । सबलस्येति राजर्षेस्सत्कारं कर्तुं व्यवसितः उद्युक्तः । मे मम कृते । संविधत्स्व तदुपयोगिपदार्थजातं सम्पादय
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रकारमाह एहीति । हे शबले शबलाभिधे क्षिप्रं शीघ्रं त्वमेहि एहि मम वचो  
+ऽपि श्रृणु सबलस्य सैन्यसहितस्य अस्य राजर्षेर्विश्वामित्रस्य महार्हेणैव  
+भोजनेन सत्कारं कर्तुमहं व्यवसितः उद्युक्तो ऽस्मि अतः मे सत्कारं  
+संविधत्स्व संसाधय । सार्धश्लोक एकान्वयी । चशब्द एवार्थे हिर्हेतौ  
+सत्कारमित्युभयान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शबलेति संज्ञात्वतो वर्णार्थत्वाभावान्न ङीष् । महार्हेण भोजनेन सत्कारं कर्तुं व्यवसित इति योजना । तदर्थं संविधत्स्वस्वतस्तदुपयोगिवस्तुजातं संपादय
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1152,6 +1814,23 @@ In v. 22, **Tilaka** glosses _ṣaḍraseṣu_ as the six culinary tastes—swee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O divine one, O you that confer everything that is desired, do you grant everyone whatever be ask among edibles impregnated with the six tastes.
+</details>
+
+<details><summary>Griffith</summary>
+
+With sumptuous meal and worthy fare; 
+Be thine the banquet to prepare.
+
+Each dainty cute, each goodly dish, 
+Of six-fold taste as each may wish--
+
+All these, O cow of heavenly power, 
+Rain down for me in copious shower:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1199,6 +1878,30 @@ The six tastes that shall comprise an Indian meal are: 1] caustic, 2] acidic, 3]
 
 “Whatever delicacy among the six tastes is cherished by each guest according to his desire (_yasya yasya yathākāmaṃ ṣaḍraseṣv abhipūjitam_), rain down all of that for my sake, O divine wish-milking cow (_tat sarvaṃ kāmadhug divye abhivarṣa kṛte mama_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यस्येति । षड्रसेषु यद्यस्य यस्य अभिपूजितम् अभिमतम् । तसर्त्वं यथाकामं मम  
+कृते अभिवर्षेत्यन्वयः । "अर्थे कृते च तादर्थ्ये निपातद्वयमव्ययम्" इति  
+निघण्टुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यस्य यस्येत्यादि । षड्रसेषु मधुरादिषु । यद्यस्य यस्याभिपूजितम् अभिमतं तत्सर्वं यथाकामं मम कृते अभिवर्ष प्रवर्षस्वेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव विशदयन्नाह यस्येति । हे कामधुक् हे दिव्ये यस्य यस्य राजसम्बन्िधनः  
+षड्रसेषु यत् यत् अभिपूजितं भोजनेच्छाविषयीभूतं तस्य तस्य तत् सर्वं  
+यथाकामं यथेच्छं मम कृते मत्सन्तोषार्थमभिवर्ष
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मधुरादिषड्गसेषु यस्य यस्य यदभिपूजितं--अभीष्टं तत्सर्वं यथाकामंतत्तत्प्रीत्यनतिक्रमेण मम कृतेमत्प्रयोजनार्थमिति मदर्थकृते इति च तादर्थ्ये निपातद्वयमीरितं, अभिवर्ष
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1208,6 +1911,22 @@ The six tastes that shall comprise an Indian meal are: 1] caustic, 2] acidic, 3]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And do you, O Śabala, speedily create sapid viands to be chewed, sucked, licked, or drunk.
+</details>
+
+<details><summary>Griffith</summary>
+
+Viands and drink for tooth and lip, 
+To eat, to suck, to quaff, to sip--
+
+Of these sufficient, and to spare, 
+O plenty-giving cow, prepare.' [^gr1_1_52_p5_n1]
+
+[^gr1_1_52_p5_n1]: Sweet, salt, pungent, bitter, acid, and astringent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1265,6 +1984,43 @@ Vishvamitra continued his narration. [1-52-23]
 **52.23 (The Fivefold Culinary Classification)**
 
 **Tilaka** distinguishes the five categories of food Śabalā is asked to create: _rasena_ (sweet juices and soups), _annena_ (chewed dishes such as cakes and boiled rice, _bhakṣyabhojyādinā_), _pānena_ (spiced drinks, _pānakarasādinā_), _lehyam_ (confections licked with the tongue, _jihvāgrāhyaṃ phāṇitādi_), and _coṣyam_ (juicy fruits sucked with the lips, _adharapuṭagrāhyam āmraphalādi_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे द्विपञ्चाशः सर्गः  
+॥ ५२ ॥
+
+रसेनेति । रसेन रसायनभेदेन, अन्नेन भक्ष्येन शष्कुलीलाजादिना, पानेन पेयेन  
+पानकरसादिना, लेह्यचोष्येण लेह्येन जिह्वास्वाद्येन क्षौद्रादिना, चोष्येण  
+अधरपुटग्राह्येण दध्यादिना च समन्वितम् । "सर्वो द्वन्द्वो  
+विभाषयैकवद्भवति" इत्येकवद्भावः । अन्नानां शाल्यन्नादीनाम् । निचयं राशिम्  
+। अनेन भक्ष्यभोज्यलेह्यचोष्यपेयखाद्यरूपषड्विधाभ्यवहारा दर्शिताः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रसेनेति । रसेन रसवता अन्नेन भक्ष्येण शष्कुल्यादिना, पानेन पेयेन पानकरसादिना । लेह्येन जिह्वास्वाद्येन क्षौद्रादिना । चोष्येण अधरपुटग्रह्येण दध्यादिना । अन्नानां निचयं शाल्यन्नाज्यादिभोज्यसमूहम् । सर्वमुच्चावचम् । शबले इति धेनु सम्बोधनम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इच्छाविषयीभूतं नामतः परिगणयन्नाह रसेनेति । हे शबले रसेन रसयुक्तेन अनेन  
+अपूपादिना पानेन पानयोग्येन पानकरसादिना लेह्यचूष्येण लेह्येन  
+जिह्वास्वादनीयक्षौद्रादिना चूष्येण आम्रफलादिना संयुतं  
+सर्वमन्नाद्यनिचयमोदनादिसमूहमिहास्मिन्काले एव सृजस्व उत्पादय । तुशब्द  
+एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे द्विपञ्चाशः सर्गः
+
+--
+
+रसेन--रसायनभेदेन । लेह्यंजिह्वाग्राह्यक्षौद्रादि । चोष्यंअधरपुटग्राह्यमरीचिरसादिः ।
+
+लेह्यचोष्यमिति । ऽसर्वो द्वन्द्वो विभाषाऽ इत्येकत्वम् । एवमुक्तरूपाणां निचयंराशिं कृत्स्नं सृदस्व । अगार(२३ १२)मानः सर्गः
 </details>
 </details>
 

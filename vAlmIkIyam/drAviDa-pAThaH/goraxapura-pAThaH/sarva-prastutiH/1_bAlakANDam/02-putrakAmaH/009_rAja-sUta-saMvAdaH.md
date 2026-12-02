@@ -36,6 +36,13 @@ Speaking in private, the counselor-charioteer Sumantra recounts to King Daśarat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Hearing all about it, the king’s charioteer addressed the monarch in private, saying, Do you listen to what is related in the Purāṇas, and to what I have heard myself!
+
+This horse-sacrifice is enjoined by the family priests; and I have myself heard the following story celebrated in ancient chronicle.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतच्छ्रुत्वा रहः सूतो राजानमिदमब्रवीत् ।  
@@ -99,6 +106,29 @@ _____________
 
 $1c
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ भगवदवतारासाधारणकारणं पुत्रेष्टिमुपक्षिपति सर्गत्रयेण  
+एतच्छ्रुत्वेत्यादि । सूतः सारथित्वेन मन्त्रित्वेन च स्थितः सुमन्त्रः ।  
+रह एकान्ते इदमब्रवीत्, अन्तःपुरमागत्योक्तवानित्यर्थः । अयं  
+अश्वमेधप्रवृत्तिरूपः पुत्रार्थोपायः । ऋत्विग्भिः वसिष्ठादिभिः उपदिष्टः,  
+मया तु पुरावृत्तः इतिहासरूपः यः श्रुतः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पत्न्या ज्ञापनौत्तरकालिकं वृत्तमाह एतदित्यादिभिः । सूतः सुमन्त्रः रहः  
+अन्तःपुरम् । प्राप्येति
+
+शेषः । एतत्पुत्रोद्देश्यकयागारम्भकवचनं श्रुत्वा इदं वक्ष्यमाणं वचनं  
+राजानमब्रवीत् । तदेवाह ऋत्िवग्भिर्वसिष्ठादिप्रमुखैरुपदिष्टः यः अयं  
+पुत्रोपायभूतो यागः सः पुरा पूर्वं वृत्तः राजभिः सम्पादितः मया श्रुतः  
+इतिहासपुराणादिश्रवणद्वारा निश्चितः । सुमन्त्रस्य  
+मन्त्रित्वसूतत्वोभयोक्त्या तदुभयधर्माक्रान्तत्वं बोध्यम् ।  
+अब्रवीदित्यस्यानन्तरं ऽश्रूयतां यत्पुरावृतं पुराणे च मया श्रुतम्ऽ  
+इत्यर्द्धश्लोको ऽपि भट्टसम्मतः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -109,6 +139,11 @@ $1c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And what the worshipful Sanatkumāra had said formerly in the presence of the saints, applies, O king, to the case of your having a son.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -176,6 +211,37 @@ _____________
 
 In `1.9.19a` (ऋश्यशृङ्गस्तु जामाता पुत्रांस्तव विधास्यति), why is Śāntā's husband Ṛśyaśṛṅga called `your son-in-law' (तव जामाता) when Śāntā was given in marriage by King Romapāda of Aṅga? Govindarāja states the celebrated genealogical tradition directly: दशरथस्यौरसी शान्ता दत्ता रोमपादस्य — Śāntā was born as the biological daughter (_aurasī_) of King Daśaratha and had been given in adoption to his close friend, the childless King Romapāda! Both _Tilaka_ and _Śiromaṇi_ add that even by friendship alone, the son-in-law of Daśaratha's bosom friend Romapāda is his own son-in-law (मित्रजामाता स्वस्यापि जामातैव), and note that the explicit account of their kinship will be told in Sarga 11.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतिज्ञानातस्संतोषः ।  
+१३ ॥ हर्षजनितानन्दाश्रुपारिप्लवनेत्रः ।  
+१४ ॥ समर्थेति । ऽचतुःशता रक्षन्तिऽ इति श्रुते रक्षणसमर्थैश्चतुःशतराजपुत्रै रक्षितः । सोपाध्यायः । उपाध्यायपदेन प्रधानर्त्विजः । अश्वस्य मेध्यस्य पदे पदे जुहोतीत्युक्तहोमनिर्वाहाय तत्साहित्यम् ।  
+१५ ॥ शान्तयो विघ्ननिवारककर्माणि । वर्धन्ताम् । छान्दसो णिलोपः । यथाकल्पं यथाक्रमम् । ऽक्रमस्तु कथ्यते कल्पःऽ इति भागुरिः । यथाविधि शास्त्रोक्तविध्यनतिक्रमेण शक्य इति काकुरत्र । सर्वेण सर्वगुणयुक्तेनापि राज्ञायं यज्ञः प्राप्तुं शक्यः । अपि तु नेत्यर्थः ।  
+१६ ॥ तदेवाह—नेति । यद्यत्र यज्ञे कष्टो महाप्रायश्चित्तनाश्योऽपराधो विध्यपराधः क्रियालोपादिरूपो न स्यात्, स्यादप्यन्यः प्राप्यः स त्वतियतसाध्यः, अतो न सर्वसुलभः । हि यतो यज्ञादिषु मन्त्रक्रियालोपादिना राक्षसत्वं प्राप्ता ब्राह्मणा ब्रह्मराक्षसा विद्वांसो यज्ञतन्त्रज्ञाश्छिद्रमपचारं मृगयन्ते । ते चेषदपचारं दृष्ट्वा स्वयं तेषु प्रविश्यापचारधारां संपादयन्ते । अतो न सर्वप्राप्यः ।  
+१७ ॥ किं च विधिहीनस्य यज्ञस्य कर्ता यजमान ऋत्विक्संघश्च सद्यो विनश्यति । तत्ततो हेतोर्यथा म एष यज्ञो विधिपूर्वं शास्त्रोक्तप्रकारेण, न तु तदपचारेण, यथा समाप्यते तथा विधानं यत्नः क्रियताम् । नन्वेवं चेदशक्यमेतत्तत्राह—यूयं तथाकरणेषु समर्थाः शक्ता इति । इत्येवंकारोत्साहनानि राजा चक्र इत्यर्थः । ते प्रतिपूजिता मन्त्रिणस्तथेत्यवदन् । ऽप्रत्यपूजयन्ऽ इति पाठे चेति शेषः ।  
+१९ ॥ पार्थिवेत्यर्धं पूर्वान्वयि । वर्धयन्त इत्यस्याशीर्भिरिति शेषः ।  
+२१ ॥ उपसंदिष्ट इति त्रिपदम् । समित्यस्याप्यतामित्यनेनान्वयः । व्यवहितप्रयोग आर्षः ।  
+२२ ॥ ताः पत्नीर्यज्ञार्हाः ।  
+२३ ॥ दीक्षां दीक्षाविषयदृढनिश्चयं विशत कुरुत । वर्चः कान्तिः । मुखपद्मानीति रूपकम् । वसन्तकाला चरव्च्छिन्नपद्मोपमा च ।  
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डेऽष्टमः सर्गः ।  
+एतदिति । हयमेधं सुतार्थं करिष्यामीति राजवाक्यम् । सूतः सुमन्त्रः । स हि राज्ञ उभयधर्मा । सूतो  
+ऋत्विगिति । ऋत्विग्भिरयमश्वमेधरूपः पुत्रोपाय उपदिष्टः । मया त्वितिहासविषयः किंचिद्विशेषविशिष्टः श्रुत इत्यर्थः । तमाह—सनदित्यादिना । कथां सर्वज्ञत्वाद्विष्यद्विषयाम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वश्रुतं विशदयन्नाह सनत्कुमार इति । हे राजन् ऋषीणां सन्निधौ समीपे तव  
+पुत्रागमं प्रति पुत्रप्राप्तिसम्बन्धिनीं कथां भगवान्  
+त्रैकालिकज्ञानरूपैश्वर्यविशिष्टः सनत्कुमारः पूर्वं कथितवान्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ पुत्रप्राप्त्यसाधारणोपायप्रवृत्तिप्रस्तावः--एतच्छुत्वेत्यादि । एतदिति । पुत्रार्थं अश्वमेधप्रवृत्तिमित्यर्थः । सूतःसुमन्त्रः । स तूभयधर्मा राज्ञः । इदंवक्ष्यमाणम् । अयं अश्वमेधप्रवृत्तिरूपपुत्रार्थोपायस्ते ऋत्विग्भिरुपदिष्टः, मया तु पुरावृत्त इतिस्वरूपतो ऽन्य एव त्वत्पुत्रावाप्तये श्रुतः
+
+कथमित्यतः--सनत्कुमार इत्यादि । कथामिति । सर्वज्ञत्वाद्भविष्यद्विषयिणीमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -186,6 +252,11 @@ In `1.9.19a` (ऋश्यशृङ्गस्तु जामाता पु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Kaśyapa has a son known by the name of Vibhāṇḍaka. He will get a son called Ṛṣyaśṛṅga. And he will grow up and pass his days in the forests.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -244,6 +315,31 @@ means a peak.
 
 **4:** `To him shall be born a son famous by the name of Ṛśyaśṛṅga; reared perpetually in the forest, that ascetic shall ever roam the woods.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ख्यातो भविष्यतीति ऋष्यशृङ्ग इति ख्यास्यमानः । ‘धातुसंबन्धे’ इति साधुत्वम् । नित्यसंवृद्धः । पित्रा वने नित्यं वर्धित इत्यर्थः । सर्वथा पौरादिव्यवहारानभिज्ञत्वं नित्यपदेन सूचितम् । अत एव पितुर्न क्वापि त्वया गन्तव्यमित्याज्ञानुवर्तनाद्वनचरत्वम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कश्यपस्य तु पुत्रो ऽस्ति विभण्डक इति श्रुतः ।
+
+कश्यपस्येति । ख्यातो भविष्यतीत्यत्र "धातुसम्बन्धे प्रत्ययाः" इति  
+भूतभविष्यतोः साधुत्वम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तामेवाह कश्यपस्येति । विभाण्डक इति नाम्ना श्रुतः कश्यपस्य पुत्रो ऽस्ति ।  
+ऋष्यशृङ्ग इति नाम्ना ख्यातः प्रसिद्धः तस्य विभाण्डकस्यापि पुत्रो  
+भविष्यति । तु शब्दो ऽप्यर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+का भविष्यन्मत्पुत्रप्राप्तिविषयिणी कथेत्यतः--काश्यपस्येत्यादि । वभण्डकास्तित्वं सनत्कुमारकथाकथनकालीनम् । ऋश्यशृङ्गजनिस्तस्मात् भाविनी । तदाख्यातो भविष्यतीति । धातुसम्बन्धे प्रत्यया इति न्यायेन भूतभविष्यतोस्साधुत्वम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -254,6 +350,11 @@ means a peak.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And that foremost of Brāhmaṇas will not know anything else save following his father. And, O king, it is rumoured abroad, and also always said by the Vipras, that the high-souled one will practise (Those that assume the staff and the kamaṇḍalu are reckoned the first order; while those that continue to live with their wives are considered as next in worth.) the two modes of Brahmacarya life.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -313,6 +414,53 @@ deciphered by some commentators.
 
 `Through constant attendance upon his father, that foremost of Brāhmaṇas knows no other human being; and of that high-souled sage there shall be a twofold practice of celibacy (Brahmacarya)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नान्यमिति । जानातीति भविष्यति वर्तमानसामीप्यात् । पित्रनुवर्तनात्पित्रा सहवासात् । ब्रह्मचर्यस्य द्वैविध्यम् । मेखलाजिनादिधारणरूपं मुख्यं ब्रह्मचर्यम्, दारेषु ऋतुगमनरूपं परं गौणम् । तत्प्रकारद्वयमप्यस्य भविष्यति । द्विविधशब्दाद्बहुव्रीहेः ष्यञ् ।
+
+लोकेष्वित्यर्धं पूर्वान्वयि । एवं पित्रग्न्यादिसेवया । समभिवर्ततेति भविष्यति लङ्, अडभावश्चार्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । अन्यं ग्रामग्रामीणादिकम्, न जानाति न ज्ञास्यति
+
+द्वैविध्यमिति । द्वैविध्यं द्वैधीभावः, स्त्रीसङ्गकृतो भङ्ग इत्यर्थः ।  
+लोकेषु प्रथितमित्यत्र ब्रह्मचर्यमित्यनुषङ्गः । यद्वा मेखलाजिनदण्डादिना  
+लोकेषु प्रथितम्, विप्रैः स्मर्तृभिः कथितमृतुगमनलक्षणं च ब्रह्मचर्यस्य  
+द्वैविध्यं भविष्यति । आह याज्ञवल्क्यः "षोडशर्तुनिशाः स्त्रीणां तस्मिन्  
+युग्मासु संविशेत् । ब्रह्मचार्येव पर्वाण्याद्याश्चतस्रश्च वर्जयेत् ॥ "  
+इति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एतच्छुत्वेति । एतत् सुतार्थं हयमेधं करिष्यामीति राजवाक्यम्, सूतः सुमन्त्रः । तत्किमित्यत आह ऋत्विग्भिरिति । अयमश्वमेधरूपप्रकारः । ऋत्विग्भिर्वसिष्ठादिभिः, पुरावृत्तः इतिहासलक्षणः
+
+स वन इति । नान्यं जानातीति भविष्यदर्थे लट्
+
+द्वैविध्यमिति । द्वैविध्यं ब्रह्मचर्यस्येति द्वैविध्यं विभागः, गृहस्थो भविष्यतीत्यर्थः । लोकेषु प्रथितं ब्रह्मचर्यं दैविध्यमित्यनुषङ्गः । यद्वा विवाहात्पूर्वं तत्परं चेति ब्रह्मचर्यद्वैविध्यम् । विवाहात्परं ब्रह्मचर्यं कथं सङ्घटत इति चेत्, नियतकालभार्योपगमस्यापि ब्रह्मचर्यरूपत्वात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । वनचरैः सह वने नित्यं संवृद्धः विप्रेन्द्रो विप्रश्रेष्ठः स मुनिः  
+नित्यं पित्रनुवर्त्तनात् पितृपरिचर्यातः अन्यत्किञ्चिन्न जानाति
+
+द्वैविध्यमिति । हे राजन् ब्रह्मणि वेदे चर्या स्थितिर्यस्य अत एव महात्मनः  
+पूज्यस्वरूपस्य ऋष्यशृङ्गस्य विप्रैः सदा कथितं वर्णितम् । अत एव लोकेषु  
+प्रथितं प्रसिद्धं दैविध्यं द्वौ सीतारामौ विशेषेण ध्यायति तस्य भावः ।  
+निरन्तरसीतारामध्यानमित्यर्थः । भविष्यति । एतेन तत्पितुरपि  
+सीतारामोपासकत्वं व्यक्तम् । चो हेतौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नित्यंसंवृद्धःपुरपौरग्रामग्रामीणादिस्वरूपव्यापारानुभवराहित्येनैव संवृद्धःपित्रा वर्धित इत्यर्थः । अत एव वनचरत्वादि । पित्रनुवर्तनादिति । न क्कापि त्वया गन्तव्यं इति पित्राज्ञानुवर्तनादित्यर्थः
+
+द्वैविध्यमित्यादि । यद्ब्रह्मचर्यं लोकेषु मेखलाजिनादिना सर्वलोकस्य प्रसिद्धं, यच्च विप्रैर्याज्ञवल्क्यादिस्मर्तृभिः कथितमृतुगमनलक्षणं गौणब्रह्मचर्यमस्ति तदिदं द्वैविध्यंद्विप्रकारकब्रह्मचर्यं च महात्मनस्तस्य भविष्यति । द्वे विधे यस्य तद्द्विविधम्, तस्य भाव इति ष्यञ्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -366,6 +514,33 @@ Brahmans, and thus time will pass on with that kind of his conduct. [1-9-6]
 
 `—celebrated across the worlds, O King, and ever extolled by the Brāhmaṇas. As he lives thus, a certain stretch of time shall pass—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तथाविधस्य द्वितीयब्रह्मचर्यस्य प्रसक्तिं दर्शयति तस्येत्यादिना । तस्य  
+अग्निं यशस्विनं पितरं चाद्गुरुं च शुश्रूषमाणस्य प्रथमे ब्रह्मचर्ये  
+वर्तमानस्येत्यर्थः । कालः कतिपयकालः समभिवर्तत । भविष्यदर्थे लङ् ।  
+"छन्दसि लुङ्लङ्लिटः" इति सर्वलकारापवादत्वेन लङो ऽपि विधानात्,  
+अडभावश्चार्षः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्येति । कालः समभिवर्तत इति भविष्यदर्थे लङ्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । अग्निं यशस्विनं पितरं च शुश्रूषमाणस्य सेवमानस्य एवं  
+सीतारामध्यानप्रकारेण वर्तमानस्य तस्य ऋष्यशृङ्गस्य कालः  
+विवाहादिहेतुभूतसमयः समभिवर्तत सम्प्राप्स्यति । भविष्यति लङ् ।  
+आगमशास्त्रस्यानित्यत्वादड्विरहः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ कथं तथा वनचरस्य यथोक्तगौणब्रह्मचर्यस्य प्रसक्तिरित्यतः तदुपपादनम्--तस्येत्यादि । अग्न्यादिकं शुश्रूषमाणस्य एवं मुख्यब्रह्मचर्ये वर्तमानस्य कालःकतिपयः समभिवर्तत । ऽछन्दसि लुङ्लुङ्लिटःऽ इति भविष्यति लह्, अडभावश्छान्दसः, समभिवर्तिष्यतेगमिष्यतीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -377,6 +552,11 @@ Brahmans, and thus time will pass on with that kind of his conduct. [1-9-6]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And he spent some time in serving the sacrificial fire and his famous sire. At this time, the powerful Romapāda of exceeding strength will be famed as king of the Aṅgas.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -444,6 +624,35 @@ famine in that country...[1-9-8b, 9a]
 
 **8:** `—shall be the renowned and mighty King of the Aṅga country. Through a transgression of Dharma committed by that King, there shall befall a most dreadful—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्यतिक्रमाद्राजोचितधर्मविलोपनात् । दारुणत्वं बहुकालव्यापित्वात् ।
+
+घोरत्वं सर्वराष्ट्रव्यापनात् । वृत्तायां जातायाम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्येति । व्यतिक्रमात् विधिनिषेधोल्लङ्घनात् । सुदारुणा बहुकालव्यापिनी, सुघोरा स्वकीयसर्वराष्ट्रव्यापिनी, अत एव सर्वभूतभयावहा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतस्मिन्निति । एतस्मिन् विवाहादिहेतुभूते काले एव प्रतापवान्महाबलश्च  
+रोमपादो राजा अङ्गेषु अङ्गदेशेषु प्रथितः ख्यातो भविष्यति । तुश्चार्थे
+
+तस्येति । तस्य राज्ञो व्यतिक्रमाद्विरुद्धधर्माचरणात्सुदारुणा  
+बहुकालिकात्वेन कठिना सुघोरा सर्वतद्देशव्यापिनीत्वेन दुःसहा अत एव  
+सर्वभूतभयावहा च अनावृष्टिः वृष्ट्यभावो भविष्यति । वैशब्दश्चार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एतस्मिन्तस्य ब्रह्मचर्यदशायामित्यर्थः
+
+व्यतिक्रमात्क्षत्रनित्यप्राप्तप्रजापरिपालनवर्णाश्रमशिक्षणादिधर्मविलोपनादित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -455,6 +664,11 @@ famine in that country...[1-9-8b, 9a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And in consequence of some default on his part, there will occur in his kingdom a terrible and dreadful drought, capable of striking terror in the all.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -525,6 +739,49 @@ how the purification from sin will be... [1-9-10b, 11a]
 
 **10:** `—shall summon Brāhmaṇas grown old in sacred learning and say to them: &quot;You are deeply versed in sacred rites and Dharma, and knowers of the ways and usages of the world—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्रुतेन वेदाध्ययनेन संवृद्धान् । श्रुतकर्मणोऽनावृष्टिकराश्रुतकर्मणः । यतो भवन्तो लोकव्यवहारज्ञाः ।
+
+समेति । तस्य मत्पापस्य प्रायश्चित्तं यथा भवति तथा नियममनुष्ठेयांशं समादिशन्त्वित्यन्वयः । उक्ताः पृष्टाः ।
+
+ते च शुद्धब्रह्मचारिणे कन्यादानं प्रायश्चित्तमूचुरित्याह—वक्ष्यन्तीति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनावृष्ट्यामिति । श्रुतेन वृद्धाः श्रुतवृद्धाः, बहुभ्यो बहुधा  
+श्रुतशास्त्रा इत्यर्थः । प्रवक्ष्यति चेत्यन्वयः
+
+भवन्त इति । श्रुतधर्माणः "धर्मादनिच् केवलात्" इत्यनिच् ।  
+लोकचारित्रवेदिनः लोकाचारज्ञाः, अतः अनावृष्टिमूलस्य मत्पापस्य  
+प्रायश्चित्तं यथा भवेत् तादृशं नियममनुष्ठेयधर्मम्, आदिशन्तु
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अनावृष्ट्यामिति । अनावृष्ट्यां वृष्ट्यभावे वृत्तायां प्रवृत्तायां  
+दुःखसमन्वित एव राजा रोमपादः श्रुतवृद्धान् श्रुतेन  
+अनेकलौकिकवैदिकवृत्तश्रवणेन वृद्धान्सम्पन्नान्ब्राह्मणान् । चकारेण  
+अन्यानपि बहुश्रुतक्षत्रियादीन्समानीय प्रवक्ष्यति । तुशब्द एवार्थे ।  
+श्रुतसंवृद्धानिति भट्टसम्मतः पाठः
+
+राजोक्तिमेवाह भवन्त इति । श्रुतधर्माणः श्रुता धर्मा  
+अनेकलौकिकवैदिकवृत्तानि अत एव लोकचारित्रवेदिनः  
+लोककर्त्तव्यविषयकनिश्चयवन्तः भवन्तः प्रायश्चित्तं मत्कृतपापशोधनं यथा  
+भवेत्तथा नियमं कर्त्तव्यनियमनं समादिशन्तु सम्यग्बोधयन्तु । ऽप्रायः  
+पापमिति प्रोक्तं चित्तं तच्छोधनं स्मृतम्ऽ इति स्मृतिः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+श्रुतेन वृद्धाः श्रुतवृद्धाः
+
+समादिशन्तु । यथा चेन्मत्पापस्यानावृष्ट्यादिमूलस्य प्रायश्चित्तं भवति तादृङ्नियममनुष्ठेयांशमादिशन्तु
+
+एवं राज्ञा पृष्टास्ते शुद्रब्रह्मचारिणे कन्याप्रदानमेव परं प्रायश्चित्तमिति वक्ष्यन्तीत्युपदिश्यते--वक्ष्यन्तीत्यादि--कन्यां प्रयच्छेत्यन्तेन । आनाय्येति । नीञो हेतुमण्ण्यन्ताल्ल्यप् । महीपाल ऋश्येति ऽऋत्यकःऽ इति प्रकृतिभावः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -542,6 +799,11 @@ The Brāhmaṇas advise King Romapāda to bring Vibhāṇḍaka’s Veda-masteri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And filled with grief on account of this drought, the king will call about him Veda-accomplished Brāhmaṇas, and speak to them, saying, You are conversant with the Vedic ritual and the social duties. Do therefore, tell me how to expiate for this evil
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -564,6 +826,22 @@ The Brāhmaṇas advise King Romapāda to bring Vibhāṇḍaka’s Veda-masteri
 
 `&quot;Pray enjoin a sacred observance whereby expiation (Prāyaścitta) of my sin may be accomplished.&quot; Thus addressed by the King, all those foremost of Brāhmaṇas—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वक्ष्यन्ति ते महीपालं ब्राह्मणा वेदपारगाः ।
+
+शुद्धब्रह्मचारिणे कन्याप्रदानमेव परमं प्रायश्चित्तमिति वक्ष्यन्तीत्याह  
+वक्ष्यन्तीत्यादिना । सर्वोपायैः नानाविधोपायैः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वक्ष्यन्त इति । वेदपारगाः ते पृष्टाः ब्राह्मणाः महीपालं वक्ष्यन्ते  
+कथयिष्यन्ति । तत्कथनमेवाह हे राजन् विभाण्डकसुतम् ऋष्यशृङ्गं सर्वोपायैः  
+निःशेषयत्नैरिह आनय । प्रायश्चित्तं यथाभवेदित्यस्यानन्तरम् ऽइत्युक्तास्ते  
+ततो राज्ञा सर्वे ब्राह्मणसत्तमाःऽ इति श्लोकार्द्धमपि भट्टसम्मतम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -575,6 +853,13 @@ The Brāhmaṇas advise King Romapāda to bring Vibhāṇḍaka’s Veda-masteri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus accosted by the king, those excellent Brāhmaṇas versed in the Vedas, will say to the ruler of earth.
+
+Do you, O monarch, by all means, bring Vibhāṇḍaka’s son. And having, O king, brought that Brāhmaṇa versed in the Vedas, Vibhāṇḍaka’s son Ṛṣyaśṛṅga, and duly honoured him, do you, O monarch, with a concentrated mind, perform the betrothal of your daughter Śāntā, with him according to the ordinance.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -641,6 +926,35 @@ give him your daughter Shanta in marriage to that Vedic Brahman and the son of S
 
 **13:** `&quot;And having caused Ṛśyaśṛṅga—the son of Vibhāṇḍaka, a Brāhmaṇa who has mastered the Vedas—to be brought hither and reverently honored, O Protector of the Earth, bestow upon him in marriage your daughter Śāntā according to sacred rule, with a devoted and focused mind.&quot;
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऽआनाय्य तुऽ इति पाठः । महीपाल ऋष्येति प्रकृतिभावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आनाय्येति । ऋश्यशृङ्गम् इत्यत्र "ऋत्यकः" इति प्रकृतिभावः । आनाय्येति  
+आङुपसृष्टात् "णीञ् प्रापणे" इत्यस्माद्धेतुमण्ण्यन्ताल्ल्यप् । प्रयच्छ  
+देहि । ऋश्यशृङ्गायेति शेषः । सुसत्कृतमित्यानयनक्रियाविशेषणम् ।  
+सुसमाहितः, निर्विचार इति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आनयनानन्तरकालिककर्त्तव्यमाह आनाय्येति । हे महीपाल ऋष्यशृङ्गं सुसत्कृतं  
+यथा भवति तथा आनाय्य स्वपुरं प्रापय्यैव सुसमाहितः एकाग्रचित्तस्त्वं  
+शान्तां कन्यां विधिना
+
+वेदोक्तविधानेनैव प्रयच्छ । तस्मै एव देहीत्यर्थः । तुवैशब्दौ एवार्थौ ।  
+महीपालेत्यत्र संहिताकार्यविरहः ऽऋत्यकऽ इति प्रकृतिभावात् ।  
+पादान्तस्थत्वेन संहिताया अभावाच्च
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रयच्छ । ऋश्यशृङ्गायेति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -650,6 +964,11 @@ give him your daughter Shanta in marriage to that Vedic Brahman and the son of S
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And hearing those words of theirs, the king will began to think as to how he can bring over that one endowed with energy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -691,6 +1010,29 @@ that self-controlled sage to his place... [1-9-14]
 
 `Hearing their words, the King shall fall into deep reflection: &quot;By what stratagem can that ascetic of mighty spiritual energy be brought hither?&quot;
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राज्ञश्चिन्तामभिनयति—केनेति । वीर्ये जितेन्द्रियत्वं विद्यावृत्ततपोवीर्यं च ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तेषामिति । वीर्यवान् वशीकृतेन्द्रियः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेषामिति । तेषामुपदेष्टृ़णां वचनं श्रुत्वैव राजा चिन्तां विचारं  
+प्रपत्स्यते प्राप्नोत् । तत्स्वरूपमाह वीर्यवान् तपोजनितपरमबलविशिष्टः सः  
+ऋष्यशृङ्गः इह एवानेतुं केन उपायेन शक्यम् । तुवैशब्दौ एवार्थौ । शक्यमिति  
+सामान्ये नपुंसकम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+राज्ञश्चिन्ताभिनयः--केनोपायेनेत्यादि । वीर्यवान्विद्यावृत्ततपोवीर्यवान्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -700,6 +1042,11 @@ that self-controlled sage to his place... [1-9-14]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then in consultation with his counsellors, the prudent king having come to a conclusion will, honouring them duly, desire his priest and his courtiers to set out in quest of Ṛṣyaśṛṅga.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -737,6 +1084,34 @@ honouring them well, and then sends them... [1-9-15]
 
 `Then the self-possessed King, having deliberated with his ministers, shall dispatch his family priest and ministers, duly honored with gifts, to bring him.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवमनुनीयाथ क्षमानुचितान्गणिकाप्रेषणादि-
+
+मन्त्री च । पुरावृत्तमितिहासः । य इतिहासः पुराणे च । चेन ऋषिकथ्यमानकथासंग्रहः । मया श्रुतः स श्रूयताम् ।
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये बालकाण्डे नवमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । विनिश्चिन्य ब्राह्मणं ब्राह्मणा एवानेष्यन्तीति निश्चित्य । ततः  
+तस्माद्देशात् । प्रेष्यति प्रेषयिष्यति । भविष्यदर्थे लट् । "कालसामान्ये  
+लड्वक्तव्यः" इति वचनात्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । ततः प्रेष्यति प्रेषयिष्यति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः विचारानन्तरमात्मवान् प्रशस्तबुद्धिविशिष्टः धर्मविद्राजा  
+मन्त्रिभिः सह विनिश्चित्य आनयनोपायनिश्चयं कृत्वा पुरोहितममात्यांश्च ततः  
+स्वदेशात्प्रेष्यति प्रेषयिष्यति अन्तर्भावितण्यर्थः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -754,6 +1129,11 @@ Fearing Vibhāṇḍaka’s curse, Romapāda’s ministers devise a faultless st
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon hearing the king’s words, with aggrieved hearts, and wiṃ heads hanging down, they will beseech the monarch, saying, Afraid of the saint, Vibhāṇḍaka, we shall not be able to repair thither.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -791,6 +1171,37 @@ not go there as we are afraid of sage Vibhandaka, father of Rishyasringa...' [1-
 
 `Hearing the King&#x27;s command, however, they shall be distressed and hang their heads in shame and fear; saying &quot;Terrified of the sage Vibhāṇḍaka, we dare not go!&quot; they shall conciliate that monarch—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ते त्विति । व्यथिताः खिन्नाः अत एव विनताननाः नम्रमुखाः, ऋषेर्विभण्डकात्  
+भीता इत्यनन्तरमितिकरणं बोध्यम् । अनुनेष्यन्ति न वयं गन्तुं शक्ताः,  
+किन्तु तदानयन उपायं विचिन्त्य वक्ष्याम इति सान्त्वयिष्यन्ति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ते त्विति । न गच्छेम इत्यत्र इतिशब्दो द्रष्टव्यः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते त्विति । ते पुरोहितादयः राज्ञो वचः श्रुत्वैव ऋषेर्भीताः अत एव  
+व्यथिताः व्यथां प्राप्ताः
+
+अत एव विनताननाः अवनतमुखाः ते पुरोहितादयः वयं न गच्छेमेति । निश्चित्येति  
+शेषः । तं नृपमनुनेष्यन्ति उपायान्तरकथनेन सन्तोषयिष्यन्ति । तुशब्द  
+एवार्थे । वनतानना इति भट्टसम्मतः पाठः । अवस्यादेर्लोप इति तद्व्याख्या
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ते तु राज्ञो वचश्श्रुत्वा व्यथिता विनताननाः ।
+
+न गच्छेम ऋषेर्भीता अनुनेष्यन्ति तं नृपम् ॥ १५ ॥
+
+ते त्विति । पुरोहितमन्त्रिण इति यावत् । व्यथिताःअशक्यार्थयोगतः खिन्नाः, अत एव विनताननाः, ऋषेर्विभण्डकाद्भीतास्सन्तो न वयं गच्छेम इत्युक्त्वा तं नृपं रोमपादं अनुनेष्यन्ति । अशक्यार्थत्वात् त्वन्नियोगो नास्माभिरनुष्ठीयते, अतः क्षन्तव्यमित्यनुनेष्यन्ति ॥ १।९।१४,१५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -800,6 +1211,11 @@ not go there as we are afraid of sage Vibhandaka, father of Rishyasringa...' [1-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Anon hitting upon the appropriate means, they say, ‘We will search for the Vipra, and no blame shall accrue to us.’
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -844,6 +1260,37 @@ plan to bring that sage, 'we will fetch that Brahman and also by that no stigma 
 
 `—and having reflected, they shall propose to him fitting stratagems capable of bringing him: &quot;By these means we shall bring the Brāhmaṇa youth hither, and no fault or curse shall ensue!&quot;
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वक्ष्यन्ति चिन्तयित्वा ते तस्योपायांश्च तत्क्षमान् ।
+
+वक्ष्यन्तीति । तत्क्षमान् ऋश्यशृङ्गानयनोचितान् उपायांश्चिन्तयित्वा तान्  
+तस्य राज्ञो वक्ष्यन्ति । एतैरुपायैर्वयं विप्रमानेष्यामः । न च दोषो  
+भविष्यति, ऋश्यशृङ्गस्य ब्रह्मचर्यवैकल्यदोषश्च न भविष्यति । तत्र भवता न  
+शङ्कनीयम्, यथा गणिकासम्पर्को न भवेत् तथा आनेष्याम इत्यर्थः, ऋषिशापदोषो न  
+भविष्यतीति वार्थः, अनावृष्टिदोषो न भविष्यतीति वा । इति वक्ष्यन्तीति  
+पूर्वेणान्वयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वक्ष्यन्तीति । दोषः तपोवैकल्यादिरूपः अनावृष्टिरूपदोषो वा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वक्ष्यन्तीति । ते पुरोहितादयः तस्य ऋष्यानयनस्य क्षमान्  
+योग्यांस्तान्वक्ष्यमाणानुपायान् चिन्तयित्वा विचारेण निश्चित्यैव  
+वक्ष्यन्ति राज्ञे निवेदयिष्यन्ति । तदेवाह वयं विप्रमानेष्यामः  
+उपायान्तरेण प्रापयिष्यामः यतः दोषः अपराधो न भविष्यति । एकः चशब्दः  
+एवार्थे । अपरो यत इत्यर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवमनुनीयाथ क्षमान्उचितान् तदानयनोपायांश्चिन्तयित्वा तस्य राज्ञो वक्ष्यन्ति । अस्मदुक्तं यदि शृणोषि तदा वयं तं विप्रमानेष्यामः । तदा ऽस्माकमपि शापादिदोषो न भविष्यति, गणिकाद्वारत्वात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -853,6 +1300,11 @@ plan to bring that sage, 'we will fetch that Brahman and also by that no stigma 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus by help of courtesans, the saint’s son was brought by the lord of the Aṅgas. And then the god (Indra) poured down showers; and the king conferred on him Śāntā.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -891,6 +1343,26 @@ in marriage to that sage...' [1-9-18]
 
 `Thus by the Lord of Aṅga, through courtesans, the son of the seer was brought; the Rain-God (Parjanya) poured down rain, and Śāntā was bestowed upon him in marriage.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सनत्कुमारोक्तं समाप्य स्वयमाह एवमिति । यथा आनयिष्याम इत्युक्तमेवमानीतः ।  
+देवः पर्जन्यश्चावर्षयत् । शान्ता रोमपादकन्या च, अस्मै ऋश्यशृङ्गाय ।  
+प्रदीयते प्रादीयत । कालसामान्ये लट्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमङ्गाधिपेनेत्यादि सुमन्त्रवचनम् । यथा आनेष्याम इति तैरुक्तम् एवमानीतः । प्रदीयते प्रादीयतेति भूतार्थे लट्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवं पुरोहितादिबोधितोपायप्रकारेण गणिकाभिः करणभूतैः अङ्गाधिपेन  
+कर्त्रा ऋषेः सुतः आनीतः आनेष्यति । अतः देवः अवर्षयत् वर्षयिष्यति । अतः  
+अस्मै शान्ता प्रदीयते प्रदास्यति । क्ताद्युपात्तभूतादेरविवक्षा । चशब्दो  
+हेत्वर्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -900,6 +1372,11 @@ in marriage to that sage...' [1-9-18]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And now your son-in-law Ṛṣyaśṛṅga will help you in obtaining a son. Now I have related to you what Sanatkumāra had communicated.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -949,6 +1426,44 @@ of Anga. Thus Sumantra's saying son-in-law also means Dasharatha's son-in-law, b
 
 `Ṛśyaśṛṅga, your son-in-law, shall procure sons for you! Thus much, as declared by Sanatkumāra, has been related by me.&#x27;
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऋश्यशृङ्ग इति । जामाता रोमपादस्य दशरथस्यापि वा । दशरथस्यौरसी शान्ता  
+दत्ता रोमपादस्य । सनत्कुमारकथितमेतावत् । एवमङ्गाधिपेनेत्यादि तु मया  
+व्याहृतमित्यर्थः । यद्वा सर्वं सनत्कुमारवचनमेव । अवर्षयत् वर्षयिष्यति ।  
+प्रदीयते प्रदास्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऋश्यशृङ्ग इति । एतावद्व्याहृतम् एतावन्मात्रमेव कथितम्, न समस्तं विशेषतश्च वक्ष्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ऋष्येति । तव जामाता ऋष्यशृङ्गः पुत्रानपि विधास्यति त्वया पुत्रान्विशेषेण  
+प्रकटीकार्य धारयिष्यति । एतावद्वचनं सनत्कुमारकथितं मया व्याहृतम् तवाग्रे  
+कथितम् । तुशब्दो ऽप्यर्थे । विधास्यतीत्यन्तर्भावितणिजर्थः । ऋष्यशृङ्गस्य  
+राजाधिराजजामातृत्वोक्तिः रोमपादमित्रत्वमूलिका
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ऋश्यशृङ्गस्तु जामाता पुत्रांस्तव विधास्यति ।
+
+सनत्कुमारकथितमेतावव्द्याहृतं मया ॥ १८ ॥
+
+एवं स्वामात्यवचनात् गणिकाश्च प्रेषयता अङ्गाधिपेन गणिकाभिःद्वाराभिः ऋषेस्सुतः आनीतस्सन् देवःपर्जन्यः अवर्षयत्--वर्षयिष्यति । प्रदीयतेप्रदास्यते, छान्दसो लट् । अत एव ऋश्यशृङ्गस्तु राज्ञो जामाता भविष्यति । स एव तव पुत्रान्विधास्यति--इत्येवमेतावत् सनत्कुमारकथितं मया श्रुतं, इदानीं तुभ्यमिदं व्याहृतं च । अतः परं देवः प्रमाणमिति शेषः ॥ १।९।१७,१८ ॥
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे नवमः सर्गः
+
+--
+
+हृष्टःनिश्चितपुत्रप्राप्त्युपायलाभात्संतुष्टः । अथोत्तरसर्गप्रतिपाद्यार्थस्य पातनिका--यथेत्यादि । आनीत इति । गणिकाभिः रोमपादेनेति शेषः । धैर्य(१९)मानः
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे नवमः सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -958,6 +1473,11 @@ of Anga. Thus Sumantra's saying son-in-law also means Dasharatha's son-in-law, b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon king Daśaratha, well pleased, asked Sumantra, Do you now tell me by what means Ṛṣyaśṛṅga was brought over (by the lord of the Aṅgas).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1013,6 +1533,15 @@ is brought to Anga kingdom, that shall be said elaborately..." [1-9-20]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon Daśaratha, filled with joy, replied to Sumantra: `Tell me in full by what stratagem and in what manner Ṛśyaśṛṅga was brought!&#x27;
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथ सुमन्त्रोक्तिश्रवणानन्तरं हृष्टो दशरथः सुमन्त्रं प्रत्यभाषत ।  
+भाषणाकारमाह यथा येन प्रकारेण ऋष्यशृङ्गः आनीतः स प्रकारस्त्वया  
+विस्तरेणैवोच्यताम् । तु शब्द एवार्थे । येनोपायेन सोच्यतामिति भट्टसम्मतः  
+पाठः । सोच्यतामित्यत्र सन्धिरार्षः । अध्याहृतकथाविशेषणं वेति  
+तैर्व्याख्यातम्
 </details>
 </details>
 

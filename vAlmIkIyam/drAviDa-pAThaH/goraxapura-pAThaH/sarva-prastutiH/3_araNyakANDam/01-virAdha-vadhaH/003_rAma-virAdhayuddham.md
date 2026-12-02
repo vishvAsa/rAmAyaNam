@@ -40,6 +40,12 @@ Questioned by the roaring Virādha, Rāma proclaims their noble Ikṣvāku linea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Virádha with a fearful shout
+That echoed through the wood, cried out:
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] अथोवाच पुनर्वाक्यं विराधः पूरयन् वनम् ।  
@@ -80,6 +86,28 @@ tell me who you are and whereto you wish to go? " [3-3-1]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Virādha, filling the forest [with his roar] (_pūrayan vanam_), spoke again: “Tell me as I ask (_pṛcchato mama hi brūtam_)—who are you two, and whither are you going?”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ विराधानुग्रहाय तदाक्रमणं तृतीये अथोवाचेत्यादि । पूरयन्, शब्देनेति  
+शेषः । आत्मानं युष्मत्स्वरूपं पृच्छते मह्यमिति शेषः । ब्रूतमिति  
+लोण्मध्यमपुरुषद्विचनम् । प्रश्नप्रकारमाह काविति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथेति । पूरयन् शब्देनेति शेषः । आत्मानं युष्मत्स्वरूपं पृच्छते मह्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विराधं ज्ञातुकामस्य लक्ष्मणस्योक्तिमाह इतीति । श्रीमान् लक्ष्मणः इति वचः  
+उक्त्वा रामं प्रतीति शेषः, वनमभ्येत्य प्राप्य यथामुखं यः चरिष्यति चरति स  
+भवान् कः इति वचः प्रहसन्निव विराधमाहेति शेषः
+
+अथेति । अथ लक्ष्मणवचनश्रवणानन्तरं विराधः पुनर्वाक्यमुवाच ।  
+तद्वचनाकारमाह--युवां कौ किं जात्यादि क्व च गमिष्यथः इति पृछतो मम ब्रूतम्
 </details>
 </details>
 
@@ -245,6 +273,56 @@ _____________
 
 Glossing शिवायुतम् as echoing with jackals (शिवाभी रतम्, _Tilaka_), **Govindarāja** (_Bhūṣaṇa_) concludes Sarga 3 by observing that this canto illustrates how all actions in the universe depend upon the Lord's will (भगवतः स्वायत्तसकलप्रवृत्तिकत्वम्) and his supreme fearlessness (महानिर्भयत्वं च दर्शितम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ज्वलिताननं राक्षसत्वान्मुखनिःसृताग्निज्वल्या । आत्मन इक्ष्वाकुसंबन्धि कुलमुवाचेत्यर्थः ।
+
+क्षत्रियौ । इक्ष्वाकुवंशजाविति शेषः । वनगोचरौ । बहुव्रीहिः । कुतश्चिद्धेतोरिति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+राक्षसत्वेन प्रकृत्या ज्वलिता ननमिति भयहेतूक्तिः । आत्मनः सम्बन्धि इक्ष्वाकुकुलमुवाचेत्यन्वयः । इश्वाकुवंश्यदशरथपुत्रावावां पितृवचनाद्वनं गमिष्याव इत्युवाचेत्यर्थः ।  
+तमिति । आत्मनः इक्ष्वाकुकुलमिक्ष्वाकुवंशप्रभवत्वम् उवाचेत्यन्वयः ।
+
+अधर्मचारिणौ पापाविति पूर्वोक्तविराधवचनस्योत्तरमाह-क्षत्रियौ वृत्तसम्पन्नाविति । त्वामिति कस्य पुत्रः किंप्रभाव इति ज्ञातुमिच्छामीत्यर्थः । ऽअहं वनमिदं दुर्गं विराधो नाम राक्षसःऽ इति नामजात्योः पूर्वमुक्तत्वान्न तद्विषयोऽयं प्रश्नः ।
+
+रामानु०-क्षत्रियाविति । वनगोचराविति बहुव्रीहिः ।  
+तमिति । हन्तेति स्वाभिप्रायकीर्तनोद्योगजगर्वेण । मम मत्तः मे स्वरूपमिति शेषः । निबोधेत्युवाचेत्यन्वयः ।  
+हन्तेति । मम निबोध मम वचनान्मे स्वरूपमिति शेषः ।  
+सर्वराक्षसा इत्यनेन
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राक्षसत्वेन प्रकृत्या ज्वलिताननमिति भयहेतूक्तिः । आत्मनः सम्बन्धि  
+इक्ष्वाकुकुलमुवाचेत्यन्वः । इश्वाकुवंश्यदशरथपुत्रावावां पितृवचवनाद्वनं  
+गमिष्याव इत्युवाचेत्यर्थः
+
+अधर्मचारिणौ पापाविति पूर्वोक्तविराधवचनस्योत्तरमाह क्षत्ित्रयौ  
+वृत्तसम्पन्नाविति । त्वामिति कस्य पुत्रः किम्प्रभाव इति  
+ज्ञातुमिच्छामीत्यर्थः । ऽअहं वनमिदं दुर्गं विरोधो राक्षसःऽ इति  
+नामजात्योः पूर्वमुक्तत्वान्न तद्विषयो ऽयं प्रश्नः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तमिति । आत्मनः इक्ष्वाकुकुलमिक्ष्वाकुवंशप्रभवत्वम् उवाचेत्यन्वयः ॥ ३।३।२,३ ॥
+
+हन्तेति । मम निबोध मम वचनान्मे स्वरूपमिति शेषः ॥ ३।३।४,५ ॥
+
+शस्त्रेण येन केनापि शस्त्रेण शस्त्रबलेनाच्छेद्याभेद्यत्वम्, छेदभेदाभ्यामव्यथनीयत्वं ताभ्यां व्यथा नास्तीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । ततः राक्षसवचःश्रवणानन्तरं पृच्छन्तं राक्षसं सुमहातेजाः रामः उवाच  
+। तद्वचनाकारमाह--आत्मनो मम इक्ष्वाकुकुलं विद्धि अत एव वृत्तसंपन्नौ  
+स्वकुलोचितवृत्तविशिष्टौ अत एव वनगोचरौ वनं प्राप्तौ क्षत्रियौनौ आवां  
+विद्धि जानीहि यस्त्वं दण्डकान् चरसि तं त्वां तु वेदितुं ज्ञातुमिच्छावः ।  
+श्लोकद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -254,6 +332,27 @@ Glossing शिवायुतम् as echoing with jackals (शिवाभी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'What men are ye, I bid you say,
+And whither would ye bend your way?'
+
+To him whose mouth shot fiery flame 
+The hero told his race and name:
+
+'Two Warriors, nobly bred, are we, 
+And through this wood we wander free.
+
+But who art thou, how born and styled, 
+Who roamest here in Dandak's wild?'
+
+To Ráma, bravest of the brave, 
+His answer thus Virádha gave:
+
+'Hear, Raghu's son, and mark me well, 
+And I my name and race will tell.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -295,6 +394,25 @@ Viradha said to that truly valiant Rama, "Ah! I'll tell you, oh king, be informe
 
 Virādha then spoke to Rāma of unfailing valour (_satya-parākramam_): “Aha (_hanta_)! I shall tell you, O king; hear from me (_nibodha mama_), O Rāghava!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निबोध । मम वचनान्मम स्वरूपमिति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विराधः विगताराधनः दुराराध्य इत्यन्वर्थसंज्ञः । राक्षसाः अथेति । पूरयन् शब्देनेति शेषः । आत्मानं युष्मत्स्वरूपं पृच्छते मह्यम् ।
+
+अथ विराधानुग्रहायतदाक्रमणं तृतीये-अथोवाचेत्यादि । पूरयन्, शब्देनेति शेषः । आत्मानं युष्मत्स्वरूपं पृच्छते मह्यमिति शेषः । ब्रूतमिति लोणमध्यम पुरुषद्विवचनम् । प्रश्नप्रकारमाह कावेति ।  
+सओ-वनं गोचरो ययोस्तौ । वनस्य या गौर्भूस्तस्यां चरत इति तौ तथोक्तौ । समासान्तविधेरनित्यत्वान्न टच् । यद्वा गवि चरतो गोचरौ वनस्य गोचरौ वनगोचरौ । वनपदार्थस्य योग्यतया गोचरपदैकदेशगोपदार्थेना नन्वयः । "दीप्तानलार्कद्युतिमप्रमेयम्" इत्यत्राप्रमेयत्वस्य द्युताज्वयो ज्ञेयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । विराधस्तु हे राजन् अहं वक्ष्यामि त्वं निबोध श्रृणु इति तं  
+पृच्छन्तं राममुवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -304,6 +422,15 @@ Virādha then spoke to Rāma of unfailing valour (_satya-parākramam_): “Aha (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Of S'atahradá born, I spring 
+From Java as my sire, O King:
+
+Me, of this lofty lineage, all 
+Giants on earth Virádha call.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -345,6 +472,23 @@ me, call.
 
 “I am indeed the son of Java (_putraḥ kila javasyāham_), and my mother is Śatahradā; all _rākṣasas_ upon the earth call me Virādha.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जवस्य जवनाम्नः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विराधः विगताराधनः दुराराध्य इत्यन्वर्थसञ्ज्ञः । राक्षसाः सजातीयाः,  
+सजातीयैः कृतं नामेदं न तु मातापितृभ्यामिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--पुत्र इति । जवस्य जवाभिधस्य अहं पुत्रः शतह्लदा तदभिधा मम  
+माता सर्वराक्षसाः विराधमिति मामाहुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -354,6 +498,15 @@ me, call.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The rites austere I long maintained 
+From Brahmá's grace the boon have gained
+
+To bear a charmed frame which ne'er 
+Weapon or shaft may pierce or tear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -396,6 +549,28 @@ killed with a weapon in this world..."[3-3-6]
 
 “Through austerity (_tapasā_) I have obtained [a boon] born of Brahmā’s grace (_brahmaṇo hi prasāda-jā_): invulnerability to weapons in the world (_śastreṇāvadhyatā loke_), and the state of being neither cleavable nor pierceable (_acchedyābhedyatvam eva ca_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लोके प्राणिलोके । शस्त्रेण शस्त्रसामान्येन । किं च । अच्छेद्याभेद्यत्वं प्राणवियोजनाय छेदभेदाशक्यगात्रत्वं च प्राप्तमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चापि किञ्च । तपसा साधनेन ब्रह्मणः प्रसादजा शस्त्रेणावध्यता अमारणीयता  
+प्राप्ता । अच्छेद्याभेद्यत्वं च प्राप्तम्,  
+प्राणवियोजनहेतुखण्डनविदारणानर्हत्वं च प्रप्तमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तपसेति । तपसा हेतुभूतेन ब्रह्मणः प्रसादजा शस्त्रेण अवध्यता वध्यत्वाभावं  
+संप्राप्ता अच्छेद्याभेद्यत्वं च प्राप्तं  
+तत्राच्छेद्यत्वमवयवद्वैधीभवनाभावः अभेद्यत्वं शरीरे व्रणप्राप्त्यभावः,  
+वस्तुतस्तु छेद्येन छेत्तुमर्हेण प्राकृतशस्त्रेणेत्यर्थः, अभेद्यत्वं  
+विदारणाभावं च प्राप्तमित्यर्थः, अत एव वक्ष्यमाणरामशस्त्रकरणकभेदनं  
+संगच्छते तेषां प्राकृतभिन्नत्वात्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -413,6 +588,15 @@ When Virādha bids the brothers abandon Sītā and flee for their lives, Rāma r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Go as ye came, untouched by fear, 
+And leave with me this woman here;
+
+Go, swiftly from my presence fly, 
+Or by this hand ye both shall die.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -455,6 +639,39 @@ not be snatched away... [3-3-7]
 
 “Abandoning this young woman (_utsṛjya pramadām enām_), flee in haste without looking back (_anapekṣau_) the way you came (_yathā-gatam_); I shall not take your lives (_na vāṃ jīvitam ādade_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदेवमतः—उत्सृज्येत्यादि । अनपेक्षौ प्रमदाशया युद्धाशया च रहितौ । वां युवयोः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+चापि किञ्च । तपसा साधनेन ब्रह्मणः प्रसादजा शस्त्रेणावध्यता अमारणीयता प्राप्ता । अच्छेद्याभेद्यत्वं च प्राप्तम्, प्राणवियोजनहेतुखण्डनविदारणानर्हत्वं च प्राप्तमित्यर्थः ।  
+अनपेक्षौ अपेक्षायां मरणं ध्रुवमिति भावः । त्वरमाणौ मन्द गमने मे मनश्चलेदिति भावः । न वां जीवितमादत्ते उत्तमप्रमदारत्नप्रापणा दिति भावः ।  
+अनपेक्षौ प्रमदाशारहितौ । वां युवयोः । वस्तु तस्तु-उत्सृज्यमामिति शेषः प्रमदामादायेति च शेषः । यथागतं त्वरमाणौ पलायेथां गच्छेथाम् । वां युवयोः जीवितं प्राणसमं स्त्रीरत्नम् । नादत्ते इत्युवाचेति पूर्वेण सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनपेक्षौ अपेक्षायां मरणं ध्रुवमिति भावः । त्वरमाणौ मन्दगमने मे  
+मनश्चलेदिति भावः । न वां जीवितमाददे उत्तमप्रमदारत्नप्रापणादिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अनपेक्षौ प्रमदाशारहितौ । वां युवयोः । वस्तुतस्तु उत्सृज्य मामिति शेषः प्रमदामादायेति च शेषः । यथागतं त्वरमाणौ पलायेथां गच्छेथाम् । वां युवयोः जीवितं प्राणसमं स्त्रीरत्नम् । नाददे इत्युवाचेति पूर्वेण सम्बन्धः ॥ ३।३।७,८ ॥
+
+क्षुद्रेति । रणे तिष्ठ ध्रुवं संप्राप्स्यसे मृत्युमित्यनुषङ्गः । मे मम पुरतः । जीवन् क्व गमिष्यसीति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामहस्तात्स्ववधकामस्तं कोपयन्नाह--उत्सृज्येति । एनां प्रमदां  
+स्वस्त्रियमुत्सृज्य त्यक्त्वा अनपेक्षौ एतत्प्राप्तिविषयकेच्छारहितौ  
+त्वरमाणौ युवां यथागतमागतं मार्गमनतिकम्य पलायेथाम् । तत्र हेतुःवां  
+युवयोर्जीवितं जीवनमहं न आददे गृह्णामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -464,6 +681,12 @@ not be snatched away... [3-3-7]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Ráma with his fierce eyes red 
+With fury to the giant said:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -506,6 +729,18 @@ evil in intent... [3-3-8]
 
 His eyes bloodshot with wrath (_kopa-saṃrakta-locanaḥ_), Rāma replied thus to that deformed (_vikṛtākāram_), evil-minded _rākṣasa_ Virādha:
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तम् एवं परुषं वदन्तम् । परुषवचनादेव हेतोः कोपसंरक्त लोचनः । विकृताकारं विकृताकारमपि पापे सीताहरणे चेतो यस्य तम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । कोपसंरक्तलोचनः कोपेन दुष्टत्वदूरीकरणाय स्वीकृतकोपाभासेन संरक्ते  
+लोचने यस्य स रामः पापचेतसं जन्मप्रभृतिपापकरणशीलं विकृताकारं विराधमिदं  
+प्रत्युवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -515,6 +750,15 @@ His eyes bloodshot with wrath (_kopa-saṃrakta-locanaḥ_), Rāma replied thus 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Woe to thee, sinner, fond and weak, 
+Who madly thus thy death wilt seek!
+
+Stand, for it waits thee in the fray: 
+With life thou ne'er shalt flee away.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -560,6 +804,33 @@ this confrontation. Stay! I will not let you to live... [3-3-9]
 
 “Fie upon you, vile wretch of base purpose (_kṣudra dhik tvāṃ tu hīnārtham_)! Truly you are seeking your own death (_mṛtyum anveṣase dhruvam_); stand fast—you shall meet it in battle (_raṇe prāpsyasi_), and you shall not escape me alive!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हीनार्थं परदारस्पर्शलक्षणहीनकर्मकरम् । अतएव त्वां धिक् । मृत्युमन्वेषसे ध्रुवम् । उक्तदुष्कर्मकरणादिति शेषः । तं च मृत्युं रणे सम्यक्प्राप्स्यसि । तिष्ठ । क्षणमिति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+क्षुद्र हीनजाते! धिक्कारे हेतुरयम् । हीनार्थम् उत्तमाङ्गनाभिलाषरूपहीनप्रयो जनमिति यावत् । मृत्युम् अन्वेषणहेतुं मरणं सम्प्राप्स्यसे अन्वेषणं सफलं भविष्यतीत्यर्थः । तदा किञ्चिदुपेक्षया गन्तुमुद्युक्तं प्रत्याह तिष्ठेति । गमनं च दुर्लभमित्याह नेति । मे पुरत इति शेषः ।  
+क्षुद्रेति । रणे तिष्ठ ध्रुवं संप्राप्स्यसे मृत्युमित्यनुषङ्गः । मे मम पुरतः । जीवन् क गमिष्यसीति सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्षुद्र हीनजाते धिक्कारे हेतुरयम् । हीनार्थम्  
+उत्तमाङ्गनाभिलाषरूपहीनप्रयोजनमिति यावत् । मृत्युम् अन्वेषणहेतुं मरणं  
+सम्प्राप्स्ये अन्वेषणं सफलं भविष्यतीत्यर्थः । तदा किञ्चिदुपेक्षया  
+गन्तुमुद्युक्तं प्रत्याह तिष्ठति । गमनं च दुर्लभमित्याह नेति । मे पुरत  
+इति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रतिवचनाकारमाह--क्षुद्रेति । हे क्षुद्र हीनार्थं हीनः त्यक्तः अर्थः  
+पुरुषार्थो येन तं त्वां धिक् यस्त्वं मृत्युमन्वेषसे स त्वं रणे मृत्युं  
+ध्रुवं प्राप्स्यसि मे मया जीवन् त्वं न विभोक्ष्यसे अत एव रणे संतिष्ठ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -569,6 +840,15 @@ this confrontation. Stay! I will not let you to live... [3-3-9]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He spoke, and raised the cord whereon 
+A pointed arrow flashed and shone,
+
+Then, wild with anger, from his bow, 
+He launched the weapon on the foe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -610,6 +890,34 @@ Then, stringing his bow Rama indeed darted very sharp arrows, very quickly and w
 
 Then, stringing his bow (_sajyaṃ dhanuḥ kṛtvā_) and swiftly fitting razor-sharp arrows (_suniśitān śarān_), Rāma struck the _rākṣasa_ (_rākṣasaṃ nijaghāna ha_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभिसंधाय । धनुषीति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+राक्षसं प्रति शरान् निजघान  
+शरानभिसन्धाय धनुषीति शेषः । सुदीर्घ निरूपणं वैतत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राक्षसं प्रति शरान् निजघान अमुञ्चत् । "हन हिंसागत्योः" इति धातुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शरानभिसन्धाय धनुषीति शेषः । सुदीर्घमाकर्णमाकृष्येति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः स्वोक्त्यनन्तरं धनुः सज्यं ज्यासहितं कृत्वा  
+सुनिशितानत्यन्ततीक्ष्णान् शरानभिसंधाय धनुःसंलग्नान् कृत्वा राक्षसं  
+निजधान
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -619,6 +927,15 @@ Then, stringing his bow (_sajyaṃ dhanuḥ kṛtvā_) and swiftly fitting razor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Seven times the fatal cord he drew, 
+And forth seven rapid arrows flew,
+
+Shafts winged with gold that left the wind 
+And e'en Suparna's self behind.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -661,6 +978,32 @@ flights of Garuda, the Divine Eagle and the Air-god. [3-3-11]
 
 From his bow fitted with its bowstring (_dhanuṣā jyā-guṇavatā_), he loosed seven shafts (_sapta bāṇān mumoca ha_)—gold-feathered (_rukma-puṅkhān_), of mighty speed, and coursing like Garuḍa or the wind (_suparṇānila-tulyagān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ज्यागुणवता ज्यारूपरज्जुमता ज्याशब्दवतेति वा । सुपर्णानिलाभ्यां तुल्यं गच्छन्ति तान् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सजातीयाः, सजातीयैः कृतं नामेदं न तु मातापितृभ्यामिति भावः ।  
+शस्त्रेण येनकेनापिशस्त्रेण शस्त्रबलेनाच्छेद्याभेद्यत्वम्, छेदभेदाभ्यामक्रयमनयित्वं ताभ्यां व्यथा नास्तीत्यर्थः ।  
+पुनः शरान् विशिंषन्नाहधनुषेति । ज्यारूपो गुणो रज्जुः तद्वता । महावेगान् अत एव सुपर्णानिलाभ्यां तुल्यं गच्छन्तीति तथोक्तान् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ज्यागुणवता ज्याशब्दवता सुपर्णानिलाभ्यां तुल्यं गच्छन्तीति तथा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रकारमाह--धनुषेति । रुक्मपुङ्खान् स्वर्णपुङ्खविशिष्टान् महावेगान्  
+सुपर्णानिलतुल्यगान् सुपर्णानिलौ तुल्यं स्वसादृश्यं गच्छन्ति प्रापयन्ति  
+तान् सप्त बाणान् ज्यागुणवता
+
+ज्यारूपरज्जुविशिष्टेन धनुषा मुमोच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -670,6 +1013,21 @@ From his bow fitted with its bowstring (_dhanuṣā jyā-guṇavatā_), he loose
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Full on the giant's breast they smote, 
+And purpled like the peacock's throat,
+
+Passed through his mighty bulk and came 
+To earth again like flakes of flame.
+
+The fiend the Maithil dame unclasped; 
+In his fierce hand his spear he grasped,
+
+And wild with rage, pierced through and through, 
+At Ráma and his brother flew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -706,6 +1064,35 @@ Viradha they fell onto the ground besmirched with blood. [3-3-12]
 
 Piercing through Virādha’s body (_śarīraṃ virādhasya bhittvā_), those peacock-plumed shafts (_barhiṇa-vāsasaḥ_), smeared with blood (_śoṇitādigdhāḥ_) and blazing like fire (_pāvakopamāḥ_), fell upon the earth.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बर्हिणवाससो बर्हिणो मयूरस्तत्संबन्धिबर्हवासस इत्यर्थः । शोणिता दिग्धा रक्तलिप्ताः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+बर्हिणवासस इति स्वार्थे इनच् । बर्हिणवाससः बर्हपत्रा इत्यर्थः । शोणितेन आदिग्धाः ईषल्लिप्ताः रक्तोद्गमात्पूर्व मेव शरीरान्निर्गमादिति भावः । पावकोपमा इति भूस्थतृणादिदहनादग्निसाम्य सिद्धिः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ब्रर्हिणवासस इति स्वार्थे इनच् । बर्हिणवाससः बर्हपत्त्रा इत्यर्थः ।  
+शोणितेन आदिग्धाः ईषल्लिप्ताः रक्तोद्गमात्पूर्वमेव शरीरान्निर्गमादितिः  
+भावः । पावकोपमा इति भूस्थतृणादिदहनादग्निसाम्यसिद्धिः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+बर्हिणवाससः बर्हवासस इति यावत् । वासः पत्रम् । शोणितादिग्धाः रक्तलिप्ताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त इति । बर्हिणवाससः बर्हिणा मयूराः तत्संबन्धिपिच्छानीत्यर्थः, तान्येव  
+वासांसि येषां ते सप्त बाणाः विराधस्य शरीरं भित्त्वा शोणितादिग्धाः  
+शोणितेन रुधिरेण आदिग्धा व्याप्ताः अत एव पावकोपमाः सन्तः धरण्यां निपेतुः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -723,6 +1110,12 @@ Setting Sītā down, the wounded Virādha charges with his upraised pike; when t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+So loud the roar which chilled with fear, 
+So massy was the monster's spear,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -765,6 +1158,24 @@ towards Rama and Lakshmana. [3-3-13]
 
 Pierced (_viddhaḥ_), that _rākṣasa_ set Vaidehī down [upon the ground] (_nyasya vaidehīm_), raised his pike (_śūlam udyamya_), and in great fury rushed at Rāma and Lakṣmaṇa.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स विद्धोऽपि रामबाणताडितोऽपि वरदानमाहात्म्याद्गतासुव्यर्थमात्रेण वैदेहीं हित्वा शूलमुद्यम्याभ्यद्रवत् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विद्धः ताडितः । वैदेहीं न्यस्य । वस्तुतस्तु वैदेहीं न्यस्य सीतासमीपमागत्वा । महानादं विनद्य कृत्वा ॥ ३।३।१३,१४ ॥
+
+कालान्तकयमोपमे कालः अन्तकः यमश्चेति त्रयो मारणाधिकारिणः । तत्र कालस्याधिकारो जीवितविच्छेदे, अन्तकस्य प्राणापहारे, यमस्य पुण्यापुण्यविवेक इति भेदः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । विद्धः बाणैः छिद्रितः अत एव सुसंक्रुद्धः स राक्षसः वैदेहीं  
+न्यस्य धरण्यां संस्थाप्य सलक्ष्मणं राममभ्यद्रवत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -774,6 +1185,12 @@ Pierced (_viddhaḥ_), that _rākṣasa_ set Vaidehī down [upon the ground] (_n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He seemed, like Indra's flagstaff, dread 
+As the dark God who rules the dead.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -816,6 +1233,29 @@ forth like the wide-mouthed Death, ready-to-gulp. [3-3-14]
 
 Uttering a mighty roar (_vinadya mahā-nādam_) and grasping his pike that resembled Indra’s banner-staff (_śakra-dhvajopamam_), he shone then like Death with gaping maw (_vyāttānana ivāntakaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महानादं विनद्य कृत्वा । शक्रध्वजोपमं दैर्घ्येण स्थौल्येन च । व्यात्ताननो विवृताननः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+महान् नादः प्रतिध्वनिर्यस्मिंस्तद्यथा भवति तथा विनद्य । शक्र ध्वजोपमं तद्वदुन्नतम् । व्यात्ताननः विवृत्तास्यः । अनेन प्रसारितजिह्वत्वं लक्ष्यते । शूलोपमेयतालाभाय ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महान् नादः प्रतिध्वनिर्यस्मिंस्तद्यथा भवति तथा विनद्य । शक्रध्वजोपमं  
+तद्वदुन्नतम् । व्यात्ताननः विवृत्तास्यः । अनेन प्रसारितजिह्वत्वं  
+लक्ष्यते । शूलोपमेयतालाभाय
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । व्यात्ताननः प्रसारितवदनः स विराधः महानादं यथा स्यात्तथा विनद्य  
+शक्रध्वजोपमं शूलं प्रगृह्य अन्तकः काल इव अशोभत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -825,6 +1265,15 @@ Uttering a mighty roar (_vinadya mahā-nādam_) and grasping his pike that resem
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On huge Virádha fierce as He 
+Who smites, and worlds have ceased to be,
+
+The princely brothers poured amain 
+Their fiery flood of arrowy rain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -867,6 +1316,31 @@ of lifetime. [3-3-15]
 
 Then the two brothers rained down a blazing shower of arrows (_dīptaṃ śara-varṣaṃ vavarṣatuḥ_) upon that _rākṣasa_ Virādha, who resembled Time, the Destroyer, and Yama (_kālāntaka-yamopame_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कालान्तकयमाः प्राणतनुमनःसंहारप्रधानाः संहाररुद्रस्य मूर्तयस्तत्सदृशे ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अथ सीतानिक्षेपानन्तरम् । यथेष्टं बाणमोचनाहन्त्वादीतं पूर्वबाणेभ्यस्तेजस्विनम् । शरवर्षं शरसमूहम् । उभाभ्या मपि मोचनीयत्वे हेतवः राक्षस इत्यादिविशेषणानि । कालान्तकयमोपमे काले
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ सीतानिक्षेपानन्तरम् । यथेष्टं बाणमोचनार्हत्वाद्दीप्तं  
+पूर्वबाणेभ्यस्तेजस्विनम् । शरवर्षं शरसमूहम् । उभाभ्यामपि मोचनीयत्वे  
+हेतवः राक्षस इत्यादिविशेषणानि । कालान्तकयमोपमे काले संहारकाले अन्तको  
+नाशको यो यमस्तत्तुल्ये
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । कालान्तकयमोपमे अन्तको मृत्युः कालस्तन्निमित्तं यमस्तन्नियन्ता  
+तैरुपमा यस्य, किंच कालः प्राप्तः अन्ताको यस्य स एव यमोपमः तस्मिन् विराधे  
+राक्षसे भ्रातरौ रामलक्ष्मणौ दीप्तं शरवर्षं ववर्षतुः ववृषतुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -876,6 +1350,18 @@ Then the two brothers rained down a blazing shower of arrows (_dīptaṃ śara-v
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Unmoved he stood, and opening wide 
+His dire mouth laughed unterrified,
+
+And ever as the monster gaped 
+Those arrows from his jaws escaped.
+
+Preserving still his life unharmed, 
+By Brahmá's saving promise charmed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -918,6 +1404,36 @@ stretching his limbs in fatigue those arrows that earlier have gone speedily, sp
 
 Laughing aloud (_prahasya_), that fiercely dreadful _rākṣasa_ stood still and yawned [stretching his limbs] (_sthitvājṛmbhata_); as he yawned, those swift-flying arrows fell out from his body (_kāyān niṣpetur āśugāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रहस्य शस्त्रावध्ये मयि वृथैषां बाणपात इति हासः । ते बाणा रामलक्ष्मणविसृष्टा जृम्भणेन शरीरलग्ना अपि कायान्निर्जग्मुः । आशुगाः शीघ्रगा इत्यर्थे केवलं यौगिकम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रहस्य किमेतैर्मशक प्रायैरिति हसित्वा । अजृम्भत गात्रविनाममकरोत् । बाणाः काये किञ्चि ज्झम्राः । आशु गच्छन्तीत्याशुगाः, आशुगा अपीत्यर्थः । निष्पेतुः जगलुः ।  
+वरदानेन स्पर्शात् सम्बन्धात् । प्राणान् प्राणवायून् । संरोध्य हृदये समूह्य, बलं कृत्वेत्यर्थः ।  
+वरदानेन स्पर्शात्सम्बन्धात् । प्राणान् संरोध्य बलार्थं हृदये वायून समाहत्य ॥ १७-२१ ॥ अयमलं षुष्टु वहति अनेन पथा गमन स्पेष्टं भवति । यथा चेच्छति यथास्य गमनमिष्टं भवति तथा वहतु गच्छतु ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रहस्य किमेतैर्मशकप्रायैरिति हसित्वा । अजृम्भत गात्रविनाममकरोत् । बाणाः  
+काये किञ्चिल्लग्नाः । आशु गच्छन्तीत्याशुगाः, आशुगा अपीत्यर्थः ।  
+निष्पेतुः जगलुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+जृम्भमाणस्य तनूभङ्गं कुर्वतः । कायान्निष्पेतुः कायं निर्भिद्य निष्पेतुः । आशु गच्छन्तीति आशुगास्सन्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । महारौद्रः अतिभयङ्करः राक्षसः स विराधः स्थित्वा प्रहस्य च अजृम्भत  
+। जृम्भमाणस्य तस्य कायात् शरीरात् आशुगाः रामलक्ष्मणसंचलितबाणाः निष्पेतुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -927,6 +1443,12 @@ Laughing aloud (_prahasya_), that fiercely dreadful _rākṣasa_ stood still and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His mighty spear aloft in air 
+He raised, and rushed upon the pair.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -968,6 +1490,28 @@ Demon Viradha held back his lives by the touch of boon, and raising up the spear
 
 Checking his vital breaths (_prāṇān saṃrodhya_) by virtue of his boon (_vara-dānena_) despite the impact [of the shafts] (_sparśāt tu_), the _rākṣasa_ Virādha raised his pike and rushed at the two Rāghavas.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्पर्शात्तु वरदानेन । वरदानसंबन्धादित्यर्थः । संरोध्य धृत्वा । परमदुःखं प्राप्तोऽपीति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वरदानेन स्पर्शात्सम्बन्धात् । प्राणान् प्राणवायून् । संरोध्य हृदये  
+समूह्य, बलं कृत्वेत्यर्थः । ३।३।१७ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वरदानेन स्पर्शात्सम्बन्धात् । प्राणान् संरोध्य बलार्थं हृदये वायून् समाहृत्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्पर्शादिति । वरदानेन हेतुना स्पर्शात् रामबाणसंबन्धादपि प्राणान् संरोध्य  
+विराधः शूलमुद्यम्य राघवावभ्यधावत
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -985,6 +1529,15 @@ Rāma shatters Virādha's iron pike with two arrows and the brothers slash him w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From Ráma's bow two arrows flew 
+And cleft that massive spear in two,
+
+Dire as the flaming levin sent 
+From out the cloudy firmament.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1027,6 +1580,17 @@ like a blaze in the sky, with two arrows in the sky itself. [3-3-18]
 
 With two arrows (_dvābhyāṃ śarābhyām_), Rāma, foremost of weapon-wielders (_śastra-bhṛtāṃ varaḥ_), severed that pike which resembled a thunderbolt (_vajra-saṃkāśam_) and blazed like fire in the sky (_gagane jvalanopamam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तत् हस्तस्थम् । गगने ज्वलनः आकाश स्थाग्निः तदुपममित्यभूतोपमा ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । वज्रसंकाशं वज्रसदृशं ज्वलनेन वह्निना उपमा यस्य तच्छूलं द्वाभ्यां  
+शराभ्यां रामश्चिच्छेद
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1036,6 +1600,15 @@ With two arrows (_dvābhyāṃ śarābhyām_), Rāma, foremost of weapon-wielder
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Cut by the shafts he guided well 
+To earth the giant's weapon fell:
+
+As when from Meru's summit, riven 
+By fiery bolts, a rock is driven.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1081,6 +1654,18 @@ Indra's Thunderbolt. [3-3-19]
 
 Severed by Rāma’s shafts (_rāma-viśikhaiś chinnam_), that pike of his fell to the earth, as a rocky crag of Mount Meru (_meror iva śilā-talam_) falls when cleft by the thunderbolt (_aśaninā chinnam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अशनिना वज्रेण ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । रामविशिखैः रामबाणैः छिन्नं तस्य विराधस्य पातितं चालितं शूलमपि  
+अशनिना वज्रेण छिन्नं मेरोः शिलातलमिव भुवि पपात ऽतस्यापि पातितम्ऽ इति  
+पाठः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1090,6 +1675,12 @@ Severed by Rāma’s shafts (_rāma-viśikhaiś chinnam_), that pike of his fell
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then swift his sword each warrior drew, 
+Like a dread serpent black of hue,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1134,6 +1725,18 @@ him mightily. [3-3-20]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Swiftly drawing their two swords (_tau khaḍgau kṣipram udyamya_), which were like two reared black cobras (_kṛṣṇa-sarpāv ivodyatau_), the two [brothers] leapt at him at once (_tūrṇam āpetatuḥ_) and struck him with all their might (_praharatāṃ balāt_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रहरता प्राहरताम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ताविति । उद्यतौ युद्धोद्युक्तौ तौ रामलक्ष्मणौ कृष्णसर्पाविव खड्गौ  
+उद्यम्य तस्य राक्षसस्य समीपे तूर्णमापेततुः । तदा आपतनकाले बलात्प्रहरतां  
+प्राहरताम्
 </details>
 </details>
 
@@ -1189,6 +1792,28 @@ his arms, that furious demon wished to carry them away. [3-3-21]
 
 Being fiercely battered (_vadhyamānaḥ subhṛśam_), that dreadful demon seized those two unshakeable tigers among men (_aprakampyau nara-vyāghrau_) with his two arms (_bhujābhyāṃ parigṛhya_) and sought to stride away (_prasthātum aicchata_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अप्रकम्प्यौ चालयितुमप्यशक्यौ, किम्पुनः परिगृहीतु मिति कविः परिहसति । रौद्रः रौद्राकृतिः । अप्रकम्प्यत्वे हेतुः नरव्याघाविति । नरव्याघ्रौ पुरुषोत्तमौ ।
+
+संहारकाले अन्तको नाशको यो यमस्तत्तुल्ये ।  
+२१ ॥ अभिप्रायं वनान्तर्नयनेच्छाम् । वहतु नौ प्रापयतु, अनेन आवाभ्यां गन्तव्येन पथा वहतु अथवा यथेच्छति येन मार्गेण जृम्भमाणस्य तनूभङ्गं कुर्वतः । कायान्निष्पेतुः कायं निर्भिद्य निष्पेतुः । अशु गच्छन्तीति आशुगास्सन्तः ।  
+टी०—वरदानेन ईश्वरवरदानेन । तदुक्तम्—"विराधो हाटकपुरे विधिवन्नामपूजयत् । मदनुग्रहवैशिष्ट्याद बध्यस्स सुरासुरैः ॥ " इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अप्रकम्प्यौ चालयितुमप्यशक्यौ, किम्पुनः परिग्रहीतुमिति कविः परिहसति ।  
+रौद्रः रौद्राकृतिः । अप्रकम्प्यत्वे हेतुः नरव्याघ्राविति । नरव्याघ्रौ  
+पुरुषोत्तमौ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सुभृशमत्यन्तं वध्यमानः स राक्षसः अप्रकम्प्यौ एतौ रामलक्ष्मणौ  
+भुजाभ्यां परिगृह्य उत्थाप्य प्रस्थातुं दुर्गप्रदेशं नेतुमैच्छत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1208,6 +1833,31 @@ Recognizing that Virādha's course matches their own forest path, Rāma consents
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And gathering fury for the blow 
+Rushed fiercely on the giant foe.
+
+Around each prince an arm he cast, 
+And held the dauntless heroes fast:
+
+Then, though his gashes gaped and bled, 
+Bearing the twain he turned and fled. [^gr3_3_3_p6_n1] [^gr3_3_3_p6_n2]
+
+[^gr3_3_3_p6_n1]: The King of birds.
+
+[^gr3_3_3_p6_n2]: Kálántakayamopamam, resembling Yama the destroyer.
+
+Then Ráma saw the giant's plan, 
+And to his brother thus began:
+
+'O Lakshman, let Virádha still 
+Hurry us onward as he will,
+
+For look, Sumitra's son, he goes 
+Along the path we freely chose.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1255,6 +1905,31 @@ to tread his own way towards his own grave.
 **22:** Discerning his intention (_tasyābhiprāyam ājñāya_), Rāma said to Lakṣmaṇa: “Let this _rākṣasa_ carry us freely along this path for now (_vahatv ayam alaṃ tāvat pathānena_)!”
 
 **23:** “Let the _rākṣasa_ carry us just as he pleases, O Saumitri (_yathā cecchati saumitre tathā vahatu_); for this very road by which the night-ranger goes (_yena yāti niśācaraḥ_) is our own path (_ayam eva hi naḥ panthāḥ_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभिप्रायं वनान्तर्नयनेच्छाम् । वहतु नौ प्रापयतु, अनेन आवाभ्यां गन्तव्येन  
+पथा वहतु अथवा यथेच्छति येन मार्गेण गन्तुमिच्छति तथा वहतु, उभयथापि न दोष  
+इति भावः । तत्र हेतुमाह अयमिति । नः वनमध्यगमनच्छूनामस्माकम् ॥ ३।३।२२,२३  
+॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अयमलं सुष्ठु वहति अनेन पथा गमनस्येष्टं भवति । यथा चेच्छति यथास्य गमनमिष्टं भवति तथा वहतु गच्छतु
+
+कुत एवमत आह अयमेवेति । परिगृह्य एकैकेन एकैकमिति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तस्य राक्षसस्य अभिप्रायमाज्ञाय रामो ऽब्रवीत् ।  
+तद्वचनाकारमाह--अयं राक्षसः अनेन यथा अलं यथेच्छं वहतु
+
+नन्वेतद्वहने यात्राविलम्बो भविष्यतीत्यत आह--यथेति । हे सौमित्रे यथा  
+इच्छति तथा राक्षसो वहतु । तत्र हेतुः--येन यथा अयं निशाचरो याति स एव नो  
+ऽस्माकं पन्थाः
 </details>
 </details>
 
@@ -1320,6 +1995,25 @@ alone, and placed them on his shoulders as one would place babies. [3-3-24]
 
 Then that night-ranger, haughty with excessive strength (_atibaloddhataḥ_), lifted them up by his own might and valour (_svabala-vīryeṇa samutkṣipya_) and placed them on his shoulders like two children (_bālāv iva skandha-gatau cakāra_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अतिबलौ रामलक्ष्मणौ समुत्क्षिप्य बालाविव स्कन्धगतौ चकार, तयोरिच्छावशादिति  
+भावः ॥ ३।३।२४,२५ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स त्विति । समुत्क्षिप्य परिगृह्य । स्कन्धगतौ चकार स्कन्धमारो पयामासेत्यर्थः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायामारण्यकाण्डव्याख्यायां तृतीयस्सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । अतिबलोद्धतः स निशाचरः स्वबलवीर्येण बलेन शौर्येण च समुत्क्षिप्य  
+उत्थाप्य बालाविवस्कन्धगतौ चकार
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1329,6 +2023,18 @@ Then that night-ranger, haughty with excessive strength (_atibaloddhataḥ_), li
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He spoke: the rover of the night 
+Upraised them with terrific might,
+
+Till, to his lofty shoulders swung, 
+Like children to his neck they clung.
+
+Then sending far his fearful roar, 
+The princes through the wood he bore,--
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1374,6 +2080,12 @@ That nightwalker Viradha on placing those two Raghava-s on his shoulders gone to
 
 Having mounted the two Rāghavas upon his shoulder (_tāv āropya tataḥ skandham_), the night-ranging Virādha, roaring dreadfully (_vinadan ghoram_), strode toward the forest (_jagāmābhimukho vanam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ताविति । रजनीचरो विराधः तौ रामलक्ष्मणौ आरोप्य घोरं विनदन् सन् वनमभिमुखो  
+जगामा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1385,6 +2097,20 @@ Having mounted the two Rāghavas upon his shoulder (_tāv āropya tataḥ skandh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A wood like some vast cloud to view, 
+Where birds of every plumage flew,
+
+And mighty trees o'erarching threw 
+Dark shadows on the ground;
+
+Where snakes and silvan creates made 
+Their dwelling, and the jackal strayed
+
+Through tangled brakes around.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1444,6 +2170,23 @@ are sprawling around, along with Rama and Lakshmana. [3-3-26]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 He entered a forest dark as a great cloud (_vanaṃ mahā-megha-nibhaṃ praviṣṭaḥ_), filled with diverse mighty trees (_drumair mahadbhir vividhair upetam_), variegated with flocks of manifold birds, haunted by jackals (_śivā-yutam_), and strewn with savage beasts (_vyāla-mṛgair vikīrṇam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमदारण्यकाण्डे तृतीयः  
+सर्गः ॥ ३ ॥
+
+इमावपि स्वाभीष्टवनं प्रविष्टावित्याशयेनाह वनमिति । शिवाः सृगालविशेषाः  
+ताभिर्युतम् । व्यालमृगैः दुष्टमृगैः "दुष्टे द्विपे श्वापदे च व्यालः  
+पुंसि शठे ऽपि च" इति बाणः । अत्र सर्गे भगवतः स्वायत्तसकलप्रवृत्तिकत्वं  
+महाभयहेतावपि निर्भयत्वं च दर्शितम् । अस्मिन् सर्गे षड्विंशतिश्लोकाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वनमिति । विविधैर्द्रुमैरुपेतं युक्तं पक्षिकुलैः पक्षिसंघैर्विचित्रं  
+शिवाभिर्युतं व्यालमृगैर्विकीर्णं युक्तं महामेघनिभं वनं प्रविष्टः
 </details>
 </details>
 

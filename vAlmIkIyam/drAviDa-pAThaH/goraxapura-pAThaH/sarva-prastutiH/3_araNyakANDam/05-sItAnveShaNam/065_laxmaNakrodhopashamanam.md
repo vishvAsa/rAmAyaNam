@@ -46,6 +46,27 @@ Seeing Rāma ablaze with apocalyptic wrath like the doomsday fire and ready to c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+He stood incensed with eyes of flame, 
+Still mourning for his ravished dame,
+
+Determined, like the fire of Fate, 
+To leave the wide world desolate.
+
+His ready bow the hero eyed, 
+And as again, again he sighed,
+
+The triple world would fain consume 
+Like Hara in the day of doom.
+
+Then Lakshman moved with sorrow viewed 
+His brother in unwonted mood,
+
+And reverent palm to palm applied, 
+Thus spoke with lips which terror dried
+</details>
+
 <details><summary>मूलम्</summary>
 
 तप्यमानं तदा रामं सीताहरणकर्शितम् ।  
@@ -120,6 +141,32 @@ not seen previously, became pale-faced and spoke to Rama with folded palms. [3-6
 
 **3:** Seeing Rāma furiously enraged (_saṃkruddham_) as never seen before (_adṛṣṭa-pūrvam_), Lakṣmaṇa, with joined palms (_prāñjaliḥ_) and a parched mouth (_mukhena pariśuṣyatā_), spoke [this] word:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं जगदुपसंहारक्रोधकलुषं रामं लक्ष्मणः सन्धुक्ष(सान्त्व)यति पञ्चषष्टितमे  
+। तप्यमानमित्यादिश्लोकत्रयमेकान्वयम् । तप्यमानं तपन्तम् । तथा  
+तप्यमानमित्यनेन पूर्वोक्तजगदुपसंहारवाचस्तप्तत्वकृताः न तु सङ्कल्पपूर्वा  
+इत्युच्यते । रामं दृष्ट्वा राममब्रवीदिति क्रियाभेदान्न पुनरुक्तिदोषः ।  
+अभवे विनाशे । युक्तम् उद्युक्तम् । संवर्तकं संहारकम् । अदृष्टपूर्वमिति  
+क्रोधनक्रियाविशेषणम् । परिशुष्यता लोकविनाशभयेनेति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तप्यमानमित्यादि । तप्यमानं तपन्तं रामं दृष्ट्वा राममब्रवीदिति रामशब्दद्वयस्य सम्बन्धः । अभवे नाशे युक्तमुद्युक्तम् । सांवर्तकमिति पाठः । संवर्तकं प्रलयकालीनम् । मुखेन परिशुष्यतेति लोकविनाशभयेनेति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामं प्रति लक्ष्मणोक्तिं वर्णयितुमाहतप्यमानमित्यादिभिः । सीताहरणकर्शितं  
+लोकानां भुवनानामभवे यथोचितं चिन्ताभावार्थं परमकल्याणार्थं वा  
+युक्तमुद्युक्तं सांवर्तकं प्रलयकालिकमनलमिव प्रतीयमानमिति शेषः । सज्यं  
+धनुः वीक्षमाणं पुनः पुनर्निःश्वसन्तं युगान्ते सर्वजगद्दग्धुकामम् अत एव  
+तप्यमानं प्राप्तकोपसंपत्तिं हरमिव संक्रुद्धम् अत एव अदृष्टपूर्वं  
+दृष्टपूर्वभिन्नं रामं सर्वाभिरामदातारं रामं तदभिधं दृष्ट्वा  
+प्राञ्जलिर्लक्ष्मणः परिशुष्यता मुखेनाब्रवीत् । श्लोकत्रयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -129,6 +176,15 @@ not seen previously, became pale-faced and spoke to Rama with folded palms. [3-6
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Thy heart was ever soft and kind, 
+To every creature's good inclined.
+
+Cast not thy tender mood away, 
+Nor yield to anger's mastering sway.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -174,6 +230,18 @@ disposition, which is unapt of you... [3-65-4]
 
 “Having formerly been gentle (_mṛduḥ_), self-controlled (_dāntaḥ_), and devoted to the welfare of all beings (_sarva-bhūta-hite rataḥ_), you ought not, having fallen under the sway of wrath (_krodha-vaśam āpannaḥ_), to abandon your innate nature (_prakṛtim_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पुरेति । प्रकृतिं सर्वभूतहितत्वरूपम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--पुरेत्यादिभिः । मृदुः सरलस्वभावः दान्तः नियमितोभयकरणः  
+सर्वभूतहिते रतः अत एव पुरा पालनार्थं भूत्वा प्रकटीभूय विद्यमानस्त्वं  
+क्रोधवशमापन्नः प्राप्तः सन् प्रकृतिं स्वस्वभावं हातुं नार्हसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -183,6 +251,18 @@ disposition, which is unapt of you... [3-65-4]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The moon for gentle grace is known, 
+The sun has splendour all his own,
+
+The restless wind is free and fast, 
+And earth in patience unsurpassed.
+
+So glory with her noble fruit 
+Is thine eternal attribute.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -227,6 +307,32 @@ perpetual and all this perpetuity is available in you, besides an unexcelled hon
 
 Splendour abides in the moon (_candre lakṣmīḥ_), radiance in the sun (_prabhā sūrye_), motion in the wind (_gatir vāyau_), and forbearance in the earth (_bhuvi kṣamā_); all this is permanently fixed (_niyataṃ nityam_) in you, along with unsurpassed glory (_anuttamaṃ yaśaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+चन्द्र इति । लक्ष्म्यादिकमेकैकस्य प्रतिनियतम्, त्वयि तु एतत्सर्वं च यशश्च प्रतिनियतमित्यर्थः ।  
+चन्द्र इति । लक्ष्म्यादिकमेकैकस्य प्रतिनियतम् । त्वयि एतच्च सर्वं यशश्च प्रतिनियतमित्यर्थः ।
+
+अस्तु प्रकृते किमायातम् अत आह—
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चन्द्र इति । लक्ष्म्यादिकमेकैकस्य प्रतिनियतम्, त्वयि तु एतत्सर्वं च  
+यशश्च प्रतिनियतमित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+चन्द्र इति । लक्ष्म्यादिकमेकैकस्य प्रतिनियतम् । त्वयि एतच्च सर्वं यशश्च प्रतिनियतमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चन्द्र इति । चन्द्रादौ लक्ष्म्यादिचतुष्टयं क्रमेणास्ति अनुत्तमं  
+सर्वोत्तमं नियतं चाञ्चल्यरहितं नित्यम् एतत् लक्ष्म्यादिचतुष्टयं यशश्च  
+त्वय्यस्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -236,6 +342,15 @@ Splendour abides in the moon (_candre lakṣmīḥ_), radiance in the sun (_prab
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O, let not, for the sin of one, 
+The triple world be all undone.
+
+I know not whose this car that lies 
+In fragments here before our eyes,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -286,6 +401,40 @@ weaponry and paraphernalia... [3-65-6, 7a]
 
 For the offense of one alone (_ekasya nāparādhena_), you ought not to destroy the worlds (_lokān hantum_); indeed, I do not know (_nanu jānāmi_) whose shattered war-chariot (_bhagnaḥ sāṃgrāmiko rathaḥ_) this is—”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एवं जगदुपसंहारक्रोधकलुषं रामं लक्ष्मणः सन्धुक्ष (सान्त्व) यति पञ्चषष्टिमे । तप्यमानमित्यादिश्लोकत्रयमेकान्वयम् । तप्यमानं तपन्तम् । तथा तप्यमानमित्यनेन पूर्वोक्तजगदुपसंहारवाचस्तत्तत्वकृताः नतु सङ्कल्पपूर्वा इत्युच्यते । रामं दृष्ट्वा राममब्रवीदिति क्रियाभेदान्न पुनरुक्तिदोषः । अभवे विनाशे । युक्तम् उद्युक्तम् । संवर्तकं संहारकम् । अदृष्टपूर्वमिति क्रोधनक्रियाविशेषणम् । परिशुष्यता लोकविनाशभयेनेति भावः ॥ १-३ ॥ पुरेति । क्रोधवशमापन्नः सन् प्रकृतिं मृदुत्वादिनिजस्वभावं न हातुमर्हसि ।  
+मम दान्ततयैवताहशी दशा जाता तप्यमानमित्यादि । तप्यमानं तपन्तं रामं दृष्ट्वा राममब्रवीदिति रामशब्द्रयस्य सम्बन्धः । अभवे नाशे युक्तमुद्युक्तम् । सांवर्तकमिति पाठः । सांवर्तकं प्रलयकालीनम् । मुखेन परिशुष्यतेति लोकविनाशभयेनेति भावः ॥ १-३ ॥ पुरेति । प्रकृतिं सर्वं भूतहितत्वरूपम् ।  
+अश्वानां खुरैः रथनेमिभिः रथाङ्गैश्च क्षतः निर्वृत्तसङ्ग्रामः, दृश्यत इति शेषः ।  
+खुरेति । उक्तविशेषणं विशिष्टा देशाः निर्वृत्तसङ्ग्रामः निष्पन्नसङ्ग्रामो देशो दृश्यत इति शेषः । अतः एकस्य, रथिकस्येति शेषः । न द्वयोः रथिकयोरिति शेषः । कुतः ? महतो बलस्य सैन्यस्य पदं स्थानं न पश्यामीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मम दान्ततयैवैतादृशी दशा जाता अधुना ऽपि यदि क्रोधो न स्यात् को वा मम  
+वित्रस्येत् कथं च सीताप्रातिरित्याशङ्क्याह एकस्येति । अर्धत्रयमेकान्वयम्  
+। अयं भावः एको रथो दृश्यते एकस्यैव पदं प्रतीयते तेन एक एवापराधीति  
+निश्चीयते एकस्य चापराधेन सर्वान् हन्तुं नार्हसि । तर्हि को वा  
+ऽपराधीत्यत्राह नत्विति । केन प्रतिपक्षिणा कस्य प्रयोजनस्य हेतोः । "षष्ठी  
+हेतुप्रयोगे" इति षष्ठी । प्रकृतादन्यस्माद्वा निमित्तादिति न जानामि,  
+त़च्चिन्तनीयमित्यर्थः । सपरिच्छदः सपरिकरः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अस्तु प्रकृते किमायातम् अत आह एकस्येति । नन्वेकस्यापराध इति कथं ज्ञायते? अत आह नत्विति । न जानाम्येवेत्यर्थः । यद्यप्येक इति विशेषतो न जानामि तथापि भग्नो रथस्त्वेक इति कृत्वा अयमेक एवास्माकम् अपराधीति जानामीति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु राक्षसानां वधस्यावश्यकत्वे किमर्थं निवार्यते इत्यत आह--एकस्येति ।  
+एकस्य राक्षसस्य अपराधेन लोकान् सर्वजनान् हन्तुं त्वं नार्हसि एतेन  
+विभीषणकर्मकविघातजनितभीतिमत्त्वं लक्ष्मणस्य सूचितम् । अर्धं पृथक् । ननु  
+अपकारिणमेव बोधयेत्यत आह--नेति । सांग्रामिकः सायुधः आयुधसहितः सपरिच्छदः  
+सामग्रीसहितः अयं रथः कस्य हेतोः केन वा भग्नः इत्यहं नैव जानामि ।  
+अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -307,6 +456,27 @@ Pointing to the blood-sprinkled battlefield scarred by hooves and wheel-rims wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Nor who the chiefs who met and fought, 
+Nor what the prize the foemen sought;
+
+Who marked the ground with hoof and wheel, 
+Or whose the hand that plied the steel
+
+Which left this spot, the battle o'er, 
+Thus sadly dyed with drops of gore.
+
+Searching with utmost care I view 
+The signs of one and not of two.
+
+Where'er I turn mine eyes I trace 
+No mighty host about the place.
+
+Then mete not out for one offence 
+This all-involving recompense,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -404,6 +574,43 @@ tenable punishment... [3-65-9b, 10a]
 
 **9:** For I do not see the trodden footprint (_vṛttaṃ padam_) of a great army (_balasya mahataḥ_); therefore, on account of a single individual (_ekasya tu kṛte_), you ought not to annihilate the worlds (_lokān vināśayitum_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विमर्दः सम्यहारः । तत्र हेतुमाह नहीति । वृत्तं संक्रान्तम् ।
+
+वक्तव्यमुक्त्वा प्रकृतमाह—नैकस्येति । युक्तदण्डा अपराधोचितशिक्षणप्रवर्तकाः ।  
+उपसंहरति—नैकस्येति । एकस्य कृते एकनाश निमित्तमित्यर्थः । युक्तदण्डाः यथापराधदण्डाः । मृदवः अकठिनाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अश्वानां खुरैः स्थनेमिभिः रथाङ्गैश्च क्षतः निर्वृत्तसङ्ग्रामः, दृश्यत  
+इति शेषः
+
+विमर्दः सम्प्रहारः । तत्र हेतुमाह नहीति । वृत्तं सङ्क्रान्तम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+खुरेति । उक्तविशेषणविशिष्टो देशः निर्वृत्तसङ्ग्रामः निष्पन्नसङ्ग्रामो देशो दृश्यत इति शेषः । अतः एकस्य, रथिकस्येति शेषः । न द्वयोः रथिकयोरिति शेषः । कुतः? महतो बलस्य सैन्यस्य पदं स्थानं न पश्यामीत्यर्थः ॥ ३।६५।७,८ ॥
+
+उपसंहरति नैकस्येति । एकस्य कृते एकनाशनिमित्तमित्यर्थः । युक्तदण्डाः यथापराधदण्डाः । मृदवः अकठिनाः ॥ ३।६५।९,१० ॥
+
+सरित इति । ते तव नालं न समर्थाः । दीक्षितस्य प्रक्रान्तयज्ञानुष्ठानस्य । साधवः ज्ञानसम्पन्नाः । ऋत्विजः विप्रियं शापाद्यपचारं कर्तुं न समर्थाः । "नैनं तप्तं नाभिचरितमागच्छति" इत्यादिश्रुतिबलादिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु तर्हि बहूनामपराधो ऽस्ति इत्यत आह--खुरेति । खुरनेमिक्षतः खुरैः  
+अश्वाङ्घ्रिभिः नेमिभिश्च क्षतः रुधिरबिन्दुभिः सिक्तः निर्वृत्तः संजातः  
+संग्रामो यस्मिन् सो ऽयं देशः एकस्यैव विमर्दः विमर्दनविशिष्टः न द्वयोः  
+एतेन इदानीमपराध एककर्तृक एव प्रतीयत इति सूचितम्
+
+नहीति । महतो बलस्य सैन्यस्य वृत्तं प्रवृत्तं पदं चरणचिह्नं नैव पश्यामि  
+अतः कस्यचित् एकस्यैव अपराध इति सूचितम् । अत एव एकस्यैव कृते तदपराधार्थं  
+लोकान् सर्वजनान् विनाशयितुं नार्हसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -413,6 +620,18 @@ tenable punishment... [3-65-9b, 10a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For kings should use the sword they bear, 
+Put mild in time should learn to spare,
+
+Thou, ever moved by misery's call, 
+Waft the great hope and stay of all
+
+Throughout the world who would not blame 
+This outrage on thy ravished dame?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -457,6 +676,18 @@ grace... [3-65-10b, 11a]
 
 Lords of the earth (_vasudhādhipāḥ_) are indeed proportionate in punishment (_yukta-daṇḍāḥ_), gentle (_mṛdavaḥ_), and tranquil (_praśāntāḥ_); and you are ever the refuge (_śaraṇyaḥ_) and supreme recourse (_paramā gatiḥ_) of all beings.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विशिष्य तवायं धर्म इत्याह—सदेति । शरण्यः शरणाहैः । परमा गतिः परम प्राप्यः । देवादिकृतोऽयमपराधो नेत्याह—को न्विति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+युक्तेति । वसुधाधिपाः रघुकुलोद्भूतमहीपतयः युक्तदण्डादिविशिष्टा भवन्ति अत  
+एव सर्वभूतानां शरण्यः परमा गतिश्च त्वमसि अतः हे राघव तव दारप्रणाशं कः  
+साधु मन्येत न को ऽपीत्यर्थः । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -467,6 +698,30 @@ Lords of the earth (_vasudhādhipāḥ_) are indeed proportionate in punishment 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Gandharvas, Dánavs, Gods, the trees, 
+The rocks, the rivers, and the seas,
+
+Can ne'er in aught thy soul offend, 
+As one whom holiest rites befriend.
+
+But him who dared to steal the dame 
+Pursue, O King, with ceaseless aim,
+
+With me, the hermits' holy band, 
+And thy great bow to arm thy hand
+
+By every mighty flood we'll seeks, 
+Each wood, each hill from base to peak.
+
+To the fair homes of Gods we'll fly, 
+And bright Gandharvas in the sky,
+
+Until we reach, where'er he be, 
+The wretch who stole thy spouse from thee,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -515,6 +770,20 @@ cannot evoke indignation in you, because they are always gentle to you... isn't 
 
 Who indeed, O Rāghava, would deem the loss of your wife (_dāra-praṇāśam_) a right thing (_sādhu manyeta_)? Rivers, oceans, mountains, and gods, Gandharvas, and Dānavas—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दीक्षितस्य उप एकस्येति । नन्वेकस्यापराध इति कथं ज्ञायते ? अत आह—नत्विति । न जानाम्येवेत्यर्थः । यद्यप्येक इति विशेषतो न जानामि तथापि मन्नो रथह्वेक इति कृत्वा अयमेक एवास्माकमपराधीति जानामीति भावः ।  
+सरित इति । ते तव नालं न समर्थाः । दीक्षितस्य प्रक्रान्तयज्ञानुष्ठानस्य । साधवः ज्ञान सम्पन्नाः । ऋत्विजः विप्रियं शापाद्यपचारं कर्तुं न समर्थाः । "नैनं तत्र नाभि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह--सरित इति । दीक्षितस्य अप्रियं कर्तुं साधव इव ते  
+ऽप्रियं कर्तुं सरिदादयः नालमतः येन राक्षसेन सीता हृता तमन्वेषयितुं  
+मद्द्वितीयः अहं द्वितीयो यस्य सः परमर्षिभिः सहायैरुपलक्षितः धनुष्पाणिः  
+त्वमर्हसि । अर्धचतुष्टयमेकान्वयि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -531,6 +800,15 @@ Comparing Rāma to a consecrated sacrificer whom none would wrong, Lakṣmaṇa 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then if the Gods will not restore 
+Thy Sítá when the search is o'er,
+
+Then, royal lord of Kos'al's land, 
+No longer hold thy vengeful hand.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -577,6 +855,11 @@ this forest... [3-65-12b, 13a]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “[All these] are incapable of doing you a wrong (_nālaṃ te vipriyaṃ kartum_), just as righteous men (_sādhavaḥ_) [never wrong] one consecrated for a sacrifice (_dīkṣitasyeva_); O king, you ought to search for him by whom Sītā was abducted (_hṛtā sītā_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मद्द्वितीयः अहं द्वितीयः सहायः यस्य सः
 </details>
 </details>
 
@@ -678,6 +961,42 @@ propitiously, rather after our humanly effort, then you may do whatever you want
 
 **15:** Until we find (_yāvan nādhigamiṣyāmaḥ_) the abductor of your wife (_tava bhāryāpahāriṇam_). If the lords of the thirty gods (_tridaśeśvarāḥ_) do not restore your spouse by conciliation (_sāmnā_), O lord of Kosala (_kosalendra_), then afterward you shall do what is timely (_prāpta-kālam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अधुनाऽपि यदि क्रोधो न स्यात् को वा मम वित्रस्येत् कथं च सीताप्राप्तिरित्याशङ्कयाह—एकस्येति । अर्धत्रयमेकान्वयम् । अयं भावः—एकोऽर्थो दृश्यते एकस्यैव पदं प्रतीयते तेन एक एवापराधीति निश्चीयते एकस्य चापराधेन सर्वान् हन्तुं नार्हसि । तर्हि को वाऽपराधीत्यत्राह—नस्तीति । केन प्रतिपक्षिणा कस्य प्रयोजनस्य हेतोः । "षष्ठी हेतुप्रयोगे" इति षष्ठी । प्रकृतादन्यस्माद्वा निमित्तादिति न जानामि, तच्चिन्तनीयमित्यर्थः । सपरिच्छदः सपरिकरः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमदारण्यकाण्डे  
+प़ञ्चषष्टितमः सर्गः ॥ ६५ ॥
+
+एतदेव स्पष्टयति शीलेनेति । समुत्पादय, विवक्षितकार्यमिति शेषः ।  
+समुत्सादयेति पाठे लोकानिति शेषः । एवं लक्ष्मणप्रसादनेन  
+रामकोपशान्तिप्रपञ्चनाद्रावणाराधिततत्पक्षपातिरुद्रसङ्कल्पाद्रामकोपो भग्न  
+इति । वदन् मूर्ख इत्यवगन्तव्यः
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे रत्नमेखलाख्याने  
+आरण्यकाण्डव्याख्याने प़ञ्चषष्टितमः सर्गः ॥ ६५ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायामारण्यकाण्डव्याख्यायां पञ्चषष्टितमः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अन्वेषणप्रकारमाह--समुद्रमिति । तव भार्यापहारिणं यावन्न अधिगमिष्यामः  
+प्राप्स्यामः तावत् समुद्रादीनि विचेष्यामः देवादिलोकांश्च विचेष्यामः ।  
+पद्मिन्यो विविधा इति समुदायस्य कर्मतया ऽन्वयात् न द्वितीया ।  
+अर्धचतुष्टयमेकान्वयि
+
+नेति । हे कोशलेन्द्र त्रिदशेश्वराः तदुपलक्षितनिश्चितदारापहारिणः साम्ना  
+सामरूपोपायेन ते पत्नीं चेद्यदि न प्रदास्यन्ति ततः पश्चात् प्राप्तकालं  
+प्राप्तः कालो यस्मिन् तं चतुर्थोपायं दण्डं करिष्यसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -689,6 +1008,20 @@ propitiously, rather after our humanly effort, then you may do whatever you want
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+If meekness, prayer, and right be weak 
+To bring thee back the dame we seek,
+
+Up, brother, with a deadly shower 
+Of gold-bright shafts thy foes o'erpower,
+
+Fierce as the flashing levin sent 
+From King Mahendra's firmament. [^gr3_3_66_p1_n1]
+
+[^gr3_3_66_p1_n1]: S'iva.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -753,6 +1086,17 @@ trajectories..." Thus Lakshmana appealed to ireful Rama. [3-65-16]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 If by noble conduct (_śīlena_), conciliation (_sāmnā_), humility (_vinayena_), and policy (_nayena_) you do not recover Sītā, O lord of men (_narendra_), then annihilate [the offender] (_samutsādaya_) with floods of golden-shafted arrows (_hema-puṅkhaiḥ śaraughaiḥ_) resembling the thunderbolt of Mahendra (_mahendra-vajra-pratimaiḥ_).”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह--शीलेनेति । हे नरेन्द्र शीलेन सुचरितेन साम्ना  
+साधूक्त्या विनयेन प्रश्रयेण नयेन पर्यटनेन च सीतां यदि न प्राप्स्यसि  
+तर्हि महेन्द्रवज्रप्रतिमैः इन्द्रवज्रः प्रतिमा उपमेयो येषां तैः शरौघैः  
+समुत्सादय निश्चितापकारिणमिति शेषः
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावारण्यकाण्डे  
+पञ्चषष्टितमः सर्गः
 </details>
 </details>
 

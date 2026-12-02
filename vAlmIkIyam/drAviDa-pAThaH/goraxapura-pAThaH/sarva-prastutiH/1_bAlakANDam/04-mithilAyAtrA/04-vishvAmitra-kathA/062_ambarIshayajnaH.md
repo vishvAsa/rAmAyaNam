@@ -44,6 +44,23 @@ While King Ambarīṣa rests at Puṣkara at midday, the anguished Śunaḥśepa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+O foremost of men, taking Śunaḥsepa, that illustrious king at noon rested in Puṣkara, O descendant of Raghu.
+</details>
+
+<details><summary>Griffith</summary>
+
+As thus the king that youth conveyed, 
+His weary steeds at length he stayed
+
+At height of noon their rest to take 
+Upon the bank of Pushkar's lake.
+
+There while the king enjoyed repose 
+The captive S'unahs'epha rose,
+</details>
+
 <details><summary>मूलम्</summary>
 
 शुनःशेपं नरश्रेष्ठ गृहीत्वा तु महायशाः ।  
@@ -96,6 +113,21 @@ Having taken Śunaḥśepa, O best of men (_śunaḥśepaṃ naraśreṣṭha g�
 
 **Śiromaṇi** explains the genitive _tasya viśramamāṇasya_ by Pāṇini 2.3.38 (_ṣaṣṭhī cānādare_): disregarding the resting king, Śunaḥśepa approached Viśvāmitra. Why is Viśvāmitra called his maternal uncle (_mātulam_) and why did the boy fall into his lap (_papātāṅke_)? **Govindarāja** and **Tilaka** recall Sarga 34: Viśvāmitra’s elder sister Satyavatī (Kauśikī) was wedded to Sage Ṛcīka (_ṛcīkāya kauśikī pratipāditety uktatvāt_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शुनःशेफानयनानन्तरकालिकं वृत्तमाह शुनःशेफमिति । हे नरश्रेष्ठ हे रघुनन्दन  
+महायशाः राजा अम्बरीषः शुनःशेफं गृहीत्वा ग्रहणपूर्वकमागमनं कृत्वैव  
+मध्याह्ने काले पुष्करे तीर्थे व्यश्राम्यत् । तुशब्द एवार्थे ऽव्यश्रमत्ऽ  
+इति भट्टसम्मतः पाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ पश्चिमायामपि तपोविघ्नः उपदिष्टयज्ञद्वाराशुनश्शेफमित्यादि । व्यश्राम्यदिति । शमादित्वात् श्यनि दीर्घः । अह्नो मध्यं--मध्याह्नः, एकदेशिसमासः, ऽराजा ऽहःऽ इति टचि ऽअह्नो ऽह्नःऽ इत्यह्नादेशः, तस्मिन् मध्याह्ने ॥ १ ॥
+
+(१ ऽशुनश्शेपःऽ इत्यप्यस्य नाम।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -108,6 +140,20 @@ Having taken Śunaḥśepa, O best of men (_śunaḥśepaṃ naraśreṣṭha g�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And having arrived at the excellent Puṣkara, as the king was resting, the famous Śunaḥsepa with an aggrieved heart saw his maternal uncle Viśvāmitra in company with some saints engaged in asceticism. Thereupon, with a woebegone countenance, and sore afflicted with fatigue and thirst, he, O Rāma, flung himself into (Viśvāmitra’s) lap, and said.
+</details>
+
+<details><summary>Griffith</summary>
+
+And hasting to the water's side 
+His uncle Visvamitra spied,
+
+With many a hermit 'neath the trees 
+Engaged in stern austerities.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -177,6 +223,59 @@ he immediately fell in the lap of saint Vishvamitra saying this sentence. [1-62-
 
 **3:** Practicing austerity together with the sages, his own maternal uncle (_tapyantam ṛṣibhiḥ sārdhaṃ mātulam_); deeply distressed, with a dejected countenance, wretched with thirst and exhaustion (_viṣaṇṇavadano dīnas tṛṣṇayā ca śrameṇa ca_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विश्रममाणस्येति विश्रामत इत्यर्थे आर्षम् ।
+
+तृष्णया पिपासया जिजीविषया च । श्रमेण चेति विषण्णवदनत्वे दीनत्वे परमातुरत्वे च हेतुः ।
+
+अङ्के उत्सङ्गे । मातुलत्वात्तत्र पातः । बान्धवाः कुतः । दूरादेव सर्वथा न सन्त्येवेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्य विश्रममाणस्य तस्मिन्विश्राम्यति सति । आगम्येत्यत्र "वा ल्यपि"  
+इत्यनुनासिकलोपाभावः पक्षे । मातुलं "ऋचीकाय कौशिकी प्रतिपादिता"  
+इत्युक्तत्वात्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्य विश्रममाणस्य विश्राम्यतः
+
+विवर्णेति । तृष्णया प्राणपरित्राणलोभेन । अङ्के समीपे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । विश्रममाणस्य तस्य विश्राम्यमाणं तमम्बरीषमनादृत्य महायशाः  
+शुनःशेफः श्रेष्ठं तीर्थवरं पुष्करमागम्य प्राप्य ऋषिभिः सार्धमेव तप्यन्तं  
+मातुलं विश्वामित्रं ददर्श दर्शनानन्तरं परमातुरः अत्यन्तातुरताविशिष्टः  
+विषण्णवदनः उदासीनमुखः तृष्णया श्रमेण च दीनः शुनःशेफः  
+मुनेर्विश्वामित्रस्याङ्के पपात हे राम इदं वाक्यं च उवाच ह प्रसिद्धमेतत्  
+। सार्धश्लोकद्वयमेकान्वयि । पूर्वो हकारोनन्तरार्थकः । एकश्चकार एवार्थकः  
+। "षष्ठी चानादरे" इत्यनुशासनविहिता षष्ठी ॥ १।६२।२,३ ॥
+
+तद्वाक्यमेवाह नेति । मे माता नास्ति पिता च नास्ति तर्हि ज्ञातयो  
+बान्धवाश्च कुतः स्युः मन्निरूपितमुख्यमातृत्वाद्यभावेन  
+तन्मूलकज्ञात्यादीनामसम्भव एवेति भावः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विश्रममाणस्येति । विश्राम्यत इति यावत्, छान्दसस्तङादिः, भावलक्षणे षष्ठी, तस्मिन् विश्राम्यति सति । आगम्येति । ऽवा ल्यपिऽ इत्यनुनासिकलोपाभावः । मातुलमिति ऋचीकाय कौशिकी प्रतिपादिता इत्युक्तत्वात् । । २२ ॥
+
+(अनादरे षष्ठी।)
+
+(२ मागत्यङ।च)
+
+(अयं वृत्तान्तः गते ३४ तमे सर्गे द्रष्टव्यः)
+
+तृष्णापिपासा । श्रमःअध्वश्रमः । पपाताङ्क इति ।
+
+मातुलत्वादेवोत्सङ्गोपसर्पणम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -186,6 +285,26 @@ he immediately fell in the lap of saint Vishvamitra saying this sentence. [1-62-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+I have neither father, nor mother, nor relatives, nor friends anywhere. It therefore behoves you, O gentle one, to save me in the interests of virtue, O foremost of ascetics.
+</details>
+
+<details><summary>Griffith</summary>
+
+Distracted with the toil and thirst, 
+With woeful mien, away he burst,
+
+Swift to the hermit's breast he flew, 
+And weeping thus began to sue:
+
+'No sire nave I, no mother dear, 
+No kith or kin my heart to cheer:
+
+As justice bids, O Hermit, deign 
+To save me from the threatened pain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -232,6 +351,16 @@ He fell into the sage’s lap, O Rāma, and spoke these words (_papātāṅke mu
 
 Why does Śunaḥśepa say ‘I have no mother and no father’ when both live? **Govindarāja** explains that because his parents forsook him for a price, they are as good as non-existent as protectors (_arakṣakatvād asatprāyāḥ_; cf. **Śiromaṇi** _mannirūpitamukhyamātṛtvādyabhāvena_). **Tilaka** and **Govindarāja** gloss _tṛṣṇayā_ doubly as physical thirst and the craving to live (_pipāsayā jijīviṣayā ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धर्मेण स्वार्जितेन । सर्वेषां शरणागतानां भावनः सर्वैष्टसाधनम् । एको हिस्त्वर्थे ।
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+बान्धवाः कुत इति । दूरादेवेत्यर्थः । धर्मेणधर्मप्रयोजनोद्देशेनेत्यर्थः । सर्वेषामिति । शरणागतानामिति शेषः । भावयतीति भावनः--सर्वसाधक इत्यर्थः ॥ १।६२।४,५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -242,6 +371,26 @@ Why does Śunaḥśepa say ‘I have no mother and no father’ when both live? 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O best of men, you are the protector of all, and their refuge. May the king have his desire and may I at the same time, attaining long life, and undeteriorating, gain heaven, having performed meritorious austerities!
+</details>
+
+<details><summary>Griffith</summary>
+
+O thou to whom the wretched flee, 
+And find a saviour, Saint, in thee,
+
+Now let the king obtain his will, 
+And me my length of days fulfil,
+
+That rites austere I too may share, 
+May rise to heaven and rest me there.
+
+With tender soul and gentle brow 
+Be guardian of the orphan thou,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -297,6 +446,47 @@ and indeed on performing an unexcelled ascesis, I wish to enjoy in heavenly worl
 
 All three commentators supply _tathā kuru_: Śunaḥśepa asks to be saved in a way that fulfills Ambarīṣa’s sacrifice while preserving his own life for penance.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथा च राजा कृतकार्यः स्यात्, अहं चाव्ययो धर्मलोपाभाववान्दीर्घायुस्तपस्तप्त्वा स्वर्गं प्राप्नुयाम् । तथा कुर्विति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राजेति । यथा च राजा कृतकार्यः स्यात् अहं च अव्ययः अविनाशः दीर्घायुः  
+अनुत्तमं तपस्तप्त्वा स्वर्गलोकमुपाश्नीयां तथा कुरुष्वेति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्रातेति । त्वं हि त्राता । भावनः हितप्रापकः
+
+राजा चेति । राजा च यथा कृतकार्यः स्यात्, अहं च दीर्घायुर्यथा स्यां तथा कुर्वित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्रातुमिति । हे सौम्य हे मुनिपुङ्गव हे नरश्रेष्ठ हि यतः  
+सर्वेषामापन्नानां त्राता त्वमसि अत एव सर्वेषां भावनः आपत्काले  
+सर्वस्मृतिविषयीभूतस्त्वमसि । एतेन सर्वं स्वविक्रयादिवृत्तं कथितवान् इति  
+व्यक्तम्
+
+राजकार्यसिद्धिमन्तरा स्वरक्षामहं न वाञ्छामीति बोधयितुं स्वेप्सितं  
+प्रार्थयन्नाह राजेति । राजा अम्बरीषः कृतकार्यः सम्पादितयागसिद्धिकः यथा  
+स्यात् अहं तु दीर्घायुः अव्ययः विकाररहितः
+
+सन् तपस्तप्त्वा अनुत्तमं सर्वोत्कृष्टं स्वर्गलोकमुपाश्नीयां पालयेयं  
+स्वर्गपतिर्भवेयमित्यर्थः । तथा साधयेति शेषः । भुज  
+पालनाभ्यवहारयोरित्यनुशासनेन अश भोजने इत्येतद्घटकीभूतभोजनशब्देन  
+पालनस्यापि ग्रहणात् अश्नीयामित्यस्य पालयेयमित्यर्थलाभः । चस्त्वर्थे  
+हिर्यथार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यथा चेत् राजा कृतकार्यस्स्यात्, अहन्त्वव्ययःअविनाशी दीर्घायुरनुत्तमं तपस्तप्त्वा स्वर्गलोकंतत्रत्यभोगं उपाश्नीयांभुञ्जे, तथा १कुरुष्वेति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -314,6 +504,17 @@ Moved by Śunaḥśepa’s plea for refuge, Viśvāmitra consoles the boy and ca
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you with a delighted heart become a lord to me that am without one. And, O righteous one, even as a father rescue a son, do you deliver me from this peril.
+</details>
+
+<details><summary>Griffith</summary>
+
+And as a father pities, so 
+Preserve me from my fear and woe.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -365,6 +566,26 @@ like a father protecting his own son.' Thus Shunashepa appealed to Vishvamitra.
 
 **Tilaka**, **Śiromaṇi**, and **Govindarāja** gloss _kilbiṣāt_ not as sin itself, but as the mortal calamity arising from past karma (_jīvavipattirūpāt_, **Tilaka**; _pāpaviśeṣajanitavipatteḥ_, **Śiromaṇi**), and _bhavyena cetasā_ as with a gracious and auspicious mind (_prasannena_, **Tilaka**; _śubhena_, **Govindarāja**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किल्बिषाज्जीविपत्तिरूपात् । भव्येन प्रसन्नेन । पुत्रं ज्येष्ठम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । अनाथस्य नाथरहितस्य मे मम नाथः भव्येन मङ्गलप्रदेनैव तेजसा  
+स्वप्रभावेण त्वं भव । तदेव मङ्ग्यन्तरेण बोधन्नाह हे धर्मात्मन्  
+किल्बिषात् पापविशेषजनितविपत्तेः पितापुत्रमिव त्रातुं मां त्वमर्हसि ।  
+हिशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+भव्यंकल्यं । किल्बिषात्तन्मूलविपत्तेरित्यर्थः ॥ ७ ॥
+
+(किल्बिषात्जीवविपत्तिरूपात्ति)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -374,6 +595,20 @@ like a father protecting his own son.' Thus Shunashepa appealed to Vishvamitra.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing his words, Viśvāmitra of mighty austerities, pacifying him by every means, spoke to this sons, saying,
+</details>
+
+<details><summary>Griffith</summary>
+
+When Vísvámitra, glorious saint, 
+Had heard the boy's heart-rending plaint.
+
+He soothed his grief, his tears he dried, 
+Then called his sons to him, and cried:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -411,6 +646,13 @@ of higher ascesis, indeed said this to his sons. [1-62-8]
 
 Hearing those words of his, Viśvāmitra of mighty austerity (_viśvāmitro mahātapāḥ_) consoled him in many ways and spoke these words to his own sons (_sāntvayitvā bahuvidhaṃ putrān idam uvāca ha_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । महातपाः विश्वामित्रः तस्य शुनःशेफस्य तद्वचनं प्रार्थनावाक्यं  
+श्रुत्वैव बहुविधमनेकप्रकारं शान्तयित्वा शुनःशेफमिति शेषः । पुत्रान्  
+स्वसुतान् इदमुवाच । हशब्द एवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -420,6 +662,17 @@ Hearing those words of his, Viśvāmitra of mighty austerity (_viśvāmitro mah�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+That in view of which fathers beget well-wishing sons, the compassing of other's welfare is at hand.
+</details>
+
+<details><summary>Griffith</summary>
+
+'The time is come for you to show 
+The duty and the aid bestow
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -475,6 +728,47 @@ me in heavens...'
 
 Why do fathers beget sons for the sake of the other world? **Tilaka** and **Govindarāja** cite the renowned Smṛti half-verse _jīvato vākyakaraṇāt pratyabdaṃ bhūribhojanāt_: a son secures higher worlds through obeying his father’s command while the father lives. Thus, by giving life to Śunaḥśepa (_asya jīvitapradānamātreṇa_), they will accomplish both their father’s command and their own spiritual welfare.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्कृते यत्प्रयोजनाय । तदेव प्रयोजनमाह-परलोकहितार्थाय परलोकहितरूपप्रयोजनाय । तस्य प्रयोजनस्य ।
+
+परलोकहितं प्रयोजनमाह— अयमिति । शरणं रक्षणम् । जीवितमात्रेण जीवितप्रदानमात्रेण । प्रियमित्यस्य मम स्वस्य । ऽजीवतो वाक्यकरणात्ऽ इति स्मृतेः । शूनकवत्परलोकसाधनत्वेन प्रियमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यदिति । यस्य प्रयोजनस्य कृते यत्प्रयोजनाय । तादर्थ्ये ऽव्ययम् । पुत्रान्  
+जनयन्ति । मम युष्माकं च परलोकहितार्थाय धर्माय, तस्य वाक्यकरणस्य । अयं  
+काल आगतः । "जीवतोर्वाक्यकरणात्" इति स्मृतेः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदिति । यत्कृते यस्य प्रयोजनस्य कृते, प्रयोजनं च पितृवाक्यकरणम् "जीवतोर्वाक्यकरणात्" इति स्मृतेः । मम युष्माकं च परलोकहितार्थाय परलोकहितो ऽर्थः प्रयोजनं यस्य तस्मै धर्माय । तस्य वाक्यकरणस्य अयं काल आगतः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह यदिति । हे परलोकहितार्थाः परलोकहितं परलोकप्राप्तिः अर्थः  
+प्रयोजनं येषां ते हे परलोकप्रापकपुत्राः शुभार्थिनः पितरः यत्कृते  
+यत्प्रयत्नार्थं पुत्रान् जनयन्ति तस्य प्रयत्नस्यायं कालः आगतः प्राप्तः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यत्कृते पितरः पुत्रान् जनयन्ति शुभार्थिनः ।
+
+परलोकहितार्थाय तस्य कालो ऽयमागतः ॥ ९ ॥
+
+यदित्यादि । शुभार्थिनः पितरो यत्कृतेयत्प्रयोजनाय पुत्रान् जनयन्ति, तस्यतत्प्रयोजनसंपादनस्य कालः वः समागतः । किं प्रयोजनाय जनयन्ति ? परलोकहितार्थायैव ॥ ९ ॥
+
+(२ शान्तयित्वाङ।)
+
+( पुत्रान्स्वपुत्रान्।)
+
+( यस्य प्रयोजनस्य कृते पुत्रान् जनयन्ति, मम युष्माकं च परलोकहितार्थाय धर्माय तस्य वाक्यकरणस्य अयं काल आगतः, ऽजीवतोर्वाक्यकरणात्ऽ इति स्मृतेःगो। हे परलोकहितार्थाः परलोकहितंपरलोकप्राप्तिः अर्थःप्रयोजनं येषां तेहे परलोकप्रापकपुत्राः शि)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -484,6 +778,26 @@ Why do fathers beget sons for the sake of the other world? **Tilaka** and **Govi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This youthful son. of the ascetic crave my protection. O you sons, do accomplish my desire by saving his life.
+</details>
+
+<details><summary>Griffith</summary>
+
+For which, regarding future life, 
+A man gives children to his wife.
+
+This hermit's son, whom here you see 
+A suppliant, refuge seeks with me.
+
+O sons, the friendless youth befriend, 
+And, pleasing me, his life defend.
+
+For holy works you all have wrought, 
+True to the virtuous life I taught.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -521,6 +835,23 @@ sons, give him satisfaction just by giving life to him. [1-62-10]
 
 “This young son of a sage seeks refuge from me (_ayaṃ munisuto bālo mattaḥ śaraṇam icchati_). O dear sons, do me this service by bestowing life upon him at the cost of your own (_asya jīvitamātreṇa priyaṃ kuruta putrakāḥ_)!
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अयमिति । जीवितमात्रेण जीवनप्रदानमात्रेण
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रयतनीयमाज्ञापयन्नाह अयमिति । हे पुत्रकाः मुनिसुतः ऋचीकपुत्रः बालः  
+अल्पवयस्को ऽयं शुनःशेफः मत्तः शरणं आत्मरक्षामिच्छति अतः जीवितमात्रेण  
+जीवनप्रदानमात्रेणास्य बालस्य प्रियं कुरुत यूयमिति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+किं तादृशं प्रयोजनमिदानीमुपस्थितमित्यतः--अयमित्यादि । शरणंरक्षणं । अस्य जीवितमात्रेण--प्राणप्रदानमात्रेण मम प्रियं युष्माकं सर्वार्थसाधनभूतं कुरुत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -530,6 +861,11 @@ sons, give him satisfaction just by giving life to him. [1-62-10]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+You are all of virtuous deeds, you are all engaged in the observance of righteousness, do you confer satisfaction upon Agni by one of you becoming the (sacrificial) beast of the lord of men.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -576,6 +912,35 @@ in lieu of this boy Shunashepa. [1-62-11]
 
 Why does Viśvāmitra use the plural _paśubhūtāḥ ... prayacchata_ when only one victim is needed? **Govindarāja** explains that the plural invites whichever one among them is willing to step forward (_bahuvacanena yuṣmāsu yaḥ kaścana bhavatīti sūcyate_). **Tilaka** notes that _mama cāpi kṛtaṃ vacaḥ_ echoes the same Smṛti duty of fulfilling a living father’s word.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्र प्रवृत्त्यर्थं स्तौति - सर्वे इति । पशुभूता अस्य राज्ञा पशुत्वेन ग्रहणादेतत्प्रतिनिधित्वेन पशुभूता नरेन्द्रस्य यज्ञेऽग्नेस्तृप्तिं प्रयच्छथेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वनियोगकरणार्थमुपश्लोकयति--सर्व इति । प्रयच्छतेति बहुवचनेन युष्मासु यः  
+कश्चन भवत्विति सूच्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रक्षणप्रकारं वर्णयन्नाह सर्व इत्यादिश्लोकद्वयेन । सुकृतकर्माणः सुकृतानि  
+सुसाधितानि कर्माणि यैस्ते अत एव सर्वे धर्मपरायणाः सर्वेषां कर्मणाम् ईः  
+पर्यवसानं यस्मिन् स एव धर्मः परमपुरुषाराधनरूपः तत्र परायणाः निरताः सर्वे  
+यूयं नरेन्द्रस्याम्बरीषस्य पशुभूताः यागपशुत्वं प्राप्ताः सन्तः  
+अग्नेस्तृप्तिं प्रयच्छत प्रापयतेत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स्वनियोगसिद्ध्यर्थमुपश्लोकः--सर्वे सुकृतेत्यादि । नन्वेतज्जीवनाय किमस्माभिः कर्तव्यमित्यतः--पश्वित्यादि । अयं पशुत्वेन राज्ञा गृहीतः । अतस्तत्प्रतिनिधित्वेन पशुभूता नरेन्द्रस्याग्नेस्तृप्तिं प्रयच्छत ॥ ११ ॥
+
+(१ च कृतङ)
+
+(नरेन्द्रस्य पशुभूताःशि। नरेन्द्रसम्बन्धियज्ञीयाग्नेरित्यर्थः ॥ )
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -585,6 +950,11 @@ Why does Viśvāmitra use the plural _paśubhūtāḥ ... prayacchata_ when only
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus Śunaḥsepa will obtain protection, the sacrifice will be freed from hindrance the deities will be propitiated, and finally my word will be made good.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -629,6 +999,23 @@ to his sons. [1-62-12]
 
 “Thus Śunaḥśepa will have a protector, the sacrifice will proceed without impediment (_nāthavāṃś ca śunaḥśepo yajñaś cāvighnato bhavet_), the deities will be gratified, and my word too will be fulfilled (_mama cāpi kṛtaṃ vacaḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नाथवान्मया रक्षकवान् । मम युष्मत्पितुर्जीवतो वाक्यकरणाद्वचः कृतं भवति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नाथवानिति । अनाथः स शुनःशेफो नाथवान्भवेत् अविघ्नतः विघ्नराहित्यात्  
+यज्ञश्च भवेत् देवतास्तर्पितास्तृप्तिं प्रापिताश्च स्युः मम वचो वचनं च  
+कृतं सिद्धं भवेत् । स्यात् । अपिर्हेतौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नाथवान्मया रक्षकवान् । मम चापियुष्मत्पितुः वचनं युष्माभिरवश्यं कर्तव्यंकृतं भवति
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -646,6 +1033,11 @@ When Viśvāmitra’s sons led by Madhucchandas mockingly refuse his command and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing the ascetic’s words, his sons, Madhucchanda and others, O foremost of me, haughtily and tauntingly answered.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -697,6 +1089,31 @@ Hearing those words of the sage, his sons headed by Madhucchandas (_madhucchand�
 
 **Tilaka** and **Govindarāja** gloss _sābhimānam_ as ‘with haughty pride’ (_sāhaṅkāram_) and _salīlam_ as ‘with mocking derision’ (_saparihāsam_). On _śvamāṃsam iva bhojane_, all three commentators explain: just as abandoning wholesome food like milk-rice to eat dog-flesh violates both worldly reason and Vedic law (_lokataḥ śāstrataś cānarthakatve dṛṣṭāntaḥ_, **Tilaka**), so too is sacrificing one’s own sons to save a stranger’s son.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+साभिमानं सांहकारम् । सलीलं सपरिहासम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मुनेरिति । साभिमानं सगर्वम् । सलीलं सावज्ञम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विश्वामित्राज्ञापनोत्तरकालिकं वृत्तमाह मुनेरिति । हे नरश्रेष्ठ  
+मुनेर्विश्वामित्रस्य वचनं श्रुत्वैव मधुस्यन्दादयः सुताः  
+विश्वामित्रपुत्राः साभिमानमभिमानसहितं सलीलं लीलासहितमिदं वचनमब्रुवन् ।  
+तुशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+साभिमानंसाहङ्कारं । सलीलंसपरिहासं ॥ १३ ॥
+
+(२ मधुस्यन्दा, मधुच्छन्दाङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -706,6 +1123,32 @@ Hearing those words of the sage, his sons headed by Madhucchandas (_madhucchand�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O lord, how, neglecting your own sons, you desire to deliver that of another? This we consider as heinous, even like to eating one’s own flesh.
+</details>
+
+<details><summary>Griffith</summary>
+
+Go, and as victims doomed to bleed, 
+Die, and Lord Agni's hunger feed,
+
+So shall the rite completed end, 
+This orphan gain a saving friend,
+
+Due offerings to the Gods be paid, 
+And your own father's voice obeyed.'
+
+Then Madhushyand and all the rest 
+Answered their sire with scorn and jest:
+
+'What! aid to others' sons afford, 
+And leave thine own to die, my lord!
+
+To us it seems a horrid deed, 
+As 'twere on one's own flesh to feed.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -752,6 +1195,41 @@ also he curses his own sons with the same theme.
 
 “How is it, O lord, that abandoning your own sons, you seek to rescue the son of another (_katham ātmasutān hitvā trāyase ’nyasutaṃ vibho_)? We regard this as an abominable act, like eating dog-flesh in a meal (_akāryam iva paśyāmaḥ śvamāṃsam iva bhojane_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लोकतः शास्त्रतश्चानुचितानुष्ठातृत्त्वे दृष्टान्तमाह-श्वमांसमिवेति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कथमिति । श्वमांसमिव भोजने भोज्ये प्राप्ते तत्परित्यागेन श्वमांसभक्षणमिव अकार्यमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह कथमिति । विभो हे सकलसामर्थ्यविशिष्ट आत्मसुतान् हित्वा  
+मरणत्ववप्रापणेन त्यक्त्वा मृत्युं प्रापय्येति वा अन्यसुतं कथं त्रायसे  
+अत्र हेतुं वदेत्यर्थः । ननु स्वयमेव विचार्य हेतुरुच्यतामित्यत आहुः भोजने  
+प्राप्तपायसादिभोज्ये पतितं श्वमांसमिव अकार्यं कार्यध्वंसमेव पश्यामः ।  
+यथा अग्निहोत्रिणां भोज्ये पायसादौ पतितम् श्वमांसं  
+भोजनरूपकार्यमात्रध्वंसकं तथा रक्षणीयस्वसुतरक्षासमये  
+प्राप्तैषान्यसुतरक्षा अवश्यकार्यस्वसुतरक्षामात्रविघातिकेत्यर्थः । एक  
+इवशब्द एवार्थे । किञ्च भोजने यज्ञपायसादौ प्राप्ते सति श्वमांसं  
+श्वमांसभोजनं यथा अकार्यं वैदिकैर्न कर्तव्यं तथा प्राप्तस्वसुतरक्षणे  
+तद्विरोध्यन्यसुतरक्षणमकार्यं न कर्तव्यमिति वयं पश्यामः निश्चिनुमः ।  
+एतेनाविवेकत एवास्य रक्षायां भवत्प्रवृत्तिरिति स्वनिश्चयः सूचितः । एक  
+इवशब्द इत्यर्थकः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+लोकतश्शास्त्रतश्चानुचितानुष्ठानत्वे दृष्टान्तःश्वमांसमिवेत्यादि ॥ १४ ॥
+
+(१ हत्वाङ।)
+
+( भोजने भोज्ये प्राप्ते तत्परित्यागेन श्वमांसभक्षणमिवाकार्यमित्यर्थःगो।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -761,6 +1239,20 @@ also he curses his own sons with the same theme.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing this speech of his sons, that best of anchorets, with eyes reddened with anger, said.
+</details>
+
+<details><summary>Griffith</summary>
+
+The hermit heard his sons' reply, 
+And burning rage inflamed his eye.
+
+Then forth his words of fury burst: 
+'Audacious speech, by virtue cursed!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -805,6 +1297,12 @@ Hearing those words of his sons, that bull among sages (_munipuṃgavaḥ_), his
 
 **Tilaka**, **Śiromaṇi**, and **Govindarāja** gloss _niḥsādhvasam_ as devoid of filial awe (_pitṛbhītirahitam_), and _dharmād api vigarhitam_ as fallen from the duty of obeying a living father. Turning their own simile back upon them, Viśvāmitra curses them to eat dog-flesh among degraded castes (_adhikṣiptajātiṣu_, **Tilaka**, **Govindarāja**) like Vasiṣṭha’s cursed sons.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेषामिति । तेषां पुत्राणां तद्वचनं साभिमानसविलासवाक्यं श्रुत्वा  
+क्रोधसंरक्तनयनः मुनिपुङ्गवो विश्वामित्रः व्याहर्तुं वक्तुमुपचक्रमे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -816,6 +1314,23 @@ Hearing those words of his sons, that bull among sages (_munipuṃgavaḥ_), his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Disregarding my words, you have uttered this audacious and shocking speech, disclaimed by morality, and capable of causing one’s hair to stand on end. Therefore, becoming Muṣṭikas, and living on dogs’ flesh, do you ah, even like Vasiṣṭha’s sons, inhabit the earth for a thousand years.
+</details>
+
+<details><summary>Griffith</summary>
+
+It lifts on end each shuddering hair-- 
+My charge to scorn! my wrath to dare!
+
+You, like Vas'ishtha's evil brood, 
+Shall make the flesh of dogs your food
+
+A thousand years in many a birth, 
+And punished thus shall dwell on earth.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -875,6 +1390,47 @@ Vishvamitra cursed his sons. [1-62-17]
 
 **17:** “Feeding on dog-flesh, all of you, like the cursed sons of Vasiṣṭha among low-born castes (_śvamāṃsabhojinaḥ sarve vāsiṣṭhā iva jātiṣu_), shall dwell upon the earth for a full thousand years (_pūrṇaṃ varṣasahasraṃ tu pṛthivyām anuvatsyatha_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निःसाध्वसं पितृप्रतिवचनभयरहितम् । धर्मात् जीवतोर्वाक्यकरणरूपधर्मात् ।  
+विगर्हितं भ्रष्टम् । इदमुभयं क्रियाविशेषणम् । दारुणं पितृभक्तिरहिततया  
+परुषम् । अत एव रोमहर्षणं रोमाञ्चविकारकरम्
+
+श्वमांसेत्यादि । अत्रादौ तस्मादित्युपस्कार्यम् । जातिषु मुष्टिकजातिषु
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+श्वमांसेति । जातिषु मुष्टिकजातिषु
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह निरिति द्वाभ्याम् । निःसाध्वसं पितृभीतिरहितं यतो  
+मद्वाक्यमतिक्रम्य
+
+प्रोक्तमुच्चारितमत एव धर्मादपि विगर्हितं प्रच्युतमत एव दारुणमतिपरुषं  
+श्रोतुमनर्हमित्यर्थः । अत एव रोमहर्षणमिदं युष्मद्वचनमस्तीति शेषः ।  
+तुर्हेतौ
+
+पूर्णमिति । तस्मात् श्वमांसभोजिनः सन्तो जातिषु श्वपचजातिविशेषेषु पूर्णं  
+वर्षसहस्रं वर्षसहस्रसमाप्तिपर्यन्तं वाशिष्ठा इव सर्वे यूयं  
+पृथिव्यामनुवत्स्यथ । तुस्तस्मादित्यर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+निस्साध्वसमिदं प्रोक्तं धर्मादपि विगर्हितम् ।
+
+अतिक्रम्य तु मद्वाक्यं दारुणं रोमहर्षणम् ॥ १६ ॥
+
+श्वमांसभोजिनः सर्वे वासिष्ठा इव जातिषु ।
+
+पूर्णं वर्षसहस्रं तु पृथिव्यामनुवत्स्यथ ॥ १७ ॥
+
+साध्वसंभयं, पितृत्वप्रयुक्तप्रतिवचनभीतिरहितं यथा तथा, जीवतोर्वाक्यकरणादिधर्मादपि विगर्हितंभ्रष्टं यथा तथा, एवं मद्वाक्यमप्यतिक्रम्य यतो दारुणंनिर्मुक्तपितृस्नेहतया परुषं, अत एव कोपावहत्वतो रोमहर्षणंरोमाञ्चविकारकं वच उक्तम् तस्मात्श्वमांसेत्यादि । जातिषुपापजातिविशेषोत्पत्तिविषयेषु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -884,6 +1440,16 @@ Vishvamitra cursed his sons. [1-62-17]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having cursed his sons, that best of ascetics then, by all means cheering up the distressed Śunaḥsepa as to his protection, addressed him.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thus on his sons his curse he laid. Then calmed again that youth dismayed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -935,6 +1501,34 @@ Having thus laid his sons under that curse, the foremost of sages (_kṛtvā ś�
 
 **Tilaka** glosses _nirāmayāṃ rakṣām_ as a protection that destroys all sorrow (_sarvaduḥkhanāśikām_), which **Govindarāja** specifies as casting mantra-consecrated sacred ash over the boy (_mantritabhasmadhūlyādiprakṣeparūpām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तम् ।  
+२३ ॥ शुनःशेपं रथमारोप्येत्यन्वयः ।  
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्ड एकषष्टितमः सर्गः ।  
+६१ ॥ व्यश्रमत् । ऽव्यश्राम्यत्ऽ इति पाठान्तरम् ।  
+साध्वसं भयम् । पितृत्वप्रयुक्तभीतिरहितम् । जीवतो वाक्याकरणाद्धर्मादपि विगर्हितं भ्रष्टम्,
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कृत्वेति । निरामयं भयरहितम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कृत्वेति । तदा पुत्रप्रत्युत्तरदानोत्तरकाले मुनिवरो विश्वामित्रः  
+पुत्रान् शापसमायुक्तान् कृत्वा निरामयां विघ्नरहितां रक्षां  
+शुनश्शेफकर्मकरक्षणं च कृत्वा आर्तं शुनश्शेफमुवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+निरामयं । अनपायो यथा भवति तथा रक्षां--प्रसिद्धां भस्मसाधनां शुनश्शोफस्य कृत्वा तं शुनश्शेफमुवाच ॥ १८ ॥
+
+(२ निरामयाम्ङ)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -954,6 +1548,22 @@ Viśvāmitra teaches Śunaḥśepa two celestial gāthās to chant to Indra and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you donning on a sacred zone, and wearing a garland of red flowers, and bedaubing your person with red sand paste, hymn Agni with mantras, approaching the Vaiṣṇava sacrificial stake; and, O ascetic’s son, (at the same time) chant these two verses in that sacrifice of Ambarīṣa. Then you will attain success.
+</details>
+
+<details><summary>Griffith</summary>
+
+And blessed him with his saving aid; 
+'When in the sacred fetters bound,
+
+And with a purple garland crowned, 
+At Vishnu's post thou standest tied,
+
+With lauds be Agni glorified. And these two hymns of holy praise
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1027,6 +1637,46 @@ Vedic hymns to the boy. [1-62-20]
 
 **Tilaka** and **Govindarāja** gloss _pavitrapāśaiḥ_ as cords woven of purifying _darbha_ grass (_darbharaśanābhiḥ_) and quote the Vedic Śruti _vaiṣṇavo vai devatayā yūpaḥ_ to explain why the sacrificial post is called _vaiṣṇavam_ (presided over by Viṣṇu). At the post, Śunaḥśepa must first praise Agni with Vedic mantras (_agnim udāhara stuhi_, **Tilaka**; _agnyabhimukho bhūtvā_, **Govindarāja**) and then chant two secret celestial _gāthās_ addressed respectively to Indra and Upendra (Viṣṇu, _indropendradaivatye_, **Tilaka**, **Govindarāja**), whereby he will win the preservation of his life (_jīvitasiddhim_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पवित्रेति । पाशैः दर्भरशनादिभिः । आसक्तः बद्धः । वैष्णवं विष्णुदेवताकम्  
+"वैष्णवो वै देवतया यूपः" इति श्रुतेः । वाग्भिः वक्ष्यमाणगाथाद्वयरूपाभिः  
+। अग्निं प्रत्युदाहर स्तुहि, अग्न्यभिमुखोभूत्वा इन्द्रमिन्द्रानुजं च  
+स्तुहीत्यर्थः
+
+गाथे दर्शयति--इमे इति । गाथे इन्द्रोपेन्द्रविषये एका इन्द्रविषया, अन्या  
+उपेन्द्रविषया । ततः गाथाभ्याम् । सिद्धिं जीवितसिद्धिम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पवित्रेति । पवित्रपाशैः दर्भरशनादिभिः । वैष्णवं विष्णुसम्बन्धिनं यूपं । यूपस्य वैष्णवत्वम् "वैष्ववो वै देवतया यूपः" इति श्रुतिप्रसिद्धम् । वाग्भिः आग्नेयीभिः ऋग्भिः अग्निमुदाहर स्तुहि
+
+इमे इति । गाथे इन्द्रोपेन्द्रप्रकाशके । सिद्धिं जीवितसिद्धिम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह पवित्रेति । हे मुनिपुत्रक पवित्रपाशैः  
+विधिनिर्मितदर्भादिरज्जुभिः आबद्धः रक्तमाल्यानुलेपनस्त्वं वैष्णवं  
+यूपमासाद्य प्राप्य वाग्भिरग्निं सुरश्रेष्ठौ तौ इन्द्राविष्णू च उदाहर  
+स्तुहि । हे मुनिपुत्रक इमे प्रसिद्धे दिव्ये द्वे गाथे च गायेथाः ।  
+तुहिशब्दौ चार्थौ । ततः गाथाद्वयगानादस्मिन्नम्बरीषयज्ञे सिद्धिं  
+त्वमवाप्स्यसि प्राप्स्यसि । सार्धश्लोकद्वयं सम्मिलितान्वयि ॥ १।६२।१९,२०  
+॥
+
+शुनःशेफ इति । सुसमाहितः अत्येकाग्रचित्तः शुनश्शेफः ते  
+विश्वामित्रोपदिष्टे द्वे गाथे गृहीत्वा ज्ञात्वा तं राजसिंहमम्बरीषं  
+त्वरया वेगेनैवोवाच । हशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पवित्रपाशैःदर्भरशनाभिः आसक्तःबद्धः वैष्णवंविष्णुदेवताकं यूपं ऽवैष्णवो वै देवतया यूपःऽ इति श्रुतेस्तथात्वम् वाग्भिः--आग्नेयमन्त्रैः अग्निमुदाहरस्तुहि ॥ १९ ॥
+
+(३ राबद्धोङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1036,6 +1686,22 @@ Vedic hymns to the boy. [1-62-20]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon, with a concentrated mind securing those two verses, Śunaḥsepa speedily presented himself before that leonine monarch saying,
+</details>
+
+<details><summary>Griffith</summary>
+
+Forget not, Hermit's son, to raise 
+In the king's rite, and thou shalt be
+
+Lord of thy wish, preserved, and free.'
+
+He learnt the hymns with mind intent, 
+And from the hermit's presence went.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1085,6 +1751,11 @@ Having received those two _gāthās_ with a concentrated mind (_śunaḥśepo g�
 
 **Śiromaṇi** glosses _susamāhitaḥ_ as freed from all fear of death through Viśvāmitra’s mantra-instruction, enabling the boy himself to urge King Ambarīṣa to hasten back to the sacrificial hall (_sadaḥ_) and resume the rite.
 </details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अनन्तरंइमे त्वित्यादि । इमे इत्यपरोक्षानुभव (वचन) सिद्धत्वात् । सिद्धिंजीवितसिद्धम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1094,6 +1765,17 @@ Having received those two _gāthās_ with a concentrated mind (_śunaḥśepo g�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O lion of a king, O you endued with high intelligence, let us without delay repair hence.
+</details>
+
+<details><summary>Griffith</summary>
+
+To Ambarísha thus he spake: 
+'Let us our onward journey take.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1135,6 +1817,25 @@ animal,' thus the boy said. [1-62-22]
 
 “O lion among kings, of mighty intellect, let us depart quickly (_śīghraṃ gacchāvahe vayam_)! Bring your journey homeward to completion, O chief of kings, and enter upon your sacrificial consecration (_nivartayasva rājendra dīkṣāṃ ca samudāhara_)!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह राजेति । हे राजसिंह महाबुद्धे सदो यज्ञशालां वयं शीघ्रं  
+गच्छामहे अतो हे राजेन्द्र दीक्षां निर्वर्तयस्व तत्सिद्धिं कुरु ।  
+तत्साधनमाह मां समुपाहर पशुत्वेन प्रकल्प्य प्रापय । चो हेतौ ।  
+मामित्यध्याहृतम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+१ राजसिंह महासत्व शीघ्रं गच्छावहे सदः ।
+
+निर्वर्तयस्व राजेन्द्र दीक्षां च समुपाविश ॥ २२ ॥
+
+गच्छावहे । तङार्षः । निर्वर्तयस्व । यज्ञमिति शेषः ॥ २२ ॥
+
+(१ अम्बरीष महाभाग।ङ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1144,6 +1845,17 @@ animal,' thus the boy said. [1-62-22]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O foremost of monarchs, do you engage in the sacrifice and commence upon the initiation.
+</details>
+
+<details><summary>Griffith</summary>
+
+Haste to thy home, O King, nor stay 
+The lustral rites with slow delay.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1190,6 +1902,12 @@ Hearing those words of the sage’s son, the monarch, filled with joy (_harṣas
 
 With the approval of the learned priests of the assembly (_sadasyānumate_), Ambarīṣa adorns Śunaḥśepa in red robes and purifying _darbha_ insignia as a consecrated victim and binds him to the _yūpa_.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । ऋषिपुत्रस्य तद्वाक्यं श्रुत्वा हर्षसमन्वितः अतन्द्रितः  
+आलस्यरहितः नृपतिः यज्ञवाटं शीघ्रं जगाम
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1199,6 +1917,25 @@ With the approval of the learned priests of the assembly (_sadasyānumate_), Amb
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing those words of the ascetic’s son, the king, filled with delight, readily at once repaired to the sacrificial ground.
+
+With the consent of his court, the king fastened Śunaḥsepa with a Kuśa cord, and investing him with a crimson apparel tethered him to the stake as the (sacrificial) beast.
+</details>
+
+<details><summary>Griffith</summary>
+
+The boy's address the monarch cheered, 
+And soon the sacred ground he neared.
+
+The convocation's high decree 
+Declared the youth from blemish free;
+
+Clothed in red raiment he was tied 
+A victim at the pillar's side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1239,6 +1976,40 @@ him securely fastened to the sacrificial post. [1-62-24]
 
 With the consent of the ritual assembly (_sadasyānumate_), the king marked him with purifying sacred grass, clad him as the sacrificial victim in red garments, and had him bound to the sacrificial post (_paśuṃ raktāmbaraṃ kṛtvā yūpe taṃ samabandhayat_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सदस्यानुमते सदस्यानाम् उपद्रष्टृप्रभृतीनाम् अनुमते अनुमतौ, स्थित इति  
+शेषः । पवित्रैर्दर्भरज्जुभिः । कृतलक्षणं कृतलाञ्छनम् ।  
+कृतपशुत्वज्ञापनमित्यर्थः । पशुं कृत्वा उपाकरणादिसंस्कारसंस्कृतं कृत्वा
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सदसीति । सदसि यज्ञसदसि । पवित्रैर्दर्भरज्जुभिः । कृतलक्षणं कृतलाञ्छनम् । तं शुनश्शेफम् । पशुं पशुसंसस्कारसंस्कृतं कृत्वा समबन्धयत् समयोजयत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सदस्येति । सदस्यानुमते सदस्यसम्मतौ वर्तमानो राजाम्बरीषः पवित्रकृतलक्षणं  
+पवित्रैर्दर्भरज्जुभिः कृतं सम्पादितं लक्षणं यागयोग्यपशुचिह्नं यस्मिन् तं  
+पशुं रक्ताम्बरं कृत्वा यूपे समबन्धयत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+२सदस्यानुमते राजा३ पवित्रकृतलक्षणम् ।
+
+पशुं रक्ताम्बरं कृत्वा यूपे तं समबन्धयत् ॥ २४ ॥
+
+पवित्रकृतलक्षणंदर्भरशनासम्बन्धकृतपशुत्वज्ञापनं अत एव तं रक्ताम्बरत्वसंस्कारवन्तं तं पशुं कृत्वायज्ञपशुत्वेन सम्पाद्य यूपे ऽबन्धयत् । राजेति शेषः ॥ २४ ॥
+
+(२ स तस्याङ)
+
+( सदस्यानुमते स्थित इति शेषःगो।)
+
+(३ पवित्रीकृतङ)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1256,6 +2027,17 @@ Bound to the post, Śunaḥśepa praises Indra and Upendra with the secret hymns
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Being bound (to the stake), the ascetic’s son first of all duly hymned Agni, and next those deities, Indra and his younger brother.
+</details>
+
+<details><summary>Griffith</summary>
+
+There bound, the Fire-God's hymn he raised, 
+And Indra and Upendra praised.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1305,6 +2087,29 @@ Thus bound, that young son of a sage duly praised with those sublime hymns the t
 
 **Govindarāja** notes that Śunaḥśepa praised Viṣṇu (_indrānujam_, Upendra) alongside Indra: _prītaḥ_ means pleased by his own praise, while _rahasyastutitarpitaḥ_ means gratified by the esoteric hymn to his overlord Viṣṇu (_svasvāmibhūtaviṣṇurahasyastutyā toṣitaḥ_). **Tilaka** adds that _sahasrākṣaḥ_ synecdochically includes Viṣṇu (_upalakṣaṇaṃ viṣṇor api_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । इन्द्रं पशुभोक्तारम् । इन्द्रानुजं यूपदेवं तुष्टाव । इन्द्रानुजं  
+पुरुषकारीकृत्य फलप्रदमिन्द्रं स्तुतवानित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स बद्ध इति । अभितुष्टाव वै सुरावित्युपदेशसमये अग्निं वाग्भिरुदाहर इमे गाथे गायेथा इति मुनिनोक्तत्वात् । वाग्भिरग्निमभिष्टूय तदनन्तरगाथाद्वयगानेन इन्द्रोपेन्द्रावभितुष्टावेति वेदितव्यम् । सहस्राक्ष इत्यनेन अग्न्युपेन्द्रयोरुपलक्षणम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । बद्ध एव स मुनिपुत्रकः इन्द्रं इन्द्रानुजं विष्णुं च सुरौ  
+अग्र्याभिः उत्कृष्टाभिः वाग्भिः यथावदभितुष्टाव । वैशब्दो  
+ऽग्निस्तवनसमुच्चायकः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इन्द्रानुजो विष्णुर्यूपदेवः । इन्द्रः पशुभोक्ता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1314,6 +2119,20 @@ Thus bound, that young son of a sage duly praised with those sublime hymns the t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon, gratified with the excellent eulogy, the thousand eyed Vāsava conferred upon Śunaḥsepa long life.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thousand-eyed Vishnu, pleased to hear 
+The mystic laud, inclined his ear,
+
+And won by worship, swift to save, 
+Long life to S'unahs'epha gave.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1357,6 +2176,25 @@ and oh, Raghava, then he bestowed longevity to Shunashepa. [1-62-26]
 
 Then the thousand-eyed Vāsava (Indra), pleased and gratified by that secret hymn of praise (_prītaḥ sahasrākṣo rahasyastutitoṣitaḥ_), bestowed long life upon Śunaḥśepa (_dīrgham āyus tadā prādāc chunaḥśepāya vāsavaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इन्द्रस्यैव फलप्रदत्वमाह--तत इति । प्रीतः स्वस्तुत्या तुष्टः ।  
+रहस्यस्तुतितर्पितः स्वस्वामिभूतविष्णुरहस्यस्तुत्या तोषितः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः शुनःशेफकृतस्तुत्यनन्तरं रहस्यस्तुतितोषितः  
+विश्वामित्रोपदिष्टरहस्यस्तुत्या शुनःशेफेन तोषं प्रापितः अत एव प्रीतः  
+सहस्राक्ष इन्द्रो ऽभवदिति शेषः । वासव इन्द्रः ततस्तस्मै शुनःशेफाय  
+दीर्घमायुः प्रादात् । चतुर्थ्यन्तात्तसिः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+रहस्यस्तुतिः वैश्वामित्री
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1366,6 +2204,22 @@ Then the thousand-eyed Vāsava (Indra), pleased and gratified by that secret hym
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O foremost of men, that king also, having completed the sacrifice, obtained the manifold fruit thereof through the grace of the thousand-eyed deity,
+</details>
+
+<details><summary>Griffith</summary>
+
+The King in bounteous measure gained 
+The fruit of sacrifice ordained,
+
+By grace of Him who rules the skies, 
+Lord Indra of the thousand eyes.
+
+And Vis'vámitra evermore.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1412,6 +2266,47 @@ And that king, O best of men, obtained the manifold fruit of his sacrifice, O R�
 
 Both **Tilaka** and **Govindarāja** address the Vedic parallel in the _Bahvṛca-Brāhmaṇa_ (Aitareya Brāhmaṇa 7.13ff., _‘hariścandro ha vaidhasa aikṣvāko rājā’_, **Tilaka**), where Śunaḥśepa is sold by Ajīgarta for Hariścandra’s sacrifice: either the event recurred across kalpas, or ‘Hariścandra’ and ‘Ajīgarta’ are secondary epithets applied to Ambarīṣa and Ṛcīka (_sutavikrayadoṣapradarśanāt_, **Tilaka**).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे द्विषष्टितमः सर्गः  
+॥ ६२ ॥
+
+स चेति । समाप्तवान् प्राप्तवान् । ननु ऽहरिश्चन्द्रो ह वैधस ऐक्ष्वाको  
+राजपुत्र आसऽ इत्यादि बह्वृचब्राह्मणोक्तेतिहासविरुद्धो ऽयं कथमुपपद्यत इति  
+चेत्, अम्बरीषस्यैव हरिश्चन्द्र इति सञ्ज्ञान्तरमित्यविरोधस्य नेयत्वात् ॥  
+१।६२।२७,२८ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने द्विषष्टितमः सर्गः ॥ ६२ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स चेति । फलं समाप्तवान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । नरश्रेष्ठ हे राम स राजा अम्बरीषस्तु सहस्राक्षप्रसादजं  
+सहस्राक्षप्रसादजनितमेव बहुविधमनेकप्रकारं यज्ञस्य फलं समाप्तवान्  
+समीचीनप्राप्तिविशिष्ट आसीदिति शेषः । एकश्चकारस्त्वर्थकः अपर एवार्थकः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सम्यक् आप्तवान्समाप्तवान् । ऽहरिश्चन्द्रो ह वैधस ऐक्ष्वाको राजा ऽपुत्र आसऽ इत्यादि बह्वचब्राह्मणे, हरिश्चन्द्रनमेधे शुनःशेफस्याजीगर्तसुतस्य पशुत्वं, ऽकस्य नूनं कतमस्यऽ इत्यादिना मन्त्रेण प्रजापत्याद्यनेकदेवतास्तुत्यादिकं च प्रतिपाद्यते । कथमिदमुच्यतेअम्बरीषयागे ऋचीकपुत्रः शुनश्शेफ इन्द्राविष्णू स्तुत्वा मुक्त इति ? सत्यम्--अम्बरीष एवैक्ष्वाकः । स एव हरिरिव चन्द्र इव च इति हरिश्चन्द्रः । ऋचीकः, स एवाजीगर्तः । तत्र प्रजापतिस्तुतिरिति यदुक्तं सैवेहोच्यमानविष्णुस्तुतिः । विश्वामित्रसम्बन्धः तेनैतत्पुत्रशापादिः श्रुतावप्यविशिष्टः । । २७ ॥
+
+(गोविन्दराजैरप्येवमेव विरोधः परिहरणीय इत्युक्तम् । तिलके तु, उपाख्यानद्वयं भिन्नमेव । रामायणगतशुनःशेफोपाख्यानस्य मूलभूता श्रुतिश्चान्वेष्येति बहव इत्युक्त्वा, कतकव्याख्याप्यनूदिता ॥ )
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे द्विषष्टितमः सर्गः
+
+--
+
+जरा (२८) मानः सर्गः ॥ २८ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे द्विषष्टितमः सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1421,6 +2316,18 @@ Both **Tilaka** and **Govindarāja** address the Vedic parallel in the _Bahvṛc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Rāma, And, O best of men, the righteous Viśvāmitra of mighty asceticism again carried on austerities at Puṣkara for ten hundred years.
+</details>
+
+<details><summary>Griffith</summary>
+
+Pursued his task on Pushkar's shore
+Until a thousand years had past
+In fierce austerity and fast.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1477,6 +2384,13 @@ Righteous-souled Viśvāmitra too, of mighty austerity, practiced penance once a
 **62.28 (Why Viśvāmitra Resumed Penance)**
 
 **Tilaka** explains _bhūyas tepe_: because his prior merit was depleted by his wrath against his sons, Viśvāmitra resolved never again to yield to anger and practiced penance anew (_pūrvatapasaḥ putreṣu krodhena nāśāt punas tapo ’karot_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विश्वामित्र इति । धर्मात्मा धर्मस्वरूपः महातपाः विश्वामित्रो ऽपि हे  
+नरश्रेष्ठ दश वर्षशतानि सहस्रत्रयवर्षपर्यन्तं पुष्करेष्वेव भूयस्तेपे  
+तपश्चकार
 </details>
 </details>
 

@@ -79,6 +79,11 @@ Hearing that tale concerning Ila (_tāṃ kathām ila-sambaddhām_), related in 
 
 Joining their palms in reverence before Rāma (_tau rāmaṃ prāñjalī bhūtvā_), they then asked once again (_tadā papracchatuḥ punaḥ_) for the full account of that condition (_vistaraṃ tasya bhāvasya_) of that great-souled king (_tasya rājño mahātmanaḥ_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्राञ्जली इति द्विवचनं । तस्य भावस्येति । स्त्रीपुंसभावस्येत्यर्थः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -109,6 +114,28 @@ Joining their palms in reverence before Rāma (_tau rāmaṃ prāñjalī bhūtv�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “How did that king, fallen into such distress (_durgatiḥ_), pass his time when transformed into a woman (_strī-bhūto vartayām āsa_)? And when he became a man again (_puruṣaḥ sa yadā bhūtaḥ_), what manner of life did he lead (_kāṃ vṛttiṃ vartayaty asau_)?”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सकवाच्यम्, तत्सर्वं नारीसंज्ञं स्त्रीलिङ्गशब्दवाच्यत्वार्हं स्त्रीवेषं बभूव ।  
+१५ ॥ सानुगमात्मानं स्त्रीकृतं स्त्रीरूपं कृतं दृष्ट्वा, आत्मानं तथागतं तथावस्थां प्राप्तमात्मानं दृष्ट्वा । इदमूत्तरान्वयि ।  
+१६ ॥ तच्च आत्मनस्तादृशावस्थाप्राप्तिरूपमुमापतेः कर्म तदिच्छावशप्राप्तं ज्ञात्वा ।  
+१९ ॥ पुरुषत्वमृते तद्विना । प्रत्याख्यातः । पुरुषत्वप्राप्तेरिति शेषः ।  
+२० ॥ ‘न च जग्राह स्त्रीभूतः’ इति पाठे गुरुवैषम्यमार्षम् । अन्यं वरं पुंस्त्वातिरिक्तं वरं न जग्राह । ‘अन्यद्वाक्यम्’ इति पाठे पुंस्त्वातिरिक्तवरदातृवाक्यं न जग्राहेत्यर्थः ।  
+२१ ॥ सर्वेणैवान्तरात्मना मनोबुद्धयहंकारलक्षणेन सर्वेणान्तःकरणेन प्रणिपत्य । साष्टाङ्गं प्रणिपत्येत्यर्थः । वराणामीशे, अतएव लोकानां वरदे त्वं भामिनी असि ।  
+२२ ॥ अतः—अमोघेत्यादि । सौम्येन चक्षुषानुग्रहचक्षुषा मां भजानुगृहाण ।  
+२४ ॥ स्त्रीपुंसोः । समासान्ताभाव आर्षः । स्त्रीपुंसयोरावयोः सकाशाद्वरमिच्छसीति शेषः । तत्र वरदो देवोऽर्धस्य वरस्य दाता, वरार्धस्याहं दात्री, तस्माद्यावदिच्छसि तदर्धं मत्तो गृहाण ।  
+२६ ॥ उपासित्वा प्राप्य ।  
+२७ ॥ देवी स्वतोऽनुग्रहान्तरं करोति—राजन्निति ।  
+२८ ॥ कार्दमिः कर्दमापत्यम् ।  
+२९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे सप्ताशीतितमः सर्गः ।  
+स्त्रीभूतः, अत एव दुर्गतिः कथं वर्तयामास । तत्कालमिति शेषः । तथा पुरुषभूतोऽसौ कां वृत्तिं वर्तयति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्त्रीभूतः अतएव दुर्गतिः कथं वर्तयामास । तत्कालमिति शेषः ॥ ३-६ ॥
 </details>
 </details>
 
@@ -143,6 +170,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing those words of theirs, filled with eager curiosity (_kautūhala-samanvitam_), Kākutstha recounted (_kathayām āsa_) all that befell that king exactly as it had happened (_tasya rājño yathāgatam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथागमं यथाप्राप्तम् ।
 </details>
 </details>
 
@@ -180,6 +212,11 @@ Hearing those words of theirs, filled with eager curiosity (_kautūhala-samanvit
 **5:** “During that very first month (_tam eva prathamaṃ māsam_), having become a woman of world-surpassing beauty (_strī-bhūtā loka-sundarī_), she was surrounded by those women (_tābhiḥ parivṛtā strībhiḥ_) who had formerly been his retainers (_ye ca pūrva-padānugāḥ_).
 
 **6:** “Plunging swiftly into that forest (_tat kānanaṃ vigāhyāśu_), dense with trees, thickets, and creepers (_druma-gulma-latākīrṇam_), that lotus-petal-eyed beauty of the world (_padma-dalekṣaṇā_) wandered sportively on foot (_vijahre ... padbhyām_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लोकसुन्दरी लोकेभ्यः सर्वस्त्रीलोकेभ्यः सुन्दरी । एवंभूतापि सा स्त्रीपरिवृता । कास्ताः स्त्रियस्तत्राह—येऽस्येति ।
 </details>
 </details>
 
@@ -220,6 +257,11 @@ Abandoning all her mounts, Ilā sports in a mountain recess near a charming lake
 
 “Leaving behind all their mounts on every side (_vāhanāni ca sarvāṇi sā tyaktvā vai samantataḥ_), Ilā then sported (_reme ilā tadā_) within that wide recess of the mountain (_parvatābhoga-vivare tasmin_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पर्वतानां आभोगो विस्तारः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -250,6 +292,18 @@ Abandoning all her mounts, Ilā sports in a mountain recess near a charming lake
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Then, in that forest region not far from the mountain (_parvatasyāvidūrataḥ_), there lay a lake of exceedingly lovely aspect (_saraḥ surucira-prakhyam_), thronged with flocks of diverse birds (_nānā-pakṣi-gaṇair yutam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पर्वतानामाभोगो विस्तारस्तस्य विवरे पर्वतमध्यप्रदेशे ।
+
+पर्वतस्याविदूरतः सरो ददर्शत्यन्वयः । यत्रेश्वराज्ञया स्त्रीत्वप्राप्तिस्ततः परस्मिन्नविदूरे प्रदेशे इत्यर्थः । अतएव बुधस्य सरसि तपश्चरतः स्त्रीत्वाप्राप्तिरिति बोध्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अविदूरतः यत्र स्त्रीत्वप्राप्तिस्तस्याविदूरत इत्यर्थः । अन्यदेशत्वात् बुधस्य स्त्रीत्वाप्राप्तिरिति भावः ॥ ८-१० ॥
 </details>
 </details>
 
@@ -347,6 +401,16 @@ Abandoning all her mounts, Ilā sports in a mountain recess near a charming lake
 
 “Filled with wonder, she stirred up that entire lake (_sā taṃ jalāśayaṃ sarvaṃ kṣobhayām āsa vismitā_), O delight of the Raghus, together with her attendants who had formerly been men and were now turned into women (_sahagaiḥ pūrva-puruṣaiḥ strī-bhūtaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जलाशयं क्षोभयामास । क्रीडयेओति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्षोभयामासेति । क्रीडयेति शेषः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -380,6 +444,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And Budha, the very instant he beheld her (_budhas tu tāṃ samīkṣyaiva_), fell under the sway of the arrows of Love (_kāma-bāṇa-vaśaṃ gataḥ_); losing all self-possession then (_nopalebhe tadātmānam_), he stirred restlessly in the water (_sañcacāla tadāmbhasi_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आत्मानं नोपलेभे आत्मध्यानं न प्राप्तवान् । काममोहपरवशचित्तोऽभूदित्यर्थः । अम्भसि स्थितः स चचाल ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आत्मानं नोपलेभे । आत्मध्यानं न प्राप्तवानित्यर्थः । कामपरवशचित्तोभूदिति भावः ॥ १२ ॥
 </details>
 </details>
 
@@ -422,6 +496,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Gazing intently upon Ilā, lovely beyond all the three worlds (_trailokyābhyadhikāṃ śubhām_), he became wholly absorbed in thought (_cintāṃ samabhyatikrāmat_): ‘Who indeed is this maiden surpassing the very gods (_kā nv iyaṃ devatādhikā_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चित्तं समभ्यतिक्रामत् । इलायामिति शेषः । इलाविषयचिन्तां प्राप्तमभूदित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चिन्तां समभ्यतिक्रामत् । इलायामिति शेषः । इलाविषयकचिन्तां प्राप्त इत्यर्थः । तदेवाह – कान्वित्यादि ॥ १३-१४ ॥
 </details>
 </details>
 
@@ -485,6 +569,16 @@ _________________
 
 “‘She would be a fitting match for me (_sadṛśīyaṃ mama bhavet_), if she belongs to no other (_yadi nānya-parigrahaḥ_).’ Fixing his mind upon this resolve (_iti buddhiṃ samāsthāya_), he stepped up from the water onto the bank (_jalāt kūlam upāgamat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदि नान्यपरिग्रहः । अन्यपरिग्रहत्वरहिता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नान्यपरिग्रहः अन्यपरिग्रहत्वरहिता ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -515,6 +609,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Returning to his hermitage (_āśramaṃ samupāgamya_), that righteous one then summoned those foremost of women (_tatas tāḥ pramadottamāḥ śabdāpayata dharmātmā_), and they paid him reverent homage (_tāś cainaṃ ca vavandire_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शब्दापयत आह्वयत ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शब्दापयत । पुगार्षः ॥ १६-१८ ॥
 </details>
 </details>
 
@@ -617,6 +721,16 @@ When the attendants answer ambiguously that the unwed lady is their sovereign, B
 
 “‘This shapely lady ever holds sovereignty over us (_asmākam eṣā suśroṇī prabhutve vartate sadā_); without a husband (_apatiḥ_), she wanders with us along the woodland borders (_kānanānteṣu sahāsmābhiś caraty asau_).’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपतिः पतिहीना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अपतिः पतिरहिता ॥ १९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -650,6 +764,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Hearing those words of the women, whose import was veiled (_tad vākyam avyakta-padaṃ tāsāṃ strīṇām_), that twice-born sage meditated upon the sacred lore called Āvartanī (_vidyām āvartanīṃ puṇyām āvartayata sa dvijaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अव्यक्तपदमासमन्ताद्व्यक्तानि पदानि यत्र तत् । आवर्तनी विद्या सांग्रहणीपर्यायनामिका संवर्तविद्या तामावर्तयति स्म । तद्विद्यैकसाध्यप्रकृतप्रयोजनार्थमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अव्यक्तपदं अस्पष्टाक्षरमित्यर्थः । आवर्तिनीं आवर्तिन्याख्यां विद्यामावर्तयत आवर्तयति स्म । प्रकृतप्रयोजनार्थं । द्विजः क्षत्रियो बुधः ॥ २० ॥
 </details>
 </details>
 
@@ -685,6 +809,16 @@ _________________
 
 “Having ascertained the entire truth concerning that king exactly as it had befallen him (_so ’rthaṃ viditvā sakalaṃ tasya rājño yathāgatam_), that foremost of sages addressed all those women (_sarvā eva striyas tāś ca babhāṣe muni-puṅgavaḥ_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राज्ञः सकलमर्थं वृत्तान्तं विदित्वा । ध्यानयोगत इति शेषः । ताः स्त्रियः । इलाव्यतिरिक्ता इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स बुधः तस्य राज्ञः कार्दमेः सकलमर्थं वृत्तान्तं विदित्वा । योगमाहात्म्यादिति शेषः । ताः स्त्रियः इलासहचरीः ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -719,6 +853,16 @@ _________________
 
 “‘Becoming Kimpuruṣa women here (_atra kimpuruṣīr bhūtvā_), you shall dwell upon this mountainside (_śaila-rodhasi vatsyatha_); let a habitation be swiftly established by you upon this mountain (_āvāsas tu girāv asmiñ śīghram eva vidhīyatām_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किंपुरुषीर्भूत्वा किंपुरुषाख्यदेवयोनिख्रियो भूत्वात्रास्मिञ्छैलरोधसि वत्स्यथ । अस्मिन्‌गिरावावास उटजादिः शीघ्रमेव विधीयताम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यूयं सर्वाः किंपुरुषीभूत्वा किंपुरुषाख्यदेवयोनिस्त्रियो भूत्वा । अत्रास्मिन् शैलस्य रोधसि वत्स्यथ । अतोस्मिन् गिरौ शीघ्रमेव आवासः उटजादिः विधीयताम् ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -752,6 +896,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Subsisting continually upon roots, leaves, and fruits (_mūla-patra-phalaiḥ sarvā vartayiṣyatha nityadā_), you women shall obtain husbands known as Kimpuruṣas (_striyaḥ kimpuruṣān nāma bhartṝn samupalapsyatha_).’
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्त्रियः किंपुरुषस्त्रियो यूयं । किंपुरुषान्नाम प्रसिद्धान् भर्तॄन् समुपलप्स्यथ । अन्विष्य प्राप्स्यथेत्यर्थः ॥ २३ ॥
 </details>
 </details>
 
@@ -794,5 +943,17 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Hearing those words of the son of Soma (_tāḥ śrutvā soma-putrasya vācam_), those manifold women, transformed into Kimpuruṣīs (_kimpuruṣī-kṛtāḥ ... vadhvas tā bahulās tadā_), took up their abode upon the mountain (_upāsāñcakrire śailam_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भावस्य ।  
+१७ ॥ मधुरं संध्यादिकृतश्रुतिकटुत्वरहितम् । मधुराक्षरं टवर्गादिरहितम् ।  
+स्त्रियः किंपुरुषस्त्रियो यूयं किंपुरुषाणाम प्रसिद्धान्नर्तृ-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किंपुरुषीकृताः बुधस्य योगबलात्किंपुरुषस्त्रीकृता इत्यर्थः । शैलमुप शैलस्य समीप इत्यर्थः ॥ २४ ॥
 </details>
 </details>

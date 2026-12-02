@@ -83,6 +83,13 @@ father, and even for me too he was so, earlier. [4-9-1]
 
 “My elder brother named Vālin, the slayer of foes (_śatruniṣūdanaḥ_), was formerly ever held in high esteem by our father (_pitur bahumato nityam_), and so too by me (_mama cāpi tathā purā_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुग्रीवोक्तिमाह वालीत्यादिभिः । शत्रुनिषूदनो ज्येष्ठो वालीनाम मम भ्राता  
+पुरा वैरात्पूर्वं यथा पितुबहुमतः प्रियः इत्यर्थः, तथा ममापि बहुमतः  
+आसीदिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -138,6 +145,27 @@ made him the king of all the monkeys as he is the elder. [4-9-2]
 
 “When that father passed away (_pitary uparate tasmin_), thinking, `This one is the eldest (_jyeṣṭho &#x27;yam iti_),&#x27; the ministers made him, who was highly esteemed by all (_paramasammataḥ_), lord of the monkeys in the kingdom.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कपीनां राज्ये इत्यन्वयः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पितरीति । अयं ज्येष्ठः । अतः कपीनामीश्वर इति राज्ये कृतः स्थापितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पितरीति । अयं ज्येष्ठः । अतः कपीनामीश्वर इति राज्ये कृतः स्थापितः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पितरीति । पितरि उपरते मृते सति ज्येष्ठो ऽयमिति हेतोः राज्ये राज्यासने  
+परमसंमतो वाली मन्त्रिभिः कपीनामीश्वरः कृतः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -190,6 +218,30 @@ bowed down to him like a servant and stood by him. [4-9-3]
 
 “While he was governing that great ancestral kingdom of father and grandfather (_rājyaṃ praśāsatas tasya pitṛpaitāmahaṃ mahat_), at all times I stood bowed in humility like a servant (_praṇataḥ preṣyavat sthitaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पितृपैतामहम् । आर्षत्वादुत्तरपदवृद्धिः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पितृपैतामहं स्वपितुः ऋक्षरजसः पित्रा ब्रह्मणा तस्मै दत्तत्वात् ।  
+राज्यमिति । पितृपैतामहम् ऋक्षरजसः ब्रह्मणा पित्रा तस्मै दत्तत्वात् पैतामहत्वम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+। ॥ ४।९। १,२ ॥
+
+राज्यमिति। पितृपैतामहम् ऋक्षरजसः ब्रह्मणा पित्रा तस्मै दत्तत्वात्पैतामहत्वम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राज्यमिति । पितृपैतामहम् पित्रादिपरम्परया भुक्तं राज्यं प्रशासतस्तस्य  
+वालिनः प्रेष्यवत् भृत्यवत् सर्वेषु कालेषु प्रणतो ऽहं स्थितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -237,6 +289,40 @@ female. [4-9-4]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “There was a fiery elder brother of Dundubhi (_pūrvajo dundubheḥ_), the son [of Maya], named Māyāvin; formerly a great enmity arose between him and Vālin on account of a woman (_mahad vairaṃ vālinaḥ strīkṛtaṃ purā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मायावीत्यन्वर्थं नाम । पूर्वजो ज्येष्ठः । स्त्रीकृतं स्त्रीनिमित्तम् । अयमितिहासः क्वचित्पुराणे शोधनीयो बहुदर्शिभिः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दुन्दुभेः पूर्वजः अग्रजः । सुतः । मयस्येति शेषः । वक्ष्यत्युत्तरकाण्डे मयः-“ मायावी प्रथमस्तात दुन्दुभिस्तदनन्तरः । ” इति । तेन मायाविना । तस्य वालिनः । स्त्रीकृतं स्त्रीनिमित्तम् । महद्वैरमस्तीति पुरा विश्रुतम् ।  
+मायावीति । तस्य वालिनः स्त्रीकृतं स्त्रीनिमित्तमित्यर्थः ।
+
+सुतजने सुतः जनो यस्मिन् रात्र्यंशो स सुतजनः, अर्धरात्र इत्यर्थः ।  
+स त्विति । सुतजने रात्रौ भाग इति शेषः । रात्रौ सुतजने भागे अर्धरात्र इत्यर्थः ॥ ५-९ ॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दुन्दुभेः पूर्वजः अग्रजः । सुतः मयस्येति शेषः । वक्ष्यत्युत्तरकाण्डे मयः  
+"मायावी प्रथमस्तात दुन्दुभिस्तदनन्तरः ।" इति । तेन मायाविना तस्य वालिनः  
+स्त्रीकृतं स्त्रीनिमित्तं महद्वैरमस्तीति पुरा विश्रुतम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मायावीती। तस्य वालिनः स्त्रीकृतं स्त्रीनिमित्तमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मायावीति । दुन्दुभेः पूर्वजो ज्येष्ठः मयस्य सुतो मायावीनाम बभूवेति शेषः  
+। तेन मायाविना तस्य वालिनः स्त्रीकृतं स्त्रीमूलकं महत् वैरं पुरा अभवदिति  
+शेषः । मयस्येत्यध्याहृतम् । अत एव "मायावी प्रथमस्तात  
+दुन्दुभिस्तदनन्तरम्" इत्युत्तरकाण्डे वक्ष्यमाणं संगच्छते
 </details>
 </details>
 
@@ -289,6 +375,22 @@ sleeping, and blared very much inviting Vali for a fight. [4-9-5]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “When the people were asleep at night (_supte jane rātrau_), he came to the gate of Kiṣkindhā (_kiṣkindhādvāram āgataḥ_), roared in great fury (_nardati sma susaṃrabdhaḥ_), and challenged Vālin to battle (_vālinaṃ cāhvayad raṇe_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुप्ते जने रात्रौ सुप्तजने भागेऽर्धरात्रे रणनिमित्तम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स त्विति। सुप्तजने रात्रौ भाग इति शेषः। रात्रौ सुप्तजने भागे अर्धरात्र इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । रात्रौ सुप्ते सति किष्किन्धाद्वारमागतः सुसंरब्धः जातकोपः स  
+मायावी नर्दति स्म रणे रणार्थं वालिनमाह्वयच्च
 </details>
 </details>
 
@@ -344,6 +446,17 @@ clamouring voice, did not tolerate and came out speedily. [4-9-6]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “My brother Vālin, though fast asleep (_prasuptas tu_), upon hearing the dreadful roar (_bhairavasvanam_) of him roaring, could not brook it (_na mamṛṣe_), and rushed out at once with speed (_niṣpapāta javāt tadā_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भैरवस्वनं ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रसुप्त इति । प्रसुप्तो मम भ्राता वाली नर्दतो मायावीनो भैरवस्वनं  
+श्रुत्वा न ममृषे अत एव जवात् वेगात् निष्पपात निरगच्छत्
 </details>
 </details>
 
@@ -406,6 +519,12 @@ palace in all his anger to kill that great demon. [4-9-7]
 
 “Though held back (_vāryamāṇas tataḥ_) by the women and by me with bowed soul (_mayā ca praṇatātmanā_), he sallied forth in wrath (_niḥsṛtaḥ krodhāt_) to slay that foremost of Asuras (_tam asurottamam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । क्रोधात् असुरोत्तमं हन्तुं निस्सृतः स वाली स्त्रीभिः प्रणतात्मना  
+मया च वार्यमाण आसीदिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -457,6 +576,17 @@ along with Vali in all my predisposition. [4-9-8]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Shaking us all off (_sa tu nirdhūya sarvān naḥ_), that mighty one went forth (_nirjagāma mahābalaḥ_); then I too, out of brotherly affection (_sauhārdāt_), went out along with Vālin.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपक्रान्तमेवाह—वालीति । पितुः क्षेत्रिणः । मात्रैक्याच्च भ्रातृत्वं भीमार्जुनदिवत् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स वाली ताः मया सहिताः सर्वाः स्त्रियः निर्धूय तिरस्कृत्य  
+निर्जगाम । ततो ऽनन्तरं सौहार्दात् हेतोः वालिना सह अहमपि निस्सृतः
 </details>
 </details>
 
@@ -606,6 +736,17 @@ _____________
 
 Stooping low, Sugrīva laid his royal diadem upon Vālin's feet (पादावहं तस्य मुकुटेनास्पृशम्), yet in his implacable wrath Vālin refused to relent (अपि वाली मम क्रोधान्न प्रसादं चकार सः).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अथ बाल्यपराधवृत्तान्तो नवमे-वाली नामेत्यादिषड्विंशतिश्लोकाः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । अवस्थितं भ्रातरं मां च दूरात् दृष्ट्वा जातसंत्रासः असुरः स  
+मायावी भृशं प्रदुद्राव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -658,6 +799,13 @@ lit by moonlight of the moon who is just coming up. [4-9-10]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “As he fled in terror (_tasmin dravati saṃtraste_), the two of us pursued even more swiftly (_āvāṃ drutataraṃ gatau_), and the path was lit up by the moon rising just then (_candreṇodgacchatā tadā_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्मिन्निति । सत्रस्ते तस्मिन् द्रवति विद्रवति सति आवां द्रुततरमतिशीघ्रं  
+गतौ तदा उद्गच्छता उदयं प्राप्नुवता चन्द्रेण मार्गो ऽपि प्रकाशः प्रकाशितः  
+कृतः
 </details>
 </details>
 
@@ -713,6 +861,24 @@ grass, and we too having reached there speedily stood at the aperture of that ca
 
 “That Asura swiftly entered a vast, inaccessible chasm in the earth (_durgaṃ dharaṇyā vivaraṃ mahat_) covered over with grass (_tṛṇair āvṛtam_), and reaching [its mouth], the two of us stood halting (_āvām āsādya viṣṭhitau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तृणैरावृतं । छन्नं विवरं बिलमासाद्य प्राप्य विष्ठितौ स्थितौ ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आसाद्य, बिलद्वारमिति शेषः ॥ ११-१३ ॥ याचितः, सह प्रवेशनमिति शेषः । पद्भ्यां स्वपदाभ्याम् । "श्रावहुङ्स्थाशापां ज्ञीप्स्यमानः" इति चतुर्थी ।  
+आसाद्य विवरमित्यनुषज्यते ॥ ११-१३ ॥ मयेति । याचितः वालिना सह बिलप्रवेशनमिति शेषः । शापयित्वा तु मां पद्भ्यामिति । बिलद्वारेऽवतिष्ठामि नानुव्रजामीति स्वपादस्पर्शनपूर्वकं शपथं मया कारयित्वेत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । असुरः स मायावी तृणैः आवृतं महत् बृहत् अत एव दुर्गममन्यैर्दुर्गमं  
+धरण्या विवरं वेगात् प्रविवेश । आवामासाद्य गुहाद्वारं प्राप्य विष्ठितौ  
+स्थितौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -767,6 +933,17 @@ into the hole, whereby his senses felt outraged, and he said this sentence to me
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Seeing that foe enter the cavern (_taṃ praviṣṭaṃ ripuṃ dṛṣṭvā bilam_), Vālin, overcome by wrath (_roṣavaśaṃ gataḥ_) and with his senses agitated (_kṣubhitendriyaḥ_), spoke these words to me:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बिलं प्रविष्टं दृष्ट्वा ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । बिलं प्रविष्टं तं रिपुं दृष्ट्वा रोषवशं गतः अत एव  
+क्षुभितेन्द्रियो वाली मामुवाच
 </details>
 </details>
 
@@ -829,6 +1006,12 @@ this hole till I return on destroying the enemy in a fight on my entering this h
 
 “ `Stand here today at the mouth of the cavern (_iha tiṣṭhādya sugrīva biladvāri_), O Sugrīva, intent and watchful (_samāhitaḥ_), while I enter here and slay the foe in battle (_yāvad atra praviśyāhaṃ nihanmi samare ripum_)!&#x27;
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह इहेति । अत्र अस्यां गुहायामद्य प्रविश्य समरे रिपुं  
+यावन्निहन्मि तावत् समाहितस्त्वमिह बिलद्वारि तिष्ठ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -882,6 +1065,24 @@ entered that hole. [4-9-15]
 
 “Hearing this speech, that scorcher of foes (_sa paraṃtapaḥ_) was entreated by me (_mayā... yācitaḥ_) [to let me enter with him]; but after making me swear by his two feet (_śāpayitvā ca māṃ padbhyām_), he then entered the cavern.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+याचितः सह प्रवेशनमिति शेषः । पद्भ्यां स्वपदाभ्याम् । "श्लाघह्नुस्थाशपां  
+ज्ञीप्स्यमानः ।" इति चतुर्थी
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मयेति। याचितः वालिना सह बिलप्रवेशनमिति शेषः। शापयित्वा तु मां पद्भ्यामिति, बिलद्वारेऽवतिष्ठामि नानुव्रजामीति स्वपादस्पर्शनपूर्वकं शपथं मया कारयित्वेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मयेति । एतत् वचः श्रुत्वा परंतपः स वाली मया याचितः सह प्रवेशायेति शेषः,  
+स मया याचितो वाली पद्भ्यां स्वचरणाभ्यां मां शापयित्वा बिलात्  
+यावत्स्वागमनं स्वचरणशपथपूर्वकं संस्थाप्येत्यर्थः, ततस्तद्बिलं प्रविवेश
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -933,6 +1134,23 @@ stayed at the entrance of the cleavage that much time had passed away. [4-9-15]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “After he had entered the cavern (_tasya praviṣṭasya bilam_), a full year and more passed away (_sāgraḥ saṃvatsaro gataḥ_); and as I stood at the mouth of the cavern (_sthitasya ca biladvāri_), all that time elapsed (_sa kālo vyatyavartata_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तस्य प्रविष्टस्य तस्मिन् प्रविष्टे । साग्रः संपूर्णः । स कालः संवत्सरः । ममापि संवत्सरो गत इत्यर्थः ।  
+स कालः संवत्सरावधिकालः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स कालः संवत्सरावधिकालः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । बिलं प्रविष्टस्य तस्य वालिनः साग्रः समग्रः संवत्सरः गतो  
+व्यतीतः । बिलद्वारि स्थितस्य ममापि सः साग्रः संवत्सरः कालः व्यत्यवर्तत
 </details>
 </details>
 
@@ -989,6 +1207,33 @@ mind started to doubt about some harm might have befallen on him. [4-9-16]
 
 “Deeming him lost (_ahaṃ tu naṣṭaṃ taṃ jñātvā_), seized with anxious alarm out of brotherly love (_snehād āgatasambhramaḥ_), I did not behold my brother (_bhrātaraṃ na prapaśyāmi_), and my mind foreboded evil (_pāpaśaṅki ca me manaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अहं तं नष्टं ज्ञात्वा साग्रसंवत्सरमहष्टं बुद्ध्वा स्नेहादागतसम्भ्रमोऽभवम् । भ्रातरं च न पश्यामि नापश्यम् । ततः मे मनः । पापाशङ्कि तन्मरणाशङ्कि जातम् ।  
+अहं नष्टं ज्ञात्वा पूर्वोक्तसाग्रसंवत्सर महष्ट्वा स्नेहादागतसम्भ्रमस्सन् तं भ्रातरं न पश्यामि ततो मे मनश्च पापाशङ्कि
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अहं तं नष्टं ज्ञात्वा साग्रसंवत्सरमदृष्टं बुद्ध्वा स्नेहादागतसम्भ्रमो  
+ऽभवम् । भ्रातरं च न पश्यामि नापश्यम् । ततः मे मनः पापाशङ्कि तन्मरणाशङ्कि  
+जातम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अहं नष्टं ज्ञात्वा पूर्वोक्तसाग्रसंवत्सरमदृष्ट्वा स्नेहादागतसम्भ्रमस्सन् तं भ्रातरं न पश्यामि ततो मे मनश्च पापाशङ्कि मरणशङ्कि जातमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अहमिति । तं बिले प्रविष्टं भ्रातरं न पश्यामि संवत्सरपर्यतं नापश्यम् इति  
+हेतोः मे मनः पापशङ्कि पापात् पापिनः मायाविनः शङ्कते स्वभ्रातृकर्मकवधं  
+संभावयति तच्छीलं मे मनो जातमिति शेषः, अत एव तं भ्रातरं नष्टं हिंसितं  
+ज्ञात्वा स्नेहात् तद्विषयकातिप्रीतेः हेतोः आगतसंभ्रमः प्राप्तोद्वेगः  
+आसमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1040,6 +1285,13 @@ deeply saddened. [4-9-17]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Then, after a long lapse of time (_atha dīrghasya kālasya_), seeing foamy blood (_saphenaṃ rudhiram_) streaming forth from that cavern (_bilāt tasmād viniḥsṛtam_), I was sorely afflicted with grief (_bhṛśaduḥkhitaḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथानन्तरं दीर्घस्य कालस्य अपगमे सतीति शेषः,  
+तस्माद्बिलाद्विनिस्सृतं सफेनं रुधिरं दृष्ट्वा ततस्तस्माद्दर्शनात् अहं  
+भृशदुःखितः अभवमिति शेषः
 </details>
 </details>
 
@@ -1100,6 +1352,19 @@ involved in fight are unheard, in the least. [4-9-18]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And the roar of the bellowing Asuras (_nardatām asurāṇāṃ ca dhvaniḥ_) reached my ears (_me śrotram āgataḥ_), but not the voice of my elder brother (_svano guroḥ_) crying out as he engaged in battle (_ratasya ca saṃgrāme krośato &#x27;pi_)!
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भैरवस्वनरूपम् । नर्दितं गर्जितम् ॥ ६-९ ॥ उद्यच्छता उद्यमानेन ।  
+टी०-उद्यच्छता उद्यता ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नर्दतामिति । नर्दतामसुराणां ध्वनिः मे श्रोत्रमागतः प्राप्तः । संग्रामे  
+रतस्य क्रोशतो ऽपि गुरोः वालिनः स्वनः न श्रोत्रमागतः श्रोत्रमागत  
+इत्युभयान्वयि
 </details>
 </details>
 
@@ -1167,6 +1432,45 @@ concealing it. [4-9-19, 20]
 **19:** “Concluding with my intellect from those signs (_avagato buddhyā cihnais taiḥ_) that my brother had been slain (_bhrātaraṃ hatam_), and blocking the mouth of the cavern (_pidhāya ca biladvāram_) with a boulder as huge as a mountain (_śilayā girimātrayā_),
 
 **20:** “stricken with grief and having offered funeral water libations (_śokārtaś codakaṃ kṛtvā_), I returned to Kiṣkindhā, O friend; and though I strove to conceal it (_gūhamānasya me_), the truth was heard by the ministers through their persistent effort (_tattvaṃ yatnato mantribhiḥ śrutam_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गिरिमात्रया पर्वत विषम०–न रतस्य चेति पाठः । सङ्ग्रामे रतस्य निरतस्य । कोशतोपि गुरोः स्वनो न श्रोत्रमागत इत्य नुकर्षः ।  
+स०–अहम् अवगतः । कर्तरि क्तः । ज्ञातवान् । गिरिमात्रया गिरिप्रमाणया । यद्यपि "टिड्ढाणञ्" इत्यादिना टापोपवादकेन ङीपा भवितव्यम् । तथाप्यार्षत्वाद्वापू । यद्वा नायं मात्रच् प्रत्ययः । किन्तु "मात्रा परिच्छेदे" इत्यमरोक्तेः परिमाणवाची मात्राशब्दः । अतो न पूर्वोक्तदोषः ।
+
+तत्त्वं यथार्थम् । वालिमरणं गूहमानस्य प्रच्छादयतः । मे मत्तः । यत्नतः बहुयत्नेन । स्वविषयज्ञापादिना श्रुतमासीत् ॥ २०-२२ ॥ पापम् अज्ञानकृतमिति सान्त्वनेपि धिक्करणात् पापिष्ठं तं प्रति निग्रहे समर्थस्य, प्रकृतिबलसम्पन्नत्वादिति भावः । यन्त्रिता नियमिता ।  
+मे मम निग्रहे समर्थस्यापि वालिनः तं पापं मां प्रति ताद्दशी बुद्धिर्न प्रावर्तत । तत्र हेतुः भ्रातृगौरवेत्यादि । भ्राता ज्येष्ठभ्राताहं किं कनिष्ठभ्रातृबन्धनेनेति भ्रातृगौरवयन्त्रिता सती न प्रावर्तत । एतेन सुग्रीवस्य वालिनिग्रहे सामर्थ्याभावात् कथं निग्रहे च समर्थस्येति वाल्मीकिः परमशंसति ।
+
+प्रविवेश पुरमित्युक्त्या मन्त्रिबन्धनादिकं पुरादहिरिति ज्ञेयम् ।
+
+चिह्नैः मरणकालिकस्वरैः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रक्तम् अरुणम् ॥ ४।९।१७,१८ ॥
+
+गिरिमात्रया पर्वतप्रमाणया
+
+तत्त्वं वालिमरणम्
+
+तथाऽपि वाली कालुष्यं न जहातीत्याह उक्ता इति ॥ ४।९।२५,२६ ॥
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां नवमः सर्गः ॥ ९ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अहमिति । तैः बिलनिर्गतरुधिरासुरमात्रगर्जनादिभिः चिह्नैः भ्रातरं हतं  
+बुद्धया स्वविचारेण अवगतः निश्चयवान् अहमासमिति शेषः, अत एव गिरिमात्रया  
+पर्वतनिभया शिलया बिलद्वारं पिधाय राक्षसकर्तृकबहिर्निगमनाभावाय आच्छाद्य  
+शोकार्तः सन् उदकं कृत्वा किष्किन्धामागतः प्राप्तः । सार्धश्लोक एकान्वयी
+
+गूहमानस्येति । तत्त्वं वालिवधं यत्नतो ऽनेकविधोपायैर्गूहमानस्य  
+शत्र्वाक्रमणादिशङ्कया गोप्यमानस्य मे मन्त्रिभिरमात्यैः श्रुतं तेषां  
+संनिधौ मया कथितमित्यर्थः । ततस्तस्माद्धेतोः समेतैः तैः मन्त्रिभिः  
+अहमभिषेचितः
 </details>
 </details>
 
@@ -1246,6 +1550,15 @@ ministers as he spoke rudely. [4-9-22b, 23a]
 
 **22:** “that Vānara returned after slaying the Dānava foe (_ājagāma ripuṃ hatvā dānavaṃ sa tu vānaraḥ_); and seeing me consecrated (_abhiṣiktaṃ tu māṃ dṛṣṭvā_), his eyes bloodshot with rage (_krodhāt saṃraktalocanaḥ_)—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राज्यमिति । न्यायतो राज्यं प्रशासतो मम अभिमुखमिति शेषः । वानरो वाली  
+रिपुं हत्वा आजगामा
+
+अभिषिक्तमिति । अभिषिक्तं मां दृष्ट्वा क्रोधात् संरक्तलोचनो वाली मदीयान्  
+मन्त्रिणो बद्धा परुषं वाक्यमब्रवीत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1309,6 +1622,24 @@ brotherhood. [4-9-23b, 24a]
 
 “—after binding my ministers (_madīyān mantriṇo baddhvā_), he spoke harsh words (_paruṣaṃ vākyam abravīt_); and though I was capable of restraining that sinful one (_nigrahe ca samarthasya taṃ pāpaṃ prati_), O Rāghava,
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मरणशङ्कि जातमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पापम् अज्ञानकृतमिति सान्त्वनेपि धिक्करणात् पापिष्ठं तं प्रति निग्रहे  
+समर्थस्य, प्रकृतिबलसम्पन्नत्वादिति भावः । यन्त्रिता नियमिता
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निग्रह इति । निग्रहे तत्परुषवाक्यादिनिरोधे समर्थस्यापि मे बुद्धिः  
+भ्रातृगौरवयन्त्रिता भ्रातृगौरवहेतुकप्राप्तसंकोचा सती तं वालिनं प्रति न  
+प्रावर्तत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1367,6 +1698,34 @@ remained unblest. [4-9-24b, 25]
 **24:** “my mind, held in check by reverence for my elder brother (_bhrātṛgauravayantritā_), did not incline toward it (_na prāvartata me buddhiḥ_). Having slain the foe, that brother of mine then entered the city;
 
 **25:** “honoring that great-souled one (_mānayaṃs taṃ mahātmānam_), I saluted him according to rule (_yathāvac cābhivādayam_); yet no blessings were uttered by him (_uktāś ca nāśiṣas tena_) with a pleased inner soul (_prahṛṣṭenāntarātmanā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यद्यपि भ्रातृनाशो दुःखाय, तथाप्यनन्तरं संप्रति विद्यमानं मे दुःखं तद्विनाशे एव प्रमृष्टं स्यात् । अपिरेवार्थे । तदेवाह—सुखमिति ।  
+४० ॥ तन्निमित्तं तत्त्वतः श्रोतुमिच्छामीत्यन्वयः ।  
+४१ ॥ तव तेन वैरस्य कारणं श्रुत्वा युवयोर्बलाबलं च श्रुत्वा, आनन्तर्यात्तदनन्तरोत्पन्नविमर्शात्संप्रधार्य निश्चित्य । हि निश्चयेन । तव सुखं त्वत्सुखसाधनं वालिवधं विधास्यामि ।  
+४२ ॥ अम्भःसंबन्धी प्रावृट्कालिको वेग इव मेऽमर्षो वर्धते ।  
+४३ ॥ यावदारोप्यते आरोपयिष्यामि । सृष्टो विसृष्टः रिपुर्निरस्तश्च । समुच्चयालंकारः । व्यङ्ग्यातिशयोक्तिश्च ।  
+४५ ॥ तत्त्वं तात्त्विकं वैरस्य कारणमित्यन्वयः ।  
+४६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डेऽष्टमः सर्गः ।  
+एतद्वचो रिपुवधाय बि-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने नवमः सर्गः ॥ ९ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हत्वेति । शत्रुं हत्वा मे भ्राता यदा पुरं प्रविवेश तदा महात्मानं तं  
+वालिनं मानयन् सन् यथावत् अभ्यवादयं तेन वालिना च प्रहृष्टेन अन्तरात्मना  
+मनसा आशिषो न उक्ताः । सार्धश्लोक एकान्वयी ॥ ४।९।२४,२५ ॥
+
+नत्वेति । तस्य वालिनः पादावहं नत्वा मुकुटेन अस्पृशं वाली तु क्रोधात्  
+प्रसादं न चकार
 </details>
 </details>
 

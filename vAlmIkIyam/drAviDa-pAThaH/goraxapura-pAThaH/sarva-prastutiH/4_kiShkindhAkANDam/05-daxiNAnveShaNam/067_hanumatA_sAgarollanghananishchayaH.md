@@ -47,6 +47,11 @@ Beholding Hanumān swell with speed and fiery energy like Lord Nārāyaṇa stri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Soon as his stature they beheld.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] तं दृष्ट्वा जृम्भमाणं ते क्रमितुं शतयोजनम् ।  
@@ -106,6 +111,17 @@ mighty monkey, Hanuma. [4-67-1, 2]
 
 **2:** —they at once cast off their grief (_sahasā śokam utsṛjya_) and, filled with supreme joy (_praharṣeṇa samanvitāḥ_), roared aloud and praised the mighty Hanumān (_vinedus tuṣṭuvuś cāpi hanūmantaṃ mahābalam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रहर्षणप्रकारमाह तमित्यादिभिः । शतयोजनं शतयोजनपरिमितं समुद्रं  
+क्रमितुमुल्लङ्घितुं जृम्भमाणं वर्धमानमित्यर्थः । वेगेनापूर्यमाणं तं  
+प्रसिद्धं महाबलं हनूमन्तं दृष्ट्वा शोकमुत्सृज्य प्रहर्षेण समन्विता  
+वानराः विनेदुः तुष्ठुवुश्च । श्लोकद्वयमेकान्वयि ॥ ४।६७।१,२ ॥
+
+प्रहृष्टा इति । ते वानराः कृतोत्साहं त्रिलोकविक्रमणविषयकोत्साहविशिष्टं  
+नारायणं प्रजा इव समन्ततो वीक्ष्यन्ते हनूमन्तमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -162,6 +178,16 @@ at Hanuma who is now maximising his body. [4-67-3]
 
 Delighted and struck with wonder (_prahṛṣṭā vismitāś cāpi_), they gazed upon him on all sides (_te vīkṣante samantataḥ_), even as creatures gazed upon Nārāyaṇa (_nārāyaṇam iva prajāḥ_) when He put forth His vigour for the Three Strides (_trivikramaṃ kṛtotsāham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कृतोत्साहम् । त्रिलोकीविक्रमणे इति शेषः
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+त्रिविक्रमं कृतोत्साहं कृतेत्रिविष्टपादिव्यापन व्यापारे उत्साहो यस्य स तथा तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -171,6 +197,11 @@ Delighted and struck with wonder (_prahṛṣṭā vismitāś cāpi_), they gaze
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Their fear and sorrow were dispelled;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -219,6 +250,17 @@ then he impetuously lashed his tail and oversized himself. [4-67-4]
 
 Being extolled on every side (_saṃstūyamānaḥ_), the mighty Hanumān grew in stature (_vyavardhata mahābalaḥ_); and brandishing his tail (_samāviddhya ca lāṅgūlam_), out of joy he attained his full strength (_harṣād balam upeyivān_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+लांगूलं बालम् । समाविध्य विलोद्य । कपिजातिस्वभावोऽयम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+संस्तूयमान इति । संस्तूयमानो वानरैरिति शेषः । हनूमान् लाङ्गूलं हर्षात्  
+समाविध्य प्रस्तार्य बलं स्वमहापराक्रममुपेयिवान् सस्मार
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -228,6 +270,21 @@ Being extolled on every side (_saṃstūyamānaḥ_), the mighty Hanumān grew i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And joyous praises loud and long 
+Rang out from all the Vánar throng.
+
+On the great chief their eyes they bent 
+In rapture and astonishment,
+
+As, when his conquering foot he raised, 
+The Gods upon Naráyan gazed.
+
+He stood amid the joyous crowd, 
+Bent to the chiefs, and cried aloud:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -270,6 +327,24 @@ are eulogising him has become unsurpassed in its form. [4-67-5]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 As he was thus praised by the elder bulls among monkeys (_vṛddhair vānarapuṅgavaiḥ_) and filled with fiery radiance (_tejasā &#x27;pūryamāṇasya_), his form became unsurpassed (_rūpam āsīd anuttamam_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कृतवानिति प्रसिद्धिः । अन्यत्सर्वमतिरोहितार्थम् ॥ ३१-३७ ॥ रामानु०चकार रूपं महदात्मनस्तदा । इति पाठः ।  
+३७ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामा यणभूषणे मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने षट्षष्टितमः सर्गः ॥ ६६ तं दृष्ट्वेत्यादि । जृम्भमाणं वर्धमानम् ॥ १-६ ॥ रामानु०-तं दृष्ट्वा जृम्भमाणं ते । ।  
+३७ ॥ इति श्रीमहे०श्रीरामायण०किष्किन्धाकाण्ड० षट्षष्टितमः सर्गः ।  
+६६ ॥ १-६ ॥  
+स०-ततः कपीनामृषभेण चोदितः इति । न केवलं जाम्बवदुक्तिमात्रेण, किन्तु कपीनामृष भेण सुग्रीवेण चोदितः । यद्वा ऋषभेण श्रेष्ठेन वृद्धत्वेन माननीयेन चोदितः । कपीनां कपिः सुग्रीवः इनः स्वामी यस्यास्सा तां कपिवीरवाहिनीं प्रहर्षयन्नित्यन्वयः । पूर्वपद्यात् विष्णुः इवेति चानुवर्तते । तेन च पवनः आत्मजः पुत्रो यस्य सः विष्णुः त्रिविक्रमः । रूपमिव रूपं चकारेति दृष्टान्तदार्ष्टान्तिकभावः कथितः पुनरुक्ति परिहारोपि जात इत्यवसेयम् । "अवर्धतोचैर्हनुमान्महाद्यौ" इत्यनुक्तेः रूपमहच्चकार स्वीकृतवानित्यर्थः ।  
+३७ ॥ जृम्भमाणम् एवमानकायम् । शतयोजनं क्रमितुम् एकपादेन गन्तुम् । वेगेनापूर्यमाणमित्यनेन वेगकर्तृकपूरण कर्मीभूतमित्यर्थः उक्तः । तेन वेगस्य स्वाभाविकतयोद्रोधस्सूचितो भवति । सहसेत्यने नानालोचनां सूचयति । (तेन) कपयः सहसाः हसेन हासेन सहिता इति वा ।
+
+शीघ्रवेगस्य शीघ्रं द्रुतं वेगः प्रवाहो यस्य स तथा तस्य सरिदादेः सकाशात् शीघ्रगः शीघ्रं गच्छतीति स तथा, "वेगो जवे प्रवाहे च" इति विश्वः । यद्वा अहंशीघ्रवेगस्येत्येकं पदम् । अहमित्यभिमान्यमानवाचिनाऽभिमानी गृह्यते । तस्य सकाशाच्छीघ्रगस्तस्य ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तेजसा आपूर्यमाणस्य चर्यमानस्य तस्य हनुमतो रूपं  
+स्वरूपमनुत्तममत्युत्तममासीत्
 </details>
 </details>
 
@@ -322,6 +397,29 @@ around a wide-open den of a mountain. [4-67-6]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Even as a lion stretches himself (_yathā vijṛmbhate siṃhaḥ_) in a wide-open mountain cavern (_vivṛte girigahvare_), so now does the direct son of the Wind expand himself (_tathā samprati jṛmbhate_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निपातेन च । विरुजं तज्जनितपीडाभाववन्तम् । तेनाप्यनुत्पादितव्यथमिति यावत् ।  
+२९ ॥ मारुतस्यौरस इति तथा दर्शितं प्राक् ।  
+३० ॥ कपिराजः सुग्रीवः ।  
+३१ ॥ त्रिविक्रमे त्रिविक्रमावतारसमये ।  
+३२ ॥ देवशासनात्संचिताः । याभिः सागरे प्रक्षिप्यामृतं निर्मथ्यं निर्मथनेन लभ्यम् ।  
+३३ ॥ सांप्रतं कालमिति सप्तम्यर्थे द्वितीया । अस्माकमिति निर्धारणे षष्ठी । अस्मिन्कालेऽस्माकं मध्ये भवानेव सर्वगुणान्वित इत्यर्थः ।  
+३४ ॥ तद्विजृम्भस्व निःसीमनिजबलविजृम्भणं कुरु ।  
+३५ ॥ उत्तिष्ठ लङ्घयस्वेत्यत्र हेतुः—परा हीति । हे हनूमन्, परा श्रेष्ठतरा या तव गतिर्लङ्काद्वीपगमनं सा सर्वभूतानामुपकाराय । न केवलमस्माकमेवेति शेषः ।  
+३६ ॥ विषण्णा अर्थस्य स्वासाध्यत्वादीनाः । किमुपेक्षसे । तानिति शेषः ।  
+३७ ॥ कपीनामृषभेण । कपिशब्दोऽत्र च्छत्रिन्यायेन ऋक्षसाधारणः । रूपं समुद्रतरणोचितमहाविग्रहम् । प्रकृतेस्तद्द्व्यक्त्वादूपमहत्त्वस्वल्पत्वकरणं नानुपपन्नम् । एवं जाम्बवता हनूमदभिजनपराक्रमादिज्ञापनं तस्य सहजवलाविर्भावाय । तथाज्ञापनं हि तस्य तदाविर्भावकारणमिति दैवकृतः समयः । यद्यपीतरदिक्त्रयप्रेषितवानराणामपि सप्तसमुद्रपर्वत्युदयास्ताचलादिपर्यन्तगमनमुपदिष्टं तथापि तन्मार्गे समुद्रमध्ये विंशतित्रिंशदादियोजनेषु पर्वतानां सत्त्वात्तदवलम्ब्रेन प्लवनेन तथा कष्टम्, इह तु निरवलम्बं शतयोजनप्लवनमन्यासाध्यमिति भावः । अत्रत्या मध्यपर्वतास्तु राक्षसैर्भङ्क्त्वा मज्जिता दुर्गसिद्धये । प्लवाश्च मज्जिताः, अतएवात्र सुग्रीवेण तेनोक्ताः, अतएव चत्वारिंशे सर्गे पूर्वदिक्प्रेषितवानरान्प्रति समुद्रान्तरगतदेशमुपक्रम्य ऽगिरिभिर्ये च गम्यन्ते प्लवनेन चऽ इत्युक्तम् ।  
+३७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे षट्षष्टितमः सर्गः ।  
+६६ ॥ अथ गृहीतमहाविग्रहस्य हनूमतो वानरबलाश्वासनाय निजबलप्रख्यापनपूर्वं समुद्रलङ्घनाय महेन्द्रपर्वतारो हणमाह—तमिति । जृम्भमाणं वर्धमानम् । ते वानराः ।  
+समाविद्ध्यास्फाल्य ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यथेति । विवृते विस्तीर्णे गिरिगह्वरे यथा सिंहो विजृम्भते गात्रविनामं  
+करोति तथा मारुतस्यौरसः पुत्रः संप्रति जृम्भते
 </details>
 </details>
 
@@ -383,6 +481,45 @@ frying pan and like the fumeless white-hot Ritual-fire. [4-67-7]
 
 The face of that wise one as he expanded himself (_mukhaṃ tasya jṛmbhamāṇasya dhīmataḥ_) shone forth (_aśobhata_), blazing like a glowing frying-pan [or like the sun] (_ambarīṣopamaṃ dīptam_), like a smokeless fire (_vidhūma iva pāvakaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अम्बरीषं भ्राष्ट्रं तदुपमम्, अतएव दीप्तं प्रज्वलत् । अङ्गारवर्णप्रतप्तभ्राष्ट्रोपममिति यावत् । स्वयं च विधूमः पावक इवाशोभत । ऽअम्बरीषोपमं दीप्तं विधूम इव पावकःऽ इति प्राचीनः पाठः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अरुजादित्यादि । अनिलः गमनशीलः । "अन प्राणने" इत्यस्माद्यौणादिक इलप्रत्ययः । शीघ्रवेगस्य शीघ्राः वैनतेयादयः तेषां वेग इव वेगो यस्य सः तस्य । तत्साम्यमसहमानस्ततोऽप्याधिक्यमाह शीघ्रगस्येति । यद्वा शीघ्रवेगस्य आदीप्तमम्बरीषमिव स्थितं जृम्भमाणस्य तस्य मुखं विधूमः पावक इव अशोभतेति सम्बन्धः । अम्बरीषमिवादीप्तमिति च पाठः । अम्बरीषं भ्राष्ट्रमिव स्थितम् । "क्लीबेऽम्बरीषं भ्राष्ट्रो ना" इत्यमरः ।  
+अरुजादित्यादि । अनिलः गमनशीलः ।
+
+तस्येति । शीघ्रवेगस्य शीघ्रा वैनतेयादयः तेषां वेग इव वेगो यस्य तस्य । यद्वा वेगवत्साम्यमसहमानस्ततोऽप्याधिक्यमाह शीघ्रगस्येति । शीघ्रान् स०-अम्बरीषोपमं दीप्तमिति पाठः । अम्बरीषोपमम् अम्बरीषेण सूर्येणोपमा यस्य स तथा । "अम्बरीषः" इत्यौणादिकसूत्रेण निपातितः शब्दः । "अम्बरीषं रणे भ्राष्ट्रे क्लीबं पुंसि नृपान्तरे । नरकस्य प्रमेदे च किशोरे भास्करेऽपि च । भ्राष्ट्रातकेऽनुपाते च" इति मेदिनी । "अम्बरीषो नृपान्तरे । मार्ताण्डे खण्डपरशौ" इति विश्वः । भ्राष्ट्रमिति व्याख्या भ्राष्ट्रकालिङ्गस्तदनुरूपत्वायोगाद्विशेषाभिधानानालोचनमूले त्युपेक्ष्या ।
+
+आदीप्तमम्बरीषमिव स्थितं जृम्भमाणस्य तस्य मुखं विधूमः पावक इव अशोभत । अम्बरीषं भ्राष्ट्रम् । "क्लीबेऽम्बरीषं भ्राष्ट्रो ना" इत्यमरः ।  
+उत्सहेयमिति । विस्तीर्णमिति मेरुविशेषणम् । वानरसेनाभयनिवृत्त्यर्थं स्वोत्कर्षमपि स्वयं निवेदयति ॥ ११-१३ ॥ पन्नगाशनं स्वोचिताहारलाभाय निरवधिकत्वरासम्पन्नम् । यद्वा आहारग्रहण त्वरया सर्वेषां भयावहम् । पतन्तं नतु वर्तमानम् । आकाशे स्वोचितक्षेत्रे पक्षिसेविते इति स्वपरिकरसम्पत्तिरुच्यते । वैनतेयं विनतापुत्रम् । अनेन कौमारावस्थायां बलवेगोत्कर्षः सूच्यते । अहं तस्यापि प्राणदातुः पुत्रः । परिगन्तुं परितो गन्तुं प्रदक्षिणीकर्तुम् । सहस्रशः एकयत्नेन सहस्रशः परिगन्तुं शक्तः । आजानसिद्धसामर्थ्योऽस्मि ।  
+सम्प्रति हनूमान् वीरवादानाह-उत्सहेयमिति । असङ्गेन अविलम्बेन । परिगन्तुं परितः प्रदक्षिणं कर्तुम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अशोभतेति । आदिप्तमम्बरीषमिव स्थितं जृम्भमाणस्य तस्य मुखं विधूमः पावक इव  
+अशोभत । अम्बरीषं भ्राष्ट्रम् । "क्लीबे ऽम्बरीषं भ्राष्टो ना" इत्यमरः ॥  
+४।६७।७,८ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आदीप्तमम्बरीषमिव स्थितं जृम्भमाणस्य तस्य मुखं विधूमः पावक इव अशोभतेति सम्बन्धः । अम्बरीषमिवादीप्तमिति च पाठः । अम्बरीषं भ्राष्ट्रमिवस्थितम् "क्लीबे ऽम्बरीषं भ्राष्टो ना" इत्यमरः ॥ ४।६७।७,८ ॥
+
+अरुजादित्यादि । अनिलः गमनशीलः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अशोभतेति । तस्य हनूमतः विधूमः पावक इव दीप्तं मुखम् अम्बरीपोपमं  
+सूर्यसदृशं यथा भवति तथा अशोभत । अम्बरीषशब्दार्थस्तु अम्बरिणामाकाशवतां  
+नक्षत्रगणानामीषः तेजसा पराभूतत्वं यस्मादिति अम्बरिणः सर्वलेकान्  
+आकाशचारिणो वा ईषति स्वतेजसा प्राप्नोतीति वा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -439,6 +576,12 @@ monkeys, Hanuma said this, with a spine-tingling sensation in his body. [4-67-8]
 
 Rising up from the midst of the monkeys (_harīṇām utthito madhyāt_) with his body-hairs bristling in joy (_samprahṛṣṭatanūruhaḥ_), Hanumān bowed to the elder monkeys (_abhivādya harīn vṛddhān_) and spoke this word:
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हरीणामिति । हरीणां मध्यात् उत्थितो हनूमान् हरीन् अभिवाद्य  
+प्रणम्येदमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -448,6 +591,14 @@ Rising up from the midst of the monkeys (_harīṇām utthito madhyāt_) with hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'The Wind-God, Fire's eternal friend. Whose blasts the mountain summits rend,
+
+With boundless force that none may stay, 
+Takes where he lists his viewless way,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -496,6 +647,11 @@ mountaintops...... [4-67-9]
 
 “Shattering mountain peaks (_ārujan parvatāgrāṇi_), the friend of fire (_hutāśanasakhaḥ_), the Wind (_anilaḥ_), mighty and immeasurable (_balavān aprameyaś ca_), courses through the sky (_vāyurākāśagocaraḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आरुजन्नत्यन्तं भिन्दमानः । हुताशनस्य सख्योच्यमानगुणो यो वायुर्गमनशीलोऽनिलोऽस्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -505,6 +661,12 @@ mountaintops...... [4-67-9]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sprung from that glorious father, I 
+In power and speed with him may vie,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -557,6 +719,24 @@ fashion.
 
 “Of that high-souled Wind of swift speed (_śīghravegasya_) who moves swiftly (_śīghragasya_), I am the direct son (_mārutasyaurasaḥ putraḥ_); in leaping I am equal to him (_plavanenāsmi tatsamaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्य मारुतस्याहमौरसः पुत्रः प्लवनेन गुणेन तत्समोऽस्मि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अरुजदित्यादि । अनिलः गमनशीलः । "अन प्राणने" इत्यस्मादौणादिक इलप्रत्ययः ।  
+शीघ्रवेगस्य शीघ्राः वैनतेयादयः तेषां वेग इव वेगो यस्य सः तस्य ।  
+तत्साम्यमसहमानस्ततो ऽप्याधिक्यमाह शीघ्रगस्येति । यद्वा शीघ्रवेगस्य अत एव  
+शीघ्रगस्य ॥ ४।६७।९,१० ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्येति । शीघ्रवेगस्य शीघ्रा वैनतेयादयः तेषां वेग इव वेगो यस्य तस्य । यद्वा वेगवत्साम्यमसहमानस्ततोप्याधिक्यमाह शीघ्रगस्येति । शीघ्रान् पुरतस्त्वरितं गच्छतो वैनतेयादीन् गच्छतीति शीघ्रगः तस्य
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -566,6 +746,12 @@ fashion.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A thousand times with airy leap 
+Can circle loftiest Meru's steep:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -616,6 +802,26 @@ far...'
 
 “Indeed, I am able (_utsaheyaṃ hi_) without pause (_asaṅgena_) to circle a thousand times (_parigantuṃ sahasraśaḥ_) the vast Mount Meru (_vistīrṇaṃ meruṃ girim_) that seems to scrape the sky (_ālikhantam ivāmbaram_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मेरुं गिरिमसङ्गेन मध्ये विश्रामाय क्वचित्क्षणमपि स्थितिरहित्येनैव सहस्रशः परिगन्तुमुत्सहे । एकेनैव वेगेन सहस्रवारं प्रदक्षिणं कर्तुं शक्नोमीत्याशयः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सम्प्रति हनूमान् वीरवादानाह उत्सहेयमिति । असङ्गेन अविलम्बेन । परिगन्तुं परितः प्रदक्षिणं कर्तुम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अरुजन्निति । पर्वताग्राणि अरुजन् अन्यः विदारयन् न निलीयते इत्यनिलः नित्य  
+इत्यर्थः, यो वाः तस्यौरसः पुत्रो ऽहं प्लवनेन धर्मेण तत्समो ऽस्मि ।  
+श्लोकद्वयमेकान्वयि ॥ ४।६७।९,१० ॥
+
+उत्सहेयमिति । अम्बरमाकाशमालिखनमिव विस्तीर्णं सहस्रशो मेरुम् असङ्गेन  
+विश्रमाय किंचित्स्पर्शराहित्येन परिगन्तुं लङ्घयितुम् उत्सहेयम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -625,6 +831,12 @@ far...'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With my fierce arms can stir the sea 
+Till from their bed the waters flee
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -675,6 +887,22 @@ shoreline in a fashion of misdemeanour, all through the creation, shall I make i
 
 “With the ocean driven onward by the force of my arms (_bāhuvegapraṇunnena sāgareṇa_), I am able (_aham utsahe_) to inundate the world (_samāplāvayituṃ lokam_) together with its mountains, rivers, and deep lakes (_saparvatanadīhradam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वाहुवेगेति । समाप्लावयितुं सम्यक् आसमन्तात् प्लावयितुम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+बाहुवेगेति । समाप्लावयितुं सम्यक् आसमन्तात् प्लावयितुम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बाह्विति । बाहुवेगेन प्रणुन्नेन चालितेन सागरेण लोकं  
+समाप्लावयितुमहमुत्सहे
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -692,6 +920,12 @@ Hanumān proclaims that his thigh-blast will convulse the ocean, that he can cir
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And rush at my command to drown 
+This land with grove and tower and town.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -741,6 +975,22 @@ in the Great War with Ravana, in future...
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “By the impetus of my thighs and shanks (_mamorujaṅghāvegena_), the ocean, the abode of Varuṇa (_samudro varuṇālayaḥ_), shall rise up (_bhaviṣyati samutthitaḥ_) with its great sea-monsters heaved aloft (_samutthitamahāgrāhaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समुत्थितोऽतिक्रान्तवेलः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ममेति । ऊरू च जङ्घे च ऊरुजङ्घं तस्य वेगेन । प्राण्यङ्गत्वादेकवद्भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ममेति । समुत्थिता महाग्राहाः यस्मिन् स समुद्रः ममोरुजङ्घवेगेन समुत्थितः  
+त्यक्तमर्यादो भविष्यति
 </details>
 </details>
 
@@ -800,6 +1050,39 @@ considerate of me...
 
 “As Vinatā&#x27;s son [Garuḍa], the devourer of serpents (_pannagāśanam_), flies through the bird-thronged sky (_ākāśe patantaṃ pakṣisevitam_), I am able to circle him a thousand times (_vainateyam ahaṃ śaktaḥ parigantuṃ sahasraśaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पक्षिसेवितं पक्षिराजं वैनतेयमाकाशे पतन्तमहमपि सहस्रशः परिगन्तुं शक्तः । तस्यैकपातं यावदहं सहस्रवारं पतितुं शक्त इति यावत् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पक्षिसेविते आकाशे वैनतेयगतिः पदे त्यक्तस्य पदे स्थित्वा ततोऽधः पतन्तं पन्नगाशनं वैनतेयमुपर्यधो भ्रमणेन सहस्रशः परिगन्तुं शक्तः । पन्नगाशनं पतन्तमिति यद्वयेन आमिषार्थः पतनवेगातिशयः सूच्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पन्नगाशनं स्वोचिताहारलाभाय निरवधिकत्वरामसम्पन्नम् । यद्वा  
+आहारग्रहणत्वरया सर्वेषां भयावहम् । पतन्तं न तु वर्तमानम् । आकाशे  
+स्वोचितक्षेत्रे । पक्षिसेवित इति स्वपरिकरसम्पत्तिरुच्यते । वैनतेयं  
+विनतापुत्रम् । अनेन कौमारावस्थायां बलवेगोत्कर्षः सूच्यते । अहं तस्यापि  
+प्राणदातुः पुत्रः । परिगन्तुं परितो गन्तुं प्रदक्षिणीकर्तुम् । सहस्रशः  
+एकयत्नेन सहस्रशः परिगन्तुं शक्तः । आजानसिद्धसामर्थ्यो ऽस्मि
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पक्षिसेविते आकाशे वैनतेयगतिः पदे त्यक्तस्य पदे स्थित्वा ततो ऽधः पतन्तं पन्नगाशनं वैनतेयमुपर्यधो भ्रमणेन सहस्रशः परिगन्तुं शक्तः । पन्नगाशनं पतन्तमिति पदद्वयेन आमिषार्थः पतनवेगातिशयः सूच्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पन्नगेति । पक्षिसेविते आकाशे पतन्तं पन्नगाशनं पन्नगभक्षकं वैनतेयं  
+सहस्रशो वारं परिगन्तुं शक्तो ऽहमस्मीति शेषः, यावत्कालेन यावद्देशं  
+तेनैकवारमुत्पत्यते तावत्कालेन तावद्देशं सहस्रशो वारमुत्पतितुं समर्थो  
+ऽस्मीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -811,6 +1094,12 @@ considerate of me...
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I through the fields of air can spring 
+Far swifter than the feathered King,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -873,6 +1162,61 @@ my touching the land... [4-67-15, 16]
 
 **16:** “—and from there I am able to return again (_punar āgantum utsahe_) without touching the earth (_bhūmim asaṃspṛṣṭvā_), by my mighty, terrible speed alone (_pravegenaiva mahatā bhīmena_), O bulls among leapers!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उदयगिरेः प्रस्थितमनस्तमितमेव गन्तुं गत्वा स्प्रष्टुमुत्सहे ।
+
+ततस्तं स्पृष्ट्वा पुनः प्रत्यावृत्य भूपर्यन्तमागल्य भुवमस्पृष्ट्वैव पुनस्तदभिमुखं गन्तुमुत्सहे । प्रवेगेन प्रस्तुतै कयत्नेन । एवं च शतयोजनगमनागमनयोर्न कश्चित्प्रयास इति ध्वनितम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उदयात् प्रस्थितम् उदयगिरेः निर्गच्छन्तम् आदित्यं स्वस्थानात् प्राप्य तेन सह गन्तुं प्रारभ्य ततः पूर्वमेवास्तगिरिमासाद्यानस्तमितं ज्वलन्तं रश्मिमालिनमादित्यमभिगन्तुं पुरतस्त्वरितं गच्छतो वैनतेयादीन् गच्छतीति शीघ्रगः तस्य ।  
+प्रस्थितम् उदयगिरेर्निर्गच्छन्तमादित्यं स्वस्थानात्प्राप्य तेन सह गन्तुं प्रारभ्य ततः पूर्वमेवास्त
+
+अत एव शीघ्रगस्य ।  
+स०-वरुणालयः अब्धिः । समुद्रः मुद्रया उत्तरणाय करिष्यमाणसेतुरेखाचिह्नेन सह वर्तत इति स तथा । तथा हि सङ्ग्रहरामायणे-"सेतुं विधातुं हरिवाहिनीनां पुरैव कुर्वन्निव लक्ष्मरेखाम्" इति । एतेन अन्यतराविक्यशङ्का वरुणालय इत्यस्य युक्तौ परिहर्तुं स्वाचार स्यान्न युक्तौ ।
+
+ततः सूर्यप्रत्युद्गमनानन्तरम् । भूमिमसंस्पृश्य कुत्राप्यविश्रम्य भीमेन महता प्रवेगेन प्रारब्धवेगेनैव पुनरागन्तुं पुनरप्येकवारं सूर्यमभिगन्तुमुत्सहः इत्यर्थः । शत योजनस्थां लङ्कां गन्तुं किमुत ? इति भावः ।  
+उत्सहेयमिति । आकाश गोचरान् ग्रहनक्षत्रादीन् ।  
+तत इति । ततः सूर्यप्रत्युद्गमनानन्तरं भूमिमसंस्पृश्य कुत्रचिदप्यविश्रम्य भीमेन महता वेगेनैव पुनरागन्तुमुत्सहः इति सम्बन्धः । शतयोजनान्तरितलङ्कां गन्तुं किमुतेति भावः ।  
+उत्सहेयमिति । आकाशगोचरान् ग्रहनक्षत्रादीन् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उदयात् प्रस्थितम् उदयगिरेर्निर्गच्छन्तम् आदित्यं स्वस्थानात् प्राप्य तेन  
+सह गन्तुं प्रारभ्य ततः पूर्वमेवास्तगिरिमासाद्यानस्तमितं ज्वलन्तं  
+रश्मिमालिनमादित्यमभिगन्तुं प्रत्युद्गन्तुं समुत्सहे । ज्वलन्तमित्यनेन  
+मध्याह्न एवाभिगमनं सूच्यते
+
+ततः सूर्यप्रत्युद्गमनानन्तरम् । भूमिमसंस्पृश्य कुत्राप्यविश्रम्य भीमेन  
+महता प्रवेगेन प्रारब्धवेगेनैव पुनरागन्तुं पुनरप्येकवारं  
+सूर्यमभिगन्तुमुत्सह इत्यर्थः । शतयोजनस्थां लङ्कां गन्तुं किमुत? इति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रस्थितम् उदयगिरेर्निर्गच्छन्तमादित्यं स्वस्थानात्प्राप्य तेन सह गन्तुं प्रारभ्य ततः पूर्वमेवास्तगिरिमासाद्य अनस्तमितं ज्वलन्तं रश्मिमालिनमभिगन्तुं प्रत्युद्गन्तुं समुत्सह इत्यर्थः । ज्वलन्तमिति विशेषणेन आदित्यस्यास्तगिरेः प्राच्यां दूरवर्तित्वं द्योत्यते
+
+तत इति । ततः सूर्यप्रत्युद्गमनानन्तरं भूमिमसंस्पृश्य कुत्र चिदप्यविश्रम्य भीमेन महता वेगेनैव पुनरागन्तुमुत्सह इति सम्बन्धः । शतयोजनान्तरितलङ्कां गन्तुं किमुतेति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उदयादिति । हे प्लवगर्षभाः महता प्रवेगेनोपलक्षितो ऽहमुदयात्  
+उदयाचलात्प्रस्थितं रश्मिमालिनं ज्वलन्तं मध्याह्नवर्तिनमित्यर्थः, आदित्यं  
+गन्तुं गत्वा स्प्रष्टुं समुत्सहे ततः स्पर्शानन्तरं भूमिमागत्येत्ति शेषः,  
+असंस्पृष्ट्वा विश्रमार्थं भूमिस्पर्शमलब्ध्वा अनस्तमितं श्रमाभाववत् यथा  
+भवति तथा आदित्यमागन्तुं प्राप्नुमुत्सहे । सविशेषणमादित्यमुभयान्वयि ।  
+श्लोकद्वयमेकान्वयि ॥ ४।६७।१५,१६ ॥
+
+उत्सहेयमिति । आकाशगोचरान् अतिक्रान्तुमित्सहे । सागरान् शोषयिष्यामि  
+शोषयितुमुत्सहे शोषणपूर्वकोत्साहो धात्वर्थः । एवमुत्तरत्रापि  
+तत्तद्धात्वर्थपूर्वक उत्साहो ऽर्थः । अत एव न  
+शोषादिप्रतिज्ञावाक्यत्वमेतस्य
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -884,6 +1228,28 @@ my touching the land... [4-67-15, 16]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And leap before him as he dies. On sounding pinions through the skies,
+
+I can pursue the Lord of Light 
+Uprising from the eastern height,
+
+And reach him ere his course be sped 
+With burning beams engarlanded,
+
+I will dry up the mighty main, 
+Shatter the rocks and rend the plain.
+
+O'er earth and ocean will I bound, 
+And every flower that grows on ground, [^gr4_4_67_p1_n1]
+
+[^gr4_4_67_p1_n1]: Náráyan, 'He who moved upon the waters,' is Vishnu. The allusion is to the famous three steps of that God.
+
+And bloom of climbing plants shall show 
+Strewn on the ground, the way I go.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -960,6 +1326,23 @@ which all of its water will trail after my tail... [4-67-18]
 
 **18:** “A leaper (_plavaṅgamaḥ_), as I leap (_plavamānaḥ_) I shall pulverize the mountains (_parvatāṃś cūrṇayiṣyāmi_); leaping with the force of my thighs (_uruvegena plavamānaḥ_), I shall carry off the great ocean (_hariṣyāmi mahārṇavam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आकाशगोचरा ग्रहर्क्षादयः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उत्सहेयमिति । आकाशगोचरान् ग्रहनक्षत्रादीन् ॥ ४।६७।१७,१८ ॥
+
+हरिष्यामीति । पुष्पमित्येतद् जात्येकवचनम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पर्वतानिति । उरुवेगेन महार्णवं प्लवमानो ऽहं हरिष्यामि पारं प्राप्स्यामि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -977,6 +1360,12 @@ Hanumān declares that blossoms will trail his flight like the starry path of Sv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Bright as the lustrous path that lies 
+Athwart the region of the skies.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1030,6 +1419,29 @@ Hanuma will yield crops in finding Seetha.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Manifold blossoms of creepers and of trees on every side (_latānāṃ vividhaṃ puṣpaṃ pādapānāṃ ca sarvaśaḥ_) shall follow after me today (_anuyāsyati mām adya_) as I leap through the sky (_plavamānaṃ vihāyasā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लतानां विविधं पुष्पं पादपानां च पुष्पं हरिष्यामीत्यन्वयः । तच्च पुष्पं वायुवेगेनाहृतं मामनुयास्यति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+लतानामिति । पुष्पमिति जात्येकवचनम् ।  
+हरिष्यामीति । पुष्पमित्येतद् जात्येकवचनम् ।
+
+रामानु०—विविधमिति वैविध्याभिधानात् अनुयास्यन्ति, पुष्पाणीति शेषः ।  
+भविष्यतीति । स्वातेः पन्थाः परिपूर्णताराच्छायापथः ॥ २०-२२ ॥ गिरिमासाद्य अनस्तमितं ज्वलन्तं रश्मिमालिनमभिगन्तुं प्रत्युद्गन्तुं समुत्सहः इत्यर्थः । ज्वलन्तमिति विशेषणेन आदित्यस्यास्तगिरेः माच्यां दूरवर्तित्वं द्योत्यते ।  
+स्वातेः पन्था इव परिपूर्णतारापथ इव, पुष्पानुगतिचिह्नादिति भावः ॥ २०-२२ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लतानामिति । लतादीनां पुष्पं विहायसा आकाशेन प्लवमानं मामनुयास्यति  
+प्राप्स्यति पुष्पादीनि ग्रहीष्यामीत्यर्थः, अत एव अम्बरे आकाशे मम पन्थाः  
+स्वातेः पन्थाः छायापथ एव भविष्यति गृहीतफलपुष्पादीनां  
+छायापथगतनक्षत्रगणतुल्यतया उपमानोपमेयभावः । सार्धश्लोक एकान्वयी
 </details>
 </details>
 
@@ -1089,6 +1501,31 @@ movement across the vast of sky, and my southerly descent from the sky... [4-67-
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For my path in the sky (_me panthāḥ ambare_) shall become like the path of the star Svātī (_svāteḥ panthā iva_); and as I course through the dread firmament (_carantaṃ ghoram ākāśam_) and leap upward (_utpatiṣyantam eva ca_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वातेः पन्था इति । स्वातिपथश्छायापथ इत्युच्यते । स तु प्रकीर्णबहुनक्षत्रः । मम पन्थापि प्रकीर्णबहुपुष्पकः । चरन्तं मार्गमध्ये इत्याकाशं प्रत्युत्पतिष्यन्तमेव ।
+
+निपतन्तम् । परे पारे इति शेषः । द्रक्ष्यन्ति । अनेनोत्पतनपतनयोरेककालोक्त्यातिवेगः सूचितः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उत्थिता उद्भूता ।  
+स्थास्यामश्चैक पादेन, तथा सत्वराः स्मेत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्वातेः पन्था इव परिपूर्णतारापथ इव, पुष्पानुगतिचिह्नादिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चरन्तमिति । हे वानराः । आकाशं चरन्तं प्रस्थितवन्तम् उत्पतिष्यन्तम्  
+उर्ध्वं गच्छन्तं निपतन्तं समुद्रपारदेशं प्राप्नुवन्तं मां सर्वभूतानि  
+द्रक्ष्यन्ति । अर्धद्वयमेकान्वयि
 </details>
 </details>
 
@@ -1169,6 +1606,18 @@ gustily alacritous single flight...
 
 **22:** “—going forth enveloping the heaven (_divam āvṛtya gacchantam_) and devouring the sky, as it were (_grasamānam ivāmbaram_)! Leaping with concentrated mind (_plavamānaḥ samāhitaḥ_), I shall scatter the clouds (_vidhamiṣyāmi jīmūtān_), shake the mountains (_kampayiṣyāmi parvatān_), and dry up the ocean (_sāgaraṃ śoṣayiṣyāmi_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अम्बरं ग्रसमानमिव
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+महेति । अम्बरमाकाशं ग्रसमानमिव मां द्रक्ष्यध्वं द्रक्ष्यध्वे
+
+विधमिष्यामीति । सागरं शोषयिष्यामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1234,6 +1683,42 @@ treading after me, as none can surpass me in my speed...'
 
 “Whether it be the power of Vinatā&#x27;s son [Garuḍa], or mine, or that of the Wind (_vainateyasya vā śaktir mama vā mārutasya vā_)—save for the king of fair-winged birds or the mighty Wind (_ṛte suparṇarājānaṃ mārutaṃ vā mahābalam_), I behold no being (_na tad bhūtaṃ prapaśyāmi_) that could follow me once I have leapt (_yan māṃ plutam anuvrajet_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वैनतेयस्य वेति । त्रयाणामेवैषा सर्वभूतातिशायिनी शक्तिः, नान्यस्येति भावः । प्लुतं मां तौ ऋते यदनुव्रजेत्तद्भूतं न पश्यामि ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+न केवलं पराक्रमः किन्तु ज्ञानसम्पत्तिरप्यस्तीत्याह-बुद्ध्चेति ।
+
+मारुतस्येति । वेगे मारुतस्य समः, अहमिति शेषः । अमितबलपराक्रमशाली हनुमान् वस्तुतः स्वोक्तविशेषणविशिष्टोपि दुःखसागरमग्नवानरवाहिनीसन्तोषार्थमेतादृशान्यौद्धत्यवचनान्युक्तवान् ऽप्रहृष्टा हरयस्तत्र समुदैक्षन्त विस्मिताःऽ इति वचनात्, ऽज्ञातीनां विपुलः शोकस्त्वया तात प्रणाशितःऽ इति जाम्बवद्वचनाच्चेत्यवगन्तव्यम् ।  
+सवज्रस्य वासवस्य इन्द्रस्य स्वयम्भुवो ब्रह्मणश्च हस्तात्सहसा झटिति । अमृतं देवान्नम् । ह्ह मह्याम् । आनये आनेष्यामि । सवज्रस्येत्येतेन पूर्वं क्षिप्तं मदुपरि न कार्यकारि जातमिति स्मारयति । ब्रह्मणो हस्तात् विक्रम्य पराक्रमं कृत्वा । सहसा अमृतं स्वयं निस्सहायः । भुवः कर्मणि षष्ठी, भूमिमानये । इह एतत्काले भुवः भूप्रदेशानिति वा । बहुवचनमादर्थ । भूम्यादिकं वा ।
+
+सहसा बलेन । स०-अहं वैदेहीं द्रक्ष्यामि, तथा मे मम मनश्रेष्ठा मनस्सम्बन्धिव्यापारोस्ति अतः प्लवङ्गमाः प्रमोदध्वमित्यन्वयः । ननु मनस्संशयं सम्पादयति न निश्चयम् । अतः कथं प्रमोदध्वमित्युक्तिरित्यत आह-बुद्ध्येति । अहं बुद्ध्या निश्चयहेतुभूतान्तःकरणविशेषेण । प्रपश्यामि विजानामि । यथोक्तम्-तृतीयस्कन्धगतस्य "मनो बुद्धिरहंकारश्चित्तमित्यन्तरात्मनः । चतुर्धा दृश्यते भेदो वृत्या लक्षणरूपया ॥ " इति श्लोकस्य तात्पर्यं "बुद्धिरध्यवसानाय संशयं कुरुते मनः । अभिमाने त्वहङ्कारश्चित्तं स्मरणकारणम्" इति स्कान्द इति । अहमहमिति द्विरभिधानं पृथक्पृथग्वयायुक्तम् । समार्कर्षणान्वये सुकरे द्विर्वचनेनाहमेव द्रक्ष्यामि नान्यस्तथाविधोऽस्तीति सूच्यते ।
+
+वैनतेयस्येति । मम या शक्तिः सा मारुतस्य वैनतेयस्य वेति संबन्धः ॥ २३-२४ ॥ वैनतेयस्येति । मम या शक्तिः सा वैनतेयस्य मारुतस्य वेति सम्बन्धः । सुपर्णराजानमिति छान्दसः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वैनतेयस्येति । मम या शक्तिः सा वैनतेयस्य मारुतस्य वेति सम्बन्धः । सुपर्णराजानमिति छान्दसः ॥ ४।६७।२३,२४ ॥
+
+उत्थिता उद्भूता ॥ ४।६७।२५,२६ ॥
+
+न केवलं पराक्रमः किन्तु ज्ञानसम्पत्तिरप्यस्तीत्याह बुद्ध्येति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वैनतेयस्येति । शक्तिः प्लवनसामर्थ्यं वैनतेयादित्रयस्यैव अतः सुपर्णराजानं  
+मारुतं वा ऋते विना प्लुतं मां यत्प्राणिमात्रमनुव्रजेत् तद्भूतमुत्पन्नं न  
+प्रपश्यामि । सार्धश्लोक एकान्वयी ॥ ४।६७।२३,२४ ॥
+
+निमेषेति । निरालम्बनं शून्यमम्बरं घनात् उत्थिता विद्युदिव  
+निमेषान्तरमात्रेण निपतिष्यामि व्याप्स्यामीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1285,6 +1770,11 @@ rocketing from a black-cloud in a trice? [4-67-24]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Within the mere space of an eyelash-twinkling (_nimeṣāntaramātreṇa_), I shall suddenly descend (_sahasā nipatiṣyāmi_) through the supportless sky (_nirālambanam ambaram_), like lightning flashing forth from a cloud (_ghanād vidyud ivotthitā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विद्युदुपमया शैघ्येण बहुदेशव्याप्तिर्ध्वन्यते ।
 </details>
 </details>
 
@@ -1346,6 +1836,17 @@ Vishnu who in those days easily paced the triad of worlds just in three paces...
 
 “For as I leap across the ocean (_plavamānasya sāgaram_), my form shall become (_bhaviṣyati hi me rūpam_) like that of Viṣṇu when He strode His three strides (_viṣṇoḥ prakramamāṇasya tadā trīn vikramān iva_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदा त्रिविक्रमावतारकाले ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भविष्यतीति । तदा बलिराज्यप्राप्तिसमये त्रीन् विक्रमान् लोकान्  
+प्रक्रममाणस्य विष्णोः रूपमिव मे रूपं भविष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1404,6 +1905,19 @@ hence, rejoice yourselves... [4-67-26]
 
 “And by my intellect I clearly foresee (_buddhyā cāhaṃ prapaśyāmi_), and so too does the prompting of my heart [tell] me (_manaśceṣṭā ca me tathā_): I shall behold Vaidehī (_ahaṃ drakṣyāmi vaidehīm_)—rejoice, O leapers (_pramodadhvaṃ plavaṅgamāḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऽसतां हि संदेहपदेषु वस्तुषु प्रमाणमन्तःकरणप्रवृत्तयःऽ इति न्यायेनाह—बुद्धयेति । निश्चयात्मकान्तःकरणेनेत्यर्थः । तथा मे मनश्चेष्टा मनोव्यापारोऽनुमानरूपः । किं पश्यसि किंविषया च ते मनश्चेष्टेत्यत्राह—द्रक्ष्यामीति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बुद्ध्येति । अहं वैदेहीं द्रक्ष्यामि इति  
+बुद्ध्यानिश्चयात्मकान्तःकरणवृत्त्याहं प्रपश्यामि निश्चिनोमि । तत्र  
+हेतुः-- तथा निश्चयजनिका मे मनश्चेष्टा मनसो ऽतीवप्रसादो ऽस्तीत्यर्थः, अतः  
+प्रमोदध्वम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1456,6 +1970,21 @@ traverse ten-thousand yojana-s at a stretch... that is my certitude... [4-67-27]
 
 “Equal to the Wind in impetuous speed (_mārutasya samo vege_) and equal to Garuḍa in swiftness (_garuḍasya samo jave_), I could go ten thousand _yojanas_ (_ayutaṃ yojanānāṃ tu gamiṣyāmi_)—such is my conviction (_iti me matiḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तस्येति । ज्ञाति शब्दोऽत्र बन्धुमात्रपरः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मारुतस्येति । वेगे मारुतस्य समः, अहमिति शेषः । अमितबलपराक्रमशाली हनुमान् वस्तुतः स्वोक्तविशेषणविशिष्टो ऽपि दुःखसागरमग्नवानरवाहिनीसन्तोषार्थमेतादृशान्यौद्धत्यवचनान्युक्तवान् ऽप्रहृष्टा हरयस्तत्र समुदैक्षन्त विस्मिताःऽ इति वचनात् "ज्ञातीनां विपुलः शोकस्त्वया तात प्रणाशितः" इति जाम्बवद्वचनाच्चेत्यवगन्तव्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मारुतस्येति । योजनानामयुतमहं गमिष्यामि इति मे मतिर्निश्चयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1466,6 +1995,15 @@ traverse ten-thousand yojana-s at a stretch... that is my certitude... [4-67-27]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Maithil lady will I find,-- 
+Thus speaks mine own prophetic mind,--
+
+And cast in hideous ruin down 
+The shattered walls of Lanká's town.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1516,6 +2054,30 @@ to other monkeys. [4-67-28]
 
 “Having overpowered by force (_vikramya_) even Indra with his thunderbolt (_vāsavasya savajrasya_) or the self-born Brahmā (_brahmaṇo vā svayambhuvaḥ_), I could suddenly bring hither the nectar from their very hand (_sahasā hastād amṛtaṃ tad ihānaye_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वासवस्येति । वासवहस्ते स्वर्गिभोग्यममृतं ब्रह्मणो हस्ते च योगिभोग्यममृतम् । तदानयनवचोऽत्युक्त्यलंकारपरम् ।
+
+समुत्क्षिप्य स्वस्थानादुत्पाटनपूर्वकं गृहीत्वा । यद्वा ततः परतोऽपि गच्छेयमित्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सहसा बलेन समुत्क्षिप्य उद्धृत्य गच्छेयम् खे गच्छेयमित्यर्थः ॥ ४।६७।२९,३० ॥
+
+तस्येति । ज्ञातिशब्दो ऽत्र बन्धुमात्रपरः ॥ ४।६७।३१,३२ ॥
+
+कल्याणी रुचिः छाया येषां ते कल्याणरुचयः, हितकाङ्क्षिण इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वासवस्येति । वासवादेः हस्तात् तत्प्रसिद्धममृतमिह आनये आनयनसमर्थो ऽस्मि
+
+लङ्कां समुत्क्षिष्यामि गच्छेयमिति मे मतिर्निश्चयः । अर्धं पृथक् तमिति ।  
+तत्र तस्मिन्समये प्रहृष्टाः हरयस्तं हनूमन्तं विस्मिताः सन्तः समुदैक्षन्त
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1525,6 +2087,12 @@ to other monkeys. [4-67-28]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Still on the chief in rapt surprise 
+The Vánar legions bent their eyes,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1572,6 +2140,11 @@ gladdened.. [4-67-29b]
 
 “—or lifting up Laṅkā itself (_laṅkāṃ vāpi samutkṣipya_), I could carry it off (_gaccheyam_); such is my resolve (_iti me matiḥ_)!” At that best of monkeys thus roaring (_tam evaṃ vānaraśreṣṭhaṃ garjantam_) in boundless radiance (_amitaprabham_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रहृष्टा हरयस्तत्र समुदैक्षन्त विस्मिताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1581,6 +2154,12 @@ gladdened.. [4-67-29b]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And thus again sage Jámbaván 
+Addressed the glorious Hanumán;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1628,6 +2207,11 @@ of his kinsmen, then the king of fly-jumpers Jambavanta is very much gladdened a
 
 —the monkeys there, thrilled with joy (_prahṛṣṭā harayas tatra_), gazed up in wonder (_samudaikṣanta vismitāḥ_); and having heard that speech of his, which destroyed the grief of his kinsmen (_jñātīnāṃ śokanāśanam_)—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । अस्य हनुमतो वचनं श्रुत्वा जाम्बवान् उवाच
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1645,6 +2229,14 @@ Rejoicing that Hanumān has dispelled his kinsmen's grief, Jāmbavān pronounces
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Son of the Wind, thy promise cheers 
+The Vánars' hearts, and calms their fears,
+
+Who, rescued from their dire distress. With prospering vows thy way will bless.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1688,6 +2280,16 @@ out the boundless bother of your kinsmen in its entirety... [4-67-30b, 31a]
 
 —Jāmbavān, lord of leapers (_plavageśvaraḥ_), filled with rapture (_parisaṃhṛṣṭaḥ_), spoke: “O hero, son of Kesarī, O swift one, son of the Wind (_vīra kesariṇaḥ putra vegavan mārutātmaja_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वेगवान्निति संबुद्धिः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह वीरेति । हे वी ज्ञातीनामस्माकं शोकस्त्वया प्रणाशितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1697,6 +2299,15 @@ out the boundless bother of your kinsmen in its entirety... [4-67-30b, 31a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The holy saints their favour lend, 
+And all our chiefs the deed commend
+
+Urging thee forward on thy way; 
+Arise then, and the task assay.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1742,6 +2353,24 @@ purpose of your attainment of the object, they all obsecrate orisons, devoutly..
 
 “The vast grief of your kinsmen (_jñātīnāṃ vipulaḥ śokaḥ_), O dear one, has been destroyed by you (_tvayā tāta praṇāśitaḥ_)! The foremost monkeys assembled here, who desire your welfare (_tava kalyāṇarucayaḥ kapimukhyāḥ samāgatāḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वत्संबन्धिन्यां कल्याणवृद्धौ रुचिरभिलाषो येषां ते । यद्वा तव कल्याणं वाञ्छितारः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कल्याणी रुचिः छाया येषां ते कल्याण रुचयः, हितकाङ्क्षिण इत्यर्थः ।
+
+मङ्गलं मङ्गलानुशासनम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तवेति । कल्याणरुचयः कल्याणसंपादकशोभाविशिष्टाः समाहिताः एकाग्रचित्ताः  
+समागताः कपिमुख्यास्तव अर्थसिद्ध्यर्थं मङ्गलानि करिष्यन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1751,6 +2380,11 @@ purpose of your attainment of the object, they all obsecrate orisons, devoutly..
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thou art our only refuge; we.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1801,6 +2435,16 @@ mission in teaching Seetha, about the relativity of soul-body-supreme, in Sundar
 
 “shall with concentrated minds perform auspicious rites (_maṅgalāny arthasiddhyarthaṃ kariṣyanti samāhitāḥ_) for the accomplishment of the purpose! By the grace of the sages (_ṛṣīṇāṃ ca prasādena_) and with the approval of the monkey elders (_kapivṛddhamatena ca_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वृद्धमतमाशीर्वादः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ऋषीणामिति । ऋष्यादिप्रसादादिना त्वं महार्णवं प्लव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1810,6 +2454,11 @@ mission in teaching Seetha, about the relativity of soul-body-supreme, in Sundar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Our lives and all, depend on thee.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1860,6 +2509,27 @@ breather...'
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “and by the grace of your preceptors (_gurūṇāṃ ca prasādena_), leap across the great ocean (_samplava tvaṃ mahārṇavam_)! And we shall stand upon a single foot (_sthāsyāmaś caikapādena_) until your return (_yāvad āgamanaṃ tava_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तव यावदागमनमेकपादेन स्थास्यामः । त्वरया प्रियं श्रोतुमेकपादेन स्थित्वा तपश्चरिष्याम इत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एकपादेन । अनेन तीव्रे त्वदागमनेन भाव्यमिति सूचयन्तीति सूच्यते । त्वद्गतानि । प्रेमविशेषादुक्तिर्लोके प्राणरूपत्वाद्नुमति वास्तविकीति ज्ञेयम् ।
+
+रामानु०-स्थास्यामश्चैकपादेन । त्वद्गतानि । ततस्तु । नेयं मम । इति पाठक्रमः । अनयोर्मध्ये स वेगवानिति श्लोकः सर्गकरणं च लेखकप्रमाद कृतम् ।  
+नेयमित्यादि । शिलासङ्कटशालिनः शिलातुङ्गप्रदेशभूयिष्ठस्य । समुत्क्षिप्य उद्धृत्य गच्छेयम् खे गच्छेयमित्यर्थः ।  
+शिलासङ्कटशालिनः शिलातुङ्गप्रदेशभूयिष्ठस्य । "सङ्कटो दन्तुरे तुङ्गे" इति स०-मङ्गलान्यर्थसिद्ध्यर्थमिति पाठः । अर्थसिद्ध्यर्थे रामरामासन्दर्शनार्थसिद्ध्यर्थम् । मङ्गलानि मङ्गलहेतून् ॥ ऋषीणां रावणोपद्रुततत्संहारकामानामृषीणाम् । कपिवृद्धाः कपिषु बहुवयस्काः तेषां मतेन तद्रोधितलक्षादिसम्भव्या ।  
+महेन्द्रस्य तन्नामपर्वत स्थाग्रेषु महेन्द्रशिखरेषु वेगं गमिष्यामि तानि महेन्द्रस्य शृङ्गाणि स्थिराणि महान्ति चेत्यन्वयः । महान्ति-
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्थास्याम इति । त्वद्गतानि गमनानि वनौकसां जीवनानि अतः यावत्तवागमनं तावत्  
+एकपादेन स्थास्यामः
 </details>
 </details>
 
@@ -1923,6 +2593,18 @@ Rama who is other who can possibly do so...'
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And the lives of all the forest-dwellers (_sarveṣāṃ jīvanāni vanaukasām_) depend upon you (_tvadgatāni_)!” Then that tiger among monkeys [Hanumān] spoke to those forest-dwellers (_tān uvāca vanaukasaḥ_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्लवने सति मम वेगं न कोऽपि धारयिष्यति । शिलासंकटं शिलासमूहः । अत एव एतानि स्थिराणि शिखराणीत्यन्वयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः जाम्बवद्वचनश्रवणानन्तरं हरिशार्दूलो हनुमान् वनौकस उवाच ।  
+तद्वचनाकारमाह प्लवने सति मे वेगं को ऽपि न धारयिष्यति निवारयितुं समर्थो न  
+भविष्यतीत्यर्थः
 </details>
 </details>
 
@@ -2013,6 +2695,36 @@ kick-start... [4-67-36b, 37a]
 
 **37:** “—peaks of Mahendra, both firm and mighty (_śikharāṇi mahendrasya sthirāṇi ca mahānti ca_), upon which peaks of Mahendra I shall put forth my momentum (_yeṣu vegaṃ gamiṣyāmi mahendraśikhareṣv aham_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धातुनिष्पन्दो धातुसमूहः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वैनतेयस्येति । मम या शक्तिः सा मारुतस्य वैनतेयस्य वेति सम्बन्धः
+
+नेयमित्यादि । शिलासङ्कटशालिनः शिलातुङ्गप्रदेशभूयिष्ठस्य । "सङ्कटो  
+दन्तुरे तुङ्गे विपद्रोगविशेषयोः" इति विश्वः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मङ्गलं मङ्गलानुशासनम् ॥ ४।६७।३४,३५ ॥
+
+शिलासङ्कटशालिनः शिलातुङ्गप्रदेशभूयिष्ठस्य । "सङ्कटो दन्तुरे तुङ्गे" इति निघण्टुः
+
+धातुनिष्यन्दो धातुरसः तेन शोभन्त इति तथोक्तेषु
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतानीति । धातुनिष्पन्दशोभिषु धातुसमूहशोभावत्सु येषु महेन्द्रशिखरेषु अहं  
+गमिष्यामि तानि एतानि शिलासंकटशालिनः शिलासमूहविशिष्टस्य अस्य नगस्य  
+महेन्द्रस्य गिरेः महान्ति शिखराणि स्थिराणि पुष्टाणि अतः इतः प्लवतो मम  
+वेगमेतानि शिखरानि धारयिष्यन्ति । अर्धषट्कमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2094,6 +2806,12 @@ mahendra girim aaruroha || dharmaakuutam- *Thus Hanuma climbs Mt. Mahendra.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then sprang the Wind-God's son the best 
+Of Vánara, on Mahendra's crest.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततस्तु मारुतप्रख्यः स हरिर्मारुतात्मजः ।  
@@ -2114,6 +2832,25 @@ mahendra girim aaruroha || dharmaakuutam- *Thus Hanuma climbs Mt. Mahendra.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “—as I leap a hundred _yojanas_ from here (_plavato dhārayiṣyanti yojanānām itaḥ śatam_)!” Then that monkey, the son of the Wind, resembling the Wind himself (_mārutaprakhyaḥ sa harir mārutātmajaḥ_) and crusher of foes (_arimardanaḥ_), ascended Mahendra, the best of mountains (_āruroha nagaśreṣṭhaṃ mahendram_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मारुतप्रख्यस्तत्सदृशः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०-ऋत इति । सुपर्णराजानमित्यत्र टजभावः छान्दसः ।  
+धातुनिष्यन्दो धातुरसः तेन शोभन्त इति तथोक्तेषु ॥ ३७-४० ॥ सिंहेति । सलिलोत्पीडसङ्कुलं तत्र तत्र निस्सृतानिर्झरसलिलसङ्कुलम् ॥ ४१-४३ ॥ मुमोचेति । सलिलोत्पीडान् सलिलसमूहान् ।  
+स०-पानसंसर्गकर्कशैः पानेन संसर्गे परम्परारतौ कर्कशैः; झामकिः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । मारुतप्रख्यः पवनसदृशो ऽरिमर्दनो हनूमान् पुष्पैर्वृतं  
+सलिलोत्पीडैर्निर्झरैः संकुलं व्याप्तं नगश्रेष्ठं महेन्द्रमारुरोह ।  
+अर्धषट्कमेकान्वयि
 </details>
 </details>
 
@@ -2209,6 +2946,16 @@ where the flights of birds are uproarious, and pent-up rapids are clangourous. [
 
 —inhabited by lions and tigers (_siṃhaśārdūlasahitam_), frequented by rutting elephants (_mattamātaṅgasevitam_), echoing with flocks of impassioned birds (_mattadvijagaṇodghuṣṭam_), and crowded with gushing cascades of water (_salilotpīḍasaṃkulam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सलिलोत्पीडो निर्झरः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सिंहेति । सलिलोत्पीडसङ्कुलं तत्र तत्र निस्सृतनिर्झरसलिलसङ्कुलम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2269,6 +3016,25 @@ grand monkey Hanuma ambled on loftiest and towery crags of such a mountain. [4-6
 
 That mighty one, foremost of monkeys (_sa mahābalaḥ hariśreṣṭhaḥ_), equal in prowess to great Indra (_mahendrasamavikramaḥ_), ranged about (_vicacāra_) upon Mount Mahendra, which was lofty with great peaks (_mahadbhir ucchritaṃ śṛṅgaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मां द्रक्ष्यध्वमित्यन्वयः ।  
+३९ ॥ मृगैः सेवितं शाद्वलं तृणवद्दे-  
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे सप्तषष्टितमः सर्गः ।  
+६७ ॥ शो यस्य ।  
+उच्छ्रितो महाबलो हनूमान्महेन्द्रस्य महद्भिः शृङ्गैर्र्विचाचर शृङ्गाच्छृङ्गान्तरं जगाम ।  
+४४ ॥ पाने संसर्गे च कर्कशैरित्यासक्तैः । गन्धर्वाणां तथात्वं च स्वभावः ।  
+४५ ॥ शैलशृङ्गस्य शिलानामुत्पातः पतनं यस्मिन्सः ।  
+४८ ॥ मनसा जगाम । सस्मारेत्यर्थः ।  
+४९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे सप्तषष्टितमः सर्गः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+महद्भिरिति । उच्छ्रितः उर्ध्वं प्राप्तो हनूमान् महेन्द्रस्य  
+शृङ्गैर्विचचार । शृङ्गेष्वेवोत्प्लुत्योप्लुत्य गच्छतीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2328,6 +3094,12 @@ verse.
 
 Pressed down by that high-souled one with his two feet (_pādābhyāṃ pīḍitas tena mahātmanā_), the great mountain roared aloud (_mahāśailo rarāsa_), like a great rutting elephant struck by a lion (_siṃhābhihato mahān matta iva dvipaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बाहुभ्यामिति । महात्मना तेन हनुमता बाहुभ्यां पीडितो महाशैलः सिंहाभिहतो  
+मत्तो द्विपो गज इव ररास अतिभीतस्ववर्तिसिंहादिनादेन नादितो ऽभूदित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2337,6 +3109,15 @@ Pressed down by that high-souled one with his two feet (_pādābhyāṃ pīḍit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And the great mountain rocked and swayed 
+By that unusual weight dismayed,
+
+As reels an elephant beneath 
+The lion's spring and rending teeth.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2386,6 +3167,17 @@ waterfalls have spouted out of that mountain by the impact of foot-stepping of H
 
 With its masses of rock scattered abroad (_viprakīrṇaśiloccayaḥ_), its deer and elephants terrified (_vitrastamṛgamātaṅgaḥ_), and its great trees violently shaken (_prakampitamahādrumaḥ_), it gushed forth torrents of water (_mumoca salilotpīḍān_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मुमोचेति । सलिलोत्पीडान् सलिलसमूहान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मुमोचेति । विप्रकीर्णाः प्रक्षिप्ताः शिलोच्चयाः पाषाणसमूहा यस्य स  
+महेन्द्राचलः सलिलोत्पीडान् निर्झरान् मुमोच निर्झरा द्रुतं पेतुरित्यर्थः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2405,6 +3197,12 @@ As hissing serpents protrude like banners and frightened sages abandon the quaki
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The shady wood that crowned him shook, 
+The trembling birds the boughs forsook,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2467,6 +3265,40 @@ that colossal mountain is desolated. [4-67-45, 46]
 **45:** By manifold couples of Gandharvas (_nānāgandharvamithunaiḥ_) grown reckless through drinking and amorous dalliance (_pānasaṃsargakarkaśaiḥ_), and by birds flying up (_utpatadbhir vihaṃgaiś ca_), as well as by troops of Vidyādharas (_vidyādharagaṇair api_)—
 
 **46:** —its great plateaus being abandoned (_tyajyamānamahāsānuḥ_), its great serpents driven into hiding [or crushed in their crevices] (_saṃnilīnamahoragaḥ_), that great mountain then had its crags and boulders flying up (_śailaśṛṅgaśilotpātas tadābhūt sa mahāgiriḥ_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पानसंसर्गकर्कशैः पानसंसर्गहढैः । "कर्कशं कठिनं क्रूरं कठोरं निष्ठुरं दृढम्" इत्यमरः । पानप्रवृत्तौ दृढाभिनिवेशौरित्यर्थः ।
+
+पानसंसर्गकर्कशैः पानसंसर्गदृढैः, –परिमाणतः । पूर्यानीति वा । स्थिराणि महेंद्रसहनशक्तिमन्ति । औत्सुक्यातिशयवशेन महेन्द्रस्य शिखराणी व्युक्तिः पुनरिति ज्ञेयम् । शिलासङ्कटशालिनः शिलानां सङ्कटा: उन्नतप्रदेशाः तैः शालन्ते शोभन्त इति ते तथा । "सङ्कटो दन्तुरे तुङ्गे" इति निघण्टुः । सङ्कटं समूहो वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पानसंसर्गकर्कशैः पानसंसर्गदृढैः । "कर्कशं कठिनं क्रूरं कठोरं निष्ठुरं  
+दृढम्" इत्यमरः । पानप्रवृत्तौ दृढाभिनिवेशैरित्यर्थः ॥ ४।६७।४५,४६ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पानसंसर्गकर्कशैः पानसंसर्गदृढैः, पानप्रवृत्तौ दृढाभिनिवेशैरित्यर्थः ॥ ४।६७।४५,४६ ॥
+
+चलशृङ्गशिलोद्घातः चलानां शृङ्गाणां शिलानां च उद्घाता आहतयो यस्मिन् स तथोक्तः ॥ ४।६७।४७,४८ ॥
+
+सार्थहीनः सहायहीनो ऽध्वगः पथिकः इव, अभूदिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नागेति । पानसंसर्गेण मादकरससंबन्धेन कर्कशैः उत्कटचित्तैः गन्धर्वमिथुनैः  
+विहङ्गैश्च विद्याधरगणैश्च त्यज्यमानो महासानुर्यस्य सः  
+शैलशृङ्गशिलानामुत्पातः पतनं यस्मात् स महागिरिरभूत् । अर्धचतुष्यमेकान्वयि  
+॥ ४।६७।४६,४७ ॥
+
+निश्वसद्भिरिति । तदा तस्मिन् काले धरणीधरः स महेन्द्रः निश्वसद्भिः भीत्या  
+निश्वासं प्राप्नुवद्भिः अत एव अर्धनिस्सृतैः कथमिदं जातमिति दर्शनाय  
+निस्सारितोर्ध्वभागैः भुजगैः सपताकः पताकाभिः सहित इव आभाति
 </details>
 </details>
 
@@ -2544,6 +3376,14 @@ And with those serpents hissing (_niḥśvasadbhiḥ_) and half-emerged [from th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And ape and pard and lion fled 
+From brake and lair disquieted. [^gr4_4_67_p2_n1]
+
+[^gr4_4_67_p2_n1]: The Milky Way.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ऋषिभिस्त्राससम्भ्रान्तैस्त्यज्यमानः शिलोच्चयः ।  
@@ -2588,6 +3428,12 @@ forest, as a wilting wayfarer. [4-67-48]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Abandoned by sages bewildered with terror (_ṛṣibhis trāsasambhrāntais tyajyamānaḥ_), that mountain (_śiloccayaḥ_) sank down like a traveller bereft of his caravan in a vast wilderness (_sīdan mahati kāntāre sārthahīna ivādhvagaḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ऋषिभिरिति । त्राससंभ्रान्तैः त्रासहेतुभिरुद्विग्नैः ऋषिभिस्त्यज्यमानः  
+शिश्लोच्चयः पर्वतः महति कान्तारे सार्थहीनो ऽध्वग इव सीदन्नास्त इति शेषः
 </details>
 </details>
 
@@ -2667,6 +3513,56 @@ impulses and making soul is quite staid in speediness, he made head away to Lank
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then that swift one, his spirit concentrated upon his speed (_vegasamāhitātmā_), that foremost hero among monkeys and slayer of hostile heroes (_haripravīraḥ paravīrahantā_), of mighty majesty (_mahānubhāvaḥ_) and high resolve (_manasvī_), having steadied his mind (_manaḥ samādhāya_), went in thought to Laṅkā (_jagāma laṅkāṃ manasā_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उद्धातः समूहः ।  
+४८ ॥ ऋषिभिरिति । सार्थहीनः, अभूदिति शेषः ।  
+४९ ॥ रामानु०-त्यज्यमानः शिलोच्चयः इति पाठः ।  
+४९ ॥ स इति । वेगसमा हितात्मा वेगविषये समर्पितमनाः । मनः समाधाय मनः समाहितं कृत्वा ।  
+५० ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने सप्तषष्टितमः सर्गः ।  
+इत्थं झठारिगुरुवर्यपदारविन्दसेवारसाधिगतसर्वरहस्यबोधः । गोविन्दराजविबुधः प्रमुदे बुधानां कैष्किन्धकाण्डविषयां विततान टीकाम् ॥  
+पानप्रवृत्तौ दृढाभिनिवेशौरित्यर्थः ।  
+४६ ॥ चलशृङ्गशिलोद्घातः चलानां शृङ्गाणां शिलानां च उद्घाता आहतयो यस्मिन् स तथोक्तः ।  
+४८ ॥ सार्थ हीनः सहायहीनोऽध्वगः पथिकः इव, अभूदिति शेषः ।  
+४९ ॥ वेगसमाहितात्मा वेगे गमने सम्यगाहितः अर्पितः आत्मा बुद्धिर्येन । मनः समाधाय मनस्समाधानंकृत्वा ।  
+५० ॥ इति श्रीमत्परमहंसपरिव्राजकाचार्य श्रीनारायणतीर्थशिष्यश्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां सप्तषष्टितमः सर्गः ।  
+महेशतीर्थरचिता रामपादसमर्पिता । किष्किन्धाकाण्डटीकेयं समाप्ता तत्त्वदीपिका ॥  
+टीका-इति श्रीमत्परमहंसपरिव्राजकाचार्यरामचन्द्रानन्दसरस्वतीस्वामिविरचिते श्रीरामायणदीपिकाशिरोमणौ किष्किन्धाकाण्डः समाप्तः ॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे श्रीमद्वाल्मीकीये आदिकाव्ये चतुर्विंशत्सहस्रिकायां  
+संहितायां श्रीमत्किष्किन्धाकाण्डे सप्तषष्टितमः सर्गः ॥ ६७ ॥
+
+स इति । वेगसमाहितात्मा वेगविषये समर्पितमनाः । मनः समाधाय मनः समाहितं  
+कृत्वा
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने सप्तषष्टितमः सर्गः ॥ ६७ ॥
+
+इत्थं शठारिगुरुवर्यपदारविन्द
+
+सेवारसाधिगतसर्वरहस्यबोधः ।
+
+गोविन्धराजविबुधः प्रमुदे बुधानां
+
+कैष्किन्धकाण्डविषयां विततान टीकाम् ॥
+
+॥ इति किष्किन्धाकाण्डः समाप्तः ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वेगसमाहितात्मा वेगे गमने सम्यगाहितः अर्पितः आत्मा बुद्धिर्येन । मनः समाधाय मनस्समाधानं कृत्वा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । वेगे समाहितः दृढीकृतः आत्मा मनो यस्य स वेगवान् महानुभावः  
+अतिप्रभावविशिष्टो हनूमान् मनः समाधाय लङ्कां मनसा जगाम प्राप
 </details>
 </details>
 

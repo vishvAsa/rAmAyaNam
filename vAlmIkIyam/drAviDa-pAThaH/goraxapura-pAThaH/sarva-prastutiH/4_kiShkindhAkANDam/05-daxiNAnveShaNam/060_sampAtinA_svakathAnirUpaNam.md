@@ -41,6 +41,14 @@ After Sampāti bathes and offers water for Jaṭāyus, the monkeys surround him 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then from the flood Sampáti paid 
+Due offerings to his brother's shade.
+
+He bathed him when the rites were done.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः कृतोदकं स्नातं तं गृध्रं हरियूथपाः ।  
@@ -84,6 +92,18 @@ purification. [4-60-1]
 
 Then the monkey troop-leaders (_hariyūthapāḥ_), having surrounded on all sides (_parivārya samantataḥ_) that vulture who had offered the water-libation (_kṛtodakam_) and bathed (_snātam_), sat down upon the pleasant mountain.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । कृतोदकं जटायुर्निमित्तं कृतपारलौकिकक्रियामित्यर्थः गृध्रं परिवार्य उपविष्टा इति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वानरान्प्रति संपातिवचनान्तरं वर्णयितुमाह तत इति । कृतमुदकमुदकक्रिया येन  
+तं स्नातं रम्ये गिरौ स्थितं गृध्रं समन्ततः परिवार्य हरियूथपा उपविष्टाः  
+संस्थिता अभवन्निति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -93,6 +113,11 @@ Then the monkey troop-leaders (_hariyūthapāḥ_), having surrounded on all sid
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And spake again to Báli's son:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -136,6 +161,33 @@ monkeys, again gladly spoke to Angada who sat at his close by. [4-60-2]
 
 Having inspired confidence (_janitapratyayaḥ_), Sampāti, out of joy (_harṣāt_), spoke again to that Aṅgada who was seated near (_upāsīnam_), surrounded by all those monkeys:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जनितप्रत्यय एष्यन्त्यन्वेषका इति निशाकरमुन्युक्तरीत्या रामदूतागमनदर्शनान्निशाकरोक्तपक्षप्ररोहादिदर्शनाच्च निशाकरवचसि विश्वस्तः । हर्षात्पक्षलाभजनितहर्षादात्मानमुपासीनमङ्गदं प्रति पुनरब्रवीत् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तामिति । जनितप्रत्ययः जनितविश्वासो यथा भवति तथाऽब्रवीदिति योजना । वानरदर्शनरूपस्वकार्यतो जनितविश्वास निग्रहे च ।  
+जनितप्रत्ययः । निशाकरमुनिनोक्तप्रकारेण रामदूतवानरागमनदर्शनात् पक्षप्ररोहाच्च निशाकरोक्तार्थे जनितविश्वासः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तमिति । जनितप्रत्ययः जनितविश्वासो यथा भवति तथा ऽब्रवीदिति योजना ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+जनितप्रत्ययः निशाकरमुनिनोक्तप्रकारेण रामदूतवानरागमनदर्शनात् पक्षप्ररोहाच्च निशाकरोक्तार्थे जनितविश्वासः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । हरिभिर्वृतमुपासीनमङ्गदं जनितः उत्पादितः प्रत्ययः अङ्गदादिषु  
+विश्वासो येन स संपातिः पुनरब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -145,6 +197,12 @@ Having inspired confidence (_janitapratyayaḥ_), Sampāti, out of joy (_harṣ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Now listen, Prince, while I relate 
+How first I learned the lady's fate.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -189,6 +247,28 @@ the actuality as to how I came to know about Maithili... [4-60-3]
 
 “Having made silence (_kṛtvā niḥśabdam_), let the monkeys listen to me single-mindedly (_ekāgrāḥ_)! I shall recount the truth (_tathyam_) according as I know Maithilī.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तथ्यं मैथिलीं जानामीति मद्वाक्यं सत्यं यथा भवद्भिः प्रतिपत्तव्यं तथा संकीर्तयिष्यामि ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कृत्वेति । स्ववृत्तान्तकथनं सीतावृत्तान्तकथनोपयुक्तमिति द्योतयितुं यथा जानामि मैथिली स०-भवतां तुसमर्थानामित्यत्र तुशब्देन स्वयं समर्थानां तत्रापि रामानुगृहीतानां दुष्करं नेति विशेषं द्योतयति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कृत्वेति । स्ववृत्तान्तकथनं सीतावृत्तान्तकथनोपयुक्तमिति द्योतयितुं यथा जानामि मैथिलीमित्युक्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह कृत्वेति । हे हरयः मैथिलीं यथा जानामि तथा तथ्यं  
+संकीर्तयिष्यामि । अतः निःशब्दं शब्दनिवृत्तिं कृत्वा एकाग्राः सन्तो मम  
+मत्तः शृण्वन्तु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -198,6 +278,12 @@ the actuality as to how I came to know about Maithili... [4-60-3]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Burnt by the sun's resistless might 
+I fell and lay on Vindhya's height.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -245,6 +331,12 @@ sunrays completely burned my wings and limbs scorching in sun's heat... [4-60-4]
 
 “Long ago, O sinless one (_anagha_), I fell upon the peak of this Vindhya (_asya vindhyasya śikhare_), my limbs encompassed by the heat of the sun (_sūryatāpaparītāṅgaḥ_), scorched by the sun&#x27;s rays (_nirdagdhaḥ sūryaraśmibhiḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्संकीर्तनाकारमाह अस्येत्यादिभिः । सूर्यतापपरीताङ्गः सूर्यकिरणतापयुक्तः  
+अत एव सूर्यरश्मिभिर्निर्दग्धो ऽहमस्य विन्ध्यस्य शिखरे पतितो ऽस्मि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -254,6 +346,15 @@ sunrays completely burned my wings and limbs scorching in sun's heat... [4-60-4]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Seven nights in deadly swoon I passed, 
+But struggling life returned at last.
+
+Around I bent my wondering view, 
+But every spot was strange and new.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -297,6 +398,19 @@ recognise anything in the least, as I was helpless and frantic... [4-60-5]
 
 “Having regained consciousness (_labdhasaṃjñaḥ_) after six nights (_ṣaḍrātrāt_), helpless and as though reeling (_vihvalann iva_), looking toward all the directions, I did not recognize anything at all (_nābhijānāmi kiṃcana_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अस्येति । निर्दग्धः निर्दग्धपक्षः । विवशः शरीरपारवश्ययुक्तः । विह्वलन् दीनः । इवशब्दो वाक्यालङ्कारे ॥ ४।६०।४,५ ॥
+
+ततस्त्विति । सागरान् सागरम् । मतिः प्रत्यभिज्ञा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लब्धेति । षण्मासादूर्ध्वलब्धसंज्ञः विवशः स्ववशरहितो ऽहं विह्वलन्नेव दिशो  
+वीक्षमाणश्च सन् किञ्चन नाभिजानामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -306,6 +420,12 @@ recognise anything in the least, as I was helpless and frantic... [4-60-5]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I scanned the sea with eager ken, 
+And rock and brook and lake and glen,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -349,6 +469,20 @@ forests, I could regain senses... [4-60-6]
 
 “Then, having surveyed (_nirīkṣya_) the oceans, mountains, all the rivers, and lakes, and the forests and regions (_pradeśāṃś ca_), recollection came [to me] (_matir āgatā_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ततस्त्विति । सागरान् सागरम् । मतिः प्रत्यभिज्ञा ।
+
+रामानु०-ततस्तु सागरानित्यत्र सागरमित्यर्थः । विन्ध्यप्रदेशपतितस्य सकलसागरदर्शनस्य अनुपपन्नत्वात् । मतिः प्रत्यभिज्ञा ।  
+हृष्टेति । निश्चयः, अभूदिति शेषः ।  
+तामेवाह-हृष्टपक्षीति । निश्चितः निश्चितवान् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततो ऽनन्तरं सागरादीन् वीक्ष्य मतिर्विवेक आगता
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -366,6 +500,18 @@ Recognizing Mount Vindhya on the southern ocean's shore, Sampāti recalls the sa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I saw gay trees their branches wave, 
+And creepers mantling o'er the cave.
+
+I heard the wild birds' joyous song, 
+And waters as they foamed along,
+
+And knew the lovely hill must be 
+Mount Vindhya by the southern sea.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -409,6 +555,17 @@ ocean... [4-60-7]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Thronged with flocks of joyful birds (_hṛṣṭapakṣigaṇākīrṇaḥ_), possessing caves, hollows, and peaks (_kandarodarakūṭavān_), on the shore of the southern ocean (_dakṣiṇasyodadhes tīre_)—`This is Vindhya,&#x27; so it was ascertained [by me] (_niścitaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कंदराप्युदरे यस्य स चासौ कूटवान् । शृङ्गवानित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदाकारमाह हृष्टेति । कन्दरा एव उदरं यस्य स एव कूटवानिति कर्मधारयः । अयं  
+विन्ध्यः इति निश्चितः मयेति शेषः
 </details>
 </details>
 
@@ -462,6 +619,23 @@ Nishaakara which was reverenced even by gods. [4-60-8]
 
 “And here there was a sacred hermitage (_āśramaṃ puṇyam_), well-honored even by the gods (_surair api supūjitam_), wherein dwelt the sage named Niśākara of fierce austerity (_ugratapāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यस्मिन्नाश्रमे उग्रतपाभवदिति संधिरार्षः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भवत् अभवत् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आसीदिति । यस्मिन् निशाकरो नाम ऋषिः उग्रतपाः अभवत् तदिदं पुण्यमाश्रमं  
+सुरैरपि सुपूजितमासीत् । दीर्घं आर्षः, असिद्धत्वाभावज्ञापनाद्वा,  
+आगमशास्त्रस्यानित्यत्वादडभावो वा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -471,6 +645,24 @@ Nishaakara which was reverenced even by gods. [4-60-8]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Revered by heavenly beings, stood 
+Near where I lay, a sacred wood,
+
+Where great Nis'akar dwelt of yore 
+And pains of awful penance bore.
+
+Eight thousand seasons winged their flight 
+Over the toiling anchorite--
+
+Upon that hill my days were spent,-- 
+And then to heaven the hermit went.
+
+At last, with long and hard assay, 
+Down from that height I made my way,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -515,6 +707,30 @@ departure of that probity knowing sage Nishakara to heaven. [4-60-9]
 
 “While I have been dwelling (_vasato mama_) on this mountain, eight thousand years (_aṣṭau varṣasahasrāṇi_) [have passed] since Niśākara, knower of righteousness (_dharmajñe_), went to heaven (_svargate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निशाकरे ऋषौ स्वर्गते तेन विनात्र गिरौ वसतो ममाष्टौ वर्षसहस्राणि गतानीति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वर्षसहस्राणि, मित्युक्तम् ।  
+अष्टाविति । निशाकरे स्वर्गते तेन ऋषिणा विना अस्मिन् गिरौ वसतो मम अष्टौ वर्षसहस्राणि, व्यतीतानीति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तामेवाह हृष्टपक्षीति । निश्चितः निश्चितवान् ॥ ४।६०।७,८ ॥
+
+अष्टाविति । निशाकरे स्वर्गते तेन ऋषिणा विना अस्मिन् गिरौ वसतो मम अष्टौ वर्षसहस्राणि, व्यतीतानीति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अष्टाविति । निशाकरे स्वर्गते सति अस्मिन् गिरौ तेन ऋषिणा विना वसतो मम  
+अष्टौ वर्षसहस्राणि व्यतीतानीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -524,6 +740,15 @@ departure of that probity knowing sage Nishakara to heaven. [4-60-9]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And wandered through the mountain pass 
+Rough with the spikes of Darbha grass.
+
+I with my misery worn, and faint 
+Was eager to behold the saint:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -573,6 +798,27 @@ up and became thorny for a wingless eagle perching almost on its belly.
 
 “And having descended (_avatīrya_) slowly with difficulty (_kṛcchreṇa_) from the rugged summit of Vindhya (_vindhyāgrāt viṣamāt_), I came again with pain to the earth covered with sharp _darbha_-grass (_tīkṣṇadarbhāṃ vasumatīm_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ तत्स्थितिकालिकीं तद्दर्शनप्रवृत्तिमाह - अवतीर्येति । तीक्ष्णदर्भां तीक्ष्णाग्रा दर्भा यस्याम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ऋषेरवस्थानकाले मम पतना नन्तरम् ऋषिदर्शनप्रकारमाह-अवतीर्येत्यादि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऋषेरवस्थानकाले मम पतनानन्तरम् ऋषिदर्शनप्रकारमाह अवतीर्येत्यादि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मुनिसंगमप्रकारं बोधयितुं पूर्ववृत्तमाह अवतीर्येत्यादिभिः ।  
+विषमाद्विन्ध्याग्रादवतीर्य वसुमतीं पृथ्वीं पुनरागतो ऽस्मीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -582,6 +828,15 @@ up and became thorny for a wingless eagle perching almost on its belly.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For often with Jatáyus I 
+Had sought his home in days gone by.
+
+As nearer to the grove I drew 
+The breeze with cooling fragrance blew,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -625,6 +880,27 @@ and Jataayu approached that sage for many a time in earlier times... [4-60-11]
 
 “Desirous of beholding that sage (_tam ṛṣiṃ draṣṭukāmaḥ_), I approached with great pain (_duḥkhenābhyāgato bhṛśam_); for he had been visited (_adhigataḥ_) many times (_bahuśaḥ_) by Jaṭāyus and by me.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तमृषिं द्रष्टुकामोऽस्मि । द्रष्टुकामोऽभूवमित्यर्थः । अत एव दुःखेन तदभ्याशमभ्यागतः । ननु तद्वासोऽत्रेति त्वया कथं ज्ञातमत आह - जटायुषेति । अधिगतः प्राप्तः । सेवित इत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दर्शने निमित्तमाह-जटायुषेति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दर्शने निमित्तमाह जटायुषेति । बहुश इत्यनेन पूर्वपरिचितः सूच्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । स ऋषिः जटायुषा मया च बहुशो ऽधिगतः पूर्वं प्राप्तः अतः  
+दुःखेनाभ्यागतो ऽहं तमृषिं द्रष्टुकामा समवलोकनेच्छुरस्मि आसम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -642,6 +918,15 @@ Waiting at the foot of a tree in the fragrant, ever-blossoming hermitage, Sampā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And not a tree that was not fair, 
+With richest flower and fruit was there.
+
+With anxious heart a while I stayed 
+Beneath the trees' delightful shade,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -687,6 +972,17 @@ and no tree is fruitless, whatsoever it is... [4-60-12]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “In the vicinity of his hermitage-ground (_tasyāśramapadābhyāśe_) blew fragrant breezes (_vātāḥ sugandhinaḥ_); not a single tree was seen unblossomed (_apuṣpitaḥ_) or fruitless (_aphalo vā_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गन्धे ज्ञेयम् । एतेन कथमनियत्वं कमीरमेणाभिः सिरः स्कः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदाश्रमचिह्नान्याह तस्येति । आश्रमपदस्य श्रमनिवर्तकस्थानस्य अभ्याशे  
+निकटे वाता ववुः अपुष्पितः अफलो वा कश्चिद्रृक्षो न दृश्यते
 </details>
 </details>
 
@@ -741,6 +1037,12 @@ waited there desirous to see that godly Nishaakara... [4-60-13]
 
 “And having approached the sacred hermitage, resting at the root of a tree (_vṛkṣamūlam upāśritaḥ_), desirous of beholding [him], I awaited (_pratīkṣe_) the reverend Niśākara.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपेत्येति । निशाकरं द्रष्टुकामो ऽहमाश्रममुपेत्य वृक्षमूलमुपाश्रितः सन्  
+प्रतीक्षे प्रत्यैक्षे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -750,6 +1052,12 @@ waited there desirous to see that godly Nishaakara... [4-60-13]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Aud soon the holy hermit, bright 
+With fervent penance, came in sight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -797,6 +1105,19 @@ his holy bath, an unassailable sage irradiating the ambience with his radiance..
 
 “Then I beheld (_paśyāmi_) at a distance (_dūrastham_) the sage of blazing splendor (_jvalitatejasam_), having performed his ablutions (_kṛtābhiṣekam_), unassailable (_durdharṣam_), returning facing north (_udāṅmukham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उदङ्मुखमुपावृत्तं समुद्रे स्नात्वोदङ्मुखतया प्रत्यावृत्तम् ।
+
+तस्य स्वसेवायोग्यत्वप्रदर्शनाय तिर्यग्योनिसैव्यत्वं तपोमहिमजं दर्शयति - तमृक्षा इति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । कृताभिषेकं कृतस्नानम् उदद्मुखमुपावृतमागच्छन्तं दूरस्थमृषिं  
+पश्यामि अपश्यम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -806,6 +1127,15 @@ his holy bath, an unassailable sage irradiating the ambience with his radiance..
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Behind him bears and lions, tame 
+As those who know their feeder, came,
+
+And tigers, deer, and snakes pursued 
+His steps, a wondrous multitude,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -853,6 +1183,11 @@ at his heel, as with living beings following a donor, or all-donating Brahma... 
 
 “Bears, _sṛmara_-deer, tigers, lions, and various reptiles (_nānāsarīsṛpāḥ_) approached surrounding him, as living beings [surround] a giver (_dātāraṃ prāṇino yathā_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । तमागच्छन्तमृषिं प्राणिनो दातारमिव ऋक्षादयः परिवार्य उपगच्छन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -862,6 +1197,12 @@ at his heel, as with living beings following a donor, or all-donating Brahma... 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And turned obeisant when the sage 
+Had reached his shady hermitage.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -907,6 +1248,29 @@ hermitage, retraced their steps and went away... [4-60-16]
 
 “Then, knowing the sage to have arrived (_prāptam ṛṣiṃ jñātvā_), those creatures departed (_yayuḥ_), just as an entire army together with its ministers (_sāmātyakaṃ balam_) [departs] when the king has entered [his inner apartments].
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पृष्ठा प्रबलः, तथापि भवतां रामलक्ष्मणसहायत्वेनैव समर्थानां सुकर एवेति भावः ।  
+२७ ॥ कालसङ्गः कालविलम्बः । सज्जन्तेऽलसा भवन्ति ।  
+२८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्ड एकोनषष्टितमः सर्गः ।  
+५९ ॥ तत इति ।  
+३ ॥ सूर्यरश्मिभिर्निर्दग्धः, अतएव विवशः । षड्रात्रात्परं लब्धसंज्ञः । विह्वलनिव परमार्त एव सन् ।  
+१५ ॥ प्राप्तमाश्रममागतम् ।  
+ते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तमिति । धातारं पोषकम् । ययुः प्रापुः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततो ऽनन्तरं प्राप्तं स्वाश्रम इति शेषः । ऋषिं ज्ञात्वा राजनि  
+प्रविष्टे अन्तःपुरं गते सति सामात्यकम् अमात्यसहितं बलं सैन्यमिव तानि  
+सत्त्वानि ययुः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -924,6 +1288,15 @@ Re-emerging from his hermitage after a moment, Niśākara barely recognizes the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then came Nis'ákar to my side 
+And looked with wondering eyes, and cried:
+
+'I knew thee not, so dire a change 
+Has made thy form and feature strange.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -968,6 +1341,12 @@ he again came out in a moment and asked about the objective of my visit... [4-60
 
 “The sage, pleased upon seeing me, entered the hermitage again; and having come out (_nirgamya_) after just a moment (_muhūrtamātrāt_), he then inquired after my purpose (_kāryam apṛcchata_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ऋषिरिति । ऋषिस्तु मां दृष्ट्वा तुष्टः पुनराश्रमं प्रविष्टश्च  
+मुहुर्तमात्रात् ततः आश्रमात् निर्गम्य कार्यं मम हिंसनहेतुमपृच्छत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -977,6 +1356,12 @@ he again came out in a moment and asked about the objective of my visit... [4-60
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where are thy glossy feathers? where 
+The rapid wings that cleft the air?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1021,6 +1406,36 @@ Thus, the sage started to talk to me... [4-60-18]
 
 `O gentle one (_saumya_), seeing the disfigurement of your feathers (_vaikalyatāṃ romṇāṃ te_), [you] are not recognized (_nāvagamyate_); these two wings are burnt by fire (_agnidagdhāv imau pakṣau_), and the vital powers (_prāṇāś cāpi_) remain in your frail body (_śarīrake_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गतानीति शेषः ॥ ९-१७ ॥ सौम्येति । विकल एव वैकल्यम् । चातुर्वर्ण्या दित्वात् स्वार्थे ष्यञ् । तस्य भावो वैकल्यता । त्रणिता सञ्जातव्रणा । ते नावगम्यत इत्यत्र त इति भिन्नं पदम् । हे सौम्य ! ते रोम्णां वैकल्यतां दृष्ट्वा नावगम्यते, स्वरूपमिति शेषः । रोमविकलत्वहेतुः अग्निदग्धाविति । द्दश्येते बहुशा इत्यनेन पूर्वपरिचितः सूच्यते ॥ ११-१४ ॥ तमिति । धातारं पोषकम् । यधुः प्रापुः ॥ १५-१७ ॥ हे सौम्य ! ते रोम्णां वैकल्यतां विकलत्वं दृष्ट्वा नावगम्यते, योग्यतया शोभनत्वं सो--सुगन्धिनः गन्ध एषामस्ति ते गन्धिनः । शोभनाश्च ते गन्धिनश्चेति विग्रहः । पराहतम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमत्किष्किन्धाकाण्डे  
+षष्टितमः सर्गः ॥ ६० ॥
+
+सौम्येति । विकल एव वैकल्यम् । चातुर्वर्ण्यादित्वात् स्वार्थे ष्यञ् ।  
+तस्य भावो वैकल्यता । व्रणिता सञ्जातव्रणा । ते नावगम्यत इत्यत्र त इति  
+भिन्नं पदम् । हे सौम्य ते रोम्णां वैकल्यतां दृष्ट्वा नावगम्यते,  
+स्वरूपमिति शेषः । रोमविकलत्वहेतुः अग्निदग्धाविति दृश्येते इति शेषः ।  
+व्रणितेत्यत्र दृश्यत इति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+हे सौम्य ते रोम्णां वैकल्यतां विकलत्वं दृष्ट्वा नावगम्यते, त्वत्स्वरूपमिति शेषः । रोमविकलत्वे हेतुः अग्निदग्धाविति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रश्नाकारमाह सौम्येति । हे सौम्य ते तव रोम्णां वैकल्यतामभावं  
+दृष्ट्वा नावगम्यते प्रत्यभिज्ञायते भवानिति शेषः । वैकल्यताकारणमनुमिनोति  
+इमौ तव पक्षौ अग्निदग्धौ अग्निदग्धाविव अत एव शरीरके अल्पशरीरे विद्यमानाः  
+प्राणाश्चकारेण विक्रमादयो ऽपि अग्निदग्धप्रायाः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1030,6 +1445,15 @@ Thus, the sage started to talk to me... [4-60-18]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Two vulture brothers once I knew: 
+Each form at will could they endue.
+
+They of the vulture race were kings, 
+And flew with Mátaris'va's wings.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1068,6 +1492,17 @@ in your speed to Wind-god and form-changers by your wish... [4-60-19]
 
 `Two vultures were seen before by me (_dṛṣṭapūrvau me_), equal to the Wind-god in speed (_mātariśvasamau jave_), kings of the vultures, brothers able to assume any form at will (_kāmarūpiṇau_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यथाकथंचित् तं ज्ञात्वा आह गृध्राविति । जवे वेगे मातरिश्वसमौ वायुसदृशौ  
+गृध्राणां राजानौ भ्रातरौ मे मम दृष्टपूर्वौ द्वौ गृध्रौ मानुषं रूपमास्थाय  
+गृहीत्वा मम चरणौ गृह्णीताम् । हे संपाते यस्य तव जटायुरनुजः स  
+ज्येष्ठस्त्वम् अवितो मया ज्ञातः । श्लोकद्वयमेकान्वयि ॥ ४।६०।१९,२० ॥
+
+किमिति । किं ते व्याधिसमुत्थानं केनचित् दण्डो वा ऽयं धृतः । ननु द्वयमपि  
+नास्तीत्यत आह तव पक्षयोः पतनं कथम् इति पृच्छतो मे सर्वं कारणजातमाख्याहि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1077,6 +1512,15 @@ in your speed to Wind-god and form-changers by your wish... [4-60-19]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In human shape they loved to greet 
+Their hermit friend, and clasp his feet,
+
+The younger was Jatáyus, thou 
+The elder whom I gaze on now.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1130,6 +1574,12 @@ touch my feet taking up human forms... [4-60-20]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Say, has disease or foeman's hate 
+Reduced thee from thy high estate?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1188,6 +1638,28 @@ any scourge imposed on you, if so, who is he... tell me all who am inquiring int
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 `What is the origin of your ailment (_vyādhisamutthānam_)? How came the falling of your wings (_pakṣayoḥ patanam_)? Or by whom was this punishment inflicted (_daṇḍo vāyaṃ dhṛtaḥ kena_)? Tell everything to me who ask (_pṛcchataḥ_)!&#x27;
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे षष्टितमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने षष्टितमः सर्गः ॥ ६० ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां षष्टितमः सर्गः ॥ ६० ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ किष्किन्धाकाण्डे  
+षष्टितमः सर्गः
 </details>
 </details>
 

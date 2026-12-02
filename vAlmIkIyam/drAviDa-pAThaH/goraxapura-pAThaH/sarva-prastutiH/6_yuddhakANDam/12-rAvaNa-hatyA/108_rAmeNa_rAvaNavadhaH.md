@@ -39,6 +39,15 @@ Rejoicing, Rāvaṇa's charioteer urges forward the demon king's war-chariot—v
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 1–2)</summary>
+
+Then Mátali to Ráma cried: 
+'Let other arms the day decide.
+
+Why wilt thou strive with useless toil 
+And see his might thy efforts foil?
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथ संस्मारयामास मातली राघवं तदा ।  
@@ -140,6 +149,15 @@ yoked with supremely endowed steeds (_parama-sampannair vājibhiḥ_) wearing go
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Launch at the foe thy dart whose fire 
+Was kindled by the Almighty Sire.'
+
+He ceased: and Raghu's son obeyed: 
+Upon his string the hero laid
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः संस्मारितो रामस्तेन वाक्येन मातलेः ।  
@@ -170,6 +188,14 @@ seeming to swallow the very sky (_grasantam iva cākāśam_) and making the eart
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+An arrow, like a snake that hissed. Whose fiery flight had never missed:
+
+The arrow Saint Agastya gave 
+And blessed the chieftain's life to save
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -212,6 +238,15 @@ earlier in the battle-field and which looked like a hissing serpent.
 
 swiftly the charioteer urged on that chariot of Rāvaṇa. Charging headlong with a mighty roar (_svanavantam_) and bearing a great standard (_mahā-dhvajam_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्मा एनं प्रति ।
+
+ब्रह्मदत्तं ब्रह्मणेन्द्राय दत्तम् । इन्द्रेणागस्त्यद्वारा रामाय दत्तम् ।
+
+ब्रह्मदत्तशब्दस्योक्त एवार्थः स्पष्टीक्रियते-ब्रह्मणेत्यादि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -221,6 +256,15 @@ swiftly the charioteer urged on that chariot of Rāvaṇa. Charging headlong wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+That dart the Eternal Father made 
+The Monarch of the Gods to aid;
+
+By Brahmá's self on him bestowed 
+When forth to fight Lord Indra rode.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -270,6 +314,21 @@ the king of men (_nara-rājaḥ_) beheld that chariot of the king of _rākṣasa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 6–16)</summary>
+
+'Twas feathered with the rushing wind; 
+The glowing sun and fire combined
+
+To the keen point their splendour lent; 
+The shaft, ethereal element,
+
+By Meru's hill and Mandar, pride 
+Of mountains, had its weight supplied.
+
+He laid it on the twisted cord, 
+He turned the point at Lanká's lord,
+</details>
+
 <details><summary>मूलम्</summary>
 
 यस्य वाजेषु पवनः फले पावकभास्करौ ।  
@@ -311,6 +370,11 @@ In its heaviness were Mounts Meru and Mandara. Its shaft was made of ether.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 blazing like an aerial palace (_vimānam_) of solar effulgence in the sky, dense with lightning-like pennants (_taḍit-patākā-gahanam_), and displaying the sheen of Indra’s rainbow (_darśitendrāyudha-prabham_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्य बाणस्य ब्रह्मानुग्रहवैशिष्ट्यमाह-यस्येति । वाजेषु वेगसाधनपक्षेषु । तत्र तत्र पवनादीनामधिदेवतात्वेनावस्थानं बोध्यम् । शरीरं मध्यभाग आकाशमयम् । आसमन्तात्काशते प्रकाशते इत्याकाशो ब्रह्मा भगवान्भूताकाशो वा । तेन व्याप्तिसामर्थ्यम्, पवनवत्त्वेन गतिसामर्थ्यम्, पावकादिमत्त्वेन दुःसहत्वम्, तर्हि लघुः स्यात्तत्राह-गौरवे इति ।
 </details>
 </details>
 
@@ -388,6 +452,13 @@ elephants and horses.
 **7:** Beholding that cloud-like chariot of his foe rushing forward and discharging torrents of arrows (_śara-dhārā vimuñcantam_) like a rain-cloud pouring down showers (_dhārā-dharam ivāmbudam_),
 
 **8:** its rumble resembling that of a mountain riven by a thunderbolt (_girer vajrābhimṛṣṭasya dīryataḥ sadṛśa-svanam_), Rāma swiftly twanged his bow, which was curved like the crescent moon (_bāla-candrānataṃ dhanuḥ_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वभूतानां पृथिव्यादीनाम् । तेजसा सारांशेन ।
+
+क्षिप्रकारिणं शीघ्रभेदकारिणम् ।
 </details>
 </details>
 
@@ -485,6 +556,11 @@ demons in the battle-field, possessing a form of Yama the lord of Death and was 
 
 **11:** Therefore maintain utmost vigilance (_apramādam ātiṣṭha_) and drive straight out to meet the enemy’s chariot (_pratyudgaccha_); I wish to scatter it as the wind scatters a rising cloud (_vāyur megham ivotthitam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्वाराणां गोपुराणाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -537,6 +613,11 @@ it.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Unfaltering (_aviklavam_), unagitated (_asambhrāntam_), with steady heart and gaze (_avyagra-hṛdayekṣaṇam_), and with firm control over the play of the reins (_raśmi-saṃcāra-niyatam_), urge the chariot swiftly on!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गरुत्मतो वाजैः पक्षैः ।
 </details>
 </details>
 
@@ -608,6 +689,20 @@ the enemies and bestowing joy to one's own self on his bow.
 **13:** “True (_kāmam_), accustomed as you are to Indra’s chariot (_puraṃdara-rathocitaḥ_), you need no instruction (_na tvaṃ samādheyaḥ_); yet, eager for battle and single-minded (_ekāgraḥ_), I merely remind you and do not presume to teach you (_smāraye tvāṃ na śikṣaye_)!”
 
 **14:** Highly pleased by those words of Rāma, Mātali, the peerless charioteer of the gods (_sura-sārathir uttamaḥ_), urged the chariot onward.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इक्ष्वाकू रामस्तत्पक्षाणां भयनाशनं तमुत्तमेषुमभिमन्त्र्येत्यनेनान्वयः ।
+
+अभिमन्त्र्य ब्रह्मास्त्रविद्यया । वेदो धनुर्वेदस्तेन प्रोक्तो यो मुष्टिदृष्टि-
+
+वस्तुतः शवर्गे सकारस्तृतीयस्तेन त्रय उच्यन्ते । यवर्गे च वकारश्चतुर्थस्तेन चत्वार उच्यन्ते । मिलित्वा सप्तरात्रमित्यर्थः । सप्तरात्रमेव च तयोर्द्वैरथं युद्धमिति वक्ष्यमाणपाद्मकालिकापुराणयोः स्पष्टमिति दिक् ।  
+६९ ॥ तदेवाह-नैव रात्रिमिति ।  
+६६ ॥ तयोर्मध्ये राघवस्य जयमन्वेक्ष्यादृष्ट्वा ससुरवरस्य सारथिरिति । रणे रतो रणरतः, रणरतश्चासौ रामश्च तम् ।  
+६७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे सप्तोत्तरशततमः सर्गः ।  
+एनमनुवर्तसे । एतत्प्रतिभयमनुसरसीत्यर्थः ।  
+९ ॥ नानासमितिदारणमित्यन्वर्थं नाम भगवत्कृतं रामबाणस्य ।
 </details>
 </details>
 
@@ -711,6 +806,12 @@ Then the enraged ten-necked demon, his coppery eyes wide-flaring (_tāmra-visph�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 17–21)</summary>
+
+And swift the limb-dividing dart 
+Pierced the huge chest and cleft the heart,
+</details>
+
 <details><summary>मूलम्</summary>
 
 स वज्र इव दुर्धर्षो वज्रिबाहुविसर्जितः ।  
@@ -746,6 +847,11 @@ irresistible as Yama the lord of Death, fell upon Ravana's chest.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Incensed at that assault (_dharṣaṇāmarṣitaḥ_), Rāma, reinforcing his steadfastness with wrath (_dhairyaṃ roṣeṇa lambhayan_), seized in battle Indra’s bow of supremely mighty impetus (_aindraṃ yudhi śarāsanam_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वज्रिबाहुद्विति । वज्रितुल्यबलरामबाहुविनिःसृत इत्यर्थः । वज्रकवचवद्वामेत्यादि वा । वस्तुतो वज्रिबाहुविसर्जितो वज्र इव दुर्धर्ष इत्यर्थः ।
 </details>
 </details>
 
@@ -798,6 +904,12 @@ tore off the heart of that evil-minded Ravana.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 along with shafts of tremendous velocity gleaming like the rays of the sun (_sūrya-raśmi-sama-prabhān_). Then commenced that great battle (_tad upoḍhaṃ mahad yuddham_) between the two warriors bent on each other’s slaughter (_anyonya-vadha-kāṅkṣiṇoḥ_), facing one another like two proud lions (_dṛptayor iva siṃhayoḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परमायत्तः परमयत्नवान् ।  
+निभृतवद्विनीतवत् ।
 </details>
 </details>
 
@@ -979,6 +1091,15 @@ The rain-god (_devaḥ_) rained blood (_vavarṣa rudhiram_) upon Rāvaṇa’s 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 22–24)</summary>
+
+And dead he fell upon the plain 
+Like Vritra by the Thunderer slain.
+
+The Rákahas host when Rávan fell 
+Sent forth a wild terrific yell,
+</details>
+
 <details><summary>मूलम्</summary>
 
 गतासुर्भीमवेगस्तु नैर्ऋतेन्द्रो महाद्युतिः ।  
@@ -1143,6 +1264,12 @@ Earthquakes shake the ground beneath Rāvaṇa, discolored sunbeams fall like mo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then turned and fled, all hope resigned, 
+Through Lanká's gates, nor looked behind
+</details>
+
 <details><summary>मूलम्</summary>
 
 अर्दिता वानरैर्हृष्टैर्लङ्कामभ्यपतन् भयात् ।  
@@ -1186,6 +1313,11 @@ faces looking miserable and tears flowing down, their supporter having been kill
 
 Wherever Rāvaṇa moved, there the earth trembled (_pracacāla vasuṃdharā_), and the arms of the _rākṣasas_ as they struck seemed held fast (_gṛhītā iva bāhavaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हताश्रयत्वाद्वत आश्रयो येषां तत्त्वात् । बाष्पप्रस्रवणैर्मुखैः करुणैः शोकवद्भिरुपलक्षिताः सन्तो लङ्कामभ्यपतन् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1195,6 +1327,15 @@ Wherever Rāvaṇa moved, there the earth trembled (_pracacāla vasuṃdharā_),
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His voice each joyous Vánar raised, 
+And Ráma, conquering Ráma, praised.
+
+Soft from celestial minstrels came 
+The sound of music and acclaim.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1233,6 +1374,11 @@ and the killing of Ravana in his hands, the monkeys behaved like conquerors.
 
 Coppery, yellow, pale, and white sunbeams (_sūrya-raśmayaḥ_) falling in front of Rāvaṇa appeared like mineral streaks upon a mountain (_parvatasyeva dhātavaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तद्वधम् । तं वधमित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1242,6 +1388,12 @@ Coppery, yellow, pale, and white sunbeams (_sūrya-raśmayaḥ_) falling in fron
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Soft, fresh, and cool, a rising breeze 
+Brought odours from the heavenly trees,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1295,6 +1447,12 @@ Followed by vultures and spewing fire from their mouths (_vamantyo jvalanaṃ mu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And ravishing the sight and smell 
+A wondrous rain of blossoms fell:
+</details>
+
 <details><summary>मूलम्</summary>
 
 निपपातान्तरिक्षाच्च पुष्पवृष्टिस्तदा भुवि ।  
@@ -1341,6 +1499,11 @@ difficult to be accomplished (elsewhere), fell from the heavens to the earth on 
 
 The wind blew adversely (_pratikūlaṃ vavau vāyuḥ_) on the battlefield, tossing up clouds of dust (_pāṃsūn samutkiran_) and blinding the sight (_kurvan dṛṣṭi-vilopanam_) of that king of _rākṣasas_.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दुरावापा आप्तुमशक्या ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1350,6 +1513,12 @@ The wind blew adversely (_pratikūlaṃ vavau vāyuḥ_) on the battlefield, tos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 29–34)</summary>
+
+And voices breathed round Raghu's son: 
+'Champion of Gods, well done, well done.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1392,6 +1561,11 @@ combined with a panegyric in praise of Rama, was distinctly heard in the sky.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Terrible thunderbolts of Indra (_indrāśanayaḥ_) with unbearable roar (_durviṣahya-svarāḥ_) crashed down on all sides upon his army without any rising of rain-clouds (_vinā jaladharodayam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राघवस्तवसंयुक्ता साधुसाध्विति वाग्गगनेऽपि शुश्रुवे ।
 </details>
 </details>
 
@@ -1499,6 +1673,13 @@ Sugreeva, Angada and Vibhishana.
 
 Waging a dreadful quarrel (_kurvantyaḥ kalahaṃ ghoram_), terrible _sārikā_ birds (_sārikāḥ_) with harsh, frightful cries (_dāruṇārutāḥ_) plummeted by the hundreds around his chariot.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राक्षसपुंगवं हत्वा सुग्रीवादिकं सकामं संपूर्णकामं चकार । रावणवधेन रामकार्ये सिद्धे किल तेषां राज्यं शाश्वतं प्रतिष्ठितं भवति ।
+
+मही न चकम्पे । मारुतो न ववौ । क्रूर इति शेषः । ऽमही चकम्पे नहिऽ इति पाठे मारुतो ववौ । सुख इति शेषः । स्थिरप्रभश्चेति । अनेनाश्विनशुक्लनव्म्यां यामावशेषदिन इति बोधितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1551,6 +1732,19 @@ steady light.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 From their flanks his steeds continuously shed sparks of fire (_jaghanebhyaḥ sphuliṅgāḥ_) and from their eyes tears (_netrebhyo &#x27;śrūṇi_), discharging fire and water simultaneously (_tulyam agniṃ ca vāri ca_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रामः स्वजनबलाभिवृतो बभूव । महेन्द्रश्च त्रिदशगणाभिसंवृतो बभूव ।
+
+स्थितिसंधानादीनां विधिविधानं मार्गस्तेनेत्यर्थः । २३ ॥ अभिपेतूस्तान् । प्रदुतराक्षसानित्यर्थः । अत्र युद्धदिवसगणनायां कतकतार्थोंपूर्वं सुवेलारोहणदिने ऽततोऽस्तमगमत्सूर्यः संध्यया प्रतिरञ्जितः । पूर्णचन्द्रप्रदीप्ता च क्षपा समतिवर्तते ॥ ऽ इत्युक्तेस्तद्दिनं चतुर्दशीपूर्णिमान्यतरदिति स्पष्टम् । ततः कृष्णप्रतिपदि युद्धारम्भः, तस्यामेव रात्रौ नागपाशबन्धतद्विमोक्षौ । द्वितीयायां धूम्राक्षवधः । तृतीयायां वज्रदंष्ट्रस्य । चतुर्थ्यामकम्पनस्य । पञ्चम्यां प्रहस्तस्य । षष्ठ्यां रावणभङ्गः । सप्तम्यां कुम्भकर्णवधः । अष्टम्यामतिकायोदेः । नवम्यामिन्द्रजितो ब्रह्मास्त्रप्रयोगः । दशम्यां दिवा निकुम्भवधः, तद्रात्रौ मकराक्षवधः । एकादश्यादित्रयोदश्यन्तदिनत्रयेणेन्द्रजिद्वधः । चतुर्दश्यां मूलबलवधः । अमायां रावणयुद्धारम्भतद्वधाविति पञ्चदशदिनानि सर्वं युद्धमिति । अत्रेदं वक्तव्यम्—केयं कृष्णप्रतिपन्माघकृष्णस्य वा चैत्रकृष्णस्य वा । नाद्यः । चैत्रे पुष्यनक्षत्रेऽयोध्यातो वनं प्रति रामस्य प्रस्थानमिति स्पष्टमयोध्याकाण्डे । चैत्रे पुष्यश्च शुक्लपक्ष एव, तत्रापि नवम्यादिदिनत्रये एवेति स्पष्टमेव ज्योतिर्षादौ । तत्र नवमी रिक्तात्वादभिषेकायोग्या, दशम्येव तु पूर्णत्वाद्योग्या । एवं च चैत्रशुक्लदशम्यां प्रस्थानम् । तत्र माघकृष्णामायां युद्धसमाप्तौ तदुत्तरपञ्चम्यां भरद्वाजाश्रमगमनम् । ऽपूर्णे चतुर्दशे वर्षे पञ्चम्यां लक्ष्मणाग्रजः । भरद्वाजाश्रमं प्राप्य ववन्दे नियतो मुनिम् ॥ ऽ इति वक्ष्यमाणत्वात् ।
+
+तत्र च न चतुर्दशवर्षसमाप्तिरिति भगवतः प्रतिज्ञाहानिः, ऽपूर्णे चतुर्दशवर्षेऽ इत्युक्तेरसङ्गतिश्च । युद्धोत्तरं तावत्कालं लङ्कायामवस्थानस्यालाभाच्च । चैत्रशुक्लपञ्चम्यां तत्रागमनेऽपि पञ्चदिनन्यूनतैवेति तद्वानिस्तदवस्थैव । तदुत्तरद्वितीयदिन एवायोध्याप्रवेशस्य लाभात् । अमान्तमानेन चैत्रकृष्णोत्तरपञ्चम्यां तदाश्रमगतावापि चतुर्दशवर्षतो बहुदिनाधिक्येन चतुर्दशवर्षसमाप्तिदिनेऽयोध्यानागमे मया प्राणा देया इति भरतप्रतिज्ञाहानिः । सा च प्रतिज्ञा चित्रकूट रामसंनिधावित्ययोध्याकाण्डान्ते स्पष्टम् । एतेन चैत्रकृष्णप्रतिपदि युद्धारम्भस्तच्छुक्लप्रतिपदि रावणसंस्कार इति तीर्थोक्तश्चैत्रकृष्णस्येत्यन्योऽपि परास्तः । पूर्णिमान्तमानेन तिथिवद्धद्वादशमासैर्वर्षगणने पञ्चदिनानां न्यूनत्वात् । अमान्तमानेन चैत्रकृष्णग्रहणे बहुदिनाधिक्यम् । सावनमानेन षष्ट्युत्तरत्रिशतदिनैर्वर्षगणने तु तिथिवद्भवर्षात्तत्र षड्दिनाधिक्येन चतुर्दशवर्षाणां चतुरशीत्यहोरात्रवृद्ध्या बहुदिनन्यूनतैव । किं च, महाभारते युधिष्ठिरवनवासे त्रयोदशवर्षमिते किंचित्कालादवार्गेव तेषां प्राकट्ये दुर्योधनेन तदसमाप्तावेषां प्राकट्येन पुनस्तावत्पर्यन्तं पुनरेतैर्वनवासः कर्तव्यो भविष्यतीति भीष्मं प्रत्युक्ते भीष्मवाक्यं विराटपर्वणि—ऽपञ्चमे पञ्चमे वर्षे द्वौ मासावुपजायतः । एषामप्यधिका मासाः पञ्च च द्वादश क्षपाः ॥ त्रयोदशानां वर्षाणामिति मे धीयते मतिः । सर्वे यथावच्चरितं यद्यद्देभिः प्रतिश्रुतम् ॥ एवमेतद्ध्रुवं ज्ञात्वा ततो बीभत्सुरागतः । सर्वे चैव महात्मानः सर्वे धर्मार्थकोविदाः ॥
+
+एषां युधिष्ठिरो राजा कस्माद्धर्मेऽपराध्युः ॥ ऽ इति । एवं चेद्गव्यवहारे तिथिवद्द्वादशमासैरेव वर्षगणनाधिकमासगणना । चोचितैव । एवं चाधिकमासगणनायां धर्माहानौ न्याय्यत्वे च स्थिते कस्माद्रामस्तानुपेक्षेत, भरतो वा तान्न गणयेत् । एवं चामान्तमानेन चतुर्दशी याश्विनकृष्णे पूर्णिमान्तमानेन कार्तिककृष्णे षष्ठ्यां तत्समाप्तिरित्यायाति, अन्यथा चैत्रशुक्लदशम्यामबोद्यारब्धस्य वनवासस्य षष्ठ्यां चतुर्दशवर्षसमाप्तिर्न कथमप्युपपद्यते । तद्गणने त्वेकादशदिनन्यूनषण्मासानां चतुर्दशवर्षेषु वृद्धावुपपद्यत एव सा, तस्माद्वादशसमाप्त्युत्तरं त्रयोदशे किंचिद्व्यतीतेऽरण्यकाण्डोक्तास्मद्रीत्या फाल्गुराष्टम्यां रावणकृतसीतापहारः । ततश्चतुर्दशे किंचिद्व्यतीते रामस्य लङ्कासमीपगमनम् । ऽवर्तते दशमो मासो द्वौ तु शेषौ प्लवंगमऽ इति सीतोक्तिः सावनमानेन स्वहरणदिनतः कालगणनया । तत्र ऽपूर्णचन्द्रप्रदीप्ता चऽ इति रामोक्त्या पौषशुक्लचतुर्दश्यां पूर्णिमायां वा त्रिकूटशिखरप्राप्ती रामस्य । किं च हनूमतो लङ्काप्रवेशोत्तरं सीतादर्शनकाले ऽहिमव्यपायेन च शीतरश्मिरभ्युत्थितो नैकसहस्ररश्मिःऽ इति वाक्येन ऽद्वौ मासौ रक्षितव्यौ मे योऽवधिस्ते मया कृतःऽ इति रावणवाक्येन मार्गशुक्लदशम्युत्तरं हनूमतो लङ्काप्रवेशो दिनद्वयान्तरे लभ्यते इति निरूपितं सुन्दरकाण्डे । ततो मार्गकृष्णेऽष्टम्यां राघवप्रस्थानस्यान्यत्रोक्तत्वेन पौषपौर्णिमात्वमेवोचितं तत्प्राप्तिदिनस्य । ततो दशपञ्चदिनानि सेनानिवेशदूतप्रेषणादिना गतानि । ततो युद्धारम्भः । तत्र तदारभ्य भाद्रश्रावणोभयामान्तं लङ्कापुराद्वहिः सेनयोः संकुलं युद्धम् ।
+
+ततो बहुराक्षसक्षयेण भीता राक्षसा लङ्कां प्रविष्टा इति तद्दिनेऽवहारस्तदुत्तरप्रतिपदि रात्राविन्द्रजित्कृतशरबन्ध इत्यादि । अतएव शरबन्धबद्धराघवदर्शनकाले सीतावाक्यम्- ऽतीर्त्वा सागरमक्षोभ्यं भ्रातरौ गोष्पदे हतौऽ इति । अनेन बहुदिनयुद्धेन बहुषु राक्षसेषु क्षयितेषु कतिपययूथपरूपेऽल्पेऽवशिष्टे सैन्ये तयोः शरबन्ध इति लभ्यते । तथा ऽअयं ते सुमहान्कालः शयानस्य महाबलऽ इति कुम्भकर्णं प्रति रावणोक्त्या सांप्रतन्निद्रायाः षण्मासाधिकत्वप्रतीतेरप्येवमेवोचितम् । निरूपितं चैतत्प्राक्सेतुबन्धादिवृत्तान्तं त्वं न जानीषे इति कुम्भकर्णं प्रति रावणोक्त्या पूर्वमन्त्रकरणोत्तरं मध्ये जागरणाभावस्य प्रतीतेः । किं च शरबन्धनदिनं न कृष्णप्रतिपत् । तस्याः पूर्णिमोत्तरत्वेन संपूर्णरात्रौ चन्द्रसत्तया ऽतस्मिंस्तमसि दारुणेऽ इत्याद्युक्तेरसꣳगंत्यापत्तेः, अतः सा शुक्लप्रतिपद्वाच्या । एवं चामान्तपक्षमात्रं युद्धमित्यस्यात्यन्तमसंगत्यापत्तिः । यत्तु—अमायामेव रावणवध इति, तत्तु न युक्तम् । इन्द्रजिद्वधोत्तरम् ऽअभ्युत्थानं त्वमद्यैव कृष्णपक्षचतुर्दशीम् । कृत्वा निर्याह्यमावास्यां विजयाय बलैर्वृतः ॥ ऽ इति रावणं प्रति सुपार्श्वस्योक्त्या चतुर्दश्यां रावणप्रेषितबलवधोत्तरममायां निर्गतरावणेन रामलक्ष्मणयोर्युद्धे रात्रौ लक्ष्मणस्य शक्तिघातोत्तरं रावणलङ्काप्रवेशस्योक्ततया, ततो लक्ष्मणचिकित्सोत्तरं पुना रामरावणयुद्धस्य वाल्मीकिनैव स्पष्टमुक्ततया तदसंभवात् ।
 </details>
 </details>
 
@@ -1617,6 +1811,19 @@ charming.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Many such terrible and fearsome portents (_samutpātā bhayāvahāḥ_) arose on all sides, foreboding the destruction of Rāvaṇa (_rāvaṇasya vināśāya_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदुत्थापने उक्तस्यातिप्रयासस्य रात्रिमात्रेणासंभवात्, रावणमन्दिरगमनकाले सूर्यप्रभया रावणमन्दिरस्यातिभास्वरत्ववर्णनेन मन्त्रादिना सप्तम्यां युद्धासंभवात्, इन्द्रजितो दिनत्रयेण ऽवधोऽस्य यामषट्केनऽ इत्यस्यासंगतत्वाच्च । एवं च भाद्रपूर्णिमायामेतद्वधः । ऽजघान लक्ष्मणेओऽन्येद्युरतिकायं दशास्यजम् । बबन्धान्येद्युरिन्द्रारिरिंन्द्रास्त्रेण नृपौ कपीन् ॥ हनूमता समानीतो महौषधमहीधरः । तस्यानिलस्पर्शवशात्सर्व एते समुत्थिताः ॥ अन्येद्युः कपिराट् कुम्भं निकुम्भं वायुजोऽवधीत् । तस्यां निशि रघुश्रेष्ठो जघान मकरेक्षणम् ॥ मायासीतावधं चक्रे शक्रजिद्रणमूर्धनि । तेन खिन्नोऽभवद्राम आश्वस्तो लक्ष्मणेन सः ॥ त्रयोदशाहे सौमित्रिस्त्रिदिनं योधयन्बली । जघान शक्रजेतारं रामध्यानेन हेतुना ॥ ऽ अन्येद्युरन्येषु दिवसेषु । अत्रातिकायग्रहणं त्रिशिरोदेवान्तकनरान्तकमहोदरमहापार्श्वोपलक्षणम् । लक्ष्मणग्रहणमङ्गदहनूमत्तोरप्युपलक्षणम् । एवं षड्भिर्दिनैः षण्णां वधः । पूर्वे क्रमेणैव तद्बोधोक्तेः । अन्येद्युः सप्तम्याम्, पर्वतानयनमष्टम्याम्, अन्येद्युर्नवम्याम्, तस्यां निशि नवमीरात्रौ तदन्ते मायासीतावधः । ततो दशमीचतुर्थयाममारभ्य त्रयोदशीचतुर्थयामपर्यन्तमिन्द्रजिद्वधः । ऽततोऽवधीन्मूलबलं चतुर्दश्यां रघूद्वहः । दर्शोऽथ निर्ययौ राजा योद्धुं रामेण संयुगे ॥ चतुरङ्गबलैः सार्धं मन्त्रिभिर्दशकंधरः । छत्रचामरसंयुक्तः सर्वाभरणभूषितः ॥ महारथगतो द्वारादुत्तरान्निर्ययौ बहिः । आगतो रक्षां राजा ब्रह्मघ्नो देवकण्टकः ॥ योद्धुं रघुवरेणेति शुश्रुवे कलहध्वनिः ।
+
+तत्र युद्धं समभवद्वानराणां च रक्षसाम् ॥ रामरावणयोश्चैव तथा सौमित्रिणा सह । शक्तिं चिक्षेप संक्रुद्धः सोऽनुजं प्रति रावणः ॥ वक्षसा धारयामास सौमित्रिस्तां वियद्गताम् । तया स बाध्यमानः सन्पपात धरणीतले ॥ हनूमता जीवितोऽभूदोषध्यानयनात्पुनः । ततः क्रुद्धो महातेजा राघवो राक्षसान्तकः ॥ जघान राक्षसान्सर्वान्छरैः कालान्तकोपमैः । भयात्प्रदुद्राव रणे लङ्कां प्रति निशाचरः ॥ जगद्राममयं पश्यन्निर्वेदात्स्वगृहं विशत् । निकुम्भिलां ततः प्राप्य होमं चक्रे जिगीषया ॥ ध्वंसितं वानरेन्दैस्तदभिचारात्मकं रिपोः । पुनरुत्थाय पौलस्त्यो रामेण सह योधितुम् ॥ दिव्यं स्यन्दनमारुह्य राक्षसैर्निर्ययौ बहिः ॥ ऽ इदं निर्गमनमाश्विनशुक्लप्रतिपदि । ऽततः शतमखो दिव्यं रथं हर्यश्वसंयुतम् । राघवाय स्वसूतेन प्रेषयामास भक्तिमान् ॥ तं तु मातलिनानीतमारुह्य रथसत्तमम् । स्तूयमानः सुरगणैर्युयुधे तेन रक्षसा ॥ ततो युद्धमभूद्घोरं रामरावणयोर्महत् । सप्ताहिकमहोरात्रं शस्त्रास्त्रैरतिभीषणैः ॥ ऽ इति । ततो मातलीरथागमनदिनोत्तरम् । एवं च नवम्यां तद्वधः । तदुक्तं कालिकापुराणे—ऽरामस्यानुग्रहार्थं वै रावणस्य वधाय च । रात्रावेव महादेवी ब्रह्मणा बोधिता पुरा ॥ ततस्तु त्यक्तनिद्रा सा नन्दायामाश्विने सिते । जगाम नगरीं लङ्कां यत्रासीद्राघवः पुरा ॥ ऽ आगत इति शेषः । इदं चागमनं रात्र्यन्ते तदैव मातलीरथागमनम् । ऽतत्र गत्वा महादेवी तदा तौ रामलक्ष्मणौ । युद्धेन योजयामास स्वयमन्तर्हिताम्बिका ॥ राक्षसानां वानराणां जग्ध्वा सा मांसशोणितम् ।
+
+रामरावणयोर्युद्धं सप्ताहं सा न्ययोजयत् ॥ व्यतीते सप्तमे रात्रे नवम्यां रावणं ततः । रामेण घातयामास महामाया जगन्मयी ॥ यावत्तयोः स्वयं देवी युद्धकेलिमुदैक्षत । तावत्तु अष्टरात्राणि सर्वैर्देवैः सुपूजिता ॥ निहते रावणे वीरे नवम्यां सकलैः सुरैः । विशेषपूजां दुर्गायाश्चक्रे लोकपितामहः ॥ ऽ सकलैः सुरैरित्यस्य सहेति शेषः । ऽरामरावणबाणैस्तु युद्धं चावेक्ष्य भीतिदम् । तृतीयायां तु लङ्कायाः पूर्वोत्तरदिशि स्थितम् ॥ स्वातिनक्षत्रयुक्तायां भीतं सुरबलं महत् । शान्त्यर्थं वारयामास देवेन्द्रो वचनाद्धरेः ॥ ऽ शान्त्यर्थं भयशान्त्यर्थम् । ऽततस्तु श्रवणेनाथ दशम्यां चण्डिकां शुभाम् । विसृज्य चक्रे शान्त्यर्थं बलनीराजनं हरिः ॥ ऽ रिपुजनितभयशान्त्यर्थमित्यर्थः । ऽनीराजितबलः शक्रस्तत्र रामं सलक्ष्मणम् । संभाष्य प्रययौ स्वर्गं सह देवैः शचीपतिः ॥ इति वृत्तं पुराकल्पे मनोः स्वायंभुवेऽन्तरे । पुराकल्पे यथा वृत्तं प्रतिकल्पं तथैव तु ॥ प्रवर्तते स्वयं देवी दैत्यानां नाशनाय वै ॥ ऽ स्वायंभुवमन्वन्तररूपे पुराकल्पे इत्यर्थः । प्रतिकल्पम् । प्रतिमन्वन्तरमित्यर्थः । जलप्लवसामान्येन तत्रापि कल्पव्यवहारात् । ऽप्रतिकल्पं भवेद्रामो रावणश्चापि राक्षसः । तथैव जायते युद्धं तथैव त्रिदशागमः ॥ एवं रामसहस्राणि रावणानां तथैव च । भवितव्यानि भूतानि तेषु देवी प्रवर्तते ॥ तां पूजन्ति सुराः सर्वे बलं नीराजयन्ति च । तथैव च नराः सर्वे कुर्युः पूजां यथाविधि ॥ बलनीराजनं राजा कुर्याद्वलविवृद्धये ॥ ऽ इति ।
+
+इयं च ब्रह्मबोधिता महादेव्यग्नौ प्रविष्टा सीतैव भगवच्छक्तिरूपेति प्रतिभाति, अतएव ब्रह्मवैवर्ते प्रथमेऽशविभागे प्रतिकल्पं विष्णोश्चरितं कीदृशमिति नारदप्रश्ने ब्रह्मवाक्यम्—ऽस एव भगवान्नूनं प्रतिमन्वन्तरं मुने । वधाय दुष्टदैत्यानां भूमिभारकृतां भुवि ॥ कलिद्वापरयोः संधौ भविष्यति न संशयः । प्रतिकल्पं त्वेवमेव भविष्यति न संशयः ॥ ऽ इति । ऽसहस्रकृत्वो रामोऽपि भविता ब्रह्मणो दिनेऽ इति ब्रह्मवैवर्ते प्रथमविभागस्थे राधां प्रति कृष्णवाक्ये । दिने इति जातावेकवचनम् । दिनेष्वित्यर्थः । पूर्वं प्रतिमन्वन्तरमित्युक्तेः । प्रतिचतुर्युगं रामावतार इति तु न युक्तम्, चतुर्विंशतितमचतुर्युग्यां रामावतारस्याष्टाविंशतितमचतुर्युग्यां कृष्णावतारस्य हरिवंशे पुराणान्तरे च प्रसिद्धत्वादिति दिक् । आग्नेवेश्यरामायणमिति प्रसिद्धग्रन्थे तु—ऽरामः पञ्चदशे वर्षे षड्वर्षामपि मैथिलीम् । उपयेमे त्वयोध्यायां द्वादशाब्दानुवास सः ॥ सप्तविंशतिमे वर्षे वनवासमकल्पयत् । अष्टादश तु वर्षाणि सीतायास्तु तदाभवन् ॥ त्रिरात्रमुदकाहारश्चतुर्थेऽह्नि फलाशनः । पञ्चमे चित्रकूटे तु रामो वासमकारयत् ॥ अथ त्रयोदशे वर्षे पञ्चवट्यां महामनाः । रामो विरूपयामास घोरां शूर्पणखां वने ॥ ततो माघे सिताष्टम्यां मुहूर्ते वृन्दसंज्ञके । राघवाभ्यां विना सीतां जहार दशकंधरः ॥ ऽ ऽमाघे शुक्लचतुर्दश्याम्ऽ इति पाठान्तरम् । ऽमार्गशुक्लदशम्यां तु वसन्तीं रावणालये । संपातिर्दशमे मासे आचख्यौ वानरेषु ताम् ॥ एकादश्यां महेन्द्राग्रात्पुप्लुवे शतयोजनम् । तद्रात्रिशेषे सीताया दर्शनं हि हनूमतः ॥
+
+द्वादश्यां शिंशपावृक्षे हनूमान्पर्यवस्थितः । तस्यां निशायां सीताया विश्वासालापसत्कथाः ॥ अक्षादिभिस्त्रयोदश्यां ततो युद्धमवर्तत । वधो ह्यक्षकुमारस्य वनविध्वंसनं तथा ॥ ब्रह्मास्त्रेण चतुर्दश्यां बद्धः शक्रजिता कपिः । वह्निना पुच्छयुक्तेन लङ्काया दहनं तथा ॥ पौर्णमास्यां महेन्द्राद्रौ पुनरागमनं कपेः । मार्गासितप्रतिपदः पञ्चभिः पथि वासरैः ॥ पुनरागम्य षष्ठेऽह्नि ध्वस्तं मधुवनं च तैः । सप्तम्यां प्रत्यभिज्ञानदानं शुद्धिनिवेदनम् ॥ अष्टम्युत्तरफल्गुन्यां मुहूर्ते विजयाभिधे । मध्यं प्राप्ते सहस्रांशौ प्रस्थानं राघवस्य तु ॥ वासरे सप्तमेऽम्भोधौ स्कन्धावारनिवेशनम् । पौषशुक्लप्रतिपदस्तृतीया यावदम्बुधेः ॥ उपस्थानं ससैन्यस्य राघवस्य बभूव ह । विभीषणश्चतुर्थ्यां वै रामेण सह संगतः ॥ समुद्रतरणार्थाय पञ्चम्यां मन्त्रौद्गमः । प्रायोपवेशनं चक्रे रामो दिनचतुष्टयम् ॥ समुद्रवरलाभश्च सेतूपायप्रकीर्तनम् । सेतोर्दशम्यामारम्भस्त्रयोदश्यां समापनम् ॥ चतुर्दश्यां सुवेलाग्रे रामः सैन्यं न्यवेशयत् । पौर्णमास्या द्वितीयान्तं त्रिदिनैः सैन्यतारणम् ॥ तृतीयाया दशम्यन्तं मन्त्रो गुल्मनिवेशने । शुकसारणयोः सैन्याप्तिरेकादशीदिने ॥ माघे सितायां द्वादश्यां सैन्यसंख्या कृता तु वै । सारणेन कपीनां तु सारासारोपवर्णनम् ॥ त्रयोदश्याद्यमां यावल्लङ्कायां दिवसैस्त्रिभिः । रावणः सैन्यसंख्यानं रणायोत्साहनं तथा ॥ ययावथाङ्गदो दौत्यं माघशुक्लादिवासरे । माघशुक्लद्वितीयादिदिनैः सप्तभिरेव तु ॥ रक्षसां वानराणां च युद्धमासीत्सुदारुणम् ।
 </details>
 </details>
 
@@ -1694,6 +1901,11 @@ on the battle-field by his own people and the army shone like Indra the lord of 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 For Rāma, however, gentle and auspicious omens (_nimittāni saumyāni ca śivāni ca_) heralding victory (_jaya-śaṃsīni_) manifested themselves on every side.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+माघशुक्लनवम्यां तु रात्राविन्द्रजिता रणे ॥ रामलक्ष्मणयोर्नागपाशैर्बन्धो बभूव ह । नागपाशविमोक्षार्थं दशम्यां गरुडोऽभ्यगात् ॥ अत्रावहारः कथितो दशम्यादिदिनद्वयम् । द्वादश्यामाञ्जनेयेन धूम्राक्षस्य वधः कृतः ॥ त्रयोदश्यां तु तेनैव निहतोऽकम्पनो रणे । माघशुक्लचतुर्दश्या यावत्कृष्णादिवासरम् ॥ त्रिदिनेन प्रहस्तस्य नीलेन विहितो वधः । माघासितद्वितीयायाश्चतुर्थ्यन्तं त्रिभिर्दिनैः ॥ रामेण तुमुले युद्धे रावणो द्रावितो रणात् । पञ्चम्यास्त्वष्टमी यावद्रावणेन प्रबोधितः ॥ कुम्भकर्णः समुत्तस्थावत्रायुद्धं चतुर्दिनम् । कुम्भकर्णो दिनैः षड्भिर्नवम्यास्तु चतुर्दशीम् ॥ रामेण निहतो युद्धे बहुवानरभक्षकः । अमावास्यादिने शोकादवहारो बभूव ह ॥ फाल्गुनादिप्रतिपदश्चतुर्थ्यन्तदिनैस्ततः । नरान्तकप्रभृतयो निहताः पञ्च राक्षसाः ॥ पञ्चम्याः सप्तमी यावदतिकायवधस्त्यहात् । अष्टम्या द्वादशी यावन्निहतौ दिनपञ्चकात् ॥ निकुम्भकुम्भावूर्ध्वं तु मकराक्षश्चतुर्दिनैः । फाल्गुनस्य द्वितीयायां कृष्णे शक्रजिता जितम् ॥ तृतीयायास्तु सप्तम्यां हरयः पञ्चवासरात् । ओषध्यानयने व्यग्रास्तदासीदवहारकः ॥ तत्र त्रयोदशीं यावद्दिनैः षड्भिस्तु शक्रजित् । लक्ष्मणेन हतो युद्धे विघ्नितोऽभिचरन्क्रमात् ॥ चतुर्दश्यां दशग्रीवो रणदीक्षाविधिक्रमात् । अमावास्यां ययौ वीरो
 </details>
 </details>
 

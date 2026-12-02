@@ -53,6 +53,11 @@ _________________
 
 Hearing that most wondrous account of Agastya (_tad adbhutatamaṃ vākyaṃ śrutvāgastyasya_), Rāghava, moved by deep reverence and astonishment (_gauravād vismayāc caiva_), proceeded to question him again (_punaḥ praṣṭuṃ pracakrame_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदित्यादि ॥ गौरवात् सर्वज्ञः सर्ववक्तेति संभावनया ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -87,6 +92,16 @@ _________________
 
 “O Blessed Lord, that awesome forest where King Śveta of Vidarbha practiced austerity (_tad vanaṃ ghoraṃ tapas tapyati yatra saḥ śveto vaidarbhako rājā_)—how could it be devoid of beasts and birds (_kathaṃ syād amṛga-dvijam_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्र स तपस्तप्यति तद्वनं कथममृगद्विजम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स यत्र तप्यति तद्वनं कथममृगद्विजम् ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -120,6 +135,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And how did that king enter such a desolate forest, forsaken by men (_tad vanaṃ sa kathaṃ rājā śūnyaṃ manuja-varjitam_), in order to perform austerity (_tapaś cartuṃ praviṣṭaḥ_)? I wish to hear this in truth (_śrotum icchāmi tattvataḥ_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तादृशं तद्वनं तपश्चर्तुं चरितुं प्रविष्टः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कथं तादृशं तद्वनं तपश्चर्तुं चरितुं प्रविष्टः ॥ ३-४ ॥
 </details>
 </details>
 
@@ -189,6 +214,16 @@ _________________
 
 “Of old in the Kṛta age, O Rāma, lived the sovereign Manu, wielder of the rod of justice (_purā kṛtayuge rāma manur daṇḍadharaḥ prabhuḥ_); his great son was Ikṣvāku, delight of his lineage (_tasya putro mahān āsīd ikṣvākuḥ kula-nandanaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दण्डधरो राजा प्रभुर्वर्णाश्रमविभाग तद्धर्मप्रवर्तनाधिकृतः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दण्डधरो राजा प्रभुः वर्णाश्रमविभागतद्धर्मप्रवर्तनाधिकृतः ॥ ५-७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -222,6 +257,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Installing that eldest son, unconquerable upon earth, in the kingdom (_taṃ putraṃ pūrvakaṃ rājye nikṣipya bhuvi durjayam_), he said to him: ‘Become the founder of the royal lineages upon earth!’ (_pṛthivyāṃ rāja-vaṃśānāṃ bhava kartety uvāca ha_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दण्डेन क्षत्रियसहजधर्मभूतेन शिक्षणेन । अकारणे च दण्डं मा पातयेति शेषः ।
 </details>
 </details>
 
@@ -299,6 +339,11 @@ _________________
 
 “‘I am pleased with you, O supremely noble one; without doubt you shall be the founder (_prīto ’smi paramodāra tvaṃ kartā ’si na saṃśayaḥ_). Protect your subjects with the rod of justice (_daṇḍena ca prajā rakṣa_), and never inflict punishment without cause (_mā ca daṇḍam akāraṇe_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दण्डेन चेति । क्षत्रियसहजधर्मभूतेन । अकारणे दण्डं मा पातयेतिशेषः ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -332,6 +377,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Whatever punishment is brought down upon human offenders (_aparādhiṣu yo daṇḍaḥ pātyate mānaveṣu vai_), that punishment, when discharged according to sacred ordinance (_sa daṇḍo vidhivan muktaḥ_), conducts a king to heaven (_svargaṃ nayati pārthivam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु परपीडावहो दण्डः कथं कर्तुं युक्तस्तत्राह—अपराधिष्विति । विधिवद्यथाशास्त्रम् । यथापराधं मुक्तः । प्रवर्तित इत्यर्थः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ननु कथं परपीडावहो दण्डो युक्तः कर्तुमिति तत्राह – अपराधिष्वित्यादि । विधिवद्यथाशास्त्रं यथापराधं । मुक्तः प्रवर्तित इत्यर्थः ॥ ९-१० ॥
 </details>
 </details>
 
@@ -401,6 +456,11 @@ _________________
 
 “Having thus instructed his son at length (_iti taṃ bahu sandiśya_), Manu, joyfully composed in yogic absorption (_samādhinā ... hṛṣṭaḥ_), departed to heaven, the eternal world of Brahmā (_jagāma tridivaṃ ... brahmalokaṃ sanātanam_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समाधिना योगेन ॥ ११-१२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -438,6 +498,21 @@ _________________
 
 “When he had departed to heaven (_prayāte tridivaṃ tasmin_), Ikṣvāku of boundless splendor grew absorbed in thought (_ikṣvākur amitaprabhaḥ ... cintāparo ’bhavat_), reflecting, ‘How shall I beget sons?’ (_janayiṣye kathaṃ putrān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चयिष्यत इत्यर्थः ।  
+१९ ॥ स्वशरीरमेव भगवदाज्ञया नित्योपस्थितमाहारं कुर्वि करोमि ।  
+२० ॥ तदेवाह—क्षयं नाभ्येतीति ।  
+२१ ॥ कृच्छ्रभूतस्य कृच्छ्रं प्राप्तस्य । दृग्गोचरो मां कृच्छ्राद्विमोक्षयेत्यर्थः । ननु कथमहमगस्त्य इति त्वयावगतस्तत्राह—अन्येषामिति । कुम्भयोनिं द्विजमृते भयादन्येषामत्र निर्मानुषे गतिर्नास्ति, अतस्त्वमगस्त्य इति निर्णीतमिति भावः ।  
+२३ ॥ नन्वेत्तदानस्यानदानत्वाभावात्कथं पुनरेतद्दानेऽपि दुःखमोक्षस्तत्राह— इदमिति । अस्य सर्वदत्वादेतद्दानं सर्वदानात्मकमिति भावः ।  
+२४ ॥ तस्माद्यदिदं प्रयच्छामि तत्सर्वान्कामान्सर्वभोगांश्च प्रयच्छामीति जानीहि । तारणे तारणनिमित्तम् ।  
+२६ ॥ मया प्रतिगृहीते । तत्सुकृतबलादिति शेषः । ननाश ह । पुनर्भक्षणाय नोपस्थितोऽभूदित्यर्थः ।  
+२७ ॥ प्रमुदितः क्षुत्पिपासारहिततयातिसंतोषं प्राप्तः ।  
+२८ ॥ तस्मिन्निमित्ते स्वेतारणरूपे निमित्ते ।  
+२९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डेऽष्टसप्ततितमः सर्गः ।  
+७८ ॥ अथ रामेण वनस्य निर्जनत्वहेतुप्रश्ने तद्वर्णनम्—तदिति । गौरवात्सर्वज्ञः । सर्ववक्ता परमगुरुरिति संभावनयेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -472,6 +547,11 @@ _________________
 
 “Through various multiform pious rites (_karmabhir bahurūpaiś ca tais taiḥ_), that righteous son of Manu begot a hundred sons resembling the sons of the gods (_manusutaḥ sutān janayāmāsa dharmātmā śataṃ devasutopamān_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बहुरूपैरिति । यज्ञदानतपोलक्षणेरित्यर्थः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -505,6 +585,13 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “The youngest of them all, O dear Rāghava (_teṣām avarajas tāta sarveṣāṃ raghunandana_), was foolish and devoid of learning (_mūḍhaś cākṛta-vidyaś ca_) and would not wait upon his elder brothers (_na śuśrūṣati pūrvajān_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्वजाः ज्येष्ठाः ॥ १४ ॥
+
+दण्ड इत्याख्याकरणं पितुः सर्वज्ञत्वात् अन्वर्थतावसायपूर्वकमित्याह-अवश्यमित्यादि ॥ १५-१६ ॥
 </details>
 </details>
 
@@ -615,6 +702,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “That Daṇḍa became king there upon the lovely mountain slopes (_sa daṇḍas tatra rājābhūd ramye parvata-rodhasi_), and he founded a peerless, supreme city (_puraṃ cāpratimaṃ rāma nyaveśayad anuttamam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पर्वतरोधसि पर्वततटप्रान्ते ॥ १७-२० ॥
 </details>
 </details>
 

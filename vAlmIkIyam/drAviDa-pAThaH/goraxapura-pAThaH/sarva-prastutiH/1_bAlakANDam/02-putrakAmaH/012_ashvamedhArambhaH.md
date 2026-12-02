@@ -40,6 +40,24 @@ which the ministers are ordered to supply forthwith. This chapter is almost a re
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Then after a long while, when the charming spring had appeared on the earth, the king conceived the desire of celebrating the sacrifice.
+</details>
+
+<details><summary>Griffith</summary>
+
+The Dewy Season came and went;
+The spring returned again:
+Then would the king, with mind intent,
+His sacrifice ordain. [^gr1_1_11_p1_n1]
+
+[^gr1_1_11_p1_n1]: The Hindu year is divided into six seasons of two months each, spring, summer, rains, autumn, winter, and dews.
+
+He came to Rishyas'ring, and bowed 
+To him of look divine,
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः काले बहुतिथे कस्मिंश्चित् सुमनोहरे ।  
@@ -74,6 +92,43 @@ ritual. [1-12-1]
 
 Please refer to endnote for Indian seasons and months for vasanta / spring season.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं दशरथः सर्वकामसमृद्धो ऽपि पुत्रालाभसन्तप्तस्तन्मूलानि पापानि  
+स्वाधिकारानुरूपेणाश्वमेधेन विना न विनश्यन्तीति मन्वानः "सर्वं पाप्पानं  
+तरति तरति ब्रह्महत्यां यो ऽश्वमेधेन यजते" इति श्रुत्या "राजसार्वभौमो  
+ऽश्वमेधेन यजेत" इति स्मृत्या च विहितमश्वमेधं यष्टुं सङ्कल्प्य  
+तदानीमुद्बुद्धसंस्कारेण सुमन्त्रेणोदीरितवचनाज्जामात्रुपलालनव्याजेन  
+शान्तया सह ऋश्यशृङ्गमानीय प्राप्तकाले पूर्वं सङ्कल्पितमश्वमेधं  
+कर्तुमारभतेत्याह ततः काल इत्यादि । ततः ऋश्यशृङ्गानयनानन्तरं , बहुतिथे  
+अनल्पे काले गते । सङ्ख्यासञ्ज्ञाद्बहुशब्दात् पूरणार्थे डटि  
+"बहुपूगगणसङ्घस्य तिथुक्" इति तिथुगागमः । कस्मिंश्चित्  
+मलिम्लुचत्वादिदोषरहिततया विलक्षणे, सुमनोहरे पौर्णमास्याः  
+कालत्वेनातिमनोज्ञे, वसन्ते समनुप्राप्ते प्रारब्धे, चैत्र्यां  
+पौर्णमास्यामित्यर्थः । राज्ञो दशरथस्य यष्टुं साङ्ग्रहणीमिष्टिं कर्तुं  
+मनः मनोरथः अभूत् । "चैत्र्यां पौर्णमास्यां प्रातरश्वमेधेन यक्ष्ये इति  
+सङ्कल्प्य साङ्ग्रहण्येष्ट्या यजते" इति स्मरणात्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । ततः ऋश्यशृङ्गानयनानन्तरम् । काले बहुतिथे अनल्पे, गत इति शेषः । सुमनोहरे मलिम्लुचत्वादिदोषरहिते । मनो ऽभवत् मनोगतं प्रवृत्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अश्वमेधोपक्रममाह तत इत्यादिभिः । ततः ऋष्यशृङ्गस्य पुरप्राप्त्यनन्तरं  
+बहुतिथे अल्पभिन्ने काले । गते सतीति शेषः । सुमनोहरे  
+दोषोपद्रवादिराहित्येन समुचिततिथ्यादिप्राप्तत्वेन रमणीये  
+कस्मिंश्चिद्विलक्षणे वसन्ते समनुप्राप्ते सति राज्ञो दशरथस्य मनो यष्टुं  
+यागं कर्तुमभवत् प्रावर्तत
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवमानीतादृश्यशृङ्गात् पुत्रप्राप्तौ निश्चितायां तस्याश्च तदसाधारणफलकपुत्रकामेष्टिसाध्यत्वात्तत्फलस्य च पापप्रतिबन्धे प्रतिबन्धस्यावश्यकत्वात् ऽ सर्वं पाप्मानं तरति तरति ब्रह्महत्यां यो ऽश्वमेधेन यजते" इति श्रुतेः सार्वभौमाधिकारिकाश्वमेधेनैव तस्य सार्वभौमस्य सर्वपापनिवृत्तेस्साध्यत्वात् ऋश्यशृङ्गप्रसङ्गात् प्रागेव च सामान्यतस्तत्तत्प्रकृतेस्संक्षिप्तत्वाच्च प्रथमं प्रथमसङ्कल्पिताश्वमेधेन यजनप्रवृत्तिः--ततः काल इत्यादि । बहुतिथेबहूनां पूरणो बहुतिथः । ऽतस्य पुरणेऽ इति ढट्, तस्मन् परे ऽबहुपूगणऽ इत्यादिनाङ्गस्य तिथुगागमः बहुकाल इति यावत् । अतीत इति शेषः । कस्मिंश्चिद्वसन्त इति योजना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -85,6 +140,19 @@ Please refer to endnote for Indian seasons and months for vasanta / spring seaso
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then bowing down the head before the Vipra effulgent like a celestial, he appointed him to undertake the ceremony, for the purpose of obtaining offspring to perpetuate his line.
+
+Then that Brāhmaṇa said to the lord of the earth, the king, So be it!
+</details>
+
+<details><summary>Griffith</summary>
+
+And bade him aid his offering vowed 
+For heirs, to save his line.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -143,6 +211,34 @@ Thereupon, bowing his head in reverence to that twice-born sage of celestial eff
 
 Both **Śiromaṇi** and **Govindarāja** observe that at the _ṛtvig-varaṇa_ (formal selection of priests) for the _Sāṃgrahaṇī iṣṭi_, Daśaratha bows his head and first appoints the divinely effulgent Ṛṣyaśṛṅga to the supreme supervisory office of _Brahmā_ (_prathamam ṛṣyaśṛṅgaṃ brahmatvena vṛtavān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत इति । देववर्णिनं देववर्चसम् । कुलस्य संतानार्थं कुलाविच्छेदस्वरूपप्रयोजनमुद्दिश्य तेन स्वर्गार्थं च । यज्ञाय यज्ञार्थम् । विप्रमृष्यशृङ्गम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ साङ्ग्रहणीमिष्टिं कर्तुमृत्विग्वरणे प्राप्ते प्रथममृश्यशृङ्गं  
+ब्रह्मत्वेन वृतवानित्याह ततः प्रसाद्येति । देववर्णिनं देववर्चसम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ततः प्रसाद्येति । देववर्णिनम्, देववर्चसम् । सन्तानार्थम् अविच्छेदार्थम् । विप्रमृश्यशृङ्गम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः यागानुकूलमनस्कत्वानन्तरं देववर्णिनं दिव्यतेजसं तं विप्रम्  
+ऋष्यशृङ्गं शिरसा प्रणम्य कुलस्य सन्तानार्थमेव यज्ञाय यज्ञं प्रवर्तयितुं  
+वरयामास ब्रह्मत्वेन स्वीचकार । चशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+देववर्णिनंदेवतेजसम् । सन्तानार्थं यज्ञायेति । सन्तानप्रयोजनमुद्दिश्य तच्छेषतया अश्वमेधयज्ञार्थमित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -156,6 +252,20 @@ Both **Śiromaṇi** and **Govindarāja** observe that at the _ṛtvig-varaṇa_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Get order the necessary provisions procured, free the horse set, and prepare a sacrificial ground on the north bank of the Sarayū.
+</details>
+
+<details><summary>Griffith</summary>
+
+Nor would the youth his aid deny: 
+He spake the monarch fair,
+
+And prayed him for that rite so high 
+All requisites prepare.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -215,6 +325,13 @@ let the ritual place be decided on the northern banks of Sarayu River...." [1-12
 
 And that sage replied “So be it!” to the King, lord of the earth: “Let the sacrificial requisites be gathered for you (_sambhārāḥ sambhriyantāṃ te_), and let the sacrificial steed be loosed (_turagaś ca vimucyatām_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तथेति । स ऋष्यशृङ्गः वसुधाधिपं सार्वभौमं राजानं दशरथं तथा यागानुकूलमिति  
+वक्ष्यमाणं वचः उवाच । वचनमेवाह सम्भाराः सम्भ्रियन्तामित्यादि ।  
+अर्थस्तुपूर्ववत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -230,6 +347,29 @@ And that sage replied “So be it!” to the King, lord of the earth: “Let the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then the king spoke to Sumantra, saying, O Sumantra, do you summon speedily Brāhmaṇas versed in the Vedas and priests professing the Vedānta philosophy, Suyajña, and Vāmadeva, and Jābāli, and Kaśyapa, and the priest Vasiṣṭha, together with other excellent twice-born ones.
+</details>
+
+<details><summary>Griffith</summary>
+
+The king to wise Sumantra cried 
+Who stood aye ready near;
+
+'Go summon quick each holy guide, 
+To counsel and to hear.'
+
+Obedient to his lord's behest 
+Away Sumantra sped,
+
+And brought Vas'ishtha and the rest, 
+In Scripture deeply read.
+
+Suyajna, Vámadeva came, 
+Jávali, Kas'yap's son,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -291,6 +431,63 @@ as other Vedic Brahmans that are there, they all be invited swiftly..." [1-12-4,
 
 On _sumantrāvāhaya kṣipram ṛtvijaḥ_, **Govindarāja** cites the Śrauta injunction _apadātīn ṛtvijaḥ samāvahanty ā subrahmaṇyāyāḥ_: royal officers must go to the home of each chosen priest (the _Adhvaryu_, _Brahmā_, _Hotṛ_, _Udgātṛ_, and their assistants up to the _Subrahmaṇya_) and convey them to the king’s palace mounted on elephants, horses, or chariots—never on foot (_apadātīn_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आवाहय मत्समीपं प्रापय ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ "अपदातीनृत्विजः समावहन्त्यासुब्रह्मण्यायाः" इति  
+विहितमध्वर्युप्रभृतिवरणमाह ततो राजेत्यादिना । अस्याः श्रुतेरयमर्थः तस्य  
+तस्य गृहे गत्वा सोमप्रवाकवृतानध्वर्युब्रह्महोतृ़नाग्नीध्रं च  
+हस्त्यश्वादिकमारोप्य राजगृहमानयन्ति राजपुरुषाः । अनन्तरायाममावास्यायां  
+पूर्ववृता एव ते
+
+सञ्ज्ञानेष्ट्यर्थं पुनर्व्रियन्ते । अथ वैशाख्यां पौर्णमास्यां  
+प्राजापत्यर्षभपश्वर्थं पूर्ववत् सोमप्रवाकवृतौ मैत्रावरुणप्रतिप्रस्थातारौ  
+हस्त्यादिकमारोप्यानयन्ति राजपुरुषाः । अनन्तरायाममावास्यायां तथैव  
+वृतमुद्गातारं हस्त्यादिभिरानयन्ति । अथागामिनि वसन्ते पञ्चदश्यां  
+हस्त्यादिभिः प्रस्तोतारमानयन्ति । त्रैधातवीयार्थं यत्र  
+दीक्षारम्भस्तद्दिवसादूर्ध्वं तृतीयादिष्वहस्वन्वहमितरानष्टावृत्विजो  
+हस्त्यादिकमारोप्यानयन्ति ब्राह्मणाच्छंसिनमच्छावाकं नेष्टारं प्रतिहर्तारं  
+ग्रावस्तुतं पोतारम् उन्नेतारं सुब्रह्मण्यमिति सोमार्थम् ।  
+एवमासुब्रह्मण्याह्वानादपदातीनृत्विज आवहन्तीति । एवं क्रमेण कर्त्तव्यानि  
+ऋत्विग्वरणानि कार्यकरत्वात्सङ्ग्रहेण दर्शयति सुमन्त्रावाहयेति । आवाहय  
+आनय । ऋतौ यजन्तीति ऋत्विजः । ब्रह्मवादिनः वेदपाठकान्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । आवाहय मत्समीपं प्रापय । ऋतौ यजन्तीत्र्यृत्विजः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः ऋष्याज्ञापनानन्तरं राजा दशरथो मन्ित्रसत्तमं सुमन्त्रं  
+वाक्यमब्रवीत् । वाक्यमेवाह हे सुमन्त्र ब्रह्मवादिनो वेदज्ञान् ऋत्विजः  
+क्षिप्रं शीघ्रमावाहय मत्समीपं प्रापय
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ततो राजा ऽब्रवीत् सूतं ब्राह्मणान् वेदपारगान् ।
+
+सुमन्त्रावाहय क्षिप्रमृत्विजो ब्रह्मवादिनः ॥ ४ ॥
+
+ततो राजा सूतमब्रवीत् । किमब्रवीदित्यतः--ब्राह्मणेत्यादि । हे सुमन्त्र, ब्राह्मणान् वेदपारगान् ऋत्विगादीश्च आवाहयेति ॥ १।१२।३,४ ॥
+
+॥ १।१२।५,६ ॥ सुयज्ञं वामदेवं च जाबालिमथ काश्यपम् ।
+
+पुरोहितं वसिष्ठं च ये चाप्यन्ये द्विजातयः ॥ ५ ॥
+
+ततस्सुमन्त्रस्त्वरितं गत्वा त्वरितविक्रमः ।
+
+समानयत् स तान् सर्वान् समर्थान् वेदपारगान् ॥ ६ ॥
+
+ततः सुमन्त्र इत्यादिर्गतार्थः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -310,6 +507,17 @@ Sumantra swiftly brings Vasiṣṭha and all the Veda-knowing sages; honoring th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon Sumantra endowed with activity, bestirring himself, summoned all those versed in the Vedas.
+</details>
+
+<details><summary>Griffith</summary>
+
+And old Vas'ishtha, dear to fame, 
+Obedient every one.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -332,6 +540,11 @@ Sumantra swiftly brings Vasiṣṭha and all the Veda-knowing sages; honoring th
 
 “As well as the family preceptor Vasiṣṭha, and whatever other foremost of the twice-born there be!” Thereupon Sumantra of swift stride (_tvaritavikramaḥ_), proceeding in haste,
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति त्वरितविक्रमः त्वरितपदन्यासः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -343,6 +556,17 @@ Sumantra swiftly brings Vasiṣṭha and all the Veda-knowing sages; honoring th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then, honouring them duly, the virthous king Daśaratha spoke to them these amiable words, consistent with duty and interest.
+</details>
+
+<details><summary>Griffith</summary>
+
+King Das'aratha met them there 
+And duly honoured each,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -396,6 +620,23 @@ Brought together all those sages who had crossed to the farthest shore of the Ve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Aggrieved on account of a son, I have no happiness on earth, and, therefore, I have intended to celebrate a horse-sacrifice.
+</details>
+
+<details><summary>Griffith</summary>
+
+And spoke in pleasant words his fair 
+And salutary speech:
+
+'In childless longing doomed to pine, 
+No happiness, O lords, is mine.
+
+So have I for this cause decreed 
+To slay the sacrificial steed.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मम तातप्यमानस्य पुत्रार्थं नास्ति वै सुखम् ॥ ८ ॥  
@@ -425,6 +666,49 @@ Spoke these gentle, well-reasoned words fraught with _dharma_ and purpose (_dhar
 
 Both **Tilaka** and **Śiromaṇi** observe that Verses 5cd–9 echo Daśaratha’s earlier consultation with his gurus in Sarga 8; **Tilaka** explains that whereas Sarga 8 expressed his initial intention (_saṅkalpa_), the formal restatement here (_punarupanyāsaḥ_) is made in the presence of Ṛṣyaśṛṅga for the immediate commencement of the ritual performance (_anuṣṭhānārambhāya_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत इत्यादि व्याख्यातप्रायम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मम लालप्यमानस्येत्यादि राज्ञा पूर्वमप्युक्तम्, न तु कृतं सङ्कल्पमात्रेण अन्तरा सुमन्त्रकथा प्रस्तुता, अतो नानुष्ठितम् । इदानीमनुष्ठानार्थं तत्पुनरप्युपन्यस्यते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मम लालप्यमानस्य पुत्रार्थं नास्ति वै सुखम् ।
+
+तदर्थं हयमेधेन यक्ष्यामीति मतिर्मम ॥ ८ ॥
+
+तदहं यष्टुमिच्छामि शास्त्रदृष्टेन कर्मणा ।
+
+ऋषिपुत्रप्रभावेन कामान् प्राप्स्यामि चाप्यहम् ॥ ९ ॥
+
+ततस्साध्विति तद्वाक्यं ब्राह्मणाः प्रत्यपूजयन् ।
+
+वसिष्ठप्रमुखास्सर्वे पार्थिवस्य मुखाच्च्युतम् ॥ १० ॥
+
+ऋष्यशृङ्गपुरोगाश्च प्रत्यूचुर्नृषतिं तदा ।
+
+सम्भारास्सम्भ्रियन्तां ते तुरगश्च विमुच्यताम् ॥ ११ ॥
+
+सर्वथा प्राप्स्यसे पुत्रांश्चतुरो ऽमितविक्रमान् ।
+
+यस्य ते धार्मिकी बुद्धिरियं पुत्रार्थमागता ॥ १२ ॥
+
+ततः प्रीतो ऽभवद्राजा श्रुत्वा तु द्विजभाषितम् ।
+
+अमात्यांश्चाब्रवीद्राजा हर्षेणेदं शुभाक्षरम् ॥ १३ ॥
+
+गुरूणां वचनाच्छीघ्रं सम्भारास्सम्भ्रियन्तु मे ।
+
+समर्थाधिष्ठितश्चाश्वस्सोपाध्यायो विमुच्यताम् ॥ १४ ।
+
+सम्भ्रियन्तुसम्भारोपस्थानं कुर्वन्तु । छान्दसं परस्मैपदम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -436,6 +720,20 @@ Both **Tilaka** and **Śiromaṇi** observe that Verses 5cd–9 echo Daśaratha�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+So, I would like to perform a horse-sacrifice.
+</details>
+
+<details><summary>Griffith</summary>
+
+Fain would I pay that offering high 
+Wherein the horse is doomed to die,
+
+With Rishyas'ring his aid to lend, 
+And with your glory to befriend.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -487,6 +785,34 @@ son, Rishyasringa... [1-12-8, 9, 10a]
 
 How do the _Aśvamedha_ and Ṛṣyaśṛṅga’s _Putrakāmeṣṭi_ work together? **Govindarāja** explains the two-stage ritual causality: Daśaratha desires to perform the _Hayamedha_ first in order to expiate the karmic obstacles blocking progeny (_pratibandhakaduritaśāntyartham_), and subsequently, through the spiritual power of the _Putrakāmeṣṭi_ officiated by Ṛṣyaśṛṅga (_ṛṣyaśṛṅgakṛtayajñaprabhāveṇa_), he will obtain his desired sons (_paścāt kāmān putrān avāpsyāmi ca_). **Śiromaṇi** adds that the particle _api_ in _cāpy aham_ intimates that the cosmic mission of the gods will simultaneously be accomplished!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुत्रार्थं हयमेधेन कर्मणा तदारुखेन कर्मणा । अनुष्ठानारम्भाय च पुनरुपन्यासः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदिति । यष्टुमिच्छामि प्रतिबन्धकदुरितशान्त्यर्थम् । ऋषिपुत्रप्रभावेन  
+ऋश्यशृङ्गकृतयज्ञप्रभावेन, पश्चात्कामान्, पुत्रान् प्राप्स्यामि च
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदिति । ऋषिपुत्रप्रभावेन ऋषिपुत्रः ऋश्यशृङ्गः, तत्प्रभावेन
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुयज्ञमिति । एतदारभ्य हयमेधेन कर्मणेत्येतत्पर्यन्तं श्लोकसार्द्धचतुष्टयं  
+पूर्वमपीत्थं पठितमिति तद्व्याख्यानमेवैतद्व्याख्यानं बोध्यम्
+
+ऋषीति । ऋषिपुत्रस्य ऋष्यशृङ्गस्य प्रभावेण रामसाक्षात्कारजनिततेजसा अहं  
+कामान्प्राप्स्याम्येव । अपिना देवकार्यसिद्धिश्च भविष्यति । चशब्द एवार्थे  
+। तत इति । ततः राजवाक्यश्रवणानन्तरं पार्थिवस्य राज्ञः मुखाच्च्युतं  
+तत्प्रसिद्धं वाक्यं वसिष्ठप्रमुखाः सर्वे ब्राह्मणाः साधु शोभनमिति  
+प्रत्यपूजयन्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -498,6 +824,34 @@ How do the _Aśvamedha_ and Ṛṣyaśṛṅga’s _Putrakāmeṣṭi_ work toge
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And by the grace of the saint’s son, I shall obtain my desire.
+
+Thereupon, the Brāhmaṇas with Vasiṣṭha at their head honoured the words that fell from the king’s lips, saying, Well!
+</details>
+
+<details><summary>Griffith</summary>
+
+With loud applause each holy man 
+Received his speech, approved the plan,
+
+And, by the wise Vas'ishtha led, 
+Gave praises to the king, and said:
+
+'The sons thou cravest shalt thou see, 
+Of fairest glory, born to thee,
+
+Whose holy feelings bid thee take 
+This righteous course for offspring's sake.'
+
+Cheered by the ready praise of those 
+Whose aid he sought, his spirits rose,
+
+And thus the king his speech renewed 
+With looks of joy and gratitude:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -527,6 +881,11 @@ How do the _Aśvamedha_ and Ṛṣyaśṛṅga’s _Putrakāmeṣṭi_ work toge
 **12.10–11 (vasiṣṭhapramukhāḥ & ṛṣyaśṛṅgapurogāḥ)**
 
 Why does v. 11a call the applauding Brāhmaṇas _vasiṣṭhapramukhāḥ_ (“headed by Vasiṣṭha”), whereas v. 11c calls them _ṛṣyaśṛṅgapurogāḥ_ (“with Ṛṣyaśṛṅga at their fore”)? **Govindarāja** offers a charming psychological insight: because the young forest-reared Ṛṣyaśṛṅga is naturally modest and diffident in court (_ṛṣyaśṛṅgasyādhṛṣṇoḥ_), Vasiṣṭha takes the lead in acclaiming the King’s speech, and then places Ṛṣyaśṛṅga at the forefront of their formal priestly reply.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । ऋश्यशृङ्गश्लाघागर्भत्वाद्वसिष्ठप्रमुखा इत्युक्तम्
 </details>
 </details>
 
@@ -593,6 +952,17 @@ to the king, in appreciation of that idea. [1-12-10b, 11]
 
 **12:** “Let the sacrificial requisites be gathered for you (_sambhārāḥ sambhriyantāṃ te_), and let the sacrificial steed be loosed! And on the northern bank of the Sarayū, let the sacrificial ground be prepared!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऋषिपुत्रो ऋष्यशृङ्गः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ऋष्येति । तदा तस्मिन्काले ऋष्यशृङ्गपुरोगा ऋष्यशृङ्गप्रभृतयः नृपतिं  
+राजानं प्रत्यूचुः । तद्वचनमेवाह सम्भारा इत्यादिभिः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -604,6 +974,19 @@ to the king, in appreciation of that idea. [1-12-10b, 11]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The Brāhmaṇas headed by Ṛṣyaśṛṅga addressed the king, saying, Do you arrange for the provisions, loose the horse, and prepare the sacrificial ground on the north bank of the Sarayū river!
+
+Since you purpose so virtuously for obtaining offspring, you shall obtain four sons of immeasurable prowess.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Let what the coming rites require 
+Be ready as the priests desire,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -667,6 +1050,11 @@ Why do the priests promise _four_ sons when Daśaratha only spoke of progeny in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Hearing those words of the regenerate ones, the king was exceedingly delighted. And cheerfully he spoke these auspicious words to his courtiers.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः प्रीतोऽभवद् राजा श्रुत्वा तु द्विजभाषितम् ।  
@@ -710,6 +1098,23 @@ ministers of his court, with happiness derived from those good words. [1-12-14]
 
 Hearing that utterance of the twice-born sages, the King was filled with joy; and out of delight the monarch spoke these auspiciously worded commands (_idaṃ śubhākṣaram_) to his ministers:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धार्मिकी प्रजासंरक्षणरूपधर्मप्रयोजना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । क्रियाभेदान्न राजपदपुनरुक्तिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । द्विजभाषितं श्रुतवान् द्विजभाषितश्रवणविशिष्टो राजा प्रीतो ऽभवत्  
+। ततः प्रीतिप्राप्त्यनन्तरं राजा शुभाक्षरं मधुराक्षरविशिष्टमिदं वचनं  
+हर्षेण अमात्यान् अब्रवीत् । व्याख्यातार्था इतःप्रभृति षट् श्लोकाः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -721,6 +1126,17 @@ Hearing that utterance of the twice-born sages, the King was filled with joy; an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+In accordance with the directions of my spiritual guides, do you speedily procure these provisions, loose the horse well protected, and followed by a priest.
+</details>
+
+<details><summary>Griffith</summary>
+
+And let the horse, ordained to bleed, 
+With fitting guard and priest, be freed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -751,6 +1167,27 @@ Hearing that utterance of the twice-born sages, the King was filled with joy; an
 
 **Govindarāja** provides a rich _Śrauta_ exposition citing the Taittirīya Brāhmaṇa and Bhaṭṭa Bhāskara: (1) _sambhārāḥ_ denotes the ritual equipment for loosing the steed, including the twelve-cubit _mañjā_-grass rope (_dvādaśāratnī raśanā bhavati_) and the fourfold waters (_catuṣṭayya āpo bhavanti_: sun-shower rain, well water, standing water, and flowing water); (2) _samarthādhiṣṭhitaḥ_ refers to the four hundred armed princes, _rājanyas_, _sūtas_, and _kṣattṛs_ who guard the wandering horse; and (3) _sopādhyāyaḥ_ refers to the four principal _Ṛtviks_ (Adhvaryu, Brahmā, Hotṛ, and Udgātṛ) who preside over the four companies of guards!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संभ्रियन्तु संपाद्यन्ताम् । गुरूणामित्यादयो व्याख्यातप्रायाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गुरूणामिति । सम्भ्रियन्तु सम्भ्रियन्ताम्, आर्षं परस्मैपदम् । अत्र  
+सम्भाराः यज्ञीयाश्वमोचनोपकरणानि "द्वादशारत्नी रशना भवति" इत्युक्त्या  
+द्वादशारत्निपरिमिता मुञ्जाख्यतृणविशेषनिर्मिता रशना "चतुष्टय्य आपो  
+भवन्ति" इत्यनुवाकोक्ताः आतपतिवर्ष्याः कूप्याः स्थावरा वहन्त्यश्च इति  
+चतुर्विधा आप इत्यादीनि । समर्थैः "चतुःशता रक्षन्ति" इति श्रूयमाणै  
+राजपुत्राद्यैः अधिष्ठितः रक्षितः । सोपाध्यायः उपाध्यायैश्चतुर्भिः  
+ऋत्विग्भिः सहितः । अश्वो विमुच्यताम् "चत्वार ऋत्विजः समुक्षन्तीत्यारभ्य  
+शतेन राजपुत्रैः सह अध्वर्युः शतेनाराजभिरुग्रैः सहब्रह्मा शतेन  
+सूतग्रामणीभिः सह होता शतेन क्षत्र्रसङ्ग्रहीतृभिः सहोद्गाता" इति श्रुतेः  
+। सङ्गृहीतं च भट्टभास्करैः "सन्नाहवन्तः क्षितिपालपुत्राः सन्नद्धसूताः  
+शतमस्य तल्प्याः । गोपायितारः शतमेवमुग्राः सन्नाहिनस्तादृशसूनुयुक्ताः ।  
+वैश्याः शतं प्रान्तचराः पथिस्युर्वरूथिनस्तैः शतमेव शूद्राः ॥ " इति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -762,6 +1199,40 @@ Hearing that utterance of the twice-born sages, the King was filled with joy; an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And prepare the sacrificial ground on the north bank of the Sarayū. And perform the ceremonies capable of securing the rites from disturbance.
+</details>
+
+<details><summary>Griffith</summary>
+
+Yonder on Sarjú's northern side 
+The sacrificial ground provide;
+
+And let the saving rites, that naught 
+Ill-omened may occur, be wrought.
+
+The offering I announce to-day 
+Each lord of earth may claim to pay,
+
+Provided that his care can guard [^gr1_1_11_p3_n1]
+
+[^gr1_1_11_p3_n1]: It was essential that the horse should wander free for a year before immolation as a sign that his masters paramount sovereignty was acknowledged by all neighbouring princes.
+
+the holy rite by flaws unmarred. For wandering fiends, whose watchful spite
+
+Waits eagerly to spoil each rite, 
+Hunting with keenest eye detect
+
+The slightest slip, the least neglect; 
+And when the sacred work is crossed
+
+The workman is that moment lost. Let preparation due be made:
+
+Your powers the charge can meet: 
+That so the noble rite be paid
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -792,6 +1263,19 @@ Hearing that utterance of the twice-born sages, the King was filled with joy; an
 
 **Govindarāja** cites the Vedic injunction _puṇyaṃ nāma devayajanam adhyavasyati_ to explain why the northern bank of the Sarayū is selected as the _devayajana_ (_uttaraṃ hi puṇyam iti tatparigrahaḥ_), and glosses _śāntayaḥ_ as propitiatory rites (_śāntikarmāṇi_) conducted to avert all obstacles.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ "पुण्यनामदेवयजनमध्यवस्यति" इत्युक्तरीत्या यागार्हपुण्यस्थपलपरिग्रहं  
+दर्शयति सरय्वा इति । उत्तरं विविक्तमिति तत्परिग्रहः । शान्तयः  
+शान्तिकर्माणि । अभिवर्द्धन्तां प्रवर्तन्ताम्, यथाकल्पं यथाक्रमं, यथाविधि  
+यथाशास्त्रम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यथाकल्पं यथाक्रमम् । यथाविधि यथाशास्त्रम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -803,6 +1287,11 @@ Hearing that utterance of the twice-born sages, the King was filled with joy; an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Surely every king is competent to perform this sacrifice yet care must be taken that no default occurs in it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -825,6 +1314,44 @@ Hearing that utterance of the twice-born sages, the King was filled with joy; an
 
 “This great sacrifice is capable of being accomplished by any monarch only if no grievous ritual lapse or offense (_nāparādho bhavet kaṣṭaḥ_) should occur in this foremost of sacrifices—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शक्य इति । कष्टः क्लेशकरः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शक्यः कर्तुमयं यज्ञः सर्वेणापि महीक्षिता ।
+
+नापराधो भवेत्कष्टो यद्यस्मिन् क्रतुसत्तमे ॥ १६ ॥
+
+छिद्रं हि मृगयन्ते ऽत्र विद्वांसो ब्रह्मराक्षसाः ।
+
+विघ्नितस्य हि यज्ञस्य सद्यः कर्ता विनश्यति ॥ १७ ॥
+
+तद्यथा विधिपूर्वं मे क्रतुरेष समाप्यते ।
+
+तथा विधानं क्रियतां समर्थाः करणेष्विह ॥ १८ ॥
+
+तथेति च ततस्सर्वे मन्त्रिणः प्रत्यपूजयन् ।
+
+पार्थिवेन्द्रस्य तद्वाक्यं यथा ऽ ऽज्ञप्तमकुर्वत ॥ १९ ॥
+
+ततो द्विजास्ते धर्मज्ञमस्तुवन् पार्थिवर्षभम् ।
+
+अनुज्ञातास्ततः सर्वे पुनर्जग्मुर्यथागतम् ॥ २० ॥
+
+गतानां तु द्विजातीनां मन्त्रिणस्तान्नराधिपः ॥
+
+विसर्जयित्वा स्वं वेश्म प्रविवेश महाद्युतिः ॥ २१ ॥
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे द्वादशः सर्गः
+
+--
+
+गतानामित्यादि । गतेषु द्विजातिष्विति यावत् । संवत्सरान्ते यागार्थं अश्वं विसर्जयित्वेति शेषः । ऽषष्ठी धानादरेऽ इति भावलक्षणमात्रे ऽपि छन्दसि षष्ठी । तथा ऽन्यत्रापि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -844,6 +1371,11 @@ Warning that learned Brahmarākṣasas ever watch for any ritual flaw and that t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+For flaws in this foremost of sacrifices are watched by learned Brahma-Rākṣasas.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -874,6 +1406,11 @@ Warning that learned Brahmarākṣasas ever watch for any ritual flaw and that t
 
 **Govindarāja** glosses _chidram_ as a ritual lapse or omission (_aparādham_): why are the _Brahmarākṣasas_ called _vidvāṃsaḥ_ (“learned”)? Because, having formerly been Brāhmaṇas erudite in the Vedas and Kalpas before falling into demoniac birth, they are able to spot even subtle defects in mantra or procedure—and when a sacrifice is spoiled by lack of Śāstric rule (_vidhihīnasya_ or _vighnitasya_), its royal patron faces immediate ruin.
 </details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे द्वादशः सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -885,6 +1422,16 @@ Warning that learned Brahmarākṣasas ever watch for any ritual flaw and that t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And should it come to be celebrated in violation of the ordinance, the performer thereof shall meet with instant destruction.
+</details>
+
+<details><summary>Griffith</summary>
+
+In every point complete.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -946,6 +1493,11 @@ are efficient ones in conducting such rituals without faults, I hope you all wil
 
 “Therefore let such careful provision be made that this sacrifice of mine is brought to completion strictly according to ritual ordinance (_vidhipūrvam_); for you are fully competent in executing these measures (_samarthāḥ karaṇeṣv iha_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गतानामिति । गतेषु द्विजादिष्वित्यर्थः । सप्त-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -957,6 +1509,13 @@ are efficient ones in conducting such rituals without faults, I hope you all wil
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And do you so order that this sacrifice of mine may be completed according to the prescribed ritual.
+
+Thereupon honouring those words of the king, the ministers did as ordered.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1002,6 +1561,14 @@ Thereupon all the ministers applauded that speech of the chief of monarchs, sayi
 
 What did the ministers execute immediately in v. 20d? **Govindarāja** explains that _akurvata_ encompasses the entire preliminary sequence from the vernal _Sāṃgrahaṇī iṣṭi_ through the binding, bathing, consecrating, and loosing of the sacrificial steed (_sāṃgrahaṇyeṣṭiprabhṛty-aśvavimocanāntam akurvan_). Once the horse was loosed to roam for a full year, the Brāhmaṇas praised the King and returned to their own hermitages (_svasvāśramam_, **Śiromaṇi**) until the horse’s return at year’s end (_saṃvatsarānte yāgārtham_, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लविश्लेषोत्तरं मिलित्वाच्चानन्दातिरेन्तःपुरस्य ।  
+३० ॥ सह द्विजा सपुत्रभर्तृकेति यावत् ।  
+३१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्ड एकादशः सर्ग ।  
+एवं निश्चितमवगतं पुत्रदातृत्वं यस्य तादृश ऋष्यशृङ्ग आनीते सकलपापक्षयकारितया पूर्वसंकल्पितत्वेन चाश्वमेधं प्रस्तौति—तत इति । बहुतिथेऽनल्पे काले । गत इति शेषः । सुमनोहरे शास्त्रोक्तदोषरहिते । मनोऽभवत्प्रावर्तत ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1013,6 +1580,14 @@ What did the ministers execute immediately in v. 20d? **Govindarāja** explains 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And all the Bráhmans answered, Yea,
+
+His mandate honouring, 
+And gladly promised to obey
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1051,6 +1626,19 @@ from there as they have come. [1-12-21]
 
 Then those twice-born sages praised that dharma-knowing bull among monarchs; and having taken leave with his permission (_anujñātāḥ_), they all returned again whence they had come (_punar jagmur yathāgatam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततो द्विजा इति । अनुज्ञाताः, तेनेति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । धर्मज्ञं पार्थिवर्षभं राजराजं ते तत्रागताः द्विजाः ततः  
+अतिपुण्यसम्पादकधर्माचरणादस्तुवन् प्राशंसन् । ततः  
+प्रशंसाकरणानन्तरमनुज्ञाताः राजाज्ञां प्राप्ताः सर्वे द्विजाः यथागतं  
+पुनर्जग्मुः । स्वस्वाश्रममिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1062,6 +1650,34 @@ Then those twice-born sages praised that dharma-knowing bull among monarchs; and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And having eulogised the king knowing duty, the twice-born ones, with the Monarch’s leave, departed for their respective quarters.
+
+When the Vipras had gone, the mighty-minded lord of men dismissing his counsellors, entered his place.
+</details>
+
+<details><summary>Griffith</summary>
+
+The order of the king. They cried with voices raised aloud:
+
+'Success attend thine aim!' Then bade farewell, and lowly bowed,
+
+And hastened whence they came. King Das'aratha went within,
+
+His well loved wives to see: 
+And said: 'Your lustral rites begin,
+
+For these shall prosper me. A glorious offering I prepare
+
+That precious fruit of sons may bear.' Their lily faces brightened fast
+
+Those pleasant words to hear, 
+As lilies, when the winter's past,
+
+In lovelier hues appear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1124,6 +1740,18 @@ When those Brāhmaṇas had departed, the lord of men of vast intellect dismisse
 **12.22 (gatānāṃ tu dvijātīnām / gateṣu teṣu vipreṣu & svaṃ veśma)**
 
 Under the reading _gatānāṃ tu dvijātīnām_ (CE / **Tilaka** / **Śiromaṇi**), both commentators note the _ārṣa_ genitive absolute used in the sense of the locative absolute (_saptamyarthe ṣaṣṭhī = dvijātiṣu gateṣu satsu_). On _svaṃ veśma praviveśa_, **Govindarāja** notes that Daśaratha went from the sacred fire-chamber (_agnigṛhāt_) back into his royal inner apartments (_antaḥpuram_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गतेष्विति । नराधिपः दशरथः । स्वं स्वकीयम्, वेश्म् अग्निगृहादन्तःपुरं प्रविवेश प्रवेशयामास
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गतानामिति । द्विजातीनां गतानां द्विजातिषु गतेषु सत्सु तानागतान्  
+मन्त्रिणः विसर्जयित्वा सम्प्रेष्य । ल्यबभाव आर्षः । महामतिः नराधिपः स्वं  
+वेश्य अन्तःपुरं प्रविवेश । सप्तम्यर्थे षष्ठी
 </details>
 </details>
 

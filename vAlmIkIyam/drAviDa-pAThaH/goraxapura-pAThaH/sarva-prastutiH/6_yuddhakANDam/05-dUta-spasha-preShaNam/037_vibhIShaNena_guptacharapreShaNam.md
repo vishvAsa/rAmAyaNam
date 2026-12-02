@@ -48,6 +48,15 @@ Having reached enemy territory before Laṅkā, Rāma, Sugrīva, Lakṣmaṇa, V
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Lords of the legions of the wood, 
+The chieftains with Vibhíshan stood,
+
+And, strangers in the foeman's land, 
+Their hopes and fears in council scanned:
+</details>
+
 <details><summary>मूलम्</summary>
 
 नरवानरराजानौ स तु वायुसुतः कपिः ।  
@@ -87,6 +96,18 @@ Having reached enemy territory before Laṅkā, Rāma, Sugrīva, Lakṣmaṇa, V
 
 **3:** —and Gaja, Gavākṣa, Kumuda, Nala, and Panasa, having reached the enemy&#x27;s territory (_amitraviṣayam_), assembled and deliberated (_samarthayan_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सहदायादः सबन्धुः ।
+
+अमित्रविषयं शत्रुदेशम् । समर्थयन्मन्त्रमकुर्वन् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ रामस्य सेनागुप्तिविधानं सप्तत्रिंशे – नरवानरेत्यादिश्लोकत्रयमेकान्वयम् ॥ सहदायादः सबान्धवः । दायादौ सुतबान्धवौ इत्यमरः । इदं विशेषणं सर्वत्र यथार्हमन्वेति । अमित्रविषयं शत्रुदेशं । समर्थयन् अमन्त्रयन् ॥ १ – ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -96,6 +117,15 @@ Having reached enemy territory before Laṅkā, Rāma, Sugrīva, Lakṣmaṇa, V
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'See, see where Lanká's towers ascend, 
+Which Rávan's power and might defend,
+
+Which Gods, Gandharvas, fiends would fail 
+To conquer, if they durst assail.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -143,6 +173,11 @@ demons together, or the uragas (the serpent-demons) and Gandharvas (celestial mu
 
 “Yonder is seen that city of Laṅkā ruled by Rāvaṇa, unconquerable (_durjayā_) even by the immortals together with _asuras_, _uragas_, and _gandharvas_!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथविचारप्रकारमेवाह – इयमित्यादिना ॥ सा हनुमता पूर्वमुक्ता ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -152,6 +187,21 @@ demons together, or the uragas (the serpent-demons) and Gandharvas (celestial mu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+How shall our legions pass within, 
+The city of the foe to win,
+
+With massive walls and portals barred 
+Which Rávan keeps with surest guard?'
+
+With anxious looks the walls they eyed: 
+And sage Vibhíshan thus replied:
+
+'These lords of mine can answer: they 
+Within the walls have found their way,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -194,6 +244,18 @@ for the success of our expedition."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Keeping the accomplishment of our purpose (_kāryasiddhim_) in the forefront, take counsel for a decisive plan regarding that city where Rāvaṇa, the lord of _rākṣasas_, ever abides.”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्त्रप्रकारः—इयमिति । असुरादिसहितैः सर्वैर्देवैरपि यासु दुर्जया श्रूयते सेयम् ।
+
+कार्यसिद्धिं शत्रुहननरूपकार्यसिद्धिं पुरस्कृत्य तदुपायनिश्चयाय मन्त्रः क्रियताम् । नित्यं यत्र रावणः संनिहितः सेयं लङ्केति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कार्यसिद्धिं विजयसिद्धिं । पुरस्कृत्य प्रधानीकृत्य । विनिर्णये निमित्ते मन्त्रयध्वं । विजयसाधककार्यनिर्णयाय मन्त्रः प्रवर्त्यतामित्यर्थः ॥ ५ ॥
 </details>
 </details>
 
@@ -247,6 +309,16 @@ following meaningful and polished words:
 
 Then, while they were speaking thus, Vibhīṣaṇa, the younger brother of Rāvaṇa, spoke a speech couched in refined diction (_agrāmyapadavat_) and rich in meaning (_puṣkalārtham_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अग्राम्यपदवदग्राम्यार्थपदवदपशब्दहीनं च । पुष्कलार्थं बह्वर्थाल्पशब्दम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अग्राम्यपदवत् संस्कृतपदवत् सर्वेषां स्फुटप्रतिपत्तये स्वदेशभाषापदरहितमुक्तवा -नित्यर्थः ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -264,6 +336,12 @@ Vibhīṣaṇa reports that his four ministers entered Laṅkā disguised as bir
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The foeman's plan and order learned, 
+And hither to my side returned.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -359,6 +437,11 @@ the measures taken by Ravana closely."
 
 Having all assumed the form of birds (_bhūtvā śakunayaḥ_), they entered the enemy&#x27;s host, and having beheld the defensive arrangement (_vidhānam_) that has been put in place, they have presented themselves here.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यच्च विधानं विहितम् । पुररक्षार्थमिति शेषः । समुपस्थिता मम समीपं प्राप्ताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -368,6 +451,12 @@ Having all assumed the form of birds (_bhūtvā śakunayaḥ_), they entered the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now, Ráma, let my tongue declare 
+How Rávan's hosts are stationed there.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -414,6 +503,11 @@ made by tha evil-minded Ravana, hear me."
 
 Hear from me, O Rāma, as I recount in accordance with the exact truth (_yāthātathyena_) all the defensive deployment of the wicked-souled Rāvaṇa as they have reported it:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनल इत्यादिश्लोकत्रयं । विधानं नगररक्षणसंविधानं । ते दुरात्मनो रावणस्य यत्संविधानमाहुः तद्यथातत्त्वेन याथार्थ्येन । ब्रुवतः मे मत्तः । शृणु ॥ ७ – १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -423,6 +517,18 @@ Hear from me, O Rāma, as I recount in accordance with the exact truth (_yāthā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Prahasta heads, in warlike state, 
+His legions at the eastern gate.
+
+To guard the southern portal stands 
+Mahodar, girt by Rákshas bands,
+
+Where mighty Mahápárs'va, sent 
+By Rávan's hest, his aid has lent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -466,6 +572,11 @@ Mahodara of mighty prowess are at the southern gate."
 
 Reaching the eastern gate (_pūrvaṃ dvāram_), Prahasta stands stationed with his force, and at the southern gate stand the two heroes of mighty valor, Mahāpārśva and Mahodara.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वं द्वारमित्यन्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -476,6 +587,21 @@ Reaching the eastern gate (_pūrvaṃ dvāram_), Prahasta stands stationed with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Guard of the gate that fronts the west 
+Is valiant Indrajit, the best
+
+Of warriors, Rávan's joy and pride; 
+And by the youthful chieftain's side
+
+Are giants, armed for fierce attacks 
+With sword and mace and battle-axe.
+
+North, where approach is dreaded most, 
+The king, encompassed with a host
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -528,6 +654,11 @@ various kinds."
 
 Surrounded by numerous _rākṣasas_ armed with _paṭṭiśa_ spears, swords, and bows, and bearing pikes and maces in their hands (_śūlamudgarapāṇibhiḥ_), Indrajit [guards] the western gate—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पट्टिशासिधनुष्मद्भिः शूलमुद्गरपाणिभिः । बहुभी राक्षसैः प्रधानराक्षसैर्वृतः । नानाप्रहरणैः शूरैरावृतः । रावणात्मजः इन्द्रजित्पश्चिमद्वारं आसाद्य तिष्ठतीत्यनुकृष्यते ॥ ११ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -546,6 +677,14 @@ Vibhīṣaṇa reports that an anxious Rāvaṇa commands the northern gate whil
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Of giants trained in war, whose hands 
+Wield maces, swords and lances, stands. [^gr6_6_37_p1_n1]
+
+[^gr6_6_37_p1_n1]: The four who fled with him. Their names are Anala*, Panasa, Sampáti, and Pramati.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -593,6 +732,18 @@ the northern gate, along with several thousands of demons holding lances in thei
 **12:** —the son of Rāvaṇa, encircled by valiant warriors wielding manifold weapons (_nānāpraharaṇaiḥ_) and by many thousands of _rākṣasas_ with weapons in hand.
 
 **13:** Accompanied by _rākṣasas_ skilled in counsel (_mantravit_), Rāvaṇa himself, though deeply alarmed (_paramasaṃvignaḥ_), stands ready and occupies the northern gate of the city.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राक्षसानां सहस्रैरित्यादि रावणविशेषणम् ।
+
+परमसंविग्नः शुकसारणावेदितमहाबलस्मरणादन्तःकरणेऽतिभीतः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+असंविग्नः अकम्पितहृदयः । राक्षसैः प्रधानभूतैः ॥ १२ ॥
 </details>
 </details>
 
@@ -648,6 +799,13 @@ other demons, occupies the center of the fort."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Virūpākṣa, however, together with _rākṣasas_ and a vast force armed with pikes, swords, and bows (_śūlakhaḍgadhanuṣmatā_), occupies the central garrison (_madhyamaṃ gulmam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बलेन सेनया । राक्षसैः मुख्यैः ॥ १३ ॥
+
+गुल्मान् सेनाः । गुल्मो रुक्स्तंबसेनासु इत्यमरः ॥ १४ ॥
 </details>
 </details>
 
@@ -759,6 +917,16 @@ Panasa, all having reached the enemy's territory, assembled to take counsel toge
 
 [There are] ten thousand elephants (_gajānāṃ daśasāhasram_), ten thousand chariots (_rathānām ayutam_), twenty thousand horses (_hayānām ayute dve_), and over ten million (_sāgrakoṭiḥ_) _rākṣasas_.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तद्बलाधिष्ठातूंस्तदुचितैः स्वबलैः प्रतिरोधकानुपदिश्य तत्रत्यबलस्य समाधिकन्यूनतापरिज्ञानाय तत्परिच्छे दमाह—गजानामिति । गजायोधिनामित्यर्थः । रथानां रथिनामयुतं दशसाहस्रम् । साग्रकोटिः । किंचि - ल्लक्षसंख्याधिका कोटिरित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गजानां गजयोधिनां । रथानां हयानामित्यत्राप्येवं द्रष्टव्यं । हयानां साग्रकोटिः द्वे अयुते चेत्यन्वयः । एते एतावन्तः । यद्वा गजानामित्यादिशब्दाः गजादिपराः । एवमुत्तरोत्तराधिक -सङ्ख्योच्यते । हयानां द्वे अयुते । रक्षसां साग्रकोटिः पूर्णा कोटिः । एते रावणस्येष्टा अन्तरङ्गाः । स्वसेविन इत्यर्थः । आततायिनः क्रूरा इत्यर्थः ॥ १५ – १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -768,6 +936,15 @@ Panasa, all having reached the enemy's territory, assembled to take counsel toge
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+All these are chiefs whom Rávan chose 
+As mightiest to resist his foes;
+
+And each a countless army leads 
+With elephants and cars and steeds.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -808,6 +985,11 @@ endeavouring to kill someone in battle have ever been their sovereign's favourit
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Valiant, mighty, and relentless aggressors (_ātatāyinaḥ_) in battle, these night-roamers are ever dear (_iṣṭāḥ_) to the king of the _rākṣasas_.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आततायिनः शस्त्रपाणयः । एते यूथपा गणिताः ।
 </details>
 </details>
 
@@ -862,6 +1044,11 @@ demon."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Here, O lord of men, a retinue (_parīvāraḥ_) of a thousand thousands (_sahasrāṇāṃ sahasram_) attends upon each single _rākṣasa_ [commander] for the purpose of battle.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अत्र राक्षसेषु । एकैकस्य राक्षसस्य । सहस्राणां सहस्रं दशलक्षसङ्ख्याविशिष्टः परिवारः । इदानीं । युद्धार्थे युद्धनिमित्तं । उपतिष्ठत इत्यन्वयः ॥ १७ ॥
 </details>
 </details>
 
@@ -927,6 +1114,11 @@ aforesaid news pertaining to Lanka, thus informed by his counsellors.
 
 Having thus reported this intelligence (_pravṛttim_) in Laṅkā as declared by his ministers, mighty-armed Vibhīṣaṇa pointed out those _rākṣasas_ [his four counselors]—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एतामिति सार्धश्लोकः ॥ तान् मन्त्रिभूतान् । दर्शनानन्तरं सचिवैः प्रयोज्यकर्तृभिः । लङ्कायां सर्वां प्रवृत्तिमित्यनुषज्यते । रामाय प्रत्यवेदयत् । सचिवैरपि तं वृत्तान्तमावेदयदित्यर्थः ॥ १८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -981,6 +1173,11 @@ lotus-eyed one, further with the following words:
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —and through his ministers (_sacivaiḥ_) communicated everything in Laṅkā to Rāma; then Rāvaṇa&#x27;s illustrious younger brother, desirous of doing what was pleasing to Rāma (_rāmapriyacikīrṣayā_), spoke this further word to lotus-eyed Rāma:
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राममित्यादिश्लोकत्रयम् ॥ उत्तरं अनन्तरवक्तव्यम् ॥ १९ ॥
 </details>
 </details>
 
@@ -1161,6 +1358,11 @@ this great army of monkeys, composed of four divisions, which surround you."
 
 Therefore, arraying (_vyūhya_) this _vānara_ army, you shall crush (_nirmathiṣyasi_) Rāvaṇa, though he is surrounded by a vast fourfold host (_caturaṅgeṇa balena_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दिग्विजयकालिकबलादाधुनिकबलमधिकमिति कथयितुं पूर्वबलं परिगणयति- कुबेरमिति । निर्यान्ति निर्ययुः ॥ २० ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1178,6 +1380,12 @@ Ordering counter-deployments, Rāma assigns Nīla against Prahasta in the east, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Ráma, while his spirit burned 
+For battle, words like these returned:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1230,6 +1438,11 @@ When Rāvaṇa&#x27;s younger brother spoke thus, Rāghava uttered this speech f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'The eastern gate be Níla's care. Opponent of Prahasta there.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1286,6 +1499,12 @@ by many monkeys, should attack Prahasta."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The southern gate, with troops arrayed 
+Let Angad, Báli's son, invade.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अङ्गदो वालिपुत्रस्तु बलेन महता वृतः ।  
@@ -1337,6 +1556,18 @@ Let Aṅgada the son of Vāli, surrounded by a mighty force, harass Mahāpārśv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The gate that fronts the falling sun 
+Shall be by brave Hanúmán won;
+
+Soon through its portals shall he lead 
+His myriads of Vánar breed.
+
+The gate that fronts the north shall be 
+Assailed by Lakshman and by me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1405,6 +1636,18 @@ Vowing to slay Rāvaṇa himself at the northern gate with Lakṣmaṇa, Rāma a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For I myself have sworn to kill 
+The tyrant who delights in ill.
+
+Armed with the boon which Brahmá gave, 
+The Gods of heaven he loves to brave.
+
+And through the trembling worlds he flies, 
+Oppressor of the just and wise.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1476,6 +1719,26 @@ enter the northern gate where Ravana is stationed along with his army."
 
 **31:** Crushing the northern gate of the city together with Saumitri [Lakṣmaṇa], I shall force an entry (_abhipravekṣyāmi_) where Rāvaṇa stands with his host!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुरमध्यवर्तिनि सेनासंनिवेशेऽस्थापयत् ।  
+२१ ॥ जयाशिषा जयाशीर्बोधकशब्दैः ।  
+२२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे षट्त्रिंशः सर्गः ।  
+नरेति । रामसुग्रीवौ । टजभाव आर्षः ।  
+सहस्राणां सहस्रम् । अनेकलक्षमित्यर्थः । एकैकस्य राक्षसस्य परिवाराः परैर्युद्धार्थे । उक्तसंख्या उपतिष्ठन्ति ते ।  
+१९ ॥ तैः सचिवैः करणभूतैः सर्वलङ्काया यद्वृत्तं तत्प्रत्यवेदयत् । तदुत्तरं राममिदमब्रवीच्च ।  
+२१ ॥ षष्टिः शतसहस्राणि । षष्टिलक्षमित्यर्थः । इदानीं बह्वधिकमित्यर्थः । पराक्रमादिना रावणस्य सदृशाः, सत्त्वगौरवाद्वैर्यातिशयाच्च तत्सदृशाः ।  
+२२ ॥ अत्र रावणबलवर्णनविषये मन्युः स्वान्तःकरणे दैन्यमपि रोषश्च न कार्यों रावणवत् । यतस्त्वां रावणं प्रति रोषये इत्यर्थः । तत्र हेतुमाह—समर्थ इति ।  
+२३ ॥ यस्मात्तेन तत्तद्द्वारेषु सर्वा सेना विभज्य स्थापिता, तत्तस्माद्द्वानपीदं वानरानीकं तद्वदेव विभागेन व्यूह्य व्यूहितेन चतुरङ्गेण बलेन वृतं रावणं निर्मथिष्यसि ।  
+२५ ॥ प्रहस्तं प्रतियोद्धा प्रहस्तस्य सेनापतेः प्रतियोद्धा ।  
+२७ ॥ हनूमान्पश्चिमद्वारमिति । तस्येन्द्रजिद्द्वारत्वात्तदुचितमहाबलनियोजनम् । तदेवौचित्यमाह—अप्रमेयात्मा ।  
+२८ ॥ विप्रकारो वधः ।  
+२९ ॥ सर्वांल्लोकान्परिक्रमति दिग्विजय्याय । अहं तस्य वधे धृतः कृतप्रतिज्ञो यतः, अतोऽहमेवोत्तरं द्वारं प्रवेक्ष्यामीत्युत्तरश्लोकेन योजना ।  
+३२ ॥ अथ वानराणामपि कामरूपतया रूपान्तरकरणे युद्धे स्वीयपरकीयविवेकासंभवादाह—न चैवेति । संज्ञा नित्यवानररूपधारणसंकेतः । एवं चास्मान्सप्त हित्वा मनुष्याकारो निःशङ्कं वध्यः । वानररूपधारी वानरैर्युध्यते तदा वध्य एवेति भावः ।  
+३३ ॥ संकेतप्रकारमाह—वानरा एवेति । वो युष्माकं स्वजने स्वजनत्वपरिज्ञाने वानरा एव वानरत्वविशिष्टा एव चिह्नम् । तद्वैशिष्ट्यमेव चिह्नमित्यर्थः । मानुषेण । रूपेणेति शेषः ।  
+३४ ॥ के सप्त तत्राह—अहमिति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1485,6 +1748,15 @@ enter the northern gate where Ravana is stationed along with his army."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thou, Jámbaván, and thou, O King 
+Of Vánars, all your bravest bring,
+
+And with your hosts in dense array 
+Straight to the centre force your way.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1538,6 +1810,18 @@ Let the mighty lord of _vānaras_ [Sugrīva], the valiant king of bears [Jāmbav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But let no Vánar in the storm 
+Disguise him in a human form.
+
+Ye chiefs who change your shapes at will, 
+Retain your Vánar semblance still.
+
+Thus, when we battle with the foe, 
+Both men and Vánars will ye know,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1600,6 +1884,12 @@ Declaring that only seven allies—himself, Lakṣmaṇa, and Vibhīṣaṇa wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+In human form will seven appear; 
+Myself, my brother Lakshman here;
+</details>
+
 <details><summary>मूलम्</summary>
 
 वानरा एव नश्चिह्नं स्वजनेऽस्मिन् भविष्यति ।  
@@ -1621,6 +1911,11 @@ Declaring that only seven allies—himself, Lakṣmaṇa, and Vibhīṣaṇa wit
 
 The _vānaras_ [in their own simian form] alone shall be our distinguishing mark (_cihnam_) among our own host; we seven (_sapta_) alone, however, shall fight the foes in human form (_mānuṣeṇaiva_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये युद्धकाण्डे सप्तत्रिंशः सर्गः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1630,6 +1925,12 @@ The _vānaras_ [in their own simian form] alone shall be our distinguishing mark
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Vibhíshan, and the four he led 
+From Lanká's city when he fled.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1685,6 +1986,14 @@ valour, my friend Vibhishana and his four companions."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus Raghu's son the chiefs addressed:
+Then, gazing on Suvela's crest,
+Transported by the lovely sight,
+He longed to climb the mountain height.
+</details>
 
 <details><summary>मूलम्</summary>
 

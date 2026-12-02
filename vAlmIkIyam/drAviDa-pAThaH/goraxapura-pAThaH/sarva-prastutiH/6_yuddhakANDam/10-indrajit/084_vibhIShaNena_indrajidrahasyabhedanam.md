@@ -86,6 +86,11 @@ keeping the troops of simian army in their respective positions, arrived there.
 
 While Lakṣmaṇa, devoted to his brother (_bhrātṛ-vatsale_), was thus consoling Rāma (_rāmam āśvāsamāne_), Vibhīṣaṇa, having stationed the troop-divisions (_gulmān_) at their respective posts, arrived there,
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेन्द्रजिद्वधोपायदर्शनं – राममाश्वासयान इत्यादि ॥ आश्वासयाने आश्वासयमाने । आगमशासनस्यानित्यत्वान्मुगभावः । अनेन पूर्वोक्तवादा भ्रातृवात्सल्यात्तदाश्वासनार्था नतु परमार्था इत्युक्तं । पूर्वोक्तयुक्तिपरिहारस्तु, हैतुकान्बकवृत्तींश्च वाड्मात्रेणापि नार्चयेत् इति मनूक्तरीत्या प्रेक्षणीयः । गुल्मान् सेनासन्निवेशान् । स्वस्थाने स्वकार्यकरणार्थम् ॥ १-२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -221,6 +226,16 @@ into a swoon and resting on the lap of Lakshmana.
 
 And he beheld the high-souled Rāghava, the delight of the Ikṣvāku race, fallen into a swoon (_moham āpannam_) and resting upon Lakṣmaṇa&#x27;s lap (_lakṣmaṇasyāṅkam āśritam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ददृशे ददर्श
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सोभिगम्येति । अत्र राघवपदं लक्ष्मणपरं । उत्तरश्लोके रामदर्शनस्य वक्ष्यमाणत्वात् । ददृशे ददर्श ॥ ३-४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -266,6 +281,11 @@ he was in spirits, with agony inside, asked him, "What is this?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding Rāma abashed (_vrīḍitam_) and scorched by sorrow (_śoka-saṃtaptam_), Vibhīṣaṇa, wretched in spirit with inward anguish (_antar-duḥkhena dīnātmā_), exclaimed, “What is this (_kim etad_)?”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सः विभीषणः रामं दृष्ट्वा दीनात्मा दीनमनस्कःसन् । अन्तर्दुःखेन अबहिः प्रकटितदुःखविकारेण उपलक्षितःसन् अब्रवीत् ॥ ५ ॥
 </details>
 </details>
 
@@ -322,6 +342,28 @@ Lakshmana with tears pouring down, spoke the following words, with a splendid me
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Looking upon Vibhīṣaṇa&#x27;s face, and toward Sugrīva and those Vānaras, Lakṣmaṇa, suffused with tears (_bāṣpa-pariplutaḥ_), spoke these words in a choked, faint voice (_mandārtham_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रवर्तते ।  
+३४ ॥ अथार्थः सर्वमूलमिति स्तौति-यस्येति ।  
+३६ ॥ एते दोषा मित्रायभावरूपाः । प्रव्याहृताः स्पष्टमुक्ताः । तत्र राज्यमुत्सृजता त्वया येन गुणेन बुद्धिरर्थपरित्यागविषया कृता । तं न जाने इति शेषः ।  
+३७ ॥ पुनरर्थमेव स्तौति - यस्येति । यस्यार्थाः सन्ति तस्य धर्मकामरूपा अर्थाः प्रयोजनानि भवन्ति तस्य सर्वे प्रदक्षिणमनुकूलम् । अधनेन पुरुषेणार्थं विचिन्वताप्यर्थकामेन विना पौरुषमर्थो न शक्यम् । प्राप्तुमिति शेषः ।  
+३८ ॥ अर्थवशादेव राज्ञि सर्वे गुणा इत्याह - हर्ष इत्यादि । यानि हर्षादीनि सन्ति, एतानि नराधिपेऽर्थादर्थसंपत्तेरेव प्रवर्तन्ते । अमोघानि भवन्तीति भावः । यस्य हर्षो राज्ञः स कृतार्थो भवति । यस्मिन्क्रोधः स नश्यतीत्यादि ।  
+३९ ॥ सर्वमूलोऽर्थस्तव न संवृत्त इत्याह- येषामिति । येषां धर्मचारिणां तापसानां धर्म चरतामप्यर्थाभावादयं लोक ऐहिकपुरुषार्थो नश्यतीति स्पष्टम् । त इह लोके सुखसाधनभूता अर्थास्त्वयि न दृश्यन्ते । दुर्दिनेषु नवग्रहा इवेत्यर्थः ।  
+४० ॥ सर्वमिदं दुःखं स्वानुष्ठितपूर्वाचातुरीमूलमित्युपसंहरति - त्वयीति । गुरोर्वचने स्थिते त्वयि प्रव्रजिते सति धर्मश्रद्धाजाड्येन मोहाद्दनं प्राप्ते रक्षसा भार्यापहृता प्रहृता च । प्राणैः प्राणेभ्यः ।  
+४१ ॥ अतः परमेतावदेव कर्तव्यम्, किमर्तीतार्थानुशोचनेनेत्याह-तदद्येति । कर्मणा पौरुषेणाहमेव व्यपनेष्यामि तस्मान्मत्प्रोत्साहनार्थमुत्तिष्ठ ।  
+४२ ॥ न तु प्राकृतवधैन्यं युक्तं महात्मनस्ते इत्याह - उत्तिष्ठेत्यादि । महात्मानं परमात्मानम् ।  
+४३ ॥ तव प्रियार्थमुदित उद्युक्तः । निरीक्ष्य श्रुत्वा ।  
+४४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे त्र्यशीतितमः सर्गः ।  
+आश्वासमान आश्वासयमाने । गुल्मान्स्वस्थाने पूर्वांदितत्तद्वारे निक्षिप्यावस्थाप्य ।  
+विभीषणमुखं दृष्ट्वा । रामादिदैन्यदर्शनेन दीनमिव्यर्थः । लक्ष्मणोवाचेति संधिरार्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लक्ष्मणोवाचेत्यत्र छान्दसः सुलोपः । मन्दार्थं अल्पार्थं संगृहीतार्थमित्यर्थः ॥ ६-७ ॥
 </details>
 </details>
 
@@ -409,6 +451,16 @@ killed by Indrajit, Rama entered into a swoon."
 
 Checking the son of Sumitrā as he was speaking (_kathayantaṃ tu saumitriṃ saṃnivārya_), Vibhīṣaṇa spoke to the unconscious Rāma (_visaṃjñaṃ rāmam_) this speech rich in substance (_puṣkalārtham_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संनिवार्य नैवं दुःखं कार्यमित्युक्त्वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कथयन्तमित्यर्धम् ॥ मध्ये निवारणोक्तिः सर्वस्य वृत्तान्तस्य स्वेनावगतत्वात् । विभीषणः उवाचेति शेषः ॥ ८-९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -472,6 +524,11 @@ men, to be absurd as the drying up of the sea."
 
 “What has been told to you by Hanūmān in dejected aspect (_ārta-rūpeṇa_), O lord of men, I deem as impossible as the drying up of the ocean (_sāgarasyeva śoṣaṇam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आर्तरूपेण दीनवेषेण ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -518,6 +575,16 @@ would never do the killing of Seetha."
 
 For I know the mind (_abhiprāyaṃ tu jānāmi_) of the evil-minded Rāvaṇa toward Sītā, O long-armed prince: he will never put her to death (_na ca ghātaṃ kariṣyati_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कथमयुक्तं तत्राह—अभिप्रायं त्विति । सीतां प्रति सीतामुद्दिश्य वर्तमानं तदभिप्रायं सर्वनाशेऽपि सीता न त्याज्येत्येवंरूपं जानामि च, अतो घातं न करिष्यति । सीताया इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+करिष्यति । रावण इति शेषः ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -563,6 +630,11 @@ not heed that advice."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Though entreated by me very many times (_yācyamānaḥ su-bahuśaḥ_) out of desire for his welfare (_hita-cikīrṣuṇā_), &#x27;Release Vaidehī!&#x27;, he never heeded that word.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र हेतुमाह-याच्यमान इत्यादिना ॥ ११ ॥
 </details>
 </details>
 
@@ -618,6 +690,18 @@ impossible."
 
 Neither by conciliation (_sāmnā_), nor by gifts (_dānena_), nor by dissension (_bhedena_)—much less by open war (_kuto yudhā_) or any other means—could anyone else even catch a glimpse of her (_sā draṣṭum api śakyeta_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तमेवाह—याच्यमान इति ।
+
+किं च सीतान्येन केनापि केनाप्युपायेन द्रष्टुमेवाशक्या, कुतस्तस्याहरणपूर्वं वध इत्याह—नैव साम्नेति । कुतो युधा निमित्तभूतान्यस्य दर्शनादिप्रसङ्गः, न कुतोऽपि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सा साम्रा द्रष्टुमपि नैव शक्येत । दानेनापि द्रष्टुं न शक्येत । भेदेनापि द्रष्टुं न शक्येत । युधा दण्डेन कुतो द्रष्टुमपि शक्येत । अन्येन मायोपायेन केनचिद्रष्टुमपि नैव शक्येत ॥ १२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -671,6 +755,16 @@ Know that Seetha (who was seemingly killed by him) as illusory."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Having bewildered the Vānaras (_vānarān mohayitvā_), that Rākṣasa retired; know that daughter of Janaka to have been composed of illusion (_māyāmayīṃ tāṃ viddhi_), O long-armed prince!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+का तर्हि वधविषयस्यानुभवस्य गतिस्तत्राह—वानरानिति । मोहयित्वा । मायामयसीताच्छेदनेनेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कथं तर्हिन्द्रजिता हतेत्याशङ्क्य मायेयमित्याह – वानरानित्यादिना ॥ मोहयित्वा । लङ्कायां स्वव्यतिरिक्तस्य योद्धुरभावात् स्वस्मिन्कर्मव्याकुले वानराः प्रहरेयुः यज्ञश्च विच्छिद्येत । विच्छिन्ने च तस्मिन् ब्रह्मवरानुसारेण स्वस्य विनाशो भविष्यतीति मत्वा वञ्चनमितिभावः ॥ १३-१४ ॥
 </details>
 </details>
 
@@ -788,6 +882,18 @@ prowess of the monkeys there."
 
 —this son of Rāvaṇa becomes unassailable in battle (_durādharṣo bhavaty eṣaḥ_)! Surely it was by him, seeking to bewilder them, that this illusion was deployed (_eṣā māyā prayojitā_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु करोतु होमम्, किं मोहनप्रयासनेत्यत्राह—विघ्नमिति । वानराणां पराक्रमे सति यागस्य विघ्नमान्विच्छतानुसरता संभावयता नूनं निश्चयेन तत्तद्विघ्ननिवृत्तये प्रयोजिता ।
+
+तेनाद्य तद्यागस्य विघ्न एव कर्तव्य इति रहस्यमित्याह—ससैन्या इति । तद्धोमकर्म ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्विच्छता चिन्तयता ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -889,6 +995,16 @@ Lakshmana with us, who are taking an army along with us."
 
 **18:** Remain right here with a composed heart (_svastha-hṛdayaḥ_), exalted in your innate fortitude (_sattva-samucchritaḥ_); dispatch Lakṣmaṇa together with us who lead the army columns (_sainyānukarṣibhiḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हि यतस्त्वां शोककर्शितं दृष्ट्वा सर्वं वानरबलं सीदते सीदति, तस्मात्त्वं स्वस्थहृदयो भूत्वा इहैव तिष्ठ । सैन्यानुकार्षिभिः सर्वसेनां गृहीत्वा गच्छद्भिरस्माभिः प्रधानैः सह लक्ष्मणं प्रेषय ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सैन्यानुकर्षिभिः सैन्यपालैः ॥ १७ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -942,6 +1058,16 @@ sacrifice, by employing his sharp arrows. Then, he will be susceptible of being 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “With his keen arrows (_niśitaiḥ śaraiḥ_), this tiger among men [Lakṣmaṇa] will compel Rāvaṇa&#x27;s son to abandon that ritual (_tyājayiṣyati tat karma_); thereupon he will become vulnerable to being slain (_tato vadhyo bhaviṣyati_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एष रावणिं निशितैः शरैर्व्याकुलीकृत्य तत्कर्म त्याजयिष्यति । ततो हेतोर्मायासिद्ध्यभावाद्वध्यो भविष्यति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्कर्म होमकर्म । णिजन्तत्वाद्विकर्मकत्वम् ॥ १८ ॥
 </details>
 </details>
 
@@ -997,6 +1123,16 @@ bird, can drink his blood like cruel birds."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 His sharp, keen arrows—winged with the feathers of birds as their swift steeds (_patri-patrāṅga-vājinaḥ_)—shall drink [Indrajit&#x27;s] blood (_pāsyanti śoṇitam_) like fierce birds of prey (_patattriṇa ivāsaumyāḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पन्त्रिणां पत्ररूपैरङ्गैर्वाजिनो वेगवन्तस्तस्य लक्ष्मणस्य शरा असौम्याः पत्रिणः कङ्कादय एव शोणितं पास्यन्ति । इन्द्रजित इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एते लक्षणीयाः । पत्रिपन्त्राणि पक्षिपक्षाः, तेषामङ्गानि बर्हाणि, तैः वाजिनः वेगवन्तः ॥ १९ – २० ॥
 </details>
 </details>
 
@@ -1108,6 +1244,16 @@ thunderbolt to destroy the enemies of celestials."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 O best of men, no delay in time (_na kāla-viprakarṣaḥ_) is permissible today toward the destruction of the foe (_ripu-nidhanaṃ prati_); launch him forth (_tvam atisṛja_) for the slaying of the enemy, even as Mahendra hurls his thunderbolt to crush the foe of the gods (_divija-ripor mathane_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रिपुनिधनं प्रति कालविप्रकर्षः कालक्षेपो-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यद्यस्मात्कारणात् रिपुनिधनं प्रति कालविप्रकर्षः कालविलम्बः । अद्य कर्तुं न क्षमः । तत्तस्मात् । त्वं रिपुवधाय वाणीमतिसृज । आज्ञापयेत्यर्थः । यथा महेन्द्र इत्यापन्मात्रेदृष्टान्तः ॥ २१ – २२ ॥
 </details>
 </details>
 

@@ -44,6 +44,15 @@ Having passed the night on the bank of the Gaṅgā, Bharata bids the sleepless 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+That night the son of Raghu lay 
+On Gangá's bank till break of day:
+
+Then with the earliest light he woke 
+And thus to brave S'atrughna spoke.
+</details>
+
 <details><summary>मूलम्</summary>
 
 व्युष्य रात्रिं तु तत्रैव गङ्गाकूले स राघवः ।  
@@ -90,6 +99,27 @@ Ganga, rising at dawn, said to shatrughna as follows:
 
 Having passed the night right there upon the bank of the Gaṅgā (_vyuṣya rātriṃ tu tatraiva gaṅgā-kūle_), that Rāghava Bharata rose at daybreak and spoke these words to Śatrughna (_sa rāghavaḥ bharataḥ kālyam utthāya śatrughnam idam abravīt_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्युष्येति । व्युष्य उषित्वा । रात्रिं रात्रौ । तत्रैव यत्र रामो ऽशयिष्ट  
+तत्रैव । काल्यं प्रत्यूषः । "प्रत्यूषो ऽहर्मुखं काल्यम्" इत्यमरः ।  
+तस्मिन्नित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रात्रिनिवासानन्तरकालिकं वृत्तान्तमाह-- व्युष्येत्यादिभिः । तत्र  
+गङ्गाकूले एव राघवो भरतः रात्रिं व्युष्य उषित्वा कल्यं प्रातरुत्थाय  
+शत्रुघ्नमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ भरतस्य च गङ्गातरणपूर्वकं भरद्वाजाश्रमप्राप्तिः। व्युष्येति। व्युषित्वाउषित्वा। काल्यं प्रत्युषोऽहर्मुखं काल्यंऽ, तदुचितकृत्यमित्यर्थः ॥ १ ॥
+
+तत्रैवयत्र रामोऽशयिष्ट, तत्रैवगो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -99,6 +129,21 @@ Having passed the night right there upon the bank of the Gaṅgā (_vyuṣya rā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Rise up, S'atrughna, from thy bed: 
+Why sleepest thou the night is fled.
+
+See how the sun who chases night 
+Wakes every lotus with his light.
+
+Arise, arise, and first of all 
+The lord of S'ringavera call,
+
+For he his friendly aid will lend 
+Our army o'er the flood to send.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -143,6 +188,19 @@ and be happy. Let him convey the army across the river."
 
 “Śatrughna, arise! Why do you lie asleep? Bring Guha, lord of the Niṣādas, quickly (_śatrughnottiṣṭha kiṃ śeṣe niṣādādhipatiṃ guhaṃ śīghram ānaya_); bless you, he will ferry the army across (_bhadraṃ te tārayiṣyati vāhinīm_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शत्रुघ्नेति । शत्रुघ्नं भद्रं त इति सान्त्वोक्तिः । वाहिनीं गङ्गाम् ।  
+अस्मानित्यर्थसिद्धम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- शत्रुघ्नेति । हे शत्रुघ्न त्वं किं शेषे उत्तिष्ठेत्यर्थः  
+। तत्प्रयोजनमाह-- उत्थाय गुहं शीघ्रमानय । तस्य प्रयोजनमाह-- वाहिनीं  
+गङ्गां तारयिष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -152,6 +210,15 @@ and be happy. Let him convey the army across the river."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus urged, S'atrughna answered: 'I, 
+Remembering Ráma, sleepless lie.'
+
+As thus the brothers, each to each, 
+The lion-mettled, ended speech,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -195,6 +262,63 @@ that Rama alone, I have been wakeful."
 
 Thus urged by his brother, Śatrughna too replied (_bhrātrā śatrughno &#x27;pi pracoditaḥ ity evam abravīt_): “Thinking of that very noble elder brother, I am awake; I have not been sleeping (_jāgarmi nāhaṃ svapimi tam evāryaṃ vicintayan_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आर्यं विचिन्तयन्नहमपि यथा त्वं तथैव जागर्मि न स्वपिमीत्येवमब्रवीदित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जागर्मीति । नाहं स्वपिमि जागर्मीति भ्रात्रा प्रचोदितः शत्रुघ्नोपि  
+तमेवार्यं यस्त्वया चिन्त्यते तमेवार्यं विचिन्तयन् सन् अहमपि जागर्मि न  
+स्वपिमि इत्येवमब्रवीत् । तथैवेति पाठे--यथा त्वं तथैवाहमार्यं  
+विचिन्तयन्नित्यर्थः ।
+
+चरमपर्वनिष्ठस्य प्रथमपर्वाभिनिवेशस्तत्प्रतीत्यर्थतयेति व्यञ्जितम् ।  
+ऽतदवस्थं तु भरतुं शत्रुघ्नो ऽनन्तरस्थितःऽ इति हि पूर्वमप्युक्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जागर्मीति । विप्रचोदितः भरतेन प्रेरितः भ्राता शत्रुघ्नस्तथैव भवत्सदृशम्  
+आर्यं रामं विचिन्तयन्सन् जागर्मि न स्वपिमि इत्येवं वचो ऽब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+जागर्मि नाहं स्वपिमि १तमेवार्यं विचिन्तयन्।
+
+इत्येवमब्रवीत् २भ्रात्रा शत्रुघ्नोऽपि प्रचोदितः ॥ ३ ॥
+
+कार्यं विचिन्तयन्नहं तथैव जागर्मि। यथा आवां शयनात् पूर्वं तथैव मध्ये क्षणमपि मे निद्रा नास्तीत्यर्थः। नाहं स्वपिमीति। रुधादित्वादिट्। इत्येवमब्रवीदिति। नाहमपि स्वपिमीत्युक्तवानित्यर्थः ॥ ३ ॥
+
+वाहिनींगङ्गाम्, अस्मानित्यर्थसिद्धम्गो।
+
+एवं भ्रात्रा प्रचोदितः शत्रुघ्नोऽपि तमेवार्यं विचिन्तयन्नहं जागर्मि नाहं स्वपिमिऽ इत्येवमब्रवीदित्यन्वयः।
+
+१तथैवार्यंच।
+
+२भ्राताच।
+
+॥ २।८९।२,३ ॥ ॥ २।८९।४,५ ॥
+
+इति संवदतोरेवं अन्योन्यं नरसिंहयोः।
+
+आगम्य प्राञ्जलिः काले गुहो भरतमब्रवीत् ॥ ४ ॥
+
+कच्चित्सुखं नदीतीरेऽवात्सीः, काकुत्स्थ शर्वरीम्।
+
+कच्चित्ते सहसैन्यस्य १तावत्सर्वमनामयम् ॥ ५ ॥
+
+अवात्सीः शर्वरींऽ इति अत्यन्तसंयोगे द्वितीया ॥ ५ ॥
+
+सुखं अवात्सीः कच्चिदिति क्रियाविशेषणम्।
+
+१तव सर्वङ।
+
+॥ २।८९।४,५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -204,6 +328,12 @@ Thus urged by his brother, Śatrughna too replied (_bhrātrā śatrughno &#x27;p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Came Guha, the Nishádas' king, 
+And spoke with kindly questioning:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -248,6 +378,17 @@ came in time and with joined palms, addressed Bharata saying:
 
 While those two lions among men were conversing thus with one another (_iti saṃvadator evam anyonyaṃ nara-siṃhayoḥ_), Guha approached at the timely hour with joined palms and spoke to Bharata (_āgamya prāñjaliḥ kāle guho bharatam abravīt_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति संवदतोरेवमन्योन्यं नरसिंहयोः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । नरसिंहयोः पुरुषश्रेष्ठयोः भरतशत्रुघ्नयोः एवमनेन प्रकारेण  
+अन्योन्यं संवदतोः सतोः प्राञ्जलिः गुहः आगम्य इति इदं वचनमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -257,6 +398,15 @@ While those two lions among men were conversing thus with one another (_iti sa�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Hast thou in comfort passed,' he cried, 
+'The night upon the river side?
+
+With thee how fares it? and are these, 
+Thy soldiers, health and at ease?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -300,6 +450,31 @@ well with your army."
 
 “I hope you passed the night comfortably upon the river-bank, O Kākutstha (_kaccit sukhaṃ nadī-tīre &#x27;vātsīḥ kākutstha śarvarīm_), and I hope all is entirely well with you and your army (_kaccit te saha-sainyasya tāvat sarvam anāmayam_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शर्वरीमवात्सीः । अत्यन्तसंयोगे द्वितीया ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कच्चिदिति । शर्वरीं तावत् शर्वर्यां साकल्येन । "यावत्तावच्च साकल्ये"  
+इत्यमरः । सहसैन्यस्य ते सेनासहितस्य तव । सर्वमुपकरणम् अनामयं निरुपद्रवम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- कच्चिदिति । हे काकुत्स्थ भरत नदीतीरे सुखं कच्चित्  
+अवात्सीः सहसैन्यस्य तव कच्चिन्नित्यमनामयं रोगादिराहित्यम् । कच्चिदिति  
+प्रश्ने
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+रामस्यानुवशःरामाधीनः ॥ ६ ॥
+
+सुखमवात्सीः कच्चित्ऽ इति गुहेन प्रश्ने, रात्रावनुभूतसङ्कटादिनिवेदनादिना कालयापनमनिच्छन्, रामदर्शनैकचित्तः, पुनः प्रश्नप्रतिवचनादिकं यथा न स्यात् तथा प्रश्नस्योत्तरं देयमिति मत्वा उत्तरकार्यचिन्तयैव सुखा नः शर्वरीऽ इत्यवदद्भरतः, न तु वस्तुगत्या सुखत्वं शर्वर्याःइति बोधयितुमाह कविःरामस्यानुवश इति।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -309,6 +484,15 @@ well with your army."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus the Nishádas' lord inquired 
+In gentle words which love inspired,
+
+And Bharat, Ráma's faithful slave, 
+Thus to the king his answer gave:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -352,6 +536,17 @@ Rama, replied as follows:
 
 Hearing that speech of Guha uttered out of affection (_guhasya tat tu vacanaṃ śrutvā snehād udīritam_), Bharata, ever submissive to Rāma’s will, spoke this word in reply (_rāmasyānuvaśo vākyaṃ bharato &#x27;pīdam abravīt_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रामस्यानुवशो रामाधीनः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गुहस्येति । स्नेहादुदीरितमुच्चारितं गुहस्य इदं वचनं श्रुत्वा रामस्य  
+अनुवशः अनुचरः भरतो ऽपि इदं वचनमब्रवीत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -369,6 +564,12 @@ Thanking Guha for his hospitality, Bharata asks to cross the Gaṅgā; Guha’s 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'The night has sweetly passed, and we 
+Are highly honoured, King, by thee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -414,6 +615,25 @@ your fisher-men ferry us across Ganga River on your courtless boats."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Our night was comfortable, O king, and we have been honored by you (_sukhā naḥ śarvarī rājan pūjitāś cāpi te vayam_); now let your boatmen ferry us across the Gaṅgā in many boats (_gaṅgāṃ tu naubhir bahvībhir dāśāḥ santārayantu naḥ_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते त्वया पूजिताः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- सुखेति । हे धीमन् ये वयं सुपूजिताः तेषां नः अस्माकं  
+शर्वरी रात्रिः सुखा ऽभवदिति शेषः, बह्वीभिः नौभिः दाशाः कैवर्तकाः गङ्गां  
+नः सन्तारयन्तु
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ते पूजिता इति। त्वया पूजिता इति यावत्, क्तस्य च वर्तमानेऽ इति षष्ठी ॥ ७ ॥
+
+१धीमन्च।
 </details>
 </details>
 
@@ -470,6 +690,31 @@ multitude of his people (as follows):
 
 Thereupon, hearing Bharata’s command, Guha hastened (_tato guhaḥ saṃtvaritaṃ śrutvā bharata-śāsanam_), re-entered his town, and spoke to his kinsfolk (_pratipraviśya nagaraṃ taṃ jñāti-janam abravīt_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतिप्रविश्य ततो निवृत्तिपूर्वकं प्रविश्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । प्रतिप्रविश्य पुनः प्रविश्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । गुहः भरतशासनं श्रुत्वा ततः सन्तारणहेतोः नगरं प्रति प्रविश्य तं  
+ज्ञातिजनमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रतिप्रविश्यप्रतिनिवृत्त्य ॥ ८ ॥
+
+संत्वरितं प्रतिप्रविश्येत्यन्वयः।
+
+१सन्त्वरितःच।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -479,6 +724,23 @@ Thereupon, hearing Bharata’s command, Guha hastened (_tato guhaḥ saṃtvarit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now let thy servants boats prepare, 
+Our army o'er the stream to bear.'
+
+The speech of Bharat Guha heard, 
+And swift to do his bidding stirred.
+
+Within the town the monarch sped 
+And to his ready kinsmen said:
+
+'Awake, each kinsman, rise, each friend! May every joy your lives attend.
+
+Gather each boat upon the shore 
+And ferry all the army o'er.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -522,6 +784,12 @@ Let us carry the army across the river."
 
 “Arise, awake, and may auspiciousness ever attend you (_uttiṣṭhata prabudhyadhvaṃ bhadram astu ca vaḥ sadā_)! Draw up the boats to the bank; we shall ferry the army across (_nāvaḥ samanukarṣadhvaṃ tārayiṣyāma vāhinīm_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- उत्तिष्ठतेति । उत्तिष्ठत प्रबुध्यध्वं यूयमिति शेषः ।  
+नावः नौकाः समुपकर्षध्वं वाहिनीं गङ्गां तारयिष्यामि भरतसेनामिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -531,6 +799,15 @@ Let us carry the army across the river."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus Guha spoke: nor they delayed, 
+But, rising quick, their lord obeyed,
+
+And soon, from every side secured, 
+Five hundred boats were ready moored.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -574,6 +851,34 @@ together five hundred boats from every quarter.
 
 Thus addressed, they rose in haste at the royal command (_te tathoktāḥ samutthāya tvaritā rāja-śāsanāt_) and swiftly brought together five hundred boats from every side (_pañca nāvāṃ śatāny āśu samāninyuḥ samantataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नावां पञ्चशतानि समानिन्युः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । तथोक्तास्ते कैवर्तकाः राजशासनात् त्वरिताः सन्तः नावां पञ्चशतानि  
+स्वस्तिकविज्ञेयाः स्वस्तिकेन नाम्ना राजनौकाबोधकचिह्नविशेषेण वा विज्ञेयो  
+विज्ञानं यासां ताः महाघण्टाधराः बृहद्घण्टाविशिष्टाः पुरुषास्तान्  
+आसमन्ताद्भावेन धरन्ति ताः पताकिन्यः पताकाविशिष्टाः युक्तवाहाः युक्ताः  
+वाहाः वाहकाः यासु ताः सुसंहताः दृढबन्धनादियुक्ताः शोभमानाः अन्याः ताभ्यो  
+विलक्षणाश्च नावः समानिन्युः ।
+
+"युक्तवाता" इति पाठान्तरम् । श्लोकद्वयमेकान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ते तथोक्ताः समुत्थाय त्वरिता राजशासनात्।
+
+पञ्च नावां शतान्याशु समानिन्युः समन्ततः ॥ १० ॥
+
+नावां पञ्चशतानि समानिन्युरिति योजना ॥ १० ॥
+
+॥ २।८९।९,१० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -583,6 +888,15 @@ Thus addressed, they rose in haste at the royal command (_te tathoktāḥ samutt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Some reared aloft the mystic sign, 
+And mighty bells were hung in line:
+
+Of firmest build, gay flags they bore, 
+And sailors for the helm and oar.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -626,6 +940,43 @@ together with appropriate sails and adorned with flags.
 
 Others too they brought—splendid royal barges known as _Svastikas_, bearing great bells (_anyāḥ svastika-vijñeyā mahā-ghaṇṭā-dharā varāḥ_), gay with banners, well-sheltered from gales, and firmly riveted (_śobhamānāḥ patākābhir yukta-vātāḥ susaṃhatāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्याः पञ्चशतनौकाभ्योऽन्याः । स्वस्तिकविज्ञेयाः स्वस्तिकाख्यया लोकप्रसिद्धा राजार्हनौभेदाः । महाघण्टां धारयन्ति ता महाघण्टाधराः पताकास्ता धारयन्तीत्यर्थः । शोभमानाः स्वर्णादिरूपितचित्रैः शोभमानाः । पताकिन्यो बह्वरित्रवत्यः । अरित्रं नावाकर्षणदण्डः । युक्तवाहा नौवहने नाविकवत्यः । ऽयुक्तवाताःऽ इति पाठे युक्तगतयः । सुसंहता दृढसंधिबन्धाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्या इति । अन्याः क्षुद्राभ्यः पञ्चशतनौभ्यः अन्याः स्वस्तिकविज्ञेयाः  
+ऽस्वस्तिकः सर्वतो भद्रःऽ इत्युक्तस्वस्तिकाख्यरचनाविशेषविशिष्टतया  
+निर्मितत्वात् स्वस्तिका इति विज्ञेयाः । ताश्च नौद्वयसङ्घटनेन सम्पद्यन्ते  
+। चतुर्षु कोणेषु महाघण्टाधराः । वराः राजार्हतया श्रेष्ठाः । शोभमानाः  
+कनकरूषिततया शोभमानाः । युक्तवाताः फलककुड्यकरणेन मध्येमध्ये  
+गवाक्षनिर्माणेन च महावातनिवारणादुचितवाताः । सुसंहताः  
+राजारोहणस्थानत्वेनायसकीलादिभिर्दृढसन्धिबन्धाः । अत्रापि नाव  
+आनित्युरित्यनुकृष्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अन्याः पूर्वोक्तव्यतिरिक्ताः स्वस्तिकविज्ञायाः स्वस्तिकाख्यारचनाविशेषविशिष्टतया निर्मितत्वात्स्वस्तिका इति विज्ञेयाः । युक्तवाहाः पर्याप्तकर्णधारयुक्ताः । युक्तवाता इति पाठेचारुफलकभित्तिसमावरणेन परिमितवाताः । सुसंहताः दृढसन्धिबन्धाः समानित्युरित्यनुषङ्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अन्याःपञ्चशतीनौकाभ्योऽन्याः स्वस्तिकविज्ञेयाःस्वस्तिकाख्यया प्रसिद्धाः, राजाधिष्ठानार्हनौकाभेदः स्वस्तिकाख्यः। तथात्वमेव तस्य प्रदर्श्यतेमहाघण्टेत्यादि। महाघण्टां धारयन्तीति महाघण्टाधराः घण्टालम्बनाधारतिर्यग्दण्डाः तास्तथा धारयन्तीति तथा छान्दसो दीर्घः। पृथक्पदमपिमहत्यःबृहत्यः घण्टाः यासां तास्तथा। धरायांधारणशक्तिविषये अधराः याभ्यस्तास्तथा। शोभमानाःरुक्मादिरूषितचित्रप्रतिमादिशोभासाधनैः शोभमानाः। युक्तवाताःउचितगतयः, गत्यर्थवातेः भावे निष्ठा।
+
+सुसंयताःदृढसन्धिबन्धाः ॥ ११ ॥
+
+अन्याःक्षुद्राभ्यः पञ्चशतनौभ्योऽन्याः। स्वस्तिकविज्ञेयाः स्वस्तिकः सर्वतोभद्रःऽ इत्युक्तस्वस्तिकाकारावयवरचनाविशेषविशिष्टतया निर्मितत्वात् स्वस्तिका इति विज्ञेयः, ताश्च नौद्वयसङ्घटनेन सम्पद्यन्ते। चतुर्षु कोणेषु महाघण्टाधराः। वराःराजार्हतया श्रेष्ठाः। शोभमानाःकनकरूषिततया शोभमानाः। युक्तवाताःफलककुड्यकरणेन मध्येमध्ये गवाक्षनिर्माणेन च महावातनिवारणादुचितवाताः। सुसंहताःराजारोहणस्थानत्वेनायसकीलादिभिः दृढसन्धिबन्धाःगो। पताकिन्यः बह्लरित्रवत्यः अरित्रं नावाकर्षणदण्डः युक्तवाहाःनौवहने नाविकवत्यःति। युक्तवाहाःपर्याप्तकर्णधारयुक्ताःती।
+
+१पताकिन्यःच
+
+२वाहाःच।
+
+३सुसंहताःङ। च।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -635,6 +986,12 @@ Others too they brought—splendid royal barges known as _Svastikas_, bearing gr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+One such King Guha chose, whereon, 
+Of fair white cloth, an awning shone,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -679,6 +1036,34 @@ canvas, re-echoing with acclamations and which was beautiful.
 
 Then Guha brought forward an auspicious barge known as a _Svastika_, carpeted with white woolen blankets and resounding with joyful music and bells (_tataḥ svastika-vijñeyāṃ pāṇḍu-kambala-saṃvṛtāṃ sanandi-ghoṣāṃ kalyāṇīṃ guho nāvam upāharat_); aboard it climbed Bharata and the mighty Śatrughna (_tām āruroha bharataḥ śatrughnaś ca mahā-balaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । ततः तासु स्वस्तिकविज्ञेयादिषु मध्ये पाण्डुकम्बलेन संवताम्  
+आच्छन्नतलप्रदेशाम् । सनन्दिघोषां हर्षजनककिङ्किण्यादिघोषयुक्ताम् ।  
+कल्याणीं शोभनाम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । सनन्दिघोषां हर्षजनककिङ्किण्यादिघोषयुक्ताम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः सर्वनौकासमानयनानन्तरं पाण्डुकम्बलेन  
+राजोचितास्तरणीभूतकम्बलविशेषेण संवृतां सनन्दिघोषां सनन्दी आनन्दजनकः घोषो  
+यस्यां तां स्वस्तिकविज्ञेयां नावमुपाहरत्
+
+तामिति । तां स्वस्तिकाख्यां नावं भरतादिः आरुरोह
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पाण्डुकम्बलःमृदुकम्बलभेदः। सनन्दिरघोषां उपरिप्रतिष्ठितमङ्गलवादकक्रियमाणमङ्गलवादित्रघोषसहिताम्। गुहो नावमुपाहरदिति। राजाधिरोहणार्थं प्रथमत इति शेषः ॥ १२ ॥
+
+सनन्दिघोषांहर्षजनककिङ्किण्यादिघोषयुक्ताम्गो। ती।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -698,6 +1083,39 @@ After Vasiṣṭha, the Brāhmaṇas, the queens, and the carts embark, the roar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And sweet musicians charmed the ear,-- 
+And bade his servants urge it near.
+
+Then Bharat swiftly sprang on board, 
+And then S'atrughna, famous lord,
+
+To whom, with many a royal dame, 
+Kaus'alyá and Sumitrá came.
+
+The household priest went first in place, 
+The elders, and the Brahman race,
+
+And after them the monarch's train 
+Of women borne in many a wain,
+
+Then high to heaven the shouts of those 
+Who fired the army's huts, arose,
+
+With theirs who bathed along the shore, 
+Or to the boats the baggage bore.
+
+Full freighted with that mighty force 
+The boats sped swiftly on their coarse,
+
+By royal Guha's servants manned, 
+And gentle gales the banners fanned.
+
+Some boats a crowd of dames conveyed, 
+In others noble coursers neighed;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -752,6 +1170,47 @@ provisions.
 **13:** Kausalyā, Sumitrā, and the other royal ladies also embarked (_kausalyā ca sumitrā ca yāś cānyā rāja-yoṣitaḥ_); prior to them the family priest Vasiṣṭha, the elders, and the Brāhmaṇas had boarded (_purohitaś ca tat-pūrvaṃ guravo brāhmaṇāś ca ye_), and thereafter the wives of the king and likewise the carts and market-wares were loaded (_anantaraṃ rāja-dārās tathaiva śakaṭāpaṇāḥ_).
 
 **14:** The clamor of those setting fire to their temporary camp-huts, of those plunging into the river-crossing (_āvāsam ādīpayatāṃ tīrthaṃ cāpy avagāhatām_), and of those gathering up their utensils and baggage touched the vault of heaven (_bhāṇḍāni cādadānānāṃ ghoṣas tridivam aspṛśat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्पूर्वं समातृकभरतारोहणात्पूर्वमनन्तरं तेषां तासां चानन्तरम् । राजदारा अनुचरप्रभृतयः । शकटान्यापणाः पण्यानीतरनौष्वारोपिता इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भरतशत्रुघ्नव्यतिरिक्तानामन्यासु नौष्वारोहणक्रममाह--कौसल्येत्यादिना ।  
+राजयोषितः आगता इति शेषः । तत्पूर्वं तासां पूर्वं पुरोहितो गुरवो  
+ब्राह्मणाश्च ये आगतास्ते आरुरुहुः । अनन्तरं राजदाराः कौसल्यादयः आरुरुहुः  
+।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कौसल्येत्यादि । राजयोषितः आगता इति शेषः । तत्पूर्वं तासां पूर्वम् । पुरोहितो गुरवो ब्राह्मणाश्च ये आगतास्ते आरुरुहुः । अनन्तरं राजदाराः कौसल्याप्रमुखा राजदाराः तथैवारुरुहुः । तथैव शकटापणाः शकटाश्च आपणाश्च आपणस्थपदार्थाश्च आरुरुहुः आरोपयामासुरित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पुरोहित इति । तत्पूर्वं भरतसहितकौशल्याद्यारोहणात्पूर्वस्मिन्काले  
+पुरोहितो वशिष्ठः गुरवः महान्तः ब्राह्मणाश्च ये सन्ति ते ऽप्यारुरुहुः ।  
+अनन्तरं भरतसहितकौशल्यारोहणादव्यवहितोत्तरकाले राजदाराः राजकुलस्त्रियः  
+आरुरुहुः, तथा तदनन्तरं शकटापणाः शकटाः आपणाः आपणसामग्र्यश्च आरुरुहुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पुरोहितश्च तत्पूर्वं गुरवो ब्राह्मणाश्च ये।
+
+अनन्तरं राजदाराः तथैव शकटापणाः ॥ १४ ॥
+
+तत्पूर्वमिति। समादृकभरतारोहणात् पूर्वं नावान्तरेष्वारुरुहुरिति शेषः। अनन्तरंभरतारोहणानन्तरम्। राजदाराःअनुचरप्रभुस्त्रियः। शकटानि आपणाःपण्यानि च तथा, आरोपिता इति शेषः ॥ १३१४ ॥
+
+१महायशाःङ।
+
+तत्पूर्वंतासां पूर्वंगो।
+
+॥ २।८९।१३,१४ ॥
 </details>
 </details>
 
@@ -816,6 +1275,34 @@ practise was also believed to bring triumph to the troops who resorted to it.
 
 Pennoned and manned by the boatmen themselves (_patākinyas tu tā nāvaḥ svayaṃ dāśair adhiṣṭhitāḥ_), those swift-gliding vessels, bearing the embarked multitude, sped across at that time (_vahantyo janam ārūḍhaṃ tadā sampetur āśugāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आवासमुषितावासमादीपयतामग्निरसात्कुर्वताम् । अयं सेनाधर्मः । तीर्थं नद्यवतारमवगाहतामहमहमिकया विशताम् । भाण्डान्युपकरणानि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आवासं सेनानिवेशम् । आदीपयताम् अग्निना ज्वलयताम् । राजभटा हि निर्गमनकाले  
+श्रीसमागमार्थमावासं दहन्तीति प्रसिद्धिः । तीर्थम् अवतरणप्रदेशम् ।  
+अवगाहतां नावारोहणार्थमहमहमिकया आगच्छतामित्यर्थः । स्नानं कुर्वतामिति वा  
+। भाण्डानि उपकरणानि । आददानानां मदीयमिदं मदीयमिदमिति त्वरया स्वीकुर्वतां  
+जनानाम् । घोषस्त्रिदिवमस्पृशत् महान् घोषो जात इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आवासमिति । आवासं निवासस्थानमादीपयतां वस्तुनिरीक्षणार्थं महादीपादिना  
+प्रकाशं कुर्वतां तीर्थं गङ्गामवगाहतां च भाण्डानि पाकसाधनानि आददानानां  
+गृह्णतां च घोषः शब्दस्तु दिवं स्वर्गमस्पृशत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आवासंउषितावासं आदीपयतांअग्निसात्कुर्वताम्, अयं राजधर्मः। तीर्थःनद्यवतारः। तदवगाहतांअहमहमिकया प्रविशताम्। भाण्डानिसर्वोपकरणानि ॥ १५ ॥
+
+आवासंसेनानिवेशं, आदीपयतांअग्निना ज्वलयतां, राजभटा हि निर्गमनकाले श्रीसमागमार्थं आवासं दहन्तीति प्रसिद्धिःगो। प्रातरेव प्रस्थानात् दीपारोहणादीनां नात्र प्रसक्तिः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -825,6 +1312,12 @@ Pennoned and manned by the boatmen themselves (_patākinyas tu tā nāvaḥ svay
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Some chariots and their cattle bore, 
+Some precious wealth and golden store.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -868,6 +1361,28 @@ carrying those passengers.
 
 Some boats were filled with women and others with horses (_nārīṇām abhipūrṇās tu kāścit kāścic ca vājinām_), while others there carried valuable chariots and draught-animals (_kāścid atra vahanti sma yāna-yugyaṃ mahā-dhanam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पताकिन्य इति । पताकिन्यः वाय्वाकर्षणाय कृतपताकाः स्वयं संपेतुः आशुगत्वेन  
+दाशाधिष्ठानमात्रेणानायासेन जग्मुरित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पताकिन्य इति । दाशैर्धीवरैः अधिष्ठितास्ताः भरतादिभिरारूढा आशुगाः  
+पताकिन्यो नावस्तु वहन्त्यः सत्यः जनं भरतादिं स्वयं सम्पेतुः अनायासेन  
+उत्तारयामासुरित्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आशु गच्छन्तीत्याशुगाः ॥ १६ ॥
+
+पताकिन्यःवाय्वाकर्षणाय कृतपताकाः स्वयं सम्पेतुःआशुगत्वेन दाशाधिष्ठानमात्रेणानायासेन जग्मुरित्यर्थःगो।
+
+१स्वस्वङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -877,6 +1392,12 @@ Some boats were filled with women and others with horses (_nārīṇām abhipūr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Across the stream each boat was rowed, 
+There duly disembarked its load,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -920,6 +1441,38 @@ animals of draught of great value.
 
 Having reached the farther bank and disembarked that multitude (_tāḥ sma gatvā paraṃ tīram avaropya ca taṃ janam_), the returning boats were rowed in sportive water-maneuvers by the boatmen’s kinsfolk (_nivṛttāḥ kāṇḍa-citrāṇi kriyante dāśa-bandhubhiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सम्प्रति ता नावः कीदृग्विधा इत्यपेक्षायामाह--नारीणामित्यादि ।  
+नारीणामभिपूर्णाः नारीभिरभिपूर्णाः । वाजिनामभिपूर्णाः  
+आरोहणार्हवाजिभिरभिपूर्णाः । दघ्नः पूर्ण इति महाभाष्यकारवचनप्रामाण्यात्  
+पूर्ण शब्दयोगे "पूरणगुण--" इत्यादिना षष्ठी तृतीयार्थे षष्ठी वा ।  
+यानयुग्यं यानानि रथशकटादीनि युग्यानि अश्वतरबलीवर्दादीनि । "सर्वो  
+द्वन्द्वो विभाषयैकवद्भवति" इत्येकवद्भावः । महाधनं बहुमूल्यम् ।  
+"बहुमूल्यं महाधनम्" इत्यमरः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आवासमिति । आवासं सेनानिवेशः । तीर्थम् अवतरणप्रदेशः । भाण्डानि उपकरणानि ॥ २।८९।१४,१५ ॥
+
+नारीणामिति । नारीणामभिपूर्णाः नारीभिरभिपूर्णाः । वाजिनाम् आरोहणार्हवाजिभिरभिपूर्णाः । यानयुग्यं यानानि रथशकटादीनि, युग्यानि अश्वाश्वतरबलीवर्दादीनि च यानयुग्यम् । महाधनं बहुमूल्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नारीणामिति । काश्चिन्नावस्तु नारीणां नारीभिः अभिपूर्णाः काश्चित्तु  
+वाजिनामभिपूर्णाः काश्चित्तु महाधनं बहुधनविशिष्टं यानयुग्यं यानानि  
+रथादीनि युग्यानि अश्वबलीवर्दादयस्तेषां समाहारस्तत् वहन्ति स्म
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नारीणामभिपूर्णा इति। रसस्य पूर्णा इत्यादौ सर्वप्रसिद्धा पूर्णयोगे तृतीयार्थे षष्ठी। यानानिरथशकटादीनि, युग्यानिअश्वाश्वतरबलीवर्दादीनि, महाधनंजीवाजीवरूपनानाप्रकारम् ॥ १७ ॥
+
+महाधनंबहुमूल्यं बहुमूल्यं महाधनम्ऽ इत्यमरःगो।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -937,6 +1490,12 @@ Pennoned elephants swim across like bannered mountains while soldiers cross on r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And then returning on its way, 
+Sped here and there in merry play.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -981,6 +1540,34 @@ return journey, the kinsfolk of guha plied them as easily as toy- boats made of 
 
 Urged on by their riders, the elephants adorned with pennons (_sa-vaijayantās tu gajā gajāroha-pracoditāḥ_), swimming across, shone like bannered mountains (_tarantaḥ sma prakāśante sa-dhvajā iva parvatāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ता इति । काण्डचित्राणि काण्डे वारिणि चित्राणि चित्र गमनानि क्रियन्ते  
+अक्रियन्त । "काण्डो ऽस्त्री दण्डबाणार्ववर्गावसरवारिषु" इत्यमरः ।  
+दाशबन्धुभिः दाशाभासैः दाशस्य गुहस्य बन्धुभिरिति वा ।  
+भाराभावकृतलाघवातिशयेन निवर्तनकालिकदाशलीलोच्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ताः स्मेति । ताः नावः । तं जनम् अवरोप्य निवृत्ताः । दाशबन्धुभिः दशश्रेष्ठैः । काण्डचित्राणि काण्डे वारिणि चित्राणि विचित्रगमनानि क्रियन्ते निवृत्तिसमये भारावरोपणलघुत्वजनितेन सौकर्येण विचित्रगतिसहितं दाशैरानीयन्तेत्यर्थः । "काण्डो ऽस्त्री दण्डबाणार्ववर्गावसरवारिषु " इत्यमरः । काण्डचित्रा इति पाठः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ता इति । परं तीरं गत्वा तं स्वेषु स्थितं जनमवरोप्य निवृत्तास्ताः  
+भरताद्यधिष्ठिताः नावः दाशबन्धुभिः काण्डचित्राणि काण्डे जले चित्राणि  
+खेलनोपस्करणानि क्रियन्ते "काण्डो ऽस्त्री दण्डबाणार्ववर्गावसरवारिषु"  
+इत्यमरः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+धनमवरोप्य निवृत्ताः ता नावः समारुह्य दाशबन्धुभिः क्रीडार्थं काण्डचित्राणि, काण्डोऽस्त्री दण्डबाणार्वगर्वावसरवारिषुऽ, जलेषु चित्र गमनानि लघुत्वात् क्रियन्ते स्मेत्यर्थः ॥ १८ ॥
+
+दाशबन्धुभिः दाशाभासैः, दाशस्यगुहस्य बन्धुभिरिति वा। भाराभावकृतलाघवातिशयेन निवर्तनकालिकदाशलीलोच्यतेगो। (दाशबन्दुभिःदाशश्रेष्ठैःती।) दाशाश्च ते बन्धवश्चदाशबन्धवः इति वा। प्रीत्यतिशयात्तथोक्तिः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -990,6 +1577,15 @@ Urged on by their riders, the elephants adorned with pennons (_sa-vaijayantās t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then swimming elephants appeared 
+With flying pennons high upreared.
+
+And as the drivers urged them o'er, 
+The look of winged mountains wore.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1033,6 +1629,33 @@ river, looked life winged mountains.
 
 Some boarded boats and others crossed on rafts (_nāvaś cāruruhuś cānye plavais terus tathāpare_), some crossed by means of large and small water-jars, and others swam across with their arms (_anye kumbha-ghaṭais terur anye teruś ca bāhubhiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सवैजयन्ता इति । सवैजयन्ताः सपताकाः सगृहा वा । राजानो हि गजोपरि गृहाणि  
+निर्माय गच्छन्ति । तरन्तः प्लवन्तः "तृ़ प्लवनतरणयोः" । सध्वजाः सगमनाः  
+"ध्वज गतौ" जङ्गमपर्वता इव प्रकाशन्ते इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सवैजयन्ताः सपताकाः
+
+कुम्भाः अधिकप्रमाणाः,घटाः न्यूनप्रमाणाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । गजारोहैः प्रचोदिताः प्रेरिताः सवैजयन्ताः ध्वजसंहितास्तरन्तो गजाः  
+सपक्षाः पर्वता इव प्रकाशन्ते स्म
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सवैजयन्ताःसध्वजाः, "वैजयन्ते गृहे शत्रुप्राकारध्वजयोरपि" ॥ १९ ॥
+
+सवैजयन्ताःसपताकाः, सगृहा वा राजानो हि गजोपरि गृहाणि निर्माय गच्छन्ति। सध्वजाःसगमनाः, ध्वज गतौऽ जङ्गमपर्वता इव प्रकाशन्त इत्यर्थःगो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1042,6 +1665,18 @@ Some boarded boats and others crossed on rafts (_nāvaś cāruruhuś cānye plav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Some men in barges reached the strand, 
+Others on rafts came safe to land:
+
+Some buoyed with pitchers crossed the tide, 
+And others on their arms relied.
+
+Thus with the help the monarch gave 
+The army crossed pure Gangá's wave:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1086,6 +1721,27 @@ others swam across with the help of big and small earthen vessels. The rest swam
 
 Ferried across the Gaṅgā by the boatmen themselves, that auspicious army (_sā puṇyā dhvajinī gaṅgāṃ dāśaiḥ santāritā svayam_) marched at the _Maitra_ hour to the noble forest of Prayāga (_maitre muhūrte prayayau prayāga-vanam uttamam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नाव इति । नावः क्षुद्रनावः प्लवैः तृणकाष्ठनिर्मितैः कुम्भघटैः  
+कुम्भरूपघटैः सूक्ष्मवदना घटाः कुम्भाः ते हि तरणसाधनानि न घटमात्रम् ।  
+बाहुभिः केवल बाहुभिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तरणप्रकारमेवाह-- नाव इति । अन्ये बहवः नावमारुरुहुः अपरे प्लवैः  
+वैणुतृणादिनिर्मितैस्तेरुः अन्ये कुम्भघटैः घटयुक्तघटैस्तेरुः अन्ये  
+बाहुभिस्तेरुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वेणुतृणादिनिर्मिताःप्लवाः, उडुपं तु प्लवः कोलःऽ,। कुम्भाःकूपोदकोद्धारणोचितपरिमाणाः कलशभेदाः। घटाःअनेककुम्भजलग्राहिणः । तैर्यथोचितं केचित् तेरुः ॥ २० ॥
+
+कुम्भघटैःकुम्भरूपघटैः, सूक्ष्मवदना घटाःकुम्भाः, ते हि तरणसाधनानि, न घटमात्रम्गो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1095,6 +1751,12 @@ Ferried across the Gaṅgā by the boatmen themselves, that auspicious army (_s�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then in auspicious hour it stood 
+Within Prayuga's famous wood.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1153,6 +1815,52 @@ Aindragna, Nairta, Varunaryamana and Bhagi.
 
 Having comforted and refreshed the army and encamped it at its ease (_āśvāsayitvā ca camūṃ niveśayitvā ca yathopajoṣam_), the great-souled Bharata, accompanied by his officiating priests, set out to behold Bharadvāja, preeminent among sages (_mahātmā draṣṭuṃ bharadvājam ṛṣi-pravaryam ṛtvig-vṛtaḥ san bharataḥ pratasthe_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सेति । पुण्या गङ्गास्रानादिना पूता । ध्वजिनी सेना स्वयं नतु परप्रेरणेन ।  
+मैत्रे मुहूर्ते दिवसस्य पञ्चदशभागेषु घटिकाद्वयात्मके तृतीये मुहूर्ते  
+"द्वे तु नाड्यो मुहूर्तो ऽस्त्री" इति वैजयन्ती । मुहूर्तसंख्योक्ता  
+बृहस्पतिना--ऽरौद्रः सार्पस्तथा मैत्रः पैत्रो वासव एव च । आप्यो  
+वैश्वस्तथा ब्राह्मप्राजेशैन्द्रास्तथैव च । ऐन्द्राग्नो नैऋतश्चैव  
+वारुणार्यमणौ भगी । एते ऽह्नि क्रमशो ज्ञेया मुहूर्ता दशपञ्च चऽ इति ।  
+(पाठभेदः । तस्य मैत्रनामत्वं विन्ध्यमाधवीये प्रोक्तं  
+यथा--"आर्द्रोरगमित्रमघावसुजलविश्वाभिजिद्विरिञ्चेन्द्राः ।  
+ऐन्द्राग्नमूलवरुणार्यमभगयुक्ता दिवामुहूर्ताः स्युः ॥ " इति । मैत्रे  
+मुहूर्त्ते तारिता सती प्रयागवनं ययावित्यन्वयः । घटिकाषट्क एव  
+गङ्गातरणमिति भावः । यद्वा मैत्रे प्रयागवनं ययावित्यन्वयः । तत्रातिथ्येन  
+निरवधिकभोगलाभात् मुहूर्त्तविशेषोक्तिः )
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मैत्रे मुहूर्ते रौद्रादिषु पञ्चदशघटिकामुहूर्तेषु तृतीयो मुहूर्तः तस्मिन् । तथा चोक्तम् "रौद्रः सार्पस्तथा
+
+मैत्रः पैत्रो वासव एव च । आप्यो वैश्वस्तथा ब्रह्मा प्राजेशेन्द्राग्नमुच्यते । ऐन्द्रोथ निर्ऋतिश्चैव वारुणार्यमदेवताः । एते क्रमेण विज्ञेया मुहूर्ता दशपञ्च च ॥ " इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । पुण्या नित्यं वसिष्ठादिसंसर्गेण पूता दाशैः कैवर्तकैः स्वयं गङ्गां  
+सन्तारिता ध्वजिनी सा सेना मैत्रे मैत्रसञ्ज्ञके मुहूर्ते  
+सूर्योदयात्तृतीये घटिकाद्वयात्मके उत्तमं प्रयागवनं प्रययौ, एतेन  
+मुहूर्तद्वयेन गङ्गासन्तरणमिति सूचितम् । "रौद्रः सार्पस्तथा मैत्रो पौत्रो  
+वासव एव च । आर्यो वैश्यस्तथा ब्राह्मः प्राजो रौद्रो ऽग्निरेव च ।
+
+ऐन्द्रो ऽथ निर्ऋतिश्चैव वारुणो यमसायकौ । एते क्रमेण विज्ञेया मुहूर्ता दश  
+पञ्च चा ॥ " इति वचनमिति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मैत्रे मुहूर्त इति। रौद्रः सार्पः तथा मैत्रःऽ इत्यनुक्रान्तः उदयमारभ्य तृतीयो मुहूर्तः, द्वे तु नाड्यौ मुहूर्तोऽस्त्रीऽ इति वैजयन्ती ॥ २१ ॥
+
+पुण्यागङ्गास्नानादिना पूतागो।
+
+१पुण्यां ध्वजिनी गङ्गांच।
+
+मैत्रे मुहूर्तेदिवसस्य पञ्चदशभागेषु घटिकाद्वयात्मके तृतीये मुहूर्ते, द्वे तु नाड्यौ मुहूर्तोऽस्त्रीऽ इति वैजयन्ती৷৷। घटिकाषट्क एव गङ्गातरणमिति भावः। यद्वा मैत्रे प्रयागवनं ययावित्यन्वयः। तत्र आतिथ्येन निरवधिकभोगलाभात् मुहूर्तविशेषोक्तिःगो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1164,6 +1872,22 @@ Having comforted and refreshed the army and encamped it at its ease (_āśvāsay
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The prince with cheering words addressed 
+His weary mem, and bade them rest
+
+Where'er they chose and he, 
+With priest and deacon by his side,
+
+To Bharadvaja's dwelling hied 
+That best of saints to see. [^gr2_2_89_p1_n1] [^gr2_2_89_p1_n2]
+
+[^gr2_2_89_p1_n1]: The svastika, a little cross with a transverse line at each extremity.
+
+[^gr2_2_89_p1_n2]: When an army marched it was customary to burn the huts in which it had spent the night.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1217,6 +1941,44 @@ foremost of sages.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Approaching the hermitage of that high-souled Brāhmaṇa, the chaplain of the gods (_sa brāhmaṇasyāśramam abhyupetya mahātmano deva-purohitasya_), he beheld the great and lovely grove of that best of Brāhmaṇas, with its charming leaf-huts and clumps of trees (_dadarśa ramyoṭaja-vṛkṣa-ṣaṇḍaṃ mahad vanaṃ vipra-varasya ramyam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आश्वासयित्वेति । आश्वासयित्वा सान्त्वयित्वा । यथोपजोषं यथासुखम् ।  
+"तूष्णीमर्थे सुखे जोषम्" इति वैजयन्ती । ऋषिप्रवर्यम् ऋषिश्रेष्ठम्  
+(पाठभेदः । आश्वासयित्वेति । महात्मा महामतिः । स्वयं खिन्नोपि अखिन्न इव  
+पराश्वासनपरः भरतः राज्यभरणदक्षः ऽभरत इति राज्यस्य भरणात्ऽ इति  
+सहस्रानीकवचनात् । चमूं महाजनम् । अविशेषेण आश्वासयित्वा महानायासो वो जात  
+इति प्रियोक्तिभिः सान्त्वयित्वा यथोपजोषं यथासुखं निवेशयित्वा यत्र  
+प्रदेशे तेषां सुखं भवति तत्र प्रदेशे तान्निवेशयित्वा । प्रवर्षं  
+प्रकृष्टवर्षम् । बहुवयस्कमिति यावत् । "भरद्वाजो ह  
+त्रिभिरायुर्भिर्ब्रह्मचर्यमुवास तं ह जीर्णिं स्थविरं शयानम्" इति श्रुतेः  
+। एतेन वयोवृद्धत्वमुक्तम् । ज्ञानवृद्धत्वमाह ऋषिमिति । "ऋष दर्शने" इति  
+धातुः । भरद्वाजं "बृहतो भरद्वाजः" इति श्रुतिप्रसिद्धम्) द्रष्टुं  
+दर्शनपूर्वकमभिवन्दिन्तुम् । तादृशस्य ऋषेर्विनीतवेषदर्शनीयत्वेन  
+ऋत्विग्भिर्वसिष्ठादिभिः वृतः सन् प्रतस्थे पद्भ्यामेव जगाम
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आश्वासयित्वेति । यथोपजोषम् यथासुखम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आश्वासयित्वेति । महात्मा भरतः चमूं सेनामाश्वासयित्वा आश्वास्य यथोपजोषं  
+यथासुखं निवेशयित्वा निवेश्य प्रस्थाप्य ऋषिप्रवर्यं भरद्वाजं द्रष्टुं  
+प्रतस्थे "तूष्णीमर्थे सुखे जोषम्" इति वैजयन्ती
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आश्वासयित्वाविश्रम्य। यथोपजोषंयथासुखं निवेशयित्वा च, तूष्णीमर्थे सुखे जोषंऽ इति वैजयन्ती ॥ २२ ॥
+
+इदं श्लोकद्वयं आगामिकथासङ्ग्रहरूपम्।
+
+तादृशस्य ऋषेः विनीतवेषदर्शनीयत्वेन ऋत्विग्भिःवसिष्ठादिभिः वृतस्सन् प्रतस्थेपद्भ्यामेव जगामगो।
 </details>
 </details>
 
@@ -1283,6 +2045,65 @@ ascatics.
 <details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
 
 श्रीवाल्मीकि विरचित आर्षरामायण आदिकाव्यद अयोध्याकाण्डदल्लि ऎम्भत्तॊम्भत्तनॆय सर्ग पूर्णवायितु॥89॥
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्युष्योषित्वा । काल्यमुषःकाले । उषःपर्यायौ कल्पकाल्यावुभावपीति ज्ञायते ।  
+११ ॥ सनन्दिघोषामुपरिप्रतिष्ठितमङ्गलवादित्रघोषसहिताम् । तत इतरस्वस्तिकाभ्यो विलक्षणां स्वस्तिकाख्यां पाण्डुकम्बलो राजास्तरणकम्बलस्तद्वतीं राजार्हीं नावं गुहः स्वयमेवोपाहरत् ।  
+१५ ॥ आशुगाः शीघ्राः ।  
+नारीणामित्यादौ तृतीयार्थस्य शेषत्वविवक्षायां षष्ठी । नारीभिः पूर्णा इत्याद्यर्थः । यानानि शकटादीनि । युग्या अश्वाश्वतरबलीवर्दाद्याः । महाधनं बहुमूल्यम् । यद्वा महाधनं जीवाजीवरूपनानाप्रकारम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स ब्राह्मणस्येति । ब्राह्मणस्य ब्रह्म वेदः तदधीते ब्राह्मणः । "तदधीते  
+तद्वेद" इत्यण्प्रत्ययः । अधीतबहुवेदस्येत्यर्थः । "भरद्वाजो ह  
+त्रिभिरायुर्भिर्ब्रह्मचर्यमुवास" इत्यादिना काठके तथाभिधानात् । महात्मनो  
+महाज्ञानस्य । देवपुरोहितस्य बृहस्पतिपुत्रत्वेन देवपुरोहितत्वम् । "आत्मा  
+वै पुत्त्रनामासि" इति न्यायात् । भरद्वाजो ममताख्यायामुचथ्यभार्यायां  
+बृहस्पतेर्ज्जात इति भागवते प्रसिद्धम् । आश्रममभ्युपेत्य आश्रममुद्दिश्य  
+गत्वा । प्रथम तस्य महद्वनं ददर्श । (पाठभेदः । स इति । ब्राह्मणस्य ब्रह्म  
+परमात्मानं वेत्तीति ब्राह्मणः । "तदधीते तद्वेद" इत्यण्प्रत्ययः ।  
+उत्तरसर्गरीत्या समाधिबलेन समस्तवस्त्वाह्वानक्षमस्येत्यर्थः । यद्वा  
+"ब्रह्मबृहस्पतिः" इति श्रुत्या ब्रह्मणो बृहस्पतेरपत्यं ब्राह्मणः तस्य  
+महात्मनः महास्वभावस्य, अचिन्त्यशक्तेरित्यर्थः । देवपुरोहितस्य  
+देवपुरोहितपुत्रत्वात् ऽआत्मा वै पुत्रनामासिऽ इतिश्रुतेः) विप्रवरस्य  
+निरवधिकवेदाध्ययनसम्पन्नस्य । "जन्मना जायते शूद्रः कर्मणा जायते द्विजः ।  
+वेदाभ्यासेन विप्रत्वं ब्रह्म जानाति ब्राह्मणः ।" इत्यादि स्मृतेः ।  
+श्रुतिश्चास्य निरवधिकवेदाध्ययनसम्पत्तिं दर्शयति "भरद्वाज यत्ते  
+चतुर्थमायुर्दद्यां किमनेन कुर्या इति ब्रह्मचर्यमेवैनेन चरेयमिति होवाच"  
+इत्यादिना । आश्रममभ्युपेत्य प्राप्य रम्योटजवृक्षषण्डं  
+रमणीयपर्णशालाप्रान्तवर्तिवृक्षसमूहयुक्तम् । रम्यं स्वत एव मनोज्ञप्रदेशम्  
+। महत् स्वसेनानिवेशक्षमं वनं ददर्श
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+देवपुरोहितस्य भरद्वाजस्य देवपुरोहितत्वोक्तिः बृहस्पतिपुत्रत्वात् । बृहस्पतिरुचथ्यभार्यायां ममतायां पुत्रमुत्पादयामास, भर्तुर्भिया पुत्रं परित्यक्तुकामां तां देवा ऊचुः । उचथ्यस्य क्षेत्रजत्वेन बृहस्पतेरौरसत्वेन "भरद्वाजममुं भर" इति । तस्माद्भरद्वाज इति । रस्मोटजवृक्षषण्डं रम्या उटजाः वृक्षषण्डानि वृक्षसमूहाः यस्मिंस्तत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स भरतः महात्मनो देवपुरोहितस्य उतथ्यभार्यायां बृहस्पतिजनितत्वेन  
+देवपुरोहितत्वं प्राप्तस्य विप्रवरस्य साङ्गवेदाभ्यासिश्रेष्ठस्य  
+ब्राह्मणस्य परब्रह्मवेदितुः भरद्वाजस्य आश्रममभ्युपेत्य प्राप्य  
+रम्योटजवृक्ष्ादेशं रम्यपर्णशालासहितवृक्षसामीप्यविशिष्टं रम्यं महद्वनं  
+ददर्श
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावयोध्याकाण्डे  
+एकोननवतितमः सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये अयोध्याकाण्डे एकोननवतितमः सर्गः
+
+स ब्राह्मणस्येति। बृहस्पतिर्ब्रह्मा, तस्यापत्यं ब्राह्मणः। अत एव देवपुरोहितस्येत्युक्तम्। आत्मा वै पुत्रनामाऽसिऽ इति श्रुतेः। भरद्वाजो ह्युचथ्यभार्यायां बृहस्पतेर्जात इति भागवते प्रसिद्धम्। गिरि(२३)मानः सर्गः ॥ २३ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायां अयोध्याकाण्डे एकोननवतितमः सर्गः ब्राह्मणस्यब्रह्मवेदः, तदधीतेब्राह्मणःअधीतबहुवेदस्येत्यर्थः। भरद्वाजो ह त्रिभिरायुर्भिः ब्रह्मचर्यमुवासऽ इत्यादिना काठके तथाऽभिधानात्। ब्राह्मणस्य, ब्रह्मपमात्मानं वेत्तीति ब्राह्मणः यद्वा ब्रह्म बृहस्पतिःऽ इति श्रुत्या ब्रह्मणःबृहस्पतेः अपत्यं ब्राह्मणःगो। बृहस्पतिः उचथ्यभार्यायां ममतायां पुत्रमुत्पादयामास। भर्तुः भिया तं पुत्रं परित्यक्तुकामां तां देवा ऊचुः, उचथ्यस्य क्षेत्रजत्वेन बृहस्पतेरौरसत्वेन भरद्वाजममुं भरेति, तस्मात् भरद्वाज इतिती। एतत्कथा भागवतनवमस्कन्धे, विष्णुपुराणचतुर्थांशे च वर्तते।
+
+१प्रीतिकरं सुरम्यम्ङ।
 </details>
 </details>
 

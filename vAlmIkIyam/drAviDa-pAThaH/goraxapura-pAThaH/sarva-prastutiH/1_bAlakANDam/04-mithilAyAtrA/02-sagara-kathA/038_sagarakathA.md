@@ -42,6 +42,20 @@ Having concluded the celestial account of Kārttikeya, Viśvāmitra begins the t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Having said those words to Rāma, composed of melodious letters, Kauśika again spoke to Kākutstha, saying,
+</details>
+
+<details><summary>Griffith</summary>
+
+The saint in accents sweet and clear 
+Thus told his tale for Ráma's ear,
+
+And thus anew the holy man 
+A legend to the prince began:
+</details>
+
 <details><summary>मूलम्</summary>
 
 तां कथां कौशिको रामे निवेद्य मधुराक्षराम् ।  
@@ -95,6 +109,30 @@ Having related to Rāma that narrative of sweet syllables (_tāṃ kathāṃ mad
 
 **Rāma Varmā (_Tilaka_)**, **Śiromaṇi**, and **Govindarāja (_Bhūṣaṇa_)** observe that having completed the celestial narrative (_divyasaṃbhavaṃ vistaraṃ pratipādya_) of Umā, Gaṅgā, and Skanda’s birth, Viśvāmitra now initiates the terrestrial history (_mānuṣalokasaṃbhavavistaram_, **Govindarāja**) to answer Rāma’s original question from Sarga 35 (_tripatho hetunā kena_: how Gaṅgā came to flow through the three worlds, **Tilaka**).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं दिव्यसम्भवं विस्तरं प्रतिपाद्यमानुषलोकसम्भवविस्तरं वक्तुमुपक्रमते  
+ऽष्टात्रिंशे--तामित्यादि । रामे रामाय । कौशिकशब्दार्थमाह कुशिकात्मज इति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथ "त्रीन् पथो हेतुना केन" इत्यादिप्रश्नस्योत्तरं वक्तुमुपक्रमते तां कथामिति । अपरं वाक्यं वक्ष्यमाणं प्रश्नोत्तरम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गङ्गायास्त्रिपथगामिनीत्वं वर्णयितुं कथान्तरमुपाक्रमतेत्याह तामिति ।  
+कौशिकः विश्वामित्रः रामे तां वर्णितां कथां निवेद्य मधुराक्षरं  
+मनोरमाक्षरविशिष्टमपरमन्यत् इदं वाक्यं काकुत्स्थं रामं पुनरप्यब्रवीत् ।  
+एवो ऽप्यर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ ऽत्रीन् पथो हेतुना केनऽ इत्यादिप्रश्नस्य चोत्तरार्थं उपोद्धातः--तां कथामित्यादि । इदमपरं वाक्यमिति । अपृष्टोत्तरं वक्ष्यमाणरूपमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -104,6 +142,20 @@ Having related to Rāma that narrative of sweet syllables (_tāṃ kathāṃ mad
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Formerly there was a king—lord of Ayodhyā-named Sagara. And it came to pass that righteous one, though eagerly wishing for children was without issue.
+</details>
+
+<details><summary>Griffith</summary>
+
+'There reigned a pious monarch o'er 
+Ayodhyá in the days of yore:
+
+Sagar his name: no child bad he, 
+And children much he longed to see.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -156,6 +208,31 @@ Having related to Rāma that narrative of sweet syllables (_tāṃ kathāṃ mad
 
 On v. 2, **Tilaka** and **Govindarāja** construe _aprajaḥ_ as the cause of _prajākāmaḥ_ (“because he was childless, he longed for offspring”). On v. 4, all three commentators identify _Ariṣṭanemi_ as a title of Prajāpati Kaśyapa (_ariṣṭanemiḥ kaśyapaḥ_), confirmed by the epithet _suparṇabhaginī_ (“sister of Garuḍa,” since Suparṇa was born to Kaśyapa by Vinatā, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यस्मादप्रजस्तस्मात्प्रजाकामोऽभूदित्यन्वयः ।  
+इमां यज्ञसंबन्धिनीम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अयोध्येति । प्रजाकामः सन्ततिकामः । स च अप्रजः, अभूदिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह अयोध्येति । वीर हे राम धर्मात्मा धर्मबुद्धिः अप्रजः अनपत्यः  
+प्रजाकामः अपत्यविषयकेच्छाविशिष्टः अयोध्याधिपतिः अयोध्याराजधानीकः स  
+प्रसिद्धः सगरो नाम नराधिपो राजा पूर्वमेवासीत् नामतः प्रसिद्धमेतत् ।  
+चशब्द एवार्थे । रामेति द्व्यक्षरं नाम मानभङ्ग पिनाकिन इत्यादाविव  
+शब्दार्थयोस्तादात्म्यान्नामसगरशब्दार्थयोरभेदान्वयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यस्मात् अप्रजः तस्मात् प्रजाकामः अभूत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -165,6 +242,20 @@ On v. 2, **Tilaka** and **Govindarāja** construe _aprajaḥ_ as the cause of _p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Rāma, Vidarbha’s daughter, named Keśinī, was the elder wife of Sagara. And she was virtuous and truthful.
+</details>
+
+<details><summary>Griffith</summary>
+
+His honoured consort, fair of face, 
+Sprang from Vidarbha's royal race,
+
+Kes'ini, famed from early youth 
+For piety and love of truth.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -203,6 +294,28 @@ On v. 2, **Tilaka** and **Govindarāja** construe _aprajaḥ_ as the cause of _p
 
 “The daughter of the King of Vidarbha (_vaidarbhaduhitā_), O Rāma, known by the name of Keśinī (_keśinī nāma nāmataḥ_), was Sagara’s elder queen (_jyeṣṭhā sagarapatnī_)—most devoted to _dharma_ and ever truthful in speech (_dharmiṣṭhā satyavādinī_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रहसन्निव विकसितवदनः । स्वपूर्वजवृत्तान्ततया श्रवणकौतुकेन रामभद्रस्यायं प्रश्नः । अतएव मुनेर्हासः । स्ववंश्य इति रामस्यापि लोकवत्स्नेहः संपन्न इति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वैदर्भेति । ज्येष्ठपत्नी आसीदिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वैदर्भेति । हे राम धर्मिष्ठा सत्यवादिनी सा प्रसिद्धा केशिनी नाम  
+वैदर्भदुहिता विदर्भराजकन्या ज्येष्ठा सगरपत्नी आसीदिति शेषः नामतः  
+प्रसिद्धमेतत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विदर्भाधिपतेरपत्यं । ऽजनपदशब्दात् क्षत्रियादञ्ऽ इत्यञ्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -212,6 +325,23 @@ On v. 2, **Tilaka** and **Govindarāja** construe _aprajaḥ_ as the cause of _p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The second wife of Sagara was called Sumati, who was the daughter of Ariṣṭanemi and the sister of Suparṇa (Garuḍa).
+</details>
+
+<details><summary>Griffith</summary>
+
+Arishtanemi's daughter fair, 
+With whom no maiden might compare
+
+In beauty, though the earth is wide, 
+Sumati, was his second bride.
+
+With his two queens afar he went, 
+And weary days in penance spent,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -257,6 +387,28 @@ On v. 2, **Tilaka** and **Govindarāja** construe _aprajaḥ_ as the cause of _p
 
 “And the daughter of Ariṣṭanemi (Kaśyapa), who was the sister of Suparṇa (Garuḍa) (_ariṣṭanemer duhitā suparṇabhaginī tu sā_), was Sagara’s second queen, known by the name of Sumati (_dvitīyā sagarasyāsīt patnī sumatisaṃjñitā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अरिष्टनेमिः कश्यपः । अस्यां सुपर्णभगिनीत्यनुपदप्रयोगात् ।  
+सगरस्य । सगरयज्ञस्येत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अरिष्टनेमिः कश्यपः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अरिष्टनेमेरिति । अरिष्टनेमेः कश्यपस्य दुहिता सा प्रसिद्धा सुपर्णभगिनी  
+सुमतिसञ्ज्ञिता द्वितीयापि सगरस्य पत्नी आसीत् तुशब्दो ऽप्यर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अरिष्टनेमिःकाश्यपः, तस्य दुहिता तथा । ऽसुपर्णभगिनीऽ इत्यारात्प्रयोगात् अरिष्टनेमिः काश्यपः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -266,6 +418,20 @@ On v. 2, **Tilaka** and **Govindarāja** construe _aprajaḥ_ as the cause of _p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And with those wives of his, that mighty king, coming to the Himavat, began to practice austerities on the mountain Bhṛguprasravaṇa.
+</details>
+
+<details><summary>Griffith</summary>
+
+Fervent, upon Himálaya's hill 
+Where springs the stream called Bhrigu' rill.
+
+Nor did he fail that saint to please 
+With his devout austerities,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -324,6 +490,34 @@ On v. 2, **Tilaka** and **Govindarāja** construe _aprajaḥ_ as the cause of _p
 
 **Tilaka** and **Govindarāja** explain _Bhṛguprasravaṇa_ as a foothill peak of Himavān (_himavatpādaparvate_ / _paryantaparvate_) whose mountain cascades (_prasravaṇaṃ vāripravāhaḥ_) were sanctified by the presence of Sage Bhṛgu (_bhṛgvadhiṣṭhitam_), while **Śiromaṇi** adds that the peak was also where Bhṛgu frequently roamed (_bhṛgoḥ prasravaṇam atipracāro yasmin_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भृगुप्रस्रवणे भृग्वधिष्ठितं प्रस्रवणं प्रवाहो यस्मिन्गिरौ हिमवत्पादपर्वते ।  
+मध्ये महापर्यतविरोधाभावाद्धिन्ध्यपर्वतं हिमवांस्तथा विन्ध्योऽपि हिमवन्तमित्येवं परस्परमासाद्योच्चत्वेन साम्यं प्राप्य । औन्नत्यातिशयेन वीक्षानिरोधकाभावात् । परस्परं निरीक्षेते । पश्यत इत्यर्थः । तयोर्मध्य आर्यावर्तभूमौ । ऽआर्यावर्तः पुण्यभूमिर्मध्यं विन्ध्यहिमालयोःऽ इति वचनात् ।
+
+प्रशस्तः प्रशस्तत्वेन प्रसिद्धः । उक्तवचनादश्वचर्यारक्षार्थमश्वानुगमनम् ।
+
+मते शासने । पर्वण्युक्थ्याहे । अश्वमेधे उक्थ्यसंस्थात्रयम् । तत्र द्वितीयेऽह्न्यालम्भनदिवसेऽश्वविशसनात्प्राक् । तं यज्ञम् । विहन्तुमिति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ताभ्यामिति । भृगुप्रस्रवणे भृगुप्रस्रवणाख्ये हिमवतः पादे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ताश्यामिति । हिमवन्तं समासाद्य प्राप्य भृगौ भृगुशरीरे प्रस्रवणं  
+प्रकृष्टं स्रवणं जलप्रवाहो यस्मात् किञ्च भृगोः प्रस्रवणमतिप्रचारो  
+यस्मिन् तस्मिन् गिरौ हिमवत्पार्श्ववर्तिभृगुप्रस्रवणसञ्ज्ञकपर्वते  
+इत्यर्थः ताभ्यां पूर्वोक्ताभ्यां पत्नीभ्यां सह महाराजः सगरस्तपस्तप्तवान्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+भृग्वधिष्ठितं प्रस्रवणं--प्रवाहः यस्मिन् स तथा । गिरौ--हिमवतः पादपर्वत इति यावत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -341,6 +535,20 @@ Propitiated after a full hundred years of penance, Sage Bhṛgu grants Sagara th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+When a full hundred years had been numbered, the ascetic that had been adored by means of these austerities, Bright, best of those endowed with truth, conferred a boon upon Sagara, saying.
+</details>
+
+<details><summary>Griffith</summary>
+
+And, when a hundred years had fled, 
+Thus the most truthful Bhrigu said:
+
+'From thee, O Sagar, blameless King, 
+A mighty host of sons shall spring,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -388,6 +596,22 @@ Propitiated after a full hundred years of penance, Sage Bhṛgu grants Sagara th
 
 **Govindarāja** notes that the greatness (_sumahattvam_) of Sagara’s promised progeny lies in its extraordinary number (_subahvapatyaviṣayatvāt_), through which (_teneti śeṣaḥ_) the king will win matchless fame. On v. 8, **Tilaka** and **Govindarāja** explain _tāta_ as a term of paternal endearment (_tātety upalālane_) and _janayitā_ as the periphrastic future (_luṭ_, equivalent to _janayiṣyati_), while **Tilaka** justifies the apposition of singular _ṣaṣṭim_ with plural _sahasrāṇi_ because _ṣaṣṭi_ is an invariant singular noun (_nityaikavacanāntatvāt sāmānādhikaraṇyam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेति । वर्षशते पूर्णे, तपस्यत इति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथ वर्षशते पूर्णे तपस्यत इति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथ तपःप्रारम्भानन्तरं वर्षशते पूर्णे सति तपसा सगरतपश्चर्यया  
+आराधितस्तोषितः सत्यवतां वरो मुनिर्भृगुः सगराय वरं प्रादात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -397,6 +621,17 @@ Propitiated after a full hundred years of penance, Sage Bhṛgu grants Sagara th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O sinless one, you shall obtain glorious offspring; and, O foremost of men, you shall attain unparalleled renown among Man.
+</details>
+
+<details><summary>Griffith</summary>
+
+And thou shalt win a glorious name 
+Which none, O Chief, but thou shall claim.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -436,6 +671,25 @@ Propitiated after a full hundred years of penance, Sage Bhṛgu grants Sagara th
 
 “‘You shall obtain a supreme abundance of progeny, O sinless one (_apatyalābhaḥ sumahān bhaviṣyati tavānagha_), and you shall attain peerless renown in the world, O bull among men (_kīrtiṃ cāpratimāṃ loke prāpsyase puruṣarṣabha_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वरप्रदानमेवाह अपत्येति । हे अनघ सुमहान् अतिप्रसंशनीयो ऽपत्यलाभः तव  
+भविष्यति हेपुरुषर्षभ लोके अप्रतिमां तुलारहितां कीर्तिं च प्राप्स्यसे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अपत्यलाभः सुमहान् भविष्यति तवानघ
+
+कीर्तिं चाप्रतिमां लोके प्राप्स्यसे पुरुषर्पभ ॥ ७ ॥
+
+एका जनयिता तात पुत्रं वंशकरं तव ।
+
+षष्टिं पुत्रसहस्राणि अपरा जनयिष्यति ॥ ८ ॥
+
+तातेति उपलालने । जनयितेति लुट् । षष्टिमिति । निपातनादेकवचनान्तस्य सहस्राणीत्यनेन सामानाधिकरण्यम् ॥ १।३८।६,७,८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -445,6 +699,20 @@ Propitiated after a full hundred years of penance, Sage Bhṛgu grants Sagara th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O child, one of your con sorts shall bring forth a son who will perpetuate your race; and the other give birth to sixty thousand sons.’
+</details>
+
+<details><summary>Griffith</summary>
+
+One of thy queens a son shall bear, 
+Maintainer of thy race and heir;
+
+And of the other there shall be 
+Sons sixty thousand born to thee.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -490,6 +758,23 @@ Propitiated after a full hundred years of penance, Sage Bhṛgu grants Sagara th
 
 “‘One of your queens, O dear one (_tāta_), shall give birth to a single son who will perpetuate your dynasty (_ekā janayitā putraṃ vaṃśakaraṃ tava_); the other shall give birth to sixty thousand sons (_ṣaṣṭiṃ putrasahasrāṇi aparā janayiṣyati_).’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तातेत्युपलालने । जनयिता जनयिष्यति । षष्टिमिति नित्यैकवचनान्तत्वात्सहस्राणीत्यनेन सामानाधिकरण्यम् ।  
+यज्ञियाश्वं यज्ञार्हमश्वम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एका जनयिता जनयिष्यति । वंशकरं कुलस्याविच्छेदकरम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अपत्यसङ्ख्यां बोधयन्नाह एकेति । हे तात प्रिय एका पत्नी तव वंशकरं पुत्रं  
+एकमित्यर्थः जनयिता अपरा द्वितीय पत्नी षष्टिं पुत्रसहस्राणिजनयिष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -499,6 +784,20 @@ Propitiated after a full hundred years of penance, Sage Bhṛgu grants Sagara th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+As that best of men was saying this, those daughters of kings, exceedingly delighted, propitiating him, addressed him with clasped hands.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thus as he spake, with one accord, 
+To win the grace of that high lord,
+
+The queens, with palms together laid, 
+In humble supplication prayed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -548,6 +847,25 @@ Highly gladdened are the daughters of kings of Vidarbha and Aristanemi,
 
 Since Keśinī is the daughter of the King of Vidarbha whereas Sumati is the daughter of the sage Kaśyapa, how can both be called _rājaputryau_ (“two princesses”)? **Tilaka** and **Govindarāja** invoke the classical _chatri-nyāya_ (“maxim of the umbrella-bearers,” where a mixed pair is denoted by the attribute of one: _chatrinyāyād uktam, sumateḥ kāśyapaputrītvāt_), while **Śiromaṇi** construes _rājan_ to encompass both the _kṣatriyarāja_ Vidarbha and the _dvijarāja_ Kaśyapa.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राजपुत्र्यावित्यत्र च्छत्रिन्यायेन प्रयोगः ।  
+अयं यज्ञियोऽश्वः पर्वणि वेगेनापनीयतेऽपाद्रियते ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भाषमाणमिति । तदा वरप्रदानसमये भाषमाणं वरं ददतं महात्मानं तं प्रसिद्धं  
+भृगुं कृताञ्जलिपुटे प्रणतिसूचकबद्धयुगलकरे परमप्रीते राजपुत्र्यौ  
+क्षत्रियराजवैदर्भद्विजराजकश्यपयोः पुत्र्यौ ऊचतुः राजशब्देनोभयोर्ग्रहणं  
+विनिगमनाविरहात् योग्यत्वाच्च
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+भाषमाणमिति । राजपुत्र्याविति छत्रिन्यायेन वादः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -557,6 +875,17 @@ Since Keśinī is the daughter of the King of Vidarbha whereas Sumati is the dau
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Who of us, O Brāhmaṇa, shall produce a single son, and who many? This, O Brāhmaṇa, we wish to hear. May your word prove true!
+</details>
+
+<details><summary>Griffith</summary>
+
+'Which queen, O Bráhman, of the pair, 
+The many, or the one shall bear?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -608,6 +937,32 @@ _________________
 
 **Govindarāja** and **Śiromaṇi** explain that by praying “May your word come true,” the two queens express complete submission to whichever distribution the sage has already ordained in mind (_yasyā ekam icchasi tasyā ekaḥ, yasyā bahūn icchasi tasyā bahavaḥ santu_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इच्छावहे इच्छावः ।  
+अतो हर्तारमश्वहर्तारं जहि । अश्वश्च शीघ्रमपनीयताम् । यज्ञच्छिद्रं यज्ञस्य विघ्नः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एक इति । तव वचः सत्यमस्तु, यस्या एकमिच्छसि तस्या एकः । यस्या बहूनिच्छसि  
+तस्या बहवः सन्त्वित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एक इति । इच्छावहे इच्छामः । सत्यं निर्णायकम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह एक इति । हे ब्रह्मन् तव वचः सत्यमस्तु यस्याः यः पुत्रः  
+तवाभिमतः तस्याः स एव भवत्वित्यर्थः परन्तु कस्या राजपुत्र्या एकः सुतो  
+भविष्यतीति शेषः का राजपुत्री बहून् पुत्रान्
+
+जनयिष्यति इति श्रोतुमिच्छावहे आवामिच्छावः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -627,6 +982,17 @@ Invited by Sage Bhṛgu to choose according to their own desire, Queen Keśinī 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing this, the highly pious Bhṛgu said these pregnant words, ‘Do you unfold your minds. Who wishes for what boon, between a single perpetuator of the line, and innumerable sons, possessed of mighty strength, and furnished with fame, and endowed with high spirits?’
+</details>
+
+<details><summary>Griffith</summary>
+
+Most eager, Lord, are we to know, 
+And as thou sayest be it so.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -702,6 +1068,53 @@ _____________
 
 **Tilaka** glosses _vaṃśakaraḥ_ as “cause of the perpetuation of the lineage” (_vaṃśavṛddhihetuḥ_). **Śiromaṇi** highlights a profound narrative _dhvani_ via the maxim _sarvaṃ vākyaṃ sāvadhāraṇaṃ bhavati_: by applying _vaṃśakaraḥ_ exclusively to the single son while calling the sixty thousand sons “mighty, famous, and energetic” (_mahābalāḥ kīrtimanto mahotsāhāḥ_), Bhṛgu’s words subtly foreshadow that the sixty thousand will perish without continuing the royal line (_ekasminn eva vaṃśakaratvoktyā bahūnāṃ vaṃśakaratvābhāvo dhvanitaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वच्छन्दः स्वेच्छा । विधीयतां ज्ञाप्यताम् । स्वेच्छयैकपुत्रताबहुपुत्रतावाद्रियतामिति तात्पर्यम् ।  
+अच्छिद्र इति च्छेदः । यथा यज्ञोऽच्छिद्रो भवेदित्यन्वयः । सोपाध्यायवच उपाध्यायसहितर्त्विगगणवचः ।
+
+तदेवाह—एको वंशकरो वेति । वंशकरो वंशवृद्विहेतुः ।  
+भो पुरुषर्षभाः पुत्रकाः । मन्त्रपूतैर्महाभाग्यैरद्यापि महाक्रतुरास्थितोऽधिष्ठितः, तथापि रक्षसां मायया यदि च्छिद्रं स्यात्तदात्मनो गतिं न पश्यामि । तस्माद्गच्छथ । विचिन्वध्वमन्वेषयतेत्यर्थ
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तयोरिति । अत्र पुत्रविषये । स्वच्छन्दः स्वेच्छा । विधीयतां ज्ञाप्यताम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तयोरिति । विधीयतां ज्ञाप्यताम्
+
+एक इति । बहवो वा महाबलाः इत्यनेन वंशकरा इति गम्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तयोरिति । तयो राजपुत्र्योस्तद्वचनं श्रुत्वा परमधार्मिको भृगुः परमां  
+रमणीयां वाणीमुवाच । अत्र पुत्रोत्पत्तिविभागविषये स्वच्छन्दः स्वेच्छाचारः  
+विधीयतां क्रियतां यथेच्छं व्रियतामित्यर्थः
+
+स्वच्छन्दतां विवृण्वन्नाह एक इति । वंशकरः एक एव अस्तु महाबला महोत्साहा  
+बहवः कीर्तिमन्त एव वा सन्तु । का वा क्षत्री राजकन्या द्विजराजकन्या वा कं  
+वा वंशकरमेकं पुत्रं कीर्तिमतो बहून् वा पुत्रान् इच्छति इच्छतु एतेन यस्या  
+यत्पुत्रविषयिणीच्छा तस्यास्तत्पुत्रप्राप्तिर्भविष्यतीति ध्वनितं तेन  
+भृगोर्दयालुत्वातिशयः सूचितः एकस्मिन्नेव वंशकरत्वोक्त्या बहूनां  
+वंशकरत्वाभावो ध्वनितः सर्वं वाक्यं सावधारणं भवतीति  
+न्यायेनोभयत्रैवकारलाभः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तयोस्तद्वचनं श्रुत्वा भृगुः परमधार्मिकः ।
+
+उवाच परमां वाणीं स्वच्छन्दो ऽत्र विधीयताम् ॥ ११ ॥
+
+स्वच्छन्दो ऽत्रेति । अत्रउक्तयुष्मत्प्रश्नविषये स्वच्छन्द एव--युष्मदिच्छैव, न तु मया अस्या एकः, अस्य बहव इति निर्णेतव्यं अत एको ऽस्तु वा बहवो वा सन्तु, यस्यै कस्यै वा । अतः का, कं वरमिच्छामीति भवतीभ्यामेव विधीयतांनियमः क्रियताम्
+
+वंशकरःकृञन्तो हेतौ, वंशवृद्धिहेतुत्वगुणो ऽत्र वर्णितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -711,6 +1124,26 @@ _____________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing the ascetic’s words, O descendant of Raghu, Keśinī in the presence of the monarch chose, O Rāma, a single son to perpetuate the line.
+</details>
+
+<details><summary>Griffith</summary>
+
+With his sweet speech the saint replied: 
+'Yourselves, O Queens, the choice decide.
+
+Your own discretion freely use 
+Which shall the one or many choose:
+
+One shall the race and name uphold, 
+The host be famous, strong, and bold.
+
+Which will have which?' Then Kes'inî 
+The mother of one heir would be.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -758,6 +1191,22 @@ _____________
 
 Why does v. 13 specify that Keśinī chose her boon “in the presence of the king” (_nṛpasaṃnidhau_)? **Tilaka** explains that King Sagara remained an impartial witness to his queens’ choices rather than dictating which wife should take which boon (_tasyāpi sākṣitvamātraṃ na tu varaṇaniyamakartṛteti sūcitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नृपसंनिधावित्यनेन तस्यापि साक्षित्वमात्रम् । न तु वरणनियमकर्तृतेति सूचितम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मुनेरिति । हे रघुनन्दन राम मुनेस्तद्वचनं श्रुत्वा वंशकरमेकं पुत्रं  
+नृपसन्निधौ केशिनी वैदर्भदुहिता जग्राह स्वीचकार
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नृपसन्निधावित्यनेन तस्यापि साक्षित्वमात्रं, तस्याप्येकानेकवरणनियमाकर्तृतेत्यावेदितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -767,6 +1216,23 @@ Why does v. 13 specify that Keśinī chose her boon “in the presence of the ki
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And Suparṇa’s sister, Sumati, sixty thousand sons, high-spirited and furnished with fame.
+</details>
+
+<details><summary>Griffith</summary>
+
+Sumati, sister of the king 
+Of all the birds that ply the wing,
+
+To that illustrious Bráhman sued 
+That she might bear the multitude
+
+Whose fame throughout the world should sound 
+For mighty enterprise renowned.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -806,6 +1272,17 @@ Why does v. 13 specify that Keśinī chose her boon “in the presence of the ki
 
 “And Sumati, the sister of Suparṇa (Garuḍa), then accepted for her sons the sixty thousand sons of high energy and great renown (_ṣaṣṭiṃ putrasahasrāṇi mahotsāhān kīrtimato jagrāha sumatiḥ sutān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुपर्णो गरुडः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+षष्टिमिति । महोत्साहान् कीर्तिमतः षष्टिं पुत्रसहस्राणि सुतान्  
+सुपर्णभगिनी सुमतिः कश्यपसुता तथा तेन प्रकारेण जग्राह
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -815,6 +1292,20 @@ Why does v. 13 specify that Keśinī chose her boon “in the presence of the ki
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then, O son of Raghu, having gone round the saint and bowed down the head, the king went to his own capital, accompanied by his consorts.
+</details>
+
+<details><summary>Griffith</summary>
+
+Around the saint the monarch went, 
+Bowing his head, most reverent.
+
+Then with his wives, with willing feet, 
+Besought his own imperial seat.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -860,6 +1351,12 @@ Why does v. 13 specify that Keśinī chose her boon “in the presence of the ki
 
 “Having circumambulated the sage clockwise (_pradakṣiṇam ṛṣiṃ kṛtvā_) and bowed down to him with his head (_śirasābhipraṇamya tam_), the king returned to his own city accompanied by his two wives (_jagāma svapuraṃ rājā sabhāryaḥ_), O delight of the Raghus.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रदक्षिणमिति । हे रघुनन्दन ऋषिं भृगुं प्रदक्षिणं कृत्वा शिरसा  
+अभिप्रणम्य च सभार्यः भार्याभ्यां सहितः राजा सगरः स्वपुरं जगाम
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -877,6 +1374,26 @@ In due time Keśinī gives birth to Prince Asamañja, while Sumati brings forth 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And after a length of time, the elder, Keśinī, bore a son to Sagara, known by the name of Asamañja.
+</details>
+
+<details><summary>Griffith</summary>
+
+Time passed. The elder consort bare 
+A son called Asamanj, the heir.
+
+Then Sumati, the younger, gave 
+Birth to a gourd, O hero brave,
+
+Whose rind, when burst and cleft in two, 
+Gave sixty thousand babes to view.
+
+All these with care the nurses laid 
+In jars of oil; and there they stayed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -928,6 +1445,23 @@ When the time rolled by then the elder wife Keshini gave birth to the
 
 **Tilaka** (on v. 22) and **Śiromaṇi** note that the name of Keśinī’s son is grammatically attested both as a vowel-stem (_a_-stem _Asamañja_) and as a sibilant-stem (_as_-stem _Asamañjas_), so there is no contradiction between Vālmīki’s _asamañja iti_ and the _Bhāgavata Purāṇa_’s _Asamañjasa_ (_etadvācī asamañjaśabdo ’dantaḥ sāntaś ceti bodhyam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथ स्वपुरप्राप्त्यनन्तरं तस्मिन्प्रसिद्धे काले प्रसूतिसमये गते  
+प्राप्ते सति ज्येष्ठा केशिनी सगरात्मजमसमञ्ज इति ख्यातं पुत्रं व्यजायत  
+प्रासूत असमञ्जस इत्यानुपूर्विको ऽप्येतद्वाचको ऽस्तीति भागवतात्  
+असमञ्जसवीर्यवानिति वक्ष्यमाणाच्च न विरोधः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ काले गते तस्मिन् ज्येष्ठा पुत्रं व्यजायत ।
+
+असमञ्ज इति ख्यातं केशिनी सगरात्मजम् ॥ १६ ॥
+
+व्यजायतप्रसूतवती
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -937,6 +1471,17 @@ When the time rolled by then the elder wife Keshini gave birth to the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And Sumati, O foremost of men, brought forth a gourd.
+</details>
+
+<details><summary>Griffith</summary>
+
+Till, youthful age and strength complete, 
+Forth speeding from each dark retreat,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -989,6 +1534,36 @@ But the second queen Sumati on part, oh, tigerly-man Rama, verily
 
 All three commentators gloss _garbhatumbam_ as a round, bottle-gourd-shaped embryo (_tumbaphalākāraṃ garbhapiṇḍam_, **Tilaka**; _vṛttākāraṃ garbhapiṇḍam_, **Govindarāja**). **Govindarāja** observes that _tumbabhedāt_ indicates the sixty thousand miniature infants emerged spontaneously when the gourd split open—unlike Gāndhārī’s fetus in the _Mahābhārata_, which had to be divided externally (_na tu gāndhāryā iva paścād vibhajanīya ity arthaḥ_)—and were then incubated by foster-nurses (_dhātryaḥ upamātaraḥ_) in jars of ghee. On v. 19, **Tilaka** and **Govindarāja** explain _dīrgheṇa kālena_ as an instrumental of cause (Pāṇini 2.3.23 _hetau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्यजायत प्रसूतवती ।
+
+गर्भतुम्बं तुम्बफलाकारगर्भपिण्डम् । व्यजायत प्रसूतवती । कथं ततः पुत्रोदय इत्यत आह—षष्टिरित्यादि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुमतिरिति । गर्भतुम्बम्, वृत्ताकारं गर्भपिण्डम् । कथं ततः पुत्रोदय इत्यत  
+आह षष्टिरिति । तुम्बभेदात्, न तु गान्धार्या इव पश्चाद्विभजनीय इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सुमतिरिति । गर्भतुम्बं तुम्बफलाकारं गर्भपिण्डं व्यजायत व्यजनयत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुमतिरिति । हे नरव्याघ्र सुमतिः सुमतिनामा कनिष्ठा गर्भतुम्बं  
+तुम्बाकारगर्भं व्यजायत । तुम्बभेदात् तुम्बाकारगर्भस्य भेदनात् षष्टिः  
+पुत्रसहस्राणि विनिःसृताः विनिःसृतानि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गर्भतुम्भंगर्भावरणकोशस्तुम्बम् । तुम्बमिति । जालगर्भयुक्ततुम्बानि व्यजायतेति यावत् । कथं ततः पुत्रोदय इत्यतःषष्टिरित्यादि । तुम्बभेदादिति । न तु गान्धार्या इव पश्चाद्विभजनीया इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -998,6 +1573,22 @@ All three commentators gloss _garbhatumbam_ as a round, bottle-gourd-shaped embr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And when it burst open, out came from it sixty thousand sons.
+
+And the nurses fostered them by keeping them in jars filled with clarified butter. And after a great length of time, they attained to youth.
+</details>
+
+<details><summary>Griffith</summary>
+
+All peers in valour, years, and might, 
+The sixty thousand came to light.
+
+Prince Asamanj, brought up with care, 
+Scourge of his foes, was made the heir.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1038,6 +1629,12 @@ The childminders brought up those siblings in vessels filled with ghee,
 
 “Wet-nurses nurtured them in jars filled with clarified butter (_ghṛtapūrṇeṣu kumbheṣu dhātryas tān samavardhayan_), and after a long course of time all of them attained youthful manhood (_kālena mahatā sarve yauvanaṃ pratipedire_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+घृतेति । तान् षष्टिसहस्रसङ्ख्यातसुतान् घृतपूर्णेषु कुम्भेषु धात्र्यः  
+समवर्धयन् । सर्वे पुत्राः महता कालेन यौवनं प्रतिपेदिरे प्रापुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1047,6 +1644,11 @@ The childminders brought up those siblings in vessels filled with ghee,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And after a long lapse of time, Sagara’s sixty thousand sons attained to youth and beauty.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1084,6 +1686,28 @@ After a long time the sixty thousand sons of king Sagara have become
 
 “Thus after a long span of time (_atha dīrgheṇa kālena_), those sixty thousand sons of Sagara grew to be endowed with beauty and blooming youth (_rūpayauvanaśālinaḥ sagarasyābhavaṃs tadā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दीर्घेण कालेन । यौवनशालित्वे हेतुत्वात्तृतीया ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेति । दीर्घेण कालेनेति यौवनशालित्वे हेतुत्वात्तृतीया । यौवनशालिन इति  
+पुल्ँलिङ्गत्वमार्षम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथेति । दीर्घेण यौवनशालित्वहेतुत्वात्तृतीया
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । तदा रूपयौवनप्राप्तिकाले दीर्घेण कालेन रूपयौवनशालिनः  
+प्राप्तरूपयौवनाः अथाभवन् माङ्गलिकस्थितिं प्रापुरित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1094,6 +1718,25 @@ After a long time the sixty thousand sons of king Sagara have become
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O foremost of men,[^dutt_38_n1] the eldest son of Sagara, taking those children, would, O descendant of Raghu, often cast them into the Sarayū, and in mirth behold them sinking in the waters.
+
+[^dutt_38_n1]: The text has Naraśreṣṭhas, put for Asamañja. Evidently this is an error. I make it a vocative.
+</details>
+
+<details><summary>Griffith</summary>
+
+But liegemen's boys he used to cast 
+To Sarjû's waves that hurried past,
+
+Laughing the while in cruel glee 
+Their dying agonies to see.
+
+This wicked prince who aye withstood 
+The counsel of the wise and good,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1149,6 +1792,42 @@ But, oh, best one among men, oh, Rama, the elder son of the king Sagara,
 
 **Tilaka** and **Govindarāja** note that v. 20 forms a continuous sentence (_kulakam_) with v. 21, where _gṛhītvā_ and _prakṣipya_ govern _prāhasat_.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ज्येष्ठोऽसमञ्जः । बालान्गृहीत्वा जले प्रक्षिप्य मज्जतस्तान्समीक्ष्य नित्यं प्राहसत् । ‘प्रहसन्’ इति पाठे स्थितो भवतीति शेषः । सज्जनप्रतिबाधकः सज्जनपीडकः ।
+
+अथ त्रीनपथो हेतुना केनेत्यादिप्रश्नस्योत्तरं वक्तुमाह—तां कथामिति । अपरं वाक्यं वक्ष्यमाणं प्रश्नोत्तरम् ।  
+निर्वासितो निष्कासितः । तस्यास-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स चेति अर्द्धत्रयम् । ज्येष्ठः असमञ्जः । प्रहसन्, स्थित इति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स चेत्यादि । प्रहसन् स्थित इति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ज्येष्ठपुत्रवृत्तमाह स चेति । हे नरश्रेष्ठ रघुनन्दन हे राम  
+सगरस्यात्मसम्भवः ज्येष्ठः सो ऽसमञ्जसः बालान् गृहीत्वा सरय्वाः सलिले  
+नित्यं प्रक्षिप्य प्रहसन् सन् निमज्जतस्तान्निरीक्षते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स च ज्येष्ठो नरश्रेष्ठः सगरस्यात्मसम्भवः ।
+
+बालान् गृहीत्वा तु जले सरय्वा रघुनन्दन ॥ २० ॥
+
+प्रक्षिप्य प्राहसन्नित्यं मञ्जतस्तान् समीक्ष्य वै ।
+
+ज्येष्ठस्तु असमञ्जः बालान् जले प्रक्षित्य मज्जतस्तान् समीक्ष्य प्राहसत्प्रहासं कृत्वा स्थितवानिति यावत् ॥ १।३८।१९,२० ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1166,6 +1845,17 @@ When wicked Asamañja drowns the citizens’ children in the Sarayū, righteous 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Being thus evil-disposed, and injuring honest folks, and engaged in doing wrong to the citizens, he was banished by this father from the city.
+</details>
+
+<details><summary>Griffith</summary>
+
+Who plagued the people in his hate, 
+His father banished from the state.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1217,6 +1907,25 @@ This Asamanja appears to be the person from the first-generation of
 
 **Tilaka** records both the finite imperfect _prāhasat_ (“he laughed”) and the participial variant _prahasan_ (endorsed by **Govindarāja** and **Śiromaṇi**, for which _sthito bhavati_ is supplied), and glosses _sajjanapratibādhakaḥ_ as “tormentor of the virtuous” (_sajjanapīḍakaḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमिति । निर्वासितः निष्कासितः । सज्जनप्रतिबाधकः सज्जनपीडकः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमेनन प्रकारेण पापसमाचारः पापाचरणयुक्तः अत एव सज्जनप्रतिबाधकः  
+अत एव पौराणां पुरवासिनामहिते युक्तो ऽसमञ्जसः पुरात् पित्रा निर्वासितः  
+निःसारितः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पौराणामहिते युक्तः पुत्रो निर्वासितः पुरात् ।
+
+जनानां प्रतिबाधको जनप्रतिबाधकः । निर्वासितःनिष्कासितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1226,6 +1935,17 @@ This Asamanja appears to be the person from the first-generation of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Asamañja had a son possessed of prowess, named Aṃśumān.
+</details>
+
+<details><summary>Griffith</summary>
+
+His son, kind-spoken, brave, and tall, 
+Was Ans'uman, beloved of all.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1273,6 +1993,33 @@ But Asamanja's son is a valorous one, who by name is Anshuman, and who
 
 Because Asamañja delighted in drowning the citizens’ children in the Sarayū and was ever bent on harming the populace (_paurāṇām ahite yuktaḥ_), righteous King Sagara banished his own eldest son from Ayodhyā (_nirvāsito niṣkāsitaḥ_, **Tilaka**), while Asamañja’s heroic and universally beloved son Aṃśumān fulfilled Bhṛgu’s promise of a _vaṃśakara_ heir.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मञ्जस्य । एतद्वाची असमञ्जशब्दोऽदन्तः सान्तश्चेति बोध्यम् ।  
+समभिजायत । अडभाव आर्षः ।  
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डेऽष्टात्रिंशः सर्गः ।  
+कथान्ते । यज्ञोपक्रमकथान्त इत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्य असमञ्जस्य । एतद्वाची असमञ्जशब्दः अदन्तः सान्तश्चेति बोध्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । असमञ्जसवीर्यवान् असमञ्जसवीर्यसदृशवीर्यविशिष्टः  
+सर्वलोकप्रियंवदः अत एव सर्वलोकस्य सम्मतः अंशुमान्नाम तस्य असमञ्जसस्य  
+पुत्र आसीदिति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+संमतः सर्वलोकस्य सर्वस्यापि प्रियंवदः ।
+
+तस्य असमञ्जस्य अंशुमान् प्रियंवदत्वादिगुणयुक्तत्वात् पितामहस्यसगरस्य समीपे स्थितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1282,6 +2029,22 @@ Because Asamañja delighted in drowning the citizens’ children in the Sarayū 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And he was beloved of all men and fair-spoken towards everyone.
+
+O foremost of men, it came to pass that after a long time had gone by, that lord of earth Sagara made up his mind, saying, ‘I will sacrifice.’
+</details>
+
+<details><summary>Griffith</summary>
+
+Long years flew by. The king decreed 
+To slay a sacrificial steed.
+
+Consulting with his priestly band 
+He vowed the rite his soul had planned,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1328,6 +2091,22 @@ Because Asamañja delighted in drowning the citizens’ children in the Sarayū 
 
 On v. 23, **Tilaka**, **Govindarāja**, and **Śiromaṇi** note the ārṣa omission of the _aṭ_-augment in _samabhijāyata_ (for _samabhyajāyata_, _āgamaśāstrasyānityatvād aḍvirahaḥ_). On v. 24, **Tilaka** construes _yajñakarmaṇi_ directly with _niścayaṃ kṛtvā_ (_yajñakarmaṇīty asya niścayaṃ kṛtveti prāktanenānvayaḥ_), as Sagara gathers his assembly of preceptors (_sopādhyāyagaṇaḥ_) to begin the sacrifice.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । यजेयमिति निश्चिता मतिः । समभिजायत समभ्यजायत
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । समभिजायत समभ्यजायत
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । हे नरश्रेष्ठ ततः अंशुमदुत्पत्यनन्तरं महता कालेन अहं यजेयमिति  
+निश्चिता मतिः सगरस्य समभिजायत आगमशास्त्रस्यानित्यत्वादड्विरहः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1337,6 +2116,19 @@ On v. 23, **Tilaka**, **Govindarāja**, and **Śiromaṇi** note the ārṣa omi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having determined upon it, that one versed in the Vedas set about it, in company with his priests.
+</details>
+
+<details><summary>Griffith</summary>
+
+And, Veda skilled, by their advice 
+Made ready for the sacrifice. [^gr1_1_39_p3_n1]
+
+[^gr1_1_39_p3_n1]: I am compelled to omit Cantos XXXVII and XXXVIII, THE GLORY OF UMÀ, and THE BIRTH OF KÁRTIKEYA, as both in subject and language offensive to modern taste. They will be found in Schlegel's Latin translation.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1391,6 +2183,44 @@ That king Sagara who is an expert in Vedic-procedures has then taken
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “—firmly determined, O foremost of men, ‘I shall perform a sacrifice’ (_sagarasya naraśreṣṭha yajeyam iti niścitā_). Having formed that resolution regarding the sacrificial rite, the king, well-versed in the Vedas and accompanied by his assembly of preceptors (_sopādhyāyagaṇo vedajñaḥ_), commenced the performance of the sacrifice (_yajñakarmaṇi yaṣṭuṃ samupacakrame_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यज्ञकर्मणीत्यस्य निश्चयं कृत्वेति प्राक्तनेनान्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे अष्टात्रिंशः सर्गः  
+॥ ३८ ॥
+
+स इति । यज्ञकर्मणि निश्चयं कृत्वा यष्टुं समुपचक्रमे
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने अष्टात्रिंशः सर्गः ॥ ३८ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सोपाध्यायगणसहितः वेदज्ञः निखिलवेदस्य ज्ञाता स प्रसिद्धो राजा  
+सगरः यज्ञकर्मणि निश्चयं कृत्वा तदा यागोचितकाले यष्टुं यागं कर्तुं  
+समुपचक्रमे उपक्रमं चकार
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सगरस्य नरश्रेष्ठ यजेयमिति निश्चिता ।
+
+स कृत्वा निश्चयं राम सोपाध्यायगणस्तदा ॥ २४ ॥
+
+यज्ञकर्मणि वेदज्ञो यष्टुं समुपचक्रमे ।
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे अष्टात्रिंशः सर्गः
+
+--
+
+मार(२५)मानः सर्गः
 </details>
 </details>
 

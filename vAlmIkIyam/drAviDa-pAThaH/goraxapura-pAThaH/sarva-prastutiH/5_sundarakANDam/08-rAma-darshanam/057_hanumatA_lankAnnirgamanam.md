@@ -52,6 +52,12 @@ Springing into the sky like a winged mountain, the unwearying Hanumān swims acr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Still, like a winged mountain, he 
+Sprang forward through the airy sea,
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] आप्लुत्य च महावेगः पक्षवानिव पर्वतः ।  
@@ -138,6 +144,67 @@ Hanuma, with a rush equal to that of wind, withaut a fatigue, leapt across the b
 
 **4:** Whose billowy waves were the massed gusts of wind (_vātasaṃghātajālormi_) and whose cool waters were the moonbeams (_candrāṃśuśiśirāmbumat_)—unwearied (_apariśrāntaḥ_), Hanumān swam across that ocean of the sky (_pupluve gaganārṇavam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चन्द्ररूपेण कुमुदेन श्वेतोत्पलेन सहितम् । अर्करूपकारण्डवाख्यजलपक्षिसहितम्, अभ्राणि मेघा एव शैवलानि शाद्वलानि च यत्र तम् ।
+
+लोहिताङ्गो भौमः, महाग्रहो महाग्राहः, स्वातीरूपो हंसो विलासिनः कृतविलासो यत्र तत् ।
+
+वातसंघातो वात्या तज्जालं तत्समूह एवोर्मयो यत्र तत् । चन्द्रकिरणरूपशीतलजलयुक्तम् । मतुबार्थः । अत्र सावयवरूपकम् । गगनस्यार्णवत्वेन चन्द्रादीनां कुमुदादित्वेन च रूपणात् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+लोहिताङ्गः अङ्गारकः स एव महाग्रहः महाग्राहः यस्य तम् । ऐरावतस्याभ्रमातङ्गत्वेनाभ्रगामित्वात्तत्र संभवः । विलोलितम् अवगाढम् ।
+
+वातसङ्घातजातोर्मय एव चन्द्रांशवः तैः शीतलजलवत् । भुजङ्गादीनां कमलोत्पलत्वेन रूपणं तत्तद्वर्णभेदेन । अत्र गगनस्यार्णवत्वेन चन्द्रादीनां तदवयवकुमुदादित्वेन च रूपणात्सावयवरूपकम् । तस्य नौरिव इत्युपमया तिलतण्डुलवत्संसृष्टिः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऽउत्पपात नभो हरिःऽ इत्युक्तम् । तल्लङ्घनं रूपकेण चतुर्भिर्वर्णयति  
+सचन्द्रेत्यादिना । कारण्डवः जलकुक्कुटः । कादम्बः कलहंसः । "कादम्बः  
+कलहंसः स्यात्" इत्यमरः । अभ्रशैवालशाद्वल मेघस्य शैवालत्वेन  
+पर्यन्तस्थशाद्वलत्वेन च रूपणम्
+
+लोहिताङ्गः अङ्गारकः स एव महाग्रहः महाग्राहः यस्य तम् ।  
+ऐरावतस्याभ्रमातङ्गत्वेनाभ्रगामित्वात्तत्र सम्भवः । विलोलितम् अवगाढम्
+
+वातसङ्घातजातोर्मय एव चन्द्राशवः तैः शीतलजलवत् । भुजङ्गादीनां  
+कमलोत्पलत्वेन रूपणं तत्तद्वर्णभेदेन । अत्र गगनस्यार्णवत्वेन चन्द्रादीनां  
+तदवयवकुमुदादित्वेन च रूपणात्सावयवरूपकम् । तस्य नौरिव इत्युपमया  
+तिलतण्डुलवत्संसृष्टिः ॥ ५।५७।३,४ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+\[लङ्घनीयं गगनमर्णवत्वेन निरूपयति आप्लुत्येत्यादिना ।\] चन्द्र एव कुमुदम् । कारण्डवः जलपक्षिविशेषः । कादम्बः कलहंसः
+
+लोहिताङ्गः अङ्गारकः । ऐरावतः इन्द्रगजः
+
+चन्द्रांशुशिशिराम्बुमत् चन्द्रांशव एव शिशिराम्बु तदस्यास्तीति तद्वत् । भुजङ्गयक्षगन्धर्वा एव प्रबुद्धकमलोत्पलानि यस्मिन् तत् । अत्र गगनस्यार्णवत्वेन चन्द्रादीनां तदवयवकुमुदादित्वेन च निरूपणात् सावयवरूपकम् ॥ ५।५७।३,४ ॥
+
+ताराधिपमुल्लिखन्निव, नखैरिति शेषः । हरन्निव गृह्णन्निव ॥ ५।५७।५,६ ॥
+
+महाभ्राणीत्यस्य कपिना कृष्यमाणानीति शेषः ॥ ५।५७।७,८ ॥
+
+विविधेति । विविधाभ्रघनापन्नगोचरः विविधेष्वभ्रघनेषु मेघसङ्घातेष्वापन्नः प्राप्तः गोचरो मार्गो येन सः । दृश्यादृश्यतनुः मेघान्तःप्रवेशनिष्क्रमाभ्यामिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्लवनकालकं हनुमद्वृत्तान्तमाह आप्लुत्येत्यादिभिः । पक्षवान् पर्वत इव  
+महावेगो हनूमान् भुजङ्गादय एव प्रबुद्धानि विकसितानि कमलोत्पलानि यस्मिन्,  
+चन्द्ररूपकुमुदेन सहितम् अर्क एव कारण्डवः जलकुक्कुटः तेन सहितं  
+तिष्यश्रवणावेव कादम्बाः कलहंसा यस्मिन् अभ्रा एव शैवलाः शाद्वलाश्च  
+यस्मिन्, पुनवर्सू एव महामीनौ यस्मिन्, लोहिताङ्गो भौम एव महाग्राहो  
+बृहद्ग्राहो यस्मिन्, ऐरावत एव महाद्वीपो यस्मिन्, स्वात्येव हंसस्तेन  
+विलसितं शोभितं वातसंघातानां वात्यानां जालं समूह एव ऊर्मयो यस्मिन्,  
+चन्द्रांशव एव शिशिराम्बूनि शीतजलानि तद्वद्गगनार्णवं पक्षवान् पर्वत इव  
+महावेगः अपरिश्रान्तो हनूमान् आप्लुत्य उत्प्लुत्य पुप्लुवे ।  
+श्लोकचतुष्टयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -149,6 +216,12 @@ Hanuma, with a rush equal to that of wind, withaut a fatigue, leapt across the b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And rushing through the ether drew 
+The clouds to follow as he flew,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -207,6 +280,28 @@ While moving in the sky, the illustrious Hanuma, the son of wind-god and the gre
 
 **6:** Unwearied (_apariśrāntaḥ_), he plunged across that shoreless ocean (_apāraṃ cāmbudhiṃ samagāhata_); Hanumān sped along (_hanūmān gacchati_) as though dragging the masses of clouds in his wake (_meghajālāni vikarṣann iva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ताराधिपमुल्लिखन्निव । नखैरिति शेषः । हरन्निव गृह्णन्निव ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अथ तदेवोत्प्रेक्षया वर्णयति-ग्रसमान
+
+ऽउत्पपात नभो हरिःऽ इत्युक्तम् । तल्लङ्घनं रूपकेण चतुर्भिर्वर्णयति-सचन्द्रेत्यादिना । कारण्डवः जलकुक्कुटः । कादम्बः कलहंसः । "कादम्बः कलहंसः स्यात्" इत्यमरः । अभ्रशैवालशाद्वलं मेघस्य शैवालत्वेन पर्यन्तस्थ शाद्वलत्वेन च रूपणम् ।  
+स०-गगनार्णवमिति नपुंसकत्वमार्षम् । नपुंसको वार्णवशब्दः । "अस्मदीयं गुणार्णवम्" इत्यनुव्याख्यानसुधायां पूर्वमाचारक्विबन्ततामाश्रित्यानन्तरं पचाच्चि अर्णवमिति त्रिलिङ्गः साधुरित्युक्तः । गगनार्णवः प्रसिद्धार्णव इव । न पुनस्स एवेति आचारक्विबन्ततादिकमुपपन्नम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ग्रसमान इति । आकाशमन्तरिक्षं ग्रसमान इव ताराधिपं चन्द्रमसम् उल्लिखन्निव  
+सनक्षत्रं सार्कमण्डलं गगनं हरन्निव मेघजालानि विकर्षन्निव हनूमान् गच्छति  
+। श्लोकद्वयमेकान्वयि ॥ ५।५७।५,६ ॥
+
+पाण्डरेति । पाण्डरादिवर्णविशिष्टानि महाभ्राणि चकाशिरे
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -224,6 +319,20 @@ Tinting the great clouds with manifold hues as he plunges in and out of them lik
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 7–13)</summary>
+
+Through the great host around him spread, 
+Grey, golden, dark, and white, and red. [^gr5_5_57_p1_n1]
+
+[^gr5_5_57_p1_n1]: I omit two stanzas which continue the metaphor of the sea or lake of air. The moon is its lotus, the sun its wild- duck, the clouds are its water-weeds, Mars is its shark and so on. Gorresio remarks: 'This comparison of a great lake to the sky and of celestial to aquatic objects is one of those ideas which the view and qualities of natural scenery awake in lively fancies. Imagine one of those grand and splendid lakes of India covered with lotus blossoms, furrowed by wild-ducks of the most vivid colours, mantled over here and there with flowers and water weeds &c. and it will be understood how the fancy of the poet could readily compare to the sky radiant with celestial azure the blue expanse of the water, to the soft light of the moon the ****** hue of the lotus, to the splendour of the sun the brilliant colours of the wild-fowl, to the stars the flowers, to the cloud the weeds that float upon the water &c.'
+
+Now in a sable cloud immersed, 
+Now from its gloomy pall he burst,
+
+Like the bright Lord of Stars concealed 
+A moment, and again revealed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -269,6 +378,25 @@ Dense clauds, with white and red colaurs, blue and yellow colaurs as also green 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Pale-white and ruddy in hue (_pāṇḍurāruṇavarṇāni_), dark-blue and madder-red (_nīlamāñjiṣṭhakāni ca_), and greenish and tawny-red in hue (_haritāruṇavarṇāni_), the great clouds shone forth (_mahābhrāṇi cakāśire_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महाभ्राणीत्यस्य कपिनाकृष्यमाणानीति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पाण्डरेति । व्यक्ताव्यक्तवाचित्वेन अरुणश्चन्द्रयोः कथंचिद्पौनरुक्त्यमुन्नेयम् । यद्वा "अरुणः कृष्णलोहितः" इत्यमरशेषः । महाभ्राणि चकाशिरे, हनुमत्सम्पर्कादित्यर्थः । अन्यथा वाजपेयशरद्धर्णनवत् अभ्रवर्णनस्यासङ्गतत्वापातः । हनुमतस्तेजस्वीत्यनेन मेघानां नानावर्णत्वापत्तिः सूर्येन्दुसम्पर्कवत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पाण्डरेति । व्यक्ताव्यक्तवाचित्वेन अरुणशब्दयोः कथंचिदपौनरुक्त्यमुन्नेयम्  
+। यद्वा "अरुणः कृष्णलोहितः" इत्यमरशेषः । महाभ्राणि चकाशिरे,  
+हनुमत्सम्पर्कादित्यर्थः । अन्यथा वाजपेयशरद्वर्णनवत्  
+अभ्रवर्णनस्यासङ्गतत्वापातः । हनुमतस्तेजस्वीत्यनेन मेघानां  
+नानावर्णत्वापत्तिः सूर्येन्दुसम्पर्कवत् ॥ ५।५७।७,८ ॥
 </details>
 </details>
 
@@ -324,6 +452,17 @@ Time and again, entering and coming out of the clusters of clouds, Hanuma appear
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Entering the masses of clouds (_praviśann abhrajālāni_) and emerging again and again (_niṣkramaṃś ca punaḥ punaḥ_), he appeared like the moon (_candramā iva dṛśyate_) alternately shining forth and obscured (_prakāśaś cāprakāśaś ca_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रविशन्नित्युक्तमेवार्थं भङ्ग्यन्तरेणाह—
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रविशन्निति । अभ्रजालानि प्रविशन् निष्क्रामंश्च हनूमान् प्रकाशो  
+ऽप्रकाशश्च चन्द्रमा इव दृश्यते
 </details>
 </details>
 
@@ -382,6 +521,25 @@ The heroic Hanuma, who was clad in white clothes, having faund his way into vari
 
 Moving within the varied and dense cloud-banks (_vividhābhraghanāpannagocaraḥ_), clad in white garments (_dhavalāmbaraḥ_), his form alternately visible and invisible (_dṛśyādṛśyatanuḥ_), that hero thus acted like the moon in the sky (_vīras tathā candrāyate &#x27;mbare_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विविधेष्वभ्रघनेषु मेघसङ्घातेषु । आपन्नगोचरः प्राप्त विषयः । लब्धमार्ग इति यावत् । धवलाम्बरः शुक्लवासाः । दृश्याहृश्यतनुः मेघान्तःप्रवेशनिष्क्रमणाभ्यामिति भावः । चन्द्रायते चन्द्र इवाचरति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विविधेष्वभ्रघनेषु मेघसङ्घातेषु । आपन्नगोचरः प्राप्तविषयः । लब्धमार्ग इति  
+यावत् । धवलाम्बरः शुक्लवासाः । दृश्यादृश्यतनुः  
+मेघान्तःप्रवेशनिष्क्रमणाभ्यामिति भावः । चन्द्रायते चन्द्र इवाचरति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह विविधेति । विविधेषु अभ्रघनेषु निबिडाभ्रेषु आपन्नः  
+प्राप्तः गोचरः मार्गो यस्य धवलमम्बरं यस्य स हनूमान् अम्बरे आकाशे  
+चन्द्रायते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -438,6 +596,23 @@ Tearing asunder the clusters of clouds again and again as also energing from the
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Acting like Garuḍa [Tārkṣya] in the firmament (_tārkṣyāyamāṇo gagane_), that son of the Wind-god shone forth (_sa babhau vāyunandanaḥ_), cleaving the hosts of clouds (_dārayan meghavṛndāni_) and darting out again and again (_niṣpataṃś ca punaḥ punaḥ_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ताक्ष्यं इवाचरन् ताक्ष्र्यायमाणः । उभयत्र "उपमानादाचारे" "कर्तुः क्यङ् स लोपश्च" इति क्यङ् ॥ १०–१३ ॥ सुनाभं मैनाकम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तार्क्ष्य इवाचरन् तार्क्ष्ययमाणः । उभयत्र " उपमानादाचारे" " कर्तुः क्यङ्  
+स लोपश्च " इति क्यङ्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तार्क्ष्येति । मेघवृन्दानि पुनः पुनर्दारयन् निष्पतन् निर्गच्छन् अत एव  
+तार्क्ष्यायमाणो वायुनन्दनः बभौ
 </details>
 </details>
 
@@ -517,6 +692,16 @@ Killing the foremost of demons, becoming famaus by is name, making Lanka perplex
 
 **12:** Having thrown the city into turmoil (_ākulāṃ nagarīṃ kṛtvā_) and distressed Rāvaṇa (_vyathayitvā ca rāvaṇam_), having crushed mighty warriors (_ardayitvā mahāvīrān_) and bowed in salutation to Vaidehī (_vaidehīm abhivādya ca_),
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नदन्निति । मेघस्वनमहास्वनः हनूमान् राक्षसान् हत्वा आत्मनो नाम विश्राव्य  
+प्रख्याय नगरीं लङ्कामाकुलां कृत्वा महता नादेन नदन् सन् मध्येन तदवच्छेदेन  
+सागरमाजगाम । सार्धश्लोकद्वयमेकान्वयि ॥ ५।५७।११,१२ ॥
+
+पर्वतेन्द्रमिति । सुनाभं पर्वतेन्द्रं समुपस्पृश्य ज्यामुक्तो नाराच इव  
+अभ्युपागमत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -590,6 +775,12 @@ Possessed of mighty splendor (_mahātejāḥ_), he came once again across the mi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 14–19)</summary>
+
+Sunábha passed, he neared the coast 
+Where waited still the Vánar host.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स किञ्चिदारात् सम्प्राप्तः समालोक्य महागिरिम् ॥ १४ ॥  
@@ -634,6 +825,39 @@ Approaching a bit near and observing Maunt Mahendra, the great mauntain looking 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Approached with tremendous velocity (_mahāvego &#x27;bhyupāgamat_), like an iron shaft loosed from a bowstring (_jyāmukta iva nārācaḥ_); and having arrived within a short distance (_sa kiṃcid ārāt samprāptaḥ_), upon sighting the great mountain (_samālokya mahāgirim_)
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिशं प्रपेदे मनसा प्राप ।  
+४२ ॥ कम्पविशिष्टशिखरपतद्द्रुमोपलक्षितो वसुधां प्राविशदित्यन्वयः ।  
+४३ ॥ शक्रायुधं वज्रम् ।  
+४५ ॥ त्रस्ताः, अतएव व्याविद्धानि व्यस्तस्तानि वसनानि यासां ताः ।  
+४६ ॥ व्यवेष्टन्त कुण्डलीकृतशरीरा अजायन्त । ऽव्यचेष्टन्तऽ इति पाठे पीडयालुठन्नित्यर्थः ।  
+४८ ॥ सवृक्षशिखरैरुदग्र उन्नतो रसातलं प्रविवेश । अंशेन भूसमशिखराग्रवृक्षो जात इत्यर्थः ।  
+४९ ॥ तदेव दर्शयति—दशेति ।  
+५० ॥ कल्लोलैरास्फाल्यते स्पृश्यते तादृशो वेलान्तस्तीरप्रान्तो यस्य तं सागरं लिलङ्घयिषुर्नभ उत्पपातेति संबन्धः ।  
+५१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्डे षट्पञ्चाशः सर्गः ।  
+५६ ॥ आप्लुत्योत्प्लुत्य । आधारं गगनमर्णवत्वेन वर्णयति—भुजंगेत्यादि । भुजंगादय एव विकसितानि कमलादीनि यस्मिन् ।  
+विविधेति । विविधेष्वभ्रघनेष्वापन्नो गोचरो मार्गो येन सः । प्रवेशानिष्क्रमाभ्यां दृश्यादृश्यतनुः । अयं श्लोकः प्रक्षिप्त इति भाति ।  
+१२ ॥ सुनामं मैनाकम् ।  
+१६ ॥ लाङ्गूलं चाप्यकम्पयदिदति स्वभावोक्तिः ।  
+१७ ॥ फलतीव विशीर्यतीव ।  
+१८ ॥ ये पूर्वसंविष्ठितास्ते तोयदनिःस्वनमिवोरुवेगं तज्जन्यं घोषं शुश्रुवुरित्यन्वयः ।  
+१९ ॥ वानरेन्द्रस्य निर्घोषं तदीयसिंहनादम् ।  
+२० ॥ सुहृद्दर्शनकाङ्क्षिणस्तेन शब्देन हनूमानेवैतीति निश्चित्य तद्दर्शनलालसाः ।  
+२३ ॥ बाहूरुवेगं तज्जन्यशब्दम् । निनादं च कण्ठशब्दं च ।  
+२४ ॥ नगाग्रात् । स्वाश्रयादूर्ध्वदेशस्थानि नगाग्राणीत्यर्थः ।  
+२५ ॥ ते शाखां गृह्य गृहीत्वोर्ध्वदृशा हनूमन्निरीक्षणे पतनभिया शाखां गृहीत्वा धृत्वा पादपाग्रेषु तदग्रशाखासु स्थिताः । वासांसि समाविध्यन्त प्राकम्पयन्त । नृत्यान्तर इवेति भावः । प्रकाशानि निर्मलतया प्रकर्षेण शोभन्ते तादृशानि वासांसि ।  
+२७ ॥ अभ्रं मेघस्तदुपरि यो मेघस्तत्संकाशम् । अत्युन्नतमेघसमूहसदृशमित्यर्थमन्ये । स्वजीवनदातृत्वेन स्वपूज्यत्वात्प्राञ्जलयः स्थिताः ।  
+२८ ॥ ततो गिरेररिष्टाख्याद्विरेः प्लुतः कपिस्तस्य महेन्द्रस्य गिरेः शिखरे निपपात । अनेनाविश्रममागमनं ध्वनितम् ।  
+२९ ॥ छिन्नपक्षो धरणीधर इवाकाशात्पपात ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । किंचित् आरात् समीपं संप्राप्तः स हनूमान् महेन्द्रं महागिरिं  
+समालोक्य ननाद
 </details>
 </details>
 
@@ -687,6 +911,11 @@ Emitting a great roar, that Hanuma, whole loud noise resembled the rumbling of a
 
 Mahendra, which resembled a mass of clouds (_mahendraṃ meghasaṃkāśam_), that great monkey roared aloud (_nanāda sa mahākapiḥ_); and that monkey filled all ten quarters on every side (_sa pūrayāmāsa kapir diśo daśa samantataḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स हनूमान् नदन् सन् दशदिशः पूरयमास
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -735,6 +964,17 @@ Having reached that place, Hanuma who was ardently desiraus of seeing his friend
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Roaring with a mighty roar (_nadan nādena mahatā_), his voice as deep as the rumble of thunderclouds (_meghasvanamahāsvanaḥ_), having reached that region (_sa taṃ deśam anuprāptaḥ_) and yearning to behold his friends (_suhṛddarśanalālasaḥ_),
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+लालसः साभिलाषः । तं देशं सुहृदावाससमीपप्रदेशम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सुहृदामङ्गदादीनां दर्शने लालसा यस्य सः तं सुहृत्समीपवर्तिनं  
+देशमनुप्राप्तः स हनूमान् ननाद लाङ्गूलमकम्पयच्च
 </details>
 </details>
 
@@ -791,6 +1031,17 @@ The sky, with the disc of the sun, began to crack as it were, due to his roar, e
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 He uttered a tremendous roar (_nanāda sumahānādam_) and also lashed his tail (_lāṅgūlaṃ cāpy akampayat_); as he roared again and again (_tasya nānadyamānasya_) along the sky-path trodden by Garuḍa (_suparṇācarite pathi_),
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नानद्यमानस्य पुनः पुनर्भृशं नदत इत्यर्थः । फलतीव दलतीव ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । सुपर्णाचरिते पथि नानद्यमानस्य तस्य हनूमतः आस्यघोषेण  
+मुखनिर्गतशब्देन गगनं फलति भिद्यते इव
 </details>
 </details>
 
@@ -869,6 +1120,36 @@ Those mighty heroes who were waiting already on the northern shore of the sea, w
 
 **19:** Stationed there previously (_pūrvaṃ saṃviṣṭhitāḥ_) and eager to behold the son of the Wind-god (_vāyuputradidṛkṣavaḥ_), those heroes heard then (_śūrāḥ śuśruvus te tadā_) the roar of Hanumān and the rushing sound of his thighs (_ghoṣam ūruvegaṃ hanūmataḥ_), like the thunder of a great cloud driven by the wind (_mahato vāyununnasya toyadasyeva niḥsvanam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शाखानयनं हनूमत आसनार्थम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वातनुन्नस्य वातसङ्घट्टितस्य । घोषम् ऊरुवेगमिति, ऊरुवेगजन्यं घोषमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ये तु तत्रोत्तरे तीरे समुद्रस्य महाबलाः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+फलतीव दलतीव । ये पूर्वं संविष्ठिताः ते तोयदनिस्वनमिव ऊरुवेगं तज्जन्यं घोषं शुश्रुवुरित्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ये इति । तत्र प्रसिद्धे समुद्रस्योत्तरे कूले पूर्वं संविष्ठिताः  
+वायुपुत्रं दिदृक्षवः ये वानराः ते वायुनुन्नस्य वायुना प्रेरितस्य तोयदस्य  
+मेघस्य निःस्वनमिव ऊरुवेगं हनुमतो घोषं शुश्रुवुः अर्धचतुष्टयमेकान्वयि ॥  
+५।५७।१८,१९ ॥
+
+तदेव भङ्ग्यन्तरेणाह ते इति । ते वानराः निर्घोषं शुश्रुवुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -878,6 +1159,15 @@ Those mighty heroes who were waiting already on the northern shore of the sea, w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 20–21)</summary>
+
+They heard a rushing in the skies, 
+And lifted up their wondering eyes.
+
+His wild triumphant shout they knew 
+That louder still and louder grew,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -917,6 +1207,21 @@ All those monkeys, who were distressed in mind (for not having heard the news of
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Dejected in mind (_te dīnamanasaḥ_), all those forest-dwelling monkeys (_sarve kānanaukasaḥ_) heard the thunderous roar of the lord of monkeys (_śuśruvuḥ vānarendrasya nirghoṣam_), resembling the roar of a rain-cloud (_parjanyaninadopamam_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ते दीनमनस इति । आनिष्टश्रवणशङ्कयेति भावः ॥ २१–२४ ॥ तस्येति । निशम्य ज्ञात्वेत्यर्थः । फलतीव दलतीव । ये पूर्वं संविष्ठिताः ते तोयदनिस्वनमिव ऊरुवेगं तज्जन्यं घोषं शुश्रुवुरित्यन्वयः ॥ १८–२० ॥ वानरेन्द्रस्य निर्घोषं तदीयसिंहनादम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ते दीनमनस इति । अनिष्टश्रवणशङ्कयेति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वानरेन्द्रस्य निर्घोषं तदीयसिंहनादम्
 </details>
 </details>
 
@@ -970,6 +1275,21 @@ Hearing that roar of Hanuma, who was making the saund, all those mokeys statione
 
 Hearing the roar of him roaring (_niśamya nadato nādam_), those monkeys on all sides (_vānarās te samantataḥ_) all became filled with eager excitement (_babhūvur utsukāḥ sarve_), longing to behold their friend (_suhṛddarśanakāṅkṣiṇaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सुहृदर्शनकांक्षिणः तेन शब्देन हनुमानेवैतीति निश्चित्य तदर्शनलालसाः ॥ २२–२४ ॥ बाहूरुवेगं तज्जन्य
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सुहृद्दर्शनकांक्षिणः तेन शब्देन हनुमानेवैतीति निश्चित्य तद्दर्शनलालसाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निशम्येति । नदतो हनुमतो नादं निशम्य श्रुत्वा सर्वे वानराः उत्सुका बभूवुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -979,6 +1299,12 @@ Hearing the roar of him roaring (_niśamya nadato nādam_), those monkeys on all
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 22–23)</summary>
+
+And Jámbaván with eager voice 
+Called on the Vánars to rejoice:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1024,6 +1350,11 @@ The Jambavan, the foremot among the monkesy and bears, with his mind thrilled wi
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 That foremost of monkeys, Jāmbavān (_jāmbavān sa hariśreṣṭhaḥ_), his heart thrilled with joy (_prītisaṃhṛṣṭamānasaḥ_), called together all the monkeys (_upāmantrya harīn sarvān_) and spoke this word (_idaṃ vacanam abravīt_):
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जाम्बवानिति । हरीन् वानरान् उपामन्त्र्य संबोध्य इदमब्रवीत्
 </details>
 </details>
 
@@ -1078,6 +1409,12 @@ That foremost of monkeys, Jāmbavān (_jāmbavān sa hariśreṣṭhaḥ_), his 
 
 “In every respect (_sarvathā_) this Hanumān has accomplished his mission (_kṛtakāryo &#x27;sau hanūmān_)—there is no doubt of this (_nātra saṃśayaḥ_); for if he had failed to accomplish his mission (_asyākṛtakāryasya_), his roar would never be of such a kind (_na hi nāda evaṃvidho bhavet_)!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह सर्वथेति । हि यतः अकृतकार्यस्य अस्य हनूमत एवंविधः नादो न  
+भवेत् अतः असौ हनूमान् सर्वथा सर्वप्रकारेण कृतकार्यः अत्र संशयो न
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1087,6 +1424,18 @@ That foremost of monkeys, Jāmbavān (_jāmbavān sa hariśreṣṭhaḥ_), his 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 24–25)</summary>
+
+'Look he returns, the Wind-God's son, 
+And full success his toils have won;
+
+Triumphant is the shout that comes 
+Like music of a thousand drums.'
+
+Up sprang the Vánars from the ground 
+And listened to the wondrous sound
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1132,6 +1481,17 @@ Hearing the sound of the dashing movement of the high souled Hanuma's arms and t
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing the rushing sound of the arms and thighs (_tasya bāhūruvegaṃ ca_) and the roar of that high-souled one (_ninādaṃ ca mahātmanaḥ niśamya_), the delighted monkeys sprang up in every direction (_harayo hṛṣṭāḥ samutpetur yatas tataḥ_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+बाहूरुवेगं तज्जन्यशब्दं निनादं च कण्ठशब्दं च
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तस्य हनूमतः बाहूरुवेगं निनादं च निशम्य श्रुत्वा हरयो यतस्ततः  
+समुत्पेतुः
 </details>
 </details>
 
@@ -1193,6 +1553,24 @@ Those monkeys with joy, longing to see Hanuma, took off from the top of one tree
 
 Overjoyed and eager to behold Hanumān (_prahṛṣṭāḥ hanūmantaṃ didṛkṣavaḥ_), they bounded from treetop to treetop (_te nagāgrān nagāgrāṇi_) and from peak to peak (_śikharāc chikharāṇi ca samapadyanta_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+किंचिदनुसंप्राप्तः मैनाकात्परं कंचित् प्रदेशं प्राप्तः ।  
+समुत्पेतुरित्युक्तं विवृणोति-ते नगाग्रादिति । नगाग्रात् वृक्षाग्रात् । समपद्यन्त सङ्गी भूताः ।  
+नगाग्रात् स्वाश्रयाद्यूर्ध्वदेशस्थानि नगाग्राणी त्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नगाग्रात् स्वाश्रयादूर्ध्वदेशस्थानि नगाग्राणीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । ते हरयः नगाग्रात् तरूणामूर्ध्वदेशात् नगाग्राणि तरोरूर्ध्वदेशान्  
+शिखरात् शिखराणि च आप्लुत्येति शेषः, हनूमन्तं समपद्यन्त
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1202,6 +1580,12 @@ Overjoyed and eager to behold Hanumān (_prahṛṣṭāḥ hanūmantaṃ didṛ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Of hurtling arm and thigh as through 
+The region of the air he flew,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1248,6 +1632,33 @@ Those monkeys, grasping the boughs at the tops of trees, and standing there firm
 
 Filled with delight (_te prītāḥ_), standing on the tops of the trees (_pādapāgreṣu avasthitāḥ_) after grasping a bough (_gṛhya śākhām_), the monkeys waved their bright garments (_vāsāṃsi ca prakāśāni samāvidhyanta vānarāḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रीता इति हेतुगर्भं विशेषणम् । यथा मनुष्याः दूरस्थस्वकीया नयनाय वासांसि धून्वन्ति तथा वानराश्चान्योन्याह्वानाय पुष्पितशाखाः गृहीत्वा प्रशाखाः प्राग्रशाखाः समाविद्धचन्त पर्यभ्रामयन् ।  
+पादपाग्रेषु निष्ठिताः प्रशाखाः प्राग्रशाखाः वासांसीव समाविध्यन्त ध्याधु न्वन् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रीता इति हेतुगर्भं विशेषणम् । यथा मनुष्याः दूरस्थस्वकीयानयनाय वासांसि  
+धून्वन्ति तथा वानराश्चान्योन्याह्वानाय पुष्पितशाखाः गृहीत्वा प्रशाखाः  
+प्रागग्रशाखाः समाविद्ध्यन्त पर्यभ्रामयन् ॥ ५।५७।२७,२८ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पादपाग्रेषु निष्ठिताः प्रशाखाः प्राग्रशाखाः वासांसीव समाविध्यन्त व्याधुन्वन् ॥ ५।५७।२७,२८ ॥
+
+अभ्रघनसङ्काशं मेघसमूहसदृशम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । शाखां गृह्य गृहीत्वा पादपाग्रेषु अवस्थिताः ते वानराः प्रकाशानि  
+प्रकाशं प्राप्तानि वासांसि समाविद्यन्त प्राकम्पयन्त  
+अतिहर्षहेतुकगात्रप्रकम्पनद्वारा वस्त्राण्यपि प्रकम्पितानि बभूवुरित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1257,6 +1668,12 @@ Filled with delight (_te prītāḥ_), standing on the tops of the trees (_pāda
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 27–30)</summary>
+
+Loud as the wind, when tempests rave, 
+Roars in the prison of the cave.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1299,6 +1716,12 @@ The mighty, Hanuma the son of wind-god, roared as thaugh the wind roars while it
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Just as the wind roars when pent up within a mountain cavern (_girigahvarasaṃlīno yathā garjati mārutaḥ_), even so did the mighty Hanumān, the son of the Wind-god, roar (_evaṃ jagarja balavān hanūmān mārutātmajaḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गिरीति । गिरिगह्वरसंलीनः मारुतो यथा गर्जति प्रभूतशब्दं करोति एवं  
+मारुतात्मजो जगर्ज
 </details>
 </details>
 
@@ -1351,6 +1774,18 @@ Seeing that Hanuma then rushing like a dense cloud, all those monkeys stood ther
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding that great monkey (_taṃ mahākapim dṛṣṭvā_), who resembled a dense mass of clouds (_abhraghanasaṃkāśam_), sweeping down toward them (_āpatantam_), all those monkeys stood there with folded hands (_te vānarāḥ sarve tasthuḥ prāñjalayas tadā_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अभ्रघनसङ्काशम् अभ्रसमूहतुल्यम् ।  
+अभ्रघनसङ्काशं मेघसमूहसदृशम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । आपतन्तं हनूमन्तं दृष्ट्वा सर्वे वानराः प्राञ्जलयः  
+प्रणतिसूचकबद्धयुगुलकराः सन्तस्तस्थुः
 </details>
 </details>
 
@@ -1407,6 +1842,23 @@ The swift Hanuma, looking like a mauntain, then descended on the summit of that 
 
 Then from the mountain [Ariṣṭa] (_girer_), that swift and heroic monkey (_tatas tu vegavān vīraḥ kapiḥ_), himself resembling a mountain (_girinibhaḥ_), alighted upon the tree-crowded summit of that mountain [Mahendra] (_nipapāta gires tasya śikhare pādapākule_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निपपात निर्भरमाक्रान्तवान् ।  
+ततो गिरेः अरिष्टा ख्याद्रेः प्लुतः कपिः तस्य महेन्द्रस्य गिरेः शिखरे निपपात, अनेनाविश्रमामागमनं ध्वनितम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ततो गिरेः अरिष्टाख्याद्रेः प्लुतः कपिः तस्य महेन्द्रस्य गिरेः शिखरे निपपात, अनेनाविश्रममागमनं ध्वनितम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः प्राञ्जलिसर्ववानरकर्मकदर्शनानन्तरं गिरिनिभो हनुमान् गिरेः  
+अरिष्टाभिधपर्वतात् गिरेः तस्य महेन्द्रस्य शिखरे निपपात
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1462,6 +1914,27 @@ Hanuma like a mountain with its wings torn off, thrilled with joy, fell from the
 
 Filled to the brim with joy (_harṣeṇāpūryamāṇo &#x27;sau_), he dropped down from the sky (_ākāśāt papāta_) beside a lovely mountain cascade (_ramye parvatanirjhare_), like a mountain whose wings have been clipped (_chinnapakṣa iva dharaṇīdharaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पपातेति । अच्छिन्नपक्षस्य पातासम्भवाच्छिन्नपक्ष इत्युक्तम् ।  
+छिन्नपक्षो धरणीधर इवाकाशात्पपात । हर्षेणापूर्यमाणः पूर्यमाण हृदयः । पर्वतनिर्झरे निर्झरप्रवर्तेके शिखरे इत्यर्थ इत्येके । श्रमनिवृत्तये जल एव
+
+यद्वा दृष्ट्वा चेत्यध्याहार्यम् । अन्यथा बाहूरुवेगपदान्नव्यात् ।  
+शब्दं निनादं च कण्ठशब्दं च ।  
+सं०-छिन्नपक्षः धरणीधरः पर्वत इव पपात, अनेन मान्याभावः सूच्यते । छिदिति भावे सम्पदादिक्विबन्तः । छित् छिदा नयोस्तौ छिन्नौ । नशब्दो निषेधार्थकः । तस्य छिच्छब्दानन्तरत्वं जन इत्यादिवद् बोध्यम् । ततश्च अच्छिन्नौ पक्षौ यस्य सः । एवञ्चेत् हर्षापूर्यमाणता विवक्षितस्थलालाभो विजयेनागमनं चेति बह्वर्थलाभो भवतीति बोध्यम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+छिन्नपक्षो धरणीधर इवाकाशात्पपात । हर्षेणापूर्यमाणः पूर्यमाणहृदयः । पर्वतनिर्झरे निर्झरप्रवर्तके शिखरे इत्यर्थ इत्येके । श्रमनिवृत्तये जल एव पतित इत्यन्ये
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह हर्षेणेति । हर्षेणापूर्यमाणो हनूमान् पर्वतनिर्झरे  
+बहुनिर्झरवत्पर्वते पर्वतस्य निर्झरे वा आकाशात् छिन्नपक्षो धरणीधर इव पपात
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1479,6 +1952,15 @@ Surrounding Hanumān with offerings of roots, fruits, and tree-boughs, the jubil
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 31–33)</summary>
+
+From crag to crag, from height to height; 
+They bounded in their mad delight,
+
+And when he touched the mountain's crest, 
+With reverent welcome round him pressed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1500,6 +1982,11 @@ Surrounding Hanumān with offerings of roots, fruits, and tree-boughs, the jubil
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, with delighted hearts (_prītamanasaḥ_), all those bulls among monkeys (_te sarve vānarapuṅgavāḥ_) surrounded the high-souled Hanumān (_hanūmantaṃ mahātmānaṃ parivārya_) and waited upon him (_upatasthire_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । सर्वे वानरपुङ्गवाः हनूमन्तं परिवार्य उपतस्थिरे
 </details>
 </details>
 
@@ -1580,6 +2067,15 @@ All those mokeys with their delightful faces, taking roots and fruits as their p
 
 **33:** And bringing gifts of roots and fruits (_upāyanāni cādāya mūlāni ca phalāni ca_), the monkeys honored that foremost of monkeys, the son of the Wind-god (_pratyarcayan hariśreṣṭhaṃ harayo mārutātmajam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+परीति । आगतं तं हनूमन्तं परिवार्य परां प्रीतिमुपागताः वानराः उपागमन्  
+तत्समीपं प्रापुः
+
+उपायनानीति । फलादीन्युपायनान्यादाय हरयः हरिश्रेष्ठं हनूमन्तं  
+प्रत्यर्चयन् प्रत्यार्चयन्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1589,6 +2085,15 @@ All those mokeys with their delightful faces, taking roots and fruits as their p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They brought him of their woodland fruits, 
+They brought him of the choicest roots,
+
+And laughed and shouted in their glee 
+The noblest of their chiefs to see.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1635,6 +2140,19 @@ Then, Hanuma the excellent one among the monkeys, on his part, offered his salut
 
 Some roared in jubilation (_vinedur muditāḥ kecit_), while others raised joyful _kilakilā_ cries (_kecit kilakilāṃ tathā_); and delighted bulls among monkeys (_hṛṣṭāḥ vānararṣabhāḥ_) brought branches of trees (_pādapaśākhāś ca āninyuḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हनुमांस्त्विवत्यादि । कुमारमङ्गदं चेति, स्वामित्वा दिति भावः ॥ ३४-३९ ॥ भवन् अभवन् । अनित्यत्वादनभावः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विनेदुरिति । केचिद्वानरर्षभाः किलकिलां स्वजातीयशब्दं विनेदुः चक्रुः,  
+केचित्पादपशाखा आनिन्युः
+
+हनूमानिति । हनूमान् जाम्बवत्प्रमुखान् अवन्दत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1644,6 +2162,18 @@ Some roared in jubilation (_vinedur muditāḥ kecit_), while others raised joyf
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Nor Hanúmán delayed to greet 
+Sage Jámbaván with reverence meet;
+
+To Angad and the chiefs he bent 
+For age and rank preëminent,
+
+And briefly spoke: 'These eyes have seen, 
+These lips addressed, the Maithil queen.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1691,6 +2221,27 @@ Jambavan and Angada honoured that victorious and venerable Hanuma. The other mon
 
 Then the great monkey Hanumān (_hanūmāṃs tu sa mahākapiḥ_) bowed in salutation (_avandata_) to the aged elders headed by Jāmbavān (_gurūn vṛddhāñ jāmbavatpramukhāṃs tadā_), and also to Prince Aṅgada (_kumāram aṅgadaṃ caiva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ताभ्यां जाम्बवदङ्गदाभ्यां प्रसादितः प्रसन्नदृष्टयकारितात्मनिरीक्षणः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हनुमांस्त्वित्यादि । कुमारमङ्गदं चेति, स्वामित्वादिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ताभ्यां जाम्बवदङ्गदाभ्याम् । प्रसादितः प्सन्नदृष्ट्या कारितात्मनिरीक्षणः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । ताभ्यां जाम्बवदङ्गदाभ्यां कपिभिश्च पूजितः अत एव प्रसादितः  
+विक्रान्तः विक्रमवान् पूज्यो हनूमान् देवी सीता दृष्टेति न्यवेदयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1700,6 +2251,12 @@ Then the great monkey Hanumān (_hanūmāṃs tu sa mahākapiḥ_) bowed in salu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They sat beneath the waving trees, 
+And Angad spoke in words like these:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1746,6 +2303,12 @@ Then, seizing the hand of Angada, Vali's son, Hanuma sat down at a distinct spot
 
 Honored by those two (_sa tābhyāṃ pūjitaḥ_)—himself worthy of honor (_pūjyaḥ_)—and graciously entreated by the monkeys (_kapibhiś ca prasāditaḥ_), that valiant hero reported concisely (_vikrāntaḥ saṃkṣepeṇa nyavedayat_): “The noble queen has been seen (_dṛṣṭā devīti_)!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निषसादेति । वालिनः सुतमङ्गदं हस्तेन गृहीत्वा महेन्द्रस्य गिरेः वनोद्देशे  
+वनप्रदेशे निषसाद
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1765,6 +2328,18 @@ Clasping Prince Aṅgada's hand and sitting down in a woodland glade, Hanumān d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'O noblest of the Vánar kind 
+For valour power and might combined,
+
+To thee triumphant o'er the foe 
+Our hopes, our lives and all we owe.
+
+O faithful heart in perils tried, 
+Which toil nor fear could turn aside,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1801,6 +2376,17 @@ _________________
 
 **38:** Questioned then (_pṛṣṭas tadā_), Hanumān spoke to those bulls among monkeys (_hanūmān abravīt tān vānararṣabhān_): “Abiding in the Aśoka grove (_aśokavanikāsaṃsthā_), that daughter of Janaka was beheld [by me] (_dṛṣṭā sā janakātmajā_)—”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हनूमानिति । पृष्टो हनूमान् सुघोराभिः राक्षसीभिः रक्ष्यमाणा अनिन्दिता  
+निन्दासंसर्गरहिता रामदर्शनलालसा कृशा अशोकवनिकासंस्था जनकात्मजा मया  
+दृष्टेति वानरर्षभान् अब्रवीत् । सार्धश्लोकद्वयमेकान्वयि ॥ ५।५७।३८,३९  
+॥
+
+तत इति । दृष्टेति मारुतेर्वचनं निशम्य वानराः मुदिता अभवन् । संधिरार्षः,  
+नमुनेत्यत्र नेति योगविभागेन त्रिपाद्या क्वचिदसिद्धत्वाभावज्ञापनाद्वा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1811,6 +2397,14 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 39–53)</summary>
+
+Thy deed the lady will restore, 
+And Ráma's heart will ache no more,' [^gr5_5_57_p2_n1]
+
+[^gr5_5_57_p2_n1]: Sunábha is the mountain that rose from the sea when Hanúmán passed over to Lanká.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1906,6 +2500,11 @@ Hearing from Hanuma that iMportant and nectar like word to the effect that Sheet
 
 “Exhausted by fasting (_upavāsapariśrāntā_), soiled (_malinā_), with matted locks (_jaṭilā_), and emaciated (_kṛśā_).” Thereupon, [hearing] that nectar-like word `She has been seen!&#x27; (_tato dṛṣṭeti vacanam amṛtopamam_), fraught with mighty import (_mahārtham_),
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भवन् अभवन् । अनित्यत्वादडभावः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1940,6 +2539,22 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Upon hearing it from Māruti (_niśamya māruteḥ_), all the monkeys became filled with joy (_sarve muditā vānarābhavan_): someuttered lion-roars (_kṣveḍanty anye_), others shouted aloud (_nadanty anye_), and others of mighty strength bellowed (_garjanty anye mahābalāḥ_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+क्ष्वेलन्ति सिंहनादं कुर्वन्ति । नदन्ति अव्यक्तशब्दं कुर्वन्ति । गर्जन्ति वृषभनादं पतित इत्यन्ये ॥ ३१-३४ ॥ ताभ्यां जाम्बवदङ्गदाभ्याम् । प्रसादितः प्रसन्नहृष्टश्च । स०-परां पूर्वप्रीतितोप्युत्कृष्टाम् । सन्तोषातिशयेन सर्वे इति द्विरुक्तिः । सर्वे रुद्रे । लुप्तोपमेयम् । ते दूताः त्रिपुरं हत्वा आयाते रुद्रे इति वा । "सर्वो ह्येष रुद्रः" इति श्रुतेः । "सर्वशर्वः कालंजरः शिवः" इति नामनिधानात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्ष्वेलन्ति सिंहनादं कुर्वन्ति । नदन्ति अव्यक्तशब्दं कुर्वन्ति ।  
+गर्जन्ति वृषभनादं कुर्वन्ति । किलिकिलां स्वजात्युचितकिलिकिलाशब्दम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रमोदचिह्नान्याह क्ष्वेडन्तीति । क्ष्वेडनादीनि कुर्वन्ति
 </details>
 </details>
 
@@ -2013,6 +2628,34 @@ Shome eminent monkeys, with joy and with their tails lifted up, waved their dist
 
 Others raised joyful _kilakilā_ cries (_cakruḥ kilakilām anye_), while still others roared in answer (_pratigarjanti cāpare_); and some elephant-like monkeys (_kecid kapikuñjarāḥ_), overjoyed (_prahṛṣṭāḥ_), raised their tails aloft (_ucchritalāṅgūlāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आयताञ्चितदीर्घाणि । आयामो विस्तारः, स्थौल्यमित्यन्ये ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रहृष्टवदनाः प्रसन्नमुखाः, आसन्निति शेषः । अरोगं कुशलिनमित्यर्थः । उपायनानि उपहारान् ।  
+केचिदिति । अश्वितायतदीर्घाणि अत्र दीर्घपदसन्निधानादायतपदं स्थूलपरम् । प्रविव्यधुः लाङ्गूलान्युद्धृत्य भूमावताडयन्नित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+केचिदिति । अञ्चितायतदीर्घाणि अत्र दीर्घपदसन्निधानादायतपदं स्थूलपरम् ।  
+प्रविव्यधुः लाङ्गूलान्युद्धृत्य भूमावताडयन्नित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अञ्चितायतदीर्घाणि दीर्घशब्दसन्निधानादायतशब्देन स्थौल्यमुच्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+केचिदिति । केचित् आयताञ्चितानि विस्तारं प्राप्तान्येव लाङ्गूलानि  
+प्रविव्यधुः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2055,6 +2698,26 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 [Some] lashed (_pravivyadhuḥ_) their stout, curving, and long tails (_āyatāñcitadīrghāṇi lāṅgūlāni_); and others, filled with joy (_apare tu harṣitāḥ_), [approached] the glorious Hanumān, the foremost of monkeys (_hanūmantaṃ śrīmantaṃ vānarottamam_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गिरिशृङ्गेष्वाप्लुत्य । तेभ्य आप्लुत्येत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अपरे चेति । संस्पृशन्ति आलिङ्गन्तीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अपरे चेति । संस्पृशन्ति आलिङ्गन्तीत्यर्थः ॥ ५।५७।४३,४४ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अपरे इति । अपरे तु आप्लुत्य हनूमन्तं संस्पृशन्ति
 </details>
 </details>
 
@@ -2126,6 +2789,11 @@ After hearing the words of Hanuma, Angada spoke the follwoing excellent words in
 
 And leaping down from the mountain peaks (_āplutya giriśṛṅgeṣu_), fondly embraced him (_saṃspṛśanti sma_). Then Aṅgada spoke (_aṅgadas tu tadābravīt_) to Hanumān after he had spoken his word (_uktavākyaṃ hanūmantam_),
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उक्तेति । हरिवीराणां मध्ये अङ्गदो हनूमन्तमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2157,6 +2825,17 @@ And leaping down from the mountain peaks (_āplutya giriśṛṅgeṣu_), fondly
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 In the midst of all the monkey heroes (_sarveṣāṃ harivīrāṇāṃ madhye_), this speech unsurpassed (_vācam anuttamām_): “In courage and in valor (_sattve vīrye_), no one exists who is your equal, O monkey (_na te kaścit samo vānara vidyate_),”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सत्त्व इति । अवप्लुत्य विस्तीर्णमित्यङ्गदेतरव्यावृत्तिः । पुनरागत इत्यङ्गदव्यावृत्तिः ॥ ४५-५० ॥ कारितात्मनिरीक्षणः ॥ ३५-४१ ॥ अश्वितायतदीर्घाणि दीर्घशब्दसन्निधानादायत शब्देन स्थौल्यमुच्यते ॥ ४२-४५ ॥ अहो इति । तव स्वामिभक्त्यादिकमाश्चर्यमित्यर्थः ॥ ४६-४९ ॥ विबुधे देवैरुपास्यमान इत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह सत्त्व इति । हे वानर यद्यस्मात्सागरमवप्लुत्य त्वमागतः अतः  
+सत्त्वे वीर्ये च ते समः कश्चिन्न विद्यते
 </details>
 </details>
 
@@ -2222,6 +2901,17 @@ In the midst of all the monkey heroes (_sarveṣāṃ harivīrāṇāṃ madhye_
 
 “Since, having leaped across the vast ocean (_yad avaplutya vistīrṇaṃ sāgaram_), you have returned once more (_punar āgataḥ_)! You alone, O foremost of monkeys (_tvam eko vānarottama_), are the giver of our lives (_jīvitasya pradātā naḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समेष्यामः संगता भविष्यामः । अहो इति । तव स्वामिभक्त्यादिकमाश्चर्यमित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जीवितस्येति । नो जीवितस्य जीवनस्य प्रदाता एकस्त्वमेव अत एव  
+त्वत्प्रसादात् सिद्धार्था वयं राघवेण सह समेष्यामः तिष्ठामः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2271,6 +2961,19 @@ Very much delighted, the monkeys then sat on extensive flat rocks encircling Ang
 **47:** “Through your grace (_tvatprasādāt_), our mission accomplished (_siddhārthāḥ_), we shall truly be reunited with Rāghava (_sameṣyāmaḥ rāghaveṇa ha_)! Oh, your devotion to your master (_aho svāmini te bhaktiḥ_)! Oh, your valor (_aho vīryam_)! Oh, your steadfastness (_aho dhṛtiḥ_)!”
 
 **48:** “By good fortune (_diṣṭyā_) the illustrious queen, the consort of Rāma, has been beheld by you (_dṛṣṭā tvayā devī rāmapatnī yaśasvinī_)! By good fortune Kākutstha will cast off his grief born of separation from Sītā (_diṣṭyā tyakṣyati kākutsthaḥ śokaṃ sītāviyogajam_)!”
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अहो इति । तव स्वामिभक्त्यादिकमाश्चर्यमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अहो इति । ते भक्त्यादिरहो आश्चर्यम् । दिष्ट्या भाग्योदयेन रामपत्नी त्वया  
+दृष्टा
+
+दिष्ट्येति । दिष्ट्या अस्मद्भाग्योदयेन काकुत्स्थो रामः शोकं त्यक्ष्यति
 </details>
 </details>
 
@@ -2384,6 +3087,36 @@ The high and large summit of the mauntain, on which were seated then with deligh
 
 **51:** And of the beholding of Laṅkā, Sītā, and Rāvaṇa (_darśanaṃ cāpi laṅkāyāḥ sītāyā rāvaṇasya ca_), all remained with folded hands (_tasthuḥ prāñjalayaḥ sarve_), their faces turned eagerly toward Hanumān&#x27;s face (_hanūmadvadanonmukhāḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कुर्वन्ति । किलिकिलां स्वजात्युचिताकिलिकिलाशब्दम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्थौ तत्राङ्गदः श्रीमान् वानरैर्बहुभिर्वृतः ।
+
+सत्त्व इति । अवप्लुत्य विस्तीर्णमित्यङ्गदेतरव्यावृत्तिः । पुनरागत  
+इत्यङ्गदव्यावृत्तिः
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने
+
+सुन्दरकाण्डव्याख्याने सप्तपञ्चाशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । अङ्गदप्रभृतीन् परिवार्य प्रमुदिताः वानराः विपुलाः विस्तीर्णाः  
+शिलाः भेजिरे स्थित्यर्थं प्रापयामासुः
+
+उपविष्टा इति । गिरेः शिलासु उपविष्टाः समुद्रलङ्घनादीनि श्रोतुकामाः अत एव  
+हनुमद्वदनोन्मुखाः सर्वे अङ्गदप्रभृतयः तस्थुः । श्लोकद्वयमेकान्वयि ॥  
+५।५७।५०,५१ ॥
+
+स्थितिप्रकारं बोधयन्नाह तस्थाविति । विविधैर्देवैरुपास्यमानो  
+देवपतिरिवाङ्गदस्तस्थौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2419,6 +3152,20 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Glorious Aṅgada sat there (_tasthau tatrāṅgadaḥ śrīmān_), surrounded by many monkeys (_vānarair bahubhir vṛtaḥ_), just like the lord of the gods [Indra] in heaven (_divi devapatir yathā_) attended by the immortals (_upāsyamāno vibudhaiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विविधैर्देवैरूपास्यमान इत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विबुधैर्देवैरुपास्यमान इत्यर्थः
+
+हनूमतेति । यशस्विनेति अङ्गदविशेषणम् । अतो न पुनरुक्तिः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां सप्तपञ्चाशः सर्गः
 </details>
 </details>
 
@@ -2460,6 +3207,24 @@ Glorious Aṅgada sat there (_tasthau tatrāṅgadaḥ śrīmān_), surrounded b
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Occupied with joy at that time (_mudā tadādhyāsitam_) by the renowned and glorious Hanumān (_hanūmatā kīrtimatā yaśasvinā_) and by Aṅgada whose arms were bound with royal armlets (_tathāṅgadenāṅgadanaddhabāhunā_), that lofty and mighty mountain summit (_unnataṃ mahan mahīdharāgram_) blazed forth with splendor (_jvalitaṃ śriyābhavat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कीर्तिमतात हनूमता यशस्विनाङ्गदेनेत्यर्थः । ज्वलितं युक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कीर्तिमतेति हनुमद्विशेषणम् । यशस्विनेत्यङ्गदविशेषणम् । भृत्यकीर्त्या  
+स्वामिनः कीर्तिः । अन्यथा पौनरुक्त्यात् । यद्वा बुद्धिमत्त्वजन्या  
+कीर्तिः । शौर्यजन्यं यशः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हनुमतेति । कीर्तिमता हनूमता यशस्विना अङ्गदनद्धबाहुना अङ्गदेन च  
+अध्यासितम् अधिष्ठितमुन्नतं महीधराग्रं श्रिया शोभया ज्वलितं प्रकाशितमभवत्
 </details>
 </details>
 

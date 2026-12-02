@@ -42,6 +42,18 @@ Returning to Ayodhyā with their life-breaths nearly departed, the citizens weep
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+When those who forth with Ráma went 
+Back to the town their steps had bent,
+
+It seemed that death had touched and chilled 
+Those hearts which piercing sorrow filled.
+
+Each to his several mansion came, 
+And girt by children and his dame,
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] तेषामेवं विषण्णानां पीडितानामतीव च ।  
@@ -94,6 +106,37 @@ grief, longing to give up their lives and appeared as though they were dead.
 
 **2:** —of those townsfolk who had returned after following Rāma (_anugamya nivṛttānām_) and were bereft of heart (_amanasvinām_), the very life-breaths seemed to have departed (_udgatānīva sattvāni babhūvuḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तेषामित्यादि श्लोकद्वयमेकं वाक्यम् । मुमुर्षया उपलक्षितानाम् । सत्त्वानि असवः । उद्गतानि उत्क्रान्तानीव बभूवुः ॥ २।४८।१,२ ॥
+
+स्वं स्वमिति । बाष्पेण पिहिताननाः अश्रुव्याप्तमुखा इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गृहप्रवेशानन्तरकालिकं प्रजावृत्तं बोधयन्नाह-- तेषामित्यादिभिः ।  
+सशोकानामत एव विषण्णानां दुःखितानामत एवातीवपीडितानां  
+पीडाविशिष्टाङ्गविशिष्टानामत एव बाष्पपरिप्लुतनेत्राणामत एव मुमूर्षया  
+मरणेच्छया उपलक्षितानामत एव अमनस्विनामनवस्थितचित्तानां राममभिगम्य  
+निवृत्तानां नगरवासिनां सत्त्वानि प्राणाः उद्गतानीव बभूवुः ।  
+लोकद्वयमेकान्वयि ॥ २।४८।१,२ ॥
+
+स्वं स्वमिति । निलयं गृहं बाष्पेण धूमाभासेन पिहिताननाः सर्वे अश्रूणि  
+मुमुचुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ प्रतिनिवृत्तपौरजनस्य पुरे स्थित्वा शोचनम्तेषामित्यादि। मुमूर्षयामर्तुमिच्छयोपलक्षितानाम् ॥ १ ॥
+
+तेषामित्यादिश्लोकद्वयमेकं वाक्यम्।
+
+सत्त्वानिअन्तःकरणानि। उद्गतानिउत्क्रान्तानीव बभूवुः, मृततुल्यतयाऽवस्थिता इत्यर्थः। अमनस्विनांदुर्मनस्कानींखिन्नानामिति यावत् ॥ २ ॥
+
+अमनस्विनां धैर्यहीनानाम्गो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -103,6 +146,12 @@ grief, longing to give up their lives and appeared as though they were dead.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From his sad eyes the water shed 
+That o'er his cheek in torrents spread.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -147,6 +196,11 @@ tears, their faces being covered by them.
 
 Having come each to his own home (_svaṃ svaṃ nilayam āgamya_), surrounded by sons and wives (_putra-dāraiḥ samāvṛtāḥ_), they all shed tears, their faces covered with hot vapor (_bāṣpeṇa pihitānanāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बाष्पेण पिहिताननाः । अश्रुव्याप्तमुखा इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -156,6 +210,15 @@ Having come each to his own home (_svaṃ svaṃ nilayam āgamya_), surrounded b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+All joy was fled: oppressed with cares 
+No bustling trader showed his wares.
+
+Each shop had lost its brilliant look, 
+Each householder forbore to cook.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -200,6 +263,44 @@ their merchandise looked charming. Those in charge of home did not attend to coo
 
 They neither rejoiced nor took delight (_na cāhṛṣyan na cāmodan_); merchants did not spread out their wares (_vaṇijo na prasārayan_), nor did merchandise shine (_na cāśobhanta paṇyāni_), nor did householders cook (_nāpacan gṛha-medhinaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हर्षः शारीरो मुखविकासादिरूपः । मोद आन्तरो हर्षः । परस्मैपदमार्षम् । प्रसारयन् । प्रासारयन्नित्यर्थः । प्रसारितान्यपि नाशोभन्त ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नेति । न चाहृष्यन् सुहृद्दर्शनेनापि हर्षं न प्रापुः । न चामोदन्  
+अपूर्ववस्तुलाभेपि मोदं न प्रापुः । प्रसारयन् प्रासारयन्, पण्यानीति शेषः  
+। पुण्यानि पुण्यफलभूतपुत्रकलत्रादीनि । नापचन्निति गृहमेधिनः गृहस्थाः ।  
+तेषां पचिक्रियासम्बन्धस्त्वर्धशरीरभूतपत्नीद्वारा
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नचेति । हर्षो बाह्यसन्तोषः, आमोदः आन्तरसन्तोषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नगरवृत्तं वर्णयन्नाह-- नचेत्यादिभिः । वणिजो न अहृष्यन् केनापि वस्तुना  
+सन्तोषं न प्राप्नुवन्नत एव अमोदन् आनन्दं प्राप्नुवंश्च न प्रसारयन्  
+प्रासारयंश्च न क्रय्यद्रव्याणीति शेषः । अत एव पण्यानि आपणद्रव्याणि  
+नाशोभन्त गृहमेधिनो गृहस्थाः न अपचन् पाको नैवाभवदित्यर्थः । प्रायो  
+ऽन्येषां पाकानधिकारान्न न्यूनता
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+न चाहृष्यन् न चामेदन् वणिजो न प्रसारयन्।
+
+न चाशोभन्त १ पण्यानि नापचन् गृहमेधिनः ॥ ४ ॥
+
+न चामोदन्निति। नामोदन्तेति यावत्। न प्रसारयन्न प्रासारयन् इति यावत्। अत एव पण्यानि नाशोभन्तन दृष्टानीत्यर्थः ॥ ४ ॥
+
+१ पुण्यानिङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -209,6 +310,15 @@ They neither rejoiced nor took delight (_na cāhṛṣyan na cāmodan_); merchan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No hand with joy its earnings told, 
+None cared to win a wealth of gold,
+
+And scarce the youthful mother smiled 
+To see her first, her new-born child.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -252,6 +362,18 @@ in abundance. No mother did rejoice even on obtaining a son born for the first t
 
 Seeing lost wealth recovered (_naṣṭaṃ dṛṣṭvā_) or an abundant influx of riches (_vipulaṃ vā dhanāgamam_), men did not rejoice (_nābhyanandan_); nor did a mother rejoice upon obtaining a first-born son (_putraṃ prathamajaṃ labdhvā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नष्टमिति । चिरनष्टधनस्य विपुलस्यागमं लाभं दृष्ट्वापि नाभ्यनन्दन् । वाशब्द एवार्थे । नाभ्यनन्दन्नेवेत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नष्टमिति । नष्टं चोरादिना अपहृतं वस्तु लब्ध्वा विपुलं  
+बहुधनागममपूर्वधनप्राप्तिं च दृष्ट्वा अवलोक्य नाभ्यनन्दन् अयोध्यावासिन  
+इति शेषः । प्रथमजं पूर्वजातम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -261,6 +383,18 @@ Seeing lost wealth recovered (_naṣṭaṃ dṛṣṭvā_) or an abundant influ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In every house a woman wailed, 
+And her returning lord assailed
+
+With keen taunt piercing like the steel 
+That bids the tusked monster kneel;
+
+'What now to them is wedded dame, 
+What house and home and dearest aim,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -308,6 +442,37 @@ husbands who came home, with words as sharp as pricks of the goad which attack a
 
 And in house after house (_gṛhe gṛhe_), weeping women afflicted with grief reproached (_vyagarhayanta_) their husbands who had come home, piercing them with words as one goads elephants with iron hooks (_vāgbhis totrair iva dvipān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्यगर्हयन्त । राघवमप्रतिनिवर्त्य किमर्थं यूयमागता इत्येवं वाग्रूपैस्तोत्रैरङ्कुशैः ।
+
+तेषां रामं विना आगतानाम् । रामं राजानं विना सर्वस्यास्थिरत्वात् । किं च । भगवन्तं राममादरेणापश्यन्तो ये गृहपुत्रदारसुखादिष्वासक्त्या प्रतिनिवृत्तास्तेषां पुनःपुनः संसारप्राप्तिरेव, न तु कदापि मोक्ष इत्याशयः । तस्य मायिकरूपदर्शनेऽपि चित्तशुद्धिद्वारा मोक्षोपयोगिज्ञानाधिकारो भवति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गृहेगृहइति । रुदन्त्यः सर्वाः स्त्रियः । भर्त्तारं स्वस्वभर्त्तारम् ।  
+व्यगर्हयन्त किमर्थं भवद्भिरागतमित्येवं निन्दन्तिस्म । तोत्रेः अङ्कुशैः
+
+गर्हां विशदयति--किं न्वित्यादिश्लोकेन । इति व्यगर्हयन्तेत्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गृहे गृहे इति । गृहमागतं भर्तारं गृहे गृहे रुदन्त्यः दुःखार्ताः स्त्रियः  
+वाग्भिः दुरुक्तैः व्यगर्हयन्त अपीडयन्तेत्यर्थः । तत्र दृष्टान्तः तौत्रैः  
+अङ्कुशैः द्विपानिव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गृहे गृहे रुदन्त्यश्च भर्तारं गृहमागतम्।
+
+व्यगर्हयन्त दुःखार्ता वाग्भिः तोत्रैरिव द्विपान् ॥ ६ ॥
+
+व्यगर्हयन्तेति। राममप्रतिनिवर्त्य किमर्थमागता यूयमित्येवमात्मना। तोत्रैरिति पदम् ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -325,6 +490,12 @@ Denouncing homes, wealth, and sons as worthless without the sight of Rāma, the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Or son, or bliss, or gathered store, 
+Whose eyes on Ráma look no more!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -369,6 +540,28 @@ or wealth or sons or pleasures even?"
 
 “What use have those men for houses (_kiṃ nu teṣāṃ gṛhaiḥ kāryam_), what for wives, or what for wealth, or what for sons or pleasures, who do not behold Rāghava (_ye na paśyanti rāghavam_)?
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नष्टं चिरकालनष्टं धनादिकम् । धनागमं धनलाभम् ॥ २।४८।५,६ ॥
+
+ये रामं न पश्यन्ति तेषां गृहादिभिः किमिति सम्बन्धः । अयं भावः संसारसागरान्निरवधिककरुणया सकलजगदुद्धरणाय नररूपेणावतीर्य स्वदेशे स्वपुरे चावस्थितं भगवन्तं श्रीरामं परमादरेणापश्यन्तो ये पुत्रदारादिषु रमन्ते ते पापिष्ठाः पुनः पुनस्संसरन्तीति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदुक्तमेव वर्णयन्नाह-- किमित्यादिभिः । किं कार्यं न किञ्चिदित्यर्थः ।  
+तेन रामं विना भवतां गृहे स्थितिर्व्यर्थेति सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+रामं विसृज्य आगतानां तेषां युष्माकं गृहे किं नु कार्यम्? व्यर्थमेवागतमित्यर्थः। ये न पश्यन्तीति। ये भवन्तो न पश्यन्तीत्यर्थः। एवमन्तं स्त्रीणां गर्हावचनं, विसृज्य राममागता इति कोपजम् ॥ ७ ॥
+
+भर्तृ़न् सम्बोध्य वक्तुमनिच्छन्तः सामान्यतो तेषामिति निर्दिश्य व्यगर्हयन्त।
+
+१ गृहैःङ।, च।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -378,6 +571,15 @@ or wealth or sons or pleasures even?"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There is but one in all the earth, 
+One man alone of real worth,
+
+Lakshman, who follows, true and good, 
+Ráma, with Sítá, through the wood,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -422,6 +624,38 @@ Kakutstha dynasty, along with Sita ,duly rendering service to them in the forest
 
 There is but one true man in the world (_ekaḥ sat-puruṣo loke_)—Lakṣmaṇa, together with Sītā—who follows after Kākutstha, serving Rāma in the forest (_rāmaṃ paricaran vane_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सत्पुरुषो भाग्यवान्पुरुषः सीतया च भाग्यवती । यो वने रामं परिचरन्ननुगच्छति ।
+
+सीतालक्ष्मणावेवेति किं वाच्यम्, अचेतना आपगादयोऽपि सभाग्याः, न तु यूयमित्याहुःआपगा इति । विगाह्य स्नात्वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एक इति । सीतया सह रामं सीतासहितं राममित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वने रामं परिचरन् यो ऽनुगच्छति स सत्पुरुषः भाग्यपुरुषः । सा सीतापि भाग्यवतीत्यर्थः
+
+आस्तां तावत्सीतालक्ष्मणयोर्भाग्यानुवर्णनम् कस्तद्वर्णयितुं शक्तःअचेतना अप्यापगादयः सुभाग्या इत्याहुःआपगा इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एक इति । यः सीतया सह रामं परिचरन्सन्ननुगच्छति सः एकः लक्ष्मण एव लोके  
+सत्पुरुषः तेन भवत्सु पन सत्पुरुषत्वमिति व्यञ्जितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अतः परं सामान्यतः शोकःएक इत्यादि ॥ ८ ॥
+
+सीतया सह रामंसीतया सहितं राममित्यर्थः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -431,6 +665,15 @@ There is but one true man in the world (_ekaḥ sat-puruṣo loke_)—Lakṣma�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Made holy for all time we deem 
+Each pool and fountain, lake and stream,
+
+If great Kakutstha's son shall choose 
+Their water for his bath to use.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -474,6 +717,12 @@ waters Rama entered into."
 
 Meritorious are those rivers (_āpagāḥ kṛta-puṇyās tāḥ_), lotus-ponds (_padminyaḥ_), and lakes, wherein Kākutstha will bathe, plunging into their pure water (_vigāhya salilaṃ śuci_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आपगा इति । ताः एव आपगा नद्यः कृतपुण्याः तान्येव सरांसि च कृतपुण्यानि  
+येषु शुचि सलिलं विगाह्य अवगाह्य काकुत्स्थो रामो यास्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -483,6 +732,18 @@ Meritorious are those rivers (_āpagāḥ kṛta-puṇyās tāḥ_), lotus-ponds
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each forest, dark with lovely trees, 
+Shall yearn Kakutstha's son to please;
+
+Each mountain peak and woody hill, 
+Each mighty flood and mazy rill,
+
+Each rocky height, each shady grove 
+Where the blest feet of Ráma rove,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -526,6 +787,46 @@ mountains with alluring peaks will bring splendor to Rama."
 
 Forests with lovely groves (_aṭavyo ramya-kānanāḥ_), rivers with broad watery banks (_āpagāś ca mahānūpāḥ_), and peaked mountains (_sānumantaś ca parvatāḥ_) will grace Kākutstha!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रम्यकाननाश्चारुवृक्षसंघाः । अनूपो जलप्रायदेशः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शोभयिष्यन्तीति । रम्यकाननाः तत्रतत्र रम्यवृक्षराजियुक्ताः । महानूपाः  
+रम्यकच्छप्रदेशाः । "जलप्रायमनूपं स्यात्पुंसि कच्छः" इत्यमरः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शोभयिष्यन्तीति । रम्यकाननाः चारुवृक्षसङ्घाः, अनूपाः जलप्रायतीरप्रदेशः ॥ २।४८।१०,११ ॥
+
+विचित्रकुसुमैः आपीडः शिरोभूषणं येषां ते । बह्वीः मञ्जरीः पुष्पस्तबकान् धर्तुं शीलमस्त्येषामिति । छान्दसो ह्रस्वः । नगाः वृक्षाः । राघवं दर्शयिष्यन्ति । अयं भावः नगाः रामं परमात्मानं मत्वा स्वनिष्ठभ्रमरझङ्काररूपमन्त्रोच्चारणपूर्वकं स्वशाखाकरोद्धृतमञ्जरीरूपपुष्पाञ्जलिभिः राघवमर्चिष्यन्तीति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शोभयिष्यन्तीति । रम्यकाननाः चारुवृक्षसमूहविशिष्टाः अटव्यो वनानि महानूपाः  
+जलप्रायदेशविशिष्टाः आपगा नद्यश्च सानुमन्तः प्रशस्तशृङ्गविशिष्टाः  
+पर्वताश्च काकुत्स्थं शोभयिष्यन्ति तेन तेषामतिभाग्यवत्त्वं सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+२ शोभयिष्यन्ति काकुत्स्थं अटव्यो रम्यकाननाः।
+
+आपगाश्च महानूपाः सानुमन्तश्च पर्वताः ॥ १० ॥
+
+अटव्य इति। वनप्रदेशा इत्यर्थः। अनूपःकच्छः ॥ १० ॥
+
+येषु सरस्सु शुचि सलिलं विगाह्यसलिलान्तर्निमज्य स्नास्यति। स्नानं खलु केवलशौचानुकूलव्यापारःष्णा शौचे इति धातोः। तच्च स्नानं उद्धृतजलेनापि भवितुमर्हति। तद्व्यावृत्त्यर्थं विगाह्येत्युक्तम्। यद्वा स्नानंअन्तश्शौचानुकूलव्यापारःमन्त्रस्नानमित्यादिप्रयोगात्। अवगाहनं बाह्यशौचानुकूलव्यापारः। यास्यतीति पाठे विगाह्य यास्यतीत्यन्वयः ॥
+
+१ यास्यतिच।
+
+२ लोभयिष्यन्तिङ। रामं आकर्षयिष्यन्तीति भावः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -535,6 +836,12 @@ Forests with lovely groves (_aṭavyo ramya-kānanāḥ_), rivers with broad wat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Shall gladly welcome with the best 
+Of all they have their honoured guest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -579,6 +886,22 @@ beloved guest who has arrived."
 
 Whatever woodland or mountain Rāma shall approach (_yaṃ rāmo &#x27;dhigamiṣyati_), they will not be able to refrain from honoring him (_nainaṃ śakṣyanty anarcitum_), like a dearly beloved guest who has arrived (_priyātithim iva prāptam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते शैलादयोऽनर्चितुं न शक्ष्यन्ति । अर्चितुमेव शक्ष्यन्तीत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+काननमिति । यं रामः अनुगमिष्यति पसः प्राप्तमेनं प्रियातिथिमनर्चितुं नैव  
+शक्ष्यति अर्चिष्यत्येवेत्यर्थः । इव एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अनर्चितुं न शक्ष्यन्तिअर्चितुं शक्ष्यन्त्येवेत्यर्थः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -588,6 +911,12 @@ Whatever woodland or mountain Rāma shall approach (_yaṃ rāmo &#x27;dhigami�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The trees that clustering blossoms bear, 
+And bright-hued buds to gem their hair,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -630,6 +959,32 @@ blossoms full of bees exhibit themselves at Rama."
 
 Crowned with variegated flower-chaplets (_vicitra-kusumāpīḍāḥ_) and bearing abundant blossom-clusters (_bahu-mañjari-dhāriṇaḥ_), trees (_nagāḥ_) will display even out of season their choicest flowers and fruits—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेव दर्शयति-विचित्रेत्यादि । विचित्रैः कुसुमैरापीडः शिरोभूषणमेषाम् । बह्वीर्मञ्जरीः पुष्पस्तबकान्धर्तुं शीलमेषाम् । छान्दसो ह्रस्वः । नगा वृक्षाः । दर्शयिष्यन्ति । आत्मानमिति शेषः । एवं च पुष्पाञ्जलीरूपार्चायां ते शक्ता इति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विचित्रेति । विचित्रकुसुमापीडाः विचित्रपुष्पशेखनराः । मञ्जरीत्यत्र  
+छान्दसो ह्रस्वः । दर्शयिष्यन्ति, आत्मानमिति शेषः । नगाः वृक्षाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विचित्रेति । विचित्रकुसुमैः अनेकविधपुष्पैः आपीडः शिरोभूषणं येषां ते  
+बहुमञ्जरिधारिणः बहूः विपुलाः मञ्जरीः पुष्पस्तबकान् धरन्ति तच्छीलाः अत एव  
+भ्रमरशालिनः भ्रमराश्रयभूताः नगाः राघवं दर्शयिष्यन्ति स्वस्वरूपमिति शेषः  
+। तेन तेषामतिसाफल्यं सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तदेव प्रदर्श्यतेविचित्रेत्यादि। विचित्रैः कुसुमैःविकसितपुष्पैः आपीडाःशेखरा येषां ते तथा। बह्वीः मञ्जरीःमुकुलितपुष्पस्तबकान् धर्तुं शीलमस्त्येषामिति, छान्दसो ह्रस्वः। नगाःवृक्षाः। राघवं दर्शयिष्यन्तीति। तथा च पुष्पाञ्जलिरूपमर्चनं कर्तुं शक्नुवन्त्येवेत्युक्तं भवति ॥ १२ ॥
+
+नगाः रामं परमात्मानं मत्वा स्वनिष्ठभ्रमरझंकाररूपमन्त्रोच्चारणपूर्वकं स्वशाखाकरोद्धृतमञ्जरीरूपपुष्पाञ्जलिभिः राघवमर्चयिष्यन्तिती।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -647,6 +1002,12 @@ Describing how mountains will pour forth clear cascades out of tenderness for R�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The heart of Ráma shall delight, 
+And cheer him on the breezy height.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -691,6 +1052,34 @@ and fruits to Rama, on his arrival."
 
 —and out of tender compassion (_anukrośāt_), the mountains will display even out of season (_akāle cāpi_) their choicest flowers and fruits unto Rāma when he has arrived (_girayo rāmam āgatam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गिरयो दर्शयिष्यन्ति । स्वगतवृक्षद्वारेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अकाल इति । दर्शयिष्यन्ति वृक्षलतादिद्वारेति भावः । अनुक्रोशात्  
+आदरादित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अकाल इति । गिरयो दर्शयिष्यन्ति,स्वनिष्ठवृक्षद्वारेति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अकाले इति । गिरयः गिरिस्थवृक्षाः अकाले पुष्पफलादिप्रसूतिकालाभावे ऽपि  
+अनुक्रोशात् अत्यादरात्पुष्पादीनि आगतं रामं दर्शयिष्यन्ति तेन तेषां  
+हर्षातिशयो भवितेति व्यञ्जितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पूजान्तरेऽपि सामर्थ्यं प्रदर्श्यतेअकाले चापीत्यादि। गिरयो दर्शयिष्यन्तीति। स्वकवृक्षद्वारेणेति शेषः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -700,6 +1089,21 @@ and fruits to Rama, on his arrival."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For him the upland slopes will show 
+The fairest roots and fruit that grow,
+
+And all their wealth before him fling 
+Ere the due hour of ripening.
+
+For him each earth-upholding hill 
+Its crystal water shall distil,
+
+And all its floods shall be displayed 
+In many a thousand-hued cascade.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -743,6 +1147,13 @@ forth uncontaminated waters."
 
 The mountains (_mahī-dharāḥ_) will pour forth pellucid waters (_prasraviṣyanti toyāni vimalāni_), displaying manifold and wondrously variegated waterfalls (_vidarśayanto vividhān bhūyaś citrāṃś ca nirjharān_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रस्रविष्यन्तीति । महीधराः पर्वताः  
+विविधान्भूयश्चित्रान्बहुविचित्रत्वविशिष्टान्निर्झरान्दर्शयन्तः सन्तः  
+विमलानि तोयानि प्रस्रविष्यन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -754,6 +1165,12 @@ The mountains (_mahī-dharāḥ_) will pour forth pellucid waters (_prasraviṣy
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where Ráma stands is naught to fear, 
+No danger comes if he be near;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -819,6 +1236,64 @@ not far from us. Let us run after him."
 
 **16:** For he is a hero of mighty arms, and the son of Daśaratha; before he goes far from us (_purā bhavati no dūrāt_), let us follow after Rāghava (_anugacchāma rāghavam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पादपा रमयिष्यन्ति । स्वमूलाकीर्यमाणपल्लवकुसुमरचितशय्यास्विति शेषः । यत्र रामः । वसतीति शेषः ।
+
+स्वजनपरजनविवेकं न प्राप्तवन्तः ।  
+१९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽयोध्याकाण्डे सप्तचत्वारिंशः सर्गः ।  
+ऽतेषाम्ऽ इत्यादि पद्यद्वयमेकं वाक्यम् । मुमूर्षयोपलक्षितानाममनस्विनां दुर्मनसाम् । खिन्नानामिति यावत् । सत्त्वान्यसव उद्गतानीवोत्क्रान्तानीव । मृतप्राया जाता इति भावः ।  
+भयाभावादौ हेतुः-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यत्र रामो भयं नात्र नास्ति तत्र पराभवः ।
+
+यत्रेति । यत्र देशे रामो वर्त्तते अत्र भयं नास्ति । तत्र पराभवोपि नास्ति
+
+पुरेति । दूरात् पुराभवति भविष्यति । ततः पूर्वमेवानुगच्छाम इत्यर्थः ।  
+"यावत्पुरानिपातयोर्लट्" इति लट्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पादपा इति । रामयिष्यन्तीति । स्वमूलाकीर्यमाणपल्लवकुसुमरचितशय्यासु सीतासमेतं रामं रमयिष्यन्तीत्यर्थः
+
+यत्रेति । रामः वसतीति शेषः । तत्र हेतुः स हि शूर इति
+
+पुरेति । राघवो नो ऽस्माकम् । अदूरात् पुराभवति आसन्नो भविष्यतीत्यर्थः । "यावत्पुरा" इत्यादिना भविष्यदर्थे लट् । अतो राघवमनुगच्छामेति प्रार्थनायां लोट्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पादपा इति । पर्वताग्रेषु विद्यमानाः पादपाः वृक्षाः राघवं रमयिष्यन्ति तेन  
+तत्रैवास्माभिरपि गन्तव्यमिति सूचितम् । ननु तत्स्थानस्य  
+व्याघ्रादिमत्त्वेन भीतिवहत्वात्कथं गन्तव्यमित्यत आहुः यत्र रामो विद्यत  
+इति शेषः । तत्र भयं कुतश्चिद्भीतिर्नास्ति अत एव पराभवः  
+किञ्चित्कर्तृकास्मत्पराभूतिर्नास्ति
+
+स इति । दशरथस्य पुत्रः स रामः पुरा इह प्राकट्यात्पूर्वमपि नो ऽस्माकं  
+स्वामी भवति अतो
+
+दूरादपि राघवमनुगच्छाम । एतेन नित्यपरिकराणामियमुक्तिरिति व्यक्तम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पादपाः पर्वताग्रेषु रमयिष्यन्ति राघवम्।
+
+यत्र रामो भयं नात्र नास्ति तत्र पराभवः ॥ १५ ॥
+
+यत्र राम इति। वसतीति शेषः ॥ १५ ॥
+
+राघवः नःअस्माकं अदूराद्भवति पुरा यावत्पुराऽ इति लट् आसन्नो भविष्यति किम्? आसन्नं यं राममनुगच्छाम, प्रार्थने लोट् ॥ १६ ॥
+
+दूरात् पुरा भवतिभविष्यति, ततः पूर्वमेवानुगच्छाम इत्यर्थःगो। अदूरात् पुरा भवतिआसन्नो भविष्यति, अतो राघवमनुगच्छामति।, ती।
+
+१ नो दूरात्ङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -828,6 +1303,12 @@ not far from us. Let us run after him."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For all who live on him depend, 
+The world's support, and lord, and friend.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -872,6 +1353,39 @@ Rama indeed is the protector of all of us, he the refuge and our supreme asylum 
 
 Sweet is the shade of the feet (_pāda-cchāyā sukhā_) of such a great-souled lord (_bhartus tādṛśasya mahātmanaḥ_); for he is the protector of this people, he is our refuge, he is our supreme resort (_sa gatiḥ sa parāyaṇam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पादच्छाया । छायापदेनानुग्रहहेतुभूता सेवा लक्ष्यते । भर्तू रामचन्द्रस्य पादसेवैव नः परमसुखं सुखसाधनम् । गतिः शरणम् । परायणं शाश्वतप्रतिष्ठा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पादच्छायेति पादसेवा लक्ष्यते । सुखा सुखसाधनभूता । गम्यत इति गतिः  
+प्राप्यः । परायणं परमयनम् । सर्वप्रकारेणाधारभूत इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यं राममनुगच्छेम महात्मनस्तादृशस्य, पादच्छाया छायेत्यनुग्रहहेतुभूता सेवा लक्ष्यते । श्रीरामचन्द्रपादसेवैव नः सुखा परपसुखसाधनभूता । सः रामः गतिः शरणं परायणं सर्वप्रकारेणाधारभूतः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्र गमने प्रयोजनं वदन्त आहुः-- पादेति । महात्मनः तादृशस्य नित्यस्य  
+भर्तुः स्वामिनो रामस्य पादच्छाया चरणसमीपस्थितिरेव सुखं तत्र हेतुः अस्य  
+नित्यपरिकरस्य स राम एव नाथः वाञ्छितदाता स एव गतिः प्राप्यः अत एव स एव  
+परायणं परमाश्रयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+महात्मनस्तस्य पादच्छायाछायेति अनुग्रहहेतुभूता सेवा लक्ष्यते, श्रीरामचन्द्रपादसेवैव नस्सुखापरमसुखसाधनभूता गतिःशरणम्। परायणंशाश्वतप्रतिष्ठा ॥ १७ ॥
+
+१ सुखोदर्काङ।
+
+गतिःशरणं, परायणंपरमप्राप्यं पराभीष्टे परायणपदं विदुःऽ इति शाश्वतः। तथा च, उपायः उपेयश्चेति द्वयमपि राम एवेत्यर्थः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -881,6 +1395,24 @@ Sweet is the shade of the feet (_pāda-cchāyā sukhā_) of such a great-souled 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ere in too distant wilds he stray, 
+Let us to Ráma speed away,
+
+For rich reward on those will wait 
+Who serve a prince of soul so great.
+
+We will attend on Sítá there; 
+Be Raghu's son your special care.'
+
+The city dames, with grief distressed, 
+Thus once again their lords addressed:
+
+'Ráma shall be your guard and guide, 
+And Sítá will for us provide.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -927,6 +1459,24 @@ afflicted with agony, spoke in so many words to their husbands.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 We women shall wait upon Sītā, and you men upon Rāghava (_vayaṃ paricariṣyāmaḥ sītāṃ yūyaṃ tu rāghavam_)!”—thus did the wives of the citizens, afflicted with sorrow, speak one thing and another unto their husbands.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वयं स्त्रियः, यूयं पुरुषाः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वयमिति । तन्नित्यपरिकरत्वाद्धेतोः परिचरिष्यामः सेविष्यामहे पौरस्त्रियः  
+नित्यमयोध्यावासिन्यः तद्वचो ऽब्रुवन्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वयमिति। स्त्रिय इत्यर्थः। यूयंपुरुषाः ॥ १८ ॥
+
+१ स्तास्तदाब्रुवन्ङ।
 </details>
 </details>
 
@@ -988,6 +1538,17 @@ the same thing with regard to us womenfolk."
 
 “Rāghava will provide for your acquisition and preservation of welfare in the forest (_yuṣmākaṃ rāghavo &#x27;raṇye yoga-kṣemaṃ vidhāsyati_), and Sītā will provide for the welfare of this womankind (_nārī-janasyāsya_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अप्राप्तप्राप्तिर्योगः । प्राप्तरक्षणं क्षेमम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु वने कथं निर्वाह इत्यत आहुः-- युष्माकमिति । योगक्षेमं  
+योगमलभ्योच्छिष्टपुष्पफलादिलाभं क्षेमं पूर्वलब्धसेवाधिकारपालनं विधास्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -997,6 +1558,15 @@ the same thing with regard to us womenfolk."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For who would care to linger here, 
+Where all is sad and dark and drear?
+
+Who, mid the mourners, hope for bliss 
+ln a poor soulless town like this?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1040,6 +1610,45 @@ with anxious people in it and not being a pleasant spot with unsettled minds?"
 
 Who indeed could take delight (_ko nv anenāpratītena ... saṃprīyeta_) in this cheerless abode, filled with pining folk (_sotkaṇṭhita-janena_), joyless (_amanojñena_), and robbed of its heart (_hṛta-cetasā_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अप्रतीतेनासुखेन सोत्कण्ठितजनेनोत्कण्ठितजनसहितेन, अत एवामनोज्ञेन हृतचेतसा चित्तनाशकेन वासेन को नु संप्रीयेतेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+को न्वनेनेति । अप्रतीतेन अप्रशस्तेन, सतामयोग्येनेति यावत् । उत्कण्ठया  
+शोकस्मरणेन सहितः सोत्कण्ठः, कृतः सोत्कठः सोत्कण्ठितः तादृशो जनो यस्य तेन  
+। अमनोज्ञेन उद्वेगकारिणा । हृतचेतसा चित्तनाशकेन अनेन वासेन, नगरणेत्यर्थः  
+। को नु जनः संप्रीयेत न कोपीत्यर्थः । तस्मादयं वासस्त्याज्य इति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वयमिति । स्त्रिय इत्यर्थः । यूयं पुरुषा इत्यर्थः । योगक्षेमम् अप्राप्तद्रव्यस्य प्राप्तिर्योगः, प्राप्तस्य रक्षणं क्षेमम् ॥ २।४८।१८,१९ ॥
+
+अनेन वासेन को नु संप्रीयेतेति योजना । अप्रतीतेन असुखेन । शोकस्मरणम् उत्कण्ठा, उत्कण्ठास्य सञ्जाता उत्कण्ठितः, अत्कण्ठितश्चासौ जनश्च उत्कण्ठितजनः, तेन सहितः सोत्कण्ठितजनः तेन सोत्कण्ठितजनेन । वासेन अयोध्यावासेन । हृतचेतसा चित्तनाशकेन
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्र स्थितेरयोग्यतां वर्णयन्त आहुः-- क इति । अप्रतीतेन  
+रामागमनविषयकप्रतीत्यनिष्पादकेन सोत्कण्ठितजनेन उत्कण्ठितजनसहितेन अत  
+एवामनोज्ञेन रमणीयतारहितेन अत एव हृतचेतसा चेतश्चालकेन वासेन  
+रामसाहित्यरहितनिवासेन कः सम्प्रीयेत न को ऽपीत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+को न्वनेनाप्रतीतेन सोत्कण्ठितजनेन च।
+
+सम्प्रीयेतामनोज्ञेन वासेन हृतचेतसा ॥ २० ॥
+
+अनेन वासेन को नु सम्प्रीयेतेति योजना। अप्रतीतेनअसुखेन। सशोकस्मरणंउत्कण्ठा, सोत्सण्ठतया कृतः सोत्कण्ठितः, तादृशः जनः यस्मिन्नयोध्यावासे स तथा। हृतचेतसाचित्तनाशकेन ॥ २० ॥
+
+अप्रतीतेन अप्रशस्तेनहर्षशून्येन वा ख्याते हृष्टे प्रतीतःऽ इत्यमरः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1049,6 +1658,15 @@ Who indeed could take delight (_ko nv anenāpratītena ... saṃprīyeta_) in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+If Queen Kaikeyí's treacherous sin, 
+Our lord expelled, the kingdom win,
+
+We heed not sons or golden store, 
+Our life itself we prize no more.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1094,6 +1712,36 @@ riches."
 
 If the kingdom should pass to Kaikeyī, unrighteous and masterless (_syād adharmyam anāthavat_), we have no use even for life (_na hi no jīvitenārthaḥ_)—how much less for sons, how much less for wealth (_kutaḥ putraiḥ kuto dhanaiḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदि चेदिति समुदायो यद्यर्थः । अधर्म्ममधर्मयुक्तम्, अत एवानाथवन्नाथवद्भिन्नम् । जीवितेनार्थो जीविताभिनोऽर्थोऽपि न । पुत्रादिरूपस्तु सुतरां नेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कैकेय्या इति । अधर्म्यं धर्मादपेतमित्यर्थः । अनाथवत् नाथशून्यम् ।  
+भाविप्रतिसन्धानेनेदमुक्तम् । कुत इति पुत्रधनकृतपुरुषार्थस्य  
+जीवितमूलत्वादित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कैकेय्या इति । कैकेय्या राज्यं यदि अधर्म्यम् अधर्मौपेतम् । अनाथवत् नाथरहितं स्यात्, तस्मिन् राज्ये नः अस्माकम् जीवितेनाप्यर्थौ नहि, कुतः पुत्रैः धनैरित्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इदानीं प्रवासकारणीभूतमन्थरां निन्दयन्त्य आहुः-- कैकेय्या इति । इतः  
+रामपालनाच्च्युतमत एव अनाथवन्नाथरहितसदृशमिदं राज्यं यदि च कैकेय्याः  
+केकयीदास्या मन्थरायाः अधर्म्यं धर्मादनपेतविरुद्धमधर्मेण पालितमित्यर्थः ।  
+स्यात्तदा नो ऽस्माकं जीवितेन न अर्थः प्रयोजनं पुत्रैः कुतः धनैश्च कुतः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अधर्म्यंधर्मापेतम् ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1126,6 +1774,35 @@ If the kingdom should pass to Kaikeyī, unrighteous and masterless (_syād adhar
 
 She by whom both her son and her husband were forsaken for the sake of sovereignty (_tyaktāv aiśvarya-kāraṇāt_)—whom else would that family-disgracing Kaikeyī spare (_kaṃ sā parihared anyam_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुत्रो रामः । परिहरेत्त्यागात्परिहरेत् । पुत्रभर्तृत्यागिन्या इतरत्यागः कियानिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ययेति । पुत्रो रामः परिहरेत् विपद्भ्य इति शेषः । रक्षेदिति यावत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ययेति । पुत्रो रामः, सा कं वा परिहरेत् रक्षेत् । यद्वा त्यागात्परिहरेत्, सर्वानपि परित्यजेदित्यर्थः । भर्तृपुत्रत्यागकारिण्यास्तस्या इतरत्यागः कियानिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ययेति । यया हेतुभूतया मन्थरया ऐश्वर्यकारणादहमतीव राज्ञीप्रियेति  
+स्वप्रभूतिहेतोः पुत्रो रामः भर्ता दशरथश्च त्यक्तौ त्याजितौ सा कैकेयी  
+कुलस्य पांसनी मलभूता मन्थरा अन्यं कं परिहरेत्यजेन्न त्याजयेदित्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पुत्रश्चेति। राम इत्यर्थः। परिहरेत्रक्षेत् ॥ २२ ॥
+
+परिहरेत्परित्यजेत्, स्वक्रूरचिन्तात इति शेषः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1135,6 +1812,12 @@ She by whom both her son and her husband were forsaken for the sake of sovereign
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+If she, seduced by lust of sway, 
+Her lord and son could cast away,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1197,6 +1880,40 @@ we will never inhabit this kingdom as Kaikeyi's servants!"
 
 Never while we live (_jītu jīvantyaḥ_) would we dwell as hirelings (_bhṛtakā nivasemahi_) in the kingdom of Kaikeyī while she lives (_kaikeyyā ... jīvantyāḥ_)—we swear even by our sons (_putrair api śapāmahe_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जीवन्त्याः कैकेय्या राज्ये तया भृतकाः पोषिता हि अपि जीवन्त्यो न वसेमहि न वसेम । इममर्थं प्रति पुत्रैरपि शपामहे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कैकेय्या इति । जीवन्त्याः कैकेय्याः राज्ये भृतकाः भृतिभुजः "भृतको  
+भृतिभुक्" इत्यमरः । कैकेयीजीवनपर्यन्तं न तस्या राज्ये निवसेमहीति  
+जीवन्तीशब्दस्य भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कैकेय्या इति । जीवन्त्याः कैकेय्या राज्ये तस्याः भृतकाः भृत्यभूता जीवन्त्यः सत्यः न निवसेमहि । इममर्थं प्रति शपामहे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कैकेय्या इति । जीवन्त्याः पालयन्त्याः कैकेय्याः केकयीदास्याः राज्ये  
+भृतकाः तया पालिता अपि जीवन्त्यो वयं जातु कदाचिदपि न वसेमहि हि  
+निश्चितमेतत् अत एव पुत्रैः अपिना भर्त्रादिभिरपि शपामहे अत्रार्थे शपथं  
+कुर्मः शप उपालम्भे इत्यात्मनेपदम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+जीवन्त्याः कैकेय्या राज्ये तस्या भृतकाःभृत्यभूताः जीवन्त्यस्सत्यः न निवसेमहि, न वसेमेति यावत्। इममर्थं प्रति पुत्रैरपि शपामहे, शप उपालम्भे ॥ २३ ॥
+
+१ भृतकामाङ।
+
+अस्मिन्नगरे कैकेय्यावयोर्मध्ये अन्यतरजीवनमेव भवति इति भावः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1206,6 +1923,12 @@ Never while we live (_jītu jīvantyaḥ_) would we dwell as hirelings (_bhṛta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whom would she leave unharmed, the base 
+Defiler of her royal race?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1253,6 +1976,23 @@ wicked conduct, who banished the son of the king without any pity?"
 
 She who pitilessly banishes (_pravāsayati nirghṛṇā_) the son of the lord of kings—who, falling under that unrighteous woman of wicked conduct (_adharmyāṃ duṣṭa-cāriṇīm_), could live in happiness (_sukhaṃ jīvet_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अधर्म्यामधर्मयुताम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु वासे को दोष इत्यत आहुः-- येति । निर्घृणा अतिक्रूरा या मन्थरा  
+पार्थिवेन्द्रस्य पुत्रं प्रवासयति तामधर्म्यां प्राप्य कः सुखं जीवेन्न को  
+ऽपीत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तां अधर्म्यांधर्मापेताम् ॥ २४ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1270,6 +2010,12 @@ Foreseeing Daśaratha’s death and the kingdom’s ruin, the wives bid their hu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+We swear it by our children dear, 
+We will not dwell as servants here;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1316,6 +2062,25 @@ calamities, will meet with ruin because of Kaikeyi's fault."
 
 “Oppressed by calamity is all this realm (_upadrutam idaṃ sarvam_), bereft of support and without a leader (_anālambam anāyakam_); for on Kaikeyī’s account (_kaikeyyā hi kṛte_), everything will go to destruction (_vināśam upayāsyati_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनालम्भमयज्ञम् । तत्र हेतुः—अनायकमिति कृते तन्निमित्तम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपद्रुतमिति । कैकेय्याः मन्थरायाः कृते अनायकं नायकरहितमत एव उपद्रुतं  
+नानोपद्रवसहितमत एव अनालम्भं पश्वालम्भोपलक्षितयागरहितं सर्वमिदं राज्यं  
+विनाशमुपयास्यति प्राप्स्यति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कृतेनिमित्तम् ॥ २५ ॥
+
+१ अनालम्भंच। (अयज्ञंति)।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1325,6 +2090,12 @@ calamities, will meet with ruin because of Kaikeyi's fault."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+If Queen Kaikeyí live to reign, 
+We will not in her realm remain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1368,6 +2139,19 @@ is dead, utter regrets will remain thereafter. It is certain!"
 
 For when Rāma has gone forth into exile (_pravrajite rāme_), the lord of the earth will not survive (_na hi ... jīviṣyati mahī-patiḥ_); and when Daśaratha has died, utter ruin (_vilāpaḥ_ / _vilopaḥ_) will manifestly follow immediately thereafter (_tad-anantaram_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विलोपो नाशः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु राज्ञो दशरथस्य सत्त्वादनायकं कथमुच्यते इत्यत आहुः-- नहीति । रामे  
+प्रव्रजिते सति महीपतिर्न जीविष्यति पालयिष्यति लोकान्तरं गमिष्यतीत्यर्थः  
+। अतः दशरथे मृते लोकान्तरं प्राप्ते सति अनन्तरं विघ्नरहितं व्यक्तं  
+शोभितं यद्राज्यं तत्तस्य विलोपो विनाशो भविष्यतीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1377,6 +2161,27 @@ For when Rāma has gone forth into exile (_pravrajite rāme_), the lord of the e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Bowed down by her oppressive hand, 
+The helpless, lordless, godless land,
+
+Cursed for Kaikeyí's guilt will fall, 
+And swift destruction seize it all.
+
+For, Ráma forced from home to fly, 
+The king his sire will surely die,
+
+And when the king has breathed his last 
+Ruin will doubtless follow fast.
+
+Sad, robbed of merits, drug the cup 
+And drink the poisoned mixture up,
+
+Or share the exiled Ráma's lot, 
+Or seek some land that knows her not.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1422,6 +2227,45 @@ Kaikeyi may not reach your ears."
 
 Having your merit exhausted and fallen into dire misery (_kṣīṇa-puṇyāḥ su-durgatāḥ_), stir up poison and drink it (_te viṣaṃ pibatāloḍya_), or follow after Rāghava (_rāghavaṃ vānugacchadhvam_), or else go to a land beyond hearing (_aśrutiṃ vāpi gacchata_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते यूयं पुरुषाः । सस्त्रीका इति शेषः । आलोड्य पेषयित्वा । अश्रुतिं वापि यत्र देशे कैकेय्या नामश्रवणमपि न भवति तादृशं दूरदेशं वा गच्छतेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त इति । ते यूयम् । आलोड्य अमुमर्थमालोच्य । सुदुर्गताः सुदरिद्राः,  
+रामरूपधनहीना इत्यर्थः । अश्रुतिं यत्र गते नामापि न श्रूयते तं  
+देशमित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ते विषपिति । ते यूयं पुरुषाः, सस्त्रीका इति शेषः । विषमालोड्य विषं पेषायित्वा अश्रुतिं वापि गच्छत न विद्यतेश्रितिः युष्मन्नामग्रहणं यस्मिन् देशेत तं देशं गच्छतेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त इति । ते अस्मदुक्तिं श्रुतवन्तः क्षीणपुण्या यूयमालोड्य अस्मदुक्तिं  
+विचार्य राघवं राममनुगच्छध्वं वा तस्याशक्यत्वे विषं पिबत वा तस्याशक्यत्वे  
+अश्रुतिं मन्थराराज्यश्रवणरहितदेशं गच्छत, अस्मदादिभिः सहेति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ते विषं पिबतालोड्य क्षीणपुण्याः सुदुर्गताः।
+
+राघवं वाऽनुगच्छध्वं अश्रुतिं वापि गच्छत ॥ २७ ॥
+
+ते यूयं पुरुषा इत्यर्थः। सस्त्रीका इति शेषः। अश्रुतिं वापि गच्छतयस्मिन् देशे प्राप्ते युष्मद्वृत्तान्तश्रवणमपि न भवति, तादृशं दूरदेशं वा गच्छतेत्यर्थः ॥ २७ ॥
+
+१प्रव्राजितेङ।
+
+२विलोपःच।
+
+भर्तृ़न् वीक्ष्य विषं पिवतेत्युक्तिः सतीनामसङ्गतेति मत्वा इदमुक्तम्। परन्तु अश्रुतिं वापि गच्छतेति कथनं कथं? अतः विषादमूर्छितानामयमर्थस्मरणशून्यः उपालम्भ इति स्वरसम्।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1431,6 +2275,15 @@ Having your merit exhausted and fallen into dire misery (_kṣīṇa-puṇyāḥ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No reason, but a false pretence 
+Drove Ráma, Sitá, Lakshman hence,
+
+And we to Bharat have been given 
+Like cattle to the shambles driven.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1473,6 +2326,44 @@ handed over now to Bharata, like the beasts in the hands of a slaughterer."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Deceitfully banished (_mithyā-pravrājitaḥ_) is Rāma together with Sītā and Lakṣmaṇa; and we have been handed over to Bharata like cattle to a butcher (_bharate sannisṛṣṭāḥ smaḥ saunike paśavo yathā_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मिथ्याप्रव्राजितो मिथ्यावरकल्पनया प्रव्राजितोऽभूत् । ततः कैकेयीवशगे भरते राजनि वसति सौनिके सूना पशुवधस्थानं तत्र भवे हिंसके तत्समीपे पशवो यथा निश्चितमरणास्तथा संनिबद्धाः स्मः संनिविष्टा भवामः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पितृवचननिर्देशेन कैकेयीप्रियचिकीर्षया च क्रियमाणे प्रव्रजने को दोष  
+इत्यत्राह--मिथ्याप्रव्राजित इति । मिथ्याप्रव्राजितः कपटेन प्रव्राजितः ।  
+सन्निसृष्टाः निक्षिप्ताः, राज्ञेति शेषः । सौनिके पशुमारके
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मिथ्येति । मिथ्याप्रव्राजितः मिथ्यावरकल्पनया प्रव्रजितो ऽभूत् । कैकेय्या वशगे भरते राजनि सति । सौनिके पशुमारकसमीपे, पशवो यथा निश्चितमरणास्तिष्ठन्ति सन्निविष्टाः स्मः
+
+विश्लेषासहिष्णुतया रामस्त्वकार्यं कृतावानित्यभिधाय तद्गुणकीर्तनेनाप्यायनं कुर्वन्तिपूर्णचन्द्रानन इत्यादिना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मिथ्येति । रामः मिथ्या वृथा प्रव्राजितः । ननु राजनियोगे भवदुक्त्या  
+किमित्यत आहुः-- भरते केकय्यतिप्रियत्वेन भरतसदृशे मन्थरायां  
+तदाज्ञायामित्यर्थः । वयं सन्निबद्धाः स्मः तत्र दृष्टान्तः सौनिके  
+पशुहिंसके पशव इव । एतेन मन्थराज्ञायाः सत्त्वे ऽस्माकं कल्याणं न  
+भविष्यतीति वस्तु व्यक्तं भरतशब्दः आचारक्विबन्तप्रकृतिककर्तृक्विन्तः  
+सामान्ये नपुंसकम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मिथ्याप्रव्राजितःमिथ्यावरकल्पनया प्रव्राजितोऽभूत् रामः। ततः कैकेयीवशगे भरते राजनि सति, सौनिकेसूनापशुविशसनस्थानं, तत्र भवः सौनिकः, तत्समीपे पशवो यथा निश्चितप्राणपीडास्तिष्ठन्ति तद्वत्सन्निविष्टास्म, लुट्, अगुणश्छान्दसः स्म इति वा पदम्। विषपानादिव्यापारान्यतमाश्रयेण इहावस्थानपरिहाराभाव इति शेषः ॥ २८ ॥
+
+१ ससीतःङ।
+
+२ सन्निविष्टाः स्मङ।, सन्निबद्धाः स्मःच।
 </details>
 </details>
 
@@ -1518,6 +2409,73 @@ Praising Rāma as the gentle, first-speaking hero who will grace the forests as 
 **29:** With a face like the full moon (_pūrṇa-candrānanaḥ_), dark-hued (_śyāmaḥ_), with well-concealed collarbones (_gūḍha-jatruḥ_), tamer of foes, with arms reaching to his knees (_ājānu-bāhuḥ_) and lotus-eyed (_padmākṣaḥ_), is Rāma, the elder brother of Lakṣmaṇa.
 
 **30:** He who ever speaks first in greeting (_pūrvābhibhāṣī_), sweet of speech (_madhuraḥ_), truthful in word (_satya-vādī_), of mighty strength, gentle unto all the world (_saumyaḥ sarvasya lokasya_), and lovely to behold like the moon (_candravat priya-darśanaḥ_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वाभिभाषी सौहार्दप्रर्शनाय परभयापगमाय च सर्वत्र पूर्वभाषणशीलः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विश्लेषासहिष्णुतया रामस्त्वकार्यं कृतवानित्यभिधाय तद्गुणकीर्तनेनाप्यायनं  
+कुर्वन्ति--पूर्णेत्यादिना । गूढजत्रुः गूढे निमग्ने जत्रुणी असंसन्धी यस्य  
+स तथोक्तः । "स्कन्धो भुजशिरो ऽसों ऽस्त्री सन्धी तस्यैव जत्रुणी" इत्यमरः  
+। पूर्वाभिभाषी स्वसौहार्द्दभव्यत्वप्रदर्शनाय सर्वत्र पूर्वभाषणशीलः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पूर्वाभिभाषी स्वसौहार्दभव्यत्वप्रदर्शनाय सर्वत्र पूर्वभाषणशीलः ॥ २।४८।३०,३१ ॥
+
+ता इति । मृत्योर्हेतोः भयागमे सति यथा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामगुणवर्णनपूर्वकारण्यभाग्यवत्तां बोधयन्त्य आहुः-- पूर्णेत्यादि  
+श्लोकत्रयेण । पूर्वाभिभाषी  
+अत्यैश्वर्यवत्ताहेतुकपरभीतिनिवर्तनफलकस्वनिष्ठसौहार्दप्रकटनहेतुकपौर्वकालिकभाषणशीलः  
+रामः अरण्यानि विचरन् सन् शोभयिष्यति । श्लोकत्रयमेकान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पूर्वाभिभाषी १ मधुरः सत्यवादी महाबलः।
+
+सौम्यश्च सर्वलोकस्य चन्द्रवत् प्रियदर्शनः ॥ ३० ॥
+
+नूनं पुरुषशार्दूलो मत्तमातङ्गविक्रमः।
+
+शोभयिष्यत्यरण्यानि विचरन् स महारथः ॥ ३१ ॥
+
+तास्तथा विलपन्त्यस्तु नगरे नागराः स्त्रियः।
+
+चुक्रुशुः २ दुःखसन्तप्ता मृत्योरिव ३ भयागमे ॥ ३२ ॥
+
+इत्येवं विलपन्तीनां स्त्रीणां वेश्मसु राघवम्।
+
+जगामास्तं दिनकरः रजनी चाभ्यवर्तत ॥ ३३ ॥
+
+नष्टज्वलन ४ सम्पाता ५ शान्ताध्ययनसत्कथा।
+
+तिमिरेणाभिलिप्तेव सा तदा नगरी बभौ ॥ ३४ ॥
+
+नष्टः ज्वलनानां सम्पातःहोमाय सङ्गमः यस्यां सा तथा। शान्तानि अध्ययनानि सत्कथाःपुण्यकथाश्च यस्यां सा तथा ॥ ३४ ॥
+
+स्वसौलभ्यसौशील्याद्यतिशयात् परप्रश्नादिकं न प्रतीक्षत इत्यर्थः।
+
+१ मधुरंङ।
+
+२ भृशसन्तङ।
+
+मृत्योः भयागम इवमृत्युसम्बन्धिभयप्राप्ताविवेत्यर्थः।
+
+३ समागमेङ।
+
+४ सन्तापाच।
+
+५ प्रशान्ताध्यायङ।
 </details>
 </details>
 
@@ -1627,6 +2585,22 @@ weeping, as though fear has cropped up for a forth-coming death.
 
 Lamenting thus in the city, those wives of the citizens (_nāgara-striyaḥ_), tormented with sorrow (_duḥkha-santaptāḥ_), cried aloud as though at the approach of the terror of Death (_mṛtyor iva bhayāgame_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मृत्योरिव भयागमे । मृत्युहेतुकभयागम इवेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ता इति । मृत्योर्भयागमे मरणसमये
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ता इति । तथा उक्तप्रकारेण विलपन्त्यः नगरस्त्रियः मृत्योर्भयागमे  
+मृत्युकालोद्भूतभयप्राप्ताविव चुक्रुशुः रुरुदुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1636,6 +2610,18 @@ Lamenting thus in the city, those wives of the citizens (_nāgara-striyaḥ_), t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+While in each house the women, pained 
+At loss of Ráma, still complained,
+
+Sank to his rest the Lord of Day, 
+And night through all the sky held sway
+
+The tires of worship all were cold, 
+No text was hummed, no tale was told,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1678,6 +2664,23 @@ were weeping in that manner about Rama.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 While the women were thus lamenting for Rāghava in their mansions (_vilapantīnāṃ strīṇāṃ veśmasu rāghavam_), the sun went down to his setting (_jagāmāstaṃ dina-karaḥ_) and the night drew on (_rajanī cābhyavartata_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स हि शूर इत्यादि । नोऽस्माकमदूरात्पुरा भवति । ‘यावत्पुरा–’ इति भविष्यति लट् । आसन्नो भविष्यतीत्यर्थः । अतो राघवमनुगच्छाम । प्रार्थनायां लोट् ।  
+विलपन्तीनाम् । दुःखं दृष्ट्वेति शेषः । रविरस्तं जगाम । तदीयदुःखदर्शनासहिष्णुतया रवि-
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इतीति । विलपन्तीनां प्रलपन्तीषु सतीषु, दिनकरो ऽस्तं जगाम । सूर्यास्तमयानन्तरं रजनी चाभ्यवर्ततेति, अनेन पौरस्त्रीदुःखासहिष्णुतया अस्तमयानन्तरम् अस्तमयात्पुर्वं च भानोः पूर्वगत्यपेक्षया अतिवेगगमनं द्योत्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपसंहरन्नाह-- इतीति । वेश्मसु स्वस्वगृहेषु विलपन्तीनां स्त्रीणां दिनकरः  
+सूर्यो ऽस्तं जगाम अत एव रजनी रात्रिरभ्यवर्तत
 </details>
 </details>
 
@@ -1741,6 +2744,24 @@ that time.
 
 With the heat of its sacrificial fires extinguished (_naṣṭa-jvalana-santāpā_) and Vedic study and sacred discourse hushed (_praśāntādhyāya-sat-kathā_), that city then looked as though smeared all over with darkness (_timireṇābhilipteva_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नष्टेति । नष्टज्वलनसम्पाता नष्टाग्निप्रणयना । प्रशान्ताध्यायसत्कथा  
+अध्यायो वेदः, सत्कथा पुराणादिः निवृत्तवेदाध्ययनपुराणपाठेत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नष्टेति । नष्टो ज्वलनानां सम्पातो होमाद्यर्थमुद्बोधो यस्यां सा । प्रशान्तान्यध्ययनानि सत्कथाः पुण्यकथाश्च यस्यास्सा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नष्टेति । नष्टो विध्वस्तः ज्वलनस्य आहवनीयाग्नेः सन्तापः ऊष्मा यस्यां सा,  
+प्रशान्ताः विनष्टाः अध्यायसत्कथा अध्ययनसमीचीनवार्ताः यस्यां सा अत एव  
+तिमिरेण अन्धकारेण अनुलिप्ता इव सा नगरी बभौ ददृशे इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1750,6 +2771,12 @@ With the heat of its sacrificial fires extinguished (_naṣṭa-jvalana-santāp�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And shades of midnight gloom came down 
+Eveloping the mournful town.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1789,6 +2816,22 @@ though stars had disappeared in the sky.
 
 With the wares of its merchants stilled (_upaśānta-vaṇik-paṇyā_), its joy destroyed (_naṣṭa-harṣā_), and bereft of its refuge (_nirāśrayā_), the city of Ayodhyā became like the sky when its stars have vanished (_naṣṭa-tāram ivāmbaram_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उपशान्तेति । निराश्रया रामाश्रयराहित्यान्निराश्रय
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपशान्तेति । निराश्रया रामरूपाश्रयरहिता अयोध्या  
+नष्टतारमम्बरमाकाशमिवासीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+निराश्रयेति। रामाश्रयराहित्यात् निराश्रया ॥ ३५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1800,6 +2843,16 @@ With the wares of its merchants stilled (_upaśānta-vaṇik-paṇyā_), its joy
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Still, sick at heart, the women shed, 
+As for a son or husband fled,
+
+For Ráma tears, disquieted:
+
+No child was loved as he.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1856,6 +2909,30 @@ To them, Rama was dearer than their very sons!
 
 Then, anguished on Rāma’s account (_rāma-nimittam āturāḥ_) as though their own son or brother had been banished (_yathā sute bhrātari vā vivāsite_), the wretched women, beside themselves, lamented and wept; for unto them he was dearer even than their own sons (_sutair hi tāsām adhiko hi so &#x27;bhavat_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तथेति । सुतैः सुतेभ्यः । स रामः तासामधिको ऽभवत् । अतो रामनिमित्तं रुरुदुरिति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेति । रामनिमित्तं रामवियोगहेतोः आतुराः स्त्रियः सुते भ्रातरि च  
+विवासिते इव विलप्य विवधिमुक्त्वा रुरुदुः हि यतः सुतैः सुतादिभ्यः अधिकः  
+प्रीतिविषयत्वेनोत्कर्षः तासां स रामो ऽभवत् । सुतैरित्यत्र पञ्चम्यर्थे  
+तृतीया
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स विलापस्तासां सुतैःसुतवियोगहेतुकैरप्यधिकोऽभूत् ॥ ३६ ॥
+
+१ तदाच।
+
+सुतैःसुतेभ्यः सःरामः अधिकःप्रियतरः।
+
+२ सुताद्धिङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1867,6 +2944,19 @@ Then, anguished on Rāma’s account (_rāma-nimittam āturāḥ_) as though the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And all Ayodhyá, where the feast,
+
+Music, and song, and dance had ceased, 
+And merriment and glee,
+
+Where every merchant's store was closed 
+That erst its glittering wares exposed,
+
+Was like a dried up sea.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1926,6 +3016,49 @@ looked at that time like a grat ocean whose waters had dried up.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With song, festivity, dance, and instrumental music stilled (_praśānta-gītotsava-nṛtta-vādanā_), its joy cast away (_vyapāsta-harṣā_), and the display of its shops shuttered (_pihitāpaṇodayā_), that city of Ayodhyā then became like the great ocean when its waters have been drained dry (_mahārṇavaḥ saṅkṣapitodako yathā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रशान्तेति । पिहितापणोदया पिहितः आपणोदयः आपणस्थवस्तुसमृद्धिर्यस्याः सा  
+तथोक्ता । आपणोदयस्य पिहितत्वमापणाविधानात् । संक्षपितोदकः संशोषितोदक  
+इत्यर्थः
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमदयोध्याकाण्डे  
+अष्टचत्वारिंशः सर्गः ॥ ४८ ॥
+
+इति श्रीगो० श्रीरा० पीता० अयोध्याकाण्डव्याख्याने ऽष्टचत्वारिंशः सर्गः ॥  
+४८ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रशान्तं गीतोत्सवनृत्तवाद्यतौर्यत्रिकं यस्यां सा । पिहितः आपणानां पण्यवस्तूनाम् उदयः प्रसारणं यस्यां सा । संक्षपितोदकः क्षीणोदको यथा
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायाम् अयोध्याकाण्डव्याख्यायाम् अष्टचत्वारिंशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रशान्तेति । पिहिता आपणोदया आपणवस्तूनि यस्यां सा नगरी अयोध्या  
+सङ्क्षपितोदकः विनष्टजलः अर्णवः समुद्र इव बभूव । "सङ्क्षुभितोदकः" इति  
+पाठे क्षैण्यात्सङ्क्षुभितोदक इत्यर्थ इति भट्टाः
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावयोध्याकाण्डे  
+ऽष्टचत्वारिंशः सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये अयोध्याकाण्डे अष्टचत्वारिंशः सर्गः
+
+छाग (३७) मानः सर्गः ॥ ३७ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायामयोध्याकाण्डे अष्टचत्वारिंशः सर्गः
+
+१ तथाङ।
+
+२ सङ्क्षपितोदकःसंशोषितोदकः।
 </details>
 </details>
 

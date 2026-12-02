@@ -66,6 +66,13 @@ _________________
 
 **2:** “And of the might of that trident, O brahmin (_śūlasya ca balaṃ brahman_), and who in times past were destroyed (_ke ca pūrvaṃ vināśitāḥ_) upon entering single combat (_dvandva-yuddham upāgatāḥ_) with him who holds that foremost trident (_anena śūla-mukhyena_)?”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रवृत्तायां आगतायामित्यर्थः । पप्रच्छ शूलवृत्तान्तमिति शेषः ॥ १ ॥
+
+अनेन द्वन्द्वयुद्धमुपागताः के पूर्वं शूलेन निपातिता इति पप्रच्छेति योजना । ब्रह्मनित्यारभ्य प्रश्नवचनं । अनेनेति लवणः परामृश्यते । अनेन लवणबलं शूलबलं च पृष्टं भवति ॥ २-३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -133,6 +140,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Countless are the deeds performed by this one (_asaṅkhyeyāni karmāṇi yāny asya_), O delight of the Raghus; hear from me, however, what befell one born of the Ikṣvāku lineage (_ikṣvāku-vaṃśa-prabhave yad vṛttaṃ tac chṛṇuṣva me_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्य शूलस्य लवणस्य चासंख्येयानि कर्माणि यानि सन्ति तेषु इक्ष्वाकुवंशप्रभवे मांधातार यन्महत्कर्मास्य वृत्तं तच्छृणुष्व ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्य शूलस्य यानि शत्रुसंहारकर्माणि तान्यसंख्येयानि । तत्र प्रसिद्धमेकं दर्शयति – इक्ष्वाकुवंशप्रभव इति । यद्वृत्तं यद्व्यापारं । तच्छृणुष्व ॥ ४-७ ॥
 </details>
 </details>
 
@@ -273,6 +290,16 @@ _________________
 
 “Claiming half the throne of Śakra and half his kingdom (_ardhāsanena śakrasya rājyārdhena ca_), the earthly king, receiving homage from the hosts of gods (_vandyamānaḥ sura-gaṇaiḥ_), mounted upward upon his solemn vow (_pratijñām adhyarohata_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शक्रस्यार्धासनेनार्धराज्येन च युक्तः पार्थिवो राजा भूत्वा सुरगणैर्वन्द्यमानः स्थास्ये इति प्रतिज्ञां कृत्वा दिवमध्यरोहत । राजेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शक्रस्यार्धासनेन अर्धराज्येन च युक्तः पार्थिवो राजा भूत्वा सुरगणैर्वन्द्यमानः स्थास्य इति प्रतिज्ञां कृत्वा दिवमध्यारोहत ॥ ८-९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -341,6 +368,18 @@ _________________
 
 “‘You are not yet sovereign over the entire world of mortals, O bull among men (_rājā tvaṃ mānuṣe loke na tāvat puruṣarṣabha_); without having brought the earth completely into your power (_akṛtvā pṛthivīṃ vaśyām_), you aspire here to the sovereignty of the gods (_deva-rājyam ihecchasi_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तावत्प्रथमं मानुषे एव लोके सर्वात्मना राजा नासि, स त्वं पृथिवीमेव वश्यामकृत्वा कथमिह देवराज्यमिच्छसि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तावत् प्रथमतः । मानुष एव लोके सर्वात्मना न राजासि स त्वं पृथिवीमेव वश्यामकृत्वा कथमिह देवराज्यमिच्छसि ॥ १०-१२ ॥
+
+तेज्ञामिति संधिरार्षः । ते आज्ञाम् ॥ १३-१८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -369,6 +408,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘If, O hero, the whole earth in its entirety stands under your sway (_yadi vīra samagrā te medinī nikhilā vaśe_), then assume the kingdom of heaven here (_deva-rājyaṃ kuruṣveha_) together with your ministers, armies, and mounts (_sa-bhṛtya-bala-vāhanaḥ_)!’
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदि समग्रा मेदिनी ते तव वशे भविष्यति तदा देवराज्यं कुरु ।
 </details>
 </details>
 
@@ -446,6 +490,12 @@ _________________
 
 “The thousand-eyed one [Indra] said to him (_tam uvāca sahasrākṣaḥ_): ‘A rākṣasa named Lavaṇa (_lavaṇo nāma rākṣasaḥ_), the son of Madhu, in Madhuvana (_madhu-putro madhuvane_), does not obey your command, O sinless one (_na te ’jñāṃ kurute ’nagha_)!’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वार्षिकी वर्षाकालिकी । तत्रापि श्रावणी श्रावणमासीया । दीर्घतरापि लघुविक्रमा शीघ्रगमना व्यतीता ।  
+न ते ज्ञाम् । न ते आज्ञामित्यर्थः । संधिरार्षः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -479,6 +529,15 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Hearing those harsh and dreadful words spoken by the thousand-eyed one (_tac chrutvā vipriyaṃ ghoraṃ sahasrākṣeṇa bhāṣitam_), the king, overcome with shame and hanging his head (_vrīḍito ’vāṅmukho rājā_), could not utter a single word (_vyāhartuṃ na śaśāka ha_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुनिं वाल्मीकिम् ।  
+१५ ॥ स तत्र यमुनातीरे । यत्तु गङ्गातीर इति कतकस्तत्पूर्वापरसंदर्भंविरुद्धम् ।  
+१६ ॥ सकाञ्चनाद्यैरिति । काञ्चनेति च्यवनस्य नामान्तरम् । ऽसभार्गवाद्यैःऽ इति पाठान्तरम् ।  
+१७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे षट्षष्टितमः सर्गः ।  
+अथ रात्र्यामिति । प्रवृत्तायां जातायां लवणवलं शूलबलम् । पूर्वं शूलेन विनाशिताश्च के इति पप्रच्छेति संबन्धः ।
 </details>
 </details>
 
@@ -644,6 +703,11 @@ When Lavaṇa devours Māndhātṛ’s envoy on the spot, the enraged emperor ra
 
 “When the envoy lingered long (_cirāyamāṇe dūte tu_), the king, filled with wrath (_rājā krodha-samanvitaḥ_), afflicted that rākṣasa on every side with a shower of arrows (_ardayām āsa tad rakṣaḥ śara-vṛṣṭyā samantataḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चिरायमाणे विलम्बं कुर्वाणे ॥ १९-२२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -755,6 +819,11 @@ Dispelling any doubt of victory after this awesome account of the trident, Cyava
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Yet tomorrow at dawn, without a doubt, you shall slay Lavaṇa (_śvaḥ prabhāte tu lavaṇaṃ vadhiṣyasi na saṃśayaḥ_) swiftly while he has not taken up his weapon (_agṛhītāyudhaṃ kṣipram_)—for your victory is certain (_dhruvo hi vijayas tava_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ श्रुतशुलबलं प्रति स्वविजयसन्देहनिवृत्तय आह -श्वःप्रभात इत्यादि ॥ २३-२६ ॥
 </details>
 </details>
 

@@ -86,6 +86,11 @@ Akampana was seized with a fierce anger.
 
 Beholding that mighty feat wrought by the foremost of the Vānaras (_kṛtaṃ vānarasattamaiḥ_), Akampana summoned up fierce wrath in battle (_krodham āhārayāmāsa yudhi tīvram_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथाकम्पनवधः षट्पञ्चाशे–तद्दृष्ट्वेत्यादि ॥ १-३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -230,6 +235,11 @@ affront me here."
 
 And here stand these powerful Vānaras of dreadful wrath (_bhīmakopāś ca vānarāḥ_) right before me (_tiṣṭhanti pramukhe mama_), wielding trees and crags as their weapons (_drumaśailapraharaṇāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रमुखे अग्रे ॥ ४-५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -338,6 +348,11 @@ of chariot-warriors, with a hail of darts, assailed the monkeys from a distance.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon, in his chariot drawn by bounding steeds (_pracalitāśvena rathena_), Akampana, the foremost of chariot-warriors (_rathināṃ varaḥ_), rushed upon the Vānaras from afar with networks of arrows (_śarajālair akampanaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रजवनाश्वेन वेगवदश्वेन ॥ ६-७ ॥
 </details>
 </details>
 
@@ -451,6 +466,11 @@ darts, the mighty Hanuman went to their rescue.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding his kinsmen (_jñātīn_) fallen under the sway of death (_mṛtyuvaśam āpannān_) and pursued by Akampana&#x27;s shafts (_akampanaśarānugān_), the mighty Hanumān stood forth beside them (_upatasthe mahābalaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपतस्थे अकम्पनसमीपमाजगाम ॥ ८-११ ॥
 </details>
 </details>
 
@@ -663,6 +683,11 @@ resolved in his mind to slay Akampana.
 
 Disregarding the floods of arrows (_acintayitvā bāṇaughān_) cast upon his body, the mighty Vānara set his mind upon the slaying of Akampana (_akampanavadhārthāya mano dadhre mahābalaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अकम्पनवधार्थाय अकम्पनवधरूपप्रयोजनाय ॥ १२-१३ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -725,6 +750,11 @@ great splendour, leapt on the demon, causing the earth to shake as it were.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Laughing aloud (_sa prahasya_), that Hanumān of mighty splendor (_mahātejāḥ_), the son of the Wind-god (_mārutātmajaḥ_), rushed upon that Rākṣasa, as though causing the earth to tremble (_kampayann iva medinīm_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्य हनुमतः ॥ १४ ॥
 </details>
 </details>
 
@@ -830,6 +860,11 @@ rage, uplifted a mountain quickly.
 
 Realizing that he himself was without a weapon (_ātmānaṃ tv apraharaṇaṃ jñātvā_), that bull among the Vānaras (_haripuṅgavaḥ_), filled with wrath, tore up a mountain peak with speed (_śailam utpāṭayāmāsa vegena_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अप्रहरणं अनायुधम् ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -882,6 +917,11 @@ roar, began to spin it rapidly.
 
 Seizing that huge mountain crag with a single hand (_gṛhītvā sumahāśailaṃ pāṇinaikena_), the valiant son of the Wind-god uttered a mighty roar and whirled it around (_bhrāmayāmāsa vīryavān_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महानादं विनद्य महानादं कृत्वेत्यर्थः ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -933,6 +973,11 @@ thunderbolt at Namuchi, Hanuman rushed towards Akampana.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon he rushed at that lord of the Rākṣasas, Akampana (_rākṣasendram akampanam_), just as of old Purandara [rushed] with his thunderbolt at Namuci in battle (_purā hi namuciṃ saṃkhye vajreṇeva puraṃdaraḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । तत्र सः शैलेनेत्यध्याहार्यं । सहनुमान् अकम्पनं पुरन्दरो नमुचिं यथा तथा शैलेन वज्रेणेवाभिदुद्राव ॥ १७-१८ ॥
 </details>
 </details>
 
@@ -1048,6 +1093,11 @@ pieces, Hanuman became mad with anger.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding that mountain peak cleft by the Rākṣasa&#x27;s arrows (_rakṣobāṇavidāritam_) and falling scattered through the sky (_ākāśe vikīrṇaṃ patitam_), Hanumān was convulsed with wrath (_krodhamūrcchitaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्रोधमूर्च्छितः अभूदितिशेषः ॥ १९–२१ ॥
 </details>
 </details>
 
@@ -1213,6 +1263,11 @@ trees by his strength and tearing up the earth with his feet.
 
 Charging forward with tremendous speed (_pradhāvann uruvegena_), Hanumān, exceedingly enraged, shattered the trees with his might (_babhañja tarasā drumān_), cleaving the earth with his feet (_caraṇair dārayan mahīm_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चरणैः चरणन्यासैः । दारयत् अदास्यत् ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1264,6 +1319,11 @@ chariots and the terrific infantry of demons.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Wise Hanumān (_hanumān dhīmān_) slew elephants together with their riders (_gajāṃś ca sagajārohān_), chariot-warriors together with their chariots (_sarathān rathinas tathā_), and Rākṣasas fighting on foot (_padātigān_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पदातितया गच्छन्तीति पदातिगाः तान् ॥ २३-२६ ॥
 </details>
 </details>
 
@@ -1494,6 +1554,11 @@ which a number of plants shooted up.
 
 Bristling all over with iron shafts and sharp javelins (_viprakīrṇas tu nārācaiḥ śitaśaktibhiḥ_), the heroic Hanumān appeared like a mountain overgrown [with trees] (_prarūḍha iva sānumān_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्ररूढः प्ररूढवृक्षः ॥ २७–२९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1668,6 +1733,11 @@ died.
 
 Struck with that tree by that wrathful and high-souled lord of the Vānaras (_sakrodhena mahātmanā vānarendreṇa_), the Rākṣasa fell and died on the spot (_papāta ca mamāra ca_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वानरेन्द्रेण कर्त्रा । तेन वृक्षेणहत इत्यन्वयः ॥ ३० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1719,6 +1789,11 @@ trees do during an earthquake.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding that lord of the Rākṣasas, Akampana, struck down upon the earth (_nihataṃ bhūmau_), all the Rākṣasas trembled (_vyathitā rākṣasāḥ sarve_) like trees in an earthquake (_kṣitikampa iva drumāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्षितिकम्पे भूकम्पे ॥ ३१-३५ ॥
 </details>
 </details>
 
@@ -1991,6 +2066,11 @@ their rank and the occasion.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And Hanumān too, endowed with noble strength (_sattvasampannaḥ_) and exalted in joy (_pravṛddhaḥ_), honored all those Vānaras in return (_tān sarvān harīn sampratyapūjayat_), affectionately and according to their rank (_yathārham anukūlataḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रत्यभ्यपूजयत् भवत्साहाय्येनैव मया जितमित्येवमिति भावः ॥ ३६-३९ ॥ चतुर्थ्यामकम्पनवधः ॥
 </details>
 </details>
 

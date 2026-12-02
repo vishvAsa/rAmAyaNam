@@ -88,6 +88,17 @@ and sainted lady who is dressed in black deerskin and conducting herself in prob
 
 Having spoken thus (_ity uktvā_), Hanumān there addressed that illustrious female ascetic (_tāpasīṃ mahābhāgām_), clad in bark-cloth and black antelope skin (_cīrakṛṣṇājināmbarām_) and practicing righteousness (_dharmacāriṇīm_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किमब्रवीत्तदाह - इदमिति । सहसा हठात् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तापसीं प्रति हनुमदुक्तिमेवाह इतीत्यादिभिः । इति अनेन प्रकारेण उक्त्वा  
+पृष्ट्वा हनूमान् तां तापसीमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -101,6 +112,18 @@ Having spoken thus (_ity uktvā_), Hanumān there addressed that illustrious fem
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Assailed by thirst and hunger, dame, 
+Within a gloomy vault we came.
+
+We saw the cavern opening wide, 
+And straight within its depths we hied.
+
+But utterly amazed are we 
+At all the marvels that we see.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -177,6 +200,59 @@ incarceration...] whose trees are all these golden ones, splendent like young su
 
 **4:** we are deeply agitated (_pravyathitāḥ_), bewildered (_sambhrāntāḥ_), and bereft of our senses (_naṣṭacetasaḥ_). Whose are these golden trees resembling the newly risen sun (_taruṇādityasaṃnibhāḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उक्तमेवार्थं प्रपञ्चयति-महदिति । भावान्पदार्थान् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शुभ्रान् निर्मलान् ॥ ३७-३९ ॥ रामानु०—तां दृष्ट्वा भृशसंत्रस्ता इति पाठः ।  
+३९ ॥ व्यवातिष्ठन्त दूरे स्थिता इत्यर्थः ।  
+४० ॥ रामानु०—विस्मिता हरयस्तत्र व्यवातिष्ठन्त सर्वशः इत्यतः परम्—पप्रच्छ हनुमांस्तत्र कासि त्वं कस्य वा बिलमित्यर्धं केषुचित् कोशेषु दृश्यते । तेन विनापि कथासंगतेरविरोधः ।  
+४० ॥ पप्रच्छेत्यर्धस्य विवरणम्—ततो हनुमानिति । अस्मिन् सर्गेऽर्धैकचत्वारिंशच्छ्लोकाः ।  
+४१ ॥ इति श्रीगो० श्रीरामायण भूषणे मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने पञ्चाशः सर्गः ।  
+५० ॥ अथ स्वयंप्रभया ऋक्षबिलवृत्तान्तोक्तिरेकपञ्चाशे—इत्युक्त्वेत्यादि ।  
+उदकानि ॥ ३५-३८ ॥ तामिति । संत्रस्ताः तदीयातिरिक्ततेजोदर्शनेनेति भावः ।  
+४० ॥ तत इति । वदस्व वद ।  
+४१ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाव्याख्यायां किष्किन्धाकाण्डव्याख्यायां पञ्चाशस्सर्गः ।  
+स०—वदस्व वद "भासनोपसम्भाषाज्ञानयत्नविमर्युपमन्त्रणेषु वदः" इत्युक्तेरात्मनेपदता । प्रकाशमाना सती वदेत्यर्थः ।
+
+क्षुत्पिपासापरिश्रान्तत्वेपि पिपासैव प्रवेशहेतु रित्याशयेनोक्तं पिपासिता इति । भावान् पदार्थान् ।  
+भावान् पदार्थान ।
+
+प्रव्यथिताः किमिदमसुरादिमायेति संजातव्यथाः । नष्टचेतसः कर्तव्यबुद्धिरहिताः ।  
+वयं प्रव्यथिताः अलौकिकवस्तुसन्दर्शन जनित भयेनेति भावः ॥ ४–७ ॥ कथं मत्स्याश्चेति । आत्मनस्त्वनुभावात्, तवानु भावादित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्षुत्पिपासा परिश्रान्तत्वेपि पिपासैव प्रवेशहेतुरित्याशयेनोक्तं पिपासिता  
+इति । भावान् पदार्थान्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+। ॥ ४।५१।१,२ ॥
+
+भावान् पदार्थान्
+
+वयं प्रव्यथिताः, अलौकिकवस्तुसन्दर्शनजनितभयेनेति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह इदमित्यादिभिः । क्षुत्पिपासापरिश्रान्ताः अत एव परिखिन्नाः  
+वयम् इदं बिलं सहसा प्रविष्टाः
+
+महदिति । धरण्याः महद्विवरं प्रविष्टा वयं एवंविधान् विविधान् अनेकान्  
+अद्भुतोपमान् अद्भुतपदार्थसदृशान् इमान् भावान् पदार्थान् दृष्ट्वा  
+प्रव्यथिताः संचलितचित्ताः अत एव संभ्रान्ताः भीताः अत एव नष्टचेतसः  
+ध्वस्तविवेकाः स्म स्मः । सार्धश्लोक एकान्वयी
+
+कस्येति । एते वृक्षादयः कस्य । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -189,6 +265,22 @@ incarceration...] whose trees are all these golden ones, splendent like young su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whose are the golden trees that gleam 
+With splendour like the morning's beam?
+
+These cates of noblest sort? these roots? This wondrous store of rarest fruits?
+
+Whose are these calm and cool retreats, 
+These silver homes and golden seats,
+
+And lattices of precious stones? Who is the happy lord that owns
+
+The golden trees, of rarest scent, 
+Neath loads of fruit and blossom bent?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -255,6 +347,22 @@ completely golden trees... by whose splendour [they are rendered thus?] [4-51-6b
 
 **6:** fitted with windows of refined gold (_tapanīyagavākṣāṇi_) and covered with lattices of gems (_maṇijālāvṛtāni_), and these blossoming, fruit-laden, auspicious, and fragrant (_surabhigandhayaḥ_) [trees]?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कस्य तेजसा । संभूता इति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मणिजालावृतानि रत्नमयजालकानि । जालकगवाक्षयोर्भेद उक्तः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इमे इति । कस्य तेजसा इमे पादपाः जाम्बूनदमयाः सुवर्णोपादानकाः पद्मानि च  
+काञ्चनानि जातानि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -274,6 +382,21 @@ Completing his inquiry into the golden lotuses and fishes, Hanumān learns from 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who, strong in holy zeal, had power 
+To deck the streams with richest dower,
+
+And bade the lilies bright with gold 
+The glory of their blooms unfold,
+
+Where fish in living gold below 
+The sheen of changing colours show?
+
+Thine is the holy power, I ween, 
+That beautified the wondrous scene;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -343,6 +466,34 @@ it..." [Thus Hanuma requested that sainted lady.] [4-51-8b, 9a]
 
 **8:** How are golden fishes (_matsyāḥ sauvarṇāḥ_) seen together with tortoises (_saha kacchapaiḥ_)? Is this from thy own power (_ātmanas tv anubhāvād vā_), or whose ascetic might (_tapobalam_) is this?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आत्मनः । तवेत्यर्थः । कस्य वा । अन्यस्य वेत्यर्थः ।
+
+अजानतामेतत्स्वरूपमजानताम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आत्मानं त्वाम् । अनुभावं प्रभावम् । कस्य चैतत्तपोबलं तच्चेत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कथं मत्स्याश्चेति । आत्मनस्त्वनुभावात्, तवानुभावादित्यर्थः ॥ ४।५१।८,९ ॥
+
+मयो नामेति । मायया विचित्रशक्त्या ॥ ४।५१।१०,११ ॥
+
+औशनसं धनं विचित्रनिर्माणप्रतिपादकशिल्पशास्त्रज्ञानम्, शिल्पस्योशनसा प्रणीतत्वात्तद्धनत्वव्यपदेशः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कथमिति । कच्छपैः सह मत्स्याः सौवर्णाः कथं दृश्यन्ते अयमेतत्सर्वनिर्मापकः  
+आत्मनस्तव अनुभावाद्वा कस्यचित्तपोबलं वा, अजानतां नो ऽस्माकं समीपे  
+सर्वमाख्यातुमर्हसि । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -352,6 +503,15 @@ it..." [Thus Hanuma requested that sainted lady.] [4-51-8b, 9a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But if another's, lady, deign 
+To tell us, and the whole explain.'
+
+To him the lady of the cave 
+In words like, these her answer gave:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -395,6 +555,11 @@ being of all the beings, she replied Hanuma. [4-51-9b, 10a]
 
 Unto all of us who are ignorant [of this] (_ajānatāṃ naḥ sarveṣām_), thou oughtest to relate everything (_sarvam ākhyātum arhasi_).” Thus addressed by Hanumān, the female ascetic practicing righteousness,
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । हनुमता एवमुक्ता तापसी हनूमन्तं प्रत्युवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -404,6 +569,12 @@ Unto all of us who are ignorant [of this] (_ajānatāṃ naḥ sarveṣām_), th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Skilled Maya framed in days of old 
+This magic wood of growing gold.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -452,6 +623,29 @@ lady started her narration.] [4-51-10b]
 
 delighting in the welfare of all beings (_sarvabhūtahite ratā_), replied to Hanumān: “O foremost of monkeys, there was a mighty-splendored conjurer of illusions (_māyāvī_) named Maya;
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मायया विचित्रनिर्माणशक्त्या । को मय इत्याशङ्क्य तत्प्रसिद्धिमाह - पुरेति । विश्वकर्मा शिल्पी । ह प्रसिद्धम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मयो नाम त्रिपुराधिपतिः त्रिपुरे नष्टे स्वरक्षणार्थमिदं बिलं कृतवानिति ।  
+मयो नामेति । मायया विचित्रशक्त्या ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मयो नाम त्रिपुराधिपतिः त्रिपुरे नष्टे स्वरक्षणार्थमिदं बिलं कृतवानिति  
+मात्स्यपुराणे त्रिपुरदहनप्रस्तावे ऽभिहितम् । मायया विचित्रशक्या । मायावी  
+मायायुक्तः । दानवर्षभ इत्यनेन नायमसुरतक्षा मय इति सूचितम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मय इति । मयो नाम महातेजा यो मायावी तेन इदं काञ्चनं वनं निर्मितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -461,6 +655,15 @@ delighting in the welfare of all beings (_sarvabhūtahite ratā_), replied to Ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The chief artificer in place 
+Was he of all the Dánav.
+
+He, for his wise enchantments famed, 
+This glorious dwelling planned and framed
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -504,6 +707,17 @@ golden and superb mansion was constructed... [4-51-11]
 
 by him was this entire golden forest fashioned through his wondrous creative power (_māyayā_). Formerly he was the celestial architect (_viśvakarmā_) of the chief Dānavas.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+येनेदं निर्मितं स दानवानां विश्वकर्मेत्यन्वयः । निर्माणशक्तिबीजमाह - स त्विति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तन्निर्माणशक्तिलाभे कारणं वदन्ती आह-- पुरेति । येन इदं काञ्चनं भवनोत्तमं  
+निर्मितं स पुरा पूर्वं दानवमुख्यानां विश्वकर्मा शिल्पी बभूव
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -521,6 +735,18 @@ The ascetic relates how Maya won the wealth of Uśanas from Brahmā through mill
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He for a thousand years endured 
+The sternest penance, and secured
+
+From Brahmá of all boons the best, 
+The knowledge Us'anas possessed.
+
+Lord, by that boon, of all his will, 
+He fashioned all with perfect skill;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -587,6 +813,24 @@ crosswise benefit to gods.
 
 “He by whom this divine golden mansion (_kāñcanaṃ divyaṃ bhavanottamam_) was constructed performed austerities (_tapas taptvā_) for thousands of years (_varṣasahasrāṇi_) in this great forest,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वरं विचित्रसृष्टिसामर्थ्यरूपम् । अपि च सर्वमौशनसं धनं निर्माणसाधनपदार्थजातं निर्माणसाधनशिल्पं शास्त्रज्ञानं च लेभे । शिल्पशास्त्रस्योशनःप्रणीतत्वात्तद्धनत्वव्यपदेशः । बलवानुक्त रूपबल-
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+परिखिन्नाः अध्वश्रमखिन्नाः ।
+
+वनमिति । विधाय सर्वं वनं काञ्चनं कृत्वा ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स शिल्पी महावने वर्षसहस्राणि तपस्तप्त्वा औशनसम् उशनःसंबन्धि धनं  
+सर्जनसामर्थ्यं सर्जनसामग्रीजातं च वरं पितामहाल्लेभे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -639,6 +883,20 @@ forest for some time, privileged with all his wishes... [4-51-13b, 14a]
 
 and obtained a boon from the Grandsire (_pitāmahād varaṃ lebhe_)—all the wealth of Uśanas (_sarvam auśanasaṃ dhanam_). Having fashioned everything, that mighty lord of all desires (_sarvakāmeśvaraḥ_) then
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वनमिति । विधाय सर्वं वनं काञ्चनं कृत्वा ॥ ४।५१।१३,१४ ॥
+
+इदमिति । विचित्रनिर्माणसामर्थ्यगुणयोगात् अत्र ब्रह्मशब्दो दानवविश्वकर्ममयवाची
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विधायेति । तदा लब्धवरसमये सर्वकामेश्वरः सर्वविषयनिर्माणे स्वतन्त्रः मयः  
+सर्वमिदं वनादि विधाय निर्माय अस्मिन् स्वनिर्मिते महावने सुखितः सन्  
+कंचित्कालमुवास
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -648,6 +906,18 @@ and obtained a boon from the Grandsire (_pitāmahād varaṃ lebhe_)—all the w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, with his blissful state content, 
+In this vast grove a season spent.
+
+By Indra's jealous bolt he fell 
+For loving Hemá's charms too well.
+
+And Brahmá on that nymph bestowed 
+The treasures of this fair abode,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -693,6 +963,18 @@ nymph, called Hema... [4-51-14b, 15a]
 
 dwelt happily (_uvāsa sukhitaḥ_) for some time in this great forest. When that bull among Dānavas (_dānavapuṅgavam_) became attached to the Apsaras Hemā (_apsarasi hemāyāṃ saktam_),
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने एकपञ्चाशः सर्गः ॥ ५१ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । हेमायां तदभिधायाम् अप्सरसि सक्तं दानवपुङ्गवं तं मयमशनिं वज्रं  
+गृह्य गृहीत्वा विक्रम्य युद्धं कृत्वा पुरन्दरो जघान
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -702,6 +984,12 @@ dwelt happily (_uvāsa sukhitaḥ_) for some time in this great forest. When tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Wherein her tranquil days to spend 
+In happiness that ne'er may end.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -748,6 +1036,19 @@ mansion, are beneficed by Brahma for Hema... [4-51-15]
 
 the lord Purandara [Indra], striding forth with valor (_vikramyaiva_) and seizing his thunderbolt (_aśaniṃ gṛhya_), slew him (_jaghāna_); and this supreme forest was bestowed by Brahmā upon Hemā.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०-गृह्य गृहीत्वा ।  
+इदं चेति-मयनाशानन्तरम् इदं वनं ब्रह्मणा हेमायै दत्तम् ।  
+इदमिति । विचित्रनिर्माणसामर्थ्यगुणयोगात् अत्र ब्रह्मशब्दो दानवविश्वकर्ममयवाची ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इदमिति । इदमुत्तमं वनं शाश्वतः सार्वकालिकः कामभोगाश्च हिरण्मयं गृहं च  
+ब्रह्मणा हेमायै दत्तम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -765,6 +1066,12 @@ Revealing herself as Svayamprabhā, daughter of Merusāvarṇi and guardian of h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sprung of a lineage old and high, 
+Merusávarni's daughter, I
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -808,6 +1115,24 @@ safeguarding this mansion of her, [that apsara] Hema... [4-51-16b, 17a]
 
 “And [bestowed upon her were] perpetual enjoyment of desires (_śāśvataḥ kāmabhogaś ca_) and this golden mansion (_gṛhaṃ cedaṃ hiraṇmayam_). I am Svayamprabhā, daughter of Merusāvarṇi (_duhitā merusāvarṇeḥ_);
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तर्हि त्वं का, किमर्थं चात्र तिष्ठसीत्यत आह-दुहितेति । तस्याः हेमाया इति सम्बन्धः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तर्हि त्वं का, किमर्थं चात्र तिष्ठसीत्यत आह दुहितेति । तस्याः हेमाया इति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु त्वं का ऽस्तीत्यत आह-- दुहितेति । मेरुसावर्णेः दुहिता ऽहं तस्याः  
+हेमायाः स्वयंप्रभा तदभिधमिदं भवनं रक्षामि । वाक्यार्थस्य कर्मतया  
+ऽन्वयान्न द्वितीया, स्वयम्प्रभाशब्दस्य मेरुसावर्णिहितुर्नामत्वे तु  
+भवनमिति द्वितीयान्तमेव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -817,6 +1142,26 @@ safeguarding this mansion of her, [that apsara] Hema... [4-51-16b, 17a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Guard ever for that heavenly dame 
+This home, Svayamprabhát my name,-
+
+For I have loved the lady long, 
+So skilled in arts of dance and song.
+
+But say what cause your steps has led 
+The mazes of this grove to tread. [^gr4_4_51_p2_n1] [^gr4_4_51_p2_n2] [^gr4_4_51_p2_n3] [^gr4_4_51_p2_n4]
+
+[^gr4_4_51_p2_n1]: Us'anas is the name of a sage mentioned in the Vedas. In the epic poems he is identified with S'ukra, the regent of the planet Venus, and described as the preceptor of the Asuras or Daityas, and possessor of vast knowledge.
+
+[^gr4_4_51_p2_n2]: Hemáne of the nymphs of Paradise.
+
+[^gr4_4_51_p2_n3]: Merusávarni general name for the last four of the fourteen Manus.
+
+[^gr4_4_51_p2_n4]: Svayamprabhá "self-luminous" is according to DE GUBERNATIS the moon: "In the Svayamprabhátoo, we meet with the moon as a good fairy who, from the golden palace which she reserves for her friend Hemá golden one:) is during a month the guide, in the vast cavern of Hanumant and his companions, who have lost their way in the search of the dawn Sitáis is not quite accurate: HanumHanumán and his companions wander for a month in the cavern without a guide, and then Svayamprabhás them out.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -881,6 +1226,17 @@ hospitality to Bharata, that sage says this.
 
 I guard this mansion of Hemā&#x27;s (_idaṃ rakṣāmi bhavanaṃ hemāyāḥ_), O best of monkeys. Hemā, skilled in dance and song (_nṛttagītaviśāradā_), is my dear friend (_mama priyasakhī_);
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दत्तवरा, वरः पराप्रधृष्यत्वादिरूपः । युवयोः कः सम्बन्धः इत्यत आह ममेति । तथापि रक्षणसामर्थ्यं तव कथमित्यत आह तयेति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु त्वं किमर्थं रक्षसीत्यत आह ममेति । नृत्यगीतविशारदा हेमा मम प्रियसखी  
+अतः तया आदत्तः गृहीतो वरः स्वभवनरक्षारूपः यस्याः सा ऽहं महद्भवनं रक्षामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -890,6 +1246,13 @@ I guard this mansion of Hemā&#x27;s (_idaṃ rakṣāmi bhavanaṃ hemāyāḥ_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+How, strangers did ye chance to spy
+The wood concealed from wanderer's eye? Tell clearly why ye come: but first
+Eat of this fruit and quench your thirst.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -932,6 +1295,26 @@ how you all have discovered this impassable forest... [4-51-18b, 19a]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 having been granted a boon by her (_tayā dattavarā cāsmi_), I guard this great mansion. What is your business (_kiṃ kāryam_), or for whose sake do you traverse these trackless forests (_kāntārāṇi prapadyatha_)?
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+किं कार्यं किं प्रयोजनम् । कस्य हेतोः कस्मात् प्रयोजनात् ।  
+वानरा स०—महत् वने इति छेदः । महावन इति पाठे वनविशेषणम् । महतो वनमिति वा । अथवा आदित्या दित एव निर्देशादनित्यताऽऽऽस्य ज्ञापितेति । "तस्यैव महत्सुखत्वात्तेषाम्" इत्यादिवदार्षत्वाभावे ऐकपद्यं ज्ञेयम् ॥ १२
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वानरागमनं पृच्छति किं कार्यमिति ॥ ४।५१।१८,१९ ॥
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायाम् एकपञ्चाशः सर्गः ॥ ५१ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+किमिति । कस्य जनस्य हेतोः किं कार्यं कृत्यं भवतामस्ति वा यतः कान्ताराणि  
+दुर्गमपथान् प्रपद्यथ दुर्गं दुर्गममिमं वनं युष्माभिः कथमुपलक्षितम् आगत्य  
+अवलोकितम्
 </details>
 </details>
 
@@ -996,6 +1379,12 @@ monkeys.] [4-51-19b, 19c]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And how was this inaccessible forest (_vanaṃ durgam_) discovered by you (_yuṣmābhir upalakṣitam_)? Having eaten (_bhuktvā_) these pure edible roots and fruits and having drunk water (_pītvā ca pānīyam_), thou oughtest to tell me everything.”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+म्लानमुखान् तान् दृष्ट्वा आह-- शुचीनीति । अभ्यवहाराणि भक्षणीयानि शुचीनि  
+मूलानि फलानि भुक्त्वा पानीयं पीत्वा च सर्वं मे पृष्टं वक्तुमर्हथ
 </details>
 </details>
 

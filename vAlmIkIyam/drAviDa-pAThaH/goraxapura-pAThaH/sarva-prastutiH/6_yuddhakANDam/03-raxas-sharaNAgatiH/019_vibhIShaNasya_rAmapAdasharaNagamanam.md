@@ -41,6 +41,12 @@ Granted sanctuary by Rāghava, the wise Vibhīṣaṇa descends from the sky wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+When Raghu's son had owned his claim 
+Down from the air Vibhíshan came,
+</details>
+
 <details><summary>मूलम्</summary>
 
 राघवेणाभये दत्ते सन्नतो रावणानुजः ।  
@@ -92,6 +98,11 @@ When safety (_abhaye_) was granted by Rāghava, Rāvaṇa&#x27;s younger brother
 
 **Govindarāja** (_Bhūṣaṇa_) interprets these opening verses as the transition from verbal petition (_vācikā prapatti_) to bodily surrender (_kāyika-śaraṇāgati_). Even after safety was granted, Vibhīṣaṇa bows low (संनतः) because beholding Rāma's auspicious qualities overwhelms him. Looking at the ground (भूमिं समवलोकयन्) cleared for him amidst the monkey assembly, he descends from the sky—an unsuitable place for prostration—and falls at Rāma's feet with his four ministers (भक्तैरनुचरैः सह). **Rāma Varmā** (_Tilaka_) supplies पादयोरित्यनुषङ्गः in verse 2, connecting `Rāma's' (रामस्य) directly to `two feet' in the following verse.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं शरणस्य शरणागतसंगमरूपफलमुक्त्वा शरणागतस्य शरण्यसेवाख्य पुरुषार्थलाभमाह – राघवेणेत्यादि सार्घश्लोक एकान्वयः ॥ अभये स्वापेक्षिते सर्वभूताभये दत्ते । सन्नतः । गुणैर्दास्यमुपागतः इति न्यायेन पूर्वश्रुतेभ्योप्यधिकानां रामकल्याणगुणानां साक्षात्कारेण सम्यक्प्रह्वीभूताङ्गः । महाप्राज्ञः । निरपायोपायपरिग्रहेण परमपुरुषार्थलाभाद्वेदशास्त्राभ्यासातिशयजनितप्रज्ञातिशयस्य फलमिदानींनिर्वृत्तमिति भावः । भूमिं समवलोकयन् । अन्तरङ्गसचिवसमूहसंमर्दनिरवकाशेपि रामपुरोदेशे सचिवैरेव सयूध्यतामापन्नस्य विभीषणस्य स्वपरिषन्मध्ये दत्तं भूतलावकाशं सम्यक्पश्यन् । खादवनीं पपातेति प्राथमिकोदूरप्रणाम उच्यते । प्रणामाद्ययोग्यस्थानमाकाशं परित्यज्य पाणिपादशिरःप्रभृतिभिरष्टाङ्गैर्भूमिं प्राप्तवानित्यर्थः । नन्वपेक्षितमभयं दत्तमेव पुनः किमर्थं प्रणनामेत्यत्राह- हृष्ट इति । रामस्य स्वरूपरूपगुणानुभवजनितहर्षविवशीकृतशरीर एव प्रणतः । नतु किमपि प्रयोजनमुद्दिश्येत्यर्थः । भक्तैरनुचरैः सहेति । राघवं शरणं गतः । निवेदयत मां इति विभीषणस्यैकस्यैवोपायानुष्ठानश्रवणेपि तदनुबन्धिनां तद्भक्तिवशादेव रामपरिचरणं समानमित्युच्यते । उक्त हि । पशुर्मनुष्यः पक्षी वा ये च वैष्णवसंश्रयाः । तेनैव ते प्रयास्यन्ति तद्विष्णोः परमं पदं इति ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -102,6 +113,12 @@ When safety (_abhaye_) was granted by Rāghava, Rāvaṇa&#x27;s younger brother
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And with his four attendants bent 
+At Ráma's feet most reverent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -134,6 +151,18 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Delighted, he descended from the sky (_khāt_) to the earth along with his devoted attendants; and that righteous-souled (_dharmātmā_) Vibhīṣaṇa fell down before Rāma.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दृष्टोऽभिमतलाभजनितप्रीतियुक्तः । रामस्य निपपात । पादयोरित्यनुकर्षः ।
+
+पूर्वमेकस्यैव पादपतनमुक्त्वा मन्त्रिसहितस्य तदाह—पादयोरिति । पादयोर्निपपातेत्यनेन शरणागतधर्मकथनम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्वं वाचिका प्रपत्तिः कृता संप्रति कायिकशरणागतिं प्रयुङ्क्ते स त्विति ॥ स तु पूर्वस्माद्विलक्षणः । संशयविपर्ययनिवृत्त्या अनुकूलत्वनिर्णयविषय इत्यर्थः । धर्मात्मा सर्वावस्थास्वप्यप्रच्युतशरणागतिधर्मनिष्ठावान् । वध्यतामिति । शङ्कयतामिति । न त्यजेयमिति । आनयैनमिति अस्माभिस्तुल्यो भवत्विति चोक्तासु सर्वावस्थास्वप्यविचारेणैकरूपचित्त इत्यर्थः । अनेन विभीषणस्य महाविश्वास उक्तः । शरणान्वेषी कृतशरणवरणः । विभीषणः रामस्य स्वस्मिन्पक्षपातातिशयद्योतकाभिरामाकारस्य पादयोः स्तनन्धयस्य मातृस्तनवत् श्रीपादावेव स्वस्य भोग्यभूताविति पपात । अन्यैरागत्य प्रशिथिलानवयवान् सम्यग्योजयित्वा यथोत्थाप्येत तथा पपात । चतुर्भिः सह राक्षसैः । करचरणाद्यवयववत्तत्परतन्त्रैरित्यर्थः । तत्रानुकूल्यसंकल्पप्रातिकूल्यवर्जनवत्त्वमुक्तं । धर्मात्मेति महाविश्वासः शरणान्वेषीति गोप्तृत्ववरणं पपातेत्यात्मनिक्षेप इति साङ्गशरणागतिः कृता भवति ॥ २ ॥
 </details>
 </details>
 
@@ -197,6 +226,16 @@ Then he fell at [Rāma&#x27;s] two feet together with his four _rākṣasas_, an
 
 Reading शरणान्वेषी, **Śivasahāya** (_Śiromaṇi_) glosses it as स्वरक्षणेच्छुः ('desiring his own protection'), and explains that Vibhīṣaṇa's words are righteous (धर्मयुक्तम्), therefore fitting (युक्तम्), and hence immediately gladdening (साम्प्रतं संहर्षणम्). **Govindarāja** maps the theology of _śaraṇāgati_ onto the text: धर्मात्मा expresses supreme faith (_mahāviśvāsa_), शरणान्वेषी marks the choice of protector (_goptrtva-varaṇa_), and confessing dishonor at Rāvaṇa's hands (अनुजो रावणस्याहं तेन चास्म्यवमानितः) declares utter helplessness (_ākiñcanya_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+युक्तं युक्तियुक्तम् । सांप्रतं संप्रहर्षणं तत्कालं संतोषकरणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं कायिकी शरणागतिरुक्ता । अथ वाचिकीं दर्शयति — अब्रवीदिति ॥ तदा पादपतनसमये । तत्र सुग्रीवादीनां सर्वेषामैकमत्यवति सदसि । रामं पूर्व सुग्रीवादिपुरुषकारभूतान् प्रति संप्रति शरण्यमेव धर्मयुक्तं शरणागत्यङ्गानुकूल सङ्कल्पादिधर्मयुक्तं । युक्तं समर्थकारुणिकशरण्यविषयतया योग्यं । सांप्रतं संप्रहर्षणं । पूर्वं राघवं शरणं गत इत्युक्तिदशायां सुग्रीवादीनां श्रुतिकटुकं जातं । इदानीं सर्वसंप्रहर्षणम् ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -206,6 +245,15 @@ Reading शरणान्वेषी, **Śivasahāya** (_Śiromaṇi_) glosses
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'O Ráma,' thus he cried, 'in me 
+Vibhíshan, Rávan's brother see.
+
+By him disgraced thine aid I seek, 
+Sure refuge of the poor and weak.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -249,6 +297,24 @@ you, who are the refuge for all the beings."
 
 [Words] endowed with _dharma_ (_dharmayuktam_), fitting, and bringing immediate joy (_sampraharṣaṇam_): “I am the younger brother of Rāvaṇa, and I have been dishonored (_avamānitaḥ_) by him.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वभूतानां शरण्यमित्यनेन तस्य रामे भगवदवतारत्वावगमः सूचितः ।
+
+भयविधमप्यभयदानं प्रतिज्ञायते । तत्रात्यन्तिकं संसारभयोपरतिरूपम्, द्वितीयं तु रावणादित उत्थितमृत्युभयनिवृत्तिरूपम्, इदं चोरारिग्रहानिमित्तकाभयदानस्याप्युपलक्षणम् । नन्वेवं सर्वेश्वरस्यापि तव निमित्ताभयदातृत्वे वैषम्यनैर्घृण्यादिदोषप्रसङ्गस्तत्राह—सकृदिति । अनेनोभयविधाभयदानस्य साधनमुपदिश्यते । सकृदेकयैव वृत्त्या प्रपन्नाय । पदिर्गत्यर्थः । प्रकृष्टप्रतिपत्तिमते । प्रतिपत्तौ प्रकर्षश्च निरन्तरत्वम् । सा च तत्त्वमस्यादिवाक्यजन्या भगवतः स्वात्मत्वेन प्रतिपत्तिः । अयं च ऽज्ञानी त्वात्मैव मे मतःऽ इति गीतोक्तः । अयमेवात्यन्तिकाभयदानपात्रम् । द्वितीयाभयदानसाधनमाह—तवास्मीति च याचत इति । औपाधिकभेदमवलम्ब्य तवाहं सेवकस्त्वं मे स्वामी, अहं शिष्यस्त्वं गुरुः, अहं रक्ष्यस्त्वं रक्षकः, इत्येवमुपासनां कुर्वतः ऽद्वितीयाद्धि भयं भवतिऽ इति न्यायेनावश्यं प्राप्तभयस्य सर्वभूतेभ्यो यथा भयं न भवति तथा यतामीति मे व्रतमित्यर्थः । अतथाभूतेभ्यस्तु न यच्छामीति । न नैर्घृण्यादिदोषप्रसङ्ग इति भावः ।  
+३३ ॥ अथापरिग्राह्यतावादिनं सुग्रीवमेव बलात्परिग्राह्यताङ्गीकारं कारयित्वा, तमेव तदानयनाय प्रेषयति—आनयेति । अस्य वाक्याभ्यां सुस्पष्टं शरणागतस्य । यदि वा रावण इति । कामरूपतयाकारान्तरावष्टम्भवानिति शेषः ।  
+३५ ॥ अथ सुग्रीवो विस्मयपरवश आह—किमत्रेति । धर्मज्ञ शरणागतरक्षणधर्मरहस्यज्ञ, लोकनाथानां राज्ञां शिखामणे, सत्त्ववान्सत्त्वैकान्तिस्त्वमार्यं कल्याणं प्रभाषेथा इति यत्तत्र किं चित्रम् ।  
+३६ ॥ ममान्तरात्मापि विभीषणं शुद्धं वेत्ति । त्वद्वाक्यश्रवणादिति भावः । किं च परमचतुरेण हनूमता भावरूपादनुमानाच्च सर्वतः सुपरीक्षितश्चायं तस्मात् ।  
+३८ ॥ हरीश्वरेणाभिहितं तमानीयायं विभीषण इति बोधितम् । पतत्त्रिराजेन । तदानीतेनोपेन्द्रेणेत्यर्थः ।  
+३९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डेऽष्टादशः सर्गः ।  
+१८ ॥ संनतो भक्तिप्रवणः । भूमिं समवलोकयत् । अवरोहणायेति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनुज इति पूर्वं निवेदयतेत्यत्र पुरुषकारभूतान्प्रत्युक्तं । इदानीं साक्षाच्छरण्यं प्रतीति नपुनरुक्तिः । पूर्वार्धेन स्वदोष ख्यापनादाकिंचन्यमुक्तं । सर्वभूतानां शरण्यं रावणस्यापि शरणं भवामीति कृतसङ्कल्पं । भवन्तंज्ञानशक्त्यादिपरिपूर्ण ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -258,6 +324,11 @@ you, who are the refuge for all the beings."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From Lanká, friends, and wealth I fly. And reft of all on thee rely.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -309,6 +380,11 @@ at your disposal."
 
 On सर्वभूतानां शरण्यम्, **Tilaka** remarks that this epithet reveals Vibhīṣaṇa's recognition of Rāma as a divine incarnation (भगवदवतारत्वावगमः सूचितः), while claiming his kingdom rests in Rāma (मे राज्यं च भवद्गतम्) shows his certainty that Rāma will slay Rāvaṇa. **Govindarāja** explains that abandoning Laṅkā, friends, and wealth rejects all other ends (_prāpyāntara-nirasana_), placing kingdom, life, and happiness wholly within Rāma's service (भवत्कैङ्कर्यान्तर्गतम्).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनन्तरं प्राप्यान्तर निरसनपूर्वकं त्वमेव प्राप्यइत्याह – परित्यक्तेति ॥ लङ्का वासस्थानं । मित्राणि सुहृदः । धनानि तद्वारा समागतानि सोपाधिकानि वस्तूनि प्राप्यान्तराणि व्यक्तानीत्यर्थः । भवद्गतं त्वदधीनं । राज्यमिति सर्वपरिग्रहोपलक्षणं । जीवितमिति धारकपोषकभोग्योपलक्षणं । सुखानि ऐहिकामुष्मिकरूपाणि । इदं सर्वं भवद्गतं भवतेकैंकर्यान्तर्गतं भवत्कैङ्कर्यविना अन्यन्नाहमभ्यर्थयामीत्यर्थः ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -318,6 +394,18 @@ On सर्वभूतानां शरण्यम्, **Tilaka** remarks t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On thee, the wretch's firmest friend, 
+My kingdom, joys, and life depend.'
+
+With glance of favour Ráma eyed 
+The Rákshas chief and thus replied:
+
+'First from thy lips I fain would hear 
+Each brighter hope, each darker fear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -340,6 +428,18 @@ On सर्वभूतानां शरण्यम्, **Tilaka** remarks t
 
 “For my kingdom (_rājyam_), my life, and my joys rest in you (_bhavadgatam_).” Hearing those words of his, Rāma spoke [in reply]:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पिबन्निवानुग्रहचक्षुषावलोकयन्निव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्य सर्वपरिग्रहत्यागपूर्वकं रामेन्यस्तभरस्य । तद्वचनं रामकैङ्कर्यमेव सकलभोग्यजातमिति वाक्यं । सान्त्वयित्वा शरणं गत इत्युक्तिसमय एव स्वीकार्योसि एतावत्पर्यन्तं विलम्बः क्षन्तव्य इति सान्त्ववचनान्युक्त्वा । लोचनाभ्यां पिबन्निव सान्त्ववचनेन तस्य हृदयमार्द्रं कृत्वा अत्यादरेण विलोकयन्नित्यर्थः ॥ ६ ॥
+
+एवं विभीषणेन कायिककैङ्कर्ये प्रार्थिते कायिककैङ्कर्यं पश्चाद्भविष्यतीति । संप्रति वाचिक कुर्विति दर्शयति – आख्याहीति ॥ अत्र भवदीयानामित्यनुक्त्वा राक्षसानामित्युक्तेरयं राक्षसजातिर्न भवति किन्त्विक्ष्वाकुवंश्य इति रामो मेने इतिगम्यते । भ्रमरकीटन्यायेन सद्यः स्वसाम्यप्रदंहि भगवदाश्रयणवैभवम् ॥ ७-८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -358,6 +458,15 @@ Rāma consoles Vibhīṣaṇa with affectionate words and asks him to report the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Speak, stranger, that I well may know 
+The strength and weakness of the foe.'
+
+He ceased: the Rákshas chief obeyed, 
+And thus in turn his answer made:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -439,6 +548,15 @@ about the detailed strength of Ravana.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'O Prince, the Self-existent gave 
+This boon to Rávan; he may brave
+
+All foes in fight; no fiend or snake, 
+Gandharva, God, his life may take.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] अवध्यः सर्वभूतानां गन्धर्वोरगपक्षिणाम् ।  
@@ -493,6 +611,15 @@ On अवध्यः सर्वभूतानाम्, **Govindarāja** poi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+His brother Kumbhakarna vies 
+In might with him who rules the skies.
+
+The captain of his armies--fame 
+Perhaps has taught the warrior's name--
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] रावणानन्तरो भ्राता मम ज्येष्ठश्च वीर्यवान् ।  
@@ -530,6 +657,11 @@ has enough strength to fight against Indra (Lord of celestials) in battle.
 
 “Next after Rāvaṇa is my elder brother, heroic Kumbhakarṇa of great splendor (_mahātejāḥ_), who matches Śakra [Indra] in strength (_śakrapratibalaḥ_) in battle.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शक्रप्रतिबलः शक्रबलस्पर्धिबलवान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -539,6 +671,12 @@ has enough strength to fight against Indra (Lord of celestials) in battle.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Is terrible Prahanta, who 
+King Manibhadra's self o'erthrew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -582,6 +720,11 @@ Manibhadra in a battle on the mountain of Kailasa."
 
 “O Rāma, his army commander (_senāpatiḥ_) is Prahasta—if he has been heard of by you—by whom Maṇibhadra was defeated in battle on Mount Kailāsa.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कैलासे वर्तमान इति शेषः । माणिभद्रः कुबेरसेनापतिः यदिवा श्रुत इति । हनुमत इति शेषः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -591,6 +734,15 @@ Manibhadra in a battle on the mountain of Kailasa."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where is the warrior found to face 
+Young Indrajit, when armed with brace
+
+And guard and bow he stands in mail 
+And laughs at spear and arrowy hail?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -647,6 +799,16 @@ in battle wielding a bow, becomes invisible."
 **19.12 (Indrajit's Armor and Invisibility)**
 
 All three commentators cite _Amarakośa_ (गोधा तला ज्याघातवारणम्) to explain बद्धगोधाङ्गुलित्राणः as wearing a leather finger-protector that wards off bowstring strikes; **Govindarāja** notes this implies his ceaseless arrow-fire (निरन्तरशरसन्धायीति गम्यते). **Śiromaṇi** and **Bhūṣaṇa** gloss अवध्यकवचः as possessing unpierceable armor (अभेद्यकवचः), while **Govindarāja** observes that Vibhīṣaṇa omits stating Indrajit is Rāvaṇa's son because his capture of Hanumān had already made him well known.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बद्धं गोधारूपमङ्गुलित्राणं येन सः । गोधा ज्याघातवारणम् । अदृश्यो भवति । युद्धे इति शेषः ॥ १२ तदेवाह—सङ्ग्रामे इति । सुमहद्व्यूह उचितबलसंनिवेशवति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बद्धेति । अङ्गुलीस्रायत इत्यङ्गुलित्राणं अङ्गुलिकवचं । गोधा तलं ज्याघातवारणे इत्यमरः । अनेन निरन्तरशरसन्धायीति गम्यते । अवध्यकवचः अभेद्यकवचः । युधि अदृश्यो भवतीत्यन्वयः । हनुमद्राहकत्वेन प्रसिद्धत्वात्तस्य रावणपुत्रत्वानुक्तिः ॥ १२ ॥
 </details>
 </details>
 
@@ -714,6 +876,11 @@ enemy while remaining invisible in the battle field with a huge battle array (on
 
 Explaining how Indrajit attains invisibility, **Govindarāja** (_Bhūṣaṇa_) remarks that he propitiates the fire-god with oblations (तर्पयित्वा होमैः प्रीणयित्वा) when battle arrays are drawn (सङ्ग्रामसमयकृतव्यूहे). **Rāma Varmā** (_Tilaka_) glosses सुमहद्व्यूहे as a battle where vast military formations are deployed (सुमहान्तो व्यूहा यथोचितसेनासंनिवेशा यस्मिन्), while **Śivasahāya** (_Śiromaṇi_) supplies the object जनं शत्रून् (`people, that is, enemies') for the verb हन्ति (`slays').
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुतोस्यादृश्यत्वशक्तिः अदृश्यश्च किं करोतीत्याह– संग्रामेति ॥ संग्रामसमयकृतव्यूहे । तर्पयित्वा होमैः प्रीणयित्वा ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -774,6 +941,11 @@ guardians of the world in battle - they are the commanders of his army."
 
 On अनीकपाः, **Tilaka** glosses the term specifically as deputy commanders (उपसेनापतयः), whereas **Śiromaṇi** and **Bhūṣaṇa** (reading अनीकस्थाः) render it broadly as generals (सेनापतयः). **Śiromaṇi** adds that Vibhīṣaṇa's omission of Indrajit's parentage subtly confirms his conviction that Rāma already knows Indrajit to be Rāvaṇa's son (इन्द्रजितं रावणपुत्रत्वेन रामो जानातीति विभीषणनिश्चयो ध्वनितः). **Govindarāja** connects verses 14 and 15 syntactically (महोदर इत्यादि श्लोकद्वयम्), noting that these generals command ten thousand crores of _rākṣasas_.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनीकपा उपसेनापतयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -785,6 +957,15 @@ On अनीकपाः, **Tilaka** glosses the term specifically as deputy com
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Within his city Lanká dwell 
+Ten million giants fierce and fell,
+
+Who wear each varied shape at will 
+And eat the flesh of those they kill.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -846,6 +1027,18 @@ Those guardians of the earth along with the celestials were defeated by the wick
 
 **16:** “Accompanied by them, that king fought against the world-guardians (_lokapālān_); and together with the gods, they were routed (_bhagnāḥ_) by the evil-souled Rāvaṇa.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दशकोटिसहस्राणि । सन्तीति शेषः । इदं च प्रधानराक्षसविवक्षया ।
+
+ते लोकपालाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं योधनं पराजिताश्च ते लोकपाला इत्याह – सह देवैरित्यर्धमेकं वाक्यम् ॥ देवैः लोकपालभिन्नैः । ते लोकपालाः महामना महाधैर्येण ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -906,6 +1099,11 @@ Hearing those words of Vibhīṣaṇa, the best of the Raghus (_raghusattamaḥ_
 
 Glossing अन्वीक्ष्य as `having weighed what should and should not be done' (आलोच्य सर्वं कर्तव्याकर्तव्यम्), **Govindarāja** and **Śiromaṇi** cite _Amarakośa_ (अपदानं कर्म वृत्तम्) on कर्मापदानानि (`feats of valor accomplished in action'). Both **Tilaka** and **Śiromaṇi** observe that Rāma's declaration `I know them' (अवगच्छामि) implies that Rāvaṇa's vaunted exploits are utterly powerless against him (अस्मद्विषये तान्यकिञ्चित्कराणीति सूचितम्).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्वीक्ष्य आलोच्य सर्वं कर्तव्याकर्तव्यम् ॥ १८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -915,6 +1113,14 @@ Glossing अन्वीक्ष्य as `having weighed what should and shoul
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+These hosts against the Gods he led. And heavenly might discomfited.'
+
+Then Ráma cried: 'I little heed 
+Gigantic strength or doughty deed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -958,6 +1164,16 @@ were told by you, as true."
 
 “Whatever martial exploits (_karmāpadānāni_) of Rāvaṇa have been truly recounted [by you], O Vibhīṣaṇa, I understand (_avagacchāmi_) them all.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कर्मापदानानि युधि कर्मनिर्वर्तितशौर्याणि तान्यहमवगच्छाम्येव, न तु तानि मयि प्रभविष्यन्तीति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कर्मापदानानि । अपदानं कर्मवृत्तं इत्यमरः । करिकलभ इत्यत्रेव कर्मशब्दप्रयोगः । शौर्यकृतव्यापारा इत्यर्थः । अवगच्छामि अवधारयामीत्यर्थः ॥ १९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -975,6 +1191,12 @@ Rāma swears by his three brothers to slay Rāvaṇa even if he flees to the net
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In spite of all their might has done 
+The king, the captain, aud the son
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1033,6 +1255,22 @@ the king. Hear this truth from me."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Shall fall beneath my fury dead, 
+And thou shalt reign in Rávan's stead.
+
+He, though in depths of earth he dwell, 
+Or seek protection down in hell, [^gr6_6_19_p1_n1] [^gr6_6_19_p1_n2]
+
+[^gr6_6_19_p1_n1]: A King of the Yakshas, or Kuvera himself, the God of Gold.
+
+[^gr6_6_19_p1_n2]: The brace protects the left arm from injury from the bow-string, and the guard protects the fingers of the right hand.
+
+Or kneel before the Sire supreme, 
+His forfeit life shall ne'er redeem.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] रसातलं वा प्रविशेत् पातालं वापि रावणः ।  
@@ -1078,6 +1316,18 @@ left alive by me."
 
 Distinguishing the cosmic realms of flight, **Tilaka** defines रसातलम् as the netherworld immediately beneath the earth (भूसंनिहिताधोलोकम्) and पातालम् as the lowest subterranean world (अधोलोकावधिभूतं लोकम्). **Govindarāja** (_Bhūṣaṇa_) glosses रसातलम् as a chasm in the earth (भूविवरम्), पातालम् as the underworld, and पितामहसकाशम् as Satyaloka, the highest cosmic plane where Rāvaṇa's boon-giver Brahmā dwells (स्ववरप्रदसमीपम् उपरितनलोकावधिभूतं सत्यलोकं वा). All three commentators take मे in the ablative sense of मत्तः (`from me').
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रसातलं भूसंनिहिताधोलोकम् । पातालमधोलोकावधिभूतं लोकम् । मे मत्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आलोचितमर्थमाह अहमित्यादिना ॥ २० ॥
+
+रसातलं भूमिवरं । पातालं अधोलोकं । पितामहसकाशं । स्ववरप्रदसमीपं उपरितनलोकावधिभूतं सत्यलोकं वा । मे मत्तः ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1087,6 +1337,15 @@ Distinguishing the cosmic realms of flight, **Tilaka** defines रसातल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Yea, by my brothers' lives I swear, 
+I will not to my home repair
+
+Till Rávan and his kith and kin 
+Have paid in death the price of sin.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1134,6 +1393,13 @@ and relatives in battle. I take oath on my three brothers."
 
 “Without slaying (_ahatvā_) Rāvaṇa in battle along with his sons, kinsmen, and allies, I shall not enter Ayodhyā; I swear (_śape_) by those three brothers of mine!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तमर्थं व्यतिरेकमुखेन दृढयन् सत्यमेतद्ब्रवीमि त इत्युक्तं विवृणोति-अहत्वेति सङ्ख्ये युद्धे । तैः प्रसिद्धैः । भ्रातृभिरिति हेतुविक्षया तृतीया ॥ २२ ॥
+
+स्वानभिमतराज्यप्रदानप्रतिज्ञानात् वन्दनपूर्वकं स्वाभिमतं कैङ्कर्यमेव प्रयोजनान्तरनिवृत्तयेर्थयते – श्रुत्वेत्यादिना ॥ आवन्द्येतिच्छेदः ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1143,6 +1409,12 @@ and relatives in battle. I take oath on my three brothers."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Vibhíshan bowed his head and cried: 
+'Thy conquering army will I guide
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1195,6 +1467,11 @@ Hearing those words of Rāma of unwearying deeds, the righteous-souled [Vibhī�
 
 Moved by Rāma's oath sworn upon his three brothers (त्रिभिस्तैर्भ्रातृभिः शपे), Vibhīṣaṇa salutes with his head (शिरसावन्द्य) and vows to assist to the limit of his strength (यथाप्राणम्) in storming Laṅkā and slaying the _rākṣasas_. **Govindarāja** highlights Rāma's immediate embrace (परिष्वज्य) and his joyous command to Lakṣmaṇa to fetch ocean water (समुद्राज्जलमानय) so that Vibhīṣaṇa's royal consecration may be performed on the spot.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ विभीषणो रामस्य स्वार्थसाधनप्रतिज्ञां श्रुत्वा स्वयमपि रामकार्यसाधनं प्रतिजानीते—शिरसेति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1204,6 +1481,12 @@ Moved by Rāma's oath sworn upon his three brothers (त्रिभिस्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To storm the city of the foe, 
+And aid the tyrant's overthrow.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1250,6 +1533,16 @@ According to my strength, I will also penetrate into the army of the adversary t
 
 “In the slaying of the _rākṣasas_ and the storming (_pradharṣaṇe_) of Laṅkā, I shall render aid (_sāhyam_) to the utmost of my strength (_yathāprāṇam_), and I shall enter [their] army.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+साह्यं साहाय्यम् । वाहिनीं रावणवाहिनीम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+साह्यं साहाय्यं । सहशब्दः सहायवाची । यथाप्राणं यथाबलम् ॥ २४ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1269,6 +1562,15 @@ At Rāma's command, Lakṣmaṇa consecrates Vibhīṣaṇa as King of the Rāk�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus spake Vibhíshan: Ráma pressed 
+The Rákshas chieftain to his breast,
+
+And cried to Lakshman:'Haste and bring 
+Sea-water for the new-made king.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1347,6 +1649,18 @@ this greatly intelligent Vibhishana with that water, so that I am pleased."
 
 **Govindarāja** (_Bhūṣaṇa_) remarks that Rāma adds the locative absolute प्रसन्ने मयि (`since I am pleased') to show that Vibhīṣaṇa himself sought only pure service, not kingship (अभिषेको विभीषणेनानाकांक्षित इति गम्यते), and that consecrating him in the midst of the monkey chiefs (मध्ये वानरमुख्यानाम्) makes the royal investiture publicly binding and inviolable. Witnessing Rāma's grace, the monkeys raise joyous acclamations (प्रचुक्रुशुः हर्षनादं चक्रुः); **Rāma Varmā** (_Tilaka_) glosses प्रचुक्रुशुः specifically as sounding auspicious vocal trills of joy (संतोषान्किलिकिलामकुर्वन्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिष्वज्येत्यनेन मित्रत्वेन परिग्रहणं सूचितम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं कैङ्कर्यव्यतिरिक्तफलमनाकाङ्क्षमाणं विभीषण परिष्वङ्गेन वशीकृत्यानुषङ्गिकमपि फलं मत्प्रदत्तमङ्गीकर्तव्यमित्यभिप्रायेण लक्ष्मणमादिशति – इतीति ॥ २५ ॥
+
+तेन समुद्रजलेन । महाप्राज्ञं कैङ्कर्यपर्यन्तस्वशेषत्वस्वरूपज्ञं । मयि प्रसन्ने सतीत्यनेन अभिषेको विभीषणेनानाकाङ्क्षितं इति गम्यते । मानद बहुमानप्रद । मत्प्रसादे सति फलप्रदस्त्वमिति भावः ॥ २६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1356,6 +1670,15 @@ this greatly intelligent Vibhishana with that water, so that I am pleased."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He spoke, and o'er Vibhíshan's head 
+The consecrating drops were shed
+
+Mid shouts that hailed with one accord 
+The giants' king and Lanká's lord,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1417,6 +1740,11 @@ faithful companions and alighted in the vicinity of Rama.
 
 Thus addressed, Saumitri [Lakṣmaṇa] consecrated Vibhīṣaṇa as king in the midst of the monkey chiefs (_vānaramukhyānām_) at the royal command (_rājaśāsanāt_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मध्ये वानरमुख्यानानित्यनेन महत्समाजे कृतमलङ्घनीयमिति द्योत्यते । राजशासनादित्य नेनालङ्घनीयं राजशासनमिति विभीषणोनुमेन इति भाव्यते ॥ २७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1426,6 +1754,12 @@ Thus addressed, Saumitri [Lakṣmaṇa] consecrated Vibhīṣaṇa as king in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Is there no way,' Hanúmán cried, 
+'No passage o'er the boisterous tide?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1469,6 +1803,16 @@ Perceiving that instant graciousness in Rama, the monkeys cried, proclaiming
 
 Beholding that gracious favor (_prasādam_) of Rāma, the monkeys immediately cried out aloud (_pracukruśuḥ_) and acclaimed that great-souled one, saying, “Bravo! Bravo!” (_sādhu sādhv iti_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रचुक्रुशुः संतोषात्किल्किलामकुर्वन् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रचुक्रुशुः हर्षनादं चक्रुः । महात्मानं रामं । अब्रुवन् प्राशंसन्नित्यर्थः ॥ २८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1479,6 +1823,15 @@ Beholding that gracious favor (_prasādam_) of Rāma, the monkeys immediately cr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+How may we lead the Vánar host 
+In triumph to the farther coast?
+
+'Thus,' said Vibhíshan, 'I advise: 
+Let Raghu's son in suppliant guise
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1539,6 +1892,21 @@ And Hanūmān and Sugrīva spoke to Vibhīṣaṇa: “How shall we cross the im
 
 **Govindarāja** notes that at a later moment in a private spot (समयान्तरे कत्रचिदेकान्ते प्रदेशे), Hanūmān and Sugrīva consult Vibhīṣaṇa as a shrewd strategist on how the monkey host can cross the ocean, which is formidable because it is unfathomable (अक्षोभ्यम्) and Varuṇa's seat (वरुणालयम्). Reading उपायैरभिगच्छाम, **Tilaka** and **Śivasahāya** (_Śiromaṇi_) construe verse 29 as asking by what means they should approach the lord of rivers; reading उपायं नाधिगच्छामो, **Govindarāja** renders it: `Even upon reflection, we find no expedient.'
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वानराणां सैन्यैः परिवृताः कथं के-
+
+मे राज्यं च भवद्गतमित्युक्त्या सर्वज्ञत्वेन रामो रावणवधं करिष्यत्येवेति निश्चितमिति गम्यते ।  
+१८ ॥ यदुक्तं भवद्गतं हि मे राज्यमिति तदवश्यं संपादयिष्यामीति प्रतिजानीते—अहमिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ समयान्तरे कुत्रचिदेकान्ते प्रदेशे हनुमत्सुग्रीवौ स्थलज्ञं विभीषणं वानरसेनातरणोपायमपृच्छतामित्याह – अब्रवीच्चेति ॥ इदमर्धमेकं वाक्यम् ॥ २९ ॥
+
+दुस्तरत्वे हेतुः अक्षोभ्यमिति तत्रापि हेतुर्वरुणालयमिति ॥ ३० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1548,6 +1916,12 @@ And Hanūmān and Sugrīva spoke to Vibhīṣaṇa: “How shall we cross the im
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Entreat the mighty Sea to lend 
+His succour and this cause befriend.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1590,6 +1964,16 @@ streams and rivers, and arrive at that strategy?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “By what expedients (_upāyaiḥ_) may we approach the lord of rivers and streams (_nadanadīpatim_), so that we all with our armies may swiftly cross the abode of Varuṇa?”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विंशः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बुद्धिमन्तो भवन्त एव विचारयन्तीत्यत्राह – उपायं नाधिगच्छाम इति ॥ सर्वे । वयमितिशेषः ॥ ३१ ॥
 </details>
 </details>
 
@@ -1651,6 +2035,11 @@ Thus addressed, the righteous-souled (_dharmātmā_) Vibhīṣaṇa replied: “
 
 Answering their query, Vibhīṣaṇa advises that King Rāghava (राघवो राजा) should petition the Ocean (समुद्रं शरणं गन्तुमर्हति). **Govindarāja** observes that the specific title `King' (राजा) is used to exclude Lakṣmaṇa and designate Rāma alone as the proper royal supplicant (लक्ष्मणव्यावृत्तये राजेत्युक्तिः), while **Śiromaṇi** anticipates the next verse by glossing शरणम् as virtually Rāma's own ancestral house (स्वगृहप्रायं समुद्रम्).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समुद्रमित्य ॥ लक्ष्मणव्यावृत्तये राजेत्युक्तिः ॥ ३२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1668,6 +2057,12 @@ Vibhīṣaṇa explains that the Ocean, excavated by Rāma's ancestor Sagara, is
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His channels, as the wise have told, 
+By Sagar's sons were dug of old,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1723,6 +2118,11 @@ will be inclined to do the act for Rama, his kinsman".
 **19.31 (The Ancestral Bond of Sagara's Ocean)**
 
 Explaining why supplicating the sea is sure to succeed, **Rāma Varmā** (_Tilaka_), **Śivasahāya** (_Śiromaṇi_), and **Govindarāja** (_Bhūṣaṇa_) recall that the ocean basin was dug out by King Sagara through his sons (सगरेण स्वपुत्रैरिति शेषः). Because Sagara is Rāma's Ikṣvāku forebear (रामकूटस्थेन), the Ocean stands as a kinsman (ज्ञातेः रामस्य) and, reading महामतिः, **Govindarāja** glosses the epithet as `mindful of past favors' (उपकारज्ञ इत्यर्थः), noting that both its origin and its immeasurable expansion (अप्रमेयो महोदधिः) depend on Rāma's lineage.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शरणवरणं व्याजीकृत्य समुद्रः प्रत्यासक्त्यतिशयात्सद्य उपाय दिशेदित्यभिप्रायेणाह– खानितइति ॥ खानितः स्वपुत्रैरिति शेषः । न केवलमुत्पत्तिमात्रं तन्मूलं किं त्वतिशयोपि तदधीन इत्याह – अप्रमेयो महोदधिरिति । सगरेण रामकूटस्थेन । महामतिः उपकारज्ञ इत्यर्थः ॥ ३३ ॥
 </details>
 </details>
 
@@ -1787,6 +2187,11 @@ Thus advised by the wise (_vipaścitā_) _rākṣasa_ Vibhīṣaṇa, Sugrīva t
 
 **Tilaka** construes सलक्ष्मणः in verse 32 with Sugrīva (`Sugrīva, accompanied by Lakṣmaṇa, came to where Rāma was'), whereas the base text takes सलक्ष्मणः with Rāma. On सागरस्योपवेशनम्, **Tilaka** glosses it as going for refuge (शरणगमनम्) and **Govindarāja** as sitting in formal supplication (उपासनम्). **Tilaka** adds that although Rāma is himself the refuge of all worlds (सकलजगच्छरण्यभूतस्य), he approves this humble course because it accords with righteous propriety (प्रकृत्या धर्मशीलस्य).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राक्षसेनेति स्थलज्ञतोक्ता । विपश्चितेति तात्कालिकबुद्धिमत्ता । आजगामेत्यनेन कालान्तरे देशान्तरे सुग्रीवादिप्रश्न इति गम्यते ॥ ३४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1796,6 +2201,12 @@ Thus advised by the wise (_vipaścitā_) _rākṣasa_ Vibhīṣaṇa, Sugrīva t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Nor will high-thoughted Ocean scorn 
+A prince of Sagar's lineage born.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1834,6 +2245,11 @@ advising Rama to approach the ocean (to allow him a passage).
 
 And then broad-necked (_vipulagrīvaḥ_) Sugrīva began to report the auspicious words of Vibhīṣaṇa regarding sitting in supplication before the Ocean (_sāgarasyopaveśanam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विपुलग्रीव इत्यनेन कुतूहलित्वमुक्तं । आरेभइत्यनेन आरम्भमात्र एव सूक्ष्मज्ञतया रामेण सहसा सुग्रीवविवक्षितं ज्ञातमित्युच्यते । उपवेशनं उपासनम् ॥ ३५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1870,6 +2286,13 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Even to this Rāma, righteous by nature (_prakṛtyā dharmaśīlasya_), it was pleasing (_arocata_); and he of great splendor, [addressing] Sugrīva, lord of monkeys, along with Lakṣmaṇa—
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रकृत्येत्यर्धमेकं वाक्यम् ॥ अरोचत तदुपवेशनमित्यनुषङ्गः ॥ ३६ ॥
+
+महातेजाः तात्कालिकहर्षप्रकाशकदेहकान्तिमान् । अन्यान्विहाय सुग्रीवं प्रति वचने हेतुःहरीश्वरमिति । सत्क्रियार्थं विभीषणमन्त्रबहुमानार्थं । क्रियादक्षः स्वयं कार्यकरणसमर्थोपि ॥ ३७-३८ ॥
 </details>
 </details>
 
@@ -1953,6 +2376,11 @@ is agreeable to you."
 
 On सत्क्रियार्थम्, **Tilaka** and **Govindarāja** explain that Rāma consults Lakṣmaṇa and Sugrīva specifically to honor Vibhīṣaṇa's advice (विभीषणमन्त्रबहुमानार्थम्), while **Śiromaṇi** takes it as honoring Sugrīva and Lakṣmaṇa themselves (सुग्रीवादिसत्कारः) even though Rāma is fully capable of acting alone. In verse 36, **Govindarāja** notes that the dual उभाभ्याम् functions both as instrumental agent with सम्प्रधार्य (`having deliberated') and as dative with रोचते (`what pleases you both').
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पण्डितः मन्त्रसमर्थः । उभाभ्यामिति चतुर्थी । अर्थ प्रयोजनं संप्रधार्य निश्चित्य । यत्कार्यमुभाभ्यां रोचते तदुच्यतामितिसंबन्धः ॥ ३९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2024,6 +2452,11 @@ Thus addressed, those two heroes, Sugrīva and Lakṣmaṇa, spoke these words e
 
 **Rāma Varmā** (_Tilaka_) glosses समुदाचारः as respectful etiquette (उपचारः), which **Śivasahāya** (_Śiromaṇi_) explains as due deference (सत्कारेण) and **Govindarāja** (_Bhūṣaṇa_) specifies as folding the hands in _añjali_ (अञ्जलिबन्धाद्युपचारः). On किमर्थं नौ न रोचिष्यति, all three commentators note that the rhetorical question affirms complete agreement (सर्वथाभीष्टमेवेत्यर्थः): **Govindarāja** explains that at a moment when no other means was in sight, Vibhīṣaṇa's counsel effortlessly accomplishes their goal (अयत्नेन कार्यसाधकम्).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समुदाचारः अञ्जलिबन्धाद्युपचारः तत्संयुक्तमिति क्रियाविशेषणम् ॥ ४० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2076,6 +2509,11 @@ time of crisis be agreeable also to us?"
 
 “Why, O tiger among men (_naravyāghra_), O Rāghava, should that which has been spoken by Vibhīṣaṇa—so salutary (_sukhāvaham_) at this juncture—not please the two of us (_nau_)?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्मिन्काले उपायमन्तरा दर्शनकाले । सुखावहं अयत्नेन कार्यसाधकं । नौआवयोः ॥ ४१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2085,6 +2523,12 @@ time of crisis be agreeable also to us?"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He ceased; the prudent counsel won 
+The glad assent of Raghu's son.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2136,6 +2580,11 @@ Varuna, even the celestials and demons along with Indra cannot reach the city of
 
 **Govindarāja** observes that verse 39 reveals the true fruit of supplicating the Ocean—namely, the construction of a causeway (समुद्रशरणागतेः फलं सेतुबन्धनम्) across waters teeming with monstrous _timiṅgilas_ (तिमितिमिङ्गिलादिसंवाधितत्वेन दुस्तरे), which even Indra and the gods could not cross unbridged, much less monkeys (किं पुनरस्माभिरिति भावः). In verse 40, **Govindarāja** glosses शूरस्य as `valiant in counsel' (मन्त्रशूरस्य) and नियुज्यताम् as `let the Ocean be entreated' (प्रार्थ्यताम्), while **Tilaka** (reading सागराय नियुज्यताम्) supplies स्वात्मेति शेषः (`let yourself be dedicated to propitiating the Ocean').
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामशरणागतेः फलं सेतुबन्धनमित्याशयेनाह – अब्रवेति ॥ घोरे तिमितिमिङ्गिलादिसत्त्वाधिष्ठितत्वेन दुस्तरे । सेन्द्रैरिति । किं पुनरस्माभिरिति भावः ॥ ४२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2146,6 +2595,15 @@ Varuna, even the celestials and demons along with Indra cannot reach the city of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then on the ocean shore a bed 
+Of tender sacred grass was spread,
+
+Where Ráma at the close of day 
+Like fire upon an altar lay.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2168,6 +2626,11 @@ Varuna, even the celestials and demons along with Indra cannot reach the city of
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Let the words of the heroic Vibhīṣaṇa be carried out according to their purpose (_yathārtham_); enough of losing time (_alaṃ kālātyayaṃ kṛtvā_)! Let this Ocean be enjoined (_niyujyatām_), so that with our army we may march to the city ruled by Rāvaṇa.”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शूरस्य मन्त्रशूरस्य । यथार्थ परमाप्तोक्तत्वादिति । भावः । नियुज्यतां प्रार्थ्यतां । यथेति । तथा नियुज्यतामिति पूर्वेणान्वयः ॥ ४३ ॥
 </details>
 </details>
 
@@ -2236,6 +2699,11 @@ Thus addressed, Rāma then seated himself (_saṃviveśa_) upon the shore of the
 **19.41 (Rāma Seated Like Sacrificial Fire)**
 
 Accepting their united counsel without delay, Rāma seats himself in formal _prāyopaveśana_ upon the ocean shore strewn with sacred _kuśa_ grass (कुशास्तीर्णे तीरे). The epic poet closes the _sarga_ with a luminous _upamā_: Rāma on the _kuśa_-strewn beach blazes with ascetic and martial majesty like the sacrificial fire (हुताशनः) kindled upon a Vedic altar (वेद्यामिव).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संविवेश संवेशनमकरोत् । वेद्यामिव हुताशन इत्यनेन ज्वलिष्यमाणत्वं व्यज्यते ॥ ४४ ॥
 </details>
 </details>
 

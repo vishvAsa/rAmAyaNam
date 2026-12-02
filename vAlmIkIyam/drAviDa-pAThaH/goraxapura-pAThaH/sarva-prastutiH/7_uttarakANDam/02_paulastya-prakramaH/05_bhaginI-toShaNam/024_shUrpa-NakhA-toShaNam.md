@@ -81,6 +81,16 @@ Returning homeward in exultation (_nivartamānaḥ saṃhṛṣṭaḥ_), the ex
 
 Whichever lovely maiden or married woman that rākṣasa espied (_darśanīyāṃ hi rakṣaḥ sa kanyāṃ strīṃ vāpi paśyati_), slaying her kinsmen (_hatvā bandhujanaṃ tasyāḥ_), he confined her inside his aerial car (_vimāne tāṃ rurodha ha_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रक्षः इति संबुद्धिः । कन्यानूढा । स्त्री सभर्तृका ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रक्षः स इति संबन्धः । कन्या अनूढा । स्त्री सभर्तृका ॥ २-४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -146,6 +156,11 @@ _________________
 
 All of them together out of grief shed scalding tears (_tāś ca sarvāḥ samaṃ duḥkhān mumucur bāṣpajaṃ jalam_), like tongues of fire (_tulyam agnyarciṣām_), born of the blaze of sorrow and terror (_śokāgni-bhaya-sambhavam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अग्न्यर्चिषां तुल्यं शोकाग्निना भयेन च संभवो यस्य तद्बाष्पजं जलं मुमुचुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -176,6 +191,16 @@ All of them together out of grief shed scalding tears (_tāś ca sarvāḥ sama�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 By those utterly faultless women (_tābhiḥ sarvānavadyābhiḥ_), with their inauspicious tears of fear and anguish (_bhaya-śokāśivāśrubhiḥ_), that aerial car was filled to overflowing, like the ocean by rivers (_nadībhir iva sāgaraḥ āpūritaṃ vimānaṃ tat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भयं शोकः । अशिवाश्रु दुःखश्रु च यासां ताभिर्विमानमापूरितम् । नदीभिः सागर इव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भयशोकाभ्यां अशिवमश्रु यासां ताभिः ॥ ५-८ ॥
 </details>
 </details>
 
@@ -258,6 +283,11 @@ _________________
 
 **8:** Captivating with hips curving like chariot-poles (_ratha-kūbara-saṅkāśaiḥ śroṇi-deśair manoharāḥ_), those women resembled celestial nymphs and gleamed like burnished gold (_striyaḥ surāṅganā-prakhyā niṣṭapta-kanaka-prabhāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वज्रयुता वेदिर्वज्रवेदिस्तन्मध्यसमप्रभाः । मध्यभागे इति भावः । यद्वा वज्रतुल्यवर्णा वेदिः पीतवर्णा भ्रमरिकातिसूक्ष्मकटिपट्पदविशेषस्तन्मध्येत्यादिरर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -290,6 +320,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Terrified by grief, anguish, and fear (_śoka-duḥkha-bhaya-trastāḥ_), those slender-waisted women grew distraught (_vihvalāś ca sumadhyamāḥ_); blazed all around by the wind of their hot sighs (_tāsāṃ niśvāsa-vātena sarvataḥ sampradīpitam_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संनिरुद्धा अग्नयो यस्मिंस्तादृशमग्निहोत्रमग्निकुण्डमिव पुष्पकं भाति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सन्निरुद्धा अग्नयो यस्मिंस्तादृशं अग्निहोत्रं अग्निकुण्डमिव पुष्पकं भाति ॥ ९-१९ ॥
 </details>
 </details>
 
@@ -352,6 +392,11 @@ Puṣpaka shone like an _agnihotra_ hearth with its sacrificial fires pent up wi
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Dark-eyed and youthful, casting pitiful sidelong glances like does in a lion’s power (_dīna-vakrekṣaṇāḥ śyāmā mṛgyaḥ siṃha-vaśā iva_)—brooded there: one woman thought to herself, “Will he indeed devour me (_kiṃ nu māṃ bhakṣayiṣyati_)?”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चिन्तयती । चिन्तयन्ती बभूवेति शेषः ।
 </details>
 </details>
 
@@ -467,6 +512,11 @@ Weeping for bereaved sons, parents, and slain husbands, the captive women beseec
 
 **16:** “Oh, fie upon the mortal world (_aho dhiṅ mānuṣaṃ lokam_)! Assuredly there is no realm more wretched than this (_nāsti khalv adhamaḥ paraḥ_), since our feeble husbands have been destroyed by mighty Rāvaṇa (_yad durbalā balavatā bhartāro rāvaṇena naḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्माद्भर्तुर्विनाकृताहं कथं नु करिष्यामि । एतदानुकूल्यमिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -533,6 +583,13 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Alas, persisting in wicked conduct, he does not despise himself (_aho durvṛttam āsthāya nātmānaṃ vai jugupsate_)! In every way, to be sure, this wicked-souled one’s prowess is fitting enough (_sarvathā sadṛśas tāvad vikramo ’sya durātmanaḥ_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वधोपायेषु वधसंपादकेषूपायेषु शस्त्रघातादिषु ।
+
+जुगुप्सते निन्दति । अस्य विक्रमः सर्वथा सदृशो योग्यः । तपःसंपादितभगवत्प्रसादस्येति शेषः ।
 </details>
 </details>
 
@@ -603,6 +660,16 @@ Declaring abduction of others’ wives unworthy of any hero, the chaste captives
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Therefore, on account of a woman alone shall this evil-minded wretch meet his death (_tasmād vai strī-kṛtenaiva prāpsyate durmatir vadham_)!” No sooner had this solemn speech been uttered by those chaste and noble women (_satībhir vara-nārībhir evaṃ vākye ’bhyudīrite_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परक्यासु परकीयासु ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परक्यासु परकीयासु ॥ २०-२८ ॥
 </details>
 </details>
 
@@ -699,6 +766,12 @@ Heavenly kettledrums resounded in the sky and a shower of flowers fell (_nedur d
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 At that very moment, a terrifying, shape-shifting rākṣasī (_ghorā rākṣasī kāma-rūpiṇī_)—his own sister [Śūrpaṇakhā]—suddenly fell prostrate upon the ground (_sahasā patitā bhūmau bhaginī rāvaṇasya sā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ लङ्कागतेन हतभर्तृकायाः स्वसुराश्वासनम् - निवर्तमान इति ।  
+१६ ॥ नास्त्यधमः परः । मानुषाल्लोकादिति शेषः । तत्रैव हेतुः - यद्दुर्बला इति ।
 </details>
 </details>
 
@@ -898,6 +971,11 @@ With tear-choked, reddened eyes, Śūrpaṇakhā upbraids Rāvaṇa for making h
 
 With eyes choked with tears and glowing red (_bāṣpa-pariruddhākṣī raktākṣī_), she spoke these words: “O King, I have been made a widow by you, the mighty one, by sheer violence (_kṛtā ’smi vidhavā rājaṃs tvayā balavatā balāt_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भद्रे मे मह्यं किं द्रुतं वक्तुकामासि । एवं वदता विद्युज्जिह्ववधोऽपि विशिष्य न ज्ञायत इति सूच्यते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1028,6 +1106,16 @@ _________________
 
 Thus addressed by his wailing sister (_evam ukto daśagrīvo bhaginyā krośamānayā_), Ten-Neck comforted her and spoke these conciliatory words (_abravīt sāntvayitvā tāṃ sāma-pūrvam idaṃ vacaḥ_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यतो मे भर्ता हतः, अतोऽहं बन्धुना त्वया स्वयमेव हतास्मि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यतो मे भर्ता हतः अतएव साहं स्वयं स्वबन्धुनैव त्वया निहतास्मि ॥ २९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1058,6 +1146,16 @@ Thus addressed by his wailing sister (_evam ukto daśagrīvo bhaginyā krośamā
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Enough of your weeping, dear child (_alaṃ vatse ruditvā te_), and you need have no fear on any account (_na bhetavyaṃ ca sarvaśaḥ_); with gifts, honors, and favors I shall diligently content you (_dāna-māna-prasādais tvāṃ toṣayiṣyāmi yatnataḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नन्विति पृथक्पदे । जामाता नाम समरेष्वपि रक्ष्यो नु न । काकुः । रक्ष्य एवेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नन्विति पृथक् पदं । जामाता नाम समरेष्वपि रक्ष्यो ननु नेति काकुः । रक्ष्य एव किलेत्यर्थः ॥ ३०-३४ ॥
 </details>
 </details>
 
@@ -1132,6 +1230,11 @@ _________________
 
 “Intoxicated with war as I struck, I did not recognize my brother-in-law (_jāmātaraṃ na jāne sma praharan yuddha-durmadaḥ_); therefore was your husband slain by me in battle, O sister (_tenāsau nihataḥ saṅkhye mayā bhartā tava svasaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न भेतव्यं च सर्वशः । बान्धवादिभ्योऽपि मा भैषीः । स्वैरं चरेत्यर्थ इति तीर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1201,6 +1304,16 @@ _________________
 
 “There this brother of yours, Khara—your maternal aunt’s son—shall be sovereign (_tatra mātṛṣvaseyas te bhrātā ’yaṃ vai kharaḥ prabhuḥ_), forever carrying out your command, a night-roamer (_bhaviṣyati tavādeśaṃ sadā kurvan niśācaraḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्मिन्काले तु यत्प्राप्तम् । कर्तव्यत्वेनेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्मिन्काले तु यत्प्राप्तं मत्कर्तव्यत्वेनेति शेषः । मातृष्वसेयस्य खरस्य भ्रातृत्वात् भ्रातुरित्युच्यते । पार्श्वतो वनसमीपे वसेत्यर्थः । मम तु राज्यपरवशस्य न त्वत्संमानने अवकाश इति भावः ॥ ३५ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1242,6 +1355,11 @@ Appointing Dūṣaṇa as general under Khara and assigning them fourteen thousa
 
 “Let this hero depart swiftly to protect the Daṇḍaka forest (_śīghraṃ gacchatv ayaṃ vīro daṇḍakān parirakṣitum_); the exceedingly mighty Dūṣaṇa shall be commander of his forces (_dūṣaṇo ’sya balādhyakṣo bhaviṣyati mahābalaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रयाणे प्रेषणे दानेऽन्नवस्त्रादिदाने प्रभुस्ते भ्रातेत्यन्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1272,6 +1390,14 @@ Appointing Dūṣaṇa as general under Khara and assigning them fourteen thousa
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “There the valiant Khara shall ever carry out your word (_tatra te vacanaṃ śūraḥ kariṣyati sadā kharaḥ_), and he shall be sovereign over shape-shifting rākṣasas (_rakṣasāṃ kāma-rūpāṇāṃ prabhur eṣa bhaviṣyati_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तवादेशं सदा कुर्वन्भविष्यति ।
+
+३५ ॥ भ्रातुर्मातृष्वसेयस्य खरस्य समीपे पार्श्वतो वस । तत्समीपे वसेत्यर्थः । मम राज्यपारवश्येन त्वत्संमाननेऽवकाशाभाव इति भावः ।  
+इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे चतुर्विंशः सर्गः ।
 </details>
 </details>
 

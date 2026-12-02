@@ -31,6 +31,11 @@ Restraining his speech out of respect for his father Daśaratha, Śrī Rāma ans
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Hearing Jamadagni’s, words, the son of Daśaratha, in consideration of the presence of his father, said these words in subdued tone,
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्रुत्वा तु जामदग्न्यस्य वाक्यं दाशरथिस्तदा ।  
@@ -80,6 +85,36 @@ Hearing those words of the son of Jamadagni (_śrutvā tu jāmadagnyasya vākyam
 
 **Rāma Varmā (_Tilaka_)** and **Govindarāja (_Bhūṣaṇa_)** explain that out of reverence for King Daśaratha standing nearby (_pitṛgauravāt pitṛsaṃnidhivaśāt_), Śrī Rāma restrained himself from speaking harshly at full voice (_yantritā niyamitā kathā uccaiḥkathanaṃ yena_). In v. 2, Rāma concedes that Paraśurāma’s twenty-one-fold slaughter of Kṣatriyas is excusable (_anurudhyāmahe aṅgīkurmaḥ_) because a son is duty-bound to avenge his father (_pitṛvairaśuddhim_, **Tilaka** and **Govindarāja**).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ जामदग्न्यगर्वनिर्वापणं षट्सप्ततितमे--श्रुत्वेत्यादि । पितुर्गौरवादिति  
+पितुः सन्निधिगौरवादित्यर्थः । यन्त्रिता नियमिता कथा उच्चैः कथनं येन स  
+तथा
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+श्रुत्वेति । गौरवाद्यन्वितकथ इति पितुर्गौरवान्नियमितवचनः । पितृसन्निधानाद्विनीतभाषीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+श्रुत्वेति । जामदग्न्यस्य परशुरामस्य तद्वाक्यं श्रुत्वा पितुर्गौरवात्  
+पितृनिष्ठगुरुत्वात् यन्त्रिता नियमिता कथा भाषण यस्य पितृभिया  
+मितभाषणविशिष्ट इत्यर्थः । किञ्च गौरवात् स्वनिष्ठसर्वगुरुत्वं संस्मृत्य  
+यन्त्रितकथो दाशरथिः पितुः समीपे विद्यमानं रामं परशुराममथाब्रवीत्  
+मङ्गलवाक्यमकथयत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ रामेण जामदग्न्यसंहारः--श्रुत्वेत्यादि । पितुर्गौरवादिति । पितृसन्निधिगौरवादित्यर्थः । यन्त्रितानियमिता कथाउच्चैः कथनं येन स तथा ॥ १ ॥
+
+(१ जामदग्न्यमथाङ)
+
+(कथाआत्मश्लाधनं, अधिकभाषणं वा । तेन रामस्य परशुरामवैलक्षण्यमुक्तं भवति ॥ )
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -89,6 +124,29 @@ Hearing those words of the son of Jamadagni (_śrutvā tu jāmadagnyasya vākyam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Bhṛgu’s son, I have heard of the deeds you have performed, resolved on avenging your sire. O Brāhmaṇa, I acknowledge that.
+</details>
+
+<details><summary>Griffith</summary>
+
+The haughty challenge, undeterred 
+The son of Das'aratha heard,
+
+And cried, while reverence for his sire 
+Checked the full torrent of his ire:
+
+'Before this day have I been told 
+The deed that stained thy hands of old.
+
+But pity bids my soul forget: 
+Thy father, murdered, claimed the debt.
+
+My strength, O Chief, thou deemest slight, 
+Too feeble for a Warrior's might.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -132,6 +190,43 @@ I have heard of them, and oh, Brahman, we appreciate for your achieving that fre
 
 “O Bhārgava, I have heard of the deed you performed (_kṛtavān asi yat karma śrutavān asmi bhārgava_); we approve and excuse it, O Brāhmaṇa (_anurudhyāmahe brahman_), since you were discharging your debt to your slain father (_pitur ānṛṇyam āsthitaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पितुरानृण्यं पितृहन्तृक्षत्रवधेन पितृवैरशुद्धिमास्थितः सन्, यत्कर्म त्रिःसप्तकृत्वः क्षत्रियवधरूपं कृतवानसि । तदनुरुध्यामहेऽङ्गीकुर्मः । शूरेणावश्यं वैरशुद्धेः कर्तव्यत्वात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+श्रुतवानिति । पितुरानृण्यं पितृघातिक्षत्रवधेन पितृवैरशुद्धिमास्थितः सन्  
+यत्कर्म त्रिःसप्तकृत्वः क्षत्रवधरूपं कृतवानसि तच्छ्रुतवानस्मि ।  
+तदनुरुन्ध्यामहे अनुरुन्ध्मः । अवश्यं शूरेण वैरशुद्धेः कर्तव्यत्वात् ।  
+कर्तरि यगार्षः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+श्रुतवानिति । हे भार्गव यत् क्षत्रवधादि कर्म कृतवानसि तच्छ्रुतवानस्मि । अनुरुन्ध्यामहे अनुसरामः । पितृहन्तृणां क्षत्रियाणां वधेन वैरनिर्यातनं पितुरानृण्यम् आस्थितं कृतवन्तम्, पितृभक्त्या खल्वेतत् क्षत्रियविनाशनं कृतवान् पितुरानृण्यं पुत्राणां कर्तव्यमिति भवत्कृतं क्षत्रविशसनं सहामह इत्यर्थः । क्षत्रियसाधारण्येन मदवज्ञां न सहामह इति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वाक्यमेवाह कृतवानिति । हे भार्गव हे ब्रह्मन् पितुः आनृण्यम्  
+अवश्यकर्तव्यपितृविघातिवधरूपमृणापनयनबुद्धिमास्थितस्त्वं यत्कर्म  
+पितृविघातिवधरूपक्रियां कृतवानसि तत् अहं श्रुतवानस्मि अतः  
+वयमनुरुन्ध्यामहे त्वत्कर्म अतिप्रशस्तत्वेन वदाम इत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+श्रुतेत्यादि । पितुरानृण्यंपितृघातृक्षत्रवधेन पितृवैरशुद्धिं आस्थितस्सन् यत्कर्मत्रिस्सप्तकृत्वः क्षत्रवधरूपं कृतवान् असि तच्छ्रुतवानस्मि । तदेनमनुरूध्यामहे--२अनुरुन्ध्मः--अङ्गीकुर्मः, अवश्यं शूरेण वैरशुद्धेः कर्तव्यत्वात्, कर्तरि यगार्षः ॥ २ ॥
+
+(१ अनुरुन्ध्यामहेज)
+
+(२ अनुसरामःग)
+
+( ऽअनो रुध कामेऽ इति धातुर्वा ऽयम्।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -141,6 +236,17 @@ I have heard of them, and oh, Brahman, we appreciate for your achieving that fre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+But, O Bhargava, you insulted me abiding by the Kṣatriya duties, as pusillanimous or devoid of prowess. Do you to-day witness my energy and vigour.
+</details>
+
+<details><summary>Griffith</summary>
+
+Now will I show thy wondering eyes 
+The prowess which they dare despise.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -201,6 +307,37 @@ in revealing Rama's godhood to world, or in particular to Ravana.
 
 What Rāma does not excuse (_tan nānurudhyāmahe_, **Tilaka** and **Govindarāja**) is Paraśurāma’s insolent taunt in 75.27 implying that Rāma is too weak to uphold _kṣatradharma_. Rāma distinguishes _tejaḥ_—intolerance of another’s affront (_parābhibhavāsahanam_)—from _parākramaḥ_, subduing the foe by one’s own power.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यन्मां क्षत्रधर्मेण युक्तं वीर्यहीनमशक्तमिव मन्यमानोऽवजानासि तन्नानुरुध्यामहे । अतोऽद्य मे तेजः पराभिभवासहनं तन्मूलं मे पराक्रमं च पश्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वीर्येति । वीर्यहीनम् । अत एव क्षत्रधर्मेण प्राप्तधनुर्ग्रहणयुद्धादौ  
+अशक्तमिव मन्यमानो यन्माम् अवजानासि ऽक्षत्रधर्मं पुरस्कृत्यऽ इत्यादिना  
+अवमानं कृतवानसि तन्नानुरुन्ध्यामहे । "अस्मदो द्वयोश्च" इति  
+चकारादेकस्मिन् बहुवचनम् । अतः तेजःपरपरिभावासहनं पराक्रमम्, स्वशक्त्या  
+पराभिभवनं च पश्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वीर्येति । हे भार्गव क्षत्रधर्मेण स्थितमत एव अशक्तं  
+ब्राह्मणोद्देश्यकातिभाषणसम्बन्धिसामर्थ्यरहितं मां त्वं  
+वीर्यहीनमिवावजानासि अतो मे तेजः पराक्रमं चाद्य त्वं पश्य । विनापि चं  
+समुच्चयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अपि तु वीर्यहीनं अत एव क्षत्रधर्मेण प्राप्ते धनुर्ग्रहयुद्धादौ अशक्तमिव मन्यमानो यन्मां अवजानासि, ऽक्षत्रधर्मं पुरस्कृत्य गृह्णीष्वऽ इत्यादिवचनेनावमानं कृतवानसि, तन्नानुरुध्यामहे । ऽअस्मदोर्द्वयोश्चऽ इति चकारादेकस्मिन्नपि बहुवचनम् । यदेवमतः--तेज इत्यादि । तेजः--पराभिभवासहनं । तच्च तच्च तन्मूलं पराक्रमं स्वशक्त्या पराभिभवनरूपव्यापाररूपं च पश्य ॥ ३ ॥
+
+( क्षत्रधर्मेण स्थितं, अत एव अशक्तं--ब्राह्मणोद्देश्यकातिभाषणासामर्थ्यरहितं मां त्वं वीर्यहीनमिवावजानासिशि।)
+
+(३ मां रामङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -210,6 +347,20 @@ What Rāma does not excuse (_tan nānurudhyāmahe_, **Tilaka** and **Govindarāj
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Saying this, the enraged Rāghava, endowed with fleet vigour, took up Bhṛgu’s noble bow, together with the shaft.
+</details>
+
+<details><summary>Griffith</summary>
+
+He hastened then with graceful ease 
+Tbat mighty bow and shaft to seize.
+
+His hand the weapon strung and swayed: 
+The arrow on the string was laid.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -268,6 +419,28 @@ Speaking thus, the enraged Rāghava of swift valor (_rāghavaḥ kruddho ... lag
 
 Citing the _Padma Purāṇa_ (_vaiṣṇavyā śaktyā tadgatayā saha jagrāha vaiṣṇavaṃ cāpam_), **Tilaka** reveals the esoteric meaning of _ca_ in v. 4: along with the bow and arrow, Śrī Rāma drew out the Vaiṣṇava _śakti_ residing within Paraśurāma.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्रुद्धः प्रागुक्तरूपावमानवचनेन । क्रोधादेव तद्धस्तात्स्वयमेव धनुः, चाद्गार्गवनिष्ठां वैष्णवीं शक्तिम्, जग्राह । तदुक्तं पाद्मे—‘इत्युक्त्वा देवि वैष्णव्या शक्त्या तद्गतया सह । जग्राह वैष्णवं चापं विनयेन च लीलया ॥ ऽ इति । अत्राप्यग्रे वक्ष्यति—ऽनिर्वोर्यो जामदग्न्योऽसौऽ इति । लघुः शीघ्रः पराक्रमो यस्य सः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । क्रुद्धः क्रुधं स्वाश्रितकोपं जहाति हापयतीति राघवः स रामः  
+इत्युक्त्वा भार्गवस्य हस्ताल्लघुपराक्रमः सन् वरायुधं चापं शरं च  
+प्रतिसङ्गृह्य गृहीत्वा धनुः आरोप्य शरं सज्यं ज्यासंयुक्तं चकार ह  
+प्रसिद्धमेतत् । सार्धश्लोक एकान्वयी
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्युक्त्वा क्रुद्धः--प्रागुक्तरूपावमानवचनेन ४क्रुद्धः । एवं क्रोधाविष्टत्वादेव तद्धस्तात्स्वयमेव धनुरादेर्बलात् प्रतिग्रहः । लघुःशीघ्रः पराक्रमो यस्य स तथा ॥ ४ ॥
+
+( चात् भार्गवनिष्ठां वैष्णवींशक्ति৷৷।अग्रे वक्ष्यति ऽनिर्वीर्यो जामदग्न्यो ऽसौऽ इतिति।)
+
+(४ क्रोधःघ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -277,6 +450,17 @@ Citing the _Padma Purāṇa_ (_vaiṣṇavyā śaktyā tadgatayā saha jagrāha 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And fixing the string upon it he set the arrow. And then Rāma enraged addressed Jamadagni’s son, Rāma, saying,
+</details>
+
+<details><summary>Griffith</summary>
+
+Then Jamadagni's son he eyed, 
+And thus in words of fury cried:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -313,6 +497,27 @@ indecisive about the target, then Rama of Dasharatha irefully said this to Rama 
 
 Stringing that bow (_āropya sa dhanū rāmaḥ_), Rāma fitted the arrow to the bowstring (_śaraṃ sajyaṃ cakāra ha_); then, incensed, Rāma spoke these words to Rāma, the son of Jamadagni:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आरोप्य ज्यारोपं कृत्वा । शरं सज्यं ज्यायुक्तं चकार ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आरोप्येति । शरं सज्यं मौर्व्या सहितं चकार तस्यां समधत्तेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जामदग्न्यमिति । ततः सज्यीकरणानन्तरं क्रुद्धः स्वाश्रितकोपनिवर्तको रामः  
+जामदग्न्यं रामं वचो ऽब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स रामो धनुरारोप्य--ज्यारोपं कृत्वा, शरं सज्यं--ज्यासहितं चकार । सन्धानं कृतवानिति यावत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -330,6 +535,22 @@ Revering Paraśurāma as a Brāhmaṇa and kinsman of Viśvāmitra, Rāma spares
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+You are a Brāhmaṇa and through Viśvāmitra, art worthy of my homage. Therefore it is, O Rāma, that I can not let go this life-destroying shaft.
+
+Which of these shall I reduce to aught, O Rāma, Your aerial course, or the merit you have attained through your asceticism of ascending to certain incomparable regions. This wonderful arrow of ours sprung from Viṣṇu, capable of conquering hostile towns, never hit fruitless, with energy destroying the pride of prowess of foes.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Thou art a Bráhman, still to be 
+Most highly honoured, Chief, by me.
+
+For Visvámitra's sake beside 
+Shall reverence due be ne'er denied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -387,6 +608,33 @@ a blood relation of Vishvamitra, and that corner of mercy is not allowing Rama t
 
 All three commentators explain the two reasons Śrī Rāma refrains from taking Paraśurāma’s life: first, as Jamadagni’s son he is a Brāhmaṇa; second, through Rāma’s revered preceptor Viśvāmitra, Paraśurāma is a kinsman—for Viśvāmitra’s sister Satyavatī wedded Ṛcīka and bore Jamadagni, making Paraśurāma the grandson of Viśvāmitra’s sister (_viśvāmitrabhaginyāḥ pautro ’sīti pūjyas tvaṃ me ’si_, **Tilaka** and **Govindarāja**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जमदग्निपुत्रत्वेन ब्राह्मणोऽसीति विश्वामित्रभगिन्याः पौत्रोऽसीति पूज्यस्त्वं मेऽसि वधानर्होऽसि । अतस्ते प्राणहरं शरं मोक्तुं न शक्तः । अस्मीति शेषः ।
+
+इमां प्रत्यक्षसिद्धां गतिं गतिसाधनं पादौ तच्छक्तिं चाकाशगमनादिरूपाम् । लोकांल्लोकप्राप्तिसाधनं धर्मम् । ऽत्वत्पादकमले हन्मि ब्रूहि तेऽद्याथवा वृषम्ऽ इति पाद्मोक्तेः । वृषो धर्मः । उभयोर्मध्ये यदिच्छसि यत्तवेष्टं तद्वदेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विश्वामित्रकृतेन विश्वामित्रकृतस्नेहेन । विश्वामित्रभगिन्यां  
+सत्यवत्यामृचीकाज्जातो जमदग्निः तस्य पुत्रः परशुराम इति  
+विश्वामित्रसम्बन्धेनेत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ब्राह्मण इति । विश्वामित्रकृतेन विश्वामित्रार्थं च । अत्र तादर्थ्यवाची कृतशब्दः । विश्वामित्रभगिनी सत्यवती, तस्यामृचीकाज्जातो जमदग्निः, तस्य पुत्रो ऽयमिति तव विश्वामित्रसम्बन्धं दृष्ट्वेत्यर्थः । तस्मात्कारणद्वयात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह ब्राह्मण इति । ब्राह्मणो ऽसि इतिहेतुना विश्वामित्रकृतेन  
+विश्वामित्रात् अस्मद्गुरुविश्वामित्रभगिनीपुत्रात् कृतेन जातत्वेन च  
+हेतुना त्वं में पूज्यो ऽसि जस्माद्धेतोः हे राम परशुराम प्राणहरं शरं ते  
+तुभ्यं मोक्तुं न शक्तो ऽस्मीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -398,6 +646,27 @@ All three commentators explain the two reasons Śrī Rāma refrains from taking 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Though mine the power, I would not send 
+A dart at thee thy life to end.
+
+But thy great power to wander free, 
+Which penance-rites have won for thee,
+
+Or glorious worlds from thee to wrest, 
+Is the firm purpose of my breast,
+
+And Vishnu's dart which now I strain 
+Can ne'er be shot to fall in vain:
+
+It strikes the mighty, and it stuns 
+The madness of the haughty ones.
+
+Then Gods, and saints and heavenly choir 
+Preceded by the General Sire,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -474,6 +743,67 @@ the mythological quarrels have no place in Ramayana.
 
 Because the fitted Vaiṣṇava arrow cannot fall without a target (_lakṣyam abhittvā na tūṣṇīṃ patati_, **Govindarāja**), Rāma offers a choice: it must sever either Paraśurāma’s yogic power of flight (_ākāśagamanādirūpāṃ śaktim_) or his merit-won celestial realms (_lokaprāptisādhanaṃ dharmam_, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुत एवमत आह— नहीति । वीर्येण स्वशक्त्या शत्रूणां बलदर्पविनाशोनो मोघो व्यर्थः ।
+
+वरायुधं वैष्णवं धनुः । समेता मिलिताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ते तुभ्यम् । पादयोर्गतिं गमनम् । लोकान् लोकप्राप्तिम् । यदिच्छसि  
+अनयोर्मध्ये यदिच्छसि तद्वदेत्यर्थः । यदीच्छसीति पाठो युक्तः । उभयथा  
+प्रतिबद्धः क्वचित्तिष्ठेन्न लोकं पीडयेदिति रामस्य हृदयम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इमामिति । तपोबलेन समार्जितान् लोकान् । पादयोर्गतिं गतिशक्तिं वा लोकानिति सुकृतस्य फलप्रापणशक्तिं वा हनिष्यामीति भावः । यदिच्छसि उभयोर्मध्ये तद्धनिष्यामीत्यर्थः
+
+न हीति । यस्माद्वैष्णवः ततो मोघो व्यर्थो न पतति लक्ष्यमभित्वा न निवर्तते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इमामिति । राम हे परशुराम यत् यदि त्वमिच्छसि तर्हीमां प्रसिद्धां  
+त्वद्गतिं त्वत्कर्तृकं कामचारगमनं तपोबलसमर्जितान् तपोबललभ्यान्  
+अप्रतिमान् प्राकृतोपमारहितान् लोकान् त्वन्निवासान् वा हनिष्यामि अपिना  
+उभयविनाशमिच्छसि चेत्तर्ह्युभयं हनिष्यामि एतेन ब्राह्मणानिष्टं न करोमीति  
+स्वमर्यादा व्यञ्जिता । एको वाशब्दस्तर्हीत्यर्थे
+
+ननु विकल्पितं सर्वं नेच्छामीत्यत आह नेति । परपुरञ्जयः वीर्येण  
+बलदर्पविनाशनः दिव्यो ऽयं वैष्णवः शरः मोघः निष्फलः नैव पतति एतेन यत्रास्य  
+शरस्य पातः सफलस्तद्वक्तव्यमिति सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इमां१ वा त्वद्गतिं राम तपोबल२समार्जितान् ।
+
+लोकानप्रतिमान् वा ते हनिष्यामि यदिच्छसि ॥ ७ ॥
+
+ब्राह्मणो ऽसीति । जमदग्निबीजत्वेन ब्राह्मण इति कृत्वा सामान्यतः पूज्यो ऽसि--वधानर्हो ऽसि । अपि च विश्वामित्रकृतेनविश्वामित्रभागिनेयसुतत्वेन च हेतुना पूज्यो ऽसीति यतः तस्मात् इमां प्रत्यक्षसिद्धां त्वद्गतिंगतिसाधनपादावित्यर्थः । लोकानिति । लोकप्राप्तिमार्गमित्यर्थः । यदिच्छसीति । उभयोर्मध्ये तद्वदेति शेषः ॥ ७ ॥
+
+(विश्वामित्रकृतेन--विश्वामित्रकृतेन स्नेहेन विश्वामित्रभगिन्यां सत्यवत्स्यां ऋचीकाञ्जातो जमदग्निः, तस्य पुत्रः परशुरामः इति विश्वामित्रसम्बन्धेनेत्यर्थःगो। विश्वामित्रात्--अस्मद्गुरुविश्वामित्रभगिनीपुत्रात् कृतेन--जातत्वेन च हेतुनाशि। विश्वामित्रकृते--इत्यस्मिन्नर्थे विभक्तिप्रतिरूपकमव्ययं वेदम्।)
+
+(उत्तरत्र ऽयदीमां मद्गतिंऽ इत्यत्र संचारस्य स्पष्टं प्रतीत्या अत्रैवं व्याख्यानम् । अत एव गोविन्दराजीये ऽपादगतिंऽ इति पाठ आदृतः । पाद्मे ऽपि ऽत्वत्पादकमले हन्मिऽ इति दृश्यते । शिरोमणिस्तु त्वद्गतिं--त्वत्कर्तृकं कामचारगमनं इति व्याचख्यौ । शिष्टं १४ तमश्लोकटिप्पण्यां द्रष्टव्यम्।)
+
+(१ पादगतिंङ)
+
+( ऽलोकास्त्वप्रतिमा राम निर्जितास्तपसा मयाऽ इत्यनुपदं सत्त्वात् अयं पाठो युक्तः)
+
+(२ समार्जिताम्ङ)
+
+( परं तु उत्तरत्र २२ तमश्लोके ऽलोकान्ऽ इति पदमन्यथा व्याख्यातम्।)
+
+कुत एवमित्यतः--न ह्ययमित्यादि । वीर्येणस्वशक्त्या शत्रूणां बलजदर्पविनाशनः ॥ ८ ॥
+
+(३ एतदनन्तरंइति ब्रुवति काकुत्स्थे भार्गवं प्रति रोषिते । शतक्रतुमुखा देवा पुरस्कृत्य शतक्रतुम् ॥ इत्यधिकंङ)
+
+वरायुधं--वैष्णवं धनुः । सर्वतो रामाभ्युदयेनिजावतारत्वादेव सदेवगणपरिकरस्य भगवतो ब्रह्मणो दिदृक्षया आगमनं भवति । "अनुग्रहात्तदंशानां भगवतो दिदृक्षाप्रवृत्तिः । एवं प्रतिसर्गभगवदनुग्रहप्रसंगोपबृंहितत्वादेवेदं रामायणामृतं ब्रह्मकुलजीवातुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -483,6 +813,11 @@ Because the fitted Vaiṣṇava arrow cannot fall without a target (_lakṣyam a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And with the object of beholding Rāma holding that foremost of weapons, there assembled in a body the celestials and the saints, with the great-father at their head.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -513,6 +848,15 @@ To behold Rāma wielding that supreme weapon (_varāyudhadharaṃ rāmaṃ dra�
 
 **Śiromaṇi** remarks that the gods placed Pitāmaha Brahmā in front because even they trembled before the blazing radiance of Rāma’s nocked arrow (_surāṇāṃ rāmabāṇabhītatvaṃ sūcitam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रघुनाथोक्त्यनन्तरकालिकं वृत्तमाह वरेति । वरायुधधरं सज्यीकृतवैष्णव  
+धनुर्बाणधारिणं रामं रघुनाथं द्रष्टुं सर्षिगणाः सर्वशः सुराः पितामहं  
+ब्रह्माणं पुरस्कृत्य तत्र रघुनाथसमीपे समेताः प्राप्ताः पितामहं  
+पुरस्कृत्येत्युक्त्या सुराणां रामबाणभीतत्वं सूचितं तेन रामबाणस्य तेजो  
+ऽतिशयः सूचितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -522,6 +866,20 @@ To behold Rāma wielding that supreme weapon (_varāyudhadharaṃ rāmaṃ dra�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The Gandharvas and the Apsara and the Siddhas and the Cāraṇas and the Kinnaras and the Yakṣas and the Rākṣasas and the Nagas assembled to behold that mighty wonder.
+</details>
+
+<details><summary>Griffith</summary>
+
+Met in the air and gazed below 
+On Ráma with that wondrous bow.
+
+Nymph, minstrel, angel, all were there, 
+Snake-God, and spirit of the air,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -568,6 +926,22 @@ of Bhaargava Rama to Dasharatha Rama. Nrisimha Puraana has this: *tataH parashur
 
 and Gandharvas and Apsarases, Siddhas, Cāraṇas, and Kinnaras, as well as Yakṣas, Rākṣasas, and Nāgas, gathered to witness that great marvel (_tad draṣṭuṃ mahad adbhutam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तद्भूतम् । आगता इति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वरायुधधरं वैष्णवचापधरं तं श्रीरामं महदद्भुतं तत्कर्म च द्रष्टुकामः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गन्धर्वेति । महपूज्यं अद्भुतमाश्रर्यं तद्रघुनाथस्य कर्म द्रष्टुं  
+गन्धर्वादयश्च समेता इति पूर्वेणान्वयः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -585,6 +959,20 @@ Stripped of his Vaiṣṇava splendor as it passes into Śrī Rāma, the benumbe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And on Bhārgava’s energy having been observed by Rāma bearing that best of hows, Jamadagni’s son became bereft of prowess, and Rāma (Paraśurāma) kept steadily eyeing Rāma.
+</details>
+
+<details><summary>Griffith</summary>
+
+Giant, and bard, and gryphon, met, 
+Their eyes upon the marvel set.
+
+In senseless hush the world was chained 
+While Ráma's hand the bow retained,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -643,6 +1031,49 @@ While the world stood transfixed (_jaḍīkṛte tadā loke_) as Rāma held that
 
 Both **Tilaka** and **Govindarāja** cite the _Nṛsiṃha Purāṇa_ to explain why Paraśurāma suddenly became _nirvīryaḥ_ and _jaḍīkṛtaḥ_: the moment Śrī Rāma strung the bow, the Vaiṣṇava splendor that had dwelt in Paraśurāma departed from his body and entered Rāma before the eyes of all the gods (_tataḥ paraśurāmasya dehān nirgatya vaiṣṇavam, paśyatāṃ sarvadevānāṃ tejo rāmam upāviśat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तु ब्राह्मणधर्ममाश्रित्य त्यजेत्यर्थः । ब्राह्मणवच्छान्तिमास्थाय नाहं शक्त इति मा ब्रूहीत्यर्थ इति कतकः ।  
+२७ ॥ शक्तोऽसि । शरयोजने इति शेषः । तावतापि न त्वां त्यक्ष्यामि, अपि तु द्वंद्वं दास्यामीत्यर्थः । अन्यथा मां शरणं व्रजेति तात्पर्यम् ।  
+२८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे पञ्चसप्ततितमः सर्गः ।  
+७५ ॥ पितुर्गौरवात्पितृसंनिधिवशात् । यन्त्रिता नियमिता कथोच्चैः कथनं येन सः ।  
+वरधनुर्धरे रामेऽधिकरणे तस्य भार्गवस्यालोके तेजसि संक्रान्ते । सतीति शेषः । ऽततः परशुरामस्य देहान्निर्गत्य वैष्णवम् । पश्यतां सर्वदेवानां तेजो राममुपागमत् ॥ ऽ इति नृसिंहपुराणात्, पूर्वोक्तपाद्माच्च । अतएव भार्गवे जडीकृते
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जडीकृत इति । लोके जने जडीकृते स्तब्धे । निर्वीर्यः निर्गतवैष्णवतेजाः ।  
+तथा च पुराणान्तरम्-- "ततः परशुरामस्य देहान्निर्गत्य वैष्णवम् । पश्यतां  
+सर्वदेवानां तेजो राममुपाविशत् ॥ "
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+जडी कृत इति । तदा लोके जने जडीकृते स्तब्धीकृते सति, निर्वीर्यः निर्गतं वीर्यं बलं यस्य स तथोक्तः । अनेन परशुरामशरीरान्निर्गत्य वैष्णवं तेजोरामभद्रे सङ्क्रान्तमिति वेदितव्यम् । तथा च नारसिंहपुराणे "ततः परशुरामस्य देहान्निर्गत्य वैष्णवम् । पश्यतां सर्वदेवानां तेजो राममुपाविशत् ॥ " इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जडीकृत इति । वरधनुर्धरे रामे दाशरथौ तदालोके परशुरामतेजसि जडीकृते  
+आलोकनिष्ठजडीभवनानुकूलव्यापारवति सति निर्वीर्यो हतपराक्रमः असौ जामदग्न्यो  
+रामः रामं दाशरथिमुदैक्षत तेजसो जडीभवनं विध्वंस एवेति भावः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+जडीकृते १तदा ऽ ऽलोके रामे वरधनुर्धरे ।
+
+निर्वीर्यो जामदग्न्यो ऽसौ रामो राममुदैक्षत ॥ ११ ॥
+
+एवं वरधनुर्धरे रामे--अधिकरणे, तदा ऽ ऽलोके--तस्य भार्गवस्या ऽ ऽलोके सति सङ्क्रान्त इति यावत् । तथा पुराणे--" ततः परशुरामस्य देहान्निर्गत्य वैष्णवम् । पश्यतां सर्वदेवानां तेजो राममुपागमत्" इति । अत एव भार्गवे जडीकृतेनिर्वीर्ये सति, यो ऽसौ निर्वीर्यो जामदग्न्यो रामः राममुदैक्षत । उद्भूतविष्णुतेजस्कमपश्यदित्यर्थः । तथैव जामदग्न्यो वक्ष्यति । ऽत्वां मधुहन्तारं जानामि" इति ॥ ११ ॥
+
+(लोकेजने जडीकृतेस्तब्धे निर्वीर्यःनिर्गतवैष्णवतेजाःगो।)
+
+(१ तदा लोकेङ।)
+
+( नृसिह्मपुराणे)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -652,6 +1083,26 @@ Both **Tilaka** and **Govindarāja** cite the _Nṛsiṃha Purāṇa_ to explain
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And rendered inert in consequence of his energy having been dispelled by Rāma’s own, Jamadagna mildly addressed Rāma of eyes like lotus’ petals, saying,
+</details>
+
+<details><summary>Griffith</summary>
+
+And Jamadagni's son amazed 
+And powerless on the hero gazed.
+
+Then when his swelling heart had shrunk, 
+And his proud strength in torpor sunk,
+
+Scarce his voice ventured, low and weak, 
+To Ráma lotus-eyed, to speak:
+
+'When long ago I gave away 
+The whole broad land to Kas'yap's sway
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -694,6 +1145,26 @@ he spoke to Rama of Dasharatha, slowly and softly. [1-76-12]
 
 Rendered numb because his vigor had departed through Rāma’s fiery splendor (_tejobhir gatavīryatvāj jāmadagnyo jaḍīkṛtaḥ_), the son of Jamadagni spoke very softly and slowly (_mandaṃ mandam uvāca ha_) to lotus-petal-eyed Rāma (_rāmaṃ kamalapatrākṣam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेव विवृणोति-तेजोभिरित्यादि । रामसंक्रान्तैस्तेजोभिर्हेतुभिर्गतवीर्यतया जडीकृतः परशुराम उवाच । शरवध्यप्रश्नोत्तरमिति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेजोभिरिति । तेजोभिः रघुनाथप्रभावैर्हतवीर्यत्वाद्धेतोः जडीकृतो  
+जामदग्न्यः कमलपत्राक्षं रामं मन्दं मन्दमेवोवाच । हशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+उक्तश्लोकार्थ एव विवरणरूपेणोच्यते पुनः--तेजोभिरित्यादि । रामसङ्क्रान्तैर्हेतुभिरिति शेषः । उवाच हेति । शरगतिप्रश्नोत्तरमिति शेषः ॥ १२ ॥
+
+(तेजोभि ऽहतध।)
+
+(१ एतदनंतरंराम राम महाबाहो श्रुणु राम मयेरितम् । राजसूये कृते पूर्वं यज्ञे दशरथात्मज ॥ इत्यधिकं।ङ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -703,6 +1174,12 @@ Rendered numb because his vigor had departed through Rāma’s fiery splendor (_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He charged me never to remain 
+Within the limits of his reign.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -753,6 +1230,24 @@ to the ethereal mountain called Mt. Mahendra.
 
 **Tilaka** explains why Kaśyapa forbade Paraśurāma from dwelling on the earth after receiving it as _dakṣiṇā_: to relieve the surviving Kṣatriyas of terror (_avaśiṣṭakṣatrabhītyādinivṛttaye_). Ever since, Paraśurāma vowed never to pass a night on earth.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विषये देशे । एवमुक्तिश्च क्षत्रभीत्यादिनिवृत्तये ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह कश्यपायेति । पूर्वं कश्यपाय वसुन्धरा मया यथा यथावद्दत्ता अत  
+एव मे विषये देशे न वस्तव्यमिति मां कश्यपो ऽब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विषय इति । मे--मह्यं दत्ते विषये--कृत्स्नवसुब्धरालक्षणे देशे त्वया न वस्तव्यमिति मां कश्यपो ऽब्रवीत्, प्रजाभीत्यादिनिवृत्तिप्रयोजनाय ॥ १३ ॥
+
+(२ कश्यपस्थाने सर्वत्र काश्यपेत्यपि पाठः)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -762,6 +1257,23 @@ to the ethereal mountain called Mt. Mahendra.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+When formerly I gave away the earth to Kaśyapas, he said to me, You must no longer stay in my dominions.
+
+In consonance with the words of my spiritual guide, ever since that time I have never spent three nights together on earth. Even this had been promised by me, O Kākutstha.
+
+Therefore, O hero, it behove you not to destroy my course, O descendant of Raghu.
+</details>
+
+<details><summary>Griffith</summary>
+
+Obedient to my guide's behest 
+On earth by night I never rest.
+
+My choice is made.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -802,6 +1314,33 @@ oh, Kakutstha Rama, as I made over this earth for Kashyapa, indeed... [1-76-14]
 
 “Fulfilling my preceptor’s command (_so ’haṃ guruvacaḥ kurvan_), I never spend a night upon the earth (_pṛthivyāṃ na vase niśām_); from that time onward, O Kākutstha, such was the pledge made by me to Kaśyapa (_tadāprabhṛti kākutstha kṛtā me kāśyapasya ha_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गुरुवचः काश्यपवचः । निशां रात्रिं न वसे । तडार्षः । तदा यदा दत्ता यदा च न वस्तव्यमित्युक्तम् । तदाप्रभृतीति शेषः । पृथिव्यां न वसे इत्यर्थः । यतो ह प्रसिद्धं काश्यपस्याग्रे प्रतिज्ञा कृता इति शेषः । पृथिव्यां रात्रौ न वसामीत्येवंरूपा प्रतिज्ञा कृता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+काश्यपायेत्यादि । यदाब्रवीत्तदाप्रभृति न वस इत्यन्वयः । गुरुवचः  
+काश्यपवचः । कुर्वन् परिपालयन् । कुत इत्यत्राह कृतेति । हिशब्दः प्रसिद्धौ  
+। यतः सर्वप्रसिद्धतया भूः काश्यपस्य स्वत्वेन कृता त्वद्विषये न  
+वत्स्यामीति प्रतिज्ञा च कृता, तस्मादित्यर्थः ॥ १।७६।१३,१४ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । हे काकुत्स्थ सः कश्यपेनोक्तो ऽगुरुवचः कुर्वन् सन् यदाप्रभृति मे  
+मया कश्यपस्य कृता कश्यपाय समर्पितेत्यर्थः इयं पृथिवीति शेषः तदाप्रभृति  
+अस्यां पृथिव्यां निशां न वसे वसामि ह प्रसिद्धमेतत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+( ब्रह्माण्डपुराणे ३४७ तमे ऽध्याये ऽतेषामनुमते कृत्वा कश्यपं गुरुमात्मनः । वाजिमेधं ततो राजन् आजहारऽ इति दर्शनात् काश्यपस्य स्वगुरुत्वेनाभिधानम्।)
+
+( ब्रह्माण्डपुराणादौ--"आहूय भूगुशार्दूलः सशैलवनकाननाम् । कश्यपाय ददौ सर्वामृते तं शैलमुत्तमम् । आत्मनः सन्निवासार्थ तं रामः पर्यकल्पयत् " इति दृश्यते । एतेन परशुरामः सर्वक्षत्रियविनाशपरिहाराय कश्यपेन निष्कासितः । अथापि स्वदेशे गमनागमनादिकं न प्रतिषिद्धावान् । यदाकदाचित् कार्यार्थंमत्रागतो ऽपि परशुरामः बहुदूरादपि प्रभाववशात् रात्रेः पूर्वं महेन्द्रं प्रति प्रतिनिवर्तमान आस । एतादृशगतिसामर्थ्यमेव ऽमनोजवं गमिष्यामिऽ इत्यनेन सूचितम् । एतदेव च गतिशब्देनास्मिन् प्रकरण उच्यत इति भाव्यम् ॥ )
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -811,6 +1350,25 @@ oh, Kakutstha Rama, as I made over this earth for Kashyapa, indeed... [1-76-14]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+With the speed of the mind shall I now wend my way to the Mahendra, best of hills.
+</details>
+
+<details><summary>Griffith</summary>
+
+I will not dim 
+Mine honour and be false to him.
+
+So, son of Raghu, leave me still 
+The power to wander where I will,
+
+And swifter than the thought my flight 
+Shall place me on Mahendra's height.
+
+My mansions of eternal joy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -862,6 +1420,26 @@ of cerebration to Mt. Mahendra, a par excellent mountain... [1-76-15]
 
 If Rāma’s arrow were to cripple his power of mind-swift travel (_ākāśagamanasādhanau pādau_), Paraśurāma could not return to Mount Mahendra before nightfall and would incur grave sin through the breach of his pledge (_pratijñāhānyā_, **Tilaka**) to Kaśyapa.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदेवमतस्तामिमामित्यादि । तां मद्गतिमाकाशगमनसाधनौ पादौ चेन्न हनिष्यसि, तदा मनोजवं पादमास्थाय काश्यपेन समुद्रेण च दत्तं महेन्द्रं गमिष्यामि । अन्यथा प्रतिज्ञाहान्या महत्संकटं स्यादिति भावः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । हे राघव हे राम तत्तस्माद्धेतो इमां कामचारां गतिं गमनं हन्तुं  
+त्वं नार्हसि अतः पर्वतोत्तमं महेन्द्रं मनोजवं यथा स्यात्तथा गमिष्यामि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यदेवमतो--यदीत्यादि । नार्हसि यदिइमां मद्गतिं च त्वं हन्तुन्नार्हसि--यदि नेच्छसीति यावत्, ततो मनोजवं पादमास्थाय महेन्द्रं पर्वतोत्तमं--केरळभूरूपं गमिष्यामि । स तु समुद्रान्मया ऽ ऽवासाय याचितः पश्चात् ॥ १५ ॥
+
+(१ तदिमां, तामिमां त्वं गतिंङ।ज)
+
+( महेन्द्रं मनोजवं यथा स्यात् तथा गमिष्यामिशि)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -879,6 +1457,16 @@ Asking Rāma to strike down his ascetic worlds instead, Paraśurāma recognizes 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Rāma, the regions I have conquered by my asceticism do you destroy with that foremost of arrows: let there be no delay about it.
+</details>
+
+<details><summary>Griffith</summary>
+
+By penance won, thou mayst destroy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -926,6 +1514,30 @@ arrow... let there be no time-lag... [1-76-16]
 
 **Tilaka** and **Govindarāja** explain the profound theology of Paraśurāma’s choice: by asking Rāma to destroy the celestial worlds won by his ritual and ascetic merit (_lokahananaṃ nāma lokadānapratibandhaḥ_), a liberated knower of truth (_tattvajñaḥ_) gladly surrenders enjoyment of lower heavens, which would only obstruct supreme liberation (_lokāvarodhaḥ sveṣṭa eveti darśitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तपसा यज्ञादिरूपेण । निर्जिता अर्जिताः । अत्र पुण्यार्जितलोकहननाभ्यनुज्ञया स्वस्य तत्त्वज्ञत्वं व्यङ्ग्यम् । रामस्य लोकदानप्रतिबन्धधियोः स्वातन्त्र्यदर्शनेन परेशत्वबोधनं च । पाद्मेऽपि- ऽशतयज्ञकृतं पुण्यं तदस्त्राय न्यवेदयत् । ऽ इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लोकहननं नाम लोकदानप्रतिबन्धः । मूर्तस्य वा अमूर्तस्य वा कार्यस्य  
+प्रतिहननमेव रामशरस्यापेक्षितमिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लोका इति । हे राम मया तपसैव निर्जिताः समर्जिता ये ऽप्रतिमा लोकाः तान्  
+शरमुख्येन जहि कालस्य पर्ययो विलम्बो मा भूत् । तुशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अतो ये लोका निर्जितास्ताञ्जहि ॥ १६ ॥
+
+(अत्र पुण्यर्जितलोकहननाभ्यनुज्ञया ऽस्य तत्त्ववित्त्वं व्यङ्ग्यम् । रामस्य लोकदानप्रतिबन्धयोः स्वातन्त्र्यदर्शनेन परेशत्वबोधनं चति। लोकहनननं नाम लोकदानप्रतिबन्धःगो।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -935,6 +1547,27 @@ arrow... let there be no time-lag... [1-76-16]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Even from your handing of this bow I know you to be the chief of the celestials even that eternal one, the slayer of Madhu. Hail to you,
+
+O vanquisher of foes!
+</details>
+
+<details><summary>Griffith</summary>
+
+My path to these thy shaft may stay. Now to the work! No more delay!
+
+I know thee Lord of Gods; I know 
+Thy changeless might laid Madhu low.
+
+All other hands would surely fail 
+To bend this bow. All hail! all hail!
+
+See! all the Gods have left the skies 
+To bend on thee their eager eyes,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -983,6 +1616,38 @@ Madhu, namely Vishnu, by the touch of your handling that bow... oh, enemy-inflam
 
 By Rāma’s effortless drawing of the Vaiṣṇava bow, Paraśurāma recognizes him as the eternal Lord of immortality (_utāmṛtatvasyeśānaḥ_, **Tilaka**), the changeless Viṣṇu who slew Madhu (_akṣayaṃ nirvikāraṃ madhuhantāram_, **Govindarāja**).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अक्षयमिति । अक्षयं निर्विकारम् । मधुहन्तारं विरोधिनिरसनशीलम् । अनेन "न  
+ब्रह्मा नेशानः" इति महोपनिषदुपबृंहिता । परामर्शात् ग्रहणात् ॥  
+१।७६।१७,१८ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अक्षय्यमिति । अस्य इतरदुरारोपणस्य धनुषः परामर्शादारोपणाद्धेतोः त्वामक्षय्यं केनापि क्षयं पराजयं नेतुमश्क्यम्, मधुहन्तारं पुरुषोत्तमं सुरोत्तमं देवदेवं जानामि निश्चिनोमि । (अक्षय्यमिति पाठः)
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्वं मया तत्त्वतो ज्ञातो ऽसीति बोधयन्नाह अक्षयमिति । न क्षयो विनाशः  
+आश्रितानां यस्मात् तं मधुहन्तारं मधुं दैत्यं हन्ति विष्णुना घातयति तं  
+विष्णोर्नियन्तारमित्यर्थः । किञ्च मधुहं मधौ चैत्रे जिहीते प्रादुर्भावं  
+प्राप्नोति तं तारं तारः प्रणवः अस्ति बोधकत्वेनास्येति तारः तं, किञ्च  
+तारं भवसागरपारकर्तारं सुरोत्तमं ब्रह्मादित्रिदेवेभ्यः श्रेष्ठं  
+दानिश्रेष्ठ वा त्वामहं जानामि अतो हे परन्तप अस्य वैष्णवस्य धनुषः  
+परामर्शात् ग्रहणसज्यीकरणार्षणादेः ते स्वस्त्यस्तु
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+(ऽउतामृतत्वस्येशानःऽ इति श्रुतिप्रसिद्धं ब्रह्मा त्वमित्याह--अक्षय्यमितिति।)
+
+(२ अक्षय्यंङ)
+
+(३ सुरोत्तमम्ङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -992,6 +1657,18 @@ By Rāma’s effortless drawing of the Vaiṣṇava bow, Paraśurāma recognizes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And all these celestials assembled are beholding you of unparalleled deeds, and without an antagonist in fight.
+</details>
+
+<details><summary>Griffith</summary>
+
+With whose achievements none compete. Whose arm in war no God can meet.
+
+No shame is mine.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1034,6 +1711,24 @@ airborne demon will let the cat out of the bag.
 
 “All these hosts of gods, assembled together (_ete suragaṇāḥ sarve ... samāgatāḥ_), are gazing upon you of peerless deeds (_tvām apratimakarmāṇam_), who are without a rival in battle (_apratidvandvam āhave_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यतः ऽउतामृतत्वस्येशानःऽ इति श्रुतिप्रसिद्धं ब्रह्मैव त्वमित्याह- अक्षय्यमिति । अक्षय्यमनाद्यन्तं केनापि पराजयं नेतुमशक्यं च । एवं निश्चये हेतुर्धनुष इत्यादि । अस्य वैष्णवस्येतरदुरारोपस्य । परामर्शो ग्रहणाकर्षणादि ।
+
+अप्रतिद्वंद्वं प्रतिभटरहितम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एत इति । समागताः एते सर्वे सुरगणाः अप्रतिमकर्माणमुपमारहितकर्मविशिष्टमत  
+एव आहवे अप्रतिद्वन्द्वं त्वां निरीक्षन्ते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आहवे अप्रतिद्वन्द्वं--अस्मद्रूपप्रतिभटरहितं सर्वदेवा निरीक्षन्ते--पश्यन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1043,6 +1738,19 @@ airborne demon will let the cat out of the bag.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O Kākutstha, neither ought I to be ashamed (because of this discomfiture); I have been baffled by the lord himself of the three worlds.
+
+And it behove, O Rāma to disengage this peerless shaft (from the bow), O you of noble vows; and on your shooting the shaft.
+</details>
+
+<details><summary>Griffith</summary>
+
+I ween, for thou, 
+Lord of the Worlds, hast dimmed my brow.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1097,6 +1805,27 @@ say that this is a disgrace to me... [1-76-19]
 
 **Tilaka** notes why Paraśurāma feels no shame in defeat: one feels shame when vanquished by another, not when a partial manifestation (_bhagavadaṃśaḥ_) has its energy reabsorbed by the full Supreme Lord (_svātmanāṃ māyayā tathākaraṇe_) so that Rāma may stand in full splendor to slay Rāvaṇa.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इयं त्वद्विषयेऽशक्तिर्व्रीडा व्रीडार्हा । तत्र हेतुस्त्वयेत्यादि । विमुखीकृतस्वतशक्तेः स्वस्मिन्योजनेनाशक्तः कृतः । एतेन स्वस्य भगवदंशत्वं रामस्य च पूर्णभगवदवतारत्वं सूचितम् । स्वातिरिक्तेन विमुखीकरणे हि व्रीडा न तु स्वात्मना मायया तथाकरणे इति भावः । एतद्व्यवहारप्रयोजनं च दयया दशरथादीन्प्रति स्वरूपबोधनं रामस्य पूर्णतेजोवत्त्वसंपादनं चेति भाति । वैष्णवतेजसोंऽशेनान्यत्र सत्त्वे रावणवधस्य दुष्करत्वात् । एतदर्थमेव रावणवधेच्छुदेवगन्धर्वादीनां द्रष्टुमागमनं पूर्वमुक्तम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नेति । यदहं पूर्वं तादृशः, त्रैलोक्यनाथेन त्वया विमुखीकृतः परिभूतः, इयं विमुखीकरणजन्या । व्रीडा लज्जा भवितुं नार्हति, स्वामिनः सकाशात् पराजयो न व्रीडामावहतीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । हे काकुत्स्थ इयं पराभूतिः मम व्रीडा तद्धेतुर्भवितुं नार्हति  
+यद्यस्माद्धेतोः त्रैलोक्यनाथेन सर्वस्वामिना त्वया अहं विमुखीकृतः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इयं त्वद्विषये अशक्तिः मम व्रीळाव्रीळावहा भवितुं नार्हति । कुत इत्यतः--त्वयेत्यादि । विराडादिपदत्रयनाथेनास्मदादेस्तथा तथा शक्तिप्रदेन ब्रह्मणा त्वया स्वयं दत्तशक्तेः पुनः स्वस्मिन्नेव संयोजनेन विमुस्वीकृतः--अशक्तः कृतः, कुष्णोनार्जुन इव, न तु अन्येन प्राकृतेन संसारजीवकोट्यन्तर्गतेन तदा किल व्रीळा । तत्तत्स्वामिना तत्तत्स्वे गृहीते तत्तन्न्यासरक्षिणां का व्रीळा इत्याशयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1106,6 +1835,11 @@ say that this is a disgrace to me... [1-76-19]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+I shall repair to that fore most of mountains, the Mahendra.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1143,6 +1877,31 @@ a point of no return for me..." So said Parashu Rama to Dasharatha Rama. [1-76-2
 
 “O Rāma of noble vows, release this peerless arrow (_śaram apratimaṃ rāma moktum arhasi suvrata_); upon the release of the arrow, I shall depart to Mahendra, the foremost of mountains (_śaramokṣe gamiṣyāmi mahendraṃ parvatottamam_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शरमोक्षे गमिष्यामि । पापस्य तपसा दग्धत्वात्पुण्यस्य च शरमोक्षेण फलप्रतिबन्धे जीवन्मुक्तो भूत्वा गमिष्यामीत्यर्थः । अनेन लोकावरोधः स्वेष्ट एवेति दर्शितम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+राममिति । आत्मगतिं यथा पूर्वं विहायसा शीघ्रगमनं गन्तव्यं माहेन्द्रं वा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शरमिति । हे राम हे सुव्रत अप्रतिममुपमारहितं शरं मोक्तुं त्वमर्हसि  
+शरमोक्षे सति पर्वतोत्तमं महेन्द्रमहं गमिष्ये
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अतो लोकेश्वरस्त्वं शरं मल्लोकप्रतिबन्धाय मोक्तुमर्हसि । शरमोक्षे सति दत्तशरगतिरहं १अप्रतिबद्धो महेन्द्रं गमिष्यामि ॥ २० ॥
+
+(पापस्य तपसा दग्धत्वात्, पुण्यस्य च शरमोक्षेण फलप्रतिबन्धे जीवन्मुक्तो भूत्वा गमिष्यामीत्यर्थःति।)
+
+(१ अप्रतिबन्धःग)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1160,6 +1919,34 @@ a point of no return for me..." So said Parashu Rama to Dasharatha Rama. [1-76-2
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+When Jamadagni’s son, Rāma, had said this, the puissant and graceful son of Daśaratha, had said this, the puissant and graceful son of Daśaratha shot that excellent arrow.
+</details>
+
+<details><summary>Griffith</summary>
+
+Now, pious Ráma, 'tis thy part 
+To shoot afar that glorious dart:
+
+I, when the fatal shaft is shot, 
+Will seek that hill and tarry not.'
+
+He ceased. The wondrous arrow flew, 
+And Jamadagni's offspring knew
+
+Those glorious worlds to him were barred, 
+Once gained by penance long and hard.
+
+Then straight the airy quarters cleared, 
+And the mid regions bright appeared,
+
+While Gods and saints unnumbered praised 
+Ráma, the mighty bow who raised.
+
+And Jamadagni's son, o'erawed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1210,6 +1997,23 @@ When Rāma, the son of Jamadagni, had spoken thus (_tathā bruvati rāme tu jām
 
 With his sins already burned away by austerity and the fruits of his ritual merit now blocked by Rāma’s arrow, Paraśurāma becomes a _jīvanmukta_ ready to abide in pure knowledge (_jīvanmukto bhūtvā gamiṣyāmi_, **Tilaka**). On _dṛśya_ in v. 22, all three commentators note the Ārṣa _lyap_ without a preverb for _dṛṣṭvā_.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने षट्सप्ततितमः सर्गः ॥ ७६ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां षट्सप्ततितमः सर्गः ॥ ७६ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तथेति । जामदग्न्ये रामे तथा ब्रुवति सत्येव प्रतापवान् श्रीमान् दाशरथिः  
+रामः उत्तमं शरं चिक्षेप
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1219,6 +2023,11 @@ With his sins already burned away by austerity and the fruits of his ritual meri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And witnessing the destruction by Rāma of his regions earned by his own austerities, Jamadagni’s son speedily started for that best of mountains, the Mahendra.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1268,6 +2077,28 @@ Rather, ready to depart... as he is given some more role-play in next verses.
 
 Beholding his own worlds earned by asceticism destroyed by Rāma (_sa hatān dṛśya rāmeṇa svāṃl lokāṃs tapasārjitān_), the son of Jamadagni swiftly departed to Mahendra, the foremost of mountains (_jāmadagnyo jagāmāśu mahendraṃ parvatottamam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दृश्य दृष्ट्वा ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । जामदग्न्यः स परशुरामः रामेण हतान् तपसार्जितान् लोकान् दृश्य  
+दृष्ट्वा पर्वतोत्तमं
+
+महेन्द्रमाशु जगाम
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स हतान् दृश्य रामेण स्वांल्लोकांस्तपसा ऽ ऽर्जितान् ।
+
+जामदग्न्यो जगामाशु महेन्द्रं पर्वतोत्तमम् ॥ २२ ॥
+
+सः--जामदग्न्यः शरक्षेपानंतरं तपसा ऽ ऽर्जितान् स्वान् लोकान् रामेण तेन शरेण हतान्--रुद्धान् दृश्य--दृष्ट्वा महेन्द्रं जगाम
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1277,6 +2108,16 @@ Beholding his own worlds earned by asceticism destroyed by Rāma (_sa hatān d�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then all the quarters became cleared of gloom; and the celestials and saints fell to extol Rāma when he had shot the arrow.
+</details>
+
+<details><summary>Griffith</summary>
+
+Extolled his name with highest laud,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1331,6 +2172,13 @@ Thereupon all the cardinal directions and intermediate quarters became free of d
 
 Once the arrow consumes Paraśurāma’s worlds and his wrathful challenge subsides, the gloom that had shrouded the quarters vanishes (_andhakārarahitāḥ sarvāḥ diśaḥ_, **Śiromaṇi**), and the gods and sages extol Śrī Rāma.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः परशुरामगमनानन्तरं वितिमिराः अन्धकाररहिताः सर्वाः दिशः  
+तथोपदिशश्च आसन्निति शेषः । अत एव मुदान्विताः सर्षिगणाः सुराः रामं  
+प्रशशंसुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1340,6 +2188,20 @@ Once the arrow consumes Paraśurāma’s worlds and his wrathful challenge subsi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And that lord, Jamadagni’s son Rāma, having gone round Rāma, the son of Daśaratha, and honoured (by all), set out (for his own quarters).
+</details>
+
+<details><summary>Griffith</summary>
+
+With reverent steps around him strode, 
+Then hastened on his airy road.
+
+Far from the sight of all he fled, 
+And rested on Mahendra's head.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1400,6 +2262,39 @@ Honored by Rāma, the son of Daśaratha (_rāmaṃ dāśarathiṃ rāmo jāmadag
 **76.24 (prapūjitaḥ & pradakṣiṇīkṛtya)**
 
 **Tilaka** explains the delicate protocol between the two Rāmas: Śrī Rāma first honors and bows to Paraśurāma as a Brāhmaṇa (_dāśarathinā brāhmaṇatvāt pūjito namaskṛtaś ca_), while Paraśurāma—knowing Rāma to be the Supreme Indwelling Lord, yet refraining from bodily prostration to a Kṣatriya—honors him by reverent circumambulation (_antaryāmitvena jñānāt pradakṣiṇakaraṇam_) before departing to his abode.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सति निर्वीर्यः स रामो राममुदैक्षत । उद्भूतविष्णुतेजस्कमपश्यदित्यर्थः ।  
+रामो दाशरथिना ब्राह्मणत्वात्पूजितो नमस्कृतश्च । ऽप्रशस्य हऽ इति पाठान्तरम् । दाशरथिं प्रदक्षिणीकृत्य । अन्तर्यामित्वेन ज्ञानात्प्रदक्षिणकरणं च क्षत्रियत्वाच्च तस्य प्रणत्य करणं कायेनेति बोध्यम् । आत्मगतिं तत्त्वज्ञानम् । स्वस्थानं जगामेत्यर्थः । प्रभुरिति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राममिति । ततः महेन्द्राचलप्राप्त्यनन्तरं प्रभुर्जामदग्न्यो रामः दाशरथिं  
+रामं प्रशस्य तद्दयालुत्वादिप्रशंसां कृत्वा प्रदक्षिणं प्रकृष्टा  
+सर्वोत्तमा दक्षिणा आत्मसमर्पणरूपा यस्मिन् तत् कर्म कृत्वा आत्मगतिमात्मनः  
+स्वस्य गतिं प्राप्य रघुनाथनियम्यत्वं जगाम प्राप
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+रामं दाशरथिं रामो जामदग्न्यः प्रशस्य च ।
+
+ततः प्रदक्षिणं कृत्वा जगामात्मगतिं प्रभुः ॥ २४ ॥
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे षट्सप्ततितमः सर्गः
+
+--
+
+रामं प्रदक्षिणं कृत्वेति । रामे सम्यक् समुत्पन्नब्रह्मबुद्धित्वादपेतबालक्षत्रियबुद्धित्वात्स्वयं ब्रह्मर्षिर्वृद्धो ऽपि सन् प्रदक्षिणादिकमकरोत् । आत्मगतिं--आत्मत्वेन गतिरात्मगतिः--रामः मदन्तर्यामी भगवान् आदिगुरुर्ब्रह्मैवेति तत्त्वज्ञानं प्राप्तवान् । आत्मगतिं--स्वस्थानं च जगामेत्यर्थः । प्रभुरिति । ब्रह्मज्ञत्वेन सर्वलोकप्रभुत्वम् । भार (२४) मानः सर्गः ॥ २४ ॥
+
+(१ दिशश्च विदिशङ।)
+
+(२ मुदान्विताःङ।ज)
+
+( अन्तर्यामित्वेन ज्ञानात् प्रदक्षिणकरणं, क्षत्रियत्वाच्च तस्य प्रणत्यकरणं कायेनेति बोध्यम्ति। । प्रकृष्टा--सर्वोत्तमा दक्षिणा--आत्मसमर्पणरूपा यस्मिन् तत् कर्म कृत्वाशि।)
 </details>
 </details>
 

@@ -49,6 +49,12 @@ When Rāma and Lakṣmaṇa fall motionless in the van of battle, Vibhīṣaṇa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The shades of falling night concealed 
+The carnage of the battle field,
+</details>
+
 <details><summary>मूलम्</summary>
 
 तयोस्तदासादितयो रणाग्रे  
@@ -88,6 +94,16 @@ of monkey-leaders fainted. Sugreeva, Nila, Angada and Jambavan could not underst
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 When those two [Rāma and Lakṣmaṇa] were thus struck down in the forefront of battle (_raṇāgre_), the army of the Vānara troop-leaders swooned away (_mumoha_), and Sugrīva, Nīla, Aṅgada, and Jāmbavān knew not what to do (_na cāpi kiṃcit pratipedire te_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तयो राघवयोः । रणाग्रे रणमुखे । सादितयोर्निषेष्टीकृतयोः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ब्रह्मास्त्रबन्धविमुक्तिश्चतुःसप्ततौ-तयोरित्यादिं सादितयोः अवसादितयोः । किंचिन्न प्रतिपेदिरे । मूढा बभूवुरित्यर्थः ॥ १-२ ॥
 </details>
 </details>
 
@@ -212,6 +228,16 @@ despondency now."
 
 “Fear not (_mā bhaiṣṭa_)! This is no time for despair (_nāsty atra viṣādakālaḥ_); for the two noble princes lie helpless and dejected only because, upholding the word of the Self-born [Brahmā] (_svayaṃbhuvo vākyam athodvahantau_), they have let themselves be brought low by Indrajit&#x27;s networks of missiles.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+२ ॥ तदेवाह—मा भैष्टेति । अत्रास्यामवस्थायां विषादकालो विषादावसरो नास्ति । कुतस्तत्राह—यदिरिति । यद्यस्मात्स्वयंभुवो वाक्यमुद्वहन्तौ तदाज्ञां परिपालयन्तौ, अतएव विवशावस्त्रप्रयोगप्रवृत्तिरहितौ । अथानन्तरं तस्मादेवेन्द्रजितासादिताविति यत्तस्माद्विषण्णावेव, न तु प्राणपीडावन्तौ, अतो माभैष्ट । यद्वा एताववशौ विषण्णाविति यत्तत्र विषये माभैष्ट । एतयोर्विषण्णयोरस्मान्को वा रक्षिष्यतीति शत्रुभ्यो भयं मा भूत् । अत्रैतद्विषये विषादकालो नास्ति । यद्यस्मात्स्वयंभुवो वाक्यं मन्त्ररूपमुद्वहन्तौ मानयन्ताविन्द्रजिदस्त्रजालैः सादितौ सादिताविव, यतो ब्रह्मसंमाननार्थं स्वयमेव पतिताविति माभैष्टेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आर्यपुत्रौ अवशौ विषण्णाविति यत् । अत्र विषादकालो नास्ति विषादहेतुकालो नास्ति । कुतः । स्वयम्भुवो वाक्यम् उद्वहन्तौ मानयन्तौ इन्द्रजिदस्रजालैः सादितौ सादिताविव वर्तमानाविति यत् । ततः । मा भैष्टेत्यर्थः ॥ ३–४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -273,6 +299,16 @@ in battle. This not a time for despondency here."
 
 “This supreme missile of Brahmā (_paramāstram brāhmam_), of unfailing might (_amoghavīryam_), was granted to him by the Self-born Lord; if the two royal princes have fallen in battle while honoring it (_tan mānayantāv yudhi_), what cause is there for despair at this hour?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३ ॥ राघवाभ्यां क्षन्तुं योग्यमस्त्रं रावणेरस्तीत्याह—तस्मै इति । कोऽत्र विषादकालः, न कोऽपि । क्षणानन्तरमुत्थास्यत इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तमेवार्थं विशयति-तस्मा इति ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -282,6 +318,12 @@ in battle. This not a time for despondency here."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Which, hearing each a blazing brand, 
+Hanúmán and Vibhíshan scanned,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -325,6 +367,16 @@ presided over by Brahma and hearing the words of Vibhishana, spoke the following
 
 Then the wise son of the Wind-god (_mārutiḥ_), Hanūmān, having likewise honored the missile of Brahmā (_brāhmam astraṃ mānayitvā_) and heard Vibhīṣaṇa&#x27;s words, spoke thus:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+४ ॥ मारुतिस्तदा विभीषणवचः श्रुत्वा तद्ब्राह्ममस्त्रं मानयित्वा सर्वेणाप्यनुसरणीयमेवेति पूजयित्वा विभीषणं प्रतीदमब्रवीत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मानयित्वा मुहूर्तमात्रं ब्रह्मास्त्रपरवशः स्थित्वा ॥ ६ – ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -334,6 +386,12 @@ Then the wise son of the Wind-god (_mārutiḥ_), Hanūmān, having likewise hon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Moving with slow and anxious tread 
+Among the dying and the dead.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -365,6 +423,11 @@ _________________
 
 “In this missile-smitten army (_asminn astrahate sainye_) of swift Vānaras, let the two of us console (_āśvāsayāvahe_) whoever still sustains his life-breaths (_yo yo dhārayate prāṇān_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+५ ॥ अस्त्रहते ब्रह्मास्त्रहते । आश्वासयावहे । विचार्येति शेषः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -382,6 +445,12 @@ Searching the blood-drenched battlefield by torchlight at night, Hanūmān and V
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sad was the scene of slaughter shown 
+Where'er the torches' light was thrown.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -419,6 +488,11 @@ roamed about in the battle-front, with torches in their hands.
 
 At that time in the night (_tadā rātrau_), those two heroes—Hanūmān and the foremost of Rākṣasas [Vibhīṣaṇa]—roamed together over the forefront of the battlefield (_raṇaśīrṣe viceratuḥ_) with torches in their hands (_ulkāhastau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+६ ॥ तदा रात्रावित्यनेन सप्तम्यां रात्रावयम्प्रप्रयोग इति सूचितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -430,6 +504,18 @@ At that time in the night (_tadā rātrau_), those two heroes—Hanūmān and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Here mountain forma of Vánars lay 
+Whose heads and limbs were lopped away
+
+Arms legs and fingers strewed the ground, 
+And severed heads lay thick around.
+
+The earth was moist with sanguine streams, 
+And sighs were heard and groans and screams.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -489,6 +575,16 @@ flaming weapons fallen around.
 
 **9:** —they beheld the earth covered over with fallen, mountain-like Vānaras (_patitaiḥ parvatākārair vānaraiḥ_) and strewn with fallen, blazing weapons (_śastraiś ca patitair dīptaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+७ ॥ प्रस्रवद्भिः । मूत्रमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भिन्नलाङ्गूलेत्यादिश्लोकद्वयमेकान्वयम् ॥ स्रवद्भिः मूत्रयद्भिः ॥ ९-१० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -500,6 +596,18 @@ flaming weapons fallen around.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There lay Sugríva still and cold, 
+There Angad, once so brave and bold.
+
+There Jámbaván his might reposed, 
+There Vegadars'í's eyes were closed;
+
+There in the dust was Nala's pride, 
+And Dwivid lay by Mainda's side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -558,6 +666,11 @@ the battle-field.
 
 **11:** —Mainda, Nala, Jyotirmukha, and the Vānara Dvivida: Vibhīṣaṇa and Hanūmān beheld them struck down in battle (_dadṛśāte hatān raṇe_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुग्रीवमित्यादिश्लोकद्वयमेकान्वयम् ॥ आहुक इति कश्चिद्यूथपः । गवाक्षं च सुषेणं च वेगदर्शिनमाहुकमिति पाठः । हतान् हतप्रायान् । प्रहृतानिति वा ॥ ११-१२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -567,6 +680,12 @@ the battle-field.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where'er they looked the ensanguined plain 
+Was strewn with myriads of the slain;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -611,6 +730,16 @@ six Ghatikas (or two hours and twenty four minutes) each. They were known by the
 
 Sixty-seven crores (_saptaṣaṣṭiḥ koṭyaḥ_) of swift Vānaras had been struck down in the fifth and final division of the day (_ahnaḥ pañcamaśeṣeṇa_) by the [missile] beloved of the Self-born [Brahmā] (_vallabhena svayaṃbhuvaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पञ्चमश्चासौ शेषो भागश्च तेनः प्रातःसंगवमध्याह्नापराह्णसायाह्नेषु षड्घटिकात्मकेषु पञ्चमेन सायाह्नेनेत्यर्थः । चतुर्भिर्भागैश्च ब्रह्मास्त्रसाधनमिति बोध्यम् । सप्तषष्टिकोटिवानरहनने सामर्थ्यमाह—वल्लभेन स्वयंभुव इति । स्वयंभूवल्लभेन ब्रह्मास्त्रेणापरिमितप्राणिहननसमर्थेन हतमिति भगवद्भवमेवैतदिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वानराणां यूथपवानराणामित्यर्थः । सुग्रीवाङ्गदादिभिः सह पाठात् ॥ अह्नः पञ्चमशेषेण पञ्चमभागेन । प्रातः सङ्गवमध्याह्नापराह्नसायाह्नसंज्ञाः षण्नाडिकात्मकाः अन्हः पञ्च भागाः सन्ति । तेषु पञ्चमेन सायाह्नसंज्ञेन नाडीषटेक्तेनेत्यर्थः । स्वयम्भुवो वल्लभेन इन्द्रं जिता । ब्रह्मास्त्रेण वा ॥ १३ – १६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -628,6 +757,15 @@ Seeking out the aged Jāmbavān where he lies pierced like a dying fire, Vibhī�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They sought with keenly searching eyes 
+King Jámbaván supremely wise.
+
+His strength had failed by slow decay, 
+And pierced with countless shafts he lay.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -674,6 +812,11 @@ terrific army (wounded by the arrows) which appeared like the tide of an ocean.
 
 Beholding that dreadful army, vast as the billows of the ocean (_sāgaraughanibham_), tormented by arrows (_bāṇārditam_), Hanūmān together with Vibhīṣaṇa searched specifically for Jāmbavān—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मार्गते । विशिष्येत्यर्थः । तस्य बहुज्ञत्वादुपायप्रश्नार्थमिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -685,6 +828,12 @@ Beholding that dreadful army, vast as the billows of the ocean (_sāgaraughanibh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They saw, and hastened to his side, 
+And thus the sage Vibhíshan cried:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -730,6 +879,11 @@ like an extinguishing fire, Vibhishana approached him and spoke as follows:
 
 **15:** Seeing him and approaching close (_samabhisaṃkramya_), the scion of Pulastya [Vibhīṣaṇa] spoke these words: “O noble sir (_ārya_), I trust your life-breaths have not been destroyed by these sharp arrows (_kaccin na prāṇā dhvaṃsitās tava_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वभावजरया युक्तं वयःस्वभावाज्रया वलीपालितादिना युक्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -739,6 +893,15 @@ like an extinguishing fire, Vibhishana approached him and spoke as follows:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Thee, monarch of the bears, we seek: 
+Speak if thou yet art living, speak.'
+
+Slow came the aged chief's reply; 
+Scarce could he say with many a sigh:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -774,6 +937,16 @@ difficulty.
 
 Hearing Vibhīṣaṇa&#x27;s words, Jāmbavān, the bull among bears (_ṛkṣapuṅgavaḥ_), uttering his speech with great difficulty (_kṛcchrād abhyudgiran vākyam_), spoke these words:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कृच्छ्राद्वाक्यं प्रत्युत्तरं वाक्यमभ्युद्गिरन्नुच्चारयन् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वाक्यं वाक्योपयोगि स्वरम् ॥ १७-१८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -783,6 +956,14 @@ Hearing Vibhīṣaṇa&#x27;s words, Jāmbavān, the bull among bears (_ṛkṣa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Torn with keen shafts which pierce each limb, 
+My strength is gone, my sight is dim;
+
+Yet though I scarce can raise mine eyes. Thy voice. O chief. I recognize.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -884,6 +1065,16 @@ where nearby?"
 
 “O faithful one (_suvrata_), does Hanūmān, the foremost of Vānaras—through whom Añjanā is blessed with a noble son (_añjanā suprajā yena_) and Mātariśvā [the Wind-god] as well—still sustain his life-breaths (_prāṇān dhārayate kvacit_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+येनाञ्जना देवी सुप्रजाः सुपुत्रवती ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धारयत इत्यत्र काकुः । किं धारयत इत्यर्थः ॥ १९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -901,6 +1092,18 @@ Asked by Vibhīṣaṇa why he inquires after Hanūmān before Rāma, Lakṣma�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O, while these ears can hear thee, say, 
+Has Hanumán survived this day?'
+
+'Why ask,' Vibhíshan cried,' for one 
+Of lower rank, the Wind-God's son?
+
+Hast thou forgotten, first in place, 
+The princely chief of Raghu's race?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -939,6 +1142,11 @@ enquire about Hanuman, passing over the venerable sons of Dasaratha?"
 
 Hearing Jāmbavān&#x27;s words, Vibhīṣaṇa spoke thus: “Passing over the two noble princes (_āryaputrāv atikramya_), why do you ask after Māruti (_kasmāt pṛcchasi mārutim_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आर्यपुत्रौ राघवौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -948,6 +1156,12 @@ Hearing Jāmbavān&#x27;s words, Vibhīṣaṇa spoke thus: “Passing over the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Can King Sugríva claim no care, 
+And Angad, his imperial heir?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -996,6 +1210,12 @@ being shown towards Sugreeva or Angada or even Rama."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'Yea, dearer than my noblest friends 
+Is he on whom our hope depends.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विभीषणवचः श्रुत्वा जाम्बवान् वाक्यमब्रवीत् ।  
@@ -1039,6 +1259,11 @@ demons! Listen to me, why I am enquiring about Hanuma."
 
 Hearing Vibhīṣaṇa&#x27;s words, Jāmbavān spoke these words: “Hear, O tiger among Nairṛtas (_nairṛtaśārdūla_), why I ask after Māruti:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+श्रुतेत्यादिलोकद्वयमेकं वाक्यम् ॥ २० – २४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1048,6 +1273,15 @@ Hearing Vibhīṣaṇa&#x27;s words, Jāmbavān spoke these words: “Hear, O ti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For if the Wind-God's son survive, 
+All we though dead are yet alive.
+
+But if his precious life be fled 
+Though living still we are but dead:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1095,6 +1329,11 @@ other hand, if Hanuma has given up is life, we are all dead, even though living.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+He is our hope and sure relief.'
+</details>
+
 <details><summary>मूलम्</summary>
 
 धरते मारुतिस्तात मारुतप्रतिमो यदि ।  
@@ -1140,6 +1379,11 @@ survives; then there is a hope for all of us to survive.'
 
 “If Māruti, who equals the wind in speed (_mārutapratimaḥ_) and Vaiśvānara [Agni] in valor (_vaiśvānarasamo vīrye_), still lives, O dear friend (_tāta_), then there remains hope of life (_jīvitāśā tato bhavet_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जीविताशा ततो भवेत् । जीवनहेतोस्तत एव लाभसंभवादिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1149,6 +1393,11 @@ survives; then there is a hope for all of us to survive.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus slowly spoke the aged chief:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1189,6 +1438,11 @@ salutation, by grasping the feet of Jambavan with modesty.
 
 Then, approaching the aged [bear] and clasping Jāmbavān&#x27;s feet (_gṛhya jāmbavataḥ pādau_), Hanūmān, the son of the Wind-god, saluted him with humility (_vinayenābhyavādayat_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मारुतात्मजः हनुमान् वृद्धं जाम्बवन्तं उपागम्य । नियमे न श्रोत्रहस्तसंस्पर्शव्यत्यस्तहस्तत्वादिरूपेण सह । जाम्बवतः पादौ गृह्य गृहीत्वा अभ्यवादयत् । स्वनामोच्चारणपूर्वकं युगपत्पादावगृह्णादित्यर्थः ॥ २५ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1206,6 +1460,14 @@ Feeling reborn upon hearing Hanūmān's greeting, Jāmbavān bids him leap acros
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then to his side Hanúmán came, 
+And with low reverence named his name. [^gr6_6_74_p1_n1]
+
+[^gr6_6_74_p1_n1]: In such cases as this I am not careful to reproduce the numbers of the poet, which in the text which I follow are 670,000,000; the Bengal recension being content with thirty million less.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1248,6 +1510,16 @@ senses, considered himself as though born again.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing Hanūmān&#x27;s greeting, the bull among bears (_ṛkṣapuṅgavaḥ_), though his senses were racked with pain (_vivyathitendriyaḥ_), deemed himself as if reborn (_punarjātam ivātmānam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विव्यथितेन्द्रियो विशेषेण व्यथितानीन्द्रियाणि यस्य सः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वाक्यं हनुमानहमस्मीत्यभिवादनवाक्यं । तथा व्यथितेन्द्रियोपि हनुमतो वाक्यं श्रुत्वा ऋक्षपुङ्गवः जाम्बवान् आत्मानं पुनर्जातं मन्यते स्मेति संबन्धः ॥ २६ – २७ ॥
 </details>
 </details>
 
@@ -1347,6 +1619,16 @@ do it."
 
 “No other is sufficient in valor (_nānyo vikramaparyāptaḥ_), and you are their supreme friend (_paramaḥ sakhā_); this is the hour for your prowess (_tvatparākramakālo &#x27;yam_)—I see no other at all.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विक्रमपर्याप्तः पर्याप्तविक्रमः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विक्रमपर्याप्तः पर्याप्त विक्रमः । विक्रमपूर्ण इति यावत् । अन्यं पराक्रमितारम् ॥ २८-२९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1356,6 +1638,24 @@ do it."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Cheered by the face he longed to view 
+The wounded chieftain lived anew.
+
+'Go forth,' he cried, 'O strong and brave, 
+And in their woe the Vánars save.
+
+'No might but thine, supremely great, 
+May help us in our lost estate,
+
+The trembling bears and Vánars cheer, 
+Calm their sad hearts, dispel their fear.
+
+Save Raghu's noble sons, and heal 
+The deep wounds of the winged steel.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1393,6 +1693,11 @@ from their arrow-wounds."
 
 “Gladden the hosts of the bear and Vānara heroes (_ṛkṣavānaravīrāṇām anīkāni_), and rid of their arrow-shafts (_viśalyau kuru_) these two prostrated princes, Rāma and Lakṣmaṇa!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सादितौ पीडितौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1402,6 +1707,12 @@ from their arrow-wounds."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+High o'er the waters of the sea 
+To far Himálaya's summits flee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1439,6 +1750,16 @@ higher and higher over the large ocean."
 
 “Traversing the supreme sky-path (_paramam adhvānam_) high above the ocean (_upary upari sāgaram_), O Hanūmān, you must go to Himavān, the foremost of mountains (_nagaśreṣṭham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सागरमित्युपरियोगे षष्ठ्यर्थे द्वितीया ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परमं दीर्घं । उपर्युपरिसागरं सागरस्य समीपोपरि प्रदेशे । उपर्यध्यधसः सामीप्ये इति सामीप्ये द्विवचनं । धिगुपर्यादिषु त्रिषु द्वितीया इति द्वितीया ॥ ३० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1448,6 +1769,12 @@ higher and higher over the large ocean."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Kailása there wilt thou behold, 
+Aud Rishabh, with his peaks of gold.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1492,6 +1819,16 @@ excellent mountain and the very much powerful peak of Kailasa, with a golden hue
 
 “Then, O destroyer of foes (_ariniṣūdana_), you shall behold the golden, lofty Ṛṣabha (_kāñcanam atyuccam ṛṣabham_), the best of mountains, and the peak of Kailāsa (_kailāsaśikharaṃ cātra_) as well.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+काञ्चनं स्वर्णमयम् । अत्युग्रंसिंहादिभिर्दुष्प्रवेशम् । ऋषभं तदाख्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऋषभं ऋषभाख्यं । पर्वतोत्तमं शिखरमित्यर्थः ॥ ३१ – ३२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1509,6 +1846,12 @@ Instructed by Jāmbavān to fetch the four luminous herbs—Mṛtasañjīvanī, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Between them see a mountain rise 
+Whose splendour will enchant thine eyes;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1553,6 +1896,11 @@ unequally brilliant herbal mountain, containing all kinds of herbs."
 
 “Between those two peaks (_tayoḥ śikharayor madhye_), O hero, you shall behold the blazing Herb Mountain (_oṣadhiparvatam_), of peerless radiance (_atulaprabham_) and endowed with every healing plant (_sarvauṣadhiyutam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तयोः शिखरयोः । ऋषभकैलासशिखरयोरित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1562,6 +1910,18 @@ unequally brilliant herbal mountain, containing all kinds of herbs."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His sides are clothed above, below, 
+With all the rarest herbs that grow.
+
+Upon that mountain's lofty crest 
+Four plants, of sovereign powers possessed,
+
+Spring from the soil, and flashing there 
+Shed radiance through the neighbouring air.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1609,6 +1969,11 @@ herbs. You can see them, illuminating the ten quarters."
 
 “Growing upon its summit (_tasya mūrdhni sambhavāḥ_), O tiger among Vānaras, you shall behold four luminous herbs (_catasro &#x27;ṣadhayo dīptāḥ_) illuminating the ten directions (_dīpayantīr diśo daśa_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ओषधयो दीप्ताः । दीप्ता ओषधीरित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1618,6 +1983,15 @@ herbs. You can see them, illuminating the ten quarters."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+One draws the shaft: one brings again 
+The breath of life to warm the slain;
+
+One heals each wound; one gives anew 
+To faded cheeks their wonted hue.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1668,6 +2042,16 @@ of joining severed limbs or fractured bone)."
 
 “Namely, the _Mṛtasañjīvanī_ [reviver of the dead], the _Viśalyakaraṇī_ [extractor of arrows], the _Suvarṇakaraṇī_ [restorer of fair complexion], and the great herb _Saṃdhānī_ [knitter of severed limbs].
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुवर्ण-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्येत्यादिश्लोकत्रयमेकान्वयम् ॥ ओषधयः ओषधीः । दीपयन्त्यः दीपयन्तीः । व्यत्ययेन द्वितीयार्थे प्रथमा । मृतं सञ्जीवयतीति मृतसञ्जीवनी । जीवनानन्तरं संचारक्षमतायै विशल्यं करोतीति विशल्यकरणी । विशल्ये कृते त्वचः सन्धानं करोतीति सन्धानकरणी । ततो व्रणकृतवैवर्ण्यं विहाय प्रदेशान्तरसावर्ण्यं करोतीति सावर्ण्यकरणी ॥ ३३-३५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1677,6 +2061,12 @@ of joining severed limbs or fractured bone)."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Fly, chieftain, to that mountain's brow 
+And bring those herbs to save us now.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1720,6 +2110,13 @@ monkeys, by injecting lives into them."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Taking all of those, O Hanūmān, you must return swiftly (_kṣipram āgantum arhasi_); comfort the monkeys by uniting them with their life-breaths (_prāṇair yojya_), O son of the Wind-god (_gandhavahātmaja_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ददृशाते हतान्नरणे । हतप्रायानित्यर्थः ।  
+१९ ॥ आर्य जाम्बवन् ।  
+प्राणैर्योजयित्वाश्वासयेत्यन्वयः ।
 </details>
 </details>
 
@@ -1774,6 +2171,16 @@ strength, as the ocean gets animated with the force of the wind.
 
 Hearing Jāmbavān&#x27;s words, Hanūmān, the son of the Wind-god, was filled with surges of strength (_āpūryata baloddharṣaiḥ_), like the ocean swelling with the blasts of the wind (_vāyuvegair ivārṇavaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बलोद्धर्षैर्बलोद्रेकैः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बलोद्धर्षैः बलोत्कर्षैः । आपूर्यत पूर्णाभूत् ॥ ३६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1825,6 +2232,16 @@ Standing on the summit of Trikuta mountain and pressing the foremost of mountain
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Standing upon the crest of the mountain slope (_parvatataṭāgrasthaḥ_) and pressing down that best of mountains (_pīḍayan parvatottamam_), the heroic Hanūmān appeared like a second mountain (_dvitīya iva parvataḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पर्वततटाग्रस्थस्त्रिकूटशिखरस्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पर्वततटाग्रस्थः त्रिकूटशिखरस्थः । पर्वतोत्तमं त्रिकूटम् ॥ ३७ ॥
 </details>
 </details>
 
@@ -1889,6 +2306,11 @@ bear its weight and sank.
 
 Shattered by the monkey&#x27;s feet (_haripādavinirbhagnaḥ_), that mountain sank down (_niṣasāda_); sorely pressed (_bhṛśanipīḍitaḥ_), it could not bear its own bulk (_na śaśāka tadātmānaṃ voḍhum_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हरिपादविनिर्भग्नस्तत्पादभाराक्रान्तः । निषसाद निविष्टोऽभूत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1936,6 +2358,18 @@ due to rapidity of Hanuma. Its peaks also got broken.
 
 Its trees crashed to the ground (_tasya petur nagā bhūmau_) and burst into flame from the monkey&#x27;s impetuous force (_harivegāc ca jajvaluḥ_); and the peaks of that mountain, pressed down by Hanūmān, were scattered about (_vyakīryanta_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हरिवेगाद्धनूमत उत्पतनवेगात् । नगा वृक्षाः पेतुः परस्परसंघर्षजाग्निवशतो जज्वलुश्च ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हरीति । हरिः हनुमान् ॥ ३८ ॥
+
+तस्य त्रिकूटस्य । नगाः वृक्षाः । हरिवेगात् हनुमतो हिमवदुत्तरप्रदेशस्थौ -षधिपर्वतपर्यन्तगमनोचितशक्त्यास्थानवेगात् । जज्वलुश्च । वेगोद्धर्षजवह्निनेत्यर्थः पीडितस्य पर्वतस्येति शेषः ॥ ३९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1982,6 +2416,16 @@ while being pressed severely by Hanuma, as the trees standing on it and the rock
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 While that foremost of mountains was being sorely pressed (_tasmin sampīḍyamāne tu_) and its trees and rocky plateaus were being shattered (_bhagnadrumaśilātale_), the Vānaras could not keep their footing on the reeling mountain (_ghūrṇamāne nagottame_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्मिंस्त्रिकूटपर्वते घूर्णमाने नगोत्तमे वानराः स्थातुं न शेकुः । त्रिकूटस्यैव युद्धभूमित्वात्तच्छिखरस्यैव च लङ्कत्वात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न शेकुरिति । त्रिकूटतटस्य युद्धरङ्गत्वात् । घूर्णमाने कम्पमाने ॥ ४० ॥
 </details>
 </details>
 
@@ -2034,6 +2478,16 @@ houses and town-gates were shattered, appeared as though dancing at night.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With its great gates swaying (_ghūrṇitamahādvārā_) and its mansions and gate-towers shattered (_prabhagnagṛhagopurā_), terror-stricken Laṅkā seemed to dance in the night (_pranṛttevābhavat tadā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अत एव सा घूर्णितत्यनेन लङ्काक्षोभ उच्यते । प्रनृत्तेव प्रवृत्तनृत्तेव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रनृत्तेवाभवत् त्रिकूटाग्रनिर्मितत्वात्तस्याः ॥ ४१-४२ ॥
 </details>
 </details>
 
@@ -2117,6 +2571,11 @@ Resembling a mountain himself (_pṛthivīdharasaṃkāśaḥ_), the son of the 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 From there the monkey then ascended Mount Malaya (_āruroha tadā tasmād dharir malayaparvatam_), which resembled Meru and Mandara and abounded in manifold mountain streams (_nānāprasravaṇākulam_)—
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आरुरोहेत्यादिश्लोकत्रयमेकान्वयम् ॥ मलयपर्वतमित्यत्र लङ्कामलय उच्यते ॥ ४३ – ४६ ॥
 </details>
 </details>
 
@@ -2304,6 +2763,16 @@ like a submarine fire and frightening the demons, Hanuma roared loudly.
 
 Pressing down the mountain with his two feet (_padbhyāṃ tu śailam āpīḍya_) and opening wide his mouth like the submarine mare-fire (_vaḍavāmukhavan mukham vivṛtya_), he roared fiercely at the top of his voice (_ugraṃ nanādoccaiḥ_), terrifying the night-stalkers (_trāsayan rajanīcarān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वडवामुखवज्ज्वल्यमानं मुखं विवृत्य व्यादाय राक्षसांस्त्रासयन्सुमुच्चैर्ननाद । यावदोषध्यानयनं तावद्रक्षोनिर्गमो मा भूदिति तेषां त्रासार्थं ननादेति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्रासयन् त्रासनार्थं ननाद । लक्षणहेत्वोः – इति शतृप्रत्ययः । स्वागमनपर्यन्तं राक्षसनिर्गमनं मा भूदिति तेषां त्रासनार्थं ननादेति भावः । इवशब्दो वाक्यालंकारे ॥ ४७-४८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2412,6 +2881,11 @@ the ocean, made up his mind to embark on a prime act for the sake of Rama.
 
 Having bowed in homage to the Ocean (_namaskṛtvā samudrāya_), Māruti of dreadful prowess, the scorcher of foes (_paraṃtapaḥ_), resolved upon that supreme deed for Rāghava&#x27;s sake (_rāghavārthe paraṃ karma samīhata_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नमस्कृत्वाथ रामायेति अयं प्रारीप्सितकर्मसमाप्तये सम्यगिष्टदेवतानमस्कारः ॥ ४९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2486,6 +2960,16 @@ a head long speed.
 
 Raising his serpent-like tail (_puccham udyamya bhujaṅgakalpam_), arching his back (_vinamya pṛṣṭham_), contracting his ears (_śravaṇe nikucya_), and opening wide his mouth like the submarine mare-fire, that hero of fierce velocity sprang into the sky (_āpupluve vyomni_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सपुच्छमित्यनेन जातिवर्णनम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स पुच्छमिति पुच्छोद्यमनेनोत्साहातिरेक उक्तः । पृष्ठविनमनेनाकाशगमनानुकूल -प्राणवायुनिरोध उक्तः । श्रवणनिकुञ्चनेन बलोद्दीपनं । मुखव्यादानेनाभिनिवेशः ॥ ५० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2552,6 +3036,16 @@ water when their speed diminished.
 
 By his impetuous force (_tarasā_) he swept along clumps of trees (_vṛkṣakhaṇḍān_), crags, boulders, and wild monkeys (_prākṛtavānarāṃś ca_); lifted and propelled by the blast of his arms and thighs (_bāhūruvegodgatasampraṇunnāḥ_), they fell into the sea once their momentum was spent (_kṣīṇavegāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्राकृतवानरांस्त्रिकूटवने नित्यवासानाकृतवानरान् । ते क्षीणवेगा अनुगतवृक्षखण्डादयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्राकृतवानरान् त्रिकूटवननित्यवासिनः । आजहार उज्जहार । अस्यैवानुवादो बाह्निति । बाहूरुवेगोद्धतसंप्रणुन्नाः बाहूर्वोर्वेगेन उद्धताः उन्मूलिताः संप्रणुन्नाः प्रेरिताः । क्षीणवेगाः क्रमेण क्षीण वेगाः सन्तः ॥ ५१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2613,6 +3107,11 @@ as though he was drawing away the four quarters.
 
 Stretching forth his two arms that resembled the coils of a great serpent (_uragabhogakalpau bhujau_), the son of the Wind-god, matching the foe of serpents [Garuḍa] in valor (_bhujaṃgārinikāśavīryaḥ_), sped toward the mountain, the foremost king of mountains (_śailaṃ nagarājam agryam_), as if drawing the directions toward himself (_diśaḥ prakarṣann iva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भुजंगारिर्गरुडः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2624,6 +3123,12 @@ Stretching forth his two arms that resembled the coils of a great serpent (_urag
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Hanúmán heard, and springing through 
+The air like Vishnu's discus flew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2685,6 +3190,18 @@ Gazing down upon the ocean with its garlands of whirling waves (_ghūrṇitavīc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The sea was passed: beneath him, gay 
+With bright-winged birds, the mountains lay,
+
+And brook and lake and lonely glen, 
+And fertile lands with toiling men.
+
+On, on he sped: before him rose 
+The mansion of perennial snows.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स पर्वतान् पक्षिगणान् सरांसि  
@@ -2734,6 +3251,16 @@ Himalayas.
 
 Beholding mountains, flocks of birds, lakes, rivers, pools, noble cities, and flourishing lands (_sphītāñ janāṃs tān api_), he sped on swiftly, matching his father [Vāyu] in velocity (_pitṛtulyavegaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जनाञ्जनपदान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जनान्तान् जनपदान् ॥ ५४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2782,6 +3309,11 @@ gone, swiftly rushed, taking recourse to the orbit of the sun.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Betaking himself to the path of the sun (_ādityapatham āśritya_), that tireless hero Hanūmān (_sa gataśramaḥ_), equal to his father in prowess (_pitus tulyaparākramaḥ_), sped swiftly on.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्वमुपर्युपरिसागरमित्युक्त्या आदित्यपथं आकाशम् ॥ ५५-५६ ॥
 </details>
 </details>
 
@@ -2895,6 +3427,16 @@ suddenly saw Mount Himalaya too.
 
 Remembering Jāmbavān&#x27;s words (_smarañ jāmbavato vākyam_), that great monkey Māruti of dreadful prowess suddenly beheld Himavān (_dadarśa sahasā cāpi himavantam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्मरञ्जाम्बवतो वाक्यम् । तद्वाक्यस्मरणं वेगवशादोषध्यादिपर्वतमतीत्य गमननिवृत्त्यर्थम् ॥ ५२
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्मरन् जाम्बवत इति जाम्बवद्वाक्यस्मरणं औषधिपर्वतमतीत्य वेगातिशयेनान्यत्र गमननिवृत्त्यर्थं । वातरंहसा । उपलक्षित इति शेषः ॥ ५७–५९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2905,6 +3447,15 @@ Remembering Jāmbavān&#x27;s words (_smarañ jāmbavato vākyam_), that great m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There soared the glorious peaks as fair 
+As white clouds in the summer air.
+
+Here, bursting from the leafy shade, 
+In thunder leapt the wild cascade.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2965,6 +3516,12 @@ He reached that foremost of mountains (_agamat parvatottamam_), which was furnis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+He looked on many a pure retreat 
+Dear to the Gods' and sages' feet:
+</details>
+
 <details><summary>मूलम्</summary>
 
 स तं समासाद्य महानगेन्द्र-  
@@ -3024,6 +3581,15 @@ Having reached that great king of mountains with its towering, supreme golden pe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The spot where Brahmá dwells apart, 
+The place whence Rudra launched his dart;
+
+Vishnu's high seat and Indra's home, 
+And slopes where Yama's servants roam.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स ब्रह्मकोशं रजतालयं च  
@@ -3068,6 +3634,11 @@ Brahma's head fell down, the sun-god and Kimkaras.
 
 He beheld Brahmā&#x27;s treasury (_brahmakośam_), the silver abode [Kailāsa] (_rajatālayam_), Śakra&#x27;s abode, the site where Rudra loosed his arrow (_rudraśarapramokṣam_), the shrine of Hayānana [Hayagrīva], the blazing head of Brahmā (_brahmaśiraś ca dīptam_), and the attendants of Vaivasvata [Yama].
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दृष्टानामाश्रमाणां नामान्यनुक्रामति स ब्रह्मकोशमित्यादिना ॥ ब्रह्मणश्चतुर्मुखस्य कोशो गृहं । कोशोस्त्री कुङ्मलेर्थौघे गुह्यदेशेण्डशीर्षयोः । गृहे देहे पुस्तकौघपेट्यामसिपिधानके इति रत्नमाला । रजतालयं कैलासं । शक्रस्य इन्द्रस्य । स्थानं आश्रमस्थानं । रुद्रशराः प्रमोक्ष्यन्ते लीलार्थं यस्मिन् तद्रुद्रशरप्रमोक्षं स्थानं । हयाननं हयग्रीवाराधनस्थानं । ब्रह्मशिरः रुद्रनिकृत्तब्रह्मशिरः प्रक्षेपस्थानं । वैवस्वतकिङ्करान् विवस्वत्संबन्धिकिङ्करान् । ग्रामण्यादीन् मासान्तपरिचारकान् विश्रमार्थमत्र स्थितान् ॥ ६० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3079,6 +3650,12 @@ He beheld Brahmā&#x27;s treasury (_brahmakośam_), the silver abode [Kailāsa] 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There was Kuvera's bright abode; 
+There Brahma's mystic weapon glowed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3145,6 +3722,25 @@ having been struck by the missile."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 He beheld the abode of Fire (_vahnyālayam_), the sun-bright abode of Vaiśravaṇa [Kubera] (_vaiśravaṇālayaṃ ca sūryaprabham_), the binding-place of the Sun (_sūryanibandhanaṃ ca_), the abode of Brahmā, the bow of Śaṅkara (_śaṅkarakārmukaṃ ca_), and the navel of the Earth (_nābhiṃ ca vasundharāyāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+करणीं स्वर्णसमानवर्णस्य देहादेः करणीम् । ऽसवर्ण-ऽइति पाठे पूर्ववर्णसमानवर्णकरणीमित्यर्थः । संधानीं छिन्नशिरःकबन्द्ययोरपि यथापूर्वं नाडीसंधानकरणीम् ।  
+४३ ॥ समीहत चिन्तितवान् ।  
+५४ ॥ तद्दृष्टदेवतादिस्थानानां नामान्याह— स ब्रह्मेति । ब्रह्मकोशं भगवतो हिरण्यगर्भस्य स्थानम् ऽब्रह्म प्रपद्ये ब्रह्मकोशं प्रपद्येऽ इत्यादि श्रुतिसिद्धम् । रजतालयं हिरण्यगर्भापरमूर्ते रजतनाभेः स्थानम् । रुद्रशरप्रमोक्षं यत्र स्थाने स्थित्वा रुद्रस्त्रिपुरसंहाराय शरं मुमोच तत्स्थानम् । हयाननं भगवतो हयग्रीवस्य स्थानम् । ब्रह्मशिरो ब्रह्मास्त्रदेवता तत्स्थानम् । तत्रतत्र नित्यसंनिहितान्वैवस्वतकिंकरांश्र्च ददर्श ।  
+५५ ॥ वह्रयालयमिति । सूर्यनिबन्धनं सूर्याणां यत्र स्थाने निबन्धनं समावेशस्तत्स्थानम्, अतएव तत्सूर्यप्रभम् । ब्रह्मालयं चतुर्मुखब्रह्मस्थानम्, शंकरकार्मुकं पिनाकास्त्रराजस्थानम्, वसुंधराया नाभिं भूनाभिसंज्ञं प्राजापत्यं स्थानम् ।  
+५६ ॥ हिमवच्छिलां भगवतो रुद्रस्य तपःसमाधिपीठम् । तं वै वृषं जाम्बवदुपदिष्टम् ।  
+५७ ॥ वासवस्य मेघस्वरूपिणो देवराजस्य दूतः प्रेरकः । वायुरित्यर्थः । विचयं मार्गणम् ।  
+५८ ॥ योजनसहस्राणि । सहस्रशब्दोऽनेकोपसुब्स्च्रिबेर्णम् ।  
+६१ ॥ किमेतदिति । यद्राघवे कृतानुकम्पो नासि । एवंप्रकारेणैतदौदासीन्यं किंफलादित्यर्थः । स्वबलादिति चेत्तत्राह—पश्येति ।  
+६२ ॥ सनागं सगजम् । उन्ममाथोत्पाटयामास ।  
+६३ ॥ अतः—स तमिति
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वज्रालयमिति । इन्द्राय ब्रह्मणा वज्रप्रदानस्थानं । सूर्यप्रभमिति वैश्रवणालयविशेषणं । सूर्यनिबन्धनं छायादेवीप्रीतये विश्वकर्मणा शाणारोपणाय सूर्यनिबन्धनस्थानं । ब्रह्मासनं देवगणसंदर्शनाय कृतं ब्रह्मणः सिंहासनं । ब्रह्मणामृषीणामासनं स्थानं वा । शङ्करकार्मुकं तत्स्थानमित्यर्थः । नाभिं पातालप्रवेशरन्धम् ॥ ६१–६२ ॥
 </details>
 </details>
 
@@ -3222,6 +3818,11 @@ all types of herbs grew.
 
 He beheld foremost Kailāsa, the rock of Himavān (_himavacchilāṃ ca_), that foremost golden mountain Vṛṣa [Ṛṣabha] (_taṃ vai vṛṣaṃ kāñcanaśailam agryam_), and the lord of all herb-mountains (_sarvauṣadhiparvatendram_), blazing brightly with all its luminous herbs (_pradīptasarvauṣadhisampradīptam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ब्रह्मादिस्थानेषु रजतालयमिति परिगणितमपि जाम्बवदुपदिष्टप्रकारेण दर्शनाय पुनराह- कैलासमिति हिमवच्छिला नाम कैलासपार्श्वे कश्चिच्छिलाविशेषः । ऋषभं ऋषभाख्यमौषधिपर्वतं । काञ्चनशैलं पूर्वं मेरुमित्युक्तं । संदीप्तसर्वौषधिसंप्रदीप्तं संदीप्ताभिः रात्रौ ज्वलन्तीभिः सर्वाभिः ओषधीभिः तृणज्योतिर्भिः संप्रदीप्तं सम्यक्प्रकाशमानं । सर्वौषधिपर्वतेन्द्रं मृतसञ्जीवन्यादिसर्वौषधियुक्तपर्वतेन्द्रं । ददर्श ॥ ६३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3283,6 +3884,11 @@ the herbs.
 
 Beholding that [mountain] blazing like a mass of fire (_analarāśidīptam_), the son of Vāsava&#x27;s messenger [Vāyu] (_vāsavadūtasūnuḥ_) marveled (_visismiye_); and leaping onto that lord of herb-mountains (_āplutya_), he searched there for the herbs (_oṣadhīnāṃ vicayaṃ cakāra_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वासवदूतः वायुः वासवादेशेन मेघप्रेरकत्वात् । अतएवाभिषेकसमये इन्द्रेण प्रेरितो हारं रामायोपाहरत् । विचयं अन्वेषणम् ॥ ६४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3292,6 +3898,15 @@ Beholding that [mountain] blazing like a mass of fire (_analarāśidīptam_), th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There was the noble hill whereon 
+Those herbs with wondrous lustre shone.
+
+And, ravished by the glorious sight, 
+Hanúmán rested on the height.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3329,6 +3944,11 @@ that mountain, searching for the heavenly herbs.
 
 Having traversed thousands of _yojanas_ (_yojanasahasrāṇi samatītya_), that great monkey, the son of the Wind-god, ranged over the mountain that bore divine herbs (_divyauṣadhidharaṃ śailam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अतीत्य अतीत्यापीत्यर्थः । अनेन श्रमरहितत्वमुक्तम् ॥ ६५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3338,6 +3958,12 @@ Having traversed thousands of _yojanas_ (_yojanasahasrāṇi samatītya_), that 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He, moving down the glittering peak, 
+The healing herbs began to seek:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3382,6 +4008,13 @@ on that mountain disappeared from Hanuma's view.
 
 Then all the great herbs (_mahauṣadhyaḥ sarvāḥ_) upon that best of mountains, perceiving that a seeker had come (_vijñāyārthinam āyāntam_), vanished from sight (_jagmur adarśanam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततः तस्य हनुमतः । अदर्शनम् ॥ ६६ ॥
+
+ताः ओषधीः ॥ ६७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3393,6 +4026,18 @@ Then all the great herbs (_mahauṣadhyaḥ sarvāḥ_) upon that best of mounta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But, when he thought to seize the prize, 
+They hid them from his eager eyes.
+
+Then to the hill in wrath he spake: 
+'Mine arm this day shall vengeance take,
+
+If thou wilt feel no pity, none, 
+In this great need of Raghu's son.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3460,6 +4105,12 @@ Not seeing them (_tā apaśyan_), the great-souled Hanūmān grew wrathful (_cuk
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+He ceased: his mighty arms he bent 
+And from the trembling mountain rent
+</details>
+
 <details><summary>मूलम्</summary>
 
 किमेतदेवं सुविनिश्चितं ते  
@@ -3501,6 +4152,11 @@ today."
 
 “What is this firm resolve of yours (_kim etad evaṃ suviniścitaṃ te_), that you show no compassion toward Rāghava (_yad rāghave nāsi kṛtānukampaḥ_)? Overwhelmed today by the might of my arms (_madbāhubalābhibhūtaḥ_), O lord of mountains, behold yourself shattered into fragments (_vikīrṇam ātmānam_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राघवे कृतानुकम्पो नासीति यत् एतत् एवं सुविनिश्चितं यदि तर्हि आत्मानमथो विकीर्णं पश्येति संबन्धः ॥ एतच्छ्लोकानन्तरमित्युक्त्वेत्यध्याहार्यम् ॥ ६८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -3520,6 +4176,12 @@ Wrenching up the entire mountain peak with its trees, elephants, and glowing pla
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His huge head with the life it bore, 
+Snakes, elephants, and golden ore.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3569,6 +4231,11 @@ crest of its plateau set on fire, at once sprang up with speed.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seizing with impetuous force that mountain&#x27;s peak (_tasya śṛṅgam_)—together with its trees and elephants (_sanagaṃ sanāgam_), its gold, and its thousand mineral ores (_dhātusahasrajuṣṭam_), its crags scattered and its summit-plateaus ablaze (_jvalitāgrasānum_)—he suddenly wrenched it up (_sahasā unmamātha_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सनागं सगजं । उन्ममाथ उत्पाटयामास ॥ ६९-७० ॥
 </details>
 </details>
 
@@ -3692,6 +4359,11 @@ sun.
 
 Having betaken himself to the path of the sun (_bhāskarādhvānam anuprapannaḥ_) while grasping that sun-bright peak (_taṃ bhāskarābhaṃ śikharaṃ pragṛhya_), he—resembling the sun himself (_bhāskarasaṃnikāśaḥ_)—shone near the sun like a second sun (_raveḥ samīpe pratibhāskarābhaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भास्काराध्वानं अन्तरिक्षं । भास्कराभशिखरग्रहणात् स्वयं भास्करसन्निकाशत्वाच्च सूर्यसमीपस्थः प्रतिसूर्य । इव बभावित्यर्थः ॥ ७१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3743,6 +4415,11 @@ with its thousand edges holding his hand.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With that mountain, the mountain-like son of the Wind-god (_śailopamo gandhavahātmajas tu_) shone resplendently in the sky like Viṣṇu with his thousand-edged, flame-wreathed discus (_sahasradhāreṇa sapāvakena cakreṇa_) poised in his hand (_arpitena_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सहस्रधारेण । अर्पितेन हस्तेर्पितेन । सपावकेन अग्निज्वालावता । चक्रेण विष्णुरिव रराज ७२ ॥
 </details>
 </details>
 
@@ -3797,6 +4474,11 @@ terribly.
 
 Beholding him then, the Vānaras raised a roar (_vineduḥ_), and beholding them he too roared with joy (_mudā nanāda_); hearing their mighty uproar (_teṣāṃ samutkṛṣṭaravaṃ niśamya_), the dwellers of Laṅkā uttered an even more dreadful cry (_bhīmataraṃ vineduḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तं वानरा इत्यनेन दूरादेव गन्धाघ्राणेन सर्वे जीविता इति गम्यते ॥ ७३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3808,6 +4490,15 @@ Beholding him then, the Vānaras raised a roar (_vineduḥ_), and beholding them
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O'er hill and plain and watery waste 
+His rapid way again he traced.
+
+And mid the wondering Vánars laid 
+His burthen through the air conveyed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3850,6 +4541,11 @@ with his head bent low, he then embraced Vibhishana
 
 Then that great-souled hero alighted upon that foremost of mountains [Trikūṭa] in the midst of the Vānara army (_vānarasainyamadhye_); and bowing his head to the foremost of the monkeys (_haryuttamebhyaḥ śirasābhivādya_), he embraced Vibhīṣaṇa there (_vibhīṣaṇaṃ tatra ca sasvaje saḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शैलोत्तमे त्रिकूटशिखरे ७४–७५ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -3873,6 +4569,22 @@ Revived instantly with Rāma and Lakṣmaṇa by the herbs' fragrance while the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The wondrous herbs' delightful scent 
+To all the host new vigour lent.
+
+Free from all darts and wounds and pain 
+The sons of Raghu lived again,
+
+And dead and dying Vánars healed 
+Rose vigorous from the battle field. [^gr6_6_74_p2_n1] [^gr6_6_74_p2_n2]
+
+[^gr6_6_74_p2_n1]: The discus or quoit, a sharp-edged circular missile is the favourite weapon of Vishnu.
+
+[^gr6_6_74_p2_n2]: To destroy Tripura the triple city in the sky, air and earth, built by Maya for a celebrated Asur or demon, or as another commentator explains, to destroy Randarpa or Love.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4182,6 +4894,11 @@ _____________
 
 Rāma Varmā (_Tilaka_) notes the _ārṣa_ vowel-lengthening in ओषधीशैलम् (दीर्घ आर्षः), which Hanūmān restored to its place on Himavān (यथापूर्वं संस्थापयामासेत्यर्थः) before rejoining Rāma.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विशल्यकरण्या विशल्याः । सन्धानकरण्या विरुजः । ये पूर्वं निहतास्तेपि सुप्ता निशान्तेष्विव संप्रबुद्धाः । अनेन सावर्ण्यसिद्धिरप्युक्ता ॥ ७६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4246,6 +4963,11 @@ their number may not be known to the monkeys).
 **75:** From the very day when the monkeys and Rākṣasas began fighting in Laṅkā (_yadāprabhṛti laṅkāyāṃ yudhyante harirākṣasāḥ_), from that day onward, for the sake of pride (_mānārtham_) and by Rāvaṇa&#x27;s command (_ājñayā rāvaṇasya ca_)—
 
 **76:** —whichever Rākṣasas were slain there in battle by the elephant-like monkeys (_kapikuñjaraiḥ_) were, each as he fell dead (_hatā hatās tu_), cast without exception into the ocean (_kṣipyante sarva eva tu sāgare_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तर्हि निहता राक्षसाः किं न प्रबुद्धा इत्यत्राह — यदाप्रभृतीति ॥ मानार्थं हतानां राक्षसानां इयत्तया अपरिज्ञानार्थं । मृतशरीरसंख्याप्रतिपत्त्यर्थंवा । पूर्वयोजनायामर्थशब्दो निवृत्तिपरः । अर्थोभिधेयरैवस्तुप्रयोजननिवृत्तिषु इत्यमरः । परैः परिच्छिद्य ज्ञानं मा भूदित्येवमर्थमिति भावः । हताहताः मुमूर्षावस्थाः । किं पुनर्मृता इति भावः । क्तेन नञ्विशिष्टेनानञ् इति कर्मधारयः । यद्वा यदा यदा ये ये हताः तदा तदा ते ते क्षिप्ता इत्यर्थः ॥ ७७–७९ ॥
 </details>
 </details>
 

@@ -42,6 +42,15 @@ Even as Bharata relates his ominous dream, the exhausted envoys from Ayodhyā en
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+While thus he spoke, the envoys borne 
+On horses faint and travel-worn
+
+Had gained the city fenced around 
+With a deep moat's protecting bound.
+</details>
+
 <details><summary>मूलम्</summary>
 
 भरते ब्रुवति स्वप्नं दूतास्ते क्लान्तवाहनाः ।  
@@ -63,6 +72,26 @@ Even as Bharata relates his ominous dream, the exhausted envoys from Ayodhyā en
 
 Even while Bharata was relating his dream (_bharate bruvati svapnam_), those envoys with their exhausted mounts (_dūtās te klānta-vāhanāḥ_), having entered the lovely city of Rājagṛha with its impassable moat (_praviśyāsahya-parikhaṃ ramyaṃ rājagṛhaṃ puram_),
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दूतवृत्तान्तं वर्णयन्नाह-- भरत इति । भरते एवमनेन प्रकारेण स्वप्नं  
+ब्रुवति सति दूताः असह्यपरिखं शत्रुभिः न सह्या परिखा यस्य तद्राजगृहं  
+राजगृहाख्यं पुरं समागम्य राज्ञा केकयराजेन राजपुत्रेण च अर्चिताः सत्कृताः  
+सन्तः राज्ञः भरतस्य पादौ गृहीत्वा अभिवन्द्य तं भरतमूचुः ।  
+श्लोकद्वयमेकान्वयि ॥ २।७०।१,२ ॥
+
+तद्वचनाकारमाह-- पुरोहित इति । पुरोहितो वसिष्ठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ सभायामेव भरतस्य दूतदर्शनसन्देशश्रवणादिपूर्वं स्वपुरप्रस्थानम्। भरत इत्यादि। असह्यादुस्सहा परिखातत्प्रदेशवर्तिप्राकारयन्त्रसन्नाहः यस्याः सा तथोक्ता ॥ १ ॥
+
+१परिघंङ।
+
+असह्यपरिघंपरैरप्रधृष्यपरिघंगो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -72,6 +101,15 @@ Even while Bharata was relating his dream (_bharate bruvati svapnam_), those env
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+An audience of the king they gained, 
+And honours from the prince obtained;
+
+The monarch's feet they humbly pressed, 
+To Bharat next these words addressed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -116,6 +154,23 @@ Kekeya and spoke the following words to Bharata:
 
 and having met with the king and been honoured by him and by the prince (_samāgamya tu rājñā ca rāja-putreṇa cārcitāḥ_), clasped the feet of the young king and spoke this word to Bharata (_rājñaḥ pādau gṛhītvā tu tam ūcur bharataṃ vacaḥ_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राज्ञा केकयेन राजपुत्रेण युधाजिता समागम्य वसिष्ठादिदत्तपदार्थपुरःसरतया संगमपूर्वकं यथोचितं व्यवहारं कृत्वा ताभ्यामर्चिता राज्ञः स्वीयस्य भरतस्य पादौ गृहीत्वा नमस्कृत्य भरतं वच ऊचुः । राज्ञः केकयराजस्यैवेत्यन्ये ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भरत इति । असह्यपरिघं परैरप्रधृष्यपरिघम् । राज्ञा केकयराजेन । राजपुत्रेण  
+युधाजिता । अर्चिताः आनीतोपायननिरीक्षणेन संमानिताः । राज्ञः भरतस्य ।  
+भरतस्य परमप्रकृतत्वात् तमिति निर्देशः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+राज्ञाकेकयेन राजपुत्रेणयुधाजिता चार्चिताः स्वीयामात्यदत्तपदार्थोपस्थापनपुरस्सरतया समागम्यसङ्गमपूर्वकयथोचितव्यवहारं कृत्वा राज्ञःस्वीयस्य भरतस्य पादौ गृहीत्वानमस्कृत्य ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -125,6 +180,15 @@ and having met with the king and been honoured by him and by the prince (_samāg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'The household priest and peers by us 
+Send health to thee and greet thee thus:
+
+Come to thy father's house with haste: 
+Thine absent time no longer waste.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -169,6 +233,32 @@ Come forth indeed quickly. There is an urgent work with you."
 
 “The royal priest enquires after your welfare, and so do all the ministers (_purohitas tvāṃ kuśalaṃ prāha sarve ca mantriṇaḥ_); set forth in haste, for there is an urgent matter to be accomplished by you (_tvaramāṇaś ca niryāhi kṛtyam ātyayikaṃ tvayā_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्त्रिणः प्राहुरिति विपरिणामः । आत्ययिकं कालातिक्रमासहम् । कृत्यमस्तीति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुरोहित इति । आत्ययिकं दुष्करम् । अत्ययः कृच्छ्रम् "अत्ययो ऽतिक्रमे  
+कृच्छ्रे मरणे दण्डदोषयोः" इति वैजयन्ती । त्वया कृत्यं कर्तव्यम् अतो  
+निर्याहीत्यन्वयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भरत इति । राज्ञा केकयराजेन । राजपुत्रेण युधाजिता ॥ २।७०।१,२ ॥
+
+पुरोहित इति । आत्ययिकम् अत्ययः कृच्छ्रं तत्र भवमात्ययिकम् । कृत्यं कर्तव्यम् अस्तीति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आत्ययिकंकालात्ययं प्राप्तं आत्ययिकं कृत्यं त्वयैव कर्तव्यमस्तीति शेषः ॥ ३ ॥
+
+आत्ययिकंदुष्करंअत्ययः कृच्छ्रंगो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -178,6 +268,15 @@ Come forth indeed quickly. There is an urgent work with you."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Receive these vestures rich and rare, 
+These costly gems and jewels fair,
+
+And to thy uncle here present 
+Each precious robe and ornament.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -224,6 +323,36 @@ them to your maternal uncle"
 
 “And accepting these costly garments and ornaments, O large-eyed prince (_imāni ca mahārhāṇi vastrāṇy ābharaṇāni ca pratigṛhya viśālākṣa_), cause them to be presented to your maternal grandfather and maternal uncle (_mātulasya ca dāpaya_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मातुलस्य च । चान्मातामहस्य च ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इमानीति । विशालाक्षेति विभूषणावलोकनजनितविस्मयोत्फुल्लाक्षत्वमाह ।  
+मातुलस्य च दापयेति समुच्चयात् प्रथमं मातामहस्य दापय अथ मातुलस्य  
+दापयेत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इमानीति । मातुलस्य चकारान्मातामहस्यापीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इमानीति । महार्हाणि बहुमूल्यकानि वस्त्राणि आभरणानि च प्रतिगृह्य मातुलस्य  
+दापय
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मातुलस्ययुधाजितः। दापयेति। तदर्थं प्रहितमिति शेषः ॥ ४ ॥
+
+तर्हि कियन्मया ग्राह्यं, कियन्मातुलस्य दापनीयमित्यत आहअत्रेत्यादि। आहृतद्रव्य इत्यर्थः ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -233,6 +362,15 @@ them to your maternal uncle"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+These for the king and him suffice-- 
+Two hundred millions is their price--
+
+These, worth a hundred millions, be 
+Reserved, O large-eyed Prince, for thee.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -276,6 +414,33 @@ the king Kekeya and likewise a worth of ten crores in full to your maternal uncl
 
 “Here are twenty crores’ worth for the king, and for your maternal uncle (_atra viṃśati-koṭyas tu nṛpater mātulasya te_) a full ten crores’ worth of the very same excellence, O son of the king (_daśa-koṭyas tu sampūrṇās tathaiva ca nṛpātmaja_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अत्राहृतद्रव्ये विंशतिकोट्यस्तत्संख्याकवस्त्राभरणानि नृपतेर्मातामहस्य । तदर्थे मातुलस्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अत्र विंशतिकोट्यस्तु नृपतेर्मातुलस्य ते ।
+
+अत्रेति । अत्र वस्त्रभरणादिमहार्हवस्तुजाते । नृपतेः विंशतिकोट्यः  
+विंशतिकोटिमूल्यानि वस्त्राभरणादीनि । मातुलस्य दशकोट्यः दशकोटिमूल्यानि ।  
+संपूर्णा अन्यूना इत्युभयविशेषणम् । तथैव तदर्हमेव । अन्यथा राजतुल्यतया  
+राजपुत्रदाने तस्य बहुमान एव न भवतीति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अत्रेति । अत्र वस्त्राभरणादिमहार्हवस्तुसमूहे । नृपतेर्विंशतिः कोट्यः र्विशतिकोटिमूल्यानि वस्त्राभरणानि । मातुलस्य दशकोटयः दशकोटिवस्त्राभरणानि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+देयव्यक्तीनां सङ्ख्यां बोधन्नाह-- अत्रेति । अत्र आसु देयव्यक्तिषु  
+विंशतिकोट्यः विंशतिकोटिपरिमितव्यक्तयः नृपतेस्त्वन्मातामहस्य प्राप्या इति  
+शेषः । दशकोट्यस्तु ते मातुलस्य प्राप्याः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -285,6 +450,15 @@ the king Kekeya and likewise a worth of ten crores in full to your maternal uncl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Loving his frieuds with heart and soul, 
+The joyful prince received thie whole,
+
+Due honour to the envoys paid, 
+And thus in turn his answer made:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -332,6 +506,27 @@ that, honored these messengers profusely with gifts of their liking and spoke(as
 
 Accepting all that wealth, deeply affectionate toward his kinsmen (_pratigṛhya tu tat sarvaṃ svanuraktaḥ suhṛj-jane_), Bharata honoured those envoys well with desired gifts and spoke to them (_dūtān uvāca bharataḥ kāmais sampratipūjya tān_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुहृज्जने मातुलादिरूपे । प्रदाप्येति शेषः । कामैरभिमतवस्तुजातैः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रतिगृह्येति । कामैः अभिमतवस्तुजातैः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रतीति । तद्दूतसमर्पितं सर्वं वस्तु प्रतिगृह्य सुहृज्जने मातुलादिरूपे  
+प्रदाप्येति शेषः । तान्दूतान् सम्प्रतिपूज्य सम्यक् सत्कृत्य उवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सुहृज्जनेमातुलादिरूपे। प्रहाप्येति शेषः ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -349,6 +544,15 @@ Bharata anxiously enquires after the welfare of King Daśaratha, Rāma, Lakṣma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Of Das'aratha tidings tell: 
+Is the old king my father well?
+
+Is Ráma, and is Lakshman, he 
+Of the high-soul, from sickness free?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -395,6 +599,23 @@ high-soled Lakshmana are well."
 
 “Is King Daśaratha my father in good health (_kaccit sukuśalī rājā pitā daśaratho mama_)? And is there health and well-being with Rāma and with high-souled Lakṣmaṇa (_kaccic cārogatā rāme lakṣmaṇe ca mahātmani_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ क्रमेण कुशलं पृच्छति-राजेत्यादि ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- कच्चिदिति । कच्चिदित्यभीष्टप्रश्ने
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ज्येष्ठानुक्रमेण कुशलप्रश्नःराजेत्यादि ॥ ७ ॥
+
+१कच्चिच्चारोग्यताङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -404,6 +625,15 @@ high-soled Lakshmana are well."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And she who walks where duty leads, 
+Kaus'alyá known for gracious deeds,
+
+Mother of Ráma, loving spouse, 
+Bound to her lord by well kept vows?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -448,6 +678,19 @@ who visualizes goodness and who is the mother of the wise Rama, also well? "
 
 “And is the noble Kausalyā—ever devoted to dharma, knowing dharma, and beholding only dharma—free from illness (_āryā ca dharma-niratā dharma-jñā dharma-darśinī arogā cāpi kausalyā_), the mother of wise Rāma (_mātā rāmasya dhīmataḥ_)?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आर्येति । आर्या ज्येष्ठमातृत्वेन पूज्या । धर्मनिरता धर्मानुष्ठानपरा ।  
+धर्मज्ञा ज्ञात्वानुष्ठानमितिन्यायेन अनुष्ठानमूलज्ञानयुक्ता । धर्ममेव  
+जनेषु पश्यतीति धर्मदर्शिनी, गुणग्राहिणी न दोषदर्शिनीत्यर्थः ।  
+अप्यरोगेत्वन्वयः । अपिः प्रश्ने । धीमत इत्यनेन पुत्रकृतातिशय उच्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आर्येति । धीमतः समाधिकरहितधीविशिष्टस्य
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -457,6 +700,18 @@ who visualizes goodness and who is the mother of the wise Rama, also well? "
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Lakshman's mother too, the dame 
+Sumitrá skilled in duty's claim,
+
+Who brave S'atrughna also bore, 
+Second in age,--her health declare.
+
+And she, in self-conceit most sage, 
+With selfish heart most prone to rage,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -501,6 +756,30 @@ well as the heroic Satrughna and our middle mother, is well."
 
 “Is the middle queen Sumitrā, knower of dharma, who is the mother of Lakṣmaṇa (_kaccit sumitrā dharma-jñā jananī lakṣmaṇasya yā_) and of the heroic Śatrughna, also free from illness (_śatrughnasya ca vīrasya sārogā cāpi madhyamā_)?
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कच्चिदिति । अरोगा रोगरहिता
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कच्चित् सुमित्रा धर्मज्ञा जननी लक्ष्मणस्य या।
+
+शत्रुघ्नस्य च वीरस्य साऽरोगा चापि मध्यमा ॥ ९ ॥
+
+आत्मकामा सदा चण्डी क्रोधना प्राज्ञमानिनी।
+
+अरोगा चापि मे माता कैकेयी किमुवाच ह ॥ १० ॥
+
+स्वमातुः स्वभावानुवादपूर्वं तस्या आरोग्यं पृच्छति आत्मेत्यादि। आत्मप्रयोजनैकदृष्टिः आत्मकामा। प्राज्ञामात्मानं मन्यत इतिप्राज्ञमानिनी, मनःऽ इति णिनिः, क्यङ्मानिनोश्चऽ इति पुंवद्भावः ॥ १० ॥
+
+१धर्मदर्शिनीङ।
+
+दुस्स्वप्नदर्शनदूतागमनाभ्यां, स्वमातुस्स्वभावानुस्मरणेन च, कैकेय्या यत्किञ्चिदत्याचरितं भवेदिति भरतस्य शङ्का समजनीति सूचयतिआत्मकामेत्यादिना ॥
+
+आत्मन्येव कामः यस्याः सा तथा, स्वार्थैकपरेत्यर्थः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -510,6 +789,12 @@ well as the heroic Satrughna and our middle mother, is well."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+My mother, fares she well? has she 
+Sent message or command to me?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -553,6 +838,38 @@ herself to be highly intelligent and my mother, also well? What did she say?"
 
 “And is my mother Kaikeyī—ever self-willed, fierce, prone to anger, and fancying herself wise—also in good health, and what did she say (_ātma-kāmā sadā caṇḍī krodhanā prājña-māninī arogā cāpi kaikeyī mātā me kim uvāca ha_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मातुः स्वभावानुवादपूर्वं तस्या आरोग्यं पृच्छति-आत्मकामेति । आत्मप्रयोजनकामा प्राज्ञमानिनी आत्मानं प्राज्ञां मन्यते सा ।
+
+वचः प्रति । नयेन भृशं प्रीतो भवामीत्यर्थः । यङन्ताल्लुङिति कतकः ।  
+१९ ॥ भयस्थानं भयकारणम् । उपधारयेऽवशतो बिभर्मि । छाया कान्तिः । अपगता पूर्वरूपं त्यक्तवती । मलिनेत्यर्थः । आत्मानं जुगुप्स इव किमर्थं मम जन्मेत्येवमादिरूपेण । कारणं जुगुप्साकारणम् । ऽजुगुप्सन्निवऽ इति पाठे जुगुप्सन्निव तिष्ठामि तत्कारणं च न पश्यामीत्यर्थः ।  
+२० ॥ पुरा पूर्वमतर्कितामनेकरूपां दुःस्वप्नगतिं निशम्य हि दुःस्वप्नं स्मृत्वा हि स्मृत्यैव । चिन्ताया अविषयदर्शनमपि राजानं विचिन्त्य राजदर्शनविषयां चिन्तां प्राप्य महद्भयं मे हृदयान्न यातीत्यर्थः ।  
+२१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽयोध्याकाण्ड एकोनसप्ततितमः सर्गः ।  
+असह्या दुःसहाः परिखाः परिखाप्रदेशवर्तिप्राकारयन्त्रसमूहो यस्य तत् । ऽअसह्यपरिघम्ऽ इति पाठान्तरम् ।  
+१० ॥ संप्रश्रितं सविनयं संक्षिप्तं च ।  
+येषां कुशलमिच्छसि तेषां कुशलमेव । त्वरयाह्नानेन
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आत्मकामेति । आत्मानं कामयत इति आत्मकामा, स्वप्रयोजनपरेत्यर्थः । प्रज्ञैव  
+प्राज्ञा प्राज्ञामात्मानं मन्यत इति प्राज्ञमानिनी । "मनः" इति णिनिः ।  
+"क्यङ्मानिनोश्च" इति पुंवद्भावः । चण्डी उग्रा । क्रोधना क्रोधवती । मे  
+माता अप्यरोगा कैकेयी किमुवाच स्वबन्धुविषये किमुवाचेत्यर्थः ।  
+दुःस्वप्नदर्शनदूतागमनाभ्यां कैकेय्या किञ्चित्कृतं भवेदित्यूहितवान् भरत  
+इति सूचयत्यात्मकामेत्यादिभिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आत्मेति । सदा नित्यं आत्मकामा आत्मनां जीवानां कं सुखममति प्रापयति सा अत  
+एव चण्डी क्रोधना चण्ड्यां हिंसिकायां क्रोधनं कोपो यस्याः "चण्डी  
+कात्यायनीदेव्यां हिंस्रकोपनयोषितोः" इति मेदिनी । प्राज्ञमानिनी  
+प्राज्ञान् तत्त्वज्ञान् मानयति पूजयति तच्छीला अरोगा नित्यं रोगरहिता  
+कैकेयी किमुवाच कथयामास
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -562,6 +879,12 @@ herself to be highly intelligent and my mother, also well? What did she say?"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus Bharat spake, the mighty-souled, 
+And they in brief their tidings told:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -608,6 +931,29 @@ spoke to Bharata as follows:
 
 Thus addressed by high-souled Bharata (_evam uktās tu te dūtā bharatena mahātmanā_), those envoys spoke this humble word to that Bharata right then (_ūcus sapraśrayaṃ vākyam idaṃ taṃ bharataṃ tadā_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमिति । महात्मना महाबुद्धिना । एतेनायोध्यावृत्तान्तो ऽनेन ज्ञात इति  
+सूचितम् । सप्रश्रयं सविनयम् । अनेन सर्वात्मना अयोध्यावृत्तान्तगोपनं  
+सूच्यते । तदेत्यनेन किञ्चित् विलम्बोक्तौ भरतो ऽन्यथा मन्येतेति  
+झटित्युत्तरमुक्तमित्युच्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । तदा भरतप्रश्नकाले एवमनेन प्रकारेणोक्ता दूताः सम्प्रश्रितं  
+विनयसहितमिदं वाक्यमूचुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सम्प्रश्रितमिति। सविनयंसंक्षिप्तमिति यावत्। विस्तरस्तु मिथ्यात्वतोऽशक्यवादः ॥ ११ ॥
+
+१सम्प्रश्रयंङ।
+
+सविनयमूचुरित्यनेनानधिकभाषणमुक्तं, विनीता हि न बहु वदेयुः, इत्यभिप्रायेणोक्तं संक्षिप्तमिति ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -617,6 +963,15 @@ Thus addressed by high-souled Bharata (_evam uktās tu te dūtā bharatena mahā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'All they of whom thou askest dwell, 
+O lion lord, secure and well:
+
+Thine all the smiles of fortune are: 
+Make ready; let them yoke the car.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -661,6 +1016,35 @@ prosperity, holding a lotus in her hand, awaits you. Let your chariot be made re
 
 “Well are they, O tiger among men, whose welfare you desire (_kuśalās te nara-vyāghra yeṣāṃ kuśalam icchasi_); and Lotus-bearing Śrī chooses you—let your chariot be yoked at once (_śrīś ca tvāṃ vṛṇute padmā yujyatāṃ cāpi te rathaḥ_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुशला इति । कुशला इति सामान्योक्तिः प्रत्येकोक्त्या सन्देहानुत्पादाय ।  
+श्रीः लक्ष्मीः । पद्मा पद्महस्ता । अर्श आद्यच् । राज्यश्रीरिति हार्दो  
+भावः । अमङ्गल्यव्यावृत्तिर्भरतप्रत्याय्या
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कुशलास्त इति । पद्म पद्महस्ता । अर्शाद्यच् । श्रीः त्वां वृणुते इति लक्ष्मीवरणोक्तिः अमङ्गलव्यावृत्त्यर्था न तु राज्यश्रीप्राप्तिपरा । राजमरणादिकं न वक्तव्यमिति वसिष्ठेनोक्तत्वात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वचनाकारमाह-- कुशला इति । येषां कुशलं त्वमिच्छसि ते कुशलाः सन्तीति शेषः ।  
+पद्मा पद्मगृहा श्रीर्लक्ष्मीस्त्वां वृणुते आवङ्क्षते । एतेन भरतस्य  
+नारायणत्वं तत्पत्न्या ऋतुकालश्च सूचितः अतः रथः युज्यतां तेन  
+विशेषव्यवस्था न प्रष्टव्येति व्यञ्जितं तेन तेषामसत्यकथनाद्भीतिः सूचिता
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हे नरव्याघ्र येषां त्वं कुशलमिच्छसि, तेषां कुशलमेव। तर्हि मम त्वरयाऽऽह्वानं किन्निमित्तं इति शङ्का न कर्तव्या त्वयाऽपि। त्वामपि श्रीश्च वृणुते, पद्मातल्लक्षणा, श्रीरेव त्वां वृणुते। अतस्तवाप्यागमनेन न किञ्चिदनिष्टम्। अतो निश्शङ्कतया यात्रायै रथो युज्यताम् ॥ १२ ॥
+
+लक्ष्मीवरणोक्तिः अमङ्गलव्यावृत्त्यर्था, न तु राज्यश्रीप्राप्तिपरा राजमरणादिकं न वक्तव्यमिति वसिष्ठेनोक्तत्वात्ती। परन्तु स्वेषामनृतवदनपरिहाराय एवं अर्थद्वयगर्भं वाक्यमुक्तं स्यादिति ॥
+
+पद्महस्तेत्यर्थः। अर्श आद्यजन्तोऽयं शब्दः। श्रीरिति विशेष्यवाचकस्य प्रत्येकं सत्वादेवं व्याख्यातम् ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -678,6 +1062,15 @@ Pressed by the envoys, Bharata asks leave of his maternal grandfather Aśvapati,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus by the royal envoys pressed, 
+Bharat again the band addressed:
+
+'I go with you: no long delay, 
+A single hour I bid you stay.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -725,6 +1118,37 @@ from the monarch(to leave for Ayodhya) saying that the messengers are hastening 
 
 Thus addressed, Bharata too spoke to those envoys (_bharataś cāpi tān dūtān evam ukto &#x27;bhyabhāṣata_): “I shall take leave of the great king, since the envoys are urging me on in haste (_āpṛcche &#x27;haṃ mahā-rājaṃ dūtās santvarayanti mām_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दूता मां संवरयन्तीत्युक्त्वा महाराजमापृच्छे गमनानुज्ञायै इति दूतानभ्यभाषतेत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भरत इति । एवमुक्तो भरतः दूताः मां संत्वरयन्तीति महाराजमापृच्छ इति तान्  
+दूतानभ्यभाषतेति योजना
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भरतश्चेति । एवमुक्तो भरतः दूता मां त्वरयन्तीति महाराजमापृच्छ इति तान् दूतान् अभ्यभाषतेति सम्बन्धः ॥ २।७०।१३,१४ ॥
+
+राजन्निति । मे मां यदा स्मरिष्यसि, आगन्तव्यमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भरत इति । दूतैरेवमुक्तौ भरतः तान्दूतानभ्यभाषत । भाषणाकारमाह-- दूताः मां  
+संत्वरयन्ति गन्तुमिति शेषः । इति महाराजं मातामहमापृच्छेयम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+दूता मां सन्त्वरयन्ति, अतो गच्छेयमिति महाराजं आपृच्छेऽहमिति दूतान् प्रत्यभाषत ॥ १३ ॥
+
+एवमुक्त इति। दूतैरिति शेषः ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -734,6 +1158,15 @@ Thus addressed, Bharata too spoke to those envoys (_bharataś cāpi tān dūtān
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus Bharat, son of him who swayed 
+Ayodhyás realm, his answer made,
+
+And then bespoke, his heart to please, 
+His mother's sire in words like these:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -778,6 +1211,17 @@ spoke as aforesaid to those messengers and uttered the following words to his ma
 
 Having spoken thus to those envoys, Bharata, son of the king (_evam uktvā tu tān dūtān bharataḥ pārthivātmajaḥ_), urged on by the messengers, spoke this word to his maternal grandfather (_dūtais sañcodito vākyaṃ mātāmaham uvāca ha_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । भरतस्तान्दूतानेवमुक्त्वा दूतैः सञ्चोदितः प्रार्थितः  
+सन्मातामहमुवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+दूतैस्सञ्चोदित इति। तर्हि शीघ्रमापृच्छऽ इत्येवमात्मना प्रेरित इत्यर्थः ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -787,6 +1231,15 @@ Having spoken thus to those envoys, Bharata, son of the king (_evam uktvā tu t�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'I go to see my father, King, 
+Urged by the envoys' summoning;
+
+And when thy soul desires to see 
+Thy grandson, will return to thee.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -830,6 +1283,34 @@ father's presence. I shall again come, whenever you recall me."
 
 “O king, urged by the envoys, I shall go to my father’s presence (_rājan pitur gamiṣyāmi sakāśaṃ dūta-coditaḥ_); and I shall come back again whenever you remember me (_punar apy aham eṣyāmi yadā me tvaṃ smariṣyasi_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संचोदितः शीघ्रं गच्छेत्येवं प्रेरितः ।
+
+मे स्मरिष्यसीति शेषत्वविवक्षायां षष्ठी । मामित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राजन्निति । मे मां । यदा स्मरिष्यसि यदा आगन्तव्यमिति स्मरिष्यसि  
+तदैष्यामि, आगन्तव्यमिति भवत्स्मरणं यदा जानामि तदा आगमिष्यामीत्यर्थः । मे  
+इत्यत्र "अधीगथर्दयेशाम्--" इति षष्ठी
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वचनाकारमाह-- राजन्निति । दूतचोदितो ऽहं पितुः सकाशं प्रकाशमानं  
+गृहमित्यर्थः, गमिष्यामि यदा मे स्मरिष्यसि तदा पुनरेष्यामि "अधीगर्थ--"  
+इति षष्ठी
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यावत्यदा मे स्मरिष्यसिमां स्मरिष्यसीति यावत्, अधीगर्थऽ इति षष्ठी ॥ १५ ॥
+
+१यदा मेङ। च।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -839,6 +1320,12 @@ father's presence. I shall again come, whenever you recall me."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The king his grandsire kissed his head, 
+And in reply to Bharat said:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -883,6 +1370,11 @@ token of affection) the head of Bharata and spoke the following auspicious words
 
 Thus addressed by Bharata, the king, his maternal grandfather, then (_bharatenaivam uktas tu nṛpo mātāmahas tadā_) smelled Rāghava upon the head and spoke to him an auspicious word (_tam uvāca śubhaṃ vākyaṃ śirasy āghrāya rāghavam_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भरतेनेति । एवमुक्तो मातामहस्तं भरतं शिरसा शिरोदेशेनाघ्राय वाक्यमुवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -892,6 +1384,15 @@ Thus addressed by Bharata, the king, his maternal grandfather, then (_bharatenai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Go forth, dear child: how blest is she, 
+The mother of a son like thee!
+
+Greet well thy sire, thy mother greet, 
+O thou whose arms the foe defeat;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -936,6 +1437,53 @@ like you. Bear my greetings to your mother and father."
 
 “Go, dear son, I grant you leave; Kaikeyī is blessed with noble offspring through you (_gaccha tātānujāne tvāṃ kaikeyī suprajās tvayā_). Speak my welfare greetings to your mother and to your father, O scorcher of foes (_mātaraṃ kuśalaṃ brūyāḥ pitaraṃ ca parantapa_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुप्रजाः शुभप्रजावती ।
+
+तौ च कुशलं ब्रूया इति संबन्धः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तौ चेति । कुशलं ब्रूया इति पूर्वेण सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वचनाकारमाह-- गच्छेति । हे तात येन त्वया कैकेयी सुप्रजास्तं त्वामनुजाने  
+आज्ञापयामि अतः गच्छ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गच्छ तातानुजाने त्वां कैकेयीसुप्रजास्त्वया।
+
+मातरं कुशलं ब्रूयाः पितरं च, परन्तप ॥ १७ ॥
+
+कैकेयीसुप्रजा इत्यादि कौसल्यासुप्रजा इत्यादिवत् ॥ १७ ॥
+
+कैकीयीसुप्रजा इति समस्तं पदमित्यभिप्रेत्यैवं व्याख्यातम्। व्याख्यानान्तरेषु तु, एवं व्याख्याने त्वयाऽ इत्यस्यानन्वयप्रसङ्गात्, त्वया कैकेयी सुप्रजा इति व्यासः कृतः। त्वयेतिस्थाने किलऽ इत्यादिपाठः स्याद्वाऽस्य व्याख्यातुः।
+
+॥ २।७०।१६,१७ ॥ ॥ २।७०।१८,१९ ॥
+
+पुरोहितं च कुशलं ये चान्ये द्विजसत्तमाः।
+
+तौ च, तात महेष्वासौ भ्रातरौ रामलक्ष्णौ ॥ १८ ॥
+
+तस्मै हस्त्युत्तमान् चित्रान् कम्बलानजिनानि च।
+
+१अभिसत्कृत्य कैकेयो भरताय धनं ददौ ॥ १९ ॥
+
+तस्मै भरतायेति योजना। चित्राजिनचित्रकम्बलानि तद्देशोत्तमवस्त्राणि ॥ १९ ॥
+
+एतदनन्तरं इतिकरणं द्रष्टव्यम्।
+
+१सत्कृत्य राजाङ।
+
+॥ २।७०।१८,१९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -945,6 +1493,15 @@ like you. Bear my greetings to your mother and father."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The household priest, and all the rest 
+Amid the Twice-born chief and best;
+
+And Ráma and brave Lakschman, who 
+Shoot the long shaft with aim so true.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -989,6 +1546,11 @@ and your brothers Rama and Lakshmana the wielders of bows."
 
 “and convey my welfare greetings to the royal priest and whatever other foremost Brāhmaṇas there are (_purohitaṃ ca kuśalaṃ ye cānye dvija-sattamāḥ_), as well as to those two mighty archers, your brothers Rāma and Lakṣmaṇa, O dear son (_tau ca tāta maheṣvāsau bhrātarau rāma-lakṣmaṇau_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पुरोहितमिति । तौ प्रसिद्धौ
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1006,6 +1568,15 @@ King Aśvapati and Yudhājit bestow upon Bharata choice elephants, variegated bl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To him the king high honour showed, 
+And store of wealth and gifts bestowed,
+
+The choicest elephants to ride, 
+And skins and blankets deftly dyed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1050,6 +1621,29 @@ woolen clothes of varied colors, antelope skins and riches (gold and silver vess
 
 Honouring him well, the Kekaya king bestowed upon that Bharata wealth (_tasmai... abhisatkṛtya kaikeyo bharatāya dhanaṃ dadau_): foremost elephants, variegated woollen blankets, and deer-skins (_hasty-uttamāṃś citrān kambalān ajināni ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्मै भरतायेत्यन्वयः । चित्रान्कम्बलान् । चित्राण्यजिनानि मृगाणाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्मा इति । अस्यादावित्युक्त्वेत्युपस्कार्यम् । तस्मै भरताय अभिसत्कृत्य  
+ददौ श्लाघापूर्वं ददावित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्मादिति । तस्मै भरताय धनं ददाविति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+केकयराजोक्तिं संवर्ण्य तत्कृत्यमाह-- तस्मै इति ।  
+हस्त्युत्तमानुत्तमहस्तिनः चित्रान्विचित्रान्कम्बलानजिनानि  
+मृगविशेषचर्माणि च धनं स्वर्णपात्रादि च तस्मै भरताय ददौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1059,6 +1653,12 @@ Honouring him well, the Kekaya king bestowed upon that Bharata wealth (_tasmai..
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A thousand strings of golden beads, 
+And sixteen hundred mettled steeds:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1102,6 +1702,17 @@ sixteen hundred horses.
 
 Honouring the son of Kaikeyī, the Kekaya king assigned to him as wealth (_satkṛtya kaikeyī-putraṃ kekayo dhanam ādiśat_) two thousand golden _niṣkas_ and sixteen hundred horses (_rukma-niṣka-sahasre dve ṣoḍaśāśva-śatāni ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतिसंवृद्धान्यत्नेन वर्धितान् । व्याघ्रवीर्यबलोपमांस्तदुपमवीर्यबलवतः । ‘बलान्वितान्ऽ इति पाठान्तरम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अन्तःपुर इति । व्याघ्रवीर्यबलाभ्यामुपमा येषां  
+तान्दंष्ट्रायुक्तान्महाकायान्बृहद्देहाञ्छुनः कुक्कुरांश्च उपायनं ददौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1111,6 +1722,15 @@ Honouring the son of Kaikeyī, the Kekaya king assigned to him as wealth (_satk�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And boundless wealth before him piled 
+Gave Kekaya to Kaikeyás child.
+
+And men of counsel, good and tried, 
+On whose firm truth he aye relied,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1157,6 +1777,34 @@ virtues and inmates of his palace with Bharata (to accompany him on the return j
 
 So too did Aśvapati swiftly give unto Bharata as attendants (_dadāv aśvapatiḥ kṣipraṃ bharatāyānuyāyinaḥ_) beloved, trustworthy, and virtuous counsellors (_tathāmātyān abhipretān viśvāsyāṃś ca guṇānvitān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निष्कमुरोभूषणम् । धनमुक्तलक्षणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रुक्मनिष्कसहस्र इति । निष्काः वक्षोभूषणानि । "निष्को ऽस्त्री हेम्नि  
+दीनारे साष्टे कर्षशते पले । वक्षोविभूषणे कर्षे" इति वैजयन्ती । धनम्  
+उक्तरूपम् । आदिशत् आदाय गच्छतेति भृत्यानाज्ञापयामास
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रुक्मेति । रुक्मनिष्काणि वक्षोभूषणानि कण्ठभूषणानि वा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रुक्मेति । द्वे रुक्मनिष्काणां सहस्रे अश्वशतानि षोडश च धनं केकयीपुत्रं  
+भरतं सत्कृत्यादिशद्ददौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+रुक्मनिष्कसहस्रे द्वे इति। द्विपपूर्वा इति यावत्। निष्कंफलं, उरोभूषणे फले, दीनारेऽपिऽ इति, निष्कःधनमिति, चित्राजिनाद्युक्तरूपमित्यर्थः ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1166,6 +1814,15 @@ So too did Aśvapati swiftly give unto Bharata as attendants (_dadāv aśvapati�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+King As'vapati gave with speed 
+Prince Bharat on his way to lead.
+
+And noble elephants, strong and young, 
+From sires of Indras'ira sprung,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1211,6 +1868,31 @@ quickly and were well trained
 
 His maternal uncle bestowed upon him as wealth handsome elephants of the Airāvata lineage and from the Indraśiras mountains (_airāvatān aindraśirān nāgān vai priya-darśanān_), as well as swift, well-trained mules (_kharāñ śīghrān susaṃyuktān mātulo &#x27;smai dhanaṃ dadau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अमात्यान्स्वीयान् । अश्वपतिः केकयः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तथेति । अश्वपतिः केकयराजः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेति । अभिप्रेतान्स्वेप्सितान्विश्वास्यान्विश्वासार्हाननुयायिनः  
+अनुगमनशीलानमात्यान्स्वमन्त्रिणः अश्वपतिः केकयराजः भरताय ददौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तथाऽमात्यानिति। स्वीयानिति शेषः। विश्वास्यान्विश्वासनीयान्, ऋहलोर्ण्यत्। अश्वपतिःकेकयः, तेषां कुलनामधेयम्, गजपत्यादिवत् ॥ २१ ॥
+
+१जीविनःङ।
+
+अमासह प्राणान् त्यजन्तीत्यमात्याः, तान्गो। अङ्गरक्षकविशेषानिति भावः। सह इत्यर्थकं अमाऽ इत्यव्ययम् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1220,6 +1902,21 @@ His maternal uncle bestowed upon him as wealth handsome elephants of the Airāva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And others tall and fair to view 
+Of great Airávat's lineage true:
+
+And well yoked asses fleet of limb 
+The prince his uncle gave to him.
+
+And dogs within the palace bred, 
+Of body vast and massive head,
+
+With mighty fangs for battle, brave, 
+The tiger's match in strength, he gave.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1264,6 +1961,37 @@ possessing strength and vitality of a tiger and which were using their tusks as 
 
 And he gave as a parting gift massive-bodied hounds having fangs for their weapons (_daṃṣṭrāyudhān mahā-kāyāñ śunaś copāyanaṃ dadau_), reared to great size inside the inner apartments and endowed with the valour and strength of tigers (_antaḥ-pure &#x27;tisaṃvṛddhān vyāghra-vīrya-balānvitān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऐरावतानिरावत्पर्वतभवानैरावतकुलोद्भवान्वा । ऐन्द्रशिरानिन्द्रशिरनामकदेशभवान्नागान्नगजान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मातामहकृतसत्कारप्रकारमुक्त्वा मातुलकृतसत्कारप्रकारमाह--ऐरावतानित्यादिना  
+। ऐरावतान् इरावतपर्वतभवान् । ऐन्द्रशिरान् इन्द्रशिराख्यपर्वतभवान् ।  
+शीघ्रान् वेगवतः । सुसंयुक्तान् परिचितान्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऐरावतानित्यादि । ऐरावतान् ऐरावतकुलोद्भवान् । ऐन्द्रशिरान् प्रशस्तगजोत्पत्तिहेतुभूतेन्द्रशिरनामकदेशोद्भवान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपसंहरन्नाह-- ऐरावतानिति । ऐरावतानिइरावत्पर्वतोद्भवानैरावतकुलोद्भवांश्च  
+ऐन्द्रशिरानिन्द्रशिराभिधदेशोद्भवांश्च  
+नागान्गजान्प्रियदर्शनान्सुसंयुक्ताञ्छिक्षितान्खरानश्वतरांश्च धनं ददौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इरावत्पर्वतभवाः ऐरावताः, तथा इन्द्रशिरःपर्वतभवाः ऐन्द्रशिराः नागाः। न नामनि विप्रतिपत्तिरिति इन्द्रशिरेत्यकारान्तं प्रातिपदिकम् ॥ २२ ॥
+
+ऐरावतकुलोद्भवान् वाति।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1273,6 +2001,15 @@ And he gave as a parting gift massive-bodied hounds having fangs for their weapo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Yet Bharat's bosom hardly glowed 
+To see the wealth the king bestowed;
+
+For he would speed that hour away, 
+Such care upon his bosom lay:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1316,6 +2053,20 @@ son, who was then in a hurry to go.
 
 Having taken leave of his maternal grandfather and his maternal uncle Yudhājit (_sa mātāmaham āpṛcchya mātulaṃ ca yudhājitam_), Bharata mounted his chariot and set forth accompanied by Śatrughna (_ratham āruhya bharataś śatrughna-sahito yayau_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । गमनत्वरया हेतुना केकयेन्द्रेण दत्तं धनं भरतो नाभ्यनन्दत
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मण्डलाकारतया रथप्रवर्तनसाधनं चक्रं मण्डलचक्रं, चतुर्दिक्चक्रमध्यस्थंयथाऽस्माभिः काञ्च्यादावनुभूयतेतद्युक्तस्तथा मत्वर्थीयाजन्तः। उष्ट्रादिभिर्युक्ता भृत्या इति। मातुलप्रेरिता इति शेषः ॥ २४ ॥
+
+१अयं श्लोकः स मातामहमपृच्छ्यऽ इत्युत्तरश्लोकानन्तरमेव सर्वत्र दृश्यते।
+
+दत्तं धनं नाभ्यनन्दतेति किमल्पमत्या? नेत्याहगमनत्वरयेति। दत्तोपलालनावकाशाभावादेवेत्यर्थः ॥ २५ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1333,6 +2084,12 @@ Weighed down by anxiety over the envoys’ haste and his dark dream, Bharata tak
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Those eager envoys urged him thence, 
+And that sad vision's influence.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1376,6 +2133,12 @@ formed at that time in his heart.
 
 For a very great anxiety arose in his heart at that time (_babhūva hy asya hṛdaye cintā sumahatī tadā_), both on account of the haste of the envoys and from having seen that dream (_tvarayā cāpi dūtānāṃ svapnasyāpi ca darśanāt_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बभूवेति । स्वप्नस्य दर्शनाद्दूतानां त्वरया च अस्य भरतस्य हृदये सुमहती  
+चिन्ता बभूव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1385,6 +2148,18 @@ For a very great anxiety arose in his heart at that time (_babhūva hy asya hṛ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He left hia court-yard, crowded then 
+With elephants and steeds and men,
+
+And, peerless in immortal fame, 
+To the great royal street he came.
+
+He saw, as farther still he went, 
+The inner rooms most excellent,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1429,6 +2204,59 @@ horses and entered the excellent royal high way.
 
 Passing beyond his own residence thronged with men, elephants, and horses (_sa sva-veśmābhyatikramya nara-nāgāśva-saṃvṛtam_), the glorious prince reached the supreme and mighty royal highway (_prapede sumahac chrīmān rāja-mārgam anuttamam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स इति । स मातामहादिभ्यो लब्धधनो यात्रापरिकरसंनाहनाय स्ववेश्माभिगम्य कृतयात्रापरिकरस्ततोऽभ्यतिक्रम्य निर्गत्य नरादिसंकुलं राजमार्गं प्रपेदे । सुमहती श्रीः सुमहच्छ्रीस्तद्वान् ।
+
+अभ्यतीत्य स्वगृहाद्राजगृहपर्यन्तं राजमार्गमतीत्येत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स स्ववेश्मेति । स्ववेश्माभ्यतिक्रम्येत्यस्मादनुवादात्स्ववेश्मप्राप्तिरनुक्तापि अनुमेया । अयमत्र क्रियाक्रमः मातामहमातुलाभ्यां दत्तं धनं गृहीत्वा स्ववेश्म प्रविश्य तत्र गमनसंविधानं कृत्वा निर्गत्य पुनश्च राजभवनं गत्वा तौ दृष्ट्वा ततो निष्क्रम्य बहिर्निर्गत इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वस्वेति । स्वस्ववेश्म स्वकीयत्वेनाभिमतनिखिलगृहाणि अभ्यतिक्रम्य  
+त्यक्त्वा नरनागाश्वसङ्कुलं राजमार्गं श्रीमान्भरतः प्रपेदे प्राप
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स स्ववेश्म व्यतिक्रम्य नरनागाश्वसंवृतम्।
+
+प्रपेदे सुमहच्छ्रीमान् आविवेशानिवारितः ॥ २७ ॥
+
+स इति एवं सभायां सम्प्राप्तनियोगजीवाजीवधनबलोपेतः स्ववेश्म व्यतिक्रम्येति। यात्रापरिकरसन्नाहाय स्ववेश्माभिगम्य कृतसन्नाहः स्ववेश्मनो निर्गत्य राजमार्गं प्रपेदे। सुमहच्छ्रीमान्ऽ इत्येकं पदम्। पुंवद्भावानन्तरं मतुप् ॥ २७ ॥
+
+तथा च राज्ञा मातुलेन च स्वगृह एव सत्कृतः मातामह्यादिदर्शनार्थं अन्तःपुरं गतवानिति बोध्यम्। अथ वा भरतस्य दुःखप्रदर्शनदूतागमनवृत्तान्तश्रवणेन केकयमातुलौ स्वगृहमेवागताविति द्रष्टव्यम्। सुमहच्छ्रीमान्सुमहाश्रीमान्गो।
+
+॥ २।७०।२६,२७ ॥ ॥ २।७०।२८,२९ ॥
+
+स मातामहमापृच्छय मातुलं च युधाजितम्।
+
+रथमारुह्य भरतः शत्रुघ्नसहितो ययौ ॥ २८ ॥
+
+बलेन गुप्तो भरतो महात्मा
+
+सहार्यकस्यात्मसमैरमात्यैः।
+
+आदाय शत्रुघ्नमपेतशत्रुः
+
+गृहाद्ययौ सिद्ध इवेन्द्रलोकात् ॥ २९ ॥
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये अयोध्याकाण्डे सप्ततितमः सर्गः
+
+बलेनस्वीयेन मातुलीयेन च। भार्यया सहितः सभार्यकः काल(३१)मानः? सर्गः ॥ २९ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायां अयोध्याकाण्डे सप्ततितमः सर्गः
+
+आर्यकस्यमातामहस्यगो।
+
+॥ २।७०।२८,२९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1438,6 +2266,12 @@ Passing beyond his own residence thronged with men, elephants, and horses (_sa s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And passed the doors, to him unclosed, 
+Where check nor bar his way oppossd.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1481,6 +2315,22 @@ the glorious Bharata entered those gynoecia.
 
 Having crossed beyond it, the noble-minded prince then beheld the inner apartments (_abhyatītya tato &#x27;paśyad antaḥ-puram udāra-dhīḥ_); then glorious Bharata entered that inner palace unhindered (_tatas tad bharataś śrīmān āviveśānivāritaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्तःपुर इति । मातुल इत्यनुषज्यते
+
+स इति । स्ववेश्म व्यतिक्रम्येत्यनेन स्ववेश्मप्रवेशो ऽर्थसिद्धः । तथा च  
+राज्ञा मातुलेन च स्वगृह एव कृत सत्कारो मातामह्यादिदर्शनार्थमन्तःपुरं  
+गतवानिति बोध्यम् । अथवा भरतस्य दुःस्वप्नदर्शनदुःखदूतागमनवृत्तान्तश्रवणेन  
+केकयमातुलौ स्वगृहमेवागताविति द्रष्टव्यम् । सुमहच्छ्रीमान् सुमहाश्रीमान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभ्यतीत्येति । ततो राजमार्गादभ्यतीत्यागत्य अन्तःपुरमपश्यत् । ततो  
+दर्शनानन्तरमनिवारितो भरत अन्तःपुरमाविवेश अन्तःपुरमित्युभयान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1490,6 +2340,15 @@ Having crossed beyond it, the noble-minded prince then beheld the inner apartmen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There Bharat stayed to bid adieu 
+To grandsire and to uncle too,
+
+Then, with S'atrughna by his side, 
+Mounting his car, away he hied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1533,6 +2392,22 @@ and set out on a chariot (for Ayodhya) along with Satrughna.
 
 Having taken leave of his maternal grandfather and his maternal uncle Yudhājit (_sa mātāmaham āpṛcchya mātulaṃ ca yudhājitam_), Bharata mounted his chariot and set forth accompanied by Śatrughna (_ratham āruhya bharataś śatrughna-sahito yayau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मातुलं च । चेन मातामहीमातुलान्यौ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । मातामहं स्वेनैव सहान्तःपुरमागतं मातुलं च तथाभूतम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सः मातामह्याद्यनुज्ञातो भरतः मा तामहं मातुलं चापृछ्य रथमारुह्य  
+ययौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1542,6 +2417,17 @@ Having taken leave of his maternal grandfather and his maternal uncle Yudhājit 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The strong-wheeled cars were yoked, and 
+they
+
+More than a hundred, rolled away: 
+Servants, with horses, asses, kine,
+
+Followed their lord in endless line. So, guarded by his own right hand,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1594,6 +2480,29 @@ old version is taken -as the clause "chariots with round wheels " appears to be 
 
 Yoking over a hundred chariots with round wheels (_rathān maṇḍala-cakrāṃś ca yojayitvā paraś-śatam_), attendants followed behind the departing Bharata with hosts of camels, oxen, and horses (_uṣṭra-go-&#x27;śva-balair bhṛtyā bharataṃ yāntam anvayuḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मण्डलाकाराणि चक्राणि येषां तान् । कतकस्तु - मण्डलाकारतया रथप्रवर्तनसाधकं चक्रं मण्डलचक्रं चतुर्दिक्कचक्रमध्यस्थं तद्येषां तान् । काश्मीरादौ च तथेदानों प्रसिद्धमित्याह ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रथानिति । मण्डलचक्रान् वर्तुलचक्रयुक्तान् । परःशतं शतात्परान्  
+"पङ्क्तिविंशति" इत्यादिसूत्रे निपातनादेक वचनम् । रथानुष्ट्रादिभिः  
+संयोज्य भृत्याः यान्तं भरतमन्वयुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रथानिति । मण्डलचक्रान् मण्डलानि मण्डलाकाराणि मण्डलाकारतया योजितानि चक्राणि येषां तान् रथान् । योजयित्वा मेलयित्वा । उष्ट्रगोश्वबलैः सह भृत्या ययुरिति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रथानिति । मण्डलचक्रान्मण्डलानि मण्डलाकारसम्पादकानि चक्राणि येषां तान्परं  
+भिन्नं शतं रथानुष्ट्रादिभिर्योजयित्वा भरतमन्वयुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1605,6 +2514,19 @@ Yoking over a hundred chariots with round wheels (_rathān maṇḍala-cakrāṃ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Forth high-souled Bharat hied, 
+Surrounded by a lordly band
+
+On whom the king relied. Beside him sat S'atrughna dear,
+
+The scourge of trembling foes: 
+Thus from the light of Indra's sphere
+
+A saint made perfect goes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1672,6 +2594,38 @@ to possess supernatural faculties) would start from Indraloka( the world of cele
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Guarded by the army, high-souled Bharata, free of foes (_balena gupto bharato mahātmā... apeta-śatruḥ_), taking Śatrughna along with his maternal grandfather’s ministers who were like his own self (_sahāryakasyātma-samair amātyaiḥ ādāya śatrughnam_), departed from the palace like a Siddha from Indra’s heaven (_gṛhād yayau siddha ivendra-lokāt_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बलेन स्वीयेन मातुलीयेन च । आर्यकस्य
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बलेनेति । महात्मा महाधैर्यो भरतः । आर्यकस्य मातामहस्य । बलेन गुप्तः  
+आत्मसमैः स्वप्रभावसदृशैः । अमात्यैः सह शत्रुघ्नमादाय अपेतशत्रुः  
+निष्कण्टकः सन् इन्द्रलोकात् सिद्धो देवजातिरिव गृहाद्ययौ
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमदयोध्याकाण्डे सप्ततितमः  
+सर्गः ॥ ७० ॥
+
+इति श्रीगो० श्रीरामायणभूषणे पीता० अयोध्याकाण्डव्याख्याने सप्ततितमः सर्गः  
+॥ ७० ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+बलेनेति । आर्यकस्य केकयराजस्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बलेनेति । बलेन मातामहप्रेषितसेनया गुप्तो रक्षितो भरतः शत्रुघ्नमादाय  
+आर्यकस्य मातामहस्य आत्मसमैः अमात्यैः सह इन्द्रलोकात्सिद्ध इव गृहाद्ययौ
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावयोध्याकाण्डे  
+सप्ततितमः सर्गः
 </details>
 </details>
 

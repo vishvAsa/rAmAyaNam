@@ -46,6 +46,20 @@ Sumantra resumes the ancient prophecy of Bhagavān Sanatkumāra: how the righteo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+And he said again, O foremost of monarchs, do you listen to me as I relate how that intelligent Sanatkumāra, best of deities, spoke.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Again, O best of kings, give ear: 
+My saving words attentive hear,
+
+And listen to the tale of old 
+By that illustrious Bráhman told,
+</details>
+
 <details><summary>मूलम्</summary>
 
 भूय एव हि राजेन्द्र शृणु मे वचनं हितम् ।  
@@ -106,6 +120,24 @@ regarding the era-system of ancient India at endnote.
 
 **Rāmavarman (_Tilaka_)** explains the narrative transition at the opening of Sarga 11: having first narrated Sanatkumāra’s ancient prophecy in Sarga 9 and then answered Daśaratha’s parenthetical inquiry in Sarga 10 as to how Ṛṣyaśṛṅga was brought to Aṅga, the aged minister Sumantra now resumes the remainder of Sanatkumāra’s prophecy (_bhūya eva... śṛṇu me vacanaṃ hitam_) specifically to counsel Daśaratha that the King himself must travel in person to bring the sage (_tadānayanārthaṃ mahārājenaiva gantavyam iti bodhayitum_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भूय एवेति । देवप्रवरः देवश्रेष्ठः प्रकृतः सनत्कुमार उच्यते । कथायां पूर्वकथायां समाप्तायां सत्यां यथेति यदित्यर्थे तदब्रवीत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ऋष्यशृङ्गो भवद्भिरवश्यमानेतव्य इति बोधयितुं सुमन्त्रः स्वपूर्वश्रुतमाह  
+भूय इत्यादिभिः । हे राजेन्द्र देवप्रवरः देवश्रेष्ठः स सनत्कुमारः कथायां  
+नानेतिहासवर्णनावसरे एव हितं हितकारकं वचनं यथा येन प्रकारेणाब्रवीत् एवं  
+तेन प्रकारेणैव मे मत्तः शृणु
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं रोमपादप्रसङ्गेन दशरथस्य ऋश्यशृङ्गात् पुत्रप्राप्तिकथां ब्रह्मपुत्रीयामुक्त्वा अथ प्राधान्यात् ऋश्यशृङ्गाद्दशरथस्य पुत्रप्राप्तिकथा च कालान्तरोक्ता ब्रह्मपुत्रीया ऽस्तीति सुमन्त्रो ऽनेकयुगवृद्धो राज्ञः ऋश्यशृङ्गानयनमेव साक्षात्पुत्रप्राप्तिसाधनमिति स्थैर्यायाह--भूय इत्यादि । स देवप्रवर इति । यः पूर्वं रोमपादप्रसङ्गेन त्वत्पुत्रोपायमुक्तवान् स ब्रह्मपुत्र इत्यर्थः । कथायामिति । कालान्तरीयायामिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -115,6 +147,17 @@ regarding the era-system of ancient India at endnote.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+In the line of Ikṣvāku will be born a righteous king, named Daśaratha, fair of form, and firm in promise.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Of famed Ikshváku's line shall spring 
+('Twas thus he spoke) a pious king,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -152,6 +195,28 @@ resplendent and truthful one to his vow." [Said Sanat Kumara, the Sage.] [1-11-2
 
 “‘Born in the lineage of the Ikṣvākus, there shall arise a most righteous monarch (_sudhārmikaḥ_), glorious and true to his word (_satyapratiśravaḥ_), King Daśaratha by name.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सत्यप्रतिश्रवः सत्यप्रतिज्ञः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इक्ष्वाकूणामिति । सत्यप्रतिश्रवः सत्यप्रतिज्ञः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वचनस्वरूपमाह इक्ष्वाकूणामिति । सुधार्मिकः परमधर्माचरणशीलः इक्ष्वाकूणां  
+कुले जातः प्रकटितश्रीमान्सर्वसम्पत्तिविशिष्टः सत्यप्रतिश्रवाः  
+सत्यप्रतिज्ञः राजा महाराजाधिराजो नाम्ना दशरथः दशरथनामा भविष्यति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सत्यप्रतिश्रवःसत्यप्रतिज्ञः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -165,6 +230,26 @@ resplendent and truthful one to his vow." [Said Sanat Kumara, the Sage.] [1-11-2
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+That king will contract friendship with the ruler of the Aṅgas. And the latter will have a highly pious daughter, Śāntā by name. And the (old) king of the Aṅgas will have a son, named Romapāda.
+</details>
+
+<details><summary>Griffith</summary>
+
+Named Das'aratha, good and great, 
+True to his word and fortunate.
+
+He with the Angas' mighty lord 
+Shall ever live in sweet accord,
+
+And his a daughter fair shall be, 
+S'ántá of happy destiny.
+
+But Lomapád, the Angas' chief, 
+Still pining in his childless grief,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -263,6 +348,63 @@ _____________
 
 To clarify why Romapāda was called _aṅgarāja_ in v. 3, v. 4 notes that he was the son of King Aṅga, eponymous monarch of the Aṅga realm (_aṅganāmakasya_, **Tilaka** and **Śiromaṇi**). In v. 5, Daśaratha’s plea _tvayājñaptaḥ śāntābhartā mama kratum āhareta_ shows why he must approach Romapāda first: since Romapāda is Śāntā’s adoptive father, Ṛṣyaśṛṅga will officiate at Daśaratha’s sacrifice at his father-in-law’s affectionate bidding.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कोऽसावङ्गराज इत्यत्राह-पुत्र इति । अङ्गस्याङ्गनामकस्य । तं रोमपादं गमिष्यति । ऋष्यशृङ्गानयनार्थमिति शेषः । तमित्यस्य प्रतीति शेषः ।
+
+गमनप्रयोजनमाह-अनपत्य इति । आहरेत निर्वहेत् । चकारेण धर्मार्थं च ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुत्रस्त्वङ्गस्य राज्ञस्तु रोमपाद इति श्रुतः ।
+
+पुत्र इति । अङ्गस्य राज्ञः अङ्गराजस्य
+
+अनपत्य इति । अहमनपत्यो ऽस्मि, तस्मात् मम कुलस्य सन्तानार्थमविच्छेदार्थं  
+शान्ताभर्ता क्रतुमाहरेत अनुतिष्ठतु, इति वक्ष्यतीति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अङ्गराजेनेति । अङ्गराजेन तस्य दशरथस्य सख्यं भविष्यति
+
+तमेवाङ्गराजं विशिनष्टि पुत्रस्त्विति । अङ्गस्य अङ्गाख्यस्य राज्ञः रोमपाद इति श्रुतः प्रसिद्धः पुत्रः, अस्य शान्तानाम कन्या च भविष्यतीति पूर्वक्रियया प्रत्येकमभिसम्बध्यते । तं रोमपादम्
+
+अनपत्य इति । आहरेत् निर्वहेत् । सन्तानार्थं वंशाविच्छेदार्थम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अङ्गेति । तस्य प्रसिद्धस्य राज्ञो दशरथस्य रोमपादेन साकं सख्यं भविष्यति ।  
+अङ्गं स्वपितरं राजयति तद्वत् राजते वा । तेन अङ्गराजेन अस्य राज्ञो  
+दशरथस्य शान्ता नाम कन्या भविष्यति । चकारेण कन्याद्वारा वंशप्ररोहणाय  
+दशरथदत्तशान्ता कन्यात्वेन रोमपादेन गृहीता इति तस्यापि कन्या शान्ता  
+भविष्यति । चकारान्तरं सहार्थे । यत्तु अस्येत्यनेनाङ्गराजपरामर्शः ।  
+तत्सर्वनाम्नामुत्सर्गतः प्रधानपरामर्शित्वमिति नियमविरोधात्  
+प्रत्यासत्तिन्यायविरोधाच्च ऽरोमपाद इति ख्यातस्तस्मै दशरथः सखा । शान्तां  
+स्वकन्यां प्रायच्छद् ऋष्यशृङ्ग उवाह ताम्ऽ इति भागवतविरोधाच्च हेयम्
+
+रोमपादः कस्य वंश इत्याकाङ्क्षायामाह पुत्र इति । अङ्गस्य अङ्गसञ्ज्ञस्य  
+राज्ञः पुत्रः रोमपाद इति श्रुतः ख्यातः । महायशाः दशरथः तम् अङ्गराजं  
+रोमपादं गमिष्यत्येव । तुना अङ्गराजेन पूजितश्च भविष्यति । एकस्तुशब्दः  
+एवार्थः
+
+तत्रागतदशरथोक्तिमाह अनपत्य इति । हे धर्मात्मन् अनपत्यः  
+अप्रादुर्भूतस्वनित्यपुत्रकः अहमस्मि । अतः कुलस्य मम वंशस्य सन्तानार्थं  
+प्रवृद्ध्यर्थं त्वया आज्ञप्तः त्वदाज्ञां प्राप्तः शान्ताभर्ता शान्तापतिः  
+ऋष्यशृङ्गः मम क्रतुं मदीप्सितयागमाहरेत् कारयेत् । चो हतौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अङ्गराजेनरोमपादेन । तस्येति । दशरथस्येति यावत् । येनाङ्गराजेन दशरथस्य सख्यं भविष्यति, अस्याङ्गराजस्य शान्ताख्या कन्या च भविष्यति
+
+किंनामको ऽसावङ्गदेशाधिपतिः राजा ? येन दशरथस्य सख्यमित्यत्रोक्तम्--पुत्र इत्यादि । अङ्गस्यअङ्गदेशाधिपतेः राज्ञः पुत्रः, दशरथसखा च रोमपाद इति श्रुतः । तं रोमपादं स्वमित्रं गमिष्यतीति । ऋश्यशृङ्गानयनार्थमिति शेषः
+
+तदेव प्रतिपाद्यते--अनपत्यो ऽस्मीत्यादि । धर्मात्मा धर्मदेवतावतारमूर्तिः । शान्तायास्त्वत्पुत्र्याः भर्ता त्वद्गृहवासी, ऋश्यशृङ्ग इति यावत् । एवं स्थिते पाङ्क्ते पूर्वापराविरुद्धे कश्चित्--कन्या चास्येत्यत्र अस्य दशरथस्य शान्ताख्या भविष्यतीत्यवोचत् । एवं मृषा प्रलप्य तत्समर्थनाय भूयो ऽनेकमृषा ऽवोचत् । प्रलपतु नाम । आहरेतेति प्रार्थने लिङ्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -280,6 +422,24 @@ Sanatkumāra’s prophecy concludes: Romapāda will gladly grant Śāntā’s hu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And repairing to him, the highly famous king Daśaratha will speak to Romapāda, O righteous-souled one! I am without issue. Let Śāntā’s husband, desired by you, take charge of this sacrifice of mine, to be celebrated with the object of my obtaining a son to perpetuate the race.
+
+Hearing these words of the king, and having pondered well, he will make over to him Ṛṣyaśṛṅga of subdued senses, together with Śāntā and his children.
+
+And taking that Vipra, that king, his mind free from anxiety, with a glad heart, will prepare for that sacrifice.
+</details>
+
+<details><summary>Griffith</summary>
+
+To Das'aratha thus shall say: 
+'Give me thy daughter, friend, I pray,
+
+Thy S'ántá of the tranquil mind, 
+The noblest one of womankind.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -336,6 +496,33 @@ agniin adhiita... *according to *shruti* scripture.
 
 $18
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्रुत्वेति । अस्य राज्ञो दशरथस्यैतद्वाक्यं श्रुत्वा मनसा च तस्यावश्यकर्तव्यतां विचिन्त्य निश्चित्य पुत्रवन्तं शान्ताभर्तारं प्रदास्यत इत्यन्वयः । पुत्रवन्तमित्यनेन ऽजातपुत्रः कृष्णकेशोऽग्नीनादधीतऽ इति विध्युक्तमग्न्याधानाधिकारित्वं सूचितम् । तेनाहिताग्नित्वेनात्विज्याधिकारस्तस्योक्तः । शान्तासहितं भर्तारमित्यर्थकेन शान्ताभर्तारमित्यनेन शान्तासाहित्यमपि सूचितम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+श्रुत्वेति । पुत्रवन्तं पुत्रफलकर्मवन्तं सञ्जातपुत्रं वा । यद्वा तपोमाहात्म्यात्पुत्रकामेष्ट्या पुत्रप्रदानसमर्थत्वात्पुत्रवन्तमित्युक्तिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+श्रुत्वेति । राज्ञः दशरथस्य अथ मङ्गलस्वरूपं तत्प्रसिद्धं वाक्यं श्रुत्वा  
+मनसा विचिन्त्य युक्तमेव याचते इति विचार्य । चकारेण अतो दास्यामीति  
+निश्चित्य । पुत्रवन्तं जातपुत्रकम् । किञ्च पुत्रो दशरथनित्यसुतो रामः  
+तद्वन्तम् तत्परायणमित्यर्थः । शान्ताभर्तारमात्मवान् परमबुद्धिमान्  
+प्रदास्यते । पुत्रवन्तमित्यनेन ऽजातपुत्रः कृष्णकेशो ऽग्नीनादधीतऽ इति  
+विधिबोधिताधिकारवत्ता सूचिता । रामपरायणमित्यनेन  
+तत्प्राकट्यस्यावश्यम्भावित्वं ध्वनितम् । शान्ताभर्तारमित्यनेन दाने  
+तत्साहित्यं सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मनसा स विचिन्त्येति । दशरथस्यास्मज्जामात्रा यज्ञप्रवर्तनमसहायेन दुश्शकम् । अतो मम दौहित्रसहितमेव जामातरं प्रेषयिष्यामि इति निश्चित्य पुत्रवन्तं शान्ताभर्तारं प्रदास्यते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -345,6 +532,18 @@ $18
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The father, swift to feel for woe, 
+Shall on his friend his child bestow;
+
+And he shall take her and depart 
+To his own town with joyous heart.
+
+The maiden home in triumph led, 
+To Rishyas'ring the king shall wed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -383,6 +582,26 @@ very felicitous in the depths of his heart. [1-11-7]
 
 “‘Having received that Brāhmaṇa sage, the King (Daśaratha), freed from the fever of his anxiety (_vigatajvaraḥ_), shall perform that sacrifice with a deeply gladdened heart (_prahṛṣṭenāntarātmanā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तं यज्ञं पुत्रकामेष्टिरूपम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रतीति । तं रोमपादसमर्पितं विप्रं प्रतिगृह्यैव विगतज्वरः  
+एतद्गमनेनावश्यं पुत्रप्राकट्यं
+
+भवितेति निश्चयेन विगतो निवृत्तः ज्वरः पुत्रवियोगजनितसन्तापो यस्य स  
+प्रसिद्धो राजा दशरथः प्रहृष्टेन हर्षविशिष्टेन अन्तरात्मना मनसा तमीप्सितं  
+यज्ञमाहरिष्यति ऋषिणा साधयिष्यति । चशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तं यज्ञमिति । पुत्रकामेष्टिरूपमिति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -394,6 +613,17 @@ very felicitous in the depths of his heart. [1-11-7]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And king Daśaratha, knowing duty and desirous of fame, with the intention of obtaining offspring and heaven, with folded hands, will appoint that best of Brāhmaṇas, Ṛṣyaśṛṅga, to conduct the ceremony. And that bringer of good will attain his object at the hands of that foremost of Brāhmaṇas.
+</details>
+
+<details><summary>Griffith</summary>
+
+And he with loving joy and pride 
+Shall take her for his honoured bride.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -464,6 +694,53 @@ svargo naiva ca naiva ca* There is no way out [in other worlds] for those withou
 
 All three commentators join vv. 8–9 as a single syntactic sentence (_ślokadvayam ekavākyam_) explaining the causal chain of Daśaratha’s threefold purpose: he chooses Ṛṣyaśṛṅga for the sacrifice (_yajñārtham = putrakāmeṣṭyartham_), through the sacrifice for progeny (_taddvārā prasavārtham = putrārtham_), and through progeny for the attainment of heaven and deliverance from the debt to the ancestors (_taddvārā svargārtham_), in accordance with the Śruti _nāputrasya loko ’sti_ (“there is no celestial world for one who is sonless,” **Govindarāja** and **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वरयिष्यति वरणं करिष्यति । तत्करोतीति णिच् ।
+
+वरणविषयमाह-यज्ञेति । यज्ञः प्रसवकारणम् । प्रसवः स्वर्गकारणमिति बोध्यम् । लभते लप्स्यते । तं कामं प्रार्थितं काम्ययज्ञम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्मिन् यज्ञे तमेव ऋत्विजं करिष्यतीत्याह तं चेति श्लोकद्वयमेकवाक्यम् ।  
+यष्टुं कामो यस्य स यष्टुकामः । "लुम्पेदवश्यमः कृत्ये तुङ्काममनसोरपि" इति  
+मकारलोपः । एवम्भूतो राजा तं वरयिष्यति । वरो वरणम् । "तत्करोति" इति णिच्  
+। अल्लोपस्य स्थानिवत्त्वाद्वृद्ध्यभावः
+
+किमर्थम् ? यज्ञार्थं पुत्रकामेष्ट्यर्थम्, तद्द्वारा प्रसवार्थं  
+पुत्रार्थम्, तद्द्वारा स्वर्गार्थम् । "नापुत्रस्य लोको ऽस्ति" इति  
+श्रुतेः । कामं काम्यक्रतुम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तं चेति श्लोकद्वयमेकं वाक्यम् । प्रसवार्थं सन्तानार्थम् । कामम्, काम्यक्रतुम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । यशस्कामः ईश्वरो ऽस्य पुत्रो ऽस्ति इति इह लोके ऽपि  
+प्रख्यात्यभिलाषी अत एव कृताञ्जलिः बद्धयुगलकरः जनेश्वरः जननियन्ता  
+धर्मवित्सकलधर्मस्य वेदिता राजा दशरथः तं शान्तापतिं  
+द्विजश्रेष्ठमृष्यशृङ्गं यज्ञार्थं पुत्रेष्टिनिर्वृत्त्यर्थं  
+प्रसवार्थमिष्टिफलीभूतस्वनित्यपुत्रप्राकाट्यार्थं स्वर्गार्थं  
+रावणोपद्रुतस्वर्गादिस्वास्थ्यार्थं च वरयिष्यति ऋत्विक्त्वेन स्वीकरिष्यति  
+। तात्स्थ्यात्ताच्छद्ब्यम् । चशब्दो हेत्वर्थे । सार्द्धश्लोक एकान्वयी
+
+लभत इति । स प्रसिद्धः विशांपतिः राजा दशरथः विप्रमुख्याद् ऋष्यशृङ्गात्तं  
+स्वेप्सितं कामं लभते च प्राप्स्यत्येव । चशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वरयिष्यतीति । वरःवरणम् । ऽतत्करोतिऽ इति णिच् । दिलोपस्य स्थानिवत्त्वाद्वृद्ध्यभावः ।
+
+एवं पाङ्क्ते, शाब्दिकमानी कश्चित् ऽआधृषाद्वाऽ इति णिच्, प्रयोगपरम्परावशात् वृद्ध्यभाव इत्यजल्पत्
+
+किंविषयकं वरणमित्यतो--यज्ञार्थम् । नापुत्रस्य लोको ऽस्तीति श्रुतेः । प्रसवःस्वर्गद्वारम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -473,6 +750,34 @@ All three commentators join vv. 8–9 as a single syntactic sentence (_ślokadva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And four sons will be born to him of immeasurable prowess, bringing fame to the family, and known by all.
+</details>
+
+<details><summary>Griffith</summary>
+
+And Das'aratha to a rite 
+That best of Bráhmans shall invite
+
+With supplicating prayer, 
+To celebrate the sacrifice
+
+To win him sons and Paradise, 
+That he will fain prepare. [^gr1_1_10_p2_n1]
+
+[^gr1_1_10_p2_n1]: 'Sons and Paradise are intimately connected in Indian belief. A man desires above every thing to have a son to perpetuate his race, and to assist with sacrifices and funeral rites to make him worthy to obtain a lofty seat in heaven or to preserve that which he has already obtained.' GORRESIO.
+
+From him the lord of men at length 
+The boon he seeks shall gain,
+
+And see four sons of boundless strength 
+His royal line maintain.'
+
+'Thus did the godlike saint of old 
+The will of fate declare,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -526,6 +831,18 @@ Gorresio via Ralph T. H. Griffith [1870-1874].
 
 “‘And four sons of boundless valor (_catvāro ’mitavikramāḥ_) shall be born to him, establishing the permanence of his royal dynasty (_vaṃśapratiṣṭhānakarāḥ_) and renowned among all beings.’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुत्रा इति । वंशप्रतिष्ठानं वंशाविच्छेदस्तत्कराः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ईप्सितं प्रकटयन्नाह पुत्रा इति । अस्य महाराजाधिराजदशरथस्य अमितविक्रमाः  
+अप्रमेयपराक्रमाः अत एव वंशप्रतिष्ठानकराः मनुवंशप्रतिष्ठासम्पादकाः अत एव  
+सर्वलोकेषु विश्रुताः ख्याताः चत्वारः पुत्रा भविष्यन्त्येव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -535,6 +852,17 @@ Gorresio via Ralph T. H. Griffith [1870-1874].
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus spoke formerly in the divine age, that worshipful and foremost of deities, Sanatkumāra.
+</details>
+
+<details><summary>Griffith</summary>
+
+And all that should befall unfold 
+Amid the sages there.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -585,6 +913,38 @@ Please refer endnote for *yuga* / era classification.
 
 **Tilaka**, **Śiromaṇi**, and **Govindarāja** gloss _devayuge_ as the ancient _Kṛtayuga_ (_Satyayuga_), when Sanatkumāra originally proclaimed this prophecy before the sages.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवमिति । पूर्वं पूर्वस्मिन्काले । कस्मिन्पूर्वकाले तत्राह-पुरा देवयुगे । एतच्चतुर्युगी प्राक्तनचतुर्युग्याद्ये । सत्ययुग इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमिति । पूर्वं पूर्वकाले । विभक्तिप्रतिरूपकमव्ययम् । पुरा पुराणः ।  
+देवयुगे कृतयुगे । यद्वा हे देव पुरा युगे, कृतयुग इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमिति । देवयुगे कृतयुगे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । हे देव देवप्रवरः देवश्रेष्ठः भगवान् सकलविद्याविज्ञाता प्रभुः  
+तत्त्वबोधनसमर्थः सः प्रसिद्धः सनत्कुमारः पुरायुगे सत्ययुगे पूर्वं  
+युगप्रारम्भे एवमनेन प्रकारेण कथामुक्तवान्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं स देवप्रवरः पूर्वं कथितवान् कथाम् ।
+
+सनत्कुमारो भगवान् पुरा देवयुगे प्रभुः ॥ ११ ॥
+
+पूर्वंविभक्तिप्रतिरूपकमव्ययम्, पूर्वस्मिन् काले । कस्मिन् पूर्वस्मिन् काले इत्यतः--पुरा देवयुग इति । कृतयुग इति यावत् ॥ १।११।१०,११ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -602,6 +962,17 @@ Urged by Sumantra to go in person rather than send a priest or envoy, Daśaratha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Therefore, do you, O tiger among men, repairing there, accompanied with your forces and equipage, yourself, O mighty king, bring Ṛṣyaśṛṅga over with due honours.
+</details>
+
+<details><summary>Griffith</summary>
+
+O Prince supreme of men, go thou, 
+Consult thy holy guide,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -660,6 +1031,29 @@ his narration. [1-11-12]
 
 On v. 12, **Tilaka** and **Govindarāja** note that Sumantra insists on _svayam eva_ (“in person, not through a family priest or envoy”) to show supreme reverence to Ṛṣyaśṛṅga. On v. 13 (_anumānya vasiṣṭham_), both commentators explain the delicate ritual etiquette: before inviting another priest to conduct a sacrifice, Daśaratha first recounts Sumantra’s report before his hereditary _purohita_ Vasiṣṭha and obtains his explicit blessing—for otherwise Vasiṣṭha might justly feel slighted (_anyathā mayi purohite sthite yajñārthaṃ katham anyānayanam iti tasya kopaḥ syāt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतत्कथाकथनस्य विवक्षितमर्थमाह-स इति । स्वयमेवेति । न तु पुरोहितादिद्वारा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । स त्वं पुत्रार्थी त्वम्, सुसत्कृतं सुसत्कारार्हम् । स्वयमेव, न  
+तु पुरोहितादिद्वारा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स त्वमिति । हे पुरुषशार्दूल पुरुषसिंह राजेन्द्र सबलवाहनः राजपरिकरसहितः  
+सः प्रसिद्धस्त्वं स्वयमेव गत्वा सुसत्कृतं तम् ऋष्यशृङ्गमानयैव । चशब्द  
+एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स्वयमेवेति । न पुरोहितादिद्वारा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -670,6 +1064,34 @@ On v. 12, **Tilaka** and **Govindarāja** note that Sumantra insists on _svayam 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing Sumantra’s words, Daśaratha was exceedingly delighted. And hearing these words, and permitted by Vasiṣṭha, he, accompanied with the ladies, and his courtiers, set out for the place where that twice-born one was.
+
+And gradually passing by woods and fells, he arrived at the place where that foremost of ascetics was.
+</details>
+
+<details><summary>Griffith</summary>
+
+And win, to aid thee in thy vow, 
+This Bráhman to thy side.'
+
+Sumantra's counsel, wise and good, 
+King Das'aratha heard,
+
+Then by Vas'ishtha's side he stood 
+And thus with him conferred:
+
+'Sumantra counsels thus: do thou 
+My priestly guide, the plan allow.'
+
+Vas'ishtha gave his glad consent, 
+And forth the happy monarch went
+
+With lords and servants on the road 
+That led to Rishyas'ring's abode.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -848,6 +1270,44 @@ is obtained, after asking Sumantra to reiterate what all was said, to sage Vashi
 
 Hearing the words of Sumantra, King Daśaratha was filled with joy; and having sought the permission of Sage Vasiṣṭha (_anumānya vasiṣṭhaṃ ca_) after reflecting upon the charioteer’s counsel,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनुमान्य कृतानुमतिकं कृत्वा । अन्यथा मयि पुरोहिते स्थिते यज्ञार्थं कथमम्यानयनमिति तस्य क्रोधः स्यात् । अनुमतौ हेतुः । सूतवाक्यं निशाम्येति । श्रावयित्वेत्यर्थः ।
+
+यत्र रोम-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनुमान्येति । अनुमान्य कृतानुमतिकं कृत्वा, अन्यथा मयि स्थिते  
+कथमयमन्यमाह्वयतीति वसिष्ठः कुप्येत्, अतः  
+सुमन्त्रोक्तकथोक्तिपूर्वकमनुमान्येत्यर्थः । अनुमान्य वसिष्ठं च सूतवाक्यं  
+निशम्य च इति वचनभङ्ग्या पुनर्वसिष्ठसन्निधौ सा कथा प्रस्ताविता  
+सुमन्त्रमुखेनैवेति गम्यते । अतो वसिष्ठेनानुमतिः कृतेति मन्तव्यम् ।  
+सान्तःपुरतया गमनं जामात्रुपलालनरीत्या शान्तया सहानयनार्थम् । यत्र  
+रोमपादनगरे
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अनुमान्येति । अनुमान्य अनुज्ञां प्राप्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अन्विति । सान्तःपुरः अन्तःपुरसहितः सहामात्यः अमात्यसहितः दशरथः सूतवाक्यं  
+निशम्य श्रुत्वा वसिष्ठमनुमान्य च वसिष्ठसम्मतिं लब्ध्वा चेत्यर्थः । यत्र  
+यस्मिन्पुरे स द्विजः ऋष्यशृङ्गः तत्रैव प्रययौ । एकश्चकार एवार्थे ।  
+सान्तःपुर इत्युक्त्या औत्सुक्याधिक्यं सूचितम् । वसिष्ठमनुमान्येत्यनेन  
+राज्ञो मर्यादापालकत्वं व्यक्तम् । वसिष्ठस्य सम्मतिदानेन त्रिकालज्ञत्वं  
+व्यक्तम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अनुमान्य--कृतानुमतिकं कृत्वा । उक्तप्रक्रियः । पुरोहिते मयि स्थिते कथं यज्ञार्थं अन्यानयनमिति शङ्काप्रसङ्गात्तदनुमतिस्सुमन्त्रोक्तवृत्तान्तकथनद्वारा । यत्रेति । रोमपादसमीप इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -857,6 +1317,18 @@ Hearing the words of Sumantra, King Daśaratha was filled with joy; and having s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Forests and rivers duly past, 
+He reached the distant town at last
+
+Of Lomapád the Angas' king, 
+And entered it with welcoming.
+
+On through the crowded streets he came, 
+And, radiant as the kindled flame,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -901,6 +1373,13 @@ Accompanied by the queens of his inner apartments and by his ministers (_sānta�
 
 Why did Daśaratha travel _sāntaḥpuraḥ_, accompanied by the queens of his inner apartments? **Govindarāja** and **Tilaka** explain that it was both so the queens could rejoice in beholding their daughter Śāntā (_kanyāsnehāt_) and to invite their son-in-law home under the gracious custom of a family visit with Śāntā (_jāmātṛ-upalālana-rītyā śāntayā sahānayanārtham_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वनानीति । वनानि सरितश्च शनैःशनैः व्यतिक्रम्य पारं प्राप्य यत्र  
+मुनिपुङ्गवः ऋष्यशृङ्गो ऽस्ति तं देशमभिचक्राम । वैशब्दः  
+यथायोग्यावान्तरदेशनिवाससूचकः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -910,6 +1389,17 @@ Why did Daśaratha travel _sāntaḥpuraḥ_, accompanied by the queens of his i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And coming before that best of regenerate ones, he saw that sage’s son near Romapāda, like that of a flaming, fire.
+</details>
+
+<details><summary>Griffith</summary>
+
+He saw within the monarch's house 
+The hermit's son most glorious.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -960,6 +1450,49 @@ He arrived at that region where the bull among sages resided; and approaching th
 
 Under the reading _dadarśādau_ (CE / **Govindarāja** / **Śiromaṇi**), even though Ṛṣyaśṛṅga was seated beside Romapāda, Daśaratha’s gaze fell _first_ upon the blazing sage out of supreme devotion (_tasmin bhaktyatiśayadyotanārtham_). In v. 16cd–17ab, all three commentators clarify that _rājā_ is King Romapāda, who with a heart thrilled by friendship (_sakhitvāt_) offered special hospitality to King Daśaratha.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शान्तादानादिवृत्तान्तलाभेन पुनराश्रमं परावृत्त्यागमनवर्णनं तदपि तत्त्वज्ञत्व एवोपपद्यते । अन्यथा स्वपुत्रस्य गणिकाद्वारकब्रह्मचर्यविलोपोपकृतो रोषोऽङ्गस्य तस्य केनाप्युपायेन वारयितुमशक्य इत्यलम् ।  
+३३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे दशमः सर्गः ।  
+एवं सनत्कुमारोक्तकथां तत्प्रसङ्गे ऋष्यशृङ्गानयनकथां च सांप्रतिकीमुक्त्वा तदानयनार्थं महाराजेनैव गन्तव्यमिति बोधयितुमनेकयुगवृद्धः सुमन्त्रः पुनरपि तदर्थगर्भां सनत्कुमारोक्तां कथाम्राह-भूय एवेति । देवप्रवरः सनत्कुमारः । यथेति यदिदित्यर्थे ।  
+अभिचक्राम जगाम । तं देशमासाद्य प्राप्य । अथो अनन्तरम् । रोमपादसमीपे द्विजश्रेष्ठं ऋषिपुत्रं ददर्श । ततस्तदागमनानन्तरं राजा रोमपादस्तस्य राज्ञो दशरथस्य यथान्यायं यथाविधि विशेषतः । अत्यादरेण पूजां चक्र इत्यन्वयः । आदरे हेतुः सखित्वम् ।
+
+सुहृदं रोमपादम् ।
+
+पादराष्ट्रे ।  
+१७ ॥ सख्यमिति । सख्यं स्वमैत्री । संबन्धकं यौनादिसंबन्धः । ऋषिपुत्राय रोमपादेनाख्यातं कथितम् । तदा तच्छ्रवणानन्तरकाले तं दशरथं प्रत्यपूजयत् । ऋष्यशृङ्ग इति शेषः । तेन सह रोमपादेन सह संबन्धश्चायं तादृशो येन दशरथस्यापि जामातृत्वव्यवहारयोग्य ऋष्यशृङ्गः । एतदेवाभिप्रेत्योक्तं प्राक्तव जामातेति । क्वचित्तैवं पठ्यतेऽपिऽअनेन मेऽनपत्याय दत्तेयं वरवर्णिनी । याचते पुत्रतुल्यैषा शान्ता प्रियतरात्मजा ॥ सोऽयं ते श्वशुरो ब्रह्मन्मथैवाहं तथा नृपःऽ इति । अत्र याचत इति चतुर्थ्यन्तम् । अतएव प्राक्सान्तःपुरस्याङ्गदेशे गमनमुक्तम् । कन्यास्नेहाद्धि तासां गमनमिति भाति ।  
+१९ ॥ उद्यतमुपक्रान्तम् । संश्रुत्य प्रतिज्ञाय ।  
+२० ॥ प्रतिश्रुत्याकर्ण्य ।  
+२१ ॥ स ऋष्यशृङ्गः । तौ रोमपाददशरथौ ।  
+२४ ॥ स्वलंकृतत्वप्रकारमाह-धूपितमित्यादि । आदौ सिक्तं तोयैः पश्चात्संमृष्टम् ।  
+२५ ॥ प्रेषितमित्यस्योक्त्वेत्यादिः ।  
+२६ ॥ द्विजमृष्यशृङ्गम् ।  
+२७ ॥ इन्द्रकर्मणेन्द्रसाहयार्थं कर्म यस्य तादृशेन राज्ञा सत्कृत्य प्रवेश्यमानं द्विजं दृष्ट्वा देवेन्द्रेण स्वनगरं प्रवेश्यमानं काश्यपं वामनं दृष्ट्वा यथा स्वर्गवासिनो मुदितास्तथात्र नागरा मुदिता इति पूर्वेणान्वयः । इन्द्रकर्मणेत्यनेन राज्ञः समग्रो महिमातिशयो ध्वनितः ।  
+२८ ॥ उपवाहनात्स्वसमीपानयनात् ।  
+२९ ॥ तथा गमनमेव व्याचष्टे-सह भर्त्रेति । प्रीत्या शान्तायां प्रीत्या । बहुका-
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आसाद्येति । तं देशमासाद्य तमृषिपुत्रमादौ रोमपादसमीपगमनलमिव दीप्यमानं  
+द्विजश्रेष्ठमृषिपुत्रमादौ रोमपाददर्शनात्पूर्वं ददर्श । ददर्शाथो इति  
+भट्टसम्मतः पाठः । आदौ ऋषिपुत्रं ददर्शेत्यनेन तद्दर्शनानन्तरं रोमपादं  
+ददर्शेति ध्वनितम् । तेन तस्य तेजोधिकत्वं व्यक्तम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आसाद्य तं द्विजश्रेष्ठं रोमपादसमीपगम् ।
+
+ऋषिपुत्रं ददर्शादौ दीप्यमानमिवानलम् ॥ १५ ॥
+
+ततो राजा यथान्यायं पूजां चक्रे विशेषतः ।
+
+सखित्वात्तस्य वै राज्ञः प्रहृष्टेनान्तरात्मना ॥ १६ ॥
+
+ततो राजेति । रोमापद इति यावत् । तस्य वै राज्ञ इति । दशरथस्येति यावत् ॥ १।११।१४,१५,१६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -971,6 +1504,20 @@ Under the reading _dadarśādau_ (CE / **Govindarāja** / **Śiromaṇi**), even
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then the king received him respectfully, and with a delighted mind, on account of the friendship he bore him. He communicated to the intelligent son of the saint, the fact of their intimacy, and then the latter paid homage to Daśaratha.
+</details>
+
+<details><summary>Griffith</summary>
+
+There Lomapád, with joyful breast, 
+To him all honour paid,
+
+For friendship for his royal guest 
+His faithful bosom swayed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1036,6 +1583,45 @@ and then that sage worshipped king Dasharatha in his return. [1-11-17b, 18a]
 
 **Govindarāja** explains _sambandhakam_ as Daśaratha’s relationship as the biological father of Śāntā (_śāntāyā janakapitṛtvarūpaṃ sambandham_). Both **Tilaka** and **Śiromaṇi** quote an ancient traditional _gāthā_ summarizing Romapāda’s words to his son-in-law: _anena me ’napatyāya datteyaṃ varavarṇinī, yācate putratulyaiṣā śāntā priyatarātmajā, so ’yaṃ te śvaśuro brahman yathaivāhaṃ tathā nṛpaḥ_ (“By this king was this fair maiden Śāntā given to me when I was childless; therefore, O Brāhmaṇa, he is your father-in-law just as much as I am!”).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । राजा रोमपादः, राज्ञो दशरथस्य
+
+रोमपादेनेति । सम्बन्धकं शान्ताया जनकपितृत्वरूपं सम्बन्धम् ।  
+प्रत्यपूजयत्, ऋश्यशृङ्ग इति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । राजा रोमपादः । राज्ञः दशरथस्य
+
+रोमपादेनेति । तं दशरथम् । प्रत्यपूजयत् । ऋश्यशृङ्ग इति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः तद्दर्शनानन्तरं राजा रोमपादः सखित्वात्सखित्वरूपहेतोः  
+प्रहृष्टेन अतिहर्षं प्राप्तेन अन्तरात्मना मनसा तस्य प्रसिद्धस्य राज्ञो  
+दशरथस्य । वैशब्देन तदन्तःपुरादिपरिकरस्य यथान्यायं यथाक्रमं विशेषतः पूजां  
+चक्रे
+
+रोमपादेनेति । धीमते परमबुद्धिविशिष्टाय ऋषिपुत्राय ऋषिपुत्रं बोधयितुं  
+सख्यम् आत्मदशरथमैत्रीं सम्बन्धकं शान्ताजनकत्वेन तच्छ्वशुरत्वं च रोमपादेन  
+आख्यातम् वर्णितम् । चकारेण पुत्रीकरणार्थमनपत्याय याचते । मह्यं दशरथेन  
+स्वपुत्री शान्ता दत्तेत्यपि वर्णितम् । तदा तस्मिन्काले एव तं दशरथं  
+प्रत्यपूजयत् । ऋष्यशृङ्ग इति शेषः । ऋषिपुत्रायेत्यत्र चतुर्थी  
+"क्रियार्थोपपदस्य" इति सूत्रविहिता । ऽअनेन मे ऽनपत्याय दत्तेयं वरवर्णिनी  
+। याचते पुत्रतुल्यैषा शान्ता प्रियतरात्मजा । सो ऽयं ते श्वशुरो ब्रह्मन्  
+यथैवाहं तथा नृप ॥ ऽ इति पौराणिकी गाथा
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+रोमपादेन स्वस्य दशरथस्य च सख्यंसखित्वं यौतादिसम्बन्धकं चैव ऋषिपुत्रायाख्यातमभूत् । तदेत्यादि । श्रवणानन्तरकाले तं--दशरथं ऋषिपुत्रः प्रत्यपूजयत्
+
+तेन सहेति । रोमपादेन सहेति यावत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1055,6 +1641,20 @@ Upon learning of Daśaratha’s friendship and parental bond with Romapāda, Ṛ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having passed seven or eight days with Romapāda, receiving high honours, that foremost of men, Daśaratha spoke to Romapāda, saying, Let your daughter, O king, together with her husbaṇd, O lord of men, repair to my city. I am going to be engaged in a mighty enterprise.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thus entertained with utmost care 
+Seven days, or eight, he tarried there,
+
+And then that best men thus broke 
+His purpose to the king, and spoke:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1126,6 +1726,29 @@ indeed." So said Dasharatha to Romapada. [1-11-19b, 20a]
 
 Whereas **Śiromaṇi** takes the compound _saptāṣṭadivasān_ as an additive _dvandva_ meaning fifteen days (_pañcadaśadināni_), **Govindarāja** explains it with idiomatic precision as the natural Sanskrit conversational expression “for seven or eight days” (_saptāṣṭeti lokavacanaparipāṭī_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शान्तेति । उद्यतम् उपक्रान्तमस्ति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमनेन प्रकारेण सुसत्कृतः सत्कारं प्राप्तः नरर्षभः राजा दशरथः  
+तेन रोमपादेन सह सप्ताष्टदिवसान् पञ्चदशदिनानि उषित्वा राजानं रोमपादमिदं  
+वक्ष्यमाणं वचः अब्रवीत् । सप्ताष्टदिवसानित्यत्र द्वितीया "काला ध्वनोः"  
+इति सूत्रविहिता
+
+तद्वचनमेवाह शान्तेति । हे राजन् मद्विषयकानुरागविशिष्टविशाम्पते प्रजाधीश  
+भर्त्रा स्वामिना सह तव सुता शान्ता मदीयं नगरं यातु प्राप्नोतु । उद्यतम्  
+उत् उत्कृष्टः यतः प्रयत्नो यस्मिंस्तन्महत् उत्कृष्टं यागरूपं वस्तु  
+कार्यम् अनेन निष्पाद्यं हि अस्ति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शान्ता तव सुता राजन्हे रोमपाद एवं स्पष्टे दशरथस्य कन्या शान्तेति प्रलपितवन्तं किं ब्रूमः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1136,6 +1759,58 @@ Whereas **Śiromaṇi** takes the compound _saptāṣṭadivasān_ as an additiv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing this as to the journey of that intelligent one, the king said to that Vipra, Do you repair with your wife! Thereupon the saint’s son, promising to go, said to the king, So be it!
+
+Then with the king’s permission, he set out with his wife.
+</details>
+
+<details><summary>Griffith</summary>
+
+'O King of men, mine ancient friend, 
+(Thus Das'aratha prayed)
+
+Thy S'antá with her husband send 
+My sacrifice to aid.
+
+Said he who ruled the Angas, Yea, 
+And his consent was won:
+
+And then at once he turned away 
+To warn the hermit's son.
+
+He told him of their ties beyond 
+Their old affection's faithful bond:
+
+'This king,' he said, 'from days of old 
+A well beloved friend I hold.
+
+To me this pearl of dames he gave 
+From childless woe mine age to save,
+
+The daughter whom he loved so much, 
+Moved by compassion's gentle touch.
+
+In him thy S'antá's father see: 
+As I am even so is he.
+
+For sons the childless monarch yearns: 
+To thee alone for help he turns.
+
+Go thou, the sacred rite ordain 
+To win the sons he prays to gain:
+
+Go, with thy wife thy succour lend, 
+And give his vows a blissful end.'
+
+The hermit's son with quick accord 
+Obeyed the Angas' mighty lord,
+
+And with fair S'antá at his side 
+To Das'aratha's city hied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1210,6 +1885,21 @@ been permitted by the king he set forth along with his wife. [1-11-21b, 22a]
 
 All three commentators distinguish the two compounds of _śru_ in vv. 20–21: in v. 20c, _saṃśrutya_ means “having promised/consented” (_pratijñāya_, Pāṇini 1.3.59), whereas in v. 21c, _pratiśrutya_ means “having listened” (_ākarṇya_) before replying _tatheti_.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऋषिपुत्र इति । प्रतिश्रुत्य आकर्ण्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तथेति । राजा रोमपादः धीमतः तस्य ऋष्यशृङ्गस्य गमनं तथेति संश्रुत्य  
+अयमवश्यं यास्यतीति प्रतिज्ञाय त्वं सह भार्यया गच्छेति वचनं विप्रमुवाच
+
+ऋषीति । ऋषिपुत्रः ऋष्यशृङ्गः तदा तस्मिन्काले प्रतिश्रुत्य  
+रोमपादोक्तिमाकर्ण्य नृपं रोमपादं तथा इत्याह । अत एव नृपेणाभ्यनुज्ञातः स  
+ऋषिपुत्रः भार्यया सह प्रययौ
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1229,6 +1919,23 @@ Rejoicing in their farewell embrace, Daśaratha takes leave of Romapāda and dis
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Daśaratha and the puissant Romapāḍa clasping each other by the palm, and embracing each other in affection, attained excess, of joy. Then Raghu’s son, bidding farewell to his friend, set out.
+</details>
+
+<details><summary>Griffith</summary>
+
+Each king, with suppliant hands upheld, 
+Gazed on the other's face:
+
+And then by mutual love impelled 
+Met in a close embrace.
+
+Then Das'aratha's thoughtful care, 
+Before he parted thence,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1295,6 +2002,55 @@ along with Sage Rishyasringa. [1-11-23b, 24a]
 
 All three commentators gloss _suhṛdam_ as Romapāda (_suhṛdaṃ romapādam_): having obtained his royal friend’s affectionate leave, Daśaratha dispatches swift couriers to Ayodhyā ordering the capital to be adorned with flowers, plantain stalks, and festive arches (_puṣpakadalīkāṇḍādibhiḥ_, **Govindarāja**).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ताविति । वीर्यवान् दशरथो रोमपादश्च तौ प्रसिद्धौ द्वौ  
+स्नेहात्प्रेमाधिक्यात् अन्योन्याञ्जलिं कृत्वा परस्परं करेण करं गृहीत्वा  
+उरसा संश्लिष्य च ननन्दतुः परमानन्दं प्रापतुः
+
+तत इति । ततः प्रमोदप्राप्त्यनन्तरं सुहृदं रोमपादमापृछ्य तदनुमतिं  
+सङ्गृह्य प्रस्थितः कृतगमनारम्भः रघुनन्दनो रघुवंशवर्द्धनो दशरथः  
+शीघ्रगामिन एव दूतान् पौरेभ्य अयोध्यापुरोद्भवान् बोधयितुं प्रेषयामास ।  
+वैशब्दः एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ऋषिपुत्रः प्रतिश्रुत्य तथेत्याह नृपं तदा ।
+
+स नृपेणाभ्यनुज्ञातः प्रययौ सह भार्यया ॥ २१ ॥
+
+सह भार्यया प्रतिश्रुत्यतथा भवत्विति श्वशुरं प्रतिश्रुत्य, नृपंदशरथं च प्रति ततास्त्वित्याह ॥ १।११।२०,२१ ॥
+
+॥ १।११।२२,२३,२४ ॥ तावन्योन्याञ्जलिं कृत्वा स्नेहात् संश्लिष्य चोरसा ।
+
+ननन्दतुर्दशरथो रोमपादश्च वीर्यवान् ॥ २२ ॥
+
+ततस्सुहृदमापृच्छय प्रस्थितो रघुनन्दनः ।
+
+पौरेभ्यः प्रेषयामास दूतान् वै शीघ्रगामिनः ॥ २३ ॥
+
+क्रियतां नगरं सर्वं क्षिप्रमेव स्वलङ्कृतम् ।
+
+धूपितं सिक्तसंमृष्टं पताकाभिरलङ्कृतम् ॥ २४ ॥
+
+स्वलङ्कृतमित्यस्यैव प्रकारकथनं--धूपितमित्यादि । इतजन्तो ऽयम् । पूर्वं सिक्तः पश्चात्संमृष्टः तथा । ऽपूर्वकालऽ इति समासः ॥ १।११।२२,२३,२४ ॥
+
+॥ १।११।२५,२६,२७ ॥ ततः प्रहृष्टाः पौरास्ते श्रुत्वा राजानमागतम् ।
+
+तथा प्रचक्रुस्तत्सर्वं राज्ञा यत्प्रेषितं तदा ॥ २५ ॥
+
+ततः स्वलङ्कृतं राजा नगरं प्रविवेश ह ।
+
+शङ्खदुन्दुभिनिर्घोषैः पुरस्कृत्य द्विजर्षभम् ॥ २६ ॥
+
+ततः प्रमुदितास्सर्वे दृष्ट्वा तं नागरा द्विजम् ।
+
+प्रवेश्यमानं सत्कृत्य नरेन्द्रेणेन्द्रकर्मणा ॥ २७ ॥
+
+द्विजमिति । ऋश्यशृङ्गमिति यावत् । प्रवेश्यमानं सत्कृत्येति । नगरालङ्कारचतुरङ्गबलोपेता भ्युत्थानादिनेति शेषः । इन्द्रसहायार्थं कर्म यस्य स तथा एतेन राज्ञस्समग्रमहिमा सूचितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1305,6 +2061,23 @@ All three commentators gloss _suhṛdam_ as Romapāda (_suhṛdaṃ romapādam_)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+He despatched swift messengers to the citizens, saying, Let the entire city be embellished; let it be perfumed with dhūpa, and watered and decked with pennons.
+</details>
+
+<details><summary>Griffith</summary>
+
+Bade trusty servants homeward bear 
+The glad intelligence:
+
+'Let all the town be bright and gay 
+With burning incense sweet;
+
+Let banners wave, and water lay 
+The dust in every street,'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1345,6 +2118,14 @@ messengers that are sent beforehand. [1-11-24b, 25a]
 
 He dispatched swift-moving couriers (_dūtān vai śīghragāminaḥ_) ahead to the citizens with the command: “Let the entire city be richly adorned at once (_kṣipram eva svalaṃkṛtam_)—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दूतद्वारा यद्बोधितं तदाह क्रियतामिति । स्वलङ्कृतं शोभनालङ्कारविशिष्टं  
+धूपितं सिक्तसम्मृष्टं पूर्वं सिक्तं पश्चात्सम्मृष्टम् ।  
+पूर्वकालैकेत्यनेन समासः । पताकाभिः अलङ्कृतं क्षिप्रं शीघ्रमेव सर्वं नगरं  
+क्रियताम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1354,6 +2135,17 @@ He dispatched swift-moving couriers (_dūtān vai śīghragāminaḥ_) ahead to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing of the king’s approach, the citizens joyfully did every thing as per message they had been communicated.
+</details>
+
+<details><summary>Griffith</summary>
+
+Glad were the citizens to learn 
+The tidings of their lord's return,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1406,6 +2198,19 @@ all those works exactly as ordered by their king. [1-11-25b, 26a]
 
 **Tilaka**, **Śiromaṇi**, and **Govindarāja** analyze _siktasammṛṣṭam_ by Pāṇini 2.1.49 (_pūrvakālaika..._): the streets were first sprinkled with water and then swept clean (_ādau siktaṃ toyaiḥ paścāt sammṛṣṭam_). In v. 25d, **Śiromaṇi** and **Govindarāja** gloss the past participle _āgatam_ as _āgataprāyam_ (“hearing that the King had almost arrived at the outskirts”).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । आगतम् आगतप्रायम्, राज्ञा यद्यथा प्रेषितं तत्तथा तदा श्रवणकाल एव  
+चक्रुः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः दूतोक्तिश्रवणानन्तरमागतमागतप्रायं राजानं श्रुत्वा प्रहृष्टा  
+अतिहर्षं प्राप्तास्ते पौरा यत् यदर्थं राज्ञा प्रेषितं तत्तथा तेन  
+प्रकारेण तदैव प्रतिचक्रुः । च शब्द एवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1415,6 +2220,23 @@ all those works exactly as ordered by their king. [1-11-25b, 26a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then the monarch, preceded by the foremost of Brāhmaṇas before him, entered the decorated city, to the blares of conches and drums.
+</details>
+
+<details><summary>Griffith</summary>
+
+And through the city every man 
+Obedienly his task began.
+
+And fair and bright Ayodhyá showed, 
+As following his guest he rode
+
+Through the full streets where shell and drum 
+Proclaimed aloud the king was come.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1469,6 +2291,17 @@ Carried out in full everything that had been commanded by the King. Thereupon th
 
 **Śiromaṇi** notes that the particle _ha_ in v. 26d expresses festive joy (_ha iti harṣe_): placing the radiant Ṛṣyaśṛṅga at the head of the royal procession amid the thunderous sound of conches and drums, Daśaratha enters Ayodhyā before the jubilant eyes of all the citizens.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । द्विजर्षभं पुरस्कृत्य शङ्खदुन्दुभिनिर्घोषैः सह प्रविवेश
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः अयोध्यानिकटप्राप्त्यनन्तरं राजा दशरथः स्वलङ्कृतं नगरं  
+शङ्खादिघोषैः द्विजर्षभमृष्यशृङ्गं पुरस्कृत्य प्रविवेश । ह इति हर्षे
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1487,6 +2320,23 @@ Escorting Ṛṣyaśṛṅga into the royal palace like thousand-eyed Indra welc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And beholding that Brāhmaṇa entering the city, duly honoured by the prime of men; subservient to Indra, like to Kaśyapa’s son entering the celestial regions honoured of the thousand eyed lord of the celestials, all the citizens rejoiced exceedingly.
+</details>
+
+<details><summary>Griffith</summary>
+
+And all the people with delight 
+Kept gazing on their king,
+
+Attended by that youth so bright, 
+The glorious Rishyas'ring.
+
+When to his home the king had brought 
+The hermit's saintly son,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1563,6 +2413,27 @@ when Vishnu incarnated as Dwarf boy Vamana.
 
 **Tilaka** and **Śiromaṇi** explain _indrakarmaṇā_ as “he whose martial deeds serve to aid Indra” in the wars against the Asuras (while **Govindarāja** takes it as “he whose valorous deeds resemble Indra’s”). In v. 28cd (preserved in the Southern Recension and noted by **Śiromaṇi** as _bhaṭṭasammata_), **Tilaka** glosses _kāśyapam_ as Lord Vāmana, son of Kaśyapa, welcomed into heaven by thousand-eyed Indra.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । नागराः नगरवासिनः । नरेन्द्रेण दशरथेन । सत्कृत्य  
+नगरालङ्कारादिभिः सम्मान्य प्रवेश्यमानं तं द्विजं दृष्ट्वा प्रमुदिताः  
+सन्तुष्टाः आसन् । इन्द्रस्येव कर्म पराक्रमादिकं यस्य सः इन्द्रकर्मा तेन
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । इन्द्रकर्मणा इन्द्रसदृशकर्मणा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः नगरप्रवेशानन्तरं सर्वे पौराः इन्द्रकर्मणा  
+इन्द्रसाहाय्यकर्त्रा नरेन्द्रेण राज्ञा दशरथेन सत्कृत्य अन्तःपुरं  
+प्रवेश्यमानं तं द्विजमृष्यशृङ्गं दृष्ट्वा प्रहृष्टाः । आसन्निति शेषः ।  
+अन्तःपुरमिति उत्तरश्लोकादपकृष्य सम्बध्यते । इन्द्रकर्मणा इत्यस्यानन्तरम्  
+ऽयथा दिवि सुरेन्द्रेण सहस्राक्षेण काश्यपम्ऽ इति श्लोकार्धं भट्टसम्मतम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1572,6 +2443,20 @@ when Vishnu incarnated as Dwarf boy Vamana.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then taking him into the inner apartment, and paying him homage according to the ordinance, the king considered himself as having gained his object, in consequence or the presence ot that Brāhmaṇa.
+</details>
+
+<details><summary>Griffith</summary>
+
+He deemed that all his task was wrought, 
+And all he prayed for won.
+
+And lords who saw that stranger dame 
+So beautiful to view,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1628,6 +2513,23 @@ Having conducted him into the inner apartments and offered him worship in accord
 
 All three commentators gloss _upavāhanāt_ as “from having brought the sage to his own capital.” On _tathāgatām_ (“arrived thus, i.e., together with her husband”), **Govindarāja** observes that the qualifier implies she had previously visited Ayodhyā in her maidenhood, while **Tilaka** notes the queens’ joy on reuniting with her after long separation (_bahukālaviśleṣottaraṃ militvā_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अन्तःपुरमिति । उपवाहनात् आनयनात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अन्तरिति । तदा तस्मिन्काले एनमृष्यशृङ्गमन्तःपुरं प्रवेश्य विधानतः पूजां  
+कृत्वा तस्य ऋषेरुपवाहनात् स्वसमीपप्रापणादात्मानं कृतकृत्यं कृतार्थं मेने  
+। राजेति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+उपवाहनात्स्वसमीपानयनात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1637,6 +2539,17 @@ All three commentators gloss _upavāhanāt_ as “from having brought the sage t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And all the inmates of the inner apartment, seeing the large-eyed Śāntā thus arrived with her husband, experienced excess of joy.
+</details>
+
+<details><summary>Griffith</summary>
+
+Rejoiced within their hearts, and came 
+And paid her honour too.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1683,6 +2596,19 @@ of palace derived happiness for the homecoming of their own daughter, as it were
 
 Beholding the wide-eyed Śāntā (_śāntāṃ... viśālākṣīm_) arrived thus together with her husband, all the queens of the inner apartments (_antaḥpurāṇi sarvāṇi_) attained supreme joy out of tender affection (_prītyānandam upāgaman_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अन्तःपुरस्त्रिय इति । तथागतां तादृशवैभवयुक्ताम्
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायामेकादशः सर्गः ॥ ११ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अन्तरिति । विशालाक्षीमायतनेत्रां भर्त्रा सह तथा तेन प्रकारेण आगतां  
+शान्तां प्रीत्या दृष्ट्वा सर्वाणि अन्तःपुराणि आनन्दमुपागमन् प्रापुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1692,6 +2618,23 @@ Beholding the wide-eyed Śāntā (_śāntāṃ... viśālākṣīm_) arrived thu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then honoured by them and the king in especial, she happily spent there some time along with that twice-born one.
+</details>
+
+<details><summary>Griffith</summary>
+
+There Rishyasring passed blissful days, 
+Graced like the king with love and praise
+
+And shone in glorious light with her, 
+Sweet S'ántá, for his minister,
+
+As Brahmá's son Vas'ishtha, he 
+Who wedded Saint Arundhati.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1766,6 +2709,27 @@ Honored with special fondness by those queens and by the King himself, she dwelt
 **11.31 (Why Śāntā Is the Principal Subject in sahadvijā)**
 
 On _sahadvijā_ / _sahartvijā_ in v. 31d (“she dwelt there accompanied by her Brāhmaṇa husband”), both **Śiromaṇi** and **Govindarāja** highlight a charming point of social custom: why is Śāntā made the grammatical subject and Ṛṣyaśṛṅga the subordinate accompaniment? Because in her father’s house, a married daughter holds the primary place of affection!
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पूज्यमानेति । ताभिः राजपत्नीभिः राज्ञा च विशेषतः पूज्यमानैव सह द्विजा  
+पतिसहिता अतः सुखिता परमसुखं प्राप्ता सा शान्ता तत्रान्तःपुरे  
+कञ्चित्कालमुवास । सहद्विजा इत्यनेन पितृगृहे स्त्रियाः प्राधान्यं भवतीति  
+व्यवहारः सूचितः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पूज्यमाना च ताभिस्सा राज्ञा चैव विशेषतः ।
+
+उवास तत्र सुखिता कञ्चित्कालं सहद्विजा ॥ ३१ ॥
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे एकादशः सर्गः
+
+--
+
+सहद्विजेति । सहभर्तृकेति यावत्
 </details>
 </details>
 

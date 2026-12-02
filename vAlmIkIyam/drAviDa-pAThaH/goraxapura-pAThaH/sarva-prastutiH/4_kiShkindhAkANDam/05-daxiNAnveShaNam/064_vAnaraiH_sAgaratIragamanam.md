@@ -76,6 +76,25 @@ and screamed in league [4-64-1]
 
 Informed (_ākhyātāḥ_) by the king of vultures, the leapers of lion-like valor (_siṃhavikramāḥ_), leaping up (_samutplutya_), assembled together and roared (_vineduḥ_), filled with joy (_prītisaṃyuktāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं प्रक्षिप्ताः पञ्च सर्गाः गताः ॥ एवं कृतोदकं सम्पातिं स्वस्थानमानीय  
+प्रकृतकार्याय वानरा गता इत्याह आख्याता इति । समुत्पत्य हर्षेण तत्र  
+लङ्घनं कृत्वा सङ्गम्य पुनरन्योन्यं समेत्य विनेदुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आख्याता इति । समुत्पत्य उत्थाय
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वानराणां वृत्तान्तमाह आख्याता इत्यादिभिः । गृध्रराजेन आख्याताः  
+उक्तसीतावृत्तान्ताः अत एव प्रीतिसंयुक्ताः सङ्गताः संघीभूताः प्लवङ्गमाः  
+समुत्प्लुत्य विनेदुः हर्षसूचकस्वजातीयशब्दं चक्रुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -127,6 +146,30 @@ longing for a glimpse of Seetha. [4-64-2]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having heard Sampāti&#x27;s speech regarding the abode [or destruction] of Rāvaṇa (_rāvaṇakṣayam_), the monkeys, delighted and desiring the sight of Sītā (_sītādarśanakāṅkṣiṇaḥ_), came to the ocean (_sāgaram ājagmuḥ_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हरयः सम्पातेर्वचनं श्रुत्वा सीतादर्शनकाङ्क्षिणः सन्तः रावणक्षयं रावणनिलयभूतं लङ्काद्वीपमुद्दिश्य सागरं याहशं बलं श्रूयते ताहशमिति वा ॥ ११-१४ ॥ अभिजिदभिमुखाः अभिजि न्मुहूर्तप्रतीक्षकाः । "सूर्याच्चतुर्थकं लग्नमभिजित्परिकीर्तितम् । सर्वदोषहरं चैव प्रशस्तं शुभकर्मसु ॥ " इति ज्योतिःशास्त्रे ।  
+हरयः सम्पातेर्वचनं श्रुत्वा सीता दर्शनकाङ्क्षिणस्सन्तः रावणक्षयं प्रति रावणनिलयभूतलङ्काद्वीपमुद्दिइय सागरं
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हरयः सम्पातेर्वचनं श्रुत्वा सीतादर्शनकाङ्क्षिणः सन्तः रावणक्षयं  
+रावणनिलयभूतं लङ्काद्वीपमुद्दिश्य सागरं, तन्मार्गभूतं सागरम् आजग्मुरिति  
+सम्बन्धः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+हरयः सम्पातेर्वचनं श्रुत्वा सीतादर्शनकाङ्क्षिणस्सन्तः रावणक्षयं प्रति रावणनिलयभूतलङ्काद्वीपमुद्दिश्य सागरं तन्मार्गभूतसमुद्रमाजग्मुरिति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सम्पातेरिति । रावणस्य क्षयं विनाशगृहोभयविशिष्टं संपातेर्वचनं श्रुत्वा  
+सीतादर्शनकाङ्क्षिणो हरयः सागरमाजग्मुः
 </details>
 </details>
 
@@ -188,6 +231,36 @@ to Govindaraja.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having approached that region, they of terrible valor (_bhīmavikramāḥ_) beheld the entire reflection of the great world (_kṛtsnaṃ lokasya mahataḥ pratibimbam_) standing [mirrored in the sea].
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अथेति । अभिजिदभिमुखाः अभिजिन्मुहूर्तप्रतीक्षकाः ।  
+१५ ॥ इति श्रीगोविन्द० श्रीरामा० मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने त्रिषष्टितमः सर्गः ।  
+६३ ॥ एवं प्रक्षिप्ताः पञ्च सर्गाः गत्ताः ॥ एवं कृतोदकं सम्पातिं स्वस्थानमानीय प्रकृतकार्याय वानरा गता इत्याह-आख्याता इति समुत्पत्य हर्षेण तत्र लङ्घनं कृत्वा । सङ्गम्य पुनरन्योन्यं समेत्य विनेदुः ।  
+१५ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां त्रिषष्टितमः सर्गः ।  
+६३ ॥ आख्याता इति । समुत्पत्य उत्थाय ।  
+कृत्स्नस्य लोकस्य प्रतिबिम्बमिव प्रतिनिधिमिव । इदं तटविशेषणम्, सर्वलोकस्थसमस्तवस्तु संपूर्णमित्यर्थः । "प्रतिमानं प्रतिबिम्बं प्रतिमा प्रतियातना प्रतिच्छाया । प्रतिकृतिरर्चा पुंसि प्रतिनिधिरुपमोपमानं स्यात् ॥ " इत्यमरः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कृत्स्नस्य लोकस्य प्रतिबिम्बमिव प्रतिनिधिमिव । इदं तटविशेषणम्,  
+सर्वलोकस्थसमस्तवस्तुसम्पूर्णमित्यर्थः । "प्रतिमानं प्रतिबिम्बं प्रतिमा  
+प्रतियातना प्रतिच्छाया । प्रतिकृतिरर्चा पुंसि प्रतिनिधिरुपमोपमानं स्यात्  
+॥ " इत्यमरः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रतिबिम्बाधारभूतादर्शतलमिवेत्यर्थः । अत्र सागरमित्यनुकृष्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभीति । तत्प्रसिद्धं देशं समुद्रतीरमभिगम्य महतो लोकस्यालोककारणीभूतस्य  
+सूर्यचन्द्रादेः कृत्स्नं प्रतिबिम्बं यत्रावस्थितमेव तं समुद्रं  
+भीमविक्रमाः वानराः ददृशुः इव एवार्थे
 </details>
 </details>
 
@@ -253,6 +326,22 @@ here for an easy comprehension of the later verses.
 
 Having reached the northern quarter of the southern ocean (_dakṣiṇasya samudrasyottarāṃ diśam_), the monkey-heroes of great strength then made their encampment (_saṃniveśaṃ tataś cakruḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सन्निवेशं स्थानम् ॥ ४-९ ॥ विषादेन विषादकारणेन ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उत्तरां दिशमित्यत्र दिक्शब्देन तीरं लक्ष्यते । उत्तरं तटमिति सम्यक्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दक्षिणस्येति । दक्षिणस्य समुद्रस्य उत्तरां दिशमासाद्य प्राप्य ततस्तत्र  
+संनिवेशमुपवेशनस्थानं हरिवीराः चक्रुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -286,6 +375,19 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And beholding [the ocean] as if fast asleep in one place (_prasuptam iva cānyatra_), and as if sporting in another (_krīḍantam iva cānyataḥ_), and in some places covered with masses of water the size of mountains (_parvatamātraiś ca jalarāśibhir āvṛtam_),
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रसुप्तमिति । क्वचित्तरङ्गाभावस्थले प्रसुप्तं निश्चलत्वात्  
+प्रसुप्तसदृशम् अन्यत्र अल्पतरङ्गस्थले क्रीडन्तमिव क्वचिन्महातरङ्गस्थलं  
+पर्वतमात्रैः गिरिपरिमितैः जलराशिभिरावृतं दानवेन्द्रैः संकुलम् अत एव  
+रोमहर्षकरं सागरमिति शेषः, कपिकुञ्जराः दृष्ट्वा विषेदुः विषादं प्रापुः ।  
+श्लोकद्वयमेकान्वयि ॥ ४।६४।५,६ ॥
+
+आकाशमिति । वानराः आकाशमिव दुष्पारं दानवेन्द्रादिरूपविघ्नवत्त्वेन  
+तरितुमशक्यं सागरं प्रेक्ष्य विषेदुः कार्यं सीतान्वेषणं कथं सिध्येदिति  
+शेषः, इति ब्रुवन् अब्रुवंश्च
 </details>
 </details>
 
@@ -398,6 +500,15 @@ each to each, "how to vault this ocean?" [4-64-7]
 
 Beholding the ocean hard to cross like the sky (_ākāśam iva duṣpāram_), all the monkeys together sank into dejection (_viṣeduḥ sahitāḥ sarve_); “How is the task to be done (_kathaṃ kāryam_)?” so they spoke (_bruvan_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+(समुद्रलङ्घनं कथं कर्तव्यमिति) ब्रुवन् ब्रुवन्तः । आर्षो वचनव्यत्ययः ॥ ४।६४।८,९ ॥
+
+विषादेन विषादकारणेन ॥ ४।६४।१०,११ ॥
+
+विषादो यं न सहते इति पाठः । यं (न) अभिभवति । पुरुषार्थो न सिद्ध्यति इत्यत्र इतिकरणं द्रष्टव्यम् । अस्य आश्वासयामासेति पूर्वेण सम्बन्धः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -448,6 +559,12 @@ their gazing at the ocean. [4-64-8]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seeing the army despondent (_viṣaṇṇāṃ vāhinīm_) from surveying the ocean (_sāgarasya nirīkṣaṇāt_), the foremost of monkeys [Aṅgada] (_harisattamaḥ_) reassured the monkeys afflicted with fear (_bhayārtān_):
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विषण्णामिति । वाहिनीं वानरसेनां सागरस्य निरीक्षणात् विषण्णां दृष्ट्वा  
+भयार्तान् हरीन् यूथपांश्च हरिसत्तमो ऽङ्गद आश्वासयामास
 </details>
 </details>
 
@@ -500,6 +617,17 @@ a person, as a vicious viper unworkably ruins an innocent child... [4-64-9]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “The mind must not be set upon despondency (_na viṣāde manaḥ kāryam_); despondency is most full of fault (_viṣādo doṣavattaraḥ_)! Despondency slays a man (_viṣādo hanti puruṣam_), as an angry serpent [slays] a child (_bālaṃ kruddha ivoragaḥ_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विषादो
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आश्वासनप्रकारमाह नेति । विषादः दोषवत्तरः अतिदोषवान् भवतीति शेषः, अत एव  
+बालं क्रुद्धमुरग इव विषादः पुरुषं हन्ति अतः विषादे मनो न कार्यम्
 </details>
 </details>
 
@@ -562,6 +690,18 @@ Gita, esp., in the Ch. of *arjuna viSaadayoga* 'Arjuna's Despair'.
 
 “He who yields to despondency (_yo viṣādaṃ prasahate_) when the time for valorous action has arrived (_vikrame samupasthite_)—for him, bereft of energy (_tejasā tasya hīnasya_), the human aim is not accomplished (_puruṣārtho na siddhyati_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विषादो यं ( विषादो ऽयं ) प्रसहते अभिभवति । सिद्ध्यतीत्यनन्तरम् इतिकरणं  
+बोध्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+य इति । विक्रमे पराक्रमसमये यो विषादं प्रसहते आश्रयते तेजसा हीनस्य तस्य  
+पुरुषार्थो न सिध्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -612,6 +752,12 @@ deliberated with them. [4-64-11]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 When that night had passed (_tasyāṃ rātryāṃ vyatītāyām_), Aṅgada, having met together with the monkeys and the monkey-elders (_harivṛddhaiḥ samāgamya_), again held counsel (_punar mantram amantrayat_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्यामिति । रात्र्यां व्यतीतायां सत्यां हरिवृद्धैर्वानरैः सह अङ्गदः  
+समागम्य मन्त्रं सर्वसंमतिम् अमन्त्रयत् अकरोत्
 </details>
 </details>
 
@@ -664,6 +810,12 @@ When those troops of monkey army stood encircling Angada, it beamed forth like t
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 That host of monkeys (_sā vānarāṇāṃ dhvajinī_), having surrounded Aṅgada, shone forth (_babhau_) like the army of the Maruts (_marutāṃ vāhinī_) standing surrounding Vāsava [Indra].
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । वासवमिन्द्रं परिवार्यं मरुतां देवानां स्थितः वाहिनी सेनेव  
+वानराणां ध्वजिनी सेना अङ्गदं परिवार्य बभौ
 </details>
 </details>
 
@@ -737,6 +889,18 @@ excepting Angada and Hanuma, some other vaulter is needed.
 
 Who else would be able to steady (_śaktaḥ stambhayituṃ bhavet_) that monkey army (_tāṃ vānarīṃ senām_), other than the son of Vālin (_anyatra vālitanayāt_) and other than Hanūmān (_anyatra ca hanūmataḥ_)?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने चतुःषष्टितमः सर्गः ॥ ६४ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क इति । वालितनयात् अन्यत्र अन्यः हनूमतश्चान्यत्रान्यः को ऽन्यस्तां  
+विविधरचनया संस्थितां वानरीं सेनां स्तम्भयितुं शक्तः समर्थो न भवेत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -789,6 +953,12 @@ the army of monkeys, spoke this meaningful sentence. [4-64-14]
 
 Then the glorious Aṅgada, tamer of foes (_ariṃdamaḥ_), having paid honor (_anumānya_) to those monkey-elders and to that army, spoke a purposeful speech (_vākyam arthavad abravīt_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+संमतिकरणप्रकारं वर्णयन्नाह तत इति । ततः ससैन्यसर्ववानरसङ्गमनानन्तरं  
+हरिवृद्धान् तत्सैन्यं च अनुमान्य सत्कृत्य अर्थवद्वाक्यम् अङ्गदो ऽब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -839,6 +1009,17 @@ Sugreeva to become truthful to his word... [4-64-15]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Who now of great splendor (_ka idānīṃ mahātejāḥ_) will leap across the ocean (_laṅghayiṣyati sāgaram_)? Who will make Sugrīva, tamer of foes, true to his promise (_satyasaṃdham_)?
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तन्मार्गभूतं सागरम् आजग्मुरिति सम्बन्धः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह क इत्यादिभिः । को महातेजाः सागरं लङ्घयिष्यति, अत एव  
+सुग्रीवं सत्यसंधं करिष्यति
 </details>
 </details>
 
@@ -895,6 +1076,12 @@ emancipate all these monkey commanders from the great fear of Sugreeva... [4-64-
 
 “What heroic leaper (_ko vīro plavaṃgamaḥ_) could leap across a hundred _yojanas_ (_yojanaśataṃ laṅghayeta_)? And who could release all these troop-leaders (_yūthapān sarvān mocayet_) from great fear (_mahābhayāt_)?
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह क इति । कः प्लवङ्गमः योजनशतं सागरं लङ्घयेत्, अत एव  
+इमान् यूथपान् महाभयात् राजभीतेः को मोचयेत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -946,6 +1133,12 @@ the purpose of our task... [4-64-17]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “By whose grace (_kasya prasādāt_), having returned from here (_ito nivṛttāḥ_), may we, our purpose accomplished (_siddhārthāḥ_) and happy, behold our wives, and sons, and homes (_dārāṃś ca putrāṃś caiva gṛhāṇi ca_)?
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कस्येति । कस्य प्रसादात् कृपातः सिद्धार्थाः प्राप्तसीतादर्शनाः अत एव  
+सुखिनः वयम् इतो निवृत्ताः सन्तः दारादीन् पश्येम
 </details>
 </details>
 
@@ -1010,6 +1203,11 @@ as well... [4-64-18]
 
 “By whose grace (_kasya prasādāt_) may we, thoroughly delighted (_saṃhṛṣṭāḥ_), approach Rāma, and Lakṣmaṇa of great strength (_mahābalam_), and the forest-dwelling Sugrīva (_sugrīvaṃ ca vanaukasam_)?
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कस्येति । कस्य प्रसादात् रामादीन् अभिगच्छेम
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1062,6 +1260,17 @@ called a solemn impunity from Sugreeva..." Angada addressed monkeys in this way.
 
 “If any monkey among you is capable of leaping across the ocean (_samartho vaḥ sāgaraplavane hariḥ_), let him quickly give us here the sacred gift of fearlessness (_puṇyām abhayadakṣiṇām_)!”
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदिति । अभयदक्षिणाम् अहं यास्यामीत्येवंरूपाभयवचनमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदीति । सागरप्लवने वो युष्माकं मध्ये यदि कश्चित्समर्थः तर्हि अभयदक्षिणां  
+ददातु सागरं तरिष्यामीति वदत्वित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1112,6 +1321,24 @@ as though dumbfounded. [4-64-20]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having heard the speech of Aṅgada, no one spoke anything at all (_na kaścit kiṃcid abravīt_); that entire monkey army (_sā sarvā harivāhinī_) became motionless there (_stimitevābhavat tatra_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+न कश्चिदब्रवीत् । नन्वमितयोजनदेशलङ्घनसमर्थवानराणामसमर्थानामिव शतयोजनपरिमितसमुद्रलङ्घनप्रसङ्गे कथं तूष्णीम्भाव इति चेत् ? अलङ्घ्यशासनसुग्रीवनियमित कालातिक्रमेण च्युतधैर्यत्वाद्प्रमेयरावणबलपरिज्ञानाच्चेत्यवगन्तव्यम् । तथा चोक्तं स्कान्दे—"नीलोऽङ्गदो हनूमांश्च जाम्बवानथ केसरी । समुद्रतीरमागम्य न शेकुः स्पन्दितुं पदम् । रावणस्य बलं ज्ञात्वा तीरे नदनदीपतेः ॥ " इति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+न कश्चित्किञ्चिदब्रवीत् । नन्वमितयोजनदेशलङ्घनसमर्थवानराणामसमर्थानामिव शतयोजनपरिमितसमुद्रलङ्घनप्रसङ्गे कथं तूष्णीम्भाव इति चेत्? अलङ्घ्यशासनसुग्रीवनियमितकालातिक्रमेण च्युतधैर्यत्वादप्रमेयरावणबलपरिज्ञानाच्चेत्यवगन्तव्यम् । तथा चोक्तं स्कन्दे "नीलो ऽङ्गदो हनूमांश्च जाम्बवानथ केसरी । समुद्रतीरमागम्य न शेकुः स्पन्दितुं पदम् । रावणस्य बलं ज्ञात्वा तीरे नदनदीपतेः ।" इति ॥ ४।६४।२२,२३ ॥
+
+नहि व इति । सङ्गः प्रतिहतिः । ब्रुवध्वमिति निर्देशः छान्दसः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अङ्गदस्येति । अङ्गदस्य वचः श्रुत्वा कश्चिद्वानरः किंचिन्नाब्रवीत्, अत एव  
+सर्वा हरिवाहिनी सेना स्तिमिता निश्चलैवाभवत् । इव एवार्थे
 </details>
 </details>
 
@@ -1170,6 +1397,24 @@ for your adventures... [4-64-21]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Yet again Aṅgada, the foremost of monkeys, spoke to those monkeys: “All of you are the best of the strong (_balavatāṃ śreṣṭhāḥ_), of firm valor (_dṛḍhavikramāḥ_), born in a stainless lineage (_vyapadeśakule jātāḥ_), and honored continually (_pūjitāś cāpy abhīkṣṇaśaḥ_)!
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यं प्रसहते अभिभवति । न सिद्ध्यतीत्यनन्तरम् इतिकरणं बोध्यम् ॥ १२-२३ ॥ इत्यत्र इतिकरणं द्रष्टव्यम् । अस्य आश्वासयामासेति पूर्वेण सम्बन्धः ॥ १२-२० ॥ यदीति । अभयदक्षिणाम् अहं यास्यामीत्येवंरूपाभयवचनमित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पुनरिति । हरिसत्तमो ऽङ्गदः हरीन् पुनः प्राह । तद्वचनाकारमाह सर्वे भवन्तः  
+दृढः पराभवितुमशक्यः विक्रमो येषाम् अत एव बलवतां श्रेष्ठाः अत एव पूजिताः  
+सर्वैः सत्कृताः व्यपदेश्यकुले जाताः कलङ्करहितवंशे उत्पन्नाः यूयं स्थेति  
+शेषः, अत एव वो युष्माकं मध्ये कस्यचित् कदाचिदपि गमने सङ्गः प्रतिबन्धो न  
+भवेत्, अतः हे प्लवगर्षभाः यस्य वानरस्य या शक्तिस्तां ब्रुवध्वं ब्रूध्वम्  
+। सार्धश्लोकद्वयमेकान्वयि ॥ ४।६४।२१,२२ ॥
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ किष्किन्धाकाण्डे  
+चतुःषष्टितमः सर्गः
 </details>
 </details>
 

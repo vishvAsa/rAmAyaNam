@@ -42,6 +42,15 @@ Spreading sacred darbha grass along the seashore and folding his hands toward th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+His hands in reverence Ráma raised 
+And southwared o'er the ocean gazed:
+
+Then on the sacred grass that made 
+His lowly couch* his limbs* he laid,
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] ततः सागरवेलायां दर्भानास्तीर्य राघवः ।  
@@ -78,6 +87,23 @@ Then, spreading sacred _darbha_ grass (_darbhān āstīrya_) along the shore of 
 
 **Govindarāja** (_Bhūṣaṇa_) admires the _karuṇa-rasa_ evoked by Vālmīki's epithets: how tragic that Rāghava, scion of the refuge-giving Ikṣvākus and slayer of foes (अरिसूदनः), now lies on rough sand and sharp-tipped _darbha_ grass (शिताग्रकुशान्) pillowed only on his own serpent-like arm (बाहुमुपधाय उपधानीकृत्य)! Both **Rāma Varmā** (_Tilaka_) and **Śivasahāya** (_Śiromaṇi_) note that verses 1–7/8 form a single continuous syntactic period (सप्तकमेकान्वयि) describing the royal arm Rāma places beneath his head.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत इति । महोदधेरञ्जलिं कृत्वा प्राङ्मुखो वरप्रार्थनाय प्रतिशिश्ये शयनं कृतवान् ।  
+२ ॥ मण्यादिमुक्ताप्रवरान्तानि भूषणानि येषु तैः । परमनारीणामेकदारव्रतत्वेनेतरस्त्रीप्रसङ्गाभावाद्युत्तमधात्रीजनानां भुजैरनेकधा स्नपनालंकरणादिकालेऽभिमृष्टं स्पृष्टं बाहुभिरित्यन्वयः ।  
+३ ॥ पुरस्तात्पूर्वं बालसूर्यप्रकाशैरतिरक्तैश्चन्दनैः । कुङ्कुमैरिति यावदित्यर्थः ।  
+४ ॥ शयने तत्काले । सीताया उत्तमाङ्गेन शिरसा रामभुजार्पितेन शोभितम् । तक्षकस्य संभोगं शरीरं गङ्गाजलेन निषेवितम् । स्थितगङ्गाजलमित्यर्थः । अत्र गङ्गाजलस्थाने सीतागौरत्वात्पवित्रत्वाच्च ।  
+५ ॥ संयुगे शत्रूणां शोकवर्धनम् । युगसंकाशं युगवद्दीर्घम्, दीर्घं दीर्घकालं सुहृदां नन्दनं सुखप्रापकम् । सागरान्तभूचक्रस्य व्यपाश्रयं प्रतिष्ठाभूतम् ।  
+६ ॥ पुनःपुनः सव्यमस्यता शरान्विसृजता ज्याघातेन विहता त्वग्यत्र तादृशं सर्वभुजेभ्य उत्तमं गोसहस्रप्रदातारं दक्षिणं बाहुं भुजं तदवच्छिन्नम् । कूर्परादुपरिदेशो भुज इत्याहुः । उपधाय दक्षिणः स्वयमधिशिश्ये इत्यन्वयः ।  
+७ ॥ पुनर्बाहुभुजशब्दप्रयोगः पूर्वस्य व्यवहिततया विशेषप्रतिपत्त्यर्थः । अद्य त्रिदिनमुपासनया प्रसन्नस्य सागरस्य प्रसादेन मे ससैन्यस्य तरणं वापि स्यात् । ततः परमपेक्षोणे सागरस्य मत्तो मरणमेव स्यादिति धृतिं कृत्वा निश्चित्येति योजना ।  
+८ ॥ मुनिर्मौनी । महोदधिम् । उद्दिश्येति शेषः ।  
+अभिजग्मुरभिजग्मुः ।  
+११ ॥ शरणागतत्वेऽपि फलप्रदानाभिमुख्यभावात्सागरस्य सापराधत्वमाह—न चेति । मन्दो मन्दबुद्धिः ।  
+१२ ॥ समुद्रस्य क्रुद्धः समुद्राय क्रुद्धः ।  
+१३ ॥ अवलेपो गर्वः । वर्तत इति शेषः । प्रशमश्चित्तशान्तिः, क्षमा शक्यप्रतिक्रियापराधसहिष्णुता, आर्जवं कौटिल्याभावः ।  
+१४ ॥ एवं सतां गुणा निर्गुणेषु दयागुणहीनेषु, अवलिप्तेषु तद्विषये, असामर्थ्यफलाः । सर्वशक्तियुक्तोऽपि दुष्टविषये प्रशमादिपरश्चेत्तमशक्तं मन्यन्त इत्यर्थः । अतोऽयं दण्डस्यैव विषय इति भावः । आत्मप्रशंसिनं शौर्यादि-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -87,6 +113,12 @@ Then, spreading sacred _darbha_ grass (_darbhān āstīrya_) along the shore of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His head on that strong arm reclined 
+Which Sitá, best of womankind,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -118,6 +150,12 @@ The slayer of foes (_arisūdanaḥ_), using as his pillow (_upadhāya_) his arm 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Had loved in happier days to hold 
+With soft arms decked* with pearls and gold.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -157,6 +195,12 @@ How could Rāma's arm be touched by the arms of `supreme women' (भुजैः
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then rising from his bed of grass, 
+'This day,' he cried, 'the host shall pass
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -263,6 +307,12 @@ On the simile in verse 5, **Tilaka** and **Śiromaṇi** explain that Rāma's da
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Triumphant to the southern shore, 
+Or Ocean's self shall be no more *.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -561,6 +611,27 @@ Incensed by the Ocean's arrogance, his eyes reddened at the corners, Rāma tells
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Thus vowing in his constant breast 
+Again he turned him to his rest,
+
+And there, his eyes in slumber closed, 
+Silent beside the sea reposed.
+
+Thrice rose the Day-God thrice he set, 
+The lord of Ocean came not yet,
+
+Thrice came the night, but Raghu's son 
+No answer by his service won.
+
+To Lakshman thus the hero cried, 
+His eyes aflame with wrath and pride:
+
+'In vain the softer gifts that grace 
+The good are offered to the base. *
+</details>
+
 <details><summary>मूलम्</summary>
 
 समुद्रस्य ततः क्रुद्धो रामो रक्तान्तलोचनः ।  
@@ -642,6 +713,12 @@ $1b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Long-suffering, patience, gentle speech 
+Their thankless hearts can never reach.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अवलेपः समुद्रस्य न दर्शयति यः स्वयम् ।  
@@ -700,6 +777,15 @@ men give weak results, when directed towards those having no virtues."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The world to him its honour pays 
+Whose ready tongue himself can praise.
+
+Who scorns the true, and hates the right, 
+Whose hand is ever raised to smite.
+</details>
+
 <details><summary>मूलम्</summary>
 
 आत्मप्रशंसिनं दुष्टं धृष्टं विपरिधावकम् ॥ १५ ॥  
@@ -750,6 +836,12 @@ about in all directions advertising himself and commits every kind of excess"
 
 $1d
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वत्र प्राणिमात्रे उत्सृष्टदण्डं कृतदण्डम्, सत्कुरुते बहुमन्यते । कीर्तिर्देशान्तरख्यातिः, यशः स्वदेशख्यातिः । न शक्यते प्राप्तुमित्यन्वयः ।  
+युद्धेन प्रहारेण ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -759,6 +851,24 @@ $1d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each milder art is tried in vain: 
+It wins no glory, but disdain.
+
+And victory owns no softer charm 
+Than might which nerves a warrior's arm.
+
+My humble suit is still denied 
+By Ocean's overweening pride.
+
+This day the monsters of the deep 
+In throes of death shall wildly leap.
+
+My shafts shall rend the serpents curled 
+In caverns of the watery world,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -872,6 +982,15 @@ Connecting verses 17b–19a syntactically, all three commentators explain that R
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Disclose each sunless depth and bare 
+The tangled pearl and coral there.
+
+Away with mercy! at a time 
+Like this compassion is a crime.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] भोगिनां पश्य भोगानि मया भिन्नानि लक्ष्मण ॥ १८ ॥  
@@ -932,6 +1051,11 @@ Declaring his patience exhausted, Rāma calls upon Lakṣmaṇa to bring his bow
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Welcom, the battle and the foe!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1035,6 +1159,11 @@ It is a great mistake to show forbearance to such an individual."
 
 “By a mighty battle (_yuddhena mahatā_) I shall dry up (_pariśoṣaye_) the Ocean! For this abode of _makaras_ takes me, who am endowed with forbearance (_kṣamayā hi samāyuktam_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+असमर्थम् । स्वविजय इति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1045,6 +1174,14 @@ It is a great mistake to show forbearance to such an individual."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+My bow! my arrows and my bow!
+
+This day the Vánars' feet shall tread 
+The conquered Sea's exhausted bed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1107,6 +1244,11 @@ feet."
 
 Unpacking the dramatic nuances of चापमानय सौमित्रे शरांश्चाशीविषोपमान्, **Govindarāja** observes that Rāma first threatens verbally and then calls for his bow in stages to give the Ocean time to repent (विलम्ब्य करणं क्रमेण निर्भर्त्स्य कार्यं कारयितुम्). Why do Rāma's arrows dry up water? Because fiery _astras_ possess scorching power (रामशराणां दाहकत्वसंभवात्), and why plural `arrows' (शरान्) when a single shaft suffices? Because Rāma is ready to dry up all seven oceans at once (सप्तसागरानपि शोषयितुमिच्छया)! On the dual पद्भ्यां यान्तु प्लवंगमाः, **Govindarāja** charmingly notes that monkeys walk on two hind feet while using their two forelimbs as hands (वानराणां हि द्वावेव पादौ द्वौ हस्तौ).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्ववैभवमवष्टभ्याह-चापमिति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1118,6 +1260,12 @@ Unpacking the dramatic nuances of चापमानय सौमित्रे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And he who never feared before 
+Shall tremble to his farthest shore."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1180,6 +1328,13 @@ by my arrows. I will agitate the great ocean, thronged with great demons."
 
 **Tilaka**, **Śiromaṇi**, and **Bhūṣaṇa** explain that the Ocean, which by cosmic law never oversteps its shores (वेलासु तीरेषु कृतमर्यादम् अनतिवर्तमानम्), will now be made निर्मर्यादम्—forced by Rāma's arrows to flood over the dry land (भूतले प्लावयिष्यामीत्यर्थः), while the subterranean _dānavas_ long sheltered in its depths (महार्णवं महादानवसंकुलम्) are violently churned up.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वेलासु तीरेषु कृतमर्यादं तदलङ्घने कृतनियमम् ।
+
+निर्मर्यादं लङ्घितवेलम् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1197,6 +1352,15 @@ Blazing like the doomsday fire, Rāma bends his dreadful bow and looses thunderb
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Red flashed his eyes with angry glow; 
+He stood and grasped his mighty bow,
+
+Terrific as the fire of doom 
+Whose quenchless flames the world consume.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1258,6 +1422,11 @@ $20
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+His clanging cord the archer drew.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सम्पीड्य च धनुर्घोरं कम्पयित्वा शरैर्जगत् ।  
@@ -1301,6 +1470,11 @@ the arrow resembling a powerful thunderbolt of Indra. (god of celestials).
 
 And bending hard (_sampīḍya_) his dreadful bow and making the world tremble (_kampayitvā_) with his arrows, he loosed fierce shafts (_viśikhān ugrān_) as Śatakratu [Indra] hurls thunderbolts (_vajrān iva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+घोरं धनुः शनैः संपीड्य संपीडनपूर्वं सज्यं कृत्वा जगत्कम्पयित्वा । ज्याघोषेणेति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1310,6 +1484,14 @@ And bending hard (_sampīḍya_) his dreadful bow and making the world tremble (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And swift the fiery arrows flew
+
+Fierce as the flashing levin sent 
+By him who rules the firmament.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1362,6 +1544,12 @@ Blazing with fiery energy (_tejasā_) and of mighty speed, those peerless arrows
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Down through the startled waters sped 
+Each missile with its flaming head.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1429,6 +1617,11 @@ That mighty surge of the Ocean&#x27;s waters (_toyavegaḥ_), with its fishes an
 
 Glossing तोयवेगः as the violent agitation and spreading of waves (संक्षोभः / तरङ्गविततिः), **Tilaka** and **Śiromaṇi** explain समारुतरवः as accompanied by the roar of hurricane winds unleashed by the velocity of Rāma's shafts (बाणवेगहेतुकप्रचण्डमारुतजनितरवविशिष्टः). In verse 29, **Govindarāja** contrasts the outer shore and the deep: along the shore the sea is overspread with garlands of giant waves (तीरे महोर्मिमालाविततः), while in the depths the entry of fiery arrows sends up clouds of steam and smoke (प्रज्वलच्छरप्रवेशेन सधूमः) and boils the water into whirling eddies (जलमध्ये शराग्निशोषणेन परिवृत्तोर्मिरासीत्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समुद्रस्य तोयवेगः संक्षोभः । समारुतरवो बाणगणप्रवर्तितमारुतशब्दसहितः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1438,6 +1631,12 @@ Glossing तोयवेगः as the violent agitation and spreading of waves (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The foamy billows rose and sank, 
+And dashed upon the trembling bank
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1562,6 +1761,15 @@ As mountain-high waves hurl crocodiles and sea-monsters aloft, Lakṣmaṇa seiz
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Sea monsters of tremendous form 
+With crash and roar of thunder storm.
+
+Still the wild waters rose and fell 
+Crowned with white foam and pearl and shell.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ऊर्मयः सिन्धुराजस्य सनक्रमकरास्तथा ।  
@@ -1621,6 +1829,15 @@ Describing the terrifying height of the tsunami-like billows (तात्का
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each serpent, startled from his rest, 
+Raised his fierce eyes and glowing crest.
+
+And prisoned Dánavs where they dwelt 
+In depths below the terror felt.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1733,6 +1950,11 @@ Then, as that Rāghava of fierce impetuosity (_ugravegam_), breathing heavily (_
 
 As Rāma, hissing with wrath (विनिःश्वसन्तम् / समुच्छ्वसन्तम् कोपेनेति शेषः), draws his bow to fit an unerring shaft of destruction (अमोघशरसन्धानायेति भावः), Lakṣmaṇa leaps forward crying मा मा (`No! No!'—reduplicated in extreme alarm, भयातिशयाद्वीप्सा) and grasps the bow (धनुराललम्बे). In verse 34, **Rāma Varmā** (_Tilaka_) and **Śiromaṇi** explain Lakṣmaṇa's plea: even without destroying the sea (एतद्विनाशनं विनापि), Rāma's crossing will succeed; great souls never yield to anger (भवद्विधाः क्रोधवशं न यान्ति), so Rāma should look to a far-sighted, righteous expedient (दीर्घं सार्वकालिकं साधुवृत्तं समीचीनोपायमेव पश्यतु).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सौमित्रिरुत्पत्योपगम्य विनिःश्वसन्तं रामं मामेत्युक्त्वा समुद्रसत्त्वनाशनं न कार्यमित्युक्त्वा धनुरललम्बे । धृतवानित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1744,6 +1966,12 @@ As Rāma, hissing with wrath (विनिःश्वसन्तम् / स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Again upon his string he laid 
+A flaming shaft, but Lakshman stayed
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1794,6 +2022,11 @@ durable and noble alternative"
 
 “Even without this [destruction] of the Ocean (_etad vināpi hy udadheḥ_), the work of you, the greatest of heroes (_vīratamasya_), shall be accomplished today! Those like you do not fall under the sway of wrath (_krodhavaśaṃ na yānti_); may you look to your far-reaching noble conduct (_dīrghaṃ bhavān paśyatu sādhuvṛttam_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतद्विनापि क्षोभणं विनापि । साधुवृत्तं समी-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1805,6 +2038,26 @@ durable and noble alternative"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His arm, with gentle reasoning tried 
+To soothe his angry mood, and cried:
+
+'Brother, reflect: the wise control 
+The rising passions of the soul.
+
+Let Ocean grant, without thy threat, 
+The boon on which thy heart is set.
+
+That gracious lord will ne'er refuse 
+When Ráma son of Raghu sues.'
+
+He ceased: and voices from the air 
+Fell clear and loud, Spare, Ráma, spare. [^gr6_6_21_p1_n1]
+
+[^gr6_6_21_p1_n1]: Fiends and enemies of the Gods.
+</details>
 
 <details><summary>मूलम्</summary>
 

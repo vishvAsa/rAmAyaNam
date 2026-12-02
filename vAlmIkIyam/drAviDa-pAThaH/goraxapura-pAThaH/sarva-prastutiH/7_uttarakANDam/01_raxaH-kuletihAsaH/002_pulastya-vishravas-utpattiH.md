@@ -193,6 +193,11 @@ _____________
 
 Rejoicing in her inner heart (_prahṛṣṭenāntarātmanā_), Tṛṇabindu’s daughter soon gives birth to Viśravas, whom **Śivasahāya** links across 7.2.31c–32 as a single unit (सार्धश्लोक एकान्वयी). The closing portrait of 7.2.33 establishes Viśravas as a figure of spotless Brahminical stature—learned in Vedic lore (_śrutimān_), impartial toward all beings (_samadarśī_), steadfast in vows, and matching Pulastya himself in austerity—pointing out an _ārṣa_ hiatus (पूर्वरूपाभाव आर्षः) in his reading of 7.2.33d. This luminous origin heightens the moral tragedy to follow, as this very ascetic lineage will produce both Kubera and Rāvaṇa in the sargas ahead.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+असौ रावणिः न च शत्रुभिर्वध्यः । तत्कारणं शृण्विति संबन्धः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -224,6 +229,16 @@ Rejoicing in her inner heart (_prahṛṣṭenāntarātmanā_), Tṛṇabindu’
 
 “First (_tāvat_), O Rāghava, I shall relate to you this lineage and birth of Rāvaṇa (_rāvaṇasyedaṃ kulaṃ janma ca_), and likewise the granting of boons (_vara-pradānam_) that was bestowed upon him.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तावत्प्रथमं रावणस्य कुलादि ब्रवीमि । पश्चाद्रावणेश्च वक्ष्यामीति शेषः । ऽतावत्ते रावणस्यऽ इति पाठः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तावत् प्रथमं । रावणस्यैव कुलादिकं यमहं ते ब्रवीमि । पश्चाद्रावणेश्चेति शेषः ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -254,6 +269,11 @@ Rejoicing in her inner heart (_prahṛṣṭenāntarātmanā_), Tṛṇabindu’
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Of old in the Kṛta age (_purā kṛta-yuge_), O Rāma, there lived the mighty son of Prajāpati (_prajāpati-sutaḥ prabhuḥ_), a Brahmarṣi named Pulastya (_pulastyo nāma brahmarṣiḥ_), like the Grandsire Brahmā incarnate (_sākṣād iva pitāmahaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र प्रथमं कुलमाह – पुरेत्यादि । पुलस्त्यः दशप्रजापतिष्वेकः । पितामह इव पितृतुल्य इत्यर्थः ॥ ४ ॥
 </details>
 </details>
 
@@ -288,6 +308,27 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “His virtues in dharma and conduct (_guṇās tasya dharmataḥ śīlatas tathā_) cannot be exhausted by mere enumeration (_nānukīrtyāḥ_); for merely by name (_nāmataḥ_) it suffices to declare that he is the son of Prajāpati (_prajāpateḥ putra iti_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्षिणामभयदानं दत्त्वा । ऋषिभ्य इति शेषः । वर्धसि वर्धसे ।  
+२८ ॥ विस्मयं गत्वा । रावणिवधविषयवाक्येनेति शेषः ।  
+२९ ॥ तदेवाह— भगवन्त इति संबोधनम् ।  
+३२ ॥ कीदृशोऽस्य प्रभावादिः । यतो युष्माभिः प्रशस्यत इति शेषः । प्रभावस्तपःप्रभावः । बलं शारीरम् ।  
+३३ ॥ शक्यमिति । यदि गुह्यं न भवति, यदि युष्माभिर्वक्तुं शक्यम्, यदि च मया श्रोतुं शक्यं तदा कथ्यताम् । श्रोतुमिच्छामि केवलम्, न खलु वक्तुमाज्ञापयामि ।  
+३४ ॥ पिता रावणो न बलवान्पुत्रापेक्षयेति च कथम् ।  
+३६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे प्रथमः सर्गः ।  
+१ ॥ अथ रावणाद्युत्पत्तिशेषतया तत्कूटस्थपौलस्त्योत्पत्तिमाह—तस्य तद्वचनमिति ।  
+१ ॥ तस्य तेजआद्युद्दिश्य तथा वृत्तं वृत्तकथां ब्रवीमि त्वं शृणु । असौ रावणिर्येन कारणेन शत्रूञ्जघान स च शत्रुभिर्न वध्यस्तत्कारणं शृणु ।  
+३ ॥ तत्र कुलमाह— पुरेति । पुलस्त्यो दशप्रजापतिष्वेकः पितामह इव । तपोवैभवजनितनिग्रहानुग्रहसामर्थ्यैरिति भावः ।  
+४ ॥ तदेवाह—नानुकीर्त्या इति । विविच्य वर्णयितुमशक्यत्वादित्यर्थः । धर्मतः शीलतश्चोत्पन्ना गुणा इत्यन्वयः । अथ प्रकारान्तरेण तद्वैभवं बोधयति—प्रजापतेरिति । प्रजापतेः पुत्र इति नामत एव तत्संकीर्तनत एव तद्गुणाधिक्यं वक्तुं शक्यम् । प्रजापतिपुत्रत्वोक्त्या तस्यैवास्योंप्यनन्तकल्याणगुणत्वमुक्तं भवतीत्यर्थः ।  
+७ ॥ विघ्नं
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदेवाह – नानुकीर्त्या इति । धर्मतः शीलतश्चोत्पन्न इति शेषः । ते गुणा नानुकीर्याः विविच्याशक्यवर्णनाः । किंतु प्रजापतिपुत्रनामत एव तत्संकीर्तनमात्रं तत एतस्यैव वैभवं वक्तुं शक्यं । प्रजापतिपुत्रत्वोक्त्त्यैव तस्य वैभवं वर्णितं भवतीत्यर्थः ॥ ५-६ ॥
 </details>
 </details>
 
@@ -359,6 +400,11 @@ Dwelling at Tṛṇabindu’s hermitage on Mount Meru’s slope to practice Vedi
 
 “Devoted to righteous austerity (_dharma-prasaṅgena_), that foremost of sages repaired to the hermitage of Tṛṇabindu (_tṛṇabindv-āśramaṃ gatvā_) upon the slope of the mighty mountain Meru (_meroḥ pārśve mahāgireḥ_) and dwelt there.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धर्मप्रसङ्गेन तपःसंपादनेच्छयेत्यर्थः । तृणबिन्दुर्नाम ऋषिः ॥ ७-९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -396,6 +442,11 @@ Dwelling at Tṛṇabindu’s hermitage on Mount Meru’s slope to practice Vedi
 
 **9:** “Daughters of gods and serpents (_deva-pannaga-kanyāś ca_), daughters of royal sages (_rājarṣi-tanayāś ca_), and sporting Apsarases (_krīḍantyo ’psarasaś caiva_) resorted to that lovely spot (_taṃ deśam upapedire_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तं देशं आश्रमपदम् ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -426,6 +477,11 @@ Dwelling at Tṛṇabindu’s hermitage on Mount Meru’s slope to practice Vedi
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Because the grove was delightful in every season (_sarvartuṣūpabhogyatvād ramyatvāt kānanasya ca_), those maidens would repair daily (_nityaśaḥ_) to that very spot and sport there.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह—सर्वर्तुष्विति । तं देशमाश्रमदेशम् ।
 </details>
 </details>
 
@@ -459,6 +515,16 @@ Dwelling at Tṛṇabindu’s hermitage on Mount Meru’s slope to practice Vedi
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Drawn by the loveliness of that place where the twice-born Pulastya dwelt, those blameless maidens (_aninditāḥ_)—singing (_gāyantyaḥ_), playing instruments (_vādayantyaḥ_), and dancing (_lāsayantyaḥ_)—constantly interrupted the penance of that ascetic sage (_munes tapasvinas tasya vighnaṃ cakruḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वादयन्त्यः । वीणादिकमिति शेषः । लासयन्त्यो नृत्यन्त्यः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लासयन्त्यः नृत्यन्त्यः ॥ ११-१५ ॥
 </details>
 </details>
 
@@ -600,6 +666,16 @@ _________________
 
 **16:** “Hearing the sound of the Vedic chant (_veda-śrutiṃ śrutvā_) and beholding that treasury of austerity (_dṛṣṭvā vai tapaso nidhim_), she instantly grew pale of frame (_abhavat pāṇḍu-dehā sā_), with the child clearly manifest within her body (_suvyañjita-śarīrajā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वाध्यायं वेदाध्ययनम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वाध्यायमकरोत् । वेदमपठदित्यर्थः ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -631,6 +707,11 @@ _________________
 
 “Beholding that blemish upon herself (_dṛṣṭvā tad-doṣam ātmanaḥ_), she became deeply agitated (_babhūva ca samudvignā_); thinking ‘What can this be that has befallen me?’ (_idaṃ me kiṃ tv iti jñātvā_), she went and stood in her father’s hermitage (_pitur gatvāśrame sthitā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वेदश्रुतिं वेदध्वनिं श्रुत्वा कोऽधीत इति गत्वा दृष्ट्वा चेत्यर्थः । पाण्डुदेहा गर्भिणीत्वात् । सुव्यञ्जितः शरीरजो यस्याः सा तथा ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -661,6 +742,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Seeing her in such a condition (_tathābhūtām_), Tṛṇabindu thereupon spoke to her: ‘Why do you bear this unbecoming condition of your own body (_kiṃ tvam etad tv asadṛśaṃ dhārayasy ātmano vapuḥ_)?’
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तद्दोषं गर्भसंभवरूपदोषं दृष्ट्वोद्विग्ना बभूव । किं त्विति । दोषस्वरूपमिति ज्ञात्वेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इदं मे किं एतत्किमिति ज्ञात्वा गर्भकारणमिदं किंत्विति ज्ञात्वेत्यर्थः ॥ १८-२३ ॥
 </details>
 </details>
 
@@ -700,6 +791,11 @@ Weeping with joined palms, the maiden truthfully recounts visiting Pulastya’s 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Joining her palms in distress (_kṛtvāñjaliṃ dīnā_), that maiden replied to the ascetic rich in penance (_tapodhanam_): ‘I know not the cause, dear father (_na jāne kāraṇaṃ tāta_), whereby my form has become like this (_yena me rūpam īdṛśam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+असदृशं कन्यात्वस्यायुक्तम् ।
 </details>
 </details>
 
@@ -767,6 +863,11 @@ Weeping with joined palms, the maiden truthfully recounts visiting Pulastya’s 
 
 “‘Yet I saw not a single companion who had come there (_na ca paśyāmy ahaṃ tatra kāñcid abhyāgatāṃ sakhīm_); and beholding this sudden alteration of my form (_rūpasya tu viparyāsaṃ dṛṣṭvā_), I fled back here in terror (_trāsād ihāgatā_).’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वं गता प्रथमं गता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -831,6 +932,11 @@ Weeping with joined palms, the maiden truthfully recounts visiting Pulastya’s 
 
 “Having ascertained that curse of the self-perfected great sage (_vijñāya taṃ śāpaṃ maharṣer bhāvitātmanaḥ_), he took his daughter (_gṛhītvā tanayām_), went unto Pulastya, and spoke these words to him:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तच्चापि । गर्भकारणमित्यर्थः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -873,6 +979,16 @@ _________________
 
 “‘O revered great sage (_bhagavan ... maharṣe_), pray accept this daughter of mine (_tanayāṃ me ... pratigṛhāṇemām_), adorned solely by her own virtues (_guṇaiḥ svair eva bhūṣitām_), as an alms offered of its own accord (_bhikṣām ... svayam udyatām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तनयां गृहीत्वा पुलस्त्यं गत्वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तनयां गृहीत्वा पुलस्त्यं गत्वेत्यन्वयः ॥ २४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -903,6 +1019,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘As you engage in arduous penance (_tapaścaraṇa-yuktasya_) with senses wearied by austerity (_śramyamāṇendriyasya te_), she will ever remain devoted to your service (_śuśrūṣaṇa-parā nityam_)—of that there is no doubt!’
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इमां भिक्षां प्रति गृहाण भिक्षात्वेन स्वीकुर्वित्यब्रवीत् । ननूर्ध्वरेतसो मम नानया प्रयोजनं तत्राह—स्वयमुद्यतामिति । ऽउद्यतामाहृतां भिक्षां पुरस्तादप्रवेदिताम् । भोज्यां मेने प्रजानाथो अपि दुष्कृतकर्मणः ॥ ऽ इत्युक्तेः । स्वयमुद्यतेयं ग्राह्यैवेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इमां भिक्षां गृहाणेति भिक्षात्वेन स्वीकुरुष्वेति अब्रवीदिति पूर्वेणान्वयः । ननूर्ध्वरेतसा मया कथं ग्राह्या किं वा मेऽनया प्रयोजनमित्यत्राह – उद्यतामिति । उद्यतामाहृतां भिक्षां पुरस्तादप्रवेदिताम् । भोज्यां मेने प्रजानाथो ह्यपि दुष्कृतकर्मणः इत्युक्तेः स्वयमुद्यतेयं ग्राह्यैवेत्यर्थः ॥ २५-२७ ॥
 </details>
 </details>
 
@@ -938,6 +1064,16 @@ _________________
 
 “To that righteous royal sage speaking those words (_taṃ bruvāṇaṃ tu tad-vākyaṃ rājarṣiṃ dhārmikam_), that twice-born sage, willing to accept the maiden (_jighṛkṣur ... kanyām_), replied simply: ‘So be it!’ (_bāḍham ity eva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्प्रतिग्रहफलमाह—शुश्रूषणपरेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथान्यायं पाणिग्रहणपूर्वकमित्यर्थः ॥ २८-२९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -969,6 +1105,11 @@ _________________
 
 “Having bestowed her in accordance with sacred ordinance (_dattvā sa tu yathānyāyam_), he returned to his own hermitage precinct (_svam āśrama-padaṃ gataḥ_); and that maiden dwelt there, gratifying her husband by her virtues (_toṣayantī patiṃ guṇaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जिघृक्षुः । यथान्यायं पाणिग्रहणपूर्वकमिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -999,6 +1140,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “With her character and noble conduct (_śīla-vṛttābhyām_), that foremost of sages was deeply pleased (_tutoṣa munipuṅgavaḥ_); and thus gratified (_prītaḥ_), the sage of mighty luster spoke these words to her:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवोक्तम्—तोषयन्ती पतिमिति ।
 </details>
 </details>
 
@@ -1072,6 +1218,16 @@ Delighted by his bride’s wealth of virtues, Pulastya blesses her with a son eq
 
 “‘—who shall perpetuate both our lineages (_ubhayor vaṃśa-kartāram_) and be celebrated as Paulastya (_paulastya iti viśrutam_). Moreover, because this Veda was heard by you while I was reciting it (_yasmāt tu viśruto vedas tvayaiṣo ’dhyayato mama_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उभयोः । मातुः पितुश्चेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उभयोरपि मातुः पितुश्चेत्यर्थः ॥ ३० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1102,6 +1258,19 @@ Delighted by his bride’s wealth of virtues, Pulastya blesses her with a son eq
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘—therefore shall he be named Viśravas (_viśravā nāma bhaviṣyati_), of that there is no doubt!’ Addressed thus, that noble lady, with her inner spirit brimming with joy (_prahṛṣṭenāntarātmanā_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुर्वन्ति तृणाग्निन्यायेन, न तु बुद्धिपूर्वकम् ।  
+१३ ॥ तदिति । शापवाक्यमित्यर्थः । न शृणोति न शुश्राव ।  
+१६ ॥ वेदश्रुतिं वेदध्वनिं श्रुत्वा कोऽधीत इति गत्वा तपसो निधिं दृष्ट्वा च पाण्डुदेहा गर्भोत्पत्त्या सुव्यञ्जितशरीरजा शरीराजायत इति शरीरजो गर्भः सुप्रकाशितो यस्याः सा ।  
+अध्ययतोऽधीयानस्य । वेदो विश्रुतः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अध्ययतः अधीयानस्येत्यर्थः । वेदो विश्रुतः गर्भहेतुरिति शेषः ॥ ३१-३३ ॥
 </details>
 </details>
 

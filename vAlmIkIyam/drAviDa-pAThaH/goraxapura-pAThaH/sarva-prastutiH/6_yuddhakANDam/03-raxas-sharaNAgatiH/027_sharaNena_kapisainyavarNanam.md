@@ -41,6 +41,12 @@ Sāraṇa points out the long-tailed Vānara commander Hara and the countless da
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'Yet more remain, brave chiefs who stake 
+Their noble lives for Ráma's sake.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तांस्तु ते सम्प्रवक्ष्यामि प्रेक्षमाणस्य यूथपान् ।  
@@ -76,6 +82,11 @@ Sāraṇa points out the long-tailed Vānara commander Hara and the countless da
 
 Govindarāja (_Bhūṣaṇa_) observes that Sāraṇa now introduces principal troop-commanders even more distinguished than Panasa (पनसादिभ्योऽप्युत्कृष्टान् प्रधानयूथपतीन् वक्तुं प्रतिजानीते). Adopting the reading वालाः (`tail-hairs') in 2a, he defines a _vyāma_ as the span of both outstretched arms (व्यामो नाम प्रसारितबाहुद्वयप्रमाणम्) and likens Hara's multicolored tail-hairs shining in the sky to solar rays refracted as rainbows across clouds (मेघेषु शक्रचापादिरूपेण प्रसृता रश्मय इव).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुनरुक्तेभ्योप्युत्कृष्टान्प्रधानयूथपतीन्वक्तुं प्रतिजानीते – तांस्त्वित्यादि । ये राघवार्थे पराक्रान्ताः सन्तः जीवितं न रक्षन्ति तान् यूथपान् ते तुभ्यं प्रवक्ष्यामीयन्वयः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -90,6 +101,15 @@ Govindarāja (_Bhūṣaṇa_) observes that Sāraṇa now introduces principal t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+See, glorious, golden-coated, one 
+Who glisters like the morning sun,
+
+Whom thousands of his race surround, 
+'Tis Hara for his strength renowned,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -166,6 +186,18 @@ soon."
 
 Rāma Varmā (_Tilaka_) cites _Kataka_ confirming that these verses describe Hara (हरवर्णनमिति कतकः), noting that others refer them to Tāra (तारस्येत्यन्ये), and identifies Hara as belonging to the long-tailed _golāṅgūla_ breed (हरो गोलाङ्गूलजातिः). Śivasahāya (_Śiromaṇi_) construes verses 2–4 as a single syntactic unit (सार्धश्लोकत्रयमेकान्वयि). Govindarāja explains that because Hara is Sugrīva's servant, his subordinate captains too are rightly called हरिराजस्य किंकराः.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्निग्धा इत्यादि हरवर्णनमिति कतकः । तारस्येत्यन्ये । बहुव्यामा यस्य लाङ्गूलाथ्रिता वाला बहुव्यामत्वादिगुणकाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्वाभ्यां हरं वर्णयति- वाला इति । वालाः रोमाणि । बहुव्यामाः बहुव्यामप्रमाणाः । व्यामो नाम प्रसारितबाहुद्वयप्रमाणं । प्रगृहीताः उत्क्षिप्ताः । प्रकीर्णाः विरलाः । सूर्यस्य मरीचय इव मेघेषु शक्रचापादिरूपेण प्रसृता रश्मय इव । प्रकाशन्ते । कदाचित् पृथिव्यामनुकृष्यन्ते । एष यूथपो हरो नाम ॥ २–३ ॥
+
+यमित्यादि सार्धश्लोक एकान्वयः ॥ यं हरं । हरस्य हरिराजकिङ्करत्वेन तदीया अपि यूथपा हरिराजकिंकरा एवेति न विरोधः ॥ ४ -५ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -190,6 +222,27 @@ Sāraṇa describes Dhūmra, overlord of the bears from Mount Ṛkṣavat, and h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Next comes a mighty chieftain, he 
+Whose legions, armed with rock and tree,
+
+Press on, in numbers passing tale, 
+The ramparts of our town to scale.
+
+O Rávan, see the king advance 
+Terrific with his fiery glance,
+
+Girt by the bravest of his train, 
+Majestic as the God of Rain,
+
+Parjanya, when his host of clouds 
+About the king, embattled, crowds:
+
+On Rikshaván's high mountain nursed, 
+In Narmadá he slakes his thirst,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -308,6 +361,22 @@ _____________
 
 Reading विषमेषु in 7a, Govindarāja (_Bhūṣaṇa_) glosses it as rugged, uneven fastnesses (विषमेषु निम्नोनतप्रदेशेषु). Śivasahāya (_Śiromaṇi_) links verses 7–9 into a four-half-verse unit introducing Dhūmra (अर्धचतुष्टयमेकान्वयि), glossing जीमूतैः as dark rain-clouds (कृष्णमेघैः), पर्जन्यः as Indra (or the rain-deity, वर्षदेवता in _Bhūṣaṇa_), and नर्मदां पिबन् hyperbolically as drinking dry the river Narmadā (नर्मदां नदीं पिबन् शोषयन् सन्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धूम्रवर्णनम् —नीलानित्यादि ।
+
+अनिर्देश्यानशक्यनामगणनानू । परं पारमिव परपारस्थरेणूनिव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऋक्षसेना वर्णयति – नीलानित्यादि अनिर्देश्यान् प्रत्येकं निर्देष्टुमशक्यान् । परं पारमिवोदधेः समुद्रस्यापरं तीरमिव स्थितमित्यर्थः ॥ ६ ॥
+
+विषमेषु निम्नोन्नतप्रदेशेषु ॥ ७ ॥
+
+पर्जन्यः वर्षदेवता ॥ ८ – ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -319,6 +388,18 @@ Reading विषमेषु in 7a, Govindarāja (_Bhūṣaṇa_) glosses it as
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Dhúmra, proud ursine chief, who leads 
+Wild warriors whom the forest breeds.
+
+His brother, next in strength and age, 
+In Jámbaván the famous sage.
+
+Of yore his might and skill he lent 
+To him who rules the firmament,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -394,6 +475,20 @@ _____________
 
 Śivasahāya explains संप्रहारेष्वमर्षणः as so intolerant of foes in battle that he charges at the mere report of combat (तच्छ्रवणमात्रेण तत्र प्रवर्तत इत्यर्थः). In 12, _Tilaka_ glosses साह्यम् as assistance (साहाय्यम्) and supplies युद्धे or वैरे with दैवासुरे, while Govindarāja reads देवासुरे (देवासुरयुद्धे).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ जाम्बवद्वर्णनम् —यवीयानिति । अस्य धूम्रस्य कनिष्ठ इत्यर्थः । यो भ्रात्रा समान इत्यन्वयः ।
+
+गुरुवर्ती सद्गुरूपासकः । अनेन सर्वसिद्धिमत्त्वमुक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यवीयान् कनिष्ठः । अयमिति शेषः । विशिष्टः अधिकः ॥ १० ॥
+
+गुरुवर्ती गुरुशुश्रूषकः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -403,6 +498,12 @@ _____________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Indra's liberal boons repaid 
+The chieftain for the timely aid.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -447,6 +548,16 @@ celestials) in a battle between celestials and demons and many boons were obtain
 
 By this wise Jāmbavān (_dhīmatā jāmbavatā_) great assistance (_sāhyaṃ mahat_) was rendered to Śakra in the war of gods and Asuras (_daivāsure_), and many boons (_bahavo varāḥ_) were obtained by him.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+साह्यं साहाय्यम् । देवासुरे । युद्धे इति वैर इति वा शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दैवासुरे देवासुरयुद्धे ॥ १२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -466,6 +577,12 @@ Sāraṇa describes Jāmbavān's fearless bear-troops, the monkey lord Dambha wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There like a gloomy cloud that flies 
+Borne by the tempest through the skies,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -526,6 +643,18 @@ big as huge clouds. They do not have a fear in facing death."
 **13–14.**
 
 Both Govindarāja (_Bhūṣaṇa_) and Rāma Varmā (_Tilaka_) take verses 13–14 as describing Jāmbavān's soldiers (जाम्बवतः सैनिकान् वर्णयति). Govindarāja notes that climbing implies ascending mountain peaks (पर्वताग्राणीत्यर्थात्सिद्धम्) and glosses मुञ्चन्ति as dislodging boulders (च्यावयन्ति). _Tilaka_ explains रोमशाः as thickly hirsute (अधिकरोमवन्तः) and attributes their resemblance to Rākṣasas and Piśācas to their ferocity (रक्षःपिशाचसादृश्यं क्रौर्येण).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ तत्सैन्यवर्णनम् —आरुह्येति ।
+
+रोमशा अधिकरोमवन्तः । रक्षःपिशाचसादृश्यं क्रौर्येण ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जाम्बवतः सैनिकान्वर्णयति द्वाभ्यां –आरुह्येत्यादि । पर्वताप्राणीत्यर्थात्सिद्धं । मुञ्चन्ति च्यावयन्ति । नोद्विजन्ति न बिभ्यति । राक्षसानां पिशाचानां च सदृशा इत्यन्वयः ॥ १३ – १४ ॥
 </details>
 </details>
 
@@ -603,6 +732,16 @@ Dambha who along with his bulky troops dwell on Sahasraksha mountain."
 **15–16.**
 
 While Śivasahāya (_Śiromaṇi_) attaches verse 15 to Jāmbavān's troops gazing at Jāmbavān (अर्धषट्कमेकान्वयि), Govindarāja and _Tilaka_ pair 15–16 as introducing Dambha (द्वाभ्यां दम्भं वर्णयति). Govindarāja reads प्लवमानमिव स्थितम्—standing ever poised as if leaping, gazed upon in wonder (आश्चर्येणेति शेषः)—and glosses बलेन पर्युपास्ते as gratifying Indra through his strength (बलेन प्रीणयतीत्यर्थः), whereas _Śiromaṇi_ interprets बलेन as dispatching his own army to aid Indra (इन्द्रसाहाय्यार्थं स्वसैन्यं प्रेषयामासेत्यर्थः).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दम्भ्रवर्णनम् —य एनमिति । प्लवमानम् । लीलार्थमिति शेषः । स्थितं लीलार्थमेव पुनः स्थितम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्वाभ्यां दम्भं वर्णयति — यं त्विति । अभिसंरब्धं कुपितं । प्लवमानमिव सदा लवमानमिव स्थितं प्रेक्षन्ते । आश्चर्येणेति शेषः । बलेन पर्युपास्ते बलेन प्रीणयतीत्यर्थः ॥ १५-१६ ॥
 </details>
 </details>
 
@@ -720,6 +859,16 @@ _____________
 **19.**
 
 Concluding the portrait of Saṃnādana, Śivasahāya (_Śiromaṇi_) construes शक्रस्य युद्धं दत्तम् as meaning that he fought against Indra himself and was never defeated (तेन सह योधितवानित्यर्थः). Govindarāja (_Bhūṣaṇa_), however, interprets शक्रस्य रणे as in Indra's battle against the Asuras, explaining that Saṃnādana gave battle to the Asuras and suffered no defeat from them (येनासुरेभ्यो युद्धं दत्तं तदा पराजयश्चासुरेभ्यो न प्राप्तः).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संनादनवर्णनम् — यः स्थितमिति । यो योजने स्थितं शैलं पार्श्वेन सेवते । एतेन योजनव्यायामदेह इत्युक्तम् । ऊर्ध्वमपि योजनं कायेन कायप्रमाणेन गतो व्याप्तः सन्नूर्ध्ववर्तिपदार्थं प्राप्नोति स्पृशति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्रिभिः सन्नादनं वर्णयति यः स्थितमिति ॥ यो गच्छन् योजने योजनदूरे । स्थितं शैलं पार्श्वन गच्छति । अस्य गमनकाले एकपदप्रक्षेपदशायां एकयोजनपरिमितः पर्वतः पार्श्वस्थो भवति । योजनायतशरीर इत्यर्थः । कायेनोर्ध्वं गतः सन् योजनं प्राप्नोति । योजनोन्नतकायइत्यर्थः । अतएव चतुष्पादेषु यस्मात् परमं परं रूपं शरीरं । न विद्यते । शक्रस्य रणे शक्रस्यासुरैः सह युद्धे । येनासुरेभ्यो युद्धं दत्तं तदा पराजयश्चासुरेभ्यो न प्राप्तः सोयं सन्नादन इति श्रुतो नाम ॥ १७ – १९ ॥
 </details>
 </details>
 
@@ -879,6 +1028,26 @@ _____________
 
 Rāma Varmā (_Tilaka_) explains अकत्थनः as free from self-praise, demonstrating valor solely through deeds (आत्मश्लाघारहितः कार्येणैव पराक्रमप्रदर्शकः), while Śivasahāya glosses समवस्थितः as single-mindedly resolved (एकाग्रचित्तः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ क्रथनवर्णनम् —यस्येति । कृष्णवर्त्मनाग्निना ।
+
+त्रिदिवौकसां साह्यार्थमुत्पन्न इत्यन्वयः । वैश्रवणो राजा यत्र गिरौ जम्बूमुपनिषेवते, यः पर्वतो बहवः किंनराः सेवका येषां तेषां पर्वतेन्द्राणां राजा,
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कस्यायं पुत्र इत्यत्राह – यस्येति ॥ विक्रममाणस्य पराक्रमं कुर्वतः । यस्य पराक्रमः शक्रस्येव । तत्पराक्रमसदृशपराक्रम इत्यर्थः ॥ २० ॥
+
+किमर्थमुत्पादित इत्यत्राह – तदेत्यर्धम् ॥ तदा प्रसिद्धे ॥ २१ ॥
+
+कथनं वर्णयति सार्वैस्त्रिभिः – यस्येत्यादिना । यस्य गिरेः वैश्रवणः कुबेरो राजा । योगिरिः जम्बू जम्बूवृक्षं । उपनिषेवते । जम्बूयुक्त इत्यर्थः । यः ते भ्रातुः कुबेरस्य विहारसुखदः । तत्र पर्वते । युद्धेष्वकत्थनः कथनो नामैषः यूथपो वसतीति संबन्धः ॥ २२ – २४ ॥
+
+यो गङ्गामित्यादि सार्धोकप्तकं प्रमाथिविषयं । हस्तिनां वानराणां च अन्योन्यं पूर्ववैरमनुस्मरन् यः गङ्गामनु गङ्गासमीपे । कर्मप्रवचनीययुक्ते द्वितीया इति द्वितीया । हस्तियूथपान् त्रासयन् पर्येति परितश्चरति । अत्रेयं पौराणिकी कथा – पुरा किल शम्बसादनो नामासुरो गजरूपेण मुनीन् बाधमानस्तैर्मुनिभिश्चोदितेन केसरिणा हनुमत्पित्रा हतः । तत्संतुष्टैर्मुनिभिर्महापराक्रमो हनुमान् पुत्रस्ते भविष्यतीति केसरिणे वरो दत्तः । ततःप्रभृति हस्तिनां वानराणां च परस्परं वैरमभूदिति ॥ २५ ॥
+
+गच्छन्नेव गमनकाल एव । रिपूणां नाशयिता । गिरिगुहायां शेते वर्तत इति गिरिगुहाशयः । गजानिति । गजैर्वृक्षान् वृक्षैर्गजांश्च हन्तीत्यर्थः ॥ २६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -917,6 +1086,22 @@ Sāraṇa describes the dust-clouded host of Pramāthī, the black-faced golā�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Pramáthí stands: he roamed of yore 
+The forest wilds on Gangá's shore,
+
+Where elephants were struck with dread 
+And trembling at his coming fled.
+
+There on his foes he loved to sate 
+The old hereditary hate. [^gr6_6_27_p1_n1] [^gr6_6_27_p1_n2]
+
+[^gr6_6_27_p1_n1]: The Anglicized Nerbudda.
+
+[^gr6_6_27_p1_n2]: According to a Pauranik legend Kes'arí Hanúmán's putative father had killed an Asur or demon who appeared in the form of an elephant, and hence arose the hostility between Vánars and elephants.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1099,6 +1284,32 @@ _____________
 
 All three commentators construe verses 31–32a with Pramāthī from verse 30: where the wind whirls up thick, tawny-red dust (अरुणाभासम् = धूम्रवर्णम् in _Tilaka_, अरुणकान्ति in _Bhūṣaṇa_), there stands the enraged army of swift monkeys belonging to Pramāthī (तदप्यस्य प्रमाथिन इत्यर्थः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नेता प्रभुः ।
+
+हैमवतीं नदीं गङ्गामनुवर्तमानमुशीरबीजाख्यं पर्वतमाश्रित्य यो रमते इत्यन्वयः ।
+
+शतसहस्राणां सहस्रम् । सहस्रलक्षमिवि यावत् ।
+
+दुर्धरः शत्रुभिर्धर्तुमशक्यः । प्रमाथिनं विशिष्य बोधयति - वातेनेवेति ।
+
+तरस्विवानरसंबन्धि यस्यानोकं संरब्धं पश्यसि, यस्यानिकेनोद्धतं बहुलं रजोऽरुणाभं धूम्रवर्णं पवनेन समन्ततो बहुशो विवर्तमानं क्षिप्यमाणं यत्र यत्समीपे पश्यसि स एष प्रमाथीत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हैमवतीमनु गङ्गासमीपे । स्थितं उशीरबीजाख्यं पर्वतमाश्रित्य रमत इतियोजना । हरिवाहिनीमुख्यत्वेपि भिन्नजातीयत्वभ्रमव्युदासार्थं वानरश्रेष्ठ इत्युक्तम् ॥ २७ ॥
+
+वीरस्य भावो वीर्यं । उत्साह इत्यर्थः । विक्रमः परान्प्रत्यभिभवः । वलशालिनां वानराणामित्यर्थसिद्धं । शतसहस्राणां सहस्रं सहस्रलक्षमित्यर्थः ॥ २८ ॥
+
+नेता नायकः ॥ २९ ॥
+
+प्रमाथिनं वर्णयति—स एष इति ॥ दुर्धरः दुर्धर्षः । प्रमाथी नाम । प्रमाथिनामकः । वातेनोद्धतं मेघमिव यमेनभनुपश्यसि एष प्रमाथीति संबन्धः ॥ ३० ॥
+
+यत्र अनीके । समन्ततः पवनेनोद्भूतं अरुणाभासं अरुणकान्तिबहुलमेतद्रजः । बहुधा विवर्तमानं भवति । संरब्धं तत् तरस्विनां वानराणामनीकमपि पश्यसि । तदप्यस्य प्रमाथिनइत्यर्थः ॥ ३१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1110,6 +1321,12 @@ All three commentators construe verses 31–32a with Pramāthī from verse 30: w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Look, Gaja and Gaváksha show 
+Their lust of battle with the foe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1172,6 +1389,16 @@ their bodily strength."
 **32b–34a.**
 
 On Gavākṣa (गवाक्षवर्णनम्), Rāma Varmā (_Tilaka_) and Śivasahāya (_Śiromaṇi_) take सेतुबन्धनम् as an epithet of Gavākṣa himself, who aided Nala in building the bridge (नलसमीपे तत्सहायतया स्थित्वा सेतुबन्धनकर्तारम्). Govindarāja (_Bhūṣaṇa_), reading सेतुबन्धनं दृष्ट्वा, explains that seeing the completed causeway fills the ten-crore black-faced _golāṅgūla_ troops with such zeal (उत्साहेन) that their ardor outstrips even their commander's (यूथपत्यपेक्षया सैन्यानामुत्साहाधिक्यं व्यज्यते).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गवाक्षवर्णनम् - एते सितेत्यादि । शतं शतसहस्राणि । शतलक्षमित्यर्थः । सेतुबन्धनं नलसमीपे तत्सहायतया स्थित्वा सेतुबन्धनकर्तारम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गवाक्षमाह श्लोकद्वयेन – एत इति ॥ असितमुखाः गोलाङ्गूलाः सेतुबन्धनं दृष्ट्वा उत्साहेन शतं शतसहस्राणि च सन्तः गवाक्षं नाम स्वयूथपतिं परिवार्य लङ्कां ओजसा स्वतेजसा । मर्दितुमभिवर्तन्ते । अत्र यूथपत्यपेक्षया यूथानां बलोत्साहाधिक्यं व्यज्यते ॥ ३२-३३ ॥
 </details>
 </details>
 
@@ -1287,6 +1514,20 @@ _____________
 
 Concluding the description of Kesarī, Rāma Varmā (_Tilaka_), Śivasahāya (_Śiromaṇi_), and Govindarāja (_Bhūṣaṇa_) identify the lovely Golden Mountain (काञ्चनपर्वते) where Kesarī sports as Great Meru (काञ्चनपर्वतो महामेरुः), whose peaks abound in priceless honey (मधूनि च महार्हाणि).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+केसरिवर्णनम् - भ्रमरेत्यादि । यत्र पर्वते सर्वकाले फलन्ति तादृशा द्रुमाः सन्ति ।
+
+यं सूर्यस्तुल्यवर्णाभं स्वतुल्यवर्णकान्तियुक्तं पर्वतमदुपर्येति प्रदक्षिणं करोति । मृगपक्षिणस्तद्गतिमृगादयः ।
+
+सर्वकामेति । काम्यन्त इति कामा विषयाः सर्वेषां भोगार्हस्रक्चन्दनाभरणवस्त्रादिरूपफलप्रदाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ चतुर्भिः केसरिणं वर्णयति — भ्रमरेति ॥ यत्र पर्वते । सर्वकामफलाः सर्वैः काम्यन्त इति सर्वकामाः सर्वाभीष्टार्थाः तान् फलन्तीति सर्वकामफलाः ते च ते द्रुमाश्च सर्वकामफलद्रुमाः । भ्रमरैः आचरिताःव्याप्ताः भवन्ति । अनेन वृक्षाणां सर्वापेक्षितप्रदत्वं सदा पुष्पितत्वं चोक्तं । यं पर्वतं सूर्यः तुल्यवर्णाभं तुल्यप्रकारकान्तिकं यथा तथा । अनु समीपे । पर्येति संचरति । दृश्यते हि सूर्यस्तत्सन्निधाने काञ्चनवर्णः । यस्मिन्पर्वतसत्तमे सर्वकामफलाः सर्वैः काम्यमानफलाः । अनेन स्वादुफलत्वमुक्तं । सदा फलसमन्विताः सर्वकालं फलयुक्ता इत्यर्थः । काञ्चनपर्वते मेरौ ॥ ३४-३७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1329,6 +1570,20 @@ _________________
 
 Introducing Śatabali and his hosts (शतबलिवर्णनम्), _Tilaka_ and _Śiromaṇi_ identify the sovereign mountain (गिरिवरः) standing among the sixty thousand golden peaks—compared by Sāraṇa to Rāvaṇa among Rākṣasas—as Sāvarṇimeru (तेषां मध्ये गिरिवरः सावर्णिमेरुनामास्ति). Govindarāja describes it as a second Meru east of the Sunset Mountain (अस्तगिरेः पूर्वतश्चापरो मेरुः). While Govindarāja reads उत्तमगिरौ in 40a, _Śiromaṇi_ glosses अन्तिमगिरौ as on the northernmost ridge (गिरेरुत्तरभागे).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+काञ्चनपर्वतो महामेरुः ।
+
+शतबलिवर्णनम् - षष्टिरित्यादि ।
+
+तेषां मध्ये गिरिवरः सावणिमेरुनामास्ति । तत्र सावणिमेरौ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ शतबलियानरसेनाश्लाघनपूर्वकं वर्णयति — षष्टिरित्यारभ्य हरिरित्यन्तेन ॥ गिरिसहस्राणां षष्टिरस्ति । ते रम्याः काञ्चनपर्वता भवन्ति । गिरिवरः मेरुः । अस्ति ह्यस्तगिरेः पूर्वतश्चपरो मेरुः ॥ ३८-३९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1344,6 +1599,12 @@ Introducing Śatabali and his hosts (शतबलिवर्णनम्), _Til
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+See Nala burning for the fray, 
+And Níla chafing at delay,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1421,6 +1682,21 @@ like that of clouds. All of them stand looking on your Lanka as if they are abou
 
 Govindarāja cites _Amarakośa_ to derive आशीविषः from आशीः (`serpent's fang', आशिषि दंष्ट्रायां विषं येषां ते), glosses अञ्चितलाङ्गूलाः as having uplifted tails (उदञ्चितलाङ्गूलाः), and notes that the comparisons to rutting elephants and mountains convey their colossal bulk and rock-like firmness (महाकायत्वम्, दार्ढ्यम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यश्च ते भ्रातुर्विहारसुखदः ।  
+ते वानरास्ते तव लङ्कां समीक्ष्य मर्दयन्तीव मर्दयन्त इव तिष्ठन्ति ॥ ४३
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वैश्वानरसमाः । वैश्वानरः अग्निः तद्वद्रुग्रा इत्यर्थः । ज्वलिताशीविषाः कुपितसर्पाः । आशिषि दंष्ट्रायां विषं येषां ते आशीविषाः । आशीरुरगदंष्ट्रायां प्रियवाक्याभिलाषयोः इत्यमरः । पृषोदरादित्वात् सलोपः । तद्वत्कोपना इत्यर्थः ॥ ४० ॥
+
+अञ्चितलाङ्गूलाः उचितलाङ्गूलाः । मत्तेत्यादिना महाकायत्वमुक्तं । पर्वतसंकाशाइत्यनेन दार्ढ्यमुक्तम् ॥ ४१ ॥
+
+भीमभीमा ः भीमप्रकाराः । प्रकारः सादृश्यं । भीमसदृशाः ईषद्भीमा इत्यर्थः । प्रकारे गुणवचनस्य इति द्विर्भावः । तादृशगमनस्वराः ते वानराः । ते तव । लङ्कां समीक्ष्य मर्दयन्तीव तस्थुः मर्दयन्तीव तिष्ठन्ति । आर्षो लिङ्गव्यत्ययः ॥ ४२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1439,6 +1715,12 @@ Sāraṇa concludes by naming the Sun-worshiping Śatabali, along with Gaja, Gav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Behind the eager captains press 
+Wild hosts in numbers numberless,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1506,6 +1788,13 @@ _____________
 
 Identifying Śatabali (शतबलीति नाम्ना विख्यातः), Govindarāja notes two _ārṣa_ features: the active ending in आदित्यमुपतिष्ठति for middle उपतिष्ठते in the sense of solar worship, and the double sandhi in एषैवाशंसते (उपतिष्ठति उपतिष्ठते एषैवेति संधिरार्षः; अत एव निर्देशात्संधिः in _Śiromaṇi_). He glosses पौरुषे as valor (पराक्रमे) and the objective genitive प्राणानाम् in 46a in a locative sense (प्राणेषु).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपतिष्ठति उपतिष्ठते ॥ ४३ ॥
+
+एषैवेति संधिरार्षः ॥ ४४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1516,6 +1805,12 @@ Identifying Śatabali (शतबलीति नाम्ना विख्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And each for Ráma's sake would fall 
+Or force his way through Lanká's wall.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1554,6 +1849,11 @@ manliness. He does not care for his life, in the cause of Rama."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 He alone aspires (_eṣaivāśaṃsate_) to crush Laṅkā with his own army (_svenānīkena_)—valorous, mighty, heroic, and firmly established in his own manly prowess (_pauruṣe sve vyavasthitaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पौरुषे पराक्रमे । प्राणानां प्राणेषु ॥ ४५-४७ ॥
 </details>
 </details>
 
@@ -1733,6 +2033,11 @@ by uprooting and razing its mountains to the ground."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 All of them, O great king, are of mighty power (_mahāprabhāvāḥ_); all have bodies resembling great mountains (_mahāśailanikāśakāyāḥ_); all are capable of rendering the earth in an instant (_kṣaṇena_) strewn with shattered and scattered mountains (_pravidhvastavikīrṇaśailām_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रविध्वस्तविकीर्णशैलां प्रविध्वस्ताः चूर्णिताः विकीर्णा विक्षिप्ताः शैलाः यस्याः सा तां तथा ॥ ४८ ॥
 </details>
 </details>
 

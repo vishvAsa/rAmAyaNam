@@ -40,6 +40,14 @@ Hearing Hanūmān's faithful report at the opening of the Yuddhakāṇḍa, Rām
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The son of Raghu heard, consoled,
+The wondrous tale Hanumán told;
+And, as his joyous hope grew high,
+In friendly words he made reply:
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्रुत्वा हनूमतो वाक्यं यथावदभिभाषितम् ।  
@@ -169,6 +177,11 @@ On 6.1.18, **Rāma Varmā** and **Śivasahāya** point out a subtle nuance: taki
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'Behold a mighty task achieved. Which never heart but his conceived.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कृतं हनूमता कार्यं सुमहद् भुवि दुर्लभम् ।  
@@ -212,6 +225,18 @@ which could not be carried out even in thought by any other on the surface of th
 
 “A supremely great deed (_kāryaṃ sumahat_), rare to achieve upon the earth (_bhuvi durlabham_), has been accomplished by Hanūmān—one that could not even be conceived in mind (_manasāpi_) by any other upon the face of the earth.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भुवि दुर्लभं भूलोके दुःखेन लभ्यं यद्वस्तु सीतारूपं तद्विषयं यत्कार्यमन्वेषणरूपं तद्धनूमता कृतं यद्धरणीतलेऽन्येन मनसापि न शक्यम् । कर्तुमिति शेषः । अतएव दुर्लभत्वमुक्तम् ।
+
+अन्याशक्यत्वमेवाह—नहीति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ प्रत्यक्षे गुरवः स्तुत्याः परोक्षे मित्रबान्धवाः । कर्मान्ते दासभृत्याश्च न कदाचन पुत्रकाः इति वचनात्कर्मान्ते दासं स्तौति – कृतमित्यादिना । अत्र महदित्यनेन सागरतरणमुच्यते । सुमहदित्यनेन लङ्काप्रवेशः । दुर्लभमित्यनेन लङ्काधर्षणं । मनसापि न शक्यमित्यनेन पुनर्निर्गमः । प्रथमं सागर एव न तर्तुं शक्यः । तीर्त्वापि तं लङ्का न प्रवेष्टुं । प्रविश्यापि न धर्षयितुं । धर्षयित्वापि न ततो निर्गन्तुमिति भावः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -221,6 +246,14 @@ which could not be carried out even in thought by any other on the surface of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who else across the sea can spring, 
+Save Váyu and the Feathered King?
+
+Who, pass the portals strong and high.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -265,6 +298,11 @@ race and vehicle of Lord Vishnu), wind- god and Hanuman, who can cross the might
 
 “Indeed, I do not behold anyone (_na hi taṃ paripaśyāmi_) who could cross that mighty ocean (_mahodadhim_), save Garuḍa, Vāyu [the Wind-god], and Hanūmān himself (_anyatra ca hanūmataḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महत्त्वमुपपादयति — न हीति ॥ गरुडवायू मिलित्वा तरेतां । अयं त्वेक एवातरदित्यर्थः ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -275,6 +313,14 @@ race and vehicle of Lord Vishnu), wind- god and Hanuman, who can cross the might
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 4–5)</summary>
+
+Which Nágas, Gods, and fiends defy,
+
+Where Rávan's hosts their station keep,-- 
+And come uninjured o'er the deep?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -319,6 +365,18 @@ and ogres and well under the custody of Ravana?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Into the citadel of Laṅkā (_purīṃ laṅkām_), unassailable (_apradhṛṣyām_) even by gods, Dānavas, and Yakṣas, or by Gandharvas, Uragas, and Rākṣasas, and securely guarded by Rāvaṇa (_rāvaṇena surakṣitām_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवदानवयक्षाणामिति करणे शेषत्वेन विवक्षिते षष्ठी ।
+
+तां प्रविष्टो निष्क्रमेत्पुनः स्वदेशमागच्छेत् । प्रवेशोऽपि दुर्लभ इत्याह—क इति । यो हनूमतः समो न स्यात्स को विशेदित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुमहत् मनसापि न शक्यमित्येतद्वयमप्युपपादयति – देवदानवेत्यादिना सार्धश्लोकेन ॥ सत्त्वं बलं । आश्रित्य श्वसन् जीवन् । निष्क्रमेत् निष्क्रामेत् । लङ्कां प्रविश्य स्वबलेन पुनर्निर्गच्छन् हनुमतोऽन्यः कोपि नास्तीत्यर्थः ॥ ४–५ ॥
 </details>
 </details>
 
@@ -368,6 +426,11 @@ Hanuman's?"
 
 “Having entered by relying upon his own heroic mettle (_sattvam āśritya_), what man indeed could emerge alive (_jīvan ko nāma niṣkramet_)? Who could even set foot inside that most impregnable fortress (_sudurādharṣām_), closely guarded by Rākṣasas,
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दुर्लभ त्वमुपपादयति — को विशेदिति ॥ ६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -377,6 +440,12 @@ Hanuman's?"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 6–10)</summary>
+
+By such a deed the Wind-God's son 
+Good service to the king has done,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -413,6 +482,16 @@ strength corresponding to his pace."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Unless he were endowed with valor and strength (_vīrya-bala-sampannaḥ_) equal to Hanūmān&#x27;s? A mighty service due from a servant (_bhṛtya-kāryaṃ mahat_) has been rendered to Sugrīva by Hanūmān, displaying thus his own strength (_svabalam_) worthy of his prowess (_vikramasya_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विक्रमस्य सदृशं स्वबलं स्वबलकार्यं समुद्रलङ्घन लङ्काप्रवेशरूपं विधाय हनूमता महदुक्तादधिकमपि सुग्रीवस्य भृत्यकार्यं सुग्रीवभृत्यत्वोचितं कार्यं सीतादर्शनवनभङ्गादिरूपं कृतम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं स्वामिनियुक्त कार्यकरणेन भृत्यकार्यं निर्व्यूडमनेन किन्त्वनियुक्त प्रकृतकार्यानुकू लकार्यान्तरकरणेनापि महत्कार्यं संसाधितमित्याह – भृत्येति ॥ विक्रमः अतिशक्तिः । विक्रमस्त्वतिशक्तिता इत्यमरः । विक्रमस्य सदृशं स्वबलं अशोक वनिकाभङ्गादिकं पौरुषं । स्वयं आत्मना स्वामिनि- योगं विना । विधाय सुग्रीवस्य भृत्यकार्यं भृत्येन कर्तव्यं । महत् अधिकं कृतमित्यर्थः ॥ ७ ॥
 </details>
 </details>
 
@@ -475,6 +554,16 @@ zeal is said to be a superior person."
 
 “That servant (_bhṛtyaḥ_) who, when commissioned by his master (_niyuktaḥ san bhartrā_) in an arduous enterprise (_karmaṇi duṣkare_), executes it with ardent devotion (_tad-anurāgeṇa_), wise men declare to be the noblest of men (_puruṣottamam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हनूमतो भृत्योत्तमत्वं दर्शयितुमुत्तमादिभृत्यानां लक्षणान्याह—यो हीति । यो भृत्यो भर्त्रा दुष्करे कर्मणि नियुक्तस्तत्कार्यं कृत्वा तदनुरागेणोक्तकार्याविरोधेन कार्यान्तरमपि कुर्यात्तं पुरुषोत्तमं भृत्यपुरुषेषु श्रेष्ठमाहुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हनुमत उत्तमभृत्यत्वं दर्शयितुमुत्तममध्यमाधमभृत्यानां क्रमेण लक्षणमाह – यो हीत्यादिना ॥ यो भृत्यः भर्त्रा स्वामिना । दुष्करे कर्मणि नियुक्तः तत् कृत्वा । अनुरागेण स्वामिभक्त्यतिशयेन । तदपेक्षितमनियुक्तमपि कार्यं कुर्यात् । तं पुरुषोत्तमं उत्तमभृत्यं । आहुः ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -526,6 +615,16 @@ from him is called a mediocre person."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “That servant who, though appointed, capable, and well-suited (_yuktaḥ samarthaś ca_), does not perform a further service dear to his king (_paraṃ kāryaṃ nṛpateḥ priyam_) [beyond what was commanded], they call a middling man (_madhyamaṃ naram_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यस्तु युक्तो बुद्ध्या समर्थश्च सन्परं स्वामिसंदिष्टादधिकं नृपतेः प्रियं न कुर्यात्किं तु संदिष्टमेव कुर्यात्तं मध्यममाहुः । ‘भृत्यस्तु यः परं कार्यं न कुर्यान्नृपतेः प्रियम् । भृत्योऽभृत्यः समर्थोऽपि तमाहुर्मध्यमं नरम् ॥ ’ इति पाठे यः समर्थोऽपि भृत्यः परं कार्यं न कुर्यात्स भृत्य उक्त-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भर्त्रा नियुक्तः यो भृत्यः युक्तः उत्साहयुक्तः समर्थश्च । नृपतेः स्वामिनः । प्रियं परं कार्यं स्वामिनिर्दिष्टाधिकं कार्यं । न कुर्यात् । तं मध्यमं नरं मध्यमभृत्यं । आहुः । भृत्यस्तु यः परं । कार्यं न कुर्यान्नृपतेः प्रियम् । भृत्योऽभृत्यस्समर्थोपि तमाहुर्मध्यमं नरं इति पाठान्तरं । तत्र त्वयमर्थः । यस्तु भृत्यस्समर्थोपि परं कार्यं नकुर्यात् उक्तमात्रमेव कुर्यात्स भृत्योऽभृत्यः उक्तानुष्ठानात् भृत्यः अधिकाकरणादभृत्यः । ततस्तं मध्यममाहुरिति ॥ ९ ॥
 </details>
 </details>
 
@@ -579,6 +678,18 @@ master as directed is said to be the least of men ."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And that servant who, though appointed, well-qualified, and fully capable (_yuktaḥ samarthaś ca_), does not execute his king&#x27;s command with focused mind (_samāhitaḥ_), they declare to be the lowest of men (_puruṣādhamam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+युद्धे रक्षोगणान्हत्वा पुष्पकेण निजां पुरीम् । सीतया सह चागत्य रेजे रामोऽभिषेचितः ॥  
+एवं हनूमतः सकाशात्सीतावृत्तान्तं श्रुत्वा कृतकार्ये भृत्ये स्वामिन उचितां वृत्तिं लोकेभ्य उपदेष्टुं हनूमन्तमस्तौषीदित्याह—श्रुत्वेति । उत्तरं प्रियश्रवणोत्तरकालयोज्यम् ।  
+यो नियुक्तो नृपतेरुक्तमपि कार्यं न कुर्यात्तमधममाहुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समाहितः कार्यान्तराव्यग्रः । युक्तः समर्थश्च यो भृत्यो नियुक्तोपि नृपतेः कार्यं नृपतेः उक्तमात्रमपि कार्यं । सम्यङ्ग कुर्यात् तं पुरुषाधमं अधमभृत्यं । आहुः ॥ १० ॥
 </details>
 </details>
 
@@ -634,6 +745,16 @@ was no diminution to his self."
 
 “Appointed to that commission (_tan-niyoge niyuktena_), Hanūmān has accomplished his bounden duty (_kṛtaṃ kṛtyam_); neither has he brought his own self into belittlement (_na cātmā laghutāṃ nītaḥ_), nor has he failed to bring delight to Sugrīva (_sugrīvaś cāpi toṣitaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ हनूमत उत्तमत्वं दर्शयति—तदिति । नियोगे सीतान्वेषणमात्रे । कृत्यमधिकमपि कृत्यं कृतम् । अत उत्तमभृत्योऽयमिति भावः । उत्तमत्वे युक्त्यन्तरमप्याह—न चात्मेति । रक्षोभिरपराजितत्वात् । सुग्रीवश्चापि तोषितः । अधिककार्यकरणादित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तेषु त्रिविधभृत्येषूत्तमभृत्योयमित्याहतदिति ॥ तत् उत्तमभृत्यलक्षणलक्षितत्वात् । नियुज्यतेस्मिन्निति नियोगः कार्यं तस्मिन्नियुक्तेन उत्तमभृत्येन कृत्यं कर्तव्यं कार्यं हनुमता कृतं । किंचात्मा स्वयं लघुतां न नीतः । राक्षसैरपराजितत्वात् । सुग्रीवश्चापि तोषितः उक्तकार्यातिरिक्त कार्यकरणात् ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -643,6 +764,14 @@ was no diminution to his self."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And saved from ruin and disgrace 
+Lakshman and me and Raghu's race.
+
+Well has he planned and bravely fought. And with due care my lady sought.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -686,6 +815,16 @@ too, have been rightly saved today."
 
 “Today, through the discovery of Vaidehī (_vaidehyā darśanenādya_), I myself, the dynasty of Raghu (_raghuvaṃśaś ca_), and Lakṣmaṇa of mighty strength have all been righteously preserved (_dharmataḥ parirakṣitāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धर्मतः । धर्मं प्राप्येत्यर्थः । एतेन स्वाम्याज्ञापालनेन भृत्यस्य धर्मोऽपि सूचितः । मदादयः परिरक्षिताः । सीतासमाचारालाभेन मन्नाशो मन्नाशाच्च लक्ष्मणभरतादीनां च नाश इति सर्वनाशप्रसङ्ग इति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं सुग्रीवतोषणं धर्मपरिरक्षणं चास्माकमासीदित्याह – अहमिति ॥ धर्मतः धर्मे । सप्तम्यर्थे तसिः । धर्मतः परिरक्षिताः धर्मे स्थापिताः । धर्मेस्थापनं चात्राधर्मान्मोचनं । यदि हनुमता सीता न दृश्येत तदाहं तावदात्मानं जह्यां । ततो लक्ष्मणादयश्च । तत आत्महानिरूपोऽधर्मस्सर्वेषां स्यादिति भावः । यद्वा वैदेहीदर्शनरूपेण धर्मेण उपकारेण *सर्वे* वयं परिरक्षिताः निरपवादाः कृताः स्मेति भावः ॥ १२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -703,6 +842,12 @@ Grieved that he currently possesses no material reward equal to Hanūmān's serv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 12–16)</summary>
+
+But of the sea I sadly think, 
+And the sweet hopes that cheered me sink.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -746,6 +891,11 @@ able to do a pleasant act befittingly to the bearer of these good tidings."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Yet this one thought torments my afflicted heart all the more (_mano bhūyaḥ prakarṣati_): that here and now I cannot render a fitting kindness (_sadṛśaṃ priyam_) to this announcer of glad tidings (_priyākhyātuḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं हनूत्कर्मणः सुखजनकत्वेऽपि तत्प्रत्युपकाराकरणजो विषादः सीताश्रवणजमानन्दमपि तिरोधाय मां संतापयतीत्याह—इदं त्विति । न कुर्मि न करोमि । सदृशं एतत्कृतप्रियसदृशं प्रियम् ।
 </details>
 </details>
 
@@ -798,6 +948,18 @@ circumstances, this is all that is easily obtained from me."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Therefore, having reached this opportune moment (_kālam imaṃ prāpya_), this embrace (_pariṣvaṅgaḥ_)—which is my very all-in-all (_sarvasva-bhūtaḥ_)—is bestowed by me upon that great-souled Hanūmān (_tasya mahātmanaḥ_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्तुल्यप्रियान्तरमपश्यन्नात्मपरिष्वङ्गमेव तथापश्यन्नाह—एष इति । सर्वस्वभूतः । भगवद्देहस्य शुद्धानन्दरूपत्वात्तदालिङ्गनस्य सर्वस्वभूतत्वं बोध्यम् । ऽआनन्द एव हि भगवतः सर्वस्वम् । आनन्द एव हि मायया रामादिदेहत्वेन भासतेऽ इति गीताभाष्यविष्णुसहस्रनामभाष्ययोर्भगवत्पादैः स्पष्टमेवोक्तम् । ब्रह्माण्डपुराणादिषु चैवं परिष्वङ्गद्वारा ब्रह्मानन्दार्पणमेव हनूमते कृतमिति बोधितम् । तस्य हनूमत उत्तमभृत्यस्य हनूमतः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं निरतिशयानन्दकरं वचनं कथयतो हनुमतः तत्सदृशप्रत्युपकारालाभात् खिद्यते – इदं त्विति ॥ प्रकर्षति व्याकुलयति संतापयति वा । कुर्मि करोमि ॥ १३ ॥
+
+स च संतापस्सर्वस्वदानरूपेण प्रत्युपकारेण विना न शाम्यति । तस्य सर्वस्वदानस्य मया क्रियमाणः परिष्वङ्ग एव प्रतिनिधिर्भवत्वित्याह- एष इति । तुशब्दोवधारणे । इमं प्रत्युपकारार्हं कालं प्राप्य मया दत्तोयं परिष्वङ्ग एव सर्वस्वभूतोस्तु । सर्वस्वदानसदृशोस्त्विति संबन्धः । एषः स्वानुभव- सिद्धः । इच्छागृहीताभिमतोरुदेहत्वेन स्वस्य निरवधि- कभोग्यतया स्थितः । लोके स्वस्य रस्यं हि स्वाभि मताय दिशतिसर्वस्वभूतः । एतद्व्यतिरिक्तप्रदाने इदं न दत्तमिति न्यूनता स्यात् । एतत्प्रदाने तु सर्वं दत्तं । एतद्विग्रहस्य सर्वाश्रयत्वात् परिष्वङ्गो हनूमतः । अमृताशिनो हि तृणकबलादिकं न देयं । स्नेहो मे परमो राजन्नित्येतद्विग्रहे प्रेमवतः स एव दातव्यः । मया कालमिमं प्राप्य दत्तः । अयं किञ्चिदपि मत्तो- नपेक्षमाणो वर्तते । कदा मयाऽस्मै किंचिदत्तं स्यादिति सोत्कण्ठेन मया स्थितं । संप्रत्यप्रतिषेधसम – यलाभादत्तवानस्मि । तस्य महात्मनः महास्वभावस्य । महोदारस्येत्यर्थः । देहद्वयमुपकृतवतः किमेकदेहप्रदानमुचितमितिभावः । वेण्यद्रथनसमये सीतां संरक्ष्यदत्त्वा अवगाह्यार्णवं स्वप्स्य इति दशायां रामदेहं च सीतासंदेशवचनेनाजीवयद्धि । एवं देहद्वयंदत्तवतः किमेकदेहदानमुचित मितिभावः ॥१४॥
 </details>
 </details>
 
@@ -852,6 +1014,16 @@ himself, his mission fulfilled, had returned.
 
 Speaking thus, Rāma, his limbs thrilling with joy (_prīti-hṛṣṭāṅgaḥ_), tightly embraced Hanūmān (_taṃ pariṣasvaje_), who had returned self-mastered (_kṛtātmānam_) with his mission accomplished (_kṛta-kāryam upāgatam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रीतिहृष्टाङ्गः प्रीतिपुलकितगात्रः । हनूमन्तमित्यादिपूर्वान्वयि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रीति हृष्टाङ्गः प्रीत्या पुलकितगात्रः । महात्मानमित्यादिविशेषणानि परिष्वङ्गहेतवः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -903,6 +1075,11 @@ Sugriva the ruler of monkeys too listening attentively.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having reflected awhile (_dhyātvā_), the noblest of the Raghus (_raghusattamaḥ_) once again spoke these words, while Sugrīva, lord of the monkeys (_harīṇām īśvarasyāpi_), listened closely nearby (_upaśṛṇvataḥ_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ध्यात्वा । समुद्रतरणं कथं स्यादिति संचिन्त्येत्यर्थः । सुग्रीवस्येति सप्तम्यर्थे षष्ठी । शृण्वति सत्युवाचेत्यन्वयः ।
 </details>
 </details>
 
@@ -958,6 +1135,18 @@ dejected once more, when I behold this vast ocean."
 
 “In every respect (_sarvathā_), the search for Sītā (_sītāyāḥ parimārgaṇam_) has thus far been nobly accomplished (_sukṛtaṃ tāvat_); yet when I contemplate the ocean (_sāgaraṃ tu samāsādya_), my heart once again sinks into despair (_punar naṣṭaṃ mano mama_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुकृतम् । अधिकस्यापि करणादित्यर्थः । समासाद्य दुस्तरत्वमालोच्य । पुनर्नष्टं सीतावृत्तान्तश्रवणेन हृष्टमपि पुनर्विषादं प्राप्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं हनुमन्तं स्तुत्वा सागरस्य दुस्तरत्वं विचार्य विषण्णस्सन् प्रयासकृतं सीतान्वेषणं निरर्थकमितिमन्वान आह – ध्यात्वेति ॥ एवकारो भिन्नक्रमः । ध्यात्वा दुस्तरं सागरं सर्ववानरवाहिनीसहितोहं कथं संतरिष्यामीति संचिन्त्य । सुग्रीव – स्योपशृण्वतः सुग्रीवे उपशृण्वत्येव । व्यत्ययेन सप्तम्यर्थे षष्ठी ॥ १६ ॥
+
+सर्वथा सर्वप्रकारेण समुद्र तरणान्तःपुरप्रवेशादिना । सुकृतंतावत् सुष्टु कृतमेव । परिमार्गणं अन्वेषणं । किंतु सागरं समासाद्य सागरस्य दुस्तरत्वमालोच्य । पुनर्नष्टं मनो मम । सीतावृत्तान्तश्रवणेन हृष्टमपि मे मनः पुनर्नष्टं प्रकृतं विषादं पुनः प्राप्तमित्यर्थः ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -967,6 +1156,12 @@ dejected once more, when I behold this vast ocean."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+How can we cross the leagues of foam 
+That keep us from the giant's home?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1010,6 +1205,16 @@ is so difficult to cross and which contains voluminous water?"
 
 “How indeed (_kathaṃ nāma_) shall the monkeys, now assembled together (_samāgatāḥ_), reach the southern shore (_dakṣiṇaṃ pāram_) of the mighty-waters ocean (_mahāmbhasaḥ_), which is so hard to cross (_duṣpārasya_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समागता मिलिताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विषादमेव प्रकटयति — कथमिति ॥ दुष्पारस्य दुष्प्रापतीरस्य । पार – तीर कर्मसमाप्तौ ” इत्यस्माद्धातोः खच् प्रत्ययः । महाम्भसः अगाधजलस्य । समाहिताः संगताः ॥ १८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1019,6 +1224,12 @@ is so difficult to cross and which contains voluminous water?"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 18–19)</summary>
+
+What can the Vánar legions more 
+Than muster on the ocean shore?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1064,6 +1275,16 @@ the farther side the sea?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Even though this news of Vaidehī (_eṣa tu vṛttānto vaidehyāḥ_) has been recounted to me, what further means (_kim ivottaram_) is there for the monkeys in crossing to the far shore of the sea (_samudra-pāra-gamane_)?”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं चैष वितर्को न ममैव, किं तु सीताया अपीत्याह—यद्यपीति । यद्यपीत्यप्यर्थे । एष तु वृत्तान्तो मम वैदेह्यापि गदितः, अतो हरीणां पारगमने किमिषोत्तरम् । उत्तरकालोचितं कर्म किमित्यर्थः । ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वथेति लोकोक्तं विवृणोति – यदीति ॥ वैदेया वृत्तान्त गदितो यद्यपि गदित एव । हरीणां समुद्रपारगमने उत्तरं किं उत्तरकालो- चितं साधकं किं । न किमपीत्यर्थः । इवशब्दो वाक्या- लंकारे ॥ १९ ॥
 </details>
 </details>
 
@@ -1127,6 +1348,19 @@ filled with apprehension and then became absorbed in thought.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having spoken thus to Hanūmān, the mighty-armed Rāma, crusher of foes (_śatru-nibarhaṇaḥ_), bewildered by grief (_śoka-sambhrāntaḥ_), thereupon sank into silent reflection (_dhyānam upāgamat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शोकसंभ्रान्तः । ज्ञातेऽपि सीतावृत्तान्ते तत्प्रातिप्रतिबन्धपर्यालोचनया कलुषितान्तःकरण इत्यर्थः । ध्यानं ध्यानमिव तरणोपायविषयचिन्तामिव ।
+
+मात्रकरणादधिकाकरणाच्चाभृत्यः, अतस्तं मध्यममाहुः ।  
+इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे प्रथमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ध्यानमुपागमत् सागरतरणोपाय- चिन्तामकरोदित्यर्थः । शत्रुनिबर्हण महाबाहुपदाभ्यां सागरशोषणादिकमेवोपायमचिन्तयदिति द्योत्यते ॥ २० ॥
 </details>
 </details>
 

@@ -50,6 +50,11 @@ Administering all affairs of city and countryside day by day, Rāma approaches K
 
 Thus dwelt the mighty-armed Rāghava day after day (_evam āste mahābāhur ahany ahani rāghavaḥ_), administering all affairs among the citizens of the capital and the people of the countryside (_praśāsat sarvakāryāṇi paurajānapadeṣu ca_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ सामन्तराजविसर्जनं-एवमित्यादि ॥ एवं पूर्वोक्तप्रकारेण । सर्वोपास्यमान इत्यर्थः । प्रशासदिति शत्रन्तं पदम् ॥ १-२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -80,6 +85,11 @@ Thus dwelt the mighty-armed Rāghava day after day (_evam āste mahābāhur ahan
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, when a few days had elapsed (_tataḥ katipayāhaḥsu_), Rāghava stood with joined palms (_rāghavaḥ prāñjalir bhūtvā_) and spoke these words to Vaideha, the sovereign of Mithilā (_vaidehaṃ mithilādhipam ... vākyam etad uvāca ha_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कतिपय्याहःसु । गतेष्विति शेषः ।
 </details>
 </details>
 
@@ -112,6 +122,16 @@ Then, when a few days had elapsed (_tataḥ katipayāhaḥsu_), Rāghava stood w
 
 “You indeed are our unwavering refuge (_bhavān hi gatir avyagrā_); by you have we ever been sustained and protected (_bhavatā pālitā vayam_), and through your fiery spiritual power alone (_bhavatas tejasogreṇa_) was Rāvaṇa slain by me (_rāvaṇo nihato mayā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भवान् हि गतिरव्यग्रा । अचला प्रतिष्ठेत्यर्थः । भवता वयं पालिताः कन्याप्रदानादिना पालितवंशाः । तेजसा तपोवीर्येण ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भवान्हि गतिरव्यग्रेति । अचला प्रतिष्ठेत्यर्थः । भवता पालिता इति । कन्याप्रदानादिना परिपालितवंशा इत्यर्थः । तेजसा तपोवीर्येण । पाविता इति च पाठः ॥ ३-४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -142,6 +162,11 @@ Then, when a few days had elapsed (_tataḥ katipayāhaḥsu_), Rāghava stood w
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Between all the Ikṣvākus and all the people of Mithilā (_ikṣvākūṇāṃ ca sarveṣāṃ maithilānāṃ ca sarvaśaḥ_) abide peerless bonds of affection, O King (_atulāḥ prītayo rājan_), led ever by our sacred tie of kinship (_sambandhaka-purogamāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संबन्धकपुरोगमाः संबन्धकं संबन्धः पुरोगमोऽग्रेसरो यासां ताः । संबन्धः प्रीतयश्चेत्यर्थः ।
 </details>
 </details>
 
@@ -177,6 +202,16 @@ _________________
 
 “Therefore, O ruler of the earth (_pārthiva_), deign to return to your own city taking these royal treasures (_tad bhavān svapuraṃ yātu ratnāny ādāya_), and Bharata shall follow behind you as your companion and escort (_bharataś ca sahāyārthaṃ pṛṣṭhatas te ’nuyāsyati_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रत्नान्यादायास्माभिर्दीयमानोत्तमवस्तूनि । भरतः पृष्ठतोऽनुयास्यति । इष्टबन्धूनामनुगमनरूपसत्कारार्थम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रत्नानि अस्माभिर्दीयमानानि उत्तमवस्तूनि ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -207,6 +242,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Assenting with the words “So be it” (_sa tatheti nṛpaḥ kṛtvā_), that monarch addressed Rāghava (_rāghavaṃ vākyam abravīt_): “Delighted am I, O King (_prīto ’smi bhavato rājan_), both by the sight of you and by your righteous statesmanship (_darśanena nayena ca_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स तथेति । कृत्वा । अङ्गीकृत्येत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तथेति कृत्वा तथास्त्वित्यङ्गीकृत्येत्यर्थः ॥ ६ ॥
 </details>
 </details>
 
@@ -246,6 +291,16 @@ Bestowing all the treasures gathered for him upon his daughter Sītā, King Jana
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Whatever treasures have been gathered here on my account (_yāny etāni tu ratnāni madarthaṃ sañcitāni vai_), all of them without exception I bestow upon my daughter, O King (_duhitre tāni vai rājan sarvāṇy eva dadāmi ca_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मदर्थं प्रीत्या मम दानार्थम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मदर्थं मत्प्री- तिदानार्थम् ॥ ७-८ ॥
 </details>
 </details>
 
@@ -309,6 +364,20 @@ Having spoken thus unto the scion of Kakutstha (_evam uktvā tu kākutstham_), t
 
 Then, when Janaka had set forth (_tataḥ prayāte janake_), the sovereign Rāghava stood with joined palms (_prabhuḥ rāghavaḥ prāñjalir bhūtvā_) and spoke these words to his maternal uncle of Kekaya (_kekayaṃ mātulam ... vākyam etad uvāca ha_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+केकयं मातुलं युधाजितम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+केकयं मातुलमिति युधाजितमित्यर्थः ॥ ९ ॥
+
+आयत्ताः । त्वयीति शेषः । गतिः आपद्बन्धुरित्यर्थः ॥ १० ॥
+
+राजा केकयः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -343,6 +412,11 @@ _________________
 
 “This kingdom, myself as well, and Bharata together with Lakṣmaṇa (_idaṃ rājyam ahaṃ caiva bharataś ca salakṣmaṇaḥ_)—all of us depend upon you (_āyattāḥ_), for you indeed are our refuge, O King, O bull among men (_tvaṃ hi no rājan gatiś ca puruṣarṣabha_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतद्राज्यमयोध्याराज्यमहं रामो भरतलक्ष्मणौ । आयत्ताः । त्वयीति शेषः । त्वदधीना इत्यर्थः । हे राजन् हे केकययुवराज, नोऽस्माकं त्वं गतिरापदिष्टबन्धुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -374,6 +448,11 @@ _________________
 
 “Surely the aged king will suffer anguish on your account (_rājā hi vṛddhaḥ santāpaṃ tvadartham upayāsyati_); therefore your departure this very day seems fitting to me, O lord of the earth (_tasmād gamanam adyaiva rocate tava pārthiva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राजा केकयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -404,6 +483,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “You shall be escorted from behind by Lakṣmaṇa as your attendant (_lakṣmaṇenānuyātreṇa pṛṣṭhato ’nugamiṣyate_), taking with you abundant wealth and manifold precious gems (_dhanam ādāya vipulaṃ ratnāni vividhāni ca_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनुयात्रेणानुयात्रोपचाररूपेण । अनुगमिष्यते । भवानिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनुयात्रेण अनुयात्रोपचाररूपेण अनुयात्रानुरूपोपचारार्थ । अनुगमिष्यते । भवानिति शेषः । लक्ष्मणस्त्वनुयात्रार्थं पृष्ठतोनुगमिष्यतीतिपाठः ॥ १२-१३ ॥
 </details>
 </details>
 
@@ -475,6 +564,16 @@ Yudhājit replied to Rāghava “So be it” with regard to his departure (_yudh
 
 That enhancer of Kekaya’s glory circumambulated the king (_pradakṣiṇaṃ sa rājānaṃ kṛtvā kekayavardhanaḥ_), having first been bowed to and circumambulated by Rāma himself (_rāmeṇa hi kṛtaḥ pūrvam abhivādya pradakṣiṇam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मातुलत्वाद्रामेणाभिवाद्य प्रदक्षिणं कृतो युधाजित्पश्चात्सार्वभौमत्वाद् राजानं प्रदक्षिणं कृत्वा प्रयात इत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामेण पूर्वमभिवाद्य प्रदक्षिणं कृतः केकयवर्धनः राजानं रामं प्रदक्षिणीकृत्य प्रयातः। रामस्य मूर्धाभिषिक्तत्वाज्येष्ठेन मातुलेनापि रामं प्रति प्रदक्षिणादिकरणम् ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -505,6 +604,16 @@ That enhancer of Kekaya’s glory circumambulated the king (_pradakṣiṇaṃ s
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With Lakṣmaṇa as his companion (_lakṣmaṇena sahāyena_), the lord of Kekaya set forth (_prayātaḥ kekayeśvaraḥ_), even as Vāsava [Indra] went forth together with Viṣṇu (_viṣṇunā saha vāsavaḥ_) after the demon Vṛtra had been slain (_hate ’sure yathā vṛtre_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वृत्रासुरे हते सति विष्णुनोपेन्द्रेण सह स्थितो वासवो यथा विष्णुं विसृजति तथा तं केकयं विसृज्येत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वृत्रे हते सति विष्णुना उपेन्द्रेण सह स्थितो वासवः यथा विसृजति तथा लक्ष्मणमनुयात्रार्थं विसृज्येत्यर्थः ॥ १५-१६ ॥
 </details>
 </details>
 
@@ -568,6 +677,16 @@ Having sent him off (_taṃ visṛjya_), Rāma then embraced his fearless friend
 
 “Supreme affection has been shown by you (_darśitā bhavatā prītiḥ_), and supreme friendship displayed (_darśitaṃ sauhṛdaṃ param_), and martial effort was undertaken by you, O King, alongside Bharata (_udyogaś ca kṛto rājan bharatena tvayā saha_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यस्मात्त्वया भरतेन सह रणसहायार्थमुद्योगः कृतस्तस्माद्भवता परमा प्रीतिर्दर्शिता परम सौहृदं च दर्शितम् । एवमनुवादादेवोद्योगकरणं गम्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यस्मात्त्वया भरतेन सह मम रणसहायार्थमुद्योगः कृतः । यस्माद्भवता परमा प्रीतिर्दृर्शिता परं सौहार्दं च दर्शितं । अनेनानुवादेन रावणसंहारार्थं काशीराजेन संगतमिति सिद्धम् ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -598,6 +717,16 @@ Having sent him off (_taṃ visṛjya_), Rāma then embraced his fearless friend
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Therefore, O lord of Kāśī (_kāśeya_), repair today to your city of Vārāṇasī (_tad bhavān adya ... purīṃ vārāṇasīṃ vraja_), delightful, well-guarded by you (_ramaṇīyāṃ tvayā guptām_), brightly resplendent, and graced with fair arched gateways (_suprakāśāṃ sutoraṇām_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+काशिदेशे भवः काशेयः । ढगार्थः । भवान्पुरीं व्रज वजतु ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+काशेय काशीदेशे भव । ढग्भाव आर्षः ॥ १८ ॥
 </details>
 </details>
 
@@ -638,6 +767,18 @@ Rising from his royal seat to clasp Pratardana tightly to his chest, Rāma grant
 
 Having spoken thus much (_etāvad uktvā_), the righteous-souled scion of Kakutstha rose from his exalted seat (_utthāya kākutsthaḥ paramāsanāt ... dharmātmā_) and clasped him closely against his breast (_paryaṣvajata ... nirantaram urogatam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उरोगतं यथा तथा निरन्तरं गाढं पर्यष्वजत ।
+
+तदा । तत इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उरोगतं यथा भवति तथा निरन्तरं गाढं पर्यध्वजत ॥ १९-२० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -675,6 +816,12 @@ _________________
 
 Then that increaser of Kausalyā’s joy ceremonially bade him farewell (_visarjayāmāsa tadā kausalyānandavardhanaḥ_); granted leave by Rāghava (_rāghaveṇābhyanujñātaḥ_), the fearless lord of Kāśī as well (_kāśīśo ’py akutobhayaḥ_), duly dismissed by Rāghava, departed swiftly for Vārāṇasī (_vārāṇasīṃ yayau tūrṇaṃ rāghaveṇa visarjitaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ सामन्तराजविसर्जनम् — एवमास्ते इति । एवं सर्वोपास्यत्वेन प्रशासत् । शत्रन्तम् । अभ्यस्तत्वान्नुमभावः ।  
+प्रहसन्निति । अनेकशतसंख्यस्वसुहृत्पृ-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -706,6 +853,11 @@ Then that increaser of Kausalyā’s joy ceremonially bade him farewell (_visarj
 
 Having sent off that king of Kāśī (_visṛjya taṃ kāśipatim_), Rāghava smiled gladly (_prahasan rāghavaḥ_) and spoke words of sweet syllables (_vākyam uvāca madhurākṣaram_) to the three hundred rulers of the earth (_triśataṃ pṛthivīpatīn_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रहसन्निति । त्रिशतसंख्याकपृथिवीपतिदर्शनजसंतोषात्प्रहासः ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -736,6 +888,11 @@ Having sent off that king of Kāśī (_visṛjya taṃ kāśipatim_), Rāghava s
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Your unwavering affection has been safeguarded by your own fiery nobility (_bhavatāṃ prītir avyagrā tejasā parirakṣitā_); dharma abides unbroken in you always (_dharmaś ca niyato nityam_), and truth ever dwells with you (_satyaṃ ca bhavatāṃ sadā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भवतां तेजसा अव्यग्रा प्रतिष्ठिता प्रीतिः वनाय निर्गतस्य मे पुनश्चागत्यानुभवयोग्यतया परिरक्षिता । भवतां तेजसा धर्मश्च नियतः । सत्यं च नियतम् ॥ २२-२४ ॥
 </details>
 </details>
 
@@ -837,6 +994,11 @@ Humbly styling himself a mere instrument while crediting the kings’ prowess fo
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “You were assembled together by the high-souled Bharata (_bhavantaś ca samānītā bharatena mahātmanā_), when he heard that King Janaka’s daughter had been abducted from the forest (_śrutvā janakarājasya kānanāt tanayāṃ hṛtām_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भवन्तश्च समानीताः संमिलिताः ॥ २५-२७ ॥
 </details>
 </details>
 
@@ -943,6 +1105,11 @@ Rejoicing at Sītā’s recovery and Rāma’s triumph, the kings declare that p
 
 **29:** “And this too is wholly befitting in you, that you thus praise us (_etat tvayy upapannaṃ ca yad asmāṃs tvaṃ praśaṃsase_); yet, O you who are worthy of praise (_praśaṃsārha_), we know not how to utter praise equal to this (_na jānīmaḥ praśaṃsāṃ vaktum īdṛśīm_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हतशात्रवं हतशत्रुम् ॥ २८-३१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1011,6 +1178,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Assuredly!”—with these very words (_bāḍham ity eva_), all those monarchs, filled with supreme gladness (_rājāno harṣeṇa paramānvitāḥ_), eager to set forth (_gamanotsukāḥ_), spoke to Rāghava with joined palms (_ucuḥ prāñjalayaḥ sarve rāghavam_); and duly honored by Rāma, they departed each to their own realms (_pūjitāś caiva rāmeṇa jagmur deśān svakān svakān_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बाढमित्येवेति ॥ रामेणोक्ता इति शेषः । गमिष्याम इत्यूचुरिति पूर्वेणान्वयः ॥ ३२-३५ ॥
 </details>
 </details>
 

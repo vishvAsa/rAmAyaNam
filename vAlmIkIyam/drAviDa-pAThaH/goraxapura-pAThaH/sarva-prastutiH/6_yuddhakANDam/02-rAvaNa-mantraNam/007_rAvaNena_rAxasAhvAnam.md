@@ -91,6 +91,11 @@ of their enemy's side (as follows):
 
 Thus addressed by the lord of rākṣasas, all those rākṣasas of mighty strength joined their palms in reverence (_prāñjalayaḥ_) and spoke to Rāvaṇa, sovereign of the rākṣasas:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं रावणवचनमाकर्ण्य अविदितरघुनाथप्रभावा । मदोद्धता राक्षसास्तद्बलवर्णनपूर्वकं रावणं प्रशंसन्ति – इत्युक्ता इत्यादिना । सार्धश्लोक एकान्वयः । द्विषत्पक्षं द्विषद्बलं । पक्षो मासार्धके पार्श्वे गृहे सूर्यविरोधयोः । केशादेः परितो वृन्दे बले सखिस हाययोः इति विश्वः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -145,6 +150,11 @@ sharp-edged spears, is very great. Why are you getting worried?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Without discerning the enemy&#x27;s faction (_dviṣatpakṣam_), devoid of sound policy (_nītibāhyāḥ_) and lacking in judgment—[they said:] “O King, [our host] bristles with iron-bound clubs, lances, swords, pikes, and two-edged spears (_parigha-śakty-ṛṣṭi-śūla-paṭṭiśa-kuntalam_);
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परिधः परितो हननक्षमो गदाविशेषः । परिघः परिघातनः । इत्यमरः । शक्तिः दीर्घयष्टिः । ऋष्टिः असिः । खङ्गे तु निस्त्रिंशचन्द्रहासासिऋष्टयः इत्यमरः । शूलं प्रसिद्धं । पट्टिशः खड्गविशेषः । तैः संकुलं व्याप्तं । बलमस्ति समग्रबले एवं विद्यमाने कस्माद्धेतोः भवान् विषादं भजत इति योजना । अत्र सुमहन्नो बलमित्यत्र बलं नास्तीति प्रामादिका भाव्यनर्थसूचिकाखिलोक्तिः ॥ २ ॥
 </details>
 </details>
 
@@ -268,6 +278,11 @@ by you in battle."
 
 “Boasting of his friendship with Maheśvara (_maheśvarasakhyena_), O puissant Lord, that mighty world-guardian (_lokapālaḥ_) was vanquished by you in battle out of wrath.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तिष्ठतु सैन्यं त्वमेक एव समस्तशत्रुविद्रावणक्षम इत्याशयेनाह – त्वयेत्यादिना ॥ सार्धश्लोक एकान्वयः । भोगवतीं सर्पराजनगरीं । कदनं युद्धम् ॥ ३–४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -319,6 +334,11 @@ in prison, this aerial car (Pushpak) was procured by you from Mount Kailasa."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Felling the multitudes of yakṣas, routing and subduing them, you carried off this aerial chariot [Puṣpaka] (_vimānam idam_) from the summit of Kailāsa.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विमानं पुष्पकम् ॥ ५ ॥
 </details>
 </details>
 
@@ -380,6 +400,11 @@ to you in marriage, due to fear from you and duly desiring your friendship."
 
 “Out of fear of you and desiring friendship (_sakhyam icchatā_), Maya, lord of the dānavas, bestowed his own daughter [Mandodarī] to be your consort (_bhāryārthe_), O bull among rākṣasas!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दुहिता मन्दोदरी । यद्यपि मयेनाभिजात्यभ्रमाद्दत्तेत्युत्तरे वक्ष्यति तथाप्यत्र प्रशंसायां भयाद्दत्तेत्युक्तम् ॥ ६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -432,6 +457,11 @@ having won a battle against him."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “The lord of dānavas [Madhu], proud of his valor (_vīryotsiktaḥ_) and hard to assail, O mighty-armed one, was grappled with and brought under your sway, becoming the bringer of joy (_sukhāvahaḥ_) to Kumbhīnasī.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दानवेन्द्रः मधुः । कुम्भीनसी रावणभगिनी । सुख मावहतीति सुखावहः भर्ता ॥ ७ ॥
 </details>
 </details>
 
@@ -486,6 +516,11 @@ as your subjects."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Descending to Rasātala, O mighty-armed one, you vanquished the nāgas: Vāsuki, Takṣaka, Śaṅkha, and Jaṭī were brought under your dominion (_vaśam āhṛtāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जटी सर्पविशेषस्य नाम । त्वया भोगवतीमित्यत्र तक्षकादिभिन्नक- र्कोटकादिजयोक्तिरिति न पौनरुक्त्यम् ॥ ८ ॥
 </details>
 </details>
 
@@ -558,6 +593,11 @@ also were learnt from them."
 
 **11:** “relying upon your own strength (_svabalaṃ samupāśritya_), O tamer of foes, were led into subjection; and many magic arts (_māyāś ca bahvyaḥ_) were acquired by you there, O lord of rākṣasas!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अक्षया इत्यादिश्लोकद्वयमेकान्वयम् ॥ लब्धवराः ब्रह्मणेति शेषः । अक्षयाः चूर्णीकरणेपि पुनरुत्पत्तिमत्त्वेन क्षयरहिता इत्यर्थः । दानवाः कालकेयाः । तत्र कालकेयसकाशात् । बहवः बह्वयः । वोतो गुणवचनात् इति पक्षे ङीषभावः ॥ ९–११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -610,6 +650,11 @@ having four limbs (viz. elephants, chariots, cavalry and infantry) were defeated
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “The heroic and mighty sons of Varuṇa, attended by a fourfold army (_caturvidhabalānugāḥ_), were vanquished by you in battle, O illustrious one!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चतुर्विधबलानुगाः रथगजतुरगपदातिभेदेन चतुर्विधानि बलानि पृष्ठगानि येषां ते तथा ॥ १२ ॥
 </details>
 </details>
 
@@ -698,6 +743,13 @@ warded off by you. All the people there were delighted to see your good battle."
 
 **15:** “a vast victory was won by you, and Death himself was repelled (_mṛtyuś ca pratiṣedhitaḥ_); and by your noble combat (_suyuddhena_) all the worlds there were thoroughly gratified (_sutoṣitāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मृत्युदण्डेत्यादिश्लोकद्वयमेकान्वयम् ॥ मृत्युदण्डः यमदण्डः स एव महाग्राहः महानक्रः यस्मिन् । शाल्मलयः कण्टकशाल्मलिवृक्षाकारायुधविशेषाः त एव द्रुमाः तैर्मण्डितं । मृत्युः यमः । प्रतिषेधितः युद्धादपक्रामितः ॥ १३–१४ ॥
+
+सुयुद्धेनेत्यर्धं । सुयुद्धेन स्वल्पयुद्धेनेत्यर्थः । विलोलिताः द्राविताः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -749,6 +801,11 @@ courage equal to that Devendra (Lord of celestials).
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “The earth was once filled with many heroic kṣatriyas equal in valor to Śakra (_śakratulya-parākramaiḥ_), even as it is filled with mighty trees (_mahadbhir iva pādapaiḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्षत्रियैः अनरण्यप्रभृतिभिः ॥ १६ ॥
 </details>
 </details>
 
@@ -802,6 +859,11 @@ Those warriors, who were difficult to be overcome in battle, were overpowered an
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Rāghava is no match in battle for their valor, virtues, and energy (_vīrya-guṇotsāhaiḥ_); yet they, though invincible in war (_samaradurjayāḥ_), were forcibly slain by you, O King!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न समो राघव इति । तेभ्योपि निहीनबलः सुखेन निग्राह्य इति भावः ॥ १७-१८ ॥
 </details>
 </details>
 
@@ -918,6 +980,11 @@ lord shiva), a boon very rare to be obtained in the world, was acquired by him."
 
 “Having offered the supreme sacrifice to Maheśvara (_māheśvaram anuttamam iṣṭvā yajñam_), O great King, he obtained a boon most difficult to win in the world (_loke paramadurlabhaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+माहेश्वरं महेश्वरप्रीतिकरम् ॥ १९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1012,6 +1079,13 @@ impelled to come to Lanka (as a detenu).
 **21:** “where the Rudras and Ādityas were the great crocodiles (_rudrāditya-mahāgrāham_) and the Maruts and Vasus the great serpents (_marudvasu-mahoragam_), having chariots, horses, and elephants for its surging waters (_rathāśvagaja-toyaugham_) and infantry for its vast sandbanks (_padāti-pulinam mahat_)—
 
 **22:** “—assailing that ocean of the gods&#x27; host (_devānāṃ balasāgaram_), he seized the lord of the deities [Indra] (_daivatapatiḥ_) and led him captive into Laṅkā!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शक्तितोमरेत्यादिश्लोकत्रयमेकान्वयम् ॥ २०-२१ ॥
+
+दैवतपतिः इन्द्रः ॥ २२ – २३ ॥
 </details>
 </details>
 
@@ -1123,6 +1197,11 @@ Rama will be brought to an end."
 
 “Therefore, O great King, send forth that same son Indrajit (_visṛjendrajitaṃ sutam_), so that he may bring that vānara army, together with Rāma (_sarāmām_), to destruction (_nayati kṣayam_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विसृज प्रेषय । यावन्नयति नेष्यति ॥ २४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1188,6 +1267,11 @@ be kept by you in mind, you will kill Rama."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O King, this calamity that has arisen from vulgar folk (_prākṛtāj janāt_) is unworthy of you (_ayuktā_); you must not take it to heart at all (_hṛdi naiva tvayā kāryā_)—you shall surely slay Rāghava!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अयुक्ता असंभाविता । प्राकृतात् क्षुद्रात् हनुमतः ॥ २५ ॥
 </details>
 </details>
 

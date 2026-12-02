@@ -42,6 +42,12 @@ Having reflected in manifold ways, high-minded Hanūmān speaks sweet words with
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then in sweet accents low and mild 
+The Vánar spoke to Janak's child:
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं बहुविधां चिन्तां चिन्तयित्वा महामतिः ।  
@@ -88,6 +94,38 @@ range of Seetha.
 
 Having pondered such manifold reflections (_bahu-vidhāṃ cintām_), high-minded Hanūmān (_mahā-matiḥ_) spoke sweet words (_madhuraṃ vākyam_) within the clear hearing range of Vaidehī.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तद्बन्धुः रामः तद्गतमानसाम् ॥ ४१-४३ ॥ इतीति । जगतिपतेः इति दीर्घाभाव आर्षः । जगादेति वक्ष्यमाणसर्गार्थसंग्रहः ।  
+४४ ॥ इति श्रीगोविन्द० श्रीरामा०शृङ्गारतिलकाख्याने सुन्दरकाण्डव्याख्याने त्रिंशः सर्गः ।  
+३० ॥ एवमित्यादि । चिन्तां चिन्तयित्वा चिन्तां कृत्वा, कर्तव्यमर्थं निश्चित्येत्यर्थः । संश्रवे सम्यक् श्रूयतेऽस्मिन्निति संश्रवः समीपम्, समीपे व्याजहार । यद्वा "पाठये गेये च मधुरम्" इति संश्रवे श्रवणे मधुरं ज्ञानप्रसरणद्वारा इन्द्रियेभ्यो निःसृत्य विषयान् गृहीत्वा तदनन्तरं हि रसो जायते लोके, अत्र न तथा यत्र शब्दसंसर्गो जायते तत्र रसो जायत इत्यतिशयोक्तिः । मधुरं ज्ञानमपि तद्वारा रसजनकं वाक्यं पूर्वापरनिरूपणं विना स्वयं रसजनकम् । वैदेह्याः वैदेही निमित्तम् । कुलानुरोधेन देहे निःस्पृहायाः देहमपि दत्त्वा रसावहत्वमुच्यते ।  
+४४ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्ड० त्रिंशः सर्गः ।  
+३० ॥ एवमिति । चिन्तां चिन्तयित्वा, कर्तव्यमर्थं निश्चित्येत्यर्थः । संश्रवे संश्रवणे मधुरम् । वैदेह्याः वैदेहीनिमित्तम् । यद्वा सम्यक् श्रूयते अस्मिन्निति संश्रवः तस्मिन् अनुकीर्तनाद्धेतोः । नैनामुद्वेजयिष्यामि मद्रूपदर्शनमन्तरेण रामसङ्कीर्तनेनैव अनुद्विग्नां करिष्यामीत्यर्थः । स चासौ बन्धुश्च तद्बन्धुः रामः तं गतं मानसं यस्याःसा मृता स०-जगतिपतेः भूपतेः । "ड्यापोः संज्ञाच्छन्दसोः" इति संज्ञात्वात् "जाह्नविर्यकन्ययोः" इत्यादि वद्भ्रवः । अजगतिपतेरिति वा छेदः । अजस्य चतुर्मुखस्य गतिः उदरतो निःसरणसद्गतिर्वा यया सा अजगतिः रमा तस्याः पतिस्तस्येति वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमित्यादि । चिन्तां चिन्तयित्वा चिन्तां कृत्वा, कर्तव्यमर्थं  
+निश्चित्येत्यर्थः । संश्रवे सम्यक् श्रूचते ऽस्मिन्निति संश्रवः समीपम्,  
+समीपे व्याजहार । यद्वा "पाठ्ये गेये च मधुरम्" इति संश्रवे श्रवणे मधुरं  
+ज्ञानप्रसरणद्वारा इन्द्रियेभ्यो निस्सृत्य विषयान् गृहीत्वा तदनन्तरं हि  
+रसो जायते लोके, अत्र न तथा यत्र शब्दसंसर्गो जायते तत्र रसो जायत  
+इत्यतिशयोक्तिः । मधुरं ज्ञानमपि तद्द्वारा रसजनकं वाक्यं पूर्वापरनिरूपणं  
+विना स्वयं रसजलकम् । वैदेह्याः वैदेही निमित्तम् । कुलानुरोधेन देहे  
+निस्स्पृहायाः देहमपि दत्त्वा रसावहत्वमुच्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमिति । चिन्तां चिन्तयित्वा, कर्तव्यमर्थं निश्चित्येत्यर्थः । संश्रवे संश्रवणे मधुरम् । वैदेह्याः वैदेहीनिमित्तम् । यद्वा सम्यक् श्रूयते अस्मिन्निति संश्रवः तस्मिन् समीपदेशे, यत्रोक्तं सीतैव श्रृणुयान्नान्येत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सीतां श्रावयितुं हनुमत्कर्तृकदशरथादिसंकीर्तनमाह एवमित्यादिभिः । महामतिः  
+हनुमान् वैदेह्याः संश्रवे संश्रवणार्थं मधुरं वाक्यं व्याजहार
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -97,6 +135,20 @@ Having pondered such manifold reflections (_bahu-vidhāṃ cintām_), high-minde
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'A noble king, by sin unstained, 
+The mighty Das'aratha reigned.
+
+Lord of the warrior's car and steed, 
+The pride of old Ikshváku's seed.
+
+A faithful friend, a blameless king. Protector of each living thing.
+
+A glorious monarch, strong to save, 
+Blest with the bliss he freely gave,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -277,6 +329,28 @@ and gave happiness to others."
 
 **5:** Endowed with all royal marks (_pārthiva-vyañjanair yuktaḥ_), of vast prosperity, that bull among kings was renowned throughout the four-ocean-bounded earth (_pṛthivyāṃ catur-antāyām_), a bestower of happiness and happy himself.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुख्यस्य राजवंशेषु श्रेष्ठस्य । लक्ष्मिवर्धन इति ह्रस्व आर्षः ।
+
+पार्थिवव्यञ्जनैश्छत्रचामरादिभिर्बाह्यैः सामुद्रिकोक्तैः शारीरैश्च राजचिह्नैर्र्युक्तः । सुखदो मित्राणाम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पार्थिवेति । पार्थिवव्यञ्जनैः पार्थिवलक्षणैः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह राजेत्यादिभिः । वृणी दयावान् अत एव अहिंसारतिः अत एव  
+अक्षुद्रः क्षुद्रसंसर्गरहितः मुख्यस्येक्ष्वाकुवंशस्य लक्ष्मिवर्धनः  
+लक्ष्मीवर्धनः लक्ष्म्याः प्रवर्धनः अत एव लक्ष्मीवान् पार्थिवव्यञ्जनैः  
+राजचिह्नैः युक्तः पृथुश्रीः अतिशोभावान् चतुरन्तायां च  
+चतुःसमुद्रपर्यन्तायां पृथिव्यां विश्रुतः ख्यातः राजा बभूवेति शेषः ।  
+श्लोकत्रयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -286,6 +360,15 @@ and gave happiness to others."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His son, the best of all who know 
+The science of the bended bow,
+
+Was moon-bright Ráma, brave and strong 
+Who loved the right and loathed the wrong
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -348,6 +431,15 @@ Hanūmān recounts Rāma’s protection of dharma, his forest exile with Sītā 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Who ne'er from kingly duty swerved, 
+Loved by the lands his might preserved.
+
+His feet the path of law pursued; 
+His arm rebellious foes subdued.
+</details>
+
 <details><summary>मूलम्</summary>
 
 रक्षिता स्वस्य वृत्तस्य स्वजनस्यापि रक्षिता ।  
@@ -401,6 +493,15 @@ He is the protector of his own righteous conduct (_rakṣitā svasya vṛttasya_
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+His sire's command the prince obeyed 
+And, banished, sought the forest shade,
+
+Where with his wife and brother he 
+Wandered a saintly devotee.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्य सत्याभिसन्धस्य वृद्धस्य वचनात् पितुः ।  
@@ -447,6 +548,25 @@ went on exile to a forest along with his wife and brother."
 
 At the command of that aged father who was true to his solemn pledge (_satyābhisaṃdhasya_), the hero went forth into exile in the forest (_pravrajito vanam_) accompanied by his wife and his brother [Lakṣmaṇa].
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सत्याभिसंधस्य सत्यसंकल्पस्य ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्येति । सत्याभिसन्धस्य सत्यसङ्कल्पस्य ॥ ५।३१।८,९ ॥
+
+मृगरूपेण प्रशस्तमृगरूपेण
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । स्ववृत्तादेः रक्षिता तस्य दशरथस्य रामो नाम ज्येष्ठः पुत्रः  
+सत्याभिसंधस्य सत्यप्रतिज्ञस्य तस्य दशरथस्य पितुर्वचनात् वनं प्रव्रजितः  
+समागतः । श्लोकत्रयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -456,6 +576,12 @@ At the command of that aged father who was true to his solemn pledge (_satyābhi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There as he roamed the wilds he slew 
+The bravest of the Rákshas crew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -499,6 +625,26 @@ any form at will."
 
 By him, while ranging in pursuit of the hunt (_mṛgayāṃ paridhāvatā_) in that great wilderness, many valiant, shape-shifting _rākṣasas_ (_kāma-rūpiṇaḥ_) were slain.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मृगयामुद्दिश्य धावता ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मृगयां परिधावता मृगयामुद्दिश्य परिधावता । अनेन लीलया खरादिवधः सूच्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेन तत्र महारण्ये मृगयां परिधावता ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेनेति । मृगयां परिधावता तेन रामेण बहवी राक्षसा निहताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -508,6 +654,12 @@ By him, while ranging in pursuit of the hunt (_mṛgayāṃ paridhāvatā_) in t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The giant king the prince beguiled, 
+And stole his consort, Janak's child.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -535,6 +687,24 @@ _________________
 
 Hearing of the slaughter in Janasthāna (_janasthāna-vadhaṃ śrutvā_) and that Khara and Dūṣaṇa had been slain, Jānakī was then abducted by Rāvaṇa out of vengeful fury (_amarṣāpahṛtā_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जनस्थानवधं खरदूषणौ निहतौ च श्रुत्वा रावणेनामर्षापहृता वैरेणापहृता तु ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+जनस्थानवधं जनस्थानरक्षोवधम् । अमर्षेणापहता अमर्षापहता । मृगरूपेण मृगसौन्दर्येण प्रशस्तमृगेण वा । समीपदेशो, यत्रोक्तं सीतेव श्रुणुयात्रान्येत्यर्थः ॥ १-४ ॥ पार्थिवेति । पार्थिवव्यञ्जनैः पार्थिवलक्षणैः ॥ ५-७ ॥ तस्येति । सत्याभिसन्धस्य सत्यसङ्कल्पस्य ।  
+मृगरूपेण
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जनेति । खरदूषणौ निहतौ श्रुत्वा अत एव जनस्थानवधं विध्वंसं श्रुत्वा मायया  
+मृगरूपेण रामं वञ्चयित्वा जानकी रावणेन अमर्षापहृता अमर्षेणापहृता ।  
+सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -545,6 +715,21 @@ Hearing of the slaughter in Janasthāna (_janasthāna-vadhaṃ śrutvā_) and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Ráma roamed the country round, 
+And a firm friend, Sugríva, found,
+
+Lord of the Vánar race, expelled 
+From his own realm which Báli held,
+
+He conquered Báli and restored 
+The kingdom to the rightful lord.
+
+Then by Sugríva's high decree 
+The Vánarlegions searched for thee,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -584,6 +769,17 @@ in the forest."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 after he had deceived Rāma in the forest through illusion in the form of a deer (_mṛga-rūpeṇa māyayā_). Searching for that blameless lady Sītā (_mārgamāṇas tāṃ devīm_), Rāma—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मायया मृगरूपेण मारीचेन करणेन । रामं वञ्चयित्वेत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सीतां मार्गमाणः स रामः सुग्रीवं नाम वानरं मित्रमाससाद प्राप  
+चकारेत्यर्थः । अर्धद्वयमेकान्वयि
 </details>
 </details>
 
@@ -642,6 +838,12 @@ that kingdom of monkeys to Sugreeva."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 met in the forest an ally, a monkey named Sugrīva (_sugrīvaṃ nāma vānaram_). Then, having slain Vālin, Rāma, the conqueror of enemy citadels (_para-puraṃjayaḥ_),
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः सुग्रीवमैत्रीकरणानन्तरं रामो वालिनं हत्वा कपिराज्यं  
+सुग्रीवाय प्रायच्छत्
 </details>
 </details>
 
@@ -717,6 +919,12 @@ are searching for that lady Seetha in all quarters of the earth."
 
 bestowed the kingship of the monkeys (_kapi-rājyaṃ tu_) upon high-souled Sugrīva. Dispatched by Sugrīva (_sugrīveṇābhisaṃdiṣṭāḥ_), the shape-shifting monkeys,
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुग्रीवेणेति । सुग्रीवेणाभिसंदिष्टाः सर्वे हरयः सर्वासु दिक्षु तां सीतां  
+विचिन्वन्तो वर्तन्त इति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -726,6 +934,15 @@ bestowed the kingship of the monkeys (_kapi-rājyaṃ tu_) upon high-souled Sugr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sampáti's counsel bade me leap 
+A hundred leagues across the deep.
+
+And now my happy eyes have seen 
+At last the long-sought Maithil queen.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -772,6 +989,22 @@ for the sake of this broad eyed Seetha."
 
 in their thousands, have been searching for that royal lady in all directions (_dikṣu sarvāsu_). And I, at the word of Sampāti (_sampāti-vacanāt_), across the hundred-_yojana_-wide
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्या हेतोस्तदन्वेषणहेतोः । यथारूपां यादृग्रूपां यादृग्वर्णां यादृक्चिह्नवतीं च । तां सीताम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पार्थिवव्यञ्जनैः राजलक्षणैः ॥ ५-७ ॥ तस्य पितुर्वचनाद्वनं प्रव्राजितः गतः । स्वार्थे णिच् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अहमिति । वेगवानहं संपातिवचनात् सीताबोधकसंपातिवाक्यं संश्रुत्य तस्याः  
+सीताया हेतोः समुद्रं प्लुतः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -793,6 +1026,12 @@ Concluding his speech, Hanūmān falls silent; filled with wonder and joy on rem
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Such was the form, the eye, the grace 
+Of her whom Ráma bade me trace.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -860,6 +1099,26 @@ Having spoken these words, Hanuma kept quiet. Hearing those words, Seetha too go
 
 **16:** as I heard of her from Rāghava (_aśrauṣaṃ rāghavasyāham_), that very lady has now been found by me (_seyam āsāditā mayā_).” Having spoken these words, that bull among monkeys fell silent (_virarāma_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तत इति । सुकेशी नीलसूक्ष्मकेशी, वक्रिमणः पूर्वमुक्तत्वात् ।
+
+सेति । पार्श्वम् आकाशं भूमिं चावेक्षमाणा । अधस्तादित्यनेन यथा भूमिं भित्त्वा कश्चिन्नरः रामनामानि कीर्तयेत्तथाऽन्यत्रापीत्यपिना संभावनोच्यते । शिंशुपावृक्षस्याधस्तात्तिर्यगूर्ध्वमिति वा । तमचिन्त्यबुद्धिं ददर्श । तद्रपुरव लोकनात्पूर्वं तस्य हृदयमेवं परिच्छिनत्ति स्म । इह लङ्कायां प्रविश्यावरोधा राममध्यप्रवेशोनायं निपुणतरमतिरिति निश्चितवतीत्यर्थः । पिङ्गाधिपते रमात्यं स्वरविशेषेणायं वानरः, तत्रापि न स्वतन्त्रः, किन्तु स्वसजातीयस्य प्रशस्तमृगरूपेण ॥ १०-१४ ॥ यथेति । यथारूपां याद्दशरूपाम् । यथावर्णां याद्दशवर्णाम् । यथालक्ष्मीं याद्दशलक्ष्मीकाम् । राघवस्य राघवात् । अश्रौषं विनिश्चितं याद्दशवर्णाम् ।
+
+"प्रशंसायां रूपप्" ॥ १०-१४ ॥ यथारूपां याद्दशशरीराम् । यथावर्णां याद्दशरूपाम् । यथालक्ष्मीं याद्दशकान्तिम् । राघवस्य राघवात् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यथेति । यथारूपां यादृग्रूपाम् । यथावर्णां यादृशवर्णाम् । यथालक्ष्मीं यादृशलक्ष्मीकाम् । राघवस्य राघवात् । अश्रौषं विनिश्चितं नूनम् सेयमासादितेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यथेति । यथारूपां यादृशरूपविशिष्टां यथालक्ष्मवतीं यादृशचिह्नविशिष्टां तां  
+सीतां राघवस्य राघवादहमश्रौषं तादृशी सेयं कान्ता मया आसादिता प्राप्ता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -873,6 +1132,14 @@ Having spoken these words, Hanuma kept quiet. Hearing those words, Seetha too go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He ceased: her flowing locks she drew
+To shield her from a stranger's view;
+Then, trembling in her wild surprise,
+Raised to the tree her anxious eyes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -921,6 +1188,28 @@ curved and who was of a fearful nature, lifted her face and looked towards Shims
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing that, Jānakī too was filled with supreme wonder (_vismayaṃ paramaṃ gatā_). Then that timid lady (_bhīruḥ_), of fair tresses with curling tips (_vakra-keśāntā sukeśī_), raising her hair-veiled face, gazed up along the _śiṃśapā_ tree.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+केशसंवृतम् । असं-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । सुकेशी नीलसूक्ष्मकेशी, वक्रिम्णः पूर्वमुक्तत्वात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विररामेति । स हनूमान् एवमुक्त्वा विरराम जानकी तु तच्छ्रुत्वा परमं  
+विस्मयं गता प्राप्ता । चस्त्वर्थे
+
+तत इति । ततः रामवार्ताश्रवणानन्तरं सा सीता केशसंवृतं वदनमुन्नम्य उर्ध्वं  
+कृत्वा शिंशुपामन्ववेक्षत ॥ ५।३१।१६ ।
+
+निशम्येति । सीता कपेर्वचनं निशम्य अत एव सर्वा दिशो वीक्ष्य सर्वात्मना  
+सर्वप्रकारेण राममनुस्मरन्ती सती परमं प्रहर्षं जगाम
 </details>
 </details>
 
@@ -972,6 +1261,16 @@ in all ways and obtained a great joy.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having heard the monkey’s speech and scanned all directions and intermediate quarters (_diśaś ca sarvāḥ pradiśaś ca vīkṣya_), Sītā herself attained supreme joy (_praharṣaṃ paramaṃ jagāma_), remembering Rāma with all her soul.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+४१ ॥ वचनानि समर्पयन्त्रागसंदेशवचनान्युच्चारयन् ।  
+४२ ॥ यथेयं श्रद्धास्यति तथा सर्वं समादधे सम्यगभिधास्ये ।  
+४३ ॥ जगतिपतेरिति ह्रस्व आर्षः ।  
+४४ ॥ इति श्रीरामराभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्डे त्रिंशः सर्गः ।  
+३० ॥ चिन्तां चिन्तयित्वा चिन्तां कृत्वा । कर्तव्यमर्थं निश्चित्येति यावत् । संश्रवे सम्यक्श्रवणयोग्ये समीपदेशे । यत्रोक्तं सीतैव शृणुयान्नान्य इत्यर्थः । व्याजहार । वृत्तान्तमिति शेषः ।  
+१४ ॥ राघवस्य मुखादहमश्रौषं सेयमासादिता दृष्टा । इहेति शेषः ।
 </details>
 </details>
 
@@ -1048,6 +1347,36 @@ intelligence, the minister of Sugreeva and looking like the sun behind an easter
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Gazing sideways, upward, and even downward (_tiryag ūrdhvaṃ ca tathā hy adhastāt_), she beheld him of unfathomable intellect (_acintya-buddhim_)—the minister of the lord of tawny monkeys, the son of the Wind-god, shining like the sun upon the eastern mountain of dawn (_sūryam ivodayastham_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सेति । पार्श्वम् आकाशं भूमिं चावेक्षमाणा । अधस्तादित्यनेन यथा भूमिं  
+भित्त्वा कश्चिन्नरः रामनामानि कीर्तयेत्तथा ऽन्यत्रापीत्यपिना  
+संभावनोच्यते । शिंशुपावृक्षस्याधस्तात्तिर्यगूर्ध्वमिति वा ।  
+तमचिन्त्यबुद्धिं ददर्श । तद्वपुरवलोकनात्पूर्वं तस्य हृदयमेवं  
+परिच्छिनत्ति स्म । इह लङ्कायां प्रविश्यावरोधाराममध्यप्रवेशेनायं  
+निपुणतरमतिरिति निश्चितवतीत्यर्थः । पिङ्गाधिपतेरमात्यं स्वरविशेषेणायं  
+वानरः, तत्रापि न स्वतन्त्रः, किन्तु स्वसजातीयस्य राज्ञः कस्यचिदमात्यो  
+ऽयम्, तद्राज्यकार्यमेतद्धस्तगतमिति निश्चितवती । वातात्मजं  
+रामप्राणहेतुभूतमत्प्राणनहेतुत्वेन सर्वप्राणिप्राणनहेतुत्वेन वायुपुत्रो  
+ऽयमित्यवगतवती । सूर्यमिवोदयस्थं रामदिवाकरस्योदयसूचकमुदयगिरिस्थमरुणमिव  
+स्थितम् । सूरः सूर्यः । "सूरसूर्यार्यमादित्यद्वादशात्मदिवाकराः" इत्यमरः  
+। "सूरसूतो ऽरुणो ऽनुरुः" इत्युक्तेस्सूरस्य सम्बन्धी सूर्यः ।  
+दिगादित्वाद्यत् । भवतापि सम्बन्धः विशेष एव । यद्वा सूर्यशब्देन  
+तत्संबन्ध्यरुणो लक्ष्यते । "सूर्यो ऽरुणे च सूर्ये च" इति  
+निघण्टुरस्तीत्याहुः । औचित्यादत्र सूर्यो ऽरुणः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायाम् एकत्रिंशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । तिर्यगादिनिरीक्षमाणा सा सीता अचिन्त्यबुद्धिं पिङ्गाधिपतेः  
+सुग्रीवस्य अमात्यं वातात्मजम् उदयस्थमुदयगिरिस्थितं सूर्यमिव ददर्श
 </details>
 </details>
 

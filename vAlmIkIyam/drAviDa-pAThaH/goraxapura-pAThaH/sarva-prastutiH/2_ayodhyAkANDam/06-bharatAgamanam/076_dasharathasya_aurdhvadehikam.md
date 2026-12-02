@@ -43,6 +43,15 @@ Urged by the sage Vasiṣṭha to set aside grief and perform the obsequies, Bha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The saint Vas'ishtha, best of all 
+Whose words with moving wisdom fall,
+
+Bharat, Kaikeyí's son, addressed, 
+Whom burning *?fires of grief distressed:
+</details>
+
 <details><summary>मूलम्</summary>
 
 तमेवं शोकसन्तप्तं भरतं कैकयीसुतम् ।  
@@ -85,6 +94,18 @@ that Bharata, Kaikeyi's son who was thus tormented with grief.
 
 To that Bharata, the son of Kaikayī (_kaikayī-sutam_), who was thus tormented by grief (_śoka-santaptam_), the sage Vasiṣṭha of most excellent speech (_śreṣṭha-vāg ṛṣiḥ_), the foremost of eloquent speakers (_vadatāṃ śreṣṭhaḥ_), spoke.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तमिति । कैकयीसुतमित्यत्र "केकयमित्रयुप्रलयानां यादेरियः" इति  
+विहितस्येयादेशस्याभावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भरतशोकानन्तरकालिकं वृत्तमाह-- तमिति । एवं शोकसन्तप्तं भरतं श्रेष्ठा वाक्  
+भरतकर्तृकसत्कृतिवचनं यस्मै सः वदतां श्रेष्ठो वशिष्ठः उवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -94,6 +115,15 @@ To that Bharata, the son of Kaikayī (_kaikayī-sutam_), who was thus tormented 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'O Prince, whose fame is widely spread, 
+Enough of grief: be comforted.
+
+The time is come: arise, and lay 
+Upon the pyre the monarch's clay.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -137,6 +167,23 @@ enough. Perform in an excellent way, the last rites of the king."
 
 “Enough of grief (_alaṃ śokena_), O prince of great renown (_mahāyaśaḥ_)! May auspiciousness attend you (_bhadraṃ te_); perform now the supreme funeral procession (_saṃyānam uttamam_) for the lord of men, whose appointed hour has arrived (_prāpta-kālam_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संयानं प्रेतनिर्हारम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अलमिति । संयानं सम्यग्यातं स्वर्गप्रापकक्रियाजातमित्यर्थः । कारयामासेति संग्रहोक्तिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वचनाकारमाह-- अलमिति । शोकेन अलं न कुर्वित्यर्थः । कर्तव्यमाह-- नरपतेः  
+नरस्य पतिः राजा यस्य यत्सम्बन्धी तस्य तदुपबर्हणादेरित्यर्थः, उत्तमं  
+यथोचितं संयानं बहिर्निर्गमनं कुरु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -146,6 +193,12 @@ enough. Perform in an excellent way, the last rites of the king."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He heard the words Vas'ishtha spoke, 
+And slumbering resolution woke.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -190,6 +243,39 @@ proceeded with all the arrangements for the obsequies.
 
 Hearing the words of Vasiṣṭha, Bharata recovered his composure (_dhāraṇāṃ gataḥ_) and, knowing the sacred law (_dharmavit_), caused all the funeral rites (_preta-kāryāṇi sarvāṇi_) to be set in motion.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धरणीं गतः । वसिष्ठं साष्टाङ्गं नमस्कृत्येत्यर्थः । ऽधारणाम् गतःऽ इति पाठे धैर्यं प्राप्त इत्यर्थः । कारयामास तत्करणार्थे मन्त्रिणः प्रेरयामासेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वसिष्ठस्येति । धारणां गतः धैर्यं प्राप्तः "मर्यादा धारणा स्थितिः"  
+इत्यमरः । स्वस्थान्तःकरण इत्यर्थः । कारयामासेति संक्षेपोक्तिः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वसिष्ठस्येति । धारणां गतः स्थितिं प्राप्तः, स्वस्थान्तःकरण इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वसिष्ठस्येति । धरणीं भूमिं गतः प्राप्तो भरतः वशिष्ठस्य वचः श्रुत्वा  
+प्रेतकृत्यानि लोकान्तरगतसम्बन्धिकर्तव्यानि कारयामास
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वसिष्ठवचनात् पितुः प्रेतकार्ये भरतस्य प्रवृत्तिः। वसिष्ठस्येत्यादि। धरणीं गत इति। वसिष्ठं साष्टाङ्गं नमस्कृत्येत्यर्थः। गुरुनमस्कारश्च सर्वतः कर्मप्रवृत्त्यङ्गम्। धारणं गतः, धारणां गत इति वा पाठमचीक्लृपत्, यं कञ्चनार्थमवदच्च। अपि च तमेवं शोकऽ इति सर्गादिरिति ब्रूते। दुःखेन जगाम रात्रिःऽ इत्येव सर्गविच्छेदोचितदेशः। तथैव सर्वत्रानुभवात् ॥ १ ॥
+
+धारणां गतःधैर्यं प्राप्तःगो। स्थितिं प्राप्तःती।
+
+१धारणांङ।
+
+उपलभ्यमानकोशेषु सर्वेषु जगाम रात्रिःऽ इत्यत्रैव सर्गविच्छेदो दृश्यते। पूर्वसर्गस्य ६५ श्लोकटिप्पणी द्रष्टव्या।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -199,6 +285,12 @@ Hearing the words of Vasiṣṭha, Bharata recovered his composure (_dhāraṇā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then skilled in all the laws declare, 
+He bade his friends the rites prepare
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -221,6 +313,38 @@ Hearing the words of Vasiṣṭha, Bharata recovered his composure (_dhāraṇā
 
 Having had the lord of the earth lifted up from the preserving trough of oil (_uddhṛtaṃ taila-saṃrodhāt_) and laid upon the ground (_bhūmau niveśitam_)—his countenance pale and yellowish (_āpīta-varṇa-vadanam_), appearing as though fast asleep (_prasuptam iva_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बहुदिवसतैलावस्थानोपाधिना आपीतवर्णं वदनं यस्य तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उद्धृतमित्यादिश्लोकद्वयमेकान्वयम् । ततः स पुत्रः तैलसंरोधात्  
+तैलद्रोण्याः उद्धृतं ततस्तैलापमार्जनाय भूमौ निवेशितम् चिरं तैले  
+स्थापनादापीतवर्णवदनम् अवयवशैथिल्याभावात् प्रसुप्तमिव स्थितं दशरथं  
+भूपतिम् । उक्तविशेषणे शयने संवेश्य शाययित्वा सुदुःखितः सन् विललाप
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कर्तव्याकारमाह-- उद्धृत्येति । तैलसंरोधात् तानां चौराणां अश्च ईश्च अयौ  
+प्राणलक्ष्म्यौ लान्ति गृह्णन्ति तेषां द्वारपाणां कर्तृ़णां संरोधो  
+ऽन्यजननिवारणं यस्मिन् तस्मात्स्थलविशेषादुद्धृत्य बहिरानीय भूमौ निवेशितं  
+पर्यङ्कादधःस्थापितमापीतवर्णस्य अतिपीतत्वविशिष्टवर्णस्य वदनं  
+स्थितिर्यस्मिंस्तं भूमिपं भूमेः पः पलको यस्य यत्सम्बन्धी  
+तमुपबर्हणविशिष्टास्तरणपटम् अग्र्ये अत्युत्तमे नानारत्नपरिष्कृते  
+नानारत्नविशिष्टे शयने नवीने पर्यङ्के सुप्तं दशरथमिव संवेश्य संस्थाप्य  
+ततः तस्य तत्स्मारकत्वेन प्राप्तस्मृतित्वाद्धेतोः पुत्रो विललाप ।  
+श्लोकद्वयमेकान्वयि "तश्चौरामृतपुच्छेषु" इति मेदिनी "अः कृष्णः शङ्करो  
+ब्रह्मा शक्रः सोमो ऽनलो ऽनिलः । सूर्यः प्राणो यमः कामो वसन्तः प्रणवः  
+सुखी ॥ लक्ष्मीरीकारउच्यते" इति कोशः ॥ २।७६।४,५ ॥
+
+विलापाकारमाह-- किमिति । मयि प्रोषिते मातुलकुलं प्राप्ते अनागते  
+भवन्निकटकर्मकगमनाभाववति सति रामादिकं विवास्य त्वया किं व्यवसितं  
+निश्चितम्, अनुचितं कृतमित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -230,6 +354,24 @@ Having had the lord of the earth lifted up from the preserving trough of oil (_u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They raised, the body from the oil, 
+And placed it, dripping, on the soil;
+
+Then laid it on a bed, whereon 
+Wrought gold and precious jewels shone.
+
+There, pallor o'er his features spread, 
+The monarch, as in sleep, lay dead.
+
+Then Bharat sought his father's side, 
+And lifted up his voice and cried:
+
+'O King, and has thy heart designed 
+To part and leave thy son behind?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -273,6 +415,28 @@ follows):
 
 —and having placed King Daśaratha upon a foremost couch (_śayane cāgrye_) adorned with manifold jewels (_nānā-ratna-pariṣkṛte_), his deeply afflicted son lamented (_vilalāpa suduḥkhitaḥ_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दशरथमिति । उद्दिश्येति शेषः ।
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+संवेश्य शयने चाग्र्ये नानारत्नपरिष्कृते।
+
+ततो दशरथं पुत्रो विललाप सुदुःखितः ॥ ३ ॥
+
+धर्मवित् स इत्यन्वयः। आपीतमिति। बहुदिवसतैलावस्थानोपाधिना आपीतवर्णकं वदनं यस्य स तथा। दशरथमिति। उद्दिश्येति शेषः ॥ २३ ॥
+
+१उद्धृत्य तैलसंसेकात्ङ।
+
+तैलसंरोधात्तैलद्रोण्याःगो।
+
+प्रथमं भूमौ निवेशितं, ततः तैलमार्जनादिकं कृत्वा शयने संवेश्य।
+
+॥ २।७६।२,३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -282,6 +446,15 @@ follows):
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Make Ráma flee, who loves the right, 
+And Lakshman of the arm of might?
+
+Whither, great Monarch, wilt thou go 
+And leave this people in their woe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -327,6 +500,16 @@ do?"
 
 “What had you resolved upon (_kiṃ te vyavasitam_), O King, while I was away in a distant land and had not yet returned (_proṣite mayy anāgate_), having banished righteous Rāma and Lakṣmaṇa of mighty strength?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्यवसितं मनीषितम् । प्रोषिते देशान्तरगते ।
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+किं व्यवसितंकिं मनीषितम् ॥ ४ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -344,6 +527,12 @@ Bharata mourns the widowed earth and moonless Ayodhyā bereft of both Daśaratha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Mourning their hero, wild with grief, 
+Of Ráma reft, their lion chief?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -387,6 +576,17 @@ the unwearied one in action and the excellent one among men?"
 
 “Whither will you go, O great king (_kva yāsyasi mahārāja_), having forsaken this afflicted people (_hitvemaṃ duḥkhitaṃ janam_), already bereft of that lion among men, Rāma of untiring deeds (_akliṣṭa-karmaṇā_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रामेण हीनमिमं दुःखितं जनं हित्वा क्व यास्यसीत्यन्वयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्वेति । अक्लिष्टकर्मणा सरलस्वभावेन रामेण हीनमत एव दुःखितमिमं जनं हित्वा  
+क्व यास्यसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -396,6 +596,15 @@ the unwearied one in action and the excellent one among men?"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ah, who will guard the people well 
+Who in Ayodhyá's city dwell,
+
+When thou, my sire, hast sought the sky, 
+And Ráma has been forced to fly?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -441,6 +650,36 @@ forest?"
 
 “Who now in this city will secure the acquisition and preservation of welfare (_yogakṣemaṃ kalpayitā_) for you, O King, when you have departed to heaven, O father (_tvayi prayāte svas tāta_), and Rāma has resorted to the forest?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते तवास्मिन्पुरेऽयोध्यायाम् । योगक्षेमं प्रजानाम् । अव्यग्रं परित्यक्तदुःखपारवश्यं यथा तथा । स्वः स्वर्गम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+किमिति । प्रोषिते देशान्तरं गते ॥ २।७६।६,७ ॥
+
+योगक्षेममिति । स्वः स्वर्गम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+योगेति । हे तात रामे वनमाश्रिते प्राप्ते सति त्वयि स्वः सर्वपरलोकं  
+प्रयाते प्राप्ते सति ते पुरे अव्यग्रं यथा स्यात्तथा योगक्षेमं कः  
+कल्पयिता
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+योगक्षेमं तु ते, राजन् कोऽस्मिन् कल्पयिता पुरे?
+
+त्वयि प्रयाते स्वः, तात रामे च वनमाश्रिते ॥ ६ ॥
+
+ते पुरेअयोध्यायाम् ॥ ६ ॥
+
+॥ २।७६।५,६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -450,6 +689,15 @@ forest?"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In widowed woe, bereft of thee, 
+The land no more is fair to *see*
+
+The city, to my aching sight, 
+Is gloomy as a moonless night.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -494,6 +742,12 @@ To me, this city is looking like a night without a moon."
 
 “Widowed and bereft of you, O King (_vidhavā... tvayā hīnā_), the earth does not shine (_pṛthivī na rājate_); the city appears to me like a night bereft of the moon (_hīna-candreva rajanī_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विधवेति । त्वया हीना अत एव विधवा रक्षकरहिता पृथिवी भूतलं न राजते अत एव  
+हीनचन्द्रा चन्द्ररहित रजनी रात्रिरिव मां प्रतिभाति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -503,6 +757,18 @@ To me, this city is looking like a night without a moon."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus, with o'erwhelming sorrow pained, 
+Sad Bharat by the bed complained:
+
+And thus Vas'ishtha, holy sage, 
+Spoke his deep anguish to assuage:
+
+'O Lord of men, no longer stay; 
+The last remaining duties pay:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -546,6 +812,26 @@ distressed in mind and thus lamenting.
 
 To that Bharata, who was lamenting thus with a dejected heart (_vilapamānaṃ... dīna-mānasam_), the great sage Vasiṣṭha once again spoke these words (_abravīd vacanaṃ bhūyaḥ_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवं विलपमानं भरतं वसिष्ठः भूयो ऽब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं विलपमानं तं भरतं दीनमानसम्।
+
+अब्रवीद्वचनं भूयः वसिष्ठस्तु महामुनिः ॥ ८ ॥
+
+प्रेतकार्याणि यान्यस्य कर्तव्यानि १विशांपतेः।
+
+तान्यव्यग्रं, महाबाहो क्रियन्तामविचारितम् ॥ ९ ॥
+
+अव्यग्रंपरित्यक्तदुःखपारवश्यं यथा तथा। अविचारितंदुःखहेतुतः प्राचीनपितृवैभवादिस्मरणरहितं यथा तथा ॥ ९ ॥
+
+१विशांपतेङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -555,6 +841,12 @@ To that Bharata, who was lamenting thus with a dejected heart (_vilapamānaṃ..
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Haste, mighty-armed, as I advise, 
+The funeral rites to solemnize.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -601,6 +893,21 @@ rites of the king that should be done."
 
 “Whatever funeral rites (_preta-kāryāṇi_) must be performed for this lord of the people (_viśāṃ pateḥ_), O mighty-armed prince, let them be performed unhesitatingly and without distraction (_avyagram... avicāritam_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अविचारितं प्राचीनवैभवादिसस्मरणरहितं यथा तथा ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वचनाकारमाह-- प्रेतेति । अस्य साकेतं प्राप्तस्य विशां प्रजानां पतेः  
+पत्युः यानि प्रेतकार्याणि परलोकगमनविहितकर्माणि कर्तव्यानि तानि अव्यग्रं  
+यथा स्यात्तथा अविचारितं सशरीरं लोकान्तरं गतस्य प्रेतकार्याणि कर्तव्यानि  
+न वेति संशयरहितं यथा स्यात्तथा क्रियताम् । एतेन सशरीरगतपुरुषस्य  
+वस्त्रादिषु तच्छरीरबुद्धिः कर्तव्येति सूचितं तेन कर्मणामवश्यकर्तव्यता  
+व्यञ्जिता तेन वसिष्ठस्य मर्यादापालकत्वं व्यक्तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -610,6 +917,15 @@ rites of the king that should be done."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Bharat heard Vas'ishtha's rede 
+With due attention and agreed.
+
+He summoned straight from every side 
+Chaplain, and priest, and holy guide.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -653,6 +969,36 @@ the appointed priests who were knowing the rules of the funeral rites."
 
 Reverently accepting those words of Vasiṣṭha with the reply ‘So be it’ (_tatheti... abhipūjya_), Bharata urged on the officiating priests, family chaplains, and spiritual preceptors in every way (_ṛtvik-purohitācāryāṃs tvarayām āsa sarvaśaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तथेतीति । ऋत्विक्पुरोहिताचार्यान् ऋत्विजो यज्ञकर्मणि वृताः । पुरोहिताः  
+पुरोहितपरत्वेन शान्तिकपौष्टिकादिक्रियाप्रर्वत्तकाः । आचार्याः  
+वसिष्ठवामदेवादयः । "त्रय्यां च धर्मकृत्ये च शान्तिकर्मणि पौष्टिके ।  
+अध्वरे यश्च कुशलः स स्याद्राजपुरोहितः ॥ उपनीय वदेद्वेदमाचार्यः स  
+उदाहृतः ।" इति लक्षणम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऋत्विक्पुरोहिताचार्यान् ऋत्विजौ यज्ञकर्मणि वृताः, पुरोहिताः शान्तिपौष्टिकादिक्रियाप्रवर्तकाः, आचार्याः वसिष्ठवामदेवादयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तथेति । वसिष्ठस्य तद्वाक्यं तथेत्यभिपूज्य भरतः सर्वशः  
+ऋत्विक्पुरोहिताचार्यान् त्वरयामास । तत्र ऋत्विजो यागकर्मसु प्रवृत्ताः,  
+पुरोहिताः सकलहितकार्यप्रवर्तकाः । तथाहि "मन्त्रे च धर्मकृत्ये च  
+शान्तिकर्मणि पौष्टिके । अध्वरे यश्च कुशलः स स्याद्राजपुरोहितः ॥ " इति।  
+आचार्याः वेदाध्यापकाः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ऋत्विजःयज्ञकर्मणि वृताः। पुरोहितःसर्वहितप्रवर्तकः, तथा ह्याहुःत्रय्यां च धर्मकृत्ये च शान्तिकर्मणि पौष्टिके। अध्वरे यश्च कुशलः स स्यात् राजपुरोहितःऽ इति। उपनीय वेदाध्यापका आचार्याः उपनीय वदेद्वेदमाचार्यः स उदाहृतःऽ ॥ १० ॥
+
+ऋत्विजःयज्ञकर्मणि वृताः, पुरोहिताःपुरोहितपरत्वेन शान्तिकपौष्टिकादिक्रियाप्रवर्तकाः, आचार्याःवसिष्ठवामदेवादयःगो।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -670,6 +1016,15 @@ Preceded by the king’s sacred fires and attendants scattering gold and garment
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The sacred fires he bade them bring 
+Forth from the ohapel of the king,
+
+Wherein the priests in order due, 
+And ministers, the offerings threw,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -714,6 +1069,33 @@ with the rituals by the priests and the sacrificial attendants.
 
 Those sacred fires of the lord of men (_ye tv agnayo narendrasya_) which had been brought out from the fire-sanctuary (_agny-agārād bahiṣkṛtāḥ_) were borne along according to ritual ordinance (_hriyanta yathā-vidhi_) by the officiating priests and sacrificers (_ṛtvigbhir yājakaiś caiva_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+य इति । अग्न्यगारात् अग्निगृहात् । बहिष्कृताः अन्तःशववत्त्वात् बहिः  
+प्रतिष्ठापिताः । अग्नयो गार्हपत्यादयः । याजकैः उपद्रष्ट्टभिः  
+ऋत्विग्भिश्च । आह्रियन्त आनीयन्त
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ये त्विति । याजकैः उपद्रष्टृभिः ॥ २।७६।१३,१४ ॥
+
+हिरण्यमिति । हिरण्यं रजतम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+य इति । ये नरेन्द्रस्याग्नयः अग्न्यगाराद्बहिवेश्मनः ऋत्विग्भिर्याजकेश्च  
+बहिष्कृतास्ते यथाविधि हूयन्ते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अग्न्यगारात् बहिष्कृता इति। अन्तश्शावत्वात् बहिःप्रदेशे प्रतिष्ठापिताः सन्तः ये, याजकैःउपदेष्टृभिः ऋत्विग्भिश्च यथाविधि ह्रियन्ते स्म ॥ ११ ॥
+
+१तेऽहूयन्तङ।झ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -723,6 +1105,18 @@ Those sacred fires of the lord of men (_ye tv agnayo narendrasya_) which had bee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Distraught in mind, with sob and tear, 
+They laid the body on a bier,
+
+And servants, while their eyes brimmed o'er 
+The monarch from the palace bore,
+
+Another band of mourners led 
+The long procession of the dead:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -770,6 +1164,14 @@ mind, made the dead king to mount on a small palanquin and carried it away.
 
 Then, having placed the lifeless king (_rājānaṃ gata-cetasam_) upon a palanquin (_śibikāyām āropya_), his attendants bore him along (_tam ūhuḥ paricārakāḥ_), their throats choked with tears and their minds dejected (_bāṣpa-kaṇṭhā vimanasaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शिबिकायामिति । गतचेतनं राजानमिति । तु राजशय्योपबर्हणविशिष्टपटं  
+शिबिकायामारोप्य
+
+परिचारकाः तात्कालिकवहनयोग्याः ऊहुः । अथशब्द इवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -779,6 +1181,12 @@ Then, having placed the lifeless king (_rājānaṃ gata-cetasam_) upon a palanq
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Rich garments in the way they cast, 
+And gold and silver, as they passed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -822,6 +1230,25 @@ in front of the king.
 
 Scattering silver, gold, and manifold garments along the path (_hiraṇyaṃ ca suvarṇaṃ ca vāsāṃsi vividhāni ca prakiranto... mārgam_), men walked in front of the lord of men (_nṛpater agrato yayuḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हिरण्यमिति । नुः पतिः राजा यस्य यत्सम्बन्धी तस्य उपबर्हणविशिष्टपटस्य  
+अग्रतः मार्गे हिरण्यादीन्प्रकिरन्तः प्रक्षिपन्तो नराः ययुः । तत्र  
+हिरण्यशब्दोन रजतं ग्राह्यं किञ्च शोभनो वर्णो यस्य तद्धिरण्यमिति च  
+समानाधिकरणमतो न पौनरुक्त्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हिरण्यं च सुवर्णं च वासांसि विविधानि च।
+
+प्रकिरन्तो जना मार्गं नृपतेरग्रतो ययुः ॥ १३ ॥
+
+हिरण्यंरजतं, तत्कृतपुष्पमिति यावत्। तथा सुवर्णमित्यपि ॥
+
+॥ २।७६।१२,१३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -833,6 +1260,18 @@ Scattering silver, gold, and manifold garments along the path (_hiraṇyaṃ ca 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then other hands the corse bedewed 
+With fragrant juices that exude
+
+From sandal, cedar, aloe, pine, 
+And every perfume rare and fine.
+
+Then priestly hands the mighty dead 
+Upon the pyre deposited.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -893,6 +1332,52 @@ caused the king's body to lie down there in the midst of the funeral pyre.
 
 **17:** Having gone there and strewn manifold other fragrant substances high and low (_gandhān uccāvacāṃś cānyān_), the officiating priests laid the lord of the earth in the midst of the pyre (_saṃveśayām āsuś citā-madhye tam ṛtvijaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चन्दनागरुनिर्यासानिति । चन्दनागरुनिर्यासान् । निर्यासो गुग्गुलुः ।  
+"गुग्गुलुः कालनिर्यासौ" इति निघण्टुः । चन्दनागरुजनितधूपद्रव्याणीति यावत्  
+। सरलं धूपसरलम् । पद्मकं सुरभिकाष्ठविशेषम् । क्षेपयन्ति पुरतः  
+पार्श्वतश्च ध्रियमाणसौवर्णराजताङ्गारधानीषु धूपार्थमिति शेषः । चन्दनादीनि  
+गन्धान्तानि चिताकाष्ठद्रव्याणीत्येव तु युक्तम् । तदा क्षेपयन्ति दहनार्थं  
+चितामकुर्वन्नित्यर्थः
+
+गन्धानुच्चावचांश्चान्यान् तत्र गत्वाथ भूमिपम् ।
+
+तत्र गत्वाथ भूमिपमित्युत्तरशेषः । अथ चिताकल्पनानन्तरम् । तत्र चितासमीपे  
+गत्वा तं भूमिपं चितामध्ये ततः शिबिकायाः, उद्धृत्येति शेषः । संवेशयामासुः  
+शाययामासुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+चन्दनेति । निर्यासः कर्पूरगुग्गुल्वादिधूपद्रव्यविशेषः सरलं धूपसरलम् । पद्मकं सुरभिकाष्ठविशेषः ॥ २।७६।१६,१७ ॥
+
+तथेति । जेपुः ऋग्यजुस्सामादिकमिति शेषः ॥ २।७६।१८,१९ ॥
+
+प्रसव्यमिति । प्रसव्यमप्रदक्षिणम् । अग्निचितं अग्निं चितवन्तम्, अश्वमेधादियज्ञकर्तारमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चन्दनेति । अपरे चन्दनादीनि आहृत्य चितां चक्रुः तत्र निर्यासो गुग्गुलुः  
+"गुग्गुलुः कालनिर्यासौ" इति निघण्टुः । सरलपद्मके काष्ठविशेषौ चाहृत्य  
+चितां चक्रुः "क्षेपयन्ति तथा पर" इति भट्टपाठः
+
+गन्धानिति । अन्यान् विलक्षणानुच्चावचान्गन्धांस्तत्र चितायां दत्त्वा  
+भूमिपम् उपबर्हणसहितास्तरणपटं चितामध्ये ऋत्विजः संवेशयामासुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+निर्यासःगुग्गुल्यादि, तज्जधूम इति यावत्। धूमःदेवदारुभेदः, चन्दनादिवत् धूपाङ्गः। पद्मकमपि धूपाङ्गं काष्ठविशेषः। देवदारुःप्रसिद्धः। क्षेपयन्तीति। धूपार्थमग्नाविति शेषः ॥ १४ ॥
+
+सरलंधूपसरलंगो। अत्र व्याख्यादृष्ट्या धूमं पद्मकमिव चऽ इत्येवंरीत्या पाठः स्यादिति भाति।
+
+चन्दानादीनि गन्धान्तानि चिताकाष्ठद्रव्याणीत्येव तु युक्तम्। तदा क्षेपयन्तिदहनार्थं चितामकुर्वन्नित्यर्थःगो।
+
+१चितां चक्रुस्तथा परेङ।झ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -902,6 +1387,27 @@ caused the king's body to lie down there in the midst of the funeral pyre.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The sacred fires they tended next, 
+And muttered low each funeral text;
+
+And priestly singers who rehearse 
+The S'aman sang their holy verse.
+
+Forth from the town in litters came, 
+Or chariots, many a royal dame,
+
+And honoured so the funeral ground, 
+With aged followers ringed around.
+
+With steps in inverse order bent, 
+The priests in sad procession went
+
+Around the monarch's burning pyre 
+Who well had nursed each sacred fire:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -951,6 +1457,43 @@ recite the hymns of Samaveda, chanted them according to the rules.
 
 Then, having offered oblations into the fire (_hutāśanaṃ hutvā_), his officiating priests softly recited the prescribed mantras for him (_jepus tasya tad-ṛtvijaḥ_), and the Sāman-chanters sang the Sāman hymns there in accordance with the sacred texts (_jaguś ca te yathā-śāstraṃ tatra sāmāni sāmagāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तथेति । हुताशनं दत्त्वा भरतेन दापयित्वा । जेपुः  
+पैतृमेधिकमन्त्राविशेषानिति शेषः । तस्य, परमगत्यर्थमिति शेषः । तमिति  
+हुताशनविशेषणम् । हुतं प्रेताग्निमित्यर्थः । ते उद्गातृप्रभतयः ऋत्विजः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेति । हुताशनं वह्निं दत्त्वा भरतेन चितायां दापयित्वा तस्य राज्ञः  
+तदृत्विजः जेपुः विहितमन्त्रमुच्चारयामासुः तत्र तस्मिन्समये सामगाः सामानि  
+च जगुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तथा हुताशनं १दत्त्वा जेपुस्तस्य २तदृत्विजः।
+
+जगुश्च ते यथाशास्त्रं तत्र सामानि सामगाः ॥ १६ ॥
+
+जेपुरिति। पैतृमेधिकमन्त्रविशेषानिति शेषः। तस्येति। परमगत्यर्थमिति शेषः। तदृत्विज इति। तद्यज्ञप्रवर्तका इत्यर्थः ॥ १६ ॥
+
+गन्धानुच्चावचांश्चान्यान् क्षेपयन्तीत्यन्वयः।
+
+तत्र गत्वाचितास्थलं गत्वा।
+
+हुताशनं दत्त्वाभरतेन दापयित्वागो।
+
+१हुत्वाङ।
+
+तमिति हुताशनविशेषणम्गो।
+
+२तमृत्विजःङ।
+
+॥ २।७६।१५,१६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -970,6 +1513,12 @@ Accompanied by Kausalyā and the lamenting queens, the priests circumambulate th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With Queen Kaus'alyá and the rest, 
+Their tender hearts with woe distressed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1037,6 +1586,38 @@ pile.
 
 **20:** Then the officiating priests—and the womenfolk headed by Kausalyā, tormented by grief (_striyaś ca śoka-santaptāḥ kausalyā-pramukhāḥ_)—walked counter-clockwise around the king laid upon the fire-altar (_prasavyaṃ cāpi taṃ cakrur... agni-citaṃ nṛpam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऋत्विजो यज्ञकर्मणि वृताः । पुरोहितः सर्वहितप्रवर्तकः । तदुक्तम्- ऽमन्त्रे च धर्मकृत्ये च शान्तिकर्मणि
+
+यत्पापमिति कतकव्याख्या ।  
+६० ॥ भूयोऽभ्यधिकं दुःखम् । हि यदेवं कष्टैः शपथैः शपमानो मे प्राणानुपरुणत्सि पीडयसे ।  
+६१ ॥ अथ विशुद्धभावं ज्ञात्वानुगृह्णाति - दिष्ट्येति । आत्मान्तःकरणम् । लक्षणैः शुभलक्षणैः सहितः सहलक्षणस्ते आत्मेत्यर्थः । हे वत्स, हि यदि सत्यप्रतिज्ञो भविष्यसि तदा सतां लोकानवाप्स्यसि । कैकेय्यग्रे कृतां रामानयनप्रतिज्ञां सत्यां कुर्विति व्यङ्ग्यम् ।  
+६२ ॥ एवमनुगृह्य पुत्रोचितकृत्येनाश्वासयति - इत्युक्त्वेति ।  
+६३ ॥ शोकससंरम्भाच्छोकाधिक्यात् । तत एव मोहः । लुलितं क्षुभितम् ।  
+६४ ॥ दीर्घं यथा भवति तथा रात्री रात्रिशेषः । पाठान्तरे घर्ममुष्णं यथा भवति तथा ।  
+६५ ॥ अत्रैकश्लोकोऽधिक इति कतकसंख्यया ज्ञायते ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽयोध्याकाण्डे पञ्चसप्ततितमः सर्गः ।  
+७५ ॥ तमिति । वसिष्ठः । भरतागमनं श्रुत्वागत इति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शिबिकाभिरिति । तस्य राज्ञः वृद्धैः परिवृता योषितः शिबिकाभिः यानैः  
+रथादिभिश्च नगरान्निर्ययुः
+
+प्रसज्यमिति । अग्निचितमग्निं प्राप्तं नृपं नृपसम्बन्धिनं तं पटमृत्विजः  
+ऋत्विक्सहितो भरतः स्त्रियश्च प्रसव्यं प्रदक्षिणं चक्रुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यानैःआन्दोलिकाद्यैः ॥ १७ ॥
+
+प्रसव्यंप्रदक्षिणम्। अग्निचितंअग्निं चितवन्तम्। अग्नौ चेःऽ इति भूते क्विप्, अश्वमेधान्तमहायज्ञकर्तारमिति यावत् ॥ १८ ॥
+
+अग्निचितंअग्निना व्याप्तमिति वा।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1046,6 +1627,15 @@ pile.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The voice of women, shrill and clear 
+As screaming curlews, smote the ear,
+
+As from a thousand voices rose 
+The shriek that tells of woman's woes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1089,6 +1679,17 @@ were heard like the sounds of female curlew birds.
 
 There was heard at that moment the wailing of thousands of afflicted women crying out piteously (_ārtānāṃ karuṇaṃ kāle krośantīnāṃ sahasraśaḥ_), like the shrill cry of female _krauñca_ birds (_krauñcīnām iva nārīṇāṃ ninādaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्रौञ्चीनामिव नारीणां निनादस्तत्र शुश्रुवे ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्रौञ्चीनामिति । तत्र तस्मिन्काले आर्तानामत एव करुणं क्रोशन्तीनां  
+क्रौञ्चीनां निनाद इव निनादः शुश्रुवे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1098,6 +1699,15 @@ There was heard at that moment the wailing of thousands of afflicted women cryin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then weeping, faint, with loud lament, 
+Down Sarjú's shelving bank they went.
+
+There standing on the river side 
+With Bharat, priest, and peer,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1142,6 +1752,41 @@ descended from their vehicles at the bank of Sarayu River.
 
 Then, weeping helplessly and lamenting again and again (_rudantyo vivaśā vilapya ca punaḥ punaḥ_), the noble women descended from their vehicles to the bank of the Sarayū (_yānebhyaḥ sarayū-tīram avaterur varāṅganāḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः अत्यार्तत्वाद्धेतोः रुदन्त्यः अत एव विवशाः कान्तिरहिताः  
+नृपाङ्गनाः पुनः पुनः विलप्य यानेभ्यः सरयूतीरमवतेरुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ततो रुदन्त्यो विवशाः विलप्य च पुनः पुनः।
+
+यानेभ्यः सरयूतीरं अवतेरु १र्वराङ्गनाः ॥ २० ॥
+
+कृत्वोदकं ते भरतेन सार्धं
+
+नृपाङ्गना मन्त्रिपुरोहिताश्च।
+
+पुरं प्रविश्याश्रुपरीतनेत्राः
+
+भूमौ दशाहं १व्यनयन्त दुःखम् ॥ २१ ॥
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये अयोध्याकाण्डे षट्सप्ततितमः सर्गः
+
+भूमौभूशयनाद्युपलक्षितब्रह्मचर्येण। दशाहंऽ इत्यत्यन्तसंयोगे द्वितीया, तावत्कालक्षपणीयमाशौचमित्यर्थः। ननु द्वादशाहेन भूपालः क्षत्त्रियः षोडशेऽहनिऽ इति स्मृतेः कथं दशाहेनाशौचात्ययः? सत्यम् क्षत्त्रियस्तु दशाहेन स्वकर्मनिरतः शुचिःऽ इति पराशरस्मृत्युक्तविशेषस्य स्वकर्मनिरतत्वस्य सत्वात् राजर्षेस्तस्य दशाहमात्रतो निवृत्तिराशौचस्य। कर(२१)मानः सर्गः ॥ २१ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायां अयोध्याकाण्डे षट्सप्ततितमः सर्गः
+
+पितृवनात् यानमारुह्य सरयूतीरमागताः यानेभ्यः अवतेरुः ॥
+
+१र्नृपाङ्गनाःङ।
+
+अत्र स्त्रीणां प्रेतप्रदक्षिणं उदकदानं च सूत्रान्तरोक्तं ज्ञेयम्गो।
+
+२व्यचरन्तङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1153,6 +1798,18 @@ Then, weeping helplessly and lamenting again and again (_rudantyo vivaśā vilap
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Their lips the women purified 
+With water fresh and clear.
+
+Returning to the royal town, 
+Their eyes with tear-drops filled,
+
+Ten days on earth they laid them down, 
+And wept till grief was stilled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1213,6 +1870,54 @@ great difficulty by sleeping on bare floor.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having offered the funerary water libation (_kṛtvodakam_) together with Bharata, the royal women, ministers, and family priests entered the city with eyes flooded with tears (_aśru-parīta-netrāḥ_) and passed ten days of mourning sleeping upon the bare ground (_bhūmau daśāhaṃ vyanayanta duḥkham_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रसव्यमिति । अग्निचितम् अग्निचयनं कृतवन्तं तं नृपम् । ऋत्विजः  
+स्त्रियश्च प्रसव्यं सव्यापसव्यं प्रदक्षिणमप्रदक्षिणं च चक्रुः । (पाठभेदः  
+। प्रसव्यम् अप्रदक्षिणम् इदं प्रदक्षिणस्याप्युपलक्षणम्)  
+भरतश्चेत्यर्थसिद्धम् । इदं चाग्निदानात्पूर्वं शिबिकास्थे प्रेते  
+क्रमस्याविवक्षितत्वादत्रोक्तं देशविशेषाचारो ऽयं वा
+
+कृत्वेति । ताश्च ते च ते । "पुमान् स्त्रिया" इत्येकशेषः । दशाहं  
+"कालाध्वनोरत्यन्तसंयोगे" इति द्वितीया । भूमौ शयाना इति शेषः ।  
+"कियल्लब्धाशना भूमौ स्वपेयुस्ते पृथक् पृथक्" इत्याशौचिनां पृथक्शयनं हि  
+विहितम् । दुःखमाशौचं व्यनयन्त अगमयन् । ननु षोडशाहेन (द्वादशाहेन) भूपाला  
+इति क्षत्ित्रयस्य (द्वादशाहा) षोडशाहाशौचसद्भावात् कथं दशाहमित्युच्यत  
+इतिचेत् ? सत्यम् "क्षत्ित्रयस्तु दशाहेन स्वकर्मनिरतः शुचिः"  
+इत्यादिविशेषशास्त्रानुसारेणोक्तमिति न दोषः । अत्र स्त्रीणां  
+प्रेतप्रदक्षिणमुदकदानं न सूत्रान्तरोक्तं ज्ञेयम् । तथा चितास्थस्य  
+प्रदक्षिणं च । अत एवाह बोधायनः "प्रदक्षिणमपि बान्धवाः कुर्वन्ति एवं  
+मार्गेपि चितामारोप्य चितायामेवेत्येके" इति । अत्र प्रेतेन सहाग्न्यानयनं  
+चितारोपणं समन्त्रकमग्निदानं प्रदक्षिणीकरणमुदकदानं दशाहमाशौचेन भूमौ  
+शयनमित्येतावन्मात्रं देशकुलसूत्रभेदेन और्ध्वदैहिकविशेष उक्त इति वा  
+प्रधानोक्तिः सर्वग्रहणार्थमिति वा ज्ञेयम्
+
+इत्यार्षे श्रीरामायणे आदिकाव्ये श्रीमदयोध्याकाण्डे षट्सप्ततितमः सर्गः ॥  
+७६ ॥
+
+इति श्रीगोविन्दराज० श्रीरामायणभूषणे पीताम्बराख्याने  
+अयोध्याकाण्डव्याख्याने षट्सप्ततितमः सर्गः ॥ ७६ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कृत्वेति । भूमौ शयाना इति शेषः । दुःखम् आशौचं व्यनयन्त अगमयन् । ननु क्षत्रस्य षोडशाहानीति क्षत्रियस्य षोडशाहाशौचसद्भावात् कथं दशाहमित्युच्यत इति चेत् ? सत्यम्, "क्षत्रियस्तु दशाहेन स्वकर्मनिरतः शुचिः" इत्यादिविशेषशास्त्रानुसारेणोक्तमिति न दोषः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्ररामायणतत्त्वदीपिकाख्यायां अयोध्याकाण्डव्याख्यायां षट्सप्ततितमः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कृत्वेति । भरतेन सार्धं नृपाङ्गनाः ते मन्त्रिपुरोहिताश्च उदकमुदकदानं  
+कृत्वा दशाहं दश दिनानि भूमौ दुःखं व्यनयन्त । न च "द्वादशाहेन भूमिपः"  
+इत्यादिवचनात् राज्ञां द्वादशाहेन शुद्धेः दशाहमिति विरुद्धमिति वाच्यं,  
+तादृशवचनानां शरीरदाहविषयत्वेनादोषात् । अत एव "क्षत्रियस्तु दशाहेन  
+स्वकर्मनिरतः शुचिः" इत्यादिवचनं सङ्गच्छते
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावयोध्याकाण्डे  
+षट्सप्ततितमः सर्गः
 </details>
 </details>
 

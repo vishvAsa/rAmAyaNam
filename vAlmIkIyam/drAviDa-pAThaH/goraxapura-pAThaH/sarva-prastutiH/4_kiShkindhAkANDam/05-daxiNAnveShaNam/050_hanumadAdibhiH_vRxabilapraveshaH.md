@@ -43,6 +43,12 @@ Joined by Tāra and Crown Prince Aṅgada, Hanumān and the foremost monkey chie
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Angad and Tára by his side, 
+Again rose Hanumántried
+</details>
+
 <details><summary>मूलम्</summary>
 
 सह ताराङ्गदाभ्यां तु सङ्गम्य हनुमान् कपिः ।  
@@ -88,6 +94,18 @@ and thick forests of Vindhya Range. [4-50-1]
 
 Having united (_saṅgamya_) with Tāra and Aṅgada, the monkey Hanumān searches (_vicinoti_) the caves (_guhāḥ_) and impenetrable thickets (_gahanāni_) of Mount Vindhya.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदन्वेषणमेवाह सहेत्यादिभिः । हनूमान् कपिस्ताराङ्गदाभ्यां सह सङ्गम्य  
+नगेन्द्रस्य विन्ध्यस्य विषमेषु दुर्गमेष्वित्यर्थः, महाप्रस्रवणेषु  
+तत्समीपेषु वर्तमानाः सिंहशार्दूलजुष्टाः गुहाः बहुगुहावत्यः गुहावनानि च  
+विचिनोति व्यचिनोत् । श्लोकद्वयमेकान्वयि ॥ ४।५०।१,२ ॥
+
+आसेदुरिति । तस्य उक्तस्य शैलस्य दक्षिणपश्चिमां नैऋ़त्यकोणस्थां कोटिं  
+शृङ्गमासेदुः तत्रैव शृङ्गे वसतां तेषां सः अमार्गणीयः कालः रात्रिसमयः  
+व्यत्यवर्तत व्यतीतो ऽभवत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -97,6 +115,15 @@ Having united (_saṅgamya_) with Tāra and Aṅgada, the monkey Hanumān search
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each mountain cavern, dark and deep, 
+And stony pass and wooded steep,
+
+The lion's and the tiger's home, 
+By rushing torrents white with foam.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -140,6 +167,23 @@ with lions and tigers, and even at the towering rapids. [4-50-2, 3a]
 
 [He searched] the caves frequented by lions and tigers (_siṃhaśārdūlajuṣṭāḥ_) on every side then, across the rugged precipices (_viṣameṣu_) and mighty cascades (_mahāprasravaṇeṣu_) of that king of mountains.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विषमेषु क्लेशजनकेषु ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ ऋक्षबिले स्वयम्प्रभादर्शनं पञ्चाशे सहेत्यादि । नगेन्द्रस्य  
+शार्दूलजुष्टेषु विषमेषु विषमप्रदेशु शिलाः महाप्रस्रवणेषु सरितश्च  
+विचिनोतिस्मेति पूर्वेणान्वयः ॥ ४।५०।१,२ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सिंहेति । नगेन्द्रस्य सिंहशार्दूलजुष्टेषु विषयेशषु शिलाश्च महाप्रस्रवणेषु सरितश्च विचिनोति स्मेति पूर्वेण सम्बन्धः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -149,6 +193,12 @@ with lions and tigers, and even at the towering rapids. [4-50-2, 3a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then with new ardour, south and west, 
+O'er Vindhya's height the search they pressed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -191,6 +241,20 @@ set by Sugreeva swiftly lapsed while they are overstaying thereat that Mt. Vindh
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 They reached (_āseduḥ_) the southwestern peak (_koṭiṃ dakṣiṇapaścimām_) of that mountain; while they dwelt right there, that appointed period of time (_sa kālaḥ_) passed away (_vyatyavartata_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दक्षिणपश्चिमां कोटिं नैरृत्यभागीयशृङ्गम् । स कालः सुग्रीवकल्पितः कालः । व्यत्यवर्तत व्यतिक्रान्तः ।
+
+स देशो नैरृत्यविन्ध्यकोटिप्रदेशः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आसेदुरिति । स कालः सुग्रीवकल्पितो मासरूपः व्यत्यवर्तत, व्यतीतप्राय इत्यर्थः । ऽमासः पूर्णो बिलस्थानाम्ऽ इत्युत्तरत्राङ्गदेनाभिधानात् । दक्षिणपश्चिमां दक्षिणपश्चिमयोरन्तरालम्, नैर्ऋतीमित्यर्थः ॥ ४।५०।३,४ ॥
+
+तत्र सङ्गम्येत्यध्याहार्यम् । वायुसुतः अन्योन्यस्याविदूरतः परस्परेण सङ्गम्य सर्वं पर्वतं विचिनोति स्मेति सम्बन्धः । समन्ततो वानरानविदूरे स्थापयित्वा सानुगह्वरादिविशिष्टं कृत्स्नं पर्वतं वायुसुतो महता वेगेन विचितवानित्यर्थः
 </details>
 </details>
 
@@ -241,6 +305,18 @@ caves and forests, yet Hanuma, the son of Air-god, searched everywhere on that m
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 For that vast region (_sa deśo mahān_), filled with caves and dense thickets (_guhāgahanavān_), was exceedingly difficult to search (_duranveṣyaḥ_); there the son of the Wind-god searched the entire mountain.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र वायुसुतः सर्वं विचिनोति स्म पर्वतम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । गुहागहनवान् स देशः यद्यपि दुरन्वेष्यस्तथापि वायुसुतो हनुमान्  
+विचिनोति स्म । अन्यकर्तृकविचयनस्यापि सत्त्वे ऽपि प्राधान्यात्  
+हनुमन्मात्रोक्तिः
 </details>
 </details>
 
@@ -331,6 +407,32 @@ by a demon called Maya. [4-50-5, 6, 7, 8a]
 
 **7:** Having searched the regions overspread with mountain ranges (_girijālāvṛtān deśān_) and exploring the southern quarter, they then beheld there a wide-open cavern (_vivṛtaṃ bilam_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परस्परेण रहिताः प्रत्येकमन्योन्यस्याविदूरतो भूत्वा हनूमत्काङ्गजादयश्च विचिन्वन्ति स्म ।
+
+विवृतमनावृतद्वारम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्रेति । सङ्गमय्येत्यध्याहार्यम् । वायुसुतः हनुमान् ।  
+अन्योन्यस्याविदूरतः परस्परेण सङ्गमय्य सर्वं पर्वतं विचिनोति स्मेति  
+सम्बन्धः
+
+गज इत्यादि । चकाराद्धनूमांश्च । गजादयः गिरिजालावृतान् देशान्मार्गित्वा  
+ततो दक्षिणां दिशं विचिन्वन्तः तत्र विवृतं विस्तृतं बिलं ददृशुरिति  
+सम्बन्धः ॥ ४।५०।६,७ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अन्वेषणप्रकारमाह परस्परेणेति । अन्योन्यस्य अविदूरतः समीपे एव स्थिताः  
+परस्परेण रहिताः साहाय्यहीनाः गजादयः दक्षिणां दिशं विचिन्वन्तः सन्तः  
+ततस्तान् प्रसिद्धान् गिरिजालावृतान् पर्वतसमूहाच्छादितान् देशान्मर्गित्वा  
+तत्र देशे विवृतमनाच्छादितद्वारं बिलं ददृशुः । श्लोकत्रयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -383,6 +485,23 @@ they are they beheld that capacious cavity which is enwrapped in climbers and tr
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 the hard-to-access [cavern] named Ṛkṣabila (_durgam ṛkṣabilaṃ nāma_), guarded by a Dānava (_dānavenābhirakṣitam_); overcome by hunger and thirst (_kṣutpipāsāparītāḥ_), exhausted, and longing for water (_salilārthinaḥ_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दुर्गं दुर्गमम् । दानवेन मयेन ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दुर्गमित्यादिसार्द्धश्लोकमेकं वाक्यम् । दुर्गं दुर्गमं दानवेन मयेन बिलस्य विशिष्टतां द्योतयितुं ददृशुरिति पुनरभिधानम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दुर्गमिति । दानवेनाभिरक्षितमत एव दुर्गं दुर्गमं लतावृक्षैरवकीर्णम्  
+ऋक्षबिलं नाम महाबिलं क्षुत्पिपासापरीताः अत एव श्रान्ताः खिन्ना अत एव  
+सलिलार्थिनः वानराः ददृशुः । सार्धश्लोक एकान्वयी
 </details>
 </details>
 
@@ -444,6 +563,17 @@ the dapples of lotuses' pollen. [4-50-9b, 10a]
 
 they beheld that great cavern overgrown with creepers and trees (_avakīrṇaṃ latāvṛkṣaiḥ_); and from there curlews (_krauñcāḥ_), swans (_haṃsāḥ_), and cranes (_sārasāḥ_) were emerging (_niṣkraman_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्र ततः । निष्क्रमन्निरक्रामन् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्रेति । तत्र तस्मात् बिलात् पद्मरेणुभिः रक्ताङ्गाः जलार्द्राः  
+क्रौञ्चादयः निष्क्रमन् निरक्रमन् । अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -454,6 +584,12 @@ they beheld that great cavern overgrown with creepers and trees (_avakīrṇaṃ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The day prescribed was near and they 
+Still wandered on their weary way.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -521,6 +657,27 @@ and great mighty fly-jumpers have neared it, rejoicing for the availability of w
 
 **11:** the foremost monkeys became agitated in mind with wonder (_vismayavyagramanasaḥ_); conceiving both hope and apprehension (_saṃjātapariśaṅkāḥ_), those best of leapers [approached] that cavern.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुगन्धि, बिलान्तर्वर्त्स्यमाणदिव्यगन्धपुष्पसंबद्धवातसङ्गात् ।
+
+संजातपरिशङ्काः संजातजलसंभावनाः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सञ्जातपरिशङ्का इत्यादिश्लोकद्वयमेकं वाक्यम् । सञ्जातपरिशङ्काः इदमेव रावणस्थानमिति सञ्जाताः परिशङ्का ऊहा येषां ते तथोक्ताः ॥ ४।५०।११,१२ ॥
+
+कान्तारवनकोविदः कान्तारे दुर्गमार्गे वने च कोविदः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततो दर्शनानन्तरं सुगन्धि वक्ष्यमाणपुष्पितदिव्यतरुवायुसंबन्धात्  
+शोभनगन्धयुक्तं तद्बिलमासाद्य प्राप्य वानरर्षभाः विस्मयव्यग्रमनसः  
+अपूर्वदर्शनजनितविस्मयहेतुकचञ्चलचित्ता बभुवुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -580,6 +737,24 @@ impermeable from anywhere. [4-50-12b, 13a]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Rejoicing (_saṃhṛṣṭāḥ_), radiant and of mighty strength, they drew near [that cavern], which teemed with manifold creatures (_nānāsattvasamākīrṇam_) and resembled the abode of the lord of Daityas (_daityendranilayopamam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सञ्जातपरिशङ्काः किमिदं पातालम् उतान्यन्मायामयमिति सन्दिहानाः ।  
+असंहृष्टाः सन्तः अभ्यपद्यन्नभ्यपद्यन्त । नानेतिश्लोको बिलविशेषणम् ॥  
+४।५०।११,१२ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+संजातेति । संजाता शङ्का जलविषयकतर्को येषां ते अत एव संहृष्टाः  
+प्लवगोत्तमाः नानासत्त्वसमाकीर्णम् अतिघोरं भयावहमित्यर्थः, दुर्दर्शं  
+द्रष्टुमशक्यं दुर्विगाह्यं बिलम् अभ्यपद्यन्त । अर्धचतुष्टयमेकान्वयि ॥  
+४।५०।११,१२ ॥
+
+तत इति । कान्तारवनकोविदो दुर्गमारण्याभिज्ञाता हनुमान् घोरान् वानरान्  
+अब्रवीत्
 </details>
 </details>
 
@@ -645,6 +820,27 @@ Vanara-s. [4-50-13b, 14a]
 
 [That cavern] seemed hard to behold (_durdarśam iva_), dreadful (_ghoram_), and utterly impenetrable (_durvigāhyaṃ ca sarvaśaḥ_). Then Hanumān, son of the Wind-god, resembling a mountain peak (_parvatakūṭābhaḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१७ ॥ तस्य रजतपर्वतस्य ।  
+१८ ॥ दृष्टिगतं दृष्टिगोचरम् । अध्यारोहन्त । अवारोहन्तेत्यर्थः ।  
+२१ ॥ आदितस्तावद्विन्ध्यं विचेरुः । अन्वेषणायेति शेषः । तावच्छब्दो वाक्यालंकारे ।  
+२२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्ड एकोनपञ्चाशः सर्गः ।  
+४९ ॥ सहेति ।
+
+कान्तारवनकोविदसतप्रवेशादौ समर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कान्तारे दुर्गमार्गे वने कोविदः समर्थः ।  
+कान्तारवनकोविदः कान्तारे दुर्गमार्गे वने च कोविदः ।
+
+रामानु०–तत पर्वतकूटाभो हनुमान् पवनात्मज इति पाठः ।  
+गिरिजालावृतान् देशान् दक्षिणां दिशम्, ताद्दशदेशरूपां दक्षिणां दिशमित्यर्थः ।  
+दक्षिणां दिशं दक्षिणस्यां दिशीत्यर्थः ॥ १४–१६ ॥ इत्युक्ते इति पाठे-इत्युक्ते सति सर्वे हरयः तद्बिलं विविशुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -654,6 +850,15 @@ Vanara-s. [4-50-13b, 14a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They reached the southern land beset 
+With woody mountains like a net.
+
+At length a mighty cave they spied 
+That opened in a mountain's side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -698,6 +903,17 @@ with meshes of mountains, and we are overly fatigued, but Maithili is unnoticed.
 
 skilled in impenetrable forests (_kāntāravanakovidaḥ_), spoke to the formidable monkeys: “Having searched the mountain-ringed regions and the southern quarter,
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दक्षिणां दिशं दक्षिणस्यां दिशीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह गिरीति । दक्षिणां दिशं प्राप्य गिरिजालावृतान् देशान्  
+मार्गित्वा परिश्रान्ता वयं मैथिलीं न पश्यामः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -709,6 +925,18 @@ skilled in impenetrable forests (_kāntāravanakovidaḥ_), spoke to the formida
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where many a verdant creeper grew 
+And o'er the mouth its tendrils threw.
+
+Thence issued crane, and swan, and drake, 
+And trooping birds that love the lake.
+
+The Vánarsed within to cool 
+Their fevered lips in spring or pool.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -770,6 +998,22 @@ to all monkeys. [4-50-15b, 16, 17a]
 
 **16:** and water-drenched _cakravāka_ birds are flying forth (_niṣpatanti sma_) on all sides. Surely (_nūnam_) there is here a well (_kūpaḥ_) or else a deep pool (_hradaḥ_) containing water;
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नूनमिति । अस्तीति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अस्मादिति । जलार्द्राः हंसादयः अस्मात् बिलात् निष्पतन्ति तथा बिलद्वारि  
+स्निग्धाः पादपास्तिष्ठन्ति अतः सलिलवान् कूपो वा यदि वा अथवा हृदो ऽस्तीति  
+शेषः, नूनं निश्चितमेतत् । अर्धचतुष्टयमेकान्वयि ॥ ४।५०।१५,१६ ॥
+
+इतीति । इति अनेन प्रकारेण उक्ताः हनुमता बोधिताः सर्वे हरयः अचन्द्रसूर्यं  
+चन्द्रसूर्यादिरहितम् अत एव तिमिरावृतम् अत एव रोमहर्षणं भयजनकत्वेन  
+रोमोद्गमकारकं तद्बिलं विविशुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -824,6 +1068,27 @@ cavity and found it as a sunless or moonless cavity, enfolded in hair-raising da
 
 moreover, these trees at the cavern entrance (_biladvāre_) stand glossy and verdant (_snigdhāḥ_).” Thus addressed, they all entered (_viviśuḥ_) that darkness-shrouded (_timirāvṛtam_) cavern.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्युक्ताः । हनूमतेति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+इत्युक्त्वेति । हनुमदुक्तप्रकारेण सर्वैरप्युक्त्वा विविशुः । तिमिरावृतं दहशुश्च । अचन्द्रसूर्यं चन्द्रसूर्यकिरणरहितम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्युक्त्वेति । हनुमदुक्तप्रकारेण सर्वे ऽप्युक्त्वा विविशुः । तिमिरावृतं  
+ददृशुश्च । अचन्द्रश्च । अचन्द्रसूर्यं चन्द्रसूर्यकिरणरहितम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इत्युक्त इति पाठे इत्युक्ते सति सर्वे हरयः तद्बिलं विविशुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -833,6 +1098,12 @@ moreover, these trees at the cavern entrance (_biladvāre_) stand glossy and ver
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Vast was the cavern dark and dread, 
+Where not a ray of light was shed;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -877,6 +1148,28 @@ exiting therefrom, and entered that cavity which is enshrouded in obscurity. [4-
 
 Having observed lions and various beasts and birds [emerging] from it, the monkeys beheld [that cavern] devoid of moon and sun (_acandrasūryam_) and bristling the hair with terror (_romaharṣaṇam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निशाम्यावलोक्य ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तस्मान्निर्गच्छतः सिंहान् तांस्तान् नानाप्रकारान् मृगपक्षिणश्च ।  
+हरिशार्दूलाः तस्माद्बिलात् निर्गच्छतः सिंहादीन् निशाम्य दृष्ट्वा तद्बिलं प्रविष्टा इति योजना ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+हरिशार्दूलाः तस्मात् बिलात् निर्गच्छतः सिंहादीन् निशाम्य दृष्ट्वा तद्बिलं प्रविष्टा इति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निशाम्येति । तस्मात् बिलात् निर्गच्छत इति शेषः । सिंहादीन् निशाम्य  
+अवलोक्य हरिशार्दूलाः तिमिरसंवृतं बिलं प्रविष्टाः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -894,6 +1187,12 @@ Linking arms in the terrifying darkness, the famished and desperate monkeys pres
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Yet not the more their eyesight failed, 
+Their courage sank or valour quailed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -945,6 +1244,33 @@ eyesight is actuated even in darkness. [4-50-19, 20a]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Once those tiger-like monkeys had entered (_praviṣṭāḥ_) the darkness-enveloped cavern (_bilaṃ timirasaṃvṛtam_), neither their sight (_dṛṣṭiḥ_) nor their valor nor their prowess faltered (_na sajjate_);
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न सज्जते न प्रतिबध्यते । तेजः प्रभावः । अन्ये तु-तेषां दृष्टिर्न सज्जते । तत्रत्यपदार्थेष्विति शेषः । तिमिरावृतत्वात, अतएव तेजः पराक्रमयोरपि कुण्ठितगमनम् । यद्यपि वायोरिव गतिस्तथापि यतो दृष्टिस्तमसि प्रतिबद्ध वर्तते, अतो वेगेन परस्परहस्तग्रहणपूर्वकं प्रविष्टा इत्यर्थः । अतएव ऽगृह्य हस्तैः परस्परम्ऽ इत्यग्रे हनुमदुक्तिरित्याहुः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वर्तते अयत्नपूर्वं प्रवर्तत इत्यर्थः ।  
+कथमन्धकारावृतबिलप्रवेशा इत्याह–न तेषामिति । तेजः प्रभावः, तेजआदि
+
+उतान्यन्मायामयमिति सन्दिहानाः । असंहृष्टाः सन्तः अभ्यपद्यन्नभ्यपद्यन्त । नानेति श्लोको बिलाविशेषणम् ।  
+रामानु०–तेजः द्वयमेकं वाक्यम् । सञ्जातपरिशङ्काः इदमेव रावणस्थानमिति सञ्जाता परिशङ्का ऊहा येषां ते तथोक्ताः ।  
+प्रकाशं निस्तमस्कम् ।  
+त इति । प्रकाशं तिमिररहितं देशं दूरात् दहशुरित्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कथमन्धकारावृतबिलप्रवेश इत्यत्राह न तेषामिति । तेजः प्रभावः, तेज आदि तद्बिलस्थतमसि न प्रवर्तत इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । तेषां वानराणां दृष्टिप्रभृति न सज्जते निरुध्यते । अत एव तेषां  
+दृष्टिस्तमसि वर्तते वायोरिव गतिश्च
 </details>
 </details>
 
@@ -1001,6 +1327,17 @@ beheld a best place that is luminous, as well as lovely. [4-50-20b, 21a]
 
 their movement (_gatiḥ_) and their vision in the darkness operated like that of the wind (_vāyor iva_). Having entered that cavern with speed (_vegena_), those elephant-like monkeys
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त इति । प्रकाशं तिमिररहितं देशं दूराद्ददृशुरित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । प्रविष्टास्ते कपिकुञ्जराः प्रकाशं शोभितम् अभिरामं सुखप्रदं देशं  
+ददृशुः दुरतो ऽवलुलोकिरे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1010,6 +1347,12 @@ their movement (_gatiḥ_) and their vision in the darkness operated like that o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On through the gloom the Vánarssed 
+With hunger, thirst, and toil distressed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1052,6 +1395,30 @@ an interstice of yojana distance, hand in hand lest one may miss the other. [4-5
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 beheld a radiant (_prakāśam_), delightful, and supreme region. Then, inside that dreadful cavern crowded with manifold trees (_nānāpādapasaṃkule_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्योन्यं संपरिष्वज्य । तिमिरदेशविनिर्गमसंतोषवशादिति शेषः । यद्वान्योन्यं हस्तावलम्बनं कृत्वा । हस्तेन परस्परस्योरआदिसम्यग्घृत्वेति यावत् । पूर्वोक्तस्यैव विस्तरः । नष्टसंज्ञास्तृषावशात, तदाह-तृषिता इति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+संग्रहेणोक्तं प्रपञ्चयति-ततस्तस्मिन्नित्यादि । अन्योन्यं सम्परिष्वज्य हस्ता वलम्बनं कृत्वा ।  
+एवं सङ्ग्रहेणोक्त्वा सप्रपञ्चमाह-ततस्तस्मिन्नित्यादिना । अन्योन्यं सम्परिष्वज्य अन्योन्यं हस्तावलम्बनं कृत्वा ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवं सङ्ग्रहेणोक्त्वा सप्रपञ्चमाह ततस्तस्मिन्नित्यादिना । अन्योन्यं सम्परिष्वज्य अन्योन्यं हस्तावलम्बनं कृत्वा ॥ ४।५०।२१,२२ ॥
+
+आलोकं प्रकाशवन्तं देशम् । "आलोकौ दर्शनोद्द्योतौ " इत्यमरः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततस्तद्देशावलोकनानन्तरम् अन्योन्यं संपरिष्वज्य  
+तद्देशावलोकनजनितानन्देनालिङ्ग्य तस्मिन् भीमे बिले योजनमन्तरं देशं जग्मुः
 </details>
 </details>
 
@@ -1107,6 +1474,18 @@ cavity for a good while. [4-50-22b, 23a]
 
 clasping one another tightly (_anyonyaṃ sampariṣvajya_), they travelled a distance of one _yojana_ (_yojanam antaram_). With their senses bewildered (_naṣṭasaṃjñāḥ_), parched with thirst, confused, and seeking water,
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+परिपेतुःजग्मुः । कंचित्कालमित्यत्यन्तसंयोगे द्वितीया ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । तृषिताः पिपासावन्तः अत एव सलिलार्थिनः अत एव नष्टसंज्ञाः  
+तल्लाभाभावहेतुकविवेकरहिताः अत एव संभ्रान्ताः चञ्चलचित्तास्ते वानराः  
+तस्मिन् बिले परिपेतुः अत एव कंचित्कालमतन्द्रिता अभवन्निति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1116,6 +1495,12 @@ clasping one another tightly (_anyonyaṃ sampariṣvajya_), they travelled a di
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Poor helpless wanderers, sad, forlorn, 
+With wasted faces wan and worn.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1161,6 +1546,23 @@ those brave ones are despaired of their life, just then they perceived a lumines
 
 they wandered about (_paripetuḥ_) in that cavern for some time unwearied (_atandritāḥ_). Emaciated (_kṛśāḥ_), downcast of face (_dīnavadanāḥ_), and utterly exhausted, those leapers,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आलोकमेव ददृशुः, न तु जलम् । जीविते निराशा यदा बभूवुस्तदोच्यमानलक्षणं देशमागम्य काञ्चनान्वृक्षांश्च ददृशुः । यद्वा जीविते निराशा बभूवुस्तदा भगवत्कृपयालोकं ददृशुरुच्यमानविशेषणे देशे काञ्चनान्वृक्षान्ददृशुः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आलोकं प्रकाशम् ॥ २३-२५ ॥ आपीडैः शेखरैः लताभिश्च, उपशोभितानिति शेषः । हेमाभरणभूषितान् फलितहेमाभरणान् । पादपांश्च लस्थतमसि न प्रवर्तत इत्यर्थः ।  
+आलोकं प्रकाश वन्तं देशम् । "आलोकौ दर्शनोद्द्योतौ" इत्यमरः ॥ २३-२५ ॥ स्तबकैरिति श्लोक द्वयमेकं वाक्यम् । आपीडैः शेखरैः । हेमाभरणभूषितान् फलितहेमाभरणान् । हिरण्म यान् रजतमयान् स्तबकादिभिश्च युतान् पादपान् ददृशुरिति पूर्वेण सम्बन्धः२६ ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । परिश्रान्तास्तथा जीविते निराशाः प्लवङ्गमाः आलोकं प्रकाशितदेशं  
+ददृशुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1170,6 +1572,15 @@ they wandered about (_paripetuḥ_) in that cavern for some time unwearied (_ata
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+At length, when life seemed lost for aye, 
+They saw a splendour as of day,
+
+A wondrous forest, fair and bright, 
+Where golden trees shot flamy light.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1194,6 +1605,26 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 those heroes, when they had lost all hope of life (_nirāśā jīvite yadā_), beheld a gleam of light (_ālokam_); then, reaching that gentle region, a darkness-free forest (_vitimiraṃ vanam_), [they marveled].
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रभावः । "तेजः प्रभावे दीप्तौ च" इति विश्वः ।  
+नीलवैडूर्येत्यादि श्लोकद्वयम् एकान्वयम् । उक्तविशेषणविशिष्टाः पद्मिनीः उक्तविशेषणयुक्ता नलिनीश्च ददृशु रित्यन्वयः । अतो न पुनरुक्तिः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । सौम्याः वानरास्ततस्तिमिरावृतदेशात् वितिमिरं तं प्रकाशदेशमागम्य  
+वितिमिरं वनं ददृशुरित्युत्तरेणान्वयः
+
+दर्शनप्रकारमाह ददृशुरिति । काञ्चनान् सुवर्णमयान् अत एव  
+दीप्तवैश्वानरप्रभान् प्रदीप्ताग्निसदृशान् सालादीन् चित्रैरनेकविधैः  
+काञ्चनैः अत एव रक्तैः स्तबकैः गुच्छैः किसलयैः पत्रैश्च आपीडैः  
+अत्युन्नतोर्ध्वभागैश्च लताभिश्च युक्तान् हिरण्मयान् पादपान्  
+तद्भिन्नवृक्षांश्च पतगैः पक्षिभिर्वृताः पद्मिनीश्च बालार्कसंन्निभैः  
+काञ्चनैर्वृक्षैः जातरूपमयैर्मत्स्यैश्च महद्भिः पङ्कजैश्च वृताः  
+प्रसन्नसलिलायुताः नलिनीः सरसीश्च ददृशुः । सार्धश्लोकपञ्चकमेकान्वयि
 </details>
 </details>
 
@@ -1267,6 +1698,26 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 _campakas_, _nāgavṛkṣas_, and blossoming _karṇikāras_—adorned with variegated golden clusters (_stabakaiḥ kāñcanaiś citraiḥ_) and red tender shoots (_raktaiḥ kisalayaiḥ_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आपीडैः स्तबकशेखरैर्लताभिश्च संयुक्तान्पादपान्ददृशुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आपीडैः शेखरैः लताभिश्च, उपशोभितानिति शेषः । हेमाभरणभूषितान्
+
+फलितहेमाभरणान् । पादपांश्च हिरण्मयान् रजतमयांश्च वृक्षान् ॥ ४।५०।२६,२७  
+॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्तबकैरिति श्लोकद्वयमेकं वाक्यम् । आपीडैः शेखरैः हेमाभरणभूषितान् फलितहेमाभरणान् हिरण्यमयान् रजतमयान् स्तबकादिभिश्च युतान् ददृशुरिति पूर्वेण सम्बन्धः ॥ ४।५०।२६,२७ ॥
+
+नीलवैडूर्येत्यादिश्लोकद्वयमेकं वाक्यम् । पतगावृताः बालार्कसन्निभेर्महद्भिः काञ्चनैः काञ्चनमयैः पद्मैः वृताः । नीलवैडूर्यवर्णाः पद्मिनीः सकच्छपैः जातरूपमयैर्मत्स्यैर्वृताः । प्रसन्नसलिलावृताः नलिनीश्च ददृशुरिति योजना
 </details>
 </details>
 
@@ -1403,6 +1854,20 @@ and burly fishes that are golden. [4-50-29b, 30a]
 
 **29:** ringed by great golden trees resembling the young sun (_bālārkasaṃnibhaiḥ_), along with great fishes made of gold (_jātarūpamayair matsyaiḥ_) and great lotuses;
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पद्मिनीः पद्मलताः ।
+
+पद्मादियुता नलिनीः सरांसि च ददृशुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नीलवैडूर्येत्यादिश्लोकद्वयमेकान्वयम् । उक्तविशेषणविशिष्टाः पद्मिनीः  
+उक्तविशेषणयुक्ता नलिनीश्च ददृशुरित्यन्वयः । अतो न पुनरुक्तिः ॥  
+४।५०।२८,२९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1422,6 +1887,21 @@ The monkeys marvel at multi-storied mansions with golden lattices and pearl-nett
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And lotus-covered pools were there 
+With pleasant waters fresh and fair,
+
+And streams their rippling currents rolled 
+By seats of silver and of gold.
+
+Fair houses reared their stately height 
+Of burnished gold and lazulite,
+
+And glorious was the lustre thrown 
+Through lattices of precious stone.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1481,6 +1961,36 @@ pearls. [4-50-30b-32a]
 
 **31:** [There were mansions] having windows of refined gold (_tapanīyagavākṣāṇi_), covered with networks of pearls (_muktājālāvṛtāni_), with stories of gold and silver (_haimarājatabhaumāni_), and set with cat&#x27;s-eye gems (_vaidūryamaṇimanti_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुक्ताजालैर्मुक्ताखचितजालै-
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+काञ्चनानीत्यादि । हैमराजत भौमानीति शेषः । गृहमुख्यविशेषणं वा ॥ ३० - ३६ ॥ रामानु०—हैमराजतभौमानि हेमराजतमयभूप्रदेशानि ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+काञ्चनानीति । काञ्चनानि राजतानि च विमानानि तपनीयाः गवाक्षाः वातायनाः  
+येषु तानि मुक्ताजालैः मुक्तारचितकुड्यगतजालविशेषैरावृतानि हैमराजतभौमानि  
+हेमादिमयानि वैदूर्यमणिवन्ति वैदूर्यमणिविशिष्टानि सर्वशो गृहमुख्यानि हरयो  
+ददृशुः । श्लोकद्वयमेकान्वयि ॥ ४।५०।३१,३२ ॥
+
+पुष्पितानिति । पुष्पितान् पुष्पविशिष्टान् फलिनः फलविशिष्टान् मणिसंनिभान्  
+वृक्षान् काञ्चनभ्रमरान् स्वर्णमयचूडाविशिष्टमधुपांश्च मधूनि च  
+मणिकाञ्चनचित्राणि विशालानि विस्तीर्णानि शयनानि आसनानि च ददृशुः ।  
+श्लोकद्वयमेकान्वयि ॥ ४।५०।३३,३४ ॥
+
+हैमेति । बिले तत्र तत्र प्रतिप्रदेशे विचिन्वन्तो वानराः हैमादीनां  
+भाजनानां राशयो राशीन् अगरूणां चन्दनानां च सञ्चयान् शूचीनि पवित्राणि  
+अभ्यवहाराणि भक्षणीयानि मूलानि फलानि च महार्हाणि बहुमूल्यानि यानानि  
+शिबिकादीनि च रसवन्ति मधुराणि मधूनि च अम्बराणां वस्त्राणां सञ्चयांश्च  
+चित्राणां कम्बलानाम् अजिनानां सञ्चयान् काञ्चित् स्त्रियं च ददृशुः ।  
+सार्धश्लोकचतुष्टमेकान्वयि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1508,6 +2018,27 @@ Searching further amid heaps of rugs, deerskins, and blazing gold, the monkeys b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And there were flowers and fruit on stems 
+Of coral decked with rarest gems,
+
+And emerald leaves on silver trees, 
+And honeycomb and golden bees.
+
+Then as the Vánarser drew, 
+A holy woman met their view.
+
+Around her form was duly tied 
+A garment of the blackdeer's hide.
+
+Pure votaress she shone with light 
+Of fervent zeal and holy rite.
+
+Then Hanumánre the rest 
+With reverent words the dame addressed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1657,6 +2188,33 @@ glowing with the glow of ritual fire. [4-50-37b, 38a]
 
 **37:** [And they beheld] heaps of variegated blankets (_kambalānāṃ ca citrāṇām_) and deerskins (_ajinānām_), and set down here and there, blazing with the radiance of fire (_vaiśvānaraprabhān_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पातालम् ।  
+२२ ॥ परिपेतुरिति । अधोमार्गावलम्बनानन्धकारे गताः ।
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे पञ्चाशः सर्गः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मणिकाञ्चनचित्राणि शयनान्यासनानि चेत्यतः परम्महार्हाणि च पानानि मधूनि रसवन्ति च । दिव्यानामम्बराणां च महार्हाणां च संचयान् । कम्बलानां च चित्राणामजिनानां च संचयान् । तत्र तत्र च विन्यस्तान् दीप्तान् वैश्वानरप्रभान् । ददृशुर्वानगाः शुभ्रान् जातरूपस्य संचयान् । इत्येष पाठक्रमः ।
+
+नीलवैडूर्येत्यादि श्लोकद्वयमेकं वाक्यम् । पतगावृताः बालार्कसन्निभैर्महर्द्धिः काञ्चनैः काञ्चनमयैः पद्मैः वृताः । नीलवैडूर्यवर्णाः पद्मिनीः सकच्छपैः जात रूपमयैर्मत्स्यैर्वृताः । प्रसन्नसलिलावृताः नलिनीश्च ददृशुरिति योजना ॥ २८–३१ ॥ पुष्पितानिति । मधूनि पुष्पाणि । “मधु मद्ये पुष्परसे” इत्यमरः ॥ ३२–३४ ॥ पानानि
+
+हिरण्मयान् रजतमयांश्च वृक्षान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र तत्र च विन्यस्तान् दीप्तान्वैश्वानरप्रभान् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पुष्पितानिति । मधूनि पुष्परसाः "मधु मद्ये पुष्परसे" इत्यमरः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1670,6 +2228,12 @@ glowing with the glow of ritual fire. [4-50-37b, 38a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Who art thou? say: and who is lord 
+Of this vast cave with treasures stored?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1762,6 +2326,38 @@ Hanuma asked her, "Who are you? Whose cavity is this, either? [4-50-40b, 40c]
 **39:** the valiant monkeys beheld not far off (_adūrataḥ_) a certain woman (_striyaṃ kāṃcit_); and there they beheld her clad in bark-cloth and black antelope skin (_cīrakṛṣṇājināmbarām_),
 
 **40:** a female ascetic (_tāpasīm_) of regulated diet (_niyatāhārām_), blazing as it were with ascetic splendor (_jvalantīm iva tejasā_). Astonished (_vismitāḥ_), the monkeys stood still (_vyavatiṣṭhanta_) there on all sides, and Hanumān asked there: “Who art thou, and whose is this cavern?”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र तत्र विचिन्वन्तो बिले तस्मिन्महाबलाः ।
+
+विस्मिता हरयस्तत्र व्यवातिष्ठन्त सर्वशः ।
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने पञ्चाशः सर्गः ॥ ५० ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तामिति । सन्त्रस्ताः तदीयातिरिक्ततेजोदर्शनेनेति भावः ॥ ४।५०।३९,४० ॥
+
+तत इति । वदस्व वद
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां पञ्चाशस्सर्गः । ५० ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । चीरकृत्स्नाजिनाम्बरां तेजसा ज्वलन्तीमिव तापसीं दृष्ट्वा  
+भृशसंत्रस्ताः विस्मिताश्च सर्वे हरयः सर्वशः सर्वस्थलेषु व्यवतिष्ठन्त  
+व्यवातिष्ठन्त । सार्धश्लोक एकान्वयी ॥ ४।५०।३९,४० ॥
+
+तत इति । ततो तापसीदर्शनानन्तरं कृताञ्जलिर्हनुमान् वृद्धां तां  
+तापसीमभिवन्द्य त्वं का भवनादीनि च कस्य इति त्वं वदस्व इति पप्रच्छ
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ किष्किन्धाकाण्डे  
+पञ्चाशत्तमः सर्गः
 </details>
 </details>
 

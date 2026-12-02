@@ -84,6 +84,16 @@ _________________
 
 “O Saumitri, these two sons of yours, Aṅgada and Candraketu (_imau kumārau ... aṅgadaś candraketuś ca_), are learned in dharma (_dharmaviśāradau_) and of steadfast valor for the task of kingship (_rājyārthe dṛḍhavikramau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हे सौमित्रे, तवेमौ कुमारौ राज्यार्थे राज्यरक्षणविषये दृढविक्रमौ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राज्यार्थे राज्यरक्षाविषये ॥ २-३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -114,6 +124,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “I shall consecrate them both in kingship (_imau rājye ’bhiṣekṣyāmi_); let a suitable country be sought out (_deśaḥ sādhu vidhīyatām_)—one that is delightful and uncrowded (_ramaṇīyo hy asambādhaḥ_), where these two bowmen may take joy (_rametāṃ yatra dhanvinau_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अत इमौ राज्येऽभिषेक्ष्यामि । यत्रेमौ रमेतां तादृशो देशः साधु विधीयतां निरीक्ष्यताम् ।
 </details>
 </details>
 
@@ -146,6 +161,16 @@ _________________
 
 “Let such a country be looked out, O gentle one (_sa deśo dṛśyatāṃ saumya_), where no king would suffer injury (_na rājño yatra pīḍā syāt_) and no hermitages would face destruction (_nāśramāṇāṃ vināśanam_), so that we incur no fault (_nāparādhyāmahe yathā_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नापराध्यामहे । यथाकस्यापि भूतस्येति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नापराध्यामहे । कस्यापि भूतस्येतिशेषः ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -177,6 +202,11 @@ _________________
 
 When Rāma had spoken thus (_tathoktavati rāme tu_), Bharata indeed replied (_bharataḥ pratyuvāca ha_): “There is this Kārupatha country (_ayaṃ kārupatho deśaḥ_), delightful and free from all blight (_ramaṇīyo nirāmayaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कारुपथः कारुपथाख्यः पाश्चात्यदेशविशेषः ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -207,6 +237,16 @@ When Rāma had spoken thus (_tathoktavati rāme tu_), Bharata indeed replied (_b
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Let a city be founded there for the great-souled Aṅgada (_niveśyatāṃ tatra puram aṅgadasya mahātmanaḥ_), and for Candraketu the exceedingly fair and wholesome city of Candrakānta (_candraketoḥ suruciraṃ candrakāntaṃ nirāmayam_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्र देशेऽङ्गदस्य पुरमङ्गदीयेत्याख्यं निवेश्यताम् । चन्द्रकेतोश्चन्द्रकान्ताख्यं पुरं निवेश्यताम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र देशे अङ्गदस्य पुरं अङ्गदीयाख्यं निवेश्यतां चन्द्रकेतोः चन्द्रकान्ताख्यम् ॥ ६-८ ॥
 </details>
 </details>
 
@@ -247,6 +287,11 @@ Accepting Bharata’s counsel, Rāma brings Kārupatha under sway, builds the we
 
 Rāghava accepted those words spoken by Bharata (_tad vākyaṃ bharatenoktaṃ pratijagrāha rāghavaḥ_), and having brought that country under control (_taṃ ca kṛtvā vaśe deśam_), he founded a city there for Aṅgada (_aṅgadasya nyaveśayat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वशे कृत्वा लक्ष्मणभरताभ्यां वशे कारयित्वाङ्गदस्य पुरीं न्यवेशयत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -277,6 +322,11 @@ Rāghava accepted those words spoken by Bharata (_tad vākyaṃ bharatenoktaṃ 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The lovely city of Aṅgadīyā was founded for Aṅgada (_aṅgadīyā purī ramyāpy aṅgadasya niveśitā_), charming and well-fortified (_ramaṇīyā suguptā ca_), by Rāma of unwearied deeds (_rāmeṇākliṣṭakarmaṇā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्र देशेऽङ्गदस्य पुरी रामेण निवेशिता । लक्ष्मणद्वारेति शेषः ।
 </details>
 </details>
 
@@ -309,6 +359,16 @@ The lovely city of Aṅgadīyā was founded for Aṅgada (_aṅgadīyā purī ra
 
 And for Candraketu, the stalwart prince (_candraketoś ca mallasya_), a city renowned as Candrakāntā (_candrakānteti vikhyātā_), divine as a city of heaven (_divyā svargapurī yathā_), was founded in Mallabhūmi (_mallabhūmyāṃ niveśitā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मल्लस्य दृढाङ्गस्य चन्द्रकेतोर्मल्लभूम्यां तदाख्ये औत्तरे । अस्यैव चन्द्रकान्तेति नामान्तरम् । तत्र चन्द्रकान्ताख्या पुरी निवेशिता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मल्लस्य श्रेष्ठस्य । मल्लभूम्यां मल्लदेशे उत्तरे ॥ ९-१३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -339,6 +399,11 @@ And for Candraketu, the stalwart prince (_candraketoś ca mallasya_), a city ren
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon Rāma, Lakṣmaṇa, and Bharata likewise (_rāmaḥ ... lakṣmaṇo bharatas tathā_), unassailable in battle (_yuddhe durādharṣāḥ_), attained supreme joy (_parāṃ prītiṃ ... yayuḥ_) and performed their royal consecration (_abhiṣekaṃ ca cakrire_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+युद्धे दुराधर्षा रामादयोऽभिषेकं चक्रिरे । अङ्गदचन्द्रकेत्वोरिति शेषः ।
 </details>
 </details>
 
@@ -472,6 +537,16 @@ Lakṣmaṇa, having dwelt for a year in Aṅgadīyā (_lakṣmaṇas tv aṅgad
 
 Bharata too, having dwelt likewise for somewhat more than a year (_tathaivoṣya saṃvatsaram ato ’dhikam_), returned again to Ayodhyā (_ayodhyāṃ punar āgamya_) and waited upon Rāma’s feet (_rāmapādāv upāsta saḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तथैवोष्य । चन्द्रकेतुसमीपे इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भरतोपि तथैवोष्येति । चन्द्रकेतुसमीप इति शेषः ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -506,6 +581,16 @@ _________________
 
 Both Saumitri and Bharata, wholly devoted to Rāma’s feet (_rāmapādāvanuvratau_) and exceedingly righteous (_atidhārmikau_), out of love did not even perceive the passing of time (_kālaṃ gatam api snehān na jajñāte_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न संज्ञामे नावगतवन्तौ । संधिरार्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न जज्ञाते जानातेर्लिट्द्विवचनं । नावगतवन्तौ । संधिः छान्दसः ॥ १५-१६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -536,6 +621,11 @@ Both Saumitri and Bharata, wholly devoted to Rāma’s feet (_rāmapādāvanuvra
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thus ten thousand years passed away for them then (_evaṃ varṣasahasrāṇi daśa teṣāṃ yayus tadā_), ever exerting themselves in dharma (_dharme prayatamānānām_) and in the affairs of the citizens (_paurakāryeṣu nityadā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दशसहस्राणि आयुष्केकादशसहस्राणीति स्पष्टमेव ।
 </details>
 </details>
 
@@ -587,6 +677,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having sported through that span with fully contented minds (_vihṛtya kālaṃ paripūrṇamānasāḥ_), surrounded by royal splendor (_śriyā vṛtāḥ_) and firmly established in the city of dharma (_dharmapure susaṃsthitāḥ_), those three of blazing luster (_trayaḥ ... dīptatejasaḥ_) shone like the three sacred fires well kindled and offered oblations in a great sacrifice (_samiddhā iva ... mahādhvare sādhu hutās trayo ’gnayaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धर्मपुरे धर्मसाधने पुरेऽयोध्यायाम् । ऽअयोध्या मथुरा माया काशी काञ्ची अवन्तिका । पुरी द्वारवती चैव सप्तैता मोक्षदायकाः ॥ ऽ इति स्मृतेः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धर्मसाधनं पुरं धर्मपुरं तस्मिन् ॥ १७ ॥
 </details>
 </details>
 

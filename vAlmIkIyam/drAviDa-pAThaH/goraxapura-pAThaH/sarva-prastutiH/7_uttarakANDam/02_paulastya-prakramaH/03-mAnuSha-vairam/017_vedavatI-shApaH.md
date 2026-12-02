@@ -81,6 +81,16 @@ Then, O King, as the mighty-armed Rāvaṇa roamed over the surface of the earth
 
 There he beheld a maiden (_kanyām_) clad in a black antelope-skin and bearing matted locks (_kṛṣṇājina-jaṭādharām_), devoted to the observance prescribed by the sages (_ārṣeṇa vidhinā yuktām_) and shining like a goddess (_dīpyantīṃ devatām iva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आर्षेण विधिना तपोनुष्ठानेन ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आर्षेण विधिना तपोनुष्ठानेन ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -111,6 +121,16 @@ There he beheld a maiden (_kanyām_) clad in a black antelope-skin and bearing m
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding that maiden endowed with loveliness (_rūpa-sampannām_) and observing an exceedingly great vow (_sumahāvratām_), he—his mind overwhelmed by lust and delusion (_kāma-moha-parītātmā_)—questioned her as though laughing softly (_papraccha prahasann iva_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रहसन्निवारण्ये मयानाथा सुकन्या प्राप्तेति संतोषकः प्रहास इति कतकः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रहसन्निति । दुर्लभकन्यालाभात्प्रहासः ॥ ३ ॥
 </details>
 </details>
 
@@ -143,6 +163,16 @@ Beholding that maiden endowed with loveliness (_rūpa-sampannām_) and observing
 
 “What is this conduct you pursue, O fair one (_kim idaṃ vartase bhadre_), so contrary to your youth (_viruddhaṃ yauvanasya te_)? Surely such a perversion (_pratikriyā_) is not fitting for this beauty of yours (_naitasya rūpasyaiva_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं प्रतिक्रिया इदमाचरणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इदं प्रतिक्रिया । इदं यौवनप्रतिकूलक्रिया ॥ ४-२१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -173,6 +203,11 @@ Beholding that maiden endowed with loveliness (_rūpa-sampannām_) and observing
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Matchless is your beauty, O timid one (_rūpaṃ te ’nupamaṃ bhīru_), kindling the madness of desire in men (_kāmonmādakaraṃ nṛṇām_); it is not proper to abide in austerity (_na yuktaṃ tapasi sthātum_)—for this judgment is universally declared (_nirgato hy eṣa nirṇayaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निर्गतः प्रसिद्ध एष निर्णयः । वृद्धानामिति शेषः ।
 </details>
 </details>
 
@@ -210,6 +245,13 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Whose daughter are you, O gentle lady, what observance is this (_kasyāsi kim idaṃ bhadre_), and who is your husband, O lovely-faced one (_kaś ca bhartā varānane_)? Blessed with merit upon this earth (_puṇyabhāg bhuvi_) is that man by whom you are enjoyed, O timid maiden (_yena sambhujyase bhīru_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कस्यासि । दुहितेति शेषः । किमिदं व्रतमित्यर्थः ।
+
+कस्य हेतोः किंफलनिमित्तम् ।
 </details>
 </details>
 
@@ -314,6 +356,17 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “From that high-souled sage as he constantly practiced Vedic recitation (_kurvato nityaṃ vedābhyāsam_), I came into being as a daughter embodied of sacred speech (_sambhūya vāṅmayī kanyā_), known by the name Vedavatī (_nāmnā vedavatī smṛtā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+केण गमनायेति शेषः । असीति च, अतो गम्यताम् ।  
+३९ ॥ यदि प्रीतो यदि च वरं ददासि तदा याचतो मे देहीत्यर्थः ।  
+४१ ॥ न गणे । न गणयामीत्यर्थः । तत्र हेतुः—स्वल्पा इति । स्वल्पबलवीर्या इत्यर्थः । वाञ्छितं चायुषः शेषं भगवद्दत्तदीर्घायुष्याद्यो भागो गतस्तस्माच्छेषमवशिष्टमायुर्वाञ्छितं तदेतैर्दुष्कर्मभिर्यथाविनष्टं भवति तथा प्रयच्छ । तस्मिंश्चायुषि सर्वजयाय शस्त्रं च दिव्यं प्रयच्छ ।  
+४२ ॥ आयुषश्चावशेषं ददौ । शापाद्यनाश्यत्वेन ददावित्यर्थः ।  
+४३ ॥ इदं नावज्ञेयम् । शस्त्रस्यास्य पूजौदासीन्यं न कार्यमित्यर्थः ।  
+४८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे षोडशः सर्गः ।  
+१६ ॥ अथ वेदवत्या रावणस्य शापदानकथनपूर्वकं सैवेयं जनकात्मजेति कथनम्—अथ राजन्निति ।
 </details>
 </details>
 
@@ -432,6 +485,11 @@ _________________
 
 **14:** “Thereupon my grief-stricken mother (_jananī dīnā_), that noble and exalted lady (_mahābhāgā_), embracing my father’s lifeless body (_tac-charīraṃ pitur mama pariṣvajya_), entered the sacrificial fire (_praviṣṭā havyavāhanam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्यस्य । अन्यस्मै इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -493,6 +551,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Having ascended to this solemn vow (_iti pratijñām āruhya_), I practice vast austerity (_carāmi vipulaṃ tapaḥ_); all this have I declared unto you, O foremost of rākṣasas (_rākṣasa-puṅgava_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नारायणं नारस्य जीवसमूहस्यायनम्, नारा आपोऽयनं यस्येति वा, तं प्रतिगतं पितुर्मनोरथं सत्यं करोमीतीच्छया तं नारायणमेव हृदयेनोद्वहे ।
 </details>
 </details>
 
@@ -653,6 +716,11 @@ _____________
 
 Resolving why 7.17.40 employs the future tense उत्पत्स्यते (‘she will be born again’) for Sītā’s already-past advent, **Rāma Varmā** invokes the Puranic hermeneutic maxim ‘kalpa is explained by kalpa’ (कल्पेन कल्पो व्याख्येयः): in future world-cycles too, both Sītā and the Lord will manifest identically. **Govindarāja** simply labels the future form an epic tense-shift (व्यत्यय आर्षः). Closing the sarga, Rāma Varmā cites the _Mahāsundarītantra_ dating Sītā’s manifestation to the bright ninth of Vaiśākha (वैशाखे शुक्लनवम्याम्) and glosses जनकस्योत्पन्ना as daughterhood by righteous adoption.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इति प्रतिज्ञां प्रागुक्तेच्छाविषयविषयाम् । आरुह्य कृत्वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -723,6 +791,11 @@ Pierced by Kāma’s arrows, Rāvaṇa descends from Puṣpaka, mocks Vedavatī�
 
 Once more Rāvaṇa spoke to that maiden of exceedingly great vows (_tāṃ kanyāṃ sumahāvratām_), descending from the crest of his aerial car (_avaruhya vimānāgrāt_), pierced by the arrows of Kāma (_kandarpa-śara-pīḍitaḥ_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कथं विज्ञातस्तत्राह—जानामीति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -787,6 +860,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Endowed with every grace (_sarva-guṇa-sampannā_), you ought not to speak in such a manner (_nārhase vaktum īdṛśam_); O loveliest beauty of the three worlds, O timid one (_trailokya-sundarī bhīru_), your youth is slipping away (_yauvanaṃ te nivartate_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुण्यसंचयः पुण्यसंग्रहणं वृद्धानामेव भ्राजते । न तु युवत्या इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वृद्धानामिति । पुण्यसंचयः पुण्यसंग्रहणं वृद्धानामेव भ्राजते नतु बालयूनोः ॥ २२-४० ॥
 </details>
 </details>
 
@@ -890,6 +973,11 @@ _________________
 
 “He is no equal to me, O fair woman (_na mayā sa samo bhadre_), that one whom you desire, O graceful lady (_yaṃ tvaṃ kāmayase ’ṅgane_)!” When he had spoken thus (_ity uktavati tasmiṃs tu_), Vedavatī then replied (_vedavaty atha sā ’bravīt_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कश्चेति । मदपेक्षयात्यल्पवीर्यादियुक्तः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -928,6 +1016,11 @@ When Vedavatī rebukes Rāvaṇa for disparaging Viṣṇu, the demon seizes her
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “No, speak not thus (_mā maivam_)!” that maiden exclaimed to the night-roamer. “What wise being apart from you, O lord of rākṣasas (_tvad-ṛte rākṣasendrānyaḥ ... buddhimān_), would disparage Viṣṇu (_ko ’vamanyeta_), sovereign of the three worlds (_trailokyādhipatiṃ viṣṇum_) bowed to by all the worlds (_sarva-loka-namaskṛtam_)?”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मा मैवम् । विष्णुविषये वदेति शेषः ।
 </details>
 </details>
 
@@ -1025,6 +1118,11 @@ Thereupon Vedavatī, filled with wrath (_kruddhā_), severed her own hair with h
 
 Blazing as it were with fury (_jvalantīva roṣeṇa_) and seeming to consume the night-roamer (_dahantīva niśācaram_), she kindled a fire (_agniṃ samādhāya_) in haste to die (_maraṇāya kṛtatvarā_) and spoke:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हस्तेन केशच्छेदः कथं तत्राह—असिर्भूत्वेति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1087,6 +1185,11 @@ Blazing as it were with fury (_jvalantīva roṣeṇa_) and seeming to consume t
 
 “And because I have been violated in the forest by you, O sinful-souled one (_dharṣitā cāhaṃ tvayā pāpātmanā vane_), therefore for the sake of your destruction (_tava vadhārthaṃ hi_) I shall surely be born again (_samutpatsye hy ahaṃ punaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धर्षितायाः केशस्पर्शेन स्त्रीभावं प्रापितायाः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1125,6 +1228,11 @@ Declining to waste her tapas on a curse, Vedavatī prays for non-uterine rebirth
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For a wicked-minded man (_puruṣaḥ pāpa-niścayaḥ_) cannot be slain by a woman (_na hi śakyaṃ striyā hantum_), and were a curse to be launched by me upon you (_śāpe tvayi mayotsṛṣṭe_), it would cause a waste of my austerity (_tapasaś ca vyayo bhavet_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुनः समुत्पत्स्यति । समुत्पत्स्ये
 </details>
 </details>
 
@@ -1417,6 +1525,11 @@ Even thus shall this illustrious lady be born again among mortals (_martyeṣūt
 
 She was formerly named Vedavatī in the Kṛta age (_pūrvam āsīt kṛte yuge_); having reached the Tretā age for the destruction of that rākṣasa (_tretāyugam anuprāpya vadhārthaṃ tasya rakṣasaḥ_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वेदवत्या यः शत्रुः क्रोधाहितः सोसौ शैलाभः शत्रू रावणः पुनस्तथैव यथाप्रतिज्ञं पतिं च प्राप्तया पतिभूतस्य तव मानुषं वीर्यमुपाश्रयित्वा अद्य निहतः ॥ ४१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1450,6 +1563,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 She was born in the Maithila lineage of the high-souled Janaka (_utpannā maithila-kule janakasya mahātmanaḥ_); and having sprung from the plough-furrow (_sītotpannā_), she is accordingly called Sītā by mortals (_sīteti mānuṣaiḥ punar ucyate_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उत्पत्स्येयम् । व्यत्यय आर्षः ॥ ४२-४४ ॥
 </details>
 </details>
 
@@ -1490,6 +1608,12 @@ She was born in the Maithila lineage of the high-souled Janaka (_utpannā maithi
 <details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
 
 श्रीवाल्मीकि विरचित आर्षरामायण आदिकाव्यद उत्तर काण्डदल्लि हदिनेळनॆय सर्ग पूर्णवायितु.॥17॥
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वेदाभ्यासं कुर्वतो महात्मनस्तस्य सकाशाद्वाङ्मयी वाङ्मयवेदमूर्तिः कन्याहं संभूता, अतएवाहं पित्रा नाम्ना वेदवतीति स्मृता । भगवतः शक्तिर्लक्ष्मीरेव रावणवधाय रावणं शप्तुमत्रावतीर्णा । अस्या वाङ्मयीत्वं सर्वात्म्यात्, अतएव वक्ष्यति पितुर्मे विष्णुर्जामाताभिप्रेत इति ।  
+९ ॥ ते देवादयो वरणं रोचयन्ति । रुचिः क्रियासामान्ये । वरणं कुर्वन्ति स्मेत्यर्थः ।
 </details>
 </details>
 

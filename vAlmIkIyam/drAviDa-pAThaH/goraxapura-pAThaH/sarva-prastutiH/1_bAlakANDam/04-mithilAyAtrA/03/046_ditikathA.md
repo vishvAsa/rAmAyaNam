@@ -43,6 +43,13 @@ Grief-stricken over the slaughter of her sons, Diti implores her husband Kaśyap
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+On those sons of her being slain, Diti afflicted with great grief, thus addressed her husband, Marīci’s son, Kaśyapa.
+
+O adorable one, your high-souled sons have slain mine.
+</details>
+
 <details><summary>मूलम्</summary>
 
 हतेषु तेषु पुत्रेषु दितिः परमदुःखिता ।  
@@ -94,6 +101,30 @@ When those sons of hers had been slain, Diti, stricken with supreme grief (_hate
 
 **Govindarāja (_Bhūṣaṇa_)** introduces Sarga 46 with its overarching theological lesson: even the mightiest ascetic endeavour proves fruitless when directed against those sheltered by Lord Viṣṇu (_viṣṇupakṣavirodhe mahān api yatno viphalaḥ syāt_). On _dīrghatapo’rjitam_ (v. 2d), **Rāma Varmā (_Tilaka_)** analyses it as ‘won by long penance’, whereas **Govindarāja** takes it as Ārṣa sandhi for _tapasā ūrjitam_ (‘strengthened by austerity’).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३९ ॥ तस्यामृतस्य । कृते ग्रहणनिमित्तम् ।
+
+४० ॥ कलहप्रवृत्त्यनन्तरमसुराराक्षसैः सहैकतामगमन् । बलसिद्ध्यर्थमिति शेषः । वीरेति संबुद्धिः । ‘परम्’ इति क्वचित्पाठः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+हतेष्विति । मारीचं मरीचिब्रह्मपुत्रम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पुत्रनाशानन्तरकालिकं दितिवृत्तमाह हतेष्विति । तेषु पूर्वजेषु पुत्रेषु  
+हतेषु सत्सु परमदुःखिता दितिः मारीचं मरीचपुत्रं कश्यपं नाम  
+भर्तारमिदमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+किन्तत इत्यतो ब्रूते--हतेष्वित्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -103,6 +134,11 @@ When those sons of hers had been slain, Diti, stricken with supreme grief (_hate
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+I now wish for a son, who, obtained through long austerities, will be able to slay Śakra.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -147,6 +183,27 @@ Oh, god, I am bereaved of my sons who are killed by your great mighty
 
 “Bereft of my sons am I, O Blessed Lord, through your own sons of mighty strength (_hataputrāsmi bhagavaṃs tava putrair mahābalaiḥ_)! I desire a son won through long austerity who shall be the slayer of Śakra (_śakrahantāram icchāmi putraṃ dīrghatapo’rjitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+४२ ॥ गताभिमुखमिति संधिराषैः । ये सुरा असुरा वा मायामूर्त्या गृहीतामृतं विष्णुममृतजिघृक्षयाभिमुखं गताः प्राप्तास्ते सर्वे मूर्त्यन्तरास्थानेन प्रभविष्णुना विष्णुना युद्धे संपिष्टाः ।
+
+४३ ॥ दितेः पुत्रान्निजघ्निरे । धार्मिकत्वाद्विष्ण्वनुग्रहाच्च दैतेयादित्ययोः सुरासुरवर्गयोः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह हतेति । हे भगवन् महाबलैः तव पुत्रैः अहं हतपुत्रास्मि अतः  
+दीर्घतपोर्जितं दीर्घतपेन राज्यविषयकात्यन्तज्ञानेन ऊर्जितं प्रवृद्धं  
+शक्रहन्तारं पुत्रमिच्छामि । आलोचनार्थकतपधातोः अच्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+दीर्घेण तपसा अर्जितो दीर्घतपो ऽर्जितः ॥ २ ॥
+
+(१ त्मभिःङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -156,6 +213,11 @@ Oh, god, I am bereaved of my sons who are killed by your great mighty
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+I will engage in austerities: it behoves you to grant me such an embryo, such a slayer of Śakra it behoves you to promise me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -214,6 +276,35 @@ A sage's wife requires permission of her husband if she wishes to undertake
 
 Why does Diti ask Kaśyapa both to grant her an embryo (_garbhaṃ dātum arhasi_) and to permit her penance (_tvam anujñātum arhasi_)? **Govindarāja** explains that according to Dharmaśāstra a wife has no independent authority to undertake ascetic vows without her husband’s express consent (_bhartranujñāṃ vinā tapasi striyā asvātantryāt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+४४ ॥ तुश्चार्थे । राज्यमित्यनन्तरं योज्यः । राज्यममृतं च प्राप्येत्यर्थः ।
+
+४५ ॥ अत्र ‘ममन्थुरमितौजसः’ इति श्लोकानन्तरम् ‘अथ वर्ष–’ इत्यादि ‘आयुर्वेदद्मयः पुमान्’ इत्यन्तत्रयोदशश्लोकाः प्रक्षिप्ता इति बहवः । अमृतदानराहुशिरश्छेदाद्यवर्णनवद्धालाहलोत्पत्त्याद्यवर्णनमिति तदाशयः ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे पञ्चचत्वारिंशः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+साहमिति । गर्भं पुत्रम् । ईश्वरं त्रैलोक्यनियन्तारम् । ईदृशमितिपाठे  
+ऽप्ययमर्थो विवक्षितः । अनुज्ञातुम्, तप इति शेषः । भर्त्रनुज्ञां विना  
+तपसि स्त्रिया अस्वातन्त्र्यादिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । सा शक्रहन्तृपुत्रविषयकेच्छावती अहं तपश्चरिष्यामि  
+अतस्त्वमनुज्ञातुमाज्ञापयितुमर्हसि । ईश्वरं समर्थं शक्रहन्तारं गर्भं  
+पुत्रं दातुं च त्वमर्हसि । ऽईदृशं शक्रहन्तारम्ऽ इति पाठान्तरम् । विनापि  
+चं समुच्चयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ईश्वरंत्रैलोक्यनाथम् ॥ ३ ॥
+
+(२ अतदनन्तरं ऽबलवन्तं महेष्वासं स्थितिज्ञं समदर्शनम् इत्यधिकंङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -223,6 +314,11 @@ Why does Diti ask Kaśyapa both to grant her an embryo (_garbhaṃ dātum arhasi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing those words of hers, Marīcī’s son, Kaśyapa of exceeding energy answered the deeply aggrieved Diti, saying.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -261,6 +357,12 @@ On hearing her request the great resplendent sage Kaashyapa, the son
 
 Hearing those words of hers, Kaśyapa the son of Marīci, of great fiery splendour (_mārīcaḥ kaśyapas tadā mahātejāḥ_), replied thus to Diti who was overwhelmed with sorrow (_pratyuvāca ditiṃ paramaduḥkhitām_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्या इति । तदा दितिप्रार्थनासमये तस्याः दितेस्तत्तादृशपुत्रविषयकं वचनं  
+श्रुत्वा महातेजाः मारीचः कश्यपः परमदुःखितां दितिं प्रत्युवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -270,6 +372,11 @@ Hearing those words of hers, Kaśyapa the son of Marīci, of great fiery splendo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Be it so.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -318,6 +425,27 @@ Hearing those words of hers, Kaśyapa the son of Marīci, of great fiery splendo
 
 Kaśyapa grants her request on one strict condition: she must remain ritually pure (_śuciḥ_) for a full thousand years until delivery (_yāvat putrotpattim_, **Tilaka**, **Govindarāja**), thereby planting the seed of Indra’s opportunity.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमिति । शुचिर्भव, यावत् पुत्रोत्पत्तीति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रतिवचनमेवाह एवमिति । हे तपोधने एवमनेन प्रकारेण प्रार्थितं भवतु  
+सिध्यतु ते भद्रं कल्याणं त्वं शुचिः भव तेन आहवे सङ्ग्रामे शक्रहन्तारं  
+पुत्रं जनयिष्यसि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं भवतु, भद्रं ते, शुचिर्भव तपोधने
+
+जनयिष्यसि पुत्रं त्वं शक्रहन्तारमाहवे ॥ ५ ॥
+
+शुचिर्भवेति । यावत्पुत्रोत्पत्तीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -327,6 +455,13 @@ Kaśyapa grants her request on one strict condition: she must remain ritually pu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Good betide you, do you become pure, O ascetic. If you remain pure, when a full thousand years shall be complete, you will give birth to a son who will slay Śakṣa in battle.
+
+And through me, you will give birth to a son that will destroy the three worlds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -376,6 +511,38 @@ In some other versions the word *trailokyahantaaram* is carried
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “If you remain ritually pure until a full thousand years are completed (_pūrṇe varṣasahasre tu śucir yadi bhaviṣyasi_), you shall bear from me a son who will vanquish the three worlds (_putraṃ trailokyahantāraṃ mattas tvaṃ janayiṣyasi_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं तत इत्यत्राह—हतेष्वित्यादि । मारीचं मरीचेरपत्यम् ।
+
+२ ॥ ईश्वरं त्रैलोक्यनाथम् । ‘ईदृशम्’ इति पाठान्तरम् । तत्रेदृशमित्यस्यैव विवरणं शक्रहन्तारमिति ।
+
+४ ॥ शुचिर्भव । पुत्रोत्पत्ति यावदिति शेषः ।
+
+५ ॥ पूर्णे वर्षसहस्रे त्विति जनयिष्यसीत्यनेनान्वयः । शुचिर्यदि भविष्यसीति । वत्सरसहस्रमपीति शेषः । त्रैलोक्यहन्तारं तदधिपशक्रहन्तारम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्ण इति । मत्तः मदनुग्रहादित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव विशदयन्नाह पूर्ण इति । यदि त्वं शुचिर्भविष्यसि तर्हि वर्षसहस्रे  
+पूर्णे सति त्रैलोक्यहन्तारं त्रिलोकीहननसमर्थं पुत्रं मत्तस्त्वं  
+जनयिष्यसि । त्रैलोक्यहन्तारमित्यनेन यदि त्रिलोकहननयोग्यः सः तर्हि  
+इन्द्रहननयोग्य इति किं वक्तव्यमिति काव्यार्थापत्तिरलङ्कारो ध्वनितः ।  
+किञ्च तैलोक्यं नियम्यत्वेनास्यातीति त्रैलोक्य इन्द्रः किञ्च त्रिलोक्या  
+अयं स्वामी त्रैलोक्य तस्येदमित्यण् यस्येति लोपाभावस्तु  
+सञ्ज्ञापूर्वकविधेरनित्यत्वात्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शुचिर्यदि भविष्यसीति । संवत्सरसहस्रमपीति शेषः
 </details>
 </details>
 
@@ -451,6 +618,37 @@ Having spoken thus, that sage of great splendour stroked her with his hand (_eva
 
 Why did Kaśyapa stroke Diti with his hand (_pāṇinā sammamārja_) before imparting the embryo (_tām ālabhya_)? Both **Tilaka** and **Śiromaṇi** explain that he wiped away any residual sin that might obstruct the birth of so mighty a son (_tādṛśaputrapratibandhakahetupāpakṣayārtham_). All three commentators identify _Kuśaplava_ (or _Kuśaplavana_) as the eastern penance-grove that later became the site of the city of Viśālā (_kuśaplavaṃ viśālākhyam pūrvadeśasthatapovanam_, **Tilaka**; the former site of Viśālā, **Govindarāja**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+६ ॥ पाणिना संममार्ज ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमिति । ममार्जेत्याश्वासनप्रकारः । ततः मार्जनानन्तरम् । उदरं समालभ्य  
+स्वस्ति पुत्रोत्पत्तिरूपं शुभं भवत्वित्युक्त्वानुगृह्य स काश्यपस्तपसे  
+ययौ
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमुक्त्वेति । पाणिना समालभ्य स्पृष्ट्वा । ममार्ज आश्वासयामास
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । महातेजाः स कश्यपः एवमनेन प्रकारेण उक्त्वा तां दितिं सम्ममार्ज  
+पुत्रोत्पत्तिप्रतिबन्धकीभूतदुरितध्वंसार्थं मार्जनं चकारेत्यर्थः ।  
+संमार्जनानन्तरं पाणिना समालम्ब्य स्पृष्ट्वा स्वस्ति शुभं ते  
+स्यादित्युक्त्वा तपसे ययौ एतेन कश्यपस्य सुशीलतातिशयः सूचितः । ऽतामालभ्यऽ  
+इति भाट्टपाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पाणिना तां सम्ममार्जेति । दिव्यपुत्रप्रतिबन्धहेतुपापक्षयार्थमिति शेषः । अथ समालभ्यउदरं स्पृष्ट्वा स्वस्तिगर्भरूपं भद्रं तवास्त्वित्यनुगृह्य सः काश्यपः तपसे ययौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -460,6 +658,13 @@ Why did Kaśyapa stroke Diti with his hand (_pāṇinā sammamārja_) before imp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having said this, that highly energetic one rubbed her persoṅ with his palm. And having rubbed her, he said, ‘Luck!’ and then went away to carry on austerities.
+
+When he had gone, Diti, O foremost of men, becoming exceedingly delighted, went to, Kuśaplava and began to practise rigid mortifications.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -506,6 +711,33 @@ On the exit of Sage Kaashyapa, oh, best one among men Rama, highly
 
 When he had departed, O best of men, Diti, filled with supreme joy (_gate tasmin naraśreṣṭha ditiḥ paramaharṣitā_), repaired to Kuśaplava and practised the most rigorous austerity (_kuśaplavaṃ samāsādya tapas tepe sudāruṇam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुशप्लवं विशालाख्यं पूर्वदेशस्थतपोवनम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गत इति । कुशप्लवनं विशालायाः पूर्वस्थानम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गत इति । कुशप्लवनं विशालायाः पूर्वस्थानं तपोवनम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गते इति । हे नरश्रेष्ठ तस्मिन् कश्यपे गते सति परमहर्षिता दितिः कुशप्लवनं  
+विशालाभिधपूर्वदेशवृत्तितपोवनमासाद्य प्राप्य सुदारुणं तपस्तेपे ।  
+ऽकुशप्लवं समासाद्यऽ इति भाट्टपाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कुशप्लवनंविशालानिर्मितेः पूर्वं तद्देशतपोवनम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -515,6 +747,11 @@ When he had departed, O best of men, Diti, filled with supreme joy (_gate tasmin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O foremost of men, as she was practising austerities, the thousand-eyed deity most dutifully ministered to her.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -566,6 +803,28 @@ While she was performing that penance, O best of men, the Thousand-Eyed Indra (_
 
 **Tilaka** and **Govindarāja** note that as her step-son (_mātṛtvāt_), Indra could propriety-wise massage her fatigued limbs and fan her (_śramāpanayanaiḥ_) while secretly watching at every hour for any lapse in her ritual purity (_tasyā aśucitvapratīkṣayā_, **Tilaka**). How could Diti accept service from the very foe she sought to slay? **Tilaka** answers: through divine delusion (_daivamāyayeti gṛhāṇa_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तप इति । गुणसम्पदा विनयादिसमृद्ध्या
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तप इति । गुणसम्पदा शुश्रूषोपयोगिगुणसमृद्ध्या
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तप इति । हे नरश्रेष्ठ । तस्यां दितौ तप एव कुर्वत्यां सत्यां सहस्राक्षः  
+इन्द्रः परया गुणसम्पदा विनयादिसम्पत्यैव परिचर्यां चकार । हिहशब्दौ  
+एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+परया गुणसम्पदेति । शुश्रूषकसुपुत्रगुमगणसम्पदेत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -575,6 +834,11 @@ While she was performing that penance, O best of men, the Thousand-Eyed Indra (_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The thousand-eyed one provided for her fire, and Kuśa, and faggots, and water, and fruits, and roots, and other things that she wanted.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -614,6 +878,12 @@ The Thousand-eyed god Indra made available fire, firewood, water, the
 
 Sacred fire, _kuśa_ grass, firewood, water, fruits, and roots as well (_agniṃ kuśān kāṣṭham apaḥ phalaṃ mūlaṃ tathaiva ca_)—all these the Thousand-Eyed Lord provided for her, together with whatever else she desired (_nyavedayat sahasrākṣo yac cānyad api kāṅkṣitam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+परिचर्यास्वरूपं वर्णयन्नाह अग्निमिति द्वाभ्याम् । सहस्राक्षः  
+अग्न्यादीन्न्यवेदयत् अन्यदपि यत्काङ्क्षितं तदपि न्यवेदयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -623,6 +893,11 @@ Sacred fire, _kuśa_ grass, firewood, water, fruits, and roots as well (_agniṃ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And at all times, Śakra served Diti by rubbing her person, and removing her fatigue.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -662,6 +937,27 @@ All the time Indra indeed served Diti by massaging her body, and other
 
 By gently massaging her limbs and dispelling her fatigue (_gātrasaṃvāhanaiś caiva śramāpanayanais tathā_), Śakra waited upon Diti at all times (_śakraḥ sarveṣu kāleṣu ditiṃ paricacāra ha_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गात्रेति । सर्वेषु कालेषु परिचचार, तस्या अशुचित्वप्रतीक्षयेति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गात्रेति । गात्रसंवाहनैः गात्ररक्षणप्रयत्नैः च्छत्रादिग्रहणैरित्यर्थः ।  
+तथा श्रमापनयनैः । श्रमनिवर्तकपादपीडनादिभिश्च सर्वेष्वपि कालेषु शक्रः  
+दितिमेव परिचचार । ह प्रसिद्धमेतत् । एवो ऽप्यर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गात्रसंवहनैश्चैव श्रमापनयनैस्तथा ।
+
+शक्रः सर्वेषु कालेषु दितिं परिचचार ह ॥ ११ ॥
+
+सैव गुणसम्पत् प्रकाश्यते--अग्निं कुशानित्यादि । पुत्रत्वाद्गात्रसंवाहनादिः । दितिं परिचचारेति कथनं एवं पितृवचनस्याशक्यान्यथातनत्वात् भविष्यदरातेः मातृप्रीत्या आराददितिवक्ष्यमाणरीत्या सौमनस्यसिद्ध्ये ऽसत्याशुच्यवकाशे न्यायप्राप्तारातिविनाशाय । अथापि कथमेतत्परिचर्यामियेष दितिः ? दैवभाययैवेति केवलमिहोत्तरम् ॥ १।४६।१०,११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -671,6 +967,11 @@ By gently massaging her limbs and dispelling her fatigue (_gātrasaṃvāhanaiś
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+When ten years only were wanting to complete the thousand years, Diti, O descendant of Raghu, being exceedingly delighted, thus spoke to the thousand-eyed one.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -725,6 +1026,17 @@ When the thousand years were completed save for ten, O delighter of the Raghus (
 
 When nine hundred and ninety years have passed and only ten remain (_daśabhir nyūne_), Diti’s heart melts with maternal affection for her devoted attendant.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथेति । दशोने दशवर्षोने
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पूर्णे इति । हे रघुनन्दन दशोने दशवर्षहीने वर्षसहस्रे पूर्णे सति  
+परमसंहृष्टा दितिः अथ इदं सहस्राक्षमब्रवीत् । अथशब्द इत्यर्थे
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -742,6 +1054,11 @@ Won over by Indra’s devotion, Diti promises to reconcile her newborn son with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O best of those endowed with prowess, of me engaged in austerities, ten years only remain (to complete the period.) And after that time, good betide you, you will behold your brother.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -792,6 +1109,17 @@ Oh, best one among the valiant ones, Indra, to me who am practising
 
 Won over by Indra’s nine hundred and ninety years of service, Diti promises to pacify her son (_samādhāsye = vigatavairaṃ bhrātṛsnehavantam eva kariṣyāmi_, **Tilaka**, **Govindarāja**) to share the three worlds with him. **Govindarāja** notes her artless simplicity in speaking affectionately to her own enemy, while **Śiromaṇi** observes that this relief relaxed her vigilance (_anavadhānatā_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तप इति । वीर्यवतां वर हे इन्द्र तपश्चरन्त्या मम दशवर्षाणि अवशिष्टानि ततः  
+दशवर्षानन्तरं भ्रातरं द्रक्ष्यसे ते भद्रम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तदर्थंतपश्चरन्त्या इति षष्ठी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -801,6 +1129,11 @@ Won over by Indra’s nine hundred and ninety years of service, Diti promises to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+I will, O son, bind him to you in affection, whom I had besought for to compass your destruction, so that, the fever of your heart removed, you will with him enjoy the victory of the three worlds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -856,6 +1189,28 @@ Oh, son Indra, whom I am now bringing up, will be enthusiastic in
 
 “Him whom I shall bear on your account, O my son, eager for victory (_yam ahaṃ tvatkṛte putra tam ādhāsye jayotsukam_)—I shall win him over so that, free of all feverish dread, you shall enjoy with him the conquest of the three worlds (_trailokyavijayaṃ putra saha bhokṣyasi vijvaraḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तमिति । समाधास्ये विगतवैरं भ्रातृस्नेहवन्तमेव करिष्यामीत्यर्थः ।  
+त्रैलोक्यविजयं त्वद्भ्रातृकृतमिति शेषः ।  
+अमोघभर्त्रनुग्रहेणाप्रतिबन्धसुतोत्पत्तिं मन्वाना ऋजुतया  
+शुश्रूषाफलमुक्तवती
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यमिति । हे पुत्र जयोत्सुकं स्वविजयाकाङ्क्षिणं त्रैलोक्यविजयं  
+त्रैलोक्यविजयकर्तारं यं पुत्रं त्वत्कृते त्वन्नाशाय अहं समाधास्ये तेन  
+पुत्रेण सह विज्वरः विगतसन्तापस्त्वं भोक्ष्यसि पायिष्यसि एतेन दितेः  
+कारुण्यं जातमिति सूचितम् । तेन वक्ष्यमाणाशुचित्वहेतुभूतानवधानता  
+दितिज्ञानपूर्विकेति व्यक्तम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हे पुत्र अहं तंत्वद्भ्रातरं त्वज्जयोत्सुकं त्वत्कृतेत्वत्सुखार्थं समाधास्ये--गतवैरं भ्रातृस्नेहवन्तमेव करिष्ये इत्यर्थः । त्रैलोक्यविजयमिति--त्वद्भातृपतमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -865,6 +1220,11 @@ Oh, son Indra, whom I am now bringing up, will be enthusiastic in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+On your high-souled sire having been besought by me, he, O foremost of celestials, granted me the boon that after a thousand years, I shall obtain a son.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -914,6 +1274,13 @@ Oh, best one among gods, Indra, on my prayer your high-souled father
 
 “Entreated by me, O foremost of the gods, your high-souled father (_yācitena suraśreṣṭha pitrā tava mahātmanā_) granted me this boon concerning a son to be born at the end of a thousand years (_varo varṣasahasrānte mama dattaḥ sutaṃ prati_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह याचितेनेति । हे सुरश्रेष्ठ याचितेन मया प्रार्थितेन महात्मना  
+तव पित्रा वर्षसहस्रान्ते वर्षसहस्रतपश्चरणानन्तरकाले मम सुतं प्रति वरो  
+दत्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -923,6 +1290,11 @@ Oh, best one among gods, Indra, on my prayer your high-souled father
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And it came to pass that having said this, the sun being in his meridian, the worshipful Diti with her feet placed at that part of the bed which should contain her head, was overpowered by sleep.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -986,6 +1358,32 @@ Having spoken thus, the goddess Diti, when the lord of day had reached mid-heave
 
 Why did Diti become impure (_aśuci_) at midday (_prāpte madhyaṃ dineśvare_)? The commentators give three explanations: (1) sleeping at midday (_divāsvāparūpapāpena_) with her feet on the head-pillow of her mat and her hair at the foot-end (_pādopadhāne śīrṣaṃ śīrṣopadhāne pādau ca kṛtvā_, **Govindarāja**); (2) stretching her feet toward the sacred East or South (_dakṣiṇapūrvadiśoḥ śiraḥsthāpanayogyatāyāḥ smṛtiṣūktes tadvaiparītyena_, **Tilaka**, **Śiromaṇi**); or (3) nodding forward while seated until her hair touched her feet, which defiles like a Brāhmaṇa touching a Śūdra (**Tilaka**). Indra rejoiced (_mumoda_) at finding the long-sought flaw and laughed (_jahāsa_) at her vain boast (_vṛthāgarviteyam iti hāsaḥ_, **Govindarāja**).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमिति । मध्यं गगनमध्यम् । शीर्षतः शिरसि पादौ कृत्वा, स्थितेति शेषः ।  
+मध्याह्नशयनपरिग्रहप्रसङ्गाभावेनासन एवोपविशन्त्यास्तस्या निद्रापारवश्येन  
+नम्रं शिरः पादयोः संसक्तमभवदित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमिति । दिवाकरे मध्यं प्राप्ते सति । शीर्षतः शय्यायां शीर्षस्थाने पादौ कृत्वा निद्रयापहृता निद्रया गृहीतेत्यर्थः । (अनेन दिवास्वापरूपपापेन शय्यापादस्थाने मस्तककरणेन चाशुचित्वं सूचितम् । केचित्तु उपविष्टाया एव प्रह्वतया पादपर्यन्तं शिरस्सम्बन्धेन शीर्षे पादसम्बन्धः । तेन ब्राह्मणस्य शूद्रस्पर्श इव शिरसः पादस्पर्शे ऽशुचित्वं सूचितम् । तपसि स्थितायाश्शय्यासम्बन्धाभावेन पूर्वव्याख्याया अयुक्तत्वादित्याहुः । परे तु भूशयने ऽपि दक्षिणपूर्वदिशोः शिरस्थापनयोग्यतायाः स्मृतिषूक्तेः तद्वैपरीत्येन शयनस्याशुचित्वसूचकत्वमस्यैवेत्याहुः)
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । तत्र तस्मिन्संवादे दिवाकरे मध्यं प्राप्ते सति देवी दितिः एवमनेन  
+प्रकारेण उक्त्वा पादौ शीर्षतः शिरस्थापनोचितदेशे दक्षिणे पूर्वे वा कृत्वा  
+निद्रया अपहृता अपहृतबुद्धिरासीदिति शेषः । अथशब्देन पादयोर्मूर्धजांश्च  
+कृत्वेत्यर्थः । तेन पादयोः पूर्वदक्षिणस्थापनं मूर्धजानां पादस्पर्शनं  
+चेत्येतद्द्वयमपि अशुचिहेतुभूतं सञ्जातमिति फलितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ऽप्राप्ते मध्यं दिवाकरेऽ इत्यनेन दिवास्वारूपं पापं सूचितम् । पादौ कृत्वा ऽथ शीर्षत इति । आद्यादित्वात् षष्ठ्यर्थे तसिः । शीर्षस्याधस्स्थाने पादौ कृत्वा । कथमेवं भवति ? शिरसस्तु निद्रावशात् पादयोः प्रह्वता यदा भवति तदैव स्पष्टमुच्यते, पादयोर्निद्रावशतः शिरसः स्थापनेन मूर्धजानामपि पादयोः कृतत्वं भवति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -995,6 +1393,11 @@ Why did Diti become impure (_aśuci_) at midday (_prāpte madhyaṃ dineśvare_)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And thereupon seeing her resting her feet at the place where she should place her head, and consequently unclean, Śakra was exceedingly delighted, and smiled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1034,6 +1437,43 @@ On observing her who has become impious by placing her head at feet-side
 
 Beholding her ritually impure—with her hair resting at her feet and her feet placed in the position of her head (_dṛṣṭvā tām aśuciṃ śakraḥ pādayoḥ kṛtamūrdhajām śiraḥsthāne kṛtau pādau_)—Śakra laughed aloud and rejoiced (_jahāsa ca mumoda ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पादयोस्तत्स्थापनदेशे कृतमूर्धजाम् । मूर्धजसंबन्धे मूर्धसंबन्धोऽपि जात एव, अत एवाशुचिम् । तथा शिरस्थाने तया पादौ कृतावतास्तामशुचिं दृष्ट्वेत्यर्थः । अत्रैकैनैवोपभयलाभ उभयोपादानं स्पष्टार्थम् । वस्तुतो वक्रग्रीवतया वक्रपादतया वा शयने परस्परस्थानव्यत्ययाभावेन तथा अशुचित्वमित्यत्यन्ताशुचित्वप्रतिपादनायोभयोपादानमिति बोध्यम् । मुमोद । प्राप्तच्छिद्रत्वादिति भावः । मोदवशादेव जहास च ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दृष्ट्वेति । पादतः कृतमूर्द्धजां पादौ कृत्वाथ शीर्षत इत्यस्य विवरणम्, अत  
+एव अशुचिं तां
+
+दृष्ट्वा शिरःस्थाने कृतौ पादौ शिरःस्पृष्टौ पादाविति मुमोद, तेन जहास च ।  
+यद्वा प्राप्ते मध्यं दिवाकर इत्यनेन दिवास्वापरूपाशौचं दर्शितम् । शीर्षतः  
+शिरःस्थाने, शिरःस्थान इत्यनुवादात् । पादतः पादस्थाने । शयनपरिग्रहाभावे  
+ऽपि कृष्णाजिनाद्यास्तरणे पादस्थाने शिरः शिरःस्थाने च पादौ कृत्वा  
+सुप्तवतीत्यर्थः । पादोपधाने शीर्षं शीर्षोपधाने पादौ च कृत्वेत्यर्थः ।  
+रन्ध्रान्वेषणफलं जातमिति मोदः, वृथागर्वितेयमिति हासः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दृष्ट्वेति । शिरःस्थाने कृतौ पादौ, पादतः पादस्थाने कृतमूर्द्धजां अत एवाशुचिं तां दृष्ट्वा जहास स मुमोद चेत्यन्वयः । तपश्चर्य्या वृथा गमितेति हासः । रन्ध्रान्वेषणं सफलं जातमिति मोदः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दृष्ट्वेति । यया शिरः स्थाने पादौ कृतौ तां पादयोः कृतमूर्धजामत एव अशुचिं  
+तां दितिं शक्रो दृष्ट्वा जहास मुमोद च । जहासेत्यनेन एतावन्तं श्रमं  
+कृत्वापि सह भोक्ष्यसि विज्वर इति आशीर्वादो मात्रा दत्त इति  
+स्मृतिर्व्यञ्जिता । एकश्चकार एवार्थकः । पादयोः मूर्धजस्पर्शस्य  
+पूर्वदक्षिणयोः पादस्थापनस्य चाशुचिकारणत्वं धर्मशास्त्रादौ प्रसिद्धम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+उक्त एवार्थ उपपाद्यते--शिर इत्यादि । शिरसो ऽधस्स्थाने पादौ सुस्पष्टौ कृतौ । एवं च ब्राह्मणस्य शूद्रस्पर्शेनेव शिरःपादस्पर्शतः अशुचिं--प्राप्ताशुचिं तां दृष्ट्वा प्राप्तरन्ध्रत्वात् मुमोद । मोदवशात् जहास च--स्मितमपि प्राप्तवानित्यर्थः । कश्चित्तु शय्यायां यत्र पादौ निधीय्येति तत्र पादयोः स्थाने कृतमूर्धजामित्याह । परिवृत्य शयनमपि किं पापं ? कुतश्च मध्याह्णे यथाप्राप्तशय्याप्रसक्तिः ? तपश्चरन्त्यास्तस्याः कदा ऽपि शय्यामात्रस्य ? वक्तत्रः वदतु यथेष्टमज्ञानात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1043,6 +1483,11 @@ Beholding her ritually impure—with her hair resting at her feet and her feet p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Rāma, Purandara entered into her womb, and that highly self-controlled one served the embryo in seven parts.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1091,6 +1536,37 @@ Purandara entered the aperture of her body (_tasyāḥ śarīravivaraṃ pravive
 
 With resolute composure (_paramātmavān = sāvadhānaḥ / dhairyavān_), Purandara enters her womb and cleaves the fetus into seven.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तादृशपुत्रप्रतिबन्धहेतुपापक्षयार्थमिति शेषः । अथ तामालभ्य स्पृष्ट्वा ऽस्वस्ति गर्भ, भद्रं तवास्तुऽ इत्युक्त्वा स कश्यपस्तपसे ययावित्यन्वयः ।  
+८ ॥ गुणसंपदा शुश्रूषोपयोगिगुणसंपदा ।  
+९ ॥ तामेव गुणसंपदमाह--अग्निमित्यादि ।  
+१० ॥ पुत्रत्वाद्रात्रसंवाहनादि । सर्वेषु कालेषु । तस्या अशुचित्वप्रतीक्षयेति भावः । ननु तद्धन्तृपुत्रप्रेप्सोर्दितः कथं तत्परिचर्याङ्गीकार इति चेद्देवमाययैवेति गृहाण ।  
+११ ॥ दशोने दशभिर्न्यूने ।  
+१३ ॥ हे पुत्र, यं पुत्रमहं त्वत्कृते त्वन्नाशार्थं याचितवती तं तव जयोत्सुकमाधास्ये विगतवैरं भ्रातृस्नेहवन्तमेव करिष्य इत्यन्वयः । त्रैलोक्यविजयं भ्रातृकृतम् । सह तेन भ्रात्रा सह ।  
+१५ ॥ दिनेश्वरे सूर्ये मध्यं प्राप्ते सति शय्यायां शीर्षस्थाने पादौ कृत्वा दितिर्निद्रयापहृता । गृहीतेत्यर्थः । अनेन दिवा स्वापरूपपापेन शय्यापादस्थाने मस्तककरणेन चाशुचित्वं सूचितम् । केचित्तु--उपविष्टाया एव प्रह्वतया पादपर्यन्तं शिरःसंबंधेन शीर्षे पादसंबंधः । तेन ब्राह्मणस्य शूद्रस्पर्श इव शिरसः पादस्पर्शेऽशुचित्वं सूचितम् । तपसि स्थितायाः शय्यासंबन्धाभावेन पूर्वव्याख्याया अयुक्तत्वादित्याहुः । परे तु--भूशयनेऽपि दक्षिणपूर्वदिशोः शिरःस्थापनयोग्यतायाः स्मृतिषूक्तेस्तद्वैपरीत्येन शयनस्याशुचित्वसूचकत्वमस्त्येवेत्याहुः ।  
+शरीरविवरं योनिविवरम् । आत्मवान्सावधानः ।  
+२० ॥ न हन्तव्यमिति । विभागेऽपि प्राणवियोजनं मा कुर्वित्यर्थः ।  
+२२ ॥ तदन्तरं छिद्रम् । आहवे शक्रस्य
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्या इति । शरीरविवरं योनिविवरम् । आत्मवान् धैर्यवान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्या इति । हे राम परमात्मवानतिप्रयत्नशीलः पुरन्दरस्तस्या दितेः  
+शरीरविवरं योनिप्रदेशं प्रविवेश गर्भं च सप्तधा बिभेद  
+अनेकधाभवनानुकूलव्यापारं चकार
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शरीरविवरं गर्भच्छेदाय प्रविवेश । प्रवेशोचितं योनिविवरमित्यर्थः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1108,6 +1584,11 @@ As the embryo weeps loudly beneath the hundred-jointed thunderbolt, Śakra cries
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the embryo being pierced by the thunder-bold of an hundred knots, cried at the top of its voice, and thereat Diti awoke.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1157,6 +1638,28 @@ Being cleft by the hundred-jointed thunderbolt (_bhidyamānas tato garbho vajre�
 
 All three commentators gloss _śataparvaṇā_ as ‘hundred-edged’ (_śatakoṭinā_). Awakened by the loud weeping (_susvaraṃ rodanam_) of her embryo as Indra’s thunderbolt divides it, Diti hears Indra repeatedly addressing the fetus with the words _mā rudo mā rudaḥ_ (‘Do not weep, do not weep!’—derived by **Govindarāja** from the root _rud_ in the unaugmented imperfect after _māṅ_), which in Sarga 47 will furnish the etymology of the seven _Maruts_.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भिद्यमान इति । शतपर्वणा शतकोटिना
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां षट्चत्वारिंशः सर्गः ॥ ४६ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भिद्यमान इति । हे राम ततः इन्द्रकृतभेदानुकूलव्यापारानन्तरं शतपर्वणा  
+शतकोटियुक्तेन वज्रेण भिद्यमानः गर्भः सुस्वरं यथा स्यात्तथा रुरोद  
+ततस्तस्मात् रोदनात् दितिः अबुद्ध्यत
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शतपर्वणेति । ऽशतकोटिःऽ इति प्रसिद्धं शतपर्वत्वं । तत इति । भिद्यमानगर्भस्य रोदनशब्देनेत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1166,6 +1669,11 @@ All three commentators gloss _śataparvaṇā_ as ‘hundred-edged’ (_śatako�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+‘Do not cry, do not cry,’ exclaimed Śakṣa: and even while it was crying, the mighty-minded Vāsava continued piercing it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1205,6 +1713,17 @@ All three commentators gloss _śataparvaṇā_ as ‘hundred-edged’ (_śatako�
 
 ‘Do not weep! Do not weep (_mā rudo mā rudaś ceti_)!’—so Śakra addressed the embryo; and even as it wept, Vāsava of great splendour continued to cleave it (_bibheda ca mahātejā rudantam api vāsavaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मा रुद इति । "रुदिर् अश्रुविमोचने" इत्यस्माल्लुङ् । माङ्योगादडभावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मेति । शक्रः मा रुद्रो मा रुद्र मा रुद्र इति गर्भं पुनः पुनर्व्यभाषत  
+महातेजा वासवः रुदन्तमपि गर्भं बिभेदैव । एकश्चकारः पुनःपुनरर्थकः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1214,6 +1733,11 @@ All three commentators gloss _śataparvaṇā_ as ‘hundred-edged’ (_śatako�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+‘Do not slay it; do not slay it’ said Diti. Thereupon, in consideration of the honour of his mother, Śakra went out.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1267,6 +1791,48 @@ All three commentators gloss _śataparvaṇā_ as ‘hundred-edged’ (_śatako�
 
 Both **Tilaka** and **Govindarāja** explain Diti’s urgent cry _na hantavyam_: ‘Even though you have divided the embryo into pieces, do not bereave those pieces of life (_vibhāge ’pi prāṇaviyojanaṃ mā kuru_)!’ Honouring his step-mother’s command (_mātur vacanagauravāt_), Indra immediately emerges from her womb without slaying the seven fragments.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न हन्तव्य इति । न हन्तव्यः । भेदने कृते ऽपि प्राणवियोजनं मा  
+कुर्वित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । न हन्तव्यः न हन्तव्यः इत्येव वचनं दितिः अब्रवीत् ततः  
+दितिवचनश्रवणानन्तरं मातुः वचनगौरवाद्धेतोः शक्रः निष्पपात दितेः उदरात्  
+निःससार
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+न हन्तव्यो न हन्तव्य इत्येवं दितिरब्रवीत् ।
+
+निष्पपात ततश्शक्रो मातुर्वचनगौरवात् ॥ २१ ॥
+
+न हन्तव्य इति । विभागे ऽपि प्राणवियोजनं मा कुर्वित्यर्थः ॥ १।४६।२०,२१ ॥
+
+॥ १।४६।२२,२३ ॥ प्राञ्जलिर्वज्रसहितो दितिं शक्रो ऽभ्यभाषत ।
+
+अशुचिर्देवि सुप्ता ऽसि पादयोः कृतमूर्धजा ॥ २२ ॥
+
+तदन्तरमहं लब्ध्वा शक्रहन्तारमाहवे ।
+
+अभिदं सप्तधा, देवि तन्मे त्वं क्षन्तुमर्हसि ॥ २३ ॥
+
+(पादयोः कृतमूर्धजा, अत एव अशुचिरसती त्वं सुप्ता ऽसि इत्यन्वयः ।)
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे षट्चत्वारिंशः सर्गः
+
+--
+
+आहवे शक्रस्य--मम हन्तारं अङ्कुरच्छेदन्यायेन अभिन्दं । तन्मे अपचारं त्वं क्षन्तुं अर्हसि । ऽयो हिंसार्थमभिक्रान्तं हन्ति, मन्युरेव मन्युं स्पृशति, न तस्मिन् दोषःऽ इत्यादिधर्मशास्त्रात्
+
+स्ववधप्राप्तगवादेरपि हननमदोष इति मत्वैवेदं कृतं, अतस्त्वया क्षन्तव्यमेव न मयि को ऽपि दोष इत्यर्थः । गर (२३) मानः सर्गः ॥ २३ ॥ ॥ १।४६।२२,२३ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे षट्चत्वारिंशः सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1278,6 +1844,11 @@ Both **Tilaka** and **Govindarāja** explain Diti’s urgent cry _na hantavyam_:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then he with clasped palms accosted Diti, saying, ‘O worshipful one, you did sleep with they feet placed where your head should have lain, and hast therefore become impure. And finding this opportunity, I severed in seven pieces that would-be slayer of mine in battle. Do you, O worshipful one, excuse me.’
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1362,6 +1933,29 @@ Indra humbly folding his palms that are still handling his bloody Thunderbolt
 **46.22–23 (tad antaram ahaṃ labdhvā)**
 
 Standing before her with folded hands while still holding the thunderbolt (_prāñjalir vajrasahitaḥ_), Indra points out the exact ritual loophole (_antaram_, ‘flaw, opening’, **Tilaka**, **Govindarāja**, **Śiromaṇi**)—her sleeping impurely at midday with her hair touching her feet—that annulled Kaśyapa’s condition and justified his pre-emptive strike in self-defence.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे षट्चत्वारिंशः सर्गः  
+॥ ४६ ॥
+
+तदिति । अन्तरमवकाशम् । क्षन्तुमर्हसि ऽस्वहिंसापरां गामपि हिंस्यात्ऽ  
+इतिन्यायेन युक्तत्वादिति भावः
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने षट्चत्वारिंशः सर्गः ॥ ४६ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्राञ्जलिरिति । प्राञ्जलिः प्रणयसूचकबद्धयुगलकरः शक्रः दितिमभ्यभाषत ।  
+अभिभाषणमेवाह हे देवि पादयोः कृतमूर्धजा अत एव अशुचिस्त्वं सुप्तासि  
+तदन्तरं छिद्रं लब्ध्वा आहवे सङ्ग्रामे शक्रहन्तारं त्वद्गर्भमहं सप्तधा  
+अभिदं तन्मे अपराधं क्षन्तुमर्हसि ॥ १।४६।२२,२३ ॥
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ बालकाण्डे  
+षट्चत्वारिंशः सर्गः
 </details>
 </details>
 

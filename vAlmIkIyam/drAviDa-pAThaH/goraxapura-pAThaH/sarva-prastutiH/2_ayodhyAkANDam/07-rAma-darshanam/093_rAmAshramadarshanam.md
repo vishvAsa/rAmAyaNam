@@ -44,6 +44,15 @@ Bharata’s vast fourfold army advances through the wilderness like a monsoon cl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+As through the woods its way pursued 
+That mignty bannered multitude,
+
+Wild elephants in terror fled 
+With all the startled herds they led,
+</details>
+
 <details><summary>मूलम्</summary>
 
 तया महत्या यायिन्या ध्वजिन्या वनवासिनः ।  
@@ -80,6 +89,25 @@ denizens of the woods were frightened and ran away together.
 
 Harassed (_arditāḥ_) by that vast advancing army (_tayā mahatyā yāyinyā dhvajinyā_), the rutting herd-leaders dwelling in the forest (_vana-vāsinaḥ yūthapāḥ mattāḥ_) fled away on all sides together with their herds (_sayūthāḥ sampradudruvuḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तयेति । यायिन्या गच्छन्त्या । यूथपाः गजयूथपाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यात्राकालिकं वृत्तान्तमाह-- तयेत्यादिभिः । यायिन्या गमनशीलया तया  
+ध्वजिन्या सेनया अर्दिताः पीडिताः अत एव मत्ताः दैन्यं प्राप्ताः सयूथाः  
+यूथसहिताः वनवासिनो यूथपाः गजप्रभृतयः सम्प्रदुद्रुवुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ भरतेन चित्रकूटे रामाश्रमसमीपे सेनानिवेशनम्। तयेत्यादि। यायिन्यागच्छन्त्या। यूथनाथस्तु यूथपःऽ ॥ १ ॥
+
+१गच्छन्त्याङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -89,6 +117,12 @@ Harassed (_arditāḥ_) by that vast advancing army (_tayā mahatyā yāyinyā d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And bears and deer were seen on hill, 
+In forest glade, by every rill.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -131,6 +165,41 @@ forest, on the hills and by the rivers.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Bears (_ṛkṣāḥ_), herds of spotted deer (_pṛṣata-saṅghāḥ_), and unspotted _ruru_ stags (_ruravaḥ_) were seen on every side (_samantataḥ_) along the forest-ranges (_vana-rājīṣu_), upon the hills, and by the rivers.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पृषताः सबिन्दवः । रुरवोऽबिन्दवः । अर्दिता दृश्यन्त इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऋक्षा इति । पृषतसङ्घाः बिन्दुमन्मृगसङ्घाः । ऋक्षाः भल्लूकाः । रुरवो  
+बिन्दुरहिताः स्थूलकायाः विकटश्रृङ्गा मृगाः । दृश्यन्ते अदृश्यन्त ।  
+वनराजीष्वित्यादिना अपूर्वमनुष्यादिदर्शनेन स्तब्धेक्षणाः स्थिता  
+इत्युच्यन्ते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पृषतसङ्घाः पृषतबिन्दुसहिताः । रुरवस्तु बिन्दुरहिताः स्थूलकायाः विकटश्रृङ्गाश्च
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ऋक्षा इति । ऋक्षादयः वनराज्यादिषु समन्ततो दृश्यन्ते, तत्र ऋक्षाः  
+भल्लूकाः पृषताः बिन्दुसहिताः रुरवस्तद्रहिताः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पृषतःद्पुळ्ळिमान्। रुरुः ॥ २ ॥
+
+१मुख्याश्चच।
+
+दृश्यन्तेअदृश्यन्तगो।
+
+२वनवाटेषुच।
 </details>
 </details>
 
@@ -185,6 +254,29 @@ army of four divisions.
 
 That righteous-souled son of Daśaratha (_dharmātmā daśarathātmajaḥ_) marched forth joyfully (_prītaḥ sampratasthe_), surrounded by that vast, resounding fourfold army (_vṛto mahatyā nādinyā senayā caturaṅgayā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नादिन्या घोषवत्या ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । नादिन्या रथघोषहेषितबृंहितादिभिरिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । प्रीतः रामनिवासश्रुतिहेतुकप्रीतिविशिष्टः नादिन्या नादविशिष्टया  
+सेनया वृतो भरतः सम्प्रतस्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नादिन्याघोषवत्या ॥ ३ ॥
+
+१यायिन्याङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -194,6 +286,15 @@ That righteous-souled son of Daśaratha (_dharmātmā daśarathātmajaḥ_) marc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Wide as the sea from coast to coast, 
+The high-souled Bharat's mighty host
+
+Covered the earth as cloudy trains 
+Obscure the sky when fall the rains.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -237,6 +338,17 @@ covered the earth as clouds cover the sky in a rainy season.
 
 Resembling the swelling flood of the ocean (_sāgaraugha-nibhā_), the army of high-souled Bharata overspread the earth (_mahīṃ sañchādayāmāsa_), even as a rain-cloud overspreads the sky during the monsoon (_prāvṛṣi dyām ivāmbudaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सागरेति । सागरौघनिभा सागरौघसदृशी महात्मनो भरतस्य सेना प्रावृषि वर्षतां  
+द्यामम्बुदो मेघ इव महीं सञ्छादयामास
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+द्यांआकाशम् ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -246,6 +358,15 @@ Resembling the swelling flood of the ocean (_sāgaraugha-nibhā_), the army of h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The stately elephants he led, 
+And countless steeds the land o'erspread,
+
+So closely crowded that between 
+Their serried ranks no ground was seen.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -289,6 +410,32 @@ earth became invisible for a long time.
 
 Covered over with multitudes of steeds and with elephants (_turaṅgaughair avatatā vāraṇaiś ca_), the great mountain range (_mahāgiriḥ_) became as though shaded from the sun (_anātapam iva_), like the firmament arrayed with clouds (_vyūḍhair meghair iva nabho &#x27;bhavat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्मिन्काले मार्गगमनकाले । सा मही ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तुरङ्गौघैरिति । अवतता निरन्तरा । तस्मिन् काले गमनकाले । चिरकालमित्यनेन  
+कदाचिल्लक्ष्यत इति गम्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तुरङ्गेति । तुरङ्गौघैरश्वसमूहैः महाबलैर्वारणैर्गजैश्च अवतता विस्तृता सा  
+सेना तस्मिन्काले चिरङ्कालमनालक्ष्या लक्षयितुमशक्या बभूव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अवतताव्याप्ता ॥ ५ ॥
+
+१महाबलैःच।
+
+२साच। (साचमूःति।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -298,6 +445,18 @@ Covered over with multitudes of steeds and with elephants (_turaṅgaughair avat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then when the host had travelled far, 
+And steeds were worn who drew the car,
+
+The glorious Bharat thus addressed 
+Vas'ishtha, of his lords the best:
+
+'The spot, methinks, we now behold 
+Of which the holy hermit told,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -342,6 +501,34 @@ fully exhausted, said to Vasishta, the most segaceios of his counsellors (as fol
 
 Having travelled a long distance (_yātvā dūram adhvānam_) until his mounts and vehicles were thoroughly exhausted (_supariśrānta-vāhanaḥ_), the illustrious Bharata spoke to Vasiṣṭha, the foremost of counselors (_mantriṇāṃ varam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्त्रिणां मन्त्रविदां वरं श्रेष्ठम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । मन्त्रिणां मन्त्रविदाम् । यद्वा औचित्यान्मन्त्रशब्दः  
+कार्य्यविचारे वर्त्तते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मन्त्रिणां वरं मन्त्रज्ञानां श्रेष्ठम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स भरतः दूरमध्वानं गत्वा मन्त्रिणां वरं श्रेष्ठं वशिष्ठमुवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मन्त्रिणांमन्त्रविदां वरंवरिष्ठम् ॥ ६ ॥
+
+औचित्यात् मन्त्रशब्दः कार्यविचारे वर्ततेगो। पुरोहितोऽपि सन् वसिष्ठः मन्त्रिप्रधानोऽपीति बालकाण्डोपक्रम एवोक्तम्।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -359,6 +546,12 @@ Recognizing Mount Citrakūṭa, the Mandākinī river, and the dark forest descr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For, as his words described, I trace 
+Each several feature of the place:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -406,6 +599,34 @@ that we reached that area of which Bharadwaja spoke."
 
 “Seeing the appearance of this region (_yādṛśaṃ lakṣyate rūpam_), and recalling exactly how it was heard of by me (_yathā caiva śrutaṃ mayā_), clearly we have reached that very country (_vyaktaṃ prāptāḥ sma taṃ deśam_) of which Bharadvāja spoke (_bharadvājo yam abravīt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भरद्वाजो यं देशं चित्रकूटं यादृशमब्रवीद्यथा चास्माभिः श्रुतं तथैवास्य देशस्य रूपं लक्ष्यते । तस्माद्व्यक्तं तं देशं प्राप्ताः स्म । छान्दसो विसर्गलोपः ।
+
+प्राप्तिमेव विवृणोति—अयमिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यादृशमिति । अस्य देशस्य यादृशं रूपं लक्ष्यते । मन्दाकिनी ।  
+चित्रकूटमध्यवर्त्तित्वरूपं मया च यथा येन प्रकारेण श्रुतं भरद्वाजात् तथा  
+दृश्यत इति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यादृशमिति । यं देशं चित्रकूटं यादृशं यादृशरूपविशिष्टं भरद्वाजो ऽब्रवीत्  
+मया च श्रुतं तादृशमेव रूपमत्र लक्ष्यते अतस्तं व्यक्तं चित्रकूटं वयं  
+प्राप्ताः स्मः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यादृशमित्यादि। भरद्वाजः यं देशंचित्रकूटदेशं यादृशमब्रवीत्, मया च यथा श्रुतं तस्मात्, तथैवैतद्देशस्य रूपं स्वरूपं लक्ष्यतेअनुभूयते। तस्मात् व्यक्तंनिश्चितं देशंचित्रकूटदेशं प्राप्ताः स्म, छान्दसः सकारलोपः ॥ ७ ॥
+
+प्राप्तिमेव विवृणोतिअयमित्यादि। अपरोक्षतयाऽनुभूयमान इत्यर्थः। अदूरादिति पदम् ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -418,6 +639,18 @@ that we reached that area of which Bharadwaja spoke."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Before us Chitrakúta shows, 
+Mandákiní beside us flows:
+
+Afar umbrageous woods arise 
+Like darksome clouds that veil the skies.
+
+Now tread these mountain-beasts of mine 
+On Chitrakúta's fair incline.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -490,6 +723,35 @@ mountain are being trampled."
 
 **9:** The delightful tablelands of Mount Citrakūṭa (_gireḥ sānūni ramyāṇi citrakūṭasya_) are now being trampled (_avamṛdyante_) by my mountain-like elephants (_vāraṇair māmakaiḥ parvatopamaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अवमृद्यन्ते पीड्यन्ते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदेवाह--अयमित्यादिना । अयं पुरोवर्त्ती गिरिश्चित्रकूटो भवति तथेयं  
+मन्दाकिनी भवति । एतत् अनयोर्मध्यवर्त्ति वनं नीलमेघनिभं प्रकाशते
+
+अथ तद्देशप्राप्तिं दर्शयति--गिरेः सानूनीति । सानूनि एतानीति सिद्धम् ।  
+अवमृद्यन्ते भज्यन्ते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अयमिति । यतः नीलमेघनिभं नीलमेघसदृशमेतद्वनं दूरात्प्रकाशते अतः अयमेव  
+चित्रकूटो गिरिः मन्दाकिनी तदभिधा नदी इयमेव, एतेनेदमेव रूपं भरद्वाजेन  
+बोधितमिति सूचितम्
+
+गिरेरिति । चित्रकूटस्य गिरेः सानूनि मामकैर्वारणैर्गजैः अवमृद्यन्ते  
+पीड्यन्ते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रथमदर्शनत्वात् अवमृद्यन्तेपीड्यन्त इति यावत् ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -499,6 +761,15 @@ mountain are being trampled."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The trees their rain of blossoms shed 
+On table-lands beneath them spread,
+
+As from black clouds the floods descend 
+When the hot days of summer end.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -542,6 +813,31 @@ clouds shower water in a rainy season."
 
 These trees upon the mountain ridges (_ete nagāḥ parvata-sānuṣu_) are shedding their blossoms (_muñcanti kusumāni_), just as dark water-bearing clouds pour down rain (_toyaṃ toyadharā ghanāḥ_) at the close of the summer heat (_ātapāpāye_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अत एवैते नगाꣳ वृक्षा गजानामाघातेन चलितशाखाः पर्वतसानुषु कुसुमानि मुञ्चन्ति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ रामनिवासत्वेन भोग्यताबुद्ध्या तद्वनं भ्रातरं प्रति  
+वर्णयति--मुञ्चन्तीत्यादिना । एते वकुला इत्यर्थः । आतपापाये घर्मान्ते,  
+वर्षाकाल इति यावत् । तोयधरा इति नीलत्वे हेतुः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मुञ्चन्तीति । एते नीलाः नगाः वृक्षाः पर्वतसानुषु कुसुमानि मुञ्चन्ति,  
+तत्र दृष्टान्तः आतपापाये तोयधराः घनाः तोयमिव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अत एवैते नगाःवृक्षाः पर्वतसानुषु कुसुमानि मुञ्चन्ति। आतपापायेवर्षाकाले घना इव स्थिता नगा इत्यन्वयः ॥ १० ॥
+
+शरत्कालिकमेघस्यापि घनपदवाच्यत्वात् तद्व्यावृत्तये तोयधरा इति।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -551,6 +847,14 @@ These trees upon the mountain ridges (_ete nagāḥ parvata-sānuṣu_) are shed
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+S'atrughna, look, the mountain see 
+Where heavenly minstrels wander free,
+
+And horses browse beneath the steep. Countless as monsters in the deep.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -597,6 +901,12 @@ with horses on every side, as a sea is infested by allegators."
 
 Behold, O Śatrughna, this mountain—a region frequented by Kinnaras (_kinnarācaritaṃ deśam_)—thronged on every side with deer (_mṛgaiḥ samantād ākīrṇam_), like the ocean teeming with _makaras_ (_makarair iva sāgaram_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+किन्नरेति । हे शत्रुघ्न मकरैराकीर्णं सागरमिव हयैराकीर्णं किन्नराचरितं  
+देशं पश्य
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -606,6 +916,15 @@ Behold, O Śatrughna, this mountain—a region frequented by Kinnaras (_kinnarā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Scared by my host the mountain deer 
+Starting with tempest speed appear
+
+Like the long lines of cloud that fly 
+In autumn through the windy sky.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -650,6 +969,44 @@ appear like a mass of clouds driven by the wind in the sky in antumn."
 
 Driven onward (_pracoditāḥ_), these swift-speeding herds of deer (_ete mṛga-gaṇāḥ śīghra-vegāḥ_) shine like a line of clouds in the sky (_megha-rājir ivāmbare_) impelled by the wind in autumn (_vāyu-praviddhā śaradi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रचोदिताः सैनिकैः । वायुप्रविद्धाः वायुप्रेरिताः । मेघजाला मेघसमूहाः । ऽमेघराजयःऽ इति पाठान्तरम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एत इति । प्रचोदिताः सैनिकैरिति शेषः । प्रविद्धा प्रेरितेति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एते इति । प्रचोदिताः सेनाजनैः प्रेरिताः प्रचालिता इत्यर्थः, अत एव  
+शीघ्रवेगाः एते मृगगणाः भान्ति, तत्र दृष्टान्तः शरदि वायुप्रविद्धाः  
+वायुना प्रचालिताः अम्बरे आकाशे मेघजाला इव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एते मृगगणा भान्ति शीघ्रवेगाः प्रचोदिताः।
+
+वायुप्रविद्धाः शरदि मेघ ४राजिरिवाम्बरे ॥ १२ ॥
+
+प्रचोदिता इति। सैनिकैरिति शेषः। वायुना प्रविद्धाःक्षिप्ताः ॥ १२ ॥
+
+किन्नराचरितदेशरूपं पर्वतमित्यन्वयः।
+
+१चरितोद्देशंङ।
+
+२पर्वतेच।
+
+३हयैःच।
+
+४जाला इवाच।
+
+॥ २।९३।११,१२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -667,6 +1024,12 @@ Bharata admires his soldiers crowned with floral chaplets like southerners, rema
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+See, every warrior shows his head 
+With fragrant blooms engarlanded;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -713,6 +1076,44 @@ of flowers, resemble the people of the south."
 
 With their cloud-dark shields (_megha-prakāśaiḥ phalakaiḥ_), these soldiers are placing fragrant chaplets of flowers upon their heads (_kurvanti kusumāpīḍān śirassu surabhīn amī_), just like the men of the southern country (_dākṣiṇātyā yathā narāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अमी भटा मेघप्रकाशैः फलकैः शस्त्रनिवारणचर्मभिरुपलक्षिता दाक्षिणात्या नरा इव शिरःसु कुसुमापीडान्कुसुमनिर्मितभूषणविशेषान्कुर्वन्ति धारयन्तीति तीर्थः । अमी वृक्षा निबिडप्रलयप्रपलाशभूयिष्ठतया मेघवदवभासमानैः फलकैर्महास्कन्धशाखाभिरुपलक्षिता दाक्षिणात्या दक्षिणदिग्भवाः शशिप्र-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुर्वन्तीति । अमी भटाः मेघप्रकाशैः फलकैः केशबन्धविशेषैः वनसञ्चारार्थं  
+कल्पितैरुपलक्षिताः सन्तः । दाक्षिणात्या नरा यथा दाक्षिणात्या नरा इव ।  
+शिरस्सु कुसुमापीडान् कुसुमशेखरान् कुर्वन्ति । "आपीडशेखरोत्तंसावतंसाः  
+शिरसि स्रजः ।" इति हलायुधः । दाक्षिणात्या हि केशानुद्धृत्य बद्ध्वा  
+कुसुमापीडैरलङ्कुर्वन्ति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दक्षिणदिग्भवा नराः मेघप्रकाशैर्ऋक्षादिनीलचर्मपिनद्धतया नीलमेघतुल्यैः फलकैः साधनभूतैः शिरस्सु कुसुमापीडान् कुसुमसमूहान्यथा कुर्वन्ति यथा धारयन्ति तथैवामी वृक्षाः कुसुमापीडान् कुसुमस्तबकान् शिरस्सु धारयन्ति । दाक्षिणात्या हि फलकान् ऋक्षादिचर्मापिनद्धान् कृत्वा तेषु पुष्पाणि विकिर्य शिरस्सुधारयन्तीति प्रांसेद्धिः । यद्वा अमी भटाः मेघप्रकाशैः फलकैरुपलक्षिताः सन्तः दाक्षिणात्या नरा इव कुसुमापीडान् कुसुमशेखरान् शिरस्सु कुर्वान्ति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कुर्वन्तीति । अमी सैनिकाः तरवो वा शिरःसु सुरभीन् सुगन्धवतः कुसुमापीडान्  
+कृष्णपुष्पनिर्मितभूषणविशेषान् कुसुमगुच्छान्वा कुर्वन्ति धारयन्तीत्यर्थः,  
+तत्र दृष्टान्तः मेघप्रकाशैः मेघसङ्काशैः फलकैः खड्गादिप्रहारनिवारकचर्मभिः  
+उपलक्षिताः दाक्षिणात्याः नरा यथा
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कुर्वन्तीत्यादि। दाक्षिणात्याःदक्षिणदण्डकारण्यभवाः। मेघप्रकाशैःअतिनिबिडोपचितप्रत्यग्रपलाशभूयिष्ठतया मेघवदवभासमानैः फलकैःमहास्कन्धशाखिभिरुपलक्षिता अमी वाजिनःवाजःफलादि, तदस्त्येषां अस्मिन्निति वावृक्षा इति यावत्। वृक्षवर्णनप्रकरणाच्चायमर्थः सिद्धः। अत एते शशिप्रभान् सुरभीन् कुसुमापीडान्स्तबकशेखरान् कुर्वन्तिवहन्तीति यावत्। आपीडशेखरोत्तंसाऽवतंसाः शिरसि स्रजःऽ हरिः। नानाऽन्य इहाहतदसङ्गतम् ॥ १३ ॥
+
+दक्षिणादिग्भवा नराः मेघप्रकाशैःऋक्षादिनीलचर्मपिनद्धतया नीलमेघतुल्यैः फलकैः साधनभूतैः शिरस्सु कुसुमापीडान् कुसुमसमूहान् यथा कुर्वन्ति यथा धारयन्ति, तथैव अमी वृक्षाः कुसुमापीडान्कुसुमस्तबकान् शिरस्सु धारयन्ति। दाक्षिणात्या हि फलकान् ऋक्षादिचर्मपिनद्धान् कृत्वा तेषु पुष्पाणि विकीर्य शिरस्सु धारयन्तीति प्रसिद्धिः। यद्वाअमी भटाः मेघप्रकाशैः फलकैरुपलक्षिताः सन्तः दाक्षिणात्या नरा इव कुसुमापीडान्कुसुमशेखरान् शिरस्सु कुर्वन्तिती। अमी भटाः मेघप्रकाशैः फलकैःकेशबन्धविशेषैः वनसञ्चारार्थं कल्पितैः उपलक्षिताः सन्तः दाक्षिणात्या यथा नराःदाक्षिणात्या नरा इव शिरस्सु कुसुमापीडान् कुर्वन्ति। दाक्षिणात्या हि केशानुद्धृत्य बध्वा कुसुमापीडैरलङ्कुर्वन्तिगो। अत्र गोविन्दराजयोजना स्वरसा। परन्तु तत्रापि अमीवृक्षाःऽ इति व्याख्यानं युक्तम्। भटानां तथा शेखरधारणं तु तद्देशीयानां असम्भवि। अतः पुष्पितान् वृक्षान् दृष्ट्वेयमुक्तिः स्यात्। भटानां शिरस्सु पतितानि पुष्पाणि वीक्ष्य वा तथोक्तिः स्यात् ॥
+
+१शिरस्सु सुरभीनमीङ। च। झ। शिरस्सुसुरभीनगाःङ।
+
+२यथा नराःङ। च। झ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -722,6 +1123,17 @@ With their cloud-dark shields (_megha-prakāśaiḥ phalakaiḥ_), these soldier
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+All look like southern soldiers who 
+Lift up their shields of azure hue.
+
+This lonely wood beneath the hill. That was so dark and drear and still,
+
+Covered with men in endless streams 
+Now like Ayodhyá's city seems.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -765,6 +1177,33 @@ like Ayodhya, swarning with people."
 
 This forest of formidable aspect (_idaṃ vanaṃ ghora-pradarśanam_), which formerly was silent and solitary (_niṣkūjam iva bhūtvā_), now appears to me (_samprati pratibhāti mā_) like Ayodhyā thronged with people (_ayodhyeva janākīrṇā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निष्कूजमिति । घोरप्रदर्शनं क्रूरदर्शनमिदं वनं पुरा निष्कूजमिव भूत्वा  
+निर्जनं भूत्वेति यावत् । सम्प्रति जनाकीर्णा अयोध्या सौम्यनगरीव मा मां  
+प्रतिभाति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+निष्कूजमिव भूत्वा पूर्वं जनशब्दरहितं भूत्वा स्थितमिदं वनं संप्रति जनाकीर्णायोध्येव प्रतिभातीति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निष्कूजमिति । निष्कूजं शब्दरहितमत एव घोरं प्रदर्शनं यस्य तदिदं वनं  
+सम्प्रति जनाकीर्णं भूत्वा अयोध्येव मे प्रतिभाति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+निष्कूजंनिश्शब्दं इव ॥ १४ ॥
+
+पुरा एवंभूतं सम्प्रति असंख्ययोधपूर्णत्वात् जनाकीर्णायोध्येव मामां प्रति भाति ॥
+
+१समाकीर्णांङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -774,6 +1213,12 @@ This forest of formidable aspect (_idaṃ vanaṃ ghora-pradarśanam_), which fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The dust which countless hoofs excite 
+Obscures the sky and veils the light;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -817,6 +1262,44 @@ carries it away immediately as if to give me pleasure."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The dust raised by the hooves (_khurair udīrito reṇuḥ_) stands obscuring the sky (_divaṃ pracchādya tiṣṭhati_), yet the wind swiftly carries it away (_taṃ vahaty anilaḥ śīghram_), as though doing me a favour (_kurvann iva mama priyam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तरुणाभासां तरुणचन्द्रार्कसदृशीम् । क्वचिद्भागे स्फटिकादिनिर्मितां क्वचिद्भागे पद्मरागादिनिर्मितामिति यावत् । नियुक्ताम् । वाहकैरिति शेषः ।  
+३८ ॥ गङ्गायाः परवेलायां पश्चिमतीरे स्थिता सेना गिरिषु नदीषु च वर्तमानवनान्यतिक्रम्य । प्रयाता बभूवेति शेषः ।  
+३९ ॥ सेति ।  
+४० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽयोध्याकाण्डे द्विनवतितमः सर्गः ।  
+यायिन्या गच्छन्त्या । यूथपा यूथनाथाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+खुरैरिति । हयादिखुरैरुदीरितः उत्थापितो रेणुर्दिवं प्रच्छाद्य तिष्ठति ।  
+वहति द्रुतमपनयति । कुर्वन्निव मम प्रियं रामाश्रमदर्शनप्रदानादिति भावः ।  
+अनेनावगम्यते रामाश्रमवर्णनं तदधिष्ठितत्वेन प्रीतिहेतुत्वादिति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दावं वनं प्रच्छाद्य "दवदावौ वनारण्य वह्नी" इत्यमरः । दिवं प्रच्छाद्येति वा पाठःशीघ्रं तं वहति तं द्रुतमपनयतीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+खुरैरिति । खुरैः अश्वादिशफैः उदीरितो यो रेणुः दिवं प्रच्छाद्य तिष्ठति तं  
+रेणुं मम प्रियं कुर्वन्निव अनिलः वायुः शीघ्रं वहति अन्यत्र प्रापयति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मम प्रियं कुर्वन्निवेति। चित्रकूटदेशदर्शननिरोधनिवर्तकत्वादित्याशयः ॥ १५ ॥
+
+१खुरैरुद्दीपितोङ।
+
+२दावंङ।
+
+रामाश्रमदर्शनप्रदानादिति भावःगो।
 </details>
 </details>
 
@@ -871,6 +1354,25 @@ charioteers are rushing together rapidly in the forest."
 
 Behold, O Śatrughna, these chariots yoked with steeds (_syandanāṃs turagopetān_) and guided by chief charioteers (_sūta-mukhyair adhiṣṭhitān_), rushing swiftly through the forest (_etān sampatataḥ śīghraṃ kānane_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वक्ष्यमाणत्रासहेतुत्वेनाह--स्यन्दनानिति । सूतमुख्यैः सारथिमुख्यैः ।  
+सम्पततः रामदर्शनकुतूहलेन सम्यग्गच्छतः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्यन्दनानिति । तुरगोपेतान् अश्वैर्युक्तान् शीघ्रं सम्पततो गच्छतः एतान्  
+स्यन्दनान् रथान् त्वं पश्य
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शीघ्रं पतत इति। गच्छत इत्यर्थः। काननभुवः कठिनत्वादित्याशयः ॥ १६ ॥
+
+वक्ष्यमाणत्रासहेतुत्वेनाहस्यन्दनानितिगो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -880,6 +1382,30 @@ Behold, O Śatrughna, these chariots yoked with steeds (_syandanāṃs turagopet
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But see, swift winds those clouds dispel 
+As if they strove to please me well.
+
+See, guided in their swift career 
+By many a skilful charioteer,
+
+Those cars by fleetest coursers drawn 
+Race onward over glade and lawn.
+
+Look, startled as the host comes near 
+The lovely peacocks fly in fear,
+
+Gorgeous as if the fairest blooms 
+Of earth had glorified their plumes.
+
+Look where the sheltering covert shows 
+The trooping deer, both bucks and does,
+
+That occupy in countless herds 
+This mountain populous with birds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -906,6 +1432,13 @@ _________________
 
 Behold these lovely-plumaged peacocks (_etān barhiṇaḥ priya-darśanān_), terrified (_vitrāsitān_) and swiftly entering (_āviśataḥ śīghram_) this mountain abode of birds (_etam adhivāsaṃ patatriṇaḥ_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतानिति । प्रियदर्शनान् एतान् बर्हिणो  
+मयूरान्वित्रासितान्सेनादर्शनहेतुकवित्रासविशिष्टान्पश्य, एवं शीघ्रमापततः  
+पतत्त्रिणः पक्षिणः अधिवासं निवासाश्रयं शैलं पश्य
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -923,6 +1456,12 @@ Praising the hermitage grove as the pathway to heaven, Bharata sends scouts to s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Most lovely to my mind appears 
+This place which every charm endears:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -967,6 +1506,40 @@ threshold of heaven, it is clearly an abode of ascetics."
 
 “This region appears to me (_ayaṃ deśaḥ pratibhāti mā_) exceedingly delightful to the mind (_atimātraṃ manojñaḥ_); this abode of ascetics (_tāpasānāṃ nivāso &#x27;yam_) is clearly like the very pathway to heaven (_vyaktaṃ svarga-patho yathā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अतिमात्रमिति । अतिमात्रं मनोज्ञ इति सम्बन्धः । अत एव स्वर्गपथो यथा  
+स्वर्गप्रदेश इव । मा मां प्रतिभाति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अतीति । अयं देशः अतिमात्रमतीव मनोज्ञो रमणीयः मे प्रतिभाति, तत्र हेतुः  
+यतो ऽयं तापसानां निवासः अत एव स्वर्गपथः स्वर्गतुल्यः व्यक्तं  
+प्रस्फुटमेतत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अतिमात्रमयं देशः मनोज्ञः प्रतिभाति ३मा।
+
+तापसानां निवासोऽयं व्यक्तं स्वर्गपथो यथा ॥ १८ ॥
+
+व्यक्तंस्पष्टम्। स्वर्गपथःस्वर्गप्रदेश इत्यर्थः ॥ १८ ॥
+
+एतं अधिवासंवासस्थानं शीघ्रं आविशतः।
+
+१एवमापततः शैलंच।
+
+२पतत्त्रिणाम्च।
+
+अतिमात्रं मनोज्ञः।
+
+३मेच।
+
+॥ २।९३।१७,१८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -976,6 +1549,12 @@ threshold of heaven, it is clearly an abode of ascetics."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Fair as the road where tread the Blest; 
+Here holy hermits take their rest,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1020,6 +1599,24 @@ are seen as if studded with flowers."
 
 Many spotted deer accompanied by their does (_mṛgā mṛgībhiḥ sahitā bahavaḥ pṛṣatāḥ_) are seen in the forest (_lakṣyante vane_), charming in form (_manojña-rūpāḥ_) as though dappled with flowers (_kusumair iva citritāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मृगा इति । पृषताः बिन्दुमृगाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मृगा इति । मृगीभिः सहिताः मनोज्ञरूपाः पृषताः सबिन्दवो मृगाः कुसुमैः  
+चित्रिता इव लक्ष्यन्ते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पृषतानां सबिन्दुत्वात् कुसुमैः चित्रिता इवेति ॥ १९ ॥
+
+पृषता मृगाः इत्यन्वयः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1029,6 +1626,15 @@ Many spotted deer accompanied by their does (_mṛgā mṛgībhiḥ sahitā baha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then let the army onward press 
+And duly search each green recess
+
+For the two lion-lords, till we 
+Ráma once more and Lakshman see.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1069,6 +1675,31 @@ men, Rama and Lakshamana."
 
 Let the disciplined soldiers advance (_sādhu-sainyāḥ pratiṣṭhantām_) and search thoroughly in the forest (_vicinvantu ca kānane_), so that those two tigers among men, Rāma and Lakṣmaṇa, may be found (_yathā tau puruṣa-vyāghrau dṛśyete rāma-lakṣmaṇau_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+साध्विति । साधुसैन्याः उचिताः सैनिकाः । "साधुः स्त्रिषूचिते सौम्ये  
+सज्ज्ने वार्द्धुषौ पुमान् ।" इति वैजयन्ती । प्रतिष्ठान्तां  
+गच्छन्त्वित्यर्थः । दृश्येते दृश्येयाताम् । लकारव्यत्यय आर्षः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+साधुसैन्याः उचिताः सैनिकाः प्रतिष्ठन्तां गच्छन्त्वित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+साध्विति । सैन्याः साधु यथा स्यात्तथा प्रतिष्ठन्तां काननं वनं  
+विचिन्वन्तु च । तत्प्रयोजनमाह-- यथा पुरुषव्याघ्रौ रामलक्ष्मणौ दृश्येते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+साधुसम्यक्यथोचितम्, साधुस्त्रिषूचिते सौम्येऽ इति वैजयन्ती। प्रतिष्ठन्तांप्रस्थापनं कुर्वन्ताम्। किमर्थमित्यतःविचिन्वन्त्वित्यादि। चिञ् द्विकर्मकः ॥ २० ॥
+
+साधुऽ इति प्रत्येकं पदं तृप्तिसूचकम्। सैन्याः प्रतिष्ठन्तांअत्रैव प्रतिष्ठिता भवन्तु इति वा ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1078,6 +1709,18 @@ Let the disciplined soldiers advance (_sādhu-sainyāḥ pratiṣṭhantām_) an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus Bharat spoke: and hero bands 
+Of men with weapons in their hands
+
+Entered the tangled forest: then 
+A spire of smoke appeared in ken.
+
+Soon as they saw the rising smoke 
+To Bharat they returned and spoke:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1125,6 +1768,12 @@ into the forest suddenly they observed a plume of smoke rising.
 
 Hearing the command of Bharata (_bharatasya vacaḥ śrutvā_), valiant men with weapons in their hands (_puruṣāḥ śastra-pāṇayaḥ śūrāḥ_) entered that forest (_viviśus tad vanam_) and thereupon beheld a column of smoke (_dhūmaṃ ca dadṛśus tataḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भरतस्येति । भरतस्य वचः श्रुत्वा शस्त्रपाणयः पुरुषाः तद्वनं विविशुः, ततो  
+ऽनन्तरं दूराद्धूमाग्रं ददृशुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1134,6 +1783,15 @@ Hearing the command of Bharata (_bharatasya vacaḥ śrutvā_), valiant men with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'No fire where men are not: 'tis clear 
+That Raghu's sons are dwelling here.
+
+Or if not here those heros dwell 
+Whose mighty arms their foeman quell,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1178,6 +1836,40 @@ fire in a deserted place. Assuredly, Rama and Lakshmana are there."
 
 Having espied the rising crest of smoke (_te samālokya dhūmāgram_), they returned and spoke to Bharata (_ūcur bharatam āgatāḥ_): “Fire does not exist in an uninhabited place (_nāmanuṣye bhavaty agniḥ_); clearly the two Rāghavas are right here (_vyaktam atraiva rāghavau_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त इति । धूमाग्रं धूमशिखाम् । अमनुष्ये मनुष्यरहिते देशे । अग्निः  
+धूमरेखाविशेषनिश्चितः न भवति । अत्र अत्रैव वह्निमत्प्रदेशे राघवौ स्तः ।  
+व्यक्तं ध्रुवम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । ते वनप्रवेशनकर्तारः पुरुषाः धूमाग्रं समालोक्य भरतमागताः  
+प्राप्ताः सन्तः ऊचुः । तद्वचनाकारमाह-- अमनुष्ये मनुष्यरहिते देशे  
+अग्निर्न भवति एतादृशवने इति शेषः, तेन धूमलिङ्गकानुमानेन  
+वह्िनरस्माभिर्निश्चित इति ध्वनितमतः राघवौ अत्रैव इति  
+व्यक्तमस्माभिर्निश्चितम् । एतेन तस्मिन् वने दावाभावः सूचितः तेन  
+जलाधिक्यं व्यञ्जितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ते समालोक्य धूमाग्रं ऊचुर्भरतमागताः।
+
+नामनुष्ये भवत्यग्निः व्यक्तमत्रैव राघवौ ॥ २२ ॥
+
+धूमाग्रंधूमशिखां आलोक्य तेन अग्निं तत्साधकत्वेन सामान्यतो राघवौ चानुमाय भरतमूचुः। किमूचुरित्यतः नामनुष्य इत्यादि। विमतो धूमःकारणपूर्वकःकार्यत्वात्, अनेवंत्वे एवंत्वातिपात इत्यनुमानेन अनुभूतधूमबलसिद्धः योऽयमग्निरस्ति विशिष्टः, असौ मनुष्यकारणक एव भवितुमर्हति, अग्निविशेषत्वात्। मनुष्यरूपकारणाभावे तु नायमग्निर्भवितुमर्हति। यश्च तत्कारणं मनुष्यः तौ रामलक्ष्मणावेव व्यक्तं भवितुमर्हतः ॥ २२ ॥
+
+१व्यचिन्वंस्तद्वनंङ।
+
+२धूमं चङ।
+
+धूमाग्रमित्यनेन दावानलधूमो व्यावर्त्यते। तेन च नामनुष्ये भवत्यग्निःऽ इति समर्थनं युक्तमेव।
+
+॥ २।९३।२१,२२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1195,6 +1887,12 @@ Ordering his army to halt in quiet discipline lest the hermitage be disturbed, B
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Still other hermits here must be 
+Like Ráma, true and good as he.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1239,6 +1937,35 @@ foes here, obviously there are other ascetics like Rama here."
 
 Or if those two tigers among men, the foe-scorching princes, are not here (_atha nātra nara-vyāghrau rājaputrau parantapau_), methinks other ascetics equal to Rāma (_manye rāmopamāḥ tapasvinaḥ_) are clearly dwelling here (_santi vyaktam atra_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेति । अथ यदि न स्त इत्यर्थः । तपस्विनः सन्ति, ते प्रष्टव्या इति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नरव्याघ्रौ अत्र यदि न स्त इति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इदमनुमानं जनसामान्यबोधकमिति द्योतयः न्नाह-- अथेति । अथ यदि नरव्याघ्रौ न  
+तर्हि रामोपमा अन्ये तपस्विनः सन्ति, रामोपमा इत्यनेन तद्वननिवासस्य  
+असमर्थजनाशक्यत्वं व्यञ्जितमेतेनात्र रामस्याभावे ऽपि रामनिवासस्थलनिश्चयो  
+ऽवश्यं भविष्यतीति सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ पुरुषान्तरमूलकत्वस्याग्नेः सम्भवात्, राजनि च सर्वथा राघवमूलकःऽ इति भीत्या वक्तुमशक्नुवन्तः पक्षान्तरमुपाददतेअथेत्यादि। अत्रअनुमिताग्निविषये राजपुत्रौ यदि कारणं न भविष्यतः, तदा अन्ये रामोपमास्तपस्विन एवात्र सन्तीति व्यक्तं रामस्त्वत्रैव प्रदेशेऽ इत्याप्तवाक्यात् सिद्धम्। स चानुमिताग्निमूलतपस्विमुखाद्वा सुबोधः आश्रमविशेषो रामस्य इत्युक्तवन्त इत्यर्थः ॥ २३ ॥
+
+१अथवा तौङ।
+
+२मन्येङ।
+
+रामस्यात्राभावेऽपि अत्रत्यतपस्विजनानां विचारणे रामावासस्थानं ज्ञास्येतैवेत्याशयः। अत एव रामोपमाःऽ इति।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1248,6 +1975,15 @@ Or if those two tigers among men, the foe-scorching princes, are not here (_atha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His ears attentive Bharat lent 
+To their resistless argument,
+
+Then to his troops the chief who broke 
+His foe's embattled armies spoke:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1291,6 +2027,26 @@ forces, spoke to the entire army (as follows)
 
 Hearing that speech of theirs approved by the wise (_tac chrutvā teṣāṃ vacanaṃ sādhu-sammatam_), Bharata, the crusher of enemy hosts (_amitra-bala-mardanaḥ_), spoke to all those soldiers (_sainyān uvāca sarvāṃs tān_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदिति । साधुसम्मतं साधूनां न्यायविदां सम्मतम् । अमित्रबलमर्दनः अमोघशासन  
+इति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । अमित्रबलमर्दनः शत्रुसेनानिषूदनो भरत उवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+साधुसम्मतमिति। न्यायवित्सम्मतं तेषां तद्वचनं श्रुत्वा तत्र प्रदेशे रामावस्थितिं निश्चित्य सर्वांस्तान् सैन्यानुवाच ॥ २४ ॥
+
+प्रियं हितं चऽ इतिवत् साधु सम्मतंऽ इति प्रत्येकं पदं वा।
+
+१सर्वान् स्वान्ङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1300,6 +2056,18 @@ Hearing that speech of theirs approved by the wise (_tac chrutvā teṣāṃ vac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Here let the troops in silence stay; 
+One step beyond they must not stray.
+
+Come Dhrishti and Sumantra, you 
+With me alone the path pursue.'
+
+Their leader's speech the warriors heard, 
+And from his place no soldier stirred,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1344,6 +2112,21 @@ Sumantra and also Dhriti, my spiritual preceptor."
 
 “Let you all remain here watchfully (_yattā bhavantas tiṣṭhantu_); you must not advance any further from this spot (_neto gantavyam agrataḥ_). I alone shall go forward (_aham eva gamiṣyāmi_), together with Sumantra and my preceptor (_sumantro gurur eva ca_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- यत्ता इति । यत्ताः सावधानाः भवन्तस्तिष्ठन्तु इतः अस्मात्  
+स्थानात् अग्रतो ऽग्रे न गन्तव्यमहमेव गमिष्यामि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+किमित्यतःयत्ता इत्यादि। यत्ताःसावधानाः भयभक्तियुक्ताः कोलाहलमकुर्वन्तः तिष्ठन्तु, नेतोऽग्रतो गन्तव्यमिति। धृतिरिति अशोकमन्त्रिणो नामान्तरम् ॥ २५ ॥
+
+अहमेव राजस्सु, मन्त्रिषु सुमन्त्र एव, ऋत्विक्षु वसिष्ठ एव। धृतिरिति पाठे सुमन्त्र एवोच्यतेगो। ९९ सर्गे शत्रुघ्नमनुदर्शयन्ऽ (१), शत्रुघ्नश्चापि रामस्य ववन्दे चरणौऽ (४०) इति कथनात् शत्रुघ्नोऽपि सह गत इति गम्यते। एवं सुमन्त्रस्त्वपि शत्रुघ्नमदूरादन्वपद्यतऽ (३), शत्रुघ्नं चाब्रवीत् हृष्टः तानमत्यांश्च सर्वशःऽ (८), ततः सुमन्त्रेण गुहेन चैवऽ (४१), इति दर्शनात् सुमनत्रादयोऽपि केचन गता इति गम्यते। ऋषिं वसिष्ठं सन्दिश्य मातृ़र्मे शीघ्रमानय। इति त्वरितमग्रे स जगामऽ (२), वसिष्ठः पुरतः कृत्वा दारान् दशरथस्य च। अभिचक्राम तं देशंऽ (१०३१) इति दर्शनात् अन्ते वसिष्ठः कौसल्यादिभिस्सहाऽऽययौ इति गम्यते। जनास्तु यथावकाशं यथाबलं आगताः इति रामं ददर्श सहसा जनःऽ (१०२४५) इति कथनात् गम्यते।
+
+१गुरुरेव चङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1353,6 +2136,18 @@ Sumantra and also Dhriti, my spiritual preceptor."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Bharat beat his eager eyes 
+Where curling smoke was seen to rise.
+
+The host his order well obeyed, 
+And halting there in silence stayed
+
+Watching where from the thicket's shade 
+They saw the smoke appear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1397,6 +2192,17 @@ column of smoke, went forward.
 
 Thus addressed, all of them halted right there on every side (_sarve tatra tasthuḥ samantataḥ_), while Bharata fixed his gaze (_dṛṣṭiṃ samādadhāt_) toward the spot where the crest of smoke rose (_yatra dhūmāgram_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमुक्तास्ततः सर्वे तत्र तस्थुः समन्ततः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । सैन्याः समन्ततः चतुर्दिक्षु तस्थुः भरतस्तु यत्र धूमाग्रं तत्र  
+दृष्टिं समादधत् समस्थापयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1408,6 +2214,14 @@ Thus addressed, all of them halted right there on every side (_sarve tatra tasth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And joy through all the army ran, 
+'Soon shall we meet,' thought every man,
+
+'The prince we hold so dear.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1487,6 +2301,60 @@ and are entering their dwelling places hastily."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Stationed there in order by Bharata (_vyavasthitā yā bharatena_), that army (_sā camūḥ_), beholding the smoke rising ahead (_nirīkṣamāṇāpi ca dhūmam agrataḥ_), became filled with joy (_babhūva hṛṣṭā_), knowing that the reunion with their beloved Rāma would take place before long (_nacireṇa jānatī priyasya rāmasya samāgamaṃ tadā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यत्ता इति । यत्ताः निश्शब्दाः । इतः अस्माद्देशात् । परम् अग्रतः  
+भवद्भिर्न गन्तव्यम् । अहमेव राजसु मन्त्रिषु सुमन्त्र एव ऋत्विक्षु  
+गुरुर्वसिष्ठ एव । धृतिरिति पाठे--सुमन्त्र एवोच्यते
+
+व्यवस्थितेति । अग्रतो धूमं निरीक्षमाणापि च । अनेन रामदर्शनत्वरातिशयः  
+सूच्यते । व्यवस्थित भरतेन व्यवस्थापितेत्यर्थः । भरतेन हेतुना व्यवस्थिता  
+वा । सा चमूः प्रियस्य रामस्य नचिरेण अचिरेण । समागमं जानतौ सती तदा  
+व्यवस्थाकालेपि हृष्टा बभूव । जानकीप्रियस्येति च पाठः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां अयोध्याकाण्डव्याख्यायां त्रिनवतितमः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+व्यवस्थितेति । या चमूः भरतेन व्यवस्थिता व्यवस्थापिता सा चमूः अग्रतः  
+भूमिं धूमधूमवद्देशं निरीक्षमाणा अत एव रामस्य समागमं न चिरेण झटिति जानती  
+सती रुष्टा बभूव
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावयोध्याकाण्डे  
+त्रिनवतितमः सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+व्यवस्थिता या भरतेन सा चमूः
+
+निरीक्षमाणाऽपि च २धूममग्रतः।
+
+बभूव हृष्टा नचिरेण ३जानती
+
+प्रियस्य रामस्य समागमं तदा ॥ २७ ॥
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये अयोध्याकाण्डे त्रिनवतितमः सर्गः
+
+व्यवस्थिताव्यवस्थापितस्थितिका। सार(२७)मानः सर्गः ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायां अयोध्याकाण्डे त्रिनवतितमः सर्गः
+
+१स्सैन्याःच।
+
+२भूमिमग्रतःच।
+
+नचिरेणशीघ्रमेव रामस्य समागमं जानतीप्रतीक्षन्ती।
+
+३जानकीङ।
+
+॥ २।९३।२६,२७ ॥
 </details>
 </details>
 

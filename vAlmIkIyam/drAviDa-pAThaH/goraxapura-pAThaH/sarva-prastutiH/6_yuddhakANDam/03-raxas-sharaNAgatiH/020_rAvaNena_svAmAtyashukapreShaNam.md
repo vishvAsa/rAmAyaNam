@@ -44,6 +44,15 @@ Rāvaṇa's spy Śārdūla reconnoiters the vast monkey host encamped along the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Sárdúla, Rávan's spy, surveyed 
+The legions on the strand arrayed.
+
+And bore, his bosom racked with fear, 
+These tidings to the monarch's ear:
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] ततो निविष्टां ध्वजिनीं सुग्रीवेणाभिपालिताम् ।  
@@ -99,6 +108,13 @@ Sugriva, which was drawn up in a battle array.
 
 Shifting the narrative to Laṅkā after Vibhīṣaṇa's departure (विभीषणनिर्गमनानन्तरं लङ्कावृत्तान्तं प्रस्तौति), **Govindarāja** (_Bhūṣaṇa_) notes that the spy Śārdūla is called `valiant' (वीर्यवान्) to explain how he dared approach so formidable a camp (दर्शनसामर्थ्योक्तिः). **Rāma Varmā** (_Tilaka_) supplies `on the ocean shore' (सागरतीर इति शेषः) for निविष्टाम्, while **Śivasahāya** (_Śiromaṇi_)—reading व्यग्रम्—construes it with the anxious king Rāvaṇa (व्यग्रं राजानं रावणमिदमब्रवीत्).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ विभीषणनिर्गमनानन्तरं लङ्कावृत्तान्तं प्रस्तौति -तत इत्यादिना ॥ निविष्टां समुद्रतीरस्थां । ध्वजिनीं सेनां । वीर्यवानिति दर्शनसामर्थ्योक्तिः ॥ १ ॥
+
+चार इत्यादि सार्धश्लोकः ॥ दुरात्मनः दुर्बुद्धेः । अकाले चारप्रेषितुरित्यर्थः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -108,6 +124,15 @@ Shifting the narrative to Laṅkā after Vibhīṣaṇa's departure (विभ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'They come, they come. A rushing tide, 
+Ten leagues they spread from side to side,
+
+And on to storm thy citv press, 
+Fierce rovers of the wilderness.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -151,6 +176,16 @@ is approaching Lanka.".
 
 And entering Laṅkā with speed, spoke these words to the king: “Yonder flood of monkeys and bears (_vānararkṣaughaḥ_) is advancing upon Laṅkā!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अगाधत्वं दुष्प्रवेशत्वेन ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अगाधः सेनापक्षे दुष्प्रवेश इत्यर्थः । अप्रमेयः अपरिच्छेद्यः ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -160,6 +195,15 @@ And entering Laṅkā with speed, spoke these words to the king: “Yonder flood
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Rich in each princely power and grace, 
+The pride of Das'aratha's race,
+
+Ráma and Lakshman lead their bands, 
+And halt them on the ocean sands.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -189,6 +233,16 @@ And entering Laṅkā with speed, spoke these words to the king: “Yonder flood
 **20.4–5 (The Second Ocean and Sītā's Track)**
 
 On the simile द्वितीय इव सागरः, **Tilaka**, **Śiromaṇi**, and **Bhūṣaṇa** explain the double application of the adjectives: applied to the monkey army, अगाधः means `impenetrable to enter' (सेनापक्षे दुष्प्रवेशः) and अप्रमेयः means `impossible to count or measure' (अपरिच्छेद्यः). On सीतायाः पदमागतौ, **Tilaka** and **Śiromaṇi** cite the lexicon (पदं व्यवसितत्राणस्थानलक्ष्माङ्घ्रिवस्तुषु) to gloss पदम् either as coming with the resolve to rescue Sītā (त्राणबुद्ध्यागतौ) or as tracking her abode (स्थानम्).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सीतायाः पदं त्राणमुद्दिश्यागतौ । ऽपदं व्यवसितत्राणस्थानलक्ष्माङ्घ्रिवस्तुषुऽ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पदं स्थानं प्रति । आगतौ ॥ ४ ॥
 </details>
 </details>
 
@@ -267,6 +321,33 @@ all sides. You have to ascertain this truth quickly"
 
 **Govindarāja** and **Śiromaṇi** gloss आकाशम् not as the upper sky but as open ground (अवकाशम्), explaining that the monkey army covers a space of ten _yojanas_ on all four sides (चतुःपार्श्वेषु दशयोजनपरिमितमवकाशमावृत्य स्थितम्). On तत्त्वभूतम्, **Govindarāja** explains Śārdūla's plea: `What I have observed only in general outline, your Majesty should swiftly investigate in its exact particulars (यथार्थभूतं यथा भवति तथा ज्ञातुमर्हसि).'
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दशयोजनमाकाशं ता-
+
+नोपायेन सागरं तराम ।  
+२८ ॥ ससैन्या वरुणालयं यथा तराम तथा कैरुपायैर्नदनदीपतिमभिगच्छाम मार्गप्राप्तये तद्वदेति शेषः ।  
+२९ ॥ एवं प्रश्न उपायमाह - एवमिति ।  
+३० ॥ राघवेण शरणगमने समुद्रानुग्रहसिद्धौ हेतुमाह - खानित इति । सगरेण । पुत्रैरिति शेषः । अयमुदकतीरसमीपः कतिपयोंऽशः । ज्ञाते रामस्येत्यन्वयः ।  
+३१ ॥ एवं विभीषणोक्तं श्रुत्वा यत्र रामो वर्तते तं देशं सलक्ष्मणः सुग्रीव आजगामेति संबन्धः ।  
+३२ ॥ सागरस्योपवेशनं शरणगमनम् ।  
+३३ ॥ अस्य सकलजगच्छरणभूतस्य रामस्याप्यरोचत । युक्तियुक्तत्वात्सागरशरणगमनमिति भावः ।  
+३४ ॥ सत्क्रियार्थं विभीषणस्य पूजार्थं सलक्ष्मणं सुग्रीवं हरीश्वरमभाषतेत्यन्वयः ।  
+३५ ॥ उभाभ्यामर्थं कार्यं संप्रधार्य निश्चित्य यद्रोचते तदुच्यताम् ।  
+३६ ॥ समुदाचार उपचारः ।  
+३७ ॥ नावावयोः । विभीषणेन यदुक्तं तत्कथं न रोचिष्यति । सर्वथाभिरुचितमेवेत्यर्थः ।  
+३९ ॥ सागराय सागरप्रार्थनार्थं नियुज्यताम् । स्वात्मेति शेषः ।  
+४१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्ड एकोनविंशः सर्गः ।  
+१९ ॥ निविष्टाम् । सागरतीर इति शेषः ।  
+१ ॥ तां वाहिनीम् ।  
+उपप्रदानं सीतायाः । सान्त्वं सुग्रीवं प्रति साम । भेदो वा तं प्रत्येव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बलमिति ॥ पूर्वं सेनासन्निवेशमात्रमुक्तं । अन तद्विस्तार उच्यते । आकाशं अवकाशं । सर्वतः चतुःपार्श्वेषु । दशयोजनपरिमितमवकाशमावृत्य स्थितं तत्त्वभूतमिति मया सामान्यतो ज्ञातं यथार्थभूतं यथा भवति तथाज्ञातुमर्हसीत्यर्थः ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -284,6 +365,15 @@ all sides. You have to ascertain this truth quickly"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O Monarch, rise, this peril meet; 
+Risk not the danger of defeat.
+
+First let each wiser art be tried; 
+Bribe them, or win them, or divide.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -334,6 +424,11 @@ ranks) may be employed."
 
 Explaining why Śārdūla names only three of the four classical _upāyas_—gifts (उपप्रदानम्), conciliation (सान्त्वम्), and sowing dissension (भेदः)—**Govindarāja** (_Bhūṣaṇa_) remarks that open military force (_daṇḍa_) has no scope here (दण्डस्य त्ववकाश एव नास्तीति भावः). **Rāma Varmā** (_Tilaka_) and **Śivasahāya** (_Śiromaṇi_) take उपप्रदानम् as restoring Sītā to Rāma (सीतायाः समर्पणम्) and सामभेदौ as directed toward Sugrīva. In verse 9, **Tilaka** glosses अक्लीबम् as `unflinchingly' (अकातरम्), while **Govindarāja** glosses श्लक्ष्णया as `free of harshness' (पारुष्यरहितया).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपप्रदानमित्यर्धमेकं वाक्यम् ॥ दण्डस्य त्ववकाश एव नास्तीति भावः । अत्र रामविषये ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -344,6 +439,12 @@ Explaining why Śārdūla names only three of the four classical _upāyas_—gif
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Such was the counsel of the spy: 
+And Rávan called to S'uka: 'Fly,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -393,6 +494,16 @@ foremost among those who know their duty.
 
 Hearing Śārdūla&#x27;s words, Rāvaṇa, lord of the _rākṣasas_, agitated (_vyagraḥ_), hastily weighed his own interest (_sampradhāryārtham ātmanaḥ_) and spoke a fitting speech to the _rākṣasa_ Śuka, foremost of those who know policy (_arthavidāṃ varam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आत्मनोऽर्थं तत्कालोचितकार्यं शुकमुवाचेत्यन्वयः । सुग्रीवं प्रति । सामभेदप्रयोगार्थमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शार्दूलस्येत्यर्धत्रयमेकान्वयम् ॥ अर्थः कर्तव्यार्थः ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -402,6 +513,12 @@ Hearing Śārdūla&#x27;s words, Rāvaṇa, lord of the _rākṣasas_, agitated 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sugríva lord of Vánars seek, 
+And thus my kingly message speak:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -446,6 +563,16 @@ command, in an excellent and gentle voice, as follows:"
 
 “Go swiftly and speak to King Sugrīva in my name (_vacanān mama_), delivering this message fearlessly (_aklībam_) in smooth (_ślakṣṇayā_) and consummate speech:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह—सुग्रीवमिति । यथासंदेशं मत्सन्देशप्रकारमनतिक्रम्य । अक्लीबमकातरम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भेदप्रयोगमुपदर्शयति—सुग्रीवमिति ॥ मम वचनाब्रूहि मयोक्तमिति ब्रूहि । अक्लीबं सधाष्टर्थमित्यर्थः । श्लेक्ष्णयापारुष्यरहितया । परया श्राव्यया ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -457,6 +584,16 @@ command, in an excellent and gentle voice, as follows:"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Great power and might and fame are thine. Brave scion of a royal line,
+
+King Riksharajuas' son, in thee 
+A brother and a friend I see.
+
+How wrouged by me canst thou complain? What profit here pretend to gain?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -516,6 +653,16 @@ and are a son of Riksharaja. No gain whatsoever or any harm will accrue to you (
 
 **Tilaka** and **Śiromaṇi** construe महाराजकुलप्रसूतः as a single compound (`born in a royal house'), whereas **Govindarāja** separates vocative हे महाराज! and takes कुलप्रसूतः as `high-born, being Sūrya's son' (सूर्यपुत्रत्वादिति भावः). All three commentators explain Rāvaṇa's argument: Sugrīva gains nothing by aiding Rāma and suffers no injury from Rāvaṇa (न कश्चनार्थस्तव नास्त्यनर्थः); moreover, as Vālin's brother and Rikṣarajas's son, Sugrīva is Rāvaṇa's own brother-in-alliance (भ्रातृसमः), so abducting a human prince's wife causes him no loss (तत्र हरणविषये तव का हानिरित्यर्थः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तवार्थः कोऽपि नास्ति रामसहायकरणेन प्राप्यं फलं नास्ति । अनर्थश्च कश्चित्परिहर्तव्यो नास्ति, अतो निष्प्रयोजनप्रवृत्तिरनुचितेति भावः । यद्यपि वा काश्चिदर्थो रामतो जातः स्यात्तथापि मे भ्रातृसमोऽसि । तथा च मद्विषये औदासीन्यमुचितमिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वचनमेवाह—त्वमिति ॥ वचनगाम्भीर्यव्यञ्जनाय गुरुवृत्तारम्भः । हे महाराज त्वं कुलप्रसूतः । सूर्यपुत्रत्वादिति भावः । तेन निष्कारणवैरं त्वया कर्तुमनुचि तमिति व्यज्यते । महाबलः अल्पबलं राममवलम्बितुं नार्हसीत्यर्थः । ऋक्षरजस्सुतः ब्रह्मपौत्रत्वेन मम बन्धुभूतोसीत्यर्थः । तव नास्ति । अनवलम्बने अनर्थश्च नास्ति । अफलं वैरं तव नोचितमिति भावः । वालिसंबन्धेन भ्रातृसमत्वान्मयैव प्रणयं कुर्वित्यभिप्रायेणाह – तथा हीति ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -525,6 +672,17 @@ and are a son of Riksharaja. No gain whatsoever or any harm will accrue to you (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+If from the wood the wife I stole 
+Of Ráma of the prudent soul,
+
+What cause hast thou to mourn the theft? Thou art not injured or bereft.
+
+Return, O King, thy steps retrace 
+And seek thy mountain dwelling-place.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -571,6 +729,11 @@ wise? Gamyataam = return; *kishhkindhaam prati* = to Kishkinda.
 
 “‘If I carried off (_aharam_) the wife of the wise prince, what is that to you (_kiṃ tatra tava_), O Sugrīva? Return to Kiṣkindhā!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सीतापहरणमेव त्वत्कृतो महाननर्थ इत्यत्राह – अहमिति । राजपुत्रस्य तवेति पदाभ्यां नरवानरयोः कः संबन्ध इत्युक्तं । धीमत इति सुग्रीवविशेषणं । तत्र हरणविषये । किं का हानिरित्यर्थः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -580,6 +743,15 @@ wise? Gamyataam = return; *kishhkindhaam prati* = to Kishkinda.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No, never may thy hosts within 
+My Lanká's walls a footing win.
+
+A mighty town whose strength defies 
+The gathered armies of the skies.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -629,6 +801,16 @@ celestials and Gandharvas (celestial musicians), why to talk about men and monke
 
 Noting the apparent repetition between हरिभिः in the first half-verse and वानरैः in the second, **Śiromaṇi** ingeniously takes the first हरिभिः to mean `lords like Viṣṇu' (अत्र हरिपदवाच्यो विष्ण्वादिर्ज्ञेयः), whereas **Govindarāja** explains that हरिभिः first states `by monkeys' directly and नरवानरैः repeats it in the _kaimutika_ (`a fortiori') clincher after `even by gods and _gandharvas_.'
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मद्वचनमनादृत्यभागतेनापि त्वयात्र किमपि न कर्तुं शक्यमित्याह—नहीयमिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आरब्धस्यान्तगमनमिति न्यायेन प्रक्रान्तं कार्यं कथं त्यज्यतामित्यत्राह – नहीति ॥ उक्तमर्थं कैमुतिकन्यायेन द्रढयति – देवैरिति । अत्र नरग्रहणात् पूर्वार्धे हरिपदं नरोपलक्षकं बोध्यं । त्वमेवामुमर्थमालोचयेतिभावः । इयं लङ्का प्राप्तुं न शक्येत्युत्तरार्धेनुषज्यते ॥ १२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -646,6 +828,15 @@ Assuming the form of a bird, Śuka flies across the sea and delivers Rāvaṇa's
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He ceased: obedient S'uka heard; 
+With wings and plumage of a bird
+
+He rose in eager speed and through 
+The air upon his errand flew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -691,6 +882,16 @@ Then that night-roamer (_rajanīcaraḥ_) Śuka, commanded by the lord of _rāk�
 
 **Rāma Varmā** (_Tilaka_) notes that the _rākṣasa_ Śuka (`Parrot'), true to his name, assumes the form of a parrot-bird (शुकपक्षी भूत्वा) and leaps into the sky. On the construction उपर्युपरि सागरम्, **Tilaka** glosses it as `in the sky close above the ocean' (सागरसमीपोर्ध्वदेशे), while **Govindarāja** (_Bhūṣaṇa_) cites the Pāṇinian rule governing the accusative case after the doubled _āmreḍita_ preposition (उपर्यध्यधसः सामीप्ये इति द्विवचनम्; आम्रेडितान्तत्वादुभसर्वतसोः इति द्वितीया).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शुको विहंगमो भूत्वा शुकपक्षी भूत्वा आप्लुत्य चाम्बरम् । जगामेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अम्बरमाप्लुत्य आजगामेति शेषः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -701,6 +902,12 @@ Then that night-roamer (_rajanīcaraḥ_) Śuka, commanded by the lord of _rāk�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Borne o'er the sea with rapid wing 
+He stood above the Vánar king,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -745,6 +952,18 @@ up in the sky itself and spoke these words to Sugriva:
 
 Having traveled a long distance high above the ocean (_upary upari sāgaram_), stood poised in the sky (_saṃsthito hy ambare_) and spoke these words to Sugrīva.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सागरस्योपर्य्युपरि सागरसमीपोर्ध्वदेशे ।
+
+यथादिष्टं सर्वमुक्तं वाक्यमब्रवीदित्यन्वयः । तत्प्रापयन्तम् । रावणोक्तं सुग्रीवायेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपर्युपरिसागरं सागरस्याव्यवहितोपरि प्रदेशे उपर्यध्यधसः सामीप्ये इति द्विवचनं । आम्रेडितान्तत्वात् उभसर्वतसोः इति द्वितीया ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -754,6 +973,22 @@ Having traveled a long distance high above the ocean (_upary upari sāgaram_), s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And spoke aloud, sublime in air. Thu message he was charged so bear.
+
+The Vánar heard the words he spoke, 
+And quick redoubling stroke on stroke
+
+On head and pinions hemmed him round 
+And bore him struggling to the grouud.
+
+The Rákshas wounded and distressed 
+These words to Raghu's son addressed:
+
+'Quick, quick!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -810,6 +1045,16 @@ Everything was spoken by him just as commanded (_yathādiṣṭam_) by the evil-
 
 As Śuka recites Rāvaṇa's message (तत् प्रापयन्तं वचनम्), the outraged monkeys leap into the sky and surround him (प्रापद्यन्त पर्यवारयन् in **Bhūṣaṇa**; गृहीतवन्तः in **Tilaka**). Both **Tilaka** and **Śivasahāya** (_Śiromaṇi_) supply `wings' (पक्षाविति शेषः) as the object of लोप्तुम् (`to pluck or tear off'). Dragged down from the sky to the earth (गगनाद् भूतलेऽवतारितः), the battered envoy appeals directly to Rāma.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रापद्यन्त गृहीतवन्तः । लोप्तुम् । पक्षाविति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रापयन्तं श्रावयन्तं । प्रापद्यन्त पर्यवारयन् ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -865,6 +1110,11 @@ brought down to the ground from the sky.
 
 And quickly fell upon (_prāpadyanta_) him then to pluck (_loptum_) [his wings] and strike him with their fists; by all the monkeys that night-roamer was forcibly seized (_nigṛhītaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निगृहीतः बद्धः ॥ १६–१७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -876,6 +1126,15 @@ And quickly fell upon (_prāpadyanta_) him then to pluck (_loptum_) [his wings] 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This Vánar host * restrain, 
+For heralds never must be slain.
+
+To him alone, a wretch untrue, 
+The punishment of death is due
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -956,6 +1215,16 @@ him, that messenger is indeed fit to be killed."
 
 Anticipating the objection that even an envoy may be slain if he acts improperly (दूतोऽप्ययुक्तकारी वध्य एवेत्याशङ्क्य), **Govindarāja** explains that Śuka exonerates himself by citing the canon of statecraft: kings never slay faithful envoys (न दूतान् घ्नन्ति राजान इति शेषः); only a treacherous envoy who suppresses his sovereign's message (हित्वा मतं भर्तुः) and invents his own words to save himself (आत्मत्राणार्थमन्यदेव किंचिद्यदि भाषते) is an अनुक्तवादी deserving execution.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथोक्तराजसंदेशवादिनो ममापराधो नास्तीत्याह— यस्त्विति । भर्तुर्मतं सांदिष्टं मार्गं हित्वा स्वमतं तत्काले आत्मत्राणार्थमन्यदेवं किंचिद्यदि भाषते तदा सोऽनुक्तवादी सन्बधमर्हति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दूतोप्ययुक्तकारी वध्य एवेत्याशङ्क्य नाहं तथा अयुक्तकारीत्याशयेनाह—यस्त्विति ॥ १८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -973,6 +1242,18 @@ Rāma forbids the monkeys from killing Śuka; rising again into the sky, Śuka a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who leaves his master's speech unsaid 
+And speaks another word * instead'
+
+Moved by the suppliant speech and praver 
+Up sprang the prince and cried, forbear.
+
+Saved from his wild assailant's blows 
+Again the Rákshas herald rose
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1027,6 +1308,16 @@ Hearing Śuka&#x27;s lamenting (_paridevitam_) speech, Rāma said to the monkey 
 
 On मा वधिष्ट, **Rāma Varmā** (_Tilaka_) takes it as an _ārṣa_ singular for plural मा वधिध्वम्, whereas **Govindarāja** (_Bhūṣaṇa_) explains it as addressed distributively to each monkey (प्रत्येकोक्त्यभिप्रायेणैकवचनम्). On पत्रलघुः, **Tilaka** glosses it as `swift-moving by means of his wings' (पत्रैः पतत्रेण शीघ्रगतिः), explicitly rejecting _Kataka_'s gloss `light of feather because his wings were plucked out' (परिलूनपक्ष इति तीर्थोक्तम्) since a wingless bird could not rise into the sky (तादृशस्यान्तरिक्षगमनासंभवात्); **Śivasahāya** (_Śiromaṇi_) and **Bhūṣaṇa**, however, accept `having thinned or partially plucked feathers' (पुनर्विचितपक्षरोमा / प्रायेण लूनपक्षः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शुकस्य परिदेवितरूपं वचनं श्रुत्वा । मावधिष्ट । मावधिध्वमिति यावत् । एकवचनमार्षम् । रामवचसा हरिभिरभये दर्शिते सति । पत्रलघुः पक्षबलेन शीघ्रगतिर्भूत्वा वचनमब्रवीत् । यत्तु—पत्रलघुः पक्षैर्लघुर्लूनपक्ष इति तीर्थस्तन्न । तादृशस्यान्तरिक्षगमनासम्भवात, रामवचनानुष्ठानबाधाच्च ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परिदेवितं परिदेवनरूपं वचनं । मा वधिष्ठेति प्रत्येकोक्त्यभिप्रायेणैकवचनं । वधिष्ठेतीत्यत्र आर्षः सन्धिः ॥ १९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1036,6 +1327,18 @@ On मा वधिष्ट, **Rāma Varmā** (_Tilaka_) takes it as an _ārṣ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And borne on light wings to the sky 
+Addressed Sugríva from on high:
+
+'O Vánar Monarch, chief endued 
+With power and wonderous fortitude.
+
+What answer is my king the fear 
+And scourge of weeping worlds, to hear?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1080,6 +1383,11 @@ the sky and spoke again the following words.
 
 And when safety was shown (_darśite &#x27;bhaye_) by the monkeys, he, becoming light on the wing (_patralaghur bhūtvā_) and stationing himself in mid-air (_antarikṣe_), spoke again:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पत्रलघुः लघुपत्रः । वानरैः प्रायेण लूनपक्ष इत्यर्थः । भये दर्शिते दर्शितेपि ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1089,6 +1397,11 @@ And when safety was shown (_darśite &#x27;bhaye_) by the monkeys, he, becoming 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Go tell thy lord,' Sugríva cried.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1139,6 +1452,17 @@ tell Ravana, whose nature is to cause world to cry?"
 **20.21–22 (Śuka's Request for a Reply)**
 
 Both **Tilaka** and **Govindarāja** remark that Śuka's epithet लोकरावणः (`he who makes the worlds cry out') reveals his terror of returning empty-handed: if he brings back no reply from Sugrīva, the ruthless Rāvaṇa will surely execute him (प्रतिवचनानादाने मां हनिष्यतीति भावः). **Govindarāja** notes the metrical shift to _upajāti_ in verse 22 and glosses महाबलः as `counting Rāvaṇa as a blade of grass' (तृणीकृतरावणः).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लोकरावण इत्यनेन तत्संदेशं विनैव गमने ततो मे महद्भयमिति सूचितम् ।  
+क्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्ववाक्यश्रवणाय सुग्रीवं प्रशंसति – सुग्रीवेति ॥ लोकरावण इत्यनेन प्रति वचनानादाने मां हनिष्यतीति भावः ॥ २१ ॥
 </details>
 </details>
 
@@ -1198,6 +1522,16 @@ follows:
 
 Thus addressed, that lord of monkeys of great strength, bull among monkeys, of undaunted spirit (_adīnasattvaḥ_), spoke a forthright (_śuddham_) reply to Śuka, the spy of the night-roamer:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वाक्यं प्रतिसंदेशवा-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स एवमिति । लोके कश्चिदधिपतिरपि तज्जातीयो न भवति । तद्व्यावर्तनाय प्लवङ्गमानामृषभ इत्युक्तं । महाबलः तृणीकृतरावणइत्यर्थः । अदीनसत्त्वः अदीनमनस्कः । अत्र वंशस्थोपेन्द्रवजेन्द्रवज्रायोगादुपजातिवृत्तभेदः ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1209,6 +1543,17 @@ Thus addressed, that lord of monkeys of great strength, bull among monkeys, of u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Thou, Ráma's foe, art thus defied.
+
+His arm the guilty Bali slew; 
+Thus, tyrant, shalt thee perish too,
+
+Thy sons, thy friends, proud King and all 
+Thy kith and kin with thee shall fall;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1285,6 +1630,28 @@ army from all sides, speedily returned to Lanka and spoke to their king as follo
 
 **Govindarāja** shows how Sugrīva dismantles Rāvaṇa's message point by point: answering `you are like a brother to me' (v. 10), Sugrīva declares `you are neither friend, nor pitiable, nor benefactor, nor dear to me' (न मेऽसि मित्रम्); answering the appeal to Vālin's kinship, he retorts that just as Vālin was slain, so too Rāvaṇa—as the enemy of Sugrīva's friend Rāma (अरिमित्रस्याप्यरित्वादिति भावः)—will be slain with all his clan (सज्ञातिवर्गम्, excluding righteous Vibhīṣaṇa) and Laṅkā burned to ashes.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वत्पर्यन्तावकाशमावृत्य संनिविष्टमित्यनुषङ्गः । तत्त्वभूतम् । यथार्थमित्यर्थः ।  
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये युद्धकाण्डे विंशः सर्गः ।  
+अनुकम्प्यो दयापात्रम् । अरिश्च । असीति शेषः । अतः सहानुबन्धः सपुत्रमित्रादिपरिकरः । ततो रामारित्वादेव वालीव वध्योऽसि । रामेणेति शेषः ।  
+२४ ॥ राघवस्य न मोक्ष्यसे राघवान्न मुच्यसे । अन्तर्हितोऽन्तर्धानशक्त्या ।  
+२५ ॥ पिशाचादीनामेकैकं समुदितं च त्रातारं न पश्यामि, अतएव नञ्पञ्चकं चरितार्थम् ।  
+२६ ॥ किं च तद्बलं त्वयैव ज्ञातमिति त्वत्कृतचोरवृत्त्या जानीम इत्याह—अवधीरिरित । जरावृद्धं जरायुक्तं वृद्धं चिरकालिकं चिरकालिकोऽपि कश्चिदौषधसिद्ध्य़ादिना जरारहितो भवेत्, अचिरकालिकोऽपि कश्चिच्छापादिना जरावानित्युभयोपादानम् । किं नु न हृता । यदि बलमस्तीति शेषः । न बुध्यसे । स्वबलमिति शेषः ।  
+२७ ॥ रघुश्रेष्ठं महाबलत्वादिगुणकम् । न बुध्यसे इत्यर्थः ।  
+२८ ॥ अयं स्वामिसंदेशप्रापणमात्रकृत्यो दूत एव न, किं तु गुप्ततया परबलपरीक्षाप्रवृत्तिंश्चार एव ।  
+२९ ॥ कुतस्तत्राह—तुलितं हीति । एवं प्रमाणमेवं व्यूहमिति सर्वं परिच्छिन्नमित्यर्थः ।  
+३० ॥ राज्ञा सुग्रीवेण ।  
+३१ ॥ लुप्येते छिद्येते ।  
+३२ ॥ रात्रिशब्दोऽहोरात्रपरः । यद्दिने मरिष्यामि यद्दिने च जातवानस्मि तदन्तरे काले जन्ममरणावधिकाले यन्मयाशुभं कृतं तत्सर्वं त्वमुपपद्येथास्त्वं प्राप्नुयाः । यदीह त्वयानिवारितताडनो जीवितं जह्याम् ।  
+३४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीये आदिकाव्ये युद्धकाण्डे विंशः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भ्रातृसमोसीत्यस्योत्तरमाह- न मेसीति ॥ मे मित्रं नासीत्यर्थः । अनुकम्प्यः दयनीयश्च नासि । मे उपकर्ता च नासि । मे प्रियोपि नासि । अतः कथं भ्रातृसमोसीति भावः । प्रत्युत मित्रशत्रुत्वाच्छत्रुरेवासीत्याह – अरिश्चेति । ननु नोपकर्तृत्वादिना मित्रं किन्तु सख्युर्वालिनो भ्रातृत्वादित्यत आह – स मेसीति । नः अरिभूतस्त्वमपि वालीव मे वध्योसि । अरिमित्रस्याप्यरित्वादिति भावः । इदमेव मनसि कृत्वोक्तं वधार्हेति । अनेन अहं यद्यहरं भार्यामित्येतद्दत्तोत्तरम् ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1296,6 +1663,12 @@ army from all sides, speedily returned to Lanka and spoke to their king as follo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And emptied of the giant's brood, 
+Burnt * Lanká be a solitude.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1337,6 +1710,11 @@ kinsfolk. Arriving with a great army, I will reduce the entire Lanka and all of 
 
 “I shall slay you along with your sons, kinsmen, and clan (_sajñātivargam_), O lord of night-roamers; and coming with all [my hosts] in a mighty army, I shall reduce all Laṅkā to ashes (_bhasma_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न हीयं हरिभिर्लङ्केत्यस्योत्तरमाह – निहन्मीति ॥ ज्ञातिवर्गः कुम्भकर्णादिः । विभीषणस्तु न ज्ञातिरिति भावः । सुतादयः किमर्थं हन्तव्या इत्यपेक्षायां राजापराधादित्याह- रजनीचरेशेति । बलेन सेनया ॥ २४ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1358,6 +1736,12 @@ Sugrīva warns that neither Indra, nor the sun's path, nor Pātāla, nor Śiva's
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Fly to the Sun-God's pathway, go 
+And hide thee deep in hell below:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1399,6 +1783,11 @@ _________________
 
 All three commentators note that राघवस्य in verse 25 stands for the ablative राघवात् (`from Rāghava', पञ्चम्यर्थे षष्ठी). Even if Rāvaṇa vanishes by magic (अन्तर्धानशक्त्या), ascends the solar path (सूर्यपथं सूर्यद्वारम्), plunges into Pātāla, or clasps the lotus feet of his patron Śiva (गिरीशपादाम्बुजसंगतो वा), he is already as good as slain (हतो निहतप्रायोऽसि). In verse 26, addressing the fivefold repetition of न, **Rāma Varmā** (_Tilaka_) and **Śivasahāya** (_Śiromaṇi_) explain that four negatives negate each class individually (_piśāca_, _rākṣasa_, _gandharva_, _asura_) while the fifth negates all of them combined (समुदायस्येति वर्णयन्ति).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मयि लङ्कास्थे खल्वेवं करिष्यसि । स्थलान्तरं गमिष्यामीति शङ्कायामाह – न मोक्ष्यस इति ॥ राघवस्य राघवात् । पञ्चम्यर्थे षष्ठी । मूढेति संबुद्धिः । सूर्यपथं सूर्यद्वारं । गतः सन् अन्तर्हितोपि न मोक्ष्यसे ॥ २५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1408,6 +1797,12 @@ All three commentators note that राघवस्य in verse 25 stands for th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In vain from Ráma shalt thou flee 
+Though heavenly warriors fight for thee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1520,6 +1915,13 @@ you."
 
 Exposing Rāvaṇa's cowardice (चौरवृत्त्या), **Tilaka** explains the compound जरावृद्धम्: some long-lived beings remain free of senility through elixirs, while some young beings age prematurely through curses; Jaṭāyu was both aged in years (वृद्धः) and enfeebled by decrepitude (जरायुक्तः). **Govindarāja** (_Bhūṣaṇa_) unpacks the taunt: `What valor was there in slaying a frail old vulture? Why was Sītā not carried off by you (ते त्वया) in Rāma's or Lakṣmaṇa's presence (रामसांनिध्ये सकाशे लक्ष्मणस्य च)?' Having stolen her by stealth, Rāvaṇa fails to grasp his own impending doom (न बुध्यसे स्ववधम्).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्रिदशेश्वरेपि । त्रातुमनीश्वरे का वार्ता क्षुद्राणामित्याह – तस्येति ॥ तस्य रामशरविद्धस्य ॥ २६ ॥
+
+यदि रामसहाये स्थितोसि तर्हि ते जटायुषोवस्था स्यादित्यत्राह – अवधीरिति अर्धमेकं वाक्यं । जरया वृद्धं अत एवाक्षमं असमर्थं । जटायुषमवधीरिति यत्तत्र ते किं वीर्यमिति शेषः । तादृश इति भावः ॥ २७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1529,6 +1931,12 @@ Exposing Rāvaṇa's cowardice (चौरवृत्त्या), **Tilaka** e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thine arm subdued, securely bold, 
+The Vulture-king infirm and old:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1580,6 +1988,13 @@ captive, you do not recognize her for what she is."
 
 “You do not realize that foremost of the Raghus, of great strength, great-souled, unassailable even by the gods (_durādharṣaṃ surair api_), who shall take away your vital breaths (_prāṇān hariṣyati_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भार्याहरणकाले किमप्यकुर्वनरामः किमिदानीं करिष्यतीत्यत्राह — किंन्विति ॥ ते त्वया । सन्निधिरेव सान्निध्यं । विशालाक्षीत्यनेन सीताहरणं राम स्यात्यन्तासह्यमित्युच्यते । गृह्य गृहीत्वा । न बुध्यसे भाव्यनर्थमिति शेषः ॥ २८ ॥
+
+न बुध्यस इत्युक्तं विवृणोति – महाबलमिति ॥ महात्मानं महाबुद्धिम् ॥ २९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1599,6 +2014,42 @@ Convinced by Aṅgada that Śuka has surveyed their forces, Sugrīva orders him 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But will thy puny strength avail 
+When Raghu's wrathful sons assail?
+
+A captive in thy palace lies 
+The lady of the lotus eyes:
+
+Thou knowest not how fierce and strong 
+Is he whom thou hast dared to wrong.
+
+The best of Raghu's lineage, he 
+Whose conquering hand shall punish thee.'
+
+He ceased: and Augad raised a cry; 
+'This is no herald but a spy.
+
+Above thee from his airy post 
+His rapid eye surveyed our host,
+
+Where with advantage he might scan 
+Our gathered strength from rear to van,
+
+Bind him. Vánars, bind the spy, 
+Nor let him back to Lanká fly.'
+
+They hurled the Rákshas to the ground, 
+Thiey grasped his neck, his pinions bound,
+
+And firmly held bear while * in vain 
+His voice was lifted to complain.
+
+But Ráma's heart inclined to spare, 
+He listened to his plaint and prayer,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1676,6 +2127,13 @@ _____________
 
 Justifying his charge of espionage, Aṅgada points out that by hovering overhead Śuka has weighed and measured Sugrīva's entire army (तुलितं हि बलं सर्वम्—glossed by **Rāma Varmā** [_Tilaka_] and **Govindarāja** [_Bhūṣaṇa_] as तुलया मितम् / परिच्छिन्नम्). At King Sugrīva's command (राज्ञा सुग्रीवेण), the monkeys leap up, seize him, and bind him fast (जगृहुश्च बबन्धुश्च).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हरिसत्तमः इङ्गितप्रेक्षणादिज्ञ इति यावत् । चारिकः चारः । स्वार्थे ठक् । दूतो हि न वध्यः चारस्तु वध्य एवेति भावः ॥ ३० ॥
+
+तुलितं तुलया मितं । परिच्छिद्य ज्ञातमिति यावत् ॥ ३१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1685,6 +2143,12 @@ Justifying his charge of espionage, Aṅgada points out that by hovering overhea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And cried aloud: 'O Vánars, cease; 
+The captive from his bonds release.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1722,6 +2186,11 @@ captive. Let him not return to Lanka. This indeed finds favor with me."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, commanded by the king [Sugrīva], the monkeys leaped up (_samutpatya_), seized him, and bound (_babandhuḥ_) him as he wailed like one without a protector (_anāthavat_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राज्ञा सुग्रीवेण ॥ ३२ ॥
 </details>
 </details>
 
@@ -1802,6 +2271,13 @@ high soled son of Dasaratha as follows:
 
 **Govindarāja** remarks that Śuka addresses Rāma specifically as `son of Daśaratha' (दशरथात्मजम्) to awaken filial memory of royal _dharma_ and compassion (पितृसंबन्धकीर्तने दया भवेदिति), crying out that his wings are being torn out (लुप्येते छिद्येते). In verse 33, all three commentators note that `night' (रात्रिः) stands by synecdoche for a full day-and-night (अहोरात्रवचनः), and that present जाये (`I am born') is used in past sense without the augment (अनित्यमागमशासनमित्यडभावः): if Śuka dies unrescued, may Rāma inherit every sin committed between his birth and death (जन्ममरणावधिके काले यदशुभं पापं मया कृतं तत्सर्वं त्वमुपपद्येथाः).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शुकस्त्वित्यादि सार्धश्लोक एकान्वयः ॥ चण्डैः अत्यन्तकोपनैः । पितृसंबन्धकीर्तने दया भवेदिति दशरथात्मजमित्युक्तं । पक्षौ पूर्वलुप्तशेषौ ॥ ३३ ॥
+
+यामित्यादिसार्धश्लोक एकान्वयः ॥ रात्रिशब्दोऽहोरात्रवचनः । यां च रात्रि यस्मिंश्च दिवसे । मरिष्यामि । यस्मिंश्च जाये अजाये अनित्यमागमशासनं इत्यडभावः । जातोस्मि । एतस्मिन्नन्तरे जननमरणयोर्मध्यकाले मया यदशुभं कृतं तत्सर्वं निरपराधस्य मे घातयिता त्वं उपपद्येथाः प्राप्नुहि । चेदिति प्रसिद्ध्यर्थमव्ययम् ॥ ३४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1870,6 +2346,11 @@ Hearing that lamentation (_tatparidevitam_), Rāma did not let him be slain (_n�
 **20.34 (Release from Bonds vs. Detention in Camp)**
 
 How can Rāma order मुच्यतां दूत आगतः (`let the envoy be released') here when in a later _sarga_ Śuka is still found detained in the camp? **Śivasahāya** (_Śiromaṇi_) and **Govindarāja** resolve this _virodha_ with precision: here मुच्यताम् means only `release him from his bonds and stop beating him' (बन्धनान्मुच्यताम् / बन्धनताडनादयस्त्यज्यन्ताम्), while keeping him under watch until he is finally dismissed to Laṅkā after the ocean crossing (निर्यापणं तु दक्षिणतीरे).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नाघातयत् वधान्यवर्तयत् । मुच्यतां बन्धनान्मुच्यतां । निर्यापणं तु दक्षिणकूले ॥ ३५ ॥
 </details>
 </details>
 

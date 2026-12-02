@@ -67,6 +67,14 @@ _________________
 
 Having heard that speech of his (_tasya tad vacanaṃ śrutvā_), the son of Vālin spoke (_vālisūnur abhāṣata_): “The two sons of the Aśvins (_aśviputrau_), mighty leapers of great speed (_mahāvegau balavantau plavaṃgamau_),
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हनुमद्वचनश्रवणानन्तरकालिकामङ्गदोक्तिं वर्णयन्नाह-- तस्येति । तस्य हनूमतो  
+वचनं श्रुत्वा वालिसूनुरङ्गदो ऽभाषत । अर्धं पृथक् । तद्भाषणाकारमाह--  
+अश्वीत्यादिभिः । महावेगौ अश्विपुत्रौ प्लवङ्गमौ पितामहवरोत्सेकाद्धेतोः  
+परमं दर्पमास्थितौ स्त इति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -144,6 +152,34 @@ can leap like us in the worlds either of celestials or demons."
 **2:** abide in supreme pride (_paramaṃ darpam āsthitau_) through the elation of the Grandsire’s boon (_pitāmahavarotsekāt_); for in order to honor the Aśvins (_aśvinor mānanārthaṃ hi_), the Grandsire of all the worlds (_sarvalokapitāmahaḥ_)—
 
 **3:** granted to these two in days of old (_anayor dattavān purā_) peerless invulnerability before all beings (_sarvāvadhyatvam atulam_); and intoxicated by the pride of that boon (_varotsekena mattau ca_), having churned the mighty army (_pramathya mahatīṃ camūm_)—
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दृष्टा देवी न चानीता इति तत्र निवेदनम् ।
+
+अयुक्तं त्विति । वानरा इति सम्बोधनम्
+
+अथ जाम्बवानङ्गदवाक्यं बहुमन्यमानस्सुहृद्भावेन प्रतिषेधति न तावदिति ।  
+अक्षमा अयुक्ता न किन्तु युक्तैवेत्यर्थः । यद्यपि सम्यगुक्तं समर्थैश्चापि  
+रामाज्ञानुसारेण कर्तव्यम् न स्वातन्त्र्येणेत्यर्थः । अस्मिन् सर्गे  
+सार्धषट्श्लोकाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सकारणं वरस्वरूपमाह-- अश्विनोरिति । माननार्थं सर्वलोकपितामहः  
+अनयोरश्विपुत्रयोः सर्वावध्यत्वं सर्वकर्तृकवध्यत्वाभावं दत्तवान्
+
+वरोत्सेकेनेति । वरोत्सेकेन मत्तौ तावश्विपुत्रौ सुराणां चमूं प्रमथ्य  
+अमृतं पीतवन्तौ अतः संक्रुद्धौ एतावश्विपुत्रावेव लङ्कां नाशयितुं शक्तौ  
+अतः सर्वे वानराः तिष्ठन्तु । श्लोकद्वयमेकान्वयि ॥ ५।६०।३,४ ॥
+
+अहमिति । अहमप्येकः लङ्कां रावणं च हन्तुं पर्याप्तो यदि तर्हि  
+विजयैषिभिर्भवद्भिः सहितः पर्याप्तश्चेत्किं वक्तव्यम् ।  
+अर्धचतुष्टयमेकान्वयि ॥ ५।६०।५,६ ॥
+
+वायुसूनोरिति । वायुसूनोर्बलेनैव लङ्का दग्धा । अर्धं पृथक्
 </details>
 </details>
 
@@ -300,6 +336,28 @@ the way in which Rama's inclination would be, for the accomplishment of the obje
 
 **6:** that Laṅkā (_tāṃ laṅkāṃ tarasā hantum_) and Rāvaṇa of mighty strength (_rāvaṇaṃ ca mahābalam_); how much more so when joined by you—heroes endowed with strength and self-possessed (_kiṃ punaḥ sahito vīrair balavadbhiḥ kṛtātmabhiḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यैकोऽपीत्यन्वयः ।  
+१७ ॥ मयैव निहता निहतप्राया । एवं च सर्वैर्मिलित्वा नाशनीयेति किं वाच्यमिति भावः । नामेति । सुग्रीवादेरिति शेषः ।  
+१८ ॥ तदेवाह—जयतीति ।  
+२० ॥ सीतादुःखविमर्शोऽपि संप्रत्येव समानेतुमुचितेत्याशयेन तद्दशां वर्णयति —अशोकेत्यादि ।  
+२२ ॥ अचिन्तयन्ती योग्यत्वेनागणयन्ती । अगणने हेतुः— पतिव्रतेति । आगणनाचावष्टब्धा निरुद्धा । अस्तीति शेषः ।  
+२३ ॥ रामेण रामप्रीत्यानन्यचिन्ता पौलोमीव नहुषरुद्धा पौलोमीव ।  
+२४ ॥ तदेकवास इति व्याख्यातम् । राक्षसीभिस्तर्ज्यमाना दृष्टेत्युत्तरेणान्वयः ।  
+२७ ॥ कथंचिदादौ तूष्णीं रामकथाप्रस्तावेन सर्वमर्थं रामसुग्रीववृत्तान्तम् ।  
+२८ ॥ तदेवाह— रामसुग्रीवसख्यं चेति । नियतः समुदाचारो दृढपातित्रत्यं भर्तर्युत्तमा भक्तिश्चास्ति ।  
+२९ ॥ इयत्यापि सामग्र्या यद्दशाननं शापादिना न हन्ति तत्स दशाननो महात्मा तपोबलेन शापायोग्य इति भावः । अथापि सीतावरोधजन्यपापेन मृतप्राय एव स इत्याह—निमित्तमात्रमिति । अतोऽस्माभिरपि सुशक्यवध एव स इति भावः ।  
+३० ॥ तत्पापकारणमाह—सेति ।  
+३२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्ड एकोनषष्टितमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने षष्टितमः सर्गः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -348,6 +406,28 @@ _________________
 
 **8:** To report there (_iti tatra niveditum_), ‘The princess was seen, yet not brought back (_dṛṣṭā devī na cānītā_),’ I deem wholly unbecoming (_na yuktam iva paśyāmi_) for you of renowned prowess (_bhavadbhiḥ khyātapauruṣaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दृष्टा देवी नानीता इति तत्र रामसमीपे निवेदितुं न युक्तमिव पश्यामि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+॥ १,२ ॥
+
+दृष्टा देवी न चानीतेति भवद्बिर्निवेदितुं न युक्तमिव पश्यामीति सम्बन्धः ॥ ५।६०।३,४ ॥
+
+तेष्विति । हनुमता तेषु राक्षसेषु हतशेषेषु सत्सु । अत्र राक्षसेषु अन्यत् किं कर्तव्यम् ? न किमपि किन्तु जानकीं गृहीत्वा यामेति सम्बन्धः ॥ ५।६०।५,६ ॥
+
+जाम्बवानङ्गदस्य मतं बहुमान्य सुहृद्भावेन निवर्तयति न तावदिति । हे राजपुत्र यथा भवान् पश्यति एषा मतिः नः अस्माकम् अक्षमा न अयुक्ता न किन्तु युक्तैव तथापि यथा रामस्य मतिर्निविष्टा अवस्थिता तथा भवान् कार्यसिद्धिं पश्यत्विति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दृष्टेति । देवी सीता दृष्टा आनीता तु न इति तत्र रामस्य समीपे  
+भवद्भिर्निवेदितुं न युक्तमिव पश्यामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -375,6 +455,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 For neither in leaping is anyone your equal (_nahi vaḥ plavane kaścit tulyaḥ_), nor is anyone your match in valor (_nāpi kaścit parākrame_) across the worlds with their gods and Daityas (_sāmaradaityeṣu lokeṣu_), O foremost of monkeys (_harisattamāḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तुल्यः । अस्तीति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । हे हरिसत्तमाः वो युष्माकं प्लवनादौ तुल्यः सामरदैत्येषु कश्चिन्न
 </details>
 </details>
 
@@ -410,6 +500,12 @@ _________________
 
 Having conquered Laṅkā with its multitudes of Rākṣasas (_jitvā laṅkāṃ sarakṣaughām_) and slain that Rāvaṇa in battle (_hatvā taṃ rāvaṇaṃ raṇe_), let us take Sītā and depart (_sītām ādāya gacchāmaḥ_), our purpose accomplished and our minds joyful (_siddhārthā hṛṣṭamānasāḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जित्वेति । सरक्षौघां राक्षससमूहवतीं लङ्कां जित्वा सीतामादाय वयं गच्छामः  
+अत एव निर्देशात्संहितादन्तता वा कल्प्या
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -438,6 +534,23 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 When those Rākṣasas have thus had their heroes slain by Hanūmān (_teṣv evaṃ hatavīreṣu rākṣaseṣu hanūmatā_), what else remains to be done here (_kim anyad atra kartavyam_)? Taking Jānakī, let us go (_gṛhītvā yāma jānakīm_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्यत्कर्तव्यं किमस्ति । काकुरत्र । अपि तु जानकीग्रहणपूर्वकगमनादन्यन्न किमपीत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां षष्टितमः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेष्विति । हनूमता हतशेषेषु राक्षसेषु सत्सु जानकीं गृहीत्वा याम रामसमीपं  
+यामः अन्यत् इतो भिन्नम् अत्र अस्मिन् समये किं कर्तव्यम् इदमेव  
+कर्तव्यमित्यर्थः
 </details>
 </details>
 
@@ -494,6 +607,20 @@ _________________
 
 **13:** For we ourselves, having gone and slain those bulls among Rākṣasas (_vayam eva hi gatvā tān hatvā rākṣasapuṅgavān_), are worthy to behold Rāghava (_rāghavaṃ draṣṭum arhāmaḥ_) and Sugrīva along with Lakṣmaṇa (_sugrīvaṃ sahalakṣmaṇam_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न्यस्याम स्थापयाम । तान्सर्वान्किष्किन्धायामागतान्वानरान्व्यलीकैरप्रियैर्दुःखैः । योजयित्वेति शेषः । तथा कृत्वा किं फलमिति शेषः । ऽकिं परिक्लिश्य तान्ऽ इति पाठान्तरम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामेति । जनकात्मजां रामलक्ष्मणयोर्मध्ये न्यस्याम संस्थापयाम वानरर्षभान्  
+सर्वान् वानरान् प्रति व्यलीकैः अप्रियैः रामादिकर्तृकौदासीन्यवचनैः किं न  
+किमपीत्यर्थः
+
+उपसंहरन्नाह-- वयमिति । वयमेव राक्षसपुङ्गवान् हत्वा राघवं द्रष्टुमर्हामः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -530,6 +657,11 @@ _________________
 
 To him who had thus formed his resolve (_tam evaṃ kṛtasaṃkalpam_), Jāmbavān, foremost of monkeys (_jāmbavān harisattamaḥ_) and knower of the true purport (_arthavit_), supremely pleased (_paramaprītaḥ_), spoke a word full of meaning (_uvāca vākyam arthavat_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । एवमुक्तप्रकारेण कृतसंकल्पमङ्गदं जाम्बवान् अर्थवद्वाक्यमुवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -558,6 +690,18 @@ To him who had thus formed his resolve (_tam evaṃ kṛtasaṃkalpam_), Jāmbav
 
 “This is not a sound counsel, O prince of great intelligence (_naiṣā buddhir mahābuddhe_), which you speak, O great monkey (_yad bravīṣi mahākape_); we were commanded (_vayam ājñaptāḥ_) only to search (_vicetum_) the excellent southern quarter (_dakṣiṇāṃ diśam uttamām_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नैषा बुद्धिः । युक्तेति शेषः । तत्र हेतुमाह— विचेतुमिति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- नेत्यादिभिः । यतः दक्षिणां दिशं विचेतुमेव वयमाज्ञप्ताः  
+नानेतुं सीतामिति शेषः, अतः यद्ब्रवीषि तद्विषयिणी एषा बुद्धिर्निश्चयो न  
+कर्तव्येति शेषः । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -583,6 +727,13 @@ To him who had thus formed his resolve (_tam evaṃ kṛtasaṃkalpam_), Jāmbav
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 not to bring her back (_nānetum_), either by the monkey king (_kapirājena_) or by the wise Rāma (_naiva rāmeṇa dhīmatā_); Rāma would in no wise approve (_kathaṃcin nābhirocayet_) Sītā’s being won back by us (_nirjitāṃ sītām asmābhiḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु सीतानयनाज्ञाया अभावे ऽपि तदनुकूलाचरणात् तत्प्रीतिरेव भविष्यतीत्यत  
+आह-- कथंचित् अस्माभिर्निर्जितां रावणनिर्जयेनानीतां सीतां स्वकं कुलं  
+स्ववीर्यगुप्तत्वरूपकुलधर्मं व्यपदिशन् कथयन् सन् राघवः कथंचिन्नाभिरोचयन्
 </details>
 </details>
 
@@ -618,6 +769,26 @@ Jāmbavān reminds Aṅgada that Rāma Himself vowed before the monkey chiefs to
 
 Proclaiming His own royal lineage (_kulaṃ vyapadiśan svakam_), Rāghava, that tiger among kings (_rāghavo nṛpaśārdūlaḥ_), the King Himself having vowed to win Sītā (_pratijñāya svayaṃ rājā sītāvijayam_) in the presence of—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रथमं जय एव दुर्लभः । कथंचिज्जयेऽपि यदि न रोचयेत्तदा कार्यनाश इति भावः ।
+
+अरुचौ हेतुः-कुलं व्यपदिशन्निति, प्रतिज्ञायेति च । अग्रतः कपिमुख्यानामित्यन्वयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रतिज्ञायेति । कपिमुख्यानामग्रतः स्वकं स्वसंपाद्यं सीताविजयं  
+सीताहेतुकस्वकर्तृकरावणपराभवपूर्वकस्वोत्कर्षप्राप्तिं प्रतिज्ञाय मिथ्या  
+कथं करिष्यति न करिष्यतीत्यर्थः, अतः तस्य रामस्य तुष्टिर्न भवेत्  
+अस्मत्कर्तृकसीतानयनेनेति शेषः, अतः कृतमपि कर्म विफलं भवेत् । सार्धश्लोक  
+एकान्वयी ॥ ५।६०।१७,१८ ॥
+
+वृथेति । हे वानरपुङ्गवाः दर्शितं रावणविषये प्रकटितमपि वीर्यं वृथा  
+आज्ञामन्तरा निरर्थकं भवेत् तस्मात् अस्य कृतस्य कार्यस्य सीतादर्शनस्य  
+निवेदने बोधनार्थं यत्र रामः तत्र वयं सर्वे गच्छामः । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -644,6 +815,11 @@ Proclaiming His own royal lineage (_kulaṃ vyapadiśan svakam_), Rāghava, that
 
 all the foremost monkeys (_agrataḥ sarveṣāṃ kapimukhyānām_), how will He make His vow false (_kathaṃ mithyā kariṣyati_)? And the deed done by us would become fruitless (_viphalaṃ karma ca kṛtaṃ bhavet_), nor would there be satisfaction for Him (_tuṣṭir na tasya ca_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अरुचौ फलवैपरीत्यं दर्शयति-विफलमिति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -669,6 +845,11 @@ all the foremost monkeys (_agrataḥ sarveṣāṃ kapimukhyānām_), how will H
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 and our valor would have been displayed in vain (_vṛthā ca darśitaṃ vīryaṃ bhaved_), O bulls among monkeys (_vānarapuṅgavāḥ_)! Therefore let us all indeed depart (_tasmād gacchāma vai sarve_) to where Rāma is with Lakṣmaṇa (_yatra rāmaḥ salakṣmaṇaḥ_) and Sugrīva of mighty splendor (_sugrīvaś ca mahātejāḥ_), for the reporting of this business (_kāryasyāsya nivedane_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्य कार्यस्य निवेदने । मतिं कृत्वेति शेषः ।
 </details>
 </details>
 
@@ -710,6 +891,19 @@ and our valor would have been displayed in vain (_vṛthā ca darśitaṃ vīrya
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 This judgment of yours is by no means unworthy of us (_na tāvad eṣā matir akṣamā no_), as you see it, O prince (_yathā bhavān paśyati rājaputra_); yet just as Rāma’s resolve is fixed (_yathā tu rāmasya matir niviṣṭā_), even so do you behold the accomplishment of the task (_tathā bhavān paśyatu kāryasiddhim_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ जाम्बवानङ्गदक्रोधपरिहाराय तन्मतं बहुमान्य सुहृद्भावेन निवर्तयति-न तावदिति । हे राजपुत्र, यथा भवान्पश्यति विचारयति एषा मतिर्नोऽस्माकमक्षमा न, किंतु युक्तैव । यथा रामस्य मतिर्निविष्टावस्थिता तथा कार्यसिद्धिं भवान्पश्यत्वित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वोक्ते अङ्गदसंमतिसंपादनार्थमाह-- नेति । हे राजपुत्र यतो भवान् यथा  
+यथावत् पश्यति विचारयति अतः एषा मतिर्भवन्निश्चयो नो ऽस्माकमक्षमा अयुक्ता  
+न । तथापि यथा येन प्रकारेण रामस्य मतिर्निश्चयः निविष्टा प्राप्ता तथा  
+तेनैव प्रकारेण कार्यसिद्धिं भवान् पश्यतु विचारयतु
 </details>
 </details>
 

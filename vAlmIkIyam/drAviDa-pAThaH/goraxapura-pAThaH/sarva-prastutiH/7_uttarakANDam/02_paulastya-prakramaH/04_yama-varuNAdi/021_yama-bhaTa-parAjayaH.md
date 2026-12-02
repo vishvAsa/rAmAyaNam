@@ -81,6 +81,17 @@ Having pondered thus (_evaṃ sañcintya_), that foremost of Brahmins (_viprendo
 
 There he beheld the god Yama (_apaśyat sa yamaṃ tatra devam_), attended by Fire placed before him (_agni-puraskṛtam_), administering the karmic dispensation (_vidhānam upatiṣṭhantam_) appropriate to each living being (_prāṇino yasya yādṛśam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अग्निः पुरस्कृतः सर्वसाक्षितया येन तम् । यस्य प्राणिनो यादृशं विधानं पुण्यपापरूपं कर्म तादृशमनुतिष्ठन्तं तत्तदनुगुणफलं प्रयच्छन्तम् । यद्वा यस्य यादृशं कर्म तस्य तादृशं विधानं निग्रहानुग्रहरूपं कृत्यमनुतिष्ठन्तमित्यर्थः ।  
+उपनीयतामित्यब्रवीदित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अग्निः पुरस्कृतः साक्षितया येनासौ अग्निपुरस्कृतः तं । प्राणिनो विधानं निग्रहानुग्रहकृत्यं । उपतिष्ठन्तं अनुतिष्ठन्तम् ॥ २-४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -143,6 +154,23 @@ Beholding the great sage Nārada arrived there (_prāptaṃ maharṣiṃ tatra n
 
 “Is all well, O divine sage (_kaccit kṣemaṃ tu devarṣe_)? Surely righteousness does not perish (_kaccid dharmo na naśyati_)? What is the purpose of your coming (_kim āgamana-kṛtyaṃ te_), O you honored by gods and gandharvas (_deva-gandharva-sevita_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कच्चित्क्षेममित्यादि । लोके इति शेषः ।  
+तस्य यमस्य । येन मृत्युना युगान्ते सर्वं जगत्संक्षिप्यते । संह्रियत इत्यर्थः । अव्ययं प्रवाहानित्यम् ।
+
+यमस्य यमपुरस्य ।  
+२१ ॥ हासं मुक्त्वा कृत्वा शारदमेघाभं नारदं प्रतिकृतमिति वचोऽब्रवीत् । यमपुरमार्गेण गमनं तज्जयश्च मम सिद्ध एवेत्यब्रवीदित्यर्थः ।  
+२२ ॥ यस्मात्त्वया मार्ग उपदिष्टो यतश्चतुर्दिक्पालजयो मया प्रतिज्ञातस्तस्मादेवमनेनैव मार्गेण हे महाब्रह्म । ऽकुमहद्भ्यामन्यतरस्याम्ऽ इयच् । दक्षिणामाशां गच्छामि ।  
+२५ ॥ प्रययौ । नारदसमीपदेशात् । ततो दक्षिणामाशां प्रविष्टः ।  
+२७ ॥ आयुषि क्षीणे सति धर्मेण धर्ममार्गेण त्रयो लोका येन क्लिश्यन्ते दण्ड्यन्ते स कालः कथमनेन जेष्यते ।  
+२८ ॥ यश्च कालः प्राणिनां स्वदत्तं च स्वकृतं च स्वदत्तकृते तयोः साक्षी । दत्तं दानम् । इदं विहितयागादेरप्युपलक्षणम् । कृतशब्देन कायक्लेशरूपं तपः । स कथं जेष्यत इति संबन्धः । यस्य लब्धसंज्ञा यतो लब्धसंज्ञा विचेष्टन्ते । व्यवहरन्तीत्यर्थः । यद्वा यस्य महात्मनः । अनुग्रहादिति शेषः ।  
+३० ॥ यो लोकस्य धाता विधाता सामान्यतो विशेषतश्च कर्ता । यः सुकृतं दुष्कृतम् । तत्फलद इत्यर्थः । येन कालेन विजयिष्यते विजेष्यते । अपरं किं त्विति । काल एव सर्वसाधनम्, अयं तु कालातिरिक्तमपरं किं नु विधानं कालव्यतिरिक्तसाधनसंपादनं कृत्वा कालजयं संविधास्यति ।  
+३१ ॥ इत्येवं कौतूहलं समुत्पन्नोऽहं यमसादनं द्रष्टुं यास्यामि ।  
+३२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे विंशः सर्गः ।  
+२० ॥ एवमिति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -179,6 +207,11 @@ Beholding the great sage Nārada arrived there (_prāptaṃ maharṣiṃ tatra n
 **5:** Then the revered sage Nārada (_nārado bhagavān ṛṣiḥ_) spoke these words: “Pray listen, I shall tell you (_śrūyatām abhidhāsyāmi_), and let a fitting measure be devised (_vidhānaṃ ca vidhīyatām_)!
 
 **6:** “O King of the Ancestors (_pitṛrāja_), this night-roamer known by the name Daśagrīva (_eṣa nāmno daśagrīvaḥ ... niśācaraḥ_) approaches to bring even you—so hard to conquer (_tvāṃ sudurjayam_)—under his sway by his prowess (_vaśaṃ netuṃ vikramaiḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विधानं मत्तः श्रुतापदः प्रतिक्रियामित्यर्थः ॥ ५-६ ॥
 </details>
 </details>
 
@@ -219,6 +252,16 @@ Even as Nārada concludes his warning, Rāvaṇa’s blazing Puṣpaka chariot a
 
 “For this very reason have I come in haste, O Lord (_etena kāraṇenāhaṃ tvarito hy āgataḥ prabho_): what indeed shall become today of you (_tava kiṃ nu bhaviṣyati_), whose weapon is the Staff of Time (_daṇḍa-praharaṇasyādya_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दण्डः कालदण्डः प्रहरणं यस्य तव किं नु भविष्यति । जयः पराजयो वेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दण्डः कालदण्ड ः प्रहरणमायुधं यस्य तस्य तव किंनु भविष्यतीति । जयोऽपजयो वेत्यर्थः ॥ ७-११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -250,6 +293,12 @@ Even as Nārada concludes his warning, Rāvaṇa’s blazing Puṣpaka chariot a
 
 At that very moment (_etasminn antare_), from afar they beheld (_dūrād ... dadṛśuḥ_) that rākṣasa’s blazing aerial car approaching (_dīptam āyāntaṃ vimānaṃ tasya rakṣasaḥ_), like the newly risen sun (_aṃśumantam ivoditam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विमानशब्दः पुंलिङ्गोऽपि ।  
+मनसस्तुल्या मनःसमानवेगाः । प्रस्तुतं प्रारब्धम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -280,6 +329,11 @@ At that very moment (_etasminn antare_), from afar they beheld (_dūrād ... dad
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Making that entire region free of darkness (_kṛtvā vitimiraṃ sarvam_) by the splendor of that Puṣpaka chariot (_prabhayā tasya puṣpakasya_), the mighty hero drew near (_samīpaṃ so ’bhyavartata_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लघुसत्त्वतयाल्पबल-
 </details>
 </details>
 
@@ -348,6 +402,16 @@ Looking all around (_tatas tataḥ_), that mighty-armed Daśagrīva beheld (_so 
 **11:** He beheld Yama’s soldiers together with his attendants (_apaśyat sainikāṃś cāsya yamasyānucaraiḥ saha_), and Yama’s fierce emissaries of terrifying and dreadful forms (_yamasya puruṣair ugrair ghorarūpair bhayānakaiḥ_)—
 
 **12:** And he beheld embodied souls being struck and tormented (_dadarśa vadhyamānāṃś ca kliśyamānāṃś ca dehinaḥ_), wailing with mighty cries (_krośataś ca mahānādam_), given over to piercing groans (_tīvra-niṣṭana-tatparān_), and being devoured by worms and ferocious hounds (_kṛmibhir bhakṣyamāṇāṃś ca sārameyaiś ca dāruṇaiḥ_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तीव्रनिष्टनो दुःखितशब्दस्तत्परान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तीव्रो निष्टनः क्रूरशब्दः ॥ १२ ॥
 </details>
 </details>
 
@@ -418,6 +482,20 @@ Rāvaṇa views sinners crossing the blood-filled Vaitaraṇī, scorched on hot 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —scorched again and again upon burning sands (_vālukāsu ca taptāsu tapyamānān muhur muhuḥ_), and unrighteous wretches hacked apart in the Sword-Leaf Forest (_asipatravane caiva bhidyamānān adhārmikān_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संतार्यमाणान्वैतरणीमित्यक्षराधिक्यमार्षम् ।
+
+सप्तरात्रम् । युद्धं कृत्वेति शेषः ।
+
+समेताः प्राप्ताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संतार्यमाणान्वैतरणीमिति संज्ञापदवशात्पादाक्षराधिक्यम् ॥ १३-३४ ॥
 </details>
 </details>
 
@@ -541,6 +619,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 There too the mighty-armed Rāvaṇa, overlord of the rākṣasas (_sumahābāhū rāvaṇo rākṣasādhipaḥ_), beheld other righteous souls (_dhārmikān aparāṃs tatra_) shining by their own radiance (_dīpyamānān svatejasā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गृहदातारो गृहदातॄन् । अश्नत उपभुञ्जानान् ।
 </details>
 </details>
 
@@ -759,6 +842,15 @@ _____________
 
 **Śivasahāya** paraphrases the closing verse as Rāvaṇa roaring alongside his ministers so thunderously as to seem to shake the very earth (मेदिनीं कम्पयन्निव महान्तं नादं ननाद). Structurally, this boastful _siṃhanāda_ functions as a masterful narrative bridge across sarga boundaries: unheard until now by Yama in his inner chamber, this very roar (_mahānāda_) immediately opens Sarga 22, alerting Vaivasvata to his army’s destruction and drawing Death incarnate onto the battlefield.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भिद्यमानान्पीड्यमानान् । ऽवध्यमानान्ऽ इति पाठान्तरम् ।  
+ततः क्रुद्धस्येत्यनेनैतावत्पर्यन्तं भगवान्यमो ब्रह्मवरदानं स्मृत्वा मारणबुद्धिं विहाय युद्धमात्रं कृतवानिति सूचितम् ।
+
+स तस्येति ।  
+प्रहर्षितौ । युद्धायेति शेषः । सुसंरब्धावतिक्रुद्धौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -791,6 +883,15 @@ _____________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon a tumultuous uproar (_halahalā-śabdaḥ_) arose from every quarter (_sarva-digbhyaḥ samutthitaḥ_) from the valiant warriors of Dharmarāja (_dharmarājasya yodhānāṃ śūrāṇām_) charging forth together (_sampradhāvatām_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अचिन्तितमित्यतर्कितमित्यस्यैव विवरणम् ।  
+मुञ्च । आज्ञापयेत्यर्थः ।
+
+प्रेतगोपाः प्रेतरक्षकाः ।  
+निसर्गतः स्वभावसिद्धा ह्येषा दृष्टा । मयैतद्रक्षो न भवेन्न जीवेदित्येवंरूपा मर्यादा ममेत्यर्थः । तदेवाह-हिरण्येति ।
 </details>
 </details>
 
@@ -899,6 +1000,18 @@ Yama’s troops swarm Puṣpaka like bees, smashing its pavilions and arches, ye
 
 Innumerable and exceedingly vast was the army of that high-souled lord (_asaṅkhyā sumahaty āsīt tasya senā mahātmanaḥ_), numbering hundreds and thousands of valiant vanguard heroes (_śūrāṇām agrayātṛṇāṃ sahasrāṇi śatāni ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शंभुः कुशध्वजब्रह्मर्षिहन्ता दैत्यः ।
+
+देवनिष्ठानभूतं देवाधिष्ठानभूतं भज्यमानमपि तथैवासीदभग्नमासीत् ।
+
+तस्य यमस्य ।  
+विनिपन्ना विनिपातं विनाशं प्राप्ताः । दृष्टा दृष्टमात्रा एव ।
+
+यावन्निहन्मि । हनिष्यामीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -967,6 +1080,11 @@ Then with trees, mountain crags, and hundreds of shattered pavilions (_vṛkṣa
 **29:** Smeared in blood and struck by every kind of weapon (_śoṇita-digdhāṅgāḥ sarva-śastra-samāhatāḥ_), those ministers of the rākṣasa lord (_amātyā rākṣasendrasya_) waged a tremendous battle (_cakrur āyodhanaṃ mahat_).
 
 **30:** O mighty-armed one (_mahābāho_), those eminent warriors—the ministers of Yama and of Rāvaṇa alike (_yamasya ca ... rāvaṇasya ca mantriṇaḥ_)—struck one another fiercely with their weapons (_anyonyaṃ ... jaghnuḥ praharaṇair bhṛśam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतन्मया दृष्टो मुहूर्तपि न जीवतीति मम वचनं बलं बलप्रकाशनमात्रपरं न खलु । यतो निसर्गतोऽनादिसृष्टिस्वभावेनैषा मम दृष्टिरैव प्राणिनां जीवितस्य मर्यादा । यदेवमतः—स दृष्ट इति । संहारचक्षुषा दृष्ट इत्यर्थः ।
 </details>
 </details>
 
@@ -1075,6 +1193,12 @@ _________________
 
 Then that mighty hero, by the potency of his celestial missile (_astra-balād balī_), loosed tridents, maces, nooses, javelins, darts, arrows, pestles, boulders, and trees (_śūla-gadā-pāsāñ śakti-tomara-sāyakān musalāni śilā-vṛkṣān mumoca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आयोधनं युद्धम्  
+तं मृत्युम् । एनमयमहमहं निहन्मीत्यन्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1182,6 +1306,11 @@ _________________
 
 Surrounding him on every side like massed storm-clouds encircling a mountain (_parivārya ca taṃ sarve śailaṃ meghotkarā iva_), they pounded him breathless (_nirucchvāsam apothayan_) with slings and tridents (_bhindipālaiś ca śūlaiś ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विधानं च । मत्तः श्रुताया आपदः प्रतिक्रियां चेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1212,6 +1341,16 @@ Surrounding him on every side like massed storm-clouds encircling a mountain (_p
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Stripped of his armor, enraged, and drenched in streams of blood (_vimukta-kavacaḥ kruddhaḥ siktaḥ śoṇita-visravaiḥ_), he then abandoned Puṣpaka (_puṣpakaṃ tyaktvā_) and took his stand upon the earth (_pṛthivyām avatiṣṭhata_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मूर्तिमान्स्थितः । यस्य
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदस्त्रं रावणप्रयुक्तं प्रागुक्तशस्त्रवर्षसाधकं । अपहत्य निरस्य ॥ ३५-४१ ॥
 </details>
 </details>
 
@@ -1246,6 +1385,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, armed with bow and arrows (_kārmukī bāṇī_), he rallied furiously into the fray (_samare cābhivartata_); regaining his senses within a moment (_labdha-sañjño muhūrtena_), he stood enraged like Death the Destroyer (_kruddhas tasthau yathāntakaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तया ।
 </details>
 </details>
 
@@ -1384,6 +1528,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Wreathed in garlands of flame (_jvālāmālī sa tu śaraḥ_) and followed by flesh-eating creatures in battle (_kravyādānugato raṇe_), that released shaft rushed forward (_muktaḥ ... pradhāvati_), turning thickets and trees to ashes (_gulmān drumāṃś cāpi bhasma kṛtvā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३३ ॥ स रावणोऽस्त्रबलादस्त्रसामर्थ्याच्छूलादीन्मुमोच ।  
+३४ ॥ तद्वर्ष रावणविसृष्टशस्त्रवर्षं यमसैन्येषु पतित्वा धरणीतले पपात ।  
+३५ ॥ ताञ्छूलगदाप्रासादीन्निर्भिद्य भङ्क्त्वा । तदस्त्रं रावणप्रयुक्तं शस्त्रवर्षकरमस्त्रमपहत्य निरस्य ।  
+३६ ॥ निरुच्छ्वासं यथा भवति तथा रावणं शस्त्रैरपोथयन् ।
+
+इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीये आदिकाव्ये उत्तरकाण्डे एकविंशः सर्गः ।
 </details>
 </details>
 

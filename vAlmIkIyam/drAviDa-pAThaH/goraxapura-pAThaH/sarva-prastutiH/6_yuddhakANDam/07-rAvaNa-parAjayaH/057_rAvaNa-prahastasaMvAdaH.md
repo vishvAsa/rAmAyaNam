@@ -82,6 +82,11 @@ face, was enraged and looked towards his ministers.
 
 Hearing of the slaying of Akampana (_akampanavadhaṃ śrutvā_), the lord of the Rākṣasas was filled with wrath, and with a somewhat downcast countenance (_kiṃcid dīnamukhaś cāpi_) he looked toward those ministers of his (_sacivāṃs tān udaikṣata_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ युद्धाय प्रहस्तनिर्याणं सप्तपञ्चाशे – अकम्पनवधमित्यादि ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -137,6 +142,16 @@ Demons then passed that forenoon in inspecting his defenses in the City of Lanka
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Reflecting for a moment (_sa tu dhyātvā muhūrtaṃ tu_) and deliberating with his counselors (_mantribhiḥ saṃvicārya ca_), Rāvaṇa, the overlord of the Rākṣasas, in the forenoon (_pūrvadivase_) went around the city of Laṅkā to inspect all the military outposts (_sarvān gulmān avekṣitum_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वदिवसे पूर्वाह्णे । सर्वान्गुल्मान्सेनाव्यूहविशेषान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स वित्यादिसार्धश्लोक एकान्वयः ॥ ततः स रावणः पुरीं परिययौ । पूर्वदिवसे दिवसस्य पूर्वभागे । पूर्वाह्न इत्यर्थः । गुल्मान् सेनाव्यूहान् ॥ २-३ ॥
 </details>
 </details>
 
@@ -296,6 +311,16 @@ battle for this city, which is besieged suddenly and being devastated."
 
 “For a city that is closely beleaguered (_purasyopaniviṣṭasya_) and violently pressed (_sahasā pīḍitasya ha_), I see no deliverance other than battle (_nānyayuddhāt prapaśyāmi mokṣam_), O master of war (_yuddhaviśārada_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुरस्योपर्निविष्टस्य । अतिसमीपनिविष्टशत्रुबलस्येत्यर्थः । अतएव सहसा बलात्कारेण पीडितस्य । अन्ययुद्धादन्यकर्तृकयुद्धाहृतेओर्मोक्षमपरोधमोक्षं न प्रपश्यामि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उप समीपे निविष्टं परसेनानिवेशो यस्य तस्य उपरुद्धस्येत्यर्थः । अतएव वाशब्दश्चार्थे । पीडितस्य च मोक्षं मोक्षोपायम् ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -409,6 +434,16 @@ midst and set forth in order to triumph over all those monkeys."
 
 “Therefore, taking and marshaling a force swiftly from here (_sa tvaṃ balam ataḥ śīghram ādāya parigṛhya ca_), sally forth for victory (_vijayāyābhiniryāhi_) to where all the forest-dwellers are (_yatra sarve vanaukasaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतोऽस्माद्वलमात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शीघ्रमादाय । परिगृह्य स्वाधीनं कृत्वा । यत्र वनौकसो वर्तन्ते तत्र इतो निर्याहीत्यन्वयः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -463,6 +498,11 @@ of monkeys will run away on hearing the raring sound of the leaders of demons."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Merely at your sallying forth (_niryāṇād eva_), the unsettled Vānara host (_calitā harivāhinī_), hearing the roar of the roaring Rākṣasa chiefs (_nardatāṃ rākṣasendrāṇām_), will swiftly flee (_tūrṇaṃ draviṣyati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्रविष्यति पलायिष्यते ।
 </details>
 </details>
 
@@ -568,6 +608,18 @@ supportless, will fall into your power though unwillingly."
 
 And once that army is routed (_vidrute ca bale tasmin_), Rāma together with the son of Sumitrā, helpless and bereft of support (_avaśas te nirālambaḥ_), will fall into your power, O Prahasta (_prahasta vaśam eṣyati_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अवशो वशं प्रभुत्वं तद्रहितः । ऽवशमिच्छाप्रभुत्वयोःऽ इति विश्वः । अतएव निरालम्बः ।
+
+ननु युद्धे मञ्जीवनेऽपि संदेहात्कथं निरालम्बो वशमेष्यतीत्युच्यते तत्राहआपदिति । युद्धे आपन्मृतिः संशयिता संदेहविषया । श्रेयो विजयस्तु तव न संशयितो न संदेहविषयः । तवातिबलत्वाद्वहुशो दृष्टविजयत्वाच्च । इन्द्रजिद्वच्छ्रेयःप्राप्तिरेवोत्कटकोटिका । किंच श्रेयो न संदिग्धम् । युद्धे जीवने मरणे च श्रेयःसत्त्वात् । जीवने राज्यम्, मृतावुत्तमलोकः । अतोऽत्र युद्धे प्रवृत्तिरेव निःसंशयीकृता । ऽयत्रायुद्धे ध्रुवो मृत्युर्युद्धे जीवितसंशयः । तमेव कालं युद्धस्य प्रवदन्ति मनीषिणः ॥ ऽ इत्यादि शास्त्रादिति भावः । मम त्वद्य युद्धमेव हितं प्रतिभाति । प्रकारान्तरमस्ति चेद्रूहीत्याह-प्रतिलोमेत्यादि । मनोऽनुकूलं वा भवतु प्रतिकूलं वा । यत्तु नो हितं मन्यसे तद्वदेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अवशः प्रभुत्वरहितः । वश मिच्छाप्रभुत्वयोः इति विश्वः । हे प्रहस्त । ते तव वशमेष्यतीत्यन्वयः ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -623,6 +675,11 @@ unpleasing to hear or not, say what you consider as an advantage to us."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Uncertain peril here is preferable to certain ruin (_āpat saṃśayitā śreyo nātra niḥsaṃśayīkṛtā_); or speak whatever else you deem salutary for us, whether contrary or agreeable (_pratilomānulomaṃ vā yat tu no manyase hitam_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ननु युद्धे सत्यात्महानेरपि । संभवात्तदकरणमेव श्रेय इत्याशङ्क्य तथात्वे शत्रुकृताया हानेर्निश्चितत्वात् युद्धकरणे तस्याः संदेहात् । यत्रायुद्धे ध्रुवो मृत्युर्युद्धे जीवितसंशयः । तमेव कालं युद्धस्य प्रवदन्ति मनीषिणः इत्युक्तरीत्या इदानीं युद्धमेव श्रेय इत्याह – आपदिति ॥ संशयिता वितर्किता । आपत् मृतिः । श्रेयः । युद्धे मृतिः श्रेयस्करीत्यर्थः । जयापजययोरव्यवस्थितत्वेन पाक्षिकजयस्यापि संभवादिति भावः । पक्षान्तरं प्रतिक्षिपति – नत्विति । निस्संशयीकृता निश्चिता । मृतिस्तु युद्धं विना शत्रुभिर्मरणं तु न श्रेयः एतन्मम मतं । त्वन्मतं तु किमित्याह – प्रतिलोमेति । प्रतिलोमं मदुक्तप्रकारविपरीतप्रकारं । अनुलोमं वा नोस्माकं यद्धितं मन्यसे तद्वदेति शेषः । वेति पक्षान्तरे । अहं तदेव श्रेयो मन्ये । त्वमन्यच्च यदि मन्यसे तद्वद । तदेवास्माकं हितमित्यर्थः ॥ ११ – १२ ॥
 </details>
 </details>
 
@@ -737,6 +794,16 @@ having a good dialogue with each other, a disagreement arose between us."
 
 “O king, we previously held counsel together with skilled ministers (_mantritapūrvaṃ naḥ kuśalaiḥ saha mantribhiḥ_), and after considering one another&#x27;s views, a dispute arose among us (_vivādaś cāpi no vṛttaḥ samavekṣya parasparam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुशलैर्मन्त्रिभिर्विभीषणमाल्यवदादिभिर्यदा मन्त्रितं तदा नः परस्परं परस्परमतं समवेक्ष्य विवादोऽनैकमत्यं वृत्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मन्त्रसमये मया यथा निर्धारितं तत्तथा प्रवृत्तमित्याह-राजन्नित्यादिना । कुशलैर्मन्त्रिभिः विभीषणादिभिः सह । नः अस्माभिः । इदं वक्ष्यमाणं मन्त्रितपूर्वं । तर्हि मन्त्रितत्वे तथा किमिति नानुष्ठितं तत्राह-विवाद इति । परस्परं समवेक्ष्य बहुमतितया आलोच्य । नः अस्माकं विवादश्चापि वृत्तः । येन विभीषणो निरगच्छदिति भावः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -788,6 +855,18 @@ foresaw this."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 By me it was determined that our welfare lay in restoring Sītā (_pradānena tu sītāyāḥ śreyo vyavasitaṃ mayā_); whereas in not restoring her, battle was clearly foreseen for us—and just so has it come to pass (_apradāne punar yuddhaṃ dṛṣṭam eva tathaiva naḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सीताप्रदानेनैव श्रेय इति च तदा व्यवसितं निश्चितम् । अप्रदाने च युद्धं दृष्टं तत्तथैव नेदानीं प्राप्तम् ।
+
+अतःपरं तु यत्प्राप्तमस्माकं युद्धं तदेव मयानुष्ठेयमित्याह-सोऽहमिति । तव प्रियं न कुर्यां किम्, अपि तु कुर्यामेव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मन्त्रितमर्थमाह प्रदानेन त्विति ॥ सीतायाः प्रदानेन तु श्रेयः । अप्रदाने तु युद्धमिति च मम व्यवसितमित्यर्थः । सर्वमरणं युद्धशब्देनोपचर्यते । यथैव व्यवसितं तथैव नः अस्माभिः । दृष्टं च ॥ १४ ॥
 </details>
 </details>
 
@@ -842,6 +921,11 @@ nice words. When the opportunity arises, is it not for me to render you a servic
 
 Honored continually by you with gifts, marks of respect (_dānaiś ca mānaiś ca satataṃ pūjitas tvayā_), and manifold conciliatory words, what benefit would I not perform for you in this hour of need (_kāle kiṃ na kuryāṃ hitaṃ tava_)?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं स्वमतमुक्त्वा संप्रति त्वन्मतानुसारेण युद्धमेव करिष्यामीत्याह सोहमित्यादिना ॥ दानैः भूषणादिप्रदानैः । मानैः त्वदधीनं जीवितमित्यादिप्रियभाषणैः । पूजितः उत्कर्षमापादितः । काले आपत्काले । किंन कुर्यां जीवितत्यागमपि कुर्यामित्यर्थः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -895,6 +979,16 @@ intending to sacrifice my life for your sake in the battle."
 
 Neither my own life nor my sons, wives, and riches are to be guarded by me (_na hi me jīvitaṃ rakṣyaṃ putradāradhanāni ca_); behold me ready to offer up my life in battle for your sake (_tvaṃ paśya māṃ juhūṣantaṃ tvadarthe jīvitaṃ yudhi_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+युधि जीवितं जुहूपन्तं होतुमिच्छन्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तमेव विशदयति न हीति ॥ जुहूषन्तं होतुमिच्छन्तं । जुहोतेः सन्प्रत्ययः । अनेन जीवितस्य हविष्ट्वं युद्धस्याग्निरूपत्वं च गम्यते । तेन चात्महविः प्रदानस्य महाफलत्वं युद्धसङ्गतिमात्रेण स्वविनाशश्च द्योत्यते । गतानुगतिकास्तु जुहूषन्तं त्यक्तुमिच्छन्तमित्यर्थः । जुहोतेर्दानार्थत्वादित्याहुः ॥ १६-१८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -947,6 +1041,13 @@ who stood before him as follows:
 
 Having spoken thus to his master Rāvaṇa, Prahasta, the commander of the host (_vāhinīpatiḥ_), addressed these words to the army officers standing before him (_balādhyakṣān purataḥ sthitān_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बलाध्यक्षान्सर्वबलाध्यक्षेण स्वेन बलनियोजनाधि-
+
+अथ प्रहस्तनिर्गमः- अकम्पनवधमिति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -979,6 +1080,11 @@ Having spoken thus to his master Rāvaṇa, Prahasta, the commander of the host 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Bring before me swiftly a mighty host of Rākṣasas (_samānayata me śīghraṃ rākṣasānāṃ mahābalam_)! And of those slain on the battlefield by the speed of my arrows (_madbāṇānāṃ tu vegena hatānāṃ ca raṇājire_)—
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हतानां काननौकसां तृप्यन्त्वियन्वयः । पूरणगुण – इत्यादिना समासप्रतिषेधेन सुहितार्थयोगे ज्ञापिता षष्ठी ॥१९-२१ ॥
 </details>
 </details>
 
@@ -1143,6 +1249,11 @@ demon-warriors, resembling elephants and wielding various types of weaponry.
 
 Laṅkā became thronged with those Rākṣasa heroes as if with elephants (_rākṣasavīrais tair gajair iva samākulā_); and as they gratified the sacrificial fire and bowed in homage to the Brahmins (_hutāśanaṃ tarpayatāṃ brāhmaṇāṃś ca namasyatām_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हुवाशनं तर्पयतां अग्नौ बहुधा शान्तिहोमानाचरतां । ब्राह्मणांश्च नमस्यतां गन्धपुष्पादिभिरर्चयतां संबन्धी आज्यगन्धप्रतिवहः ब्राह्मणार्चनकुसुमादिना सुरभिर्मारुतो ववौ ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1196,6 +1307,16 @@ Brahmanas, a fragrant freeze bearing the scent of clarified butter, began to blo
 
 A fragrant breeze blew, bearing the scent of clarified butter (_ājyagandhaprativahaḥ surabhir māruto vavau_); and they took up garlands of manifold forms consecrated with mantras (_srajaś ca vividhākārā jagṛhus tv abhimantritāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सङ्ग्रामसज्जाः सङ्ग्रामाय संनद्धाः । धारयन्नधारयन् । अभिमन्त्रितस्रज इत्यनुकर्षः । उत्सृज्य । वाहनानीति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संग्रामसज्जाः संग्रामायोद्युक्ताः । राक्षसाः अभिमन्त्रिताः विजयमन्त्रेणाभिमन्त्रिताः । स्रजः जगृहुः । धारयन् अघारयंश्च ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1248,6 +1369,11 @@ different shapes, consecrated by certain Mantras (sacred formulas).
 
 Arrayed for battle and filled with joy, the Rākṣasas wore them then (_saṃgrāmasajjāḥ saṃhṛṣṭā dhārayan rākṣasās tadā_); and leaping forward with speed, bow in hand and clad in armor (_sadhanuṣkāḥ kavacino vegād āplutya rākṣasāḥ_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रावणं प्रेक्ष्य स्वामितया प्रधानं रावणमभिवन्द्येत्यर्थः ॥ २४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1299,6 +1425,16 @@ their king Ravana, marched at a brisk pace and ranged themselves round Prahasta.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding King Rāvaṇa (_rāvaṇaṃ prekṣya rājānam_), they surrounded Prahasta (_prahastaṃ paryavārayan_); and then, taking leave of the king and striking the dreadful war-drum (_athāmantrya tu rājānaṃ bherīm āhatya bhairavām_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सज्जकल्पितं सर्वायुधसमेततया कल्पितम् । सम्यक्समीचीनः सूतो यस्य तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेत्यादिश्लोकत्रयम् ॥ सज्जकल्पितं सज्जमुद्युक्तं सर्वायुधादिसमवेतत्वेन कल्पितमित्यर्थः । सुसंयतं नियमितं । साक्षाच्चन्द्रार्कभास्वरं चन्द्रार्कतुल्यं भास्वरं च । साक्षात्प्रत्यक्षतुल्ययोः इत्यमरः । आह्लादकत्वेन चन्द्रसाम्यं । तेजसाऽर्कसाम्यं । सुवरूथं शोभनरथगुप्तिकं । रथगुप्तिर्वरूथोना इत्यमरः । स्वपस्करं शोभनरथाङ्गं । अपस्करो रथाङ्गं इति निपातनात् सुडागमः । जालं गवाक्षं । प्रहसन्तमिव श्रिया स्वकान्त्या सर्वकान्तिमद्वस्तु परिहसन्तमिव स्थितम् ॥ २५–२७ ॥
 </details>
 </details>
 
@@ -1372,6 +1508,11 @@ Ready for battle (_yuktaḥ_), Prahasta mounted his chariot, which was fully equ
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Rumbling like a mighty thundercloud (_mahājaladanirghoṣam_), dazzling like the moon and sun made manifest (_sākṣāc candrārkabhāsvaram_), indomitable with its serpent standard (_uragadhvajadurdharṣam_), provided with a fine fender and excellent wheels (_suvarūthaṃ svapaskaram_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुवरूथम् । वरूथो रथगुप्तिः । स्वपस्करं शोभनरथाङ्गम् ।
 </details>
 </details>
 
@@ -1482,6 +1623,16 @@ from Lanka soon along with a huge army.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 He sallied forth swiftly from Laṅkā, surrounded by a mighty host (_balena mahatā vṛtaḥ_); thereupon the rumble of kettle-drums, resembling the roar of rain-clouds (_parjanyaninadopamaḥ_), and the sound of musical instruments, as though filling the earth (_pūrayann iva medinīm_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दुन्दुभिनिर्घोष इत्यादेः शुश्रुवे इत्यनेनान्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यादिसार्धश्लोक एकान्वयः ॥ पर्जन्यः मेघविशेषः ॥ २९ ॥
 </details>
 </details>
 
@@ -1652,6 +1803,11 @@ surrounding him on all sides.
 
 Surrounded by a mighty, most dreadful host arrayed in battle order (_vyūḍhenaiva sughoreṇa balena mahatā vṛtaḥ_) and resembling a herd of elephants (_gajayūthanikāśena_), he sallied forth from the eastern gate (_pūrvadvārāt sa niryayau_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यूढेन सन्नद्धकङ्कटेन । व्यूढः सन्नद्धकङ्कटः इत्यमरशेषे ॥ ३२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1703,6 +1859,11 @@ arranged army, resembling a herd of elephants.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Encompassed by that army whose surging flood resembled the ocean (_sāgarapratimaughena_), Prahasta went forth in wrath, resembling Time, the Destroyer, and Yama (_kālāntakayamopamaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कालान्तकयमोपमः काले प्रलयकाले अन्तको विनाशको यो यमस्तदुपमः ॥ ३३ ॥
 </details>
 </details>
 
@@ -1756,6 +1917,11 @@ appearing like Death at the end of the world.
 
 At the roar of his sallying forth and of the roaring Rākṣasas (_tasya niryāṇaghoṣeṇa rākṣasānāṃ ca nardatām_), all creatures in Laṅkā cried out with discordant voices (_laṅkāyāṃ sarvabhūtāni vinedur vikṛtaiḥ svaraiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्य प्रहस्तस्य । निर्याणघोषेण निर्गमकालिकसिंहनादेन । राक्षसानां निर्याणघोषेण च प्रयोजनेन । सर्वभूतानि विकृतैः सर्वैरुपलक्षितानि सन्ति विनेदुरिति संबन्धः ॥ ३४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1807,6 +1973,16 @@ drew sinister answering calls from all creatures in Lanka.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Entering a cloudless sky (_vyabhram ākāśam āviśya_), flesh- and blood-devouring birds (_māṃsaśoṇitabhojanāḥ khagāḥ_) wheeled in counter-clockwise circles (_maṇḍalāny apasavyāni cakruḥ_) toward his chariot.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्य दुर्निमित्तान्याह-व्यभ्रमित्यादि । मांसशोणितभोजनाः खगा अपसव्यानि मण्डलान्यपगता सव्यभागे विभ्रान्तिर्येषु मण्डलेषु भ्रामणेषु तान्यपसव्यानि प्रदक्षिणानि । गृध्रादीनां प्रदक्षिणमपि दुर्निमित्तमिति कतकः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अपसव्यानि अप्रदक्षिणानि । व्यभ्रमित्यनेन मण्डलकरणस्याकालिकत्वमुक्तं । साभ्रकाले हि पक्षिणो मण्डलान्याचरन्ति । यद्वाऽत्र खगाः गरुडाः । अपसव्यं प्रदक्षिणं अपसव्यं तु दक्षिणं इत्यमरः । गरुडानां ह्यप्रदक्षिणं । शोभनं । ग्रहाः चन्द्रसूर्यादयः । तत्काले ग्रहयुद्धमासीदित्यर्थः ॥ ३५–३८ ॥
 </details>
 </details>
 
@@ -1928,6 +2104,16 @@ from the sky and the wind blew harshly.
 
 **37:** And rained down blood upon him (_vavarṣū rudhiraṃ cāsya_) and drenched his vanguard (_siṣicuś ca puraḥsarān_); while a vulture, perched atop his standard and facing south (_ketumūrdhani gṛdhras tu vilīno dakṣiṇāmukhaḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+केतूपरि लीनत्वादिविगुणको गृध्रो नदञ्छब्दं कुर्वन्नुभयतः पार्श्वं कण्डूयमान इति शेषः । तथा कुर्वन्नस्य समग्रां संपूर्णां प्रभां मुखादिशोभां जयश्रियं चाहरत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तुदन्नुभयतः पारर्श्वं । उभौ पक्षौ मुखेन कण्डूयमानः समग्रामहरत् प्रभां प्रहस्तस्येति शेषः । ध्वजाप्रारूढगृध्रदर्शनेन प्रहस्तमुखं विवर्णमासीदित्यर्थः ॥ ३९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1976,6 +2162,16 @@ front of it.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Screaming and pecking at both its flanks, robbed him of all his splendor (_nadann ubhayataḥ pārśvaṃ samagrāṃ śriyam āharat_); and as his charioteer repeatedly plunged into battle (_sārather bahuśaś cāsya saṃgrāmam avagāhataḥ_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सूतस्य सूतवंशजस्य सारथेः । हयसादिनोऽश्वशिक्षकस्य । प्रतोदस्तोत्रम्
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सूतस्य सूतजातस्य । हृयसादिनः हयप्रस्थापकस्य । प्रतोदः तोत्रं । यद्वा सूतस्य सूतकुलोत्पन्नस्य । अभ्यस्तप्रतोद्धारणस्यापीत्यर्थः । यसादिनः अश्वगतिशिक्षकस्य ॥ ४० ॥
 </details>
 </details>
 
@@ -2033,6 +2229,11 @@ both of its sides and deprived the demon of his entire lustre.
 
 The goad fell from the hand of that driver and horse-trainer (_pratodo nyapatad dhastāt sūtasya hayasādinaḥ_); and that radiant and scarce-won splendor of his sallying forth (_niryāṇaśrīś ca yā ca syād bhāsvarā ca sudurlabhā_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वसुदुर्लभा अष्टवसुदुर्लभा । भास्वरा वसुदुर्लभेति पाठः । निर्याणश्रीः निर्गमकालिकश्रीः । निरुत्साहः प्रहस्तोभूदित्यर्थः । स्खलिताः चस्खलुः । कर्तरि क्तः ॥ ४१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2086,6 +2287,16 @@ entered the battle-field.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Perished within an hour (_sā nanāśa muhūrtena_), and his steeds stumbled on level ground (_same ca skhalitā hayāḥ_). Then the Vānara army, wielding manifold weapons in battle (_yudhi nānāpraharaṇā kapisenā_), advanced against Prahasta of renowned virtues and valor as he sallied forth (_prahastaṃ taṃ hi niryāntam abhyavartata_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऽकृतपुरुषानित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नानाप्रहरणा शिलावृक्षादिनानाप्रहरणा ॥ ४२ ॥
 </details>
 </details>
 
@@ -2148,6 +2359,11 @@ instant and horses stumbled on the even ground.
 
 Then there arose a most tumultuous roar from the Vānaras (_atha ghoṣaḥ sutumulo harīṇāṃ samajāyata_) as they wrenched up trees (_vṛkṣān ārujatāṃ caiva_) and seized massive boulders (_gurvīr vai gṛhṇatāṃ śilāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आरुजतां उन्मूलयतां । आगृह्णतां आसमन्तात् गृह्णताम् ॥ ४३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2200,6 +2416,11 @@ advanced to give battle, the army of monkeys went forward to attack him.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 As the Rākṣasas roared and the Vānaras bellowed (_nadatāṃ rākṣasānāṃ ca vānarāṇāṃ ca garjatām_), both armies—that of the Rākṣasa hosts and that of the forest-dwellers—were filled with battle-joy (_ubhe pramudite sainye rakṣogaṇavanaukasām_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नदतामिति त्रिपादश्लोकः ॥ रक्षोगणवनौकसामित्युत्तरशेषः ॥ ४४-४५ ॥
 </details>
 </details>
 
@@ -2317,6 +2538,11 @@ shouts.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon the deluded Prahasta (_prahastaḥ durmatiḥ_) marched forth for victory against the army of the Vānara king (_kapirājavāhinīm abhipratasthe vijayāya_), and he plunged into that host of surging impetuosity (_vivṛddhavegāṃ ca viveśa tāṃ camūm_), just as a moth bent on death plunges into a blazing fire (_yathā mumūrṣuḥ śalabho vibhāvasum_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कपिराजवाहिनीमभिप्रतस्थे तां चमूं विवेश च ॥ ४६ ॥
 </details>
 </details>
 

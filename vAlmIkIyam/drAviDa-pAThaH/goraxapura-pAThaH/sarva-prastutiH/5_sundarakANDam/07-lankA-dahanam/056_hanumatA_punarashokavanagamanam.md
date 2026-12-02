@@ -97,6 +97,14 @@ Then, bowing respectfully to Jānakī (_jānakīṃ abhivādya_), who stood comp
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 2–8)</summary>
+
+He looked upon the burning waste,
+Then sought the queen in joyous haste,
+With words of hope consoled her heart,
+And made him ready to depart.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततस्तं प्रस्थितं सीता वीक्षमाणा पुनः पुनः ।  
@@ -141,6 +149,13 @@ Seetha spoke the following words, filled with affection towards her husband.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Sītā, gazing again and again (_vīkṣamāṇā punaḥ punaḥ_) upon him as he prepared to depart (_taṃ prasthitam_), filled with tender affection for her lord (_bhartuḥ snehānvitā_), spoke this word to Hanumān (_vākyaṃ hanūmantam abhāṣata_):
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हनुमत्कर्तृकसीतादर्शनानन्तरकालिकां सीतां प्रति हनुमदुक्तिमाह तत इति ।  
+दिष्ट्या भाग्यवशेन अक्षतां विनाशरहितां त्वां पश्यामि इति वाक्यं  
+जानकीमभिवाद्य अब्रवीत्
 </details>
 </details>
 
@@ -196,6 +211,15 @@ completion of this task. Your elevated energy is creditable indeed.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “If you think fit, dear child (_yadi tvaṃ manyase tāta_), stay here for a single day, O sinless one (_vasaikāham ihānagha_); having rested in some well-concealed spot (_kvacit susaṃvṛte deśe viśrāntaḥ_), you shall depart tomorrow (_śvo gamiṣyasi_).”
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+॥ १,२ ॥
+
+काममिति । अस्य कार्यस्य सर्वराक्षससंहारपूर्वकमत्प्रापणरूपकार्यस्य परिसाधने त्वमेकं एव कामं पर्याप्तः, तथापि बलोदयः ते तवैव । यशस्यः यशस्करः, न तु रामस्येति शेषः
+
+तर्हि रामस्य किं यशस्करमित्यत्राह शरैरिति
 </details>
 </details>
 
@@ -306,6 +330,11 @@ prowess worthy of him."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For once you have departed, O tiger among monkeys (_gate hi hariśārdūla tvayi_), only to return again (_punaḥ samprāptaye_), I have no confidence even in my life-breaths (_prāṇeṣv api na viśvāso mama_), O bull among monkeys (_vānarapuṅgava_)!”
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदिति । विक्रान्तं विक्रमणम्
 </details>
 </details>
 
@@ -455,6 +484,18 @@ Seetha with reverence.
 
 **8:** “How indeed (_kathaṃ nu khalu_) will those armies of monkeys and bears (_tāni haryṛkṣasainyāni_), or those two sons of the best of men (_tau vā naravarātmajau_), cross over the impassable ocean (_duṣpāraṃ saṃtariṣyati sāgaram_)?”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वनभङ्गाक्षवधादिना हनुमतश्शक्तिं विज्ञाय असौ रामाय निवेद्य स्वयमेव  
+सकलराक्षससंहारपूर्वकं मम नेता मा भूदित्याभिप्रायेणाह काममिति । अस्य  
+कार्यस्य सर्वराक्षसवधपूर्वकमत्प्राणरूपकार्यस्य । बलोदयः सत्त्वप्रकर्षः,  
+सैन्योत्थापनं वा । ते यशस्यः यशस्करः । न तु रामस्येति भावः
+
+तर्हि रामस्य किं यशस्करमित्यत्राह शरैरिति । तत् स्वपराक्रमेण मन्नयनम् ।  
+तस्य काकुत्स्थस्य । सदृशम् । एतदेव ममाभिलषितम्, अन्यथा मे कथं  
+वीरपत्नीत्वमिति भावः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -464,6 +505,15 @@ Seetha with reverence.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He sealed Arishta's glorious steep 
+Whose summits beetled o'er the deep.
+
+The woods in varied beauty dressed 
+Hung like a garland round his crest,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -510,6 +560,11 @@ with an anxious desire to see his lord, ascended the Mount Arishta of excellence
 
 “Among all living beings, three alone (_trayāṇām eva bhūtānām_) possess the power to leap across even the ocean (_sāgarasyāpi laṅghane śaktiḥ syāt_): Garuḍa the son of Vinatā (_vainateyasya_), or you (_tava vā_), or the Wind-god (_mārutasya vā_)!”
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अरिष्टम् अरिष्टाख्यं पर्वतम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -519,6 +574,12 @@ with an anxious desire to see his lord, ascended the Mount Arishta of excellence
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And clouds of ever changing hue 
+A robe about his shoulders threw.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -566,6 +627,18 @@ garment.
 
 “Therefore, when this formidable obstacle to our task (_kāryanirbandhe durāsade_) has arisen here (_atra samutpanne_), what resolution do you see (_kiṃ paśyasi samādhānam_)? For you are thoroughly skilled in accomplishing tasks (_tvaṃ hi kāryaviśāradaḥ_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथैनं गिरिं चतुर्दशधोत्प्रेक्षते-- तुङ्गेत्यादिना । पद्मकाः  
+पद्मवर्णवृक्षाः । परिधानालेख्यस्थानीयतया विशेषणमिति बोध्यम् ।  
+सपरिधानमिव, स्थितमिति शेषः । उत्तरार्धे सोत्तरीयत्वोत्प्रेक्षणात्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पद्मकः वृक्षविशेषः । सोत्तरीयमिव सपरिधानमिव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -575,6 +648,18 @@ garment.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On him the rays of morning fell 
+To wake the hill they loved so well,
+
+And bid unclose those splendid eyes 
+That glittered in his mineral dyes.
+
+He woke to hear the music made 
+By thunders of the white cascade,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -621,6 +706,18 @@ looked like being awakened, as it were, with love by the bright rays of the sun.
 
 “Granted, O slayer of hostile heroes (_kāmam paravīraghna_), you alone by yourself (_tvam evaikaḥ_) are fully capable of accomplishing this task (_asya kāryasya parisādhane paryāptaḥ_); yet the fruition of its success would redound to your glory alone (_yaśasyas te phalodayaḥ_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शुभैः तरुणैः । करैः अंशुभिः हस्तैश्च । बोध्यमानमिव स्थितम् । तत्र  
+ज्ञापकमाह उद्धूतैरिति । उद्धूतैः उद्गतैः लोचनैरिव स्थितैः धातुभिः  
+उन्मिषन्तं पश्यन्तमिव स्थितम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उद्धूतैः उद्गतैः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -630,6 +727,12 @@ looked like being awakened, as it were, with love by the bright rays of the sun.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+While every laughing rill that sprang 
+From crag to crag its carol sang.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -677,6 +780,19 @@ form of roaring sound of various cascades.
 
 “If, however, Kākutstha, the crusher of hostile forces (_kākutsthaḥ parabalārdanaḥ_), after filling Laṅkā with his armies (_balais tu saṃkulāṃ kṛtvā laṅkām_), should lead me home (_māṃ nayed yadi_), that would be worthy of him (_tat tasya sadṛśaṃ bhavet_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तोयौघनिस्वनैः गिरिनदीघोषैः । मन्द्रैः गम्भीरैः । प्राधीतमिव प्राध्येतुं  
+प्रवृत्तमिव । आदिकर्मणि कर्तरि क्तः । अधीयानमिवेत्यर्थः । प्रस्रवणस्वनैः  
+पर्वतमूलाद्बहिः प्रवहन्ति जलानि प्रस्रवणानि तेषां स्वनैः । प्रगीतमिव  
+गातुं प्रवृत्तमिव, गायन्तमिवेत्यर्थः । आदिकर्मणि कर्तरि क्तः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्राधीतमिव अध्येतुमुपक्रान्तमिव । कर्तरि क्तः । प्रगीतं गातुमुपक्रान्तम्, गायन्तमिवेत्यर्थः । प्रस्रवणस्वनैः पर्वतमूलाद्बहिः प्रवहन्ति जलानि प्रस्रवणानि तेषां स्वनैः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -694,6 +810,15 @@ Urged by Sītā to arrange matters so that Rāma's valor may shine forth, Hanum�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For arms, he lifted to the stars 
+His towering stems of Deodárs,
+
+And morning heard his pealing call 
+In tumbling brook and waterfall.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -741,6 +866,19 @@ which started crying loudly as it were, on all sides, in the form of the sound o
 
 “Therefore, do you so contrive (_tathā tvam upapādaya_) that the valor of that high-souled hero in battle (_tasya mahātmanaḥ āhavaśūrasya vikrāntam_) may prove worthy of him (_yathā anurūpaṃ bhavati_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऊर्ध्वबाहुमिवेति तपोविशेष उच्यते । प्रपातजलनिर्घोषैः प्रपाताः भृगवः ।
+
+"प्रपातस्त्वतटो भृगुः " इत्यमरः । तेषां जलानि तेभ्यः पतन्तो निर्झरा  
+इत्यर्थः । तेषां निर्घोषैः प्राक्रुष्टमिव आक्रोशन्तमिव । पूर्ववत् क्तः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रपातजलनिर्घोषैः प्रपाताः भृगवः तेषां जलानि भृगुदेशेभ्यः पतन्तो निर्झरा इत्यर्थः । तेषां निर्घोषैः उत्क्रुष्टं क्रोशन्तमिवेत्यर्थः । कर्तरि क्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -750,6 +888,12 @@ which started crying loudly as it were, on all sides, in the form of the sound o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 14–33)</summary>
+
+He trembled when his woods were pale 
+And bowed beneath the autumn gale,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -789,6 +933,21 @@ was piping as it were, in the form of hollow bamboos shaken up by the wind and w
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing that speech of hers (_tad vākyaṃ niśamya_)—fraught with deep meaning (_arthopahitam_), modest (_praśritam_), and supported by sound reason (_hetusaṃhitam_)—the heroic Hanumān (_hanumān vīraḥ_) spoke this reply (_vākyam uttaram abravīt_):
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शरदि ये घना भवन्ति ते शरद्वनाः । शरत्कालपुष्पिणस्सप्तच्छदादयः तैः  
+शुभ्रीभूतैः जरया कम्पमानमिव स्थितमित्यर्थः । शरद्वनैरिति पाठे  
+बहुवार्षिकवृक्षैरित्यर्थः । शरवणैरिति वा ऽर्थः । तकारान्तो ऽप्यस्ति ।  
+शरवणे जातस्य कृपाचार्यस्य शारद्वत इति नाम दर्शनात् । कीचकैः  
+कीचकाख्यैर्वेणुभिः । तदाहामरः"वेणवः कीचकास्ते स्युर्ये  
+स्वनन्त्यनिलोद्धताः " इति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शरदिवनैः शरद्वनैः सप्तपर्णादिशारदवृक्षसङ्घैरित्यर्थः
 </details>
 </details>
 
@@ -844,6 +1003,19 @@ snakes and which sat absorbed in meditation as it were, in the form of its deep 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O queen (_devi_), Sugrīva, the lord of the monkey and bear armies (_haryṛkṣasainyānām īśvaraḥ_) and foremost of leapers (_plavatāṃ varaḥ_), endowed with true courage (_sattvasampannaḥ_), is firmly resolved on your behalf (_tavārthe kṛtaniścayaḥ_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आशीविषोत्तमैः निश्वसन्तमिव सर्पश्रेष्ठनिश्वासैर्निश्वसन्तमिव । अमर्षात्  
+हनुमति क्रोधादित्यर्थः । नीहारकृतगम्भीरैः नीहारपूर्णैः गम्भीरैश्च ।  
+गह्वरैः गुहाभिः ध्याननिरुद्धेन्द्रियस्थानीयैः ध्यायन्तमिव स्थितम् ।  
+निरुद्धेन्द्रियद्वारा ध्यानारूढमिव स्थितमित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नीहारकृतानि कृतनीहाराणि, नीहाररुद्धानीत्यर्थः । तैर्गम्भीरैश्च गह्वरैर्ध्यायन्तमिव निरुद्धेन्द्रियद्वारा ध्यानारूढमिव स्थितमित्यर्थः
 </details>
 </details>
 
@@ -902,6 +1074,20 @@ its limbs in the sky.
 
 “Surrounded by tens of millions of thousands of monkeys (_vānarasahasrāṇāṃ koṭībhir abhisaṃvṛtaḥ_), Sugrīva, the overlord of leapers (_sugrīvaḥ plavagādhipaḥ_), will swiftly arrive here, O Vaidehī (_kṣipram eṣyati vaidehi_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मेघपादनिभैः मेघावरोहनिभैः पादैः प्रत्यन्तपर्वतैः । प्रक्रान्तमिव  
+गन्तुमुद्युक्तमिव । पूर्ववत् क्तः । जृम्भमाणमिव गात्रभङ्गं कुर्वाणमिव ।  
+अभ्रमालिभिः मेघमालावद्भिः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मेघपादनिभैः पादैः मेघपादैः तेषां निभैः पादैः प्रत्यन्तपर्वतैः । प्रक्रान्तमिव गच्छन्तमिव । जृम्भमाणमिव गात्रभङ्गं कुर्वाणमिव । अभ्रमालिभिः अभ्रङ्कषैः ॥ ५।५६।१६,१७ ॥
+
+धातुनिष्यन्दभूषितं धातुनिष्यन्दाः धातुनिर्गमाः । शिलासञ्चयसङ्कटं शिलाबाहुल्यनीरन्ध्रम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -956,6 +1142,12 @@ scattered at many places and endowed with many sal, palmyrah, karna and bamboo t
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And those two heroes, the best of men (_tau ca vīrau naravarau_), Rāma and Lakṣmaṇa together (_sahitau rāmalakṣmaṇau_), having come to the city of Laṅkā (_āgamya nagarīṃ laṅkām_), will blow it away with their shafts (_sāyakair vidhamiṣyataḥ_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बहुधाकीर्णैः हनुमत्पादस्पर्शेन शिथिलैरित्यर्थः । धातुनिष्यन्दः  
+धातुस्रावः । लतापादपानां सङ्घातो यस्मिन्निति व्यधिकरणबहुव्रीहिः
 </details>
 </details>
 
@@ -1324,6 +1516,27 @@ by fishes and water-snakes.
 
 **24:** Having thrown the city into turmoil (_nagarīm ākulāṃ kṛtvā_) and outwitted Rāvaṇa (_vañcayitvā ca rāvaṇam_), having displayed his terrible prowess (_darśayitvā balaṃ ghoram_) and saluted Vaidehī (_vaidehīm abhivādya ca_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+र्यम् । अद्भुतोऽभूतपूर्वः ।  
+३२ ॥ तत्कालसंभवस्तत्कालजातचारणवाक्यजः ।  
+३३ ॥ दृष्टार्थैर्दृष्टप्रत्ययैर्निमित्तैर्दक्षिणाक्षिस्पन्दनादिभिः कारणैः सीतारासप्रभावपातिव्रत्यादिरूपैरृषिवाक्यैश्चारणवाक्यैः ।  
+३४ ॥ विदित्वा चारणादिवाक्यैः पुनरेव पुनरपि प्रत्यक्षतो दृष्ट्वा, प्रतिप्रयाणाय किष्किन्धां प्रति गन्तुं मतिं चकार ।  
+३५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्डे पञ्चपञ्चाशः सर्गः ।  
+५५ ॥ इत आरभ्य ऽपुनर्मध्येन सागरम्ऽ इत्यन्ताः सार्धचतुर्विंशतिश्लोकाः प्राग्व्याख्यातप्राया एव ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रामदर्शनशीघ्रेण उत्कटेन । दक्षिणादुत्तरं पारं, जिगमिषुरिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । तत आरभ्य पुनर्मध्येन सागरमित्यन्ताः सार्धत्रयोविंशतिश्लोकाः  
+पूर्वमपि पठिताः इति तद्व्याख्यानेनैव व्याख्यातप्रायाः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1387,6 +1600,22 @@ northern direction, like a wind, from southern direction.
 
 He set his heart upon returning (_pratigantuṃ manaś cakre_) once more across the middle of the ocean (_punar madhyena sāgaram_); then that tiger among monkeys (_tataḥ sa kapiśārdūlaḥ_), eager to behold his master (_svāmisaṃdarśanotsukaḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अरिष्टं तदाख्यम् । नीलाभिवैनराजीभिः । सपरिधानमिवेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स हरिशार्दूल इति सम्बन्धः । पितृतुल्यवेगवत्त्वं सूचयति मारुतस्येति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः गमनेच्छानन्तरं स्वामिसंदर्शनोत्सुकः स हनूमान् अरिष्टं  
+तदभिधं गिरिश्रेष्ठमारुरोह । अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1444,6 +1673,25 @@ earth along with the various living beings and made a noise with its shaking sum
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The crusher of foes (_arimardanaḥ_), ascended Ariṣṭa, the foremost of mountains (_āruroha giriśreṣṭham ariṣṭam_), [adorned] with dark-blue rows of forest groves (_nīlābhir vanarājibhiḥ_) frequented by lofty _padmaka_ trees (_tuṅgapadmakajuṣṭābhiḥ_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सोत्तरीयमिव कण्ठासक्तोत्तरीयधारिणमिव । बोध्यमानमिव । रविकिरणस्पर्शन सर्वेषां तत्रत्यवस्तूनां विकासादिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तैर्भूतैः तत्रत्यजन्तुभिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गिरिमेव वर्णयन्नाह तुङ्गेत्यादिभिः । तुङ्गाः उन्नताः ये पद्मकाः  
+तैर्जुष्टाभिः वनराजिभिः शृङ्गान्तरविलम्बिभिः
+
+शृङ्गमध्ये स्थितैरम्भोदैर्मेघैः सोत्तरीयम् उत्तरीयधारिणमिव  
+दिवाकरैर्बोध्यमानमिव
 </details>
 </details>
 
@@ -1528,6 +1776,25 @@ terribly, that roaring noise was heard as it was piercing the sky.
 
 **28:** That mountain (_parvatam_) which seemed to open its eyes (_unmiṣantam iva_) through its exposed mineral ores acting as eyes (_uddhūtair locanair iva dhātubhiḥ_), and seemed to be chanting sacred Vedic recitations (_prādhītam iva_) through the deep rumblings of its torrents of water (_toyaughaniḥsvanair mandraiḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उद्भूतैर्लोचनसदृशैर्धातुभिरुन्मिषन्तमिवेत्युत्प्रेक्षा । प्राधीतमिवोच्चैः प्रारब्धाध्ययनमिव । तत्स्वनानां महत्त्वात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रुग्णाः शीर्णा इति यावत् । शक्रायुधहताः वज्रहताः
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गरतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने षट्पञ्चाशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उद्धूतैरुद्गतैः पक्ष्मरहितैरित्यर्थः । लोचनैरिव धातुभिः उन्मिषन्तं  
+विलोकयन्तमिव मन्दैः तोयौघनिः स्वनैः प्राधीतं प्रकृष्टाध्ययनविशिष्टमिव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1583,6 +1850,22 @@ through fear and their ornaments fallen off, went up all of a sudden from the mo
 
 Which seemed to be singing aloud clearly (_pragītam iva vispaṣṭam_) through the sounds of its manifold mountain springs (_nānāprasravaṇasvanaiḥ_), and stood as though with arms upraised (_ūrdhvabāhum iva sthitam_) through its lofty _devadāru_ pines (_devadārubhir uddhūtaiḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रगीतमिव प्रारब्धगानमिव । तत्स्वनानां मन्दत्वात् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्रस्तव्याविद्धवसना इति पाठः । त्रस्तेन त्रासेन व्याविद्धानि व्यत्यस्तानि वसनानि यासां ताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नानाप्रस्रवणस्वनैः निर्झरशब्दैः विस्पष्टं प्रगीतमिव उद्धूतैः उद्गतैः  
+देवदारुभिः स्थितमूर्ध्वबाहुमिव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1631,6 +1914,26 @@ with their hoods and necks severely pressed lay coiled.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Which seemed to cry out aloud on every side (_prākruṣṭam iva sarvataḥ_) through the roaring of its cascading waterfalls (_prapātajalanirghoṣaiḥ_), and seemed to tremble (_vepamānam iva_) with its dark, swaying autumn forests (_śyāmaiḥ kampamānaiḥ śaradvanaiḥ_);
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रपातजलनिर्घोषैः प्रपातेभ्यो भृगुदेशेभ्यः पतज्जलशब्दैः प्राकृष्टमिवारब्धाक्रोशमिव । सर्वत्रादिकर्मणि कर्तरि क्त इत्याहुः । शरदद्घनैः सप्तपर्णादिशारदवृक्षसङ्घैः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+व्यवेष्टन्त कुण्डलीकृतशरीरा अजायन्त । व्यचेष्टन्तेति पाठे पीडया अलुठन्नित्यर्थः ॥ ५।५६।३०,३१ ॥
+
+सवृक्षशिखरोदग्रः सवृक्षैः शिखरैः उदग्रः उन्नतः ॥ ५।५६।३२,३३ ॥
+
+कल्लोलास्फालवेलान्तम् आस्फाल्यत इत्यास्फालः कल्लोलानामास्फोलो वेलान्तो यस्य तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रयातानामुन्नतदेशेभ्यः प्रपतितानां जलानां निर्घोषैः प्राक्रुष्टमाहूतमिव  
+श्यामैः कम्पमानैः शरद्धनैः शरत्प्रभूतघनसदृशसप्तपर्णादितरुभिर्वेपमानमिव
 </details>
 </details>
 
@@ -1695,6 +1998,12 @@ and Vidyadharas ascended to the sky.
 
 [The mountain] seemed to coo softly (_kūjantam iva_) through its hollow _kīcaka_ bamboos (_veṇubhiḥ kīcakaiḥ_) shaken by the wind (_mārutoddhūtaiḥ_), and seemed to hiss in wrath (_niḥśvasantam ivāmarṣāt_) through its dreadful, foremost serpents (_ghorair āśīviṣottamaiḥ_);
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मारुतोद्धूतैः वायुकम्पितैः अत एव कीचकैः सशब्दैर्वेणुभिः कूजन्तमिव  
+आशीविषोत्तमैः निःश्वसन्तमिव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1749,6 +2058,23 @@ crowned with trees, entered the bowels of the earth.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Which seemed to be absorbed in deep meditation (_dhyāyantam iva_) through its caverns rendered unfathomable by mist (_nīhārakṛtagambhīrair gahvaraiḥ_), and seemed to stride forth in all directions (_prakrāntam iva sarvataḥ_) with its foothills resembling the descending pillars of clouds (_meghapādanibhaiḥ pādaiḥ_);
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नीहारकृतगम्भीरैः । नीहारवशेन तत्तद्दर्शनात्तत्कृतगम्भीरत्वं गह्वराणाम् । ध्यायन्तमिव मुद्रितेन्द्रियद्वारम् । ध्यानारूढमिव स्थितमित्यर्थः । मेघपादा मेघप्ररोहास्तन्निभैः पादैः प्रत्यन्तपर्वतैः प्रक्रान्तमिवारब्धगमनमिव ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां षट्पञ्चाशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नीहारेण कृतो गम्भीरः गाम्भीर्यं येषां तैः निश्चलैरित्यर्थः, गह्वरैः  
+ध्यायन्तमिव मेघपादाः मेघप्ररोहाः तन्निभैः तत्सदृशैः पादैः  
+प्रत्यन्तपर्वतैः सर्वतः प्रक्रान्तमिव
 </details>
 </details>
 
@@ -1805,6 +2131,17 @@ That mountain, with a width of ten yojanas (or eighty miles) and a height of thi
 
 Which seemed to yawn and stretch itself in the sky (_jṛmbhamāṇam ivākāśe_) with its cloud-garlanded peaks (_śikharair abhramālibhiḥ_), and was thickly strewn with summits (_kūṭaiś ca bahudhā kīrṇam_) and graced with many caves (_śobhitaṃ bahukandaraiḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभ्रमालाभिः शिखरैर्जृम्भमाणमिव गात्रमोटनं कुर्वाणमिव । कूटैः शृङ्गैः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभ्रमालिभिः अभ्रसमूहविशिष्टैः शिखरैः जृम्भमाणं गात्रविनामं कुर्वन्तमिव  
+कूटैः शृङ्गैः कीर्णं व्याप्तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1814,6 +2151,15 @@ Which seemed to yawn and stretch itself in the sky (_jṛmbhamāṇam ivākāśe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 34–36)</summary>
+
+And when his vocal reeds were stirred 
+His melancholy moan was heard.
+
+Far down against the mountain's feet 
+The Vánar heard the wild waves beat;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1860,6 +2206,16 @@ waves, which Hanuma jumped up into the air.
 
 Surrounded by many _sāla_, palmyra, _aśvakarṇa_, and bamboo trees (_sālatālaiś ca karṇaiś ca vaṃśaiś ca bahubhir vṛtam_), and adorned with overspreading canopies of blossoming creepers (_latāvitānair vitataiḥ puṣpavadbhir alaṃkṛtam_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लतारूपैर्विस्तृतैर्विवतानैः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बहुभिः सालादिभिर्वृतं विततैर्विस्तृतैः लतावितानैरलंकृतम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1885,6 +2241,17 @@ Surrounded by many _sāla_, palmyra, _aśvakarṇa_, and bamboo trees (_sālatā
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thronged with herds of diverse beasts (_nānāmṛgagaṇaiḥ kīrṇam_), embellished with trickling streams of liquid minerals (_dhātuniṣyandabhūṣitam_), endowed with numerous mountain springs (_bahuprasravaṇopetam_), and densely packed with heaps of boulders (_śilāsaṃcayasaṃkaṭam_);
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धातुनिष्पन्दैर्धातुनिर्गमैर्भूषितम् । शिलासंचयेन शिलासमूहेन संकटं नीरन्ध्रम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धातुनिष्यन्दैर्धातुस्थिरताभिर्भूषितं शिलासंचयेन शिलानां समूहेन संकटं  
+निबिडम्
 </details>
 </details>
 
@@ -1912,6 +2279,16 @@ Thronged with herds of diverse beasts (_nānāmṛgagaṇaiḥ kīrṇam_), embe
 
 Frequented by great sages, Yakṣas, Gandharvas, Kinnaras, and Nāgas (_maharṣiyakṣagandharvakiṃnaroragasevitam_), thick with creepers and trees (_latāpādapasambādham_), and having its caverns tenanted by lions (_siṃhādhiṣṭhitakandaram_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लताभिः पादपैश्च संबाधं व्याप्तम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+महर्ष्यादिभिः सेवितं सिंहैरधिष्ठिता कन्दरा यस्य तम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1931,6 +2308,11 @@ Impelled by joyful haste to behold Rāma, Hanumān climbs Mount Ariṣṭa, crus
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 37–41)</summary>
+
+Then turned his glances to the north.
+</details>
+
 <details><summary>मूलम्</summary>
 
 व्याघ्रादिभिः समाकीर्णं स्वादुमूलफलद्रुमम् ।  
@@ -1947,6 +2329,18 @@ Impelled by joyful haste to behold Rāma, Hanumān climbs Mount Ariṣṭa, crus
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The son of the Wind-god, the foremost of leapers (_anilasutaḥ plavagottamaḥ_), ascended that mountain (_āruroha parvatam_), which was teeming with tigers and other beasts (_vyāghrādibhiḥ samākīrṇam_) and filled with trees bearing sweet roots and fruits (_svādumūlaphaladrumam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रामदर्शने शीघ्रेणातिवेगवता । उत्कटेनेति यावत् । तेन हनुमता ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वादुमूलफलाः द्रुमाः यस्मिन् तं पर्वतं रामदर्शनाय शीघ्रं शीघ्रत्वं  
+यस्मिन् तेन प्रहर्षेण अभिचोदितः प्लवगोत्तमो हनूमान् आरुरोह ।  
+त्रयोदशानामेकत्रान्वयः
 </details>
 </details>
 
@@ -1974,6 +2368,12 @@ The son of the Wind-god, the foremost of leapers (_anilasutaḥ plavagottamaḥ_
 
 Impelled by intense joy (_praharṣeṇābhicoditaḥ_) that made him swift with eagerness to behold Rāma (_rāmadarśanaśīghreṇa_), upon the lovely mountain plateaus (_ramyeṣu girisānuṣu_) [the rocks] were trodden under the soles of his feet (_tena pādatalakrantāḥ_ [_pādatalākrāntāḥ_]);
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेनेति । तेन हनूमता पादतलाभ्यामाक्रान्ताः अत एव चूर्णीकृताः अत एव सघोषाः  
+शिलाः समशीर्यन्त विरूपा अभवन्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1999,6 +2399,17 @@ Impelled by intense joy (_praharṣeṇābhicoditaḥ_) that made him swift with
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon the rocky slabs, pulverized into powder (_śilāś cūrṇīkṛtāḥ_), shattered apart with loud crashes (_saghoṣāḥ samaśīryanta tataḥ_); and having ascended that lord of mountains (_sa tam āruhya śailendram_), the great monkey magnified his form (_vyavardhata mahākapiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रार्थयन्गमनप्राप्यत्वेनेच्छन् । अधिरुह्य ततोऽप्यूर्ध्वं गत्वा ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स हनूमान् लवणाम्भसः दक्षिणात् उत्तरं पारं प्रार्थयन्  
+प्राप्यत्वेनेच्छन् सन् शैलेन्द्रमारुह्य व्यवर्धत
 </details>
 </details>
 
@@ -2026,6 +2437,11 @@ Thereupon the rocky slabs, pulverized into powder (_śilāś cūrṇīkṛtāḥ
 
 Eagerly desiring to reach the northern shore from the southern shore (_dakṣiṇād uttaraṃ pāraṃ prārthayan_) of the salt ocean (_lavaṇāmbhasaḥ_), the heroic son of the Wind-god (_vīraḥ pavanātmajaḥ_) climbed to the summit of the mountain (_adhiruhya tato parvatam_);
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अधीति । वीरो हनूमान् पर्वतमधिरुह्य सागरं ददर्श
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2052,6 +2468,16 @@ Eagerly desiring to reach the northern shore from the southern shore (_dakṣi�
 
 And he beheld the dreadful ocean (_dadarśa sāgaraṃ bhīmam_), frequented by terrible serpents (_bhīmoraganiṣevitam_); then that son of the Wind-god (_sa mārutasyātmasaṃbhavaḥ_), like the wind itself [entering] the sky (_māruta ivākāśam_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स हनुमान्मारुत आकाशमिवोत्तरां
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स हनूमान् मारुत आकाशमिव दक्षिणात् उत्तरां दिशं प्रपेदे
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2071,6 +2497,17 @@ As Hanumān springs toward the northern quarter, Mount Ariṣṭa groans and sin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 42–44)</summary>
+
+Sprang from the peak and bounded forth,
+
+The mountain felt the fearful shock 
+And trembled through his mass of rock.
+
+The tallest trees were crushed and rent 
+And headlong to the valley sent,
+</details>
+
 <details><summary>मूलम्</summary>
 
 स तदा पीडितस्तेन कपिना पर्वतोत्तमः ॥ ४२ ॥  
@@ -2089,6 +2526,16 @@ As Hanumān springs toward the northern quarter, Mount Ariṣṭa groans and sin
 **42:** That tiger among monkeys (_hariśārdūlaḥ_) sped from the southern toward the northern quarter (_prapede dakṣiṇād uttarāṃ diśam_); and at that moment, crushed by that monkey (_sa tadā pīḍitas tena kapinā_), that foremost of mountains (_parvatottamaḥ_)
 
 **43:** Cried out aloud with its diverse living creatures (_rarāsa vividhair bhūtaiḥ_) and sank into the surface of the earth (_prāviśad vasudhātalam_), with its peaks violently trembling (_kampamānaiś ca śikharaiḥ_) and its trees crashing down (_patadbhir api ca drumaiḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । कपिना पीडितः कम्पमानैर्भूतैर्मृगादिभिः शिखरैश्च  
+पतद्भिर्द्रुमैश्च उपलक्षितः पर्वतोत्तमः ररास वसुधातलं प्राविशच्च ।  
+सार्धश्लोक एकान्वयी ॥ ५।५६।४२,४३ ॥
+
+तस्येति । तस्य हनूमतः उरुवेगेन उन्मथिताः प्रकम्पिताः अत एव भग्नाः पादपाः  
+शक्रायुधहता इव भूतले निपेतुः
 </details>
 </details>
 
@@ -2126,6 +2573,12 @@ Uprooted and churned by the velocity of his thighs (_tasyoruvegonmathitāḥ_), 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 45–46)</summary>
+
+And as the rocking shook each cave 
+Loud was the roar the lions gave.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कन्दरोदरसंस्थानां पीडितानां महौजसाम् ।  
@@ -2141,6 +2594,12 @@ Uprooted and churned by the velocity of his thighs (_tasyoruvegonmathitāḥ_), 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The dreadful roar of lions of mighty vigor (_mahaujasāṃ siṃhānāṃ ninado bhīmaḥ_), crushed within the interiors of the caverns (_kandarodarasaṃsthānāṃ pīḍitānām_), was heard cleaving the very sky (_nabho bhindan hi śuśruve_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कन्दरेति । कन्दरोदरसंस्थानां सिंहानां निनदः नभो भिन्दन्निव शुश्रुवे ।  
+हिशब्द इवार्थे
 </details>
 </details>
 
@@ -2168,6 +2627,14 @@ The dreadful roar of lions of mighty vigor (_mahaujasāṃ siṃhānāṃ ninado
 
 With their garments disheveled in terror (_trastavyāviddhavasanāḥ_) and their ornaments thrown into disorder (_vyākulīkṛtabhūṣaṇāḥ_), celestial Vidyādhara women (_vidyādharyaḥ_) sprang up suddenly (_samutpetuḥ sahasā_) from the mountain (_dharaṇīdharāt_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्रस्तेति । त्रस्ताः अत एव व्याविद्धानि विपरीतानि वसनानि यासां ता द्वयोः  
+किंच त्रस्तेन त्रासेन व्याविद्धानि वसनानि यासां ताः इति कर्मधारयः ।  
+व्याकुलीकृतानि संचलितानीत्यर्थः, भूषणानि यासां ताः विद्याधर्यः धरणीधरात्  
+समुत्पेतुः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2186,6 +2653,12 @@ While giant serpents writhe under falling boulders and celestial beings flee int
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Forth from the shaken cavern came 
+Fierce serpents with their tongues aflame;
+</details>
+
 <details><summary>मूलम्</summary>
 
 अतिप्रमाणा बलिनो दीप्तजिह्वा महाविषाः ।  
@@ -2202,6 +2675,13 @@ While giant serpents writhe under falling boulders and celestial beings flee int
 
 Of immense bulk (_atipramāṇāḥ_), mighty (_balinaḥ_), with blazing tongues (_dīptajihvāḥ_) and deadly venom (_mahāviṣāḥ_), giant serpents (_mahāhayaḥ_) coiled and writhed (_vyaveṣṭanta_) with their heads and necks crushed (_nipīḍitaśirogrīvāḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अतिप्रमाणा इति । निपीडितं शिलासंघर्षादिना प्राप्तं बहुपीडं शिरोग्रीवं  
+येषां ते अतिप्रमाणाः महाहयः महोरगाः व्यवेष्टन्त कुण्डलीकृतदेहा अभवन् ।  
+"व्यचेष्टन्त" इति पाठे पीडया लुठन्नित्यर्थ इति भट्टाः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2211,6 +2691,12 @@ Of immense bulk (_atipramāṇāḥ_), mighty (_balinaḥ_), with blazing tongue
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 48–51)</summary>
+
+And every Yaksha, wild with dread, 
+And Kinnar and Gandharva, fled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2227,6 +2713,11 @@ Of immense bulk (_atipramāṇāḥ_), mighty (_balinaḥ_), with blazing tongue
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And so too Kinnaras, Nāgas, Gandharvas, Yakṣas, and Vidyādharas (_kiṃnaroragagandharvayakṣavidyādharās tathā_), abandoning that crushed best of mountains (_pīḍitaṃ taṃ nagavaraṃ tyaktvā_), betook themselves to the sky (_gaganam āsthitāḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+किन्नरेति । किन्नरादयः पीडितं नगवरं त्यक्त्वा गमनमास्थिताः
 </details>
 </details>
 
@@ -2254,6 +2745,12 @@ And so too Kinnaras, Nāgas, Gandharvas, Yakṣas, and Vidyādharas (_kiṃnaror
 
 And that glorious mountain (_sa ca bhūmidharaḥ śrīmān_), crushed by that mighty monkey (_balinā tena pīḍitaḥ_), lofty with its tree-crowned peaks (_savṛkṣaśikharodagraḥ_), sank down into the netherworld Rasātala (_praviveśa rasātalam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सवृक्षाः ये शिखराः तैः उदग्र उन्नतः तेन हनूमता निपीडितः स  
+भूमिधरः रसातलं प्रविवेश
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2279,6 +2776,12 @@ And that glorious mountain (_sa ca bhūmidharaḥ śrīmān_), crushed by that m
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Ten _yojanas_ in breadth (_daśayojanavistāraḥ_) and thirty _yojanas_ in height (_triṃśadyojanam ucchritaḥ_), that supporter of the earth (_sa dharādharaḥ_) became level with the ground (_dharaṇyāṃ samatāṃ yāto babhūva_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव स्पष्टयति दशेति । दशयोजनानि विस्तारो यस्य स धराधरः धरण्याः समतां  
+यातः प्राप्तो बभूव
 </details>
 </details>
 
@@ -2316,6 +2819,12 @@ Ten _yojanas_ in breadth (_daśayojanavistāraḥ_) and thirty _yojanas_ in heig
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Desiring to leap playfully (_sa lilaṅghayiṣuḥ salīlam_) across the dreadful salt ocean (_bhīmaṃ lavaṇārṇavam_), whose shoreline is lashed by surging billows (_kallolāsphālavelāntam_), that monkey sprang up into the sky (_utpapāta nabho hariḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । कल्लोलास्फालवेलान्तं तरङ्गैः स्फालिततीरोपान्तं भीमं लवणार्णवं  
+सलीलं लीलापूर्वकं लिलङ्घयिषुः हरिः स हनूमान् नभः उत्पपात
 </details>
 </details>
 

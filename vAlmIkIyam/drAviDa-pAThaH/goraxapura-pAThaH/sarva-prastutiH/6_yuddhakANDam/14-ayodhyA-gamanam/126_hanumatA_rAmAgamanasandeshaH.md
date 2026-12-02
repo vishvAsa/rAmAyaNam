@@ -85,6 +85,18 @@ Given leave by Rāma, that peerless aerial chariot (_vimānam_), yoked with swan
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'In doubt and fear long years have passed 
+And glorious tidings come at last.
+
+True, true is now the ancient verse 
+Which men in time of bliss rehearse:
+
+Once only in a hundred years 
+Great joy to mortal men appears.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कल्याणी बत गाथेयं लौकिकी प्रतिभाति माम् ।  
@@ -127,6 +139,11 @@ it be after a hundred years!"
 
 Casting his gaze (_cakṣuḥ_) in every direction, Rāma, the delight of the Raghus (_raghunandanaḥ_), then spoke to Sītā, the princess of Mithilā, whose countenance resembled the moon (_śaśinibhānanām_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अत इयं लौकिकी गाथा कल्या-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -136,6 +153,12 @@ Casting his gaze (_cakṣuḥ_) in every direction, Rāma, the delight of the Ra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 3–4)</summary>
+
+But now his woes and triumph tell, 
+And loss and gain as each befell.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -172,6 +195,23 @@ and at what place? Tell the truth to me, enquiring as I am."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Behold Laṅkā, O Vaidehī, fashioned by Viśvakarman (_viśvakarmaṇā_) and perched upon the summit of Mount Trikūṭa (_trikūṭaśikhare_), which resembles a peak of Kailāsa.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३१ ॥ भावितात्मानं ध्यातपरमात्मानम्, अतएव ब्रह्मर्षिसमतेजसम् ।  
+३२ ॥ चातुर्वर्ण्यस्य लोकस्य । स्वार्थे ष्यञ् । चतुर्वर्णरूपस्य लोकस्य ।  
+३३ ॥ बलमुख्यैर्बलाध्यक्षैर्युक्तैः काषायाम्बरधारिभिः । ‘यथा राजा तथा प्रजा’ इति न्यायात् । तदेवाह—नहि ते इति ।  
+३४ ॥ परिभोक्तुं परित्यज्य भोक्तुम् । द्वितीय इवशब्दो वाक्यालंकारे । ‘इव’ इति वैकत्र पाठः । देहबन्धं मनुष्यदेहसंबन्धवन्तम् ।  
+३६ ॥ शोकं त्यज सुदारुणमित्यनेनास्य पाप्रोक्तोऽग्निप्रवेशोद्यमः सूचित इति बोध्यम् ।  
+३७ ॥ अस्मिन्मुहूर्ते । अचिरादित्यर्थः । संगतो भविष्यसीति शेषः ।  
+३९ ॥ उत्कटहर्षोऽपि चित्तवैवश्यहेतुरिति कृत्वा पपातेत्यादि ।  
+४१ ॥ अशोकजैरैहर्षजैरित्यश्रुबिन्दुभिरित्यनेनान्वितम् ।  
+४२ ॥ अनुक्रोशात्कृपया प्रियाख्यानस्य । कर्तरि ल्युट् । प्रियाख्यानकर्तुः किं प्रियं ददामि । एतत्प्रियाख्यानसमं न किंचित्पश्यामीति भावः ।  
+४५ ॥ निशम्य प्रहर्षितो रामदिदृक्षया । अत्र युक्तोऽभवदिति शेषः ।  
+४६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे पञ्चविंशाधिकशततमः सर्गः ।  
+१२५ ॥ बहूनि वर्षाणि सुमहद्वनं गतस्य मम नाथस्य कीर्तनं शृणोम्यहम् ।  
+सह मित्रैरित्यस्य सुग्रीवादिमित्रसहितैरित्यर्थं तन्मुखादवगत्य पृच्छति-राघवस्येति । किमाश्रित्य । किं निमित्तमाश्रित्येत्यर्थः ।
 </details>
 </details>
 
@@ -220,6 +260,11 @@ to narrate the entire exploits of Rama in the forest.
 
 “Gaze upon this great battlefield (_āyodhanam_), O Sītā, mired in mud of flesh and blood (_māṃsaśoṇitakardamam_)—the vast slaughter-ground (_viśasanam_) of monkeys and night-wandering demons.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बृस्यां तापसासने ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -245,6 +290,15 @@ Rāma continues pointing out from the sky the sites around Laṅkā where Indraj
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 5–11)</summary>
+
+He ceased: Hanumán mighty-souled 
+The tale of Ráma's wanderings told
+
+From that first day on which he stood 
+In the drear shade of Dandak wood.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -343,6 +397,15 @@ now, that which occurred after you had returned to Ayodhya."
 
 **9:** “Here Akampana was slain, and other mighty _rākṣasas_ as well: Triśiras and Atikāya, together with Devāntaka and Narāntaka.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथा शब्दानां तवानुभवसिद्ध इत्यर्थः । मातॄ राज्ञा वरौ दत्तौ । तत एव राज्ञा रामः प्रव्राजित इति यथा तवानुभवसिद्धमित्यर्थः । एवमग्रेऽपि ।
+
+राजगृहात्तदाख्यात्केकयपुरात् ।
+
+विसर्जितम् । रामेणेति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -424,6 +487,13 @@ had been trampled by elephants and extensive with lions, tigers and deers."
 
 **11:** “Here Vajradaṃṣṭra and Daṃṣṭra and many other demons were slain; and here the unassailable (_durdharṣaḥ_) Makarākṣa was felled in combat (_yudhi_) by me.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिद्यूनं परिक्षीणम् । पीडितमिति यावत् ।
+
+तत्तदनन्तरम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -433,6 +503,12 @@ had been trampled by elephants and extensive with lions, tigers and deers."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 12–14)</summary>
+
+He told how fierce Virádha fell; 
+He told of S'arabhanga's cell
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -527,6 +603,11 @@ head bent low, and who was emitting a loud cry, like an elephant."
 
 “Here the demon Vidyujjihva of terrifying aspect (_bhīmadarśanaḥ_) was slain; and here Yajñaśatru was struck down, along with Suptaghna of mighty strength.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निखाते गर्ते । प्रक्षिपन्ति स्म । प्रक्षिप्तवन्तावित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -583,6 +664,12 @@ beautiful hermitage of Sharbhanga, in that evening.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Where Ráma saw with wondering eyes 
+Indra descended from the skies.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शरभङ्गे दिवं प्राप्ते रामः सत्यपराक्रमः ।  
@@ -629,6 +716,15 @@ who truly mighty, reached the region of Janasthana."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 16–18)</summary>
+
+He told how Súrpanukhi came, 
+Her soul aglow with amorous flame,
+
+And fled repulsed, with rage and tears, 
+Reft of her nose and severed ears.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -771,6 +867,13 @@ alone, in a fraction of a quarter of a day."
 
 “roaring as though shoreless (_apāram iva garjantam_) and teeming with conchs and pearl-oysters (_śaṅkhaśuktisamākulam_). Behold, O Maithilī, the golden lord of mountains, Hiraṇyanābha [Maināka],
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अह्नश्चतुर्थभागेन । इदं च राक्षसाद्देनयुद्धसंन्नाहसीतागुहाप्रेषणादिसर्वव्यापारापेक्षया । युद्धकालस्त्वर्धाधिकमुहूर्तेनेत्यारण्यकाण्ड उक्तः ।
+
+ननु रक्षसां वधे को हेतुस्तत्राह-पश्चादिति । जनस्थानोपागमानन्तरमित्यर्थः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -788,6 +891,12 @@ Rāma shows Sītā the northern shore of Setubandha—where Mahādeva bestowed h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He told how Ráma's might subdued 
+The giants' furious multitude;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -835,6 +944,12 @@ obstacles to the austerity of the ascetics, were killed by Rama."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 20–23)</summary>
+
+How Khara with the troops he led 
+And Tris'iras and Dúshan bled:
+</details>
+
 <details><summary>मूलम्</summary>
 
 राक्षसाश्च विनिष्पिष्टाः खरश्च निहतो रणे ॥ २० ॥  
@@ -876,6 +991,11 @@ killing Dushana (his brother) first, Trishira (the other brother) was killed the
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Here aforetime (_pūrvam_) the all-pervading Lord Mahādeva bestowed his grace (_prasādam akarot_); and here is seen the sacred ford (_tīrtham_) of the great-souled ocean,
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कर्णनासे चिच्छेद । ततस्तत्प्रेरितचतुर्दशसहस्ररक्षसां वध इति शेषः । ततः खरादिवधानन्तरम् । तेन लक्ष्मणेन पूर्वमर्दिता सा बाला मूर्खा रावणमुपागमत् ।
 </details>
 </details>
 
@@ -985,6 +1105,11 @@ turn out to be charming and pleasing to the eye'."
 
 “the lovely city of Sugrīva where Vālin was slain by me.” Then, beholding the city of Kiṣkindhā once ruled by Vālin (_vālipālitām_), Sītā
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मृगमिति शेषः । दृष्ट्वा राममब्रवीत् । तदेवाह-अयं मृगो गृह्यताम् । गृहीतेनानेनाश्रमो मनोहो भविष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -994,6 +1119,12 @@ turn out to be charming and pleasing to the eye'."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 24–26)</summary>
+
+How Ráma, tempted from his cot, 
+The golden deer pursued and shot,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1036,6 +1167,11 @@ one, with an arrow of curved knots."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 spoke gentle and respectful words (_praśritaṃ vākyam_) to Rāma with affectionate diffidence (_praṇayasādhvasā_): “Together with the beloved consorts of Sugrīva headed by Tārā (_tārāpramukhataḥ_), O king,
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनुधावत्यनुधावति स्म ।
 </details>
 </details>
 
@@ -1161,6 +1297,13 @@ went quickly in haste, taking Seetha with him"
 
 Thus addressed by Vaidehī, Rāghava replied to her, “So be it (_evam astu_)!” Having reached Kiṣkindhā and halted (_saṃsthāpya_) [the chariot], Rāghava
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+णीति मां प्रति प्रतिभाति । बतेति हर्षे । तां गाथामाह-एतीति ।
+
+सहसा बलात्कारेण ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1171,6 +1314,12 @@ Thus addressed by Vaidehī, Rāghava replied to her, “So be it (_evam astu_)!�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 27–31)</summary>
+
+And Rávan came and stole away 
+The Maithil queen his hapless prey,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1220,6 +1369,11 @@ way, taking away Seetha."
 **27:** looked from the aerial car toward Sugrīva and spoke this word: “O tiger among monkeys (_vānaraśārdūla_), command all the foremost of the monkeys (_vānarapuṅgavān_)!
 
 **28:** “Accompanied by their wives, let them all proceed to Ayodhyā with Sītā; and so too do you yourself [come] along with all your consorts, O mighty one.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विस्मिता ददृशुः । सुग्रीवादय इति भावः ।
 </details>
 </details>
 
@@ -1283,6 +1437,11 @@ Lanka."
 
 “Make haste (_abhitvaraya_), O Sugrīva! Let us depart, O lord of the leapers (_plavagādhipa_)!” Thus addressed by Rāma of boundless splendor (_amitaujasā_), Sugrīva,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत इति । अनेन मार्गे क्वचित्स्थापितं गुप्ते देशे आसीत्स्मृतिमात्रेण वा तदुपस्थानं बोध्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1334,6 +1493,11 @@ Ravana sought to cajole her gently with his words."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 the glorious lord of the monkeys, accompanied by all those [chiefs], swiftly entered the inner apartments (_antaḥpuram_) and, beholding Tārā, spoke to her:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदा । तत इत्यर्थः । सुवर्णपरिष्कारे सुवर्णप्राकारे ।
 </details>
 </details>
 
@@ -1398,6 +1562,11 @@ Ashoka-grove."
 
 “O beloved (_priye_), granted leave by Rāghava out of his desire to please Maithilī (_maithilīpriyakāmyayā_), together with the wives of the great-souled monkeys,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तृणवदचिन्तयन्त्यगणयन्ती ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1408,6 +1577,12 @@ Ashoka-grove."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When, as he fought, the dame to save, 
+His noble life Jatáyus gave:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1472,6 +1647,12 @@ him than his own father killed, Rama was disturbed."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 34–45)</summary>
+
+How Ráma still the the search renewed, 
+The robber to his hold pursued,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1569,6 +1750,11 @@ advice of Kabandha, Rama of true prowess met Sugreeva, after heading for Mount R
 
 “and Rāma&#x27;s entry (_praveśam_) together with the citizens of the capital and the countryside (_paurajānapadaiḥ saha_), and the royal splendor (_vibhūtim_) of all the consorts of Daśaratha!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कबन्धवचनात् । निहतदग्धकबन्धवचनादित्यर्थः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1636,6 +1822,13 @@ of mutual talks, affection deeply arose between Rama and Sugreeva."
 **36:** Given leave by Tārā, all the monkey ladies duly performed their toilet and adornment (_nepathyavidhipūrvam_) and, having made a clockwise circumambulation (_pradakṣiṇam_),
 
 **37:** ascended (_adhyārohan_) that aerial chariot out of an eager desire to behold Sītā (_sītādarśanakāṅkṣayā_). Beholding the aerial car swiftly risen (_utthitam_) together with those ladies, Rāghava,
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तयोः पूर्वे परस्परसांनिध्यात्पूर्वं रामस्य श्रवणेन सुग्रीवस्य दूराद्दर्शनेन हार्दः समागमः । मानसं सख्यं जातमित्यर्थः ।
+
+तत्र हेतुमाह—भ्रात्रेति । अतस्तयोः परस्परसंवादात्प्रगाढः प्रणय आसीत् ।
 </details>
 </details>
 
@@ -1729,6 +1922,11 @@ pledge to Rama, to commence a search for Seetha the princess."
 
 “Ṛṣyamūka, the foremost of mountains (_girivaraḥ_), covered with golden mineral ores (_kāñcanair dhātubhir vṛtaḥ_). Here I first met with Sugrīva, the lord of the monkeys,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रामायेति । अत्र क्रमो न विवक्षितः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1774,6 +1972,11 @@ sent to all the four quarters."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “and here a solemn compact (_samayaḥ_) was made by me, O Sītā, for the slaying of Vālin. And yonder is seen the lotus-pool Pampā (_pampā nalinī_) with its picturesque woods (_citrakānanā_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आदिष्टा नियुक्ताः ।
 </details>
 </details>
 
@@ -1826,6 +2029,11 @@ slipped past us and we felt sore-stricken with sorrow."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “where, bereft of you (_tvayā vihīnaḥ_), I lamented (_vilalāpa_) in deep anguish. Upon its bank (_asyās tīre_) the righteous ascetic woman Śabarī (_śabarī dharmacāriṇī_) was beheld by me.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विप्रनष्टानां बिलप्रवेशानन्तरं निर्गममार्गमजानताम् । ऽविप्रकृष्टानाम्ऽ इति पाठेऽतीतकालानामित्यर्थः ।
 </details>
 </details>
 
@@ -1947,6 +2155,11 @@ one hundred yojanas (eight hundred miles of the ocean), resorting to my own stre
 
 “where the mighty and resplendent Jaṭāyu, foremost of birds (_pakṣiṇāṃ pravaraḥ_), was slain by Rāvaṇa for your sake, O graceful lady (_vilāsini_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ज्ञातिनामित्यत्र दीर्घाभाव आर्षः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2020,6 +2233,11 @@ ring with the name, Rama engraved on it, was handed-over to her by me as a token
 
 **45:** “Here, O fair-complexioned lady (_varavarṇini_), is that hermitage site (_āśramapadam_) of ours; and yonder, O lady of auspicious aspect (_śubhadarśane_), is seen our picturesque leaf-thatched cottage (_parṇaśālā_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मणिम् । सीतासकाशाच्चूडामणिं लब्ध्वेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2029,6 +2247,12 @@ ring with the name, Rama engraved on it, was handed-over to her by me as a token
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 46–47)</summary>
+
+Bridging the sea from shore to shore, 
+And found his queen to part no more.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2145,6 +2369,13 @@ Flying further north, Rāma points out Śarabhaṅga's hermitage, the spot where
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 48–55)</summary>
+
+[^gr6_6_128_p1_n1]
+
+[^gr6_6_128_p1_n1]: I have abridged Hanuman's outline of Ráma's adventures, with the details of which we are already sufficiently acquainted.
+</details>
+
 <details><summary>मूलम्</summary>
 
 उद्योजयिष्यन्नुद्योगं दध्रे लङ्कावधे मनः ।  
@@ -2191,6 +2422,11 @@ universe."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And yonder, O Vaidehī, is seen the great hermitage of Śarabhaṅga (_śarabhaṅgāśramaḥ_), whither approached the thousand-eyed Śakra, the shatterer of citadels (_puraṃdaraḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उद्युज्यते जयोऽनेनेत्युद्योगं बलं तद्योजयिष्यन्प्रोत्साहयिष्यन् ॥ ४८
 </details>
 </details>
 

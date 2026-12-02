@@ -149,6 +149,16 @@ Eager to test the supreme might (_jijñāsuḥ ... uttamaṃ balam_) of his thou
 
 Colliding with Kārtavīrya’s arms (_kārtavīrya-bhujāsaktam_), that limpid water (_taj jalaṃ ... nirmalam_), sweeping up the riverbank offerings in its wake (_kūlopahāraṃ kurvāṇam_), rushed swiftly upstream against the current (_pratisrotaḥ pradhāvati_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निर्मलं तज्जलं कार्तवीर्यभुजैरासक्तमासङ्गं बन्धनं प्राप्य प्रतिस्रोतः प्रतिप्रवाहम् । प्रतिकूलमिति यावत् । प्रधावति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रतिस्रोतः प्रतिप्रवाहम् ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -179,6 +189,16 @@ Colliding with Kārtavīrya’s arms (_kārtavīrya-bhujāsaktam_), that limpid 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Filled with fish, crocodiles, and _makaras_ (_sa-mīna-nakra-makaraḥ_), and bearing flowers and mats of _kuśa_ grass (_sa-puṣpa-kuśa-saṃstaraḥ_), that surging rush of Narmadā’s waters (_sa narmadāmbhaso vegaḥ_) shone like the river in the monsoon season (_prāvṛṭ-kāla ivābabhau_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुशसंस्तरः कुशास्तरणम् । स तु तत्पुलिने कर्मनिमित्तं ऋषिगणकृतः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुशसंस्तरः कुशास्तरणम् ॥ ६-७ ॥
 </details>
 </details>
 
@@ -219,6 +239,11 @@ When the back-rushing flood sweeps away his floral offerings, Rāvaṇa halts hi
 
 That rushing surge of water (_sa vegaḥ ... ambhasaḥ_), as though dispatched by Kārtavīrya himself (_kārtavīryeṇa sampreṣita iva_), swept away the entire floral offering of Rāvaṇa (_puṣpopahāraṃ sakalaṃ rāvaṇasya jahāra ha_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संप्रेषित इव । रावणं प्रतीति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -250,6 +275,11 @@ That rushing surge of water (_sa vegaḥ ... ambhasaḥ_), as though dispatched 
 
 Abandoning that half-completed sacred rite (_ardha-samāptaṃ tam utsṛjya niyamam_), Rāvaṇa then gazed upon the lovely Narmadā (_narmadāṃ paśyate kāntām_), turned contrary like a perverse beloved (_pratikūlāṃ yathā priyām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पश्यते पश्यति स्म ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -280,6 +310,18 @@ Abandoning that half-completed sacred rite (_ardha-samāptaṃ tam utsṛjya niy
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seeing from the west (_paścimena tu taṃ dṛṣṭvā_) that swelling torrent of water (_vardhantam ambhaso vegam_), resembling the tidal upwelling of the ocean (_sāgarodgāra-sannibham_), pressing into the eastern quarter (_pūrvām āśāṃ praviśya tu_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सागरोद्गारश्चन्द्रोदयकालिकसमुद्रपरिवृद्धिः । तेन हि समुद्रगा नद्यस्तत्समीपदेशे विपरीतप्रवाहाः क्रियन्त इति प्रसिद्धम् । पश्चिमेन मार्गेण पूर्वामाशां प्रविश्य वर्धन्तमम्भसो वेगं दृष्ट्वा प्रतिकूलां कान्तां प्रियामिव नर्मदां पश्यति स्मेत्यन्वयः । ऽपूर्वामाशां प्रविश्यतिऽ इति पाठे रावण इति शेषः । तस्य कियददूरे वृद्धिरिति निर्णयार्थमिति भावः । ऽतस्मात्प्रविश्यतुऽ इत्येव पाठो युक्तः कतकसंमतश्च ।
+
+ततः पूर्वदिशि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रावण इत्यादिश्लोकद्वयम् ॥ सागरोद्गारसन्निभं समुद्रपरीवाहसन्निभं । पूर्वामाशां प्रविश्यत्विति । पूर्वामाशां प्रविश्य पश्यत इत्यन्वयः । रावण इति शेषः ॥ ८-९ ॥
 </details>
 </details>
 
@@ -346,6 +388,11 @@ _________________
 
 With a finger of his right hand (_savyetara-karāṅgulyā_), snapping with a sharp sound (_saśabdam_), the Ten-Headed One directed Śuka and Sāraṇa (_so ’diśac chuka-sāraṇau_) to investigate the origin of that surging current (_vega-prabhāvam anveṣṭum_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सव्येतरकराङ्गुल्या दक्षिणहस्ताङ्गुल्या शीघ्रान्वेषणद्योतकाभिनयं कृत्वान्वेष्टुमदिशत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -376,6 +423,11 @@ With a finger of his right hand (_savyetara-karāṅgulyā_), snapping with a sh
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Dispatched thus by Rāvaṇa (_rāvaṇa-sandiṣṭau_), those two heroic brothers Śuka and Sāraṇa (_bhrātarau śuka-sāraṇau_) ascended into the midst of the sky (_vyomāntara-gatau vīrau_) and set off facing westward (_prasthitau paścimāmukhau_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्योमान्तरगतावाकाशमार्गगौ ।
 </details>
 </details>
 
@@ -415,6 +467,11 @@ Flying half a yojana westward, Śuka and Sāraṇa discover a colossal, wine-flu
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having gone barely half a _yojana_ (_ardha-yojana-mātraṃ tu gatvā_), those two night-roamers beheld a man (_paśyetāṃ puruṣam_) sporting in the water accompanied by women (_toye krīḍantaṃ saha-yoṣitam_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पश्येतामपश्यताम् ।
 </details>
 </details>
 
@@ -477,6 +534,11 @@ Towering like a mighty _sāla_ tree (_bṛhat-sāla-pratīkāśam_), his locks t
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 A crusher of foes (_arimardanam_) damming the river with his thousand arms (_nadīṃ bāhu-sahasreṇa rundhantam_), like a great mountain holding back the earth with a thousand foothills (_giriṃ pāda-sahasreṇa rundhantam iva medinīm_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मेदिनीं पादसहस्रेण रुन्धन्तं गिरिमिव संस्थितम् ।
 </details>
 </details>
 
@@ -571,6 +633,11 @@ Beholding that most wondrous being (_tam adbhutatamaṃ dṛṣṭvā_), the two
 
 “O lord of rākṣasas (_rākṣaseśvara_), some stranger towering like a great _sāla_ tree (_bṛhat-sāla-pratīkāśaḥ ko ’py asau_) has dammed the Narmadā like an embankment (_narmadāṃ rodhavad ruddhvā_) and is making women sport in the stream (_krīḍāpayati yoṣitaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रोधवद्वध्यतेऽनेनेति रोधः सेतुस्तद्वदित्यर्थः । क्रीडापयति क्रीडयति । पुगार्षः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -640,6 +707,11 @@ Recognizing Kārtavīrya Arjuna from his scouts’ report, Rāvaṇa eagerly mar
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing Śuka and Sāraṇa speak in this wise (_ity evaṃ bhāṣamāṇau tau niśāmya_), Rāvaṇa exclaimed, “It is Arjuna!” (_rāvaṇo ’rjuna ity uktvā_) and set forth craving battle (_prayayau yuddha-lālasaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निशम्य दृष्ट्वार्जुन इत्युक्त्वान्यस्यैवंविधसामर्थ्यासम्भवयुक्त्या ।
 </details>
 </details>
 
@@ -740,6 +812,11 @@ A single thunderclap accompanied by drops of blood (_sakṛd eva kṛto rāvaḥ
 
 That lord of rākṣasas went straight to where Arjuna was (_tatrāgād yatra cārjunaḥ_). Within no long time (_adīrgheṇaiva kālena_), that mighty rākṣasa (_sa tadā rākṣaso balī_), dark as collyrium (_añjana-prabhaḥ_), reached that awesome pool of the Narmadā (_taṃ narmadā-hradaṃ bhīmam ājagāma_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नर्मदेति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -770,6 +847,11 @@ That lord of rākṣasas went straight to where Arjuna was (_tatrāgād yatra c�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 There the king of rākṣasas beheld King Arjuna (_narendraṃ paśyate rājā rākṣasānāṃ tadārjunam_), surrounded by women like a bull elephant by cow-elephants (_strī-parivṛtaṃ vāśitābhir iva dvipam_); and with eyes blazing red from wrath (_roṣād rakta-nayanaḥ_), that rākṣasa lord, puffed up with might (_baloddhataḥ_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पश्यते पश्यति स्म ।
 </details>
 </details>
 
@@ -809,6 +891,11 @@ Rāvaṇa haughtily bids Arjuna’s ministers summon their king to battle; risin
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —addressed Arjuna’s ministers in a deep, booming voice (_arjunāmātyān āha gambhīrayā girā_): “O ministers, report swiftly to the Haihaya king (_amātyāḥ kṣipram ākhyāta haihayasya nṛpasya vai_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्येवं वक्ष्यमाणप्रकारेण ।
 </details>
 </details>
 
@@ -903,6 +990,11 @@ sprang up armed with weapons and missiles (_uttasthuḥ sāyudhāstrāś ca_) an
 
 “you who dare to challenge a king who is tipsy with wine and surrounded by women (_yaḥ kṣībaṃ strī-vṛtaṃ caiva yoddhum utsahate nṛpam_)! How can you venture to fight Arjuna right before his ladies (_strī-samakṣaṃ kathaṃ ... yoddhum utsahase ’rjunam_), like a tiger attacking a rutting elephant amid his cows (_vāśitā-madhyagaṃ mattaṃ śārdūla iva kuñjaram_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अर्जुनमन्त्रिणो व्यङ्ग्योक्त्या रावणं निन्दन्ति—युद्धस्येत्यादि । हे रावण, त्वया साधु सम्यग्युद्धस्य कालो विज्ञातः । यस्त्वं क्लीबं मदपानमत्तं स्त्रीगतं स्त्रीगोष्ठीगतं साधु सम्यग्योद्धुमुत्सहसे । उक्तमेव स्पष्टं पुनराह—स्त्रीसमक्षगतमिति यत्तत्सम्यक्कालो विज्ञातः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -968,6 +1060,11 @@ _________________
 
 “Or if your mind is set on fighting today, possessed by a thirst for war (_yady adyāsti matir yoddhuṃ yuddha-tṛṣṇā-samāvṛtā_), then slay us first, and thereafter you shall come to battle with Arjuna (_nihatyāsmāṃs tato yuddham arjunenopayāsyasi_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वभावेनाहुः—क्षमस्वेति । अद्य दिवसे युद्धविलम्बं क्षमस्व सहस्व । उष्यताम् । इहेति शेषः । युद्ध्येति पदम् । समरे श्रद्धा यद्यस्ति तदा श्वोऽर्जुनं युध्य युध्यस्व ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1009,6 +1106,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon those ministers of the king (_amātyāḥ pārthivasya tu_) were struck down in battle (_sūditāś cāpi te yuddhe_) by Rāvaṇa’s ministers (_rāvaṇāmātyaiḥ_) and even devoured by those famished demons (_bhakṣitāś ca bubhukṣitaiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हे युद्धतृष्णासमावृत, यदि वा अथवा ते त्वरा यदि युद्धे तदास्मान्युद्धे निपात्यार्जुनेन युद्धं प्राप्स्यसि ।
 </details>
 </details>
 
@@ -1290,6 +1392,11 @@ Routing the remnant forces, Arjuna marches captive Rāvaṇa into Māhiṣmatī 
 
 Rushing in from every side (_samantāt samabhidrutāḥ_), [Arjuna’s warriors] assailed the demons together with Rāvaṇa (_sa-rāvaṇān ardayantaḥ_) with arrows, javelins, pikes, tridents, and thunderbolt-like barbed hooks (_iṣubhis tomaraiḥ śūlais triśūlair vajra-karṣaṇaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हलहलेति शब्दानुकारः । अनुयात्राः अनुचराः । मन्त्रिण इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1324,6 +1431,11 @@ _________________
 
 Terribly fierce was the onslaught of the Haihaya lord’s warriors (_haihayādhipa-yodhānāṃ vega āsīt sudāruṇaḥ_), like the roaring surge of an ocean teeming with crocodiles, fish, and _makaras_ (_sa-nakra-mīna-makara-samudrasyeva niḥsvanaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कर्षणमायुधविशेषः । सरावणान्रावणसहितान्मन्त्रिणोऽर्दयन्तोऽर्जुनमन्त्रिणो बभूवुरिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1354,6 +1466,11 @@ Terribly fierce was the onslaught of the Haihaya lord’s warriors (_haihayādhi
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 But those ministers of Rāvaṇa—Prahasta, Śuka, and Sāraṇa (_prahasta-śuka-sāraṇāḥ_)—blazing with wrath (_kruddhāḥ_), scorched Kārtavīrya’s army with their fiery prowess (_kārtavīrya-balaṃ ... nirdahanti sma tejasā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नक्रादिसहितसमुद्रस्येव स्वन आसीत् ।
 </details>
 </details>
 
@@ -1425,6 +1542,11 @@ Reassuring his women, Arjuna rises from the Narmadā blazing like the doomsday f
 
 Hearing this and [telling] those women, “Have no fear!” (_śrutvā na bhetavyam iti strī-janaṃ tam_), Arjuna thereupon rose up from that water (_uttatāra jalāt tasmāt_) like the celestial elephant Añjana emerging from the waters of the Gaṅgā (_gaṅgā-toyād ivāñjanaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समन्त्रिणो मन्त्रिसहितस्य रावणस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1455,6 +1577,11 @@ Hearing this and [telling] those women, “Have no fear!” (_śrutvā na bhetav
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With eyes clouded and reddened by fury (_krodha-dūṣita-netras tu_), that fire-like Arjuna (_sa tato ’rjuna-pāvakaḥ_) blazed forth terribly (_prajajvāla mahāghoraḥ_) like the conflagration at the end of an aeon (_yugānta iva pāvakaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्त्रीजनम् । न भेतव्यमित्युक्तेवेति शेषः । अञ्जनो दिग्गजः ।
 </details>
 </details>
 
@@ -1487,6 +1614,11 @@ With eyes clouded and reddened by fury (_krodha-dūṣita-netras tu_), that fire
 
 Adorned with superb golden armlets (_vara-hemāṅgadaḥ_), he swiftly snatched up a mace (_sa tūrṇataram ādāya ... gadām_) and charged down upon the rākṣasas (_abhidudrāva rakṣāṃsi_) as the sun charges into darkness (_tamāṃsīva divākaraḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अर्जुनरूपः पावक इति रूपकम् । युगान्ते प्रलयकाले ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1518,6 +1650,11 @@ Adorned with superb golden armlets (_vara-hemāṅgadaḥ_), he swiftly snatched
 
 Hefting aloft that mighty mace (_samudyamya mahāgadām_) swung by the sweep of his arms (_bāhu-vikṣepa-karaṇām_), Arjuna assumed the velocity of Garuḍa (_gāruḍaṃ vegam āsthāya_) and swooped straight down without delay (_cāpapātaiva so ’rjunaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभिदुद्राव द्रावयामास ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1548,6 +1685,11 @@ Hefting aloft that mighty mace (_samudyamya mahāgadām_) swung by the sweep of 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Blocking his path just as Mount Vindhya once blocked the course of the sun (_tasya mārgaṃ samārudhya vindhyo ’rkasyeva parvataḥ_), Prahasta stood unshakable as the Vindhya (_sthito vindhya ivākampyaḥ_), armed with his iron pestle (_prahasto musalāyudhaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बाहुविक्षेपकरणां बाहुभिर्विक्षेपकरणं भ्रमसंपादनं यस्यास्ताम् । गारुडं वेगं गरुडसदृशवेगम् । आपपातैव, न तु विलम्बितवानित्यर्थः ।
 </details>
 </details>
 
@@ -1582,6 +1724,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, wildly arrogant and enraged (_mahoddhataḥ ... kruddhaḥ_), Prahasta hurled at him a dread iron-bound pestle (_tato ’sya musalaṃ ghoraṃ loha-baddhaṃ ... preṣayan_) and roared aloud like a thundercloud (_rarāsa ca yathāmbudaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विन्ध्यपर्वतोऽर्कमार्गं रुद्ध्वा स्थित इति पौराणिकी कथा ।
 </details>
 </details>
 
@@ -1653,6 +1800,13 @@ At the tip of that pestle hurled from Prahasta’s hand (_tasyāgre musalasya ..
 
 Then Kārtavīrya Arjuna, mace in hand and of unimpaired valor (_kārtavīryas tadārjunaḥ ... sa-gado ’gada-vikramaḥ_), deftly parried and evaded (_nipuṇaṃ vañcayām āsa_) that oncoming pestle (_athāyāntaṃ tu musalam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सरक्तपृषतो रक्तबिन्दुसहितो रावः शब्दः सकृदेव रावणप्रस्थानेन सहैकवारं च घनैः कृतः । रक्तवर्षुकमेघानां सकृद्रावोऽप्युत्पात इति कतकः ।  
+४२ ॥ अस्य प्रेषयन्नस्य  
+अशोकापीडमशोकपुष्पशिखा तत्संनिभः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1687,6 +1841,11 @@ _________________
 
 Thereupon the Haihaya lord charged straight at Prahasta (_tatas tam abhidudrāva prahastaṃ haihayādhipaḥ_), whirling a ponderous mace (_bhrāmayāno gadāṃ gurvīm_) raised aloft by five hundred of his arms (_pañca-bāhu-śatocchrayām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गतविक्लवो गतभयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1718,6 +1877,11 @@ Thereupon the Haihaya lord charged straight at Prahasta (_tatas tam abhidudrāva
 
 Struck thus with tremendous velocity by that mace (_tathā hato ’tivegena ... gadayā tadā_), Prahasta crashed down (_prahasto ... nipapāta_) like a standing mountain shattered by the thunderbolt of Indra (_sthitaḥ śailo vajri-vajra-hato yathā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पञ्चबाहुशतैरुच्छ्रय उत्क्षेपो यस्यास्ताम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1748,6 +1912,11 @@ Struck thus with tremendous velocity by that mace (_tathā hato ’tivegena ... 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding Prahasta felled to the ground (_prahastaṃ patitaṃ dṛṣṭvā_), Mārīca, Śuka, and Sāraṇa, together with Mahodara and Dhūmrākṣa (_mārīca-śuka-sāraṇāḥ sa-mahodara-dhūmrākṣāḥ_), fled from the field of battle (_hy apasṛṣṭā raṇājirāt_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शैल इव स्थितो निपपात ।
 </details>
 </details>
 
@@ -1903,6 +2072,11 @@ _________________
 
 **53:** Just as mountains of old endured terrible strokes of the thunderbolt (_vajra-prahārān acalā yathā ghorān viṣehire_), so did those two, man and rākṣasa, endure each other’s mace blows there (_gadā-prahārāṃs tau tatra sehāte nara-rākṣasau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वासितार्थे । करिणीरूपप्रयोजनाय युयुधाते इति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1973,6 +2147,11 @@ Their maces flash like lightning and falling meteors as the untiring titans figh
 
 That mace of Arjuna, falling upon his enemy’s chest (_arjunasya gadā sā tu pātyamānā ’hitorasi_), turned the entire sky golden-hued (_kāñcanābhaṃ nabhaś cakre_) like a flash of Saudāminī lightning (_vidyut saudāminī yathā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अशनिरवेभ्योऽशनिपातध्वनिभ्यः । प्रतिश्रुतिः प्रतिध्वनिः । गदापोथैर्गदापातैः । प्रतिश्रुताः प्रतिध्वनिमयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2003,6 +2182,11 @@ That mace of Arjuna, falling upon his enemy’s chest (_arjunasya gadā sā tu p
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 In like manner the mace rained down again and again by Rāvaṇa (_tathaiva rāvaṇenāpi pātyamānā muhur muhuḥ_) blazed upon Arjuna’s chest (_arjunorasi nirbhāti_) like a flaming meteor striking a mighty mountain (_gadolkeva mahāgirau_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अहितोरसि रावणोरसि सौदामनी विद्युद्विशेषेण द्योतमाना नभ इव रावणोरोगदा काञ्चनाभं काञ्चनवर्णं चक्रे । प्रकाशितं चक्रे इति यावत् ।
 </details>
 </details>
 
@@ -2066,6 +2250,11 @@ Neither Arjuna felt any weariness (_nārjunaḥ khedam āyāti_), nor did the lo
 
 Battering one another (_parasparaṃ tau nighnantau_) like two bulls fighting with their horns (_śṛṅgair iva vṛṣāyudhyan_) or two tuskers with the tips of their tusks (_dantāgrair iva kuñjarau_), those foremost of men and rākṣasas fought on (_nara-rākṣasa-sattamau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न राक्षसगणेश्वरः खेदमायाति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2099,6 +2288,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the enraged Arjuna (_tato ’rjunena kruddhena_), putting forth all his strength (_sarva-prāṇena_), hurled that mace straight into the middle of Rāvaṇa’s broad chest between his nipples (_stanayor antare muktā rāvaṇasya mahorasi_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वृषायुध्यन् । वृषावयुध्यन्नित्यर्थः ।
 </details>
 </details>
 
@@ -2170,6 +2364,11 @@ Stunned by the mace’s shock, Rāvaṇa staggers back and collapses groaning; A
 
 Yet by that mace-blow hurled by Arjuna (_sa tv arjuna-pramuktena gadā-pātena_), Rāvaṇa reeled backward a full bow’s length (_apāsarpad dhanur-mātram_) and sank to the ground groaning aloud (_niṣasāda ca niṣṭanan_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दुर्बलेव बलरहितेव । यथावेगं स्ववेगोचितं प्रहर्तुमसंमर्था स्वयमेव द्विधाभूता क्षितावपतत् । तत्र हेतुः—वरदानकृतत्राणे इति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2200,6 +2399,11 @@ Yet by that mace-blow hurled by Arjuna (_sa tv arjuna-pramuktena gadā-pātena_)
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seeing the Ten-Necked One thus stunned and helpless (_sa vihvalaṃ tadālakṣya daśagrīvam_), Arjuna instantly sprang forward (_sahasotpatya_) and seized him just as Garuḍa seizes a serpent (_jagrāha garutmān iva pannagam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपासप̍दपराङ्मुख एव पृष्ठतोऽगच्छत् । निष्टनन्क्रुदन् ।
 </details>
 </details>
 
@@ -2293,6 +2497,11 @@ While Daśagrīva was being bound (_badhyamāne daśagrīve_), Siddhas, Cāraṇ
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having seized him like a tiger carrying off a deer (_vyāghro mṛgam ivādāya_) or a lion seizing a bull elephant (_mṛgarāḍ iva dantinam_), the Haihaya king roared again and again with joy like a thundercloud (_nanāda haihayo rājā harṣād ambudavan muhuḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+साध्वीति वादिन इति दीर्घ आर्षः ॥ ६५
 </details>
 </details>
 
@@ -2524,6 +2733,11 @@ Having struck terror into the rākṣasas (_rākṣasāṃs trāsayitvā tu_), K
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Showered with heaps of flowers and unbroken rice-grains (_kīryamāṇaḥ kusumākṣatotkaraiḥ_) by Brahmins and citizens alike (_dvijaiḥ sa-pauraiḥ_), Arjuna, peer of Indra (_puruhūta-sannibhaḥ_), entered that royal city (_sampraviveśa tāṃ purīm_) like the thousand-eyed Śakra entering heaven after capturing Bali (_baliṃ nigṛhyeva sahasra-locanaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संहारार्थं क्षिपन् ।
 </details>
 </details>
 

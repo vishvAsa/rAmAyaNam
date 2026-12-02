@@ -40,6 +40,12 @@ Pressing Sītā's crest-jewel to his breast, Rāma weeps with Lakṣmaṇa and t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+There ceased the Vánar: Ráma pressed 
+The treasured jewel to his breast,
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवमुक्तो हनुमता रामो दशरथात्मजः ।  
@@ -95,6 +101,21 @@ Addressed thus by Hanūmān, Rāma, son of Daśaratha, placed that jewel upon hi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And from his eyes the waters broke 
+As to the Vánar king he spoke:
+
+'As o'er her babe the mother weeps, 
+This flood of tears the jewel steeps.
+
+This gem that shone on Sítá's head 
+Was Janak'a gift when we were wed,
+
+And the pure brow that wore it lent 
+New splendour to the ornament.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तं तु दृष्ट्वा मणिश्रेष्ठं राघवः शोककर्शितः ।  
@@ -137,6 +158,13 @@ spoke to Sugreeva as follows:
 
 Beholding that foremost of jewels (_maṇiśreṣṭham_), Rāghava, emaciated by grief (_śokakarśitaḥ_), spoke these words to Sugrīva with eyes brimming with tears (_netrābhyām aśrupūrṇābhyām_):
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+॥ १ ॥
+
+तमिति । नेत्राभ्यामश्रुपूर्णाभ्याम् उपलक्षितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -146,6 +174,12 @@ Beholding that foremost of jewels (_maṇiśreṣṭham_), Rāghava, emaciated b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This gem, bright offspring of the wave, 
+The King of Heaven to Janak gave,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -192,6 +226,29 @@ of this excellent jewel."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Just as a fond cow (_dhenuḥ... vatsalā_) lets flow her milk out of tender affection for her calf (_snehād vatsasya_), even so does my heart melt (_sravati_) at the sight of this foremost of jewels!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वत्सस्येत्यत्रापि दर्शनादिति संबद्ध्यते । तथा स्नेहात्स्रवतीत्यनुकर्षः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यथा वत्सला वत्से स्नेहवती धेनुः । वत्सस्य स्नेहाद्वत्साविषयकस्नेहात् । स्रवत्येव द्रवत्येव । तथा मणिरत्नस्य मणिश्रेष्ठस्य दर्शनान्मम हृदयं द्रवति ।  
+स्रवति द्रवति । वत्सस्येत्यत्रापि दर्शनादिति सम्बध्यते । हृदयमित्यत्रापि स्नेहाद्रवतीति सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथा वत्सला वत्से स्नेहवती धेनुः । वत्सस्य स्नेहाद्वत्सविषयकस्नेहात् ।  
+स्रवत्येव द्रवत्येव । तथा मणिरत्नस्य मणिश्रेष्ठस्य दर्शनान्मम हृदयं  
+द्रवति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्रवति द्रवति । वत्सस्येत्यत्रापि दर्शनादिति सम्बध्यते । हृदयमित्यत्रापि स्नेहाद्द्रवतीति सम्बन्धः
 </details>
 </details>
 
@@ -246,6 +303,30 @@ a bride and was tied to her head in such a way that it looked additionally beaut
 
 “This jewel-gem (_maṇiratnam_) was given to Vaidehī by my father-in-law (_śvaśureṇa me_) at the time of her bridal (_vadhūkāle_), and when bound upon her head (_mūrdhni_), it shone all the more (_adhikaṃ... śobhate_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मे श्वशुरेण जनकेन वधूकाले वधूत्वसंपादके काले विवाहकाले वैदेह्याः शिरोभूषणाय सीतामातृ हस्ताद्गृहीत्वा दशरथहस्ते दत्तम् । तच्च तस्मिन्काले यथाधिकं शोभते तथा मूर्ध्नि बद्धमित्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मणेरागतिमाह-मणिरत्नमिति । मे श्वशुरेण ।  
+अथ सीताया मणेरागतिमाह-मणिरत्नमिति । मे श्वशुरेण जनकराजेन । वधूकाले विवाहिति०-वधूकाले वधूत्वसम्पादके काले । सीतामातृहस्ताद्गृहीत्वा दशरथहस्ते दत्तम् । तत्र तस्मिन्काले यथाऽधिकं शोभते तथा मूर्ध्नि बद्धमित्यर्थः । स०-वधूकरणकाले वैदेह्या मूर्ध्नि बद्धं यथा अधिकम् अशोभत तथा इदानीमपि शोभते । कालतत्त्वप्रकाशविरोधानाम्नीति महत्त्वं रत्नस्य ध्वन्यते ।
+
+सेतुः ।  
+२६ ॥ ताविति । पूर्ववद्दैश्वदेवीवृत्तम् । समुद्रतरणे सुरसानिरसनादिकम् अक्षवधलङ्कादहनादिकं सजातीयेभ्यः पूर्वमुक्तमपि प्रभुसन्निधावात्मश्लाघया पर्यवस्येदिति नोक्तमिति ध्येयम् । स्ववृत्तान्तं सर्वमाख्यातवानिति सामान्येन वक्तुं युक्तत्वेऽप्यङ्गदसन्निधौ प्रपञ्चनं गोप्यविशेषगोपनार्थम् । अत्र त्वप्रपञ्चनम् अकथनीयाकथनार्थं चेति ज्ञेयम् । अस्मिन्सर्गे सार्धसप्तविंशतिश्लोकाः ।  
+२७ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे शृङ्गारतिलकाख्याने सुन्दरकाण्डव्याख्याने पञ्चषष्टितमः सर्गः ।  
+६५ ॥ एवमित्यादि ।  
+तमिति । नेत्राभ्यामश्रुपूर्णाभ्याम् उपलक्षितः ।  
+जनकेनापि कुतस्तल्लब्धम् ? तत्राह-अयं हीति ।  
+जनकस्यापि कुत आगमोऽत आह-अयंहीति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथ सीताया मणेरागतिमाह मणिरत्नमिति । मे श्वशुरेण जनकराजेन । वधूकाले विवाहकाले । वैदेह्य मूर्ध्न्यशोभतेति सम्बन्धः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -255,6 +336,12 @@ a bride and was tied to her head in such a way that it looked additionally beaut
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whose noble sacrificial rite 
+Had filled the God with new delight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -296,6 +383,21 @@ rite (intended to propitiate him)."
 
 “For this water-born jewel (_jalasambhūto maṇiḥ_), venerated by the noblest (_pravarapūjitaḥ_), was bestowed at a sacrifice (_yajñe_) by the wise Śakra [Indra], supremely pleased (_paramatuṣṭena_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जनकस्याप्येतदागमः कुतस्तत्राह- अयं हीति । प्रवरैः श्रेष्ठैर्देवैः पूजितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जनकेनापि कुतस्तल्लब्धम् ? तत्राह अयं हीति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+जनकस्यापि कुत आगतो ऽत आह अयं हीति
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -313,6 +415,18 @@ Seeing Daśaratha, Janaka, and Sītā herself in the jewel, Rāma begs Hanūmān
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now, as I gaze upon the prize, 
+Methinks I see my father's eyes.
+
+Methinks I see before me stand 
+The ruler of Videha's land.
+
+Methinks mine arms are folded now 
+Round her who wore it on her brow.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -360,6 +474,32 @@ obtaining the sight of my father as well as Janaka, the king of Videha."
 
 “Beholding this foremost of jewels, O gentle one (_saumya_), I have today attained (_adyāsmy avagataḥ_), as it were, the very sight of my father (_tātasya darśanam_) and of the lord of Videha (_vaidehasya tathā vibhoḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तथा यथा सीतादर्शनमवगतः प्राप्तस्तथा तातस्य दशरथस्य प्राप्तः । तद्धस्ते जनकेन दानात्तस्य स्मरणम् । तथा वैदेहस्य राज्ञो जनकस्य सपत्नीकस्य दर्शनं प्राप्त इत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ऽमणिं तु दृष्ट्वा रामो वै त्रयाणां संस्मरिष्यतिऽ इति सीतयोक्तप्रकारेण स्मरति- इममिति । इमं दृष्ट्वा तातस्य दशरथस्य । वैदेहस्य जनकस्य । दर्शनमद्याव गतः प्रातोऽस्मि । तदा ताभ्यां तस्या मूर्ध्नि बद्धत्वादिति भावः । इह वैदेहग्रहणं सीताजनन्या अप्युपलक्षणम् । सीतावाक्ये ऽवीरो जनन्या मम चऽ इत्युक्तेः । तत्र त्रयाणां संस्मरिष्यतीति त्रयग्रहणं बहुमात्रोपलक्षणम् । इह वैदेहस्यापि स्मरणोक्तेः ॥ ६-८ ॥ इतस्त्विति । आगतं मणिमित्यन्वयः ॥ ९-११ ॥  
+यथा सीतादर्शनम् अवगतः प्राप्तस्तथा तातस्य दशरथस्य प्राप्तः तद्वस्ते जनकेन दानात्तस्य स्मरणम्, तथा वैदेहस्य राज्ञो जनकस्य सपत्नी कस्य दर्शनं प्राप्त इत्यर्थः ॥ ६-८ ॥ वैदेहीं विना आगतं मणिं पश्यामीति सम्बन्धः । इतः किं दुःखतरम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऽमणिं तु दृष्ट्वा रामो वै त्रयाणां संस्मरिष्यतिऽ इति सीतयोक्तप्रकारेण  
+स्मरति इममिति । इमं दृष्ट्वा तातस्य दशरथस्य । वैदेहस्य जनकस्य ।  
+दर्शनमद्यावगतः प्राप्तोस्मि । तदा ताभ्यां तस्या मूर्ध्नि बद्धत्वादिति  
+भावः । इह वैदेहग्रहणं सीताजनन्या अप्युपलक्षणम् । सीतावाक्ये ऽवीरो जनन्या  
+मम चऽ इत्युक्तेः । तत्र त्रयाणां संस्मरिष्यतीति त्रयग्रहणं  
+बहुमात्रोपलक्षणम् । इह वैदेहस्यापि स्मरणोक्तेः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यथा सीतादर्शनम् अवगतः प्राप्तस्तथा तातस्य दशरथस्य प्राप्तः तद्धस्ते जनकेन दानात्तस्य स्मरणम्, तथा वैदेहस्य राज्ञो जनकस्य सपत्नीकस्य दर्शनं प्राप्त इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -369,6 +509,12 @@ obtaining the sight of my father as well as Janaka, the king of Videha."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Speak, Hanumán, O say, dear friend, 
+What message did my darling send?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -425,6 +571,12 @@ I am considering as though I obtained the sight of Seetha herself."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+O speak, and let thy words impart 
+Their gentle dew to cool my heart.
+</details>
+
 <details><summary>मूलम्</summary>
 
 किमाह सीता वैदेही ब्रूहि सौम्य पुनः पुनः ।  
@@ -480,6 +632,12 @@ to you, sprinkling me with your stream of words, like offering water to a thirst
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Ah, 'tis the crown of woe to see 
+This gem and ask 'Where, where is she?'
+</details>
+
 <details><summary>मूलम्</summary>
 
 इतस्तु किं दुःखतरं यदिमं वारिसम्भवम् ।  
@@ -525,6 +683,16 @@ in waters, without the arrival of Seetha?"
 
 “Yet what can be more sorrowful than this (_itas tu kiṃ duḥkhataram_), O Saumitri, that I behold this water-born jewel (_vārisambhavaṃ maṇim_) arrived here without Vaidehī (_vaidehīm āgatāṃ vinā_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वैदेहीं विना आगतं मणिं पश्यामि, इतः किं दुःखतरम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वैदेहीं विना आगतं मणिं पश्यामीति सम्बन्धः । इतः किं दुःखतरम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -534,6 +702,15 @@ in waters, without the arrival of Seetha?"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+If for one month her heart be strong, 
+Her days of life will yet be long.
+
+But I, with naught to lend relief, 
+This very day must die of grief.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -580,6 +757,21 @@ long. O gentle one! Without that black-eyed Seetha, I cannot survive for even a 
 
 “Long indeed will Vaidehī live (_ciraṃ jīvati vaidehī_) if she endures for a month (_yadi māsaṃ dhariṣyati_); as for me, O hero, I could not live even for a moment (_kṣaṇaṃ... na jīveyam_) without that dark-eyed lady (_asitekṣaṇām_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदि मासं धरिष्यति जीविष्यति तदा चिरं जीवति । जीविष्यतीत्यर्थः । तां विना यथाहं न जीवेयं तथा मां विना सापि न जीविष्यतीत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यदि मासं धरिष्यति जीविष्यति तदा चिरं जीवति, स०-यदि वैदेही चिरं जीवति तर्हि मासं धरिष्यति । यदि मासं धरिष्यति तर्ह्येव चिरं जीवतीति तज्जीवनम् मज्जीवनव्याप्तम् । व्यतिरेकेणाह-क्षणमिति । तामसितेक्षणां विना क्षणमहं न जीवेयं यथा तथा इयं सीतापि मां विना नजीवा न विद्यते जीवो यस्यास्सेति योजना । यदा वैदेही यदि मासं धरिष्यति प्राणान् तर्हि चिरं जीवति वार्ताज्ञानानन्तरं मया तु तथा जीवितुमशक्यमित्याह-क्षणमिति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदि मासं धरिष्यति जीविष्यति तदा चिरं जीवति, जीविष्यतीत्यर्थः । तां विना यथा ऽहं न जीवेयं तथा मां विना सापि न जीविष्यतीत्यर्थः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -597,6 +789,12 @@ Imploring Hanūmān to carry him at once to Sītā's side, Rāma laments her moo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Come, Hanumán, and quickly guide 
+The mourner to his darling's side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -640,6 +838,21 @@ for a moment, after receiving the news of her location."
 
 “Lead me also to that land (_naya mām api taṃ deśam_) where my beloved was seen! Having received her tidings (_pravṛttim upalabhya_), I cannot tarry even for an instant (_na tiṣṭheyaṃ kṣaṇam api_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रवृत्तिमुपलभ्य क्षणमपि न तिष्ठेयम् । स्थातुं न शक्यमित्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+२ सओ—प्रवृत्ति वार्ताम्, निराहारत्वादिप्रवृत्तिं वा ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रवृत्तिमुपलभ्य क्षणमपि न तिष्ठेयं स्थातुं न शक्यमित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -649,6 +862,18 @@ for a moment, after receiving the news of her location."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O lead me--thou hast learnt the way-- 
+I cannot and I will not stay.
+
+How can my gentle love endure, 
+So timid, delicate, and pure,
+
+The dreadful demons fierce and vile 
+Who watch her in the guarded isle?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -695,6 +920,40 @@ the time with demons who are terrific and cruel?"
 
 “How does that fair-hipped (_suśroṇī_), chaste (_satī_) beloved of mine, timid even among the timid (_bhīrubhīruḥ_), abide then in the midst of terrible, fear-inspiring Rākṣasas (_bhayāvahānāṃ ghorāṇāṃ... rakṣasām_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भीरुभीरुरत्यन्तं भीरुः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भीरुभीरुः अत्यन्तभीरुः ।  
+१३ ॥ तत्त्वतः, सङ्कोचेन न किंचित् गोपनीयमिति भावः ।  
+१४ ॥ मधुरा सुन्दरी । मधुरालापा, येन तद्वचनानुवादेऽपि भवद्वचनं मधुरं भवतीत्यर्थः ।  
+१५ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायण० शृङ्गार० सुन्दरकाण्डव्याख्याने षट्षष्टितमः सर्गः ।  
+६६ ॥ एवमित्यादि ।  
+जीविष्यतीत्यर्थः । तां विना यथाऽहं न जीवेयं तथा मां विना सापि न जीविष्यती त्यर्थः ।  
+१० ॥ प्रवृत्तिमुपलभ्य क्षणमपि न तिष्ठेयं स्थातुं न शक्यमित्यर्थः ।  
+११ ॥ भीरुभीरुः अत्यन्तं भीरुः ।  
+१२ ॥ अम्बुदैरावृतस्तिमिरोन्मुक्तः शारदश्चन्द्र इव तस्या वदनं न राजाति ।  
+१३ ॥ एतेन तद्वाक्यश्रवणरूपेण ।  
+१४ ॥ मधुरा मधुराकारा ।  
+१५ ॥ इति श्रीमहे०श्रीरामायणत०सुन्दरकाण्ड०षट्षष्टितमः सर्गः ।  
+६६ ॥ एवमित्यादि ।
+
+पूर्वं सङ्कुचितं विस्तृणीते-सुखेत्यादिना । उभावपि पर्यायेण सुताविति त्वया सार्धमित्युक्तम् ॥ २-६ ॥ तां त्वित्यादि । दारितां विदारिताम् ॥ ७-१९ ॥ पूर्वं सङ्कुचितं विस्तृणीते-सुखेत्यादिना । उभावपि पर्यायेण सुताविति त्वया सार्धमित्युक्तम् ॥ ३-६ ॥ दारितां विदारिताम् ॥ ७-९ ॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्त्वतः, सङ्कोचेन न किंचित् गोपनीयमिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भीरुभीरुः अत्यन्तं भीरुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -704,6 +963,14 @@ the time with demons who are terrific and cruel?"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No more the light of beauty shines 
+From Sítá as she weeps and pines.
+
+But pain and sorrow, cloud on cloud.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -750,6 +1017,17 @@ by clouds, does not shine at present."
 
 “Surely her face (_vadanaṃ tasyāḥ_), like the autumnal moon freed from darkness (_śāradas timironmuktaḥ... candra iva_) yet veiled by clouds (_ambudaiḥ āvṛtaḥ_), does not shine brightly now (_na virājati sāmpratam_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने षट्षष्टितमः सर्गः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अम्बुदैरावृतस्तिमिरोन्मुक्तः शारदश्चन्द्र इव तस्या वदनं न राजति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -759,6 +1037,11 @@ by clouds, does not shine at present."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Her moonlight glory dim and shroud.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -805,6 +1088,16 @@ her words, even as a sick man would with the help of a medicine."
 
 “What did Sītā say, O Hanūmān? Tell me truly (_tattvataḥ kathayasva me_)! By this indeed shall I live (_etena khalu jīviṣye_), like a sick man by medicine (_bheṣajenāturo yathā_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतेन
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एतेन तद्वाक्यश्रवणरूपेण
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -815,6 +1108,19 @@ her words, even as a sick man would with the help of a medicine."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O speak, dear Hanumán, and tell 
+Each word that from her sweet lips fell,
+
+Her words, her words alone can give 
+The healing balm to make me live.' [^gr5_5_66_p1_n1] [^gr5_5_66_p1_n2]
+
+[^gr5_5_66_p1_n1]: Janak was king of Videha or Mithilá in Behar.
+
+[^gr5_5_66_p1_n2]: The original contains two more Cantos which end the Book, Canto LXVII begins thus: 'Hanumán thus addressed by the great-souled son of Raghu related to the son of Raghu all that Sítá had said.' And the two Cantos contain nothing but Hanumán's account of his interview with Sítá, and the report of his own speeches as well as of hers.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -869,6 +1175,28 @@ having fine hips and has been separated from me, said to you."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “What did my sweet (_madhurā_), sweet-voiced (_madhurālāpā_) lady of fair hips (_varārohā_) say when separated from me (_madvihīnā_), O Hanūmān? Tell me! Having fallen into sorrow more sorrowful than sorrow (_duḥkhād duḥkhataraṃ prāpya_), how does Jānakī survive?”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विद्यमानादशमादूर्ध्वमित्यर्थः ।  
+२६ ॥ संतारः संतारोपायः । प्रविधीयतां प्रविचार्य̍ताम् ।  
+२८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्डे पञ्चषष्टितमः सर्गः ।  
+एवमिति ।  
+७ ॥ परासुं मूर्च्छितं मां जीवनाय वाक्यवारिणा सिञ्चन्ती किमाह तद्ब्रूहि ।  
+१२ ॥ अम्बुदैरावृतस्तिमिरोन्मुक्तः शारदश्चन्द्र इव तस्या वदनं न राजति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+त्वरे त्वरा वान् ज्ञात इत्यर्थः ।
+
+विवर्धमानम्, समुद्रतरणायेति शेषः ॥ ३३-३७ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मधुरा मधुराकारा
 </details>
 </details>
 

@@ -42,6 +42,17 @@ Hearing Jābāli’s words, Rāma replies with unclouded intellect and devotion 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+By sage Jáváli thus addressed, 
+Ráma of truthful hearts the best,
+
+With perfect skill and wisdom high 
+Thus to his speech made fit reply:
+
+'Thy words that tempt to bliss are fair. But virtue's garb they falsely wear.
+</details>
+
 <details><summary>मूलम्</summary>
 
 जाबालेस्तु वचः श्रुत्वा रामः सत्यपराक्रमः ।  
@@ -85,6 +96,36 @@ with a great devotion and with an undisturbed mind of his own (as follows);
 
 Hearing the speech of Jābāli, Rāma, foremost of souls devoted to truth (_jābāles tu vacaḥ śrutvā rāmaḥ satyātmanāṃ varaḥ_), spoke with supreme reverence for dharma and with his own unclouded intellect (_uvāca parayā bhaktyā sva-buddhyā cāvipannayā_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ जाबालिमतनिरासपूर्वकं वैदिकमतस्थापनं नवोत्तरशततमे  
+सर्गे--जाबालेरित्यादिना । सत्यात्मनां सत्यबुद्धीनां भक्त्या  
+वैदिकधर्मश्रद्धया । अविपन्नया जाबालिवचनैः सांदृष्टिकैरप्यचलितया
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+जाबालेरिति । सत्यात्मनां सत्यप्रवणस्वभावानाम् । अविपन्नया विपदमप्राप्तया, धर्माचलितयेति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जाबालिवचनश्रवणानन्तरकालिकरामवचनं वर्णयन्नाह-- जाबालेरित्यादिभिः ।  
+जाबालेः वचः श्रुत्वा विप्रतिपन्नया चालयितुमशक्यया सूक्त्या  
+वेदसंमतार्थवचनकारणीभूतया अत एव परया बुद्ध्योपलक्षितो रामः उवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं जाबालोक्तं भगवान् रामः पृष्ठीकरोति। जाबालेरित्यादि। सत्यःसत्यमूलः सत्यप्रधानः पराक्रमःप्रतापः यस्य स तथा। इदं साभिप्रायं विशेषणं वक्ष्यमाणार्थम्। विप्रतिपन्नयाजाबालोक्तार्थे प्रतिपत्तिरहितया बुध्या युक्तः सन् सूक्त्यावेदशास्त्रलक्षणसुवचनावलम्बनेन उवाच ॥ १ ॥
+
+सत्यात्मनांसत्यबुद्धीनाम्। भक्त्यावैदिकधर्मश्रद्धया अविपन्नयाजाबालि वचनैः सांदृष्टिकैरप्यचलितयागो।
+
+१सत्यात्मनां वरःङ।
+
+२भक्त्या स्वबुद्ध्या चाविपन्नयाङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -94,6 +135,12 @@ Hearing the speech of Jābāli, Rāma, foremost of souls devoted to truth (_jāb
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For he from duty's path who strays 
+To wander in forbidden ways,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -138,6 +185,42 @@ it appears to be possible. It is like a forbidden food, appearing to be an agree
 
 “That word which you have spoken here out of a desire to do what is pleasing to me (_bhavān me priya-kāmārthaṃ vacanaṃ yad ihoktavān_) is an improper act wearing the semblance of a proper act, unwholesome yet seeming wholesome (_akāryaṃ kārya-saṅkāśam apathyaṃ pathya-sammitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रियकामार्थं प्रीतिहेतुकामभोगसंपादनार्थम् । अकार्यं परमार्थतः कर्तुमनईम् । कार्यसंकाशम् । प्रमाणाभासयुक्तत्वात् । अपथ्यं दुःखोदर्कम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भवानिति । प्रियकामार्थं प्रियविषयेच्छासिद्ध्यर्थं यद्वचनमुक्तवान् तत्  
+कार्य्यसङ्काशं कार्यवत्प्रतीयमानम् । अकार्य्यं पथ्यसम्मितं  
+पथ्यवदवभासमानम् । अपथ्यम्, दुःखोदर्कमिति यावत् । एवं वचनं दूषितम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रियकामार्थं प्रियाभिलाषनिमित्तम् यद्वचनमुक्तवान् अकार्यं सत् कार्यसङ्काशं कार्यत्वेन प्रतीयमानम् । पथ्यसम्मितं पथ्यवदवभासमानम् । अपथ्यं दुःखोदर्कमिति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- भवानित्यादिभिः । मे प्रियकामार्थं मत्प्रीतीच्छया इह  
+अस्मिन् काले यद्वचनं भवान् उक्तवान् तद्वचनमकार्यं कर्तुमनर्हमपि  
+कार्यसङ्काशं कर्तुमर्हमिव प्रकाशते अपथ्यमहितमपि पथ्यसन्निभं  
+पथ्यवत्प्रकाशते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रियकामार्थंप्रीतिहेतुकामभोगसम्पादनार्थमित्यर्थः। अकार्यंपरमार्थतया कर्तुमनुचितं, पामरदृशा कार्यसङ्काशंप्रमाणाभासोपपत्तिमत्त्वात् कार्यवत् भासमानम्। तथाऽग्रेपि ॥ २ ॥
+
+प्रियकामार्थंअनुवर्तनार्थमिति भावः। अत्र उत्तरार्धे तदिति पूरणीयम्।
+
+पथ्यसम्मितंपथ्यवदवभासमानम्गो।
+
+१सम्मितम्ङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -147,6 +230,12 @@ it appears to be possible. It is like a forbidden food, appearing to be an agree
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Allured by doctrine false and vain, 
+Praise from the good can never gain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -189,6 +278,41 @@ seeing differences in everything, does not gain respect from honest men."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 A man who transgresses moral bounds and is steeped in sinful conduct (_nirmaryādas tu puruṣaḥ pāpācāra-samanvitaḥ_), professing a doctrine of deviant behavior, gains no honor among the virtuous (_mānaṃ na labhate satsu bhinna-cāritra-darśanaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निर्मर्याद उत्पथवर्ती भिन्नचारित्रदर्शनः साधुसंमतचारित्रप्रतिपादकशास्त्राद्विपरीतव्यवहारप्रतिपादकलोकायतिकदिशास्त्रप्रसक्तः सत्सु मानं पूजां न लभते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ वक्तारं दूषयति--निर्मर्याद इत्यादिना । निर्मर्यादः मर्य्यादारहितः ।  
+अत एव पापाचारसमन्तिः । तत्र हेतुः भिन्नचारित्रदर्शन इति । दर्शनं मतं  
+वेदविहितात् भिन्नाचारप्रतिपादकमतप्रवर्त्तक इत्यर्थः । एवम्भूतः पुरुषः  
+सत्सु मानं पूजां न लभते प्रत्युत निन्दामेव लभत इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+निर्मर्यादमिति । निर्मर्यादः उत्पथे वर्तमानः । मानं पूजाम् । भिन्नचारित्रदर्शनः वेदविहिताचाराद्भिन्नाचारप्रतिपादकमतप्रवर्तक इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निर्मर्याद इति । निर्मर्यादः त्यक्तवेदमार्गः अत एव भिन्नचारित्रदर्शनः  
+वेदोक्ताचारप्रतियोगिकभेदविशिष्टाचारदर्शकः अत एव पापाचारसमन्वितः  
+पापाचरणविशिष्टः पुरुषः सत्सु सज्जनसमाजेषु मानं सत्कारं न लभते । एतेन  
+भवदुक्तिः सज्जनैस्तिरस्कृतेति सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+निर्मर्यादःवेदशास्त्रमर्यादालङ्घी। अथ एव कामकारात् पापाचारसमन्वितः, अत एव भिन्नचारित्रदर्शनः साधुसम्मतचारित्रप्रतिपादकशास्त्रात् वेदादिलक्षणात् विपरीतव्यवहारप्रतिपादकलोकायतशास्त्रप्रसक्तः, अत एव सद्भिः मानं न लभते ॥ ३ ॥
+
+एवं वचनं दूषितं, अथ वक्तारं दूषयतिनिर्मर्याद इत्यादिनागो।
+
+दर्शनंमतं वेदविहितात् भिन्नाचारप्रतिपादकमतप्रवर्तक इत्यर्थः। एवंभूतः पुरुषः सत्सु मानंपूजां न लभतेगो।
 </details>
 </details>
 
@@ -243,6 +367,40 @@ valiant or arrogant and chaste or unchaste."
 
 Whether a man is of noble birth or ignoble, a true hero or one who merely fancies himself a man (_kulīnam akulīnaṃ vā vīraṃ puruṣa-māninam_), pure or else impure—it is conduct alone that proclaims him (_cāritram eva vyākhyāti śuciṃ vā yadi vāśucim_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इदानीं वेदोक्ताचार एव पुंसामिहामुत्र संमानहेतुरित्याह-कुलीनमिति । पुरुषमानिनम् । अधीरमिति यावत् । चारित्रं वेदानुमनाचारः । तत्संपन्नः सन्कुलीनत्वादिख्यातिं ख्यापयतिअसंपन्नश्चाकुलीनत्वादिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पापाचारत्वे किं प्रमाणमित्याशङ्क्य तदुक्तिरेव  
+प्रमाणमित्याह--कुलीनमित्यादिना । पुरुषमानिनम् अतिधीरमित्यर्थः ।  
+चारित्रम् उक्तरूपाचारः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सज्जनासज्जनस्वरूपं केन कारणेन ज्ञायत इत्यत आहकुलीनमिति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वेदमर्यादास्वीकारे प्रयोजनान्तरमाह-- कुलीनमिति । कुलीनं  
+शोभनकुलोत्पन्नत्वमकुलीनं तद्विपरीतं वा वीरं शौर्यं पुरुषमानिनं  
+तद्रहितत्वं वा शुचिं पवित्रत्वम् अशुचिं तद्विपरीतं वा चारित्रम् आचरणमेव  
+व्याख्याति बोधयति विहिताचरणशीले सुकुलोपन्नत्वादिप्रतीतिः तदशीले  
+तद्विपरीतप्रतीतिराचरणादेवेति तात्पर्यम्, एतेन वेदमर्यादात्यागे साङ्कर्यं  
+प्रसज्जेतेति सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इदानीं स्वस्वजातिवर्णाश्रमोचिताचारलक्षणं चारित्रमेव साकल्यवैकल्यतः पुंसाम् इहामुत्रसन्मानासन्मानहेतुरित्याहकुलीनमित्यादि। चारित्रं सम्पन्नं सत् तद्वन्तं कुलीनं ख्यापयति, असम्पन्नं सत् अकुलीनम्। तथाऽग्रेऽपि। वीरमिति पदम्। तथा पुरुषमानिनंमिथ्यावीरपुरुषत्वाभिमानिनमपि व्याख्यातिख्यापयति ॥ ४ ॥
+
+पुरुषमानिनंअतिधीरमित्यर्थःगो। वस्तुतस्तु अत्रापि वाकारः अध्याहार्यः। वीरं पुरुषमानिनं वाकेवलं तादृशाभिमानवन्तंअवीरमिति यावत् एतादृशं चारित्रमेव व्याख्यातिइत्यर्थो युक्तः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -252,6 +410,30 @@ Whether a man is of noble birth or ignoble, a true hero or one who merely fancie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Their lives the true and boaster show, 
+Pure and impure, and high and low.
+
+Else were no mark to judge between 
+Stainless and stained and high and mean;
+
+They to whose lot fair signs may fall 
+Were but as they who lack them all,
+
+And those to virtuous thouguts inclined 
+Were but as men of evil mind.
+
+If in the sacred name of right 
+I do this wrong in duty's spite;
+
+The path of virtue meanly quit, 
+And this polluting sin commit,
+
+What man who marks the bounds between 
+Virtue and vice with insight keen,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -274,6 +456,23 @@ Whether a man is of noble birth or ignoble, a true hero or one who merely fancie
 
 Otherwise an ignoble man wearing the guise of the noble, one devoid of purity yet appearing pure (_anāryas tv ārya-saṅkāśaḥ śaucād dhīnas tathā śuciḥ_), devoid of auspicious marks yet seeming endowed with them, and of evil character while seeming virtuous (_lakṣaṇyavad alakṣaṇyo duḥśīlaḥ śīlavān iva_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं च त्वत्संमताचाराङ्गीकारे सर्वथानर्थप्राप्तिरेवेत्याह-अनार्य इत्यादि । आर्यसंस्थानस्तत्सदृशः शुचिः शुचिरिव भासमान इति शेषः । लक्षण्यवल्लक्षणयुक्तवद्भासमानो भवति । त्वदुक्ताचारव्यवहर्तति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अनार्यमित्यादिश्लोकत्रयमेकं वाक्यम् । आर्यसङ्काशः शुचिः । लक्षण्यः लक्षणयुक्तः शीलवांश्चाहम् । अनार्यः शौचाद्धीनः अलक्षण्यः दुश्शील इव शुभं हित्वा शुभसाधनवैदिकधर्मं हित्वा । लोकसङ्करं लोकसङ्करकारकम् । क्रियाविधिवर्जितं वैदिकक्रियया वेदविधिना च वर्जितम् । इदं त्वदुक्तमधर्मम् । धर्मवेषेण धर्मत्वेनाभिपत्स्ये यदि तदा दुर्वृत्तं मां चेतयानः चेतनः पुरुषः कः लोके बहुमंस्यति न कोपीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+साङ्कर्यमेव प्रदर्शयन्नाह-- अनार्य इति । अनार्यो नीचः आर्यसंस्थानः  
+श्रेष्ठसदृशः स्यात्, शौचाद्धीनः रहितः शुचिः स्यात्, अलक्षण्यो लक्षणहीनः  
+लक्षण्यवत् लक्षणयुक्तवत् स्यात्, दुःशीलः शीलरहितः शीलवानिव स्यात्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -293,6 +492,11 @@ Rāma asks what discerning man would respect him if he broke his vow, and declar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Would rank me high in after time. Stained with this soul destroying crime?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -344,6 +548,67 @@ creating confusion in the world and disregarding rules of conduct."
 
 **7:** —what discerning man in the world, skilled in distinguishing what ought to be done from what ought not to be done (_kaś cetayānaḥ puruṣaḥ kāryākārya-vicakṣaṇaḥ_), will hold me in high esteem—corrupt in conduct and a corrupter of the world (_bahu-maṃsyati māṃ loke durvṛttaṃ loka-dūṣaṇam_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यद्यहं त्वदुपदिष्टं लोकसंकरकारकमधर्ममार्गं धर्मवेषेण युक्तोऽभिपत्स्ये, तदा विधिविवर्जितां श्रुत्युक्तविधानरहितां क्रियां कृत्वा तत एव शुभं हित्वाशुभं प्राप्नुयामिति शेषः ।
+
+तामेवाशुभप्राप्तिं दर्शयति-कश्चेतयान इति । चेतन इत्यर्थः । लोकदूषणं परलोकदूषणमार्गालम्बनम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एतादृशपुरुषोपदेशश्रवणे स्वस्यानर्थं दर्शयति श्लोकत्रयेण--अनार्य  
+इत्यादिना । अनार्य एव सन्नार्यसङ्काशः । शौचाद्धीन एव सन् शुचिरिव ।  
+लक्षण्यवत् शिष्टलक्षणयुक्ततुल्य एव सन् अलक्षण्यः लक्षणहीनः ।
+
+शीलवानिव सन् दुःशीलः । अहं शुभं हित्वा शुभसाधनं वैदिकधर्मं हित्वा ।  
+लोकसङ्करं लोकसङ्करकारकम् । क्रियाविधिविवर्जितं वैदिकक्रियया वेदविधिना च  
+वर्जितम् । इमं त्वदुक्तमधर्मं धर्मवेषेण धर्मत्वेनाभिपत्स्ये  
+स्वीकरिष्यामि यदि दुर्वृत्तं मां चेतयानः ज्ञानवान् कः पुरुषः लोके  
+बहुमंस्यति न कोपीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अधर्ममिति । लोकसङ्करं लोकसाङ्कर्यहेतुमधर्मं धर्मविरुद्धं धर्मवेषेण  
+धर्मत्वरूपेण यत् यदि अभिपत्स्ये स्वीकरिष्यामि तर्हि शुभं वेदबोधितत्वेन  
+मङ्गलप्रदं कर्म हित्वा विधिविवर्जितां वेदोक्तहीनां क्रियामभिपत्स्ये  
+प्राप्स्यामि
+
+ननु स्वतःसिद्धनित्यसर्वसम्पत्तिविशिष्टस्य तव फलाभिकाङ्क्षाराहित्यात्  
+वेदविरुद्धाचरणे ऽपि का क्षतिरित्यत आह-- क इति । कार्याकार्यविचक्षणः  
+कर्तव्याकर्तव्यविषयकविवेकविशिष्टः इत्यर्थः, कः पुरुषः दुर्वृत्तं  
+वेदविरुद्धवृत्तिविशिष्टमत एव लोकदूषणं प्रवृत्तिजनकविरुद्धस्वाचरणदर्शनेन  
+सर्वजनदूषकं मां बहु मन्येत न को ऽपीत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अधर्मं धर्मवेषेण २यद्यहं लोकसङ्करम्।
+
+अभिपत्स्ये शुभं हित्वा ३क्रियां विधिविवर्जिताम् ॥ ६ ॥
+
+अस्त्वेवं लोकस्थितिः, किं प्रकृते? इत्यत्रअर्थवदनर्थं त्वद्दर्शनसम्मतं चरित्रं यद्यभिपत्स्ये, तदाऽनर्थमेव सर्वथाऽपि प्राप्ताऽस्मीत्याहअनार्य इत्यादि। संस्थानंविशेषः। सदा शुचिरिवशुद्ध इव प्रविभासमानः। लक्षण्यःलक्षणोपेतः धर्मवेषेण कञ्चुकितः अधर्ममहं यदीमं त्वदुपदिष्टं लोकसङ्करकारकं मार्गमभिपत्स्ये, तदा विधिविवर्जितांश्रुतिस्मृतिविधानरहितां क्रियांकर्म कृत्वा तत एव हेतोः शुभं हित्वा अशुभं प्राप्नुयाम् यः शास्त्रविधिमुत्सृज्य वर्तते कामकारतः। न स सिद्धिमवाप्नोति न सुखं न परां गतिम्ऽ इत्यादिस्मृतेरित्यर्थः ॥ ६ ॥
+
+एतादृशपुरुषोपदेशश्रवणे स्वस्यानर्थं दर्शयति श्लोकत्रयेण ৷৷৷৷৷৷৷৷৷৷৷৷৷৷৷৷৷৷৷৷त्वदुक्तमधर्मं धर्मवेषेणधर्मत्वेन अभिपत्स्येस्वीकरिष्यामि यदि, दुर्वृत्तं मां चेतयानःज्ञानवान् कः पुरुषः लोके बहुमंस्यतिगो।
+
+१सङ्काशःङ।
+
+आर्यसंस्थानःतत्सदृशःति।
+
+२यदीमंङ।
+
+३क्रियाविधिङ।
+
+अशुभं प्राप्नुयामिति शेषःति।
+
+॥ २।१०९।५,६ ॥
+
+उक्ताशुभप्राप्तिरेव प्रकाश्यतेकश्चेतयान इत्यादि। विद्वानिति यावत्। लोकदूषणंपरलोकदूषणमार्गावलम्बिनम् ॥ ७ ॥
+
+१बहुमंस्यतिङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -353,6 +618,15 @@ creating confusion in the world and disregarding rules of conduct."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whither could I, the sinner, turn, 
+How hope a seat in heaven to earn,
+
+If I my plighted promise break, 
+And thus the righteous path forsake?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -399,6 +673,45 @@ How would I attain heaven?"
 
 Unto whom could I impart righteous conduct, or by what means could I attain heaven (_kasya dhāsyāmy ahaṃ vṛttaṃ kena vā svargam āpnuyām_), if I were to live by this course in which my solemn pledge is broken (_anayā vartamāno hi vṛttyā hīna-pratijñayā_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनया त्वदुपदिष्टया वृत्त्या हीना सत्यपरिपालनविषयिणी प्रतिज्ञा यस्यां तया वर्तमानः केन साधनेन स्वर्गमाप्नुयाम् । न केनापि । किं चेदं त्वदुपदिष्टं वृत्तं कस्य किंसंबन्धि अहं यास्यामि यत्पित्रादिषु न कस्यापि । पित्रादिवृत्तानुसरणमेव च ऽयेनास्य पितरो याताःऽ इति शास्त्रविहितमिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं बहुमानहानिः परलोकहानिश्चेत्याह--कस्येत्यादिना । अहं  
+हीनप्रतिज्ञया वनवासप्रतिज्ञारहितया अनया वृत्त्या परोक्षं पृष्ठतः  
+कुर्विति त्वदुक्तया वृत्त्या वर्तमानः सन्, वृत्तं त्वदुक्ताचरणम् । कस्य  
+धास्यामि आधास्यामि, उपदेक्ष्यामीत्यर्थः । दास्यामीति पाठान्तरम् । केन वा  
+साधनेन स्वर्गमाप्नुयामिति योजना
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कस्येति । अहं हीनप्रतिज्ञया चतुर्दशवर्षावधि वनवासप्रतिज्ञारहितया अनया वृत्त्या "प्रत्यक्षं यत्तदातिष्ठ परोक्षं पृष्ठतः कुरु " इति त्वदुक्तया वृत्त्या । वर्तमानस्सन् । वृत्तं त्वदुक्ताचरणम् । कस्य दास्यामि कस्योपदेक्ष्यामीत्यर्थः । केन साधनेन वा स्वर्गमाप्नुयामिति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु किं बहुमानेनेत्यत आह-- कस्येति । हीनप्रतिज्ञया हीना निवृत्ता  
+प्रतिज्ञा यस्यां तया अनया वृत्त्या वर्तमानो ऽहं वृत्तं  
+स्वधर्मच्युतिरूपवृत्तान्तं कस्य यास्यामि प्रापयिष्यामि  
+कथयिष्यामीत्यर्थः, केन कर्मणा उपलक्षितं जनं स्वर्गमाप्नुयां प्राप्नुयाम्  
+। "दास्यामि" इति भूषणपाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कस्य यास्याम्यहं वृत्तमिति। त्वदुपदिष्टमार्गावलम्बन इति शेषः न कस्यापि, केनापीत्यर्थः। अनया त्वदुपदिष्टया अर्थपरयेति यावत्। हीना सत्यपरिपालनविषयिणी प्रतिज्ञा यस्यां सा तथा, अनया वृत्त्या ॥ ८ ॥
+
+न केवलं बहुमानहानिः, परलोकहानिश्चेत्याहकस्येत्यादिना। अहं हीनप्रतिज्ञयावनवासप्रतिज्ञारहितया अनया वृत्त्यापरोक्षं पृष्ठतः कुरुऽ इति त्वदुक्त्या वृत्त्या वर्तमानः सन् वृत्तंत्वदुक्ताचरणं कस्य धास्यामिआधास्यामिउपदेक्ष्यामीत्यर्थः। दास्यामीति पाठान्तरम्गो।
+
+१धास्याम्यहंङ।
+
+२वृत्तिङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -408,6 +721,18 @@ Unto whom could I impart righteous conduct, or by what means could I attain heav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This world of ours is ever led 
+To walk the ways which others tread,
+
+And as their princes they behold, 
+The subjects too their lives will mould.
+
+That truth and mercy still must be 
+Beloved of kings, is Heaven's decree.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -453,6 +778,32 @@ kings may be, such will be the coduct of their subjects."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 This entire world would then act according to mere whim (_kāma-vṛttas tv ayaṃ lokaḥ kṛtsnaḥ samupavartate_); for whatever the conduct of kings, such indeed is the conduct of their subjects (_yad-vṛttāḥ santi rājānas tad-vṛttāḥ santi hi prajāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं च त्वदुपदिष्टमार्गे तिष्ठन्नहं प्रथमतः कामवृत्तो यथेष्टचारी स्याम् । तदनु अयं कृत्स्नो लोकस्तथा समुपवर्तते इत्यर्थः । एवं निर्बन्धे कारणमाह-यद्वृत्ता इति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्वदुक्ताचरणे सर्वजनस्यापि परलोकहानिः स्यादित्यत आहकामवृत्त इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु ताभ्यामपि भवतो न हानिरिति तदाशङ्कां मनसि निधाय मम दुर्मार्गवर्तित्वे  
+सर्वेषां तद्भविष्यतीत्याह-- कामेति । अनु मत्कामवृत्तिदर्शनानन्तरं  
+कृत्स्नः अयं लोकः कामवृत्तः यथेष्टाचरणः समुपवर्तते भविष्यति, तत्र हेतुः  
+यद्वृत्ताः यादृशवृत्तिविशिष्टाः राजानः तद्वृत्ताः तादृशवृत्तिविशिष्टाः  
+प्रजाः सन्ति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रथमतः स्वयमहं कामवृत्तःयथेष्टचारित्रं सम्पत्स्ये, अनन्तरं कृत्स्नोऽप्ययं लोकः कामवृत्तः समुपवर्ततेवर्तेतेति यावत्। कुत एवं निर्बन्ध इत्यतःयद्वृत्ता इत्यादि ॥ ९ । ॥
+
+१कामवृत्तस्त्वयंङ।
 </details>
 </details>
 
@@ -507,6 +858,40 @@ the kingship has the Truth as its essence. The world is established in Truth."
 
 Truth alone, together with compassion, is the eternal conduct of kings (_satyam evānṛśaṃsañ ca rāja-vṛttaṃ sanātanam_); therefore kingship has truth for its very essence, and upon truth the world is established (_tasmāt satyātmakaṃ rājyaṃ satye lokaḥ pratiṣṭhitaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्मात्त्वदुपदिष्टस्य मार्गस्य सर्वलोकनाशकत्वेन शास्त्रीयमार्गप्रालम्बनमेवोचितमित्याह-सत्यमिति । अनृशंसं भूतानुकम्पाप्रधानं सनातनमनादिशास्त्रसिद्धं राजवृत्तं च । सत्यमेव सत्यवचनमेव मुख्यो राजाचार इत्यर्थः । यतो राजवृत्तं सत्यात्मकम्, तस्मात्तेषां राज्यमपि सत्यात्मकं सत्यैकप्रतिष्ठितम् । न केवलं राज्यमेव, अपि तु सर्वोऽपि
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सत्यप्रशंसापूर्वकं सत्यनिष्ठां दर्शयन् सत्यपरत्वरूपस्वमतं  
+स्थापयति--सत्यमेवेत्यादिना । अनृशंसं भूतानुकम्पाप्रधानं सनातनं च  
+राजवृत्तं सत्यमेव सत्यरूपमेव । तस्माद्राजवृत्तस्य सत्यरूपत्वात् । राज्यं  
+राज्यस्थजनजातं सत्यात्मकं सत्यरूपम्, सत्यप्रधानमिति यावत् । लोक इति  
+जात्येकवचनम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सत्यप्रशंसापूर्वकं सत्यनिष्ठां दर्शयन् सत्यरूपं स्वमतं स्थापयतिसत्यमेवेत्यादिना । अनृशंसं भूतानुकम्पाप्रधानं सनातनं च राजवृत्तं च सत्यमेव सत्यरूपमेव । तस्माद्राजवृत्तस्य सत्यरूपत्वात् राज्यं राज्यस्थजनजातम् । सत्यात्मकं सत्यरूपम् सत्यप्रधानमित्यर्थः । लोक इति जात्येक वचनम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धर्मप्रवृत्तौ राजैव निमित्तमिति बोधयन्नाह-- सत्यमिति । सत्यमनृशंसं  
+क्रूरताराहित्यं च सनातनं सार्वकालिकं राजवृत्तं राजभिराचरितं तस्माद्धेतोः  
+राज्यं सत्यात्मकं सत्यप्रचुरमत एव लोको जनः सत्ये सत्यप्राप्तौ सत्येव  
+प्रतिष्ठितः प्रतिष्ठावान् भवति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यदेवं स्वपरनाशहेतुः त्वदुपदिष्टमार्गः, तस्मादिमं पृष्ठीकृत्य तस्मात् शास्त्रं प्रमाणं ते कार्याकार्यव्यवस्थितौ। ज्ञात्वा शास्त्रविधानोक्तं कर्म कर्तुमिहार्हसिऽ इत्युपदेशावलम्बनेन शास्त्रीयं सत्यमेव मार्गमेवावस्थापय इत्याहसत्यमेवेत्यादि। सनातनंअनादिशास्त्रसिद्धम्। यस्मात् राज्ञां वृत्तं सत्यात्मकं, तस्मात् तेषां राज्यमपि सत्यात्मकंसत्यैकप्रतिष्ठमित्यर्थः। न केवलं राज्यमात्रमेवं, अपि तु सर्वोऽपि लोकः सत्ये प्रतिष्ठितः ॥ १० ॥
+
+अनृशंसंभूतानुकम्पाप्रधानंगो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -516,6 +901,21 @@ Truth alone, together with compassion, is the eternal conduct of kings (_satyam 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Upheld by truth the monarch reigns, 
+And truth the very world sustains.
+
+Truth evermore has been the love 
+Of holy saints and Gods above,
+
+And he whose lips are truthful here 
+Wins after death the highest sphere.
+
+As from a serpent's deadly tooth, 
+We shrink from him who scorns the truth.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -559,6 +959,41 @@ truth obtains the highest position in this world."
 
 Both the sages and the gods have esteemed truth alone (_ṛṣayaś caiva devāś ca satyam eva hi menire_); for in this world the speaker of truth attains the supreme abode (_satya-vādī hi loke ’smin paramaṃ gacchati kṣayam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्तत्वं वदन्त इति भावः । भिन्ने पदे वा । स त्वं तामुक्तामित्यर्थो वा । सर्वलोकनिदर्शिनीं सर्वलोकसंमतामित्यर्थः ।  
+१८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽयोध्याकाण्डेऽष्टोत्तरशततमः सर्गः ।  
+१०८ ॥ तदेतत्खण्डयति रामः—जाबालेरिति । सत्यपराक्रमः सत्यप्रधानः पराक्रमो यस्य सः । ऽसत्यात्मनां वरःऽ इति पाठे सत्यस्वभावानां श्रेष्ठ इत्यर्थः । विप्रतिपन्नया जाबाल्युक्तार्थे प्रतिपत्तिरहितया बुद्ध्या युक्तः सन् । सूक्त्या वेदवेक्षणसुवचनालम्बनेनोवाच ।  
+सत्यमेव हि मेनिरे । सत्यलोकान्तसकललोकप्रदामिति शेषः । परमक्षयं ब्रह्मलोकम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऋषय इति । मेनिरे उत्कृष्टमिति शेषः । परमं क्षयं परमं धाम "धिष्ण्यं धाम  
+निकेतनं च सदनं वस्त्यं च वास्तु क्षयः" इति वैजयन्ती
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+परमं क्षयम् उत्कृष्टस्थानम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ऋषय इति । ऋषयो देवाश्च सत्यमेव मेनिरे श्रेयःप्रापकत्वेन स्वीचक्रुः ।  
+तत्र हेतुः अस्मिंल्लोके सत्यवादी पुरुषः अक्षयं विनाशरहितं परं लोकं  
+गच्छति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सत्यमेव हि मेनिर इति। सत्यलोकान्तसकललोकविजयार्थमिति शेषः। क्षयःनिवासः। परमं क्षयंब्रह्मलोकमिति यावत् ॥ ११ ॥
+
+मेनिरेउत्कृष्टमिति शेषःगो।
+
+१परं गच्छति चाङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -568,6 +1003,18 @@ Both the sages and the gods have esteemed truth alone (_ṛṣayaś caiva devā�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For holy truth is root and spring 
+Of justice and each holy thing,
+
+A might that every power transcends, 
+Linked to high bliss that never ends.
+
+Truth is all virtue's surest base, 
+Supreme in worth and first in place.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -611,6 +1058,35 @@ highest virtue and is stated to be the origin of heaven."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Men shrink in terror from a man who speaks falsehood just as they do from a serpent (_udvijante yathā sarpān narād anṛta-vādinaḥ_); truth is declared in the world to be the supreme dharma and the root of heaven (_dharmaḥ satyaṃ paro loke mūlaṃ svargasya cocyate_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनृतवादिनो नरात्तथोद्विजन्ते यथा सर्पात् । सत्यं परं श्रेष्ठं यस्य स धर्मः सर्वस्य मूलमुच्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उद्विजन्त इति । उद्विजन्ते जना इति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उद्विजन्त इति । सर्वे जनाः यथा सर्पादुद्विजन्ते निभ्यति तथा अनृतवादिनः  
+मिथ्याकथनशीलात् उद्विजन्ते एतेनानृतवादः सर्वपापमूलमिति सूचितम् । लोके  
+धर्मः सत्यपरः सत्येनैव पूर्यते पूर्णो भवति अतः सर्वस्य धर्मस्य मूलं  
+सत्यमुच्यते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सत्यं परंश्रेष्ठं रूपं यस्य धर्मस्य स तथा ॥ १२ ॥
+
+यथा सर्पात्सर्पादिव।
+
+१सत्यंङ।
+
+२स्वर्गस्यङ।
 </details>
 </details>
 
@@ -673,6 +1149,31 @@ higher than truth."
 
 Truth alone is the Lord in the world; upon truth the goddess Lakṣmī ever abides (_satyam eveśvaro loke satyaṃ padmā śritā sadā_). All things have truth for their root; there is no state higher than truth (_satya-mūlāni sarvāṇi satyān nāsti paraṃ padam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लोके ईश्वरः सत्यमेव । सत्यपदवाच्य इति प्रसिद्ध इत्यर्थः । तथा सद्भिन्नाश्रितो धर्मः सत्ये सत्यपदवाच्ये ईश्वरे प्रतिष्ठितः । आदौ तस्यैव धर्मोपदेष्टृत्वादित्यर्थः । ऽसत्ये पद्मा प्रतिष्ठिताऽ इति पाठान्तरम् । पद्मा लक्ष्मीः । सत्यमूलानि सर्वाणीत्यनेन जगदुपादानप्रवर्तकत्वेन सर्वाधिष्ठानत्वेन च तत्सिद्धिर्द्र्शिला । तस्यैव तत्त्वे हेतुमाह—सत्यात्परं पदं नास्ति । अनेन तदितरस्य सर्वस्य मिथ्यात्वमचेतनत्वं च दर्शितम् । एतेन चेतनानाधिष्ठिता मायैव जगदुपादानकारणमिति निरस्तम् । चेतनाधिष्ठानं विना तत्परिणामासंभवात् । तस्याः परिणामित्वेन मिथ्यात्वेन चेतनाधिष्ठानत्वासंभवाच्च ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सत्यमिति । सर्वाणि कर्माणि सत्यमूलानि भवन्ति अत एव धर्मः सदा नित्यं  
+सत्ये एवाश्रितः अतः सत्यमेव लोके ईश्वरः अतः सत्यात्परमन्यत् पदमाश्रयो  
+नास्ति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ईश्वर इति। आश्रित इति विपरिणामः। पद्माराजलक्ष्मीः। पदंशाश्वतपदप्रतिष्ठासाधनमित्यर्थः ॥ १३ ॥
+
+ईश्वरःनियन्ताव्यवस्थापक इति यावत्गो।
+
+१सत्यंङ।
+
+२धर्मःच।
+
+३श्रितःङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -682,6 +1183,18 @@ Truth alone is the Lord in the world; upon truth the goddess Lakṣmī ever abid
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Oblations, gifts men offer here, 
+Vows, sacrifice, and rites austere,
+
+And Holy Writ, on truth depend: 
+So men must still that truth defend.
+
+Truth, only truth protects the land, 
+By truth unharmed our houses stand;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -726,6 +1239,28 @@ foundation in Truth. Hence, one should thoroughly surrender to truth.
 
 Gifts given, sacrifices offered, oblations poured, and austerities practiced (_dattam iṣṭaṃ hutaṃ caiva taptāni ca tapāṃsi ca_), as well as the Vedas, have truth for their foundation; therefore one should be wholly devoted to truth (_vedāḥ satya-pratiṣṭhānās tasmāt satya-paro bhavet_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं नास्तिकं प्रतीश्वरं प्रसाध्य वेदप्रामाण्यं साधयति—दत्तमित्यादि । दत्तादीनि प्रतिपादयन्तो वेदाः । सत्यप्रतिष्ठानाः सत्यादीश्वराच्छ्वासप्रश्वासवदाविर्भूता इति वक्तृदोषशङ्काकलङ्कराहित्येन तत्प्रतिपादितदानादीनां फलसंवाददर्शनेन च सर्वत्राप्रामाण्यशङ्कारहिताः । किं तु स्वतः प्रमाणभूता एवेति भावः । तस्मात्सत्यस्येश्वरवाचकवाच्यत्वेन तदभेदात् । सत्यपरः सत्यपालनतत्परो भवेदित्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सत्यप्रतिष्ठानाः सत्याधाराः दत्तादीन्यपि सत्यप्रतिष्ठानानीति वचनव्यत्ययेन योजनीयानि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दत्तमिति । दत्तादिकं वेदाश्च सत्यप्रतिष्ठानां सत्येन प्रतिष्ठानं  
+प्रतिष्ठा येषां ते तस्मात् सत्यपरः सत्यनिष्ठः भवेत् कल्याणाभिलाषी जन इति  
+शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सत्यं प्रतिष्ठानंआधारः येषां ते तथा। सत्यपरःसत्यतत्पर इत्यर्थः ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -735,6 +1270,12 @@ Gifts given, sacrifices offered, oblations poured, and austerities practiced (_d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Neglect of truth makes men distressed, 
+And truth in highest heaven is blessed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -778,6 +1319,36 @@ to heaven (according to one's degree of truthfulness practiced)."
 
 One man rules the world, another rules only his family (_ekaḥ pālayate lokam ekaḥ pālayate kulam_); one man sinks into hell, while another is exalted in heaven (_majjaty eko hi niraya ekaḥ svarge mahīyate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वेदोक्तधर्मा धर्मफलस्य प्रत्यक्षम्नुभूयमानत्वेन तत्प्रामाण्यं सिद्धमित्याह—एक इति । लोकं राज्यम् । कुलं स्वकुलमात्रम् । एतेन पालनसाधनधर्मफलतारतम्यस्य वेदोक्तस्यानुभवो दर्शितः । निरयोऽत्र दुःखम् । स्वर्गश्च सुखम् । तेन धर्माधर्मफलानुभवो दर्शितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रस्तुतसत्यनिष्णातस्य ऐहिकामुष्मिकफलं तद्रहितस्य निरयप्राप्तिं च  
+दर्शयति--एक इत्यादिना
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रस्तुतसत्यनिष्णातस्य ऐहिकामुष्मिकं फलं तद्रहितस्य निरयप्राप्तिं च दर्शयतिएक इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कर्मणां सफलत्वे प्रमाणमाह-- एक इति । एकः कश्चित् निरये नरके मज्जति एकः  
+स्वर्गे महीयते पूज्यते । एतेन विचित्रकर्मणां विचित्रफलप्रापकत्वादिदं  
+सर्वं सङ्गच्छत इति सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ न केवलमागममात्रात् सत्यपरत्वमेव, अपि तु अनुभवादपीत्याहएक इत्यादि। एकः पुमान् कृत्स्नं लोकं पालयते। एकस्तु स्वीयं कुलमात्रं पालयते। एतेन पालनसाधनधर्मस्य इह लोके तारतम्यानुभव उक्तः। अथ परलोके तदन्वयव्यतिरेकसाध्यफलप्रदर्शनंमज्जतीत्यादि। निरयस्वर्गौ दुःखसुखार्थाश्रयौ ॥ १५ ॥
+
+१नरकेङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -787,6 +1358,18 @@ One man rules the world, another rules only his family (_ekaḥ pālayate lokam 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then how can I, rebellious, break 
+Commandments which my father spake--
+
+I ever* true and faithful found, 
+And by my word of honour bound?
+
+My father's bridge of truth shall stand 
+Unharmed by my destructive hand:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -830,6 +1413,24 @@ was a devotee of truth?"
 
 Why then should I not fulfill the command of my father (_so ’haṃ pitur niyogan tu kimarthaṃ nānupālaye_), being true to my promise and bound by truth to a solemn covenant of truth (_satya-pratiśravaḥ satyaṃ satyena samayīkṛtaḥ_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सोऽहमुक्तरीत्या एवं विवेकवानित्यर्थः । ननु स्त्रीवशंतया पितृकृते नियोगे किमियता निर्बन्धनेन तत्राह—सत्येति । यतो मे पिता सत्यप्रतिश्रवः सत्यप्रतिज्ञः स्वप्रतिज्ञातसत्याङ्गीकारवान्ससमयी सदाचारवान्, अतस्तेन सत्येन सत्यपरिपालनेन हेतुना सत्यमेव मां प्रतिकृतम् । उक्तमित्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सोहमिति । सत्यप्रतिश्रवः सत्यसन्धः । समयीकृतः "तद्ब्रूहि वचनं देवि राज्ञो यदभिकाङ्क्षितम् । करिष्ये प्रतिजाने च " इति शपथेन प्रतिज्ञावान् कृतः । सोहं सत्यं पितृर्निदेशं किमर्थं नानुपालये पालयिष्याम्येव
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सः ज्ञातकर्मफलतत्त्वो ऽहं पितुर्निर्देशमाज्ञां किमर्थं नानुपालये  
+समयी सदाचारसम्पन्नो राजा यतः सत्यप्रतिश्रवः सत्यप्रतिज्ञः अतः सत्येन  
+सत्यपरिपालनहेतुना सत्यमेव कृतमाज्ञापितमित्यर्थः । एतेन धर्मपरिपालनमेव  
+प्राव्राजनहेतुरिति सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -839,6 +1440,12 @@ Why then should I not fulfill the command of my father (_so ’haṃ pitur niyog
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Not folly, ignorance, or greed 
+My darkened soul shall thus mislead.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -883,6 +1490,50 @@ of morality. I shall honour the vow made to my father."
 
 Neither out of greed, nor out of delusion, nor indeed out of ignorance, overcast by darkness (_naiva lobhān na mohād vā na hy ajñānāt tamo-nvitaḥ_), will I break the dike of truth, being true to my promise to my father (_setuṃ satyasya bhetsyāmi guroḥ satya-pratiśravaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतो लोभाद्राज्यस्य । मोहादुक्तस्य विस्मरणात् । प्रतिज्ञात्यागे दोषस्याज्ञानाद्वा । त्वदुक्तवाक्याच्छास्त्रादावश्रद्धारूपतमोयुक्तो वा । पूर्वं सत्यप्रतिश्रवः शपथपूर्वकं कृतप्रतिज्ञः सन्नैव भेत्स्यामि न भेत्स्यामि न च भेत्स्यामीति त्रिवारोक्त्या सर्वथा दार्ढ्यं सूचितम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नैवेति । लोभात् राज्यलोभात् । मोहात् विप्रलम्भवाक्यजनितचित्तविभ्रमात् ।  
+अज्ञानात् तमोन्वितः तमोगुणयुक्तः सत्यस्य "करिष्यामि तव प्रीतिं  
+सुकृतेनापि ते शपे" इत्यस्य सत्यवचनस्य । सेतुं मर्य्यादाम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नैवेति । लोभात् राज्यलोभात् । मोहान् विप्रलम्भवाक्यश्रवणजनितचित्तविभ्रमात् । अज्ञानात् ज्ञानाभावात् । तमो ऽन्वितः तमोगुणयुक्तः । सत्यस्य सेतुं ऽकरिष्यामि तव प्रीतिं सुकृतेनापि ते शपेऽ इत्युक्त सत्यवचनस्य मर्यादाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नैवेति । यतो ऽहं सत्यप्रतिश्रवः अतः तमोन्वितः तमोरूपेण त्वयान्वितः  
+प्रेरितो ऽपि सन् लोभादिना गुरोः पितुः सत्यस्य सेतुं मर्यादां न  
+भेत्स्यामि । नञ्त्रयोक्त्या सत्यत्यागविषयिणी वार्ता पुनर्न वक्तव्येति  
+सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नैव लोभान्न मोहाद्वा न चाज्ञानात्तमोऽन्वितः।
+
+सेतुं सत्यस्य भेत्स्यामि गुरोः सत्यप्रतिश्रवः ॥ १७ ॥
+
+इहाप्युक्तफलप्रदर्शनंसोऽहमिति। एवं विवेकवानित्यर्थः। ननु पितृनियोगस्यासत्यतः कथमनुष्ठेयत्वमित्यतःसत्येत्यादि। स्वप्रतिज्ञातसत्यस्यैव प्रतिश्रवःअङ्गीकारः यस्य स तथा।
+
+समयीसदाचारवान्, तादृशेन राज्ञा सत्यपरिपालनेन हेतुना सत्यमेव कृतं, न तु लोभाद्युपाधिना अकार्षीत्। नापि च तमोऽन्वितः अकार्षीत्। अतः पारमार्थिकस्य गुरोः सत्यस्य सेतुंमर्यादां सत्यप्रतिश्रवः वने वत्स्यामिऽ इति कृतसत्यप्रतिश्रववानहं न भेत्स्यामि ॥ १६१७ ॥
+
+१र्नियोगंङ।
+
+२ कृतःङ।
+
+लोभात्राज्यलोभात् मोहात्विप्रलम्भवाक्यजनितचित्तविभ्रमात्गो।
+
+॥ २।१०९।१६,१७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -892,6 +1543,15 @@ Neither out of greed, nor out of delusion, nor indeed out of ignorance, overcast
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Have we not heard that God and shade 
+Turn from the hated offerings paid
+
+By him whose false and fickle mind 
+No pledge can hold, no promise bind?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -935,6 +1595,31 @@ truth, unsteady and unstable in their minds. This is what is taught to us."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Neither the gods nor the ancestors, so we have heard, accept the offerings (_naiva devā na pitaraḥ pratīcchantīti naḥ śrutam_) of a man who is false to his pledge, fickle, and unsteady of mind (_asatya-sandhasya sataś calasyāsthira-cetasaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं सत्ये दृढस्थितौ हेतुमाह—असत्यसंधस्य प्रतिज्ञाविषयसत्यहीनस्य । चलस्य चञ्चलस्वभावस्य । तस्यैव विवरणम्—अस्थिरेत्यादि । ईदृशस्य सतः एतैर्गुणैर्युक्तस्य देवादयो हव्यकव्यादि न गृह्णन्तीति नः श्रुतम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+असत्यसन्धस्येति । चपलस्य चपलस्वभावस्य । न प्रतीच्छन्ति न स्वीकुर्वन्ति । हव्यकव्यादिकर्मीति शेषः । नः अस्माभिः श्रुतम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सत्यप्रतिज्ञात्यागे दोषमाह-- असत्येति । असत्यसन्धस्य  
+निवृत्तसत्यप्रतिज्ञत्वस्य अत एव चलस्य धर्माच्च्युतस्य अत एव अस्थिरचेतसः  
+चञ्चलचित्तस्य सतो विद्यमानस्य जनस्य हव्यकव्यादीनि न प्रतीच्छन्ति  
+गृह्णन्तीत्यर्थः, इति नो ऽस्माभिः श्रुतम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं सत्यदृढस्थितौ हेतुमाहअसत्येत्यादि। सतःसम्पन्नस्य। प्रतीच्छन्तीति। हव्यकव्यमिति शेषः ॥ १८ ॥
+
+चलस्यचलस्वभावस्यगो।
 </details>
 </details>
 
@@ -997,6 +1682,46 @@ spirit. That is why, this burden, observed as a vow, has been honoured by good m
 
 I myself behold this dharma of truth as intimately pertaining to the inner self (_pratyag-ātmam imaṃ dharmaṃ satyaṃ paśyāmy ahaṃ svayam_); for the sake of that truth, the burden practiced by good men is held dear (_bhāraḥ sat-puruṣācīrṇas tad-artham abhimanyate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रत्यगात्मनो जीवानुद्दिश्य प्रवृत्तमित्यर्थे प्रत्यगात्ममित्यार्षत्वात्साधुः । इमं सत्यं सत्यपालनफलं धर्ममहं ध्रुवं सर्वधर्मेषु मुख्यं पश्यामि । अयं भारो वनवासे जटावल्कलादिभारः सत्यपालनफलो वा पूर्वैः सत्पुरुषैराचीर्णस्तदर्थं मयाप्यभिनन्द्यत आद्रियते ।
+
+ननु स्वधर्मो
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रत्यगात्ममिति । अहं सत्यं सत्यरूपमिमं धर्मं प्रत्यगात्मं स्वयं पश्यामि  
+आत्मानं प्रत्यविनाभूतत्वेन प्रवृत्तं पश्यामीत्यर्थः । सत्पुरुषाचीर्णः  
+सत्पुरुषैराचरितः, सम्पादित इति यावत् । भारः जटावल्कलादिभारः । तदर्थं  
+सत्यरूपधर्मार्थम् । अभिमन्यते अभिमतो भवति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रत्यगात्ममिति । अहं सत्यं सत्यरूपमिमं धर्मम् । प्रत्यगात्मम् आत्मनि प्रत्यक्षीकृतम् आत्मनि प्रतिमुखीकृतं स्वयं पश्यामि आत्मानं प्रत्यविनाभूतत्वेनावृतं पश्यामीत्यर्थः । सत्पुरुषाचीर्णः सत्पुरुषैराजरितः, सम्पादित इत्यर्थः । भारः जटावल्कलादिभारः, तदर्थसत्यरूपधर्मार्थमभिनन्द्यत इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रत्यगिति । सत्यं सत्यरूपमिमं धर्मं प्रत्यगात्मं सर्वात्मविहितं पश्यामि  
+भरो जटादिभरः सत्पुरुषैः चीर्णः कृतः तदर्थं तस्माद्धेतोः अभिनन्द्यते  
+मयेति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रत्यगात्मंप्रत्यगात्मनि भवं, प्रत्यगित्यव्ययं, विभक्त्यर्थेऽव्ययीभावः, अनश्चऽ इति टच् समासान्तः, स्वप्रतिष्ठितं वनवासनियोगात्मकं धर्मं सत्यमेव पश्यामिवास्तवमेव पश्यामि। भारःगुरुःमहानिति यावत्। सत्पुरुषाचीर्णः, सत्यरूपधर्म इति शेषः। तदर्थंतादृशसत्यरूपधर्मसिध्यर्थं योऽसौ अभिनन्द्यतेउपश्लोक्यते ॥ १९ ॥
+
+प्रत्यगात्मं स्वयं पश्यामि, आत्मानं प्रत्यविनाभूतत्वेन प्रवृत्तं पश्यामि इत्यर्थः। सत्पुरुषाचीर्णःसत्पुरुषैराचरितःसम्पादित इति यावत्, भारःजटावल्कलादिभारः तदर्थंसत्यरूपधर्मार्थं अभिमन्यतेअभिमतो भवतिगो
+
+१स्वयंङ।
+
+२कीर्णःक।
+
+३मन्यतेङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1006,6 +1731,21 @@ I myself behold this dharma of truth as intimately pertaining to the inner self 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Truth is all duty: as the soul, 
+It quickens and supports the whole.
+
+The good respect this duty: hence 
+Its sacred claims I reverence.
+
+The Warrior's duty I despise 
+That seeks the wrong in virtue's guise:
+
+Those claims I shrink from, which the base, 
+Cruel, and covetous embrace.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1050,6 +1790,36 @@ justice, it is practised by petty cruel and covetous men of evil deeds."
 
 I shall renounce that Kṣatriya code which is in truth unrighteousness wearing the guise of dharma (_kṣāttraṃ dharmam ahaṃ tyakṣye hy adharmaṃ dharma-saṃhitam_), practiced by base, cruel, and greedy men of sinful deeds (_kṣudrair nṛśaṃsair lubdhaiś ca sevitaṃ pāpa-karmabhiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्वैराचरितं सत्यं परित्यज्य त्वदुक्तरीत्या राज्यं  
+नाङ्गीकरिष्यामीत्याह--क्षात्त्रमित्यादिना । अधर्मम् अधर्मप्रचुरम् ।  
+धर्मसंहितं धर्मलेशसहितम्, अधर्मप्रचुरधर्मलेशयुक्तक्षत्त्रियधर्ममहं  
+त्यक्ष्य इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पूर्वैराचरितं सत्यं परित्यज्य त्वदुक्तरीत्या राज्यं नाङ्गीकरिष्यामीत्याहक्षात्रमिति । अधर्ममधर्मप्रचुरम् । धर्मसंहितं धर्मलेशसहितम् अधर्मप्रचुरधर्मलेशयुक्तक्षत्रियधर्ममहं त्यक्ष्य इत्यर्थः ॥ २।१०९।२०,२१ ॥
+
+भूमिरिति । पुरुषं प्रार्थयन्ति, सत्यभागिनमिति शेषः । कीर्तिः वितरणजनिता प्रथा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु पालनस्य क्षत्रियधर्मत्वे स एव हठादपि कुतो न स्वीक्रियते इत्यत आह--  
+क्षात्रमिति । अधर्मं विरुद्धधर्मेण गृहीतं पापकर्मभिः क्षुद्रादिभिः  
+सेवितं धर्मसंहितं धर्मत्वेन प्रतीयमानं क्षात्रधर्ममहं त्यक्ष्ये, एतेन  
+पित्राद्याज्ञापनमन्तरा हठाद्राज्यग्रहणमधर्म एवेति सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ननु स्वधर्मः किमिति नाभिनन्द्यते राज्यपरिपालनात्मा? इत्यत्राहक्षात्त्रमित्यादि। धर्मसंहितंधर्मयुक्तवत् प्रतिभातः वस्तुतो ह्यधर्मभूतो यः क्षात्त्रधर्मः, तादृशं क्षुद्रादिभिः सेवितं त्वहं त्यक्ष्ये, अपि तु शुद्धमेव क्षात्त्रधर्मं सेविष्य इत्यर्थः ॥ २० ॥
+
+अधर्मप्रचुरधर्मलेशयुक्तक्षत्त्रियधर्मं अहं त्यक्ष्य इत्यर्थःगो। ईदृशं क्षात्त्रधर्मपित्राज्ञाभङ्गेन राज्यकरणरूपंति।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1059,6 +1829,15 @@ I shall renounce that Kṣatriya code which is in truth unrighteousness wearing 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The heart conceives the guilty thought, 
+Then by the hand the sin is wrought,
+
+And with the pair is leagued a third, 
+The tongue that speaks the lying word.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1103,6 +1882,31 @@ tongue)"
 
 Having first pondered it in the mind, one commits sin with the body (_kāyena kurute pāpaṃ manasā sampradhārya ca_) and speaks falsehood with the tongue: thus sinful action is threefold (_anṛtaṃ jihvayā cāha trividhaṃ karma pātakam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लोकः सत्ये प्रतिष्ठितः ।  
+अस्य पापस्य शरीरसाध्यत्वेऽपि कायिकवाचिकमानसिकसकलपापप्रसक्तिरित्याह— कायेनेति । आदौ मनसा एवं कर्म करिष्य इति तत्पापं संप्रधार्य ततो जिह्वया ऋतं धर्मजनकं ततो भिन्नमनृतं तत्कर्म कर्तव्यत्वेन जिह्वया तत्सहायभूतेषु पुरुषेष्विवाह । ततः कायेन कुरुते । अतः पापं कर्मक्रियारूपं पापं त्रिविधम् । कायिकवाचिकमानसिकरूपत्रिविधजनकमित्यर्थः । तेन कायिकं पापं बहुदुःखजनकमिति भावः । कलौ तु पापसंकल्पादितो न दोष इत्युक्तं भागवते—ऽनानुद्वेष्टि कलिं सम्राट् सारज्ञ इव सारभुक् । कुशलान्याशु सिध्यन्ति नेतराणि कृतानि यत् ॥ ऽ सम्राट् परीक्षित् । सारमाह—कुशलानि पुण्यान्याशु संकल्पमात्रात्सिध्यन्ति । यथा मानसपूजा । इतराणि पापानि संकल्पमात्रान्न फलन्ति । यद्यतस्तानि कृतान्येव फलन्तीति तदर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्रिविधानामपि पापकर्मणामेवं राज्यकरणे प्रवृत्तिर्भविष्यतीति बोधयितुं  
+कर्मणां विभागमाह-- कायेनेति । कायेन यत्पापं कुरुते तज्जिह्वया अनृतं यत्  
+आह तच्च मनसा असम्प्रधार्य अनिश्चित्यैव यत्कुरुते दुर्मार्गे  
+धावतीत्यर्थः, तच्च पापमतः पातकं त्रिविधं मनोवाक्कायत्रितयसम्बन्धित्वात्  
+त्रिप्रकारकमेतेन सत्यप्रतिज्ञत्वत्यागपूर्वकैतद्राज्यकरणे  
+त्रिविधपापसम्बन्धे भविष्यतीति सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इदानीं वाचिकपापप्रसङ्गात् क्षात्त्रधर्मो नाश्रीयते इत्याशयेन पापभेदत्रैविध्यमुपन्यस्यतिकायेनेत्यादि। कायेन हत्यादिलक्षणं क्रियापापं कुरुते। परदाराद्यभिध्यानरूपं पापं मनसा सम्प्रधार्यतेसाध्यत इति यावत्। अनृतं जिह्वया साध्यते। उक्तरूपमिदं पातकं कर्म एवं त्रिविधं भवति ॥ २१ ॥
+
+अस्य पापस्य शरीरसाध्यत्वेऽपि कायिकवाचिकमानसिकसकलपापप्रसक्तिरित्याहकायेनेतिति।
+
+१सम्प्रधार्यं चङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1112,6 +1916,11 @@ Having first pondered it in the mind, one commits sin with the body (_kāyena ku
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Fortune and land and name and fame
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1159,6 +1968,34 @@ oblige the truth: truth should therefore be strictly observed!"
 
 Earth, fame, glory, and fortune seek out a truthful man (_bhūmiḥ kīrtir yaśo lakṣmīḥ puruṣaṃ prārthayanti hi_) and attend upon him even when he abides in heaven; therefore one should cleave to truth alone (_svarga-sthaṃ cānupaśyanti satyam eva bhajeta tat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ सत्यस्य सर्वार्थसाधनत्वमाह—भूमिरिति । प्रार्थयन्तीति । सत्यवन्तमिति शेषः । समनुवर्तन्ते इति । शिष्टा इति शेषः । यदेवं ततः सत्यमेव भजेदित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भूमिरिति । कीर्तिः वितरणजनिता प्रथा । यशः पौरुषनिबन्धनम् । पुरुषं  
+करणत्रयेण सत्यनिष्णातम् अनुपश्यन्ति अनुसृत्य पश्यन्ति, अनुबध्नन्तीति  
+यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भूमिरिति । भूम्यादयः सत्यविशिष्टं पुरुषं प्रार्थयन्ति  
+सत्यविशिष्टमित्यध्याहृतमतः सत्यं समनुवर्तन्ते सेवन्ते महान्त इति शेषः,  
+ततस्तस्माद्धेतोः सत्यमेव भजेत् सर्वो जन इति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ सत्यस्य सर्वार्थसाधनत्वोपदेशःभूमिरित्यादि। प्रार्थयन्तीति। सत्यवन्तमिति शेषः। यदेवं तत् सत्यमेव भजेत् ॥ २२ ॥
+
+कीर्तिःवितरणजनिता प्रथा। यशःपौरुषनिबन्धनम्। अनुपश्यन्तिअनुसृत्य पश्यन्तिअनुबध्नन्तीति यावत्गो।
+
+१स्वर्गस्थं चानुपश्यन्ति, स्वर्गस्थं चानुबध्नन्तिङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1168,6 +2005,14 @@ Earth, fame, glory, and fortune seek out a truthful man (_bhūmiḥ kīrtir yaś
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To man's best care have right and claim; 
+The good will aye to truth adhere,
+
+And its high laws must men revere. Base were the deed thy lips would teach,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1211,6 +2056,30 @@ uttered to me, are really unworthy."
 
 That which you have judged to be best would in truth be utterly ignoble (_śreṣṭhaṃ hy anāryam eva syād yad bhavān avadhārya mām_), when with specious words you say to me, ‘Do this auspicious thing!’ (_āha yukti-karair vākyair idaṃ bhadraṃ kuruṣva ha_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यद्भगवानवधार्य युक्तत्वेन निश्चित्य मां प्रति युक्तिरेव करः करणं येषां तैर्वाक्यैरिदं भद्रं राज्यं ह निश्चयेन कुरुष्व स्वीकुरुष्वेति श्रेष्ठं हि श्रेष्ठमिवाह तदनार्यमन्याय्यमेव स्याद्भवेत् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अवधार्य निश्चित्य । इदं भद्रं कुरुष्वेति भवान् युक्तिकरैर्वाक्यैर्मां यदाह तदकार्यमेव स्यात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+श्रेष्ठमिति । युक्तिकरैः शुष्कतर्कसम्पादितैर्वाक्यैर्भद्रं कल्याणकरमिदं  
+राज्यं त्वं कुरुष्व इति भवान् यच्छ्रेष्ठं वचो ऽवधार्य निश्चित्य मामाह  
+तदनार्यमेव स्यात्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एतावतोक्तं जाबालवचः पृष्ठीकारमुपसंहरतिश्रेष्ठमित्यादि। यत् भवान् मामवधार्यलक्षीकृत्य युक्तिकरैःयुक्त्यैव केवलं करणंसम्पादनं येषां तानि तथा, तादृशैर्वाक्यैःवचेर्ण्यत्, ततः कुत्ववृद्धी, वचनैः इदं भद्रं वाक्यस्वीकाररूपं कुरुष्वेति श्रेष्ठं हिश्रेष्ठमिवाह, इदम् अनार्यंअनार्यमेव स्यात्भवेत् ॥ २३ ॥
+
+श्रेष्ठमिति अवधार्यनिश्चित्य इदं भद्रं कुरुष्वेति भवान् युक्तिकरैः वाक्यैः यदाह तदनार्यमेव स्यात्गो। अवधार्ययुक्तत्वेन निश्चित्यति।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1220,6 +2089,11 @@ That which you have judged to be best would in truth be utterly ignoble (_śre�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Approved as best by subtle speech.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1262,6 +2136,33 @@ Bharata's words now, abandoning the father's words?"
 
 Having promised my father this residence in the forest (_kathaṃ hy ahaṃ pratijñāya vana-vāsam imaṃ gurau_), how can I do the word of Bharata, casting aside the word of my father (_bharatasya kariṣyāmi vaco hitvā guror vacaḥ_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनार्यत्वमेव दर्शयन् ऽराज्यं त्वं प्रतिगृह्णीष्व भरतेन प्रसादितःऽ इत्यस्योत्तरमाह—कथमिति । गुरोः पुरत इमं गुर्वाज्ञप्तं गुरोर्वचो हित्वेत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऽप्रत्यक्षं यत्तदातिष्ठ परोक्षं पृष्ठतः कुरुऽ इत्यन्तस्य  
+जाबालिवाक्यजातस्योत्तरमभिधाय ऽराज्यं त्वं प्रतिगृह्णीष्व भरतेन  
+प्रसादितःऽ इत्यस्याप्युत्तरमाह--कथमित्यादिना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनस्यानार्यत्वं द्योतयन्नाह-- कथमिति । गुरोः पितुः अग्रे वनवासं  
+प्रतिज्ञाय गुरोर्वचो हित्वा भरतस्य वचः कथं करिष्यामि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तदेव प्रकाश्यतेकथमित्यादि। गुरोः वनवासं, गुरोर्वच इत्यन्वयः ॥ २४ ॥
+
+गुरोःपितुः वनवासं प्रतिज्ञाय, तस्य गुरोः वचः हित्वा भरतस्य वचः कथं करिष्यामि।
+
+१गुरौङ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1279,6 +2180,19 @@ Recalling his firm pledge made in his father’s presence to Kaikeyī’s deligh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Shall I my plighted promise break,
+
+That I these woods my home would make?* 
+Shall I, as Bharat's words advise,
+
+My father's solemn charge despise? Firm stands the oath which then before
+
+My father's face I soothly swore, 
+Which Queen Kaikeyi's anxious ear
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1322,6 +2236,28 @@ too became rejoiced."
 
 A firm vow was pledged by me in the presence of my father (_sthirā mayā pratijñātā pratijñā guru-sannidhau_), and Queen Kaikeyī too rejoiced greatly at that time (_prahṛṣyamāṇā sā devī kaikeyī cābhavat tadā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कैकेयी चेति । एवं च तस्या हर्षदस्य पुनरहर्षदत्वमत्यन्तमबोर्देर्चितमिति भावः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वनवासत्यागस्यानौचित्यमेव द्रढयन्नाह-- स्थिरेति । गुरुसंनिधौ राजसमीपे  
+स्थिरा निश्चला
+
+प्रतिज्ञा मया प्रतिज्ञाता कृता तदा देवी कैकेयी प्रहृष्टमानसा अभवत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नाप्रहृष्टाप्रहृष्टेति यावत्, परिपालन इत्यर्थः ॥ २५ ॥
+
+मया स्थिरादृढा प्रतिज्ञा प्रतिज्ञाताकृता, पाकं पचतीतिवत्।
+
+१प्रहृष्यमाणाङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1331,6 +2267,11 @@ A firm vow was pledged by me in the presence of my father (_sthirā mayā pratij
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Bejoiced with highest joy to hear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1356,6 +2297,19 @@ _________________
 
 Dwelling thus in the forest, pure and regulated in my diet (_vana-vāsaṃ vasann evaṃ śucir niyata-bhojanaḥ_), gratifying the ancestors and the gods with pure roots, flowers, and fruits (_mūlaiḥ puṣpaiḥ phalaiḥ puṇyaiḥ pitṝn devāṃś ca tarpayan_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तर्पयन् । प्रतिज्ञां पालयिष्यामीति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वनवासमित्यादिश्लोकद्वयमेकं वाक्यम् । वनवासं वसन् कुर्वन्नित्यर्थः ।  
+नियतभोजनः नियतवन्याहारः । सन्तुष्टपञ्चवर्गः परितुष्टपञ्चेन्द्रियवर्गः ।  
+लोकयात्रां पितृवचनपरिपालनरूपलोकवर्त्तनम् । "गमने वर्तने यात्रा" इति  
+वैजयन्ती । अकुहः अकृत्रिमः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1365,6 +2319,21 @@ Dwelling thus in the forest, pure and regulated in my diet (_vana-vāsaṃ vasan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Still in the wood will I remain,
+
+With food prescribed my life sustain, 
+And please with fruit and roots and flowers
+
+Ancestral shades and heavenly powers. Here every sense contented, still
+
+Heeding the bounds of good and ill, 
+My settled course will I pursue,
+
+Firm in my faith and ever true. Here in this wild and far retreat
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1413,6 +2382,38 @@ done."
 
 with my five senses contented, I carry on my course of life (_santuṣṭa-pañca-vargo ’haṃ loka-yātrāṃ pravartaye_), free from guile, full of faith, and discerning what ought and ought not to be done (_akuhaḥ śraddadhānas san kāryākārya-vicakṣaṇaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संतुष्टपञ्चवर्गो मूलादिभिस्तुष्टपञ्चेन्द्रियवर्गः । लोकयात्रां पितृवचनपालनव्यवहारम् । प्रवाहये प्रवाहरूपेण प्रवर्तयामीत्यर्थः । अकुहोऽकपटशीलः । श्रद्दधान आस्तिकः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वनवासमिति । वनवासं वसन् कुर्वन् पित्रादींस्तर्पयन् श्रद्दधानश्च सन्  
+मूलादिभिर्नियतभोजनः अत एव सन्तुष्टपञ्चवर्गः सन्तुष्टः पञ्चवर्गः  
+पञ्चेन्द्रियगणो यस्य सः किञ्च सन्तुष्टेन सन्तोषेण पञ्चौ व्यक्तौ वर्गौ  
+सीतालक्ष्मणौ यस्य स शुचिः अकुहः कापट्यसंसर्गरहितः कार्याकार्यविचक्षणः  
+कर्तव्याकर्तव्यविषयकनिश्चयविशिष्टो ऽहं लोकयात्रां स्वजनमर्यादां प्रवाहये  
+निर्वाहयामि । श्लोकद्वयमेकान्वयि ॥ २।१०९।२६,२७ ॥
+
+ननु नित्यपुरुषाणां कर्मफलं संसर्गित्वाभावेन कर्मफलानां का गतिरित्यत आह--  
+कर्मेति । इमां कर्मभूमिं प्राप्य यच्छुभं कर्म तत्कर्तव्यं, कर्मणां  
+फलभागिनस्तु अग्न्यादयो भवन्तीति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सन्तुष्टपञ्चवर्गोऽहं लोकयात्रां प्रवाहये।
+
+अकुहः श्रद्धधानः सन् कार्याकार्यविचक्षणः ॥ २७ ॥
+
+पञ्चवर्गःपञ्चेन्द्रियवर्गः। लोकयात्रालोकसामान्यप्राप्ता यात्राव्यवहारःदेहरक्षेत्यर्थः। अकुहःअकुहबुद्धिः। श्रद्धधानःआस्तिक इति यावत् ॥ २७ ॥
+
+१पितृदेवांश्चङ।
+
+॥ २।१०९।२६,२७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1422,6 +2423,14 @@ with my five senses contented, I carry on my course of life (_santuṣṭa-pañc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Will I my noble task complete; 
+And Fire and Wind and *Moon shall be
+
+Partakers of its fruit with me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1470,6 +2479,28 @@ acts."
 
 Having attained this land of action, one must perform auspicious deeds (_karma-bhūmim imāṃ prāpya kartavyaṃ karma yac chubham_); for Agni, Vāyu, and Soma themselves are partakers of the fruits of actions (_agnir vāyuś ca somaś ca karmaṇāṃ phala-bhāginaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शुभकरणे हेतुः—अग्निरित्यादि । यच्छुभं कर्म कर्तव्यम् । तेषां शुभकर्मणां तत्तल्लोकप्राप्तिः फलमिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अष्टकोदाहरणेन वैदिककर्मणां निष्फलत्वं यदुक्तं तत्र  
+परिहारमाह--कर्मभूमिमित्यादिना । यत् शुभं कर्म तत् कर्त्तव्यम्, जनैरिति  
+शेषः । तत्र फलवदनुष्ठानं दर्शयति अग्निरित्यादि । कर्मणां  
+कर्मभूमिकृतस्वस्वकर्मणाम् । फलभागिनः अग्नित्वादिफलं प्राप्तवन्तः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कर्मभूमिमिमां प्राप्य स्थितेन मया यत् शुभं कर्म, तदेव कर्तव्यम्। कर्मणांस्वकृतपुण्यकर्मणां फलभागिनः अग्न्यादिपदं प्राप्येति शेषः। तथात्वं अग्निर्वा अकामयत। अन्नादो देवानां स्याम्ऽ इत्यादिश्रुतिप्रसिद्धम् ॥ २८ ॥
+
+अष्टकोदाहरणेन वैदिककर्मणां निष्फलत्वं यदुक्तं तत्र परिहारमाहकर्मभूमिमित्यादिना। यच्छुभं कर्म तत् कर्तव्यं, जनैरिति शेषः। तत्र फलवदनुष्ठानं दर्शयतिअग्निरित्यादि। कर्मणां कर्मभूमिकृतस्वस्वकर्मणां फलभागिनःअग्नित्वादिफल प्राप्तवन्तःगो।
+
+१गामिनःङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1479,6 +2510,19 @@ Having attained this land of action, one must perform auspicious deeds (_karma-b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A hundred offerings duly wrought
+
+His rank o'er Gods for Indra bought, 
+And mighty saints their heaven secured
+
+By torturing years on earth endured.' That scoffing plea the hero spurned,
+
+And thus he spake once more, 
+Chiding, the while his bosom burned,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1523,6 +2567,19 @@ Having practised severe austerities, the great sages went to heaven."
 
 Having performed a hundred sacrifices, the king of the gods went to the third heaven (_śataṃ kratūnām āhṛtya deva-rāṭ tridivaṅ gataḥ_); and having practiced fierce austerities, the great sages attained the celestial realm (_tapāṃsy ugrāṇi cāsthāya divaṃ yātā maharṣayaḥ_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्रतूनां शतम् आहृत्य कृत्वेत्यर्थः । प्रवासिनं प्रति  
+श्राद्धकरणविधेरभावात् विहितस्थले कुत्रापि न व्यभिचार इति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कर्मणां सफलत्वे शिष्टाचारं प्रमाणयन्नाह-- शतमिति । क्रतूनां यागानां  
+शतमाहृत्य कृत्वा देवराट् इन्द्रः सन् त्रिदिवं स्वर्गं गतः महर्षयः दिवं  
+प्राप्ताः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1542,6 +2599,12 @@ Incensed at Jābāli’s nihilistic reasoning, Rāma proclaims truth, dharma, co
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Jáváli's impious lore: 
+'Justice, and courage ne'er dismayed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1590,6 +2653,48 @@ terrible energy, without tolerating his words, spoke in reproach to him (as foll
 
 Unable to brook that reasoning of nihilistic speech which he had heard, the prince of fierce splendor spoke again to him, severely censuring his words (_amṛṣyamāṇaḥ punar ugra-tejā niśamya tan nāstika-vākya-hetum athābravīt taṃ nṛpates tanūjo vigarhamāṇo vacanāni tasya_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शतमिति । अनेन पूर्वोक्तं समर्थितम् । अतीतानागतहेन्द्रादीनां तत्तत्फलानुभवेन तत्तद्वेदभागप्रामाण्यं दर्शितं च ।
+
+नास्तिकवाक्यहेतुं नास्ति परलोक इति वचनोपपादकम् ऽयदि भुक्तमिहान्येनऽ इत्याद्युक्तशुष्कतर्करूपम् । अमृष्यमाणः । जाबालिमिति शेषः । तस्य जाबालेः । अनेन नास्तिकवृत्तयो ब्राह्मणा अपि राज्ञोऽवश्यं वाग्दण्डेन दण्ड्या इति सूचितम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अमृष्यमाण इति । नास्तिकवाक्यहेतुं ऽयदि भुक्तमिहान्येन देहमन्यस्य गच्छति  
+। दद्यात्प्रवसतः श्राद्धं न तत्पथ्यशनं भवेत् ॥ ऽ इत्यादि  
+नास्तिकवाक्यरूपतर्कं विगर्हमाणः मनसि विगर्हमाणः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अमृष्यमाण इति । उग्रतेजाः नृपतेस्तनूजो रामस्तं जाबालिनोक्तं  
+नास्तिकवाक्यहेतुं निशम्य तस्य वचनानि अमृष्यमाणः अत एव विगर्हमाणः  
+निन्दयन् सन् तं जाबालिं पुनरब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अमृष्यमाणः पुनरुग्रतेजसा
+
+निशम्य तन्नास्तिक १वाक्यहेतुम्।
+
+अथाब्रवीत्तं नृपतेस्तनूजः
+
+विगर्हमाणो वचनानि तस्य ॥ ३० ॥
+
+नास्तिकवाक्यहेतुंनास्ति परलोक इति वचनोपपादकं यदि भुक्तमिहान्येनऽ इत्याद्युक्तशुष्कतर्करूपमित्यर्थः, तममृष्यमाणः। तस्येति। जाबालस्येत्यर्थः ॥ ३० ॥
+
+भावफलाववक्षया देवराडिति निर्देशः। व्यासः वेदान् विभक्तवानितिवत्। वेदविभागकरणानन्तरं हि व्यासनामप्राप्तिः।
+
+१हेतुवाक्यम्ङ।
+
+विगर्हमाणःमनसि विगर्हमाणःगो।
+
+॥ २।१०९।२९,३० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1601,6 +2706,20 @@ Unable to brook that reasoning of nihilistic speech which he had heard, the prin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Pity for all distressed, 
+Truth, loving honour duly paid
+
+To Brahman, God, and guest-- 
+In these, the true and virtuous say,
+
+Should lives of men be passed: 
+They form the right and happy way
+
+That leads to heaven at last.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1640,6 +2759,22 @@ speech and worship of Brahmanas, gods and unexpected guests are the paths to hea
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Truth, righteousness, strenuous austerity, compassion toward all creatures, kindly speech (_satyaṃ ca dharmaṃ ca parākramaṃ ca bhūtānukampāṃ priya-vāditāñ ca_), and the honoring of Brāhmaṇas, gods, and guests—these the virtuous declare to be the path to heaven (_dvijāti-devātithi-pūjanaṃ ca panthānam āhus tridivasya santaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पराक्रमश्चान्द्रायणादि तपः । यत इमानि त्रिदिव-
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- सत्यमिति । सन्तः सत्यादीनि त्रिदिवस्य पन्थानमाहुः, एतेन  
+त्वदुक्तकर्मनिष्फलवादः सज्जनविरुद्ध इति सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सन्त आहुरिति। विशिष्य क्षत्त्रियस्येति द्रष्टव्यम् ॥ ३१ ॥
 </details>
 </details>
 
@@ -1702,6 +2837,54 @@ seeking to attain the highest realms."
 
 Therefore the wise Brāhmaṇas, rightly understanding this matter and recognizing that dharma has an unfailing fruit (_tenaivam ājñāya yathāvad artham ekodayaṃ sampratipadya viprāḥ_), vigilantly practice the entire dharma according to rule and aspire to the attainment of the higher worlds (_dharmaṃ carantaḥ sakalaṃ yathāvat kāṅkṣanti lokāgamam apramattāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राज्यपालनमेव किमिति नाभिनन्दयते तत्राह—क्षात्रमिति । धर्मसंहितं धर्मवत्प्रतिभासमानं वस्तुतोऽधर्मं क्षुद्रादिभिः सेवितमीदृशं क्षात्रधर्मं पित्राज्ञाभङ्गेन राज्यकरणरूपमहं त्यक्ष्ये । न तु न्याय्यं क्षात्रधर्ममिति भावः ।  
+स्य पन्थानमाहुः सन्तः ।  
+यतश्च तेन सद्द्वचनेनैवमर्थमेकोदयं मुख्यफलवन्तं यथावदाज्ञाय श्रुत्वा । संप्रतिपद्य श्रुत्यनुकूलतर्कैर्निर्णाय । तं धर्ममप्रमत्ताः सावधाना यथावच्चरन्तो लोकागमं तत्तल्लोकप्राप्तिं काङ्क्षन्ति ।  
+३३ ॥ बौद्धादयो राज्ञश्वोरवद्दण्ड्या इत्याह—यथा हीति । बुद्धो बुद्धमतानुसारी तथा चोरवद्दण्ड्य इति हि प्रसिद्धम् । नास्तिकं चार्वाकम् । तथागतं तत्सदृशं चोरवद्दण्ड्यं विद्धि । नास्तिकविशेषस्तथागतः । तमापि चोरवद्दण्ड्यमिति शेष इत्यन्ये । वेदप्रामाण्यापहर्तृत्वेन तेषामपि चोरत्वात् । हि निश्चयेन । तस्मात्प्रजानामनुग्रहाय राज्ञा चोरवदेव दण्डयितुं शक्यतमो यः स चोरवदेव दण्ड्यः । दण्डायोग्ये तु बुधो ब्राह्मणो नास्तिकेऽभिमुखो न स्यात् । तत्सम्भाषणादि न कुर्यादित्यर्थः । तुल्यन्यायाद्दण्डासमर्थो ब्राह्मणोऽपि तद्विमुखः स्यादिति सूचितम् ।  
+३४ ॥ अथ वेदोक्तधर्मे शिष्टाचारं प्रमाणयति—यतः । त्वत्तोऽन्ये इति शेषः । त्वदन्ये द्विजा जनाः । पूर्वतरे श्रेष्ठाः । आर्षमिदम् । ऽयदाऽ इति पाठे नाध्याहारापेक्षा । तस्यैव यत इत्यर्थकत्वात् । बहूनि शुभानि चक्रुः । इमं लोकं परं च लोकं छित्त्वा ऐहिकामुष्मिकफलकामनां त्यक्त्वापि वेदोक्तोऽयं धर्म इत्येतावत्तैव कर्माणि चक्रुरिति तात्पर्यम् । तस्माद्ये द्विजाः स्वस्ति अहिंसा सत्यादिकम्, कृतं तपोदानपरोपकारादि, हुतं यज्ञादि कुर्वते । वेदप्रामाण्यादेव ।  
+३५ ॥ तथा धर्मे रता निष्ठावन्तो ये ते प्रधानाः श्रेष्ठा मुनयो वसिष्ठाद्या ऋषयः पूज्या भवन्ति लोके । न त्वादृशा इत्यर्थः ।  
+३६ ॥ इति धिक्कृतो जाबालिः स्वविषयकोपशमनायाह—इतीति । पथ्यं परमार्थम् ।  
+३७ ॥ तदेवाह—नेति । किंच न परलोकादि नास्तीति न, किं त्वस्त्येव । कालं पारलौकिकव्यवहारकालम् । काले लौकिकव्यवहारकाले । एवं च सर्वमतज्ञेन कालविशेषेऽन्यथावाग्व्यवहारे-  
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्येऽयोध्याकाण्डे नवोत्तरशततमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेनेति । तेन हेतुना । विप्राः एवमर्थं यथावत् आज्ञाय ज्ञात्वा । एकोदयं  
+सम्प्रतिपद्य ऐककण्ठ्यं प्राप्य सकलं धर्मं स्वस्ववर्णाश्रमोचितधर्मम् ।  
+अप्रमत्ताः सावधानाः यथावच्चरन्तः अनुतिष्ठन्तः लोकागमं  
+स्वर्गादिलोकप्राप्तिं काङ्क्षन्तीति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऽप्रत्यक्षं यत्तदातिष्ठ परोक्षं पृष्ठतः कुरुऽ इत्येतस्य जाबालिवाक्यस्योत्तरमभिधाय ऽराज्यं त्वं प्रतिगृह्णीष्व भरतेन प्रसादितः ऽ इत्यस्योत्तरमाह कथमिति ॥ २।१०९।२४,२५ ॥
+
+वनवासमित्यादिश्लोकद्वयमेकं वाक्यम् । वसन् कुर्वन् । नियतभोजनः नियतवन्याहारः तेन सन्तुष्टपञ्चवर्गः सन्तुष्टेन्द्रियवर्गः । लोकयात्रां पितृवचनपरिपालनरूपलोकादिवर्तनं प्रवर्तये । अकुहः अकृत्रिमः अमायावी सन् ॥ २।१०९।२६,२७ ॥
+
+कर्मभूमिमित्यादिश्लोकद्वयमेकं वाक्यम् । यच्छुभं कर्म तत्कर्तव्यम्, जनैरिति शेषः । शुभकर्मकर्तव्यमित्यत्र हेतुमाहअग्निरित्यादिना । कर्मणां कर्मभूमौ कृतस्वस्वकर्मणां फलभागिनः अग्नित्वादिकं कर्मफलत्वेन प्राप्तवन्तः । अग्न्यादयस्तु जन्मान्तरे कर्मभूमौ शुभकर्म कृत्वा इदानीमग्नित्ववायुत्वसोमत्वादिकं प्राप्ताः, अतस्सर्वैरपि शुभकर्मैव कर्तव्यमिति भावः ॥ २।१०९।२८,२९ ॥
+
+अमृष्यमाण इति । नास्तिकवाक्यहेतुं ऽयदि भुक्तमिहान्येन देहमन्यस्य गच्छति । दद्यात्प्रवसतः श्राद्धं न तत्पथ्यशनं भवेत् " इत्यादि नास्तिकवाक्यरूपतर्कं विगर्हमाणः ॥ २।१०९।३०,३१ ॥
+
+तेनेति । येन त्रिदिवस्य पन्थानमाहुः तेन हेतुना विप्राः एवमर्थं यथावदाज्ञाय श्रुत्वा एकोदयं सम्प्रतिपद्य एकमुखं प्राप्य एकमनसो भूत्वा सकलं धर्मं स्ववर्णाश्रमोचितं धर्मम् । अप्रमत्ताः सावधानाः यथावच्चरन्तः अनुतिष्ठन्तः । लोकगमं परलोकप्राप्तिं कांक्षन्तीति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेनेति । तेन कर्मणां सफलत्वेन हेतुना अर्थं कर्मनिर्वाहकपदार्थं यथावत्  
+आज्ञाय एकोदयं परस्परं सम्मतिं सम्प्रतिपद्य प्राप्य सकलं साङ्गं धर्मं  
+यथावत् चरन्तः विप्राः लोकागमं स्वाभिमतलोकप्राप्ितं काङ्क्षन्ति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तेनेत्यादि। एवमुक्तरूपेण तेन पथैव एकोदयंमुख्यफलं यथावदर्थंपरमार्थं मोक्षरूपं पुरुषार्थं प्राप्यं आज्ञायज्ञात्वा तमेव धर्ममार्गं सम्प्रतिपद्यपरिगृह्य धर्मं चरन्तः अप्रमत्ता विप्राः सकलं यथावत्परमार्थं लोकागमंसालोक्यादिसायुज्यान्ताशेषमुक्तिप्राप्तिं काङ्क्षन्ति ॥ ३२ ॥
+
+तेन हेतुना विप्राः एवमर्थं यथावत् आज्ञायज्ञात्वा एकोदयं सम्प्रतिपद्यऐककण्ठ्यं प्राप्य सकल धर्मंस्वस्ववर्णाश्रमोचितधर्मं अप्रमत्ताःसावधानाः यथावत् चरन्तःअनुतिष्ठन्तः लोकागमंस्वर्गादिलोकप्राप्तिं काङ्क्षन्तिगो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1713,6 +2896,21 @@ Therefore the wise Brāhmaṇas, rightly understanding this matter and recognizi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+My father's thoughtless act I chide 
+That gave thee honoured place,
+
+Whose soul, from virtue turned aside, 
+Is faithless, dark, and base.
+
+We rank the Buddhist with the thief, 
+And all the impious crew
+
+Who share his sinful disbelief, 
+And hate the right and true.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1767,6 +2965,41 @@ misleading intelligence, a firm atheist fallen from the true path."
 
 I censure that act done by my father in taking into his service you of perverse intellect (_nindāmy ahaṃ karma pituḥ kṛtaṃ tad yas tvām agṛhṇād viṣama-stha-buddhim_), who go about with such a mindset—an utter heretic fallen away from the path of dharma (_buddhyānayaivaṃ-vidhayā carantaṃ sunāstikaṃ dharma-pathād apetam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निन्दामीति । विषमस्थबुद्धिम् अवैदिकमार्गनिष्णातबुद्धिम् । अनया बुद्ध्या  
+चरन्तं चार्वाकमतानुसारिणीं बुद्धिं परान् प्रत्युपदिश्याचरन्तमित्यर्थः ।  
+सुनास्तिकं परलोको नास्तीति बुद्धियुक्तम् । सुशब्देन वैदिकवत् स्थित्वा  
+चार्वाकमतप्रवर्त्तक इत्युच्यते । निन्दामि वैदिककर्मभ्यो बहिष्करोमि
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+निन्दामीति । विषमस्थबुद्धिम् अवैदिकमार्गनिष्णातबुद्धिम् । अनया बुद्ध्या चार्वाकमतानुसारिण्या बुद्ध्या
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निन्दामीति । विषमस्थबुद्धिं वेदविरुद्धविषयकनिश्चयवन्तमनया कर्मनिवारिकया  
+बुद्ध्या एवं चरन्तमत एव सुनास्तिकं परलोकाभावविषयकनिश्चयवन्तमत एव  
+धर्मपथादपेतं च्युतं त्वां मत्पिता यत् अगृह्णात् तत् पितुः कृतं कर्म  
+निन्दामि इदं न शोभनं कृतमिति वदामीत्यर्थः, एतेन यत्सम्बन्धादन्यस्य  
+निन्दा तस्य निन्देति किं
+
+वक्तव्यमिति काव्यार्थापत्तिरलङ्कारो व्यक्तः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विषमस्थबुद्धिंदुर्मार्गप्रतिष्ठितबुद्धिं त्वां अगृह्णात्याजकत्वेन पर्यगृह्णादिति यत्, तत् पितुः कर्म निन्दामि, अपि चार्यः परिगृहीतवानिति शोचामीत्यर्थः। विषमस्थबुद्धित्वमेव स्पष्टीक्रियतेबुध्येत्यादि। एवंविधयाऽनया बुध्या चरन्तं लोकनाशाय सञ्चरन्तं उच्यमानविशेषणं त्वां पर्यगृह्णादिति पूर्वेण सम्बन्धः ॥ ३३ ॥
+
+१यस्त्वा ङ।
+
+विषमस्थबुद्धिंअवैदिकमार्गनिष्णातबुद्धिं৷৷।निन्दामिवैदिककर्मभ्यो बहिष्करोमिगो। वस्तुतस्तुभवान्नात्र निन्द्यः, भवन्तं मन्त्रित्वे पुरोहितत्वे चागृह्णात् खलु दशरथः, तत्कर्मैव निन्द्यं इति नर्मोक्तिरियम्।
+
+२विषयङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1778,6 +3011,15 @@ I censure that act done by my father in taking into his service you of perverse 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Hence never should wise kings who seek 
+To rule their people well,
+
+Admit, before their face to speak, 
+The cursed infidel.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1842,6 +3084,39 @@ understand truth/God.
 
 For just as a thief is, even so is a Buddha; know that a Tathāgata here is a heretical nihilist (_yathā hi coraḥ sa tathā hi buddhas tathāgataṃ nāstikam atra viddhi_). Therefore a wise man should never turn his face toward a heretic, who is the most to be distrusted among all people (_tasmād dhi yaḥ śaṅkyatamaḥ prajānāṃ na nāstikenābhimukho budhaḥ syāt_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रत्यक्षैकप्रमाणवादी यदि कश्चिद्राज्ये स्यात् सोपि बहिष्करणीय  
+इत्याह--यथेत्यादिना । चोरो यथा निराकरणीयः सः वेदबाह्यत्वेन प्रसिद्धोपि ।  
+तथाहि तथैव । अत्र अस्मिन् लोके । नास्तिकं चार्वाकं तथागतं बुद्धतुल्यं  
+विद्धि तस्माद्यः प्रजानां शङ्क्यतमः अवैदिकत्वेन शङ्कनीयः । तेन नास्तिकेन  
+बुधो ऽभिमुखो न स्यात्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रत्यक्षैकप्रमाणवादी चार्वाकमतानुसारी जाबालिरिव प्रत्यक्षमात्रप्रमाणवादी बुद्धमतावलम्बी राज्ये यदि कश्चित्सम्भवेत्सोपि निराकरणीय इत्याहयथाहीति । चोरो यथा निराकरणीयः स वेदबाह्यत्वेन प्रसिद्धा बुद्धः तथैव निराकरणीयः । अत्र अस्मिंल्लोके नास्तीकं चार्वाकमपि तथागतं विद्धि बुद्धतुल्यं विद्धि, तस्मात्प्रजानां यः शङ्क्यतमः अवैदिकत्वेन परिहर्तव्यः । तेन नास्तिकेन बुधः अभिमुखो न स्यात् । शक्यतम इति पाठे बहिष्कर्तुं च योग्य इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यथेति । यथा चोरः तथैव बुद्धः चोरवत् बुद्धो दण्ड्य इत्यर्थः । अत्र  
+अस्मिन् चोरसादृश्ये विद्यमानं तथागतं लोकायतिकं नास्तिकं चार्वाकं च  
+विद्धि जानीहि एतावपि चोरवद्दड्यावित्यर्थः, तस्माद्धेतोः प्रजानां मध्ये  
+यः शक्यतमः दण्डदाने अत्यन्तं समर्थः स एव बुद्धः नास्तिकेन बौद्धादिना  
+अभिमुखः स्यात्, एतेन यो दण्डदाने असमर्थः स नास्तिकं दूरतः परिवर्जयेदिति  
+सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ अतिकोपात् नास्तिकोऽपि बौद्धवद्दण्डार्हो राज्य इत्याहयथा हीत्यादि। यथा हि चोरो दण्ड्यः प्रसिद्धः, बुद्धोऽपि तथा दण्ड्यः प्रसिद्धः। नास्तिकं चार्वाकमपि अत्रवेदमार्गविषये तथागतमेव विद्धि, तेनापि वेदप्रामाण्यं न स्वीक्रियते, तथा नास्तिकेनापीति। तस्माद्धितत एव हेतोः प्रजानां अनुग्रहाय राज्ञा चोरवदेव दण्डयितुं शक्यतमः, द्विजोऽपीति शेषः। ततश्च कथाऽपि खलु पापानाम् अलमश्रेयसे यतःऽ इति न्यायेन बुधःविद्वान् नास्तिकेनाभिमुखो न स्यात्। एवञ्च दण्डाशक्तैर्ब्राह्मणैः नास्तिकः सम्भाषणीयो न भवतीत्युक्तं भवति ॥ ३४ ॥
+
+यथा हि चोरः प्रजानां बाह्यं धनं अपहरति, तथा केवलबुद्धिवादरतोऽपि जनानाम् उत्तमसंस्कारादिरूपम् आन्तरं धनम् अपहरति। अतः तादृशः बुद्धिवादरतः शून्यवादी यावच्छक्ति दूरतः परिहरणीय इत्यर्थः। अधिकं रामायणभूमिकायां स्पष्टीभविष्यति।
+
+१सङ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1861,6 +3136,21 @@ Rāma cites the ancient sages who won both worlds through auspicious Vedic deeds
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But twice-born men in days gone by, 
+Of other sort than thou,
+
+Have wrought good deeds, whose glories high 
+Are fresh among us now:
+
+This world they conquered, nor in vain 
+They strove to win the skies:
+
+The twice-born hence pure lives maintain, 
+And fires of worship rise.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1916,6 +3206,51 @@ fire and practise noble deeds."
 
 Men more ancient and far nobler than you performed many auspicious deeds (_tvatto janāḥ pūrvatare varāś ca śubhāni karmāṇi bahūni cakruḥ_), winning forever both this world and the next; therefore Brāhmaṇas perform auspicious rites, fire-oblations, and pious works (_jitvā sademaṃ ca parañ ca lokaṃ tasmād dvijāḥ svasti hutaṃ kṛtaṃ ca_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऐहिकामुष्मिकफलसाधने धर्मशिष्टाचारं प्रमाणयति त्वत्त इत्यादिना । त्वत्तः  
+पूर्वतरे पुरातनाश्च वराश्च ज्ञानतः श्रेष्ठाश्च जनाः बहूनि शुभानि कर्माणि  
+चक्रुः । ते इमं परं च लोकं जित्वा सदा वर्त्तन्त इति शेषः ।
+
+सदावर्तमानत्वं च ग्रहनक्षत्रादिरूपेण दृश्यमानत्वात् । "सुकृतां वा एतानि  
+ज्योतिंषि यन्नक्षत्राणि" इति श्रुतेः । तस्मात्  
+कर्मानुष्ठानस्यैहिकामुष्मिकसकलफलसाधनत्वात् । द्विजाः स्वस्ति मङ्गलात्मकं  
+कर्म हुतं यज्ञादिकृतं च तपोदानादिकं च कुर्वन्तीति शेषः । एवं  
+प्रत्यक्षमेव न प्रमाणं तदतिरिक्तानां वेदानामपि प्रमाणत्वात् । तत्त्वं च  
+तेषां महाजनपरिग्रहात् । स चापौरुषेयत्वेन तच्चाविच्छिन्नसम्प्रदायत्वे  
+पथिकाशनत्वाभावस्तु अदर्शनादविहितत्वाच्चेत्युक्तम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऐहिकामुष्मिकफलसाधने धर्मे शिष्टाचारं प्रमाणयतित्वत्त इति । त्वत्तः पूर्वतरे पुरातनाः वराश्च ज्ञानतः श्रेष्ठजनाः बहूनि कर्माणि शुभानि कर्माणि चक्रुः । ते इमं च परलोकं च जित्वा सदा वर्तन्त इति शेषः । सदावर्तमानत्वं ग्रहनक्षत्रादिरूपेण दृश्यमानत्वात् कर्मानुष्ठानस्यैहिकामुष्मिकफलसाधनत्वात् । द्विजाः स्वस्ति मङ्गलात्मकं कर्म । हुतं यज्ञादिकम्, कृतं तपो दानादि च कुर्वन्तीति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कर्माचरणे शिष्टाचारं प्रमाणयन्नाह-- त्वत्त इति । त्वत्तः पूर्वतरे द्विजा  
+जनाः सर्वे द्विजा इत्यर्थः, शुभानि कर्माणि  
+चक्रुस्तस्मात्कर्माचरणस्यावश्यकत्वाद्धेतोः इमं परं च लोकं छित्त्वा  
+सर्वलोकविषकाभिलाषं त्यक्त्वेत्यर्थः, विद्यमानाः द्विजाः स्वस्तिकृतं  
+कल्याणोत्पादकं हुतं यागं चकारेण सत्यसम्भाषणादि च चक्रुः, एतेन  
+नास्तिकमतस्याधुनिकत्वं सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ सर्वात्मना तिरस्करोतित्वत्त इत्यादि। अन्य इत्यध्याहार्यः। त्वत्तोऽन्ये ये द्विजा जनाः पूर्वतरेपराः श्रेष्ठाः बहूनि शुभानि कर्माणि चक्रुः, त एते इमं च परं च लोकं छित्वा आसतआसेर्लङ्, स्थितवन्त इति यावत्। तस्मात् अद्यापि द्विजाः स्वस्तिअहिंसासत्यादिकं, हुतंयज्ञादिकं, कृतंपरोपकारादिलक्षणं धर्मं च कुर्वते, वेदप्रामाण्यात् ॥ ३५ ॥
+
+त्वत्तः पूर्वतरेपुरातनाश्च वराश्चज्ञानतपःश्रेष्ठाश्च जनाः बहूनि शुभानि कर्माणि चक्रुः। ते इमं परं च लोकं जित्वा सदा वर्तन्त इति शेषः। सदा वर्तमानत्वं च ग्रहनक्षत्रादिरूपेण दृश्यमानत्वात्, सुकृतां वा एतानि ज्योतींषि यन्नक्षत्राणिऽ इति श्रुतेः। तस्मात् कर्मानुष्ठानस्य ऐहिकामुष्मिकसकलफलसाधनत्वात् द्विजाः स्वस्तिमङ्गलात्मकं कर्म हुतंयज्ञादि कृतं चतपोदानादिकं च कुर्वन्तीति शेषःगो।
+
+१वृत्ताः पराःङ।
+
+२वराश्च ङ, जनाश्चच।
+
+इमं लोकं परं च लोकं छित्वाऐहिकामुष्मिकफलकामनां त्यक्त्वाऽपिति।
+
+३छित्वा सदेमंङ, जित्वा सदेमंङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1927,6 +3262,21 @@ Men more ancient and far nobler than you performed many auspicious deeds (_tvatt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Those who in virtue's path delight, 
+And with the virtuous live,--
+
+Whose flames of holy zeal are bright, 
+Whose hands are swift to give,
+
+Who injure none, and good and mild 
+In every grace excel,
+
+Whose lives by sin are undefiled, 
+We love and honour well.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1977,6 +3327,21 @@ honoured into the world."
 
 Devoted to dharma, associated with the virtuous, radiant with ascetic energy, preeminent in the virtue of liberality (_dharme ratāḥ sat-puruṣaiḥ sametās tejasvino dāna-guṇa-pradhānāḥ_), harmless toward all beings, and free from taint—such foremost sages are worthy of worship in the world (_ahiṃsakā vīta-malāś ca loke bhavanti pūjyā munayaḥ pradhānāḥ_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धर्मे इति । सत्पुरुषैः समेताः सहिताः तेजस्विनः दानगुणप्रधानाः  
+अतिदानशीलाः अहिंसकाः हिंसारहिता वीतमलाः मलसंसर्गरहिताः प्रधानाः  
+वसिष्ठादयो मुनयः लोके पूज्याः भवन्ति कर्माचरणस्य निरर्थकत्वे  
+कर्मप्रवर्तकमुनीनां वञ्चकत्वापत्त्या पूज्यत्वं न स्यादिति तात्पर्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यस्मादेवं तस्मात् धर्मरतत्वादिस्वभाववन्तः प्रधानाःश्रेष्ठा वसिष्ठाद्या मुनय एव लोके अस्मदादिभिः पूज्याः, न त्वादृशा इत्यर्थः ॥ ३६ ॥
+
+गुणङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1988,6 +3353,15 @@ Devoted to dharma, associated with the virtuous, radiant with ascetic energy, pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus Rama spoke in righteous rage 
+*J'av'ali's speech to chide,
+
+When thus again the virtuous sage 
+In truthful words replied:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2031,6 +3405,29 @@ truthful, which showed his belief in authority of Vedas, the other world and so 
 
 Unto the high-souled Rāma of unfailing courage, who was speaking these words in wrath (_iti bruvantaṃ vacanaṃ sa-roṣaṃ rāmaṃ mahātmānam adīna-sattvam_), the Brāhmaṇa spoke again a word that was true, orthodox, sincere, and full of conciliation (_uvāca tathyaṃ punar āstikaṃ ca satyaṃ vacaḥ sānunayaṃ ca vipraḥ_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति ब्रुवन्तं वचनं सरोषं रामं महात्मानमदीनसत्त्वम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । महात्मानं सर्वपूज्यस्वरूपमदीनसत्त्वं दैन्यसंसर्गशून्यमिति सरोषं  
+ब्रुवन्तं रामं सानुनयमनुनयसहितं पथ्यं लोकोपकारकं सत्यं  
+कापट्यरहितमास्तिकं वचः विप्रः पुनरुवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं धिक्कृतो जाबालिः स्वविषयं कोपं रामस्य शमयतिइति ब्रुवन्तमित्यादि। तथ्यंपरमार्थम्। विप्रःजाबालिः ॥ ३७ ॥
+
+१सदोषंच।
+
+तथ्यंयथार्थं, सत्यंसद्भ्यो हितम्गो।
+
+२पथ्यंच।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2042,6 +3439,27 @@ Unto the high-souled Rāma of unfailing courage, who was speaking these words in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'The atheist's lore I use no more, 
+Not mine his impious creed:
+
+His words and doctrine I abhor, 
+Assumed at time of need.
+
+E'en as I rose to speak with thee, 
+The fit occasion came
+
+That bade me use the atheist's plea 
+To turn thee from thine aim.
+
+The atheist creed I disavow, 
+Unsay the words of sin,
+
+And use the faithful's language now 
+Thy favour, Prince, to win.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2083,6 +3501,50 @@ comes, I will become again just a non-believer."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “I do not speak the doctrine of the nihilists, nor am I a nihilist, nor is it true that nothing exists hereafter (_na nāstikānāṃ vacanaṃ bravīmy ahaṃ na nāstiko ’haṃ na ca nāsti kiñcana_). Having regard to the occasion I became orthodox again, and when the occasion demands I would again speak as a nihilist (_samīkṣya kālaṃ punar āstiko ’bhavaṃ bhaveya kāle punar eva nāstikaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धर्मसङ्कटे प्राप्ते सर्वमतज्ञेन विदुषा यत्किञ्चिन्मतमवलम्ब्यापि तस्य  
+परिहरणीयत्वात् महतो राज्यस्यानायकत्वरूपसङ्कटपरिहाराय त्वां निवर्त्तयितुं  
+मया नास्तिकमतमुपन्यस्तम्, न त्वहं वस्तुतो नास्तिक इत्याह--नेत्यादिना ।  
+किञ्चन परलोकादिकं नास्तीति न, अस्त्येव । समीक्ष्य कालं पुनरास्तिको ऽभवं  
+यदा वादिनान्येन नास्तिकमतमवलम्ब्यते तं कालं समीक्ष्य अहं  
+पुनरास्तिकमतावलम्ब्यभवम् । अन्यैर्वादिभिर्नास्तिकमतमवलम्ब्य  
+कुतर्कोद्घाटने तदानीमहमेव त्वदुक्तरीत्या शतशस्तत्खण्डनमकार्षमित्यर्थः ।  
+तर्हीदनीं नास्तिकमतं कुतो ऽवलम्बितवानसीत्यत्राह--भवेय काले पुनरेव  
+नास्तिक इति । तादृशो ऽहमेव पुनः काले धर्मसङ्कटकाले नास्तिको भवेय,  
+धर्मसङ्कटकालप्रयुक्तो ऽयं मम नास्तिकवाद इत्यर्थः । भवेयेत्यनेन इतःपरमपि  
+कस्मिंश्चिद्धर्मसङ्कटकाले नास्तिकमतमवलम्बनीयमेव नच तावता वस्तुतो  
+नास्तिकत्वं मम भवेदिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+धर्मसङ्कटे प्राप्ते सर्वमतज्ञेन विदुषा यत्किञ्चिन्मतमवलम्ब्यापि तस्य परिहरणीयत्वात् महतो राज्यस्यानायकत्वरूपधर्मसङ्कटपरिहाराय त्वां निवर्तयितुं नास्तिकमतमुपन्यस्तम्, न त्वहं वस्तुतो नासितक इत्याह नेति । कञ्चन परलोकादिकम् नास्तीति न, अस्त्येव समीक्ष्य कालं पुनरास्तिको ऽभवम् । यदा वादिना नास्तिकमतमवलम्ब्यते तत्कालं समीक्ष्य पुनरास्तिको भवेयम् पुनः धर्मसङ्कटे काले नास्तिकः नास्तिकमतावलम्बी भवेयमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- नेति । अहं नास्तिकानां वचनं ब्रवीमि नास्तिको नाहं, तत्र  
+हेतुः यतः किञ्चन परलोकादिकं नास्तीति न सर्वमस्त्येवेत्यर्थः । इति कालं  
+महात्मोपदेशं पुनः पुनः समीक्ष्य विचार्य आस्तिको ऽभवम् । एतेन मयि  
+नास्तिकत्वप्राप्तिशङ्का न कर्तव्येति सूचितम् । ननु किमर्थं  
+नास्तिकवचनमुच्चारितवानित्यत आह-- काले अयोध्याकर्मकभवद्गमनार्थं नास्तिकः  
+नास्तिकवचनवक्ता भवेय
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नास्तिकानां वचनमहं न ब्रवीमि, निर्निमित्तमिति शेषः। न च नास्ति किञ्चनेति। मे प्रयोजनं नास्तिकवादेनेति शेषः। कथमेवं प्रत्यक्षापलाप इत्यत्राहसमीक्ष्येत्यादि। कालं समीक्ष्येति। पारलौकिकव्यवहारकालं समीक्ष्येत्यर्थः। काल इति। परलोकाविरोधिलौकिकव्यवहारप्रयोजनकाल इत्यर्थः ॥ ३८ ॥
+
+धर्मसङ्कटे प्राप्ते सर्वमतज्ञेन विदुषा यत्किञ्चिन्मतमवलम्ब्यापि तस्य परिहरणीयत्वात् महतो राज्यस्यानायकत्वरूपसङ्कटपरिहाराय त्वां निवर्तयितुं मया नास्तिकमुपन्यस्तं, न त्वहं वस्तुतो नास्तिक इत्याहन नास्तिकानामित्यादिना। किञ्चनपरलोकादिकं नास्तीति नअस्त्येव। समीक्ष्य कालं पुनरास्तिकोऽभवंयदा वादिनाऽन्येन नास्तिकमतमवलम्ब्यते तं कालं समीक्ष्य अहं पुनरास्तिकमतावलम्ब्यभवम्। अन्यैः वादिभिः नास्तिकमतमवलम्ब्य कुतर्कोद्घाटने तदानीमहमेव त्वदुक्तरीत्या शतशस्तत्खण्डनमकार्षमित्यर्थः। तर्हीदानीं नास्तिकमतं कुतोऽवलम्बितवानसीत्यत्राहभवेय काले पुनरेव नास्तिक इति। काले---- धर्मसङ्कटकालेगो।
+
+१न चास्तिकोऽहंङ।
+
+प्रमाणानुगुणत्वात् पुरुषव्यापारस्य तत्तत्प्रमाणप्रवृत्तिकालानुगुणं आस्तिकत्वनास्तिकत्वादिकं वर्तत
+
+एवेत्याशयः। अधिकं अन्यत्र ॥
 </details>
 </details>
 
@@ -2154,6 +3616,49 @@ spoken by me for your sake, to pacify you and to persuade you to return to Ayodh
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And this very occasion gently presented itself, whereby nihilistic speech was uttered by me (_sa cāpi kālo ’yam upāgataḥ śanair yathā mayā nāstika-vāg udīritā_); for the sake of turning you back, O Rāma, and for the purpose of propitiating you for Bharata’s sake was this spoken by me (_nivartanārthaṃ tava rāma kāraṇāt prasādanārthaṃ tu mayaitad īritam_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तादृशधर्मसङ्कटकाल एवायमित्याह--स चापोति । एवमपि परमवैदिकस्य तव न  
+युक्तमेतादृशं वचनमित्याशङ्क्याह--निवर्त्तनार्थमित्यादिना ।  
+निवर्त्तनार्थं तव निवृत्तिज्ञापनार्थं तव वेदमार्गादविचाल्यत्वस्य लोकानां  
+प्रकटीकरणार्थमित्यर्थः । कारणात् भरतकारणात् भरतमुखोल्लासाय तव  
+प्रसादनार्थं चेत्यर्थः
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये० श्रीमदयोध्याकाण्डे नवोत्तरशततमः सर्गः  
+॥ १०९ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे पीताम्बराख्याने  
+अयोध्याकाण्डव्याख्याने नवोत्तरशततमः सर्गः ॥ १०९ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स चेति । कारणात् तादृशकालगमनकारणात्
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायामयोध्याकाण्डव्याख्यायां नवोत्तरशततमः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह-- स इति । यतः सः अयोध्यागमनयोग्यः अयं काल उपागतः  
+प्राप्तः अतः कारणात् यत्नतः तव प्रसादनार्थं निवर्तनार्थं च ईरितं सकम्पं  
+नास्तिकवाक् शनैर्मयोदीरिता । एतदिति सामान्ये नपुंसकम्
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावयोध्याकाण्डे  
+नवोत्तरशततमः सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये अयोध्याकाण्डे नवोत्तरशततमः सर्गः
+
+स चापि काल इति। लौकिकव्यवहारप्रयोजन इत्यर्थः। किं तल्लौकिकं प्रयोजनमित्यत्र निवर्तनार्थमित्यादि। हे राम तव निवर्तनप्रयोजनमुद्दिश्य तस्य कारणात् तव प्रसादनार्थं च मयैतन्नास्तिकवचनमीरितमित्यर्थः। देव(४३)मानः (?) सर्गः ॥ ३९ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायाम् अयोध्याकाण्डे नवोत्तरशततमः सर्गः
+
+निवर्तनार्थंतव निवृत्तिज्ञापनार्थंतव वेदमार्गादविचाल्यत्वस्य लोकानां प्रकटीकरणार्थमित्यर्थः। कारणात्भरतकारणात्। भरतमुखोल्लासाय तव प्रसादनार्थं चेत्यर्थःगो। निवर्तनार्थं नास्तिक्यमुक्तम्। अद्य तु प्रसादनार्थं एतत् आस्तिक्यमुक्तमिति वा ॥
 </details>
 </details>
 

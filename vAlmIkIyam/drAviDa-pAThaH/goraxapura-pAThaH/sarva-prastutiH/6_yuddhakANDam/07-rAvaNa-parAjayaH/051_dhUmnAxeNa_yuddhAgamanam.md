@@ -88,6 +88,11 @@ arrested the attention of Ravana and his demons.
 
 Then Rāvaṇa, together with the rākṣasas, heard the tumultuous uproar (_tumulaṃ śabdam_) of those roaring monkeys of mighty energy (_mahaujasām_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ धूम्राक्षनिर्गम एफपञ्चाशे – तेषामित्यादि राक्षसैः सह शुश्रावेत्यन्वयः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -140,6 +145,11 @@ who surrounded him.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing that loud clamor with its resonant and deep rumble (_snigdha-gambhīra-nirghoṣam_), he then spoke these words in the midst of those ministers (_sacivānām_) of his:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्निग्धगम्भीरत्वेन दुःखमूलरोदनादिशब्दव्यावृत्तिः ।
 </details>
 </details>
 
@@ -212,6 +222,20 @@ itself.
 
 **4:** “—clearly (_suvyaktam_) there is great joy among them; of this there is no doubt. For indeed, by their mighty roars the salt ocean (_lavaṇārṇavaḥ_) has been agitated (_cukṣubhe_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथा । यस्मादित्यर्थः । एवमेषां नादः समुत्थितः ।
+
+तस्मादेषां महती प्रीतिर्जातेति मन्ये । तत्रैव युक्त्यन्तरम्—तथा हीति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथासावित्यादिसार्धश्लोक एकान्वयः ॥ यथा येन कारणेन । सुमहानादः समुत्थितः ततः एतेषां सुमहती प्रीतिः । अस्तीतिशेषः ॥ ३ ॥
+
+तथा हीत्यर्धम् ॥ तथा प्रसिद्धप्रकारः ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -263,6 +287,16 @@ great magnitude being heard by me, is begetting an apprehension in me."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Yet those two brothers Rāma and Lakṣmaṇa were bound with sharp arrows; therefore this tremendous roar arouses misgiving (_śaṅkāṃ janayatīva_) in me.”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शङ्कां बन्धमोक्षणशङ्कां जनयतीव जनयत्येव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तौ त्विति । तुशब्दश्चार्थः । तौ च बद्धौ नादश्च श्रूयते । स च प्रकृतविरुद्धो नादः । शङ्कां राजपुत्रयोः शरबन्धापगमशङ्कां । जनयतीव । इवशब्दः संभावनायाम् ॥ ५-६ ॥
 </details>
 </details>
 
@@ -376,6 +410,16 @@ monkeys coming for the their present grievous situation!'
 
 “Let it be ascertained (_jñāyatām_) at once what cause of joy (_harṣa-kāraṇam_) has arisen for all these forest-dwellers when a time of grief (_śokakāle_) had befallen them!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं हर्षकारणमुत्थितं तज्ज्ञायताम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उत्थितं हर्षकारणं ज्ञायतामित्यन्वयः ॥ ७–९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -406,6 +450,11 @@ monkeys coming for the their present grievous situation!'
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thus addressed, they climbed the rampart (_prākāram adhiruhya_) in great haste (_susambhrāntāḥ_) and beheld the army guarded by the high-souled Sugrīva;
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्राकारमधिरुह्येति । अनेनात्रावहारः सूचितः ।
 </details>
 </details>
 
@@ -458,6 +507,11 @@ it.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And [beholding] those two illustrious Rāghavas released from the most dreadful arrow-bond (_śarabandhena_) and risen up (_samutthitau_), all the rākṣasas sank into despondency (_viṣeduḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समुत्थितौ । दृष्ट्वेति शेषः ।
 </details>
 </details>
 
@@ -636,6 +690,11 @@ on the field of battle, as two strong elephants who have snapped their fetters."
 
 **13:** “—those two, equal in valor to lordly elephants (_gajendra-sama-vikramau_), are seen on the battlefield freed from the arrow-bond, like two elephants that have snapped their fetters (_pāśān iva gajau chittvā_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पाशानिति । पाशान् छित्त्वा स्थितौ गजाविव भासमानावित्यर्थः ॥ १३–१४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -757,6 +816,23 @@ serpents, bright as the sun, I perceive my entire army in jeopardy."
 
 **16:** “If my two enemies have been released after undergoing that missile-bond (_tad astra-bandham āsādya_), I behold this entire army of mine standing in mortal peril (_saṃśayastham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्याह—न चेति । अनुवेत्स्यसि । एतैः सर्वैः सहेति शेषः ।  
+५९ ॥ प्रदक्षिणं कृत्वेत्यनेन दिव्यदेवतावतारो राम इति सर्वान्प्राकृतकपीन्प्रत्यपि बोधितम् ।  
+६१ ॥ यथापुरं यथापूर्वम् ।  
+६४ ॥ निशीथे यथा घनानां नादस्तथा वानराणां नाद इत्यर्थः । अत्र स्थाने दिनद्वयं युद्धावहार इत्याभिप्रेत्यः ।  
+६५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे पञ्चाशः सर्गः ।  
+५० ॥ अथ श्रुतवानरनादेन रावणेन धूम्राक्षप्रेषणम्—तेषामिति । राक्षसैर्विभीषणादिभिः ।
+
+संशयस्थम् । इन्द्रजिद्वलमवष्टभ्य स्थितस्य मे एतद्वलस्य वैफल्यात्प्रायोऽस्माकमपजय इति मन्ये इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दत्तवरैः वरदत्तैः । प्रमथ्य बलात्कृत्य । बद्धौ अभूतामिति शेषः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -811,6 +887,11 @@ enemies, have now been rendered void indeed!"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Rendered fruitless (_niṣphalāḥ_) indeed are those arrows of fiery splendor (_pāvaka-tejasaḥ_), which had snatched away the very life (_jīvitam_) of my enemies in battle!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह - निष्फला इति । यैः शरैरिन्द्रजित्प्रयुक्तैः सङ्ग्रामे मम रिपूणां जीवितमादत्तं ते निष्फलाः संवृत्ताः खलु । तस्मात्संशयस्थमिदम् ।
 </details>
 </details>
 
@@ -925,6 +1006,11 @@ slay Rama, Lakshmana and his monkeys."
 
 “O you of dreadful valor (_bhīma-vikrama_), joined with a mighty force of rākṣasas, march forth (_niryāhi_) quickly to slay Rāma together with the monkeys!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्वं वधायाभिनिर्याहीत्यमङ्गलसूचकं वचः ॥ १९-२० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -976,6 +1062,11 @@ departed front her royal palace.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thus addressed by the wise lord of rākṣasas, Dhūmrākṣa circumambulated (_parikramya_) him and swiftly went forth from the royal palace (_nṛpālayāt_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिक्रम्य रावणं प्रदक्षिणीकृत्य ।
 </details>
 </details>
 
@@ -1029,6 +1120,16 @@ Having crossed that gate, he spoke to the General of the Forces as follows:
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Stepping out through that palace gate (_tad dvāram abhiniṣkramya_), he spoke to the commander-in-chief of the forces (_balādhyakṣam_): “Hasten the army quickly! What use is delay (_kiṃ cireṇa_) for one eager to fight (_yuyutsataḥ_)?”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तद्द्वारं रावणगृहद्वारमभिनिष्क्रम्य ततो निर्गम्य युयुत्सतः पुंसः किं चिरेण किं विलम्बेन । विलम्बो व्यर्थ इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्वारमभिनिष्क्रम्य द्वारान्निष्क्रम्य । युयुत्सतः ममेतिशेषः । किं चिरेण किं विलम्बेन ॥ २१ ॥
 </details>
 </details>
 
@@ -1086,6 +1187,11 @@ followed him, kept the army ready quickly, as per Ravana's command.
 
 Hearing Dhūmrākṣa’s words, the army commander, attended by the troops (_balānugaḥ_), urgently mobilized (_udyojayāmāsa_) the host by Rāvaṇa’s command.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रावणस्याज्ञया रावणाज्ञाकृतं धूम्राक्षवचनं श्रुत्वेत्यर्थः ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1137,6 +1243,18 @@ joyously surrounded Dhumraksha.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Those mighty night-stalkers of dreadful form, wearing bells (_baddha-ghaṇṭāḥ_), roared aloud in high spirits and surrounded Dhūmrākṣa—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बद्धघण्टाः । प्रासशक्त्यादिभिरिति शेषः ।
+
+गदादिभिरुपलक्षिताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बद्धघण्टाः शूरत्वज्ञापनाय कटिबद्धघण्टा इत्यर्थः । ते पूर्वोक्तसेनास्थाः । विविधेति । आयुधानि शूलादिभिन्नानि । अस्यार्धस्य पूर्वेणान्वयः ॥ २३ ॥
 </details>
 </details>
 
@@ -1215,6 +1333,11 @@ sallied forth with the noise of thunder.
 
 **25:** —and with iron-studded bludgeons (_parighaiḥ_), _bhindipāla_-slings, broad-headed _bhalla_-shafts, nooses (_pāśaiḥ_), and battle-axes (_paraśvadhaiḥ_), the dreadful rākṣasas marched forth roaring like thunderclouds (_jaladā yathā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गदाभिरित्यादि । गदा प्रसिद्धा । पट्टिशः दण्डविशेषः । परिघः भिन्दिपालः । भल्लः अयोमयः शरः । प्रासैः परश्वधैः । दिग्भ्यो जलदा इवेत्यन्वयः ॥ २४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1285,6 +1408,16 @@ tigers.
 **26:** Others, clad in armor (_kavacinaḥ_), [sallied forth] in chariots adorned with banners (_dhvajaiś ca samalaṃkṛtaiḥ_), and with donkeys of manifold faces (_kharaiś ca vividhānanaiḥ_) decked in golden trappings (_suvarṇa-jāla-vihitaiḥ_)—
 
 **27:** —and with exceedingly swift horses (_hayaiḥ parama-śīghraiḥ_) and elephants in rut (_madotkaṭaiḥ_), those tigers among night-stalkers (_nairṛta-vyāghrāḥ_) went forth, unassailable as tigers (_vyāghrā iva durāsadāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समलंकृतैरिति रथध्वजयोर्विशेषणम् । सुवर्णजालविहितैस्तेन विहितालंकारैः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्ये कवचिनः । ध्वजैः विविधाननैः खरैश्च समलङ्कृतैः स्थैर्निर्ययुः । अन्ये हयैः अन्ये गजैश्च निर्ययुरित्यन्वयः ॥ २५–२८ ॥
 </details>
 </details>
 
@@ -1394,6 +1527,11 @@ laughter, through the western gate where the army-chief Hanuman was stationed.
 
 Surrounded by rākṣasas, that Dhūmrākṣa of great valor marched forth laughing (_hasan vai_) through the western gate (_paścima-dvārāt_), where Hanūmān was stationed.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पश्चिमद्वारात् । यत्र द्वारे हनूमान्रोद्धकस्तस्मादेव पश्चिमद्वाराद्धनूमता योद्धुं निर्गतः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1456,6 +1594,11 @@ fearful appearance.
 
 As that most dreadful rākṣasa of terrible aspect (_bhīma-darśanam_) advanced, mounted upon his foremost of chariots yoked with donkeys and harsh-sounding (_khara-svanam_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शकुना दुःशकुनाः प्रत्येषेधयन् । मृत्युसूचनेनेति शेषः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1514,6 +1657,16 @@ of corpses clustered on the point of his standard.
 
 **32:** Clustering together (_grathitāḥ_) upon the tip of his banner (_dhvajāgre_), carrion-eating birds (_kuṇapāśanāḥ_) dropped down; and a huge, pallid headless trunk (_mahān śvetaḥ kabandhaḥ_), wet with blood, fell upon the ground.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ग्रथिता मालावत्परस्परसक्ताः । कुणपाशना गृध्राः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुणपाशनाः गृध्राः । प्रथिताः मिलिताः ॥ ३० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1563,6 +1716,11 @@ noise in Dhumraksha's vicinity and the sky rained down blood. The earth trembled
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Cast down before Dhūmrākṣa, it uttered discordant shrieks (_visvaraṃ cotsṛjan nādān_); the sky rained blood (_vavarṣa rudhiraṃ devaḥ_), and the earth shook (_saṃcacāla ca medinī_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धूम्राक्षस्य समीपे निपातितो निपतितः । कबन्ध इति शेषः ।
 </details>
 </details>
 
@@ -1618,6 +1776,16 @@ abundant darkness, did not dazzle.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 A wind blew contrariwise (_pratilomaṃ vavau vāyuḥ_) with a roar like a thunderbolt (_nirghāta-sama-niḥsvanaḥ_), and the quarters there, shrouded in masses of darkness (_timiraughāvṛtāḥ_), did not shine.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतिलोमं प्रतिकूलम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+देवः पर्जन्यः । प्रतिलोमं प्रतिकूलम् ॥ ३२–३४ ॥
 </details>
 </details>
 
@@ -1676,6 +1844,11 @@ Dhumraksha.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding those most dreadful portents (_utpātān_) that had appeared, bringing terror to the rākṣasas, Dhūmrākṣa became deeply disturbed (_vyathito &#x27;bhavat_), and all the rākṣasas marching in front of Dhūmrākṣa (_puraḥsarāḥ_) were bewildered (_mumuhuḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मुमुहुरित्यर्धम् ॥ पुरःसराः अग्रगाः ॥ ३५ ॥
 </details>
 </details>
 
@@ -1748,6 +1921,17 @@ resembling a flood, protected by the arms of Rama.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then that mighty and most dreadful warrior, surrounded by multitudinous night-stalkers and eager for battle (_raṇotsukaḥ_), advanced and beheld that vast monkey army guarded by Rāghava’s arm, resembling a mighty flood (_mahaugha-kalpām_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दत्तवरैर्वरै दत्ता दत्तवरास्तैः । चिरकालदुश्चरतपसा वरप्राप्तैरित्यर्थः । युधि प्रमथ्य बद्धावित्यन्वयः ।  
+अभिनिष्क्रम्य । पुरादिति शेषः । महौघः प्रलयसमुद्रस्तत्कल्पाम्
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभिनिष्क्रम्य पुरादिति शेषः । महौघकल्पां महानोघो अस्मिन्निति महौघः सागर ः तत्कल्पां । बहुवानरीं ङीबत्रार्षः । द्वितीयायां प्रातर्धूम्राक्षनिर्गमः ॥ ३६ ॥
 </details>
 </details>
 

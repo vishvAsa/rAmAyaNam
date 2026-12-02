@@ -81,6 +81,18 @@ Having relinquished Lakṣmaṇa (_visṛjya lakṣmaṇam_), Rāma, overwhelmed
 
 “Today I shall consecrate the dharma-loving Bharata in the kingdom (_adya rājye ’bhiṣekṣyāmi bharataṃ dharmavatsalam_) as the heroic lord of Ayodhyā (_ayodhyāyāḥ patiṃ vīram_), and thereafter I shall depart to the forest (_tato yāsyāmy ahaṃ vanam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भरतमयोध्यायाः पतिमभिषेक्ष्यामीति मनोरथं करोमि ततोऽहं वनं यास्यामि । महाप्रस्थानविधिनेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भरतमयोध्याधिपतिमभिषेक्ष्यामीति मनोरथं करोमि । ततो वनं यास्यामि । महाप्रस्थानविधिनेति शेषः ॥ २ ॥
+
+संभारानिति । भरताभिषेकार्थानित्यर्थः ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -142,6 +154,11 @@ Having relinquished Lakṣmaṇa (_visṛjya lakṣmaṇam_), Rāma, overwhelmed
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing those words spoken by Rāghava (_tac chrutvā rāghaveṇoktam_), all the subjects bowed deeply with their heads to the ground (_sarvāḥ prakṛtayo bhṛśaṃ mūrdhabhiḥ praṇatā bhūmau_) and became as though bereft of life (_gata-sattvā ivābhavan_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वाः प्रकृतयः सुमन्त्रादयः ॥ ४-५ ॥
 </details>
 </details>
 
@@ -207,6 +224,18 @@ And Bharata lost consciousness upon hearing Rāma’s speech (_bharataś ca visa
 
 “I swear by truth, O king (_satyenāhaṃ śape rājan_), not even in the heavenly world do I desire [bliss] (_svargaloke na caiva hi_), just as I do not desire this kingdom without you (_na kāmaye yathā rājyaṃ tvāṃ vinā_), O delight of the Raghus (_raghunandana_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वां विना यथा राज्यं च त्वदाज्ञया यथानुक्रमप्राप्तमयोध्याराज्यं न कामये, त्वां विना प्राप्येण स्वर्गभोगेन च न कामये । सुखभोगमिति शेषः । हे राजन्, इममर्थं सत्येन शपे ।
+
+तर्हि किं राज्यं शून्यमेवास्तु तत्राह—इमाविति । उत्तरेषूत्तरकोशलेषु ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वर्गलोके न चेत्यादि । हे रघुनन्दन त्वां विना प्राप्ये स्वर्गलोके न च कामये । सुखभोगमिति शेषः । तथा त्वां विना यथा राज्यं त्वदाज्ञया यथानुक्रमप्राप्तमयोध्याराज्यं न च कामये । हे राजन् इममर्थं सत्येन शपे ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -251,6 +280,11 @@ _________________
 
 “Consecrate these two, Kuśa and Lava, O king, O lord of men (_imau kuśa-lavau rājann abhiṣiñca narādhipa_)—the heroic Kuśa in Kosala (_kosaleṣu kuśaṃ vīram_) and likewise Lava in the northern [Kosalas] (_uttareṣu tathā lavam_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं भरत उक्त्वाऽनन्तरं कुशलवावभिषिञ्चेत्याह- इमौ कुशलवावित्यादि । उत्तरेष्विति । उत्तरकोसलेष्वित्यर्थः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -286,6 +320,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And let swift-paced messengers go to Śatrughna (_śatrughnasya tu gacchantu dūtās tvarita-vikramāḥ_) to announce without delay (_ākhyātu mā ciram_) this our departure for heaven (_idaṃ gamanam asmākaṃ svargāya_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इदमस्माकं प्रवर्तमानं गमनं गमनोद्योगं शत्रुघ्नस्य शीघ्रमाख्यातुं कथयितुं मा चिरमविलम्बं यथा भवति तथा दूता गच्छन्तु । आख्यातु मा चिरमित्यत्र तु मोऽनुस्वारलोप आर्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इदं अस्माकं प्रवर्तमानं स्वर्गाय गमनवृत्तान्तं शत्रुघ्नस्याख्यातुं दूता गच्छन्तु गत्वा चाख्यान्तु । मा चिरं विलम्बो मा भूत् । इदं गमनमस्माकं शीघ्रमाख्यान्तु मा चिरमिति च पाठः ॥ ८-१० ॥
 </details>
 </details>
 
@@ -352,6 +396,11 @@ _________________
 
 “Dear child Rāma, behold these subjects fallen upon the earth (_imāḥ paśya dharaṇīṃ prakṛtīr gatāḥ_)! Learning what they desire, do what is fitting (_jñātvaiṣām īpsitaṃ kāryam_), and do nothing displeasing to them (_mā caiṣāṃ vipriyaṃ kṛthāḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एषामीप्सितं ज्ञात्वा यत्कार्यं यत्करणार्हं तत्कर्तव्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -382,6 +431,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 At Vasiṣṭha’s word (_vasiṣṭhasya tu vākyena_), raising up the multitude of citizens (_utthāpya prakṛtī-janam_), Kākutstha spoke these words to them all (_sarvā vacanam abravīt_): “What may I do [for you] (_kiṃ karomi_)?”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रकृतीजनं । छान्दसो दीर्घः ॥ ११-१२ ॥
 </details>
 </details>
 
@@ -422,6 +476,19 @@ Declaring that their sole wish is to follow Rāma with their wives and children 
 
 Then all the subjects spoke these words to Rāma (_sarvāḥ prakṛtayo rāmaṃ vacanam abruvan_): “We shall follow you as you go (_gacchantam anugacchāmaḥ_), wherever you shall go, O Rāma (_yatra rāma gamiṣyasi_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वस्रोतांसि सर्वेन्द्रियद्वाराणि ।  
+१६ ॥ युक्तं योगयुक्तम् । अभ्यकिरन्नभिवृष्टवन्तः ।  
+१६ ॥ अदृश्यं योगबलादन्तर्धानमुपगतम्, यद्वा दृश्यं यथा तथा सशरीरं लक्ष्मणं प्रगृह्य शक्रस्त्रिदिवं संविवेश । अनेन मनुष्यशरीरसंस्थानमेव देवशरीरसंस्थानं प्राप्तम्, न तु पूर्वशरीरपरित्यागः शरीरान्तरपरिग्रहश्चेति सूचितम् । एतेन जन्मापि तथैवेति च सूचितम् ।  
+१७ ॥ चतुर्भागं चतुर्थं भागम् । अत्र कतकः—शेषसुपर्णविष्वक्सेनौः शेषशायी विष्णुः स्वमूर्त्या चतुर्भागवान् । तत्र शेषांशो लक्ष्मणः, गरुडांशो भरतः, विष्वक्सेनांशः शत्रुघ्न इति । इदं पाद्मविरुद्धम् । तत्र हि भरतशत्रुघ्नौ शङ्खचक्रांशावित्युक्तमिति प्राग्दर्शितम् । गरुडस्य स्वरूपेणैव रामसविधे आगमनमुक्तं युद्धकाण्डे तेन विरुद्धं च ।  
+१८ ॥ इति श्रीरामाभिरामे श्रीरामिये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे षडुत्तरशततमः सर्गः ।  
+१०६ ॥ अथ भरतवचनेन कुशलवयो राज्याभिषेकपूर्वं प्रस्थापनं शत्रुघ्नाय दूतप्रेषणं च—विसृज्येति ।  
+२ ॥ संभारान्भरताभिषेकार्थान् ।  
+१० ॥ प्रकृतीजनमित्यत्र दीर्घ आर्षः ।  
+११ ॥ हे राम, यत्र त्वं गमिष्यसि तत्र गच्छन्तं त्वामनुग-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -453,6 +520,11 @@ Then all the subjects spoke these words to Rāma (_sarvāḥ prakṛtayo rāma�
 
 “If you bear affection for the citizens (_paureṣu yadi te prītiḥ_), if your love is unsurpassed (_yadi sneho hy anuttamaḥ_), together with our sons and wives, O Kākutstha (_sa-putra-dārāḥ kākutstha_), let us walk together along the noble path (_samāgacchāma sat-patham_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सत्पथं ब्रह्मलोकमार्गं । त्वया गम्यमानमिति शेषः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -483,6 +555,11 @@ Then all the subjects spoke these words to Rāma (_sarvāḥ prakṛtayo rāma�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Whether to a penance-grove or an impassable wild (_tapovanaṃ vā durgaṃ vā_), to a river or to the ocean (_nadīm ambhonidhiṃ tathā_)—if we are not to be forsaken by you (_vayaṃ te yadi na tyājyāḥ_), lead us all, O Lord (_sarvān no naya īśvara_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वयं चेति । न त्याज्या अतः सर्वान्नय । तत्र हेतुः-ईश्वरेति ॥ १४-१५ ॥
 </details>
 </details>
 
@@ -572,6 +649,15 @@ _________________
 **17:** Having consecrated the heroic Kuśa in Kosala (_kosaleṣu kuśaṃ vīram_) and likewise Lava in the northern [Kosalas] (_uttareṣu tathā lavam_)—both those great-souled twins Kuśa and Lava (_mahātmānāv ubhau ... kuśīlavau_)—Rāma,
 
 **18:** the mighty-armed one, having seated his two consecrated sons upon his lap in the city (_abhiṣiktau sutāv aṅke pratiṣṭhāpya pure tataḥ_), embraced them (_pariṣvajya_) and kissed them on the crown of the head again and again (_mūrdhny upāghrāya cāsakṛt_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कृतान्तं च कर्तव्यतासिद्धान्तं च ॥ १६ ॥
+
+सुतावभिषिच्य प्रस्थापयामास ॥ १७ ॥
+
+पुरे अयोध्यायां स्वसमीपे कोसलद्वयराज्यार्थमभिषिक्तौ अङ्के प्रतिष्ठाप्य मूर्ध्न्यपाघ्राय परिष्वज्य स्थादिकं ददौ । रथानां त्वित्यादि । पुनर्दीयमानं राजौपवाह्यदिव्यरथादिविषयं अभिषिच्येत्युक्तार्थम् ॥ १८-२१ ॥
 </details>
 </details>
 
@@ -676,6 +762,11 @@ Rich in gems, rich in wealth, and surrounded by joyous and thriving subjects (_b
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having consecrated his two heroic sons (_abhiṣicya sutau vīrau_) and established them in their cities (_pratiṣṭhāpya pure tadā_), he then dispatched messengers (_dūtān sampreṣayāmāsa_) to the great-souled Śatrughna (_śatrughnāya mahātmane_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्य उत्तरकाण्डे सप्तोत्तरशततमः सर्गः ।
 </details>
 </details>
 

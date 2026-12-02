@@ -43,6 +43,21 @@ Girding on his golden-hilted sword, triple-curved bow, and twin quivers, Rāma p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Thus having warned his brother hold 
+He grasped his sword with * gold*
+
+And followed with the *** in went 
+His wr* *ght and *
+
+Then * 
+And *
+
+Soon * 
+The *
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा तु तं समादिश्य भ्रातरं रघुनन्दनः ।  
@@ -85,6 +100,25 @@ that way securely fastened his sword with golden handle to his waist. [3-44-1]
 
 Having thus instructed (_tathā tu samādiśya_) his brother, Rāma, the delight of the Raghus (_raghunandanaḥ_), of mighty splendour (_mahā-tejāḥ_), girded on his sword (_babandhāsim_) with its hilt of burnished gold (_jāmbūnadamaya-tsarum_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अजानन्निव यो मायामृगं कार्यान्तरैकदृक् । अनुसृत्य जघानाशु तं लीलामानुषं  
+भजे ॥ अथ मारीचवधः तथा त्वित्यादिना । त्सरुः खड्गमुष्टिः । "त्सरुः  
+खङ्गादिमुष्टिः स्यात्" इत्यमरः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तथेति । त्सरुः खड्गमुष्टिः । असिकण्ठ इति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लक्ष्मणाज्ञापनानन्तरकालिकं रामवृत्तान्तमाह--तथेत्यादिभिः । तथा  
+उक्तप्रकारेण भ्रतारं लक्ष्मणं समादिश्य आज्ञाप्य रघुनन्दनो रामः  
+जाम्बूनदमयः त्सरुः मुष्टिर्यस्मिंस्तमसिं खड्गं दधार
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -94,6 +128,12 @@ Having thus instructed (_tathā tu samādiśya_) his brother, Rāma, the delight
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A while with trembling heart he fled, 
+The * and showed his stately head.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -141,6 +181,46 @@ called kodanDa, and fastened two quivers and proceeded. [3-44-2]
 
 Then, taking up his triple-curved bow (_trivinataṃ cāpam_)—his own warrior&#x27;s ornament (_ātma-vibhūṣaṇam_)—and binding on his two quivers (_ābadhya ca kapālau dvau_), he of exalted valour (_udagra-vikramaḥ_) set forth.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मध्ये स्थलत्रये विनतं त्रिविनतम् । आत्मविभूषणम् । चापस्य वीरालंकारत्वात् । आत्मविभूषणमित्यनेनागस्त्यदत्तं वैष्णवामिति सूचितम् । कलापौ तूणीरौ ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+षतीत्यर्थः । अत्र सीताप्रार्थितमेव प्रधानप्रयोजनम्, अन्यदानुषङ्गिकमित्यर्थः ।  
+४७ ॥ अप्रमत्तेनेति । सीतया हेतुभूतया आश्रमस्थेन ते त्वया अप्रमत्तेन भाव्यम्, आश्रमस्थोऽप्रमत्तः सन् सीतारक्षणं कुर्वित्यर्थः । पृषतं मृगम् ।  
+४९ ॥ प्रदक्षिणेन अत्यन्तसमर्थेन । जटायुषेति सहार्थे तृतीया । "बृद्धो यूना" इति ज्ञापकात् । मैथिलीं परिगृह्य स्ववशीकृत्य सर्वतः शाङ्कित एव प्रतिक्षणमतिशङ्केचाप्रमत्तो भवेत्यन्वयः । अत्र पञ्चाशच्छ्लोकाः ।  
+५० ॥ इति श्रीगो० श्रीरामा० रत्नमे० आरण्यकाण्डव्याख्याने त्रिचत्वारिंशः सर्गः ।  
+अजानन्निव यो मायामृगं कार्यान्तरैकहक् । अनुसृत्य जघानाशु तं लीला मानुषं भजे ॥ अथ मारीचवधः—तथा त्वित्यादिना । त्सरुः खड्गमुष्टिः । "त्सरुः  
+किन्तु रक्षोमायैव यद्यपि तथापि मृगत्वचि गतस्पृहा गता प्राप्ता स्पृहा यस्याः ताम् । वैदेहीं पश्येत्यन्वयः । यद्वा पश्येति मृगत्वचि गतस्पृहां वैदेहीं पश्य अत एव प्रधानया त्वचा हेतुभूतया एष मृगो न भविष्यति, मरिष्यतीत्यर्थः । मृगत्वचि सीतेच्छाया विद्यमानत्वान्मृगं हत्वा त्वचमेवानयिष्यामीति भावः ।  
+४७ ॥ सीतया हेतुभूतया ते त्वया आश्रमस्थेनापि त्वया अप्रमत्तेन भाव्यम्, आश्रमेऽप्रमत्तः सन् सीताया रक्षणं कुर्वित्यर्थः । पृषतं चर्म आदायेत्यत्र सन्धय्माव आर्षः ।  
+४९ ॥ प्रदक्षिणेन प्रकर्षेण दक्षिणः समर्थः तेन पक्षिणा जटायुषा सह अनुकूलेनेति वा । प्रदक्षिणं सर्वत एव, सर्वदिग्वर्तिराक्षसादिभ्य इत्यर्थः । शाङ्कितस्सन् अप्रमत्तो भवेति शेषः ।  
+५० ॥ इति श्रीमहे० श्रीरामायणतत्त्व० आरण्यकाण्ड० त्रिचत्वारिंशः सर्गः ।  
+तथेति । त्सरुः खड्गमुष्टिः । असिकण्ठ इति यावत् ।  
+त्र्यवनतं त्रिषु स्थलेष्ववनतम्, शार्ङ्गमित्यर्थः । आत्मविभूषणम् आत्मालङ्कारम् । कलापौ द्वौ द्वौ तूणीरौ "कलापो भूषणे बर्हे तूणीरे संहतेपि च" इत्यमरः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्र्यवनतं त्रिषु स्थलेष्ववतम्, शार्ङ्गमित्यर्थः । आत्मविभूषणम्  
+आत्मालङ्कारम् । कलापौ द्वौ द्वौ तूणीरौ "कलापो भूषणे बर्हे तूणीरे संहते  
+ऽपि च" इत्यमरः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्र्यवनतं शार्ङ्गम् । आत्मविभूषणं चापस्य वीरालङ्कारत्वादिति भावः । कलापौ तूणीरे । उदग्रविक्रमः मृगजिघृक्षया त्वरितपदविन्यासः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः खड्गधारणानन्तरं त्रिविनतं त्रिषु स्थलेषु विनतम् अवनतं किंच  
+त्रयो ब्रह्मविष्णुमहेश्वराः विनताः नम्रीभूताः कृतप्रणामा इत्यर्थः यस्मै  
+तम् आत्मविभूषणं चापमादाय द्वौ कलापौ तूणीरे आबध्य उदग्रविक्रमः  
+महापराक्रमवान् रामो जगाम ऽकलापो भूषणे बर्हे तूणीरे संहते ऽपि चऽ इत्यमरः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -150,6 +230,18 @@ Then, taking up his triple-curved bow (_trivinataṃ cāpam_)—his own warrior&
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With sword and bow the chief pursued 
+Where'or the fleeing deer he viewed
+
+Sending* from dell* and lone recess 
+The splendid ** his loveliness
+
+Now full in view the creature stood 
+Now vanished in the depth of wood;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -200,6 +292,29 @@ firstly disappeared with securely grit sword and firmly handled bow. [3-44-3]
 
 Beholding that chief of kings (_rājendram_) rushing toward him (_āpatantam_), that king of forest beasts (_vanya-rājaḥ_) vanished out of fear (_babhūvāntarhitas trāsāt_), and then came back into view again (_punaḥ saṃdarśane &#x27;bhavat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वन्यराजो वन्यानां मृगाणां राजा । विचित्रमृगत्वात् । पुनः संदर्शने दृष्टिविषये ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वञ्चयानः व़ञ्चयमानः । अनित्यो मुमागमः । सन्दर्शने दृष्टिविषये अभवत्  
+स्थितः । बद्धेति । यतः यस्मिन् प्रदेशे मृगो वर्तते तत्र प्रदुद्राव
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सन्दर्शने ऽभवत् दृष्टिविषयो ऽभवत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । आपतन्तं राजेन्द्र राजराजं तं रामं वन्यराजः वन्येषु मृगेषु राजते  
+शोभते स मारीचः निरीक्ष्य त्रासात् रामभयात् अन्तर्हितो बभूव पुनः त्रासात्  
+रावणभयात् संदर्शने अभवत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -223,6 +338,21 @@ Appearing and vanishing like the autumn moon behind broken clouds, Mārīca lure
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now running with a languid flight, 
+Now like a meteor lost to sight.
+
+With trembling limbs away he sped; 
+Then like the moon with clouds o'erspread
+
+Gleamed for a moment bright between 
+The trees, and was again unseen
+
+Thus in the magic deer's disguise 
+Mancha lured him to the prize,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -287,6 +417,66 @@ those thickets, like the autumnal orb of the moon under the fly front of splinte
 
 **7:** Like the autumnal orb of the moon (_śāradaṃ candra-maṇḍalam_) veiled by broken clouds (_chinnābhrair iva saṃvītam_), in a moment it was seen close by (_muhūrtād eva dadṛśe_), and in the next it gleamed from afar (_muhur dūrāt prakāśate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रूपेण स्वरूपेणाग्रतो द्योतयन्तं द्योतमानमिव स्थितम् ।
+
+अतिवृत्तमतिक्रान्तम् । कदाचन लोभयानं हस्तप्राप्तमिव दृश्यमानम् ।
+
+शङ्कितम् । इषुपातादिति शेषः । वनोद्देशेषु क्वचिद्दृश्यमानं क्वचिददृश्यमानम् ।
+
+छिन्नाभ्रसंवीतचन्द्रसादृश्योपपादकमुत्तरार्धम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वश्चयानः वञ्चयमानः । अनित्यो मुमागमः । सन्दर्शने दृष्टिविषये अभवत् स्थितः । बद्धेति । यतः यस्मिन् प्रदेशे मृगो वर्तते तत्र प्रदुद्राव ।
+
+तमित्यादिश्लोकत्रयमेकं वाक्यम् । रूपेण कान्त्या । अग्रे द्योतमानमिव स्थितम् इषोः पातात् अतिवृत्तम् अतिक्रान्तं शाङ्कितमिवेत्यन्वयः । धनुष्पाणिं दृङ्खा शाङ्कितमिवेत्यनेन धनुष्पाणिदर्शनादन्यमृगाणामिवास्य शोको न भवतीतीवशब्दः प्रयुज्यते । यद्वा रामाद्भयं शङ्कमानं सन्तम् उत्पतन्तमिव स्थितं वस्तुतस्तत्राप्यदर्शनादिति भावः । लोभयानं हस्तप्राप्तमिव दृश्यमानमित्यर्थः । दृश्यमानमिति केषुचिद्दृश्यमानं केषुचिददृश्यम् अत एव छिन्नाभ्रैः संवीतं व्यातं चन्द्रमण्डलमिव स्थितम् । शारदमिति मेघशकलसंभावनार्थमुक्तम् ॥ ४-६ ॥
+
+बद्धादिमुष्टिः स्यात् " इत्यमरः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तमित्यादिश्लोकत्रयमेकं वाक्यम् । रूपेण कान्त्या । अग्रे द्योतमानमिव  
+स्थितम् इषोः पातात् अतिवृत्तम् अतिक्रान्तं शङ्कितमिवेत्यन्वयः ।  
+धनुष्पाणिं दृष्ट्वा शङ्कितमिवेत्यनेन धनुष्पाणिदर्शनादन्यमृगाणामिवास्य  
+शोको न भवतीतीवशब्दः प्रयुज्यते । यद्वा रामाद्भयं शङ्कमानं सन्तम्  
+उत्पतन्तमिव स्थितं वस्तुतस्तत्राप्यदर्शनादिति भावः । लोभयानं  
+हस्तप्राप्तमिव दृश्यमानमित्यर्थः । दृश्यमानमिति केषुचिद्दृश्यमानं  
+केषुचिददृश्यम् अत एव छिन्नाभ्रैः संवीतं व्याप्तं चन्द्रमण्डलमिव स्थितम्  
+। शारदमिति मेघशकलसम्भावनार्थमुक्तम्
+
+समीपे मुहूर्तात् मुरूर्तं ददृशे दूरात् दूरं मुहुः प्रकाशते अतः एवम्  
+उक्तरीत्या दर्शनादर्शनात् दर्शनादर्शनाभ्यां सुदूरमपाकर्षत आकृष्टवान् ॥  
+३।४४।७,८ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तं स्मेत्यादिश्लोकत्रयमेकं वाक्यम् । रूपेण स्वरूपेण । अग्रतः अग्रे द्योतमानमिव इषोः पातादतिवृत्तम् अतिक्रान्तम् । लोभयानं हस्तप्राप्तमिव दृश्यमानम् । इवशब्दस्य शङ्कितमित्यनेन सम्बन्धः । धनुष्पाणिं दृष्ट्वा अन्यमृगाणामिव अस्य शङ्का नास्तीति भावः
+
+अपाकर्षत उन्मादयामास बहुदूरधावनेन चित्तमोहं चकारेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बद्धेति । बद्धासिर्गृहीतखड्गो रामः धनुरादाय यतः यत्र मृगस्तं देशं  
+प्रदुद्राव अत एव रूपेण स्वस्वरूपकान्त्या अग्रतो द्योतयन्तमिव तं मृगं  
+पश्यति स्म
+
+अवेक्ष्येति । इषो बाणस्य पातात् पातशङ्कातः अतिवृत्तं भीतमित्यर्थः, अत एव  
+धावन्तं कदाचन रावणवचनस्मरणकाले लोभयानं हस्तग्रहणयोग्यतया दृश्यमानं मृगम्  
+अवेक्ष्यावेक्ष्यास्तीति शेषः
+
+शङ्कितमिति । शङ्कितं रामबाणपातसम्भावनया प्राप्तशङ्कम् अत एव  
+समुद्भ्रान्तं भीतम् अत एव अम्बरमाकाशमुत्पतन्तमुलङ्घयन्तमिव केषुचित्  
+वनोद्देशेषु दृश्यमानं केषुचिददृश्यं च अत एव छिन्नाभ्रैः अभ्रखण्डैः  
+संवीतमाच्छन्नं चन्द्रमण्डलमिव मुहूर्तादेव निकटे मुहुर्ददृशे  
+मुहूर्ताद्दूरात्प्रकाशते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -296,6 +486,15 @@ those thickets, like the autumnal orb of the moon under the fly front of splinte
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And seen a while, then lost to view, 
+Far from his cot the hero drew.
+
+Still by the flying game deceived 
+The hunter's heart was wroth and grieved,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -338,6 +537,18 @@ very far from his hermitage in this hide and seek game. [3-44-7b, 8]
 
 Simply by appearing and disappearing (_darśanādarśanenaiva_), that Mārīca, who had assumed the form of a deer (_mārīco mṛgatāṃ gataḥ_), drew Rāghava far away (_apākarṣata dūram_) from his hermitage.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दर्शनादर्शनेनेति द्वन्द्वैकवद्भावः । स मृगतां गतो मारीचः । अस्याश्रमस्य दूरं गत इत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दर्शनेति । मृगतां मृगत्वं गतः प्राप्तः स मारीचः दर्शनादर्शनेनैव अस्य  
+रामसंबन्धिनः आश्रमस्य सदूरं दूरत्वविशिष्टं यथा भवति तथा राघवं  
+राममपाकर्षत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -347,6 +558,12 @@ Simply by appearing and disappearing (_darśanādarśanenaiva_), that Mārīca, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And wearied with the fruitless chase 
+He stayed him in a shady place.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -394,6 +611,24 @@ and then verily tired as he is he stayed on a pasture taking shelter of a tree s
 
 Beguiled by it (_tena mohitaḥ_) and rendered helpless (_vivaśaḥ_), Kākutstha grew incensed (_āsīt kruddhaḥ_); then, thoroughly exhausted (_suśrāntaḥ_), he halted, seeking the shade upon a grassy meadow (_chāyām āśritya śādvale_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तेन दर्शनादर्शनेन विलोभ्य मोहयता मारीचेन मोहितो वञ्चितो विवशस्तत्त्वग्लोभपरवश इव सुतरां छायामाश्रित्यावतस्थे ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विवशः कुतूहलपरवशः । मोहितः वञ्चितः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आसीदिति । अविवशः क्रोधादिवशभिन्नः तेन मोहितः शब्दोच्चारणमात्रेणैव  
+हितकारी काकुत्स्थो रामः तेन क्रुद्धः क्रुद्धत्वेन प्रतीयमान आसीत् । अथ  
+अतः सुश्रान्तः दूरदेशमागमनेन सुश्रान्तत्वेन प्रतीयमानो रामः शाद्वले  
+घासविशिष्टदेशे छायाम् आश्रित्य अवतस्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -403,6 +638,21 @@ Beguiled by it (_tena mohitaḥ_) and rendered helpless (_vivaśaḥ_), Kākutst
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Again the river of the night 
+*ged the chieftain* full in sight,
+
+Slow moving in the coppice near, 
+Surrounded by the woodland deer
+
+Again the hunter sought the game 
+That seemed a while to court his aim:
+
+But seized again with sudden dread, 
+Beyond his sight the creature fled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -446,6 +696,22 @@ reappearing in his close-by, surrounded with other animals of the forest. [3-44-
 
 That night-stalker in the guise of a deer (_mṛga-rūpo niśācaraḥ_) drove him to distraction (_tam unmādayāmāsa_), and then reappeared not far off (_adūrāt pratyadṛśyata_), surrounded by other deer (_mṛgaiḥ parivṛto &#x27;nyaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उन्मादयामास बहूदूरधावनेन चित्तविभ्रमं चकार ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उन्मादयामासेति । उन्मादश्चित्तविभ्रमः, बहुदूराकर्षणेन चित्तमोहं चकारेत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । अन्यैः मृगैः परिवृतः मृगरूपः स निशाचरः अदूरात् प्रत्यदृश्यत अत  
+एव तं राममुन्मादयामास भ्रान्त्यनुकूलव्यापारं चकार
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -455,6 +721,12 @@ That night-stalker in the guise of a deer (_mṛga-rūpo niśācaraḥ_) drove h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Again the hero left the shade, 
+Again the deer before him strayed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -500,6 +772,12 @@ fear. [3-44-11]
 
 Seeing him desirous of capturing it (_grahītu-kāmaṃ dṛṣṭvā tam_), it bounded off once again (_punar evābhyadhāvata_), and in that very instant, out of terror (_saṃtrāsāt_), vanished once more (_punar antarhito &#x27;bhavat_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ग्रहीतुमिति । ग्रहीतुकामं तं रामं दृष्ट्वा अभ्यधावत संत्रासात्  
+ग्रहणभयात् क्षणादेव पुनरन्तर्हितो ऽभवत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -509,6 +787,21 @@ Seeing him desirous of capturing it (_grahītu-kāmaṃ dṛṣṭvā tam_), it 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With surer hope and stronger will 
+The hunter longed his prey to kill.
+
+Then as his soul impatient grew, 
+An arrow from his side he drew,
+
+Besplendent at the sunbeam's glow, 
+The crusher of the smitten foe,
+
+With skillful bead the mighty lord 
+Fixed well shaft and strained the cord.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -577,6 +870,18 @@ Fitting a blazing Brahmā-fashioned arrow to his bow, Rāma pierces the heart of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Upon the deer his eyes he bent, 
+And like a fiery ** went
+
+The arrow Brahma's self had framed, 
+Alive with sparks that hissed and flamed,
+
+Like Indra's flashing levin, true 
+To the false deer the missile flew
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] भूयस्तु शरमुद‍्धृत्य कुपितस्तत्र राघवः ।  
@@ -641,6 +946,25 @@ which is hissing like a snake. [3-44-13, 14, 15a]
 
 **14:** Fitting it to his mighty bow (_saṃdhāya sudṛḍhe cāpe_) and drawing it back with all his strength (_vikṛṣya balavat_), the mighty one (_balī_), aiming at that very deer (_tam eva mṛgam uddiśya_), [loosed that shaft] like a hissing serpent (_śvasantam iva pannagam_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भूयः कुपित इत्यन्वयः ।
+
+ब्रह्मविनिर्मितमस्त्रं ब्रह्मास्त्रं ब्रह्मदत्तबाणं च । मृगरूपसदृशरूपस्य मायाकृतरूपे यक्षवत्प्रविश्य स्थितस्य ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भूयः अत्यर्थं कुपितोऽभूत् ।
+
+सूर्येत्यादिश्लोकद्वयमेकं वाक्यम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भूयः अत्यर्थं कुपित इत्यन्वयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -650,6 +974,12 @@ which is hissing like a snake. [3-44-13, 14, 15a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Cleaving his flesh that wonderous dart 
+Stood quivering in Mancha's heart.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -694,6 +1024,33 @@ similar to a thunderbolt has severed the heart of Maareecha in the core of deer'
 
 [He] loosed (_mumoca_) that blazing, radiant missile (_jvalitaṃ dīptam astram_) fashioned by Brahmā (_brahma-vinirmitam_); and cleaving right through the body of the deer-shaped one (_śarīraṃ mṛga-rūpasya vinirbhidya_), that foremost of arrows (_śarottamaḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मारीचस्यैव हृदयम्,
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रथमं मृगरूपस्य शरीरं विनिर्भिद्य ततः मारीचस्य हृदयं तदन्तवर्तिस्वशरीरं बिभेद ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सदृशं मृगरूपस्येति पाठः । रूपमिति शेषः । मारीचस्य तदानीं रूपमन्यदीयम् । हृदयं तु स्वीयमेव । तथाचायमर्थः मृगरूपस्य सदृशं रूपं तस्यास्वकीयं रूपं भित्त्वा पश्चात्स्वकीयं हृदयं बिभेदेति भावः ॥ ३।४४।१५,१६ ॥
+
+तां मतिं रावणोक्तसीतालक्ष्णाह्वानोपायं स्मृत्वा केन मत्कृतोपायेनेति शेषः । सीता लक्ष्मणं प्रेषयेत् तां सीतां शून्ये रावणो हरेदिति दध्याविति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पुनरिति । ततः तस्मात् स्थानात् दूरात् दूरे विद्यमानात्  
+वृक्षखण्डात्पुनर्विनिःसृतं मृगं दृष्ट्वा हन्तुं कृतनिश्चयो राघवो रामः  
+सूर्यरश्मिप्रतीकाशं ज्वलन्तं पन्नगमिव ज्वलन्तं ब्रह्मविनिर्मितं ब्रह्मणा  
+सृष्टमस्त्रं शरमुद्धृत्य दृढे चापे संधाय विकृष्य च ज्वलितं तमेव  
+मृगमुद्दिश्य मुमोच, अत एव शरोत्तमः दीप्तं मृगरूपस्य मारीचस्य शरीरं  
+विनिर्भिद्य हृदयं बिभेद । सार्धश्लोकचतुष्टयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -703,6 +1060,12 @@ similar to a thunderbolt has severed the heart of Maareecha in the core of deer'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Scarce from the ground one foot he sprang, 
+Then stricken fell with deadly pang.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -750,6 +1113,28 @@ shriek, vaulted up to a height of palm-tree, and fell down onto the ground. [3-4
 
 Like a thunderbolt (_aśani-saṃnibhaḥ_), split open the very heart of Mārīca (_mārīcasyaiva hṛdayaṃ bibheda_)! Leaping up the height of a palmyra tree (_tāla-mātram athotplutya_), he fell down sorely stricken (_nyapatat sa bhṛśāturaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वोत्तमया न भविष्यति न जीविष्यति । अनेन जीवतो ग्रहणमसुशकमिति दर्शितम् । ते त्वया । सीतया सहेति शेषः । अनया प्रेरिते कर्तव्ये चेत्यप्यर्थः ।  
+४९ ॥ यावदिति । तावदप्रमत्तेन भाव्यमित्यन्वयः ।  
+५० ॥ प्रदक्षिणेन समर्थेन । सर्वतः सर्वदिग्वर्तिरक्षोसुरेभ्यः ।  
+५१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽरण्यकाण्डे त्रिचत्वारिंशः सर्गः ।  
+४३ ॥ त्सरुः खड्गमुष्टिः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तालमात्रं अपाकर्षत उन्मादयामास बहुदूरधावनेन चित्तमोहं चकरेत्यर्थः ॥ ७-११ ॥ भूयः अत्यर्थं कुपित इत्यन्वयः ॥ १२-१४ ॥ सहशं मृगरूपस्येति पाठः । रूपमिति शेषः । मारीचस्य तदानीं रूपमत्यद्भुतम् । हृदयं तु स्वीयमेव । तथाचायमर्थः-मृगरूपस्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तालेति । अथ बाणकर्तृकभेदानन्तरं तालमात्रमुत्प्लुत्य न्यपतत्
+
+व्यनददिति । अल्पजीवितः अत एव म्रियमाणो मारीचः भैरवं नादं धरण्यां व्यनदत्  
+कृत्रिमां तनुं जहौ च
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -768,6 +1153,21 @@ Recalling Rāvaṇa's counsel as he dies, Mārīca mimics Rāma's voice crying o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ha* **, as he pressed* the ground, 
+He gave a roar of awful sound
+
+And *e the wounded giant died 
+He threw his borrowed form aside
+
+Remembering still his lord's behest 
+He pondered in his heart how best
+
+Sítá's plight ** ** guard away, 
+And Ravan seize the helpless prey
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -832,6 +1232,20 @@ it is better to do as said by Ravana for the elimination of Ravana. So thought M
 
 **18:** Remembering those words [of Rāvaṇa] (_smṛtvā tad-vacanam_), the Rākṣasa pondered (_dadhyau_): “By what means might Sītā dispatch Lakṣmaṇa hither (_kena tu lakṣmaṇam iha prasthāpayet sītā_), so that Rāvaṇa may abduct her in the empty hermitage (_tāṃ śūnye rāvaṇo haret_)?”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+समीपे मुहूर्तात् मुहूर्तं दृश्यो दूरात् दूरं मुहुः प्रकाशते अतः एवम् उक्त्वरीत्या दर्शनादर्शनात् दर्शनादर्शनाभ्यां सुदूरमपाकर्षत आकृष्टवान् ।  
+सीता केनोपायेन लक्ष्मणमिह प्रस्थापयेत् केनोपायेन रावणस्तां हरेदिति दध्यौ चिन्तयामास ।  
+तां मतिं रावणोक्तसीतालक्ष्मणाह्वानोपायं स्मृत्वा केन मत्कृतोपायेनेति शेषः । सीता लक्ष्मणं प्रेषयेत् तां सीतां शून्ये रावणो हरेदिति दध्याविति योजना ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्मृत्वेति । रक्षो मारीचः तत् रावणोक्तं वचनं स्मृत्वा केन  
+कीदृशानुकृतशब्देन सीता लक्ष्मणमिह प्रस्थापयेत् तां सीतां शून्ये रावणो  
+हरेत् इति दध्यौ चिन्तनपूर्वकनिश्चयं चकार
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -841,6 +1255,11 @@ it is better to do as said by Ravana for the elimination of Ravana. So thought M
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The monster knew the time was nigh. And called aloud with eager cry,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -888,6 +1307,17 @@ also thus 'ha Lakshmana...' [3-44-19]
 
 Recognizing that the opportune moment had arrived (_prāpta-kālam ājñāya_), he then uttered a cry (_cakāra ca tataḥ svanam_) mimicking the very voice of Rāghava (_sadṛśaṃ rāghavasyaiva_): “Ah, Sītā! Ah, Lakṣmaṇa!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । प्राप्तकालं कालप्राप्तं कालोचितमर्थम् । आज्ञाय निश्चित्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स मारीचः प्राप्तकालमाज्ञाय ज्ञात्वा हा सीते हा लक्ष्मणेति च  
+राघवस्य सदृशमेव स्वनं चकार
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -897,6 +1327,18 @@ Recognizing that the opportune moment had arrived (_prāpta-kālam ājñāya_), 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Hi*, Sítá, Lakshman* and the tone 
+He borrowed was like Ráma's own
+
+So by that matchless arrow cleft, 
+The deer's bright form Márícha left,
+
+Resumed his giant shape and size 
+And closed in death his languid eyes
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -959,6 +1401,13 @@ or form. This is how he abducts Seetha changing his semblances instantaneously.
 
 Pierced to the vitals (_marmaṇi nirviddham_) by that peerless arrow (_tena śareṇānupamena_), having abandoned that deer-form (_mṛga-rūpaṃ tu tat tyaktvā_), he resumed his Rākṣasa form (_rākṣasaṃ rūpam āsthitaḥ_)—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेनेति । अनुपमेन शरेण तेन रामेण मर्मणि निर्विद्धमत एव मृगरूपं त्यक्त्वा  
+राक्षसं रूपमास्थिते मारीचः जीवितं त्यजन् सन् सुमहाकायं चक्रे ।  
+सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -970,6 +1419,18 @@ Pierced to the vitals (_marmaṇi nirviddham_) by that peerless arrow (_tena śa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When Ráma saw his awful foe 
+Gasp, smeared with blood, in deadly throe,
+
+His anxious thoughts to Sítá sped, 
+And the wise words that Lakshman said,
+
+That this was false Márícha's art, 
+Returned again upon his heart.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1026,6 +1487,12 @@ Seetha reminiscing Lakshmana's words. [3-44-21b, 22]
 
 **22:** His limbs drenched in blood (_rudhira-siktāṅgam_) and writhing upon the surface of the earth (_ceṣṭamānaṃ mahī-tale_), Rāma turned in thought to Sītā (_jagāma manasā sītām_), recalling the words of Lakṣmaṇa (_lakṣmaṇasya vacaḥ smaran_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । भूमौ पतितं रुधिरसिक्ताङ्गं महीतले चेष्टमानं तं राक्षसं दृष्ट्वा  
+लक्ष्मणस्य वचः स्मरन् सन् रामो मनसा सीतां जगाम । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1043,6 +1510,12 @@ Realizing that Lakṣmaṇa's warning has come true and dreading the effect of M
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He knew the foe he triumphed o'er 
+The name of great Márícha bore.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1087,6 +1560,26 @@ indeed happened in that way alone, and the one whom I have killed now is none ot
 
 “[That] ‘this is an illusion of Mārīca (_mārīcasya tu māyaiṣā_)’ was foretold by Lakṣmaṇa (_pūrvoktaṃ lakṣmaṇena tu_), and so indeed has it come to pass today (_tat tathā hy abhavac cādya_): this Mārīca has been slain by me!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मारीचस्यैवेति । मायैषेत्यत्र इतिकरणं बोध्यम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मारीचस्यैषा मायेति लक्ष्मणेन पूर्वं यदुक्तं तत्तथैवाभवत् । कुतः? मारीच एव मया हतः ॥ ३।४४।२३,२४ ॥
+
+हृष्टतनूरुहः त्रासाद्रोमाञ्चिततनुरभवदिति शेषः ॥ ३।४४।२५,२६ ॥
+
+जनस्थानमभिमुखः जनस्थानमध्यवर्तिनिजाश्रममुद्दिश्येत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लक्ष्मणवच एवाह--मारीचस्येति । एषा मारीचस्य माया या लक्ष्मणेन पूर्वोक्ता  
+तत्तथैव अभवत् अत एव मया मारीचो हतः तदिति सामान्ये नपुंसकम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1097,6 +1590,15 @@ indeed happened in that way alone, and the one whom I have killed now is none ot
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'The fiend,' he pondered, 'ere has died, 
+'Ho Lakshman! ho, my Sítá!' cried
+
+Ah, if that cry has reached her ear, 
+How dire must be my darling's fear!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1120,6 +1622,19 @@ indeed happened in that way alone, and the one whom I have killed now is none ot
 
 “Having cried out in a loud voice (_ākruśya tu mahā-svanam_), ‘Ah, Sītā! Ah, Lakṣmaṇa!’, this Rākṣasa has died (_mamāra rākṣasaḥ so &#x27;yam_); having heard it, how will Sītā fare (_śrutvā sītā kathaṃ bhavet_)?”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हा सीत इत्यादि । हृष्टतनूरुहः भयात्पुलकितः, अभूदिति सदृशं रूपं तस्यास्वकीयं रूपं भित्त्वा पश्चात्स्वकीयं हृदयं विभेदेति भावः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हेति । हा सीते इत्यादिमहास्वनमाक्रुश्य सो ऽयं राक्षसो ममार । श्रुत्वा  
+मारीचोक्तमिति शेषः, सीता महाबाहुर्लक्ष्मणश्च कथं भवेत् तिष्ठेत्  
+कामवस्थां च गमिष्यति इति संचिन्त्य धर्मात्मा रामः हृष्टतनूरुहः  
+स्नेहात्पुलकितगात्रो ऽभवदिति शेषः । श्लोकद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1130,6 +1645,21 @@ indeed happened in that way alone, and the one whom I have killed now is none ot
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Lakshman of the mighty arm, 
+What thinks he in his wild alarm?
+
+As thus he thought in sad surmise, 
+Each startled hair began to rise,
+
+And when he saw the giant slain 
+And thought upon that cry again,
+
+His spirit sank and terror pressed 
+Full sorely on the hero's breast
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1191,6 +1721,27 @@ Rama is ensorcelled with a frantic fear caused by his own gloom. [3-44-26]
 
 **26:** There, having slain that Rākṣasa in the guise of a deer (_rākṣasaṃ mṛga-rūpaṃ taṃ hatvā_) and having heard his cry (_śrutvā ca tat-svanam_), a sharp fear born of dejection (_bhayaṃ tīvram viṣādajam_) entered into Rāma.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हृष्टतनूरुहः त्रासाद्रोमाञ्चिततनुरभव
+
+तालप्रमाणम् । "प्रमाणे द्वयसच्" इत्यादिना प्रमाणे मात्रच् ।  
+१७ ॥ स इति । प्रातःकालं कालप्राप्तं कालोचितमर्थम् । आज्ञाय निश्चित्य ॥ १८-२२ ॥ मारीचस्यैवेति । मायैषेत्यत्र इतिकरणं बोध्यम् ।  
+१७ ॥ टी०—तां मतिं विश्वामित्रयागे रामकृतवैरबुद्धिं स्मृत्वा वा ।  
+१७ ॥ स इति । राघवस्य सदृशं रामकण्ठ ध्वनिसदृशम् ॥ १८-२२ ॥ मारीचस्यैषा मायेति लक्ष्मणेन पूर्वं यदुक्तं तत्तथैवाभवत । कुतः ? मारीच एव मया हतः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्रेति । विषादजं विषादोत्थम्, विषादो भविष्यतीत्युत्पन्नम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्रेति । मृगरूपं राक्षसं हत्वा तत्स्वनं च श्रुत्वा विद्यमानं रामं  
+विषादजं सीतावियोगजनितं तीव्रं भयमाविवेश
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1200,6 +1751,14 @@ Rama is ensorcelled with a frantic fear caused by his own gloom. [3-44-26]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Another deer he chased and struck. He bore away the the fallen puck,
+
+To Janasthán then turned his face 
+And hastened to his dwelling place.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1253,6 +1812,33 @@ himself towards Janasthaana. [3-44-27]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having slain another spotted antelope (_nihatya pṛṣataṃ cānyam_) and taken its flesh (_māṃsam ādāya_), Rāghava then hastened back (_tvaramāṇaḥ sasāra_) toward Janasthāna (_janasthānam abhimukham_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमदारण्यकाण्डे  
+चतुश्चत्वारिंशः सर्गः ॥ ४४ ॥
+
+राक्षसमित्यादि । हत्वा मरणानुकूलव्यापारं कृत्वा ततस्तदुक्तं स्वरं  
+श्रुत्वा त्वरमाणो रामः जनस्थानं जनस्थानस्थस्वाश्रममुद्दिश्याभिमुखः सन्  
+ससार ययौ । अत्र सार्धसप्तविंशतिश्लोकाः
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे रत्नमेखलाख्याने  
+आरण्यकाण्डव्याख्याने चतुश्चत्वारिंशः सर्गः ॥ ४४ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायामारण्यकाण्डव्याख्यायां चतुश्चत्वारिंशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निहत्येति । अन्यं लोकविलक्षणं मृगं मारीचं हत्वा मांसं  
+तापसोपभोग्यफलादिकमादाय त्वरमाणः सन् अभिमुखं जनस्थानं ससार जगाम
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावारण्यकाण्डे  
+चतुश्चत्वारिंशः सर्गः
 </details>
 </details>
 

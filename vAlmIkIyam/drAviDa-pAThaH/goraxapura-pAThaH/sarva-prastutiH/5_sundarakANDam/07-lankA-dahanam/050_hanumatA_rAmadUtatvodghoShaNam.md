@@ -90,6 +90,14 @@ in front of him, was affected with violent anger, having his mind seized with su
 
 Beholding that tawny-eyed one (_piṅgākṣam_) standing before him (_purataḥ sthitam_), the mighty-armed Rāvaṇa, the make-wailer of the worlds (_lokarāvaṇaḥ_), was seized by great wrath (_roṣeṇa mahatā”viṣṭaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हनुमद्दर्शनानन्तरकालिकं रावणवृत्तान्तमाह तमित्यादिभिः । पिङ्गे अक्षिणी  
+यस्य तं पुरतः स्थितं हनूमन्तम् उद्वीक्ष्य शङ्काहतात्मा  
+शङ्काव्याप्तचित्तः स प्रसिद्धो रावणः दध्यौ चिन्तयामास । सार्धश्लोक  
+एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -101,6 +109,24 @@ Beholding that tawny-eyed one (_piṅgākṣam_) standing before him (_purataḥ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then fierce the giant's fury blazed 
+As on Hanúmán's form he gazed,
+
+And shaken by each wild surmise 
+He spake aloud with flashing eyes:
+
+'Can this be Nandi standing here, 
+The mighty one whom all revere?
+
+Who once on high Kailása's hill 
+Pronounced the curse that haunts me still?
+
+Or is the woodland creature one 
+Of Asur race, or Bali's son?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -157,6 +183,35 @@ of Siva) which cursed me long ago and came here now in this form or whether he i
 
 **3:** “By whom I was cursed (_yena śapto&#x27;smi_) of old on Mount Kailāsa when he was mocked by me (_mayā prahasite purā_)? Or could this one in monkey-form (_vānaramūrtiḥ_) be Bāṇa the _asura_ (_bāṇo&#x27;pi vāsuraḥ_)?”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तेजसावृतं, दृष्टेति शेषः । शाङ्काहतात्मेत्युक्ता शाङ्कामेवाह-नन्दी वानरमुख्य एषः प्रमथगणाधिपः ।
+
+बाणः महाबलिसुतः । अनेन तेनापि किञ्चित् भवेक्षत न तु रक्षः कृतपीडामित्यर्थः ॥ १५-१७ ॥ अयमधर्मः रावणकृतोऽधर्मः न स्यादि अयं राक्षसेश्वरः बलवान् स्यात् सशक्रस्य सुरलोकस्य रक्षितापि स्यादिति सम्बन्धः ।  
+यातः मन्मुखसदृशमुखैस्तव
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आविष्टः, आसीदिति शेषः
+
+तेजसावृतं, दृष्ट्वेति शेषः । शङ्काहतात्मेत्युक्तां शङ्कामेवाह नन्दी वानरमुख्य एषः प्रमथगणाधिपः
+
+शप्तः मन्मुखसदृशमुखैस्तव नाशो भविष्यतीति शप्तः । सो ऽयमिति । बाणो बलिसुतः महासुरः । इति दध्याविति पूर्वेण सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चिन्ताकारमाह किमित्यादिभिः । पुरा कैलासगमनसमये मया प्रहसिते  
+वानरमुखसदृशमुखवत्त्वेन प्रहासं प्रापिते सति येनाहं शप्तः सन्  
+मुखसदृशमुखैः त्वद्विनाशो भवितेत्युक्तो ऽस्मि स भगवान् एष नन्दी  
+वानरमूर्तिः सन् किमिहागतः स प्रसिद्धो बाणो ऽसुरो वानरमूर्तिः सन् इहागतो  
+वा । सार्धश्लोक एकान्वयी ॥ ५।५०।२,३ ॥
+
+स इति । राजा स रावणः मन्त्रिसत्तमं प्रहस्तं विपुलं गम्भीरम् अर्थवत्  
+प्रयोजनविशिष्टम् इदमुवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -209,6 +264,11 @@ meaningful words relevant to that occasion, to Prahasta, his chief of ministers.
 
 That king, his eyes copper-red with wrath (_roṣatāmrākṣaḥ_), spoke to Prahasta, the foremost of ministers (_mantrisattamam_), this timely (_kālayuktam_), weighty, and purposeful speech (_vaco vipulam arthavat_):
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कालयुक्तं कालोचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -218,6 +278,19 @@ That king, his eyes copper-red with wrath (_roṣatāmrākṣaḥ_), spoke to Pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The wretch with searching question try: 
+Learn who he is, and whence; and why
+
+He marred the glory of the grove, 
+And with my captains fiercely strove.' [^gr5_5_50_p1_n1] [^gr5_5_50_p1_n2]
+
+[^gr5_5_50_p1_n1]: The chief attendant of S'iva.
+
+[^gr5_5_50_p1_n2]: Bali, not to be confounded with Báli the Vánar, was a celebrated Daitya or demon who had usurped the empire of the three worlds, and who was deprived of two thirds of his dominions by Vishnu in the Dwarf incarnation.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -243,6 +316,34 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Let this evil-minded one (_durātmā_) be questioned (_pṛcchyatām_): whence [has he come], and what is his motive (_kiṃ vāsya kāraṇam_)? And what is his purpose (_ko&#x27;syārthaḥ_) in the shattering of the grove (_vanabhaṅge_) and in the terrifying of the _rākṣasas_ (_rākṣasānāṃ ca tarjane_)?
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दुरात्मा पृच्छचतामिति । अस्य विवरणम् कुत इत्यादि । कुतः कस्माद्देशादागतः । किं वाऽस्य कारणम् अस्य कः प्रेरकः । मत्पुरीम्, प्रतीति शेषः । आयोधने युद्धे । किं कार्यं किं प्रयोजनम् ॥ ९-७ ॥ यदि तावत्त्वमिन्द्रेणेत्यादि । यदि वैश्रवणस्येत्यादेः दूतो विजयकाङ्क्षिणेत्यन्तस्य तत्त्वमाख्याहीति पूर्वेण संबन्धः ।  
+कुतः कस्माद्देशादागतः । किंवाऽस्य कारणम् अस्य को वा प्रेषकः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बाणः महाबलिसुतः । अनेन तेनापि किञ्चित् शप्तमिति गम्यते । अत्रेतिकरणं  
+द्रष्टव्यम्
+
+दुरात्मा पृच्छ्यतामिति । अस्य विवरणम् कुत इत्यादि । कुतः  
+कस्माद्देशादागतः । किं वा ऽस्य कारणम् अस्य कः प्रेरकः । मत्पुरीम्,  
+प्रतीति शेषः । आयोधने युद्धे । किं कार्यं किं प्रयोजनम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कुतः कस्माद्देशादागतः । किंवा ऽस्य कारणम् अस्य को वा प्रेषकः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह दुरात्मेत्यादिभिः । कुतः कस्मादागत इति शेषः । अस्यागमनस्य  
+कारणं प्रयोजनं किं, वनभङ्गे राक्षसानां तर्जने च अस्य को ऽर्थः प्रयोजम्  
+इत्येष दुरात्मा पृच्छ्यताम्
 </details>
 </details>
 
@@ -308,6 +409,27 @@ City and what pursuit he is doing this battle."
 
 “What is his object in coming to my unassailable city (_matpurīm apradhṛṣyāṃ gamane_), or what is his purpose in giving battle (_āyodhane vā kiṃ kāryam_)? Let this wicked-minded one (_durmatiḥ_) be questioned!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मत्पुरीम् । उद्दिश्येति शेषः । आयोधने किंकरादिभिर्युद्धे । यद्वा मत्पुरीगमने । मत्पुरीप्राप्ता वित्यर्थः । आर्षः षष्ठ्यभावः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मत्पुरीमिति, उद्दिश्येति शेषः ॥ ६-१० ॥ यन्निमित्तं कृत्वा ते प्रवेशः तन्निमित्तं कथयस्वेति पूर्वेण सम्बन्धः । अथवा
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मत्पुरीमिति, उद्दिश्येति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मदिति । मत्पुरीं प्रतीति शेषः । गमने आगमने किं प्रायोजनम् आयोधने युद्धे  
+वा ते किं कार्यम् इत्येष दुर्मतिः पृच्छ्यताम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -325,6 +447,15 @@ Prahasta reassures Hanūmān and asks whether he has been dispatched in monkey d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Prahasta heard his lord's behest, 
+And thus the Vánar chief addressed:
+
+'O monkey stranger, be consoled: 
+Fear not, and let thy heart be bold.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -347,6 +478,12 @@ Prahasta reassures Hanūmān and asks whether he has been dispatched in monkey d
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing Rāvaṇa&#x27;s speech (_rāvaṇasya vacaḥ_), Prahasta spoke these words: “Take heart (_samāśvasihi_), bless you (_bhadraṃ te_)! No fear need be entertained by you, O monkey (_na bhīḥ kāryā tvayā kape_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रावणस्येति । रावणस्य वचः श्रुत्वा प्रहस्तो ऽब्रवीत् । तदाकारमाह हे कपे  
+ते भद्रं कल्याणम् अतो भीर्भितिर्न कार्या अतः समाश्वसिहि
 </details>
 </details>
 
@@ -418,6 +555,13 @@ fear. You will be released."
 
 “If indeed you have been sent by Indra (_indreṇa preṣitaḥ_) to the abode of Rāvaṇa (_rāvaṇālayam_), declare the truth (_tattvam ākhyāhi_); let no fear be yours, O monkey—you shall be released (_mokṣyase_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समाश्वासनप्रयोजनमाह यदीत्यादिभिः । यदि तु त्वमिन्द्रेण प्रेषितः तर्हि  
+तत्त्वं यथार्थमाख्याहि । तत्त्वकथने फलमाह त्वं मोक्ष्यसे  
+अस्माभिर्बन्धनादिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -454,6 +598,15 @@ _________________
 
 “If you belong to Vaiśravaṇa, Yama, or Varuṇa, and having assumed this comely form (_cārurūpam idaṃ kṛtvā_) have entered this city of ours (_praviṣṭo naḥ purīm imām_),
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदीति । यदि वैश्रवणाद्यन्यतमस्य दूतः अत एव प्रेषितस्त्वं नो ऽस्माकं  
+पुरीं प्रविष्टः अथ वा अथापि यन्निमित्तः यदर्थं ते प्रवेशः तच्च तर्हि  
+तत्त्वतः कथयस्व अनृतं वदतस्तव जीवितं जीवनं दुर्लभम् । ननु सामान्यवानर  
+एवाहमित्यत आह वानरं सामान्यवानरसंबन्धि ते तेजो न अद्भुतं तेजो  
+ऽस्तीत्यर्थः, ते रूपमात्रं तु वानरम् । सार्धश्लोकत्रयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -463,6 +616,21 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+If thou by Indra's mandate sent 
+Thy steps to Lanká's isle hast bent,
+
+With fearless words the cause explain, 
+And freedom thou shalt soon regain.
+
+Or if thou comest as a spy 
+Despatched by Vishnu in the sky,
+
+Or sent by Yama, or the Lord 
+Of Riches, hast our town explored;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -524,6 +692,11 @@ a monkey. Now, tell me the truth. Thereupon, you will be released."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Or if you have been dispatched as an envoy (_preṣito vāpi dūtaḥ_) by Viṣṇu desiring victory (_vijayakāṅkṣiṇā_)—for your energy is not that of a monkey (_na hi te vānaraṃ tejaḥ_), and only your outward form is monkey-like (_rūpamātraṃ tu vānaram_)—
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+न हीत्यादि । अथवेति । यन्निमित्तं कृत्वा ते प्रवेशः तन्निमित्तं कथयस्वेति पूर्वेण संबन्धः ।
 </details>
 </details>
 
@@ -596,6 +769,24 @@ Disregarding Prahasta and addressing Rāvaṇa directly, Hanūmān denies servin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Proved by the prowess thou hast shown 
+No monkey save in form alone;
+
+Speak boldly all the truth, and be 
+Released from bonds, unharmed and free.
+
+But falsehood spoken to our king 
+Swift punishment of death will bring.'
+
+He ceased: the Vánar made reply; 
+'Not Indra's messenger am I,
+
+Nor came I hither to fulfil 
+Kuvera's hest or Vishnu's will.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथवा यन्निमित्तस्ते प्रवेशो रावणालये ।  
@@ -655,6 +846,25 @@ came here."
 
 **13:** He said: “I do not belong to Śakra, Yama, or Varuṇa; I have no friendship with Dhanada (_dhanadena na me sakhyam_), nor have I been impelled by Viṣṇu (_viṣṇunā nāsmi coditaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एवमुक्त इत्यादि । रक्षोगणेश्वरमित्यनेन प्रष्टारं प्रहस्तं नाशो भविष्यतीति शत्रः । सोऽयमिति । बाणो बलिसुतः महासुरः । इति दध्या विति पूर्वेण सम्बन्धः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यन्निमित्तं कृत्वा ते प्रवेशः तन्निमित्तं कथयस्वेति पूर्वेण सम्बन्धः । अथवा यन्निमित्तस्ते इति पाठे बहुव्रीहिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमुक्तः हरिवरो हनूमान् अब्रवीत् । तद्वचनाकारमाह शक्रादन्यतमस्य  
+दूतो ऽहं नास्मि । अर्धद्वयमेकान्वयि
+
+धनदेनेति । धनदेन कुबेरेण विष्णुना च मे सख्यं नास्ति अत एव धनदेन विष्णुना  
+च न प्रचोदितो ऽस्मि तयोरपि दूतो नास्मीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -667,6 +877,15 @@ came here."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I stand before the giants here 
+A Vánar e'en as I appear.
+
+I longed to see the king--'twas hard 
+To win my way through gate and guard.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -723,6 +942,32 @@ _________________
 
 **15:** “The grove of the king of the _rākṣasas_ was laid waste in order to behold him (_darśanārthaṃ vināśitam_); and thereupon those mighty _rākṣasas_ arrived eager for battle (_balino yuddhakāṅkṣiṇaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एषा वानरता । राक्षसेन्द्रस्य, तवेति शेषः ।
+
+प्रतियुद्धाः प्रतिप्रहताः ।  
+रक्षणार्थमिति । प्रतियुद्धाः प्रहृताः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दर्शन इति । राक्षसेन्द्रस्य, तवेति शेषः । दर्शने दुर्लभे सति । राक्षसेन्द्रस्य तव दर्शनार्थं तदिदं वनं नाशितमिति सम्बन्धः ॥ ५।५०।१४,१५ ॥
+
+रक्षणार्थमिति । प्रतियुद्धाः प्रहृताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जातिरिति । एषा वानरत्वरूपैव मम जातिः अत एव वानर एवाहं यस्येदं दर्शनं मया  
+दुर्लभं तस्य राक्षसेन्द्रस्य तव दर्शनार्थमिहागतः । अत एव राक्षसराजस्य  
+दर्शनार्थे वनं विनाशितम् । सार्धश्लोक एकान्वयी
+
+तत इति । ततः वनविध्वंसानन्तरं युद्धकाङ्क्षिणः प्राप्ताः राक्षसा मया  
+देहस्य स्वशरीस्य रक्षणार्थं रणे प्रतियुद्धाः प्रतिभटतया स्थिता युद्धाय  
+प्रवर्तिताः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -740,6 +985,21 @@ Revealing that Brahmā's boon renders him immune to weapon-bonds and that he sub
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And so to gain my wish I laid 
+In ruin that delightful shade
+
+No fiend, no God of heavenly kind 
+With bond or chain these herbs may bind.
+
+The Eternal Sire himself of old 
+Vouchsafed the boon that makes me bold,
+
+From Brahmá's magic shaft released 
+I knew the captor's power had ceased,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -777,6 +1037,13 @@ This boon came to me also from Brahama only."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And for the protection of my own body (_rakṣaṇārthaṃ ca dehasya_), they were fought back by me in battle (_pratiyuddhā mayā raṇe_). Even by gods and _asuras_ together (_devāsurair api_), I cannot be bound by weapon-nooses (_astrapāśair na śakyo&#x27;haṃ baddhum_);
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अस्त्रेति । अस्त्रपाशैः अस्त्रैः पाशैश्च बद्धुं मुहूर्तादनन्तरं बन्धनं  
+प्रापयितुं देवासुरैरप्यहं न शक्यः । एष वरः पतामहात् मम मया समागतः  
+प्राप्तः
 </details>
 </details>
 
@@ -828,6 +1095,52 @@ body, I had to attack them in battle."
 
 “For this boon has come to me too from the Grandsire [Brahmā] (_pitāmahād eṣa varo mamāpi hi samāgataḥ_); it was out of a desire to behold the king (_rājānaṃ draṣṭukāmena_) that I complied with the missile (_mayāstram anuvartitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१४ ॥ रक्षोधिपमवैक्षत, न तु रक्षःकृतपीडामित्यर्थः ।  
+१७ ॥ सर्वसंपत्तिमतोऽप्यधर्मवतो महान्दोष इत्याह—यदीति । बलवानेवंविधसमृद्धोऽप्युन्मूलनक्षमोऽधर्मो यद्यस्मिन्न स्यात्तदायं राक्षसेश्वरः शक्रस्य सुरलोकस्यापि विष्णुवद्रक्षिता स्यात् । यद्धार्म इत्यर्शआद्यजन्तम् । अयं बलवान्राक्षसेश्वरो यद्यधर्मवान्न स्यात्तदा शक्रस्येत्यादि प्राग्वत् । अधर्महेतुत्वात्तु स्वप्रजानामपि नाशक एवेति भावः ।  
+१८ ॥ ‘के न बिभ्यति’ इति पाठे के नेति पदच्छेदः ।  
+२० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्ड एकोनपञ्चाशः सर्गः ।  
+आविष्टः । आसीदिति शेषः ।  
+१ ॥ तेजसा वृतम् । दृष्ट्वेति शेषः । शङ्काहतात्मेत्युक्तां शङ्कामेवाह— नन्दी वानरमुख एष प्रमथगणाधिपः ।  
+२ ॥ शतः । मन्मुखसदृशमुखैस्तव नाशो भविष्यतीति शापः । बलिसुतो बाणो वा महेश्वरभक्तत्वान्नन्दिना प्रेषित इति शङ्का ।  
+३ ॥ कालयुक्तं कालोचितम् ।  
+४ ॥ कुतः । आगत इति शेषः । किं वा कारणम् । को वास्य प्रेषक इत्यर्थः ।  
+मोक्ष्यसे । बन्धनादिति शेषः ।  
+९ ॥ कुत एवं चिन्ता तत्राह—नहीति । वानरमितीदमर्थाण्णन्तम् ।  
+११ ॥ अथ वेति । अथ चेत्यर्थः । यन्नि-
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ममापीति तवेत्यर्थः । तार्हि कथं बद्धोऽसीत्याशङ्कयाह राजानमिति ।  
+ननु तवास्त्रबन्धाभावे किमिति ब्रह्मास्त्रेण बद्धो राक्षसैः पीडचस इत्यत आह-राजानमिति । अस्त्र विमुक्तोऽपि कार्यवशाद् बुद्धिपूर्वकमेवाहमेभिः पीडते एतन्ममाकिश्चित्करमिति भावः ॥ १७-१९ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाव्याख्यायां सुन्दरकाण्डव्याख्यायां पञ्चाशः सर्गः ।
+
+पीडितः बद्धरस्तन् । अस्त्रेण विमुक्तः । हिशब्दोऽवधारणे । ब्रह्मास्त्रस्य साधनान्तरासहत्वादिति भावः । अस्तु सर्वमेतन्महर्षेर्नार्थम्, महर्षिं वा किमर्थम् ? तत्राह-केनचिदिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पीडितः बद्धस्सन् । अस्त्रेण विमुक्तः । हिशब्दो ऽवधारणे । ब्रह्मास्त्रस्य  
+साधनान्तरासहत्वादिति भावः । अस्तु सर्वमेतन्मद्दर्शनार्थम्, मद्दर्शनं वा  
+किमर्थम्? तत्राह केनचिदिति ॥ ५।५०।१८,१९ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने पञ्चाशः सर्गः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ननु तवास्त्रबन्धाभावे किमिति ब्रह्मास्त्रेण बद्धो राक्षसैः पीड्यस इत्यत आह राजानमिति । अस्त्रविमुक्तो ऽपि कार्यवशाद् बुद्धिपूर्वकमेवाहमेभिः पीड्ये एतन्ममाकिञ्चित्करमिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु बन्धनशक्त्यभावे कथं बन्धनं प्राप्तो ऽसीत्यत आह राजानमिति । राजानं  
+रावणं द्रष्टुकामेन मया अस्त्रमनुवर्तितं बन्धनं प्राप्तमित्यर्थः, अत एव  
+अस्त्रेण विमुक्तो ऽप्यहं राक्षसैः अभिवेदितः त्वत्समीपे प्रापितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -838,6 +1151,15 @@ body, I had to attack them in battle."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The fancied bonds I freely brooked, 
+And thus upon the king have looked.
+
+My way to Lanká have I won, 
+A messenger from Raghu's son.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -915,6 +1237,33 @@ splendour. I am telling you a beneficial word. Listen to it."
 **18:** “Though released from the missile (_vimukto&#x27;py aham astreṇa_) [when bound] by the _rākṣasas_, I allowed myself to be brought before you (_abhiveditaḥ_); on a certain mission of Rāma (_kenacid rāmakāryeṇa_) I have come into your presence (_āgato&#x27;smi tavāntikam_).
 
 **19:** “Recognizing that I am the envoy of Rāghava of boundless energy (_dūto&#x27;ham iti vijñāya rāghavasyāmitaujasaḥ_), pray hear this salutary speech of mine (_śrūyatām eva vacanaṃ mama pathyam idam_), O lord (_prabho_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये सुन्दरकाण्डे पञ्चाशः सर्गः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पृष्ठतः कृतवानिति गम्यते ।  
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे शृङ्गारतिलका ख्याने सुन्दरकाण्डव्याख्याने पञ्चाशः सर्गः ।  
+५० ॥ यन्निमित्तस्ते इति पाठे बहुव्रीहिः ॥ ११-१३ ॥ दर्शन इति । राक्षसेन्द्रस्य, तवेति शेषः । दर्शने दुर्लभे सति । राक्षसेन्द्रस्य तव दर्शनार्थं तदिदं वनं नाशितमिति सम्बन्धः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां पञ्चाशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु मद्दर्शने तव किं प्रयोजनमित्यत आह केनचिदिति । राघवस्याहं दूतः इति  
+विज्ञाय संस्मृत्य केनचित् रामकार्येण हेतुना तवान्तिकमागतो ऽस्मि अतो मम  
+वचनं श्रूयताम् । सार्धश्लोक एकान्वयी ॥ ५।५०।१८,१९ ॥
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ सुन्दरकाण्डे  
+पञ्चाशत्तमः सर्गः
 </details>
 </details>
 

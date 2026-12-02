@@ -44,6 +44,12 @@ Learning that the seven ministers' sons are slain, Rāvaṇa masks his inner ala
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Mad with the rage of injured pride 
+King Ráven summoned to his side
+</details>
+
 <details><summary>मूलम्</summary>
 
 हतान् मन्त्रिसुतान् बुद्‍ध्वा वानरेण महात्मना ।  
@@ -85,6 +91,25 @@ cleverly concealed the expression made an excellent thought.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Learning that the ministers&#x27; sons (_mantrisutān_) had been slain by the great-souled monkey, Rāvaṇa, keeping his outward demeanor concealed (_saṃvṛtākāraḥ_), formed a supreme resolve (_matim uttamām_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+इति वक्ष्यमाणप्रकारेण ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+हतानिति । संवृताकारः गूढाकारः, अतः सञ्जातशङ्क इत्यर्थः । उत्तमां मतिं धैर्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मन्त्रिसुतवधानन्तरकालिकं रावणवृत्तान्तमाह हतानित्यादिभिः ।  
+मन्त्रिसुतान्वानरेण हतान् बुद्धा संवृतः आच्छादितः आकारः पूर्वाकृतिर्येन  
+सः भीतियुक्ताकृतिविशिष्ट इत्यर्थः । किंच संवृतः स्वीकृतः आकारः  
+प्राप्तकिंचिद्भीतिहेतुकाकृतिर्येन स रावणः उत्तमां मतिं  
+पुनर्युद्धनिश्चयमित्यर्थः । चकार
 </details>
 </details>
 
@@ -155,6 +180,36 @@ capture Hanuma and equal to the speed of wind in battle.
 
 **3:** Ten-necked Rāvaṇa (_daśagrīvaḥ_) commanded those heroes skilled in policy (_nayaviśāradān_), unflurried (_avyagrān_) in capturing Hanūmān and equal to the speed of the wind in battle:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ध्वजवद्भिर्विशिष्टध्वजदण्डयुक्तैः, पताकिभिः प्रशस्तपताकावद्भिर्महारथैर्निर्ययुरिति संबन्धः ।  
+हनूमद्ग्रहणे संदिदेश ।
+
+स्त्रास्त्रेत्यार्षः संधिः । कृतास्त्राः शिक्षितास्त्रा अस्त्रविदां श्रेष्ठाः । परस्परजयैषिणोऽहमहमिकया स्वस्वोत्कर्षापेक्षिणः ।  
+५ ॥ परस्परसंघर्षाः । अहमेवाग्रे इति परस्परमभिमानात् । तोरणस्थमवस्थितम् । तत्र स्थितं निश्चलमित्यर्थः ।  
+६ ॥ सृजन्तो विसृजन्तः ।  
+७ ॥ संवृताकारः । अदृश्य इति यावत् ।  
+८ ॥ वञ्चयामास स्वस्पर्शनरहितांश्चकार । तत्रोपायः—आशुचर इति । स्थिरलक्ष्यं हि सुवेधं भवति । रथवेगांश्च वञ्चयामास ।  
+९ ॥ ऽधनुर्मद्भिःऽ इति पाठे आर्षं रुत्वम् । धनुष्मद्भिरैन्द्रधनुर्युक्तैः ।  
+१३ ॥ भयार्दितं सदश दिशो दुद्रावेति शेषः ।  
+१४ ॥ नीडं रथस्थं रथ्याधिष्ठानस्थानम् ।  
+१५ ॥ स्रवन्त्यो नद्यः । ननाद प्रतिध्वनिना रक्षोराक्षसीध्वनिना च ।  
+१७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्डे पञ्चचत्वारिंशः सर्गः ।  
+४५ ॥ संवृताकारो विगृहीतान्तर्गतभयः । उत्तमां मतिं धैर्यविषयाम् ।  
+यात गच्छत ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सः कृतपुनर्युद्धनिश्चयो रावणः अव्यग्रान् धीरान् विरूपाक्षादीन्  
+पञ्च सेनाग्रनायकान् हनुमद्ब्रहणे हनुमतो ग्रहणार्थं संदिदेश  
+श्लोकद्वयमेकान्वयि ॥ ५।४६।२,३ ॥
+
+आज्ञापनप्रकारमाह-- यातेत्यादिभिः इति । हे सेनाग्रगाः महाबलपरिग्रहाः  
+बृहत्सैन्यग्रहीतारः वाज्यादिसहिताः सन्तो यूयं यात । तत्प्रयोदनमाह कपिः  
+शास्यतां निगृह्यतामित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -164,6 +219,15 @@ capture Hanuma and equal to the speed of wind in battle.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The valiant *** who led his host, 
+Supreme in war and honoured most.
+
+'Go forth,' he cried, 'with car and steed, 
+A** **** feet this monkey lead.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -254,6 +318,42 @@ which is not out of accord with time and space."
 
 And approaching that forest-dweller (_vanālayam_), you must indeed remain vigilant (_yattaiḥ_), and an action must be executed that is unopposed to place and time (_deśakālāvirodhitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शोकसंभ्रान्ताः । निश्चितमरणबुद्ध्येति शेषः ।  
+यत्नैः सावधानैः । किं चात्र देशकालविरोधि कर्म न कार्यमित्याह-देशकालावरोधितं तदविरुद्धम् । तदुचितमिति यावत् । समाधेयं कार्यम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तमेवाह-यत्तैरित्यादिना । यत्तैः यत मानैः । अप्रमत्तैरिति यावत् । यतेः कर्तरि क्तः । समाधेयं परिहर्तव्यम् । देशा ।
+
+बभूव ।  
+१७ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे शृङ्गार तिलकाख्याने सुन्दरकाण्डव्याख्याने पञ्चचत्वारिंशः सर्गः ।  
+४५ ॥ हतानित्यादि । संवृताकारः अन्तर्मनाः । मतिं चिन्ताम् ।  
+१७ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्ड व्याख्यायां पञ्चचत्वारिंशः सर्गः ।  
+४५ ॥ हतानिति । संवृताकारः गूढाकारः, अतः सञ्जातहाङ्कः इत्यर्थः । उत्तमां मतिं धैर्यम् ॥ १-३ ॥ इतीत्थं वक्ष्यमाणप्रकारेण कपिः शास्यताम् । यत्तैः यतमानैः, अप्र मत्तैरिति यावत् । किञ्चात्र देशकालाविरुद्धं कर्म कार्यमित्याह-कर्म चेति । देशकाल विरोधिनं देशकालविरोधीत्यर्थः । आर्षो लिङ्गविभक्तिव्यत्ययः । कर्म समाधेयं परि हर्तव्यम् । देशकालाविरोधिनमिति पाठे समाधेयं कर्तव्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तमेवाह यत्तैरित्यादिना । यत्तैः यतमानैः । अप्रमत्तैरिति यावत् । यतेः  
+कर्तरि क्तः । समाधेयं परिहर्तव्यम् । देशकालविरोधिनं देशकालविरोधीत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इतीत्थं वक्ष्यमाणप्रकारेण कपिः शास्यताम् । यत्तैः यतमानैः, अप्रमत्तैरिति यावत् । किञ्चात्र देशकालाविरुद्धं कर्म कार्यमित्याह कर्म चेति । देशकालविरोधिनं देशकालविरोधीत्यर्थः । आर्षो लिङ्गविभक्तिव्यत्ययः । कर्म समाधेयं परिहर्तव्यम् । देशकालाविरोधिनमिति पाठे समाधेयं कर्तव्यम् ॥ ५।४६।४,५ ॥
+
+अत्र हेतुमाह हीति । सर्वथेति । इन्द्रेण वेति वाशब्दादन्येन वेत्यर्थः । अस्मदर्थम् अस्मन्निग्रहार्थम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यत्नैरिति । वनालयं वानरमासाद्य यत्नैरतिप्रयत्नविशिष्टैर्भवद्भिर्भाव्यं  
+स्यात् । देशकालाविरोधितं देशाद्यनुरोधीत्यर्थः । कर्म समाधेयं च
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -263,6 +363,12 @@ And approaching that forest-dweller (_vanālayam_), you must indeed remain vigil
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But watch each chance of time and place 
+To seize this thing of silvan race.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -306,6 +412,18 @@ be an evil spirit, putting on an extraordinary might."
 
 For judging by his deeds (_karmaṇā prati tarkayan_), I do not consider him a [mere] monkey; by all means that is a mighty being (_mahad bhūtam_) endowed with immense strength.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्नैर्भाव्यमित्यत्र हेतुमाह-नहीति । तस्य कर्मणा तं प्रति तर्कयंस्तं कपिं न मन्ये । किं तर्हि मन्यसे तत्राह-सर्वथेति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अतिप्रयत्नेन स्थितौ हेतुमाह नहीति । महाबलपरिग्रहं वृतं हतसेनायाः  
+परिग्राहकं विध्वंसकमित्यर्थः । तं कर्मणा तत्क्रियया प्रतितर्कयन्नहं कपिं  
+न मन्ये किंतु भूतमत्र प्राप्तं तत् सर्वथा महदतिश्रेष्ठं मन्ये
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -323,6 +441,12 @@ Suspecting that Indra or the conquered gods, Nāgas, Yakṣas, Gandharvas, and g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For from his wondrous exploits he 
+No monkey of the woods can be,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -359,6 +483,18 @@ Knowing “This is a monkey,” my mind is indeed not convinced (_nahi śuddhyat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But some new kind of creature meant 
+To work us woe, by Indra sent.
+
+Gandharvas, Nágas, and the best 
+Of Yakshas have our might confessed.
+
+Have we not challenged and subdued 
+The whole celestial multitude?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -414,6 +550,36 @@ despised by you."
 
 **9:** Were conquered by me along with all of you dispatched (_prahitaiḥ_) [to battle]; by them some injury (_vyalīkam_) must surely be contrived against us.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महतो भूतस्येह कः प्रसङ्गस्तत्राह-भवेदिति । सनागेति । नागादिसहिता देवादय इत्यर्थः ।
+
+प्रहितैः सर्वैर्युष्माभिः सह मया विनिर्जिताः, अतस्तैरवश्यं नोऽस्माकं किंचिद्व्यलीकमप्रियं विधातव्यं विधातुं प्राप्तकालम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+व्यलीकम् अप्रियम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु तर्हि को ऽयमित्यत आह भवेदिति । अस्मदर्थम् अस्मद्विनाशार्थं  
+तपोबलादिन्द्रेण सृष्टं भवेत् । अर्धं पृथक् । तत्र हेतुं वदन्नाह सेति ।  
+ये नागादिसहिता महर्षयः मया प्रहितैः प्रेषितैर्युष्माभिः सह  
+एककालावच्छेदेन विनिर्जिताः तैर्नो ऽस्माकं किंचित् व्यलीकमप्रियमवश्यं  
+विधातव्यम् । सार्धश्लोक एकान्वयी ॥ ५।४६।७,८ ॥
+
+तदिति । तदिन्द्रसृष्टमेव अत्र संदेहो न अतो महाबलपरिग्रहाः अत एव  
+सवाजिरथमातङ्गाः यूयं यात प्रसह्य हठात् परिगृह्यताम् ।  
+नन्वेकाकिनस्तस्यार्थे किमर्थमेवं प्रेषणमित्यत आह धीरपराक्रमः  
+कपिर्भवद्भिर्न्नावमान्यः तुच्छबुद्ध्या नानादर्तव्यः । एतेन तस्य  
+महाबलत्वं सूचितम् । श्लोकद्वयं संमिलितान्वयि ॥ ५।४६।९,१० ॥
+
+ननु वानररूपे कथमेवं पराक्रम इत्यत आह दृष्टा इति । विपुलविक्रमाः  
+वाल्यादयो हरयः मया पूर्वं दृष्टाः । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -450,6 +616,13 @@ _________________
 
 That very [being] is this—there is no doubt here—let it be seized by force (_prasahya parigṛhyatām_)! Go forth, all you vanguard leaders, accompanied by a mighty host;
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्मात्तदेव तत्सृष्टभूतमेव परिगृह्यतां बद्ध्वानीयताम् ।
+
+सवाजिरथेत्यादिपुनर्वचनं स्थैर्यार्थम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -459,6 +632,12 @@ That very [being] is this—there is no doubt here—let it be seized by force (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Yet will you not, if you are wise, 
+A chief of monkey race despise.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -507,6 +686,36 @@ energy at will."
 
 Together with steeds, chariots, and elephants, let that monkey be chastised! Nor must this monkey of resolute valor (_dhīraparākramaḥ_) be disdained (_nāvamanyo_) by you.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वथा महद्भूतमित्यत्र हेतुं निश्चायकमाह-दृष्टा इति ।
+
+ननु त्वद्दृष्टान्यतम एवायम्, नेत्याह-नैवेति । यथास्य भीमा गतिः समुद्रप्लवनरूपा तथा तेषां नैव । यथा चास्य तेज आदि तथा तेषां न ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नावमान्य इति । अत्र त्रयोदशसहस्रश्लोका गताः । अयं चतुर्दशसहस्रस्यादिः । धीरिति गायत्र्याश्चतुर्दशाक्षरम् ।  
+नावमान्य इत्यस्य श्लोकस्य एकादशाक्षरेण धी इति गायत्र्याश्चतुर्दशाक्षरं सङ्गृह्णाति ।
+
+महद्भूतम्, मन्य इत्यनुषज्यते । इन्द्रेण वा, अन्यैर्वेति शेषः । वाशब्दस्य विकल्पार्थस्य प्रयोगात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नावमान्य इति । अत्र त्रयोदशसहस्रश्लोकाः गताः । अयं चतुर्दशसहस्रस्यादिः ।  
+धीति गायत्र्याश्चतुर्दशाक्षरम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अत्र हेतुः सनागेत्यादि श्लोकद्वयमेकं वाक्यम् । परिगृह्यताम्, कपिरिति शेषः ॥ ५।४६।७,८ ॥
+
+नावमान्य इत्यस्य श्लोकस्य एकादशाक्षरेण धी इति गायत्र्याश्चतुर्दशाक्षरं सङ्गृह्णाति ॥ ५।४६।९,१० ॥
+
+नैव तेषामित्यादौ सर्वत्र ईदृक्छब्दो ऽध्याहर्तव्यः । तथा चेत्थं योजना । तेषां वाल्यादीनां हनुमतो भीमा गतिः तेज आदिकं च यथा तथा ईदृक् नास्तीति सम्बन्धः । रूपपरिकल्पनं यथेप्सितरूपपरिग्रहणम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -516,6 +725,12 @@ Together with steeds, chariots, and elephants, let that monkey be chastised! Nor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For I myself have Báli known, 
+And King Sugríva's power I own.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -597,6 +812,17 @@ before you in the battle-field."
 
 And Nīla the army commander (_senāpatiḥ_), as well as others headed by Dvivida (_dvividādayaḥ_)—neither is their speed so terrifying (_gatir bhīmā_), nor their fiery energy, nor their valor;
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रूपपरिकल्पनं यथेप्सितरूपपरिग्रहः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गतिः वेगः । रूपपरिकल्पनं यथेष्टरूपग्रहणम् ।  
+नैव तेषामित्यादौ सर्वत्र ईदृक्छन्दोऽध्याहर्तव्यः । तथा चेत्थं योजना । तेषां वालयादीनां हनुमतो भीमा गतिः तेज आदिकं च यथा तथा ईदृक् नास्तीति सम्बन्धः । रूपपरिकल्पनं यथेप्सितरूपपरिग्रहणम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -664,6 +890,40 @@ to protect himself. Victory in a battle is indeed unreliable."
 
 Nor their intelligence, nor their strength and martial ardor (_balotsāhau_), nor their assumption of forms at will (_rūpaparikalpanam_). This must be known as a mighty entity (_mahat sattvam_) abiding in a monkey&#x27;s form.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रयत्नमित्यार्षं क्लीबत्वम् । कामम् । यद्यपीत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+महादिति । इत्थं महत्सत्त्वं किमपि कपिरूपं सत् व्यवस्थितमिति ज्ञेयमित्यर्थः ॥ १२-१६ ॥ अत्र हेतुमाह-हीति । सर्वथेति । इन्द्रेण वेति वाशब्दादन्येन वेत्यर्थः । अस्मदर्थम् अस्मन्निग्रहार्थम् ।  
+प्रयत्नमित्यार्षं क्रीबत्वम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रयत्नमित्यार्षं क्लीबत्वम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु तेषामेवायमन्यतमो ऽस्तु नाहं कपिं मन्ये इति कथमुच्यते इत्यत आह नेति ।  
+एवं एतादृग् गतिप्रभृतिरेतेषां न अत इदं महत् सत्त्वं विज्ञेयम् । अतो  
+महत्प्रयत्नमास्थाय अस्य निग्रहः क्रियताम् । श्लोकद्वयमेकान्वयि ॥  
+५।४६।१२,१३ ॥
+
+काममिति । यद्यपि भवतामग्रतो ऽग्रे रणाजिरे स्थातुमिन्द्रादयो न  
+पर्याप्तस्तथापि न यज्ञेन जनेन आत्मा प्रयत्नेन रक्ष्यः हि यतो  
+युद्धसिद्धिः चञ्चला अव्यवस्थिता । श्लोकद्वयमेकान्वयि ॥ ५।४६।१४,१५ ॥
+
+ते इति । स्वामिवचनं परिगृह्य रथादिभिरुपहिता युक्तास्ते सेनाग्रगाः  
+समुत्पेतुः । श्लोकद्वयमेकान्वयि ॥ ५।४६।१६,१७ ॥
+
+तत इति । उद्यन्तं रश्मिमन्तं सूर्यमिव स्वतेजोरश्मिमालिनम् अत एव  
+दीप्यमानं महाकपिं वीरा ददृशुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -673,6 +933,12 @@ Nor their intelligence, nor their strength and martial ardor (_balotsāhau_), no
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But none of all their woodland throng 
+Was half so terrible and strong.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -690,6 +956,16 @@ Nor their intelligence, nor their strength and martial ardor (_balotsāhau_), no
 
 Resorting to a great effort (_prayatnaṃ mahad āsthāya_), let the subduing (_nigrahaḥ_) of this one be accomplished! Granted (_kāmam_), the three worlds together with Indra, along with gods, Asuras, and mortals—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कामं यद्यपीत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कामं यद्यपीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -699,6 +975,15 @@ Resorting to a great effort (_prayatnaṃ mahad āsthāya_), let the subduing (_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Obedient to the words he spake 
+They hastened forth the foe to take.
+
+Swift were the cars whereon they rode, 
+And bright their weapons flashed and glowed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -740,6 +1025,16 @@ ordinary swiftness and various kinds of sharp weapons, sallied forth with a grea
 
 Are not capable (_na paryāptāḥ_) of standing before you on the battlefield (_raṇājire_); nevertheless, by one conversant with policy (_nayajñena_) who desires victory in battle,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नयज्ञेन नीतिज्ञेन । आत्मा स्वदेहः । युद्धसिद्धिर्युद्धे जयः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नयज्ञेन नीतिज्ञेन । आत्मा स्वदेहः । युद्धसिद्धिः युद्धे जयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -751,6 +1046,12 @@ Are not capable (_na paryāptāḥ_) of standing before you on the battlefield (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They saw: they charged in wild career 
+With sword and mace and axe and spear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -881,6 +1182,32 @@ and yellow tops to descend into Hanuma's head.
 
 **20:** Garlanded with the rays of his own splendor (_svatejoraśmimālinam_) like the rising sun (_raśmimantam ivodyantam_), standing on the archway, of great speed, great determination, and great strength,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सत्त्वं चित्तम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तोरणस्थमिति । उत्साहः लोकोत्तरकार्येषु स्थेयान् प्रयत्नः । महासत्त्वं महाध्यवसायम् । "द्रव्यासुव्यवसायेषु सत्त्वमन्त्री तु जन्तुषु" इत्यमरः । द्वितीयबलशब्दैशक्तिवचनः । "बलं रूपेऽस्थनि स्थौल्ये शक्तिरेतश्च मूषु च" इति वैजयन्ती ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वतेजोरश्मिमालिनं स्वतेजसा सूर्यम् । रश्मिमन्तमिवेत्यत्र उपमा, अत्र  
+रूपकमिति भिदा
+
+तोरणस्थमिति । उत्साहः लोकोत्तरकार्येषु स्थेयान् प्रयत्नः । महासत्त्वं  
+महाध्यवसायम् । "द्रव्यासुव्यवसायेषु सत्त्वमस्त्री तु जन्तुषु" इत्यमरः ।  
+द्वितीयबलशब्दश्शक्तिवचनः । "बलं रूपे ऽस्थनि स्थौल्ये शक्तिरेतश्चमूषु च"  
+इति वैजयन्ती
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सत्त्वं चित्तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -953,6 +1280,31 @@ roar reverberating in all directions.
 
 Of great intelligence, great martial ardor, great body, and great arms. Immediately upon beholding him, all of them, stationed in all directions (_dikṣu sarvāsv avasthitāḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिक्षु सर्वास्रवस्थिताः । द्राक्तत्समीपमागन्तुं चकिता इति भावः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दिक्षु सर्वास्ववस्थिताः द्राक् तत्समीपमागन्तुं चकिता इति भावः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दिक्षु सर्वास्ववस्थिताः द्राक् तत्समीपमागन्तुं चकिता इति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तोरणस्थमिति । तोरणस्यं तं हनूमन्तं समीक्ष्यैव सर्वासु दिक्षु अवस्थिताः  
+ते राक्षसास्तैस्तैः प्रहरणैरायुधैः ततस्ततः स्वस्वाधिष्ठितदिशातः अभिपेतुः  
+। श्लोकद्वयमेकान्वयि ॥ ५।४६।१९,२० ॥
+
+तस्येति । तस्य हनुमतः शिरसि पीतमुखाः स्वर्णपुङ्खा इत्यर्थः । आयसाः  
+पञ्चशराः दुर्धरेण राक्षसेन निपातिताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -962,6 +1314,12 @@ Of great intelligence, great martial ardor, great body, and great arms. Immediat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From Durdhar's bow five arrows sped 
+And quivered in the Vánar's head.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1007,6 +1365,29 @@ his bow and throwing hundreds of sharp arrows, he attacked Hanuma.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Rushed at him from every side (_tatas tataḥ_) with various dreadful missiles. Five sharp, gleaming, yellow-tipped iron arrows (_pañcāyasāḥ śarāḥ_), resembling blue-lotus petals (_utpalapatrābhāḥ_), were loosed upon his head by Durdhara.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तीक्ष्णा मर्मच्छिदः, पीतमुखाः फलभागे स्वर्णरूषिताः । उत्पलपत्राभा एव, न तु तत्पीडार्हा इत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तीक्ष्णाः क्रूराः । शिताः निशिताः । पीतमुखाः समीचीनायसनिर्मितत्वेन पीतरेखाग्राः । उत्पलपत्राभाः, उत्पलपत्राणि यथा निपात्यन्ते तथा निपातिता इत्यर्थः ॥ २०-२२ ॥  
+तीक्ष्णाः मर्मच्छिदः । पीतमुखाः पीतानि रुधिराणि मुखानि शल्यानि येषां ते तथा, शत्रुशोणितरञ्जिता इत्यर्थः । उत्पलपत्राभाः तद्वर्णाः । यद्वा पीतमुखाः फलमागे स्वर्णखचिताः । उत्पलपत्राभा एव न तु तत्पीडाहर्षा इत्यर्थः ॥ २०-२२ ॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तीक्ष्णाः क्रूराः । शिताः निशिताः । पीतमुखाः समीचीनायसनिर्मितत्वेन  
+पीतरेखाग्राः । उत्पलपत्राभाः, उत्पलपत्राणि यथा निपात्यन्ते तथा निपातिता  
+इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तीक्ष्णाः मर्मच्छिदः । पीतमुखाः पीतानि रुधिराणि मुखानि शल्यानि येषां ते तथा, शत्रुशोणितरञ्जिता इत्यर्थः । उत्पलपत्राभाः तद्वर्णाः । यद्वा पीतमुखाः फलभागे स्वर्णरूषिताः । उत्पलपत्राभा एव न तु तत्पीडार्हा इत्यर्थः
 </details>
 </details>
 
@@ -1063,6 +1444,12 @@ off a rainy cloud from raining at the end of a monsoon.
 
 Pierced on the head by those five arrows, that monkey leaped up (_utpapāta_) into the sky, roaring (_nadan_) and making the ten directions resound.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । पञ्चभिः शरैः शिरसि आविद्धः स हनूमान् नदन् अत एव दशदिशो विनादयन्  
+सन् व्योम्नि आकाशे उत्पपात
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1072,6 +1459,12 @@ Pierced on the head by those five arrows, that monkey leaped up (_utpapāta_) in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He rose and roared; the fearful sound 
+Made all the region echo round.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1118,6 +1511,12 @@ his body.
 
 Then the heroic Durdhara of mighty strength, with his chariot and strung bow (_sajjakārmukaḥ_), approached (_abhipede_) him, scattering many hundreds of arrows.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्यग्रान्सर्वत्र कार्ये त्वरावतः ।  
+स्वयं नदन् । तेन नादेन दिशो नादयन्नित्यर्थः । उत्पपात । तोरणादिति
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1135,6 +1534,12 @@ Checking Durdhara's arrow-shower in mid-air like the wind halting a storm-cloud,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then from above his weight he threw 
+On Durdhar's car that near him drew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1178,6 +1583,22 @@ by jumping up from far above with great speed.
 
 That monkey checked (_vārayāmāsa_) him showering arrows in the sky, just as the wind [checks] a rain-pouring cloud (_vṛṣṭimantaṃ payodam_) at the close of the rainy season (_payodānte_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कपिर्व्योम्नि स्थित्वा तं स्वनादेन हुङ्कारादिरूपेण वारयामास । पयोदान्ते जलदातृवर्षाकालान्ते ॥ ५।४६।२३,२४ ॥
+
+स दूरमिति । विद्युद्राशिः अशनिसङ्घातः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः हनुमदुत्प्लवनानन्तरं दुर्धरः तदभिधो राक्षसः शरशतैः किरन्  
+सन् अभिपेदे तत्समीपं प्राप ॥ ५।४६।२३,२४ ॥
+
+स इति । स हनूमान् व्योम्नि शरवर्षिणं तं दुर्धरं पयोदान्ते वर्षान्तकाले  
+मारुतो वृष्टिमन्तं पयोदमिव वारयामास
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1213,6 +1634,16 @@ _________________
 
 Then, being assailed (_ardyamānaḥ_) by that Durdhara, the valiant son of the Wind uttered a roar (_ninadam_) again and grew in bulk (_vyavardhata_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कदनं युद्धम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अर्द्यमान इति । दुर्धरेण अर्द्यमानः अनिलात्मजः निनदं चकार व्यवर्धत च
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1222,6 +1653,12 @@ Then, being assailed (_ardyamānaḥ_) by that Durdhara, the valiant son of the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The weight that came with lightning speed 
+Crushed pole and axle, car and steed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1280,6 +1717,18 @@ the annihilators of enemies, jumped up into the air.
 
 Leaping up suddenly to a great height (_dūram_), that monkey of mighty speed fell (_nipapāta_) upon Durdhara&#x27;s chariot like a mass of lightning (_vidyudrāśiḥ_) upon a mountain.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विद्युद्राशिः अशनिः ।  
+स दूरमिति । विद्युद्राशिः अशनिसङ्घातः ॥ २५-२७ ॥ ताभ्यां कर्तृभ्यां, मुद्गराभ्यां करणाभ्यामभिहतः ॥ २८-३१ ॥ एकतः अवस्थिता
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स हनूमान् दूरं विद्यमाने दुर्धरस्य रथे गिरौ विद्युद्राशिरिव  
+निपपात
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1289,6 +1738,12 @@ Leaping up suddenly to a great height (_dūram_), that monkey of mighty speed fe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+It shattered Durdhar's head and neck, 
+And left him lifeless mid the wreck.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1332,6 +1787,17 @@ clubs that long-armed Hanuma standing in clear sky.
 
 Then, abandoning that chariot whose eight horses were crushed (_mathitāṣṭāśvam_) and whose axle and pole were shattered (_bhagnākṣakūbaram_), Durdhara fell to the ground bereft of life (_tyaktajīvitaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कूबरः युगन्धरः ॥ २६-२८ ॥ वेगं विनिहत्य परिहत्य ॥ २९-३८ ॥ कपिर्व्योम्नि स्थित्वा तं स्वनादेन हुङ्कारादिरूपेण वारयामास । पयोदान्ते जलदात्यवर्षा कालान्ते ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततो हनुमन्निपातानन्तरं मथिताः हिंसिताः अष्टौ अश्वाः यस्य तं  
+भग्नाक्षकूबरं रथं विहाय दुर्धरः त्यक्तजीवितो ऽभवदिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1341,6 +1807,15 @@ Then, abandoning that chariot whose eight horses were crushed (_mathitāṣṭā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Yúpáksha saw the warrior die, 
+And Virúpáksha heard his cry,
+
+And, mad for vengeance for the slain, 
+They charged their Vánar foe again.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1387,6 +1862,12 @@ is equal to that of Garuda the eagle, again descended on to the ground.
 
 Seeing him fallen on the earth, Virūpākṣa and Yūpākṣa, those two unassailable (_durdharṣau_) tamers of foes, sprang up (_utpetatuḥ_) filled with wrath (_jātaroṣau_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । तौ सहैवागतौ विरूपाक्षयूपाक्षौ तं दुर्धरं भुवि निपतितं दृष्ट्वा  
+जातरोषौ सन्तौ उत्पेततुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1396,6 +1877,12 @@ Seeing him fallen on the earth, Virūpākṣa and Yūpākṣa, those two unassai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He rose in air: they onward pressed 
+And fiercely smote him on the breast.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1442,6 +1929,17 @@ demons.
 
 Having leaped up suddenly and standing in the clear sky, that mighty-armed monkey was struck (_abhihataḥ_) on the chest by those two with iron maces (_mudgarābhyām_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ताभ्यां कर्तृभ्याम्, मुद्गराभ्यां करणाभ्यामभिहतः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । अम्बरे आकाशे विष्ठितः स हनूमान् ताभ्यां विरूपाक्षयूपाक्षाभ्यां  
+मुद्गराभ्यां करणाभ्यां वक्षसि अभिहतो ऽभवदिति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1459,6 +1957,12 @@ Nullifying their blow, Hanūmān swoops down like Garuḍa and slays both Virūp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In vain they struck his iron frame: 
+With eagle swoop to earth he came,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1479,6 +1983,12 @@ _________________
 
 Nullifying (_nihatya_) the impetus of those two impetuous ones (_vegavatoḥ_), that mighty one swooped down (_nipapāta_) again to the earth, swift as Garuḍa (_suparṇa iva vegitaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तयोरिति । वेगवतोः तयोः राक्षसयोर्वेगं निहत्य निष्फलीकृत्येत्यर्थः ।  
+महाबलो हनूमान् वेगितः सुपर्णो गरुड इव भूमौ पुनर्निपपात
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1488,6 +1998,12 @@ Nullifying (_nihatya_) the impetus of those two impetuous ones (_vegavatoḥ_), 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Tore from the ground a tree that grew 
+Beside him, and the demons slew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1530,6 +2046,11 @@ forcefully attacked Hanuma. The valiant Bhasakarna, highly enraged, attacked tak
 
 Reaching a _sāla_ tree and tearing it up (_samutpāṭya_), that monkey, the son of the Wind, slew (_jaghāna_) both those heroic Rākṣasas.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स भूमिं प्राप्तो हनूमान् शालवृक्षमासाद्य समुत्पाट्य च जघान
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1541,6 +2062,18 @@ Reaching a _sāla_ tree and tearing it up (_samutpāṭya_), that monkey, the so
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Bhásakama raised his spear, 
+And Praghas with a laugh drew near,
+
+And, maddened at the sight, the two 
+Against the undaunted Vánar flew.
+
+As from his wounds the torrents flowed, 
+Like a red sun the Vánar showed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1617,6 +2150,26 @@ blood, became enraged, with his blaze similar to that of a rising sun.
 
 **34:** And the valiant Bhāsakarṇa, infuriated (_saṃkruddhaḥ_), seizing a pike (_śūlam_); together on one side (_ekataḥ_) they stood facing the illustrious tiger among monkeys (_kapiśārdūlam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वारयामास स्ववेगेन प्रापयामासेत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एकतः अवस्थितावित्यन्वयः । एकत्र स्थितावित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । वानरेण हतान् त्रीन् दुर्धरादीन् ज्ञात्वा एकतः एकदिशातः महावेगः  
+प्रघसः एकतः भासकर्णश्च कपिशार्दूलं हनुमन्तमभिगम्य प्राप्य अवस्थितौ ।  
+श्लोकद्वयमेकान्वयि ॥ ५।४६।३३,३४ ॥
+
+पट्टिशेनेति । शिताग्रेण पट्टिशेन प्रघसः शूलेन भासकर्णश्च कपिकुञ्जरं  
+प्रत्ययोधयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1626,6 +2179,12 @@ blood, became enraged, with his blaze similar to that of a rising sun.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He turned, a mountain peak to seize 
+With all its beasts and snakes and trees.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1665,6 +2224,11 @@ the heroic Hanuma the best among monkeys, killed those two demons.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Praghasa struck (_pratyapothayat_) the elephant among monkeys with a sharp-pointed spear (_paṭṭiśena śitāgreṇa_), and the Rākṣasa Bhāsakarṇa [struck him] with a pike (_śūlena_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पट्टिशेन शिताग्रेण प्रघसः प्रत्ययोधयत् ।
 </details>
 </details>
 
@@ -1720,6 +2284,13 @@ army.
 
 With his limbs wounded (_vikṣatair gātraiḥ_) by those two and his body-hair smeared with blood (_asṛgdigdhatanūruhaḥ_), that enraged monkey became resplendent like the newly risen sun (_bālasūryasamaprabhaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । ताभ्यां प्रघसभासकर्णाभ्यां विक्षतैः गात्रैरुपलक्षितः अत एव असृजा  
+रुधिरेण दिग्धाः व्याप्ताः तनूरुहा यस्य अत एव बालसूर्यसमप्रभः वानरः  
+क्रुद्धो ऽभवत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1738,6 +2309,12 @@ Tearing up a mountain peak with its beasts and trees, Hanūmān crushes Praghasa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He hurled it on the pair: and they 
+Crushed, overwhelmed, beneath it lay.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1787,6 +2364,16 @@ with chariots.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Tearing up a mountain peak (_gireḥ śṛṅgam_) together with its deer, beasts of prey, and trees (_samṛgavyālapādapam_), the heroic Hanūmān, the elephant among monkeys, slew both Rākṣasas; thoroughly crushed by the mountain peak (_giriśṛṅgasuniṣpiṣṭau_), those two were reduced to sesame-sized bits (_tilaśaḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समिति । कपिकुञ्जरो हनूमान् समृगव्यालपादपं मृगव्यालपादपसहितं गिरेः शृङ्गं  
+समुत्पाट्य राक्षसौ जघान
+
+गिरीति । तौ राक्षसौ तिलशः गिरिशृङ्गसुनिष्पिष्टौ बभूवतुः । अर्धं पृथक् ।  
+तत इति । तेषु पञ्चसु सेनापतिषु अवसन्नेषु विनष्टेषु सत्सु अवशेषमपि बलं  
+वानरो नाशयामास
 </details>
 </details>
 
@@ -1904,6 +2491,12 @@ the combat, waited for the right moment at the arch-way.
 
 Steeds with steeds, elephants with elephants (_gajair nāgān_), warriors with warriors, and chariots with chariots that monkey destroyed, like the thousand-eyed Indra (_sahasrākṣa iva_) [destroying] Asuras.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विनाशनप्रकारमाह-- अश्वैरिति । असुरान् सहस्राक्ष इव अश्वादिभिरश्वादीन्  
+कपिर्नाशयामास
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1937,6 +2530,12 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 By slain steeds, elephants, and horses, by great chariots with shattered axles (_bhagnākṣaiḥ_), and by slain Rākṣasas, the earth had its pathways blocked (_ruddhamārgā_) on every side.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हतैरिति । हतैर्नागादिभिर्भग्नाक्षैर्महारथैश्च रुद्धमार्गा भूमिरभवदिति  
+शेषः
 </details>
 </details>
 
@@ -1988,6 +2587,17 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, having slain those heroic army commanders (_dhvajinīpatīn_) in battle along with their troops and mounts, the hero occupied the archway just as before (_tathaiva_), awaiting the moment (_kṛtakṣaṇaḥ_) like Time at the destruction of creatures (_prajākṣaye_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ध्वजिनीपतीन् सेनापतीन् परिगृह्य आश्रित्य, स्थित इति शेषः । कृतक्षणः लब्धावसरः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । कपिर्हनूमान् रणे ध्वजिनीपतीन् निहत्य कृतक्षणः लब्धावसरः सन्  
+तोरणं परिगृह्य प्रजाक्षये काल इव अतिष्ठदिति शेषः
 </details>
 </details>
 

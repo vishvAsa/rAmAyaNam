@@ -41,6 +41,12 @@ Indra commands the celestial nymph Rambhā to seduce Viśvāmitra from his auste
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'A great emprise, O lovely maid, 
+To save the Gods, awaits thine aid:
+</details>
+
 <details><summary>मूलम्</summary>
 
 सुरकार्यमिदं रम्भे कर्तव्यं सुमहत् त्वया ।  
@@ -86,6 +92,30 @@ continued the legend of Vishvamitra to Rama. [1-64-1]
 
 **Rāma Varmā (_Tilaka_)** glosses _lobhanam_ as _pratāraṇam_ (beguilement) and _kāmamohena_ as _kāmaśūnyena_ or distraction born of desire, whereas **Govindarāja (_Bhūṣaṇa_)** and **Śiromaṇi** explain it as _kāmakṛtavaicittyena samanvitam_ (accompanied by the mental bewilderment produced by passion). Why does Rambhā feel shame (_vrīḍitā_) in v. 2? All three commentators explain that her bashfulness arises from having to confess her inability to execute her sovereign’s command (_asāmarthyavacananimittā vrīḍā_, **Tilaka**; _aśakyakāryakathananimittalajjāvatī_, **Govindarāja**).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ रम्भया तपोविघ्नश्चतुःषष्टितमे--सुरकार्यमित्यादि । लोभनं प्रलोभनम् ।  
+काममोहेन कामकृतवैचित्त्येन । समन्वितं युक्तम् । इह अस्मिन् काले ।  
+कौशिकप्रलोभनरूपं सुमहत् सुरकार्यं
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सुरकार्यमिति । लोभनं प्रलोभनम् । कामजनितेन मोहेन आन्ध्येन समन्वितः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इन्द्रवचनमेवाह सुरेति । हे रम्भे इहास्मिन् समये काममोहसमन्वितं  
+कामजनितवैचित्यविशिष्टं यथा भवति तथा कौशिकस्य लोभनं वञ्चनमिदं सुमहत्  
+सुरकार्यं त्वया कर्तव्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+लोभनंप्रतारणम् । काममोहेन--कामजनितचित्तवैवश्येन समन्वितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -95,6 +125,36 @@ continued the legend of Vishvamitra to Rama. [1-64-1]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Rambhā, this mighty service you will have to perform in the interest of the celestials, even to lake Kauśika with the witchery of love.’
+
+Thus addressed by the intelligent thousand-eyed deity, the Apsarā, O Rāma, with clasped palms, thus bashfully answered the chief of the celestials,
+
+O lord of the celestials, this mighty ascetic, Viśvāmitra, is a terrible person; and, without doubt, he will, O divine one, waxing wroth, curse me.
+</details>
+
+<details><summary>Griffith</summary>
+
+To bind the son of Kus'ik sure, 
+And take his soul with love's sweet lure.'
+
+Thus orderd by the Thousand-eyed 
+The suppliant nymph in fear replied:
+
+'O Lord of Gods, this mighty sage 
+Is very fierce and swift to rage.
+
+I doubt not, he so dread and stern 
+On me his scorching wrath will turn.
+
+Of this, my lord, am I afraid: 
+Have mercy on a timid maid.'
+
+Her suppliant hands began to shake, 
+When thus again Lord Indra spake:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -135,6 +195,18 @@ to that chief of gods while adjoining her palms suppliantly. [1-64-2]
 
 Thus addressed by the wise Thousand-Eyed Indra (_sahasrākṣeṇa dhīmatā_), O Rāma, that celestial nymph, abashed (_vrīḍitā_) and joining her palms in supplication, spoke in reply to the lord of the gods:
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तथेति । हे राम धीमता सहस्राक्षेण तथा तेन प्रकारेण उक्ता व्रीडिता  
+अशक्यकार्यकर्मकाप्रत्याख्यातव्येन्द्रज्ञापनेन लज्जिता सा रम्भा अप्सराः  
+अप्सरसः प्राञ्जलिर्भूत्वा सुरेश्वरं प्रत्युवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+व्रीळितेति । अशक्यार्थतो ऽसमार्थ्यवचननिमित्ता व्रीळा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -144,6 +216,11 @@ Thus addressed by the wise Thousand-Eyed Indra (_sahasrākṣeṇa dhīmatā_), 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And O god, even this is my fear, and therefore it behove you to favour me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -201,6 +278,18 @@ to accord forbearance.' So said Rambha to Indra. [1-64-3, 4a]
 
 Pleading that the fierce sage (_ghoraḥ atitīkṣṇasvabhāvaḥ_, **Śiromaṇi**) will surely hurl his wrath upon her, Rambhā begs for _prasādam_—which **Tilaka** and **Govindarāja** gloss specifically as release from this perilous commission (_evaṃniyogābhāvarūpam_ / _niyoganivṛttirūpam_). **Tilaka** notes that even under the present-tense reading _utsṛjate_ (adopted by **Govindarāja**), the sense is future (_utsrakṣyata ity evārthaḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अयमिति । उत्सृजते उत्स्रक्ष्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह अयमिति । हे सुरपते हे देव घोरः अतितीक्ष्णस्वभावो ऽयं  
+महामुनिर्विश्वामित्रः मयि घोरं क्रोधमुत्स्रक्ष्यते संशयः अस्मिन् विषये  
+सन्देहो न कार्यः । ऽउत्सृजतेऽ इति भूषणकृत्पाठः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -212,6 +301,17 @@ Pleading that the fierce sage (_ghoraḥ atitīkṣṇasvabhāvaḥ_, **Śiroma�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus apprehensively addressed by her in fear, the thousand-eyed one answered that damsel trembling and staying with clasped hands, ‘Never fear, O Rambhā, good to you! Do you perform my bidding;
+</details>
+
+<details><summary>Griffith</summary>
+
+'O Rambhá, drive thy fears away, 
+And as I bid do thou obey.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -266,6 +366,40 @@ in fear and making palm fold in supplication. [1-64-4b, 5a]
 
 Seeing her still trembling with folded hands despite her plea, Indra reassures her with the auspicious benediction _bhadraṃ te_ and promises personal accompaniment in the next verse.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ततः क्रोधात् मे भयं भीतिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । हे देव ततस्तच्छापादेव मे भयमस्त्यतः प्रसादमकर्तव्यनियोगापनयनेन  
+प्रसन्नतां कर्तुं त्वमर्हसि । हे राम भीतया तया रम्भया एवमनेन प्रकारेण  
+सभयं यथा स्यात्तथोक्तः सहस्राक्षः इन्द्रः वेपमानां कृताञ्जलिं तां रम्भां  
+तदा तत्प्रार्थनोत्तरसमये उवाच । सार्धः श्लोक एकान्वयी
+
+तद्वचनमेवाह मेति । हे रम्भे त्वं मम शासनं कुरुष्व मा भैषीः भयं न  
+प्राप्नुहि ते भद्रम् । भयाभावे हेतुं वदन्नाह कोकिल इति । माधवे वसन्ते  
+रुचिरद्रुमे रमणीयतरौ हृदयग्राही चित्तापकर्षकः कोकिलः स्थास्यतीति शेषः ।  
+एतेन वसन्तर्तुरपि तदानीं स्थितः प्राप्स्यति वेति ध्वनितम् ।  
+अर्धद्वयमेकान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रसादमिति । एवमनियोगरूपमित्यर्थः
+
+माभैषी रम्भे भद्रमिति । गुरुरार्षः ॥ ४ ॥
+
+(१ एतदनन्तरं--एवमुक्तस्तया राम रम्भया भीतया तदा ॥ इत्यधिकंङ।ज)
+
+अहं कोकिलो भूत्वा माधवे--वसन्ते, स्थिते सतीति शेषः ॥ ५ ॥
+
+(२ माभैषीरत्वं वरारोहेझ।)
+
+( ऽमा भैषि रंभेऽ इत्यत्र आर्षो ह्रस्वःगो)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -283,6 +417,20 @@ Accompanied by Indra in the guise of a melodious cuckoo and by Kandarpa in verna
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Assuming the form of a Cole, captivating the heart, I will in this spring crowned with graceful trees, stay by your side in company with Kandarpa.
+</details>
+
+<details><summary>Griffith</summary>
+
+In Koïl's form, who takes the heart 
+When trees in spring to blossom start,
+
+I, with Kandarpa for my friend, 
+Close to thy side mine aid will lend.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -330,6 +478,16 @@ black-songbird will be at your side along with Love-god in the pleasing trees of
 
 **Rāma Varmā (_Tilaka_)** and **Govindarāja** construe _kokilaḥ_ in apposition with _aham_ (Indra himself becoming a cuckoo in spring, _mādhave vasante kokilo bhūtvāham_), whereas **Śiromaṇi** supplies _sthāsyati_ for the cuckoo and notes the implied miracle that spring itself manifests out of season to aid her (_vasanto ’pi tadānīṃ sthitaḥ prāpsyati_). On _bahuguṇam_, **Tilaka** glosses _hāvabhāvādiguṇopetam_ (endowed with amorous graces and gestures) and **Govindarāja** _śṛṅgāraceṣṭāguṇāḥ_.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कोकिल इति । अहं कोकिलो भूत्वा माधवे वसन्ते सति स्थास्यामि
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कोकिल इति । हृदयग्राही कोकिलः । माधवे वसन्ते सति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -339,6 +497,19 @@ black-songbird will be at your side along with Love-god in the pleasing trees of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you adding to your beauty, diverse blandishments bewitch this ascetic, Kuśika’s son, O gentle one?’
+</details>
+
+<details><summary>Griffith</summary>
+
+Do thou thy beauteous splendour arm
+With every grace and winsome charm,
+And from his awful rites seduce
+This Kus'ik's son, the stern recluse.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -383,6 +554,29 @@ to Rambha. [1-64-7]
 
 “Assuming a form of manifold charms (_rūpaṃ bahuguṇaṃ kṛtvā_) and supreme radiance (_paramabhāsvaram_), O auspicious one, cause that ascetic sage Kauśika to swerve from his penance (_tam ṛṣiṃ kauśikaṃ bhadre bhedayasva tapasvinam_)!”
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्वमिति । रूपं सोन्दर्यम् । बहुगुणं लोकोत्तरम् । भेदयस्व प्रलोभयस्व
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अहमिति । कन्दर्पसहितो ऽहं तव पार्श्वतः त्वत्समीपे स्थास्यामि अतः  
+बहुगुणमनेकविधकटाक्षादिविशिष्टमत एव परमभास्वरं रूपं स्वशरीरं कृत्वा  
+तपस्विनं तमृषिं कौशिकं हे रम्भे त्वं भेदयस्व तच्चित्तापकर्षणं  
+कुरुष्वेत्यर्थः । सार्धश्लोक एकान्वयी ॥ १।६४।६,७ ॥
+
+सेति । तस्येन्द्रया वचनं श्रुत्वा अत एवानुत्तमं रूपं कृत्वा ललिता  
+अतिसौन्दर्यविशिष्टा शुचिस्मिता सा रम्भा विश्वामित्रं लोभयामास
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+रूपंसौन्दर्यं बहुभिः--१हावभावादिभिः गुणैरुपेतं, मत्वथर्यियो ऽजन्तः । भेदयस्वकाममोहोत्पादनेन तपसश्चित्तं चालय ॥ ६ ॥
+
+(१ हासभावाक।ग)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -392,6 +586,20 @@ to Rambha. [1-64-7]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing Indra’s words, that comely damsel of luminous smiles, heightening her charms exceedingly inspired Viśvāmitra with desire,
+</details>
+
+<details><summary>Griffith</summary>
+
+Lord Indra ceased. The nymph obeyed; 
+In all her loveliest charms arrayed,
+
+With winning ways and witching smile 
+She sought the hermit to beguile.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -447,6 +655,26 @@ Hearing his command, that graceful nymph of radiant smile (_lalitā śucismitā_
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+He listened to the mellifluous strains of the Cole; and with a delighted heart, he beheld the fair one.
+</details>
+
+<details><summary>Griffith</summary>
+
+The sweet note of that tuneful bird 
+The saint with ravished bosom heard,
+
+And on his heart a rapture passed 
+As on the nymph a look he cast.
+
+But when he heard the bird prolong 
+His sweet incomparable song,
+
+And saw the nymph with winning smile, 
+The hermit's heart perceiv'd the wile.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कोकिलस्य तु शुश्राव वल्गु व्याहरतः स्वनम् ।  
@@ -492,6 +720,25 @@ about the ambience, he incidentally saw and stared at Rambha. [1-64-9]
 
 He heard the sweet, melodious call of the cuckoo singing (_kokilasya tu śuśrāva valgu vyāharataḥ svanam_), and with a gladdened heart (_samprahṛṣṭena manasā_) cast his gaze upon her (_sa cainām anvavaikṣata_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कोकिलस्येति । वल्गु मनोहरम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कोकिलस्येति । व्याहरतः कूजतः कोकिलस्य वल्गुस्वनं मनोहरशब्दं स  
+विश्वामित्रः शुश्राव । ततस्तच्छब्दश्रवणानन्तरमेनां रम्भां  
+सम्प्रहृष्टेनात्यन्तहर्षविशिष्टेन मनसा उदैक्षत अपश्यत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विश्वामित्रसंप्रहर्षःकोकिलस्वनानुभवजसन्तोषः । ततःतस्मादेव हेतोः ॥ ८ ॥
+
+(२ एतदनन्तरं--कोकिलो रुचिरग्राही भेदयामास वै मुनिम्--इत्यधिकंझ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -501,6 +748,11 @@ He heard the sweet, melodious call of the cuckoo singing (_kokilasya tu śuśrā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Anon, listening to the warbling of the Cole and her own incomparable singing, as well as beholding Rambhā, the ascetic began to entertain doubts.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -546,6 +798,25 @@ Then, at that cuckoo’s call, at her peerless song (_gītenāpratimena ca_), an
 
 All three commentators explain the nature of Viśvāmitra’s doubt: “Has she come here by chance of her own accord, or has she been dispatched by Indra to shatter my penance?” (_svata evāsyā yadṛcchayāgamanam utendrapreritāyā mattapobhaṅgārtham_, **Tilaka**).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथेति । तस्य कोकिलस्य शब्देन कूजितेन च रम्भाया गीतेन दर्शनेन च सन्देहम् एतत् किन्निमित्तमिति संशयं गतः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथ रम्भादर्शनानन्तरमेव तस्य कोकिलस्य शब्देन अप्रतिमेनोपमारहितेन  
+रम्भाया गीतेन च दर्शनेन च मुनिर्विश्वामित्रः सन्देहं स्वतो ऽस्या आगमनं  
+परतो वेति संशयपूर्वकविचारम् आगतः प्राप्तः । एकश्चशब्द एवाथे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तस्यकोकिलस्य वसन्तरूपस्य । सन्देहमिति । इयं स्वेच्छया समागता आहोस्विदिन्द्रादिप्रेरिता वेत्येवं रूपम् ॥ ९ ॥
+
+(पूर्वं मेनकाविषयानुभवात्, किमियं मत्तपोनाशनोद्देशेनैव समागता स्यादिति संशयः)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -563,6 +834,23 @@ Perceiving Indra’s stratagem through yogic insight, Viśvāmitra curses Rambh�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And knowing for certain that it was the thousand-eyed deity who had devised all that, that foremost of anchorets, Kuśika’s son, overwhelmed with anger, cursed Rambhā, saying,
+</details>
+
+<details><summary>Griffith</summary>
+
+And straight he knew the Thousand-eyed 
+A plot against his peace had tried.
+
+Then Kus'ik's son indignant laid 
+His curse upon the heavenly maid:
+
+'Because thou wouldst my soul engage 
+Who fight to conquer love and rage,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -613,6 +901,23 @@ Ascertaining through his meditative insight that all this was the doing of the T
 
 **Rāma Varmā (_Tilaka_)** explains that Viśvāmitra ascertained Indra’s plot both by logical inference from the unseasonal music and by yogic meditation (_yuktyā dhyānena ca vijñāya_). Notice the tragic irony in v. 12: in the very act of declaring himself one who strives to conquer passion and anger (_kāmakrodhajayaiṣiṇam_), he succumbs to anger! **Tilaka** remarks that this proves wrath is even harder to conquer than lust (_etena kāmād api krodho durjaya iti sūcitam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सहस्राक्षस्येति । सहस्राक्षस्य तत् रम्भाप्रेषणादि कर्म विज्ञाय  
+क्रोधसमाविष्टः कुशिकात्मजः मुनिपुङ्गवो विश्वामित्रः रम्भां शशाप । एतेन  
+रम्भावियोगे इन्द्रस्या ऽप्यतिदुःखं भविष्यतीति हेतुर्ध्वनितः तेन रम्भाया  
+इन्द्रप्राणप्रियात्वं व्यक्तम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तत्कर्मतस्या लोभनादिकर्म सहस्राक्षस्य प्रेरणामूलमिति विज्ञाययुक्त्या निश्चित्य रम्भां शशापेति ॥ १० ॥
+
+(एतेनरंभाया इन्द्रस्य प्राणप्रियात्वेन तच्छापतो इन्द्रस्यापि दुःखं सूचितमितिशि।)
+
+(१ तत्सर्वंङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -622,6 +927,17 @@ Ascertaining through his meditative insight that all this was the doing of the T
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Since, O Rambhā, you endeavour to seduce me who is bent upon subduing his anger and lust, you shall, O luckless one, remain as a stone for ten thousand years.
+</details>
+
+<details><summary>Griffith</summary>
+
+Stand, till ten thousand years have flown, 
+Ill-fated maid, transformed to stone.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -659,6 +975,28 @@ Rambha, thereof you will become a rocklike statued wastrel. [1-64-12]
 
 “Since you seek to entice me, O Rambhā, while I am striving to conquer passion and wrath (_kāmakrodhajayaiṣiṇam_), you shall stand petrified as a figure of stone for ten thousand years (_daśavarṣasahasrāṇi śailī sthāsyasi_), O wretched one (_durbhage_)!
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदिति । शैली शिलारूपा दुर्भगे दुष्टप्रयत्ने
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तच्छापमेवाह यदिति । हे रम्भे हे दुर्भगे कामक्रोधजयैषिणं मां यत्त्वं  
+लोभयसे तस्मात् दशवर्षसहस्राणि शैली शिलामूर्तिः सती त्वं स्थास्यसि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शैलीशिलाप्रतिमा ॥ ११ ॥
+
+(२ क्रोधयसेङ)
+
+ननु स्वस्वामिनियोगतः प्रवृत्तायाः रम्भायाः को ऽपराधः ? उच्यते । अत एव सो ऽपि अज्ञानात् बतैवं वृथा शापः प्रवृत्त इति पश्चात्तापसहितस्तामनुगृह्णाति--ब्राह्मण इत्यादि । ब्रह्मपुत्रः, वसिष्ठ इति यावत् ॥ १२ ॥
+
+(गोविन्दराजीयानुरोधेनैवमुक्तम्)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -668,6 +1006,29 @@ Rambha, thereof you will become a rocklike statued wastrel. [1-64-12]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And a highly energetic Brāhmaṇa equipped with ascetic energy, will, O Rambhā, deliver you, stained because of my ire.’
+</details>
+
+<details><summary>Griffith</summary>
+
+A Bráhman then, in glory strong, 
+Mighty through penance stern and long,
+
+Shall free thee from thine altered shape; 
+Thou from my curse shalt then escape.'
+
+But when the saint had cursed her so, 
+His breast was burnt with fires of woe,
+
+Grieved that long effort to restrain 
+His mighty wrath was all in vain.
+
+Cursed by the angry sage's power, 
+She stood in stone that selfsame hour.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -718,6 +1079,16 @@ of Brahma. Even though Vishvamitra is at loggerheads with Vashishta, he holds Va
 
 Why does Viśvāmitra immediately grant a means of redemption (_śāpamokṣa_)? All three commentators observe that once his initial burst of fury subsided, he realized it was unjust to punish a servant acting under her master’s orders (_svāmiparatantrāyāḥ kim asyāḥ śāpeneti paścād anugṛhṇāti_, **Govindarāja**; _krodhavegena kartākartṛvivekābhāvaḥ_, **Tilaka**). Following _Kataka_ (_‘vasiṣṭha ity artha iti katakaḥ’_, **Tilaka**), all three identify this future _brāhmaṇa_ redeemer as Brahmā’s son Vasiṣṭha (_brahmaputro vasiṣṭhaḥ_, **Govindarāja**, **Śiromaṇi**).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शापदानोत्तरं शान्तिप्राप्त्या तामनुगृह्णन्नाह तपोबलसमन्वितः अत एव  
+महातेजाः स प्रसिद्धो ब्राह्मणो ब्रह्मपुत्रो वशिष्ठः हे रम्भे  
+मत्क्रोधकलुषीकृतां मत्क्रोधाय कलुषीकृतं कलुषीकरणं
+
+पापाचरणमिति यावत् यस्यास्ताम् । किञ्च मत्क्रोधेन कलुषीकृतां पापाचरणफलं  
+प्रापितां त्वामुद्धरिष्यति त्वत्स्वरूपं प्रापयिता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -727,6 +1098,11 @@ Why does Viśvāmitra immediately grant a means of redemption (_śāpamokṣa_)?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus said that exceedingly energetic and mighty ascetic Viśvāmitra, unable to contain his anger and indignation of heart.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -795,6 +1171,24 @@ Having spoken thus, the great sage Viśvāmitra of mighty splendour, unable to r
 
 **Tilaka** supplies _upāgataḥ_ to govern _saṃtāpam_ (burning remorse over the loss of his ascetic merit, _tapovyayajanyaduḥkhena saṃtāpaṃ paścāttāpam_). In v. 15d, _sa ca_ denotes Indra fleeing in shame alongside Kandarpa.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अशक्रुवन् क्रोधं धारयितुं शमयितुमशक्तः सन्, शप्त्वा सन्तापं गतः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । कोपं धारयितुं नियन्तुमशक्नुवन् महातपा विश्वामित्रः एवमुक्त्वा  
+शप्त्वेत्यर्थः सन्तापं तपोध्वंसनहेतुकपश्चात्तापमागतः प्राप्तः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सन्तापंशापनिमित्तपश्चात्तापम् ॥ १३ ॥
+
+(तोव्ययजन्यदुःखेन संतापंति)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -804,6 +1198,23 @@ Having spoken thus, the great sage Viśvāmitra of mighty splendour, unable to r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And in consequence of his mighty curse, Rambhā was turned into a stone. Hearing the curse of the mighty saint, both Kandarpa and Indra left the place.
+</details>
+
+<details><summary>Griffith</summary>
+
+Kandarpa heard the words he said, 
+And quickly from his presence fled.
+
+His fall beneath his passion's sway 
+Had reft the hermit's meed away.
+
+Unconquered yet his secret foes, 
+The humbled saint refused repose:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -841,6 +1252,31 @@ of that great-saint Love-god and Indra also took flight. [1-64-15]
 
 By his mighty curse Rambhā at once became a statue of stone (_rambhā śailī tadābhavat_); and upon hearing the great sage’s words, both Kandarpa and he (Indra) fled from that place (_kandarpo maharṣeḥ sa ca nirgataḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वामिपरतन्त्रायाः किमस्याः शापेनेति पश्चात्तापेनानु गृह्णाति--ब्राह्मण  
+इति । ब्राह्मणो ब्रह्मपुत्रो वसिष्ठ इत्याहुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वच इति । महर्षेर्वचः रम्भाशापवचः श्रुत्वा कन्दर्पः स च इन्द्रश्च निर्गतः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तस्य विश्वामित्रस्य महता शापेन रम्भा तदा शाकाले शैली अभवत् । स  
+कन्दर्पः चकारेण इन्द्रः महर्षेर्वचः श्रुत्वैव निर्गतः तदाश्रमात् पलायितः  
+। एकश्च एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ कन्दर्पः तस्य महर्षेः वचनं श्रुत्वा निर्गतः, स इन्द्रश्च महर्षेः वचनं श्रुत्वेति शेषः, निर्गतः ॥ १४ ॥
+
+(३ कोपसंतापङ)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -858,6 +1294,11 @@ Grieved by the loss of his ascetic store through unconquered senses, Viśvāmitr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Rāma, on account of his anger, and his sense remaining still unsubdued he found no rest from deterioration of ascetic merit. And coming by decrease of ascetic merit, he thought within himself, ‘No more shall I suffer anger to exercise me,—nor will I ever say anything to any.’
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -908,6 +1349,32 @@ When his store of austerity had thus been robbed away by wrath (_kopena ca tapo 
 **64.16 (indriyair ajitaiḥ)**
 
 Why are Viśvāmitra’s senses called ‘unconquered’ (_ajitaiḥ_) when he resisted Rambhā’s seduction? **Rāma Varmā (_Tilaka_)** explains that in v. 16a _ca_ includes passion alongside wrath (_kopena cāt kāmena ca_): his initial flash of delight at seeing Rambhā caused a slight loss of merit, and his subsequent fury destroyed the rest (_kāmakrodhahatatvād evājitair indriyaiḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इन्द्रियैरजितैरिति । उक्तरीत्या कामक्रोधाहतत्वादिति भावः । इन्द्रियैः  
+हेतुभिः आत्मनः मनसः । शान्तिं दुःखोपशमम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कोपेनेति । अजितैरिन्द्रिर्यैर्हेतुभिः आत्मनः मनसः, शान्तिं दुःखोपशमनम् । न लेभे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कोपेनेति । हे राम कोपेन तपोपहरणे कृते सति महातेजा अपि विश्वामित्रः  
+अजितैः एतत्कर्तृकातिजयरहितैः इन्द्रियैः आत्मनः शान्तिं न लेभे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इन्द्रियैरजितैरिति । उक्तरीत्या कामक्रोधाभ्यां २हृत्वादेवाजितत्वं । तैर्हेतुभिरित्यर्थः । शान्तिंनीरागद्वेषनिजात्मप्रतिष्ठालक्षणां ॥ १५ ॥
+
+(मेनकाप्रसङ्गे कामः, रंभाप्रसङ्गे क्रोध इत्यर्थः ।)
+
+(२ हतत्वाग।)
 </details>
 </details>
 
@@ -969,6 +1436,37 @@ When his austerity had been thus despoiled, this resolve arose in his mind (_bab
 
 In the Southern Recension’s solemn soliloquy (vv. 17–20), **Tilaka** and **Śiromaṇi** gloss _na ca vakṣye_ as refraining from any harsh or cursing speech (_śāpādivacanam_), while **Govindarāja** takes it as a vow of total silence (_maunam eva kariṣyāmi_) and unbroken breath-retention (_kevalaṃ kumbhakaṃ kariṣyāmi_), since passions arise only when the vital breath moves (_ucchvāsena khalu krodhādayo bhaviṣyanti_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नैव क्रोधं गमिष्यामि न च वक्ष्ये कथञ्चन ।
+
+नैवेत्यादि । न च वक्ष्ये कथञ्चन मौनमेव करिष्यामीत्यर्थः ।  
+नोच्छ्वसिष्यामि केवलं कुम्भकं करिष्यामीत्यर्थः । उच्छ्वासेन खलु  
+क्रोधादयो भविष्यन्तीति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बभूवेति । तपोपहरणे कृते सति अस्य विश्वामित्रस्य मनश्चिन्ता विचारः बभूव ।  
+चिन्तोत्तरकालिकं स्वनिश्चयमाह अहमेवं क्रोधं न गमिष्यामि प्राप्स्यामि अत  
+एव कथञ्चनापि न वक्ष्ये दुर्वचनमिति शेषः । चो ऽप्यर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+४ नैव क्रोधं गमिष्यामि न च वक्ष्ये कथञ्चन ।
+
+अथवा नोच्छ्वसिष्यामि संवत्सरशतान्यपि ॥ १७ ॥
+
+न च वक्ष्य इति । शापवचनमिति शेषः ॥ १७ ॥
+
+(१ इन्द्रियैः क्षुभितंङ)
+
+(३ मनश्चिन्ताङ)
+
+(४ नैवंङ।ज)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -978,6 +1476,11 @@ In the Southern Recension’s solemn soliloquy (vv. 17–20), **Tilaka** and **�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And I shall not breathe for an hundred years; and controlling my sense, I shall dry up my body.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1015,6 +1518,20 @@ moods, and I indeed emaciate myself until I become a real conqueror of my own se
 
 “Indeed, I shall not even draw breath for hundreds of years (_nocchvasiṣyāmi saṃvatsaraśatāny api_); with my senses wholly conquered (_vijitendriyaḥ_), I shall dry up my own body (_ahaṃ hi śoṣayiṣyāmi ātmānam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथानन्तरं संवत्सरशतानि वर्षशतत्रयपर्यन्तं नैवोच्छ्वसिष्यामि अत  
+एव विजितेन्द्रियो ऽहमात्मानं क्रोधजनकस्वस्वभावं शोषयिष्याम्येव ।  
+अपिवाशब्दा एवार्थौ हिर्हेतौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आत्मानमिति । सेन्द्रियग्रामं शरीरमित्यर्थः ॥ १८ ॥
+
+(५ तपसोर्जितम्ङ।ज)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1024,6 +1541,33 @@ moods, and I indeed emaciate myself until I become a real conqueror of my own se
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And so long as I do not attain Brāhmaṇa-hood as earned by my austerities, I shall suspending my breath and abstaining from food, stay for a long lapse of time.
+
+And engaged in austerities, my form will not undergo any deterioration.
+</details>
+
+<details><summary>Griffith</summary>
+
+'No more shall rage my bosom till, 
+Sealed be my lips, my tongue be still.
+
+My very breath henceforth I hold 
+Until a thousand years are told:
+
+Victorious o'er each erring sense, 
+I'll dry my frame with abstinence,
+
+Until by penance duly done 
+A Bráhman's rank be bought and won.
+
+For countless yearn, as still as death. I taste no food, I draw no breath,
+
+And as I toil my frame shall stand 
+Unharmed by time's destroying hand.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1080,6 +1624,27 @@ will not undergo any deterioration.' So said Vishvamitra to himself. [1-64-19]
 
 Foreseeing by his _trikālajñatva_ (**Śiromaṇi**) and ascetic power (_tapoyogabalāt_, **Tilaka**) that his bodily limbs (_mūrtayaḥ śarīrāvayavāḥ_, **Tilaka**, **Govindarāja**; _dehākṛtayaḥ_, **Śiromaṇi**) will not perish despite fasting and breathlessness, Viśvāmitra undertakes his peerless thousand-year consecration (_dīkṣām_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अहमिति । यावत्पर्यन्तं ब्राह्मण्यं प्राप्तं भविष्यति तावत्पर्यन्तम्,  
+आत्मानं शरीरं शोषयिष्यामि
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अहमिति । आत्मानं देहम् । तावद्विशोषयिष्यामि यावत् यावता कालेन ब्राह्मण्यं प्राप्तं भविष्यति । अनुच्छ्वसन् उच्छ्वासमकुर्वन्, शाश्वतीः समाः बहून् संवत्सरान् तिष्ठेयमिति, मनश्चिन्ता मनःसङ्कल्पो बभूवेत्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु वर्षशतत्रयपर्यन्तं तादृक्स्थित्यापि यदीप्सितसिद्धिर्न भविता तदा किं  
+कर्तासीत्यत आह तावदिति । यावत् कालं तपसोर्जितं मे ब्राह्मण्यं प्राप्तं  
+स्यात्तावत्कालमनुश्छ्वसन् अछ्वासं निरुन्धन् अभुञ्जानो ऽहं तिष्ठेयम् ।  
+ननु चिरकालं तादृक्स्थित्या देहपातः स्यात्तदा कथमीप्सितसिद्धिरित्यत आह  
+शाश्वतीः समास्तप्यमानस्य मे मूर्तयः देहाकृतयः क्षयं नैव यास्यन्ति  
+एतेनास्य त्रिकालज्ञत्वं व्यक्तम् । हिरेवार्थे सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1090,6 +1655,11 @@ Foreseeing by his _trikālajñatva_ (**Śiromaṇi**) and ascetic power (_tapoyo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+That foremost of ascetics bound himself by this unparalleled vow to lead a life of such self-denial.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1143,6 +1713,50 @@ of Ragu, which is a nonpareil vow in the world." Thus Shataananda continued. [1-
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “While I practise this penance, my bodily limbs shall in no wise waste away to destruction (_nahi me tapyamānasya kṣayaṃ yāsyanti mūrtayaḥ_)!” Thus, O delight of the Raghus, that foremost of sages took up a peerless vow in the world (_cakārāpratimāṃ loke pratijñām_), consecrated for a thousand years (_varṣasahasrasya dīkṣām_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न हीति । मूर्तयः शरीरावयवाः । क्षयं न यास्यन्ति, तपःप्रभावादिति भावः
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे चतुःषष्टितमः सर्गः  
+॥ ६४ ॥
+
+एवमिति । वर्षसहस्रस्य वर्षसहस्रसम्बन्धिनीं वर्षसहस्रानुयायिनीम् ।  
+दीक्षाम् अनुच्छ्वासाभोजनसङ्कल्पम् उद्दिश्येति शेषः । अप्रतिमां  
+निस्तुलाम् । प्रतिज्ञां एवमेव सर्वदा करिष्यामीत्यध्यवसायं चकार
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+न हीति । मूर्तयः अवयवाः
+
+एवमिति । वर्षसहस्रस्य दीक्षां वर्षसहस्रानुवर्तिनीं दीक्षाम् अनुच्छ्वसनादिव्रतसङ्कल्परूपाम् ।
+
+प्रतिज्ञां प्रतिज्ञाताम्, चकार
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां चतुःषष्टितमः सर्गः ॥ ६४ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । हे रघुनन्दन स मुनिपुङ्गवः एवमनेन प्रकारेण वर्षसहस्रस्य दीक्षां  
+निर्वर्तयितुं लोके अप्रतिमामनुपमां प्रतिज्ञां चकार । शब्दाध्याहारान्न  
+चतुर्थीप्रसक्तिः । किञ्च अप्रतिमां वर्षसहस्रस्य दीक्षां दीक्षाकारणीभूतां  
+प्रतिज्ञां चकार
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मूर्तयःशिरःकरचरणाद्यवयवाः न क्षयं यास्यन्ति अनुच्छ्वासाभोजनयोः तपो ऽर्थत्वात् तद्बलेन स्थास्यन्त्येवेति शेषः
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे चतुष्षष्टितमः सर्गः
+
+--
+
+एवं दीक्षामिति । अनुछ्वासाभोजनसङ्कल्पमुद्दिश्येति शेषः । अप्रतिमां--निस्तुलां प्रतिज्ञां सर्वथा एवं करिष्यामीत्यध्यवस्यति स्मेत्यर्थः । नख (२०) मानः सर्गः ॥ २० ॥
+
+( वर्षसहस्रस्यवर्षसहस्रसम्बन्धिनीं दीक्षांगो। वर्षसहस्रस्य दीक्षां निर्वर्तयितुं अप्रतिमां प्रतिज्ञां चकारशि। अप्रतिमां प्रतिज्ञां दीक्षां च चकार इति वा ऽर्थः ।)
 </details>
 </details>
 

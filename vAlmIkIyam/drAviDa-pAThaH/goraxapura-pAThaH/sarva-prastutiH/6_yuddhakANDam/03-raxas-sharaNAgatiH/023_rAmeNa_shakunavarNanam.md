@@ -40,6 +40,15 @@ Beholding ominous portents upon the southern shore—dusty gales, earthquakes, b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then Ráma, peerless in the skill 
+That marks each sign of good and ill,
+
+Strained his dear brother to his breast, 
+And thus with prudent words addressed:
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] निमित्तानि निमित्तज्ञो दृष्ट्वा लक्ष्मणपूर्वजः ।  
@@ -82,6 +91,11 @@ Lakshmana and spoke as follows:
 
 Beholding the portents (_nimittāni_), Lakṣmaṇa&#x27;s elder brother, who was well versed in omens (_nimittajñaḥ_), embraced Saumitri (_saumitriṃ sampariṣvajya_) and spoke these words:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं रामो नलसेतुना तीर्णमहार्णवो महासमरसूचकान्महोत्पातान्दृष्ट्वा चिरप्रार्थिताभीष्टसिद्धिर्भविष्यतीति सन्तुष्टो दृष्टानि निमित्तानि निमित्तज्ञाय लक्ष्मणाय दर्शयति — निमित्तानीति निमित्तज्ञत्वे लक्ष्मणादप्याधिक्यं दर्शयितुं लक्ष्मणपूर्वज इत्युक्तं । संपरिष्वङ्गश्चिरप्रार्थितसमरस्यासन्नत्वात् । निमित्तापेक्षणस्यावश्यकत्वमुक्तं कामन्दके – निमित्तान्येव शंसन्ति शुभाशुभफलोदयम् । तस्मादेतानि शास्त्रज्ञो राजा समुपलक्षयेत् इति ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -91,6 +105,15 @@ Beholding the portents (_nimittāni_), Lakṣmaṇa&#x27;s elder brother, who wa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Now, Lakshman, by the water's side 
+In fruitful groves the host divide,
+
+That warriors of each woodland race 
+May keep their own appointed place.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -140,6 +163,12 @@ array, we shall stand attentive."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Dire is the danger: loss of friends, 
+Of Vánars and of bears, impends.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] लोकक्षयकरं भीमं भयं पश्याम्युपस्थितम् ।  
@@ -188,6 +217,15 @@ world, and torture to the eminent heroes among bears monkeys and demons."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Distained with dust the breezes blow, 
+And earth is shaken from below.
+
+The tall hills rock from foot to crown, 
+And stately trees come toppling down.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -241,6 +279,18 @@ and trees are falling down."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+In threatening shape, with voice of fear, 
+The clouds like cannibals appear,
+
+And rain in fitful torrents, red 
+With sanguinary drops, is shed.
+
+Long streaks of lurid light invest 
+The evening skies from east to west.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मेघाः क्रव्यादसङ्काशाः परुषाः परुषस्वनाः ।  
@@ -286,6 +336,12 @@ roaring and let loose dreadful showers mingled with drops of blood."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And from the sun at times a ball 
+Of angry fire is seen to fall.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -341,6 +397,12 @@ Beasts and birds howl toward the sun, a scorching moon and blood-red solar halo 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+From every glen and brake is heard 
+The boding voice of beast and bird:
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] दीना दीनस्वराः क्रूराः सर्वतो मृगपक्षिणः ।  
@@ -386,6 +448,17 @@ facing towards the sun in great fear."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From den and lair night-prowlers run 
+And shriek against the falling sun.
+
+Up springs the moon, but hot and red 
+Kills the sad night with woe and dread;
+
+No gentle lustre, but the gloom. That heralds universal doom.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -485,6 +558,15 @@ diminished, dreary, inauspicious and coppery."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+A cloud of dust and vapour mars 
+The beauty of the evening stars,
+
+And wild and fearful is the sky 
+As though the wreck of worlds were nigh.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] रजसा महता चापि नक्षत्राणि हतानि च ।  
@@ -536,6 +618,15 @@ dissolution of the world."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Around our heads in boding flight 
+Wheel hawk and vulture, crow and kite;
+
+And every bird of happy note 
+Shrieks terror from his altered throat.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -594,6 +685,12 @@ Foretelling that the earth will soon be mired in flesh and blood, Rāma marches 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Sword, spear and shaft shall strew the plain 
+Dyed red with torrents of the slain.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] शैलैः शूलैश्च खड्गैश्च विमुक्तैः कपिराक्षसैः ।  
@@ -645,6 +742,12 @@ swords hurled by monkeys and demons."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To-day the Vánar troops shall close 
+Around the city of our foes.'
+</details>
 
 <details><summary>मूलम्</summary>
 

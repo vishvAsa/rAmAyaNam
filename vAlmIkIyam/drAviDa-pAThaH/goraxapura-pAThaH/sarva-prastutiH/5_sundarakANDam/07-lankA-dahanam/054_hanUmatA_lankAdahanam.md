@@ -84,6 +84,12 @@ remaining act to be done, with an augmented energy.
 
 Then, surveying Laṅkā (_vīkṣamāṇas tato laṅkām_), the monkey, his heart&#x27;s desire fulfilled (_kṛta-manorathaḥ_) and his high enthusiasm swelling (_vardhamāna-samutsāhaḥ_), pondered what remained of his task (_kārya-śeṣam acintayat_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हनुमत्कर्तृकलङ्काभस्मीकरणं वर्णयितुमाह-- वीक्षमाण इत्यादिभिः । वर्धमानः  
+समुत्साहो यस्य स हनूमान् कार्यशेषम् अवशिष्टकृत्यम् अचिन्तयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -93,6 +99,12 @@ Then, surveying Laṅkā (_vīkṣamāṇas tato laṅkām_), the monkey, his he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'What further deed remains to do 
+To vex the Rákshas king anew?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -136,6 +148,29 @@ to these demons?"
 
 “What indeed still remains (_kiṃ nu khalv avaśiṣṭam_) to be done by me here and now (_iha sāmpratam_), which would generate further torment (_bhūyaḥ saṃtāpa-jananam_) for these rākṣasas?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदेषां भूयःसंतापजननं भवेत्तादृशमवशिष्टं सांप्रतं कर्तव्यं किमिति कार्यशेषमचिन्तयदित्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यदेषां भूयस्सन्तापजननं भवेत् ताहशमेव साम्प्रतं कर्तव्यं किमिति कार्य शेषमचिन्तयदित्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+॥ १ ॥
+
+यदेषां भूयस्सन्तापजननं भवेत् तादृशमेव साम्प्रतं कर्तव्यं किमिति कार्यशेषमचिन्तयादित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चिन्ताकारमाह किमित्यादिभिः । यत्कर्म रक्षसां भूयः संतापजननं भवेत्  
+तदवशिष्टं किमपि कर्म कर्तव्यम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -145,6 +180,15 @@ to these demons?"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The beauty of his grove is marred, 
+Killed are the bravest of his guard.
+
+The captains of his host are slain; 
+But forts and palaces remain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -188,6 +232,29 @@ of the army. The demolition of the fort is still remaining."
 
 “The grove has already been crushed (_vanaṃ tāvat pramathitam_), preeminent rākṣasas (_prakṛṣṭā rākṣasāḥ_) have been slain, and a portion of their army (_balaika-deśaḥ_) has been destroyed; what remains is the destruction of the fortress (_śeṣaṃ durga-vināśanam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेव निश्चिनोति—शेषं दुर्गविनाशनमिति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+बलैक शौलसङ्काशो महान् भूत्वा हस्वतां प्राप्त इत्यनेन देहसौक्ष्म्यात्स्वयमेव बन्धगलनं मुक्तम् । एवं रीत्या बन्धनान्यवशातयत् ।  
+तदेव निश्चिनोति शेषं दुर्गविनाशनमिति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदेव निश्चिनोति शेषं दुर्गविनाशनमिति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अवशिष्टमेव प्रकटयन्नाह वनमिति । प्रकृष्टाः बलवन्तः राक्षसाः हताः  
+बलैकदेशः सेनायाः कश्चिदंशः क्षयितो विनाशितश्च अतः दुर्गविनाशनमेव शेषं  
+पश्यामीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -197,6 +264,12 @@ of the army. The demolition of the fort is still remaining."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Swift is the work and light the toil 
+Each fortress of the foe to spoil.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -239,6 +312,32 @@ Even with a small effort in this task, the work will become fruitful."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Once the fortress is destroyed (_durge vināśite_), our mission will become one of easy toil (_sukha-pariśramam_); through slight effort (_alpa-yatnena_) in this deed, my labor will become fruitful (_saphalaḥ śramaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कर्म समुद्रलङ्घनादि । सुखपरिश्रमं सफलप्रयासम् । तपश्चर्यादिवदित्यर्थः । उक्तमेव विवृणोति—अल्पेति । अस्मिन्सीतान्वेषणप्रवृत्तिरूपे कार्ये यो मया कृतः श्रमः स त्वल्पेन यत्नेन स्वल्पयत्नेन साध्येन करिष्यमाणलङ्कादाहेन सफलो भविष्यति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कर्म पूर्वोक्तं वनभङ्गादिकम्, समुद्रलङ्घनं दूत्यं वा । सुखपरिश्रमं  
+सफलायासम् । शक्यमेतदित्याह अल्पयत्नेनेति । अस्मिन्कार्ये, कृते सतीति  
+शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कर्म समुद्रलङ्घनादिकम् । सुखपरिश्रमं सफलप्रयासम् । न चाशक्यमेतदित्याह अल्पयत्नेनेति । अस्मिन् कार्ये दुर्गविनाशकार्ये, कृते सीति शेषः
+
+केनोपायेन दुर्गविनाशनं स्यात् ? अत आह यो हीति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विनाशनफलमाह दुर्ग इति । दुर्गे विनाशिते सति कर्म मम क्रिया सुखं सुखरूपः  
+परिश्रमो यस्मिन् तत् भवेत् अतः अल्पयत्नेन साध्ये अस्मिन् दुर्गविनाशनरूपे  
+कार्ये निष्पन्ने सतीति शेषः, मम श्रमः सफलः स्यात्
 </details>
 </details>
 
@@ -292,6 +391,32 @@ with these excellent houses (in the city of Lanka)."
 
 “For it is fitting (_nyāyyam_) to offer gratification (_saṃtarpaṇam_) with these finest of mansions (_ebhir gṛhottamaiḥ_) to this bearer of oblations (_havyavāhanaḥ_) who blazes upon my tail (_mama lāṅgūle dīpyate_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह—यो हीति । न्याय्यम् । स्वस्य पीडाया अकरणादिति भावः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स्सश्चारम् ।  
+४० ॥ स इति । अवशातयत् अवाशातयत, अच्यावयदित्यर्थः ॥ ४१-४३ ॥ निहत्वा निहत्य । ल्यबभाव आर्षः । लाङ्गूलकृतार्चिमाली लाङ्गूले कृतज्वालामालः । अर्चिमाली तेजःपुञ्जवानादित्य इव प्रकाशत प्राकाशत । अनित्यत्वादडभावः । अर्चीतीकारान्तत्वमार्षम् ।  
+४४ ॥ इति श्रीगो० श्रीरामायण० शृङ्गारतिलका० सुन्दरकाण्डव्या० त्रिपञ्चाशः सर्गः ।  
+५३ ॥ वीक्षमाण इत्यादि । कृतमनोरथः पर्यातमनोरथः ।  
+४१ ॥ विमुक्त्यनन्तरं पुनः पर्वताकारो भवत ।  
+४३ ॥ प्रदीप्तलाङ्गूलकृतार्चिपाली पुच्छावृतज्वलन इत्यर्थः । अत्र रेफाभावः आर्षः ।  
+४४ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिका व्याख्यायां सुन्दरकाण्डव्याख्यायां त्रिपञ्चाशः सर्गः ।  
+कर्म पूर्वोक्तं वनभङ्गादिकम्, समुद्रलङ्घनं दूत्यं वा । सुख परिश्रमं सफलायासम् । शक्यमेतदित्याह अल्पयत्नेनेति । अस्मिन्कार्ये, कृते सतीति शेषः ।
+
+केनोपायेनेदं सुकरमित्याशङ्क्य तमाह-यो ह्वीति । यः अग्निः । अतिशीतलतया मम महोपकारं कृतवान् । अस्य सन्तर्पणं न्याय्यमित्यर्थः ।  
+केनोपा येन दुर्गविनाशनं स्यात् ? अत आह-यो ह्वीति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सफलत्वे हेतुमाह य इति । मम लाङ्गूले दीप्यते प्रकाशते यो हव्यवाहनो वह्निः  
+अस्य संतर्पणमेभिर्गृहोत्तमैः कर्तुं न्याय्यम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -301,6 +426,18 @@ with these excellent houses (in the city of Lanka)."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Reflecting thus, his tale ablaze 
+As through the cloud red lightning plays,
+
+He scaled the palaces and spread 
+The conflagration where he sped.
+
+From house to house he hurried on, 
+And the wild flames behind him shone.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -343,6 +480,35 @@ charged with lightning.
 
 Then, with his tail blazing (_pradīpta-lāṅgūlaḥ_) like a rain-cloud streaked with lightning (_sa-vidyud iva toyadaḥ_), the great monkey roamed across the rooftops of Laṅkā&#x27;s palaces (_bhavanāgreṣu laṅkāyāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तोयदः संध्यातोदयः । हनूमतो रक्तवर्णत्वात् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तत इत्यादि । अत्र बन्धविमंसनाय पूर्वं तनुसङ्कोचे कृतेपि कार्यार्थमग्निवर्तिः स्थापितेति बोध्यम् । सविद्युदिव तोयद इति सर्वत आवृत्य साधारे दृष्टान्तः ॥ ६-९ ॥ वज्रदंष्ट्रस्येत्यादि सार्धश्लोकः ।  
+तोयदः सन्धूततोयदः, हनुमतो रक्तवर्णत्वात् ।  
+स इति । लाङ्गूलोपसक्ताग्निः लाङ्गूलस्थितो ऽग्निः । मृयुगृहान्मुक्त इव, तथा अतिभीकर इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इत्यादि । अत्र बन्धविस्रसनाय पूर्वं तनुसङ्कोचे कृतेपि  
+कार्यार्थमग्निवर्तिः स्थापितेति बोध्यम् । सविद्युदिव तोयद इति सर्वत  
+आवृत्य सञ्चारे दृष्टान्तः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तोयदः सन्ध्यातोयदः, हनुमतो रक्तवर्णत्वात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । सविद्युत्तोयदो मेघ इव लङ्काया भवनाग्रेषु विचचार
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -360,6 +526,15 @@ Fearlessly bounding from mansion to mansion like the wind, Hanumān hurls doomsd
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each mansion of the foe he scaled, 
+And furious fire its roof assailed
+
+Till all the common ruin shared: 
+Vibhíshan's house alone was spared.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -397,6 +572,29 @@ from one house to another, of the demons.
 
 Observing the rākṣasas&#x27; houses, pleasure-gardens (_udyānāni ca_), and palaces (_prāsādāṃś ca_) from house to house (_gṛhād gṛham_), that fearless (_asaṃtrastaḥ_) monkey moved about.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उद्यानानि गृहारामः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उद्यानानि गृहारामाः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उद्यानानि गृहारामाः
+
+प्रहस्तस्य प्रधानमन्त्रित्वादादौ तद्गृहे ऽग्निप्रक्षेपः, प्रथमं तत्सम्भावनस्यौचित्यात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गृहादिति । राक्षसानां गृहात् उन्नतभवनात् गृहम् उद्यानानि गृहारामांश्च  
+वीक्षमाणो हनूमान् प्रासादान् चचार
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -408,6 +606,15 @@ Observing the rākṣasas&#x27; houses, pleasure-gardens (_udyānāni ca_), and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From blazing pile to pile he sprang, 
+And loud his shout of triumph rang,
+
+As roars the doomsday cloud when all 
+The worlds in dissolution fall.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -473,6 +680,26 @@ fire that is to destroy the world.
 
 **9:** Then the valiant Hanumān leapt (_pupluve_) to another mansion, that of Mahāpārśva (_mahāpārśvasya_), and loosed fire resembling the flames of the doomsday conflagration (_kālānala-śikhopamam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रहस्तस्य प्रधानम-
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रहस्तस्य प्रधानमन्त्रित्वा  
+हुताशनेति । कालोपहतेव प्रलय कालोपहतेव ॥ ८-१० ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रकारमाह अवप्लुत्येत्यादिभिः । महावेगो हनूमान् प्रहस्तस्य  
+मुख्यमन्त्रिणः निवेशने भवने अवप्लुत्य महापार्श्वस्य वेश्म पुप्लुवे  
+तत्राग्निं मुमोच च । श्लोकद्वयमेकान्वयि ॥ ५।५४।८,९ ॥
+
+वज्रेति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -482,6 +709,12 @@ fire that is to destroy the world.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The friendly wind conspired to fan 
+The hungry flames that leapt and ran,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -514,6 +747,12 @@ And likewise the great monkey of mighty splendor (_mahā-tejāḥ_) leapt to [th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And spreading in their fury caught 
+The gilded walls with pearls inwrought,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -551,6 +790,11 @@ Sarana, the intelligent.
 
 And likewise the monkey troop-leader burned the mansion of Indrajit (_indrajito veśma dadāha_); then he burned the palace of Jambumāli (_jambumāleḥ_) and of Sumāli (_sumāleś ca_),
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+जम्बुमाले
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -574,6 +818,12 @@ Methodically burning the rich mansions of Kumbhakarṇa, Makarākṣa, Narāntak
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Till each proud palace reeled and fell 
+As falls a heavenly citadel.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -602,6 +852,27 @@ Methodically burning the rich mansions of Kumbhakarṇa, Makarākṣa, Narāntak
 **14:** and of Karāla, Viśāla, and Śoṇitākṣa (_śoṇitākṣasya caiva hi_), and the palace of Kumbhakarṇa (_kumbhakarṇasya bhavanam_) and of Makarākṣa as well,
 
 **15:** and of Narāntaka, Kumbha, and wicked-souled Nikumbha (_nikumbhasya durātmanaḥ_), and the palace of Yajñaśatru (_yajñaśatroś ca bhavanam_) and likewise of Brahmaśatru (_brahmaśatros tathaiva ca_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दरपूर्वकं त्वरा यदि, तदा रामेण नियममुपासितोऽग्नी रामोपकारार्थं कथमपि शैत्यं किं न करिष्यतीत्यर्थः ।  
+३२ ॥ आनृशंस्यमाश्रितजनदया ।  
+३३ ॥ चिन्तयामास । अनन्तरकर्तव्यमिति शेषः ।  
+३४ ॥ प्रतिक्रिया लङ्कादहनरूपा । मह्यं मम ।  
+३५ ॥ उत्पपात । पुच्छाग्निना बन्धनेन च सहैवेति शेषः ।  
+३६ ॥ विभक्तरक्षःसंबाधं रक्षःसंमर्दरहितम् ।  
+३७ ॥ शैलसंकाशो महान्भूत्वा ह्रस्वतां प्राप्त इत्यनेन देहसौक्ष्म्यात्स्वयमेव बन्धगलनमुक्तम् । एवंरीत्या बन्धनान्यवशातयद्दूरीकृतवान् । विमुक्त्यनन्तरं पुनः पर्वताकारोऽभवत् ।  
+३९ ॥ अर्चिमालीत्यत्र नीरेफतार्षी ।  
+४० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्डे त्रिपञ्चाशः सर्गः ।  
+५३ ॥ वीक्षमाण इति ।
+
+भवनं ददाहेत्यनुकर्षः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+युद्धोन्मत्तस्येति
 </details>
 </details>
 
@@ -660,6 +931,37 @@ Yajnashatru, Brahmashatru, Narantaka, Kumbha as also the evil-minded Nikumbha an
 
 Sparing only the house of Vibhīṣaṇa (_varjayitvā ... vibhīṣaṇa-gṛhaṃ prati_), that bull among monkeys of mighty splendor (_mahā-tejāḥ_) burned them in due order as he strode along (_kramamāṇaḥ krameṇaiva dadāha_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विभीषणेन स्वस्य वधतो रक्षणाद्विभीषणगृहं वर्जयित्वा प्रतिगृहं क्रममाण इत्यन्वयः ।
+
+पूर्वे रावणाद्भीतोऽप्यग्निः सीतातेजःसंबन्धेन निःशङ्कं ददाहेत्युक्तं प्राक् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+देशः सेनैकदेशः । क्षपितः नाशितः । दुर्गविनाशनं पुरविनाशनम् । शेषम् अवशिष्टम् ।  
+कर्म समुद्रलङ्घनादिकम् । सुखपरिश्रमं सफलप्रयासम् । न चाशक्यमेतदित्याह अल्पयत्नेनेति । अस्मिन् कार्ये दुर्गविनाशकार्ये, कृते सतीति शेषः ।  
+रश्मिकेतोरित्यादिपञ्चश्लोकी । वर्जयित्वेति । विभीषणगृहं प्रति वर्जयित्वेति सम्बन्धः ॥ १२-१६ ॥ तेषु तेषिति । भवनेष्विति गृहविशेषणं समृद्धिमत्परम् । ऋद्धिं मणिमुक्ताप्रवालादिकाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रश्मि केतोरित्यादिपञ्चश्लोकी । वर्जयित्वेति । विभीषणगृहं प्रति  
+वर्जयित्वेति सम्बन्धः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वर्जयित्वेति । विभीषणगृहं प्रति वर्जयित्वेति सम्बन्धः । ददाहेति । क्रमेणैव ददाहेत्यर्थः । विभीषणेन स्वस्य वधतो रक्षणाद्विभीषणगृहं वर्जयित्वा प्रतिगृहं क्रममाणो ददाहेत्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वर्जयित्वेति । हरिपुङ्गवो हनूमान् विभीषणगृहं प्रति वर्जयित्वा क्रमेण  
+मुख्याद्यानुपूर्व्या क्रममाणः सन् ददाह
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -707,6 +1009,21 @@ That Hanuma of great fame burnt away wealth in the mansions of the rich.
 
 In those various costly mansions (_teṣu teṣu mahārheṣu bhavaneṣu_), that renowned elephant among monkeys burned the opulent wealth of the wealthy (_gṛheṣv ṛddhimatām ṛddhiṃ dadāha_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ददाह स महाकपिरिति । पूर्वं रावणाद्भीतोऽप्यग्निः सीतातेजस्सम्बन्धेन निश्शङ्कं ददाहेत्युक्तम् ॥ १७-२० ॥ श्वसनेनेति । पूर्वं रावणादतिभीतावग्न्यनिलौ इदानीं राक्षसबलक्षयं देवबलोद्यश्च प्रत्यासन्नं विदित्वा निश्शङ्कावभूतमिति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ददाह स महाकपिरिति । पूर्वं रावणाद्भीतोप्यग्निः सीतातेजस्सम्बन्धेन निश्शङ्कं ददाहेत्युक्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेष्विति । तेषु तेषु भवनेषु ऋद्धिमतां राक्षसानाम् ऋद्धिं ददाह
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -753,6 +1070,11 @@ the house of Ravana the king of demons.
 
 Having passed beyond [the mansions] of all of them (_sarveṣāṃ samatikramya_), the valiant and glorious hero then reached the residence of Rāvaṇa, lord of rākṣasas (_rākṣasendrasya ... rāvaṇasya niveśanam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्वेषामिति । सर्वेषां भवनानि समतिक्रम्य रावणस्य निवेशनमाससाद
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -772,6 +1094,15 @@ Casting his tail-fire upon Rāvaṇa’s jewel-decked palace and roaring like a 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Loud was the roar the demons raised 
+Mid walls that split and beams that blazed,
+
+As each with vain endeavour strove 
+To stay the flames in house or grove.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -830,6 +1161,22 @@ with all good work, the valiant Hanuma roared like a cloud thundering at noon-ti
 
 **20:** having cast off the blazing fire (_pradīptam agnim utsṛjya_) that rested on the tip of his tail (_lāṅgūlāgre pratiṣṭhitam_), the heroic Hanumān roared (_nanāda_) like a cloud at the end of the world-age (_yugānta-jalado yathā_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तत इत्यादि । सर्वमङ्गलशोभिते सर्वमङ्गलद्रव्ययुक्ते ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । तस्मिन् रावणीये मुख्ये गृहे लाङ्गूलाग्रे प्रतिष्ठितं  
+प्रदीप्तमग्निमुत्सृज्य युगान्तजलद इव ननाद । श्लोकद्वयमेकान्वयि ॥  
+५।५४।१९,२० ॥
+
+श्वसनेनेति । श्वसनेन महावायुना संयोगाद्धेतोः महाबलो हुताशनः कालाग्निरिव  
+जज्वाल पवनस्तु प्रदीप्तमग्निं वेश्मसु चारयन् संक्षिपन् सन् प्रावर्धत ।  
+सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -884,6 +1231,24 @@ like a fire that is to destroy the world.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And through union with the Wind (_śvasanena ca saṃyogāt_), the mighty bearer of oblations (_mahā-balaḥ hutāśanaḥ_), becoming exceedingly swift (_ativegaḥ_), blazed up like the doomsday fire (_kālāgnir iva jajvāla_) and swelled mightily (_prāvardhata_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्वसनेन संयोगात्सीताश्वासमिश्रितवायुसंयोगात् । अतएव वायोरपि निर्भयता ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+श्वसनेनेति । दाद्यौ तद्गृहेऽग्निप्रक्षेपः, प्रथमं तत्सम्भावनस्यौचित्यात् ॥ ८-१९ ॥ वर्जयित्वेति । विभीषणगृहं प्रति वर्जयित्वेति सम्बन्धः । ददाहेति । क्रमेणैव ददाहेत्यर्थः । विभीषणेन स्वस्य वधतो रक्षणाद्विभीषणगृहं वर्जयित्वा प्रतिगृहं क्रममाणो ददाहेत्यन्वयः ।
+
+रित्यर्धम् ।  
+अचार्यदिति हेतौ, यतश्चारयाति स्म तत्चारणाद्धेतोस्तानि व्यशीर्यन्ते त्यन्वयः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+श्वसनेनेति । पूर्वं रावणादतिभीतावग्न्यनिलौ इदानीं राक्षसबलक्षयं देवबलोदयञ्च प्रत्यासन्नं विदित्वा निश्शङ्कावभूतामिति भावः
 </details>
 </details>
 
@@ -970,6 +1335,31 @@ were shattered to pieces.
 
 **23:** vast and jewel-filled palaces (_bhavanāni ratnavanti mahānti ca_), crumbled apart (_vyaśīryanta_); with their upper turrets shattered (_bhagna-vimānāni_), they plunged to the surface of the earth (_nipetur vasudhā-tale_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चारयन्निति हेतौ शता । यतश्चारयति स्म ततश्चारणाद्धेतोस्तानि व्यशीर्यन्तेत्यन्वयः ।
+
+भग्नविमानानि भग्नप्रासादानि ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भग्नविमानानि भग्नप्रासादानि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अचारयदिति हेतौ, यतश्चारयति स्म ततश्चारणाद्धेतोस्तानि व्यशीर्यन्तेत्यन्वयः ॥ ५।५४।२२,२३ ॥
+
+भग्नविमानानि भग्नप्रासादानि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तानीति । काञ्चनजालानि महान्ति भवनानि च व्यशीर्यन्त । काञ्चनजालानीति  
+बहुव्रीहिणा भवनविशेषणं वा । अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1028,6 +1418,28 @@ in a form of this monkey!"
 
 like the aerial palaces of perfected beings (_bhavanānīva siddhānām_) [falling] from the sky at the exhaustion of their merit (_puṇya-saṃkṣaye_). A tumultuous uproar (_tumulaḥ śabdaḥ_) arose from the rākṣasas as they fled headlong (_pradhāvatām_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+श्वसनेनेति । पूर्वं रावणादिभीतावग्न्यनिलौ इदानीं राक्षसक्षयं देवबलोदयं च  
+प्रत्यासन्नं विदित्वा निश्शङ्कावभूतामिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तानीति । भग्नानि विमानानि येषां तानि भवनानि पुण्यसंक्षये सिद्धानां  
+भवनानीव वसुधातले निपेतुः
+
+संजज्ञ इति । भग्नः उत्सवो येषाम् उज्झिता श्रीर्येषां ते एव ते इति  
+कर्मधारयः । स्वे स्वे गृहपरित्राणं प्रधावतां राक्षसानां कपिरूपेण एषो  
+ऽग्निरेवायातः हा अतिकष्टम् इति तुमुलः शब्दः संजज्ञे प्रादुर्बभूव ।  
+सार्धश्लोक एकान्वयी । । ५।५४।२४,२५ ॥
+
+कन्दन्त्य इति । अग्निपरीताङ्ग्यः स्तनन्धयधराः गृहीतशिशवः काश्चित्  
+स्त्रियः क्रन्दन्त्यः सत्यः हर्म्येभ्यः पेतुः अभ्रेभ्यः पतन्त्यः  
+सौदामिन्य इव अम्बरात् आकाशवर्तिप्रासादात् पतन्त्यो रेजिरे । सार्धश्लोक  
+एकान्वयी
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1070,6 +1482,38 @@ _________________
 
 from those whose courage was broken and whose splendor was forsaken (_bhagnotsāhojjhita-śriyām_) in defending their own homes (_sve sve gṛha-paritrāṇe_): “Alas (_hā_)! Surely this is Fire himself come in the form of a monkey (_kapi-rūpeṇa_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भग्नोत्साहाश्च ते उज्झितश्रियश्चेत्यर्थः । हा इति तुमुलः शब्दः संजज्ञे इत्यन्वयः ।
+
+पेतुः । अग्नाविति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भग्नोत्साहोर्जितश्रियां भग्नो त्साहाश्चोर्जितश्रियश्चेति विशेषणसमासः । स्तनन्धयः शिशुः ।
+
+क्रन्दन्त्य इति । काश्चित् स्त्रियः हर्म्येभ्यः पेतुरिति सम्बन्धः । सुकेशवंश्यानां जननमात्रे रुद्रेण मातृतुल्यत्ववरप्रदानेपि तदितरेषु तदभावात् स्तनन्धय धरत्वम् । अन्यजातीयाश्च राक्षसास्तत्र सन्त्येव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संजज्ञ इत्यादि । स्वगृहस्य परित्राणे भग्नोत्साहगतश्रियामिति पाठः ।  
+स्वगृहस्य परित्राणे भग्नोत्साहोर्जिताश्रियामिति पाठे उत्साहश्च  
+ऊर्जितश्रीश्च उत्साहोर्जितश्रियौ भग्ने उत्साहोर्जितश्रियौ येषामिति  
+विग्रहः । स्वगृहस्य परित्राणे भग्नोत्साहानां श्रीमतां राक्षसानामिति वा  
+ऽर्थः । हा इति "निपात एकाजनाङ्" इति प्रकृतिभावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भग्नोत्साहोर्जितश्रियां भग्नोत्साहाश्चोर्जितश्रियश्चेति विशेषणसमासः । स्तनन्धयः शिशुः ॥ ५।५४।२५,२६ ॥
+
+अभ्रेभ्यो मेघेभ्यः ॥ ५।५४।२७,२८ ॥
+
+नाग्निरिति । तृणानां काष्ठानां तृणैः काष्ठैरित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1079,6 +1523,15 @@ from those whose courage was broken and whose splendor was forsaken (_bhagnotsā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The women, with dishevelled hair, 
+Flocked to the roofs in wild despair,
+
+Shrieked out for succour, wept aloud, 
+And fell, like lightning from a cloud.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1122,6 +1575,13 @@ clouds in the sky.
 
 Weeping (_krandantyaḥ_), women clasping their nursing infants (_stanaṃdhaya-dharāḥ striyaḥ_) plunged headlong (_sahasā petuḥ_); some, their limbs enveloped in flames (_agni-parītāṅgyaḥ_), [leapt] from the mansions with hair disheveled (_mukta-mūrdhajāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्रन्दन्त्य इति । काश्चित् स्त्रियः हर्म्येभ्यः पेतुरिति सम्बन्धः ।  
+सुकेशवंश्यानां जननमात्रे रुद्रेण मातृतुल्यत्ववरप्रदानेपि तदितरेषु  
+तदभावात् स्तनन्धयधरत्वम् । अन्यजातीयाश्च राक्षसास्तत्र सन्त्येव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1131,6 +1591,15 @@ Weeping (_krandantyaḥ_), women clasping their nursing infants (_stanaṃdhaya-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He saw the flames ascend and curl 
+Round turkis, diamond, and pearl,
+
+While silver floods and molten gold 
+From ruined wall and latice rolled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1177,6 +1646,27 @@ silver, surging from every marvellous house.
 
 As they fell from the sky (_patantyo ... ambarāt_), they shone like flashes of lightning from the clouds (_abhrebhyaḥ saudāmanya iva_). Compacted with diamonds, coral, cat&#x27;s-eye, pearls, and silver (_vajra-vidruma-vaidūrya-muktā-rajata-saṃhatān_),
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अम्बरात् पतन्त्यः अभ्रेभ्यो मेघेभ्यः पतन्त्यः सौदामिन्यः तडित इव रेजिरे ।  
+अभ्रेभ्यो
+
+वज्रेति । भवनानिति पुꣳच्छिङ्गत्वमार्षम् । धातून् सुवर्णादीन् । "धातुरस्तु गैरिके स्वर्णे" भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वज्रेति । भवनानिति पुल्ँलिङ्गत्वमार्षम् । धातून् सुवर्णादीन् । ऽधातुस्तु  
+गैरिके स्वर्णे" इति दर्पः । स्यन्दमानान् स्यन्दतः । अग्नितप्तत्वेन  
+द्रवाभूतस्वर्णादीनित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वज्रेति । वज्रादिसंहतान् वज्रादिसहितान् भवनात् स्यन्दमानान् विचित्रान्  
+धातून् स्वर्णादीन् स हनूमान् ददर्श
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1187,6 +1677,15 @@ As they fell from the sky (_patantyo ... ambarāt_), they shone like flashes of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As fire grows fiercer as he feeds 
+On wood and grass and crackling reeds,
+
+So Hanumán the ruin eyed 
+With fury still unsatisfied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1265,6 +1764,43 @@ at some places and like saffron-flowers at some other places.
 
 **29:** Hanumān was not in the least sated (_kiṃcin na tṛpyati_) in slaying the lords of rākṣasas (_rākṣasendrāṇāṃ vadhe_), nor was the earth [sated] with the rākṣasas slaughtered by Hanumān (_hanūmad-viśastānāṃ rākṣasānām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अग्निसंबद्धाद्भवनाद्धेमरजतादिधातून्स्यन्दमानानन्ददर्श । यथा काष्ठतृणादिदाहादग्निर्न तृप्यति तथा राक्षसवधे क्रियमाणे हनूमान्किंचिदपि न तृप्यति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पूर्वं रावणादिभीतावग्न्यनिलौ इदानीं राक्षसक्षयं देवबलोदयं च प्रत्यासन्नं विदित्वा निश्शङ्कावभूतामिति भावः ॥ २१-२४ ॥ संजज्ञे इत्यादि । स्वगृहस्य परित्राणे भग्नोत्साहगतश्रियामिति पाठः । स्वगृहस्य परित्राणे भग्नोत्साहो जितश्रियामिति पाठे-उत्साहश्च ऊर्जितश्रीश्च उत्साहोर्जितश्रियौ भग्ने उत्साहो जितश्रियौ येषामिति विग्रहः । स्वगृहस्य परित्राणे भग्नोत्साहानां श्रीमतां राक्षसानामिति वाऽर्थः । हा इति "निपात एकाजनाङ्" इति प्रकृतिभावः ।  
+नाग्निरिति । तृणानां काष्ठानां तृणैः काष्ठैरित्यर्थः ॥ २९-३१ ॥ लङ्कापुरपर्वताग्रे लङ्कापुराधारत्रिकूटशिखरे । चूडावलयं ज्वालासमूहं प्रसार्य समु त्थितोऽग्निः विसृष्टः, गृहेष्विति शेषः । भीमपराक्रमः भयङ्करवेगः ।
+
+रामानु०-नाग्निरिति । तृणानां च यथा तथा । हनुमान् राक्षसेन्द्राणां वधे किंचिन्न तृप्यति । न हनूमद्विशस्तानां राक्षसानां वसुन्धरा ॥ इति पाठः ।  
+शिखाः ज्वालाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नाग्निरिति । काष्ठानां तृणानां चेति सम्बन्धसामान्ये षष्ठी ।  
+काष्ठैस्तृणैश्चेत्यर्थः । "पूरणगुण" इत्यादिना षष्ठी वा । अग्निः काष्ठैः  
+तृणैश्च न तृप्यति । हरियूथपः अग्नेः न तृप्यति अग्निना न तृप्यति,  
+अग्निप्रक्षेपणेन न तृप्यतीत्यर्थः । एवं वसुन्धरा विशस्तानां राक्षसानां  
+विशस्तैः राक्षसैः न तृप्यतीति योज्यम् । अनेन राक्षसशवाकीर्णा  
+भूरभूदित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । यथा काष्ठादीनां दाह इति शेषः । अग्निः किंचिन्न तृप्यति तथा  
+राक्षसेन्द्राणां वधे हनूमान् न तृप्यति सकलराक्षसवधमिच्छतीत्यर्थः । तेन  
+सीतादुःखदर्शनासहिष्णुत्वं व्यञ्जितम् हनूमान् विशस्तानां हिंसितानां  
+राक्षसानां धारणे इति शेषः । वसुन्धरा च न तृप्यति  
+निहतसर्वराक्षसवधरणमाकाङ्क्षतीत्यर्थः, तेन  
+पतिवियोगजनितस्वसुतादुःखहेतुकदुःखाक्रान्तत्वं तस्याः सूचितम् । सार्धश्लोक  
+एकान्वयी ॥ ५।५४।२८,२९ ॥
+
+हनूमतेति । रुद्रेण त्रिपुरमिव हनूमता लङ्कापुरं प्रदग्धम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1274,6 +1810,21 @@ at some places and like saffron-flowers at some other places.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But other thoughts resumed their sway 
+When Lanká's town in ruin lay;
+
+And, as his bosom felt their weigh 
+He stood a while to meditate
+
+'What have I done?', he thought with shame, 
+'Destroyed the town with hostile flame.
+
+O happy they whose firm control 
+Checks the wild passion of the soul;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1313,6 +1864,19 @@ the city of Tripura.
 
 By the swift and high-souled monkey Hanumān, that city of Laṅkā was burned to ashes (_laṅkā-puraṃ pradagdhaṃ tat_), just as Tripura was burned by Rudra (_rudreṇa tripuraṃ yathā_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ननु एतावत्पर्यन्तमल्पबलतया स्थितस्य हनुमतः कथमेताहशी शक्तिरित्यत्राह रुद्रेण त्रिपुरं यथेति । "विष्णु रात्मा भगवतो भवस्यामिततेजसः । तस्माद्धनुर्ज्यासंरूपर्शं स विशेषे महेश्वरे ॥ " इत्युक्तरीत्या विष्णवाप्यायिततेजसा रुद्रेण त्रिपुरं यथा दग्धं तथाऽनेनेति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ननु एतावत्पर्यन्तमल्पबलतया स्थितस्य हनुमतः कथमेतादृशी शक्तिरित्यत्राह  
+रुद्रेण त्रिपुरं यथेति । " विष्णुरात्मा भगवतो भवस्यामिततेजसः ।  
+तस्माद्धनुर्ज्यासंस्पर्शं स विषहे महेश्वरे ॥ " इत्युक्तरीत्या  
+विष्ण्वाप्यायिततेजसा रुद्रेण त्रिपुरं यथा दग्धं तथाऽनेनेति भावः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1332,6 +1896,12 @@ As the smokeless, wind-fanned fire crowns Trikūṭa with kiṃśuka-red flames 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who on the fires of anger throw 
+The cooling drops that check their glow.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1382,6 +1952,30 @@ a circle of flames, blazed and rose up to the summit of the mountain on which th
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then that fire of dreadful prowess (_bhīma-parākramo &#x27;gniḥ_), loosed by the swift Hanumān (_hanūmatā vegavatopasṛṣṭaḥ_), rose up on the mountain crest of Laṅkā city (_laṅkā-pura-parvatāgre_) and blazed forth, spreading its halo of crest-flames (_prasārya cūḍā-valayam_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+लङ्कापुरपर्वताग्रे लङ्कापुराधारत्रिकूटशिखरे । तद्वार्तित्वात्तस्यास्तथा निर्देशः । पर्वताग्रस्थलङ्कापुर इति परनिपातो वा । चूडावलयं ज्वालाजाल मित्यर्थः । तत् प्रसार्य विस्तार्य । प्रदीतः विसृष्टः, गृहेष्विति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लङ्कापुरपर्वताग्रे लङ्कापुराधारत्रिकूटशिखरे । तद्वर्तित्वात्तस्यास्तथा  
+निर्देशः । पर्वताग्रस्थलङ्कापुर इति परनिपातो वा । चूडावलयं  
+ज्वलाजालमित्यर्थः । तत् प्रसार्य विस्तार्य । प्रदीप्तः विसृष्टः,  
+गृहेष्विति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+लङ्कापुरपर्वताग्रे लङ्कापुराधारत्रिकूटशिखरे । चूडावलयं ज्वालासमूहं प्रसार्य समुत्थितो ऽग्निः विसृष्टः, गृहेष्विति शेषः । भीमपराक्रमः भयङ्करवेगः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । लङ्कापुरपर्वताग्रे त्रिकूटाचलशृङ्गे इत्यर्थः, हनूमतोपसृष्टः अत  
+एव समुत्थितो ऽग्निः चूडावलयं शिखासमूहं प्रसार्य प्रदीप्तो बभूवेति शेषः
 </details>
 </details>
 
@@ -1446,6 +2040,13 @@ splendour. Those flames of fire shot up, as inflamed by ghee
 
 Equal in form to the fire at the end of the world-age (_yugānta-kālānala-tulya-rūpaḥ_), the wind-fanned fire (_sa-māruto &#x27;gniḥ_) swelled until it touched the sky (_divispṛk_); with smokeless rays (_vidhūma-raśmiḥ_) clinging to the mansions, its flames were fed by the clarified butter of rākṣasa bodies (_rakṣaḥ-śarīrājya-samarpitārciḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+युगान्तेति । भवनेषु राक्षसगृहेषु सक्तः रक्षःशरीराज्येन समर्पितं  
+प्राप्तमर्चिर्येन विधूमरश्मिः समारुतः मारुतसहितः युगान्तकालानलतुल्यरूपो  
+ऽग्निः दिविस्पृक् सन् ववृधे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1457,6 +2058,15 @@ Equal in form to the fire at the end of the world-age (_yugānta-kālānala-tuly
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But woe is me, whom wrath could lead 
+To do this senseless shameless deed.
+
+The town to fire and death I gave, 
+Nor thought of her I came to save,--
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1489,6 +2099,23 @@ _________________
 
 Resembling ten million suns (_āditya-koṭī-sadṛśaḥ_) and of dazzling splendor (_sutejāḥ_), that great fire stood encompassing all of Laṅkā (_laṅkāṃ samastāṃ parivārya_), shining forth as if splitting the cosmic egg (_bhindann ivāṇḍam_) with manifold thunderbolt-like roars (_śabdair anekair aśani-prarūḍhaiḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+इति दर्पः । स्यन्दमानान् स्यन्दतः । अग्नितत्तत्वेन द्रवीभूतस्वर्णादीनित्यर्थः २८ ॥ नाग्निरिति । काष्ठानां तृणानां चेति सम्बन्धसामान्ये षष्ठी । काष्ठैस्तृणैश्चेत्यर्थः । "पूरणगुण-" इत्यादिना षष्ठी वा । अग्निः काष्ठैः तृणैश्च न तृप्यति । हरि यूथपः अग्नेः न तृप्यति अग्निना न तृप्यति, अग्निप्रक्षेपणेन न तृप्यतीत्यर्थः । एवं वसुन्धरा विशस्तानां राक्षसानां विशस्तैः राक्षसैः न तृप्यतीति योज्यम् । अनेन राक्षसशवाकीर्णा भूरभूदित्यर्थः ।  
+मेघेभ्यः ।  
+स०-यथा अग्निर्न तृप्यति तथा हनुमान् राक्षसानां वह्निना वधे सति किंचिन्न तृप्यति स्वल्पं वा न तृप्यति । यद्वा एवं बहुवधे सत्यपि किंचिदिदमिति न तृप्यति ।
+
+आदित्यकोटीति । समाप्तां निःशेषाम् । अशनिप्रहूढैः अशनिवन्निष्ठुरैः । अण्डं ब्रह्माण्डम् ।  
+आदित्येति श्लोकद्वयमेकं वाक्यम् । अम्बरात् अम्बरपर्यन्तं प्रवृद्धः । किंशुकपुष्पचूडः तत्समज्वालः । अग्निः हनुमद्विसृष्टो ऽग्निः । अशनिप्रहूढैः अशनिवन्निष्ठुरैः रेनकैः शब्दैः समाप्तां निःशेषां लङ्कां परिवार्य परिवेष्टच तिष्ठन् ब्रह्माण्डं भिन्दन् महाग्निः प्रलयोऽग्निरिव प्रभुः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आदित्येति । अशनिप्ररूढैः अशनिशब्दवत्प्रकटितैरनेकैः शब्दै अण्डं  
+ब्रह्माण्डं भिन्दन् महाग्निः प्रलयवह्निरिव आदित्यकोटीसदृशः सुतेजा वह्निः  
+लङ्कां परिवार्य तिष्ठन् प्रबभौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1500,6 +2127,14 @@ Resembling ten million suns (_āditya-koṭī-sadṛśaḥ_) and of dazzling spl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Doomed by my own rash folly, doomed 
+To perish in the flames consumed.
+
+If I, when anger drove me wild.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1548,6 +2183,44 @@ of the extinguished fire.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 There, mounting to the sky (_ambarāt_), the fiercely burgeoning fire had harsh radiance (_rūkṣa-prabhaḥ_) and crests like _kiṃśuka_ blossoms (_kiṃśuka-puṣpa-cūḍaḥ_); and thick streaks of smoke from extinguished embers (_nirvāṇa-dhūmākula-rājayaś ca_) shone like blue lotuses (_nīlotpalābhāḥ_) in the form of clouds (_abhrāḥ_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अम्बरात् अम्बरपर्यन्तम् । दिविस्पृक् अभ्रंलिह इत्यर्थः । रक्षःशरीराज्यसमर्पिताचिः रक्षःशरीराण्येवाज्यानि तैः समर्पिताचिः उत्थापितज्वालः ।  
+तत्र तदा
+
+दिविस्पृक् अभ्रंलिहः "हृद्द्युभ्यां ङेरलुग्वक्तव्यः" इति सप्तम्या अलुक् । रक्षःशरीराज्यसमर्पिताचिः रक्षःशरीराण्येवाज्यानि तैस्समर्पिताचिः उत्था पितज्वालः ।  
+स तामिति । वह्निः ज्वालामालापरिक्षेपैः ज्वालासमूहानां प्रसारणैः । लङ्काम् अत्यर्थमदहदिति सम्बन्धः । सः हनुमान् ॥ १-४ ॥ स चेति । संक्रामन् गच्छन् ।  
+अथ रक्षो वचनम्—वज्रीत्यादि । महेन्द्रः वज्रीत्यादि विशेषणं सामर्थ्यविशेषद्योतनार्थम् । उत्तरत्राप्येवमेव गतिः । यमकालयोर्मूर्तिभेदान्न पुनरुक्तिः ।  
+वज्रीति । वज्रित्व त्रिदशेश्वरत्वविशिष्टो महेन्द्र इत्यर्थः । रुद्रोऽग्निः रुद्रतृतीयनयनसम्बन्थाग्निः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दिविस्पृक् अभ्रंलिहः "दृद्द्युभ्यां ङेरलुग्वक्तव्यः" इति सप्तम्या अलुक्  
+। रक्षश्शरीराज्यसमर्पितार्चिः रक्षश्शरीराण्येवाज्यानि तैस्समर्पितार्चिः  
+उत्थापितज्वालः
+
+तत्राम्बरादग्निरतिप्रवृद्धो रूक्षप्रभः किंशुकपुष्पचूडः ।
+
+अम्बरात् अम्बरपर्यन्तम् । किंशुकपुष्पचूडः तत्तुल्यशिखः ।  
+निर्वाणधूमाकुलराजयः पूर्वपूर्वदग्धभवनाग्निनिर्वाणसमयोत्थितधूमैः  
+व्याप्तपङ्क्तयः । अत एव निलोत्पलाभाः निर्वाणधूमानां नीलवर्णत्वादिति भावः  
+। अभ्राः मेघाः पुल्ँलिङ्गत्वमार्षम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दिविस्पृक् अभ्रंलिह इत्यर्थः । रक्षश्शरीराज्यसमर्पितार्चिः रक्षश्शरीराण्येवाज्यानि तैः समर्पितार्चिः उत्थापितज्वालः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्रेति । तत्र तस्मिन् समये अम्बरात् अम्बरं प्राप्य रूक्षा  
+राक्षसविघातकर्तृत्वेन क्रूरा प्रभा यस्य सः किंशुकपुष्पस्येव चूडा यस्य सो  
+ऽग्निः अतिप्रवृद्धो बभूवेति शेषः, नीलोत्पलाभाः निर्वाणानां सर्वत्र  
+प्रसृतानां धूमानाम् आकुलराजयः निबिडपङ्क्तयः अभ्रा इव प्रचकाशिरे
 </details>
 </details>
 
@@ -1709,6 +2382,72 @@ on seeing that city scorched so soon, with its host of living beings, houses and
 
 **38:** Thus spoke all the many eminent hosts of rākṣasas (_bahavo viśiṣṭā rakṣo-gaṇāḥ_) after gathering there (_tatra sametya_), beholding that city suddenly burned down (_dagdhāṃ purīṃ tāṃ sahasā samīkṣya_) together with its multitudes of living beings, its mansions, and its trees (_sa-prāṇi-saṅghāṃ sa-gṛhāṃ sa-vṛkṣām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न्नित्त्वादादौ तद्गृहेऽग्निप्रक्षेपः । प्रथमं तत्संभावनस्यौचित्यात् ।  
+२६ ॥ अभ्रेभ्यो मेघेभ्यः ।  
+२८ ॥ वसुंधरा नेति । मृतराक्षसानां शयनाय लङ्काभूमिर्न पर्याप्ताभूदिति शेषः ।  
+लङ्कापुरपर्वताग्रे लङ्कापुराधारभूतत्रिकूटाचलशिखरे । चूडावलयं शिखासमूहम् । प्राप्तोऽभूदिति शेषः ।  
+विधूमरश्मिर्विधूमज्वालः । रक्षः शरीररूपाज्येन समर्पिता संपादिताचिज्र्वालाविशेषो यस्य सः ।  
+३३ ॥ आम्बरादम्बरपर्यन्तम् । रूक्षप्रभः क्रूरकान्तिः । किंशुकपुष्पवच्चूडा शिखा यस्य सः । निर्वाणानामद्योविच्छिन्नानां खे एव वर्तमानानां धूमानामाकुला राजयो नीलोत्पलाभा अभ्राकाराः सत्यः प्रचकाशिरे ।  
+३४ ॥ वज्रिवत्त्रिदशेश्वरत्वविशिष्टो महेन्द्र इत्यर्थः । रौद्रोऽग्नीः रुद्रतृतीयनयनसंबन्ध्यग्निः ।  
+३७ ॥ विशिष्टा महाबलाः । प्रहस्तादय इत्यर्थः । समीक्ष्य इत्येवमूचुरित्यन्वयः ।  
+३९ ॥ सुपुण्यमतिशयितमर्जितं पुण्यम् ।  
+४० ॥ परिवृत्तयोधा पर्यस्तयोधा ।  
+४१ ॥ स्वयंभुरोषोपहताम् । स्वदिनान्त इति शेषः ।  
+४७ ॥ गृहाग्र्याणां गृहश्रेष्ठानां
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये सुन्दरकाण्डे चतुःपञ्चाशः सर्गः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रक्षोप संहारकर इत्यत्र आर्षस्संलोपः । प्रकोपः प्रकोपकृतमूर्तिविशेषः ।
+
+किं वैष्णवमिति । अत्राद्यो वाशब्दोऽवधारणे । "वा स्यादिकल्पोपमयोरेवार्थे च समुच्चये" इति विश्वः । द्वितीयो वितर्के । अनन्तं त्रिविधपरिच्छेदरहितम् । अव्यक्तं चक्षुराद्यगोचरम् । अचिन्त्यं केवलमनसोऽप्यविषयम् । एकम् अद्वितीयं यद्वैष्णवं सुतेजः पूज्यं धाम तदेव स्वमायया स्वासाधारणया आश्चर्यशक्त्या कपि रूपमेत्य साम्प्रतमागतं वा इति योजना । वैष्णवमिति स्वार्थे अण् । विष्णु शरीरान्तर्वर्तीति वार्थः ।  
+अनन्तं त्रिविधपरिच्छेदरहितम् । अव्यक्तं चक्षुराद्यगोचरम् । अचिन्त्यं मनसोऽविषयम् । एकमद्वितीयम् । वैष्णवं सुतेजः स्वमायया शक्त्या कपिरूपमेत्य रक्षोविनाशायागतं किं वेति योजना ।
+
+विशिष्टाः ज्ञानाधिकाः ।  
+विशिष्टा महाबलाः
+
+किंशुकपुष्पचूडः तत्तुल्यशिखः । निर्वाणधूमाकुलराजयः पूर्वपूर्वदग्धभवनाग्निः । निर्वाणसमयोत्थितधूमैः व्याप्तपङ्क्यः । अत एव नीलोत्पलाभाः निर्वाणधूमानां नीलवर्णत्वादिति भावः । अभ्राः मेघाः । पुंल्लिङ्गत्वमार्षम् ।  
+निर्वाणधूमाकुलराजयः पूर्वदग्धभवनात् निर्वाणसमयोत्थितधूमैर्याकुलपङ्क्यः अभ्राः प्रचकाशिरे इति सम्बन्धः । अभ्रा इति पुंल्लिङ्गत्वमार्षम् ।  
+सुपुण्यम् अतिशये र्जितं पुण्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ रक्षोवचनम् वज्रीत्यादि । महेन्द्रः वज्रीत्यादि विशेषणं  
+सामर्थ्यविशेषद्योतनार्थम् । उत्तरत्राप्येवमेव गतिः ।  
+यमकालयोर्मूर्तिभेदान्न पुनरुक्तिः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आदित्येति श्लोकद्वयमेकं वाक्यम् । अम्बरात् अम्बरपर्यन्तं प्रवृद्धः । किंशुकपुष्पचूडः तत्समज्वालः । अग्निः हनुमद्विसृष्टो ऽग्निः । अशनिप्ररूढैः अशनिवन्निष्टुरैरनेकैः शब्दैः समाप्तां निश्शेषां लङ्कां परिवार्य परिवेष्ट्य तिष्ठन् ब्रह्माण्डं भिन्दन् महाग्निः प्रलयो ऽग्निरिव प्रबभौ
+
+तत्र तदा निर्वाणधूमाकुलराजयः पूर्वदग्धभवनात् निर्वाणसमयोत्थितधूमैर्व्याकुलपङ्क्तयः अभ्राः प्रचकाशिरे इति सम्बन्धः । अभ्रा इति पुँल्लिङ्गत्वमार्षम्
+
+वज्रीति । वज्रित्वत्रिदशेश्वरत्वविशिष्टो महेन्द्र इत्यर्थः । रुद्रो ऽग्निः रुद्रतृतीयनयनसम्बन्ध्यग्निः ॥ ५।५४।३६,३७ ॥
+
+अनन्तं त्रिविधपरिच्छेदरहितम् । अव्यक्तं चक्षुराद्यगोचरम् । अचिन्त्यं मनसो ऽविषयम् । एकमद्वितीयम् । वैष्णवं सुतेजः स्वमायया शक्त्या कपिरूपमेत्य रक्षोविनाशायागतं किं वेति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वज्रीति । अयं वानरः स्वयं काल एव वज्र्याद्यन्यतमो न
+
+संभावनान्तरमाह किमिति । सर्वपितामहत्वादिविशिष्टस्य ब्रह्मणः  
+रक्षोपसंहारकरः प्रकोपः वानररूपधारी सन् इहागतः किम्
+
+किमिति । स्वमायया रक्षोविनाशाय कपिरूपम् एत्य अचिन्त्यं चिन्तयितुमशक्यम्  
+अत एव अव्यक्तम् अनन्तं देशकालवस्तुपरिच्छेदशून्यम् अत एव एकं प्रधानं  
+वैष्णवं महाविष्णुसंबन्धि सुतेजो वा किम्
+
+इतीति । पुरीं लङ्कां दग्धां समीक्ष्य विशिष्टाः प्रधानाः बहवो रक्षोगणाः  
+तत्र रावणसमीपे समेत्य इत्येवंपूर्वसंभावनामूचुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1720,6 +2459,11 @@ on seeing that city scorched so soon, with its host of living beings, houses and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Have caused the death of Janak's child,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1780,6 +2524,22 @@ of birds, animals and trees, cried pitiably with tumultuous noise.
 
 Then wretched Laṅkā (_laṅkā dīnā_), suddenly consumed by fire together with her rākṣasas, horses, chariots, and elephants (_sa-rākṣasā sāśva-rathā sa-nāgā_), and with her flocks of birds, deer, and trees (_sa-pakṣi-saṅghā sa-mṛgā sa-vṛkṣā_), wept aloud in a tumultuous uproar (_ruroda tumulaṃ sa-śabdam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किं वैष्णवमिति । अत्राद्यो वाशब्दो ऽवधारणे । " वा  
+स्याद्विकल्पोपमयोरेवार्थे च समुच्चये" इति विश्वः । द्वितीयो वितर्के ।  
+अनन्तं त्रिविधपरिच्छेदरहितम् । अव्यक्तं चक्षुराद्यगोचरम् । अचिन्त्यं  
+केवलमनसो ऽप्यविषयम् । एकम् अद्वितीयं यद्वैष्णवं सुतेजः पूज्यं धाम तदेव  
+स्वमायया स्वासाधारणया आश्चर्यशक्त्या कपिरूपमेत्य साम्प्रतमागतं वा इति  
+योजना । वैष्णवमिति स्वार्थे अण् । विष्णुशरीरान्तर्वर्तीति वा ऽर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततस्तस्मिन् समये प्रदग्धा लङ्का तदभिमानिदेवता सशब्दमधिकशब्दवत्  
+यथा भवति तथा रुरोद
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1791,6 +2551,18 @@ Then wretched Laṅkā (_laṅkā dīnā_), suddenly consumed by fire together w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The kindled flame shall end my woe, 
+Or the deep fires that burn below,
+
+Or my forsaken corse shall be 
+Food for the monsters of the sea.
+
+How can I meet Sugríva? how 
+Before the royal brothers bow,--
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1846,6 +2618,23 @@ with enjoyments!"
 
 “Alas, father! Alas, dear son! O beloved! O friend (_hā tāta hā putraka kānta mitra_)! Alas, lord of my life! O dear one, our great merit is destroyed (_hataṃ supuṇyam_)!”—as the rākṣasas cried out thus in many ways (_evam bahudhā bruvadbhiḥ_), a most dreadful and terrifying uproar was raised (_śabdaḥ kṛto ghorataraḥ subhīmaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्येवमूचुर्बहवो विशिष्टा रक्षोगणास्तत्र समेत्य सर्वे ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विशिष्टा महाबलाः प्रहस्तादय इत्यर्थः । समीक्ष्य इत्येवमूचुरित्यन्वयः ॥ ५।५४।३९,४० ॥
+
+सुपुण्यम् अतिशयेनार्जितं पुण्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हेति । हा तातेत्यादि बहुधा ब्रुवद्भिः रक्षोभिः घोरतरः शब्दः कृतः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1857,6 +2646,14 @@ with enjoyments!"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I whose rash deed has madly foiled. The noble work in which we toiled?
+
+Or has her own bright virtue shed 
+Its guardian influence round her head?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1909,6 +2706,19 @@ enveloped by flames of fire, with its distinguished heroes killed and with its w
 
 Enveloped in the flames of the fire (_hutāśana-jvāla-samāvṛtā_), her foremost heroes slain (_hata-pravīrā_) and her warriors routed (_parivṛtta-yodhā_), that Laṅkā, overwhelmed by the might of Hanumān&#x27;s wrath (_hanūmataḥ krodha-balābhibhūtā_), became like one struck down by a curse (_śāpopahateva_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+परिवृत्तयोधा परिवृत्तभटा ।  
+परिवृत्तयोधा परावृत्तभटा ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हुताशनेति । हनूमतः क्रोधबलेन अभिभूता तिरस्कृता अत एव हुताशनज्वालसमावृता  
+अत एव हतप्रवीरा अत एव परिवृत्ताः उद्विग्निचित्ताः योधाः भटाः यस्यां सा  
+लङ्का शापोपहतेव बभूव
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1928,6 +2738,12 @@ Beholding Laṅkā scorched like the earth under Svayambhū’s doomsday wrath, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+She lives untouched,--the peerless dame; 
+Flame has no fury for the flame.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1981,6 +2797,29 @@ marked by blazing flames of fire and afflicted by the fury of Brahma the creator
 
 High-minded Hanumān (_hanumān mahā-manāḥ_) beheld Laṅkā in turmoil (_sa-sambhramam_), her rākṣasas terrified and dejected (_trasta-viṣaṇṇa-rākṣasām_), branded by fire with blazing flames (_samujjvalaj-jvāla-hutāśanāṅkitām_), like the earth struck down by the wrath of the Self-Existent One (_svayaṃbhu-roṣopahatām ivāvanim_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हनुमान्महामना इति पाठः । हनुमान् महात्मेति पाठे विषमवृत्तं वा । स्वयंभुकोपोपहतां प्रलये भगवता दग्धामित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हा तातेति । युगपदेव शोके दूराह्वाने च हाशब्दो वर्तते । हा जीवितमित्यत्र  
+संबुद्ध्यलोप आर्षः । हतमिति शेष इत्यन्ये । "आभितः  
+परितस्समयानिकषाहाप्रतियोगे ऽपि " इति द्वितीया वा ।  
+दरिद्रैरशोच्यत्वाद्विशिनष्टि-- भोगयुतं सुपुण्यमिति । सुखाढ्यं सुकृतैकफलं  
+चेत्यर्थः । घोरतरः तीव्रतरः । अत एव सुभीमः भयङ्करः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । ससंभ्रमाः उद्वेगसहिताः अत एव त्रस्ताः भीताः अत एव विषण्णाः  
+त्रयाणां कर्मधारयः राक्षसाः यस्यां तां समुज्ज्वलन्त्यः अतिप्रकाशयुक्ताः  
+ज्वालाः यस्य स एव हुताशनः तेनाङ्किताम् अत एव स्वयंभुकोपोपहतां दिनान्ते  
+स्वयंभुवः कोपेन विनष्टाम् अवनिमिव लङ्कां हनूमान् ददर्श । अत्र  
+स्वयंभुशब्दः शंभुपरः इति न संहारप्रकरणविरोधः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1992,6 +2831,12 @@ High-minded Hanumān (_hanumān mahā-manāḥ_) beheld Laṅkā in turmoil (_sa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The very fire would ne'er consent 
+To harm a queen so excellent,--
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2038,6 +2883,24 @@ son of wind-god, stood at ease.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having shattered the grove crowded with jewel-like trees (_pādapa-ratna-saṃkulam_), slain mighty rākṣasas in battle (_hatvā tu rakṣāṃsi mahānti saṃyuge_), and burned that city garlanded with jewel-like mansions (_gṛha-ratna-mālinīm_), Hanumān, the monkey son of the Wind, stood still (_tasthau_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भङ्क्त्वेति । रत्नशब्दः श्रेष्ठवाची । तस्थौ सङ्कल्पितकार्यस्य परिसमाप्तत्वादुपरतोद्योगोऽभूदित्यर्थः ।  
+तस्थौ सङ्कल्पित
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+परिवृत्तयोधा परावृत्तभटा ॥ ५।५४।४२,४३ ॥
+
+तस्थौ सङ्कल्पितकार्यस्य परिसमाप्तत्वादुपरतोद्योगो ऽभूदित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भङ्क्त्वेति । वनादि भङ्कत्वा रक्षांसि हत्वा लङ्कां दग्धवा हनूमान् तस्थौ
 </details>
 </details>
 
@@ -2096,6 +2959,23 @@ of rays.
 
 Having slain those very numerous rākṣasas (_rākṣasāṃs tān subahūṃś ca hatvā_), shattered that grove of many trees (_vanaṃ ca bhaṅktvā bahu-pādapaṃ tat_), and loosed fire among the rākṣasas&#x27; mansions, the high-souled hero went to Rāma with his mind (_jagāma rāmaṃ manasā mahātmā_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हा तातेति । युगपदेव शोके दूराह्वाने च हाशब्दो वर्तते । हा जीवितमित्यत्र संबुद्धच्लोप आर्षः । हतमिति शेष इत्यत्ये । "अभितः परितस्समयानिकषा हाप्रतियोगेऽपि" इति द्वितीया वा । दारिद्रैरशोच्यत्वाद्द्विजिह्वनिष्ट-भोगयुतं सुपुण्यमिति । सुखाढ्यं सुकृतैकफलं चेत्यर्थः । घोरतरः तीव्रतरः । अत एव सुभीमः भयङ्करः ।  
+जगाम रामं मनसेति । कृतकृत्यत्वाद्रामं गन्तुमियेषेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हनुमान्महामना इति पाठः । हनुमान् महात्मेति पाठे विषमवृत्तं वा ।  
+स्वयंभुकोपोपहतां प्रलये भगवता दग्धामित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स हनूमान् रक्षोभवनेषु अग्निं विसृज्य मनसा रामं जगाम
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2107,6 +2987,15 @@ Having slain those very numerous rākṣasas (_rākṣasāṃs tān subahūṃś
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The high-souled Ráma's faithful wife, 
+Protected by her holy life.
+
+She lives, she lives. Why should I fear 
+For one whom Raghu's sons hold dear?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2160,6 +3049,11 @@ and scattering fire on the houses of demons, the high-souled Hanuma sought Rama 
 
 Then all the hosts of gods (_deva-gaṇāś ca sarve_) ardently praised (_pratuṣṭuvuḥ_) that foremost of monkey heroes (_vānara-vīra-mukhyam_), of mighty strength, equal in speed to the wind (_māruta-tulya-vegam_), the wise and preeminent son of Vāyu (_vāyu-sutaṃ variṣṭham_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततो ऽनन्तरं वानरवीरमुख्यं हनूमन्तं सर्वे देवगणाः प्रतुष्टुवुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2171,6 +3065,21 @@ Then all the hosts of gods (_deva-gaṇāś ca sarve_) ardently praised (_pratu�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Has not the pitying fire that spared 
+The Vánar for the lady cared?'
+
+Such were his thoughts: he pondered long, 
+And fear grew faint and hope grew strong.
+
+Then round him heavenly voices rang, 
+And, sweetly tuned, his praises sang:
+
+'O glorious is the exploit done 
+By Hanumán the Wind-God's son.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2225,6 +3134,11 @@ most excellent.
 
 And all the gods, the bulls among sages (_muni-puṅgavāś ca_), the gandharvas, vidyādharas, and serpents (_gandharva-vidyādhara-pannagāś ca_), and all great beings there attained supreme joy of peerless form (_jagmuḥ parāṃ prītim atulya-rūpām_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+देवा इति । देवादयः परां प्रीतिं जग्मुः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2242,6 +3156,12 @@ Shining like the ray-garlanded sun atop a palace pinnacle, Hanumān quenches his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The flames o'er Lanká's city rise: 
+The giants' home in ruin lies.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2283,6 +3203,25 @@ brightly, after burning the beautiful City of Lanka.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having shattered the grove (_bhaṅktvā vanam_), slain the rākṣasas in battle (_hatvā rakṣāṃsi saṃyuge_), and burned the dreadful city of Laṅkā (_dagdhvā laṅkā-purīṃ bhīmām_), that great monkey of mighty splendor shone forth (_rarāja sa mahā-kapiḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भङ्क्त्वेति । रत्नशब्दः श्रेष्ठवाची । तस्थौ सङ्कल्पितकार्यस्य  
+परिसमाप्तत्वादुपरतोद्योगो ऽभूदित्यर्थः ॥ ५।५४।४४,४५ ॥
+
+स राक्षसांस्तान् सुबहूंश्च हत्वा वनं च भङ्क्त्वा बहुपादपं तत् ।
+
+विसृज्य रक्षोभवनेषु चाग्निं जगाम रामं मनसा महात्मा ॥
+
+\[ततो महात्मा हनुमान् मनस्वी निशाचराणां क्षतकृत् कृतार्थः ।
+
+रामस्य नाथस्य जगत्त्रयाणां श्रीपादमूलं मनसा जगाम ॥ \]
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भङ्क्त्वेति । रराज शुशुभे
 </details>
 </details>
 
@@ -2345,6 +3284,14 @@ celestial's musicians, got a colossal surprise.
 
 Standing upon the wondrous summit-terrace of the foremost palace (_gṛhāgrya-śṛṅgāgra-tale vicitre_), that lion among monkey-kings (_vānara-rāja-siṃhaḥ_), garlanded with flames made by his blazing tail (_pradīpta-lāṅgūla-kṛtārcimālī_), shone forth like the ray-garlanded sun (_vyarājatāditya ivārcimālī_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गृहेति । विचित्रे गृहाग्र्याणां गृहश्रेष्ठानां शृङ्गाग्रतले  
+परप्रासादभूमौ प्रतिष्ठितः अर्चिमाली आदित्य इव  
+प्रदीप्तलाङ्गूलकृतार्चिमाली वानरराजसिंहः व्यराजत । अत एव  
+निर्देशादर्चिशब्दो ऽप्यस्तीति प्रतीयते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2354,6 +3301,12 @@ Standing upon the wondrous summit-terrace of the foremost palace (_gṛhāgrya-�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O'er roof and wall the fires have spread, 
+Nor harmed a hair of Sítá's head.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2393,6 +3346,16 @@ beings were frightened, thinking of him as a fire that is to destroy the world.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having thoroughly afflicted all of Laṅkā (_laṅkāṃ samastāṃ sampīḍya_), that great monkey, a bull among monkeys (_hari-puṅgavaḥ_), then quenched the fire on his tail in the ocean (_lāṅgūlāgniṃ nirvāpayām āsa tadā samudre_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+लङ्कामिति । निर्वापयामास लांगूलाग्निं शमयामास
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लङ्कामिति । समस्तां लङ्कां संपीड्य लाङ्गूलाग्रिं समुद्रे निर्वापयामास
 </details>
 </details>
 
@@ -2448,6 +3411,16 @@ serpents, Yakshas the spirits and all great living beings attained a great joy.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the gods together with the gandharvas, the siddhas, and the supreme sages (_siddhāś ca paramarṣayaḥ_), beholding that Laṅkā burned to ashes (_dṛṣṭvā laṅkāṃ pradagdhāṃ tām_), went into the utmost amazement (_vismayaṃ paramaṃ gatāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र देवाः सगन्धर्वाः सिद्धाश्च परमर्षयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । लङ्कां प्रदग्धां दृष्ट्वा देवादयः परमं विस्मयं गताः
 </details>
 </details>
 

@@ -53,6 +53,11 @@ _________________
 
 Of old in the Tretā age, O Rāma (_purā tretāyuge rāma_), there was a forest of vast extent (_babhūva bahu-vistaram_), stretching a hundred yojanas all around (_samantād yojana-śatam_), devoid of wild beasts and forsaken by birds (_vimṛgaṃ pakṣi-varjitam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुरेत्यादि । पुरा त्रेतायुगे पूर्वचतुर्युगवर्तित्रेतायुगे । बहुविस्तरं बहुविस्तारम् । पक्षिवर्जितमिति । अरण्यं अभूदिति शेषः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -87,6 +92,16 @@ _________________
 
 While practicing supreme austerity in a tract of that uninhabited wilderness (_tasmin nirmānuṣe ’raṇye kurvāṇas tapa uttamam_), O gentle one, I set forth to traverse and explore that forest (_aham ākramituṃ saumya tad araṇyam upāgamam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्मिन्नरण्ये तदेकदेशे उत्तमं तपः कुर्वाणोऽहं तदारण्यमाक्रमितुमासमन्तात्पर्यटनेन कृत्स्नमवगन्तुमुपागममुपगतवानस्मि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्मिन्नरण्ये तदेकदेशे । तपः कुर्वाणोऽहं तदरण्यमाक्रमितुं आसमन्तात्पर्यटनं कृत्वा कार्येनावगन्तुं । उपागमं उपगतवान् ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -120,6 +135,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 I could not adequately describe the splendor of that forest (_tasya rūpam araṇyasya nirdeṣṭuṃ na śaśāka ha_), with its sweet-tasting fruits and roots (_phala-mūlaiḥ sukhāsvādaiḥ_) and trees of manifold forms (_bahurūpaiś ca pādapaiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्य रूपमिति । सुखावहम् । स्वरूपमित्यर्थः । न शशाक न शक्तवान् । अपरोक्षे लिडार्षः । तदेवाह—फलमूलैरिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निर्देष्टुं परिज्ञातुं । न शशाक नाशक्नुवं । तस्य रूपमिति । सुखावहंरूपमित्यर्थः ॥ ३-४ ॥
 </details>
 </details>
 
@@ -189,6 +214,16 @@ _________________
 
 crowded with day-lotuses and blue water-lilies (_padmotpala-samākīrṇam_), wholly free of clinging moss (_samatikrānta-śaivalam_), utterly marvelous as it were (_tad āścaryam ivātyartham_), peerless and delightful to drink (_sukhāsvādam anuttamam_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुखास्वादं सुखावहप्राशनपानीयवत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुखास्वादं । सुखावहप्राशनपानीयवदित्यर्थः ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -224,6 +259,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 spotless and unruffled (_arajaskaṃ tathā ’kṣobhyam_), resplendent and teeming with flocks of water-birds (_śrīmat pakṣi-gaṇāyutam_); and near that lake stood a great and wondrous hermitage (_samīpe tasya saraso mahad adbhutam āśramam_),
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अरजस्कं निर्मलम् ॥ ६ ॥
 </details>
 </details>
 
@@ -267,6 +307,20 @@ _________________
 
 ancient and exceedingly sacred (_purāṇaṃ puṇyam atyartham_), yet empty of ascetics (_tapasvi-jana-varjitam_); there, O bull among men (_puruṣarṣabha_), I passed a summer night (_tatrāham avasaṃ rātriṃ naidāghīm_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नैदाघीं निदाघसम्बन्धिनीम् ।
+
+काल्यं प्रातःकर्तव्यं स्नानादिकमुद्दिश्योत्थाय तत्सरो गन्तुमुपचक्रमे । अपरोक्षे लिडार्षः । अरजो निर्मलम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नैदाघीं निदाघसंबन्धिनीम् ॥ ७ ॥
+
+काले साधु काल्यं, प्रातःकालकर्तव्यं स्नानकर्म उद्दिश्य उत्थाय उपचक्रमे । अपरोक्षेपि लिडार्षः ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -300,6 +354,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Rising at daybreak to perform my morning rites (_prabhāte kālyam utthāya_), I approached that lake (_saras tad upacakrame_); and then I beheld there in a certain spot (_athāpaśyaṃ ... tatra kvacit_) a corpse, plump and untouched by decay (_śavaṃ ... supuṣṭam ajaram_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लक्ष्म्या । उपेतमिति शेषः । तमर्थं चिन्तयानः किमिदं स्यादिति चिन्तयानः । शवः सन्नपि निर्मलो लक्ष्मीयुक्तश्चेति । किमिदमिति स्वदृष्टार्थविषयकचिन्तां कुर्वाण इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लक्ष्म्या उपेतमिति शेषः ॥ ९-१५ ॥
 </details>
 </details>
 
@@ -382,6 +446,11 @@ _________________
 
 **11:** Then within a single moment (_athāpaśyaṃ muhūrtena_), I beheld a divine, wondrously visible aerial chariot (_divyam adbhuta-darśanam vimānam_), supremely grand, yoked with swans, and swift as thought (_paramodāraṃ haṃsayuktaṃ manojavam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अत्यर्थमतिरूपवन्तम् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -437,6 +506,18 @@ _________________
 
 **13:** Some sang celestial melodies (_gāyanti divya-geyāni_) and others played musical instruments (_vādayanti tathā ’parāḥ_); still others sported with joyous sounds (_kṣvelayanti tathā cānyāḥ_) while others danced (_nṛtyanti ca tathā ’parāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दोधूयुरिति यङ्लुगन्तस्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संस्प्रष्टुं शुद्धाचमनं कर्तुमित्यर्थः ॥ १६-१७ ॥
+
+अहमित्यस्यक्रियाभेदाद्भेदः ॥ १८-१९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -482,6 +563,11 @@ _________________
 
 **15:** Then, quitting his lion-throne like the sun descending from the crest of Mount Meru (_siṃhāsanaṃ tyaktvā meru-kūṭam ivāṃśumān_), and stepping down from the aerial car while I looked on, O Rāma (_paśyato me tadā rāma vimānād avaruhya ca_), that celestial being devoured that corpse (_taṃ śavaṃ bhakṣayāmāsa sa svargī_), O delight of the Raghus.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पश्यतो मे । समक्षमिवित शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -510,6 +596,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having thus eaten to his heart’s content of that abundant, rich-fleshed meat (_bhuktvā yathākāmaṃ māṃsaṃ bahu supīvaram_), the celestial dweller stepped down into the lake and proceeded to sip water for purification (_avatīrya saraḥ svargī saṃspraṣṭum upacakrame_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संस्प्रष्टुं शुद्धाचमनं कर्तुम् ।
 </details>
 </details>
 
@@ -657,6 +748,16 @@ _________________
 
 “To whom could belong such a nature and a diet approved of the gods (_kasya syād īdṛśo bhāva āhāro deva-sammataḥ_)? Great wonder fills me, O gentle one; I wish to hear the truth (_āścaryaṃ vartate saumya śrotum icchāmi tattvataḥ_)—for I do not deem this corpse fitting food for you (_nāham aupayikaṃ manye tava bhakṣyam idaṃ śavam_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हे देवसंमत देवतुल्य, ईदृश आहार ईदृशो भावश्च कस्य स्यान्न कस्यापि । अतो हेतोस्त्वयीदं द्वयं दृष्ट्वा आश्चर्यं मे वर्तते, तस्मात्सर्वं तत्त्वतः श्रोतुमिच्छामि
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आहारः ईदृशो भावश्च देवसंमतः । अतः आश्चर्यमेव वर्तते । अतस्तत्सर्वं तत्त्वतः श्रोतुमिच्छामि ॥ २०-२२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -700,6 +801,15 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Addressed thus with curious yet gracious and truthful speech, O lord of men (_kautūhalāt sūnṛtayā girā ca_), that dweller of heaven (_nākī_), having heard all these words of mine, recounted everything to me just as it happened (_sarvaṃ tathā cākathayan mameti_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ तत्प्राप्तिकथनम्—पुरेति । पूर्वचतुर्युगवर्तिन्नेतायुगे बहुविस्तरं बहुविस्तारं पक्षिवर्जितमरण्यमभूदिति शेषः ।  
+१२ ॥ चन्द्ररश्म्याभैः । चामरैरिति शेषः ।
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्य उत्तरकाण्डे सप्तसप्ततितमः सर्गः ।  
+७७ ॥ अष्टसप्ततितमः सर्गः ।
 </details>
 </details>
 

@@ -47,6 +47,12 @@ Informed that Rāma and the Vānara hosts have besieged Laṅkā, an enraged Rā
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 1–4)</summary>
+
+Still was the cry,'The Vánar foes 
+Around the leaguered city close.'
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततस्ते राक्षसास्तत्र गत्वा रावणमन्दिरम् ।  
@@ -67,6 +73,11 @@ Informed that Rāma and the Vānara hosts have besieged Laṅkā, an enraged Rā
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then those _rākṣasas_, having gone there to the palace of Rāvaṇa (_rāvaṇamandiram_), reported that the city was besieged (_purīṃ ruddhām_) by Rāma together with the Vānaras.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ युद्धारम्भो द्विचत्वारिंशे – तत इति ॥ तत्र तस्मिन्काले ॥ १ ॥
 </details>
 </details>
 
@@ -119,6 +130,16 @@ the necessary arrangements for the war and ascended his mansion.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing that the city was besieged, the night-stalker (_niśācaraḥ_), his wrath aroused (_jātakrodhaḥ_), doubled the defensive arrangements (_vidhānaṃ dviguṇaṃ kṛtvā_) and ascended his lofty palace (_prāsādam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विधानम् । द्वाराणां रक्षाविधानमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विधानं रक्षणविधिं । द्विगुणं पूर्वस्मादधिकम् ॥ २ ॥
 </details>
 </details>
 
@@ -173,6 +194,11 @@ forests all being covered by innumerable troops of monkeys, waiting for war.
 
 He beheld Laṅkā—along with its mountains, woods, and groves (_saśailavanakānanām_)—hemmed in on all sides by innumerable troops of monkeys (_asaṃkhyeyair harigaṇaiḥ_) eager for battle.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । सर्वत आवृतामित्यन्वयः ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -226,6 +252,16 @@ reflected: "How can they be exterminated?"
 
 Seeing the entire earth turned tawny (_vasudhāṃ kapilīkṛtām_) by all the Vānaras, he fell into deep anxiety (_cintāparo &#x27;bhavat_), pondering, “How can they be destroyed (_kathaṃ kṣapayitavyāḥ syuḥ_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कपिलीकृतां कपिलवर्णवत्सद्दशीकृताम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कबलीकृतां आच्छादितां । कपिलीकृतामितिपाठे वानरवर्णेन कपिलीकृतां । क्षपयितव्याः नाशयितव्याः । एत इति शेषः ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -235,6 +271,12 @@ Seeing the entire earth turned tawny (_vasudhāṃ kapilīkṛtām_) by all the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+King Rávan from the terrace gazed 
+And saw, with eyes where fury blazed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -278,6 +320,11 @@ surprise, Ravana gazed on Rama and his troops of monkeys.
 
 After reflecting for a very long time (_cintayitvā suciram_) and summoning his fortitude (_dhairyam ālambya_), the wide-eyed Rāvaṇa (_āyatalocanaḥ_) gazed upon Rāghava and the Vānara battalions.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आयतलोचन इत्यनेन विस्मयातिशय उच्यते ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -287,6 +334,15 @@ After reflecting for a very long time (_cintayitvā suciram_) and summoning his 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Vánar host in serried ranks 
+Press to the moat and line the banks,
+
+And, first in splendour and in place, 
+The lion lord of Raghu's race.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -325,6 +381,16 @@ and saw Lanka being guarded on all sides and thronged with demons.
 
 Rāghava, joyful along with his army, advanced toward [the ramparts] (_pupluve_), and beheld Laṅkā well-guarded (_guptām_) and encompassed on all sides by _rākṣasas_.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुदितः पुप्लुवे । नामशब्दो वाक्यालंकारे । प्राकारसमीपमिति शेषः । रामाधिरूढवानरप्लवनं रामे उपचर्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुप्लुवे नाम पूर्वस्थानात् प्राकारसन्निकृष्टं प्रदेशं प्राप्त इत्यर्थः ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -342,6 +408,15 @@ Beholding banner-decked Laṅkā, Rāma grieves for Sītā suffering in captivit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Ráma looked on Lanká where 
+Gay flags were streaming to the air,
+
+And, while keen sorrow pierced him through, 
+His loving thoughts to Sitá flew:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -385,6 +460,16 @@ Seetha with a distressed heart.
 
 Beholding Laṅkā gay with variegated banners and pennants (_citradhvajapatākinīm_), Dāśarathi went at once [in thought] to Sītā with an afflicted heart (_dūyamānena cetasā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मनसा जगाम सस्मार ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दूयमानेनेति । सीतां स्मृत्वा दुःखितोभूदित्यर्थः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -394,6 +479,15 @@ Beholding Laṅkā gay with variegated banners and pennants (_citradhvajapatāki
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 8–11)</summary>
+
+'There, there in deep affliction lies 
+My darling with the fawn-like eyes.
+
+There on the cold bare ground she keeps 
+Sad vigil and for Ráma weeps.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -438,6 +532,16 @@ account."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Here that fawn-eyed daughter of Janaka (_mṛgaśāvākṣī janakātmajā_), tormented by grief (_śokasaṃtaptā_), emaciated, and sleeping on the bare ground (_sthaṇḍilaśāyinī_), suffers torment on my account (_matkṛte_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मत्कृते मन्निमित्तं शोकंसंतप्तापि पीड्यते । मदर्थं रामस्यैवं महाक्लेशोऽजायत इति खिन्ना भवतीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मृगशाबाक्षीत्यनेन शोकानर्हत्वमुच्यते । स्थण्डिलशायिनी भूतलशायिनी ॥ ८ ॥
 </details>
 </details>
 
@@ -484,6 +588,16 @@ the monkeys to destroy the enemies forthwith.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Reflecting upon Vaidehī being thus tormented (_nipīḍyamānām_), the righteous-souled Rāma (_dharmātmā rāmaḥ_) swiftly commanded the Vānaras to slay the enemies (_dviṣatāṃ vadhe_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निपीड्यमानाम् । उक्तरीत्येति शेषः । आज्ञापयदाज्ञप्तवान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पीड्यमानां राक्षसीभिरिति शेषः । धर्मात्यनेन दयालुत्वमुच्यते ॥ ९ ॥
 </details>
 </details>
 
@@ -540,6 +654,16 @@ another filled the air with their roaring resembling those of lion.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 When that speech was uttered by Rāma of unwearied deeds (_akliṣṭakarmaṇā_), the vying monkeys (_saṃgharṣamāṇāḥ plavagāḥ_) made [the sky] resound with lion-roars (_siṃhanādair anādayan_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संघर्षमाणा अग्रे भवितुं परस्परं स्पर्धमानाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वचने आज्ञापनरूपे । सङ्घर्षमाणाः स्पर्धमानाः । अनादयन् लङ्कामितिशेषः ॥ १० ॥
 </details>
 </details>
 
@@ -602,6 +726,16 @@ besieged by Rama along with his monkeys.
 
 “Let us shatter (_vikirāma_) this Laṅkā with mountain crags (_śikharaiḥ_) or with our very fists (_muṣṭibhir eva vā_)!”—thus did all the Vānara troop-commanders resolve in their minds (_dadhire sarve manāṃsi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विकिराम विदारयाम ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विकिराम चूर्णयाम । मनांसि दधिरे निश्चयं चक्रुरित्यर्थः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -611,6 +745,11 @@ besieged by Rama along with his monkeys.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Mad with the thought, 'Charge, charge,' he cried.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -649,6 +788,16 @@ monkey-generals stood prepared (for the attack).
 
 Lifting up huge mountain peaks and crags (_giriśṛṅgāṇi mahānti śikharāṇi ca_), and uprooting diverse trees (_tarūṃś cotpāṭya vividhān_), the Vānara troop-commanders stood ready.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गिरिशृङ्गाणि सूक्ष्माणि । ‘शृङ्गं स्यात्पर्वतस्याग्रे शिखरे खण्डशैलकेऽ इति निघण्टुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शिखराणि पर्वतखण्डान् । शिखरं शैलखण्डमिति संग्रहकारः । तिष्ठन्ति अतिष्ठन् ॥ १२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -666,6 +815,11 @@ Before the very eyes of Rāvaṇa, the golden-hued Vānara battalions storm La�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 13–14)</summary>
+
+'Let earth with Rákshas blood be dyed.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -708,6 +862,11 @@ columns, began to scale the heights of Lanka, while Ravana stood gazing.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Even as the lord of _rākṣasas_ looked on (_prekṣato rākṣasendrasya_), those armies in their respective divisions (_bhāgaśaḥ_) scaled Laṅkā at that time to fulfill the cherished desire of Rāghava (_rāghavapriyakāmārtham_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रेक्षतः प्रेक्षमाणमनादृत्य । तान्यनीकानि वानरानी कानि । भागशः स्वस्वनियुक्तप्रदेशे । लङ्कां लङ्काप्राकारं । राघवप्रियकामार्थं रामप्रीतिसिद्ध्यर्थमित्यर्थः ॥ १३ ॥
 </details>
 </details>
 
@@ -763,6 +922,11 @@ in Rama's service.
 
 Those copper-faced, golden-hued [monkeys] (_tāmravaktrā hemābhāḥ_), having staked their lives for Rāma&#x27;s sake (_rāmārthe tyaktajīvitāḥ_) and fighting with _sāla_ trees and mountains (_sālabhūdharayodhinaḥ_), charged straight toward Laṅkā.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यक्तजीविताः आशंसायां भूतवच्च इति क्तः ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -772,6 +936,12 @@ Those copper-faced, golden-hued [monkeys] (_tāmravaktrā hemābhāḥ_), having
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Responsive to his call rang out 
+A loud, a universal shout,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -815,6 +985,11 @@ trees, mountain-tops and fists.
 
 With trees, mountain peaks, and their fists (_drumaiḥ parvatāgraiś ca muṣṭibhiś ca_), those leaping monkeys shattered (_mamanthuḥ_) the countless rampart-crests (_prākārāgrāṇy asaṃkhyāni_) and arched gateways (_toraṇāni_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अरण्यानि उद्यानानि । तोरणानि बहिर्द्वाराणि ममन्थुः बभञ्जुरित्यर्थः ॥ १५-१६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -824,6 +999,15 @@ With trees, mountain peaks, and their fists (_drumaiḥ parvatāgraiś ca muṣ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As myriads filled the moat with stone, 
+Trees, rocks, and mountains overthrown,
+
+And charging at their leader's call 
+Pressed forward furious to the wall.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -867,6 +1051,11 @@ grasses and logs of wood.
 
 And the Vānaras filled up the moats (_parikhān pūrayantaś ca_)—reservoirs of pellucid water (_prasannasalilāśayān_)—with dust, mountain crags, grass, and timber (_pāṃsubhiḥ parvatāgraiś ca tṛṇaiḥ kāṣṭhaiś ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिखानिति पुंस्त्वमार्षम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -876,6 +1065,12 @@ And the Vānaras filled up the moats (_parikhān pūrayantaś ca_)—reservoirs 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 17–19)</summary>
+
+Some in their headlong ardour scaled 
+The rampart's height, the guard assailed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -919,6 +1114,11 @@ thousands, in crores and even hundreds of crores.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then troop-commanders leading thousands of troops (_sahasrayūthāś ca_), and others leading tens of millions of troops (_koṭiyūthāś ca_) or ratusan-crores of troops (_koṭiyūthaśatāś cānye_), scaled Laṅkā at that moment.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कोटीशतयुताः कोटीशतयूथयुताः ॥ १७ ॥
 </details>
 </details>
 
@@ -1003,6 +1203,24 @@ springing, leaping and roaring.
 
 **19:** Bounding around (_āplavantaḥ_), leaping forward (_plavantaś ca_), and roaring (_garjantaś ca_), the monkeys resembling great elephants (_mahāvāraṇasaṃnibhāḥ_) rushed against that Laṅkā.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+काञ्चनानि तन्मयानि कैलासशिखराग्राणि तद्वदुच्चावचानि गोपुराणि ।
+
+आप्लवन्तः समन्तात्प्लवन्तः । प्लवन्तः प्राकाराभिमुखं प्लवन्तः ॥ १९
+
+पनिर्भितरूपमिव कृतम् ।  
+९८ ॥ राक्षसराजयोधरूपाणि । रक्षांसीत्यर्थः ।  
+९९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्ड एकचत्वारिंशः सर्गः ।  
+४१ ॥ तत इति ।  
+१२ ॥ प्रेक्षतः । प्रेक्षन्तमानादृत्येल्यर्थः । राघवस्य प्रियो यः कामो मनोरथस्तत्सिद्ध्यर्थमारुरुहुर्लङ्काम् । लङ्काप्राकारमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+काञ्चनानीत्यादिश्लोकद्वयं । काञ्चनानि काञ्चनकृतानि । प्रमृगन्तः चूर्णयन्तः । आप्लवन्तः प्लवन्तश्च गमनागमने कुर्वन्तः ॥ १८-२० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1014,6 +1232,12 @@ springing, leaping and roaring.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 20–22)</summary>
+
+And many a ponderous fragment rent 
+From portal, tower, and battlement.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1066,6 +1290,11 @@ rushed towards the defensive walls of Lanka.
 **20:** “Victorious is Rāma of mighty strength (_jayaty urubalo rāmaḥ_), and Lakṣmaṇa of great valor (_mahābalaḥ_)! Victorious is King Sugrīva, protected by Rāghava (_rāghaveṇābhipālitaḥ_)!”
 
 **21:** Proclaiming thus (_ity evaṃ ghoṣayantaś ca_) and roaring, the shape-shifting monkeys (_kāmarūpiṇaḥ_) charged against the rampart of Laṅkā (_laṅkāyāḥ prākāram_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+घोषयन्तः घुष्यन्तः । गर्जन्तः सिंहनादं कुर्वन्तः ॥ २१ ॥
 </details>
 </details>
 
@@ -1128,6 +1357,16 @@ Meanwhile, they formed an encampment of a multitude of military divisions there.
 
 Vīrabāhu, Subāhu, Nala, and Panasa as well—those Vānara troop-commanders, having battered and occupied the rampart (_nipīḍyopaniviṣṭās te prākāram_), established their military encampment (_skandhāvāraniveśanam_) in that interval.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्राकारं निपीड्योपनिविष्टा इति सेनाप्रवेशार्थं बहिः प्राकारं भङ्क्त्वा स्थिताः । एतस्मिन्नन्तरे बहिःप्राकारं भङ्क्त्वा सेनाप्रवेशसमये । स्कन्धावारस्य सेनानिवेशस्य निवेशनं व्यूहभावेन स्थापनम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वीरवाहुरित्यादि सार्धश्लोक एकान्वयः ॥ एतस्मिन्नन्तरे प्रसिद्धाः वीरबाह्वादयः प्राकारं निपीड्योपनिविष्टाः सन्तः । स्कन्धावारस्य शिबिरस्य । निवेशनं निर्माणं । चक्रुः । युद्धेन्तरान्तरा विश्रमार्थं वासस्थानं स्कन्धावारः । यद्वा व्यूहीभावेन सेनास्थापनं स्कन्धावारः ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1137,6 +1376,18 @@ Vīrabāhu, Subāhu, Nala, and Panasa as well—those Vānara troop-commanders, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 23–25)</summary>
+
+Huge gates adorned with burnished gold 
+Were loosed and lifted from their hold;
+
+And post and pillar, with a sound 
+Like thunder, fell upon the ground.
+
+At every portal, east and west 
+And north and south, the chieftains pressed
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1180,6 +1431,18 @@ stood besieging the eastern gate (while remaining stationed in north-east).
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Meanwhile, the mighty Kumuda, surrounded by ten crores (_koṭibhir daśabhir vṛtaḥ_) of triumphant monkeys (_haribhir jitakāśibhiḥ_), blockaded the eastern gate (_pūrvadvāram_) and stood firm.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्प्रकारः-पूर्वद्वारमित्यादि । पूर्वादि शब्दा ईशानाग्निनिरृतिवाय्वादिकपराः । नीलादीनां साक्षात्पूर्वादिद्वारनिरोधकतायाः प्रागुक्तत्वात् । एवं च तदुपोद्वलनार्थमेषां तत्तत्कोणे स्थितिः । पूर्वद्वारं पूर्वद्वारोपदेशमित्यर्थः ।
+
+तस्यैवेशानदिग्वर्तिकुमुदस्यैव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निवेशनप्रकारमेवाह – पूर्वद्वारमित्यादिना ॥ कुमुदः पूर्वद्वारमावृत्य तस्थौ । ईशानकोणे स्थित्वा पूर्वद्वारमाक्रम्य स्थितवानित्यर्थः ॥ २३-२४ ॥
 </details>
 </details>
 
@@ -1298,6 +1561,11 @@ the exit.
 
 Reaching the southern gate (_dakṣiṇadvāram āsādya_), the heroic and mighty monkey Śatabali blockaded it and stood firm (_āvṛtya balavāṃs tasthau_), surrounded by twenty crores (_viṃśatyā koṭibhir vṛtaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शतबलिः दक्षिणद्वारमावृत्य तस्थौ । आग्नेयकोणे स्थित्वा दक्षिणद्वारमाक्रम्य स्थितवानित्यर्थः ॥ २५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1307,6 +1575,12 @@ Reaching the southern gate (_dakṣiṇadvāram āsādya_), the heroic and might
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each in his post appointed led 
+His myriads in the forest bred.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1352,6 +1626,11 @@ monkeys, stood besieging that gate.
 
 Proceeding to the western gate (_paścimadvāraṃ gatvā_), the mighty Suṣeṇa, father of Tārā (_tārāpitā_), blockaded it and stood firm, encompassed by crores upon crores (_koṭikoṭibhir āvṛtaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुषेणः पश्चिमद्वारं गतः आवृत्य तस्थौ । नैर्ऋतकोणे स्थित्वा पश्चिमद्वारमाक्रम्य स्थितवानित्यर्थः ॥ २६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1361,6 +1640,12 @@ Proceeding to the western gate (_paścimadvāraṃ gatvā_), the mighty Suṣe�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 27–31)</summary>
+
+'Charge, let the gates be opened wide: 
+'Charge, charge, my giants,' Rávan cried.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1407,6 +1692,16 @@ northern gate (while remaining stationed in the north west) stood besieging that
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Arriving at the northern gate (_uttaradvāram āgamya_), mighty Rāma together with Saumitri, and Sugrīva the lord of monkeys (_sugrīvaś ca harīśvaraḥ_), blockaded it and took their stand.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुग्रीवश्चेति । अयं च वायुकोणस्थ इति प्रागेवोक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुग्रीव चोत्तरं द्वारमावृत्य तस्थौ । पश्चिमेन तु रामस्य सुग्रीवः सहजाम्बवान् । अदूरान्मध्यमे गुल्मे तस्थौ बहुबलानुगः इत्युक्तप्रकारेण वायव्यकोणे स्थितस्य सुग्रीवस्य उत्तरद्वारनिरोधकत्वाभिधानादेतदनुसारेण कुमुदादीनां तत्तत्कोणावस्थितत्वेन तत्तद्वारनिरोधकत्वमिति व्याख्यातम् ॥ २७–३० ॥
 </details>
 </details>
 
@@ -1460,6 +1755,11 @@ side of Rama.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The huge-bodied, terrible-looking _golāṅgūla_ Gavākṣa (_golāṅgūlo mahākāyo gavākṣo bhīmadarśanā_) of great valor stood beside Rāma (_tasthau rāmasya pārśvataḥ_), surrounded by a crore.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गवाक्ष इति । अयं गवाक्षो रामपार्श्वस्थगवाक्षादन्यो ज्ञेयः ।
 </details>
 </details>
 
@@ -1629,6 +1929,11 @@ decamping of the entire army immediately.
 
 Gaja, Gavākṣa, Gavaya, Śarabha, and Gandhamādana, coursing all around (_samantāt paridhāvantaḥ_), guarded the Vānara host (_rarakṣur harivāhinīm_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गजो गवाक्ष इति ॥ रामपार्श्वस्थात् गवाक्षादन्यो ज्ञेयः ॥ ३१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1638,6 +1943,12 @@ Gaja, Gavākṣa, Gavaya, Śarabha, and Gandhamādana, coursing all around (_sam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They heard his voice, and loud and long 
+Rang the wild clamour of the throng,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1681,6 +1992,11 @@ demons.
 
 Then Rāvaṇa, lord of _rākṣasas_, his soul consumed by wrath (_kopaparītātmā_), swiftly commanded the sortie of all his armies (_niryāṇaṃ sarvasainyānām_) at that time.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततः वानरसेनासन्निवेशाद्धेतोः । तदा तस्मिन्सन्निवेशकाले ॥ ३२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1690,6 +2006,12 @@ Then Rāvaṇa, lord of _rākṣasas_, his soul consumed by wrath (_kopaparītā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And shell and drum their notes upsent, 
+And every martial instrument.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1727,6 +2049,16 @@ whose discs were white as the moon.
 
 Upon hearing that command uttered from Rāvaṇa&#x27;s mouth (_rāvaṇasya mukheritam_), a terrifying roar (_bhīmanirghoṣam_) was suddenly sent up by the night-stalkers (_udghuṣṭaṃ rajanīcaraiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतद्वाक्यं निर्याणाज्ञावाक्यम् । भीमनिर्घोषं यथा तथा रजनीचरैरुद्बुष्टमुद्धोषितमभूत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भीमनिर्घोषं यथा भवतितथा उद्धृष्टं । उच्चैः सिंहनादः कृत इत्यर्थः ॥ ३३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1736,6 +2068,14 @@ Upon hearing that command uttered from Rāvaṇa&#x27;s mouth (_rāvaṇasya muk
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 34–35)</summary>
+
+Forth, at the bidding of their lord 
+From every gate the giants poured,
+
+As, when the waters rise and swell.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1781,6 +2121,16 @@ extended to the full, by the most ghastly demons.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the kettledrums of the _rākṣasas_, with drumheads pale white as the moon (_candrapāṇḍurapuṣkarāḥ_), were sounded on all sides, struck with golden drumsticks (_hemakoṇair abhihatāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चन्द्रवत्पाण्डुराणि पुष्कराणि मुखानि यासां ताः । ऽपुष्करं करिरहस्ताग्रे वाद्यभाण्डमुखे जलेऽ इत्यमरः । हेमकोणैरभिहताः स्वर्णमयवादनदण्डाभिहताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रचोदिताः सेनाग्रे प्रेरिताः । चन्द्रपाण्डुरपुष्कराः चन्द्रशुभ्रमुखाः । संमार्जनसंस्कारविशेषेण तासां शुभ्रत्वं । पुष्करं करिहस्ताग्रे बाद्यभाण्डमुखे जले इत्यमरः । कोणो । वाद्यताडनदण्डः । विनेदुरित्यनुकर्षः । अथवा प्रचोदिताः सस्वनुरित्यर्थः ॥ ३४ – ३५ ॥
 </details>
 </details>
 
@@ -1844,6 +2194,11 @@ And hundreds of thousands (_śatasahasraśaḥ_) of loudly resounding conches (_
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Huge waves preceding waves impel.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] ते बभुः शुभनीलाङ्गाः सशङ्खा रजनीचराः ।  
@@ -1887,6 +2242,16 @@ the ocean, which is swollen by the clouds, at the time of universal dissolution.
 
 Those night-stalkers of lustrous dark limbs (_śubhanīlāṅgāḥ_), holding white conches (_saśaṅkhāḥ_), shone like storm-clouds girt with rings of lightning and accompanied by white cranes (_vidyunmaṇḍalasaṃnaddhāḥ sabalākā ivāmbudāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विद्युन्मण्डलसंनद्धत्वस्थाने राक्षसेषु भूषणभूषितत्वं ज्ञेयम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शुभनीलाङ्गाः आभरणप्रभाभिः शोभमानानि नीलानि चाङ्गानि येषां ते । अतएव विद्युन्मण्डलसन्नद्धा इति नाधिकोपमा । विद्युन्मण्डलसन्नद्धा इत्युपमानविशेषणेनोपमेयेषु राक्षसेषु सभूषणत्वं गम्यत इत्यप्याहुः ॥ ३६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1904,6 +2269,12 @@ Rāvaṇa's troops surge forth like the ocean at cosmic dissolution; as roars, c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Again from every Vánar throat 
+A scream of fierce defiance smote
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1941,6 +2312,16 @@ mountain with its ridges, plains and caves.
 
 Then the soldiers (_sainyāḥ_), gladdened and urged on by Rāvaṇa (_rāvaṇacoditāḥ_), rushed forth like the surging billows of the great ocean (_vegā iva mahodadheḥ_) swelling at the time of cosmic dissolution (_samaye pūryamāṇasya_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सैन्याः । ऽसेनायां समवेता ये सैन्यास्ते सैनिकाश्च तेऽ इत्यमरः । समये प्रलयकाले । पूर्यमाणस्य । महामेघैरिति शेषः । वेगास्तरंगाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सैन्याः सेनायां समवेता जनाः । सेनायां समवेता ये सैन्यास्ते सैनिकाश्च ते इत्यमरः । समये प्रलये । चन्द्रोदये वा । वेगाः पूराः ॥ ३७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1950,6 +2331,12 @@ Then the soldiers (_sainyāḥ_), gladdened and urged on by Rāvaṇa (_rāvaṇ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The welkin: earth and sea and sky 
+Reëchoed with the awful cry.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1987,6 +2374,16 @@ monkey- warriors re-echoed over the earth, sky and sea.
 
 Then a roar was sent up on all sides by the Vānara army (_vānarasainyena mukto nādaḥ_), by which Mount Malaya—together with its plateaus, slopes, and caverns (_sasānuprasthakandaraḥ_)—was filled.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+येनातिदूरवर्ती मलयोऽपि पूरितः स्यात्तादृशो नादो मुक्तः । सानुर्महाप्रस्थः । प्रस्थः क्षुद्रः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मलयः त्रिकूटः । सः प्रसिद्धः । सानुप्रस्थकन्दरः अनुप्रस्थं प्रस्थे प्रस्थे स्थिताः याः कन्दरास्ताभिः सह वर्तत इति विग्रहः । यद्वा सानुः वप्रः प्रस्थः तटः कन्दरा गुहेत्यर्थः । सानुः महाप्रस्थः प्रस्थः क्षुद्रतटः कन्दरः दरी तैः सह वर्तत इति ससानुप्रस्थकन्दर इत्याहुः ॥ ३८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1998,6 +2395,15 @@ Then a roar was sent up on all sides by the Vānara army (_vānarasainyena mukto
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The roar of elephants, the neigh 
+Of horses eager for the fray.
+
+The frequent clash of warriors' steel, 
+The rattling of the chariot wheel.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2063,6 +2469,20 @@ in the former times between celestials and demons.
 
 **40:** —together with the trumpeting of elephants (_gajānāṃ bṛṃhitaiḥ sārdham_), the neighing of horses (_hayānāṃ hreṣitair api_), the rumbling of chariot-rims (_rathānāṃ neminirghoṣaiḥ_), and the battle-cries of the _rākṣasas_&#x27; mouths (_rakṣasāṃ vadanasvanaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभ्यनादयत्प्रतिध्वनियुक्तानकरोत् ।
+
+गजानां बृंहितैरित्यादीनामभ्यनादयन्नित्यनेनान्वयः
+
+२९ ॥ यत्र महाबलो रामस्तत्र तस्थावित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शङ्खदुन्दुभीत्यादिश्लोकद्वयम् ॥ शङ्खदुन्दुभिसंघुष्टः शङ्खदुन्दुभिसंघोषयुक्तः । तरस्विनां बलवतां । सिंहनादः गजबृंहितादिभिः सह पृथिव्यादिकं नादयन् अनादयत् ॥ ३९—४० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2072,6 +2492,12 @@ in the former times between celestials and demons.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Fierce was the deadly fight: opposed 
+In terrible array they closed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2115,6 +2541,11 @@ their flaming maces, spears, harpoons and axes.
 
 In that interval, a terrible battle (_ghoraḥ saṃgrāmaḥ_) ensued between the _rākṣasas_ and the Vānaras, just as in the war of the gods and _asuras_ of old (_yathā devāsure purā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+देवासुरे यथा देवासुरविरोधे देवानामसुराणामिवेत्यर्थः । यद्वा षष्ठीबहुवचनस्य सुपां सुलुक् — इत्यादिना शेआदेशः ॥ ४१ – ४२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2124,6 +2555,18 @@ In that interval, a terrible battle (_ghoraḥ saṃgrāmaḥ_) ensued between t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As when the Gods of heaven enraged 
+With rebel fiends wild battle waged.
+
+Axe, spear, and mace were wielded well: 
+At every blow a Vánar fell.
+
+But shivered rock and brandished tree 
+Brought many a giant on his knee,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2164,6 +2607,12 @@ Hurling trees and peaks while shouting their kings' victory cries, the Vānaras 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 43–47)</summary>
+
+To perish in his turn beneath 
+The deadly wounds of nails and teeth.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा वृक्षैर्महाकायाः पर्वताग्रैश्च वानराः ।  
@@ -2202,6 +2651,11 @@ nails and teeth "Victorious is king Sugreeva" - thus arose a loud war-cry.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Likewise, the huge-bodied, impetuous Vānaras (_mahākāyāḥ vānarāḥ veginaḥ_) struck down those _rākṣasas_ with trees, mountain crags (_vṛkṣaiḥ parvatāgraiś ca_), and their claws and teeth (_nakhair dantaiś ca_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राजेत्यर्धम् ॥ स्पष्टम् ॥ ४३ ॥
 </details>
 </details>
 
@@ -2259,6 +2713,11 @@ the monkeys standing on the ground (below) with hooks and harpoons.
 
 A mighty cry arose, “Victorious is King Sugrīva (_rājā jayati sugrīva iti_)!” And [the _rākṣasas_], shouting, “O King, be victorious, be victorious (_rājan jaya jayety uktvā_)!” proclaimed their own respective names (_svasvanāmakathām_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राजन्नित्यादिसार्धश्लोकः ॥ स्वस्वनामकथान्तत इति । नामकथां चोक्त्वा ततो निजघ्नुरित्युत्तरत्रान्वयः । नामकथानां अन्ततः अन्ते इति वा योजना । वेगिताः सजातवेगाः । वेपिता इति पाठे कोपेन कम्पमाना इत्यर्थः ॥ ४४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2315,6 +2774,11 @@ down the demons stationed on the walls by seizing them with their arms.
 
 Other terrible _rākṣasas_ standing on the ramparts (_prākārasthāḥ_) tore apart (_vyadārayan_) the Vānaras standing on the ground below (_mahīṃ gatān_) with _bhindipāla_ clubs and pikes (_bhindipālaiś ca śūlaiś caiva_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भिन्दिपालैः गदाभेदैः ॥ ४५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2367,6 +2831,11 @@ a mire of flesh and blood.
 
 And the enraged Vānaras standing on the ground (_mahīṃ gatāḥ_), leaping up into the sky (_kham āplutya_), hurled down with their own arms (_pātayām āsuḥ svabāhubhiḥ_) the _rākṣasas_ stationed on the ramparts (_prākārasthān_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समाप्लुत्य प्राकाराग्रपर्यन्तमुत्पत्य । प्लवनं श्रुतगतिं गच्छन्तीति लवङ्गमाः । असंज्ञायामपि खशार्षः । अनेन प्लुतगतिमत्त्वमुक्तं । अतो न वानरशब्देन पुनरुक्तिः ॥ ४६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2408,6 +2877,11 @@ And the enraged Vānaras standing on the ground (_mahīṃ gatāḥ_), leaping u
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 That tumultuous clash (_sa samprahāras tumulaḥ_) of the _rākṣasas_ and the Vānaras, turning flesh and blood into mire (_māṃsaśoṇitakardamaḥ_), became wondrously incomparable (_sambabhūvādbhutopamaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संप्रहारः युद्धं । तुमुलः परस्परसंकुलः । मांसशोणितान्येव कर्दमो यस्मिन् स मांसशोणितकर्दमः । अद्भुतोपमः दुर्लभोपम इति यावत् ॥ ४७ – ४८ ॥
 </details>
 </details>
 

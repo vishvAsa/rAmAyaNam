@@ -85,6 +85,11 @@ looking hither and thither, ran away in all directions.
 
 Hearing that dreadful roar (_bhīma-nirhrādam_), whose sound equaled Śakra&#x27;s thunderbolt (_śakrāśani-sama-svanam_), the Vānaras glanced toward every quarter and fled away headlong (_dudruvur bhṛśam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेन्द्रजितो निकुम्भिलायां होमारम्भः – श्रुत्वेत्यादि । शक्राशनिसमस्वनं शक्राशनिस्वनसममित्यर्थः ॥ १-२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -115,6 +120,11 @@ Hearing that dreadful roar (_bhīma-nirhrādam_), whose sound equaled Śakra&#x2
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Hanūmān, the son of the Wind-god, spoke to them all—downcast of face (_viṣaṇṇa-vadanān_), wretched, terrified, and fleeing separately in every direction:
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विद्रवध्वे विद्रवथ । आत्मनेपदमार्षम् ॥ ३ ॥
 </details>
 </details>
 
@@ -208,6 +218,11 @@ valiant who are born in a good family, it is not indeed proper to shrink back fr
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Follow behind me (_pṛṣṭhato &#x27;nuvrajadhvam_) as I stride at the forefront in battle! For it is unseemly (_ayuktam_) for heroes endowed with noble lineage (_abhijanopetaiḥ_) to turn back.”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनुव्रजध्वं अनुव्रजत । पदव्यत्ययआर्षः ॥ ४-१० ॥
 </details>
 </details>
 
@@ -511,6 +526,11 @@ chariot, carried the chariot off to a far-distance.
 
 The very moment he saw it hurtling down (_tām āpatantīṃ dṛṣṭvaiva_), the charioteer drove the chariot—yoked with obedient steeds (_vidheyāśva-samāyuktaḥ_)—far out of reach (_vidūram apavāhitaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विधेयाश्वैः सारथ्यधीनाश्वैः समायुक्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -563,6 +583,18 @@ sitting in the chariot, split itself into fragments and penetrated the ground.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Failing to reach Indrajit, who stood upon the chariot with his charioteer, that rock—hurled in vain (_vyartham udyatā_)—clove the earth and plunged into it.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सा शिला व्यर्थमुद्यता । अभवदिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यर्थमुद्यता व्यर्थं प्रयुक्ता ॥ ११-१३ ॥
+
+इन्द्रजितः इन्द्रजितं प्रति ॥ १४-१८ ॥
 </details>
 </details>
 
@@ -729,6 +761,11 @@ their enemies. They roared in various high tones.
 
 The Vānaras of dreadful valor hurled [them] at Indrajit in battle; unleashing a mighty rain of trees and rocks (_vṛkṣa-śaila-mahā-varṣam_), the leapers—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततस्तद्वर्षं विसृजन्तस्ते वानरा इन्द्रजितं क्षिपन्त्याक्षिपन्ति स्म । तिरस्कृतं चक्रुरिति यावत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -834,6 +871,17 @@ his weapons, sallied forth, facing towards his enemies.
 
 —writhed (_vyaceṣṭanta_) upon the battleground, battered by trees through sheer might (_vīryād abhihatāḥ_). Then Indrajit, beholding his own army tormented by the Vānaras (_vānarārditam_),—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+डाकरं तत्पापमपि कर्तव्यमेव ।  
+३० ॥ एषा वैदेही विशस्ता, अतो वः परिश्रमो निष्फलः ।  
+३२ ॥ व्यादितास्यस्य विवृतास्यस्य । तद्दुर्गं खेचररथ्यरूपं दुर्गम् ।  
+३३ ॥ हृष्टरूपमतिशयेन हृष्टम् । प्रशंसायां रूपप् ।  
+३४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्ड एकाशीतितमः सर्गः ।  
+८१ ॥ श्रुत्वेति । भीमो यो निर्ह्रादः शब्दस्तं श्रुत्वा । इन्द्रजित इति शेषः । शक्राशनिसमस्वनं तमिन्द्रजितं वीक्षमाणा दिशो दुद्रुवुः ।  
+११ ॥ गिरिशृङ्गाणि चोद्यताः । गृहीत्वेति शेषः । गृहीत्वा युद्धार्थमुद्यता बभूवुरित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -911,6 +959,11 @@ missiles, swords, sharp-edged spears and concealed weapons similar to mallets.
 **17:** —seized his weapons in wrath and advanced facing his foes. Pouring forth torrents of arrows (_śaraughān avasṛjan_), surrounded by his own host,—
 
 **18:** —he of unyielding valor (_dṛḍha-vikramaḥ_) slew very many tigers among monkeys with pikes, thunderbolts, swords, _paṭṭiśa_-spears, and spiked maces (_śūla-mudgaraiḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शूलैरशनिभिरिति अशनेरायुधत्वं शक्तिविशेषात् ॥ १९-२० ॥
 </details>
 </details>
 
@@ -1032,6 +1085,11 @@ Keeping the hostile army back, that Hanuma spoke to those monkeys as follows:
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —wrought a slaughter of the Rākṣasas of dreadful deeds. Holding back the enemy host (_saṃnivārya parānīkam_), Hanūmān spoke to those forest-dwellers:
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न साध्यं साधयितुमयोग्यं । प्रयोजनाभावादितिभावः । तदेवाह—त्यक्त्वेति ॥ २१-२४ ॥
 </details>
 </details>
 
@@ -1239,6 +1297,11 @@ went to a sanctuary called Nikumbhila, seeking to pour oblations into the sacred
 
 Slowly, slowly (_śanaiḥ śanaiḥ_), unafraid (_asaṃtrastaḥ_), he withdrew together with his force. Then, seeing Hanūmān departing toward where Rāghava stood,—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चैत्यनिकुम्भिलां चैत्ये विद्यमानं निकुम्भिलाख्यदेवतायतनमित्यर्थः ॥ २५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1329,6 +1392,13 @@ the evening sun, appeared wrapped in flames.
 
 **27:** Sated with the oblation of blood (_homa-śoṇita-tarpitaḥ_) and wreathed in flames (_sārciḥ-pinaddhaḥ_), that exceedingly fierce fire rose up, appearing like the sun at twilight (_saṃdhyā-gata ivādityaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निकुम्भिलामित्यर्धं । जुहव जुहाव ॥ २६-२७ ॥
+
+होमशोणितं शोणितहोमः ॥ २८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1417,6 +1487,11 @@ running away widely apart, looking dejected, miserable and frightened.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Indrajit, knower of the ritual ordinance (_vidhāna-vit_), offered the oblation according to rule (_vidhinā_) for the prosperity of the Rākṣasas (_rākṣasa-bhūtaye_); and those Rākṣasas, conversant with policy and impolicy (_nayānaya-jñāḥ_), stood watching in great throngs.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नयानयज्ञाः शास्त्रीयाशास्त्रीयविदः ॥ २९ ॥
 </details>
 </details>
 

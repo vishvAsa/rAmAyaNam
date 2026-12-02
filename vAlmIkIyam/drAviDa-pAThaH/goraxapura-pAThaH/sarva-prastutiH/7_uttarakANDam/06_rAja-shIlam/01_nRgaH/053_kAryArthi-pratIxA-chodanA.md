@@ -81,6 +81,11 @@ Hearing those exceedingly wondrous words of Lakṣmaṇa (_tad vākyaṃ ... par
 
 “Rare indeed is such a kinsman (_durlabhas tv īdṛśo bandhuḥ_), especially at a time such as this (_asmin kāle viśeṣataḥ_), as you are, O gentle one, following the very mind of me of great discernment (_mahābuddher mama ... mano-’nugaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ईदृशः शापः । दत्त इति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -180,6 +185,11 @@ _________________
 
 “Let the subjects, the royal priest, and the ministers be summoned (_āhūyantāṃ prakṛtayaḥ purodhā mantriṇas tathā_), together with men and women who have suits to plead (_kāryārthinaś ca puruṣāḥ striyaś ca_), O bull among men!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्त्रियश्चेति । कार्यार्थिन्य इत्यनुषज्यते ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -210,6 +220,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Whatever king does not attend day by day to the affairs of his citizens (_paura-kāryāṇi ... na karoti dine dine_) falls into a dreadful, tightly enclosed hell (_saṃvṛte narake ghore patitaḥ_)—of this there is no doubt.”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पापसंयुक्तं शापरूपपापसंयुक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पतितः स्वकर्मणेति शेषः । स मृतो नरके घोरे पात्यते नात्र संशय इति च पाठः ॥ ६-८ ॥
 </details>
 </details>
 
@@ -249,6 +269,13 @@ Rāma relates how the pious King Nṛga gifted crores of cows at Puṣkara, unwi
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “It is heard that of old there was a king named Nṛga of great renown (_rājā nṛgo nāma mahāyaśāḥ_), a protector of the earth, devoted to brahmins (_brahmaṇyaḥ_), truthful in speech, and pure (_satyavāk śuciḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्विजौ प्रति किमुवाचेति शङ्कायां तयोर्दर्शनमेवाभूदित्याह - अथेति । अध्वनि व्योमाध्वनि गतौ तौ विज्ञाय । ध्यानेनामुकाविति ज्ञात्वेत्यर्थः । नैगमाः पौराः ।
+
+श्रूयताम् । मे वचनमिति शेषः ।
 </details>
 </details>
 
@@ -374,6 +401,11 @@ Rāma relates how the pious King Nṛga gifted crores of cows at Puṣkara, unwi
 
 “At length, going to Kanakhala (_kanakhalaṃ gatvā_), he beheld his own cow, now with an aged calf yet free from disease (_jīrṇa-vatsāṃ nirāmayām_), in the dwelling of another brahmin (_brāhmaṇasya niveśane_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नारदपर्वतौ मुनी यदृच्छया समागत्य द्विजेन्द्रप्रयुक्तस्य शापस्य निवेदनेन मम महद्भयं दत्त्वोक्त्वा त्रिभुवनं तृतीयं भुवनं ब्रह्मलोकं गतौ वायुभूतौ वायुवदतिवेगौ । यद्वा तौ ब्राह्मणावेतौ तत्संज्ञौ । तत्प्रयुक्तशापज्ञानं च राज्ञो ध्यानेनेति बोध्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -476,6 +508,11 @@ As Śabalā follows her original master, the custodian brahmin hurries after the
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And the brahmin who had been tending her (_yo ’pi pālayate vipraḥ_) likewise ran swiftly after the cow (_so ’pi gām anvagād drutam_); overtaking that sage, he declared hastily (_gatvā tam ṛṣim ācaṣṭa ... satvaram_): ‘This cow is mine!’ (_mama gaur iti_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सङ्गात् राज्ञा दत्तबहुगोसङ्गात् ॥ ९-१० ॥
 </details>
 </details>
 
@@ -621,6 +658,25 @@ Because Nṛga refused to grant sight to petitioners, the enraged brahmins curse
 
 **19:** “‘For many thousands of years and many hundreds of years (_bahu-varṣa-sahasrāṇi bahu-varṣa-śatāni ca_), you shall abide for a long time in this pit as a chameleon (_śvabhre ’smin kṛkalāso vai dīrgha-kālaṃ vasiṣyasi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्वभ्रं गर्तः ।
+
+त्वं भविष्यसि । कृकलास इति शेषः । तेन कालेन कृष्णावतारावधिकालैन । नाल्पेनेत्यर्थः । निष्कृतिः शापमोक्षः ।  
+२१ ॥ तं कालमाह - भारेति । कलौ यत्किंचिचतुर्युगीस्थे कलावित्यर्थः ।  
+२२ ॥ ब्राह्मणाय । अन्यस्मा इति शेषः ।  
+२३ ॥ नृगवच्छीघ्रं प्रजागुणदोषाविचारे राज्ञां दोष इत्याहकार्यार्थिनामिति । विमर्दः कलहो राज्ञां प्रजानां न्यायान्यायविचारमकुर्वताम् ।  
+२४ ॥ अभिवर्तन्त्वभिवर्तयन्तु । मह्यं मम कार्यिणः प्रजा अधिकारिणश्च । ननु नृगस्याप्येवमवस्था चेदलं सुकृतकर्मणेति शङ्कावन्तं लक्ष्मणं लक्षयित्वाह - सुकृतस्येति । कार्यस्य कर्तव्यस्य सुकृतस्य प्रजापालनधर्मस्य फलं पार्थिवो नावैति । काकुः । प्राप्नोत्येवेत्यर्थः । कार्यवाञ्जनः । क आयातितत्प्रतीक्षस्व द्वारि स्थित्वेति शेषः ।  
+२५ ॥ इति श्रीरामाभिरामे श्रीराममीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे त्रिपञ्चाशः सर्गः ।  
+५३ ॥ अथ लक्ष्मणेन विशिष्य नृगवृत्तान्तप्रश्ने तदुत्तरम् - रामस्येति ।  
+गुल्मिनः कक्षवृ-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ब्राह्मणाय कस्मैचित् अन्यस्मा इत्यर्थः ॥ २३-२४ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -678,6 +734,11 @@ _________________
 **21:** “‘He shall become your liberator from that curse, O king (_sa te mokṣayitā rājaṃs tasmāc chāpād bhaviṣyasi_); and through that long lapse of time, your expiation shall be accomplished (_kṛtā ca tena kālena niṣkṛtis te bhaviṣyati_).’”
 
 **22:** “‘For to lighten the earth’s burden (_bhārāvataraṇārthaṃ hi_), both Nara and Nārāyaṇa of mighty prowess (_nara-nārāyaṇāv ubhau ... mahāvīryau_) shall take birth when the Kali age draws nigh (_kalau yuga upasthite_).’
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्य उत्तरकाण्डे चतुःपञ्चाशः सर्गः ।
 </details>
 </details>
 
@@ -786,6 +847,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For does a king ever lose the fruit of a duty well-performed? (_sukṛtasya hi kāryasya phalaṃ nāpaiti pārthivaḥ_); therefore go, O Saumitri, and look out for any petitioner who awaits (_gaccha pratīkṣasva saumitre kāryavāñ janaḥ_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विमर्दः कलहः । अभिवर्तन्तु आगच्छन्तु । कार्यिणः कार्यार्थिनः । अभिवर्तन्तु काङ्क्षिण इति पाठः ॥ २५-२६ ॥
 </details>
 </details>
 

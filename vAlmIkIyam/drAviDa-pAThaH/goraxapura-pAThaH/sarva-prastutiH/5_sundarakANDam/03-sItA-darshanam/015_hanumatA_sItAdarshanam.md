@@ -84,6 +84,18 @@ That Hanuma being there, seeing and searching for Seetha, observing all that lan
 
 Stationed there [in the _śiṃśapā_ tree] and looking all around (_vīkṣamāṇas tatrasthaḥ_), searching for Maithilī (_mārgamāṇaś ca maithilīm_) and scanning the ground (_avekṣamāṇaś ca mahīm_), he surveyed that entire [Aśoka grove] (_sarvāṃ tām anvavaikṣata_),—
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स वीक्षमाण इति । सः हनुमान् । तत्रस्थः शिंशुपापर्णघनस्थः । शिंशुपा तीक्ष्णधारः । मैथिलीं मार्गमाणः मैथिलीमार्गणाद्धेतोः "लक्षणहेत्वोः क्रियायाःऽ इति शानच् । वीक्षमाणः विविधं चक्षुर्विक्षिपन् । महीं चावेक्षमाणः महीं प्रत्यधोवीक्षणं कुर्वन् सर्वां तामशोकवनिकामन्ववैक्षतेत्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शिंशुपोपरिस्थितहनुमदन्वेषणप्रकारमाह स इत्यादिभिः । तत्रस्थः  
+शिंशुपाह्वतरौ स्थितः सः हनूमान् मैथिलीं मार्गमाणः अत एव अवेक्षमाणः  
+इतस्ततो ऽवलोकयन् अत एव महीम् अवेक्षमाणश्च सन् सर्वां दिशम् अन्ववैक्षत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -119,6 +131,23 @@ Stationed there [in the _śiṃśapā_ tree] and looking all around (_vīkṣam�
 
 —which was graced with trees and _saṃtānaka_ creepers (_saṃtānakalatābhiś ca pādapair upaśobhitām_), endowed with celestial fragrances and savors (_divyagandharasopetām_), and thoroughly adorned on all sides (_sarvataḥ samalaṃkṛtām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तां विशिनष्टि-संतानकेति । संतानकलताभिः सहितैः पादपैरित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+संतानकेति । संतानकादिभिः उपशोभिताम् अत एव नन्दनसंकाशां नन्दनवनसदृशीं  
+वापीभिरुपशोभितां बहुभिः आसनैः कुथैः महाराजस्थितियोग्यकम्बलविशेषैरुपेतां  
+सर्वर्तुकुसुमैः पादपैः अशोकानां श्रिया च सूर्योदयप्रभाम् असकृत्  
+विनिष्पतद्भिर्विहगैर्निष्पन्नशाखामिव क्रियमाणां चित्रैः  
+पुष्पावतंसकैरुपलक्षितैः समूलपुष्परचितैः समूलानि मूलसहितानि यानि पुष्पाणि  
+तैः रचितैः पुष्पभारेण अतिपुष्पधारणेन अतिभारो येषां तैर्मेदिनीं  
+स्पृशद्भिरिव शोकनाशनैरशोकैरशोकविशेषैः प्रदीप्तामिव अशोकवनिकां तत्रस्थः  
+शिंशुपायां स्थितो मारुतिः समुदैक्षत । सप्तकमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -152,6 +181,23 @@ Stationed there [in the _śiṃśapā_ tree] and looking all around (_vīkṣam�
 
 [He surveyed] that [grove], which resembled [Indra&#x27;s] Nandana garden (_nandanasaṃkāśām_), teemed with deer and birds (_mṛgapakṣibhir āvṛtām_), was crowded with mansions and palaces (_harmyaprāsādasambādhām_), and echoed with the excited cries of cuckoos (_kokilākulaniḥsvanām_),—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तां स ददर्शत्यन्वयः । नन्दनसंकाशां तद्वच्चन्दनद्राक्षाद्यनेकोपादेयवस्तुमतीम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तां स नन्दनसङ्काशां मृगपक्षिभिरावृताम् ।
+
+हर्म्यप्रासादसंवाधां कोकिलाकुलनिस्वनाम् । ४।१५।३ ॥
+
+स वीक्षमाण इत्यादि । सः तत्रस्थः शिंशुपास्थः । मैथिलीं मार्गमाणः  
+मैथिलीमार्गणाद्धेतोः । "लक्षणहेत्वोः क्रियायाः"इति शानच् । वीक्षमाणः  
+विविधं चक्षुर्विक्षपन् महीं चावेक्षमाणः सर्वां ताम् अशोकवनिकाम्  
+अन्ववैक्षतेत्यन्वयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -184,6 +230,16 @@ Stationed there [in the _śiṃśapā_ tree] and looking all around (_vīkṣam�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —graced with pleasure-tanks bearing golden water-lilies and lotuses (_kāñcanotpalapadmābhir vāpībhir upaśobhitām_), furnished with many seats and carpets (_bahvāsanakuthopetām_), and provided with many multi-storied pavilions (_bahubhūmigṛhāyutām_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बह्वासनैः कुथैरास्तरणैश्चोपेताम् । उपर्युपरि भूमियुक्ता गृहा बहुभूमिगृहाः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+बह्वासनकुथोपेतां बह्वासनैः कुथास्तरणैश्चोपेताम् । भूमिगृहाः भूबिलगृहाः
 </details>
 </details>
 
@@ -221,6 +277,23 @@ _________________
 
 With its lovely fruit-bearing trees blossoming in all seasons (_sarvartukusumai ramyaiḥ phalavadbhiś ca pādapaiḥ_), and with the splendor of its flowering _aśoka_ trees (_puṣpitānām aśokānāṃ śriyā_), [he beheld that grove] shining like the sunrise (_sūryodayaprabhām_),—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वर्तुषु कुसुमानि येषां तैः पादपैर्युक्ताम् । सूर्योदयप्रभामुद्यत्सूर्यसमकान्तिम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सर्वर्तुकुसुमैः पादपैः रम्यामित्यन्वयः । सूर्योदयप्रभाम् उद्यत्सूर्यप्रभामित्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सर्वर्तुकुसुमैः सर्वर्तुषु कुसुमानि येषु तैः पादपैरुपलक्षिताम् । सूर्योदयप्रभाम् उद्यत्सूर्यप्रभामित्यर्थः ॥ ५।१५।५,६ ॥
+
+पुष्पावतंसकैः पुष्पाण्यवतंसवत् प्रतीयमानानि येषां पक्षिणां तैः, युगपत्पातिबहुपक्षिपक्षपिहितपर्णतया पत्ररहितशाखामिव स्थितामित्यर्थः । किञ्च आमूलपुष्पनिचितैः मूलादारभ्य पुष्पपूर्णैः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -248,6 +321,23 @@ With its lovely fruit-bearing trees blossoming in all seasons (_sarvartukusumai 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —stationed there, Māruti gazed upon it (_tatrastho mārutiḥ samudaikṣata_) as though it were ablaze (_pradīptām iva_), and as though its branches were repeatedly stripped of leaves by the birds [taking flight] (_niṣpatraśākhāṃ vihagaiḥ kriyamāṇām ivāsakṛt_),—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्रस्थः शिंशपास्थो मारुतिरशोकपुष्पैः प्रदीप्तामिवोदैक्षतेत्युत्प्रेक्षा । असकृच्छतशो विनिष्पतद्भिश्चित्रैः पुष्पाण्यवतंसवत्प्रतीयमानानि येषां तैर्विहगैर्निबिडशाखामपि निष्पत्रशाखां क्रियमाणाम् । बहुपक्षिपक्षपिहितपर्णतया पत्ररहितशाखामिवेत्यर्थः । तथोच्यमानविशेषणैरशोकैः पुष्पभारेण पुष्पसमूहेन जनितातिभारैः, अतएवातिभारवशादतिप्रह्वशाखतया भूमिं स्पृशद्भिः कर्णिकारैः किंशुकैश्च युतः स देशस्तेषां प्रभया प्रदीप्त इव ।
+
+क्ष्यादीनामित्यर्थः ।  
+४८ ॥ संध्या दिनरात्र्योः संधिरूपानुष्ठानकालो यस्य कर्मणस्तत्र मनो यस्याः सा, तथा संध्यार्थे संध्याकालक्रियमाणस्नानाद्यर्थे । पूर्ववदेवात्राप्युक्तस्यैवार्थस्यावृत्तिः । रात्रिंशेषे हनुमतोऽस्य वचसः प्रवृत्तेः संध्याशब्देनात्र प्रातःकालो विवक्षितः । तत्र कर्तव्यस्नानादौ चास्त्येव स्त्रीणामप्यधिकार इति कथं स्त्रीणां संध्यावन्दनमिति परास्तं वेदितव्यम् । किं च सम्यग्भगवद्ध्यानस्यैव संध्यापदार्थत्वेनास्त्येव तत्र स्त्रिया अधिकारः । गायत्रीमन्त्रेण तदर्थस्मरणपूर्वकध्याने तु द्विजस्यैवाधिकार इत्यन्यत् ।  
+४९ ॥ या रामस्य पत्नी, संमता च पतिव्रतेति सर्वजनस्य, तस्याः शुभाया इयं नद्यशोकवनिका चानुरूपा योग्या ।  
+५१ ॥ प्रतीक्षमाणः । सीताया आगमनमिति शेषः । अवेक्षमाण इतस्ततोऽवलोकयन् । पर्णघने सुपुष्पिते शिंशपावृक्षे निलीनः सन्त्सर्वं वनं ददर्शत्यन्वयः ।  
+५२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्डे चतुर्दशः सर्गः ।  
+वीक्षमाण इतस्ततोऽवलोकयन् । तत्रस्थः शिंशपास्थः । मार्गमाणो मैथिलीहेतुनाथो दृष्टा महीमवेक्षमाणः सर्वां तामशोकवनिकामन्ववैक्षत ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रदीप्तामिव तत्रस्थो मारुतिः समुदैक्षत ।
 </details>
 </details>
 
@@ -349,6 +439,32 @@ That Hanuma being there observed closely that Ashoka garden shone by Santanaka c
 
 **8:** —and with blossoming _karṇikāra_s and richly flowering _kiṃśuka_s (_karṇikāraiḥ kusumitaiḥ kiṃśukaiś ca supuṣpitaiḥ_) that seemed to touch the earth (_spṛśadbhir iva medinīm_) under the exceeding weight of their flower-loads (_puṣpabhārātibhāraiś ca_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पुष्पावतंसकैः पुष्पाण्यवतंसवत् प्रतीयमानानि येषां पक्षिणां
+
+स वीक्षमाण इत्यादि । सः तत्रस्थः शिंशुपास्थः । मैथिलीं मार्गमाणः मैथिली मार्गणाद्धेतोः । "लक्षणहेत्वोः क्रियायाः" इति शानच् । वीक्षमाणः विविधं चक्षुर्विक्षिपन् महीं चावेक्षमाणः सर्वां ताम् अशोकवनिकाम् अन्ववैक्षतेत्यन्वयः ॥ १-३ ॥ बह्वासनैः कुथैः आस्तरणैश्चोपेताम् । भूमिगृहाणि बिलगृहाणि ।  
+पुष्पभारः पुष्पसमूहः स एवाति भारो येषां तैः । अशोकादिरित्यादावुपलक्षणे तृतीया । अशोकादिभिरुपलक्षितां समुदैक्षतेति पूर्वेणान्वयः ॥ ८-१० ॥ पुनरशोकवनं विविधोपमानदर्शनेन वर्ण यति-नन्दनमित्यादिना श्लोकचतुष्टयेन । उद्यानम् अशोकवनम् । अत्र ददर्शेत्यपकृष्यते । नन्दनम् इन्द्रक्रीडावनम् । विविधोद्यानं विविधवृक्षषण्डम् । चैत्ररथं कुबेरक्रीडावनम् । नन्दनमतिवृत्तामिव अतिक्रम्य स्थितामिव । चैत्ररथंयथा चैत्ररथमिव चित्रामित्यन्वयः । आकाशसाम्ये साधारणधर्ममाह पुष्पेति । एवं तैः, युगपत्पातिबहुपक्षिपक्षपिहितपणतया पत्ररहितशाखामिव स्थितामित्यर्थः । किञ्च आमूलपुष्पनिचितैः मूलादारभ्य पुष्पपूर्णैः ।  
+पुष्पभारः पुष्पसमूहः । कुसुमितैः कर्णिकारादिभिरुपलक्षिताम् । अशोकवनिकामन्ववैक्षतेति पूर्वेण सम्बन्धः ।
+
+स इति । तेषां वृक्षाणाम् । प्रदीप्त इव, स्थित इति शेषः । पुन्नागा इत्यादि श्लोकद्वयमेकं वाक्यम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पुष्पभारः पुष्पसमूहः । कुसुमितैः कर्णिकारादिभिरुपलक्षिताम् । अशोकवनिकामन्ववैक्षतेति पूर्वेण सम्बन्धः
+
+स इति । तेषां वृक्षाणाम् प्रदीप्त इव, स्थित इति शेषः । पुन्नागा इत्यादि श्लोकद्वयमेकं वाक्यम् ॥ ५।१५।९,१० ॥
+
+अथ पुनः प्रकारान्तरेणाशोकवनं वर्णयति नन्दनमित्यादिना । विविधोद्यानं नानाविधावान्तरवनं चित्रं यन्नन्दनम् इन्द्रोद्यानं, चैत्ररथं कुबेरोद्यानम्, नदुभयमतिवृत्तमतिक्रान्तमिव स्थितमित्यर्थः । पुष्पज्योतिर्गणायुतम् पुष्पाण्येव ज्योतिर्गणा नक्षत्रगणाः । उद्यानम् अशोकवनम्, अपश्यदिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । पुन्नागादयः शोभन्ते अत एव स देशः तेषां प्रभया प्रदीप्त इव ।  
+सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -438,6 +554,12 @@ There in that garden of Ashoka there were thousands of Ashoka trees some equalli
 
 —with mighty, deep-grown roots and rich blossoms, shone forth (_vivṛddhamūlā bahavaḥ śobhante sma supuṣpitāḥ_). Some gleamed like burnished gold (_śātakumbhanibhāḥ kecit_), some had the radiance of flames of fire (_kecid agniśikhaprabhāḥ_),—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शातेति । केचित् शातकुम्भनिभाः सुवर्णघटसदृशाः तत्र सहस्रशः अशोकाः  
+अशोभन्तेति शेषः । अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -489,6 +611,37 @@ By the radiance of those trees that region was as though lit in all directions. 
 
 —and some shone like dark collyrium (_nīlāñjananibhāḥ kecit_): such were the _aśoka_s there by the thousands (_tatrāśokāḥ sahasraśaḥ_). Like Nandana, the pleasure-park of the gods (_nandanaṃ vibudhodyānam_), and like wondrous Caitraratha [the garden of Kubera] (_citraṃ caitrarathaṃ yathā_),—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदुभयमप्यतिवृत्तमिवातिक्रम्येव स्थितम् । पुष्परूपज्योतिर्गणैरायुतम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अथ पुनः प्रकारान्तरेणाशोकवनं वर्णयति-नन्दनमित्यादिना । विविधोद्यानं नानाविधावान्तरवनं चित्रं यत्रन्दनम् इन्द्रोद्यानं, चैत्ररथं कुबेरोद्यानम्, तदुभयमतिवृत्तमतिक्रान्तमिव स्थितमित्यर्थः । पुष्पज्योतिर्गणायुतम् पुष्पाण्येव ज्योतिर्गणा नक्षत्रगणाः । उद्यानम् अशोकवनम्,
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुनरशोकवनं विविधोपमानदर्शनेन वर्णयति नन्दनमित्यादिना श्लोकचतुष्टयेन ।  
+उद्यानम् अशोकवनम् । अत्र ददर्शेत्यपकृष्यते । नन्दनम् इन्द्रक्रीडावनम् ।  
+विविधोद्यानं विविधवृक्षषण्डम् । चैत्ररथं कुबेरक्रीडावनम् ।  
+नन्दनमतिवृत्तमिव अतिक्रम्य स्थितमिव । चैत्ररथं यथा चैत्ररथमिव  
+चित्रमित्यन्वयः । आकाशसाम्ये साधारणधर्ममाह पुष्पेति । एवं सागरौपम्ये  
+पुष्परत्नेति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नन्दनमिति । विबुधोद्यानं नन्दनवनमिव नन्दनम् आनन्दकं चैत्ररथं कुबेरवनमिव  
+चित्रं यथेत्युभयान्वयि । अतिवृत्तम् उपमानीभूतवनद्वयाभ्यामधिकं  
+द्वितीयमाकाशमिव पुष्परूपज्योतिर्गणैः आयुतं व्याप्तं पञ्चमं सागरमिव  
+पुष्परूपानेकरत्नैश्चित्रं सर्वेषु ऋतुषु पुष्पाणि येषु तैः पादपैः निचितं  
+व्याप्तं नानानिनदैः अनेकविधनिनादविशिष्टैः मृगगणद्विजैः रम्यं गन्धाढ्यं  
+द्वितीयं गन्धमादनमिव अनेकगन्धप्रवहम् अत एव पुण्यगन्धैर्मनोहरम् उद्यानं  
+शुशुभे इति शेषः । श्लोकचतुष्टयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -523,6 +676,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —[that grove] was surpassingly transcendent, inconceivable, celestial, and endowed with lovely splendor (_ativṛttam ivācintyaṃ divyaṃ ramyaśriyāyutam_), and resembled a second sky (_dvitīyam iva cākāśam_) studded with constellations of blossom-stars (_puṣpajyotirgaṇāyutam_),—
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ज्यातैः । पुन्नागादौ तथा दृष्टम् ।
 </details>
 </details>
 
@@ -632,6 +790,21 @@ Like the garden of Nandana, a celestial garden, wonderful like Caitraratham, a g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Fair as Kailása white with snow 
+He saw a palace flash and glow,
+
+A crystal pavement gem-inlaid, 
+And coral steps and colonnade,
+
+And glittering towers that kissed the skies, 
+Whose dazzling splendour charmed his eyes.
+
+There pallid, with neglected dress, 
+Watched close by fiend and giantess,
+</details>
+
 <details><summary>मूलम्</summary>
 
 अशोकवनिकायां तु तस्यां वानरपुङ्गवः ॥ १५ ॥  
@@ -709,6 +882,27 @@ That monkey warrior Hanuma saw not far away in that Ashoka garden, in the middle
 
 **17:** —having steps fashioned of coral (_pravālakṛtasopānam_) and platforms of refined gold (_taptakāñcanavedikam_), dazzling the eyes as it were (_muṣṇantam iva cakṣūṃṣi_) and blazing with splendor (_dyotamānam iva śriyā_),—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चैत्यं वर्तुलाकारत्वाद्बुद्धायतनमिव प्रासादम् । स्तम्भसहस्रेणाधारभूतेन स्थितम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अशोकवनिकायामित्यादि श्लोकत्रयमेकं वाक्यम् । चैत्यप्रासादं बुद्धाण्डाकारप्रासादम् । प्रांशुभावत्वात् उन्नतस्वरूपत्वात्
+
+तत इत्यारभ्य दुःखसन्तप्तां व्यसनानामकोविदाम् इत्यन्तस्य ग्रन्थस्य ददर्शेति क्रियया सम्बन्धः । मलिनसंवीतां मलिनवस्त्रोपेताम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अशोकेति । ऊर्जितम् अत्युछ्रितं स्म्भसहस्रेण स्थितं कैलासवत्पाण्डुरं  
+प्रवालैः कृतानि सोपानानि यस्मिन् चक्षूंषि मुष्णन्तं चोरयन्तमिव श्रिया  
+द्योतमानं निर्मलं प्रांशुभावत्वात् अत्युन्नतत्वात् अम्बरमुल्लिखन्तमिव  
+चैत्यप्रासादं वर्तुलाकारप्रासादविशेषम् अशोकवनिकायां ददर्श ।  
+अर्धषट्कमेकान्वयि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -730,6 +924,15 @@ Hanumān beholds Sītā wasted by fasting and clad in a single soiled yellow gar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Her sweet face thin with constant flow 
+Of tears, with fasting and with woe;
+
+Pale as the young moon's crescent when 
+The first faint light returns to men:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -782,6 +985,17 @@ Thereafter Hanuma saw Seetha wearing a soiled garment, surrounded by rakshasa wo
 
 **19:** —emaciated by fasting, wretched, and sighing again and again (_upavāsakṛśāṃ dīnāṃ niḥśvasantīṃ punaḥ punaḥ_): he beheld her, spotless like the slender crescent of the moon at the beginning of the bright fortnight (_śuklapakṣādau candrarekhām ivāmalām_),—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः प्रासाददर्शनानन्तरं मलिनसंवीतां मलिनवस्त्रेणाच्छादितां  
+राक्षसीभिः समावृतां पुनः पुनर्निःश्वसन्तीं शुक्लपक्षादौ चन्द्ररेखामिव  
+अमलां दोषसंसर्गरहितां सीतां ददर्श । सार्धश्लोक एकान्वयी ॥ ५।१५।१८,१९  
+॥
+
+मन्देति । मन्दं प्रख्यां दैन्यबोधनमयते प्राप्नोति तेन रूपेण रुचिरप्रभा  
+यस्या तां धूमजालेन पिनद्धाम् आच्छादितां विभावसोरग्नेः शिखामिव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -793,6 +1007,12 @@ Thereafter Hanuma saw Seetha wearing a soiled garment, surrounded by rakshasa wo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 20–21)</summary>
+
+Dim as the flame when clouds of smoke 
+The latent glory hide and choke;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -830,6 +1050,21 @@ With a form that slowly came out like a tongue of fire, of beautiful radiance co
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —possessing a lovely radiance through a beauty that was only dimly discernible (_mandaprakhyāyamānena rūpeṇa ruciraprabhām_), like a flame of fire shrouded in a web of smoke (_pinaddhāṃ dhūmajālena śikhām iva vibhāvasoḥ_),—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्दप्रख्यायमानेन इदमिदमितीदं तदिति वा कथंचिद्गृह्यमानेन रूपेण स्वरूपेणोपलक्षिताम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मन्दं प्रख्यायमानेन इदं तदिति कथञ्चिद्दृश्यमानेन रूपेणोपलक्षितां ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मन्दं प्रख्यायमानेन इदं तदिति कथञ्चिदूह्यमानेन रूपेणोपलक्षिताम्
 </details>
 </details>
 
@@ -886,6 +1121,36 @@ Covered by a single best cloth of yellow colour, which was wrinkled, without any
 
 —clad in a single, worn-out, yellow garment of the finest weave (_pītenaikena saṃvītāṃ kliṣṭenottamavāsasā_), begrimed with dust and devoid of ornaments (_sapaṅkām analaṃkārām_), like a lotus-pond bereft of its lotuses (_vipadmām iva padminīm_),—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्लिष्टेन जीर्णेन पांसुध्वास्तरणेन वा क्लिष्टेन । सपङ्कां मलवच्छरीराम् । पद्मिनी लक्ष्मीर्लता च ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+क्लिष्टेन जीर्णेन ॥ २०-२३ ॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सपङ्कां भूमेराविर्भवन्तीमिव स्थिताम् । अनलङ्कारां पङ्कं निवर्त्य  
+अलङ्कुर्वतो ऽसन्निधानादलङ्काररहिताम् । रामागमने ऽप्ययमाश्रयो  
+नोत्सादयितुमर्हतीत्येवं मन्यमानाम् । विपद्मामिव पद्मिनीं पद्मरहितां  
+सरसीमिव स्थिताम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+क्लिष्टेन जीर्णेन
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्लिष्टेन जीर्णतया प्रतीतेन पीतेन एकेन उत्तमवाससा संवीताम् अनलङ्काराम्  
+अलङ्कृतिरहिताम् अत एव विपद्मां पद्मरहितां पद्मिनीं सरसीमिव सपङ्कां  
+मलिनाम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -897,6 +1162,12 @@ Covered by a single best cloth of yellow colour, which was wrinkled, without any
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 22–23)</summary>
+
+Like Rohiní the queen of stars 
+Oppressed by the red planet Mars;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -943,6 +1214,12 @@ Bashful, tortured by sorrow worn out in a pitiable condition like the constellat
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —oppressed, scorched by grief, wasted away, and pitiable (_pīḍitāṃ duḥkhasaṃtaptāṃ parikṣīṇāṃ tapasvinīm_), like [the constellation] Rohiṇī afflicted by the planet Mars (_graheṇāṅgārakeṇeva pīḍitām iva rohiṇīm_),—
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दुःखसन्तप्तां वियोगजनितदुःखाक्रान्तामत एव अङ्गारकेण भौमेन ग्रहेण पीडितां  
+रोहिणीमिव पीडिताम्
 </details>
 </details>
 
@@ -999,6 +1276,27 @@ With a face full of tears in a pitiable condition, emaciated due to not taking f
 
 —her face brimming with tears, wretched, and emaciated by abstaining from food (_aśrupūrṇamukhīṃ dīnāṃ kṛśām anaśanena ca_), absorbed in sorrowful brooding, afflicted, and ever given over to grief (_śokadhyānaparāṃ dīnāṃ nityaṃ duḥkhaparāyaṇām_),—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ग्रहेण क्रूरग्रहेण । द्वितीय इवशब्दो वाक्यालङ्कारे । अश्र्विति । कृशां  
+दीनामिति पुनःपुनरुक्तिः कार्श्यदैन्ययोरतिशयप्रदर्शनाय । अत्र उपवासकृशां  
+कृशामनशनेनेत्युक्त्या पूर्वकाण्डान्ते इन्द्रदत्तपायसाशनवृत्तान्तः कल्पित  
+इति तत्रैवोक्तम् ॥ ५।१५।२२,२३ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अत एव अश्रुपूर्णमुखीम् अत एव दीनां क्षीणां तत्त्वेन प्रतीयमानाम् अत एव  
+दीनां प्राप्तग्लानिम् अत एव अनशनेन भोजनाभावेन कृशाम् अत एव शोकध्यानपरां  
+शोकहेतुकचिन्ताक्रान्तां प्रियं जनम् अपस्यन्तीं राक्षसीगणं पश्यन्तीम् अत  
+एव स्वगणेन स्वकीययूथेन हीनां श्वगणेन शुनां समुदायेन च आवृताम् अत एव  
+नित्यदुःखपरायणां मृगीमिव दीनाम् ॥ ५।१५।२३,२४ ॥
+
+नीलनागाभयाकृष्णसर्पसदृश्याजघ्ननं पृष्टान्तदेशं गतया प्राप्तया एकया  
+केशविन्यासाभावेन जटीभूतया वेण्या उपलक्षितां नीरदापाये धनापगमे नीलया  
+वनराज्या महीमिव स्थितां सीतां ददर्शेत्यनुकृष्यते । श्लोकषट्कमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1010,6 +1308,12 @@ With a face full of tears in a pitiable condition, emaciated due to not taking f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 24–26)</summary>
+
+From her dear friends and husband torn, 
+Amid the cruel fiends, forlorn,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1056,6 +1360,12 @@ Not seeing dear people, seeing groups of demonesses, like a female deer loosing 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —not seeing her dear kinsfolk (_priyaṃ janam apaśyantīm_) and seeing only the troop of _rākṣasī_s (_paśyantīṃ rākṣasīgaṇam_), like a doe parted from her own herd and surrounded by a pack of hounds (_svagaṇena mṛgīṃ hīnāṃ śvagaṇenāvṛtām iva_),—
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अपश्यदिति शेषः ॥ ११-१४ ॥ अशोकवनिकायामित्यादि श्लोकत्रयमेकं वाक्यम् । चैत्यप्रासादं बुद्धाण्डाकारप्रासादम् । प्रांशुभावत्वात उन्नतस्वरूपत्वात ॥ १५-१७ ॥ तत इत्यारभ्य दुःखसन्तप्तां व्यसनानामकोविदाम् इत्यन्तस्य ग्रन्थस्य ददर्शेति क्रियया सम्बन्धः । मलिनसंवीतां मलिनवस्त्रोपेतां ।  
+ग्रहेण क्रूरग्रहेण । द्वितीय इवशब्दो वाक्यालङ्कारे । अश्रिवति । कृशां दीनामिति पुनःपुनरुक्तिः कार्श्यदैन्ययोरतिशयप्रदर्शनाय । अत्र उप वासकृशां कृशामनशनेनेत्युक्त्या पूर्वकाण्डान्ते इन्द्रदत्तपायसाशनवृत्तान्तः कल्पित इति तत्रैवोक्तम् ।
 </details>
 </details>
 
@@ -1129,6 +1439,33 @@ With a braid with the radiance of a single black serpent reaching hinder part, l
 
 —and with her single braid reaching down to her hips and gleaming like a dark serpent (_nīlanāgābhayā veṇyā jaghanaṃ gatayaikayā_), resembling the earth marked with a dark line of forest at the passing of the rain-clouds [in autumn] (_nīlayā nīradāpāye vanarājyā mahīm iva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१० ॥ नीलाञ्जननिभा इति । एवमुक्त्याशोकाना मनेकवर्णपुष्पवत्त्वं सूचितम् । विबुधोद्यानं नन्दनम्, यथा नन्दनमाह्लादकं तद्वदाह्लादकम् । चैत्ररथं कुबेरवनं यथा चित्रं तद्वच्चित्रम् ।  
+१२ ॥ पुष्परूपै रत्नशतैः ।  
+१३ ॥ मृगादिभिः स्वीयैर्नानाविधैः शब्दै रम्यं कृतम् । एवंविशेषणकमुद्यानमशोकवनिकान्तर्गतं ददर्शेत्यनुकर्षः ।  
+१४ ॥ शैलेन्द्रो हिमवान् । तस्यां पूर्ववर्णितायाम् ।  
+१७ ॥ प्रांशुभावत्वादुच्चस्वभावत्वात् । ततस्तद्दर्शनानन्तरम् । मलिनवासःसंवीतत्वादिविशेषणवतीं सीतां दूरादेव तन्मूलस्थां ददर्शेत्यनुकर्षः ।  
+२१ ॥ अङ्गारकेणेव तत्तुल्येन ग्रहेण केतुना पीडितां रोहिणीमिव ।  
+२४ ॥ जघनं पृष्ठभागं गतया प्राप्तयैकया हरणदिनकृतैकसंस्कारवत्या । यद्वा पुरोभागीयवेणीद्वयराहित्येन पृष्ठलम्बयैकया वेण्या नीलनागाभया नीलसर्पतुल्यया वेण्योपलक्षिताम् । अनेन तत्स्पर्शेऽन्यस्य मरणमेवेति सूचितम् । मेघापाये नीलया वनराज्योपलक्षितां महीमिव स्थिताम् ।  
+२६ ॥ उपपादिभिः सीतात्वनिश्चयोपपादनसमर्थैः । तत्कारणं प्रत्यभिज्ञानमाह-ह्रियमाणेति । यथारूपा दृष्टा यादृग्वेषवर्णादिमत्यनुभूता तथारूपेयम् । भेदे हि प्रत्यभिज्ञानमनुपपन्नमिति भावः ।  
+२७ ॥ पूर्णचन्द्राननत्त्वादिगुणवतीं
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नीलनागाभया कृष्णसर्पतुल्यया ।
+
+नीरदापाये शरदि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नीलनागाभया कृष्णसर्पतुल्यया । वनराज्या उपलक्षितां महीमिव स्थिताम् ॥ ५।१५।२४,२५ ॥
+
+तामिति । तां पूर्वोक्तविशेषणविशिष्टाम् । उपपादिभिः उपपादनशीलैर्वक्ष्यमाणलिङ्गैः सीतेति तर्कयामास, संशयितवानित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1170,6 +1507,31 @@ _________________
 
 Beholding that large-eyed lady (_tāṃ vilokya viśālākṣīm_), who deserved every happiness yet was scorched by sorrow (_sukhārhāṃ duḥkhasaṃtaptām_), unacquainted with calamities (_vyasanānām akovidām_), and exceedingly soiled and emaciated (_adhikaṃ malināṃ kṛśām_),—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उपपादिभिः उपपादनशीलैः । मन्दं प्ररुह्यायमानेनेत्यारभ्य सीतां समीक्ष्य उपपादिभिः कारणैस्सीतेति तर्कयामासे त्यन्वयः ।
+
+एवं लिङ्गैः सीतेति विचार्य प्रत्यभिज्ञयापि तथा तर्कयामासेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं लिङ्गैः सीतेति विचार्य प्रत्यभिज्ञयापि तथा तर्कयामासेत्याह  
+ह्रियमाणेति । इति तर्कयामासेति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कारणान्येवाह ह्रियमाणेति । अतः सीतेयमिति तर्कयामासेति पूर्वेण सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुखार्हामिति । सुखार्हां सुखयोग्यां व्यसनानां दुःखानाम् अकोविदाम्  
+अविज्ञात्रीं दुःखसंतप्तां तां सीतां विलोक्य उपपादिभिः सीताबोधनसमर्थैः  
+कारणैः इयं सीतेति तर्कयामास । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1181,6 +1543,15 @@ Beholding that large-eyed lady (_tāṃ vilokya viśālākṣīm_), who deserved
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who fierce-eyed watch around her kept, 
+A tender woman sat and wept,
+
+Her sobs, her sighs, her mournful mien, 
+Her glorious eyes, proclaimed the queen.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1242,6 +1613,12 @@ Then, while being abducted by that rakshasa with the ability to assume desired f
 
 —he reasoned through convincing grounds, ‘This is Sītā!’ (_tarkayām āsa sīteti kāraṇair upapādibhiḥ_): ‘For just such in form as she was seen then (_yathārūpā hi dṛṣṭā sā_), when being carried off by that shape-shifting _rākṣasa_ (_hriyamāṇā tadā tena rakṣasā kāmarūpiṇā_),—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तर्कप्रकारमाह ह्रियमाणेति । तेन रावणेन ह्रियमाणा सा सीता तदा हरणसमये  
+यथारूपा दृष्टा तथारूपैव इयमङ्गना । एतेनेयं सीतैव भवितुमर्हतीति सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1253,6 +1630,12 @@ Then, while being abducted by that rakshasa with the ability to assume desired f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 28–29)</summary>
+
+'This, this is she,' the Vánar cried, 
+'Fair as the moon and lotus-eyed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1271,6 +1654,35 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —even such in form is this lady (_tathārūpeyam aṅganā_)!’ [Beholding] her whose face resembled the full moon (_pūrṇacandrānanām_), fair-browed and possessing lovely, rounded breasts (_subhrūṃ cāruvṛttapayodharām_),—
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पूर्णचन्द्राननामित्यारभ्य त्याह-ह्रियमाणेति । इति तर्कयामासेति शेषः ।  
+सुभ्रूं सुध्रुवम् । उवङ्भाव आर्षः । विद्यां प्रश्शिथिलामिवेत्यन्तमेकं वाक्यम् । कुर्वन्तीमिति । दशमासान् स्नानेन विना मलिनापि प्रभया दिशः वितिमिराः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्णचन्द्राननामित्यारभ्य विद्यां प्रशिथिलामिवेत्यन्तमेकं वाक्यम् ।  
+सुभ्रूं सुभ्रुवम् । उवङ्भाव आर्षः । कुर्वन्तीमिति । दशमासान् स्नानेन  
+विना मलिनापि प्रभया दिशः वितिमिराः कुर्वन्तीमिति प्रभातिशयोक्तिः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पूर्णचन्द्रेत्यादि । सुभ्रूं सुभ्रुवम् ॥ ५।१५।२८,२९ ॥
+
+चन्द्रप्रभामिवेति सर्वानन्दकरत्वमुक्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सीतामेव वर्णयन्नाह-- पूर्णेति । पूर्णचन्द्राननां  
+पूर्णचन्द्रसदृशाननविविष्टां चारू मनोहरौ वृत्तौ वर्तुलौ पयोधरौ  
+यस्यास्ताम्
+
+प्रभया स्वशरीरकान्त्या सर्वाः दिशः वितिमिराः कुर्वतीं बिम्बोष्ठीम्
 </details>
 </details>
 
@@ -1299,6 +1711,12 @@ _________________
 
 —that queen who by her radiance rendered all the quarters free of darkness (_kurvatīṃ prabhayā devīṃ sarvā vitimirā diśaḥ_), dark-throated [from her sapphire necklace], with _bimba_-red lips, slender-waisted, and well-proportioned (_tāṃ nīlakaṇṭhīṃ bimboṣṭhīṃ sumadhyāṃ supratiṣṭhitām_),—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स्थितां ।  
+सुप्रतिष्ठितां सुप्रतिष्ठितपादतलाम् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1322,6 +1740,12 @@ Seated on the bare ground like a female ascetic or a sighing serpent-bride, Sīt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 30–46)</summary>
+
+I saw the giant Rávan bear 
+A captive through the fields of air.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1392,6 +1816,29 @@ As the light of full moon, dear to all world, like an ascetic woman leading aust
 
 **31:** —seated upon the bare ground, slender-limbed, like a self-restrained female ascetic (_bhūmau sutanum āsīnāṃ niyatām iva tāpasīm_), sighing heavily again and again, timid, like the mate of a lordly serpent (_niḥśvāsabahulāṃ bhīruṃ bhujagendravadhūm iva_),—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नियतां भूशयनादिरूपनियमवतीम् । तापसीमिव भूमावासीनाम्, भुजगेन्द्रवधूसाम्यं दुष्प्रधृष्यत्वेन रक्षःकुलनाशकत्वेन च ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+चन्द्रप्रभामिवेति सर्वानन्दकरत्वमुक्तम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भुजगेन्द्रवधूमिवेति दुष्प्रधर्षत्वम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मन्मथस्य संबन्धिनीं रतिं यथा अतिरूपत्वेन तत्सदृशीं सर्वस्य जगतः इष्टां  
+पूज्याम्
+
+नियतां यतचित्तां तापसीमिव भूमौ आसीनां भुजगेन्द्रवधूमिव भीरुम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1461,6 +1908,23 @@ Hanuma saw Her like a tongue of fire mixed with column of smoke, like an intelle
 
 —not shining forth on account of a vast, outspread web of sorrow (_śokajālena mahatā vitatena na rājatīm_), like a flame of fire enveloped by a web of smoke (_saṃsaktāṃ dhūmajālena śikhām iva vibhāvasoḥ_),—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न राजतीमराजतीम् । विभावसोः शिखामिव पातिव्रत्यतेजसा ज्वलन्तीम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+न राजतीं न राजन्तीम् । तां प्रसिद्धाम् ।  
+भुजगेन्द्रवधूमिवेति दुष्प्रधर्षत्वम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विततेन विस्तृतेन महता शोकजालेन न राजतीम् ईषद्दीप्ताम् अत एव धूमजालेन  
+संसक्तां संबद्धां विभावसोः अग्रेः शिकामिव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1526,6 +1990,46 @@ Like fame that has fallen down by a false scandal, tortured by the obstruction c
 
 **34:** —like success beset by obstacles (_sopasargāṃ yathā siddhim_), like understanding clouded by impurity (_buddhiṃ sakaluṣām iva_), and like fame cast down by a false calumny (_abhūtenāpavādena kīrtiṃ nipatitām iva_),—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्मृतीमिवेति दीर्घ आर्षः । संदिग्धामर्थसंदेहवतीम् । ऋद्धिमैश्वर्यम् । निपतिताम् । अन्यायवशादिति भावः । विहताम् । नास्तिकबुद्ध्येति भावः । प्रतिहताम् । स्वविषयालाभादिति भावः ।
+
+सोपसर्गां सविघ्नाम् । सकलुषां रागद्वेषादिकालुष्यवतीम् । अभूतेनापवादेन केवलमारोपितेन कलङ्केन ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स्मृतीं मन्वाद्युक्तिम् । सन्दिग्धां सन्दिग्धार्थाम् । ऋद्धिं सम्पदम् । निपतितां क्षीणाम् ।  
+शिखामिव विभावसोरिति पातिव्रत्यम् । तां प्रसिद्धाम् । स्मृतिः मन्वादिवाक्यम् । दीर्घस्तवार्षः । सन्दिग्धां सन्दिग्धार्थाम् ।
+
+विहतां अविश्वासबहुलाम् । प्रतिहतां अलङ्घकार्याम् । सोपसर्गां सविघ्नाम् । सकलुषां सकालुष्याम् । भावप्रधानो निर्देशः ।  
+सोपसर्गां सान्तरायाम् । सकलुषां सकपटाम् ।
+
+अभूतेन असत्येन । रामोपरोधव्यथितां रामप्रातिनिरोधेन व्यथिताम् ॥ ३४–३७ ॥ चन्द्रेत्यादि । सुभ्रूं सुभ्रुवम् ।  
+अभूतेनापवादेन मिथ्यापवादेन । रामोपरोधव्यथितां रामप्रातिनिरोधेन व्यथिताम् ॥ ३४–३७ ॥ स०-रामोपरोधव्यथितां रामाभिः राक्षसराभिः य उपरोधः इतस्ततोगमनप्रतिबन्धस्तेन व्यथिताम् ।
+
+कुर्वन्तीमिति प्रभातिशयोक्तिः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शिखामिव विभावसोरिति पातिव्रत्यम् । तां प्रसिद्धाम् । स्मृतिः मन्वादिवाक्यम् । दीर्घस्त्वार्षः । सन्दिग्धां सन्दिग्धार्थाम्
+
+सोपसर्गां सान्तरायाम । सकलुषां सकपटाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+संदिग्धाम् अर्थनिश्चयविषयकसंदेहविशिष्टां स्मृतीं स्मृतिमिव संदिग्धां  
+शरीरस्थितिविषयकसंदेहविशिष्टां निपतिता भीत्या चौरादिभिः  
+क्वचिन्निःक्षिप्ताम् ऋद्धिं मण्यादिसमूहमिव विहतां नास्तिकबुद्ध्या  
+अनादृतां श्रद्धामिव प्रतिहतां लाभाभावान्निवृत्ताम् आशामिव
+
+सोपसर्गां विघ्नैः संयुक्तां सिद्धिमिव सकलुषां संशयादिना विशिष्टां  
+बुद्धिमिव अभूतेन अजातेन अपवादेन मिथ्याभूतकलङ्केनेत्यर्थः, निपतितां  
+कीर्तिमिव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1576,6 +2080,32 @@ Like shattered faith, like frustrated hope, like success together with obstacles
 
 —tormented by the obstruction of her union with Rāma (_rāmoparodhavyathitām_) and oppressed by the troop of _rākṣasī_s (_rakṣogaṇanipīḍitām_), a helpless, fawn-eyed lady glancing timidly this way and that (_abalāṃ mṛgaśāvākṣīṃ vīkṣamāṇāṃ tatas tataḥ_),—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रामोपरोधो रामसेवाप्रतिबन्धः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अभूतेनापवादेन मिथ्यापवादेन । रामोपरोधव्यथितां रामप्राप्तिनिरोधेन व्यथिताम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामोपरोधेन रामसेवानिरोधेन व्यथितां रक्षोगणनिपीडितां रक्षःसमूहवद्देशवासेन  
+प्राप्तपीडाम् अत एव कृष्णवक्राक्षिपक्ष्मणा नेत्रेण ततस्ततो वीक्षमाणां  
+पुनः पुनर्निःश्वसन्तीम् ॥ ५।१५।३५,३६ ॥
+
+मलपङ्कधरां स्नानाभावादिनिष्पन्नमलरूपपङ्कयुतां मण्डनार्हां शोभायोग्याम्  
+अमण्डितां वियोगेन शोभारहिताम् अत एव कालमेघैरावृतां नक्षत्रराजस्य  
+चन्द्रमसः प्रभामिव आम्रायानाम् अभ्यासानाम् अयोगेन प्रशिथिलां विद्यामिव  
+तां सीतां निरीक्ष्य तस्य हनुमतो बुद्धिः संदिदिहे ।  
+सार्धश्लोकदशकमेकान्वयि ॥ ५।१५।३७,३८ ॥
+
+दुःखेनेति । संस्कारेण यथोचितस्नानादिरूपसंस्कृत्या हीनाम् अत एव  
+अर्थान्तरं गतां वाचमिव अनलंकृतां सीतां दुःखेन बुबुधे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1605,6 +2135,11 @@ Like shattered faith, like frustrated hope, like success together with obstacles
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —sighing again and again with a joyless countenance (_vadanenāprasannena niḥśvasantīṃ punaḥ punaḥ_) whose dark, curving eyelashes were brimming with tears (_bāṣpāmbuparipūrṇena kṛṣṇavakrākṣipakṣmaṇā_),—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कृष्णानि वक्राणि चाक्षिपक्ष्माणि यत्र तेन ।
 </details>
 </details>
 
@@ -1685,6 +2220,11 @@ Wearing a coat of dust, pitiable one, although suited for decorations undecorate
 
 —coated with a mire of dirt, wretched, deserving of ornaments yet unornamented (_malapaṅkadharāṃ dīnāṃ maṇḍanārhām amaṇḍitām_), like the radiance of the lord of stars [the moon] veiled by dark storm-clouds (_prabhāṃ nakṣatrarājasya kālameghair ivāvṛtām_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संस्कारस्नानराहित्यान्मलपङ्कधरत्वम् । त्वगादिमलरूपः पङ्कः । नक्षत्रराजश्चन्द्रः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1741,6 +2281,25 @@ Seeing Seetha like knowledge in ruin for want of repeated study, that Hanuma's m
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding Sītā in such a state—like sacred lore grown lax through lack of repeated recitation (_āmnāyānām ayogena vidyāṃ praśithilām iva_)—his mind was at first touched by doubt (_tasya saṃdidihe buddhiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संदिदिहे प्रत्यभिज्ञाबाधकात्कार्श्यमालिन्यादिति रोहितरूपत्वात्संदेहः । आम्नायोऽभ्यासः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुनः शीताशब्दो व्यवहितानुस्मरणार्थः । आम्नायानां वेदानाम् । अयोगेन  
+असम्बन्धेन । प्रशिथिलाम् अप्राप्तप्रतिष्ठाम् । विद्यां वेदबाह्यविद्याम्  
+। यद्वा आम्नायानाम् अभ्यासानामभावेन प्रशिथिलाम् अस्थिरपदां विद्यामिव  
+सीतां निरीक्ष्य तस्य हनुमतो बुद्धिः सन्दिदिहे इत्यन्वयः ।  
+कार्श्यमालिन्यादिना तिरोहितरूपत्वादिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्य हनूमतः बुद्धिः सन्दिदिहे कार्श्यमालिन्यादिना तिरोहितत्वादिति भावः । आम्नायानामयोगेन अभ्यासानामभावेन
 </details>
 </details>
 
@@ -1800,6 +2359,26 @@ Hanuma recognized with great sorrow Seetha not decorated, like a sentence which 
 
 Only with difficulty did Hanumān recognize unornamented Sītā (_duḥkena bubudhe sītāṃ hanumān analaṃkṛtām_), just as one recognizes speech that has taken on an altered meaning when deprived of grammatical refinement (_saṃskāreṇa yathā hīnāṃ vācam arthāntaraṃ gatām_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दुःखेनेति । संस्कारः शब्दव्युत्पत्तिः तेन हीनाम् । अत एव विवक्षितादर्थान्तरं गतां, विपरीतार्थामित्यर्थः । संस्कारहीनतया प्रतिपादयितुमिष्टार्थं वक्तुमशक्नुवन्तीमविवक्षितमर्थं बोधयन्तीं वाचमिव । सम्यग्व्युत्पत्त्यभावादर्थान्तरं गतां व्युत्पत्त्यनन्तरं स्वार्थं प्रतिपादयन्तीमिव स्थितामित्यर्थः ।  
+दुःखेनेति । दुःखेन कृच्छ्रेण । संस्कारेण यथा हीनां वाचमर्थान्तरं गताम् । संस्कारो व्युत्पत्तिः तया हीनाम् अत एव विवक्षितार्थान्तरं गतां विपरीतार्थं बोधयन्तीम्, सम्यक् व्युत्पत्त्यभाव दशायामर्थान्तरं गता वाग्व्युत्पत्त्यनन्तरं स्वार्थं प्रदर्शयाति । तद्वत् । सीतां दुःखेन बुबुध इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दुःखेनेति । संस्कारः शब्दव्युत्पत्तिः तेन हीनाम् अत एव  
+विवक्षितादर्थान्तरं गतां विपरीतार्थामित्यर्थः । संस्कारहीनतया  
+प्रतिपिपादयिषितार्थं वक्तुमशक्नुवन्तीमविवक्षितमर्थं बोधयन्तीं वाचमिव ।  
+सम्यग्व्युत्पत्त्यभावादर्थान्तरं गतां व्युत्पत्त्यनन्तरं स्वार्थं  
+प्रतिपादयन्तीमिव स्थितामित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दुःखेनेति । दुःखेन कृच्छ्रेण । संस्कारेण यथा हीनां वाचमर्थान्तरं गताम् संस्कारो व्युत्पत्तिः तया हीनाम् अत एव विवक्षितादर्थान्तरं गतां विपरीतार्थं बोधयन्तीम्, सम्यक् व्युत्पत्त्यभावदशायामर्थान्तरं गता वाग्व्युत्पत्त्यनन्तरं स्वार्थं प्रदर्शयति तद्वत् । सीतां दुःखेन बुबुध इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1857,6 +2436,22 @@ Seeing that princess, the wide eyed one, blameless one, Hanuma reasoned her to b
 
 Gazing closely upon that large-eyed, irreproachable princess (_tāṃ samīkṣya viśālākṣīṃ rājaputrīm aninditām_), he reasoned, ‘This is Sītā!’ establishing it through convincing proofs (_tarkayām āsa sīteti kāraṇair upapādayan_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कारणैरुपपादयन्सीतानिश्चयहेतुभिरुपपत्तिमतं संपादयन् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तामिति । कारणैः लिङ्गैः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तामिति । तां सीतां समीक्ष्य कारणैर्हेतुभिरुपपादयन् सन् इयं सीतेति  
+तर्कयामास अनुमानेन निश्चयं चकार
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1893,6 +2488,36 @@ _________________
 
 And whatever sets of ornaments upon Vaidehī&#x27;s limbs Rāma had described at that time (_vaidehyā yāni cāṅgeṣu tadā rāmo &#x27;nvakīrtayat_), those limb-gracing ornaments he now observed (_tāny ābharaṇajālāni gātraśobhīny alakṣayat_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इदानीं सीतात्वोपपादकमाह—वैदेह्या इति । तदा स्वप्रस्थानसमये । ‘गात्रशोभीनि’इति पाठः कतकसंमतः । येष्वङ्गेषु यान्याभरणजालान्यकीर्तयत्तत्तन्त्याभरणजालानि तत्तद्गात्रशोभीन्यलक्षयदिति प्रत्यभिज्ञाप्रामाण्यं सिद्धम् । तीर्थस्तु—ऽशाखाशोभीनिऽ इति पाठं प्रकल्प्य रामविश्लेषसमये भूषणधारणस्यानुचितत्वाद्धैदेह्या भूषणानि स्वाङ्गेम्य उन्मुच्य शाखायां न्यस्तानीति गम्यत इति व्याचख्यौ, तत्तूत्तरश्लोकयोर्हस्तेष्विति तथा श्यामानि चिरयुक्तत्वादिति पदस्वरसविरुद्धम् । किंचैवं तदङ्गो रामोक्ताभरणाभावादसीतात्वमेव स्यात् ।
+
+अथ कस्मिन्गात्रे किं-
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वैदेह्या । इति शाखायां शोभन्त इति शाखाशोभीनि । भर्तृविरहकाले भूषणधारणस्यानुचितत्वात् स्वाङ्गेभ्य उन्मुच्य शाखायां न्यस्तानीत्यर्थः ।  
+तान्येवाह—वैदेह्या इत्यादि । शाखाशोभीनि शाखायां शोभन्त इति तथा । अनेन रामविश्लेषसमये भूषणधारणस्य अनुचितत्वात् वैदेह्या भूषणानि स्वाङ्गेभ्य उन्मुच्य शाखायां न्यस्तानीत्यवगम्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वैदेह्या इति । शाखायां शोभन्त इति शाखाशोभीनि । भर्तृविरहकाले  
+भूषणधारणस्यानुचितत्वत् स्वाङ्गेभ्य उन्मुच्य शाखायां न्यस्तानीत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तान्येवाह वैदेह्या इत्यादि । शाखाशोभीनि शाख्यायां शोभन्त इति तथा । अनेन रामविश्लेषसमये भूषणधारणस्यानुचितत्वात् वैदेह्या भूषणानि स्वाङ्गेभ्य उन्मुच्य शाखायां न्यस्तानीत्यवगम्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रकारमाह वैदेह्या इति । तदा प्रस्थानसमये वैदेह्या अङ्गेषु  
+यान्याभरणजालानि रामो ऽन्वकीर्तयत् तानि गात्रशोभीनि अलक्षयत् अपश्यत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1920,6 +2545,41 @@ And whatever sets of ornaments upon Vaidehī&#x27;s limbs Rāma had described at
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —both finely wrought earrings (_sukṛtau karṇaveṣṭau ca_), well-set _śvadaṃṣṭra_ ear-ornaments (_śvadaṃṣṭrau ca susaṃsthitau_), and ornaments upon her hands variegated with gems and coral (_maṇividrumacitrāṇi hasteṣv ābharaṇāni ca_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कर्णवेष्टौ कुण्डले । "कर्णिका तस्य हनूमतः बुद्धिः सन्दिदिहे कार्यमालिन्यादिना तिरोहितत्वादिति भावः । आम्नायानामयोगेन अभ्यासानामभावेन ।  
+कर्णवेष्टौ कुण्डले । "कुण्डलं कर्णवेष्टनम्" इत्यमरः । श्वदंष्ट्रौ त्रिकर्णाख्यौ
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कर्णवेष्टौ कुण्डले । " कर्णिका तालपत्रं स्यात्कुण्डलं कर्णवेष्टनम्" इति  
+सज्जनः । श्वदंष्ट्रः त्रिकर्णकाख्यः पुष्पाकारः कर्णपार्श्वभूषणविशेषः ।  
+"त्रिकर्णकः श्वदंष्ट्रश्च" इत्यभिधानरत्नमाला । हस्तेषु हस्तावयवेषु ।  
+श्यामानि विरहतापौष्ण्यवशाच्छ्यामीभूतानि । तथा चिरयुक्तत्वात्  
+चिरधृतत्वात् संस्थानवन्ति हस्तेषु तत्तदाभरणसंस्थानानि दृश्यन्त इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कर्णवेष्टौ कुण्डले । "कुण्डलं कर्णवेष्टनम्" इत्यमरः । श्वदंष्ट्रौ विकर्णाख्यौ कुसुमाकारकर्णभूषणविशेषौ । "त्रिकर्णकः श्वदंष्ट्रश्च" इत्यभिधानरत्नमालायाम् । हस्तेषु हस्ततदवयवेषु । चिरयुक्तत्वात् चिरधृतत्वात् संस्थानवन्ति चिरमङ्गेष्वेवावस्थानवन्ति च ॥ ५।१५।४२,४३ ॥
+
+तत्रेति । तत्र ऋश्यमूके । यान्याभरणानि अवहीनानि पतितानि यानि नावहीनानि तत्र न पतितानि अस्याः सकाशात्तानीमानीति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आभरणान्येवाह सुकृताविति । सुकृतौ निपुणतया निर्मितौ कर्णवेष्टौ कुण्डले  
+श्वदंष्ट्रौ शुनां दंष्ट्राकृती कर्णाभरणविशेषौ च मणिविद्रुमैश्चित्राणि  
+चिरयुक्तत्वात् श्यामानि तथासंस्थानवन्ति रामोक्तावयवविन्यासयुक्तानि  
+हस्तेष्वाभरणानि एतानि सर्वाणि यानि रामो ऽन्वकीर्तयत् तान्येव अहं मन्ये ।  
+एतेन तद्युक्तत्वात्सीतैवेयमिति सूचितम् । श्लोकद्वयमेकान्वयि ॥  
+५।१५।४२,४३ ॥
+
+हेत्वन्तरमाह तत्रेति । तत्र रामाज्ञापिताभरणेषु यानि अवहीनानि ऋष्यमूकादौ  
+पतितान्यहं नोपलक्षये यानि न अवहीनानि तानि एव इमानि संशयः अत्र संदेहो न
 </details>
 </details>
 
@@ -2020,6 +2680,34 @@ Then Hanuma saw whatever groups of jewellery of Seetha on various parts Rama spo
 
 **44:** ‘Whichever [ornaments] were cast down there [upon Mount Ṛṣyamūka] (_tatra yāny avahīnāni_), those I do not see here (_tāny ahaṃ nopalakṣaye_); and whichever were not cast off by her, those are these very ones—there is no doubt (_tānīmāni na saṃśayaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निरीक्ष्य तस्य बुद्धिः संदिदिहे इत्यष्टात्रिंशच्छ्लोकेनान्वयः । सुभ्रू सुभ्रुवम् ।  
+२८ ॥ सर्वा दिशो वितिमिराः कुर्वतीम् । नीलकण्ठीं सौभाग्यसूचकेन्द्रनीलमणिमयकण्ठस्थभूषणप्रभया तद्वर्णकण्ठाम् । सुप्रतिष्ठितां सुप्रतिष्ठितसर्वावयवसंस्थानाम् ।  
+२९ ॥ चन्द्रप्रभासादृश्यं सर्वानन्दकरत्वेन ।  
+३८ ॥ बाधकस्याकिंचित्करत्वमाह—दुःखेनेति । दुःखबोध्यत्वे हेतुः—अनलंकृतामिति । संस्कारेणेति स्नानानुलेपनादिरङ्गसंस्कारः । वाचो व्याकरणज्ञानादिजः संस्कारः । देव्या अर्थान्तरगतत्वं देशान्तरगतत्वम् । वाचस्तु विवक्षितार्थादन्यार्थबोधकत्वम् । वाचोऽर्थो यथा व्याकरणाद्यभ्यासदुःखेन व्युत्पत्तिं संपाद्य बुध्यते, तद्वत्सीतां कष्टेन बुबुधे ।  
+चिरयुक्तत्वाच्चिरकालमसंस्कृतदेहस्थितत्वेनासंस्कृतत्वात् । श्यामान्यपि श्यामवर्णान्यपि तथासंस्थानवन्ति रामोक्तसंनिवेशवन्ति । यानि रामोऽन्वकीर्तयत्तान्येवेमानीति मन्ये ।
+
+कानि त्यक्तानीति त्वयावगतानि तत्राह-पीतमिति । कनकपट्टाभत्वेन स्वर्णतन्तुमात्रनिष्पन्नत्वं तस्य सूच्यते । नगासक्तं वृक्षासक्तम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पुनः सीताशब्दो व्यवहितानुस्मरणार्थः । आम्नायानां वेदानाम् । अयोगेन असम्बन्धेन । प्रशिथिलाम् अप्रातप्रतिष्ठाम् । विद्यां वेदबाह्यविद्याम् । यद्वा आम्नायानाम् अभ्यासानामभावेन प्रशिथिलाम् अस्थिरपदां विद्यामिव सीतां निरीक्ष्य तस्य हनुमतो बुद्धिः सन्दिदिहे इत्यन्वयः । कार्यमालिन्यादिना तिरोहितरूपत्वादिति भावः ।  
+तान्येवेत्यधर्मैकं वाक्यम् ।
+
+तत्र ऋक्षयमूके यान्यवहीनानि पतितानि तान्यहं नोपलक्षये, अत्रेति शेषः । अस्याः सीतायाः सकाशाद्यानि नावहीनानि न पतितानि तानीमानि तत्तुल्यत्वात् ।  
+तत्रेति । तत्र ऋक्षयमूके । यान्याभरणानि अव हीनानि पतितानि यानिनावहीनानि तत्र न पतितानि अस्याः सकाशात्तानीमानीति सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र यान्यवहीनानि तान्यहं नोपलक्षये ।
+
+तत्र ऋश्यमूके यान्यवहीनानि पतितानि तान्यहं नोपलक्षये । अत्रेति शेषः ।  
+अस्याः सीतायाः सकाशाद्यानि नावहीनानि न पतितानि तानीमानि तत्तुल्यत्वात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2109,6 +2797,46 @@ That upper garment yellow with a shine like a golden plate, auspicious one, bein
 
 **46:** ‘And the chief ornaments (_bhūṣaṇāni ca mukhyāni_), resonant and large (_svanavanti mahānti ca_), which were seen upon the surface of the earth, had been cast down by her alone (_anayaivāpaviddhāni_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऋष्यमूके वस्त्रभूषणत्यागोऽप्यनयैव कृत इत्याह-अनयैवेति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्लवङ्गमैः सुग्रीवादिप्लवङ्गमैः । यदुत्तरीयं दृष्टं यानि भूषणानि दृष्टानि तानि सर्वाण्यनयैव अपविद्धानि पातितानि । नगासक्तमित्यनेन पतनदशायामुत्तरीयाग्रं वृक्षे किञ्चित्सक्तमिति द्योत्यते ।  
+स्रस्तमन्तरिक्षाद्भ्रष्टम् । नगासक्तम् वृक्षलग्नम् । प्लवङ्गमैः सुग्रीवादिभिः ।
+
+इदमिति । इतरत् उत्सृष्टम् तदुत्तरीयं यथा याहशवर्णयुक्तं यथा श्रीमत् इदम् इदानीं धार्यमाणं तद्वर्णं तथा श्रीमत् नूनमिति योजना ।  
+चिरगृहीतत्वात् चिरधृतत्वात् । इतरत् स्रस्तमुत्तरीयं यथा याहशवर्णयुक्तम् यथा श्रीमत् । इदमिदानीं धार्यमाणं तथावर्ण तथा श्रीमत् नूनमिति योजना ।
+
+इयमिति । या रामस्य प्रिया सती महिषीति कुङ्कुमाकारकर्णभूषणविशेषः । "त्रिकर्णकः श्वदंष्ट्रश्च" इत्यभिधानरत्नमालायाम् । हस्तेषु हस्ततद्वयवेषु । चिरयुक्तत्वात् चिरधृतत्वात् संस्थानवन्ति चिरमङ्गेष्वेवाव स्थानवन्ति च ।  
+इयमिति । इयं रामस्य प्रिया सती महिषीति
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्लवङ्गमैः सुग्रीवादिप्लवङ्गमैः । यदुत्तरीयं दृष्टं यानि द़ष्टानि तानि  
+सर्वाण्यनयैव अपविद्धानि पातितानि । नगासक्तमित्यनेन पतनदशायामुत्तरीयाग्रं  
+वृक्षे किञ्चित्सक्तमिति द्योत्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्रस्तमन्तरिक्षाद्भ्रष्टम् । नगासक्तम् वृक्षलग्नम् । प्लवङ्गमैः सुग्रीवादिभिः ॥ ५।१५।४५,४६ ॥
+
+चिरगृहीतत्वात् चिरधृतत्वात् । इतरत् स्रस्तमुत्तरीयं यथा यादृशवर्णयुक्तम् यथा श्रीमत् । इदमिदानीं धार्यमाणं तथावर्णं तथा श्रीमत् नूनमिति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अन्तरीयवस्त्रमात्रधारणमपि हेतुरिति बोधयन्नाह-- पीतमिति । कनकपट्टस्याभा  
+दीप्तिर्यस्मिन् तत्पीतमुत्तरीयं नगासक्तं वृक्षे संसक्तं  
+प्लवङ्गमैर्वानरैस्तदा आसञ्जनसमये दृष्टम्
+
+भूषणानीति । अनयैव अपविद्धानि परिक्षिप्तानि भूषणानि दृष्टानि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2120,6 +2848,12 @@ That upper garment yellow with a shine like a golden plate, auspicious one, bein
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Such was the beauty of the dame; 
+Her form, her lips, her eyes the same.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2162,6 +2896,24 @@ _________________
 
 ‘Because it has been worn for a long time, this [lower] garment is exceedingly frayed (_idaṃ ciragṛhītatvād vasanaṃ kliṣṭavattaram_); even so, its hue is undiminished, and it is just as radiant as that other [upper garment] (_tathāpy anūnaṃ tadvarṇaṃ tathā śrīmad yathetarat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इदं वसनम् । अन्तरीयवस्त्रमित्यर्थः । चिरधृतत्वात्क्लिष्टवत्तरं शयनादिना मृदितं तथापि तद्वर्णम् । स पीतो रागः । अनूनमप्रच्युतम् । क्लीबत्वमार्षम् । अर्धर्चादिर्वा वर्णशब्दः । तथा श्रीमच्छोभावत् । यथेतरत् । अस्मद्गृहीतमुत्तरीयमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इदमिति । इतरत् उत्सृष्टम् तदुत्तरीयं यथा यादृशवर्णयुक्तं यथा श्रीमत्  
+इदम् इदानीं धार्यमाणं तद्वर्णं तथा श्रीमत् नूनमिति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इदमिति । यद्यपि चिरगृहीतत्वाद्धेतोरिदं वसनं क्लिष्टवत्तरम् अतिबाधिताभं  
+तथापि तद्वर्णं पतिवर्णविशिष्टं तथा श्रीमत् बह्वैश्वर्यलभ्यं यथा इदम्  
+अन्तरीयं तथा इतरत् तद्वृक्षासक्तोत्तरीयमपि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2173,6 +2925,12 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 48–53)</summary>
+
+This peerless queen whom I behold 
+Is Ráma's wife with limbs of gold.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2220,6 +2978,29 @@ _________________
 
 ‘This golden-limbed lady (_iyaṃ kanakavarṇāṅgī_) is the beloved queen of Rāma (_rāmasya mahiṣī priyā_)—that chaste lady who, though lost to sight, never vanishes from his mind (_praṇaṣṭāpi satī yasya manaso na praṇaśyati_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं जातनिश्चय आह-इयमिति । प्रणष्टा दर्शनमप्राप्तापि यस्य रामस्य मनसस्तु न प्रणश्यति नादृष्टा भवति । नित्यं संनिहिता भवतीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इयमिति । या रामस्य प्रिया सती महिषीति कृत्वा प्रनष्टापि अस्य रामस्य मनसः  
+सकाशात् न प्रणश्यति । सदा मनसा दृष्टा भवतीत्यर्तः । सा कनकवर्णाङ्गी इयम्  
+। मया परिदृश्यमानेत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इयमिति । इयं रामस्य प्रिया सती महिषीति कृत्वा प्रनष्टापि अस्य रामस्य मनसः सकाशात् न प्रणश्यति, सदानुचिन्तयतीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इयमिति । प्रनष्टापि यस्य रामस्य मनसः सती महिषी न प्रणश्यति तस्य रामस्य  
+सा प्रिया श्रिया इयमेव
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2263,6 +3044,22 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 ‘This is she on whose account Rāma is tormented here by four [impulses] (_iyaṃ sā yatkṛte rāmaś caturbhir iha tapyate_): by compassion, by tender loyalty to a dependent, by grief, and by love (_kāruṇyenānṛśaṃsyena śokena madanena ca_)—
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तालपत्रं स्यात्कुण्डलं कर्णवेष्टनम् "इति सज्जनः । श्वदंष्ट्रः त्रिकर्णकार्यः पुष्पाकारः कर्णपार्श्वभूषणविशेषः । "त्रिकर्णकः श्वदंष्ट्रश्च" इत्यभिधानरत्नमाला । हस्तेषु हस्तावयवेषु । इयामानि विरहतापौष्ण्यवशाच्छ्यामीभूतानि । तथा चिरयुक्तत्वात् चिरधृतत्वात् संस्थानवन्ति हस्तेषु तत्तदाभरणसंस्थानानि दृश्यन्त इत्यर्थः ।  
+रामः कारुण्यादिभिश्चतुर्भिः यत्कृते परितप्यते सेयम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इयमिति । कारुण्यादिभिश्चतुर्भिर्यत्कृते परितप्यते सेयमिति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इयमिति । चतुर्भिः कारुण्यादिभिर्यत्कृते यदर्थं रामस्तप्यते सा इयमेव
 </details>
 </details>
 
@@ -2318,6 +3115,39 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 ‘—out of compassion because a woman has been lost (_strī praṇaṣṭeti kāruṇyāt_), out of loyalty because she depended upon him (_āśritety ānṛśaṃsyataḥ_), with grief because his lawful wife is lost (_patnī naṣṭeti śokena_), and with love because she is his beloved (_priyeti madanena ca_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परितापहेतुकारुण्यादि स्वयमेव दर्शयति-स्त्रीति । प्रणष्टा परेण पीडिता मया च सती सा न रक्षिता । आपदि स्त्रियो रक्ष्या इत्युक्तेस्तदकरणकृतकारुण्यात्परितापः । वनं प्रस्थितमपि मामाअत्त्रिबुतेस् सा च न रक्षितेति । आनृशंस्यत आश्रितसंरक्षणस्वभावत्वेन तदकरणात्परितापः । पत्नी सर्वधर्मसाधनभूता नष्टेति धर्मनाशचिन्ताशोकेन परितापः । प्रियेति परमरूपलावण्यादिमती परमसुखसाधनभूता नष्टेति पूर्वसंभोगादिस्मरणजमदनेन सर्वसिद्धसर्वेन्द्रियपरितापः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कारुण्यादीनां परितापहेतुत्वं विभज्य दर्शयति-श्रीति । आपत्काले स्त्रियो रक्षणीयाः, तन्न कृतमिति कारुण्यात्परितप्यते । आनृशंस्यमकूरत्वम् । आश्रितसंरक्षणैकस्वभावत्वमिति यावत् । तस्मात् आश्रिता न रक्षितेति परितप्यते । "अर्धो वा एष आत्मनो यत्पत्नी" इत्युक्तरीत्या आत्मार्धभूता पत्नी नष्टेति शोकेन परितप्यते । प्रिया नष्टेति मदनेन परितप्यत इति योजना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कारुण्यादीनां परितापहेतुत्वं विभज्य दर्शयति स्त्रीति । आपत्काले स्त्रियो  
+रक्षणीयाः, तन्न कृतमिति कारुण्यात्परितप्यते । आनृशंस्यमक्रूरत्वम् ।  
+आश्रिसंरक्षणैकस्वभावत्वमिति यावत् । तस्मात् आश्रिता न रक्षितेति  
+परितप्यते । " अर्धो वा एष आत्मनो यत्पत्नी" इत्युक्तरीत्या आत्मार्धभूता  
+पत्नी नष्टेति शोकेन परितप्यते । प्रिया नष्टेति मदनेन परितप्यत इति योजना
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कारुण्यादीनां परितापहेतुत्वं विभज्य दर्शयति स्त्रीति । स्त्री प्रनष्टेति कारुण्यम् आपत्काले स्त्रियो रक्षणीयाः तन्न कृतमिति कारुण्यात् परितप्यते । आश्रितेत्यानृशंस्यतः, आनृशंस्यमक्रूरत्वम् । आश्रितसंरक्षकस्वभावत्वमिति यावत् । तस्मादाश्रिता न रक्षितेति परितप्यते । पत्नी नष्टेति शोकेन आत्मार्धभूतपत्नीनाशो जात इति शोकेन परितप्यते । प्रियेति मदनेन च प्रिया नष्टेति मदनेन परितप्यत इति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कारुण्यादीनि यथाविभागं हेतुत्वेन प्रकल्प्याह स्त्रीति । स्त्री आपत्काले  
+संरक्षणीय कान्ता प्रनष्टा इति हेतोः कारुण्यात्, आश्रिता प्रनष्टा  
+इत्यानृशंस्यतः क्रूरत्वापवादात्, पत्नी नित्यसंयोगवतीत्वेन  
+सकलधर्महेतुभूता प्रनष्टेति शोकेन च प्रिया प्रनष्टेति मदनेन च संतप्तो  
+ऽभवदिति शेषः
 </details>
 </details>
 
@@ -2377,6 +3207,39 @@ _________________
 
 ‘Just as the beauty of limb and minor limb of this queen is (_asyā devyā yathārūpam aṅgapratyaṅgasauṣṭhavam_), and just as the form of Rāma is, so does this dark-eyed lady belong to him alone (_tasyeyam asitekṣaṇā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्या यथा रूपादि तथा रामस्य, यथा रामस्य रूपादि तथास्या अपि, अतः सोऽस्या योग्यः, इयं च तस्य योग्येत्यर्थः । अनेनोभयोरन्योन्यमानुरूप्यं दर्शितम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अथानयोरन्योन्याभिरूप्यानुगुण्यमाह-अस्या इति । अस्याः सीतायाः रूपं शरीरम् अङ्गप्रत्यङ्गसौष्ठवं च यथा यथाविधम्, तथाविधमेव रामस्यापि रूपम् अङ्गप्रत्यङ्गसौष्ठवं च । तथा रामस्य रूपमङ्गप्रत्यङ्गसौष्ठवं च यथा यथाविधम्, तथाविधमेवास्या रूपमङ्गप्रत्यङ्गसौष्ठवं च । अतः इयमसितेक्षणा तस्य योग्येति शेषः ।
+
+कृत्वा प्रनष्टापि अस्य रामस्य मनसः सकाशात् न प्रणश्यति । सदा मनसा हृष्टा भवतीत्यर्थः । सा कनकवर्णाङ्गी इयम्, मया परिदृश्यमानेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथानयोरन्योन्याभिरूप्यानुगुण्यमाह अस्या इति । अस्याः सीतायाः रूपं शरीरम्  
+अङ्गप्रत्यङ्गसौष्ठवं च यथा यथाविधम्, तथाविधमेव रामस्यापि रूपम्  
+अङ्गप्रत्यङ्गसौष्ठवं च । तथा रामस्य रूपमङ्गप्रत्यङ्गसौष्ठवं च यथा  
+यथाविधम्, तथाविधमेवास्यारूपमङ्गप्रत्यङ्गसौष्ठवं च । अतः इयमसितेक्षणा  
+तस्य योग्येति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथ सीतारामयोरन्योन्याभिरूप्यानुगुण्यमाह अस्या इति । अस्याः सीतायाः यथा यथाविधं रूपम् अङ्गप्रत्यङ्गसौष्ठवं तथाविधमेव रामस्यापि रूपं रामस्य यथाविधं रूपं तथाविधमेव अस्या रूपम् । अत एवेयमसितेक्षणा तस्य योग्येति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अस्या इति । अस्याः यथा रूपादि तथा तस्य रामस्यास्तीति शेषः । यथा रामस्य  
+रूपादि तथा अस्या अस्ति अनयोरेव परस्परं सादृश्यमस्तीत्यर्थः । अत इयं  
+रामस्यैव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2431,6 +3294,30 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 ‘The heart of this queen is fixed in him, and his [heart] is fixed in her (_asyā devyā manas tasmiṃs tasya cāsyāṃ pratiṣṭhitam_); therefore it is that she and that righteous-souled one live even for a moment (_teneyaṃ sa ca dharmātmā muhūrtam api jīvati_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथान्योन्यानुरागमाह-अस्या देव्या इति । येनास्याश्चित्तं रामे सक्तं तस्य चास्यां तेनेयं स च जीवति । चित्तसंनिधानेन वियोगाभावादिति भावः । मुहूर्तपपीत्यस्यान्यथेत्यादिः- न जीवेदिति च शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तथा ऽनोयरन्योन्यस्यानुरागमाह अस्या इति । अस्या देव्याः मनस्तस्मिन् रामे  
+प्रतिष्ठितम्, तेन हेतुना इयं मुहूर्तमपि जीवति । तस्य च मनो ऽस्यां  
+प्रतिष्ठितम्, तेन कारणेन स मुहूर्तमपि जीवति । तयोरन्योन्यं  
+मनोनिवेशनाभावे मुहूर्तजीवनमपि न घटत इति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथानयोरन्योन्यानुरागमाह अस्या इति । अस्याः सीतायाः मनः तस्मिन् रामे प्रतिष्ठितम् । हेतुना इयं स च जीवतीति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अस्या इति । अस्याः मनः तस्मिन् रामे तस्य रामस्य च मनः अस्यां तेन हेतुना  
+इयं स च जीवति मुहुर्तमपि अन्यथा न जीवेदित्यर्थः
 </details>
 </details>
 
@@ -2487,6 +3374,54 @@ _________________
 
 ‘Lord Rāma has accomplished something most difficult to do (_duṣkaraṃ kṛtavān rāmo... prabhuḥ_), in that, bereft of her, he sustains his own body and does not sink down in grief (_dhārayaty ātmano dehaṃ na śokenāvasīdati_)!’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+माभरणं दृश्यते तत्राह-सुकृताविति । सुकृतौ निर्मितौ । कर्णवेष्टौ कुण्डले । श्वदंष्ट्रौ कर्णाभरणविशेषौ त्रिकर्णकापरनामानौ । सुसंस्थितौ कर्णरूपाङ्गे सुप्रतिष्ठितौ । उपलक्षये इति शेषः । हस्तेषु हस्तावयवेषु च यानि मणिविद्रुमचित्राण्याभरणानि रामेणोक्तानि तथैव सुस्थितान्युपलक्षये ।  
+४३ ॥ इतोऽप्येवमित्याह-तत्रेति । रामोपदिष्टेषु यान्याभरणान्यवहीनानि पतितानि । ऋष्यमूकादावित्यर्थः ।  
+५२ ॥ दुष्करमिति । अत्र तेनेति वर्तते । तेन चित्तसंनिधानेन । दुष्करं किं कृतवांस्तत्राह-धारयतीति । वर्तमानसामीप्ये लट् । दधारेत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+माल्यवति शैले रामस्य सीताविरहक्लेशातिशयं निशाम्य हन्त वसिष्ठशिष्यः कस्याश्चित् स्त्रियाः कृते कथमेवमभूदिति विनिन्द्य परिहसितवान् स्वयं विरक्ततया, संप्रत्यस्या वैलक्षण्यातिशयदर्शनेन विशेषज्ञतया एतद्विरहे रामस्य देहधारणं सर्वात्मना अशक्यमित्याह-दुष्करमिति । दुष्करं कृतवान् रामः । इमां वियुज्य समाधानपरो रामः प्रकाममशक्यं कृत्यमकरोत् । हीनो यदनया प्रभुः । अनया विना देहं धृत्वाऽवस्थित इति यत्तदत्यन्तमशक्यम् । प्रभुः गजाश्वादिकं शिक्षयितुं राज्यं पालयितुं च जानाति । न प्रणयधारायां प्रथमांशमपि भुक्तवान् । धारयत्यात्मनो देहम् । किमिदं याचितकं शरीरं धारयति स्वस्यैव हि देहोऽयं देहं भोगायतनं हीदं न दुःखायतनम् । "दिह उपचये" इत्यस्माद्धातोः "इगुपध०" इत्यादिना कः । तेनायमर्थो लभ्यते । सीताशरीरस्य परतन्त्र तया तत्त्यक्तुमयुक्तं नतु स्वाधीनशरीरस्य धारणं युक्तमिति भावः । विशेषज्ञेनापि कथमिदं त्यक्तुं शक्यम् ? तत्राह न शोकेनावसीदति ।
+
+उक्तमर्थं किंचिद्विशेषान्तरेण दर्शयति-दुष्करं कुरुत इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+माल्यवति शैले रामस्य सीताविरहक्लेशातिशयं निशाम्य हन्त वसिष्ठशिष्यः  
+कस्याश्चित् स्त्रियाः कृते कथमेवमभूदिति विनिन्द्य परिहसितवान् स्वयं  
+विरक्ततया, संप्रत्यस्या वैलक्षण्यातिशयदर्शनेन विशेषज्ञतया एतद्विरहे  
+रामस्य देहधारणं सर्वात्मना अशक्यमित्याह दुष्करमिति । दुष्करं कृतवान्  
+रामः । इमां वियुज्य समाधानपरो रामः प्रकामशक्यं कृत्यमकरोत् । हीनो यदनया  
+प्रभुः । अनया विना देहं धृत्वा ऽवस्थित इति यत्तदत्यन्तमशक्यम् । प्रभुः  
+गजाश्वादिकं शिक्षयितुं राज्यं पालयितुं च जानाति । न प्रणयधारायां  
+प्रथमांशमपि भुक्तवान् । धारयत्यात्मनो देहम् । किमिदं याचितकं शरीरं  
+धारयति स्वस्यैव हि देहो ऽयं देहं भोगायतनं हीदं न दुःखायतनम् "दिह उपचये"  
+इत्यस्माद्धातोः "इगुपधः" इत्यादिना कः । तेनायमर्थो लभ्यते । सीताशरीरस्य  
+परतन्त्रतया तत्त्यक्तुमयुक्तं नतु स्वाधीनशरीरस्य धारणं युक्तमिति भावः ।  
+विशेषज्ञेनापि कथमिदं त्यक्तुं शक्यम् । तत्राह न शोकेनावसीदति
+
+उक्तमर्थं किञ्चिद्विशेषान्तरेण दर्शयति दुष्करं कुरुत इति
+
+एवं दृष्ट्वा  
+मलिनसंवीतत्वोपवासकृशत्वशोकध्यानपरायणत्वादिपतिव्रताधर्मयुक्तां सीतां  
+दृष्ट्वा हृष्टः सन् मनसा रामं जगाम सस्मार । तं प्रभुं बुद्धिस्थं रामं  
+प्रशशंस च पुनःप्राप्त्युपयुक्तपतिव्रताधर्मनिष्ठत्वदर्शनात् भाग्योत्तरो  
+राम इत्यस्तौषीत् । यद्वा एतादृशसौन्दर्यवतीं सीतां दृष्ट्वा एतद्विरहितस्य  
+महान् शोकः प्राप्तः अतः युक्तमेव कृतवान् राम इत्यस्तौषीत्
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने पञ्चदशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दुष्करमिति । अनया हीनः रामः आत्मनो देहं धारयति शोकेन च न अवसीदति  
+सर्वविस्मारकखेदं प्राप्नोति तत् दुष्करं कृतवान्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2498,6 +3433,12 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Best of the sons of men is he, 
+And worthy of her lord is she.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2550,6 +3491,27 @@ Hanuma, then seeing Seetha became happy thus and went by mind to Rama and also p
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having thus beheld Sītā in that state (_evaṃ sītāṃ tathā dṛṣṭvā_), the son of the Wind-god rejoiced (_hṛṣṭaḥ pavanasambhavaḥ_), went in mind to Rāma, and praised that lord (_jagāma manasā rāmaṃ praśaśaṃsa ca taṃ prabhum_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तथाऽनयोरन्योन्यस्यानुरागमाह-अस्या इति । अस्या देव्याः मनस्तस्मिन् रामे प्रतिष्ठितम्, तेन हेतुना इयं मुहूर्तमपि जीवति । तस्य च मनोऽस्यां प्रतिष्ठितम्, तेन कारणेन स मुहूर्तमपि जीवति । तयोरन्योन्यं मनोनिवे शनाभावे मुहूर्तजीवनमपि न घटत इति भावः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सीताविरहेण रामस्य शरीराकार्श्यं प्राणधारणं च विचित्रमित्याह दुष्करमित्यादिश्लोकद्वयेन । मत्तकाशिनीं वरारोहाम् "वरारोहा मत्तकाशिनी" इत्यमरः । रामग्रहणं सीताया अप्युपलक्षणम् । सापि तं विना जीवतीति चित्रमेवेत्यर्थः ॥ ५।१५।५३,५४ ॥
+
+एवं मलिनसंवीतत्वोपवासकृशत्वशोकध्यानपरायणत्वादिपतिव्रताधर्मयुक्तां सीतां दृष्ट्वा हृष्टस्सन् मनसा रामं जगाम सस्मार । तं प्रभुं बुद्धिस्थं रामं प्रशशंस च । पुनःप्राप्त्युपयुक्तपतिव्रताधर्मनिष्ठत्वदर्शनात् भाग्योत्तरो राम इत्यस्तौषीदिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । तदा तस्मिन् काले एवं सीतां दृष्ट्वा हृष्टः पवनसंभवः रामं मनसा  
+जगाम प्रशशंस च
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ सुन्दरकाण्डे पञ्चदशः  
+सर्गः
 </details>
 </details>
 

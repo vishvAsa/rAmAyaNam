@@ -54,6 +54,12 @@ Having dispatched the southern troop, King Sugrīva reverently salutes his fathe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then to Sushen Sugríva bent, 
+And thus addressed him reverent:
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथ प्रस्थाप्य स हरीन् सुग्रीवो दक्षिणां दिशम् ।  
@@ -192,6 +198,49 @@ vanara troops. [4-42-5b, 6a]
 
 **5:** and all those [other] sons of sages (_ṛṣiputrān_)—[to them] he assigned the western quarter (_pratīcīṃ diśam_), [saying]: &#x27;O best of monkeys, [accompanied] by two hundred thousand (_dvābhyāṃ śatasahasrābhyām_) monkeys,
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यत्रोत्पद्यते स ऋषभः पर्वतो वर्तत इति पूर्वेणान्वयः ॥ ४१-४८ ॥ ततः तस्मात् पुरुषात् प्रियतरो नास्ति । मम प्राणात् विशेषतः, सः प्रियतर इति शेषः ।  
+४९ ॥ तदधिगुणं तदनुगुणम् । पुरुषार्थं पुरुषव्यापारम् । अत्र संयमिनीपर्यन्तमभिधानात् सप्तद्वीपसागरगमनमर्थसिद्धम् । एवमुत्तरसर्गयोरपि बोध्यम् । अत्रार्धपश्चाशत् श्लोकाः ।  
+५० ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने एकचत्वारिंशः सर्गः ।  
+४१ ॥ अथ पश्चिमादिशि वानरयोजनं द्विचत्वारिंशो-अथेत्यादि ।  
+जितः प्रातस्वर्गा इत्यर्थः ।  
+४४ ॥ कष्टेन दुष्प्रवेशेन ॥ ४५-४८ ॥ ततः प्रियतरो नास्ति । मम प्राणाद्विशेषतः, न प्रियतर इति प्रियतरो नास्ति । तस्मात्प्रियतरो नास्ति । इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिका- सम्बधः ।  
+५० ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायामेकचत्वारिंशः सर्गः ।  
+४१ ॥ अथेति । प्रस्थाप्य प्रयाणोपदेशं कृत्वा । अयं पूर्वोक्तसुषेणादन्यः सोमपुत्रः सुषेण विहरिष्यति । तस्मै मदधराज्याधिपत्यं दास्यामीत्यभिप्रायः ।  
+स०–मत्तुल्य विभवसन् सुखं यथा भवति तथा
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ताराया इति । प्राञ्जलित्वादिकथनार्थमब्रवीदिति अतो न पौनरुक्त्यम्
+
+मरीचिपुत्रमिति । मारीचपदमन्वर्थसञ्ज्ञेति द्योतयितुं  
+मरीचिपुत्रमित्युक्तिः । मरीचिपुत्रान् मारीचानित्यत्रापि तथा । मारीचमिति  
+ज्येष्ठ उक्तः । मारीचा इति तदनुजा उच्यन्ते । अर्चिर्मालान् अर्चिष्मतः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथेति । प्रस्थाप्य प्रयाणोपदेशं कृत्वा । अयं पूर्वोक्तसुषेणादन्यः, सोमपुत्रः सुषेण इति वेदितव्यम्
+
+ताराया इति । अब्रवीदिति पुनर्वचनं प्राञ्जलित्वाभिगमनादिविशेषकथनार्थम्
+
+महर्षिपुत्रं मारीचं महर्षेर्मरीचेः पुत्रं मारीचम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पश्चिमदिक्प्रेषणमुपक्रमते अथेति । कपिसत्तमः सुग्रीवः हरीन् दक्षिणां दिशं  
+प्रस्थाप्य मेघसंकाशं तारायाः पितरं सुषेणं प्रणम्य अब्रवीत् । महर्षेः  
+मरीचेः पुत्रमर्चिष्मन्तमर्चिष्मन्नामानमित्यर्थः, किंच महर्षेर्भृगोः  
+पुत्रं वैनतेयसमद्युतिमर्चिष्मन्तं चाब्रवीत् । अर्चिर्माल्यान्  
+अर्चिर्युक्तमाल्यविशिष्टान् मारीचान् तदभिधान् तान्प्रसिद्धान्  
+ऋषिपुत्रान् अन्यानपीत्यर्थः । आदिशत् अब्रवीत् । तदाकारमाह-- कपीनां  
+द्वाभ्यां शतसहस्राभ्यां युक्ता यूयं प्रतीचीदिशं गत्वेति शेषः, वैदेहीं  
+परिमार्गथ अन्वेषयध्वम् । सार्धश्लोकपञ्चकं संमिलितान्वयि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -211,6 +260,15 @@ Sugrīva directs the western search party through prosperous realms, westward-fl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Two hundred thousand of our best 
+With thee, my lord, shall seek the west.
+
+Explore Suráshtra's distant plain, 
+Explore Váhlíka's wild domain,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -277,6 +335,27 @@ Sauraashtra, a peninsula in Gujarat.
 
 **7:** &#x27;Search through prosperous and delightful realms (_sphītān janapadān_), vast cities (_vipulāni purāṇi_), and the Kukṣi region thick with _punnāga_ trees (_puṃnāgagahanam_) and crowded with _bakula_ and _uddālaka_ trees,
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुन्नागगहनं पुन्नागवनम् । कुक्षिः मध्यदेशविशेषः । उद्दालकाः वृक्षविशेषाः  
+। केतकषण्डान् केतकवनानि । प्रत्यक् स्नोतो गच्छन्तीति प्रत्यक्स्रोतोगमाः  
+। शिवाः पावनाः । कान्ताराः दुर्गममार्गाः । तान् मार्गध्वमिति पुर्वेण  
+सम्बन्धः ॥ ४।४२।७,८ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पुन्नागगहनं कुक्षिमित्यादिना केतुमालप्रदेशानुपदिशति । कुक्षिर्देशविशेषः । कान्तारा गिरयश्च एतानपि मार्गध्वमिति पूर्वेण सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रकारमाह सौराष्ट्रानिति । सौराष्ट्रादीन् मार्गध्वम् ।  
+अर्धचतुष्टयमेकान्वयि ॥ ४।४२।६,७ ॥
+
+प्रत्यगिति । प्रत्यक्स्रोतोवहनद्यादयः अन्वेषणीया इति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -286,6 +365,17 @@ Sauraashtra, a peninsula in Gujarat.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And all the pleasant brooks that flee 
+Through mountains to the western sea.
+
+Search clustering groves on mountain 
+heights,
+
+And woods the whom of anchorites.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -322,6 +412,23 @@ as well as groves of _ketaka_ (_ketakaṣaṇḍān_), O bulls among monkeys (_h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Search where the breezy hills are high,
+
+Search where the desert regions lie. Search all the western land beset [^gr4_4_42_p1_n1] [^gr4_4_42_p1_n2]
+
+[^gr4_4_42_p1_n1]: Suráshtra, the 'good country,' is the modern Surat.
+
+[^gr4_4_42_p1_n2]: A country north-west of Afghanistan, Baíkh
+
+With woody mountains like a net. The country's farthest limit reach,
+
+And stand upon the ocean beach. There wander through the groves of palm
+
+Where the soft air is full of balm.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -377,6 +484,30 @@ by sharks and crocodiles. [8b, 9, 10, 11a]
 
 **10:** Having searched the impassable (_durgām_) western quarter encompassed by networks of mountains (_girijālāvṛtām_), you ought then, upon reaching the west, to behold the ocean (_samudram_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०-तिमिनक्रायुतजल मक्षोभ्यमथ वानरा इति पाठः ।  
+ततेति । कपयो भवदीयाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततः स्थलीमित्यादि श्लोकद्वयमेकान्वयम् । स्थल्यादिकं मार्गित्वा ततः  
+तस्माद्देशात् पश्चिमं समुद्रमागम्य तिमिनक्रायुतजलमक्षोभ्यं तं  
+द्रष्टुमर्हथ ॥ ४।४२।९,१० ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्रेति । तत्र नद्यादिषु मरुप्रायाः स्थलीः अत्युच्चाः शिशिराः शीतलाः  
+कर्मधारयः शिलाश्च मार्गध्वमिति शेषः, स्थली अकृतिमा भूमिः । सार्धश्लोक  
+एकान्वयी
+
+गिरीति । गिरिजालवृतां गिरिसमूहैर्निबिडां पश्चिमां दिशं मार्गित्वा तत  
+आगम्य गत्वा तिमिनक्राकुलजलमत एव अक्षोभ्यं पश्चिमं समुद्रं द्रष्टुमर्हथ  
+अत एव गत्वा द्रक्ष्यथ । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -387,6 +518,13 @@ by sharks and crocodiles. [8b, 9, 10, 11a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Through grassy dell and dark ravine
+
+Seek Rávan and the Maithil queen.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -426,6 +564,30 @@ Tamaala plants and in the boscages of coconut trees. [4-42-11b, 12a]
 **11:** Going there, O monkeys, you shall behold [that ocean] whose waters teem with giant _timi_ fish and crocodiles (_timinakrākulajalam_); thereafter, among _ketaka_ thickets and dense _tamāla_ woods (_tamālagahaneṣu_),
 
 **12:** the monkeys will roam, and among forests of coconut palms (_nārikelavaneṣu_); there, search both for Sītā and for the abode (_nilayam_) of Rāvaṇa.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तत्रेति । वेलातटनिविष्टेषु वेलायाम् अम्बुविकृतौ तटे च स्थितेषु । "अब्ध्यम्बु विकृतौ वेला कालमर्यादयोरपि" इत्यमरः ।  
+तत्रेति । पत्तनानि ततस्तत इत्येतत्पर्यन्तं मार्गध्वमित्यन्वेति । अवन्तीमङ्गलोपां चेति द्वे नगर्यौ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र सीतां च मार्गध्वं निलयं रावणस्य च ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः समुद्रदर्शनानन्तरं वेलातटनिविष्टेषु केतकखण्डादिषु कपयो  
+विहरिष्यन्ति तत्र केतकखण्डादिषु सीतां रावणस्य निलयं च मार्गध्वम् ।  
+अर्धचतुष्टयमेकान्वयि ॥ ४।४२।११,१२ ॥
+
+मुरवीति । मुरवीपत्तनादीनि मार्गध्वमिति शेषः । सार्धश्लोक एकान्वयी ॥  
+४।४२।१३,१४ ॥
+
+सिन्ध्विति । तत्र प्रसिद्धे सिन्धुसागरयोः संगमे शतशृङ्गः महाद्रुमः  
+महाद्रुमविशिष्टः सोमगिरिर्नाम पर्वतो ऽस्तीति शेषः, सिन्धुर्नदविशेषः
 </details>
 </details>
 
@@ -505,6 +667,25 @@ neglected.
 
 **14:** Avantī and Aṅgalepā, and likewise the forest named Alakṣita (_alakṣitaṃ vanam_), as well as vast kingdoms (_rāṣṭrāṇi_) and port cities (_pattanāni_) here and there.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मुरचीति । पूर्वस्यां दिश्यवन्त्यन्या । इयं चान्या । यत्र प्रविष्टा वनैरन्तर्येण न लक्ष्यन्ते तदलक्षितं वनम् । मार्गध्वमित्यनुषङ्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्रेति । वेलातटनिविष्टेषु वेलायाम् अम्बुविकृतौ तटे च स्थितेषु ।  
+"अब्ध्यम्बुविकृतौ वेला कालमर्यादयोरपि" इत्यमरः
+
+मुरचीति । पूर्वस्यां दिश्यवन्त्यन्या । इयं चान्या । यत्र प्रविष्टा  
+वननैरन्तर्येण न लक्ष्यन्ते तदलक्षितं नाम । मार्गध्वमित्यनुषङ्गः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत्रेति । पत्तनानि ततस्तत इत्येतत्पर्यन्तं मार्गध्वमित्यनुषज्यते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -516,6 +697,13 @@ neglected.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Go visit Somagiri's steep
+
+Where Sindhu mingles with the deep.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -582,6 +770,36 @@ be winching sharks, fish and elephant seals to their lairs. [4-42-16]
 
 **16:** There, upon its delightful tablelands (_prastheṣu_), dwell winged lions (_siṃhāḥ pakṣagamāḥ_); and they carry _timi_ whales, fishes, and elephants (_timimatsyagajān_) up to their nests (_nīḍāni_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सिन्धुनदविशेषः । तत्र पश्चिमादिशि । पक्षैर्गच्छन्तीति पक्षगमाः, सपक्षा इति विशेषणम् । नीडानि वृक्षाग्रस्थस्वावासस्थानानि । अत एव महाद्रुम इति पूर्वमुक्तम् ।
+
+पक्षगमाः पक्षाभ्यां गच्छन्तीति पक्षगमाः, सपक्षा इत्यर्थः । सिंहाः तिमिमत्स्यगजान् नीडान्यारोपयन्ति स्वावासस्थानानि प्रापयन्ति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सिन्धुसागरयोश्चैव सङ्गमे तत्र पर्वतः ।
+
+सिन्धुर्नदविशेषः । तत्र पश्चिमदिशि । पक्षैर्गच्छन्तीति पक्षगमाः, सपक्षा  
+इति विशेषणम् । नीडानि वृक्षाग्रस्थस्वावासस्थानानि । अत एव महाद्रुम इति  
+पूर्वमुक्तम् ॥ ४।४२।१४,१५ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अवन्तीमङ्गलोपां चेति द्वे नगर्यौ ॥ ४।४२।१३,१४ ॥
+
+पक्षगमाः पक्षाभ्यां गच्छन्तीति पक्षगमाः, सपक्षा इत्यर्थः । सिंहाः तिमिमत्स्यगजान्नीडान्यारोपयन्ति स्वावासस्थानानि प्रापयन्ति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्रेति । तत्र सोमगिरिसंबन्धिषु प्रस्थेषु शृङ्गेषु पक्षगमाः पक्षाभ्यां  
+गमनशीलाः सिंहाः स्थितास्ते सिंहाः तिमिमत्स्यगजान् नीडानि स्ववासस्थानानि  
+आरोपयन्ति । लालनार्थं नीडेषु स्थापयन्तीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -592,6 +810,16 @@ be winching sharks, fish and elephant seals to their lairs. [4-42-16]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There lions, borne on swift wings, roam
+
+The levels of their mountain home, 
+And elephants and monsters bear,
+
+Caught from the ocean, to their lair.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -642,6 +870,32 @@ mountain abutted by water and near at the lairs of flying-lions. [4-42-17, 18a]
 
 And those elephants (_mātaṅgāḥ_) that have reached the mountain peaks—proud (_dṛptāḥ_), well-sated (_tṛptāḥ_), and trumpeting with roars like the rumble of thunderclouds (_toyadasvananiḥsvanāḥ_)—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तानीत्याद्यर्धं त्रयम् । समन्ततस्तोयपूर्णेऽस्मिन् स्थले ये गजाः सन्ति गिरिशृङ्गगताश्च ये ते कपयो भवदीयाः ।  
+तानीति । समन्ततः तोयपूर्णे अस्मिन्स्थले ये
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तानीत्याद्यर्धत्रयम् । समन्ततस्तोयपूर्णे ऽस्मिन् स्थले ये गजाः सन्ति  
+गिरिशृङ्गताश्च ये ते गजास्तानि नीडानि विचरन्ति, सिंहनीडाश्रयसानुषु  
+विचरन्तीत्यर्थः । बाधकस्थानगमने हेतुमाह दृप्ता इति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तानीति । समन्ततः तोयपूर्णे अस्मिन्स्थले ये गजास्सन्ति गिरिशृङ्गगताश्च ये ते गजास्तानि नीडानि विचरान्ति सिंहनीडाश्रयसानुषु विचरन्तीत्यर्थः । बाधकबाहुल्ये ऽपि सञ्चारात् पर्वतस्यातिरमणीयत्वमवगम्यते, जातिप्रयुक्तवैरैस्सिंहैर्बाध्यमाना अपि गजास्तद्गिरिं न जहतीति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तानीति । गिरिशृङ्गगताः ये मातङ्गाः तदुपलक्षिततिम्यादयस्ते दृप्ताः  
+सपक्षसिंहादृतत्वेन प्राप्तगर्वास्तृप्ताः प्राप्तसंतोषाः अत एव  
+तोयदस्वननिःस्वनाः सन्तः तोयपूर्णे अस्मिन् शृङ्गे विद्यमानानि सिंहानां  
+तानि नीडानि समन्ततो विचरन्ति । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -651,6 +905,16 @@ And those elephants (_mātaṅgāḥ_) that have reached the mountain peaks—pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+You Vánars, changing forms at will.
+
+With rapid search must scour the hill, 
+And his sky-kissing peak of gold
+
+Where loveliest trees their blooms unfold.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -695,6 +959,12 @@ on it. [4-42-18b, 19a]
 
 roam all around those nests of the lions upon this broad, water-filled [plateau]; its golden (_kāñcanam_) peak, touching the sky (_divasparśam_), is graced with variegated trees (_citrapādapam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । दिवस्पर्शं चित्रपादपं तस्य सर्वं शृङ्गं कामरूपिभिः कपिभिः आशु  
+विचेतव्यम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -712,6 +982,14 @@ Sugrīva warns the monkeys about Mount Pāriyātra's golden oceanic peak, guarde
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There golden-peaked, ablaze with light,
+
+Uprises Páriyátra's height 
+Where wild Gandharvas, fierce and fell,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -757,6 +1035,30 @@ difficult to see as it will be blindingly glittering. [4-42-19b, 20a]
 
 All [that peak] must be swiftly searched (_āśu vicetavyam_) by the monkeys capable of assuming any form at will (_kāmarūpibhiḥ_); and there in the ocean, [you will see] a golden peak (_koṭim_) of a hundred _yojanas_,
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तत्र समुद्रे गतां पारियात्रस्य कोटिं गृङ्गम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कोटिं तत्र समुद्रे तु काञ्चनीं शतयोजनाम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कोटिमिति । तत्र समुद्रे पारियात्रस्य कोटिं द्रक्ष्यथेति सम्बन्धः ॥ ४।४२।१९,२० ॥
+
+नादेयम् आदातुमर्हं न भवति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कोटिमिति । हे वानराः तत्र प्रसिद्धे समुद्रे समुद्रस्य मध्ये शतयोजनां  
+काञ्चनीं दुर्दर्शाम् अन्यैद्रष्टुमशक्यां पारियात्रस्य गिरेः कोटिं शृङ्गं  
+द्रक्ष्यथ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -767,6 +1069,11 @@ All [that peak] must be swiftly searched (_āśu vicetavyam_) by the monkeys cap
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In bands of countless myriads dwell.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -844,6 +1151,26 @@ them. [4-42-21b, 22a]
 
 **21:** resembling fire (_agninikāśānām_), terrible, and changing form at will (_kāmarūpiṇām_), gathered on all sides and gleaming like tongues of flame (_pāvakārciḥpratīkāśāḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पावकार्चिःप्रतीकाशा इत्यादि । नात्यासादयितव्याः नातिसमीपं प्रापणीयाः । नादेयं न स्वीकार्यम् । तर्हि ते गन्धर्वा अस्मान् हनिष्यन्तीत्यत्राह-तत्रेति । यत्नः फलचापलनिवृत्तौ यत्नः कर्तव्यः । विशालत्वा दन्वेषणे यत्नो वा । न किंचिद्रयम् । कपिसंचारस्य वनमात्रधर्मत्वादिति भावः । अनुवर्तताम् अनुवर्तमानानाम् ॥ २०--२२ ॥ रामानु०-नादेयमिति । न आदेयमिति च्छेदः । तेषां दुरासदत्वे तत्र कथं मार्गणं घटत इत्याशङ्क्याह तत्रेति । हि यस्मात् कारणात् कपित्वमनुवर्ततां प्राकृतकपित्वमनुवर्तमानानां भवतां तेभ्यो भयं न । तस्मात्तत्र यत्नः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कोट्यस्तत्र चतुर्विंशद्गन्धर्वाणां तरस्विनाम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कोट्य इति । तत्र पारियात्रशृङ्गे कामरूपिणां घोराणां भयंकराणाम्  
+अग्निनिकाशानां वह्निसदृशानां तरस्विनां गन्धर्वाणां चतुर्विंशत् कोट्यो  
+वसन्ति
+
+पावकेति । पावकार्चिःप्रतीकाशाः वह्निज्योतिःसदृशाः समन्ततः समवेताः  
+पूर्णास्ते गन्धर्वाः भीमविक्रमैर्वानरैर्न अत्यासादयितव्याः पीडयितव्याः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -853,6 +1180,16 @@ them. [4-42-21b, 22a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Pluck ye no fruit within the wood;
+
+Beware the impious neighbourhood, 
+Where, very mighty, strong, and hard
+
+To overcome, the fruit they guard.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -874,6 +1211,11 @@ them. [4-42-21b, 22a]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 They must not be approached too closely (_nātyāsādayitavyāḥ_) even by monkeys of terrible valor, nor must any fruit (_phalam_) be taken from that region by the leapers (_plavaṅgamaiḥ_);
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नादेयम् आदातुमर्हं न भवति ।
 </details>
 </details>
 
@@ -933,6 +1275,23 @@ them.
 
 for those warriors are hard to assail (_durāsadāḥ_), full of strength and mighty in power (_mahābalāḥ_), and with terrible valor they guard the fruits and roots (_phalamūlāni_) there.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+फलमूलानि ते तत्र रक्षन्ते भीमविक्रमाः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । हि यतः दूरासदाः भीमविक्रमा अतिवेगाः महाबलास्ते गन्धर्वाः तत्र  
+श्रृङ्गे फलमूलानि रक्षन्ते अतस्तस्मात् देशात् किंचित्फलं  
+प्लवङ्गमैर्नादेयम् । सार्धश्लोक एकान्वयी ॥ ४।४२।२२,२३ ॥
+
+तत्रेति । तत्र शृङ्गे जानकी मार्गितव्या अतयत्नः अन्वेषणप्रयत्नः कर्तव्यः  
+। ननु गन्धर्वाणामतिप्राबल्यात् कथमन्वेषणसिद्धिरित्यत आह कपित्वं  
+स्वाभाविकः चाञ्चल्यमनुवर्ततां युष्माकं तेभ्यो गन्धर्वेभ्यः किञ्चिद्भयं न  
+। एतेन स्वाभाविकगमनव्याजेनैव अन्वेषणं कर्तव्यमिति व्यञ्जितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -942,6 +1301,13 @@ for those warriors are hard to assail (_durāsadāḥ_), full of strength and mi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Yet search for Janak's daughter still,
+
+For Vánars there need fear no ill.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -988,6 +1354,25 @@ scare from those Gandharva-s. Then you proceed from that Mt. Paariyaatra to Mt. 
 
 Yet diligent effort (_yatnaḥ_) must be made there, and Jānakī must be searched for; for there is no fear (_bhayam_) at all from them for those who adhere to their natural monkey ways (_kapitvam anuvartatām_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तेभ्यो गन्धर्वेभ्यो भयं नास्ति तेषां रामकार्य
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पावकार्चिःप्रतीकाशा इत्यादि । नात्यासादयितव्याः नातिसमीपं प्राप्तव्याः ।  
+नादेयं न स्वीकार्यम् । तर्हि ते गन्धर्वा अस्मान् हनिष्यन्तीत्यत्राह  
+तत्रेति । यत्नः फलचापविनिवृत्तौ यत्नः कर्तव्यः । विशालत्वादन्वेषणे यत्नो  
+वा । न किञ्चिद्भयम् । कपिसञ्चारस्य वनमात्रधर्मत्वादिति भावः ।  
+अनुवर्तताम् अनुवर्तमानानाम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तेभ्यो गन्धर्वेभ्यो भयं नास्ति तेषां रामकार्यसहायत्वादिति भावः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1005,6 +1390,15 @@ Sugrīva describes three oceanic mountains—beryl-hued Mount Vajra, Mount Cakra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Near, bright as turkis, Vajra named,
+
+There stands a hill of diamond framed. Soaring a hundred leagues in pride,
+
+With trees and creepers glorified.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1030,6 +1424,11 @@ _________________
 
 There stands a great mountain named Vajra, gleaming with the hue of cat&#x27;s-eye beryl (_vaiḍūryavarṇābhaḥ_), shaped in the form of a diamond-thunderbolt (_vajrasaṃsthānasaṃsthitaḥ_), and overspread with diverse trees and creepers (_nānādrumalatākīrṇaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र वैडूर्यवर्णाभो वज्रसंस्थानसंस्थितः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1039,6 +1438,13 @@ There stands a great mountain named Vajra, gleaming with the hue of cat&#x27;s-e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Search there each cave and dark abyss
+
+By waterfall and precipice. Far in that sea the wild waves beat
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1084,6 +1490,29 @@ over it. There, on that mountain you have to search pursuantly including its cav
 
 Glorious (_śrīmān_), it rises there a full hundred _yojanas_ equally (_yojanānāṃ śataṃ samam_); its caverns (_guhāḥ_) there must be searched with diligent effort, O leapers (_plavaṅgamāḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गजास्तानि नीडानि विचरन्ति, सिंहनीडाश्रयसानुषु विचरन्तीत्यर्थः । बाधक स्थानगमने हेतुमाह द्दृष्टा इति ।  
+गजास्सन्ति गिरिशृङ्गगताश्च ये तेगजास्तानिः नीडानि विचरन्ति सिंहनीडाश्रयसानुषु विचरन्तीत्यर्थः । बाधकबाहुल्येपि सश्चारात् पर्वतस्यातिरमणीयत्वमवगम्यते, जातिप्रयुक्तवैरिभिः सहैर्बाध्यमाना अपि गजास्तद्गिरिं न जहतीति भावः ॥ १६-१८ ॥ कोटिमिति । तत्र समुद्रे पारियात्रस्य कोटिं द्रक्ष्यतेति सम्बन्धः ।  
+तत्र वैडूर्यैत्यादिसार्धश्लोक एकान्वयः । श्रीमानिति । योजनानां शतं समं यथा भवति तथा समुदितः समुन्नतः ।  
+तत्र वैडूर्यैत्यादि सार्धश्लोकमेकं वाक्यम् । योजनानां शतं समं यथा तथा । समुदितः सम्यगुत्पन्नः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+श्रीमान् समुदितस्तत्र योजनानां शतं समम् ।
+
+तत्र वैडूर्येत्यादिसार्धश्लोक एकान्वयः । श्रीमानिति । योजनानां शतं समं  
+यथा भवति तथा समुदितः समुन्नतः ॥ ४।४२।२३,२४ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत्र वैडूर्येत्यादिसार्धश्लोकमेकं वाक्यम् । योजनानां शतं समं यथा तथा । समुदितः सम्यगुत्पन्नः ॥ ४।४२।२३,२४ ॥
+
+चतुर्भागो समुद्रस्य लवणसमुद्रस्य
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1093,6 +1522,13 @@ Glorious (_śrīmān_), it rises there a full hundred _yojanas_ equally (_yojan�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On Chakraván's firm-rooted feet. Where the great discus, thousand rayed,
+
+By Vísvakarmá's art was made.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1143,6 +1579,35 @@ demons conquer Indra's paradise. In the following verses, a connected legend is 
 
 In a fourth sector of the ocean (_caturbhāge samudrasya_) stands a mountain named Cakravān; there the thousand-spoked discus (_cakraṃ sahasrāram_) was fashioned by Viśvakarman.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+चतुर्भागे चतुर्थभागे । समुद्रस्य लवणसमुद्रस्य ।  
+चतुर्भागे समुद्रस्य लवणसमुद्रस्य ।
+
+तत्र चक्रवत्पर्वते । पुरुषोत्तमो विष्णुः । "श्रीपतिः पुरुषोत्तमः" इत्यमरः । चक्ररक्षकं हयग्रीवाख्यं दानवं हत्वा चक्रम्, पञ्चजनाख्यं दानवं हत्वा तदस्थिभूतं पाञ्चजन्याख्यं शङ्खं च जग्राह । कृष्णः पञ्चजनं हत्वा पाञ्चजन्यं जग्राहेत्युच्यते । तद्विष्णववतारेऽप्यस्तीति ज्ञेयम् ॥ २६-२८ ॥ तत्र वराहपर्वते ।  
+कस्मिंश्चिदेवासुरयुद्धे विष्णोरवतारः पुरुषोत्तमः पञ्चजनं हयग्रीवाख्यं दानवं च हत्वा सुदर्शनपाञ्चजन्यौ जग्राहेति पौराणिकी कथा ॥ २६-२८ ॥ तमिति । काञ्चनाः स्वर्णविकारा अन्तरानिर्देरा तत्र वराहपर्वते ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्रेति । तत्र पारियात्रगिरिसंनिधौ तत्र समुद्रे वैढूर्यवर्णस्येवाभा यस्य  
+सः वज्रसंस्थानसंस्थितः वज्रवत् संस्थानमवयवसंनिवेशस्तेन संस्थितो युक्तः  
+योजनानां शतं समम् उन्नतानुन्नतरहितम् यथा भवति तथा समुदितः प्रकाशितः  
+वज्रो नाम गिरिरस्तीति शेषः, तत्र विद्यमाना गुहाः प्रयत्नेन विचेतव्याः ।  
+श्लोकद्वयमेकान्वयि ॥ ४।४२।२५,२६ ॥
+
+चतुरिति । समुद्रस्य चतुर्भागे चतुर्थांशे चक्रवान्नाम पर्वतो ऽस्तीति शेषः  
+। तत्र तस्मिन् पर्वते विश्वकर्मणा निर्मितं सहस्रारं चक्रमतिष्ठदिति शेषः  
+। तत्र चक्रनिर्माणोत्तरकाले पुरुषोत्तमो नारायणः पञ्चजनं तदभिधं हयग्रीवं  
+तदभिधं च दानवं हत्वा ततस्तस्मात्पर्वतात् चक्रमाजहार शङ्खं च आजहार  
+पञ्चजनास्थितो विश्वकर्मणा निर्मापथ्य आनयामासेत्यर्थः । हत्वा  
+चक्रमाजहारेत्यनेन चक्राहरणप्रतिबन्धकौ तौ याताविति सूचितम् ।  
+श्लोकद्वयमेकान्वयि ॥ ४।४२।२७,२८ ॥
+
+तत्रेति । तत्र चक्रवत्पर्वतीयेषु सानुषु गुहासु च वैदेह्या सह रावणः  
+मार्गितव्यः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1152,6 +1617,14 @@ In a fourth sector of the ocean (_caturbhāge samudrasya_) stands a mountain nam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When Panchajan the fiend was slain.
+
+And Hayagríva, fierce in vain, 
+Thence taking shell and discus went
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1204,6 +1677,25 @@ importance to search for Seetha. [4-42-28]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 There, having slain Pañcajana and the Dānava Hayagrīva, the Supreme Puruṣa (_puruṣottamaḥ_) carried off from that place both the discus and the conch (_śaṅkhaṃ ca_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र पञ्चजनं हत्वा हयग्रीवं च दानवम् ।
+
+तत्र चक्रवत्पर्वते । पुरुषोत्तमो विष्णुः । "श्रीपतिः पुरुषोत्तमः"  
+इत्यमरः । चक्ररक्षकं हयग्रीवाख्यं दानवं हत्वा चक्रम्, पञ्चजनाख्यं दानवं  
+हत्वा तदस्थिभूतं पाञ्चजन्याख्यं शङ्खं च जग्राह । कृष्णः पञ्चजनं हत्वा  
+पाञ्चजन्यं जग्राहेत्युच्यते । तद्विष्ण्ववतारेप्यस्तीति ज्ञेयम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कस्मिंश्चिद्देवासुरयुद्धे विष्णोरवतारः पुरुषोत्तमः पञ्चजनं हयग्रीवाख्यं दानवं च हत्वा सुदर्शनपाञ्चजन्यौ जग्राहेति पौराणिकी कथा ॥ ४।४२।२६,२८ ॥
+
+तत्र वराहपर्वते ॥ ४।४२।२९,३० ॥
+
+तमिति । काञ्चनाः स्वर्णविकारा अन्तरनिर्दरा मध्यपाषाणसन्धयो यस्य सः
 </details>
 </details>
 
@@ -1268,6 +1760,11 @@ Upon its delightful ridges (_sānuṣu ramyeṣu_) and within its spacious caver
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Lord Vishnu, God preeminent.
+</details>
+
 <details><summary>मूलम्</summary>
 
 योजनानि चतुःषष्टिर्वराहो नाम पर्वतः ।  
@@ -1312,6 +1809,12 @@ abyss of the abode of Rain-god, namely the ocean, and it is named as Mt. Varaaha
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Sixty-four _yojanas_ (_yojanāni catuḥṣaṣṭiḥ_) [further on], in the unfathomable abode of Varuṇa (_agādhe varuṇālaye_), stands a very great mountain named Varāha, with peaks of gold (_suvarṇaśṛṅgaḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+योजनानीति । अगाधे वरुणालये चतुःषष्टिर्योजनानि सुवर्णशृङ्गः वराहो नाम  
+पर्वतो ऽस्तीति शेषः
 </details>
 </details>
 
@@ -1387,6 +1890,17 @@ buffalo-demon" who was eliminated by Goddess Durga.
 
 There [upon Mount Varāha] stands the city named Prāgjyotiṣa, fashioned of gold (_jātarūpamayam_), wherein dwells the evil-souled (_duṣṭātmā_) Dānava named Naraka.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र प्राग्ज्योतिषं नाम जातरूपमयं पुरम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्रेति । तत्र वराहपर्वते जातरूपमयं प्राग्जोतिषं नाम पुरमस्तीति शेषः ।  
+तस्मिन् परे नरको नाम दानवो वसति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1439,6 +1953,16 @@ that city Praagjyotisha, Ravana shall be searched together with Vaidehi. [4-42-3
 
 There, upon its delightful ridges (_sānuṣu ramyeṣu_) and within its spacious caverns (_viśālāsu guhāsu_), Rāvaṇa together with Vaidehī must be searched for everywhere (_tatas tataḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र सानुषु चित्रेषु विशालासु गुहासु च ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्रेति । तत्र वराहपर्वतीयेषु सानुषु गुहासु च रावणो मार्गितव्यः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1448,6 +1972,11 @@ There, upon its delightful ridges (_sānuṣu ramyeṣu_) and within its spaciou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On sixty thousand hills of gold
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1495,6 +2024,19 @@ called Meghavanta. [4-42-33]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Passing beyond that lord of mountains (_tam atikramya śailendram_), whose inner recesses gleam with gold (_kāñcanāntaradarśanam_), there stands an all-golden (_sarvasauvarṇaḥ_) mountain endowed with ten thousand cascading springs (_dhārāprasravaṇāyutaḥ_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तमतिक्रम्य तस्मात्परत इत्यर्थः । काञ्चनान्तरनिर्देरः सहायत्वादिति भावः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । काञ्चनाः स्वर्णमयाः अन्तरा गर्भा दृश्यन्ते यत्र किं च  
+काञ्चनान्तराणि विलक्षणवर्णानि दृश्यन्ते यत्र तं शैलेन्द्रं वराहमतिक्रम्य  
+सर्वसौवर्णः धाराप्रस्रवणानां निर्झराणामयुतानि यस्मिन् स पर्वतो ऽस्तीति  
+शेषः
 </details>
 </details>
 
@@ -1551,6 +2093,24 @@ Mt. Meghavanta itself appears to be roaring, proud-heartedly. [4-42-34]
 
 Around it on all sides, elephants, boars, lions, and tigers (_siṃhā vyāghrāś ca_) roar continually (_abhigarjanti satatam_), emboldened by that [echoing] sound (_tena śabdena darpitāḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कर्तव्यः, जानकी मार्गितव्या चेति सम्बन्धः ।  
+तं गजाश्चेति । तेन शब्देन स्वशब्देन दर्पिता गजादयस्तं पर्वतमभिगर्जन्ति ।  
+तेन शब्देन स्वकीयध्वन्युत्पन्नप्रातिध्वनिना दर्पिता गजादयस्तं पर्वतमभिगर्जन्ति ॥ ३२–३६ ॥ तेन आदित्येन ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तेन शब्देन स्वकीयध्वन्युत्पन्नप्रतिध्वनिना दर्पिता गजादयस्तं पर्वतमभिगर्जन्ति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । तं सर्वसौवर्णं पर्वतं सर्वतः गजादयः सततमभिगर्जन्ति तेन  
+स्वगर्जितेन दर्पिताः भवन्तीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1560,6 +2120,12 @@ Around it on all sides, elephants, boars, lions, and tigers (_siṃhā vyāghrā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With wondering eyes shall ye behold, 
+Where in his glory every one
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1598,6 +2164,22 @@ Megha, or Mt. Meghavanta, which you have to scour. [4-42-35]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 That mountain—upon which glorious Mahendra, chastiser of Pāka (_pākaśāsanaḥ_) and lord of bay steeds (_harihayaḥ_), was consecrated king (_abhiṣiktaḥ rājā_) by the gods—is named Megha.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यस्मिन्निति । हरिहयः इयामवर्णाश्वयुक्तः । राजाऽभिषिक्तः राजत्वेन अभिषिक्तः ॥ ३२–३६ ॥ वरमेवाह-तेनैवमिति । प्रभया रक्ता भविष्यन्ती त्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र वराहपर्वते ॥ ४।४२।२९,३० ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यस्मिन्निति । यस्मिन् सौवर्णपर्वते हरिहयः हरितवर्णविशिष्टाश्वस्वामी  
+पाकशासनः महेन्द्रो राजा सुरैरभिषिक्तः स पर्वतो मेघो नाम मेघनामा
 </details>
 </details>
 
@@ -1673,6 +2255,18 @@ wholly golden in hue. [4-42-36, 37]
 
 **37:** —[mountains] bearing the hue of the newly risen sun (_taruṇādityavarṇāni_), blazing on every side (_bhrājamānāni sarvataḥ_), and graced with golden trees in full blossom (_jātarūpamayair vṛkṣaiḥ supuṣpitaiḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । महेन्द्रपरिपालितं तं शैलेन्द्रमतिक्रम्य काञ्चनानि अत एव  
+तरुणादित्यवर्णानि जातरूपमयैः वृक्षैः शोभितानि अत एव भ्राजमानानि  
+दीप्तिमन्ति षष्टिं गिरिसहस्राणि गमिष्यथ । श्लोकद्वयमेकान्वयि ॥  
+४।४२।३६,३७ ॥
+
+तेषामिति । तेषां षष्टिसहस्रसंख्याककाञ्चनगिरीणां मध्ये पुरा पूर्वं  
+प्रसन्नेन आदित्येन दत्तवरः उत्तमपर्वतः पर्वतोत्तमः राजा सर्वपर्वताधीशः  
+मेरुस्तदभिधः शैलः स्थितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1686,6 +2280,19 @@ wholly golden in hue. [4-42-36, 37]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Is brilliant as the morning sun. Full in the midst King Meru, best
+
+Of mountains, lifts his lofty crest, 
+On whom of yore, as all have heard,
+
+The sun well-pleased this boon conferred: 
+'On thee, O King, on thee and thine
+
+Light, day and night, shall ever shine. Gandharvas, Gods who love thee well
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1767,6 +2374,15 @@ concerned they will be glittering like gold, i.e., in the ochry golden hue of th
 
 **40:** And whatever gods, Gandharvas, and Dānavas shall dwell upon you (_tvayi vatsyanti_), they too shall be devoted [to me] (_bhaktāḥ_) and in radiance shall shine with the lustre of gold (_kāñcanaprabhāḥ_).&#x27;
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वरप्रकारमाह तेनेति । दिवा रात्रौ ये त्वदाश्रयाः भविष्यन्ति ते सर्वे  
+काञ्चनाः सुवर्णमयाः भविष्यन्ति । एवं तेन रविणा शैलेन्द्र उक्तः
+
+त्वयीति । ये देवादयस्त्वयि वत्स्यन्ति ते प्रभया काञ्चनप्रभाः सन्तः  
+भक्ताः मयि प्रीतिमन्तो भविष्यन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1778,6 +2394,24 @@ concerned they will be glittering like gold, i.e., in the ochry golden hue of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And on thy sacred summits dwell, 
+Undimmed in lustre, bright and fair,The golden sheen shall ever share.'
+
+The Vis'vas, Vasus they who ride 
+The tempest, every God beside,
+
+Draw nigh to Meru's lofty crest 
+When evening darkens in the west,
+
+And to the parting Lord of Day 
+The homage of their worship pay,
+
+Ere yet a while, unseen of all, 
+Behind Mount Asta's peaks he fall.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1844,6 +2478,43 @@ Suns in other galaxies...' are twelve.
 **41:** The Viśvedevas, the Vasus, and the Maruts—denizens of heaven (_divaukasaḥ_)—coming at the evening twilight (_paścimāṃ saṃdhyām_) to Meru, the supreme mountain,
 
 **42:** worship the Sun (_ādityam upatiṣṭhanti_); and revered by them (_taiś ca sūryo &#x27;bhipūjitaḥ_), the Sun goes to the Sunset Mountain (_astaṃ parvatam_), becoming invisible to all beings (_adṛśyaḥ sarvabhūtānām_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विश्वेदेवा इति । पश्चिमां सन्ध्याम् "अत्यन्तसंयोगे द्वितीया" । मेरुसहशत्वान्मेरुम् । मेरुमागम्य आदित्यमुपतिष्ठन्ति पूजयन्ति । मध्यपाषाणसन्धयो यस्य सः ।  
+विश्वेदेवादयः पश्चिमां सन्ध्याम् अस्मदपेक्षया उत्तरपर्वतं मेरुमासाद्य वर्तमानमादित्य मुपतिष्ठन्ति पूजयन्ति । अस्तगिरिसमीपस्थसावर्णिमेरोरभिधानात् ततः पूर्वस्था अनुक्तास्समुद्रद्वीपादयोऽपि मार्गितव्यवेलोक्ता इत्यवगन्तव्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विश्वेदेवा इति । पश्चिमां सन्ध्याम् "अत्यन्तसंयोगे द्वितीया" ।  
+मेरुसदृशत्वान्मेरुम् । मेरुमागम्य आदित्यमुपतिष्ठन्ति पूजयन्ति ।  
+मन्त्रकरणाभावात्परस्मैपदम् । अस्तगिरिसमीपस्थसावर्णिमेरोरभिधानात्सर्वे  
+ऽपि समुद्रद्वीपादयो ऽपि मार्गितव्यत्वेनोक्ताः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तेन आदित्येन ॥ ४।४२।३७,३८ ॥
+
+विश्वेदेवादयः पश्चिमां सन्ध्याम् अस्मदपेक्षया उत्तरपर्वतं मेरुमासाद्य वर्तमानमादित्यमुपतिष्ठन्ति पूजयन्ति । अस्तगिरिसमीपस्थसावर्णिमेरोरभिधानात् ततः पूर्वस्था अनुक्तास्समुद्रद्वीपादयो ऽपि मार्गितव्यत्वेनोक्ता इत्यवगन्तव्यम् ।
+
+४।४२।३९,४० ॥
+
+मेरुपर्वतास्ताचलमध्यदेशप्रमाणं सूर्यस्य गतेर्वेगं चाह योजनानामिति । दिवाकरस्तमस्ताख्यं शिलोच्चयमभिमुखीभूय मुहूर्तार्धेन मुहूर्तार्द्धो घटिकाया अपि स्वल्पकाल इति मन्तव्यम्, योजनानां दशसहस्राणि गच्छन्तीति सम्बन्धः । मेरोरस्ताचलस्य चान्तरमयुतयोजनपरमिति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विश्व इति । विश्वेदेवादयः प्रश्चिमां संध्यां  
+पश्चिमसंध्यासंबन्धिकालमागत्य ज्ञात्वा उत्तमपर्वतं मेरुमागत्य प्राप्य  
+आदित्यमुपतिष्ठन्ति पूजयन्ति तैरभिपूजितः सूर्यो ऽस्तं पर्वतं गच्छति अत एव  
+सर्वभूतानामदृश्यो भवतीति शेषः । श्लोकद्वयमेकान्वयि ॥ ४।४२।४१,४२ ॥
+
+योजनानामिति । दिवाकरः शिलोचयं तमस्ताचलं तानि प्रसिद्धानि योजनानां  
+दशसहस्राणि मुहूर्तार्धेन एकघटिकयोल्लङ्घयेति शेषः, अभियाति मेरुतो  
+ऽभिगच्छति
 </details>
 </details>
 
@@ -1915,6 +2586,12 @@ Traversing those ten thousand _yojanas_ (_yojanānāṃ sahasrāṇi daśa_), th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Wrought by the heavenly artist's care 
+A glorious palace glitters there,
+</details>
+
 <details><summary>मूलम्</summary>
 
 शृङ्गे तस्य महद्दिव्यं भवनं सूर्यसन्निभम् ।  
@@ -1959,6 +2636,17 @@ is arranged by Vishvakarma, the Divine Architect. [4-42-44]
 
 Upon its summit (_śṛṅge tasya_) stands a vast, celestial palace gleaming like the sun (_sūryasaṃnibham_), crowded with clusters of lofty mansions (_prāsādagaṇasambādham_) and fashioned by Viśvakarman,
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शृङ्ग इति । तस्य अस्ताचलस्य शृङ्गे महद्विशालं प्रासादगणसंबाधं  
+प्रासादसमूहैर्निबिडं विश्वकर्मणा विहितं निर्मितं  
+नानापक्षिसमाकुलैश्चित्रैस्तरुभिः शौभितं भवनं चिन्तनीयं पाशहस्तस्य  
+वरुणस्य निकेतमस्तीति शेषः । श्लोकद्वयमेकान्वयि ॥ ४।४२।४४,४५ ॥
+
+अन्तरेति । मेरुमस्तं च अन्तरा मध्ये दशशिराः दशमहाशाखावान् जातरूपमयः  
+चित्रवेदिकस्तालोरुर्भ्राजते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1968,6 +2656,43 @@ Upon its summit (_śṛṅge tasya_) stands a vast, celestial palace gleaming li
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And round about it sweet birds sing 
+Where the gay trees are blossoming: [^gr4_4_42_p2_n1] [^gr4_4_42_p2_n2] [^gr4_4_42_p2_n3] [^gr4_4_42_p2_n4] [^gr4_4_42_p2_n5] [^gr4_4_42_p2_n6] [^gr4_4_42_p2_n7] [^gr4_4_42_p2_n8] [^gr4_4_42_p2_n9] [^gr4_4_42_p2_n10] [^gr4_4_42_p2_n11] [^gr4_4_42_p2_n12] [^gr4_4_42_p2_n13] [^gr4_4_42_p2_n14]
+
+[^gr4_4_42_p2_n1]: The Moon-mountain here is mythical.
+
+[^gr4_4_42_p2_n2]: Sindhu is the Indus.
+
+[^gr4_4_42_p2_n3]: Páriyátra, or as more usually written Páripátra, is the central or western portion of the Vindhya chain which skirts the province of Malwa.
+
+[^gr4_4_42_p2_n4]: Vajra means both diamond and thunderbolt, the two substances being supposed to be identical.
+
+[^gr4_4_42_p2_n5]: Chakraván means the discus-bearer.
+
+[^gr4_4_42_p2_n6]: The discus is the favourite weapon of Vishnu
+
+[^gr4_4_42_p2_n7]: The Indian Hephaistos or Vulcan.
+
+[^gr4_4_42_p2_n8]: Panchajan was a demon who lived in the sea in the form of a conch shell. WILSON'S Vishnu Pura'na,* V. 21.
+
+[^gr4_4_42_p2_n9]: Hayagríva,Horse-necked, is the name of a Daitya who at the dissolution of the universe caused by Brahmá's sleep, seized and carried off the Vedas. Vishnu slew him and recovered the sacred treasures.
+
+[^gr4_4_42_p2_n10]: Meru stands in the centre of Jambudwípa and consequently of the earth. "The sun travels round the world, keeping Meru always on his right. To the spectator who fronts him, therefore, as he rises Meru must be always on the north; and as the sun's rays do not penetrate beyond the centre of the mountain, the regions beyond, or to the north of it must be in darkness, whilst those on the south of it must be in light: north and south being relative, not absolute, terms, depending on the position of the spectator with regard to the Sun and Meru." WILSON'S Vishnu Pura'na, Vol. II. p. 243. Note.
+
+[^gr4_4_42_p2_n11]: The Vis'vadevas are a class of deities to whom sacrifices should be daily offered, as part of the ordinary worship of the householder. According to the Váyun Purána this is a privilege conferred on them by Brahmá and the Pitris as a reward for religious austerities practised by them upon Himálaya.
+
+[^gr4_4_42_p2_n12]: The eight Vasus were originally personifications like other Vedic deities, of natural phenomena, such as Fire, Wind, &c. Their appellations are variously given by different authorities.
+
+[^gr4_4_42_p2_n13]: The Maruts or Storm-Gods, frequently addressed and worshipped as the attendants and allies of Indra.
+
+[^gr4_4_42_p2_n14]: The mountain behind which the sun sets.
+
+The home of Varun high souled-lord, 
+Wrist-girded with his deadly cord.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2022,6 +2747,12 @@ adorned with variegated trees thronged with diverse birds (_nānāpakṣisamāku
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+With ten tall stems, a palm between 
+Meru and Asta's hill is seen:
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्तरा मेरुमस्तं च तालो दशशिरा महान् ।  
@@ -2072,6 +2803,17 @@ Corypha Talliera and Wild Date are dry-grass-palms, and these grow in abundance 
 
 Between Meru and the Sunset Mountain (_antarā merum astaṃ ca_), a great ten-headed palmyra tree (_tālo daśaśirāḥ_), fashioned of gold, glorious, and surrounded by a variegated platform (_citravedikaḥ_), shines forth.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सौवर्णमयान्तरप्रदेशवत्कन्दरः, अन्तर्बहिश्च सौवर्णकन्दरः इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने द्विचत्वारिंशः सर्गः ॥ ४२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2081,6 +2823,15 @@ Between Meru and the Sunset Mountain (_antarā merum astaṃ ca_), a great ten-h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Pure silver from the base it springs, 
+And far and wide its lustre flings.
+
+Seek Rávanthe dame by brook, 
+In pathless glen, in leafy nook
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2124,6 +2875,12 @@ with Ravana, far and wide. [4-42-47]
 
 In all those mountain fastnesses (_teṣu sarveṣu durgeṣu_), and in the lakes and rivers (_sarassu ca saritsu ca_), Rāvaṇa together with Vaidehī must be searched for everywhere.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेष्विति । तेषु प्रसिद्धेषु दुर्गेषु दुर्गेमेषु सरःसु सरित्सु च रावणो  
+मार्गितव्यः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2133,6 +2890,15 @@ In all those mountain fastnesses (_teṣu sarveṣu durgeṣu_), and in the lake
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On Meru's crest a hermit lives 
+Bright with the light that penance gives:
+
+Sávarni is he named, renowned 
+As Brahmá's peer, with glory crowned.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2176,6 +2942,17 @@ selfsame personality to Brahma and one renowned as Sage Merusaavarni indeed resi
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 There [upon that Meru] abides the knower of _dharma_ (_dharmajñaḥ_), illumined by his own asceticism (_tapasā svena bhāvitaḥ_), renowned as Merusāvarṇi, equal to Brahmā himself (_brahmaṇā samaḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यत्रेति । यत्र मेरौ स्वेन तपसा भावितः प्रकाशितः मेरुसावर्णिरिति नाम्ना  
+ख्यातः प्रसिद्धः ब्रह्मणा समः एष महर्षिः तिष्ठति तत्र  
+मेरुसावर्णिर्महर्षिः मैथिलीं प्रति प्रवृत्तिं मैथिल्याः स्थितिं  
+प्रष्टव्यः । श्लोकद्वयमेकान्वयि ॥ ४।४२।४८,४९ ॥
+
+एतावदिति । रजनीक्षये रात्रिनिवृत्त्यर्थं जीवलोकस्य एतावत्सर्वं स्थानं  
+वितिमिरं कृत्वा भास्करो ऽस्तं पर्वतं गच्छति
 </details>
 </details>
 
@@ -2249,6 +3026,12 @@ Bowing with your heads to the earth (_praṇamya śirasā bhūmau_), you must as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+There bowing down in reverence speak 
+And ask him of the dame you seek.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतावज्जीवलोकस्य भास्करो रजनीक्षये ।  
@@ -2295,6 +3078,20 @@ Dusk. [4-42-50]
 
 Thus far (_etāvat_) does the Sun, at the dispelling of night (_rajanīkṣaye_), render all the world of living beings free of darkness (_kṛtvā vitimiraṃ sarvam_) and go to the Sunset Mountain (_astaṃ parvatam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वितिमिरं कृत्वा अस्तं गच्छतीति योजना ॥ ४८-५१ ॥ भवन्तश्चेति । एनं सुषेण प्रमाणं व्यवस्थापकम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अन्तरेति । अन्तरा मेरुमस्तं च सावर्णिमेरोरस्ताचलस्य च मध्ये ॥ ४।४२।४४,४५ ॥
+
+यत्र मेरौ ॥ ४।४२।४६,४७ ॥
+
+एतावदिति । भास्करः रजनीक्षये जीवलोकस्य एतावत्सर्वमुदयास्तमयाद्रिमध्यं वितिमिरं कृत्वा अस्तं गच्छतीति योजना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2304,6 +3101,18 @@ Thus far (_etāvat_) does the Sun, at the dispelling of night (_rajanīkṣaye_)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus far the splendid Lord of Day 
+Pursues through heaven his ceaseless way,
+
+Shedding on every spot his light; 
+Then sinks behind Mount Asta's height,
+
+Thus far advance: the sunless sea 
+Beyond is all unknown to me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2369,6 +3178,20 @@ countries.'
 
 Thus far is it possible for monkeys to go, O bulls among monkeys (_vānarapuṅgavāḥ_); beyond that (_tataḥ param_), where it is sunless and boundless (_abhāskaram amaryādam_), we do not know.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एतावदिति । भास्करः रजनीक्षये जीवलोकस्य एतावत्सर्वमुदयास्तमयाद्रिमध्यं
+
+मन्त्रकरणाभावात्परस्मैपदम् । अस्तगिरिसमीपस्थसावर्णिमेरोरभिधानात् सर्वैपि समुद्रद्वीपादयोपि मार्गितव्यत्वेनोक्ताः ॥ ३९-४७ ॥ रामानु०-विश्वेदेवा इति । पश्चिमां सन्ध्याम् अस्मदपेक्षया पश्चिमसन्ध्यायाम् उत्तरपर्वतं मेरुमासाद्य वर्तते मानमादित्यमुपतिष्ठन्ति पूजयन्ति । मन्त्रकरणाभावात्परस्मैपदम् । अस्तगिरिसमीपस्थ सावर्णिमेरोरभिधानात्तत: पूर्वस्था अनुक्ताः समुद्रद्वीपादयोपि मार्गितव्यत्वेनोक्ता इत्यव गन्तव्यम् । योजनानां सहस्राणि दश तानि दिवाकरः इति पाठः ॥ ३९-४७ ॥ एतावदिति । भास्करः रजनीक्षये जीवलोकस्य एतावत् उदयास्ताद्रिमध्यं  
+दिवाकर मेरुपर्वतास्ताचलमध्यदेशप्रमाणं सूर्यस्य गतेर्वेगं चाह-योजनानामिति । दिवाकर स्तमस्ताख्यं शिलोच्चयमभिमुखीभूय मुहूर्तार्धेन मुहूर्ताद्रौ घटिकाया अपि स्वल्प काल इति मन्तव्यम्, योजनानां दशसहस्राणि गच्छतीति सम्बन्धः । मेरोरस्ता चलस्य चान्तरमयुतयोजनपरामिति यावत् ॥ ४१-४३ ॥ अन्तरेति । अन्तरा मेरुमस्तं च सावर्णिमेरोरस्ताचलस्य च मध्ये ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतावदिति । हे वानरपुङ्गवाः एतावदेव वानरैर्गन्तुं शक्यम् । एतेनातः परं  
+मया न गतमिति सूचितम् । अत एव ततः परं न जानीमः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2424,6 +3247,12 @@ residency of Ravana, or on your reaching Mt. Astagiri, say Mt. Dusk. [4-42-52]
 
 Having ascertained Vaidehī and the abode of Rāvaṇa, and having reached the Sunset Mountain (_astaṃ parvatam āsādya_), return when a month is completed (_pūrṇe māse nivartata_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अवगम्येति । अस्तं पर्वतमासाद्य प्राप्य वैदेहीमवगम्य ज्ञात्वा पूर्णे मासे  
+निवर्तत । मासपूर्त्यभ्यन्तरसमये इह प्राप्नुतेत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2478,6 +3307,17 @@ proceeding along with you. [4-42-53]
 
 You must not remain beyond a month (_ūrdhvaṃ māsān na vastavyam_); anyone remaining [longer] shall be liable to death at my hands (_vadhyo bhaven mama_). My heroic father-in-law (_śvaśuro me_) will go right along with you.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०-श्वशुरो मे गमिष्यतीति पाठः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उर्ध्वमिति । मासादूर्ध्वं वसन् वानरः मम वध्यो भवेत् अतः ऊर्ध्वं न  
+वस्तव्यम् युष्माभिः सहैव मे श्वशुरः सुषेणो गमिष्यति
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2495,6 +3335,12 @@ Sugrīva enjoins the western host to obey his father-in-law Suṣeṇa and exerc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sushen of mighty arm, long tried 
+In peril, shall your legions guide,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2539,6 +3385,12 @@ venerable to me, as well as to you. [4-42-54]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Acting in obedience to commands (_diṣṭakāribhiḥ_), you must heed every word of his (_śrotavyaṃ sarvam etasya_); for this mighty-armed, great-powered one is my elder (_guruḥ_) and my father-in-law.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+श्रोतव्यमिति । एष सुषेणः यतो गुरुर्महान् अतः दिष्टकारिभिः आज्ञावर्तिभिः  
+भवद्भिः एतस्य सुषेणस्य सर्वं वचनं श्रोतव्यं श्रुत्वा कर्तव्यम्
 </details>
 </details>
 
@@ -2592,6 +3444,19 @@ instituting him as your archetype you shall search the western direction. [4-42-
 
 And you too are valiant (_vikrāntāḥ_) and are all authorities (_pramāṇam_) indeed; yet, establishing him as your supreme authority (_pramāṇam enaṃ saṃsthāpya_), explore the western quarter.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रमाणमेनं संस्थाप्य पश्यध्वं पश्चिमां दिशमिति पाठः । प्रमाण व्यवस्थापकम् । पश्यध्वं पश्यत । आत्मनेपदमार्षम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भवन्त इति । सर्वकर्मसु निखिलक्रियासु भवन्तो यद्यपि प्रमाणं  
+व्यवस्थापकास्तथाप्येनं सुषेणं प्रमाणं संस्थाप्य व्यवस्थापकत्वेन  
+निश्चित्य पश्चिमां दिशं पश्यध्वम् । बहूनां स्वातन्त्र्येण  
+कार्यव्यवस्थापकत्वे कार्यं न सिध्यतीति तात्पर्यम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2601,6 +3466,12 @@ And you too are valiant (_vikrāntāḥ_) and are all authorities (_pramāṇam_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Receive his words with high respect, 
+And ne'er his lightest wish neglect.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2648,6 +3519,14 @@ can locate Seetha, the wife of the king of humans whose vitality is unlimited, n
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 When the consort of the lord of men of boundless splendor is found (_dṛṣṭāyāṃ tu_), we shall have fulfilled our purpose (_kṛtakṛtyā bhaviṣyāmaḥ_) by repaying the benefit rendered to us (_kṛtasya pratikarmaṇā_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कृतेति । कृतस्य रामकर्तृकोपकारस्य प्रतिकर्मणा प्रत्युपकारेणैव यतः  
+कृतकृत्या भविष्यामः तस्मात् अतो मदुपदिष्टात् अन्यत् कार्यस्यान्वेषणस्य  
+प्रियं सानुकूलं भवेत् । तदपि देशकालार्थसंहितं देशकालार्थानुकूलं  
+संप्रधार्य निश्चित्य भवद्भिः कार्यम् । सार्धश्लोक एकान्वयी
 </details>
 </details>
 
@@ -2704,6 +3583,23 @@ direction. [4-42-57]
 
 Whatever else besides this (_ato &#x27;nyad api_) ought to be done that may prove favorable to this enterprise (_kāryasyāsya priyaṃ bhavet_), [that too should be done] by you after deliberating in accordance with place, time, and purpose (_deśakālārthasaṃhitam_).&#x27;
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अतोऽन्यदिति । अस्य कार्यस्य सीतान्वेषणरूपस्य अन्यदपि यद्धितं भवेत् देशकालार्थसंहितं तत्संप्रधार्य भवद्भिः कार्यमित्यन्वयः ।  
+अत इत्यादि । अस्य रामस्य यत्कार्यं प्रियमनुकूलं भवेत्तद्भवद्भिःसम्प्रधार्य कर्तव्यमित्यर्थः ।
+
+रामानु०-अतोऽन्यदपि यत्कार्यं कार्य स्यास्य हितं भवेत् । सम्प्रधार्य भवद्भिश्च देशकालार्थसंहितम् ॥ इति पाठः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भवन्तश्चेति । एवं सुषेणं प्रमाणं व्यवस्थापकम् ॥ ४।४२।५२,५३ ॥
+
+अत इत्यादि । अस्य रामस्य यत्कार्यं प्रियमनुकूलं भवेत्तद्भवद्भिस्सम्प्रधार्य कर्तव्यमित्यर्थः ॥ ४।४२।५४,५५ ॥
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां द्विचत्वारिंशः सर्गः ॥ ४२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2715,6 +3611,12 @@ Whatever else besides this (_ato &#x27;nyad api_) ought to be done that may prov
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He is my consort's sire, and hence 
+Deserves the utmost reverence.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2781,6 +3683,13 @@ Rain-god. [4-42-58]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the monkeys headed by Suṣeṇa (_suṣeṇapramukhāḥ plavaṅgāḥ_), having attentively heard Sugrīva&#x27;s speech and taken leave of the lord of monkeys (_āmantrya plavagādhipam_), all departed for that quarter guarded by Varuṇa (_varuṇābhiguptām_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः अवश्यं कर्तव्यत्वाद्धेतोः निपुणं न्याययुक्तं सुग्रीववाक्यं  
+निशम्य श्रुत्वा सुषेणप्रमुखाः प्लवगाधिपाः प्लवङ्गमाः आमन्त्र्य परस्परं  
+निश्चित्य वरुणाभिगुप्तां दिशं तां पश्चिमां जग्मुः
 </details>
 </details>
 

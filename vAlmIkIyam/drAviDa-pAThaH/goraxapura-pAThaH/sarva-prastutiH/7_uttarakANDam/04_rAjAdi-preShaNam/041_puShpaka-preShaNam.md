@@ -50,6 +50,11 @@ Rejoicing with his brothers after dismissing his allies, Rāma hears a sweet voi
 
 Having dismissed the bears, monkeys, and rākṣasas (_visṛjya ... ṛkṣa-vānara-rākṣasān_), the mighty-armed Rāma, happy by his very nature (_sukhī_), rejoiced serenely in happiness (_pramumoda sukham_) together with his brothers.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रमुमोद सुखं सुखी । स्वतः सुखी रामः आश्रितदुः स्वनिवृत्त्या सुखं प्रमुमोद । अविच्छिन्नप्रमोदमगमदित्यर्थः । अत्र प्रमुमोदेति दकारो गायत्र्यक्षरम् ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -111,6 +116,11 @@ Then, in the afternoon (_aparāhṇa-samaye_), Rāghava, seated with his brother
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O gentle Rāma (_saumya rāma_), look upon me with a gracious countenance (_saumyena vadanena_); know me, O Lord, to be Puṣpaka, arrived from the palace of Kubera (_kubera-bhavanāt prāptam_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्तरिक्षात्प्रभाषितां अन्तरिक्षगतेनोक्तां । पुष्पकामिमानिदेवतयोक्तामित्यर्थः । अन्तरिक्षाद्विनिस्सुतामिति च पाठः ॥ २-७ ॥
 </details>
 </details>
 
@@ -274,6 +284,11 @@ Declaring that Kubera himself commanded it to bear Rāma across the worlds, Pu�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘For this is my highest wish (_paramo hy eṣa me kāmaḥ_), that you should bear the delight of the Raghus (_rāghava-nandanam_) in his journeys through the worlds (_lokasya saṃyānam_); go forth freed from all anxiety (_gacchasva vigatajvaraḥ_)!’
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लोकस्य संयानमिति । लोकसंचरणमित्यर्थः ॥ ८-१३ ॥
 </details>
 </details>
 
@@ -478,6 +493,11 @@ _________________
 
 And spoke to it: “Go now (_gamyatām_), and return whenever I call you to mind (_āgaccha tvaṃ smare yadā_)! O gentle one, do not afflict yourself—or trouble the Siddhas—with distress along the aerial path of the Siddhas (_siddhānāṃ ca gatau ... mā viṣādena yojaya_), and may no obstacle ever impede you (_pratighātaś ca te mā bhūt_) as you travel at will across the quarters (_yatheṣṭaṃ gacchato diśaḥ_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्मरे स्मरामि । सिद्धानां च गतौ आकाशमार्गे । आत्मानं विषादेन अस्मद्वियोगदुःखेन मा योजय । विमुक्तगत्या गतदुःखः सुप्रतिष्ठितः सुखमास्वेत्यर्थः । सिद्धानां गतौ मा मां अविषादेन अश्रमेण योजय प्रापयेति वार्थः ॥ १४-१६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -571,6 +591,11 @@ When that exquisitely fashioned Puṣpaka (_puṣpake sukṛtātmani_) had thus 
 
 “While you—whose nature is manifold and wondrous (_vividhātmani ... tvayi_)—rule the realm (_praśāsati_), O hero, the spoken utterances of non-human beings (_amānuṣāṇāṃ sattvānāṃ vyāhṛtāni_) are witnessed again and again (_dṛśyante ... muhur muhuḥ_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विविधात्मनि नानारूपे । चित्र इत्यर्थः । अमानुषाणां सत्त्वानां पुष्पकादीनामित्यर्थः ॥ १७ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -613,6 +638,11 @@ Bharata celebrates the blessings of Rāma’s golden reign—freedom from sickne
 **18:** “This past month and more (_sāgro māso gato hy ayam_) has passed wholly free of disease for all creatures (_anāmayaś ca sattvānām_); death does not approach even the aged among living beings (_jīrṇānām api sattvānāṃ mṛtyur nāyāti_), O Rāghava!
 
 **19:** “Women bring forth children free from ailment (_aroga-prasavā nāryaḥ_), and men are vigorous and handsome of frame (_vapuṣmanto hi mānavāḥ_); and supreme joy abounds, O King, among the people dwelling in the city (_janasya puravāsinaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+साग्रो मासो गत इति । अभिषेकानन्तरं साग्रो मासो गतः । तावन्मात्रेणानामयादिगुण -प्रादुर्भाव इत्याश्चर्यमित्यर्थः । अनेन पुष्पकागमनं मासाभ्यन्तर एव तत्कालवृत्तान्तः भरतेन निदर्शित इत्यवगम्यते । पुनः फाल्गुनमासप्राप्तेः पूर्वमुक्तत्वात् ॥ १८ ॥
 </details>
 </details>
 
@@ -681,6 +711,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘May such an imperishable monarch be our lord of men!’ (_īdṛśo ’naśvaro rājā bhaved iti nareśvaraḥ_)—so speak both townsfolk and country-dwellers throughout the city (_paurajānapadās tathā_), O King!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वपुष्मन्तः हृष्टपुष्टवपुर्युक्ताः । सुखी सुखमिति वक्ष्यमाणसर्गकथानुवादसंग्रहः ॥ १९-२२ ॥
 </details>
 </details>
 

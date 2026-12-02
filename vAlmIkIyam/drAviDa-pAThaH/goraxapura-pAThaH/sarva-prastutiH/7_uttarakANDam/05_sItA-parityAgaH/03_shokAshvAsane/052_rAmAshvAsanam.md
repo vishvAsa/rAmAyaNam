@@ -50,6 +50,26 @@ Rising at dawn by the Keśinī, Lakṣmaṇa reaches prosperous Ayodhyā at midd
 
 Having passed that night there by the Keśinī (_tatra tāṃ rajanīm uṣya keśinyām_), Lakṣmaṇa, delight of the Raghus (_raghunandanaḥ_), rose again at dawn (_prabhāte punar utthāya_) and then set forth (_prayayau tadā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तुम् । तवेति शेषः ।  
+९ ॥ मा शुचः । सीतावियोगेनेति शेषः ।  
+१० ॥ यया बुद्ध्या मनस्विनो न शोचन्ति तां बुद्धिमाह—सर्वे इति । निचया रावणादेरिव महत्तैश्वर्याणि । अवश्यं क्षयान्तान्येव नाशान्तान्येव, समुच्छ्रया इन्द्रजिदादेरिव शौर्यवीर्यादिजनितौन्नत्यानि पतनान्तान्येव । संयोगा युवयोरिव विप्रयोगान्ताः, सर्वस्य जनिमतो जीवितं मरणान्तमेव ।  
+११ ॥ यत एवं तस्मादेष्वतिप्रसङ्गोऽत्यासक्तिः ।  
+१२ ॥ निजस्वरूपपर्यालोचनयापि शोको न कार्य इत्याह—शक्त इति । विनेतुं शिक्षितुम् । निग्रहीतुम् । सांसारिकदुःखाद्व्यावर्तयितुमित्यर्थः । आत्मनेत्यत्रान्तःकरणोपाधिर्जीवो भोक्तात्मा । आत्मानमन्तःकरणम् । मनसान्तःकरणेन । मनस्तद्वृत्तिविशेषरूपम् । अत्र मनःशब्दो भोगोपकरणेन्द्रियोपलक्षणम् । हे काकुत्स्थ, सर्वलोकांश्च विनेतुमन्तर्यामिरूपेण शिक्षितुं समर्थस्त्वमात्मनः शोकं निवारयितुं समर्थ इति किं वक्तव्यमित्यर्थः ।  
+१३ ॥ तदेवाह—नेहशेष्विति । किंचैवं शोके क्रियमाणेऽज्ञप्रजानिबन्धनोऽनर्थ उभयतः पाशरज्जुरिव दुर्मोच इत्याह—अपवाद इति ।  
+१४ ॥ हे नृप, अपवादभयाद्भीतेन त्वया यदर्थं यदपवादनिवृत्तये सीता त्यक्ता सोऽपवादः हे राजन्, परगृहोओषितां स्त्रियं त्यक्त्वा सर्वदा तामेवानुशोचतीति प्रकारान्तरेण स भविष्यति, नात्र संशयः । यत्तु कतकेनाभ्यादिना शुद्धत्वेनोक्तां स्वयं दृष्टशुद्धिं गर्भिणीमपि रामः प्राकृतवद्विसृष्टवानिति पुरे देवादिपुरेऽपवादो भविष्यतीति व्याख्यातम्, तत्तु शोकत्यागानुपपादकतयोपेक्षितम् ।  
+१५ ॥ यदेवमत इमां बुद्धिं शोकबुद्धिं त्यज ।  
+१७ ॥ प्रजापालनाय मामेवं बोधयतीति लक्ष्मणाशयं ज्ञात्वा तदङ्गीकृत्योत्तरमाह—एवमेतदिति श्लोकद्वयेन । हे लक्ष्मण वीर सौम्य लक्ष्मणेत्यादरेण बहुशः संबोधनम् । राज्यपरिपालनं त्यक्त्वैवं शोकोऽपवाद इत्युक्तं त्वया । एतदेवमेव सत्यमेव, अतस्त्वद्वाक्यैरनुनीतोऽस्मि । अतो मम दुःखनिवृत्तिरागता जाता, संतापश्च मया निराकृतः । अत एव मम कार्यानुशासने प्रजारक्षणकार्यस्यानुष्ठाने मे मया परितोषः प्राप्त इति शेषः ।  
+१९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे द्विपञ्चाशः सर्गः ।  
+५२ ॥ अथ रामेण लक्ष्मोक्तस्यौचित्यप्रदर्शनाय प्रजारक्षणस्यावश्यकत्वबोधनं प्रजाकृत्यावेक्षणफलकप्रजाह्वाना-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र पथीत्यर्थः ॥ १-५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -80,6 +100,11 @@ Having passed that night there by the Keśinī (_tatra tāṃ rajanīm uṣya ke
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, when midday arrived (_ardha-divase prāpte_), that mighty chariot-warrior (_mahārathaḥ_) entered Ayodhyā, abounding in gems (_ratna-sampūrṇām_) and thronged with joyful, thriving citizens (_hṛṣṭa-puṣṭa-janāvṛtām_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चत्वारो दिवसाः । गता इति शेषः । तत्प्रजानुशासनम् ।
 </details>
 </details>
 
@@ -219,6 +244,16 @@ Clasping Rāma’s feet in sorrow, Lakṣmaṇa reports that he has left Sītā 
 
 **7:** Lakṣmaṇa, downcast in spirit (_dīna-cetanaḥ_), clasped his feet (_jagrāha caraṇau tasya_), and with palms joined and mind composed (_prāñjaliḥ susamāhitaḥ_), spoke in a sorrowful voice (_uvāca dīnayā vācā_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संवृते वायुस्पर्शहीने । पतितः । भवेदिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नेत्राभ्यामश्रुपूर्णाभ्यामुपलक्षितमग्रजम् ॥ ६-८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -255,6 +290,11 @@ Clasping Rāma’s feet in sorrow, Lakṣmaṇa reports that he has left Sītā 
 **8:** “Having placed my elder brother’s command foremost (_āryasyājñāṃ puraskṛtya_), and having left the daughter of Janaka (_visṛjya janakātmajām_) on the bank of the Gaṅgā as directed (_gaṅgā-tīre yathoddiṣṭe_), at the pure hermitage of Vālmīki (_vālmīker āśrame śucau_)—
 
 **9:** “—having left that illustrious lady of auspicious conduct (_śubhācārām ... yaśasvinīm_) within the precincts of that hermitage (_āśramānte_), I have come back again, O hero (_punar apy āgato vīra_), to attend upon your feet (_pāda-mūlam upāsitum_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पादमूलं तवेति शेषः ॥ ९-११ ॥
 </details>
 </details>
 
@@ -357,6 +397,20 @@ Urging detachment from kin and wealth since parting is certain, Lakṣmaṇa rem
 
 “Therefore excessive attachment should not be placed (_nātiprasaṅgaḥ kartavyaḥ_) in sons, wives, friends, or wealth (_putreṣu dāreṣu mitreṣu ca dhaneṣu ca_), for separation from them is assuredly certain (_viprayogo hi tair dhruvam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ब्रह्मण्यो ब्राह्मणभक्तः ।
+
+पुष्करेषु पुष्करतीर्थेषु ।
+
+सङ्गाद्राजदानार्थं नीयमानबहुगोसङ्घात् । स्पर्शिता ब्राह्मणाय दत्ता । ऽबहुदोहिनीऽ इति पाठान्तरम् । आहिताग्नेर्दरिद्रस्येत्यनेनाग्निहोत्रहविर्धर्मपि धेन्वन्तराभाव उक्तः । उञ्छः क्षेत्रपतितान्नस्य कणश आदानम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अतिप्रसङ्गः अत्यासक्तिः ॥ १२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -387,6 +441,16 @@ Urging detachment from kin and wealth since parting is certain, Lakṣmaṇa rem
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “You are able by yourself to discipline yourself (_śaktas tvam ātmanātmānaṃ vinetum_) through your mind alone (_manasaiva hi_), and to guide all the worlds besides, O Kākutstha (_lokān sarvāṃś ca kākutstha_)—how much more your own sorrow (_kiṃ punaḥ śokam ātmanaḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स नष्टगुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शक्तस्त्वमात्मनात्मानं विनेतुं मनसैव हीति ॥ आत्मना स्वयमेव मनसैव करणेनात्मानं स्वात्मानं लोकांश्च विनेतुं शिक्षितुं शक्तः । सांसारिकदुःखाद्वारयितुमित्यर्थः ॥ १३ ॥
 </details>
 </details>
 
@@ -419,6 +483,11 @@ Urging detachment from kin and wealth since parting is certain, Lakṣmaṇa rem
 
 “Bulls among men like yourself (_tvadvidhāḥ puruṣarṣabhāḥ_) do not lose self-command in such trials (_nedṛśeṣu vimuhyanti_); indeed, that very reproach will come upon you once again, O Rāghava (_apavādaḥ sa kila te punar eṣyati rāghava_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अपवादः पुनरेष्यति प्रकारान्तरेणेति शेषः ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -449,6 +518,11 @@ Urging detachment from kin and wealth since parting is certain, Lakṣmaṇa rem
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “That very reproach out of fear of which Maithilī was abandoned, O monarch (_yadarthaṃ maithilī tyaktā apavāda-bhayān nṛpa_)—that reproach shall surely arise again in the city, O King, beyond all doubt (_so ’pavādaḥ pure rājan bhaviṣyati na saṃśayaḥ_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदेवोपपादयति- यदर्थमिति ॥ हे नृप परीवादद्भयाद्भीतेन त्वया यदर्थं यदपवादपरिहारार्थं मैथिली त्यक्ता सोपवादः पुनः प्रकारान्तरेण भविष्यति । सीतामपवादात्त्यक्त्वा पुनः शोचति । तस्मात्तस्यामतिमात्रोयं कामुकस्य रामस्यानुराग इति पुनरप्यपवादोभविष्यतीत्यर्थः ॥ १५-१७ ॥
 </details>
 </details>
 
@@ -520,6 +594,11 @@ Exhorted by Lakṣmaṇa to compose himself with fortitude and renounce weak-min
 
 Thus addressed by the high-souled Lakṣmaṇa (_evam uktaḥ sa kākutstho lakṣmaṇena_), Kākutstha, ever affectionate toward his friends (_mitra-vatsalaḥ_), replied to Saumitri with supreme delight (_uvāca parayā prītyā_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जीर्णवत्साम् । संवत्सरगणान्वहूनित्युक्तेः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -550,6 +629,18 @@ Thus addressed by the high-souled Lakṣmaṇa (_evam uktaḥ sa kākutstho lak�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “It is just so, O foremost of men (_evam etan nara-śreṣṭha_), even as you say, O Lakṣmaṇa (_yathā vadasi lakṣmaṇa_)! Great is my satisfaction, O hero (_paritoṣaś ca me vīra_), in the execution of my appointed duty (_mama kāryānuśāsane_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नृगशासनं राजसविधे प्रवेशनियोगे ।
+
+एवं शापं दत्त्वा समनुतप्तचित्तौ स्वयमेव शापावसानं चक्रतुरित्याह—उत्पत्स्यत इति । वासुदेवो वसुदेवापत्यम् । यद्वा सर्वभूतेषु वासाद्वासुः स चासौ देवः । पुरुषविग्रहः पुरुषशरीरसदृशशरीरः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कार्यानुशासने गङ्गातीरत्यागरूपे त्वत्कृते ॥ १८ ॥
 </details>
 </details>
 
@@ -592,6 +683,17 @@ Thus addressed by the high-souled Lakṣmaṇa (_evam uktaḥ sa kākutstho lak�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Peaceful relief has come, O gentle one (_nivṛttiś cāgatā saumya_), and my anguish has been dispelled (_santāpaś ca nirākṛtaḥ_); by your exceedingly splendid words (_bhavad-vākyaiḥ suruciraiḥ_) I have been won over and consoled, O Lakṣmaṇa (_anunīto ’smi lakṣmaṇa_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऽय लक्ष्मणप्रेषणं च—लक्ष्मणस्य त्विति । परमाद्भुतं सर्वे क्षयान्ता इत्यादिवाक्यम् ।  
+१८ ॥ कृकलीभूतः कृकलासीभूतः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निर्वृतिः सुखम् ॥ १९ ॥
 </details>
 </details>
 

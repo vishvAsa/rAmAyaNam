@@ -70,6 +70,11 @@ _________________
 
 Then the heroic rākṣasa commander-in-chief (_senāpatiḥ_) named Prahasta, dark as a blue storm-cloud (_nīlāmbudaprakhyaḥ_), joined his palms in reverence and spoke these words:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं मन्त्रिभिः सहसंमन्त्र्य भूयोभिहिते सकलसचिवप्रधानः प्रहस्तः स्वाभिमतमर्थं राज्ञे निवेदयति – तत इति ॥ १-२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -125,6 +130,11 @@ battle. Why to talk about two human beings?"
 
 “Gods, dānavas, and gandharvas, piśācas, birds, and serpents—all of them can be overpowered [by us] in battle; how much more two mere mortals (_kiṃ punar mānavau raṇe_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नन्विदानीमेव वानरेणैकेनैव धर्षणे कृते कथं धर्षयितुं शक्या इति वचोऽत आह-सर्वे इति । प्रमत्ता भोगादिपरवशाः, विश्वस्ताः शत्रुधर्षणासंभवबुद्ध्या निःशङ्कतया स्थिताः, अतएव हनूमता वञ्चिताः स्म । आर्षो विसर्गलोप इति कतकः । प्रामादिकः परिभवो न न्यूनतायै इति भावः । मे जीवत इत्यार्षी षष्ठी । प्रमादाद्यभावविशिष्टजीवनवति मयि प्रहस्ते सति स जीवन्न गच्छेदित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -177,6 +187,11 @@ cannot go alive, while I am alive."
 
 “Because we were all heedless (_pramattāḥ_) and unsuspecting (_viśvastāḥ_), we were hoodwinked by Hanūmān; while I live, that forest-roamer (_vanagocaraḥ_) shall never depart alive!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हनुमतः पौरुषं प्रत्यक्षतो दृष्ट्वा कथमेवमुच्यत इत्यत्राह – सर्व इति ॥ विश्वस्ताः परिभवितुमस्मान् कोपि न शक्त इति विश्वस्ताः विस्रब्धाः । प्रामादिकशत्रुपरिभवो न न्यूनतामापादयतीतिभावः ॥ ३–४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -228,6 +243,11 @@ forests and woods, bereft of monkeys. You command me."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “All the earth bounded by the ocean (_sāgaraparyantām_), with its mountains, forests, and groves, I shall render devoid of vānaras (_avānarām_); let Your Majesty command me!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+करोमि करिष्यामि ।
 </details>
 </details>
 
@@ -282,6 +302,16 @@ will come to you on account of your guilt (abduction of Seetha)."
 
 “And I shall establish a defense (_rakṣāṃ vidhāsyāmi_) against the vānara, O night-stalker; not the slightest sorrow born of your own transgression (_ātmāparādhajam_) shall befall you.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आत्मापराधजं सीतापहरणापराधजम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आत्मापराधः सीताहरणरूपो व्यतिक्रमः ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -333,6 +363,11 @@ humiliation meted out to us by that monkey is indeed not to be tolerated."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the rākṣasa named Durmukha, filled with fierce wrath (_susaṃkruddhaḥ_), spoke: “This outrage (_pradharṣaṇam_) against us all is truly not to be endured (_na kṣamaṇīyam_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न क्षमणीयं क्षमितुं न युक्तम् । प्रतिक्रियैव कर्तव्येति भावः । इदंपदार्थमाह- सर्वेषामिति ।
 </details>
 </details>
 
@@ -394,6 +429,16 @@ on the glorious Ravana are still outrageous."
 
 “Moreover, this humiliation (_paribhavaḥ_) of our city and of the inner apartments (_antaḥpurasya ca_), and the outraging of the glorious lord of rākṣasas by a vānara—[cannot be brooked]!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भूयः पुनः । पुरस्यान्तःपुरस्य चायं परिभवो दाहरूपो न क्षमणीय इत्यनुषङ्गः । वानरेन्द्रप्रधर्षणं तजं राक्षसेन्द्रस्य दुःखमहमेक एव गत्वा भीत्या सागरादीनपि प्रविष्टान्वानरान्हत्वा निर्वर्तयिष्यामि प्रधर्षणदुःखं निर्वर्तयिष्यामि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हि यस्माद्वानरेण कृतमिदं कर्म सर्वेषां नः प्रधर्षणरूपं । भूयः तदुपरि पुर स्यान्तःपुरस्य च परिभवरूपं । अथच राक्षसेन्द्रस्य प्रधर्षणरूपं । अतो न क्षमणीयमित्यर्थः ॥ ६-७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -446,6 +491,11 @@ entered the ocean or the subterranean region or the sky."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Going forth alone this very instant (_asmin muhūrte_), I shall drive back the vānaras (_nivartiṣyāmi vānarān_), even if they have entered the dreadful ocean, the sky, or Rasātala!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततः किं करिष्यसीत्यत आह–अस्मिन्निति ॥ ८-९ ॥
 </details>
 </details>
 
@@ -503,6 +553,11 @@ terrific iron club smeared with flesh and blood and spoke (as follows):
 
 Then the mighty Vajradaṃṣṭra, filled with fierce wrath, grasped his dreadful iron-bound club (_parighaṃ ghoram_) smeared with flesh and blood (_māṃsaśoṇita-rūṣitam_) and spoke:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मांसशोणिताभ्यां स्वसंबद्धाभ्यां दूषितं भयजनकम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -555,6 +610,16 @@ Lakshmana and Sugreeva who are difficult to be conquered exist?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “What business have we with that wretched, pitiable Hanūmān (_kṛpaṇena tapasvinā_), while the unassailable Rāma remains alive along with Sugrīva and Lakṣmaṇa?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कृपणेन दीनेन । प्रकाशसंचा‌रे भयाद्रात्रौ कृतकार्येण वा । तपस्विना शोच्येन हनूमता किम् । अलक्ष्यस्य तस्य हननेन न प्रयोजनमिति भावः । कृपणादिशब्दानां पारुष्यमात्रे तात्पर्यम्, न त्वर्थे । मातृगम्यादिगालिदानवत् । तर्हि को हन्तव्यस्तत्राहरामे तिष्ठत्यहते तिष्ठति सति । किमनेन हतेनेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कृपणेन गूढसंचार प्रकटितभयेन । तपस्विना शोच्येन ॥ १० – ११ ॥
 </details>
 </details>
 
@@ -612,6 +677,11 @@ perturbing the army of monkeys, I shall come back."
 
 “Today, single-handed, I shall slay Rāma along with Sugrīva and Lakṣmaṇa with this club, rout the monkey host (_vikṣobhya harivāhinīm_), and return!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदेवमतः- अद्य राममिति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -664,6 +734,11 @@ stratagem alone will be without lassitude and can indeed defeat the enemies."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Or listen to this other proposal of mine (_idam mamāparaṃ vākyam_), O King, if it pleases you; for one skilled in stratagems (_upāyakuśalaḥ_) and free from sloth surely conquers his foes.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तद्वाक्यं किमित्याकाङ्क्षायामुपायप्रतिपादकं वाक्यं वक्तुमादावुपायं प्रशंसति – उपायेति ॥ १२ ॥
 </details>
 </details>
 
@@ -750,6 +825,19 @@ forces and will surely come here soon."
 
 **15:** “‘We have been sent by Bharata himself, your younger brother (_bhrātrā tava yavīyasā_); for having mobilized an army (_senāṃ samutthāpya_), he is swiftly marching hither!’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हस्य चतुर्मुखस्य रुद्रस्य । ऽयदि ज्यातो लब्धवरस्तन्नियोगात्तदाज्ञयाऽ । सर्वस्य जगतः प्रजापतिः पिता भगवांश्चतुर्मुखरूद्रः पितामहो भगवान्धिरण्मगर्भः प्रपितामहः, अतएवादित्यरुद्रवसुप्रधानाः सर्वश्राद्धदेवताः सर्वयज्ञदेवताः ससुरासुरसर्वप्रजोपास्यस्य सर्वस्वभूताश्चेति कतकः । शम्बरं वृत्रं हन्ति सः ।  
+२३ ॥ क्षयं यावन्नयति । नेष्यतीत्यर्थः ।  
+२४ ॥ प्राकृतान्नरवानररूपाज्नादागतासंभावितागमनेयमापद्विपत्ताच्चिन्ता तेऽयुक्ता कर्तुमयोग्या । सर्वथैषा चिन्ता त्वया हृदि नैव कार्या, यतस्त्वं राघवं वधिष्यस्येव ।  
+२५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे सप्तमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विवक्षितमुपायमेवाह – कामरूपेत्यादिना ॥ निश्चिताः निश्चितवन्तः । राक्षसा वा सहस्राणीति । सहस्रशब्दस्य संख्येयपरत्वेपि शब्दस्वाभाव्यान्नपुंसकत्वं । किमिति ब्रूयुस्तत्राह — प्रेषिता इति ॥ अस्यान्ते इतिकरणं द्रष्टव्यम् ॥ १३-१५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -801,6 +889,11 @@ will quickly go there from here soon."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Then let us speed hence from here (_ito vayam tūrṇaṃ tvaritās tatra yāmahe_), bearing pikes, lances, and maces, with bows, arrows, and swords in hand;
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ते वयं तत्र समीपे याम । यामेति लोटि रूपम् ॥ १६-१७ ॥
 </details>
 </details>
 
@@ -854,6 +947,11 @@ of stones and missiles, we should send them to the world of Death."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “stationing ourselves in troops in the sky (_ākāśe gaṇaśaḥ sthitvā_) and striking down that monkey host, let us dispatch them to the abode of Yama with a mighty rain of stones and weapons (_aśmaśastra-mahāvṛṣṭyā_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये युद्धकाण्डेऽष्टमः सर्गः ।
 </details>
 </details>
 
@@ -916,6 +1014,11 @@ cloud, joined his palms in salutation and spoke these words.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “If Rāma and Lakṣmaṇa thus walk into this trap of ill-policy (_upasarpetām anayam_), through that misstep (_apanītena_) they will surely forfeit their lives (_jahatām eva jīvitam_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं कृते किं स्यादित्यत्राह — एवं चेदिति ॥ राम लक्ष्मणौ अनयं अस्मत्कृतकैतवापरिज्ञानेन विश्वासं यद्युपसर्पेतां ततस्तेन अपनीतेन अपनयेन । जीवितं जहतामेव । जह्यातामेवेत्यर्थः ॥ १८- १९ ॥
 </details>
 </details>
 
@@ -1090,6 +1193,11 @@ licking the corners of his mouth with his tongue, spoke as follows:
 
 “as well as Sugrīva along with Hanūmān, and all the vānaras here!” Then the mountain-like rākṣasa (_rākṣasaḥ parvatopamaḥ_) named Vajrahanu,
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्व इत्यादि सार्धश्लोकमेकं वाक्यम् ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1198,6 +1306,13 @@ Angada and all monkeys.
 **23:** “Single-handed, I shall devour that entire monkey host (_bhakṣayiṣyāmi tāṃ sarvāṃ harivāhinīm_)! Let everyone sport at ease free of care and drink honeyed Vāruṇī wine (_pibantu madhu vāruṇīm_)!
 
 **24:** “I alone shall slay Sugrīva together with Lakṣmaṇa, and Hanūmān along with Aṅgada, and all the vānaras here!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इत्यादिसार्धश्लोकत्रयमेकान्वयम् ॥ २१ – २२ ॥
+
+मधुवारुणीं मधुरूपां वारुणीं । रणकुञ्जरं रणाप्रवृष्यं । स्वःस्था इत्यमङ्गलोक्तिः ॥ २३ – २४ ॥
 </details>
 </details>
 

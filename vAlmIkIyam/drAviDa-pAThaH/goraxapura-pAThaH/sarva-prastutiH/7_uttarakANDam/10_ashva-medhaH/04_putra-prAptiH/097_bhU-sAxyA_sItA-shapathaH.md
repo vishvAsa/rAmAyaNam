@@ -81,6 +81,26 @@ Addressed thus by Vālmīki (_vālmīkinaivam uktaḥ_), Rāghava looked upon th
 
 “Even so is it, O greatly blessed knower of dharma (_evam etan mahābhāga yathā vadasi dharmavit_); indeed, conviction has arisen in me, O brahmin, through your stainless words (_pratyayas tu mama brahmaṃs tava vākyair akalmaṣaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं तदद्भुतं तत्राह-भूतलादुत्थितम् । नागैस्तक्षकादिभिः शिरोभिर्ध्रियमाणं सिंहासनमदृश्यतेति शेषः । दिव्येन वपुषामानुषरचनाविशेषेणोपलक्षितम् । दिव्यरत्नभूषितैरनेकैइरित्यर्थः । पाद्मे तु-ऽनानारत्नमयं पीठं पृष्ठे कृत्वा खगेश्वरः । रसातलादाविरभूद्विस्मयं जनयन्नृणाम् ॥ तस्मिन्पीठे महादेवीं हस्ताभ्यां गृह्य मैथिलीम् । स्वागतेनाभिनन्द्यैनां संनिवेश्य तिरोदधे ॥ सा च दिव्याप्सरोभिस्तु पूज्यमाना सनातनी । वैनतेयं समारुह्य अर्चिरादिपथाद्रमा ॥ दासीगणैः पूर्वभवैः संवृता जगदीश्वरी । संप्राप्ता परमं धाम योगिगम्यं सनातनम् ॥ रसातलप्रविष्टां तां दृष्ट्वा सर्वे प्रचुक्रुशुः ॥ ऽ इत्युक्तम् । नागैर्ध्रियमाणं प्रादुर्भूतं दृष्ट्वा दिव्येन वपुषा गरुडो जग्राहेति शेषो बोध्यः । रसातलं प्रविशन्तीमित्यस्यादृश्यायां जायमानायामित्यर्थः ।  
+१९ ॥ दिव्या स्वर्गभवा । अतः परं भगवतोऽप्यागमनं शीघ्रमिति संतोषेण पुष्पवृष्टिः ।  
+२२ ॥ विस्मयादाश्चर्यमूलकाभिवन्दनव्यवहारान्नोपरेमिरे नोपरता बभूवुः ।  
+२३ ॥ सर्वे स्थावरजङ्गमाश्चेतनाचेतनाः । तत्राचेतना अपि ससंज्ञा भूत्वा सीताया अयशोगतामिति संहृष्टा बभूवुः ।  
+२४ ॥ अचेतसो विसंज्ञाः ।  
+२५ ॥ सीताप्रवेशनं दृष्ट्वा तेषां मुन्यादीनां समागमः संबन्ध आसीत् । हर्षादिभिरिति शेषः । यदेवं तस्मात्समं सर्वे जगन्मुहूर्तमत्यर्थं संमोहितमिव संमोहितमेवाभूत् ।  
+२६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे सप्तनवतितमः सर्गः ।  
+९७ ॥ अथ रामस्य सीतान्तर्धानजं क्रोधं भगवांस्तत्त्वबोधनेन शमयति-रसातलमिवि । साधुसाध्वीति दीर्घ आर्षः ।  
+महोदधेः पारे लङ्कां गता सा सीतादर्शनं प्राप्ता । ततो लङ्कात्तः ।
+
+यथा मामवगच्छसि । मद्ध्वलं वराहावतारादौ त्वमेव जानासीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथा वदसीति । प्रत्ययं दास्यतीत्येवमात्मनेत्यर्थः । एतदेवमेव कर्तव्यमित्यर्थः । एवंकरणं च न मम विश्वासार्थमित्याह – प्रत्ययो हीति ॥ जात एवेति शेषः । तव वाक्यैरिति । बहुवर्षेत्यादिना प्रागुक्तशपथवाक्यैरित्यर्थः ॥ २-५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -144,6 +164,15 @@ Addressed thus by Vālmīki (_vālmīkinaivam uktaḥ_), Rāghava looked upon th
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Out of fear of the world (_lokabhayāt_), O brahmin, this Sītā was abandoned by me even while knowing her to be guiltless (_apāpety abhijānatā_); therefore you ought to forgive me (_tad bhavān kṣantum arhati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अहं मैथिलीकृते मत्तः । प्राप्तमोह इत्यर्थः । महीतले प्रविष्टामिति शेषः ।
+
+ननु कथमिदानीं संतापापगम इति चेत्तस्य स्वतत्त्वज्ञाननटनादिमूलकत्वात् । स्वतत्त्वस्मरणनटनमेव कुर्वित्याह—स्मर त्वं पूर्वकं भावमिति । वैष्णवमित्यर्थः । ऽआत्मानं चेद्विजानीयादयमस्मीति पूरुषः । किमिच्छन्कस्य कामाय शरीरमनुसंज्वरेत् ॥ ऽ इति श्रुतेः । मन्त्रं देवैः सहावतारसमये कृतम् । मानुषभावमूलरावणवधाश्वमेधयागान्तसर्वकृत्यानां निवृत्तत्वेनेदानीं तत्त्वावरणनाटनेन फलाभाव इति भावः ।
+
+ननु किं मां त्वं स्मारयसीत्यत्राह-नेति । विस्मृततत्त्वमिव स्मरणं कुर्विति न प्रार्थयामि । किं त्विमं मुहूर्तमस्मिन्काले हे दुर्धर्ष, वैष्णवमात्मानमिह जन्म प्राप्तवन्तं स्मर । ध्यानेन पश्येत्यर्थः । एतावत्पर्यन्तं कार्यनिर्वाहाय मनुष्योऽहमिति ध्यानेने तथाभावं नाटितवानपीदानीं तत्त्यजेत्यर्थः । ऽतं खलु त्वाम्ऽ इति पाठेऽनुत्तमं समाभ्यधिकरहितं ब्रह्मस्वरूपं तमुपनिषत्प्रसिद्धं स्मारयेयं स्मरणाय प्रार्थये । किं स्मर्तव्यत्वेन प्रार्थयसीत्यत्राह-इममिति । पूर्ववदेवार्थः । भृङ्गकीटन्यायेन तद्ध्यानतस्तद्भावभाटनमिति भावः । भगवतो रामस्य तथानाटनाद्ब्रह्मापि स्मारयेयमित्यादिप्रयुक्तवानिति ध्येयम् । न त्वेतावता भगवतो वस्तुतस्तद्भावप्राप्तिरिति ध्येयम् ।
 </details>
 </details>
 
@@ -212,6 +241,16 @@ _________________
 
 Understanding that intent of Rāma (_abhiprāyaṃ tu vijñāya rāmasya_), the foremost of gods—mighty-splendored Indra and the rest (_mahendrādyā mahaujasaḥ_)—all assembled at that oath of Sītā, placing Grandfather Brahmā at their head (_pitāmahaṃ puraskṛtya_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मामाथ्रिता सीता एवं गतेत्यपि न शोकः कार्य इत्याह-सीतेति । विमला स्वत एव सर्वाविद्यशून्या । वस्तुतस्तस्यास्त्वदभिन्नत्वादिति भावः । तव पूर्वपरायणा तव प्रकृतिप्राप्तिसमुत्सुका । त्वदाश्रयस्त्वदाश्रयणं तद्रूपतपोबलात् । नागलोकगमनव्याजेन नागलोकं विष्णुलोकं सुखं प्रायात् । ऽतपःपूर्वपरायणाऽ इति पाठे पूर्वे वेदवतीदेहेऽनुष्ठिततपःशेषानुष्ठानपरायणेत्यर्थ इति कतकः । तदनुष्ठानं रावणवधादिरूपमेवेति भाति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सीतायाः शपथ इति । शपथप्रसङ्ग इत्यर्थः ॥ ६-१२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -261,6 +300,11 @@ _________________
 **7:** The Ādityas, Vasus, Rudras, the twin Aśvins together with the Marut hosts (_hyaśvinau sa-marudgaṇāḥ_), and Gandharvas and Apsarases too—all of them assembled there.
 
 **8:** The Sādhyas, the Viśvedevas, and all the supreme sages (_paramarṣayaḥ_), Nāgas, Suparṇas, and Siddhas—all with gladdened hearts (_hṛṣṭamānasāḥ_), stirred with eager haste at Sītā’s oath (_sītā-śapatha-sambhrāntāḥ_), assembled there.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्याः संगमश्च ते भूयः स्वर्गे परस्वर्गे ब्रह्मलोके भविष्यति नान्यत्र । परिषदीति लुप्तषष्ठ्यन्तम् ।
 </details>
 </details>
 
@@ -359,6 +403,11 @@ The human beings gathered from all realms (_mānavāḥ sarvarāṣṭrebhyaḥ_
 
 Beholding all those assembled, Sītā, clad in ochre garments (_kāṣāya-vāsinī_), spoke these words with joined palms, eyes cast down and face lowered (_adhodṛṣṭir avāṅmukhī_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अचिन्त्यं अचिन्त्यहेतुकं वायुस्वरूपं यथा पूर्वं कृतयुगे पश्यन्ति स्म तथा तदानीं सर्वे मानवाः निरीक्षन्ते स्म ॥ १३-१६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -397,6 +446,15 @@ Three times Sītā invokes Goddess Earth by her single-minded devotion to Rāma 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Inasmuch as I do not think even in my mind of anyone other than Rāghava (_yathā ’haṃ rāghavād anyaṃ manasāpi na cintaye_), by that truth let Goddess Mādhavī [Earth] grant me an opening (_tathā me mādhavī devī vivaraṃ dātum arhati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतत्काव्यमेवोत्तभं श्रुतं सर्वं ज्ञापनीयं विस्तरतो व्याख्यास्यति ज्ञापयिष्यति ।
+
+मनोऽभूतपूर्वं शोकं स्प्रष्टुमिवेच्छति ।  
+१६ ॥ कुत एवं तत्राह- जन्मेति । सुखदुःखोपसेवनं सुखदुःखोपसेवाकथनस्वरूपं भविष्यदुत्तरं चेति । सीतोपसंहारादुत्तरं यत्ते चरितं भविष्यति तत्सर्वमिह काव्ये त्रिकालज्ञेन कृतं कृतनिबन्धनम् ।  
+त्वायि
 </details>
 </details>
 
@@ -494,6 +552,11 @@ _________________
 
 Even as Vaidehī was swearing thus (_tathā śapantyāṃ vaidehyām_), that marvel manifested (_prādurāsīt tad adbhutam_): rising from the surface of the earth (_bhūtalād utthitam_), a peerless divine throne (_divyaṃ siṃhāsanam anuttamam_),
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामात्परमन्यं पुरुषं न वेद्मीति यथोक्तमेतत्सत्यं चेत् । माधवी माधवपत्नी भूमिः ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -524,6 +587,11 @@ Even as Vaidehī was swearing thus (_tathā śapantyāṃ vaidehyām_), that mar
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 borne aloft upon the heads of nāgas of boundless prowess (_dhriyamāṇaṃ śirobhis tu nāgair amitavikramaiḥ_), resplendent with a celestial form (_divyaṃ divyena vapuṣā_), [the nāgas] adorned with heavenly gems (_divyaratna-vibhūṣitaiḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तथा शपन्त्यां त्रिः शपन्त्यां । तत्सिंहासनम् ॥ १८ ॥
 </details>
 </details>
 
@@ -566,6 +634,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Goddess Dharaṇī [Earth], taking Maithilī in both her arms (_bāhubhyāṃ gṛhya maithilīm_) and greeting her with a loving welcome (_svāgatenābhinandyainām_), seated her upon that throne (_tasmiṃs tu ... āsane copaveśayat_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नागैः शिरोभिः ध्रियमाणमदृश्यतेति शेषः ॥ १९-२३ ॥
 </details>
 </details>
 
@@ -730,6 +803,11 @@ And all those sages abiding in the sacrificial enclosure (_yajñavāṭa-gatāś
 
 In the firmament and upon the earth, all beings stationary and moving (_sarve sthāvara-jaṅgamāḥ_), the huge-bodied Dānavas (_dānavāś ca mahākāyāḥ_), and the serpent-lords in Pātāla (_pātāle pannagādhipāḥ_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विस्मयात् आश्चर्याभिज्ञावेदनव्यवहारान्नोपरेमिरे नोपरता बभूवुः ॥ २४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -798,6 +876,11 @@ _________________
 
 Beholding Sītā’s entry (_sītā-praveśanaṃ dṛṣṭvā_), such was the convergence of their feelings (_teṣām āsīt samāgamaḥ_); for a moment, as it were, the entire world stood utterly entranced (_tan muhūrtam ivātyarthaṃ samaṃ sammohitaṃ jagat_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संहृष्टा इति । सीतायाः अयशो गतमिति संहृष्टाः । अचेतनाः विसंज्ञाः ॥ २५-२६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -833,6 +916,11 @@ Beholding Sītā’s entry (_sītā-praveśanaṃ dṛṣṭvā_), such was the 
 <details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
 
 श्रीवाल्मीकि विरचित आर्षरामायण आदिकाव्यद उत्तर काण्डदल्लि तॊम्भत्तेळनॆय सर्ग पूर्णवायितु. ॥97॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेषां मुन्यादीनां । समागमः हर्षसंबन्धः। यदेवमतः संमोहितमिव संमोहितमेवाभूत् ॥ २७ ॥
 </details>
 </details>
 

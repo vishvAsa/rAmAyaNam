@@ -47,6 +47,15 @@ As the sun sets and a deadly night descends, warriors grope and strike in pitch 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The lord of Light had sunk and set: 
+Night came; the foeman struggled yet;
+
+And fiercer for the gloom of night 
+Grew the wild fury of the fight.
+</details>
+
 <details><summary>मूलम्</summary>
 
 युध्यतामेव तेषां तु तदा वानररक्षसाम् ।  
@@ -92,6 +101,11 @@ setting in motion a night of carnage.
 
 Even as those Vānaras and _rākṣasas_ were fighting (_yudhyatām eva teṣāṃ tu_), the sun went down (_ravir astaṃ gataḥ_) and the life-destroying night (_rātriḥ prāṇahāriṇī_) set in.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ रात्रियुद्धप्रवृत्तिश्चतुश्चत्वारिंशे- युध्यतामेवेत्यादि । युध्यतां युध्यमानेषु । प्राणहारिणी वानराणामिति शेषः ॥ १-२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -101,6 +115,12 @@ Even as those Vānaras and _rākṣasas_ were fighting (_yudhyatām eva teṣā�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Scarce could each warrior's eager eye 
+The foeman from the friend descry.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -146,6 +166,11 @@ contracted hostility with each other, wishing for their victory.
 
 Then a nocturnal battle (_niśāyuddham_) commenced between the terrible Vānaras and _rākṣasas_, who were bound in mutual enmity (_anyonyaṃ baddhavairāṇām_) and eager for victory.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निशायुद्धं प्रवृत्तम् । परस्परं बहुसेनादर्शनजदोषादिति भावः । पौषपौर्णमास्यां सुवेलारोहणस्य स्पष्टप्रतीतेः, तेनाविभागादिना पौषकृष्णेऽतीते माघशुक्लप्रतिपदि युद्धारम्भे बहुदिनपर्यन्तं संकुलं युद्धं सामान्येनोक्तम्, तदुत्तरदिने चेदं निशायुद्धं प्रवृत्तम् । ऽततो जज्ञे महायुद्धं संकुलं कपिरक्षसाम् । मध्याह्ने प्रथमं युद्धं प्रारब्धं प्रतिपद्यभूत् ॥ ऽ इति पाद्मोक्तेः । अत्र प्रकरणे तमसि दुष्पारे तमसि दारुणे इति वारंवारं वाल्मीक्युक्तेरिदं रात्रियुद्धं कृष्णपक्षान्त्यदिनेष्विति प्रतीयते । अत्र तत्त्वं वक्ष्यामः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -155,6 +180,12 @@ Then a nocturnal battle (_niśāyuddham_) commenced between the terrible Vānara
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Rákshas or Vánar? say;' cried each, 
+And foe knew foeman by his speech.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -199,6 +230,11 @@ each other in battle; during that dreadful darkness.
 
 Crying “You are a _rākṣasa_ (_rākṣaso &#x27;sīti_)!” the monkeys, and crying “You are a Vānara (_vānaro &#x27;sīti_)!” the _rākṣasas_, slew one another in battle in that dreadful darkness (_tasmiṃs tamasi dāruṇe_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हरिवासीति राक्षसा इति । दारुणतमस्कत्वेन रक्षसामपि मोहोभूदितिभावः ॥ ३–४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -208,6 +244,15 @@ Crying “You are a _rākṣasa_ (_rākṣaso &#x27;sīti_)!” the monkeys, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Why wilt thou fly? O warrior, stay: 
+'Turn on the foe, and rend and slay:'
+
+Such were the cries, such words of fear 
+Smote through the gloom each listening ear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -251,6 +296,11 @@ sounds like this could be heard in that army.
 
 “Strike! Cleave! Come on! Why do you flee (_hata dāraya caihīti kathaṃ vidravasīti ca_)?”—such was the tumultuous uproar (_sutumulaḥ śabdaḥ_) heard in that army.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हत । इदं हन्तेर्लोटि मध्यमपुरुषबहुवचनम् । हननं कुरुतेत्यर्थः । दारय विदारणं कुरु । एह्यागच्छ । कथं विद्रवसि कथं पलायसे । एवं तुमुलः शब्दस्तस्मिन्सैन्ये शुश्रुवे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -260,6 +310,12 @@ sounds like this could be heard in that army.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each swarthy rover of the night 
+Whose golden armour flashed with light,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -302,6 +358,16 @@ with groves of medicinal plants emitting their light.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 In that darkness, the black _rākṣasas_ clad in golden armor (_kālāḥ kāñcanasaṃnāhāḥ_) looked like lordly mountains with forests of luminous herbs ablaze (_śailendrā dīptauṣadhivanā iva_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कालाः कृष्णवर्णाः । काञ्चनसंनाहाः सुवर्णकवचाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कालाः नीलाः । काञ्चनसन्नाहाः काञ्चनकवचाः । दीप्तौषधिवनाः दीप्ततृणज्योतिर्वनाः ॥ ५ ॥
 </details>
 </details>
 
@@ -358,6 +424,11 @@ were with anger, attacked with great speed, duly destroying the monkeys.
 
 In that impenetrable darkness (_tasmiṃs tamasi duṣpāre_), the _rākṣasas_, maddened with wrath (_krodhamūrcchitāḥ_) and of mighty impetuosity, darted about on all sides (_paripetuḥ_), devouring the monkeys (_bhakṣayantaḥ plavaṅgamān_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परिपेतुः संचेरुः ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -375,6 +446,12 @@ Tearing steeds and banners with their teeth, the Vānaras convulse the rākṣas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Showed like a towering hill embraced 
+By burning woods about his waist.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -425,6 +502,11 @@ the demoniac army.
 
 Leaping up (_āplutya_), those [Vānaras] of dreadful wrath (_bhīmakopāḥ_) tore apart with their sharp teeth (_daśanais tīkṣṇair vyadārayan_) the gold-crested steeds (_hayān kāñcanāpīḍān_) and the serpent-like banners (_dhvajāṃś cāśīviṣopamān_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ते वानराः । काञ्चनापीडान् सुवर्णशेखरान् ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -435,6 +517,12 @@ Leaping up (_āplutya_), those [Vānaras] of dreadful wrath (_bhīmakopāḥ_) t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The giants at the Vánars flew, 
+And ravening ate the foes they slew:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -484,6 +572,16 @@ teeth.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 In battle, the mighty Vānaras threw the _rākṣasa_ army into turmoil (_yuddhe &#x27;kṣobhayan rākṣasīṃ camūm_); [assailing] the elephants, the elephant-riders (_kuñjarān kuñjarārohān_), and the chariots gay with pennants and banners (_patākādhvajino rathān_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अक्षोभयन्निति पदम् । पताकाध्वजिनः पताकोपेत्तध्वजवन्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वानरा इत्यादिसार्धश्लोकः ॥ युद्धेक्षोभयन्नित्यत्र अक्षोभयन्निति पदच्छेदः ॥ ८ ॥
 </details>
 </details>
 
@@ -537,6 +635,21 @@ and those who were invisible, with their arrows resembling venomous snakes.
 
 —and maddened with wrath (_krodhamūrcchitāḥ_), they dragged them about and bit them with their teeth (_cakarṣuś ca dadaṃśuś ca daśanaiḥ_). And Lakṣmaṇa and Rāma, with arrows resembling venomous serpents (_śarair āśīviṣopamaiḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपक्रम्यावरुह्य ।  
+३९ ॥ अचिन्त्याचिन्तयित्वा । तां पूर्वगृहीतां शिलाम् ।  
+४१ ॥ दिवौकसैर्देवैः । आर्षः प्रयोगः ।  
+४५ ॥ अस्तमयाभिकाङ्क्षिणः । रात्रौ रक्षसां बलाधिक्यात् ।  
+४६ ॥ इति श्रीरामाभिरामे श्रीरामिये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे त्रिचत्वारिंशः सर्गः ।  
+४३ ॥ युध्यतामिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दृश्यादृश्यानि ईषदृश्यानीत्यर्थः ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -546,6 +659,12 @@ and those who were invisible, with their arrows resembling venomous snakes.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With mortal bite like serpent's fang, 
+The Vánars at the giants sprang,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -592,6 +711,11 @@ ears and the eyes of the combatants.
 
 —slew the foremost _rākṣasas_, both visible and invisible (_dṛśyādṛśyāni rakṣāṃsi pravarāṇi nijaghnatuḥ_). Meanwhile, pulverized by horse-hooves (_turaṃgakhuravidhvastam_) and raised aloft by chariot-rims (_rathanemisamutthitam_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विध्वस्तं चूर्णितम् ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -601,6 +725,12 @@ ears and the eyes of the combatants.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And car and steeds and they who bore 
+The pennons fell bedewed with gore,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -647,6 +777,11 @@ terrible rivers with streams of blood were flowing there.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —the dust of the earth choked the ears and eyes of the combatants (_rurodha karṇanetrāṇi yudhyatāṃ dharaṇīrajaḥ_). And as that terrible, hair-raising battle raged on (_vartamāne tathā ghore saṃgrāme lomaharṣaṇe_), dreadful rivers of streaming blood (_rudhiraughā mahāghorā nadyaḥ_) flowed there (_visusruvuḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रुधिरोदाः । असंज्ञायामप्युदकशब्दस्योदादेश आर्षः ॥ ११ – १२ ॥
 </details>
 </details>
 
@@ -760,6 +895,11 @@ wounded.
 
 There arose a terrible uproar (_niḥsvanaḥ sambabhūvātra dāruṇaḥ_) of _rākṣasas_ struck down and groaning (_hatānāṃ stanamānānām_), and of Vānaras wounded and slain (_śastānāṃ vānarāṇāṃ ca_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्तनमानानां स्तनतां । शस्तानां हिंसितानाम् ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -833,6 +973,16 @@ blood.
 
 **15:** —the battleground there (_tatrāsīd yuddhamedinī_) had scattered weapons for its floral offerings (_śastrapuṣpopahārā ca_), and with its mire of streaming blood (_śoṇitāsrāvakardamā_) became unrecognizable and impassable (_durjñeyā durniveśā ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कामरूपिभिरुपलक्षिता मेदिनी शस्त्राण्येव पुष्पोपहारो यस्यां तादृशीवासीत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हतैरित्यादिश्लोकद्वयमेकान्वयम् ॥ निहतैरिति राक्षसविशेषणं । पर्वताग्रैः वानरप्रेरितैः । उपलक्षणेतृतीया । शस्त्राण्येव पुष्पोपहाराः पुष्पबलयो यस्यां सा । तत्र तदा । दुर्ज्ञेया कृच्छ्रज्ञेया । प्रतियोधिनः दुर्निवेशा दुष्प्रवेशा ॥ १४-१५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -884,6 +1034,11 @@ dissolution, which is difficult to be overcome by all beings.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Sweeping away monkeys and _rākṣasas_ (_harirākṣasahāriṇī_), that terrible night became impossible for any creature to pass through (_bhūtānāṃ sarveṣāṃ duratikramā_), like the Night of Cosmic Dissolution (_kālarātrīva_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कालरात्रिः भीमरथिरात्रिः । रात्रिर्भीमरथिर्नाम सर्वप्राणिभयावहा इत्युक्तेः । शक्तिर्वा । सती च कालरात्रिश्च भैरवी गणनायिका इत्युक्तेः ॥ १६ ॥
 </details>
 </details>
 
@@ -937,6 +1092,11 @@ with showers of arrows.
 
 Then in that dreadful darkness (_tasmiṃs tamasi dāruṇe_), those _rākṣasas_, massed together (_saṃhṛṣṭāḥ_), charged straight at Rāma with showers of arrows (_rāmam evābhyavartanta śaravṛṣṭibhiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संसृष्टाः संमिलिताः ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -946,6 +1106,12 @@ Then in that dreadful darkness (_tasmiṃs tamasi dāruṇe_), those _rākṣasa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No serried band, no firm array 
+The fury of their charge could stay
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -989,6 +1155,11 @@ like the noise of the oceans at the time of destruction of all the creatures.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The roar of those enraged ones rushing forward and thundering (_teṣām āpatatāṃ śabdaḥ kruddhānām api garjatām_) was like the roar of the seven oceans at the cosmic upheaval (_udvarta iva saptānāṃ samudrāṇām abhūt svanaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उद्वर्ते अभिवृद्धौ । प्रलये वा ॥ १८ ॥
 </details>
 </details>
 
@@ -1053,6 +1224,11 @@ flame, struck down six of those demons.
 
 In the mere twinkling of an eye (_nimeṣāntaramātreṇa_), Rāma struck six of those night-stalkers with six arrows (_śaraiḥ ṣaḍbhiḥ ṣaḍ jaghāna niśācarān_) resembling tongues of flame (_agniśikhopamaiḥ_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेषां राक्षसानां मध्ये । षट् निशाचरान् । अग्निशिखोपमैः शितैः शरैः जघान ॥ १९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1084,6 +1260,11 @@ In the mere twinkling of an eye (_nimeṣāntaramātreṇa_), Rāma struck six o
 
 —[namely,] the irresistible Yajñaśatru, Mahāpārśva and Mahodara (_mahāpārśvamahodarau_), the huge-bodied Vajradaṃṣṭra, and both Śuka and Sāraṇa (_tau cobhau śukasāraṇau_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+के ते षडित्यपेक्षायामाह-यमेति ॥ दुर्धर्षः धर्षितुमशक्यः । यमशत्रुः । महोदरमहापार्श्वौ । महाकायः वज्रदंष्ट्रः । तौ उत्तरद्वाररक्षकत्वेन पूर्वोक्तौ । उभौ शुकसारणौ चेति षट् । अत्र महाकाय इति वज्रदंष्ट्रविशेषणं । अपसृताः पलायिताः । सावशेषायुषः आयुःशेषयुक्ता इति जीवने हेतुः ॥ २० – २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1093,6 +1274,33 @@ In the mere twinkling of an eye (_nimeṣāntaramātreṇa_), Rāma struck six o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Down went the horse and rider, down 
+Went giant lords of high renown.
+
+Though midnight's shade was dense and dark, 
+With skill that swerved not from the mark
+
+Their bows the sons of Raghu drew, 
+And each keen shaft a chieftain slew.
+
+Uprose the blinding dust from meads 
+Ploughed by the cars and trampling steeds,
+
+And where the warriors fell the flood 
+Was dark and terrible with blood.
+
+Six giants singled Ráma out, 
+And charged him with a furious shout
+
+Loud as the roaring of the sea 
+When every wind is raging free.
+
+Six times he shot: six heads were cleft; 
+Six giants dead on earth were left.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1189,6 +1397,11 @@ intermediate quarters, clear of all the demons, by his arrows resembling flames 
 
 In the twinkling of an eye, the great chariot-warrior (_mahārathaḥ_) made the cardinal and intermediate directions (_diśaś ca pradiśaś ca_) bright and clear (_cakāra vimalāḥ_) with his terrible, flame-like shafts (_ghorair agniśikhopamaiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महाबलः रामः ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1198,6 +1411,12 @@ In the twinkling of an eye, the great chariot-warrior (_mahārathaḥ_) made the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Nor ceased he yet: his bow he strained, 
+And from the sounding weapon rained
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1242,6 +1461,11 @@ also perished like moths, having encountered the same fire.
 
 And whatever other heroic _rākṣasas_ stood facing Rāma (_rāmasyābhimukhe sthitāḥ_), they too perished upon approaching him (_te &#x27;pi naṣṭāḥ samāsādya_), like moths entering a fire (_pataṅgā iva pāvakam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पावकं समासाद्येत्यन्वयः ॥ २३ – २४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1251,6 +1475,18 @@ And whatever other heroic _rākṣasas_ stood facing Rāma (_rāmasyābhimukhe s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A storm of shafts whose fiery glare 
+Filled all the region of the air;
+
+And chieftains dropped before his aim 
+Like moths that perish in the flame.
+
+Earth glistened where the arrows fell, 
+As shines in autumn nights a dell
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1354,6 +1590,16 @@ kettle-drums and by the roaring sounds of the demons.
 
 With the roars of the _rākṣasas_ (_rākṣasānāṃ ca ninadaiḥ_) and the reverberations of the kettledrums (_bherīṇāṃ caiva niḥsvanaiḥ_), that dreadful night became even more dreadful still (_sā babhūva niśā ghorā bhūyo ghoratarābhavat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+घोरा सा निशा भूयो घोरतरा बभूव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्वमेव घोरा सा भूयः विशिष्य घोरतरा बभूव ॥ २५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1406,6 +1652,11 @@ caves, appeared to be uttering confused murmurs.
 
 With that mighty uproar swelling on all sides (_tena śabdena mahatā pravṛddhena samantataḥ_), cavern-riddled Mount Trikūṭa (_trikūṭaḥ kandarākīrṇaḥ_) seemed to speak back in reply (_pravyāharad ivācalaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रव्याहरदिव प्रतिव्याहरदिवेत्यर्थः ॥ २६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1452,6 +1703,11 @@ crushed the demons with their arms and allowed them to be eaten (by jackals, vul
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Huge-bodied _golāṅgūla_ monkeys, equal in hue to the darkness (_tamasā tulyavarcasaḥ_), tightly embraced the night-stalkers with both arms (_sampariṣvajya bāhubhyām_) and devoured them (_bhakṣayan rajanīcarān_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भक्षयन् अभक्षयन् ॥ २७ ॥
 </details>
 </details>
 
@@ -1515,6 +1771,21 @@ Advancing in battle to slay his foes (_raṇe śatrūn nihantuṃ samupasthita�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Which fireflies, flashing through the gloom, 
+With momentary light illume.
+
+But Indrajit, when Báli's son 
+The victory o'er the foe had won.
+
+Saw with a fury-kindled eye 
+His mangled steeds and driver die;
+
+Then, lost in air, he fled the fight, 
+And vanished from the victor's sight.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इन्द्रजित् तु रथं त्यक्त्वा हताश्वो हतसारथिः ।  
@@ -1538,6 +1809,13 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 His steeds and charioteer slain by Aṅgada (_hatāśvo hatasārathiḥ aṅgadena_), the huge-bodied Indrajit abandoned his chariot (_rathaṃ tyaktvā_) and vanished into invisibility on that very spot (_tatraivāntaradhīyata_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्वप्रसक्तस्याङ्गदेन्द्रजितोर्द्वन्द्वयुद्धस्य शेषं वक्तुमुपक्रमते – अङ्गदस्त्वित्यादिना ॥ २८ ॥
+
+तत्रैव तस्मिन्देश एव ॥ २९ ॥
 </details>
 </details>
 
@@ -1596,6 +1874,11 @@ itself.
 
 All the gods together with the sages (_sarve devāḥ saharṣibhiḥ_), as well as both Rāma and Lakṣmaṇa (_tau cobhau rāmalakṣmaṇau_), praised that feat of Vāli&#x27;s son (_tat karma vāliputrasya_), who was worthy of honor (_pūjanārhasya_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूजनार्हस्य स्तुत्यर्हस्य ॥ ३० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1642,6 +1925,16 @@ with that act of the venerable Angada the son of Vali.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 All beings knew the might of Indrajit in battle (_prabhāvaṃ sarvabhūtāni vidur indrajito yudhi_); therefore they rejoiced upon seeing that mighty one overpowered (_tatas te taṃ mahātmānaṃ dṛṣṭvā tuṣṭāḥ pradharṣitam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत इन्द्रजितो युधि प्रभावं विदुः, अतस्तेनाङ्गदेन तमिन्द्रजितं प्रधर्षितं दृष्ट्वा महात्मानं तमङ्गदं दृष्ट्वा तुष्टाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ते तानि । लिङ्गव्यत्यय आर्षः । महात्मानं महाधैर्यं । तेन अङ्गदेन । प्रधर्षितं पराजितं । दृष्ट्वा तुष्टाः ॥ ३१ – ३३ ॥
 </details>
 </details>
 
@@ -1709,6 +2002,15 @@ Then the delighted monkeys, together with Sugrīva and Vibhīṣaṇa (_sasugrī
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The Gods and saints glad voices raised, 
+And Angad for his virtue praised;
+
+And Raghu's sons bestowed the meed 
+Of honour due to valorous deed.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] इन्द्रजित् तु तदानेन निर्जितो भीमकर्मणा ।  
@@ -1759,6 +2061,18 @@ Vanquished in battle at that time by that son of Vāli of dreadful deeds (_nirji
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Compelled his shattered car to quit, 
+Rage filled the soul of Indrajit,
+
+Who brooked not, strong by Brahmá's grace 
+Defeat from one of Vánar race.
+
+In magic mist concealed from view 
+His bow the treacherous warrior drew,
+</details>
+
 <details><summary>मूलम्</summary>
 
 सोऽन्तर्धानगतः पापो रावणी रणकर्शितः ।  
@@ -1799,6 +2113,31 @@ defeated in battle by Angada the son of Vali a dreadful monkey.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having vanished into invisibility (_so &#x27;ntardhānagataḥ_), that wicked son of Rāvaṇa, galled in battle (_raṇakarśitaḥ_)—the heroic Rāvaṇi who had been granted a boon by Brahmā (_brahmadattavaro vīraḥ_)—was maddened with wrath (_krodhamūrcchitaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रवराणि श्रेष्ठानि ।  
+१० ॥ रथनेमिसमुद्भूतं रजो युध्यतां कर्णनेत्राणि रुरोध ।  
+१२ ॥ स्तनमानानां स्तनताम् । शस्तानां हिंसितानाम् ।  
+१४ ॥ शोणितानामास्रावैः कर्दमो यस्यां सा ।  
+१५ ॥ कालरात्री संहाररात्रिः ।  
+१७ ॥ उद्वृत्ते प्रलयकाले ।  
+१८ ॥ षड्भिः षडिति । प्रधानानीति शेषः ।  
+१९ ॥ ते षडुच्यन्ते—यज्ञशत्रुरिति । दुर्धर्ष इति यज्ञशत्रोर्विशेषणम् । महाकाय इति वज्रदंष्ट्रस्य । इमौ शुकसारणौ चारत्वेन प्रेषिताभ्यामन्यावेवेति बहवः । ताविति पदस्वारस्याच्चारत्वेन प्रेषितावेवेमौ राज्ञा धिक्कृतावापि राजसंनिधिं परित्यज्य युद्धे मृतावित्यन्ये ।  
+२० ॥ यतः सावशेषायुषः, अतो युद्धादपसृता अभवन् ।  
+२६ ॥ भक्षयन्नभक्षयन् ।  
+२७ ॥ अङ्गदेन हताश्वः, अतएव महायस्तो महाखेदं प्राप्त इन्द्रजित्तु तत्रैवान्तरधीयतेत्यन्वयः ।  
+३५ ॥ शर-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एतस्मिन्नित्यर्धम् ॥ ३४ ॥
+
+सर्व इत्यर्धम् ॥ ३५ – ३६ ॥
+
+अन्तर्धानगतः अन्तर्धानविद्यां प्राप्तः ॥ ३७ ॥
 </details>
 </details>
 
@@ -1862,6 +2201,11 @@ lightning.
 
 Invisible (_adṛśyaḥ_), he loosed sharp arrows gleaming like thunderbolts (_niśitān bāṇān mumocāśanivarcasaḥ_); and with terrible serpent-formed shafts (_ghorair nāgamayaiḥ śaraiḥ_), [he assailed] both Rāma and Lakṣmaṇa.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वगात्रेषु सर्वावयवेषु ॥ ३८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1872,6 +2216,12 @@ Invisible (_adṛśyaḥ_), he loosed sharp arrows gleaming like thunderbolts (_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Raghu's sons were first to feel 
+The tempest of his winged steel.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1941,6 +2291,11 @@ two brothers Rama and Lakshmana with a net work of arrows.
 
 **37:** Invisible to all beings (_adṛśyaḥ sarvabhūtānām_), that treacherous-fighting night-stalker (_kūṭayodhī niśācaraḥ_) bound the two brothers Rāma and Lakṣmaṇa with a fettering network of arrows (_babandha śarabandhena_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मायया संवृतः मायया युक्तः । अतएव अदृश्यः । कूटयोधी कपटयोधी । राघवौ रघुकुलोद्भवौ रामलक्ष्मणौ । शरबन्धेन शररूपबन्धकेन । बबन्ध । वेष्टनदंशनादिना नागमयत्वं । वेदनादिना शरमयत्वम् ॥ ३९–४०॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2009,6 +2364,15 @@ The Vānaras then beheld (_tadā prekṣanta vānarāḥ_) those two heroic tige
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then when his arrows failed to kill 
+The princes who defied him still,
+
+He bound them with the serpent noose, 
+The magic bond which none might loose.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] प्रकाशरूपस्तु यदा न शक्त-  
@@ -2067,6 +2431,11 @@ the king of demons with his perverse mind, had recourse to magic in order to mak
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 When that wicked son of the _rākṣasa_ king (_rākṣasarājaputraḥ_) was unable to overpower those two in visible form (_prakāśarūpas tu yadā na śaktas tau bādhitum_), he resorted to employing illusion (_māyāṃ prayoktuṃ samupājagāma_) and bound those two princes (_babandha tau rājasutau durātmā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मायाप्रयोगः किमर्थस्तत्राह-प्रकाशेति ॥ समुपाजगाम उपचक्रमे । बबन्ध च । महात्मा महाबुद्धिः ॥ ४१ ॥
 </details>
 </details>
 

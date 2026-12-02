@@ -48,6 +48,11 @@ Eager to hear another wondrous tale from Rāma, Lakṣmaṇa listens as his brot
 
 “Thus have I related to you the full account of Nṛga’s curse (_nṛga-śāpasya vistaro ’bhihito mayā_); if you have earnest faith to hear (_yady asti śravaṇe śraddhā_), listen now to another tale on this matter (_śṛṇuṣvehāparāṃ kathām_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इह राजापराधविषये ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -206,6 +211,11 @@ Thus urged by Lakṣmaṇa, Rāma, the delight of the Ikṣvākus (_ikṣvāku-n
 
 “Aptly bestowed was the city’s name, famed as Vaijayanta (_purasya sukṛtaṃ nāma vaijayantam iti śrutam_), wherein the greatly renowned royal sage Nimi made his residence (_niveśaṃ yatra rājarṣir nimiś cakre mahāyaśāḥ_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वैजयन्तं इन्द्रप्रासादं । सादृश्यात्तद्व्यपदेशः ॥ ६-९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -313,6 +323,11 @@ Resolving to perform a prolonged satra sacrifice to delight his father Ikṣvāk
 
 “But Vasiṣṭha spoke thus to Nimi, foremost of royal sages: ‘I have already been chosen beforehand by Indra (_vṛto ’haṃ pūrvam indreṇa_); await the interval (_antaraṃ pratipālaya_)!’
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रतिपालय प्रतीक्षस्व । प्रतीक्ष त्वं तदन्तरमिति च पाठः । तदनन्तरं त्वां याजयिष्य इति शेषः ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -343,6 +358,11 @@ Resolving to perform a prolonged satra sacrifice to delight his father Ikṣvāk
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Immediately thereafter, the great brahmin Gautama filled that priestly place (_anantaraṃ mahāvipro gautamaḥ pratyapūrayat_), while the greatly resplendent Vasiṣṭha proceeded to perform Indra’s sacrifice (_indrayajñam athākarot_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गौतमः प्रत्यपूरयत् । वसिष्ठकर्तव्यं हौत्रमिति शेषः ॥ ११ ॥
 </details>
 </details>
 
@@ -624,6 +644,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Therefore, O brahmin sage, your exceedingly radiant body as well (_tavāpi brahmarṣe ... dehaḥ surucira-prakhyaḥ_) shall be rendered bereft of consciousness (_cetanena vinā kṛtaḥ bhaviṣyati_)—of this there is no doubt!’
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चेतनेन विना कृत इति । मृत इत्यर्थः । सुरुचिरप्रख्यः सुरुचिरकान्तिः ॥ २०-२१ ॥
 </details>
 </details>
 

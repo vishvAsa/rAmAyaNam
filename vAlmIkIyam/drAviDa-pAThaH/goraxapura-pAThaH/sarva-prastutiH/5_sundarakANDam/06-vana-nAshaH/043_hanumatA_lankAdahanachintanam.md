@@ -67,6 +67,39 @@ _________________
 
 Then, having slain the Kiṅkaras, Hanūmān fell into reflection (_dhyānam āsthitaḥ_): “The grove has been shattered by me, [yet] the sanctuary-palace (_caitya-prāsādaḥ_) has not been destroyed.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्कारः । कूटसदृशाग्र आयुधविशेषः ।  
+२६ ॥ अवस्थितं युद्धाय संनद्धम् ।  
+२७ ॥ काञ्चनाङ्गदैः काञ्चनपट्टबन्धैः ।  
+२९ ॥ क्षितावाविध्य । लाङ्गूलमिति स्वभावोक्तिरलंकारः ।  
+३१ ॥ अनुनादिना प्रतिध्वनिमता ।  
+३२ ॥ जयति सर्वोत्कर्षेण वर्तते ।  
+३४ ॥ प्रतिबलं प्रतिस्पर्धार्हबलवत् ।  
+३९ ॥ मिषतामित्यनादरे षष्ठी ।  
+३६ ॥ संनादशब्देनास्फोटशब्दजप्रतिध्वनिना सिंहनादेन च ।  
+३७ ॥ स्वामिनो रामस्य संदेशेन नामग्रहणेन कस्यायं भट इति संदेहरहिताः । किं च स्वामिसंदेशेन रावणाज्ञयातिघोरेणाप्यनेन योद्धव्यमेवेति निश्चयात्पक्षान्तरशङ्कारहिताः प्रहरणैरायुधैरभिपेतः । प्राहरन्नित्यर्थः ।  
+३८ ॥ तोरणाश्रितं तोरणसमीपे स्थापितम् ।  
+३९ ॥ स प्रसिद्धो विनतासुतः पन्नगमादायेव स हनूमांस्तं परिघमादायेति योजना ।  
+४० ॥ परिगृह्य । परिघमिति शेषः ।  
+४२ ॥ कतिचिद्गतावशेषा द्वित्राः ।  
+४३ ॥ प्रहस्तपुत्रो जम्बुमाली ।  
+४४ ॥ इति श्रीरामाभिरामे श्रीरामये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्डे द्विचत्वारिंशः सर्गः ।  
+४२ ॥ अथ रावणसंदिष्टसेनान्तरागमनात्पूर्वं तूष्णीं स्थित्वा न किंचित्प्रयोजनमिति विचार्य प्रासादभङ्गादि चि-  
+एवं प्रमदवनवत् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+किंकराभिधराक्षसविध्वंसानन्तरकालिकं हनुमद्वृत्तान्तमाह तत इत्यादिभिः ।  
+किंकरान् हत्वा ध्यानं विचारमास्थितः । विचाराकारमाह मया वनं भग्नं  
+चैत्यप्रासादः राक्षसकुलदेवताधिष्ठानीभूतप्रासादविशेषः न विनाशितः तस्मात्  
+बलं स्वपराक्रमं दर्शयन् सन् इमं प्रासादमपि विध्वंसयामि इति अनेन प्रकारेण  
+मनसा संचिन्त्य अवर्ततेति शेषः । श्लोकद्वयमेकान्वयि ॥ ५।४३।१,२ ॥
+
+चैत्येति । हनूमानुत्प्लुत्य मेरुशृङ्गमिवोन्नतं चैत्यप्रासादमारुरोह
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -78,6 +111,15 @@ Then, having slain the Kiṅkaras, Hanūmān fell into reflection (_dhyānam ās
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Wind-God's son a temple scaled 
+Which, by his fury unassailed,
+
+High as the hill of Meru, stood 
+Amid the ruins of the wood;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -136,6 +178,35 @@ as a mountain-top of Meru.
 
 **3:** —leaped up and ascended (_utplutya āruroha_) the sanctuary-palace, which towered like a peak of Mount Meru (_meru-śṛṅgam ivonnatam_)—he, Hanūmān, foremost of monkeys, son of the Wind-god.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रासादमुत्प्लुत्यारुरोह ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वनमित्यादि । ध्वंसनफलमाह दर्शयन् बलमिति । बलदर्शनार्थमित्यर्थः ।  
+चैत्यप्रासादः रक्षःकुलदेवताप्रासादः ॥ २-१५ ॥
+
+ध्वंसनप्रकारमाह-चैत्येति । चैत्यं देवायतनम्, तद्रूपः प्रासादः चैत्यप्रासादः तम् । आप्लुत्य तोरणाल्लङ्घयित्वा । हरिश्रेष्ठो हनुमान् मारुतात्मज इत्यस्योत्तरश्लोकेनान्वयः । हरियूथपत्वेऽप्यहरि र्भविष्यतीति तन्निवृत्त्यर्थं हरिश्रेष्ठ इत्युक्तम् । प्रतिसूर्यः द्वितीयसूर्य इत्यर्थः । अनेन सूर्योदयरूपूचितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वनमित्यादि । ध्वंसनफलमाह दर्शयन् बलमिति । बलदर्शनार्थमित्यर्थः
+
+ध्वंसनप्रकारमाह चैत्येति । चैत्यं देवायतनम्, तद्रूपः प्रासादः  
+चैत्यप्रसादः तम् । आप्लुत्य तोरणाल्लङ्घयित्वा । हरिश्रेष्ठो हनुमान्  
+मारुतात्मज इत्यस्योत्तश्लोकेनान्वयः । हरियूथपत्वेप्यहरिर्भविष्यतीति  
+तद्व्यावृत्त्यर्थं हरिश्रेष्ठ इत्युक्तम् । प्रतिसूर्यः द्वितीयसूर्य  
+इत्यर्थः । अनेन सूर्योदयस्सूचितः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथ रावणसन्दिष्टसेनान्तरागमनात्पूर्वं तूष्णीं स्थित्वा न किञ्चित् प्रयोजनमिति विचार्य प्रासादभङ्गादि चिकीर्षति तत इति । ध्यानमास्थित इति पाठः । ध्यानं विचारः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -182,6 +253,11 @@ lofty palatial mansion similar to a mountain shone like a second rising sun.
 
 Having ascended that mountain-like palace, that leader of the monkey troop (_hari-yūthapaḥ_), of exceedingly great splendor, shone like a second sun (_pratisūrya iva_) risen in the sky.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आरुह्येति । प्रासादमारुह्य उदितः प्रतिसूर्य इव हरियूथपो बभौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -216,6 +292,27 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having violently assailed (_sampradhṛṣya_) that unassailable, lofty sanctuary-palace, Hanūmān, blazing with glory (_prajvalaṃl lakṣmyā_), became like Mount Pāriyātra.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संप्रधृष्य भङ्क्त्वा । पारियात्रः पर्वतविशेषः । औन्नत्यं साधारणो धर्मः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+संप्रधृष्येति । संप्रधृष्य आक्रम्य । अथ रावणसन्दिष्टसेनान्तरागमनात्पूर्वं तूष्णीं स्थित्वा न किंचित् प्रयोजनमिति विचार्य प्रासादभञ्जादि चिकीर्षति-तत इति । ध्यानं विचारः । ध्यानमास्थित इति पाठः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+चैत्यप्रासादः रक्षःकुलदेवताप्रासादः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समिति । चैत्यप्रासादं संप्रधृष्य पराभवं प्रापय्य लक्ष्म्या  
+स्वविजयसंपत्त्या प्रज्वलन् हनूमान् पारियात्रोपमकुलाचलसदृशः अभवत्
 </details>
 </details>
 
@@ -284,6 +381,17 @@ arms strongly, filling the City of Lanka with sound.
 
 Assuming a colossal body through his supernatural power (_prabhāvāt_), the son of the Wind-god boldly slapped [his tail] (_dhṛṣṭam āsphoṭayāmāsa_), filling Laṅkā with the sound.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धृष्टं निर्भयम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । प्रभावात् स्वमहिमातिशयात् महाकायो भूत्वा शब्देन लङ्कां पूरयन्  
+सन् धृष्टं यथा भवति तथा आस्फोटयामास चैत्यं प्रासादं विदारयामास
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -344,6 +452,17 @@ protecting the sanctuary unconsciously fell down.
 
 By that mighty, ear-splitting sound of his slapping (_mahatā śrotra-ghātinā āsphoṭita-śabdena_), birds fell down there, and the guards of the sanctuary (_caitya-pālāḥ_) were stupefied (_mohitāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विहंगाश्चैत्यपालाश्च मोहिताः पेतुः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । श्रोत्रघातिना तस्य प्रासादस्य स्फोटितशब्देन विमोहिता  
+विहङ्गमाश्चैत्यपालाश्च पेतुः पृथिव्यामिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -359,6 +478,15 @@ By that mighty, ear-splitting sound of his slapping (_mahatā śrotra-ghātinā 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And in his fury thundered out 
+Again his haughty battle-shout:
+
+'I am the slave of Kosal's King 
+Whose wondrous deeds the minstrels sing.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -498,6 +626,12 @@ and creating a terror to the demons.
 
 Having spoken thus, the colossal leader of the monkey troop, standing upon the sanctuary (_caityasthaḥ_), roared with a terrifying thunder (_bhīma-nirhrādaḥ_), generating fear in the Rākṣasas.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अस्त्रविदिति । अस्त्रवित् रामादिर्जयताम् इत्याद्येवमुक्त्वा चैत्यस्थः  
+हनूमान् रक्षसां भयं जनयन् सन् ननाद । श्लोकपञ्चकमेकान्वयि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -515,6 +649,12 @@ Roused by Hanūmān's roar, a hundred giant sanctuary guards surround him like a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Forth hurried, by that shout alarmed, 
+The warders of the temple armed
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -565,6 +705,17 @@ those weapons.
 
 Because of that mighty roar (_tena nādena mahatā_), a hundred guards of the sanctuary (_caitya-pālāḥ śatam_) came forth, seizing various missiles, lances, swords, and battle-axes (_paraśvadhān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शतं ययुः । अनेके इत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेनेति । तेन शब्देन हेतुना विविधान् अस्त्रादीन् गृहीत्वा विसृजन्तः सन्तः  
+महाकायाः शतं चैत्यपाला ययुः मारुतिं पर्यवारयँश्च । सार्द्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -575,6 +726,15 @@ Because of that mighty roar (_tena nādena mahatā_), a hundred guards of the sa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With every weapon haste supplied, 
+And closed him in on every side,
+
+With bands that strove to pierce and strike 
+With shaft and axe and club and pike.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -594,6 +754,12 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hurling [their weapons], those colossal demons surrounded Māruti (_mārutiṃ paryavārayan_); with variegated maces (_gadābhir vicitrābhiḥ_) and iron clubs banded with gold (_parighaiḥ kāñcanāṅgadaiḥ_)—
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । काञ्चनाङ्गदैः काञ्चनपट्टावृत्तैः परिघैः वानरश्रेष्ठम् आजध्नुः ।  
+अर्धद्वयमेकान्वयि
 </details>
 </details>
 
@@ -645,6 +811,17 @@ extensive whirlpool in the waters of River Ganga.
 
 —and with arrows gleaming like the sun, they assailed the foremost of Vānaras, like a vast, mighty whirlpool (_āvartam iva vipulo mahān_) of the waters of the Gaṅgā.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिक्षिप्येत्यंशे तोयस्यावर्त इवेति दृष्टान्तः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आवर्त इति । गङ्गायाः तोयस्य महान् आवर्त इव विपुलो रक्षसां गणः  
+हरिश्रेष्ठं परिक्षिप्य गदादिभिः संताड्य बभौ
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -665,6 +842,21 @@ Whirling the hundred-edged pillar until friction ignites the sanctuary-palace in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then from its base the Vánar tore 
+A pillar with the weight it bore.
+
+Against the wall the mass he dashed, 
+And forth the flames in answer flashed,
+
+That wildly ran o'er roofs and wall 
+In hungry rage consuming all.
+
+He whirled the pillar round his head 
+And struck a hundred giants dead.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -715,6 +907,63 @@ then speedily whirled it around.
 **17:** Having violently uprooted with speed (_utpāṭayitvā vegena_) a massive, gold-adorned pillar of that palace (_prāsādasya stambhaṃ hema-pariṣkṛtam_), the mighty Hanūmān, son of the Wind-god—
 
 **18:** Then that mighty one whirled (_bhrāmayāmāsa_) that hundred-edged [pillar] (_śata-dhāram_); and thereupon fire sprang forth (_agniḥ samabhavat_), and the palace too was burned (_prāsādaś cāpy adahyata_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महान्मारुतात्मज इत्यन्वयः ।
+
+उत्पाटयित्वा तं शतधारं स्तम्भं भ्रामयामास । तत्र च भ्राम्यमाणे स्तम्भान्तरेण घर्षणवशादग्निः समभवत्तेन प्रासादश्चाप्यदह्यत ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ततः स किङ्करानित्यादि ।
+
+महान्तस्य महाग्रस्य, अत्युन्नत शिखरस्येत्यर्थः । महार्ह्यस्य इति च पाठः ।
+
+रामानु०—प्रासादस्येति । महान्तस्य महाग्रस्य, अत्युन्नतशिखरस्येत्यर्थः । महार्हस्येति वा पाठः ।  
+तत्रेति । अग्निः समभवत्, भ्रामितस्तम्भैः स्तम्भान्तरसङ्घट्टनादिति भावः ॥ १८-१९ ॥ वातात्मजः पवनात्मजः । भीमरूपं समास्थितः आस्थितवान् ।  
+तत्र भ्रामित स्तम्भैः स्तम्भान्तरसङ्घट्टनेन अग्निरभूदित्यर्थः ।
+
+पारियात्रो नाम कुलपर्वतः ॥ ५-११ ॥ चैत्यस्थान् चैत्यपालान् ॥ १२-१६ ॥ प्रासादस्येति । पवनात्मजः भ्रामयामासेत्यन्वयः । शतधारं धारा कोटिः । वज्रवत् स्थितमित्यर्थः, यद्वा शतधा अरमिति छेदः । अरं शीघ्रम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रासादस्येति । पवनात्मजः भ्रामयामासेत्यन्वयः । शतधारं धारा कोटिः ।  
+वज्रवत् स्थितमित्यर्थः, यद्वा शतधा अरमिति च्छेदः । अरं शीघ्रम्
+
+तत्र चाग्निः समभवत् प्रासादश्चाप्यदह्यत
+
+तत्रेति । अग्निः समभवत्, भ्रामितस्तम्भैः स्तम्भान्तरसङ्घट्टनादिति भावः
+
+इति श्रीगोविन्दराजविचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने त्रिचत्वारिंशः सर्गः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वातात्मजः पवनात्मजः । भीमरूपं समास्थितः आस्थितवान्
+
+महान्तस्य महाग्रस्य, अत्युन्नतशिखरस्येत्यर्थः । महार्हस्य इति च पाठः
+
+तत्र भ्रामितस्तम्भैः स्तम्भान्तरसङ्घट्टनेन अग्निरभूदित्यर्थः ॥ ५।४३।१८,१९ ॥
+
+राक्षसहृदयानि विदारयितुमाह मादृशानामित्यादि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । तातो ऽनन्तरं वातात्मजः क्रुद्धो ऽभवदिति शेषः । अर्धं पृथक्
+
+प्रासादस्येति । महान् हनूमान् शतधारं तं प्रसिद्धं प्रासादस्य स्तम्भं  
+वेगेन उत्पाटयित्वा उत्पाट्य भ्रामयामास । तत्र तस्मिन् अग्निः समभवत् । अत  
+एव प्रासादो ऽदह्यत । श्लोकद्वयमेकान्वयि ॥ ५।४३।१७,१८ ॥
+
+दह्यमान इति । स हनूमान् प्रासादं दह्यमानं दृष्ट्वा वज्रेण असुरान् इन्द्र  
+इव राक्षसशतं हत्वा अन्तरिक्षस्थितः सन् इदमब्रवीत् । सार्द्धश्लोक  
+एकान्वयी
 </details>
 </details>
 
@@ -772,6 +1021,13 @@ demons with his thunderbolt and gloriously staying in the sky, spoke (the follow
 
 Then, beholding the palace burning (_dahyamānaṃ prāsādam_), that leader of the monkey troop, having slain the hundred Rākṣasas (_rākṣasa-śataṃ hatvā_) as Indra slays the Asuras with his thunderbolt—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततः सराक्षसशतं हत्वा दह्यमानं प्रासादं दृष्ट्वा चान्तरिक्षे स्थित इदं वचोऽब्रवीत् ।
+
+एतदुक्तिप्रयोजनं च राक्षसहृदयपीडा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -781,6 +1037,12 @@ Then, beholding the palace burning (_dahyamānaṃ prāsādam_), that leader of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then high upheld on air he rose 
+And called in thunder to his foes:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -797,6 +1059,16 @@ Then, beholding the palace burning (_dahyamānaṃ prāsādam_), that leader of 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —stationed in the sky (_antarikṣa-sthitaḥ_), glorious, spoke these words: “Thousands of high-souled ones like me (_mādṛśānāṃ sahasrāṇi_) have been sent forth (_visṛṣṭāni_)—
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह मादृशानामित्यादिभिः । मादृशानां वानरेन्द्राणां सहस्राणि  
+विसृष्टानि सुग्रीवेण प्रेषितानि सन्तीति शेषः । अत एव अन्ये अस्मद्भिन्नाः  
+वसुधामटन्ति वयं च अटामः । सार्धश्लोक एकान्वयी ॥ ५।४३।२०,२१ ॥
+
+दशेति । केचिद्दशनागबलाः सन्तीति शेषः । केचित् नागसहस्रस्य  
+तुल्यबलविक्रमाः बभूवुः
 </details>
 </details>
 
@@ -816,6 +1088,18 @@ Declaring that Vānara warriors possessing the strength of ten to a thousand ele
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'A thousand Vánar chiefs like me 
+Roam at their will o'er land and sea,
+
+Terrific might we all possess: 
+Our stormy speed is limitless.
+
+And all, unconquered in the fray, 
+Our king Sugríva's word obey.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -922,6 +1206,24 @@ wind. Some other army-chiefs of monkeys even cannot be measured."
 
 “Some possess the strength of a flood-host (_ogha-balāḥ_), some rival the force of the wind (_vāyu-balopamāḥ_), and some leaders of monkey troops there possess immeasurable strength (_aprameya-balāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ओघबला ओघसंख्यातगजबलाः ।
+
+कीर्षति—तत इति । ध्यानं विचारः । चैत्यप्रासादो रक्षःकुलदेवताप्रासादः ।  
+इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्डे त्रिचत्वारिंशः सर्गः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सन्ति चेति । ओघबलाः ओघसङ्ख्यातगजबलाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सन्तीति । केचिदोघबलाः ओघसंख्याकगजबलसदृशबलवन्तः सन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -960,6 +1262,12 @@ _________________
 
 “Surrounded by such monkeys (_īdṛgvidhais tu haribhiḥ_) whose weapons are their teeth and claws (_danta-nakhāyudhaiḥ_)—by hundreds, by hundreds of thousands, by tens of millions (_koṭibhiḥ_), and by tens of thousands (_ayutair api_)—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ईदृगिति । इदृग्विधैः शतादिसंख्याकैः हरिभिः सह वो युष्माकं निषूदनः  
+सुग्रीवः आगमिष्यति । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -969,6 +1277,18 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Backed by his bravest myriads, he 
+Our warrior lord will cross the sea,
+
+Then Lanká's lofty towers, and all 
+Your hosts and Rávan's self shall fall.
+
+None shall be left unslaughtered; none 
+Who braves the wrath of Raghu's son.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1041,6 +1361,16 @@ Neither you, nor even Ravana will survive."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “—Sugrīva will come, the destroyer of all of you (_sarveṣāṃ vo niṣūdanaḥ_)! Neither this city of Laṅkā, nor you, nor Rāvaṇa shall exist (_neyam asti purī laṅkā na yūyaṃ na ca rāvaṇaḥ_), since enmity has been bound by him with the high-souled hero of the Ikṣvākus!”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । इक्ष्वाकुवीरेण महात्मना यस्येदं वैरं बद्धं प्रवृद्धं तस्य इयं  
+पुरी लङ्का नास्ति नङ्क्ष्यतीत्यर्थः । यूयं न रावणश्च न ।  
+अर्धद्वयमेकान्वयि
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ सुन्दरकाण्डे  
+त्रिचत्वारिंशः सर्गः
 </details>
 </details>
 

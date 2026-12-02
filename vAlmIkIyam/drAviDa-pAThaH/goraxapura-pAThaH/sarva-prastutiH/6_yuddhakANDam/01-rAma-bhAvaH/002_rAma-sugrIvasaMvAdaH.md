@@ -81,6 +81,11 @@ grief, to Rama the son of Dasaratha who felt miserable with anguish.
 
 Then the illustrious Sugrīva (_śrīmān sugrīvaḥ_) spoke a grief-dispelling speech (_vacanaṃ śoka-nāśanam_) to that Rāma, son of Daśaratha, who was sorely afflicted by sorrow (_śoka-paridyūnam_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं शोकसंभ्रान्तं राममवलोक्य समदुःखतया सच्छोकमसहमानः सुग्रीव ः आपद्युन्मार्गगमने कार्यकालात्ययेषु च । अपृष्टोपि हितान्वेषी ब्रूयात्कल्याणभाषितं इति नीतिशास्त्रमनुस्मरन् शोकनिवारकंवचनमुवाचेत्याह- तंत्विति ॥ तुशब्दः पूर्वस्माद्वैलक्षण्यपरः । तंतुशोकपरिद्यूनं रामः प्रीतिसमायुक्त इति प्रीतियुक्तत्वदशायामेव शोकपरिद्यूनं शोकपरितप्तं । दशरथात्मजं महाराजपुत्रत्वेनशोकलेशानर्हं । रामं । श्रीमान् शुचिता त्यागिता शौर्यं समानसुखदुःखता । अनुरागश्च दाक्षिण्यं सत्यता च सुहृद्गुणाः इति कामन्दकोक्तरीत्या मित्रगुणसंपन्न इत्यर्थः । शोकनाशनं रामहृदयान्तर्गतशोफनिवर्तनक्षमं । वचनमुवाच ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -208,6 +213,16 @@ _____________
 
 In 6.2.23, **Govindarāja** notes that even without a bridge, by some expedient (कथंचित् केनाप्युपायेन) the sea is as good as crossed; he also explains the variant vocative समितिनन्दन from समिति (‘battle’, युद्धोत्सुक). Concluding in 6.2.24, Śivasahāya and Govindarāja point out the twofold sign of victory: external good omens such as the throbbing of the right eye (निमित्तानि शुभशकुनान् नेत्रस्फुरणादीनि) and the inward exhilaration of the heart (मनःसंप्रहर्षश्च कार्यसिद्धिनिमित्तम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्राकृतो यथा तप्यति तथा त्वया किं तप्यत इत्यन्वयः । एवं संततः कृतघ्नो यथा सौहृदं त्यजति तथा त्वं संतापं त्यज ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्राकृतः क्षुद्रः । मैवं भूः प्राकृत इव मा भूः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -262,6 +277,16 @@ scope for your grief Oh, Rama!"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Indeed, I see no ground for your anguish (_saṃtāpasya ca te sthānaṃ na hi paśyāmi_), O Rāghava, now that tidings of her have been obtained (_pravṛttāv upalabdhāyām_) and the abode of the foe is known (_jñāte ca nilaye ripoḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्थानं निमित्तम् । प्रवृत्तौ जीवने ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निमित्ताभावमुपपादयति – संतापस्यचेति ॥ चोवधारणे । संतापस्य स्थानमेव । निमित्तमेव । नपश्यामि । एतावत्पर्यन्तं सीतानुपलम्भनरूपं निमित्तमासीत् इदानीं तु नास्तीत्यर्थः । स्थानं अवकाशः । अवकाशे स्थितौ स्थानं इत्यमरः । प्रवृत्तौ सीतावृत्तान्ते । वार्ता प्रवृत्तिर्वृत्तान्तः इत्यमरः ॥ ३ ॥
 </details>
 </details>
 
@@ -321,6 +346,16 @@ ideas which spoil the purpose.
 
 “You are wise (_matimān_), versed in the scriptures (_śāstravit_), discerning (_prājñaḥ_), and learned (_paṇḍitaś cāsi_), O Rāghava; abandon this vulgar mindset (_prākṛtāṃ buddhim_) that ruins one&#x27;s purpose, just as a self-mastered yogin (_kṛtātmeva_) abandons [thoughts] that mar the supreme goal (_artha-dūṣiṇīm_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शास्त्रविन्नीत्यादिशास्त्रज्ञः । मतिमान्भाव्यर्थज्ञानयोग्यबुद्धिः । प्राज्ञो विचारकुशलः । पण्डितो विचारपूर्वं सिद्धान्तप्रतिष्ठापनसमर्थः । स त्वमिमां प्राकृतां मत्यादिरहितप्राकृतजनोचितां बुद्धिं दीनबुद्धिं त्यज । कृतात्मा योगी यथार्थस्य स्वेष्टस्य योग्यस्य दूषिणीं दूषिकां कामादिविषयां बुद्धिं त्यजति तद्वत्त्वं त्यजेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्वद्गुणपर्यालोचनायामपि न शोकावकाश इत्याह –मतिमानित्यादिना ॥ मतिमान् आगामिगोचरज्ञानवान् । शास्त्रवित् नीतिशास्त्रज्ञः । प्रज्ञास्यास्तीति प्राज्ञः । प्रज्ञाविभ्यश्च इत्यण्प्रत्ययः । ऊहापोहज्ञ इत्यर्थः । पण्डा निर्णयात्मकं ज्ञानं सास्य संजातेति पण्डितः । परिच्छेत्तेत्यर्थः । पापिकां पापयुक्तां । अनुत्साहकारिणीमितियावत् । इमां बुद्धिं त्यज । कृतात्मा योगी । अर्थदूषणीं मोक्षरूपपुरुषार्थनिवर्तिकां बुद्धिमिव ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -373,6 +408,16 @@ crocodiles. We shall destroy your enemy."
 
 “Having crossed the ocean (_samudraṃ laṅghayitvā_) teeming with giant crocodiles (_mahā-nakra-samākulam_), we shall scale and storm Laṅkā (_laṅkām ārohayiṣyāmaḥ_) and slay your enemy (_haniṣyāmaś ca te ripum_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समुद्रलङ्घनेऽपि चिन्ता न कार्येत्याह-समुद्रमिति । वक्ष्यमाणोपायेनेति शेषः । आरोहयिष्याम आरोक्ष्यामः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नापि सागरदुस्तरत्वं संतापनिमित्तमित्याह – समुद्रमिति ॥ न क्रमन्त इति नक्राः गजग्राहिमत्स्याः । महानक्रसमाकीर्णमपि समुद्रं लङ्घयित्वा लङ्कामारोहयिष्यामः । सेनामिति शेषः । ते रिपुं रावणं । हनिष्यामश्च । समुद्रलङ्घनलङ्कारोहणशत्रुवधार्थं न संतापः कार्य इत्यर्थः ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -418,6 +463,16 @@ disturbed with grief. Such a person gets into troubles too."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For a man who is spiritless (_nirutsāhasya_), dejected (_dīnasya_), and whose mind is bewildered by grief (_śoka-paryākulātmanaḥ_), all undertakings sink into ruin (_sarvārthā vyavasīdanti_), and he falls into calamity (_vyasanaṃ cādhigacchati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निरुत्साहत्वादिगुणको व्यसनदुःखपरम्परामधिगच्छति प्राप्नोति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं कारणाभावाच्छोकस्य नावकाश इत्युक्तं । सत्यपि कारणे स त्याज्य इत्याह – निरुत्साहस्येति शोकपर्याकुलामनः शोकव्याकुलमनसः । अतएव निरुत्साहस्य । सर्वार्थाः सर्वप्रयोजनानि । व्यवसीदन्ति नश्यन्ति । सः शोकं व्यसनं चाप्नोति । शोकादनुत्साहः । अनुत्साहाद्दैन्यं । दैन्यादर्थनाशः । अर्थनाशाच्चापत्प्राप्यत इत्यर्थः । तस्माच्छोकस्त्याज्य इति भावः ॥ ६ ॥
 </details>
 </details>
 
@@ -482,6 +537,18 @@ too is sound."
 
 “These monkey troop-leaders (_hari-yūthapāḥ_) are valiant and thoroughly capable (_śūrāḥ samarthāś ca sarvataḥ_); for the sake of what is dear to you (_tvat-priyārtham_), they are filled with eager resolve (_kṛtotsāhāḥ_) even to enter blazing fire (_praveṣṭum api pāvakam_). By their exultation I know this (_eṣāṃ harṣeṇa jānāmi_), and my conviction too is firm (_tarkaś cāpi dṛḍho mama_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु किं बलादस्माकमुत्साहः स्यात्तदाह-इमे इति । सर्वतः समर्था इत्यन्वयः । मत्प्रियार्थमिमे कृतोत्साहा इति कथं ज्ञातं तत्राहएषामिति । हर्षेण समुद्रतरणरावणप्रसङ्गे जायमानेन । तत्कार्यमुखविकासादिनानुमितेनेत्यर्थः । ममापि दृढस्तर्कः । समुद्रतरणरावणहननादिविषयो दृढनिश्चय इत्यर्थः । तत्सर्वं ममेष्टकरमिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नापि सहायानुपपत्तिश्शोकनिमित्तमित्याह- इम इति शूराः पराक्रमशालिनः । समर्थाः उपाय कुशलाः । नः अस्माकं संबन्धिनः । सर्वे इमे हरियूथपाः त्वप्रियार्थं पावकमपि प्रवेष्टुं कृतोत्साहाः । किमुतान्यत्कर्तुमिति भावः ॥ ७ ॥
+
+कुत एषामुत्साह स्त्वयावगत इत्याह – एषामिति अर्धमेकं वाक्यम् ॥ एषां यूथपानां । हर्षेण मुखप्रसादानुमानेन जानामि । एषां उत्साह मितिशेषः । अस्मिन् उत्साहे । मम दृढः अप्रशिथिलः । तर्कश्चास्ति ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -534,6 +601,16 @@ destroying by an attack the enemy Ravana of sinful deeds."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “You ought to act in such a way (_tathā tvaṃ kartum arhasi_) that, having slain the wicked-deeded enemy Rāvaṇa (_ripuṃ rāvaṇaṃ pāpa-karmāṇam_), I may bring back Sītā by valor (_vikrameṇa samāneṣye sītām_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदेवम्, अतो यथा रिपुं हत्वा सीतां विक्रमेण समानेष्ये तथा तदुचितमुत्साहं त्वं कर्तुमर्हसीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+फलितमाहविक्रमेणेति ॥ पापकर्माणं सीताहरणरूपपापकर्मयुक्तं । ते रिपुं रावणं हत्वा सीतां विक्रमेण यथा समानेष्ये तथा त्वमुत्साहं कर्तुमर्हसि ॥ ९ ॥
 </details>
 </details>
 
@@ -588,6 +665,16 @@ reach that city of the king of ogres."
 
 “Act in such a manner, O Rāghava (_tathā tvaṃ kuru rāghava_), that a causeway may be bound here (_setur atra yathā badhyet_) and that we may behold that citadel (_yathā paśyema tāṃ purīm_) of that king of the Rākṣasas.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं मया कार्यं तत्राह-सेतुरिति । अत्र समुद्रे । यथा तस्य राक्षसराजस्य तां पुरीं पश्येम तथा त्वं कुरु । दिव्यास्त्रालम्बनेनेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तथा त्वं कर्तुमर्हसीत्युक्तं विशिनष्टि – सेतुरिति ॥ अत्र समुद्रे । सेतुर्यथा बध्येत यथा तां पुरीं पश्येम तथा त्वं कुरु । तथोपायं चिन्तयेत्यर्थः ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -640,6 +727,16 @@ that city of Lanka standing on a peak of the Trikuta Mountain."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For once you have beheld that citadel of Laṅkā (_dṛṣṭvā tāṃ hi purīṃ laṅkām_) perched upon the peak of Trikūṭa (_trikūṭa-śikhare sthitām_), know Rāvaṇa to be slain in battle (_hataṃ ca rāvaṇaṃ yuddhe_) from the very sight of him (_darśanād avadhāraya_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्रिकूटशिखरस्थां तां लङ्कां दृष्ट्वा दर्शनात्तद्दर्शनसमनन्तरमेव युद्धे रावणं हतं जानीहि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दर्शनमात्रेण किं सेत्स्यति तत्राह – दृष्ट्वेति ॥ तां पुरीं दृष्ट्वा दर्शनादेव हेतोः रावणं हतमवधारय ॥ ११ ॥
 </details>
 </details>
 
@@ -731,6 +828,20 @@ _________________
 
 “The very moment a causeway is bound across the ocean right up to the vicinity of Laṅkā (_yāval laṅkā-samīpataḥ_), consider my entire army to have crossed over (_sarvaṃ tīrṇaṃ ca me sainyam_) and victory to be won (_jitam ity upadhāraya_); for these monkeys are heroes in battle who can assume any form at will (_kāma-rūpiṇaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सेतुबन्धं विना प्रकारान्तरं लङ्काप्राप्तौ नास्ति सोऽपि कृत एवेति निश्चिन्वित्याह-अबद्ध्वेति ।
+
+लङ्कासमीपतस्तत्समीपं यावत्सेतुबन्धः कृत एव सर्वं सैन्यं तीर्णमेवास्माभिर्जितं चेत्युपधारय निश्चिनु । तथानिश्चये हेतुमाह-तथा हीति । हि यतस्तादृशशौर्यवन्तो हरय इमे दृश्यन्ते, यतस्ते कामरूपिणः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सेतुर्बध्य इति कोयं निर्बन्ध इत्याशङ्क्या (वश्यकत्व) न्यथा अशक्यत्वमन्वयव्यतिरेकाभ्यामाह – अबद्धेत्यादिश्लोकद्वयेन ॥ अबद्ध्वा सागर इत्यादि स्पष्टं । लङ्कासमीपतः लङ्कासमीपे । यावत् यावत्काले । सेतुर्बद्धो भवति तावकाले । सर्व सैन्यं तीर्णं जितं चेत्युपधारय । कर्तरि निष्ठाः ॥ १२ – १३ ॥
+
+तरणमात्रेण जयित्वे हेतुमाह – इमे हीति ॥ १४॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -789,6 +900,16 @@ indeed valiant in battle."
 
 “Therefore, enough of this faltering mindset (_tad alaṃ viklavāṃ buddhim_), O king, which destroys all enterprises (_sarvārtha-nāśinīm_)! For in this world, grief saps the valor of a man (_śokaḥ śauryāpakarṣaṇaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्तस्माद्विक्लवां सर्वार्थनाशिनीं बुद्धिमवलम्ब्यालम् । हि यतः शौर्यापकर्षणस्तन्नाशकः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपसंहरति — तदिति ॥ तत् उक्तरीत्या शोकनिमित्तासंभवात् । विक्लबा शोकपरवशा । अतएव सर्वार्थनाशिनी बुद्धि ः अलं मा । भूत् । अलं भूषणपर्याप्तिशक्तिवारणवाचकं इत्यमरः । तत्र हेतुमाह – पुरुषस्येति । शौर्यापकर्षणः शौर्यनाशनः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -841,6 +962,17 @@ grief in this world diminishes the might of a man, Oh king!"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Rather, let that heroic pride (_śauṭīryam avalambyatām_) which ought to be practiced by a man (_yat tu kāryaṃ manuṣyeṇa_) be resorted to; when acted upon swiftly (_satvaram_), it serves as the true ornament of the doer (_tad alaṃkaraṇāyaiva kartur bhavati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शोकपरित्यूनं शोकंसंततम् ।  
+१३ ॥ मनुष्येण तु शौटीर्यं तद्युक्तं यत्कार्यं कर्तुं योग्यं तदेवावलम्ब्यताम् । अवलम्बयितुमुचित-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं शोकत्यागः स्वत्वावलम्बनं च कार्यमित्याह – यत्त्विति ॥ शौण्डीर्यं शौर्यं । शौण्डी गर्वे इति धातोरौणादिके ईरन्प्रत्यये शौण्डीरश्शूरः अस्य भावश्शौण्डीर्यं तत् । अवलम्बता अवलम्बमानेन । शौर्यप्रधानेनेत्यर्थः । मनुष्येण पुरुषेण । यत्कार्यं संपाद्यं तत्सत्त्वं धैर्य बलं वा । तेजसा पराक्रमेण सह अस्मिन्काले आतिष्ठ अवलम्बस्व ॥ १६ ॥
 </details>
 </details>
 
@@ -895,6 +1027,11 @@ produce competence without doubt to the doer quickly."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “At this critical hour (_asmin kāle_), O supremely wise one (_mahā-prājña_), stand firm in your innate fortitude (_sattvam ātiṣṭha_) with fiery energy (_tejasā_)! For among valiant, great-souled men like you (_tvad-vidhānāṃ mahātmanām_), when something is lost or vanished (_vinaṣṭe vā praṇaṣṭe vā_), grief ruins every purpose (_śokaḥ sarvārtha-nāśanaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ननु नायं शोकस्सागरतरणादिनिमित्तकः किंतु सीतानवलोकनादिनिमित्त इत्यत्राह – शूराणामिति ॥ विनष्टे अन्तर्हिते । णश अदर्शने इति धातोर्निष्ठा ॥ १७ ॥
 </details>
 </details>
 
@@ -1061,6 +1198,15 @@ worlds, when you are armed with a bow, Oh Rama!"
 
 “Entrusted to the monkeys (_vānareṣu samāsaktam_), your enterprise shall never fail (_na te kāryaṃ vipatsyate_); before long you shall behold Sītā (_acirād drakṣyase sītām_), having crossed the inexhaustible ocean (_tīrtvā sāgaram akṣayam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुनश्च रामं प्रोत्साहयति–त्वमिति । इह इदानीम् ॥ १८ ॥
+
+न हि तिष्ठेत् स्थातुं नशक्नुयात् ॥ १९ ॥
+
+वानरेषु समासक्तं वानरमूलमित्यर्थः । न विपत्स्यते न विनङ्क्ष्यति ॥ २० ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1115,6 +1261,11 @@ era imperishable sea."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Therefore, enough of clinging to grief (_tad alaṃ śokam ālambya_); assume righteous wrath, O lord of the earth (_krodham ālamba bhūpate_)! Inactive Kṣatriyas are dull and spiritless (_niśceṣṭāḥ kṣatriyā mandāḥ_), whereas all creatures tremble before a fierce warrior (_sarve caṇḍasya bibhyati_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपसंहरति — तदिति ॥ आलम्ब्यालं । नालम्बस्वेत्यर्थः । अलंखल्वोः प्रतिषेधयोः प्राचां क्त्वा इति क्त्वाप्रत्ययः । क्रोधस्यालम्ब्यत्वे हेतुमाह – निश्चेष्टा इति । निश्चेष्टाः निरुद्योगाः । क्षत्रियाः मन्दाः मन्दभाग्याः । चण्डस्य चण्डात् । चण्डस्त्वत्यन्तकोपनः इत्यमरः ॥ २१ ॥
 </details>
 </details>
 
@@ -1226,6 +1377,13 @@ cross the sea, the terrible Lord of rivers."
 
 “Once that [ocean] has been crossed by those armies (_laṅghite tatra taiḥ sainyaiḥ_), be assured that victory is already won (_jitam ity eva niścinu_); consider my entire army to have crossed over and triumphed (_sarvaṃ tīrṇaṃ ca me sainyaṃ jitam ity avadhāryatām_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं सेतुबन्धेन सर्वार्थसिद्धेः शोको न कार्य इत्युक्त्वा सेतुबन्धोपायो विचार्यतामित्याह – लङ्घनार्थमिति ॥ लङ्घनार्थं लङ्घनहेतुं । अर्थः स्याद्विषये मोक्षे शब्दवाच्ये प्रयोजने । व्यवहारे धनुश्शास्त्रे वस्तुहेतुनिवृत्तिषु इति वैजयन्ती ॥ २२ ॥
+
+सेतुबन्धोपाये निर्णीते ततः परं सुकरमित्याह – सर्वमिति ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1272,6 +1430,11 @@ all my forces have passed over the sea our triumph is assured!"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For these monkeys, valiant in battle (_śūrāḥ samare_) and able to assume any form at will (_kāma-rūpiṇaḥ_), shall blow away those enemies (_tān arīn vidhamiṣyanti_) with showers of boulders and trees (_śilā-pādapa-vṛṣṭibhiḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तेर्थे पूर्वोक्तं हेतुमनुवदति – इमे हीति । विधमिष्यन्ति धक्ष्यन्ति ॥ २४ ॥
 </details>
 </details>
 
@@ -1321,6 +1484,11 @@ volition, will crush their opponents with an avalanche of rocks and trees."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “By whatever means (_kathaṃcit_), I already behold the abode of Varuṇa crossed over (_paripaśyāmi laṅghitaṃ varuṇālayam_); and by that very fact I deem him [Rāvaṇa] slain in battle (_hatam ity eva taṃ manye yuddhe_), O crusher of foes (_śatru-nibarhaṇa_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मा भूत्सेतुबन्धः प्रकारान्तरेणापि समुद्र तीर्त्वा शत्रून् हनिष्यामीत्याह-कथंचिदिति ॥ कथंचित् केनाप्युपायेन । नन्दतीति नन्दनः । नन्द्यादित्वात् ल्युः । समित्यां युद्धे नन्दन युद्धोत्सुकेतियावत् ॥ २५ ॥
 </details>
 </details>
 
@@ -1378,6 +1546,11 @@ Ravana is as definitely killed in my eyes, Oh exterminator of enemies!"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “What need is there of speaking at great length (_kim uktvā bahudhā cāpi_)? In every way you are victorious (_sarvathā vijayī bhavān_); I behold auspicious omens (_nimittāni ca paśyāmi_), and my heart thrills with joy (_mano me samprahṛṣyati_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निमित्तानुसारेणापि भवतो जयसिद्धिरित्याह – किमुक्त्वेति ॥ सर्वथा सेतुं बद्ध्वा अबद्धा वा । निमित्तानि नेत्रस्फुरणादीनि । मनो मे संप्रहृष्यतीति मनःसंप्रहर्षश्च कार्यसिद्धिनिमित्तमिति भावः ॥ २६ ॥
 </details>
 </details>
 

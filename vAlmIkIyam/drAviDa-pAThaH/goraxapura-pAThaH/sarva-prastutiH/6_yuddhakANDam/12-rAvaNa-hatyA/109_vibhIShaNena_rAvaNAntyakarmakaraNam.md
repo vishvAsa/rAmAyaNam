@@ -127,6 +127,11 @@ towards lofty beds, O hero! The valiant one, the celebrated one, prudent in poli
 
 Thereupon the army of the rākṣasas and the mighty host of the monkeys, though holding their weapons raised (_pragṛhītapraharaṇam_), stood completely motionless (_niśceṣṭam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रवीण समर्थ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -176,6 +181,11 @@ ground/"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding those two—the man and the rākṣasa—locked fiercely in battle, all of them, with their hearts wholly captivated (_vyākṣiptahṛdayāḥ_), were filled with supreme wonder.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपवृत्तेन रामबाणैस्त्याजितेन मुकुटेनोपलक्षितः ।
 </details>
 </details>
 
@@ -234,6 +244,11 @@ obtained by you."
 
 With their arms busied holding manifold weapons (_nānāpraharaṇair vyagraiḥ_) and their minds astonished, they stood gazing at the battle and did not rush against one another.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यन्मया पूर्वमीरितं त्वन्निधनान्तसर्वरक्षोनाशरूपं तदिदं संप्राप्तम् । उक्तस्यैव विवरणम्- काममोहेति । काममोहपरीतस्य ते यन्मे वचो न रुचितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -291,6 +306,11 @@ of it has come now."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The army of the rākṣasas gazing upon Rāvaṇa, and that of the monkeys gazing upon Rāghava, with their eyes wide in wonder (_vismitākṣāṇām_), shone as though painted in a picture (_citram iva_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यच्च प्रहस्तादयो दर्पाद्गर्वान्न बहुमन्मन्त स्वयं च वचो न बहुमन्येथास्तस्योदर्क उत्तरकालिकविपाक आगतः प्राप्तः ।
 </details>
 </details>
 
@@ -377,6 +397,13 @@ strennous effort has become inactive."
 
 **7:** Kākutstha thinking, `I must conquer!&#x27; (_jetavyam iti_) and Rāvaṇa thinking, `I must die!&#x27; (_martavyam iti_)—both firm in resolve (_dhṛtau_), they displayed the uttermost fullness of their valor (_svavīryasarvasvam_) in battle at that time.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुनीतानां धार्मिकाणां सेतुर्गतः । विग्रहः स्वरूपम् । सत्त्वस्य बलस्य । संक्षेपः संग्रहस्थानम् । सुहस्तानां वीराणाम् । गतिर्गता प्राप्ता । त्वयेति शेषः ।
+
+अस्मिन्भूमौ पतिते सत्यादित्यभूनिपातादितुल्यं दृश्यते । व्यवसायः प्रवृत्तिलक्षणो धर्मः । निरुद्यमः । त्वत्तुल्याश्रयाभावान्निर्व्यापारोऽभूदित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -425,6 +452,11 @@ present lying fast asleep in the dust?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then out of wrath the mighty Daśagrīva fitted arrows to his bow and discharged them, aiming at the banner (_dhvajam_) mounted upon Rāghava&#x27;s chariot.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रणे त्वयि पांसुषु प्रसुप्त इव जाते । इह लङ्कायां वर्तमानस्य गतसत्त्वस्य गताधारबलस्य लोकस्य किं शेषम्, न किमपि । सर्वं न-
 </details>
 </details>
 
@@ -545,6 +577,13 @@ lying asleep on the ground, its body having been overthrown by a lion in the sha
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon the mighty Rāma too, filled with wrath, drew his bow and resolved in his mind (_manasā sampracakrame_) to render counter-deed for deed (_kṛtapratikṛtam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+युद्धाय दशकन्धरः ॥ चैत्रशुक्लप्रतिपदः पञ्चमीदिनपञ्चकैः । रावणस्य प्रधानानां युध्यतामभवत्क्षयः ॥ चैत्रषष्ठ्यष्टमी यावन्महापार्श्वादिमारणम् । चैत्रशुक्लनवम्यां तु सौमित्रेः शक्तिभेदनम् ॥ द्रोणाद्रिराजनेयेन लक्ष्मणार्थमुपाहृतः । दशम्यामवहारोऽभूद्रात्रौ युद्धं नृरक्षसोः ॥ एकादश्यां तु रामाय रथो मातलिसारथिः । अष्टादशदिने रामो द्वैरथे रावणं वधीत् ॥ द्वादश्याः शुक्लपक्षस्य यावत्कृष्णचतुर्दशीम् । माघशुक्लद्वितीयायाश्चैत्रकृष्णचतुर्दशीम् ॥ अष्टाशीतिदिनं युद्धं मध्ये पञ्चदशाहकम् । युद्धावहारं सङ्ग्रामस्त्रिसप्ततिदिनान्यभूत् ॥ संस्कारो रावणादीनाममावास्यादिनेऽभवत् । वैशाखादितिथौ रामः सुवेलं पुनरागमत् ॥ अभिषिक्तो द्वितीयायां लङ्काराज्ये विभीषणः । सीताशुद्धिस्तृतीयायां देवेभ्यो वरलब्धनम् ॥ वैशाखस्य चतुर्थ्यां तु रामः पुष्पकमास्थितः । पूर्णे चतुर्दशे वर्षे पञ्चम्यां माधवस्य तु ॥ भरद्वाजाश्रमं रामः ससीतः पुनरागमत् । नन्दिग्रामे तु षष्ठ्यां वै भरतेन समागतः ॥ सप्तम्यामभिषिक्तोऽसावयोध्यायां रघूत्तमः । जानकी रामसहिता रावणस्य निवेशने ॥ मनुमासान्स्थितापक्षदशवासरसंयुते ॥ ऽ इति, तत्तु सर्वांशेऽनिश्चितप्रामाण्यम् । कालिकापुराणादिविरोधात् । इदं कल्पान्तरविषयमिति न युक्तम् । तद्विरोधादेव तस्मात्क्रियाविरोधे पुराणेषूपसंहार एव न्याय्यः । शाखान्तरोक्ताङ्गोपसंहारवत् । यथा कुम्भकर्णवधोऽत्र रामेणोक्तो भारते लक्ष्मणेन तादृशे विषये, न तु कल्पभेदेन व्यवस्था । जन्मविषय एव तु हरिवंशोक्ता सेति बोध्यम् ॥ इति श्रीरामाभिरामे श्रीरामये रामायणतिलके वाल्मीकीये आदिकाव्ये युद्धकाण्डेऽष्टाधिकशततमः सर्गः ।  
+अथ विभीषणविलापः- भ्रातरमिति ।  
+धृतिर्धैर्यमेव प्रवाला यस्य सः । प्रसभो हठ एवाग्र्यं पुष्पं यस्य सः । तप एव बलं यस्य सः । शौर्यमेव निबद्धं दृढावस्थितिसाधनं मूलं यस्य सः ।
 </details>
 </details>
 
@@ -720,6 +759,24 @@ words, full of reason and which revealed his determined view of the matter.
 
 Severed, that chariot-banner of Rāvaṇa (_rāvaṇasyandanadhvajaḥ_) fell to the earth; and beholding the striking down of his banner, that mighty Rāvaṇa—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ष्टमित्यर्थः ।  
+९ ॥ विषाणं दन्तः । कुलं पितृपैतामहादयस्तेषां वंशः समूह एव वंशः पृष्ठावयवविशेषो यस्य सः । ऽवंशो वेणौ कुले वर्गे पृष्ठस्यावयवेऽपि चऽ इति विश्वः । कोपापरगात्रः कोप एवापरगात्रं पादाद्यवयवा यस्य सः । प्रसादहस्तः प्रसादः प्रसन्नतैव हस्तः शुण्डादण्ड इत्यर्थः । इक्ष्वाकुसिंहेन रामरूपसिंहेनावगृहीतः पातितो देहो यस्य सः ।  
+१० ॥ पराक्रमोत्साहरूपं विजृम्भितमर्चिर्यस्य सः । क्रोधजो निःश्वास एव धूमो यस्य सः । स्वबलमेव प्रतापो दाहशक्तिर्यस्य सः, अतएव प्रतापवान् ।  
+११ ॥ सिंहर्क्षा राक्षसास्त एव लाङ्गूलं ककुद्विषाणे च यस्य सः । ऽसिंहर्क्षा राक्षसाः प्रोक्ता यक्षा उष्णीषिणो मताःऽ इति निघण्टुः । पराभिजित्परजेता । गन्धने पराक्रमाद्युत्साहे गन्धवाहो वायुतुल्यः । ऽगन्धनगन्धवाहःऽ इति पाङ्कः पाठः । ऽगन्धहस्तीऽ इति पाठे मत्तगजतुल्यः । रक्षोवृषो रावणः । चापलं धर्मादिविषयस्खलनमेव कर्णचक्षुर्यस्य । क्षितीश्वरव्याघ्रो रामव्याघ्रः ।  
+१२ ॥ परिदृष्टः प्रकाशमानोऽर्थनिश्चयो यस्मात्तत् ।  
+१३ ॥ अयं समरे निश्चेष्टोऽशक्तो भूत्वा न विनष्टः, अपि तु चण्डविक्रमत्वादिकोण एक एवायमशङ्कितो मृत्युशङ्कारहित एव दैवात्पतितः ।  
+१४ ॥ किं ततस्तत्राह-नैवमिति । वृद्धिं जयादिकमाशंसमानाः सन्तो ये रणाजिरे निपतन्ति । क्षत्रधर्मस्थिता एवं विनष्टास्ते न शोच्यन्ते पुण्यलोकप्राप्तेरिति भावः ।  
+१५ ॥ कालसमायुक्ते कालधर्मसंबद्धे । एवं दुर्गुणयुक्तस्य मरणमेव सम्यगिति भावः ।  
+१६ ॥ न भूतपूर्व इत्येतदेवोपपादयति-परैरिति ।  
+१७ ॥ इयं हि या गतिरनेन प्राप्ता, इयं गतिः पूर्वैर्मन्वादिभिः संदिष्टोपदिष्टा क्षत्रियसंमता क्षत्रियपूजितोत्तमा गतिरेव । अतः संख्ये हतः क्षत्रियो न शोच्य इति निश्चयः ।  
+तत्तस्मादेवं निश्चयं दृष्ट्वा ज्ञात्वा तत्त्वमास्थाय निश्चिततत्त्वमवलम्ब्यात्र यत्कल्प्यमनुष्ठेयं तदनुचिन्तय । ऽसत्त्वमास्थायऽ इति पाठे सत्त्वगुणमास्थायेत्यर्थः ।  
+२० ॥ विमर्दैषु
+
+वार्यमाणाः पांसुवेष्टनाद्वहुशो निवार्यमाणा अपि रणपांसुषु वेष्टन्त्यः । वत्सहता हतवत्साः । अयमत्याप्तवियोगशोकमात्रे दृष्टान्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -828,6 +885,11 @@ Kshatriya the warrior."
 
 Rāvaṇa pierced Rāma&#x27;s steeds with blazing arrows; yet those celestial bay horses (_divyā harayaḥ_) there neither stumbled nor faltered (_nāskhalan nāpi babhramuḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्नापयन्तीत्यत्र वैकल्पिकत्वात्पक्षे मित्त्वाभावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -928,6 +990,19 @@ has been killed by his adversaries or had killed the enemies in battle."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —exceedingly enraged once more, loosed a shower of arrows, as well as maces, iron clubs (_parighān_), discuses, and pestles (_musalāni_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+युद्धेषु ।  
+२१ ॥ वनीपकेषु याचकेष्वनेनेन दत्तानि । दानानीति शेषः । निभृता नितरां पोषिताः ।  
+२२ ॥ एषोऽहिताग्निरित्यार्षः संधिः । आहिताग्निरिति च्छेदः । वेदान्तगोऽधीतोपनिषद्वेकः । कर्मस्वग्निहोत्रादिषु । अग्र्यशूरः परमानुष्ठाता । परमकर्मठ इत्यर्थः ।  
+२३ ॥ तस्य स्वर्गीयं स्वर्गार्हमाधानं विधानं प्रेतकृत्यम् ।  
+२४ ॥ तवेव ममापि स्नेहविषयः, अतः संस्कारविषयां शङ्कां मा कुर्वित्यर्थः ।  
+२५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे नवाधिकशततमः सर्गः ।  
+रावणमिति ।  
+८ ॥ सुपरिवर्तते लुण्ठति स्म ।  
+१५ ॥ असत्त्वः कश्चिदिव दुर्बलः प्राकृतप्राणीव लम्भितः
 </details>
 </details>
 

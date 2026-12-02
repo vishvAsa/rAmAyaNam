@@ -88,6 +88,19 @@ of action."
 
 “Then, O tiger among men, as I was hastening to depart (_sasambhramam_), I was addressed once more in reply (_uttaram... punar uktaḥ_) by the queen, after she had honoured me (_anumānya ca_) out of love for you (_tava snehāt_) and out of noble friendship (_sauhārdāt_):”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेत्यादि । हे नरव्याघ्र तव स्नेहात्, मयीति शेषः । सौहार्दात्  
+सुहृद्भावात्, आप्तत्वादिति यावत् । अनुमान्य सम्यान्य । उत्तरं ततः परम्  
+उत्तरं कार्यं वा । पुनर्देव्या ऽहमुक्त इत्यन्वयः । ससम्भ्रमः  
+गमनत्वरान्वित इत्यर्थः ॥ ५।६८।१,२ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथेति । हे नरव्याघ्र तव स्नेहात्, मयीति शेषः । सौहार्दात् सुहृद्भावात्, आप्तत्वादिति यावत् । अनुमान्य सम्मान्य च । उत्तरं ततः परम् उत्तरं कार्यं वा पुनः पुनर्देव्या ससम्भ्रमः गमनत्वरान्वितः अहम् उक्त इत्यन्वयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -143,6 +156,16 @@ killing Ravana in battle and also as to how he can get me back."
 
 “‘Thus in manifold ways (_bahuvidham_) must Rāma, son of Daśaratha, be spoken to by you, so that he may swiftly recover me (_yathā māṃ prāpnuyāc chīghram_) after slaying Rāvaṇa in battle (_hatvā rāvaṇam āhave_)!’”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+किमुक्तम्? तदाह-एवमित्यादि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+किमुक्तम् ? तदाह एवमित्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -194,6 +217,18 @@ place. You can go tomorrow after taking rest'."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Or if you think fit (_yadi vā manyase_), O hero, O tamer of foes, stay for a single day (_vasaikāham_) in some secluded spot (_kasmiṃścit saṃvṛte deśe_); having rested (_viśrāntaḥ_), tomorrow you shall go (_śvo gamiṣyasi_)!’”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यदीत्यादि श्लोकद्वयमेकं वाक्यम् । हे वीर! यदि वा मन्यसे एकाहं वस । तावता किमायातम्? अत आह कस्मिंश्चिदिति । अरिन्दम! कस्मिंश्चित्संवृते देशे विश्रान्तः श्वो गमिष्यसि चेत् तव सान्निध्यादल्पभाग्याया मम अस्य महतः शोकविपाकस्य शोकरूपस्य पापपरिणामस्य फलस्येत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदीत्यादि श्लोकद्वयमेकं वाक्यम् । हे वीर यदि वा मन्यसे एकाहं वस । तावता किमायातम् ? अत आह कस्मिंश्चिदिति । अरिन्दम कस्मिंश्चित्संवृते देशे विश्रान्तः श्वो गमिष्यसि चेत् तव सान्निद्ध्यादल्पभाग्याया मम अस्य महतः शोकविपाकस्य शोकरूपस्य पापपरिणामस्य फलस्येत्यर्थः । मुहूर्तं मोक्षणं स्यादिति योजना ॥ ५।६८।३,४ ॥
+
+पुनरागमनाय प्रतीक्षमाणाया मम प्राणानामपि सन्देहः स्यादिति सम्बन्धः
 </details>
 </details>
 
@@ -297,6 +332,19 @@ even to my life. There is no doubt about this'."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘For when you, O valiant one, have departed (_gate hi tvayi vikrānte_) in order to return again (_punarāgamanāya vai_), my very life-breaths will be in doubt (_prāṇānām api saṃdeho mama syāt_)—of this there is no doubt!’”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+त्रिंशच्छ्लोकाः ॥ ३१-३८ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे शृङ्गारतिलकाख्याने सुन्दरकाण्डव्याख्याने सप्तषष्टितमः सर्गः ।  
+६७ ॥ अथेत्यादि । हे नरव्याघ्र! तव स्नेहात्, मयीति शेषः । सौहार्दात् सुह्र द्भावात्, आप्तत्वादिति यावत् । अनुमान्य सम्मान्य । उत्तरं ततः परम् उत्तरं कार्यं वा । पुनर्देव्याऽहमुक्त इत्यन्वयः । ससम्भ्रमः गमनत्वरान्वित इत्यर्थः ॥ १-३ ॥ शोकविपाकस्य शोकवृद्धेरित्यर्थः ॥ ४-९ ॥ ।  
+३८ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्ड व्याख्यायां सप्तषष्टितमः सर्गः ।  
+६७ ॥ अथेति । हे नरव्याघ्र! तव स्नेहात्, मयीति शेषः । सौहार्दात् सुह्रद्भावात्, आप्तत्वादिति यावत् । अनुमान्य सम्मान्य च । उत्तरं ततः परम् उत्तरं कार्यं वा । पुनः पुनर्देव्या ससम्भ्रमः गमनत्वरान्वितः अहम् उक्त इत्यन्वयः ।  
+पुनरागमनाय प्रतीक्षमाणाया मम प्राणानामपि सन्देहः स्यादिति सम्बन्धः ॥ ५--१० ॥ यद्यपि त्वमेव पर्याप्तः, सकल राक्षसवधपूर्वं मन्मोचन इति शेषः । तथापि ईदृशो बलोदयस्तवैव यशस्यः यशो वर्धकः स्यात् ।
+
+यदि त्वं रामो रावणं हत्वा मां नयेत तदा तत्नयनं तस्य
+
+रामानु०-प्राणानामपि सन्देहो मम स्यात्रात्र संशयः इत्यतः परं तवादर्शनजः शोक इति श्लोकः । अतः परम् अयं च वीर सन्देह इति श्लोकः । केषुचित्कोशेष्वेतच्छ्लोकद्वयं प्रमादात्पतितम् ॥ ५--७ ॥ कार्यनिर्योगे कार्यगतौ । दुरतिक्रमे दुर्निवꣳहे ॥ १०--२२ ॥ मुहूर्तं मोक्षणं स्यादिति योजना ।
 </details>
 </details>
 
@@ -600,6 +648,11 @@ this task. Your act of fulfilling this task your act of fulfilling the result is
 
 “‘Granted (_kāmam_), O slayer of hostile heroes (_paravīraghna_), that you alone by yourself are sufficient (_tvam evaikaḥ... paryāptaḥ_) for accomplishing this task; yet the triumph of your might would bring glory to you alone (_yaśasyas te balodayaḥ_).’”
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यद्यपि त्वमेव पर्याप्तः सकलराक्षसवधपूर्वं मन्मोचन इति शेषः । तथापि ईदृशो बलोदयस्तवैव यशस्यः यशोवर्धकः स्यात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -654,6 +707,11 @@ takes me to his city in his victory'."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘If, however, Rāma, victorious (_vijayī_) with all his forces (_balaiḥ samagraiḥ_), having slain Rāvaṇa in battle, should lead me back to his own city (_svapurīṃ... nayet_), that would redound to his glory (_tat syād yaśaskaram_)!’”
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदि तु रामो रावणं हत्वा मां नयेत् तदा तन्नयनं तस्य यशस्करं स्यात्
 </details>
 </details>
 
@@ -1111,6 +1169,11 @@ the entire earth several times."
 
 “‘In Sugrīva&#x27;s presence (_sugrīvasaṃnidhau_) there abide forest-dwellers who are superior to me and equal to me (_madviśiṣṭāś ca tulyāś ca_); there is none whosoever inferior to me (_mattaḥ pratyavaraḥ kaścin nāsti_)!’”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मद्विशिष्टाश्च तुल्याश्च सन्ति तत्र वनौकसः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1216,6 +1279,16 @@ of monkeys will reach Lanka by one single leap'."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Therefore enough of anguish (_tad alaṃ paritāpena_), O queen; let your dejection pass away (_manyur apaitu te_)! With a single leap (_ekotpātena_) those leaders of the monkey troops shall reach Laṅkā!’”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तदलमिति । मन्युः दैन्यम् । "मन्युर्दैन्ये क्रतौ क्रुधि" इत्यमरः ॥ २३-२८ ॥ यशस्करं स्यात् ॥ १२-२२ ॥ तदलमिति । मन्युः दैन्यम् ॥ २३-२८ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदलमिति । मन्युः दैन्यम्
 </details>
 </details>
 
@@ -1562,5 +1635,31 @@ though tormented with thought of your grief, obtained peace of mind."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Then the daughter of the king of Mithilā (_maithilātmajā_), who had been so sorely afflicted by excessive grief for you (_tavātiśokena tathātipīḍitā_), yet spoke no wretched word (_adīnabhāṣiṇī_), being consoled by me with auspicious and welcome words (_mayā vāgbhir... śivābhir iṣṭābhir abhiprasāditā_), attained peace of heart before me (_uvāha śāntiṃ mama_)!”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तव शोकेनापि ऽनैव दंशान्ऽ इत्यादिमदुक्त्या श्रुतेन । तदा मम पुरस्तादाभिपीडिता । अदीनभाषिणा मया । शिवाभिः इष्टाभिः वाग्भिः अभिप्रसादिता । शान्तिं दुःखनिवृत्तिं जगाम ।  
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे शृङ्गारतिलकाव्याने सुन्दरकाण्डव्याख्याने अष्टषष्टितमः सर्गः ।  
+इत्थं कौशिकवंशमौक्तिकमणिर्गोविन्दराजाभिधो वात्स्यश्रीशठकोपदेशिकपदद्वन्द्वैकसेवारतः । पूर्वाचार्यकृता विलोक्य विविधा व्याख्या मुहुर्जानकी- कान्तस्याप्रतिमाङ्गयैव तिलकं सौन्दर्यकाण्डे व्यधात् ।  
+तत इति । तव शोकेनापि ऽनैव दंशान्ऽ इत्यादिपूर्वमुक्तया मदुक्त्या श्रुतेन त्वच्छोकेनापि मम पुरतस्तदाऽभिपीडिता । अदीनभाषिणा मया शिवाभिरिष्टाभिः वाग्भिरभिप्रसादिता शान्तिं दुःखनिवृत्तिं जगामेति योजना ।  
+इति श्रीमत्परमहंस परिव्राजकाचार्यश्रीनारायणतीर्थशिष्यश्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्व दीपिकाख्यायां सुन्दरकाण्डव्याख्यायाम् अष्टषष्टितमः सर्गः ।  
+महेशतीर्थरचिता रामपादसमर्पिता । व्याख्या सुन्दरकाण्डस्य समाप्ता तत्त्वदीपिका ॥  
+श्रीमत्सुन्दरकाण्डपठनश्रवणयोः फलम् । ब्रह्माण्डपुराणे सप्तचत्वारिंशदुत्तरशततमे अध्याये— काण्डस्य सुन्दरास्यस्य श्रवणात्पठनादपि । मां प्राप्नुयाज्जगद्धेतुं नात्र सन्देह इष्यते ॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तव शोकेनापि ऽनैव दंशान्ऽ इत्यादिमदुक्त्या श्रुतेन । तदा मम  
+पुरस्तादभिपीडिता । अदीनभाषिणा मया । शिवाभिः इष्टाभिः वाग्भिः  
+अभिप्रसादिता शान्तिं दुःखनिवृत्तिं जगाम
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने अष्टषष्टितमः सर्गः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । तव शोकेनापि ऽनैव दंशान्ऽ इत्यादिपूर्वमुक्तया मदुक्त्या श्रुतेन त्वच्छोकेनापि मम पुरतस्तदा ऽभिपीडिता । अदीनभाषिणा मया शिवाभिरिष्टाभिः वाग्भिरभिप्रसादिता शान्तिं दुःखनिवृत्तिं जगामेति योजना
 </details>
 </details>

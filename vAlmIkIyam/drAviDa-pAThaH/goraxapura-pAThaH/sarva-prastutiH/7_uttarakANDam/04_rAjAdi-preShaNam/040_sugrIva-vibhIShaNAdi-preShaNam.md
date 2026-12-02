@@ -50,6 +50,11 @@ As the bears, monkeys, and rākṣasas abide in Ayodhyā, the radiant Rāma bids
 
 While those bears, monkeys, and rākṣasas were dwelling thus (_tathā sma teṣāṃ vasatām_), Rāghava of great splendor (_mahātejāḥ_) addressed these words to Sugrīva:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेषामिति भावलक्षणे षष्ठी । तेषु वसत्स्विति यावत् ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -80,6 +85,16 @@ While those bears, monkeys, and rākṣasas were dwelling thus (_tathā sma te�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Go, O gentle friend (_saumya_), to Kiṣkindhā, unassailable by gods and asuras alike (_durādharṣāṃ surāsuraiḥ_), and together with your ministers (_sahāmātyaḥ_) protect your kingdom cleared of all thorns (_nihatakaṇṭakam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किष्किन्धां प्रतीति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किष्किन्धां प्रतीति शेषः ॥ २-८ ॥
 </details>
 </details>
 
@@ -265,6 +280,16 @@ _________________
 
 “And I, together with Sugrīva (_sugrīva-sahitaḥ_), should ever be remembered by you with supreme affection (_smartavyaḥ parayā prītyā_), O King. Go now, freed from all anxiety (_vigatajvaraḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुरस्य पुरवर्तिप्राणिनां राक्षसानाम् । वैश्रवणस्य । संमतोऽसीति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुरस्य पुरवर्तिप्राणिनां राक्षसादीनां स्वभ्रातुर्वैश्रवणस्य च संमतो ह्यसि परमाप्तोसि । भ्रातुर्वैश्रवणस्य चेति पाठे संमतोसीति शेषः ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -296,6 +321,16 @@ _________________
 
 Hearing the speech of Rāma (_rāmasya bhāṣitaṃ śrutvā_), the bears, monkeys, and rākṣasas applauded Kākutstha again and again, crying “Well done! Well done!” (_sādhu sādhv iti ... praśaśaṃsuḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ध्रुवं चिरकालम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ध्रुवं शाश्वतम् ॥ १०-१२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -326,6 +361,11 @@ Hearing the speech of Rāma (_rāmasya bhāṣitaṃ śrutvā_), the bears, monk
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Your wisdom, O mighty-armed one (_tava buddhir mahābāho_), your wondrous valor (_vīryam adbhutam_), and your supreme sweetness (_mādhuryaṃ paramam_), O Rāma, abide forever like those of the Self-Born Lord (_svayambhor iva nityadā_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अहं चेति । अनेन रावणवत्क्रूरबुद्धिः कदापि न कार्या । तथा सति सुग्रीवादयो रावणमिव त्वामपि नाशयिष्यन्तीति व्यङ्ग्यम् ।
 </details>
 </details>
 
@@ -397,6 +437,16 @@ While those monkeys and rākṣasas were speaking thus (_teṣām evaṃ bruvā�
 
 “May my supreme affection (_sneho me paramaḥ_), O King, abide in you eternally (_tvayi tiṣṭhatu nityadā_); may my devotion remain steadfast (_bhaktiś ca niyatā_), O hero, and may my heart never stray elsewhere (_bhāvo nānyatra gacchatu_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अद्भुतं जगदाश्चर्यभूतम् । स्वयंभोरिवानन्तकल्याणगुणस्य भगवतो ब्रह्मण इव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अद्भुतं वीर्यं जगदद्भुतकरं शौर्यम् ॥ १३-१४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -459,6 +509,16 @@ While those monkeys and rākṣasas were speaking thus (_teṣām evaṃ bruvā�
 
 “And this divine life-story that is your narrative (_etac caritaṃ divyaṃ kathā te_), O delight of the Raghus—may the _apsarasas_, wholly absorbed in it (_tanmayāpsaraso nāma_), ever recite it for me, O bull among men!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नित्यदा सर्वकाले । स्नेहो नाम प्रियायां प्रियस्येव सदा स्मृतिहेतुः । भक्तिर्नाम परलोकगतित्वेनोपास्यत्वबुद्धिः । नित्यदेत्यनेन जलं विना मत्स्यस्येव क्षणमपि तं विना जीवितुमशक्यत्वं सूचितम् । अन्यत्र भावो मा गच्छतु । विषयान्तरे इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्नेहः सुहृदि प्रीतिः । भक्तिः उत्कृष्टे प्रीतिः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -489,6 +549,21 @@ While those monkeys and rākṣasas were speaking thus (_teṣām evaṃ bruvā�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Listening to that nectar of your deeds (_tava caryāmṛtam_), O hero and Lord, I shall then dispel that aching longing of separation (_utkaṇṭhāṃ tāṃ hariṣyāmi_), even as the wind scatters a wisp of cloud (_meghalekhām ivānilaḥ_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तावद्वत्स्यन्ति । त्वत्कथाश्रवणपरमामृतास्वादनबलादिति भावः । न तु तदुत्तरमित्याशयः । ऽवत्स्यन्तुऽ इति पाठे वसन्त्वित्यर्थः । आर्षः स्यः । एतेन मुक्तिमप्यनादृत्य त्वत्कथामृतपानमेवाकाङ्क्षितमिति दर्शितम्
+
+निवसतां तेषां साग़्राः पञ्चषट्दिनाधिका मासा गताः ।  
+२९ ॥ प्रीतिकरणैः संमाननैः ।  
+३० ॥ इति श्रीरामाभिरामे श्रीरामिये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्ड एकोनचत्वारिंशः सर्गः ।  
+अथ तेषां विसर्जनम् । वसतां तेषामिति निर्धारणे षष्ठी ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तावच्छरीरे वत्स्यन्ति त्वत्कथामृतरसास्वादबलादिति भावः ॥ १६-२० ॥
 </details>
 </details>
 
@@ -628,6 +703,11 @@ Rāma confirms Hanūmān’s immortality as long as the worlds and his own tale 
 
 **22:** Then Rāghava loosed from his own neck (_mucya kaṇṭhāt_) a moon-bright necklace (_hāraṃ candrābham_) with a central cat’s-eye jewel (_vaiḍūrya-taralam_), and fastened it around Hanūmān’s neck (_kaṇṭhe babandha ca hanūmataḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं शब्दार्थं विवृणोति–लोका हीति ॥ २१-२३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -729,6 +809,11 @@ Hearing these words of Rāghava (_śrutvā tu rāghavasyaitat_), those mighty mo
 
 And Sugrīva was closely pressed to Rāma’s chest (_nirantaram urogataḥ_), as was the righteous-souled Vibhīṣaṇa (_vibhīṣaṇaś ca dharmātmā_); and all of them were overwhelmed with tears (_bāṣpaviklavāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तरलो हारमध्यगो मणिः ॥ २४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -759,6 +844,11 @@ And Sugrīva was closely pressed to Rāma’s chest (_nirantaram urogataḥ_), a
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 All of them, their voices choked with sobs (_bāṣpakalāḥ_), their eyes swimming with tears (_sāśrunetrāḥ_), bereft of composure (_vicetasaḥ_), were as though stupefied by grief (_sammūḍhā iva duḥkhena_) as they left Rāghava behind.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हेमशैलेन्द्रः मेरुः । चन्द्रेण चन्द्रकिरणैः । आक्रान्तमस्तकः आक्रान्तकर्णप्रदेश इत्यर्थः ॥ २५-२६ ॥
 </details>
 </details>
 
@@ -822,6 +912,16 @@ Thus graciously honored by that high-souled Rāghava (_kṛtaprasādās tenaiva�
 
 Then those rākṣasas, bears, and monkeys (_te rākṣasa-ṛkṣa-vānarāḥ_), bowing down to Rāma, increaser of the Raghu race (_raghuvaṃśa-vardhanam_), their eyes brimming with tears born of separation (_viyogajāśru-pratipūrṇa-locanāḥ_), set out homeward, though accustomed to dwell by his side (_pratiprayātās tu yathā nivāsinaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्तरिक्षात् । अन्तरिक्षचरान्निःसृतामित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निरन्तरं उरोगत इति । गाढपरिष्वक्त इत्यर्थः ॥ २७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -847,6 +947,31 @@ Then those rākṣasas, bears, and monkeys (_te rākṣasa-ṛkṣa-vānarāḥ_
 
 श्रीरामनन्नु बिट्टु होगुवाग अवरॆल्लरू दुःखदिन्द किङ्कर्तव्य विमूढरागि ऎच्चरविल्लदन्तादरु. यार बायिन्दलू शब्द हॊरडुत्तिरलिल्ल, ऎल्लर कण्णुगळिन्द कण्णीरु हरियुत्तित्तु.॥29॥
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुष्पकं विद्धि । पुष्पकाधिष्ठातृदेवताया अयं वादः ।
+
+१७ ॥ ते तव कथारूपं यदेतद्दिव्यचरितं तदित्यन्वयः ।  
+१८ ॥ उत्कण्ठां त्वद्दर्शनविषयाम् ।  
+२० ॥ एवमेतदित्येवंशब्दार्थः—चरिष्यति कथेत्यादि ।  
+२१ ॥ एवं च हनूमते भगवताकारनित्यत्वं कल्पस्थायित्वरूपं दत्तमित्याभाति ।  
+२२ ॥ उपकाराणां मध्ये शेषस्येत्यर्थः ।  
+२३ ॥ प्रत्युपकाराणां पात्रतां नर आपत्स्वायातीत्यनेन प्रत्युपकारार्थिन उपकृतावापत्प्रार्थना भवति, सा मे कदापि मा भूदिति व्यङ्ग्यम् ।  
+२४ ॥ कण्ठान्मुच्य । स्वीयाद्विसृज्येत्यर्थः । तरलो हारमध्यमणिः ।  
+२५ ॥ हेमशैलेन्द्रो मेरुश्चन्द्रेणाक्रान्तमस्तकस्तादृशः पर्वतो यथा आमूलशिखरं तत्किरणैर्व्याप्तो भवति तथा हनूमांस्तद्गतकिरणव्याप्तो जात इत्यर्थः ।  
+२६ ॥ श्रुत्वेति । हनूमदुद्देश्यकमेकैकस्येत्यादि वाक्यम् ।  
+२७ ॥ निरन्तरमुरोगतो गाढं परिष्वक्तः ।  
+२८ ॥ बाष्पकलाः कण्ठस्य बाष्परुद्धत्वेनाव्यक्तभाषिणः, अत एव दुःखातिशयेन साश्रुनेत्राः । विचेतसः शून्यमनसः, अतः संमूढा इव मूर्च्छिता इव बभूवुरिति शेषः ।  
+२९ ॥ देहं त्यजन्देहीव रामवियोगखिन्ना अभूवन्निति शेषः । शरीरात्माभिमानिनां देहत्यागेनेव तेषां रामविश्लेषेण खेदोऽभूदित्यर्थः ।  
+३१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे चत्वारिंशः सर्गः ।  
+४० ॥ अथ धनदप्रेषितपुष्पकस्य संपूज्य पुनरिच्छोपस्थापनतया विसर्जनम्—विसृज्येति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विचेतसः वियोगस्विन्नचेतसः ॥ २८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -871,6 +996,11 @@ Then those rākṣasas, bears, and monkeys (_te rākṣasa-ṛkṣa-vānarāḥ_
 <details><summary>अनुवाद (कन्नड)</summary>
 
 महात्मा श्रीरघुनाथनु हीगॆ कृपापूर्वक, सन्तोषदिन्द बीळ्कॊट्टाग आ वानररॆल्लरू, जीवात्मनु विवशतॆयिन्द शरीर बिट्टु परलोकक्कॆ होगुवन्तॆ तम्म-तम्म मनॆगळिगॆ तॆरळिदरु.॥30॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+देहं त्यजन् देहीव रामवियोगस्विन्ना इत्यर्थः । युद्धकाण्डान्ते वानरादीनां विसर्जनोक्तिः काण्डसमापनायात्रैव विसर्जनं तत्रोक्तमिति मन्तव्यम् ॥ २९-३० ॥
 </details>
 </details>
 

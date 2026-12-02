@@ -79,6 +79,16 @@ Then, beholding the Grandsire (_pitāmahaṃ dṛṣṭvā_), Vāyu, tormented b
 
 With swaying earrings, diadem, and garland, adorned with ornaments of gold (_cala-kuṇḍala-mauli-srak-tapanīya-vibhūṣaṇaḥ_), Vāyu worshipped the Creator thrice (_tisropasthāya vedhase_) and fell at his feet (_pādayor nyapatat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्रक्तपनीयेति । तपनीयस्रगित्यर्थः । त्रिरुपस्थायन्यपतत् । उपस्थानपूर्वकं त्रिः साष्टाङ्गं प्रणतवानित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तिस्रोपस्थाय त्रिरुपस्थाय । लुगप्यार्षः। त्रिरुपस्थायेति च पाठः । न्यपतदिति । उपस्थानपूर्वकं त्रिः साष्टाङ्गमनमदित्यर्थः ॥ २-४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -109,6 +119,16 @@ With swaying earrings, diadem, and garland, adorned with ornaments of gold (_cal
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Lifting up Vāyu with that hand adorned with hanging ornaments (_lambābharaṇa-śobhinā ... hastena_), that knower of the Vedas (_vedavidā tena_) gently stroked the child (_śiśuṃ taṃ parimṛṣṭavān_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वेदविदानादितोऽशेषवेदार्थविदा । लम्बाभरणशोभिना हस्तेन वायुमुत्थाप्य । परिमर्शः स्पर्शः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हनुमज्जीवनार्थ अङ्गुल्यग्रविन्यस्तवेदपदेन वेदविदा विदितनिखिलवेदवेदान्तेन ब्रह्मणा लम्बाभरणशोभिना हस्तेन तं शिशुं च परिमृष्टवान् ॥ ५-६ ॥
 </details>
 </details>
 
@@ -172,6 +192,16 @@ No sooner was he lightly touched (_spṛṣṭa-mātraḥ_) in playful ease (_sa
 
 Beholding him alive and breathing (_prāṇavantam imaṃ dṛṣṭvā_), the fragrance-bearing Wind, very life-breath of the world (_prāṇo gandhavahaḥ_), joyfully moved once more through all beings (_cacāra sarva-bhūteṣu_) where breath had been arrested (_sanniruddham_), just as before.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वभूतेषु संनिरुद्धं संत्यक्तनिरोधं यथा भवति तथा । यथापुरा यथापूर्वं प्राणापानात्मना चचार ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वभूतेषु सन्निरुद्धं अन्तः प्रतिष्ठितं यथा भवति तथा प्राणः प्राणभूतश्चचार ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -202,6 +232,11 @@ Beholding him alive and breathing (_prāṇavantam imaṃ dṛṣṭvā_), the f
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Delivered from the stoppage of the wind (_marud-rodhād vinirmuktāḥ_), all those creatures became glad (_tāḥ prajā muditā ’bhavan_), like lotus-ponds full of lotuses (_padminya iva sāmbujāḥ_) freed from frost-blight (_śīta-dāha-vinirmuktāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शीतदाहो हिमेन दाहः । शीतवात – विनिर्मुक्ता इति च पाठः ॥ ८ ॥
 </details>
 </details>
 
@@ -250,6 +285,16 @@ _________________
 
 Then Brahmā—possessor of the three pairs (_triyugmaḥ_), chief of the triad (_trikakut_), abiding in the three realms (_tridhāmā_), and worshipped by the gods (_tridaśārcitaḥ_)—addressed the deities out of desire to please Māruta (_māruta-priya-kāmyayā_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्रियुग्मस्त्रीणि युग्मानि यस्य सः । तानि यशोवीर्ये ऐश्वर्यश्रियौ ज्ञानवैराग्ये च । त्रिककुन्मूर्त्तिप्रधानः । त्रिधामा त्रिलोकस्थानः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्रीणि युग्मानि यस्यासौ त्रियुग्मः । तानि तु ऐश्वर्यं वीर्यं यशः श्रीः ज्ञानं वैराग्यं । त्रिककुत् त्रिमूर्तिप्रधानः । त्रिधामा त्रिलोकगृहः । त्रिदशार्चितः देवाचितः ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -280,6 +325,16 @@ Then Brahmā—possessor of the three pairs (_triyugmaḥ_), chief of the triad 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O Mahendra, Īśa, Varuṇa, Prajeśvara, and Dhaneśvara (_bho mahendreśa-varuṇa-prajeśvara-dhaneśvarāḥ_)! Even though you know it all (_jānatām api vaḥ sarvam_), I shall speak what is for your good—listen (_vakṣyāmi śrūyatāṃ hitam_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वक्ष्यामि श्रूयतामिति गुरुवैषम्यमार्षम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ईश इत्यनेन रुद्र इत्युच्यते । प्रजेश्वरः यमः । वक्ष्यामि श्रूयतामिति । गुरुवैषम्यमार्षम् ॥ १०-११ ॥
 </details>
 </details>
 
@@ -343,6 +398,16 @@ Then Brahmā—possessor of the three pairs (_triyugmaḥ_), chief of the triad 
 
 Thereupon the thousand-eyed Indra (_sahasra-nayanaḥ_), filled with delight (_prīti-yuktaḥ_) and fair of countenance (_śubhānanaḥ_), lifted off a garland made of golden lotuses (_kuśeśayamayīṃ mālām utkṣipya_) and spoke these words:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुशेशयमयीं काञ्चनपद्ममयीम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुशेशयमयीं काञ्चनपद्ममयीमित्यर्थः ॥ १२-१४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -405,6 +470,11 @@ Thereupon the thousand-eyed Indra (_sahasra-nayanaḥ_), filled with delight (_p
 
 “I shall bestow upon him a supreme, wondrous boon (_paramaṃ varam adbhutam_): from this day forth (_itaḥ prabhṛti_), he shall be invulnerable to my thunderbolt (_vajrasya mamāvadhyo bhaviṣyati_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अहं मालापूर्वं वरं दास्यामि ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -444,6 +514,16 @@ Sūrya bestows a hundredth share of his radiance and future mastery of scripture
 
 Then the venerable Mārtaṇḍa [Sūrya], dispeller of darkness (_bhagavāṃs timirāpahaḥ_), spoke there: “I bestow upon him a hundredth portion (_śatikāṃ kalām_) of my own fiery brilliance (_tejaso ’sya madīyasya_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शतिकां कलां शततममंशम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शतिकां शतैकांशभूताम् ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -480,6 +560,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And when he shall have the capacity to study the scriptures (_śāstrāṇy adhyetuṃ śaktir asya bhaviṣyati_), then I shall impart scripture to him (_tadāsya śāstraṃ dāsyāmi_), whereby he shall become truly eloquent (_yena vāggmī bhaviṣyati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शास्त्रं शास्त्राध्ययनं तदर्थज्ञानं च ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शास्त्रं शास्त्रार्थज्ञानं ऐन्द्रव्याकरणमित्यर्थः । शास्त्रदर्शने शास्त्रज्ञाने ॥ १६ ॥
 </details>
 </details>
 
@@ -549,6 +639,11 @@ _________________
 
 **17:** “and this mace of mine shall never slay him in combats (_gadeyaṃ māmikā nainaṃ saṃyugeṣu vadhiṣyati_)!” Thus spoke the boon-giver Ekākṣipiṅgala [Kubera] at that time (_varadaḥ prāha tadā hy ekākṣipiṅgalaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तुष्ट अविषादमित्यार्षोऽसंधिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -579,6 +674,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Neither by me nor by my weapons (_matto mad-āyudhānāṃ ca_) shall this child ever be slain (_na vadhyo ’yaṃ bhaviṣyati_)!”—thus by Śaṅkara too was a supreme boon granted unto him (_śaṅkareṇāpi datto ’sya paramo varaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मदायुधानां शूलादिपाशुपतास्त्रान्तानाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वरुणोक्तवरस्तु स्वयुद्धनिमित्तमरणाभावमात्रम् ॥ १७-१९ ॥
 </details>
 </details>
 
@@ -650,6 +755,11 @@ Brahmā grants longevity and immunity to every Brahmā-weapon, and Viśvakarmā 
 
 And Viśvakarmā, foremost of artisans (_śilpināṃ pravaraḥ_), high-minded (_mahāmatiḥ_), beholding that child resembling the rising sun (_bāla-sūryopamaṃ śiśum_), bestowed a boon upon him:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परमो वरः शूलपाशुपतास्त्राद्यवध्यत्वमित्यर्थः ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -681,6 +791,16 @@ And Viśvakarmā, foremost of artisans (_śilpināṃ pravaraḥ_), high-minded 
 
 “Attaining invulnerability to all those celestial weapons fashioned by me for battle (_mat-kṛtāni ca śastrāṇi yāni divyāni saṃyuge_), he shall be long-lived (_cirajīvī bhaviṣyati_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महात्मा महानात्मा यस्य सः । ब्रह्मज्ञ इति यावत् । सर्वेषां ब्रह्मास्त्रान्तानाम् । ब्रह्मदण्डो ब्रह्मर्षिक्रियमाणः संहारोद्देश्यकः शापो न भविष्यति । अस्येति शेषः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वेषां ब्रह्मास्त्रान्तानामित्यर्थः । ब्रह्मदण्डानां ब्रह्मशापानां ब्रह्मायुधानां वा । दीर्घायुश्चेति ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -711,6 +831,11 @@ And Viśvakarmā, foremost of artisans (_śilpināṃ pravaraḥ_), high-minded 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, beholding him adorned with the boons of the gods (_surāṇāṃ tu varair dṛṣṭvā hy enam alaṅkṛtam_), the four-faced Teacher of the World (_caturmukhaḥ ... jagadguruḥ_), pleased at heart (_tuṣṭamanāḥ_), addressed Vāyu:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत इति ।
 </details>
 </details>
 
@@ -813,6 +938,11 @@ After Brahmā foretells Hanūmān’s hair-raising feats to destroy Rāvaṇa an
 
 “Deeds aimed at the destruction of Rāvaṇa (_rāvaṇotsādanārthāni_), bringing joy to Rāma (_rāma-priya-karaṇi ca_), and making the hair stand on end (_roma-harṣa-karāṇi_), shall he accomplish in battle (_kartā karmāṇi saṃyuge_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यज्ञाद्यायुधानामपि विश्वकर्मनिर्मितत्वेपि तदतिरिक्तायुधपरमिदम् ॥ २२-२९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -844,6 +974,11 @@ After Brahmā foretells Hanūmān’s hair-raising feats to destroy Rāvaṇa an
 
 Having spoken thus and taken leave of Māruta (_tam āmantrya mārutam_), all of them together with the immortals (_amaraiḥ saha_), headed by the Grandsire (_pitāmaha-purogamāḥ_), returned whence they had come (_yathāgatam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवमुक्त्वा । महेन्द्रादय इत्यर्थः । अमरैः परिवारदेवगणैः । वरदत्तं दत्तवरम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -874,6 +1009,11 @@ Having spoken thus and taken leave of Māruta (_tam āmantrya mārutam_), all of
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 That fragrance-bearing Wind-god too took his son and brought him home (_putraṃ pragṛhya gṛham ānayat_); having told Añjanā of the boy endowed with boons (_añjanāyās tam ācakhyau varadattam_), he departed (_vinirgataḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वरदत्तं दत्तवरम् ॥ ३०-३२ ॥
 </details>
 </details>
 
@@ -968,6 +1108,16 @@ Overflowing with impetuous might (_tarasā pūryamāṇo ’pi_), that bull amon
 
 The sacrificial ladles and vessels (_srug-bhāṇḍāni_), the fire-oblations (_agnihotram_), and the stores of bark-garments and deerskins (_valkalājina-sañcayān_) of those utterly tranquil sages (_saṃśāntānām_) he would break, tear to pieces, and scatter in ruin (_bhagna-vicchinna-vidhvastān_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्रुग्भाण्डानि यज्ञोपकरणानि । अग्निहोत्राण्यग्निहोत्रसाधनभूताग्नयः । भग्नविच्छिन्नाविध्वस्तशब्दाः स्रुग्भाण्डादिषु क्रमेण योज्याः । संशान्तानां सम्यक्शान्तानाम् । शान्तिप्रधानानामृषीणामिति यावत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्रुग्भाण्डानि यज्ञोपकरणानि । संशान्तानां शान्तिप्रधानानाम् ॥ ३३ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1008,6 +1158,18 @@ Though the sages long tolerate the irrepressible boy out of deference to Brahmā
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Such pranks did that mighty one carry on (_evaṃvidhāni karmāṇi prāvartata mahābalaḥ_); knowing that he had been made invulnerable to all Brahmā-staffs by Śambhu [Brahmā] (_brahma-daṇḍānām avadhyaḥ śambhunā kṛtaḥ_), the sages endured him out of regard for his potency (_sahante tasya śaktitaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जानन्तः । वरदानमिति शेषः । तस्य ब्रह्मणः शक्तितो वरसामर्थ्यात्सहन्ते क्षमन्ते । तस्य चेष्टितमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शंभुना ब्रह्मणा । शम्भू ब्रह्मत्रिलोचनौ इत्यमरः ॥ ३४ ॥
+
+तस्य शक्तितः ब्रह्मणो वरशक्तितः ॥ ३५-३६ ॥
 </details>
 </details>
 
@@ -1074,6 +1236,16 @@ Even when restrained by Kesarin and by Vāyu (_kesariṇā tv eṣa vāyunā ...
 
 Then the great sages, sprung from the lineages of Bhṛgu and Aṅgiras (_bhṛgv-aṅgirasa-vaṃśajāḥ_), grew angry—yet neither excessively enraged nor overly wrathful (_nātikruddhātimanyavaḥ_)—and cursed him, O best of Raghus:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्रोधो जिघांसा । मन्युरमर्षः । अतिक्रुद्धा अतिमन्यवश्च न भवन्तीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नातिक्रुद्धातिमन्यवः । क्रोधो जिघांसा मन्युरमर्षः । अतिक्रुद्धा अतिमन्यवश्च न भवन्तीति तथा ॥ ३७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1108,6 +1280,16 @@ Then the great sages, sprung from the lineages of Bhṛgu and Aṅgiras (_bhṛg
 **34:** “That strength relying upon which you torment us, O leaper (_bādhase yat samāśritya balam asmān plavaṅgama_)—bewildered by our curse (_asmākaṃ śāpa-mohitaḥ_), you shall not know it for a long time (_tad dīrgha-kālaṃ vettāsi na_)! Only when your renown is recalled to you (_yadā te smāryate kīrtiḥ_) shall your strength wax anew (_tadā te vardhate balam_)!”
 
 **35:** Thereupon, robbed of [awareness of] his fiery splendor and vigor (_hṛta-tejaujāḥ_) by the potency of the great sages’ words (_maharṣi-vacanaujasā_), he attained a gentle disposition (_mṛdu-bhāvaṃ gataḥ_) and roamed those very hermitages (_eṣośramāṇi tāny eva ... ’carat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तद्दीर्घेति । तद्बलमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत् बलम् ॥ ३८ ॥
 </details>
 </details>
 
@@ -1322,6 +1504,16 @@ _____________
 
 Verse 7.36.59 closes the massive thirty-six-sarga frame conversation with quiet liturgical cadence. As sunset arrives (अस्तं भास्करे याते), Rāma courteously dismisses the visiting monarchs and monkey chiefs (विसृज्य नृपवानरान्), performs his evening twilight worship strictly according to Vedic precept (सन्ध्यामुपास्य विधिवत्), and only after nightfall withdraws to the inner palace (अन्तःपुरचरः). **Śivasahāya** notes the unified six-quarter syntax (सार्धश्लोक एकान्वयी), preparing Sarga 37’s dawn awakening.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हृततेजौजा अपहृतस्ववीर्यबलज्ञानः । एषो श्रमाणीत्यार्षः संधिः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हृततेजौजाः अपहृतस्ववीर्यबलज्ञान इत्यर्थः । एषोश्रमाणीति आर्षः संधिः ॥ ३९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1360,6 +1552,16 @@ After Ṛkṣarajas’s passing, Vālin becomes king and Sugrīva crown prince; 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having ruled the kingdom of the monkeys for a long time (_rājyaṃ ciraṃ kṛtvā_), that lord of monkeys (_vānarāṇāṃ harīśvaraḥ_), named Ṛkṣarajas, became united with the law of Time (_kāla-dharmeṇa saṅgataḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऋक्षरजस इत्यकारान्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऋक्षरजस इत्यकारान्तोप्यस्ति ॥ ४०-४१ ॥
 </details>
 </details>
 
@@ -1423,6 +1625,16 @@ When he had passed away (_tasminn astamite cātha_), the ministers skilled in st
 
 With Sugrīva, however, he [Hanūmān] formed from childhood (_ābālyaṃ sakhyam abhavat_) an undivided (_advaidham_) and flawless friendship (_chidra-varjitam_), just like that of the Wind with Fire (_anilasyāgninā yathā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वालिनः पदे यौवराज्ये ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वालिनः पदे यौवराज्ये ॥ ४२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1453,6 +1665,11 @@ With Sugrīva, however, he [Hanūmān] formed from childhood (_ābālyaṃ sakhy
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Solely by force of the curse (_śāpa-vaśād eva_), he knew not his own strength (_na veda balam ātmanaḥ_) when the enmity between Vālin and Sugrīva arose, O Rāma (_vāli-sugrīvayor vairaṃ yadā rāma samutthitam_); nor indeed did this Sugrīva, O Rāma, even while driven about by Vālin (_bhrāmyamāṇo ’pi vālinā_),
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्य हनूमतः सुग्रीवेण सह आबाल्यं बाल्यमारभ्य ॥ ४३-४५ ॥
 </details>
 </details>
 
@@ -1490,6 +1707,13 @@ Solely by force of the curse (_śāpa-vaśād eva_), he knew not his own strengt
 **41:** know it, O lord (_deva jānāti na_), nor did this Māruti know the strength within himself (_balam ātmani mārutiḥ_); his might carried off by the sages’ curse (_ṛṣi-śāpāhṛta-balaḥ_), this foremost of monkeys then stood beside him in conflict (_āsthitaḥ sahito raṇe_) like a lion hemmed in by an elephant (_siṃhaḥ kuñjara-ruddho vā_).
 
 **42:** In valor, energy, intellect, and majesty (_parākramotsāha-mati-pratāpa-_), in nobility of character, sweetness, and mastery of policy and counter-policy (_sauśīlya-mādhurya-nayānayaiś ca_), in profundity, skillfulness, high heroism, and fortitude (_gāmbhīrya-cāturya-suvīrya-dhairyaiḥ_)—who in the world is superior to Hanūmān (_hanūmataḥ ko ’bhyadhiko ’sti loke_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदा वैरमुत्थितं तदैष हनुमाञ्शापवशादेवात्मनो बलं न वेद ।
+
+ननु हनूमतो ज्ञानाभावेऽपि सुग्रीवः किममिति न बोधितवांस्तत्राह--न ह्येष इति । वालिना भ्राम्यमाण एष सुग्रीवोऽपि तद्बलं न वेदेत्यनुकर्षः । तदपि देवकार्यं यावदेव । तदा तु जाम्बवता स्मारितः समुद्रतीरे तज्ज्ञातवान् । उक्तमेव पुनराह--देवेति ।
 </details>
 </details>
 
@@ -1533,6 +1757,11 @@ _________________
 
 Moreover, wishing to master grammar (_vyākaraṇaṃ grahīṣyan_), facing the Sun (_sūryonmukhaḥ_) and eager to question him (_praṣṭu-manāḥ_), this immeasurable lord of monkeys (_aprameyaḥ ... kapīndraḥ_) journeyed from the Mountain of Sunrise to the Mountain of Sunset (_udyad-girer asta-giriṃ jagāma_), holding fast the great treatise (_granthaṃ mahad dhārayan_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रणे युद्धादौ स्वबलमास्थितो भूत् ॥ ४६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1567,6 +1796,28 @@ Moreover, wishing to master grammar (_vyākaraṇaṃ grahīṣyan_), facing the
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Complete with aphorisms, gloss, explanatory words, and compendium (_sa-sūtra-vṛtty-artha-padaṃ ... sa-saṅgraham_), that lord of monkeys masters the great-meaning treatise (_mahārthaṃ ... sāddhyati vai kapīndraḥ_); indeed no one is his equal in scripture (_śāstre_), in erudition (_vaiśārade_), or likewise in the science of Vedic meter (_cchandagatau tathaiva_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पराक्रमो मह-
+
+२९ ॥ प्रावर्तत । प्रावर्तयदित्यर्थः । शंभुना ब्रह्मणा ।  
+३८ ॥ अद्वैधमेकप्रकारम् । आबाल्यं बाल्यमारभ्य ।  
+४१ ॥ तदा सुग्रीवविपत्समये आह्वतबलोऽपहृतस्वबलपरिज्ञानः, अतएव रणे कुञ्जररुद्धः सिंह इव सहितः सुग्रीवसहितो यमास्थितः स्थित एव, न तु युद्धं कृतवानिति । ऽसिंहः कुञ्जररुद्धेवऽ इति पाठान्तरम् । तत्र संधिराषः ।  
+त्वापि युद्धकार्येफूत्साहः । उत्साहपदेनेतरकार्यविषयः सः । मतिरर्थनिर्धारणम् । प्रतापः प्रभावः । सौशील्‍यं सुस्वभावत्वम् । माधुर्यं वाचि । नयानयौ तत्परिज्ञाने । प्रवृत्चिनिवृत्ती इत्यन्ये । गाम्भीर्यमापद्यक्षोभः । सुवीर्यं स्वरक्षणेन परपराभवः । धैर्यमकम्प्यचित्तता । हनूमत एतैर्गुणैः कोऽप्यधिकः । न कोऽपीत्यर्थः ।  
+उद्यद्विरेरुदयगिरेः । महद्रन्थं धारयन्नर्थतः पाठतश्च गृह्णन् । धारयनप्रमेय इति नुडभाव आर्षः । सूर्यसांमुख्यार्थं तावद्भमनम् ।  
+४५ ॥ उक्तमेव स्पष्टयति-सर्वासिविति । अयं गुरुं प्रस्पर्धते । प्रवीविविक्षोर्युगान्ते भूमिमाप्लावयितुं तां प्रकर्षेण विशेषेण वेष्टुमिच्छोः । प्रवी इति दीर्घ आर्षः । लोकक्षये युगान्तकाले ।  
+४६ ॥ एषैव एष इव । संधिरार्षः । अन्येऽपि सृष्टाः । तारेयोऽङ्गदः ।  
+५३ ॥ ममैतद्वक्ष्यमाणलक्षणं विज्ञाप्यमस्ति, अत आगतस्पृहोऽहं यद्वदामि तद्भवद्भिर्मत्कृते मन्निमित्तमनुकम्पया कर्तव्यम् ।  
+५४ ॥ अहमागतो वनवासात्पौरादीन्स्वकार्येषु स्थाप्य क्रतून्रकरिष्यामि ।  
+५५ ॥ सदस्या विधिदर्शिनः । महावीर्या महातपोवीर्ययुक्ताः ।  
+५६ ॥ युष्माना-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पराक्रमेति । सौशील्यं सुस्वभावत्वं । माधुर्यं वाचः । नयानयौ प्रवृत्तिनिवृत्ती । गाम्भीर्यं चित्तस्य । धैर्यं आपद्यक्षोभः ॥ ४७ ॥
 </details>
 </details>
 
@@ -1608,6 +1859,14 @@ _________________
 
 In all branches of learning (_sarvāsu vidyāsu_) and in the performance of austerity (_tapo-vidhāne_), he truly rivals the preceptor of the gods (_praspardhate ’yo hi guruṃ surāṇām_); this very knower of the meaning of the nine grammars (_nava-vyākaraṇārtha-vettā_) shall even become Brahmā by your grace (_brahmā bhaviṣyaty api te prasādāt_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उद्यगिरेः उदयगिरेर् इत्य् अर्थः ।  
+महद्-ग्रन्थं व्याकरणग्रन्थं ।  
+धारयन् अर्थतः पाठतश्च गृह्णन्न् इत्यर्थः ।  
+धारयदिति पाठे नुडभाव आर्षः । धारयते इति पाठान्तरम् ॥ ४८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1642,6 +1901,18 @@ In all branches of learning (_sarvāsu vidyāsu_) and in the performance of aust
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Before Hanūmān—who is like the ocean eager to engulf [the earth] (_pravīvivakṣor iva sāgarasya_), like fire eager to consume the worlds (_lokān didhakṣor iva pāvakasya_), and like Death himself at the dissolution of an eon (_yuga-kṣaye ... yathāntakasya_)—who shall stand (_hanūmataḥ sthāsyati kaḥ purastāt_)?
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ससूत्रेति ।  
+सूत्रम् अष्टाध्यायी ।  
+लक्षणं वृत्तिः सूत्रार्थमात्रप्रतिपादकग्रन्थः ।  
+अर्थपदं वार्तिकं उक्तानुक्तदुरुक्तिचिन्तानुरूपं ।  
+महार्थं भाष्यं विस्तर-विवरण-रूपं ।  
+संग्रहं प्रकरणादि ।  
+**साध्यति** साधयति धारयतीत्यर्थः ।  
+शास्त्रान्तरेष्वपि वैशारदे वैदुष्ये । छन्दगतौ छन्दः-शास्त्रे ॥ ४९-५० ॥
 </details>
 </details>
 
@@ -1718,6 +1989,11 @@ _________________
 
 Thus has all that you ask of me been recounted (_tad etat kathitaṃ sarvaṃ yan māṃ tvaṃ paripṛcchasi_): this deed of Hanūmān in his childhood (_hanūmato bāla-bhāve_) has been related by me.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रवीविवक्षोर्युगान्ते भूमिमाप्लावयितुं प्रकर्षेण विशेषेण वेगमिच्छोः । युगक्षये काले युगान्तकाल इत्यर्थः ॥ ५१ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1760,6 +2036,11 @@ Leaving Rāma, Lakṣmaṇa, and the allies filled with wonder, Agastya announce
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing what Agastya had related (_śrutvā ’gastyasya kathitam_), Rāma and Saumitri (_rāmaḥ saumitrir eva ca_), together with the monkeys and the rākṣasas (_vānarā rākṣasaiḥ saha_), attained supreme astonishment (_vismayaṃ paramaṃ jagmuḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एषेवेति संधिरार्षः । तारेयोङ्गदः ॥ ५२-५९ ॥
 </details>
 </details>
 
@@ -1993,6 +2274,11 @@ Inviting the sages to serve as supervising priests at his future sacrifices, Rā
 
 “Taking refuge in you whose stains have been cleansed away by austerity (_yuṣmān samāśritya tapo-nirdhūta-kalmaṣān_), favored by my ancestors (_anugrahītaḥ pitṛbhiḥ_), I shall become utterly serene and fulfilled (_bhaviṣyāmi sunirvṛtaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मम एतद्वक्ष्यमाणं विज्ञाप्यमस्ति । आगतस्पृहोहं यद्वदामि तद्भवद्भिः मत्कृते मन्निमित्तं अनुकम्पया कर्तव्यम् ॥ ६० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2027,6 +2313,11 @@ _________________
 
 “Therefore you must come here continually, assembled together (_tad āgantavyam aniśaṃ bhavadbhir iha saṅgataiḥ_)!” Hearing this, Agastya and the other sages of sharpened vows (_ṛṣayaḥ saṃśita-vratāḥ_) replied to him, “So be it (_evam astu_)!” and prepared to depart (_prayātum upacakramuḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आगतः वनादागतः अहम् ॥ ६१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2058,6 +2349,11 @@ _________________
 
 Having spoken thus, all those sages departed by the way they had come (_gatāḥ sarve ṛṣayas te yathāgatam_); and Rāghava, filled with wonder (_vismitaḥ_), pondered that very purpose (_tam evārthaṃ cintayām āsa_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सदस्याः विधिदर्शिनः । महावीर्याः महातपोवीर्याः ॥ ६२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2088,6 +2384,11 @@ Having spoken thus, all those sages departed by the way they had come (_gatāḥ
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, when the sun had gone to its setting (_astaṃ bhāskare yāte_), having dismissed the kings and monkeys (_visṛjya nṛpa-vānarān_) and duly worshipped the evening twilight (_sandhyām upāsya vidhivat_), that best of men, when night had set in (_pravṛttāyāṃ rajanyām_), entered the inner apartments (_so ’ntaḥpuracaro ’bhavat_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनुग्रहीतइति । अनुगृहीत इत्यर्थः । अनिशं सुनिर्वृत इत्यन्वयः ॥ ६३-६४ ॥
 </details>
 </details>
 
@@ -2140,6 +2441,11 @@ Then, when the sun had gone to its setting (_astaṃ bhāskare yāte_), having d
 <details><summary>अनुवाद (कन्नड)</summary>
 
 हीगॆ मातुकतॆयाडि ऎल्ल ऋषिगळु बन्द हागॆये हॊरटु होदरु. इत्त श्रीरामचन्द्रनु विस्मितनागि अवर मातुगळ कुरितु विचार माडतॊडगिदनु.॥61½॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तमेवार्थं यागरूपप्रयोजनम् ॥ ६५-६६ ॥
 </details>
 </details>
 

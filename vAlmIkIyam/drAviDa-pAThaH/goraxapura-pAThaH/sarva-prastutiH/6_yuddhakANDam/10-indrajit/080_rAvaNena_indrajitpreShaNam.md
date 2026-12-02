@@ -66,6 +66,11 @@ Enraged at hearing of Makarākṣa's death, Rāvaṇa commands Indrajit to slay 
 
 Hearing that Makarākṣa had been slain, Rāvaṇa, victorious in battle (_samitiṃjayaḥ_), was seized by great wrath and, grinding his teeth (_dantān kaṭakaṭāyya ca_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेन्द्रजिन्निर्गमोशीतितमे – मकराक्षमित्यादि । आविष्टः अभूदिति शेषः ॥ १-३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -190,6 +195,11 @@ two men, on seeing them in the battle-field?"
 
 You conquer in battle Indra of matchless deeds (_apratimakarmāṇam_); how much more, upon seeing two mortals in battle, will you not slay them?”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जयसि अजैषीः । पुनःशब्दस्त्वर्थे । मानुषौ पुनः मानुषौ तु । संयुगे दृष्ट्वापि न वधिष्यसि किं दर्शनमात्रेण वधिष्यस्येवेत्यर्थः ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -291,6 +301,16 @@ there.
 
 And while he was offering oblations into the fire there (_juhvataś cāpi tatrāgnim_), rākṣasī women wearing red turbans (_raktoṣṇīṣadharāḥ striyaḥ_) arrived there in haste where Rāvaṇa&#x27;s son was.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्त्रिय आजग्मुः । होमपरिचारिका इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जुह्वतइति भावलक्षणे षष्ठी । रक्तोष्णीषधराः । ऋत्विग्धारणार्थं रक्तोष्णीषाण्यानयन्त्य इत्यर्थः । लोहितोष्णीषा ऋत्विजः प्रचरन्ति इति श्रुतेः । संभ्रान्ताः त्वरावत्यः । समयातिक्रमो मा भूदिति त्वरया उष्णीषाण्यानिन्युरित्यर्थः ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -357,6 +377,16 @@ melted butter into the sacrificial fire.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Weapons and reed-leaves (_śastrāṇi śarapatrāṇi_), and kindling sticks of _bibhītaka_ wood (_samidho &#x27;tha bibhītakāḥ_), red garments (_lohitāni ca vāsāṃsi_), and a ladle of black iron (_sruvaṃ kārṣṇāyasaṃ tathā_) [were there].
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शस्त्राणीत्यादि व्याख्यातम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शस्त्राणि अभवन्निति शेषः । शरपत्राणि गुन्द्रपत्राणि । गुन्द्रश्च काशजातीयः । गुन्द्रस्तेजनकः शरः इत्यमरः । शस्त्राणि तोमराणि । सतोमरैरित्यनुवादात् । शस्त्राणि शरपत्राणि च परिस्तरणान्यभवन् । विभीतकाः समिधः इध्मानि अभवन् । वासांसि ऋत्विगुष्णीषवासांसि लोहितान्यभवन् । कार्ष्णायसं स्रुवमासीत् ॥ ७–८ ॥
 </details>
 </details>
 
@@ -457,6 +487,16 @@ mighty flames, when it was fully aroused by that single offering.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Of that smokeless fire of great flames (_vidhūmasya mahārciṣaḥ_), kindled by a single oblation (_sakṛddhomasamiddhasya_), there appeared those auspicious signs (_liṅgāni_) which foretell victory.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विजयं दर्शयन्ति चेत्यत्र जीवतः पुनर्नगरप्रवेश एवात्र जयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विजयं दर्शयन्ति विजयसूचकानि ॥ ९-१० ॥
 </details>
 </details>
 
@@ -559,6 +599,16 @@ ascended an excellent and splendid chariot, capable of disappearing from sight.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having offered oblations into the fire and gratified the gods, Dānavas, and rākṣasas (_tarpayitvātha devadānavarākṣasān_), he mounted his splendid, foremost chariot capable of vanishing (_antardhānagatam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राक्षसांस्तर्पयित्वा । अभिचारयागीयानिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्तर्धानगतं अन्तर्धानशक्तियुक्तम् ॥ ११–१२ ॥
 </details>
 </details>
 
@@ -663,6 +713,16 @@ with carved images of antelopes, full moons and crescents.
 
 Blazing in its form (_jājvalyamāno vapuṣā_) and sheathed in refined gold (_tapanīyaparicchadaḥ_), that chariot was adorned all over with figures of deer and with full moons and crescents (_mṛgaiś candrārdhacandraiś ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वपुषा स्वरूपेण जाज्वल्यमानो रथ इति शेषः । मृगैश्चित्रमयैः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मृगैः मृगाकारप्रतिमाभिः । चन्द्रैः चन्द्राकारैः । अर्धचन्द्रैः रचनाविशेषैः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -711,6 +771,16 @@ rings of gold and decorated with cat's eye gems.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Furnished with great bracelets of Jāmbūnada gold (_jāmbūnadamahākambuḥ_) and gleaming like a blazing fire, Indrajit&#x27;s banner-staff (_ketuḥ_) was adorned with cat&#x27;s-eye gems (_vaidūryasamalaṃkṛtaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जाम्बूनदमया महान्तः कम्बवो वलया यस्य । ऽकम्बुर्ना वलये शङ्खेऽ इत्यमरः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जाम्बूनदमहाकम्बुः सौवर्णमहावलययुक्तः । कम्बुर्ना वलये शङ्खे इत्यमरः ॥ १४-१५ ॥
 </details>
 </details>
 
@@ -819,6 +889,16 @@ that indrajit, who was ever victorious in war, spoke as follows:
 
 Sallying forth from the city (_abhiniryāya nagarāt_), that battle-victorious Indrajit offered oblations into the fire with rākṣasa spells (_rākṣasair mantraiḥ_) and, having attained the power of invisibility (_antardhānagataḥ_), spoke:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राक्षसैर्मन्त्रैर्नैरृतिदैवत्यमन्त्रैः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राक्षसैः निर्ऋतिदेवताकैः । अन्तर्धानगतः अन्तर्धानशक्तिं प्राप्तः । अतः इत्युक्त्वान्तरधीयतेत्यनेन न विरोधः ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -873,6 +953,13 @@ today."
 
 “Slaying in battle today those two who have falsely gone forth as ascetics (_mithyā pravrajitau_) in the forest, I shall bestow upon my father Rāvaṇa preeminent victory in battle!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३९ ॥ प्रधावन्त प्राधावन्त ।  
+४१ ॥ नवम्यां पूर्वरात्रेऽस्य वधः ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्ड नवसप्ततितमः सर्गः ।  
+७९ ॥ कटकटाय्येत्यार्षो ल्यप् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -919,6 +1006,11 @@ will create a great spleasure". Thus speaking, Indrajit vanished from thes sight
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having slain Rāma and Lakṣmaṇa today [and rendered] the earth devoid of Vānaras (_nirvānarām urvīm_), I shall create supreme joy!”—so saying, he vanished from sight (_antardhīyata_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अद्य हवेत्यादिश्लोकद्वयमेकान्वयं । अद्य निर्वानरामिति । पितुरित्यध्याहारः । पितुः परमप्रीतिं परमप्रीतिं प्रति । पितुः प्रीतिमुद्दिश्येत्यर्थः । अद्य सलक्ष्मणं रामं हत्वा उर्वी निर्वानरां करिष्य इति संबन्धः ॥ १७–१९ ॥
 </details>
 </details>
 
@@ -1030,6 +1122,16 @@ having mighty prowess, looked like three- hooded serpents in the middle of the m
 
 He beheld those two heroes of great valor stationed in the midst of the Vānaras (_vānaramadhyagau_), loosing networks of arrows (_sṛjantāv iṣujālāni_) like two three-headed serpents (_nāgau triśirasāv iva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तूणी धनुः संबन्धात्रिशिरो नागत्वोत्प्रेक्षा । सृजन्तौ स्रक्ष्यन्तौ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नागौ त्रिशिरसाविवेति दृष्टान्तेन रामलक्ष्मणयोर्महापुरुषलक्षणपृथुलोन्नतभुजशिरस्कवं द्योत्यते । सृजन्तौ स्रक्ष्यन्तौ । सकलराक्षसक्षयकारिणावित्यर्थः ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1078,6 +1180,16 @@ his bow, he covered them with a flood of arrows, as the rainy clouds do.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Reflecting, “These are those two!” (_imau tāv iti saṃcintya_), and stringing his bow (_sajyaṃ kṛtvā ca kārmukam_), he overspread [them] with streams of arrows (_saṃtatāneṣudhārābhiḥ_) like a rain-laden storm-cloud (_parjanya iva vṛṣṭimān_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इमौ ताविति संचित्य सकलराक्षसहन्ताराविति स्मृत्वेषुधाराभिरिषुवर्षैः संततान्पूरयामास । सर्वा दिश इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सन्ततान ववर्ष ॥ २१ ॥
 </details>
 </details>
 
@@ -1131,6 +1243,11 @@ Rama and Lakshmana with his sharp arrows.
 
 Stationed beyond the range of sight (_acakṣurviṣaye tiṣṭhan_) upon his sky-coursing chariot (_vaihāyasarathaḥ_), in battle he pierced those two, Rāma and Lakṣmaṇa, with sharp arrows.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वैहायसं विहायसा गमनम् ॥ २२-२४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1176,6 +1293,11 @@ bows and revealed divine missiles.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Encompassed (_parītau_) by the speed of his arrows, Rāma and Lakṣmaṇa fitted their bows with shafts (_dhanuṣī saśare kṛtvā_) and set in motion celestial missiles (_divyam astraṃ pracakratuḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परीतौ व्याप्तौ । प्रचक्रतुः प्रादुश्चक्रतुः ।
 </details>
 </details>
 
@@ -1232,6 +1354,11 @@ sun.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Though covering the sky with networks of arrows (_śarajālaiḥ_), those two mighty warriors did not touch him at all (_naiva pasparśatuḥ_) with their sun-bright missile-shafts (_astraiḥ sūryasaṃkāśaiḥ śaraiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्त्रैरस्त्रमन्त्राभिमन्त्रितैः शरैस्तमिन्द्रजितं नैव पस्पर्शतुः पस्पृशतुः । अन्तर्हितत्वादिति भावः ।
 </details>
 </details>
 
@@ -1293,6 +1420,16 @@ quarters also invisible, by enclosing them with mist-liek darkness.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 For covering the sky, that glorious warrior created a darkness of smoke (_dhūmāndhakāraṃ ca cakre_) and concealed the quarters (_diśaś cāntardadhe_), which were enveloped in a darkness of mist (_nīhāratamasā vṛtāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धूमान्धकारं चक्रे । माययेति शेषः । दिशश्चान्तर्दधे ऽन्तर्धापयामास । नीहारवशात्तदविवेकं मायया संपाद्यामासेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नभः प्रच्छादयन् । हेतौ शतृप्रत्ययः । अन्तर्धापयामासेत्यर्थः । धूमान्धकारमिति नीहारतमसावृता इति च पूर्वमेवोत्पातकलुषत्वमुच्यते । घनान्धकारे घनकालिमवति ॥ २५–२९ ॥
 </details>
 </details>
 
@@ -1469,6 +1606,11 @@ as he was, instructed Indrajit, his son to proceed to the battle-field.
 
 Enraged in battle, Rāvaṇa&#x27;s son fiercely pierced Rāma in all his limbs (_sarvagātreṣu_) with sun-bright, boon-bestowed arrows (_śarair dattavaraiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दत्तवरैर्वरदत्तैः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1568,6 +1710,16 @@ piercing him, fell to the ground, soaked in blood.
 
 Reaching Rāvaṇa&#x27;s son in the sky (_antarikṣe samāsādya_) and lacerating him (_nikṛtya_), those heron-feathered winged shafts (_kaṅkapatriṇaḥ patagāḥ_) fell upon the earth bathed in blood (_śoṇitāplutāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कङ्कपत्रिणस्ते पतगा बाणा अन्तरिक्षे रावणिं समासाद्य तं निकृत्य विद्धा भूमौ शोणितोक्षिताः पेतुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पतगाः पक्षिणो भूत्वा । तथा वेगवन्त इत्यर्थः ॥ ३०–३३ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1632,6 +1784,11 @@ off those arrows which were falling on them with many arrows called by the name 
 
 Blazing exceedingly (_atimātraṃ dīpyamānau_) amid that flood of arrows, those two foremost of men severed those falling shafts with many broad-headed arrows (_bhallair anekair vicakartatuḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तानिषून्निन्द्रजित्त्यक्तबाणान्विचकर्ततुरित्यार्षो गुणः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1687,6 +1844,11 @@ direction from which they saw the aforesaid sharp arrows, fallen.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 For from whatever quarter those two sons of Daśaratha saw sharp arrows falling (_śarān nipatitāñ śitān_), toward that quarter they loosed an excellent missile (_sasṛjāte &#x27;stram uttamam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यतो यस्यां दिशि ततस्तस्यां दिशि ।
 </details>
 </details>
 
@@ -1788,6 +1950,11 @@ shafted arrows, appeared like two Kamshuka trees in flowering.
 
 Deeply pierced by him with closely massed, gold-feathered shafts (_rukmapuṅkhaiḥ susaṃhataiḥ_), those two heroic sons of Daśaratha shone like two flowering _kiṃśuka_ trees (_puṣpitāv iva kiṃśukau_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुसंहितैः सुष्ठु निर्मितैः ॥ ३४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1841,6 +2008,16 @@ him whatsoever could be known.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 No one knew his swift course (_nāsya vegagatiṃ kaścit_), nor his form, nor his bow or arrows, nor was anything else of him known, like that of the sun in a mass of clouds (_sūryasyevābhrasamplave_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभ्रसंप्लवे सूर्यस्य गत्यादिकमिव नास्य वेगयुक्तगत्यादिकं किंचिद्विदितम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभ्रसंप्लवे मेघावरणे ॥ ३५-३८ ॥
 </details>
 </details>
 
@@ -2085,6 +2262,22 @@ mssiles with great impetuosity and which are equal to venomous serpents."
 
 **40:** “Rather, I shall make an effort for the slaying of him alone (_tasyaiva tu vadhe yatnaṃ kariṣyāmi_), O mighty-armed one; we two shall summon forth (_ādekṣyāvaḥ_) missiles of great speed resembling venomous serpents (_āśīviṣopamān_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अयुध्यमानं
+
+अन्तर्धानगतोऽन्तर्धानशक्तिं प्राप्तः ।  
+१७ ॥ रामं हत्वा निर्वानरामुर्वी कृत्वा पितुः प्रीतिं करिष्ये इत्यर्थः । यत्त्वेवमादिवचसां रामस्तुतिपरतया क्लेशेन व्याख्यानं तद्वृथैव । कवेः कविनिबद्धवक्तुश्च तथातात्पर्याभावादिति । एतत् सजातीयवालिवाक्यावसरे निरूपितम् ।  
+२१ ॥ वैहायसरथ आकाशगामी रथो यस्य सः । अचक्षुर्विषये तिष्ठन् । इदं युद्धं तद्रात्रावेव मध्यरात्रे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रच्छन्नं युद्धभीत्या प्रच्छन्नं । पलायन्तं पलायमानम् ॥ ३९ ॥
+
+आदेक्ष्यावः प्रयोक्ष्यावः । अस्त्रान् अस्त्राणि । लिङ्गव्यत्यय आर्षः ॥ ४०-४१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2201,6 +2394,11 @@ remains completely hidden in this manner."
 
 Even if this one enters the earth (_bhūmiṃ viśate_) or heaven, or the netherworld (_rasātalaṃ vāpi_) or the vault of the sky—even though hidden thus (_evaṃ vigūḍho &#x27;pi_), burned by my missiles (_mamāstradagdhaḥ_), he shall fall lifeless upon the surface of the earth!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भूमिं भूविवरं । विशते । आत्मनेपदमार्षं । दिवं स्वर्गम् ॥ ४२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2273,6 +2471,11 @@ furious Indrajit, the demons of cruel deeds.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having spoken this word of great import (_vacanaṃ mahārtham_), that great-souled foremost hero of the Raghus, surrounded by the bulls among leaping monkeys (_plavagarṣabhair vṛtaḥ_), swiftly pondered (_tvaritaṃ nirīkṣate_) the slaying of that fierce demon of cruel deeds.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्लवगर्षभैः वृतः निरीक्षते । उपायं चिन्तयति स्मेत्यर्थः ॥ ४३ ॥
 </details>
 </details>
 

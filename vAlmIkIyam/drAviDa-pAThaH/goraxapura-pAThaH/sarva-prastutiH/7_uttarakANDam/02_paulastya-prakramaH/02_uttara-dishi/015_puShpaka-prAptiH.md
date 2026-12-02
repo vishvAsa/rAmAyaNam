@@ -118,6 +118,11 @@ _________________
 
 Addressed thus (_evam uktaḥ_), the mighty-armed, most invincible Maṇibhadra (_mahābāhur māṇibhadraḥ sudurjayaḥ_), surrounded by four thousand yakṣas (_vṛto yakṣa-sahasrais tu caturbhiḥ_), joined battle (_samayodhayat_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+माणिचारः माणिभद्रः ॥ १-१३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -315,6 +320,11 @@ And by the enraged Mārīca, eager for battle (_kruddhena ... mārīcena yuyutsu
 
 What comparison is there, O tiger among men (_puruṣavyāghra_), between the straightforward warfare of the yakṣas (_yakṣārjavaṃ yuddham_) and the combat of the rākṣasas grounded in the power of illusion (_māyā-balāśrayam rakṣasām_)? For that reason they prevailed in battle (_tena te ’bhyadhikā yudhi_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे चतुर्दशः सर्गः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -382,6 +392,13 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, whirling his mace (_gadāṃ samāvidhya_), Maṇibhadra struck the rākṣasa Dhūmrākṣa upon the head (_dhūmrākṣas tāḍito mūrdhni_), and reeling in distress (_vihvalaḥ_), he collapsed to the earth (_sa papāta ha_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१४ ॥ अथ पुष्पक्रमहः-तत इति । लक्ष्य लक्षयित्वा । मणिचारो माणिभद्रः ।
+
+८ ॥ ते राक्षसाः ।
 </details>
 </details>
 
@@ -492,6 +509,18 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Struck thus (_tāḍitaḥ_), [Rāvaṇa] dealt a blow in battle upon Maṇibhadra’s diadem (_māṇibhadrasya mukuṭe prāharad raṇe_), and by that stroke of his (_tena prahāreṇa_), his diadem slipped awry to one side (_mukuṭaṃ pārśvam āgatam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१३ ॥ ताडित इति । तिसृभिः शक्तिभिस्ताडितो राक्षसेन्द्रो गदया माणिभद्रस्य मुकुटे मुकुटस्थले प्राहरत् । तच्च मुकुटस्थलं तेन प्रहारेण पार्श्वमेकपार्श्वमागतं प्राप्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ताडितः शक्तिताडितः । रावणः माणिभद्रं गदया मुकुटे प्राहरत् । तच्च मुकुटं प्रहारात्पार्श्वमागतम् ॥ १४ ॥
+
+संयुध्यमानेन माणिभद्रेण विष्टब्धो निरुद्धः न व्यकम्पत ॥ १५-१६ ॥
 </details>
 </details>
 
@@ -676,6 +705,11 @@ _____________
 
 Shifting from _Anuṣṭubh_ into the stately lyric rhythm of _Puṣpitāgrā_, Vālmīki seals the sarga with a luminous closing tableau. **Śivasahāya** paraphrases the stanza concisely: gleaming with spotless diadem and garlands (विमलकिरीटहारवान्) after winning his vast triumph, Rāvaṇa shines atop the supreme aerial car like a bright fire set within an assembly hall (सदसि गतः सन् अनल इव रराज). The image captures Rāvaṇa’s perilous grandeur—dazzling in sovereign splendor, yet a consuming flame poised to scorch the cosmos.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१४ ॥ संनादो रक्षसाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -706,6 +740,16 @@ Shifting from _Anuṣṭubh_ into the stately lyric rhythm of _Puṣpitāgrā_, 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon from afar appeared the Lord of Wealth [Kubera], mace in hand (_dūrāt pradadṛśe dhanādhyakṣo gadādharaḥ_), attended by Śukra and Prauṣṭhapada (_śukra-prauṣṭhapadābhyām_) and surrounded by the treasures Padma and Śaṅkha (_padma-śaṅkha-samāvṛtaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१५ ॥ पद्मशङ्खसमावृतः शङ्खपद्मनिध्यभिमानिदेवसंवृतः शुक्रप्रौष्ठपदाभ्यां निधिरक्षकमान्त्रिभ्यां सह धनाध्यक्षः प्रददृशे भ्रातरमिति संबन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शङ्खपद्मसमावृतः शङ्खपद्मनिध्यभिमानिदेवैः संवृतः । शुक्रप्रोष्ठपदाभ्यां च सह प्रददृशे । शुक्रप्रोष्ठपदौ मन्त्रिणौ ॥ १७ ॥
 </details>
 </details>
 
@@ -738,6 +782,16 @@ Thereupon from afar appeared the Lord of Wealth [Kubera], mace in hand (_dūrāt
 
 Beholding his brother in battle (_dṛṣṭvā bhrātaraṃ saṅkhye_), stripped of all reverence [toward elders] by reason of his father’s curse (_śāpād vibhraṣṭa-gauravam_), that wise sovereign spoke words befitting the lineage of the Grandsire [Brahmā] (_yuktaṃ paitāmahe kule_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१६ ॥ शापाद्विश्रवसः कृताद्दारुणस्वभावो भविष्यतीति शापात् । विभ्रष्टगौरवं वन्दनादिप्रयोजकश्रेष्ठत्वगौरवरहितम् । अकृतवन्दनादिव्यवहारमिति यावत् । पैतामहे कुले युक्तं तत्कुले उत्पत्तेर्युक्तं वचनमुवाचेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शापात् पितृकृतदारुणत्वशापात् । विभ्रष्टगौरवः वन्दनादिप्रयोजकज्येष्ठगौरवरहितः । युक्तमिति । पैतामहे कुले उत्पचेरिति शेषः ॥ १८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -768,6 +822,16 @@ Beholding his brother in battle (_dṛṣṭvā bhrātaraṃ saṅkhye_), stripp
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Because you will not heed me even as I restrain you, O fool (_yan mayā vāryamāṇas tvaṃ nāvagacchasi durmate_), you shall comprehend it hereafter (_paścād ... jñāsyase_) when, reaping the fruit of this deed (_asya phalaṃ prāpya_), you have gone to hell (_nirayaṃ gataḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१७ ॥ वार्यमाणः । असद्वृत्तादिति शेषः । नावगच्छसि । अस्य मद्वचनाकरणस्य पूज्यपूज्यान्यतिक्रमादिदोषस्य च फलं परिपाकं प्राप्य तद्वशात्निरयं गतो ज्ञास्यसे । अहं साधु न कृतवान्, किं
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यदिति ॥ अस्य फलं कुलाचारस्य फलं परिपाकं प्राप्य ॥ १९-२० ॥
 </details>
 </details>
 
@@ -839,6 +903,11 @@ Kubera warns Rāvaṇa that unrecognized sin works like swallowed poison, that t
 
 “The gods no longer look kindly upon you for any righteous deed (_devatā nābhinandanti dharma-yuktena kenacit_); brought thereby to such a cruel state (_yena tvam īdṛśaṃ bhāvaṃ nītaḥ san_), you cannot comprehend [your peril] (_nāvabuddhyase_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धर्मयुक्तेन तव केनचिद्व्यापारेण त्वामिदानीं नाभिनन्दन्ति । धर्माभावात्त्वयि विमुखा भवन्तीत्यर्थः । येन देवतावैमुख्येन । त्वमीदृशं क्रूरं भावं नीतः सन्नावबुध्यसे ॥ २१-२२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -869,6 +938,11 @@ Kubera warns Rāvaṇa that unrecognized sin works like swallowed poison, that t
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Indeed, whoever despises mother, father, and preceptor (_mātaraṃ pitaraṃ yo hi ācāryaṃ cāvamanyate_) beholds the bitter fruit thereof (_paśyati phalaṃ tasya_) when fallen under the sway of the Lord of the Dead [Yama] (_pretarāja-vaśaṃ gataḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्य मात्राद्यवमानस्य । अत्र मात्रादिपदं पूज्योपलक्षणम् ।
 </details>
 </details>
 
@@ -903,6 +977,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For the deluded man who does not accumulate austerity (_na karoti taporjanam_) while dwelling in this impermanent body (_adhruve hi śarīre_) torments himself afterward (_paścāt tapyate mūḍhaḥ_) when, having died, he beholds his own destiny (_mṛto dṛṣṭvātmano gatim_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तपोर्जनं तपःसंपादनम् । आत्मनो गतिमात्मनः कर्मसंपादितां गतिम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तपसः अर्जनं संपादनम् ॥ २३-२५ ॥
 </details>
 </details>
 
@@ -1005,6 +1089,16 @@ Declaring that wisdom comes from merit rather than whim and refusing further con
 
 “Indeed, right understanding never arises merely at the whim of any foolish man (_kasya cin na hi durbuddheś chandato jāyate matiḥ_); destiny impels all things, and he who is struck down by fate is undone (_daivaṃ ceṣṭayate sarvaṃ hato daivena hanyate_)—whatsoever deed a man performs, a like fruit does he reap (_yādṛśaṃ kurute karma tādṛśaṃ phalam aśnute_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दुर्बुद्धेर्बुद्धिरहितस्य कस्यचित्कस्यापि पुरुषस्य च्छन्दतः पित्रादिसेवां विना स्वेच्छामात्रेण मतिः शुभा मतिर्न जायते, अतो मात्रादिसेवाद्दीनो यादृशं स्वदुर्मत्यनुरूपं दुष्कर्म कुरुते तादृशं तदनुरूपं निरयगामित्वादिरूपं फलमश्नुते प्राप्नोति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दुर्बुद्धेर्बुद्धिरहितस्य कस्यापि पुरुषस्य । छन्दतः पितृमात्रादिसेवां विना स्वेच्छामात्रेण । धीर्मतिः शुभमतिर्न हि जायते ॥ २६-२७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1073,6 +1167,16 @@ _________________
 
 “Thus you are bound for hell (_evaṃ niraya-gāmī tvam_), you whose mind is of such a bent (_yasya te matir īdṛśī_)! No longer shall I converse with you (_na tvāṃ samabhibhāṣiṣye_)—such indeed is the settled rule regarding men of wicked conduct (_asadvṛtteṣv eva nirṇayaḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवमिति । एवं क्रूरकर्मा त्वं निरयागामी भविष्यसि । यस्य त ईदृशी मतिः, अतस्त्वां न समभिभाषिष्ये । एष वासद्वृत्तेषु सद्द्वृत्तानां निर्णयोऽनुष्ठेयनिश्चयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं क्रूरकर्मा त्वं निरयगामी भविष्यसि । यस्य ते ईदृशी मतिः तादृशं त्वां न समभिभाषिष्ये । दुर्वृत्तस्य विषये एष एव हि निर्णय इत्यर्थः ॥ २८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1103,6 +1207,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Addressed thus and battered by him (_evam uktās tatas tena ... samāhatāḥ_), all of [Rāvaṇa’s] ministers headed by Mārīca (_tasyāmātyāḥ ... mārīca-pramukhāḥ sarve_) turned their backs and fled in rout (_vimukhā vipradudruvuḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवमुक्ता रावणवदेव यूयमप्यसंभाष्या इत्युक्ताः । तत एवंवचनानन्तरं तेन धनदेन समाहतास्ताडिता मारीचप्रमुखाः सर्वे विमुखा युद्धविमुखा विप्रदुद्रुवुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रावणवद्यूयमप्यसंभाष्या इत्युक्ता इत्यर्थः । समाहताः धनदेन ताडिताः ॥ २९-३२ ॥
 </details>
 </details>
 
@@ -1205,6 +1319,11 @@ Countering Kubera’s fiery missile with Varuṇa’s watery weapon, Rāvaṇa v
 
 Then Dhanada [Kubera] discharged the fiery weapon (_āgneyam astraṃ ... mumoca_) at him, and the lord of rākṣasas (_rākṣasendraḥ_) countered that missile with the watery weapon of Varuṇa (_vāruṇena tad astraṃ pratyavārayat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततस्तद्विद्रावणानन्तरम् । तेन धनदेन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1235,6 +1354,13 @@ Then Dhanada [Kubera] discharged the fiery weapon (_āgneyam astraṃ ... mumoca
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon that sovereign of rākṣasas (_rākṣaseśvaraḥ_) entered into rākṣasa illusion (_māyāṃ praviṣṭo ’sau rākṣasīm_) and conjured a hundred thousand forms (_rūpāṇāṃ śata-sāhasram_) for [his foe’s] destruction (_vināśāya cakāra ca_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राक्षसेश्वरो रावणो विनाशाय धनदनाशाय रूपाणां शतसाहस्रं चकार ।
+
+रूपाण्याह—व्याघ्र इति ।
 </details>
 </details>
 
@@ -1299,6 +1425,11 @@ Now as a tiger, a boar, a raincloud, a mountain, an ocean, a tree (_vyāghro var
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Many such forms did he keep conjuring (_bahūni ca karoti sma_); those [illusions] alone were visible, but never he himself (_dṛśyante na tv asau tataḥ_)! Then, O Rāma, taking up a mighty weapon (_pratigṛhya ... mahad astram_), Ten-faced Rāvaṇa—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बहूनि शस्त्रवर्षाणि च करोति स्म । तान्येव दृश्यन्ते न त्वसौ तथा मायाप्रयुक्तव्याघ्रादय एव दृश्यन्ते न त्वसौ ।
 </details>
 </details>
 
@@ -1370,6 +1501,16 @@ While the personified Treasures carry the fallen Kubera to Nandana grove and rev
 
 Thereupon, surrounded by the divine Treasures headed by Padma (_padmādibhis tatra nidhibhiḥ ... vṛtaḥ_), that Lord of Wealth [Kubera] was borne away by them to the Nandana grove (_vanam ānīya nandanam_) and revived (_dhanadocchvāsitas taiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निधिभिर्निधिदेवताभिः । धनदोच्छ्वासित इति संधिरार्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मायां प्रविष्टः अदृश्यत्वं प्राप्त इत्यर्थः । निधिभिर्देवताभिः । धनदोच्छ्वासित इति संधिरार्षः ॥ ३३-३८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1400,6 +1541,18 @@ Thereupon, surrounded by the divine Treasures headed by Padma (_padmādibhis tat
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having vanquished Dhanada (_nirjitya ... taṃ dhanadam_), the lord of rākṣasas, delighted at heart (_hṛṣṭa-mānasaḥ_), seized his aerial chariot Puṣpaka (_puṣpakaṃ tasya jagrāha vimānam_) as the emblem of his victory (_jaya-lakṣaṇam_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तु पापमेवेति परितप्स्यसे इत्यर्थः ।  
+१८ ॥ तत्कालानवगतदुःखसाधनस्य कालान्तरे फलपाकतो ज्ञाने दृष्टान्तः—यो हीति ।  
+१९ ॥ दैवतानि ब्रह्मरुद्रादयः । धर्मयुक्तेन केनचित्प्राक्तेन व्यापारेण त्वामिदानीं नाभिनन्दन्ति त्वयि विमुखा भवन्ति । संप्रति त्वयि धर्माभावाद्येन देवतानभिनन्दनेन त्वमीदृशं भावं क्रूरं नीतः प्रापितः सन्नावबुद्ध्यसे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जयलक्षणं जयचिह्नं । ख्यापयन्तीति शेषः ॥ ३९-४६ ॥
 </details>
 </details>
 

@@ -53,6 +53,11 @@ _________________
 
 When the night had dawned (_rajanyāṃ tu prabhātāyām_), having assembled the great sages (_samānīya mahāmunīn_), Rāma spoke to his two sons (_rāmaḥ putrāv uvāca ha_): “Let it be sung by you two without hesitation (_gīyatām aviśaṅkābhyām_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गीयतामित्युवाच । अविशङ्काभ्यां मत्पुत्रत्वविषयशङ्कारहिताभ्यां । मातृवियोगदुः खरहिताभ्यां वा ॥ १-२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -114,6 +119,11 @@ Then, when the great-souled brahmarṣis had taken their seats (_samupaviṣṭe
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 When Sītā had entered the earth through the splendor of her truth (_praviṣṭāyāṃ tu sītāyāṃ bhūtalaṃ satyasampadā_), at the conclusion of that sacrifice (_tasyāvasāne yajñasya_), Rāma was deeply despondent (_paramadurmanāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सत्यसंपदा सत्यवैभवेन । तस्यावसाने यज्ञस्येति । सीतानिर्याणासन्नपूर्वकालइत्यर्थः ॥ ३-४ ॥
 </details>
 </details>
 
@@ -185,6 +195,11 @@ Not beholding Vaidehī (_apaśyamāno vaidehīm_), he deemed this entire world e
 
 **6:** thus having completed the sacrifice in due ordinance (_evaṃ samāpya yajñaṃ tu vidhivat_), that Rāghava—lotus-eyed Rāma (_rāmo rājīvalocanaḥ_)—having dismissed them all,
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वित्तपूर्वं वित्तदानपूर्वमित्यर्थः ॥ ५-७ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -228,6 +243,11 @@ Holding Sītā in his heart, Rāma re-enters Ayodhyā with his two sons, takes n
 
 **8:** That delight of the Raghus chose no other wife besides Sītā (_na sītāyāḥ parāṃ bhāryāṃ vavre_); and at sacrifice after sacrifice (_yajñe yajñe_), to serve in the wife’s role (_patnyartham_), there was a golden image of Jānakī (_jānakī kāñcanī bhavat_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न सीताया इत्यनेन रामस्य एकदारव्रतं सीताप्रतिनिधिनैव यज्ञनिर्वर्तनं च दर्शितम् ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -262,6 +282,11 @@ _________________
 
 For ten thousand years thereafter he performed horse sacrifices (_daśa varṣasahasrāṇi vājimedhān athākarot_), and ten times as many Vājapeyas (_vājapeyān daśaguṇān_) as well as Bahusuvarṇaka rites (_bahusuvarṇakān_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दश वर्षसहस्राणीत्यनेन प्रथमयज्ञ एव सीताया भूप्रवेश इत्युक्तं । बहुसुवर्णकान् बहुसुवर्णकयागान् ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -292,6 +317,11 @@ For ten thousand years thereafter he performed horse sacrifices (_daśa varṣas
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With Agniṣṭomas and Atirātras, with richly endowed Gosava rites (_gosavaiś ca mahādhanaiḥ_), and with other sacrifices furnished with ample sacrificial fees (_kratubhir anyaiś ca ... āptadakṣiṇaiḥ_), that glorious lord worshipped (_īje_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गोसवैः गोसवाख्ययागैः । अश्वमेधसंक्षेपैरिति संक्षेपवचनमेतत्परं वेदितव्यं शतशब्दस्य बहुसंख्यावचनत्वात् । गोशतैश्चेति पाठः ॥ १०-१२ ॥
 </details>
 </details>
 
@@ -512,6 +542,11 @@ _________________
 
 **17:** All those greatly blessed queens (_sarvāḥ ... mahābhāgāḥ_), rejoicing in heaven and reunited with King Daśaratha (_pramuditāḥ svarge rājñā daśarathena ca samāgatāḥ_), obtained the fruit of every dharma (_sarvadharmaṃ ca lebhire_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वधर्मं चेति । सर्वधर्मसाध्यभोगमित्यर्थः ॥ १७-१८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -579,6 +614,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Righteous Rāma offered ancestral treasures worthy of brahmins (_pitryāṇi brahmaratnāni_) and performed exceedingly arduous sacrifices (_yajñān paramadustarān_), gladdening the ancestors and the gods (_pitṝn devān vivardhayan_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पित्र्याणि पितृकर्मापेक्षितानि । ब्रह्मरत्नानि ब्राह्मणदेयवस्तूनि । प्रयच्छति स्मेत्यनुकर्षः । पितॄन् देवान् विवर्धयन् यज्ञांश्चकारेति । पिण्डपितृयज्ञानित्यर्थः ॥ १९ ॥
 </details>
 </details>
 

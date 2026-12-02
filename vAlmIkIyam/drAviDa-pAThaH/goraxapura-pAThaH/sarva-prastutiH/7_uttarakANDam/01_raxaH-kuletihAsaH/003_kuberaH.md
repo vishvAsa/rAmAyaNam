@@ -52,6 +52,12 @@ Following his father Pulastya in austerity, the virtuous sage Viśravas receives
 
 Now Viśravas, the son of Pulastya and foremost of sages (_munipuṅgavaḥ_), in a very short time (_acireṇaiva kālena_) stood steadfast in ascetic austerity (_tapasi sthitaḥ_), even like his father (_piteva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ पौलस्त्याद्विश्रवसः कुबेरोत्पत्तिः-अथेति ।  
+तस्य तद्वृत्तम् । विश्रवसस्तादृशं चरित्रमित्यर्थः । देववर्णिनीं देवसमानरूपां तन्नाम्नीं च ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -231,6 +237,11 @@ _____________
 
 Closing the sarga in stately 12-syllable _Vaṃśastha_ meter, Vālmīki depicts Kubera’s celestial splendor as he visits his father. Both **Rāma Varmā** and **Śivasahāya** identify आलयम् in अप्सरोनृत्यविभूषितालयः specifically with the Puṣpaka aerial chariot itself, graced by dancing Apsarases (अप्सरोनृत्यैर्विभूषितमालयं पुष्पकं यस्य सः, _Tilaka_; अप्सरसां नृत्यैर्विभूषितमालयं पुष्पकं यस्य स वित्तपः, _Śiromaṇi_). Rāma Varmā further glosses अवभासयन् as ‘shining resplendently’ (शोभमानः), underscoring how Kubera radiates solar brilliance even as he bows before his ascetic father.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्य तद्वृत्तं विश्रवसस्तादृशं चरितमित्यर्थः । देववर्णिनीं देवसमानरूपाम् ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -287,6 +298,20 @@ _________________
 
 **6:** —did that knower of righteousness (_dharmajñaḥ_) beget, graced with all brahminical virtues (_sarvair brahma-guṇair yutam_). And upon that child’s birth (_tasmiñ jāte_), the grandsire [Pulastya] (_pitāmahaḥ_) became filled with delight (_saṃhṛṣṭaḥ sambabhūva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रजान्वीक्षिकया प्रजानां शुभाशुभवीक्षणरूपया बुद्ध्या ज्योतिःशास्त्रसिद्धया । अस्योत्पादयिष्यमाणपुत्रस्य श्रेयोगुणं चिन्तयन् ।
+
+तस्यां भार्यायाम् ।
+
+सर्वैर्ब्रह्मगुणैः शमतपःशौचादिगुणैर्युक्तमपत्यं जनयामास । पितामहो वैश्रवणपितामहः । पुलस्त्य इत्यर्थः । अत्र स्थाने प्रजान्वेषिकयेत्यर्धमिति कतकस्वरसः । प्रजामन्विच्छति प्रजान्वेषिका, तद्गुणागुणपर्यालोचिका ज्योतिःशास्त्रविषया बुद्धिः, तयास्य वैश्रवणस्य श्रेयो विचिन्तयन्पुलस्त्यस्तास्मिन्विश्रवसः पुत्रे जाते तुष्टो बभूवेति तेन व्याख्यानात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रतिगृह्येत्यादिलोकपञ्चकमेकं वाक्यं । सर्वैर्ब्रह्मगुणैः । शमदमादिभिरित्यर्थः । पितामहः वैश्रवणपितामहः । पुलस्त्य इत्यर्थः । प्रजामन्विच्छतीति प्रजान्वेषिका प्रत्ययस्थात् इतीत्वं । अस्य विश्रवसस्तस्मिन्पुत्रे जाते तुष्टो बभूव । श्रेयस्करीं धनेशत्वरूपश्रेयः प्राप्तिहेतुभूतां । जन्मलग्नपर्यालोचनया कालान्तरे धनाध्यक्षनामको भविष्यतीति निश्चित्य तत्काले विश्रवसोपत्यत्वाद्वैश्रवण इति विश्रुतो भविष्यतीति नाम च चकार । विश्रवसो विश्रवणं वा इति विश्रवणादेशः ॥ ४-१० ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -328,6 +353,11 @@ Foreseeing that the child will become Lord of Wealth, Pulastya names him Vaiśra
 
 Perceiving his auspicious bent of mind (_śreyaskarīṃ buddhim_)—[reflecting,] “He shall become the Lord of Wealth (_dhanādhyakṣo bhaviṣyati_)”—[Pulastya,] delighted, together with the divine sages (_sārdhaṃ devarṣibhiḥ_), bestowed a name upon him at that time:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्रेयस्करीं धनेशत्वरूपश्रेयःप्राप्तिहेतुभूतां तपोविषयां तस्य बुद्धिं दृष्ट्वा । जन्मलग्नपर्यालोचनयेति शेषः । धनाध्यक्षो भविष्यति कालान्तरे एवंनामा भविष्यतीति संहृष्टो बभूवेत्यन्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -360,6 +390,11 @@ Perceiving his auspicious bent of mind (_śreyaskarīṃ buddhim_)—[reflecting
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Because he is the offspring of Viśravas (_viśravaso ’patyam_) and by his likeness is even as Viśravas himself (_sādṛśyād viśravā iva_), therefore shall he become renowned (_viśrutaḥ_) by the name Vaiśravaṇa (_vaiśravaṇo nāma_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यतो विश्रवसोऽपत्यं रूपसादृश्याद्विश्रवा इव स इवेति व्यवहारविषयस्तस्माद्वैश्रवण इति विश्रुतः प्रसिद्धो भविष्यति नाम । अपत्यप्रत्ययसंनियोगेन विश्रवसो विश्रवणादेशः ।
 </details>
 </details>
 
@@ -454,6 +489,16 @@ While that high-souled one dwelt within the hermitage grounds (_āśrama-pada-st
 
 Practicing austerity (_tapas taptvā_) for thousands of years (_varṣa-sahasrāṇi_) in the great forest (_mahāvane_), disciplined by fierce observances (_yantrito niyamair ugraiḥ_), he performed a most tremendous penance (_sumahat tapaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तपस्तप्त्वालोग्य नियमैर्यन्त्रितः । संजातनियम इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नियमैः यन्त्रितः संजातबन्धनः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -486,6 +531,16 @@ Practicing austerity (_tapas taptvā_) for thousands of years (_varṣa-sahasrā
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 At the completion of each thousand-year span (_pūrṇe varṣa-sahasrānte_), he instituted each successive discipline (_taṃ taṃ vidhim akalpayat_): subsisting upon water (_jalāśī_), feeding solely upon air (_mārutāhāraḥ_), and likewise taking no nourishment at all (_nirāhāraḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तं तं विधिम् । वक्ष्यमाणजलाशित्वादिविधिमित्यर्थः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तं तं विधिं । विधिमेवाह – जलाशीत्यादि ॥ १२-१४ ॥
 </details>
 </details>
 
@@ -525,6 +580,11 @@ Pleased by Vaiśravaṇa’s millennia of penance, Brahmā arrives with Indra an
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thus did those thousands of years (_varṣa-sahasrāṇi_) pass away as though they were a single year (_eka-varṣavat_). Thereupon the greatly resplendent one (_mahātejāḥ_), pleased, together with the hosts of gods led by Indra (_sendraiḥ sura-gaṇaiḥ saha_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ भगवत्प्रसादवैभवमाह—अथ प्रीत इति ।
 </details>
 </details>
 
@@ -590,6 +650,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Vaiśravaṇa addressed the Grandsire (_pitāmaham_) standing before him: “O Blessed Lord (_bhagavan_), I would desire the rank of a World-Guardian (_lokapālatvam_) and the guardianship of all wealth (_vitta-rakṣaṇam_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वित्तरक्षणं अशेषनिधिपतित्वम् ॥ १५-१७ ॥
 </details>
 </details>
 
@@ -684,6 +749,11 @@ Then with a deeply gratified heart (_parituṣṭena cetasā_), Brahmā, togethe
 
 “Accept also this aerial chariot named Puṣpaka (_puṣpakaṃ nāma vimānam_), radiant as the sun (_sūrya-sannibham_), for your conveyance (_yānārtham_), and attain equality with the thirty gods (_tridaśaiḥ samatāṃ vraja_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यदीप्सितं तद्गच्छ निधीशत्वमवाप्नुहि ॥ १८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -722,6 +792,27 @@ After Brahmā and the gods depart to heaven, Vaiśravaṇa humbly asks his fathe
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “May all be well with you (_svasti te ’stu_); we shall all depart even as we came (_yathāgatam_), for we have fulfilled our purpose (_kṛta-kṛtyā vayam_), dear child, having bestowed upon you these two boons (_vara-dvayam_).” Having spoken thus, Brahmā departed to his own abode (_svasthānam_) together with the thirty gods.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गर्भहेतुरिति शेषः ।  
+३३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे द्वितीयः सर्गः ।  
+लोकपालत्वं वित्तलक्षणं वैराजनिधिनाथत्वम् ।  
+१६ ॥ चतुर्थं चतुर्णी पूरणम् । यमादित्रयस्य यत्पदं लोकपालपदं यत्तवेप्सितं त्वं तद्गच्छ निधीशत्वं चाप्नुहि । एवं सति त्वं शक्रादीनां चतुर्थो भविष्यसीति संबन्धः ।  
+१८ ॥ त्रिदशैः समतां व्रज । नत्त्वाद्यिपुत्रत्वेनैव तिष्ठेत्यर्थः ।  
+१९ ॥ वरद्वयं निधीशत्वपुष्पकदानरूपम् ।  
+२२ ॥ निवासन्म् । निवासमित्यर्थः ।  
+२६ ॥ यन्त्ररूपैः शस्त्रैः समावृता ।  
+३० ॥ निवासयामास । निवासमकरोदित्यर्थः ।  
+३१ ॥ प्रमुदितैर्नैरृतानां सहस्रैः सह निवासयामासेति संबन्धः । संपूर्णा धनधान्यादिसर्वैश्वर्यपूर्णा । शासनात्पालनात् ।  
+३४ ॥ अवभासञ्शोभमानः । अप्सरोनृत्यैर्विभूषितमाल्यं पुष्पकं यस्य सः ।  
+३५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे तृतीयः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्रिदशैः समतामिति । नतु ऋषिपुत्रवद्वर्तस्वेत्यर्थः ॥ १९-२७ ॥
 </details>
 </details>
 
@@ -941,6 +1032,11 @@ Viśravas describes the golden, weapon-ringed citadel of Laṅkā atop Trikūṭ
 
 “Empty is that Laṅkā at present (_śūnyā samprati laṅkā sā_), and no lord rules over her (_prabhus tasyā na vidyate_). Therefore, my son (_putra_), go there to take up your abode at your pleasure (_yathāsukham_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यन्त्ररूपैः शस्त्रैः समावृता ॥ २८-३१ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1106,6 +1202,13 @@ And from time to time (_kāle kāle_), that righteous-souled, humble-spirited (_
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Praised by throngs of gods and Gandharvas (_deva-gandharva-gaṇair abhiṣṭutaḥ_), his aerial hall adorned with the dances of Apsarases (_apsaro-nṛtya-vibhūṣitālayaḥ_), illuminating the sky like the sun with his rays (_gabhastibhiḥ sūrya ivāvabhāsayan_), that Lord of Wealth (_vittapaḥ_) journeyed to his father’s presence (_pituḥ samīpaṃ prayayau_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रमुदितैः सह निवासयामासेति योजना ॥ ३२ ॥
+
+संपूर्णाधनधान्यादिसर्वैश्वर्यपूर्णेत्यर्थः ॥ ३३-३६ ॥
 </details>
 </details>
 

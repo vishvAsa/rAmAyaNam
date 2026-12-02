@@ -50,6 +50,11 @@ As Brahmā’s boon-born sleep descends visibly upon Kumbhakarṇa, he begs Rāv
 
 Then, after some time had elapsed (_kālena kenacit_), an intense sleep, sent forth by the Lord of the Worlds [Brahmā] (_lokeśvarotsṛṣṭā_) and taking visible form (_rūpiṇī_), came upon Kumbhakarṇa (_kumbhakarṇasya_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लोकेश्वरेण ब्रह्मणोत्सृष्टा प्रेषिता । रूपिणी मूर्ता ॥ १-३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -119,6 +124,16 @@ _________________
 
 **4:** lovely to behold (_darśanīyam_) and free from all disturbance (_nirābādham_)—they built it for Kumbhakarṇa (_cakrire_), resplendent everywhere with variegated pillars of crystal and gold (_sphāṭikaiḥ kāñcanaiś citraiḥ stambhaiḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विश्वकर्मवत्तत्सदृशाः । विस्तीर्णं योजनम् । तिर्यङ्मानेनेति शेषः । ततस्तिर्यङ्मानात् । एवं च युद्धकाण्डे यद्योजनायतामित्युक्तं तद्विगुणयोजनायतामित्यर्थकं बोध्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विस्तीर्णं योजनमिति । तिर्यङ्भानेनेति शेषः । ततो द्विगुणमायतं । युद्धकाण्डे योजनायतमित्युक्तं द्विगुणयोजनायतपरम् ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -149,6 +164,18 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 with stairways wrought of cat’s-eye gem (_vaiḍūrya-kṛta-sopānam_) and lattices of little bells (_kiṅkiṇī-jālakam_), set with arched portals of ivory (_dānta-toraṇa-vinyastam_) and raised platforms of diamond and crystal (_vajra-sphaṭika-vedikam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किङ्किणीजालकं किङ्किणीनां जालानि यस्मिंस्तत् । दान्ततोरणं दन्तविकारतोरणं तस्य विन्यस्तं विन्यासो यत्र तत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किङ्किणीजालकं प्रान्तेषु किङ्किणीजालयुक्तम् ॥ ५ ॥
+
+दान्तो दन्तविकारः ॥ ६-१० ॥
 </details>
 </details>
 
@@ -356,6 +383,30 @@ Like an elephant sporting in a river (_nadīṃ gaja iva krīḍan_), like the w
 
 **12:** in order to manifest brotherly affection (_saubhrātra-darśanārtham_), Vaiśravaṇa then dispatched to Laṅkā (_laṅkāṃ sampreṣayāmāsa_) a messenger bearing words for Ten-necked Rāvaṇa’s welfare (_daśagrīvasya vai hitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्रुतशापवृत्तान्त इत्यर्थः ।  
+२० ॥ तेन हेतुना । यद्यस्मै इयं कन्या न दीयते तदा दारुणप्रकृतित्वान्मां निगृह्य बलादपि ग्रहीष्यतीति ज्ञानेन महाकुलप्रसूतत्वज्ञानेन चेत्यर्थः ।  
+२१ ॥ लब्धाम् । मयेनेति शेषः ।  
+२२ ॥ भ्रातृभ्यां सह समुपाहरद्धृतवान् । ऽउदवाहयत्ऽ इति पाठान्तरम् ।  
+२४ ॥ सरमाया विभीषणपत्न्या नाम निर्वक्ति-तीरे त्विति ।  
+२५ ॥ तदास्र्या मानससरस्तीर उत्पत्तिकाले । मानसं सरो जलदागमनिमित्ततस्तच्छिशुपर्यन्तं ववृधे । ततो भीतायाः कन्याया आक्रन्दितं श्रुत्वा तस्या मात्रा कन्यास्नेहेन सरो मा वर्धतेत्युक्तम् । ततः सा कन्या सरमाभवत् । पृषोदरादित्वात्साधुः ।  
+२९ ॥ जलधरोपमो जलधरनादोपमः ।  
+३२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे द्वादशः सर्गः ।  
+लोकेश्वरेण ब्रह्मणोत्सृष्टा प्रेषिता । रूपिणी जृम्भादिरूपेण रूपवती । समभवत्प्राप्ता ।
+
+आत्मनः कुलानुरूपं वृत्तं संस्मृत्येति । बोधनीयत्वेनेति शेषः ।
+
+सौभ्रात्रदर्शनार्थं तद्दर्शयितुम् । हितमिति । वक्तुमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुलानुरूपं वृत्तमिति । असक्तमिति शेषः ॥ ११ ॥
+
+हितं हितपरम् ॥ १२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -523,6 +574,16 @@ _____________
 
 Cutting down an unarmed ambassador violates a cardinal law of _rājadharma_—an outrage pointedly reversed when Vibhīṣaṇa later shields Hanūmān in Book V. **Śivasahāya** clarifies the genitive राक्षसानाम् as dative राक्षसेभ्यः (‘gave him to rākṣasas to eat’), while **Rāma Varmā** and **Govindarāja** gloss एनम् as the sword-cloven corpse (खड्गच्छिन्नम्). The chilling juxtaposition in 7.13.40—commissioning auspicious departure-blessings (कृतस्वस्त्ययनः) right after diplomatic murder—propels Rāvaṇa’s chariot toward Kailāsa and the war of Sargas 14–15.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आगमनम् । प्रतिकार्यमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आगमनंप्रतीति कार्यमिति शेषः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -553,6 +614,11 @@ Cutting down an unarmed ambassador violates a cardinal law of _rājadharma_—an
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having inquired after the welfare of the king [Kubera] and his kinsmen (_kuśalaṃ rājño jñātīnāṃ ca_), Vibhīṣaṇa conducted him into the assembly hall (_sabhāyām_) and presented him to the ten-faced Rāvaṇa seated there (_darśayāmāsa tam āsīnaṃ daśānanam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राज्ञो धनदस्य । तं कुबेरदूतम् ।
 </details>
 </details>
 
@@ -585,6 +651,11 @@ Having inquired after the welfare of the king [Kubera] and his kinsmen (_kuśala
 
 Beholding the king blazing there with his own splendor (_dīpyamānaṃ svatejasā_), the envoy honored him with the spoken blessing “Victory!” (_jayeti vācā sampūjya_) and stood silently in respectful attendance (_tūṣṇīṃ samabhivartata_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तूष्णीं समभवत्तते । क्षणमात्रमिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -615,6 +686,11 @@ Beholding the king blazing there with his own splendor (_dīpyamānaṃ svatejas
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the envoy spoke these words to Ten-necked Rāvaṇa (_daśagrīvaṃ dūto vākyam athābravīt_), seated there upon an exquisite couch (_uttama-paryaṅke_) adorned with costly coverlets (_varāstaraṇa-śobhite_):
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राज्ञः कुबेरस्य । तं दूतम् ॥ १४-१६ ॥
 </details>
 </details>
 
@@ -647,6 +723,16 @@ Then the envoy spoke these words to Ten-necked Rāvaṇa (_daśagrīvaṃ dūto 
 
 “O King, I shall declare to you all that your brother has said (_bhrātā tava yad abravīt_)—words worthy, O hero, of both [your parents’] conduct and lineage (_ubhayoḥ sadṛśaṃ vīra vṛttasya ca kulasya ca_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उभयोर्मातापित्रोः कुलस्य तयोर्वृत्तस्य च सदृशम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उभयोरिति । उभयोर्मातापित्रोः । कुलस्याभिजनस्य तयोर्वृत्तस्य च सदृशं यथा तथा ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -677,6 +763,18 @@ Then the envoy spoke these words to Ten-necked Rāvaṇa (_daśagrīvaṃ dūto 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Enough! Sufficient has been done thus far (_sādhu paryāptam etāvat_)—this accumulation of conduct has been made (_kṛtaś cāritra-saṅgrahaḥ_)! Pray let steadfast adherence to dharma be established (_sādhu dharme vyavasthānaṃ kriyatām_), if it be possible (_yadi śakyate_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+साधु सम्यक् । एतावत्पर्याप्तमेतावदेव पापमलम् । इतः परं चारित्रसंग्रहः कृत्यः कार्यः । तदेव दार्थ्याय पुनराह— साध्विति । व्यवस्थानं व्यवस्थिआतिः । यदि शक्यते इत्यनेन क्रूरत्वान्नियोगबुद्धिर्व्यावर्त्यते । कतकस्तु - ऽकृतश्चारित्रसंग्रहःऽ इति पठित्वा साधु सम्यक्चारित्रसंग्रह आचारसंग्रहः कृतः संपादितश्चेदेतावदेव पर्याप्तमिहामुत्राभ्युदयाय । अस्यैव विवरणं साध्वित्याह ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+साधु सम्यक् । चारित्रसंग्रहः कृतश्चेदेतावदेव पर्याप्तं । उक्तमर्थं विवृणोति-साध्वित्यादि । व्यवस्थानं व्यवस्थितिः । यदि शक्यत इत्युक्त्या ज्येष्ठतया नियोगबुद्धिर्व्यावर्तते ॥ १८ ॥
+
+तस्य क्रूरत्वान्मायाचारित्रव्यवस्थानेन विना किं कृतमित्यत्राह — दृष्टमित्यादिना ॥ त्वत्तः त्वया । मम मया । समुद्योग इति । प्रतिक्रियाकरणायेतिशेषः ॥ १९ ॥
 </details>
 </details>
 
@@ -717,6 +815,11 @@ Kubera’s message warns that the gods are mobilizing against Rāvaṇa’s crim
 
 “I have beheld Nandana shattered (_dṛṣṭaṃ me nandanaṃ bhagnam_), I have heard that sages have been slain (_ṛṣayo nihatāḥ śrutāḥ_), and I have heard, O King, of the gods’ concerted mobilization on your account (_devatānāṃ samudyogas tvatto ... mama śrutaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपदेशप्रयोजकमसद्वृत्तं दृश्यते श्रूयते चेत्याह - दृष्टमिति । मे मया त्वत्तस्त्वन्निमित्तो देवतानां समुद्योगः प्रतिक्रियासंपादनविषय इति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -750,6 +853,18 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Many a time have I too been slighted by you (_nirākṛtaś ca bahuśas tvayāham_), O lord of rākṣasas; yet one’s own kinsmen, even when they offend out of childishness (_aparāddhā hi bālyāc ca_), are still to be cherished (_ramaṇīyāḥ svabāndhavāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यद्यपि त्वयाहं निराकृतः, अथापि मम त्वं रक्ष्य एव । तत्र हेतुः - सापराधोऽपीतिं । स्वबान्धवैः पित्रादिभिः ।
+
+त्वद्रक्षणहेतोरेव — अहं त्विति । रौद्रं रुद्रप्रसादकरम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रमणीयाः तोषणीयाः । स्वबान्धवाः बाल्यादज्ञानापराद्धाः त्वया कृतापराधा आसन्नित्यर्थः ॥ २० ॥
 </details>
 </details>
 
@@ -819,6 +934,11 @@ _________________
 
 **23:** “‘Who indeed can this radiant lady be?’ (_kā nv iyaṃ syād iti śubhā_)—with no other motive whatsoever (_na khalv anyena hetunā_) [did I look]; for Rudrāṇī stood there having assumed a form beyond compare (_rūpaṃ hy anupamaṃ kṛtvā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किमिति देव्यां चक्षुर्निपातितं तत्राह - का न्विति । अन्येन हेतुना । विकारादिनेत्यर्थः । का न्विति सूचितविस्मयहेतुमाह — रूपं चेति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -852,6 +972,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “By the Goddess’s divine potency (_devyā divya-prabhāveṇa_) my left eye was scorched (_dagdhaṃ savyaṃ mamekṣaṇam_), and, like a flame dimmed by dust (_reṇu-dhvastam iva jyotiḥ_), it turned tawny-yellow (_piṅgulatvam upāgatam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दग्धं नष्टम् । सव्येतरत्तु रेणुध्वस्तं रेणुस्पर्शकलुषीकृतम् । ज्योतिषा तेजसा पिङ्गलं तस्य भावस्तत्त्वम् । यद्वा कलुषितज्योतिखिव पिङ्गत्वं प्राप्तमित्यर्थः ।
 </details>
 </details>
 
@@ -892,6 +1017,11 @@ Withdrawing to another Himalayan ridge for eight centuries of silent austerity, 
 
 “Thereupon, proceeding to another broad ridge of that mountain (_anyad vistīrṇaṃ ... gireḥ taṭam_), I silently sustained that mighty vow (_tūṣṇīṃ ... samādhāraṃ mahāvratam_) for eight hundred years (_varṣa-śatāny aṣṭau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समधारं समधारयम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -923,6 +1053,11 @@ Withdrawing to another Himalayan ridge for eight centuries of silent austerity, 
 
 “When that austere observance was completed (_samāpte niyame tasmin_), Lord Maheśvara, the Sovereign God (_devo maheśvaraḥ ... prabhuḥ_), pleased and with a gladdened heart (_prītaḥ prītena manasā_), spoke these words there:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रौद्रं रुद्रप्रसादकव्रतं । इदंतु केदारव्रतमित्याहुः ॥ २१-२८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -953,6 +1088,11 @@ Withdrawing to another Himalayan ridge for eight centuries of silent austerity, 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘For the tawny hue indeed that you incurred from gazing upon the Goddess’s form (_paiṅgalyaṃ yad avāptaṃ hi devyā rūpa-nirīkṣaṇāt_)—I am well pleased with you, O knower of dharma (_prīto ’smi tava dharmajña_), O keeper of noble vows, through this austerity of yours (_tapasānena suvrata_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतद्व्रतं त्वदाचरितं महाव्रतम् ।
 </details>
 </details>
 
@@ -1019,6 +1159,11 @@ _________________
 
 “‘For this steadfast vow (_vrataṃ suniścayam_) was instituted by me of old (_mayā hy utpāditaṃ purā_); therefore, O gentle Lord of Wealth (_saumya ... dhaneśvara_), take delight in friendship with me (_tat sakhitvaṃ mayā ... rocayasva_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रोचयस्व स्वरुचितं कुरु ॥ २९-३० ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1071,6 +1216,11 @@ _________________
 **30:** “‘Conquered by your austerity (_tapasā nirjitaś caiva_), become my companion, O sinless one (_sakhā bhava mamānagha_)! And as for that left eye of yours which was scorched by the Goddess’s potency (_devyā dagdhaṃ prabhāveṇa yac ca savyaṃ tavekṣaṇam_)—
 
 **31:** “‘Because of it, your name shall endure forever as Ekākṣipiṅgalī [“Tawny-Eyed in One Eye”] (_ekākṣi-piṅgalety eva nāma sthāsyati śāśvatam_)!’ Having thus obtained friendship with him (_tena sakhitvaṃ ca prāpya_) and taken leave of Śaṅkara (_anujñāṃ ca śaṅkarāt_), upon returning I have heard of this sinful resolve of yours (_tava pāpa-viniścayaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आगत्य स्वगृहमागत्य । मे स्थितेन मया । अधर्मः तव पापविनिश्चयः श्रुतः ॥ ३१ ॥
 </details>
 </details>
 

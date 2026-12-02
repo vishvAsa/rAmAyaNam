@@ -39,6 +39,15 @@ Setting aside her grief and sipping pure water, Queen Kausalyā pronounces auspi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Her grief and woe she cast aside, 
+Her lips with water purified,
+
+And thus her benison began 
+That mother of the noblest man:
+</details>
+
 <details><summary>मूलम्</summary>
 
 सा विनीय तमायासमुपस्पृश्य जलं शुचि ।  
@@ -81,6 +90,35 @@ of the hand, became purified and performed rites conducive to the welfare of Ram
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Setting aside (_vinīya_) that grief-born exhaustion (_tam āyāsam_) and sipping pure water (_upaspṛśya jalaṃ śuci_), the high-minded (_manasvinī_) mother of Rāma performed auspicious rites of benediction (_maṅgalāni_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तान्येव स्वस्त्ययनानि दर्शयतिसेत्यादि । आयासं क्लेशम् । अप्तनीय  
+त्यक्त्वा । जलमुपस्पृश्य आचम्येत्यर्थः । "उपस्पर्शस्त्वाचमनम्" इत्यमरः ।  
+रोदनस्याशुचिताहेतुत्वात् देवताप्रार्थनस्य शुचिना  
+कर्त्तव्यत्वादुपस्पर्शनमुक्तम् । अत एव शुचिरित्युच्यते । मङ्गलानि  
+मङ्गलाशासनानि
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सेति । आयासं दुःखम् । अपनीय विनीय । जलमुपस्पृश्य आचम्य । मङ्गलानि मङ्गलवचनानि चकार
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह-- सेति । सा कौशल्या तं निश्चितवियोगजनितमायासं दुःखं विनीय  
+विचारेण दूरीकृत्य मङ्गलानि चकार
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स्वस्त्ययनाभिकाङ्क्षिणी बभूवऽ इत्युक्तम्। तामेव काङ्क्षां कौसल्या पूरयतिसाऽपनीयेत्यादि। समायासःशोकः। मङ्गलानिमङ्गलवचनानि ॥ १ ॥
+
+१तमायासङ। च।
+
+२शुचिङ। च
 </details>
 </details>
 
@@ -134,6 +172,38 @@ the footsteps of the virtuous."
 
 “Since you cannot be held back (_na śakyase vārayitum_), go forth now, O best of the Raghus! Return swiftly (_śīghraṃ ca vinivartasva_), and walk in the path of the righteous (_satāṃ krame_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सतां क्रमे सतां मार्गे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नेति । शीघ्रं विनिवर्त्तस्व, चतुर्दशवर्षान्त इति शेषः । सतां क्रमे  
+अभिषेचने
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+न शक्यस इति । सतां क्रमे सतां मार्गे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । हे रघूत्तम इदानीं वारयितुं गमनमिति शेषः । न शक्यते अतः गच्छ अतः  
+सतां महात्मनां क्रमे मार्गे महात्माचरितप्रतिज्ञापालने वर्तस्व शीघ्रं  
+विनिवर्तस्व च वनादिति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+क्रम्यत इति क्रमःमार्गः ॥ २ ॥
+
+१शक्यतेङ। च।
+
+२पथिङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -143,6 +213,20 @@ the footsteps of the virtuous."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'If thou wilt hear no words of mine, 
+Go forth, thou pride of Raghu's line.
+
+Go, darling, and return with speed, 
+Walking where noble spirits lead.
+
+May virtue on thy steps attend. And be her faithful lover's friend.
+
+May Those to whom thy vows are paid 
+In temple and in holy shade,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -187,6 +271,18 @@ discipline , protect you".
 
 “That very _dharma_ which you uphold with joyful affection (_prītyā_) and steadfast observance (_niyamena ca_)—may that _dharma_ itself protect you on every side, O tiger among the Raghus!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यमिति । पालयसि अप्रच्युतमनुतिष्ठसि । धृत्या प्रीत्या । नियमेन समग्रतया ।  
+स वै प्रसिद्धो धर्मः । राघवशार्दूल रघुकुलश्रेष्ठ अभिरक्षतु अभितो रक्षतु  
+। पुनर्द्धर्मपदप्रयोगात् स एव रक्षत्वित्युच्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यमिति । राघवशार्दूल रघुवंशिश्रेष्ठ अभिरक्षतु विघ्नान् विनाशयतु इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -196,6 +292,12 @@ discipline , protect you".
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With all the mighty saints combine 
+To keep that precious life of thine.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -239,6 +341,39 @@ those along with great saints will protect you in the forest.
 
 “Those deities to whom you bow down, O my son, in the shrines and sanctuaries (_deveṣv āyataneṣu ca_)—may they, together with the great sages, protect you in the forest!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवेष्वायतनेषु देवालयेषु । प्रणमसे च । चाद्रक्षितुमिच्छसि च । ते च देवाः । चादृषयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+येभ्य इति । चैत्येषु चतुष्पथेषु । आयतनेषु देवतागृहेषु । ते देवा इति  
+सिद्धम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+येभ्य इति । हे पुत्र देवेषु कान्तिमत्सु आयतनेषु गृहेषु येभ्यः प्रणमसे ते  
+देवाः महर्षिभिः सह सहितं त्वां वने अभिरक्षन्तु "चैत्येषु" इति भूषणपाठः ।  
+महर्षिभिः सह देवा अभिरक्षन्त्वित्यन्वयो वा
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+येभ्यः प्रणमसे, पुत्र २चैत्येष्वायतनेषु च।
+
+ते च त्वामभिरक्षन्तु वने सह महर्षिभिः ॥ ४ ॥
+
+ते चेति। देवा इति शेषः ॥ ४ ॥
+
+१धृत्याङ।
+
+चैत्येषुचतुष्पथेषुअग्निशालासु वा। स्थण्डिलानिदेवपूजास्थलानिगो।
+
+२देवेष्वाङ। च।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -248,6 +383,12 @@ those along with great saints will protect you in the forest.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The arms wise Vis'v?itra gave 
+Thy virtuous soul from danger save.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -291,6 +432,23 @@ are rich in good qualities"
 
 “Those celestial missiles (_astrāṇi_) which were bestowed upon you by the wise Viśvāmitra—may they ever protect you, who are richly endowed with noble virtues (_guṇaiḥ samuditam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गुणैः सद्गुणैः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यानीति । गुणैः समुदितं सद्गुणसम्पन्नम् ॥ २।२५।५,६ ॥
+
+समिदिति । क्षुपाः ह्रस्वशाखाशिफायुक्ताः वृक्षाः "ह्रस्वशाखाशिफः क्षुपः" इत्यमरः । पतङ्गाः पक्षिणः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यानीति । सदा नित्यं गुणैः समुदितं प्रकाशितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -300,6 +458,15 @@ are rich in good qualities"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Long be thy life: thy sure defence 
+Shall b?thy truthful innocence,
+
+And that obedience, naught can tire, 
+To me thy mother and thy sire.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -343,6 +510,34 @@ mother as well as truthfulness, you will belong-lived"
 
 “Protected by your devoted service to your father (_pitṛ-śuśrūṣayā_), by your service to your mother (_mātṛ-śuśrūṣayā_), and by truth (_satyena ca_), O mighty-armed one, live long (_ciraṃ jīva_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मातृशुश्रूषयेति । मातात्र कैकेयी ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पित्रिति । शुश्रूषया सेवया सत्येन चाभिरक्षितस्त्वं चिरं जीव पालय प्रजा  
+इति शेषः । अन्तर्भावितणिजर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पितृशुश्रूषया, पुत्र मातृशुश्रूषया तथा।
+
+सत्येन च, महाबाहो चिरं जीवाभिरक्षितः ॥ ६ ॥
+
+समित्कुशपवित्राणि वेद्यश्चायतनानि च।
+
+स्थण्डिलानि १ विचित्राणि शैला वृक्षाः क्षुपा ह्रदाः ॥ ७ ॥
+
+पतङ्गाः पन्नगास्सिंहाः त्वां रक्षन्तु, नरोत्तम
+
+समित्कुशादौ तदधिष्ठात्र्यो देवता उपलक्ष्यन्ते। क्षुपाःह्रस्वशाखास्तरवः ॥ ७ ॥
+
+१च विप्राणांङ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -361,6 +556,24 @@ Kausalyā invokes the sacred implements of Vedic sacrifice, the mountains, trees
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+May fanes where holy fires are fed, 
+Altars with grass and fuel spread,
+
+Each sacrificial ground, each tree, 
+Rock, lake, and mountain, prosper thee.
+
+Let old Vir?, and Him who made 
+The universe, combine to aid;
+
+Let Indra and each guardian Lord 
+Who keeps the worlds, their help afford,
+
+And be thy constant friend the Sun, 
+Lord P?h?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -412,6 +625,42 @@ protect you."
 
 “May the sacrificial fuel, _kuśa_ grass, and purifying darbha-rings (_samit-kuśa-pavitrāṇi_), the altars and sanctuaries (_vedyaś cāyatanāni ca_), the consecrated sacrificial grounds of the Brahmins (_sthaṇḍilāni ca viprāṇām_), the mountains, trees, shrubs, and deep pools (_kṣupā hradāḥ_), and the birds, serpents, and lions protect you, O best of men!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समिदादिपदेन तदधिष्ठात्र्यो देवता उपलक्ष्यन्ते । क्षुपा ह्रस्वशाखास्तखः । शिफायुक्तवृक्षाः क्षुपा इत्यन्ये । ह्रदा इति जलाशयमात्रोपलक्षणम् । त्वां रक्षन्त्वित्यग्रिमेण संबन्धः । पतङ्गाः पक्षिणः ।
+
+अनेन दशरथ मरणस्य संनिहितत्वं सूचितम् ।  
+३१ ॥ सुकृतां सुष्ठुकृतनिश्चयाम् ।  
+३२ ॥ काल इष्टवियोगादिजनकः ।  
+३३ ॥ आनृण्यताम् । स्वार्थे ष्यञ् ।  
+३४ ॥ मे वच आविद्ध्याच्छिद्य त्वां संचोदयति । वनायेति शेषः । इति यत्, अतः कृतान्तस्य गतिर्दुर्विभाव्या ।  
+३५ ॥ श्लक्ष्णेन निर्मलेन । चारुणा मनोहरेण । साम्ना सान्त्वेन वचनेन । ऽशुक्रेनऽ इति पाठान्तरम् ।  
+३६ ॥ अदर्शनासहिष्णुत्वात्प्रत्यागमनकाल इदानीमेव भवेदिति प्रार्थयते—अपीति । येन कालेन प्रयागतं प्रत्यागमनं भवेत्स इत्यर्थः । अपीदानीमिति लोकोक्त्योवाच ।  
+३७ ॥ परमेणादरवता । धर्मशीलत्वाद्देवार्रक्षरणोद्यतत्वाच्च भगवत्संकल्पेनैव तथा ज्ञानं तस्या इति बोध्यम् । स्वस्त्ययनं मङ्गलमभिकाङ्क्षितुं शीलमस्यस्याः सा ।  
+३८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये ऽयोध्याकाण्डे चतुर्विंशः सर्गः ।  
+२४ ॥ मङ्गलकरणमेवाह—सेति । आयासं तज्जनकं शोकम् । उपस्पृश्याचम्य । मङ्गलानि मङ्गलवचनानि ।  
+स्वस्ति इत्यस्य
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समिदित्यादिसार्धश्लोक एकान्वयः । वन्याः समित्कुशादयः ।  
+प्रमादकृतप्रत्यवायसहिष्णवः सन्तो वने चरन्तं भवन्तं रक्षन्त्विति  
+वाक्यार्थः । पवित्राणि दर्भग्रन्थयः । वेद्यः अग्निधिष्ण्यानि,  
+स्थण्डिलानि देवपूजास्थलानि तेषामलङ्कारभेदात् संस्थानभेदाच्च वैचित्र्यम्  
+। वृक्षग्रहणं लतादेरप्युपलक्षणम् । क्षुपाः ह्रस्वशाखाशिफायुक्ता  
+वृक्षविशेषाः । "ह्रस्वशाखाशिफः क्षुपः" इत्यमरः । वृक्षविशेषणं वा ।  
+ह्रस्वशाखावृक्षेष्वेव प्रायशो देवतास्सन्निदधत इत्यैतिह्यात् । पतङ्गाः  
+पक्षिणः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समिदिति । समिदादयः तत्तदन्तर्यामिण इत्यर्थः । तत्र क्षुपाः  
+ह्रस्वशाखावन्तो वृक्षविशेषाः "ह्रस्वशाखाशिफः क्षुपः" इत्यमरः पतङ्गाः  
+पक्षिणः पन्नगाः सर्पाः त्वां रक्षन्तु । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -421,6 +670,11 @@ protect you."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Bhaga, Aryaman.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -445,6 +699,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “May the Sādhyas, the Viśvedevas, and the Maruts together with the great sages grant you welfare (_svasti_); may Dhātṛ and Vidhātṛ grant you welfare, and may Pūṣan, Bhaga, and Aryaman grant you welfare!
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्वस्ति साध्या इति । स्वस्ति कुर्वान्त्विति अग्रेण सम्बन्धः । धाता आधारकर्मप्रधानो भगवान् विराट् विष्णुः । विधाता स्रष्टा, स एव सर्गविधायकः प्रजापत्यात्मा । पूषा भगो ऽर्यमेति रेवत्यादिनक्षत्रदेवताः । अस्मिन् प्रकरणे पुनरुक्तयः पुत्रप्रेमपारवश्यादत्यवगन्तव्याः
 </details>
 </details>
 
@@ -519,6 +778,52 @@ always do good to you.
 
 **10:** “—and the days and the auspicious hours (_muhūrtāḥ_) ever work your welfare (_svasti kurvantu te sadā_)! May Vedic revelation (_śrutiḥ_), sacred tradition (_smṛtiḥ_), and _dharma_ protect you on every side, O my son!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वस्तीत्यादि । कुर्वन्त्वित्यनुषङ्गः । स्वस्ति धोतेत्यादौ  
+करोत्वित्यध्याहारः । साध्याः देवताविशेषाः । विश्वे विश्वेदेवाः । मरुतः  
+वायवः । धातृविधातृशब्दौ देवताविशेषवाचकौ । पूषादिशब्दाः  
+द्वादशसङ्ख्याकादित्यावान्तरभेदवाचकाः
+
+मुहूर्तः दिनस्य त्रिंशो भागः । स्मृतिः ध्यानम् । धृतिः ऐकाग्र्यम्,  
+निष्पन्नयोग इति यावत् । धर्मः श्रुतिस्मृत्युदितः । यं पालयसीत्यत्र  
+पितृवाक्यपरिपालनज एवोक्त इति न पुनरुक्तिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वस्तीति । महर्षिभिः सह स्वस्ति कुर्वन्तु इति शेषः
+
+स्वस्तीति । धाता दक्षादिः विधाता ब्रह्मा करोतु कुर्वन्तु इति शेषः
+
+ऋतव इति । ऋतवो वसन्तादयः मासाः चैत्रादयः संवत्सराः प्रभवादयः क्षपाः  
+रात्रयः मुहूर्ताः गिरिशादयः
+
+धृतिरिति । धृतिर्धैर्यं स्मृतिः स्मरणं धर्मः श्रुतिस्मृतिविहितः स्कन्दः  
+कार्तिकेयः सोमः उमासहितः देवो महादेवः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स्वस्तिकुर्वन्त्वित्यग्रेण सम्बन्धः। धाताआधार १ धर्मप्रधानो भगवान्विराड्विष्णुः। विधातास्रष्टा, स एव सर्गविधायकः प्राजापत्यात्मा। पूषा भगोऽर्यमेति रेवत्यादिनक्षत्राधिष्ठातृदेवताः ॥ ८ ॥
+
+विश्वेविश्वदेवाः।
+
+धातेत्यादौ तु करोतुऽ इति एकवचनान्ततया विपरिणामः।साध्यःदेवताविशेषाः
+
+१कर्मघ।
+
+पूषादिशब्दाः द्वादशसंख्याकादित्यावान्तरभेदवाचकाःगो।
+
+दिनानि च मुहूर्ताश्च स्वस्ति कुर्वन्तु ते सदा।
+
+१स्मृतिर्धृतिश्च धर्मश्च पातु त्वां, पुत्र सर्वतः ॥ १० ॥
+
+स्मृतिधृतीध्यानसमाधिलक्षणयोगौ ॥ १० ॥
+
+१श्रुतिः स्मृतिश्चङ। च।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -528,6 +833,18 @@ always do good to you.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Fortnights and seasons, nights and days, 
+Years, months, and hours, protect thy ways,
+
+Vrihaspati shall still be nigh, 
+The War-God, and the Moon on high,
+
+And N?ad and the sainted seven 
+Shall watch thee from their starry heaven.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -577,6 +894,18 @@ all sides."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “May the blessed god Skanda, and Soma together with Bṛhaspati, and the Seven Sages (_saptarṣayaḥ_) and Nārada—may they protect you on every side!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्कन्द इति । स्कन्दः सनत्कुमारः "तं स्कन्द इत्याचक्षते" इति दहरविद्यायां  
+तथाभिधानात् । कुमारो वा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सप्तर्षय इति । हे पुत्र मया स्तुताः सप्तर्ष्यादयः नित्यशः पान्तु ।  
+सार्धश्लोक एकान्वयी
 </details>
 </details>
 
@@ -634,6 +963,31 @@ are enlogised by me may protect you always on all sides in that forest."
 
 “And may the Siddhas on every side, and the quarters of space together with their regent lords (_diśaś ca sadig-īśvarāḥ_), praised by me, continually protect you in that forest, O my son!
 </details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+याश्चापि सर्वतः सिद्धाः दिशश्च सदिगीश्वराः।
+
+स्तुता मया वने तस्मिन् पान्तु त्वां, पुत्र नित्यशः ॥ १२ ॥
+
+शैलास्सर्वे समुद्राश्च राजा वरुण एव च।
+
+द्यौरन्तरिक्षं पृथिवी २नद्यस्सर्वास्तथैव च ॥ १३ ॥
+
+नक्षत्राणि च सर्वाणि ग्रहाश्च ३सहदेवताः।
+
+अहोरात्रे तथा सन्ध्ये पान्तु त्वां वनमाश्रितम् ॥ १४ ॥
+
+ग्रहाःकुजादयः। ४सहदेवताःतत्तदधिदेवतासहिताः ॥ १४ ॥
+
+१सोमश्चेन्द्रो बृहङ।
+
+२वायुश्च सचराचरःङ।
+
+३ग्रहदेवताःङ।
+
+४शुभदेवताःघ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -653,6 +1007,24 @@ Kausalyā prays that the mountains, oceans, Varuṇa, sky, planets, divisions of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The mountains, and the seas which ring 
+The world, and Varuna the King,
+
+Sky, ether, and the wind, whate'er 
+Moves not or moves, for thee shall care.
+
+Each lunar mansion be benign, 
+With happier light the planets shine;
+
+All gods, each light in heaven that glows, 
+Potect my child where'er he goes.
+
+The twilight hours, the day and night, 
+Keep in the wood thy steps aright.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -709,6 +1081,32 @@ forest ."
 
 **14:** “—and all the lunar mansions (_nakṣatrāṇi_) and the planets together with their presiding deities (_saha daivataiḥ_), and day and night (_ahorātre_) as well as the two twilights (_sandhye_), protect you who have resorted to the forest!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नक्षत्राणि रेवत्यादिनक्षत्राधिष्ठात्र्यो देवताः । ग्रहाः सूर्यादयः । ग्रहदेवतास्तत्तदधिदेवताः । पुनरुक्तिरत्र पुत्रप्रेमपारवश्यान्न दोषाय । पाठान्तरेऽप्ययमेवार्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शैला इति । शैलाः कुलपर्वताः । समुद्रसन्निधानात् शैला वृक्षा इत्यत्र  
+क्षुद्रपर्वताः । राजा कुबेरः । ग्रहाः कुजादयः । सहदेवताः  
+तदभिमानिदेवतासहिताः । अहोरात्रे तदभिमानिदेवते । अतो न पुनरुक्तिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शैला इति । शैलाः अद्रयः वनमाश्रितं त्वां पान्तु । अर्धचतुष्टयमेकान्वयि  
+॥ २।२५।१३,१४ ॥
+
+ऋतव इति । षट् षट्संख्याका ऋतवः ऋत्ववयवीभूताधिकमासे दिनाभिमानिदेवताः मासा  
+अधिकचैत्रादिमासदेवताः संवत्सराः त्रयोदशमासात्मकवर्षाभिमानिदेवताः । किंच  
+अन्ये सौरत्वादिभेदेन पूर्वतो भिन्नाः ऋत्वादयः कलादयश्च महावने विचरतः तव  
+शर्म कल्याणं दिशन्तु ददतु । सार्धश्लोक एकान्वयी ॥ २।२५।१५,१६ ॥
+
+तवेति । आदित्याः देवताः दैत्याश्च तव सुखदा भवन्तु । अर्धं पृथक्--  
+राक्षसानामिति । राक्षसादीनां भयं ते माभूत् । अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -718,6 +1116,25 @@ forest ."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Watch, minute, instant, as they flee, 
+Shall all bring happiness to thee. [^gr2_2_25_p1_n1] [^gr2_2_25_p1_n2] [^gr2_2_25_p1_n3] [^gr2_2_25_p1_n4] [^gr2_2_25_p1_n5]
+
+[^gr2_2_25_p1_n1]: See p. 41.
+
+[^gr2_2_25_p1_n2]: The first progeny of Brahm? or Brahm? himself.
+
+[^gr2_2_25_p1_n3]: These are three names of the Sun.
+
+[^gr2_2_25_p1_n4]: See p. 1.
+
+[^gr2_2_25_p1_n5]: The saints who form the constellation of Ursa Major.
+
+Celestials and the Titan brood 
+Protect thee in thy solitude,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -762,6 +1179,20 @@ forest ."
 
 “And may the six seasons, and the other months and years, as well as the _kalās_ and _kāṣṭhās_ (minute divisions of time), grant you happiness (_śarma diśantu te_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऋतव इति । ऋतुमासादिशब्दास्तदधिदेवतापराः केचिदाहुः । अस्मिन् प्रकरणे  
+प्रायशः पुनरुक्तयः पुत्ररक्षणविषयप्रेमपारवश्यकृताः इति । शर्म सुखम् ।  
+"शर्मशातसुखानि च" इत्यमरः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ऋतवश्चैवेत्यादौ पुनः ऋत्वाद्यधिदेवताग्रहणमिति न दोषः ॥
+
+पुनरुक्तिरत्र पुत्रप्रेमपारवश्यान्न दोषायति।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -771,6 +1202,12 @@ forest ."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And haunt the mighty wood to bless 
+The wanderer in his hermit dress.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -815,6 +1252,11 @@ traverse through the large forest, in the guise of a hermit and full of wisdom "
 
 “As you roam even in the great forest (_mahāvane &#x27;pi carataḥ_), wise and clad in the garb of an ascetic sage (_muni-veṣasya_), may both the gods and the Daityas ever be bestowers of happiness upon you!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महावन इति । आदित्याः देवाः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -824,6 +1266,15 @@ traverse through the large forest, in the guise of a hermit and full of wisdom "
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Fear not, by mightier guardians screened, 
+The giant or night-roving fiend;
+
+Nor let the cruel race who tear 
+Man's flesh for food thy bosom scare.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -869,6 +1320,35 @@ deeds, of devilish beings called Pisachas and of all carnivorous animals."
 
 “From ferocious (_raudrāṇām_) Rākṣasas and Piśācas of cruel deeds (_krūra-karmaṇām_), and from all flesh-eating spirits (_kravyādānām_), O my dear child, may there be no fear for you!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वक्रव्यादसंबंधिभयं पुत्रक ते मा भूदित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राक्षसानामिति । राक्षसादिसम्बन्धि भयम् । सम्बन्धसामान्ये षष्ठी । तेभ्यो  
+भयमित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+राक्षसानामिति । भयं राक्षसादिसम्बन्धिभयम्, तेभ्यो भयमित्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+राक्षसानां पिशाचानां १रौद्राणां क्रूरकर्मणाम्।
+
+क्रव्यादानां च सर्वेषां मा भूत्, पुत्रक ते भयम् ॥ १७ ॥
+
+सर्वेषामिति। सर्वेभ्य इति यावत् ॥ १७ ॥
+
+१दैत्यानांङ।
+
+सर्वक्रव्यादसम्बन्धिभयंसम्बन्धसामान्ये षष्ठीति।, गो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -878,6 +1358,12 @@ deeds, of devilish beings called Pisachas and of all carnivorous animals."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Far be the ape, the scorpion's sting, 
+Fly, gnat, and worm, and creeping thing.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -922,6 +1408,37 @@ gad fies, mosquitoes, snakes or other insects ."
 
 “May monkeys (_plavagāḥ_), scorpions (_vṛścikāḥ_), gadflies (_daṃśāḥ_), and mosquitoes in the woodland, and creeping serpents (_sarīsṛpāḥ_) and worms not beset you in the impenetrable thicket (_mā bhūvan gahane tava_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्लवगा वानराः । दंशा वनमक्षिकाः । गहने तव मा भूवन्मा सन्तु ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्लवगा इति । प्लवगाः वानराः । दंशाः वनमक्षिकाः । "दंशस्तु वनमक्षिका"  
+इत्यमरः । सरीसृपाः गिरिसर्पाः । गहने वने । माभूवन् हिंसका  
+माभूवन्नित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्लवगा इति । गहने निबिडे कानने वने प्लवगा प्लवेन उत्प्लुत्यागच्छन्ति ते  
+मण्डूकजातिविशेषादय इत्यर्थः । वृश्चिकादयश्च तव समीपे मा भूवन् ।  
+सार्धश्लोक एकान्वयी ॥ २।२५।१८,१९ ॥
+
+महिषा इति । महिषादयो न द्रुह्यन्तु । अर्धं पृथक्-- नृमांसेति । अन्ये  
+उक्तातिरिक्ताः सर्वजायतः क्रूरा इति शेषः । मया संपूजिताः प्रार्थिताः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्लवगाःवानराः। दंशाःवनमक्षिकाः। तव भवनेगृहे। मा भूवन्मा स्तु ॥ १८ ॥
+
+गहनेवने तव पीडाकरा मा भूवन्नित्यर्थः।
+
+१गहने वनेङ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -939,6 +1456,18 @@ Kausalyā prays that wild elephants, lions, tigers, bears, horned buffaloes, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thee shall the hungry lion spare, 
+The tiger, elephant, and bear:
+
+Safe, from their furious might repose, 
+Safe from the horned buffaloes.
+
+Each savage thing the forests breed, 
+That love on human flesh to feed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -985,6 +1514,22 @@ he-buffaloes with horns not to be hostile to you.
 
 “May great elephants (_mahā-dvipāḥ_), lions, tigers, and fanged bears (_ṛkṣāś ca daṃṣṭriṇaḥ_), and fierce horned buffaloes (_mahiṣāḥ śṛṅgiṇo raudrāḥ_) bear no malice toward you (_na te druhyantu_), O dear child!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऋक्षा भल्लूकाः । ते तुभ्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महाद्विपा इति । ऋक्षाः भल्लूकाः । न ते द्रुह्यन्तु "क्रुधद्रुह--"  
+इत्यादिना चतुर्थी
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ऋक्षाःभल्लूकाः। न ते द्रुह्यन्तु, क्रुधद्रुहऽ इत्यादिना चतुर्थी ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -996,6 +1541,12 @@ he-buffaloes with horns not to be hostile to you.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Shall for my child its rage abate, 
+When thus its wrath I deprecate.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1039,6 +1590,24 @@ worshipped by me here, not hurt you."
 
 “And may ferocious creatures that feed on human flesh (_nṛ-māṃsa-bhojanā raudrāḥ_), and whatever other species of wild beings there be—propitiated by me here (_mayā sampūjitās tv iha_)—do you no harm (_mā ca tvāṃ hiṃsiṣuḥ_), O my son!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वजातियाः सर्वजातीयाः । ऽसर्वजातयःऽ इति पाठे क्रूरजन्तव इति फलितार्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नृमांसभोजना इति । सत्त्वजातयः सत्त्वस्य जातिर्जन्म येषु ते सत्त्वजातयः ।  
+क्रूरजन्तव इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्लवगा इति । प्लवगाः कपयः, दंशाः वनमक्षिकाः,ऋक्षाः भल्लूकाः । सत्त्वजातयः सत्त्वस्य बलस्य जातिर्जन्म येषु प्राणिषु ते सत्त्वजातयः । शक्तिमन्तः क्रूरजन्तव इत्यर्थः ॥ २।२५।१८।२० ॥
+
+आगमा इति । आगमाः आगमनयोग्याः, मार्गा इत्यर्थः । सर्वसम्पत्तय इति । वनवासापेक्षिताः फलमूलादयः, सन्त्विति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1048,6 +1617,18 @@ worshipped by me here, not hurt you."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Blest be thy ways: may sweet success 
+The valour of my darling bless.
+
+To all that Fortune can bestow, 
+Go forth, my child, my Ráma, go.
+
+Go forth, O happy in the love 
+Of all the Gods below, above;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1095,6 +1676,38 @@ Go well with all accomplishments!.
 
 “May your pathways be auspicious (_āgamās te śivāḥ santu_), and may your heroic endeavours succeed (_sidhyantu ca parākramāḥ_)! May all rich store of blessings be yours, O Rāma; go forth in welfare (_svastimān gaccha_), O dear child!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आगमा मार्गाः । ते झटिति त्वदागमनयोग्या भवन्त्वित्यभिप्रायेणैवमुक्तिः । सर्वसंपत्तयो वनवासापेक्षिताः फलमूलादिरूपाः । सन्विति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आगमा इति । आगम्यन्त इति आगमाः मार्गाः । सर्वसम्पत्तये  
+वन्यफलमूलादिसम्पत्तये
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आगमा इति । आगमाः आगमनानुकूलव्यापाराः शिवाः मङ्गलविशिष्टा विजयपूर्वका  
+इत्यर्थः । सन्तु पराक्रमाः सिध्यन्तु सफला भवन्तु
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आगमास्ते शिवास्सन्तु सिध्यन्तु च पराक्रमाः।
+
+१ सर्वसम्पत्तयो, राम स्वस्तिमान् गच्छ, पुत्रक ॥ २१ ॥
+
+गम्यन्त इति गमाः। आगमाःसर्वे मार्गा इत्यर्थः। सर्वसम्पत्तयःवनवासापेक्षिताः फलमूलादयः। सन्त्विति शेषः ॥ २१ ॥
+
+सत्वजातयःक्रूरजन्तवःगो। सर्वजातियाःऽ सर्वजातीया इत्यर्थःति।
+
+शीघ्रमेव पुनरावृत्तिर्भवत्वित्यभिप्रायेण वा आगमाःऽ इत्युक्तम्।
+
+१सर्वसम्पत्तयेङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1104,6 +1717,12 @@ Go well with all accomplishments!.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And in those guardian powers confide 
+Thv paths who keep, thy steps who guide.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1147,6 +1766,25 @@ earth as well as against all the celestials as also your enemies."
 
 “May welfare be yours again and again from the beings of the mid-space (_āntarikṣebhyaḥ_) and of the earth (_pārthivebhyaḥ_), and from all the gods and from those who would obstruct your way (_ye ca te paripanthinaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पार्थिवेभ्यः पृथिवीभवसत्त्वेभ्यः । देवेभ्यो ये च ते परिपन्थिनस्तेभ्यश्च स्वस्त्यस्त्विति योजना ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्वस्तीति । पार्थिवेभ्यः पृथिव्यां भवाः पार्थिवाः देवेभ्यः सकाशात्ते स्वस्त्यस्त्विति योजना । ये च ते परिपन्थिनः तेभ्यश्च ॥ २।२५।२२,२३ ॥
+
+अग्निरिति । ऋषिमुखाच्च्युताः त्वया गृहीताश्चेति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्वसंपत्तय इति । सर्वसंपत्तयः अपेक्षितसामग्र्यः प्राप्नुवन्तु इति शेषः  
+। अन्तरिक्षादिभ्यः ये ते परिपन्थिनः शत्रवस्तेभ्यश्च स्वस्ति अस्तु ।  
+सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1156,6 +1794,12 @@ earth as well as against all the celestials as also your enemies."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+May S'ukra, Yama, Sun, and Moon, 
+And He who gives each golden boon,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1201,6 +1845,24 @@ of Dandaka"
 
 “May Śukra, Soma, and Sūrya, and Kubera (_dhanadaḥ_) and Yama as well, worshipped by me, protect you, O Rāma, as you dwell in the Daṇḍaka forest!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शुक्र इति । शुक्रादयः पान्तु अर्धद्वयमेकान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+१गुरुस्सोमश्च सूर्यश्च धनदोऽथ यमस्तथा।
+
+पान्तु त्वामर्चिताः, राम दण्डकारण्यवासिनम् ॥ २३ ॥
+
+पृथिव्यां भवाः पार्थिवाः। देवेभ्यस्सकाशात्ते स्वस्त्यस्त्विति योजना। ये च ते परिपन्थिनः तेभ्यः सोमादयः पान्तु ॥ २३ ॥
+
+आन्तरिक्षेभ्यःअशन्यादिभ्यः पार्थिवेभ्यःभूकम्पादिभ्यः इति वाऽर्थः
+
+१शुक्रः, शक्रःङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1210,6 +1872,18 @@ of Dandaka"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Won by mine earnest pravers, be good 
+To thee, my son, in Dandak wood.
+
+Fire, wind, and smoke, each text and spell 
+From mouths of holy seers that fell,
+
+Guard Ráma when his limbs he dips, 
+Or with the stream makes pure his lips!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1257,6 +1931,22 @@ of singer of sacred hymns protect you at the time of taking bath."
 
 “And may fire, wind, and smoke, and the sacred mantras uttered from the mouths of the sages (_ṛṣi-mukha-cyutāḥ_), protect you at the time of ritual bathing (_upasparśana-kāle tu_), O delighter of the Raghus!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऋषिमुखाच्च्युता निर्गताः । त्वया गृहीताश्चेति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अग्निरिति । उपस्पर्शनकाले अस्पृश्यस्पर्शनसमये अग्न्यादयः ऋषिमुखच्युताः  
+महात्मोपदिष्टाः मन्त्राश्च त्वां पान्तु
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ऋषिमुखाच्च्युताःनिर्गताः, त्वया गृहीताश्चेति शेषः ॥ २४ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1274,6 +1964,19 @@ Invoking Brahmā, the Creator of beings, and all the gods, Kausalyā worships th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+May the great saints and He, the Lord 
+Who made the worlds, by worlds adored,
+
+And every God in heaven beside 
+My banished Ráma keep and guide. [^gr2_2_25_p2_n1] [^gr2_2_25_p2_n2]
+
+[^gr2_2_25_p2_n1]: The regent of the planert Venus.
+
+[^gr2_2_25_p2_n2]: Kuvera.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1465,6 +2168,22 @@ _____________
 
 _Tilaka_ and **Śivasahāya** gloss तया श्रिया as the lustre born of his mother's blessings and filial service (मातृकृतमङ्गलशोभया), whereas **Govindarāja** reads स्वया श्रिया (“with his own innate effulgence,” स्वतःसिद्धया).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भूतकर्तृ ब्रह्म । जगत्कारणं ब्रह्मेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गुरुरित्यादि । पृथक्पृथक् मिलिताश्च रक्षन्त्वित्यर्थ इति न पुनरुक्तिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्वेति । ब्रह्मा साकेतलोकस्थः अतः पूर्वोक्तविधातेत्यनेन न पौनरुक्त्यं  
+शिष्यते इति शेषाः नित्या इत्यर्थः सुराः साकेतलोकस्था इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1474,6 +2193,15 @@ _Tilaka_ and **Śivasahāya** gloss तया श्रिया as the lustre b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus with due praise the long-eyed dame, 
+Ennobled by her spotless fame,
+
+With wreaths of flowers and precious scent 
+Worshipped the Gods, most reverent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1518,6 +2246,41 @@ divinities with garlands , sandal paste and befitting hymns of praise.
 
 Having spoken thus, the glorious lady of large eyes (_āyata-locanā_) worshipped the hosts of gods (_sura-gaṇān_) with garlands, fragrant unguents (_gandhaiḥ_), and fitting hymns of praise (_stutibhiś cānurūpābhiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति माल्यैः सुरगणान् गन्धैश्चापि यशस्विनी ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । अनुरूपाभिः स्वयोग्याभिः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इति माल्यैस्सुरगणान् गन्धैश्चापि यशस्विनी।
+
+स्तुतिभिश्चा १ नुकूलाभिरानर्चायतलोचना ॥ २६ ॥
+
+ज्वलनं २ समुपादाय ब्राह्मणेन महात्मना।
+
+हावयामास विधिना राममङ्गलकारणात् ॥ २७ ॥
+
+घृतं श्वेतानि माल्यानि ३ समिधः श्वेतसर्षपान्।
+
+उपसम्पादयामास कौसल्या परमाङ्गना ॥ २८ ॥
+
+उपसम्पादयामासेति। होमायेति शेषः ॥ २८ ॥
+
+भूतकर्तृब्रह्मति।
+
+१नुरूपाभिङ।
+
+२समुपाधायङ।
+
+३समिधश्चैवङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1527,6 +2290,15 @@ Having spoken thus, the glorious lady of large eyes (_āyata-locanā_) worshippe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A high-souled Br?man lit the fire, 
+And offered, at the queen's desire,
+
+The holy oil ordained to burn 
+For Ráma's weal and safe return.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1564,6 +2336,12 @@ of a high souled brahmana for the purpose of Rama's well- being .
 
 Procuring the sacred fire (_jvalanaṃ samupādāya_), she caused a high-souled Brahmin to offer oblations in accordance with ritual precept (_hāvayāmāsa vidhinā_) for the sake of Rāma’s auspicious welfare (_rāma-maṅgala-kāraṇāt_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ज्वलनमिति । ज्वलनमग्निं समुपादाय ग्राहयित्वा मङ्गलकारणान्मङ्गलहेतोः  
+ब्राह्मणेन हावयामास
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1573,6 +2351,15 @@ Procuring the sacred fire (_jvalanaṃ samupādāya_), she caused a high-souled 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Kaus'aly? best of dames, with care 
+Set oil, wreaths, fuel, mustard, there.
+
+Then when the rites of fire had ceased, 
+For Ráma's bliss and health, the priest,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1616,6 +2403,21 @@ sticks and white mustard seeds.
 
 Kausalyā, the foremost of noble women (_paramāṅganā_), got ready clarified butter (_ghṛtam_), white garlands (_śvetāni mālyāni_), sacrificial fuel-sticks (_samidhaḥ_), and white mustard seeds (_sarṣapān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपसंपादयामास । होमायेति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उपसम्पादयामासेति, होमायेति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हावनप्रकारमाह-- घृतमिति । घृतादीनुपसंपादयामास ब्राह्मणसमीपं प्रापयामास
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1625,6 +2427,14 @@ Kausalyā, the foremost of noble women (_paramāṅganā_), got ready clarified 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Standing without gave what remained 
+In general offering, as ordained. [^gr2_2_25_p3_n1]
+
+[^gr2_2_25_p3_n1]: Bali, or the presentation of food to all created beings, is one of the five great sacraments of the Hindu religion: it consists in throwing a small parcel of the offering, Ghee, or rice, or the like, into the open air at the back of the house.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1670,6 +2480,35 @@ after the main offering .
 
 Having offered the oblation according to rule for peace and freedom from illness (_hutvā śāntim anāmayam_), that preceptor (_upādhyāyaḥ_) prepared the outer _bali_ offering (_bāhyaṃ balim akalpayat_) with the remnant of the sacrificial oblation (_huta-havyāvaśeṣeṇa_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनामयमवरिअब्लेसारोग्यम् । उद्दिश्येति शेषः । बाह्यं बलिं होमस्थानाद्वहिर्भूतं लोकपालादिबलिम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपाध्याय इति । शान्तिं सर्वोपद्रवशान्तिम् । अनामयम् आरोग्यञ्च,  
+उद्दिश्येति शेषः । हुतहव्यावशेषेण हुतहविश्शेषेण । बाह्यं  
+होमस्थानाद्बहिर्भवम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उपाध्याय इति । अनामयमारोग्यम्, उद्दिश्येति शेषः । हुतहव्यावशेषेण हुतानां हव्यानामवशेषेण । बाह्यं होमस्थानाद्बहिर्भवम् । बलिं लोकपालबलिम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपाध्याय इति । शान्तिमभिभवकारकविघ्नराहित्यमनामयं रोगराहित्यं च  
+उद्दिश्येति शेषः हुत्वा बाह्यं होमस्थानाद्बहिर्भागयोग्यं बलिं  
+विहितलोकपालादिपूजामकल्पयत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अनामयंआरोग्यं, उद्दिश्येति शेषः। बाह्यंहोमस्थानाद्बहिर्भवम् ॥ २९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1679,6 +2518,15 @@ Having offered the oblation according to rule for peace and freedom from illness
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Dealing among the twice-horn train 
+Honey, and curds, and oil, and grain,
+
+He bade each heart and voice unite 
+To bless. the youthful anchorite.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1724,6 +2572,40 @@ being of Rama in the forest.
 
 Presenting the twice-born Brahmins with honey, curds, unbroken rice, and clarified butter (_madhu-dadhy-akṣata-ghṛtaiḥ_), she then caused them to pronounce auspicious blessings (_svasti-vācyam_) and recite the benedictory rites for Rāma’s welfare in the forest (_vane svastyayana-kriyām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वस्तिवाच्यं स्वस्तिवाचनमुद्दिश्य मध्वादिभिरुपलक्षितान्द्विजान्कृत्वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मध्विति । मध्वादिद्रव्यदक्षिणाभिर्दत्ताभिः । द्विजान् स्वस्ति वाच्य  
+पुण्याहं वाचयित्वेत्यर्थः । स्वस्त्ययनक्रियाः  
+स्वस्त्ययनक्रियाप्रतिपादकमन्त्रानित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मध्वित्यादि । स्वस्ति वाच्य स्वस्तिवाचनमुद्धिश्य द्विजान् मध्वादिभिरुपलक्षितान् कृत्वा रामस्य वने स्वस्त्यस्त्वित्येवं स्वस्त्ययनक्रियाः स्वस्त्ययनप्रतिपादकमन्त्रान् वाचयामास ॥ २।२५।३०,३१ ॥
+
+यन्मङ्गलमिति । वृत्रनाशे वृत्रनाशनिमित्ते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मध्विति । मध्वादिभिः सहितान्स्वस्तिवाच्यद्विजान्  
+स्वस्तिवचनार्हब्राह्मणान् वने स्वस्त्ययनक्रियां  
+वनविषयकस्वस्तिबोधकवाक्यमित्यर्थः । वाचयामास "जल्पतिप्रभृतीनाम्" इति  
+कर्मत्वम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मध्वित्यादि। स्वस्तिवाच्यंस्वस्तिवाचनमुद्दिश्य। द्विजान् मध्वादिभिरुपलक्षितान् कृत्वा रामस्य वने स्वस्त्यस्त्वित्येवं वनेस्वस्त्ययनक्रियां वाचयामासप्रार्थयामासेति कर्तरि लिट् ॥ ३० ॥
+
+स्वस्तिवाच्यंऽ पुण्याहं वाचयित्वेत्यर्थःगो।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1741,6 +2623,15 @@ Bestowing desired sacrificial fees upon the chief Brahmin, Kausalyā invokes upo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Ráma's mother, glorious dame 
+Bestowed, to meet the Bráhman's claim,
+
+A lordly fee for duty done: 
+And thus again addressed her son:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1785,6 +2676,17 @@ as follows to Rama:-
 
 Then the glorious mother of Rāma bestowed upon that chief of the twice-born (_tasmai dvijendrāya_) the sacrificial fee of his desire (_dakṣiṇāṃ kāmyām_), and spoke this word to Rāghava:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । काम्याम् अभीष्टाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । तस्मै हवनकर्त्रे काम्यां तदीप्सितां दक्षिणां प्रददौ राघवं  
+राममब्रवीच्च
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1794,6 +2696,15 @@ Then the glorious mother of Rāma bestowed upon that chief of the twice-born (_t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Such blessings as the Gods o'erjoyed 
+Poured forth, when Vritra was destroyed,
+
+On Indra of the thousand eyes, 
+Attend, my child, thine enterprise!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1837,6 +2748,53 @@ when a demon called Vritta was destroyed, let that felicity occur to you"
 
 “That auspicious benediction (_yan maṅgalam_) which accrued to the thousand-eyed Indra (_sahasrākṣe_), revered by all the gods, at the destruction of Vṛtra (_vṛtra-nāśe_)—may that benediction be yours!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वृत्रनाशे तद्रूपनिमित्ते ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह-- यदिति । यद्यादृशं मङ्गलं विजय इत्यर्थः । वृत्रनाशे  
+वृत्रासुरवधसमये सर्वदेवनमस्कृते सहस्राक्षे इन्द्रे समभवत्तत्तादृशं  
+मङ्गलं ते भवतु
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यन्मङ्गलं सहस्राक्षे सर्वदेवनमस्कृते।
+
+वृत्रनाशे समभवत्तत्ते भवतु मङ्गलम् ॥ ३२ ॥
+
+यन्मङ्गलं सुपर्णस्य विनताऽकल्पयत्पुरा।
+
+अमृतं प्रार्थयानस्य तत्ते भवतु मङ्गलम् ॥ ३३ ॥
+
+अमृतोत्पादने दैत्यान् घ्नतो वज्रधरस्य यत्।
+
+अदितिर्मङ्गलं प्रादात् तत्ते भवतु मङ्गलम् ॥ ३४ ॥
+
+त्रीन् विक्रमान् प्रक्रमतो विष्णोरमिततेजसः।
+
+यदासन्मङ्गलं, राम तत्ते भवतु मङ्गलम् ॥ ३५ ॥
+
+ऋतवस्सागरा द्वीपा वेदालोका दिशश्च ते।
+
+मङ्गलानि, महाबाहो दिशन्तु १शुभमङ्गलाः ॥ ३६ ॥
+
+इति पुत्रस्य २शेषाश्च कृत्वा शिरसि भामिनी।
+
+गन्धैश्चापि समालभ्य राममायतलोचना ॥ ३७ ॥
+
+शेषा इत्यक्षतानाम। समालभ्य समालम्भो विलेपनम्ऽ ॥
+
+मङ्गलानामपि मङ्गलाःगो।
+
+१शुभमङ्गलङ।
+
+२शेषांश्चझ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1846,6 +2804,18 @@ when a demon called Vritta was destroyed, let that felicity occur to you"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Yea, such as Vinatá once gave 
+To King Suparna swift and brave,
+
+Who sought the drink that cheers the skies, 
+Attend, my child, thine enterprise!
+
+Yea, such as, when the Amrit rose, 
+And Indra slew his Daitya foes,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1892,6 +2862,12 @@ in the past , may that blessing happen to you."
 
 “That auspicious benediction which Vinatā of old fashioned for Suparṇa (Garuḍa) when he was seeking the ambrosia of immortality (_amṛtaṃ prārthayānasya_)—may that benediction be yours!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदिति । सुपर्णस्य गरुडस्य विनता गरुडमाता प्रार्थयानस्य प्रार्थयमानस्य  
+आगमशास्त्रस्यानित्यत्वान्मुगभावः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1901,6 +2877,15 @@ in the past , may that blessing happen to you."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The royal Aditi bestowed 
+On Him whose hand with slaughter glowed
+
+Of that dire brood of monstrous size, 
+Attend, my child, thine enterprise!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1944,6 +2929,12 @@ the demons at the time of producing nectar, let that blessing come to you "
 
 “That auspicious benediction which Aditi bestowed upon the thunderbolt-wielding Indra (_vajra-dharasya_) as he smote the Daityas at the churning forth of the ambrosia (_amṛtotpādane_)—may that benediction be yours!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अमृतेति । अमृतस्य उत्पादनमुत्पत्तिर्यस्मिन्समये तस्मिन्समये वज्रधरस्य  
+इन्द्रस्य यन्मङ्गलमदितिः प्रादात्तन्मङ्गलं ते भवतु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1953,6 +2944,12 @@ the demons at the time of producing nectar, let that blessing come to you "
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+E'en such as peerless Vishnu graced, 
+When with his triple step he paced,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2001,6 +2998,17 @@ you
 
 “That auspicious benediction which belonged to Viṣṇu of peerless splendour (_atula-tejasaḥ_) as He strode forth His three cosmic strides (_trivikramān prakramataḥ_), O Rāma—may that benediction be yours!
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्रीनिति । त्रीन् विक्रमान् पदविक्षेपान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्रीति । त्रिविक्रमान्वारत्रयपादविक्षेपान्प्रक्रमतः कुर्वतः तन्मङ्गलं ते  
+भवतु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2010,6 +3018,26 @@ you
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Outbursting from the dwarf's disguise, 
+Attend, my child, thine enterprise!
+
+Floods, isles, and seasons as they fly, 
+Worlds, Vedas, quarters of the sky,
+
+Combine, O mighty-armed, to bless 
+Thee destined heir of happiness!' [^gr2_2_25_p5_n1] [^gr2_2_25_p5_n2] [^gr2_2_25_p5_n3] [^gr2_2_25_p5_n4]
+
+[^gr2_2_25_p5_n1]: In mythology, a demon slain by Indra.
+
+[^gr2_2_25_p5_n2]: Called also Garud, the King of the birds, offspring of Vinatá. See p. 53.
+
+[^gr2_2_25_p5_n3]: See p. 56.
+
+[^gr2_2_25_p5_n4]: See p. 43.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2055,6 +3083,22 @@ to you."
 
 “May the sages, the oceans, the continents (_dvīpāḥ_), the Vedas, the worlds, and the quarters of space bestow upon you, O mighty-armed one, auspicious blessings and supreme felicity (_śubha-maṅgalam_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऋतव इति । शुभमङ्गलाः मङ्गलानामपि मङ्गलाः, मङ्गलद्रव्याणामप्यतिशयदायका  
+इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऋतव इति । शुभमङ्गलाः मङ्गलानामपि मङ्गलाः, मङ्गलद्रव्याणामप्यतिशयदायका इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ऋषय इति । ऋष्यादयः दिशन्तु ददतु
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2074,6 +3118,18 @@ Placing unbroken rice on Rāma’s head, anointing him with sandal-paste, and ty
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The long-eyed lady ceased: she shed 
+Pure scent and grain upon his head.
+
+And that prized herb whose sovereign power 
+Preserves from dark misfortune's hour,
+
+Upon the hero's arm she set, 
+To be his faithful amulet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2130,6 +3186,39 @@ to enhance its virtue.
 
 **38:** And with the auspicious herb named _Viśalyakaraṇī_ (“Extractor of Arrows”), of proven efficacy (_su-siddhārthām_), Kausalyā fashioned a protective amulet (_cakāra rakṣām_) and consecrated it with murmured mantras (_mantrair abhijajāpa ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इति । उक्त्त्वेति शेषः । पुत्रस्य शिरसि शेषा अक्षताः । शेषा इत्यक्षतनामेति कतकः । समालम्भो विलेपनम् ।
+
+सिद्धार्थी दृष्टवीर्याम् । विशल्यकरणीमित्यन्वर्थनामिकामौषधीं गुल्कीकृत्य शुभां रक्षां चकार । रक्षाहतुत्वेन हस्ते बबन्धेत्यर्थः । तां मन्त्रैरतिशयितां कर्तुं जजाप च ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति पुत्रस्य शेषांश्च कृत्वा शिरसि भामिनी ।
+
+इतीति । शेषान् अक्षतानि । गन्धैश्च समालभ्य विलिप्य । "समालम्भो विलेपनम्"  
+इत्यमरः । सिद्धार्थां दृष्टफलाम् । विशल्यकरणीं च  
+अन्तर्गतशल्यनिर्गमनकारिणीं च । ओषधीं मूलिकां मन्त्रैरभिमन्त्र्य रक्षां  
+चकार, रक्षाहेतुत्वेन हस्ते बबन्धेत्यर्थः । पुनर्जजाप च
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इतीति । पुत्रस्य रामस्य शिरसि शेषान् श्वेताक्षतान् कृत्वा गन्धैश्च समालभ्य चन्दनैर्विलिप्य सिद्धार्थां दृष्टवीर्याम् ओषधीं मालिकां, विशल्यकरणीम् अन्तर्गतशल्यनिर्गमनकारिणीं मालिकां च गुलिकीकृत्य शुभां रक्षां चकार, रक्षाहेतुत्वेन हस्ते बबन्धेत्यर्थः । तां मन्त्रैरभिजजाप च ॥ २।२५।३७,३८ ॥
+
+उवाचेति । संसज्जमानया अन्तः खेदगद्गतया
+
+केन प्रकारेणोवाचेत्यत्राहआनम्येति । आनम्य गच्छेत्यत्र इतिकरणं द्रष्टव्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विशल्यकरणीं अन्वर्थनामिकां सिद्धार्थांदृष्टप्रत्ययिकां ओषधिंमूलिकां गुलिकीकृत्य शुभां रक्षां चकार। तां मन्त्रैरभिमन्त्र्य जजाप च ॥ ३८ ॥
+
+ओषधींओषधीःङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2139,6 +3228,15 @@ to enhance its virtue.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+While holy tunes she murmured low, 
+Aud spoke glad words though crushed by woe,
+
+Concealing with obedient tongue 
+The pangs with which her heart was wrung.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2185,6 +3283,39 @@ faltering words , spoke thus with only mouth and not with her heart.
 
 Though overwhelmed by grief (_duḥkha-vaśa-vartinī_), she spoke as though outwardly cheerful (_prahṛṣṭeva_)—with words alone and not from her inmost heart (_vāṅ-mātreṇa na bhāvena_)—in a voice faltering with choked emotion (_vācā saṃsajjamānayā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उवाचापि । मन्त्रानिति शेषः । जपोत्तरं स्पष्टमपि मन्त्रानुच्चारयामासेत्यर्थः । एतच्च तन्मन्त्रार्थानुसंधानेन रामस्य हृत्प्रसादार्थम् । प्रहृष्टेवेति हर्षापारमार्थ्यद्योती इवशब्दः । तदेवाह—वाङ्मात्रेणेति । संसज्जमानयान्तरखेदगद्गदया ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । दुःखवशवर्तिनी वियोगजनितदुःखाक्रान्तापि वाचा प्रहृष्टा  
+वचनज्ञाप्यप्रहृष्टात्वविशिष्टैव कौशल्या इति अनेन प्रकारेणैव  
+शेषानक्षतान्पुत्रस्य शिरसि शिरएकदेशे मस्तके इत्यर्थः । कृत्वा  
+अक्षतैरलङ्कृत्येत्यर्थः गन्धैः अनेकविधचन्दनैः रामं समालभ्य विलिप्य  
+सुसिद्धार्थां सुसिद्धः परीक्षितः अर्थो यस्याः तां  
+रिपुबाणभेदनकर्त्रीमित्यन्वर्थसंज्ञावतीमित्यर्थः । विशल्यकरणीमौषधिं  
+रक्षामुद्दिश्य मन्त्रैः चकार हस्ते बबन्धेत्यर्थः । अत एव जजाप मनसि  
+उच्चारयामास मन्त्रानिति शेषः । इव उश्चैवार्थे । शेषा इत्यक्षतनामेति  
+भट्टोदाहृतकतकः । अर्धपञ्चकमेकान्वयि
+
+वागिति । संसज्जमानया अत्यासक्तिबोधिकया वाचोपलक्षिता कौशल्या पुत्रमानम्य  
+आघ्राणादि कृत्वा च हे राम इष्टार्थः इष्टः अभीप्सितः अर्थः देवप्रयोजनं  
+यस्य सः त्वं यथासुखं गच्छ इति भावेनातिप्रेम्णा वदद्वाङ्मात्रेण  
+नावदद्यद्यापि निषेधो ऽर्थतः सिद्धस्तथापि स्पष्टप्रतिपत्त्यर्थमिदम् ।  
+सार्धश्लोक एकान्वयी
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अभिप्रहृष्टेवेति। प्रस्थानस्य कार्यवशादेव केवलमनुमन्तव्यता। हर्षापारमार्थ्यद्योती इवशब्दः। तदेव प्रदर्श्यतेवाङ्मात्रेणेत्यादि। असंसज्जमानयाआन्तरखेदगद्गदयेति यावत् ॥ ३९ ॥
+
+उवाचापिमन्त्रानिति शेषःति
+
+१उवाचापिङ। च।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2196,6 +3327,15 @@ Though overwhelmed by grief (_duḥkha-vaśa-vartinī_), she spoke as though out
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+She bent,she kissed his brow, she pressed 
+Her darling to her troubled breast:
+
+'Firm in thy purpose, go,' she cried, 
+'Go Ráma, and my bliss betide.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2267,6 +3407,60 @@ returning to Ayodhya happily and taking over the reins of the kingdom
 
 **41:** “Healthy (_arogam_), with all your aims accomplished (_sarva-siddhārtham_), and returned once more to Ayodhyā, I shall joyfully behold you, O my child, firmly established upon the royal pathways of sovereignty (_saṃdhitaṃ rāja-vartmasu_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संधितं राजवर्त्मसु । प्राप्तराज्यमिति यावत् ।
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्येऽयोध्योध्याकाण्डे पञ्चविंशतितमः सर्गः ।  
+३२ ॥ प्रार्थयानस्य । आर्षत्वान्मुग्भावः । अनेन भावि महद्युद्धं तत्र जयश्च सूचितः ।  
+३४ ॥ विक्रमः पादविक्षेपः ।  
+३५ ॥ शुभमङ्गलं मङ्गलानामपि मङ्गलम् ।  
+३९ ॥ आनम्येति उच्चत्वात्पुत्रस्य । यद्वा वाल्मीकेरापि वर्णनीयमयीभावाद्वाचेत्युक्तावपि पुनरवददित्युक्तिर्न दोषाय ।  
+मङ्गलै राजोचितवस्त्राभरणैः । वध्वाः सीतायाः । संवर्ध संवर्धय । याहि भो गच्छ भोः । भो इति निपात आमन्त्रणे ।  
+४३ ॥ मात्राप्रदक्षिणकरणं रक्षार्थम् ।  
+४४ ॥ निपीड्य नमस्कृत्य । तया श्रिया मातृकृतमङ्गलजशोभया ।  
+४५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽयोओध्याकाण्डे पञ्चविंशः सर्गः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अरोगमिति । सर्वसिद्धार्थं सिद्धसर्वप्रयोजनम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अरोगमिति । हे वत्स अरोगं नित्यं रोगरहितं सर्वसिद्धार्थं  
+प्राप्तसकलेप्सितमयोध्यामागतं प्राप्तं राजवर्त्मसु संधितमास्थावन्तं त्वां  
+सुखं यथा स्यात्तथा पश्यामि । सार्धश्लोक एकान्वयी
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अरोगं सर्वसिद्धार्थमयोध्यां पुनरागतम्।
+
+पश्यामि त्वां सुखं, वत्स सुस्थितं राजवर्त्मनि ॥ ४१ ॥
+
+प्रणष्टदुःखसङ्कल्पा हर्षविद्योतितानना।
+
+द्रक्ष्यामि त्वां वनात्प्राप्तं पूर्णचन्द्रमिवोदितम् ॥ ४२ ॥
+
+भद्रासनगतं, राम वनवासादिहागतम्।
+
+द्रक्ष्यामि च पुनस्त्वां तु तीर्णवन्तं पितुर्वचः ॥ ४३ ॥
+
+मङ्गलैरुपसम्पन्नो वनवासादिहागतः।
+
+वध्वा मम च नित्यं त्वं कामान् २ संवर्ध याहि, भो ॥ ४४ ॥
+
+मङ्गलैःराजोचितवस्त्राभरणादिभिः। वध्वाःसीतायाः। संवर्धवर्धयेति यावत्। याहिगच्छ। भो इति निपातरूपमामन्त्रणार्थकम् ॥ ४४ ॥
+
+केन प्रकारेणोवाचेत्यत्राहआनम्येति आनम्यआनमय्यगो
+
+१सिद्धार्थोङ।
+
+२संवर्धय भो, संवर्धयत्व भोङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2276,6 +3470,24 @@ returning to Ayodhya happily and taking over the reins of the kingdom
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Attain returning safe and well, 
+Triumphant in Ayodhyá, dwell.
+
+Then shall my happy eyes behold 
+The empire by thy will controlled.
+
+Then grief and care shall leave no trace, 
+Joy shall light up thy mother's face,
+
+And I shall see my darling reign, 
+In moonlike glory come again.
+
+These eyes shall fondly gaze on thee 
+So faithful to thy sire's decree,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2320,6 +3532,15 @@ behold you returning from the forest like the full moon rising from the horizon"
 
 “With all my anxious thoughts of sorrow dispelled (_praṇaṣṭa-duḥkha-saṃkalpā_) and my face radiant with joy (_harṣa-vidyotitānanā_), I shall behold you returned from the forest like the full moon risen in the sky (_pūrṇa-candram ivoditam_)!
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रणष्टेति । प्रणष्टदुःखसङ्कल्पासङ्कल्पः मानसं कर्म, वने राघवस्य किं भविष्यतीति चिन्तात्मक इत्यर्थः ॥ २।२५।४२,४३ ॥
+
+मङ्गलैरिति । मङ्गलैः राजोचितवस्त्राभरणादिभिः । वध्वाः सीतायाः । संवर्द्ध संवर्धय याहि गच्छ भो इति ॥ २।२५।४४,४५ ॥
+
+प्रदक्षिणं चकारेति । रक्षार्थमेव पुत्रस्य प्रदाक्षेणम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2337,6 +3558,12 @@ Completing the benediction rites with tear-filled eyes, Kausalyā circumambulate
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When thou the forest wild shalt quit 
+On thine ancestral throne to sit.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2390,6 +3617,15 @@ fulfilled your father's word and installed on the splendid throne."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Yea, thou shalt turn from exile back, 
+Nor choicest blessings ever lack,
+
+Then fill with rapture ever new 
+My bosom and thy consort's too.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] मङ्गलैरुपसम्पन्नो वनवासादिहागतः ।  
@@ -2437,6 +3673,14 @@ now, Oh, Rama !"
 
 “Endowed with auspicious blessings (_maṅgalair upasampannaḥ_) and returned hither from your dwelling in the forest, do you ever fulfil the cherished desires of my daughter-in-law (_vadhvāś ca mama nityaṃ tvaṃ kāmān saṃvardha_); go forth now (_yāhi bhoḥ_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मङ्गलैरिति । उपसंपन्नः सम्यक् प्राप्तः त्वं याहि अत एव वनवासादिह  
+अयोध्यायामागतः प्राप्तः त्वं मम वध्वाः कामान्संवर्ध  
+अनुदात्तेत्वप्रयुक्तात्मनेपदस्यानित्यत्वात्परस्मैपदम् ।  
+अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2448,6 +3692,21 @@ now, Oh, Rama !"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To S'iva and the heavenly host 
+My worship has been paid,
+
+To mighty saint, to godlike ghost, 
+To every wandering shade.
+
+Forth to the forest thou wilt hie, 
+Therein to dwell so long:
+
+Let all the quarters of the sky 
+Protect my child from wrong.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2499,6 +3758,24 @@ Being, the great sages, spirits, the chief of evil spirits, the celestial serpen
 
 “May the hosts of gods headed by Śiva (_deva-gaṇāḥ śivādayaḥ_), the great sages, the troops of spirits (_bhūta-gaṇāḥ_), the celestials and serpents (_suroragāḥ_) worshipped by me, and the quarters of space desire your welfare for a long time (_cirāya te hitāni kāṅkṣantu_) as you set forth for the forest, O Rāghava!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदा कौसल्योक्तस्य वाचामगोचरत्वादाह--इतीवेत्यादि । इतीव एवंविधमित्यर्थः ।  
+प्रदक्षिणं अनुकूलम् । रक्षामिति यावत्
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमदयोध्याकाण्डे पञ्चविंशः  
+सर्गः ॥ २५ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे पीताम्बराख्याने  
+अयोध्याकाण्डव्याख्याने पञ्चविशः सर्गः ॥ २५ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मयेति । हे राघव मया अर्चिताः पूजिताः देवगणादयः वनमभिप्रयातस्य ते हितानि  
+काङ्क्षन्तु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2510,6 +3787,15 @@ Being, the great sages, spirits, the chief of evil spirits, the celestial serpen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Her blessings thus the queen bestowed; 
+Then round him fondly paced,
+
+And often, while her eyes o'erflowed, 
+Her dearest son embraced.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2560,6 +3846,46 @@ pressed close to him, embraced again and again.
 
 With her eyes overflowing with tears (_aśru-pratipūrṇa-locanā_), having duly completed the auspicious benediction rite (_samāpya ca svastyayanaṃ yathā-vidhi_), she circumambulated Rāghava (_pradakṣiṇaṃ cāpi cakāra rāghavam_), and gazing upon him again and again, embraced him (_sasvaje_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अतीवेति । अश्रुप्रतिपूर्णलोचना सा कौशल्या स्वस्त्ययनं यथाविधि समाप्य  
+राघवं रामं प्रदक्षिणं चकार पुनः पुनः निरीक्ष्य सस्वजे च  
+मातृप्रदक्षिणकरणेन पुत्राभीष्टसिद्धिरिति धर्मशास्त्रे प्रसिद्धम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इतीव चाश्रुप्रतिपूर्णलोचना
+
+समाप्य च स्वस्त्ययनं यथाविधि।
+
+प्रदक्षिणं चैव चकार राघवं
+
+पुनःपुनश्चापि ३निरीक्ष्य सस्वजे ॥ ४६ ॥
+
+तथा तु देव्या स कृतप्रदक्षिणः
+
+निपीड्य मातुश्चरणौ पुनः पुनः।
+
+जगाम सीतानिलयं महायशाः
+
+स राघवः प्रज्वलितः ४स्वया श्रिया ॥ ४७ ॥
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये अयोध्याकाण्डे पञ्चविंशः सर्गः
+
+प्रदक्षिणं चकारेति। रक्षार्थमेव तत् पुत्रस्य। देव्याःमातुश्चरणौ पुनःपुनर्निपीश्डअभिवाद्य। तव (४६) (?) मानः सर्गः ॥ ४७ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायां अयोध्याकाण्डे पञ्चविंशस्सर्गः
+
+१भूतगणास्सुरोरगाःङ।
+
+२कुर्वन्तुऽ ङ।
+
+३निपीड्यङ।
+
+४त्रयाङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2571,6 +3897,15 @@ With her eyes overflowing with tears (_aśru-pratipūrṇa-locanā_), having dul
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Kaus'alyá's honoured feet he pressed, 
+As round her steps she bent,
+
+And radiant with her prayers that blessed, 
+To Sitá's home he went.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2636,6 +3971,21 @@ own splendour, went to Sita's house
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thus circumambulated by that queen (_tayā hi devyā ca kṛta-pradakṣiṇaḥ_), and pressing his mother’s feet again and again in reverence (_nipīḍya mātuś caraṇau punaḥ punaḥ_), that Rāghava of great renown, blazing with that auspicious splendour (_prajvalitas tayā śriyā_), went to the abode of Sītā (_jagāma sītā-nilayam_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तथेति । देव्या कृतपदक्षिणः स राघवः तथा च मातुः कृतप्रदक्षिणस्सन् पुनःपुनः मातुश्चरणौ निपीड्येति सम्बन्धः । निपीड्य अभिवाद्येत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तयेति । देव्या कौशल्यया कृतप्रदक्षिणः स राघवो रामः मातुश्चरणौ पुनः पुनः  
+निपीड्य तया मातृसेवाजनितया श्रिया शोभया प्रज्वलितः सन् सीतानिलयं  
+जानकीगृहं जगाम
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावयोध्याकाण्डे  
+पञ्चविंशः सर्गः
 </details>
 </details>
 

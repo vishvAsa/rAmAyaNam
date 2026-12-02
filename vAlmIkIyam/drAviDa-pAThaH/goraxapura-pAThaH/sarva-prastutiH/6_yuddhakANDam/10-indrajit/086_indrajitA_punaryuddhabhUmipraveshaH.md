@@ -78,6 +78,11 @@ the enemies and advantageous to Lakshmana.
 
 Then, in that situation (_tasyām avasthāyām_), Rāvaṇa&#x27;s younger brother spoke to Lakṣmaṇa a word baneful to the foes and conducive to their own success (_arthasādhakam_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेन्द्रजिद्युद्धारम्भः – अथ तस्यामित्यादि ॥ तस्यामवस्थायां निकुम्भिलासमीपगमना -वसरे । अर्थसाधकं । स्वानामिति शेषः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -138,6 +143,20 @@ battle, by the monkeys using rocks as thier weapons."
 
 **3:** Strive, O Lakṣmaṇa, in the breaking (_bhedane_) of that mighty army; when this [host] is cleft, the son of the rākṣasa lord too shall become visible (_dṛśyo bhaviṣyati_) here.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतत्कपिभिरायोध्याताम् ।
+
+हे लक्ष्मण, तस्य तत्परस्थितस्य महतोऽनीकस्य भेदने त्वं यत यत्नं कुरु ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आयोध्यतां हन्यतां । शीघ्रमिति । विलम्बे यागः समाप्येतेति भावः ॥ २ ॥
+
+यत यतस्व । अत्र राक्षसानीके ॥ ३–५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -186,6 +205,11 @@ through."
 
 Scattering the foes with arrows resembling Indra&#x27;s thunderbolt (_indrāśaniprakhyaiḥ_), charge swiftly (_abhidravāśu_) before this sacrificial rite is completed!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतत्कर्म होमकर्म यावन्न समाप्यते तावदाश्वभिद्रव रावणिमित्यन्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -232,6 +256,11 @@ worlds."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Slay, O hero, Rāvaṇa&#x27;s evil-minded son, devoted to illusion (_māyāparam_), unrighteous (_adhārmikam_), of cruel deeds, and a terror to all the worlds!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मायापरं अधार्मिकमिति च्छेदः ।
 </details>
 </details>
 
@@ -284,6 +313,16 @@ streams of arrows in the direction of Indrajit.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having heard Vibhīṣaṇa&#x27;s words, Lakṣmaṇa, endowed with auspicious marks (_śubhalakṣaṇaḥ_), rained down a shower of arrows toward the son of the rākṣasa lord.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राक्षसेन्द्रसुतं प्रति । तत्प्राप्तिमुद्दिश्य तत्सेनायां ववर्षेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शुभलक्षणः सुहृद्वचनसारग्राहित्वलक्षणयुक्तः ॥ ६–७ ॥
 </details>
 </details>
 
@@ -400,6 +439,11 @@ sharp arrows, sowrds, spears and javelins.
 
 And the rākṣasas, eager to slay the monkey host (_kapisainyajighāṃsavaḥ_), advanced in battle with whetted arrows, swords, javelins, and lances (_śaktitomaraiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कपिसैन्यजिघांसवः कपिसैन्यं हन्तुमिच्छवः ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -445,6 +489,11 @@ all sides with its great uproar.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 That tumultuous clash (_samprahāras tumulaḥ_) arose between the monkeys and the rākṣasas, making Laṅkā resound on every side with a mighty uproar.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संग्रहारः युद्धम् ॥ ९-१० ॥
 </details>
 </details>
 
@@ -554,6 +603,16 @@ fear.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Driving their weapons into the monkey chiefs, those rākṣasas, with dreadful faces and arms (_vikṛtānanabāhavaḥ_), created immense terror (_sumahad bhayam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते शस्त्राणि निवेशयन्तो विकृताननबाहवः सन्तः सुमहद्भयं चक्रुः । ऽराक्षसा वानरेन्द्रेषुऽ इति पाठः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शस्त्रनिवेशनविकृताननबाहुत्वरूपक्रियाभेदात् तच्छब्दद्वयनिर्वाहः ॥ ११–१३ ॥
 </details>
 </details>
 
@@ -716,6 +775,16 @@ unconquerable Indrajit left off, without performing the sacrificial rite.
 
 Hearing that his own army was dejected (_viṣaṇṇam_) andharassed by the foes, that unassailable one rose up (_udatiṣṭhata_) while his sacrificial rite remained uncompleted (_karmaṇy ananuṣṭhite_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विषण्णं श्रुत्वा । यागभूमिस्थ इति शेषः । अननुष्ठिते यागस्थानाप्राप्त्यासमाप्ते । ऽस स्वकर्मणिऽ इति पाठेऽक्षराधिक्यमार्षम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्कर्मणि तस्मिन्होमकर्मणि ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -767,6 +836,16 @@ firmly yoked chariot which had already been united
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Emerging from the darkness of the trees (_vṛkṣāndhakārāt_), filled with wrath, that son of Rāvaṇa mounted his prepared chariot, previously yoked (_pūrvayuktam_) and well-controlled.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वृक्षान्धकारान्निकुम्भिलाक्षेत्रीयात् । इदं निःसरणं दशम्यां सायाह्ने ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वृक्षान्धकारात् नीरन्ध्रवृक्षषण्डादित्यर्थः । सज्जं आयुधादिभिः । पूर्वयुक्तं पूर्वमेव युक्ताश्वं । सराक्षसः राक्षससहितः ॥ १५ ॥
 </details>
 </details>
 
@@ -820,6 +899,11 @@ black collyrium with his blood-red eyes, appeared like the destructive Death.
 
 With his dreadful bow and arrows, resembling a mass of black collyrium (_kṛṣṇāñjanacayopamaḥ_), with blood-red face and eyes, that terrible one shone like Death the Destroyer (_mṛtyur ivāntakaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्तकः अन्तकरः ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -865,6 +949,16 @@ speed, turned back, wishing to fight with Lakshmana.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Upon merely beholding him stationed in his chariot, that army of terribly swift rākṣasas, eager to fight with Lakṣmaṇa (_lakṣmaṇena yuyutsatām_), wheeled back around (_paryavartata_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पर्यवर्तत तद्बलम् । राक्षसबलमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पर्यवर्तत परितोतिष्ठत् ॥ १७ ॥
 </details>
 </details>
 
@@ -957,6 +1051,16 @@ many trees.
 
 Consuming that army of the rākṣasas like the fire of universal dissolution (_kālāgnir iva nirdahan_), that monkey rendered it unconscious (_niḥsaṃjñam_) in battle with many trees.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राक्षसानां तत्सैन्यं हनूमान्निःसंज्ञं चकार ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्मिन्नित्यादि ॥ आदावेकं वृक्षमुद्यम्य निर्दहन्सन् पश्चात् बहुभिर्वृक्षैस्तद्रक्षोबलं निःसंज्ञं चकारेत्यन्वयः ॥ १८- २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1037,6 +1141,16 @@ _________________
 
 Bearers of sharp pikes [assailed him] with pikes, sword-wielders with swords, spear-holders with spears (_śaktībhiḥ_), and halberdiers with halberds (_paṭṭiśaiḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+असिपाणयोऽसिभिः शक्तिहस्ताः शक्तिभिरित्यादिप्रकारेणोह्यम् । शक्तीभिरित्यत्र दीर्घ आर्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अवाकिरन्नित्युक्तं प्रपञ्चयति – शिवेत्यादि । शितशूलधरा इत्यादिविशेषणेन येषां येष्वस्त्रेष्वत्यन्तपाटवमस्ति तैस्ते अवाकिरन्निति गम्यते । परिघैरित्यादौ परिघपाणयइत्याद्यूह्यं । शुभदर्शनैरित्यनेन तैक्ष्ण्यमुपलक्ष्यते । पर्वतोपमं हनुमन्तमिति शेषः ॥ २१-२३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1111,6 +1225,11 @@ Hanuma made a colossal destruction of those demons.
 
 **24:** closing in from every side, struck him who resembled a mountain; and he too, infuriated (_saṃkruddhaḥ_), wrought a mighty slaughter (_kadanam mahat_) among them.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेषामित्य ॥ संक्रुद्धः । हनुमानिति शेषः ॥ २४-२५ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1171,6 +1290,11 @@ fearlessly killing his enemies.
 
 Indrajit beheld that foremost of monkeys, the son of the Wind-god, resembling a mountain, fearlessly (_asaṃtrastam_) slaying his foes (_sūdamānam amitrān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ तस्यामवस्थायां रक्षार्थं सेनां निवेश्येन्द्रजितो यागकाले परेषां शत्रूणामहितं नाशकरम् । स्वेषामर्थसाधकम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1218,6 +1342,11 @@ that monkey is standing. If we neglect him, he will surely destroy our demons."
 
 He spoke this to his charioteer: “Drive to where this monkey is! For if disregarded (_upekṣitaḥ_), he will surely work the destruction of our rākṣasas.”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हि यस्मात्कारणात् । उपेक्षितः एषः नः अस्माकं संबन्धिनां राक्षसानां क्षयं कुर्यात् । अतः एष वानरो यत्र । वर्तत इति शेषः । तत्र याहीतीदं वचः सारथिमुवाचेत्यन्वयः ॥ २६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1264,6 +1393,11 @@ unconquerable Indrajit sitting in the chariot, to the place where Hanuma was the
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thus addressed by him, the charioteer drove to where Māruti was, bearing the supremely unassailable Indrajit stationed in his chariot (_sthitam indrajitaṃ rathe_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वहन् प्रापयन् ॥ २७ ॥
 </details>
 </details>
 
@@ -1319,6 +1453,11 @@ spears and axes on the head of Hanuma.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Approaching, that unassailable rākṣasa showered arrows, swords, halberds, and battle-axes (_paraśvadhān_) upon the monkey&#x27;s head (_kapimūrdhani_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सोभ्युपेत्येति । अत्रापि क्रियाभेदात् तच्छन्दस्य द्विःप्रयोगः ॥ २८-३० ॥
 </details>
 </details>
 
@@ -1475,6 +1614,16 @@ my force in the battle-field. Then you will be considered as the best among the 
 
 “Fight with your two arms (_bāhubhyāṃ samprayudhyasva_), if [you grant] me a duel (_dvandvam_) in battle! Endure my onslaught (_vegaṃ sahasva_), O Witless One; then will you be the foremost of rākṣasas!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नो राक्षसानां मत्संबन्धिनां राक्षसा-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्वन्द्वं द्वन्द्वयुद्धं । ददासीति शेषः । यदि ददासि तर्हि शस्त्राणि त्यक्त्वा बाहुभ्यां प्रतियुध्यस्वेत्यन्वयः । ततः तदानीं द्वन्द्वयुद्धकाले ॥ ३१ – ३२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1593,6 +1742,11 @@ workmanship, which ward off the enemies and putting an end to their lives."
 
 **34:** Slay that son of Rāvaṇa, O Saumitri, with dreadful, life-ending (_jīvitāntakaraiḥ_), foe-repelling arrows of matchless form (_apratimasaṃsthānaiḥ_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अप्रतिमसंस्थानैः अनुपमसन्निवेशैः करवीरपत्राद्याकारैरित्यर्थः ॥ ३४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1676,6 +1830,11 @@ Indrajit also will become visible."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thus addressed at that time by Vibhīṣaṇa, the terrifyingly dreadful foe-afflicter (_arivibhīṣaṇena_), the great-souled [Lakṣmaṇa] beheld him, resembling a mountain, stationed in his chariot, of terrible might and difficult to approach (_durāsadam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अरिविभीषणेन शत्रुभयंकरेण ॥ ३५ ॥
 </details>
 </details>
 

@@ -53,6 +53,11 @@ _________________
 
 Then after the lapse of some time (_kasyacit tv atha kālasya_), while Rāma abided steadfast in dharma (_rāme dharmapare sthite_), Time himself arrived at the royal gate in the guise of an ascetic (_kālas tāpasarūpeṇa rājadvāram upāgamat_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कालस्य कस्यचित् गमनानन्तरमिति शेषः ॥ १-२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -114,6 +119,11 @@ He spoke these words to the steadfast and illustrious Lakṣmaṇa (_lakṣmaṇ
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “I am the messenger of an exceedingly mighty great sage of boundless vigor (_dūto ’smy atibalasyāhaṃ maharṣer amitaujasaḥ_); I have come wishing to see Rāma (_rāmaṃ didṛkṣur āyātaḥ_) on urgent business, O mighty-armed one (_kāryeṇa hi mahābala_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महर्षेरिति । ब्रह्मण इत्यर्थः ॥ ३-५ ॥
 </details>
 </details>
 
@@ -210,6 +220,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing those words spoken by Lakṣmaṇa (_tadvākyaṃ lakṣmaṇenoktam_), Rāma indeed replied (_rāma uvāca ha_): “Let that sage of great vigor, bearer of his message, be ushered in, O dear one (_praveśyatāṃ munis tāta mahaujās tasya vākyadhṛt_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्य वाक्यस्य धृदिति रामवाक्यधारीति सौमित्रिविशेषणम् ॥ ६-१० ॥
 </details>
 </details>
 
@@ -380,6 +395,11 @@ _________________
 
 Then Rāma said to him (_tam uvāca tato rāmaḥ_): “Welcome to you, O great sage (_svāgataṃ te mahāmune_)! Convey the words of him (_prāpayāsya ca vākyāni_) from whom you have come as messenger (_yato dūtas tvam āgataḥ_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वाक्यानि संदेशवाक्यानि । प्रापयस्व निवेदद्य । तत्र हेतुः-यतो दूत इत्यादि ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -410,6 +430,11 @@ Then Rāma said to him (_tam uvāca tato rāmaḥ_): “Welcome to you, O great 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Prompted by that lion among kings (_codito rājasiṃhena_), the sage spoke these words (_munir vākyam abhāṣata_): “This must be spoken in strict secrecy between us two (_dvandvam etat pravaktavyam_), if indeed you have regard for what is beneficial (_hitaṃ vai yady apekṣase_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मुनिवाक्यं प्रागुक्तमहर्षिसंदिष्टवाक्यं । द्वन्द्वमेतदिति । द्वन्द्वं रहस्य इत्यादि द्वन्द्वशब्दस्य रहस्यार्थे द्विवचननिपातः । रहस्यमेतत्प्रवक्तव्यमित्यर्थः । द्वन्द्वे हि तत्प्रवक्तव्यमिति च पाठः । तदेव विशिनष्टि-न चैषामित्यादि । एषां त्वत्समीपवर्तिलोकानामित्यर्थः ॥ १२ ॥
 </details>
 </details>
 
@@ -450,6 +475,11 @@ Kāla stipulates that whoever sees or overhears their conference must be slain b
 
 “Whoever overhears or looks upon us (_yaḥ śṛṇoti nirīkṣed vā_) shall be put to death by you (_sa vadhyo bhavitā tava_)—so indeed must it be (_bhaved vai_), if you respect the command of that foremost of sages (_munimukhyasya vacanaṃ yady apekṣase_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्मद्वचनं निरीक्षेत् मन्त्रयितारौ स तव वध्यः । कथमेवमतिक्रूरसंकेत इत्यत्राह — भवेदिति । तस्य मुनिमुख्यस्य वचनमित्थं संकेतपूर्वकं वदेति चोदितवानित्यर्थः ॥ यद्यपेक्षस इति । तथा संकेतपरिपालनमिति शेषः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -481,6 +511,11 @@ Kāla stipulates that whoever sees or overhears their conference must be slain b
 
 Pledging “So be it!” (_sa tatheti pratijñāya_), Rāma spoke to Lakṣmaṇa (_rāmo lakṣmaṇam abravīt_): “Stand at the door, O mighty-armed one (_dvāri tiṣṭha mahābāho_), and dismiss the doorkeeper (_pratihāraṃ visarjaya_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रतिहारं विसर्जय अन्यतोपसारय ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -511,6 +546,11 @@ Pledging “So be it!” (_sa tatheti pratijñāya_), Rāma spoke to Lakṣmaṇ
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “He shall assuredly deserve death at my hands (_sa me vadhyaḥ khalu bhavet_) who either looks upon or overhears (_paśyed vā śṛṇuyāc ca yaḥ_) the private conversation spoken between the sage and myself, O Saumitri (_kathādvandvaṃ samīritam ṛṣer mama ca_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किमर्थमित्यत आह–स म इत्यादि ॥ हे सौमित्रे ऋषेर्मम च कथाद्वन्द्वं कथारहस्यं । वाचं द्वन्द्वमिति च पाठः । यः शृणुयात् ॥ १५ ॥
 </details>
 </details>
 
@@ -564,6 +604,13 @@ _________________
 **16:** Then, having stationed Lakṣmaṇa at the door as its watchful guardian (_nikṣipya ... lakṣmaṇaṃ dvāri saṅgraham_), Kākutstha Rāghava said to him (_tam uvāca_): “O sage, speak your message (_mune vākyaṃ kathayasva_)!
 
 **17:** “Whatever message is cherished in your mind (_yat te manīṣitaṃ vākyam_), or on whatever mission you have been charged (_yena vāsi samāhitaḥ_), declare it without hesitation (_kathayasvāviśaṅkas tvam_); it dwells in my own heart as well (_mamāpi hṛdi vartate_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संग्रहं रक्षितारम् ॥ १६ ॥
+
+समाहितः । ममापि हृदि वर्तत इति । एवंविधं रहस्यं तन्मयापि श्रोतव्यमित्यर्थः । अहमपि जानामीत्यर्थः ॥ १७ ॥
 </details>
 </details>
 

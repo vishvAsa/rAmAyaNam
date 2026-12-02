@@ -81,6 +81,16 @@ Having bestowed that dreadful forest upon Khara (_vanaṃ ghoraṃ kharasya_) an
 
 Then that mighty lord of the rākṣasas (_rākṣasendro balavān_), attended by his followers (_sahānugaḥ_), entered the peerless pleasure-grove of Laṅkā known as Nikumbhilā (_nikumbhilā nāma laṅkopavanam uttamam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निकुम्भिला लङ्कापश्चिमद्वारदेशवर्तिकर्मसिद्धिहेतुभूतं काननम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निकुम्भिला नाम लङ्कायाः पश्चिमद्वारवर्तिं काननम् ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -111,6 +121,16 @@ Then that mighty lord of the rākṣasas (_rākṣasendro balavān_), attended b
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 There he beheld a sacrifice already in progress (_dadarśa viṣṭhitaṃ yajñam_), bristling with a hundred sacrificial posts (_yūpa-śatākīrṇam_), graced with a serene shrine (_saumya-caityopaśobhitam_), and blazing as it were with splendor (_śriyā samprajvalann iva_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चैत्यं देवायतनम् । विष्ठितं प्रवृत्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चैत्यं देवायतनं । विष्ठितं प्रवृत्तम् ॥ ३ ॥
 </details>
 </details>
 
@@ -143,6 +163,16 @@ There he beheld a sacrifice already in progress (_dadarśa viṣṭhitaṃ yajñ
 
 And there he saw his own fearsome son Meghanāda (_svasutaṃ ... meghanādaṃ bhayāvaham_), clad in the hide of a black antelope (_kṛṣṇājina-dharam_) and bearing water-pot, topknot, staff, and emblem (_kamaṇḍalu-śikhā-dhvajam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कमण्डलुः शिखाध्वजो दण्डश्च यस्य तम् । अर्शाआद्यजन्तम् । दण्डकमण्डलुयुक्तमित्यर्थः । अनेन ब्रह्मचर्यं सूचितम्, न तु ब्रह्मचर्याश्रमः । अग्निष्टोमयाजित्वस्यानुपदमेव वक्ष्यमाणत्वात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कमण्डलुः शिखा दण्डो ध्वजश्च यस्य स तथा । अनेन ब्रह्मचर्यं सूचितं । न तु ब्रह्मचर्याश्रमः । अग्निष्टोमादियाजित्वं ध्यात्वोपदेशात् ॥ ४-५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -174,6 +204,11 @@ And there he saw his own fearsome son Meghanāda (_svasutaṃ ... meghanādaṃ 
 
 Approaching him, the lord of Laṅkā embraced him with his arms (_pariṣvajyātha bāhubhiḥ_) and spoke: “What is this observance you are performing, my child (_kim idaṃ vatsa vartase_)? Tell me truly (_brūhi tattvataḥ_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उशना गुरुः शुक्राचार्यः । प्रवर्तकत्वात् स्वयमब्रवीदिति भावः ॥ ६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -204,6 +239,16 @@ Approaching him, the lord of Laṅkā embraced him with his arms (_pariṣvajyā
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon Uśanas, foremost of the twice-born and mighty in austerity (_dvija-śreṣṭho mahātapāḥ_), spoke to Rāvaṇa, foremost of rākṣasas, for the full perfection of the sacrifice (_yajña-sampat-samṛddhaye_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उशना त्वब्रवीदिति । पुत्रस्य यजमानत्वेन मौनित्वात्सोऽवददिति भावः । यज्ञसंपत्समुद्धये यजमानस्य मौनात्यागेन तत्समृद्धिर्भवति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यज्ञाः प्रसिद्धाः ॥ ७-१८ ॥
 </details>
 </details>
 
@@ -244,6 +289,11 @@ Uśanas recounts the seven grand Vedic sacrifices performed by Meghanāda, culmi
 
 “I shall recount it to you, O King—hear all of it (_aham ākhyāmi te rājañ chrūyatāṃ sarvam eva tat_)! Seven far-reaching sacrifices have been accomplished by your son (_yajñās te sapta putreṇa prāptāḥ subahuvistarāḥ_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते प्रसिद्धास्ते सप्त यज्ञाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -280,6 +330,13 @@ Uśanas recounts the seven grand Vedic sacrifices performed by Meghanāda, culmi
 **8:** “The Agniṣṭoma and the Aśvamedha, the Bahusuvarṇaka sacrifice (_yajño bahusuvarṇakaḥ_), likewise the Rājasūya sacrifice, the Gomedha, and the Vaiṣṇava—
 
 **9:** “And when the Māheśvara sacrifice—most difficult for mortals to attain (_pumbhiḥ sudurlabhe_)—was set in motion, your son obtained boons directly here from Paśupati himself (_sākṣāt paśupater iha_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाहअग्निष्टोम इति ।
+
+पशुपते रुद्रात् ।
 </details>
 </details>
 
@@ -416,6 +473,11 @@ _________________
 
 “Having obtained all these boons, O ten-faced lord, this son of yours—and I too—have waited here today at the sacrifice’s close, eager to behold you (_tvāṃ didṛkṣuḥ sthito hy aham_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुत्रोऽहं च त्वां दिदृक्षन्स्थितः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -447,6 +509,11 @@ _________________
 
 Then the ten-necked one spoke: “This was not well done (_na śobhanam idaṃ kṛtam_), inasmuch as our enemies headed by Indra have been worshipped with sacrificial offerings (_pūjitāḥ śatravo yasmād dravyair indra-purogamāḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न शोभनं कृतमित्यत्र हेतुः-पूजिता इति । तपसैव ब्रह्मादयो देवास्तोषणीयाः, न त्विन्द्रादिप्रीणनोपेतयागेनेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -477,6 +544,11 @@ Then the ten-necked one spoke: “This was not well done (_na śobhanam idaṃ k
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Come now—know that what is done is well done, no doubt (_kṛtaṃ viddhi sukṛtaṃ tan na saṃśayaḥ_). Come, gentle son, let us return to our own palace (_gacchāmaḥ svam eva bhavanaṃ prati_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्कृतं तत्कृतमेव । अकर्तुमशक्यत्वादतः परं मा कुर्विति भावः ।
 </details>
 </details>
 
@@ -546,6 +618,11 @@ _________________
 
 —women graced with auspicious marks and prized as jewels among gods, dānavas, and rākṣasas (_lakṣiṇyo ratna-bhūtāś ca deva-dānava-rakṣasām_). Perceiving his brother’s wicked intent toward them (_tasya tāsu matiṃ jñātvā_), the righteous-souled one spoke these words:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लक्षिण्यः सुलक्षणयुक्ताः । रत्नभूता उत्तमवस्तुभूताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -579,6 +656,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “With such deeds as destroy fame, fortune, and lineage (_yaśo-’rtha-kula-nāśanaiḥ_), even knowing the outrage inflicted upon kinsmen (_dharṣaṇaṃ jñātīnāṃ jñātvā_), you act solely by your own willful whim (_svamatena viceṣṭase_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ज्ञात्वा तेषां पापजनकत्वं ज्ञात्वापि स्वमतेनोल्लङ्घितधर्मन्यायमर्यादया । स्वेच्छयेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वमतेन स्वेच्छया । उल्लङ्घितशास्त्रमर्यादयेत्यर्थः ॥ १९ ॥
 </details>
 </details>
 
@@ -619,6 +706,11 @@ Vibhīṣaṇa confronts Rāvaṇa with karmic retribution: just as he abducted 
 
 “Overpowering those kinsmen, you brought these fair women here (_jñātīṃs tān dharṣayitvemās tvayānītā varāṅganāḥ_); now, disregarding you, O King, Madhu has carried off Kumbhīnasī (_tvām atikramya madhunā ... kumbhīnasī hṛtā_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ताञ्ज्ञातीनानीतास्त्रीबन्धून् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -650,6 +742,11 @@ Vibhīṣaṇa confronts Rāvaṇa with karmic retribution: just as he abducted 
 
 Then Rāvaṇa spoke these words: “I do not understand what this affair is (_nāvagacchāmi kiṃ tv idam_)! Who is this one whom you have just named as Madhu (_ko ’yaṃ yas tu tvayākhyāto madhur ity eva nāmataḥ_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नावगच्छामि नेमं वृत्तान्तं जानामि । किं त्विदं कथं संपन्नम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -680,6 +777,17 @@ Then Rāvaṇa spoke these words: “I do not understand what this affair is (_n
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Vibhīṣaṇa, filled with indignation (_saṅkruddhaḥ_), spoke to his brother: “Hear how the fruit of this sinful deed has come home (_śrūyatām asya pāpasya karmaṇaḥ phalam āgatam_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स त्विति ।  
+२० ॥ अस्य पापस्य कर्मणः परदारग्रहणरूपस्य फलं स्वीय-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ज्ञातीन् आनीतस्त्रीबन्धून् । अस्य कर्मणः परदारापहरणरूपपापस्य । फलमागतं स्वीयस्वसुर्बलान्मधुना हरणम् ॥ २०-२३ ॥
 </details>
 </details>
 
@@ -730,6 +838,11 @@ _________________
 **23:** “He was our mother’s senior father and our own elder maternal grandfather (_pitā jyeṣṭho jananyā no hy asmākaṃ cāryako ’bhavat_); his daughter’s daughter was she named Kumbhīnasī (_tasya kumbhīnasī nāma duhitur duhitā ’bhavat_).
 
 **24:** “Born of Analā, our mother’s cousin-sister (_mātṛṣvasur athāsmākaṃ sā ca kanyā ’nalodbhavā_), she stands by dharma as sister to us brothers (_bhavaty asmākam evaiṣā bhrātṛṇāṃ dharmataḥ svasā_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्माकं जनन्याः सुमालिसुतायाः कैकस्याः ज्येष्ठा भगिनी काचिदस्ति । सा तु नाम्ना पुष्पोत्कचा । अपरा कुम्भीनसीति पूर्वमुक्ता । अस्माकं त्वार्यको माल्यवान् अस्माकं ज्येष्ठमातामहः । अस्माकं जनन्याश्च ज्येष्ठः पिता । तस्य माल्यवतः कुम्भीनसी नाम दुहितास्ति । अनलोद्भवा अनला माल्यवतः सुता तस्याः कन्या कुम्भीनसीत्यर्थः । अस्मन्मातामहस्य सुमालिनः द्वे पुत्र्यौ प्रसिद्धे । पुष्पोत्कचा कैकसी चेति । तयोर्ज्येष्ठः पिता माल्यवान् । तस्य पुत्री अनला । तस्याः कन्या कुम्भीनसी । सा अस्माकं स्वसा । ज्येष्ठमातामहपुत्र्याः पुत्रीत्वात् । अतएव धर्मतः स्वसेत्युक्ता ॥ २४-२५ ॥
 </details>
 </details>
 
@@ -940,6 +1053,13 @@ _____________
 
 Marching north to Mount Kailāsa—significantly recalled as Vaiśravaṇa’s (Kubera’s) former seat (_vaiśravaṇālayam_)—Rāvaṇa camps his vast army, glowing like Mahendra (_mahendrābhaḥ_), the very king of heaven he intends to dethrone. **Śivasahāya** normalizes the epic verb उपनिवेशयत् as उपन्यवेशयत्. Narratively, this serene alpine encampment sets the stage directly for Sarga 26, where the moonlit slopes of Kailāsa become the scene of Rāvaṇa’s fateful encounter with Rambhā and Nalakūbara’s binding curse.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यज्ञप्रवृत्ते तेन दीक्षावत्त्वायुद्धप्रवृत्तिनिवारणम् । ‘यज्ञप्रमत्ते’ इति पाठे यज्ञेन प्रमत्ते स्वगृहकृत्याविस्मृतिमति । अन्तर्जलोषिते । तपोधमिति शेषः ।
+
+सहसंमतान् । प्रसिद्धांस्त्यन्तांश्चेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -973,6 +1093,13 @@ Marching north to Mount Kailāsa—significantly recalled as Vaiśravaṇa’s (
 
 “He overpowered and abducted her even as she slept within your inner palace (_dharṣayitvā hṛtā sā tu suptāpy antaḥpure tava_). Though hearing of it, O great King, we bore it in patience and did not slay him (_kṣāntam eva hato na saḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मघोः स्वसुर्हरणं श्रुत्वाप्यस्माभिः क्षान्तमेव, न तु स हतः ।
+
+कुतस्तत्राह—यस्मादिति । भ्रातृभिरिति गुरुपरम् । तदेतद्वाह्यादिन्याय्यविधिं विना बलात्कारेणाहरणरूपम् । अस्य कर्मणः परदारहरणरूपस्य पापस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1003,6 +1130,11 @@ Marching north to Mount Kailāsa—significantly recalled as Vaiśravaṇa’s (
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Since a maiden must inevitably be given by her brothers to a husband (_yasmād avaśyaṃ dātavyā kanyā bhartre hi bhrātṛbhiḥ_). This then, O foolish-minded one, is the fruit of that sinful deed of yours (_phalaṃ pāpasya durmate_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्मिन्नेवास्मिन्क्षण एव । अभिसंप्राप्तं फलत्वेन प्राप्तं ते इदं कर्म तत्कालं तत्फलप्राप्तिश्च लोके विदितमस्तु । परदारहरणस्य झटिति फलदतेति ज्ञात्वा लोकस्ततो निवत्स्यंत इति भावः ।
 </details>
 </details>
 
@@ -1038,6 +1170,11 @@ Marching north to Mount Kailāsa—significantly recalled as Vaiśravaṇa’s (
 **29:** “Come to pass in this very world—let it be known to you (_asminn evābhisamprāptaṃ loke viditam astu te_)!” Hearing Vibhīṣaṇa’s words, that lord of rākṣasas, Rāvaṇa, convulsed by his own wickedness (_daurātmyenātmanoddhūtaḥ_), churned like an ocean of scalding waters (_taptāmbha iva sāgaraḥ_).
 
 **30:** Then the ten-necked king spoke, enraged and with blood-red eyes (_kruddhaḥ saṃraktalocanaḥ_): “Let my chariot be made ready at once (_kalpyatāṃ me rathaḥ śīghram_)! Let our heroes arm themselves (_śūrāḥ sajjībhavantu naḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आत्मना कृतेन दौरात्म्येनोद्भूतः पीडितस्तप्ताम्भाः सागर इव जातः । अतितप्तो जात इत्यर्थः ।
 </details>
 </details>
 
@@ -1123,6 +1260,11 @@ _________________
 
 Four thousand foremost _akṣauhiṇī_ divisions of rākṣasas (_akṣauhiṇī-sahasrāṇi catvāry agryāṇi rakṣasām_), armed with diverse weapons and eager for combat (_yuddha-kāṅkṣiṇām_), swiftly sallied forth (_āśu niryayuḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अग्र्याणि मुख्यानि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1153,6 +1295,13 @@ Four thousand foremost _akṣauhiṇī_ divisions of rākṣasas (_akṣauhiṇ�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Indrajit marched ahead of the army, rallying the soldiers (_indrajit tv agrataḥ sainyāt sainikān parigṛhya ca_); Rāvaṇa went in the center (_jagāma rāvaṇo madhye_), and Kumbhakarṇa in the rear (_kumbhakarṇaś ca pṛṣṭhataḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सैन्यादग्रतः सर्वसैन्यस्य पुरस्तात्सेनासंमवेताः सैनिकास्तान्परिगृह्य ययौ ।
+
+कुम्भकर्णस्तदिने दैवाल्लब्धजागरो युद्धाय निर्गत इति बोध्यम् । लङ्कायां धर्ममाचरन् । तत्रैव स्थित इत्यर्थः ।
 </details>
 </details>
 
@@ -1312,6 +1461,11 @@ Having reached and entered Madhupura (_gatvā madhupuraṃ praviśya ca_), the t
 
 —she, the frightened Kumbhīnasī (_trastā kumbhīnasī tadā_), at the feet of that rākṣasa king. Lifting her up (_tāṃ samutthāpayām āsa_), he spoke, saying, “Do not be afraid (_na bhetavyam iti bruvan_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रह्लाञ्जलिः कृतनम्रत्वचिह्नाञ्जलिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1342,6 +1496,11 @@ Having reached and entered Madhupura (_gatvā madhupuraṃ praviśya ca_), the t
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And Rāvaṇa, foremost of rākṣasas, asked: “What else may I do for you (_kiṃ cāpi karavāṇi te_)?” She replied: “If you are pleased with me, O mighty-armed King (_yadi me rājan prasannas tvaṃ mahābhuja_), you ought not to slay my husband here today, O bestower of honor (_bhartāraṃ na mamehādya hantum arhasi mānada_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तां पादपतितां स्वसारं कुम्भीनसीमुत्थापयामास
 </details>
 </details>
 
@@ -1532,6 +1691,14 @@ Urged by Kumbhīnasī to aid his affectionate kinsman, Madhu consents and honors
 **47:** “Therefore, O rākṣasa, go with your kinsmen to lend him aid (_tad asya tvaṃ sahāyārthaṃ sabandhur gaccha rākṣasa_); it is fitting to serve the purpose of one who is affectionate and honors his kin (_snigdhasya bhajamānasya yuktam arthāya kalpitum_).” Hearing those words of hers, Madhu replied, “So be it (_tathety āha madhur vacaḥ_)!”
 
 **48:** Approaching with due propriety, he waited upon that foremost of rākṣasas (_dadarśa rākṣasa-śreṣṭhaṃ yathānyāyam upetya saḥ_) and worshipped Rāvaṇa, sovereign of the rākṣasas, in accordance with dharma (_pūjayām āsa dharmeṇa_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वसुर्मध्वसुरेण बलाद्धरणरूपम् ।  
+२२ ॥ आर्यको मातामहः ।  
+२३ ॥ अत्रेदं बोध्यम्—अस्मन्मातामहस्य सुता कैकसी, तज्ज्येष्ठाभगिनी पुष्पोत्कटा, कनिष्ठा कुम्भीनसीति पूर्वमुक्तम् । सुमालिभ्राता माल्यवानस्मन्मातुर्येष्ठः पितेत्यस्माकमार्यकः सः । तस्य कन्यासेअर्छ्नला तत्कन्या कुम्भीनसी सुमाल्यपत्न्यभूतकुम्भीनस्या अन्या इति । सा च कुम्भीनस्यस्माकं मातृष्वसुः कन्या भवति । अनलाया अस्मत्कनिष्ठमातृत्वात्, अत एषा शूर्पणखावदनलाकन्या कुम्भीनसी धर्मतो न्यायतः स्वसा भवति ।  
+३१ ॥ रावणनिर्भयं रावणाद्निर्भयम् ।
 </details>
 </details>
 

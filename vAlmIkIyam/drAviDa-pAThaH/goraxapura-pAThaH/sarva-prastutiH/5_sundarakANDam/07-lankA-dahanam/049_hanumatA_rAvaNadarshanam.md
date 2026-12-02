@@ -41,6 +41,12 @@ Astonished by Indrajit's feat yet burning with wrath, Hanūmān beholds Rāvaṇ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+On the fierce king Hanúmán turned 
+His angry eyes that glowed and burned.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः स कर्मणा तस्य विस्मितो भीमविक्रमः ।  
@@ -86,6 +92,27 @@ and saw Ravana with his red hot eyes. He was surprised by that deed of Indrajit.
 
 Then Hanūmān of formidable valor (_bhīmavikramaḥ_), astonished by his [Indrajit&#x27;s] feat (_karmaṇā_) yet with eyes copper-red with wrath (_krodhatāmrākṣaḥ_), beheld the overlord of the _rākṣasas_ (_rakṣo&#x27;dhipam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततः स इत्यादि । कर्मणा तस्य विस्मितः, युद्धार्थं रावणेनागन्तवन्यमिति  
+यत्नः कृतः । स तु नीतिज्ञ आसनस्थ एव इन्द्रजिन्मुखेन मां  
+निबध्यानीतवानित्यानयनकर्मणा जातविस्मय इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । कर्मणा तस्य विस्मितः स्वयं सिंहासनादचलित एव ब्रह्मास्त्रेण स्वबन्धनकर्मविस्मित इत्यर्थः ॥ ५।४९।१,२ ॥
+
+वज्रसंयोगसंयुक्तैः वज्रकीलेन सम्बद्धैः आभरणैर्भ्राजमानमित्यनुषङ्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हनुमतो वृत्तमाह तत इत्यादिभिः । ततः तस्मिन् समये तस्य इन्द्रजितः कर्मणा  
+विस्मितः तस्य रावणस्य कर्मणा सीतापहरणक्रियया क्रोधताम्राक्षः स हनूमान्  
+रक्षोधिपं रावणमवैक्षत । कर्मणेति तस्येति चावृत्त्योभयान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -95,6 +122,15 @@ Then Hanūmān of formidable valor (_bhīmavikramaḥ_), astonished by his [Indr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He saw him decked with wealth untold 
+Of diamond and pearl and gold,
+
+And priceless was each wondrous gem 
+That sparkled in his diadem.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -140,6 +176,23 @@ of gold as also encircled with strings of pearls.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 [He beheld him] of great effulgence (_mahādyutim_), blazing with a priceless (_mahārheṇa_), resplendent golden crown (_kāñcanena mukuṭena_) encircled by a lattice of pearls (_muktājālavṛtena_);
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भ्राजमानमित्यादि । वज्रसंयोग संयुक्तैः वज्रकीलनेन संबद्धैः । अत्र भ्राजमानमित्यनुषज्यते ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भ्राजमानमिति । महार्हेण बहुमूल्येन काञ्चनेन सुवर्णमयेन मुक्ताजालवृत्तेन  
+यथायोग्यं मुक्तासमूहविन्यस्तेन विराजता प्रकाशमानेन मुकुटेन वज्रस्य  
+संयोगेन यथोचितं विन्यासेन संयुक्तैः महार्हमणीनां विग्रहैर्थयोचितं  
+विघटनविशिष्टैर्मनसेव प्रकल्पितैः हैमेः हेममयैः आभरणैर्भ्राजमानम् अत एव  
+महाद्युतिम् ॥ ५।४९।२,३ ॥
+
+महार्हक्षौमेन पट्टवस्त्रविशेषेण संवीतमाच्छादितं रक्तचन्दनेन रूपितं  
+विविधाभिर्भक्तिभिः सेवनीयकस्तूर्यादिभिः स्वनुलिप्तम्
 </details>
 </details>
 
@@ -193,6 +246,22 @@ decorated with worthy gems, which appeared as though they were prepared with the
 
 [Adorned] with wondrous golden ornaments (_haimair ābharaṇaiś citraiḥ_) fitted with settings of diamonds (_vajrasaṃyogasaṃyuktaiḥ_), fashioned from priceless gems (_mahārhamaṇivigrahaiḥ_), and seemingly wrought by thought alone (_manaseva prakalpitaiḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वज्रसंयोगेन तद्धटनेन संयुक्तैर्घटितैर्महार्हमणिविग्रहैर्बहुमूल्यमणिप्रधानस्वरूपैः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वज्रसंयोगसंयुक्तैः वज्रकीलेन सम्बद्धैः सओ—तस्य रावणस्य । कर्मणा स्वयं महाराज इति साक्षादसम्भाष्य मन्त्रिमुखेन वाचयामासेत्येवंरूपकर्मणे त्यर्थः ॥ कतक०—तस्य इन्द्रजितः । यत्तु रावणस्येति तन्न । तेन हनूमति कस्यापि कर्मणोऽकृतत्वात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भ्राजमानमित्यादि । वज्रसंयोगसंयुक्तैः वज्रकीलनेन संबद्धैः । अत्र  
+भ्राजमानमित्यनुषज्यते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -202,6 +271,12 @@ decorated with worthy gems, which appeared as though they were prepared with the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+About his neck rich chains were twined, 
+The best that fancy e'er designed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -245,6 +320,16 @@ and well painted with various brightly coloured designs.
 
 Clad in priceless linen (_mahārhakṣaumasaṃvītam_), besmeared with red sandal-paste (_raktacandanarūṣitam_), and finely anointed (_svanuliptam_) with variegated and diverse ornamental patterns (_bhaktibhiḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भक्तिभिः शैवत्रिपुण्ड्रवद्रचनाविशेषैः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भक्तिभिः कस्तूर्यादिरचनाविशेषैः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -254,6 +339,12 @@ Clad in priceless linen (_mahārhakṣaumasaṃvītam_), besmeared with red sand
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And a fair robe with pearls bestrung 
+Down from his mighty shoulders hung.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -274,6 +365,24 @@ _________________
 
 Wondrous (_vicitram_) with handsome yet dread-inspiring red-eyed [faces] (_raktākṣair bhīmadarśanaiḥ_), having blazing, sharp, great fangs (_dīptatīkṣṇamahādaṃṣṭram_) and pendulous lips (_pralambaṃ daśanacchadaiḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विचित्रमाश्रर्यभूतदर्शनच्छदैः प्रलम्बं लम्बदशनच्छदवन्तम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भीमदर्शनैः रक्ताक्षैररुणनयनैर्विचित्रमाश्चर्यीभूतं दीप्ता प्रकाशिता  
+तीक्ष्णा महादंष्ट्रा यस्य दशनच्छदैः ओष्ठैः प्रलम्बं  
+प्रलम्बौष्ठवन्तमित्यर्थः । समस्तपाठे तु भ्राजमानमित्युत्तरेणान्वयः ।  
+नानाव्यालसमाकीर्णैः अनेकसर्पव्याप्तैः शिखरैर्मन्दरमिव प्रलम्बदशनैर्दशभिः  
+शिरोभिश्च भ्राजमानम् ॥ ५।४९।५,६ ॥
+
+नीलाञ्जनचयवत् प्रख्या प्रतीतिर्यस्य उरसि राजता हारेण शोभितमिति शेषः ।  
+पूर्णचन्द्राभवक्त्रेण पूर्णचन्द्रसदृशमूखेन च सबालार्कं  
+बालार्कसहितमम्बुदमिव प्रतीयमानम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -283,6 +392,17 @@ Wondrous (_vicitram_) with handsome yet dread-inspiring red-eyed [faces] (_rakt�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ten heads he reared, as Mandar's hill [^gr5_5_49_p1_n1]
+
+[^gr5_5_49_p1_n1]: The ten heads of Rávan have provoked much ridicule from European critics. It should be remembered that Spenser tells us of "two brethren giants" "The one of which had two heads, the other three;" and Milton speaks of the "four-fold visaged Four," the four Cherubic shapes each of which had four faces.
+
+Lifts woody peaks which tigers fill. Bright were his eyes, and bright, beneath,
+
+The flashes of his awful teeth.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -392,6 +512,11 @@ a cloud illumined by the rising sun.
 
 Resembling a mass of dark collyrium (_nīlāñjanacayaprakhyam_), [he looked] like a rain-cloud accompanied by the rising sun (_sabālārkām ivāmbudam_), with a necklace shining upon his chest (_hāreṇorasi rājatā_) whose central gem gleamed like the full moon (_pūrṇacandrābhavaktreṇa_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हारेणोपलक्षितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -401,6 +526,16 @@ Resembling a mass of dark collyrium (_nīlāñjanacayaprakhyam_), [he looked] li
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His brawny arms of wondrous size
+
+Were decked with rings and scented dyes 
+His hands like snakes with five long heads
+
+Descending from their mountain beds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -448,6 +583,17 @@ serpents.
 
 With formidable arms (_bāhubhir bhīmaiḥ_) bound with upper-arm clasps (_baddhakeyūraiḥ_), smeared with the finest sandal-paste (_candanottamarūṣitaiḥ_), and blazing with armlets (_bhrājamānāṅgadaiḥ_), like five-hooded serpents (_pañcaśīrṣair ivoragaiḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+केयूराङ्गदयोरवान्तरविशेष ऊह्यः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बद्धानि केयूराणि येषु तैः भ्राजमानाः अङ्गदाः येषु तैः चन्दनोत्तमरूषितैः  
+पञ्चशीर्षैरुरगैरिव प्रतीयमानमिति शेषः, केयूरो ऽङ्गदावान्तरभेदः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -457,6 +603,11 @@ With formidable arms (_bāhubhir bhīmaiḥ_) bound with upper-arm clasps (_badd
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He sat upon a crystal throne
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -503,6 +654,12 @@ by being embedded with jewels and overspread with an exquisite covering.
 
 Seated royally (_sūpaviṣṭam_) upon a great, wondrous crystal throne (_mahati sphāṭike citre varāsane_) variegated with settings of gems (_ratnasaṃyogacitrite_) and spread with the finest coverings (_uttamāstaraṇāstīrṇe_);
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रत्नसंयोगेन चित्रिते स्फाटिके स्फटिकनिर्मिते उत्तमास्तरणैरास्तीर्णे  
+चित्रे आश्चर्यीभूते वरासने सूपविष्टम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -512,6 +669,19 @@ Seated royally (_sūpaviṣṭam_) upon a great, wondrous crystal throne (_mahat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Inlaid with wealth of precious stone, 
+Whereon, of noblest work, was set
+
+A gold-embroidered coverlet, 
+Behind the monarch stood the best
+
+Of beauteous women gaily dressed. And each her giant master fanned,
+
+Or waved a chourie in her hand.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -554,6 +724,27 @@ and with whisks in their hands.
 
 Waitingly attended close at hand (_ārāt samupasevitam_) on all sides (_samantataḥ_) by richly adorned young women (_alaṃkṛtābhir atyarthaṃ pramadābhiḥ_) holding chowrie-fans in their hands (_vālavyajanahastābhiḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शिरोभिर्दशभिरिति हनमतो दर्शनकाले रणे इव भीषणरूपकरणादिति बोध्यम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कार्यार्थे कर्तव्यार्थम् । अर्थस्य कर्तव्यार्थस्य । मूलं निमित्तम्, प्रेषयितारमित्यर्थः । अनयोः विपृष्टः इत्यनेन संबन्धः । श्लोकान्त इतिकरणं बोध्यम् । वक्ष्यमाणसङ्ग्रहोऽयम् ।  
+६२ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे शृङ्गारतिलकाख्याने सुन्दरकाण्डव्याख्याने अष्टचत्वारिंशः सर्गः ।  
+४८ ॥ ततः स इत्यादि । कर्मणा तस्य विस्मितः, युद्धार्थं रावणेनागन्तव्यमिति मया यत्नः कृतः । स तु नीतिज्ञ आसनस्थ एव इन्द्रजिन्मुखेन मां निबध्यानीतवा नित्यानयनकर्मणा जातविस्मय इत्यर्थः ।  
+वृद्धान् ॥ ५८-६१ ॥ कार्यार्थे कर्तव्यार्थम् । अर्थस्य च मूलम् अर्थकारणम् । कार्यं प्रति प्रेषयितारमिति यावत् । पृष्टस्सन् दूतस्सन् अहमागतोऽस्मीति निवेदयामासेति सम्बन्धः ।  
+६२ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायाम् अष्टचत्वारिंशः सर्गः ।  
+४८ ॥ तत इति । कर्मणा तस्य विस्मितः स्वयं सिंहासनादचलित एव वह्नाक्रेण स्वबन्धनकर्मविस्मित इत्यर्थः ।  
+भक्तिभिः कस्तूर्यादिरचनाविशेषैः ॥ ४–१० ॥ मन्त्री बुद्धिसहायः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आरात् समीपे समन्ततो विद्यमानाभिः प्रमदाभिः समुपसेवितम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -573,6 +764,14 @@ Though tormented by his captors, Hanūmān gazes in supreme wonder at Rāvaṇa 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Four noble courtiers wise and good
+
+In counsel, near the monarch stood, 
+As the four oceans ever stand
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -631,6 +830,21 @@ and the counselor Nikumbha and looked like the entire terrestrial globe enclosed
 
 **12:** Seated closely surrounded (_upopaviṣṭam_) by those four _rākṣasas_ and proud of his strength (_baladarpitam_), like the entire earth (_kṛtsnaṃ lokam_) encompassed by the four oceans (_caturbhir iva sāgaraiḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चतुर्भिः सागरैः परिवृतं तं कृत्स्नं लोकं भूमण्डलमिवेत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+महापार्श्वेन स्थूलपार्श्ववता प्रहस्तेन रक्षसा मन्त्रतत्त्वज्ञैः  
+मन्त्रिभिश्च मन्त्रिणा निकुम्भेन चोपोपविष्टं चतुर्भिः रक्षोभिः कृत्स्नं  
+लोकं भुवनं परिवृतं तैर्मन्त्रतत्त्वज्ञैर्मन्त्रिभिः  
+दुर्धरादिभिश्चतुर्भिरुपोपविष्टम् सचिवैः मन्त्रिभिः अन्यैर्मन्त्रिभिश्च  
+सुरैः सुरेश्वरमिव आश्वास्यमानं मेरुशिखरे सतोयं तोयदमिव विष्ठितं  
+राक्षसपतिं हनूमान् अपश्यत् त्रयोदशानामेकत्रान्वयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -687,6 +901,18 @@ with auspicious minds, as Indra the lord of celestials is reassured by celestial
 
 Being heartened (_āśvāsyamānam_) by counselors conversant with the essence of policy (_mantratattvajñaiḥ_) and by other auspicious-sighted ministers (_anyaiś ca śubhadarśibhiḥ sacivaiḥ_), like the lord of the gods by the gods (_surair iva sureśvaram_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्त्री बुद्धिसहायः । सचिवः कार्यसहायः
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+केयूरं भुजोपरि धार्यमाणमाभरणम् । अङ्गदं बाहुमध्यस्थाभरणम् ॥ ८–१० ॥ मन्त्रिभिः प्रशस्तमन्त्रैः । अतस्सचिवैः आभरणैर्भ्राजमानमित्यनुषङ्गः ।
+
+सचिवः कार्यसहायः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -696,6 +922,11 @@ Being heartened (_āśvāsyamānam_) by counselors conversant with the essence o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+About the sea-encompassed land.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -751,6 +982,11 @@ Hanūmān beheld the lord of the _rākṣasas_ (_rākṣasapatim_) of surpassing
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Still, though his heart with rage was fired,
+</details>
+
 <details><summary>मूलम्</summary>
 
 स तैः सम्पीड्यमानोऽपि रक्षोभिर्भीमविक्रमैः ।  
@@ -792,6 +1028,26 @@ surprise, looked attentively at Ravana.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Though being sorely pressed (_sampīḍyamāno&#x27;pi_) by those _rākṣasas_ of terrible valor (_rakṣobhir bhīmavikramaiḥ_), he [Hanūmān] fell into supreme wonder (_vismayaṃ paramaṃ gatvā_) and gazed upon the overlord of the _rākṣasas_ (_rakṣo&#x27;dhipam avaikṣata_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रक्षोधिप
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मन्त्री बुद्धिसहायः ॥ ५।४९।११,१२ ॥
+
+सचिवः कार्यसहायः ॥ ५।४९।१३,१४ ॥
+
+रक्षोधिपमवैक्षत न तु रक्षःकृतपीडामित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । तैः रक्षोभिः संपीड्यमानो ऽपि स हनूमान् विस्मयं गत्वा  
+रक्षोधिपमवैक्षत
 </details>
 </details>
 
@@ -845,6 +1101,12 @@ and thought in his mind as follows:
 
 Seeing the lord of the _rākṣasas_ blazing thus (_bhrājamānam_), Hanūmān, dazzled by his splendor (_tejasā tasya mohitaḥ_), reflected in his mind (_manasā cintayāmāsa_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भ्राजमानमिति । भ्राजमानं राक्षसेश्वरं दृष्ट्वा तस्य राक्षसेश्वरस्य तेजसा  
+मोहितः कर्तव्यविषयकविवेकरहितो हनूमान् चिन्तयामास
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -862,6 +1124,14 @@ Marveling at Rāvaṇa's imperial marks and terrifying might, Hanūmān reflects
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Vánar marvelled and admired: 
+'O what a rare and wondrous sight!
+
+What beauty, majesty, and might! All regal pomp combines to grace
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -905,6 +1175,12 @@ marks, alas, this king of demons has!"
 
 “Ah, what form (_rūpam_)! Ah, what firmness (_dhairyam_)! Ah, what strength (_sattvam_)! Ah, what splendor (_dyutiḥ_)! Ah, the endowment with every royal mark (_sarvalakṣaṇayuktatā_) in the king of the _rākṣasas_!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चिन्ताकारमाह अहो इति । राक्षसराजस्य रूपादिसर्वलक्षणयुक्तता च अहो  
+आश्चर्यम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -914,6 +1190,14 @@ marks, alas, this king of demons has!"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This ruler of the Rákshas race. He, if he scorned not right aud law,
+
+Might guide the world with tempered awe: 
+Yea, Indra and the Gods on high
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -957,6 +1241,17 @@ protector of even the world of celestials together with Indra the lord of celest
 
 “If unrighteousness (_adharmaḥ_) were not so mighty [in him], this lord of the _rākṣasas_ (_rākṣaseśvaraḥ_) would be the protector (_rakṣitā_) even of the world of the gods together with Śakra (_saśakrasyāpi suralokasya_)!
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अयमधर्मः रावणकृतो ऽधर्मः न स्याद्यदि अयं राक्षसेश्वरः बलवान् स्यात् सशक्रस्य रक्षितापि स्यादिति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदीति । अयं राक्षसेश्वरः यदि अधर्मः धर्मविरोधी न स्यात् तर्हि  
+सुरलोकस्यापि रक्षिता स्यात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -969,6 +1264,11 @@ protector of even the world of celestials together with Indra the lord of celest
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Might on his saving power rely.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1059,6 +1359,42 @@ intelligent Hanuma formulated many kinds of thoughts in this way.
 **19:** “Because of his cruel and ruthless deeds (_krūrair nṛśaṃsaiś ca karmabhiḥ_), reviled by the world (_lokakutsitaiḥ_), all the worlds together with gods and _dānavas_ (_sāmaradānavāḥ_) truly fear him (_bibhyati khalv asmāt_).
 
 **20:** “For when enraged (_kruddhaḥ_), this one is capable of turning the universe into a single ocean (_kartum ekārṇavaṃ jagat_)!” Thus did the wise monkey (_matimān kapiḥ_) engage in manifold reflection (_cintāṃ bahuvidhām akarot_) upon beholding the majesty of the _rākṣasa_ king of boundless energy (_amitaujasaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+५९ ॥ यत्र रावणः स्थितस्तत्रत्या राक्षसा एवमब्रुवन्नित्यर्थः ।  
+५६ ॥ परिचारवृद्धान् । वृद्धान्परिचारकानित्यर्थः ।  
+५९ ॥ वक्ष्यमाणसंक्षेपः- अथेति । मन्त्रीन् । मन्त्रिण इत्यर्थः ।  
+६० ॥ कार्यं कर्तव्यमर्थस्तत्प्रयोजनं च । समाहारद्वन्द्वः । अर्थस्य मूलमुक्तप्रयोजनप्रवर्तकम् । उत्तराशयस्तु दूत्यं कृत्यम्, प्रेरकः सुग्रीव इति ।  
+६१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्डेऽष्टचत्वारिंशः सर्गः ।  
+४८ ॥ तस्येन्द्रजितः । यत्तु रावणस्येति तन्न, तेन हनूमति कस्यापि कर्मणोऽकृतत्वादिति कतकः । पुत्रद्वारा स्वबन्धनकर्मणेत्यर्थ इति तीर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने एकोनपञ्चाशः सर्गः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+क्रूरैः भीषणैः । नृशंसैः परदोहाचरणशीलैः । तेन पूर्वोक्तेनाधर्मेण च ॥ ५।४९।१९,२० ॥
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायाम् एकोनपञ्चाशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अस्येति । लोककुत्सितैः सर्वजननिन्दितैः नृशंसैः घातुकैः अत एव क्रूरैः  
+अस्य कर्मभिः सामरदानवाः सर्वे लोकाः अस्मात् रावणाद्ब्रिभ्यति
+
+अयमिति । क्रुद्धः अयं जगदेकार्णवं कर्तुम् उत्सहते समर्थो भवति इति  
+बहुविधां चिन्तां राक्षसराजस्य प्रभावं दृष्ट्वा ऽपि अकरोत् । सार्धश्लोक  
+एकान्वयी
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ सुन्दरकाण्डे  
+एकोनपञ्चाशत्तमः सर्गः
 </details>
 </details>
 

@@ -129,6 +129,11 @@ palms in salutation, spoke the following words all those chiefs of army:
 
 “O great king, your son of mighty splendor (_mahādyutiḥ_) has been slain in battle by Lakṣmaṇa, aided by Vibhīṣaṇa (_vibhīṣaṇasahāyena_), before our very eyes (_miṣatāṃ naḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रावणः प्राञ्जलिरिति । परमापदः प्राप्त्यावशिष्टानां युद्धोन्मुख्य स्हपे:आर्थं नमस्कारं करोतीत्याशयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -180,6 +185,13 @@ him, even as clouds pour showers during the rainy season."
 **3:** A hero encountering a hero (_śūraḥ śūreṇa saṃgamya_), undefeated in battles, your heroic son, the conqueror of the lord of gods (_vibudhendrajit_), has been slain by Lakṣmaṇa.
 
 **4:** Having satiated (_saṃtarpya_) Lakṣmaṇa with his arrows, he has departed to the supreme worlds (_paramāṃl lokān_)!” Hearing of that terrifying and dreadful slaying of his son,
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वेण । एकमपि हस्त्यश्वरथपादातमत्यक्त्वेत्यर्थः ।
+
+एकं रामं परिक्षिप्येति । तस्यैव मूलत्वात्तमेकमेव परिक्षिप्य परितो निरुध्य हन्तुमर्हथ । शरवर्षाणि । वर्षयतेति शेषः ।
 </details>
 </details>
 
@@ -234,6 +246,11 @@ torn by you with your sharp arrows in the great battle."
 
 the awful fall of Indrajit in battle, he sank into a deep swoon (_kaśmalaṃ prāviśan mahat_). Regaining consciousness after a long time (_upalabhya cirāt saṃjñām_), the king, that bull among Rākṣasas,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथेवेति । अद्य रामहननासंभवे भवद्भिरद्य भिन्नगात्रं श्वो निहन्तास्मि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -285,6 +302,11 @@ with various kinds of armies and speedy chariots.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 distraught with grief for his son (_putraśokākulaḥ_), wretched, and with his senses bewildered (_ākulendriyaḥ_), lamented aloud: “Alas, O chief of the Rākṣasa host, my dear child of mighty strength!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्येतद्वाक्यं प्रथमपक्षोक्तम् ।
 </details>
 </details>
 
@@ -388,6 +410,20 @@ monkeys.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 and even the peaks of Mount Mandara (_mandarasyāpi śṛṅgāṇi_)—how much more so Lakṣmaṇa in battle! Today King Vaivasvata [Yama] is held in even higher esteem by me (_bhūyo bahumato mama_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सूर्यस्योदयनं प्रति । चतुर्दशीसूर्योदयमारभ्येत्यर्थः । त्रयोदशीरात्रिशेषे रावणस्य सीतासमीपगमनमिति बोध्यम्
+
+तरसचिवैरेवं वक्तुमयोग्यमिति निवार्यमाणोऽपि रावणं प्रतीदमब्रवीत् । अस्यैवाविन्ध्य इति नामान्तरम्, अतएव भारते—‘अशोकवनिकास्थां तां रामदर्शनलालसाम् । खङ्गमादाय दुष्टात्मा जवेनाभिपपात ह ॥ तद्बुद्ध्वा तस्य दुर्बुद्धेराविन्ध्यः पापनिश्चयम् । शमयामास संक्रुद्धं श्रूयतां येन हेतुना ॥ ’ इत्युक्तम् ।  
+५८ ॥ वैश्रवणानुजेत्यनेन महाकुलप्रसूतत्वमुक्तम् ।  
+५९ ॥ धर्मपालनं च तवायुक्तं धार्मिकत्वादेवेत्याह—वेदेति । वेदविद्याग्रहापेक्षितब्रह्मचर्यव्रतपूर्वं विद्यां गृहीत्वा स्नातो गुरुकुलात्समावृत्तः । तदनन्तरं दारग्रहणपूर्वं नित्याग्निहोत्रादिस्वकर्मनिरतः ।  
+६० ॥ रूपसंपन्नां मैथिलीं प्रत्यवेक्षस्व । रामवधपर्यन्तमिति शेषः । त्वं तस्मिन्नेव राधव एव क्रोधमुत्सृज ।  
+६१ ॥ अद्य कृष्णपक्षचतुर्दशी तस्यामभ्युत्थानं समरोद्योगं कृत्वामावास्यायां विजयाय निर्याहि प्रस्थानं कुरु ।  
+६४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे द्विनवतितमः सर्गः ।  
+९२ ॥ स इति ।  
+गदाभिरन्योन्यं जघ्नुः । यद्यपि वानराणां गदाद्यायुधाभावस्तथापि राक्षसहस्तेभ्य आच्छिद्य गृहीतैस्तैस्तेषां युद्धसंभव इति बोध्यम् ।
 </details>
 </details>
 
@@ -544,6 +580,11 @@ flag-staffs as trees, rivers of blood gushed forth, carrying dead
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Today the entire three worlds (_lokās trayaḥ kṛtsnāḥ_) and the earth with all its forests, bereft of Indrajit alone (_ekenendrajitā hīnā_), appear utterly empty to me (_śūnyeva pratibhāti me_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मातङ्गरथरूपे कूले यासां ताः । शरीराण्येव संघाटाः काष्ठसमूहास्तान्वहन्ति ताः ।
 </details>
 </details>
 
@@ -980,6 +1021,11 @@ performed by him in the battle-field, which were difficult to perform for others
 
 Tormented by the slaying of his son and fallen under the sway of wrath, that heroic Rāvaṇa, reflecting in his mind (_samīkṣya buddhyā_), resolved upon the slaying of Vaidehī (_vaidehyā rocayad vadham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रजनीचरा रामस्य रणेऽसुकराणि कर्माणि रामेण कृतान्येव ददृशुः, न तु क्रियमाणानि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1034,6 +1080,11 @@ blowing away their great chariots, any more than one could see a gale of wind in
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Crimson by nature (_prakṛtyā rakte ca_) and further reddened by the fire of his wrath (_rakte krodhāgnināpi ca_), the two eyes of Rāvaṇa became exceedingly dreadful and blazing (_mahāghore dīpte_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तथा तत्कर्तारमपि न ददृशुरित्याह-चालयन्तमिति । कर्तुरदृष्टत्वेऽपि क्रियामात्रदर्शने दृष्टान्तः—वातं वनगतं यथा । स्पर्शविधमनादिकार्यैऐर्यथा वायुरनुमित एव भवति तथा रामोऽप्यनुमित एव न प्रत्यक्ष इति भावः ।
 </details>
 </details>
 
@@ -1141,6 +1192,11 @@ not able to see their individual souls resting in their sense-objects.
 
 From the eyes of that enraged king there fell drops of tears (_prāpatann aśrubindavaḥ_), like flaming drops of oil (_sārciṣaḥ snehabindavaḥ_) dripping from two blazing lamps (_dīpābhyām iva dīptābhyām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इन्द्रियार्थाः शब्दादिविषयास्तेषु तिष्ठन्तमनुभवितृत्वेनावस्थितं भूतात्मानं जीवं प्रजा यथा न पश्यन्ति प्रत्यक्षतस्तद्वदित्यर्थः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1216,6 +1272,13 @@ similarity of appearance to Rama.
 
 **25:** Enraged like the fire of universal dissolution (_kālāgnir iva saṃkruddhaḥ_), toward whichever direction he cast his gaze (_yāṃ yāṃ diśam avaikṣata_), in that very direction the Rākṣasas, terrified with fear, hid themselves away (_saṃvililyire_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एष गजानीकवर्ती गजानीकमेव हन्ति नान्यमिति गजानीकस्था मन्यन्ते । एवमन्येऽपि मन्यन्ते स्मेत्यर्थः ।
+
+इति एष हन्तीत्यादिप्रकारेण कुपिताः सर्वे ते राक्षसा रामस्य सदृशान्सदृशत्वेन प्रतीयमानान्राक्षसान्रामसादृश्यादन्योन्यं जघ्नुः । ऽसदृशा रावणस्यैते रणे राक्षससत्तमाःऽ इति पूर्वार्धपाठे रावणेन देवासुरयुद्धादौ साक्षात्साह्यार्थं मूलबलतया तेषां दृष्टप्रत्ययानामत्त्यूर्जितबलानामेव संगृहीतत्वात्तेषां रावणसादृश्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1270,6 +1333,11 @@ those demons were unable to see Rama, even when he was scorching away their army
 
 Toward him who was enraged like Antaka, eager to devour all moving and unmoving beings (_carācaracikhādiṣum_) as he surveyed all directions, the Rākṣasas did not dare approach (_nopacakramuḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राक्षसानां परस्परं रामसादृश्यप्रतीतौ कारणमाह - मोहिता इति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1322,6 +1390,11 @@ other times, they saw only one Rama in that great battle.
 
 Then Rāvaṇa, the lord of Rākṣasas, filled with supreme wrath (_paramasaṃkruddhaḥ_), spoke in the midst of the Rākṣasas, desiring to steady them (_saṃstambhayiṣuḥ_) in battle:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतएव ते रामसहस्राणि पश्यन्ति । पुनश्च एकमेव पश्यन्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1367,6 +1440,11 @@ other times, they saw only one Rama in that great battle.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “By me, after practicing supreme penance (_caritvā paramaṃ tapaḥ_) for thousands of years, the Self-existent One (_svayaṃbhūḥ_) was thoroughly propitiated (_paritoṣitaḥ_) at those various occasions (_teṣu teṣv avakāśeṣu_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भ्रमन्तीमाकर्णवेगतेओऽनवस्थितां काञ्चनीं स्वर्णमयीं कार्मुकस्य कोटिं धनुष्कोटिं वेगवशादलातचक्रप्रतिमां ददृशुः, राघवं तु नेति संबन्धः
 </details>
 </details>
 

@@ -47,6 +47,20 @@ When the second spring arrives and the full year of the horse’s wandering is c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+When after a full one year, spring had again appeared on the face of the earth, the puissant king, intent upon getting offspring through the horse-sacrifice, sough Vasiṣṭha’s side.
+</details>
+
+<details><summary>Griffith</summary>
+
+Again the spring with genial heat 
+Returning made the year complete.
+
+To win him sons, without delay 
+His vow the king resolved to pay:
+</details>
+
 <details><summary>मूलम्</summary>
 
 पुनः प्राप्ते वसन्ते तु पूर्णः संवत्सरोऽभवत् ।  
@@ -98,6 +112,44 @@ When the spring season arrived once again (_punaḥ prāpte vasante tu_), a full
 
 All three commentators cite the Śrauta aphorism _saṃvatsarānte dīkṣeta_ (“at the close of the year after loosing the horse, the sacrificer undergoes _dīkṣā_”): when the second spring arrived and the year of daily _Sāvitra_ offerings was completed on the final new-moon day (_prathamasaṃvatsarāntimāmāvāsyāyām_, **Govindarāja**, citing Bhaṭṭa Bhāskara), Daśaratha approached Vasiṣṭha to inaugurate the main _Aśvamedha_ rites.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं प्रथमवसन्ते चैत्रपौर्णमास्यां साङ्ग्रहणेष्टिं विधायद्वितीये ऽह्नि  
+ब्रह्मौदनमेध्याश्वबन्धनस्नापनप्रोक्षणविमोचनादिकम् "चत्वार ऋत्विजः  
+समुक्षन्ति" इत्युक्तरीत्या कृत्वा "सावित्रमष्टाकपालं प्रातर्निर्वपति"  
+इत्युक्तरीत्या प्रतिदिनं सावित्रादिषु कर्मस्वनुष्ठीयमानेषु संवत्सरे  
+पूर्णे देवयजनं प्रति प्रस्थानं दर्शयति त्रयोदशे पुनः प्राप्त इत्यादि ।  
+पुनर्वसन्ते द्वितीयवसन्ते प्राप्ते संवत्सरः पूर्णो ऽभवत्, अमावास्या  
+प्राप्तेत्यर्थः । तत्र भाविन्यां पौर्णमास्यां प्रसवार्थं हयमेधेन यष्टुं  
+हयमेधाख्यं यज्ञं कर्तुम् गतः, देवयजनमितिशेषः ।  
+प्रथमसंवत्सरान्तिमामावास्यायां उखासम्भरणत्रैधातवीयदीक्षणीयादिकं दवेयजन  
+एव हि कर्त्तव्यम् । तथोक्तं भास्करैः "संवत्सरस्यास्य तु या  
+ऽन्तिमामावास्या विधेयामिह दीक्षणीयाम् । त्रैधातवीयां प्रवदन्ति सप्त  
+दिनानि दीक्षाहुतयस्तथाष्टौ ॥ " इति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पुनः प्राप्त इति । यस्मिन् वसन्ते ऋश्यशृङ्गादिऋत्विजो वृताः तत आरभ्य सम्भारसम्भरणयज्ञभूमिविधानशान्तिकर्मानुष्ठानपूर्वकमश्वं विमुच्य तेन सहैव गच्छद्भिरुद्गात्रध्वर्युहोतृब्रह्मभिः राजपुत्रसङ्गृहीतृसूतग्रामण्युग्राख्यैः प्रत्येकशतसङ्ख्याकैरनुगम्यमानैस्सावित्रादिकर्मसु अनुष्ठीयमानेष्वेव संवत्सरे पूर्णे पुनर्वसन्ते प्राप्त इत्यर्थः । हयमेधेन अश्वमेधेन, प्रसवार्थं प्रसवफलं भावयितुम्, गतः गन्तुमुपक्रान्त इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+"संवत्सरान्ते दीक्षेत्" इति सूत्रोक्तविधिना पूर्ववसन्ते ऽश्वमेधीयो ऽश्वो  
+विसृष्ट इत्युक्तम् । पुनर्वसन्तप्राप्तौ यागप्रवृत्तिरित्याह  
+पुनरित्यादिभिः । यस्मिन्वसन्ते पुनः प्राप्ते सति संवत्सरः पूर्णो ऽभवत् ।  
+तस्मिन्नश्वोत्सर्जनकालिकवसन्तादुत्तरकालिकवसन्ते प्राप्ते सतीत्यर्थः ।  
+वीर्यवान् महापराक्रमविशिष्टः राजा दशरथः प्रसवार्थं  
+स्वनित्यपुत्रप्राकट्यार्थं हयमेधेन यष्टुम् अश्वमेधयागं कर्तुं गतः  
+वसिष्ठसमीपं प्राप्तः । तुशब्दो यस्मिन्नित्यर्थे  
+तद्बलात्तस्मिन्नित्यध्याह्रियते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ ऽसंवत्सरान्ते दीक्षेतऽ इति सूत्रात् पूर्ववसन्तविसृष्टाश्वस्य पुनः संवत्सरान्ते प्राप्ते दीक्षादिप्रवृत्तिरुपदिश्यते--पुनरित्यादि । पूर्णस्संवत्सरो ऽभवदिति । पूर्ववसन्ते ऋत्विजो वरित्वा ऽइह धृतिस्स्वाहेह विधृतिस्स्वाहेह रन्तिस्स्वाहेह रमतिस्स्वाहेति चतुर्षु पत्सु जुहोतिऽ इति विहरन्तीकर्मानुष्ठानपूर्वं ऽभूरसि भूवे त्वा भव्याय त्वा भविष्यतेत्युत्सृजति सर्वत्वायऽ इति विसृष्टाश्वस्येति शेष । प्रसवार्थमित्यादि । ऽप्रजापतये त्वा जुष्टं प्रोक्षामि प्रजापतिं वा एष ईप्सतीत्याहुः यो ऽश्वमेधेन यजतेऽ इति श्रुतेः अश्वमेधस्य प्राजापत्यत्वात् पुत्रकामेष्ट्याश्च प्रजापतिदेवताकत्वात् प्रसवफलपाश्चात्ययागफलसिद्धिशेषतया भगवन्तं प्रजापतिं स्वाभिलषितं पुत्रं प्रदास्यन्तं हयमेधेन यष्टुं पुरोहितस्य वसिष्ठस्यान्तिकं गत इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -107,6 +159,20 @@ All three commentators cite the Śrauta aphorism _saṃvatsarānte dīkṣeta_ (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having saluted Vasiṣṭha and duly paid him homage, he humbly spoke to that best of twice-born ones, with the intention of having offspring.
+</details>
+
+<details><summary>Griffith</summary>
+
+And to Vas'ishtha, saintly man, 
+In modest words this speech began:
+
+'Prepare the rite with all things fit 
+As is ordained in Holy Writ,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -157,6 +223,45 @@ Having reverently saluted Vasiṣṭha (_abhivādya vasiṣṭhaṃ ca_) and hon
 
 **Govindarāja** explains why Daśaratha places the entire operational burden of the sacrifice upon Vasiṣṭha (_voḍhavyo bhavatā caiva bhāro yajñasya_): citing Bhaṭṭa Bhāskara (_snāto ’nataḥ paścād adhvaryoḥ parivīyate, rājyāya sa ca rājā syād yāvat saṃtiṣṭhate kratuḥ_), once the preliminary _brahmaudana_ rite is performed, the royal sacrificer’s independent secular agency is restricted until the completion of the sacrifice, so the _Adhvaryu_ (Vasiṣṭha) must direct all sacrificial arrangements on his behalf!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वसिष्ठं च । चादरुन्धतीम् । प्रश्रितं विनययुक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमेतत्सर्गप्रतिपाद्यं देवयजनगमनं सङ्ग्रहेणोक्त्वा पुनस्तद्विस्तरेण  
+वक्तुमुपक्रमते सर्गशेषेण । तत्र ब्रह्मौदनमारभ्य यावदश्वमेधसमाप्ति  
+यजमानस्य स्वातन्त्र्यप्रतिषेधेन स्वयं  
+यज्ञोपकरणसम्पादनाद्ययोगादध्वर्युणैव तस्य सर्वस्य  
+कर्तव्यत्वादध्वर्युत्वेन वृतं वसिष्ठं प्रति प्रार्थयते अभिवाद्येत्यादिना  
+। तदुक्तं भट्टभास्करैः "रशनाञ्जनतः पश्चादध्वर्युः परिवीयते । राज्याय स च  
+राजा स्याद्यावत् सन्तिष्ठते क्रतुः ॥ " इति येयं "द्वादशारत्नी रशना भवति  
+मौञ्जी भवति" इत्यश्वबन्धनरज्जुर्विहिता, तस्याः "यदाज्यमुच्छिष्यते  
+तस्मिन् रशनान्युनत्ति" इति यद्ब्रह्मौदनशिष्टाज्येनाभ्यञ्जनं विहितं ततः  
+पश्चादित्यर्थः। अर्द्धत्रयमेकान्वयम्। वसिष्ठं अभिवाद्य च न्यायतः  
+शास्त्रतः, प्रतिपूज्य च। प्रश्रितं विनययुक्तं वाक्यमब्रवीत्। कथम् ?  
+प्रसवार्थं पुत्रार्थम्। आरब्धो मे यज्ञः यथोक्तं शास्त्रोक्तमनतिक्रम्य  
+क्रियताम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अभिवाद्येत्यर्धत्रयमेकं वाक्यम् । वसिष्ठमभिवाद्य न्यायतः प्रतिपूज्य च प्रसवार्थमारब्धो यज्ञो यथोक्तं क्रियतामिति प्रश्रितं विनययुक्तं वाक्यमब्रवीदिति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभीति । वसिष्ठमभिवाद्य नमस्कृत्यैव न्यायतः प्रतिपूज्य च प्रसवार्थं  
+स्वपुत्रप्राकट्यप्रयोजनकं प्रश्रितं प्रणयविशिष्टं वाक्यं द्विजोत्तमं  
+वसिष्ठमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वसिष्ठं चेति चकारात् अरुन्धती चेत्यर्थः । प्रतिपूज्येति--उपदाविशेषैरिति शेषः । द्विजोत्तमं वाक्यमब्रवीदिति द्विकर्मकत्वात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -166,6 +271,17 @@ Having reverently saluted Vasiṣṭha (_abhivādya vasiṣṭhaṃ ca_) and hon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Brahman, undertake to perform this sacrifice of mine, according to the ordinance, O foremost of ascetics! do you order so that no impediment may happen to the sacrifice!
+</details>
+
+<details><summary>Griffith</summary>
+
+And keep with utmost care afar 
+Whate'er its sacred forms might mar.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -215,6 +331,28 @@ a way that no obstacle occurs even in its ancillary functions. [1-13-3]
 
 “O Brāhmaṇa, bull among sages, let my sacrifice be performed strictly as prescribed in the Śāstras (_yathoktam_); and let such measures be taken that no obstacles arise in any of the auxiliary branches of the sacrifice (_yajñāṅgeṣu_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथोक्तं शास्त्रोक्तप्रकारानतिक्रमेण । यज्ञाङ्गेष्वश्वादिषु । यथा ब्रह्मराक्षसादिभिर्विघ्ना न क्रियन्ते तथा विधीयताम् । क्रियतामित्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यथेति । यज्ञाङ्गेषु द्रव्यदेवताकर्मादिरूपेषु यथा विघ्नो न क्रियते, राक्षसादिभिरिति शेषः । तथा विधीयतां क्रियतामित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वाक्यमेवाह यज्ञ इति । हे मुनिपुङ्गव विप्र यथोक्तं यथाशास्त्रं मम  
+ईप्सितो यज्ञः क्रियताम् निष्पाद्यताम्, यथा येन प्रकारेण यज्ञाङ्गेषु  
+विघ्नो न क्रियते । इन्द्राद्यैरिति शेषः । तथा विधीयताम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यज्ञांगेषुअश्वादिष्विति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -224,6 +362,17 @@ a way that no obstacle occurs even in its ancillary functions. [1-13-3]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+You are my kind friend, and prime and mighty spiritual guide. Engaged in it, you will have to bear the entire burden of the ceremony.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thou art, my lord, my trustiest guide, 
+Kind-hearted, and my friend beside;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -271,6 +420,36 @@ shall shoulder the burden of the commenced ritual in all good faith and credence
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “You are my affectionate friend and my supreme, revered preceptor (_guruś ca paramo mahān_); therefore the burden of this sacrifice that has now been undertaken must be borne entirely by you (_voḍhavyo bhavatā caiva_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भवानिति । सुहृदः स्निग्धत्वाव्यभिचारादतिशयप्रतिपत्तये पुनः स्निग्धेति विशेषणम् । मह्यमिति षष्ठ्यर्थे । परमो महानित्यपि स्निग्धपदवत् । विसृष्टपुनःप्राप्ताश्वकत्वादुद्यतः । आरब्धो यज्ञसंबन्ध्यङ्गानुष्ठानरूपो भारो भवतैव सर्ववेदशास्त्रज्ञेन वोढव्यो वोढुमर्हः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भवानिति । भवान् मह्यं स्निग्धः अविच्छिन्नस्नेहः सुहृत्, परमः  
+वामदेवादिभ्य उत्कृष्टः, महान् वस्तुतो निरुपमः, गुरुः अतः उद्यतः  
+उपक्रान्तः यज्ञस्य भारो भवतैव वोढव्यः चकारेणार्त्विज्यं च  
+कर्तव्यमित्युच्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भवानिति । स्निग्धः अविच्छेदस्नेहः । सुहृत् शोभनहृदयः । मह्यमिति षष्ठ्यर्थे चतुर्थी । मया उद्यतो भारः भवता वोढव्य इत्यब्रवीदिति द्विजोत्तममिति पूर्वस्यानुषङ्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भवानिति । स्निग्धः स्नेहविशिष्टः अत एव सुहृत् मह्यं मम परमोत्कृष्टो  
+गुरुः अत एव महान्सर्वपूज्यो भवानेव । अतः यज्ञस्य उद्यतः प्राप्तो भारो  
+भवतैव वोढव्यः । चशब्द एवार्थे । अपरौ चकारौ हेत्वर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स्निग्धस्सुहृदिति । सुहृदः स्निग्धत्वाव्यभिचारात् साधीयस्त्वं स्नेहस्य गम्यते । वोढव्यो भवतेति । प्राप्तकाले कृत्यप्रत्ययः, ऽकृत्यानां कर्तरि वाऽ इति पाक्षिकी कर्तरि तृतीया । उद्यतः । विसृष्ट्वा पुनः प्राप्ताश्वकत्वात् प्राप्तोद्योगकाल इत्यर्थः
 </details>
 </details>
 
@@ -324,6 +503,29 @@ by you, I will see that all of them are materialised accordingly. [1-13-5]
 
 Saying “So be it!”, that foremost of the twice-born replied to the King: “I shall accomplish in full everything that has been requested by you (_bhavatā yat samarthitam_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समर्थितं सम्यक्प्रार्थितम् ।
+
+अब्रवीदिति । वसिष्ठोऽत्र कर्ता । स्थापत्यं स्थपते रथकारस्य कर्म तत्र निष्ठितान्प्रवीणान् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तथेति । समर्थितम् प्रार्थितम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तथेति । भवता यत् एतत्समर्थितं प्रार्थितं तत्सर्वं तथैव करिष्ये एव इति  
+राजानं स द्विजसत्तमो वसिष्ठो ऽब्रवीत् । चशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+समर्थितमितिसम्यक् प्रार्थितमिति यावत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -345,6 +547,54 @@ Vasiṣṭha summons the works-overseers, brick-makers, carpenters, diggers, ast
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon that best of Brāhmaṇas said to the king, So be it! I will do all that you asked.
+
+He then said to the old Brāhmaṇas well-up in sacrificial affairs, and experienced car-makers, and highly pious aged people, and servants, carrying on the ceremonial operations till the end, and artists, and carpenters, and diggers, and astrologers, and artizans, and dancers, and conductors of theatres, and pure and learned persons variously versed in knowledge, Do you, in obedience to the royal mandate, engage in the sacrificial work!
+
+And fetch bricks by thousands. And do raise structures for the kings, commanding every convenience.
+</details>
+
+<details><summary>Griffith</summary>
+
+So is it meet thou undertake 
+This heavy task for duty's sake.'
+
+Then he, of twice-born men the best, 
+His glad assent at once expressed:
+
+'Fain will I do whate'er may be 
+Desired, O honoured King, by thee.'
+
+To ancient priests he spoke, who, trained 
+In holy rites, deep skill had gained:
+
+'Here guards be stationed, good and sage 
+Religious men of trusted age.
+
+And various workmen send and call, 
+Who frame the door and build the wall:
+
+With men of every art and trade, 
+Who read the stars and ply the spade,
+
+And mimes and minstrels hither bring, 
+And damsels trained to dance and sing.'
+
+Then to the learned men he said, 
+In many a page of Scripture read:
+
+'Be yours each rite performed to see 
+According to the king's decree.
+
+And stranger Bráhmans quickly call 
+To this great rite that welcomes all.
+
+Pavilions for the princes, decked 
+With art and ornament, erect,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -396,6 +646,70 @@ _____________
 
 $18
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कर्मान्तिकानसमाप्तिकर्मनिर्वाहकान्भृत्यान् । शिल्पकारान् । शिल्पं चित्रादि । वर्धकींस्तक्षणः । खनकाः कूपवापीनिर्मातारः । गणकाञ्ज्योतिर्विदः । शिल्पिनश्चर्मकाराद्याः । नटाः सूत्रधाराः । नर्तका नृत्यकारिणः ।
+
+समीहन्तां कर्म कुर्वन्वित्यब्रवीदिति पूर्वेणान्वयः । यज्ञकर्मेत्यस्य निर्वर्तयितुमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति सार्द्धश्लोकत्रयमेकान्वयम् । यज्ञकर्मसु यज्ञप्रयोगेषु । स्थापत्ये  
+तद्द्रव्यानयनस्वाम्ये । निष्ठितान् पूर्वं राज्ञा नियुक्तान्
+
+कर्मान्तिकानिति । कर्मणामन्तः समाप्तिः स एषामस्तीति कर्मान्तिकाः । "अत  
+इनिठनौ" इति ठन् । भृतकानित्यर्थः । शिल्पकरान् इष्टकादिनिर्मातृ़न् ।  
+वर्द्धकीन् तक्ष्णः । स्रुक्स्रुवचमसग्रहयूपादिनिर्मातृ़न् । खनकान्  
+वापीकूपादिकृतः, गणकान् लेखकान्, शिल्पिनः चित्रादिकरान्, नटाः  
+रसाभिनयकृतः, नर्तकाः भावाभिनयकृतः, शास्त्रविदः प्रयोगशास्त्रविदः
+
+अथाज्ञापनप्रकारमाह अष्टभिः यज्ञकर्मेत्यादि । ऋत्विजः प्रत्याह  
+यज्ञकर्मेति । समीहन्तां व्याप्रियन्ताम् । शिल्पकरान् प्रत्याह इष्टकेति ।  
+जात्येकवचनम् । इत्यब्रवीदिति पूर्वेणान्वयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ततो ऽब्रवीदित्यादि । यज्ञकर्मसु यज्ञप्रयोगेषु, स्थापत्ये तत्तद्द्रव्यानयनस्वाम्ये, निष्ठितान्
+
+वियुक्तान् । कर्मान्तिकान् कर्मान्तः कर्मस्वरूपं तन्निश्चयो वा तद्वन्तः, कर्मकरानिति यावत् । शिल्पकरान् चित्रकरान् । वर्द्धकीन् त्वष्टृ़न् खनकान् वापीकूपनिर्मातृ़न् । गणकान् लेखकान् । शिल्पिनः वितानाद्यलङ्कारकान्, नटनर्तकान् नटान् नाटयितृ़न्, नर्तकान् नृत्यकारिणः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः यज्ञभारनिर्वहणस्वीकारानन्तरं यज्ञकर्मसु निष्ठितान्  
+यज्ञप्रयोगनिपुणान्वृद्धान्बहुज्ञान्द्विजान्  
+परमधार्मिकान्परमधर्मानुष्ठानकर्तृ़न् स्थापत्ये यागविषयकशिल्पकर्मणि  
+निष्ठितान् निपुणान्वृद्धान्बहुद्रष्टृ़न् च द्विजानब्रवीत् । वसिष्ठ इति  
+शेषः । द्विजानित्युभयान्वयि
+
+कर्मेति । कर्मान्तिकान्कर्मणामन्तिकाः समाप्तिकर्तारः । समाप्तिपर्यन्तं  
+कर्मनिर्वाहका भृत्या इत्यर्थः । ताञ्छिल्पकरान् इष्ट्यादिनिर्माणकर्तृ़न्  
+च वर्द्धकान् यूपादिनिर्माणकर्तृतक्ष्णश्च  
+खनकान्यागोपयोगिकुण्डादिखननकर्तृ़ंश्च गणकान् ज्योतिश्शास्त्रनिपुणान् च  
+शिल्पिनः चित्रादिनिर्मातृ़न् च नटनर्तकान्नटा रसाभिनयकर्तारः नर्तकाः  
+भावाभिनयकर्तारः ते च ते चेति द्वन्द्वः । तान् च
+
+शुचीञ्छुद्धान् शास्त्रविदः यागप्रतिपादकशास्त्रेष्वतिनिपुणांश्च  
+सुबहुश्रुतान्पुरुषाँश्चाब्रवीदिति पूर्वेणैवान्वयः । अत्राव्ययानि  
+चार्थानि । तद्धीनेष्वप्यावृत्त्या ऽन्वेतव्यानि
+
+वसिष्ठोक्तिमेवाह यज्ञेति । भवन्तः सर्वे राजशासनात् राजाज्ञातः यज्ञकर्म  
+समीहन्ताम् । यागोपयोगिस्वस्वक्रियानिष्पाद्यं कर्म कुर्वन्तु इत्यर्थः ।  
+तदेव विशिष्याह बहुसाहस्री बहुसहस्रसङ्ख्या इष्टिका शीघ्रमानीयतामित्याह ।  
+एकत्वं जात्यभ्युपगमात्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स्थापत्येस्थपतिःरथकारः, तस्य भावः कर्म वा स्थापत्यम्, तत्र निष्ठिताः । कर्मप्रतिपादकमधमत्यादिशास्त्रे निष्ठिताः इति यावत्
+
+कर्मणामन्तःसमाप्तिर्यैस्ते तथा, ऽअत इनि ठनोऽ इति ठन्, भृतकानिति यावत् । शिल्पंचित्रादि । वर्धकीन्सामान्यतक्षाशिल्पिनश्चर्मकारादयः । नदनर्तकानिति । सूत्रधारा नृत्तकर्तारश्चेत्यर्थः
+
+समीहन्तामिति । अब्रवीदिति पूर्वेणान्वयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -405,6 +719,15 @@ $18
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And handsome booths by thousands made 
+The Bráhman visitors to shade,
+
+Arranged in order side by side, 
+With meat and drink and all supplied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -483,6 +806,30 @@ the many tradesmen are listed in a bird's eye view as above.
 
 On _iṣṭakā bahusāhasrī_, all three commentators note the collective generic singular (_jātyekavacanam_) referring to the thousands of bricks required for piling the bird-shaped _Aśvamedha_ fire-altar (_agnicayana_). Citing _Amarakośa_ (_rājasadanam upakāryopakārikā_), **Śiromaṇi** and **Govindarāja** explain _upakāryāḥ / aupakāryāḥ_ as royal pavilions, while **Tilaka**, **Śiromaṇi**, and **Govindarāja** gloss _suniṣṭhitāḥ_ as structures built solidly enough to withstand heavy wind and rain (_mahāvarṣavātādinivāraṇakṣamāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इष्टका इति । बहुसाहस्री । बहुसहस्रसंख्येया इत्यर्थः । जातावेकवचनम् । राज्ञो योग्या उपकार्या राजसद्मानि । गुणा अन्नपानाद्युपकरणानि सर्वत्राब्रवीदित्यनुकर्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+औपकार्या इति, सप्तश्लोक एकान्वयः । औपकार्या राजसदनानि । "स्वार्थे ष्यङ्"  
+"राजसदनमुपकार्योपकारिका" इत्यमरः । बहुगुणान्तिताः  
+औन्नत्यविशालत्वादिबहुगुणान्विताः ब्राह्मणावसथा इति आर्षो लिङ्गव्यत्ययः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यज्ञकर्म समीहन्ताम्, निर्वर्तयितुमिति शेषः । इष्टकेति । आनीयतामित्यत्रेतिशब्दः अब्रवीदिति पूर्वेण सम्बध्यते । यद्वा परेण सम्बध्यते यथेष्टकानयनमेवमौपयिकाश्च क्रियन्तामिति । बहुसाहस्राः बहुसहस्रङ्ख्याकाः आनीयतामिति व्यत्ययेनैकवचनम्
+
+औपकार्या इत्यादि । औपकार्याः राजसदनानि । बहुगुणान्विताः बहूपकरणयुक्ताः सुनिष्ठिताः सुनिर्मिताः । सर्वकामैरुपस्थिताः काम्यमानैस्सर्वपदार्थैरुपेताः । जानपदस्य ग्रामान्तरादागतस्य
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इष्टकेति जात्या । बहुसाहस्रीबहुसहस्रसङ्ख्येया । उपकार्याराजसद्म, ऽसौधो ऽस्त्री राजसदनमुपकार्योपकारिकाऽ इति निघण्टुः । स्वार्थिको ऽण् । बहुगुणान्विताःबहुन्नपानाद्युपकरणयुक्ताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -492,6 +839,11 @@ On _iṣṭakā bahusāhasrī_, all three commentators note the collective gener
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you rear goodly and comfortable buildings by hundreds for the Brāhmaṇas, replenished with various meats and drinks.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -529,6 +881,30 @@ and well established with very many eatables, foods, and potables. [1-13-10]
 
 “And let hundreds of auspicious residences for the Brāhmaṇas (_brāhmaṇāvasathāś caiva_) be built—firmly constructed (_suniṣṭhitāḥ_) and richly stocked with abundant food, edibles, and drink (_bhakṣyānnapānair bahubhiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुनिष्ठिता महावर्षवातादिनिवारणक्षमाः ।
+
+कर्तव्या इत्यस्यावासा इति शेषः । पार्थिवानामल्पमाण्डलिकानाम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+औपकार्या इति । राज्ञां निवासायेति शेषः । बहुगुणान्विताः  
+अनेकविधान्नपानादियुक्ता एव औपकार्या राजसद्मानि क्रियन्ताम् । शुभा  
+रमणीयाः भक्ष्या इति बहुभिः भक्ष्यान्नपानैः समुपेताः सुयुक्ताः  
+सुनिष्ठिताः वातवषार्दिभिरभिभवितुमशक्याः शतशो ब्राह्मणावसथाः  
+ब्राह्मणगृहाणि च कर्तव्याः । चकारेण तत्र तत्र कूपादिनिर्माणं च  
+क्रियतामित्यर्थः । ऽराजसदनमुपकार्योपकारिकाऽ इत्यमरः ।  
+प्रज्ञादिभ्यश्चेत्यनेनात्राण् । आवसथाश्चेति पुंस्त्वमार्षम् ।  
+सार्द्धश्लोक एकान्वयी
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सुनिष्ठिताःमहावातवर्षादिनिवारणक्षमतया सुप्रतिष्ठिताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -538,6 +914,11 @@ and well established with very many eatables, foods, and potables. [1-13-10]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+You should provide spacious apartments for the citizens and the dwellers, of provinces, and separate quarters for the princes, coming from foreign parts.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -584,6 +965,22 @@ severally for the kings arriving from distant places.[1-13-11]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And stables and sleeping apartments be raised for warriors coming from foreign countries.
+
+And dwellings filled with diverse kinds of viands, and commanding everything desirable, and mansions for the lower orders of the citizens, exceedingly beautiful to behold.
+</details>
+
+<details><summary>Griffith</summary>
+
+And ample stables we shall need 
+For many an elephant and steed:
+
+And chambers where the men may lie, 
+And vast apartments, broad and high,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -635,6 +1032,11 @@ along with their soldiers. [1-13-12]
 
 On the compound _mahadāvāsāḥ_ in v. 12c, **Tilaka** notes the _ārṣa_ absence of the substitution _mahā-_ (Pāṇini 6.3.46, _mahatāvasā ity atrātvābhāva ārṣaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वैदेशिकनिवासिनाम् । वैदेशिकानां स्वदेशनिवासिनां चेत्यर्थः । महदावासा इत्यत्रात्वाभाव आर्षः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -653,6 +1055,21 @@ Vasiṣṭha lays down the ethical law of sacrificial hospitality: food must be 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Fit to receive the countless bands 
+Of warriors come from distant lands.
+
+For our own people too provide 
+Sufficient tents, extended wide,
+
+And stores of meat and drink prepare, 
+And all that can be needed there.
+
+And food in plenty must be found 
+For guests from all the country round.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -700,6 +1117,49 @@ and for others coming from distant countries, and a very grand food be given in 
 
 **Rāmavarman (_Tilaka_)** and **Govindarāja** highlight the spiritual principle behind Vasiṣṭha’s instruction _dātavyam annaṃ vidhivat satkṛtya na tu līlayā_: food at a Vedic sacrifice must be served with garland, sandal-paste, and reverent consciousness of transcendent merit (_paralokaprayojanabuddhyā śāstroktasatkārapūrvakam_), and never _līlayā_—as a mere secular festivity or with casual indifference (_utsavamātrabuddhyā anādareṇa_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वकामैरुपस्थिताः काम्यमानैः सर्वपदार्थैर्युक्ताः । जनस्येतरक्षुद्रजनस्यापि बहुशोभनं यथा भवति तथावासाः कार्या इत्यर्थः ।
+
+दातव्यमिति । सत्कृत्य परलोकप्रयोजनबुद्ध्या शास्त्रोक्तसत्कारपूर्वकं देयमित्यर्थः । न तु लीलयोत्सवमात्रबुद्ध्यानादरेण । यथा पूजां प्राप्नुवन्ति पूजां मन्य-
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तथेति । बहुविस्तराः बहुविस्तारयुक्ताः बहुभक्ष्याः भक्षणीयफलादिपूर्णाः  
+सर्वकामैः
+
+ईप्सितनिखिलपदार्थैः उपस्थिताः संयुक्ताः पौरजनस्याप्यावासाः कर्तव्या एव ।  
+तथाशब्देनात्रापि कूपादिनिर्माणं कार्यमित्यर्थः वैशब्द एवार्थे
+
+पौरेति । बहुशोभनमतिस्वाद्वन्नं सत्कृत्य पौरजानपदस्य जनस्य  
+पौरजानपदजनेभ्यो विधिवद्दातव्यम् । अपिशब्दः तत्रागतजनान्तरसङ्ग्राहकः ।  
+लीलया विलासबुद्ध्या नतु नैवदातव्यम् । यथा येन प्रकारेण सर्ववर्णाश्रमाः  
+सुसत्कृताः सन्तः पूजां प्राप्नुवन्ति तथा तेन प्रकारेण कार्यमिति शेषः ।  
+षष्ठी सम्बन्धसामान्यविवक्षया
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तथा जानपदस्यापि जनस्य बहुशोभनम् ।
+
+दातव्यमन्नं विधिवत् सत्कृत्य न तु लीलया ॥ १२ ॥
+
+सत्कृत्य देयम्--परलोकप्रयोजनबुद्ध्या देयम् । न तु लीलयेति । केवलमुत्सवमात्रबुद्ध्येत्यर्थः ॥ १।१३।११,१२ ॥
+
+॥ १।१३।१३,१४ ॥ सर्ववर्णा यथा पूजां प्राप्नुवन्ति सुसत्कृताः ।
+
+न चावज्ञा प्रयोक्तव्या कामक्रोधवशादपि ॥ १३ ॥
+
+यज्ञकर्मणि ये व्यग्राः पुरुषाः शिल्पिनस्तथा ।
+
+तेषामपि विशेषेण पूजा कार्या यथाक्रमम् ॥ १४ ॥
+
+ते च स्युः सम्भृताः सर्वे वसुभिर्भोजनेन च ।
+
+विशेषेणापि पूजा कार्येति । विशिष्टतास्बूलचन्दनसुवस्त्रादिदानेनेति शेषः । यथाक्रममिति । ज्येष्ठानुक्रमेणेत्यर्थः । सर्वे ते चेत्यादि । सर्वे भृतकाः । वसुधनम् । वस्वादिभिर्यथा सम्भृतास्स्युस्तथा कार्यम् ॥ १।१३।१३,१४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -709,6 +1169,20 @@ and for others coming from distant countries, and a very grand food be given in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And meats should be duly dispensed with all hospitality, and not in the indifference of festive occasions, so that all may regard themselves as honourably entertained.
+</details>
+
+<details><summary>Griffith</summary>
+
+Of various viands presents make, 
+For honour, not for pity's sake,
+
+That fit regard and worship be 
+Paid to each caste in due degree.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -754,6 +1228,18 @@ disrespect be shown, even when overcome by passion or anger at anyone. [1-13-14,
 
 “Food must be bestowed strictly according to rule after paying due honor, and never carelessly or in mere sport (_satkṛtya na tu līlayā_), so that people of all four _varṇas_, being well honored, receive their due respect (_sarve varṇā yathā pūjāṃ prāpnuvanti_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+लीलया अवज्ञया अनादरेण तु नैव देयमित्यर्थः । सर्ववर्णा इति सर्वे वर्णाः यथा पूजां प्राप्नुवन्ति तथा कर्तव्यमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+न चेति । कामक्रोधवशात् । अपिना विलासात् अवज्ञा अनादरः न प्रयोक्तव्या नैव  
+कर्तव्या । ये यज्ञकर्मसु यागोपयोगिक्रियासु व्याग्राः तदेकचित्ताः पुरुषाः  
+शिल्पिनः चित्रादिनिर्मातारश्च । तथाशब्दश्चार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -763,6 +1249,13 @@ disrespect be shown, even when overcome by passion or anger at anyone. [1-13-14,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And none should be disregarded out of lust or passion.
+
+Those persons, and artizans, that will labour eagerly in the sacrifice, should by turns, be especially entertained.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -793,6 +1286,34 @@ disrespect be shown, even when overcome by passion or anger at anyone. [1-13-14,
 
 Why does Vasiṣṭha add _api_ after _kāmakrodhavaśāt_ (“not even out of desire/favoritism or anger”)? **Śiromaṇi** and **Govindarāja** note that _api_ forbids disrespect even in jest (_vilāsāt / līlā_). Furthermore, in vv. 15cd–16, Vasiṣṭha insists that the laborers and artisans (_śilpinaḥ_) toiling on the sacrifice must be specially honored according to seniority (_yathākramaṃ jyeṣṭhānukrameṇa_, **Tilaka**) with both generous wages (_vasubhir dhanaiḥ_) and food, because only when the workers are well-honored does every ritual task succeed without omission.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भ्यर्थे षष्ठी । विसर्जायित्वा । संवत्सरान्ते यागार्थमिति शेषः ।  
+२२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे द्वादशः सर्गः ।  
+अथ ऽसंवत्सरान्ते दीक्षेतऽ इति सूत्रात्पूर्ववसन्तविसृष्टाश्वस्य पुनः संवत्सरान्ते वसन्ते प्राप्ते दीक्षाप्रवृत्तिरूपदिश्यते-पुनरिति । प्र होमेर्स्वरूपफलं हयमेधेन भावयितुम् । गतो वसिष्ठान्तिकमिति शेषः ।
+
+तेषामपीति । अपिस्त्वर्थे । यथाक्रमं ज्येष्ठानुक्रमेण । तत्रोपपत्तिमह—ये वसुभिर्धनैर्भोजनादिभिश्च पूजिताः सेवकास्तेषां सर्वं कार्यं सुविहितं भवति । किंचिदपि कार्यं न परिहीयते न हीनं भवति । तस्मान्मयि प्रीतियुक्तेन चित्तेन भवन्तस्तथा कुर्वन्तु यथा सर्वे सुहृदस्ते च शिल्प्यादयश्च वस्त्रादिभिः पूजिताः स्युरिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विशेषेण अत्यादरेणेत्यर्थः । यथाक्रमं यथावृद्धम् । ते चेत्यत्र चशब्दो  
+भिन्नक्रमः । ते भोजनेन वसुभिः धनैश्च सम्भृतास्तृप्ताश्च स्युः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तेषामपि विशेषेण तेषां तु विशेषेण कर्तव्यमित्यर्थः । यथाक्रमं यथार्हम् । ते चेत्यत्र चशब्दो भिन्नक्रमः । वसुभिर्भोजनेन च यथा सम्भृताश्च स्युः तथा कर्तव्यमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेषामिति । तेषां यथाक्रमं विशेषेण पूजा कार्या ।  
+अपिशब्देनातिथ्यभ्यागतादिसङ्ग्रहः । वसुभिर्धनैर्भोजनेन च सम्भृतास्ते  
+स्युः । चकारान्तरेण सूक्तिसङ्ग्रहः । ये स्युः सम्पूजिताः सर्वे इति  
+भट्टसम्मतः पाठः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -803,6 +1324,11 @@ Why does Vasiṣṭha add _api_ after _kāmakrodhavaśāt_ (“not even out of d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And servants, who being entertained with gifts, do every thing completely, and omit nothing.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -872,6 +1398,21 @@ in all your cooperation and good spirit." Thus Sage Vashishta spoke to the organ
 
 Both **Śiromaṇi** and **Govindarāja** gloss _prītisnigdhena_ as “a heart moistened with affectionate devotion” (_snehārdreṇa cetasā_), while **Śiromaṇi** records _prītiyuktena_ as Bhaṭṭa’s reading.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यथेति । यथा येन प्रकारेण सर्वं कृत्यं सुविहितं सुष्ठु साधितं स्यात्  
+किञ्चित्कृत्यं न परिहीयते विधिना न परित्यज्यते न्यूनतां न प्राप्नोति तथा  
+तेन प्रकारेण प्रीतिस्निग्धेन स्नेहार्द्रेण चेतसोपलक्षिता भवन्तः  
+कुर्वन्तु । प्रीतियुक्तेनेति भट्टसम्मतः पाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तथा भवन्तः कुर्वन्तु प्रीतिस्निग्धेन चेतसा ।
+
+सर्वमिति । उक्तोपकरणजातमिति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -882,6 +1423,19 @@ Both **Śiromaṇi** and **Govindarāja** gloss _prītisnigdhena_ as “a heart 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And do you, with hearts mollified by love, act so, that all our friends be well pleased with us.
+
+Then they approached Vasiṣṭha, saying, Everything has been performed properly, without anything being left out.
+</details>
+
+<details><summary>Griffith</summary>
+
+And let not wish or wrath excite 
+Your hearts the meanest guest to slight;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -922,6 +1476,43 @@ of them will be slighted." So said the artisans to Sage Vashishta. [1-13-18, 19a
 
 Thereupon all those officers came together and spoke thus to Vasiṣṭha: “All that is desired has been duly arranged, and nothing whatsoever is neglected (_na kiṃcit parihīyate_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथोक्तमिति । यत्त्वयोक्तं तद्यथोक्तं त्वदुक्तानातिक्रमेण सुविहितम् । न किंचित्तत्र लुप्यत इति शेषः । किंचोक्तम् । भावे क्तः । वचनं यथा कथयिष्यसि तच्च तथैव करिष्यामः । तत्रापि न किंचिद्धीनं भविष्यति । ततो नियोजनानन्तरम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथोक्तप्रवृत्तिं दर्शयति तत इति । तत् पूर्वोक्तकार्यजातम् ।  
+एवमुपकरणनिष्पत्त्यनन्तरं राजाह्वानमाज्ञापयति तत इत्यादिना ॥ १।१३।१६,१७  
+॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इत्यादि सार्धश्लोकमेकं वाक्यम् । यथोक्तं यथा शास्त्रमुक्तं त्वया यदुक्तं तत् न किञ्चित् परिहीयते न किञ्चिल्लुप्यते । यथा न किञ्चित्परिहास्यते किञ्चिदपि यथा परित्यक्तं न भवेत् तथा तत्सुविहितं स्वनुष्ठितं करिष्याम इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः वसिष्ठाज्ञापनश्रवणानन्तरं सर्वे वसिष्ठाज्ञप्ताः समागम्य  
+वसिष्ठमिदं वचनमब्रुवन् । तदुक्तिमेवाह तत्प्रसिद्धं यथा यथावत् उक्तं  
+भवद्वचनं सुविहितं वेदबोधितं अतः किञ्चिद्भवदुक्तं न परिहीयते विधिना न  
+परित्यज्यते । न्यूनतां न प्राप्नोतीत्यर्थः
+
+यथेति । तदुक्तं भवदाज्ञापितं तत्कृत्यं यथा यथावत्करिष्यामः । यतः  
+किञ्चिदपि कृत्यं परिहीयते विधिना न परित्यज्यते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यथोक्तं तत्सुविहितं न किञ्चित्परिहीयते ।
+
+यथोक्तं तत्करिष्यामो न किञ्चित्परिहास्यते ॥ १७ ॥
+
+यथोक्तं तत्सुविहितम्, अतः परं यदुक्तं भविष्यति तच्च यथोक्तं करिष्यामः ॥ १।१३।१६,१७ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -940,6 +1531,17 @@ With the works under way, Vasiṣṭha summons Sumantra and instructs him to inv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And what you say shall be performed, and nothing words, Do you invite all those kings that are pious, and Brāhmaṇas, and Kṣatriyas and Śūdras, by thousands. And do you with due honours bring people from all countries.
+</details>
+
+<details><summary>Griffith</summary>
+
+But still observe with special grace 
+Those who obtain the foremost place,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1005,6 +1607,13 @@ said Vashishta to Sumantra. [1-13-19b, 20, 21a]
 
 Notice the universality of the _Aśvamedha_ invitation: Vasiṣṭha instructs Sumantra to bring thousands of guests from all four _varṇas_ across every realm, and **Tilaka** and **Śiromaṇi** note that _mānavān_ in v. 21b further includes those of mixed classes beyond the four _varṇas_ (_cāturvarṇyātiriktāḥ saṅkarādayaḥ_) so that no human being is excluded from the royal hospitality.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः अङ्गीकारवचनश्रवणानन्तरं सुमन्त्रमानीय वसिष्ठः वाक्यमब्रवीत्  
+। तद्वाक्यमेवाह ये पृथिव्यां धार्मिकाः नृपतयः तान्नृपतीन् निमन्त्रयस्व ।  
+चकारेणान्यानपि निमन्त्रयस्व
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1016,6 +1625,49 @@ Notice the universality of the _Aśvamedha_ invitation: Vasiṣṭha instructs S
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+With proper honour yourself bring the righteous, truthful, and heroic Janaka, lord of Mithilā. And it is because he is our old friend that I first mention him.
+</details>
+
+<details><summary>Griffith</summary>
+
+Whether for happier skill in art 
+Or bearing in the rite their part.
+
+Do you, I pray, with friendly mind 
+Perform the task to you assigned,
+
+And work the rite, as bids the law, 
+Without omission, slip, or flaw'
+
+They answered: 'As thou seest fit 
+So will we do and naught omit.'
+
+The sage Vas'ishtha then addressed 
+Sumantra called at his behest:
+
+'The princes of the earth invite, 
+And famous lords who guard the rite,
+
+Priest, Warrior, Merchant, lowly thrall, 
+In countless thousands summon all.
+
+Where'er their home be, far or near, 
+Gather the good with honour here,
+
+And Janak, whose imperial sway 
+The men of Míthilá obey.
+
+The firm of vow, the dread of foes, 
+Who all the lore of Scripture knows, [^gr1_1_12_p4_n1]
+
+[^gr1_1_12_p4_n1]: Called also Vidcha, later Tirabhukti, corrupted into the modern Tirhut, a province bounded on the west and east by the Gaudakí and Kaus'ikí rivers, on the south by the Ganges, and on the north by the skirts of the Himálayas.
+
+Invite him here with honour high, 
+King Das'aratha's old ally.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1072,6 +1724,66 @@ hence I am telling you in the first instance. [1-13-21b,22]
 
 Why does Vasiṣṭha command Sumantra to travel in person (_svayam eva_, not by courier) to bring King Janaka of Mithilā first among all monarchs? **Govindarāja** explains _pūrvasambandhinam_ as “an ancient hereditary ally of the Ikṣvākus” (_cirantanasuhṛdam_), whereas **Rāmavarman (_Tilaka_)** and **Śiromaṇi** offer a luminous prophetic interpretation: through his yogic omniscience (_yogabalena jñātvā_), Vasiṣṭha already foresees that Janaka is destined to become Daśaratha’s _sambandhin_ (father-in-law of Śrī Rāma) when Sītā weds Rāma, and therefore accords him first place (_bhāvisambandhitvahetoḥ sarvebhyaḥ pūrvaṃ tadānayanaṃ bravīmi_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मानवाश्चातुर्वर्णातिरिक्ताः संकरादयः ।
+
+तमिति । मिथिलाधिपं स्वयमेव । आनयेति संबन्धः । न तु दूतमात्रप्रेषणेन । कुत एवं विशेषः कुतश्च तदानयनस्य प्रथममुपदेशस्तत्राह—पूर्वं संबन्धिनं पूर्वस्मिन्नेव काले भाविनं संबन्धिनम् । समस्तपाठे मयूरव्यंसकादित्वात्समासः । तं योगबलेन ज्ञात्वा । ततो हेतोर्भाविसंबन्धित्वाद्धेतोः सर्वेभ्यः पूर्वं पूर्वकाले तदानयनं ब्रवीमीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मिथिलेति श्लोकद्वयमेकं वाक्यम् । तं प्रसिद्धं स्वयमेव, न तु दूतमुखेन ।  
+पूर्वसम्बन्धिनं चिरन्तनसुहृदं ततः पूर्वोक्तेभ्यो नृपतिभ्यः ॥ १।१३।२०,२१  
+॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मिथिलाधिपमिति । स्वयमेवानयेति सम्बन्धः । पूर्वसम्बन्धिनं चिरन्तनसम्बन्धिनं ज्ञात्वा ततः पूर्वं तत्पूर्वकं ब्रवीमि राजाह्वानमुपदिशामीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तानेवाह ब्राह्मणानित्यादिभिः । सर्वदेशेषु विद्यमानान् सहस्रशो  
+ब्राह्मणादीन्मानवान् वर्णबाह्यानपि सुसत्कृत्य समानयस्व
+
+मिथिलेति । शूरं शौर्य्यविशिष्टं सत्यविक्रमं कापट्यरहितविक्रमविशिष्टं  
+सर्वशास्त्रे सुनिष्ठितं निपुणं तथा तेन प्रकारेण वेदेषु निष्ठितं महाभागं  
+परमभाग्यवन्तं पूर्वसम्बन्धिनं दशरथनिरूपितनित्यसम्बन्धविशिष्टं तं  
+प्रसिद्धं मिथिलाधिपतिं जनकं सुसत्कृतं यथा भवति तथा स्वयमेव ततो मिथिलातः  
+पूर्वं प्रथममानय इति । ज्ञात्वा विचार्याहं ते तुभ्यं ब्रवीमि । ज्ञात्वा  
+ब्रवीमीत्यनेन वसिष्ठस्य रघुनाथनित्यपरिकरस्थत्वं व्यक्तम् ।  
+पूर्वसम्बन्धिनमित्यनेन जनकस्यापि तत्वं व्यक्तम् ॥ १।१३।२०,२१ ॥
+
+तथेति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तत इत । द्विजातिनियोजनानन्तरमित्यर्थः
+
+सर्वदेशेष्विति । स्थितानिति शेषः
+
+तमानय महाभागं स्वयमेव सुसत्कृतम् ।
+
+पूर्वसम्बन्धिनं ज्ञात्वा ततः पूर्वं ब्रवीमि ते ॥ २१ ॥
+
+वेदेषु निष्ठितं स्वयमेवेति । न तु मनुष्यमुखेन । कुत एवं विशेषः ? कुतश्च तदानयनस्य प्रथममुपदेशः ? इत्यतः--पूर्वेत्यादि । पूर्वकालमारभ्यैवास्मद्राज्ञा यौतादिसर्वसम्बन्धवानिति ज्ञात्वा तत एव हेतोः पूर्वं तस्यानयनं ते ब्रवीमि ॥ १।१३।२०,२१ ॥
+
+॥ १।१३।२२,२३ ॥ तथा काशीपतिं स्निग्धं सततं प्रियवादिनम् ।
+
+वयस्यं राजसिह्मस्य स्वयमेवानयस्व ह ॥ २२ ॥
+
+तथा केकयराजानं वृद्धं परमधार्मिकम् ।
+
+श्वशुरं राजसिह्मस्य सपुत्रं त्वमिहानय ॥ २३ ॥
+
+केकयराजानमिति । सामासान्तस्यानित्यात्वाट्टजभावः
+
+समीपगतमिति । आसन्नदेशवर्तिनमिति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1081,6 +1793,17 @@ Why does Vasiṣṭha command Sumantra to travel in person (_svayam eva_, not by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then do yourself bring the amiable and ever fair-spoken lord of Kāśī, of excellent character, resembling a celestial.
+</details>
+
+<details><summary>Griffith</summary>
+
+And Kás'i's lord of gentle speech, 
+Who finds a pleasant word for each,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1129,6 +1852,23 @@ he shall be invited by you personally. [1-13-23]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then do you bring here along with his son, the highly-pious, old king of Kekaya, who is the father-in-law of this tiger of a monarch.
+</details>
+
+<details><summary>Griffith</summary>
+
+In length of days our monarch's peer, 
+Illustrious king, invite him here.
+
+The father of our ruler's bride, 
+Known for his virtues far and wide,
+
+The king whom Kekaya's realms obey, 
+Him with his son invite, I pray.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1179,6 +1919,22 @@ Dasharatha, you personally invite him along with his sons. [1-13-24]
 
 All three commentators (**Tilaka**, **Śiromaṇi**, and **Govindarāja**) point out why the compound _kekayarājānam_ retains its stem _-rājan_ instead of taking the _samāsānta_ suffix _ṭac_ (_-rāja_) prescribed by Pāṇini 5.4.91: because rules governing _samāsānta_ suffixes are non-mandatory in epic usage (_samāsāntavidher anityatvān na ṭac_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+केकयराजानमित्यानित्यत्वात्समासान्ताभावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तथेति । केकयराजानमिति समासान्तविधेरनित्यत्वाट्टजभावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तथेति । केकयराजानमित्यत्र समासान्तविधेरनित्यत्वाट्टजभावः । राजसिंहस्य  
+दशरथस्य
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1196,6 +1952,17 @@ Vasiṣṭha concludes his roll of royal guests—Romapāda of Aṅga, Bhānumā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then also bring with due honours the king of Aṅga, and that mighty archer, the illustrious Romapāda, the friend of that lion among the kings, along with his son.
+</details>
+
+<details><summary>Griffith</summary>
+
+And Lomapád the Angas' king, 
+True to his vows and godlike, bring.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1258,6 +2025,17 @@ Notice how Vasiṣṭha distinguishes two tiers of diplomatic protocol across vv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Also bring with due respect the puissant king of Kosala. The heroic, and highly generous lord of Magadha, versed in all branches of learning. And in accordance with the mandate of the king, do invite the foremost monarchs!
+</details>
+
+<details><summary>Griffith</summary>
+
+For be thine invitations sent 
+To west and south and orient.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा कोसलराजानं भानुमन्तं सुसत्कृतम् ।  
@@ -1294,6 +2072,11 @@ one in all scriptural knowledge, let them be honoured well and be invited. [1-13
 
 “And likewise the highly cultured King Bhānumān of Kosala (_kosalarājānaṃ bhānumantaṃ susaṃskṛtam_), and the heroic lord of Magadha, well-versed in all the Śāstras (_sarvaśāstraviśāradam_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सत्कृतं यथा भवति तथा । आनयस्वेति शेषः । प्राचीनान्प्राग्देशवर्तिनः । सौराष्ट्रे भवानित्यर्थे ढगार्षः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1303,6 +2086,17 @@ one in all scriptural knowledge, let them be honoured well and be invited. [1-13
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And summon the king, of the East, of the Sindhu and Sauvīra countries, and of Saurāṣṭra, and of the South!
+</details>
+
+<details><summary>Griffith</summary>
+
+Call those who rule Suráshtra's land, 
+Suvíra's realm and Sindhu's strand,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1350,6 +2144,23 @@ the kings of Sindhu, Sauviira and Sauraastra kingdoms may also be invited. [1-13
 
 **Tilaka**, **Śiromaṇi**, and **Govindarāja** map the compass of realms invited to Ayodhyā: _prācīnān_ (kings of the eastern countries), _sindhusauvīrān_ (kings of the Indus and Sauvīra realms in the west), _saurāṣṭhreyān_ (kings of Surāṣṭra/Kathiawar, where **Tilaka** notes the _ārṣa_ suffix _ḍhak_ yielding _-eya_), and _dākṣiṇātyān_ (monarchs of the Deccan and southern realms).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्राचीनानिति । प्राचीनान् प्राग्देशवर्तिनः । सिन्धुदेशे सौवीरदेशे च भवाः  
+सिन्धुसौवीराः । सौराष्ट्रेयान् सुराष्ट्रदेशभवान् । दाक्षिणात्यान्  
+दक्षिणदेशभवान् । आनयस्व, दूतमुखेनेति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्राचीनानिति । प्राचीनान्प्राग्देशसम्भवान्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्राचीनान् । ऽविभाषाञ्चेःऽ इति स्वार्थे खः । प्राग्देशवर्तिन इति यावत् । सिन्धौ सौवीरे सौराष्ट्रे च भवाः, ढ आर्षः । सिन्धुसौवीरसौराष्ट्रेयान्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1361,6 +2172,17 @@ the kings of Sindhu, Sauviira and Sauraastra kingdoms may also be invited. [1-13
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And speedily bring those monarchs that are attached to us, together with their friends and followers, the mandate of the monarch, bring over these, despatching dignified emissaries.
+</details>
+
+<details><summary>Griffith</summary>
+
+And all the kings of earth beside 
+In friendship's bonds with us allied:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1412,6 +2234,16 @@ orders of our king." Thus Sage Vashishta said to minister Sumantra. [1-13-28, 29
 
 **29:** “Bring them with all speed, together with their attendants and kinsmen (_sānugān sahabāndhavān_); have all these escorted hither by noble envoys at the King’s command (_etān dūtair mahābhāgair ānayasva nṛpājñayā_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथा यथायोग्यदूतप्रेषणेन ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सन्तीति । स्निग्धाः स्नेहयुक्ताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1421,6 +2253,31 @@ orders of our king." Thus Sage Vashishta said to minister Sumantra. [1-13-28, 29
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having heard those words of Vasiṣtha, Sumantra speedily ordered the emissaries to bring the kings.
+</details>
+
+<details><summary>Griffith</summary>
+
+Invite them all to hasten in 
+With retinue and kith and kin.' [^gr1_1_12_p5_n1] [^gr1_1_12_p5_n2] [^gr1_1_12_p5_n3] [^gr1_1_12_p5_n4]
+
+[^gr1_1_12_p5_n1]: The celebrated city of Benares. See Dr. Hall's learned and exhaustive Monograph in the Sacred City of the Hindus, by the Rev. M. A. Sherring.
+
+[^gr1_1_12_p5_n2]: Kekaya is supposed to have been in the Panjáb. The name of the king was As'vapati (Lord of Horses), father of Das'aratha's wife Kaikeyi.
+
+[^gr1_1_12_p5_n3]: Surat.
+
+[^gr1_1_12_p5_n4]: Apparently in the west of India not far from the Indus.
+
+Vas'ishtha's speech without delay 
+Sumantra bent him to obey.
+
+And sent his trusty envoys forth 
+Eastward and westward, south and north.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1472,6 +2329,31 @@ Hearing that speech of Vasiṣṭha, Sumantra immediately commissioned capable a
 
 **Govindarāja** glosses _śubhān_ as trusted inner-circle royal officers (_antaraṅgān_), while **Śiromaṇi** glosses it as skilled diplomatic envoys (_nipuṇān puruṣān_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वसिष्ठवाक्यमिति । शुभान् कुशलान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वसिष्ठेति । तदा वसिष्ठाज्ञापनकाले तत्प्रसिद्धं वसिष्टवाक्यं श्रुत्वा  
+त्वरितः त्वरां प्राप्तः सुमन्त्रः तत्र वसिष्ठाज्ञापिते राज्ञामानयने  
+शुभान्निपुणान्पुरुषान् व्यादिशत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वसिष्ठवाक्यं तच्छ्रुत्वा सुमन्त्रस्त्वरितस्तदा ।
+
+व्यादिशत् पुरुषांस्तत्र राज्ञामानयने शुभान् ॥ २७ ॥
+
+स्वयमेव हि धर्मात्मा प्रययौ मुनिशासनात् ।
+
+सुमन्त्रस्त्वरितो भूत्वा समानेतुं महीक्षितः ॥ २८ ॥
+
+स्वयन्तु त्वरितो भूत्वा समानेतुमिति । वसिष्ठेन विशिष्योक्तानिति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1489,6 +2371,11 @@ Sumantra sets out in person at the sage’s bidding to bring the chief monarchs;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The virthous Sumantra, in accordance with the injunction of the ascetic, himself speedily set out for the purpose of bringing the monarchs.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1539,6 +2426,19 @@ And at the sage’s command, the righteous-souled Sumantra of vast intellect set
 
 All three commentators note that after dispatching couriers to the distant realms in v. 30, Sumantra himself sets out in person (_svayam eva_) to escort the principal kings specifically designated by Vasiṣṭha (Janaka, Kāśīrāja, Kekayarāja, and Romapāda). In v. 32, **Govindarāja** notes that _karmāntikāḥ_ stands by synecdoche (_upalakṣaṇam_) for all the guilds of brick-makers, carpenters, and artisans reporting the completion of the sacrificial complex.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वयमेवेति । वसिष्ठेन विशिष्योक्तानीति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सामान्यराजानानेतुं पुरुषान्नियुज्य वसिष्ठोपदिष्टविशेषराजानानेतुं  
+सुमन्त्रः स्वयं जगामेत्याह स्वयमिति । धर्मात्मा परमधर्मज्ञः सुमन्त्रः  
+मुनिशासनाद्वसिष्ठाज्ञापनात् त्वरितो भूत्वा महीक्षितः  
+वसिष्ठोपदिष्टराजविशेषान् समानेतुं प्रयातः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1548,6 +2448,13 @@ All three commentators note that after dispatching couriers to the distant realm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then the servants came and informed the intelligent Vasiṣtha as to the articles that had been got ready for the sacrifice.
+
+Then well pleased that best of twice-born ones, the ascetic Vasiṣṭha, said to them, Do not give away disrespectfully or lightly.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1584,6 +2491,31 @@ ritual works that are accomplished. [1-13-32]
 
 Meanwhile, all those works-overseers (_te ca karmāntikāḥ sarve_) reported to the great seer Vasiṣṭha everything that had been prepared and fashioned for the sacrifice (_yajñe yad upakalpitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते चेति । पूर्वनियुक्ता इत्यर्थः । ऽवसिष्ठाय महर्षयेऽ इति पाठः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ते चेति । उपलक्षणमेतत् । शिल्पकरादीनां यज्ञे यज्ञनिमित्तं यदुपकल्पितं  
+निर्मितं तत्सर्वं निवेदयन्ति स्म । अवश्यं शिक्षणीयांशं पुनः शिक्षयति ततः  
+प्रीत इति । अर्धमेकान्वयम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते चेति । पूर्वं वसिष्ठाज्ञापिताः सर्वे कर्मान्तिका  
+आसमाप्तिकर्मनिर्वर्तकाः महर्षये वसिष्ठाय यत् यज्ञे उपकल्पितं सम्पादितं  
+तत्सर्वं निवेदयन्ति स्म । चकारेणान्ये ऽपि तदाज्ञापिताः सम्पादितं  
+स्वस्वकार्यं निवेदयन्ति स्म
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ते चेति । पूर्वनियुक्ता इत्यर्थः । यज्ञ इति निमित्तसप्तमी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1594,6 +2526,27 @@ Meanwhile, all those works-overseers (_te ca karmāntikāḥ sarve_) reported to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Obedient to the saint's request 
+Himself he hurried forth, and pressed
+
+Each nobler chief and lord and king 
+To hasten to the gathering.
+
+Before the saint Vas'ishtha stood 
+All those who wrought with stone and wood,
+
+And showed the work which every one 
+In furtherance of the rite had done,
+
+Rejoiced their ready zeal to see, 
+Thus to the craftsmen all said he:
+
+'I charge ye, masters, see to this, 
+That there be nothing done amiss,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1652,6 +2605,33 @@ Well pleased, that foremost of the twice-born, the sage Vasiṣṭha, spoke agai
 
 Why does Vasiṣṭha repeat his injunction against disrespectful giving here after already stating it in vv. 14–15? **Tilaka** and **Govindarāja** remark: _āvaśyakatvād etat punaḥ śikṣitam_—“because this rule is of paramount importance at a grand sacrifice where thousands are fed daily, he inculcates it a second time!” As _Bhagavadgītā_ 17.22 likewise teaches, charity given without respect (_asatkṛtam avajñātam_) is _tāmasa_ and spiritually destructive to the patron.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अवज्ञयानादरेण । लीलयाश्रद्धया । आवश्यकत्वादैतत्पुनः शिक्षितम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अवज्ञयेति । अवज्ञया अनादरेण । लीलया अश्रद्धया
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः सम्पादितसर्ववस्तुश्रवणात्प्रीतः प्रसन्नो द्विजश्रेष्ठो  
+वसिष्ठः तान् स्वस्वकृत्यनिवेदयितृ़न्सर्वान् पुनरब्रवीत् । तदुक्तिमेवाह  
+अवज्ञया ऽनादरेण लीलया विलासबुद्ध्या वा कस्यचित् कस्मैचित् नैव दातव्यम् ।  
+अपिरेवार्थे । अवज्ञया दाने दोषमाह अवज्ञया अनादरेण कृतं दानं दातारं  
+हन्यात् । अत्र संशयः सन्देहो न कार्यः । एतेन वसिष्ठस्य  
+वेदमर्यादापालकत्वं ध्वनितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अवज्ञया कृतं हन्यात् दातारं नात्र संशयः ।
+
+अवश्यशिक्षणीयांशे पुनश्च शिक्षयतिअवज्ञयेत्यादि । कुत एवमिहातिवर्तत इत्यत्रअवज्ञयेत्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1661,6 +2641,28 @@ Why does Vasiṣṭha repeat his injunction against disrespectful giving here af
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+A gift bestowed with disrespect, indubitably destroy the giver.
+
+Then for several days, kings began to pour into Daśaratha’s city daily and nightly, bringing with them various kinds of gems.
+</details>
+
+<details><summary>Griffith</summary>
+
+And this, I pray, in mind be borne, 
+That not one gift ye give in scorn:
+
+Whenever scorn a gift attends 
+Great sin is his who thus offends.'
+
+And now some days and nights had past, 
+And kings began to gather fast,
+
+And precious gems in liberal store 
+As gifts to Das'aratha bore.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1714,6 +2716,31 @@ for Dasharatha. [1-13-34b, 35a]
 
 **Govindarāja** and **Tilaka** gloss _ratnāni_ as the finest objects and choice tributary gifts of every kind—gems, pearls, coral, fine garments, ornaments, and sandalwood (_maṇimuktāpravālavastrābharaṇacandanādīni_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । ततः दशरथनिर्गमनानन्तरम् रत्नानि श्रेष्ठवस्तूनि  
+मणिमुक्ताप्रवालवस्त्राभरणचन्दनादीनि
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । आदाय उपायनार्थम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः सुमन्त्रादिगमनानन्तरं कैश्चिदहोरात्रैः कतिपयदिवसैः बहूनि  
+रत्नान्यादाय उपायनं गृहीत्वैव राज्ञो दशरथस्य समीपे महीक्षितः राजान  
+उपयाताः प्राप्ताः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+बहूनि रत्नान्यादाय राज्ञो दशरथस्य हि ।
+
+तत इति । सुमन्त्रगमनानन्तरमित्यर्थः । रत्नानीति । मणिमुक्तादिरत्नविचित्राभरणाम्बरचन्दनकुङ्कुमकर्पूराद्युत्तमवस्तूनीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1724,6 +2751,11 @@ for Dasharatha. [1-13-34b, 35a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon Vasiṣṭha well-pleased said to the king, O tiger among men, obeying your mandate the kings have come here; and I too according to merit, have received those excellent kings with respect.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1773,6 +2805,33 @@ by me also as per their status. [1-13-35b, 36]
 
 **36:** “O tiger among men, at your command the monarchs have arrived (_upayātā naravyāghra rājānaḥ_), and all those foremost of kings have been duly honored by me according to their rank (_yathārham_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न्ते तथा सुसत्कृताः । कार्या इत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः राजागमनानन्तरं सुप्रीतो अतिप्रसन्नचित्तः वसिष्ठः राजानं  
+दशरथं हे नरव्याघ्र पुरुषसिंह तव शासनात् आज्ञापनात् राजान उपयाताः  
+प्राप्ताः इति अब्रवीत् अकथयत्
+
+मयेति । हे राजन् सर्वे आगता राजसत्तमा मया ये (ते) सत्कृताः । चकारेणान्ये  
+ऽपि यथार्हं समागतास्ते सत्कृता इत्यर्थः । सुसमाहितैः सावधानैः  
+पुरुषैर्यज्ञियं यज्ञोपयोगि वस्तु कृतं सम्पादितम् । वस्तुजातमित्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+उपयाता नरव्याघ्र राजानस्तव शासनात् ।
+
+मया च सत्कृताः सर्वे यथार्हं राजसत्तमाः ॥ ३३ ॥
+
+यज्ञियं च कृतं राजन् पुरुषैः सुसमाहितैः ।
+
+यज्ञियमिति । यज्ञमर्हति, ऽयज्ञर्त्विग्भ्यां घखञौऽ इति घः । यज्ञाय यत्सम्पाद्यं तत्सर्वं सम्पादितमित्यर्थः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1790,6 +2849,12 @@ Vasiṣṭha invites Daśaratha to come forth and behold the sacrificial enclosu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then joy thrilled through Vas'ishtha's breast 
+As thus the monarch he addressed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1844,6 +2909,22 @@ the ritual place that is nearby, to perform your ritual." Said Sage Vashishta to
 
 On _antikāt_ in v. 37d, **Govindarāja** cites Pāṇini 2.3.35, explaining the ablative as denoting proximity (“come forth to the sacrificial hall situated nearby,” **Tilaka**). In v. 38d, **Śiromaṇi** and **Govindarāja** explain the poetic figure _manaseva vinirmitam_ (“as though fashioned by the mind alone”): so swiftly and marvelously had the architects erected the vast sacrificial city on the bank of the Sarayū that it seemed conjured by a single wish.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मयेति । यज्ञमर्हति इति यज्ञियम् । "यज्ञर्त्विग्भ्यां घखञौ" इति घः ।  
+यज्ञाय यत्सम्पाद्यं तत्सर्वं सम्पादितमित्यर्थः
+
+निर्यात्विति । अन्तिकात्समीपे । "दूरान्तिकार्थेभ्यो द्वितीया च" इति  
+चकारेण पञ्चमी । समीपे उपहृतैः सर्वकामैः सर्वोपकरणैः उपेतम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मयापीति । यज्ञियं यज्ञोपयोगि, स्रुक्स्रुवाद्युपकरणजातमित्यर्थः
+
+अन्तिकम् अन्तिके स्थितम् । सर्वकामैः सर्वोपकरणैः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1853,6 +2934,13 @@ On _antikāt_ in v. 37d, **Govindarāja** cites Pāṇini 2.3.35, explaining the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Everything has been carefully made ready for the sacrifice by the persons concerned. Do you, therefore, repair to the sacrificial ground, for performing the sacrifice.
+
+O foremost of monarchs, it behove you to view the place, filled with all desirable objects, and looking as if prepared by imagination herself.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1890,6 +2978,28 @@ of you see ritual hall that is as though built by your mere wish. [1-13-38]
 
 “Which is furnished on every side with all desired requisites brought together—you ought to behold it, O chief of kings, appearing as though conjured into being by thought alone (_manaseva vinirmitam_)!”
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+द्रष्टुमिति । मनसेव विनिर्मितमिति अविलम्बेन लोकोत्तरतया च निर्माणं सूचितं भवति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निरिति । उपहृतैर्जनैरानीतैः सर्वकामैः समन्ततः उपेतं युक्तं यज्ञायतनं  
+यज्ञशालां यष्टुं भवान् निर्यातु । हे राजेन्द्र मनसा इव विनिर्मितं शीघ्रं  
+सम्पादितम् अन्तिकादेव द्रष्टुमर्हसि । सार्द्धश्लोक एकान्वयी । एवशब्द  
+इवार्थे । वैशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सर्वकामैरुपहृतैरुपेतं वै समन्ततः ।
+
+द्रष्टुमर्हसि राजेन्द्र मनसेव विनिर्मितम् ॥ ३५ ॥
+
+अन्तिकादिति । ऽदूरान्तिकार्थेभ्यो द्वितीया चऽ इति चकारेण पञ्चमीसमुच्चयः, अन्तिकेन वर्तमानं यज्ञायतनंशालामित्यर्थः । मनसेवेति क्षिप्रसिद्धत्वे उपकरणसौष्ठवे च दृष्टान्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1899,6 +3009,34 @@ of you see ritual hall that is as though built by your mere wish. [1-13-38]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then in accordance with the injunctions of both Vasiṣṭha and Ṛṣyaśṛṅga, the king came to the sacrificial spot on a day presided over by an auspicious star.
+
+Then, with, Ṛṣyaśṛṅga at their head, Vasiṣṭha and the other principal Brāhmaṇas wending to me sacrificial ground, began the ceremony, according to the ordinance; and in due form. And the auspicious king, in company with his wives, was initiated into the ceremony.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Obedient to thy high decree 
+The kings, my lord, are come to thee.
+
+And it has been my care to greet 
+And honour all with reverence meet.
+
+Thy servants' task is ended quite, 
+And all is ready for the rite.
+
+Come forth then to the sacred ground 
+Where all in order will be found.'
+
+Then Rishyas'ring confirmed the tale: 
+Nor did their words to move him fail.
+
+The stars propitious influence lent 
+When forth the world's great ruler went.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1965,6 +3103,28 @@ Accordingly, at the word of both Vasiṣṭha and Ṛṣyaśṛṅga (_vasiṣ�
 
 Both **Tilaka** and **Govindarāja** analyze _vasiṣṭha-_ as an uninflected stem word (_avibhaktiko nirdeśaḥ_) construed in the genitive parallel to _ṛṣyaśṛṅgasya_ (“at the word of both Vasiṣṭha and Ṛṣyaśṛṅga”). Why is Ṛṣyaśṛṅga’s word required alongside Vasiṣṭha’s? Because Vasiṣṭha is the _Adhvaryu_ and Ṛṣyaśṛṅga has been appointed the presiding _Brahmā_ priest (_ṛṣyaśṛṅgasya brahmatvena vṛtatvāt tadvacanam apy apekṣitam_, **Govindarāja**).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तथेति । वसिष्ठेत्यविभक्तिको निर्देशः । वसिष्ठस्य ऋश्यशृङ्गस्य  
+चोभयोरित्यर्थः । ऋश्यशृङ्गस्य ब्रह्मत्वेन वृतत्वात् तद्वचनमप्यपेक्षितम्  
+। शुभे दिवसे सोमसौम्यवारादौ, शुभे नक्षत्रे रोहिण्यादौ, निर्यातः, गृहात्  
+यज्ञशालां प्रति इत्यर्थसिद्धम् । अत्राहुः  
+"शङ्खदुन्दुभिमृदङ्गवादनैर्मङ्गलैः पटहकाहलादिभिः ।  
+स्वस्तिवादमुखरैर्मखक्षितिं ब्राह्मणैश्च सह सम्प्रपद्यते ॥ " इति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तथा वसिष्ठवचनादिति लुप्तविभक्तिको निर्देशः । वसिष्ठस्य ऋश्यश्रृङ्गस्य चोभयोरिति च सम्बन्धः । यज्ञवाटगता इत्यर्धं भिन्नं वाक्यम् । अत्राप्यारभन्नित्यनुषज्यते । यथाशास्त्रम्, वेदोक्तमनतिक्रम्य । यथाविधिकल्पसूत्रानुसारेण
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तथेति । वसिष्ठस्य ऋष्यशृङ्गस्य च उभयोर्वचनादेव शुभे  
+ज्योतिश्शास्त्रसम्मते दिवसनक्षत्रे जगतीपतिः राजा निर्यातः यागशालां  
+प्राप्तः । तथाशब्द एवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1976,6 +3136,14 @@ Both **Tilaka** and **Govindarāja** analyze _vasiṣṭha-_ as an uninflected s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then by the sage Vas'ishtha led
+The priest begun to speed
+Those glorious rites wherein is shed
+The lifeblood of the steed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2119,6 +3287,54 @@ along with his wives undertook vow of ritual. [1-13-41]
 **13.40–41 (yajñakarmārabhan & saha patnībhī rājā dīkṣām upāviśat)**
 
 On _ārabhan_ (v. 40d), **Govindarāja** notes the Vedic/epic active ending (_chāndasaḥ parasmaipadaprayogaḥ_) for middle _ārabhanta_. Entering the _yajñavāṭa_ in accordance with the _Kalpasūtras_ (_yathāśāstraṃ yathāvidhi_, **Tilaka**), King Daśaratha undergoes the formal _Aśvamedha dīkṣā_ accompanied by his consecrated queens (_saha patnībhiḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे त्रयोदशः सर्गः ॥  
+१३ ॥
+
+तत इति सार्द्धश्लोकः । आरभन्निति छान्दसः । यज्ञवाटगताः सर्वे  
+यजमानर्त्विगादयः, यथाविधि यथाक्रमं यथाशास्त्रं सर्वे यज्ञकर्मारभन्  
+स्वस्वकर्मारभन्तेत्यर्थः
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्ख्याने त्रयोदशः सर्गः ॥ १३ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां त्रयोदशः सर्गः ॥ १३ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः राजागमनानन्तरं वसिष्ठप्रमुखाः वसिष्ठादयः सर्वे द्विजोत्तमाः  
+तदा राजागमनकाले ऋष्यशृङ्गं पुरस्कृत्यैव यज्ञवाटं यज्ञशालां गताः  
+प्राप्ताः सन्तः यथाशास्त्रं शास्त्रमनतिक्रम्य यथाविधि यथाक्रमं यज्ञकर्म  
+आरभन् आरभन्त ॥ १।१३।३६,३७ ॥
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ बालकण्डे त्रयोदशः  
+सर्गः ॥ १३ ॥
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ततो वसिष्ठप्रमुखाः सर्व एव द्विजोत्तमाः ।
+
+ऋश्यशृङ्गं पुरस्कृत्य यज्ञकर्मारभंस्तदा ॥ ३७ ॥
+
+यज्ञवाटगतास्सर्वे यथाशास्त्रं यथाविधि ।
+
+श्रीमांश्च सहपत्नीभी राजा दीक्षामुपाविशत् ॥ ३८ ॥
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे त्रयोदशः सर्गः
+
+--
+
+आरभन्निति छान्दसः । यज्ञवाटगतास्सर्वे यजमानर्त्विगादयः स्वीयं स्वीयं यज्ञकर्म यथाविधि यताकल्पसूत्रं यथाशास्त्रं, शास्त्रंमीमांसा, तच्चानतिक्रम्यारभन्तेत्यर्थः । जाल(३८)मानः सर्गः
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे त्रयोदशः सर्गः
 </details>
 </details>
 

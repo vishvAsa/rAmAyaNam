@@ -48,6 +48,11 @@ As dawn breaks after the first joy-filled night of Rāma’s consecration, sweet
 
 When the scion of Kakutstha, knower of the self, had been consecrated according to dharma (_abhiṣikte tu kākutsthe dharmeṇa viditātmani_), that first night—which heightened the citizens’ joy (_paurāṇāṃ harṣavardhinī_)—passed away (_vyatītā yā niśā pūrvā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऋषिगणास्त्वभिषेककाले संप्राप्ताः कथितकथाः विसृष्टाश्च । अभिषेकदिनस्य या निशा पौराणां हर्षवर्धिनी पूर्वा प्रथमा निशाऽसीत् सा च व्यतीता ॥ १-३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -113,6 +118,11 @@ When that night brightened into dawn (_tasyāṃ rajanyāṃ vyuṣṭāyām_), 
 
 All those sweet-voiced singers (_te raktakaṇṭhinaḥ sarve_), skilled like celestial Kinnaras (_kinnarā iva śikṣitāḥ_), duly praised the heroic king (_tuṣṭuvur nṛpatiṃ vīraṃ yathāvat_), filled with overflowing joy (_sampraharṣiṇaḥ_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रक्तकण्ठिनो मधुरकण्ठाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -147,6 +157,16 @@ _________________
 
 “Awaken, O gentle hero, increaser of Kausalyā’s delight (_vīra saumya prabudhyasva kausalyā-prītivardhana_)! For the entire world sleeps (_jagad dhi sarvaṃ svapiti_) while you sleep, O lord of men (_tvayi supte narādhipa_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वयि सुप्ते ब्राह्मे मुहूर्ते उत्थाय धर्मानुष्ठानरहिते सति सर्वं जगत्सुप्तं सुप्तधर्मकं भविष्यति । ऽयथा राजा तथा प्रजाऽ इति न्यायात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्वयि सुप्ते सर्वं स्वपितीति त्वयि ब्राह्मे मुहूर्ते उत्थाय धर्मानुष्ठानरहिते सति सर्वं जगत्सुप्तधर्मकं भवति । यथा राजा तथा प्रजाः इति-न्यायादिति भावः ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -177,6 +197,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Your stride is like Viṣṇu’s (_vikramas te yathā viṣṇoḥ_), and your beauty like that of the twin Aśvins (_rūpaṃ caivāśvinor iva_); in intellect you are the equal of Bṛhaspati (_buddhyā bṛhaspates tulyaḥ_), and indeed you are like Prajāpati himself (_prajāpatisamo hy asi_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रजापतिसमः । प्रजापरिपालन इति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बृहस्पतेस्तुल्यो बुद्ध्येति । प्रजापतिसमोसिप्रजापरिपालन इति शेषः ॥ ५-६ ॥
 </details>
 </details>
 
@@ -248,6 +278,16 @@ Finishing their dawn hymn to Rāma as steadfast as Śiva and gentle as the moon,
 
 “Unshakeable as Sthāṇu [Śiva] (_aprakampyo yathā sthāṇuḥ_), and possessing such gentleness as abides in the moon (_candre saumyatvam īdṛśam_)—never before were there kings like you, nor shall there ever be, O lord of men (_nedṛśāḥ pārthivāḥ pūrvaṃ bhavitāro narādhipa_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ईदृशं सौम्यत्वं त्वद्वृत्तिसौम्यत्वं चन्द्रे नान्यत्र । पूर्वम् । अभूवन्निति शेषः । भवितारः । अग्रे इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अप्रकम्प्य इति ॥ ईदृशाः पार्थिवाः पूर्वं नाभूवन्निति शेषः । न भवितार इति । अग्र इति शेषः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -282,6 +322,11 @@ _________________
 
 “Because you are exceedingly unassailable, ever steadfast in dharma, and devoted to your subjects’ welfare (_yathā tvam atidurdharṣo dharmanityaḥ prajāhitaḥ_), neither Fame nor Fortune ever forsakes you, O bull among men (_na tvāṃ jahāti kīrtiś ca lakṣmīś ca puruṣarṣabha_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न जहाति न त्यजति ॥ ८-११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -315,6 +360,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Sovereign Prosperity and Righteousness, O scion of Kakutstha, abide eternally in you (_śrīś ca dharmaś ca kākutstha tvayi nityaṃ pratiṣṭhitau_)!” These and many other sweet verses were proclaimed by the bards (_etāś cānyāś ca madhurā vandibhiḥ parikīrtitāḥ_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एताश्चान्याश्च । उक्तय इति शेषः ।
 </details>
 </details>
 
@@ -378,6 +428,11 @@ And the royal _sūtas_ likewise kept awakening Rāghava with divine hymns of pra
 
 Leaving that couch spread with pale-white linen (_sa tad vihāya śayanaṃ pāṇḍarācchādanāstṛtam_), he rose up (_uttasthau_) just as Hari-Nārāyaṇa rises from his serpent bed (_nāgaśayanād dharir nārāyaṇo yathā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पाण्डुराच्छादनमुत्तराच्छादनपटः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -411,6 +466,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 As that high-souled monarch rose (_tam utthitaṃ mahātmānam_), thousands of men, bowing low with joined palms (_prahvāḥ prāñjalayo narāḥ ... sahasraśaḥ_), attended upon him with water in gleaming vessels (_salilaṃ bhājanaiḥ śubhrair upatasthuḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सलिलम् । गृहीत्वेति शेषः । शौचाद्यर्थमिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सलिलं गृहीत्वेति शेषः ॥ १२ ॥
 </details>
 </details>
 
@@ -454,6 +519,16 @@ _________________
 
 Purified by morning ablutions (_kṛtodaka-śucir bhūtvā_) and having offered the fire-oblation at the proper hour (_kāle hutahutāśanaḥ_), he went swiftly to the sacred shrine of the gods cherished by the Ikṣvākus (_devāgāraṃ jagāmāśu puṇyam ikṣvākusevitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवागारं देवपूजागृहम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कृतोदकशुचिः उदकेन कृतशौच इत्यर्थः । देवागारं देवपूजागृहम् ॥ १३-२४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -487,6 +562,21 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having duly worshipped the gods, the ancestors, and the Brahmins there (_tatra devān pitṝn viprān arcayitvā yathāvidhi_), Rāma emerged into the outer courtyard (_bāhyakakṣāntaraṃ rāmo nirjagāma_), surrounded by his attendants (_janair vṛtaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्रियानिशं सुनिर्वृतोऽहं पितृभिरनुगृहीतो भविष्यामि ।  
+५७ ॥ तदा आगन्तव्यमिति च्छेदः ।  
+५९ ॥ तमेवार्थं यागरूपम् ।  
+६१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे षट्त्रिंशः सर्गः ।  
+३६ ॥ ऋषिगणा अभिषेककाले संप्राप्ताः कथितकथाविसृष्टाः । ततोऽभिषेकदिनस्य या निशा सा पौराणां पूर्वा प्रथमा हर्षवर्धिन्यभूत्सा च व्यतीतेत्यन्वयः ।  
+मुदिता नाम  
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्य उत्तरकाण्डे सप्तत्रिंशः सर्गः ।  
+३७ ॥ १ तन्नामकाः किंकराः ।  
+२१ ॥ ऋषिभिः । ऋषयोऽत्र वसिष्ठाद्याः ।  
+२२ ॥ तेन रूपेण सर्वलोकोपास्यत्वाकारेण ।  
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे सप्तत्रिंशः सर्गः ।
 </details>
 </details>
 

@@ -43,6 +43,19 @@ Riding swiftly for three nights along the road from Mithilā, Janaka’s envoys 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Thus commissioned by Janaka, the envoys, having spent three nights on the way, entered the city of Ayodhyā, with their conveyances afflicted with fatigue.
+</details>
+
+<details><summary>Griffith</summary>
+
+Three nights upon the road they passed 
+To rest the steeds that bore them fast,
+
+And reached Ayodhyá's town at last.
+</details>
+
 <details><summary>मूलम्</summary>
 
 जनकेन समादिष्टा दूतास्ते क्लान्तवाहनाः ।  
@@ -94,6 +107,35 @@ Commanded by Janaka (_janakena samādiṣṭāḥ_), those envoys (_dūtās te_)
 
 Riding hard until their steeds were exhausted (_klāntavāhanāḥ_), Janaka’s envoys camped for three nights along the road before entering Ayodhyā. On _rājavacanāt_, **Rāma Varmā (_Tilaka_)** and **Govindarāja** explain that by announcing King Janaka’s name at the gate (_janako ’smān iha preṣitavān iti svarājanāmasaṃkīrtanāt_), they were ushered into Daśaratha’s palace, whereas **Śiromaṇi** takes it as Daśaratha’s command to his doorkeepers to admit them.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ जानकीविवाहाय दशरथाह्वानमष्टषष्टितमे--जनकेनेत्यादि । त्रिरात्रमिति ।  
+तिस्रो रात्रयस्त्रिरात्रम्, सङ्ख्यादित्वात् रात्र्यन्तादच्समासान्तः ।  
+अत्यन्तसंयोगे द्वितीया
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+जनकेनेति । क्लान्ता वाहना येषां ते तथा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जनकेनेति । जनकेन समादिष्टाः अते निरन्तरगमनविशिष्टाधिकरणीभूते मार्गे  
+त्रिरात्रमुषिताः क्लान्तवाहनाः ते दूताः अयोध्यां पुरीं प्राविशन् । अत  
+इत्यत्र निरन्तरगमनार्थकाद्धातोरधिकरणे कः । अत एव ते इत्यनेन न  
+पौनरुक्त्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ मन्त्रिभिः राजनियोगसम्पादनम्--जनकेनेत्यादि । तिस्रश्च ता रात्रयश्च त्रिरात्रम्, सङ्ख्यादित्वात् रात्रान्तादच् समासान्तः । अत्यन्तसंयोगे द्वितीया, रात्रित्रयं मार्ग उषिताःकृतवासाः ते दूताःदौत्यविनियुक्तमन्त्रिण इत्यर्थः ॥ १ ॥
+
+(६९ तमसर्गे ऽगत्वा चतुरहं मार्गंऽ (श्लो।७) इत्युक्तदिशा चतुर्दिवससाध्यगमनस्य मार्गस्य दिनत्रयेण गमनात्--क्रान्तवाहना इति ॥ )
+
+(१ एतदनन्तरं--राज्ञो भवनमासाद्य द्वारस्थानिदमब्रुवन् । शीघ्रं निवेद्यतां राज्ञे दूतान्नो जनकस्य च ॥ इत्युक्ता द्वारपालास्ते राघवाय न्यवेदयन् । इत्यधिकम्ङ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -103,6 +145,21 @@ Riding hard until their steeds were exhausted (_klāntavāhanāḥ_), Janaka’s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+In accordance with the royal commission, entering the king’s residence, they saw the aged king Daśaratha, resembling a celestial.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then straight at Das'aratha's call
+
+They stood within the royal hall, 
+Where, like a God, inspiring awe,
+
+The venerable king they saw.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -142,6 +199,29 @@ king Dasharatha gleaming like a god. [1-68-2]
 
 Having gone there at the king’s word (_te rājavacanād gatvā_) and been ushered into the royal palace (_rājaveśma praveśitāḥ_), they beheld the aged King Daśaratha (_dadṛśur vṛddhaṃ daśarathaṃ nṛpam_), who shone like a god (_devasaṃkāśam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राजवचनाज्जनकोऽस्मन्निह प्रेषितवानिति स्वराजनामसंकीर्तनात् । राजवेश्म दशरथवेश्म । प्रवेशिताः । तदीयैर्द्वारपालैरिति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । राजवचनात् राज्ञः जनकमन्त्रिणो भवत्सन्दर्शनार्थं समागता इति  
+स्वदूतप्रार्थितदशरथस्य वचनात् शीघ्रं तानानयेत्याज्ञातः राजवेश्म  
+प्रवेशिताः प्रतीहारैर्महाराजाधिराजदशरथगृहं प्रापिताः ते जनकदूताः  
+देवसङ्काशं देवसदृशं वृद्धं विलक्षणैश्वर्यवत्त्वेन परमवृद्धिं प्राप्तं  
+दशरथं नृपं ददृशुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+राजवचनात्जनको ऽस्मानिह प्रेषितवानिति स्वराजसंकीर्तनात् राजदर्शनद्वारभूतात् । राजवेश्मदशरथवेश्म ॥ २ ॥
+
+(२ द्गत्वाङ)
+
+(३ प्रदुद्रुवुःङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -155,6 +235,14 @@ Having gone there at the king’s word (_te rājavacanād gatvā_) and been ushe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With suppliant palm to palm applied,
+
+And all their terror laid aside, 
+They spoke to him upon the throne
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -260,6 +348,66 @@ _____________
 
 **Tilaka** and **Govindarāja** construe _sāgnihotrapuraskṛtaḥ_ via the _āhitāgnyādi_ class (_puraskṛtāgnihotrasahitaḥ_), and explain the middle-voice _pṛcchate_ as standing for _āpṛcchate_ (“takes affectionate leave / inquires after welfare”) with prefix-ellipsis. **Govindarāja** remarks that repeating the royal name _janakaḥ_ in v. 5 emphasizes the illustrious title of the Videha house (_prakṛṣṭajanakaśabdāvismaraṇārthaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विगतसाध्वसा महाराजदूतत्वेन तद्वत्यवत्तत्सन्निधौ भयरहिताः ।
+
+साग्निहोत्रपुरस्कृतः पुरस्कृतारिग्निहोत्रसहितः । आहिताग्न्यादिः पुरस्कृत मन्त्र्यादयः । अग्निहोत्रपदेन तत्साधनऋत्विजस्तैः सहित इत्यर्थ इत्यन्ये ।
+
+कुशलं क्षेमम् । अव्ययमनपायम् । हे महाराज, आपृच्छते । ऽआङि नु पृच्छयोःऽ इत्यात्मनेपदम् । पुरःसरा भृत्यास्तत्सहितम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मैथिल इत्यादि श्लोकद्वयमेकान्वयम् । मैथिलः मिथिलेश्वरः ।  
+पुरस्कृताग्निहोत्रसहितः साग्निहोत्रपुरस्कृतः ।  
+आहिताग्न्यादित्वान्निष्ठायाः परनिपातः । पुरस्सरन्तीति पुरस्सरा भृत्याः,  
+तत्सहितम् । एवम्भूतं त्वां कुशलं क्षेमम् अव्ययं अनपायम्, योगमिति यावत् ।  
+आपृच्छते मद्वचनादिति शेषः । "आङिनुपृच्छयोरुपसङ्ख्यानम्" इति आत्मनेपदम् ।  
+अत्र द्वितीयजनकशब्दो विप्रकृष्टजनकशब्दा विस्मरणार्थः ॥ १।६८।४,५ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मैथिलि इति । साग्निहोत्रपुरस्कृतं साग्निहोत्रं च तत्पुरस्कृतं चेति कर्मधारयः । सपुरस्सरं सपरिकरम् । अत्र वाक्ये द्वितीयजनकशब्दः विप्रकृष्टजनकशब्दाविस्मरणार्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बद्धाञ्जलीति । बद्धाञ्जलिपुटाः विगतसाध्वसाः अतिहर्षप्रापकजनकसन्देशस्य  
+वक्तव्यत्वेन विगतभयाः सर्वे दूताः प्रश्रितं नम्रतासूचकं मधुराक्षरं  
+मनोहराक्षरविशिष्टं वाक्यं जनकसन्देशं राजानं दशरथमब्रुवन्
+
+तद्वचनमेवाह मैथिल इति । हे महाराज साग्निहोत्रपुरस्कृतः पुरस्कृतो यो  
+ऽग्निहोत्रस्तत्सहितः एव मैथिलः मिथिलोद्भवः जनकः जनानां कं सुखं यस्मात्स  
+प्रजासुखदातेत्यर्थः । जनकः जनकाभिधो राजा  
+सोपाध्यायपुरोहितमुपाध्यायपुरोहितसहितं सपुरःसरं पुरःसरा भृत्यास्तत्सहितं  
+त्वां स्नेहसंसक्तया अतिस्नेहसम्मिलितयैव गिरा अव्ययं ध्वंसरहितं कुशलं  
+मुहुर्मुहुरेव आपृच्छते अस्मद्द्वारेति शेषः । चशब्दावेवार्थौ ।  
+श्लोकद्वयमेकान्वयि ॥ १।६८।४,५ ॥
+
+पृष्ट्वेति । अव्यग्रः व्यग्रतारहितः वैदेहः विदेहकुलोद्भवः मिथिलाधिपो  
+जनकः कौशिकानुमते विश्वामित्रसम्मतौ सत्यां भवन्तं कुशलं पृष्ट्वा इदं  
+वाक्यमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विगतसाध्वसा इति । महाराजनियुक्तदूतत्वेन तद्भृत्यवत्तत्सन्निधौ भयरहिताः ॥ ३ ॥
+
+( ऽबद्धाञ्जलिपुटाःऽ इति विशेषणश्रवणजन्यसंशयपरिहारा विगतसाध्वसा इति ॥ )
+
+मुहुर्मुहुर्मधुरया स्नेहसंयुक्तया गिरा ।
+
+जनकस्त्वां महाराजा ऽ ऽपृच्छते सपुरस्सरम् ॥ ५ ॥
+
+मैथिलःमिथिलापुरीश्वरः । पुरस्कृताग्निहोत्रसहितःसाग्निहोत्रपुरस्कृतः, आहिताग्नित्वान्निष्ठायाः परनिपातः । कुशलंक्षेमम् । अव्ययःअनपायः । महाराजा आपृच्छत इति पदम् । ऽआङि नुपृच्छ्योरुपसङ्ख्यानम्ऽ इत्यात्मनेपदम् । पुरस्सरन्तीति पुरस्सराःभृत्यास्तत्सहितम् ॥ ५ ॥
+
+(४ पुरस्कृतम्ङ)
+
+(अत्र द्वितीयजनकशब्दः विप्रकृष्टजनकशब्दाविस्मरणार्थःगो जनानां कंसुखं यस्मात्स--प्रजासुखदातेत्यर्थः तादृशो जनकःरा।)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -277,6 +425,24 @@ Conveying Janaka’s message, the envoys announce that Sītā, whose bride-price
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Freed from apprehension the envoys with clasped hands addressed the monarch in sweetly humble accents, saying, O mighty monarch, Mithilā’s lord, king Janaka, in company with this priests, in sweet and affectionate words, repeatedly enquires after the complete welfare of thyself along with your priests and servants.
+
+After having enquired after your complete welfare, Mithilā's lord, Vaideha, by permission of Kauśika, addresses you thus,
+</details>
+
+<details><summary>Griffith</summary>
+
+With modest words, in gentle tone: 
+'Janak, Videha's king, O Sire,
+
+Has sent us hither to inquire 
+The health of thee his friend most dear,
+
+Of all thy priests and every peer. Next Kus'ik's son consenting, thus
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -325,6 +491,20 @@ indorse of Kaushika... [1-68-6]
 
 Speaking with Viśvāmitra’s blessing (_kauśikānumate = viśvāmitrasaṃmatau satyām_, **Śiromaṇi**), Janaka recalls two facts already known across the world: that Sītā is _vīryaśulkā_ (whose bride-price is peerless valor) and that the rival kings who came to woo her proved unequal to the bow and departed humiliated (_dhanurāropaṇāsamarthā vimukhīkṛtāḥ_, **Govindarāja**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनुमतेऽनुमतकृत्यसाधननिमित्तम् ।
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अनुमतेअनुमतकृत्यसाधननिमित्तम् ॥ ६ ॥
+
+(१ मव्यग्रोङ।ज।)
+
+(२ मतोङ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -334,6 +514,21 @@ Speaking with Viśvāmitra’s blessing (_kauśikānumate = viśvāmitrasaṃmat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+You know the vow I had made formerly—viz., to confer my daughter upon him that would bend the bow,—and the kings, in consequence of their having been deprived of prowess, and being baffled, have come to entertain spite against me.
+</details>
+
+<details><summary>Griffith</summary>
+
+King Janak speaks, dread liege, by us: 
+'I made a promise and decree
+
+That valour's prize my child should be. Kings, worthless found in worth's assay,
+
+With mien dejected turned away.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -375,6 +570,38 @@ is also well-known that I turned them back with my guts... [1-68-7]
 
 “‘My solemn pledge of old is well known to you (_pūrvaṃ pratijñā viditā_), that my daughter has valor for her bride-price (_vīryaśulkā mamātmajā_), and how the suitors among kings, filled with indignation and bereft of valor (_rājānaś ca kṛtāmarṣā nirvīryāḥ_), were turned away crestfallen (_vimukhīkṛtāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वीर्यशुल्केति प्रतिज्ञापूर्वं युष्माकं विदितेत्यन्वयः । विमुखीकृता इत्यपि विदितम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्वमिति । वीर्यशुल्केति मम प्रतिज्ञा भवद्भिर्विदिता । राजानश्च  
+निर्वीर्याः धनुरारोपणासमर्थाः, विमुखीकृता इत्यपि विदितमित्यन्वयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पूर्वमिति । वीर्यशुल्केति मम प्रतिज्ञा भवद्भिर्विदिता, राजानश्च निर्वीर्याः धनुरारोपणासमर्थाः । विमुखीकृता इति यावत् । तदपि विदितमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वाक्यमेवाह पूर्वमित्यादिषड्भिः । ममात्मजा वीर्यशुल्का  
+समाधिकरहितपराक्रममूल्या इति प्रतिज्ञा मत्कर्तृकनियोगः पूर्वं विदिता अत  
+एव कृतामर्षाः निर्वीर्याः अल्पपराक्रमाः राजानो विमुखीकृताः  
+तत्तदगम्यधनुर्ग्रहणादिनैव मत्कन्या लभ्येति मत्प्रतिज्ञया दूरीकृता  
+इत्यर्थः । आसन्निति शेषः । चशब्द इत्यर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वीर्यशुल्केति प्रतिज्ञा पूर्वं युष्माभिर्विदितेति योजना । विमुखीकृताः इत्यपि विदितम् ॥ ७ ॥
+
+(३ विहिताङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -384,6 +611,16 @@ is also well-known that I turned them back with my guts... [1-68-7]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thy sons, by Vis'vámitra led,
+
+Unurged, my city visited, 
+And peerless in their might have gained
+
+My daughter, as my vow ordained.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -447,6 +684,39 @@ tava pureNa nirjitaa ||* which uses only singular for Rama.
 
 Why does Janaka say Rāma and Lakṣmaṇa came “by chance” (_yadṛcchayā_)? **Śiromaṇi** and **Govindarāja** gloss it as “by our good fortune and ripened merit” (_asmatprārabdhavaśena_ / _madbhāgadheyāt_). On the plural diminutive _putrakaiḥ_ (“by your young sons”), **Tilaka** and **Govindarāja** explain that the suffix _-ka_ highlights their tender boyhood (_bālyadyotanam_) despite their superhuman might, while the plural expresses honor toward Rāma as Janaka’s prospective son-in-law and toward both royal brothers (_jāmātṛtvādhyavasāyān mahārājakumāratvād vā pūjāyāṃ bahuvacanam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तव पुत्रकैरिति । तव पुत्रेण । रामेणेत्यर्थः । कप्रत्ययेनाल्पार्थकैन बाल्यद्योतनम् । जामातृबुद्ध्या महाबलत्वेनेश्वरबुद्ध्या च पूज्यत्वेन बहुवचनप्रयोगः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सेयमिति । सेयं उक्तरीत्या सर्वैः प्रार्थनीया । मम सुता त्वया सह  
+सम्बन्धार्हस्य मे पुत्री । स्वपुरे तदागमनप्रसक्तिं दर्शयति  
+विश्वामित्रपुरस्सरैरिति । यदृच्छया मद्भागधेयात् । पुत्रकैः पूजायां  
+बहुवचनम् । जामातृत्वाध्यवसायात् महाराजकुमारत्वाद्वा पूजा । अल्पार्थेन  
+कप्रत्ययेन बाल्यं द्योतितम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सेयमिति । यदृच्छया दैवादागतैः पुत्रकैः । काकपक्षधरेणैकेनैव तव पुत्रेण श्रीरामचन्द्रेणेत्यर्थः । मम सुता निर्जिता वीर्यशुल्केन स्ववशीकृता । निर्जिता तव पुत्रकैरित्यत्र कप्प्रत्ययस्याल्पार्थे विधानात् । निर्जेतुरेकत्वादेकवचनेन भाव्यम्, रघुवरेण सहागतत्वादुपचारेण लक्ष्मणस्यापि जेतृत्वे सति द्विवचनेन भाव्यम्, प्रयुक्तं बहुवचनम् । एवं मन्यते प्रयोक्ता सर्व लोकसन्ततसङ्घुष्यमाणसौभ्रात्रातिशयश्रवणवासनाप्रत्यस्तमितभेदादेकेन कृतमपि सर्वैः कृतमितिसम्प्रदायः । यद्वा निर्जेतर्येकस्मिन् रामभद्रे बहुवचनप्रयोगस्तु इतरनृपतिदुरारोपशङ्करशरासनभङ्गाद्यमानुषतदीयपौरुषजनितबहुमानादिति द्रष्टव्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । हे राजन् मदनुरागोत्पादक हे राजन् अतिप्रकाशविशिष्ट  
+विश्वामित्रपुरःसरैः विश्वामित्रः पुरःसरः अग्रगन्ता येषां तैः यदृच्छया  
+अस्मत्प्रारब्धवशेन आगतैस्तव पुत्रकैः अत्यनुकम्पितत्वत्सुतैः सा  
+समाधिकरहितपराक्रममूल्या इयं मम सुता निर्जिता । अत्र पुत्रकैरिति बहुवचनेन  
+रामलक्ष्मणौ परमपूज्याविति जनकराजनिश्चयः सूचितः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तव पुत्रकैरिति । तव पुत्रेण बालेन सकलजगत्पूज्यरामेणेत्यर्थः । पूजायां बहुवचनम् । कप्रत्ययो बाल्यद्योतकः । जामातृबुध्या च बहुवचनप्रयोगः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -456,6 +726,19 @@ Why does Janaka say Rāma and Lakṣmaṇa came “by chance” (_yadṛcchayā_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And that daughter of mine, O king, has been won by your son, arrived one, that divine, jewelled bow has been snapped in the middle by the high-souled Rāma in the midst of a large assembly.
+</details>
+
+<details><summary>Griffith</summary>
+
+Full in a vast assembly's view
+
+Thy hero Ráma broke in two 
+The gem of bows, of monstrous size,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -505,6 +788,25 @@ of people... [1-68-9]
 
 **Govindarāja** observes the precision of v. 9: calling Rāma _mahātmanā_ shows it was no conjurer’s trick (_nedam aindrajālikam_), and _mahatyāṃ janasaṃsadi_ proves it is no partial claim (_pakṣapātoktiḥ_). Janaka therefore begs Daśaratha’s formal consent so he may cross the ocean of his solemn vow (_pratijñāṃ tartum_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तच्च । पूर्वं दक्षाध्वरध्वंससमये रुद्रेण यद्बलाच्छक्रादिपुरःसरसकलसुरजयः कृतस्तच्चेत्यर्थः । रत्नं धनुरुत्तमं धनुः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तच्चेति । तच्च तदपि । पूर्वं दक्षाध्वरध्वंसनसमये । रुद्रेण येन साधनेन
+
+पुरन्दरपुरस्सरसुरनिकरपलायनं कृतं तदपीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निर्जयप्रकारमाह तदिति । हे महाबाहो महात्मना रामेण तत् अन्यग्रहणाद्यशक्यं  
+रत्नमुत्तमं दिव्यं धनुर्महत्यां जनसंसदि जनसभायामेव मध्ये भग्नम् । हिशब्द  
+एवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -514,6 +816,20 @@ of people... [1-68-9]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Upon that high-souled one should I confer Sītā, having prowess assigned for her dower. And in this wise will I free myself from my vow; and this you should permit.
+</details>
+
+<details><summary>Griffith</summary>
+
+That came a treasure from the skies. Ordained the prize of hero's might,
+
+Sitá my child is his by right. Fain would I keep my promise made,
+
+If thou, O King, approve and aid.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -553,6 +869,36 @@ solemn promise... [1-68-10]
 
 “‘To this high-souled prince must Sītā, whose bride-price is valor, be given by me (_asmai deyā mayā sītā vīryaśulkā mahātmane_). I wish to fulfill my solemn pledge (_pratijñāṃ tartum icchāmi_); you ought therefore to grant your consent (_tad anujñātum arhasi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतिज्ञां वीर्यशुल्कताया सीतादानप्रतिज्ञाम् । तर्तुं पूरयितुम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अस्मा इति । प्रतिज्ञां प्रतिज्ञातं सीताप्रदानं कर्तुमिच्छामि तदनुज्ञातुमनुमन्तुमर्हसि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अस्मा इति । महात्मने अस्मै रामाय वीर्यशुल्का सीता देया अवश्यं दातुं  
+योग्या । तत्र हेतुः प्रतिज्ञां स्वकृतनियोगमहं तर्तुमिच्छामि तसमाद्धेतोः  
+अनुज्ञातुं त्वमर्हसि आगमशास्त्रस्यानित्यत्वादिडभावः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अस्मै देया मया सीता वीर्यशुल्का १महात्मने ।
+
+प्रतिज्ञां २कर्तुमिच्छामि तदनुज्ञातुमर्हसि ॥ १० ॥
+
+प्रतिज्ञांवीर्यशुल्कतया सीतादानप्रतिज्ञापूरणं इत्यर्थः ॥ १० ॥
+
+(१ ममात्मजाङ।)
+
+(२ तर्तुङ।ज)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -570,6 +916,23 @@ Janaka invites Daśaratha to hasten to Mithilā with his preceptors and priest t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O mighty king, do you, good betide you, come speedily headed by your priests. It behove you to see the Rāghavas;
+</details>
+
+<details><summary>Griffith</summary>
+
+Come to my town thy son to see:
+
+Bring holy guide and priest with thee. O lord of kings, my suit allow,
+
+And let me keep my promised vow. So joying for thy children's sake
+
+Their triumph too shalt thou partake, 
+With Vis'vámitra's high consent.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -616,6 +979,18 @@ to take a look at your ennobled son Rama, and Lakshmana, too... [1-68-11]
 
 Why does Janaka promise that Daśaratha will experience the joy of _both_ his sons (_putrayor ubhayor eva_)? **Tilaka** and **Govindarāja** point out the delicate foreshadowing (_dhvani_): this hints that Janaka has already resolved in his heart to bestow Urmilā upon Lakṣmaṇa alongside Sītā’s marriage to Rāma (_etena lakṣmaṇāyormilāpradānaṃ sūcitam_, **Tilaka**). **Govindarāja** also offers an alternative _ekaśeṣa_ analysis: _putrayoḥ_ = “of daughter (Sītā, your daughter-in-law) and son (Rāma)” (_putrī ca putraś ca tayoḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । हे महाराज सोपाध्यायः उपाध्यायसहितः पुरोहितपुरस्कृतः  
+पुरस्कृतपुरोहितस्त्वं शीघ्रं राघवौ द्रष्टुमर्हसि अतः शीघ्रमागच्छ ते  
+भद्रम् । शीघ्रमित्युभयान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+महाराज शीघ्रमागच्छेति योजना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -625,6 +1000,11 @@ Why does Janaka promise that Daśaratha will experience the joy of _both_ his so
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O foremost of kings, to see me delivered from this vow. And do you attain the joy incident to the nuptials of both your sons,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -675,6 +1055,41 @@ in-law...'
 
 “‘You ought to bring my solemn vow to fulfillment, O chief of kings (_pratijñāṃ mama rājendra nirvartayitum arhasi_), and you shall experience the joy of both your sons (_putrayor ubhayor eva prītiṃ tvam upalapsyase_)!’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उभयोरेवोभयोरपि पुत्रयोः । न केवलं रामस्यैवेत्यर्थः । प्रीतिं विवाहजाम् । एतेन लक्ष्मणायोर्मिलाप्रदानं सूचितम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रीतिं त्वद्दर्शनप्रीतिं सीताप्रदानप्रीतिं वा । पुत्रयोः पुत्री च  
+पुत्रश्च तयोः । एकशेषः । प्रीतिं तद्विषयप्रीतिम्,  
+तदुभयकल्याणदर्शनप्रीतिमितियावत् । मत्पुत्र्यां त्वत्पुत्रे चेत्यर्थः ।  
+यद्वा स्नुषा च पुत्रीत्येव गृह्यते । यद्वा लक्ष्मणायोर्मिलाप्रदानं  
+सिद्धं कृत्वोच्यते उभयोरिति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रीतिमिति । प्रीतिं दर्शनजनितामिति शेषः । लप्स्यस एवेति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रतिज्ञामिति । हे राजेन्द्र मम प्रतिज्ञां निर्वर्तयितुं संपालयितुं  
+त्वमर्हसि तेनोभयोः पुत्रयोः प्रीतिं त्वमुपलप्स्यसे प्राप्स्यसि । एवो  
+हेत्वर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+उभयोरेव पुत्रयोः, न केवलं रामस्य । प्रीतिमिति । विवाहकल्याणजप्रीतिमित्यर्थः । एवं च लक्ष्मणायोर्मिळाप्रदानमपि सूचितम् । तथा ऽग्रे वक्ष्यति ॥ १२ ॥
+
+(३ प्रतिज्ञां ममङ।ज)
+
+( पुत्री च पुत्रश्चतयोः--मत्पुत्र्यां त्यत्पुत्रे चेत्यर्थः । यद्वा स्नुषा ऽपि पुत्रीत्येव गृह्यते । यद्वा लक्ष्मणायोर्मिलाप्रदानं सिद्धं कृत्वैवमुच्यतेगो)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -684,6 +1099,22 @@ in-law...'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus spoke sweetly the lord of Viḍeha, permitted by Viśvāmitra and staying by the opinions of Śatānanda.’
+</details>
+
+<details><summary>Griffith</summary>
+
+'Such words with friendship eloquent 
+Spoke Janak, fair Videha's king,
+
+By S'atánanda's counselling.'
+
+The envoys thus the king addressed, 
+And mighty joy his heart possessed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -730,6 +1161,19 @@ Thus the envoys conveyed the proposal and paused. [1-68-13]
 
 The envoys conclude by emphasizing that Janaka’s proposal carries the dual spiritual authority of Sage Viśvāmitra, who acts as Rāma’s guardian and sanctioned the bestowal of the bride (_abhyanujñātopāttatatkanyāpradānakṛtyaḥ_, **Tilaka**), and Sage Śatānanda, the royal preceptor of Mithilā.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । विश्वामित्राभ्यनुज्ञातः शतानन्दमते स्थितः विदेहाधिपतिर्जनक एवं  
+मधुरं वाक्यमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अभ्यनुज्ञात इति । अभ्यनुज्ञातकन्याप्रदानकृत्य इत्यर्थः ॥ १३ ॥
+
+(४ एतदनन्तरं ऽइत्युक्त्वा विरता दूताः राजगौरवशङ्किताःऽ इत्यधिकंङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -739,6 +1183,17 @@ The envoys conclude by emphasizing that Janaka’s proposal carries the dual spi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing the words of the envoys, the king, exceedingly rejoiced, addressed Vasiṣṭha and Vāmadeva, as well as his counsellors, saying,
+</details>
+
+<details><summary>Griffith</summary>
+
+To Vámadeva quick he cried, 
+Vas'ishtha, and his lords beside:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -786,6 +1241,12 @@ Hearing that speech of the envoys (_dūtavākyaṃ tu tac chrutvā_), the king, 
 
 Thrilled by the news, Daśaratha addresses Vasiṣṭha, Vāmadeva, and his ministers. **Tilaka** and **Govindarāja** explain _videheṣu_ via Pāṇini 4.2.81 (_janapade lup_) as the country inhabited by the Videhas, while **Govindarāja** notes that the demonstrative _asau_ (“yonder Rāma”) conveys how vividly Rāma is ever present in his father’s mind (_buddhisaṃnikarṣeṇa_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दूतेति । तत् दूतवाक्यं श्रुत्वा परमहर्षितः स राजा दशरथः  
+वशिष्ठादीनब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -795,6 +1256,20 @@ Thrilled by the news, Daśaratha addresses Vasiṣṭha, Vāmadeva, and his mini
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Protected by Kuśika’s son, that exhancer of Kausalyā’s joy stay in Videha in company with his brother, Lakṣmaṇa.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Lakshman, and he, my princely hoy 
+Who fills Kaus'alyá's soul with joy,
+
+By Vis'vámitra guarded well 
+Among the good Videhans dwell.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -833,6 +1308,42 @@ along with his brother Lakshmana, and Vishvamitra is taking care of both these b
 
 “Protected by the son of Kuśika (_guptaḥ kuśikaputreṇa_), that increaser of Kausalyā’s joy (_kausalyānandavardhanaḥ_), together with his brother Lakṣmaṇa (_lakṣmaṇena saha bhrātrā_), is dwelling in the land of the Videhas (_videheṣu vasaty asau_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गुप्त इत्यादि । विदेहेषु विदेहानां निवासभूते देशे । "जनपदे लुप्" इति  
+लुप् । असाविति बुद्धिसन्निकर्षेणोच्यते ॥ १।६८।१५,१६ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गुप्त इति । विदेहेषु विदेहानां निवासदेशे जनपदे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह गुप्त इति । कुशिकपुत्रेण गुप्तः रक्षितः कौशल्यानन्दवर्धनः  
+असौ रामः भ्रत्रा लक्ष्मणेन सह विदेहेषु वसति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गुप्तः कुशिकपुत्रेण कौसल्यानन्दवर्धनः ।
+
+लक्ष्मणेन सह भ्रात्रा विदेहेषु वसत्यसौ ॥ १५ ॥
+
+दृष्टवीर्यस्तु काकुत्स्थो जनकेन महात्मना ।
+
+सम्प्रदानं सुतायास्तु राघवे कर्तुमिच्छति ॥ १६ ॥
+
+यदि वो रोचते १ वृत्तं जनकस्य महात्मनः ।
+
+पुरीं गच्छामहे शीघ्रं मा भूत् कालस्य पर्ययः ॥ १७ ॥
+
+यदि वो रोचते इति । यौनसम्बन्धयोग्यमिति इति शेषः । पर्ययः--अतिक्रमः ॥ १७ ॥
+
+(१ वृत्तिःङ)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -850,6 +1361,22 @@ Consulting Vasiṣṭha and his counselors on the marriage alliance with Janaka,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the high-souled Janaka has witnessed the prowess of Kākutstha; and he wish to bestow his daughter upon Rāghava.
+
+If this alliance with the high-souled Janaka is relished by you, we shall speedily repair to his capital.
+</details>
+
+<details><summary>Griffith</summary>
+
+Their ruler Janak, prompt to own 
+The peerless might my child has shown,
+
+To him would knit in holy ties 
+His daughter, valour's lovely prize.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -895,6 +1422,12 @@ daughter as bride to Raghava Rama... [1-68-16]
 
 Even in his elation, Daśaratha observes royal protocol by asking his preceptors and ministers whether the marital alliance with Janaka’s house meets with their approval (_vṛttaṃ = yaunasaṃbandhayogyam ity arthaḥ_, **Tilaka**, **Govindarāja**). He urges immediate departure lest there be any delay or lapse in the auspicious hour of marriage (_paryayaḥ = atikramaḥ_, **Tilaka**, **Govindarāja**; _vivāhasamayavilambo mā bhūt_, **Śiromaṇi**).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दृष्टेति । महात्माना जनकेन दृष्टवीर्यः काकुत्स्थो रामो ऽस्ति अतो राघवे  
+एव सुतायाः सम्प्रदानं कर्तुमिच्छति । एकस्तुशब्दो हेतौ अपर एवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -904,6 +1437,26 @@ Even in his elation, Daśaratha observes royal protocol by asking his preceptors
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Let there be no waste of time.
+</details>
+
+<details><summary>Griffith</summary>
+
+If Janak's plan seem good to you, 
+Come, speed we to his city too,
+
+Nor let occasion idly by.'
+
+He ceased. There came a glad reply 
+From priest and mighty saint and all
+
+The councillors who thronged the hall. Then cried the king with joyous heart:
+
+'To-morrow let us all depart.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -953,6 +1506,18 @@ has happened now' i.e., the impossible deed of breaking it.
 
 “If this alliance with the high-souled Janaka pleases you (_yadi vo rocate vṛttaṃ janakasya mahātmanaḥ_), let us depart swiftly for his city (_purīṃ gacchāmahe śīghram_); let there be no lapse of the auspicious time (_mā bhūt kālasya paryayaḥ_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यदि वो रोचत इति । यौनसम्बन्धयोग्यमिति शेषः । पर्ययः अतिक्रमः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदीति । महात्मनो जनकस्य वृत्तं यदि वो युष्मभ्यं रोचते तर्हि पुरीं  
+मिथिलां वयं शीघ्रं गच्छामहे वृतान्तज्ञापनार्थमिति शेषः । तत्र हेतुः  
+कालविपर्ययो विवाहसमयविलम्बो मा भूत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -962,6 +1527,11 @@ has happened now' i.e., the impossible deed of breaking it.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon, the counsellors along with the Maharṣis said, Excellent! And the king highly delighted, said to the counsellors, Our journey commence on the morrow.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1011,6 +1581,34 @@ The counselors, together with all the great sages (_saha sarvair maharṣibhiḥ
 
 Upon the unanimous _bāḍham_ (“Indeed, most auspicious!”) of the sages and ministers, Daśaratha commands: “Tomorrow is the march!”—implying, as **Tilaka** and **Govindarāja** note, that all preparations for the expedition should be made at once (_tadarthaṃ udyamaḥ kriyatām iti śeṣaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+२४ ॥ प्रश्रितैर्विनयसहितैः । सर्वशश्च । सर्वमप्यत्रत्यं वृत्तान्तमित्यर्थः ।  
+२५ ॥ गुप्तौ रक्षितौ । प्रीतियुक्तामिति क्रियाविशेषणम् ।  
+२६ ॥ आभाष्याहूय । कृतशासनान्दत्तकल्याणसंदेशपत्रान् ।  
+२७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे सप्तषष्टितमः सर्गः ।  
+६७ ॥ त्रिरात्रं रात्रित्रयमुषिता मार्गे कृतवासाः । तावद्वासकरणे निमित्तं क्लान्तवाहनत्वम् । ते दूतकर्मणि नियुक्ता मन्त्रिणः । तदनन्तरं तेऽयोध्यायां प्राविशन् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मन्त्रिण इति । श्वो यात्रेत्यब्रवीदिति तदर्थमुद्युङ्ध्वमिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मन्त्रिण इति । सर्वैर्हर्हर्षिभिः सह मन्त्रिणो बाढमतिशोभनमेतदित्याहुः ।  
+अत एव सुप्रीतो राजा दशरथः श्व इतो ऽव्यवहितागामिदिवसे एव यात्रेति  
+मन्त्रिणः अब्रवीत् । एकश्चशब्दो हेतौ द्वितीय एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+श्वो यात्रेत्यब्रवीदिति । तदर्थमुद्यमध्वमिति शेषः । मन्त्रिण इति । जनकमन्त्रिण २इत्यर्थः ॥ १८ ॥
+
+(२ इति शेषःग)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1020,6 +1618,17 @@ Upon the unanimous _bāḍham_ (“Indeed, most auspicious!”) of the sages and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And excellently ministered to, the counsellors of that foremost of monarchs (Janaka), endowed with every excellent quality, spent that night in joy.
+</details>
+
+<details><summary>Griffith</summary>
+
+That night the envoys entertained
+With honour and all care remained.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1080,6 +1689,41 @@ The ministers of the lord of men, endowed with every excellence (_mantriṇas tu
 **68.19 (mantriṇas tu narendrasya)**
 
 **Tilaka** and **Govindarāja** take _narendrasya mantriṇaḥ_ as Janaka’s envoy-ministers (_janakamantriṇaḥ_), who spent the night at Ayodhyā lavished with royal hospitality (_guṇaiḥ = satkārātiśayaiḥ_), while **Śiromaṇi** notes that they were adorned with all diplomatic virtues (_sarvaguṇair mantridharmaiḥ samanvitāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने अष्टषष्टितमः सर्गः ॥ ६८ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मन्त्रिण इति । गुणैर्मन्त्रिगुणैः । समन्विताः नरेन्द्रस्य जनकस्य मन्त्रिणः परमसत्कृताः सन्तः तां रात्रिं तस्यां रात्र्यामूषुरित्यर्थः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायाम् अष्टषष्टितमः सर्गः ॥ ६८ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मन्त्रिण इति । परमसत्कृताः अत एव प्रमुदिताः सर्वैर्गुणैर्मन्त्रिधर्मैः  
+समन्विता युक्ता नरेन्द्रस्य सर्वमन्त्रिणः तां रात्रिमूषुः
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ बालकाण्डे  
+ऽष्टषष्टितमः सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे अष्टषष्टितमः सर्गः
+
+--
+
+गुणैःसत्कारातिशयैः । नरेन्द्रश्च प्रमुदित उवासेति विपरिणामः । धैर्य(१९)मानः ॥ १९ ॥
+
+(३नरेन्द्रस्यङ)
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे अष्टषष्टितमः सर्गः
 </details>
 </details>
 

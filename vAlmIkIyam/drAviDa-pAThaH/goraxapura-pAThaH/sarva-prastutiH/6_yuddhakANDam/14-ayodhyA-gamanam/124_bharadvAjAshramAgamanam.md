@@ -43,6 +43,15 @@ When Vibhīṣaṇa offers royal baths, unguents, and ornaments at dawn, Rāma d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+But Ráma bade the chariot stay, 
+And halting in his airy way,
+
+In Bharadvá's holy shade 
+His homage to the hermit paid.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पूर्णे चतुर्दशे वर्षे पञ्चम्यां लक्ष्मणाग्रजः ।  
@@ -102,6 +111,15 @@ $18
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'O saint,' he cried, 'I yearn to know 
+My dear Ayodhyá's weal and woe.
+
+O tell me that the people thrive, 
+And that the queens are yet alive.'
+</details>
+
 <details><summary>मूलम्</summary>
 
 सोऽपृच्छदभिवाद्यैनं भरद्वाजं तपोधनम् ।  
@@ -144,6 +162,11 @@ alive."
 
 “Bathing waters (_snānāni_) and body-unguents (_aṅgarāgāṇi_), raiments and ornaments, sandal-pastes and diverse celestial garlands,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुरेऽयोध्यायां सुभिक्षं चानामयं च सुभिक्षानामयम् । सुभिक्षमन्नसमृद्धिः । ऽअनामयं स्यादारोग्यम्ऽ । शृणोषि कच्चित् । शिष्यादिमुखेनेति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -153,6 +176,15 @@ alive."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Joy gleamed in Bhardvája's eye, 
+Who gently smiled and made reply:
+
+'Thy brother, studious of thy will, 
+Is faithful and obedient still.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -190,6 +222,11 @@ smilingly replied to Rama (as follows):
 
 and these lotus-eyed women skilled in the art of adornment (_alaṃkāravidaś caitā nāryaḥ_) stand ready (_upasthitāḥ_); they shall bathe you in due form (_vidhivat_), O Rāghava!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स भरतो युक्तः । प्रजापालने समाहित इत्यर्थः । स्मितपूर्वम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -199,6 +236,18 @@ and these lotus-eyed women skilled in the art of adornment (_alaṃkāravidaś c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In tangled twine he coils his hair: 
+Thy safe return is all his care.
+
+Before thy shoes he humbly bends, 
+And to thy house and realm attends.
+
+When first these dreary years began, 
+When first I saw the banished man,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -252,6 +301,23 @@ Addressed thus, Kākutstha replied to Vibhīṣaṇa: “Do you invite (_upanima
 
 On v. 4, _Bhūṣaṇa_ explains that Rāma declines the royal bath for himself and instead directs Vibhīṣaṇa to honour Sugrīva and the chief Vānaras with the bath (स्नानेन हेतुना उपनिमन्त्रय). In v. 5, _Bhūṣaṇa_ and _Śiromaṇi_ unpack every epithet of Bharata to show why Rāma refuses luxury: Bharata is ever present in Rāma's thoughts (सः सर्वदा मनसि परिवर्तमानः), is afflicting himself through severe asceticism for Rāma's return (मम हेतोः मदागमनार्थं ताम्यति), and is bound by his solemn vow (सत्यसंश्रयः) to enter fire if Rāma does not return the moment the fourteen years expire.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+४० ॥ अस्यास्तीरे पम्पायास्तीरे ।  
+४१ ॥ अत्र पम्पोत्तरदेशे वनस्पतिर्जटायोरावासन्त्यग्रोधः ।  
+४३ ॥ एतत्तदाश्रमपदम् । पञ्चवट्याश्रमस्थानमित्यर्थः ।  
+४४ ॥ यत्र यस्यां पर्णशालायाम् ।  
+४५ ॥ अगस्त्याश्रमो दृश्यते । एतत्समौप एव प्रागुपदिष्टः स्वाश्रमः ।  
+४६ ॥ एते ते तापसाः । पूर्वानुभूता इत्यर्थः ।  
+४७ ॥ कुलपतिराश्रमस्वामी । ऽकुलमन्वयसंघातगृह्योत्पत्त्याश्रमेषु चऽ इत्यजयः ।  
+४८ ॥ तापस्यत्रिपत्नी ।  
+५१ ॥ यत्र मम सखा गुहस्तच्छृङ्गवेरपुरमेतत् । दृश्यते इति शेषः । एषा सा मम पितू राजधान्ययोध्या दृश्यते । गङ्गातीरवर्तिभरद्वाजाश्रमप्रदेशगे विमाने तस्यात्युन्नतव्योमप्रदेशवृत्तित्वादयोध्यादिदर्शनम् । अयोध्यां प्रति प्रणामं कुरु ।  
+५३ ॥ विशालकक्ष्यां विशालरथ्याम् ।  
+५४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीये आदिकाव्ये युद्धकाण्डे त्रयोविंशाधिकशततमः सर्गः ।  
+१२३ ॥ पूर्णे इति । पञ्चम्यां चतुर्दशे वर्षे पूर्णे सति तद्दिने भरद्वाजाश्रमं प्राप्य मुनिं भरद्वाजं ववन्दे ।  
+ते पादुके पुरस्कृत्य सर्वं कुशलं गृहे च पुरे च संपादयन्भरतस्त्वां प्रतीक्षते ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -273,6 +339,15 @@ When Rāma asks how to traverse the arduous road to Ayodhyā quickly, Vibhīṣa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With Sitá, in his hermit coat, 
+At this sad heart compassion smote.
+
+My breast with tender pity swelled: 
+I saw thee from thy home expelled,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -363,6 +438,11 @@ _____________
 
 On v. 7, **Śivasahāya** (_Śiromaṇi_) explains that because the overland route back to Ayodhyā is exceedingly arduous (परमदुर्गमः), Rāma asks Vibhīṣaṇa to devise a means by which they may reach the capital swiftly (येन प्रकारेण क्षिप्रं प्रतिगच्छाम तत् पश्य विचारय). Commenting on the reading इत एव पथा, **Govindarāja** (_Bhūṣaṇa_) notes that Rāma points toward the long path by which he came (येनाहमागतस्तेनेत्यर्थः), ready to set out on foot at once despite the hardship. In v. 8, Vibhīṣaṇa removes the difficulty of the journey (मार्गस्य परमदुर्गमत्वमूलं परिभवमाह) by promising to transport Rāma to Ayodhyā within a single day (अह्ना एकदिनेन).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उच्यमानविशेषणं त्वां दृष्ट्वा मम पुरा करुणा दैन्यमासीत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -372,6 +452,18 @@ On v. 7, **Śivasahāya** (_Śiromaṇi_) explains that because the overland rou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Reft of all princely state, forlorn, 
+A hapless wanderer travel-worn,
+
+Firm in thy purpose to fulfil 
+Thy duty and thy father's will.
+
+But boundless is my rapture now: 
+Triumphant, girt with friends, art thou.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -411,6 +503,11 @@ relatives."
 
 Addressed thus, Vibhīṣaṇa replied to Kākutstha: “In a single day (_ahnā_), O prince, I shall convey you (_tvāṃ prāpayiṣyāmi_) to that city!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सांप्रतं तु समृद्धत्वादिगुणं समीक्ष्य ममोत्तमा प्रीतिरभूत् । जातेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -420,6 +517,15 @@ Addressed thus, Vibhīṣaṇa replied to Kākutstha: “In a single day (_ahnā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where'er thy wandering steps have been, 
+Thy joy and woe mine eyes have seen.
+
+Thy glorious deeds to me art known, 
+The Bráhmans saved, the foes o'erthrown.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -471,6 +577,11 @@ There is the celestial chariot named Puṣpaka (_puṣpakaṃ nāma vimānam_), 
 
 Construing verses 9–11 together, _Śiromaṇi_ and _Bhūṣaṇa_ explain how Vibhīṣaṇa anticipates Rāma's scruple: why had he not offered this aerial car earlier, and how could Rāma use property stolen by Rāvaṇa from Kubera? Vibhīṣaṇa replies that the Puṣpaka was kept safe specifically for Rāma's return journey (त्वदर्थं त्वद्गमनार्थं पालितम्), or kept waiting so that Rāma himself might authorize its return to Kubera (त्वदनुज्ञायार्थमेव). On v. 11, **Rāma Varmā** (_Tilaka_) notes the deictic pronoun इदम् ('this yonder'): because the Puṣpaka is towering as a mountain (अत्युन्नततया), it is visible even from the army camp outside Laṅkā (शिविरस्थैरपि दृश्यमानत्वादिति प्रत्यक्षनिर्देशः), while _Bhūṣaṇa_ takes मेघसंकाशम् as comparing its swiftness to a wind-borne cloud (वेगे दृष्टान्तः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वं ते सुखं दुःखं च विदितमित्येतत्प्रकाशयति—यत्त्वयेति । जनस्थाननिवासिना त्वया यद्विपुलं खरवधादिना दुःखं प्राप्तं तन्मया विदितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -517,6 +628,11 @@ the interests of Brahmanas, this irreproachable wife of yours was taken away by 
 
 was seized after conquering him in battle; moving at will (_kāmagam_), divine, and supreme, it stands here preserved for your sake (_tvadarthaṃ pālitam_), O hero of peerless valour!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदनन्तरं ब्राह्मणार्थे ब्रह्मविदां ब्रह्मर्षीणां प्रयोजने रक्षाप्रयोजने नियुक्तस्य, अतएव सर्वतापसान्रक्षतस्तव भार्येयं हृता बभूवेत्येतच्च मे विदितम् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -543,6 +659,12 @@ Vibhīṣaṇa humbly entreats Rāma to accept his hospitality with Sītā, Lak�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Such power have countless seasons spent 
+In penance and devotion lent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -607,6 +729,15 @@ _____________
 
 $1b
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मारीचदर्शनम् । रावणस्य सीतापहारार्थमिति शेषः । सीतोन्मथनं सीताया राक्षसीभिर्लङ्कायां क्लेशनम् ।
+
+वातात्मजस्य कर्म समुद्रलङ्घनादिलङ्कादहनान्तम् ।
+
+प्रहृष्टैर्हरियूथपैर्लङ्का दीपितेति यदिन्द्रजिद्वधानन्तरं कृतं तच्च विदितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -617,6 +748,15 @@ $1b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thy virtues, best of chiefs, I know, 
+And now a boon would fain bestow.
+
+This hospitable gift receive: 
+Then with the dawn my dwelling leave.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -703,6 +843,13 @@ and mother-land are far superior to even the heaven."
 
 On v. 16, _Bhūṣaṇa_ explains the genitive participle शृण्वताम् as a locative of attendant circumstance (भावलक्षणे षष्ठी, i.e., उपशृण्वत्सु): Rāma speaks aloud before all the Rākṣasas and Vānaras so that both armies may witness his esteem for Vibhīṣaṇa. On v. 17, _Tilaka_ and _Śiromaṇi_ gloss साचिव्येन as ministerial counsel and aid (मन्त्रसाहाय्यम्), and सर्वात्मना च चेष्टाभिः as heroic exertions of body, speech, and mind in battle (कायवाङ्मनोभिः कृतयुद्धचेष्टाभिः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इतो मदाश्रमान्मे शिष्याः प्रवृत्त्याख्यास्तव प्रवृत्तिमदुन्तमाचक्षते प्रवृत्त्याख्यास्ताथाभूताः सन्तस्तव पुरीमयोध्यां संपतन्ति । अतस्त्वत्पुप्रिवृत्तान्तोऽपि ज्ञायत इति शेषः ।
+
+अहमपीति । त्रिदशा इवेति भावः । दद्मि ददामि । अर्घ्यं प्रतिगृहाण । मया दातुं प्रतिज्ञातस्य वरस्य वरणात्पूर्वमिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -712,6 +859,15 @@ On v. 16, _Bhūṣaṇa_ explains the genitive participle शृण्वता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The bended head of Ráma showed 
+His reverence for the grace bestowed;
+
+Then for each brave companion's sake 
+He sought a further boon and spake:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -759,6 +915,11 @@ Surely it is not that I would refuse (_na khalv etan na kuryām_) to fulfill thi
 
 Both _Śiromaṇi_ and _Bhūṣaṇa_ link v. 18 with the following verses (19–20) as a single syntactic unit (श्लोकत्रयमेकान्वयि): Rāma assures Vibhīṣaṇa with a double negative (न खल्वेतन्न कुर्याम्) that he would never slight his request, yet his mind speeds ahead (त्वरते मनः) to see Bharata and his mothers.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बाढमित्येव । प्रतिगृह्येति शेषः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -777,6 +938,18 @@ Longing to see Bharata, his mothers, Guha, and the citizens of Ayodhyā, Rāma b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'O let that mighty power of thine 
+The road to fair Ayodhyá line
+
+With trees where fruit of every hue 
+The Vánars' eye and taste may woo,
+
+And flowers of every season, sweet 
+With stores of honeyed juice, may meet,'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -837,6 +1010,15 @@ fragrance of nectar, appear on them."
 
 Completing the sentence begun in v. 18, **Rāma Varmā** (_Tilaka_) and **Śivasahāya** (_Śiromaṇi_) explain why Rāma cannot delay even for a moment to accept Vibhīṣaṇa's banquet (सत्कारस्वीकारे): Bharata had journeyed all the way to Citrakūṭa to bring Rāma home (मां निवर्तयितुं यश्चित्रकूटमुपागतः) and begged him with his head bowed to the ground (शिरसा याचतः), yet Rāma had refused his plea (यस्य वचनं मया न कृतम्). On v. 20, **Govindarāja** (_Bhūṣaṇa_) supplies the verb द्रष्टुं त्वरते मे मनः ('my heart hastens to behold') to govern Kausalyā, Sumitrā, Kaikeyī, the elders, friends, and citizens.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वरमाह— अकालेति ।
+
+अयोध्यां प्रति गच्छतो मम मार्गे एवं वृक्षादयो भवन्तु । वानराणां विश्रामार्थमिति शेषः ।
+
+सर्वज्ञोऽपि भगवानजानन्निव मां पृच्छतीति स्मितकरणम् । प्रहृष्टवत्प्रहृष्टार्हम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -893,6 +1075,27 @@ and [to behold] Kausalyā, Sumitrā, and the illustrious Kaikeyī, my friend Guh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The hero ceased: the hermit bent 
+His reverend head in glad assent;
+
+And swift, as Bharadvája willed, 
+The prayer of Ráma was fulfilled.
+
+For many a league the lengthening road 
+Trees thick with fruit and blossom showed
+
+With luscious beauty to entice 
+The taste like trees of Paradise.
+
+The Vánars passed beneath the shade 
+Of that delightful colonnade,
+
+Still tasting with unbounded glee 
+The treasures of each wondrous tree.
+</details>
 
 <details><summary>मूलम्</summary>
 

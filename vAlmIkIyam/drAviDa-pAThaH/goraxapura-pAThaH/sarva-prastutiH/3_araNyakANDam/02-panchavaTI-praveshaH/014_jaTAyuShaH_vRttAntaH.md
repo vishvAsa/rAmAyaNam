@@ -43,6 +43,15 @@ On the way to Pañcavaṭī, Rāma and Lakṣmaṇa encounter the colossal vultu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then as the son of Raghu made 
+His way to Panchavatí's shade,
+
+A mighty vulture he beheld 
+Of size and strength unparalleled.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथ पञ्चवटीं गच्छन्नन्तरा रघुनन्दनः ।  
@@ -87,6 +96,12 @@ might in midway. [3-14-1]
 
 Then, while proceeding toward Pañcavaṭī (_pañcavaṭīṃ gacchan_), along the way (_antarā_) the delighter of the Raghus came upon a gigantic vulture (_mahā-kāyaṃ gṛdhram_) of formidable valor (_bhīma-parākramam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पञ्चवटीप्रस्थानानन्तरकालिकं वृत्तान्तमाह--अथेत्यादिभिः । पञ्चवटीं गच्छन्  
+रघुनन्दनः अन्तरा मध्ये महाकायं गृध्रमथाससाद समङ्गलं प्राप
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -96,6 +111,15 @@ Then, while proceeding toward Pañcavaṭī (_pañcavaṭīṃ gacchan_), along 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The princes, when the bird they saw, 
+Approached with reverence and awe,
+
+And as his giant form they eyed, 
+'Tell who thou art,' in wonder cried.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -139,6 +163,36 @@ it asking, "Who you are?" presuming it to be a demon. [3-14-2]
 
 Seeing him abiding in the forest (_taṃ dṛṣṭvā vanastham_), those two illustrious brothers Rāma and Lakṣmaṇa took the bird to be a Rākṣasa (_menāte rākṣasaṃ pakṣim_), asking, “Who are you?” (_ko bhavān iti_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तं पक्षिणं राक्षसं मेनाते विज्ञातवन्तौ । तं राक्षसं ब्रुवाणौ परस्परं कथयन्तौ को भवानिति । पप्रच्छतुरिति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वटस्थम् अगस्त्योपदिष्टवटस्थम् । पक्षिमिति छान्दसं रूपम् । को भवानिति ब्रुवाणौ सन्तौ राक्षसं मेनाते, राक्षसं मत्वा को भवानित्यब्रूतामित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वटस्थम् अगस्त्योपदिष्टवटस्थम् । पक्षिमिति छान्दसं रूपम् । को भवानिति  
+ब्रुवाणौ सन्तौ राक्षसं मेनाते, राक्षसं मत्वा को भवानित्यब्रूतामित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+॥ १ ॥
+
+तमिति । पक्षिं पक्षिणम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । वनस्थं महाकायमत एव राक्षसं राक्षसत्वेन प्रतीयमानं तं जटायुषं  
+दृष्ट्वा महाभागौ रामलक्ष्मणौ पक्षिं पक्षिणं मेनाते को भवानिति विशेषं  
+ब्रुवाणौ अभवतां चेति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -148,6 +202,12 @@ Seeing him abiding in the forest (_taṃ dṛṣṭvā vanastham_), those two il
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The bird, as though their hearts to gain, 
+Addressed them thus in gentlest strain;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -190,6 +250,28 @@ as your father's friend." [3-14-3]
 
 Then with a sweet and gentle voice (_madhurayā vācā saumyayā_), truly gladdening them (_prīṇayann iva_), he said: “My child (_vatsa_), know me to be a friend of your own father (_vayasyaṃ pitur ātmanaḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आत्मनः पितुः । श्रीरामस्य तव पितुरित्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सौम्यया सौजन्यपरया । प्रीणयन्निवेति इवशब्दःएवकारार्थः । आत्मन इत्यन्ते इति करणं ज्ञेयम् । आत्मनो रामस्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सौम्यया सौजन्यपरया । प्रीणयन्निवेति इवशब्द एवकारार्थः । आत्मन इत्यन्ते  
+इतिकरणं ज्ञेयम् । आत्मनो रामस्य ॥ ३।१४।३,४ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सः ताभ्यां पृष्टः पक्षी हे वत्स आत्मनः स्वस्य पितुः वयस्यं सखायं  
+मां विद्धि जानीहि इति मधुरया वाचा प्रीणयन् तर्पयन्नेव उवाच । इव एवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -199,6 +281,21 @@ Then with a sweet and gentle voice (_madhurayā vācā saumyayā_), truly gladde
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'In me, dear sons, the friend behold 
+Your royal father loved of old.'
+
+He spoke: nor long did Ráma wait 
+His sire's dear friend to venerate:
+
+He bade the bird declare his name 
+And the high race of which he came.
+
+When Raghu's son had spoken, he 
+Declared his name and pedigree,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -242,6 +339,12 @@ eagle's name and lineage. [3-14-4]
 
 Knowing him to be his father’s friend (_pitṛ-sakhaṃ matvā_), Rāghava honored him (_pūjayām āsa_); and then he calmly (_avyagram_) inquired after his lineage and his name (_kulam papraccha nāma ca_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । तं पक्षिणं पितृसखं मत्वा राघवः पूजयामास । अथ अनन्तरमव्यग्रं यथा  
+स्यात्तथा तस्य कुलं नाम च पप्रच्छ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -251,6 +354,12 @@ Knowing him to be his father’s friend (_pitṛ-sakhaṃ matvā_), Rāghava hon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His words prolonging to disclose 
+How all the things that be arose:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -292,6 +401,31 @@ narrated the overall genesis of all beings. [3-14-5]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing Rāma’s words, that bird (_dvijaḥ_) recounted to him (_ācacakṣe tasmai_) his lineage and his own name (_kulam ātmānam eva ca_), as well as the origin of all beings (_sarva-bhūta-samudbhavam_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वचनम् । वंशनामप्रश्नविषयकं वचनमित्यर्थः । स्वोत्पत्तिकथनप्रसङ्गात्सर्वभूतसमुद्भवमाचचक्ष इत्यर्थः । आत्मानमात्मनाम चेत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+द्विजः आत्मानम् आत्मनाम् ।
+
+स्वोत्पत्तिं कथयिष्यन् प्रसङ्गादादौ सर्वभूतसमुद्भवमाह-पूर्वकाल इत्यादि ॥ ६-८ ॥ पश्चात्कस्यचित्पर्वतस्याविदूरतः समीपे पश्चवटीति ख्यातो देशोऽस्ति तं गच्छेति शेषः ॥ २४-२७ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्या यामारण्यकाण्डव्याख्यायां त्रयोदशः सर्गः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आत्मनः पितुः श्रीरामस्य तव पितुरित्यर्थः ॥ ३।१४।३,४ ॥
+
+सर्वभूतसमुद्भवमिति रामस्य प्रत्ययार्थं स्वोत्पत्तिकथनार्थमपीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामस्येति । रामस्य वचनं श्रुत्वा कुलमात्मानं च द्विजः पक्षी तस्मै रामाय  
+आचचक्षे अत एव सर्वभूतसमुद्भवमुत्पत्तिप्रकारं चाचचक्षे
 </details>
 </details>
 
@@ -347,6 +481,19 @@ from the beginning, while I narrate [3-14-6]
 
 “In ancient times (_pūrva-kāle_), O mighty-armed one, those Lords of Creatures who came into being (_ye prajāpatayo ’bhavan_)—hear of them all from the very beginning (_āditaḥ śṛṇu_), O Rāghava, as I recount them (_me nigadataḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वकाले ब्रह्मणोऽहरादिकाले । तान्प्रजापतीन् ।
+
+कर्दमाद्याः सप्तदश प्रजापतयो बभूवुः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उत्पत्तिवचनप्रकारमाह--पूर्वेत्यादिभि । हे महाबाहो पूर्वकाले ब्रह्मणः  
+प्रातःसमये ये प्रजापतयः अभवन् तान् निगदतो मे आदितः श्रृणु
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -366,6 +513,21 @@ Jaṭāyu enumerates the primeval Prajāpatis from Kardama to Kaśyapa and tells
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'List while I tell, O Raghu's son, 
+The first-born Fathers, one by one,
+
+Great Lords of Life, whence all in earth 
+And all in heaven derive their birth.
+
+First Kardam heads the glorious race 
+Where Vikrit holds the second place,
+
+With S'esha, Sans'ray next in line, 
+And Bahuputra's might divine.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -391,6 +553,18 @@ _________________
 
 “Kardama was the first among them (_kardamaḥ prathamas teṣām_), after him Vikṛta (_vikṛtas tad-anantaram_), and Śeṣa, and Saṃśraya, and the valiant Bahuputra (_bahuputraś ca vīryavān_),
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कर्दम इति । तेषां प्रजापतीनां प्रथमः पौर्वकालिकः कर्दमः तदभिधः तदनन्तरो  
+द्वतीय
+
+इत्यर्थः विकृतः, तदभिधः तृतीयः शेषः, चतुर्थः संश्रयः, पञ्चमो बहुपुत्रः,  
+षष्ठः स्थाणुः, सप्तमो मरीचिः, अष्टमो ऽत्रिः, नवमः क्रतुः, दशमः  
+पुलस्त्यः, एकादशो ऽङ्गिराः, द्वादशः प्रचेताः, त्रयोदशः पुलहः, चतुर्दशो  
+दक्षः, पञ्चदशो विवस्वान्, षोडशो ऽरिष्टनेमिः, सप्तदशः पश्चिमः,  
+पश्चाज्जातः कश्यपः आसीत् । श्लोकत्रयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -402,6 +576,15 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Sthánu and Maríchi came, 
+Atri, and Kratu's forceful frame.
+
+Pulastya followed, next to him 
+Angiras' name shall ne'er be dim.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -435,6 +618,15 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Prachetas, Pulah next, and then 
+Daksha, Vivasvat praised of men:
+
+Aríshtanemi next, and last 
+Kas'yap in glory unsurpassed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -478,6 +670,11 @@ is Arishtanemi, and lastly the great resplendent Kashyapa, was there as Prajapat
 
 “Dakṣa, next Vivasvat (_vivasvān aparaḥ_), Ariṣṭanemi, O Rāghava, and Kaśyapa of great splendour (_kaśyapaś ca mahā-tejāḥ_), who was the last among them (_teṣām āsīc ca paścimaḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कश्यप इति अरिष्टनेमिविशेषणम् । अनन्तरोक्तो ऽरिष्टनेमिः कश्यपः तेषां पश्चिमश्चासीदित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -489,6 +686,12 @@ is Arishtanemi, and lastly the great resplendent Kashyapa, was there as Prajapat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From Daksha,--fame the tale has told-- 
+Three-score bright daughters sprang of old.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -530,6 +733,17 @@ ones; *babhuuvuH iti vi shrutam* = were there, thus, we hear.
 
 “Now of the Prajāpati Dakṣa, O Rāma of great renown (_mahā-yaśaḥ_), there were born—so are they celebrated (_babhūvur iti viśrutāḥ_)—sixty illustrious daughters (_ṣaṣṭir duhitaro yaśasvinyaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दक्षस्य षष्टिर्दुहितरो बभूवुरित्यन्वयः । महायश इति रामसंबुद्धिः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रजापतेरिति । हे राम हे महायशः दक्षस्य प्रजापतेस्तु षष्टिर्दुहितरः  
+कन्याः बभूवुरिति अतः विख्याता बभूवुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -540,6 +754,21 @@ ones; *babhuuvuH iti vi shrutam* = were there, thus, we hear.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Of these fair-waisted nymphs the great 
+Lord Kas'yap sought and wedded eight,
+
+Aditi, Diti, Kálaká, 
+Támrá, Danú, and Analá,
+
+And Krodhavasá swift to ire, 
+And Manu glorious as her sire.
+
+Then when the mighty Kas'yap cried 
+Delighted to each tender bride:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -593,6 +822,29 @@ Danu, Kaalakaa and Taamra, Krodhavasha, also thus Manu and even Anala also as wi
 
 “Of those, Kaśyapa took in marriage (_pratijagrāha_) eight fair-waisted maidens (_tāsām aṣṭau sumadhyamāḥ_): Aditi, and Diti, and Danū, and Kālakā (_danūm api ca kālakām_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दक्षकन्यानां कश्यपपत्नीनां नामान्याह-अदितिमित्यादि । अष्टावित्यूपलक्षणम् । कश्यपाय त्रयोदशेत्यन्योक्तेः । वक्ष्यमाणसंतानोपयोगिन्योऽष्टाविति वा ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तासां दुहितृणां मध्ये सुम ध्यमाः अष्टौ कन्याः प्रतिजग्राह पर्यणैषीत् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कश्यप इति । ननु "ददौ स दशा धर्माय कश्यपाय त्रयोदश" इति श्रूयते, अत्र कथमष्टावित्युच्यत इति चेत्, सत्यम् अष्टावित्येकवारमिति वा उपलक्षयणमिति वा वैवस्वतमन्वन्तरे एवमिति द्रष्टव्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कश्यप इति । तासां दुहितृ़णां मध्ये अदित्याद्याः अष्टौ दुहितृ़ः कश्यपः  
+प्रतिजग्राह । यद्यपि कश्यपाय त्रयोदशेति भागवतेनेदं विरुध्यते तथापि  
+वक्ष्यमाणवंशोपयोगिनीत्वेनाष्टावेवात्र विवक्षिता इति न तद्विरोधः ।  
+सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -602,6 +854,14 @@ Danu, Kaalakaa and Taamra, Krodhavasha, also thus Manu and even Anala also as wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Sons shalt thou bear, to rule the three 
+Great worlds, in might resembling me,' [^gr3_3_14_p2_n1]
+
+[^gr3_3_14_p2_n1]: 'I should have doubted whether Manu could have been the right reading here, but that it occurs again in verse 29, where it is in like manner followed in verse 31 by Analá, so that it would certainly seem that the name Manu is intended to stand for a female, the daughter of Daksha. The Gauda recension, followed by Signor Gorresio (III 20, 12), adopts an entirely different reading at the end of the line, viz. Balám Atibalám api, "Balá and Atibilá," instead of Manu and Analá. I see that Professor Roth s.v. adduces the authority of the Amara Kosha and of the Commentator on Pánini for stating that the word sometimes means "the wife of Manu." In the following text of the Mahábhárata I. 2553. also, Manu appears to be the name of a female: Anaradyam, Manum, Vansám, Asurám, Márganapriyám, Anúpám, Subhagdm, Bhásím iti Prádhá vyajayata. "Prádhá (daughter of Daksha) bore Anavadyá, Manu, Vans'á, Márganaprivá, Anúpá, Subhagá. and Bhásí."' Muir's Sanskrit Text, Vol. I. p. 116.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -648,6 +908,23 @@ and who can sustain the three worlds." [3-14-12b, 13a]
 
 “Tāmrā, and Krodhavaśā, and Manu, and Analā as well (_manuṃ cāpy analām api_). Then, well-pleased (_prītaḥ_), Kaśyapa spoke in turn to those maidens (_tās tu kanyāḥ punar abravīt_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तन्मनास्तत्सद्दशपुत्राभिलाषवती । इदं दितिदनुकालकानां विशेषणम् । अमनसस्तथा मनोरथहीनाः । तत्फलं तासां कन्यासंतानं वक्ष्यति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+त्रैलोक्यभर्तॄन् त्रैलोक्य रक्षणक्षमान् ।  
+कन्याः भार्याः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ता इति । मत्समान् त्रैलोक्यभर्तृ़न् त्रिलोकीभरणसमर्थान् पुत्रान्  
+जनयिष्यथ इति ता अष्टौ कन्याः दक्षसुताः प्रीतः कश्यपः पुनरब्रवीत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -665,6 +942,15 @@ Aditi, Diti, Danu, and Kālakā welcome Kaśyapa’s promise and bear the thirty
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Aditi, Diti, and Danú 
+Obeyed his will as consorts true,
+
+And Kálaká; but all the rest 
+Refused to hear their lord's behest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -708,6 +994,31 @@ of Kashyapa's words. [3-14-13b, 14a]
 
 “‘You shall bear sons equal to me (_putrān janayiṣyatha mat-samān_), lords of the three worlds (_trailokya-bhartṝn vai_)!’ Aditi was intent upon that promise (_aditis tan-manā_), O Rāma, and so were Diti and Danu (_ditiś ca danur eva ca_),
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तन्मनाः तद्वचनदत्तावधाना । कालिका चेत्यत्र चका रेण मनुरप्युच्यते । तन्मना इति दितिकालिकामनूनामपिविशेषणम् । चतस्रः पौढपुत्रोत्पादनमनसोऽभवन्, चतस्रो नाभवन्नित्यर्थः ।  
+तन्मनाः भर्तृपरा । आदित्यादयस्त्रिंशः पतिवाक्यं श्रद्धधिरे, तत्राप्यादिति । शेषास्त्वमनसोऽभवन् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तन्मनाः तद्वचनदत्तावधाना । कालिका चेत्यत्र चकारेण मनुरप्युच्यते । तन्मना  
+इति दितिकालिकामनूनामपि विशेषणम् । चतस्रः प्रौढपुत्रोत्पादनमनसो ऽभवन्,  
+चतस्रो नाभवन्नित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तन्मनाः भर्तृपरा । अदित्यादयस्त्रिस्रः पतिवाक्यं श्रद्दधिरे, तत्राप्यदितिः । शेषास्त्वमनसो ऽभवन्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अदितिरिति । अदितिप्रभृतिः तन्मनाः कश्यपोक्तिविषयकप्रीतिमती अभवत्  
+शेषास्तु अमनसः तदुक्तिविषयकप्रीत्यभाववत्यो ऽभवन् । एतेन तासां पुत्रेषु न  
+प्रीतिरिति ध्वनितम् अत एवासां कन्यैव वंशो वक्ष्यते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -717,6 +1028,15 @@ of Kashyapa's words. [3-14-13b, 14a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+First Aditi conceived, and she, 
+Mother of thirty Gods and three,
+
+The Vasus and A'dityas bare, 
+Kudras, and A'svins, heavenly pair.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -872,6 +1192,34 @@ _____________
 
 **Rāma Varmā** and **Govindarāja** cite the Vedic idiom यमाय त्वा परिददामि to establish that परिदाय means “having entrusted Sītā to Jaṭāyu for protection” (रक्षणार्थं जटायुष इति शेषः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अश्विनौ चेत्यन्तास्त्रयस्त्रिंशत् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भर्तृवचनाद रानादरफले दर्शयति-आदित्यामित्यादिना । द्वादशादित्याः अष्टौ वसवः एका दश रुद्राः अश्विनौ द्वौ एवं त्रयस्त्रिंशत् ।  
+अत एव पति
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भर्तृवचनादरानादरफले दर्शयति अदित्यामित्यादिना । द्वादशादित्याः अष्टौ  
+वसवः एकादशः रुद्राः अश्विनौ द्वौ एवं त्रयस्त्रिंशत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अत एव पतिविश्वासतारतम्यमपि ज्ञातमित्याह अदित्यामिति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अदित्यामिति । आदित्यादयस्त्रयस्त्रिंशद्देवा अदित्यां जज्ञिरे तत्रादित्या  
+द्वादश वसवो ऽष्ठौ रुद्रा एकादश अश्विनौ द्वौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -881,6 +1229,15 @@ _____________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Of Diti sprang the Daityas: fame 
+Delights to laud their ancient name.
+
+In days of yore their empire dread 
+O'er earth and woods and ocean spread.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -925,6 +1282,23 @@ with forests and oceans belonged to them. [3-14-15b, 16a]
 
 “—the Ādityas, the Vasus, the Rudras, and the two Aśvins (_aśvinau ca_), O scorcher of foes (_paraṃtapa_). And Diti, dear child, bore (_ditis tv ajanayat_) those renowned sons, the Daityas (_putrān daityāṃs tāta yaśasvinaḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तेषां दितिपुत्राणाम् । वनैरर्णवैश्च सहिता सवनार्णवा ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तेषां दितिपुत्राणाम् ॥ १५-१७ ॥ मपीत्यर्थः ॥ ९-७ ॥ कश्यप इति अरिष्टनेमिविशेषणम् । अनन्तरोक्तोऽरिष्टनेमिः कश्यपः तेषां पश्चिमश्वासीदित्यर्थः ॥ ८-१० ॥ कश्यप इति । नन्तु ऽददौ स दश धर्माय कश्यपाय त्रयोदशऽ इति श्रूयते, अत्र कथमष्टाविंशुच्यत इति चेत्, सत्यम्; अष्टाविंशत्येकवारमिति वा उपलक्षणमिति वा वैवस्वतमन्वन्तरे एवमिति द्रष्टव्यम् ।  
+विज्ञेयम् । श्येनीपुत्रमिति । नतु श्येनीशुक्रयोऔ ताम्रायाः पुत्र्यौ । जटायुः, अरुणस्य कथं श्येनी भार्या ? उच्यते-श्येनी सन्तानपरम्परापतिता काचन श्येनी भविष्यतीत्यदोषः । विधिनिषेधयोर्मनुष्याधिकारत्वाद्वा न दोष इति ज्ञेयम् ॥ ३०-३२ ॥ त्वयि याते, आश्रमान्मृगयाप्रयोजनायेति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दितिरिति । हे तात दितिस्तु यशस्विनः दैत्यान् पुत्रान् अजनयत् इयं  
+सवनार्णवा मही पुरा तेषामेवासीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -934,6 +1308,15 @@ with forests and oceans belonged to them. [3-14-15b, 16a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Danú was mother of a child, 
+O hero, As'vagríva styled,
+
+And Narak next and Kálak came 
+Of Kálaká, celestial dame.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -976,6 +1359,12 @@ god, and Kaalakaa gave birth to Naraka and Kaalaka. [3-14-16b, 17a]
 
 “Theirs of yore (_teṣāṃ purā_) was this earth (_iyaṃ vasumatī_) together with its forests and oceans (_savanārṇavā_). And Danu bore a son (_danus tv ajanayat putram_), Aśvagrīva, O tamer of foes;
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दनुरिति । दनुस्तु अश्वग्रीवं पुत्रमजनयत्, नरकं कालकं च कालकापि व्यजायत  
+अजनयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -985,6 +1374,21 @@ god, and Kaalakaa gave birth to Naraka and Kaalaka. [3-14-16b, 17a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Of Támrá, too, five daughters bright 
+In deathless glory sprang to light.
+
+Ennobling fame still keeps alive 
+The titles of the lovely five:
+
+Immortal honour still she claims 
+For Kraunchí, Bhasí, S'yení's names.
+
+And wills not that the world forget 
+S'ukí or Dhritaráshtrí yet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1032,6 +1436,11 @@ and Shukii. [3-14-17b, 18a]
 
 “And Kālakā too brought forth (_kālakāpi vyajāyata_) Naraka and Kālaka (_narakaṃ kālakaṃ caiva_). Krauñcī, Bhāsī, Śyenī, Dhṛtarāṣṭrī, and Śukī (_dhṛtarāṣṭrīṃ tathā śukīm_)—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्रौञ्चीमिति । ताम्रा तु लोकविश्रुताः क्रौञ्च्याद्याः पञ्च कन्याः सुषुवे
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1050,6 +1459,21 @@ Jaṭāyu recounts the bird-lineages born of Śyenī, Dhṛtarāṣṭrī, and �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Kraunchí bare the crane and owl, 
+And Bhásí tribes of water fowl:
+
+Vultures and hawks that race through air 
+With storm-fleet pinions S'yení bare.
+
+All swans and geese on mere and brook 
+Their birth from Dhritaráshtrí took,
+
+And all the river-haunting brood 
+Of ducks, a countless multitude.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1106,6 +1530,16 @@ kinds of graceful water-birds. [3-14-18b, 19]
 
 **19:** “Śyenī brought forth (_śyenī vyajāyata_) hawks and vultures (_śyenāṃś ca gṛdhrāṃś ca_) of great splendour (_sutejasaḥ_); and Dhṛtarāṣṭrī brought forth swans and _kalahaṃsas_ of every kind (_haṃsāṃś ca kalahaṃsāś ca sarvaśaḥ_),
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ताम्रासुतावंशमाह--उलूकानिति । क्रोञ्ची उलूकान् अजनयत् पक्षिविशेषान्  
+व्यजायत अजनयत् । श्येनी तु सुतेजसः श्येनान् गृध्रांश्च व्यजायत
+
+धृतराष्ट्रीति । धृतराष्ट्री सा भामिनी तु सर्वशः हंसान् राजहंसान्  
+कलहंसांश्च चक्रवाकांश्च विजज्ञे । श्रवणे रुच्युत्पादनायाह ते भद्रं  
+कल्याणम् । हे राम इति श्रृण्विति च शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1115,6 +1549,12 @@ kinds of graceful water-birds. [3-14-18b, 19]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From S'ukí Nalá sprang, who bare 
+Dame Vinatá surpassing fair.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1157,6 +1597,18 @@ and Nata's daughter is Vinata. [3-14-20]
 
 “—and _cakravākas_ as well, blessed be you (_bhadraṃ te_), did that noble lady bear (_vijajñe sāpi bhāminī_). And Śukī bore Natā (_śukī natāṃ vijajñe tu_), and of Natā (_natāyām_) Vinatā was the daughter (_vinatā sutā_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अप्रसक्तवृत्तान्तानादरप्रतिषेधाय मध्ये भद्रं ते इत्युक्तिः । सा भामिनीति धृतराष्ट्रीविशेषणम् ।
+
+शुकी ताम्रापुत्री । विजज्ञे एवमा दयोन्तर्भावितण्यर्थाः शब्दाः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शुकीति । शुकी तु नतां विजज्ञे । नतायास्तु विनता सुता अभवदिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1168,6 +1620,21 @@ and Nata's daughter is Vinata. [3-14-20]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From fiery Krodhavas'á, ten 
+Bright daughters sprang, O King of men:
+
+Mrigí and Mrigamadá named, 
+Hari and Bhadiamadá famed,
+
+S'árdúlí, S'vetá fair to see, 
+Mátangi bright, and Surabhi,
+
+Surasá marked with each fair sign, 
+And Kadrumá, all maids divine.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1226,6 +1693,24 @@ all giftedness, and even to Kadruva. [3-14-21, 22]
 
 **22:** “Mātaṅgī, Śārdūlī, Śvetā, and Surabhī (_śvetāṃ ca surabhīṃ tathā_), as well as Surasā endowed with every auspicious mark (_sarva-lakṣaṇa-saṃpannāṃ surasām_) and Kadrukā (_kadrukām api_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संबोधननाम मध्ये मध्ये भद्रं ते इति प्रयोगः । हे राम, ते भद्रमस्तु । शृण्विति शेषः ।
+
+क्रोधवशा कश्यपषष्ठपत्नी । तस्या दशापत्यान्याह-मृगीं चेति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+क्रोधवशा कश्यपपत्नी ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कश्यपस्त्रियाः ताम्रायाः सुतावंशमुक्त्वा ताम्रासपत्नीवंशमाह--दशेति ।  
+क्रोधवशा तु मृग्याद्याः दशात्मसंभवाः सुताः विजज्ञे । श्लोकद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1235,6 +1720,15 @@ all giftedness, and even to Kadruva. [3-14-21, 22]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Mrigí, O prince without a peer, 
+Was mother of the herds of deer,
+
+The bear, the yak, the mountain roe 
+Their birth to Mrigamandá owe;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1278,6 +1772,22 @@ Bears, a kind of antelope, and like that the Himalayan yak like species.[3-14-23
 
 “Now all deer (_mṛgāḥ sarve_), O foremost of the best of men (_nara-varottama_), are the offspring of Mṛgī (_apatyaṃ mṛgyāḥ_); and of Mṛgamandā are bears (_ṛkṣāś ca_), _sṛmaras_, and yaks (_sṛmarāś camarās tathā_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अपत्यमिति जात्येकवचनम् । सुमराः स्त्रीणां केशसहायोपयुक्तविनीलदीर्घवाला मृगाः । चमराः चामरमृगाः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अपत्यमिति । सृमराश्चमरास्तथा येषां नीलवालैः कान्ताकचसाहाय्यं क्रियते ते सृमराः । येषां श्वेतवालैः देवराजादिवीजनं क्रियते ते चमराः महिषाकृतयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्रोधवशासुतावंशमाह--अपत्यमिति । हे नरवरोत्तम सर्वे मृगाः मृग्याः  
+क्रोधवशासुताया अपत्यम् । मृगमन्दायास्तु ऋक्षाः सृमराश्चमराश्च अपत्यम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1287,6 +1797,15 @@ Bears, a kind of antelope, and like that the Himalayan yak like species.[3-14-23
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Bhadramadá joyed to be 
+Mother of fair Irávatí,
+
+Who bare Airávat, huge of mould, 
+Mid warders of the earth enrolled,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1332,6 +1851,12 @@ the protector of world. [3-14-24]
 
 “Then Bhadramadā bore a daughter named Irāvatī (_irāvatīṃ nāma jajñe bhadramadā sutām_); and her son is Airāvata (_tasyās tv airāvataḥ putraḥ_), the mighty elephant who is protector of the world (_loka-nātho mahā-gajaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । भद्रमदा तु इरावतीं नाम सुतां जज्ञे । तस्या इरावत्यास्तु लोकनाथः  
+सर्वैरीप्सितः महागज ऐरावतः पुत्रो जज्ञे
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1349,6 +1874,15 @@ Jaṭāyu describes the birth of lions, monkeys, tigers, elephants, cattle, hors
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From Harí lordly lions trace, 
+With monkeys of the wild, their race.
+
+From the great dame S'árdúlí styled 
+Sprung pards, Lángúrs, and tigers wild.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1391,6 +1925,17 @@ tigers. [3-14-25]
 
 “And the offspring of Harī (_haryāś cāpatyam_) are lions (_harayaḥ_) and energetic monkeys (_vānarāś ca tapasvinaḥ_); and Śārdūlī bore as sons (_śārdūlī vyāghrāṃś cājanayat sutān_) _golāṅgūlas_ and tigers.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हर्यः सिंहाः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हर्या इति । हर्या अपत्यं तु हरयः सिंहाः तपस्विनो विचारशीला वानराश्च ।  
+शार्दूली तु गोलाङ्गूलान् व्याघ्रांश्च सुतानजनयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1400,6 +1945,19 @@ tigers. [3-14-25]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Mátangi, Prince, gave birth to all 
+Mátangas, elephants strong and tall, [^gr3_3_14_p3_n1] [^gr3_3_14_p3_n2]
+
+[^gr3_3_14_p3_n1]: The elephant of Indra.
+
+[^gr3_3_14_p3_n2]: Golingúlas, described as a kind of monkey, of a black colour, and having a tail like a cow.
+
+And S'vet'a bore the beasts who stand 
+One at each wind, earth's warder band.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1445,6 +2003,17 @@ elephants that are at eight quarters of world, sustaining the world on their hea
 
 “And the elephants (_mātaṅgāḥ_), O bull among men (_manujarṣabha_), are the offspring of Mātaṅgī (_mātaṅgyās tv atha apatyam_); and Śvetā, O Kākutstha, brought forth as her son the elephant of the quarter (_diśā-gajaṃ tu śvetā vyajanayat sutam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मातङ्गाः गजाः ॥ २५ विश्वासतारतम्यमपि ज्ञातमित्याह-अदित्यामिति ॥ १४-२२ ॥ अपत्यमिति । सुमराश्वमरास्तथा येषां नीलबलो: कान्ताकेशसाहाय्य क्रियते ते सुमराः । येषां
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मातङ्ग्या इति । मातङ्ग्यास्तु मातङ्गाः गजा अपत्यम् । हे काकुत्स्थ  
+दिशागजं सुतं तु श्वेता अजनयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1454,6 +2023,18 @@ elephants that are at eight quarters of world, sustaining the world on their hea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Next Surabhí the Goddess bore 
+Two heavenly maids, O Prince, of yore,
+
+Gandharvi--dear *as fa??* is she-- 
+And her sweet sister Rohiní.
+
+With kine this daughter filled each mead, 
+And bright Gandharví bore the steed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1496,6 +2077,11 @@ be, and the other is Gandharvi. [3-14-27]
 
 “Then Surabhi, O Rāma, brought forth two daughters (_tato duhitarau surabhir dve vyajāyata_)—Rohiṇī by name, blessed be you (_rohiṇīṃ nāma bhadraṃ te_), and the illustrious Gandharvī (_gandharvīṃ ca yaśasvinīm_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । सुरभिः रोहिणीं गन्धर्वां च द्वे दुहितरौ व्यजायत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1505,6 +2091,12 @@ be, and the other is Gandharvi. [3-14-27]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Surasá bore the serpents: all 
+The snakes Kadrú their mother call.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1548,6 +2140,23 @@ serpents, while Kadru gave birth to ordinary serpents. [3-124-28]
 
 “Rohiṇī bore cattle (_rohiṇy ajanayad gāvaḥ_), and Gandharvī bore horses as her sons (_gandharvī vājinaḥ sutān_); Surasā bore the Nāgas (_surasājanayan nāgān_), O Rāma, and Kadrū the Pannagas (_kadrūś ca pannagān_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ताम्रावंशं प्रपञ्चयति-उलूकानित्यादिना जनयदित्यत्र आगम शास्त्रस्यानित्य तया नाडागमः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गोलाङ्गूलाः अत्यन्तदीर्घलाङ्गूलाः मर्कटजातिविशेषाः । रोहिण्यजनयद्गा वै  
+इति पाठः । नागाः बहुफणाः सर्पाः । पन्नगाः केवलसर्पाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रोहिणीति । रोहिणी गावः गाः अजनयत् । गन्धर्वी तु वाजिनो ऽश्वान्  
+सुतानजनयत् । सुरसा तु नागान् अजनयत् । कद्रूस्तु पन्नगान् अजनयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1559,6 +2168,15 @@ serpents, while Kadru gave birth to ordinary serpents. [3-124-28]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Manu, high-souled Kas'yap's wife, 
+To all the race of men gave life,
+
+The Bráhmans first, the Kshatriya caste, 
+Then Vais'yas, and the S'údras last.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1606,6 +2224,17 @@ Kshatriya-s, Vyasya-s, and Shudra-s. [3-14-29]
 
 “Manu bore mankind (_manur manuṣyāñ janayat_) unto the high-souled Kaśyapa (_kaśyapasya mahātmanaḥ_)—Brāhmaṇas, Kṣatriyas, Vaiśyas, and Śūdras, O bull among men.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नागाः बहुफणास्सर्पाः । यद्वा मनुष्याकाराः फणालाङ्गूलयुक्ताः नागाः । तदन्ये पन्नगाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्रोधवशावंशमुक्त्वा तत्सपत्नीवंशमाहमनुरिति । कश्यपस्य स्त्री मनुस्तु  
+ब्राह्मणादीन् चतुरो मनुष्यानजनयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1615,6 +2244,15 @@ Kshatriya-s, Vyasya-s, and Shudra-s. [3-14-29]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sprang from her mouth the Brahman race; 
+Her chest the Kshatriyas' natal place:
+
+The Vais'yas from her thighs,'tis said, 
+The S'údras from her feet were bred.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1660,6 +2298,12 @@ Shudra-s from two feet, thus we hear from the scriptures viz., Veda, i.e., Rig V
 
 “‘From the mouth were the Brāhmaṇas born (_mukhato brāhmaṇā jātāḥ_), and from the chest the Kṣatriyas (_urasaḥ kṣatriyās tathā_); from the two thighs were born the Vaiśyas (_ūrubhyāṃ jajñire vaiśyāḥ_), and from the two feet the Śūdras (_padbhyāṃ śūdrāḥ_)’—such is the Vedic revelation (_iti śrutiḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मुखत इति । मुखादिभ्यः क्रमशो ब्राह्मणादयो जाताः इति एवंप्रतिपादिका  
+श्रुतिः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1677,6 +2321,24 @@ Declaring himself Aruṇa’s son and Sampāti’s younger brother, Jaṭāyu of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From Analá all trees that hang 
+Their fair fruit-laden branches sprang.
+
+The child of beauteous S'ukí bore 
+Vinatá, as I taught before:
+
+And Surasá and Kadrú were 
+Born of one dame, a noble pair.
+
+Kadrú gave birth to countless snakes 
+That roam the earth in woods and brakes.
+
+Arun and Garud swift of flight 
+By V'inatá were given to light,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1719,6 +2381,38 @@ the daughter's daughter of Shukii, and about Kadru, the sister of Surasa. [3-14-
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And Analā brought forth (_analāpi vyajāyata_) all trees bearing sacred fruits (_sarvān puṇya-phalān vṛkṣān_). Now Vinatā was the granddaughter of Śukī (_śukī-pautrī_), and Kadrū was the sister of Surasā (_kadrūś ca surasā-svasā_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सर्वान् पिण्डफलान् वृक्षान् पिण्डाकारफलान् ।
+
+एवं प्रासङ्गिकं परिसमाप्य स्वकुलमवतारयति-विनता चेति । अत्र कद्रू उपादानं स्वप्रतिपक्षकुलत्वेनेति केचित् । वस्तुतस्तु-धरणीधरशेषजनकत्वेन स्वकुल तुल्यत्वं वक्तुं "कद्रूर्नागं सहस्रास्यं विजज्ञे धरणीधरम्" इत्युक्तम् ।  
+विनता च शुकीपौत्री कद्रश्च सुरसास्वसेति पूर्वोक्तायाः विनतायाः पुनः कथनं शुक्याः पौत्री विनतेति स्वकुलक्रमं वक्तुं पुनः कद्रूग्रहणम्, तस्यास्सन्ततिकथनाय । अनेन प्रतिपक्षकुलेन गरुडमर्दितेन स्वकुलं प्रख्यापितं भवति । एष सृष्टिप्रकारो वैवस्वतमन्वन्तर इति सं-नागान् फणानुद्धृत्य गन्तून् । पन्नगान् भूमिमालम्ब्य गन्तून् ॥ कतक०-निर्विषा नागाः । तदन्ये पन्नगाः ।
+
+गोलांगूलाः अत्यन्तदीर्घलांगूलाः मर्कटजातिविशेषाः । रोहिण्य जनयद्वा वै इति पाठः । नागाः बहुफणाः सर्पाः । पन्नगाः केवलसर्पाः ॥ २६-२८ ॥ मनुः कश्यपपत्नी । पुण्यफलान् चारुफलान् । "पुण्यं तु चारु" इत्यमरः । विषवृक्षनिम्बादयोऽपि महौषधत्वेन पुण्यफला एव । पिण्डफलानिति पाठे-पिण्डाकारफलानित्यर्थः । प्रायिकं चैतादिति बोध्यम् ।  
+श्वेतवालैः देवराजादिवीजनं क्रियते ते चमराः महिषाकृतयः ॥ २३-२७ ॥ नागाः बहुफणास्सर्पाः । यद्वा मनुष्याकाराः फणालाङ्गूलयुक्ताः नागाः । तदन्ये पन्नगाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मनुः कश्यपपत्नी । पुण्यफलान् चारुफलान् । "पुण्यं तु चारु" इत्यमरः ।  
+विषवृक्षनिम्बादयोपि महौषधत्वेन पुण्यफला एव । पिण्डफलानितिपाठे  
+पिण्डाकारफलानित्यर्थः । प्रायिकं चैतदिति बोध्यम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सर्वान् पिण्डफलान् वृक्षान् पिण्डकारफलान्
+
+विनता च शुकीपौत्री कद्रूश्च सुरसास्वसेति पूर्वोक्ताया विनतायाः पुनः कथनं शुक्याः पौत्री विनतेति स्वकुलक्रमं वक्तुं पुनः कद्रूग्रहणम्, तस्यास्सन्ततिकथनाय । अनेन प्रतिपक्षकुलेन गरुडमर्दितेन स्वकुलं प्रख्यापितं भवति । एष सृष्टिप्रकारो वैवस्वतमन्वन्तर इति विज्ञेयम् । श्येनीपुत्रमिति । ननु श्येनीशुक्यौ ताम्रायाः पुत्र्यौ श्येनीपुत्रस्तु कथं जटायुः, अरुणस्य कथं श्येनी भार्या? उच्यते श्येनीसन्तानपरम्परापतिता काचन श्येनी भविष्यतीत्यदोषः । विधिनिषेधयोर्मनुष्याधिकारत्वाद्वा न दोष इति ज्ञैयम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्वानिति । अनला तु पुण्यफलान् वृक्षान् व्यजायत । विनता तु शुकीपौत्री  
+शुकी ताम्रायाः कश्यपस्त्रियाः पुत्री तत्पुत्री नता तत्पुत्री  
+विनतेत्यर्थः । कद्रूश्च सुरसासुता वर्णितेति शेषः
 </details>
 </details>
 
@@ -1779,6 +2473,22 @@ speediest propellers, and Jatayu and Sampati belong to that lineage.
 
 “Kadrū bore a thousand Nāgas (_kadrūr nāga-sahasraṃ tu vijajñe_), the supporters of the earth (_dharaṇī-dharān_); and two sons belonged to Vinatā (_dvau putrau vinatāyās tu_)—Garuḍa and Aruṇa (_garuḍo ’ruṇa eva ca_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं प्रासङ्गिकं परिसमाप्य स्वकुलमवतारयति विनता चेति । अत्र कद्व्रा  
+उपादानं स्वप्रतिपक्षकुलत्वेनेति केचित् । वस्तुतस्तु धरणीधरशेषजनकत्वेन  
+स्वकुलतुल्यत्वं वक्तुं "कद्रूर्नागं सहस्रास्यं विजज्ञे धरणीधरम्"  
+इत्युक्तम् ॥ ३।१४।३०,३१ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कद्रूरिति । कद्रूस्तु धरणीधरान्नागसहस्रं विजज्ञे ऽसुरसा ऽजनयन्नागान्  
+रामकद्रूश्च पन्नगान्ऽ इति पूर्वोक्तेः तु न विरोधः सुरसाया  
+धरणीधरनामातिरिक्तनागोत्पादिकत्वेन विरोधाभावात् । विनतायास्तु गरुडो  
+ऽरुणश्च द्वौ पुत्रौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1788,6 +2498,18 @@ speediest propellers, and Jatayu and Sampati belong to that lineage.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And sons' of Arun red as morn 
+Sampati first, then I was born,
+
+Me then, O tamer of the toe, 
+Jutáyus, son of S'yení, know.
+
+Thy ready helper will I be, 
+And guard thy house, if thou agree:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1832,6 +2554,21 @@ Sampati too, hence know me as Jatayu, the son of Shyenii. [3-14-33]
 
 “From that Aruṇa was I born (_tasmāj jāto ’ham aruṇāt_), and Sampāti is my elder brother (_sampātiś ca mamāgrajaḥ_); know me to be Jaṭāyu (_jaṭāyur iti māṃ viddhi_), the son of Śyenī (_śyenī-putram_), O tamer of foes!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+श्येनीपुत्रमिति इयं च श्येनी पूर्वोक्ताया अन्या ॥ यद्वा कश्यपसुता  
+श्येनीमाता कश्यपस्य पञ्चमो ऽरुणः । पिता कश्यपप्रजापतिः कूटस्थ इति  
+स्वीयवंशप्रभावो निवेदितः । विधिनिषेधयोस्तिर्यङ्क्ष्वभावान्न  
+मातृपुत्रयोरेकवंश्यत्वादिदोषः । अयं च सृष्टिक्रमो वैवस्वतमन्वन्तरप्रकारः  
+। अतो न पुराणान्तरविरोधः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्मादिति । तस्मादरुणादहं जातः, संपातिस्तु मम अग्रजो ज्येष्ठभ्राता,  
+श्येनीपुत्रं मां तु जटायुरिति विद्धि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1842,6 +2579,15 @@ Sampati too, hence know me as Jatayu, the son of Shyenii. [3-14-33]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When thou and Lakshman urge the chase 
+By Sítá's side shall be my place.'
+
+With courteous thanks for promised aid, 
+The prince, to rapture stirred,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1890,6 +2636,32 @@ and Lakshmana go out..." Thus Jatayu said to Rama. [3-14-34]
 
 “Such as I am, I shall be your companion in residence (_vāsa-sahāyas te bhaviṣyāmi_) if you so wish; for this wilderness is difficult of access (_idaṃ durgaṃ hi kāntāram_) and frequented by wild beasts and Rākṣasas (_mṛga-rākṣasa-sevitam_), and I shall guard Sītā (_sītāṃ ca tāta rakṣiṣye_), dear child, when you go forth together with Lakṣmaṇa.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्तरा मध्ये ।  
+१७ ॥ क्रौञ्च्यादिसंतानमाह-उलूकानिति ।
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्येऽरण्यकाण्डे चतुर्दशः सर्गः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सोऽहमिति । वाससहायः वासस्थले सीतायाः रक्षणे सहाय इत्यर्थः । यदीच्छसि, उक्तार्थमिति शेषः । सहायापेक्षत्वे हेतुमाह इदमिति । याते मृगयार्थमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सो ऽहमिति । वाससहायः वासस्थले सीतायाः रक्षणे सहाय इत्यर्थः । यदीच्छसि,  
+उक्तार्थमिति शेषः । सहायापेक्षत्वे हेतुमाह इदमिति याते मृगयार्थमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सः तव पितुः सखा अहं यदि त्वमिच्छसि तर्हि ते सहायो भविष्यामि ।  
+तत्संभवमाह--सलक्ष्मणे त्वयि याते कन्दमूलाद्यर्थं क्वचिद्गते सति सीतां  
+रक्षिष्ये एतेन जटायुषः त्रिकालज्ञत्वं सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1901,6 +2673,38 @@ and Lakshmana go out..." Thus Jatayu said to Rama. [3-14-34]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Bent low, and due obeisance paid, 
+Embraced the royal bird. [^gr3_3_14_p4_n1] [^gr3_3_14_p4_n2] [^gr3_3_14_p4_n3] [^gr3_3_14_p4_n4]
+
+[^gr3_3_14_p4_n1]: Eight elephants attached to the four quarters and intermediate points of the compass, to support and guard the earth.
+
+[^gr3_3_14_p4_n2]: Some scholars identify the centaurs with the Gandharvas.
+
+[^gr3_3_14_p4_n3]: The hooded serpents, says the commentator Tírtha, were the offspring of Surasá: all others of Kadrú.
+
+[^gr3_3_14_p4_n4]: The text reads Kás'yapa, "a descendant of Kas'yapa," who according to Rám. II. l0, 6, ought to be Vivasvat. But as it is stated in the preceding part of this passage III. 14, 11 f. that Manu was one of Kasyapa's eight wives, we must here read Kasyapa. The Ganda recension reads (III, 20, 30) Manur manushyams cha tutha janayámása Raghana**, instead of the corresponding line in the Bombay edition.' Muir's Sanskrit Text, Vol I, p. 117.
+
+He often in the days gone by 
+Had heard his father tell
+
+How, linked with him in friendship's tie, 
+He loved Jatáyus well.
+
+He hastened to his trusted friend 
+His darling to confide,
+
+And through the wood his steps to bend 
+By strong Jatáyus' side.
+
+On to the grove, with Lakshman near, 
+The prince his way pursued
+
+To free those pleasant shades from fear 
+And slay the giant brood.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1954,6 +2758,17 @@ Rama is indeed regardful of the friendship of his father with Jatayu that is rep
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having honored Jaṭāyu in turn (_jaṭāyuṣaṃ tu pratipūjya_) and embraced him with joy (_mudā pariṣvajya ca_), Rāghava bowed low in modesty (_saṃnato ’bhavat_); for the self-possessed prince had repeatedly heard (_śuśrāva punaḥ punaḥ_) of his father’s friendship recounted by Jaṭāyu.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+जटायुषमिति । सन्नतो हेतुमाह पितुर्हीति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जटायुषमिति । जटायुषं प्रतिपूज्य परिष्वज्य च राघवः संनतः प्रसृतो ऽभवत्,  
+जटायुषा संकथितं पितुः सखित्वं तु पुनः पुनः शुश्राव च
 </details>
 </details>
 
@@ -2026,6 +2841,38 @@ mighty bird and Lakshmana, as though to incinerate enemies, like fire that burns
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having entrusted Sītā Maithilī (_sa tatra sītāṃ paridāya maithilīm_) to him there, together with that bird of exceeding might (_sahaiva tenātibalena pakṣiṇā_) and accompanied by Lakṣmaṇa, he proceeded to that Pañcavaṭī, eager to consume his foes as fire consumes moths (_ripūn didhakṣan śalabhān ivānalaḥ_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सीतां तत्र परिदाय रक्षणाय जटायुवशां कृत्वेत्यर्थः । "यमाय त्वा परिददाम्यसौ वन्तकाय त्वा परिददाम्यसौ" इत्यादौ तथा प्रयोगात् । ज्वलभानिवानल इत्यनेन लीलया विरोधुन्मूलनाभिप्रायोऽवगम्यते ।  
+सीतां परिदाय परिवार्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स तत्र सीतां परिदाय मैथिलीं सहैव तेनातिबलेन पक्षिणा ।
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमदारण्यकाण्डे चतुर्दशः  
+सर्गः ॥ १४ ॥
+
+सीतां तत्र परिदाय रक्षणाय जटायुवशां कृत्वेत्यर्थः । "यमाय त्वा  
+परिददाम्यसावन्तकाय त्वा परिददाम्यसौ" इत्यादौ तथा प्रयोगात् । शलभानिवानल  
+इत्यनेन लीलया विरोध्युन्मूलनाभिप्रायो ऽवगम्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्वयि याते, आश्रमान्मृगयाप्रयोजनायेति शेषः ॥ ३।१४।३३,३४ ॥
+
+सीतां परिदाय परिवार्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स राघवः मैथिलीं सीतां परिधाय जटायुषः परिपाल्यत्वेन स्वीकृत्य  
+अतिबलेन पक्षिणा तेन जटायुषनापव सह रिपून् अनलः वह्निः शलभान् सपतङ्गानिव  
+दिधक्षन् तां प्रसिद्धां पञ्चवटीं जगाम । ऽदिधक्षन् शलभानिवानलःऽ इति पाठः
 </details>
 </details>
 

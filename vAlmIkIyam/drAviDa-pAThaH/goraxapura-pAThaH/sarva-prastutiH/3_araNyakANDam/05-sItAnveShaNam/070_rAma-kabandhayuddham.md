@@ -40,6 +40,27 @@ Taunted by the hungry Kabandha while pinned in the noose of his arms, Lakṣma�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Kabandha saw each chieftain stand 
+Imprisoned by his mighty hand,
+
+Which like a snare around him pressed 
+And thus the royal pair addressed:
+
+'Why, warriors, are your glances bent 
+On me whom hungry pangs torment?
+
+Why stand with wildered senses? Fate 
+Has brought you now my maw to sate.'
+
+When Lakshman heard, a while appalled, 
+His ancient courage he recalled,
+
+And to his brother by his side 
+With seasonable counsel cried:
+</details>
+
 <details><summary>मूलम्</summary>
 
 तौ तु तत्र स्थितौ दृष्ट्वा भ्रातरौ रामलक्ष्मणौ ।  
@@ -82,6 +103,18 @@ arms of the demon, and who are enduring within it, Kabandha said this sentence t
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seeing those two brothers Rāma and Lakṣmaṇa standing there encircled by the noose of his arms (_bāhu-pāśa-parikṣiptau_), Kabandha spoke these words:
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तौ तु तत्रेत्यादि । बाहुपाशपरिक्षिप्तौ बाहुपाशावृतौ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामस्वास्थ्यं संवर्ण्य कबन्धवृत्तान्तं वर्णयन्नाह--तावित्यादिभिः । तत्र  
+स्वस्य समीपे स्थितौ बाहुपाशपरिक्षिप्तौ स्वबाहुरूपपाशे बद्धौ रामलक्ष्मणौ  
+दृष्ट्वा कबन्धो ऽब्रवीत्
 </details>
 </details>
 
@@ -137,6 +170,31 @@ are the godsend gobs of mine, and hence now you are almost dead..." So said Kaba
 
 “Why do you two stand [idle] (_tiṣṭhataḥ kiṃ nu_), O bulls among Kṣatriyas (_kṣatriyarṣabhau_), on beholding me tormented by hunger (_kṣudhārtam_), when, bereft of your senses (_hata-cetanau_), you have been ordained by destiny (_daivena saṃdiṣṭau_) to serve as my food (_āhārārtham_)?”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तिष्ठत इति । क्षुधार्तं मां दृष्ट्वा भीतौ किंनु तिष्ठतः नातिभारोऽस्ति न प्रयाससाध्य इत्यर्थः । कुतः ? शूराश्चेति । स महाबाहुरित्यारभ्य तत्र मां राम राज्यस्थ इत्यन्तस्य वास्तवार्थोऽयमर्थः-स कबन्धस्तौ जग्राह । यद्यपि तथापि तौ विवशं विव इति निपातौ पादपूरणार्थौ । शं सुखं प्रातौ । यद्वा विवशं वेः पक्षिणः गरुत्मतः वशां प्रातौ गरुडारूढाविमर्थः । तौ स जग्राहेति पूर्वेण सम्बन्धः । तत्र लक्ष्मणस्य मनुष्यनाटयं दर्शयति-तत्रेति । तु इवार्थे । अभिविक्ष्यथ इव । तदनुरूपवचनान्याह-पश्य मामित्यारभ्य तत्र मां रामेत्यन्तेन । काविति । क्षुधार्तस्य भक्षाविव मांसयं प्रति सबाणचापखड्गौ यदा सम्प्राप्तौ तदा मम जीवितं दुर्लभमिति सम्बन्धः । तस्येति । परिशुष्यता मुखेनोपलक्षितस्य कबन्धस्य वचनं श्रुत्वेति सम्बन्धः । कृच्छ्रात्कृच्छ्रतरमित्यादेः वास्तवार्थस्तु दारुणं कृच्छ्रतरं प्राप्यापि तां प्रियामप्राप्य जीवितान्ताय व्यसनं प्रातमित्यादिलोकरीतिमनुसृत्य सीतादर्शन व्याजेनेक्तिः ।  
+क्षुधार्तस्य मम देवेन आहारार्थं सन्दिष्टो अतः किंनु तिष्ठत इति तावब्रवीदिति पूर्वेण सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तिष्ठत इति । क्षुधार्तं मां दृष्ट्वा भीतौ किन्नु तिष्ठतः व्यर्थमेव न तु  
+जीवितापत्परिहार इत्यर्थः । यतो गतचेतसौ युवां मे दैवेनाहारार्थं सन्दिष्टौ
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+क्षुधार्तस्य मम दैवेन आहारार्थं सन्दिष्टौ अतः किन्नु तिष्ठत इति तावब्रवीदिति पूर्वेण सम्बन्धः । वस्तुतस्तु तिष्ठत इति । हे क्षत्रियर्षभौ युवां दैवेन आहारार्थं सिन्दिष्टौ किम्, ममेति शेषः । गतचेतसौ किं तादृशौ न भवतः । अतः क्षुधार्तं मां दृष्ट्वा किं तिष्ठतः गच्छतमिति शेषः । इत्यब्रवीदिति पूर्वेण सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--तिष्ठत इति । क्षुधार्तं पीडितं मां दृष्ट्वा दैवेन  
+आहारार्थं संदिष्टौ अत एव हतचेतनौ क्षत्रियर्षभौ युवां किं किमर्थं  
+तिष्ठतः, मदास्ये प्रविशतामिति तात्पर्यं, तेन जीवनाशा न कर्तव्येति  
+ध्वनितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -146,6 +204,12 @@ are the godsend gobs of mine, and hence now you are almost dead..." So said Kaba
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'This vilest of the giant race 
+Will draw us to his side apace.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -190,6 +254,18 @@ expedient and advisable words to Rama on hearing that demon's word. [3-70-3]
 
 Hearing those words, Lakṣmaṇa, though stricken with distress (_ārti-samāpannaḥ_), resolved upon valour (_vikrame kṛta-niścayaḥ_) and spoke words that were timely (_prāpta-kālam_) and salutary (_hitam_):
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदिति । उवाच राममिति शेषः । प्राप्तकालं युक्तम् । विकरमे कृतलक्षणः आहितलक्षणः, पराक्रमसम्पन्न इति यावत् । "गुणैः प्रतीते तु कृतलक्षणौ" इत्यमरः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । आर्तिसमापन्नो लक्ष्मणः तत् कबन्धोच्चारितं वाक्यं श्रुत्वा  
+विक्रमे पराक्रमप्रकटने कृतनिश्चयः सन् प्राप्तः कालः समयो यस्य तत् हितं  
+वाक्यमुवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -199,6 +275,15 @@ Hearing those words, Lakṣmaṇa, though stricken with distress (_ārti-samāpa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Come, rouse thee; let the vengeful sword 
+Smite off his arms, my honoured lord.
+
+This awful giant, vast of size, 
+On his huge strength of arm relies,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -247,6 +332,25 @@ therefore, we will have to swiftly hack off his lengthy arms at his shoulder lev
 
 “Before (_purā_) this vilest of _rākṣasas_ (_rākṣasādhamaḥ_) swiftly snatches up (_tūrṇam ādatte_) both you and me, let us quickly sever (_āśu chindāvahe_) his two massive arms (_bāhū gurū_) with our swords (_asibhyām_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+त्वां चेति । पुरा आदत्ते आदास्यतीत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्वामिति । पुरा आदत्ते आदास्यतीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--त्वामिति । हे राम पुरापूर्वं  
+मत्कर्तृकापराधानुत्पत्तावित्यर्थः, यतः राक्षसाधमः त्वां मां च आदत्ते  
+अगृह्णात् तस्मात् हेतोः अस्य गुरू महान्तौ बाहू असिभ्यां छिन्दावहे  
+शब्दमहिम्ना संबोध्य मध्याहृतं तेनानपराधिनं कथं हन्यामिति संभावना न  
+कार्येति ध्वनितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -256,6 +360,12 @@ therefore, we will have to swiftly hack off his lengthy arms at his shoulder lev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And o'er the world victorious, thus 
+With mighty force would slaughter us,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -303,6 +413,29 @@ this province, and he now wishes to end us... [3-70-5]
 
 “This terrifying, gigantic _rākṣasa_, whose prowess lies in his arms (_bhuja-vikramaḥ_), having utterly vanquished (_atijitaṃ kṛtvā_) the world, desires to slay us both here (_āvāṃ hantum ihecchati_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भीषण इति । भुजयोरेव विक्रमो यस्य स तथा । लोकं जनम् । अतिजितम् अत्यन्तजितम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भीषण इति । भुजयोरेव विक्रमो यस्य स तथा । लोकं जनम् । अतिजितम्  
+अत्यन्तजितम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भीषण इति । भुजविक्रमः भुजयोर्विक्रमो यस्य सः । भीषण इति पादपूरणार्थे अप्यर्थे चात्र हिशब्दौ । लोकमतिजितमत्यन्तपराजितं कृत्त्वा तद्वदावामपि हन्तुमिच्छति । अतोस्य बाहू छिन्दावहै इति पूर्वेण सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु ग्रहणमात्रेण कथमपराधः संभवतीत्यत आह--भीषण इति । भुजविक्रमः  
+भुजयोर्विक्रमो यस्य सो ऽयं राक्षसः लोकं सर्वजनमतिजितं पराजितमिव कृत्वा  
+इह अस्मिन्काले एव आवां हन्तुमिच्छति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -312,6 +445,18 @@ this province, and he now wishes to end us... [3-70-5]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But in cold blood to slay, O King. Discredit on the brave would bring,
+
+As when some victim in the rite 
+Shuns not the hand up raised to smite.'
+
+The monstrous fiend, to anger stirred,
+
+The converse of the brothers heard.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -371,6 +516,32 @@ but not this beastly demon who is aggressive and contemplating a regicide...'
 
 “For a ruler of the earth (_jagatī-pateḥ_), O king, the slaying of creatures incapable of resistance (_niśceṣṭānāṃ vadhaḥ_) is reviled (_kutsitaḥ_), like that of [wild] beasts brought into the midst of a sacrifice (_kratu-madhyopanītānāṃ paśūnām iva_), O Rāghava!”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भुजच्छेदनमात्रं कर्तव्यं न तु मारणमित्याह-निश्चेष्टानामिति । निश्चेष्टानां प्रतीकाराशक्तानाम् । जगतीपतेः क्षत्रियस्य । क्रतुमध्योपनीतानां निश्चेष्टानामित्यस्मिन्नर्थे प्रयुक्तम् । "पर्यग्निकृतानारण्यानुत्सृजन्त्यहिंसायै" इत्युक्तरीत्या अश्वमेधकृतावुप नीतानामारण्यपशूनां वधः कुत्सित एव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भुजच्छेदनमात्रं कर्तव्यं न तु मारणमित्याह निश्चेष्टानामिति ।  
+निश्चेष्टानां प्रतीकाराशक्तानाम् । जगतीपतेः क्षत्ित्रयस्य ।  
+क्रतुमध्योपनीतानां निश्चेष्टानामित्यस्मिन्नर्थे प्रयुक्तम् ।  
+"पर्यग्निकृतानारण्यानुत्सृजन्त्यहिंसायै" इत्युक्तरीत्या  
+अश्वमेधक्रतावुपनीतानामारण्यपशूनां वधः कुत्सित एव
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अस्य हननमेव युक्तमित्याकांक्षायामाह निश्चेष्टानामिति । निश्चेष्टानाम् अकृतविक्रमाणां वधः कुत्सितः अयुक्त इत्यर्थः । क्रतुमध्योपनीतानां क्रतुमध्यादन्यत्र नीतानां, क्रतुबाह्यानाम्, क्रत्वनङ्गभूतानामिति यावत् । वध इवेति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु शस्त्रादिविहीनो ऽयं कथं मया हन्तव्य इत्यत आह--निश्चेष्टानामिति ।  
+क्रतुमध्योपनीतानां पशूनामिव निश्चेष्टानां वधव्यापाररहितानामेव वधः  
+जगतीपतेः राज्ञः कुत्सितो निन्दितः एतेनायं हन्तव्य एवेति सूचितम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -388,6 +559,13 @@ As Kabandha opens his cavernous mouth to devour them, Rāma and Lakṣmaṇa swi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His horrid mouth he opened wide
+
+And drew the princes to his side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -435,6 +613,22 @@ mouth he started to wolf down both of them. [3-70-7]
 
 Hearing that conversation (_saṃjalpitam_) of theirs, the enraged _rākṣasa_, opening wide his fierce mouth (_vidāryāsyaṃ raudram_), began to devour (_bhakṣayitum ārabhat_) them both.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तयोरेतत् सञ्जल्पितं श्रुत्वा भक्ष
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एतदिति । तयोरेतज्जल्पनं श्रुत्वेति सम्बन्धः । भक्षयितुमारभत्, हस्ताभ्यामाकृष्टवानित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतदिति । तयोः रामलक्ष्मणयोः एतत् संजल्पितं कथितं श्रुत्वा राक्षसः  
+रौद्रमास्यं मुखं विदार्य व्यादाय तौ भक्षयितुमारभत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -444,6 +638,16 @@ Hearing that conversation (_saṃjalpitam_) of theirs, the enraged _rākṣasa_,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They, skilled due time and place to note
+
+Unsheathed their glittering sword and smote, 
+Till fiom the giant's shoulders they
+
+Had hewn the mighty arms away.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -499,6 +703,29 @@ circumspectly.
 
 Then those two Rāghavas, knowers of place and time (_deśa-kāla-jñau_), filled with high spirits (_susaṃhṛṣṭau_), severed (_acchindantām_) his two arms from the region of his shoulders (_aṃsa-deśataḥ_) with their swords alone (_khaḍgābhyām eva_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+व्यर्थमेव न तु जीवितापत्परिहार इत्यर्थः । यतो गतचेतसौ युवां मे दैवेनाहारार्थं सन्दिष्टौ ।  
+सुसंहृष्टौ कदलीकाण्डवत् सुखच्छेदनादिति भावः ।  
+तत इति । सुसंविग्नौ भीतौ, वस्तुतस्तु सुसंविग्नौ कम्पयुक्तौ भुजौ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुसंहृष्टौ कदलीकाण्डवत् सुखच्छेदनादिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । सुसंविग्रौ भीतौ, वस्तुतस्तु सुसंविग्रौ कम्पयुक्तौ भुजौ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः राक्षसकर्तृकव्यापारानन्तरं देशकालज्ञौ रामलक्ष्मणौ तस्य  
+रक्षसो बाहू असंदेशयोः अच्छिन्दताम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -508,6 +735,14 @@ Then those two Rāghavas, knowers of place and time (_deśa-kāla-jñau_), fille
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His trenchant falchion Ráma plied
+
+And smote him on the better side, 
+While valiant Lakshman on the left
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -551,6 +786,30 @@ his part hewed down the left arm that speedily. [3-70-9]
 
 Then the dexterous (_dakṣiṇaḥ_) Rāma swiftly (_vegena_) severed his right arm (_dakṣiṇaṃ bāhum_) cleanly without impediment (_asaktam_) with his sword, while the heroic Lakṣmaṇa [severed] his left (_savyam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दक्षिणः समर्थः । असक्तम् अप्रतिबन्धं यथा भवति तथा । रामस्य दक्षिणपार्श्वं गमनं लक्ष्मणस्य, अत उभयोर्दक्षिण सव्यपार्श्वप्राप्तिः ।  
+दक्षिणः समर्थः । असक्तमप्रतिबन्धं यथा तथा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दक्षिणः समर्थः । असक्तम् अप्रतिबन्धं यथा भवति तथा । रामस्य  
+दक्षिणपार्श्वे गमनं लक्ष्मणस्य, अत उभयोर्दक्षिणसव्यपार्श्वप्राप्तिः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दक्षिणः समर्थः । असक्तमप्रतिबन्धं यथा तथा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रकारमाह--दक्षिण इति । दक्षिणो दक्षिणपार्श्वस्थो रामः दक्षिणं बाहुम्  
+असक्तम् आस्थारहितं यथा भवति तथा चिच्छेद लक्ष्मणस्तु सव्यं वामं चिच्छेद  
+दक्षिणशब्दः कुशलार्थको वा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -560,6 +819,17 @@ Then the dexterous (_dakṣiṇaḥ_) Rāma swiftly (_vegena_) severed his right
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The arm that held him prisoned cleft, 
+Then to the earth dismembered fell
+
+The monster with a hideous yell, 
+And like a cloud's his deep roar went
+
+Through earth and air and firmament.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -604,6 +874,12 @@ the ten points of horizon with a cacophonous voice, like a black-thunderous-clou
 
 With his arms severed (_chinna-bāhuḥ_), that long-armed monster fell (_papāta_) with a mighty roar (_mahā-svanaḥ_), making the sky, the earth (_gāṃ ca_), and the quarters resound (_nādayan_) like a thundercloud (_jalado yathā_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । छिन्नौ बाहू यस्य सः अत एव महास्वनः स राक्षसः खादि नादयन् जलदो  
+महामेघ इव पपात
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -613,6 +889,14 @@ With his arms severed (_chinna-bāhuḥ_), that long-armed monster fell (_papāt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then as the giant's blood flowed fast,
+
+On his cleft limbs his eye he cast, 
+And called upon the princely pair
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -658,6 +942,25 @@ asked those two bold ones thus as, "who are you..." [3-70-11]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seeing his two arms severed (_nikṛttau bhujau_) and bathed in torrents of blood (_śoṇitaugha-pariplutaḥ_), the humbled (_dīnaḥ_) Dānava asked those two heroes, “Who are you two (_kau yuvām_)?”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निकृत्ताविति । पूर्वमदत्तोत्तरत्वात् पुनः प्रश्नः ।  
+स इति । को युवामिति पप्रच्छ । पूर्वमप्रातोत्तरत्वात्पुनः प्रश्नः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स इति । कौ युवामिति पप्रच्छ । पूर्वमप्राप्तोत्तरत्वात्पुनः प्रश्नः ॥ ३।७०।११,१२ ॥
+
+इक्ष्वाकुदायादः दशरथपुत्रः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । शोणितौघपरिप्लुतः रुधिरसमूहव्याप्तः स दानवः निकृत्तौ छिन्नौ भुजौ  
+स्वबाहू दृष्ट्वा युवां कौ इति वीरौ रामलक्ष्मणौ पप्रच्छ
 </details>
 </details>
 
@@ -716,6 +1019,22 @@ him about Rama of Kakutstha, an unremitting dynasty. [3-70-12]
 
 As he spoke thus (_iti tasya bruvāṇasya_), the mighty Lakṣmaṇa, endowed with auspicious marks (_śubha-lakṣaṇaḥ_), made known (_śaśaṃsa_) Kākutstha to that Kabandha:
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+इतीति । क्रियाभेदात् पुनस्तच्छन्दः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति तस्य ब्रुवाणस्य लक्ष्मणः शुभलक्षणः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । इत्येवंप्रकारेण ब्रुवाणस्य कबन्धस्य समीपे तस्य रामस्य प्रेरितो  
+लक्ष्मणः काकुत्स्थं रामं शशंस
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -725,6 +1044,21 @@ As he spoke thus (_iti tasya bruvāṇasya_), the mighty Lakṣmaṇa, endowed w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Their names and lineage to declare. Him then the noble Lakshman, blest
+
+With fortune's favouring marks, addressed, 
+And told the fiend his brother's name
+
+And the high blood of which he came: 
+'Ikshváku's heir here Ráma stands,
+
+Illustrious through a hundred lands. I, younger brother of the heir,
+
+O fiend, the name of Lakshman bear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -771,6 +1105,19 @@ younger brother, Lakshmana, by my name... [3-70-13]
 
 “This is the heir of the Ikṣvākus (_ikṣvāku-dāyādaḥ_), renowned among men (_janaiḥ śrutaḥ_) by the name of Rāma; and know me to be his younger brother (_avarajaṃ bhrātaram_), Lakṣmaṇa.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+इक्ष्वाकु दायादः दशरथपुत्रः । "दायादो सुतबान्धवौ" इत्यमरः ।  
+इक्ष्वाकु दायादः दशरथपुत्रः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तच्छंसनप्रकारमाह--अयमित्यादिभिः । इक्ष्वाकुदायादः दशरथपुत्र इत्यर्थः,  
+रामो नाम जनैः श्रुतः प्रख्यातः अयं तस्यैव अवरजमनुजं लक्ष्मणं मां विद्धि  
+जानीहि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -782,6 +1129,20 @@ younger brother, Lakshmana, by my name... [3-70-13]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His mother stole his realm away
+
+And drove him forth in woods to stray. Thus through the mighty forest he
+
+Roamed with his royal wife and me. While glorious as a God he made
+
+His dwelling in the greenwood shade, 
+Some giant stole away his dame,
+
+And seeking her we hither came. But tell me who thou art, and why
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -850,6 +1211,27 @@ and wishing to retrieve her we came here... [3-70-15]
 
 **15:** “While this hero of divine majesty (_deva-prabhāvasya_) was dwelling in the solitary forest (_vijane vane_), his wife was carried off by a _rākṣasa_ (_rakṣasāpahṛtā bhāryā_); seeking her (_yām icchantau_), we two have come here (_ihāgatau_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+इच्छन्तौ अन्वेषमाणावित्यर्थः ।  
+यामिच्छन्तौ यामन्वेषयन्तौ ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यामिच्छन्तौ यामन्वेषयन्तौ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नन्विह किमर्थमागतौ इत्यत आह--मात्रेति । राज्ये राज्याभिषेके मात्रा  
+प्रतिहते केनचिद्धेतुना प्रतिषिद्धे सति रामो वनं प्रव्राजितः अत एव मया  
+भार्यया च सह एष रामः महद्वनं चरति अटति
+
+अस्येति । ननु भार्या क्वास्तीत्यत आह--अस्येति । यामिच्छन्तौ इहागतौ  
+आवामिति शेषः, सा वने वसतो ऽस्य रामस्य भार्या रक्षसा ऽपहृता
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -867,6 +1249,13 @@ Questioned in turn by Lakṣmaṇa about his headless, broken-shanked form, Kaba
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With headless trunk that towered so high. With flaming face beneath thy chest,
+
+Thou liest crushed in wild unrest.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -911,6 +1300,29 @@ asked the demon thus. [3-70-16]
 
 “But who are you (_tvaṃ tu ko vā_), and wherefore (_kim-arthaṃ vā_) do you writhe about (_viceṣṭase_) in the forest with shattered shanks (_bhagna-jaṅghaḥ_), resembling a headless trunk (_kabandha-sadṛśaḥ_) with a blazing mouth upon your chest (_āsyenorasi dīptena_)?”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+त्वं त्विति । विवेष्टसे लुठसीति यावत् ।  
+विचेष्टसे चेष्टमान
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्वं त्विति । विवेष्टसे लुठसीति यावत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विचेष्टसे चेष्टमानस्तिष्ठसि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आत्मानमवबोध्य तं ज्ञातुकामः पृच्छति--त्वमिति । कबन्धसदृशः छिन्नशिरा इव  
+उरसि दीप्तेन प्रकाशमानेन आस्येन उपलक्षितः भग्नजङ्घस्त्वं को वा किमर्थं  
+वा विचेष्टसे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -920,6 +1332,14 @@ asked the demon thus. [3-70-16]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He heard the words that Lakshman spoke,
+
+And memory in his breast awoke, 
+Recalling Indra's words to mind
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -962,6 +1382,17 @@ and he said these words in reply. [3-70-17]
 
 Thus addressed by Lakṣmaṇa, Kabandha, delighted (_prītaḥ_) as he recalled those words of Indra (_tad indra-vacanaṃ smaran_), spoke these words in reply (_uttaraṃ vacaḥ_):
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमुक्त इति । इन्द्रवचनं श्रीरामेण तव बाहुच्छेदने कृते तव मोक्षो भविष्यतीत्येवंरूपं वचनं स्मरन्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । लक्ष्मणेन एवमुत्तमं वच उक्तः अत एव प्रीतः कबन्धः तत्पूर्वोक्तम्  
+इन्द्रवचनं स्मरन्सन् वचनमुवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -971,6 +1402,19 @@ Thus addressed by Lakṣmaṇa, Kabandha, delighted (_prītaḥ_) as he recalled
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He spoke in gentle tones and kind: 
+'O welcome best of men, are ye
+
+Whom, blest by fate, this day I see. A blessing on each trenchant blade
+
+That low on earth these arms has laid! Thou, lord of men, incline thine ear
+
+The story of my woe to hear, 
+While I the rebel pride declare
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1024,6 +1468,18 @@ ca* Now those shackles of mortality are severed and he is ready for immortality.
 
 “Welcome to you two (_svāgataṃ vām_), O tigers among men (_nara-vyāghrau_)! By good fortune (_diṣṭyā_) do I behold you both, and by good fortune have these two binding arms (_bāhu-bandhanau_) of mine been severed (_nikṛttau_) by you two!
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+बाहुबन्धनौ बाहुपाशौ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वागतमिति । हे नरव्याघ्रौ वां युवयोः स्वागतं शोभनमागमनम् अत एव वां  
+युवां दिष्ट्या भाग्यातिशयेन अहं पश्यामि दिष्ट्यैव इमौ बाहुबन्धनौ  
+बन्धनरूपौ बाहू युवाभ्यां निकृत्तौ छिन्नौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1033,6 +1489,11 @@ ca* Now those shackles of mortality are severed and he is ready for immortality.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Which doomed me to the form I wear.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1086,6 +1547,36 @@ that you may listen while I narrate it to you. [3-70-19]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And how (_yathā_) this deformed shape of mine (_virūpaṃ me rūpam_) was incurred through my own insolence (_avinayāt_), hear that (_tan me śṛṇu_), O tiger among men, as I relate it to you in truth (_tattvataḥ śaṃsatas tava_)!”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यितुमारभत्, हस्ताभ्यामाकृष्टवानित्यर्थः ।  
+तयोरेतज्जल्पनं श्रुत्वेति सम्बन्धः । भक्षयितुमारभत, हस्ताभ्यामाकृष्टवानित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमदारण्यकाण्डे सप्ततितमः  
+सर्गः ॥ ७० ॥
+
+विरूपं विषमरूपं यथा येन प्रकारेण प्राप्तं तत्कारणं तत्त्वतस्तव शंसतो मे  
+सकाशाच्छृणु । अस्मिन् सर्गे अष्टादश श्लोकाः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायामारण्यकाण्डव्याख्यायां सप्ततितमः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विरूपमिति । विरूपं विकृतः रूपः आकारो यस्य तत् रूपं स्वरूपं यत् यस्मात्  
+अविनयात् यथा यथावत् मे मम प्राप्तं तत्तवाग्रे तत्त्वतः शंसतः मे मत्तः  
+श्रृणु
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावारण्यकाण्डे सप्ततितमः  
+सर्गः
 </details>
 </details>
 

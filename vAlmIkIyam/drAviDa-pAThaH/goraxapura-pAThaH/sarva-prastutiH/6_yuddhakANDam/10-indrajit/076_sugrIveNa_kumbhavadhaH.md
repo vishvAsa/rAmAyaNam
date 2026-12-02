@@ -81,6 +81,16 @@ Angada, who was eager to fight, attacked the valiant Kampana.
 
 When that tumultuous battle (_saṃkule tasmin_), dreadful and destructive of heroic warriors (_ghore vīrajanakṣaye_), had commenced (_pravṛtte_), Aṅgada, eager for combat (_raṇotsukaḥ_), encountered the heroic Kampana (_kampanaṃ vīram āsasāda_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निशाचरास्तेषां कपीनां प्रवराञ्जघ्नुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ कुम्भवधः षट्सप्ततितमे – प्रवृत्त इत्यादि ॥ संकुले निरन्तरे ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -128,6 +138,11 @@ anticipation. Violently hit by him, Angada was reeled.
 
 Challenging Aṅgada (_āhūya so &#x27;ṅgadam_), Kampana in wrath swiftly struck him first with his mace (_tāḍayāmāsa vegitaḥ gadayā pūrvam_); and severely smitten (_bhṛśāhataḥ_), he reeled (_sa cacāla_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आहूय स्पर्धयित्वा । ह्नेन् स्पर्धायां शब्दे च इति धातोर्ल्यप् । वेगितः संजातवेगः । तारकादित्वादितच् । सः अङ्गदः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -173,6 +188,16 @@ that stroke, Kampana fell down on the ground.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Regaining his senses (_sa saṃjñāṃ prāpya_), that splendid prince hurled the peak of a mountain (_cikṣepa śikharaṃ gireḥ_); and crushed by that blow (_arditaś ca prahāreṇa_), Kampana fell dead upon the earth (_patito bhuvi_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+७५ ॥ अथ कम्पनादीनामङ्गदादिभिर्युद्धम् - प्रवृत्ते इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चिक्षेप कम्पनोरसीति शेषः ॥ ३ ॥
 </details>
 </details>
 
@@ -223,6 +248,16 @@ Angada quickly in a chariot.
 
 Then, seeing Kampana slain in battle (_kampanaṃ dṛṣṭvā hataṃ raṇe_), Śoṇitākṣa swiftly rushed upon Aṅgada there in his chariot (_rathenābhyapatat kṣipram_), as though fearless (_abhītavat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३ ॥ अभीतवदभीताईम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कम्पनं इतमि- त्यन्वयः । तत्र कम्पनयुद्धस्थाने । अभीतवत् । अभीतमिति क्रियाविशेषणम् ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -253,6 +288,11 @@ Then, seeing Kampana slain in battle (_kampanaṃ dṛṣṭvā hataṃ raṇe_)
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Impelled by speed (_vegitaḥ_), he then pierced Aṅgada with whetted arrows (_niśitair bāṇair vivyādha_)—sharp, body-rending (_śarīradāraṇais tīkṣṇaiḥ_), and resembling the fire of universal doom in form (_kālāgnisamavigrahaiḥ_)—
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कालाग्निसमविग्रहैः कालाग्नितुल्याकारैरित्यर्थः ॥ ५ ॥
 </details>
 </details>
 
@@ -341,6 +381,16 @@ terrific bow, chariot and darts with his might.
 
 **7:** Though his limbs were pierced (_pratividdhāṅgaḥ_), the mighty and valorous son of Vālin, Aṅgada, violently crushed (_mamarda tarasā_) that formidable bow, chariot, and arrows (_dhanur ugraṃ rathaṃ bāṇān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+५ ॥ क्षुरः क्षुराग्रः शरः । क्षुरप्रोऽर्धचन्द्राकृतिः । नाराचः सर्वायसः । वत्स दन्तस्तदाकारः । शिलीमुखः कङ्कषत्रसदृशः । कर्णी पार्श्वद्वयस्थितकर्णाकारावयवः । शल्यभूयस्त्वादीर्घफलको बाणः शल्यः । विपाठः करवीराग्रसदृश इति तीर्थादयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्षुरेत्यादि । क्षुरः नापितशस्त्राकारमुखः क्षुरप्रः अर्धचन्द्राकृतिः । नाराचः शल्यकः । वत्सदन्तैः वत्सदन्ताकारमुखैः । शिलीमुखैः कङ्कपत्राकारमुखैः । उभयपार्श्वकृतकर्णः कर्णी । अर्धनाराचः शल्यः । विपाठः करवीरपत्राग्रसदृशः ॥ ६–७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -389,6 +439,11 @@ jumped down (from his chariot) unhesitatingly.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon Śoṇitākṣa swiftly seized a sword and shield (_asicarma samādade_), and filled with wrath, that swift warrior leaped up (_utpapāta tadā kruddhaḥ_) without hesitation (_avicārayan_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+असिश्चर्म चेत्यसिचर्म । एकवद्भावः । उत्पपात । रथादिति शेषः ॥ ८ ॥
 </details>
 </details>
 
@@ -442,6 +497,16 @@ the sword, the strong Angada made a lion's roar.
 
 Leaping up even more swiftly (_kṣiprataram āplutya_) and seizing hold of him (_taṃ parāmṛśya_), the mighty Aṅgada wrenched that sword away with his hand (_kareṇa tasya taṃ khaḍgaṃ samācchidya_) and roared aloud (_nanāda ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+८ ॥ परामृश्य धृत्वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परामृश्य प्रगृह्य ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -493,6 +558,16 @@ cut him from left to right diagonally.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Aṅgada struck that sword down upon his shoulder-blade (_tasyāṃsaphalake khaḍgaṃ nijaghāna_), and the elephant among monkeys (_kapikuñjaraḥ_) gashed him diagonally like a sacred thread (_yajñopavītavac cainaṃ ciccheda_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+९ ॥ अंसरूपे फलके यज्ञोपवीतवदेनं शोणिताक्षं चिच्छेद । तावतापि न परावृत्तो नापि मृतः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चिच्छेद । छिन्नस्तु न मृतः ॥ १० ॥
 </details>
 </details>
 
@@ -546,6 +621,11 @@ other surviving enemies in the battle-front.
 
 Grasping that great sword (_taṃ pragṛhya mahākhaḍgam_) and roaring again and again (_vinadya ca punaḥ punaḥ_), the son of Vālin charged against other foes (_abhidudrāva parān arīn_) at the forefront of the battle (_raṇaśīrṣe_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१० ॥ तं महाखड्गं शोणिताक्षीयम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -591,6 +671,11 @@ other surviving enemies in the battle-front.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Accompanied by Prajaṅgha (_prajaṅghasahitaḥ_), the heroic and mighty Yūpākṣa then advanced in wrath upon his chariot (_rathenābhiyayau kruddhaḥ_) against the mighty son of Vālin (_vāliputraṃ mahābalam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अपरान् प्रजङ्घादीन् ॥ ११ ॥
 </details>
 </details>
 
@@ -648,6 +733,16 @@ an iron mace and rushed quickly towards the same Angada.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Recovering his breath (_samāśvasya_) and seizing an iron mace (_āyasīṃ tu gadāṃ gṛhya_), that heroic Śoṇitākṣa, decked with golden armlets (_kanakāṅgadaḥ_), rushed right back at him (_tam evānupapāta ha_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१२ ॥ कनकाङ्गद इति शोणिताक्षाविशेषणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तमेव अङ्गदमेव ॥ १२–१४ ॥
 </details>
 </details>
 
@@ -741,6 +836,11 @@ shone like a full moon between the two asterisms known as Vishakhas.
 
 Standing between those two, Śoṇitākṣa and Prajaṅgha (_tayor madhye śoṇitākṣaprajaṅghayoḥ_), that foremost of monkeys (_kapiśreṣṭhaḥ_) shone like the full moon stationed between the two stars of Viśākhā (_viśākhayor madhyagataḥ pūrṇacandra ivābabhau_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तयोरिति । यूपाक्षस्य दूरस्थत्वादनुक्तिः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -793,6 +893,16 @@ intent to exhibit each of their own martial skill.
 
 Guarding Aṅgada (_aṅgadaṃ parirakṣantau_), Mainda and Dvivida took their stand near him (_tasya tasthatur abhyāśe_), eager to witness each other&#x27;s martial prowess (_parasparadidṛkṣayā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१५ ॥ परस्परदिदृक्षया युद्धावसरदिदृक्षया, स्वानुरूपप्रतिमटराक्षसजिज्ञासया वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परिरक्षन्तौ । मातुलत्वादिति भावः । परस्परदिदृक्षया । स्वानुरूपप्रतिभटराक्षसजिज्ञास -येत्यर्थः ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -838,6 +948,16 @@ wielding swords, arrows and maces, towards the monkeys.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Of colossal stature and mighty strength (_mahākāyāḥ mahābalāḥ_), the Rākṣasas, bracing themselves in counter-effort (_pratiyattāḥ_) and bearing swords, arrows, and maces (_asibāṇagadādharāḥ_), rushed upon the Vānaras in fury (_abhipetur vānarān roṣāt_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१६ ॥ प्रतियत्ताः सावधानाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रतियत्ताः प्रतियत्नवन्तः । गुणाधानं प्रतियत्नः । आरोपितवीर्या इत्यर्थः ॥ १७-१९ ॥
 </details>
 </details>
 
@@ -891,6 +1011,11 @@ who encountered the three excellent demons.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Between those three Vānara lords (_trayāṇāṃ vānarendrāṇām_) and the three bulls among Rākṣasas (_tribhī rākṣasapuṃgavaiḥ_) locked in combat (_saṃsaktānām_), there arose a great and hair-raising battle (_mahad yuddham abhavad romaharṣaṇam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१७ ॥ त्रयाणामङ्गदमैन्द-
 </details>
 </details>
 
@@ -1008,6 +1133,11 @@ The mighty Yupaksha chopped them off with a flood of arrows.
 
 In battle they hurled crags and trees against the chariots and horses (_rathān aśvān drumāñ śailān praticikṣipur āhave_); and the mighty Yūpākṣa severed them with showers of arrows (_śaraughaiḥ praticiccheda tān_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रथानश्वान् । प्रतीति शेषः ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1061,6 +1191,16 @@ hurled by Dvivida and Mainda with his mace in the midway itself.
 
 And the valorous and splendid Śoṇitākṣa (_śoṇitākṣaḥ pratāpavān_) shattered in mid-air with his mace (_babhañja gadayā madhye_) the trees uprooted and hurled by Dvivida and Mainda (_sṛṣṭān dvividamaindābhyāṃ drumān utpāṭya_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सृष्टान्निक्षिप्तान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उत्पाट्य सृष्टानित्यन्वयः ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1106,6 +1246,11 @@ rushed swiftly towards Angada.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Brandishing a broad sword that rent the vitals of foes (_udyamya vipulaṃ khaḍgaṃ paramarmavidāraṇam_), Prajaṅgha rushed swiftly (_abhidudrāva vegitaḥ_) at the son of Vālin (_vāliputrāya_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वालिपुत्राय वालिपुत्रं हन्तुं । क्रियार्थोपपदस्य च कर्मणि स्थानिनः इति चतुर्थी ॥ २२ ॥
 </details>
 </details>
 
@@ -1174,6 +1319,13 @@ the sword fell on the ground.
 
 **24:** And with his fist he struck his arm together with its sword (_bāhuṃ cāsya sanistriṃśam ājaghāna sa muṣṭinā_); and by the blow of Vālin&#x27;s son (_vāliputrasya ghātena_), that sword fell upon the ground (_sa papāta kṣitāv asiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वानरेन्द्रः अङ्गदः ॥ २३ ॥
+
+सनिस्त्रिंशं सखड्गम् ॥ २४ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1228,6 +1380,11 @@ mighty Prajangha tightened his thunderbolt like fist.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seeing that mace-like sword fallen upon the ground (_taṃ dṛṣṭvā patitaṃ bhūmau khaḍgaṃ musalasaṃnibham_), that warrior of mighty strength clenched his thunderbolt-like fist (_muṣṭiṃ saṃvartayāmāsa vajrakalpam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उत्पलसन्निभं । नीलोत्पलसमानकान्तिमित्यर्थः । महाबलः प्रजङ्घः ॥ २५ – ३२ ॥
 </details>
 </details>
 
@@ -1428,6 +1585,11 @@ and with a rage, forcibly caught hold of him.
 
 Beholding Yūpākṣa rushing forward (_tam āpatantaṃ samprekṣya_), the mighty Dvivida hastened (_tvaran_), struck him in fury upon the chest (_ājaghānorasi kruddhaḥ_), and seized him by force (_jagrāha ca balāt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जग्राह दधार ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1586,6 +1748,11 @@ palm.
 
 In the meantime (_etasminn antare_), the valorous Mainda came to Dvivida&#x27;s side (_dvividābhyāśam āgamat_) and struck Yūpākṣa upon the chest with his open palm (_tāḍayāmāsa talenorasi vīryavān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतस्मिन्नन्तरे शोणिताक्षताडिते द्विविदे । शोणिताक्षगदां गृह्णाने सतीत्यर्थः । भ्रातृसहायार्थं तत्समीपमागमत् । प्लवंगमाभ्यां मैन्दद्विविदाभ्याम् । आकर्ष आकर्षणम् । उत्पाटनमुत्थानम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1632,6 +1799,11 @@ and severely.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then those two swift warriors, Śoṇitākṣa and Yūpākṣa (_tau śoṇitākṣayūpākṣau_), engaged in a fierce mutual tugging and wrenching (_cakratuḥ samare tīvram ākarṣotpāṭanaṃ bhṛśam_) with the two monkeys (_plavaṃgābhyām_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्लवङ्गाभ्यां मैन्दद्विविदाभ्यां । आकर्षोत्पाटनं आकर्षणताडने । अन्योन्यमिति शेषः ॥ ३३ – ३६ ॥
 </details>
 </details>
 
@@ -1783,6 +1955,11 @@ battle.
 
 With its foremost champions slain (_hatapravīrā_), that distressed army of the Rākṣasa lord (_vyathitā rākṣasendracamūḥ_) then went facing straight toward the spot where the son of Kumbhakarṇa stood (_kumbhakarṇātmajo yataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुम्भकर्णात्मजो यतः । यत्र तत्रेत्यर्थः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1821,6 +1998,18 @@ Rallying the routed Rākṣasa host, Kumbha wields his bow like a second rainbow
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Kumbha reassured that army (_kumbhas tāṃ sāntvayac camūm_) as it came rushing toward him in haste (_āpatantīṃ ca vegena_), routed by the monkeys of mighty valor who had found their mark (_utkṛṣṭaṃ mahāvīryair labdhalakṣaiḥ plavaṃgamaiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सान्वयदसान्त्वयत् । उत्कृष्टं रक्षः कुम्भो लब्धलक्षैर्महावीर्यैस्तेजस्विभिर्वानरैर्निपातितमहावीरां चमूं दृष्ट्वा रणे सुदुष्करं कर्म चक्रे इति संबन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आपतन्तीमित्यर्धम् ॥ सान्त्वयत् असान्त्वयत् ॥ ३७ ॥
+
+अथेत्यादिसार्धश्लोक एकान्वयः ॥ लब्धलक्षैः अप्रतिद्वन्द्विभिः ॥ ३८-३९ ॥
 </details>
 </details>
 
@@ -1975,6 +2164,16 @@ carrying Indra on its back).
 
 Fitted with its arrow (_saśaram_), that supreme bow of his shone forth all the more (_tasya tac chuśubhe bhūyaḥ_), like a second rainbow (_dvitīyendradhanur yathā_) ablaze with lightning and the Airāvata bow (_vidyudairāvatārciṣmat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्य कुम्भस्य तत्सशरं धनर्विद्युदैरावतसंबन्धतोऽर्चिष्मद्भासमानं द्वितीयेन्द्रधनुर्यथापरमिन्द्रधनुरिव भूयः शुशुभे । विद्युच्छ्रस्थानीया । ऐरावतोऽभ्रमातङ्गस्तस्येन्द्रधनुषा संबन्धात् । ऽइन्द्रायुधं त्विन्द्रधनुस्तदेव ऋजु रोहितम्ऽ । ऐरावतं ऋजुदीर्घेन्द्रधनुस्तद्युक्तं च । स्वाभाविकमिन्द्रधनुरित्यर्थः । एतच्चोत्पातकाले भवतीत्यर्थ इति तीर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विद्युदैरावताभ्यां अर्चिष्मत् । ज्यास्थानीया विद्युत् । बाणस्थानीयमैरावतं । ऐरावतं नाम दीर्घेन्द्रधनुः । इन्द्रायुधंशक्रधनुस्तद्दीर्घमृजुरोहितं । ऐरावतं च इति वैजयन्ती एवंभूतं द्वितीय मिन्द्रधनुरिव स्थितं । ऐरावतादिसंयोग उत्पातकाले भवति । अभूतोपमावा ॥ ४० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2020,6 +2219,11 @@ discharged, he then struck Dvivida.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With a feathered arrow (_patriṇā_) of golden shaft-notch (_hāṭakapuṅkhena_), clothed in feathers (_patravāsasā_), drawn to the ear and loosed (_ākarṇakṛṣṭamuktena_), he then struck Dvivida (_jaghāna dvividaṃ tadā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हाटकं स्वर्णं । पत्रिणा बाणेन । पत्रवाससा वासः स्थानीयकङ्कपत्रेण ॥ ४१ ॥
 </details>
 </details>
 
@@ -2073,6 +2277,16 @@ Trikuta, was perturbed, with his feet swaying to and fro and fell down throbbing
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Suddenly smitten by that shaft (_sahasābhihatas tena_), with his steps faltering (_vipramuktapadaḥ_) and his body convulsing (_sphuran_), that foremost of monkeys, resembling Mount Trikūṭa (_trikūṭābhaḥ_), fell reeling to the ground (_nipapāta vihvalan_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विप्रमुक्तपदे विप्रमुक्तं प्रसा-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विप्रमुक्तपदः शिथिलपदविन्यासः । स्फुरन् चलन् । विह्वलः । विवशः सन् ॥ ४२-४७ ॥
 </details>
 </details>
 
@@ -2228,6 +2442,12 @@ a great splendour, struck it on the chest of Mainda the brother of Dvivida.
 
 Fitting another sharp-pointed shaft resembling a venomous serpent (_saṃdhāya cānyaṃ sumukhaṃ śaram āśīviṣopamam_), Kumbha of mighty splendor struck Dvivida&#x27;s elder brother upon the chest (_ājaghāna vakṣasi dvividāgrajam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्विविदानाम् । त्रिभिः शोणिताक्षप्रजङ्घयूपाक्षैः ।  
+२१ ॥ वालिपुत्रायोद्यम्य वालिपुत्रं हन्तुमुद्यम्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2276,6 +2496,11 @@ parts, he fell unconscious on the ground.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Struck in his vital organs by that blow of his (_tena prahāreṇa marmaṇy abhihatas tena_), Mainda, that leader of Vānara troops (_vānarayūthapaḥ_), fell unconscious upon the earth (_papāta bhuvi mūrcchitaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रसन्नैरूत्तेजितैः ।
 </details>
 </details>
 
@@ -2382,6 +2607,11 @@ Angada advancing towards him, as on would pierce an elephant with goads.
 
 As he rushed forward (_tam āpatantam_), Kumbha pierced him with five iron shafts (_vivyādha pañcabhir āyasaiḥ_) and with three other whetted arrows, as one pierces an elephant with lances (_mātaṃgam iva tomaraiḥ_); and the valorous Kumbha pierced Aṅgada with many arrows (_bahubhir bāṇaiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तोमरैः अङ्कुशैः ॥ ४८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2437,6 +2667,13 @@ with edges which were harsh and sharp.
 
 Though his limbs were pierced (_pratividdhāṅgaḥ_) by those gold-decked, whetted, and keen shafts of unblunted edge (_akuṇṭhadhārair niśitais tīkṣṇaiḥ kanakabhūṣaṇaiḥ_), Aṅgada, the son of Vālin, did not waver (_na kampate_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अकुण्ठधारैः अभग्नाग्रैः । निशितैः उत्कृष्टैः । तीक्ष्णैः अयोमयैः । तीक्ष्णं गरे मृधे लोहे इति रत्नमाला ॥ ४९ ॥
+
+न कम्पते नाकम्पत ॥ ५० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2484,6 +2721,11 @@ however not shaken. He showered a rain of rocks and trees on Kumbha's head.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 He rained down showers of crags and trees upon his head (_śilāpādapavarṣāṇi tasya mūrdhni vavarṣa ha_); and Kumbha severed all those [trees] (_sa praciccheda tān sarvān_) and split the crags as well (_bibheda ca punaḥ śilāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तान् वृक्षान् प्रचिच्छेद शिलाः बिभेदेयन्वयः ॥ ५१–५३ ॥
 </details>
 </details>
 
@@ -2627,6 +2869,16 @@ it with his hand and bending a little, Angada uprooted it from the ground.
 
 **54:** Pressing that branched trunk against his chest (_sampīḍyorasi saskandhaṃ_) and bracing it with his hand (_kareṇābhiniveśya ca_), he bent it down slightly and wrenched it up (_kiṃcid abhyavanamyainam unmamātha_) in that great battle.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सस्कन्धमेतं सालमुरसि निवेश्यैकेन करेण संपीड्य सूक्ष्मशाखां किंचिदवनम्योन्ममाथ निष्पत्रं कृतवान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संपीड्येति । एकहस्तस्य नेत्रपिधानव्यापृतत्वादेकहस्तेनोत्पाटनासम्भवादुरसि संपीडयेत्युक्तं । अभिनिवेश्य । अभिगृह्येत्यर्थः ॥ ५४–५९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2687,6 +2939,11 @@ Indra's banner and resembled Mount Mandara in size.
 
 While all the Rākṣasas looked on (_miṣatāṃ sarvarakṣasām_), he hurled with speed (_samutsṛjata vegena_) that tree, which resembled Indra&#x27;s festival standard (_indraketupratimam_) and Mount Mandara (_mandarasaṃnibham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समुत्सृजत समुदसृजत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2739,6 +2996,11 @@ splitting asunder the body. That Angada was very much perturbed and fell down, s
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Kumbha severed it with seven whetted, body-cleaving arrows (_sa ciccheda śitair bāṇaiḥ saptabhiḥ kāyabhedanaiḥ_); and Aṅgada, grievously afflicted (_vivyathe &#x27;bhīkṣṇam_), fell down and swooned (_sa papāta mumoha ca_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभीक्ष्णं विव्यथे । पुनःपुनः क्रियमाणेन युद्धेनेति भावः ।
 </details>
 </details>
 
@@ -2931,6 +3193,11 @@ their hands and with their furious blood-red eyes, rushed on.
 
 Then, with trees and crags in their hands (_drumaśilāhastāḥ_) and their eyes bloodshot with rage (_kopasaṃraktalocanāḥ_), those bulls among Vānaras rushed forward desiring to rescue Aṅgada (_rirakṣiṣanto &#x27;bhyapatann aṅgadam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रिरक्षिषन्तः रक्षितुमिच्छन्तः ॥ ६०-६१ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -3036,6 +3303,16 @@ flood of arrows, as one would obstruct the course of a stream by means of a rock
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding those Vānara lords of mighty strength rushing upon him (_samīkṣyāpatatas tāṃs tu vānarendrān mahābalān_), he stemmed their advance with a torrent of arrows (_āvavāra śaraugheṇa_), as one dams a stream of water with a mountain (_nageneva jalāśayam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आववारावरुरोध । नगेन पर्वतेन जलाशयं जलप्रवाहमिव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जलाशयं जलप्रवाहं । नगेनेव वृक्षेणेव । वृक्षौघपरोयं शब्दः ॥ ६२ ॥
 </details>
 </details>
 
@@ -3156,6 +3433,18 @@ mountain.
 **64:** Seeing those troops of monkeys tormented by showers of arrows (_tāṃs tu dṛṣṭvā harigaṇān śaravṛṣṭibhir arditān_), the lord of Vānaras (_plavageśvaraḥ_), placing his brother&#x27;s son Aṅgada behind him (_aṅgadaṃ pṛṣṭhataḥ kṛtvā bhrātṛjam_),
 
 **65:** Sugrīva charged in battle against the son of Kumbhakarṇa (_abhidudrāva sugrīvaḥ kumbhakarṇātmajaṃ raṇe_), like a swift lion rushing upon an elephant roaming a mountain plateau (_śailasānucaraṃ nāgaṃ vegavān iva kesarī_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भ्रातृजं भ्रातृपुत्रम् । प्लवगेश्वरः सुग्रीवः । एतदन्तमष्टमीरात्रौ युद्धम् । अतः परं नवमीदिनयुद्धम् ।
+
+शैलसानुषु चरति तं नागं गजम् ॥ ६४
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तांस्त्वित्यादिश्लोकद्वयमेकान्वयम् ॥ अङ्गदं पृष्ठतः कृत्वा । अन्यथा हन्यादिति भावः । शैलसानुचरं शैलसानुचरत्वेनातिबलं । गिरिचर इव नागः प्राणसारं बिभर्ति इति कालिदासोक्तेः ॥ ६४–६७ ॥
 </details>
 </details>
 
@@ -3333,6 +3622,11 @@ with iron spikes).
 
 Studded with whetted arrows (_niśitaiḥ śaraiḥ ācitāḥ_) by the fierce Kumbha of unerring aim (_abhilakṣyeṇa tīvreṇa kumbhena_), those trees shone like dreadful spiked _śataghnīs_ (_rejur yathā ghorāḥ śataghnayaḥ_); yet seeing his rain of trees cloven by Kumbha (_drumavarṣaṃ tu tad bhinnaṃ dṛṣṭvā kumbhena_), the valorous
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अमिलक्षेण अभिगतलक्ष्येण । आचिताः सर्वतो नीरन्ध्रतया व्याप्ताः । शतघ्नयः शतघ्न्यः । शङ्कुचिता आयुधविशेषाः ॥ ६८-७१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3413,6 +3707,11 @@ splendour of a rain-bow and broke it all at once.
 
 **70:** he snatched away Kumbha&#x27;s bow, which gleamed like Indra&#x27;s rainbow, and snapped it in two (_kumbhasya dhanur ākṣipya babhañjendradhanuḥprabham_); and leaping back swiftly after performing that feat most difficult to accomplish (_avaplutya tataḥ śīghraṃ kṛtvā karma suduṣkaram_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रितं पदं येन सः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3481,6 +3780,18 @@ majesty too exists.
 
 **72:** “Both devotion to your kin and martial majesty (_saṃnatiś ca prabhāvaś ca_) belong to you or to Rāvaṇa alone (_tava vā rāvaṇasya vā_), O you who are the equal of Prahlāda, Bali, Vṛtra&#x27;s slayer Indra, Kubera, and Varuṇa (_prahlādabalivṛtraghnakuberavaruṇopama_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ कुम्भस्य शौर्यं स्तौति - निकुम्भाग्रजेति । वेगशब्दोऽर्धर्चादिः ।
+
+संनतिः स्वजनप्रावण्यम् । प्रभावः प्रतापः । तव वा रावणस्य वा । नान्यस्य । युष्माखित्यर्थः । प्रह्लादबल्योर्वृत्रघ्नादीनां चोपमा यस्य तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निकुम्भाग्रजेति । वीर्यस्य बाणवेगवत्त्वं तद्धेतुत्वात् । सन्नतिः राक्षसेषु विनयः राक्षसप्रावण्यं वा । कम्पनप्रजङ्घन्यूपाक्षशोणिताक्षमारकाणामङ्गदमैन्दद्विविदानां निराकरणाद्राक्षसप्रावण्योक्तिः । तव वा रावणस्य वा । रावणतुल्या तव सन्नतिरित्यर्थः ॥ ७२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -3542,6 +3853,20 @@ your father (Kumbhakarna) who was exceedingly strong."
 
 **74:** the thirty gods cannot overpower (_tridaśā nātivartante_), just as mental afflictions cannot overcome one who has conquered his senses (_jitendriyam ivādhayaḥ_); put forth your valor, O warrior of great intellect (_vikramasva mahābuddhe_), and behold my deeds as well (_karmāṇi mama paśya ca_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पितरमनुजातोऽसि पित्रा सदृशोऽसि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पितरमनुजातोसि पित्रा सदृशोसीत्यर्थः । बलवृत्ततः बलव्यापारेण ॥ ७३ ॥
+
+नातिवर्तन्ते न धर्षयन्तीत्यर्थः ॥ ७४ ॥
+
+विक्रमस्वेत्यर्धम् ॥ कर्माणि युद्धकर्माणि प्रति । विक्रमस्व पराक्रमं कुरु । युद्धकर्मसिद्ध्यर्थं पराक्रमं कुर्वित्यर्थः ॥ ७५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3590,6 +3915,16 @@ Hence, exhibit your prowess, O demon of great intellect and see my exploits."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Through the boon granted to him, your paternal uncle withstands the gods and Dānavas (_varadānāt pitṛvyas te sahate devadānavān_); whereas Kumbhakarṇa by his own native valor (_vīryeṇa_) withstood both gods and Asuras (_sahate ca surāsurān_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पितृव्यो रावणः । कुम्भकर्णस्तु वीर्येण शरीरबलेन सुरासुरात्सहते । त्वं तूभाभ्यामित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पितृव्यः रावणः । वरदानात् देवदानवान् सहते । कुम्भकर्णस्तु वीर्येण शारीरबलेन । सुरासुरान् सहते । रोद्धुं शक्नोतीत्यर्थः । त्वं तु ताभ्यामुभाभ्यां तान् सहस इति भावः ॥ ७६-७७ ॥
 </details>
 </details>
 
@@ -3975,6 +4310,16 @@ the foremost in strength and heroism among the demon-folk."
 
 “Let all beings today behold (_adya bhūtāni paśyantu_) your wondrous and mighty clash with me in battle (_mahāvimardaṃ samare mayā saha tavādbhutam_), like the combat of Śakra and Śambara (_śakraśambarayor iva_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते तव मया सह महाविमर्दं महायुद्धम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महाविमर्दं महाप्रहारम् ॥ ७८-७९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4079,6 +4424,18 @@ weaponry. You have struck down these monkey-heroes possessing a terrific prowess
 
 “Only for fear of reproach (_upālambhabhayāc caiva_), O hero, have you not been slain by me (_nāsi vīra mayā hataḥ_); exhausted as you are by the feats you have performed (_kṛtakarmapariśrāntaḥ_), take your rest and then behold my strength (_viśrāntaḥ paśya me balam_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपालम्भभयाद्वहूभिः सह युद्धेन श्रान्तः कुम्भः सुग्रीवेण हत इति निन्दाभीत्येत्यर्थः ।
+
+सावमानेन कृतकर्मेत्यादिना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपालम्भभयात् बहुभिः सह युद्धेन श्रान्तो हत इत्यपवादभयात् ॥ ८० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4130,6 +4487,11 @@ kill you, with a fear of public censure. Identify my strength, after taking some
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Honored by those words of Sugrīva that were mingled with disdain (_tena sugrīvavākyena sāvamānena mānitaḥ_), his fiery energy flared up (_tejas tasyābhyavardhata_) like that of a fire fed with clarified butter (_agner ājyahutasyeva_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सावमानेन मानितः । बहुमानेन व्याजेनावमानित इत्यर्थः । तस्य तथावमानितस्य कुम्भस्य ॥ ८१ ॥
 </details>
 </details>
 
@@ -4184,6 +4546,16 @@ an oblation."
 **81:** Thereupon Kumbha seized Sugrīva with both arms (_kumbhas tu sugrīvaṃ bāhubhyāṃ jagṛhe tadā_); and breathing hard again and again (_niḥśvasantau muhur muhuḥ_) like two elephants of unabated ichor (_gajāv ivātītamadau_),
 
 **82:** locked limb to limb (_anyonyagātragrathitau_) and grinding against each other (_gharṣantāv itaretaram_), emitting smoke-wreathed flames from their mouths (_sadhūmāṃ mukhato jvālāṃ visṛjantau_) from sheer exhaustion (_pariśramāt_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अवीतमदावनपगतमदौ । आवीतमदाविति च्छेदे व्याप्तमदावित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गजावित्यादिसार्धश्लोक एकान्वयः ॥ आहितमदौ आहितमदचेष्टौ । अन्योन्यगात्र -ग्रथितौ अन्योन्यसंश्लिष्टिगात्रौ । परिश्रमात् युद्धजनितश्रमात् । मुखतः सधूमां ज्वालां विसृजन्तौ । बभूवतुरिति शेषः ॥ ८२-८३ ॥
 </details>
 </details>
 
@@ -4286,6 +4658,16 @@ about, the ocean became turbulent.
 
 Then Sugrīva lifted Kumbha up (_tataḥ kumbhaṃ samutkṣipya_) and hurled him with speed into the salt sea (_sugrīvo lavaṇāmbhasi pātayāmāsa vegena_), showing him the bottom of the ocean (_darśayann udadhes talam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दर्शयन्नुदधेः स्थलम् । स्वबलं दर्शयन्नुदधेः स्थलमतिक्रम्य लवणाम्भासि कुम्भं पातयामास । ‘उदधेस्तलम्’ इति पाठे तद्दर्शयंल्लवणाम्भसि पातयामासेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दर्शयन्रुदधेस्तलं । कुम्भो यथा उदधितलं पश्येत्तथा वेगेन पातयामासेत्यर्थः ॥ ८४ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -4345,6 +4727,16 @@ the bottom of the sea.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, by the impact of Kumbha&#x27;s fall (_tataḥ kumbhanipātena_), a mass of water rose up (_jalarāśiḥ samutthitaḥ_) resembling Mount Vindhya or Mandara (_vindhyamandarasaṃkāśaḥ_) and spread on every side (_visasarpa samantataḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विन्ध्यमन्दरसंकाशः कुम्भस्ततो जलात्समुत्पत्येत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विससर्प अभ्यवर्धत ॥ ८५-८६ ॥
 </details>
 </details>
 
@@ -4447,6 +4839,16 @@ chest with his thunderbolt-like fist.
 
 His skin split open (_tasya varma ca pusphoṭa_) and blood welled forth (_saṃjajñe cāpi śoṇitam_); yet that fist of mighty speed was checked against the cage of his bones (_tasya muṣṭir mahāvegaḥ pratijaghne &#x27;sthimaṇḍale_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुस्फोट भिन्नम् । स तस्य मुष्टिः सुग्रीवास्थिमण्डले प्रतिजघ्ने प्रतिहतः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुस्फोट विभिन्नं । सः मुष्टिः । सुग्रीवस्यास्थिमण्डले । प्रतिजघ्ने प्रतिहतः । मोघो बभूवेत्यर्थः । स च मुष्टिर्महावेग इति पाठः ॥ ८७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4501,6 +4903,11 @@ His cage of bones gave a counter-strike to that awfully forceful fist.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 By the force of that blow (_tasya vegena_), a great and blazing flash of light (_tejaḥ prajvalitaṃ mahat_) sprang forth there, like the flame born from the collision of the thunderbolt upon Mount Meru (_vajraniṣpeṣasaṃjātā jvālā meror yathā gireḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वेगेन कुम्भवेगेन । तत्र सुग्रीववक्षसि । तेजः संघट्टजं । प्रज्वलितमासीत् । वज्रनिष्पेषसञ्जाता इन्द्रेण पक्षच्छेदकाले वज्रसंघट्टजन्येत्यर्थः ॥ ८८ ॥
 </details>
 </details>
 
@@ -4561,6 +4968,20 @@ that bursts up on Mount Meru, was born out of a stroke of lightning.
 **89:** Struck there by him (_sa tatrābhihatas tena_), Sugrīva, that bull among Vānaras of mighty strength (_sugrīvo vānararṣabhaḥ mahābalaḥ_), clenched his own fist like a thunderbolt (_muṣṭiṃ saṃvartayāmāsa vajrakalpam_).
 
 **90:** That valorous king brought down upon Kumbha&#x27;s chest (_pātayāmāsa kumbhasyorasi vīryavān_) his fist, which possessed the radiance of the solar orb blazing with a thousand rays (_arciḥsahasravikacaravimaṇḍalavarcasam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्रोरसि ।
+
+अर्चिःसहस्रेण विकचं यद्रविमण्डलं तत्समानवर्चस्कम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संवर्तयामास चकारेत्यर्थः ॥ ८९ ॥
+
+अर्चिःसहस्रविकचं अर्चिःसहस्रावृतमित्यर्थः । अतएव रविमण्डलसप्रभम् ॥ ९०-९२ ॥
 </details>
 </details>
 
@@ -4721,6 +5142,11 @@ of splendid rays, would drop down from the sky accidentally.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 As Kumbha fell with his chest stove in by that fist (_kumbhasya patato rūpaṃ bhagnasyorasi muṣṭinā_), his form shone like the form of the lord of rays when overpowered by Rudra (_babhau rudrābhipannasya yathā rūpaṃ gavāṃ pateḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गवां पतेः सूर्यस्य ॥ ९३-९४ ॥
 </details>
 </details>
 

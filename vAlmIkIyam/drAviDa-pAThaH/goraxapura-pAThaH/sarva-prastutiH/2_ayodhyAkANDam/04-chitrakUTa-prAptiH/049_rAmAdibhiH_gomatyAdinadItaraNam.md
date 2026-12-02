@@ -39,6 +39,12 @@ Travelling far during the remainder of the night and worshipping the morning twi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Now Ráma, ere the night was fled, 
+O'er many a league of road had sped,
+</details>
+
 <details><summary>मूलम्</summary>
 
 रामोऽपि रात्रिशेषेण तेनैव महदन्तरम् ।  
@@ -81,6 +87,30 @@ long distance during the rest of the night.
 
 During that very remainder of the night (_rātri-śeṣeṇa tenaiva_), Rāma too, that tiger among men, mindful of his father’s command (_pitur ājñām anusmaran_), traversed a great distance (_mahad antaram jagāma_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ रामवृत्तान्तं प्रस्तौति--रामोपीति । तेनैव रात्रिशेषेण येन रात्रिशेषेण  
+पौरान् विहाय गतस्तेनैव । महदन्तरं महावकाशम् । महहूरमिति यावत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रामोपीति । तेनैव रात्रिशेषेण येनैव रात्रिशेषेण पौरान् विहाय गतः तेनैव । महदन्तरम् महावकाशम्, महद्दूरमिति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पुरवासिवृत्तान्तमुक्त्वा रामवृत्तान्तमाह-- राम इत्यादिभिः । तेन  
+उत्थानकालादारब्धेन रात्रिविशेषेण महदन्तरमतिदूरं रामो जगाम
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं पौरव्यापारमुपवर्ण्य यथाप्राप्तरामवनप्रयाणदर्शनम्। रामोऽपीत्यादि। तेनैव रात्रिशेषेणेति। यद्रात्रिशेषे द्विजाः सुप्ताः अतिसंहिताः, तद्रात्रिशेषेणैवेत्यर्थः। महत् अन्तरं अवकाशं जगामअतिवाहितवानिति यावत् ॥ १ ॥
+
+महद्दूरमित्यर्थः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -90,6 +120,15 @@ During that very remainder of the night (_rātri-śeṣeṇa tenaiva_), Rāma to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Till, as his course he onward held, 
+The morn the shades of night dispelled.
+
+The rites of holy dawn he paid, 
+And all the country round surveyed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -137,6 +176,22 @@ Having worshipped the blissful morning twilight, he passed beyond the boundary o
 
 As he journeyed on in that very manner (_tathaiva gacchatas tasya_), the auspicious night passed away (_vyapāyād rajanī śivā_); and having worshipped the auspicious morning twilight (_upāsya sa śivāṃ sandhyām_), he entered the border of the realm (_viṣayāntaṃ vyagāhata_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्यपायाद्वता । विषयो देशः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तथैवेति । गच्छतः सतः, व्यपायात् निरगात् । विषयान्तं कोसलदेशान्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तथेति । तथा अतिवेगेन गच्छतस्तस्य रामस्य शिवा हर्षदा रजनी व्यपायादगच्छदत  
+एव शिवां सन्ध्यामुपास्य विषयान्देशान्तराणि अत्यगाहत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -146,6 +201,12 @@ As he journeyed on in that very manner (_tathaiva gacchatas tasya_), the auspici
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He saw, as still he hurried through 
+Wth steeds which swift as arrows flew,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -194,6 +255,53 @@ the sights).
 
 Beholding villages with well-ploughed borderlands (_grāmān vikṛṣṭa-sīmāntān_) and blossoming woodlands (_puṣpitāni vanāni ca_), he sped past swiftly (_atiyayau śīghram_) with his foremost steeds, though seeming to move gently (_śanair iva hayottamaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विशेषेण कृष्टाः सीमान्ता येषु । अनेन सौराज्यं ध्वनितम् । तान्यतिक्रामञ्शनैरिव शीघ्रं ययौ । रमणीयदेशादिदर्शनपारवश्यादातिशीघ्रमपि गमनं शनैरिव प्रत्यभादित्यर्थ इति तीर्थः । ऽशरैरिवऽ इति पाठः । शरसदृशवेगवद्भिरश्वोत्तमैरित्यर्थ इति कतकः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ग्रामानिति । विकृष्टसीमान्तान् विशेषेण कृष्ट सीमान्तान्, बीजावापार्थं  
+सज्जीकृतक्षेत्रानित्यर्थः । शनैरिव ययौ उत्तमाश्वानां गतिचातुर्यात्  
+पुष्पितवनरामणीयकदर्शनपारवश्याच्चातिशीघ्रमपि गमनं शनैरिव जानन्  
+ययावित्यर्थः । ग्रामसंवासवासिनां ग्रामाः महाग्रामाः संवासा अल्पग्रामाः  
+तेषु वासिनाम् । श्रृण्वन्नतिययाविति पूर्वेण सम्बन्धः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ग्रामानिति । विकृष्टसीमान्तान् विशेषेण कृष्टाः सीमान्ताः युषु । बीजावापार्थं आसीमान्तं सज्जीकृतक्षेत्रानित्यर्थः । पश्यन् शनैरिव शीघ्रम् अति अतिक्रम्य ययौ । उत्तमाश्वानां गतिचातुर्यात्पुष्पितवनरमणीयदेशदर्शनपारवश्याच्च अतिशीघ्रमपि गमनं शनैरिव प्रत्यभादित्यर्थः । ग्रामसंवासवासिनां ग्रामाः महाग्रामाः, संवासाः स्वल्पग्रामाः तेषु निवासिनां मनुष्याणां वाचः श्रृण्वन् अतिययाविति पूर्वेण सम्बन्धः । श्रृण्वन्वाचो मनुष्याणामित्युक्तम् ता एवाह राजानं धिगित्यादिसार्धैः पञ्चभिः । आस्थितं प्राप्तम् । पापानुबन्धिनी पापसम्बन्धिनी । तीक्ष्णा क्रूरा । सम्भिन्नमर्यादा खण्डितमर्यादा । ईदृशं कल्याणगुणैकतानम् । सानुक्रोशं सदयम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गमनप्रकारं वर्णयन्नाह-- ग्रामानिति । विकृष्टसीमान्तान् विकृष्टाः वपनाय  
+कर्षिताः सीमान्ताः सीमापर्यन्तभूमयो येषु तान् वनानि च पश्यन्  
+ग्रामसंवासवासिनां ग्रामाः बहुगृहकाः संवासाः अल्पगृहकाः तद्वासिनां वाचः  
+श्रृण्वन् सन् शरैरिव बाणवेगसदृशवेगविशिष्टैः हयोत्तमैः शीघ्रं ययौ अयमेव  
+पाठः कतकसम्मतः । तीर्थसम्मतस्तु "शनैः" इति पाठः । शनैरिव शीघ्रं ययौ  
+रमणीयदेशादिदर्शनपारवश्यादतिशीघ्रमपि गमनं शनैरिव प्रत्यभादिति  
+भट्टोदाहृततीर्थव्याख्या । सार्धश्लोक एकान्वयी
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ग्रामान् विकृष्टसीमान्तान् पुष्पितानि वनानि च।
+
+१ पश्यन्नतिययौ शीघ्रं २ शरैरिव हयोत्तमैः ॥ ३ ॥
+
+शरैरिवेति। शरवेगैरिवोपलक्षितैरित्यर्थः ॥ ३ ॥
+
+विषयान्तंउत्तरकोसलस्य दक्षिणप्रदेशसीमानमित्यर्थः।
+
+१ पश्यन्नपिङ।
+
+२ शनैरिवङ।
+
+शनैरिति, पाठेशनैरिव जानन्, गमनस्यातिवेगत्वेऽपि प्रवासे आसक्त्यतिशयात् तथा जानन्निति भावः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -203,6 +311,20 @@ Beholding villages with well-ploughed borderlands (_grāmān vikṛṣṭa-sīm�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Hamlets and groves with blossoms fair, 
+And fields which showed the tillers' care,
+
+While from the clusteied dwellings near 
+The words of peasants reached his ear:
+
+'Fie on our lord the king, whose soul 
+Is yielded up to love's control!
+
+Fie on the vile Kaikevi!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -228,6 +350,19 @@ _________________
 
 As he went, he heard the words of men dwelling in the villages and hamlets (_grāma-saṃvāsa-vāsinām_): “Fie upon King Daśaratha (_rājānaṃ dhig daśaratham_), who has fallen under the sway of lust (_kāmasya vaśam āgatam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ग्रामा महान्तः । संवासाः स्वल्पग्रामाः । शृण्वन्ययावित्यन्वयः । ता वाच आह-राजानं धिगित्यादि । आस्थितं प्राप्तम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनस्वरूपं बोधयन्नाह-- राजानमित्यादिभिः । राजानं दशरथं हा इमं पुत्रं  
+विना कथं जीविष्यतीति तत्सम्बन्धिनी शोच्यतेत्यर्थः । आस्थितं  
+कविभिर्वर्णितं कामस्य वशं कान्तिं धिक् रामकान्त्यग्रे  
+तत्कान्तिस्तुच्छेत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -237,6 +372,15 @@ As he went, he heard the words of men dwelling in the villages and hamlets (_gr�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Shame 
+On that malicious sinful dame,
+
+Who, keenly bent on cruel deeds, 
+No hounds of righht and virtue heeds,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -259,6 +403,42 @@ As he went, he heard the words of men dwelling in the villages and hamlets (_gr�
 
 Alas, today the cruel, sinful Kaikeyī (_nṛśaṃsādya kaikeyī pāpā_), bent on sin (_pāpānubandhinī_), fierce and having shattered all bounds of propriety (_sambhinna-maryādā_), is engaged in a ruthless deed (_tīkṣṇa-karmaṇi vartate_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पापा पापकर्मारब्धशरीरा । पापानुबन्धिनी पापकर्मनिरता । तीक्ष्णा क्रूरदर्शना । संभिन्नमर्यादा त्यक्तमर्यादा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वाच एव प्रपञ्चयति--राजानमित्यादि । पापा पापस्वभावा । पापानुबन्धिनी  
+नैरन्तर्येण पापकारिणीत्यर्थः । तीक्ष्णा क्रूरा । वनवासे वनवासनिमित्तं  
+प्रवासयतीत्यन्वयः । अतिययौ अतिक्रम्य ययौ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+योग्यतया व्युत्क्रमेणान्वयः नृशंसा अतिक्रूरा अत एव पापा  
+क्रूरत्वकारणीभूतपापविशिष्टा अत एव पापानुबन्धिनी पापं  
+सर्वजनदुःखदानरूपाधर्ममनुबध्नाति शिक्षयतीत्यर्थः । तच्छीला अत एव तीक्ष्णा  
+अनम्रा अत एव सम्भिन्नमर्यादा सम्भिन्ना निवर्तिता मर्यादा  
+निश्चितकार्यासमापनरूपा यया सा या कैकेयी केकयीदासी मन्थरा  
+सानुक्रोशमतिदयावन्तमीदृशं राज्ञः पुत्रं विवासयति सा मन्थरा तीक्ष्णकर्मणि  
+अनम्रतासूचकव्यापारे स्वापराधक्षमापनाभावविशिष्टचेष्टायामद्यापि वर्तते ।  
+सार्धश्लोकद्वयमेकान्वयि ॥ २।४९।५,६ ॥
+
+कथमिति । जनकनन्दिनी  
+दुःखान्दुःखोत्पादकान्पदार्थान्कण्टकादीन्कथमनुभविष्यति सहेतेत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ग्रामरूपः संवासःग्रामसंवासः ॥ ४ ॥
+
+१ एतदनन्तरं विगर्हितां च कैकेयीं क्रूरां क्रूरेण कर्मणाऽ इत्यधिकंङ।
+
+ग्रामाःमहाग्रामाः, संवासाःअल्पग्रामाःगो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -268,6 +448,15 @@ Alas, today the cruel, sinful Kaikeyī (_nṛśaṃsādya kaikeyī pāpā_), ben
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But with her wicked art has sent 
+So good a prince to banishment,
+
+Wi-o, tender-hearted, ruling well 
+His senses in the woods to dwell.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -313,6 +502,24 @@ propriety"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —she who banishes to the forest-dwelling (_pravāsayati ... vana-vāse_) such a righteous son of the king (_putram īdṛśaṃ rājñaḥ dhārmikam_), of great wisdom, tender-hearted, and master of his senses (_jitendriyam_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ईदृशमनेककल्याणगुणवन्तम् । सानुक्रोशं सदयम् ।
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+या पुत्रमीदृशं राज्ञः प्रवासयति धार्मिकम्।
+
+२वनवासे महाप्राज्ञं सानुक्रोशं जितेन्द्रियम् ॥ ६ ॥
+
+ईदृशमिति। कल्याणगुणैकतानमित्यर्थः ॥ ६ ॥
+
+१ क्षुद्रङ।
+
+२ एतदनन्तरंकथं नाम महाभागा सीता जनकनन्दिनी। सदा सुखेष्वभिरता दुःखान्यनुभविष्यति ॥ इत्यधिकंङ।
 </details>
 </details>
 
@@ -378,6 +585,12 @@ How indeed shall the highly fortunate Sītā, the delight of Janaka (_janaka-nan
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Ah cruel king! his heart of steel 
+For his own son no love could feel,
+</details>
+
 <details><summary>मूलम्</summary>
 
 अहो दशरथो राजा निःस्नेहः स्वसुतं प्रति ।  
@@ -421,6 +634,22 @@ abandon Rama who is so beloved to the people and is even faultless."
 
 Alas, King Daśaratha is devoid of affection (_niḥsnehaḥ_), in that he wishes here to cast off his own dear, sinless son Rāma, the beloved of the people (_prajānām anaghaṃ rāmam_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रजानाम् । प्रियमिति शेषः । यद्वा प्रजाविषयेऽनघं पापरहितम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अहो इति । प्रजानां पुत्राणां मध्ये प्रियम् । अनघं निर्दुष्टम् । यद्वा प्रजानां प्राणिनां प्रियं स्वसुतं रामं परित्यक्तुमिच्छतीति वा सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अहो इति । प्रजानामनघमघनिवर्तकं रामं परित्यक्तुं राजा दशरथः इच्छति अतः  
+स्वसुतं प्रति निःस्नेहः स्नेहरहितो ऽस्तीति शेषः । अहो आश्चर्यमेतत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -430,6 +659,18 @@ Alas, King Daśaratha is devoid of affection (_niḥsnehaḥ_), in that he wishe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who with the sinless Ráma parts,
+The darling of the people's hearts.'
+
+These words he heard the peasants say, 
+Who dwelt in hamlets by the way,
+
+And, lord of all the realm by right, 
+Through Kosala pursued his flight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -473,6 +714,32 @@ prince of Kosala crossed the boundaries of Kosala state.
 
 Hearing these words of the men dwelling in the villages and hamlets, the heroic lord of Kosala (_kosaleśvaraḥ_) passed beyond the Kosala realm (_atiyayau vīraḥ kosalān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कोसलानति अतिक्रम्य ययौ ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एता इति । एताः पूर्वोक्ता वाचः श्रृण्वन् कोसलान् कोसलदेशानतिययौ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एता इति । ग्रामेषु यः संवास उत्तमनिवासस्तद्वासिनां मनुष्याणाम् एता वाचः  
+शृण्वन्सन्कोशलेश्वरो रामः कोशलान्देशविशेषानतिययौ अतिक्रमणपूर्वकदेशान्तरं  
+प्राप
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एता वाचो मनुष्याणां ग्रामसंवासवासिनाम्।
+
+शृण्वन्नतिययौ वीरः कोसलान् कोसलेश्वरः ॥ ८ ॥
+
+अतिययौअतिक्रम्यागच्छत् ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -482,6 +749,15 @@ Hearing these words of the men dwelling in the villages and hamlets, the heroic 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Through the auspicious flood, at last, 
+Of Vesasruti's stream he passed,
+
+Aud onward to the place he sped 
+By Saint Agastya tenanted.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -525,6 +801,36 @@ forth, facing the quarter occupied by Sage Agastya.
 
 Then, having crossed the river named Vedāśruti (_veda-śrutiṃ nāma_), which carries auspicious waters (_śiva-vāri-vahāṃ nadīm_), he journeyed on facing toward the quarter inhabited by Agastya (_agastyādhyuṣitāṃ diśam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शिववारिवहां शिवानि वारीणि वहन्तीम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । अगस्त्याध्युषितां दिशं दक्षिणां दिशम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शिववारिवहां शिवानि मनोज्ञानि वारीणि वहतीति तथा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः कोशलदेशातिक्रमणानन्तरं शिववारिवहां कल्याणप्रदजलवतीं  
+वेदश्रुतिं वेदश्रुत्यभिधां नदीमुत्तीर्य  
+अगस्त्याध्युषितामगस्त्यवासाधिकरणीभूतां दिशं दक्षिणामित्यर्थः । अभिमुखः  
+सम्मुखो ययौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शिवानि वारीणि यस्यास्साशिववारिः ॥ ९ ॥
+
+१ शिवतोयङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -534,6 +840,15 @@ Then, having crossed the river named Vedāśruti (_veda-śrutiṃ nāma_), which
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Still on for many an hour he hied, 
+And crossed the stream whose fooling tide
+
+Rolls onward till she meets the sea, 
+The herd-frequented Gomatil
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -578,6 +893,35 @@ beautiful waters, whose banks were adorned with cows and which headed towards th
 
 And having travelled for a very long time (_gatvā tu su-ciraṃ kālam_), he then crossed the cool-watered river Gomatī (_śīta-jalāṃ nadīṃ gomatīm_), which flows to the ocean (_sāgaraṅ-gamām_) and whose marshy banks are filled with kine (_go-yutānūpām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गोभिर्युतान्यनूपानि जलप्रायदेशा यस्याम् । सागरंगमामित्यनेन
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गत्वेति । गोयुतानूपां गोयुक्तकच्छप्रदेशाम् । सागरंगमामिति "गमेः  
+सुप्युपसङ्ख्यानम्" इति खचि मुम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गत्वेति । गोयुतानूपां गोभिर्युक्तान्यनूपानि जलप्रायप्रदेशा यस्यां सा तथा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गत्वेति । सुचिरं बहुकालं ततः वेदश्रुतिनद्याः गत्वा शीतवहां  
+शैत्यविशिष्टजलवहनकर्त्रीं गोयुतानूपां गोयुक्तजलप्रदेशविशिष्टां  
+सागरङ्गमां सर्वकालं गङ्गासङ्गमद्वारा समुद्रं प्राप्तां गोमतीं नदीमतरत् ।  
+गमेः सुप्युपसङ्ख्यानमिति खचि मुमि च सिद्धम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गोभिर्युताः आनूपाःकच्छाः यस्यां सा तथा। सागरङ्गमामिति। गमेः सुप्युपसङ्ख्यानंऽ इति खचि रूपम् ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -587,6 +931,15 @@ And having travelled for a very long time (_gatvā tu su-ciraṃ kālam_), he th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Borne by his rapid horses o'er, 
+He reached that river's further shore.
+
+And Syandiká's,whose svan-loved stream, 
+Resounded with the peacock's scream.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -633,6 +986,33 @@ Rama crossed the river called Syandika which had resounded with howls of peacock
 
 And having passed beyond the Gomatī with his swift-going steeds (_śīghra-gair hayaiḥ_), Rāghava crossed the river Syandikā, resonant with peacocks and swans (_mayūra-haṃsābhirutām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रपि शीघ्रगतिरभूदित्याशयः ।  
+३३ ॥ नष्टो होमाद्यर्थोऽपि ज्वलनसंतापो ज्वलनसंगमो यस्याम् । प्रशान्ता अध्याया अध्ययनानि सत्कथाश्च यस्यां सा ।  
+३४ ॥ निराश्रया रामरूपायराहित्यात् ।  
+३५ ॥ सुतैः । तृतीयार्थी । सुतेभ्योऽपि तासां सोऽधिकोऽभवत् ।  
+३६ ॥ वादनं वादित्रम् । प्रशान्तानि गीतोत्सववादित्राणि यस्यां सा । पिहित आपणानां पण्यवस्तूनामुदयः प्रसारणं यस्यां सा । संक्षपितोदकः क्षीणोदकः । ‘संक्षुभितोदकःऽ इति पाठे क्षैण्यात्संक्षुभितोदक इत्यर्थः ।  
+३७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽयोध्याकाण्डेऽष्टचत्वारिंशः सर्गः ।  
+४८ ॥ अथ रामवृत्तान्तमाह-रामोऽपीति । तेनैव यत्र रात्रिशेषे द्विजा वञ्चितास्तैनैव । महदन्तरं बहुदूरम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गोमतीमिति । स्यन्दिकां स्यन्दिकाख्याम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गोमतीमिति । गोमतीमतिक्रम्य तीर्त्वा मयूरहंसाभिरुतां मयूरादिशब्दविशिष्टां  
+स्यन्दिकां तदभिधां नदीं ततार
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स्यन्दिकांस्यन्दिकाख्याम् ॥ ११ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -650,6 +1030,15 @@ Showing Vaidehī the prosperous Kosala land given of old by King Manu to Ikṣv�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then as he journeyed on his road 
+To hvs Videhan bride he showed
+
+The populous land which Manu old 
+To King IKshvaku gave to hold.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -695,6 +1084,30 @@ territories.
 
 There Rāma pointed out unto Vaidehī (_vaidehīm anvadarśayat_) that prosperous land (_mahīṃ ... sphītām_), surrounded by populous districts (_rāṣṭrāvṛtām_), which had been given of old by King Manu unto Ikṣvāku (_manunā rājñā dattām ikṣvākave purā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । महीं कोसलदेशम् । राष्ट्रावृताम् अवान्तरजनपदावृताम् । यद्यपि  
+"इक्ष्वाकूणामियं भूमिः सशैलवनकानना" इति भूमिमात्रमिक्ष्वाकोरेव तथापि  
+तस्य जन्मभूमिरियम् । इतरजनपदस्थाः करदा इति बोध्यम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स महीमिति । स रामः महीं स्यन्दिकानदीमर्यादम्, कोसलदेशमित्यर्थः । राष्ट्रावृताम् अवान्तरजनपदावृताम् । वैदेहीमन्वदर्शयदिति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सः उत्तीर्णस्यन्दिकानदीको रामः इक्ष्वाकवे तदभिधमहाराजाय राज्ञा  
+राजराजेन मनुना दत्तां राजधानीप्रकल्पनायाज्ञप्तामित्यर्थः । स्फीतां  
+स्वच्छां राष्ट्रावृतामवान्तरदेशविशिष्टां महीं पृथ्वीं वैदेहीमन्वदर्शयत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स महीमिति। अतीतस्यन्दिकानदीकः स रामः महींस्यन्दिकासीमाककोसलदेशं राष्ट्रावृतां अवान्तरजनपदावृतां, वैदेहीमन्वदर्शयत्एतत्सीमाकोऽयं कोसलदेशो मनुनाअस्मद्वंशकूटस्थेन अस्मद्वंश्यायेक्ष्वाकवे दत्त इति स्वदेशसीमाप्रदर्शनपूर्वकं कथयामासेत्यर्थः। यद्यपीक्ष्वाकुप्रमुखाः सार्वभौमाः, तथापि तेषां स्वजन्मभूमिस्वदेशस्वराजधानीत्वाद्यभिमानास्पदत्वं अयोध्यादेशस्यैव। तर्हि सार्वभौमत्वं कथम्? ततद्देशसिह्मासनपीठाधिष्ठातृमकुटवर्धनमहाराजपरिपालनीयस्वशासनत्वं, सर्वतः करग्राहित्वमेव च। न तु कालीवत् तत्तद्देशराजपीठं अबलमस्तीति कृत्वा विनाशयन्ति, अपि तु प्रतिष्ठापयन्त्येव। तथा ह्युक्तम् राजवंशान् शतगुणान् स्थापयिष्यति राघवःऽ इति ॥ १२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -704,6 +1117,14 @@ There Rāma pointed out unto Vaidehī (_vaidehīm anvadarśayat_) that prosperou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The glorious prince, the lord of men 
+Looked on the charioteer, and then
+
+Voiced like a wild swan, loud and clear. He spake these words and bade him hear:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -749,6 +1170,24 @@ spoke as follows :
 
 Addressing that charioteer again and again simply as “O Charioteer!” (_sūta ity eva cābhāṣya_), the glorious bull among men, possessing the voice of an impassioned swan (_haṃsa-matta-svaraḥ_), spoke:
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सूत इतीति । आभाष्य सम्बोध्य । हंशमत्तस्वरः मत्तहंसस्वरः ॥ २।४९।१४,१५ ॥
+
+मृगया किं शिष्टाचरितेत्यत्राहराजर्षीणामित्यादिना । हि यस्मात्कारणात् राजर्षीणां वने मृगया रत्यर्थम्, अस्तीति शेषः । काले मृगयायोग्यकाले, श्राद्धादिकाल इत्यर्थः । मनुजैः सदाचारपरैः, वृतां स्वीकृताम् । धन्विनामभिकाङ्क्षितां लक्ष्यवेधनार्थं धन्विभिरभिकाङ्क्षितामित्यर्थः । तां नात्यर्थमभिकाङ्क्षामि किञ्चित्काङ्क्षामीत्यर्थः । यद्वा मृगयायाः स्त्रीद्यूतादिसप्तव्यसनान्तःपातित्वेन निषिद्धत्वात्कथं मृगयां पर्यटसीत्यत आह राजर्षीणामिति । राजर्षीणामस्मिंल्लोके रत्यर्थं या मृगया अस्ति । हि प्रसिद्धौ । तां पर्यटिष्यामीति पूर्वेण सम्बन्धः । कीदृशीम् ? काले वृताम् । अन्यत्समानम् । तथापि सदा मृगयापर्यटने राज्यपालनरूपस्वधर्मनाशः स्यादत आह नात्यर्थमिति । अत्यर्थं सदा नाभिकाङ्क्षामि यतः एषा काचित्कमृगया, राजर्षिगणसम्मता रतिः क्रीडा ॥ २।४९।१६,१७ ॥
+
+स इति । तं तमर्थं पूर्वोक्तार्थम् अभिप्रेत्य विषयीकृत्य वाक्यमुदीरयन् तमध्वानं मार्गम् ययाविति सम्बन्धः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायाम् अयोध्याकाण्डव्याख्यायां एकोनपञ्चाशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सूतेति । सारथिं सूत इति अभीक्ष्णशः आभाष्य सम्बोध्य हंसमत्तस्वरः
+
+मत्तहंसस्वरसदृशस्वरविशिष्टः श्रीमान् अतिशोभाविशिष्टो रामः उवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -758,6 +1197,15 @@ Addressing that charioteer again and again simply as “O Charioteer!” (_sūta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'When shall I, with returning feet 
+My father and my mother meet?
+
+When shall I lead the hunt once more 
+In bloomy woods on Sarju's shore?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -802,6 +1250,23 @@ forest, bordering on Sarayu river and laden with blossoms?"
 
 “When, having returned again (_punar āgamya_), reunited with my mother and father (_mātrā pitrā ca saṅgataḥ_), shall I roam for the chase in the flowering forest of the Sarayū (_sarayvāḥ puṣpite vane mṛgayāṃ paryaṭiṣyāmi_)?
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदाकारमाह-- कदेति । आगम्य वनवासान्निवृत्य पुष्पिते सरय्वाः वने  
+मात्रादिना सङ्गतो ऽहं मृगयामाखेटं कदा पर्यटिष्यामि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कदाऽहं पुनरागम्य सरय्वाः पुष्पिते वने।
+
+मृगयां पर्यटिष्यामि मात्रा पित्रा च सम्मतः ॥ १४ ॥
+
+पुनरागम्येति। अतिवाहितं स्वदेशमिति शेषः ॥ १४ ॥
+
+कदा मृगयां पर्यटिष्यामीति कथमिदं व्यसनमिच्छसीत्यत्राहराजर्षीणामित्यादि। कालेमृगयोचितग्रीष्मादिकाले धन्विभिर्मनुजैः वृतांतैरभिकाङ्क्षितां वने मृगयां राजर्षीणामपि अस्मिन् लोके रत्यर्थं हि स्मरन्तीति शेषः। इयमेव स्मृतिःहि शब्देन प्रसिद्धिवाचिना द्योत्यते। तर्हि स्त्रीद्यूतमृगयामद्यवाक्पारुष्योग्रदण्डताः। अर्थस्य दूषणं चेति राज्ञां व्यसनसप्तकम्ऽ इत्युक्तलक्षणव्यसननिषेधः कथम्? तदाभीक्ष्ण्यप्रवृत्तेरेव प्रजाचिन्तादिवैमुख्यकारिण्या निषेधः, न तूक्तव्यसनमात्रस्य, तस्याः सभाया मध्ये देवनमुद्धृत्यावोक्ष्याक्षान्निर्वपेत्ऽ इत्यादितो द्यूतादेश्शास्त्रेण स्वकृत्याविरोधिनोऽव्यसनस्य लीलार्थमनुमतत्वात् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -811,6 +1276,15 @@ forest, bordering on Sarayu river and laden with blossoms?"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Most eagerly I long to ride 
+Urging the chase on Sarju's side.
+
+For royal saints have seen no blame 
+In this, the monarch's matchless game.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -832,6 +1306,23 @@ forest, bordering on Sarayu river and laden with blossoms?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 I do not desire the chase in the Sarayū forest to excess (_nātyartham abhikāṅkṣāmi_); for in the world this sport is matchless and approved by hosts of royal sages (_ratir hy eṣātulā loke rājarṣi-gaṇa-sammatā_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु "स्त्रीद्यूतमृगयामद्यवाक्पारुष्योग्रदण्डताः । अर्थस्य दूषणं चेति  
+राज्ञां व्यसनसप्तकम्" इत्यादिना मृगयाया निषिद्धत्वाद्धिंसाप्रचुरत्वाच्च  
+कथं तामभिकाङ्क्षसे इत्यत आह-- नेति । सरयूवने  
+मृगयामाखेटमत्यर्थमर्थातिक्रमणां हिंसनमित्यर्थः नाभिकाङ्क्षामि । ननु पुनः  
+किमर्थमुच्यते इत्यत आह-- एषा मदीप्सिता मृगयारतिः मृगादिना विहरणमेव नतु  
+हिंसेत्यर्थः । अत एव राजर्षिगणसम्मता मन्वादिसम्मतिविषयीभूता अत एव लोके  
+अतुला हिंसाप्रचुराखेटोपमारहिता । एतेन निषेधवाक्यानि  
+प्रचुरहिंसाविशिष्टाखेटपराणीति सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तदेवाहनात्यर्थमित्यादि। एषाकदाचित् मृगया यथाकालप्रवृत्तिः राजर्षिगणसम्मता अतुला रतिःक्रीडा। अस्या अप्यनुमतिः गजादयो न हन्तव्याः मृगयायांऽ इत्यादिना शास्त्रेण। सामान्यतो मृगयाऽनुमता ॥ १६ ॥
 </details>
 </details>
 
@@ -889,6 +1380,26 @@ But I do not long for it excessively."
 
 For in this world the chase in the forest was instituted by royal sages for sport (_rājarṣīṇāṃ hi loke &#x27;smin raty-arthaṃ mṛgayā vane_); practiced at the proper season by descendants of Manu (_kāle kṛtāṃ tāṃ manujaiḥ_), it is desired by bowmen (_dhanvinām abhikāṅkṣitām_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ननु "स्त्रीद्यूतमृगयामद्यवाक्पारुष्योग्रदण्डताः । अर्थस्य दूषणं चेति  
+राज्ञां व्यसनसप्तकम् ॥ " इति निन्दिता मृगया कथं काङ्क्ष्यत इत्याशङ्क्य  
+हिंस्रमृगनिवृत्त्यर्था कादाचित्का न गर्हिता किंतु निरन्तरैव, यथा राजसूये  
+"तस्याः सभायामध्ये अधिदेवनमुद्धत्यावोक्ष्याक्षान्तं निर्वपेत्" इति  
+विहितं द्यूतमित्याह--राजर्षीणामिति। हि यस्मात्कारणात्। राजर्षीणां वने  
+मृगया रत्यर्थमस्तीति शेषः। काले श्राद्धादिकाले। मनुजैः सदाचारपरैः। वृतां  
+स्वीकृताम्। धन्विनामभिकाङ्क्षितां चललक्ष्यवेधनार्थं  
+धन्विभिरभिकाङ्क्षिताम् तां मृगयां नात्यर्थमभिकाङ्क्षामि किंचित्  
+काङ्क्षामीत्यर्थः। रतिः क्रीडा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राजर्षीणामिति । यतः राजर्षीणां रत्यर्थं मृगया अतः काले विहरणसमये मनुजैः  
+मनुवंशराजैः कृतां स्वीकृतामत एव धन्विनामितरधनुर्धराणामभिकाङ्क्षितां  
+मृगयामाकाङ्क्षामीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -898,6 +1409,13 @@ For in this world the chase in the forest was instituted by royal sages for spor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus speeding on,--no reft or stay,--
+Ikshvaku's son pursued his way. Oft his sweet voice the silence broke,
+And thus on varied themes he spoke.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -951,6 +1469,32 @@ advanced thus along that route.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Addressing the charioteer with reference to one topic after another (_taṃ tam artham abhipretya_), that scion of Ikṣvāku (_aikṣvākaḥ_) journeyed along that road, uttering speech in a sweet voice (_madhurayā girā ... vākyam udīrayan_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । ऐक्ष्वाकः "दाण्डिनायन--" इत्यादिना निपातनात्साधुः । स रामः सूतं  
+प्रति तं तमर्थं राजगुणादिरूपम् । अभिप्रेत्य हृदये कृत्वा । मधुरया गिरा  
+वाक्यमुदीरयन् सन् अध्वानं ययौ । अमुमर्थमुत्तरत्र दशरथं प्रति सूतो  
+व्यक्तीकरिष्यति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । ऐक्ष्वाकः इक्ष्वाकुवंशप्रसूतः स रामः मधुरया गिरा वाक्यमुदीरयन्  
+सन् तं स्वोक्तवाक्यार्थं तं सूतमभिप्रेत्य बोधयित्वा तमध्वानं ययौ
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावयोध्याकाण्डे  
+एकोनपञ्चाशः सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये अयोध्याकाण्डे एकोनपञ्चाशः सर्गः।
+
+तं तमर्थमभिप्रेत्यविषयीकृत्य उदीरयन् तमध्वानमतिययौ। तर्क(१६)मानः सर्गः(?) ॥ १७ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायां अयोध्याकाण्डे एकोनपञ्चाशः सर्गः।
 </details>
 </details>
 

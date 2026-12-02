@@ -48,6 +48,20 @@ Persuaded by Vasiṣṭha’s counsel, King Daśaratha joyfully summons Rāma an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Upon Vasiṣṭha’s representing this, king Daśaratha himself, with a complacent countenance, summoned to him Rāma and Lakṣmaṇa.
+</details>
+
+<details><summary>Griffith</summary>
+
+Vas'ishtha thus was speaking still: 
+The monarch, of his own free will.
+
+Bade with quick seal and joyful cheer 
+Ráma and Lakshman hasten near.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा वसिष्ठे ब्रुवति राजा दशरथः स्वयम् ।  
@@ -102,6 +116,46 @@ _____________
 
 **Tilaka** and **Govindarāja** observe that vv. 2–3 form a single syntactic period (_ślokadvayam ekānvayam_). On v. 2, **Tilaka** notes that _abhimantritam_ signifies spiritual instruction (_bodhitam_) and remarks that Vasiṣṭha’s philosophical enlightenment of Rāma at this juncture is celebrated in the _Yogavāsiṣṭha_ (_tadbodhanaṃ ca yogavāsiṣṭhe prasiddham_), while **Govindarāja** understands _maṅgalaiḥ_ as Vedic benedictory hymns such as _svasti no mimītām_ (_Ṛgveda_ 5.51.11).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कृतस्वस्त्ययनं कृतमङ्गलाचरणम् । मङ्गलैर्मङ्गलसूचकैर्मन्त्रैः । किं च तत्त्वज्ञानप्रतिपादकवाक्यैः । अभिमन्त्रितम् । बोधितमित्यर्थः । तद्बोधनं च योगवासिष्ठे प्रसिद्धम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ प्रसन्नहृदयेन राज्ञा रामविसर्जनं द्वाविंशे तथेत्यादि । सलक्ष्मणं  
+राममिति तयोरविनाभावज्ञानादिति भावः
+
+कृतेत्यादि श्लोकद्वयमेकान्वयम् । पित्रा दशरथेन, स्वेनेति शेषः ।  
+कृतस्वस्त्ययनं कृतमङ्गलानुष्ठानम् । मङ्गलैर्मङ्गलसूक्तैः । "स्वस्ति नो  
+मिमीताम्" इत्यादिभिः ॥ १।२२।२,३ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तथा वसिष्ठ इति । सलक्ष्मणं राममाजुहाव । तयोरविनाभावज्ञानादिति भावः
+
+कृतेत्यादि दशरथेन, स्वयमिति शेषः । कृतस्वस्त्ययनं कृतमङ्गलाचरणम् । मङ्गलैः मङ्गलसूक्तैः मन्त्रितम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तथेति । तथा तेन प्रकारेण वसिष्ठे ब्रुवति सति प्रहृष्टवदनः प्रसन्नमुखः  
+राजा दशरथः सलक्ष्मणं लक्ष्मणसहितं रामं सुतमाजुहाव । एतेन गुरुवाक्ये  
+राज्ञः श्रद्धातिशयः सूचितः
+
+कृतेति । मात्रा तज्जनन्या दशरथेन पित्रा च कृतस्वस्त्ययनं  
+कृतमाङ्गलिकद्रव्यभोजनालङ्कारादिसमर्पणम्, वसिष्ठेन पुरोधसा पुरोहितेन  
+मङ्गलैर्मङ्गलजनकवेदवाक्यैरभिमन्त्रितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ रामविद्यादानानुग्रहैकप्रयोजनागमनाद्विश्वामित्रात् भूष्णूरामब्रह्मणः पुरा स्वसृष्टनित्यभ्रातृप्रभास्वकमहाविद्याशक्तिसम्बन्धोपदेशःतथा वसिष्ठ इत्यादि । आजुहाव । आहूतं च उच्यमानविशेषणकं ददाविति सम्बन्धः
+
+स्वस्त्ययनंमङ्गलानुष्ठानम् । मङ्गलैःमङ्गलाचरणमन्त्रैः, "स्वस्तिरिन्द्रस्खस्ति नो मिमीताम्" इत्यादिभिः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -111,6 +165,23 @@ _____________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And when the auspicious rites had been performed by both Rāma’s father and mother, and when the priest Vasiṣṭha had uttered mantras, king Daśaratha, smelling his son’s crown, with a glad heart, made him over to the descendant of Kuśika.
+</details>
+
+<details><summary>Griffith</summary>
+
+Mother and sire in loving care 
+Sped their dear son with rite and prayer:
+
+Vas'ishtha blessed him ere he went; 
+O'er his loved head the father bent,
+
+And then to Kus'ik's son resigned 
+Ráma with Lakshman close behind.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -219,6 +290,20 @@ Duryodhana of Maha Bharata knows about this rule position and when he wanted to
 
 Smelling his son tenderly upon the crown of his head (_sa putraṃ mūrdhny upāghrāya_), King Daśaratha then gave him over to the son of Kuśika with a deeply contented heart (_suprītenāntarātmanā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राजापि तद्वाक्यश्रवणेन सुप्रीतमनाः सन् रामं ददौ ।
+
+यात्रायां शकुनमाह-तत इति । ववावित्यस्य पृष्ठत इति शेषः । विश्वामित्रगतं तत्संबद्धम् । राजीवं पद्मम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रियं परमप्रीतिविषयीभूतं पुत्रं मूर्ध्नि उपाघ्राय स राजा दशरथः  
+सुप्रीतेनान्तरात्मना मनसा कुशिकपुत्राय विश्वामित्राय ददौ ।  
+द्वयोरेकत्रान्वयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -230,6 +315,26 @@ Smelling his son tenderly upon the crown of his head (_sa putraṃ mūrdhny upā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then there blow a Breeze free from dust and of delicious fed, on witnessing the lotus-eyed Rāma at the hands of Viśvāmitra. And as the high-souled one was about to set out, blossoms began to shower down copiously, accompanied with the sounds of celestial kettle-drums and the loud blares of conch.
+</details>
+
+<details><summary>Griffith</summary>
+
+Standing by Vis'vámitra's side, 
+The youthful hero, lotus-eyed,
+
+The Wind-God saw, and sent a breeze 
+Whose sweet pure touch just waved the trees.
+
+There fell from heaven a flowery rain, 
+And with the song and dance the strain
+
+Of shell and tambour sweetly blent 
+As forth the son of Raghu went.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -300,6 +405,44 @@ Then on seeing the lotus-eyed Rama following Vishvamitra, dustless
 
 All three commentators highlight the three cosmic and royal omens greeting the expedition (_prayāte tu mahātmani_, as Viśvāmitra and Rāma set out upon their mission): a cool, dust-free tailwind blowing from behind (**Tilaka**), a shower of celestial blossoms with divine kettledrums in the sky (_devadundubhinisvanaiḥ_), and the festive sounding of conches and drums within Ayodhyā (**Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रयाते प्रयाणोन्मुखे । स्वप्रयोजनोपक्रमाद्देवानां दुन्दुभिस्वनसहिता पुष्पवृष्टिः, शङ्खादिघोषस्तु स्वनगरजः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ यात्राया शुभनिमित्तसम्पत्तिं दर्शयति तत इत्यादि । गतम् अनुगतम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । विश्वामित्रं गतम् अनुगतम्
+
+पुष्पवृष्टिरिति । प्रयाति यातुमुपक्रान्ते, देवदुन्दुभिनिस्वनश्चावतारप्रयोजनोपक्रमत्वात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मङ्गलसूचकं शकुनमाह तत इति त्रिभिः । तदा गमनसमये राजीवलोचनं  
+विश्वामित्रसहितं रामं दृष्ट्वा ततः सर्वत्र परिपूर्णः सुखस्पर्शः  
+सुखप्रदस्पर्शविशिष्टः विरजस्कः रजोरहितो वायुर्ववौ
+
+पुष्पेति । महात्मनि मुनौ रामे च प्रयाते सति देवदुन्दुभिनिस्वनैः सह महती  
+पुष्पवृष्टिः शङ्खदुन्दुभिनिर्घोषः शङ्खादिनिस्वनश्चासीत् । तुशब्दश्चार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ततो वायुः सुखस्पर्शो विरजस्को ववौ तदा ।
+
+विश्वामित्रगतं रामं दृष्ट्वा राजीवलोचनम् ॥ ४ ॥
+
+अथ यात्रायां सुनिमित्तसम्पत्त्युपदेशः--तत इत्यादि । विरजस्कः । उरःप्रभृतित्वात् कप् । विश्वामित्रगतमिति द्वितीयासमासः ॥ १।२२।३,४ ॥
+
+शङ्खदुन्दुभिनिर्घोषः स्वपुरजः । प्रयाते । प्रयाणोन्मुख इति यावत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -317,6 +460,20 @@ Wearing princely side-locks (kākapakṣa), iguanaskin finger-guards, quivers, b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Viśvāmitra went first, and next the highly famous Rāma with the side-locks, holding the bow. And him followed Sumitrā’s Sun
+</details>
+
+<details><summary>Griffith</summary>
+
+The hermit led: behind him came 
+The bow-armed Ráma, dear to fame,
+
+Whose locks were like the raven's wing; 
+Then Lakshman, closely following.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -367,6 +524,23 @@ Viśvāmitra walked in front (_viśvāmitro yayāv agre_); behind him walked Rā
 
 **Śiromaṇi** glosses _kākapakṣadharaḥ_ as wearing the youthful Kṣatriya side-locks flanking the central crest (_śikhāpārśvadvayasaṃbandhi-kekipakṣasadṛśa-keśasaṃhatiḥ_), while **Tilaka** explains _dhanvī_ not merely as carrying a bow, but as having thoroughly mastered the science of archery (_dhanurvidyākṛtaśramaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धन्वी धनुर्विद्याकृतश्रमः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गमनप्रकारं वर्णयन्नाह विश्वामित्र इत्यादिभिः । अग्रे विश्वामित्रो ययौ ।  
+ततस्तत्पश्चान्महायशाः सर्वत्र परिपूर्णकीर्त्तिः काकपक्षधरः धन्वी  
+धनुर्धारी रामश्च ययौ । सौमित्रिर्लक्ष्मणस्तं राममन्वगात् अन्वगच्छत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ धर्मप्रयुक्तगतिविशेषोपदेशः--विश्वामित्र इत्यादि । धन्वी--धनुष्मान् । व्रीह्यादित्वादिनिः । उकारान्तो ऽप्यस्ति धनुश्शब्दः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -376,6 +550,20 @@ Viśvāmitra walked in front (_viśvāmitro yayāv agre_); behind him walked Rā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And equipped with quivers, and with bows in hand, gracing the ten cardinal points and resembling three-hooded serpents, they followed the high-souled Viśvāmitra, like the two stalwart Aśvins following the Grand-sire.
+</details>
+
+<details><summary>Griffith</summary>
+
+The Gods and Indra, filled with joy, 
+Looked down upon the royal boy,
+
+And much they longed the death to see 
+Of their ten-headed enemy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -448,6 +636,40 @@ Wearing quivers of arrows (_kalāpinau_) and holding bows in their hands (_dhanu
 
 Why are Rāma and Lakṣmaṇa compared to two three-headed serpents (_triśīrṣāv iva pannagau_)? All three commentators explain that each prince’s head flanked by the two quivers (or bow-tip and quiver) rising above his shoulders resembled three reared hoods (_pratyekaṃ tūṇīradvayadhāraṇāc chirobhyāṃ ca triśīrṣāv ivety upamānam_). **Tilaka** further cites the _Padmapurāṇa_ (_pakṣī tārkṣyaḥ samāgamya trīṇi cāstrāṇi kārmukam..._) stating that Garuḍa invisibly bestowed divine Vaiṣṇava quivers, swords, and bows upon the two brothers for the slaying of Tāṭakā and Subāhu.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कलापिनौ सतूणीरौ । शोभयानौ प्रकाशयन्तौ शस्त्रतेजसा । मुगभाव आर्षः । त्रिशीर्षाविव पन्नगौ । स्कन्धस्थितधनुषा पृष्ठबद्धतूणीरेण मस्तकेन च त्रिशीर्षत्वम् । यद्वा प्रत्येकं तूणीरद्वयधारणात्त्रिशीर्षत्वम् । धनुषः पाणावुक्तत्वात् । अत्रेदं तूणीरादि वैष्णवं गरुडेन दत्तं रामाय ताटकासुबाहुवधाय मारीचस्य समुद्रे पातनाय च । न हि प्राकृतशस्त्रसाध्यमेतत् । तदुक्तं पाद्मे-ऽपक्षी तार्क्ष्यः समागम्य त्रीणि चास्त्राणि कार्मुकम् । सर्वभूतैरदृश्यः सन्दत्त्वा ताभ्यां पुनर्ययौ ॥ ऽ इति । अस्त्राणि शस्त्राणि खङ्गचर्मतूणीररूपाणि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विश्वामित्र इति । धन्वी धनुष्मान् । व्रीह्यादित्वादिनिः
+
+कलापिनावित्यादिसार्द्धश्लोक एकान्वयः । कलापिनौ तूणीरधारिणौ "कलापो भूषणे  
+बर्हे तूणीरे संहतावपि" इत्यमरः । शोभयानौ प्रकाशयन्तौ । आने  
+मुगभावश्छान्दसः । विश्वस्य मित्रं विश्वामित्रः "मित्रेचर्षौ" इति  
+विश्वशब्दस्य दीर्घः । श्रुतिश्च "तस्यों विश्वं मित्रमासीद्यदिदं किञ्च  
+तस्माद्विश्वामित्र इत्याचक्षते" इति । प्रत्येकं  
+तूणीरद्वयधारणाच्छिरोभ्यां च त्रिशीर्षाविवेत्युपमानम्,  
+धनुस्तूणीरशरधरत्वाद्वा । अक्षुद्रौ अनल्परूपवीर्यादिवैभवौ
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कलापिनावित्यादि । कलापिनौ तूणीरधरौ । शोभयानौ प्रकाशयन्तौ । विश्वस्य मित्रं विश्वामित्रः "मित्रे चर्षौ" इति विश्वशब्दस्य दीर्घः । प्रत्येकं तृणीरद्वयधारणात् त्रिशीर्षावित्युपमानम् । "पञ्चशीर्षाविवोरगौ" इति पाठे तूणीरद्वयं भुजद्वयं शिरोश्चेति प्रत्येकं पञ्चकस्य विद्यमानत्वात् पञ्चशीर्षावित्युक्तिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव विशदयन्नाह कलापिनावित्यादिभिः । कलापिनौ तूणीरधरौ धनुष्पाणी  
+धनुर्युक्तपाणिविशिष्ठौ दशदिशः शोभयानौ प्रकाशयन्तौ त्रिशीर्षौ पन्नगौ इव  
+शिरस्त्रयविशिष्टपन्नगसदृशौ अक्षुद्रौ दर्शनमात्रेण क्षुद्रतानिवर्तकौ  
+पितामहमश्विनाविव अनुजग्मतुः । त्रिशीर्षत्वं च स्कन्धद्वयस्थिततूणीरद्वयेन  
+शिरसा च । पञ्चशीर्षाविवोरगावितिपाठे तत्वन्तु उन्नतस्कन्धद्वयेन शिरसा  
+चेति बोध्यम् । सार्द्धश्लोक एकान्वयी । आगमशास्त्रस्यानित्यत्वान्मुगभावः  
+। ऽकलापो भूषणे बर्हे तूणीरे संहतावपिऽ इत्यमरः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -457,6 +679,15 @@ Why are Rāma and Lakṣmaṇa compared to two three-headed serpents (_triśīr�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ráma and Lakshman paced behind 
+That hermit of the lofty mind.
+
+As the young As'vins, heavenly pair, 
+Follow Lord Indra through the air.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -490,6 +721,18 @@ Those two high-minded princes (_akṣudrau_) followed him just as the twin Aśvi
 
 All three commentators explain _baddhagodhāṅgulitrāṇau_ as wearing archer’s finger-guards crafted of iguana leather (_godhācarmakṛtāṅgulitrāṇam_) bound upon their hands; **Tilaka** rejects the view that _godhā_ alone means an arm-guard here, noting that pairing it separately with _aṅgulitrāṇa_ would create tautology (_paunaruktyāpatteḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अक्षुद्रावनल्परूपवीर्यादिमन्तौ । शोभयन्तौ । विश्वामित्रमिति शेषः ।
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अनुजग्मतुरक्षुद्रौ पितामहमिवाश्विनौ ।
+
+कलापिनौसतूणीरौ । "कलापो भूषणे बर्हे तूणीरे संहतावपि" । शोभयानौआने मुगभावश्छान्दसः, प्रकाशयन्ताविति यावत् । प्रत्येकं तूणीरद्रयधारणात् त्रिशीर्षपन्नगोपमानम् । अक्षुद्रौ--अनल्पवीर्यादिवैभवौ । अत एवाश्विनोपमानम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -502,6 +745,33 @@ All three commentators explain _baddhagodhāṅgulitrāṇau_ as wearing archer�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Those effulgent ones of faultless limbs went in the wake of the ascetic, illumining him with their grace. And like to those sons of him Skandha and Viśākha following the incomprehensible deity, Sthāṇu, those youthful brothers of comely persons and faultless limbs Rāma and Lakṣmaṇa, highly effulgent, carrying bows in hand, adorned with ornaments, and equipped with scimitars, with their fingers encased in Guana skin, flamingly followed Kuśika’s son, beautifying him with their splendour.
+</details>
+
+<details><summary>Griffith</summary>
+
+On arm and hand the guard they wore, 
+Quiver and bow and sword they bore;
+
+Two fire-born Gods of War seemed they. He, S'iva's self who led the way. [^gr1_1_24_p2_n1] [^gr1_1_24_p2_n2] [^gr1_1_24_p2_n3] [^gr1_1_24_p2_n4]
+
+[^gr1_1_24_p2_n1]: Youths of the Kshatriya class used to leave unshorn the side locks of their hair. These were called Káka-paksha, or raven's wings.
+
+[^gr1_1_24_p2_n2]: The Rákshas or giant Rávan, king ot Lanká.
+
+[^gr1_1_24_p2_n3]: The meaning of As'vins (from as'va a horse, Persian asp, Greek ἵιππος, Latin equus, Welsh *eck, is Horsemen. They were twin deities of whom frequent mention is made in the Vedas and the Indian myths. The As'vins have much in common with the Dioscuri of Greece, and their mythical genealogy seems to indicate that their origin was astronomical. They were, perhaps, at first the morning star and evening star. They are said to be the children of the sun and the nymph As'viní, who is one of the lunar asterisms personified. In the popular mythology they are regarded as the physicians of the Gods. GORRESIO.
+
+[^gr1_1_24_p2_n4]: The word Kumára, (a young prince, h Childe, is also a proper name of Skanda or Kártikeya God of War, the son of S'iva and Umá. The babe was matured in the fire. See Appendix, Kártikeii Generatio.
+
+Upon fair Sarjú's southern shore 
+They now had walked a league and more,
+
+When thus the sage in accents mild 
+To Ráma said: 'Beloved child,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -579,6 +849,58 @@ And on going one and half yojana distance Vishvamitra addressed Rama in a harmon
 
 **10:** Those two youthful princes of shapely form (_kumārau cāruvapuṣau_), the brothers Rāma and Lakṣmaṇa (_bhrātarau rāmalakṣmaṇau_), following in his train, radiant with splendor and irreproachable (_aninditau_), graced the son of Kuśika—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बद्धं गोधाचर्मकृतमङ्गुलित्राणं ययोस्तौ । गोधा हस्तत्राणमिति कश्चित् । अङ्गुलित्राणस्य पौनरुक्त्यापत्तेस्तच्चिन्त्यम् ।
+
+शोभयेतामित्याडभावश्छान्दसः ।
+
+स्थाणुं रुद्रम् । पावकी स्कन्दविशाखौ । अध्यर्धयोजनमर्धाधिकयोजनम् । षट्क्रोशमिति यावत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदेत्यादिसार्द्धश्लोकद्वयमेकान्वयम् । बद्धं गोधाचर्मकृताङ्गुलित्राणं  
+ययोस्तौ तथा । गोधा हस्तत्राणमित्येके । द्युतिः सामान्यशोभा, श्रीः  
+विशेषशोभा, शोभयेतां व्यत्ययेन लङर्थे लोट् । विश्वामित्रमनुयातौ  
+रामलक्ष्मणौ स्थाणुमनुयातौ कुमाराविवाशोभेतामित्यर्थः । स्थाणुं रुद्रम्,  
+पावकी पावकात्प्रादुर्भूतौ स्कन्दविशाखौ "ततो ऽभवच्चतुर्मूर्तिः क्षणेन  
+भगवान् प्रभुः । स्कन्दो विशाखः शाकश्च नैगमेषश्च पृष्ठतः ॥ " इति  
+भारतोक्तेः। अचिन्त्यम् अचिन्त्यवैभवम् ॥ १।२२।८,९ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदेत्यादि । गोधा हस्तत्राणम् । पावकी स्कन्दविशाखौ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इदानीं ताभ्यां मुनेः परमा शोभा जातेति बोधयन्नाह तदेतिसार्धश्लोकद्वयेन ।  
+तदागमनकाले धनुष्पाणी धनुर्युक्तपाणिविशिष्टौ स्वलङ्कृतौ  
+अप्राकृतालङ्कारविशिष्टौ बद्धं गोधाङ्गुलित्राणं  
+गोधाचर्मनिर्मिताङ्गुलित्राणं याभ्याम्, खड्गवन्तौ खड्गविशिष्टौ महाद्युती  
+परमप्रकाशशिष्टौ चारुवपुषौ अतिसुन्दरशरीरौ अनुयातौ विश्वामित्रानुगन्तारौ  
+श्रिया परस्परशरीरकान्त्या दीप्तौ प्रकाशितौ अनिन्दितौ  
+निन्दाकर्तृत्वाभाववन्तौ पावकी कुमराविव पावकप्रादुर्भूतस्कन्धविशाखसदृशौ  
+कुमारौ भ्रातरौ रामलक्ष्मणौ अचिन्त्यं चिन्तयितुमशक्यं स्थाणुं देवमिव  
+देवशम्भुसदृशं कुशिकपुत्रं विश्वामित्रं शोभयेताम् अशोभयेताम् । अड्विरहः  
+आगमशास्त्रस्यानित्यत्वात्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+बद्धगोधाङ्गुलित्राणौ खड्गवन्तौ महाद्युती ।
+
+कुमारौ चारुवपुषौ भ्रातरौ रामलक्ष्मणौ ॥ ९ ॥
+
+अनुयातौ श्रिया दीप्त्या शोभयेतामनिन्दितौ ।
+
+स्थाणुं देवमिवाचिन्त्यं कुमाराविव पावकी ॥ १० ॥
+
+बद्धं गोधाचर्मकृतमङ्गुलित्राणं ययोस्तौ तथा । शोभयेतामिति । लङि आताम् । अडभावश्छान्दसः । स्थाणुः रुद्रः । अचिन्त्यंअचिन्त्यवैभवम् । पावकी इति । पावकस्याग्नेरपत्यम् । अत इञ् । पावकी द्वौ कुमारौ सुब्रह्मण्याविवेत्यभूतोपमान्तः । पावकित्वविशेषणं तेजोविशेषवत्त्वद्योतनाय ॥ १।२२।८,९,१० ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -597,6 +919,20 @@ After walking one and a half yojanas along the southern bank of the Sarayū, Vi�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And having proceeded over half a Yojana, and arriving at the right bank of the Sarayū, Viśvāmitra addressed these sweet words to Rāma, O Rāma! do you, O child, take of this water: let no delay occur.
+</details>
+
+<details><summary>Griffith</summary>
+
+This lustral water duly touch; 
+My counsel will avail thee much.
+
+Forget not all the words I say, 
+Nor let the occasion slip away.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -682,6 +1018,40 @@ _____________
 
 Why was Viśvāmitra’s voice so sweet? **Govindarāja** remarks: because he spoke with love and because the very name _Rāma_ delights the ear (_bhaktipūrvakoccāraṇād rāmanāmnaḥ śravaṇānandakaratvāc ca_)! Knowing the young princes would feel hunger and thirst after six _krośas_ (**Tilaka**), the sage bids Rāma perform _ācamana_ (_salilaṃ gṛhāṇa = śuddhācamanaṃ kuru_) before mealtime passes (_kālasya paryayaḥ = annabhojanakālasyātikramaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तावद्दूरगमनेन बालकयोः क्षुत्तृट्पीडाप्रादुर्भावस्यावश्यकत्वान्महर्षिविनाप्यन्नं परमतृप्तये दिव्ये विद्ये उपदेष्टुमाह-वत्स रामेत्यादि । सलिलं गृहाण शुद्धाचमनं कुरु । कालस्यान्नभोजनकालस्य । पर्ययोऽतिक्रमः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अध्यर्द्धेति । अधिकमर्द्धं यस्मिन् तदध्यर्द्धम्, अध्यर्द्धं च तत् योजनं  
+च अध्यर्द्धयोजनम्, सार्द्धयोजनमितियावत् । तावद्दूरगमनेन बालयोः  
+क्षुत्तृट्पीडा माभूदिति तन्निवर्तकविद्याद्वयोपदेशाय आह्वयते रामेति ।  
+मधुरां भक्तिपूर्वकोच्चारणात् रामनाम्नः श्रवणानन्दकरत्वाच्च
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अध्यर्धयोजनम् अर्धाधिकयोजनम्,षट्क्रोशमिति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अध्यर्द्धेति । विश्वामित्रः सरय्वा दक्षिणे तटे अध्यर्धयोजनं सार्द्धयोजनं  
+गत्वा रामेति मधुरां वाणीमभ्यभाषत
+
+तद्भाषणमेवाह गृहाणेति । हे वत्स सलिलं त्वं गृहाण आचमनं कुर्वित्यर्थः ।  
+तत्र हेतुः कालविपर्ययः अवश्यकर्त्तव्यकालातिक्रमः मा भूत् । तथा अनन्तरं  
+मन्त्रग्रामं बलां बलाख्यामतिबलामतिबलाख्यां विद्यां गृहाण । तथाशब्द  
+आनन्तर्ये
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अध्यारूढमर्धं यस्मिन् तत् अध्यर्धम्, ततः कर्मधारयः, सार्धयोजनमिति यावत् । तावद्दूरगमने बालकयोः क्षत्तृड्पीडाप्रादुर्भावस्यावश्यकत्वात् महावैभव ऋषिर्विना ऽप्यत्रं परमतृप्तये दिव्यविद्ये उपदिशति--रामेत्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -743,6 +1113,44 @@ Why was Viśvāmitra’s voice so sweet? **Govindarāja** remarks: because he sp
 
 All three commentators explain _mantragrāmam_ as the mantra-body of _Balā_ and _Atibalā_ (while **Tilaka** also notes a view referring it to the hundred missiles). **Tilaka** notes that _gṛhāṇa tvam_ includes Lakṣmaṇa by _upalakṣaṇa_, freeing both from fatigue, fever, and rākṣasa ambush.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्त्रग्रामं बलाविद्यासंज्ञकं मन्त्रसमूहम् । तथातिबलासंज्ञकं च । अन्ये तु-प्रागुक्तदिव्यास्त्रशतरूपं मन्त्रसमूहम् । तथा प्रकृतोपयोगिन्यौ बलातिबलाख्ये च विद्ये इत्यर्थः । परंत्वत्र बलातिबलयोरेव दानम् । अन्येषां तु दानमग्रे भविष्यतीत्याहुः । गृहाण
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गृहाणेति । सलिलं गृहाण, शुद्धाचमनं कुर्वित्यर्थः । विपर्ययो ऽतिक्रमः,  
+विलम्ब इति यावत् । मन्त्रग्रामं मन्त्रसमष्टिरूपाम्, इदं बलातिबलयोः  
+प्रत्येकं विशेषणम्
+
+तद्ग्रहणफलमाह न श्रम इत्यादि । विपर्ययः अन्यथाभावः, भविष्यतीति शेषः ।  
+सुप्तं, त्वामिति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गृहाणेति । कालस्य पर्ययः अतिक्रमः । मन्त्रग्रामं मन्त्रसमूहम् । बलातिबलाख्यां विद्यां गृहाणेति सम्बन्धः । विपर्ययः अन्यथाभावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बला ऽतिबलाविद्याप्रभावं वर्णयन्नाह न श्रम इत्यादिभिः । तवानघ तवानां  
+समीपं प्राप्तानां न अघं यस्मात्तत्सम्बोधनं हे तवानघ आश्रितपापनिवर्तक राम  
+अते विद्ययोः प्राप्तौ सत्यां श्रमो न
+
+भ्रमश्च न रूपस्य विपर्ययश्च न नैर्ऋताः राक्षसाः सुप्तं प्रमत्तमनवधानं वा  
+न धर्षयिष्यन्ति पराभवितुं प्रगल्भा भविष्यन्ति । लृडुपात्तकालाविवक्षा  
+"कर्तुरीप्सततमम्" इत्यादाविव । एको वाशब्दश्चार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सलिलं गृहाणेति । शुद्धाचमनं कुर्विति यावत् । पर्ययःअतिक्रमः । मन्त्रग्रामंमन्त्रसमूहम्प्रागुक्तजयासुतादिव्यास्त्रशतम्, तथा प्रकृतोपयोगिन्यौ बलामतिबलां च विशिष्य गृहाण । अत्र त्वमित्याद्येकवचनेन रामस्यैव विद्योपदेश इति प्रतिभाति । इदं तु रामस्य विद्योपदेशप्राधान्यद्योतनमात्रम्, उपलक्षणं च लक्ष्मणविद्योपदेशस्यापीति द्रष्टव्यम् । प्रत्यक्षक्षुत्पिपासाशान्तिभावीन्द्रजिज्जयादिगुरुकार्याणां च दिव्यानुग्रहाभावे असाध्यत्वात्
+
+अथ बलातिबलयोरेव विशिष्य फलोपदेशःन श्रम इत्याति । बहुदूरगमनादावपीति शेषः । तेतव । रूपविपर्ययःवैवर्ण्यम् । प्रमत्तंक्रीडाव्याक्षिप्तचित्तम् । धर्षणंअभिभवः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -752,6 +1160,29 @@ All three commentators explain _mantragrāmam_ as the mantra-body of _Balā_ and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you receive the mantras Bala and Atibala, and you will not feel fatigue or fever or undergo any change of look, and whether asleep or heedless, the Rākṣasas will not be able to surprise you. And, O Rāma, the might of your arms will be unequalled in this world,—nay, in all the three worlds.
+</details>
+
+<details><summary>Griffith</summary>
+
+Lo, with two spells I thee invest, 
+The mighty and the mightiest.
+
+O'er thee fatigue shall ne'er prevail, 
+Nor age or change thy limbs assail.
+
+Thee powers of darkness ne'er shall smite 
+ln tranquil sleep or wild delight.
+
+No one is there in all the land 
+Thine equal for the vigorous hand.
+
+Thou, when thy lips pronounce the spell, 
+Shalt have no peer in heaven or hell,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -774,6 +1205,23 @@ All three commentators explain _mantragrāmam_ as the mantra-body of _Balā_ and
 
 “Nor shall the rākṣasas (_nairṛtāḥ_) ever overpower you, whether you are asleep or off guard (_suptaṃ pramattaṃ vā_). In the might of your arms (_bāhvoḥ vīrye_), no one upon the earth shall be your equal (_na sadṛśaḥ pṛthivyām asti kaścana_)—
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+न श्रम इति । प्रमत्तं प्रमादयुक्तम्, कार्यान्तरव्यासङ्गादिना असावधानमिति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+न बाह्वोरिति । बाह्वोः विद्याधारिजनभुजयोर्वीर्ये सदृशः त्रिषु लोकेषु  
+पृथिव्यां त्रिलोकीस्थाने कश्चन जातो नास्ति न च भविष्यति ।  
+अभवदित्यस्याप्युपलक्षणमेतत् । श्लोकद्वयमेकान्वयि । वाशब्दश्चार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पृथिव्यामस्तीति । वर्तमानसामीप्ये भविष्यति लट् । न भविष्यन्ति इति यावत् । न केवलं पृथिव्यां अपि तु त्रिष्वित्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -783,6 +1231,17 @@ All three commentators explain _mantragrāmam_ as the mantra-body of _Balā_ and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you, O Rāghava, recite Bala and Atibala, O child!
+</details>
+
+<details><summary>Griffith</summary>
+
+None in the world with thee shall vie, 
+O sinless one, in apt reply,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -843,6 +1302,23 @@ Viśvāmitra extols Balā and Atibalā as the mind-born daughters of Pitāmaha B
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+And, O sinless one, when you have secured these two kinds of knowledge, none in this world will equal you in good fortune, or in talent or in philosophic wisdom, or in subtle apprehension, or in the capacity of answering a controversialist; for Bala and Atibala are the nurses of all knowledge.
+</details>
+
+<details><summary>Griffith</summary>
+
+In fortune, knowledge, wit, and tact, 
+Wisdom to plan and skill to act.
+
+This double science take, and gain 
+Glory that shall for aye remain.
+
+Wisdom and judgment spring from each 
+Of these fair spells whose use I teach.
+</details>
+
 <details><summary>मूलम्</summary>
 
 न सौभाग्ये न दाक्षिण्ये न ज्ञाने बुद्धिनिश्चये ।  
@@ -887,6 +1363,24 @@ Viśvāmitra extols Balā and Atibalā as the mind-born daughters of Pitāmaha B
 
 **Tilaka** distinguishes _jñānam_ (_tattvajñānam_, higher metaphysical knowledge) from _buddhiniścayaḥ_ (_aihikaviṣayaḥ_, decisive judgment in worldly affairs) and _uttare prativaktavye_ (_vādinaṃ prativaktavye uttare_, refuting an disputant in debate). Why are _Balā_ and _Atibalā_ called the “mothers of all knowledge” (_sarvajñānasya mātarau_)? **Tilaka** explains that by dispelling mental stupor, fainting, and hunger (_apratibhāmūrcchākṣudhādinivṛtti-sāmarthyavattvāt sarvajñānajanake_), they keep the intellect ever luminous.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नेति । ज्ञाने सूक्ष्मार्थदर्शने । बुद्धिनिश्चये बुद्ध्या कार्यनिश्चये
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव विशदयन्नाह बलामिति । हे राघव हे अनघ यद्यपि लोके  
+प्राकृताप्राकृतजनेषु सौभाग्ये तव समो नास्ति न च भविता । दाक्षिण्ये  
+सामर्थ्यातिशये च समो न ज्ञाने ज्ञापने समो न बुद्धिनिश्चये बुद्धिजन्ये  
+निश्चये समो न
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सौभाग्ये इत्यादिकं पदम् । ज्ञानंतत्त्वज्ञानम् । बुद्धिनिश्चयः ऐहिकविषयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -896,6 +1390,17 @@ Viśvāmitra extols Balā and Atibalā as the mind-born daughters of Pitāmaha B
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O Rāma, O foremost of men, if you recite Bala and Atibala on the way, neither hunger nor thirst will exercise you, O descendant of Raghu!
+</details>
+
+<details><summary>Griffith</summary>
+
+Hunger and thirst unknown to thee, 
+High in the worlds thy rank shall be.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -933,6 +1438,22 @@ Viśvāmitra extols Balā and Atibalā as the mind-born daughters of Pitāmaha B
 
 “Once this pair of sacred sciences is acquired (_etadvidyādvaye labdhe_), none shall ever equal you (_na bhavet sadṛśas tava_); for _Balā_ and _Atibalā_ are the very mothers of all knowledge (_sarvajñānasya mātarau_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एतदिति । सर्वज्ञानस्य मातरौ सर्वमन्त्रजन्यज्ञानस्य कारणभूतौ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रतिवक्तव्ये उत्तरे समो न । तथापि ते तव बलामतिबलां च लब्धे मदुपदेशादपि  
+प्राप्ते एतद्विद्याद्वये अतः अमृतहेतुभूतस्त्वं पथि मार्गे पठ । एतेन  
+स्वमर्यादापालकत्वं स्मरेति प्रार्थना सूचिता । तेन ऋषेः परमधार्मिकत्वं  
+व्यक्तम् । कथमनयोरेतादृशः प्रभाव इत्यत आह यतः बला अतिबला च विद्ये  
+सर्वज्ञानस्य मातरौ हेतू । एवो ऽनुक्तसमुच्चयार्थस्तेन  
+सकलातिशयैश्वर्यहेतुतवसङ्ग्रहः । ऽएतद्विद्याद्वये लब्धे न भवेत्सदृशस्तवऽ  
+इति भट्टपाठः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -943,6 +1464,21 @@ Viśvāmitra extols Balā and Atibalā as the mind-born daughters of Pitāmaha B
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For these two spells with might endued, 
+Are the Great Father's heavenly brood,
+
+And thee, O Chief, may fitly grace, 
+Thou glory of Kakutstha's race.
+
+Virtues which none can match are thine, 
+Lord, from thy birth, of gifts divine,
+
+And now these spells of might shall cast 
+Fresh radiance o'er the gifts thou hast.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1005,6 +1541,31 @@ Viśvāmitra extols Balā and Atibalā as the mind-born daughters of Pitāmaha B
 
 **Śiromaṇi** observes that as the Supreme Person whose form is non-material bliss (citing Śruti _ānandarūpam amṛtaṃ yad vibhāti_ and Smṛti _yo vetti bhautikaṃ dehaṃ rāmasya paramātmanaḥ..._), Rāma is never subject to physical hunger or thirst; yet, as v. 19a declares, he accepts the twin _vidyās_ for the protection of the world (_sarvalokasya guptaye_) and to model righteous conduct (_svamaryādā-pālakatvam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पाथि पाठस्य फलमाह क्षुदिति । हे राघव नरोत्तमराम पथि बलामतिबलां च पठतः  
+पुरुषस्य ते प्रसिद्धे क्षुत्पिपासे नैव भविष्येते । अत्र प्रकरणे  
+प्रातिभासिको ऽर्थो न युज्यते । "आनन्दरूपममृतं यद्विभाति" ऽयो वेत्ति  
+भौतिकं देहं रामस्य परमात्मनः । स सर्वस्माद्बहिः कार्यः  
+श्रौतस्मार्तविधानतःऽ इत्यादिश्रुतिस्मृतिभिः प्रतिषिद्धभौतिकत्वस्यापत्तेः
+
+विद्याग्रहणे लोकोपकृतिरस्तीत्याह गृहाणेति । हे रघुनन्दन सर्वलोकस्य  
+गुप्तये रक्षायै विद्याद्वयं गृहाण । तत्र हेतुः यतः त्वयि  
+विद्याद्वयमधीयाने सति भुवि सर्वलोके अतुलं यशः । चकारेण प्रतापश्च  
+भविष्यत्येव । अपिरेवार्थे । सर्वलोकस्य गुप्तये इत्यनेन  
+स्वतःसिद्धनित्यसकलपरमकल्याणगुणकस्य सर्वेश्वरेश्वरस्य  
+सर्वविद्यानियन्तुर्विद्यया न प्रयोजनमिति ध्वनितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+क्षुत्पिपासे न ते राम भविष्येते नरोत्तम
+
+मातराविति । ऽबुभुक्षितं न प्रतिभाति किञ्चित्ऽ इति न्यायेन सर्वाप्रतिभामूलक्षुधादिनिवृत्यसाधारणसामर्थ्यात्
+
+नृपतेरिति पुत्रकेति शेषः । अधीयाने त्वयि पथि क्षुत्पिपासे न भविष्येते इति योजना । अपि च यशश्चातुलं भुवि भविष्यति इति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1014,6 +1575,11 @@ Viśvāmitra extols Balā and Atibalā as the mind-born daughters of Pitāmaha B
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And if you recite these, you will attain fame on earth. Those sciences fraught with energy are the daughters of the Grandsire.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1050,6 +1616,20 @@ Viśvāmitra extols Balā and Atibalā as the mind-born daughters of Pitāmaha B
 
 Looking back after the manner of a lion’s gaze (_siṃhāvalokananyāyena_, **Śiromaṇi**), Viśvāmitra reveals why these two sciences possess such cosmic potency: they are the mind-born daughters of Lord Brahmā himself (_pitāmahasute = brahmaṇaḥ pūrvaṃ prādurbhūte_, **Tilaka**, **Śiromaṇi**), and Rāma alone is worthy to receive them.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विद्येति । विद्याद्वयमधीयाने । त्वयीति शेषः । भवेदित्यध्याहार्यम् । पितामहसुते विद्ये
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सिंहावलोकनन्यायेन विद्ययोः सर्वविद्याहेतुत्वे कारणं वदन्नाह पितामहेति ।  
+हे काकुत्स्थ हे धार्मिक तेजस्समन्विते परमतेजोविशिष्टे एते द्वे विद्ये  
+पितामहसुते ब्रह्मणः पूर्वं प्रादुर्भूते । अतः सदृशः  
+अनयोर्विद्ययोर्योग्यस्त्वमतस्तव तुभ्यं दातुं समर्पयितुं मे मनो ऽस्तीति  
+शेषः । हिर्हेतौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1060,6 +1640,11 @@ Looking back after the manner of a lion’s gaze (_siṃhāvalokananyāyena_, **
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+I intend to confer them upon you, O Kākutstha; and, O lord of earth, they are worthy to be conferred upon you; and they are possessed of various virtues. You need not entertain any doubt about it. And if you bear them in consonance with the precepts, they will prove of manifold good to you.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1116,6 +1701,37 @@ _________________
 
 “I am resolved to bestow them upon you (_pradātuṃ tava kākutstha_), for you alone are worthy of them (_sadṛśas tvaṃ hi pārthiva_), O prince! Admittedly (_kāmam_), all these manifold virtues already abide naturally in you—of this there is no doubt (_bahuguṇāḥ sarve tvayy ete nātra saṃśayaḥ_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रदातुमिति । तव प्रदातुं त्वमेव सदृशो नान्य इति योजना
+
+एतदुपपादयति काममिति । एते पूर्वोक्ताः सौभाग्यादयः । कामं प्रकामं त्वयि  
+सन्ति । यद्यपि तथापि तपसा सम्भृते लब्धे एते विद्ये । त्वदुपदेशात्  
+बहुरूपे लोके बहुधा विस्तृते भविष्यतः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रदातुमिति । तव त्वमेव सदृशः
+
+काममिति । एते पूर्वोक्ताः सौभाग्यादयो गुणाः । तपसा नियमेन । सम्भृते बहुरूपे बहुफलप्रदे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+काममिति । एते विद्याद्वयकार्यत्वेनोक्ता बहुगुणाः वीरे त्वयि कामं यद्यपि  
+सन्ति अत्र संशयो न तथापि तपसा सम्भृते मया तपोबलेन अर्जिते एते द्वे  
+विद्ये बहुरूपे त्वदुपदेशाद्विस्तृते भविष्यतः । अतः इमे विद्ये त्वया  
+ग्रहीतव्ये इत्यर्थः । चकारो यद्यपीत्यर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं वैभवः कुतः तयोरित्यत्राहपितामहेत्यादि । एते तवते प्रदातुं योग्ये । धार्मिकस्त्वं हि सदृश इति । ब्रह्मपुत्रौ, प्रागुक्तब्रह्मपुत्रांश्च प्रदातुं त्वं हि पात्रं, ब्रह्मांशत्वात् । अत एव तत्प्रदानोचितपरधर्मवत्वाच्च
+
+अपि च । एते इति व्यत्ययात्प्रथमा, एतयोः सम्प्रदानयोग्याः सर्वे बहुगुणाः त्वयि सन्त्येव, नात्र संशयः । अतो मम तपसा सम्भृतेप्राप्ते एते त्वयि कामंअभ्यधिकं बहुरूपेबहुवीर्यविलासवैभवे भविष्यतः । न चात्र संशयः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1133,6 +1749,23 @@ Sipping water in purification, Rāma receives Balā and Atibalā and shines like
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereat Rāma with a cheerful countenance sipping water with a purified body received those sciences from the Maharṣi of subdued soul.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then Ráma duly touched the wave, 
+Raised suppliant hands, bowed low his head,
+
+And took the spells the hermit gave 
+Whose soul on contemplation fed.
+
+From him whose might these gifts enhanced, 
+A brighter beam of glory glanced:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1178,6 +1811,20 @@ Then Rama on touching water to purify himself received those teachings from the
 **22.21–22 (tapasā saṃbhṛte & bahurūpe bhaviṣyataḥ)**
 
 Completing v. 20cd, **Govindarāja** and **Śiromaṇi** explain that although Rāma already possesses every virtue innately, the two sciences nurtured by Viśvāmitra’s asceticism (_tapasā saṃbhṛte_) will gain manifold glory in the world by being imparted to Rāma (_tvadupadeśāl loke bahudhā vistṛte bhaviṣyataḥ_). **Tilaka** adds that when held (_dhṛte_) by Rāma—the embodied goal of all _tapas_ (_taporūpeṇa bhavatā_)—they yield fruits surpassing even Śāstric promise.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । जलं स्पृष्ट्वा, आचम्येत्यर्थः । भावितात्मनः ध्यातात्मस्वरूपात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विश्वामित्राज्ञापनानन्तरकालिकं रामवृत्तमाह तत इति । ततः  
+विश्वामित्राज्ञापनानन्तरं प्रहृष्टवदनः प्रसन्नमुखः शुचिः  
+सर्वपवित्रत्वहेतुः रामः जलं स्पृष्ट्वा आचम्येत्यर्थः भावितात्मनः भावितः  
+परिशीलितः आत्मा ईश्वरनियन्ता येन तस्मात् महर्षेस्ते बला ऽतिबले विद्ये  
+जग्राह
 </details>
 </details>
 
@@ -1251,6 +1898,23 @@ Throughout this chapter Vishvamitra addresses Rama alone to learn the hymns. It
 
 Duly received those two sacred sciences (_pratijagrāha te vidye_) from the great sage of purified soul (_maharṣer bhāvitātmanaḥ_). Illumined by those sciences (_vidyāsamudito_), Rāma of mighty valor (_bhūrivikramaḥ_) shone forth (_śuśubhe_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विद्येति । विद्यासमुदितः समुदितविद्यः, लब्धविद्य इति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विद्येति । विद्यासमुदितो विश्वामित्रोपदिष्टविद्यासंयुक्तः अत एव  
+भूरिविक्रमः विद्याप्रभावं प्रकटयितुं प्रकटीकृतस्वीयबहुप्रतापः रामः शरदि  
+शरत्काले सहस्ररश्मिर्भगवान् दिवाकर इव शुशुमे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स्वतः सहस्ररश्मेः कालविशेषो यथा विशेषाभिव्यक्तिकारकः, एवं स्वतो भूरिविक्रमो रामो विद्यासम्बन्धादभ्यधिकं शुशुभे इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1260,6 +1924,25 @@ Duly received those two sacred sciences (_pratijagrāha te vidye_) from the grea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And furnished with the sciences, Rāma of dreadful prowess appeared resplendent, even like the adorable autumnal Sun invested with a thousand rays.
+
+Then Rāma having rendered to Kuśika’s son all the duties pertaining to a spiriṃal guide, the three happily spent that night on the banks of the Sarayū.
+</details>
+
+<details><summary>Griffith</summary>
+
+So shines in all his autumn blaze 
+The Day-God of the thousand rays.
+
+The hermit's wants those youths supplied, 
+As pupils use to holy guide.
+
+And then the night in sweet content 
+On Sarjú's pleasant bank they spent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1304,6 +1987,40 @@ Like the glorious thousand-rayed sun in autumn (_sahasraraśmir bhagavāñ śara
 
 Under the locative reading _kuśikātmaje_, all three commentators explain that Rāma and Lakṣmaṇa rendered all evening services due to a preceptor—such as pressing his feet (_pādasaṃvāhanādīni_)—unto Viśvāmitra; **Tilaka** also notes the nominative _kuśikātmajaḥ_ (“having instructed the princes in a disciple’s duties”).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अचिन्तयदिति शेषः ।  
+२२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्ड एकविंशः सर्गः ।  
+२१ ॥ तथेति । सलक्ष्मणं राममाजुहाव । तयोरविनाभावज्ञानादिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गुर्विति । गुरुकार्याणि गुरौ कर्तव्यानि पादसंवाहनादीनि, कुशिकात्मजे  
+नियुज्य कृत्वा, त्रयः स्वयं तौ चेति त्रयः । तत्र सरय्वां सरयूतीरे  
+सुसुखमूषुः । यद्वा एतदर्धस्य पूर्वेणान्वयः । कुशिकात्मजे गुरुकार्याणि  
+नियुज्य विद्यासमुदितो रामः शुशुभ इति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विद्यासमुदित इत्यादि सार्द्धश्लोकमेकं वाक्यम् । गुरुकार्याणि गुरुविषयकार्याणि पादोपसङ्ग्रहणादीनि कुशिकात्मजे नियोज्य कृत्वा, विद्यासमुदितः शुशुभे इति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गुर्विति । गुरुकार्याणि गुरौ विधेयानि सर्वाणि पादपीडनादीनि कुशिकात्मजे  
+विश्वामित्रे
+
+नियुज्य तां रजनीं तत्र सरय्वां सरयूतीरे त्रयः रामप्रभृतयः ससुखं  
+यथास्यात्तथा ऊषुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं रामे संप्राप्त(गुरु?)शिष्यसम्बन्धः कुशिकात्मजो गुरुणा शिष्यस्य गुरुसेवाविषये नियोजनीयानि आदेष्टव्यानियानि कार्याणि ऽअथ यः पूर्वोत्थायी जघन्यसंवेशी, यावदासीनो बाहुभ्यां प्राप्नुयात्, गच्छन्तमनुगच्छेत्, धावन्तमनुधावेत्ऽ इत्यादीनि तानि सर्वाणि नियुज्य अथ स्वयं तौ चेति त्रयः तां रजनीं तत्र सुखं यथा ऊषुः । रजनीमिति । ऽकालाध्वनोःऽ इति द्वितीया
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1315,6 +2032,11 @@ Under the locative reading _kuśikātmaje_, all three commentators explain that 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And although those excellent sons of Daśaratha lay down on an unbeseeming bed of grass, yet in consequence of the sweet converse of Kuśika’s son, the night seemed to pass pleasantly away.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1380,6 +2102,47 @@ And for those two foremost sons of King Daśaratha (_daśarathanṛpasūnusattam
 **22.24 (tṛṇaśayane ’nucite — Puṣpitāgrā Coda)**
 
 Though sleeping on an unaccustomed bed of grass (_tṛṇaśayane ’nucite_), the night shone blissfully because the princes were soothed by the sage’s affectionate words (_kuśikasutavaco’nulālitatvam_, **Tilaka**). **Govindarāja** notes that Rāma shared the _vidyās_ with Lakṣmaṇa.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे द्वाविंशः सर्गः ॥  
+२२ ॥
+
+दशरथेति । चतुर्थ्यर्थे "बहुलं छन्दसि" इति षष्ठ्यर्थे चतुर्थी ।  
+दशरथपुत्रयोर्विभावरी सुखमिव विबभौ, प्रभातेत्यर्थः । इवशब्दो  
+वाक्यालङ्कारे । अत्र रामाय विद्यादानं लक्ष्मणस्याप्युपलक्षणम् ।  
+पश्चाद्रामो वा लक्ष्मणायोपदिदेशेति बोध्यम् । पूर्ववत्पुष्पिताग्रावृत्तम्
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने द्वाविंशः सर्गः ॥ २२ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दशरथेति । नृपसूनुसत्तमाभ्यामिति षष्ठ्यर्थे चतुर्थी । विबभौ विभातेत्यर्थः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां द्वाविंशः सर्गः ॥ २२ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्कालस्यापि शोभनत्वं वर्णयन्नाह दशरथेति । अनुचिते  
+गुरुशुश्रूषणमर्यादापालकानां परमोचिते तृणशयने उषिताभ्यां  
+कुशिकसुतवचोनुलालिताभ्यां दशरथनृपसूनुसत्तमाभ्यां रामलक्ष्मणाभ्यां सुखं  
+यथास्यात्तथैव सा विभावरी रात्रिरपि तदा शयनकाले बभौ शुशुभे । इव शब्द  
+एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे द्वाविंशः सर्गः
+
+--
+
+सत्तमाभ्यामित्यादौ ऽचतुर्थ्यर्थे बहुलं छन्दसिऽ इत्यत्र बहुलग्रहणात् षष्ठ्यर्थे ऽपि
+
+चतुर्थी । तृणाद्यनुचितशयनोषितयोरपि विभावर्यास्सुखवद्विभातत्वे हेतुःकुशिकसुतवचो ऽनुलालितत्वम् । विबभाविति । व्युष्टेति यावत् । गुरु (२३) मानः सर्गः
 </details>
 </details>
 

@@ -148,6 +148,13 @@ of Hanuma, the illustrious celestials and others rejoicingly returned as they ha
 
 **3:** “[Why do you lie here] having cast down your long, motionless arms adorned with armlets (_aṅgadabhūṣitau_), with your diadem—radiant as the sun&#x27;s orb—tilted askew?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुग्रीवस्य मन्त्रितं सेनासंमेलनसीतान्वेषणादिसर्वकार्यसाधकं मन्त्रसामर्थ्यम् ।
+
+मारुतिलक्ष्मणयो रामेऽनुरागं वीर्यं च ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -200,6 +207,13 @@ celestials and which shone like fire, the mighty armed Rama respectfully saluted
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O hero, that very calamity has now arrived which was foretold by me of old (_pūrvam īritam_), yet which did not please you when you were encompassed by passion and delusion (_kāmamohaparītasya_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इन्द्रदत्तमिन्द्रप्रेषितम् ।
+
+अनुज्ञाप्य रथं नयेत्याज्ञां दत्वा । यद्यपि भारते सीताया आगमनोत्तरं रथादवतरणं भगवत उक्तम्, तथापि तत्र पौर्वापर्यक्रमे तात्पर्याभावान्न क्षतिः ।
 </details>
 </details>
 
@@ -370,6 +384,13 @@ monkey-troops. Rama came to the camp where the army had been stationed.
 
 “Now that this hero, the foremost of weapon-bearers (_śastrabhṛtāṃ vare_), has fallen to the earth, the sun has fallen to the ground, the moon is plunged in darkness, fire (_citrabhānuḥ_) has its flames quenched, and heroic enterprise (_vyavasāyaḥ_) is stripped of exertion!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लक्ष्मणेनाभिवादितो राघवः ।
+
+बलयं सेनानिवेशस्थानम् । अथ त्रिभिर्दिनैर्दशरात्रैकादशाहद्वादशाहकर्तव्यक्रियासमाप्तौ । चतुर्थेऽहनीत्यर्थः । नात्र दशाहमाशौचमिति भ्रमितव्यम् । ‘उद्यतैराहवे शस्त्रैः क्षत्रधर्ममृतस्य तु । सद्यः संतिष्ठते यज्ञस्तथाशौचमिति स्थितिः ॥ ’ इति मनूक्तेः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -438,6 +459,11 @@ us."
 **8:** “What remains now of this world, bereft of its vital strength (_gatasattvasya_), when this tiger among Rākṣasas lies in battle as though fast asleep in the dust?
 
 **9:** “Having steadfastness for its young shoots (_dhṛtipravālaḥ_), impetuous might for its choicest blossoms, asceticism for its strength, and valor for its deep-set roots (_śauryanibaddhamūlaḥ_), the great tree of the Rākṣasa king has been crushed in battle by the tempest of Rāghava (_rāghavamārutena_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लङ्कायामभिषेचय । रावणसिंहासने साक्षादिति शेषः ।
 </details>
 </details>
 
@@ -556,6 +582,13 @@ instructed them, who were as swift as thought, to bring sea-water.
 
 **12:** “Having the fierce Rākṣasas for his tail, hump, and horns, the conqueror of foes, rushing like the wind in martial ardor (_gandhanagandhavāhaḥ_) and having caprice for his ears and eyes, the bull among Rākṣasas (_rakṣovṛṣaḥ_) has sunk down, slain by the tiger among kings!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तं घटं हस्ते इति जातावेकवचनम् । मनोजवान्वानरान्व्यादिदेश ।
+
+समुद्रसलिलं तदानयनम् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -609,6 +642,11 @@ quickly from that place, returned, having obtained the water from the sea.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Unto Vibhīṣaṇa, who was overcome by grief (_śokasamāviṣṭam_) yet speaking reasoned words whose ascertained truth was clearly perceived (_paridṛṣṭārthaniścayam_), Rāma spoke thus:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समुद्रात् । चतुःसमुद्रेभ्य इत्यर्थः । परमासने विभीषणं संस्थाप्य तमभ्यषिञ्चत् ।
 </details>
 </details>
 
@@ -703,6 +741,11 @@ extra ordinary delight, they indeed eulogized Rama.
 
 **16:** “Now that this wise warrior—by whom all three worlds together with Indra (_sendrāḥ_) were terrorized in battle—has met his destined hour (_kālasamāyukte_), this is not the time to mourn.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्त्रदृष्टेन वेददृष्टेन ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -788,6 +831,14 @@ that great kingdom bestowed on him by Rama, was also greatly delighted.
 **17:** “Never at any time has exclusive victory (_ekāntavijayaḥ_) existed in war: in battle, a hero is either slain by his foes (_parair vā hanyate_) or slays his foes.
 
 **18:** “For this is the path enjoined by the ancients (_pūrvaiḥ saṃdiṣṭā_) and honored by Kṣatriyas: a Kṣatriya slain in battle (_saṃkhye_) is not to be mourned—such is the settled rule.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भक्ता ये चास्य । विभीषणस्यामात्यव्यतिरिक्ता भक्तास्तेऽपीत्यर्थः ।
+
+१२४ ॥ अयं संस्कारो नवम्यामेव सायंकाले ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्ड एकादशाधिकशततमः सर्गः ।  
+१११ ॥ ते रावणेति ।
 </details>
 </details>
 

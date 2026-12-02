@@ -41,6 +41,20 @@ Proceeding northeast from Gautama’s hermitage to King Janaka’s sacrificial e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Then proceeding north-east Rāma is company with Sumitrā’s son, placing Viśvāmitra at their head, appeared before the sacrificial ground.
+</details>
+
+<details><summary>Griffith</summary>
+
+The sons of Raghu journeyed forth, 
+Bending their steps 'twixt east and north.
+
+Soon, guided by the sage, they found, 
+Enclosed, a sacrificial ground.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः प्रागुत्तरां गत्वा रामः सौमित्रिणा सह ।  
@@ -89,6 +103,31 @@ Proceeding northeast from that hermitage (_tataḥ prāguttarāṃ gatvā_), Rā
 
 **Govindarāja (_Bhūṣaṇa_)** introduces Sarga 50 by noting the theological transition: having established Rāma’s supreme purifying power (_paramapāvanatvam_) in the redemption of Ahalyā, Vālmīki now inaugurates the narrative of Sītā’s marriage to manifest Rāma as the Lord of Śrī (_śriyaḥ patitvaṃ pratipādayitum_). Proceeding northeast (_prāguttarām = aiśānīṃ diśam_, **Rāma Varmā (_Tilaka_)**, **Govindarāja**, **Śiromaṇi**) from Gautama’s grove, they reach Janaka’s sacrificial complex (_yajñavāṭam_), where Rāma praises the opulence of the ritual preparations (_yajñasamṛddhiḥ = yajñasaṃbhārasāmagrī_, **Govindarāja**).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं रामस्य परमपावनत्वमुक्तम् । अथ तस्य सीताविवाहवृत्तान्तं प्रस्तौति  
+श्रियःपतित्वं प्रतिपादयितुं पञ्चाशे--ततः प्रागित्यादि । प्राच्या  
+उत्तरस्याश्च दिशो ऽन्तरालं यत्सा प्रागुत्तरा ताम्, ऐशानीं दिशमित्यर्थः ।  
+ततः तस्मादाश्रमात् । यज्ञवाटं जनकस्येति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । प्रागुत्तरां प्राच्युदीच्योरन्तरालम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मिथिलोपवनाद्गमनानन्तरकालिकं वृत्तमाह तत इत्यादिभिः । ततः गौतमाश्रमात्  
+प्रागुत्तरामैशानीं दिशं गत्वा सौमित्रिणा सह रामः विश्वामित्रं पुरस्कृत्य  
+यज्ञवाटं जनकयज्ञशालामुपागमत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवमहल्या ऽनुग्रहरूपश्रीरामचरितवर्णनानन्तरं जनकधनुर्भङ्गादिदिव्यचरितवर्णनशेषतया जनकदर्शने प्रतिपाद्यतेततः प्रागुत्तरामित्यादि । ईशानदिशमित्यर्थः । तत इति । तस्माद्गौतनाश्रमादित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -100,6 +139,20 @@ Proceeding northeast from that hermitage (_tataḥ prāguttarāṃ gatvā_), Rā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And Rāma and Lakṣmaṇa said to that puissant ascetic, Great is the pomp and splendour of the high-souled Janaka’s sacrifice.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then to the best of saints, his guide, 
+In admiration Ráma cried:
+
+The high-souled king no toil has spared, 
+But nobly for his rite prepared.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -153,6 +206,47 @@ Janaka is excellent, indeed with bountifully garnered paraphernalia of the ritua
 
 Construing vv. 3–4 as a single syntactic unit (_ślokadvayam ekānvayi_, **Śiromaṇi**), the commentators explain _ṛṣivāṭāḥ_ as the residential quarters of visiting sages who maintain their sacred fires (_sāgnihotrarṣīṇāṃ nivāsāḥ_, **Tilaka**), crowded with hundreds of carts (_śakaṭīśatasaṃkulāḥ_) bearing their _agnihotra_ implements (_agnihotrasaṃbhāravāhakam_, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बहूनीति । दृश्यन्त इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तामेवाह--बहूनिति । ब्राह्मणानां सहस्राणीत्यन्वयः । दृश्यन्त इति  
+वक्ष्यमाणमनुषज्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+साधुत्वे हेतुः बहूनीति । नानादेशनिवासिनां ब्राह्मणानां बहूनि सहस्राणि । इह जनकस्य यज्ञभूमौ सन्तीति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राम इति । सहलक्ष्मणो रामः मुनिशार्दुलं विश्वामित्रमुवाच तुशब्देनान्ये  
+ऽपि तत्पार्श्ववर्तिनः मुनयः ऊचुः । तद्वचनमेवाह महात्मनः जनकस्य इयं  
+यज्ञसमृद्धिः साध्वी । हि शब्दः इयमित्यर्थे
+
+साध्वीत्वमेव बोधयन्नाह बहूनीति । हे महाभाग वेदाध्ययनशालिनां  
+नानादेशनिवासिनां ब्राह्मणानां बहूनि सहस्राणि शकटीशतसङ्कुलाः  
+बहुशकटीव्याप्ताः ऋषिवाटाः ऋषिनिवासस्थानानि चेह दृश्यन्ते अतः हे ब्रह्मन्  
+यत्र वयं वत्स्यामहे स देशः विधीयतां बोध्यताम् । श्लोकद्वयमेकान्वयि ॥  
+१।५०।३,४ ॥
+
+रामस्येति । महामुनिर्विश्वामित्रः रामस्य वचनं श्रुत्वा विविक्ते जनरहिते  
+सलिलान्विते जलसमीपे देशे निवासमकरोत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+बहूनीह्व सहस्राणि नानादेशनिवासिनाम् ।
+
+ब्राह्मणानां, महाभाग वेदाध्ययनशालिनाम् ॥ ३ ॥
+
+अध्ययनशालिनामिति । सङ्घो दृश्यत इति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -162,6 +256,25 @@ Construing vv. 3–4 as a single syntactic unit (_ślokadvayam ekānvayi_, **Śi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O pious one, many thousand of Brāhmaṇas inhabiting various regions, and well-read in the Vedas (have come to this sacrifice);
+
+And the abodes of ascetics are thronged with hundreds of cars.
+</details>
+
+<details><summary>Griffith</summary>
+
+How many thousand Bráhmans here, 
+From every region, far and near,
+
+Well read in holy lore, appear! How many tents, that sages screen,
+
+With wains in hundreds, here are seen! Great Bráhman, let us find a place
+
+Where we may stay and rest a space.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -208,6 +321,21 @@ may be decided for us too, as I discern every inch is inhabited." Thus Rama spok
 
 “and the encampments of the sages are seen crowded with hundreds of carts (_ṛṣivāṭāś ca dṛśyante śakaṭīśatasaṃkulāḥ_). Let a suitable spot be appointed, O Brāhmaṇa, where we may take up our abode (_deśo vidhīyatāṃ brahman yatra vatsyāmahe vayam_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शकटीशतमग्निहोत्रसंभारवाहकम् । ऋषिवाटा यज्ञार्थमागतानां साग्निहोत्रऋषीणां निवासाः । एवं नैबिड्यात्स्वावासदेशविचारः । देश इत्यादि । देशो निवासस्थानम् । विधीयतां विचार्यताम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऋषीति । किञ्च शकटीशतसङ्कुलाः मुनिवाहनभूतानां शकटीनां शतेन सङ्कुलाः ऋषिवाटाः मुनिनिवासस्थानानि दृश्यन्ते, तथा च अधिकः सम्मर्दो ऽस्तीति भावः । फलितमर्थं श्रीरामो विज्ञापयति विधीयतामिति । देशो निवासस्थानम् । विधीयतां कल्प्यताम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शकटीशतेति । अग्निसम्भारशकटीशतैः सङ्कुलाः ऋषिवाटाःयज्ञार्थमागताग्निहोत्रिमहर्षिनिवासा इत्यर्थः । एवं नैबिड्यात् स्वावासदेशप्रश्नः--देश इत्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -217,6 +345,23 @@ may be decided for us too, as I discern every inch is inhabited." Thus Rama spok
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you, O Brāhmaṇa, arrange for some place were we may put up.
+
+Hearing Rāma’s words, the mighty ascetic Viśvāmitra selected for their abode a well-watered spot free from bustle and tumult.
+</details>
+
+<details><summary>Griffith</summary>
+
+The hermit did as Ráma prayed,
+
+And in a spot his lodging made, 
+Far from the crowd, sequestered, clear,
+
+With copious water flowing near.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -267,6 +412,25 @@ Hearing the words of Rāma, the great sage Viśvāmitra established their lodgin
 
 Because Rāma and Viśvāmitra observe distinct royal and ascetic rules (_svācāravaidharmyāt_, **Tilaka**), Rāma asks the sage to select a separate camp (_deśo vidhīyatām = vicāryatām_, **Tilaka**). Viśvāmitra accordingly chooses a spot both secluded and pure (_vivikte = vijane pūte vā_, **Govindarāja** citing _Amara_) and well supplied with water for daily rites (_salilānvite = anuṣṭhānasaukaryam_, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विविक्ते सलिलान्वित इत्यनेनानुष्ठानसौकर्यम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रामस्येति । विविक्ते असम्बाधे । सलिलायुते सलिलवति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विविक्ते सलिलान्वित इत्यनेन २योगानुष्ठानसौकर्यमुत्तमम् ॥ ५ ॥
+
+(१ निवासङ।)
+
+(२ यागानुष्ठानग।)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -284,6 +448,23 @@ Placing his blameless family priest Śatānanda at the head of his officiating p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And hearing of Viśvāmitra’s arrival, the best of monarchs without blame, placing the priests Śatānanda before him, as well as the high-souled family priests, speedily taking the Arghya, at once went out in humble guise, and offered it to Viśvāmitra according to the ordinance.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then Janak, best of kings, aware 
+Of Vis'vámitra lodging there,
+
+With S'atánanda for his guide-- 
+The priest on whom he most relied.
+
+His chaplain void of guile and stain-- 
+And others of his priestly train,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -341,6 +522,18 @@ Hearing then that Viśvāmitra had arrived, that blameless best of kings placed 
 
 How could King Janaka, already consecrated (_dīkṣita_) for his Vedic sacrifice, come forth to greet Viśvāmitra? **Govindarāja** explains that _pratyujjagāma_ means Janaka advanced up to the boundary of the consecrated sacrificial hall without overstepping it (_dīkṣitavimitapradeśasīmānam anatikramyeti_), placing his blameless royal chaplain Śatānanda (Gautama and Ahalyā’s eldest son) and the officiating _ṛtvij_ priests in front.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विश्वामित्र इति । अनुप्राप्तमागतम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विश्वामित्रमिति । तदा विविक्तदेशनिवासोत्तरकाले अनुप्राप्तं विश्वामित्रं  
+श्रुत्वा विनयेन समन्वितः स नृपतिर्जनकः अनिन्दितं पुरोहितं शतानन्दं  
+पुरस्कृत्य सहसा प्रत्युज्जगाम । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -351,6 +544,12 @@ How could King Janaka, already consecrated (_dīkṣita_) for his Vedic sacrific
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Bearing the gift that greets the guest, 
+To meet him with all honour pressed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -397,6 +596,36 @@ with post-haste taking holy waters, and they have ritualistically offered that s
 
 as well as his high-souled officiating priests, and taking the _arghya_ offering in haste, advanced immediately in deep humility to welcome him (_ṛtvijo ’pi mahātmānas tv arghyam ādāya satvaram pratyujjagāma sahasā vinayena samanvitaḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऋत्विजोऽपीत्यत्र पुरस्कृत्येत्यनुकर्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऋत्विज इति । अर्घ्यमित्यातिथ्यस्योपलक्षणम् । मन्त्रपुरस्कृतमित्यनेन  
+मधुपर्ककरणमुच्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विश्वामित्रायेति । धर्मेण धर्मशास्त्रोक्तमार्गेण
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ऋत्विज इति । सत्वराः त्वरायुक्ता महात्मानः ऋत्विजः धर्मेण  
+धर्मोत्पादकविधिना मन्त्रपुरस्कृतमर्घ्यमादाय ग्राहयित्वा ददुर्जनकेन  
+दापयामासुः । किञ्च ऋत्विजः अपिशब्देन जनकः अर्घ्यं गृहीत्वा ददुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रत्युज्जगामेति । दीक्षितविमितप्रदेशसीमाकमनतिलङ्घयन्निति शेषः ॥ ६ ॥
+
+(३ मनिन्दितःङ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -406,6 +635,18 @@ as well as his high-souled officiating priests, and taking the _arghya_ offering
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The saint received with gladsome mind 
+Each honour and observance kind:
+
+Then of his health he asked the king, 
+And how his rites were prospering,
+
+Janak, with chaplain and with priest, 
+Addressed the hermits, chief and least,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -451,6 +692,29 @@ and presented to Viśvāmitra according to sacred law the offering accompanied b
 
 On the Southern Recension reading _dadau dharmapuraskṛtam_, **Tilaka** explains that Janaka offered _arghya_ accompanied by the scriptural honors enjoined for a great Vedic sage (_“mahājaṃ vā mahokṣaṃ vā śrotriyāyopakalpayet” iti śāstroktena dharmasādhanena puraskṛtam_). **Govindarāja** and **Śiromaṇi**, reading _dadur mantrapuraskṛtam_, explain that the priests presented the _madhuparka_ and _arghya_ consecrated with Vedic mantras.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रतिगृह्यते । निरामयम् अविकलत्वम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रतीति । महात्मनः जनकस्य तां पूजां प्रतिगृह्य तुशब्देन ऋत्विजां पूजां  
+प्रतिगृह्य राज्ञः कुशलं राष्ट्राद्युपद्रवराहित्यं यज्ञस्पय निरामयं  
+विघ्नराहित्यं च पप्रच्छ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विश्वामित्राय धर्मेण ददुर्मन्त्रपुरस्कृतम् ।
+
+प्रतिगृह्य तु तां पूजां जनकस्य महात्मनः ॥ ८ ॥
+
+निरामयं--निर्विघ्नम् ॥ ८ ॥
+
+(४ विस्मयेनङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -460,6 +724,12 @@ On the Southern Recension reading _dadau dharmapuraskṛtam_, **Tilaka** explain
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Accosting all, in due degree, 
+With proper words of courtesy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -505,6 +775,31 @@ Viśvāmitra inquired after the king’s welfare and the unobstructed progress o
 
 Accepting Janaka’s homage, Viśvāmitra inquires after the welfare of the kingdom (_rāṣṭrādyupadravarāhityam_, **Śiromaṇi**), the unobstructed progress of the sacrifice (_yajñasya nirāmayam = nirupadravatvam_, **Govindarāja**), and the well-being of the officiating priests (_upādhyāyāḥ = ṛtvijaḥ_) and the _purohita_ Śatānanda, before joyfully embracing the assembled sages according to rank (_yathārham ... samāgacchat = āliṅganam akarot_, **Tilaka** and **Śiromaṇi**).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । तान् अर्घ्यदातृ़न् । सोपाध्यायपुरोधसःउपाध्याया ऋत्विजः, पुरोधाः  
+शतानन्दः तत्सहितांस्तान्, कुशलं पृष्ट्वेत्यर्थः । सर्वैर्जनैः  
+शतानन्दऋत्विगादिभिः । प्रहृष्टवत् सहर्षमित्यर्थः । भावे निष्ठा ।  
+यथान्यायं यथाक्रमं पृष्ट्वेत्यन्वयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स इति । यथान्यायं यथार्हं तैस्समागच्छत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । अथ राजकुशलप्रश्नानन्तरं स विश्वामित्रः सोपाध्यायपुरोधसः  
+तान्मुनीन् पृष्ट्वा कुशलमिति शेषः । प्रहृष्टवत् यथा स्यात्तथा सर्वैः  
+ऋषिभिः सार्धं यथार्हं यथायोग्यं समागच्छत् आलिङ्गनमकरोत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स तांश्चेति । स्वस्यार्ध्यदातृन् ऋत्विजश्च कुशलं पृष्ट्वेत्यर्थः । प्रहृष्टवदिति । भावे निष्ठान्तान्मतुप् । सन्तोषसहितं यथा तथा सर्वैः संगतो बभूवेत्यर्थः । कश्चित् ऽतदर्हम्ऽ इति वतिरित्याह--तदसत्--राजानमर्हति छत्रं राजवदिति अहेक्रियावत् द्वितीया समर्थां का चन क्रिया ऽपीह दृश्यते ?
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -514,6 +809,23 @@ Accepting Janaka’s homage, Viśvāmitra inquires after the welfare of the king
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having accepted that homage of the high-souled Janaka, the ascetic enquired after the king’s welfare, and the uninterrupted performance of his sacrifice.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then, with his palms together laid, 
+The king his supplication made:
+
+'Deign, reverend lord, to sit thee down 
+With these good saints of high renown.'
+
+Then sate the chief of hermits there, 
+Obedient to the monarch's prayer.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -561,6 +873,13 @@ Janaka spoke to Vishvamitra [1-50-10b, 11a]
 
 he joyfully met and embraced all the sages according to their rank (_yathārham ṛṣibhiḥ sarvaiḥ samāgacchat prahṛṣṭavat_). Then the king with folded palms addressed that foremost of sages (_atha rājā muniśreṣṭhaṃ kṛtāñjalir abhāṣata_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथ कुशलप्रश्नानन्तरं मुनिश्रेष्ठं विश्वामित्रं कृताञ्जलिः  
+प्रणयसूचकबद्धयुगलकरः राजा जनकः अभाषत । तद्भाषणमेवाह हे भगवन् एभिः  
+मुनिसत्तमैः सह आसने आस्ताम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -579,6 +898,21 @@ Once Viśvāmitra, Śatānanda, the officiating priests, and the king with his m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the king together wiṃ his priests, having enquired of the ascetics as to their welfare, cheerfully embraced them all in a proper way.
+
+Then he with clasped hands, spoke to that foremost of anchorets, saying, O worshipful one, do you along with these eminent ascetics take your seat.
+
+Hearing Janaka’s words, the mighty ascetic sat him down. And the king also, in company with his priests and counsellors sat down around in order of rank.
+</details>
+
+<details><summary>Griffith</summary>
+
+Chaplain and priest, and king and peer, 
+Sate in their order, far or near.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -643,6 +977,30 @@ then spoke to Vishvamitra. [1-50-12b, 13a]
 
 At Janaka’s respectful invitation (_āsane bhagavān āstām_), Viśvāmitra takes the principal seat first; only after the Brahmarṣi is seated (_viśvāmitravacanād ity arthasiddham_, **Govindarāja**) do the _purohita_ Śatānanda, the officiating _ṛtvij_ priests, and King Janaka with his ministers take their appointed seats around him (_viśvāmitrasya caturdikṣv eva_, **Śiromaṇi**).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जनकस्येति । महामुनिः विश्वामित्रः जनकस्य वचः श्रुत्वा निषसाद आसने इति  
+शेषः । अर्धमेकान्वयि । पुरोधाः शतानन्दः ऋत्विजश्च मन्त्रिभिः सह राजा  
+जनकश्च यथान्यायं समन्ततः विश्वामित्रस्य चतुर्दिक्षु एव आसनेषु उपविष्टाः  
+अभवन्निति शेषः । नृपतिः स राजा जनकः तत्र तस्मिन् समाजे विश्वामित्रं  
+दृष्ट्वा अब्रवीत् ॥ १।५०।११,१२ ॥
+
+तद्वचनमेवाह अद्येत्यादिश्लोकत्रयेण । मे मम यज्ञसमृद्धिः दैवतैः सफला  
+फलसहिता अद्य कृता । ननु तत्फलं कदा प्राप्स्यसीत्यत आह मया अद्यैव  
+भगवद्दर्शनात् यज्ञफलं प्राप्तं सर्वं वाक्यं सावधारणं भवतीतिन्यायेन एव  
+कारलाभः एतेन स्वेप्सितयज्ञफलप्राप्तेरतिसांनिध्यं बोधितम् तेन  
+तत्फलप्रापकशकुनविशेषो जात इति ध्वनितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आसने भगवन्नास्तां सहैभिर्मृनिसत्तमैः ।
+
+जनकस्य वचः श्रुत्वा निषसाद महामुनिः ॥ ११ ॥
+
+निषसाद महामुनिरित्यादिना यथान्यायमासनोपवेशः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -652,6 +1010,22 @@ At Janaka’s respectful invitation (_āsane bhagavān āstām_), Viśvāmitra t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And then the monarch looking into Viśvāmitra’s face, said, To-day by the grace of the gods, has my sacrifice been crowned with success, to-day.
+
+Have I reaped the fruit of my sacrifice by beholding your worshipful self.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then thus the king began to say: 
+'The Gods have blest my rite to-day,
+
+And with the sight of thee repaid 
+The preparations I have made.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -705,6 +1079,26 @@ Beholding them seated there, the king then spoke to Viśvāmitra (_dṛṣṭvā
 
 Why does Janaka say first that the gods have made his sacrifice fruitful today, and immediately add that he has already obtained the fruit of the sacrifice? **Govindarāja** explains the rhetorical ascent: “Let the sacrifice itself stand aside—the mere sight of Your Holiness (_bhagavaddarśanān mayā_) is already the supreme fruit of my sacrifice!” **Śiromaṇi** adds that without divine grace (_daivānugraham antarā_) a sage of Viśvāmitra’s stature would never have arrived at his sacrificial hall (_yajñopasadanam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अद्येति । यज्ञसमृद्धिः समग्रता जातेति शेषः । सा दैवतैः सफला कृता च ।  
+तिष्ठतु यज्ञः, भवद्दर्शनमेव यज्ञफलमित्याह--अद्य यज्ञफलमिति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अद्येति । यज्ञसमृद्धिर्यज्ञानां बाहुल्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+दृष्ट्वा स नृपतिस्तत्र विश्वामित्रमथाब्रवीत् ।
+
+अद्य यज्ञसमृद्धिर्मे सफला दैवतैः कृता ॥ १३ ॥
+
+समृद्धिःअङ्गवैकल्यराहित्येन सद्गुणसमग्राङ्गोपेता जाता । अत एव सफला कृता । इष्टिरिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -715,6 +1109,20 @@ Why does Janaka say first that the gods have made his sacrifice fruitful today, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Blessed and obliged am I whose sacrificial ground, O Brāhmaṇa, has been graced by you along with these ascetics.
+</details>
+
+<details><summary>Griffith</summary>
+
+Grateful am I, so highly blest, 
+That thou, of saints the holiest,
+
+Hast come, O Bráhman, here with all 
+These hermits to the festival.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -760,6 +1168,18 @@ mine, whereby, oh, eminent saint, I feel that I am honoured and hallowed. [1-50-
 
 “Today, through the sight of Your Holiness, I have already obtained the fruit of my sacrifice (_adya yajñaphalaṃ prāptaṃ bhagavaddarśanān mayā_); blessed am I and favored by grace, in that the foremost of sages (_dhanyo ’smy anugṛhīto ’smi yasya me munipuṅgavaḥ_)
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यज्ञोपसदनम्, देवयजनम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धन्य इति । हे मुनिपुङ्गव हे ब्रह्मन् यस्य मे यज्ञोपसदनं यज्ञशालासमीपं  
+मुनिभिः सह त्वं प्राप्तो ऽसि सो ऽहं धन्यो ऽस्मि । तत्र हेतुः यतः  
+अनुगृहीतो ऽस्मि अनुग्रहमन्तरा अत्रागमनं न स्यादिति भावः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -769,6 +1189,26 @@ mine, whereby, oh, eminent saint, I feel that I am honoured and hallowed. [1-50-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Twelve days, O Brahmarṣi, have been fixed for the period of initiation by the sages. On the expiry of that term, you will, O Kauśika, behold the celestials come to the sacrifice for claiming their respective shares.
+</details>
+
+<details><summary>Griffith</summary>
+
+Twelve days, O Bráhman Sage, remain-- 
+For so the learned priests ordain--
+
+And then, O heir of Kus'ik's name, 
+The Gods will come their dues to claim.'
+
+With looks that testified delight 
+Thus spake he to the anchorite,
+
+Then with his suppliant hands upraised, 
+He asked, as earnestly he gazed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -816,6 +1256,39 @@ ritual." So said king Janaka to Vishvamitra. [1-50-15b, 16a]
 
 **Tilaka** (reading _dīkṣām āhuḥ_) and **Govindarāja** / **Śiromaṇi** (reading _śeṣam āhuḥ_) concur on the ritual meaning: the learned officiating priests (_manīṣiṇaḥ = ṛtvijaḥ_) declare that twelve days of sacrificial consecration remain before the concluding oblations (_dīkṣāyās tāvanti dināny avaśiṣṭānīty ṛtvija āhuḥ_, **Tilaka**). **Govindarāja** cites Pāṇini 5.4.91 and 5.4.89 to explain why the _samāhāra dvigu_ compound _dvādaśāham_ takes the suffix _ṭac_ without substituting _ahna_ for _ahan_.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्वादशेति । द्वादश अहानि समाहृतानि द्वादशाहं "राजाहःसखिभ्यष्टच्" इति टच्  
+। "न सङ्ख्यादेः" इत्यह्नादेशाभावः । द्वादशदिनान्यवशिष्टानि यज्ञस्येति  
+मनीषिणः ऋत्विज आहुः । ततः भागार्थिनो देवानिति द्वादशदिनान्ते सुत्याहोमो  
+भविष्यतीत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+द्वादशाहमित्यादि । मनीषिणः ऋत्विजः द्वादशाहम्, द्वादशदिनानि । शेषं यज्ञशेषम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+द्वादशाहमिति । हे ब्रह्मर्षे मनीषिणः ऋत्विजः यज्ञस्य द्वादशाहं  
+द्वादशदिनानि एव शेषमाहुस्ततस्तस्माद्धेतोः हे कौशिक भागार्थिनो देवान्  
+द्रष्टुं त्वमर्हसि । तुशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यज्ञोपसदनं ब्रह्मन् प्राप्तो ऽसि मुनिभिः सह ।
+
+द्वादशाहं तु ब्रह्मर्षे शेषमाहुर्मनीषिणः ॥ १५ ॥
+
+ततो भागार्थिनो देवान् द्रष्टुमर्हसि कौशिक
+
+इत्युक्त्वा मुनिशार्दूलं प्रहृष्टवदनस्तदा ॥ १६ ॥
+
+यज्ञोपसदनं--देवयजनम् । द्वादशाहमिति । द्वादश अहानि समाहृतानि, ऽराजाहःऽ इति टच्, ऽन संख्यादेःऽ इत्यह्वादेशाभावः, द्वादशदिनान्येवावशिष्टानि यज्ञस्येति मनीषिणो विद्वदृत्विज आहुः--वदन्ति । बुवो लटि उसाहौ । देवान् द्रष्टुमर्हसीति । विश्वामित्रे तत्सामर्थ्याविस्मयात्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -833,6 +1306,17 @@ Inviting Viśvāmitra to behold the gods when they arrive for their sacrificial 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having said this, the king with a cheerful countenance, with folded hands, again intently asked that foremost of ascetics.
+</details>
+
+<details><summary>Griffith</summary>
+
+'These princely youths, O Sage, who vie 
+In might with children of the sky,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -878,6 +1362,12 @@ inquisitively with adjoined palms and with a gladdened face. [1-50-16b, 17a]
 
 Why does Janaka invite Viśvāmitra to “behold the gods coming for their sacrificial shares” at the end of the twelve days? **Govindarāja** explains that on the twelfth day the climactic _sutyāhoma_ (Soma-pressing oblation) will take place, drawing the gods in person, while **Tilaka** notes that through his yogic power (_yogena sarvasāmarthyāt_) Viśvāmitra can directly perceive the celestials receiving their offerings.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । प्रहृष्टवदनः प्राञ्जलिः प्रयतः नृपोजनकस्तदा स्थितिकाले  
+मुनिशार्दूलं तं विश्वामित्रमिति वचनमुक्त्वा पुनः परिपप्रच्छ
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -903,6 +1393,36 @@ Concluding his inquiry with admiration for the sidelock-wearing princes, Janaka 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+These youths, good betide you, like to celestials in prowess, of the gait of lions or elephants, heroic, and resembling tigers or bulls, of expansive eyes like to lotus-patals, bearing scimitars, quivers and bows, graceful like to the Aśvins, endowed with youth, resembling immortals fancy-led from heaven to the earth, whose sons, O ascetic, are they, and what for have they come, and why again have they come afoot? And bearing excellent arms, whose sons, O mighty anchorite, are these heroic ones, who grace this place even as the sun and the moon do the welkin, and resemble each other in bodily proportions, expression, and gestures; wearing side-locks and of warlike mien?
+</details>
+
+<details><summary>Griffith</summary>
+
+Heroic, born for happy fate, 
+With elephants' or lions' gait,
+
+Bold as the tiger and the bull, 
+With lotus eyes so large and full,
+
+Armed with the quiver, sword and bow, 
+Whose figures like the As'vins show,
+
+Like children of the heavenly Powers, 
+Come freely to these shades of ours,--
+
+How have they reached on foot this place? What do they seek, and what their race?
+
+As sun and moon adorn the sky, 
+This spot the heroes glorify:
+
+Alike in stature, port, and mien, 
+The same fair form in each is seen.' [^gr1_1_50_p4_n1]
+
+[^gr1_1_50_p4_n1]: The preceding sixteen lines have occured before in Canto XLVIII. This Homeric custom of repeating a passage of several lines is strange to our poet. This is the only instance I remember. The repetition of single lines is common enough.' SCHLEGEL.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1029,6 +1549,51 @@ _____________
 
 Where King Sumati had concluded with _varāyudhadharau vīrau_ (48.6c), Janaka adds the tender detail _kākapakṣadharau vīrau_—the two heroic youths still wear the juvenile _kākapakṣa_ sidelocks of young kṣatriya princes, heightening the marvel of their martial grandeur.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने पञ्चाशः सर्गः ॥ ५० ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कथमिति, किमर्थं कस्मै प्रयोजनाय, कस्य वा पुरुषस्य कार्यं साधयितुम्
+
+भूषयन्ताविति । इङ्गितम् सूक्ष्माङ्गव्यापारः । चेष्टितं हासादिस्थूलाङ्गव्यापारः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रश्नमेवाह इमावित्यादिश्लोकचतुष्टयेन । एवमानुपूर्वीका इमे चत्वारः  
+श्लोकाः अष्टचत्वारिंशे सर्गे सुमतिप्रश्ने पूर्वमप्युक्तास्ते तत्रैव  
+व्याख्याता अतो अत्र न व्याख्यायन्ते इमाविति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गजसिंहगती वीरौ शार्दूलवृषभोपमौ ।
+
+पद्मपत्रविशालाक्षौ खड्गतूणीधनुर्धरौ ॥ १८ ॥
+
+अश्विनाविव रूपेण समुपस्थितयौवनौ ।
+
+१ यदृच्छयैव गां प्राप्तौ देवलोकादिवामरौ ॥ १९ ॥
+
+कथं पद्भ्यामिह प्राप्तौ किमर्थं कस्य वा मुने ॥ २० ॥
+
+वरायुधधरौ वीरौ कस्य पुत्रौ महामुने
+
+भूपयन्ताविमं देशं चन्द्रसूर्याविवाम्बरम् ॥ २१ ॥
+
+परस्परस्य सदृशौ प्रमाणेङ्गितचेष्टितैः ।
+
+काकपक्षधरौ वीरौ श्रोतुमिच्छामि तत्त्वतः ॥ २२ ॥
+
+इमौ कुमारावित्यादि गतार्थम् ॥ १७ ॥
+
+(१ एतदनन्तरं--पुण्डरीकविशालाक्षौ वरायुधधरावुभौ ॥ बद्धगोधाङ्गुलित्राणौ खड्गवन्तौ महाद्युती । काकपक्षधरौ वीरौ कुमाराविव पावकी । रूपौदार्यगुणैः पुंसां दृष्टिचित्तापहारिणौ ॥ प्राकाश्यं कुलमस्माक मामुद्धतुमिहागतौ । इत्यधिकं क्कचित् ॥ ङ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1038,6 +1603,24 @@ Where King Sumati had concluded with _varāyudhadharau vīrau_ (48.6c), Janaka a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This I would hear truly related.
+
+Hearing this speech of the high-souled Janaka, that ascetic of immeasurable soul related all about Daśaratha’s sons.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thus spoke the monarch, lofty-souled. The saint, of heart unfathomed, told
+
+How, sons of Das'aratha, they 
+Accompanied his homeward way,
+
+How in the hermitage they dwelt, 
+And slaughter to the demons dealt:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1083,6 +1666,12 @@ Hearing that speech of the high-souled Janaka (_tasya tad vacanaṃ śrutvā jan
 
 In reply, Viśvāmitra introduces them as the sons of King Daśaratha (_putrau daśarathasya tau_) and recounts their fearless journey along a path infested by thousands of rākṣasas (_avyagraṃ = rakṣaḥsahasrāvṛte mārge nirbhayāgamanam_, **Govindarāja**; **Tilaka** also notes the Ārṣa unaugmented variant _nivedayat_ for _nyavedayat_), their defense of Siddhāśrama, the slaying of the demons, and their visit to Viśālā.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । महात्मनस्तस्य जनकस्य तत् रामलक्ष्मणप्रश्नविषयकं वचनं श्रुत्वा  
+महात्मानौ ईश्वरैरपि पूजितस्वरूपौ तौ प्रकटितौ दशरथस्य पुत्रौ न्यवेदयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1094,6 +1683,23 @@ In reply, Viśvāmitra introduces them as the sons of King Daśaratha (_putrau d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Their sojourn in Siddhāśrama, and the slaughter there of the Rākṣasas, their undaunted journey, the sight of Viśālā, the encounter with Ahalyā and Gautama, Rāma’s curiosity about the mighty bow, and visit there for beholding the same.
+</details>
+
+<details><summary>Griffith</summary>
+
+Their journey till the spot they neared 
+Whence fair Vis'álá's towers appeared:
+
+Ahalyá seen and freed from taint; 
+Their meeting with her lord the saint;
+
+And how they thither came, to know 
+The virtue of the famous bow.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1133,6 +1739,67 @@ _________________
 
 Viśvāmitra crowns his narrative by reporting the sight and redemption of Ahalyā (_ahalyādarśanam_), her reunion with Sage Gautama (_gautamena samāgamam_—which will immediately prompt Śatānanda’s thrilled outburst in Sarga 51!), and the purpose of their coming to Mithilā: _mahādhanuṣi jijñāsāṃ kartum_—both to behold Śiva’s great bow (_jñānam iha darśanarūpam_, **Tilaka**) and to test its strength and string it (_dhanuḥsārāsāraparīkṣām / sajyīkaraṇādikam_, **Tilaka** and **Govindarāja**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवासीत् । तथाभूतं तं दृष्ट्वा मुनिरवददित्यर्थः । ऽशापदग्धा पुरा भर्त्रा राम शक्रापराधतः । अहल्याख्या शिला जज्ञे शतलिङ्गः कृतः स्वराट् ॥ त्वदङ्घ्रिस्पर्शनात्तस्यै शापान्तं प्राह गौतमः । तस्मादियं ते पादाब्जस्पर्शाच्छुद्धाभवत्प्रभो ॥ ऽ इति । यदुद्धारार्थं त्वं मयेहानीतः सैवेवेति शेषः । एवं मदुक्तरीत्या सर्वेषामविरोधे संभवति कल्पान्तरपरत्वेनाविरोधवर्णनं कृतकाद्युक्तं चिन्त्यम् । यदपि ऽतेन धूमेनऽ इत्यादिसार्धश्लोके तामेव दुर्निरीक्ष्यामिति शेषं पूरयित्वा दुर्निरीक्ष्यत्वे हेतुमाह - सा हीति । तेषां दर्शनमित्यत्र तेषां त्रयाणां लोकानामिति व्याख्यातं तदपि क्लिष्टम् ।  
+१६ ॥ तदा स्वपदस्पर्शमात्रेण शिलारूपतापरित्यागे । गौतमवचः स्मरन्ती । मदाश्रमप्राप्तराघवपूजया पुनर्मत्संबन्ध इत्येवं तद्वचः स्मरन्तीत्यर्थः । स्वशिलारूपतापरित्यागमात्रेण तु तस्मिन्नात्मत्वनिश्चयोऽस्याः । तौ रामपादौ प्रतिजग्राह स्पृष्ट्वा प्रणनाम । यत्तु तौ रामलक्ष्मणौ प्रतिजग्राह पूज्यत्वबुद्धिमकरोदिति, तन्न । अग्रे काकुत्स्थ इत्येकवचनप्रयोगात् ।  
+१७ ॥ सुसमाहिताप्रमत्ता । काकुत्स्थो रामः । तस्यैव मुख्यतया पूजनात् ।  
+१८ ॥ देवदुन्दुभिनिःस्वनैः सह पुष्पवृष्टिरासीत् । रामस्याहल्यायाश्चेत्यर्थः ।  
+१९ ॥ रामपूजया निष्पापत्वादाहल्यायाः पूजा । तपोबलविशुद्धाङ्गीं तद्वललब्धरामस्पर्शेन शुद्धाङ्गीम् । अत एव गौतमस्य वशां तद्गतचित्ताम् । अत एव पूर्वं परत्र काले शरीरेणापि तदनुगाम् ।  
+२० ॥ अहल्यासहितः सुखीत्यनेन योगबलाद्रामागमनं ज्ञात्वा तद्बलादेव झटिति तदाश्रमप्राप्तिर्गौतमस्येति बोध्यम् ।  
+२२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्ड एकोनपञ्चाशः सर्गः ।  
+४९ ॥ प्रागुत्तरामैशानीम् । ततो गौतमाश्रमात् ।  
+धर्मेण शास्त्र-  
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये बालकाण्डे पञ्चाशः सर्गः ।  
+मार्गेण । ददौ । अर्घ्यमिति शेषः । धर्मपुरस्कृतमित्यर्थविशेषणम् । ऽमहाजं वा महोक्षं वा श्रोत्रियायोपकल्पयेत् । ऽ इति शास्त्रोक्तेन धर्मसाधनेन पुरस्कृतम् । तत्सहितमिति यावत् ।  
+९ ॥ यथार्हं यथान्यायम् । प्रहृष्टवत्प्रहर्षवत् । तोषसहितं यथा भवति तथेत्यर्थः । समागच्छत्संतोषसहितमालिङ्गनं यथा भवति तथा सर्वैः संगतो बभूवेत्यर्थः ।  
+१२ ॥ यज्ञसमृद्धिरङ्गवैकल्यरहित्यं साद्गुण्यं च । अत एव सफला कृता । इष्टिरिति शेषः ।  
+१४ ॥ तत्र हेतुमाह—यज्ञोपसदनमिति । यज्ञस्थानम् । द्वादशाहं द्वादशदिनानि । दीक्षां कर्तव्यत्वेनाहुः । दीक्षायास्तावन्ति दिनान्यवशिष्टानि ऋत्विज आहुः ।  
+१५ ॥ विश्वामित्रस्य योगेन सर्वसामर्थ्यादाह—देवान्द्रष्टुमर्हसीति ।  
+१६ ॥ इमौ कुमारावित्यादिव्याख्यातप्रायम् ।  
+१८ ॥ पद्भ्यां वाहनरहिताभ्याम् । पद्मपत्रकोमलत्वात्कथमेतद्दूरं प्राप्ताविति विस्मयः । किमर्थमिति प्रयोजनप्रश्नः । कस्य वेति । पुत्राविति शेषः । उत्तरश्लोको यदि प्रमाणं तर्ह्यस्यैव विवरणं बोध्यम् । केचित्तु कस्येत्यस्य पुरुषस्य कार्यं साधयितुमिति शेषमाहुः, तत्प्रयोजनप्रश्नेनैव गतार्थम् ।  
+२१ ॥ ऽनिवेदयत्ऽ इति पाठेऽडभाव आर्षः ।  
+२२ ॥ तत्राव्यग्रमागमनं रक्षःसमाक्रान्तेऽपि मार्गे भयरहितमागमनम् ।  
+२३ ॥ महाधनुषि जिज्ञासां तद्विषयां रामस्य दिदृक्षाम् । ज्ञानमिह दर्शनरूपम् । यद्वा धनुर्निष्ठसारजिज्ञासाम् । तथादृष्टस्य तस्य सज्जीकरणादिकं च कर्तुमागमनमित्येतत्सर्वं निवेद्य । ऽविरराम तदाऽ इति पाठेऽर्थश्चिन्त्यः ।  
+२५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे पञ्चाशः सर्गः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तच्चेति । अव्यग्रं रक्षस्समाक्रान्ते ऽपि मार्गे भयरहितमागमनम् । महाधनुषि जिज्ञासां सारपरीक्षाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सिद्धेति । आगमनमयोध्यातः सिद्धाश्रमप्राप्तिं सिद्धाश्रमनिवासं च तथा तत्र  
+राक्षसानां वधमव्यग्रं यथा स्यात्तथा विशालायाः दर्शनं च
+
+अहल्यादर्शनं गौतमेन समागमं च महाधनुषि जिज्ञासां तत्त्वनिश्चयं  
+कर्तुमागमनं च न्यवेदयत् इत्यनुकर्षः । एवतथाशब्दौ चार्थौ ।  
+श्लोकद्वयमेकान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सिद्धाश्रमनिवासं च राक्षसानां वधं तथा ।
+
+तच्चागमनमव्यग्रं विशालायाश्च दर्शनम् ॥ २४ ॥
+
+अहल्यादर्शनं चैव गौतमेन समागमम् ।
+
+महाधनुषि जिज्ञासां कर्तुमागमनं तथा ॥ २५ ॥
+
+एतत्सर्वं महातेजा जनकाय महात्मने ।
+
+निवेद्य विररामाथ विश्वामित्रौ महामुनिः ॥ २६ ॥
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे पञ्चाशः सर्गः
+
+--
+
+महाधनुषि जिज्ञासां कर्तुं आगमनमिति । ज्ञानमिहापरोक्षं गृह्यते । महाधनुर्विषये रामस्य दिदृक्षां, तथा दृष्टस्य तस्य सज्जीकरणादिकं च कर्तुमिच्छया आगमनमित्येतत् सर्वं निवेद्य विरराम । चारु (२६)मानः सर्गः ॥ २६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1142,6 +1809,18 @@ Viśvāmitra crowns his narrative by reporting the sight and redemption of Ahaly
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having related all this to the high-souled Janaka, that one endowed with exceeding energy, the mighty ascetic Viśvāmitra, paused.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thus Vis'vámitra spoke the whole
+To royal Janak, great of soul. And when this wondrous tale was o'er,
+The glorious hermit said no more.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1202,6 +1881,17 @@ the son of Ahalya, sage Vishvamitra paused. [1-50-23, 24, 25]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having recounted all this to the high-souled Janaka (_etat sarvaṃ mahātejā janakāya mahātmane nivedya_), the great sage Viśvāmitra of mighty splendor then fell silent (_virarāmātha viśvāmitro mahāmuniḥ_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां पञ्चाशः सर्गः ॥ ५० ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपसंहरन्नाह एतदिति । महातेजाः महामुनिः विश्वामित्रः महात्मने जनकाय अथ  
+मङ्गलं यथा स्यात्तथा एतत्सर्वं निवेद्य विरराम
 </details>
 </details>
 

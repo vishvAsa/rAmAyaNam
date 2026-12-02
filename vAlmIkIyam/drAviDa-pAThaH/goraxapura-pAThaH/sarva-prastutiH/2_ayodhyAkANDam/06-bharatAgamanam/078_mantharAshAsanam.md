@@ -84,6 +84,24 @@ Bharata, who was tormented with grief and who desired to undertake an expedition
 
 Then Śatrughna, the younger brother of Lakṣmaṇa (_śatrughno lakṣmaṇānujaḥ_), spoke these words to grief-tormented Bharata (_bharataṃ śoka-santaptam_), who was contemplating the journey to Rāma (_yātrāṃ samīhantam_):
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथेत्यादि । यात्रां रामानयनं प्रति गमनम् । समीहन्तं विचारयन्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्रयोदशदिनक्रियासमाप्त्यनन्तरकालिकं वृत्तान्तमाह-- अथेति । यात्रां  
+रामसमीपोद्देश्यकगमनं समीहन्तमिच्छन्तं भरतं शत्रुघ्नः इदमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ कुब्जानिमित्तं रामविवासनमनुशोचता शत्रुघ्नेन दैवात्तत्रागतकुब्जाप्राणान्तपरिभवः। अथेत्यादि। यात्रांरामसमीपयात्राम्। समीहन्तंसमीहमानमिति यावत् ॥ १ ॥
+
+अथदशरथौर्ध्वदैहिकपरिसमाप्त्यनन्तरम्।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -93,6 +111,18 @@ Then Śatrughna, the younger brother of Lakṣmaṇa (_śatrughno lakṣmaṇān
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Satrughna thus to Bharat spake 
+Who longed the forest road to take:
+
+'He who in woe was wont to give 
+Strength to himself and all that live--
+
+Dear Ráma, true and pure in heart, 
+Is banished by a woman's art.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -137,6 +167,33 @@ our seeking solace to him in our grief? He has been abandoned to the forest by a
 
 “That Rāma, endowed with true strength and magnanimity (_sa rāmaḥ sattva-sampannaḥ_), who is the refuge of all beings in their distress—how much more so our own! (_gatir yaḥ sarva-bhūtānāṃ duḥkhe kiṃ punar ātmanaḥ_)—has been banished to the forest by a woman (_striyā pravrājito vanam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गतिरिति । सर्वभूतानां प्राणिमात्रस्य दुःखे सति यो गतिः स आत्मनो दुःखे  
+सति गतिरिति किं पुनः किं वक्तव्यम् । एवं दुःखनिस्तारक्षमो रामः  
+सत्त्वसम्पन्नोपि बलसम्पन्नोपि स्त्रिया अत्यन्ताबलया वनं प्रव्राजितः  
+इदमत्यन्तचित्रमिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गतिरिति । यो रामः दुःखे सङ्कटे प्राप्ते सति सर्वभूतानां गतिः निवारकत्वेन प्राप्यः सः आत्मनः स्वस्य किं पुनः स रामः स्त्रिया स्वायत्तीकृतभर्तृकया कैकेय्या वनं प्रव्राजितः, रामस्त्वेदनुचितं कृतवानिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वचनाकारमाह-- गतिरिति । सर्वभूतानां गतिर्यः स रामो नित्यविहारसहितो रामः  
+स्त्रिया सह वनं प्रव्राजितः तस्य दुःखे सति आत्मनः अस्मदादेः दुःखे किं  
+वक्तव्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गतिःदुःखापनोदनकता। किं पुनरात्मन इति। आवयोरित्यर्थः। स राम इति। सर्वप्राणिदुःखापहर्ता ॥ २ ॥
+
+सर्वभूतानांप्राणिमात्रस्य दुःखे सति यो गतिः, स आत्मनो दुःखे गतिरिति किं पुनःकिं वक्तव्यम् एवं दुःखनिस्तारक्षमो रामः सत्त्वसम्पन्नोऽपि बलसम्पन्नोऽपि स्त्रियाअत्यन्ताबलया वनं प्रव्राजितः इदमत्यन्तचित्रमिति भावःगो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -146,6 +203,12 @@ our seeking solace to him in our grief? He has been abandoned to the forest by a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Yet here was Lakshman, brave and strong, 
+Could not his might prevent the wrong?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -190,6 +253,42 @@ Rama from distress by making our father to restrain from doing it?"
 
 “Why did even that Lakṣmaṇa, who is strong and endowed with valor (_balavān vīrya-sampanno lakṣmaṇo nāma yo &#x27;py asau_), not deliver Rāma by forcibly restraining our father (_kiṃ na mocayate rāmaṃ kṛtvā sma pitṛ-nigraham_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं वा रामो राज्यलोभात्पित्राज्ञामुल्लङ्घितवानित्ययशोभयादेवं करोतु, लक्ष्मणः सर्वथानुचितं कृतवानित्याह-बलवानिति । लक्ष्मणो नामानुचितकर्तृत्वेन शोच्यः । योऽप्यस्मद्भ्राता असौ पितृनिग्रहं कृत्वा रामं न मोचयते स्म वनवासात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पितृपरतन्त्रो रामः किङ्करोत्वित्यत्राह--बलवानित्यादिना । नामेति कुत्सने  
+। "नाम प्राकाश्यसम्भाव्यक्रोधोपगमकुत्सने" इति वैजयन्ती । लक्ष्मणो नाम यो  
+ऽपीत्यनादरोक्तिः । असौ पितृनिग्रहं कृत्वापि रामं वनवासात् किं न मोचयते  
+किं न मोचितवान् इदमप्यपरमाश्चर्यमिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रामो राज्यकाङ्क्षया पितृवचनोल्लङ्घनं कृतवानित्यपियशोभयादेवं करोतु, लक्ष्मणस्तु कथमनुमतिं कृतवानित्याहबलवानिति । किं न मोचयते स्म प्रव्राजनादिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बलवानिति । वीर्यसम्पन्नो यो ऽसौ लक्ष्मणो नाम सः पितृनिग्रहं  
+पित्राग्रहविषयीभूतरामप्रव्राजनं कृत्वा छित्त्वा रामं किं किमर्थं न  
+मोचयते अमोचयत् दुःखादिति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+लक्ष्मणो नाम योऽप्यस्माकं भ्राताऽस्ति, रामं स वा पितृनिग्रहंपितृशिक्षणं कृत्वाऽपि किं न मोचयते स्म वनवासात् ॥ ३ ॥
+
+सत्त्वसम्पन्नो रामोऽपि तूष्णीं अभूच्चेत् वीर्यसम्पन्नो लक्ष्मणोऽपि कुतस्तूष्णीमभूदिति भावः।
+
+नामेति कुत्सने, नाम प्राकाश्यसम्भाव्यक्रोधोपगमकुत्सनेऽ इति वैजयन्तीगो।
+
+१कृत्वाऽपिङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -199,6 +298,18 @@ Rama from distress by making our father to restrain from doing it?"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Could not his arm the king restrain, 
+Or make the banished free again?
+
+One loving right and fearing crime 
+Had checked the monarch's sin in time,
+
+When, vassal of a woman's will, 
+His feet approached the path of ill.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -247,6 +358,40 @@ beginning itself."
 
 “Having duly weighed justice and injustice (_samavekṣya nayānayau_), the king who had fallen under the sway of a woman and mounted upon an evil path (_utpathaṃ yaḥ samārūḍho rājā nāryā vaśaṃ gataḥ_) ought to have been restrained at the very outset (_pūrvam eva tu nigrāhyaḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कथं पितृनिग्रह उचितस्तत्राह - पूर्वमिति । यो राजा नार्या वशं गतः सन्नुत्पथमन्‍यायमार्गमियीय प्रामः, अतो लक्ष्मणः स्वयं नयानयौ न्यायान्यायौ अभिषेकविषयौ समीक्ष्य विचार्य ऽगुरोरप्यवलिप्तस्यऽ इति शास्त्रानुसारेण वनप्रव्राजनात्पूर्वमेव तत्प्रसङ्गकाल एव निग्राह्यः । नेदमनुचितमिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पितृनिग्रहे दोषो नास्तीत्याशङ्कां परिहरति--पूर्वमित्यादिना । यो राजा  
+नार्या वशं गतः उत्पथं समारूढः अपथं प्राप्तः सः नयानयौ नीत्यनीती  
+समवेक्ष्य सम्यक्विचार्य पूर्वमेव अन्यायप्रवृत्तिसमापनात् पूर्वमेव  
+निग्राह्य इति योजना
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पितृनिग्रहे दोषो ऽस्तीत्याशङ्क्य परिहरतिपूर्वमिति । यो राजा नार्या वशं गतः । उत्पथं समारूढः
+
+अपथं प्राप्तस्सन् । नयानयौ न्यायान्यायमवेक्ष्य सम्यग्विचार्य पूर्वमेव निग्राह्य इति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नन्वनिवर्तनीयपित्राग्रहस्य कथं निवृत्तिरित्यत आह-- पूर्वमिति । नार्याः  
+स्त्रीणामवशं गतो ऽपि गतो ऽपि यः राजा उत्पथं  
+प्रतिज्ञातनिवर्तनरूपदुर्मार्गं समारूढः मन्थरासम्मतिहेतुकारूढवान् स राजा  
+नयानयौ समवेक्ष्य सम्यग्बोधयित्वा पूर्वमाग्रहप्राप्तेः प्रागेव निग्राह्यः  
+निवारणीयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कथं पितृनिग्रहः शक्य इत्यत्राहपूर्वमित्यादि। यो नो राजा नार्या वशं गतस्स्न् उत्पथं समारूढो यतः, अतो लक्ष्मणेन स्वयं नयानयौअभिषेकविषयकनयानयौ समीक्ष्यविचार्य, गुरोरप्यवलिप्तस्य कार्याकार्यमजानतः। उत्पथं प्रतिपन्नस्य कार्यं भवति शासनम्ऽ इति शास्त्रं चानुसन्धाय रामप्रव्राजनात् पूर्वं तत्प्रसङ्गकाल एव निग्राह्यः नेदमुचितम्, तूष्णीमास्स्वऽ इति बलादेव च निवर्तनीय इत्यर्थः ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -256,6 +401,15 @@ beginning itself."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+While Lakshman's younger brother, dread 
+S'atrughna, thus to Bharat said,
+
+Came to the fronting door, arrayed 
+In glittering robes, the hump-back maid.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -299,6 +453,28 @@ Manthara duly adorned with all types of ornaments, appeared at the eastern gate.
 
 While Śatrughna, the younger brother of Lakṣmaṇa, was speaking thus (_iti sambhāṣamāṇe tu śatrughne lakṣmaṇānuje_), at that moment the hunchback Mantharā appeared at the eastern gate, adorned with every ornament (_prāg-dvāre &#x27;bhūt tadā kubjā sarvābharaṇa-bhūṣitā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति सम्भाषमाणे तु शत्रुघ्ने लक्ष्मणानुजे ।
+
+इतीति । कुब्जा प्राग्द्वारे ऽभूत् स्वाभिलषितो भरताभिषेकः कदा भविष्यतीति  
+अवसरं प्रतीक्षमाणा भरतशत्रुघ्नाधिष्ठितराजगृहस्य प्राग्द्वारे दैवादागता  
+ऽभूत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । तदा तस्मिन्समये शत्रुघ्ने इति अनेन प्रकारेण सम्भाषमाणे सति  
+सर्वाभरणभूषिता कुब्जा मन्थरा प्राग्द्वारे अभूत् प्राप्नोत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्राग्द्वारेऽभूत्शत्रुघ्नाधिष्ठितप्राग्द्वारे दैवादागताऽभूत् ॥ ५ ॥
+
+राजगृहस्य सर्वस्यापि कैकेय्यधीनत्वात्, स्वस्य कैकेय्याश्रयधैर्याच्च निभृतं सञ्चरन्ती कुब्जा तत्रागच्छदिति।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -308,6 +484,12 @@ While Śatrughna, the younger brother of Lakṣmaṇa, was speaking thus (_iti s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There she, with sandal-oil besmeared, 
+In garments meet for queens appeared:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -345,6 +527,34 @@ with several kinds of ornaments of every description in various ways.
 
 Smeared with choice sandal-paste and wearing royal garments (_liptā candana-sāreṇa rāja-vastrāṇi bibhratī_), she was manifoldly decked out with diverse ornaments of every sort (_vividhaṃ vividhais tais tair bhūṣaṇaiś ca vibhūṣitā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लिप्तेति । चन्दनसारेण चन्दनपङ्केन । राजवस्त्राणि राजार्हवस्त्राणि  
+कैकेयीदत्तानि । कञ्चुकान्तरीयोत्तरीयादिभेदाद्बहुवचनम् । तैस्तैरिति  
+तत्तदवयवोचितत्वमुच्यते । एकैकाभरणे रत्नखचितत्वादिवैविध्यमाह विविधैरिति ।  
+विविधमिति क्रियाविशेषणम् । तेन भूषणसंस्थानविशेष उच्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तामेव वर्णयन्नाह-- लिप्तेति । चन्दनसारेण उत्तमचन्दनेन तैस्तैः  
+राजगृहप्रसिद्धैः विविधैः भूषणैः विविधं विभूषिता चित्रैः विचित्रैः  
+मेखलादामभिः अन्यैः अयोध्यादेशाप्रसिद्धैः वरभूषणैः उपलक्षिता मन्थरा  
+बभासे, तत्र दृष्टान्तः रज्जुभिः वेणीभिः बद्ध्वा वानरी तारा इव ।  
+श्लोकद्वयमेकान्वयि ॥ २।७८।६,७ ॥
+
+तामिति । तां मन्थरां पापस्य अकालिकप्रव्राजनजनिताधर्मस्य कारिणीं तां  
+मन्थरां भृशमत्यन्तं समीक्ष्य अकरुण यथा स्यात्तथा द्वास्थः शत्रुघ्नाय  
+न्यवेदयत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+राजवस्त्राणिराजार्हाणि वस्त्राणि तथा ॥ ६ ॥
+
+चन्दनसारेणचन्दनपङ्केनगो। उत्तमचन्दनेनेति वा।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -362,6 +572,21 @@ Looking like a she-monkey tied up with ropes in her gaudy girdles, Mantharā is 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And lustre to her form was lent 
+By many a gem and ornament.
+
+She girdled with her broidered zone, 
+And many a chain about her thrown,
+
+Showed like a female monkey round 
+Whose body many a string is bound.
+
+When on that cause of evil fell 
+The quick eye of the sentinel,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -408,6 +633,18 @@ Manthara appeared like a female-monkey tied with ropes!
 
 Bound about with many bright girdle-cords and other fine ornaments (_mekhalā-dāmabhiś citrair anyaiś ca śubha-bhūṣaṇaiḥ_), she looked like a she-monkey tied up with ropes (_babhāse bahubhir baddhā rajju-baddheva vānarī_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मेखलादामभिरिति । भूषणशब्दोपि मेखलादामभिन्नपरः गोबलीवर्दन्यायात् । अन्यैः  
+मेखलाप्रदेशधारणीयैः । बद्धेति विशेषणात् भूषणानि बन्धनस्थानीयानि नतु  
+शोभाकराणीत्युक्तम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वानरीति कुरूपत्वात् ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -417,6 +654,12 @@ Bound about with many bright girdle-cords and other fine ornaments (_mekhalā-d�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He grasped her in his ruthless hold, 
+And hastening in, S'atrughna told:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -461,6 +704,24 @@ door-keepers caught her and delivered her to Shatrughna (with the following word
 
 Beholding that pitiless hunchback, the perpetrator of terrible sin (_tāṃ samīkṣya tadā dvāḥsthāḥ subhṛśaṃ pāpa-kāriṇīm_), the doorkeepers seized her and delivered her to Śatrughna (_gṛhītvā &#x27;karuṇāṃ kubjāṃ śatrughnāya nyavedayan_):
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तामिति । अकरुणामिति छेदः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अकरुणंनिर्दयं, बलादित्यर्थः ॥ ८ ॥
+
+१द्वास्स्थाःङ।
+
+२ऽकरुणांङ।
+
+३न्यवेदयत्ङ। च।
+
+तत्रस्था द्वारपालादय इति शेषः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -470,6 +731,15 @@ Beholding that pitiless hunchback, the perpetrator of terrible sin (_tāṃ sam�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Here is the wicked pest,' he cried, 
+'Through whom the king thy father died,
+
+And Ráma wanders in the wood: 
+Do with her as thou deemest good.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -514,6 +784,29 @@ father has laid down his body. Do with her, as you consider fitting."
 
 “This wicked and cruel wretch is the very one on whose account Rāma is in the forest and your father has laid down his body (_yasyāḥ kṛte vane rāmo nyasta-dehaś ca vaḥ pitā_); deal with her as you see fit (_seyaṃ pāpā nṛśaṃsā ca tasyāḥ kuru yathāmati_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यस्या इति । वने अभूदिति शेषः । कुरु शिक्षणमिति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यस्याः कृत इति । वने रामः । अभूदिति शेषः । कुरु शिक्षणमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निवेदनप्रकारमाह-- यस्या इति । यस्याः कृते प्रयत्ने सति रामो वने इति  
+शेषः, वो युष्माकं पिता च अन्यस्तद्देहः सशरीरः साकेतं गत इति शेषः, सा  
+नृशंसा क्रूरा पापा सर्वदुःखदानरूपपापकारिणी सा मन्थरा इयमेव तस्या  
+दण्डमिति शेषः, यथामति यथेच्छं कुरु
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यथामतीति। निग्रहमिति शेषः ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -523,6 +816,14 @@ father has laid down his body. Do with her, as you consider fitting."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The warder spoke: and every word 
+S'atrughna's breast to fury stirred:
+
+He called the servants all and each. And spake in wrath his hasty speech:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -566,6 +867,17 @@ spoke to all those inmates of that gynaecium, as follows:
 
 Hearing that speech, Śatrughna, deeply anguished and firm in his resolve (_śatrughnaś ca tad ājñāya vacanaṃ bhṛśa-duḥkhitaḥ dhṛta-vrataḥ_), spoke thus to all the attendants of the inner apartments (_antaḥpura-carān sarvān ity uvāca_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धृतव्रतः । कर्तव्यत्वेनावधृतव्रत इत्यर्थः । ऽद्रुतं वचःऽ इति पाठान्तरम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शत्रुघ्न इति । भृशदुःखितः शत्रुघ्नः तद्द्वाःस्थोक्तं वचनमाज्ञाय ज्ञात्वा  
+सर्वानन्तःपुरचरान् इति इदं वचः द्रुतमुवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -575,6 +887,15 @@ Hearing that speech, Śatrughna, deeply anguished and firm in his resolve (_śat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'This is the wretch my sire who slew, 
+And misery on my brothers drew:
+
+Let her this day obtain the meed, 
+Vile sinner, of her cruel deed.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -622,6 +943,21 @@ receive the fruit of her cruel act."
 
 “Let this wretch, by whom fierce sorrow was brought upon my brothers and my father (_tīvram utpāditaṃ duḥkhaṃ bhrātṝṇāṃ me tathā pituḥ yayā_), now reap the fruit of her ruthless deed (_seyaṃ nṛśaṃsasya karmaṇaḥ phalam aśnutām_)!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वचनाकारमाह-- तीव्रमिति । यया मे भ्रातृ़णां पितुश्च दुःखमुत्पादितं सेयं  
+नृशंसस्य क्रूरस्य कर्मणः फलमश्रुतां हन्यतामित्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+धृतंअवधृतंनिश्चितम् ॥ १० ॥
+
+द्रुतंङ।
+
+अश्नुतांतथा कर्तव्यं मयेति शेषः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -631,6 +967,14 @@ receive the fruit of her cruel act."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He spake; and moved by fury laid 
+His mighty hand upon the maid,
+
+Who as her fellows ringed her round. Made with her cries the hall resound,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -678,6 +1022,28 @@ his powerful hand soon and she in turn made that mansion resound with her shriek
 
 When he had spoken thus, that hunchback, surrounded by her female companions, was swiftly and forcibly seized by him (_evam uktvā tu tenāśu sakhī-jana-samāvṛtā gṛhītā balavat kubjā_), and she made that palace resound with her shrieks (_sā tad gṛham anādayat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्वन्द्वानि-बुभुक्षापिपासे शोकमोहौ जरामृत्यु जन्ममरणे सुखदुःखे लाभालाभौ चेति तीर्थः । अस्ति जायते वर्धतेऽपक्षीयते विपरिणमते विनश्यतीत्येवंरूपाणीति कतकः । भूतेषु प्राणिषु । एवं भवितुमतिशोकाक्रान्ततया भवितुम् ।  
+२३ ॥ सर्वभूतभवाभवौ उत्पत्तिविनाशौ ।  
+२५ ॥ परिमृद्गन्तौ मार्जयन्तौ । तनयौ राजपुत्रौ । अपराः क्रिया भस्मोद्धारादिक्रियाः । उद्दिश्येति शेषः ।  
+२६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये ऽयोध्याकाण्डे सप्तसप्ततितमः सर्गः ।  
+यात्रां रामसमीपयात्रां समीहन्तं समीहमानम् । विचारयन्तमित्यर्थः ।  
+१ ॥ दुःखे दुःखजनकसंकटे प्राप्ते यः सर्वभूतानां गतिः स्मरणमात्रेण सर्वदुःखनाशकः । आत्मनः स्वस्यायोध्या गतिरिति किं वक्तव्यम् । अनेनातिसंकटे भगवत्स्मरणमेव दुःखनाशे समर्थं नान्यदिति सूचितम् । स रामः स्त्रिया प्रव्राजितः स च गत इत्येतदनुचितं तेन कृतम् । सामर्थ्ये सतीति शेषः ।  
+४ ॥ प्राग्द्वारे शत्रुघ्नाधिष्ठितद्वारे कुब्जा दैवादागताभूत् ।  
+५ ॥ राजवस्त्राणि राजार्हवस्त्राणि ।  
+६ ॥ वानरी कुरूपत्वात् । अत्र गुरुलघुपयुक्तश्छन्दोभङ्ग आर्षः । पाठान्तरे चः पादपूरणे ।  
+७ ॥ अकरुणं निर्दयम् ।  
+८ ॥ वने रामः । तिष्ठतीति शेषः । यथामति । निग्रहमिति शेषः ।  
+१० ॥ अश्नुतां प्राप्नुताम् । तथा कर्तव्यं मयेति शेषः ॥ ११
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । तेन शत्रुघ्नेन एवमुक्त्वा सखीजनसमावृता बलवत् अतिबलं यथा  
+स्यात्तथा गृहीता सा कुब्जा तद्गृहमनादयत्स्वोच्चारितशब्देनापूरयदित्यर्थः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -695,6 +1061,15 @@ While her terrified companions flee to seek refuge with compassionate Kausalyā,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Soon as the gathered women viewed 
+S'atrughna in his angry mood,
+
+Their hearts disturbed by sudden dread, 
+They turned and from his presence fled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -742,6 +1117,37 @@ they were, ran away helter-shelter in all directions.
 
 Then, seeing Śatrughna enraged (_kruddham ājñāya śatrughnam_), all her female companions, deeply distressed (_tataḥ subhṛśa-santaptas tasyāḥ sarvaḥ sakhī-janaḥ_), fled away in every direction (_vipalāyata sarvaśaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । विपलायतेति "उपसर्गस्यायतौ" इति रेफस्य लत्वम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः शत्रुघ्नाज्ञापनानन्तरं क्रुद्धं शत्रुघ्नमाज्ञाय  
+सुभृशमत्यन्तं तप्तः सर्वः तस्याः मन्थरायाः सखीजनः सर्वशः सर्वप्रकारेण  
+व्यपलायत
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ततः सुभृश १सन्त्रस्तः तस्याः सर्वः सखीजनः।
+
+क्रुद्धमाज्ञाय शत्रुघ्नं विपलायत सर्वशः ॥ १३ ॥
+
+२आमन्त्रयत कृत्स्नश्च तस्याः सर्वः सखीजनः।
+
+यथाऽयं समुपक्रान्तः निश्शेषान्नः करिष्यति ॥ १४ ॥
+
+समुपक्रान्तःसम्प्राप्तः ॥ १४ ॥
+
+१सन्तप्तःङ।
+
+आमन्त्रयतअन्योन्यमाह्वयत्गो।
+
+२अमन्त्रयतङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -751,6 +1157,12 @@ Then, seeing Śatrughna enraged (_kruddham ājñāya śatrughnam_), all her fema
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'His rage,' they cried, 'on us will fall, 
+And ruthless, he will slay us all.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -794,6 +1206,26 @@ he will surely slay us all"
 
 And all her companions took counsel together in their entirety (_āmantrayata kṛtsnaś ca tasyāḥ sarvaḥ sakhī-janaḥ_): “Given the way this prince has begun, he will utterly annihilate us (_yathā &#x27;yaṃ samupakrānto niḥśeṣāṃ naḥ kariṣyati_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आमन्त्रयतेति । आमन्त्रयत अन्योन्यमाह्वयत् । तस्याः सर्वः सखीजनः कृत्स्नः  
+तदितरः सर्वोपि जनः यथा येन प्रकारेणायं शत्रुघ्नः उपक्रान्तः यथा नः  
+निश्शेषान्करिष्यति । जनापेक्षया पुंस्त्वम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आमन्त्रयतेति । आमन्त्रयत मन्त्रविचारमकरोत् । तदेवाह यथेति सार्धेन । वदान्यां वल्गुवाचम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पलायनप्रकारमाह-- अमन्त्रयतेति । तस्याः मन्थरायाः कृत्स्नः सकलः सखीजनः  
+अमन्त्रयत परस्परं सम्मतिमकरोत् । सम्मतिप्रकारमाह-- सर्वः सकलस्वजनसहितः  
+समुपक्रान्तः कोपप्रारम्भवान् अयं शत्रुघ्नः नः अस्मान्निश्शेषं यथा भवति  
+तथा यथा यथावत्करिष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -803,6 +1235,15 @@ And all her companions took counsel together in their entirety (_āmantrayata k�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Come, to Kaus'alyá let us flee: 
+Our hope, our sure defence is she,
+
+Approved by all, of virtuous mind, 
+Compassionate, and good, and kind.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -847,6 +1288,29 @@ Kausalya. Let her be the sure asylum for us."
 
 “Let us go for refuge to Kausalyā, who is compassionate, kindly-spoken, knower of _dharma_, and illustrious (_sānukrośāṃ vadānyāṃ ca dharma-jñāṃ ca yaśasvinīṃ kausalyāṃ śaraṇaṃ yāma_); let her be our sure refuge (_sā hi no &#x27;stu dhruvā gatiḥ_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वदान्यां वल्गुवाचम् । "वदान्यो वल्गुवागपि" इति वैजयन्ती । कौसल्यां शरणं  
+याम सा नो ध्रुवा गतिरस्त्वित्यन्योन्यमाह्वयदित्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु पलायने ऽपि कथं रक्षा भवितेत्यत आह-- सानुक्रोशामिति । अनुक्रोशो दया  
+तत्सहितामत एव वदान्यां मृदुभाषणशीलामत एव धर्मज्ञां कौशल्यां शरणं  
+रक्षिकां यामः सा कौशल्या एव नो ऽस्माकमिदानीं ध्रुवा गतिरस्ति  
+वर्तमानत्वस्य विवक्षयेदानींलाभः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सा हि नःअस्माकं ध्रुवा गतिरिति तां शरणं जग्मुरिति शेषः ॥ १५ ॥
+
+वदान्यांवल्गुवाचं, वदान्यो वल्गुवागपिऽ इति वैजयन्तीगो। उदारामिति वा।
+
+१नोऽस्तिङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -856,6 +1320,15 @@ Kausalya. Let her be the sure asylum for us."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His eyes with burning wrath aglow, 
+S'atrughna, shatterer of the foe,
+
+Dragged on the ground the hump-back maid 
+Who shrieked aloud and screamed for aid.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -899,6 +1372,19 @@ dragged the crying hump-back along the floor.
 
 And Śatrughna, the tormentor of foes, his eyes coppery-red with rage (_sa ca roṣeṇa tāmrākṣaḥ śatrughnaḥ śatru-tāpanaḥ_), dragged the shrieking hunchback along the ground (_vicakarṣa tadā kubjāṃ krośantīṃ dharaṇī-tale_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । रोषेण संवीतः संयुक्तः शत्रुघ्नः क्रोशन्ती विलपन्तीं कुब्जां  
+पृथिवीतले सञ्चकर्ष
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पृथिवीतले, पातयित्वेति शेषः ॥ १६ ॥
+
+१शासनःङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -908,6 +1394,15 @@ And Śatrughna, the tormentor of foes, his eyes coppery-red with rage (_sa ca ro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This way and that with no remorse 
+He dragged her with resistless force,
+
+And chains and glittering trinkets burst 
+Lay here and there with gems dispersed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -955,6 +1450,25 @@ scattered asunder here and there on the floor.
 
 As Mantharā was being dragged hither and thither (_tasyā hy ākṛṣyamāṇāyā mantharāyās tatas tataḥ_), her bright and manifold ornaments were scattered all over the ground (_citraṃ bahu-vidhaṃ bhāṇḍaṃ pṛthivyāṃ tad vyaśīryata_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्या इति । भाण्डं भूषणं "वणिङ्मूलधने पात्रे भाण्डं भूषाश्वभूषयोः" इति  
+वैजयन्ती । पृथिव्यां तद्व्यशीर्यत विशीर्णमासीत् (पाठभेदः । पृथिव्यां  
+तद्विशीर्यते विशीर्णमासीत्)
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्यामिति । ततस्ततः तत्र तस्यां कुब्जायामाकृष्यमाणायां सत्यां  
+बहुविधमनेकप्रकारं चित्रमद्भुतं भाण्डं भूषणं व्यशीर्यत विदीर्णतां  
+प्राप्नोत् "भाण्डं भूषणमात्रे ऽपि" इति कोशः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+भाण्डं भूषणमात्रेऽपिऽ इति विश्वः ॥ १७ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -972,6 +1486,12 @@ As the palace floor gleams like an autumn sky strewn with her fallen jewelry, Ś
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Till like the sky of Autumn shone 
+The palace floor they sparkled on.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1013,6 +1533,12 @@ like an autumnal sky studded with innumerable stars.
 
 Strewn with those ornaments (_tena bhāṇḍena saṃstīrṇam_), the splendid royal palace shone all the more, like the autumn sky strewn with stars (_śrīmad-rāja-niveśanam aśobhata tadā bhūyaḥ śāradaṃ gaganaṃ yathā_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेनेति । तेन मन्थरासम्बन्िधना भाण्डेन भूषणेन विस्तीर्णं श्रीमद्राजस्य  
+निवेशनं गृहं शारदं शरत्कालसम्बन्धि गगनमिव यथा यथावद्भूयो ऽधिकमशोभत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1022,6 +1548,24 @@ Strewn with those ornaments (_tena bhāṇḍena saṃstīrṇam_), the splendid
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The lord of men, supremely strong, 
+Haled in his rage the wretch along:
+
+Where Queen Kaikeyí dwelt he came, 
+And sternly then addressed the dame.
+
+Deep in her heart Kaikeyí felt 
+The stabs his keen reproaches dealt,
+
+And of S'atrughna's ire afraid, 
+To Bharat flew and cried for aid.
+
+He looked and saw the prince inflamed 
+With burning rage, and thus exclaimed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1066,6 +1610,40 @@ sharply rebuked Kaikeyi and spoke harsh words to her.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seizing the hunchback violently in his wrath (_sa balī balavat krodhād gṛhītvā_), that mighty bull among men sternly rebuked Kaikeyī and spoke harsh words to her (_puruṣarṣabhaḥ kaikeyīm abhinirbhartsya babhāṣe paruṣaṃ vacaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । बलवत्क्रोधात् अतीव क्रोधात् । कैकेयीमभिनिर्भर्त्स्येत्यनेन  
+मन्थरामोचनार्थं तदा कैकेयी समागतेत्यवगम्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्या इति । भाण्डं भूषणम् ॥ २।७८।१७,१८ ॥
+
+स इति । कैकेयीमभिनिर्भर्त्स्य कुब्जामोचनार्थमागतामिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । बली स शत्रुघ्नः कैकेयीं तन्निवारणार्थमागतां स्वमातरं गृहीत्वा  
+निर्भर्त्स्य च परुषं वचो बभाषे । एतेन रामवियोगदुःखस्य दुःसहत्वं सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स बली बलवत्क्रोधात् गृहीत्वा पुरुषर्षभः।
+
+कैकेयीमभिनिर्भर्त्स्य बभाषे परुषं वचः ॥ १९ ॥
+
+कैकेयीमभिनिर्भर्त्स्येति। कुब्जाया मोचनार्थमागतामिति शेषः ॥
+
+१सङ्कीर्णंङ।
+
+वाक्यानामननुवादः अत्यन्तपारुष्यादनुवादानर्हत्वतः, अशक्त्या वा स्यात्।
+
+॥ २।७८।१८,१९ ॥
 </details>
 </details>
 
@@ -1120,6 +1698,25 @@ with the fear of Shatrughna, took refuge with Bharata.
 
 Deeply distressed by those harsh and painful words (_tair vākyaiḥ paruṣair duḥkhaiḥ kaikeyī bhṛśa-duḥkhitā_), and terrified by fear of Śatrughna, Kaikeyī came to her son for refuge (_śatrughna-bhaya-santrastā putraṃ śaraṇam āgatā_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तैरिति । पुत्रं शरणमागतेत्यनेन कुब्जामोचनार्थमिति ज्ञेयम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तैरिति । तैः शत्रुघ्नोच्चारितैः दुःखैः दुःखप्रापकैः वाक्यैः भृशदुःखिता  
+अत एव शत्रुघ्नभयसन्त्रस्ता कैकेयी शरणं मन्थरारक्षामुद्दिश्य पुत्रं  
+भरतमागता
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+परुषैःमर्मग्राहिभिः, अत एव दुःखैः। भयवित्रस्तेति। कुब्जारक्षणार्थमागतेति कौपात् कैकेयीं च प्रहर्तुमुद्यतवान् शत्रुघ्न इति स्पष्टम् ॥ २० ॥
+
+१सन्त्रस्ताङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1173,6 +1770,25 @@ killed. Hence she is to be pardoned."
 
 Beholding Śatrughna enraged, Bharata spoke to him thus (_taṃ prekṣya bharataḥ kruddhaṃ śatrughnam idam abravīt_): “Women must never be slain by any creature; therefore forgive and forbear (_avadhyāḥ sarva-bhūtānāṃ pramadāḥ kṣamyatām iti_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+माभून्मातृहत्या, सर्वकुहनामूलभूतेयमेव कुब्जा  
+हन्यतामित्यत्राह--इमामित्यादिना । नाभिभाषिष्यते इत्यब्रवीदिति अनुकृष्टेन  
+पूर्वेण सम्बन्धः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तामिति । सर्वभूतानां मध्ये प्रमदा अवध्या अतः क्षम्यतामिति शत्रुघ्नमब्रवीदिति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । क्रुद्धं तं शत्रुघ्नं प्रेक्ष्य भरतः इदमब्रवीत् । वचनाकारमाह--  
+प्रमदाः स्त्रियः सर्वभूतानामवध्याः इति हेतोः क्षम्यतां मन्थरापराध इति  
+शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1182,6 +1798,18 @@ Beholding Śatrughna enraged, Bharata spoke to him thus (_taṃ prekṣya bharat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Forgive! thine angry arm restrain: 
+A woman never may be slain,
+
+My hand Kaikeyí's blood would spill, 
+The sinner ever bent on ill,
+
+But Ráma, long in duty tried, 
+Would hate the impious matricide:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1226,6 +1854,34 @@ mother, I would have killed this Kaikeyi, the ill-mannered and sinful woman."
 
 “I myself would slay this wicked Kaikeyī of evil conduct (_hanyām aham imāṃ pāpāṃ kaikeyīṃ duṣṭa-cāriṇīm_), if righteous Rāma would not abhor me as a matricide (_yadi māṃ dhārmiko rāmo nāsūyen mātṛ-ghātakam_)!
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मातृघातकमिति रामो मां नासूयेद्यदि न गर्हयेद्यदि तदा कैकेयीमपि हन्यामिति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हन्यामिति । यदि मन्थरावधे इति शेषः, धार्मिको रामः मां मातृघातकं  
+नासूयेत्तर्हि दुष्टचारिणीं दुष्टाचरणप्रापणशीलामत एव पापां कैकेयीं  
+कैकेयीदासीमिमां मन्थरामहं हन्याम् । मन्थ्ारायां मातृत्वं च  
+मातृसखीत्वेनारोपात्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हन्यामहमिमां पापां कैकेयीं दुष्टचारिणीम्।
+
+यदि मां धार्मिको रामः नासूयेन्मातृघातकम् ॥ २२ ॥
+
+हन्यामहमिति। हे शत्रुघ्न अहमेवेमां हन्याम्, यदि मातृघातकं मां प्रति नासूयेत्न कुप्येदिति यावत् ॥ २२ ॥
+
+१तंङ।
+
+नासूयेत्न गर्हेतगो।
+
+॥ २।७८।२१,२२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1243,6 +1899,15 @@ Warned by Bharata that righteous Rāma will never speak to either of them if the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And if he knew thy vengeful blade 
+Had slaughtered e'en this hump-back maid,
+
+Never again, be sure, would he 
+Speak friendly word to thee or me."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1287,6 +1952,22 @@ that he will cease to talk to you or even to me."
 
 “Even if Rāghava learns that this hunchback has been slain (_imām api hatāṃ kubjāṃ yadi jānāti rāghavaḥ_), that righteous-souled prince will surely never speak to either you or me (_tvāṃ ca māṃ ca hi dharmātmā nābhibhāṣiṣyate dhruvam_)!”
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इमामिति । त्वां च मां च नाभिभाषिष्यत इति शत्रुघ्नमब्रवीदिति पूर्वेण सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इमामिति । इमां कुब्जां हतां त्वत्कर्तृकप्राणवियोगाश्रयीभूतां यदि राघवो  
+जानाति जानीयात्तर्हि त्वां मां च न अभिभाषेत ध्रुवं निश्चितमेतत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इति शत्रुघ्नमब्रवीदित्याकर्षः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1296,6 +1977,15 @@ that he will cease to talk to you or even to me."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When Bharat's speech S'atrughna heard 
+He calmed the rage his breast that stirred,
+
+Releasing from her dire constraint 
+The trembling wretch with terror faint.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1343,6 +2033,12 @@ his guilty design forthwith released that Manthara.
 
 Hearing the words of Bharata, Śatrughna, the younger brother of Lakṣmaṇa (_bharatasya vacaḥ śrutvā śatrughno lakṣmaṇānujaḥ_), desisted from his wrath and released that Mantharā (_nyavartata tato roṣāt tāṃ mumoca ca mantharām_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भरतस्येति । भरतस्य वचः वचनं श्रुत्वा शत्रुघ्नः ततः  
+मन्थरावधरूपाद्दोषान्न्यवर्तत अत एव तां मन्थरां मुमोच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1352,6 +2048,15 @@ Hearing the words of Bharata, Śatrughna, the younger brother of Lakṣmaṇa (_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then to Kaikeyí's feet she crept, 
+And prostrate in her misery wept.
+
+Kaikeyí on the hump-back gazed, 
+And saw her weep and gasp.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1397,6 +2102,41 @@ Manthara fell at the feet of Kaikeyi, breathless, weeping piteously.
 
 That Mantharā fell down at Kaikeyī’s feet (_sā pāda-mūle kaikeyyā mantharā nipapāta ha_); sighing heavily and sorely afflicted with grief, she wept piteously (_niḥśvasantī suduḥkhārtā kṛpaṇaṃ vilalāpa ca_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । सा भरतेन मोचिता सुदुःखार्ता मन्थरा कैकेय्याः पादमूले निपपात कृपणं  
+यथा स्यात्तथा विललाप च
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सा पादमूले कैकेय्या मन्थरा निपपात ह।
+
+निश्वसन्ती सुदुःखार्ता कृपणं विललाप च ॥ २५ ॥
+
+शत्रुघ्न विक्षेपविमूढसंज्ञां
+
+समीक्ष्य कुब्जां भरतस्य माता।
+
+शनैः समाश्वासयदार्तरूपां
+
+क्रौञ्चीं १विलग्नामिव वीक्षमाणाम् ॥ २६ ॥
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये अयोध्याकाण्डे अष्टसप्ततितमः सर्गः
+
+तार(२६)मानः सर्गः ॥ २६ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायां अयोध्याकाण्डे अष्टसप्ततितमः सर्गः
+
+रोषादेव, न तु शमेनेति भावः।
+
+विक्षेपःभ्रामणंगो।
+
+विलग्नांवागुरालग्नामिति भावः, विविग्नामिति पाठे कम्पवतीमित्यर्थःगो।
+
+१विविग्नामिवङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1408,6 +2148,18 @@ That Mantharā fell down at Kaikeyī’s feet (_sā pāda-mūle kaikeyyā mantha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Still quivering, with her senses dazed, 
+From fierce S'atrughna's grasp.
+
+With gentle words of pity she 
+Assuaged her wild despair.
+
+Even as a tender hand might free 
+A curlew from the snare.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1468,6 +2220,27 @@ Bharata's mother slowly consoled her.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding the hunchback with her senses stupefied by Śatrughna’s violent hurling (_śatrughna-vikṣepa-vimūḍha-saṃjñāṃ samīkṣya kubjām_), distressed in form and looking like a female _krauñca_ bird caught in a snare (_ārta-rūpāṃ krauñcīṃ vilagnām iva vīkṣamāṇām_), Bharata’s mother gently consoled her (_bharatasya mātā śanaiḥ samāśvāsayat_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शत्रुघ्नेति । विक्षेपो भ्रामणं तेन विमूढसंज्ञाम् अन्यथाभूतमतिम् ।  
+विलग्नां वागुरालग्नामिति भावः । विविग्नामिति पाठे--कम्पवतीमित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शत्रुघ्नमिति । शत्रुघ्नविक्षेपविमूढसंज्ञां शत्रुघ्नविक्षेपः शत्रुघ्नेनेतस्तत आकर्षणम् । विलग्नां यन्त्रादिना संयताम्
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां अयोध्याकाण्डव्याख्यायां अष्टसप्ततितमः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शत्रुघ्नेति । शत्रुघ्नविक्षेपेण तत्कर्तृकात्याकर्षणेन विमूढा विवेकरहिता  
+सञ्ज्ञा बुद्धिर्यस्यास्तामार्तरूपां दुःखचेष्टावतीं विलग्नां विगतवागुरां  
+क्रौञ्चीमिव वीक्षमाणां कुब्जां भरतस्य माता समीक्ष्य शनैः समाश्वासयत् ।  
+शनैरित्यनेन तस्याः अपि वियोगदुःखितात्वं सूचितम्
 </details>
 </details>
 

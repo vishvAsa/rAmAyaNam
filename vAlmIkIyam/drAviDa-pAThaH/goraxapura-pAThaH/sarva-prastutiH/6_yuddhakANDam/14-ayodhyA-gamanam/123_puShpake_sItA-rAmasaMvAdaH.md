@@ -44,6 +44,12 @@ After Daśaratha departs, Mahendra invites Rāma to choose a boon, and Rāghava 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then Ráma, speeding through the skies, 
+Bent on the earth his eager eyes:
+</details>
+
 <details><summary>मूलम्</summary>
 
 अनुज्ञातं तु रामेण तद् विमानमनुत्तमम् ।  
@@ -149,6 +155,11 @@ Seetha, who had a moon-like face (as follows):
 
 On v. 2, _Bhūṣaṇa_ offers two ways of construing the genitives तवास्माकं दर्शनम्: either Rāma's vision of the gods, which has already borne fruit in his reunion with Daśaratha and must now yield a further boon (प्रत्युपकाररूपं कार्यम्), or else the gods' vision of Rāma (अस्मत्कर्तृकं दर्शनम्), which never fails to bear fruit for his devotees. _Śiromaṇi_ explains अमोघम् as 'not fruitless' (निष्फलं न), prompting Indra's command ब्रूहि ('declare what you wish'). In v. 4, Rāma prefaces his petition by asking Indra to make his words come true (मे वचनं सत्यं कुरु).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पातयित्वा संचार्र्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -158,6 +169,15 @@ On v. 2, _Bhūṣaṇa_ offers two ways of construing the genitives तवास
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Look, Sítá, see, divinely planned 
+And built by Vis'vakarmá's hand,
+
+Lanká the lovely city rest 
+Enthroned on Mount Trikúta's crest
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -205,6 +225,12 @@ Addressed thus by the gracious and high-souled Mahendra, Rāghava, delighted and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Behold those fields, ensanguined yet, 
+Where Vánar hosts and giants met.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतदायोधनं पश्य मांसशोणितकर्दमम् ।  
@@ -241,6 +267,11 @@ also a cause for the death of monkeys and demons."
 
 “If affection has arisen in you toward me, O lord of the gods (_vibudheśvara_), then make true the word that I shall speak, O best of speakers!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आयोधनं युद्धभूमिम् । महाद्विशसनं वधसाधनभूतम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -250,6 +281,12 @@ also a cause for the death of monkeys and demons."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There, vainly screened by charm and spell, 
+The robber Rávan fought and fell.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -304,6 +341,11 @@ Those valiant Vānaras who for my sake (_mama hetoḥ_) have gone to the abode o
 **5–6.**
 
 In verses 5–6, Rāma asks nothing for himself, devoting his boon entirely to his fallen Vānara allies. _Tilaka_ glosses पराक्रान्ताः as those who displayed heroic valour (कृतपराक्रमाः) before falling in battle, and explains विप्रयुक्ताः ('separated from sons and wives') as separated by death (जीवितनाशेनेति भावः). _Śiromaṇi_ adds that Rāma prays for all those who went to Yama's realm for his sake (मम हेतोः यमसादनं गताः) to regain life and be reunited joyfully with their families.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रमाथी प्रमथनशीलः । एष इति तद्दाहभूमिप्रदर्शनम् । अग्रेऽपि सर्वत्र तत्तद्युद्धभूमिप्रदर्शनमेव । अत्युच्चस्थत्वाद्धिमानस्य सर्वयुद्धभूमिप्रत्यक्षं युगपत् ।
 </details>
 </details>
 
@@ -450,6 +492,11 @@ $1a
 
 Those who were devoted to what is dear to me (_matpriyeṣv abhiraktāś ca_) and reckoned not with death—by your grace (_tvatprasādāt_) may they be reunited [with their kin]; this is the boon I choose (_varam etam ahaṃ vṛṇe_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अङ्गदेन विकटो हत इत्यनुवादात्तदापि जातमिति बोध्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -499,6 +546,11 @@ mighty demons were also killed here."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Free from pain (_nīrujaḥ_) and free from wounds (_nirvraṇāṃś caiva_), endowed with their full strength and prowess, I wish to behold the Golāṅgūlas and the bears (_ṛkṣāṃś ca_), O bestower of honour!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बली बलिनौ ।
 </details>
 </details>
 
@@ -590,6 +642,11 @@ battle-field."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing those words of the high-souled Rāghava, Mahendra replied with this speech full of affection (_prītisaṃyutam_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दंष्ट्रनामा कश्चिदनुवादात् ।
 </details>
 </details>
 
@@ -733,6 +790,20 @@ Indra now pronounces the creative fiat that brings Rāma's boon to pass. On v. 1
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+There knelt Mandodari and shed 
+Her tears in floods for Rávan dead.
+
+And every dame who loved him sent [^gr6_6_125_p1_n1]
+
+[^gr6_6_125_p1_n1]: Ravan's queen.
+
+From her sad heart her wild lament. There gleams the margin of the deep,
+
+Where, worn with toil, we sank to sleep.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सूर्यशत्रुश्च निहतो ब्रह्मशत्रुस्तथापरः ।  
@@ -776,6 +847,11 @@ Mandodari lamented for Ravana."
 
 Free from pain and free from wounds (_nirvraṇāś caiva_), endowed with their full strength and prowess, the monkeys shall rise up (_samutthāsyanti_), like sleepers at the end of slumber (_nidrākṣaye yathā_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+साग्रेण सहस्रादप्यधिकयुक्तेन । तीर्थमवतारः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -785,6 +861,11 @@ Free from pain and free from wounds (_nirvraṇāś caiva_), endowed with their 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Look, love, the unconquered sea behold,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -821,6 +902,11 @@ sea-shore, where having crossed the ocean, we spent that night."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Filled with supreme joy (_parayā mudā_), every one of them shall be reunited (_sameṣyanti_) with his friends, kinsmen, clan-fellows, and own family!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्रावतारे तां रात्रिं समुद्रोत्तरणदिवसरात्रिम् ।
 </details>
 </details>
 
@@ -871,6 +957,11 @@ difficult to execute for others, got built by me over the salt-sea for your sake
 
 Even out of season (_akāle_), O wielder of the mighty bow, the trees shall be variegated with blossoms (_puṣpaśabalāḥ_) and laden with fruit, and the rivers shall abound with water (_salilāyutāḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नलसेतुर्मन्नियुक्तनलकृतः सेतुर्नैलसेतुः । सुदुष्करः । तदतिरिक्तेनेति भावः । अथ वरुणालयत्वादिविशेषणं सागरं पश्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -880,6 +971,14 @@ Even out of season (_akāle_), O wielder of the mighty bow, the trees shall be v
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+King Varun's home ordained of old, 
+Whose boundless waters roar and swell
+
+Rich with their store of pearl and shell. O see, the morning sun is bright
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -942,6 +1041,14 @@ The commentators offer two distinct syntactic analyses of v. 17. **Rāma Varmā*
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+On fair Hiranyanábha's height, 
+Who rose from Ocean's sheltering breast
+
+That Hanumán might stay and rest. There stretches, famed for evermore,
+</details>
+
 <details><summary>मूलम्</summary>
 
 हिरण्यनाभं शैलेन्द्रं काञ्चनं पश्य मैथिलि ॥ १८ ॥  
@@ -986,6 +1093,11 @@ All the Vānaras were struck with wonder (_vismitāḥ_), exclaiming “What can
 **18.**
 
 Linking v. 17 and v. 18a into a single sentence (सार्धश्लोक एकान्वयी), _Śiromaṇi_ and _Bhūṣaṇa_ explain why the revived and surviving monkeys alike are astonished (किमेतदिति विस्मिताः): seeing warriors who had been slain in battle suddenly standing alive and whole, they marvel how such a resurrection could occur (युद्धे मृतस्य कथमेवं जीवनमित्यर्थः). Meanwhile, in v. 18b, all the chief gods behold Rāma with his heart's desire completely fulfilled (परिपूर्णार्थम्).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ सागरमध्यप्रदेशागमनकाले मैनाकं दर्शयति-हिरण्यनाभमिति । काञ्चनं काञ्चनप्रचुरं तद्वर्णं च ।
 </details>
 </details>
 
@@ -1059,6 +1171,11 @@ Having praised Rāma together with Lakṣmaṇa, [the gods], supremely pleased (
 
 Both **Śivasahāya** (_Śiromaṇi_) and **Govindarāja** (_Bhūṣaṇa_) link v. 18b through v. 21 as a continuous syntactic unit (गच्छायोध्यामित्यादिसार्धश्लोकद्वयमेकान्वयम्) in which the assembled gods (सुरोत्तमाः), seeing Rāma's wish fulfilled, praise him and Lakṣmaṇa and bid him return to his capital. _Śiromaṇi_ glosses इतः as 'from Laṅkā' (इतो लङ्कायाः अयोध्यां गच्छ) and notes the gods' tender concern that Rāma comfort Sītā (मैथिलीं सान्त्वयस्व च). On v. 20b, _Bhūṣaṇa_ explains त्वच्छोकात् as grief born of separation from Rāma (त्वद्वियोगशोकात्), which has led Bharata to live as a matted-haired ascetic at Nandigrāma.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतन्मैनाकपर्वतस्वरूपम् । समुद्रस्य कुक्षौ वर्तते इति शेषः । एतदित्यावर्तते । एतत्स्कन्धावारनिवेशनं सेनानिवेशनम् । समुद्रोत्तरतीरस्थमिति शेषः १९ अत्र पूर्वमिति । अत्र सेतुमूले । पूर्वे सेतुबन्धनात्पूर्वे विभुर्महादेवो मम रामस्य प्रसादमकरोन्मत्स्थापितत्वेनात्र स्थितोऽभूत् । सेतोर्निर्विघ्नतासिद्ध्यै समुद्रप्रसादानन्तरं शिवस्थापनं रामेण कृतमिति गम्यते । अत्र स्थले महात्मनः सागरस्य तीर्थं सेतुनिर्माणमूलप्रदेशत्वात्सेतुबन्ध इति ख्यातं भविष्यतीति शेषः । तथा त्रैलोक्येन पूजितं च भविष्यति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1068,6 +1185,11 @@ Both **Śivasahāya** (_Śiromaṇi_) and **Govindarāja** (_Bhūṣaṇa_) link
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The wondrous bridge from shore to shore.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1099,6 +1221,14 @@ Console (_sāntvayasva_) this devoted and illustrious Maithilī; behold your bro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The worlds, to life's remotest day.
+
+Due reverence to the work shall pay, 
+Which holier for the laps of time
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1148,6 +1278,11 @@ as well as the high-souled Śatrughna and all your mothers, O scorcher of foes! 
 
 In v. 21, _Śiromaṇi_ notes how the gods urge Rāma to behold Śatrughna and all his mothers, have himself consecrated as king (आत्मानमभिषेचय च), and bring joy to the citizens of Ayodhyā (पौरान् गत्वा प्रहर्षय). In v. 22, having delivered this parting charge and taken leave of Rāma and Lakṣmaṇa, thousand-eyed Indra (सहस्राक्षः) ascends with the celestials in sun-bright aerial cars (विमानैः सूर्यसंकाशैः) and returns to heaven.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतत्पवित्रं दर्शनात्सर्वपापविशोधनं विशिष्य महापातकस्यापि नाशनम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1157,6 +1292,11 @@ In v. 21, _Śiromaṇi_ notes how the gods urge Rāma to behold Śatrughna and a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Shall give release from sin and crime.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1203,6 +1343,11 @@ Having spoken thus to Rāma together with Saumitri, the thousand-eyed [Indra], r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now thither bend, dear love, thine eyes
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1318,6 +1463,12 @@ Then that great army (_mahācamūḥ_), protected by Lakṣmaṇa and Rāma, ill
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where green with groves Kishkindhá lies, 
+The seat of King Sugríva's reign,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1443,6 +1594,11 @@ wives of all the monkeys "we shall proceed."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Where Báli by this hand was slain.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवमुक्तस्तु सुग्रीवो रामेणामिततेजसा ॥ २९ ॥  
@@ -1541,6 +1697,14 @@ shall proceed; *gR^ihya* = by taking; *vaanarayoShitaH* = the wives of the monke
 
 "You hurry up, to proceed to Ayodhya, with the wives of the monkeys. We shall show
 Ayodhya and all the widows of Dasaratha to them."
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनुज्ञातमिति ।  
+अत्र राक्षसराज आजगाम । अत्र सेतुबन्धतीर्थे चित्रकानना मधुवनादिदिव्यकाननोपेता या दृश्यते, एषा सुग्रीवस्य पुरी किष्किन्धा ।
+
+वानरयोषितो गृह्य गृहीत्वा गन्तुं त्वरां कुरु । सर्वाभिः सह गच्छामस्तासामयोध्यां दर्शयिष्यामः ।
 </details>
 </details>
 
@@ -1642,6 +1806,13 @@ affluence; *dasharathasya striiNaam* = of the widows of Dasaratha.
 city as well as the inhabitants of the country-side, as also the affluence of the widows of
 Dasaratha."
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुग्रीवेणाभ्यनुज्ञाता यूयं सर्वैर्वानरैः स्वस्वभर्तृभिः सह गन्तुं त्वरयतेति शेषः । किं च भवतीभिरयोध्यादर्शनेन ममापि प्रियं कार्यम् । तद्दर्शनं ममापि प्रियामिति भावः ।
+
+प्रवेशं चेति । पश्याम इति शेषः । दशरथस्त्रीणां विभूतिमैश्वर्यं च पश्यामः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1685,6 +1856,11 @@ going round clockwise; *tat* = that; vimaanam aerial car; *adhyaaroham* = ascend
 Duly permitted by Tara, all the wives of the monkeys, wearing their costumes as per
 rule and going round the aerial car clockwise, ascended it with an intent to see Seetha.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नेपथ्यविधिरलंकारविधिः । प्रदक्षिणकरणं विमानस्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1694,6 +1870,11 @@ rule and going round the aerial car clockwise, ascended it with an intent to see
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There Ríshyamúka's hill behold
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1729,6 +1910,11 @@ Rishyamuka.
 Seeing the aerial car having risen quickly, after having taken the wives of monkeys
 too, Rama again spoke to Seetha at the vicinity of Mount Rishyamuka (as follows):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अत्र ताभिः सहोत्थितमित्यनेनाश्विनचतुर्थ्यां किष्किन्धायामुषित्वा पञ्चम्यां ततः प्रस्थानमिति गम्यते । उपरि पञ्चम्यां भरद्वाजाश्रमप्रवेशस्य वक्ष्यमाणत्वात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1738,6 +1924,11 @@ too, Rama again spoke to Seetha at the vicinity of Mount Rishyamuka (as follows)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Bright gleaming with embedded gold. There too my wandering foot I set,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1788,6 +1979,13 @@ gold and looking like a cloud with lightning."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+There King Sugríva first I met. And, where yon trees their branches wave,
+
+My promise of assistance gave.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत्राहं वानरेन्द्रेण सुग्रीवेण समागतः ॥ ३९ ॥  
@@ -1828,6 +2026,16 @@ made by me for the killing of Vali."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+There, flushed with lilies, Pampá shines
+
+With banks which greenest foliage lines, 
+Where melancholy steps I bent
+
+And mourned thee with a mad lament.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एषा सा दृश्यते पम्पा नलिनी चित्रकानना ॥ ४० ॥  
@@ -1867,6 +2075,13 @@ where I lamented with great pain, having been separated from you."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There fierce Kabandha, spreading wide
+
+His giant arms, in battle died.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1912,6 +2127,14 @@ Kabandha, having arms, a Yojana (eight miles) long."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Turn, Sítá, turn thine eyes and see
+
+In Janasthán that glorious tree: 
+There Rávan, lord of giants slew
+</details>
+
 <details><summary>मूलम्</summary>
 
 दृश्यतेऽसौ जनस्थाने श्रीमान् सीते वनस्पतिः ॥ ४२ ॥  
@@ -1953,6 +2176,15 @@ among the birds; *nihataH* = was killed; *raavaNena* = by Ravana; *tava hetoH*
 under which the highly brilliant and mighty Jatayu, the foremost among the birds, was killed by
 Ravana, for your sake, O sporting lady!."
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऽसेतुं दृष्ट्वा समुद्रस्य ब्रह्महत्यां व्यपोहतिऽ इति स्मृतेः । कूर्मपुराणे रामचरिते त्वत्र स्थाने स्पष्टमेव लिङ्गस्थापनमुक्तम् । त्वत्स्थापितलिङ्गदर्शनेन ब्रह्महत्यादिपापक्षयो भविष्यतीति महादेववरदानं च स्पष्टमेवोक्तम् । तत एवावधार्य पूर्वं महादेवः प्रसादमकरोत्, ततः सेतुबन्धनं जातमित्यक्षरार्थः ।  
+२३ ॥ प्रणयसाध्वसा प्रणयः साध्वसं च भर्तुः स्वेष्टे प्रवर्तननिमित्तं यस्याः सा । ताराप्रमुखतस्ताराप्रमुखाभिः सुग्रीवस्य प्रियाभिर्भार्याभिः परिवृता गन्तुमिच्छे इच्छामि । अत्रैतदर्थमेकदिनवासः । अत एव भारतेऽङ्गदस्य यौवराज्याभिषेकोऽप्येतद्दिन उक्तः ।  
+२५ ॥ एवमस्त्विति तामुक्तवा किष्किन्धां प्राप्य तत्र विमानं संस्थाप्य सुग्रीवं प्रेक्ष्य एतद्वक्ष्यमाणमुवाच । तदेवाह-ब्रूहीति ।  
+२८ ॥ अभित्वरय । गन्तुमिति शेषः ।  
+३० ॥ वानराणां नारीणां सह । ताभिः सहेत्यर्थः । षष्ठ्यार्षी ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1962,6 +2194,16 @@ Ravana, for your sake, O sporting lady!."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Our friend Jatáyas brave and true, 
+Thy champion in the hopless* strife,
+
+Who gave for thee his noble life. Now mark that glade amid the trees
+
+Where once we lived as devotees. See, see our leafy cot between
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1988,6 +2230,12 @@ Ravana, for your sake, O sporting lady!."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Those waving boughs of densest green, 
+Where Rávan seized his prize and stole
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2039,6 +2287,16 @@ charming lady!"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+My love the darling of my soul. O, look again: beneath thee gleams
+
+Godávari the best of streams, 
+Whose lucid waters sweetly glide
+
+By lilies that adorn her side. There dwelt Agastya, holy sage,
+</details>
+
 <details><summary>मूलम्</summary>
 
 एषा गोदावरी रम्या प्रसन्नसलिला शुभा ॥ ४६ ॥  
@@ -2087,6 +2345,13 @@ Citadels, came."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In plantain-sheltered hermitage. See S'arabhanga's humble shed
+
+Which sovereign Indra visited.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2143,6 +2408,11 @@ Citadels, came."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+See where the gentle hermits dwell
+</details>
+
 <details><summary>मूलम्</summary>
 
 अस्मिन् देशे महाकायो विराधो निहतो मया ।  
@@ -2187,6 +2457,14 @@ hermitage, was equal in splendour to the sun and the fire."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Neath Atri's rule who loved us well; 
+Where once thine eyes were blest to see
+
+His sainted dame who talked with thee. Now rest thine eyes with new delight
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2235,6 +2513,12 @@ you, the virtuous Anasuya, the ascetic lady (the wife of sage, Atri)."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+On Chitrakúta's woody height, 
+See Jumna flashing in the sun
+</details>
+
 <details><summary>मूलम्</summary>
 
 असौ सुतनु शैलेन्द्रश्चित्रकूटः प्रकाशते ।  
@@ -2281,6 +2565,14 @@ shining. Bharata came here to seek my favour (in the form of my consent to retur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Through groves of brilliant foliage run. Screened by the shade of spreading boughs
+
+There Bharadvája keeps his vows, 
+There Gangá, river of the skies,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2371,6 +2663,16 @@ and which is lined with trees in full-flowering."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Bolls the sweet wave that purifies, 
+There S'ringavera's towers ascend
+
+Where Guha reigns, mine ancient friend. I see, I see thy glittering spires,
+
+Ayodhyá, city of my sires. Bow down, bow down thy head, my sweet,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2497,6 +2799,15 @@ time, bounding again and again (to have a glimpse of it) saw that City.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Our home, our long-lost home to greet.' [^gr6_6_125_p2_n1] [^gr6_6_125_p2_n2]
+
+[^gr6_6_125_p2_n1]: Or Maináka.
+
+[^gr6_6_125_p2_n2]: Here, in the North-west recension, Sítá expresses a wish that Tará and the wives of the Vánar chiefs should be invited to accompany her to Ajodhyá. The car descends, and the Vánar matrons are added to the party. The Bengal recension ignores this palpable interruption.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततस्तु तां पाण्डुरहर्म्यमालिनीं  
@@ -2550,5 +2861,10 @@ Amaravathi, the City of Indra the lord of Celestials.
 
 इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये युद्धकाण्डे त्रयोविंशत्यधिकशततमः सर्गः ॥ १२३ ॥  
 इस प्रकार श्रीवाल्मीकिनिर्मित आर्षरामायण आदिकाव्यके युद्धकाण्डमें एक सौ तेईसवाँ सर्ग पूरा हुआ ॥ १२३ ॥
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये युद्धकाण्डे त्रयोविंशाधिकशततमः सर्गः ।
 </details>
 </details>

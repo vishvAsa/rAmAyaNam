@@ -42,6 +42,15 @@ Dwelling in the penance-grove of Citrakūṭa after Bharata’s departure, Rāma
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+When Bharat took his homeward road 
+Still Ráma in the wood abode:
+
+But soon he marked the fear and care 
+That darkened all the hermits there.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रतियाते तु भरते वसन् रामस्तदा वने ।  
@@ -84,6 +93,31 @@ anxiety accompanied by perturbation among the sages.
 
 When Bharata had departed back (_pratiprayāte bharate_), Rāma, continuing to dwell in the penance-grove (_tapovane_), noticed before long an anxious restlessness mingled with fear (_sodvegam autsukyam_) among the ascetics.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रतिप्रयात इति । सोद्वेगं सभयम्, औत्सुक्यम् आश्रयान्तरगमनौत्सुक्यं लक्षयामास, इङ्गिताकारादिभिरिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भरतवृत्तान्तमुक्त्वा चित्रकूटस्थरामवृत्तान्तं वर्णयन्नाह-- प्रतीति ।  
+भरते प्रतियाते सति तपोवने वसन् रामः सोद्वेगं भयसहितं तपस्विनामौत्सुक्यं  
+किञ्चिद्वक्तव्यविषयकोत्सुकतां लक्षयामास
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं भरतवृत्तान्तमुपवर्ण्य, कविः प्रकृतं रामवृत्तान्तं वर्णयतिप्रतियात इत्यादि। तपस्विनां उद्वेगंभयं, अथ तद्वशात् औत्सुक्यं--स्थानान्तरगमनौत्सुक्यं च लक्षयामास। अयं व्यापारो भरतनिवृत्त्यनन्तरमपि बहुकालात् परम् ॥ १ ॥
+
+१प्रतिप्रयातेङ।
+
+२स्तपोवनेङ।
+
+लक्षयामास। इङ्गिताकारादिभिरिति शेषःगो।
+
+३सोद्वेगंङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -93,6 +127,12 @@ When Bharata had departed back (_pratiprayāte bharate_), Rāma, continuing to d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For all who dwelt before the hill 
+Were sad with dread of coming ill:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -136,6 +176,44 @@ Chitrakuta depending as they did on Rama- anxious.
 
 Those ascetics who had formerly dwelt in the hermitage at Citrakūṭa, ever contented in taking refuge in Rāma (_rāmam āśritya niratāḥ_), he now observed to be restless and eager to depart (_utsukān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुरस्तात्पूर्वं ये तापसाः । चित्रकूटस्याश्रमे । संधिरार्षः । राममाश्रित्य निरता नितरां रताः सानन्दास्तानत्सुकानलक्षयत् । अत्रेदं बोध्यम्—चैत्रशुक्लदशम्यां पुष्ये रामवनप्रस्थानम् । ततः पूर्णिमायामर्धरात्रे दशरथ मरणम् । ततः पक्षेण भरतागमनमयोध्यायाम् । तत और्ध्वदेहिकेन पक्षो गतः । एवं वैशाखे गते ज्येष्ठे भरतस्य चित्रकूटं प्रति प्रस्थानम् । अग्रे वर्षाकाले संनिहिते सति कार्तिक्यन्तं चित्रकूट वासो रामस्य । तदनन्तरं तापसौत्सुक्यलक्षणम् । न तु भरतनिवृत्त्यनन्तरमेवैतदिति । अत एव पाद्मे भरतस्यायोध्यां प्रति निवृत्त्यनन्तरमुक्तम्—ऽराघवश्चित्रकूटाद्रौ सानुजोऽरमत स्त्रिया । कदाचिदङ्के वैदेह्या निद्राणे रघुनन्दने ॥ ऐन्द्रः काकः समागम्य जानकीं वीक्ष्य कामुकः । विददार नखैस्तीक्ष्णैः पीनोन्नतपयोधरम् ॥ तद्दृष्ट्वा राघवः क्रुद्धः कुशं जग्राह पाणिना । ब्राह्मेणास्त्रेण संयोज्य चिक्षेप ध्वाङ्क्षमारणे ॥ तं दृष्ट्वा घोरसंकाशं ज्वलत्कालानलोपमम् । दृष्ट्वा काकः प्रदुद्राव निनन्ददारुणस्वनम् ॥ वायसस्त्रिषु लोकेषु बभ्राम भयपीडितः । यत्र यत्र ययौ काकः शरणार्थी च वायसः ॥ तत्र तत्र तदस्त्रं तु प्रविवेश भयावहम् । ब्रह्माणमिन्द्रं रुद्रं मां शरणार्थी जगाम सः ॥ तं दृष्ट्वा वायसं भीतं देवता न ररक्षिम । न शक्ताः स्म वयं त्रातुं राघवास्त्राद्भयं करात् ॥ इत्यब्रूम महादेवा अन्यथास्त्रं दहेच्च नः । पुनश्चागाद्विधिं काको दयया विधिराह तम् ॥ भो भो बलिभुजां श्रेष्ठ तमेव शरणं व्रज । स एव रक्षकः श्रीशः शरणागतवत्सलः ॥ इत्युक्तः सोऽथ बलिभुग्ब्रह्मणा रघुनन्दनम् । उपेत्य सहसा भूमौ निपपात भयातुरः ॥ प्राणसंशयमापन्नं दृष्ट्वा सीता तु वायसम् । त्राहि त्राहीति भर्तारमुवाच दयिता विभुम् ॥ तच्छिरः पादयोस्तस्य युयुजे चाथ जानकी । तमुत्थाप्य करेणाथ कृपापीयूषसागरः ॥ ररक्षामौ निजास्त्राय तदेकाक्षि ददौ तदा । वायसोऽपि मुहुर्नत्वा सीतायै राघवाय च ॥ स्वर्लोकं प्रययौ हृष्टो राघवेणाभिपालितः । ततो रामो महातेजा वैदेह्या लक्ष्मणेन च ॥ उवास चित्रकूटाद्रौ स्तूयमानो महर्षिभिः ॥ ऽ इति ।
+
+कथमलक्षयत्तत्राह—नयनैरित्यादि । निर्दिश्य प्रदर्श्य । शङ्किता रामः किं मंस्यत इति भीताः । नयनादिभिः प्रदर्श्यन्योन्यमुपजल्पन्त आह्वयन्तः । शनैरूपांशु कथाश्चक्रुः । अयं राम इह सस्त्रीक आस्ते, राक्षसाश्चैतद्वेषेणेह संचरन्तोऽस्मान्बाधन्ते, अतोऽन्यत्र गन्तव्यमित्येवंरूपाः कथाश्चक्रुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ रामस्य चित्रकूटान्निर्गमनं षोडशोत्तरशततमे--प्रतिप्रयात इत्यादि ।  
+सोद्वेगं सभयम् । औत्सुक्यम् आश्रमान्तरगमनाभिलाषं लक्षयामास  
+इङ्गिताकारादिभिरिति शेषः
+
+ये तत्र चित्रकूटस्य पुरस्तात्तापसाश्रमे ।
+
+य इति । पुरस्तात् पूर्वं चित्रकूटस्य तापसाश्रमे राममाश्रित्य ये  
+निरतास्तान् । उत्सुकान् गमनोत्सुकान् । अलक्षयत् राम इत्यनुषङ्गः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+य इति । पुरस्तात्पुर्वं चित्रकूटस्य तापसाश्रमे राममाश्रित्य ये निरताः तानुत्सुकान् गमनोत्सुकानलक्षयत् राम इत्यनुषङ्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह-- य इति । पुरस्तात् पूर्वं तत्र तस्मिन् चित्रकूटस्य  
+तापसाश्रमे राममाश्रित्य ये निरताः नितरां प्रीतिं प्राप्तास्तान्  
+उत्सुकान् किञ्चिद्वक्तव्यविषयकौत्सुक्यविशिष्टान् अलक्षयत् अबुध्यत
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तदेव प्रदर्श्यतेये तत्रेत्येदि। तापसाश्रम इति सन्धिरार्षः, पुरस्तात्पूर्वं ये तापसाः चित्रकूटस्य सम्बन्धिनि तत्राश्रमे राममाश्रित्य निरताःप्रतिष्ठिताः, तान् उत्सुकान् अलक्षयत्देशान्तरगमनोत्सुकानित्यर्थः ॥ २ ॥
+
+अत्रेदं बोध्यम्चैत्रशुक्लदशम्यां पुष्ये रामवनप्रस्थानम्। ततः पूर्णिमायां अर्धरात्रे दशरथमरणम्। ततः पक्षेण भरतागमनमयोध्यायाम्। तत और्ध्वदैहिकेन पक्षो गतः। एवं वैशाखे गते ज्येष्ठे भरतस्य चित्रकूटं प्रति प्रस्थानम्। अग्रे वर्षाकाले सन्निहिते सति कार्तिक्यन्तं चित्रकूटे वासः। तदनन्तरं तापसौत्सुक्यलक्षणम्। न तु भरतनिवृत्त्यनन्तरमेवैतत्इति तिलके उक्तं, प्रदर्शितञ्चोक्तार्थे प्रमाणं पद्मपुराणम् ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -145,6 +223,15 @@ Those ascetics who had formerly dwelt in the hermitage at Citrakūṭa, ever con
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each holy brow was lined by thought, 
+And Ráma's side they often sought.
+
+With gathering frowns the prince they eyed, 
+And then withdrew and talked aside.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -192,6 +279,38 @@ their anxiety, they whispered among themselves, narrating some legends in secret
 
 Pointing toward Rāma with glances of their eyes and movements of their brows (_nayanair bhrukuṭībhiś ca_), filled with apprehension (_śaṅkitāḥ_), they whispered to one another and held secret conversations (_mithaḥ kathāḥ_) in low tones.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शङ्कित । अशङ्कतेत्यर्थः । एतदाश्रमत्यागाकार-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामं निर्दिश्य प्रदर्श्य । मिथः रहस्ये । "मिथोन्योन्यरहस्ययोः" इति  
+वैजयन्ती
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नयनैरिति । रामं निर्दिश्य प्रदर्श्य । मिथः रहस्ये
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बोधनहेतुं दर्शयन्नाह-- नयनैरिति । शङ्किताः किञ्चिद्धेतुकशङ्कां प्राप्ताः  
+मुनयः नयनादिभिः रामं निर्दिश्य शनैः अन्योन्यं जल्पन्तः मिथः परस्परं कथाः  
+चक्रुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कथमलक्षयदित्यतःनयनैरित्यादि। शनैःउपांशु। कथाश्चक्रुरिति। अयं रामः इहाश्रमे सस्त्रीको वर्तते। राक्षसा एतत्पीडार्थमिह सञ्चरन्तः अस्मानपि बाधन्ते। अतोऽवश्यं हित्वेममाश्रमं गन्तव्यंइत्येवमात्मिकाः कथाः ॥ ३ ॥
+
+१उद्दिश्यङ।
+
+शङ्किताःरामः किं मंस्यत इति शङ्किताःति।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -201,6 +320,12 @@ Pointing toward Rāma with glances of their eyes and movements of their brows (_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Raghu's son with anxious breast 
+The leader of the saints addressed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -245,6 +370,28 @@ joined palms spoke the following words to a sage, the leader of that community o
 
 Perceiving their anxious restlessness, Rāma, filled with misgiving regarding himself (_ātmani śaṅkitaḥ_), joined his palms in reverence (_kṛtāñjaliḥ_) and spoke these words to the sage who was the patriarch of the community (_ṛṣiṃ kulapatim_):
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आत्मनि शङ्कितः स्वस्मिन् सञ्जातशङ्कः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेषामिति । तेषामौत्सुक्यं किञ्चिद्वक्तव्यविषयकौत्सुकतामालक्ष्य ज्ञात्वा  
+आत्मनि शङ्कितः आत्मोद्देश्यकनिदर्शनेन प्राप्तस्वात्मविषयकशङ्कः रामः  
+कृताञ्जलिः सन् कुलपतिं सङ्घाधीशम् ऋषिं वाल्मीकिमुवाच । "शङ्कते" इति  
+भट्टपाठः अशङ्कतेति तद्व्याख्या
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आत्मनि शङ्कतेति। तेषां एतदाश्रमत्यागकारणम् आत्मनिष्ठो दोषः? अन्यो वा? इति शङ्कते स्म। अत एव कृताञ्जलिस्सन् कुलपतिंआश्रमपतिं ऋषिं उवाच। कुलमन्वयसङ्घातगृहोत्पत्त्याश्रमेषु चऽ ॥ ४ ॥
+
+शङ्कतअशङ्कतति।
+
+२शङ्कितःङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -254,6 +401,15 @@ Perceiving their anxious restlessness, Rāma, filled with misgiving regarding hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Can aught that I have done displease, 
+O reverend Sage, the devotees?
+
+Why are their loving looks, O say, 
+Thus sadly changed or turned away?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -301,6 +457,22 @@ there is some change for the worse in me, due to which the ascetics feel agitate
 
 “O venerable Lord (_bhagavan_), I trust no improper conduct departing from my former ways (_pūrvavṛttam vikṛtam_) is seen in me, on account of which the ascetics are thus perturbed (_vikriyante_)?
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+हे भगवन् मयि पूर्ववृत्तं न दृश्यते कच्चित् विकृतं दृश्यते कच्चित् । येन विकृतेन विकारेण तपस्विनः विक्रियन्ते । इदं किञ्चित् किमिदमिति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- नेति । हे भगवन् येन कारणेन तपस्विनो विक्रियन्ते विकारं  
+लभन्ते तदिदं विकृतं विकारकारणं किञ्चित्पूर्ववृत्तं मयि न दृश्यते कच्चित्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+न कच्चिदित्यादि। येन तपस्विनो विक्रियन्ते, तद्विकृतिसाधनं मया पूर्ववृत्तं--पूर्वमनुष्ठितं किञ्चित् विकृतंअपराधः मयि तापसैः न दृश्यते कच्चित् ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -310,6 +482,12 @@ there is some change for the worse in me, due to which the ascetics feel agitate
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Has Lakshman through his want of heed 
+Offended with unseemly deed!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -353,6 +531,28 @@ unworthy of him while the sages were seeing?"
 
 “I trust the sages have not observed in my younger brother (_avarajasya me_) Lakṣmaṇa any conduct committed through heedlessness (_pramādāc caritam_) that is unworthy of himself (_nānurūpam ivātmanaḥ_)?
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रमादात् अनवधानात् । मे अवरजस्य लक्ष्मणस्यात्मनो नानुरूपमिह चरितं दृष्टं कच्चिदिति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रमादादिति । मे अवरजस्य कनिष्ठस्य लक्ष्मणस्य प्रमादादनवधानतः महात्मनो  
+नानुरूपमननुरूपं किञ्चिच्चरितं कृतम् । ऋषिभिर्न दृष्टं कच्चित्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आत्मन इवममेव लक्ष्मणस्य च नानुरूपंन सामान्यतः अयुक्ताचरणंऋषिभिः न दृष्टं कच्चित् ॥ ६ ॥
+
+१लक्ष्मणस्यापि निर्दिष्टंङ।
+
+आत्मनः अनुरूपंस्वबाल्याद्यनुगुणमिति यावत्।
+
+२नानुकूलं महात्मनःङ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -370,6 +570,15 @@ Rāma asks whether Sītā has failed in her service to the sages; the aged patri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Or is the gentle Sítá, she 
+Who loved to honour you and me--
+
+Is she the cause of this offence, 
+Failing in lowly reverence?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -414,6 +623,22 @@ am afraid, behaved properly, according to the conduct suitable for women."
 
 “I trust that Sītā—ever attending upon you (_śuśrūṣamāṇā vaḥ_) and devoted to serving me (_śuśrūṣaṇaparā mayi_)—does not fail to maintain the fitting conduct proper to a gentlewoman (_pramadābhyucitāṃ vṛttim_)?”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कच्चिदिति । मयि शुश्रूषणपरा सीता वो युष्मान् शुश्रूषमाणा सती  
+प्रमदाभ्युचितां स्त्रीजनविहितां युक्तां भवत्सु योग्या वृत्तिं वर्तते  
+प्रवर्तयति न कच्चित्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वः शुश्रूषमाणाअर्घ्यपाद्यादिना सेवमाना। न वर्तत इति। युष्मास्विति शेषः ॥ ७ ॥
+
+मयि शुश्रूषणपरेत्यादि। पतिशुश्रूषणमेव प्रमदायाः प्रथमो धर्म इति भावनया मच्छुश्रूषणात्यासक्त्या भवतां शुश्रूषणे कदाचित् किञ्चित् प्रच्युता वा सीताइति भावः।
+
+१प्रमादाङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -423,6 +648,27 @@ am afraid, behaved properly, according to the conduct suitable for women."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+One sage, o'er whom, exceeding old, 
+Had many a year of penance rolled,
+
+Trembling in every aged limb 
+Thus for the rest replied to him:
+
+'How could we, O beloved, blame 
+Thy lofty-souled Videhan dame,
+
+Who in the good of all delights, 
+And more than all of anchorites?
+
+But yet through thee a numbing dread 
+Of fiends among our band has spread;
+
+Obstructed by the demons' art 
+The trembling hermits talk apart.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -466,6 +712,21 @@ trembling and spoke to Rama, who was ever compassionate to all beings, as follow
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the sage, aged in years and grown ripe through austerity as well (_tapasā ca jarāṃ gataḥ_), trembling as he stood (_vepamāna iva_), spoke to Rāma, who was ever intent on compassion toward all beings (_bhūtadayāparam_):
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथ रामवचनश्रवणानन्तरं जरया अवस्थाविशेषेण अवृद्धो ऽ ऽपि तपसा जरां  
+गत इव वेपमानः ऋषिः भूतदयापरं राममुवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तपसा चेति। वृद्ध इत्यनुकर्षः ॥ ८ ॥
+
+तपसा च जरां गतःतपसाऽपि वृद्ध इति वा अर्थः।
+
+१परम्च।
 </details>
 </details>
 
@@ -522,6 +783,25 @@ is natural in her disposition and is the follower of virtue?"
 
 “How, O dear one (_tāta_), could there be any swerving from rectitude (_calanam_)—especially toward ascetics (_tapasviṣu viśeṣataḥ_)—in Vaidehī, whose very nature is auspicious (_kalyāṇasattvāyāḥ_) and who ever delights in virtue (_kalyāṇābhirateḥ_)?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कल्याणसत्त्वायाः कल्याणस्वभावायाः । "सत्त्वो ऽस्त्री जन्तुषु क्लीबो  
+ऽध्यवसाये पराक्रमे । आत्मभावे पिशाचादौ द्रव्ये सत्तास्वभावयोः ॥ " इति  
+वैजयन्ती
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कुत इति । कल्याणसत्त्वायाः कल्याणस्वभावायाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- कुत इति । कल्याणसत्त्वायाः कल्याणस्वभावायाः अत एव सदा  
+नित्यं कल्याणाभिरतेः कल्याणमनस्कायाः वैदेह्याः विशेषतः तत्त्वतः तपस्विषु  
+चलनं प्रकृतित्यागः कुतः किंनिमित्तकः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -575,6 +855,61 @@ sages. Alarmed by it, they discuss with each other how they can best defend them
 
 “Rather, this peril confronting the ascetics has arisen on your account (_tvannimittam_); terrified by the Rākṣasas (_rakṣobhyaḥ saṃvignāḥ_) because of that, they are whispering secret counsels among themselves (_mithaḥ kathāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्वन्निमित्तमिति । त्वन्निमित्तं त्वत्तो हेतोः । रक्षोभ्यः समागतम् इदं  
+वक्ष्यमाणमुपद्रवजातम् । तापसान् प्रति वर्तते । तेन रक्षस्सञ्जातोपद्रवेण  
+। संविग्नाः तापसाः मिथः रहसि कथाः रक्षोविषयिणीः तदुपद्रवविषयिणीश्च  
+कथयन्ति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्वन्निमित्तं त्वत्तो हेतोः रक्षोभ्य इदं रक्षोभ्यस्समागतं वक्ष्यमाणमुपद्रवजातम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु किमर्थमृषीणां मदुद्देश्यकप्रदर्शनमित्यत आह-- त्वदिति । त्वमेव  
+निमित्तं कारणं यस्मिन् तत् रक्षोभ्यः समुपस्थितमिदं भयं तापसान् प्रति  
+वर्तते तेन संविग्ना ऋषयः मिथः परस्परं कथाः कथयन्ति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+त्वन्निमित्तमिदं ३तावत् तापसान् प्रतिवर्तते।
+
+रक्षोभ्यस्तेन संविग्नाः कथयन्ति मिथः कथाः ॥ १० ॥
+
+त्वन्निमित्तं रक्षोभ्यो भयमित्यन्वयः ॥ १० ॥
+
+१वृत्तायाःङ।
+
+२चलनंच।
+
+त्वन्निमित्तंत्वत्तो हेतोः रक्षोभ्यः समागतम् इदंवक्ष्यमाणम् उपद्रवजातं तापसान् प्रति वर्ततेगो।
+
+३तातङ।
+
+॥ २।११६।९,१० ॥ ॥ २।११६।११,१२ ॥
+
+रावणावरजः कश्चित् खरो नामेह राक्षसः।
+
+उत्पाट्य तापसान् सर्वान् जनस्थाननिवासिनः ॥ ११ ॥
+
+धृष्टश्च जितकाशी च नृशंसः पुरुषादकः।
+
+अवलिप्तश्च पापश्च त्वां च, तात न मृष्यते ॥ १२ ॥
+
+किं तद्रक्षः? कुतश्च मन्निमित्तं ततो भयम्? इत्यतः तत् प्रतिपादयतिरावणावरज इत्यादि। जितकाशीजितभयः। तापसान् उत्पाट्यपीडयित्वा त्वां च न मृष्यतेपीडयितुमिच्छतीत्यर्थः ॥ १११२ ॥
+
+उत्पाट्यउत्खाय, निष्कास्येति यावत्गो।
+
+जितेनजयेन काशतेप्रकाशत इति जितकाशी। यद्वाजिताहवः, जितकाशी जिताहवःऽ इति हलायुधःगो।
+
+॥ २।११६।११,१२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -586,6 +921,24 @@ sages. Alarmed by it, they discuss with each other how they can best defend them
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For Rávan's brother, overbold, 
+Named Khara, of gigantic mould,
+
+Vexes with fury fierce and fell 
+All those in Janasthán who dwell.
+
+Resistless in his cruel deeds, 
+On flesh of men the monster feeds:
+
+Sinful and arrogant is he, 
+And looks with special hate on thee.
+
+Since thou, beloved son, hast made 
+Thy home within this holy shade,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -640,6 +993,31 @@ ascetics who dwell in Janasthana, is unable to endure you also."
 
 **12:** “Insolent (_dhṛṣṭaḥ_), boastful of conquest in battle (_jitakāśī_), cruel (_nṛśaṃsaḥ_), man-eating (_puruṣādakaḥ_), arrogant (_avaliptaḥ_), and wicked—he does not brook your presence here either, O dear one (_tvāṃ ca tāta na mṛṣyate_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ता एवाह--रावणावरज इत्यादिना । श्लोकद्वयमेकं वाक्यम् । उत्पाट्य उत्खाय,  
+निष्कास्येति यावत् । जितेन जयेन काशते प्रकाशत इति जितकाशी । यद्वा  
+जिताहवः । "जितकाशीं जिताहवः" इति हलायुधः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रावणावरज इत्यादि श्लोकद्वयमेकं वाक्यम् । जितकाशी जितेन जयेन काशते प्रकाशत इति तथा । यद्वा जितकाशी जिताहवः खरः तापसानुत्पाट्य तापसान्निष्कास्य त्वां च न मृष्यते अत्र तवावस्थानं न सहत इत्यर्थः ॥ २।११६।११,१२ ॥
+
+विप्रकुर्वान्ति अपकुर्वन्तीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भयहेतुं वर्णयन्नाह-- रावणेत्यादिभिः । रावणावरजः खरो नाम राक्षसः  
+धृष्टादिश्च त्वां न मृष्यते त्वत्स्थितिं न सहते अतः जनस्थाननिवासिनः  
+सर्वान् तापसान् उत्पाट्य सम्पीड्य प्रवर्तते इति शेषः । एतेनास्मान्  
+भवदनुयायिनो जानन्तीति सूचितम् । श्लोकद्वयमेकान्वयि ॥ २।११६।११,१२ ॥
+
+त्वमिति । यदाप्रभृति यत्कालादारभ्य अस्मिन्नाश्रमे त्वं वर्तसे तदाप्रभृति  
+रक्षांसि विप्रकुर्वन्ति
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -657,6 +1035,12 @@ The patriarch describes how since Rāma’s arrival at Citrakūṭa the Rākṣa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The fiends have vexed with wilder rage 
+The dwellers of the hermitage.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -700,6 +1084,11 @@ inwards, the demons continue to ill-treat the ascetics."
 
 “Ever since the time (_yadāprabhṛti_) you have been dwelling in this hermitage, O dear one, from that very time (_tadāprabhṛti_) the Rākṣasas have been harassing and wronging (_viprakurvanti_) the ascetics.
 </details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विप्रकुर्वन्तिविरोधंअनिष्टं कुर्वन्ति। एतदाश्रमस्थानमिति शेषः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -711,6 +1100,21 @@ inwards, the demons continue to ill-treat the ascetics."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In many a wild and dreadful form 
+Around the trembling saints they swarm,
+
+With hideous shape and foul disguise 
+They terrify our holy eyes.
+
+They make our loathing souls endure 
+Insult and scorn and sights impure,
+
+And flocking round the altars stay 
+The holy rites we love to pay.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -780,6 +1184,51 @@ stand in front of them and kill some ascetics too."
 
 **15:** “Defiling the ascetics with foul and impure substances (_apraśastair aśucibhiḥ saṃprayojya_), those ignoble fiends (_anāryāḥ_), standing right before them (_purataḥ sthitāḥ_), swiftly assail others (_pratighnanty aparān_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दर्शयन्ति हि बीभत्सैः क्रूरैर्भीषणकैरपि ।
+
+दर्शयन्तीति । बीभत्सैः जुगुप्सितैः । क्रूरैः भीषणकैः भयङ्करैः ।  
+नानारूपैः अनेकप्रकारैः । विरूपैः लोकविलक्षणसंस्थानैः । विकृतदर्शनैः  
+विकृतदृष्टिभिः । रूपैः शरीरैः दर्शयन्ति भयमिति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+बीभत्सैः जुगुप्सितैः भीषणकै रूपैर्दर्शयन्ति भयमिति शेषः
+
+अशुचिभिरशुचिद्रव्यैः । संप्रयुज्य संयोज्य । अपरान् प्रतिघ्नन्ति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विप्रकारप्रकारमाह-- दर्शयन्तीति । बीभत्सैः निन्दितैः क्रूरैः  
+क्रूरभाषणादिभिः भीषणकैः भयोत्पादकैः नानारूपैः व्याघ्रादिस्वरूपैः  
+असुखदर्शनैः सुखनिवर्तकदर्शनविशिष्टैः विरूपैः विगतनासिकादिभिः रूपैः  
+स्वरूपैः दर्शयन्ति आत्मानमिति शेषः
+
+अप्रशस्तैरिति । अनार्याः राक्षसाः अप्रशस्तैः प्राशस्त्यनिवर्तकैः  
+अशुचिभिः मद्यादिभिः पुरतः स्थितान् अपरान् तापसान् सम्प्रयुज्य संयोज्य  
+प्रतिघ्नन्ति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कोऽसौ विप्रकार इत्यतः तत् प्रदर्शयतिदर्शयन्तीत्यादि। बीभत्सैःजुगुप्सितैः वेषैः क्रूरैःदुर्दर्शैः भीषणैःभयंकरैः एवमादिनानारूपैःनानाप्रकारैः विरूपैःविपरीतवेषैः स्वात्मानो दर्शयन्तीत्यन्वयः ॥ १४ ॥
+
+१रूपैर्विकृतदर्शनैःङ।
+
+अप्रशस्तैःपापावहैः अशुचिभिश्चापि तापसान् सम्प्रयुज्य विप्रकुर्वन्ति। अपरान्अतिमृदून् तापसान् प्रघ्नन्तिप्रहरन्त्यपि ॥
+
+अप्रशस्तैःअशुभैः, अशुचिभिःअशुचिद्रव्यैःगो।
+
+१सम्प्रसह्यङ।
+
+२माययाङ।
+
+३स्थिताःङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -789,6 +1238,15 @@ stand in front of them and kill some ascetics too."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In every spot throughout the grove 
+With evil thoughts the monsters rove,
+
+Assailing with their secret might 
+Each unsuspecting anchorite.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -832,6 +1290,52 @@ themselves in destroying the ascetics there."
 
 “Lurking unseen (_abuddham avalīya_) in the various precincts of the hermitages (_teṣu teṣv āśramasthāneṣu_), those vile-minded creatures (_alpacetasaḥ_) sport there while tormenting and ruining (_nāśayantaḥ_) the ascetics.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+छत्रं स्वयमेव धारयामास ।  
+२२ ॥ आर्यपादुके अभिषिच्य तयो राज्याभिषेकं कृत्वा । तदधीनः पादुकाधीनः ।  
+२३ ॥ यत्कार्यं राज्यविषयम् । पश्चाद्यथावत्कोशागारस्थमुपायनं चकार । प्रजान्यायकार्यं च यथावच्छास्त्रानतिक्रमेण चकार ।  
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽयोध्याकाण्डे पञ्चदशाधिकशततमः सर्गः ।  
+सोद्वेगं सभयम् । औत्सुक्यमाश्रमान्तरगमनौत्सुक्यम् ।  
+णमात्मनिष्ठं दोषमशङ्कतेत्यर्थः । अत एव कृताञ्जलिः सन्कुलपतिमृषिसंघस्वामिनमाश्रमस्वामिनं वा । ऽकुलमन्वयसंघातगृह्योत्पत्त्याश्रमेषु चऽ ।  
+मयि पूर्ववृत्तं पूर्वराजवृत्तं न दृश्यते कच्चित् । विकृतं वा दृश्यते कच्चित् । येन तपस्विनो विक्रियन्ते । इदं तपस्विविक्रियारूपं किंचित्कारणं भवति तन्निवेदयतु भवानिति शेषः ।  
+६ ॥ वः शुश्रूषमाणा अर्घ्यपाद्यादिना युष्मान्सेवमाना अधुना मच्छुश्रूषानुरोधात्प्रमदोचितां युष्मासु युक्तां वृत्तिं शुश्रूषाविषयां सीता न वर्तते कच्चित् ।  
+७ ॥ तपसा च वृद्ध इत्यनुकर्षः । वेपमान इव कथं वा रामो मंस्यत इति कम्पः । जरया वा कम्पः । इव एवार्थे ।  
+८ ॥ सत्त्वं स्वभावः ।  
+९ ॥ त्वन्निमित्तं त्वत्तो हेतोः । इदं भयं रक्षोभ्यः समागतमिति भावः ।  
+१० ॥ कथं तत्राह-रावणेति । उत्पाट्य संपीय ।  
+११ ॥ जितकाशी जिताहवो जितभयो वा त्वां च न मृष्यते पीडयितुमिच्छति ।  
+१२ ॥ विप्रकुर्वन्त्यपकुर्वन्ति ।  
+१३ ॥ तमपकारं दर्शयति-दर्शयन्तीति । बीभत्सैर्जुगुप्सितरूपैरात्मानं दर्शयन्तीत्यन्वयः ।  
+१४ ॥ अप्रशस्तैः पापजनकैरशुचिभिः पदार्थैस्तापसान्संप्रयुज्य विप्रकुर्वन्ति । अपरानपि मृदून्प्रतिघ्नन्त्यपि पीडयन्त्यपि ।  
+१५ ॥ अबुद्धमविदितं यथा भवति तथा निद्रादाववलीय च निर्भयमाश्लिष्य च तदालिङ्गनेनाल्पचेतसो विचेतसस्तापसान्नाशयन्तो रमन्ते ।  
+१६ ॥ स्रुग्भाण्डान्स्रुगादियज्ञसंभारानवक्षिपन्त्यवस्कन्दयन्ति । कलशानुदकपात्राणि । प्रमर्दो भङ्गः । हवने होमकर्मणि समुपस्थिते प्रवृत्ते ।  
+१७ ॥ प्रजिघांसवः परित्यक्तुमिच्छवो मिथो मिलिताः ।  
+१८ ॥ शारीरीमुपहिंसां प्राणवियोगरूपां पुरा दर्शयन्ति दर्शयिष्यन्ति, अत इममाश्रमं त्यक्ष्यामः ।  
+१९ ॥ अश्वस्य न विद्यते श्वः संचयो यस्य तस्य महर्षेः । पृषोदरादित्वात्साधु । एतेन रक्षोभयनिवारणक्षमत्वं तस्य दर्शितम् ।  
+२० ॥ पुरा प्रवर्तते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अबुद्धम् अविदितं यथा तथा अवलीय रमन्ते विहरन्ति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेष्विति । तेषु आश्रमस्थानेषु अबुद्धमज्ञातं यथा स्यात्तथा अबलीय निलीय  
+अल्पचेतसः अल्पज्ञान् तापसान् नाशयन्तो रमन्ते राक्षसा इति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अबुध्यन् निद्रां अवलीयनिर्भयं संश्लिष्य च नाशयन्तः, तथा विचेतसःव्याक्षिप्तानपरांश्च तापसान् तत्र तत्र नाशयन्तः रमन्ते ॥
+
+अबुद्धं यथा तथा निलीयेत्यर्थः (पाठान्तरे)।
+
+१बुद्धमवङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -841,6 +1345,18 @@ themselves in destroying the ascetics there."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ladle and dish away they fling, 
+Our fires with floods extinguishing,
+
+And when the sacred flame should burn 
+They trample on each water-urn.
+
+Now when they see their sacred wood 
+Plagued by this impious brotherhood,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -887,6 +1403,24 @@ vessels, sprinkle the fires with water and break the water-pots."
 
 “When the fire-oblation is at hand (_havane samupasthite_), they fling away the sacrificial ladles and vessels (_apakṣipanti srugbhāṇḍān_), douse the sacred fires with water (_agnīn siñcanti vāriṇā_), and smash the water-pitchers (_kalaśāṃś ca pramṛdnanti_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सवने समुत्थिते होमकर्मणि प्रवृत्ते सति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अवेति । हवने हवनकाले समुपस्थिते सति स्रुग्भाण्डान् स्रुगादियागसामग्रीः  
+अवक्षिपन्ति अग्नीन् वारिणा सिञ्चन्ति कलशान्प्रमर्दन्ति भिन्दन्ति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अवक्षिपन्तिअवस्कन्दयन्ति। स्रुग्भाण्डान्स्रुड्मुखयज्ञसम्भारान्। कलशान्उदकपात्राणि। हवनेयागे ॥ १७ ॥
+
+१अवक्षिपन्त्यसृग्भाण्डान्ङ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -904,6 +1438,12 @@ Urged by the ascetics to forsake the defiled hermitage before the Rākṣasas in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The troubled saints away would roam 
+And seek in other shades a home:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -951,6 +1491,28 @@ ascetics today are urging me to go to another area."
 
 “Desiring to abandon (_prajihāsavaḥ_) the hermitages overrun and defiled by those evil-souled fiends (_tair durātmabhir āmṛṣṭān_), the sages are urging me today (_codayanty ṛṣayo &#x27;dya mām_) to depart for another place.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रजिहासवः प्रकर्षेण हातुमिच्छवः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तैरिति । दुरात्मभिः आविष्टान् दूषितानित्यर्थः । आश्रमान्  
+प्रजिहासवस्त्यक्तुमिच्छवः ऋषयः अन्यदेशस्य गमनाय मां चोदयन्ति प्रेरयन्ति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रजिघांसव इति। हन्तिरिह गत्यर्थः अज्झनगमां सनिऽ इति दीर्घः, अभ्यासाच्चऽ इति कुत्वम्, परित्यक्तुमिच्छव इत्यर्थः। चोदयन्तीति। मामिति शेषः ॥ १८ ॥
+
+१रामृष्टान्ङ।
+
+२प्रजिहासवःङ।
+
+३मिथःङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -960,6 +1522,12 @@ ascetics today are urging me to go to another area."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Hence will we fly, O Ráma, ere 
+The cruel fiends our bodies tear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1003,6 +1571,32 @@ are abandoning this hermitage."
 
 “Therefore, O Rāma, before (_purā_) those wicked demons inflict lethal bodily violence (_śārīrīm upahiṃsām_) upon the ascetics, we shall forsake this hermitage (_tyakṣyāma imam āśramam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुरादर्शयन्ति दर्शयिष्यन्ति । "यावत्पुरानिपातयोर्लट्" इतिलट्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शरीरीं शरीरसम्बन्धिनीम् । पुरादर्शयन्ति दर्शयिष्यन्तीत्यर्थः ॥ २।११६।१९,२० ॥
+
+अयुक्तमिति क्रियाविशेषणम् । पुरा प्रवर्तते प्रवर्तिष्यते प्रवर्तिष्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । हे राम पुरा अस्मिन् वने पूर्णास्ते राक्षसाः शारीरीं  
+शरीरसम्बन्धिनीं हिंसां तपष्विषु दर्शयन्ति ततस्तस्माद्धेतोः इममाश्रमं  
+त्यक्ष्यामः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शारीरींशरीरसम्बन्धिनीम् उपहिंसां तपस्विषु दर्शयन्ति पुरा, यावत्पुराऽ इति लट्दर्शयिष्टन्तीति यत् ततःतस्मादेव इमं आश्रमं त्यक्ष्यामः ॥ १९ ॥
+
+एतावता विप्रकरणमात्रं, क्रमशः विनाशायापि यावन्न प्रवर्तेरन्, तावदेवान्यत्र गच्छाम इति भावः। शरीरनाशमपि अल्पं मन्यमान आहउपहिंसामिति।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1012,6 +1606,15 @@ are abandoning this hermitage."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Not far away a forest lies 
+Rich in the roots and fruit we prize,
+
+To this will I and all repair 
+And join the holy hermits there;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1059,6 +1662,25 @@ will take shelter again in that previous hermitage itself, along with an assembl
 
 “Not far from here (_avidūrād itaḥ_) lies a lovely forest rich in roots and fruits (_bahumūlaphalaṃ citram_); to that ancient hermitage (_purāṇāśramam eva_) I shall betake myself again together with my company of sages (_sagaṇaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बह्विति । बहुमूलफलमितो ऽविदूरान्निकटे अश्वस्य ऋषेः आश्रमं सगणो ऽहं  
+श्रयिष्ये । एतेनाश्वऋषेः रक्षणसामर्थ्यं ध्वनितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अश्वस्यन विद्यते श्वःसञ्चयः यस्य स तथा। एतेन रक्षोभयनिवारणक्षमं तपो दिव्यंलक्ष्यतेएवं च अश्वाख्यस्य महर्षेरित्यर्थः ॥ २० ॥
+
+१ऽपरम्ङ।
+
+पुराणाश्रमंऽ इति पाठेचित्रकूटे रामनिवासं ज्ञात्वाऽत्रागता एते इति ज्ञायते।
+
+२कण्वस्याश्रम, पुराणाश्रमङ।
+
+३गमिष्येङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1068,6 +1690,12 @@ will take shelter again in that previous hermitage itself, along with an assembl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Be wise, and with us thither flee 
+Before this Khara injure thee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1111,6 +1739,25 @@ mind feels so inclined, come along with us from here."
 
 “Before Khara perpetrates some outrage against you as well, O dear one (_tvayy api cāyuktaṃ purā tāta pravartate_), depart from here along with us (_sahāsmābhir ito gaccha_), if your mind is so inclined.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+खर इति । अयुक्तमिति क्रियाविशेषणम् । पुरा प्रवर्त्तते प्रवर्तिष्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+खर इति । हे राम खरो राक्षसः त्वय्यपि अयुक्तमयोग्यं कर्म पुरा  
+त्वत्संन्निधौ राक्षसपूर्त्या प्रवर्तते प्रवर्तयिष्यति अतः अस्माभिः सह  
+इतो गच्छ यदि बुद्धिर्गमननिश्चयः प्रवर्तते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+त्वय्यपीति। एतावत्कालमस्मद्रक्षकत्वापराधादिति शेषः। प्रवर्तते पुरेतिप्रवर्तयिष्यतीति यावत् ॥ २१ ॥
+
+१तातङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1120,6 +1767,17 @@ mind feels so inclined, come along with us from here."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Mighty art thou, O Ráma, yet 
+Each day with peril is beset.
+
+If with thy consort by thy side 
+Thou in this wood wilt still abide.' [^gr2_2_116_p3_n1]
+
+[^gr2_2_116_p3_n1]: A part of the great Dandak forest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1166,6 +1824,28 @@ watchful, there is a danger. Your stay here is conduced with misery now."
 
 “For you who are accompanied by your consort (_sakalatrasya_), O Rāghava, even though you remain ever vigilant (_nityaṃ yattasya_) and capable (_samarthasyāpi_), dwelling here today is fraught with constant peril (_saṃdehaḥ_) and distress (_duḥkham_).”
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सन्देहः सन्देहजनकः । यत्तस्य सन्नद्धस्य । दुःखं दुःखहेतुः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । नित्यं युक्तस्य समर्थस्यापि सतस्तव अद्य इह वासः सन्देहः  
+सन्देहास्पदीभूतः अत एव दुःखं दुःखप्रदः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सकलत्रस्येति। नित्यं युक्तस्य--सदा सावधानस्य रक्षोनिग्रहे समर्थस्यापि सतः तव च इहाश्रमे सन्देहः--मत्वर्थीयान्तः--रक्षःपीडासन्देहवान् वासः दुःखो हि ॥ २२ ॥
+
+सन्देहःसन्देहजनकः। यत्तस्यसन्नद्धस्य (पाठान्तरं)गो।
+
+१नित्यं यत्तस्यङ।
+
+२वसतःङ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1183,6 +1863,12 @@ Unable to detain the patriarch with reassuring words, Rāma respectfully escorts
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He ceased: the words the hero spake 
+The hermit's purpose failed to break:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1225,6 +1911,29 @@ spoken as aforesaid, eager as he was to leave the place.
 
 Though eager to do so (_samutsukaḥ_), prince Rāma was unable with reassuring replies (_uttarair vākyaiḥ_) to detain (_avaroddhum_) that ascetic who had spoken thus.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उत्तरैर्वाक्यैः अवबद्धुं न शशाक ऽमयि वर्तमाने युष्माकं का भीतिः अहमेव परितो रक्षामि ऽइत्याद्युत्तरवाक्यैर्नियोक्तुं न शशाकेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । इत्युक्तवन्तं समुत्सुकं तपस्विनमवबद्धुं निरोद्धुं न शशाक
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+उत्तरैर्वाक्यैरवबद्धुमिति। मया निवार्यते रक्षः पीडा, तस्मात् स्थातव्यमिति वचनैः निवारयितुं न शशाक। दैवादपाये कस्यचिदृषेः ब्रह्महत्यासदृशपापप्रसङ्गात् ॥ २३ ॥
+
+१बहुधाङ।
+
+२अवरोद्धुंङ।
+
+३समुत्सुकःङ।
+
+पूर्णमानुषभावाश्रयणाद्वा।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1234,6 +1943,24 @@ Though eager to do so (_samutsukaḥ_), prince Rāma was unable with reassuring 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To Raghu's son farewell he said, 
+And blessed the chief and comforted;
+
+Then with the rest the holy sage 
+Departed from the hermitage.
+
+So from the wood the saints withdrew, 
+And Ráma bidding all adieu
+
+In lowly reverence bent: 
+Instructed by their friendly speech,
+
+Blest with the gracious love of each, 
+To his pure home he went.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1276,6 +2003,29 @@ of the community departed, leaving the hermitage, along with a host of sages.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having blessed (_abhinandya_), taken leave of (_samāpṛcchya_), and consoled (_samādhāya_) Rāghava, that patriarch departed along with the communities of sages (_kulaiḥ saha_), forsaking the hermitage.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभिनन्द्येति । कुलैः ऋषिसङ्घातैः । "कुलं सङ्घातवंशयोः" इति वैजयन्ती
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कुलैः ऋषिसङ्घातैः । "कुलं सङ्घातवंशयोः " इति वैजयन्ती
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभीति । राघवमभिनन्द्य प्रशस्य समाश्वास्य समाश्वासनं कृत्वा समाधाय चित्ते  
+निधाय आश्रमं त्यक्त्वा कुलैः ऋषिसमूहैः सह स कुलपतिः जगाम
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अभिनन्द्यउपश्लोक्य। ऋषिगणवियोगखिन्नं राघवं समाधायसमाश्वास्य ॥ २४ ॥
+
+१समाश्वास्यङ।
 </details>
 </details>
 
@@ -1346,6 +2096,34 @@ was sacred to reside.
 
 Having seen off the assembly of sages by following them part of the way (_anugamanāt_) from that place and having bowed in reverence to the sage-patriarch (_kulapatim abhivādya ṛṣim_), Rāma—accorded permission by them who were thoroughly pleased (_samyakprītais tair anumataḥ_) and instructed in what was salutary (_upadiṣṭārthaḥ_)—returned to his pure abode (_puṇyaṃ svanilayam upasampede_) to dwell.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामः ऋषिगणं तस्माद्देशात् आश्रमप्रदेशात् । अनुगमनात् संसाध्य प्रस्थाप्य  
+। कुलपतिमभिवाद्य तैरुपदिष्टार्थः उपदिष्टप्रयोजनस्सन् । वासाय पुण्यं  
+स्वनिलयम् उपसंपेदे इति सम्बन्धः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऋषिगणं तस्माद्देशादाश्रमप्रदेशात् । अनुगमनात्संसाद्य प्रस्थाप्य कुलपतिमभिवाद्य तैरुपदिष्टार्थः उपदिष्टप्रयोजनस्सन् वासाय पुण्यं स्वनिलयम् उपसम्पेद इति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राम इति । अनुगमनात् अनुव्रजनात् ऋषिगणं कुलपतिं च संसाध्य प्रसाद्य  
+अभिवाद्य च तैः प्रीतैः अनुमतः आज्ञप्तः उपदिष्टार्थः ज्ञाततत्त्वो रामः  
+पुण्यं स्वनिलयं वासाय उपसम्पेदे जगाम
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+रामः तस्मात् देशात् अपरं देशं यान्तं ऋषिगणं तु अनुगमनात्अनुव्रजनेन संसाध्यप्रस्थाप्य कुलपतिं ऋषिं च अभिवाद्य, ऋषिमिति इकोऽसवर्णेऽ इति प्रकृतिभावः, सम्यक्प्रीतैः तैः अनुमतःअनुज्ञातः (तं) उपदिष्टार्थंउपदिष्टरक्षःपीडासन्देहवृत्तकं पुण्यंस्वनिलयनं वासायोपसम्पेदे। एवमयं श्लोकः चतुर्दशाक्षरचतुष्पादात्कः। अतः उपसम्पेद इति उपसर्गद्वयम् ॥ २५ ॥
+
+१रनुगमनेङ।
+
+२उपदिष्टार्थःङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1357,6 +2135,17 @@ Having seen off the assembly of sages by following them part of the way (_anugam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Nor would the son of Raghu stray 
+A moment from that grove away
+
+From which the saints had fled. And many a hermit thither came
+
+Attracted by his saintly fame 
+And the pure life he led.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1417,6 +2206,50 @@ the conduct of the sages) constantly followed Rama.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Even for a moment (_kṣaṇam api_) that mighty lord Rāghava did not forsake the hermitage, though bereft of the sages (_ṛṣivirahitam_); for those ascetics, whose virtues were firmly established in saintly conduct (_ārṣacaritadhṛtaguṇāḥ_), ever followed Rāghava in their hearts (_rāghavaṃ hi satatam anugatāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आश्रममिति । राघवः ऋषिविरहितमप्याश्रमं क्षणं न विजहौ मुनिशून्यतया तदैव  
+त्याज्यमप्याश्रमं मुनिविषयप्रेम्णा क्षणं न त्यक्तवानित्यर्थः ।  
+आर्षचरितधृतगुणाः रामस्यार्षचरित्रेण सञ्चितगुणाः । हि  
+यस्मात्कारणात्तापसाः राममनुगतस्तस्मात् तत्प्रेम्णा क्षणं न जहाविति ।  
+वृत्तं तु श्लोकद्वयस्यापि चिन्त्यम्
+
+इत्यार्षे श्रीरामायणे० श्रीमदयोध्याकाण्डे षोडशोत्तरशततमः सर्गः ॥ ११६  
+॥
+
+इति श्रीगो० श्रीरामा० पीता० अयोध्याकाण्ड० षोडशोत्तरशततमः सर्गः ॥ ११६  
+॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऋषिविरहितमप्याश्रमं क्षणान्न जहौ मुनिशून्यतया तदैव त्याज्यमप्याश्रमं मुनिविषयप्रेम्णा क्षणमात्रं न त्यक्तवान् । मुनिकर्तृकरामविषयस्नेहहेतुमाह तापसाश्चार्षचरितधृतगुणाः रामस्यार्षचरित्रेणासञ्जितगुणाः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां अयोध्याकाण्डव्याख्यायां षोडशोत्तरशततमः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आश्रममिति । ऋषिविरहितमाश्रमं राघवः क्षणमपि न जहौ । ऋषिचरिते रामे  
+धृतगुणाः समर्पितमनसस्तापसाः राघवं सततमनुगताः मनसा प्राप्ताः
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावयोध्याकाण्डे  
+षोडशाधिकशततमः सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये अयोध्याकाण्डे षोडशोत्तरशततमः सर्गः।
+
+आश्रममित्यादि। प्रभुःअसहायतयाऽवस्थानसमर्थो राघवः ऋषिविरहितमाश्रमं तु क्षणमिप न जहौ सीतारक्षणार्थम्। ऋषिचरितेऋषितुल्यवृत्ते राघवे धृतगुणाःनिश्चितनिजरक्षासामर्थ्यगुणाः केचन तापसाः तं राममेव सततमनुगताःआश्रितवन्तः, नाश्रमान्तरं जग्मुरित्यर्थः। तरु(२६)मानः सर्गः ॥ २६ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायाम् अयोध्याकाण्डे षोडशोत्तरशततमः सर्गः।
+
+१आश्रमं ऋषिगणरहितंङ।
+
+मुनिशून्यतया तदैव त्याज्यमप्याश्रमं मुनिविषयप्रेम्णा क्षणं न त्यक्तवानित्यर्थः। आर्षचरितधृतगुणाःरामस्य आर्षचरितधृतगुणाःरामस्य आर्षचरित्रेण सञ्चितगुणाः हियस्मात् कारणात् तापसाः राममनुगताः, तस्मात्तत्प्रेम्णा क्षणं न जहाविति। वृत्तं तु श्लोकद्वयस्यापिचिन्त्यम्गो। क्षणं न विजहौकिञ्चित्कालं तत्रैव स्थितवानिति भावः।
 </details>
 </details>
 

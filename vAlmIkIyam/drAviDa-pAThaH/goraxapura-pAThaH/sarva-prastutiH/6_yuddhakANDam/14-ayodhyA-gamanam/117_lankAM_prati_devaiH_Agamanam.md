@@ -39,6 +39,15 @@ Hanūmān reports Sītā’s tearful longing to behold her lord, whereupon Rāma
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The shrill cry pierced through Ráma's ears 
+And his sad eyes o'erflowed with tears,
+
+When lo, transported through the sky 
+A glorious band of Gods was nigh.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततो हि दुर्मना रामः श्रुत्वैवं वदतां गिरः ।  
@@ -92,6 +101,24 @@ Having bowed in salutation (_abhivādya_), that leaper of great wisdom (_mahāpr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ancestral shades, by men revered, 
+In venerable state appeared.
+
+And he from whom all riches flow, 
+And Yama Lord who reigns below:
+
+King Indra, thousand-eyed, and he 
+Who wields the sceptre of the sea.
+
+The God who shows the blazoned, bull, 
+And Brahmá Lord most bountiful
+
+By whose command the worlds were made 
+All these on radiant cars conveyed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -164,6 +191,15 @@ reaching the City of Lanka in aerial cars, shining like the sun approached Rama.
 
 **4:** Out of the confidence born of my former visit (_pūrvakāt pratyayāc ca_), I was addressed by her with full trust (_viśvastayā tayā_), her eyes brimming with tears: ‘I wish to behold my lord (_draṣṭum icchāmi bhartāram_).’”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अत्रावसरे दिक्पालसहितो रुद्रो हिरण्यगर्भश्च रामानुग्रहाय समागता इत्याह--तत इत्यादि ।
+
+षडर्धनयनः श्रीमान् । षडर्धनयनस्त्रिनेत्र इत्यर्थः । सर्वलोकस्य ब्रह्मलोकपर्यन्तं सर्वलोकवर्तिपदार्थानां स्रष्टा । ब्रह्मविदां चतुर्मुखप्रजापतिविष्णुदेवराजादिदिक्पालवसिष्ठाद्युद्भिदन्तःसंतानजब्राह्मणा ब्रह्मविदस्तषां वरो ज्येष्ठो हिरण्यगर्भः । ऽयो वै ब्रह्माणं विदधाति पूर्वम्, यो वै वेदांश्च प्रहिणोति तस्मैऽ इति श्रुतेः, ऽहिरण्यगर्भः समवर्तताग्रेऽ इति श्रुतेश्च ।
+
+एते सर्वे विमानैर्लङ्कामागत्य राघबमभिजग्मुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -173,6 +209,12 @@ reaching the City of Lanka in aerial cars, shining like the sun approached Rama.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Brighter than sun-beams, sought the place 
+Where stood the prince of Raghu's race,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -212,6 +254,11 @@ his folded hands.
 
 Thus addressed by Hanūmān, Rāma, the foremost of upholders of dharma (_dharmabhṛtāṃ varaḥ_), suddenly fell into deep thought (_āgacchat sahasā dhyānam_), slightly suffused with tears (_īṣadbāṣpapariplutaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रगृह्योद्यम्य । भारते तु--अग्निप्रवेशं सीताया अनुक्त्वा रामस्य चारित्रसंदेहे सीतादुःखं दृष्ट्वा वाय्वग्निवरुणाद्युक्त्यैव सीताङ्गीकार उक्तस्तत्रानुक्तोऽप्यग्निप्रवेशो मध्ये द्रष्टव्य इत्याहुः । पाद्मे तु--ऽसा तेन गर्हिता साध्वी विवेश ज्वलनं तदाऽ इत्युक्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -222,6 +269,20 @@ Thus addressed by Hanūmān, Rāma, the foremost of upholders of dharma (_dharma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And from their glittering seats the best 
+Of blessed Gods the chief addressed: [^gr6_6_119_p1_n1] [^gr6_6_119_p1_n2] [^gr6_6_119_p1_n3] [^gr6_6_119_p1_n4]
+
+[^gr6_6_119_p1_n1]: The Pitris or Manes, the spirits of the dead.
+
+[^gr6_6_119_p1_n2]: Kuvera, the God of Wealth.
+
+[^gr6_6_119_p1_n3]: Varun, God of the sea.
+
+[^gr6_6_119_p1_n4]: Máhadeva or S'iva whose ensign is a bull.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -275,6 +336,11 @@ recognize yourself to be the foremost of the troop of gods?"
 
 Drawing a long sigh (_dīrgham abhiniḥśvasya_) and gazing upon the earth (_jagatīm avalokayan_), he spoke to Vibhīṣaṇa, who stood near (_upasthitam_) resembling a dark cloud (_meghasaṃkāśam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कर्ता सर्वस्येति । मनुष्यदेहे राघवे सर्वलोककर्तृत्वयुक्तिकर्मूलस्वरूपामिप्रा येण । ज्ञानविदा-
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -292,6 +358,12 @@ Rāma commands Vibhīṣaṇa to bring Sītā bathed and adorned with celestial 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Couldst thou, the Lord of all, couldst thou, 
+Creator of the worlds, allow
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -331,6 +403,19 @@ ruler, the first creator of all the three worlds and the lord of creatures."
 
 “Without delay (_mā ciram_), present Sītā here (_iha sītām upasthāpaya_)—Vaidehī, having bathed her head (_śiraḥsnātām_), anointed with celestial unguents (_divyāṅgarāgām_), and decked with celestial ornaments (_divyābharaṇabhūṣitām_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+केशाम्बरादिकमपि माधाक्षीदित्यर्थः ।  
+२८ ॥ सा तप्तेत्यादि । एतदर्थमेव स्नाताया अलंकारयुताया आनयनं कारितम् ।  
+२९ ॥ सर्वाणि रूपाणि सर्वाणि भूतानि । ऽसर्वाणि रूपाणि विचित्य धीरःऽ इत्यादौ तद्बोधकतया प्रसिद्धो रूपशब्दः ।  
+३१ ॥ वसोर्धारां संतां घृतधाराम् ।  
+३२ ॥ शप्तां शापं प्राप्ताम्, अतएव त्रिदिवान्निरये मनुष्ययोन्यादौ पतन्तीम् ।  
+३३ ॥ अद्भुतोपम आश्चर्यमित्युपमा ज्ञानं यत्प्रवृत्तौ सः ।  
+३४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे षोडशाधिकशततमः सर्गः ।  
+११६ ॥ ततो हीति । एवं वदतां हाहेति वदतां सर्वेषामार्ता गिरः श्रुत्वा ततो हि तत एव दुर्मनाः खिन्नचित्तो रामो बाष्पव्याकुललोचनः प्राकृतस्त्रीवत्सीता एतदनर्हेति तद्वियोगतो बाष्पव्याकुललोचनो भूत्वा मुहूर्तं दध्यौ, किमुक्तं किं कृतं किं चातःपरं कर्तव्यमिति चिन्तापरो बभूव ।  
+ऋतधामेत्यादिश्लोकत्रयं कतकासंमतम् । तीर्थस्तेवं व्याचष्टे—पूर्वं पूर्वस्मिन्कल्पे सृष्टेः पूर्वं वा वसूनां मध्ये ऋतधामा नाम वसुः । आदिकर्ताण्डाण्डाधिपतिरूपादिसृष्टिकर्ता । स्वयंप्रभुरितरानियम्यः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -340,6 +425,12 @@ ruler, the first creator of all the three worlds and the lord of creatures."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thy queen, thy spouse to brave the fire 
+And give her body to the pyre?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -389,6 +480,11 @@ your ears. The sun and the moon constitute your eyes."
 
 Thus addressed by Rāma, Vibhīṣaṇa hastened (_tvaramāṇaḥ_), entered the inner apartments (_praviśyāntaḥpuram_), and had his own women announce his arrival to Sītā (_sītāṃ strībhiḥ svābhir acodayat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अष्टमो रुद्रो महादेवः । साध्यानामपि पञ्चमो वीर्यवान्नामा । विराड्रूपं वर्णयति—अश्विनौ चेत्यादि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -398,6 +494,12 @@ Thus addressed by Rāma, Vibhīṣaṇa hastened (_tvaramāṇaḥ_), entered th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Dost thou not yet, supremely wise, 
+Thy heavenly nature recognize?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -440,6 +542,11 @@ the end of creation. Yet, you ignore Seetha, just like a common man."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the glorious and humble lord of the Rākṣasas (_vinīto rākṣaseśvaraḥ_), Vibhīṣaṇa, beholding the illustrious Sītā (_sītāṃ mahābhāgām_), spoke with joined palms raised to his head (_mūrdhni baddhāñjaliḥ_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्ते चादौ चेत्यनेन सर्वभूततत्त्वं त्वमेवेति सूचितम् ।
 </details>
 </details>
 
@@ -495,6 +602,11 @@ god-chiefs as follows:
 
 “Anointed with celestial unguents, O Vaidehī, and decked with celestial ornaments, mount the palanquin (_yānam āroha_)—may auspiciousness attend you (_bhadraṃ te_); your lord wishes to behold you (_bhartā tvāṃ draṣṭum icchati_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लोकपालैरिन्द्रादिब्रह्मान्तैः पूर्वोक्तैः । लोकस्य भूलोकस्येदानीं साक्षात्स्वामी राघवो रघुकुलजः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -504,6 +616,15 @@ god-chiefs as follows:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They ceased: and Ráma thus began: 
+'I deem myself a mortal man.
+
+Of old Ikshváku's line, I spring 
+From Das'aratha Kosal's king.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -548,6 +669,11 @@ a gracious Divinity, tell me that which I as such really am like this."
 
 Thus addressed, Vaidehī replied to Vibhīṣaṇa: “Without having bathed (_asnātvā_), I wish to behold my lord, O lord of the Rākṣasas (_rākṣaseśvara_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ ब्रह्मानुग्रहादेव ब्रह्मविद्यौन्मुख्यस्य श्रुत्यादिसिद्धतया तदौन्मुख्यस्यात्मानं नावबुध्यसे इति ब्रह्मणैव कृतवात्तज्जिज्ञासुरिव स्वीयानां स्वस्वरूपबोधनाय ब्रह्माणं गुरुमज्ञ इवोपासददित्याह—आत्मानमिति । अहमात्मानमात्मस्वरूपं सामान्यतोऽहन्त्वेन प्रतीयमानं दशरथपुत्रं रामनामकं मनुष्यजातीयपिण्डमेव मन्ये, न तु ततोऽतिरिक्तं किंचिद्वेद्मि । भवद्भिरप्युक्तं स्वात्मानं नावबुध्यसे इति । एवं च सोऽहमेवंभूताहंबुद्धिमान्यश्च परमार्थतो यत्तत्त्वो यतश्च यत्प्रकृतिकश्च तत्सर्वं भगवान्सर्वज्ञः परमगुरुर्मे मह्यमज्ञाय जिज्ञासवे ब्रवीतूपदिशतु । अयमेव ब्रह्मविद्योपदेशमार्गः सर्वत्र श्रुतिस्मृतिषु प्रसिद्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -557,6 +683,12 @@ Thus addressed, Vaidehī replied to Vibhīṣaṇa: “Without having bathed (_a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He ceased: and Brahmá's self replied: 
+'O cast the idle thought aside.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -604,6 +736,11 @@ Brahma the Absolute, spoke as follows: "Listen to my true word, O the truly brav
 
 Hearing that speech of hers, Vibhīṣaṇa replied: “You ought to do (_tathā kartum arhasi_) just as your lord Rāma has spoken (_yathāha rāmo bhartā te_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इति ब्रुवाणं जिज्ञासवे मह्यं ब्रवीत्विति ब्रुवाणम् । वाक्यं देहदेहितत्त्वोपदेशरूपम् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -621,6 +758,18 @@ Bathed and adorned, Sītā is borne in a resplendent palanquin by Vibhīṣaṇa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thou art the Lord Náráyan, thou 
+The God to whom all creatures bow.
+
+Thou art the saviour God who wore 
+Of old the semblance of a boar;
+
+Thou he whose discus overthrows 
+All present, past and future foes;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -659,6 +808,11 @@ the Divine Boar with a single tusk, the conqueror of your past and future enemie
 
 Hearing that speech of his, the chaste Maithilī (_maithilī sādhvī_), who revered her husband as her deity (_patidevatā_) and was encompassed by devotion to her lord (_bhartṛbhaktyāvṛtā_), replied, “So be it (_tatheti_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नारं जीवसमूहोऽयनं स्थानं यस्य स विराड्रूपो नारायणपदवाच्यो यः स त्वमसि । देवः स्वप्रकाशः । विराट्चिह्नान्र्याह—चक्रेति । इदं शङ्खगदादेरप्युपलक्षणम् । एकशृङ्गो वराहः, एकदंष्ट्रो धरणीवराहः । अयं विराड्विष्णुमूर्तेर्भेदः । भूतभव्यसपत्नजिद्भूतभव्यकालरूपो यः सपत्नो जनिमृतिहेतुत्वात्तं जयति सः । नित्य इति यावत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -668,6 +822,12 @@ Hearing that speech of his, the chaste Maithilī (_maithilī sādhvī_), who rev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thou Brahmá, That whose days extend 
+Without beginning, growth or end;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -712,6 +872,11 @@ are the four-armed."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Vibhīṣaṇa, having placed Sītā—who had bathed her head (_śiraḥsnātām_), been attended with auspicious toilette (_saṃyuktāṃ pratikarmaṇā_), decked in priceless ornaments (_mahārhābharaṇopetām_), and clad in priceless garments—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह—अक्षरमिति । यदक्षरं मध्ये चान्ते । चादादौ च । सत्यमप्रच्युतस्वरूपं तत्त्वं यद्ब्रह्म तदेव त्वमसीति शेषः । लोकानां धर्माधिकृतप्राणिनां त्वमेव परमो धर्मः । ऽयज्ञो वै विष्णुःऽ इत्यादिश्रुतेरश्वमेधान्तधर्मस्त्वमेव । विष्वञ्चः सर्वगताः सेनानियामकगणा यस्य । चतुर्भुजः शत्रुनिरसनदक्षभुजचतुष्टयवान् ।
 </details>
 </details>
 
@@ -771,6 +936,11 @@ all-pervader, the bestower of happiness to the earth and endowed with great migh
 
 upon a radiant palanquin (_āropya śibikāṃ dīptām_) covered with costly draperies (_parārghyāmbarasaṃvṛtām_) and guarded by many Rākṣasas (_rakṣobhir bahubhir guptām_), brought her forth (_ājahāra_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शार्ङ्गधन्वा कालरूपं शार्ङ्गं धनुर्र्यस्य । हृषीकेश इति हृषीकाणामिन्द्रियाणामीशो नियन्ता । पुरुष इति पूरूणि फलानि सनोति ददाति स पुरुषः, पुरु हृदयपुण्डरीके शेत इति वा पूर्णत्वाद्वा पुरुषः । ऽतेनेदं पूर्णं पुरुषेण सर्वम्ऽ इति श्रुतेः । पुरुषोत्तमः । ऽयस्मात्क्षरमतीतोऽहमक्षरादपि चोत्तमः । अतोऽस्मि लोके वेदे च प्रथितः पुरुषोत्तमः ॥ ऽ इति स्मृतेः । अजितो पाप्मनादिभिश्चाजितः । खड्गधृग्विद्याख्यनन्दकखड्गधृक् । विष्णुः सर्वव्यापकः । कृष्णस्तद्वर्णः । बृहद्बल इत्यशेशब्रह्माण्डस्य लीलाकन्दुकवद्धारणक्षमबृहद्बलः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -827,6 +997,11 @@ demon."
 
 Approaching the great-souled [Rāma], and even perceiving him absorbed in deep thought (_jñātvāpi dhyānam āsthitam_), he—bowed in humility and filled with joy (_praṇataś ca prahṛṣṭaś ca_)—announced that Sītā had arrived (_prāptāṃ sītāṃ nyavedayat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सेनानी राजसेनापतिश्च । ग्रामणीर्मन्वी । सर्वं जगत्त्व-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -882,6 +1057,12 @@ to be fit to afford protection to all and the refuge for all."
 
 Hearing that she who had dwelt long in the Rākṣasa’s abode (_rakṣogṛhaciroṣitām_) had arrived, Rāghava, the slayer of foes (_śatruhā_), experienced wrath, joy, and sorrow (_roṣaṃ harṣaṃ ca dainyaṃ ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मौपनिषदज्ञानवताम् । देवगणा इन्द्रादयस्तेषां श्रेष्ठम् । ऽविष्णुमुखा वै देवाःऽ इति श्रुतेः ।  
+ऽप्रजापतिरिन्द्रमसृजतऽ इत्युक्तेरिन्द्रः कर्म सृष्टिर्र्यस्य स इन्द्रकर्मा । महेन्द्रः सकलेशिता । पद्मं वैराजं नाभौ यस्य सः । रणान्तकृद्रणे शत्रूणां नाशकर्ता । शरण्यं शरणत्वेन प्राप्यम्, शरणं रक्षकं च त्वामेवाहुः । ऽपरित्राणाय साधूनाम्ऽ इत्युक्तेः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -913,6 +1094,11 @@ Hearing that she who had dwelt long in the Rākṣasa’s abode (_rakṣogṛhac
 
 Then Rāghava, deliberating with anxious reflection (_savimarśaṃ vicārayan_) regarding Sītā seated in the palanquin (_yānagatāṃ sītām_), ungladdened (_ahṛṣṭaḥ_), spoke this word to Vibhīṣaṇa:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सहस्रशृङ्गोऽनेकशाखामयशृङ्गवान् । वेदात्मा वेदस्वरूपः । शतशीर्षोऽनेकविधमयशिरोयुक्तः । महर्षभः श्रेष्ठतमः । शिशुमारप्रजापतिरूप इत्यर्थ इति कतकः । त्रयाणां लोकानाम् । सर्वप्रजानामित्यर्थः । स्वयंप्रभुरनन्यप्रेर्यः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -930,6 +1116,18 @@ When Rāma bids Sītā approach, Vibhīṣaṇa’s guards clear the thronging m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The God, who, bears the bow of horn, 
+Whom four majestic arms adorn;
+
+Thou art the God who rules the sense 
+And sways with gentle influence;
+
+Thou all-pervading Vishnu Lord 
+Who wears the ever-conquering sword;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -978,6 +1176,11 @@ beings.)"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O gentle lord of the Rākṣasas (_rākṣasādhipate saumya_), ever devoted to my victory (_nityaṃ madvijaye rata_), let Vaidehī quickly approach my presence (_saṃnikarṣaṃ me kṣipraṃ samabhigacchatu_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सिद्धानामारूढानां साध्यानामारुरुक्षूणामाश्रयः प्राप्यः, पूर्वजश्चासि । ऽअहमस्मि प्रथमजा ऋतस्यऽ इत्यादिश्रुतेः ।
 </details>
 </details>
 
@@ -1034,6 +1237,11 @@ origin nor who you are in reality."
 
 Hearing that speech of Rāghava, Vibhīṣaṇa, knower of dharma (_dharmavit_), swiftly caused the crowd to be cleared there (_tūrṇam utsāraṇaṃ tatra kārayām āsa_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तव प्रभावाद्यपि न जानन्ति को भवानिति चेदंतया न जानन्ति । सर्वात्म्येन स्तौति-दृश्यस इति । सर्वभूतेषु गोष्वित्यादि । उत्तमचेतनेष्वपीत्यर्थः । दृश्यसेऽन्तर्यामितया श्रूयसे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1043,6 +1251,12 @@ Hearing that speech of Rāghava, Vibhīṣaṇa, knower of dharma (_dharmavit_),
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thou art the Guide who leads aright, 
+Thou Krishna of unequalled might.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1096,6 +1310,12 @@ Attendants wearing tunics and turbans (_kañcukoṣṇīṣiṇaḥ_), with cane
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Thy hand, O Lord, the hills and plains, 
+And earth with all her life sustains;
+</details>
+
 <details><summary>मूलम्</summary>
 
 त्वं धारयसि भूतानि पृथिवीं सर्वपर्वतान् ।  
@@ -1140,6 +1360,13 @@ mountains."
 
 Throngs (_vṛndāni_) of bears, monkeys, and Rākṣasas on every side, being pushed back (_utsāryamāṇāni_), withdrew afar from the vicinity (_dūram uttasthur antataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अत्यन्तमचेतनेष्वपि त्वमन्तर्यामीत्याह-दिश्विति ।
+
+त्वमेव सहस्रचरणत्वादिविशिष्टानन्तरूपो भूत्वा पृथिव्यादींस्तद्भूतिं भूतानि च धारयसि । तथान्तेऽहरन्ते पृथिव्या उपरिर्वर्तिनि सलिले त्वं महोरगशयनों दृश्यसे । एवं च पृथिव्या अध उपरि च प्रतिष्ठितस्वशक्तिस्त्वमित्युक्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1149,6 +1376,15 @@ Throngs (_vṛndāni_) of bears, monkeys, and Rākṣasas on every side, being p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thou wilt appear in serpent form 
+When sinks the earth in fire and storm.
+
+Queen Sítá of the lovely brows 
+Is Lakshmí thy celestial spouse.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1196,6 +1432,11 @@ bearing the three worlds, gods, Gandharvas, the celestial musicians and the demo
 
 Of those being driven back (_teṣām utsāryamāṇānām_), there arose a mighty roar (_niḥsvanaḥ sumahān abhūt_), like the roar of the ocean tossed up by the wind (_vāyunoddhūyamānasya sāgarasyeva niḥsvanaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हे राम, त्रींल्लोकान्धारयंस्त्वं विराट् । नारायणोऽसीत्यर्थः । एतेन यत्प्रश्नाहमूत्पन्न इति प्रश्नस्योत्तरं दत्तम् । एवं देहत्वमुपदिश्य देहित्वमुपदिशतिअहं ते हृदयमिति । हे राम, ते रामोपग्रहस्य तव हृदयं सर्वाधारभूतमान्तरं त्वदात्मतत्त्वमहमेव ज्ञानस्वरूपः महाकाश इव घटाकाशस्य । तव जिह्वा मन्निर्मिता वाग्देवी सरस्वती ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1205,6 +1446,12 @@ Of those being driven back (_teṣām utsāryamāṇānām_), there arose a migh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To free the worlds from Rávan thou 
+Wouldst take the form thou wearest now.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1251,6 +1498,11 @@ tongue. O lord! The gods created by Brahma are the hair on all your limbs."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding them being driven back and thrown into agitation on all sides (_samantāj jātasambhramān_), Rāghava stopped [the guards] (_vārayām āsa_) out of kindness (_dākṣiṇyāt_) and indignation at that [treatment] (_tadamarṣāc ca_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवा इन्द्रियदेवा दिग्वातार्कादयस्तव गात्रेषु श्रोत्रादिषु ब्रह्मणा मया निर्मिताः, रोमाणि च निर्मितानि । ओषधिवनस्पत्यादिनेति शेषः । निमेषोन्मेषौ च रात्रिदिवसत्वेन प्रसिद्धौ ।
 </details>
 </details>
 
@@ -1314,6 +1566,11 @@ universe does not exist."
 
 And out of wrath (_saṃrambhāc ca_), Rāma, as though burning him with his gaze (_cakṣuṣā pradahann iva_), spoke this reproachful word (_sopālambham idaṃ vacaḥ_) to the deeply wise Vibhīṣaṇa:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संस्काराः संस्क्रियन्ते बोध्यन्त एभिर्लोका इति संस्काराः प्रवृत्तिनिवृत्तिबोधकाः । नैतदस्तीति । त्वया विना यदस्ति तत्किमपि नेत्यर्थः । कार्यकारणरूपं सर्वं जगत्ते शरीरम् । स्थैर्यमशेषप्रजानियधारणसामर्थ्यम् । वसुधातलं भूतत्त्वं त्वमेव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1369,6 +1626,13 @@ curl of white hair on his breast)."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Why, disregarding me (_mām anādṛtya_), is this multitude harassed by you (_kliśyate ’yaṃ tvayā janaḥ_)? Stop this disturbance (_nivartayainam udvegam_); these people are my own kinsfolk (_jano ’yaṃ svajano mama_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मेव । बुद्धिनिश्चयात्मिका । क्षमा भक्तापराधसहिष्णुता । दम इन्द्रियनिग्रहः । तद्धर्मकत्वात्तदात्मत्वव्यपदेशः । प्रभवप्ययौ सृष्टिप्रलयौ तत्कारणत्वात्तद्व्यपदेशः । उपेन्द्रादयस्तवैव मूर्तिभेदाः ।  
+ते कोपोऽग्निः । ते प्रसादः सोमः । त्वया वामनात्मनावतीर्णेन पुरा पूर्वे त्रिभिर्विक्रमैस्त्रयो लोका भूर्भुवःस्वःस्वरूपाः क्रान्ताः ।  
+२७ ॥ स एव त्वं
 </details>
 </details>
 
@@ -1494,6 +1758,18 @@ In calamities (_vyasaneṣu_), in seasons of distress (_kṛcchreṣu_), in batt
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Rejoice: the mighty task is done: 
+Rejoice, thou great and glorious one.
+
+The tyrant, slain, thy labours end: 
+Triumphant now to heaven ascend.
+
+High bliss awaits the devotee 
+Who clings in loving faith to thee,
+</details>
+
 <details><summary>मूलम्</summary>
 
 निहतो रावणो राम प्रहृष्टो दिवमाक्रम ।  
@@ -1550,6 +1826,12 @@ And she here has fallen into calamity (_vipadgatā caiva_) and is beset by sore 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who celebrates with solemn praise 
+The Lord of ne'er beginning days.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1642,6 +1924,20 @@ Thus addressed by Rāma, Vibhīṣaṇa, filled with anxious reflection (_savima
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On earth below, in heaven above 
+Great joy shall crown his faith and love.
+
+And he who loves the tale divine 
+Which tells each glorious deed of thine
+
+Through life's fair course shall never know 
+The fierce assault of pain and woe.' [^gr6_6_119_p2_n1]
+
+[^gr6_6_119_p2_n1]: The Address to Ráma, both text and commentary, will be found literally translated in the Additional Notes. A paraphrase of a portion is all that I have attempted here.
+</details>
 
 <details><summary>मूलम्</summary>
 

@@ -29,6 +29,15 @@ Placing a blade of grass between herself and Rāvaṇa, the fearless Vaidehī ex
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+His words the Maithil lady heard 
+Oppressed by woe but undeterred.
+
+Fear of the fiend she cast aside, 
+And thus in noble scorn replied:
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रवेशितायां सीतायां लङ्कां प्रति पितामहः ।  
@@ -59,6 +68,14 @@ Addressed thus, Vaidehī, fearless (_nirbhayā_) though wasted with grief (_śok
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+'His word of honour never stained 
+King Das'aratha nobly reigned,
+
+The bridge of right, the friend of truth. His eldest son, a noble youth,
+</details>
+
 <details><summary>मूलम्</summary>
 
 त्रैलोक्यस्य हितार्थाय रक्षसामहिताय च ।  
@@ -90,6 +107,15 @@ Addressed thus, Vaidehī, fearless (_nirbhayā_) though wasted with grief (_śok
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+Is Ráma, virtue's faithful friend, 
+Whose glories through the worlds extend.
+
+Long arms and large full eyes has he, 
+Mv husband, yea a God to me.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पतिव्रता महाभागा नित्यं चैव सुखैधिता ।  
@@ -121,6 +147,15 @@ Addressed thus, Vaidehī, fearless (_nirbhayā_) though wasted with grief (_śok
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+With shoulders like the forest king's, 
+From old Ikshváku's line he springs.
+
+He with his brother Lakshman's aid 
+Will smite thee with the vengeful blade.
+</details>
+
 <details><summary>मूलम्</summary>
 
 निविष्टा हि पुरी लङ्का तीरे नदनदीपतेः ॥ ४ ॥  
@@ -152,6 +187,24 @@ Addressed thus, Vaidehī, fearless (_nirbhayā_) though wasted with grief (_śok
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+Hadst thou but dared before his eyes 
+To lay thine hand upon the prize,
+
+Thou stretched before his feet hadst lain 
+In Janasthán like Khara slain.
+
+Thy boasted rovers of the night 
+With hideous shapes and giant might,--
+
+Like serpents when the feathered king 
+Swoops down with his tremendous wing,--
+
+Will find their useless venom fail 
+When Ráma's mighty arms assail.
+</details>
+
 <details><summary>मूलम्</summary>
 
 दुःखं सञ्चिन्तयन्ती सा बहुशः परिदुर्लभा ॥ ५ ॥  
@@ -193,6 +246,17 @@ Warning Rāvaṇa that Brahmā's boon cannot save him from Rāma's arrows and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+The rapid arrows bright with gold. Shot from the bow he loves to hold.
+
+Will rend thy frame from flank to flank 
+As Gangá's waves erode the bank.
+
+Though neither God nor fiend have power 
+To slay thee in the battle hour,
+</details>
+
 <details><summary>मूलम्</summary>
 
 स त्वं शीघ्रमितो गत्वा सीतां पश्य शुभाननाम् ।  
@@ -223,6 +287,12 @@ Warning Rāvaṇa that Brahmā's boon cannot save him from Rāma's arrows and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+Yet from his hand shall come thy fate, 
+Struck down before his vengeful hate.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवमुक्तोऽथ देवेन्द्रः पुरीं रावणपालिताम् ।  
@@ -254,6 +324,15 @@ Warning Rāvaṇa that Brahmā's boon cannot save him from Rāma's arrows and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+That mighty lord will strike and end 
+The days of life thou hast to spend.
+
+Thy days are doomed, thy life is sped 
+Like victim's to the pillar led.
+</details>
+
 <details><summary>मूलम्</summary>
 
 निद्रां चोवाच गच्छ त्वं राक्षसान् सम्प्रमोहय ।  
@@ -289,6 +368,15 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+Yea, if the glance of Ráma bright 
+With fury on thy form should light,
+
+Thou scorched this day wouldst fall and die 
+Like Káma slain by Rudra's eye.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतस्मिन्नन्तरे देवः सहस्राक्षः शचीपतिः ॥ १० ॥  
@@ -320,6 +408,27 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+He who from heaven the moon could throw, 
+Or bid its bright rays cease to glow,--
+
+He who could drain the mighty sea 
+Will set his darling Sítá free
+
+Fled is thy life, thy glory, fled 
+Thy strength and power: each sense is dead.
+
+Soon Lanká widowed by thy guilt 
+Will see the blood of giants spilt.
+
+This wicked deed, O cruel King, 
+No triumph, no delight will bring.
+
+Thou with outrageous might and scorn 
+A woman from her lord hast torn.
+</details>
+
 <details><summary>मूलम्</summary>
 
 देवराजोऽस्मि भद्रं ते इह चास्मि शुचिस्मिते ॥ ११ ॥  
@@ -365,6 +474,12 @@ Declaring that mortals doomed by Time err in their judgment, Sītā tells Rāva�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+My glorious husband far away, 
+Making heroic strength his stay,
+</details>
+
 <details><summary>मूलम्</summary>
 
 मत्प्रसादात् समुद्रं स तरिष्यति बलैः सह ।  
@@ -395,6 +510,12 @@ Declaring that mortals doomed by Time err in their judgment, Sītā tells Rāva�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+Dwells with his brother, void of fear, 
+In Dandak forest lone and drear.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्मादन्नमिदं सीते हविष्यान्नमहं स्वयम् ।  
@@ -425,6 +546,15 @@ Declaring that mortals doomed by Time err in their judgment, Sītā tells Rāva�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+No more in force of arms confide: 
+That haughty strength, that power and pride
+
+My hero with his arrowy rain 
+From all thy bleeding limbs will drain.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतदत्स्यसि मद्धस्तान्न त्वां बाधिष्यते शुभे ।  
@@ -455,6 +585,12 @@ Declaring that mortals doomed by Time err in their judgment, Sītā tells Rāva�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+When urged by fate's dire mandate, nigh 
+Comes the fixt hour for men to die.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवमुक्ता तु देवेन्द्रमुवाच परिशङ्किता ।  
@@ -485,6 +621,18 @@ Declaring that mortals doomed by Time err in their judgment, Sītā tells Rāva�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+Caught in Death's toils their eyes are blind, 
+And folly takes each wandering mind.
+
+So for the outrage thou hast done 
+The fate is near thou canst not shun,--
+
+The fate that on thyself and all 
+Thy giants and thy town shall fall.
+</details>
+
 <details><summary>मूलम्</summary>
 
 देवलिङ्गानि दृष्टानि रामलक्ष्मणसन्निधौ ।  
@@ -525,6 +673,21 @@ Comparing herself to a female swan sporting with a royal swan and spurning a wat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+I spurn thee: can the altar dight 
+With vessels for the sacred rite,
+
+O'er which the priest his prayer has said, 
+Be sullied by an outcaste's tread?
+
+So me, the consort dear and true 
+Of him who clings to virtue too,
+
+Thy hated touch shall ne'er defile, 
+Base tyrant lord of Lanká's isle.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सीताया वचनं श्रुत्वा तथा चक्रे शचीपतिः ।  
@@ -564,6 +727,15 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+Can the white swan who floats in pride 
+Through lilies by her consort's side,
+
+Look for one moment, as they pass, 
+On the poor diver in the grass?
+</details>
+
 <details><summary>मूलम्</summary>
 
 उवाच वाक्यं रुदती भगवन् राघवं प्रति ।  
@@ -597,6 +769,14 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+This senseless body waits thy will. To torture, chain, to wound or kill.
+
+I will not, King of giants, strive 
+To keep this fleeting soul alive
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथा मे श्वशुरो राजा यथा च मिथिलाधिपः ।  
@@ -627,6 +807,18 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+But never shall they join the name 
+Of Sítá with reproach and shame.
+
+Thus as her breast with fury burned 
+Her bitter speech the dame returned.
+
+Such words of rage and scorn, the last 
+She uttered, at the fiend she cast
+</details>
+
 <details><summary>मूलम्</summary>
 
 तवाज्ञया च देवेन्द्र पयोभूतमिदं हविः ।  
@@ -657,6 +849,15 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+Her taunting speech the giant heard, 
+And every hair with anger stired,
+
+Then thus with fury in his eye 
+He made in threats his fierce reply
+</details>
+
 <details><summary>मूलम्</summary>
 
 इन्द्रहस्ताद् गृहीत्वा तत् पायसं सा शुचिस्मिता ।  
@@ -687,6 +888,16 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+'Hear Maithil lady, hear my speech 
+* to my words and ponder each
+
+* thy head twelve months shall fly [^gr3_3_56_p1_n1]
+
+[^gr3_3_56_p1_n1]: See Book I Caato XXV
+</details>
+
 <details><summary>मूलम्</summary>
 
 यदि जीवति मे भर्ता सह भ्रात्रा महाबलः ।  
@@ -727,6 +938,19 @@ Threatening to have his cooks mince her for his morning meal if she refuses him 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+And thou thy love wilt still deny, 
+My cooks shall mince thy flesh with steel
+
+And serve it for my morning meal.' Thus with terrific threats to her
+
+Spake Rávan, cruel ravener. Mad with the rage her answer woke
+
+He called the fiendish train and spoke: 
+'Take her, ye Rákshas dames, who fright
+</details>
+
 <details><summary>मूलम्</summary>
 
 इतीव तत् प्राश्य हविर्वरानना  
@@ -766,6 +990,59 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+<details><summary>Griffith</summary>
+
+With hideous form and mien the sight, 
+Who make the flesh of men your food,--
+
+And let her pride be soon subdued.' He spoke, and at his word the band
+
+Of fiendish monsters raised each hand 
+In reverence to the giant king,
+
+And pressed round Sítá in a ring. Rávan once more with stern behest
+
+To those she-fiends his speech addressed: 
+Shaking the earth beneath his tread,
+
+He stamped his furious foot and said: 
+'To the As'oka garden bear
+
+The dame, and guard her safely there 
+Until her stubborn pride be bent
+
+By mingled threat and blandishment. See that ye watch her well, and tame,
+
+Like some she-elephant, the dame.' They led her to that garden where
+
+The sweetest flowers perfumed the air, 
+Where bright trees bore each rarest fruit,
+
+And birds, enamoured, ne'er were mute. Bowed down with terror and distress,
+
+Watched by each cruel giantess,-- 
+Like a poor solitary deer
+
+When ravening tigresses are near,-- 
+The hapless lady lay distraught
+
+Like some wild thing but newly caught, 
+And found no solace, no relief
+
+From agonizing fear and grief; 
+Not for one moment could forget
+
+Each terrifying word and threat, 
+Or the fierce eyes upon her set
+
+By those who watched around. She thought of Ráma far away,
+
+She mourned for Lakshman as she lay 
+In grief and terror and dismay
+
+Half fainting on the ground.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स चापि शक्रस्त्रिदिवालयं तदा  

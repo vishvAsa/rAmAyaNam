@@ -87,6 +87,11 @@ _________________
 
 Having passed two nights along the way (_dvirātram antare ... uṣya_), the heroic delight of the Raghus (_śūraḥ ... rāghava-nandanaḥ_) arrived at the sacred hermitage of Vālmīki (_vālmīker āśramaṃ puṇyam_), an excellent resting place (_vāsam uttamam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामेण यथाज्ञप्तगमनं संग्रहेणोक्त्वा अयोध्यातो द्विरात्रगमनानन्तरवृत्तमाह – भगवन्निति ॥ वारुणीं वरुणपालितां । दारुणांदिशमिति पाठे दारुणां लवणाधिष्ठितत्वादितिभावः ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -155,6 +160,11 @@ _________________
 
 “O Blessed One, I desire to stay the night (_bhagavan vastum icchāmi_), having come hither on an errand of my elder brother (_guroḥ kṛtyād ihāgataḥ_); tomorrow at dawn I shall journey toward the western quarter, the realm of Varuṇa (_pratīcīṃ vāruṇīṃ diśam_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दारुणाम् । लवणाधिष्ठितत्वात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -189,6 +199,11 @@ _________________
 
 Hearing the words of Śatrughna (_śatrughnasya vacaḥ śrutvā_), that bull among sages smiled (_prahasya muni-puṅgavaḥ_) and replied to the great-souled prince: “Welcome to you, O greatly famed one (_svāgataṃ te mahāyaśaḥ_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रहस्येति । अनिवेदितमपि शत्रुघ्नागमननिमित्तं ज्ञातव्यमित्यभिप्रायः ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -222,6 +237,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “This hermitage belongs to the lineage of the Raghus themselves (_svam āśramam idaṃ saumya rāghavāṇāṃ kulasya hi_), O gentle one; accept from me without hesitation (_nirviśaṅkaḥ pratīccha me_) a seat, water for the feet, and guest-offering (_āsanaṃ pādyam arghyaṃ ca_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इदमाश्रमं राघवाणां कुलस्य स्वमेव स्वीयमेव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राघवाणां कुलस्य स्वं स्वभूतम् ॥ ६-७ ॥
 </details>
 </details>
 
@@ -299,6 +324,16 @@ _________________
 
 Having eaten the fruits and roots (_sa bhuktvā phala-mūlaṃ ca_), he spoke to that great sage: “Whose is this sacrificial grandeur (_iyaṃ yajña-vibhūtis te kasya_) here close by your hermitage (_āśrama-samīpataḥ_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वा यज्ञविभूतीयमित्यार्षः संधिः । आश्रमसमीपतः पूर्वा पूर्वप्रदेशे दृश्यमाना पुरातनी चेयं यज्ञविभूतिर्यूपादि‌यज्ञोपकरणसमृद्धिः कस्य । यजमानस्येत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इयं यज्ञविभूतिस्ते कस्याश्रमसमीपत इति । तवाश्रमसमीपतः इयं वर्तमाना यज्ञविभूतिः यदस्य समृद्धिः । कस्य यजमानस्य ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -332,6 +367,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing those words of his (_tat tasya bhāṣitaṃ śrutvā_), Vālmīki spoke in reply: “Listen, O Śatrughna, to whom this sacred precinct belonged of old (_yasyedaṃ babhūvāyatanaṃ purā_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यस्य यजमानस्येदमायतनं बभूव तच्छृणु ।
 </details>
 </details>
 
@@ -400,6 +440,18 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “While yet a youth (_sa bāla eva_), that Saudāsa set out upon a hunt (_mṛgayām upacakrame_); and the hero beheld a pair of rākṣasas roaming relentlessly (_cañcūryamāṇaṃ dadṛśe ... rākṣasa-dvayam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चञ्चूर्यमाणं मुहुर्मुहुश्चरन्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आयतनं यज्ञायतनम् ॥ ९-१० ॥
+
+चञ्चूर्यमाणं मुहुर्मुहुश्चरन्तं । चरतेर्यङन्ताच्छानच् । उत्परस्यातः इत्युत्त्वम् ॥ ११-१२ ॥
 </details>
 </details>
 
@@ -478,6 +530,16 @@ _________________
 
 Seeing those two rākṣasas (_sa tu tau rākṣasau dṛṣṭvā_) and the forest emptied of deer (_nirmṛgaṃ ca vanaṃ kṛtam_), seized with great wrath (_krodhena mahatāviṣṭaḥ_), he slew one with a mighty arrow (_jaghānaikaṃ maheṣuṇā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निर्मृगं कृतं वनं च दृष्ट्वेत्यनुकर्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निर्मृगं कृतं वनं च दृष्ट्वेत्यनुकर्षः ॥ १३-१४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -545,6 +607,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seeing him gazing upon the companion of that [slain] rākṣasa (_nirīkṣamāṇaṃ taṃ dṛṣṭvā sahāyaṃ tasya rakṣasaḥ_), [the surviving demon] fell into terrible anguish (_santāpam akarot ghoram_) and spoke thus to Saudāsa:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्य हतस्य राक्षसः सहायं सहायभूतमात्मानं निरीक्षमाणं तं राजानं दृष्ट्वा संतापमकरोत्
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निरीक्षमाणं स्वसहायभूतं द्वितीयरक्षो निरीक्षमाणं प्रथमरक्षो दृष्ट्वा ॥ १५-१६ ॥
 </details>
 </details>
 
@@ -614,6 +686,20 @@ _________________
 
 Having spoken thus, that rākṣasa vanished on the very spot (_evam uktvā tu tad rakṣas tatraivāntaradhīyata_); and in the turn of time (_kāla-paryāya-yogena_), Mitrasaha became king (_rājā mitrasaho ’bhavat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनेन केवलसेनैव प्रस्थिता, शत्रुघ्नस्तु पश्चादयोध्यायत एकल एव गमिष्यतीति ज्ञायते ।  
+१८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे चतुःषष्टितमः सर्गः ।  
+६४ ॥ अथ सेनाप्रस्थानोत्तरं मासमात्रमयोध्यायामुषित्वा पश्चादेकाकिनो गच्छतः शत्रुघ्नस्य मार्गवशाद्वाल्मीक्याश्रमप्राप्तिः—प्रस्थाप्येति । मासमात्रोषितः । अयोध्यायामिति शेषः । पथ्येक एवासहाय एव जगाम ।
+
+कालपर्याययोगेन बहुकालानन्तरं प्राप्य राज्यप्रापककर्मवशेन मित्रसहो राजाभवत् । वीर्यसहस्यैव मित्रसह इति नामान्तरम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कालपर्याययोगेन बहुकालातिवाहजकर्मयोगेन । युक्तोऽभवत् ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -647,6 +733,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The king too celebrated a sacrifice (_rājāpi yajate yajñam_) close by this hermitage (_asyāśrama-samīpataḥ_)—a great Aśvamedha sacrifice (_aśvamedhaṃ mahāyajñam_), over which Vasiṣṭha presided (_taṃ vasiṣṭho ’bhyapālayat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्याश्रमेति लुप्तषष्ठी कम् । अस्याश्रमस्य समीपतौ राजा यज्ञं यजते स्म ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्याश्रमसमीपत इति । अस्याश्रमस्येत्यविभक्तिकनिर्देशः ॥ १८-२१ ॥
 </details>
 </details>
 
@@ -689,6 +785,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 There a mighty sacrifice took place, spanning a myriad of many years (_tatra yajño mahān āsīd bahu-varṣa-gaṇāyutaḥ_); flourishing with supreme splendor (_samṛddhaḥ parayā lakṣmyā_), it became like a sacrifice of the gods (_deva-yajña-samo ’bhavat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गणायुत इत्यत्राङ्कप्रक्षेपः ।
 </details>
 </details>
 
@@ -777,6 +878,11 @@ _________________
 
 Hearing those words uttered by the rākṣasa in brahmin guise (_rakṣasā brahma-rūpiṇā_), the lord of the earth addressed one skilled in preparing dishes (_bhakṣya-saṃskāra-kuśalam uvāca pṛthivīpatiḥ_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भक्ष्यसंस्कारकुशलमुवाचेति । भोजनार्थमिति शेषः ॥ २२-२५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -845,6 +951,11 @@ _________________
 
 At the command of the lord of kings (_śāsanāt pārthivendrasya_), the cook became bewildered in mind (_sūdaḥ sambhrānta-mānasaḥ_); and that rākṣasa then again assumed the guise of a cook there (_sūda-veṣam athākarot_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संभ्रान्तमानसः । अभूदिति शेषः । पाक्त्वरयेति शेषः । सूदवेषमिति । तत्र महानसे सूदान्तरवेषं गृहीत्वा मुख्यसूदेन पाकसमये मानुषं मांसं प्राचिक्षिपादिति शेषः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -882,6 +993,11 @@ _________________
 
 Then he presented human flesh to the king (_sa mānuṣam atho māṃsaṃ pārthivāya nyavedayat_), saying: “Here has been brought this savory, consecrated food with meat (_idaṃ svādu haviṣyaṃ ca sāmiṣaṃ cānnam āhṛtam_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथानन्तरं सूदवेषो राक्षसः पार्थिवाय मानुषमांसं पक्वं न्यवेदयत् । इदमन्नं सिद्धमिति निवेदनप्रकारः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -915,6 +1031,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Together with his queen Madayantī (_patnyā sārdham ... madayantyā_), O tiger among men, the king offered to Vasiṣṭha that meat-bearing meal (_sa bhojanaṃ vasiṣṭhāya ... upāharat_) brought by the rākṣasa (_sāmiṣaṃ rakṣasā hṛtam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राजापि सामिषं मानुषमथमानुषं तद्धविष्यमित्येव विज्ञाय पत्न्या सार्धं वसिष्ठायोपाहरत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मयन्त्या राजपत्न्या ॥ २६-३२ ॥
 </details>
 </details>
 
@@ -950,6 +1076,11 @@ _________________
 
 Recognizing that flesh placed in the dish to be human (_jñātvā tad āmiṣaṃ vipro mānuṣaṃ bhājanaṃ gatam_), the brahmin, seized with great wrath (_krodhena mahatāviṣṭaḥ_), began to utter a curse (_vyāhartum upacakrame_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मानुषमामिषं भोजनागतं ज्ञात्वा । भोजनरसवशेनेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -983,6 +1114,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Since you desire to offer me this food, O king (_yasmāt tvaṃ bhojanaṃ rājan mamaitad dātum icchasi_), therefore this very food shall be your sustenance—there is no doubt (_tasmād bhojanam etat te bhaviṣyati na saṃśayaḥ_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतद्भोजनं मानुषाभिषभोजनम् ।
 </details>
 </details>
 
@@ -1148,6 +1284,11 @@ Thereby both feet of that king became mottled dark (_tenāsya rājñas tau pāda
 
 That king, together with his queen, bowing down again and again (_sa rājā saha patnyā vai praṇipatya muhur muhuḥ_), reported once more to Vasiṣṭha what had been spoken by the one in brahmin guise (_yad uktaṃ brahma-rūpiṇā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ब्रह्मरूपिणा वसिष्ठरूपधरेण यदुक्तं तद्वचो वसिष्टं प्रति प्रोवाच ॥ ३३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1173,6 +1314,16 @@ That king, together with his queen, bowing down again and again (_sa rājā saha
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing that account of the lord of kings (_tac chrutvā pārthivendrasya_) and that foul contrivance wrought by the rākṣasa (_rakṣasā vikṛtaṃ ca tat_), Vasiṣṭha spoke once more to the king, bull among men:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तद्रक्षसा । विकृतं कृतमिति शेषः । एतद्राजवचनं श्रुत्वा पुनर्वसिष्ठः प्रोवाच ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत् पार्थिवेन्द्रस्य प्रणिपातवाक्यं रक्षोविकृतं च श्रुत्वा । रक्षसाधिकृतमिति पाठे अधिकृतं राजद्वेषमाश्रित्य कृतम् ॥ ३४-३५ ॥
 </details>
 </details>
 
@@ -1234,6 +1385,16 @@ Unable to void his spoken curse, Vasiṣṭha limits it to twelve years and gran
 
 “Twelve years shall be the allotted span (_kālo dvādaśa varṣāṇi_), and then shall come the end of the curse (_śāpasyānto bhaviṣyati_); and by my grace, O lord of kings (_mat-prasādāc ca rājendra_), you shall not remember what has passed (_vyatītaṃ na smariṣyasi_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्वादशवर्षाणि कालः । व्यतीतश्चेदिति शेषः । अतीतं स्वकं राजत्वं च न शापभोगकाले स्मरिष्यसि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यतीतं न स्मरिष्यसि । मया हठाच्छतं न मनसि कुर्वित्यर्थः ॥ ३६-३७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1285,6 +1446,11 @@ Thus that king, slayer of foes (_evaṃ sa rājā ... arisūdanaḥ_), having en
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “That auspicious sacrificial precinct of Kalmāṣapāda (_tasya kalmāṣapādasya yajñasyāyatanaṃ śubham_) near this hermitage (_āśramasya samīpe ’sya_) is what you ask me about, O Rāghava (_yan māṃ pṛcchasi rāghava_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कल्मापपाद इति तस्य नामान्तरं । शापानन्तरं मित्रसहः कुपितः सन् वसिष्ठं शप्तुं जलमाददे । स्वयमेव मां नियुज्य कथं पुनः स्वयमेव कुप्यतीति । तदा तद्भार्या समागत्य सर्वथा गुरुर्न प्रतिशापार्ह इति प्रतिषिद्धवती । ततो राजा तद्वचः साध्विति मत्वा शापाय गृहीतं जलं स्वपादे प्रक्षिप्तवान् । तदाप्रभृति कल्मापपादनामाभवत् । कल्माषं कोपगृहीतशाप -जलकृतनीलरूपता ॥ ३८-३९ ॥
 </details>
 </details>
 

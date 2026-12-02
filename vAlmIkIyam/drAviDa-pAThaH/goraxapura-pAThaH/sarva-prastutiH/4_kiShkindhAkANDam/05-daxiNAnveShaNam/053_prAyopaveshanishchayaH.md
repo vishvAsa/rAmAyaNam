@@ -83,6 +83,13 @@ shoreless otherwhere. [4-53-1]
 
 Then they beheld the dreadful ocean (_ghoraṃ sāgaram_), the abode of Varuṇa (_varuṇālayam_), boundless (_apāram_), roaring (_abhigarjantam_), and agitated with dreadful waves (_ghorair ūrmibhir ākulam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बिलनिर्गतवानराणां वृत्तान्तमाह तत इत्यादिभिः । ततः स्वयं  
+प्रभाबोधनान्तरम् अपारम् अदृश्यमानपारकं घोरैः ऊर्मिभिः आकुलं व्याप्तम् अत  
+एव अभिगर्जन्तं वरुणालयं सागरं ते वानराः ददृशुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -128,6 +135,17 @@ mountains, impassable areas and within the cavity concocted by the wizardry of d
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 While they were searching the mountain fastness fashioned by Maya&#x27;s illusion (_mayasya māyāvihitaṃ giridurgam_), the month that had been appointed as a time-limit by the king (_yo rājñā samayaḥ kṛtaḥ_) had elapsed (_vyatikrāntaḥ_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मयस्येति । गिरिदुर्गम् ऋक्षबिलम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मयस्येति । मयस्य मायाविहितं गिरिदुर्गं विचिन्वतां वानराणां यः समयो  
+राज्ञा सुग्रीवेण कृतः स मासो व्यतीतः
 </details>
 </details>
 
@@ -185,6 +203,35 @@ This is the southwest quarter of India as said at: *himavat vindhya shailaabhyaa
 
 Sitting down (_upaviśya_) at the foot of Mount Vindhya (_vindhyasya tu gireḥ pāde_), where the trees were in full blossom (_samprapuṣpitapādape_), those high-souled ones fell into anxious thought (_cintām āpedire_) then.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तत इति । विषमात् सङ्कटप्रदेशात् ।
+
+रामानु०—धर्मचारिणी यान् बिलादुत्तारयामास तान् समाश्वास्य इदमब्रवीदिति सचन्धः ।  
+॥ १२-१५ ॥ पादे दक्षिणपार्श्वे, दक्षिणपश्चिमकोटावित्यर्थः । "हिमवद्विन्ध्यशैलाभ्यां प्रायो व्याप्ता वसुन्धरा" इति भेषजकल्पोक्तिः ।
+
+विन्ध्यस्येति । चिन्ताम् अतः परं किं कुर्म इत्येवंरूपाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । विषमात् सङ्कटप्रदेशात्
+
+पादे दक्षिणपार्श्वे, दक्षिणपश्चिमकोटावित्यर्थः । "हिमवद्विन्द्यशैलाभ्यां  
+प्रायो व्याप्ता वसुन्धरा" इति भेषजकल्पोक्तिः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विन्ध्यस्येति । चिन्ताम् अतः परं किं कुर्म इत्येवंरूपाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विन्ध्यस्येति । तदा मासव्यतीतसमये संप्रपुष्पितपादपे विन्ध्यस्य गिरेः  
+पादे प्रदेशविशेषे उपविश्य महात्मानो वानराः चिन्तामापेदिरे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -240,6 +287,31 @@ became incredulous with the fright of failing Sugreeva's timeframe. [4-53-4]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, beholding the vernal trees (_drumān vāsantikān_) with their crowns weighed down by an abundance of blossoms (_puṣpātibhārāgrān_) and overspread with hundreds of creepers (_latāśatasamāvṛtān_), they became filled with fearful apprehension (_bhayaśaṅkitāḥ_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पुष्पातिभाराग्रान् पुष्पैरतिभाराणि अग्राणि येषां तान् । मयस्येति । गिरिदुर्गम् ऋक्षबिलम् ।  
+वासन्तिकान् द्रुमान् वसन्तकालफलिनो द्रुमान् चूतादीन् । स०-अंगुलीनां समूहा आंगुलानि । सुकुमाराणि अंगुलानि येषां तैः । एतेनादारुखादसङ्ख्याव्याद्यादित्वात्कथं षजचावेति निरस्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुष्पातिभाराग्रान् पुष्पैरतिभाराणि अग्राणि येषां तान् । वासन्तिकान्  
+वसन्तफलिनश्चूतदीन् । ये वसन्ते फलन्ति ते शिशिरे पुष्प्यन्ति । भयशङ्किताः  
+सुग्रीवाद्भयविषयशङ्कावन्तः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वासन्तिकान् द्रुमान् वसन्तकालफलिनो द्रुमान् चूतादीन् । ये वसन्ते फलन्ति ते शिशिरादौ पुष्प्यन्ति हि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । पुष्पाणामतिभारो येषु तान्येव अग्राणि येषां तान् वासन्तिकान्  
+वसन्तकालकानिव द्रुमान् दृष्ट्वा भयशङ्किता बभूवुः । वासन्तिकशब्दः  
+आचारक्विबन्तप्रकृतिककर्तृक्विबन्तः । एतेन तद्देशस्य प्रभावातिशयः सूचितः
 </details>
 </details>
 
@@ -301,6 +373,30 @@ they are frightened of Sugreeva.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Informing one another (_prativedya parasparam_) that spring had arrived (_vasantam anuprāptam_), and having lost the purpose of their commissioned time (_naṣṭasaṃdeśakālārthāḥ_), they sank down upon the surface of the earth (_nipetur dharaṇītale_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त इति । वसन्तम् अनुप्राप्तं प्रत्यासन्नम् । तदानीं हि शिरिरः । तथाहि  
+शरत्कालान्ते मार्गशीर्षे मासि सेनां सन्निधाप्य पौषमासमवधिं कृत्वा  
+प्रस्थापितवान् । स पौषो माघश्चातीतः । फाल्गुन एव प्रवृत्त इति । तेन  
+वसन्तः प्रत्यासन्न एव, न प्राप्तः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वसन्तं प्राप्तं वसन्तकालं प्रत्यासन्नम् । तदानीं शिशिरः कथम्? तथा हि शरत्कालान्ते सुग्रीवो मार्गशीर्षे सेनां सन्निपात्य पौषमासमवधिं दत्त्वा सीतान्वेषणार्थमस्मान् प्रस्थापितवान्, स पौषो ऽतीतः, मधुः प्रवृत्त इति, तेन वसन्तः प्रत्यासन्न एव न प्राप्त इति मन्तव्यम् ॥ ४।५३।१८,१९ ॥
+
+स त्विति । सिंहवृषयोरिव स्कन्धौ यस्य स तथा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । ते वानराः अनुप्राप्तं वसन्तं परस्परं प्रतिवेद्य  
+वसन्तचिह्नहेतुकानुमानेन बोधयित्वा नष्टः संदेशकालरूपो ऽर्थो येषां ते  
+व्यतीतावधिमासका इत्यर्थः, वानरा धरणीतले निपेतुः । एतेन तेषां शोकहेतुका  
+भ्रान्तिः सूचिताः । किं च वसन्तं बुद्धावारूढमनुप्राप्तं तं कालात्ययं  
+परस्परं प्रतिवेद्य ते वानराः धरणीतले निपेतुः
 </details>
 </details>
 
@@ -374,6 +470,24 @@ sentence in a modest voice. [4-53-6, 7]
 **6:** Then, having addressed those monkey elders (_kapivṛddhān_) and the remaining forest-dwellers (_śiṣṭāṃś caiva vanaukasaḥ_) with gentle speech (_vācā madhurayā_) and having honored them appropriately (_yathāvad anumānya ca_), [Aṅgada spoke].
 
 **7:** Then that monkey of lion-like and bull-like shoulders (_siṃhavṛṣaskandhaḥ_), with stout and long arms (_pīnāyatabhujaḥ_), the Crown Prince Aṅgada of great wisdom (_mahāprājñaḥ_), spoke these words:
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मिति गम्यते ॥ २-१० ॥ रामानु०—वानरास्तु महात्मानो हस्तरुद्धमुखास्तदा । निमेषान्तर मात्रेण बिलादुत्तारितास्तया । इति पाठः ।  
+त इति । वसन्तम् अनुप्राप्तं प्रत्यासन्नम् । तदानीं हि शिशिरः । तथाहि-शरत्कालान्ते मार्गशीर्षे मासि सेनां सन्निधाप्य पौषमासमवधिं कृत्वा प्रस्थापितवान् । स पौषो माघश्चातीतः । फाल्गुन एव प्रवृत्त इति । तेन वसन्तः प्रत्यासन्न एव, न प्राप्तः ॥ १८-२० ॥ शासनादित्यादि । वयमाश्वयुजे मासीति कालसंख्या व्यवस्थिताः कालसंख्यया नियमिताः । वयम् आश्वयुजे मासि हनुमच्चोदितेन सुग्रीवेण पञ्चदशरात्रसंख्यया नियम्य समाहूताः । ततो मार्गशीर्षे लक्ष्मणचोदितेन तेन तेन दशरात्रसङ्ख्यया समाहूताः । ततः सीतान्वेषणे पौषमासमवधिं कृत्वा  
+वसन्तं प्राप्तं वसन्त काआलं प्रत्यासन्नम् । तदानीं शिशिरः कथम् ? तथाहि-शरत्कालान्ते सुग्रीवो मार्गशीर्षे सेनां सन्निपात्य पौषमासमवधिं दत्त्वा सीतान्वेषणार्थमस्मान् प्रस्थापितवान्, स पौषोऽतीतः, मधुः प्रवृत्त इति, तेन वसन्तः प्रत्यासन्न एव न प्राप्त इति मन्तव्यम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । सिंहवृषस्कन्धः सिंहवृषस्कन्धसदृशस्कन्धविशिष्टः पीनायतभुजः  
+स्थूलदीर्घभुजविशिष्टो महाप्राज्ञः सो ऽङ्गदः शिष्टान् आप्तान् कपिवृद्धान्  
+मधुरया वाचा आभाष्य संबोध्य अनुमान्य सत्कृत्य च अब्रवीत् ।  
+श्लोकद्वयमेकान्वयि ॥ ४।५३।६,७ ॥
+
+तद्वचनाकारमाह शासनादिति । कपिराजस्य शासनात् ये वयं विनिर्गतास्तेषां  
+बिलस्थानामस्माकं मासः पूर्णः किं न बुध्यत
 </details>
 </details>
 
@@ -475,6 +589,42 @@ gentle one, enter your mansion for now..." at 4-26-17.
 
 **9:** In the month of Āśvayuja (_āśvayuje māsi_), bound by a fixed reckoning of time (_kālasaṃkhyāvyavasthitāḥ_), we set forth (_prasthitāḥ_), and that [month] too has passed (_so &#x27;pi cātītaḥ_); what is to be done next after this (_kim ataḥ kāryam uttaram_)?
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शासनादिति । बिलस्थानां बिले परिवर्तमानानाम् अस्माकमवधित्वेन सुग्रीवपरिकल्पितो मासः पूर्णः किं न बुद्ध्यते भवद्भिर्न ज्ञायते किम् ? खेदं त्यक्त्वा पुनरेतद्वनं विचेयम्, भवद्भिरिति शेषः । इदानीं शिशिरर्तुलिङ्गभूतपुष्पदर्शनेन न जानीथ किमिति भावः ।
+
+कालस्यातीतत्वमुपपादयन्नाह-वयमिति । वयमाश्वयुजे मासि हनुमच्चोदितेन सुग्रीवेण त्रिपञ्चरात्रसङ्ख्यया नियम्य समाहूताः । ततो मार्गशीर्षे
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शासनादित्यादि । वयमाश्वयुजे मासीति कालसङ्ख्याव्यवस्थिताः कालसङ्ख्यया  
+नियमिताः । वयम् आश्वयुजे मासि हनुमच्चोदितेन सुग्रीवेण  
+पञ्चदशरात्रसङ्ख्यया नियम्य समाहूताः । ततो मार्गशीर्षे लक्ष्मणचोदितेन तेन  
+दशरात्रसङ्ख्यया समाहूताः । ततः सीतान्वेषणे पौषमासमवधिं कृत्वा तेन  
+प्रेषिताः । एवमाश्वयुजमासमारभ्य कालसङ्ख्याव्यवस्थितानामस्माकं  
+कालविस्मरणं न युक्तमित्यर्थः । अन्ये तु आश्वयुजे मासि  
+दशम्यामुत्थितायामितिवत्सामीपिकाधिकरणविवक्षया सप्तमी । तेन "कार्तीके  
+समनुप्राप्ते त्वं रावणवधथे यत" इत्युक्तकालातिक्रमणप्रयुक्तरामकोपदर्शनात्  
+कार्त्तिकान्तो विवक्षितः । सो ऽपि चातीतः स मार्गणावधिभूतमार्गशीर्षमासः ।  
+अपिचेत्याभ्यां पदाभ्यां तदनन्तरभूतौ पौषमाघौ समुच्चीयेते । अतश्च फाल्गुन  
+एव प्राप्त इति भाव इत्याहुः । अत उत्तरं किं कार्यम् ॥ ४।५३।२१,२२ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शासनादिति । बिलस्थानाम् बिले परिवर्तमानानाम् अस्माकमवधित्वेन सुग्रीवपरिकल्पितमासः पूर्णः किं न बुद्ध्यते भवद्भिर्न ज्ञायते किम्? खेदं त्यक्त्वा पुनरेतद्वनं विचेयम्, भवद्भिरिति शेषः । इदानीं शिशिरर्तुलिङ्गभूतपुष्पदर्शनेन न जानीथ किमिति भावः
+
+कालस्यातीतत्वमुपपादयन्नाह वयमिति । वयमाश्वयुजे मासि हनुमच्चोदितेन सुग्रीवेण त्रिपञ्चरात्रसङ्ख्यया नियम्य समाहूताः । ततो मार्गशीर्षे लक्ष्मणचोदितेन तेन दशरात्रसङ्ख्यया समाहूताः । ततः सीतान्वेषणे पौषमासमवधिं दत्त्वा तेन प्रेषिताः । एवमाश्वयुजमासमारभ्य कालसङ्ख्यया व्यवस्थितानामस्माकं कालविस्मरणं न युक्तमित्यर्थः । यद्वा आश्वयुजे मासि दशम्यामुत्थितायामितिवत्सामीप्याधिकरणविवक्षया सप्तमी, तेन कार्तिकमास उच्यते "कार्त्तिके समनुप्राप्ते त्वं रावणवधे यत । एष नस्समयस्सौम्य प्रविश त्वं स्वमालयम्" इत्युक्तकालातिक्रमप्रयुक्तरामकोपदर्शनात् कार्तिकान्तो विवक्षितः । "प्रस्थिताः सो ऽपि चातीतः किमतः कार्यमुत्तरम् ।" इत्यत्र अपिचेत्यनेन मार्गणावधिभूतमार्गशीर्षानन्तरमासस्समुच्चीयते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वयमिति । आश्वयुजे आश्विने मासि कालसंख्याव्यवस्थिताः कालसंख्यायां  
+संस्थापिताः वयं प्रस्थिताः सः नियमितकालः अतीतः अतः उत्तरमस्माभिः किं  
+कार्यम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -529,6 +679,38 @@ all well-disposed in the well-being of your king, and you are the contrivers of 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 You have won confidence (_pratyayaṃ prāptāḥ_), are skilled in the paths of statecraft (_nītimārgaviśāradāḥ_), devoted to the welfare of your master (_hiteṣv abhiratā bhartuḥ_), and appointed to all undertakings (_nisṛṣṭāḥ sarvakarmasu_);
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वासान्तिकान् वसन्तफलिनश्चूतादीन् । ये वसन्ते फलन्ति ते शिशिरे पुष्पयन्ति । भयशङ्किताः सुग्रीवाद्वयविषयशङ्कावन्तः ।  
+ये वसन्ते फलन्ति ते शिशिरादौ पुष्पयन्ति हि ।  
+प्रत्ययं विश्वासम् । नीतिमार्गे विशारदाः प्रगल्भाः । निसृष्टाः दक्षा इति यावत् ॥ २३-२५ ॥ तस्मिन्निति । प्रायाय अन्तगमनाय उपवेशनं शयनं प्रायोपवेशनम् ।  
+भवन्त इति । प्रत्ययं विश्वासं प्राप्ताः ॥ २३-२७ ॥ स०-सर्वकर्मसु कर्तव्यत्वेनोपस्थितेषु प्रत्ययं प्रभुविश्वासम् यस्मै हितेषु अभिरताः तस्माद्भर्तुर्निसृष्टा इति यत्तच्छब्दाध्याहारेण योजनायां "चतुर्थी तदर्थार्थबलिहितसुखरक्षितैः" इत्यनुकूलितं भवति । यद्वा हनुमदितरेषां हिताभिरतेरभावमावेदयति । भर्तुरिति षष्ठी ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रत्ययं विश्वासम् । नीतिमार्गे विशारदाः प्रगल्भाः । निसृष्टाः दक्षा इति  
+यावत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भवन्त इति । प्रत्ययं विश्वासं प्राप्ताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्गयन्तरेणाह भवन्त इति । प्रत्ययं राजविश्वासं प्राप्ताः  
+नीतिमार्गविशारदाः अत एव सर्वकर्मसु निसृष्टाः यथाकालं नियोजिताः अत एव  
+कर्मसु क्रियासु अप्रतिमाः अनुपमाः अत एव दिक्षु विश्रुतपौरुषाः अत एव  
+भर्तुः हितेषु अभिरताः अत एव पिङ्गाक्षप्रतिचोदिताः सुग्रीवप्रेरिताः  
+भवन्तः मां पुरस्कृत्य निर्गताः । श्लोकद्वयमेकान्वयि ॥ ४।५३।१०,११ ॥
+
+इदानीमिति । इदानीं संयोजितकाले अकृतार्थानाम् अकृतराजप्रयोजनानामस्माकं  
+कर्तव्यं सुग्रीवोक्तमिति शेषः । तत्र हेतुः हरिराजस्य सुग्रीवस्य  
+संदेशमुपदिष्टमकृत्वा कः सुखी भवेत् न को ऽपीत्यर्थः, अत्र संशयो न
 </details>
 </details>
 
@@ -664,6 +846,12 @@ monkeys to voluntarily undertake fasting unto death. [4-53-13]
 
 “Now that this time-limit appointed by Sugrīva himself (_sugrīveṇa kṛte svayam_) has passed (_asminn atīte kāle tu_), fasting unto death (_prāyopaveśanam_) is fitting for all of us forest-dwellers.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु तत्करणे सामर्थ्यं नास्तीत्यत आह-- अस्मिन्निति । सुग्रीवेण कृते  
+नियमिते अस्मिन्काले अतीते सति प्रायोपवेशनं मरणाय अनशनं वनौकसां युक्तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -717,6 +905,13 @@ of us as we will be as good as transgressors if we were to return. [4-53-14]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Fierce by nature (_tīkṣṇaḥ prakṛtyā_) is Sugrīva, and now established in sovereign authority (_svāmibhāve vyavasthitaḥ_), he will not pardon (_na kṣamiṣyati_) us all if we return after committing an offense (_aparādhakṛto gatān_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदभावे न निर्वाह इत्याह-- तीक्ष्ण इति । स्वामिभावे राजधर्मे व्यवस्थितः  
+प्रकृत्या तीक्ष्णः सुग्रीवः अपराधकृतः गतान्संप्राप्तान् अस्मान् न  
+क्षमिष्यति
 </details>
 </details>
 
@@ -776,6 +971,18 @@ it is pertinent to enter upon fasting unto, leaving off our sons, wives, riches 
 
 And in the absence of tidings of Sītā (_apravṛttau ca sītāyāḥ_), he will surely perpetrate a dark deed [our execution] (_pāpam eva kariṣyati_); therefore it is fitting for us right here today to enter upon a fast unto death (_gantuṃ prāyopaveśanam_),
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अप्रवृत्तौ वार्ताभावे । पापं वधम् । प्रायोपविशनम् अनशनदीक्षा । "प्रायश्चानशने मृत्याम्" इति कोशः । प्रायोपविशनमिति गुणाभाव आर्षः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अप्रवृत्ताविति । सीतायाः अप्रवृत्तौ प्रवृत्यलाभे सति सुग्रीवः पापं वधं  
+करिष्यत्येव । तस्मात् इह अस्मिन् स्थाने पुत्रादिंस्त्यक्त्वा तदास्थां  
+संत्यज्य प्रायोपवेशनं गन्तुम् अद्यैव क्षमं युक्तम् । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -828,6 +1035,30 @@ this place is justifiable for all us. [4-53-16b, c]
 
 having renounced our sons, wives, wealth, and homes (_tyaktvā putrāṃś ca dārāṃś ca dhanāni ca gṛhāṇi ca_). Surely the king will slay (_dhruvaṃ no hiṃsate rājā_) us all if we return from here (_sarvān pratigatān itaḥ_);
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तेन प्रेषिताः । एवमाश्वयुजमासमारभ्य कालसङ्कुचान्यवस्थितानामस्माकं कालविस्मरणं न युक्तमित्यर्थः । अन्ये तु-आश्वयुजे मासि दशम्यामुत्थितताया मितिवत्सामीपिकाधिकरणविवक्षया सप्तमी । तेन "कार्त्तिके समनुप्राप्ते त्वं रावणवधे यत" इत्युक्तकालातिक्रमणप्रयुक्तरामकोपदर्शनात् कार्त्तिकान्तो विवक्षितः । सोऽपि चातीतः स मार्गणावधिभूतमार्गशीर्षमासः । अपिचेत्याभ्यां पदाभ्यां तदनन्तरभूतौ पौषमाघौ समुच्चीयेते । अतश्च फाल्गुन एव प्राप्त इति भाव इत्याहुः । अत उत्तरं किं कार्यम् ।  
+लक्ष्मणचोदितेन तेन दशरात्रसङ्कुचया समाहूताः । ततः सीतान्वेषणे पौषमास मवधिं दत्त्वा तेन प्रेषिताः । एवमाश्वयुजमासमारभ्य कालसङ्कुचया व्यवस्थितानामस्माकं कालविस्मरणं न युक्तमित्यर्थः । यद्वा आश्वयुजे मासि दशम्यामुत्थितायामितिवत्सामीप्याधिकरणविवक्षया सप्तमी, तेन कार्त्तिकमास उच्यते "कार्त्तिकें समनुप्राप्ते त्वं रावणवधे यत । एष नस्समयस्सौम्य प्रविश त्वं स्वमालयम" इत्युक्तकालातिक्रमप्रयुक्तरामकोपदर्शनात् कार्त्तिकान्तो विवक्षितः । "प्रस्थिताः सोऽपि चातीतः किमतः कार्यमुत्तरम् । " इत्यत्र अपिचेत्यनेन मार्गणावधिभूतमार्गशीर्षानन्तरमासस्समुच्चीयते ।
+
+तत्रैव वधो भवत्वित्यत आह-वधेनेति । वधादित्यर्थः । अप्रतिरूपेण अनहेणेत्यर्थः ।
+
+रामानु०-ध्रुवं नो हिंसिता राजा सर्वान् प्रतिगतानितः । वधेनाप्रतिरूपेण श्रेयान्मृत्युरिहैव नः । इति पाठः ।  
+त्वां यौवराज्ये कृतवान् सुग्रीवः कथं हिंस्यादित्यत्राह-न चाहमिति ।  
+पुत्रप्रीत्या त्वां युवराजं कृतवान् सुग्रीवः कथं हनिष्यतीत्याशङ्कयाह-न चाह मिति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत्रैव वधो भवत्वित्यत आह वधेनेति । वधादित्यर्थः । अप्रतिरूपेण अनर्हेणेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ध्रुवमिति । इतः गतान् नो ऽस्मान् राजा सुग्रीवो ध्रुवं हिंसते हिनस्ति  
+हनिष्यति अतः अप्रतिरूपेण अपराधाभावादसदृशेन वधेन असदृशवधात् इह मृत्युरेव  
+श्रेयान्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -879,6 +1110,14 @@ I am.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 better is death for us right here (_śreyān mṛtyur ihaiva naḥ_) than an ignominious execution (_vadhenāpratirūpeṇa_)! Nor was I consecrated (_na cāhaṃ abhiṣecitaḥ_) to the office of Crown Prince (_yauvarājyena_) by Sugrīva.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु "विषवृक्षो ऽपि संवर्ध्य स्वयं छेत्तुमसांप्रतम्" इति न्यायेन  
+युवराजत्वेनाभिषेचितं त्वां सुग्रीवः कथं हनिष्यतीत्यत आह-- नेति ।  
+यौवराज्येन युवराजत्वेन सुग्रीवेणाहं नाभिषेचितः किं तु रामेणाभिषिक्तो  
+ऽस्मि
 </details>
 </details>
 
@@ -934,6 +1173,13 @@ me transgressing his directive will decisively wish to liquidate me by a tyranno
 
 “I was consecrated by the lord of men (_narendreṇābhiṣikto &#x27;smi_), Rāma of unwearied deeds (_rāmeṇākliṣṭakarmaṇā_)! Harboring enmity toward me from of old (_pūrvaṃ baddhavairo mām_), that king [Sugrīva], upon beholding this transgression (_dṛṣṭvā vyatikramam_),
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्ववदस्यावश्यकत्वमाह-- स इति । पूर्वं बद्धवैरः वालिवैरद्वारा बद्धः  
+संपादितः वैरो येन स राजा सुग्रीवः व्यतिक्रमम् अतीतकालं मां दृष्ट्वा  
+कृतनिश्चयो वधविषयकनिश्चयवान् सन् तीक्ष्णेन दण्डेन घातयिष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -987,6 +1233,19 @@ c]
 
 resolutely determined (_kṛtaniścayaḥ_), will have me put to death with severe punishment (_ghātayiṣyati daṇḍena tīkṣṇena_). What avails it that my friends should behold my ruin (_kiṃ me suhṛdbhir vyasanaṃ paśyadbhiḥ_) at the close of my life (_jīvitāntare_)? Right here on the sacred shore of the ocean (_puṇye sāgararodhasi_) I shall sit in a fast unto death (_prāyam āsiṣye_)!”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मे जीवितान्तरे जीवितावधौ । व्यसनं पश्यद्भिः सुहृद्भिः किम् ? सुहृदो मद्व्यसनप्रदर्शनेन क्लेशायित्वा मम किं प्रयोजन अप्रवृत्तौ वार्ताआभावे । पापं वधम् । प्रायोपविशनम् अनशनदीक्षा । "प्रायश्चान शने मृत्याम्" इति कोशः । प्रायोपविशनमिति गुणाभाव आर्षः ।  
+बन्धुषु विद्यमानेषु प्रायोपवेशनं न युक्तमित्यत आह-किं म इति । मे जीवितान्तरे जीवितावधौ व्यसनं पश्यद्भिः सुहृद्भिः किम् ? सुहृदो मद्व्यसन प्रदर्शनेनक्लेशयित्वा मम किं प्रयोजनमित्यर्थः ॥ ३२-३८ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+किमिति । जीवितान्तरे जीवनावधिमध्ये मे व्यसनं राजहस्तात् मरणं पश्यद्भिः  
+किं कर्तव्यमिति शेषः, न किमपीत्यर्थः । एतेन मत्सुहृदामप्यधिकः खेदो  
+भविष्यतीति सुचितम् । अतः इह अस्मिन् पुण्ये सागररोधसि प्रायमासिष्ये
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1037,6 +1296,12 @@ spoke these words. [4-53-20]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing this spoken by the prince, the Crown Prince (_kumāreṇa yuvarājena_), all those foremost monkeys spoke piteous words (_karuṇaṃ vākyam abruvan_):
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतदिति । कुमारेणाङ्गदेन एतत् भाषितं श्रुत्वा वानरश्रेष्ठाः करुणं  
+वाक्यमब्रुवन्
 </details>
 </details>
 
@@ -1107,6 +1372,41 @@ our assignment, and with a thinking to satisfy Rama Sugreeva wishes to liquidate
 **21:** “Sugrīva is fierce by nature (_tīkṣṇaḥ prakṛtyā_), and Rāghava is passionately devoted to his beloved (_priyāraktaś ca rāghavaḥ_); beholding us with our task unaccomplished (_akṛtakāryān_) now that the appointed time has passed (_tasmiṃś ca samaye gate_),
 
 **22:** and seeing us returned while Vaidehī remains unseen (_adṛṣṭāyāṃ ca vaidehyām_), out of a desire to do what is dear to Rāghava (_rāghavapriyakāmāya_), he will slay [us] without doubt (_ghātayiṣyaty asaṃśayam_)!
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पुत्रप्रीत्या त्वां युवराजं कृतवान् सुग्रीवः कथं हनिष्यतीत्याशङ्क्याह न चाहमिति ॥ ४।५३।३०,३१ ॥
+
+बन्धुषु विद्यमानेषु प्रायोपवेशनं न युक्तमित्यत आह किं म इति । मे जीवितान्तरे जीवितावधौ व्यसनं पश्यद्भिः सुहृद्भिः किम्? सुहृदो मद्व्यसनप्रदर्शनेन क्लेशयित्वा मम किं प्रयोजनमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वाक्याकारमाह तीक्ष्ण इति । राघवः प्रियारक्तः प्रियाविषयकात्यनुरागवान्  
+सुग्रीवाचरितवधवारणानर्ह इति तात्पर्यम् । अतः तस्मिन् संकेतिते समये गते  
+सति अकृतकार्यान् अस्मान् समीक्ष्य अनुमानेन निश्चित्य वैदेह्याम्  
+अदृष्टायां सत्यां समागतान् राघवप्रियकामाय प्रकृत्या तीक्ष्णः सुग्रीवः  
+घातयिष्यति । अर्धचतुष्टमेकान्वयि ॥ ४।५३।२१,२२ ॥
+
+नेति । अपराद्धानाम् अबुद्धिपूर्वमपि जातापराधानां स्वामिपार्श्वतः  
+स्वामिपार्श्वे गमनं न क्षमम् अतः समागताः सुग्रीवस्य प्रधानभूताः सेवका  
+इति शेषः । वयं सीतामन्विष्य प्रवृत्तिं वृत्तान्तमुपलभ्य च वीरं सुग्रीवं  
+गच्छामः नो चेद्वृत्तान्तज्ञानाभावे इहैव देहं त्यक्त्वेति शेषः । यमक्षयं  
+यमगृहं गच्छाम गच्छेम । अर्धचतुष्टमेकान्वयि ॥ ४।५३।२३,२४ ॥
+
+प्लवङ्गमानामिति । भयार्दितानां प्लवङ्गमानां वचः श्रुत्वा यदि वो रोचते  
+तर्हि मायाविहितमिदं बिलं प्रविश्य सर्वे वयं वसाम इह बिले पुरन्दरादिभ्यो  
+नो भयं न अतो विषादेन अलं न कर्तव्यमित्यर्थः । इदं वचस्तारो बभाषे ।  
+अर्धचतुष्टयमेकान्वयि ॥ ४।५३।२५,२६ ॥
+
+श्रुत्वेति । अङ्गदस्य अपिना तारस्य अनुकूलमविरोधं वचः श्रुत्वा  
+प्रतीतास्तद्वचने जातविश्वासाः सर्वे हरयः यथा वयं न हन्येम तथा विधानं  
+कृत्यमसक्तं प्राणापहारके आसक्तिरहितं यथा भवति तथा अद्यैव नो  
+ऽस्माभिर्विधीयतामित्यर्थः
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ किष्किन्धाकाण्डे  
+त्रिपञ्चाशः सर्गः
 </details>
 </details>
 
@@ -1224,6 +1524,11 @@ among themselves. [4-53-24]
 
 Either having beheld Sītā right here (_ihaiva sītām anvīkṣya_) or having obtained tidings [of her] (_pravṛttim upalabhya vā_), [we shall go to that hero]; if we do not go [thus] to that hero, we shall depart to the abode of Yama (_gamiṣyāmo yamakṣayam_)!”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अप्रवृत्तौ अवार्तायाम् । प्रायोपविशनमिति गुणाभाव आर्षः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1283,6 +1588,16 @@ is your desperation, if you all are interested let us enter that cave again wher
 
 Hearing the words of the leapers afflicted with fear (_plavaṅgamānāṃ tu bhayārditānām_), Tāra spoke this: “Enough of despondency (_alaṃ viṣādena_)! Having entered the cavern (_bilaṃ praviśya_), let us all dwell [there], if it pleases you (_yadi rocate vaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमत्किष्किन्धाकाण्डे  
+त्रिपञ्चाशः सर्गः ॥ ५३ ॥
+
+श्रुत्वेति । अङ्गदस्याप्यनुकूलं तारस्य वचनं श्रुत्वेत्यन्वयः । विधानं  
+कार्यम् । कर्मणि ल्युट् । असक्तम् अविलम्बम् । अस्मिन् सर्गे  
+सार्धैकोनचत्वारिंशच्छ्लोकाः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1334,6 +1649,12 @@ monkeys." So said Lt. Tara to all. [4-53-26]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 For this [cavern], fashioned by illusion (_māyāvihitam_), is exceedingly inaccessible (_sudurgamam_) and abounds in blossoms, water, food, and drink (_prabhūtapuṣpodakabhojyapeyam_); here we have no fear at all from Purandara [Indra], nor from Rāghava, nor even from the king of monkeys!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने त्रिपञ्चाशः सर्गः ॥ ५३ ॥
 </details>
 </details>
 
@@ -1401,6 +1722,11 @@ make it happen now only." So said all the monkeys to Angada. [4-53-27]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing the speech that was agreeable to Aṅgada as well (_śrutvāṅgadasyāpi vaco &#x27;nukūlam_), all the monkeys, convinced (_pratītāḥ_), spoke: “Let such a measure be enacted for us without delay right today (_asaktam adyaiva vidhīyatāṃ naḥ_), whereby we may not be slain (_yathā na hanyema_)!”
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+श्रुत्वा ऽङ्गदस्यापि वचो ऽनुकूलम् अङ्गदस्याप्यनुकूलं तारस्य वचनं श्रुत्वेत्यर्थः । प्रतीता हृष्टाः सन्तः । असक्तमविलम्बम्
 </details>
 </details>
 

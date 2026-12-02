@@ -62,6 +62,11 @@ Surrounded by Sugrīva and the grieving Vānara chiefs, Rāma awakens from his s
 
 [Around] the two sons of Daśaratha (_daśarathātmajau_), who were bound by the dreadful bondage of arrows (_ghoreṇa śarabandhena_), hissing like two serpents (_nāgau_), and lying drenched in blood (_rudhirokṣitau_),
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ रामप्रबोधनमेकोनपञ्चाशे – घोरेणेत्यादिश्लोकद्वयमेकान्वयम् ॥ नागौ यथा नागाविव निश्वसन्तावित्यन्वयः । शोकपरिप्लुताः शोकपूर्णाः ॥ १-२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -71,6 +76,12 @@ Surrounded by Sugrīva and the grieving Vānara chiefs, Rāma awakens from his s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ranged round the spot where Ráma fell 
+Each Vánar chief stood sentinel.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -124,6 +135,12 @@ all those foremost of Vānaras (_vānaraśreṣṭhāḥ_), of mighty strength t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+At length the mighty hero broke 
+The trance that held him, and awoke.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतस्मिन्नन्तरे रामः प्रत्यबुध्यत वीर्यवान् ।  
@@ -169,6 +186,16 @@ awoke from his swwon, despite the shafts that held him captive.
 
 In the meantime (_etasminn antare_), the valorous Rāma regained consciousness (_pratyabudhyata_), even though bound fast (_saṃdānitaḥ_) by arrows, owing to the firmness of his frame (_sthiratvāt_) and his endowment with vital strength (_sattvayogāt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्थिरत्वादतिदृढगात्रत्वात्, सत्त्वयोगान्महाबलयुक्तत्वात्, संदानितोऽपि बद्धोऽपि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्थिरत्वात् धीरत्वात् । सत्त्वयोगात् बलयोगात् । संदानितोपि बद्धोपि । बद्धे संदानितं मूतं इत्यमरः ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -178,6 +205,12 @@ In the meantime (_etasminn antare_), the valorous Rāma regained consciousness (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He saw his senseless brother, dyed 
+With blood from head to foot, and cried:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -225,6 +258,16 @@ his features changed, Rama full of grief lamented thus:
 
 Then, beholding his brother covered with blood (_sarudhiram_), slumped down (_niṣaṇṇam_), deeply pierced (_gāḍham arpitam_), and of piteous countenance (_dīnavadanam_), he lamented in anguish (_paryadevayad āturaḥ_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गाढमर्पितं शरैर्गाढबद्धम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अर्पितं शरैरिति शेषः ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -234,6 +277,15 @@ Then, beholding his brother covered with blood (_sarudhiram_), slumped down (_ni
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'What have I now to do with life 
+Or rescue of my prisoned wife,
+
+When thus before my weeping eyes, 
+Slain in the fight, my brother lies?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -288,6 +340,15 @@ now lying, before my eyes, has been struck down in teh fight?"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+A queen like Sítá I may find 
+Among the best of womankind,
+
+But never such a brother, tried 
+In war, my guardian, friend, and guide.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शक्या सीतासमा नारी मर्त्यलोके विचिन्वता ।  
@@ -332,6 +393,11 @@ Lakshmana!"
 
 A woman equal to Sītā (_sītāsamā nārī_) might be found [by me] searching (_vicinvatā_) in the mortal world (_martyaloke_), [but] never a brother equal to Lakṣmaṇa (_lakṣmaṇasamo bhrātā_), a comrade (_sacivaḥ_) steadfast in the perils of war (_sāmparāyikaḥ_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किं त्वित्यादिश्लोकद्वयम् ॥ विचिन्वता मयेति शेषः । सचिवः सहायः । साम्परायिकः युद्धे साधुः । युद्धाययोः सम्परायः इत्यमरः ॥ ५-६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -349,6 +415,12 @@ Dreading how he could ever face Kausalyā, Bharata, or grieving Sumitrā if he r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+If he be dead, the brave and true, 
+I will not live but perish too.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -392,6 +464,11 @@ will yield up my life-breaths while the monkeys stand looking on."
 
 I shall cast away my vital breaths (_parityakṣyāmy ahaṃ prāṇān_) before the very eyes of the Vānaras (_vānarāṇāṃ tu paśyatām_), if the increaser of Sumitrā’s joy (_sumitrānandavardhanaḥ_) has met with dissolution into the five elements (_pañcatvam āpannaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पञ्चत्वं मृतिम् ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -403,6 +480,21 @@ I shall cast away my vital breaths (_parityakṣyāmy ahaṃ prāṇān_) before
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+How, reft of Lakshman, shall I meet 
+My mother, and Kaikeyí greet?
+
+Mv brother's eager question brook, 
+And fond Sumitrá's longing look?
+
+What shall I say, o'erwhelmed with shame 
+To cheer the miserable dame?
+
+How, when she hears her son is dead, 
+Will her sad heart be comforted?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -472,6 +564,11 @@ son, if I return to Ayodhya without lakshmana?"
 
 **9:** How shall I console (_katham āśvāsayiṣyāmi_) her when she is bereft of her child (_vivatsām_), trembling (_vepamānām_), and quivering like an osprey (_kurarīm iva_), if I return without him (_taṃ vinā_)?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किं न्वित्यादिश्लोकद्वयमेकान्वयं । अहं तं लक्ष्मणं विना अयोध्यां यदा यास्यामि तदा कौसल्यां कैकयीं च किं वक्ष्यामि । सुमित्रां कथमा- श्वासयिष्यामि ॥ ८-९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -524,6 +621,16 @@ Lakshmana, who followed to the forest along with me?"
 
 How shall I say to Śatrughna and to illustrious Bharata (_bharataṃ ca yaśasvinam_): ‘He went to the forest with me (_mayā saha vanaṃ yātaḥ_), [yet] I have come back without him (_vinā tenāham āgataḥ_)?’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यो मया सह वनं गतस्तेन लक्ष्मणेन विना गतोऽहं किं वक्ष्यामि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कथमित्यर्धम् ॥ यशस्विनमित्यनेन तद्यशो मया न लब्धमिति खिद्यति ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -533,6 +640,12 @@ How shall I say to Śatrughna and to illustrious Bharata (_bharataṃ ca yaśasv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ah me, for longer life unfit 
+This mortal body will I quit;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -579,6 +692,13 @@ here itself. I do not wish to continue living."
 
 I shall not be able to bear (_na śakṣyāmi soḍhum_) the reproach (_upālambham_) [uttered] by Mother Sumitrā (_ambāsumitrayā_); right here (_ihaiva_) I shall abandon my body, for I cannot bear to live (_nahi jīvitum utsahe_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यो मया सह वनं यातः तेन विनाऽयोध्यां गतोहं सुमित्रया कृतमुपालम्भं उक्तप्रकारं सोढुं कथं शक्ष्यामि ॥ ११ ॥
+
+इहैवेत्यर्थम् ॥ १२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -588,6 +708,23 @@ I shall not be able to bear (_na śakṣyāmi soḍhum_) the reproach (_upālamb
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For Lakshman slaughtered for my sake, 
+From sleep of death will never wake.
+
+Ah when I sank oppressed with care, 
+Thy gentle voice could soothe despair.
+
+And art thou, O my brother, killed? Is that dear voice for ever stilled?
+
+Cold are those lips, my brother, whence 
+Came never word to breed offence?
+
+Ah stretched upon the gory plain 
+My brother lies untimely slain;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -634,6 +771,11 @@ Lakshmana has fallen and lies indeed on a bed of arrows as on who has yielded up
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Fie upon me (_dhiṅ mām_), a doer of evil deeds (_duṣkṛtakarmāṇam_) and ignoble (_anāryam_), on whose account (_yatkṛte_) this Lakṣmaṇa lies fallen upon a couch of arrows (_śaratalpe_) like one bereft of life (_gatāsuvat_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दुष्कृतकर्माणं । लक्ष्मणवनानयनमेव दुष्कृतं कर्म ॥ १३ ॥
 </details>
 </details>
 
@@ -699,6 +841,24 @@ having lost your life now are not able to allay my sufferings with your words."
 
 You always console me (_mām āśvāsayasi_) whenever I am deeply dejected (_suviṣaṇṇam_), O Lakṣmaṇa; [yet] today, as though bereft of vital breath (_gatāsuḥ_), you are unable to speak (_abhibhāṣitum_) to me in my affliction (_mām ārtam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गतासुर्गतासुरिव ।
+
+सुखावहस्वभावत्वान्मन्मनःप्रविष्टासि । हृदयंगमासीत्यर्थः । अत एतत्सर्वं स्वस्वामिनो रावणस्य विरुद्धमपि मया तवोक्तमिति भावः ।  
+२९ ॥ तादृशं दर्शनं जीवनसूचकमनयोः सैनिकानां चाकारं दृष्ट्वा मया तवानयोर्जीवनमुदीरितं निवेदितम् । दृश्यत इति दर्शनः । कर्मणि ल्युट् । ऽराजभोजनाः शालयःऽ इतिवत् ।  
+३० ॥ ऽलक्ष्मीर्नैव वियुज्यतेऽ इति पाठेऽपि न मुञ्चतीत्येवार्थः ।  
+३२ ॥ रामलक्ष्मणयोरर्थे शोकं त्यज । एवं प्रसन्नमुखाभ्यामजीवितुं जीवनराहित्येनावस्थातुमशक्यम् । अतो जीवतीति निश्चिन्विति शेषः ।  
+३७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डेऽष्टचत्वारिंशः सर्गः ।  
+४८ ॥ घोरेणेति ।  
+५ ॥ सचिवः सहायः । सांपरायिको युद्धे साधुः । युद्धार्ह इति यावत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स त्वमित्यन्वयः ॥ १४-१५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -708,6 +868,12 @@ You always console me (_mām āśvāsayasi_) whenever I am deeply dejected (_suv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Numbed is the mighty arm that slew 
+The leaders of the giant crew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -762,6 +928,14 @@ You by whom (_yena_) so many Rākṣasas were struck down in battle today upon t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Transfixed with shafts, with blood-streams red. Thou liest on thy lowly bed:
+
+So sinks to rest, his journey done, 
+Mid arrowy rays the crimson sun.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शयानः शरतल्पेऽस्मिन् सशोणितपरिस्रुतः ।  
@@ -806,6 +980,16 @@ behind; astam= the horizon.
 
 Lying upon this couch of arrows (_śaratalpe_), streaming with blood (_saśoṇitaparisrutaḥ_) and bristling with shafts (_śarabhūtaḥ_), you shine (_bhāsi_) like the sun sinking toward its setting-mountain (_bhāskaro &#x27;stam iva vrajan_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शरभूतः शरैर्व्याप्तशरीरत्वाच्छररूपं प्राप्तः । अस्तं व्रजन्भास्कर इव तत्तद्रन्ध्रनिःसरद्रुधिरव्यातशराः किरणस्थानीयाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शयान इति । अयमिति शेषः । अत्र शरतल्पस्थानीयोस्तगिरिः । शरस्थाने किरणाः । शोणितस्थाने रक्तवर्णत्वम् ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -815,6 +999,12 @@ Lying upon this couch of arrows (_śaratalpe_), streaming with blood (_saśoṇi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thou, when from home and sire I fled, 
+The wood's wild ways with me wouldst tread:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -858,6 +1048,16 @@ now. Eventhough you not speaking, your agony is disclosed by the redness of your
 
 Because your vital spots are pierced by arrows (_bāṇābhihatamarmatvāt_), you cannot speak here; yet even as you utter no word (_abruvataḥ_), your anguish (_rujā_) is revealed by the redness of your eyes (_dṛṣṭirāgeṇa sūcyate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अब्रुवतोऽपि यस्य रुजा व्यथा दृष्ट्या रागेणान्यथा मुखशोभया च सूच्यते । दृष्टीयनेन दर्शनशक्तिमत्त्वं सूच्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रुजा व्यथा । दृष्टिरागेण वीक्षणप्रेम्णा ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -867,6 +1067,12 @@ Because your vital spots are pierced by arrows (_bāṇābhihatamarmatvāt_), yo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now close to thine my steps shall be, 
+For I in death will follow thee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -909,6 +1115,16 @@ me when I retired to the forest."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Just as (_yathaiva_) he of great splendor followed me (_mām anuyātaḥ_) when I went to the forest, even so (_tathaiva_) shall I too follow him (_aham apy anuyāsyāmi_) to the abode of Yama (_yamakṣayam_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यमक्षयं यमगृहं यास्यामीत्यन्वयः । यथायं मात्रादिषु स्नेहपर्यालोच्यैव मामनुगतस्तथाहमपि तत्स्नेहं त्यक्त्वानुयास्यामीति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तथैव तेन प्रकारेण । मात्रादिस्नेहमविचार्येत्यर्थः । यमक्षयमित्यत्रापि यान्तमित्यनुषज्यते ॥ १८-१९ ॥
 </details>
 </details>
 
@@ -961,6 +1177,11 @@ to which my misdeeds have brought him, wretched that I am!"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 He who ever cherished his kinsfolk (_iṣṭabandhujanaḥ_) and was ever devoted to me (_māṃ ca nityam anuvrataḥ_) has today been reduced to this plight (_imām avasthām_) through the ill-judged counsels (_durnayaiḥ_) of me, an ignoble wretch (_mamānāryasya_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इष्टो बन्धुजनो यस्य सः ।
 </details>
 </details>
 
@@ -1022,6 +1243,16 @@ Lakshmana, even if he is deeply provoked."
 
 Even when the heroic Lakṣmaṇa was deeply angered (_suruṣṭenāpi_), I do not recall (_na saṃsmare_) anything harsh (_paruṣam_) or displeasing (_vipriyam_) ever having been made to reach my ears (_śrāvitam_) by him.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विप्रियमहितं कदाचन श्रावितं त्विति न संस्मरे । न स्मरामीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विप्रियं अहितं । सुरुष्टेनापि लक्ष्मणेन श्रावितं विप्रियं परुषं वाक्यं न स्मरामीत्यर्थः ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1077,6 +1308,16 @@ kartavirya himself in the science of archery."
 
 Lakṣmaṇa, who loosed (_visasarja_) five hundred arrows (_pañcabāṇaśatāni_) in a single burst (_ekavegena_), surpassed even Kārtavīrya (_tasmāt kārtavīryāc ca adhikaḥ_) in the science of bow and missile (_iṣvastreṣu_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+य एकवेगेन पञ्चबाणशतानि विससर्ज कार्तवीर्यस्तस्मात्कार्तवीर्यात्सहस्रबाहोर्यं द्विबाहुरेक्रेन वेगेन तावतो बाणान्विसृजन्नधिक इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यः कार्तवीर्यः सहस्रबाहुः एकेन वेगेन एकप्रयत्नेन । यावता कालेन पञ्चबाणशतानि विससर्ज प्रायुङ्क । द्विभुजोप्ययं लक्ष्मणः तावतैव कालेन तावतो बाणान् विसृजन् । इष्वस्त्रेषु विषये तस्मात्कार्तवीर्यादधिक इत्यर्थः ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1086,6 +1327,12 @@ Lakṣmaṇa, who loosed (_visasarja_) five hundred arrows (_pañcabāṇaśatā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Vibhíshan now will curse my name, 
+And Ráma as a braggart blame.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1133,6 +1380,11 @@ weapons the mighty Indra the Lord of celestials, is lying slain on the ground."
 
 He who with his missiles (_astraiḥ_) could strike down the missiles (_astrāṇi_) even of great-souled Indra (_śakrasyāpi_)—that very hero, worthy of a costly couch (_mahārhaśayanocitaḥ_), lies struck down upon the bare ground (_urvyām_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हन्यात् हन्तुं शक्तः । शकि लिङ् ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1142,6 +1394,12 @@ He who with his missiles (_astraiḥ_) could strike down the missiles (_astrā�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who promised--but his word is vain-- 
+That he in Lanká's isle should reign.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1184,6 +1442,16 @@ Vibhishana the king of demons."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Without doubt (_na saṃśayaḥ_), that vainly spoken pledge (_mithyā pralaptam_) will burn me (_māṃ pradhakṣyati_), inasmuch as (_yat_) Vibhīṣaṇa has not been made king of the Rākṣasas by me!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विभीषणो राजा न कृत इति यद्यतः, तस्मात्तद्विभीषणमभिषेक्ष्यामीति मिथ्या प्रलप्तं प्रलपितं मां प्रधक्ष्यति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यत् यस्मात् विभीषणो राक्षासानां राजा न कृतः । तस्मात् मिथ्याप्रलप्तं राजानं त्वां करिष्यामीति मिथ्या प्रलपितं मां प्रधक्ष्यति । दहतीत्यर्थः । आश्रुतकार्यनिर्वाहाभावेन मिथ्येत्युच्यते । आश्रुतं प्रतिज्ञातम् ॥ २३ ॥
 </details>
 </details>
 
@@ -1238,6 +1506,11 @@ bereft of my support, Ravana will overcome you, O king!"
 
 At this very instant (_asmin muhūrte_), O Sugrīva, you ought to depart (_pratiyātum arhasi_) from here; knowing you to be bereft of me (_matvā hīnaṃ mayā_), O king, Rāvaṇa will overwhelm [you] (_abhibhaviṣyati_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रतियातुं किष्किन्धामिति शेषः । हीनं त्वामिति शेषः ॥ २४-२५ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1255,6 +1528,12 @@ Bidding Sugrīva lead Aṅgada, Nīla, Nala, and the Vānara host back across th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Return, Sugríva: reft of me 
+Lead back thy Vánars o'er the sea,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1298,6 +1577,11 @@ followers, Nila and Nala."
 
 Placing Aṅgada at the fore (_aṅgadaṃ tu puraskṛtya_) along with the army (_sasainyam_) and the royal train (_saparicchadam_), cross over the ocean (_sāgaraṃ tara_), O Sugrīva, together with Nīla and Nala!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नीलेनेत्यादौ सहेति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1307,6 +1591,12 @@ Placing Aṅgada at the fore (_aṅgadaṃ tu puraskṛtya_) along with the army
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Nor hope to battle face to face 
+With him who rules the giant race.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1351,6 +1641,11 @@ Bears and the General of the Monkeys, which was impossible to any other in battl
 
 For a most mighty feat (_sumahat karma_), hard for others to accomplish (_yad anyair duṣkaram_) in battle, has been achieved; I am well pleased (_tuṣyāmi_) with the king of the bears (_ṛkṣarājena_) [Jāmbavān] and the lord of the _Golāṅgūla_ monkeys (_golāṅgūlādhipena ca_) [Gavākṣa].
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हनुमदादिभिर्मदर्थे यत्कृतं तेन तुष्यामि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1360,6 +1655,12 @@ For a most mighty feat (_sumahat karma_), hard for others to accomplish (_yad an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Well have ye done and nobly fought, 
+And death in desperate combat sought.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1397,6 +1698,11 @@ Kesari and Sampati in the battle-field."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Heroic work (_karma_) has been wrought by Aṅgada, by Mainda, and by Dvivida; a fierce battle (_ghoraṃ yuddham_) has been fought in the fray (_saṃkhye_) by Kesarin and by Sampāti.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कृतमित्यादिसार्धश्लोकत्रयम् ॥ संपातिना वानरेण ॥२६-२८ ॥
 </details>
 </details>
 
@@ -1450,6 +1756,11 @@ their lives for me, the battle was carried on."
 
 Battle has been waged by Gavaya, Gavākṣa, Śarabha, and Gaja, and by other monkeys (_anyaiś ca haribhiḥ_) who hazarded their lives for my sake (_madarthe tyaktajīvitaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हरिभिर्युद्धं कृतमिति पूर्वेण संबन्धः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1470,6 +1781,15 @@ As the tawny-eyed Vānaras weep over Rāma's farewell, Vibhīṣaṇa hastens up
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+All that heroic might can do, 
+Brave Vánars, has been done by you.
+
+My faithful friends I now dismiss: 
+Return: my last farewell is this.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1546,6 +1866,18 @@ take leave of you all; go where it seems best to you!"
 
 **29:** all that (_tat sarvam_) has been accomplished by you, O Sugrīva, who fear to swerve from _dharma_ (_dharmabhīruṇā_). This duty of friendship (_mitrakāryam_) has been fulfilled by you all, O bulls among the Vānaras (_vānararṣabhāḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतिप्रबलसहायेनापि दैवं दुर्जयमित्याह - न चातिक्रमितुमिति । वयस्यः केवलसखा । सुहृदुपक्रियामूलसखा ।
+
+अधर्मभीरुणेति च्छेद इति तीर्थस्तद्विफलमेव । धर्मभीरुणेति च्छेदेऽपि धर्मत्यागाद्भीरुणेति व्याख्यातुं शक्यत्वात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वयस्येन मित्रेण । सुहृदा च शोभनहृदयेन वा । चशब्दो वाशब्दार्थकः । धर्मभीरुणा धर्मो नश्यतीति भीरुणेत्यर्थः । अधर्मभीरुणेति वा पदच्छेदः ॥ २९–३० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1555,6 +1887,21 @@ take leave of you all; go where it seems best to you!"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Bedewed with tears was every cheek 
+As thus the Vánars heard him speak.
+
+Vibhíshan on the field had stayed 
+The Vánar hosts who fled dismayed.
+
+Now lifting up his mace on high 
+With martial step the chief drew nigh.
+
+The hosts who watched by Ráma's side 
+Beheld his shape and giant stride.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1617,6 +1964,16 @@ hand, came quickly to Rama.
 
 **31:** Then, having rallied (_sthāpayitvā_) all the ranks of the army (_sarvāṇy anīkāni_), Vibhīṣaṇa, mace in hand (_gadāpāṇiḥ_), came swiftly (_tvaritam_) to where Rāghava was.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिदेवितं परिदेवनप्रवृत्तं वचः । कृष्णेतरेक्षणाः पिङ्गाक्षाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वर्तयांचक्रुः प्रवर्तयां चक्रुः । कृष्णेतरेक्षणाः रक्तेक्षणा इत्यर्थः ॥ ३१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1626,6 +1983,12 @@ hand, came quickly to Rama.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Tis he,'tis Rávan's son, they thought: 
+And all in flight their safety sought.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1669,6 +2032,16 @@ monkeys thinking him to be Indrajit the son of Ravana, fled away.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seeing him advancing swiftly, resembling a mass of dark collyrium (_nīlāñjanacayopamam_), all the Vānaras fled (_dudruvuḥ_), mistaking him for Rāvaṇa’s son (_manyamānās tu rāvaṇim_) [Indrajit].
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तं दूरपलायितसेनाः परावर्त्य स्थापयित्वा गतम् । वानरा दुद्रुवुः । सुग्रीवत्समीपस्था इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इत्यादिश्लोकद्वयम् ॥ ३२-३५ ॥
 </details>
 </details>
 

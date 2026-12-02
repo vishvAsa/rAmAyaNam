@@ -40,6 +40,12 @@ Rāvaṇa addresses the surrounded, joyless ascetic Sītā with sweet, expressiv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+With amorous look and soft address 
+The fiend began his suit to press:
+</details>
+
 <details><summary>मूलम्</summary>
 
 स तां परिवृतां दीनां निरानन्दां तपस्विनीम् ।  
@@ -78,6 +84,26 @@ happiness and pitiable.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With sweet words expressive of his inner intent (_sākāraiḥ_), that Rāvaṇa made known [his desire] to that wretched, joyless ascetic lady (_tapasvinīm_) who was surrounded [by rākṣasīs].
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स तामित्यादि । साकारैः सेङ्गितैः । "आकाराविङ्गिताकृती " इत्यमरः ।  
+न्यदर्शयत, स्वाभिप्रायमिति शेषः । सीतायै स्वाभिप्रायं  
+प्रकाशितवानित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स इति । साकारैः साभिप्रायैः, सेङ्गितैरित्यर्थः । न्यदर्शयत, स्वाभिप्रायमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सीतां प्रति रावणोक्तिं वर्णयितुमाह स इति । स रावणः परिवृतां  
+राक्षसीभिरिति शेषः, अत एव निरानन्दामत एव दीनां सीतां  
+साकारैरभिप्रायसहितैः अभिप्रायबोधकैरित्यर्थः, वाक्यैः न्यदर्शयत अब्रवीत्  
+। "आकारस्त्विङ्गिताकृती" इति कोशः
 </details>
 </details>
 
@@ -131,6 +157,37 @@ you desire obtaining disappearance of self due to fear.
 
 “Seeing me, O lady whose thighs resemble an elephant’s trunk (_nāganāsoru_), you conceal your breasts and waist (_stanodaram_) and wish out of fear, as it were, to carry yourself into invisibility (_adarśanam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नागो गजः । स्तनोदरं गूहमाना भयादिव । भयादेवात्मानं स्वशरीरमदर्शनं नेतु-
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अदर्शनं अदृश्यत्वम् ।  
+अदर्शनम् अदृश्यत्वम् । भयादिव नेतुं नाययितुम् । वस्तुतस्तु पुत्रसम भृत्यदर्शनविषये भयादिकं नोचितमिति भावः ।
+
+मां दृष्ट्वा भीतिर्न कर्तव्येत्याह-कामय इति ।  
+कामय इति । वस्तुतस्तु-त्वां कामये, ईश्वरीत्वेनेति शेषः । अतो मां बहुमन्यस्व ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मां दृष्ट्वा भीतिर्न कर्तव्येत्याह कामय इति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अदर्शनम् अदृश्यत्वम् । भयादिव नेतुं नाययितुम् । वस्तुतस्तु पुत्रसमभृत्यदर्शनविषये भयादिकं नोचितमिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- मामिति । हे नागनासोरु मां दृष्ट्वा भयादिव स्तनोदरं  
+गूहमाना त्वम् आत्मानम् अदर्शनं दर्शनाभावं नेतुं प्रापयितुमिच्छसि  
+तत्किमर्थमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -140,6 +197,15 @@ you desire obtaining disappearance of self due to fear.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Why wouldst thou, lady lotus-eyed, 
+From my fond glance those beauties hide?
+
+Mine eager suit no more repel: 
+But love me, for I love thee well.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -176,6 +242,17 @@ O lovable one! respect me."
 
 I desire you, O large-eyed lady (_viśālākṣi_); esteem me highly, O beloved, O you who are endowed with the excellences of every limb and who captivate every world (_sarvalokamanohare_)!
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कामय इति । वस्तुतस्तु त्वां कामये, ईश्वरीत्वेनेति शेषः । अतो मां बहुमान्यस्व
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कामये इति । हे विशालाक्षि त्वां त्वद्दर्शनम् अहं बहु कामये अतो मां  
+मन्यस्व स्वदर्शनाभिलाषिणं जानीहीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -185,6 +262,12 @@ I desire you, O large-eyed lady (_viśālākṣi_); esteem me highly, O beloved,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Dismiss, sweet dame, dismiss thy fear; 
+No giant and no man is near.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -225,6 +308,45 @@ due to me be removed."
 
 Here there are no human beings whatsoever, nor shape-shifting rākṣasas (_kāmarūpiṇaḥ_) [who could harm you]; O Sītā, let the fear that has arisen in you on my account depart!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मन्त्रायद्यवरुद्धाम् । धूप्यमानां संतप्यमानाम् । धूम्रवर्णेन केतुना ।  
+९ ॥ वृत्तमाचारः, शीलं सत्स्वभावः, तद्युते विहितकर्मानुष्ठानवति च कुले जाताम् । तादृश एव कुले पुनःसंस्कारं पाणिग्रहणसंस्कारमापन्नामपि दुष्कुले जातामुत्पन्नां तत्रैव प्राप्तसंस्कारामिव च मलिनां स्थिताम् । स्त्रीणां विवाहस्यैवोपनयनवद्वितीयजन्मस्थानत्वादिति भावः ।  
+१० ॥ सन्नां क्षीणाम् । विमानितामनादृताम् ।  
+११ ॥ आयती धनादिप्राप्तिः । आज्ञा । राज्ञ इति शेषः । काल उत्पातकाले । पूजां देवपूजाम् ।  
+१२ ॥ पौर्णमासीं तत्संबन्धिनीम् । तमो राहुः ।  
+१३ ॥ प्रभां रविप्रकाशम् । तमोऽन्धकारः । परामृष्टां वेदवेदरिहतपतितैराक्रान्ताम् ।  
+१४ ॥ उत्कृष्टानि त्रुटितानि पर्णानि कमलानि यस्याः सा ।  
+१५ ॥ विस्रावितां रोधोभङ्गादिनान्यतः प्रापितजलाम्, अतएव शुष्काम्, मृजयाङ्गशुद्ध्या हीनाम् ।  
+१७ ॥ गृहीतां धृताम् । पश्चात्स्तम्भे लाडितां बद्धाम् । कश्चित्तु—ऽगृहीतामालिताम्ऽ इति पठित्वा आलितामाआलानितामित्यर्थमाह ।  
+१८ ॥ अयत्नत इति । केशसंस्काराभावादयत्नतः । सिद्धयेति शेषः ।  
+१९ ॥ अल्पाहारां जलमात्राहाशम् । अन्नातयान्नस्य ग्रहीतुमशक्यत्वात् । देवराजतः पायसलाभेन तदनपेक्षणाच्च ।  
+२० ॥ तपोधनत्वादेव रघुमुख्यस्य सकाशाद्दशग्रीवपराभवमायाचमानां प्रार्थयन्तीम्, अतएव भावेनान्तरध्यानेन देवतामिव । एवार्थे इव । स्वकुलदेवतामेवोद्दिश्य प्राञ्जलिं कृतनमस्काराम् ।  
+२१ ॥ क्रोधेन रोदनेन वा ताम्रप्रान्ते आयते शुक्ले च लोचने यस्यास्ताम् । वधाय तावन्मात्रफलकमेव, न तु स्वेष्टफलकमिति तात्पर्यम् ।  
+२२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्ड एकोनविंशः सर्गः ।  
+परिवृताम् । राक्षसीभिरिति शेषः । साकारैः साभिप्रायैः । ऽआकारस्त्विङ्गिताकृतौऽ । न्यदर्शयत । स्वाभिप्रायमिति शेषः ।  
+नैवं भीतिर्मत्तस्ते युक्तेत्याह- कामय इत्यादि ।
+
+किमिदानीं मदतिरिक्तपुरुषान्तरजं तव भयम्, उत मम स्पर्शे धर्महानिजम् । नाद्य इत्याह - नेहेति । मत्तो मदागमनात्समुत्थितं पुरुषान्तरागमनसंभावनया जातं भयं व्यपसर्पतु । अन्येषामभावात् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अन्ये च भयहेतवोऽत्र न सन्तीत्याह-नेहेति ।  
+नेहेति । मनुष्याः राक्षसा वा, त्वद्भयकर्तार इति शेषः । वस्तुतस्तु-सर्वैश्वर्यास्तव न कुत्रापि भय
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नेहेति । मनुष्या राक्षसा वा, त्वद्भयकर्तार इति शेषः । वस्तुतस्तु सर्वेश्वर्यास्तव न कुत्रापि भयशङ्केति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नन्वहं राक्षसेभ्यो बिभेम्येवेत्यत आह नेति । मत्तः मद्भयात् इह केचित्  
+मनुष्यादयो न अतः समुत्थितं ते भयं व्यपसर्पर्तु अपगच्छतु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -234,6 +356,12 @@ Here there are no human beings whatsoever, nor shape-shifting rākṣasas (_kām
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ours is the right by force to seize 
+What dames soe'er our fancy please.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -274,6 +402,36 @@ for ogres by all means. There is no doubt in this."
 
 Approaching others’ wives (_parastrīṇām_) or abducting them after overpowering [their protectors] by force (_sampramathya_) is assuredly always the innate law (_svadharmaḥ_) of rākṣasas, O timid lady—there is no doubt.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नान्त्य इत्याह - स्वधर्म इति । तं स्वधर्ममाह - गमनं वेति । आनुकूल्यं संपाद्येति शेषः । संप्रमथ्य बलात्कृत्य । एवं स्वधर्मत्वान्मम नाधर्मः । बलात्कारे चास्वतन्त्रत्वात्स्त्रिया अपि न दोष इति भावः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+समीक्षमाणां रक्षकं समीक्षमाणाम् । सुपक्ष्मेति अन्ते ताम्रं मध्ये शुक्लमस्या लोचनमित्युच्यते ।  
+२३ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे शृङ्गारतिलकाख्याने सुन्दरकाण्डव्याख्याने एकोनविंशः सर्गः ।  
+१९ ॥ स तामित्यादि । साकारैः सोङ्गितैः । "आकाराविङ्गिताकृती" इत्यमरः । न्यदर्शयत, स्वाभिप्रायमिति शेषः । सीतायै स्वाभिप्रायं प्रकाशितवानित्यर्थः ।  
+विषयकपराभवं भावेन मनसा देवतामाचमानामिव प्रार्थयन्तीमिवेति सम्बन्धः ।  
+२३ ॥ इति श्रीमहेश्रीरामायण सुन्दरकाण्डव्याख्यायामेकोनविंशः सर्गः ।  
+१९ ॥ स इति । साकारैः साभिप्रायैः, सेङ्गितैरित्यर्थः । न्यदर्शयत, स्वाभिप्रायमिति शेषः ।  
+यद्यपि परदाराभिमर्शः स्वधर्मः तथापि नाहं त्वामकामयमानां स्पृक्ष्यामीत्याह-स्वधर्म इत्यादिश्लोकद्वयेन । कामम् अत्यर्थम् । यथाकामं यथेच्छं मे शरीरे कामः, तवेति शेषः । मयि तव इच्छा प्रवर्ततामिति भावः । स्वधर्म इत्यादिश्लोकद्वयस्य वास्तवार्थस्तु-कामुकः त्वं न विश्वसनीय इत्यत आह-स्वधर्म इत्यादि । यद्यपि रक्षसां परदाराहरणादिः स्वधर्मः स्वभावः । मे शरीरे काममत्यर्थम् यथाकामं यथेच्छं कामः प्रवर्तां नाम मन्मथविकारोऽस्तु नाम, तथाप्येतत्सर्वं ममेष्टदेवतायां त्वयि न घटत इति शेषः । अत एव अकामां मयि भृत्यत्वकामनारहिताम् । यद्वा अकामां विष्णुकामां त्वां न स्पृक्ष्यामि त्वदाज्ञां विना पूजां कर्तुमपि बिभेमीति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परदारेच्छादोष इत्याशङ्क्याह स्वधर्म इति । संप्रमथ्य बलात्कृत्य । कामम्  
+अत्यन्तम् । यथाकामं यथेच्छम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु परदारापहर्तृत्वे नातिपापित्वात् त्वत्कर्मकदर्शनाद्बिभेमीत्यत आह  
+स्वधर्म इति । परस्त्रीणां हरणं संप्रमथ्य हत्वा गमनं प्रक्षेपणं वा  
+रक्षसां सर्वदैव स्वधर्मः । एतेन स्वधर्माचरणवत्कर्मकं दर्शनं न  
+निषिद्धमिति सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -283,6 +441,12 @@ Approaching others’ wives (_parastrīṇām_) or abducting them after overpowe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But I with rude hands will not touch 
+A lady whom I love so much.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -330,6 +494,27 @@ I will not touch you without lust."
 
 Even though this is so, O Maithilī, I shall not touch you while you are unwilling (_akāmām_); let Passion (_kāmaḥ_) operate freely according to its will (_yathākāmam_) within my body!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं च एवमपि बलात्कारपक्षे तव मम च दोषाभावेऽपि तस्य पक्षस्य रसाभाससंपादकत्वात्, अतएवमकाममनेन प्रकारेण मयि कामरहितां त्वां मद्रिन्नेच्छावतीं च न च, न तु स्पृक्ष्यामि । ऽएवं चैतदकामां त्वाम्ऽ इति पाठे एतद्रक्षोधर्मत्वम् । एवं चैवमेव मदुक्तरीतिकमेव, तथाप्युक्तप्रकारेण त्वामकामां न स्पृक्ष्यामीत्यर्थः । नन्वेवं सति दुःसहा कामपीडा तव स्यात्तत्राह -- काममिति ! कामो मन्मथो यथाकामं यथेच्छं कामं तद्विषयेच्छां प्रवर्तताम् । प्रवर्तयत्वित्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यद्यपि परदाराभिमर्शः स्वधर्मः तथापि नहं त्वामकामयमानां स्प्रक्ष्यामीत्याह स्वधर्म इत्यादिश्लोकद्वयेन । काममत्यर्थम् । यथाकामं यथेच्छं मे शरीरे कामः, तवेति शेषः । मयि तव इच्छा प्रवर्ततामिति भावः । स्वधर्म इत्यादिश्लोकद्वयस्य वास्तवार्थस्तु कामुकः त्वं न विश्वसनीय इत्यत आह स्वधर्म इत्यादि । यद्यपि रक्षसां परदाराहरणादिः स्वधर्मः स्वभावः । मे शरीरे काममत्यर्थम् यथाकामं यथेच्छं कामः प्रवर्ततां नाम मन्मथविकारो ऽस्तु नाम, तथाप्येतत्सर्वं ममेष्टदेवतायां त्वयि न घटत इति शेषः । अत एव अकामां मयि भृत्यत्वकामनारहिताम् । यद्वा अकामां विष्णुकामां त्वां न स्प्रक्ष्यामि त्वदाज्ञां विना पूजां कर्तुमपि बिभेमीति शेषः ॥ ५।२०।५,६ ॥
+
+देवीति । प्रणयस्व प्रसीद
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु मत्कर्तृकावलोकनाभावे ऽपि त्वत्कर्तृकदर्शनस्य निरोधाभावान्न  
+काचिद्धानिरित्यत आह-- एवमिति । काममत्यन्तम् अकामां  
+मत्कर्तृकावलोकनविषयकेच्छारहिता त्वां नैव स्प्रक्ष्यामि चक्षुर्विषयतां  
+नेष्यामि शरीरे कामः त्वत्कर्मकदर्शननिषयकेच्छा तु यथाकामं प्रवर्तताम् ।  
+एवं त्वर्थे
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -347,6 +532,17 @@ Rāvaṇa urges Sītā to abandon her single braid, ground-bed, and fasting, off
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Fear not, dear queen: no fear is nigh: 
+Come, on thy lover's love rely.
+
+Some little sign of favor show, 
+Nor lie enamoured of thy woe.
+
+Those limbs upon that cold earth laid.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -390,6 +586,24 @@ with love. Do not become absorbed in sorrow like this."
 
 O queen (_devi_), no fear should be entertained here; trust in me, O beloved! Show affectionate regard (_praṇayasva_) in truth, and do not be thus given over to grief (_śokalālasā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतः सर्वथा भयं न कार्यमित्याह - देवीति । देवि सर्वान्तःपुरपूज्ये, इह मयि मद्रिषये प्रणयस्व संमाननं कुरु । संमानने नयतेरात्मनेपदम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+देवीति । प्रणयस्व स्नेहं कुरु ।  
+देवीति । प्रणयस्व प्रसीद ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+देवीति । हे देवि मयि विश्वसिहि विश्वासं कुरु अतः इह अस्मिन् स्थाने भयं न  
+कार्यं तत्त्वेन स्वानुचरबुद्ध्या प्रणयस्व संमाननं कुरु अत एव एवम् अनेन  
+प्रकारेण शोकलालसा शोकव्याप्ता मा भूः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -399,6 +613,14 @@ O queen (_devi_), no fear should be entertained here; trust in me, O beloved! Sh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Those tresses twined in single braid,
+
+The fast and woe that wear thy frame, 
+Beseem not thee, O beauteous dame.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -438,6 +660,28 @@ are not useful to you."
 
 A single braid (_ekaveṇī_), a bed on the bare ground (_adhaḥśayyā_), brooding meditation, a soiled garment, and fasting out of season—these things are not fitting (_aupayikāni_) for you.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अधःशय्या भूशयनम् । नौपयिकानि न पुरुषार्थोपयुक्तानि ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एकवेणीति । एकवेणी असीमन्तितवेणी । धराशय्या । भूशयनम् । औपयिकानि युक्तानि । "युक्तमौपयिकम्" इत्यमरः ॥ ८-१० ॥ स्त्रीरत्नमिति । मां शङ्केति भावः ।  
+एकेति । धराशय्या भूशयनम् । औपयिकानि न युक्तानि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एकेति । धराशय्या भूशयनम् । नौपयिकानि न युक्तानि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एकेति । अस्थाने स्वस्थानभिन्ने ऽपि एतान्येकवेण्यादीनि तेन औपयिकानि  
+युक्तानि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -449,6 +693,21 @@ A single braid (_ekaveṇī_), a bed on the bare ground (_adhaḥśayyā_), broo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For thee the fairest wreaths were meant, 
+The sandal and the aloe's scent,
+
+Rich ornaments and pearls of price, 
+And vesture meet for Paradise.
+
+With dainty cates shouldst thou be fed, 
+And rest upon a sumptuous bed.
+
+And festive joys to thee belong, 
+The music, and the dance and song.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -505,6 +764,40 @@ and best ornaments, the best drinks, beds and seats, song and dance and musical 
 
 **10:** and priceless drinks, couches, and seats; having attained me, O Maithilī, enjoy song, dance (_nṛtyam_), and instrumental music (_vādyam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मां प्राप्य । विचित्रमाल्यादीनि लभस्वेत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विचित्राणीत्यादिः स्पष्टार्थः । वस्तुतस्तु-विचित्राणीत्यादिश्लोकद्वयमेकं वाक्यम् । मां प्राप्य, भृत्यत्वेनेति शेषः । माल्यादीनि लभ प्राप्नुहीति सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपरतः निवृत्तः । अत्र इतिकरणं द्रष्टव्यम् । उत्तरोत्तरं सातिशयं रूपं  
+सिसृक्षुर्विधाता त्वां सृष्ट्वा इतःपरं सातिशयं रूपं स्रष्टुं न शक्यत इति  
+धिया सृष्टेरुपरत इति मन्य इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विचित्राणीत्यादिः स्पष्टार्थः । वस्तुतस्तु विचित्राणीत्यादिश्लोकद्वयमेकं वाक्यम् । मां प्राप्य, भृत्यत्वेनेति शेषः । माल्यादीनि लभ प्राप्नुहीति सम्बन्धः ॥ ५।२०।९,१० ॥
+
+स्त्रीरत्नमिति । मां प्राप्य हि प्राप्यापि भूषणादीनामनर्हा स्या इति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विचित्राणीति । हे मैथिलि मां प्राप्य स्वानुचरत्वेन ज्ञात्वा माल्यादीनि  
+लभ लभस्व । श्लोकद्वयेकान्वयि ॥ ५।२०।९,१० ॥
+
+स्त्रीति । हे सुविग्रहे यतस्त्वं स्त्रीरत्नं सर्वस्त्रीश्रेष्ठमसि अत  
+एवमुदासीनत्वादिविशिष्टा मा भूः अतः गात्रेषु भूषणं कुरु हि यतः मां  
+प्राप्य अनर्हा अपूजिता त्वं कथं स्याः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -514,6 +807,12 @@ and best ornaments, the best drinks, beds and seats, song and dance and musical 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Rise, pearl of women, rise and deck 
+With gems and chains thine arms and neck.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -554,6 +853,11 @@ body! Getting me how will you become unsuited for luxuries?"
 
 You are a jewel among women (_strīratnam_); do not be thus! Place ornaments upon your limbs; having attained me, O lady of lovely form (_suvigrahe_), how indeed could you remain unadorned (_anarhā_)?
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स्त्रीरत्नमिति । मां प्राप्य हि प्राप्यापि भूषणादीना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -563,6 +867,12 @@ You are a jewel among women (_strīratnam_); do not be thus! Place ornaments upo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Shall not the dame I love be seen 
+In venture worthy of a queen?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -609,6 +919,29 @@ not come back again like the flow of water."
 
 For this charming youth (_yauvanam_) that has blossomed in you is passing away (_ativartate_), which, once gone, never returns, like the current of rushing rivers (_srotasvinām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतिवर्ततेऽतिक्रम्य गच्छति । स्रोतस्विनो जलप्रवाहाः । स्रोतस्तेन प्रवहज्जलम् । अतो भुङ्क्ष्व । भोगानिति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+परदारेच्छादोष इत्याशङ्क्याह-स्वधर्म इति । संप्रमथ्य बलात्कृत्य । कामम् अत्यन्तम् । यथाकामं यथेच्छम् ।  
+इदमिति । यदिदं ते सञ्जातं यौवनं तत् व्यति वर्तते अतिक्रम्य गच्छाति । अतीतं न पुनरेति । अतो भुङ्क्ष्व भोगानिति शेषः । वस्तुतस्तु-त्वत्पूजाक्षमं मदीयमायुः व्यर्थं गच्छतीति खिद्यति-इदं ते इति । ते तव भृत्यस्य, ममेति शेषः । यौवनं दाढर्चावस्था यद् यतो भृत्यस्य ममायुः व्यर्थं गच्छति, अतो मम तव पूजार्थमनुज्ञां देहीति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इदमिति । यदिदं ते सञ्जातं यौवनं तत् व्यतिवर्तते अतिक्रम्य गच्छति । अतीतं न पुनरेति । अतो भुङ्क्ष्व भोगानिति शेषः । वस्तुतस्तु त्वत्पूजाक्षमं मदीयमायुः व्यर्थं गच्छतीति खिद्यति इदं ते इति । ते तव भृत्यस्य, ममेति शेषः । यौवनं दार्ढ्यावस्था यद् यतो भृत्यस्य ममायुः व्यर्थं गच्छति, अतो मम तव पूजार्थमनुज्ञां देहीति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भूषणधारणसमयो ऽयमेवेति बोधयन्नाह इदमिति । अतीतं गतं स्रोतस्विनां  
+महाप्रवाहाणां स्रोतः अल्पप्रवाह इव संजातं निष्पन्नं चारु शोभनं यौवनं  
+युवावस्था अतिवर्तते । एतेन भूषणादीनि धारयेति सूचितम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -626,6 +959,12 @@ Praising Sītā’s matchless beauty as the Creator’s final masterpiece, Rāva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Methinks when thy sweet form was made 
+His hand the wise Creator stayed;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -673,6 +1012,28 @@ has made you and stopped - I think thus. There is not another who is equal to yo
 
 I think that after fashioning you, the Creator of all (_viśvakṛt_), the maker of beauty (_rūpakartā_), ceased [from creation]; for there is no other comparison to your beauty, O lady of auspicious aspect (_śubhadarśane_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रूपकर्ता दिव्यरूपस्रष्टा त्वां कृत्वा निर्माणायोपरतो दिव्यरूपनिर्माणान्निविरत इति मन्ये । उत्प्रेक्षायां हेतुः - हि यतस्तव रूपोपमा नास्ति । यदि पुनः स उत्तमरूपनिर्माणे यतेत, न तथापि त्वोपमेत्याशयः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रूपकर्ता दिव्यरूपस्रष्टा त्वां कृत्वा निर्माय उपरतो दिव्यरूपनिर्माणाद्विरत इति मन्ये । उत्प्रेक्षायां हेतुः हि यतः तव रूपोपमा नास्ति यदि पुनः स उत्तमरूपनिर्माणे यतेत न तथापि तवोपमे त्याशयः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रूपकर्ता दिव्यरूपस्रष्टा त्वां कृत्वा निर्माय उपरतो दिव्यरूपनिर्माणाद्विरत इति मन्ये । उत्प्रेक्षायां हेतुः हि यतः तव रूपोपमा नास्ति यदि पुनः स उत्तमरूपनिर्माणे यतेत न तथापि तवोपमेत्याशयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्वामिति । रूपकर्ता विश्वकृत् ब्रह्मा त्वां कृत्वा तद्रूपं  
+सर्वोत्कृष्टत्वेन निर्माय उपरतो निवृत्तः इत्यहं मन्ये अतस्तव रूपोपमा तव  
+रूपसदृशी अन्या नास्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -682,6 +1043,15 @@ I think that after fashioning you, the Creator of all (_viśvakṛt_), the maker
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For never more did he design 
+A beauty meet to rival thine.
+
+Come, let, us love while we yet may, 
+For youth will fly and charms decay.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -726,6 +1096,28 @@ will disregard (leave) you."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having encountered you, O Vaidehī, radiant with beauty and youth (_rūpayauvanaśālinīm_), who indeed would not be overcome—even the Grandsire Brahmā (_pitāmahaḥ_) in person?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+को नातिवर्तेत । क्षुभ्येतेत्यर्थः । ऽकः पुमानतिवर्तेतऽ इति पाठे कामवशतामतिक्रम्य को वर्तेतेत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+त्वामिति । नातिवर्तेत न क्षुभ्येत । कः पुमानतिवर्तेत इति पाठे न कोप्यतिक्रमेतेत्यर्थः । वस्तुतस्तु-मदाराधने तव बुद्धिः कथं स्यादत आह-त्वामिति । त्वां लक्ष्मीम् "सीता लक्ष्मीर्भवान् विष्णुः" इति वक्ष्यमाणत्वात् । समासाद्य साक्षात्पितामहोऽपि नातिवर्तेत अनाराधितुं न शक्नुयात् पुमांस्तु को वा अतिवर्तेत इत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्वामिति । नातिवर्तेत न क्षुभ्येत । कः पुमानतिवर्तत इति पाठे न कोप्यतिक्रमेतेत्यर्थः । वस्तुतस्तु मदाराधने तव बुद्धिः कथं स्यादत आह त्वामिति । त्वां लक्ष्मीम् "सीता लक्ष्मीर्भवान् विष्णुः" इति वक्ष्यमाणत्वात् । समासाद्य साक्षात्पितामहो ऽपि नातिवर्तेत अनाराधितुं न शक्नुयात् पुमांस्तु को वा अतिवर्तेतेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु त्वत्सेवामनाकाङ्क्षन्तीं मां किमर्थं बहूच्यते इत्यत आह त्वामिति । हे  
+वैदेहि त्वां समासाद्य प्राप्य पितामहो ऽपि नातिवर्तेत स्वौद्धत्यं न  
+प्रकाशयेत् तर्हि अन्यः को ऽतिवर्तेत
 </details>
 </details>
 
@@ -780,6 +1172,29 @@ getting tied in that that limb."
 
 Whatever limb of yours I behold, O lady whose face resembles the cool-rayed moon (_śītāṃśusadṛśānane_), upon that very limb, O broad-hipped lady (_pṛthuśroṇi_), my eye becomes riveted (_nibadhyate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निबद्ध्यते बद्धं जायते ।
+
+मोहं नैतदृशा भविष्यामीति बुद्धिम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यद्यदिति । गात्रम् अवयवविशेषम् । तस्मिंस्तस्मिन् अवयवविशेषे चक्षुर्निबध्यते इष्टदेवतायास्तव दर्शनस्य मुक्तिसाधकत्वादिति भावः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यद्यदिति । गात्रम् अवयवविशेषम् । तस्मिंस्तस्मिन् अवयवविशेषे चक्षुर्निबध्यते इष्टदेवतायास्तव दर्शनस्य मुक्तिसाधकत्वादिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यद्यदिति । हे शीतांशुसदृशानने यद्यत्ते गात्रं पश्यामि तस्मिन् तस्मिन् मम  
+चक्षुर्निबध्यते । एतेन तच्चरणादीनां मनोहरत्वं व्यञ्जितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -789,6 +1204,15 @@ Whatever limb of yours I behold, O lady whose face resembles the cool-rayed moon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Come cast thy *** fear aside 
+And to my lo*e, my chosen bride.
+
+The gem*s and jewels that my hands 
+Has reft from every plundered land,--
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -837,6 +1261,24 @@ there, become foremost consort. Let there be auspicious to you."
 
 Become my wife, O Maithilī! Cast aside this delusion (_moham_); become the chief queen (_agramahiṣī_) over my many peerless women!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भवेति प्रकृतार्थः स्पष्टः । वस्तुतस्तु-भवेति । मैथिली भार्या भया कान्त्या आर्या श्रेष्ठा भव एतं मोहं मयि शत्रुत्वशङ्कां विसर्जय । मे मम उत्तमस्त्रीणां मम या अम्र
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भवेति प्रकृतार्थः स्पष्टः । वस्तुतस्तु भवेति । मैथिली भार्या भया कान्त्या आर्या श्रेष्ठा भव एतं मोहं मयि शत्रुत्वशङ्कां विसर्जय । मे मम उत्तमस्त्रीणां मम या अग्रमहिषी मन्दोदरी तस्याश्च मम च भव, ईश्वरीति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भवेति । हे भवमैथिलि भवति भावयति नितरां स्वपतिं चिन्तयति सा एव मैथिली  
+तत्संबोधनम् अग्रस्य सर्वोत्कृष्टस्य रामस्य महिषी त्वं मम  
+बह्वीनामुत्तमस्त्रीणां भार्या सेव्या भव अत एव तं विद्यमानं मे मोहं  
+वैचित्यं विसर्जय त्याजय
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -846,6 +1288,16 @@ Become my wife, O Maithilī! Cast aside this delusion (_moham_); become the chie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To thee I give th*** this day 
+And at thy feet my kingdom lay. [^gr5_5_20_p1_n1] [^gr5_5_20_p1_n2]
+
+[^gr5_5_20_p1_n1]: Rávan in his magic car carrying off the most beautiful women reminds us of the magician in Orlando Furioso, possesor of the flying horse.
+
+[^gr5_5_20_p1_n2]: Indian women twisted their long hair in a single braid as a sign of mourning for their absent husbands.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -893,6 +1345,18 @@ myself belong to you."
 
 Whatever jewels I have carried off from the worlds after crushing [my foes] (_sampramathya_)—all those, O timid one, and my kingdom too I bestow upon you!
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+लोकेभ्य इत्यस्य वास्तवार्थस्तु इष्टदेवतायै देव्यै रावणः स्वात्मात्मीयसमर्पणं करोति लोकेभ्य इति श्लोकद्वयेन । अहमित्यनेनात्मसमर्पणम् । रत्नानीत्यादिना आत्मीयसमर्पणमिति ज्ञेयम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लोकेभ्य इति । यानि रत्नानि प्रमथ्या रिपून् जित्वा लोकेभ्यो मे मया हृतानि  
+तानि सर्वाणि एतत् राज्यं च अहं ते ददामि । अतः ते तवैव त्वत्स्वामिनीका एव  
+अस्मदादय इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -902,6 +1366,15 @@ Whatever jewels I have carried off from the worlds after crushing [my foes] (_sa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The broad rich earth will I o'errun, 
+And leave no town unconquered, none;
+
+Then of the whole an offering make 
+To Janak, dear, for thy sweet sake.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -938,6 +1411,25 @@ I can give to king Janaka.
 
 Having conquered the entire earth garlanded with manifold cities (_nānānagaramālinīm_), I shall bestow it upon Janaka for your sake, O graceful lady (_vilāsini_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मनर्हा स्या इति सम्बन्धः ।  
+लोकेभ्य इत्यस्य वास्तवार्थस्तु-इष्टदेवताये देव्यै रावणः स्वात्मात्मीयसमर्पणं करोति-लोकेभ्य इति श्लोकद्वयेन । अहमित्यनेनात्मसमर्पणम् । रत्नानीत्यादिना आत्मीयसमर्पणमिति ज्ञेयम् ।
+
+तव हेतोः त्वत्शीत्यर्थम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तव हेतोः त्वत्प्रीत्यर्थम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु बन्धुवर्गं विहायाहं न स्थास्यामीत्यत आह विजित्येति । सर्वां पृथिवीं  
+विजित्य तव होतोः तव जनकाय प्रदास्यामि एतेन तमपि आनेष्यामीति ध्वनितम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -955,6 +1447,12 @@ Boasting that neither gods nor asuras can withstand him in battle, Rāvaṇa urg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In all the world no power I see 
+Of God or man can strive with me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -990,6 +1488,27 @@ Boasting that neither gods nor asuras can withstand him in battle, Rāvaṇa urg
 
 I see no other in this world who could match my strength (_pratibalaḥ_); behold my supreme valour, unrivalled (_apratidvandvam_) in battle!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतिबलो युद्धे जेता ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रतिबलो युद्धे जेता ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रतिबलो युद्धे जेता
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । यो मे प्रतिबलः प्रतिद्वन्द्वो भवेत् तम् अन्यं लोके नैव पश्यामि  
+अतः आहवे अप्रतिद्वन्द्वं मे वीर्यं त्वं पश्य जानीहि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -999,6 +1518,12 @@ I see no other in this world who could match my strength (_pratibalaḥ_); behol
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Of old the Gods and Asurs set 
+In terrible array I met:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1146,6 +1671,23 @@ _____________
 
 On the two concluding lyric verses (5.20.35–36), _Bhūṣaṇa_ supplies मधु ('sweet wine') as the object of पिब ('drink') and explains विहर as 'stroll' (संचर), since √हृ with वि is used of leisurely roaming. _Tilaka_ glosses प्रदिश (or प्रदिशामि) as 'bestow upon those you favour' and ललन्तु as 'let your kinsmen have every wish fulfilled' (प्राप्तसमस्तेप्सिता भवन्तु), while _Śiromaṇi_ construes the final invitation to roam the bee-thronged seaside groves (समुद्रतीरजानि काननानि) as Rāvaṇa’s summation (उपसंहारमाह).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रत्यनीकेषु शत्रुषु ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रत्यनीकेषु शत्रुषु
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वीर्यमेवाह असकृदिति । असकृद्बहुवारं मया विमृदितानि ध्वजानि येषां ते  
+भग्नाः अङ्गभङ्गं प्राप्ताः अत एव प्रत्यनीकेषु प्रतिसैनिकभावेषु स्थातुम्  
+अशक्ताः सुरासुरा अभवन्निति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1174,6 +1716,34 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Desire me! Let your supreme toilet (_pratikarma_) be performed today, and let resplendent ornaments (_bhūṣaṇāni_) be fastened upon your limbs!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मिच्छसि । तत्किमिति शेषः ।  
+१० ॥ अनर्हा । भूषणानामिति शेषः । सुविग्रहे इति संबुद्धिः ।  
+१७ ॥ तव हेतोस्त्वत्प्रीत्यर्थम् ।
+
+प्रतिकर्मप्रसाधनम् । अलंकरणमिति यावत् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+इच्छयेति । प्रतिकर्म अलङ्कारः । "प्रतिकर्म प्रसाधनम्" इत्यमरः । अवसज्यन्ताम् अर्प्यन्ताम् । प्रतिकर्मणा संयुक्तं पश्यामि पश्येयम् ।  
+इच्छयेति । वस्तुतस्तु-मां लक्ष्मीम्, सम्पदमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इच्छयेति । प्रतिकर्म अलङ्कारः । "प्रतिकर्म प्रसाधनम्" इत्यमरः ।  
+अवसज्यन्ताम् अर्प्यन्ताम् । प्रतिकर्मणा संयुक्तं पश्यामि पश्येयम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इच्छेति । माम् इच्छ सेवकत्वेनाकाङ्क्ष । एतेन ते भयं नास्तीति सूचितम् अत  
+एव उत्तमं प्रतिकर्म भोजनादिकृत्यं क्रियतां सुप्रभाणि भूषणानि तवाङ्गेषु  
+अवसज्जन्ताम्
 </details>
 </details>
 
@@ -1207,6 +1777,35 @@ _________________
 
 May I rightly behold your beauty well-endowed with adornment (_pratikarmaṇā_); graced with adornment, O lovely-faced lady (_varānane_), [look upon me] with complaisance (_dākṣiṇyena_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतिकर्मणा युक्तं ते रूपं पश्यामि । भाविकमत्रालंकारः । दाक्षिण्येन मद्विषयककृपयो । प्रतिकर्माभिसंयुक्ता भवेति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रतिकर्मणा युक्तं ते रूपं पश्यामि । भाविकमत्रालङ्कारः ।
+
+प्रतिकर्मेति । दाक्षिण्येन सरलत्वेन । भुङ्क्ष्व अनुभव । "दक्षिणे सरलोदारौ" इत्यमरः ।  
+प्रतिकर्मेति । दाक्षिण्येन, मयीति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रतिकर्मणा युक्तं ते रूपं पश्यामि । भाविकमत्रालङ्कारः
+
+प्रतिकर्मेति । दाक्षिण्येन, मयीति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+साध्विति । प्रतिकर्मणा कर्तव्यभोजनादिनिखिलक्रियया सुयुक्तं ते रूपं  
+पश्यामि पश्येयम् । अर्धं पृथक् । प्रतीति । प्रतिकर्माभिसंयुक्ता अत एव  
+दाक्षिण्येनोपलक्षिता त्वं भोगान् राज्यैश्वर्याणि यथाकामं भुङ्क्ष्व पिब  
+दिव्यरसास्वादं कुरु रमस्व दासीभूतमन्दोदर्यादिभिः विहरस्व ।  
+अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1216,6 +1815,12 @@ May I rightly behold your beauty well-endowed with adornment (_pratikarmaṇā_)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Their scattered hosts to earth I beat, 
+And trod their flags beneath my feet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1274,6 +1879,17 @@ together with decoration. Drink. Rejoice."
 
 Enjoy pleasures according to your desire, drink, O timid one, and sport; and bestow as you wish either the earth or riches!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यथेष्टमिति ।  
+ललन्तां रमन्ताम् । वस्तुतस्तु-मत्प्रसादात् मयि प्रसादोऽनुग्रहः तस्मात् तव ललन्त्याः रमन्त्याः सत्याः बान्धवाश्च रमन्तामिति सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथेष्टमिति । ललस्व प्रीतिं कुरु । "लल ईप्सायाम्" इति धातुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1327,6 +1943,20 @@ Fearlessly order also."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Revel (_lalasva_) in me with full confidence, and command me boldly (_dhṛṣṭam_); and as you revel through my grace (_matprasādāt_), let your kinsmen revel too!
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ललन्तां रमन्ताम् । वस्तुतस्तु मत्प्रसादात् मयि प्रसादो ऽनुग्रहः तस्मात् तव ललन्त्याः सत्याः बान्धवाश्च रमन्तामिति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यथेष्टमिति । प्रयच्छ देहि मयि विस्रब्धा सती ललस्व योग्यवस्तुषु वाञ्छां  
+कुरु अत एव धृष्टं यथा स्यात्तथा आज्ञापयस्व
+
+मदिति । मत्प्रसादात् मद्विषयककृपातः ललन्त्यास्तव बान्धवाः अपि ललन्ताम् ।  
+अर्धं पृथक्
 </details>
 </details>
 
@@ -1391,6 +2021,23 @@ wealth and my fame."
 
 Behold my opulence (_ṛddhim_) and royal splendour (_śriyam_), O auspicious, illustrious lady! What will you do with Rāma, O fortunate one, who wears bark-cloth (_cīravāsinā_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऋद्धिं पराक्रमादिसंपदम्, श्रियं धनादिसंपदम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०—ऋद्धिमित्यादि । ऋद्धिं संपदम् । श्रियं भाम् ।  
+एवमात्मानं प्रशस्य रामं निन्दति—किं करिष्यसीत्यादिना । निक्षिप्तविजयः त्यक्तविजय इत्यर्थः । स्थण्डिलशायी भूतलशायी ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु तर्हि राममपीहानय इत्यत आह ऋद्धिमिति । त्वं मम ऋद्धिं श्रियं च पश्य  
+चीरवासिना चीराच्छादितेन रामेण किम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1400,6 +2047,12 @@ Behold my opulence (_ṛddhim_) and royal splendour (_śriyam_), O auspicious, i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Come, taste of bliss and drink thy fill, 
+And rule the slave who serves thy will.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1445,6 +2098,19 @@ fortune. Roaming in forests, observing austerities and also sleeping on floor, I
 
 Rāma has abandoned all hope of victory (_nikṣiptavijayaḥ_), is bereft of fortune (_gataśrīḥ_), wanders in the forest, observes ascetic vows, and sleeps on the bare ground (_sthaṇḍilaśāyī_)—I doubt whether he lives or not!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निक्षिप्तविजयो निरस्तविजयसाधनः, अतएव गतश्रीत्वादिगुणः । जीवनस्यैव संदेहे पराक्रमादिसंभावना दूरत इत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शूर्पणखाविरूपादिकरणजनिततापशान्तये रामविषयकसीतातिप्रीतिं निवारयितुमाह  
+निक्षिप्तेति । निक्षिप्तस्तव हरणादिना विनष्टः विजयः  
+विजयसामग्र्युत्साहादिर्यस्य अत एव गतश्रीः रामः जीवति न वा इत्यहं शङ्के  
+विचारयामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1454,6 +2120,15 @@ Rāma has abandoned all hope of victory (_nikṣiptavijayaḥ_), is bereft of fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Think not of wretched Ráma: he 
+Is less than nothing now to thee.
+
+Stript of his glory, poor, dethroned, 
+A wanderer by his friends disowned,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1501,6 +2176,34 @@ clous with cranes at the front."
 
 Nor indeed, O Vaidehī, will Rāma even be able to catch sight of you, shrouded as you are like moonlight (_jyotsnām_) by dark clouds preceded by rows of cranes (_purobalākaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्रष्टुं वापि । प्राप्तिस्तु दूरतरेत्यर्थः । उपलभ्यते । व्यत्ययेन श्यन्प्रत्ययः । समर्थो भवतीत्यर्थः । ‘उपलप्स्यते’ इति पाठे समर्थो भविष्यतीत्यर्थः । पुरोबलाकैरेग्रेसरबलाकः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नहीति । वाशब्दोऽवधारणे, द्रष्टुमपि नोपलप्स्यत एवेत्यर्थः । दर्शनमात्रफलमपि दर्शनं (च) न प्राप्स्यतीत्यर्थः । पुरोऽग्ये बलाका येषां ते पुरोबलाकाः तैः । अनेन मेघानामतिविपुलतोच्यते । महामेघेष्वेव बलाकासद्भारवर्णनात् ।
+
+रामानु०—नहीति । वाशब्दोऽवधारणे । द्रष्टुं वा नोपलप्स्यत एवेत्यर्थः । पुरोबलाकैरसितैरिति विशेषणाद्वर्षासंबन्धिता द्योत्यते ।  
+न चापीति । हिरण्यकशिपुः कीर्तिमिन्द्रहस्तगतामिवेति वैधर्म्यदृष्टान्तः । अत्र कीर्तिशब्देन भार्या लक्ष्यते । हिरण्यकशिपुरिन्द्रहस्तगतां भार्यां पुनः ऋद्धिमित्यादीनां वास्तवार्थस्तु-सरामाऽहं तेऽखिलसम्पत्समृद्धिं ददामि मां रामेण सह संयोजयेत्याशङ्कच नाहं सम्पदाद्यर्थी किन्तु मोक्षकामी अतो यावन्मोक्षं त्वत्पादाब्जं न त्यजामीत्यभिप्रायेणाह—ऋद्धिं ममेत्यादिश्लोकचतुष्टयेन । हे सुभगे ! मम ऋद्ध्यादिकं पश्य । निक्षिप्तविजयः । स्वतःसिद्धविजय इत्यर्थः । वनगोचरः वनं जलं गोचरं निवासस्थानं यस्य सः नारायण इत्यर्थः । अत एव गतश्रीः गता प्राप्ता श्रीः लक्ष्मीः येन अत एव प्रतिभक्तसंरक्षणव्रतशीलः अत एव पितृवाक्यपरिपालनाय स्थण्डिलशायी यो रामः, अचीरवाससेति छेदः । चीरवासो रहितेन पीताम्बरधारिणेत्यर्थः । एतादृशेन तेन रामेण सह वा त्वम् इदानीं विद्यमानैश्वर्याद्यपेक्षया न किमपि करिष्यसीति शङ्के मन्ये अतो जीवति, मयि सतीति शेषः । रामस्त्वां द्रष्टुमपि नोपलप्स्यते न च मम हस्ततः त्वां राघवः प्राप्तुमर्हति, मद्धानन्तरं रामस्त्वां द्रष्टुमप्युपलप्स्यते न तु प्राप्तुमर्हतीति भावः । हिरण्यकशिपुः कीर्तिमिन्द्रहस्तगतामिव इति वैधर्म्यदृष्टान्तः । पुरा किल हिरण्यकशिपो
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नहीति । वाशब्दो ऽवधारणे, द्रष्टुमपि नोपलप्स्यत एवेत्यर्थः ।  
+दर्शनमात्रफलमपि दर्शनं (च) न प्राप्स्यतीत्यर्थः पुरो ऽग्रे बलाका येषां  
+ते पुरोबलाकाः तैः । अनेन मेघानामतिविपुलतोच्यते । महामेघेष्वेव  
+बलाकासञ्चारवर्णनात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु जीवति चेदानयेत्यत आह न हीति । हे वैदेहि रामः त्वां द्रष्टुमपि  
+नोपलभ्यते संभाव्यते । तत्र दृष्टान्तः पुरो ऽग्रे बलाका बकपङ्क्तयो येषां  
+तैर्मेघैरावृतां ज्योत्स्नामिव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1510,6 +2213,14 @@ Nor indeed, O Vaidehī, will Rāma even be able to catch sight of you, shrouded 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On the cold earth he lays his head, 
+Or is with toil and misery dead.
+
+And if perchance he lingers yet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1545,6 +2256,31 @@ Nor indeed, O Vaidehī, will Rāma even be able to catch sight of you, shrouded 
 
 Nor is Rāghava capable of recovering you from my hand, as Hiraṇyakaśipu [recovered] Kīrti when she had fallen into Indra’s hand (_indrahastagatām_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इन्द्रहस्तगतां कीर्ति कीर्तितुल्यां भार्यामिन्द्रहृतां नारदमुखेन प्रार्थनया यथा हिरण्यकशिपुः प्राप्तवान्, नैवं त्वां रामः प्राप्स्यतीति भावः । इयं च कथा भागवते प्रसिद्धेति तीर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न चापीति । हिरण्यकशिपुः कार्तिमिन्द्रहस्तगतामिवेति वैधर्म्यदृष्टान्तः ।  
+अत्र कीर्तिशब्देन भार्या लक्ष्यते । हिरण्यकशिपुरिन्द्रहस्तगतां भार्यां  
+पुनः प्राप्तवानित्येतत् भागवते प्रसिद्धम् । "व्यलुम्पन् राजशिबिरममरा  
+राज्यकाङ्क्षिणः । इन्द्रस्तु राजमहिषीं मातरं मम चाग्रहीत्  
+॥ "इत्यादिप्रह्लादवचनात्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऋद्धिमित्यादीनां वास्तवार्थस्तु सरामा ऽहं ते ऽखिलसम्पत्समृद्धिं ददामि मां रामेण सह संयोजयेत्याशङ्क्य नाहं सम्पदाद्यर्थी किन्तु मोक्षकामी अतो यावन्मोक्षं त्वत्पादाब्जं न त्यजामीत्यभिप्रायेणाह ऋद्धिं ममेत्यादिश्लोकचतुष्टयेन । हे सुभगे मम ऋद्ध्यादिकं पश्य । निक्षिप्तविजयः स्वतस्सिद्धविजय इत्यर्थः । वनगोचरः वनं जलं गोचरं निवासस्थानं यस्य सः नारायण इत्यर्थः । अत एव गतश्रीः गता प्राप्ता श्रीः लक्ष्मीः येन अत एव प्रतिभक्तसंरक्षणव्रतशीलः अत एव पितृवाक्यपरिपालनाय स्थण्डिलशायी यो रामः, अचीरवाससेति छेदः । चीरवासोरहितेन पीताम्बरधारिणेत्यर्थः । एतादृशेन तेन रामेण सह वा त्वम् इदानीं विद्यमानैश्वर्याद्यपेक्षया न किमपि करिष्यसीति शङ्के मन्ये अतो जीवति, मयि सतीति शेषः । रामस्त्वां द्रष्टुमपि नोपलप्स्यते न च मम हस्तात् त्वां राघवः प्राप्तुमर्हति, मद्वधानन्तरं रामस्त्वां द्रष्टुमप्युलप्स्यते प्राप्तुमप्यर्हतीति भावः । हिरण्यकशिपुः कीर्तिमिन्द्रहस्तगतामिव इति वैधर्म्यदृष्टान्तः । पुरा किल हिरण्यकशिपोर्भार्यां हृत्वा नारदमुखेन प्रार्थितः तस्मै पुनः प्रादादिति भागवते कथा ऽस्ति । तथा च भार्याहरणमेव कीर्तिहरणमिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । मम हस्तात् त्वां प्राप्तुं राघवो नार्हति । तत्र दृष्टान्तः  
+इन्द्रहस्तगतां कीर्तिं हिरण्यकशिपुरिव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1554,6 +2290,23 @@ Nor is Rāghava capable of recovering you from my hand, as Hiraṇyakaśipu [rec
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His eyes on thee shall ne'er be set.
+
+Could he, that mighty monarch, who 
+Was named Hiranyakas'ipu.
+
+Could he who wore the garb of gold 
+Win Glory back from Indra's hold?
+
+O lady of the lovely smile, 
+Whose eyes the sternest heart beguile,
+
+In all thy radiant beauty dressed 
+My heart and soul thou ravishest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1598,6 +2351,11 @@ one! O timid one! You are stealing my heart like a serpent stolen by Garuda.
 
 O lady of charming smile, charming teeth, and charming eyes, O graceful, timid one! You snatch away my heart just as Suparṇa [Garuda] snatches away a serpent (_pannagam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दौदासीन्यं निवारयितुमाह चार्विति । सुपर्णः पन्नगमिव मे मनस्त्वं हरसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1607,6 +2365,12 @@ O lady of charming smile, charming teeth, and charming eyes, O graceful, timid o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+What though thy robe is soiled and worn, 
+And no bright gems thy limbs adorn,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1643,6 +2407,23 @@ seeing you I am not getting happiness in my wives."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding you, slender and unadorned though clad in a rumpled silk garment (_kliṣṭakauśeyavasanām_), I find no delight (_ratim_) among my own wives (_sveṣu dāreṣu_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वेषु दारेषु मन्दोदर्यामपि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+क्लिष्टकौशेयेत्यस्य वास्तवार्थस्तु त्वां ममेष्टदेवतां दृष्ट्वा स्वेषु धनेषु च रतिं नोपलभामि, इष्टदेवतायास्तव दर्शनमात्रेणानन्दपूर्णो ऽहं सर्वतो निवृत्तोस्मीति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अनलंकृतामिति । अनलंकृतां त्वां त्वद्दुःखमित्यर्थः, दृष्ट्वा स्वेषु  
+दारेषु रतिं प्रीतिम् अहं नोपलभामि अतिदुःखितं मनः क्वापि न प्रवर्तते  
+इत्यर्थः । एतेन रावणस्य दयालुत्वं सूचितम्
 </details>
 </details>
 
@@ -1704,6 +2485,29 @@ of them."
 
 As many women endowed with every excellence as dwell in my inner apartments (_antaḥpuranivāsinyaḥ_)—exercise sovereignty (_aiśvaryam_) over them all, O Jānakī!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऐश्वर्यमाधिपत्यम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ललस्व प्रीतिं कुरु । "ललु ईप्सायाम्" इति धातुः ।
+
+ऐश्वर्यम् आधिपत्यम् ॥ ३१-३३ ॥ न राम इत्यस्य वास्तवार्थस्तु-रामः तपआदिना मया तुल्यो न भवति किन्तु निरवधिकषड्गुणैश्वर्यसम्पन्नो भगवान् श्रीरामो मत्तोप्यधिक एवेति भावः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऐश्वर्यम् आधिपत्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अन्तरिति । अन्तःपुरनिवासिन्यः सर्वगुणान्विताः मम भार्याः यावत्यः सन्ति  
+सर्वासां तासामैश्वर्यं तन्निरूपितेश्वरत्वं कुरु स्वस्मिन्संपादय
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1713,6 +2517,12 @@ As many women endowed with every excellence as dwell in my inner apartments (_an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thou unadorned art dearer far 
+Than all my loveliest consorts are.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1751,6 +2561,12 @@ serve you like the goddess of wealth."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 O lady with locks of dark-glossy hair (_asitakeśānte_), my women are the foremost in the three worlds (_trailokyapravarastriyaḥ_); they shall wait upon you just as the Apsarases wait upon Śrī!
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ममेति । हे असितकेशान्ते हे अबद्धकेशभागे अप्सरसः श्रियमिव त्रैलोक्य  
+प्रवरस्त्रियः त्वां परिचरिष्यन्ति
 </details>
 </details>
 
@@ -1808,6 +2624,17 @@ gems and wealth belonging to Kubera, all those three worlds and me."
 
 Whatever jewels and riches belonged to Vaiśravaṇa [Kubera], O fair-browed lady (_subhru_)—enjoy those and the worlds at your ease (_yathāsukham_) along with me, O fair-hipped one!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भुङ्क्ष्व स्वाधीनं कुरु ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यानीति । मयोपार्जितानि वैश्रवणे कुबेरे यानि रत्नानि धनानि च तानि मां  
+विष्णुलोकलक्ष्मीं च लोकांश्च भुङ्क्ष्व स्वाधीनत्वं प्रापयेत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1817,6 +2644,12 @@ Whatever jewels and riches belonged to Vaiśravaṇa [Kubera], O fair-browed lad
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+My royal home is bright and fair; 
+A thousand beauties meet me there.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1862,6 +2695,17 @@ equal by wealth, by brilliance and by fame."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Neither in asceticism, O queen, nor in strength, nor in heroic strides (_vikramaiḥ_), nor in wealth is Rāma equal to me, nor even in fiery energy (_tejasā_) or renown!
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+न राम इत्यस्य वास्तवार्थस्तु रामः तप आदिना मया तुल्यो न भवति किन्तु निरवधिक षड्गुणैश्वर्यसम्पन्नो भगवान् श्रीरामो मत्तेप्यधिक एवेति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामविषयकाशां निवर्तयितुमाह नेति । रामः तप आदिना मया तुल्यो न । एतेन स इह  
+नागमिष्यतीति सूचितम्
 </details>
 </details>
 
@@ -1923,6 +2767,29 @@ Sport according to comfort in me. Your relatives may sport together in you."
 
 Drink, roam, sport, and enjoy pleasures! I bestow upon you a store of wealth (_dhananicayam_) and the earth; revel in me at your ease, O lovely woman (_lalane_), and let your kinsmen, coming together, revel in you!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रदिश देह्यभितो मेदिनीमपीष्टेभ्यो देहि । लल ईप्सावती भव । ललन्तु प्राप्तसमस्तेप्सिता भवन्तु । प्रक्षिप्तोऽयम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पिब, भार्यार्थी हत्वा नारदमुखेन प्रार्थितः तस्मै पुनः प्रादादिति भागवते कथाऽस्ति । तथा च भार्याहरणमेव कीर्तिहरणमिति भावः ॥ २६-२९ ॥ क्लिष्टकौशेयेत्यस्य वास्तवार्थस्तु-त्वां ममेष्टदेवतां दृष्ट्वा स्वेषु धनेषु दारेषु च रतिं नोपलभामि, इष्टदेवतायास्तव दर्शनमात्रेणानन्दपूर्णोऽहं सर्वतो निवृत्तोस्मीति भावः ।  
+पिब, मद्विति शेषः । मयि लल रमस्व । वस्तुनस्तु-मयि भृत्ये सति लल ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पिब, मध्विति शेषः । मयि लल रमस्व । वस्तुतस्तु मयि भृत्ये सति लल
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपसंहरन्नाह पिबेति द्वाभ्याम् । मयि मत्समीपे विद्यमानान् भोगादीन्  
+पानादिकर्मीभूतान् कुरु प्रदिश यथेच्छं देहि च त्वयि समेत्य त्वत्समीपं  
+प्राप्य ते बान्धवाः यथासुखं ललन्तु वाञ्छया भोगादीन् प्राप्नुवन्तु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1934,6 +2801,12 @@ Drink, roam, sport, and enjoy pleasures! I bestow upon you a store of wealth (_d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But come, my glorious love, and be 
+The queen of all those dames and me.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1988,5 +2861,34 @@ at sea shore filled with groups of flowered trees and with humble bees."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With your limbs adorned with necklaces of spotless gold (_kanakavimalahārabhūṣitāṅgī_), roam with me, O timid one, through the seaside groves (_samudratīrajāni kānanāni_) overspread with networks of blossoming trees and humming with bees!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रत्यनीकेषु प्रतिसैनिकभावेषु ।  
+२३ ॥ ललस्वेप्सां कुरु । मत्प्रसादान्मयि प्रसादात् । ललन्त्या मदीप्सामनितप्रभावेण वर्धमानायाः ।  
+इति श्रीरामाभिरामे श्रीरामये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्डे विंशः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने विंशः सर्गः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कुसुमितेति । मया सह । वस्तुतस्तु सह एकदैव मया, संवर्द्धितानीति शेषः । काननानि विहर
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां विंशस्सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कुसुमितेति । कुसुमितैस्तरुजालैः सन्ततानि व्याप्तानि समुद्रतीरजानि मया  
+सर्वसंपत्या सह सहितानि काननानि कनकविमलहारभूषिताङ्गी त्वं विहर
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ सुन्दरकाण्डे विंशः  
+सर्गः
 </details>
 </details>

@@ -33,6 +33,26 @@ With folded hands, King Janaka responds to Sage Vasiṣṭha by proclaiming the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+When Vasiṣṭha had spoken thus, Janaka with clasped hands answered to him, saying,—It behove you to listen to our genealogy as related by myself.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then to the saint supremely wise 
+King Janak spoke in suppliant guise:
+
+'Deign, Hermit, with attentive ear, 
+Mv race's origin to hear.
+
+When kings a daughter's hand bestow, 
+'Tis right their line and fame to show.
+
+There was a king whose deeds and worth 
+Spread wide his name through heaven and earth,
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं ब्रुवाणं जनकः प्रत्युवाच कृताञ्जलिः ।  
@@ -100,6 +120,42 @@ especially when he offers a bride... thereby oh, great sage, let all be informed
 
 Whereas Daśaratha entrusted the proclamation of the groom’s dynasty to Vasiṣṭha, why does King Janaka recite the Videha genealogy himself instead of delegating it to Śatānanda? **Rāma Varmā (_Tilaka_)** explains that as the father of the bride (_kanyāpitṛtvāt_), humble self-declaration of one’s full lineage is required at the moment of _kanyādāna_, whereas **Śiromaṇi** (on v. 24) adds that the king’s personal recitation of his lineage betokens his overflowing joy (_harṣātiśayaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं वसिष्ठेन वरवंशकीर्तनपूर्वकं वधूवरणे कृते जनकः  
+स्ववंशविशुद्धताज्ञापनपूर्वकं कन्याप्रदानं प्रतिजानीते एकसप्ततितमे-- एवं  
+ब्रुवाणमित्यादि ॥ १।७१।१,२ ॥
+
+प्रथम इति । मिथिमारभ्यास्माकं जनकसञ्ज्ञेति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रदान इति । कुलजातेन सत्कुलप्रसूतेन । प्रदाने कन्याप्रदाने विषये कुलं वक्तव्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । कृताञ्जलिः प्रणयसूचकबद्धयुगलकरः जनकः एवं ब्रुवाणं वशिष्ठं  
+प्रत्युवाच । तद्वचनमेवाह हे मुनिश्रेष्ठ परिकीर्तितं कथ्यमानं नः अस्माकं  
+कुलं त्वं श्रोतुमर्हसि ते भद्रम्
+
+तत्र हेतुं वदन्नाह प्रदान इति । हे मुनिश्रेष्ठ हे महामते प्रदाने  
+कन्याप्रदानसमये कुलजातेन सत्कुलोद्भवेन पुंसा कुलं निरबशेष्ात एव वक्तव्यं  
+तत्तस्माद्धेतोः निबोध उद्यमानमस्मत्कुलं शृणु हिरेवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ दशरथापेक्षया अप्रभावात्, कन्यादातृत्वेन च जामातृवर्गे प्रभावस्यायुक्तत्वाच्च स्वयमेव स्ववंशपरम्परामाचष्टेएवमित्यादि । ब्रुवाणमिति । वसिष्ठमिति शेषः ॥ १ ॥
+
+(अप्रभावःप्रभावराहित्यम्)
+
+नरश्रेष्ठानां कुलंनरश्रेष्ठकुलं ॥ २ ॥
+
+(१ मुनिश्रेष्ठङ।च)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -109,6 +165,19 @@ Whereas Daśaratha entrusted the proclamation of the groom’s dynasty to Vasi�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+In the matter of disposal of daughters, O foremost of anchorets, one’s own line should be described by one boasting of a noble ancestry. Do you then, O mighty-minded one, listen to the same.
+
+There was a king famed over the three worlds by his own acts, Nimi—eminently pious and the foremost of those endowed with strength.
+</details>
+
+<details><summary>Griffith</summary>
+
+Nimi, most virtuous e'en from youth, 
+The best of all who love the truth,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -153,6 +222,17 @@ seraphic-souled and a best one among all stalwart emperors... [1-71-3]
 
 Tracing the Videha house to its founder Nimi, **Govindarāja** glosses _sattvavatām_ as ‘those endowed with heroic strength and fortitude’ (_balavatām_), while **Śiromaṇi** highlights _viśrutaḥ svena karmaṇā_—renowned across the three worlds through his own sacrifices and righteous rule.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३२ ॥ कालिन्दी तस्या नाम । अभ्युपागम्य शरणं गत्वाभ्यवादयच्च । चेन शुश्रूषणमप्यकरोत् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राजेति । स्वेन कर्मणा त्रिषु लोकेषु विश्रुतः परमधर्मात्मा सर्वसत्त्ववतां  
+वरः श्रेष्ठः निमिः राजा अभूत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -162,6 +242,20 @@ Tracing the Videha house to its founder Nimi, **Govindarāja** glosses _sattvava
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+His son was named Mithi, and Mithi’s son was Janaka. And from this king Janaka have we derived that word as applied to every one of us. And from Janaka sprang Udāvasu;
+</details>
+
+<details><summary>Griffith</summary>
+
+His son and heir was Mithi, and 
+His Janak, first who ruled this land.
+
+He left a son Udávasu, 
+Blest with all virtues, good and true.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -212,6 +306,38 @@ that Janaka it is Udaavasu who took birth... [1-71-4]
 
 On v. 4, **Tilaka** notes that the capital city Mithilā took its name from Nimi’s son Mithi (_mithināmnā ca mithileti_; cf. **Govindarāja’s** variant stating that Mithilā was founded by him). All three commentators explain _prathamo janakaḥ_: Mithi’s son was the first monarch personally named Janaka, and from him all subsequent kings of Videha inherited _Janaka_ as their dynastic title (_sarveṣām asmākaṃ janakaśabdavyavahārārthatve mūlabhūtaḥ_, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३३ ॥ पुत्रजन्मनि तद्विषयेऽभ्यवददुक्तवान् ।
+
+३४ ॥ गरेण सहितो जनिष्यतीत्यन्वयः । मा शुचः पतिमरणजं गरदानजं च शोकं त्यज । पुत्रेणैव सुखिनी भविष्यसीति भावः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्येति । प्रथमो जनकः, तत आरभ्य जनकशब्दवाच्याः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तस्य निमेः पुत्रः मिथिर्नामाभूत् । प्रथमः अस्मत्पूर्वजः जनकः  
+अस्मासु जनकशब्दव्यवहारप्रयोजकः मिथिपुत्रकः राजा जनको ऽभूत् । प्रशंसायां  
+कन् । जनकादपि उदावसुः अभूत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तस्य पुत्रो मिथिर्नाम निर्मिता २मिथिला यतः ।
+
+प्रथमो जनको नाम जनकादप्युदावसुः ॥ ४ ॥
+
+तस्य पुत्र इति । तस्य निमेः साम्पराये सति ऋषिभिस्तदुरोमथनेन निर्मितः--उत्पादितो मिथिर्नाम जज्ञे । यतः--येन मिथिना मिथिला पुरी च निर्मिता, स जज्ञे । तथा भागवते ज्ञेयम्--"ममन्थ स निर्मेर्देहं कुमारस्समजायतऽ इति ॥ ४ ॥
+
+( अयं च निमिः इक्ष्वाकुपुत्र इति उत्तरकाण्डे ५५ सर्गे उक्तम् ॥ श्रीभागवते च(९१३) द्रष्टव्यम् ।)
+
+(२ मिथिला येन निर्मिताङ।ज)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -221,6 +347,17 @@ On v. 4, **Tilaka** notes that the capital city Mithilā took its name from Nimi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Udāvasu’s son was the pious-souled Nandivardhana. And Nandivardha’s son was the heroic Suketu.
+</details>
+
+<details><summary>Griffith</summary>
+
+His son was Nandivardhan, dear 
+For pious heart and worth sincere.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -262,6 +399,13 @@ From Udaavasu it is noble souled Nandivardhana took birth, and Nandivardhana's s
 
 “From Udāvasu was born the righteous-souled Nandivardhana; and Nandivardhana’s valiant son was renowned by the name Suketu (_suketurnāma nāmataḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उदावसोरिति । उदावसोस्तु धर्मात्मा नन्दिवर्धनो जातः । नन्दिवर्धनसुतः  
+नन्दिवर्धनपुत्रस्तु शूरः सुकेतुर्नाम जातः नामतः प्रसिद्धमेतत् ।  
+वैशब्दस्त्वर्थे
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -279,6 +423,20 @@ Janaka continues the royal genealogy of Videha from Suketu’s son Devarāta—w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Suketu’s son was the mighty and righteous Devarata. And the Rājarṣi Devarāta’s son was Bṛhadratha.
+</details>
+
+<details><summary>Griffith</summary>
+
+His son Suketu, hero brave, 
+To Devarát, existence gave.
+
+King Devarát, a royal sage, 
+For virtue, glory of the age,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -323,6 +481,67 @@ who took birth, thus we have heard... [1-71-6]
 
 Continuing the unbroken father-to-son succession of Videha, Janaka names Suketu’s son Devarāta—the same royal sage whom he had earlier celebrated in Sarga 66 (1.66.8) as the custodian to whom the gods entrusted Śiva’s bow as a sacred deposit (_nyāsaḥ_)—followed by Devarāta’s son Bṛhadratha.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुकेतोरिति । सुकेतोरपि धर्मात्मा महाबलो देवरातो जातः ।  
+राजर्षेर्देवरातस्य तु बृहद्रथः स्मृतः । इतिस्त्वर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सुकेतोरपि धर्मात्मा देवरातो महाबलः ।
+
+देवरातस्य राजर्षेर्बृहद्रथ इति स्मृतः ॥ ६ ॥
+
+बृहद्रथस्य शूरो ऽभून्महा३वीरः प्रतापवान् ।
+
+महा४वीरस्य धृतिमान् सुधृतिस्सत्यविक्रमः ॥ ७ ॥
+
+सुधृतेरपि धर्मात्मा ५दुष्टकेतुस्सुधार्मिकः ।
+
+६दुष्टकेतोस्तु राजर्षेर्हर्यश्च इति विश्रुतः ॥ ८ ॥
+
+हर्यश्वस्य मरुः पुत्रो मरोः पुत्रः ७प्रतिन्धकः ।
+
+८ प्रतिन्धकस्य धर्मात्मा राजा कीर्तिरथस्सुतः ॥ ९ ॥
+
+पुत्रः कीर्तिरथस्यापि देवमीढ इति स्मृतः ।
+
+देवमीढस्य ९विबुधो विबुधस्य महीध्रकः ॥ १० ॥
+
+महीध्रकसुतो राजा कीर्तिरातो महाबलः ।
+
+कीर्तिरातस्य राजर्षेर्महारोमा व्यजायत ॥ ११ ॥
+
+महारोम्णस्तु धर्मात्मा स्वर्णरोमा व्यजायत ।
+
+स्वर्णरोम्णस्तु राजर्षेर्हस्वरोमा व्यजायत ॥ १२ ॥
+
+तस्य पुत्रद्वयं जज्ञे धर्मज्ञस्य महात्मनः ।
+
+ज्येष्ठो ऽहमनुजो भ्राता मम वीरः कुशध्वजः ॥ १३ ॥
+
+तस्येति । ह्रस्वरोम्णः इत्यर्थः ॥ १३ ॥
+
+(१ उपावसोस्तुङ।)
+
+(२ नन्दिवर्धसुतः शूरःङ।)
+
+(३ वीर्यःङ)
+
+(४ वीर्यस्यङ)
+
+(५ धृष्टकेतोस्तुङ।)
+
+(६ धृष्टकेतुङ)
+
+(७ प्रतीन्धकः, प्रतीन्धनःङ)
+
+(८ प्रतीन्धकस्य, प्रतीन्धनस्यङ)
+
+(९ सुविधो सुविधस्यङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -332,6 +551,23 @@ Continuing the unbroken father-to-son succession of Videha, Janaka names Suketu�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Bṛhadratha’s son was the heroic and puissant Mahāvīra. And Mahāvīra’s son was Sudhṛti, endowed with fortitude and having truth for prowess.
+</details>
+
+<details><summary>Griffith</summary>
+
+Begot Vrihadratha; and he 
+Begot, his worthy heir to be,
+
+The splendid hero Mahábir 
+Who long in glory governed here.
+
+His son was Sudhriti, a youth 
+Firm in his purpose, brave in sooth,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -376,6 +612,12 @@ from Mahaaviira... [1-71-7]
 
 On v. 7cd (_mahāvīrasya dhṛtimān sudhṛtiḥ satyavikramaḥ_), **Govindarāja** points out that the poet attaches the two adjectives _dhṛtimān_ (‘endowed with unshakable fortitude’) and _satyavikramaḥ_ (‘of unfailing valor’) specifically to reveal that King Sudhṛti’s name was an _anvarthasaṃjñā_—a name true to its literal meaning (_sudhṛtir ity anvarthasaṃjñājñāpanārthaṃ viśeṣaṇadvayam_). Similarly, **Śiromaṇi** connects _dharmātmā_ and _sudhārmikaḥ_ in v. 8ab as cause and effect: because Dhṛṣṭaketu’s mind was steeped in _dharma_ (_dharmabuddhiḥ_), his conduct was supremely righteous (_ata eva sudhārmikaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बृहद्रथस्येति । शूरः प्रतापवान् महावीरः महावीरनामा बृहद्रथस्य पुत्रो  
+ऽभूत् । धृतिमान् सत्यविक्रमः महावीरस्य पुत्रः सुधृतिः सुधृतिनामाभूत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -385,6 +627,17 @@ On v. 7cd (_mahāvīrasya dhṛtimān sudhṛtiḥ satyavikramaḥ_), **Govindar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Sudhṛtia’s son was the pious-spirited and eminently righteous Dhīṣṭaketu. And the Rājarṣi Dhīṣṭaketu’s son was Haryaśva.
+</details>
+
+<details><summary>Griffith</summary>
+
+His son was Dhristaketu, blest 
+With pious will and holy breast.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -421,6 +674,12 @@ highly renowned Haryashva is the son... [1-71-8]
 
 “Sudhṛti’s righteous-souled and deeply pious son was Dhṛṣṭaketu; and the son of the royal sage Dhṛṣṭaketu was renowned as Haryaśva.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुधृतेरिति । धर्मात्मा धर्मबुद्धिः अत एव सुधार्मिकः सुधृतेरपि पुत्रः  
+धृष्टकेतुः राजर्षेर्धृष्टकेतोस्तु पुत्रः हर्यश्व इति विश्रुत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -430,6 +689,23 @@ highly renowned Haryashva is the son... [1-71-8]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Haryaśva’s son was Maru; and Maru’s son was Pratīndhaka. And Pratīndhaka’s son was the righteous king Kīrtiratha.
+</details>
+
+<details><summary>Griffith</summary>
+
+The fame of royal saint he won: 
+Haryas'va was his princely son.
+
+Haryas'va's son was Maru, who 
+Begot Pratíndhak, wise and true.
+
+Next Kírtiratha held the throne, 
+His son, for gentle virtues known.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -474,6 +750,12 @@ Haryashva's son is Maru, and Maru's, son is Pratiindhaka, and the son of Pratiin
 
 In the sequence Haryaśva → Maru → Pratīndhaka → Kīrtiratha → Devamīḍha → Vibudha → Mahīdhraka, **Govindarāja** records the variant spelling _Prasindhaka_ for _Pratīndhaka_.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हर्यश्वस्येति । श्रुतो विख्यातः हर्यश्वस्य पुत्रो मरुरभूत् । मरोः पुत्रः  
+प्रतीन्धकः धर्मात्मा प्रतीन्धकस्य सुतः राजा कीर्तिरथः श्रुतः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -483,6 +765,17 @@ In the sequence Haryaśva → Maru → Pratīndhaka → Kīrtiratha → Devamī�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Kīrtiratha’s son was Devamīḍha, and Devamīḍha’s Vibudha, and Vibudha’s Mahīdhraka.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then followed Devamidha, then 
+Vibudh, Mahándhrak, kings of men.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -521,6 +814,17 @@ The son of Kiirtiratha is remembered as Devamiidha, and the son of Devamiidha is
 
 “Kīrtiratha’s son is remembered as Devamīḍha; Devamīḍha’s son was Vibudha, and Vibudha’s son was Mahīdhraka.”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुत्रः कीर्तिरथस्यापि देवमीढ इति स्मृतः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पुत्र इति । कीर्तिरथस्यापि पुत्रः देवमीढ इति स्मृतः देवमीढस्य विबुधः  
+स्मृतः विबुधस्य पुत्रः महीध्रकः स्मृतः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -538,6 +842,17 @@ Tracing the line through Kīrtirāta, Mahāroman, and Svarṇaroman to his fathe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Mahīdhraka’s son was king Kīrtirāta endowed wūth great strength. And the Rājarṣi Kīrtirāta had Mahāroman born to him.
+</details>
+
+<details><summary>Griffith</summary>
+
+Mahándhrak's son, of boundless might, 
+Was Kírtirát, who loved the right.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -581,6 +896,19 @@ Mahiidraka's son is the great mighty king Kiirtiraata, and the son born to sagel
 
 Concluding the twenty-generation genealogy of the Videha kings (Nimi → Mithi → Janaka I → Udāvasu → Nandivardhana → Suketu → Devarāta → Bṛhadratha → Mahāvīra → Sudhṛti → Dhṛṣṭaketu → Haryaśva → Maru → Pratīndhaka → Kīrtiratha → Devamīḍha → Vibudha → Mahīdhraka → Kīrtirāta → Mahāroman → Svarṇaroman → Hrasvaroman), King Sīradhvaja Janaka identifies himself and Kuśadhvaja as the two sons of Hrasvaroman.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३५ ॥ ऽपतिना रहिताऽ इति पाठे नाभाव आर्षः । तस्माच्च्यवनप्रसादात् । व्यजायतासूत ।
+
+३६ ॥ यतो गरेण सह जातोऽतः सगरो नाम्नाभवत् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+महीध्रकेति । महाबलः राजा महीध्रकसुतः कीर्तिरातो व्यजायत । राजर्षेः  
+कीर्तिरातस्य पुत्रो महारोमा व्यजायत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -590,6 +918,19 @@ Concluding the twenty-generation genealogy of the Videha kings (Nimi → Mithi �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Mahāroman, the virthous Svarṇaroman. And the Rājarṣi Svarṇaroman had Hrasvaroman born to him.
+</details>
+
+<details><summary>Griffith</summary>
+
+He passed away, a sainted king, 
+And Maháromá following
+
+To Swarnaromá left the state. Then Hras'varomá, good and great,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -628,6 +969,12 @@ From Mahaaroma it is the virtue-souled Swarnaroma, and from kingly sage Swarnaro
 
 “From Mahāroman was born the righteous-souled Svarṇaroman; and from the royal sage Svarṇaroman was born Hrasvaroman.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+महारोम्ण इति । महारोम्णस्तु स्वर्णरोमाव्यजायत । राजर्षेः स्वर्णरोम्णस्तु  
+ह्रस्वरोमा व्यजायत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -637,6 +984,20 @@ From Mahaaroma it is the virtue-souled Swarnaroma, and from kingly sage Swarnaro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This high-souled king conversant with morality had two sons: the elder, myself the younger, even my brother, who was the elder son, and consigning to my care Kuśadhvaja, our father sought the forest.
+</details>
+
+<details><summary>Griffith</summary>
+
+Succeeded, and to him a pair 
+Of sons his royal consort bare,
+
+Elder of these I boast to be: 
+Brave Kus'adhwaj is next to me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -682,6 +1043,12 @@ brave Kushadhvaja... [1-71-13]
 
 “That great-souled king, knower of _dharma_, had two sons: I am the elder (_jyeṣṭho &#x27;ham_), and my heroic younger brother is Kuśadhvaja (_anujo bhrātā mama vīraḥ kuśadhvajaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । धर्मज्ञस्य महात्मनस्तस्य ह्रस्वरोम्णो राज्ञः पुत्रद्वयं जातं  
+ज्येष्ठः तत्र पूर्वजो ऽहं वीरः कुशध्वजो ममानुजो भ्राता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -691,6 +1058,15 @@ brave Kushadhvaja... [1-71-13]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Me then, the elder of the twain, 
+My sire anointed here to reign.
+
+He bade me tend my brother well, 
+Then to the forest went to dwell.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -741,6 +1117,37 @@ after Kushadhvaja in me, he departed to forests... [1-71-14]
 
 How do the two accusatives _kuśadhvajam_ and _bhāram_ construe in v. 14cd? **Rāma Varmā (_Tilaka_)** offers two elegant explanations: first, taking _bhāram_ in apposition to _kuśadhvajam_ in the sense of ‘entrusting Kuśadhvaja to me as a sacred charge to be nurtured’ (_kuśadhvajaṃ bhāraṃ bharaṇīyam_, endorsed also by **Govindarāja**: _bhāraṃ bharaṇīyaṃ poṣaṇīyam iti yāvat_); or second, supplying a conjunctive _ca_ to mean ‘entrusting both Kuśadhvaja and the burden of the state to me’ (_kuśadhvajaṃ bhāraṃ rājyabhāraṃ ca mayi samāveśya_, endorsed by **Śiromaṇi**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+४३ ॥ यद्यपि वंशपरम्परा पुराणादिष्वन्यथा दृश्यते, तथापि तत्र कल्पभेदेन विरोधपरिहारः । एकस्यानेकात्मकत्वाद्वा । आदीति । आदितो ब्रह्माणमारभ्य वंशेन शुद्धानां वीराणां सत्यवादिनां संबन्धिनो रामलक्ष्मणयोरित्यर्थः ।
+
+४५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलक आदिकाव्ये बालकाण्डे सप्ततितमः सर्गः ।
+
+७० ॥ अथ जनकः कन्यापितृत्वाज्जामातृवर्गे प्रभुताया अनौचित्येन स्ववंशं स्वयमेवाह-एवमिति । ब्रुवाणं वसिष्ठम् । अस्माभिः परिकीर्तितं नोऽस्माकं कुलं श्रोतुमर्हसि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मां त्विति । कुशध्वजं भारं भरणीयमिति यावत् । यद्वा कुशध्वजं भारं राज्यभारं च मयि समावेश्य स्थापयित्वा वनं गत इत्यन्वयः
+
+वृद्ध इति । धुरं राज्यभारम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मामिति । नराधिपः पिता स ह्रस्वरोमा ज्येष्ठं मां राज्ये ऽभिषिच्य भारं  
+राज्यपालनादि कुशध्वजं च मयि समावेश्य वनं गतः । तुश्चार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कुशध्वजं राज्यभारं च मयि समावेश्येत्यर्थ । सरिध्वजाख्य इत्यर्थः । "सीता सीराग्रतो जाता तस्मात्सीरध्वजः स्मृतः" इति पुराणम् ॥ १४ ॥
+
+(भारं--भरणीयं पोषणीयमित्यर्थः । मयि कुशध्वजं भारं समावेश्येत्यन्वयः ।)
+
+(भागवतं--११३१०)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -750,6 +1157,20 @@ How do the two accusatives _kuśadhvajam_ and _bhāram_ construe in v. 14cd? **R
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And on my aged sire ascending heaven, I righteously ruled the kingdom and cherished my brother Kuśadvaja resembling a celestial, with the eye of affection.
+</details>
+
+<details><summary>Griffith</summary>
+
+He sought the heavens, and I sustained 
+The burden as by law ordained,
+
+And noble Kus'adhwaj, the peer 
+Of Gods, I ever held most dear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -795,6 +1216,12 @@ around the burden of this kingship... [1-71-15]
 
 All three commentators gloss _dhuram_ as the burden of royal governance (_rājyabhāram_), and **Tilaka** glosses _snehāt paśyan_ as ‘cherishing and protecting with paternal affection’ (_pālayan_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वृद्ध इति । वृद्धे पितरि स्वर्याते प्राप्ते सति देवसङ्काशं भ्रातरं  
+कुशध्वजं स्नेहात्पश्यन् सन् धर्मेण धुरं राज्यभारमहमावहम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -812,6 +1239,17 @@ Janaka recounts how King Sudhanvā of Sāṅkāśyā besieged Mithilā demanding
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+It came to pass that on one occasion a certain powerful king named Sudhanvan came before Mithilā intending to lay siege to it.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then came Sánkás'yá's mighty lord, 
+Sudhanvá, threatening siege and sword,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -864,6 +1302,37 @@ Then after sometime, a valorous king named Sudhanva came beleaguering Mithila, f
 
 Explaining why Kuśadhvaja rules in Sāṅkāśyā (as mentioned in 70.2–3), Janaka recalls how King Sudhanvā of Sāṅkāśyā marched on Mithilā to besiege it (_avaroddhum_, **Tilaka** and **Govindarāja**). **Govindarāja** derives _avarodhakaḥ_ by Pāṇini 3.3.10 with the _ṇvul_ (_-aka_) suffix expressing purpose (‘coming in order to besiege Mithilā’).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भारं भरणीयम्, पोषणीयमिति यावत्
+
+कस्यचित्कालस्य कस्मिंश्चित्काले गते । अवरोधकः अवरोद्धुमित्यर्थः ।  
+"तुमुन्ण्वुलौ क्रियायां क्रियार्थायाम्" इति ण्वुल् ॥ १।७१।१६,१७ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कस्येति । तस्याप्रदानात् तस्य उभयस्य अप्रदानात् । साङ्काश्यमिति सुधन्वनगरनाम । अवरोधको ऽगमत् अवरोद्धुमागतवानित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कस्येति । अथ अनन्तरं कस्यचित्कालस्यापगमे सति वीर्यवान् राजा सुधन्वा  
+साङ्काश्यात् साङ्काश्याभिधात् पुरात्स्वनगरात् अवरोधकः सन्नेव मिथिलामगमत्  
+। तुशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कस्य चित्त्वथ कालस्य सांकाश्यादगमत्पुरात् ।
+
+सुधन्वा वीर्यवान् राजा मिथिलामवरोधकः ॥ १६ ॥
+
+मिथिलामवरोधकः अगमदिति । अवरोद्धुमागतवानित्यर्थः । ऽतुमुण्वुलौ क्रियायां क्रियार्थायाम्ऽ इति ण्वुल् । ऽअकेनोर्मविष्यदाधमर्ण्ययोःऽ इति कर्मणि षष्ठीनिषेधः ॥ १६ ॥
+
+(मिथिलामवरोधकः मिथिलामगमत्प्राप्तवान् । )
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -873,6 +1342,20 @@ Explaining why Kuśadhvaja rules in Sāṅkāśyā (as mentioned in 70.2–3), J
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+He sent word to me, saying, ‘Do you give me the all-excellent bow of Śiva, as well as your daughter, the lotus-even Sītā.’
+</details>
+
+<details><summary>Griffith</summary>
+
+And bade me swift on him bestow 
+S'iva's incomparable bow,
+
+And Sítá of the lotus eyes: 
+But I refused each peerless prize.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -915,6 +1398,23 @@ me... [1-71-17]
 
 “And he sent word to me demanding: ‘Let the peerless bow of Śiva and the lotus-eyed maiden Sītā be given to me (_śaivaṃ dhanur anuttamam sītā ca kanyā padmākṣī mahyaṃ vai dīyatām iti_)!’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३ ॥ तस्य निमेः । मिथिनाम्ना च मिथिलेति । प्रथमो जनकः सर्वेषामस्माकं जनकशब्दव्यवहारार्थत्वे मूलभूतः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स मत्पुरावरोधक एव सुधन्वा अनुत्तमं शैवं धनुः पद्माक्षी सीता  
+कन्या च मह्यमेव दीयतामिति वचनं प्रेषयामास दूतद्वारा कथयामासेत्यर्थः ।  
+चवैशब्दावेवार्थौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शैवं धनुस्सीता कन्या चेति उभयं मह्यं दीयतामिति प्रेषयामास । दूतानिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -924,6 +1424,17 @@ me... [1-71-17]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And is consequence of my not granting him either, king Sudhanvan, O Brahmarṣi, entered into hostilities with me; but he was both defeated and slain by me in the encounter.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then, host to host, we met the foes, 
+And fierce the din of battle rose,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -974,6 +1485,25 @@ in that war I have put that Sudhanva to the sword..." [1-71-18]
 
 In v. 18a, **Tilaka**, **Śiromaṇi**, and **Govindarāja** note that the singular pronoun _tasya_ refers collectively to the two demanded treasures—Śiva’s bow and Sītā (_tasyoktavastudvayasya_, **Tilaka**; _sītādhanuṣor apradānāt_, **Govindarāja**). In v. 18c, **Govindarāja** reads _abhimukho_ (slain while fighting face-to-face), whereas **Tilaka** and **Śiromaṇi** read _vimukho_ (routed in battle). After slaying Sudhanvā, Janaka installed Kuśadhvaja on the throne of Sāṅkāśyā.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+४ ॥ नाम प्रसिद्धम् । नामतः सुकेतुरित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । हे भगवन् तस्य याचितपदार्थद्वयस्य अप्रदानान्मया सह  
+युद्धमासीत्सुधन्वन इति शेषः । विमुखः पराजितः स राजा सुधन्वा मयैव रणे हतः  
+। तु शब्दएवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तस्येति । उक्तोभयवस्तुन इत्यर्थः । अभिमुखः--युद्धाभिमुखः । सुधन्वेति । ऽवा संज्ञायांऽ इत्यानङ् ॥ १८ ॥
+
+(वस्तुतस्त्विदं व्याख्यानं १६ तमश्लोकव्याख्यानावसरे युक्तम् ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -983,6 +1513,20 @@ In v. 18a, **Tilaka**, **Śiromaṇi**, and **Govindarāja** note that the singu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O foremost of ascetics, slaying king Sudhanvan. I installed in Sāṅkāśyā my heroic brother Kuśadhvaja.
+</details>
+
+<details><summary>Griffith</summary>
+
+Sudhanvá, foremost of his band, 
+Fell smitten by my single hand.
+
+When thus Sánkás'yá's lord was slain, 
+I sanctified, as laws ordain,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1019,6 +1563,12 @@ Saamkaasha... [1-71-19]
 
 “Having slain that ruler of men Sudhanvā, O best of sages, I consecrated my valiant brother Kuśadhvaja as king in the city of Sāṅkāśyā (_sāṃkāśye bhrātaraṃ śūram abhyaṣiñcaṃ kuśadhvajam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निहत्येति । हे मुनिरेष्ठ नराधिपं तं सुधन्वानं निहत्य साङ्काश्ये  
+सुधन्वनगरे शूरं भ्रातरं कुशध्वजमहमभ्यषिञ्चम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1028,6 +1578,24 @@ Saamkaasha... [1-71-19]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus one, O mighty anchorite, is my younger brother, and I am his elder. O powerful ascetic, well pleased will I confer on you these as your daughter-in-law,
+
+Sītā on Rāma, good betide you, and Urmilā on Lakṣmaṇa.
+</details>
+
+<details><summary>Griffith</summary>
+
+My brother in his stead to reign, 
+Thus are we brothers, Saint most high
+
+The younger he, the elder I. 
+Now, mighty Sage, my spirit joys
+
+To give these maidens to the boys. Let Sítá be to Ráma tied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1081,6 +1649,27 @@ brides with a highly gladdened heart... Seetha for Rama, and Urmila for Lakshman
 
 Why does Janaka say ‘I give the two brides to you, O bull among sages’ (addressing Vasiṣṭha)? **Govindarāja** explains that because Vasiṣṭha formally solicited the brides on behalf of the princes in 70.45 (_varaye_), Janaka addresses his formal acceptance to Vasiṣṭha as their representative (_vasiṣṭhena varaṇāt te dadāmīty uktam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हे महामुने एष कुशध्वजः कनीयान् मे भ्राता अहं ज्येष्ठः । प्रासङ्गिकं  
+समाप्य प्रकृतमाह ददामीति । हे मुनिपुङ्गव परमप्रीतः  
+स्वेप्सितप्राप्त्यातिप्रमोदविशिष्टो ऽहं ते तुभ्यं वध्वौ स्नुषे ददामि तव  
+समीपे वध्वौ सुते इति वा
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कनीयानेष मे भ्राता अहं ज्येष्ठो महामुने
+
+ददामि परमप्रीतो बध्वौ ते मुनिपुङ्गव ॥ २० ॥
+
+सीतां रामाय, भद्रं ते, ऊर्मिळां लक्ष्मणाय च ॥ २१ ॥
+
+ऊर्मिलामिति । योनिजां निजपुत्रीमित्यर्थः ॥ २१ ॥
+
+(यद्यपि रामेणैव धनुर्भङ्गः कृतः, तथापि तादृशशक्तेः लक्ष्मणे ऽपि दर्शनात् तद्वीर्यमेवोर्मिलाया अपि शुल्कमित्यर्थः । हे मुनिपुङ्गवते बध्वौ परमप्रीतो दद्रामीत्यन्वयः । एतदेव विवृणोति उत्तरार्धेन ।)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1100,6 +1689,16 @@ Janaka thrice pledges Sītā to Rāma and Ūrmilā to Lakṣmaṇa, and invites 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, I take oath thrice that, without doubt, I will with a glad heart confer upon you, O potent ascetic, as your daughters-in-law my second daughter Urmilā and also Sītā resembling the daughter of a celestial, having prowess assigned for her dower.
+</details>
+
+<details><summary>Griffith</summary>
+
+And Urmilá be Lakshman's bride.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1162,6 +1761,47 @@ of 'munipungava.'
 
 **Tilaka** and **Govindarāja** note that while Sītā is _ayonijā_, Ūrmilā is Janaka’s biological daughter (_ūrmilāṃ yonijāṃ nijaputrīm_, **Tilaka**; _janakasyaurasaputrī_, **Govindarāja**), and **Govindarāja** adds that _vīryaśulkām_ extends to Ūrmilā since Rāma’s breaking of the bow won both brides. Repeating his pledge thrice (_trir vadāmi_) seals the gift in thought, word, and deed (_trivāraṃ tribhiḥ karaṇair vā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धुरं राज्यभारम् । स्नेहात्पश्यन्पालयन् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वध्वावित्युक्तं व्यवस्थया दर्शयति--सीतामित्यर्द्धेन
+
+उक्तमर्थं सनिमित्तमुपपादयतिवीर्येति । वीर्यशुल्कामित्येतदूर्मिलाया अपि  
+विशेषणम् । यद्यपि रामेणैव धनुर्भङ्गः कृतः तथापि तादृशशक्तेर्लक्ष्मणे ऽपि  
+दर्शनात्तद्वीर्यमेव ऊर्मिलाया अपि शुल्कमित्यर्थः । ऊर्मिला  
+जनकस्यौरसपुत्री । त्रिः त्रिवारं त्रिभिः करणैर्वा
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वीर्यशुल्कामिति । त्रिर्ददामि त्रिभिः करणैर्ददामीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दानकर्मीभूते विभजन्नाह सीतामिति । सीतां रामाय ददामि ऊर्मिलां तु  
+लक्ष्मणाय ददामि ते भद्रम् । वैत्वर्थे । अर्धं पृथक् भङ्ग्यन्तरेण  
+पुनस्तदेव राजानं प्रत्याह वीर्यशुल्कामिति । रघुनन्दन हे दशरथ  
+वीर्यशुल्कां सुरसुतोपमां मम सुतां सीतां द्वितीयामूर्मिलां च परमप्रीतो  
+ऽहं त्रिर्ददामि अत्र संशयो नैव यतः परमप्रीतो ऽहं ददामि अतस्ते वध्वौ ।  
+एवशब्दो हेत्वर्थे । सार्धश्लोक एकान्वयी ॥ १।७१।२१,२२ ॥
+
+विवाहोचितक्रियाप्रवृत्त्यै रजानं प्रार्थयन्नाह रामेति । हे राजन्  
+रामलक्ष्मयोर्गोदानं तदुपलक्षितसमावर्तनोचितं कर्म कारयस्व ततो ऽनन्तरं  
+वैवाहिकं विवाहोचितं पितृकार्यं च कुरु । ह अतीव हर्षः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+त्रिर्ददामीति । उक्तार्थमितिशेषः । ऽत्रिषत्या हि देवाःऽ इति न्यायादित्याशयः ॥ २२ ॥
+
+(१ एतदनन्तरं ऽददामि परमप्रीतो बध्वौ ते रघुनन्दनऽ इत्यधिकं क्कचित्ङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1171,6 +1811,19 @@ of 'munipungava.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you now, O king, give away kine on behalf of the nuptials of Rāma and Lakṣmaṇa; and also perform their ancestral rites, good to you; and then complete the marriage ceremony.
+</details>
+
+<details><summary>Griffith</summary>
+
+First give, O King, the gift of cows,
+
+As dowry of each royal spouse, 
+Due offerings to the spirits pay,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1230,6 +1883,37 @@ hair itself is not there...' is the objection. Whether they have hair or not, th
 
 All three commentators explain _godānam_ as the pre-nuptial _keśānta_ or _samāvartana_ sacrament (in which the hair, _gāvaḥ keśāḥ_, is ritually tonsured and kine are gifted), and _pitṛkāryam_ as the auspicious _nāndīmukha-śrāddha_.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गोदानं नाम, विवाहपूर्वसमयनियतं किञ्चित्कर्म । गावः केशाः दोःपादमूलरोमाणि  
+च यत्र खण्यन्ते तदेतद्गोदानं नाम समावर्तनाख्यं कर्मेत्याहुः । वैवाहिकं  
+पितृकार्यं नान्दीश्राद्धम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रामेति । गोदानं विवाहाङ्गभूतम् । वैवाहिकं विवाहकाले कर्तव्यम् । पितृकार्यं नान्दीमुखम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गोदानमिति कर्मनाम । गावो रोमाणि, दोःपन्मूलगान्यपि, यत्र दीयन्ते खण्ड्यन्ते तदेतत् गोदानम्, समावर्तनकर्मेति यावत् । वैवाहिकं--पितृकार्यं नान्दीश्राद्धम् ॥ २३ ॥
+
+( एवं वसिष्ठं प्रत्युक्त्वा ततः दशरथं प्रत्याहरामेत्यादि ।)
+
+( गोदानं नाम विवाहपूर्वसमनियत किञ्चित्कर्म । गावः--केशाः दोः पादमूल रोमाणि च यत्र खण्ड्यन्ते तत् गोदानं नाम समावर्तनाख्यं कर्मेत्याहुःगो।)
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे एकसप्ततितमस्सर्गः
+
+--
+
+ततो वैवाहिकं--विवाहप्रयोजनं विचित्रवस्त्राभरणाद्यलंकारादिलक्षणं ऽतदस्य प्रयोजनम्ऽ इति ठक् । मघानक्षत्रयुक्तः कालः मघः,ऽ चन्द्रः । अत्रार्थजस्याणस्तु ऽलुबविशेषेऽ इति लुप् । फल्गुन्यामुत्तर इति । उत्तरस्यामिति यावत् । रामलक्ष्मणयोरर्थे--प्रजाधर्मप्रयोजनाय सुखोदयं, व्याकृतं, दानंकन्यादानमवश्यं कार्यमिति उपसंहारः । भद्र (२४) मानः सर्गः ॥ २४ ॥
+
+(तव मिथिलाप्रवेशात् तृतीयदिवसे, यज्ञसमाप्तेः तृतीयदिवसे वा ऽद्य मघानक्षत्रम् । फल्गुन्यां--पूर्वफल्गुनीनक्षत्रे, उत्तरेश्रेष्ठे अत एवभगो यत्र प्रजापतिः इत्यनेनाविरोधः । भगो हि पूर्वफल्गुनीदेवः उत्तरफल्गुन्यास्त्वर्यमेति बोध्यम्, ऽमघा नक्षत्रं पितरो देवताः फल्गुनी नक्षत्रं, अर्यमा देवता फल्गुनी लक्षत्रं, भगो देवताऽ इति तैत्तरीयसंहितायां ऽअर्यम्णः पूर्वे फल्गुनी, भगस्योत्तरेऽ इति तद्ब्राह्मणे चोक्तत्वात् यथाश्रुतमेव सम्यक्ति । अद्यअस्मिन् दिवसे मघा नक्षत्रमस्ति, अतः तृतीयदिवसे उत्तरे फलगुन्यांउत्तरफलगुन्यांशि)
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे एकसप्ततितमस्सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1240,6 +1924,26 @@ All three commentators explain _godānam_ as the pre-nuptial _keśānta_ or _sam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+To-day the star Maghā is on the ascendant. On the third day, my master, when the Phalguna will be on the north, do you, O monarch, perform the marriage ceremony. Do you now, however, dispense gifts for invoking blessings upon Rāma and Lakṣmaṇa.
+</details>
+
+<details><summary>Griffith</summary>
+
+And solemnize the wedding-day. The moon tonight, O royal Sage,
+
+In Maghá's House takes harbourage; 
+On the third night his rays benign
+
+In second Phálguni will shine: 
+Be that the day, with prosperous fate,
+
+The nuptial rites to celebrate.' [^gr1_1_71_p2_n1]
+
+[^gr1_1_71_p2_n1]: 'In the setting forth of these royal genealogies the Bengal recension varies but slightly from the Northern. The first six names of the genealogy of the Kings of Ayodhyá are partly theogonical and partly cosmogonical; the other names are no doubt in accordance with tradition and deserve the same amount of credence as the ancient traditional genealogies of other nations.' GORRESIO.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1318,6 +2022,54 @@ a problem, and dating with Ramayana prospered.
 **71.24 (Astrological Exegesis of maghā hy adya ... phalgunyām uttare)**
 
 While some construed _tṛtīyadivase_ with _adya_ and took _phalgunyām uttare_ as ‘tomorrow in Pūrva-Phalgunī,’ **Tilaka**, **Śiromaṇi**, and **Govindarāja** establish the literal reading (_yathāśrutam eva samyag iti tattvam_): today is _Maghā_; on the third day hence (_tṛtīyadivase_), under _Uttara-Phalgunī_ (_phalgunyām uttare_), celebrate the wedding—citing the _Taittirīya Brāhmaṇa_ (_aryamṇaḥ pūrve phalgunī bhagasyottare_) and _Jyotiṣa_ (_trīṇy uttarāṇy api..._) to show that Bhaga presides over _Uttara-Phalgunī_, whereas _Pūrva-Phalgunī_ is unfit for marriage.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये बालकाण्डे एकसप्ततितमः सर्गः ।  
+१२ ॥ तस्य ह्रस्वरोम्णः । ज्येष्ठोऽहम् । ममानुजः कुशध्वजः ।  
+१३ ॥ स मम पिता मां ज्येष्ठं तु राज्येऽभिषिच्य कुशध्वजं भारं भरणीयम्, यद्वा कुशध्वजं भारं राज्यभारं च, मयि समावेश्य स्थापयित्वा वनं गत इत्यन्वयः ।  
+१५ ॥ सांकाश्यमिति सुधन्वनगरनाम । अवरोधकोऽगमत् । अवरोद्धुमागतवानित्यर्थः ।  
+शैव धनः सीता च कन्या मह्यं दीयतामिति दूतन्प्रेषयामास मे इत्यन्वयः ।  
+१८ ॥ सांकाश्ये सुधन्वनगरे ।  
+२० ॥ ऊर्मिलां योनिजां निजपुत्रीम् ।  
+२१ ॥ त्रिवदामि । उक्तमपि दार्यायित्याशयः ।  
+२२ ॥ गोदानं समावर्तनम् । वैवाहिकं विवाहादौ कर्तव्यम् । पितृकार्यं नान्दीमुखश्राद्धम् ।  
+२३ ॥ अद्य तृतीयदिवसे तव मिथिलाप्रवेशात्तृतीयदिवसे यज्ञसमाप्तेस्तृतीयदिवसे वाद्य मघानक्षत्रम् । फल्गुन्यां पूर्वफल्गुनीनक्षत्रे । उत्तरे श्रेष्ठे । अतएव ऽभगो यत्र प्रजापतिःऽ इत्यनेनाविरोधः । भगो हि पूर्वफल्गुनीदेवः, उत्तरफल्गुन्यास्त्वर्यमेति बोध्यम् । वैवाहिकं विवाहम् । विनयादित्वाट्ठक् । ऽमघानक्षत्रं पितरो देवताः, फल्गुनीनक्षत्रमर्यमा देवता, फल्गुनीनक्षत्रं भगो देवताऽ इति तैत्तिरीयसंहितायाम् । ऽअर्यम्णः पूर्वे फल्गुनी भगस्योत्तरेऽ इति तद्ब्राह्मणे चोक्तत्वेन यथाश्रुतमेव सम्यगिति तत्त्वम् । उत्तरे इति पुंस्त्वमार्षम् । यद्यप्युत्तराफल्गुनी सीताया जन्मक्षं तथापि तदृक्षे प्रथमचरणं
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे एकसप्ततितमः सर्गः  
+॥ ७१ ॥
+
+तृतीये भाविनि फल्गुन्यां फल्गुन्याख्ये । उत्तरे उत्तरनक्षत्रे । वैवाहिकं  
+विवाहप्रयोजनम् । "तदस्य प्रयोजनम्" इति ठक् । दानं गोभूतिलहिरण्यादिदानम्  
+। सुखोदयं सुखोदर्कम्, वधूवरयोरतिशयावहमित्यर्थः । कार्यमिति  
+सामान्योक्त्या मयापि कन्यार्थं क्रियत इति सूचितम् । कन्यादाने  
+उत्तरफल्गुन्याः प्रशस्तत्वमुक्तं ज्यौतिषे "त्रीण्युत्तराण्यपि  
+तथार्कमघानुराधामूलान्त्यसोमकमलोद्भवभान्युडूनि" इति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मघेति । अद्य मघानक्षत्रम् आगामिनि तृतीये दिवसे । उत्तरे उत्तरफल्गुन्याख्ये नक्षत्रे । वैवाहिकं विवाहकर्म कुरु । सुखोदयं सुखोदर्कम्
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदिपिकाख्यायां बालकाण्डव्याख्यायां एकसप्ततितमः सर्गः ॥ ७१ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विवाहोचितमुहूर्तं बोधयन्नाह मघेति । हे महाबाहो हे राजन् अद्यास्मिन् समये  
+मघानक्षत्रमस्ति अततृतीयदिवसे तस्मिन् विवाहोचिते उत्तरे  
+फल्गुन्यामुत्तराफल्गुनीनक्षत्रे वैवाहिकं विवाहं कुरु विनयादित्वात्  
+स्वार्थे ठक् । अत्र ऽभगो यत्र प्रजापतिःऽ इति वक्ष्यमाणानुरोधेन  
+फल्गुन्यां पूर्वफल्गुनीनक्षत्रे उत्तरे श्रेष्ठे इत्यर्थो  
+भट्टैर्व्याख्यातः तस्यात्र त्यागस्तु पूर्वफल्गुन्याः वैवाहिकत्वाभावात्  
+ऽभगो यत्र प्रजापतिःऽ इत्यनेन यथा न विरोधस्तथा तत्रैव वक्ष्यामः अत्र  
+राजकर्तृकवंशकथनात् हर्षातिशयः सूचितः
+
+रामेति । रामलक्ष्मणयोरर्थे सुखोदयं दानं कार्यम्
 </details>
 </details>
 

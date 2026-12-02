@@ -42,6 +42,15 @@ Beholding Dhūmrākṣa marching forth, the Vānaras roar in battle-lust and cla
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The Vánars saw the giant foe 
+Pour from the gate in gallant show,
+
+Rejoiced with warriors' fierce delight 
+And shouted, longing for the fight.
+</details>
+
 <details><summary>मूलम्</summary>
 
 धूम्राक्षं प्रेक्ष्य निर्यान्तं राक्षसं भीमविक्रमम् ।  
@@ -87,6 +96,11 @@ waiting for the war, roared with joy.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seeing the _rākṣasa_ Dhūmrākṣa of terrifying valor (_bhīmavikramam_) marching forth (_niryāntam_), all the Vānaras, thrilled with joy and eager for battle (_yuddhakāṅkṣiṇaḥ_), roared aloud.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ धूम्राक्षवधो द्विपञ्चाशे – धूम्राक्षमित्यादि ॥ १-२ ॥
 </details>
 </details>
 
@@ -144,6 +158,11 @@ slaying each other, with terrible trees, lances and maces.
 
 An exceedingly tumultuous battle (_sutumulaṃ yuddham_) arose between those monkeys and _rākṣasas_ (_kapirakṣasām_), as they struck one another down with dreadful trees, pikes, and maces (_śūlamudgaraiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संहतैः संगतैः । राक्षसविशेषणमेतत् ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -153,6 +172,18 @@ An exceedingly tumultuous battle (_sutumulaṃ yuddham_) arose between those mon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Near came the hosts and nearer yet: 
+Dire was the tumult as they met,
+
+As, serried line to line opposed, 
+The Vánars and the giants closed.
+
+Fierce on the foe the Vánars rushed, 
+And, wielding trees, the foremost crushed;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -197,6 +228,12 @@ levelled down to the earth with trees by the monkeys.
 
 Fearsome Vānaras were hacked down (_vinikṛttāḥ_) on every side by the _rākṣasas_, while the _rākṣasas_ too were leveled to the ground (_bhūmisamīkṛtāḥ_) by the Vānaras with trees.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भूमिसमीकृताः भूम्या समतां प्रापिताः । हता इति यावत् ।  
+गच्छ निर्याहीत्याभ्यां सर्वथा गन्तव्यमिति बोध्यते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -206,6 +243,12 @@ Fearsome Vānaras were hacked down (_vinikṛttāḥ_) on every side by the _rā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But, feathered from the heron's wing, 
+With eager flight from sounding string.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -249,6 +292,16 @@ frightful arrows, going as straight as wings of eagle.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Enraged (_abhisaṃkruddhāḥ_), the _rākṣasas_ pierced the Vānaras with whetted, straight-flying arrows (_ajihmagaiḥ_) of dreadful appearance, fletched with heron feathers (_kaṅkapatraiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+घोरसंकाशैर्घोररूपैः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समीकृताः पातिताः । घोरसंकाशैः घोरकालाभ्यादितुल्यैः । अजिह्मगैः अवक्रगैः । कङ्कपत्रैः कङ्कपत्राण्येव पत्राणि येषां ते कङ्कपत्राः तैः ॥ ४ ॥
 </details>
 </details>
 
@@ -320,6 +373,20 @@ with an excitement born of anger.
 
 **6:** Though being torn apart (_vidāryamāṇāḥ_) by the _rākṣasas_, those Vānaras of mighty strength, their fierce exultation roused by indignation (_amarṣajanitoddharṣāḥ_), performed heroic deeds fearlessly (_abhītavat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संश्रितैर्गृहीतैः ।  
+बहुभिः ।
+
+जनितोद्धर्षाः संजातोत्साहाः । अभीतवन्निर्भयाः सन्तः ।  
+तनुत्रं कवचम् । समावृत्यामुच्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जनितोद्धर्षाः जनितोत्साहाः ॥ ५ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -337,6 +404,12 @@ Though pierced by arrows and pikes, the Vānara troop-leaders shout their names 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Against them shot with surest aim 
+A ceaseless storm of arrows came:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -373,6 +446,16 @@ those leaders of monkeys took up trees and rocks there to fight.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With their limbs pierced by arrows (_śaranirbhinnagātrāḥ_) and their bodies rent by pikes (_śūlanirbhinnadehinaḥ_), those Vānara troop-leaders (_hariyūthapāḥ_) seized trees and boulders there.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शूलनिर्भिन्नदेहिनः । इनन्तत्वमार्षम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शूलनिर्भिन्नदेहिनः । कर्मधारयादिनिरार्षः ॥ ६ ॥
 </details>
 </details>
 
@@ -426,6 +509,11 @@ places, by calling out their names.
 
 Roaring on every side (_nardamānās tatastataḥ_), those monkeys of terrible impetuosity (_bhīmavegāḥ_) crushed the heroic _rākṣasas_ and shouted out their own names (_nāmāni ca babhāṣire_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नामानि स्वनामानि ॥ ७-११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -435,6 +523,24 @@ Roaring on every side (_nardamānās tatastataḥ_), those monkeys of terrible i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, pierced in head and chest and side, 
+Full many a Vánar fell and died.
+
+They perished slain in fierce attacks 
+With sword and pike and battle-axe;
+
+But myriads following undismayed 
+Their valour in the fight displayed.
+
+Unnumbered Vánars rent and torn 
+With shaft and spear to earth were borne.
+
+But crashed by branchy trees and blocks 
+Of jagged stone and shivered rocks
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -488,6 +594,12 @@ Waged with rocks of manifold kinds and with many-branched trees (_bahuśākhaiś
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Which the wild Vánars wielded well 
+The bravest of the giants fell.
+</details>
+
 <details><summary>मूलम्</summary>
 
 राक्षसा मथिताः केचिद् वानरैर्जितकाशिभिः ।  
@@ -529,6 +641,11 @@ demons vomited blood from their mouths.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Crushed by the Vānaras who bore the bearing of conquerors (_jitakāśibhiḥ_), some blood-consuming _rākṣasas_ (_rudhirabhojanāḥ_) [perished], while others vomited blood (_pravemū rudhiram_) from their mouths.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जितकाशिभिर्जितभयैर्जितश्वासैर्वा ।
 </details>
 </details>
 
@@ -583,6 +700,12 @@ trees. Some others were crushed by stones and yet others torn to pieces by the m
 
 Some were torn open in their flanks (_pārśveṣu dāritāḥ_), some were heaped into mounds by trees (_rāśīkṛtā drumaiḥ_), some were pulverized by boulders (_śilābhiś cūrṇitāḥ_), and some were lacerated by teeth.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्रुमै राशीकृताः । द्रुमप्रहारैर्हत्वा राशीकृता इत्यर्थः ।  
+तोमराङ्कुशपाणिभी रूढा आरूढा युद्धकुशला ये गजास्ते च निर्याता इत्यन्वयः । लक्षणसंयुक्ता अन्येऽश्वाश्च शूरा रूढा निर्याताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -592,6 +715,12 @@ Some were torn open in their flanks (_pārśveṣu dāritāḥ_), some were heap
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Their trampled banners strewed the fields, 
+And broken swords and spears and shields;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -656,6 +785,12 @@ Strewn with crushed elephants and steeds, the battlefield sees Vānaras rending 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And, crushed by blows which none might stay, 
+Cars, elephants, and riders lay.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] गजेन्द्रैः पर्वताकारैः पर्वताग्रैर्वनौकसाम् ।  
@@ -694,6 +829,17 @@ elephants resembling hills and horses with their riders.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The surface of the earth (_vasudhātalam_) was strewn with mountain-sized lordly elephants (_gajendraiḥ parvatākāraiḥ_) and with steeds along with their riders (_sārohaiḥ_), crushed by the mountain peaks of the forest-dwellers.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गजेन्द्रैर्मृत्तगजेन्द्रशरीरैः ।  
+निःसृताः । राक्षसा इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वनौकसां पर्वताग्रैः वानरप्रेरितपर्वताग्रैः । तैर्मथितैः गजेन्द्रैः । सारोहैः साधिष्ठातृभिः । वसुधातलं कीर्णमभूत् ॥ १२ ॥
 </details>
 </details>
 
@@ -752,6 +898,17 @@ nails.
 
 Leaping and springing upward (_āplutyotplutya_), the swift Vānaras of terrifying prowess (_bhīmavikrāntaiḥ_) tore the _rākṣasas_ across their faces with their sharp fingernails (_karajais tīkṣṇaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+करजैर्नखैः ।  
+दुर्निमित्तरूपमशुभमेवाह — आकाशादिति । विघनान्निर्भेघात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भीमविक्रान्तैः भीमविक्रमैः । वेगितैः संजातवेगैः । वानरैः कर्तृभिः । करजैः नखैः करणैः । आक्रम्याक्रम्य मुखेषु विनिकर्तिताः खण्डिताः । मूढाः मूर्च्छिताः ॥ १३-१४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -803,6 +960,12 @@ of blood, those demons fell on the ground.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With downcast faces (_viṣaṇṇavadanāḥ_) and disheveled hair (_viprakīrṇaśiroruhāḥ_), they grew stupefied by the stench of blood (_mūḍhāḥ śoṇitagandhena_) and fell once more upon the surface of the earth.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मूढा मूर्च्छिताः ।  
+घोरा मृगा रक्षसां निधनं व्याहरन्त व्याहरन् ।
 </details>
 </details>
 
@@ -856,6 +1019,11 @@ the monkeys to attack them with their palms having a diamond-like blow.
 
 Yet other _rākṣasas_ of terrible valor, supremely enraged (_paramakruddhāḥ_), rushed against the monkeys with their bare palms alone (_talair eva_), whose impact equaled the thunderbolt (_vajrasparśasamaiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तलैरेवाभिधावन्ति । हस्ततलान्येवायुधस्थाने कृत्वा अभ्यधावन्नित्यर्थः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -908,6 +1076,17 @@ demons with blows of their fists, feet teeth and trees.
 
 As those swift demons charged to strike them down (_pātayantaḥ_), they were battered down (_avapothitāḥ_) by the still swifter Vānaras (_vegavattaraiḥ_) with fists, feet, teeth, and trees.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अवपोथिता हिंसिताः ।  
+विद्रवतो विशेषेण स्वसंमुखमागच्छतः । पूरयन्पूरयन्तः । आर्षमेकवचनम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अवपोथिताः हिंसिताः । व्यथ हिंसायां इति धातुः ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -917,6 +1096,12 @@ As those swift demons charged to strike them down (_pātayantaḥ_), they were b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Dhúmráksha turned his furious eye 
+And saw his routed legions fly.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -978,6 +1163,15 @@ Dhūmrākṣa's counterattack mangles the Vānaras with spears and tridents, tra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Still dauntless, with terrific blows, 
+He struck and slew his foremost foes.
+
+At every blow, at every thrust, 
+He laid a Vánar in the dust.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रासैः प्रमथिताः केचिद् वानराः शोणितस्रवाः ।  
@@ -1023,6 +1217,11 @@ blows of axe, fell to the earth's surface.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Some Vānaras, streaming with blood (_śoṇitasravāḥ_), were crushed by _prāsa_ darts (_prāsaiḥ pramathitāḥ_), while others, struck down by mallets (_mudgarair āhatāḥ_), fell upon the surface of the earth.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तुमुलं रणसंकटम् ।
 </details>
 </details>
 
@@ -1078,6 +1277,11 @@ javelins, all exhausted and lost their lives.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Some were mangled by iron bludgeons (_parighair mathitāḥ_) and torn open by _bhindipāla_ javelins (_bhindipālaiś ca dāritāḥ_); others, crushed by _paṭṭiśa_ spears, writhed in agony (_vihvalantaḥ_) and yielded up their lives (_gatāsavaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विह्वलन्तो विवशाः ।
 </details>
 </details>
 
@@ -1187,6 +1391,18 @@ asunder by tridents that even their intestines came out.
 
 Some, with their hearts cloven (_vibhinnahṛdayāḥ_), were laid low upon one side (_ekapārśvena śāyitāḥ_); others, ripped open by tridents (_vidāritās triśūlaiś ca_), had their entrails spilling out (_āntrair viniḥsṛtāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हृदयभेदनः । भयंकर इत्यर्थः ।
+
+आन्त्रैर्विनिःसृताः । निःसृत्रान्त्रा इत्यर्थः । आन्त्राणि
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रासैरित्यादिचतुःश्लोकी ॥ विह्वलन्तः विवशाः । गतासवः अभवन्निति शेषः । आन्त्रैर्विनिःसृताः विनिःसृतान्त्रा इत्यर्थः ॥ १८ – २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1242,6 +1458,20 @@ crammed with rocks, trees and multitude of weapons.
 
 Teeming with monkeys and _rākṣasas_ (_harirākṣasasaṃkulam_), abounding in weapons, and crowded with boulders and trees (_śilāpādapasaṃkulam_), that great and exceedingly dreadful battle shone forth (_prababhau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्ड एकपञ्चाशः सर्गः ।  
+५१ ॥ धूम्राक्षमिवि ।  
+पुरीतत इति कतकः ।  
+२८ ॥ सा शिला तस्य चक्रादिसहितं रथं प्रमथ्य भुवि निपपात । ऽकूबरोऽस्त्री युगंधरःऽ । अवप्लुतिक़ाले रथे त्यक्तशरासनसहितम् ।  
+२९ ॥ रथं भग्नं रथम् । रक्षांसां कदनं चक्रे । स्वसेनारक्षणार्थमिति शेषः । स्कन्धः स्थूलशाखा । विटपः सूक्ष्मा सा ।  
+३० ॥ भूवेत्यस्य पतिता इति शेषः ।  
+३२ ॥ अभिद्रवदभ्यद्रवत् ।  
+३८ ॥ धूम्राक्षवधो भाद्रशुक्लद्वितीयायामित्याहुः ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे द्विपञ्चाशः सर्गः ।  
+५२ ॥ धूम्राक्षमिति ।  
+अस्त्राणि संत्यज्य सर्वाण्यस्त्राणि प्रयुज्य तदनन्तरमस्त्राभावाद्वाहुयुद्धमकुर्वत ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1251,6 +1481,18 @@ Teeming with monkeys and _rākṣasas_ (_harirākṣasasaṃkulam_), abounding i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+So fell they neath the sword and lance 
+In battle's wild Gandharva dance,
+
+Where clang of bow and clash of sword 
+Did duty for the silvery chord,
+
+And hoofs that rang and steeds that neighed 
+Loud concert for the dancer made.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1294,6 +1536,16 @@ and the trumpeting of elephants as the vocal music, the whole battle resembled a
 
 Sweetened by the lute-strings of bowstrings (_dhanurjyātantrimadhuram_), accompanied by the rhythmic beat of gasping sobs (_hikkātālasamanvitam_), and sung to the low rumbling of groans (_mandastanitagītam_), that martial concert (_yuddhagāndharvam_) shone forth.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+युद्धगान्धर्वं युद्धरूपसंगीतविद्या तद्रूपकोपपादकम् । धनुर्यात्यादि । धनुर्ज्यारूपा या तन्त्री वीणा तया मधुरम् । तन्त्रिमधुरमिति ह्रस्व आर्षः । हिक्काऽश्वह्रेषा तद्रूपतालेन युक्तम् । मन्दानां मन्दाख्यगजविशेषाणां स्तनितं बृंहितमेव गीतं यत्र तत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तन्त्री वीणा । आर्षो ह्रस्वः । तया मधुरं रम्यं । हिक्का । विरम्य विम्यर कण्ठात्पवनोद्गमः । मन्दस्तनितं अशक्त्या मन्दभाषणं । तदेव संगीतं सम्यग्गानं यस्मिन् तत् तथोक्तं । युद्धगान्धर्वं युद्धसंगीतं । संगीतं नृत्तगीतवाद्यम् ॥ २३ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1311,6 +1563,12 @@ Laughing as he scatters the Vānaras with arrow-showers, Dhūmrākṣa leaps fro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+So fiercely from Dhúmráksha's bow 
+His arrows rained in ceaseless flow,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1367,6 +1625,15 @@ Bow in hand (_dhanuṣpāṇiḥ_) at the forefront of battle (_raṇamūrdhani_
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The Vánar legions turned and fled 
+To all the winds discomfited.
+
+Hanúmán saw the Vánars fly: 
+He heaved a mighty rock on high.
+</details>
+
 <details><summary>मूलम्</summary>
 
 धूम्राक्षेणार्दितं सैन्यं व्यथितं प्रेक्ष्य मारुतिः ।  
@@ -1410,6 +1677,11 @@ turned towards him, taking a gigantic rock in his hands.
 
 Seeing the army tormented (_arditam_) and distressed by Dhūmrākṣa, Māruti [Hanumān], filled with wrath (_saṃkruddhaḥ_), seized a massive boulder (_vipulāṃ śilām_) and charged forward.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यथितं दुःखितं । दृश्य दृष्ट्वा । मारुतिः हनुमान् ॥ २५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1419,6 +1691,12 @@ Seeing the army tormented (_arditam_) and distressed by Dhūmrākṣa, Māruti [
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His keen eyes flashed with wrathful fire, 
+And, rapid as the Wind his sire,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1515,6 +1793,11 @@ speedily from the chariot and stood there on the earth.
 
 Seeing the boulder hurtling toward him (_āpatantīṃ śilām_), [Dhūmrākṣa] raised his mace in haste (_sambhramāt_), leaped swiftly from his chariot (_rathād āplutya_), and took his stand upon the ground.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वज्रदंष्ट्रोऽथ तं दृष्ट्वा । स्वसेनाविनाशमित्यर्थः । लोकसंहारे तन्निमित्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1524,6 +1807,18 @@ Seeing the boulder hurtling toward him (_āpatantīṃ śilām_), [Dhūmrākṣa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Strong as the rushing tempests are, 
+He hurled it at the advancing car.
+
+Swift through the air the missile sang: 
+The giant from the chariot sprang,
+
+Ere crushed by that terrific blow 
+Lay pole and wheel and flag and bow.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1566,6 +1861,11 @@ bows, that rock rolled down to the ground.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Crushing his chariot (_pramathya rathaṃ tasya_) along with its wheels and pole (_sacakrakūbaram_), its steeds, its banner, and its bow (_saśarāsanam_), that boulder crashed to the earth.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कूबरः युगंधरः । कूबरस्तु युगंधरः । इत्यमरः ॥ २८-३१ ॥
 </details>
 </details>
 
@@ -1690,6 +1990,14 @@ With their heads split open (_vibhinnaśirasaḥ_) and drenched in blood (_rudhi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Hanúmán's eyes with fury blazed: 
+A mountain's rocky peak he raised, [^gr6_6_52_p1_n1]
+
+[^gr6_6_52_p1_n1]: The Gandharvas are warriors and Minstrels of Indra's heaven.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विद्राव्य राक्षसं सैन्यं हनूमान् मारुतात्मजः ।  
@@ -1731,6 +2039,11 @@ of a mountain, ran towards Dhumraksha.
 
 Having routed the _rākṣasa_ army (_vidrāvya rākṣasaṃ sainyam_), Hanumān, son of the Wind-god, seized a mountain peak (_gireḥ śikharam ādāya_) and rushed upon Dhūmrākṣa (_abhidudruve_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्त्रविदुषः । अस्त्रविद्वांस इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1740,6 +2053,12 @@ Having routed the _rākṣasa_ army (_vidrāvya rākṣasaṃ sainyam_), Hanumā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Poised it on high in act to throw, 
+And rushed upon his giant foe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1786,6 +2105,11 @@ Hanuman who was rushing on him suddenly.
 
 Raising his mace and roaring aloud (_vinardamānaḥ_), the valiant Dhūmrākṣa impetuously charged headlong (_abhidravat_) at Hanumān as he hurtled toward him (_tam āpatantam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभिद्रवत् अभ्यद्रवत् । आगमशासनस्यानित्यत्वादडभावः ॥ ३२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1795,6 +2119,18 @@ Raising his mace and roaring aloud (_vinardamānaḥ_), the valiant Dhūmrākṣ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Dhúmráksha saw: he raised his mace 
+And smote Hanúmán on the face,
+
+Who maddened by the wound's keen pang 
+Again upon his foeman sprang;
+
+And on the giant's head the rock 
+Descended with resistless shock.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1840,6 +2176,11 @@ countless spikes on the head of that Hanuma.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, in his fury (_roṣeṇa_), Dhūmrākṣa brought that many-spiked mace (_gadāṃ tāṃ bahukaṇṭakām_) crashing down upon the crown of the enraged Hanumān&#x27;s head (_mastake &#x27;tha hanūmataḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संवर्तके प्रलयकाले
 </details>
 </details>
 
@@ -1915,6 +2256,12 @@ Struck there by that mace of terrible momentum (_gadayā bhīmavegayā_), that m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Crushed was each limb: a shapeless mass 
+He lay upon the blood-stained grass.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2011,6 +2358,11 @@ being killled by the monkeys and re entered Lanka.
 
 he fell suddenly to the earth like a shattered mountain (_vikīrṇa iva parvataḥ_). Seeing Dhūmrākṣa slain, the surviving night-stalkers (_hataśeṣā niśācarāḥ_), terrified and being cut down by the leapers, re-entered Laṅkā.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बलाध्यक्षैरिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2087,6 +2439,11 @@ felicitations by the monkeys.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having slain his foes and set rivers flowing with blood (_kṣatajavahāḥ saritaś ca saṃvikīrya_), that great-souled son of the Wind-god (_pavanasutaḥ_), fatigued by the slaughter of his enemies (_ripuvadhajanitaśramaḥ_), attained great joy as he was fervently honored by the monkeys.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वहन्तीति वहाः क्षतजस्यवहाः क्षतजवहाः । सन्निकीर्य उत्सार्येत्यर्थः । द्वितीयायां धूम्राक्षवधः ॥ ३८ ॥
 </details>
 </details>
 

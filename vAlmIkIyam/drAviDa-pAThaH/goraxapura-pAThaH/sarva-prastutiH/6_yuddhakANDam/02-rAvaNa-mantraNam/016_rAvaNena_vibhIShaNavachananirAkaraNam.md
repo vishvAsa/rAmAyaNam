@@ -81,6 +81,11 @@ stable and who had spoken wholesome words:
 
 To Vibhīṣaṇa, who had spoken a well-grounded and salutary speech (_suniviṣṭaṃ hitaṃ vākyam_), Rāvaṇa, impelled by Time (_kālacoditaḥ_), spoke a harsh word (_paruṣaṃ vākyam_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्थं हितमुक्तवन्तं विभीषणं प्रति रावणस्य परुषभाषणं षोडशे-सुनिविष्टमिति ॥ सुसन्निवेशं अर्थानुसंधानविरहेपि श्रवणमात्रेणात्यन्तप्रीतिजनकं । तेनार्थस्याननुकूलत्वेपि श्रवणस्यापरित्याज्यत्वमुक्तं । सुनिविष्टं उक्तवन्तमिति क्रियाविशेषणं वा । तेन मनस्यलग्नं चेदनादरणीयं वा स्यात् । मनसि सम्यग्लग्नं यथा भवति तथा उक्तवन्तं । हितं न केवलं श्रवणप्रियं । अतिदुर्दशानिस्तरणोपायतया पथ्यं । श्रवणकटुत्वेपि पथ्यत्वपर्यालोचनया अपरित्याज्यं । वाक्यं यावद्वक्तव्यार्थपूर्ण । उक्तवन्तं । नासंवत्सरवासिने प्रब्रूयात् इत्युक्तरीत्या गुरूपसदनयुक्तस्य पादयोः पतितस्य वक्तव्यस्य दुरवस्थां दृष्ट्वोक्तवन्तं विभीषणं । अन्येन चेदुक्तं परित्याज्यं । साक्षादनुजतया प्रत्यासन्नेनोक्तं कथं त्याज्यं । परुषं वाक्यमब्रवीत् । श्रवणसमनन्तरं स्थितोस्मि गतसंदेह इति वा वक्तव्यं । त्वया महोपकारः कृत इति स्तोत्रं वा कर्तव्यं । सदृशप्रत्युपकाराभावेनानुतापो वा कर्तव्यः । तद्विहाय शत्रून्प्रति वक्तव्यमुक्तवान् । अब्रवीदित्यनेन यथा सुनिविष्टमुक्तं तथा मनसि सुलग्नं यथा भवति तथा व्यक्तमुक्तवान् । एवमुक्तवन्तं प्रत्यपि परुषोक्तौ हेतुद्वयमाह-रावण इत्यादि । रावयति रोयतीति रावणः परहिंसायां जगद्विदितः । रौतीति रावणः स एव रावणः । स्वार्थेण्प्रत्ययः । अस्थाने पदं दत्त्वा स्वयमप्याक्रन्दन्नित्यर्थः । कालचोदितः । भ्राता रामं शरणं गच्छेत्युक्तवान् कालस्तन्न कर्तव्यमिति स्वयं द्विधा । भज्येयमिति । अतः स्वप्रकृत्यनुगुणं कालमनुसृतवानितिभावः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -133,6 +138,16 @@ stay together with an adversary yet avowing himself as a friend"
 
 “One may dwell together with an open rival (_saha sapatnena_) or even with an enraged venomous serpent (_kruddhenāśīviṣeṇa ca_), but one should never dwell with an enemy-server posing as a friend (_mitrapravādena śatrusevinā_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सपत्नेनापि सह वसेत्, न तु मित्रप्रवादेन मित्रपदव्यवहार्थेण शत्रुसेविना शत्रुपक्षपातिना वसेत् । सपत्ने चित्तस्य द्वेषकोट्यैव प्रतिष्ठा, मित्रप्रवादे तु द्वेष्यत्वेन स्निग्धत्वेन चेति परमदुःखमिति तत्सहवासनिषेधः । शत्रुसेविनेत्यनेनास्य भगवद्भक्तत्वं सूचितम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परुषमेवाह – वसेदिति ॥ सपत्नेन बाह्यशत्रुणा । मित्रप्रवादेन मित्रवदवभासमानेनेत्यर्थः । शत्रुसेविना शत्रुपक्षपातिना । सहजशत्रुणेत्यर्थः । शत्रुसर्पसहवासादपि सहजशत्रुसहवासः सुदूरं परिहर्तव्य इति भावः । अतस्त्वया अस्मान्नगरात् सद्यो गन्तव्यमितिद्योत्यते ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -180,6 +195,16 @@ rejoiced at the calamities of their kinsmen"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “I know the nature of kinsmen across all the worlds (_jānāmi śīlaṃ jñātīnāṃ sarvalokeṣu_), O Rākṣasa: these kinsmen ever rejoice in the calamities of their kinsmen (_hṛṣyanti vyasaneṣv ete jñātīnāṃ jñātayaḥ sadā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शीलं स्वभावं जानामि । तदेव विवृणोति-हृष्यन्तीति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अत्र शत्रुसेवित्वे हेतूंस्त्रिभिर्दर्शयति – जानामीत्यादिभिः । सर्वलोकेषु सर्वजनेषु मध्ये । शीलं स्वभावं । शीलमेवाह-हृष्यन्तीति । अस्मद्व्यसनेन लब्धहर्षस्त्वमेवं गर्जसीति भावः ॥ ३ ॥
 </details>
 </details>
 
@@ -234,6 +259,16 @@ effective leader, a person of education and right conduct and a valiant man."
 
 “Even when a kinsman is preeminent (_pradhānam_), effective in action (_sādhakam_), learned (_vaidyam_), righteous in conduct (_dharmaśīlam_), and valiant (_śūram_), O Rākṣasa, kinsmen despise and humiliate him (_jñātayo &#x27;py avamanyante paribhavanti ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रधानं ज्येष्ठत्वादिनो प्राप्तराज्यं साधकम् । राज्यरक्षादेरिति शेषः । वैद्यं विद्यावन्तम् । अवमन्यन्ते गुणवत्त्वेऽपि गुणान्न गृह्णन्ति । शूरं परिभवन्ति च । रन्ध्रमन्विष्येति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ज्ञातयः । प्रधानं स्वजातिश्रेष्ठं । – साधनं कार्यसाधकं । वैद्यं विद्वांसं । प्राधान्यादिष्वेकैकगुणयोगेपि ज्ञातयोवमन्यन्ते । न बहु मन्यन्ते अवसरे परिभवन्ति चेत्यर्थः ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -285,6 +320,16 @@ ones as they are, always rejoice each other in adversities."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Ever mutually delighted in times of calamity, murderous aggressors (_vyasaneṣv ātatāyinaḥ_) with concealed hearts (_pracchannahṛdayāḥ_), ruthless kinsmen are truly a source of dread (_ghorā jñātayas tu bhayāvahāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ज्ञातयो ज्ञातिरूपाः । आततायिनः । ऽअग्निदो गरदश्चैव शस्त्रपाणिर्धनापहः । क्षेत्रदारहरश्चैव षडेते आततायिनः ॥ ऽ ते प्रच्छन्नहृदयाः प्रच्छन्नं तत्कार्यं प्रवृत्ताः, अतएव घोरा अन्योन्यं व्यसनेष्वापत्सु संहृष्टा भवन्ति, अतएव ता ज्ञातयो भयावहाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं ज्ञातीनां ज्ञातिषु व्यसने हर्षः उत्कर्षेऽसूया चेति शीलद्वयमुक्तं । अथ भयावहत्वरूपं शीलान्तरमाह – नित्यमिति ॥ प्रतिच्छन्नहृदयाः गूढाभिप्रायाः । अतएव नित्यमन्योन्यसंहृष्टाः बहिःस्नेहवन्त इवस्थिताः । घोराः क्रूरकर्माणः । अतएव व्यसनेषु सत्सु आततायिनः द्रोहकारिणः । अतस्त्वमस्मासु व्यसने प्रहर्तुमिच्छसीतिभावः ॥ ५ ॥
 </details>
 </details>
 
@@ -341,6 +386,16 @@ which saw men with nooses in hand. Hear and I shall tell them."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Verses sung of old by elephants in a lotus-forest (_hastibhir gītāḥ ślokāḥ padmavane purā_) upon beholding men with nooses in hand (_pāśahastān narān dṛṣṭvā_) are heard to this day; listen to me as I recite them (_śṛṇuṣva gadato mama_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ज्ञातिभीतिं हस्तिगीतेन स्पष्टयतिश्रूयन्त इति । हस्तिभिः पद्मवनवर्तिदिव्यवनगजैः स्वबन्धनाय प्रवृत्तान्पाशहस्तान्दृष्ट्वा पुरा पूर्वं हस्तिभिर्गीता ये श्लोकाः श्रूयन्ते तान्गदतो मम वक्राच्छृणु ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तं ज्ञातीनां भयावहत्वं हस्तिगीतेन संवादयति – श्रूयन्त इत्यादिना ॥ क्वचित्पद्म वने । पाशहस्तान् पाशाः गजग्रहणरज्जवः ते हस्तेषु येषां ते तथोक्तान् । स्वबन्धनोयुक्तानिति यावत् । नरान् ज्ञातिगजगोप्तृन् गजग्राहिपुरुषान् दृष्ट्वा हस्तिभिः गीताः पठिताः । श्लोकाः श्रूयन्ते । वक्तृपरम्परया तान् लोकान् । गदतः वदतः । मम मत्तः । शृणु ॥ ६ ॥
 </details>
 </details>
 
@@ -400,6 +455,16 @@ incited by selfishness are begetting fear to us."
 
 “‘Neither fire, nor other weapons, nor nooses are a source of dread to us (_na naḥ pāśā bhayāvahāḥ_); it is our ruthless kinsmen, driven by self-interest (_ghorāḥ svārthaprayuktās tu jñātayaḥ_), who are a source of dread to us!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वार्थप्रयुक्ताः स्वार्थपरा हस्तिपकायाज्ञाकरण उत्तमभोजनलाभादिस्वार्थपराः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तानेव त्रीन्श्लोकानुपादत्ते – नाग्निरित्यादिना ॥ नः अस्माकं । अग्निः आश्रयाशोपि न भयावहः । अन्यानि लोकविलक्षणानि अग्नितोपि क्षणान्नाशकराणि । शस्त्राणि आयुधानि च । न भयावहानि । पाशाः मरणादप्यतिदुस्सहपारवश्यक्लेशकराश्च न भयावहाः । किंतु घोराः निर्दयाः । स्वार्थप्रयुक्ताः स्वप्रयोजनपराः । ज्ञातयः भयावहाः । अग्न्यादिभ्योप्यधिकं ज्ञातिभ्यो भयमित्यर्थः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -457,6 +522,11 @@ well known thing."
 
 “‘These [captured kinsmen] will without doubt declare the means for our capture (_upāyam ete vakṣyanti grahaṇe_); of all fear, fear from kinsmen is known to us as the most grievous (_kṛtsnād bhayāj jñātibhayaṃ kukaṣṭaṃ vihitaṃ ca naḥ_)!’
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तं ज्ञातिभयातिरेकं सयुक्तिकमुपपादयति — उपायमिति ॥ अस्माकं ग्रहणे एते ज्ञातिरूपा हस्तिनः । उपायं वक्ष्यन्ति । अत्रोपायकथने संशयो नास्ति । अतः कृत्स्नादग्न्यादिभयात् ज्ञातिभयं सुकष्टं । प्रकृष्टं भयमित्यर्थः । इदमस्माभिः विदितं ज्ञातं च ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -512,6 +582,16 @@ There is austerity in Brahmins."
 
 “Abundance of milk is found in cows (_vidyate goṣu sampannam_), fear is found from kinsmen (_vidyate jñātito bhayam_), fickleness is found in women (_vidyate strīṣu cāpalyam_), and austerity is found in a Brāhmaṇa (_vidyate brāhmaṇe tapaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संपन्नं हव्यकव्यसाधनसंपत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्निग्धेषु ज्ञातिषु कुतो भयसंभावनेत्याशङ्क्याह – विद्यत इति ॥ गोसंपत्याद्युपादानं दृष्टान्तार्थ । गोषु संपन्नं संपत्तिः । तद्धेतुत्वमित्यर्थः । विद्यते अस्ति । विद सत्तायां इति धातुः । दमः इन्द्रियनिग्रहः । चापल्यं चञ्चलत्वं । ज्ञातितः ज्ञातिषु । भयं भयकरत्वम् ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -565,6 +645,16 @@ that I obtained riches and that I am sitting tight in the heads of enemies".
 
 “Therefore, O gentle one (_saumya_), this is not pleasing to you (_tato neṣṭam idaṃ_): that I am honored by the world (_lokasatkṛtaḥ_), have attained sovereignty (_aiśvaryam abhijātaś ca_), and stand upon the heads of my foes (_ripūṇāṃ mūrdhni ca sthitaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत इति रावणवाक्यम् । अहं लोकसत्कृत इति यत्तत्तेनेष्टं न प्रियमिति मन्ये, तथैश्वर्यप्राप्त्यादिकमपि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रधानं साधनमिति श्लोकोक्तं निदर्शयति – तत इति ॥ अहं लोकसत्कृतः ऐश्वर्य अभिजातः प्राप्तः । रिपूणां मूर्ध्न्यवस्थितश्चेतियत् इदं ततः ज्ञातीनामसहिष्णुत्वात् तव नेष्टम् ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -617,6 +707,11 @@ a friendship does not cling to vulgar ones."
 
 “Just as drops of water fallen upon lotus-leaves (_puṣkarapatreṣu patitās toyabindavaḥ_) do not cleave to them (_na śleṣam abhigacchanti_), so is friendship among the ignoble (_tathānāryeṣu sauhṛdam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चिरं सह वसति विभीषणे कथमकार्यमाशङ्कस इत्यपेक्षायामनार्यस्य चिरसंवासोऽप्रयोजक इत्याह – यथेति ॥ पुष्करपर्णेषु पद्मपत्रेषु पतितास्तोयबिन्दवः यथा श्लेषं ऐक्यं । नोपगच्छन्ति तथा अनार्येषु दुष्टेषु विषये । संगतं संबन्धः । श्लेषं स्नेहबन्धं । नोपयातीत्यर्थः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -668,6 +763,13 @@ with water, so also friendship does not have tenderness of heart in vulgar peopl
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Just as there is no saturation with water (_na bhavaty ambusaṃkledaḥ_) from autumnal clouds (_śaradi meghānām_) even though they thunder and sprinkle (_siñcatām api garjatām_), so is friendship among the ignoble.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनार्येषु क्रूरस्वभावेषु ।
+
+यथा गर्जतां सिञ्चतामपि मेघानां संबन्धे पृथिव्या । अम्बुसंक्लेदोऽम्बुव्यासता न भवति, तथानानार्येषु सौहृदं निष्फलमिति भावः । यद्वा वर्षासु गर्जतां सिञ्चतामपि मेघानां शरदि नाम्बुसंक्लेदस्तथानानार्येषु सौहृदमल्पकालस्थायीत्यर्थः ।
 </details>
 </details>
 
@@ -731,6 +833,16 @@ stick on to vulgar people."
 
 “Just as a bee, after eagerly finding nectar (_madhukaras tarṣād rasaṃ vindan_), does not linger there (_na tiṣṭhati_), so too are you right there, and so is friendship among the ignoble (_tathānāryeṣu sauhṛdam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथा मधुकदस्तर्षादभिलाषाद्रसं पुष्परसं विन्दन्नपि तत्रैव न तिष्ठति तथानानार्येषु सौहृदमपि न तिष्ठति । त्वमपि तथा तादृशोऽनार्योऽसीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्वदुपजीविनस्त्वयि कथं स्नेहबन्धाभाव इत्यत्राह – यथेति ॥ यथा मधुकरः तर्षात् अभिलाषात् । रसं मकरन्दं । विन्दन् पिबन् । तत्र रसाधारे पुष्पे । न विद्यते न तिष्ठति । रसप्रदानोपकारंजानन् तत्र न स्निह्यतीत्यर्थः । त्वमपि तथा मधुकरइव । अनार्येषु दुर्जनेषु । सौहृदं तथा हि । उपजीव्यविषये न जायतइत्यर्थान्तरन्यासः ॥ १२ – १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -783,6 +895,11 @@ get it, so also friendship cannot be extracted from vulgar persons."
 
 “Just as a bee, though eagerly sipping a _kāśa_-grass flower (_kāśapuṣpaṃ pibann api_), finds no nectar therein (_rasam atra na vindeta_), so is friendship among the ignoble.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+काशपुष्पं पिबतोऽपि रसालाभस्तथानानार्येषु सौहृदं कुर्वतः फलालाभ इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -829,6 +946,21 @@ earlier with its trunk, friendship gets an abuse in vulgar persons in the same m
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Just as an elephant, after bathing first (_pūrvaṃ gajaḥ snātvā_), takes up dust with its trunk (_gṛhya hastena vai rajaḥ_) and defiles its own body (_dūṣayaty ātmano deham_), so is friendship among the ignoble.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथा गजः पूर्वं
+
+सुनिविष्टं सुनिविष्टार्थतत्त्वम् ।  
+७ ॥ एते मज्जातिभूताः पूर्वगृहीता गजाः । वक्ष्यन्ति । करिष्यन्तीत्यर्थः । नो विदितं च । शतशोऽनुभूतं चेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तथापि कृतस्नेहः कुतोपलप्यते तत्राह – यथेति ॥ अनार्येषु सौहृदं गजस्नानवत्तैरेव दुष्यत इत्यर्थः ॥ १४ ॥
+
+दृष्टोपि स्नेहो न फलपर्यवसायीत्याह—यथेति ॥ शरदि सिञ्चतां वर्षतां । मेघानां संबन्धी अम्बुसंक्लेदः अम्बुसेचनं । यथा न भवति तथानार्येषु सौहृदं । शरन्मेघवर्षणवदनार्येषु सौहृदमनुपकारकमित्यर्थः ॥ १५ ॥
 </details>
 </details>
 
@@ -975,6 +1107,11 @@ _____________
 
 Concluding the Sarga, **Śivasahāya** glosses परान्तकाले as the hour of death (मरणसमये), while **Govindarāja** reads परीतकालाः (`encompassed by Time'): men whose life is spent (गतायुषः) spurn the salutary words of friends.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं सामान्येन विनिन्द्य साक्षादपि निन्दति – अन्य इति ॥ अन्यः अनुजादन्यः । एवंविधं अतिपरुषं । एतत् पूर्वोक्तं । वाक्यं ब्रूयात् वदेत् । अस्मिन्मुहूर्तेस्मिन्क्षणएव । न भवेत् विनश्येत् । नाशयेयमितियावत् । त्वां तु भ्रात्राभासं । धिक् त्यक्ष्यामीत्यर्थः । कुलपांसनं राक्षसकुलावद्यकरम् ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1026,6 +1163,11 @@ mace in his hand, soared high into the sky, along with four other demons.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thus addressed with harsh speech, Vibhīṣaṇa, who ever spoke justice (_nyāyavādī_), sprang up into the sky mace in hand (_utpapāta gadāpāṇiḥ_) together with four Rākṣasas (_caturbhiḥ saha rākṣasaiḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न्यायवाद्यपि इति पूर्वोक्तरीत्या । परुषमुक्तस्सन् उत्पपात संतप्तसिकतामयंभूमिस्थितइव उद्गतः ॥ १७ ॥
 </details>
 </details>
 
@@ -1087,6 +1229,11 @@ Ravana, his brother after moving into the sky.
 
 Stationed in mid-air (_antarikṣagataḥ_), the glorious (_śrīmān_) brother Vibhīṣaṇa, his anger kindled (_jātakrodhaḥ_), then spoke this word to the lord of the Rākṣasas (_rākṣasādhipam_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमाकाशे उत्पतन्नपि पुनस्तस्मिन्ननुतापेनापिनामसमुद्भवेत्समीची मतिरिति हितोपदेशे प्रावर्ततेत्याह — अब्रवीदिति ॥ अन्तरिक्षगतः श्रीमान् । परित्यक्ता मया लङ्का मित्राणि च धनानि च इति समुत्थितस्य का नाम श्रीः । उच्यते । प्रतिकूलनिवृत्तिपूर्वकानुकूलरामविषयाभिमुख्यश्रीसमेत इत्यर्थः ॥ १८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1146,6 +1293,13 @@ forbear these harsh words from you."
 
 “You yourself are deluded toward me, O king (_sa tvaṃ bhrānto &#x27;si me rājan_); say to me whatever you wish (_brūhi māṃ yad yad icchasi_)! Though an elder brother is venerable and equal to a father (_jyeṣṭho mānyaḥ pitṛsamaḥ_), you do not stand on the path of _dharma_ (_na ca dharmapathe sthitaḥ_); truly I do not brook this harsh speech of you, my elder brother (_idaṃ hi paruṣaṃ vākyaṃ na kṣamāmy agrajasya te_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स त्वमित्यर्धमेकं वाक्यम् ॥ स त्वं परुषवादी त्वं । भ्रातासि प्रतिवक्तुमनर्होसि । अतो यद्यदिच्छसि तद्वद् ॥ १९ ॥
+
+तर्हि किमर्थमुद्रतोसि प्रतिवचनाभावात् क्षमापि क्रियतां तत्राह – ज्येष्ठ इति ॥ ज्येष्ठस्त्वं पितृसमः मान्यः । किंतु धर्मपथे न स्थितोसि । अतस्त्वदुक्तमनृतं परुषं न क्षमामि न क्षमे ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1197,6 +1351,11 @@ assimilate the words of prudence, spoken by a well wisher."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Men of undisciplined mind (_akṛtātmānaḥ_) who have fallen under the sway of Time (_kālasya vaśam āgatāḥ_), O ten-faced one, do not accept well-reasoned speech uttered by one desiring their welfare (_sunītaṃ hitakāmena vākyam uktam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्ववाक्याश्रवणे निमित्तं सामान्यतो दर्शयति – सुनीतमिति ॥ २१ ॥
 </details>
 </details>
 
@@ -1252,6 +1411,11 @@ obtained"
 
 “Easy to find, O king, are men who constantly speak flattering words (_sulabhāḥ puruṣā rājan satataṃ priyavādinaḥ_); rare is both the speaker and the hearer of what is unpleasant yet salutary (_apriyasya ca pathyasya vaktā śrotā ca durlabhaḥ_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रियवादिन इत्युपलक्षणं प्रियश्रोतारश्च ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1303,6 +1467,11 @@ around you and which snatches away all beings, as none can ignore a burning hous
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “I could not indifferently watch you perishing (_na naśyantam upekṣe tvām_), bound by the noose of all-devouring Time (_baddhaṃ kālasya pāśena sarvabhūtāpahāriṇaḥ_), any more than [one watches] a house in flames (_pradīptaṃ śaraṇaṃ yathā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तर्ह्यश्रोतारं प्रति किमर्थं वदसि तत्राह – बद्धमिति ॥ सर्वभूतापहारिणा निर्दयेनेत्यर्थः । नोपेक्षेयं नोपेक्षेय । शरणं गृहम् ॥ २३-२४ ॥
 </details>
 </details>
 
@@ -1423,6 +1592,11 @@ setuvaH yathaa = like a dam constructed with sand."
 
 “Even valiant, mighty men accomplished in missiles (_śūrāś ca balavantaś ca kṛtāstrāś ca narāḥ_), when overtaken by Time (_kālābhipannāḥ_), crumble in battle like dams of sand (_sīdanti yathā vālukasetavaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शौर्यबलास्रशालिनो मे कुतो विपदाशङ्केत्यत्राह-शूरा इति ॥ कालाभिपन्नाः मृत्युगृहीताः । सीदन्ति शीर्यन्ति । वालुकाः सिकताः ॥ २५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1455,6 +1629,11 @@ setuvaH yathaa = like a dam constructed with sand."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “May Your Honor forgive (_tan marṣayatu_) whatever was spoken by me out of desire for your welfare and by reason of your status as my elder (_gurutvād dhitam icchatā_). Protect yourself by every means, and this city together with its Rākṣasas; fare you well—I shall depart; be happy without me (_svasti te &#x27;stu gamiṣyāmi sukhī bhava mayā vinā_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मर्षयतु । भवानितिशेषः ॥ २६ ॥
 </details>
 </details>
 

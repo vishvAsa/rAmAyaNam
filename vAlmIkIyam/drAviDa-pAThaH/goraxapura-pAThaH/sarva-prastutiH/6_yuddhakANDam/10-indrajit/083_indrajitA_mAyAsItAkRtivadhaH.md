@@ -79,6 +79,16 @@ Jambavan as follows:
 
 And Rāghava, hearing that tremendous roar of battle (_saṃgrāma-nirghoṣam_) between the Rākṣasas and the forest-dwellers, spoke to Jāmbavān:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राघवश्चापीति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ मायासीतावधमूर्च्छितरामसान्त्वनं त्र्यशीतितमे — राघवश्चापीत्यादि । जाम्बवन्तं यदृच्छया सन्निहितम् ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -291,6 +301,16 @@ sighing (on account of grief caused by the destruction of Seetha).
 
 Then the lord of bears beheld Hanūmān approaching (_āyāntam_), surrounded by Vānaras who had fought the battle (_kṛta-saṃgrāmaiḥ_) and were sighing heavily (_śvasadbhiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+४ ॥ श्वसद्भिः । सीताविपत्तिस्मृतिजदुःखान्निःश्वसद्भिरित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथा यतः ॥ २-६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -343,6 +363,11 @@ Seeing that terrible army of bears, looking like a dark cloud on their way, read
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And beholding on the way that marshaled force of bears (_tad ṛkṣa-balam udyatam_), dreadful and dark as a blue storm-cloud (_nīla-megha-nibham_), Hanūmān checked them and turned back.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+५ ॥ नीलमेघनिभं भीममृक्षबलमुद्यतं युद्धायोद्यतं संनिवार्य । युद्धप्रवृत्तेरिति शेषः ।
 </details>
 </details>
 
@@ -406,6 +431,16 @@ with sorrow, spoke the following words to Rama:
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Approaching swiftly into Rāma&#x27;s presence (_saṃnikarṣam_) together with that army, the illustrious [Hanūmān], stricken with grief (_duḥkhitaḥ_), spoke these words to Rāma:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+६ ॥ तेन सैन्येन सह राक्षससैन्येनापि सह रामस्य संनिकर्षमागम्य प्राप्य रामायाब्रवीदित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हरिसैन्येन सह । सन्निकर्ष । रामस्येति शेषः ॥ ७-११ ॥
 </details>
 </details>
 
@@ -652,6 +687,11 @@ flared up suddenly and is burning all.
 
 And they sprinkled him (_āsiñcan_) with waters fragrant with lotuses and water-lilies (_padmotpala-sugandhibhiḥ_), as he burned like a fire suddenly flared up (_sahasāgnim ivotthitam_) and impossible to restrain (_asaṃhāryam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रदहन्तं सीतानाशश्रवणशोकेन सहायैन दहन्तम्, अतएवासंहार्यमनिवार्यवेगमुत्थितमग्निमिव दृष्ट्वा सलिलादिभिस्तमसिञ्चन् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -691,6 +731,16 @@ Clasping the stricken Rāma in his arms, Lakṣmaṇa delivers a reasoned discou
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Lakṣmaṇa, deeply anguished (_su-duḥkhitaḥ_), embraced the swooning Rāma (_rāmam asvastham_) with both arms and spoke words endowed with logical reason and purpose (_hetv-artha-saṃyutam_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तं लक्ष्मणो बाहुभ्यां परिष्वज्य दुःखितो भूत्वास्वस्थमस्वस्थचित्तं रामं हेत्वर्थसंयुतमुपपत्त्या विशिष्टप्रयोजनेन च सहितं वाक्यमुवाच ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हेत्वर्थसंयुतं हेतुरुपपत्तिः । अर्थः प्रयोजनं । हेतुरूपोर्थोभिधेयो हेत्वर्थ इति वा ॥ १३ ॥
 </details>
 </details>
 
@@ -759,6 +809,16 @@ who have subdued the senses, from adversities and is (hence) useless."
 
 “Since righteousness (_dharmaḥ_) is unable to protect (_trātum_) you from calamities, O noble brother, even as you stand firm upon the auspicious path (_śubhe vartmani_) with senses subdued (_vijitendriyam_), it is fruitless (_nirarthakaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह—शुभे इति । ‘तदद्य विपुलं वीर दुःखमिन्द्रजिता कृतम् । कर्मणा व्यपनेष्यामि तस्मादुत्तिष्ठ राघव ॥ ऽ इति युद्धाय पौरुषावलम्बनेन प्रोत्साहयिष्यन्केवलधर्मावलम्बनमप्रयोजकमिति प्रतिपादयत्यनेन वाक्यसमूहेन—हे आर्य, शुभे वर्त्मनि धर्ममार्गे राज्यत्यागपूर्वकं पितृवचनपालनारूपे तिष्ठन्तं विजितेन्द्रियं हस्तप्राप्तराज्यपरित्याजकयोः कैकेयीदशरथयोरुपरि कालुष्याभावेन विजितेन्द्रियं त्वां त्वदाश्रितो धर्मोऽनर्थेभ्यस्त्रातुं न शक्नोति यतस्तस्मादसौ निरर्थकः । प्राधान्येन पुरुषार्थो न भवति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं सीताहननश्रवणजनितमनवधिकमधैर्यमाश्रयन्तं राममाश्वासयितुं लक्ष्मणोन्वारुह्य -वादेन धर्माधर्मयोः स्वरूपं खण्डयन्नीतिशास्त्रानुसारेण बलमेव प्रधानतयालम्ब्यतामित्याह – शुभइत्यादिना सर्गशेषेण ॥ पितृवाक्यपरिपालनादिरूपे शुभे वर्त्मनि तिष्ठन्तं । स्थिरतया तदनुतिष्ठन्तमित्यर्थः । विजितेन्द्रियं हस्तप्राप्तराज्यपरित्याजकयोः कैकेयीदशरथयोरुपर्यपि मनःकालुष्याभावेन विजितेन्द्रियं त्वां । निरर्थकः अवस्तुभूतः । अप्रामाणिक इति यावत् । शशविषाणवत् केवलव्यवहारमात्रावलम्बनो धर्मः अनर्थेभ्यः व्यसनेभ्यः । त्रातुं व्यसनानि निवारयितुं । न शक्नोति । सति धर्मिणि धर्माश्चिन्त्यन्ते इति न्यायादिति भावः । निरर्थकमेव त्वया पितृवचनपरिपालनमारब्धं । आदावेव मयोक्तमिति भावः । धर्म इत्युपलक्षणं । अधर्मोपि निरर्थकः सन् रावणमर्थेभ्यो न निवारयितुं शक्नोतीत्यर्थः ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -805,6 +865,16 @@ visible. Therefore, my opinion is that virtue is non-existent."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Just as there is direct perception (_darśanam_) of stationary and moving beings (_sthāvarāṇāṃ ca jaṅgamānāṃ ca_), righteousness is not so perceived; therefore my conviction is that it does not exist (_nāstīti me matiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं धर्मपदार्थमङ्गीकृत्य तस्यार्थत्वं नास्तीत्यनुभवात्प्रदर्श्येदानीं धर्मपदार्थ एव नास्ति, फलानुमेयता हि तस्योक्ता, फलं च सुखम् । प्रकृते च सुखान्वयव्यतिरेकयोर्धर्मेऽभावेन न तेन तदनुमानमित्याह—भूतानामिति । स्थावराणां जङ्गमानां च पश्वादिरूपाणां भूतानां दर्शनं सुखापरोक्षदर्शनं यथास्ति तथा धर्मो नास्ति । असामर्थ्यादनधिकाराच्च । तस्माद्धर्मः सुखसाधनत्वव्याप्तो नेति मे मतिः । जन्मान्तरादिकं नास्त्येवेति बौद्धमतेनेयमुक्तिः । नहि तं विना जायमानस्यापि तत्करणकत्वमिति भावः । यत्तु—यथा स्थावरादीनां दर्शनात्सत्ता तथा धर्मस्य दर्शनाभावाद्धर्मो नास्तीति व्याचक्षते तन्न, योग्यानुपलम्भस्यैवाभावसाधकत्वात्, धर्मस्य च पिशाचादिवदयोग्यत्वात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ननु कथमनयोरप्रामाणिकत्वमित्यपेक्षायां तत्र किं प्रत्यक्षं प्रमाणं उतानुमानं अथ शब्दो वा, नाद्य इत्याह भूतानामिति ॥ स्थावराणां जङ्गमानां च भूतानां पदार्थानां । यथा दर्शनं प्रत्यक्षत उपलम्भनं अस्ति । तथा धर्माधर्मयोः दर्शनं न अस्तीत्यनुषङ्गः । तेन अदर्शनेन । धर्मोऽधर्मश्च नास्तीति मे मतिः निर्णयः ॥ १५ ॥
 </details>
 </details>
 
@@ -853,6 +923,11 @@ have this misfortune."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Even as the stationary is manifest (_vyaktam_) and the moving is likewise so, this principle [of Dharma] is not thus established (_nāyam arthas tathā yuktaḥ_); [otherwise] one like you would not suffer calamity (_tvad-vidho na vipadyate_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तमेवार्थं प्रत्यक्षानुप्राहकेण तर्केण — द्रढयति – यथेति ॥ यथैव स्थावरं व्यक्तं प्रत्यक्षत उपलब्धं । जङ्गमं च तथाविधं व्यक्तं भवति । अयं धर्माधर्मरूपोर्थः तथा युक्तो न भवति, तथा प्रत्यक्षो न भवतीत्यर्थः । यदि कश्चिद्धर्मोऽधर्मो वार्थः प्रत्यक्षसिद्धः स्यात् तर्हि स जङ्गमतया वा स्थावरतया दृश्येत । नच दृश्यते । तस्मान्नासौ प्रत्यक्ष इति भावः । किंच त्वद्विधो न विपद्यते । धर्मस्य प्रत्यक्षसिद्धतया सद्भावे त्वद्विधः धार्मिकः विपत्तिं नाप्नुयात् । रावणश्चार्थं न प्राप्नुयादित्यपि द्रष्टव्यम् ॥ १६ ॥
 </details>
 </details>
 
@@ -903,6 +978,20 @@ endowed with virtue, would never obtain such troubles."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 If unrighteousness (_adharmaḥ_) were real (_bhūtaḥ_), Rāvaṇa would go to hell (_narakaṃ vrajet_); and you, who are endowed with righteousness (_dharma-saṃyuktaḥ_), would never incur disaster (_vyasanam_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उक्तमर्थं प्रकृते योजयति-यदीति । अधर्मो भूतो दुःखसाधनत्वेन यदि सिद्धो भवेत्तदा रावणो नरकं दुःखं व्रजेत् । धर्मयुक्तो भवांश्च नैव व्यसनं दुःखं प्राप्नुयात् ।
+
+अस्य तर्कस्य विपर्यये पर्यवसानमाह-तस्य चेति । तस्य रावणस्य सत्यधर्मे व्यसनाभावात्सुखसत्त्वाच्च पितृवाक्यपरिपालके त्वयि व्यसनं दुःखमागते प्राप्ते सति सिद्धो धर्माधर्माभ्यां सुखदुःखयोरन्वयव्यतिरेकाभावः । किं चोक्तानुभावादेव विपरीतफलता च तयोरित्याह—धर्म इति । धर्मो यथाश्रुतफलावरुद्धदुःखफलो भवति, एवमधर्मश्च श्रुतफलविरुद्धसुखफलो भवति । तस्मादेतौ परस्परविरोधिनावन्वोन्यं यथाश्रुतफलविरुद्धफलकौ ।
+
+कुत एवं
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नाप्यनुमानं धर्माधर्मयोः प्रमाणमित्याह – यदीति ॥ यद्यधर्मो भूतो भवेत् तदा अधर्मयुक्तो रावणः नरकं व्रजेत् व्यसनं गच्छेत् । यदि धर्मो भूतो भवेत् तदा धर्मयुक्तो भवांश्च एवं व्यसनं नाप्नुयात् । व्यसनाव्यसनरूपकार्याभ्यां हि धर्माधर्मावनुमेयौ । न तथा संभवति । धार्मिकतयाऽभिमते त्वयि व्यसनदर्शनात् । अधार्मिकतयाभिमते रावणे व्यसनादर्शनाच्च । साध्यवति पक्षे हेत्वभावात् स्वरूपासिद्धो हेतुरित्यर्थः ॥ १७ ॥
 </details>
 </details>
 
@@ -955,6 +1044,11 @@ contraries of each other have changed the roles with each other."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Since he is free from disaster (_tasya ca vyasanābhāvāt_) while disaster has befallen you, righteousness and unrighteousness become mutually contradictory (_paraspara-virodhinau_) [in their alleged fruits]!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विरुद्धत्वाच्च सुखदुःखयोः कार्ययोर्न धर्माधर्मानुमापकत्वमित्याह — तस्य चेति ॥ तस्य चाधर्मिष्ठस्य रावणस्य व्यसनाभावात् । व्यसनाभावशब्देन सुखं लक्ष्यते । सुखसद्भावादित्यर्थः । त्वयि च परमधार्मिके व्यसनं दुःखं । गते सति धर्मः अधर्मो भवति अधर्मफलप्रदो भवति । चकारादधर्मोपि धर्मफलाभ्युदयप्रदो भवतीति लभ्यते । अतएव परस्परविरोधिनौ स्वाभावव्याप्तहेतुकावित्यर्थः ॥ १८ ॥
 </details>
 </details>
 
@@ -1033,6 +1127,11 @@ virtue alone would have accrued to those who administer righteousness through th
 
 **20:** and if people who take no delight in unrighteousness (_nādharma-rucayo janāḥ_) were never parted from the fruit of righteousness (_na dharmeṇa viyujyeran_); only then would the fruit of righteousness belong to those who walk by righteousness (_dharmeṇācaratām_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यभिचाराद्व्याप्यत्वासिद्धत्वाद्वा न ताभ्यां तदनुमानमित्याह – धर्मेणेत्यादिना निरर्थकावित्यन्तेन ॥ उपलभेदित्यत्र काकुः । धर्मेण धर्मानुष्ठानेन धर्मं धर्मफलं सुखं । उपलभेत् । अधर्मतः अधर्मानुष्ठानेन । अधर्मफलं दुःखं उपलभेत् । उपलभेतेति मन्यसे किमित्यर्थः । एवमनूद्य तत्र दूषणमाह – यदीति । येष्वधर्मः प्रतिष्ठितः । ये अधार्मिका इति यावत् । ते अधर्मेण अधर्मफलेन । यदि युज्येयुः युज्येरन् । नाधर्मरुचयो जनाः । धर्मरुचय इति यावत् । द्वौ नञौ प्रकृतमर्थं गमयतः इति न्यायात् । ते धर्मेण धर्मफलेन । यदि युज्येरन, तदा धर्मेण चरतामेषां जनानां । धर्मः धर्मफलं सुखं । भवेत् । चकारात् अधर्मेण चरतां दुःखं भवेदिति सिद्धम् । न चैवमित्याह – यस्मादिति । अनेन च हिताहितप्राप्तिलक्षणकार्ययोरनियतत्वेन व्याप्त्यभावान्न ताभ्यां धर्माधर्मावनुमातुं शक्याविति व्याप्यत्वासिद्धिर्व्यभिचारो वा दर्शितः ॥ १९-२१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1079,6 +1178,11 @@ who have a conduct of virtue suffer, hence these two (virtue and vice) are usele
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Since wealth and power multiply (_arthā vivardhante_) among those in whom unrighteousness abides, while the virtuous are tormented (_kliśyante dharma-śīlāś ca_), therefore both these [Dharma and Adharma] are fruitless (_nirarthakau_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न चैवमस्तीत्याह—यस्मादिति । येष्वधर्मः प्रतिष्ठितस्तेष्वर्था विवर्धन्ते, धर्मशीलाश्च क्लिश्यन्ते । तस्मादेतौ निरर्थकौ । श्रुतस्वस्वफलरहितौ विपरीतफलौ चेत्यर्थः । एवं च सुखदुःखयोर्धर्माधर्माभ्यां व्याप्त्यभावान्न ताभ्यां तदनुमानमिति भावः ।
 </details>
 </details>
 
@@ -1127,6 +1231,16 @@ does, in the act of killing, will be forthwith destroyed. Whom will that unright
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 If evildoers (_pāpa-karmāṇaḥ_) are slain by their unrighteousness, O Rāghava, then unrighteousness itself is destroyed by the act of slaying (_vadha-karma-hato &#x27;dharmaḥ_); once destroyed, whom can it slay (_sa hataḥ kaṃ vadhiṣyati_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इदानीं धर्मादिस्वरूपमेव दुर्निरूपमिति वक्तुं किंव्यापाररूपौ वा तज्जन्यातिशयरूपौ वेति विकल्पे नाद्य इत्याह—वध्यन्त इति । पापकर्माणः पुरुषा यद्यधर्मेण क्रियाशरीरेण वध्यन्ते तदा क्रियायास्त्रिक्षणावस्थायित्वाच्चतुर्थक्षणे स्वत एव वधकर्मणा नाशक्रियया हतो नष्टोऽधर्मः स्वयं हतोऽसन्भूत्वा कं हन्तव्य वधिष्यति । यद्वा वधकर्मरूपो धर्मश्चतुर्थक्षणे हतो नष्टः स्वयमपन्सन्कं वधिष्यति । वधकर्मेत्युपलक्षणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शब्दोपि न धर्माधर्मयोः प्रमाणमित्याहवध्यन्त इति ॥ हे राघव । पापकर्माणः पापिनः । अधर्मेण कर्मरूपेण । वध्यन्ते यदि बाध्यन्ते चेत् । वधकर्म वधकर्मरूपोऽधर्मः । धर्मस्याप्युपलक्षणं । हतः त्रिक्षणावस्थायित्वेन ध्वस्तो भवति । शब्दबुद्धिकर्मणां त्रिक्षणावस्थायित्वात् । हतः सः कं वधिष्यति । कं श्रेयसि नियोक्ष्यतीत्यपि द्रष्टव्यं । धर्माधर्मयोः क्रियारूपयोः क्षणिकत्वेन कालान्तरभाविफलजनकत्वासंभवात् बाधितविषयो वेदो ग्रावप्लवनादिवाक्यवदुपचरितार्थक इतिभावः ॥ २२ ॥
 </details>
 </details>
 
@@ -1183,6 +1297,16 @@ ritual, is tainted by that sinful act and not the agent."
 
 Or if this person is slain or slays another by reason of an ordained destiny (_vihitena_), then it is that ordinance (_vidhiḥ_) which is tainted by that sinful deed—not he (_na sa pāpena karmaṇā_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्वितीयं दूषयति—अथवेति । विहितेन विहितश्येनाद्यनुष्ठानजातिशयेनान्यदीयेनायं पुरुषो हन्यते स्वीयेन वान्यं हन्ति, एवं सति विधिर्विहितानुष्ठानजातिशय एव, तेन पापेन कर्मणा हत्यारूपेण लिप्यते न स कर्मानुष्ठाता पुरुषः । हत्यायास्तदकर्तृकत्वात् । नहि स्वोत्पादितपुत्रकृतहत्या पितरं स्पृशति । एवं तस्य कर्मजातिशयस्वात्तन्त्र्यमभ्युपेत्यात्मालेप उक्तः । एतेन कर्मकरणसंतुष्टस्येश्वरस्य फलदत्वमित्यपास्तम् । तस्यैव लेपप्रसङ्गात् । अत्र पक्षे विहितेनेत्यस्य विहितकर्मसंतुष्टेनेश्वरेणेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कर्मणः क्षणध्वंसित्वेपि तदाराधिता देवतैव फलप्रदेत्यत्राह – अथ वेति ॥ विहितेन विधिना । देवतयेत्यर्थः । अयं जनः । हन्यते बाध्यते । परं अन्यं । हन्ति वा बाधते वा । एवं यदि तेन पापेन कर्मणा पापफलभूतदुःखेन । विधिरेव आलिप्यते संबध्यते । सः प्रयोज्यकर्ता नालिप्यते । अस्य न्यायस्य पुण्यकर्मण्यपि तुल्यत्वात् सुखेनापि प्रयोज्यो न संबध्यते । यदि हि सत्कर्माराधितः असत्कर्माप्रीतो वा ईश्वरः धर्माधर्मशब्दवाच्यः स्यात्, तर्हि स एव सुखदुःखभागी कारयिता स्यात् । न तु प्रयोज्य इति भावः ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1235,6 +1359,16 @@ non-existent."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 How can a foe or anything else (_param_) be reached and struck down by a righteousness whose counteraction is unseen (_adṛṣṭa-pratikāreṇa_), which is unmanifest (_avyaktena_), non-existent even while existing (_asatā satā_), O tormentor of foes?”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवमतिशयस्य घातकत्वमङ्गीकृत्यात्मालेप उक्तः । इदानीं घातकत्वमेव नास्तीत्याह—अदृष्टेति । अदृष्टप्रतिकारेणाचेतनतयाज्ञातस्वकर्तव्यशत्रुप्रतीकारेण । अथ स्वाश्रयचेतनद्वारा तज्ज्ञानमिति चेत्तत्राह—अव्यक्तेन स्वाश्रयभूतात्मनोऽप्रत्यक्षतयाप्रत्यक्षरूपायक्तेन, अतएवासतासत्कल्पेन सता वर्तमानेनापि धर्मेण कर्मजन्यातिशयेन कथं परं वध्यस्वरूपं प्राप्तुं शक्यम्, अप्राप्य परं हन्तीति चेद्संबन्धाविशेषात्सर्वहननप्रसङ्गः । अयं हन्तृकृतकर्मजातिशयो वध्यानिष्ठ एवेति चेदन्यधर्मेणान्यस्य धार्मिकत्वप्रसङ्गः, कर्तृनिष्ठत्वे तूक्तदोष इति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ननु यथा स्वतन्त्रो राजा लीलार्थं कामपि मर्यादां प्रवर्त्य तदनुवर्तिनमनुगृह्णाति तदतिलङ्घिनं निगृह्णाति च । तथेश्वरोपि त्वाज्ञारूपकर्मानुष्ठायिनमनुगृह्णाति तदननुष्ठायिनं विपरीतानुष्ठायिनं च निगृह्णातीति चेन्न । स हि किं स्वार्थमनुगृह्णाति उत परार्थं । नाद्यः । अवाप्तसमस्तकामस्यावाप्तव्याभावात् । न द्वितीयः । कंचन विरिंचनं कंचनाकिंचनं च वितन्वतस्तस्य पक्षपातनैर्घृण्यापत्तेः । तत्तत्कर्मानुगुणतया सृष्टेर्न पक्षपातादिप्रसक्तिरिति चेन्न । समीचीने कर्मण्यप्रवर्तयतस्तस्य सर्वज्ञस्य निर्दयत्वापत्तेः । अनादिकर्मप्रवाहकृत -पूर्वपूर्वकर्मानुगुण्येन पुनः पुनः सदसतोः कर्मणोः पुरुषं प्रवर्तयतीति चेत्, तर्हि कस्यचिन्नियमेन दुःखं कस्यचिन्नियमेन सुखं च स्यात् । नच तथा दृश्यते, अनियमदर्शनात् । तर्हि कर्मजन्योऽपूर्वरूपोतिशयः फलप्रदो धर्म इत्याशङ्ख्याह-अदृष्टेति ॥ हे अरिविकर्शन । प्रतिक्रियते परप्रतिपत्तिर्जन्यत इति प्रतिकारो लिङ्गं । अदृष्टप्रतिकारेण अदृष्टलिङ्गेन अनुमानागम्येनेत्यर्थः । अव्यक्तेन अप्रत्यक्षेण असता सता असद्भूतेन अग्नीन्द्रादिवदर्थवादवाक्येनागम्येन । धर्मेण अपूर्वाख्येन परं श्रेयः कथं प्राप्तुं शक्यं । न शक्यमित्यर्थः ॥ २४ ॥
 </details>
 </details>
 
@@ -1309,6 +1443,16 @@ grief of Rama and spur him on to action.
 
 “If the fruit of righteous action were real (_yadi sat syāt_), O foremost of the virtuous (_satāṃ mukhya_), nothing untoward would befall you (_nāsat syāt tava kiṃcana_); since such a calamity has befallen you, therefore that [Dharma] does not stand to reason (_tan nopapadyate_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तुल्यन्यायाच्छुभकर्मजातिशयोऽप्यसन्नेवेति ध्वनितमर्थं तर्केण दृढीकरोति—यदीति । हे सतां मुख्य सत्पुरुषश्रेष्ठ, यदि सत्कर्मजन्यमदृष्टं सत्स्यात्तदा तव किंचन किंचिदप्यसदृशं दुःखं न स्यात् । उक्तस्य तर्कस्य विपर्ययपर्यवसानमाह—त्वया चेदृशं दुःखं प्राप्तं तस्मात्तत्स्रदिति नोपपद्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तमेवार्थं पुनस्तर्केण दृढीकरोति यदीति ॥ हे सतां मुख्य । यदि सत् स्यात् । धर्माख्यं वस्त्विति शेषः । धार्मिकस्य तव असत् अनिष्टं । किंचन न स्यात् । तर्कस्य विपर्यये पर्यवसानमाह – त्वयेति । यत् यस्मात्कारणात्, त्वया ईदृशं दुःसहं व्यसनं प्राप्तं । तस्मात्सन्नोपपद्यते । असदेवभवतीत्यर्थः । कार्यानुपलम्भादुपूर्वाख्यधर्मो न कल्प्यइत्यर्थः ॥ २५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1334,6 +1478,16 @@ grief of Rama and spur him on to action.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Or else, weak and impotent (_durbalaḥ klībaḥ_), Dharma merely follows behind superior might (_balam anuvartate_); weak and stripped of its bounds (_hṛta-maryādaḥ_), it ought not to be resorted to—such is my conviction!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननूक्तदोषसमूहः कर्मणः प्राधान्येनाथसाधनपक्षे युक्तः, न तु पौरुषोपकृतस्यार्थसाधकत्वे तर्हि मुख्यमर्थसाधनं पौरुषमेवावलम्ब्यतामित्याह—अथवेति । दुर्बलः स्वतोऽर्थसाधनासमर्थः, अत एव क्लीबोऽर्थसाधनेऽकिंचित्करो बलं पौरुषमनुवर्तते सहकारितयापेक्षते तदा दुर्बलो हतमर्यादस्त्यक्तसुखसाधनत्वमर्यादोऽधर्मो न सेव्य इति मे मतिः । उक्तन्यायेनेति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ननु न कार्यानुपलम्भमात्रादर्थस्याभावो निश्चेतुं शक्यः, अतीन्द्रियोच्छेदापत्तेः । किंतु सहकारिसंपत्तौ सत्यां कार्यानुपलम्भः कारणत्वाभावं साधयति । सहकारि च पौरुषं । अतस्तदभावात्फलानुदय इत्यत आह – अथवेति । दुर्बलः बलरहितः निरपेक्षतया कार्याक्षमः । अतएव क्लीबः कातरः स्वतःकार्यकरणासमर्थः । धर्मः बलमनुवर्तते । कार्योत्पादनेपौरुषमपेक्षत इत्यर्थः । एवंचेद्दुर्बलो हृतमर्यादः स्वातन्त्र्येण फलप्रदत्वमर्यादाहीनो धर्मः प्राधान्येन न सेव्य इति मे मतिः ॥ २६ ॥
 </details>
 </details>
 
@@ -1409,6 +1563,16 @@ thus giving up predominance of virtue."
 
 And if Dharma is merely subordinate (_guṇa-bhūtaḥ_) to strength through deeds of valor (_parākramaiḥ_), then cast aside [exclusive reliance on] Dharma and abide in strength just as you have abided in Dharma (_yathā dharme tathā bale_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निश्चयस्तत्रानुभवादेवेत्याह—धर्मेणेति । धर्मेण धर्मे धर्मसाध्यं सुखं यद्युपलभेत, तथाधर्मतोऽधर्मेणाधर्मे तत्फलं दुःखं यद्युपलभेन्नियमेन । उत्तरार्धस्थं यदीति पूर्वार्धान्वयि । यद्येवं नियमः स्यात्तदा येषु रावणादिष्वधर्मः प्रतिष्ठितस्तेऽधर्मेण तत्फलेन दुःखेनैव युज्येयुः । तथा ये जना नाधर्मरुचय अधर्मरुचिरहितास्ते धर्मेण तत्फलेन सुखेन न वियुज्येरन्न वियुक्ताः स्युः । तमेवार्थ प्रकारान्तरेणाह—धर्मेणेति । धर्मेण धर्ममार्गेणाचरतामनुतिष्ठतां तेषां तथा धर्मफलं सुखं भवेत् । तदैतयोर्विरुद्धफलराहित्यं स्यादित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रधानभूतं बलमेवाश्रयणीयमित्याह – बलस्येति ॥ पराक्रमे कार्यसाधनेविषये, बलस्य धर्मः गुणभूतो यदि चेत् उपसर्जनभूतो यदि स्यात्, तदा यथेदानीं धर्मे वर्तसे तथा धर्ममुत्सृज्य धर्मप्राधान्यमुत्सृज्य । धर्म इव बलेपि वर्तस्व ॥ २७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1466,6 +1630,16 @@ announcement made by our father regarding your installation as the Prince Regent
 
 And if speaking the truth (_satya-vacanam_) is supposedly Dharma, O scorcher of foes, why was that merciless [father], whose word to you proved false (_anṛtam_), not bound by you before departing without him (_tvayā vinā_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं च सत्यस्यापि धर्मत्वादधर्मपक्षपातिना भवता सत्यधर्म एवादौ किमिति सम्यङ्नानुष्ठितो येनैवमनर्थो न वृत्तः स्यादित्याह—अथ चेदिति । अथ पक्षान्तरे । हे परंतप, त्वया सत्यवचनं पितृवचनाङ्गीकाररूपसत्यपरिपालनं धर्मोऽनुष्ठीयत इति चेत्तदा त्वयि ज्येष्ठे उक्तस्याभिषेकवचनस्याकरणे यदनृतं राज्ञः प्राप्तं तेनानृतेन राजा त्वया विना भूतः । मृत इति शेषः । अतस्तेन राज्ञोऽभिषेककरणरूपसत्येन त्वं बद्धः किं न । भवेरिति शेषः । प्रथमोक्तं राज्ञोऽभिषेकवचनरूपं सत्यं न परिपालितम् । तत्परिपालने त्वया विनाभूतत्वासंभवेन पितृमरणं न स्यात् । एवमाद्यनर्थश्च न वृत्तः स्यादिति भावः । ऽअनृतं त्वय्यकरणे किं न बद्धस्त्वया विनाऽ इति सर्वत्र पाङ्कः पाठ इति कतकः । तीर्थस्तु—ऽअनृतं त्वय्यकरुणः किं न बद्धस्त्वया पिताऽ इति पठित्वा सत्यस्य धर्मत्वे त्वय्यभिषेकविषयमनृतं वदन्राज्यान्निष्कासनादकरुणः पिता त्वया किं न बद्ध इति व्याचष्टे, तदयुक्तम् । पितृबन्धनस्य सत्यवचनपरिपालन रूपत्वाभावात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं सामान्येन धर्मे दूषितेपि सत्यवचनरूपधर्मविशेषस्य रामेण प्राधान्येनानुरोधात्तत्पृथग्दूषयति — अथेति ॥ हे परंतप । सत्यवचनं धर्मः किल अथ चेदेवं चेत्, अनृतः त्वामभिषेक्ष्यामीत्युक्त्वा तदकरणेन सत्यत्वरहितः । अनृतमिति पाठे वदन्निति शेषः । त्वयि सकलकल्याणगुणाश्रये ज्येष्ठपुत्रे । अकरुणः राज्याद्वनंप्रति निष्कासनान्निर्दयः । अतो बन्धयोग्यः पिता त्वया पितृवचनं करिष्यामीति कृतप्रतिज्ञेनत्वया । किंन बद्धः किं न नियमितः । सर्वप्रजासन्निधौ राममभिषेक्ष्यामीत्युक्तं प्राथमिकं पितृवचनं परित्यज्य पाश्चात्यं वनगमनविषयं पितृवचनं करिष्यामीति कृतप्रतिज्ञेन त्वया पालयता सत्यवचनमपि सम्यक् पालितमितिभावः ॥ २८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1519,6 +1693,16 @@ Bhagavata.
 
 If Dharma alone—or Adharma alone—were absolute (_bhūtaḥ_), O scorcher of foes, the thunderbolt-wielder Śatakratu would not have slain the sage (_hatvā munim_) and then performed sacrifice (_kuryād ijyām_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथेषद्वतक्रोधावेशः सन्पौरुषधर्मयोरनुष्ठाने सिद्धान्तं शिष्टाचारप्रदर्शनपूर्वकमाह—यदीति । हे परंतप, धर्म एव यदि भूतः स्यात्प्राधान्येनानुष्ठेयः स्यात् । भूत अधर्म इत्यसंधिरार्षः । अधर्मो धर्मादन्यः पौरुषं तद्वा । यदि प्राग्वद्भूतं स्यात्तदा वज्री मुनिं विश्वरूपं पौरुषेण हत्वा पश्चादिज्यां धर्मं न कुर्यात्, किं त्वेकस्यैव प्राधान्ये एकमेव कुर्यादिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धर्माधर्मयोः सद्भावेपि राज्ञा धर्मोऽधर्मो वा नियमेन नानुष्ठातव्यः । किंतु तत्तत्कालप्रयोजनानुगुण्येनोभावपि कर्तव्यावित्यत्र शिष्टाचारं प्रमाणयति – यदीति ॥ भूतो अधर्मो वेत्यत्र वृत्तानुरोधाय सन्ध्यभावः । यदि धर्मो भवेद्भुतः । यदि केवलं धर्म एवानुष्ठेयत्वेन प्राप्तो भवेत् । तदा वज्री शतक्रतुः मुनिं विश्वरूपं हत्वा इज्यां न कुर्यात्, किन्त्विज्यामेव कुर्यात् । अधर्मो वा । केवलमधर्मो वा । यद्यनुष्ठेयः स्यात्, तदा शतक्रतुः वज्री मुनिं हत्वा इज्यां न कुर्यात्, किंतु हननमेव कुर्यात् । क्षत्रधर्मनिष्ठेनेन्द्रेण धर्माधर्मयोरनुष्ठितत्वाद्राज्ञा यथाकालमुभयमपि कर्तव्यमिति भावः । यान्येतानि देवक्षत्राणीन्द्रो वरुणः पर्जन्यो यम ईशान इतीन्द्रस्य क्षत्रियत्वं श्रूयते ॥ २९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1565,6 +1749,16 @@ virtue). O Rama! A man does all this, according to his will."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Dharma conjoined with ferocious might (_adharma-saṃśrito dharmaḥ_) destroys [the foe], O Rāghava; a man performs all this according to his desire and need (_yathā-kāmam_), O Kākutstha!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्मादधर्मसंश्रितः पौरुषयुक्तो धर्मो रिपुं विनाशयति, तस्मात्सर्वमेतत्पौरुषधर्मोभयं यथाकामं स्वकार्यानुरोधेन नरः कुरुते वज्रिप्रभृतिर्नरः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इदानीमभ्युपगमवादेनैकान्ततो धर्माधर्मयोरेकस्याश्रयणमनर्थपर्यवसायीत्याह-अधर्मेति ॥ अधर्मसंश्रितो धर्मः अधर्मसहितो धर्मः । धर्मश्चाधर्मश्चेत्यर्थः । विनाशयति कर्तारमिति शेषः । नियमेन पृथक् पृथगनुष्ठीयमानौ धर्माधर्मो कर्तारं विनाशयतः । अत एवैतत्सर्वं धर्माधर्मात्मकं सर्वं कर्मजातं यथाकामं तत्तत्कालोचितं । अनियमेन नरः कुरुते । कुर्यादित्यर्थः ॥ ३० ॥
 </details>
 </details>
 
@@ -1626,6 +1820,16 @@ been chopped off by you in that you spurned the sovereignty the other day."
 
 “And this is my conviction, dear brother (_tāta_): this [timely combination of policy] is true Dharma, O Rāghava! When you cast away the kingdom back then (_rājyam utsṛjatā tadā_), the very root of Dharma (_dharma-mūlam_) was severed by you!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदिदमुक्तं यथोचितकालेदेशमुभयमनुष्ठेयमिति मम मतम् । नन्वेवं धर्मस्य तवापि संमतत्वे किमिति मे दुःखमत आह—धर्ममूलमिति । अर्थमूलं राज्यमुत्सृजता त्वया धर्मस्य मूलमर्थरूपं छिन्नम्, अतस्त्वं क्लेशवानिति भावः । यत्तु तीर्थेन ऽअधर्मः संश्रितो धर्मः कर्तारं विनाशयति । तस्माद्यथाकामं तत्कालोचित्येनोभयमप्यनुष्ठेयमिदमेव यथाकाम्येनोभयाचरणमेव धर्म इति मम मतम्ऽ इति व्याख्यातम्, तत्तूपहसनीयमेव व्युत्पन्नैरित्यलम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्मिन्नर्थे न मे संदेह इत्याह – ममेति ॥ हे तात अनुकम्प्य । तातोनुकम्प्ये पितरि इति रत्नमाला । इदं याथाकाम्येनाचरणं यस्ति । अयं धर्म इति मम मतं सिद्धान्त इत्यर्थः । एवं प्रथमं धर्म एवाप्रामाणिक इत्युक्तं । पश्चात्कथंचित्प्रामाणिकत्वसंभवेपि न तस्य प्राधान्यमित्युक्तं । इदानीमप्राधान्येनापि धर्मस्तव न संभवति, मूलाभावादित्याह- धर्ममूलमित्यादिना । धर्मस्य मूलं कारणं अर्थरूपं, तदा प्राप्तकाले, राज्यमुत्सृजता त्वया छिन्नं । मूलच्छेदात्तव कथं धर्म इत्यर्थः ॥ ३१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1682,6 +1886,16 @@ strategies, all the tasks are indeed fulfilled, as the rivers flow from the moun
 
 For from abundant wealth (_arthebhyaḥ pravṛddhebhyaḥ_) amassed from every quarter (_saṃvṛttebhyas tatas tataḥ_), all ritual and worldly actions flow forth (_kriyāḥ sarvāḥ pravartante_), like rivers from mountains (_parvatebhya ivāpagāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथार्थस्य धर्ममूलत्वमेव प्रतिपादयति—अर्थेभ्य इति । ततस्ततः संवृत्तेभ्यो नानादेशादाहृतेभ्यः, अतएव प्रवृत्तेभ्योऽर्थेभ्यः सर्वाः क्रिया योगप्रधाना भोगप्रधानाश्च प्रवर्तन्ते । निष्कामतया कृता योगप्रधाना भवन्ति । सकामतया कृता भोगप्रधाना इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदेव धर्ममूलत्वमर्थस्य प्रतिपादयति – अर्थेभ्य इति ॥ ततस्ततः प्रजापालनाय प्रदेयषड्भागकरप्रदानादिकारणात् । संवृत्तेभ्यः प्राप्तेभ्यः । क्रमाद्विवृद्धेभ्योऽर्थेभ्यः सर्वाः क्रियाः यज्ञदानादिक्रियाः । प्रवर्तन्ते । पर्वतेभ्य इत्युपमानेन मूलधनव्ययमकृत्वैवार्थमूलतया दानादिक्रियाः कार्या इत्युक्तम् ॥ ३२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1733,6 +1947,16 @@ small rivers dry up in summer-season."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 For when a man of slight resource (_alpa-cetasaḥ_) is bereft of wealth (_arthena vimuktasya_), all his actions dry up and cease (_vicchidyante kriyāḥ sarvāḥ_), like petty streams in summer (_grīṣme kusarito yathā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अर्थाभावे क्रियाव्यतिरेकमप्याह—अर्थेन हीति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यतिरेकमुखेनापि तदेव प्रतिपादयति – अर्थेनेत्यादिना ॥ कुसरितः अल्पसरितः ॥ ३३ ॥
 </details>
 </details>
 
@@ -1787,6 +2011,16 @@ from it."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Abandoning wealth, this man who has been reared in comfort (_sukhaidhitaḥ_), desiring happiness (_sukha-kāmaḥ_), resorts to committing sin (_pāpam ācarate kartum_), and then transgression ensues (_tadā doṣaḥ pravartate_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न केवलमर्थपरित्यागे धर्मसंभवः, किं तु दोषप्राप्तिरपीत्याह—सोऽयमिति । यः पुमान्प्राप्तमर्थं परित्यज्य सुखकामो भवति सोऽयं भ्रष्टार्थः सुखैधितोऽभिवृद्धसुखाभिलाषो भूत्वा पापमन्यायेनार्थार्जनं कर्तुमाचरत आरभते, ततो दोषस्ताडनबन्धनादिरूपः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलमर्थपरित्यागेन धर्मासंभवः किंतु दोषप्राप्तिरपीत्याह- सोयमिति ॥ सुखैधितः पूर्वं सुखेन संवर्धितः । सोयं अर्थपरित्यागी अर्थं प्राप्तं परित्यज्य सुखकामः सन्, पापं अन्यायेनार्थार्जनं सुखसाधनभूतधनसंपादनार्थं स्तेयादिपापं आरभते । ततः तेन कर्मणा । दोषः प्रवर्तत इत्यर्थः ॥ ३४ ॥
 </details>
 </details>
 
@@ -1844,6 +2078,11 @@ He alone is virile in the world, who has riches. He alone is a learned man, who 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 He who has wealth has friends (_yasyārthās tasya mitrāṇi_); he who has wealth has kinsmen (_bāndhavāḥ_); he who has wealth is counted a man in the world (_sa pumāṃl loke_); and he who has wealth is deemed a learned sage (_sa ca paṇḍitaḥ_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यस्यार्थास्तस्य मित्राणीत्यादिश्लोकद्वयं क्वचित्पठ्यते ॥ पुमान् पुंस्त्ववान् । अन्यः स्त्रीप्रायइत्यर्थः । महाभागः महाभाग्यः । महागुणः शीलादिगुणवान् ॥ ३५-३६ ॥
 </details>
 </details>
 
@@ -1960,6 +2199,11 @@ The ground on which you made the resolve to sacrifice the kingdom was not known 
 
 These faults in the abandonment of wealth (_arthasya parityāge doṣāḥ_) have been clearly set forth by me (_pravyāhṛtā mayā_), O steadfast hero, whereby you formed your resolve when casting away the kingdom (_rājyam utsṛjatā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अर्थस्य परित्यागे एते पूर्वोक्तगुणप्रतियोगिनो निर्मित्रत्वादयो दोषाः, प्रव्याहृताः स्पष्टमुक्ताः । राज्यमुत्सृजता त्वया येनगुणेन बुद्धिः अर्थपरित्यागविषया कृता तं गुणं जान इत्यर्थः । यद्वा राज्यमुत्सृजता त्वया । येन कारणेनार्थपरित्यागे बुद्धिः कृता तेन कारणेन एते दोषाः मया प्रव्याहृता इत्यर्थः ॥ ३७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2011,6 +2255,16 @@ wealth, it is not possible to attain wealth."
 
 To him who possesses wealth belong Dharma, Kāma, and Artha, and to him everything is favorable (_tasya sarvaṃ pradakṣiṇam_); whereas by a penniless man (_adhanena_) who desires wealth and seeks after it, wealth cannot be won (_nārthaḥ śakyo vicinvatā_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु पौरुषं सहकारीकृत्यधर्मः साधयतीति नोच्यते, किं तु पौरुषमेव प्रधानं कर्म तु तस्योपकारकमिति तर्हि तथैवानुष्ठानं कुर्वित्याह—बलस्येति । बलस्य पौरुषस्य धर्मो गुणभूत इत्यङ्गीक्रियते तदा पराक्रमैः प्रयत्नैर्धर्ममुत्सृज्य धर्मप्राधान्यं त्यक्त्वा यथेदानीं धर्मे वर्तसे प्राधान्येन तथा बले पौरुष एव वर्तस्व ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धर्मकामार्थाः धर्मकामप्रयोजनानि । प्रदक्षिणं अनुकूलं । प्रतिष्ठितमिति वा पाठः । व्यतिरेकमुखेनाप्याह-अधनेनेति । अधनेन धनं विना अर्थकामेनापि । विचिन्वता अर्थार्जनव्यापारं कुर्वता पुरुषेण । अर्थः श्रेयः । न शक्यं न साधयितुं शक्यं । । अव्ययमेतत् । शक्यमरविन्दसुरभिः इति प्रयोगात् ॥ ३८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2058,6 +2312,11 @@ senses all these are attained from wealth."
 
 Joy, desire, pride, righteousness, wrath, tranquillity, and self-command (_śamo damaḥ_)—all these proceed from wealth (_arthād etāni sarvāṇi pravartante_), O lord of men!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलमर्थकामावेव धनमूलौ, अन्येपि तथेत्याह – हर्ष इति ॥ प्रवर्तन्ते प्रकृष्टा निवर्तन्ते । शोभन्तइत्यर्थः । असतो निर्धनस्य शमदमौ हि धनलाभे निवर्तेते ॥ ३९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2104,6 +2363,11 @@ days."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Those riches—by the lack of which this world perishes (_naśyaty ayaṃ lokaḥ_) even for ascetics who practice righteousness (_caratāṃ dharma-cāriṇām_)—are not seen in you, like planets on overcast days (_durdineṣu yathā grahāḥ_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलमामुष्मिक श्रेयः साधनभूतोर्थः, किंतु ऐहिकश्रेयः साधनं चेति व्यतिरेकमुखेन प्रतिपादयन् तादृशोर्थस्त्वयि नास्तीत्याह – येषामिति ॥ येषां चरतामित्यनादरे षष्ठी । येषां चरतां यांश्चरतो विद्यमानानर्थाननादृत्य धर्मचारिणां केवलं धर्ममाचरतां । अयं लोको नश्यति । ऐहिकसुखं नास्तीत्यर्थः । ते तादृशाः सुखसाधनभूताः अर्थाः दुर्दिनेषु मेघच्छन्नदिनेषु । मेघच्छन्नेऽह्नि दुर्दिनं इत्यमरः । सूर्यादयो ग्रहाः यथा न दृश्यन्ते, तथा त्वयि न दृश्यन्ते । सकलश्रेयः साधनभूता अर्थास्त्वया नादृताइत्यर्थः ॥ ४० ॥
 </details>
 </details>
 
@@ -2163,6 +2427,11 @@ your wife who was more beloved than life itself, was stolen away by a demon."
 
 “When you went forth into exile, O hero, abiding by our father&#x27;s word (_guroś ca vacane sthite_), your wife—dearer to you than your own life-breaths (_prāṇaiḥ priyatarā tava_)—was carried off by the Rākṣasa!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अर्थहेतुभूतराज्यपरित्यागेन पितृवचनपरिपालनरूपकेवलधर्मावलम्बनेन च प्राप्तं दोषमाह – त्वयीति ॥ प्राणैः प्राणेभ्यः । प्राणैस्तुल्यं प्रियतरेति वाऽर्थः ॥ ४१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2209,6 +2478,11 @@ Indrajit. Therefore, rise O Rama!"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Today, O hero, by my own martial deed (_karmaṇā_) I shall dispel (_vyapaneṣyāmi_) this vast grief wrought by Indrajit; therefore arise, O Rāghava (_tasmād uttiṣṭha rāghava_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं गते किं करणीयमित्यत्राह – तदद्येति ॥ भवत्कर्मणाप्राप्तंदुःखं सत्कर्मणा व्यपनेष्यामीत्यर्थः । कृतप्रतिक्रियया तद्दुःखं निवारयिष्यामीति भावः ॥ ४२ ॥
 </details>
 </details>
 
@@ -2264,6 +2538,11 @@ disciplined?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Arise, O tiger among men, long-armed, steadfast in your vows (_dhṛta-vrata_)! Why do you not recognize yourself (_kim ātmānaṃ nāvabudhyase_) as the Supreme Self (_mahātmānam ātmānam_)?
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं भक्तिवादानुक्त्वा क्षमापणं विदधाति – उत्तिष्ठेति ॥ आत्मानं स्वं । महात्मानं महाबुद्धिं । आत्मानं परमात्मानं । किं नावबुध्यसे । तस्मात् भवतः शोककारणं नास्तीति हृदयम् ॥ ४३ ॥
 </details>
 </details>
 
@@ -2341,6 +2620,11 @@ with Ravana."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Roused today for the sake of your joy (_tava priyārtham_), O sinless one, and incensed upon hearing of the slaying of Janaka&#x27;s daughter (_janaka-sutā-nidhanaṃ nirīkṣya ruṣṭaḥ_), I shall with my arrows utterly cast down (_bhṛśam iṣubhir vinipātayāmi_) Laṅkā together with its chariots, elephants, horses, and the lord of the Rākṣasas!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अयं अहं तव विधेयत्वेन सन्निहितः, तव प्रियार्थं उदितः उद्युक्त उत्पन्नो वा । अनेन दुःखं व्यपनेष्यामीत्येतद्विवृतम् ॥ ४४ ॥
 </details>
 </details>
 

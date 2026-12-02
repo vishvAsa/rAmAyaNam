@@ -78,6 +78,11 @@ drowsiness, marched along the king's highway, full of royal dignity.
 
 Then that tiger among Rākṣasas, of vast valour (_vipulavikramaḥ_), heavy with drowsiness and intoxication (_nidrāmadasamākulaḥ_), strode along the royal highway graced with splendour (_śriyā juṣṭam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ कुम्भकर्णं प्रति रावणस्य सान्त्ववचनं द्विषष्टितमे – स त्वित्यादि निद्रामदसमाकुलः निद्रया अकालोत्थितत्वेनानुवर्तमानया मदेन मद्यपानकृतेन च समाकुलः । गृहेभ्यः । निर्गतेनेति शेषः ॥ १ – २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -125,6 +130,11 @@ way).
 
 Surrounded by thousands of Rākṣasas, that supremely invincible warrior (_paramadurjayaḥ_) marched along as he was showered with a rain of flowers (_puṣpavarṣeṇa kīryamāṇaḥ_) from the mansions.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गृहेभ्यस्तत्तद्गृहवर्तिस्त्रीहस्तेभ्यः । निर्गतेनेति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -170,6 +180,16 @@ beautiful, like a shining sun.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 He beheld the vast and lovely palace of the Lord of Rākṣasas (_rākṣasendraniveśanam_), overspread with golden lattices (_hemajālavitatam_) and radiant as the sun in appearance (_bhānubhāsvaradarśanam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भानुवत्सूर्यवद्भास्वरं दर्शनं यस्य तत, भानुभिः सूर्यकिरणैर्भास्वरं दर्शनं यस्येति च । रत्नेषु सूर्यकिरणसंबन्धादधिकतेजोवत्त्वं गृहस्येति भावः । इदमेव युक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हेमजालविततं स्वर्णमयगवाक्षविततं । भानुभास्वरदर्शनं दृश्यत इति दर्शनं रूपं । भानुवत्प्रकाशमानमित्यर्थः ॥ ३ ॥
 </details>
 </details>
 
@@ -321,6 +341,16 @@ worried brother sitting in Pushpaka, a self-moving aerial car.
 
 Approaching his brother&#x27;s palace and passing through the inner courtyard (_kakṣyām abhivigāhya ca_), he beheld his elder brother (_gurum_) seated in dejection (_udvignam_) upon the aerial chariot Puṣpaka.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कक्ष्यामभिविगाह्य द्वाराणि तीर्त्वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दूरे कक्ष्यान्तरप्रदेशे । ददर्श । उन्नतपुष्पकवत्त्वादितिभावः ॥ ४-६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -375,6 +405,16 @@ delighted and brought him nearer to his side.
 
 Then, seeing Kumbhakarṇa arrived (_upasthitam_), Daśagrīva rose swiftly in great joy (_saṃhṛṣṭaḥ_) and drew him near to his side (_saṃnikarṣam upānayat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपस्थितं प्राप्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सन्निकर्ष समीपम् ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -421,6 +461,11 @@ sitting on a sofa, asked him, "What is to be done?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the mighty Kumbhakarṇa bowed to the feet (_vavande caraṇau_) of his brother seated upon the couch (_paryaṅke_) and asked, “What is to be done (_kiṃ kṛtyam_)?”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कृत्यं मया कर्तव्यम् ॥ ८-१० ॥
 </details>
 </details>
 
@@ -476,6 +521,11 @@ embraced and made happy by his brother, occupied an auspicious, charming and exc
 
 Leaping up in delight (_utpatya cainaṃ muditaḥ_), Rāvaṇa embraced him; thus embraced by his brother and duly honoured (_yathāvac cābhinanditaḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समुदितोत्पत्य । स रावणो मुदितः समुत्पत्य । आसनादुत्थायेत्यर्थः । संधिरार्षः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -530,6 +580,11 @@ spoke to Ravana as follows:
 
 —the mighty Kumbhakarṇa took a splendid, celestial, and excellent seat (_varāsanam_); having seated himself upon that throne, the mighty Kumbhakarṇa—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्रोधादकाल उद्बोधनकोपात् । ‘कोपात्’ इति पाठान्तरम् । तदेव दर्शयति — किमर्थमिति । आदृत्य यत्नं कृत्वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -583,6 +638,16 @@ whom is the danger for you here and who is to be killed."
 
 —with his eyes bloodshot in wrath (_saṃraktanayanaḥ krodhāt_), spoke these words to Rāvaṇa: “For what purpose, O King, have I been awakened by you with such urgent effort (_ādṛtya_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रेतो भविष्यति । मया निहत इति शेषः । रोषेणोत्परिवृत्ताभ्यां नेत्राभ्यामुपलक्षितं कुम्भकर्णमिदं वाक्यमब्रवीत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आदृत्य स्थितेनेति शेषः । शंसेति । तमिति शेषः । प्रेतो भविष्यति मृतो भविष्यति ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -628,6 +693,11 @@ was there with anger (as follows):
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Declare from whom your fear arises here, or who is to become a departed ghost today (_ko vā preto bhaviṣyati_)!” To his angry brother Kumbhakarṇa seated before him, Rāvaṇa—
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ईषत्परिवृत्ताभ्यामित्यनेन ईषत्कोपो लक्ष्यते ॥ १२ ॥
 </details>
 </details>
 
@@ -690,6 +760,16 @@ not know about the fear created by Rama in me."
 
 —with eyes rolling in indignation (_roṣeṇa parivṛttābhyāṃ netrābhyām_), spoke these words: “A very long time (_sumahān kālaḥ_) has passed today while you have been sleeping, O mighty one!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुमहान्कालः । गत
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ईषत्त्वमेव विवृणोति – अद्येत्यादिना ॥ सुमहान्कालः नवदिनपरिमितः । गत इति शेषः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -742,6 +822,11 @@ the ocean, is cutting short our race."
 
 “Soundly asleep (_suṣuptas tvam_), you know nothing of the terror brought upon me by Rāma (_rāmakṛtaṃ bhayam_). Yonder illustrious and mighty son of Daśaratha, joined by Sugrīva—”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मूलं मूलबलं । परिकृन्तति बाधतइत्यर्थः ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -793,6 +878,11 @@ with an ocean full of monkeys."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “—having crossed over the ocean (_samudraṃ laṅghayitvā_), is cutting down our very root (_mūlaṃ naḥ parikṛntati_)! Behold, alas, the forests and pleasure-groves of Laṅkā—”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मूलकृन्तनमुपपादयति-हन्तेति ॥ लङ्कायां वनान्युपवनानि च सर्वं । सेतुना सुखमागम्य स्वनिर्मितसेतुमात्रेण सुखमागम्य । रामेण । वानरैकार्णवीकृतं वानररूपैकार्णवीकृतं । पश्यस्व । आत्मनेपदमार्ष । यद्वा स्वलङ्कायामिति च्छेदः आत्मीयलङ्काद्वीपइत्यर्थः ॥ १५-१७ ॥
 </details>
 </details>
 
@@ -901,6 +991,11 @@ destroyed now. You have been woken up solely for that purpose."
 
 “Therefore save us here, O mighty one, from this terror that has arisen (_tad etad bhayam utpannam_)! Destroy these foes today—for that very purpose (_tadartham_) have you been awakened.”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदेतत् एतादृशं । भयमुत्पन्नं । अस्माद्भयादिमां पुरीं त्रायस्व । इमान् वानरान् नाशय । तदर्थं नाशनार्थम् ॥ १८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -954,6 +1049,11 @@ of Lanka, where only the children and the aged are left over."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Succouring me (_abhyupapadya mām_), whose treasuries are utterly exhausted (_sarvakṣapitakośam_), save this city of Laṅkā, which now has only children and old men left (_bālavṛddhāvaśeṣitām_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वक्षपितकोशं क्षपितसर्वैश्वर्य । कोशोस्त्री कुङ्भले खड्गपिधानेर्थौघदिव्ययोः इत्यमरः । अभ्यवपद्य जानीहीत्यर्थः । बालवृद्धावशेषितामित्यतिशयोक्तिः । मूलबलाद्युत्सादनस्य वक्ष्यमाणत्वात् ॥ १९ ॥
 </details>
 </details>
 
@@ -1009,6 +1109,11 @@ request anyone ever before."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For your brother&#x27;s sake, O mighty-armed one, accomplish this most arduous feat (_kuru karma suduṣkaram_); never before, O scorcher of foes, have I spoken thus to any brother!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कच्चिदिति प्रश्ने । कदाचिदपि नोक्तपूर्वोसीत्यर्थः । कश्चिदिति पाठे त्वदन्यः कश्चिदपि नैवमुक्तपूर्वइत्यर्थः ॥ २० ॥
 </details>
 </details>
 
@@ -1093,6 +1198,20 @@ indeed no one, in the entire beings, who is equal to you in strength."
 
 **22:** “Therefore put forth all this valour of yours (_sarvam ātiṣṭha vīryam_), O warrior of dreadful might; for among all beings there is seen none equal to you in strength (_sadṛśo balī_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भवन्तस्तिष्ठन्त्विति शेषः ।  
+३७ ॥ रामवाक्यं यन्त्रमात्रमिदमित्येवंरूपम् । जितकाशिनो निर्भयाः । परवाहिनीं पुराद्वहिः पुरीपरिसररक्षिणीं राक्षससेनामित्यर्थः ।  
+३८ ॥ शैलोद्यतेति । उद्यतशैलं वृक्षहस्तं च । गिरेः समीषानुगतम्, पर्वताग्रवर्तिलङ्कायाः परितो वर्तमानवात्तत्त्वम्, महन्महादेशव्यापिसंस्थानवत् ।  
+३९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्ड एकषष्टितमः सर्गः ।  
+६१ ॥ अथ रावणेन कुम्भकर्णनियोजनम् — स त्विति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दिति संभावना आदरः । दैवासुरेषु देवासुरसंबन्धिषु । प्रतिव्यूह्य विभज्य । असुराः असुराअपीत्यर्थः ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1150,6 +1269,11 @@ adversaries by your vital power, as an autumnal cloud is blown away by a high-ri
 
 “Do for me this supreme service, both dear and salutary (_priyahitam etad uttamam_), as befits your affection, O lover of battle and friend of your kinsmen (_bāndhavapriya_); with your fiery energy scatter the enemy host (_vyathaya sapatnavāhinīm_), like a mighty rising wind scattering an autumn cloud (_śaradghanam_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आतिष्ठ अवलम्बस्व ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1189,6 +1313,11 @@ adversaries by your vital power, as an autumnal cloud is blown away by a high-ri
 <details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
 
 श्रीवाल्मीकि विरचित आर्षरामायण आदिकाव्यद युद्धकाण्डदल्लि अरवत्तॆरडनॆय सर्ग पूर्णवायितु.॥62॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथाप्रियं यथास्नेहं । आवयोः प्रीत्यनुरूपमित्यर्थः ॥ २३ ॥
 </details>
 </details>
 

@@ -50,6 +50,11 @@ Departing Ayodhyā with vast armies of elephants and steeds, the allied monarchs
 
 Those high-souled kings set forth exceedingly joyful (_te prayātā mahātmānaḥ pārthivās te prahṛṣṭavat_), making the earth tremble (_kampayanto vasundharām_) with floods of thousands of elephants and horses (_gaja-vāji-sahasraughaiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रहृष्टवत् प्रहृष्टाः सन्तः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -81,6 +86,16 @@ Those high-souled kings set forth exceedingly joyful (_te prayātā mahātmāna�
 
 For many _akṣauhiṇī_ armies (_akṣauhiṇyo ... anekāḥ_) with jubilant troops and mounts (_prahṛṣṭā bala-vāhanāḥ_) had stood ready there for Rāghava’s cause (_rāghavārthe samudyatāḥ_) at Bharata’s command (_bharatasyājñayā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राघवार्थे राघवस्य रणसाहाय्यार्थे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राघवार्थ इति । रामसहायार्थमित्यर्थः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -111,6 +126,16 @@ For many _akṣauhiṇī_ armies (_akṣauhiṇyo ... anekāḥ_) with jubilant 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And those protectors of the earth, filled with pride in their might (_bala-darpa-samanvitāḥ_), exclaimed: “We did not get to see Rāma’s foe Rāvaṇa (_na rāma-rāvaṇam_) standing before us in battle (_yuddhe ... purataḥ sthitam_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रामरावणमिति । रामशत्रुं रावणमित्यर्थः । मध्यमपदलोपी समासः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामरावणं रामस्य रावणं । वध्यधातुकसंबन्धः षष्ठ्यर्थः । रामं रावणमिति पाठे युद्धे रामं रावणं च युद्ध्यमानौ रामरावणावित्यर्थः ॥ ३ ॥
 </details>
 </details>
 
@@ -262,6 +287,35 @@ Reaching their prosperous capitals, the monarchs send vast tributes of steeds, r
 
 **10:** Jewels, pearls, and corals (_maṇi-muktā-pravālān_), maidservants endowed with beauty (_dāsyo rūpa-samanvitāḥ_), diverse goats and sheep (_ajāvikāṃś ca vividhān_), and varied chariots (_rathāṃs tu vividhān_) they gave.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पश्चाद्रावणवधानन्तरम् । पार्थिवैर्हताः स्युः । यदि पूर्वं समानीताः स्युरिति शेषः ।
+
+उक्तानि
+
+थिपतिदर्शनजसंतोषात्प्रहासः । भवतां तेजसाव्यग्रा निश्चलतया स्थिता प्रीतिर्वनात्पुनरागत्यानुभवयोग्यतया परिरक्षिता मयि भवद्भिर्मद्गुणमालोच्य न भवतां मयि प्रीतिः, किं तु स्वीयसत्स्वभावेनैवेत्याशयः ।  
+२१ ॥ उक्तमेवार्थं स्पष्टयति - धर्मश्चेति ।  
+२३ ॥ रावणो हत इति शेषः । भवन्तश्च समानीता मेलिताः । एवं च दैवाद्भवतां क्लेशानुभवो न संपन्न इति शेषः ।  
+२७ ॥ हतशात्रवं हतशत्रुसमूहम् ।  
+२८ ॥ एतत्तव्युपपन्नम् । सकललोकमनोरमणत्वादिति भावः । प्रशंसाहं सकललोकप्रशंसार्हस्वभावयुक्त, ईदृशीं भवदुक्तप्रशंसाजातीयां प्रशंसां वक्तुं न जानीमः, अतस्तामकृत्वाऐव ।  
+२९ ॥ यथा सदा भवान्नो हृदिस्थः, एवं वयमपि त्वद्विषयया महत्या प्रीत्या वृतास्तव हृदि यथा वर्तामहे तथास्मासु ते प्रीतिश्च भवेद्भूयात् । द्वेषेण हृदयस्थता मा भूदित्येतदुक्तिः- बाढमित्येवेति । रामेणोक्ता इति शेषः ।  
+३१ ॥ गमिष्याम इत्युचुरिति पूर्वेणान्वयः । पूजितास्ते चेत्यादिना वृत्तक्रियानुवादः ।  
+३२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डेऽष्टात्रिंशः सर्गः ।  
+अथ विसृज्य राजभिः स्वदेशस्थैः प्रेषितोपहारग्रहः - प्रयाता इति । प्रहृष्टवत्प्रहृष्टाः ।  
+यथापुराणि यथापूर्वमक्षतशरीरतया पुराणि गत्वा प्रियकामार्थमिष्टकामार्थं ददुः । आनुयात्रिकेभ्यः । भरतलक्ष्मणशत्रुघ्नेभ्य इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पश्चात् रावणवधानन्तरम् ॥ ४-६ ॥
+
+मुख्यानीति । प्रसिद्धानीत्यर्थः । धनं जीविकाजीवरूपं । वसुमन्ति महानिधिमन्ति ॥ ७ ॥
+
+यथापुराणि यथाप्राप्तस्वस्वपुराणि । उपहारान् प्रत्युपहारान् ॥ ८-९ ॥
+
+अजाविकान् चर्ममयान् । तल्पविशेषानित्यर्थः । अजाविकं च विविधमिति वा पाठः ॥ १०-१४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -375,6 +429,16 @@ Receiving the kings’ tributes with delight, Rāma immediately bestows them upo
 
 All those mighty monkeys and rākṣasas (_te sarve ... kapi-rākṣasāḥ ... mahābalāḥ_) wore the jewels given by Rāma upon their heads and upon their arms (_śirobhir dhārayām āsur bāhubhiś ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शिरोभिः किरीटकुण्डलादीनां धारणम् । अङ्गदादीनां भुजेषु धारणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शिरोभिरिति । मुकुटकुण्डलादीनीति भावः। बाहुभिरिति । अङ्गदादीनीत्यर्थः । भुजेषु चेति पाठः ॥ १५-२५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -417,6 +481,13 @@ All those mighty monkeys and rākṣasas (_te sarve ... kapi-rākṣasāḥ ... 
 **17:** lotus-eyed Rāma (_rāmaḥ kamala-patrākṣaḥ_) spoke these words to Sugrīva: “This noble son of yours, Aṅgada (_aṅgadas te suputro ’yam_), and your counselor, the son of the Wind (_mantrī cāpy anilātmajaḥ_),
 
 **18:** “both devoted to your royal counsel, O Sugrīva (_sugrīva mantrite yuktau_), and intent upon my welfare as well (_mama cāpi hite ratau_), truly deserve manifold honor (_arhato vividhāṃ pūjām_) on your account, O lord of monkeys (_tvat-kṛte vai harīśvara_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अङ्कमारोप्य । बालाविवेति शेषः । अनेन भगवता स्वस्य निरतिशयबलवत्त्वेनेश्वरत्वं सूचितम् ।
+
+मन्त्रिते मन्त्रे ।
 </details>
 </details>
 
@@ -599,6 +670,11 @@ _________________
 
 Drinking fragrant honey-wines (_pibantaḥ sugandhīni madhūni_), those honey-tawny heroes (_madhu-piṅgalāḥ_) [partook of] delicious meats (_māṃsāni ca sumṛṣṭāni_), roots, and fruits (_mūlāni ca phalāni ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मांसानि चेत्यस्य भुञ्जत इति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -629,6 +705,16 @@ Drinking fragrant honey-wines (_pibantaḥ sugandhīni madhūni_), those honey-t
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 As they dwelt thus, a full month and more passed by (_evaṃ teṣāṃ nivasatāṃ māsaḥ sāgro yayau tadā_); yet out of devotion to Rāma (_rāma-bhaktyā_), they all deemed it like a single moment (_muhūrtam iva te sarve ... menire_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं तेषामिति । वसन्तेऽभिषिक्तेन रामेण मासानन्तरं विशेषसत्कारप्राप्तौ शिशिरः शिशिरर्तुसंबन्धी द्वितीयो मासः सुखं गत इत्युक्त्या संवत्सरपर्यन्तं तेषां रामसमीपे वास उक्त इति तीर्थादयः । वस्तुतोऽधिकमासगणनयामान्तमानेनाश्विनकृष्णपक्षेऽयोध्याप्रवेशेन तत्रैव तदुत्तरशुक्लपक्षे वाभिषेकः । साग़्रो मास इत्यनेन कार्तिक्रान्ता स्थितिरुक्ता । ततः शिशिरो द्वितीयो मासः फाल्गुनो गत इति हेमन्तशिशिरावर्धशरच्च तत्र वास इति पञ्चमासपर्यन्तं तत्र वास इति लभ्यते इति मम भाति । पूर्वकाण्डान्तसंक्षेपेणोक्तस्यैवार्थस्यात्र काण्डे विस्तरेणोक्तिरिति बोध्यम् । एवं तेषामिति भरताद्यानीत रत्नविशेषैर्विशेषसत्कारप्राप्तिपर्यन्तं
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं तेषां निवसतामिति । आभरणादिभिः सत्कृतानां निवसतां तेषां साग्रः पञ्च षड्दिनाधिकः मासो गतः ॥ २६-२७ ॥
 </details>
 </details>
 
@@ -708,6 +794,13 @@ Rāma too delighted in their company (_rāmo ’pi reme taiḥ sārdham_)—with
 **29:** Thus for those joyful monkeys and rākṣasas everywhere (_vānarāṇāṃ prahṛṣṭānāṃ rākṣasānāṃ ca sarvaśaḥ_), the second month of the cool season passed happily away (_yayau māso dvitīyaḥ śiśiraḥ sukham_).
 
 **30:** For them, enjoying supreme delight in the lovely city of the Ikṣvākus (_ikṣvāku-nagare ramye parāṃ prītim upāsatām_), time glided blissfully by amid Rāma’s tokens of affection (_rāmasya prīti-karaṇaiḥ kālas teṣāṃ sukhaṃ yayau_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वसन्तेभिषिक्तेन रामेण मासानन्तरमपि अविशेषसत्कारं प्राप्तानां तेषां द्वितीयः शैशिरो मासः फाल्गुनमासः सुखं गतः । अभिषेकानन्तरं संवत्सरं सुखमुषितास्त इत्यर्थः ॥ २८ ॥
+
+प्रीतिकरणैः संमानैः ॥ २९ ॥
 </details>
 </details>
 

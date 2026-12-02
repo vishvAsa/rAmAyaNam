@@ -84,6 +84,13 @@ and who is a pursuer of probity, spoke this word to all of them. [4-52-1]
 
 Then that one-pointed (_ekāgrā_) female ascetic practicing righteousness (_dharmacāriṇī_) spoke these words to all those rested leaders of monkey troops (_viśrāntān hariyūthapān_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वानरान् प्रति मेरुसावर्णितनयोक्तिमेवाह-- अथेति । अथ  
+वानरकर्तृकभोजनाद्यनन्तरं विश्रान्तान् हरियूथपान् एकाग्रा यतचित्ता तापसी  
+इदमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -135,6 +142,24 @@ I wish to listen to it." Thus Swayamprabha addressed the monkeys. [4-52-2]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O monkeys, if your exhaustion (_khedaḥ_) has been dispelled by eating fruit (_phalabhakṣaṇāt_), and if this is fit to be heard by me (_mayā śrāvyam_), I wish to hear that tale.”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वानरा इति । मया श्राव्यं मया श्रोतुं योग्यम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथ हनुमता स्वागमनहेतुरुच्यते द्विपञ्चाशे अथेत्यादि
+
+वानरा इति । मया श्राव्यं मया श्रोतुं योग्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- वानरा इति । हे वानराः फलभक्षणात् यदि वः खेदः प्रनष्टः  
+यदि च एतत् मत्पृष्टं मया श्राव्यं तर्हि श्रोतुमिच्छामि अतः कथ्यताम्
 </details>
 </details>
 
@@ -190,6 +215,23 @@ Hanuma, the son of Air-god, sincerely started to narrate their episode in its pi
 
 Hearing those words of hers, Hanumān, son of the Wind-god, began to relate [everything] with straightforwardness (_ārjavena_) and in accordance with the truth (_yathātattvam_):
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आर्जवेन अकपटेन ॥ ३-५ ॥ वीर इति । दक्षिणामाशां येन प्रस्थापिताः स राजाऽस्तीति पूर्वेणान्वयः ॥ ६-१२ ॥ रामानु०-वीरस्तस्य सखा राज इति पाठः । अगस्त्यचरितामाशां दक्षिणाम् यमरक्षितामित्यस्य येन प्रस्थापिता वयमित्यनेन संबन्धः ।  
+तस्या इति । आर्जवेन ऋजुस्वभावेन ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्या इति । आर्जवेन ऋजुस्वभावेन
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्या इति । तस्यास्तापस्यास्तद्वचनं श्रुत्वा मारुतात्मजो हनुमान् आर्जवेन  
+सरलतया यथातत्त्वं याथार्थ्यमनतिक्रम्य आख्यातुमुपचक्रमे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -220,6 +262,18 @@ Hearing those words of hers, Hanumān, son of the Wind-god, began to relate [eve
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “The sovereign of the entire world (_rājā sarvasya lokasya_), equal to Mahendra and Varuṇa, the illustrious Rāma, son of Daśaratha, entered the Daṇḍaka forest
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+टी०-महेन्द्रवरुणोपमः महेन्द्रवरुणाभ्यां उपमा साम्यं शौर्यगाम्भीर्यादौ यस्य स तथा ॥ ४-६ ॥ अगस्त्यचरितामिति । दक्षिणामाशां प्रति येन प्रस्थापिताः वयमिति सम्बन्धः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदाख्यानमेवाह राजेति । सर्वस्य लोकस्य भुवनस्व राजा महेन्द्रवरुणौ उपमा  
+यस्य स रामो लक्ष्मणेन भ्रात्रा वैदेह्या भार्यया च सह दण्डकावनं प्रविष्टः  
+। सार्धश्लोक एकान्वयी
 </details>
 </details>
 
@@ -272,6 +326,14 @@ wife from Janasthaana. [4-52-4, 5]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 along with his brother Lakṣmaṇa and his wife Vaidehī; his wife was forcibly (_balāt_) abducted from Janasthāna by Rāvaṇa.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तस्य रामस्य भार्या बलात् स्वस्वरूपाच्छादनात्  
+संन्यासिवेषेणेत्यर्थः, रावणेन जनस्थानात् हृता । एतेन सीताया  
+आभरणप्रक्षेपसमये रावणस्य संन्यासिवेषो हनुमता ऽवलोकित इति सूचितम् । अर्धं  
+पृथक्
 </details>
 </details>
 
@@ -332,6 +394,34 @@ Rama, and that vanara king expedited us. [4-52-6]
 
 **7:** “Unto the southern quarter (_āśāṃ dakṣiṇām_), frequented by Agastya (_agastyacaritām_) and guarded by Yama (_yamarakṣitām_), together with these foremost monkeys headed by Aṅgada (_aṅgadapramukhaiḥ_), we [were sent],
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वीर इति । दक्षिणामाशां येन प्रस्थापिताः स राजा ऽस्तीति पूर्वेणान्वयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अगस्त्यचरितामिति । दक्षिणामाशां प्रति येन प्रस्थापिता वयमिति सम्बन्धः । यमरक्षितामित्यनेन दुर्गमत्वमुक्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वीर इति । येन अङ्गदप्रमुखैः सहिता वयं वयं वः रामसख्यरक्षणस्य अयः  
+प्राप्तिर्यस्मिन् तत् यथा भवति तथा दक्षिणां दिशं प्रस्थापिताः स  
+वानरमुख्यानां राजा सुग्रीवो नाम वानरः राज्ञो रामस्य सखा ।  
+श्लोकद्वयमेकान्वयि ॥ ४।५२।६,७ ॥
+
+रावणमिति । सीतया सह कामरूपिणं रावणं सहिताः सर्वे यूयं मार्गध्वमिति  
+चोदिताः सुग्रीवेण प्रेरिता वयं समुद्रं विचेतुकामाः सन्त इति शेषः,  
+दक्षिणां दिशं विचित्य बुभुक्षिताः सन्तः वृक्षमूलमुपाश्रिताः प्राप्ताः ।  
+श्लोकद्वयमेकान्वयि ॥ ४।५२।८,९ ॥
+
+विवर्णेति । ध्यानपरायणाः सुग्रीवाज्ञास्मरणनिरताः सर्वे वयं नाधिगच्छामहे  
+सीतावृत्तान्तं न जानीमः । अतः चिन्तामहार्णवे शोकसागरे इत्यर्थः, मग्ना अत  
+एव विवर्णवदनाः वयं पारं शोकसागरस्यान्तं नाधिगच्छामहे प्राप्नुमः ।  
+अधिगच्छामहे इति शब्दावृत्त्या उभयान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -380,6 +470,11 @@ search for Seetha of Videha kingdom together with the demon Ravana, a guise-chan
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 urged (_coditāḥ_) thus: `United together, do you all search (_mārgadhvam_) for the shape-shifting (_kāmarūpiṇam_) Rākṣasa Rāvaṇa along with Sītā Vaidehī!&#x27;
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गमनं पृच्छाति-किं कार्यमिति ।
 </details>
 </details>
 
@@ -543,6 +638,12 @@ bilam* = wide, cavity; *dR^iSTavantaH* = we became perceivers of - we perceived.
 
 Then, casting our eyes about (_cārayantas tataś cakṣuḥ_), we beheld a great cavern (_dṛṣṭavanto mahad bilam_), concealed by creepers and trees (_latāpādapasaṃchannam_) and enveloped in darkness (_timireṇa samāvṛtam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चारयन्त इति । ततस्तस्मिन् समये चक्षुश्चारयन्तो वयं लतापादसंपन्नं महत्  
+वनं दृष्टवन्तो ऽभवाम
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -597,6 +698,13 @@ of water with the flaps of their wings. [4-52-12]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 From this [cavern], winged birds (_patattriṇaḥ_)—swans drenched with water (_haṃsā jalaklinnāḥ_), their wings wet with water-drops (_pakṣaiḥ salilareṇubhiḥ_), ospreys (_kurarāḥ_), and cranes (_sārasāḥ_)—fly forth.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अस्मादिति । सलिलरेणुभिः पक्षैः उपलक्षिताः जलक्लिन्ना हंसादयः अस्मात्  
+बिलात् निष्पतन्ति अत्र ध्रुवं जलमस्तीति तात्पर्यम् । अत्र बिले साधु  
+प्रविशामेति प्लवङ्गमा मयोक्ताः । सार्धश्लोक एकान्वयी
 </details>
 </details>
 
@@ -657,6 +765,30 @@ in here. [4-52-13]
 
 “`Let us rightly enter here (_sādhv atra praviśāma_)!&#x27;—thus were the leapers addressed by me; and unto all of them too that same inference (_anumānam_) commended itself (_upāgatam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तेषामिति । अनुमानमुपागतम् जलचरसत्त्वदर्शनेन जलबुद्धिर्जातेत्यर्थः । यद्वा भर्तृकार्य त्वरान्विताः सन्तो गच्छामः । बिलद्वारमिति शेषः । बिलं प्रविशाम इति अनुमानम् अङ्गीकरणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनुमानमुपागतं जलचरसत्त्वदर्शनेन जलबुद्धिर्जातेत्यर्थः । यद्वा तेषामपीति  
+भर्तृकार्यत्वरान्विताः सन्तो गच्छामः, बिलद्वारमिति शेषः । बिलं प्रविशाम  
+इति अनुमानम् अङ्गीकरणम् ॥ ४।५२।१३,१४ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तेषामिति । तेषामपि हि सर्वेषाम् अनुमानमुपागतं जलक्लिन्नपक्षिनिर्गमरूपलिङ्गदर्शनाद्बिलप्रवेशनमङ्गीकृतमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेषामिति । तेषां मयोक्तवानराणाम् अनुमानम् अनुमानेन जलसत्तानिश्चयः  
+उपागतम् । अथ अतः कार्यत्वरान्विताः जलपानविषयकत्वरायुक्ताः सर्वे अस्मिन्  
+बिले बिलसमीपे निपतिताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -711,6 +843,22 @@ hand, and then we fell in this cavity. [4-52-14]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, filled with urgency for their task (_kāryatvarānvitāḥ_), they all plunged into this [cavern]; then, having plunged deep (_gāḍhaṃ nipatitāḥ_), clasping one another by the hands (_gṛhya hastaiḥ parasparam_),
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निपतिताः मिलिताः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+निपतिताः मिलिताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततस्तदा निपतीता वानराः गाढं यथा भवति तथा हस्तैः परस्परं गृह्या  
+गृहीत्वा इदं बिलं प्रविष्टाः
 </details>
 </details>
 
@@ -767,6 +915,12 @@ our escapade for water, and we neared you when we were ravenous and retrogressin
 
 we suddenly entered this darkness-shrouded cavern. This is our task (_etan naḥ kāryam_); on this business (_etena kṛtyena_) have we come,
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतदिति । एतत् पिपासादिशमनरूपं नो ऽस्माकं कार्यम् । एतेनैव कृत्येन  
+कार्येण वयमागताः बिलप्राप्ताः । अर्धं पृथक्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -819,6 +973,27 @@ of your hospitality. [4-52-16]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 and we have all approached thee, utterly wasted (_paridyūnāḥ_) and famished with hunger (_bubhukṣitāḥ_). The roots and fruits bestowed according to the law of hospitality (_ātithyadharmadattāni_)
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+परिद्यूनाः परिक्षीणाः ॥ १५-१६ ॥ यमरक्षितामित्यनेन दुर्गमत्वमुक्तम् ॥ ७-१२ ॥ तेषामिति । तेषामपि हि सर्वेषाम् अनु मानमुपागतं जलक्लिन्नपक्षिनिर्गमरूपलिङ्गदर्शनाद्बिलप्रवेशनमङ्गीकृतमित्यर्थः ।  
+त्वां चेति । परिद्यूनाः परिक्षीणाः ॥ १५-१६ ॥
+
+विचित्येति । बुभुक्षिताः परिश्रान्ता वृक्षमूलमुपाश्रिता इति पाठः ।  
+सओ—अतिथ्यधर्मदत्तानि अतिथये इमानि आतिथ्यानि च तानि धर्मदत्तानि च "अतिथेर्ग्यः" "क्रमादातिथ्यातिथेये अतिथ्यर्थेऽत्र साधुनि" इत्यमरः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त्वां चेति । परिद्यूनाः परिक्षीणाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्वामिति । बुभुक्षिता अत एव परिद्यूनाः क्षीणा ये सर्वे वानराः  
+त्वामुपागतास्तैरस्माभिः आतिथ्यधर्मदत्तानि फलानि उपभुक्तानि । सार्धश्लोक  
+एकान्वयी
 </details>
 </details>
 
@@ -873,6 +1048,26 @@ in requital that you may please tell." Thus Hanuma spoke to that sainted lady. [
 
 have been partaken of (_upayuktāni_) by us who were tormented by hunger (_bubhukṣāparipīḍitaiḥ_). Since we, who were dying of hunger (_mriyamāṇā bubhukṣayā_), have all been saved by thee (_tvayā rakṣitāḥ_),
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+इति श्रीगोविन्द० श्रीरामायण भूषणे मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने एकपञ्चाशः सर्गः ।  
+५१ ॥ अथ हनुमता स्वागमनहेतुरुच्यते द्विपञ्चाशो-अथेत्यादि ।  
+१८ ॥ . १९ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायाम् एकपञ्चाशः सर्गः ।  
+५१ ॥ अथ हनुमता स्वागमनहेतुरुच्यते द्विपञ्चाशो-अथेत्यादि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने द्विपञ्चाशः सर्गः ॥ ५२ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदिति । बुभुक्षया म्रियमाणाः सर्वे वानराः यद्यस्मात् त्वया रक्षिताः  
+तस्मात् प्रत्युपकारार्थं वानरास्ते किं कुर्वन्तु तद्ब्रूहि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -923,6 +1118,11 @@ commanders. [4-52-18b, 19a]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 tell [us], by way of return service (_pratyupakārārtham_), what the monkeys may do for thee!” Thus addressed by those monkeys, the all-knowing (_sarvajñā_) Svayamprabhā [replied].
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमुक्ता सर्वज्ञा स्वयंप्रभा वानरयूथपानिदं प्रत्युवाच
 </details>
 </details>
 
@@ -988,6 +1188,14 @@ chapter.
 
 Then she replied thus to all those leaders of monkey troops (_vānarayūthapān_): “I am thoroughly pleased (_parituṣṭāsmi_) with all the swift-moving monkeys;
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रतिवचनाकारमाह सर्वेषामिति । सर्वेषां वानराणां परितुष्टा ऽस्मि  
+प्रत्युपकारकरणमन्तरैवेति शेषः । ननु प्रत्युपकारः कार्य एवेत्यत आह धर्मेण  
+चरन्त्या मम कार्यं कर्तव्यं केनचित् न कार्यम् । एतेन स्वधर्माचरणमन्तरा  
+मे कार्यं नास्तीति सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1039,6 +1247,11 @@ then Hanuma said this sentence to her who is with an unreprovable discernment. [
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 as I live in accordance with righteousness (_carantyā mama dharmeṇa_), I have no need here of anything from anyone (_na kāryam iha kenacit_).” Thus addressed by the female ascetic with auspicious speech conformable to righteousness (_dharmasaṃhitam_),
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमुक्तो हनुमान् अनिन्दितचेष्टितां तामुवाच
 </details>
 </details>
 
@@ -1098,6 +1311,15 @@ for us by the noble-souled Sugreeva by our roving around in this cavity. [4-52-2
 
 **22:** The time-limit (_samayaḥ_) that was appointed for us by the high-souled Sugrīva—that period (_sa tu kālaḥ_) has elapsed (_vyatikrāntaḥ_) while we have been wandering inside the cavern (_bile ca parivartatām_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह शरणमिति । हे धर्मचारिणि शरणं रक्षिकां त्वां वयं प्रपन्नाः  
+प्राप्ताः स्मः । एतेन रक्षा कर्तव्येति सूचितम् । अर्धं पृथक्
+
+ननु युष्माकं रक्षा कथं भविष्यतीत्यत आह-- य इति द्वाभ्याम् । अस्मासु यः  
+समयः कालनियमः सुग्रीवेण कृतः स कालस्ते बिले परिवर्ततामस्माकं व्यतीतः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1151,6 +1373,16 @@ the timeframe fixed by Sugreeva, whereby our longevity itself is threatened. [4-
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Therefore thou oughtest to deliver us (_asmān uttārayitum arhasi_) from this cavern—us who have transgressed (_atikrāntān_) that command of Sugrīva and whose lives are forfeit (_gatāyuṣaḥ_)!
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । सुग्रीववचनात् अतिक्रान्तान् अत एव गतायुषो ऽस्मान् अस्माद्बिलात्  
+उत्तारयितुं त्वमर्हसि
+
+त्रातुमिति । उपसंहरन्नाह सुग्रीवभयशङ्कितान् अस्मान् त्रातुं त्वमर्हसि ।  
+ननु तत्कार्यसाधनायागतानां युष्माकं कथं भीतिरित्यत आह यत् महत्कार्यं  
+सीतान्वेषणमस्माभिः कर्तव्यं तदपि न कृतम् । सार्धश्लोक एकान्वयी
 </details>
 </details>
 
@@ -1291,6 +1523,16 @@ of the vanara-s through the incarceration, called this cavity. [4-52-26b, 27a]
 
 **26:** “I deem it impossible (_duṣkaraṃ manye_) for anyone who has entered [here] to return alive (_jīvatā praviṣṭena nivartitum_); yet by the potent power of my austerity (_tapasaḥ suprabhāveṇa_), earned through religious vows (_niyamopārjitena_),
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । हनुमता एवमुक्ता तापसी अब्रवीत् । अर्धं पृथक्
+
+तद्वचनाकारमाह जीवतेति । प्रविष्टेन मदाज्ञामन्तरा इहागतेन जीवता  
+निवर्तितुं दुष्करं मन्ये । अर्धं पृथक् । ननु का गतिरस्माकमित्यत आह तपस  
+इति । नियमोपार्जितेन नियमयमादिना प्रकटितेन तपसो ज्ञानस्य प्रभावेण  
+सर्वान् वानरान् बिलात्तारयिष्याम्येव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1342,6 +1584,12 @@ eyes." Thus that sainted lady said to monkeys. [4-52-27b, 28a]
 
 I shall deliver (_tārayiṣyāmi_) all the monkeys from this cavern! Close your eyes (_nimīlayata cakṣūṃṣi_), all you bulls among monkeys,
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निष्क्रमणोपायमाह निमीलयतेति । हे वानरपुङ्गवाः अनिमीलितलोचनैः निष्कमितुं  
+न शक्यम् अतः चक्षूंषि निमीलयत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1392,6 +1640,13 @@ them with their delicately fingered hands. [4-52-28b, 29a]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 for it is impossible to go forth (_na hi niṣkramituṃ śakyam_) with unclosed eyes (_animīlitalocanaiḥ_).” Then all closed their eyes (_nimīlitāḥ sarve_), with hands having delicate fingers (_sukumārāṅgulaiḥ karaiḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततस्तस्मिन्समये निमीलितुमाज्ञप्ताः गमनकाङ्क्षया हृष्टाः सर्वे  
+वानराः सुकुमाराङ्गुलैः सुकुमाराङ्गुलविशिष्टैः करैः दृष्टिं चक्षुः सहसा  
+पिदधुः
 </details>
 </details>
 
@@ -1452,6 +1707,22 @@ within a minute. [4-52-29b. 30a]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Rejoicing in their eagerness to depart (_hṛṣṭā gamanakāṅkṣayā_), they suddenly covered their sight (_sahasā pidadhur dṛṣṭim_); and then those high-souled monkeys, with their faces covered by their hands (_hastaruddhamukhāḥ_),
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वानरा इति । हस्तरुद्धमुखा एव वानराः निमेषान्तरमात्रेण तया स्वयंप्रभयैव  
+बिलात् उत्तारिताः । उवा एवार्थौ । च अनन्तरं धर्मचारिणी निःसृतान् वानरान्  
+समाश्वास्य इदमब्रवीत् । श्लोकद्वयमेकान्वयि ॥ ४।५२।२९,३० ॥
+
+तद्वचनाकारमाह एष इति । एषः भवद्भिरागन्तव्यः विन्ध्यो गिरिः एषः प्रस्रवणः  
+शैलः अयं महोदधिः सागरः भवद्भिः प्राप्त इति शेषः, अतः अहं भवनं गमिष्यामि  
+वो स्वस्त्यस्तु । इत्युक्त्वा स्वयम्प्रभा तद्बिलं प्रविवेश । अयं  
+प्रस्रवणः किष्किन्धासमीपवर्तिप्रस्रवणादन्य इति बोध्यम् ।  
+अर्धचतुष्टयमेकान्वयि ॥ ४।५२।३१,३२ ॥
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ किष्किन्धाकाण्डे  
+द्विपञ्चाशत्तमः सर्गः
 </details>
 </details>
 
@@ -1586,6 +1857,11 @@ called Riksha Bila. [4-52-31b, 32]
 **31:** comforting (_samāśvāsya_) them after they had emerged from that perilous place (_niḥsṛtān viṣamāt tasmāt_), she spoke this: “Here is the illustrious Mount Vindhya, endowed with manifold trees and creepers;
 
 **32:** here is the Prasravaṇa mountain, and here is the ocean, the great sea (_sāgaro &#x27;yaṃ mahodadhiḥ_). May welfare attend you (_svasti vo &#x27;stu_), O bulls among monkeys; I shall depart to my mansion!” Having spoken thus, Svayamprabhā entered that glorious cavern.
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां द्विपञ्चाशः सर्गः ॥ ५२ ॥
 </details>
 </details>
 

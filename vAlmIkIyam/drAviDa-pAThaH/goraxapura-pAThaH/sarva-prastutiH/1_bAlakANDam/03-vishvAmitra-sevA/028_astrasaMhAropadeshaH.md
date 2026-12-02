@@ -43,6 +43,22 @@ Having received the celestial missiles of assault, Rāma asks Viśvāmitra for t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Having accepted those weapons with purity, Kākutstha while proceeding, with a complacent countenance spoke these words to sage Viśvāmitra,—
+
+O adorable one, I have received these weapons, incapable of being repressed even by the celestials themselves.
+</details>
+
+<details><summary>Griffith</summary>
+
+Pure, with glad cheer and joyful breast, 
+Of those mysterious arms possessed,
+
+Ráma, now passing on his way, 
+Thus to the saint began to say:
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रतिगृह्य ततोऽस्त्राणि प्रहृष्टवदनः शुचिः ।  
@@ -84,6 +100,25 @@ Having duly received those celestial missiles, the pure-hearted scion of Kakutst
 
 All three commentators gloss _gacchann eva_ as _gamiṣyan_ (“just as he was setting out from Tāṭakāvana”) under Pāṇini 3.3.131. On _saṃhārān_, **Rāma Varmā (_Tilaka_)** defines _saṃhāra_ as _prayuktasyāstrasya mantraviśeṣeṇa punaḥ svātmani sthāpanam_ (“recalling a discharged missile and re-establishing it within oneself by a special mantra”), noting that without knowing a weapon’s recall spell one cannot lawfully deploy it again (_upasaṃhārāparijñāne punaḥ prayogānarhatayāprāptaprāyatvāt_). **Govindarāja** explains the singular variant _saṃhāram_ as a generic singular (_jātyekavacanam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्त्रसंहारकप्रतिग्रहो ऽष्टाविंशे प्रतिगृह्येत्यादि । गच्छन् गमिष्यन् ।  
+"वर्तमानसामीप्ये वर्तमानवद्वा" इति लट्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रतिगृह्येति । गच्छन् गमिष्यन्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गमिष्यतो रामस्य वृत्तमाह प्रतीतिश्लोकद्वयेन । प्रहृष्टवदनः शुचिः  
+काकुत्स्थो रामः अस्त्राणि प्रतिगृह्य ततः ताटकावनाद्गच्छन् गमिष्यन्नेव  
+विश्वामित्रमथ समङ्गलमब्रवीत् । माङ्गलिकं वचनमुच्चारयामासेत्यर्थः ।  
+गच्छन्नित्यत्र वर्तमानसामीप्ये भविष्यति लट्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -93,6 +128,12 @@ All three commentators gloss _gacchann eva_ as _gamiṣyan_ (“just as he was s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Lord of these mighty weapons, I 
+Can scarce be harmed by Gods on high;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -132,6 +173,25 @@ All three commentators gloss _gacchann eva_ as _gamiṣyan_ (“just as he was s
 
 “Now that I have received the divine missiles, O venerable Lord, I am unassailable even by the gods (_durādharṣaḥ surair api_); yet I desire also to know the withdrawal spells of the missiles (_astrāṇāṃ saṃhārān_), O bull among sages!”
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गृहीतास्त्र इति । उपसंहारापरिज्ञाने पुनः प्रयोगानर्हतया अप्राप्तप्रायत्वात्तज्ज्ञानेच्छा । संहारो नाम प्रयुक्तस्यास्त्रस्य मन्त्रविशेषेण पुनः स्वाधीनीकरणम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदाकारमाह गृहीतेति । हे भगवन् सकलसामर्थ्यविशिष्ट हे मुनिपुङ्गव  
+गृहीतास्त्रः गृहीतमस्त्रं येन सो ऽहमस्मि अत एव सुरासुरैः दुराधर्षः  
+अहमस्त्राणां संहारं ज्ञातुमिच्छामि । ज्ञातुमित्यध्याहृतम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथावगतप्रयोगास्त्राणां उपसंहारापरिज्ञाने पुनः प्रयोगानर्हत्वेनाप्राप्तप्रायत्वात् परमचतुरेण रामेणावगतास्त्रोपसंहारे च पृष्टे तमुपदिश्य तच्चातुरीस्वावगतसर्वास्त्रपात्रत्वायान्यानपि दिव्यास्त्राण्यसङ्कोचोपचारेणसर्वास्त्रविदुषे रामायोपदिशति । प्रतिगृह्येत्यादि
+
+गृहीतास्त्रो ऽस्मीति । गृहीतास्त्रप्रयोगमार्गो ऽस्मीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -141,6 +201,19 @@ All three commentators gloss _gacchann eva_ as _gamiṣyan_ (“just as he was s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Now, O best of ascetics, I would acquire a knowledge of with drawing them.
+
+Upon Kākutstha’s representing this, Viśvāmitra of high austerities, endowed with patience, of excellent vows, and pure in spirit, communicated to him the mantras for restraining the weapons.
+</details>
+
+<details><summary>Griffith</summary>
+
+Now, best of saints, I long to gain 
+The powers that can these arms restrain.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -189,6 +262,18 @@ When the scion of Kakutstha spoke thus, Viśvāmitra of mighty austerity—stead
 
 **Tilaka** holds that Viśvāmitra first taught the recall procedure of the previously bestowed missiles (_uktāstrāṇāṃ saṃhāramārgam upadiśya_) and then imparted additional missiles in vv. 4–10 (_anyāny apy astrāṇy upadiśati sma_). By contrast, **Śiromaṇi** and **Govindarāja** construe the entire catalogue of vv. 4–10 as the names of the personified _Upasaṃhāra-astras_ themselves (_satyavadādīni upasaṃhārāṇāṃ nāmāni_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमिति । संहारमुद्दिश्य वाक्यं व्याजहार । धृतिमान् धारणशक्तिमान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । महायशाः धृतिमान् प्रशस्तधैर्यविशिष्टः सुव्रतः सत्यसङ्कल्पः  
+शुचिः नित्यं पूतो विश्वामित्रः काकुत्स्थे रामे एवमनेन प्रकारेण ब्रुवति  
+कथयति सति संहारमथ मङ्गलं यथा स्यात्तथा व्याजहार उवाच
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -219,6 +304,41 @@ Completing the transmission of Kṛśāśva’s luminous sons, Viśvāmitra best
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you, O Rāma, accept Satyavat, and Satyakīrti, Dhṛṣṭa, Rabhasa, Pratihāratara, Parāṅmukha, Avāṅmukha, and also Lakṣya, Alakṣya, Dṛḍhanābha, Sunābha, Daśākṣa, Śatavaktra, Daśaśīrṣa, Śatodara, Padmanābha, Mahanābha, Indunābha, Svanābha, Jyotiṣa, Śakuna, Nairaṣya, Vimala, Yaugandhara, Vinidra, and the two Daityapramathanas, and Śucibāhu, Mahābāhu, Niṣkali, Viruca, Arcimāli, Dhṛtimāli, Vṛttimān, Rucira, Pitrya, Saumansa, Vidhuta, Makara, Karavīra, Rati, Dhana, and Dhānya, O Rāghava, and Kāmarūpa, Kāmaruci, Moha, Āvaraṇa and Jṛmhhaka, Sarpanātha, Panthāna, and Varuṇa,—these sons of Kṛśāśva, O Rāma, effulgent, and assuming shapes at will. And, good betide you, O descendant of Raghu, you are worthy to receive these weapons.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thus spoke the prince. The sage austere, 
+True to his vows, from evil clear,
+
+Called forth the names of those great charms 
+Whose powers restrain the deadly arms,
+
+Receive thou True and Truly famed, 
+And Bold and Fleet: the weapons named
+
+Warder and Progress, swift of pace, 
+Averted-head and Drooping-face;
+
+The Seen, and that which Secret flies; 
+The weapon of the thousand eyes;
+
+Ten-headed, and the Hundred-faced, 
+Star-gazer and the Layer-waste:
+
+The Omen-bird, the Pure-from-spot, 
+The pair that wake and slumber not:
+
+The Fiendish, that which shakes amain, 
+The Strong-of-Hand, the Rich-in-Gain:
+
+The Guardian, and the Close-allied, 
+The Gaper, Love, and Golden-side;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -353,6 +473,50 @@ _____________
 
 Recalling Sarga 21 (1.21.14–19)—where Dakṣa’s daughters Jayā and Suprabhā bore a hundred weapon-sons to Maharṣi Kṛśāśva, Jayā bearing the fifty assault missiles and Suprabhā the fifty withdrawal missiles—Viśvāmitra addresses these powers as _kṛśāśvatanayān_. Both **Tilaka** and **Govindarāja** gloss the genitive _mama_ as ablative in sense (_mattaḥ_—“receive them from me”), since Rāma is the worthy vessel (_pātrabhūtaḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सत्यवन्तमित्यादि । सार्चिर्मालीत्यादि प्रथमान्तेषु यच्छब्दाध्याहारेण तं प्रतीच्छेति योजनीयम् । मम मत्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अस्त्रसंहारान्नामतो गणयन्नाह सत्यवन्तमित्यादिनवभिः श्लोकैः । सत्यवन्तं  
+सत्यवत्सञ्ज्ञकं सम्प्रतीच्छेत्यपकृष्यते एवमन्यद्वितीयान्तेष्वपि बोध्यम्  
+। अत्र यत्र प्रथमान्तं तत्र यो ऽस्ति तमित्यध्याहार्यम्
+
+नामतः उपसंहारानुपदिश्य रामं प्रत्याह कृशाश्वेति । हे राघव  
+रघुकुलप्रादुर्भूत राम कामरूपिणः  
+ईप्सितरूपधारणसमर्थान्भास्वरान्प्रकाशमानान्कृशाश्वतनयान् त्वं प्रतीच्छ  
+गृहाण ते भद्रमस्तु । तत्र हेतुः यतः मम दानस्य पात्रभूतस्त्वमसि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+संहारमिति । तत्तदस्त्रमूलमन्त्रवर्तितत्तत्संहारमार्गमित्यर्थः
+
+अथ उपदिष्टास्त्रसंहारमार्गोपदेशानन्तरं धृतिमत्त्वादिगुणक ऋषिः सत्यवदादीन्यन्यान्यपि ददाति--सत्यवन्तमित्यादि । ददामीति सर्वत्रान्वयः
+
+पद्मनाभमहानाभौ दुन्दुनाभसुनाभकौ ।
+
+ज्योतिषं कृशनं चैव नैराश्यविमलावुभौ ॥ ६ ॥
+
+दुन्दुनाभ इति । नामैकदेशे नामग्रहः, दुन्दुभीनाभ इति यावत् ॥ १।२८।५,६ ॥
+
+सार्चिर्माल्यादयो ये, तांश्च ददामीति योजना
+
+कामरूपं कामरुचिं मोहमावरणं तथा ।
+
+जृम्भकं सर्वनाभं च सन्तानवरणौ तथा ॥ ९ ॥
+
+कृशाश्वतनयान् राम भास्वरान् कामरूपिणः ।
+
+प्रतीच्छ मम, भद्रं ते, पात्रभूतो ऽसि राघव ॥ १० ॥
+
+बाढमित्येव काकुत्स्थः प्रहृष्टेनान्तरात्मना ।
+
+कृशाश्वेत्यादि । सत्यवदादिवरणान्तान् मया दीयमानान भास्वरत्वादिगुणकान् कृशाश्वतनयान् मम सकाशात् प्रतीच्छ--गृहाण । हे राघव यथा ऽहं, मत्तो ऽधिकं वा सर्वास्त्राधिदैवततत्पितृब्रह्मरूपत्वात् पात्रभूतो ऽसि । एवं विश्वामित्रेण बहुकालबहुदेवतोपासनप्राप्तसर्वास्त्राणामप्रयासत एकदैव प्राप्तेः भगवान् रामो ब्रह्मैवेति सुज्ञेयम् । न ह्यन्यं ब्रह्मपुत्राः कटाक्षेणापि वीक्षेरन्, येष्वेको ऽपि विश्वामित्रवदेव तत्तच्चिरकालोपासनैकलभ्यः । पितरन्तु पुत्रास्स्वयमेवोपासते । पिता च स्वेच्छया तान् विनियुङ्क्ते । अत एव नियुक्तो रामो बाढंतथा ऽस्त्वित्युक्त्वा प्रहृष्टेनान्तरात्मना जग्राहेति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -362,6 +526,17 @@ Recalling Sarga 21 (1.21.14–19)—where Dakṣa’s daughters Jayā and Suprab
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon, Kākutstha with a heart overflowing with delight, said,—So be it! And those weapons were furnished with celestial and shining persons, and endowed with visible shapes, and capable of conferring happiness.
+</details>
+
+<details><summary>Griffith</summary>
+
+O Raghu's son receive all these, 
+Bright ones that wear what forms they please;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -387,6 +562,41 @@ Recalling Sarga 21 (1.21.14–19)—where Dakṣa’s daughters Jayā and Suprab
 
 On _bāḍham ity eva_, all three commentators supply _pratijagrāha_ (“Rāma gladly accepted them”). Immediately upon initiation (_mantrasvīkārānantaram_), the presiding deities of the withdrawal spells materialize in tangible bodies (_mūrtimantaḥ = śarīrakāṭhinyavantaḥ_)—some glowing like live embers, some like smoke, and some radiant as the moon and sun.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मन्त्रस्वीकारानन्तरं मन्त्रदेवतासाक्षात्कारं दर्शयति  
+दिव्येत्यादिश्लोकद्वयेन । दिव्याः श्लाघ्याः भास्वराश्च देहा येषां ते तथा  
+। मूर्तिमन्तः शरीरकाठिन्यवन्तः "मूर्तिः काठिन्यकाययोः" इत्यमरः ।  
+सुखप्रदाः आह्लादकाः । प्रह्वाः नम्राः । अञ्जलिपुटाः अञ्जलिपुटयुक्ताः ।  
+अर्श आदित्वादच् ।
+
+प्राञ्जलयः कृताञ्जलयः । मधुरभाषिणः मधुरभाषणशीलाः, केचित्पुरुषाः  
+राममब्रुवन् ॥ १।२८।१२,१३ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+बाढमिति । बाढमित्यङ्गीकारे । प्रहृष्टेनान्तरात्मना, प्रत्यग्रहीदिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बाढमिति । काकुत्स्थो रामः प्रहृष्टेनान्तरात्मना मनसा बाढमिति कृत्वैव  
+जग्राहेति शेषः । उपसंहारा अपि मूर्तिमन्तः सन्तीति  
+वर्णयंस्तत्प्रार्थनामाह दिव्येतिसार्धश्लोकद्वयेन । दिव्यभास्वरदेहाः  
+दिव्याः प्राकृतविलक्षणाः भास्वरा प्रकाशवन्तो देहाः येषां ते मूर्तिमन्तः  
+काठिन्यविशिष्टशरीराः सुखप्रदाः दर्शनमात्रेणाश्रितानां सुखप्रदातारः  
+प्रह्वाञ्जलिपुटाः प्रह्वाः प्रणतिसूचकाः देवादीनामञ्जलिपुटा येषु ते  
+मधुरभाषिणः मधुरभाषणशीला एव सन्तीति शेषः । च एवार्थे । तत्र  
+केचिदङ्गारसदृशाः अङ्गारप्रतियोगिकसादृश्यविशिष्टाः प्रतीयन्ते ।  
+केचिद्धूमोपमाः धूमप्रतियोगिकसादृश्यविशिष्टाः प्रतीयन्ते ।  
+केचिच्चन्द्रार्कसदृशाः चन्द्रार्कप्रतियोगिकसादृश्यविशिष्टाः प्रतीयन्ते ।  
+ते सर्वे प्राञ्जलयो बद्धयुगलकरा भूत्वैव राममब्रुवन् । तद्भाषणमेवाह हे  
+नरशार्दूल इमे वयं ते तव स्मः । अतः किं करवाम इति त्वं शाधि शिक्षय ।  
+आज्ञापयेत्यर्थः सार्धश्लोकद्वयमेकान्वयि । तत्र ते सर्वे प्रतीयन्ते  
+इत्यध्याहृतम् । स्मेत्यार्षम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -396,6 +606,17 @@ On _bāḍham ity eva_, all three commentators supply _pratijagrāha_ (“Rāma 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And some of them were like (live) coals; and some comparable to smoke; and some were like to the Sun or the Moon.
+</details>
+
+<details><summary>Griffith</summary>
+
+Kris'ásva's mystic sons are they, 
+And worthy thou their might to sway.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -412,6 +633,22 @@ On _bāḍham ity eva_, all three commentators supply _pratijagrāha_ (“Rāma 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Some resembling glowing embers of charcoal (_kecid aṅgārasadṛśāḥ_), some resembling clouds of smoke (_kecid dhūmopamāḥ_), and some radiant as the moon and the sun (_candrārkasadṛśāḥ kecit_), stood bowed in humility with hollowed palms joined in salutation (_prahvāñjalipuṭāḥ_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दिव्येत्यादि श्लोकद्वयमेकं वाक्यम् । प्रह्वाञ्जलिपुटाः केचिदित्यनुषज्यते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+केचिदङ्गारसदृशाः केचिद्धूमोपमास्तथा ।
+
+चन्द्रार्कसदृशाः केचित् प्रह्वाञ्जलिपुटास्तथा ॥ १२ ॥
+
+रामं प्राञ्जलयो भूत्वा ऽब्रुवन् मधुरभाषिणः ।
+
+अथ प्रागुक्तमार्गेण गृहीतदिव्यतादिविशेषणकास्ते प्राञ्जलयो भूत्वा राममब्रुवन्नित्यन्वयः । तत्र प्रह्वा इति शिरःकायप्रावण्यधर्मकाः । अञ्जलः पुटःसंश्लेषो येषां ते तथा
 </details>
 </details>
 
@@ -430,6 +667,32 @@ Bowing with folded hands, the withdrawal deities ask for Rāma’s command; havi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And with folded hands, they spoke to Rāma in honied accents; O chief of men, here we are! Do you command as to what we are to do on your behalf.
+</details>
+
+<details><summary>Griffith</summary>
+
+With joy the pride of Raghu's race 
+Received the hermit's proffered grace,
+
+Mysterious arms, to check and stay, 
+Or smite the foeman in the fray.
+
+Then, all with heavenly forms endued, 
+Nigh came the wondrous multitude.
+
+Celestial in their bright attire 
+Some shone like coals of burning fire;
+
+Some were like clouds of dusky smoke; 
+And suppliant thus they sweetly spoke:
+
+'Thy thralls, O Ráma, here we stand: 
+Command, we pray, thy faithful band'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -485,6 +748,24 @@ Joining their palms in reverence (_prāñjalayo bhūtvā_), those sweet-voiced d
 
 On _ime sma_ (“Here we are!”), **Govindarāja** notes the epic elision of the final visarga (_ārṣaḥ salopaḥ_ for _smaḥ_) and cites Pāṇini 6.4.35 (_śā hau_) for _śādhi_ (“command us!”). Rāma bids them depart and remain _mānasāḥ_—dwelling in his mind ready to appear when thought of in battle (_manasi saṃnihitā bhūtvā_, **Tilaka**). On v. 15b, **Tilaka** explains why the weapons circumambulate Rāma: _sakalasvadevatādhidevatarūpatvād rāmasya pradakṣiṇakaraṇam_ (“because Rāma is the Supreme Overlord of all their presiding deities”).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इम इति अर्द्धम् । स्मेत्यार्षः सलोपः । शाधि आज्ञापय । "शाहौ" इति शास्तेः  
+शादेशः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इम इति । शाधि आज्ञापय
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इमे स्मेति । सन्निहिता वयमित्यर्थः । शाधि--आज्ञापय । शाभावस्याबाधसिद्ध्या ऽहुझल्भ्यः--ऽ इति धित्वम्
+
+अथ ऽते किं करवामऽ इति विज्ञापितवतो ऽस्त्रदेवान्नियुङ्क्ते--मानसा इत्यादि । व्याकृतचरश्शब्दः । गम्यतामिति । इदानीमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -494,6 +775,20 @@ On _ime sma_ (“Here we are!”), **Govindarāja** notes the epic elision of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then the descendant of Raghu answered, saying, Repair whither soever you will! Recurring to my memory, do you in time of need, render me assistance!
+</details>
+
+<details><summary>Griffith</summary>
+
+'Depart,' he cried, 'where each may list, 
+But when I call you to assist,
+
+Be present to my mind with speed, 
+And aid me in the hour of need.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -528,6 +823,23 @@ On _ime sma_ (“Here we are!”), **Govindarāja** notes the epic elision of th
 
 The delight of Raghu’s line said to them: “Depart now as you please (_gamyatāṃ yatheṣṭam_); abiding in my mind (_mānasāḥ_), you shall render me aid at the times of action (_kāryakāleṣu sāhāyyaṃ me kariṣyatha_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मानसा इति । यथेष्टं गम्यतामित्यन्वयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गम्यताम्, इदानीमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रार्थनोत्तरकाले रघुनाथवचनमाह मानसा इति । मम मानसाः सन्तः कार्यकालेषु  
+साहाय्यं करिष्यथ इति हेतोः यथेष्टं यथेच्छं गम्यतामिति  
+रघुनन्दनस्तानुपसंहरन्नाह
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -537,6 +849,20 @@ The delight of Raghu’s line said to them: “Depart now as you please (_gamyat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon paying homage to Rāma, and having gone round him, they replied to Kākutstha, What is yonder wood hard by the hill, appearing like clouds?
+</details>
+
+<details><summary>Griffith</summary>
+
+To Ráma then they lowly bent, 
+And round him in due reverence went.
+
+To his command, they answered, Yea, 
+And as they came so went away.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -571,6 +897,17 @@ Saying "it will be done that way" to Rama, the legatee of Kakutstha-s,
 
 Then, having taken leave of Rāma and circumambulated him from left to right (_kṛtvā cāpi pradakṣiṇam_), they said to Kakutstha’s scion, “So be it!” (_evam astv iti_), and departed even as they had come (_jagmur yathāgatam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । ते सर्वे उपसंहाराः तं काकुत्स्थं राममेवमस्तु इत्युक्त्वा  
+आमन्त्र्य गमनाय तदाज्ञां गृहीत्वा प्रदक्षिणं च कृत्वा यथागतमथ जग्मुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अभितः प्रदक्षिणं--अभिप्रदक्षिणं । एतेनापि रामस्तत्पिता ब्रह्मेति ज्ञेयम् । न हि देवतास्स्वानुग्राह्ये प्रदक्षइमाद्याचरन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -582,6 +919,35 @@ Then, having taken leave of Rāma and circumambulated him from left to right (_k
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Great is my curiosity.
+</details>
+
+<details><summary>Griffith</summary>
+
+When thus the arms had homeward flown, 
+With pleasant words and modest tone,
+
+E'en as he walked, the prince began 
+To question thus the holy man:
+
+'What cloudlike wood is that which near 
+The mountain's side I see appear?
+
+O tell me, for I long to know; 
+Its pleasant aspect charms me so.
+
+Its glades are full of deer at play, 
+And sweet birds sing on every spray,
+
+Past is the hideous wild; I feel 
+So sweet a tremor o'er me steal,
+
+And hail with transport fresh and new 
+A land that is so fair to view.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -634,6 +1000,42 @@ _____________
 
 Approaching the Himālaya foothills (_parvatasyāvidūrataḥ_), Rāma sights a dense woodland (_vṛkṣakhaṇḍam_) dark as a rain-cloud (_meghasaṃkāśaṃ — kārṣṇyotkarṣavivakṣayā_, **Tilaka**), and asks whether it is a wild forest or a sacred hermitage (_kiṃ vanasaṃbandhi uta āśramasaṃbandhi_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स च तानिति । तान् उपसंहारमन्त्रान् ज्ञात्वा
+
+मेघसङ्काशं कार्ष्ण्यान्नेबिड्याच्च । वृक्षषण्डं वृक्षसमूहम्, किं वनसम्बन्धि, उत आश्रमसम्बन्धीति प्रश्नः । कौतूहलम्, श्रोतुमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स राघवो रामः तान् उपसंहारमन्त्रान् ज्ञात्वा गच्छन्सन्नेव  
+महामुनिं विश्वामित्रमथ सकलमङ्गलमूलं मधुरं माधुर्यविशिष्टं श्लक्ष्णं  
+श्रवणमात्रेण सुखप्रदं वचनमब्रवीत्
+
+तद्वचनमेवाह किन्त्विति । मेघसङ्काशं मेघसदृशं परमुत्कृष्टं मे  
+कौतूहलमुत्साहोत्पादकं दर्शनीयमृगाकीर्णं दर्शनीया दर्शनयोग्याः ये मृगाः  
+तैः आकीर्णं व्याप्तं वल्गुभाषैः मनोहरवचनैः नानाप्रकारैः अनेकविधैः शकुनैः  
+पक्षिभिश्च अलङ्कृतमत एवातीव मनोहरम् दर्शनीयमिति पाठे तु वनविशेषणम् ।  
+वृक्षखण्डं वृक्षसमूहः पर्वतस्याविदूरतः निकटे एव विद्यमानमतः  
+अस्मात्स्थानाद्भाति प्रकाशते एतत् किं स्वत एव भाति देवप्रसादाद्वेति  
+प्रश्ने बीजम् । तुशब्द एवार्थे । हिर्हेतौ । श्लोकद्वयमेकान्वयि ॥  
+१।२८।१७,१८ ॥
+
+निःसृता इति । हे मुनिश्रेष्ठ रोमहर्षणाद् रोमोद्गमकारणभयप्रापकादित्यर्थः  
+। कान्तारात्ताटकावनाद् वयं निःसृताः स्मः । अनन्तरमनया देशस्य सुखवत्तया  
+देशनिष्ठसुखकारणतयैवावगच्छामि । अतः इदमाश्रमपदं श्रमनिवर्तकं स्थानं  
+कस्येति सर्वं मे हे भगवन् त्वं शंस कथय । श्लोकद्वयमेकान्वयि एकस्तुशब्दः  
+अनन्तरार्थकः । द्वितीयस्तुशब्दः एवार्थकः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स च तानिति । पश्चादुपदिष्टास्त्रांश्चेत्यर्थः । ज्ञात्वेति । मन्त्रतो मूर्तितः प्रयोगतश्चेति शेषः
+
+अथ वक्ष्यमाणार्थबीजप्रक्षेपःकिं न्वेतदित्यादि । मेघसङ्काशमिति कार्ष्ण्यनैपिड्यात् । पर्वतस्याविदूरतः इतःइह यद्वृक्षषण्डं भाति, एतत् वनवृक्षषण्डं ? आश्रमवृक्षषण्डं वा ? इति प्रश्नः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -643,6 +1045,11 @@ Approaching the Himālaya foothills (_parvatasyāvidūrataḥ_), Rāma sights a 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+It is pleasing to the sight, and abounds in beasts, and is exceedingly romantic, and is adorned with various birds singing sweetly.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -701,6 +1108,19 @@ Emerging from the hair-raising wilderness of Tāṭakāvana into the serene air 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Now, O foremost of ascetics, we have come out of a wilderness capable of making one’s hair stand on end. And from the pleasantness attaching to this place, I have come to a conclusion.
+
+Tell me, O reverend sir, whose hermitage is this? Have we, O eminent ascetic, reached that spot where dwell those wicked minded wretches of impious deeds, given to slaughtering Brāhmaṇas, who disturb your sacrifice? Where, O adorable one, is that hermitage, repairing to which, O Brāhmaṇa, I am to protect your sacrificial rites, and to slay the Rākṣasas?
+</details>
+
+<details><summary>Griffith</summary>
+
+Then tell me all, thou holy Sage, 
+And whose this pleasant hermitage
+</details>
+
 <details><summary>मूलम्</summary>
 
 निःसृताःस्मो मुनिश्रेष्ठ कान्ताराद् रोमहर्षणात् ।  
@@ -752,6 +1172,44 @@ Emerging from the hair-raising wilderness of Tāṭakāvana into the serene air 
 
 All three commentators identify the “hair-raising wilderness” (_kāntārād romaharṣaṇāt_) as Tāṭakāvana, rendered terrifying and desolate by Tāṭakā’s ravages (_tāṭakayā nirjanīkaraṇāt tasya bhayānakatvena romaharṣaṇatvam_, **Tilaka**). Conversely, from the palpable peace pervading this new region (_anayā deśasya sukhavattayā — deśaniṣṭha-sukhakāraṇatayā_, **Śiromaṇi**), Rāma infers that it must be a sacred hermitage (_idam āśramapadam ity avagacchāmi_, **Tilaka** and **Govindarāja**).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निस्सृता इति । कान्तारात् ताटकावनात् । रोमहर्षणात् रोमाञ्चकरात्,  
+भयङ्करादिति यावत् । अर्द्धमेकम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अनयेत्यादि । अनया देशस्य सुखवत्तया इदमाश्रमपदमित्यवगच्छामि । कस्येदं सर्वं शंसेत्यन्वयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+निस्सृताः स्म मुनिश्रेष्ठ कान्ताराद्रोमहर्षणात् ।
+
+अनया त्ववगच्छामि देशस्य सुखवत्तया ॥ १९ ॥
+
+सर्वं मे शंस भगवन् कस्याश्रमपदं त्विदम् ।
+
+अथ किञ्चित्समीपगमने स्वयमेवाश्रमीयत्वं वृक्षषण्डस्य ज्ञात्वा ऽकस्याश्रमपदम्?ऽ इति पृच्छति--दर्शनीयेत्यादि । निस्सृताः स्मेति । यतो दर्शनीयमृगाकीर्णत्वादिलक्षणमिदं वृक्षषण्डं, तस्मात् रोमहर्षणात्--भीत्या रोमाञ्चकारात् दुष्प्रवेशभयदुःखावहकष्टारण्यात् निर्गताः स्म । अपि च अनया देशस्य सुखवत्तया चेदमाश्रमपदमित्यवगच्छमि । तदिदं कस्येत्यादि यन्मे जिज्ञासितं, तत्सर्वं शंस ॥ १।२८।१८,१९ ॥
+
+॥ १।२८।२०,२१,२२ ॥ संप्राप्ता यत्र ते पापा ब्रह्मघ्ना दुष्टचारिणः ॥ २० ॥
+
+तव यज्ञस्य विघ्नाय दुरात्मानो महामते ।
+
+भगवंस्तस्य को देशः सा यत्र तव याज्ञिकी ॥ २१ ॥
+
+रक्षितव्या क्रिया ब्रह्मन् मम वध्याश्च राक्षसाः ।
+
+एतत्सर्वं मुनिश्रेष्ठ श्रोतुमिच्छाम्यहं प्रभो ॥ २२ ॥
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे अष्टाविंशः सर्गः
+
+--
+
+सर्वशब्दविवक्षितं स्वजिज्ञास्यान्तरं स्वयमेव ब्रूते रामः--सम्प्राप्ता इत्यादि । ब्रह्मघ्नाः--ऽअमनुष्यकर्तृके चऽ इति हन्तेष्टकि ऽगमहनऽ इत्युपधालोपादिः, ब्रह्मघातकत्वादिविशेषणकास्ते पापाः यत्र युष्मदाश्रमप्रदेशे सम्प्राप्ताः तव यज्ञस्य विघ्नाय भवन्ति, यत्र च मया रक्षितव्या सा तव यात्रिकी क्रिया, यत्र च तच्छेषतया मया राक्षसाश्च वध्याः, तस्य भगवदाश्रमस्य देशः--प्रदेशः कः ? एतत्सर्वं श्रोतुमिच्छामि इति । रात्रि(२२)मानः सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -765,6 +1223,29 @@ All three commentators identify the “hair-raising wilderness” (_kāntārād 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+All this, O foremost of ascetics, I desire to hear, O lord.
+</details>
+
+<details><summary>Griffith</summary>
+
+In which those wicked ones delight 
+To mar and kill each holy rite.
+
+And with foul heart and evil deed 
+Thy sacrifice, great Saint, impede.
+
+To whom, O Sage, belongs this land 
+In which thine altars ready stand!
+
+'Tis mine to guard them, and to slay 
+The giants who the rites would stay.
+
+All this, O best of saints, I burn 
+From thine own lips, my lord, to learn.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -846,6 +1327,43 @@ _____________
 **28.21–22 (yājñikī kriyā & Rāma’s Eagerness to Guard the Rite)**
 
 Construing vv. 20cd–22 as a single connected period (_ślokatrayam ekānvayi_, **Śiromaṇi**), **Tilaka** and **Govindarāja** explain Rāma’s second question: which exact precinct (_ko deśaḥ_) is the site where Viśvāmitra’s sacrificial rite (_yājñikī kriyā_) must be guarded by him and the obstructing Rākṣasas slain?
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सम्प्राप्ता इत्यादिश्लोकद्वयम् । ते पूर्वोक्ताः । तव यज्ञस्य विघ्नाय  
+यत्राश्रमपदे सम्प्राप्ताः सा च तव याज्ञिकी क्रिया यत्र रक्षितव्या  
+राक्षसाश्च वध्याः तस्याश्रमस्य को देशः ॥ १।२८।२२,२३ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने अष्टाविंशः सर्गः ॥ २८ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सम्प्राप्ता इत्यादि । यत्राश्रमपदे तव यज्ञस्य विघ्नाय राक्षसाः सम्प्राप्ता भवन्ति, सा च याज्ञिकी क्रिया यत्र रक्षितव्या राक्षसाश्च वध्या यत्र तस्याश्रमस्य को देशः, किं स्थानं सर्वं मे शंसेति पूर्वेणान्वयः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायाम् अष्टाविंशः सर्गः ॥ २८ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सम्प्राप्ता इति । हे महामते पापाः पापमयाः अतो ब्रह्मघ्नाः  
+वेदमार्गध्वंसकाः अत एव दुष्टचारिणः दुष्टाचरणशीलाः अत एव दुरात्मानः  
+दुष्टप्रयत्नकाः ते राक्षसाः तव यज्ञस्य विघ्नाय यत्र यस्मिन्काले  
+सम्प्राप्ता भवन्तीति शेषः । तस्य कालस्य सम्बन्धी देशः कः । ननु  
+देशप्रश्नेन किमित्यत आह हे भगवन् हे ब्रह्मन् रक्षितव्या मम रक्षणीया तव  
+याज्ञिकी क्रिया यत्रास्ति तत्रैव मम वध्या राक्षसा भविष्यन्ति । अतो हे  
+मुनिश्रेष्ठ हे प्रभो एतत्सर्वमहं श्रोतुमिच्छामि अतस्त्वं शंसेत्यर्थः ।  
+सार्धश्लोकद्वयमेकान्वयि । चशब्द एवार्थे
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ बालकाण्डे अष्टाविंशः  
+सर्गः ॥ २८ ॥
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे अष्टाविंशः सर्गः
 </details>
 </details>
 

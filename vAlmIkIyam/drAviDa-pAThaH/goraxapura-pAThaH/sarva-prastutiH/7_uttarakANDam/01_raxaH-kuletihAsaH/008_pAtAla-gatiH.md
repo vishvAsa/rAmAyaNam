@@ -50,6 +50,16 @@ As Viṣṇu strikes down the fleeing Rākṣasa host from behind, Mālyavān wh
 
 While that Rākṣasa host was being struck down from behind by Padmanābha (_hanyamāne bale pṛṣṭhataḥ_), Mālyavān thereupon wheeled back (_sannivṛttaḥ_), like the ocean rebounding upon reaching its shore (_velām etya ivārṇavaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+४३ ॥ सर्वप्राणसमीरितः सर्वबलेन प्रवर्तितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पृष्ठतः अनुद्रुत्येति शेषः ॥ १-२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -112,6 +122,16 @@ With eyes reddened by wrath (_saṃrakta-nayanaḥ kopāt_) and his diadem tremb
 
 “O Nārāyaṇa, you do not know the ancient law of warriors (_kṣātra-dharmaṃ purātanam_), since you slay us like a common wretch (_yathetaraḥ_) when we are terrified and have no heart for battle (_ayuddha-manaso bhītān_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+५० ॥ पुराणसिंहेन नृसिंहेन ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथेतरः क्षुद्रजन इव ॥ ३-५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -143,6 +163,16 @@ With eyes reddened by wrath (_saṃrakta-nayanaḥ kopāt_) and his diadem tremb
 
 “Whosoever among the non-Asuras commits the sin of slaying those who have turned their backs (_parāṅmukha-vadhaṃ pāpam_), that slayer, upon departing this life (_gataḥ_), never attains the heaven of the righteous (_svargaṃ puṇya-karmaṇām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पराङ्मुखवधरूपं पापम् । स हन्ता इतो देहाद्गतः सन्सवर्गं न लभते । ऽस हन्ता न हतःऽ इति पाठे हतः । दैवहत इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पराङ्मुखवधोक्तदोषः स्वप्रतिज्ञापालनपरस्य नास्तीत्याह – माल्यवन्तमिति ॥ ६-१० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -173,6 +203,13 @@ With eyes reddened by wrath (_saṃrakta-nayanaḥ kopāt_) and his diadem tremb
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Or if you have a craving for battle (_yuddha-śraddhā_), O bearer of conch, discus, and mace (_śaṅkha-cakra-gadādhara_), here I stand (_ahaṃ sthito &#x27;smi_)! Display whatever prowess is yours—I am watching (_paśyāmi balaṃ darśaya_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्तव बलमहं यथा पश्यामि तथा दर्शयेत्यर्थः ।
+
+अथ पराङ्मुखवधदोषः स्वप्रतिज्ञापालनप्रवृत्तस्य नास्तीत्याह-उवाचेत्यादि ।
 </details>
 </details>
 
@@ -243,6 +280,11 @@ Declaring that he must uphold his vow of fearlessness to the gods even at the co
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “To the gods, terrified by dread of you (_yuṣmatto bhaya-bhītānām_), I have granted fearlessness (_mayābhayam_)—consisting in the extirpation of the Rākṣasas (_rākṣasotsādanam_)—and that very pledge is now being upheld (_tad etad anupālyate_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मया भयभीतानां देवानामभयं वै दत्तम्, तदेतदभयदानं राक्षसोत्सादनं कुर्वता मयानुपाल्यते ।
 </details>
 </details>
 
@@ -367,6 +409,11 @@ _____________
 
 Shifting into lyrical _Vasantatilakā_ (7.8.28) and _Vaṃśastha_ (7.8.29) meters to mark the structural closure of the pre-Rāvaṇa Rākṣasa cycle, Agastya formally concludes the account of Rākṣasa origins (राक्षसानामुत्पत्तिः) and prepares Rāma for the birth and splendor of Rāvaṇa in Sarga 9 (रावणस्य जन्म प्रभावञ्च निबोध, **Śivasahāya**). With Sumālī and his descendants banished to Rasātala in dread of Viṣṇu, Śivasahāya notes that Kubera, the lord of wealth (धनेश्वरः कुबेरः), then occupied empty Laṅkā—setting the stage for Sumālī's fateful scheme to reclaim it through his daughter Kaikasī.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तमो मोहम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -463,6 +510,16 @@ Loosed from the arm of Mālyavān (_mālyavad-bhuja-nirmuktā_), that spear, rin
 
 Then the lotus-eyed Lord (_amburuhekṣaṇaḥ_), dear to the spear-bearing Skanda (_śaktidhara-priyaḥ_), plucked out that very spear (_tām eva cotkṛṣya śaktim_) and hurled it back aiming at Mālyavān (_mālyavantaṃ samuddiśya cikṣepa_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रणरक्तो रणप्रियः । अपक्रान्तः पृष्ठतः परावृत्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तामेव स्ववक्षोलग्नामेव । शक्तिधरप्रियः सुब्रह्मण्यप्रियः । माहेश्वरार्चनं चिन्त्यम् ॥ ११-१२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -536,6 +593,11 @@ _________________
 
 That spear fell upon the broad chest of that lord of Rākṣasas (_tasyorasi vistīrṇe_), radiant with a profusion of necklaces (_hāra-bhārāvabhāsite_), like a thunderbolt striking a mountain crest (_giri-kūṭa ivāśaniḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हारभासा मुक्ताहारकान्त्या । कूटं शृङ्गम् ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -566,6 +628,11 @@ That spear fell upon the broad chest of that lord of Rākṣasas (_tasyorasi vis
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 His armor shattered by it (_tayā bhinna-tanutrāṇaḥ_), he sank into deep darkness (_prāviśad vipulaṃ tamaḥ_); yet recovering himself once more (_punar āśvastaḥ_), Mālyavān stood immovable as a mountain (_tasthau girir ivācalaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तमः मोहः ॥ १४-१५ ॥
 </details>
 </details>
 
@@ -632,6 +699,11 @@ _________________
 
 Likewise, impassioned by the joy of combat (_raṇa-raktaḥ_), that night-roamer struck the younger brother of Vāsava with his fist (_muṣṭinā vāsavānujam tāḍayitvā_) and leaped back a bow&#x27;s length (_dhanur-mātram apakrāntaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रणेरक्तः रणप्रियः । मुष्टिना च ताडयित्वा अपक्रान्तः । पृष्ठत इति शेषः ॥ १६-१७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -694,6 +766,11 @@ Thereupon a mighty shout of ‘Well done! Well done!’ (_sādhu sādhv iti_) ro
 
 Enraged at that, Vainateya (_vainateyas tataḥ kruddhaḥ_) swept the Rākṣasa away with the tempest of his wings (_pakṣa-vātena vyapohat_), just as a mighty wind scatters a heap of dry leaves (_balavān vāyuḥ śuṣka-parṇa-cayaṃ yathā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वायुः शुष्कपर्णं यथा व्यपोहति तथा पक्षपातेन राक्षसं व्यपौहत् ॥ १८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -732,6 +809,16 @@ Seeing Mālyavān blown away by Garuḍa's wings, Sumālī and the humiliated M�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seeing his elder brother put to flight (_drāvitaṃ dṛśya pūrvajam_) by the wing-blast of the king of birds (_dvijendra-pakṣa-vātena_), Sumālī turned toward Laṅkā with his troops (_svabalaiḥ sārdhaṃ laṅkām abhimukho yayau_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दृश्य दृष्ट्वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दृश्य दृष्ट्वा ॥ १९-२१ ॥
 </details>
 </details>
 
@@ -826,6 +913,16 @@ Thus, O lotus-eyed one (_kamalekṣaṇa_), repeatedly routed in battle by that 
 
 —unable to fight back against Viṣṇu (_aśaknuvanto viṣṇuṃ pratiyoddhum_) and racked with terror (_bhayārditāḥ_), abandoned Laṅkā (_tyaktvā laṅkām_) and departed with their wives to dwell in Pātāla (_gatā vastuṃ pātālaṃ sahapatnayaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सहपत्नयः सस्त्रीकाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सहपत्नयः सस्त्रीका इत्यर्थः ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -856,6 +953,16 @@ Thus, O lotus-eyed one (_kamalekṣaṇa_), repeatedly routed in battle by that 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Relying upon the Rākṣasa Sumālī (_sumālinaṃ samāsādya_), O noblest of the Raghus (_raghusattama_), those warriors of renowned prowess (_prakhyāta-vīryāḥ_) remained there in the lineage of Sālakaṭaṅkaṭā (_vaṃśe sālakaṭaṅkaṭe_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सालकटङ्कटे सालकटङ्कटा माल्यवदादेः पितामही विद्युत्केशपत्नी तदीये वंशे । वृद्धाच्छाभाव आर्षः । सुमालिनं समासाद्याश्रित्य राक्षसाः स्थिताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सालकटङ्कटे सालकटङ्कटा माल्यवदादीनां पितामही विद्युत्केशपत्नी तस्याः संबन्धी सालकटङ्कटः तस्मिन्वंशे प्रख्यातवीर्याः । वृद्धाच्छाभाव आर्षः ॥ २३ ॥
 </details>
 </details>
 
@@ -889,6 +996,23 @@ Relying upon the Rākṣasa Sumālī (_sumālinaṃ samāsādya_), O noblest of 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Now those Rākṣasas whom you have slain (_ye tvayā nihatāḥ_) are the Paulastyas by name (_paulastyā nāma rākṣasāḥ_); whereas Sumālī, Mālyavān, Mālin, and those who marched before them (_ye ca teṣāṃ puraḥsarāḥ_)—all of these illustrious warriors were even mightier than those and mightier than Rāvaṇa himself (_sarve tebhyo mahābhāgā rāvaṇād balavattarāḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पौलस्त्याः पुलस्त्यवंश्याः । त्वया ये कुम्भकर्णादयो हतास्तेभ्यस्तथा रावणाच्च माल्यवदादयो बलवत्तराः ।
+
+२ ॥ योऽस्मान्हंसि स त्वं न जानीषे इत्यन्वयः । यथेतरः प्राकृतजन इव ।  
+१२ ॥ हारभारो हारसमूहस्तेनावभासिते । गिरिकूटे गिरिशृङ्गे ।  
+१७ ॥ वायुः शुष्कपर्णचयं यथा व्यपोहति, तथा राक्षसं पक्षवातेन व्यपोहयत् ।  
+तर्हि किं
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ये पौलस्त्या रावणादयो निहतास्तेभ्यः रावणाच्च माल्यवदादयो बलवत्तराः ॥ २४ ॥
+
+तार्हि किं मे प्राशस्त्यं भवद्भिरुच्यत इति शङ्कायां तत्प्राशस्त्यमपि तवैवेत्याह-न चान्य इति ॥ राक्षसान्हन्तेति । स त्वम् ॥ २५-२९ ॥
 </details>
 </details>
 

@@ -43,6 +43,21 @@ After Śabarī's ascent to heaven, Rāma bathes in the seven ocean-tīrthas, off
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+When S'avarí had sought the skies 
+And gained her splendid virtue's prize,
+
+Ráma with Lakshman stayed to brood 
+O'er the strange scenes their eyes had viewed.
+
+His mind upon those saints was bent, 
+For power and might preeminent
+
+And he to musing Lakshman spoke 
+The thoughts that in his bosom woke:
+</details>
+
 <details><summary>मूलम्</summary>
 
 दिवं तु तस्यां यातायां शबर्यां स्वेन तेजसा ।  
@@ -108,6 +123,28 @@ have chanced by my neglect of my duty...'
 
 **2:** Having reflected upon the spiritual power of those great-souled sages (_prabhāvaṃ taṃ mahātmanām_), the righteous-souled Rāghava spoke to the attentive Lakṣmaṇa, who was ever devoted to his welfare (_hita-kāriṇam ekāgram_):
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एकाग्रम् एकचित्तम् ।  
+स इति । महात्मनां प्रभावं शबर्युक्तम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+॥ १ ॥
+
+स इति । महात्मनां प्रभावं शबर्युक्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शबरीस्वर्गगमनानन्तरकालिकं रामवृत्तान्तमाह--दिवमित्यादिभिः । शबर्यां दिवं  
+यातायां सत्यां राघवः चिन्तयामास मुनिप्रभावं प्रशंसयामासेत्यर्थः
+
+चिन्तयित्वेति । महात्मनां प्रभावं चिन्तयित्वा एकाग्रं समीहितचित्तं  
+लक्ष्मणं राघवो ऽब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -117,6 +154,15 @@ have chanced by my neglect of my duty...'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Mine eyes this wondrous home have viewed 
+Of those great saints with souls subdued,
+
+Where peaceful tigers dwell and birds, 
+And deer abound in heedless herds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -160,6 +206,31 @@ the deer and tigers are at home, and which is adored by divers birds... [3-75-3]
 
 “I have beheld, O gentle one, this hermitage of those self-perfected sages (_dṛṣṭo mayāśramaḥ kṛtātmanām_), abounding in wonders (_bahv-āścaryaḥ_), where deer and tigers dwell in mutual trust (_viśvasta-mṛga-śārdūlaḥ_), and which is frequented by diverse birds (_nānā-vihaga-sevitaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+बह्वाश्चर्यः अत्यद्भुतपुष्पफलादिसम्पत्तिसकलतीर्थसमागमादिना आश्चर्ययुक्तः । विश्वस्ताः विश्वासं प्राप्ताः । परस्परहिंसकत्वरहिताः मृगाः शार्दूलाश्च यस्मिन् । तथा ।  
+बह्वाश्चर्यः बह्न्याश्चर्याणि यस्मिन् सः । कृतात्मनां शुद्धचित्तानाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बह्वाश्चर्यः अत्यद्भुतपुष्पफलादिसम्पत्तिसकलतीर्थसमागमादिना आश्चर्ययुक्तः  
+। विश्वस्ताः विश्वासं प्राप्ताः । परस्परहिंसकत्वरहिताः मृगाः शार्दूलाश्च  
+यस्मिन् तथा
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ब्रह्वाश्चर्यः बहून्याश्चर्याणि यस्मिन् सः । कृतात्मनां शुद्धचित्तानाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--दृष्ट इति । बह्वाश्चर्यः अनेकविधाश्चर्यविशिष्टः  
+विश्वस्ताः मृगशार्दूला यस्मिन्स कृतात्मनां परिशीलितपरमात्मनां  
+मुनीनामाश्रमो मया दृष्टः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -171,6 +242,18 @@ the deer and tigers are at home, and which is adored by divers birds... [3-75-3]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Our feet upon the banks have stood 
+Of those seven lakes within the wood,
+
+Where we have duly dipped, and paid 
+Libations to each royal shade.
+
+Forgotten now are thoughts of ill 
+And joyful hopes my bosom fill.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -244,6 +327,42 @@ oh, lion-like man, indeed, heart alone hatches hope... [3-75-5, 6a]
 
 **5:** That misfortune of ours has vanished (_praṇaṣṭam aśubhaṃ yan naḥ_), and auspiciousness has drawn near (_kalyāṇaṃ samupasthitam_); therefore this heart of mine, O Lakṣmaṇa, is filled with joy right now (_prahṛṣṭaṃ me mano samprati_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उपस्पृष्टं स्नातम् । अनेन पुण्यतीर्थप्राप्तौ स्नानश्राद्धादिकं कर्तव्यमित्युक्तम् ।  
+उपस्पृष्टं च विधिवत् शास्त्रोक्तमार्गेण
+
+तत्तदशुभं प्रनष्टम् । कल्याणं शुभं तेन अशुभनिवृत्तिपूर्वकशुभप्राप्त्या ।
+
+सुकृतात्मानः सुकृतधैर्यवन्तः । आत्मसमाधिना आत्मविषययोगेन । एतत्सर्गवृत्तान्तेन मतङ्गशिष्योपदिष्टसमाधिका शबरी गुर्वनुज्ञया रामागमनपर्यन्तं स्थित्वा ततो रामानुज्ञया स्वसमाधिबलेन स्वगुरुगतं स्वर्गविशेषं प्रातेत्यव गम्यते । स्त्रिया अपि विदुरादेरिव योगाधिकारः सम्भवति तदङ्गयज्ञादिकर्म स्थाने गुरुशुश्रूषा । स्वर्गश्च आदौ अक्षयानित्युक्त्या पुनरावृत्तिरहितं परमपदमित्यवगम्ये । "एवमेवामुत्र पुण्यचितो लोकः क्षीयते" इति श्रुत्या केवल स्वर्गस्य क्षयित्वावगमात् । अस्मिन् सर्गे सार्धपञ्चत्रिंशच्छ्लोकाः ।  
+३५ ॥ इति श्रीगो॰ श्रीरामा॰ रत्नमे॰ आरण्यकाण्डव्याख्याने चतुःसप्ततितमः सर्गः ।  
+अथ पम्पागमनं पञ्चसप्ततितमे-दिवं त्वित्यादि । स्वेन तेजसा उपलक्षितायामिति शेषः ।  
+समाधिना ब्रह्मसमाधिना जगाम ।  
+३९ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायामरण्यकाण्डव्याख्यायां चतुःसप्ततितमः सर्गः ।  
+शुभं मित्रलाभादि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उपस्पृष्टं च विधिवत् शास्त्रोक्तमार्गेण स्नातमित्यर्थः ॥ ३।७५।४,५ ॥
+
+शुभं मित्रलाभादि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सप्तानामिति । तेषां मुनिभिरानीतानां सप्तसमुद्राणां तीर्थेषु जलेषु  
+विधिवत् उपस्पृष्टं स्नातं पितरस्तर्पिताश्च
+
+प्रणष्टमिति । अशुभं सीतापहरणजनितसंतापः प्रणष्टम् इदानीं नानुभूयते अत एव  
+कल्याण्ां सीतासंयोगजनितसुखं समुपस्थितं समीपे प्राप्तं तेन हेतुना एतत् मे  
+मनः प्रहृष्टम् अत एव शुभं प्रियासंयोगजनितसुखम् आविर्भविष्यति तत् तस्मात्  
+हेतोः आगच्छ मत्समीपमिति शेषः । तत्प्रयोजनमाह--नातिदूरे इतः समीपे यत्र  
+यस्यास्तीरे यस्मिन् अंशुमतः सुग्रीवो वालिभयात्त्रस्त उद्विग्नः सन्  
+चतुर्भिर्वानरैः सह वसति स ऋष्यमूको गिरिः प्रकाशते तां पम्पां गमिष्यावः ।  
+सार्धश्लोकत्रयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -253,6 +372,15 @@ oh, lion-like man, indeed, heart alone hatches hope... [3-75-5, 6a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Again my heart is light and gay 
+And grief and care have passed away.
+
+Come, brother, let us hasten where 
+Bright Pampá's flood is fresh and fair,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -295,6 +423,33 @@ Eager to meet the Sun-god's son Sugrīva on Mount Ṛṣyamūka, Rāma and Lak�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And towering in their beauty near 
+Mount Rishyamúka's heights appear,
+
+When, offspring of the Lord of Light, 
+Still fearing Báli's conquering might,
+
+With four brave chiefs of Vánar race 
+Sugríva makes his dwelling-place.
+
+I long with eager heart to find 
+That leader of the Vánar kind,
+
+For on that chief my hopes depend 
+That this our quest have prosperous end.'
+
+Thus Ráma spoke, in battle tried, 
+And thus Sumitrá's son replied:
+
+'Come, brother, come, and speed away: 
+My spirit brooks no more delay.'
+
+Thus spake Sumitrá's son, and then 
+Forth from the grove the king of men
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -394,6 +549,23 @@ Seetha is under his aegis, isn't it... [3-75-8b, 9a]
 
 —ever trembling in fear of Vālin (_nityaṃ vāli-bhayāt trastaḥ_), together with four monkeys (_caturbhiḥ saha vānaraiḥ_). And I am eager to behold (_ahaṃ tvare ca taṃ draṣṭum_) that Sugrīva, bull among monkeys (_vānararṣabham_)—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तदित्यादिश्लोकद्वयम् । अंशुमतः सूर्यस्य ।  
+यत्र पम्पातीरे ।
+
+अभीति । मे सीताया इत्यन्वयः ।  
+अभित्वरे त्वरावानस्मि त्वरत इत्यब्रवीदिति सम्बन्धः ॥ ९-१२ ॥ कुवलयोद्घाटैः इन्दीवरसमूहैः ।
+
+धीरं कृतधैर्यमित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अहमिति । तं कबन्धेन समादिष्टं सुग्रीवं द्रष्टुमहं त्वरे हि यतः मे कार्यं  
+सीतायाः परिमार्गणमन्वेषणं तदधीनं सुग्रीवायत्तम् । अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -446,6 +618,19 @@ go there promptly..." [3-75-9b, 10a]
 
 —for upon him depends my task (_tad-adhīnaṃ hi me kāryam_), the search for Sītā (_sītāyāḥ parimārgaṇam_).” To that hero speaking thus (_iti bruvāṇaṃ taṃ vīram_), Sumitrā&#x27;s son spoke these words:
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यत्र पम्पातीरे ॥ ३।७५।७,८ ॥
+
+अभित्वरे त्वरावानस्मि त्वरत इत्यब्रवीदिति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । इति ब्रुवाणं रामं ममा ऽपि मनस्त्वरते अतस्त्वरितं गच्छावः इदं  
+सौमित्रिरब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -456,6 +641,15 @@ go there promptly..." [3-75-9b, 10a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With his dear brother by his side 
+To Pampá's lucid waters hied.
+
+He gazed upon the winds where grew 
+Trees rich in flowers of every hue.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -502,6 +696,27 @@ Pampa along with Lakshmana. [3-75-10b, 11a]
 
 **11:** —the mighty lord, came then to Pampā together with Lakṣmaṇa (_ājagāma tataḥ pampāṃ lakṣmaṇena saha prabhuḥ_), gazing on every side upon that vast-treed woodland rich in blossoms (_samīkṣamāṇaḥ puṣpāḍhyaṃ sarvato vipula-drumam_)—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ततः अनन्तरम् । विशां प्रजानां पतिः । ततः तत्र मार्गे । अभिभवतीत्यभिभूः अभिभावक इत्यर्थः । झष्णामित्यर्थासिद्धम् । प्रभुरित्यपि पाठः ।
+
+स ददर्श ततः पुण्यामित्यादी द्वौ श्लोकौ । उदारजनाः श्रेष्ठजनाः मुनिप्रभृतयः । पानीयवाहिनीं पानार्हशीतलस्वादु जलवतीमित्यर्थः । सौगन्धिकैः कह्लारैः । कुवलयोद्घाटैः कुवलयसमूहैः । कुथा चित्रकम्बलम् । ददर्श दूरादिति बोध्यम् । अग्र इत्यनुवादात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततः अनन्तरम् । विशां प्रजानां पतिः । ततः तत्र मार्गे । अभिभवतीत्यभुभूः  
+अभिभावक इत्यर्थः । शत्रूणामित्यर्थसिद्धम् । प्रभुरित्यपि पाठः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आश्रमादिति । ततः लक्ष्मणोक्त्यनन्तरं विशां प्रजानां पतिः प्रभुः रामः  
+तस्मादाश्रमान्निष्क्रम्य पुष्पाढ्यं विपुलद्रुमं बहुद्रुमविशिष्टं वनं  
+समीक्षमाणः सन् लक्ष्मणेन सह ततः तां पम्पां जगाम प्राप । सार्धश्लोक  
+एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -511,6 +726,18 @@ Pampa along with Lakshmana. [3-75-10b, 11a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From brake and dell on every side 
+The curlew and the peacock cried,
+
+And flocks of screaming parrots made 
+Shrill music in the bloomy shade.
+
+His eager eyes, as on he went, 
+On many a pool and tree were bent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -536,6 +763,12 @@ _________________
 
 —that great forest resounding (_nāditaṃ tad vanaṃ mahat_) with lapwings, peacocks, woodpeckers, and parrots (_koyaṣṭibhiś cārjunakaiḥ śatapatraiś ca kīrakaiḥ_), and with many other birds besides (_etaiś cānyaiś ca bahubhiḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कोयष्टिकैरिति । कोयष्टिकादिभिर्नादितं तत्पम्पासंबन्धि महद्वनं सुसमाहितौ  
+अत एव अव्यग्रौ राघवौ समाजग्मतुः । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -553,6 +786,12 @@ Tormented by longing, Rāma bathes in the pool of Mataṅgasaras and approaches 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Inflamed with love he journeyed on 
+Till a fair flood before him shone.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -610,6 +849,15 @@ for pain of retyping.
 
 Beholding diverse trees and diverse pools (_vividhān vṛkṣān sarāṃsi vividhāni ca_), that Rāma, tormented by longing (_kāmābhisaṃtaptaḥ_), proceeded to the supreme lake (_jagāma paramaṃ hradam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्र कोयष्टिकाः टिट्टिभकाः अर्जुनका मयूराः ऽअर्जुनः ककुभे पार्थे  
+कार्तवीर्यमयूरयोःऽ इति मेदिनी । शतपत्रा दार्वाघाटकाः कीरकाः शुकाः । स  
+इति । विविधान् अनेकप्रकारान्वृक्षादीन् पश्यन् कामाभिसंतप्तः  
+सीतासंगमविषयकातीच्छावान् स रामः परमं मतङ्गसंबन्धित्वेन अत्युत्कृष्टं  
+ह्रदं पम्पैकदेशवर्ति दहरं जगाम
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -619,6 +867,15 @@ Beholding diverse trees and diverse pools (_vividhān vṛkṣān sarāṃsi viv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He stood upon the water's side 
+Which streams from distant hills supplied
+
+Mataranga's * name that water bore: 
+There bathed he from the shelving shore.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -671,6 +928,39 @@ are also brought in here. With the result parsing of verses also goes wrong. Yet
 
 Having approached from afar that [lake] of flowing potable water (_tām āsādya dūrāt pānīya-vāhinīm_), Rāma plunged into the pool named Mataṅgasaras (_mataṅga-sarasaṃ nāma hradaṃ samavagāhata_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उदकवाहिनीं तां दूरादासाद्य मतङ्गसरसं नाम मतङ्गसरसमिति प्रसिद्धम् । स्नातमित्यर्थः ।  
+मतङ्गसरसमित्यकारान्तः, तच्च पम्पायामेव प्रदेशभेदो गङ्गायाम्
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स ददर्स ततः पुण्यामित्यादी द्वौ श्लोकौ । उदारजनाः श्रेष्ठजनाः  
+मुनिप्रभृतयः । पानीयवाहीनीं पानार्हशीतलस्वादुजलवतीमित्यर्थः । सौगन्धिकैः  
+कह्लारैः कुवलयोद्घाटैः कुवलयसमूहैः । कुथा चित्रकम्बलम् । ददर्श दूरादिति  
+बोध्यम् । अग्र इत्यनुवादात् ॥ ३।७५।१२,१३ ॥
+
+उदकवाहीनीं तां दूरादासाद्य मतङ्गसरसं नाम मतङ्गसरसमिति प्रसिद्धम् ।  
+"अनोश्मायः सरसां जातिसञ्ज्ञयोः" इति टच् समासान्तः । ह्रदं पम्पासमीपस्थं  
+सरः । समवगाहत सस्नौ, पुण्यतीर्थत्वदिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कुवलयोद्धाटैः इन्दीवरसमूहैः
+
+मतङ्गसरसमित्यकारान्तः, तच्च पम्पायामेव प्रदेशभेदो गङ्गायां मणिकर्णिकेव
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स रामः दूरात् दूरदेशं पानीयवाहिनीं पानयोग्यजलवहनशीलां तां  
+पम्पाम् आसाद्य प्राप्य मतङ्गसरसं नाम ह्रदं पम्पैकदेशवर्ति दहरं समवगाहत  
+पानीयवाहिनीमित्यनेन तस्याः स्रोतोविशिष्टात्वं व्यक्तं मतङ्गसरसमित्यत्र  
+ऽअनोश्मायः सरसां जातिसंज्ञयोःऽ इत्यच्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -681,6 +971,18 @@ Having approached from afar that [lake] of flowing potable water (_tām āsādya
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, each on earnest thoughts intent, 
+Still farther on their way they went.
+
+But Ráma's heart once more gave way 
+Beneath his grief and wild dismay.
+
+Before him lay the noble flood 
+Adorned with many a lotus bud.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -748,6 +1050,27 @@ Beholding Lake Pampā gleaming like a many-colored elephant-carpet with red, whi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On its fair banks As'okas glowed, 
+And all bright trees their blossoms showed
+
+Green banks that silver waves confined 
+With lovely groves--were ringed and lined
+
+The crystal waters in their flow 
+Showed level sands that gleamed below.
+
+There glittering fish and tortoise played, 
+And bending trees gave pleasant shade.
+
+There creepers on the branches hung 
+With lover-like embraces clung,
+
+There gay Gandharvas loved to meet, 
+And Kinnar sought the calm retreat.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -867,6 +1190,37 @@ it is overcrowded with trees and tendrils, and it is a trove for fairish and clo
 
 **19:** —frequented by _kiṃnaras_, serpents, _gandharvas_, _yakṣas_, and _rākṣasas_ (_kiṃnaroraga-gandharva-yakṣa-rākṣasa-sevitām_), thick with diverse trees and creepers (_nānā-druma-latākīrṇām_), an auspicious reservoir of cool water (_śīta-vāri-nidhiṃ śubhām_)—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तिलकैः क्षुरकवृक्षैः । बीजपूरैः दाडिमैः । धवैः धवाख्यैवृक्षविशेषः । शुक्रुमैः अर्जुनवृक्षैः । करवीरैः प्रसिद्धैः । पुन्नागैः तुङ्ग वृक्षैः ।
+
+मालतीति मालतीगुल्मैः कुन्दगुल्मैश्चेत्यन्वयः । भाण्डीरैः वटैः । निचुलैः वञ्जुलैः । सप्तपर्णैः विषमच्छदवृक्षैः । अतिमुक्तकैः नेमिवृक्षैः । भूषिता शोभिताम् अतएव प्रमदामिव स्थितां सर्वतः चतुर्दिक्प्रदेशेपि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दूरतः पम्पादर्शनमनुवदन् तत्तीरवनदर्शनमाह षड्भिः अरविन्देत्यादि ।  
+अरविन्दं रक्ताब्जम् । पद्मैः सितपद्मैः । आम्रवणं चूतवनम् ।  
+बर्हिणोद्घुष्टं मयूरशब्दः तेन नादितां सञ्जातनादाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । शोकसमाविष्टः स रामः पङ्कजैः समावृतां तिलकादिभिः प्रकाशितां  
+रम्यां पवनसंबाधां रमणीयानेकविधोपवननिबिडां पद्मसंपीडितोदकां  
+पद्मपुष्पमिश्रोदकविशिष्टां स्फटिकोपमतोयां स्फटिकमणिसदृशतोयविशिष्टां  
+श्लक्ष्णवालुकसंततां स्वच्छवालुकैर्विशिष्टां मत्स्यकच्छपसंबाधां  
+मत्स्यादिनिबिडां तीरस्थद्रुमैः शोभितां लताभिः अनुवेष्टिताम् अत एव  
+सखीभिरिव संयुक्तां किंनरादिभिः संचितां नानाद्रुमलताकीर्णाम्  
+अनुक्तानेकविधतरुलतासंयुक्तां शीतवारिनिधिं शीतैर्वारिभिः पूर्णां  
+पद्मसौगन्धिकैः अरुणकमलैः ताम्रामरुणां कुमुदमण्डलैः शुक्लां कुवलयोद्घाटैः  
+नीलकमलसमूहैः नीलाम् अत एव बहुवर्णां कुथां करिकम्बलमिव अरविन्दोत्पलवतीं  
+अरविन्दोत्पलयोर्जातिविशेषैरपि विशिष्टां  
+पद्मसौगन्धिकजातिविशेषैर्विशिष्टां पुष्पिताम्रवनैरुपेतां बर्हिणां  
+मयूराणामुद्घुष्टैः शब्दैः नादितां नलिनीं सरसीं पम्पां विवेश ।  
+त्रयोदशानामर्धानामेकान्वयित्वम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -876,6 +1230,21 @@ it is overcrowded with trees and tendrils, and it is a trove for fairish and clo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There wandering Vakshas* found delight, 
+Snake gods and rovers of the night.
+
+Cool were the pleasant waters, gay 
+Each tree with creeper, flower, and spray.
+
+There flushed the lotus darkly red, 
+Here their white glory lilies spread,
+
+Here sweet buds showed their tints of blue: 
+So carpets gleam with many a hue.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -907,6 +1276,12 @@ it is overcrowded with trees and tendrils, and it is a trove for fairish and clo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A grove of Mangoes blossomed nigh, 
+Echoing with the peacock's cry.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -962,6 +1337,16 @@ Ramayana - A Linguistic Study, by Pt. Satya Vrata.
 
 —abounding in red and blue lotuses (_aravindotpalavatīm_), filled with fragrant white lotuses (_padma-saugandhikāyutām_), bordered by groves of flowering mango trees (_puṣpitāmra-vaṇopetām_), and echoing with the cries of peacocks (_barhiṇodghuṣṭa-nāditām_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कोयष्टिकैः टिट्टिभाख्यैः पक्षिविशेषैः । अर्जुनकैः पक्षिविशेषैः । शतपत्रैः दार्वाघाटैः । कीरकैः शुकैः । अव्यग्रौ सुसमाहितौ व्याकुलत्वरहितौ प्रत्युत सावधानौ चेत्यर्थः । राघवौ अरविन्दोत्पलवतीमित्यादिविशेषितां तिलका दिभिर्वृक्षैर्भूषिताम् अतएव प्रमदामिव स्थितां पम्पां सर्वतः समीक्षमाणौ ततः पुष्पाढ्यं सर्वतो विपुलद्रुमं कोयष्टिकादिभिर्विहगैर्नादितम् अन्यैः शकुनैश्च युतं सरसः पम्पायाः सम्बन्धि तद्वनं च पश्यन्तावेव सन्तौ अव्यग्रौ सुसमाहितौ च सन्तौ तद्वनं जग्मतुरिति सम्बन्धः । अतो न वनशब्दद्वयदोषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अरविन्दपद्मयोः रक्तश्वेतविषयत्वेन भेदः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -971,6 +1356,12 @@ Ramayana - A Linguistic Study, by Pt. Satya Vrata.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When Ráma by his brother's side 
+The lovely flood of Pampá eyed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1017,6 +1408,22 @@ over, owing to his passionate recollection of Seetha. [3-75-22]
 
 Beholding that Lake Pampā then together with Sumitrā&#x27;s son (_tāṃ dṛṣṭvā tataḥ pampāṃ saumitriṇā saha_), the radiant Rāma, son of Daśaratha (_tejasvī rāmo daśarathātmajaḥ_), lamented aloud (_vilalāpa ca_)—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+"अनोइमायसरसां जातिसंज्ञयोः" इति टच् समासान्तः । हदं पम्पासमीपस्थं सरः । समवगाहत स्नौ, पुण्यतीर्थत्वादिति भावः ।  
+मणिकर्णिकेव ।  
+[ तिलकादिभिः काशते प्रकाशते इति तथोक्ता ॥ ] ॥ २१-२८ ॥ उपसंहरति-इतीति । अनन्यचेतनः नास्त्यन्यत्र सीताया
+
+अथ पम्पाप्राप्तिमाह-स राम इति । परमं हृदं पम्पाख्यं सरः ।
+
+प्राप्त्यनन्तरं पम्पां दृष्ट्वा लक्ष्मणं प्रत्याह-पुष्पितेत्यादि सार्धश्लोकद्वयम् । सालाः सर्जकवृक्षाः । चम्पकाः चाम्पेयवृक्षाः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सौमित्रिणा सह रामो ऽभिरामदाता रामो विललाप
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1039,6 +1446,18 @@ Pointing out Mount Ṛṣyamūka on Pampā's shore, Rāma urges Lakṣmaṇa to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Decked like a beauty, fair to see 
+With every charm of flower and tree,
+
+His mighty heart with woe was rent 
+And thus he spoke in wild lament
+
+'Here, Lakshman, on this beauteous shore, 
+Stands, dyed with tints of many an ore,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1155,6 +1574,54 @@ trees is there on the bank of Pampa Lake. [3-75-25b, 26a]
 
 **25:** —and adorned like a young woman (_pramadām iva śobhitām_) with diverse other trees (_anyaiś ca vividhair vṛkṣaiḥ_). “And on the bank of this [lake] stands the afore-mentioned mountain adorned with mineral ores (_pūrvoktaḥ parvato dhātu-maṇḍitaḥ_)—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अस्या इति । पूर्वोक्तः कबन्धेनेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तिलकैः क्षुरकवृक्षैः बीजपूरैः दाडिमैः । धवैः धवाख्यैर्वृक्षविशेषैः ।  
+शुक्लद्रुमैः अर्जुनवृक्षैः । करवीरैः प्रसिद्धैः । पुन्नागैः तुङ्गवृक्षैः
+
+मालतीति । मालतीगुल्मैः कुन्दगुल्मैश्चेत्यन्वयः । भाण्डीरैः वटैः ।  
+निचुलैः वञ्जुलैः । सप्तपर्णैः विषमच्छदवृक्षैः । अतिमुक्तकैः नेमिवृक्षैः  
+। भूषितां शोभिताम् अत एव प्रमदामिव स्थितां सर्वतः चतुर्दिक्प्रदेशे ऽपि  
+॥ ३।७५।१७,१८ ॥
+
+कोयष्टिकैः टिट्टिभाख्यैः पक्षिविशेषैः । अर्जुनकैः पक्षिविशेषैः ।  
+शतपत्त्रैः दार्वाघाटैः । कीरकैः शुकैः । अव्यग्रौ सुसमाहितौ  
+व्याकुलत्वरहितौ प्रत्युत सावधानौ चेत्यर्थः । राघवौ  
+अरविन्दोत्पलवतीमित्यादिविशेषिताम् तिलकादिभिर्वृक्षैर्भूषिताम् अत एव  
+प्रमदामिव स्थितां पम्पां सर्वतः समीक्षमाणौ ततः पुष्पाढ्यं सर्वतो  
+विपुलद्रुमं कोयष्टिकादिभिर्विहगैर्नादितम् अन्यैः शकुनैश्च युतं सरसः  
+पम्पायाः सम्बन्धि तद्वनं च पश्यन्तावेव सन्तौ अव्यग्रौ सुसमाहितौ च सन्तौ  
+तद्वनं जग्मतुरिति सम्बन्धः । अतो न वनशब्दद्वयदोषः ॥ ३।७५।१९,२० ॥
+
+अथ पम्पाप्राप्तिमाह स राम इति । परमं ह्रदं पम्पाख्यं सरः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कोयष्टिकादयः पक्षिविशेषाः ॥ ३।७५।१९,२० ॥
+
+\[तिलकादिभिः काशते प्रकाशते इति तथोक्ता ॥ \]
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तिलकैरिति । तिलकादिभिः अन्यश्च वृक्षैः शोभितां प्रमदामिव तां पम्पाम्  
+आसाद्य महामनाः अपि रामः विषसाद सीतावियोगेन विषादं प्राप ।  
+अर्धषट्कमेकान्वयि
+
+अस्या इति । पूर्वोक्तः कबन्धेन पूर्वं वर्णितः धातुमण्डितः अनेकधातुभिः  
+शोभितः ऋष्यमूक इति ख्यातः अस्याः पम्पायास्तीरे यो ऽयं पर्वतः तं पर्वतम्  
+ऋक्षरजोनाम्नः महात्मनः तस्य पुत्रः सुग्रीव इति विश्रुतः महीवीर्यः  
+हरिर्वानरः अध्यास्ते तत्र वसतीत्यर्थः, तं वानरेन्द्रं सुग्रीवं नरर्षभ हे  
+लक्ष्मण त्वमभिगच्छ इति, सीतां विना मया जीवितुं कथं शक्यम् इति च वाक्यम्  
+सत्यविक्रमो रामः लक्ष्मणं पुनरुवाच । अर्धसप्तकमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1164,6 +1631,18 @@ trees is there on the bank of Pampa Lake. [3-75-25b, 26a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The mountain Rishyamúka bright 
+With flowery trees that crown each height.
+
+Sprung from the chief who, famed of yore, 
+The name of Rikshnrajas bore,
+
+Sugríva, chieftain strong and dread, 
+Dwells on that mountain's towering head.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1209,6 +1688,11 @@ he is renowned, and he presides over that mountain. [3-75-26b, 27b]
 
 —renowned as Ṛṣyamūka (_ṛṣyamūka iti khyātaḥ_), with its wondrously flowering trees (_citra-puṣpita-pādapaḥ_); the monkey who is the son of that great-souled one named Ṛkṣarajas (_harir ṛkṣarajo-nāmnaḥ putras tasya mahātmanaḥ_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्या इति । पूर्वोक्तः कबन्धेनेति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1219,6 +1703,15 @@ he is renowned, and he presides over that mountain. [3-75-26b, 27b]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Go to him, best of men, and seek 
+That prince of Vánars on the peak,
+
+I cannot longer brook my pain, 
+Or, Sítá lost, my life retain.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1280,6 +1773,22 @@ alone ancient copies.
 
 **28:** Thus he of unfailing valour (_satya-vikramaḥ_) spoke again to Lakṣmaṇa (_uvāca punar vākyaṃ lakṣmaṇam_): “How is it possible for me to live without Sītā (_kathaṃ mayā vinā sītāṃ śakyaṃ jīvitum_), O Lakṣmaṇa?”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हरेर्वानरस्य । तस्य प्रसिद्धस्य । तमृष्यमूकम् ।
+
+सुग्रीवमिति । आभिगच्छेत्यनन्तरमित्युक्त्वेति शेषः । इति वक्ष्यमाणप्रकारेण सुग्रीवमभिगच्छेत्युक्त्वा लक्ष्मणं पुनरित्युवाचेत्यन्वयः ।
+
+राज्यभ्रष्टेन अत एव दीनेन सर्वदैन्यपरिहारार्थ तस्यां सीतायाम् आसक्तचेतसा मया, सीतां विना कथं जीवितुं शक्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुग्रीवमिति । अभिगच्छेत्यनन्तरमित्युक्त्वेति शेषः । इति  
+वक्ष्यमाणप्रकारेण सुग्रीवमभिगच्छेत्युक्त्वा लक्ष्मणं  
+पुनरित्युवाचेत्यन्वयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1291,6 +1800,27 @@ alone ancient copies.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus by the pangs of love distressed, 
+His thoughts on Sítá bent,
+
+His faithful brother he addressed, 
+And cried in wild lament.
+
+He reached the lovely ground that lay 
+On Pampá's wooded side,
+
+And told in anguish and dismay, 
+The grief he could not hide.
+
+With listless footsteps faint and slow 
+His way the chief pursued,
+
+Till Pampá with her glorious show 
+Of flowering woods he viewed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1346,6 +1876,35 @@ that sentence in that way to Lakshmana neared that superb and heart delighting l
 
 Having spoken these words to Lakṣmaṇa, afflicted by the god of love (_madanābhipīḍitaḥ_) and with his mind fixed on none other [than Sītā] (_ananya-cetanaḥ_), he entered the delightful lotus-lake Pampā (_viveśa pampāṃ nalinī-manoramām_), giving voice to that overwhelming grief (_tam uttamaṃ śokam udīrayāṇaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अनन्यचेतसं स्ववाक्यश्रवणे सावधानम् । विवेश पम्पां नलिनीं मनोहरामिति । शोकविषादयन्त्रितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनन्यचेतसं स्ववाक्यश्रवणे सावधानम् । विवेश स्नानायेति शेषः । नलिनीं  
+सरसीम् । शोकः, दुःखम्, विषादः तत्कृतः कार्यकरणापाटवरूपशरीरावसादः ताभ्यां  
+यन्त्रितः नियमितः, तत्परवश इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उपसंहरति इतीति । अनन्यचेतनः नास्त्यन्यत्र सीतायाश्चेतनं चित्तं यस्य सः । नलिनीभिर्मनोरमां पम्पां मतङ्गसरसप्रदेशवर्तिनीं विवेश
+
+ततो महदिति । दूरतः सङ्क्रम्यत इति दूरसंक्रमम्, दूरतोगम्यमानमित्यर्थः । वर्त्म मार्गं गत्वा वनं प्रविलोकयन् पम्पां ददर्शेत्यन्वयः
+
+इति श्रीपरमहंसपरिव्राजकाचार्यश्रीनारायणतीर्थशिष्यश्रीमहेश्वरतीर्थविरचितायां श्रीरामायणत्त्वदीपिकाखायायमारण्यकाण्डव्याख्यायां पञ्चसप्ततितमः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । मदनाभिपीडितः सीताविरहजनि तदैन्याक्रान्तः अनन्यचेतनः न अन्यस्मिन्  
+सीतातिरिक्तवस्तुनि चेतनं चित्तं यस्य सः रघूत्तमः स रामः इत्येव  
+लक्ष्मणमुक्त्वा शोकविषादयन्त्रितः तिरोहितशोकविषादः सन् नलिनीं सरसीं  
+पम्पां विवेश
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1357,6 +1916,15 @@ Having spoken these words to Lakṣmaṇa, afflicted by the god of love (_madan�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Through shades were every bird was found 
+The prince with Lakshman passed,
+
+And Pampá with her groves around 
+Burst on his eyes, at last.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1404,6 +1972,61 @@ and then Rama along with Lakshmana on entering the area of that lake, has seen t
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Proceeding step by step as he gazed upon the forest (_krameṇa gatvā pravilokayan vanam_), Rāma together with Lakṣmaṇa beheld Pampā with its fair-seeming woods (_śubha-darśa-kānanām_), thronged with many birds of diverse kinds (_aneka-nānā-vidha-pakṣi-saṃkulām_), and entered [its precincts] (_viveśa_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+समीपतः पम्पादर्शनमाह-स ददर्शेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीमद्रामायणे आदिकाव्ये श्रीमद्वाल्मीकीये  
+चतुर्विंशत्सहस्रिकायां संहितायां श्रीमदारण्यकाण्डे पञ्चसप्ततितमः सर्गः  
+॥ ७५ ॥ ॥ श्रीरामचन्द्रार्पणमस्तु ॥ ॥ इत्यरण्यकाण्डम् ॥
+
+सर्गार्थं सङ्गृह्णाति तत इति । सुदूरं सङ्क्रमः गमनं यस्य तथा दूरादागत  
+इत्यर्थः । प्रतिकूलधन्वनं पथिकजनप्रतिकूलभूतमरुकान्तारम्,  
+कबन्धवनमित्यर्थः । क्रमेण अनेकविघ्ननिवृत्तिपूर्वकं गत्वा शुभः शोभनः  
+दर्शः दर्शनं यस्य तादृशं काननं यस्यास्ताम् । अनेके नानाजातीयाः बहवो वा  
+नानाविधाः नानासंस्थानाः पक्षिणः शुकशारिकाकोकिलप्रभृतयः तेषां जालकानि  
+समूहाः यस्यां ताम् । यद्वा अनेकानि नानाविधपक्षिजालकानि यस्यां ताम्,  
+काननद्वारा पक्षिजालवत्त्वम्, तादृशीं पम्पां ददर्श । अस्मिन्सर्गे  
+त्रिंशच्छ्लोकाः । न्यूनातिरेकसद्भावस्तु कोशेषु बहुधा दृश्यते
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे रत्नमेखलाख्याने  
+आरण्यकाण्डव्याख्याने पञ्चसप्ततितमः सर्गः ॥ ७५ ॥
+
+इत्थं कौशिकदिव्यवंशकलशीवाराशिराकाशशी
+
+पादाम्भोजमरन्दभोगरसिकः श्रीमच्छठारेर्गुरोः ।
+
+आलोक्याखिलदेशिकोत्तमकृतव्याख्यानशैलीश्चिरं
+
+व्याचख्यौ तदरण्यकाण्डमखिलं गोविन्दराजाभिधः ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्रमेणेति । वनं पम्पातीरवर्तिकाननं प्रविलोकयन् सन् क्रमेण गत्वा शुभो  
+दर्शो दर्शनं येषां तानि काननानि यस्याः ताम्  
+अनेकैर्बहुभिर्नानाविधैरनेकप्रकारकैः पक्षिभिः संकुलां व्याप्तां पम्पां  
+लक्ष्मणेन सह रामः ददर्श विवेश च चतुर्दिक्ष्विति शेषः
+
+नमामः श्रीरामं परममभिरामं सुमनसां
+
+समाप्ता संसेव्यं गुरुमपि हनूमन्तमभयम् ।
+
+त्रिवेणीं वाल्मीकिं सुखदमनिशं यत्सुकृपया
+
+सुगारण्यव्याख्या परमपुरुषार्थैकहृदया ॥ १ ॥
+
+आरण्यकाण्डव्याख्यानं रामायणाशिरोमणिः ।
+
+विदध्यात्परमां प्रीतिं श्रीरामे परतः परे ॥ २ ॥
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावारण्यकाण्डे  
+पञ्चसप्ततितमः सर्गः
 </details>
 </details>
 

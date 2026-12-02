@@ -81,6 +81,11 @@ Consecrated as king (_abhiṣiktas tu_) along with his two brothers (_bhrātṛb
 
 He gave his rākṣasa sister (_svasāraṃ ... rākṣasīm_), Śūrpaṇakhā by name (_śūrpaṇakhāṃ nāma_), to the Kālakeya lord of Dānavas (_kālakeyāya dānavendrāya_) known by the name Vidyujjihva (_vidyujjihvāya nāmataḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कालकेयाय कालकपुत्राय ॥ २-७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -220,6 +225,11 @@ _________________
 
 **9:** “Taking my daughter from that city (_tasmāt purād duhitaraṃ gṛhītvā_), I have come into this forest (_vanam āgataḥ_). This is my own daughter, O King (_iyaṃ mamātmajā rājan_), nurtured within her womb (_tasyāḥ kukṣau vivardhitā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वर्षं चतुर्दशमिति । चतुर्दशसंख्याविशिष्टं वर्षं च गतमित्यर्थः हेममयं पुरं हेमपुरं । मायया विचित्रनिर्माणशक्त्या ॥ ८-९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -286,6 +296,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For a maiden ever keeps two families suspended in uncertainty (_kanyā hi dve kule nityaṃ saṃśaye sthāpya tiṣṭhati_). Two sons as well (_putra-dvayam_) were born to me from this very wife (_mamāpy asyāṃ bhāryāyāṃ sambabhūva ha_):
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्याः कुक्षौ । हेमाया गर्भ इत्यर्थः । अस्या भर्तारं मार्गितुं अनया प्राप्तोस्मि ॥ १०-११ ॥
 </details>
 </details>
 
@@ -410,6 +425,18 @@ _____________
 
 Construing the closing three-line stanza as a single sentence (सार्धश्लोक एकान्वयी, **Śivasahāya**), Agastya closes Sarga 12 with an unforgettable simile: tended by noble ladies in Rāvaṇa’s inner palace and delighting his parents, the young Meghanāda grew up ‘like a fire concealed beneath firewood’ (_channaḥ kāṣṭhair ivānalaḥ_). The image works on two levels: outwardly, the tender child is sheltered and nourished by the palace women just as kindling shields a flame; prophetically, it warns of the latent, all-consuming blaze of martial power that will soon burst forth to conquer Indra himself.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रामेति संबुद्धिः ।
+
+मायावी तन्नामकः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मायावीति । मायावी च बालिना पलायितोत्रैव प्रविष्टो नाशित इति ज्ञेयम् ॥ १२-१६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -487,6 +514,11 @@ _________________
 
 **15:** Addressed thus by the lord of rākṣasas, O Rāma (_evam uktas tadā rāma rākṣasendreṇa_), that Dānava Maya, recognizing him as the son of a great sage (_maharṣes tanayaṃ jñātvā_), was filled with delight (_harṣam upāgataḥ_), and right then was well pleased to bestow his daughter upon him (_dātuṃ duhitaraṃ tasmai rocayām āsa_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पौलस्त्यतनय इत्युक्तमेवार्थं स्पष्टमाह—मुनेरिति । यो मुनिर्विश्रवा ब्रह्मणस्तृतीयापत्यं तस्य भगवतो विश्रवसोऽहं तनय इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -519,6 +551,21 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon Maya, foremost of Daityas (_daityendraḥ_), placing her hand into his hand (_kareṇa tu karaṃ tasyā grāhayitvā_), smiled cheerfully (_prahasan_) and addressed these words to the lord of rākṣasas:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+‘पुरंदरस्येव तदामरावतीम्’ इति पाठोऽयुक्तश्छन्दोभङ्गाभावाय ।  
+५० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्ड एकादशः सर्गः ।  
+११ ॥ अथेन्द्रजिदुत्पत्तिः—राक्षसेन्द्र इति ।  
+७ ॥ गताः । देवलोकमिति शेषः । ततस्त्रयोदश समा वर्षाणि गता गतानि । चतुर्दशं च तद्विरहितस्य गतमित्यनुकर्षः । हेममयं सुवर्णप्रचुरम् ।  
+८ ॥ मायया विचित्रनिर्माणशक्त्या निर्मितम् ।  
+९ ॥ तस्याः कुक्षौ । हेमाया गर्भे इत्यर्थः ।  
+१० ॥ मार्गितुं प्राप्तोऽस्मि । मानकाङ्क्षिणामभिमानेच्छूनां दुःखमभिमाननिवर्तकत्वात् ।  
+११ ॥ अस्यां हेमायाम् ।  
+१५ ॥ तं महर्षेस्तनयं ज्ञात्वा दुहितरं तस्मै दातुं रोचयामास । तत्र वै महाकुलप्रसूतत्वज्ञानकाले ।  
+१७ ॥ धृता धृतगर्भा । प्रसूतेत्यर्थः ।  
+१९ ॥ तपोधनाज्जातशापाभिज्ञः । दारुणप्रकृतिर्भविष्यतीति
 </details>
 </details>
 
@@ -581,6 +628,11 @@ Thereupon Maya, foremost of Daityas (_daityendraḥ_), placing her hand into his
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “So be it!” (_bāḍham ity eva_), O Rāma, Daśagrīva replied to him (_daśagrīvo ’bhyabhāṣata_); and kindling the sacred fire right there (_prajvālya tatra caivāgnim_), he duly performed the wedding rite of taking her hand (_akarot pāṇi-saṅgraham_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धृतागर्भप्रसूतेत्यर्थः ॥ १७-१८ ॥
 </details>
 </details>
 
@@ -651,6 +703,11 @@ For Maya, O Rāma, was indeed aware (_sa hi ... mayo rāma ... abhijñaḥ_) of 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 He also bestowed upon him (_tasya ... pradadau_) an unfailing, exceedingly wondrous spear (_amoghāṃ ... śaktiṃ ... paramādbhutām_), won through supreme austerity (_pareṇa tapasā labdhām_)—the very weapon with which Rāvaṇa struck down Lakṣmaṇa (_jaghnivāṃl lakṣmaṇaṃ yayā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शापाभिज्ञ इति । दारुणप्रकृतिर्भविष्यतीति श्रुतशापवृत्तान्त इति भावः । पुलस्त्यशापश्चेत्केवलं कुलमेव बह्वमन्यतेत्यर्थः ॥ १९-२३ ॥
 </details>
 </details>
 
@@ -823,6 +880,11 @@ Completing the etymology of Saramā’s name, Agastya relates how Mandodarī bor
 **25:** Out of maternal tenderness (_snehena_), that infant girl’s mother cried out these distressed words (_ākranditaṃ vacaḥ_): “O lake, do not swell!” (_saro mā vardhayasveti_)—and from that utterance she became known as Saramā (_tataḥ sā saramā ’bhavat_).
 
 **26:** Thus wedded (_evaṃ te kṛtadārā vai_), those rākṣasas sported joyfully there (_remire tatra rākṣasāḥ_), each delighting with his own wife (_svāṃ svāṃ bhāryām upāgamya_), like Gandharvas in Indra’s Nandana grove (_gandharvā iva nandane_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सरमाशब्द निर्वक्ति—तीरेत्यादि । सरो मा वर्धयस्वेत्युक्त्या सरमेति नामासीत् । पृषोदरादित्वात्साधुः ॥ २४-३० ॥
 </details>
 </details>
 

@@ -85,6 +85,11 @@ his hand, felt rejoiced and hastened away.
 
 Having spoken thus to the son of Sumitrā [Lakṣmaṇa], Vibhīṣaṇa, filled with joy (_jāta-harṣaḥ_), took him along as he held his bow in hand (_dhanuṣ-pāṇim_) and set out in haste.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेन्द्रजिद्विभीषणसंवादः – एवमुक्त्वेत्यादि ॥ धनुष्पाणिनमिति नकारान्तत्वमार्षम् ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -137,6 +142,16 @@ showed to Lakshmana, the place where Indrajit was going to pour oblations into t
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having gone no great distance (_avidūram_) from there and entered the great grove [of Nikumbhilā], Vibhīṣaṇa pointed out that sacrificial ground (_tat karma_) to Lakṣmaṇa.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अविदूरमल्पमार्गं गत्वा महद्वनं निकुम्भिलावनं प्रविश्य तत्रत्यं तत्कर्म होमकर्मस्थानम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अविदूरमिति ॥ तत्कर्म होमकर्मस्थानम् ॥ २–३ ॥
 </details>
 </details>
 
@@ -234,6 +249,16 @@ to the battle afterwards."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “After offering here the oblation to the elemental spirits (_upahāraṃ bhūtānām_), the mighty son of Rāvaṇa thereafter advances into battle (_saṃgrāmam abhivartate_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भूतानां रजस्तमःप्रधानभूतगणानामुपहारमुपहृत्य दत्त्वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपहारं बलिं । उपहृत्य कृत्वा । ओदनपाकं पचतीतिवत् । ततः तस्माद्देशात् ॥ ४-५ ॥
 </details>
 </details>
 
@@ -336,6 +361,18 @@ releasing your blazing arrows, even while he has not reached the banyan tree."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Before he enters that banyan tree (_tam apraviṣṭaṃ nyagrodham_), shatter that mighty son of Rāvaṇa with blazing arrows (_śarair dīptaiḥ_), together with his chariot, horses, and charioteer (_sa-rathaṃ sāśva-sārathim_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न्यग्रोधमप्रविष्टं बहिर्युद्धाय निर्गतं पुनस्तत्राप्रविष्टमेव जहि । तथैव तस्य वरदानादिति भावः ।
+
+तत्र न्यग्रोधद्वारे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अप्रविष्टन्यग्रोधं रावणात्मजं विध्वंसय । पुनः प्रवेशात्पूर्वमेव विध्वंसयेत्यर्थः ॥ ६-८ ॥
 </details>
 </details>
 
@@ -441,6 +478,11 @@ distinguished by his ensign, appeared in a fire-coloured chariot.
 
 Then that mighty son of Rāvaṇa, Indrajit, came into view (_pratyadṛśyata_) in his fire-colored chariot (_rathenāgni-varṇena_), clad in armor, bearing a sword, and displaying his banner (_kavacī khaḍgī sa-dhvajaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रत्यदृश्यत । लक्ष्मणधनुःशब्दं श्रुत्वा तत्र प्रतिनिवृत्त इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -488,6 +530,25 @@ in a right manner."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Possessed of great energy, [Lakṣmaṇa] spoke to that unconquered descendant of Pulastya (_paulastyam aparājitam_): “I challenge you in battle (_samāhvaye tvāṃ samare_); grant me a fair fight (_samyag yuddhaṃ prayaccha me_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महातेजा
+
+नाम् ।  
+२६ ॥ इन्द्रजितं वहन्प्रापयन् । यत्र मारुतिस्तेन तत्प्राप्तिमार्गेण ययौ ।  
+३० ॥ यदि द्वन्द्वम् । ददासीति शेषः । तर्हि बाहुभ्यां युध्यस्व ।  
+३१ ॥ हनूमन्तं जिघांसन्तं तद्वधे सर्वात्मना संनद्धम् ।  
+३२ ॥ यो वासवजेता यस्य दर्शनं तवापेक्षितं स एष रथमास्थाय हनुमन्तं जिघांसति ।  
+३३ ॥ तमिमं रावणिं दृष्टमप्रतिमसंस्थानैरनुपमस्वरूपैः शरैर्जहि ।  
+३५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे षडशीतितमः सर्गः ।  
+८६ ॥ एवमिति । जातहर्षो यागासमाप्त्या ब्रह्मवचनादवश्यं मरिष्यतीति संतुष्टो धनुष्पाणिं तं लक्ष्मणमादाय जगाम । इन्द्रजित्सम्मुखे इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महातेजा इति लक्ष्मणो विशेष्यः । सम्यग्युद्धं अमायायुद्धम् ॥ ९ ॥
 </details>
 </details>
 
@@ -538,6 +599,11 @@ seeing Vibhishana there, spoke the following harsh words to him:
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Addressed thus, the high-spirited (_manasvī_) and mighty-splendored son of Rāvaṇa, catching sight of Vibhīṣaṇa there, spoke harsh words (_paruṣaṃ vākyam_):
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मनस्वी दृढमनस्कः ॥ १० ॥
 </details>
 </details>
 
@@ -591,6 +657,16 @@ and a paternal uncle to me. How can you be hostile to a son?
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “You were born and raised right here (_iha tvaṃ jāta-saṃvṛddhaḥ_), and you are the own brother of my father (_sākṣād bhrātā pitur mama_)! How, O _rākṣasa_, being my paternal uncle (_pitṛvyaḥ_), do you plot malice against your brother&#x27;s son (_kathaṃ druhyasi putrasya_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इह राक्षसीयास्मत्कुले । जातः संवृद्धश्चेति स्नातानुक्षिप्तवत्समासः । पुत्रस्य पुत्राय ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इह लङ्कायां । जातसंवृद्धः । पूर्वकाल – इत्यादिना पूर्वकालार्थवाचिनो जातशब्दस्य उत्तरकालार्थवाचिना संवृद्धशब्देन सह समासः । पुत्रस्य पुत्राय । क्रुधद्रुह — इत्यादिना चतुर्थीनियमात् । राक्षसेत्यनेन साजात्यमपि न दृष्ट वानसीति व्यज्यते ॥ ११ ॥
 </details>
 </details>
 
@@ -648,6 +724,16 @@ you, nor friendliness, nor pride of birth, nor a brotherly feeling nor a right c
 
 “Neither kinship (_jñātitvam_), nor friendship (_sauhārdam_), nor birth (_jātiḥ_) is an authority (_pramāṇam_) for you, O evil-minded one—nor brotherhood of the same womb (_saudaryam_), nor righteousness (_dharmaḥ_), O defiler of _dharma_ (_dharma-dūṣaṇa_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न जातिर्न जात्यभिमानः । प्रमाणं कर्तव्याकर्तव्यमर्यादाकारणम् । सौदर्यं सोदरत्वम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रमाणं मर्यादानियामकम् ॥ १२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -703,6 +789,11 @@ in that having abandoned your onw kind, you have entered into the service of our
 
 “You are to be pitied (_śocyas tvam asi_), O crooked-minded one, and censured by the virtuous (_nindanīyaś ca sādhubhiḥ_), since you have abandoned your own kinsmen (_sva-janam utsṛjya_) and entered into servitude to strangers (_para-bhṛtyatvam āgataḥ_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शोच्यत्वादौ हेतुमाह – यस्त्वमिति ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -750,6 +841,16 @@ living together with one's own kindred and where is taking refuge with low kind 
 
 “With your feeble intellect (_śithilayā buddhyā_), you do not perceive this vast difference (_mahad antaram_): what comparison is there between dwelling with one&#x27;s own people (_sva-jana-saṃvāsaḥ_) and, O base one, depending upon outsiders (_parāśrayaḥ_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शिथिलया कार्याकार्यविवेकासमर्थया बुद्ध्या । एतन्महदन्तरं स्वजनत्यागपरजनाश्रयणजनितदोषतारतम्यं न वेत्सि । तदेव दार्थ्याय पुनराह - क चेति । स्वजनसंवासः । तत्साध्यश्रेयःप्राप्तिरित्यर्थः । जन्मकर्मादिना यः परस्तदाश्रयं प्राप्य नीचो नीचपराश्रयः । मयूरव्यंसकादित्वात्समासः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शिथिलया कोमलया, तुच्छया वा । अन्तरं तारतम्यम् ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -795,6 +896,16 @@ though bereft of merit is preferable. An enemy is, indeed, ever an enemy."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Even if a stranger be endowed with virtues (_guṇavān vā para-janaḥ_) and one&#x27;s kinsman be devoid of virtues (_sva-jano nirguṇo &#x27;pi vā_), a virtue-less kinsman is still superior (_śreyān_); he who is an outsider remains forever an outsider (_yaḥ paraḥ para eva saḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सत्यमेवं यदि परो नीचः स्यात्तत्राह - गुणवान्वेति । यः परः पर एव स इति । स्वकुलप्रयुक्तव्यवहारे प्राप्ते परोऽनन्तर्भूत एव भवतीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ननु परस्य नीचत्वाभावान्न भवदुक्तदोष इत्यत्राह – गुणवानिति ॥ १५ ॥
 </details>
 </details>
 
@@ -901,6 +1012,16 @@ exhibited by you (in bringing Lakshmana here) could be possible only by you, our
 
 “And such pitilessness (_niranukrośatā_) as this of yours, O night-stalker—and such harshness (_pauruṣam_)—could be perpetrated only by you, a kinsman (_sva-janena tvayā śakyam_), O younger brother of Rāvaṇa!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इयं निरनुक्रोशता होमविघातपूर्वं लक्ष्मणस्य न्यग्रोधप्रवेशकरणेन मद्वधविषया निर्दयता यादृश्यतिघोरा ते तवास्ति तद्विषयं पौरुषं पुरुषयत्नः स्वजनेनैकेन त्वयैव कर्तुं शक्यम्, नान्येन केनापि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इयं होमविघातपूर्वकं लक्ष्मणस्य न्यग्रोधप्रवेशकरणरूपा । निरनुक्रोशता निर्दयता, यादृशी यथा घोरा तादृशं परुषं निर्दयत्वं । स्वजनेन बन्धुभूतेन त्वयैव कर्तुं शक्यं नान्येनेत्यर्थः । यद्वा स्वजने विषये त्वया न शक्यं न कर्तव्यं । अनुचितं कृतमिति भावः ॥ १९–२० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -946,6 +1067,11 @@ do you speak perversely, as though you are not aware of my nature."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Addressed thus by his brother&#x27;s son (_bhrātṛ-putreṇa_), Vibhīṣaṇa replied: “Why do you boast so railingly (_kiṃ rākṣasa vikatthase_), O _rākṣasa_, as though ignorant of my character (_ajānann iva mac-chīlam_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मच्छीलं मत्स्वभावं जानन्नप्यजानन्निव किं विकत्थसे ।
 </details>
 </details>
 
@@ -1013,6 +1139,18 @@ which is prime virtue of human beings and it is not demoniacal."
 
 “O wicked son of the _rākṣasa_ king (_rākṣasendra-sutāsādho_), abandon your harsh speech out of respect for your elder (_pāruṣyaṃ tyaja gauravāt_)! Even though I was born in the lineage of _rākṣasas_ of cruel deeds (_rakṣasāṃ krūra-karmaṇām_), my character is non-demonic (_tan me śīlam arākṣasam_), which is the foremost virtue among men (_guṇo yaḥ prathamo nṝṇām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतोऽसाधो, गौरवात्पितृव्यत्वगौरवमाश्रित्य मद्विषयं पारुष्यं त्यज । यद्वा शूरोऽहमिति गौरवाद्धेतोर्यत्पारुष्यं तत्त्यज । अथ त्वं जातसंवृद्ध इत्यस्योत्तरमाह-कुल इति । प्रथमो गुणः सत्त्वम् । अराक्षसं रजस्तमःप्रकृतिरक्षःकुलदुर्लभम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गौरवात् । गुरोर्भावो गौरवं । पितृव्यत्वादित्यर्थः ॥ २१ ॥
+
+रक्षसां कुले यद्यप्यहं जातः । तत् तथापि । मे शीलं अराक्षसं अक्रूरं । अयं मे शीलाख्यो गुणः नृणां सत्पुरुषाणां । प्रथमः मुख्यः ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1065,6 +1203,16 @@ be driven away by his brother, even if the former's nature is different?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “I take no delight in cruelty (_na rame dāruṇenāham_), nor indeed do I delight in unrighteousness (_nādharmeṇa vai rame_). And how can a brother, even if of differing disposition (_viṣama-śīlo &#x27;pi_), be cast out by his own brother (_bhrātrā ... kathaṃ bhrātā nirasyate_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं च स्वजनत्यागदोषस्तव पितुरेवेत्याह- भ्रात्रेति । विषमशीलोऽपि भ्राता कथं निरस्यते, एवमस्ति वा लोके वदेति शेषः । ऽभ्रात्रा विषमशीलेनऽ इति पाठे दारुणकर्मा धर्मरतिरहम् । अन्यथा विषमशीलेन रावणाद्विलक्षणशीलेन भ्रात्रा कथं भ्राता रावणो निरस्यत इत्यर्थं च तीर्थ आह ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तन्मे शीलमराक्षसमित्युक्तमेव दर्शयति न रम इति ॥ दारुणेन कर्मणा न रमे । अधर्मेण परपीडाकरेण च कर्मणा न रमे । न केवलं मय्येव दोषः रावणेपीत्याह – भ्रात्रेति । निरस्यते । त्वां तु धिक्कुलपांसनं इति वचनेनेत्यर्थः ॥ २३ ॥
 </details>
 </details>
 
@@ -1175,6 +1323,20 @@ flames."
 
 “The wise declare that a wicked-souled man bent on seizing others&#x27; wealth (_para-sva-haraṇe yuktam_) and violating others&#x27; wives (_para-dārābhimarśakam_) must be abandoned like a house on fire (_veśma prajvalitaṃ yathā_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु दुःशीलस्त्यज्यत एवेति चेद्भवतु, सुशीलस्य मम त्यागोऽनुचित एवेत्याशयेनाह - धर्मादिति ।
+
+मया तु तस्य त्यागो न्याय्य एवेत्याह - परस्वेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इन्द्रजिदुक्तस्वदोषपरिहाराय परित्यागहेतून् रावणदोषानाह– धर्मादित्यादिना ॥ २४ ॥
+
+हिंसा च परस्वहरणं च ते हिंसापरस्वहरणे हिंसादिरूपं दुराचाररूपं कर्म त्याज्यमाहुः । तद्युक्तस्त्याज्य इत्यर्थः ॥ २५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1226,6 +1388,16 @@ another's wife and excessive distrust with one's friends."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Seizing the wealth of others, violating the wives of others, and harbouring excessive suspicion toward well-wishers (_suhṛdām atiśaṅkā ca_)—these three faults bring utter ruin (_trayo doṣāḥ kṣayāvahāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वकुलनाशनं कृतं त्वयेत्यस्योत्तरमाह - परस्वानामिति । सुहृदामतिशङ्कच्लुस्तेरनिष्टत्वशङ्का । एवं च भवदीयाधर्म एव भवन्नाशकः, न त्वहमिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुहृदामतिशङ्का सुहृत्स्वविश्वासः ॥ २६ ॥
 </details>
 </details>
 
@@ -1306,6 +1478,11 @@ mountains."
 
 **25:** —these faults of my brother, destructive of life and sovereignty (_jīvitaiśvarya-nāśanāḥ_), have eclipsed his virtues (_guṇān pracchādayām āsuḥ_) just as rain-clouds obscure the mountains (_parvatān iva toyadāḥ_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दोषवत्तया यदि त्याज्यत्वं, तर्ह्यभिजनविद्यादिगुणवत्तया किमिति न ग्राह्यत्वमित्यत आह – महर्षीणामिति सार्धश्लोकद्वयमेकान्वयं अभिमानः गर्वः । वैरित्वं बद्धवैरत्वं । प्रतिकूलता परश्रेयोद्वेषित्वं । तथा चाभि जनविद्यादिगुणवत्त्वेपि परस्त्रीहरणादिदोषदूषिततया विषसंपृक्तमधुवन्न ग्राह्योयमिति भावः ॥ २७-२८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1352,6 +1529,11 @@ me. Neither will this City of Lanka will exist any longer nor you nor your fathe
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Because of these very faults, your father, my brother, was forsaken by me (_parityakto mayā bhrātā_). Neither this city of Laṅkā, nor you, nor your father shall exist any longer (_neyam asti purī laṅkā na ca tvaṃ na ca te pitā_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नेयमस्तीत्यादि । उत्तरक्षणे अवश्यं न शिष्यतीत्यर्थः ॥ २९-३१ ॥
 </details>
 </details>
 
@@ -1523,6 +1705,11 @@ abode of Yama, the god of Death."
 
 “Having assailed Kakutstha&#x27;s descendant (_dharṣayitvā ca kākutstham_), it is impossible for you to live! Fight in battle with Lakṣmaṇa, that lord of men; slain (_hatas tvam_), you shall accomplish the purpose of the gods in the abode of Yama (_devatā-kāryaṃ kariṣyasi yama-kṣayam_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+देवताकार्यं यमदूतरूपदेवताकार्यं । नरकयातनानुभवं वा ॥ ३२-३३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1590,6 +1777,12 @@ today."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Display your upraised might (_nidarśayasvātma-balaṃ samudyatam_) and expend all your weapons and shafts (_sarvāyudha-sāyaka-vyayam_)! For having once come within range of Lakṣmaṇa&#x27;s arrows (_lakṣmaṇasyāitya hi bāṇa-gocaram_), you shall not depart alive today with your host (_na ... tvam adya jīvan sa-balo gamiṣyasi_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लक्ष्मणः ।  
+१५ ॥ किं च परपक्षाश्रितस्यान्ते नाश एवेत्याह - य इति ।
 </details>
 </details>
 

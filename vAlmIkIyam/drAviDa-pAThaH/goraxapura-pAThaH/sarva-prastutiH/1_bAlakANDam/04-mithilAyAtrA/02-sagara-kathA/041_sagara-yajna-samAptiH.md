@@ -44,6 +44,23 @@ Realizing that his sixty thousand sons have been gone long, King Sagara dispatch
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Seeing the delay on the part of his sons, King Sagara, O son of Raghu, addressed his grandson, flaming in his native energy, saying,
+</details>
+
+<details><summary>Griffith</summary>
+
+Then to the prince his grandson, bright 
+With his own fame's unborrowed light,
+
+King Sagar thus began to say, 
+Marvelling at his sons' delay:
+
+'Thou art a warrior skilled and bold, 
+Match for the mighty men of old.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पुत्रांश्चिरगतान् ज्ञात्वा सगरो रघुनन्दन ।  
@@ -92,6 +109,23 @@ Realizing that his sixty thousand sons have been gone long, King Sagara dispatch
 
 **Rāma Varmā (_Tilaka_)** and **Govindarāja (_Bhūṣaṇa_)** gloss _naptāram_ as grandson (_pautram_), namely Aṃśumān, son of the banished Asamañja, while _ciragatān_ denotes his uncles who departed long ago and have not returned (_apratyāgacchata iti śeṣaḥ_). On _pitṝṇāṃ gatim anviccha_, **Tilaka** explains _gatim_ as their state or tidings (_vṛttāntam_), whereas **Govindarāja** takes it as their path (_mārgam_) along with the trail of whoever carried off the horse (_yena cāśvo ’pavāhitaḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पुत्रानिति । नप्तारम् पौत्रम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भस्मराशीकरणान्तरकालिकं वृत्तमाह पुत्रानिति । हे रघुनन्दन चिरगतान्  
+अश्वान्वेपणार्थं बहुकालतो देशान्तरं प्राप्तान् पुत्रान् ज्ञात्वा  
+स्मृत्वां स्वतेजसा दीप्यमानं नप्तारमंशुमन्तं राजा सगरो ऽब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवमश्ववदश्वान्वेषिष्वपि प्रत्यागमनरहितेषु सगरस्य तदुभयान्वेषणप्रवृत्तिः--पुत्रानित्यादि । चिरगतान् ज्ञात्वेति । अप्रत्यायातानिति शेषः । नप्तारंपौत्रम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -101,6 +135,17 @@ Realizing that his sixty thousand sons have been gone long, King Sagara dispatch
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+You are heroic and accomplished and like to your uncles. Do you enquire into the circumstances that have befallen your uncles, as also about the way by which the horse has escaped.
+</details>
+
+<details><summary>Griffith</summary>
+
+Now follow on thine uncles' course 
+And track the robber of the horse.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -146,6 +191,35 @@ _________________
 
 “‘You are heroic (_śūraś ca_), accomplished in learning (_kṛtavidyaś ca_), and equal to your forefathers in splendor (_pūrvais tulyo ’si tejasā_); search out the fate of your paternal uncles (_pitṝṇāṃ gatim anviccha_) and the one by whom the horse was carried away (_yena cāśvo ’pavāhitaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वैः पितृभिः । गतिं वृत्तान्तम् । येन चाश्वोऽपवाहितो देशान्तरं प्रापितस्तद्गतिं चान्विच्छान्वेषय ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शूर इति । पूर्वैः पितृभिः । पितृ़णां कनिष्ठपितृ़णाम् । गतिं मार्गम् ।  
+अन्विच्छ अन्वेषय । अश्वो येनापवाहितस्तस्य च गतिमन्विच्छ
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शूर इति । गतिं मार्गम् । अन्विच्छ अन्वेषय । येन अश्वो ऽपहारितः अपहृतः तस्य च गतिम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शूर इति । तेजसा पूर्वैस्तुल्यः शूरः कृतविधः  
+सम्पादितास्त्रादिक्षास्त्रश्च तवमसि अतो हेतोः पितृ़णां गतिमन्विच्छ  
+अन्वेषणं कुरु येन अश्वो ऽपहारितो ऽपहृतस्तं चान्विच्छ एकश्चकारो  
+हेत्वर्थकः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पूर्वैःपितृभिः । गतिंवृत्तान्तं । येन चाश्वो ऽपवाहितःदेशान्तरं प्रापितः, तद्गतिं च अन्विच्छ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -155,6 +229,17 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And as there are strong and mighty creatures inhabiting the Earth’s interior, with the view of resisting them, do you take your how along with your scimitar.
+</details>
+
+<details><summary>Griffith</summary>
+
+To guard thee take thy sword and bow, 
+for huge and strong are beasts below.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -212,6 +297,30 @@ The living beings in netherworlds of earth are intrepid and they
 
 Both **Tilaka** and **Govindarāja** gloss _antarbhaumāni_ as creatures born inside the earth (_bhūmer antarjātāni sattvāni prāṇinaḥ_), **Govindarāja** adding that they are formed of subterranean waters. **Śiromaṇi** specifies that because these subterranean beings are fierce and huge-bodied (_vadhya-duṣṭa-prāṇinaḥ ... bṛhaccharīrāṇi_), Sagara orders Aṃśumān to arm himself with both sword and bow (_sāsiṃ kārmukam_) to repel them (_pratighātārtham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्तर्भौमानि भूमेरन्तर्जातानि । सत्त्वानि प्राणिनः ।  
+दिलीपे दिलीपाय । तपस्तेपे । पितृगतये गङ्गाया भूलोकावतारणायेति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अन्तरिति । अन्तर्भौमानि भूमेरन्तर्जातानि । सत्त्वानि प्राणिनः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अन्वेषणरीतिमुपदिश्ान्नाह अन्तरिति । अन्तर्भौमानि भूम्यन्तर्वर्तीनि  
+सत्वानि वध्यदुष्टप्राणिनः वीर्यवन्ति अतिवीर्ययुक्तानि महान्ति  
+बृहच्छरीराणि च सन्ति अतस्तेषां सत्त्वानां प्रतिघातार्थं सासिमसिसहितं  
+कार्मुकं धनुस्त्वं गृह्णीष्व
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+भूमेरन्तः यानि भौमानिभूबिलमाश्रितानि सत्त्वानिमहानागप्रमुखानि सन्ति । कार्मुकाविषयासन्नसंहारार्थंसासिमिति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -221,6 +330,11 @@ Both **Tilaka** and **Govindarāja** gloss _antarbhaumāni_ as creatures born in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And honouring those that deserve to be honoured and slaying such as disturb you, do you, having attained your end, come back, becoming the instrument for the completion of my sacrifice.’
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -277,6 +391,23 @@ Both **Tilaka** and **Govindarāja** gloss _antarbhaumāni_ as creatures born in
 
 Unlike his sixty thousand sons who ravaged the underworld indiscriminately, Sagara instructs Aṃśumān to bow to those worthy of veneration (_namaskārārhān_, **Tilaka**; _militābhivādanayogyān_, **Śiromaṇi**) and slay only active obstructors (_vighnakarān_), thereby becoming the completer of his sacrifice (_yajñasya pāragaḥ samāptikaraḥ_, **Govindarāja**). Both **Govindarāja** and **Śiromaṇi** gloss _laghuvikramaḥ_ as swift-striding (_śīghragamanaḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अभिवाद्येति । पारगः समाप्तिकरः । अभिवाद्यान् नमस्कारार्हान् । मम यज्ञस्य पारगः पारप्रापकश्च भवेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभिवाद्येति । अभिवाद्यान् तत्र मिलिताभिवादनयोग्यान् अभिवाद्य प्रणम्य  
+विघ्नकरांश्च हत्वा सिद्धार्थो निष्पादितप्रयोजनः प्राप्ताश्वक इत्यर्थः अत  
+एव मम यज्ञस्य पारगस्त्वं संनिवर्तस्व अश्वं गृहीत्वा गृहमागच्छेत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अभिवाद्यान्अभिवादनमर्हन्तीत्यभिवाद्याः, ऽतदर्हतिऽ इति यत् । सिद्धार्थस्सन्निवर्तस्व । अश्वमेधयज्ञस्य पारगः, अन्तर्भावितणिः, गमेः ऽअन्तात्यन्तऽ इत्यादिना ढः, पारप्रापकश्च भव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -286,6 +417,28 @@ Unlike his sixty thousand sons who ravaged the underworld indiscriminately, Saga
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus duly enjoined by the high-souled Sagara, Aṃśumān endowed with fleet vigour, taking his bow as well as his scimitar, set out.
+
+An commanded by the monarch, he found the underground way that had been carved out by those high-souled ones.
+</details>
+
+<details><summary>Griffith</summary>
+
+There to the reverend reverence pay, 
+And kill the foes who check thy way;
+
+Then turn successful home and see 
+My sacrifice complete through thee.'
+
+Obedient to the high-souled lord 
+Grasped Ans'umán his bow and sword,
+
+Aud hurried forth the way to trace 
+With youth and valour's eager pace.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -324,6 +477,13 @@ When the great-souled king Sagara has thoroughly said in this way,
 
 “Thus duly instructed by the high-souled Sagara (_evam ukto ’ṃśumān samyak sagareṇa mahātmanā_), Aṃśumān, swift of stride (_laghuvikramaḥ_), took up his bow and sword (_dhanur ādāya khaḍgaṃ ca_) and set forth (_jagāma_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । महात्मना सगरेण एवमनेन प्रकारेण सम्यगुक्तः सम्यगुपदिष्टः  
+लघुविक्रमः लघुना कालेन विक्रमो बहुगमनं यस्य सोंशुमान् धनुः खड्गं चादाय  
+गृहीत्वा जगाम
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -341,6 +501,12 @@ Entering the subterranean passage excavated by his uncles, Aṃśumān reverentl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On sped he by the path he found 
+Dug by his uncles underground,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -392,6 +558,42 @@ Motivated by the King Sagara, oh, Rama, the best one among men, Amshuman
 
 Entering the subterranean passage excavated (_khātaṃ kḷptam_, **Govindarāja**) by his uncles, Aṃśumān beholds the eastern directional elephant (Virūpākṣa) revered by celestials and netherworld beings. Following Sagara’s counsel (v. 4, _abhivādyābhivādyān_), he circumambulates the guardian elephant and inquires after his welfare (_nirāmayaṃ kuśalam_, **Tilaka**) before asking about his uncles and the horse-thief.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पैतामहं
+
+पितृभिः खातं भूमेरन्तर्विद्यमानं मार्गं पितृवृत्तान्तपरिज्ञानाय प्रापद्यत प्राप्तः ।  
+निश्चयानधिगमनमभिनयति—कथमिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । खातं क्लृप्तमित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पितृभिः खातं भूमेरन्तर्विद्यमानं मार्गम् । पितृवृत्तान्तपरिज्ञानाय प्रापद्यत प्राप्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । नरश्रेष्ठ हे राम । तेन प्रसिद्धेन राज्ञा सगरेण अभिचोदितः  
+प्रेरितः सोंशुमान् पितृखातं
+
+पितृ़णां खननेन निर्मितमन्तर्भौमम्मूम्यन्तर्विद्यमानं मार्गं  
+महात्मभिरतिप्रयत्नैः प्रापद्यत । महात्मभिरिति पित्रन्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सुखातं पितृभिर्मार्गं अन्तर्भौमं महात्मभिः ।
+
+प्रापद्यत नरश्रेष्ठः तेन राज्ञा ऽभिचोदितः ॥ ६ ॥
+
+महात्मभिः पितृभिः भूमेरन्तः सुखातं भौममेव मार्गं तद्वृत्तान्तपरिज्ञानाय प्रापद्यत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -401,6 +603,25 @@ Entering the subterranean passage excavated (_khātaṃ kḷptam_, **Govindarāj
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+He found an exceedingly powerful elephant belonging to the cardinal point, worshipped by deities, and Dānavas, and Rākṣasas, anc goblins, and birds, and Uragas.
+</details>
+
+<details><summary>Griffith</summary>
+
+The warder elephant he saw 
+Whose size and strength pass Nature's law,
+
+Who bears the world's tremendous weight, 
+Whom God, fiend, giant venerate,
+
+Bird, serpent, and each flitting shade. To him the honour meet he paid
+
+With circling steps and greeting due, 
+And further prayed him, if he knew,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -439,6 +660,11 @@ And he that resplendent Amshuman beheld one of the four directional
 
 “Possessed of great splendor (_mahātejā_), he beheld the directional elephant (_diśāgajam apaśyata_, Virūpākṣa of the east) being worshipped by gods, Dānavas, and Rākṣasas, and by Piśācas, birds, and serpents (_devadānavarakṣobhiḥ piśācapatagoragaiḥ pūjyamānam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दैत्येति । महातेजा अंशुमान् दैत्यादिभिः पूज्यमानं दिशागजमपश्यत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -448,6 +674,20 @@ And he that resplendent Amshuman beheld one of the four directional
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having gone round him, and asked him as to his welfare, he enquired after his uncles and the stealer of the horse.
+</details>
+
+<details><summary>Griffith</summary>
+
+To tell him of his uncles' weal, 
+And who had dared the horse to steal.
+
+To him in war and council tried 
+The warder elephant replied:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -491,6 +731,37 @@ On circumambulating that elephant in supplication, and even on enquiring
 
 “Having circumambulated him keeping him to the right (_sa taṃ pradakṣiṇaṃ kṛtvā_) and having inquired after his welfare (_pṛṣṭvā caiva nirāmayam_), he asked after his paternal uncles (_pitṝn sa paripapraccha_) as well as the abductor of the horse (_vājihartāram eva ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निरामयं कुशलम् ।  
+अकारयत्कृतवान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । परिपप्रच्छ, क्वास्त इति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+निरामयं क्षेमम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । हे स अरिनिवर्तक राम सों ऽशुमानृ तं गजं प्रदक्षिणं कृत्वैव  
+निरामयं कुशलं च पृष्ट्वैव पितृ़न् वाजिहर्तारं च पप्रच्छ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स तं प्रदक्षिणं कृत्वा पृष्ट्वा चैव निरामयम् ।
+
+पितृन् स परिपप्रच्छ वाजिहर्तारमेव च ॥ ८ ॥
+
+परिपप्रच्छेति । ऽक्क आसत इतिऽ इति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -500,6 +771,19 @@ On circumambulating that elephant in supplication, and even on enquiring
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing this, the mighty-minded elephant of that quarter answered, ‘O son of Asamañja having attained your object, you will speedily return with the horse.’
+
+And hearing those words of his, Aṃśumat by turns duly asked the same question of all the elephants belonging to the cardinal points.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Thou, son of Asamanj, shalt lead 
+In triumph back the rescued steed.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -552,6 +836,31 @@ On hearing that enquiry of Amshuman that directional elephant with
 
 Both **Tilaka** and **Govindarāja** explain the vocative _Āsamañja_ (‘O son of Asamañja’) as an archaic patronymic lacking the _iñ_-suffix (_imabhāva ārṣaḥ_), whereas **Śiromaṇi** derives it via the _śivādi_ suffix _aṇ_. **Govindarāja** notes that _samupacakrame_ (v. 10) highlights Aṃśumān’s humility (_savinayatvaprakaṭanam_) as he visits all four directional elephants in sequence.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आसमञ्ज असमञ्जपुत्र इति संबोधनम् । इजंभाव आर्षः ।  
+व्याधिना पितॄणामुद्धरणालाभजन्यदुःखजेन । तद्दिलीपवंशजो रघुपूत्रको दिलीपः कालिदासोक्तोऽन्य एवेति बोध्यम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आसमञ्ज असमञ्जपुत्र
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दिशेति । दिशागर्जोशुमतस्तद्वचः श्रुत्वैव प्रत्याह तत्प्रतिवचनमेवाह हे  
+आसमञ्ज कृतार्थः दृष्टाश्वः अत एव सहाश्वः अश्वसहितः त्वं शीघ्रमेष्यसि  
+स्वपितामहसमीपं प्राप्स्यसि एतेन गजानां (गजस्य) परमाभिज्ञत्वं सूचितम्  
+विशेषवृत्तानुक्त्या तेषां (तस्य) दयालुत्वं सूचितम् ।  
+आसमञ्जशब्दःशिवाद्यणन्तः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आसमञ्जअसमञ्जसुत इञभाव आर्षः । शीघ्रमेष्यसीति । स्ययमेवान्वेषणादिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -561,6 +870,12 @@ Both **Tilaka** and **Govindarāja** explain the vocative _Āsamañja_ (‘O son
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As to each warder beast he came 
+And questioned all, his words the same,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -603,6 +918,17 @@ On hearing that word of that directional elephant he departed from
 
 “Hearing that speech of his (_tasya tad vacanaṃ śrutvā_), he proceeded to question all the directional elephants (_sarvān eva diśāgajān praṣṭuṃ samupacakrame_) in due sequence (_yathākramam_) and with due propriety (_yathānyāyam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्येति । समुपचक्रम इति सविनयत्वप्रकटनम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तस्य पूर्वदिग्गजस्य तद्वचनं श्रुत्वैव सर्वान् दिशो गजान्  
+यथाक्रमं क्रममनतिक्रम्य यथान्यायं यथोचितं प्रष्टुं समुपचक्रमे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -612,6 +938,17 @@ On hearing that word of that directional elephant he departed from
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The honoured youth with gentle speech 
+Drew eloquent reply from each,
+
+That fortune should his steps attend. And with the horse he home should wend.
+
+Cheered with the grateful answer, he 
+Passed on with step more light and free,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -663,6 +1000,42 @@ All the elephants that safeguard the directions of earth which have
 
 To avoid tautology, **Tilaka** and **Govindarāja** derive _vākyam_ as the gerundive ‘what ought to be spoken’ (_vaktavyam_, Pāṇini 3.1.124 & 7.3.67), denoting those who know what is fitting to say according to time and place (_kāladeśocitavaktavyatattvajñaiḥ_), while _vākyakovidaiḥ_ denotes masters of eloquent expression (_vākyaprayogakuśalaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वाक्यं वक्तुमर्हम् । कालदेशोचितवक्तव्यतत्त्वज्ञैः । तदुचितवचनसमर्थैश्चेत्यर्थः । द्वितीयवाक्ये कृत्यः । सहय आगन्तासीत्यभिचोदितश्च बोधितश्च ।  
+स च प्रजा इत्यस्य मन्त्रिष्वाधायेत्युत्तरेणान्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तैश्चेति । वक्तुमर्हं वाक्यं "ऋहलोर्ण्यत्" "चजोः कु घिण्ण्यतोः" इति  
+कुत्वम् । वाक्यकोविदैः कालदेशोचितवक्तव्यार्थज्ञैः । यद्वा  
+परवाक्याशयज्ञैः, स्वयं वाक्यप्रयोगकुशलैश्चेत्यर्थः । सहयः पितामहसमीपं  
+गन्तासीत्यभिचोदितो ऽभूत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अभिचोदितः बोधितः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तैरिति । वाक्यज्ञैः परवचनश्रवणमात्रेणाशयाभिज्ञैः वाक्यकोविदैः  
+वचननिपुणैर्दिशां पालैः सर्वैरेव तैर्गजैः पूजित सहय एव त्वं  
+गन्तासीत्यभिचोदितश्च एवांशुमानासीदिति शेषः । विशेषवृत्तं तैरपि  
+नोक्तमित्यर्थः । तेन तेषामपि तत्त्वं व्यञ्जितम् । एकश्चशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तैश्च सर्वैर्दिशापालैर्वाक्यज्ञैर्वाक्यकोविदैः ।
+
+पूजितः सहयश्चैव गन्ता ऽसीत्यभिचोदितः ॥ ११ ॥
+
+वाक्यज्ञैःवक्तुमर्हंवाक्यम् । ऽऋहलोर्ण्यत्ऽ । ऽचजोः कुऽ इति कृत्वम् । वाक्यकोविदैः । तयोरेव भावे कृत्यः, कालदेशादिवक्तव्यतत्त्वज्ञैः । तदुचितवचनसमर्थैश्चेत्यर्थः । तदुचितवचनं चस्वयमेवान्विष्येत्यस्मदुक्तरूपम् ॥ १।४१।१०,११ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -680,6 +1053,25 @@ Discovering his sixty thousand uncles reduced to heaps of ashes beside the grazi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And being honoured by those guardians of the cardinal points, knowing words as well as their application in regard to time, place, and person he was asked by them saying, ‘Did you come with the horse?’
+
+Hearing those words of theirs, that one of fleet vigour repaired to the spot where the sons of Sagara, his uncles, had been reduced to a heap of ashes.
+</details>
+
+<details><summary>Griffith</summary>
+
+And reached with careless heart the place 
+Where lay in ashes Sagar's race.
+
+Then sank the spirit of the chief 
+Beneath that shock of sudden grief,
+
+And with a bitter cry of woe 
+He mourned his kinsmen fallen so.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -728,6 +1120,23 @@ On hearing that common blessing of all the directional-elephants, he
 
 Why does v. 13 state twice that Aṃśumān was grieved? **Śiromaṇi** and **Govindarāja** explain that upon arriving in the northeastern cavern, he first fell into sorrow from not seeing his uncles alive (_pūrvam adarśanād duḥkhavaśam āpannaḥ_), and then, upon seeing the heaps of ash and realizing their slaughter (_vadhadarśanāt_), wailed aloud in extreme anguish (_paramārtaḥ cukrośa ruroda_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्र पितरः सागरा भस्मराशीकृतास्तत्र देशे जगामेत्यन्वयः ।  
+प्रजास्तद्राज्यं च मन्त्रिष्वाधाय गङ्गावतरणेच्छुस्तप आतिष्ठत् । गोकर्णो हिमवत्पादविशेषः । दक्षिणदिक्स्थतीर्थविशेषो वा ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेषामिति । तेषां गजानां तद्वचतनं श्रुत्वा लघुविक्रमोंशुमान् यत्र  
+तस्यांशुमतः पितरः सागरा भस्मराशीकृतास्तत्र जगाम
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सागराःतस्य पितरो यत्र भस्मराशीकृताः तं प्रदेशं जगाम
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -737,6 +1146,11 @@ Why does v. 13 state twice that Aṃśumān was grieved? **Śiromaṇi** and **G
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And (arriving there), Asamañja’s son, smitten with grief, and being exceedingly afflicted at their destruction, bewailed in heaviness of heart.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -776,6 +1190,31 @@ But he on whom the control of anguish has chanced for not physically
 
 “Then that son of Asamañja fell under the sway of sorrow (_sa duḥkhavaśam āpannas tv asamañjasutas tadā_); utterly afflicted with anguish over their slaughter, he cried aloud in great grief (_cukrośa paramārtas tu vadhāt teṣāṃ suduḥkhitaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चुक्रोश । भस्मीभूतपितॄनिति शेषः ।  
+पञ्चतपाः पञ्चाग्निमध्ये तपो यस्य । मासाहारो मासे गते आहारो यस्य । वर्षसहस्राण्यतीतानीत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । पूर्वमदर्शनाद्दुःखवशमापन्नः, तेषां वधात् वधदर्शनात् । सुदुःखितः  
+परमार्तः भृशं तप्तः । चुक्रोश रुरोद
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । तदा प्राप्तिसमये एव असमञ्जसुतः सोंशुमान् दुःखवशमापन्नः  
+कुशकुनदर्शनादिना किञ्चिद्दुःखं प्राप्त इत्यर्थः । पश्चात्तेषां पितृ़णां  
+वधाद्वधमवगत्य सुदुःखितः अत्यन्तदुःखं प्राप्तः अत एव परमार्तः पृथिव्यां  
+लुण्ठितः चुक्रोश रुरोद । एकस्तुशब्द एवार्थे द्वितीयः पश्चादर्थकः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+दुःखवशमापन्न इति । गत्वा, दृष्ट्वा च भस्मीभूतपितृनिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -785,6 +1224,17 @@ But he on whom the control of anguish has chanced for not physically
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And exercised by grief and sorrow, at foremost of men espied there the sacrificial horse straying near.
+</details>
+
+<details><summary>Griffith</summary>
+
+He saw, weighed down by woe and care, 
+The victim charger roaming there.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -823,6 +1273,17 @@ That tigerly-man Amshuman who is overwhelmed by agony and anguish,
 
 “Weighed down by grief and lamentation (_duḥkhaśokasamanvitaḥ_), that tiger among men beheld the sacrificial horse grazing not far from there (_yajñiyaṃ ca hayaṃ tatra carantam avidūrataḥ dadarśa puruṣavyāghraḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यज्ञीयं च हयं तत्र चरन्तमविदूरतः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यज्ञियमिति । तत्र तस्मिन्समये दुःखशोकसमन्वितः पुरुषव्याघ्रों ऽशुमान्  
+अविदूरत एव चरन्तं यज्ञियं हयं ददर्श । चशब्द एवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -832,6 +1293,23 @@ That tigerly-man Amshuman who is overwhelmed by agony and anguish,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And desirous of offering oblations of water to those princes, that highly powerful one, in need of water, did not find any watery expanse in the neighbourhood.
+</details>
+
+<details><summary>Griffith</summary>
+
+Yet would the pious chieftain fain 
+Oblations offer to the slain:
+
+But, needing water for the rite, 
+He looked and there was none in sight.
+
+His quick eye searching all around 
+The uncle of his kinsmen found,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -886,6 +1364,25 @@ When he that great resplendent Amshuman wanted to offer obsequial waters
 
 Wishing to offer funeral water-libations (_jalakriyāṃ tarpaṇam_, **Govindarāja**), Aṃśumān casts his keen, far-discerning gaze (_nipuṇāṃ dūravivecanasamarthāṃ dṛṣṭim_, **Tilaka**) all around (_visārya_) and beholds Garuḍa (_Suparṇa_). Why is Garuḍa called _pitṝṇāṃ mātulam_ (‘maternal uncle of his uncles’)? **Tilaka** recalls Sarga 38: Sagara’s sixty thousand sons were born of Sumati, sister of Suparṇa (_suparṇabhaginī sumatir iti prāguktatvāt_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । तेषां दग्धानां राजपुत्राणां जलक्रियां कर्तुकामः अत एव सलिलार्थी  
+सलिलप्रयोजनवान् महातेजाः सों ऽशुमान् जलाशयं नैवापश्यत् । चशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स तेषां राजपुत्राणां कर्तुकामो जलक्रियाम् ।
+
+सलिलार्थी महातेजा न चापश्यञ्जलाशयम् ॥ १५ ॥
+
+विसार्य निपुणां दृष्टिं ततो ऽपश्यत् खगाधिपम् ।
+
+पितृणां मातुलं राम सुपर्णमनिलोपमम् ॥ १६ ॥
+
+विसार्यसमन्तात् प्रसार्येत्यर्थः । निपुणांदूरवीक्षणसमर्थाम् । पितृणां मातुलमिति । सुवर्णभगिनी सुमतिरिति प्रागेवोक्तत्वात् । अनिलोपममिति । वेगेनेति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -895,6 +1392,17 @@ Wishing to offer funeral water-libations (_jalakriyāṃ tarpaṇam_, **Govindar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And it came to pass, O Rāma, that surveying wide, he descried the maternal uncle to the princes, Suparṇa, resembling the Wind.
+</details>
+
+<details><summary>Griffith</summary>
+
+King Garud, best beyond compare 
+Of birds who wing the fields of air.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -944,6 +1452,26 @@ Spanning his expert glances, oh, Rama, he then saw the rapid-winged
 
 “Casting his keen, far-seeing gaze all around (_visārya nipuṇāṃ dṛṣṭim_), O Rāma, he then beheld the lord of birds, Suparṇa (Garuḍa), the maternal uncle of his paternal uncles (_tato ’paśyat khagādhipam pitṝṇāṃ mātulaṃ rāma suparṇam_), swift as the wind (_anilopamam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्य राज्ञः सुप्रीत इत्यन्वयः ।
+
+विसार्य । समन्तात्प्रसार्येत्यर्थः । निपुणां दूरवि-  
+तपसा चेति । चस्त्वर्थे ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विसार्येति । निपुणां विवेचनसमर्थाम् । पितृणां मातुलम्, सुपर्णभगिनी सुमतिरिति प्रागुक्तत्वात् । अनिलोपमम्, वेगेन वायूपमम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विसार्येति । हे राम निपुणां दूरदर्शनक्षमां दृष्टिं विसार्य सर्वतः  
+प्रसार्य पितृ़णां मातुलमनिलोपमं वायुसदृशं खगाधिपं सुपणं गरुडं तत्र  
+तस्मिन्समये अपश्यत् अंशुमानिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -953,6 +1481,20 @@ Spanning his expert glances, oh, Rama, he then saw the rapid-winged
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And thereupon Vinatā’s son possessed of mighty strength spoke to him, saying, ‘Do not ament, O foremost of men. The destruction of hese was for the welfare of all.’
+</details>
+
+<details><summary>Griffith</summary>
+
+Then thus unto the weeping man 
+The son of Vinatá began:
+
+Grieve not, O hero, for their fall 
+Who died a death approved of all.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1001,6 +1543,24 @@ That great-mighty son of Lady Vinata, namely Garuda, also spoke this
 
 Both **Tilaka** and **Govindarāja** gloss _lokasaṃmataḥ_ as ‘beneficial to the worlds’ (_lokahitaḥ_): their death becomes the direct cause for bringing the all-sanctifying Gaṅgā down to the earthly realm (_etanmūlakatayā sarvalokahitagaṅgāyā bhūloke ’vatāraṇāt_, **Tilaka**).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+लोकसम्मतः लोकहितः । एतन्मूलकतया सर्वलोकहितकारिण्या गङ्गाया भूलोके अवतरणात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । महाबलः सोंशुमता दृष्टो वैनतेयो गरुड एनमंशुमन्तं वाक्यमब्रवीत् ।  
+तद्वाक्यमेवाह हे पुरुषव्याघ्र अयं वधः लोकसम्मतः  
+लोकानामूर्ध्वाधोमध्यवर्तिभुवनानां सम्मतः अतो मा शुचः शोकं न कुरु ।  
+चशब्दो हेत्वर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+माशुच इति । च्लेरङ् । कश्चित् मृषाह द्युतादित्वादङिति,द्युतादिस्सर्वस्तङन्त एव, शुचिस्तु नास्ति तत्र । लोकसम्मतःलोकहितः । अत एव ऽक्तेन च पूजायाम्ऽ इति परोच्यमानषष्ठीसमासनिषेधाप्रसङ्गः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1018,6 +1578,23 @@ Garuḍa reveals that since the princes were incinerated by the immeasurable Sag
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+These highly powerful ones had been consumed by the peerless Kapila, therefore, you ought not to offer water to them in consonance with social usage.
+</details>
+
+<details><summary>Griffith</summary>
+
+Of mighty strength, they met their fate 
+By Kapil's hand whom none can mate.
+
+Pour forth for them no earthly wave, [^gr1_1_42_p4_n1]
+
+[^gr1_1_42_p4_n1]: Garud was the son of Kas'yap and Vinatá.
+
+A holier flood their spirits crave.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1067,6 +1644,41 @@ In fact, Kapila, the Imponderable Sage, has burnt down those great-mighty
 
 Why is Aṃśumān forbidden to offer ordinary terrestrial water (_laukikaṃ salilam_)? Both **Tilaka** and **Govindarāja** cite the _Smṛti_ text: _caṇḍālād udakāt sarpād vaidyutād brāhmaṇād api ... udakaṃ piṇḍadānaṃ ca na teṣāṃ tu vidhīyate_—for sinners slain through a Brāhmaṇa’s wrath, ordinary water and _piṇḍa_ offerings are barred and perish in mid-air (_antarikṣe vinaśyati_), and here Kapila is a Brāhmaṇa (**Govindarāja**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लस्य ।  
+२६ ॥ तं कपिलम् । हन्तीति हनः । पचाद्यच् । अविचारतस्तमेवाश्वापहारद्वारा यज्ञहन्तारं ज्ञात्वेत्यर्थः ।  
+३० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे चत्वारिंशः सर्गः ।  
+४० ॥ चिरगतान् । अप्रत्यागच्छत इति शेषः । नप्तारं पौत्रम् ।  
+३ ॥ अभिवाद्यान्नमस्कारार्हान् । मम यज्ञस्य पारगः पारप्रापकश्च भवेत्यर्थः ।  
+लोकसंमतो लोकहित एतन्मूलकतया सर्वलोकहितगङ्गाया भूलोकेऽवताराणात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कपिलेनेति । हि यस्मात् कपिलेन हताः लौकिकं लोकतः प्राप्तम्, सलिलं दातुं  
+नार्हसि । "चण्डालादुदकात्सर्पात् वैद्युताद्ब्राह्मादपि । दंष्ट्रिभ्यश्च  
+पशुभ्यश्च मरणं पापकर्मणाम् । उदकं पिण्डदानं च एतेभ्योयद्विधीयते ।  
+नोपतिष्ठति तत्सर्वमन्तरिक्षे विनश्यति ॥ " इति स्मृतेः। कपिलो ब्राह्मणः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+हि यस्मात्कपिलेन दग्धाः यतश्च महाबलाः महाबलवत्त्वेन प्रायश्चित्तमर्यादातिक्रान्तपापवन्तः । अतो लौकिकं लोकतः प्राप्तम्, सलिलं दातुं नार्हसि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कपिलेनेति । हे प्राज्ञ अप्रमेयेन इयत्तारहितप्रभावविशिष्टेन कपिलेन इमे  
+महाबला हताः अतो लौकिकं सलिलमेषां दातुं नैवार्हसि । हिशब्द एवार्थे  
+द्वितीयो हेत्वर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हियस्मात् अप्रमेयेनमहात्मना कपिलेन दग्धाः अत एव लौकिकं सलिलं दातुं नार्हसि । "चाण्डालादुदकात् सर्पाद्वैद्युतात् ब्राह्मणादपि । दंष्ट्रिभ्यश्च पशुभ्यश्च मरणं पापकर्मणाम् । उदकं पिण्डदानं च प्रेतेभ्यो यद्विधीयते । नोपतिष्ठति तत्सर्वमन्तरिक्षे विनश्यति ॥ "इति स्मृतेरित्याशयः । प्रकृते ब्राह्मणाद्वश्चः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1076,6 +1688,19 @@ Why is Aṃśumān forbidden to offer ordinary terrestrial water (_laukikaṃ sa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Gaṅgā, O foremost of men, is the elder laughter of Himavat. In her (streams) do you perform the watery rites of your uncles,
+</details>
+
+<details><summary>Griffith</summary>
+
+If, daughter of the Lord of Snow,
+
+Gangá would turn her stream below, 
+Her waves that cleanse all mortal stain
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1130,6 +1755,14 @@ Why is Aṃśumān forbidden to offer ordinary terrestrial water (_laukikaṃ sa
 
 Could Aṃśumān simply go to heaven and offer Gaṅgā-water there? **Tilaka** and **Govindarāja** answer no (_na kevalaṃ tatra jalakriyā, tayāocanīyaṃ ca_): Gaṅgā must physically drench (_plāvayet secayet_) their ashes. **Tilaka** notes the dharmic implication: even for mortal sinners beyond ordinary expiation (_manvādyuktaprāyaścittāviṣayatvam_), the touch of Gaṅgā’s water upon their bodily relics (_gaṅgājalaspṛṣṭapañjarakāṇām_) instantly purifies them and bears them to heaven.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु किमलौकिकजलमस्ति यद्दातव्यमित्यत आह गङ्गेति । हे पुरुषर्षभ
+
+पुरुषश्रेष्ठ महाबाहो हिमवतो ज्येष्ठा दुहिता या गङ्गा तस्यां पितृ़णां  
+सलिलक्रियां कुरु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1140,6 +1773,21 @@ Could Aṃśumān simply go to heaven and offer Gaṅgā-water there? **Tilaka**
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O mighty-armed one: let that purifier of the worlds lave these reduced to a heap of ashes. And on these ashes being watered by Gaṅgā, dear to all, the sixty thousand sons of Sagara will repair to the celestial regions.
+</details>
+
+<details><summary>Griffith</summary>
+
+Would wash their ashes pure again. Yea, when her flood whom all revere
+
+Rolls o'er the dust that moulders here, 
+The sixty thousand, freed from sin,
+
+A home in Indra's heaven shall win. Go, and with ceaseless labour try
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1187,6 +1835,39 @@ World purifier River Ganga will drift them who are rendered as mounds
 
 “‘May she, the purifier of the worlds, drench these princes who have been reduced to heaps of ashes (_bhasmarāśīkṛtān etān plāvayel lokapāvanī_)! When this heap of ashes is moistened by that Gaṅgā, beloved of the worlds (_tayā klinnam idaṃ bhasma gaṅgayā lokakāntayā_), the sixty thousand sons shall ascend to the heavenly world (_ṣaṣṭiṃ putrasahasrāṇi svargalokaṃ gamiṣyati_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं तत्र जलक्रिया, तया सेचनीयं चेत्याह--भस्मेति सार्द्धश्लोकः । यदि  
+प्लावयेत्सेचयेत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भस्मेति । क्लिन्नं सिक्तम् । नयिष्यति नेष्यति अनेन सगरपुत्राणां मन्वाद्युक्तप्रायश्चित्ताविषयत्वं सूचितम् । तत्प्रायश्चित्तविषयाणामपि पापिनां पुद्गलस्य गङ्गाजलस्पर्शः सर्वपापप्रायश्चित्तमिति सूचितम् । अकृतप्रायश्चित्तानामपि महापातकिनार्मौर्ध्वदैहिककर्मायोग्यानां गङ्गाजलस्पृष्टपुद्गलानां विनापि प्रायश्चित्तान्तरं सकलौर्ध्वदैहिकक्रियायोग्यत्वं च सूचितम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अलौकिकजलेन सलिलक्रियाकरणे हेतुमाह भस्मेति । लोकपावनी गङ्गा एतान्  
+भस्मराशीकृतान् प्लावयेत् । ननु तया भस्मप्लावने किं फलमित्यत आह  
+लोककान्तया ज्ञानोत्पादनद्वारा लोकप्रकाशिकया तया प्रसिद्धया गङ्गया इदं  
+क्लिन्नं प्लावितं भस्म षष्टिं
+
+पुत्रसहस्राणि स्वर्गलोकं नयिष्यति नेष्यति एतेन अवश्यं गङ्गानयने यत्नः  
+कर्तव्य इति ध्वनितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+भस्मराशीकृतानेतान् प्लावयेल्लोकपावनी ।
+
+तया क्लिन्नमिदं भस्म गङ्गाया लोककान्तया ॥ २० ॥
+
+२ गङ्गायां जलक्रियां कुर्वित्युक्तेतर्हि देवलोकगत्या गङ्गयोदकक्रिया कार्येति शङ्कायामाह--भस्मेत्यादि । यदा प्लावयेत्तदा क्लिन्नमिति योजना । नयिष्यति । गङ्गोदकसेकरूपसंस्कारेणेति शेषः
+
+(२ गङ्गया इति स्यात्)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1196,6 +1877,18 @@ World purifier River Ganga will drift them who are rendered as mounds
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you, O highly pious one, go back, taking this horse, O foremost of men; and do you complete the sacrifice of your grand-father,
+
+O hero.
+</details>
+
+<details><summary>Griffith</summary>
+
+To draw the Goddess from the sky.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1250,6 +1943,17 @@ World purifier River Ganga will drift them who are rendered as mounds
 
 Garuḍa instructs Aṃśumān on his immediate duty (_tātkālikakartavyam_, **Śiromaṇi**): take the horse and complete his grandfather’s interrupted sacrifice (_nirvartayituṃ samāpayitum_, **Tilaka**). Reassured, Aṃśumān swiftly returns with the steed.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+संवर्तयितुम्, समापयितुम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तात्कालिककर्तव्यमाह गच्छेति । हे महाभाग हे पुरुषर्षभ अश्वं सङ्गृह्य त्वं  
+गच्छ तेन पैतामहं यज्ञं संवर्तयितुं संसाधयितुमर्हस्येव चशब्द एवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1259,6 +1963,39 @@ Garuḍa instructs Aṃśumān on his immediate duty (_tātkālikakartavyam_, **
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing Suparṇa’s speech, the exceedingly powerful Aṃśumat of mighty asceticism speedily taking the horse, retraced his steps.
+</details>
+
+<details><summary>Griffith</summary>
+
+Return, and with thee take the steed;
+
+So shall thy grandsire's rite succeed.'
+
+Prince Ans'umán the strong and brave 
+Followed the rede Suparna gave.
+
+The glorious hero took the horse, 
+And homeward quickly bent his course.
+
+Straight to the anxious king he hied, 
+Whom lustral rites had purified,
+
+The mournful story to unfold 
+And all the king of birds had told.
+
+The tale of woe the monarch heard, 
+Nor longer was the rite deterred:
+
+With care and just observance he 
+Accomplished all, as texts decree.
+
+The rites performed, with brighter fame, 
+Mighty in counsel, home he came.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1304,6 +2041,25 @@ On hearing the words of that great-winged eagle, Garuda, he that highly
 
 “Hearing the words of Suparṇa (_suparṇavacanaṃ śrutvā_), that Aṃśumān of supreme valor and great asceticism (_so ’ṃśumān ativīryavān mahātapāḥ_) swiftly took the horse and returned once more (_tvaritaṃ hayam ādāya punar āyāt_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुपर्णेति । अतिवीर्यवान् महायशाः सः प्रसिद्धः अंशुमान् सुपर्णवचनं  
+श्रुत्वा हयमादाय त्वरितं पुनः आयात्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सुपर्णवचनं श्रुत्वा सों ऽशुमानतिवीर्यवान् ।
+
+त्वरितं हयमादाय पुनरायान्महायशाः ॥ २२ ॥
+
+ततो राजानमासाद्य दीक्षितं रघुनन्दन
+
+न्यवेदयद्यथावृत्तं सुपर्णवचनं तथा ॥ २३ ॥
+
+यथावृत्तमिति । पितृव्यविषयकमिति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1321,6 +2077,11 @@ Returning to the initiated King Sagara, Aṃśumān reports his uncles’ fate a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then coming to the king who had been initiated into the ceremony, he, O descendant of Raghu, faithfully communicated to him the words of Suparṇa.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1368,6 +2129,28 @@ Then on reaching the King Sagara, who is under the vow of the ritual,
 
 Because a sacrificer under initiation (_dīkṣitam_) cannot leave the sacrificial enclosure until the rite concludes, Aṃśumān comes directly to Sagara at the altar and recounts both his uncles’ fate (_pitṛvṛttāntam_, **Govindarāja**; **Tilaka**) and Garuḍa’s directive. Despite the terrible news (_ghorasaṃkāśaṃ vākyam_), Sagara completes the rite according to ritual sequence (_yathākalpaṃ yathākramam_, **Govindarāja**; _yathāsāmarthyam_, **Śiromaṇi**) and scriptural injunction (_yathāvidhi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यद्यस्तीत्याद्यसंदिग्धे संदिग्धवचनम् । वेदाश्चेत्प्रमाणं स्युरितिवत् । सलिलं स्पर्शमात्रेण स्वर्गतिसाधनं सलिलम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । वृत्तं पितृवृत्तान्तं सुपर्णवचनं च यथा तथा न्यवेदयदित्यन्वयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । वृत्तं पितृवृत्तान्तम्, सुपर्णवचनं यथा तथा न्यवेदयत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । हे रघुनन्दन ततः कपिलाश्रमात् दीक्षितं राजानमासाद्य प्राप्य  
+वृत्तं पितृ़णां वृत्तान्तं यथा यथावन्न्यवेदयत् तथा तेन प्रकारेण  
+सुपर्णवचनं च न्यवेदयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1377,6 +2160,11 @@ Because a sacrificer under initiation (_dīkṣitam_) cannot leave the sacrifici
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing this sorrowful intelligence, the king duly finished the sacrifice agreeably to the scriptures.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1416,6 +2204,20 @@ On hearing those unendurable words from Amshuman, the king Sagara firstly
 
 “Hearing that dreadful-seeming report of Aṃśumān (_tac chrutvā ghorasaṃkāśaṃ vākyam aṃśumato nṛpaḥ_), the king brought the sacrifice to completion (_yajñaṃ nirvartayām āsa_) in due order and according to scriptural ordinance (_yathākalpaṃ yathāvidhi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभीष्टोक्तगुणकसलिलप्राप्तिं दर्शयति—गङ्गाया इति । एषां भस्मनि गङ्गायाः सलिलेन क्लिन्ने सति एतेऽत्यन्तमक्षय्यं यथा भवति तथा स्वर्गं गच्छेयुः । नान्यथेत्यर्थः ।
+
+इक्ष्वाकूणां कुले जातस्य मम संततिर्देया । यथा नः कुलं नावसीदेत् । संतत्यै इति चतुर्थी प्रथमार्थे । एष परो वरः । द्वितीयवर इत्यर्थः । परे तु—संतत्यै तदर्थं नः कुलं नावसीदेदिति च याचे । मत्कुलेऽसंततिः कोऽपि मा भूदित्यर्थः । उपसंहरति—इक्ष्वाकूणामिति । तत्कुले जातस्यैष एव परो वरोऽस्तु । नातोऽधिकं तृतीयं वरान्तरं याचे इत्यर्थः । एतेन पूर्वपरोपकारिता भगीरथस्य दर्शितेत्याहुः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । घारेसङ्काशं घोरत्वेन प्रकाशमानं अंशुमतस्तद्वाक्यं श्रुत्वा नृपः  
+सगरः यथाकल्पं यथासामर्थ्यं यथाविधि विधिमनतिक्रम्य यज्ञं निर्वर्तयामास  
+समापयाञ्चकार
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1425,6 +2227,11 @@ On hearing those unendurable words from Amshuman, the king Sagara firstly
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And having seen the completion of the sacrifice, that lord of earth entered his capital; but the king could not see how to bring Gaṅgā on earth.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1481,6 +2288,26 @@ On completing the Vedic-ritual King Sagara arrived at his capital,
 
 **Tilaka** analyzes _iṣṭayajñaḥ_ as a _bahuvrīhi_ compound (‘he by whom the sacrifice has been offered’) and explains _gaṅgāyāś cāgame niścayaṃ nādhyagacchata_ as Sagara’s inability to determine a practical means for bringing Gaṅgā down to earth (_bhūmāv āgame niścayam upāyaviṣayaṃ nādhyagacchata_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मनोरथः । तावक इति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वेति । श्रीमान् इष्टयज्ञः महीपतिः सगरः स्वपुरं शीघ्रमेवागमत् । राजा  
+सगरः गङ्गायाः आगमे निश्चयं नैवाध्यगच्छत् । तुचशब्दो एवार्थौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स्वपुरं चागमच्छ्रीमान् इष्टयज्ञो महीपतिः ।
+
+गङ्गायाश्चागमे राजा निश्चयं नाध्यगच्छत ॥ २५ ॥
+
+इष्टः यज्ञः यस्येति बहुव्रीहिः । आगम इति । भूमावागमइत्यर्थः । निश्चयंउपायनिश्चयं । अध्यगच्छतेति तङ् व्यत्ययात् ॥ १।४१।२४,२५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1490,6 +2317,23 @@ On completing the Vedic-ritual King Sagara arrived at his capital,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And without being able to ascertain it, the mighty monarch after a long course of time, and having reigned for thirty thousand years, ascended heaven.
+</details>
+
+<details><summary>Griffith</summary>
+
+He longed to bring the river down, 
+But found no plan his wish to crown.
+
+He pondered long with anxious thought 
+But saw no way to what he sought.
+
+Thus thirty thousand years he spent, 
+And then to heaven the monarch went.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1540,6 +2384,54 @@ On completing the Vedic-ritual King Sagara arrived at his capital,
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Without discovering a decisive means even after a long time (_agatvā niścayaṃ rājā kālena mahatā_), the great king ruled the kingdom for thirty thousand years and then departed to heaven (_mahān triṃśadvarṣasahasrāṇi rājyaṃ kṛtvā divaṃ gataḥ_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वसमीपे स्थितत्वादिय-
+
+वधं पितामहानां सागराणामपमृत्युम् ।
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये बालकाण्ड एकचत्वारिंशः सर्गः ।  
+वेचनसमर्थाम् । पितॄणां मातुलम् । सुपर्णभगिनी सुमतिरिति प्रागुक्तत्वात् । अनिलोपमं वेगेन वायूपमम् ।  
+१७ ॥ हि यस्मात्कपिलेन दग्धाः । यतश्च महाबला महाबलवत्त्वेन प्रायश्चित्तमर्यादातिक्रान्तपापवन्तः, अतो लौकिकं सलिलं दातुं नार्हसि । ऽचण्डालादुदकात्सर्पाद्वैद्युताद्ब्राह्मणादपि । दंष्ट्रिभ्यश्च पशुभ्यश्च मरणं पापकर्मणाम् ॥ उदकं पिण्डदानं च न तेषां तु विधीयते । ऽ इति स्मृतेः । प्रकृते ब्राह्मणाद्वधो महापापिवं च ।  
+१९ ॥ तर्हि देवलोकं गत्वा गङ्गोदकेन क्रिया कार्या । नेत्याह—भस्मेति । यदा प्लावयेत्तदा गङ्गया क्लिन्नं सिक्तमिदं भस्म हे पुत्र, षष्टिं सहस्राणि सागरान्स्वर्गलोकं गमिष्यति । प्रापयिष्यतीत्यर्थः । ऽनयिष्यतिऽ इति पाठे नेष्यतीत्यर्थः । अनेन सगरपुत्राणां मन्वाद्युक्तप्रायश्चित्ताविषयत्वं सूचितम् । तत्प्रायश्चित्तविषयाणामपि पापिनां पुद्गलस्य गङ्गाजलस्पर्शः सर्वपापप्रायश्चित्तमिति सूचितम् । अकृतप्रायश्चित्तानामपि महापातकिनामौर्ध्वदैहिकायोग्यानां गङ्गाजलस्पृष्टपुद्गलानां विनापि प्रायश्चित्तान्तरं तत्काल एव सकलौर्ध्वदेहिकक्रियायोग्यत्वं च सूचितम् ।  
+२० ॥ अश्वं गृहीत्वा निर्गच्छ । निर्वर्तयितुं समापयितुम् ।  
+२२ ॥ वृत्तं पितृव्यवृत्तं तथा सुपर्णवचनं च यथा तथा न्यवेदयत् ।  
+२४ ॥ इष्टयज्ञ इति बहुव्रीहिः । आगमे भूमावागमे । निश्चयमुपायविषयम् । नाध्यगच्छतेति तडार्षः ।  
+इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्ड एकचत्वारिंशः सर्गः ।  
+४१ ॥ कालधर्मो मृत्युः । प्रकृतीजना अमात्यवर्गाः । दीर्घश्छान्दसः । रोचयामासुर्न्यायप्राप्तत्वादेवैच्छन् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अकृत्वेति । निश्चयमुपायम्
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याक्यायाम् एकचत्वारिंशः सर्गः ॥ ४१ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अगत्वेति । महान् राजा सगरः निश्चयं गङ्गानयने यत्नविशेषं महता कालेनापि  
+अगत्वा अप्राप्य त्रिंशद्वर्षसहस्राणि राज्यं कृत्वा दिवं गतः
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ बालकाण्डे  
+एकचत्वारिंशः सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे एकचत्वारिंशः सर्गः
+
+--
+
+१ चारु(२६)मानः सर्गः ॥ २६ ॥
+
+(१ रतमानःक।)
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे एकचत्वारिंशः सर्गः
+
+--
 </details>
 </details>
 

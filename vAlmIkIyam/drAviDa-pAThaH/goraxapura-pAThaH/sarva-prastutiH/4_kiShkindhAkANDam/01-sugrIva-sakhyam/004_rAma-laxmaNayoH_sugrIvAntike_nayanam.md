@@ -45,6 +45,12 @@ Rejoicing to learn that Rāma too has a mission requiring Sugrīva's aid, Hanūm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Cheered by the words that Ráma spoke, 
+Joy in the Vánar's breast awoke,
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः प्रहृष्टो हनुमान् कृत्यवानिति तद्वचः ।  
@@ -89,6 +95,29 @@ that Sugreeva's effort is going to fructify. [4-4-1]
 
 Then Hanūmān, delighted (_prahṛṣṭaḥ_) upon hearing those words—that [Rāma] had a purpose to accomplish (_kṛtyavān_)—and noting his gentle disposition (_madhurabhāvam_), turned in thought (_manasā gataḥ_) toward Sugrīva:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथाचार्यमुखेन चेतनालाभश्चतुर्थे तत इत्यादि । मधुरसम्भाषं मधुरभाषणं  
+तद्वचः श्रुत्वा
+
+कृत्यवान् कार्यवान् रामः इति हेतोः प्रहृष्टः सन् सुग्रीवं मनसा गतः ।  
+"तमेव चावां मार्गाव" इति वचनभावतया रामस्य कृत्यवत्त्वज्ञानम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । हनुमान् मधुरसम्भाषं मधुरभाषणं तद्वचः श्रुत्वा कृत्यवानिति सुग्रीवेण कार्यवान् राम इति हृष्टः सुग्रीवं मनसा गतश्च । रामस्य कृत्यवत्त्वं तु "तमेव काङ्क्षमाणस्य । तमेव चावां मार्गावः " इत्येताभ्यां वाक्याभ्यामवगतम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लक्ष्मणवचनश्रवणानन्तरकालिकं हनुमद्वृत्तान्तमाह-- तत इत्यादिभिः ।  
+मधुरभावं सचिवो ऽयं कपीन्द्रस्य सुग्रीवस्य महात्मन इत्यादिरामोक्त्या  
+तन्मधुरस्वभावबोधकं कृत्यवान् । तमेव काङ्क्षमाण इति लक्ष्मणोक्त्या रामः  
+किंचित्कृत्याकाङ्क्ष इति बोधकं च तत् रामलक्ष्मणवचः श्रुत्वा प्रहृष्टो  
+हनुमान् सुग्रीवं सुग्रीवकार्यसिद्धिं मनसा गतः निश्चितवान्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -98,6 +127,18 @@ Then Hanūmān, delighted (_prahṛṣṭaḥ_) upon hearing those words—that 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, as his friendly mood he knew, 
+His thoughts to King Sugriva flew:
+
+' Again,' he mused,'my high-sou'ed lord 
+Shall rule, to kingly state restored;
+
+Since one so mighty comes to save, 
+And freely gives the help we crave."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -142,6 +183,33 @@ Sugreeva, and thus all this has came by..." thus thought Hanuma. [4-4-2]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “The recovery of the kingdom (_rājyāgamaḥ_) by high-souled Sugrīva is assured (_bhāvyaḥ_), inasmuch as this prince has arrived with a task to accomplish (_kṛtyavān_) and this very task has come within reach (_upāgatam_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेव विवृणोति—भाव्य इति । अवश्यंभावीत्यर्थः । यदयं महापुरुषः कृत्यवान्, प्रयोजनसापेक्षः प्राप्तः, एतत्कृत्यं चोपागतम् । सुग्रीवं प्राप्तमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मनसा गत इत्येतद्दर्शयति भव्य इति । यद्यस्मादयं कृत्यवान् प्राप्तः  
+तस्मात् महात्मनः महाभाग्यस्य तस्य सुग्रीवस्य राज्यागमः भव्यः भावी । एतत्  
+कृत्यं राज्यागमनरूपकार्यम् उपागतं समीपे आगतं, निष्पन्नप्रायमित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भव्य इति । अयं रामः कृत्यवान् सुग्रीवेण कार्यवान् प्राप्तो यद्यस्मात् तस्मात्तस्य
+
+सुग्रीवस्य राज्यागमो भव्यः भावी । एतदिति षष्ठी । एतस्य रामस्येत्यर्थः । कृत्यं च उपागतम् उप समीपे आगतम्, निष्पन्नप्रायमिति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तन्निश्चयमेवाह भाव्य इति । अयं रामः यत् यस्मात् कृत्यवान् प्रयोजनापेक्षः  
+सन् प्राप्तः कृत्यं तत्प्रयोजनं च एतदुपागतम् एतं सुग्रीवमुपागतं  
+सुग्रीवसाध्यत्वेन निश्चितमित्यर्थः, तस्माद्धेतोः सुग्रीवराज्यागमो भाव्यः  
+अवश्यं भविष्यतीत्यर्थः
 </details>
 </details>
 
@@ -200,6 +268,17 @@ over, out of 24,000 of the total epic.
 
 Thereupon Hanūmān, foremost of leapers (_plavagottamaḥ_) and skilled in speech (_vākyaviśāradaḥ_), supremely overjoyed (_paramasaṃhṛṣṭaḥ_), replied with these words unto Rāma:
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ग इति गायत्र्या दशमाक्षरं ततः परमिति श्लोकस्य चतुर्दशाक्षरेण "ग" इत्यनेन सङ्गृह्णाति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः सुग्रीवराज्यप्राप्तनिश्चयाद्धेतोः परमसंहृष्टो हनूमान्  
+ततस्तं रामं प्रत्युवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -209,6 +288,21 @@ Thereupon Hanūmān, foremost of leapers (_plavagottamaḥ_) and skilled in spee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then joyous Hanumán, the best 
+Of all the Vánar kind, addressed
+
+These words to Ráma, trained of yore 
+In all the arts of speakers' lore:
+
+'Why do your feet this forest tread 
+By silvan life inhabited,
+
+This awful maze of tree and thorn 
+Which Pampá's flowering groves adorn?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -363,6 +457,24 @@ _____________
 
 **Rāma Varmā** and **Śivasahāya** identify गिरिवरम् as Mount Ṛṣyamūka (ऋष्यमूकम्), with **Śivasahāya** glossing कृतकृत्यवत् as heralding the fulfillment of both princes' aims.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पम्पाकाननेन मण्डितमलंकृतम् । घोरमन्यादिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किमर्थमिति । पम्पाकाननेन पम्पोपवनेन मण्डितं वनं दण्डकारण्यम् ।  
+दण्डकारण्येप्येतत्प्रदेशं किमर्थमागत इति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रतिवचनाकारमाह किमर्थमिति । पम्पाकाननमण्डितं पम्पावनेन शोभितं  
+नानाव्यालमृगायुतम् अत एव दुर्गं मनुष्यैर्दुर्गमं घोरं वनं सानुजस्त्वं  
+किमर्थमागतः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -372,6 +484,18 @@ _____________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He spoke: obedient to the eye 
+Of Ráma Lakshman made reply,
+
+The name and fortune to unfold 
+Of Raghu's son the lofty-souled:
+
+'True to the law, of fame unstained, 
+The glorious Das'aratha reigned.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -409,6 +533,17 @@ great soul Rama, the son of Dasharatha. [4-4-5]
 
 Hearing those words of his, Lakṣmaṇa, prompted by Rāma (_rāmacoditaḥ_), declared the story of high-souled Rāma, the son of Daśaratha (_daśarathātmajam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रामचोदितः । इङ्गितेनेति शेषः । आचचक्षे बोधितवान् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तस्य हनुमतः तद्वचनं श्रुत्वा रामचोदितः लक्ष्मणः महात्मानं  
+दशरथात्मजं रामम् आचचक्षे कथयामास
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -418,6 +553,12 @@ Hearing those words of his, Lakṣmaṇa, prompted by Rāma (_rāmacoditaḥ_), 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, steadfast in his duty, long 
+Kept the four castes from scathe and wrong.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -462,6 +603,12 @@ four-caste system... [4-4-6]
 
 “There was a radiant king named Daśaratha, devoted to righteousness (_dharmavatsalaḥ_), ever protecting the fourfold social order (_cāturvarṇyam_) according to his own royal duty (_svadharmeṇa_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्कथनाकारमाह राजेति । दशरथो नाम राजा स्वधर्मेण राजनीत्या चातुर्वर्ण्यं  
+नित्यमभ्यपालयत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -479,6 +626,12 @@ Lakṣmaṇa extols King Daśaratha's sacrifices and introduces Rāma as his eld
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Through his wide realm his will was done, 
+And, loved by all, he hated none.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -521,6 +674,17 @@ like the Grandparent Brahma on earth... [4-4-7]
 
 “No hater (_dveṣṭā_) of his existed, nor did he hate anyone (_sa tu dveṣṭi na kaṃcana_); toward all beings he was like another Grandsire Brahmā (_pitāmaha ivāparaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पितामह इव । पालकत्वेनेत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । स दशरथः कंचन न द्वेष्टि अत एव तस्य दशरथस्य द्वेष्टा न विद्यते अत  
+एव सः सर्वभूतेषु अपरः पितामह इव अभवदिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -530,6 +694,24 @@ like the Grandparent Brahma on earth... [4-4-7]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Just to each creature great and small, 
+Like the Good Sire he cared for all.
+
+The Agnishtom, as priests advised, [^gr4_4_4_p1_n1] [^gr4_4_4_p1_n2] [^gr4_4_4_p1_n3]
+
+[^gr4_4_4_p1_n1]: "In our own metrical romances, or wherever a poem is meant not for readers but for chanters and oral reciters, these formulae, to meet the same recurring case, exist by scores. Thus every woman in these metrical romances who happens to be young, is described as "so bright of ble," or complexion; always a man goes "the mountenance of a mule" before he overtakes or is overtaken. And so on through. a vast bead-roll of cases. In the same spirit Homer has his eternal δ᾽αῤ ὑποδρα ιδων, or τον δ᾽απαμειβομενος προσεφη, &c.
+
+[^gr4_4_4_p1_n2]: Brahmans the sacerdotal caste. Kshatriyas the royal and military, Vaisyas the mercantile, and Sudras the servile.
+
+[^gr4_4_4_p1_n3]: A protracted sacrifice extending over several days. See Book I. p, 21 Note.
+
+And various rites he solemnized. Where ample largess ever paid
+
+The Brahmans for their holy aid. Here Ráma stands, his heir by birth,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -575,6 +757,13 @@ the name of Rama... [4-4-8]
 
 “He performed sacrifices headed by the Agniṣṭoma (_agniṣṭomādibhir yajñaiḥ_) with liberal sacrificial gifts (_āptadakṣiṇaiḥ_); this is his first-born son (_pūrvajaḥ putraḥ_), renowned among men by the name of Rāma.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अग्नीति । आप्तदक्षिणैः परिपूर्णदक्षिणाविशिष्टैः अग्निष्टोमादिभिः यज्ञैः  
+इष्टवान् दशरथ इति शेषः । तस्य दशरथस्य पूर्वजः ज्येष्ठः पुत्रः जनैः  
+श्रुतः विख्यातः रामो नामायम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -584,6 +773,14 @@ the name of Rama... [4-4-8]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whose name is glorious in the earth: 
+Sure refuge he of all oppressed,
+
+Most faithful to his sire's behest. He, Das'aratha's eldest born
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -609,6 +806,20 @@ _________________
 
 “A refuge for all beings (_śaraṇyaḥ sarvabhūtānām_), fulfilling his father&#x27;s command to the very end (_pitur nirdeśapāragaḥ_), this eldest of Daśaratha&#x27;s sons is preeminent in virtues (_guṇavattaraḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निर्देशो नियोगस्तत्पारगः । तस्य समासकल्पत्वादेवमुक्तम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शरण्य इति । सर्वभूतानां शरण्यः शरणेहितः पुत्राणां मध्ये गुणवत्तरः  
+राजलक्षणसंयुक्तः राज्यसंपदा संयुक्तः दशरथस्य ज्येष्ठः पुत्रः  
+पितुर्निर्देशपारगः निर्देशपाराय आज्ञापितसमाप्तये गच्छति सः अत एव  
+राज्याद्भ्रष्टस्त्यक्तराज्यः दिनक्षये प्रभया दिवाकर इव सीतया भार्यया  
+ऽनुगतो ऽयं रामः वने वस्तुं मया सार्धमिहागतः । श्लोकत्रयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -618,6 +829,15 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whom gifts above the rest adorn, 
+Lord of each high imperial sign,
+
+The glory of his kingly line, 
+Reft of his right, expelled from home,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -664,6 +884,11 @@ forests... nevertheless, followed by me...[4-4-9, 10]
 
 “Endowed with the marks of royalty (_rājalakṣaṇasaṃyuktaḥ_) and united with royal fortune (_rājyasampadā_), yet fallen from the kingdom (_rājyād bhraṣṭaḥ_), he has come here to dwell in the forest along with me,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संयुक्तः संयुज्यमानः । भ्रष्टः । किंचिन्निमित्तवशात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -673,6 +898,19 @@ forests... nevertheless, followed by me...[4-4-9, 10]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Came forth with me the woods to roam, 
+And Sitá too, his faithful dame,
+
+Forth with her virtuous husband came, 
+Like the sweet light when day is done
+
+Still cleaving to her lord the sun. And me his sweet perfections drew
+
+To follow as his servant true.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -732,6 +970,19 @@ resplendence when the day is abated... [4-4-11]
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Named Lakshman, brother of my lord
+
+Of grateful heart with knowledge stored 
+Most meet is he all bliss to share,
+
+Who makes the good of all his care. While, power and lordship caat away,
+
+In the wild wood he chose to stay, 
+A giant came,--his name unknown,--
+</details>
+
 <details><summary>मूलम्</summary>
 
 अहमस्यावरो भ्राता गुणैर्दास्यमुपागतः ।  
@@ -774,6 +1025,31 @@ knowledgeable one, and his younger brother, by name I am named as Lakshmana... [
 
 “I am the younger brother (_avaro bhrātā_) of this grateful and all-knowing prince (_kṛtajñasya bahujñasya_), having entered into servitude through his virtues (_guṇair dāsyam upāgataḥ_), and known by the name of Lakṣmaṇa.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अवरः कनीयान् । दास्यमुपागतः । अस्येति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अहमिति । भवानस्य क इत्याकाङ्क्षायामाह अस्यावरो भ्राता एतदभिप्रायेण  
+भ्रातास्मि । अहं तु गुणैर्दास्यमुपागतः गुणवशीकृतहृदयः सन् तस्य दासो  
+ऽस्मि । यद्यपि परवानस्मीत्यादौ स्वरूपप्रयुक्तदास्यमुक्तं तथापि  
+योग्यताप्रकर्षात् गुणोत्तम्भितं तद्दास्यमिति तदविरोधो द्रष्टव्यः ।  
+उपेत्यनेन सर्वदेशसर्वकालसर्वावस्थोचितसर्वविधकैङ्कर्यं प्राप्त इत्युच्यते  
+। इदमपि कैङ्कर्यं तन्मुखोल्लासार्थम्, न तु मदर्थमित्याह कृतज्ञस्य  
+बहुज्ञस्येति । अल्पमिति कृतं बहुतया जानत इत्यर्थः । इदमपि कैङ्कर्यं  
+सहजमित्याशयेनाह नाम्ना लक्ष्मणो नामेति । स्वनामतः कैङ्कर्यलक्ष्मीसम्पन्न  
+इति प्रसिद्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अहमिति । कृतज्ञस्य बहुज्ञस्य अस्य रामस्य  
+गुणैर्विलक्षणवात्सल्यादिभिर्दास्यमुपागतः प्राप्तः लक्ष्मणो नाम अवरो  
+भ्राता ऽहम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -793,6 +1069,11 @@ Lakṣmaṇa relates how a shape-shifting Rākṣasa abducted Sītā in their ab
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And stole the princess left alone.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -857,6 +1138,38 @@ woods his wife is stolen, paving a way for him to embark on his above mission.
 
 **14:** “—was in a solitary place (_rahite_), his wife was abducted by a shape-shifting Rākṣasa (_rakṣasāpahṛtā bhāryā kāmarūpiṇā_); nor is that Rākṣasa known by whom his consort was carried off.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रहिते आवाभ्यां रहिते काले । न ज्ञायते । विशिष्ट्येति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुखेत्यादिश्लोकद्वयमेकान्वयम् । यद्वा प्रथमश्लोकस्य पूर्वेणान्वयः ।  
+सहजत्वमुपपादयति सुखेति । महार्हस्य ऐश्वर्यसम्पन्नस्य वनवासश्रितस्य  
+दुःकितस्येत्यर्थः । तथा च समृद्धिदशायामसमृद्धिदशायां च दास्योक्त्या  
+सहजत्वमुपपादितम् । सहजमेव कैङ्कर्यम् । गुणास्तु तद्वर्धका इति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रक्षसेति । रहिते आवाभ्यां रहिते देश इत्यर्थ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुखार्हस्येति । सुखार्हस्य सकलसुखयोग्यस्य महार्हस्य महेन  
+सर्वपूज्यब्रह्मादित्रयेण अर्हस्य पूज्यस्य अत एव सर्वभूतहितात्मनः  
+सर्वभूतहितः आत्मा यस्य तस्य वनवासे रतस्य अत एव ऐश्वर्येण विहीनस्य  
+विहीनत्वेन प्रतीयमानस्य अस्य रामस्य भार्या रहिते आवाभ्यां शून्यसमये  
+कामरूपिणा रक्षसा अपहृता येनापहृता तद्रक्षश्च न ज्ञायते ।  
+श्लोकद्वयमेकान्वयि ॥ ४।४।१३,१४ ॥
+
+दनुरिति । दनुर्नाम दितेः पुत्रः शापात् हेतोः राक्षसतां गतः प्राप्तः  
+मार्गे आवाभ्यां सङ्गत इति शेषः, तेन राक्षसेन समर्थः सुग्रीवः आख्यातः  
+कथितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -868,6 +1181,20 @@ woods his wife is stolen, paving a way for him to embark on his above mission.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Dití's son who, cursed of yore.
+
+The semblance of a Rakshas wore, 
+To King Sugríva bade us turn
+
+The robber's name and home to learn. For he, the Vánar chief, would know
+
+The dwelling of our secret foe. Such words of hope spake Dití's son,
+
+And sought the heaven his deeds had won.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -923,6 +1250,32 @@ his demon-hood, moved skyward and went away to heavens while becoming self-lumin
 **15:** “A son of Diti named Danu (_danur nāma diteḥ putraḥ_), who had fallen into the state of a Rākṣasa through a curse (_śāpāt_), declared to us that Sugrīva, the capable lord of Vānaras—
 
 **16:** “—`of mighty valor, will know the abductor of your wife (_bhāryāpahāriṇam_).&#x27; Having spoken thus, Danu went shining to heaven (_svargaṃ bhrājamāno divaṃ gataḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दनुः कबन्धः ऽस ज्ञास्यतिऽ इत्याख्यातः ।
+
+स्वर्गं गन्तुं दिवमाकाशं गत उत्पतितः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दनुरित्यादिसार्धश्लोकमेकं वाक्यम् । स ज्ञास्यतीति तेन आख्यात इति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्कथनप्रकारमाह स इति । महावीर्यः स सुग्रीवः तव भार्यापहारिणं ज्ञास्यति  
+एवमुक्त्वा भ्राजमानो दनुः तत्पुत्रः सुखं यथा भवति तथा स्वर्गं गतः अत एव  
+अहं रामश्च शरणम् आश्रयभूतं रक्षाकाङ्क्षिणं वा सुग्रीवं गतौ प्राप्तौ,  
+पृच्छतः ते तवाग्रे एतत्सर्वं याथातथ्येन आख्यातं कथितम् ।  
+श्लोकद्वयमेकान्वयि ॥ ४।४।१६,१७ ॥
+
+रामे रक्षणसामर्थ्यमस्तीति सुग्रीवविश्वासं द्रढयितुं रामगुणान्पुनः  
+पुनर्वर्णयन्नाह एष इत्यादिभिः । पूर्वमयोध्यायामिति शेषः, वित्तानि  
+दत्त्वा याचकेभ्यो यथेच्छं समर्प्य अनुत्तमं सर्वोत्कृष्टं यशः प्राप्य  
+नाथं रक्षाकामं सुग्रीवमिच्छति रक्षकत्वेन प्राप्तुं वाञ्छतीत्यर्थः
 </details>
 </details>
 
@@ -989,6 +1342,13 @@ have our recourse to Sugreeva alone... [4-4-17]
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Thou hast my tale. From first to last
+
+Thine ears have heard whate'er has past. Rama the mighty lord and I
+</details>
+
 <details><summary>मूलम्</summary>
 
 एष दत्त्वा च वित्तानि प्राप्य चानुत्तमं यशः ।  
@@ -1031,6 +1391,21 @@ was the lord of this world earlier, now accepts the lordship of Sugreeva... [4-4
 
 “Having formerly bestowed riches (_dattvā ca vittāni_) and attained unsurpassed renown (_anuttamaṃ yaśaḥ_), he who was heretofore the protector of the world (_lokanāthaḥ_) now desires Sugrīva as his protector (_nātham icchati_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नाथं रक्षकमिच्छति । दैवगत्येति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परत्वसौशील्ये दर्शयति एष इति । त्रैलोक्यनाथत्वमेव सुग्रीवनाथत्वेच्छायां  
+हेतुः । परत्वं विना सौशील्यस्यागुणत्वात् । इच्छति लप्स्यते न वा  
+स्वयमभिलषति । अपर्यनुर्योज्या हि स्वतन्त्रा इति भावः । चकारेण लब्धा  
+चेत्युच्यते । अनुत्तमं परत्वापेक्षया ऽवतारप्रयुक्तातिशयवत् । लोकनाथः  
+सर्वलोकैर्याच्यमानः सर्वस्वामी च । "नाधृ नाथृ याच्ञोपतापैश्वर्याशीष्षु"  
+धातुः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1048,6 +1423,22 @@ Emphasizing the poignant reversal of fortune, Lakṣmaṇa pleads that Rāma—w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For refuge to Sugríva fly. The prince whose arm bright glory gained.
+
+O'er the whole earth as monarch reigned, 
+And richest gifts to others gave,
+
+Is come Sugríva's help to crave; 
+Son of a king the surest friend
+
+Of virtue, him who loved to lend 
+His succour to the suffering weak,
+
+Is come Sugríva's aid to seek. Yes, Raghu's son whose matchless hand
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1094,6 +1485,13 @@ daughter-in-law, such a shelterer's son Rama is now taking shelter under Sugreev
 
 “He whose daughter-in-law (_snuṣā_) was Sītā, and who was a refuge (_śaraṇyaḥ_) and a lover of righteousness (_dharmavatsalaḥ_)—his son, himself a refuge, has come to Sugrīva for refuge (_śaraṇaṃ gataḥ_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सीतेति । यस्य स्नुषा पुत्रवधूः सीता आसीत् तस्य शरण्यस्य पुत्रः शरण्यः  
+शरणहितः धर्मवत्सलः धर्मविषयकवात्सल्यवान् रामः शरणं रक्षाकामं सुग्रीवं  
+गतः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1103,6 +1501,16 @@ daughter-in-law, such a shelterer's son Rama is now taking shelter under Sugreev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Protected all this sea-girt land, 
+The virtuous prince, my holy guide,
+
+For refuge seeks Sugríva's side. His favour sent on great and small
+
+Should ever save and prosper all. He now to win Sugríva's grace
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1141,6 +1549,12 @@ for all in earlier times... such a Raaghava, my mentor, is now seeking refuge wi
 
 “That righteous-souled Rāghava, my elder brother (_gurur me_), who was formerly the refuge and protector of the entire world (_sarvalokasya śaraṇyaḥ śaraṇam_), has now come to Sugrīva for refuge!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्वेति । सर्वलोकस्य शरण्यः शरणहितः शरणं रक्षकश्च मे गुरू राघवः शरणं  
+रक्षाकामं सुग्रीवं गतः प्राप्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1150,6 +1564,15 @@ for all in earlier times... such a Raaghava, my mentor, is now seeking refuge wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Has sought his woodland dwelling-place. [^gr4_4_4_p2_n1] [^gr4_4_4_p2_n2]
+
+[^gr4_4_4_p2_n1]: Possessed of all the auspicious personal marks that indicate capacity of universal sovereignty. See Book I. p. 2, and, Note 3.
+
+[^gr4_4_4_p2_n2]: Kabandha. See Book III. Canto LXXlII.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1193,6 +1616,20 @@ seeking benefaction from the lord of monkeys... [4-4-21]
 
 “Upon whose grace (_yasya prasāde_) these creatures would ever find grace and happiness (_prasīdeyuḥ_)—that very Rāma now longs for the grace of the lord of Vānaras (_vānarendrasya prasādam abhikāṅkṣate_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यस्य प्रसाद इति । इमाः प्रजाः सततं प्रसीदेयुः  
+तत्प्रसादलब्धसकलपुरुषार्थतया सर्वदा प्रसन्निचित्ता भवेयुः ।  
+वानरेन्द्रस्य स्वप्रसाद्यप्रजैकदेशक्षुद्रतरजनस्य प्रसादमभिकाङ्क्षते  
+स्वतन्त्रेच्छस्य नियन्तुमशक्यत्वादिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यस्येति । यस्य रामस्य प्रसादे इमाः प्रजाः सततं प्रसीदेयुः स रामः  
+वानरेन्द्रस्य सुग्रीवस्य प्रसादं प्रसन्नतामभिकाङ्क्षते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1204,6 +1641,24 @@ seeking benefaction from the lord of monkeys... [4-4-21]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Son of a king of glorious fame;-- 
+Who knows not Das'aratha's name?--
+
+From whom all princes of the earth 
+Received each honour due to worth;--
+
+Heir of that best of earthly kings, 
+Ráma the prince whose glory rings
+
+Through realms below and earth and skies, 
+For refuge to Sugríva flies.
+
+Nor should the Vánar king refuse 
+The boon for which the suppliant sues,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1263,6 +1718,40 @@ shelter under monkeys lord Sugreeva... [4-4-22, 23]
 
 **23:** “—his first-born son (_pūrvajaḥ putraḥ_), renowned throughout the three worlds (_triṣu lokeṣu viśrutaḥ_), Rāma, has come for refuge to Sugrīva, lord of Vānaras!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वगुणोपेताः । मूर्धाभिषिक्ता इति यावत् । सदा
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+येनेत्यादिश्लोकद्वयमेकान्वयम् । येन सततं सर्वगुणोपेताः सर्वोपचारोपेता  
+यथा भवन्ति तथा सदा मानिताः । वानरेन्द्रं वनमात्रप्रसिद्धशाखामृगमिति  
+सौशील्यातिशयध्वनिः ॥ ४।४।२३,२४ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सर्वलोकस्येति । शरण्यः प्राप्यः । शरणं रक्षकम् ॥ ४।४।२१,२२ ॥
+
+येनेति । सततं सर्वगुणोपेताः सदा राज्ञा मानिता इति सम्बन्धः ॥ ४।४।२३,२४ ॥
+
+शोकाभिभूत इति । शोकाभिभूते शोकाविष्टे । शोकार्त्ते शोकपीडिते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+येनेति । येन दशरथेन पृथिव्यां सर्वपार्थिवा मानितः स्वसेवकत्वेन सत्कृताः  
+तस्य पूर्वजः पुत्रः अयं रामः शरणं रक्षाकामं सुग्रीवम् आगतः । एतेन  
+सुग्रीवेप्सितसिद्धिरवश्यं भवितेति सूचितं तेन तस्य भाग्यातिशयः सूचितः ।  
+श्लोकद्वयमेकान्वयि ॥ ४।४।२२,२३ ॥
+
+शोकेति । शोकाभिभूते शोकपराभवकारिणि इदानीं शोकार्ते शोकपीडितत्वेन  
+प्रतीयमाने रामे शरणं रक्षाकामं सुग्रीवं गते प्राप्ते सति सुग्रीवः यूथपैः  
+सह प्रसादं स्वप्रसन्नतां कर्तुमर्हति । एतेन इतःप्रभृति सुग्रीवे भयं न  
+प्राप्स्यतीति सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1272,6 +1761,12 @@ shelter under monkeys lord Sugreeva... [4-4-22, 23]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But with his forest legions speed 
+To save him in his utmost need.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1319,6 +1814,12 @@ Lakshmana said thus to Hanuma. [4-4-24]
 
 “When Rāma, overwhelmed by grief (_śokābhibhūte_) and stricken with sorrow (_śokārte_), has come for refuge, Sugrīva together with his troop-leaders (_saha yūthapaiḥ_) ought to show him grace (_prasādam_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शोकेनाभिभूते शोकपरतन्त्रे । शोकार्ते शोकपीडिते । कर्मपरतन्त्रं शोकाकुलं  
+स्वजनमालोक्य स्वयं शोकाकुलस्यचार्यमुखं विनोभयशोकानुद्धारादिति भावः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1336,6 +1837,15 @@ Moved by Lakṣmaṇa's tearful words, Hanūmān replies that Sugrīva—himself
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sumitrá's son, his eyes bedewed 
+With piteous tears, thus sighed and sued.
+
+Then, trained in all the arts that guide 
+The speaker, Hanumán replied:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1381,6 +1891,12 @@ lettered Hanumaan said this in his return. [4-4-25]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Unto the son of Sumitrā (_saumitrim_), who was speaking thus piteously (_karuṇam_) while shedding tears (_sāśrupātanam_), Hanūmān, skilled in speech (_vākyaviśāradaḥ_), replied with these words:
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवं ब्रुवाणं साश्रुपातनम् अश्रुपातनसहितं करुणं दयावन्तं  
+सौमित्रिं हनूमान् प्रत्युवाच
 </details>
 </details>
 
@@ -1434,6 +1950,14 @@ the chief of monkeys Sugreeva, for your advent is godsend... [4-4-26]
 
 “Persons of such a kind (_īdṛśāḥ_), endowed with intellect (_buddhisampannāḥ_), who have conquered anger and subdued their senses (_jitendriyāḥ_), ought to be beheld by the lord of Vānaras; by good fortune (_diṣṭyā_) you have come within his sight!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह ईदृशेति । ईदृशाः भवत्सदृशाः बुद्धिसंपन्नाः  
+दर्शनमस्मद्दृष्टिपथं प्राप्ताः दिष्ट्या अतिभाग्योदयमेतत् अत एव  
+वानरेन्द्रेण सुग्रीवेण द्रष्टव्याः समीपतो ऽवलोकयितव्याः । एतेन तत्र  
+भवद्भ्यां गन्तव्यमिति सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1443,6 +1967,21 @@ the chief of monkeys Sugreeva, for your advent is godsend... [4-4-26]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Yea, lords like you of wisest thought, 
+Whom happy fate has hither brought,
+
+Who vanquish ire and rule each sense, 
+Must of our lord have audience.
+
+Reft of his kingdom, sad, forlorn, 
+Once Báli's hate now Báli's scorn,
+
+Defeated, severed from his spouse, 
+Wandering under forest boughs,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1498,6 +2037,21 @@ own brother Vali, that Sugreeva is roaming about forests fearing him alone, his 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Child of the Sun, our lord and king 
+Sugríva will his succours bring,
+
+And all our Vánar hosts combined 
+Will trace the dame you long to find.'
+
+With gentle tone and winning grace 
+Thus spake the chief of Vánar race,
+
+And then to Raghu's son he cried: 
+'Come, haste we to Sugrivá's side.'
+</details>
+
 <details><summary>मूलम्</summary>
 
 करिष्यति स साहाय्यं युवयोर्भास्करात्मजः ।  
@@ -1540,6 +2094,30 @@ like Vanara-s in searching Seetha..." [4-4-28]
 
 “That son of the Sun-god (_bhāskarātmajaḥ_), Sugrīva, together with us (_saha cāsmābhiḥ_), will render assistance (_kariṣyati sa sāhāyyam_) unto you both in the thorough search for Sītā (_sītāyāḥ parimārgaṇe_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तद्वचः । ऽसचिवोऽयं कपीन्द्रस्य सुग्रीवस्य महात्मनः । तमेव काङ्क्षमाणस्य ममान्तिकमुपागतः ॥ ऽ इति रामवचः ऽमहात्मनःऽ इति सोपचारप्रयोगतः सुग्रीवविषये मधुरभावं सौम्यभावं श्रुत्वा ऽतमेव काङ्क्षमाणःऽ इत्यनेन सुग्रीवे रामः किंचित्कृत्यवानिति विज्ञाय प्रहृष्टः सुग्रीवं सुग्रीवाभिमतसिद्धिं मनसा गतो दृष्टवान् ।  
+१८ ॥ यः शरण्यो धर्मवत्सलश्चासीदित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+करिष्यतीति । परिमार्गणे साहाय्यं करिष्यति ततः परं भवतोरग्रे का  
+शत्रुवार्तेति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्र गमने भवतो ऽपि प्रयोजनं सेत्स्यनीत्याह-- स इति द्वाभ्याम् । स  
+सुग्रीवः वालिना कृतवैरः अत एव विनिकृतः निःसारितः अत एव राज्याद्विभ्रष्टः  
+अत एव हृतदारः अत एव त्रस्तः सन् वने वसतीति शेषः, अतः अस्माभिः सह  
+भास्करात्मजः स सुग्रीवः सीतायाः परिमार्गणे अन्वेषणे साहाय्यं करिष्यति ।  
+श्लोकद्वयमेकान्वयि ॥ ४।४।२७,२८ ॥
+
+इतीति । मधुरया गिरा इत्येवमुक्त्वा साधु यथा भवति तथा सुग्रीवं गच्छावः  
+इति श्लक्ष्णं वचः हनुमान्राघवं बभाषे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1549,6 +2127,24 @@ like Vanara-s in searching Seetha..." [4-4-28]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He spoke, and for his words so sweet 
+Good Lakshman' paid all honour meet;
+
+Then turned and cried to Raghu's son: 
+'Now deem thy task already done,
+
+Because this chief of Vánar kind, 
+Son of the God who rules the wind,
+
+Declares Sugríva's self would be 
+Assisted in his need by thee.
+
+Bright gleams of joy his cheek o'erspread 
+As each glad word of hope he said;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1647,6 +2243,12 @@ to an envoy, and spoke this to Rama... [4-4-30]
 
 Duly honoring (_pratipūjya yathānyāyam_) Hanūmān as he spoke thus, righteous-souled Lakṣmaṇa then addressed these words to Rāghava:
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । धर्मात्मा लक्ष्मणः एवं ब्रुवन्तं हनुमन्तं यथान्यायं प्रतिपूज्य  
+सत्कृत्य राघवं राममिदं प्रोवाच
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1709,6 +2311,28 @@ them seems to fulfil your mission... [4-4-31]
 
 “Just as this joyful monkey, the son of the Wind-god (_mārutātmajaḥ_), declares, that [Sugrīva] too has arrived with a purpose to accomplish (_kṛtyavān_); you have already accomplished your purpose (_kṛtakṛtyo &#x27;si_), O Rāghava!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कपिरिति । अयं हृष्टः सन् यथा यथार्थं कथयते यथार्थकथने हृष्टत्वं हेतुः ।  
+सीतापरिमार्गणं करिष्यतीति यथार्थमेव । सो ऽपि सुग्रीवः कृत्यवान् प्राप्तः  
+जातः तस्मात् कृतकृत्यो ऽसि
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कपिरिति । हे राघव सम्प्राप्तो ऽयं कपिः हृष्टः मद्वाक्यश्रवणात्सञ्जातहर्षः । सो ऽपि सुग्रीवो ऽपि कृत्यवानिति यथा कथयते अतः कृतकृत्यो ऽसीति योजना ॥ ४।४।३५,३६ ॥
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां चतुर्थः सर्गः ॥ ४ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह कपिरिति । मारुतात्मजो ऽयं कपिः हृष्टः सन् यथा यथावत्कथयते  
+तदाकारमाह सुग्रीवो ऽपि कृत्यवान् त्वत्तः स्वप्रयोजनसिद्ध्यभिलाषी अतः  
+संप्राप्तः इहागतस्त्वं कृतकृत्यः सिद्धस्वप्रयोजनो ऽसि । एतेन  
+नष्टाश्वदग्धरथन्यायेन द्वयोः सख्यमेव द्वयोः कार्यसाधकं भवितेति ध्वनितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1718,6 +2342,12 @@ them seems to fulfil your mission... [4-4-31]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And ne'er will one so valiant deign 
+To cheer our hearts with hope in vain.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1765,6 +2395,18 @@ Hanuma, isn't it!" So said Laskhmana to Rama [4-4-32]
 
 “Bright is the complexion of his face (_prasannamukhavarṇaś ca_), and he speaks clearly and joyfully (_vyaktaṃ hṛṣṭaś ca bhāṣate_); the heroic Hanūmān, son of the Wind-god, will not utter an untruth (_nānṛtaṃ vakṣyate_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हृष्टपदसूचितं विवृणोति प्रसन्नेति । वक्ष्यते वक्ष्यति । अनृतं न  
+वदेदित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रसन्नेति । हृष्टः अत एव प्रसन्नमुखवर्णः मारुतात्मजो हनुमान् व्यक्तं  
+स्पष्टं भाषते अनृतं च न वक्ष्यते वक्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1774,6 +2416,15 @@ Hanuma, isn't it!" So said Laskhmana to Rama [4-4-32]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He spoke, and Hanúmán the wise 
+Cast off his mendicant disguise,
+
+And took again his Vánar form, 
+Son of the God of wind and storm.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1820,6 +2471,13 @@ Raghava-s to go to the king of monkeys Sugreeva. [4-4-33]
 
 Then that exceedingly wise (_sumahāprājñaḥ_) Hanūmān, son of the Wind-god, took those two heroes, the Rāghavas, and went forth unto the king of monkeys (_harirājāya_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हनुमद्व़ृत्तान्तमाह तत इति । मारुतात्मजो हनुमान् वीरौ तौ राघवौ आदाय
+
+हरिराजाय सुग्रीवाय जगाम । "गत्यर्थानां" इति कर्मणि चतुर्थी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1829,6 +2487,15 @@ Then that exceedingly wise (_sumahāprājñaḥ_) Hanūmān, son of the Wind-god
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+High on his ample back in haste 
+Baghu's heroic sons he placed.
+
+And turned with rapid steps to find 
+The sovereign of the Vánar kind.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1872,6 +2539,13 @@ monkey's form, and mounting those two valiant ones onto his back he proceeded to
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Casting aside his mendicant&#x27;s guise (_bhikṣurūpaṃ parityajya_) and assuming his monkey form (_vānaraṃ rūpam āsthitaḥ_), that elephant among apes (_kapikuñjaraḥ_) mounted those two heroes upon his back (_pṛṣṭham āropya_) and set forth.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गमनाकारमाह भिक्षुरूपमिति । कपिकुञ्जरः कपिश्रेष्ठो हनुमान् भिक्षुरूपं  
+परित्यज्य वानरं रूपमास्थितः स्वीकारवान् सन् वीरौ रामलक्ष्मणौ  
+पृष्ठमारोप्य जगाम
 </details>
 </details>
 
@@ -1943,6 +2617,27 @@ gladly travelled to that mountain where Sugreeva is abiding, along with Rama and
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Of vast renown (_vipulayaśāḥ_), that foremost hero among apes, the son of the Wind-god, joyful as one whose purpose is accomplished (_kṛtakṛtyavat prahṛṣṭaḥ_), of mighty stride and auspicious mind, journeyed to the best of mountains (_girivaram_) together with Rāma and Lakṣmaṇa.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमत्किष्किन्धाकाण्डे  
+चतुर्थः सर्गः ॥ ४ ॥
+
+विपुलयशाः सर्वदेववरप्रसादेन विशालकीर्तिः कपिप्रवीरः सुग्रीवमपि नियन्तुं  
+समर्थः । अनेन भगवल्लाभ आचार्याधीन इत्युक्तम्
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने चतुर्थः सर्गः ॥ ४ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । विपुलयशाः बहुयशोविशिष्टः कृतकृत्यवत्सुग्रीवो रामश्च कृतकृत्य इति  
+वक्ता उरुविक्रमः पवनसुतः गिरिवरमृष्यमूकं रामलक्ष्मणाम्यां सह प्रयातः
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ किष्किन्धाकाण्डे  
+चतुर्थः सर्गः
 </details>
 </details>
 

@@ -50,6 +50,11 @@ Astonished that so small a fault drew a curse like Yama’s rod upon King Nṛga
 
 Hearing that speech of Rāma, Lakṣmaṇa, knower of supreme truth (_paramārthavit_), with palms joined in reverence (_prāñjaliḥ_), spoke these words to Rāghava of blazing splendor (_dīpta-tejasam_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामस्येत्यादि ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -80,6 +85,11 @@ Hearing that speech of Rāma, Lakṣmaṇa, knower of supreme truth (_paramārth
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For so slight an offense, O Kākutstha (_alpāparādhe kākutstha_), such a mighty curse was laid by those two brahmins upon the royal sage Nṛga (_śāpa īdṛśaḥ mahān nṛgasya rājarṣeḥ_), like a second rod of Yama (_yama-daṇḍa ivāparaḥ_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अल्पेति ॥ अल्पेप्यपराधे परीक्षार्थमागतत्वात् गोदानद्वारा द्विजाभ्यां नारदपर्वताभ्यां यमदण्ड इव महान् शापो दत्तः ॥ २-३ ॥
 </details>
 </details>
 
@@ -112,6 +122,11 @@ Hearing that speech of Rāma, Lakṣmaṇa, knower of supreme truth (_paramārth
 
 “Hearing himself burdened with that sin (_pāpa-saṃyuktam ātmānam_), O bull among men, what did King Nṛga say to those two brahmins filled with wrath (_dvijau krodha-samanvitau_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कथानाम् । श्रवणे इति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -142,6 +157,11 @@ Hearing that speech of Rāma, Lakṣmaṇa, knower of supreme truth (_paramārth
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thus addressed by Lakṣmaṇa, Rāghava spoke again: “Listen, O gentle one, to what that curse-stricken king did and spoke of old (_yathā pūrvaṃ sa rājā śāpa-vikṣataḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लक्ष्मणेनेति ॥ हे सौम्य, शापविक्षतः सन् स राजा यथा पूर्वमुवाच तच्छृण्विति योजना ॥ ४ ॥
 </details>
 </details>
 
@@ -185,6 +205,13 @@ _________________
 
 **6:** “Overwhelmed with grief (_duḥkhena susamāviṣṭaḥ_), King Nṛga addressed them and all the subjects as well (_sarvāś ca prakṛtīs tathā_): ‘Let my word be heard by you with attentive minds (_śrūyatāṃ me samāhitaiḥ_)!’”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेति ॥ अध्वनि व्योमाध्वनि गतौ ध्यानेन अमुकाविति विज्ञायेत्यर्थः । नैगमान् पौरान् ॥ ५ ॥
+
+तानिति ॥ श्रूयतामिति । वचनमिति शेषः ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -223,6 +250,11 @@ Announcing that Nārada and Parvata have departed after bearing him great dread,
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Nārada and Parvata, those auspicious and blameless sages (_bhadrau ... aninditau_), having delivered great dread to me (_mama dattvā mahad bhayam_), have departed to the triple heaven swift as the wind (_gatau tribhuvanaṃ ... vāyu-bhūtau_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नारद इति ॥ त्रिभुवनं ब्रह्मलोकमित्यर्थः ॥ ७ ॥
 </details>
 </details>
 
@@ -288,6 +320,11 @@ Announcing that Nārada and Parvata have departed after bearing him great dread,
 
 “‘Let the artisans fashion one chamber warding off rain (_varṣaghnam ekaṃ śvabhram_), another warding off winter cold (_himaghnam aparam_), and one pleasant to the touch warding off summer heat (_grīṣmaghnaṃ tu sukha-sparśam ekam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इक्ष्वाकूणामिक्ष्वाकुपुत्राणाम् । द्वादशमो द्वादशसंख्यापूरणः । संख्यादेरपि मडार्षः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -330,6 +367,30 @@ Announcing that Nārada and Parvata have departed after bearing him great dread,
 **11:** “‘Let every side around the chambers be made delightful (_kriyatāṃ ramaṇīyaṃ ca śvabhrāṇāṃ sarvato-diśam_); here I shall dwell in comfort until the revolution of the appointed time (_sukham atra vasiṣyāmi yāvat kālasya paryayaḥ_).
 
 **12:** “‘And let fragrant flowers ever be arranged in them (_puṣpāṇi ca sugandhīni kriyatāṃ teṣu nityaśaḥ_), so that they surround me to a distance of one and a half yojanas (_parivārya yathā me syur adhyardhaṃ yojanaṃ tathā_).’”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वं वसिष्ठवरणं ततोऽत्र्यादिवरणम् ।
+
+अन्तरं प्रतिपाल्येन्द्रयागसमाप्तिपर्यन्तावकाशं प्रतिपालय
+
+क्षाः ।  
+१३ ॥ हे पुत्र, धर्मनित्यो भूत्वा प्रजाः क्षत्रधर्मेण पालयेत्यादेरेवमुक्त्वेत्यनेनाष्टादशश्लोकस्थप्रथमपादेन संबन्धः ।  
+१४ ॥ तादृशेऽप्यल्पेऽपि ।  
+१५ ॥ कृतान्तः प्राचीनकर्म । कुशलः सुखदुःखप्रापणप्रभुः । व्यसनी व्यसनवान् । प्राप्तव्यानि प्राप्नोत्येवेत्यपि योजना । प्राप्तव्यान्येकत्र स्थले एव तिष्ठतो यत्नं विना प्राप्याणि । गन्तव्यानि स्वयमन्यत्र गत्वा प्राप्याणि ।  
+१६ ॥ लब्धव्यानि स्थले एव तिष्ठतो यत्नलभ्यानि । पूर्वे जात्यन्तरे । संपादितकारणानीति शेषः । सुखानि दुःखानि प्राप्तव्यादीनि प्राप्नोतीत्यर्थः । अनेन दुःखानुभवे नान्यो मूलम्, किं तु स्वकृतकर्मैवेत्युक्तम् ।  
+१७ ॥ सुकृतं सुष्ठु कृतम् ।  
+१८ ॥ संपादयामास संपादयांचकार । अनुभवति स्मेत्यर्थः ।  
+१९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे चतुःपञ्चाशः सर्गः ।  
+५४ ॥ अथ रामेण पुनर्ब्राह्मणापराधेन शापप्राप्तिकथाभाषणम् - एष ते इति । इह राज्ञामपराधविषये ।
+
+अध्यर्धं योजनं परिवार्य यथा पुष्पाणि स्युस्तथा क्रियतामित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुष्पाणि यथा अध्यर्धं योजनं परिवार्य स्युः तथा क्रियन्तामित्यर्थः ॥ १२-१३ ॥
 </details>
 </details>
 
@@ -466,6 +527,11 @@ Charging Vasu to protect his subjects by kṣatriya-dharma and not to grieve—s
 **16:** “‘One attains only what is destined to be attained (_prāptavyāny eva prāpnoti_), goes only where one is destined to go (_gantavyāny eva gacchati_), and gains only the sorrows and joys destined to be gained (_labdhavyāny eva labhate duḥkhāni ca sukhāni ca_) from deeds in a former birth (_pūrve jātyantare_); therefore, my child, give not way to despair (_vatsa mā viṣādaṃ kuruṣva ha_)!’
 
 **17:** “Having thus spoken to his son there, that renowned king, O bull among men, departed to dwell in that well-built chamber (_śvabhraṃ jagāma sukṛtaṃ vāsāya_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्वे जात्यन्तरे । प्राप्तव्यान्येव प्राप्नोति गन्तव्यान्येव गच्छति । लब्धव्यान्येव लभते दुःखानि च सुखानि च ॥ १६-१८ ॥
 </details>
 </details>
 

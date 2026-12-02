@@ -53,6 +53,11 @@ _________________
 
 Having recounted this to Rāma (_etad ākhyāya rāmāya_), the great sage born of the pitcher (_maharṣiḥ kumbha-sambhavaḥ_) began a further narration within this very tale (_asyām evāparaṃ vākyaṃ kathāyām upacakrame_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एतदित्यादि ॥ अस्यामेवापरं वाक्यमिति । प्रोक्तदानकथायामेव संबद्धं अपरं तत्पृष्टोत्तरभूतं कथान्तरमित्यर्थः ॥ १-२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -265,6 +270,11 @@ _________________
 
 “To him, speaking thus, maddened by delusion and lust (_mohonmattasya kāminaḥ_), the daughter of Bhārgava gently spoke these conciliatory words to the king (_vacaḥ sānunayaṃ nṛpam_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भार्गवः शुक्रः तस्यायमपि भार्गवः तम् ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -298,6 +308,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Know me to be the daughter of Bhārgava (_bhārgavasya sutāṃ viddhi_), the godlike sage of effortless deeds (_devasyākliṣṭa-karmaṇaḥ_), Arajā by name, O lord of kings (_arajāṃ nāma rājendra_), his eldest, dwelling in the hermitage (_jyeṣṭhām āśrama-vāsinīm_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+९ ॥ कुर्वतः । दण्डमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मोहेन काममोहेन । उन्मत्तः उचितानुचितवचनकर्मविवेकरहितः ॥ ७-९ ॥
 </details>
 </details>
 
@@ -380,6 +400,24 @@ _________________
 
 **11:** “‘Otherwise the fruit for you shall be fraught with dread (_bhaved ghorābhisaṃhitam_), for in wrath this father of mine could burn up even the three worlds (_trailokyam api nirdahet_); yet if solicited, O faultless-limbed one, my father will bestow me upon you (_dāsyate ... tava mā yācitaḥ pitā_).’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१० ॥ समाधिना प्रणवानुसंधानसहितचित्तैकाग्र्येण, अत एव ब्रह्मलोकं जगाम ।
+
+१२ ॥ बहुरूपैर्यज्ञदानतपोलक्षणैः ।
+
+१३ ॥ पूर्वजाञ्ज्येष्ठान् ।
+
+१४ ॥ दण्डेति नामकरणं पितुः सर्वज्ञत्वादन्वर्थावसायपूर्वक मित्याह — अवश्यमिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यदि वा अन्यत् कामभोगानुकूलम् ॥ १० ॥
+
+घोराभिसंहितं महानर्थसंबद्धम् ॥ ११-१३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -413,6 +451,15 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “To Arajā speaking thus (_evaṃ bruvāṇām arajām_), Daṇḍa, fallen under the sway of lust (_kāma-vaśaṃ gataḥ_) and crazed with passion (_madonmattaḥ_), placed his joined palms upon his head (_śirasy ādhāya cāñjalim_) and replied:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१६ ॥ पर्वतरोधसि पर्वततटप्राये ।
+
+१९ ॥ शक्रोऽत्र बलिः ।
+
+२० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीये आदिकाव्य उत्तरकाण्ड एकोनाशीतितमः सर्गः ।
 </details>
 </details>
 
@@ -456,6 +503,17 @@ _________________
 
 “‘Show me favor, O fair-hipped one (_prasādaṃ kuru suśroṇi_); you ought not to waste time (_na kālaṃ kṣeptum arhasi_), for on your account my very life-breaths are bursting asunder, O lovely-faced one (_tvatkṛte hi mama prāṇā vidīryante varānane_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवमुक्तोपोद्घातं प्रकृतकथामाह — एतदिति । अस्यामेवापरं वाक्यमुपक्रान्तकथायामेव संबद्धम् । तत्पृष्ठोत्तरभूतमित्यर्थः ।
+
+२ ॥ भार्गवः शुक्रस्तत्संबन्धनमाश्रममुपाक्रामदगमत् ।
+
+६ ॥ मोहेन रागमोहेनोन्मत्तस्योचितानुचितविवेक रहितस्य ।
+
+९ ॥ यदि वान्यत्कामभोगानुकूल्यं तर्हि धर्मदृष्टेन सत्पथा सन्मार्गेण मां वरयस्व ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -489,6 +547,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Should death befall me upon winning you, or a terrible curse (_tvāṃ prāpya me vadho vā syāc chāpo vā yadi dāruṇaḥ_), [so be it]! Embrace me who am devoted to you, O timid one, clinging to you in utter distress (_bhaktaṃ bhajasva māṃ bhīru bhajamānaṃ suvihvalam_)!’
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कालं क्षेप्तुं विलम्बं कर्तुमित्यर्थः ॥ १४ ॥
 </details>
 </details>
 
@@ -557,6 +620,18 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Having committed this most dreadful, atrocious deed (_etam arthaṃ mahāghoraṃ ... kṛtvā sudāruṇam_), Daṇḍa swiftly departed for his peerless city of Madhumanta (_nagaraṃ prayayāv āśu madhumantam anuttamam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१० ॥ अन्यथा-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्वां प्राप्य मे यदि वधादिर्भवेत् । भवतु नामेति शेषः ॥ १५ ॥
+
+विस्फुरन्तीं विलुठन्तीम् ॥ १६ ॥
 </details>
 </details>
 
@@ -630,6 +705,11 @@ _________________
 <details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
 
 श्रीवाल्मीकि विरचित आर्षरामायण आदिकाव्यद उत्तर काण्डदल्लि ऎप्पत्तॊम्भत्तनॆय सर्ग पूर्णवायितु. ॥79॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रतीक्षन्ती पितरमास्त इति शेषः । प्रतीक्षन्ते स्म संत्रस्तेति पाठः ॥ १८ ॥
 </details>
 </details>
 

@@ -65,6 +65,18 @@ _________________
 
 **2:** Dark as a blue rain-cloud (_nīla-jīmūta-saṅkāśaḥ_) and wearing earrings of burnished gold (_tapta-kāñcana-kuṇḍalaḥ_), he took along his unmarried daughter (_kanyāṃ duhitaraṃ gṛhya_), who resembled Śrī without her lotus (_vinā padmam iva śriyam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कन्यामविवाहिताम् । विनापद्मं पद्मं त्यक्त्वा स्थिताम् ।
+
+अमरसंकाशमृषिपुत्रत्वेऽपि प्राप्तदेवरूपम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विना पद्मं पद्मं त्यक्त्वा स्थितां ॥ २-५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -109,6 +121,11 @@ _________________
 
 **4:** Going to visit his father (_pitaraṃ draṣṭum_), the mighty son of Pulastya (_pulastya-tanayaṃ vibhum_). Beholding him, who resembled an immortal (_amara-saṅkāśam_), moving at will (_svacchandam_) and radiant as the sun (_tapanopamam_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तं दृष्ट्वा पुनारसातलं प्रविष्ट इत्यर्थः । ऽरसातलात्प्रविष्टः सन्मर्त्यलोकम्ऽ इति पाठे उक्तानुवाद एवायम् । इत्येवं चिन्तयामासेत्यन्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -141,6 +158,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Returning from the mortal world into Rasātala (_rasātalaṃ praviṣṭaḥ san martyalokāt_) filled with wonder (_sa-vismayaḥ_), that sagacious counselor among the rākṣasas (_rākṣasānāṃ mahāmatiḥ_) reflected thus:
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राक्षसानां श्रेयः किंकृतं स्यात् केनोपायेन कृतं स्यात् । कथं वयं वर्धेमहीत्येवं चिन्तयामासेति योजना ॥ ६ ॥
 </details>
 </details>
 
@@ -192,6 +214,16 @@ _________________
 
 **7:** “Daughter, this is the time for giving you in marriage (_pradāna-kālo ’yam_); your youth is passing away (_yauvanaṃ vyativartate_). Yet out of fear of rejection (_pratyākhyānāc ca bhītaiḥ_), you are not sought in marriage by suitors (_na varaiḥ pratigṛhyase_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रत्याख्यानाद्भीतैः प्रत्याख्यानशङ्कया भीतैर्न वरैः परिगृह्यसे याच्यसे । यद्वा प्रत्याख्यानभीतैरस्माभिस्त्वं वरैर्न प्रतिगृह्यसे प्रतिग्रहं न कार्यसे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रत्याख्यानात् भीतैरस्माभिस्त्वं वरैर्न प्रतिगृह्यसे । प्रतिग्रहं न प्राप्नोषीत्यर्थः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -224,6 +256,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “On your account all of us, whose minds are set on righteousness (_dharma-buddhayaḥ_), are sorely constrained (_yantritāḥ_); for you are endowed with every virtue (_sarva-guṇopetā_), like Fortune incarnate (_śrīḥ sākṣād iva_), my little daughter.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वत्कृते तव विशिष्टवरलाभार्थं यन्त्रिताः कृतप्रयासाः । धर्मबुद्धयो विवाहधर्मसिद्धिनिमित्तं विचारवन्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यन्त्रिताः कृतप्रयासाः । धर्मबुद्धयः विवाहधर्मनिमित्तचिन्तावन्तः ॥ ८ ॥
 </details>
 </details>
 
@@ -404,6 +446,16 @@ _____________
 
 Shifting from narrative _Anuṣṭubh_ to the stately twelve-syllable _Vaṃśastha_ meter, the concluding stanza summarizes in advance the great tapasya that Rāma will ask Agastya to unpack in Sarga 10. **Śivasahāya** paraphrases the closing action cleanly: performing peerless austerity there with his brothers, Rāvaṇa gratified Grandfather Brahmā, who in delight granted victory-bringing boons (पितामहं ब्रह्माणमतोषयत् अत एव तुष्टः पितामहः जयावहान् वरान् ददौ). Thus Sarga 9 completes its dramatic arc from Sumālī’s exile in Rasātala to the threshold of Rāvaṇa’s world-shaking sovereignty.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कन्यापितृत्वस्य दुःखत्वमेवाह-न ज्ञायत इति । को वरयेदिति न ज्ञायते इति दुःखम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कन्यापितृत्वस्य दुःखत्वमेव प्रदर्शयति – न ज्ञायत इति ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -436,6 +488,20 @@ Shifting from narrative _Anuṣṭubh_ to the stately twelve-syllable _Vaṃśas
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Her mother’s lineage (_mātuḥ kulam_), her father’s lineage (_pitṛ-kulam_), and the family into which she is given (_yatra caiva pradīyate_)—a daughter ever keeps three families suspended in anxiety (_kulatrayaṃ ... saṃśaye sthāpya tiṣṭhati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मे प्राशस्त्यं भवद्भिरुच्यते तत्राह-न चान्य इति । तदपि प्राशस्त्यं तवैवेति भावः । राक्षसान्हन्ता । तृन् । ऽन लोक-ऽ इति षष्ठीनिषेधः । देवकण्टकान्देवपीडाकरान्देवशत्रून् । यस्त्वं हन्ता स नारायणमृते नारायणं विनान्यो न केवलमनुष्यो न ।  
+२५ ॥ उक्तमेवार्थमन्वयमुखेनाह-भवानिति । उत्पन्नो मायया गृहीतदेहः ।  
+२९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डेऽष्टमः सर्गः ।  
+रसातलादिति । निःसृतेति शेषः ।  
+१० ॥ वरणानन्तरमपि दुःखमेवेत्याह-मातुः कुलमिति । संशये स्थाप्य तिष्ठति । कथमस्याश्चारित्रभ्रंशो न भविष्यतीत्येवं कुलत्रयं चिन्ताक्रान्तं भवतीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ वरणानन्तरमपि विशिष्य दुःखहेतुत्वं कन्याया इत्याह – मातुरिति ॥ संशये स्थाप्य तिष्ठतीति । कथमस्याश्चारित्रभ्रंशो न भविष्यतीति कुलत्रयं चिन्ताकुलमेव सदा भवतीत्यर्थः ॥ १०-१३ ॥
 </details>
 </details>
 
@@ -502,6 +568,11 @@ Shifting from narrative _Anuṣṭubh_ to the stately twelve-syllable _Vaṃśas
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Such sons will surely be born to you (_īdṛśās te bhaviṣyanti putrāḥ_), my daughter—of this there is no doubt (_na saṃśayaḥ_)—equal to the sun in splendor (_tejasā bhāskara-samaḥ_), just like this Lord of Wealth [Kubera] (_yādṛśo ’yaṃ dhaneśvaraḥ_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कीदृशास्तत्राह—यादृशोऽयं धनेश्वर इति ।
 </details>
 </details>
 
@@ -577,6 +648,16 @@ Hearing those words of his, that maiden (_kanyakā_), out of reverence for her f
 
 At that very moment, O Rāma (_etasminn antare rāma_), the twice-born son of Pulastya (_pulastya-tanayo dvijaḥ_) was attending upon the _agnihotra_ fire-sacrifice (_agnihotram upātiṣṭhat_), like a fourth sacrificial fire (_caturtha iva pāvakaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपातिष्ठत् । प्रदोषेऽग्निहोत्रं कृतवानित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपातिष्ठत् प्रदोषे अग्निहोत्रं कृतवानित्यर्थः ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -609,6 +690,16 @@ At that very moment, O Rāma (_etasminn antare rāma_), the twice-born son of Pu
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Giving no thought to that dread hour (_avicintya tu tāṃ velāṃ dāruṇām_), out of regard for her father (_pitṛ-gauravāt_), that lovely lady (_bhāminī_) drew near before him (_upasṛtyāgratas tasya_) and stood with face bowed toward his feet (_caraṇādhomukhī sthitā_), repeatedly tracing the ground with the tip of her great toe (_vilikhantī muhur bhūmim aṅguṣṭhāgreṇa_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दारुणां तां वेलाम् । प्रदोषकालमित्यर्थः । पितृगौरवादुपसृत्य महाबलपराक्रमत्वेन ख्यातस्य सुमालिनः पुत्री, अहमतो न प्राकृतेनर्षिणानादरणीयेत्याशयेनेत्यर्थः । चरणमवलोकयदधः प्रवर्तितं मुखं यस्याः सा चरणाधोमुखी स्थिता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पितृगौरवात् पितरि बहुमानात् । चरणाधोमुखी चरणसमीपाधोमुखी । विलिखन्तीति चिन्तानुभावः ॥ १५-१६ ॥
 </details>
 </details>
 
@@ -646,6 +737,11 @@ Giving no thought to that dread hour (_avicintya tu tāṃ velāṃ dāruṇām_
 
 Beholding her—shapely of hip (_suśroṇīm_), with a countenance like the full moon (_pūrṇacandra-nibhānanām_), and glowing with her own radiance (_dīpyamānāṃ svatejasā_)—that supremely noble sage (_paramodāraḥ_) spoke to her:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अङ्गुष्ठाग्रेण मुहुर्भूमिं लिखन्त्यधोमुखी स्थितेति संबन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -680,6 +776,16 @@ Beholding her—shapely of hip (_suśroṇīm_), with a countenance like the ful
 **17:** “O auspicious one (_bhadre_), whose daughter are you (_kasyāsi duhitā_), and from where have you come hither (_kuto vā tvam ihāgatā_)? What errand brings you, and for what purpose (_kiṃ kāryaṃ kasya vā hetoḥ_)? Tell me truthfully, O fair one (_tattvato brūhi śobhane_)!”
 
 **18:** Thus addressed, that maiden joined her palms in reverence (_kṛtāñjaliḥ_) and replied: “Through your own spiritual power, O sage (_ātma-prabhāveṇa mune_), you ought to discern my wish (_jñātum arhasi me matam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं कार्यमस्माभिरनुष्ठेयं त्वं कस्य हेतोः किंनिमित्तमिहागता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुतः कस्माद्देशात् । किं कार्यं मया कर्तव्यं कस्य हेतोः कस्मै प्रयोजनाय ॥ १७ ॥
 </details>
 </details>
 
@@ -735,6 +841,13 @@ _________________
 
 **20:** Thereupon that sage entered into meditation (_gatvā munir dhyānam_) and spoke these words: “I have discerned, O auspicious one (_vijñātaṃ te mayā bhadre_), the reason that lies within your heart (_kāraṇaṃ yan manogatam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मे मतमभिमतं भर्तृपेक्षालक्षणम् । तस्य लज्जावशात्स्ववाचा कथनमनुचितमिति भावः ।
+
+स्ववक्तव्यांशमाह—किं त्विति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -787,6 +900,16 @@ _________________
 
 **23:** “You shall give birth, O fair-hipped one (_prasaviṣyasi suśroṇi_), to rākṣasas of savage deeds (_rākṣasān krūra-karmaṇaḥ_)!” Hearing those words of his, she fell prostrate at his feet (_praṇipatya_) and spoke:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कारणमागमनकारणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मे मतं त्वद्भर्तृकत्वाभिलाषित्वं ॥ १८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -832,6 +955,11 @@ Promising that her youngest son shall be righteous and worthy of his lineage, Vi
 **24:** “O revered lord (_bhagavan_), from you, a knower of Brahman (_tvatto ’haṃ brahmavādinaḥ_), I do not desire such utterly wicked sons (_īdṛśān putrān ... necchāmi sudurācārān_)! Deign to show me grace (_prasādaṃ kartum arhasi_)!”
 
 **25:** Addressed thus by that maiden, Viśravas, foremost among sages (_viśravā muni-puṅgavaḥ_), spoke again to Kaikasī, as the full moon addresses Rohiṇī (_pūrṇendur iva rohiṇīm_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भगवन्ब्रह्मवादिनस्त्वत्त ईदृशान्पुत्रान्नेच्छामि, अत उत्तमपुत्रार्थं प्रसादं कर्तुमर्हसीत्यन्वयः ।
 </details>
 </details>
 
@@ -904,6 +1032,16 @@ The birth of the king of the Rakṣas. While the Rakṣa-es are repeatedly menti
 
 Thus addressed, O Rāma, that maiden in the course of time (_kālena kenacit_) gave birth to a loathsome (_bībhatsam_), utterly terrifying creature in rākṣasa form (_rakṣorūpaṃ sudāruṇam_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पश्चिमः कनिष्ठः स मम वंशानुरूपो धर्मात्मा चेति न संशयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तच्च वक्तुं लज्जावशादनुचितमिति सूचयित्वा वक्तुमुचितमाह – किन्त्विति ॥ १९ ॥
+</details>
 </details>
 
 
@@ -952,6 +1090,15 @@ He had ten heads, huge fangs, and resembled a heap of dark collyrium. He had cop
 
 **29:** At the very instant he was born (_tasmiñ jāte tu tatkāle_), jackals with flaming morsels in their jaws (_sajvāla-kavalāḥ śivāḥ_) and flesh-eating birds (_kravyādāḥ_) circled round in sinister counter-clockwise rings (_apasavyāni maṇḍalāni pracakramuḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कारणं आगमनकारणं ॥ २० ॥
+
+तदेवाह – सुतेति ॥ २१ ॥
+
+दारुणान् क्रूरस्वभावान् । दारुणाकारान् कुरवेषान् । दारुणाभिजनप्रियान् दारुणाभिजने क्रूरबन्धौ राक्षसरूपे प्रियं येषां तान् ॥ २२-२८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -989,6 +1136,16 @@ At the moment of his birth, jackals, with mouths emitting flames, and other pred
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The sky-god rained down blood (_vavarṣa rudhiraṃ devaḥ_), clouds roared with harsh thunder (_meghāś ca khara-niḥsvanāḥ_), the sun ceased to shine (_prababhau na ca sūryo vai_), and huge meteors plunged to earth (_maholkāś cāpatan bhuvi_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सज्जालकवला ज्वालाकूपस्यान्तर्गतकवलसहिताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सज्वालकबलाः ज्वालारूपास्यान्तर्गतकबलाः । शिवाः वृद्धजम्बुकाः ॥ २९ ॥
 </details>
 </details>
 
@@ -1108,6 +1265,11 @@ Then his father, who was like the grandfather (Brahmā), gave him his name: ‘H
 
 Immediately after him (_tasya tv anantaram_) was born the mighty Kumbhakarṇa (_kumbhakarṇo mahābalaḥ_), than whose vast proportions no greater bulk exists in this world (_pramāṇād yasya vipulaṃ pramāṇaṃ neha vidyate_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+देवः पर्जन्यदेवः ॥ ३०-३२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1138,6 +1300,11 @@ Immediately after him (_tasya tv anantaram_) was born the mighty Kumbhakarṇa (
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Next was born a daughter named Śūrpaṇakhā, hideous of face (_śūrpaṇakhā nāma sañjajñe vikṛtānanā_), and thereafter the righteous-souled Vibhīṣaṇa (_vibhīṣaṇaś ca dharmātmā_), the youngest son of Kaikasī (_kaikasyāḥ paścimaḥ sutaḥ_). When that noble-hearted being was born (_tasmiñ jāte mahāsattve_), a shower of flowers fell from above (_puṣpa-varṣaṃ papāta ha_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यस्य प्रमाणाद्विपुलं प्रमाणं नेह विद्यते नैवास्ति । प्रमाणभूतेष्विति शेषः ॥ ३३-३६ ॥
 </details>
 </details>
 
@@ -1249,6 +1416,11 @@ _________________
 
 Intoxicated with arrogance (_pramattas tu_), Kumbhakarṇa roamed the three worlds (_trailokyaṃ ... vicacāra ha_), perpetually unsated (_nityāsantuṣṭaḥ_), devouring great sages devoted to righteousness (_maharṣīn dharma-vatsalān bhakṣayan_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र महारण्ये पितुराश्रमारण्ये ॥ ३७-३८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1313,6 +1485,11 @@ The righteous-souled Vibhīṣaṇa (_vibhīṣaṇas tu dharmātmā_), however,
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, in the course of time (_kālena kenacit_), Lord Vaiśravaṇa, the King of Wealth (_vaiśravaṇo devaḥ ... dhaneśvaraḥ_), arrived there by means of Puṣpaka (_āgataḥ ... puṣpakeṇa_) in order to visit his father (_pitaraṃ draṣṭum_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वाध्यायं नियतं आहारः अहरहरिति स्वाध्यायनियताहारः ॥ ३९-४१ ॥
 </details>
 </details>
 
@@ -1406,6 +1583,11 @@ Beholding him there blazing as it were with fiery splendor (_jvalantam iva tejas
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O Daśagrīva of boundless prowess (_amita-vikrama_), exert yourself in such a way (_tathā yatnaṃ kuruṣva_) that you too, my son (_yathā tvam api me putra_), may become the equal of Vaiśravaṇa (_bhaver vaiśravaṇopamaḥ_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आत्मानं ईदृशं कुबेरवद्दिव्यवैभवरहितं । दरिद्रमित्यर्थः ॥ ४२-४८ ॥
 </details>
 </details>
 
@@ -1592,6 +1774,12 @@ _________________
 <details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
 
 श्रीवाल्मीकि विरचित आर्षरामायण आदिकाव्यद उत्तरकाण्डदल्लि ऒम्भत्तनॆय सर्ग पूर्णवायितु. ॥9॥
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सा त्वं विश्रवसं भज सेवस्व । सेवनेन च भर्तृत्वेन वरय ।  
+दशग्रीव इति । कामरूपत्वाच्चान्तःपुरादावेकवक्त्रत्वं द्विभुजत्वं चास्येति बोध्यम् ॥ ३३
 </details>
 </details>
 

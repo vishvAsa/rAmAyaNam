@@ -50,6 +50,11 @@ Rejoicing at Bharata’s arrival with Gārgya, King Yudhājit marches out with a
 
 Hearing that Bharata, commander of the army (_senāpatiṃ ... bharatam_), had arrived accompanied by Gārgya (_gārgyasahitam_), Yudhājit, lord of the Kekayas (_kekayādhipaḥ_), attained supreme delight (_parāṃ prītim upāgamat_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सेनापतिं प्राप्तं युद्धसन्नाहं श्रुत्वा ॥ १-२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -112,6 +117,16 @@ That lord of the Kekayas marched forth with a vast flood of men (_janaughena mah
 
 Joined together with swift-striding warriors (_sametau laghuvikramaiḥ_), both Bharata and Yudhājit reached the Gandharva city (_gandharvanagaraṃ prāptau_) with their fourfold armies and camp-followers (_sabalau sapadānugau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लघुविक्रमैः । योधैरित्यर्थः । सबलौ चतुरङ्गबलसहितौ । सपदानुगौ शूद्रवैश्यानुचरसहितौ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सबलौ चतुरङ्गबलसहितौ । सपदानुगौ शूद्रवैश्याद्यनुचरसहितौ ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -142,6 +157,16 @@ Joined together with swift-striding warriors (_sametau laghuvikramaiḥ_), both 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing that Bharata had arrived (_śrutvā tu bharataṃ prāptam_), those exceedingly mighty Gandharvas (_gandharvās te ... mahāvīryāḥ_) assembled eager for battle (_samāgatāḥ yoddhukāmāḥ_) and roared on every side (_vyanadan vai samantataḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्यनदन्गर्जन्ति स्म ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यनदन् गर्जन्ति स्म ॥ ४-५ ॥
 </details>
 </details>
 
@@ -211,6 +236,16 @@ _________________
 
 Rivers pouring forth streams of blood (_nadyaḥ śoṇitasaṃsravāḥ_), with swords, spears, and bows as their crocodiles (_khaḍga-śakti-dhanur-grāhāḥ_), bearing human corpses along (_nṛkalevara-vāhinyaḥ_), flowed forth in every direction (_pravṛttāḥ sarvatodiśam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+खङ्गादिरूपा ग्राहा यासु ताः । नृकलेवराणि वहन्ति ताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+खड्गेति । खड्गादिरूपा ग्राहा यासु ताः । संस्रवः प्रवाहः । नृकलेवराणि नद्याः काष्ठानि वहन्तीति तथा ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -249,6 +284,16 @@ Enraged, Bharata unleashes Kāla’s dread Saṃvarta missile, slaying all thirt
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the enraged younger brother of Rāma, Bharata (_rāmānujaḥ kruddhaḥ ... bharataḥ_), discharged against the Gandharvas (_gandharveṣv abhyacodayat_) the exceedingly dreadful weapon of Kāla (_kālasyāstraṃ sudāruṇam_), named Saṃvarta (_saṃvartaṃ nāma_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संवर्तं नाम प्रलयकालानलाख्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संवर्तंनामेति । प्रलयकालाग्न्याख्यमित्यर्थः ॥ ७-८ ॥
 </details>
 </details>
 
@@ -323,6 +368,16 @@ _________________
 
 **10:** When all of them had been slain (_hateṣu teṣu sarveṣu_), Bharata, the son of Kekayī (_bharataḥ kekayīsutaḥ_), then established two prosperous, foremost cities (_niveśayām āsa tadā samṛddhe dve purottame_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिवौकसो न स्मरन्ति निमेषमात्रेण त्रिकोटिगन्धर्ववधोऽसंभाव्य इति स्थितवन्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तं घातं दिवौकसः न स्मरन्तीति । त्रिकोटिगन्धर्वघातोऽसंभाव्य इत्येव स्मृत्वा स्थितवन्त इत्यर्थः ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -354,6 +409,18 @@ _________________
 
 He established Takṣa in Takṣaśilā (_takṣaṃ takṣaśilāyāṃ tu_) and Puṣkala in Puṣkalāvata (_puṣkalaṃ puṣkalāvate_), within the lovely Gandharva land and the Gāndhāra country (_gandharvadeśe rucire gāndhāraviṣaye ca saḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्वे पुरोत्तमे तक्षशिलापुष्कलावताख्ये ।
+
+गन्धर्वदेशे तक्षशिलायां तक्षं तक्षाख्यं पुत्रम् । गान्धारदेशे पुष्कलावते नगरे पुष्कलम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्वे पुरेति । तक्षशिलापुष्कलावताख्ये ॥ १०-१२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -384,6 +451,11 @@ He established Takṣa in Takṣaśilā (_takṣaṃ takṣaśilāyāṃ tu_) an
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —cities teeming with floods of wealth and jewels (_dhanaratnaugha-saṅkīrṇe_), graced with groves (_kānanair upaśobhite_), and built as though in mutual rivalry (_anyonyasaṅgharṣakṛte_) through the vying abundance of their excellences (_spardhayā guṇavistaraiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गुणविस्तरैर्हेतुभिरन्योन्यस्पर्धयान्योन्यसंघर्षकृते कृतान्योन्यसंघर्षे । अहमेव गुणोत्तरमिति कृतान्योन्यविवादे इव दृश्यमाने इत्यर्थः ।
 </details>
 </details>
 
@@ -424,6 +496,16 @@ Having established over five years those twin cities—famed for blameless comme
 
 Both cities were renowned for exceeding loveliness (_ubhe suruciraprakhye_) through blameless dealings (_vyavahārair akilbiṣaiḥ_), filled with parks and conveyances (_udyāna-yāna-sampūrṇe_), with finely laid-out marketplaces (_suvibhaktāntarāpaṇe_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अकिल्बिषैर्धर्मन्यायोपेतैर्व्यवहारैः क्रयविक्रयादिव्यापारैः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अकिल्बिषैः धर्मन्यायोपेतैर्व्यवहारैः क्रयविक्रयादिव्यापारैः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -455,6 +537,16 @@ Both cities were renowned for exceeding loveliness (_ubhe suruciraprakhye_) thro
 
 Both foremost, delightful cities (_ubhe puravare ramye_) were adorned with spacious splendors (_vistarair upaśobhite_) and with exceedingly fair principal mansions (_gṛhamukhyaiḥ suruciraiḥ_) matching celestial chariots in brilliance (_vimāna-samavarṇibhiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विस्तरैरनुक्तपदार्थविस्तरैरुपशोभिते । सुरुचिरैर्गृहमुख्यैरुपशोभिते । विमानैः सप्तभूमिप्रासादैः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विमानसमवर्णिभिः देवायतनवद्विस्तारैः । गृहमुख्यैरभित उपशोभिते । विमानैर्बहुभिर्वृत इति च पाठः ॥ १४-१८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -485,6 +577,11 @@ Both foremost, delightful cities (_ubhe puravare ramye_) were adorned with spaci
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 They were graced with beauteous expanses of temples of the gods (_śobhanīyaiś ca devāyatana-vistaraiḥ_) and adorned with tāla, tamāla, tilaka, and vakula trees (_tālais tamālais tilakair vakulair upaśobhite_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवायतनविस्तरैः । विस्तारैरित्यर्थः ।
 </details>
 </details>
 
@@ -589,6 +686,14 @@ Then that glorious Bharata bowed down (_so ’bhivādya ... bharataḥ śrīmān
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And he recounted exactly as it had transpired (_śaśaṃsa ca yathāvṛttam_) the supreme slaying of the Gandharvas (_gandharvavadham uttamam_) and the founding of the country (_niveśanaṃ ca deśasya_); hearing this, Rāghava was delighted with him (_śrutvā prīto ’sya rāghavaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वस्माद्यथावृत्तं गन्धर्ववधं देशस्य निवेशनं च शशंस । अस्य भरतस्य वाक्यं श्रुत्वा राघवो रामः प्रीतो बभूव ।
+
+अथ भरतेन गन्धर्वविजयः- श्रुत्वेति । सेनापतिं प्राप्तं युद्धसंनाहवन्तमागतं श्रुत्वा ।  
+इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्ड एकोत्तरशततमः सर्गः ।
 </details>
 </details>
 

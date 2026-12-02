@@ -40,6 +40,15 @@ Approaching in his deep-rumbling chariot, Bharata enters desolate Ayodhyā—hau
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Deep, pleasant was the chariot's sound 
+As royal Bharat, far renowned,
+
+Whirled by his mettled coursers fast 
+Within Ayodhyá's city passed.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्निग्धगम्भीरघोषेण स्यन्दनेनोपयान् प्रभुः ।  
@@ -82,6 +91,31 @@ sound entered soon the city of Ayodhya.
 
 Approaching in his chariot of smooth and deep-rumbling sound (_snigdha-gambhīra-ghoṣeṇa syandanenopayān_), the lord Bharata of great renown swiftly entered Ayodhyā (_prabhuḥ ayodhyāṃ bharataḥ kṣipraṃ praviveśa mahā-yaśāḥ_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्वसर्गान्तिमश्लेकोक्तं विस्तरेण दर्शयति  
+चतुर्दशोत्तरशततमे--स्निग्धगम्भीरघोषेणेत्यादि । उपयान् समीपमागच्छन्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्निग्धेति । उपयान् समीपं गच्छन्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भरतकर्तृकनगरप्रवेशं वर्णयन्नाह-- स्निग्धेति । स्निग्धः स्नेहोत्पादकः  
+गम्भीरो घोषो यस्य तेन स्यन्दनेन रथेन प्रभुर्महायशाः भरतः अयोध्यामुपयान्  
+उपगच्छन् सन् क्षिप्रं प्रविवेश
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ मातृगणस्थापनार्थमयोध्याप्रवेशो भरतस्य। स्निग्धेत्यादि। उपयान्उपगच्छन् ॥ १ ॥
+
+पूर्वसर्गान्तिमश्लोकोक्तं विस्तरेण अत्र दर्शयतिगो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -91,6 +125,15 @@ Approaching in his chariot of smooth and deep-rumbling sound (_snigdha-gambhīra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There dark and drear was every home 
+Where cats and owls had space to roam,
+
+As when the shades of midnight fall 
+With blackest gloom, and cover all:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -134,6 +177,36 @@ elephants and looking like a night enveloped by gloom, indistinctness and darkne
 
 a city prowled by cats and owls, with its house-doors shut fast against men (_biḍālolūka-caritām ālīna-nara-vāraṇām_), like a black, lightless night smitten by darkness (_timirābhyāhatāṃ kālīm aprakāśāṃ niśām iva_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बिडालादिभिश्चरितां तत्संचारवतीम् । आ समन्ताल्लीनानि श्लिष्टानि लग्नानि नराणां वारणानि कवाटानि यस्याम् । तिमिरेणालक्ष्यतां प्राप्ताम् । अतएव कालीं तत एवाप्रकाशां निशामिव स्थितामयोध्यां प्रविवेशेत्यन्वयः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कालीं कृष्णपक्षसम्बन्धिनीम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अयोध्यामेव विशिनष्टि-- बिडालेत्यादिभिः । बिडालाश्च उलूकाश्च तैश्चरिताम्,  
+आलीनानि पिहितानि नरचारणानि नराणां चारणानि मुखानि यस्यां तां, किञ्च  
+आलीनानि निवृत्तानि नराणां प्रतीहाराणां चारणानि निवारणानि यस्यां सा  
+तामप्रकाशां चन्द्रादिप्रकाशरहितां निशामिव तिमिराभ्याहतामन्धकारव्याप्तामत  
+एव कालीं कालवर्णात्वेन प्रतीताम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+बिलालःमार्जारः, डलाभेदः। चरितासञ्चरिता। आलीननरवारणांसन्तोषाभावात् स्वगृहनिलीनानां नराणां वारणानिकपाटाद्याच्छादनानि यस्यां सा तथा। तिमिरेण अलक्ष्यतां प्राप्तां, अत एव कालीं, अत एव अप्रकाशांअनुज्वलां, अत एव विडालाद्युक्तपञ्चविशेषणवतीं निशामिव स्थिताम् अयोध्यां प्रविवेशेति पूर्वेणान्वयः अग्रिमाणामपि ॥ २ ॥
+
+१बिडालोङ।
+
+२भ्याहतांङ।
+
+कालींकृष्णपक्षसम्बन्धिनीम्गो।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -143,6 +216,18 @@ a city prowled by cats and owls, with its house-doors shut fast against men (_bi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As Rohiní, dear spouse of him 
+Whom Rahu hates, grows faint and dim,
+
+When, as she shines on high alone 
+The demon's shade is o'er her thrown:
+
+As burnt by summer's heat a rill 
+Scarce trickling from her parent hill,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -198,6 +283,36 @@ what is known as a lunar eclipse.
 
 like Rohiṇī, the beloved consort of Rāhu’s foe the Moon, once blazing in radiance with splendor (_rāhu-śatroḥ priyāṃ patnīṃ śriyā prajvalita-prabhām rohiṇīm iva_), now solitary and afflicted by the risen planet Rāhu (_graheṇābhyutthitenaikāṃ pīḍitām_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राहुशत्रोश्चन्द्रस्य श्रिया दिव्यैश्वर्येण युक्ताम् । अतएव प्रज्वलितप्रभाम् । अभ्युदितेन ग्रहेण राहुणा पीडितभर्तृकाम् । अतएवैकामसहायां रोहिणीमिव स्थिताम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राह्विति । अभ्युदितेन अभ्युदयकालं प्राप्तेन ग्रहेण राहुणा पीडितां  
+निपीडितपतिकामत एव एकां सहायरहितामत एव श्रिया अनेकविधसम्पत्त्या  
+अप्रज्वलिता प्रभा दीप्तिर्यस्यास्तां राहुशत्रोः चन्द्रमसः प्रियां पत्नीं  
+रोहिणीमिव अल्पोष्णक्षुब्धसलिलामल्पमल्पत्वविशिष्टमत एव उष्णं घर्मेण  
+तप्तमत एव क्षुब्धं प्राप्तक्षोभं सलिलं जलं यस्यास्तामत एव घर्मेण तप्ता  
+विहङ्गमाः पक्षिणो यस्यास्तामत एव लीनाः कर्दमादौ निगूढाः मीना झषा ग्राहाः  
+यस्यास्ताम्, झषो मीनजातिविशेष इति न पौनरुक्त्यमत एव कृशां  
+कृशत्वविशिष्टां गिरिनदीमिव ॥ २।११४।३,४ ॥
+
+विधूमामिति । पूर्वं विधूमां धूमरहितामत एव हेमाभां स्वर्णसदृशीमग्नेः  
+समुत्थितां शिखां शिखासदृशीमपि पश्चात् हविरभ्युक्षितां देवतोद्देश्यकपयसा  
+सिक्तामत एव विप्रलयं गतां शिखां ज्वालामिव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+राहुः शत्रुः यस्य स तथाचन्द्र इति यावत्। श्रियादिव्यैश्वर्येण युक्ताम्। प्रज्वलिता प्रभा यस्याः सा तथा। अभ्युदितेन ग्रहेणराहुणा पीडितांपीडितभर्तृकाम्, अत एव एकांअसहायां रोहिणीमिव स्थिताम् ॥ ३ ॥
+
+ग्रहेण पीडितां चन्द्रपत्नीं रोहिणीमिवेति यथाश्रुतो वाऽर्थः।
+
+१भ्युत्थितेनैकांङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -207,6 +322,12 @@ like Rohiṇī, the beloved consort of Rāhu’s foe the Moon, once blazing in r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With dying fish in pools half dried, 
+And fainting birds upon her side:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -252,6 +373,18 @@ big and alligators had perished.
 
 like a shrunken mountain stream with its scanty, warm, and turbid waters (_alpoṣṇa-kṣubdha-salilāṃ kṛśāṃ giri-nadīm iva_), its birds tormented by the summer heat, and its small fish, large fish, and crocodiles hiding in the mud (_gharmottapta-vihaṅgamāṃ līna-mīna-jhaṣa-grāhām_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आतपवशादल्पोष्णं क्षुब्धं कलुषं च सलिलं यस्यास्ताम् । झषो मत्स्यविशेषः । क्षुब्धेत्यार्षम् ।
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आतपवशात् अल्पोष्णं क्षुब्धंकलुषं च सलिलं यस्याः सा तथा। मन्थनदण्डातिरिक्तेऽपि यस्मिन् कस्मिंश्चित् द्रवद्रव्यक्षोभसाधनमात्रे विवक्षितेऽपि क्षुब्ध इतीण्णिषेधनिपातनं भवत्येव। झषाःमत्स्यविशेषाः ॥ ४ ॥
+
+१धर्मोत्तप्तङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -261,6 +394,15 @@ like a shrunken mountain stream with its scanty, warm, and turbid waters (_alpo�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As sacrificial flames arise 
+When holy oil their food supplies,
+
+But when no more the fire is fed 
+Sink lustreless and cold and dead:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -305,6 +447,29 @@ it, rises like a golden cone without smoke and thereafter sinks into extinction 
 
 like a smokeless, golden-hued flame risen from the sacrificial fire (_vidhūmām iva hemābhām adhvarāgneḥ samutthitām śikhām_), which has afterwards been sprinkled with the oblation and sunk into extinction (_havir-abhyukṣitāṃ paścād vipralayaṃ gatām_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विधूमामत एव हेमाभामग्नेः समुत्थितां शिखामिव पूर्वं रामास्थितिसमये जाज्वल्यमानरूपतया स्थितां पश्चाद्रामविवासनकाले हविरभ्युक्षितां पयो होमीयपयः सिक्तामत एव विप्रलयं गतां शिखामिव स्थिताम् । ऽअध्वराग्नेः समुत्थिताम्ऽ इति पाठो बहुसंमतस्तत्राप्यर्थः प्राग्वदेव । शिखामित्यस्य चावृत्तिः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+राहुशस्त्रोः चन्द्रस्य ॥ २।११४।३,४ ॥
+
+हविरभ्युक्षितां दध्यादिहविषाभ्युक्षिताम् । शिखां प्रवर्ग्यौत्थितशिखाम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विधूमां, अत एव हेमाभां अग्नेः समुत्थितां शिखामिव पूर्वं रामस्थितिसमये जाज्वल्यमानतया स्थितां, पश्चात् रामविवासकाले हविरभ्युक्षितांपयोहोमाभ्युक्षितांसिक्तां, अत एव विप्रलयं गतां शिखामिव स्थिताम्। एवं पाङ्क्तः पाठः। अन्यस्तु अध्वराग्नेः समुत्थिताम्ऽ इति पठित्वा, महाध्वरान्तर्गततप्ताज्यस्थाग्नेः शिखामिव स्थितामिति व्याकरोति। तप्ताज्यस्थाग्नेस्तु शिखेति मिथ्या ॥ ५ ॥
+
+१अध्वराग्नेःङ।
+
+२समुच्छ्रिताम्ङ।
+
+गोविन्दराजीयेऽप्येवमेव पाठः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -314,6 +479,15 @@ like a smokeless, golden-hued flame risen from the sacrificial fire (_vidhūmām
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Like some brave host that filled the plain, 
+With harness rent and captains slain,
+
+When warrior, elephant, and steed 
+Mingled in wild confusion bleed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -357,6 +531,13 @@ slain.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 like an army reduced to ruin in a great battle, with its armor shattered (_vidhvasta-kavacāṃ āpannāṃ camūm iva mahāhave_), its elephants, horses, chariots, and standards broken, and its foremost heroes slain (_rugṇa-gaja-vāji-ratha-dhvajāṃ hata-pravīrām_);
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+महाहवे महासङ्ग्रामे विध्वस्तकवचां विध्वस्ताः कवचा योधानां वर्माणि  
+यस्यां, रुग्णाः भग्नाः गजवाजिरथध्वजाः यस्यामत एव हतप्रवीरामत एव  
+आपन्नामापदं प्राप्तां चमूमिव
 </details>
 </details>
 
@@ -421,6 +602,37 @@ roar, is rendered noiseless, being shaken up by a silent wind.
 
 like a wave of the ocean’s water that once rose high with foam and roar (_sa-phenā sa-svanā bhūtvā sāgarasya samutthitām jalormim iva_), now hushed as the buffeting wind has died down (_praśānta-mārutodghātāṃ nisvanām_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समुत्थितां प्रबलमारुतेन समुत्थिताम्, अत एव सफेनां सस्वनामूर्मिमिव भूत्वा तत्सदृशं रूपं प्राप्य पश्चात्प्रशान्तमारुतेनोदल्पं धूतां कम्पितामत एव निःस्वनां सागरस्य जलोर्मिमिव स्थिताम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समुत्थितां प्रबलवायुना समुद्भूतां सफेनां फेनसहितात्वं सस्वनां  
+स्वनसहितात्वं च भूत्वा प्राप्य पश्चात्प्रशान्तेन मारुतेन वायुना  
+उद्धूतामल्पं चलितामत एव निस्वनां स्वनरहितां सागरस्य समुद्रस्य जलोर्मिमिव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+१सफेनसस्वनां २भूत्वा सागरस्य समुत्थिताम्।
+
+प्रशान्त ३मरुतोद्धूतां जलोर्मिमिव निस्वनाम् ॥ ७ ॥
+
+सफेनेत्यादि। प्रबलमारुतेन समुत्थितां, अत एव सफेनां सस्वनां च भूत्वा स्थितां, पश्चात् प्रशान्तमरुता उद्धूतांईषदल्पं कम्पितां, अत एव निस्वनां सागरस्य जलोर्मिमिव स्थिताम् ॥ ७ ॥
+
+१सफेनांङ। झ।
+
+२कालेङ।
+
+प्रशान्ता च सा मारुतोद्धूता चेति विशेषणोभयपदकर्मधारयो वा। प्रशान्तामित्यत्रोपपादकं विशेषणान्तरं मारुतोद्धूतामिति।
+
+३मारुतोद्ध्वातांङ।
+
+॥ २।११४।६,७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -476,6 +688,28 @@ recitations by the learned priests.
 
 like a sacrificial altar hushed and silent when the time of the Soma-pressing has concluded (_sutyā-kāle vinirvṛtte vediṃ gata-ravām iva_), forsaken by all the sacrificial implements and by the learned priests (_tyaktāṃ yajñāyudhaiḥ sarvair abhirūpaiś ca yājakaiḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यज्ञायुधैः स्फ्यादिभिः । अभिरूपैः प्रशस्तैः । सुत्याकाले यागकाले । निर्वृत्ते समाप्ते सति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यज्ञायुधैः स्फ्यादिभिः । सुत्याकाले यागसमाप्तिदिवसे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुत्याकाले सुनिर्वृत्ते समाप्ते सतीत्यर्थः, याजकैः अभिरूपैः रमणीयैः  
+सर्वैः यज्ञायुधैः स्रुवादिभिस्त्यक्तामपवर्जितां गतरवां निवृत्तशब्दां  
+वेदिमिव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स्फ्यश्च कपालानि चऽ इत्यादिना उक्तानि दशयज्ञायुधानि। अभिरूपाःप्रशस्ताः। सुत्याकालःयागकालः, संज्ञायां৷৷ऽ इत्यादिना सुञः क्यपि तुक्, क्यबन्तस्य स्त्रियां प्रयोगः समज्यादेः। अभिनिर्वृत्तेसमाप्ते सति ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -527,6 +761,33 @@ pastures and stand in the cow-pen, dispirited.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 like a herd of kine standing distressed in the middle of the cowpen and not grazing on the fresh grass (_goṣṭha-madhye sthitām ārtām acarantīṃ tṛṇaṃ navam gavāṃ pattim iva_), restless and forsaken by the lordly bull (_go-vṛṣeṇa parityaktāṃ utsukām_);
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गोष्ठे व्रजं तत्र स्थिताम् । गोवृषेण श्रेष्ठगवां वृषभेण । यद्वा गवां प्रियेण वृषेण त्यक्तामत एवार्तां तत्रोत्सुकां नवं तृणमचरन्तीमभक्षयन्तीं गवां तरुणवृषाणां पत्नीमिव स्थिताम् । ऽगवां पङ्किमिवऽ इति पाठान्तरम् । पत्नीमित्यस्य पङ्किमित्यर्थं तीर्थ आह, तच्चिन्त्यम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अचरन्तीम् अभक्षयन्तीम् । गवां पत्तिं गवां पङ्क्तिमिवेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गोवृषेण श्रेष्ठवृषभेण परित्यक्तामाभीरादिभिः पृथक्कृतामत एव आर्तामत एव  
+तृणमचरन्तीं गोष्ठे स्थितां निरुद्धामुत्सकां गवां पत्नीमिव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गोष्ठेत्यादि। गोष्ठमध्ये गोवृषेणपुङ्गवेन, गोशब्दः धेनुबलीवर्दसामान्यवाची, तद्व्यावृत्त्यर्थो वृषशब्दः, तेन सह स्थितिकाले मत्तां, पश्चात् तेन परित्यक्तां, अत एव नवं तृणमपि अचरन्तीं, गवांतरुणवत्सानां पङ्क्तिमिव स्थिताम् ॥ ९ ॥
+
+१स्थितामार्तांङ। झ।
+
+नवं तृणमपि अचरन्तींअभक्षयन्तीम्।
+
+२पत्नीङ।
 </details>
 </details>
 
@@ -581,6 +842,29 @@ excellent gems, rubies and the like, of genuine quality.
 
 like a new necklace of pearls stripped of its rubies and other gems of purest breed (_prabhākarādyaiḥ viyuktāṃ maṇibhir jātyair navāṃ muktāvalīm iva_)—gems of rich luster that seemed to blaze with fire (_susnigdhaiḥ prajvaladbhir ivottamaiḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रभाकराद्यैः पद्मरागाद्यैः । स्फटिकाद्यैरिति कतकोक्तं तु न युक्तम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रभाकरः पद्मरागः आद्यो येषां तैः । मणिभिः नायकमणिभिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभिजात्यैः उत्तमजातिभिः सुस्निग्धैः अतिस्नेहोत्पादकैः प्रज्वलद्भिरेव  
+उत्तमैः प्रभाकराद्यैः पद्मरागादिभिर्मणिभिर्वियुक्तां नवां मुक्तावलीमिव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रभाकराद्यैःप्रभाकरार्कादिपर्यायः स्फटिकः, स्फटिकादिभिः उच्यमानविशेषणकैः मणिभिः अन्तरालनवरत्नैः वियुक्ताम् ॥ १० ॥
+
+१विमुक्तांङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -590,6 +874,15 @@ like a new necklace of pearls stripped of its rubies and other gems of purest br
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As when, all spent her store of worth, 
+Rocks from her base the loosened earth:
+
+Like a sad fallen star no more 
+Wearing the lovely light it wore:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -633,6 +926,35 @@ exhausted, soon dropped from the sky and fallen to earth, deprived of its splend
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 like a star fallen from heaven, suddenly dislodged from its station and come to the earth through the exhaustion of merit (_sahasā calitāṃ sthānān mahīṃ puṇya-kṣayād gatām tārām iva divaś cyutām_), its wide-spreading radiance withdrawn (_saṃhṛta-dyuti-vistārām_);
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्थानात्सद्दसाचरितां चलिताम् । पुण्यक्षयेति लुप्तसप्तम्यन्तम् । पुण्यक्षये सति महीं प्राप्ताम् । संहतो द्युतिविस्तारो यस्यास्ताम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+संहृतद्युतिविस्तारां उपसंहृतप्रकाशाम्, क्षीणपुण्यत्वात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चरितां भुक्तभोगाम् पुण्यक्षये स्थानात् दिवः च्युतामत एव महीमुद्गतां  
+प्राप्तामत एव सुसंहृतद्युतिविस्तारां तारामिव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+संहृतः द्युतिविस्तारः यस्यां सा तथा ॥ ११ ॥
+
+स्थानाच्चलितां, दिवः च्युतां, महीं गतां, संहृतद्युतिविस्तारां तारामिव।
+
+१चरितांच।
+
+२क्षयोद्गताम्च।
+
+३विस्तीर्णांङ।
 </details>
 </details>
 
@@ -687,6 +1009,40 @@ withering.
 
 like a forest creeper at the close of spring, thickly clustered with blossoms and resonant with intoxicated bees (_puṣpa-naddhāṃ vasantānte matta-bhramara-nāditām vana-latām iva_), now withered and scorched by a swift forest fire (_druta-dāvāgni-vipluṣṭāṃ klāntām_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्रुतदावाग्निविप्लुष्टां वेगवद्दावाग्निना व्याप्ताम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कालीं कृष्णपक्षसम्बन्धिनीम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वसन्तान्ते वसन्तमध्ये । पुष्पनद्धां पुष्पोपेताम् । द्रुतदावाग्निविप्लुष्टां वेगवदद्दावाग्निना ईषद्दग्धाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पुष्पनद्धाम् पुष्पैर्ग्रथितामत एव मत्तभ्रमरशालिनीं पश्चात्  
+द्रुतदावाग्निना विप्लुष्टामत एव क्लान्तां नष्टहर्षां लतामिव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+द्रुतंशीघ्रं ॥ १२ ॥
+
+वसन्तान्तेग्रीष्मे द्रुतदावाग्निविप्लुष्टां--वेगवद्दावाग्निना ईषद्दग्धांगो।
+
+१शालिनीम्च।
+
+२द्रुतव।
+
+३लतामिव च दुर्बलाम्ङ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -704,6 +1060,12 @@ With its markets closed and thoroughfares hushed, Ayodhyā resembles an overcast
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+So mournful in her lost estate 
+Was that sad town disconsolate.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -748,6 +1110,38 @@ resembled like a firmament, covered with clouds, with the moon and stars obscure
 
 with its thoroughfares and merchants stupefied, paralyzed, and its market-stalls and shops closed down (_sammūḍha-nigamāṃ stabdhāṃ saṅkṣipta-vipaṇāpaṇām_), like the sky overcast with clouds when the moon and stars are hidden (_pracchanna-śaśi-nakṣatrāṃ dyām ivāmbudharair vṛtām_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संमूढाः शोकाकुलचित्ता निगमा वणिजो यस्याम् । यद्वा संमूढो जनसंचाररहितो निगमः पन्था यस्याम् । ऽनिगमो निश्चये वेदे पुरे पथि वणिक्पथेऽ । संक्षिप्ता विपणापणाः पण्यवीथयोऽस्याम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संमूढनिगमां जनसञ्चाररहितमार्गाम् । "निगमो निश्चये वेदे पुरे पथि  
+वणिक्पथे" इति वैजयन्ती । संक्षिप्तविपणापणां सङ्कुचितविक्रयां  
+सङ्कुचितनिषद्यां च
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सम्मूढनिगमां सम्मूढः जनरहितः निगमः पन्था यस्यां ताम् । "निगमो निश्चये वेदे पुरे पथि वणिक्पथे " इति वैजयन्ती । संक्षिप्तविपणापणां सङ्कुचितविक्रयां सङ्कुचितनिषद्यां च
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सम्मूढाः निगमा वणिजो यस्यामत एव सङ्क्षिप्ताः अल्पाः विपणापणाः यस्यामत एव  
+अम्बुधरैर्मेघैर्युताः मत एव प्रच्छन्नशशिनक्षत्रां द्यामिव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सम्मूढाःशोकाकुलितचित्ताः निगमाःवणिजः यस्यां सा तथा। अत एव सङ्क्षिप्ताः विपणाःआपणाःपण्यवीथयः यस्यां सा तथा। सर्वां द्यामित्यन्वयः ॥ १३ ॥
+
+सम्मूढनिगमांजनसञ्चाररहितमार्गां, निगमो निश्चये वेदे पुरे पथि वणिक्पथेऽ इति वैजयन्तीगो।
+
+१स्तब्धांङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -757,6 +1151,12 @@ with its thoroughfares and merchants stupefied, paralyzed, and its market-stalls
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then car-borne Bharat, good and brave, 
+Thus spake to him the steeds who drave:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -802,6 +1202,33 @@ broken and the pieces stewn in disorder.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 like an unswept open-air drinking ground whose revelers have been slain (_hata-śauṇḍām ivākāśe pāna-bhūmim asaṃskṛtām_), strewn all over with shattered earthen goblets drained of choice liquor (_kṣīṇa-pānottamair bhinnaiḥ śarāvair abhisaṃvṛtām_);
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्षीणपानोत्तमैः क्षीणमद्यैः । भग्नैः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+क्षीणपानोत्तमैः क्षीणमद्योत्तमैः । हतशौण्डां हतमत्तजनाम् । आकाशे अनावृतप्रदेशे । शरावैश्चषकाकारैः । वृक्णभूमितला विदीर्णभूमितलाम् । वृक्णपात्रैः भिन्नपात्रैः ॥ २।११४।१४,१५ ॥
+
+विततां धनुषि समारोपिताम् । युक्तपाशां बद्धरज्जुम् कोटिद्वयबन्धनार्थं ज्याया आद्यन्तयोः द्वौ पाशौ स्तः । तरस्विनां वीराणाम् । बाणैर्विनिष्कृत्तां छिन्नाम् । आयुधात् धनुषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्षीणेति । क्षीणानि पानोत्तमानि येषां तैः भग्नैः शरावैः अभिसंवृतां हताः  
+शौण्डाः पानकर्तारो यस्यामत एव ध्वस्तामसंस्कृतां पानभूमिमिव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+क्षीणानि पानोत्तमानिसुराश्रेष्ठानि येषां ते तथा, कृत्यलुटो बहुलम्ऽ इति कर्मणि ल्युडन्तः पानशब्दः। हताः शौण्डाःमद्यपाः यस्यां सा तथा ॥ १४ ॥
+
+१र्भिन्नैःङ।
+
+२मिवाकाशेङ।
 </details>
 </details>
 
@@ -856,6 +1283,27 @@ vessels, its water having been used up.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 like a collapsed and fallen wayside water-shed with its water exhausted (_upayuktodakāṃ bhagnāṃ prapāṃ nipatitām iva_), its ground-platform cracked and sunken, and its surroundings strewn with broken vessels (_vṛkṇa-bhūmi-talāṃ nimnāṃ vṛkṇa-pātraiḥ samāvṛtām_);
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपयानुपगच्छन् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वृक्णेति । वृक्णं विदीर्णं भूमितलं यस्याः अत एव भग्नामत एव निम्नां  
+ध्वस्तौन्नत्यां वृक्णपात्रैः समावृतामुपयुक्तोदकां समाप्तसलिलां निपतितां  
+पिपासया विपतितजनां प्रपामिव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वृक्णेति। निष्ठादेशः षत्वस्वरप्रत्ययेड्विधिषु सिद्धो वक्तव्यःऽ इति नत्वस्य सिद्धत्वात् झलिऽ इति षत्वं न भवति, कुत्वं प्रसिद्धमेवेति कुत्वं भवति, ततः सम्प्रसारणादिना रूपम्विध्वस्तभूतलामित्यर्थः। उपयुक्तोदकांउच्छिष्टोदकवतीम्। भग्नांभग्नस्तम्भाम्। अत एवनिपतिताम् ॥ १५ ॥
+
+वृक्णभूमितलांविदीर्णभूमितलांगो।
+
+१भिन्नांङ।
 </details>
 </details>
 
@@ -913,6 +1361,30 @@ both ends, but severed from the bow by the arrows of heroes and fallen to the gr
 
 like a long and tautly strung bowstring fitted with end-loops (_vipulāṃ vitatāṃ caiva yukta-pāśāṃ jyām iva_), severed by the arrows of mighty warriors and fallen from the bow to the ground (_tarasvināṃ bhūmau bāṇair viniṣkṛttāṃ patitāṃ āyudhāt_);
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वितताम् अटनीद्वयव्याप्ताम्, आरोपितामिति यावत् । युक्तपाशां युक्तरज्जुम्  
+। तरस्विनां वीराणां बाणैः विनिष्कृत्ताम्, छिन्नामिति यावत् । आयुधात्  
+धनुषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विपुलामिति । विपुलां विस्तीर्णां विततां चापे संयोजितां युक्तपाशां
+
+चापकोट्योर्ज्याबन्धनप्रयोजकीभूतरज्जुविशिष्टां तरस्विनां  
+बाणैर्विनिष्कृत्तां छिन्नामत एव आयुधात् धनुषः भूमौ पतितां ज्यामिव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विपुलांविशालाम्। विततांधनुष्यातताम्। मुक्तपाशांधनुष्कोट्याः ज्याबन्धनार्थः पाशोऽस्ति, तद्रहिताम्। तरस्विनां बाणैः विनिकृतांलूनामिति यावत्। अत एव आयुधात्धनुषः पतिताम् ॥ १६ ॥
+
+विततांआरोपितामिति यावत्। युक्तपाशां(पाठान्तरं)युक्तरज्जुंगो।
+
+१भिन्नांङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -965,6 +1437,29 @@ and fallen down when killed by the opposite army.
 
 like a weak young filly ridden hard and suddenly by a battle-eager horseman (_sahasā yuddha-śauṇḍena hayāroheṇa vāhitāṃ kiśorīm iva durbalām_), now stripped of her saddle-trappings and abandoned (_nikṣipta-bhāṇḍām utsṛṣṭām_);
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+युद्धशौण्डेन निक्षिप्तभाण्डां अवरोपिताश्वभूषाम् । किशोरीं बालाश्वाम् । प्रविगाढायां निबिडायाम् । उक्तविशेषणविशिष्टामयोध्यां प्रविवेशेति पूर्वेण सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सहसेति । युद्धशौण्डेन युद्धकुशलेन हयारोरेण वाहितां द्रुतं चालितां  
+प्रतिसैन्येन शत्रुसेनया निहतामत एव पतितां वडवामिव अयोध्यां प्रविवेशेति  
+पूर्वेणान्वयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सहसाबलात्कारेण वाहितांप्रधाव्यमानामित्यन्वयः। युद्धे शौण्डःसमथस्तथा। प्रतिसैन्येन निहतां, अत एव पातिताम्। अत्र द्वित्राः श्लोकाः परेण प्रक्षिप्य व्याकृताः ॥ १७ ॥
+
+निक्षिप्तभाण्डांअवरोपिताश्वभूषाम् उत्सृष्टां (पाठान्तरं) वाहनानर्हां किशोरींबालबडबाम्गो।
+
+१निक्षिप्तभाण्डामुत्सृष्टां किशोरीमिव दुर्बलाम्ङ।
+
+२एतदनन्तरंशुष्कतोयां महामत्स्यैः कूर्मैश्च बहुभिर्वृताम्। प्रभिन्नतटविस्तीर्णां वापीमिव हृतोत्पलाम् ॥ पुरुषस्याप्रहृष्टस्य प्रतिषिद्धानुलेपनाम्। सन्तप्तामिव शोकेन गात्रयष्टिमभूषणाम्। प्रावृषि प्रविगाढायां प्रविष्टस्याभ्रमण्डलम्। प्रच्छन्नां नीलजीमूतैः भास्करस्य प्रभामिव ॥ इत्यधिकम्ङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1014,6 +1509,18 @@ following words to the charioteer who was riding his excellent chariot:
 
 like a broad reservoir with its banks breached and its water dried up (_śuṣka-toyāṃ prabhinna-taṭa-vistīrṇāṃ vāpīm iva_), crowded with many great fish and tortoises and stripped of its lotuses (_mahā-matsyaiḥ kūrmaiś ca bahubhir vṛtāṃ hṛtotpalām_);
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भरत इति । रथस्थो भरतस्यु रथश्रेष्ठं वाहयन्तं सारथिमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ततस्तत्रेति। अयोध्यायामित्यर्थः ॥ १८ ॥
+
+१रथस्थः सन्ङ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1031,6 +1538,16 @@ Entering Ayodhyā—which resembles a joyless man’s unadorned frame or the sun
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Why are Ayodhyá's streets so mute! Where is the voice of lyre and lute?
+
+Why sounds not, as of old, to-day 
+The music of the minstrel's lay? [^gr2_2_114_p1_n1]
+
+[^gr2_2_114_p1_n1]: The spouse of Rohini is the Moon: Rahu is the demon who causes eclipses.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1077,6 +1594,18 @@ not heard as before in Ayodhya today?"
 
 like the slender bodily frame of a joyless man, tormented by grief (_puruṣasyāprahṛṣṭasya santaptām iva śokena gātra-yaṣṭim_), from which unguents have been banished and ornaments stripped away (_pratiṣiddhānulepanāṃ abhūṣaṇām_);
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- किमिति । गम्भीरः निबिडः मूर्छितः प्रवृद्धो  
+गीतवादित्रनिःस्वनः यथापुरं पूर्ववत् अयोध्याय न निशाम्यते किं  
+कुत्सितमेतत् नु नेत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+न निशाम्यते खलु, अत्र किं कुर्म इति योजना। मूर्छितःव्याप्तः ॥ १९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1086,6 +1615,14 @@ like the slender bodily frame of a joyless man, tormented by grief (_puruṣasy�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where are the wreaths they used to twine? Where are the blossoms and the wine?
+
+Where is the cool refreshing scent 
+Of sandal dust with aloe blent?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1133,6 +1670,25 @@ wafted."
 
 like the radiance of the sun when it has entered a bank of clouds at the height of the rainy season (_prāvṛṣi pravigāḍhāyāṃ praviṣṭasyābhra-maṇḍalam bhāskarasya prabhām iva_), hidden away by dark rain-clouds (_pracchannāṃ nīla-jīmūtaiḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वारुणीमदगन्धः वारुण्या मदोत्कटो गन्ध इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वारुणीति । समन्ततो मूर्छितः सर्वत्र व्याप्तः वारुणी वरुणप्रेषिता  
+औषधिविशेषः तस्या मदगन्धः मादकः सुगन्धः माल्यगन्धः पुष्पसुगन्धश्च  
+चन्दनादेर्गन्धश्च न प्रवाति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मदकरः गन्धःमदगन्धः। चन्दनागरुगन्धाःचन्दनादिगन्धद्रव्याणीत्यर्थः ॥ २० ॥
+
+१धूपिताङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1164,6 +1720,13 @@ like the radiance of the sun when it has entered a bank of clouds at the height 
 
 Standing in his chariot, the glorious Bharata, son of Daśaratha (_bharatas tu ratha-sthaḥ san śrīmān daśarathātmajaḥ_), spoke these words to his charioteer who was driving that foremost of chariots (_vāhayantaṃ ratha-śreṣṭhaṃ sārathiṃ vākyam abravīt_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यानेति । यानप्रवरघोषः यानप्रवरस्य उत्तमरथादेर्घोषः सुस्निग्धः  
+सुस्नेहोत्पादक एव हयस्वनः प्रमत्तगजानां महान्नादश्च रथानां रथिनां  
+स्वनश्च अस्यां पुर्यामिदानीं न श्रूयते । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1175,6 +1738,15 @@ Standing in his chariot, the glorious Bharata, son of Daśaratha (_bharatas tu r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The elephant's impatient roar, 
+The din of cars, I hear no more:
+
+No more the horse's pleasant neigh 
+Rings out to meet me on my way.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1243,6 +1815,53 @@ like sandal-wood, aloe wood as also the most admirable and fresh floral garlands
 
 **23:** Neither the intoxicating aroma of _vāruṇī_ wine, nor the pervasive fragrance of garlands (_vāruṇī-mada-gandhaś ca mālya-gandhaś ca mūrcchitaḥ_), nor the scent of smoldering aloe-wood wafts on all sides (_dhūpitāgaru-gandhaś ca na pravāti samantataḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चन्दनेति । चन्दनादिगन्धान् महार्हाः नवस्रजो नवीनमालाश्च सन्तप्ताः  
+घर्मादिजनिततापविशिष्टास्तरुणाः युवानो जनाः नोपभुञ्जते न सेवन्ते,  
+चित्रमाल्यधरा नरा अपि बहिर्यात्रां न गच्छन्ति ॥ २।११४।२२,२३ ॥
+
+नेति । रामशोकार्दिते रामशोकपीडिते पुरे उत्सवाः न प्रवर्तन्ते । तत्र  
+हेतुः-- अस्य पुरस्य सा पौर्वकालिकी द्युतिः मम भ्रात्रा रामेण सह गता
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नेदानीं श्रूयते पुर्याम् अस्यां रामे विवासिते।
+
+चन्दनागरुगन्धांश्च महार्हाश्च १नवस्रजः ॥ २२ ॥
+
+गते रामे हि तरुणाः सन्तप्ता नोपभुञ्जते।
+
+बहिर्यात्रां न गच्छन्ति चित्रमाल्यधरा जनाः ॥ २३ ॥
+
+नोत्सवाः सम्प्रवर्तन्ते रामशोकार्दिते पुरे।
+
+२सह नूनं ३मम भ्रात्रा पुरस्यास्य ४गतैव भा ॥ २४ ॥
+
+भाप्रभा ॥ २४ ॥
+
+न हि राजत्ययोध्येयं सासारेवार्जुनी क्षपा।
+
+सासारा धारा सम्पात आसारःऽ, प्रवर्षधारेति यावत्। अर्जुनःधवलःशरत्काल इति यावत्।
+
+आर्जुनीशारदीति यावत्। द्रमिडदेशे तस्याः सासारता प्रसिद्धा ॥ २४ ॥
+
+सार्धश्लोकमेकं वाक्यम्।
+
+१वनच।
+
+मम भ्रात्रा सहइत्यन्वयः।
+
+२सा हिच।
+
+३सह भ्रात्राङ।
+
+४द्युतिर्गताङ।
+
+सासारावेगवद्वृष्टिसहिता। अर्जुनीशुक्लाक्षसम्बन्धिनीगो।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1260,6 +1879,18 @@ Bharata laments that with Rāma exiled, neither the rumble of carriages, nor the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ayodhyá's youths, since Ráma's flight, 
+Have lost their relish for delight:
+
+Her men roam forth no more, nor care 
+Bright garlands round their necks to wear.
+
+All grieve for banished Ráma: feast, 
+And revelry and song have ceased:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1316,6 +1947,15 @@ pleasure-trips, wearing colourful garlands nor festivals are observed by them."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Like a black night when floods pour down, 
+So dark and gloomy is the town.
+
+When will he come to make them gay 
+Like some auspicious holiday?
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] नहि राजत्ययोध्येयं सासारेवार्जुनी क्षपा ।  
@@ -1360,6 +2000,40 @@ Ayodhya is not shining indeed, like a rainy night at the time of the waning moon
 
 For now that Rāma has departed, afflicted young men no longer enjoy (_gate hi rāme taruṇāḥ santaptā nopa-bhuñjate_) the perfumes of sandalwood and aloe-wood or costly fresh garlands (_candanāgaru-gandhāṃś ca mahārhāś ca nava-srajaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सासारा वेगवद्वृष्टिसहिता । "आसारः स्यात्प्रसरणे वेगवृष्टौ सुहृद्बले" इति  
+वैजयन्ती । अर्जुनी शुक्लपक्षसम्बन्धिनी
+
+महोत्सवः ग्रीष्मे अम्बुद इव च अयोध्यायां कदा मे भ्राता हर्षं जनयिष्यतीति  
+सम्बन्धः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सहेति । सासारा वेगवद्वृष्टिसहिता । अर्जुनी शुक्लपक्षसम्बन्धिनी । यद्वा अर्जुनी शारदी
+
+महोत्सवः ग्रीष्मे अम्बुद इव च अयोध्यां यदा मे भ्राता हर्षं जनयिष्यतीति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नहीति । सासारा वेगवद्दृष्टिविशिष्टा आर्जुनी शुक्लपक्षसम्बन्धिनी क्षपा  
+रात्रिरिव इयमयोध्यां नैव राजति । "आसारः स्यात्प्रसरणे वेगवृष्टौ  
+सुहृद्बले" इति वैजयन्ती । अर्धं पृथक्-- कदेति । अयोध्यामेवागतो मे भ्राता  
+रामः ग्रीष्मे महोत्सवः अत्युत्सवहेतुः अम्बुदो मेघ इव हर्षं कदा  
+जनयिष्यत्येव । इव एवार्थे अर्धद्वयमेकान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+जनयिष्यत्ययोध्यायां हर्षं ग्रीष्म इवाम्बुदः।
+
+ग्रीष्म इति। ग्रीष्मान्त इत्यर्थः ॥ २५ ॥
+
+महोत्सव इव, ग्राष्मे अम्बुद इव च आगतः मे भ्राताइत्यन्वयः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1369,6 +2043,18 @@ For now that Rāma has departed, afflicted young men no longer enjoy (_gate hi r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When will my brother, like a cloud 
+At summer's close, make glad the crowd?'
+
+Then through the streets the hero rode, 
+And passed within his sire's abode,
+
+Like some deserted lion's den, 
+Forsaken by the lord of men.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1406,6 +2092,28 @@ autumnal rains?"
 
 Men wearing bright garlands no longer go forth on pleasure-excursions outside (_bahir-yātrāṃ na gacchanti citra-mālya-dharā narāḥ_), nor do festivals take place in the city afflicted with grief for Rāma (_notsavāḥ sampravartante rāma-śokārdite pure_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तरुणैरिति । उन्नतगामिभिः सगर्वगमनैरित्यर्थः । महापथाः राजमार्गाः ॥ २।११४।२९,३० ॥
+
+उज्झितप्रभं अन्तःपुरं निरीक्ष्येति सम्बन्धः । सुरैरिवोत्सृष्टमभास्करं दिनमित्यत्रैवं श्रूयतेपुरा किल देवासुरयुद्धे असुरैर्देवाः पराजिताः, स्वर्भानुना च भानुः पातितः, तदानीं कियान् कालो दिवारात्रविभागरहितो ऽभूत् । ततःपरं ब्रह्मनियोगादत्रिः सप्ररात्रं सूर्याधिपत्यं चकारेति पौराणिकी कथा
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायामयोध्याकाण्डव्याख्यायां चतुर्दशोत्तरशततमः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तरुणैरिति । उन्नतगामिभिर्गर्वसूचकगमनकर्तृभिरित्यर्थः, चारुवेषैस्तरुणैः  
+अयोध्यायां सम्पतद्भिः आगच्छद्भिर्नरैः महापथाः राजमार्गाः नाभिभान्ति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सम्पतद्भिरयोध्यायां नाभिभान्ति महापथाः।
+
+उन्नतगामिभिःसन्तोषात् उद्धतगामिभिरित्यर्थः ॥ २६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1424,6 +2132,12 @@ Yearning for the day when Rāma will return like a summer rain-cloud to gladden 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then to the inner bowers he came, 
+Once happy home of many a dame,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1487,6 +2201,58 @@ emperor and which resembled a cave bereft of a lion.
 
 **28:** “When indeed will my brother, returning like a great festival (_kadā nu khalu me bhrātā mahotsava ivāgataḥ_), bring joy to Ayodhyā like a rain-cloud in summer (_janayiṣyaty ayodhyāyāṃ harṣaṃ grīṣma ivāmbudaḥ_)?
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । इति अनेन प्रकारेण ब्रुवन् सारथिना सह दुःखितो भरतः अयोध्यां  
+सम्प्रविश्य सिंहहीनां गुहामिव नरेन्द्रेण हीनां पितुः वसतिं गृहं विवेश ॥  
+२।११४।२७,२८ ॥
+
+तदेति । उज्झितप्रभं त्यक्तशोभमत एव सुरैरुत्क्रुष्टं शोककर्मीभूतमभास्करं  
+भास्कररहितं दिनमिव विभक्तं मार्जनादिसेवारहितं तत् अन्तःपुरं सर्वत्र  
+निरीक्ष्य सुदुःखितः आत्मवान् अतिधैर्यविशिष्टो भरतः बाष्पमश्रु मुमोच ।  
+अत्रेयं पुराणप्रसिद्धिः-- पुरा देवासुरसङ्ग्रामे असुरैः देवाः पराजिताः  
+भानुश्च राहुणा पातितस्तदा दिवारात्रिविभागाभावात् स्वलोकाद्ब्रह्मलोकं  
+गतैर्देवैः प्रार्थितस्य ब्रह्मणो नियोगात् सप्तरात्रं  
+सूर्यकार्यमत्रिश्चकारेति तेनाभास्करदिनस्य नाप्रसिद्धिः । अभास्करमित्यस्य  
+अकालकघनाद्याच्छिन्नत्वेन भास्करदर्शनरहितमित्यर्थे तु न शङ्कान्तरे
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावयोध्याकाण्डे  
+चतुर्दशाधिकशततमः सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अयोध्यां सम्प्रविश्यैव विवेश वसतिं पितुः।
+
+तेन हीनां नरेन्द्रेण सिंहहीनां गुहामिव ॥ २८ ॥
+
+तदा तदन्तः पुरमुज्झितप्रभं
+
+सुरैरिवो २त्कृष्टमभास्करं दिनम्।
+
+निरीक्ष्य सर्वत्र ३विभक्तमात्मवान्
+
+मुमोच बाष्पं भरतः सुदुःखितः ॥ २९ ॥
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये अयोध्याकाण्डे चतुर्दशोत्तरशततमः सर्गः।
+
+सुरैः उत्कृष्टं अभास्करं दिनमिति। रामादिभिस्त्यक्तायाः विनष्टराजकाया अयोध्याया अभूतोपमेयम्, न हि किल मण्डलस्य पातः समस्ति। धरा(२९)मानः सर्गः ॥ २९ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायाम् अयोध्याकाण्डे चतुर्दशोत्तरशततमः सर्गः।
+
+सारथिना सह इतिएवं ब्रुवन्इत्यन्वयः।
+
+१एवं बहुविधं जल्पन् विवेश वसतिं पितुःइति, अर्धद्वयस्थाने एकमेवार्धंङ।
+
+सुरैः उत्सृष्टम् अभास्करं दिनमिव उज्झितप्रभम् अन्तःपुरं निरीक्ष्येति सम्बन्धः। विविक्तंविजनम्। पुरा किल देवासुरयुद्धे असुरैः देवाः पराजिताः, स्वर्भानुना च भानुः पातितः। तदानीं क्रियान् कालो दिवारात्रिविभागरहितोऽभूत्। ततः परं ब्रह्मनियोगात् अत्रिः स्वतेजसा सप्तरात्रं सूर्याधिपत्यं चकारेति पौराणिकी कथा। अग्निः स्वतेजसेति पाठान्तरम्गो।
+
+२त्सृष्टङ।
+
+विभक्तंविगतसंस्कारंति।
+
+३विविक्तङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1498,6 +2264,15 @@ emperor and which resembled a cave bereft of a lion.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now gloomy, sad, and drear, 
+Dark as of old that sunless day
+
+When wept the Gods in wild dismay; 
+There poured he many a tear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1556,6 +2331,16 @@ gynaecium, looking like a day without the sun with its relinquished radiance.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The highways in Ayodhyā no longer shine with young men in handsome attire (_taruṇaiś cāru-veṣaiś ca ayodhyāyāṃ nābhibhānti mahā-pathāḥ_), striding with heads held high and thronging together (_narair unnata-gāmibhiḥ sampatadbhiḥ_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदेति । सुरैरुत्सृष्टमभास्करं दिनमिव उज्झितप्रभम् अन्तःपुरं निरीक्ष्येति  
+सम्बन्धः । विविक्तं विजनम् । "विविक्तौ पूतविजनौ" इत्यमरः । पुरा किल  
+देवासुरयुद्धे असुरैर्देवाः पराजिताः, स्वर्भानुना च भानुः पातितस्तदानीं  
+कियान् कालो दिवारात्रविभागरहितो ऽभूत् । ततः परं ब्रह्मनियोगादत्रिः  
+स्वतेजसा सप्तरात्रं सूर्याधिपत्यं चकारेति पौराणिकी कथा । अग्निः  
+स्वतेजसेति पाठान्तरम्
 </details>
 </details>
 

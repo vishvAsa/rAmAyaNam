@@ -44,6 +44,11 @@ Bereft of his testicles by Gautama’s curse, Indra appeals to the gods on the g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+And having been deprived of his scrotum, Śakra with eyes tremulous with fear, addressed the celestials with Agni at their head, as well as he Siddhas and the Gandharvas and the Cāraṇas, saying,
+</details>
+
 <details><summary>मूलम्</summary>
 
 अफलस्तु ततः शक्रो देवानग्निपुरोगमान् ।  
@@ -89,6 +94,26 @@ and carana-s, keeping Fire-god as their helms-god. [1-49-1]
 
 Why did the lord of the gods stoop to such an illicit act? **Rāma Varmā (_Tilaka_)**, **Govindarāja (_Bhūṣaṇa_)**, and **Śiromaṇi** point out that vv. 2–3 reveal the cosmic motive (_dharmadhuraṃdharasyāpi śakrasyādharme pravṛttau bījam_, **Tilaka**): Gautama’s fierce austerities threatened to usurp the very sovereignty of heaven (_sarvadevapadacyavanārhaṃ tapo gautamena kṛtam_, **Govindarāja**). By provoking the sage to expend his accumulated ascetic power in a mighty curse (_śāpamokṣeṇa mahatā tapo ’syāpahṛtaṃ mayā_), Indra accomplished the work of the gods (_surakāryam_) at the cost of his own manhood (_aphalo ’smi kṛtaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनयोर्द्वयोः शापयोरेकः पूर्वमेव मुक्तः । अपरस्त्वया मोचनीय इत्याशयेनाह  
+एकोनपञ्चाशे--अफल इत्यादि । अग्निपुरोधसः अग्निपुरोगमान् । त्रस्तवदनः  
+त्रस्तशब्देन तत्कार्यं दैन्यमुच्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अफल इति । अफलः अपगतवृषणः । अग्निपुरोगमान् अग्निपुरस्सरान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्राप्तशापौत्तरकालिकमिन्द्रवृत्तमाह अफल इत्यादिभिः । ततः  
+प्राप्तगौतमशापानन्तरमेव अफलः शापेन वृषणरहितः त्रस्तवदनः शक्रः  
+अग्निपुरोधसः अग्निः पुरोधाअग्रे गन्ता येषां तान् सर्षिसङ्घान्  
+ऋषिसङ्घसहितान् सचारणान् चारणसहितान् देवान् अब्रवीत् । तुशब्द एवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -98,6 +123,13 @@ Why did the lord of the gods stoop to such an illicit act? **Rāma Varmā (_Tila
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+I have accomplished the work of the celestials by stirring the ire of the high-souled Gautama, and thereby disturbing his austerities.
+
+And in doing so, I have been deprived of my scrotum; and Ahalyā also has been put down.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -158,6 +190,38 @@ or other higher beings will come to his rescue.
 
 “‘By obstructing the austerity of the high-souled Gautama and provoking him to wrath (_kurvatā tapaso vighnaṃ gautamasya mahātmanaḥ krodham utpādya hi mayā_), I have accomplished this work of the gods (_surakāryam idaṃ kṛtam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुरकार्यमिति । अन्यथा ह्युग्रतपसा सकलदेवस्थानापहारस्तेन कृतः स्यादिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुर्वतेति । महात्मनः गौतमस्य तपसः अस्मत्पदच्यवनकारणस्य विघ्नं  
+क्रोधमुत्पाद्य तस्य क्रोधजननमुखेन कुर्वता मया इदं गौतमतपोभङ्गरूपम् ।  
+सुरकार्यं कृतं सर्वदेवपदच्यवनार्हं तपो गौतमेन कृतम्, तस्य  
+तपोनाशकमहाक्रोधोत्पादनाय तद्भार्यया तु मया व्यभिचारः कृत इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इन्द्रः सुरान् वञ्चयति कुर्वतेति । सुरकार्यं गौतमतपोभङ्गरूपम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह कुर्वतेति । महात्मनः गौतमस्य तपसो विघ्नं कुर्वता मया गौतमस्य  
+क्रोधमुत्पाद्य इदं तपोध्वंसनरूपं सुरकार्यं कृतम् । एतेन यदि तपोध्वंसो न  
+स्यात्तर्हि तपोबलेन देवलोकं गौतमो गृह्णीयादिति निश्चयो ध्वनितः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गौतमस्य तपसो विघ्नं कुर्वतेति । अस्मदादिदेवपदापहारहेतुत्वात्तत्तपसः विघ्नस्य
+
+स्वात्मरक्षार्थमवश्यकर्तव्यत्वादिति शेषः । एवं च क्रोधमुत्पाद्य तपोनाशरूपं इदं सुरकार्यमेव कृतम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -167,6 +231,11 @@ or other higher beings will come to his rescue.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And I have deprived him of his ascetic energy by causing him to utter a mighty curse.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -205,6 +274,35 @@ is dwindled, therefore his ascesis is pre-empted by me. [1-49-3]
 
 “‘By him in his wrath I have been rendered testicle-less, and she too has been cast off (_aphalo ’smi kṛtas tena krodhāt sā ca nirākṛtā_); thus, by making him loose a mighty curse, I have robbed him of his ascetic energy (_śāpamokṣeṇa mahatā tapo ’syāpahṛtaṃ mayā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+साहल्या दुष्टचारित्रेति निराकृतोक्तशापपूर्वं त्यक्ता । एवमपि सुरकार्यनिष्पत्तिः कथं तत्राह-शापेति । स्वास्मिन्गौतमकर्तृकशापमोक्षणेनास्य तपो मया हृतम् । महतः शापेन विना न तपोव्यय इति भावः । तपोव्ययसंपादकक्रोधोत्पादनमेव कार्यं मया कृतमिति तात्पर्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अफल इति । तेन गौतमेन । सा अहल्या निराकृता शापमोक्षपूर्वकं त्यक्ता ।  
+शापमोक्षेण मयि अहल्यायां च शापदानेन
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अस्तु ततः किम् ? तत्राह अफल इति । तेन गौतमेन अफलः अवृषणः कृतो ऽस्मि, साच निराकृता शप्ता, तथापि कथं सुरकार्यं कृतम्, तत्राह शापेति । शापमोचनेन तदीयतपोभङ्गार्थमेव मया अकार्यं कृतमिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्रोधोत्पत्त्या किं कृतमित्यत आह अफल इति । तेन मुनिना क्रोधान्महता  
+शापमोक्षेणाहमफलः वृषणरहितः कृतो ऽस्मि सा अहल्या च चिराकृता अतः अस्य  
+मुनेस्तपो मया ऽपहृतं क्रोधोत्पादनद्वारा तत्तपो ध्वंसितमित्यर्थः ।  
+क्रोधादयस्तपोनाशकत्वेन स्मृत्यादौ प्रसिद्धाः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+क्रोधविनश्यत्तपसा तेन ऋषिणा ऽहं विफलः कृतो ऽस्मि । सा च अहल्या दुष्टचारिणीति निराकृता परित्यक्ता प्रागुक्तरूपशापपूर्वं । एवं महता उभयत्र शापमोक्षेणास्य तपो मया ऽपहृतम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -214,6 +312,11 @@ is dwindled, therefore his ascesis is pre-empted by me. [1-49-3]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, therefore, you celestials, and saints, and Cāraṇas, you should restore my scrotum to me who have served the gods.’
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -264,6 +367,52 @@ Thus Indra spoke to all gods. [1-49-4]
 
 Pleading that he suffered this mutilation in their service (_surakāryakaram / surasāhyakaram_), Indra asks the gods to restore his virility (_saphalaṃ = savṛṣaṇam_, **Tilaka**). Led by Agni and accompanied by the Marut hosts, the gods approach the Pitṛdevas—the ancestral deities headed by Kavyavāhana (_agnikavyavāhanādīn_, **Tilaka** and **Govindarāja**)—and speak through Agni as their spokesman (_agnes tu vacanaṃ śrutvā_ in v. 8, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सफलं मांसवृषणम् । सर्वे इत्यस्य वारद्वयपाठे हे सर्वे सुरवराः सर्वे यूयमित्यन्वयो ज्ञेयः । परत्र ऽयूयम्ऽ इत्येव पाठः प्रायेण ।
+
+पमकार्यम् । तस्माद्विफलो विगतवृषणः ।  
+२९ ॥ शापस्वरूपं वातभक्षेत्यादि । तप्यन्ती स्वकृताकार्यस्मरणेन पीडिता । पुराणादिप्रसिद्धशिलारूपप्राप्तिशापस्तु कल्पान्तरीण इति न विरोधः । अत्र शिलारूपत्वे तात्पर्यकल्पने वातभक्षेत्यनेन विरोधः स्पष्ट एवेति केचित् । वस्तुतस्तु अदृश्येत्यस्य स्वरूपेणादृश्या । शिलाप्रतिमारूपेण सर्वदृश्येत्यर्थः । न च तावता चैतन्यहानिरिति क्षुधादिपीडा स्यादेवेद्यतो वातभक्षा । तदतिरिक्ताहाराभावाच्च निराहारा । तप्यन्ती । स्वकर्मणेति शेषः । तादृश्यापि भस्मशायिनी न तु स्थिता इति न कश्चिद्विरोधः । इन्द्रशापोऽप्युपलक्षणमत्रानन्तभगवतः शापस्य । तदुक्तं पाद्मे-ऽशापदग्धा पुरा भर्त्रा राम शक्रापराधतः । अहल्याख्या शिला जज्ञे शतलिङ्गः कृतः स्वराट् ॥ ऽ इति । शिला तत्प्रतिमाकारा । शतशब्दोऽनन्तवाची । लिङ्गशब्देन भगाकारं चिह्नम् । स्वराडिन्द्रः ।  
+३० ॥ शापान्तमाह-यदेति । घोरमित्यनेन मुनिराहित्यसूचनम् । रामो यदागमिष्यति तदागमनकाले जायमानचरणविन्यासेनानायासतस्तत्पादस्पर्शात्पूता व्यभिचारकृतपापनाशेन पवित्रा भविष्यसि । पावित्र्येण च तपस्विनां दृश्या भविष्यसि ।  
+३१ ॥ ततो मत्सकाशं मत्सान्निध्यं प्राप्ता स्वं वपुः पूर्ववत्सर्वदृश्यं भस्मनानावृतं धारयिष्यसि । प्राप्स्यसीत्यर्थः । इतरत्स्पष्टम् ।  
+३३ ॥ कतककारस्तु-ऽयदा तुऽ इत्यादिपापान्तप्रतिपादकम् ऽस्वं वपुर्धारयिष्यसिऽ इत्यन्तं श्लोकद्वयं प्रक्षिप्तमित्याह । ऽएवमुक्त्वाऽ इत्यादिसार्धश्लोकस्तु प्रामाणिक एव । एवं च द्वात्रिंशच्छ्लोका एवात्रेत्याहुः ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डेऽष्टचत्वारिंशः सर्गः ।  
+धर्मधुरंधरस्यापि शक्रस्याधर्मे प्रवृत्तौ बीजं दर्शयितुमाह-अफल इति । अवृषण इत्यर्थः । त्रस्तेति । त्रासेन स्वकारणं दैन्यं व्यज्यते ।  
+पितृदेवाः कव्यवाहनादयस्तानुपेत्य हव्यवाहनाभिमुखेनाहुः । ऽअग्नेस्तु वचनं श्रुत्वाऽ इति वक्ष्यमाणत्वात्  
+६ ॥ अफलस्त्विति । नन्विदमयुक्तम् । नहि मेषा अवृषणा दृश्यन्त इति चेन्न । भवदुद्देशेन कृतो हविष्ट्वेन कल्पितो योऽफलः षण्ढो मेषः । यद्वा वृषणभिन्नो यो मेषो मेषावयवो भवद्गविष्ट्वेन कल्पितः स भवतां परां तुष्टिं दास्यतीत्यन्वयात् । ये वा फलं मेषं भवतां हर्षणार्थं तोषाय भवद्भयो दास्यन्ति तेषामक्षयं फलं यूयं दास्यथेत्यन्वयः ।  
+७ ॥ समागता मिलिताः ।  
+८ ॥ अफलाञ्षण्ढांस्तदंशरहितान्या । यतस्तेषां फलैः फलाभ्यां वृषणाभ्यामिन्द्रमयोजयन् ।  
+९ ॥ तदाप्रभृति ततो हेतोरिन्द्रो मेषवृषण इत्यन्वयः । तपसा प्रभावेण तपःकृतप्रभावेण च स्वापचारेण च ।  
+१० ॥ महातेज इति रामसंबोधनम् । पुण्यकर्मणो गौतमस्य । ननु ताटकयेव घोररूपयाहल्ययावष्टब्धमाश्रमं कथं गच्छेयमत आह—देवरूपिणीमिति । शापस्यैतदवधिकत्वात् । अद्य त्वत्पादस्पर्शनान्मुक्तशापतया देवरूपिणीमित्यर्थः । एनां तारय भर्तृप्रत्यापत्तिफलकमातिथ्यं गृहीत्वा भर्तृप्रापणेनैनामनुगृहाण ।  
+१२ ॥ ददर्शति । आश्रमप्रवेशकालेऽनायासतः स्वचरणस्पर्शाद्व्यभिचारकृतपापनाशेन शापनिवृत्त्या शापवशात्सुरासुरैः समागम्य मिलित्वापि सर्वलोकैर्दुर्निरीक्ष्यां विश्वामित्रो यथावद्देवरूपिणीमिति तथा ददर्शत्यर्थः । तदुक्तम्—तपसा द्योतितप्रभामिति । एवं दर्शनं तत्समये रामलक्ष्मणविश्वामित्राणामेव । सर्वदृश्यत्वं तु भगवदातिथ्यकार्यमिति बोध्यम् ।  
+१३ ॥ प्रयत्नादित्यादिना दिव्यरूपत्वमुक्तम् । रामादेरपि दर्शनं नात्यन्तस्पष्टतया किंत्वेवंरूपेण । भर्तृसंतोषकरस्य भर्तृसांनिध्यस्य शापान्तकरणस्याभावादित्याह—धूमेनेति । धूमेनाभिपरीतानि व्याप्तान्यङ्गानि यस्याः सा ।  
+१४ ॥ उपमात्रयं भस्मावृतत्वेन । अम्भसो लक्षणया तद्युक्तमेघस्य मध्यस्थां रविप्रभामिव ददर्श । दुराधर्षां स्प्रष्टुमशक्याम् ।  
+१५ ॥ तथादर्शने हेतुमाह—सा हीति । त्रयाणामपि लोकानां दुर्निरीक्ष्यत्वशापवशाद्रामादीनामप्येवं दर्शनविषया जाता । अन्येषां त्वदृश्यैव । रामादीनां तु दुःखदृश्येत्यर्थः । शापस्यान्तं तदन्तस्यावधिकालं प्राप्य । तेषां रामादीनां दर्शनं पूर्वोक्तप्रकारेण दर्शनविषयत्वं प्राप्तेत्यर्थः । तथा च पाद्मे—ऽगच्छतस्तस्य रामस्य पादस्पर्शान्महाशिला । काचिद्योषामवत्सोऽपि विस्मितो मुनिरब्रवीत् ॥ ऽ शिला तत्प्रतिमाकारा । सोऽपि रामः । विस्मितः स
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्मादिति । हे सर्वे सुरवरा इति । सम्बोधनम् । द्वितीयसर्वशब्दस्य सर्वे  
+यूयमिति सम्बन्धः । साह्यं साहाय्यम् । सफलम्, मामिति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्मादिति । हे सर्वे सुरवराः सर्वे यूयमिति सर्वशब्दद्वयनिर्वाहः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्मादिति । हे सुरवराः तस्मात् भवत्साहाय्यकारित्वाद्धेतोः सर्षिसङ्घाः  
+ऋषिसङ्घसहिताः सचारणाः चारणसहिताः सर्वे यूयं सुरसाह्यकरं  
+सुरसाहाय्यकर्तारं मां सफलं वृषणसहितं कर्तुमर्हथ । क्वचित् ऽसुरकार्यकरं  
+यूयम्ऽ इति पाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यस्मात् एवं, तस्मात् सर्वे यूयं सुरसाह्यकरं मां सफलं कर्तुमर्हथ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -273,6 +422,11 @@ Pleading that he suffered this mutilation in their service (_surakāryakaram / s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing Śatakratu’s (performer of an hundred sacrifices, one of the appellations of Indra). The manes of ancestors, words, the deities along with the Maruts led by Agni, presented themselves before the divine Pitṛs. And then Agni addressed the latter, saying.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -318,6 +472,25 @@ Marut-gods came to the godly manes keeping the Fire-god in van, and appealed. [1
 
 “Hearing the words of Śatakratu, all the gods headed by Agni, together with the hosts of Maruts (_śatakrator vacaḥ śrutvā devāḥ sāgnipurogamāḥ sarve saha marudgaṇaiḥ_), approached the ancestral deities (the Pitṛdevas) and said (_pitṛdevān upetyāhuḥ_):
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पितृदेवाः कव्यवाहनादयः, तानपेत्य हव्यवाहनाग्निमुखेनाहुः । अग्नेस्तु वचनं श्रुत्वेति वक्ष्यमाणत्वात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शतक्रतोरिति । साग्निपुरोगमाः अग्निपुरोगमसहिताः मरुद्गणैः सह सर्वे देवाः  
+शतक्रतोः इन्द्रस्य वचः श्रुत्वा पितृदेवान्कव्यवाहनादीन् उपेत्य प्राप्य  
+आहुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पितृदेवाःअग्निकव्यवाहनादयः, तानुपेत्य हव्यवाहनाग्निमुखेन आहुः ऽअग्नेस्तु वचनं श्रुत्वाऽ (श्लो।१०) इति वक्ष्यमाणात्वादिहायं विशेषः ॥ ५ ॥
+
+(१एतदनन्तरंपुरा ऽविचार्य मोहेन ऋषिपत्नीं शतक्रतुः । धर्षयित्वा मुनेश्शापात्तत्रैव विफलः कृतः इदानीं कुष्यते देवान् देवराजः पुरन्दरः ॥ इत्यधिकंङ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -327,6 +500,11 @@ Marut-gods came to the godly manes keeping the Fire-god in van, and appealed. [1
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This ram is possessed of a scrotum; while Śakra has been deprived of his. Do you taking the scrotum of the ram furnish Śakra with it.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -376,6 +554,21 @@ his appeal to manes. [1-49-6]
 
 Pointing to the sacrificial ram currently tethered at the post as an oblation for the Pitṛs (_ayam idānīṃ yajñe yuṣmabhyaṃ niyujyamāno meṣaḥ_, **Govindarāja**; _bhavatāṃ havidravyena kalpitaḥ_, **Tilaka**), the gods ask the Pitṛdevas to take its testicles (_gṛhya = gṛhītvā_, Ārṣa _lyap_) and bestow them upon Śakra.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह अयमिति । शक्रः इन्द्रः अवृषणः कृतः शापेनेति शेषः । अयं  
+युष्मदीयः मेषस्तु सवृषणो ऽस्ति अतः अस्य मेषस्य वृषणौ गृह्य गृहीत्वा  
+शक्राय आशु शीघ्रं प्रयच्छत । एतेनैतद्वृषणाभ्यामेवायं वृषणवान्भविष्यतीति  
+ध्वनितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अयं मेष इति । यो ऽयं भवतां हविष्ट्वेन वाहनत्वेन च कल्पितः अयमित्यर्थः । गृह्यगृहीत्वा । मेषस्य वृषणौ अपहृत्य शक्रस्याशु प्रयच्छत । शक्रस्य वृषणौ मेषस्य च प्रयच्छतेति शेषः । न हि मेषानवृषणान् पश्यामः ॥ ६ ॥
+
+(२ शक्रायाशुङ।)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -394,6 +587,11 @@ After explaining how the Pitṛdevas attached the ram’s testicles to Indra, Vi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And although deprived of the scrotum, the ram will be able to grant consummate satisfaction to you.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -468,6 +666,32 @@ namely humans...'
 
 Anticipating the Pitṛdevas’ objection that an imperfect victim might diminish their satisfaction or the donor’s merit (_taddāne ’smattuṣṭivaikalyaṃ syāt_, **Govindarāja** and **Śiromaṇi**), Agni assures them that a castrated ram (_aphalo = ṣaṇḍho meṣaḥ_, **Tilaka**) offered in ancestral rites will yield supreme satisfaction and inexhaustible merit (_akṣayaṃ phalam_). Ever since the Pitṛdevas plucked out the ram’s testicles and grafted them onto Indra (_utpāṭya meṣavṛṣaṇau sahasrākṣe nyaveśayan_), they partake of castrated rams while rewarding human donors with the full merit of an intact offering (_savṛṣaṇameṣadānaphalaiḥ_, **Govindarāja** and **Śiromaṇi**).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अयमिति । अयं मेषः पितृदेवतानां भवतां हविष्ट्वेन कल्पितो मेषः
+
+अपलस्त्विति । अफलो मेषः । भवतां परां तुष्टिं प्रदास्यति । किञ्च भवतां हर्षणार्थम् अफलमेषपललमिति शेषः । दास्यन्तीति भवता परां तुष्टिं दास्यन्तीति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु वृषणदाने अस्मत्तुष्टिवैकल्पं स्यादित्यत आहुः अफल इति । अफल एव कृतः  
+सम्पादितो मेषः परां तुष्टिं प्रदास्यति एव भवद्भ्य इति शेषः । अतः ये  
+मानवाः भवतां हर्षणार्थमफलमेषं दास्यन्ति तेषामेव अक्षयं विनाशरहितं  
+पुष्कलं फलं यूयं दास्यथ । तुशब्दः चशब्दौ एवार्थाः हिर्हेतौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कथं तर्हि अफलस्तु कृतो मेषः परां पुष्टिं प्रदास्यति ? युष्माभ्यंयुष्मत्प्रीत्यर्थं ये च मानवाः--अफलं मेषं हविष्ट्वेन दास्यन्ति तेषामक्षयं--स्वार्गादिफलं च दास्यथेति वचनमुच्यते । युष्मभ्यं यदा मेषो हविः सम्पद्यते तदा अफलः--फलांशव्यतिरिक्त एव कृतः--हविष्ट्वेन कृतो युष्मात्पीतये ऽस्तु, तदीयवृषणस्यैन्द्रत्वेन युष्मत्पशव्यत्वात् त्यक्तवृषणकमेव युष्मत्प्रीतये ऽस्तु ॥ ७ ॥
+
+(नन्विदमयुक्तम्, न हि मेषा अवृषणा दृश्यन्त इति चेन्न--अफलः--वृषणभिन्नो यो मेषावयवः भवद्धविष्ट्वेन कल्पितः सः भवतां परां तुष्टिं दास्यतीत्यन्वयात्--ति ॥ )
+
+(१ तुष्टिंङ)
+
+(२ इदमर्धं कुत्रचिन्नास्तिङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -477,6 +701,13 @@ Anticipating the Pitṛdevas’ objection that an imperfect victim might diminis
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And on those that will offer such a ram for your entertainment, you will bestow undying and profuse merit.’
+
+Hearing Agni’s speech, the assembled Pitṛs, rooting up the scrotum of the ram, joined it to the person of the thousand-eyed deity.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -517,6 +748,19 @@ but tethered to a sacrificial post, and offered them to the Thousand-eyed Indra.
 
 “Hearing the words of Agni, the assembled Pitṛdevas plucked out the two testicles of the ram and attached them to the thousand-eyed Indra (_agnes tu vacanaṃ śrutvā pitṛdevāḥ samāgatāḥ utpāṭya meṣavṛṣaṇau sahasrākṣe nyaveśayan_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अग्नेरिति । अग्नेर्वचनं श्रुत्वैव समागता कृतसम्मतयः पितृदेवाः मेषस्य तदा  
+यूपे नियुक्तस्य
+
+मेषस्य वृषणौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अग्नेस्तु वचनं श्रुत्वेति । अग्निमुखेन कृतं देवनियोगमित्यर्थः । समागताःपितृपितामहप्रपितामहत्रिप्रकारस्वगणैस्सम्भूयागताः तथा, तथैव किल तेषामाराधनम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -526,6 +770,11 @@ but tethered to a sacrificial post, and offered them to the Thousand-eyed Indra.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thence forth, O Kākutstha, the divine Pitṛs together feast upon scrotumless rams, for their scrotum had been joined to the person of Indra.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -573,6 +822,32 @@ to a ram. In either way, the offerer is blessed with benefits and Indra with tes
 
 “From that day forth, O Kākutstha, the assembled Pitṛdevas partake of castrated rams in ancestral offerings (_tadāprabhṛti kākutstha pitṛdevāḥ samāgatāḥ aphalān bhuñjate meṣān_) and endow their donors with the full fruit of intact offerings (_phalais teṣām ayojayan_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदेति । तदाप्रभृति वृषणदानात्प्रभृति । दत्तसजातीयत्वाद्वृषणौ विना मेषान्  
+भुञ्जते तेषां सवृषणानाम् । फलैः सवृषणमेषदानफलैरित्यर्थः । अयोजयन्  
+दातृ़निति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदाप्रभृतीति । यः पितृदेवाः समागताः सन्तः इन्द्रं प्रति । तेषां फलैः तेषां तस्य मेषस्य फलैः, फलाभ्यामयोजयन्, तदाप्रभृति तस्मात्कारणात् अफलान् मेषान् भुढ्जत इति योजना । तेषां फलैरितिबहुवचनमेकवचनत्वे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेति । हे काकुत्स्थ तदाप्रभृति मेषवृषणदानकालादारभ्य समागताः पितृदेवाः  
+अफलान्वृषणरहितान् मेषान् भुञ्जते तेषां वृषणरहितमेषदातृ़णां फलैः  
+सवृषणमेषदानोचितपुण्यैः अयोजयन् योजयन्ते लङुपात्तभूतत्वस्याविवक्षा
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अफलान्--फलांशव्यतिरिक्तान् ॥ ९ ॥
+
+(अफलान् मेषान् भुञ्जते । अथापि तेषांसवृषणानां फलैःसवृषमेषदानफलैरयोजयन् । दातृनिति शेषःगो।शि। अफलान्षण्ढान् तदंशरहितान् वा । यतः तेषां फलैः--फलाभ्यामिन्द्रमयोजयन्ति।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -582,6 +857,11 @@ to a ram. In either way, the offerer is blessed with benefits and Indra with tes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thenceforth, O Rāghava, Indra also through the high-souled Gautama’s ascetic energy, has been bearing the scrotum of a ram.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -634,6 +914,19 @@ from then onwards Indra has became one with the testes of a goat. [1-49-10]
 
 Thus, through the awesome power of Gautama’s austerity (_gautamasya tapasaḥ prabhāveṇa_), Indra has borne the testicles of a ram from that day forth (_tadāprabhṛti_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इन्द्र इति । हे राघव तदाप्रभृति महात्मनः तापसस्य गौतमस्य प्रभावेण  
+इन्द्रस्तु मेषवृषण आसीदिति शेषः । ऽतपसा चऽ इति भाट्टपाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तपसः प्रभावेणावृषणः पितृदेवतानुप्रहेण सवृषणश्चेत्यर्थः ॥ १० ॥
+
+(१ तपसा चङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -643,6 +936,11 @@ Thus, through the awesome power of Gautama’s austerity (_gautamasya tapasaḥ 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Therefore, O highly powerful one, do you enter into the hermitage of that pious one, and deliver the dignified and divinely fair Ahalyā.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -690,6 +988,25 @@ of a divinity." Thus Vishvamitra spoke to Rama. [1-49-11]
 
 Having explained how the first curse was relieved, Viśvāmitra invites Rāma to lift the second (_anayor dvayoḥ śāpayor ekaḥ pūrvam eva muktaḥ, aparas tvayā mocanīyaḥ_, **Govindarāja**). **Tilaka** asks: why call the cursed Ahalyā _devarūpiṇīm_ (“of celestial form”) before Rāma even enters? Because her curse terminates the very moment Rāma’s feet touch her hermitage (_adya tvatpādasparśanān muktaśāpatayā devarūpiṇīm_), unlike the hideous Tāṭakā! Placing Viśvāmitra in front (_puraskṛtya_), Rāma enters with Lakṣmaṇa.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदिति । महातेजः हे राम एनां तारय
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शापवृत्तान्तं संवर्ण्य प्रकृतमाह तदिति । यस्माद्भवतो गमनमेव अहल्यायाः  
+कल्याणहेतुस्तत्तस्मात् हे महातेजः पुण्यकर्मणः गौतमस्य आश्रममागच्छ  
+महाभागां देवरूपिणीमेनामहल्यां तारय
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हे महातेजः राम पुण्यकर्मणः--गौतमस्य तत्--आश्रमपदं आगच्छ । ननु भगवन् ताटकावत् शापात् घोररूपाहल्यया अवष्टब्धमाश्रमं कथं गच्छेयमित्य२त्रोक्तम्--अहल्यां देवरूपिणीमिति । शापस्य त्वेतदाश्रमावकाशगमनावधिकत्वतो ऽद्य मुक्तशापत्वतो देवरूपिणींदेवगणतुल्यरूपिणीं महाभागामेनांस्वभर्तृप्रतिपत्तिफलकं तदीयमातिथ्यं गृहीत्वा एनां तारय--भर्तृप्रापणेनानुग्रहाण ॥ ११ ॥
+
+(२ त्रोत्तरमुक्तंग।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -699,6 +1016,11 @@ Having explained how the first curse was relieved, Viśvāmitra invites Rāma to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+On hearing Viśvāmitra’s words, Rāghava in company with Lakṣmaṇa, placing Viśvāmitra in their front, entered the asylum.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -735,6 +1057,12 @@ keeping Vishvamitra afore. [1-49-12]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing the words of Viśvāmitra, Rāghava, together with Lakṣmaṇa (_viśvāmitravacaḥ śrutvā rāghavaḥ sahalakṣmaṇaḥ_), placed Viśvāmitra in front and entered the hermitage (_viśvāmitraṃ puraskṛtya āśramaṃ praviveśa ha_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विश्वामित्रेति । सहलक्ष्मणः लक्ष्मणसहितः राघवः विश्वामित्रवचः श्रुत्वैव  
+विश्वामित्रं पुरस्कृत्य आश्रमं प्रविवेश । हशब्द एवार्थे
 </details>
 </details>
 
@@ -783,6 +1111,35 @@ And there Rāma beheld that blessed lady, her splendorkindled by austerity (_dad
 
 Fashioned with special care by Brahmā (_prayatnān nirmitāṃ dhātrā_) and blazing with ascetic luster (_tapasā dyotitaprabhām_), Ahalyā is compared through three exquisite similes (**Tilaka**, **Govindarāja**, **Śiromaṇi**): (1) a blazing tongue of fire shrouded in smoke (_dhūmenābhiparītāṅgīṃ dīptām agniśikhām iva_), (2) the effulgence of the full moon veiled by mist and clouds (_satuṣārāvṛtāṃ sābhrāṃ pūrṇacandraprabhām iva_), and (3) brilliant sunlight reflected in the midst of water (_madhye ’mbhaso durādharṣāṃ dīptāṃ sūryaprabhām iva_—or amidst rain-clouds by _lakṣaṇā_ on _ambhas_, **Tilaka**). **Tilaka** explains that while Rāma’s foot-touch made her visible to Rāma, Lakṣmaṇa, and Viśvāmitra, her ash-covered form remained partially veiled like smoke-wrapped flame until Rāma’s acceptance of her hospitality.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामसन्निधानमात्रेणाहल्या मुक्तशापा स्वरूपं प्राप्तेत्याह--ददर्श चेति,  
+सार्द्धश्लोकद्वयम् । तपसा
+
+वाय्वाहारत्वादितपसा । द्योतितप्रभां अतिशयितप्रभाम् । अत एव लोकैर्मानुषैः  
+सुरासुरैरपि समागम्य समीपमागत्य दुर्निरीक्ष्यां दिव्यां अतिमानुषरूपां  
+मायामयीमिव मायानिर्मितामिव स्थिताम् । वृक्षलताकुसुमान्तर्वर्तित्वेन  
+सतुषारावरणां चन्द्रप्रभामिव स्थिताम् । आवृतशब्द आवरणार्थकः । भावे निष्ठा  
+। स इति भिन्नं पदं वा । मध्य इति अक्रौर्यदुर्निरीक्ष्यत्वाभ्यां  
+प्रतिबिम्बसूर्यप्रभातुल्याम् ॥ १।४९।१४,१५ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ददर्शेति । महाभागां रामागमनेनानुमितात्यन्तभागविशिष्टां तपसैव  
+द्योतितप्रभां लोकैः इहलोकस्थजनैः सुरासुरैरपि दुर्निरीक्षां शापवशेन  
+द्रुष्टुमशक्याम् । चशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ददर्श च महाभागां तपसाद्योतितप्रभाम् ।
+
+लोकैरपि समागम्य दुर्निरीक्षां सुरासुरैः ॥ १३ ॥
+
+अथाश्रमं प्रविश्य यथा विश्वामित्रोक्तं तथैव तां पश्यति स्मेत्युच्यते--ददर्श चेत्यादि । मुक्तप्रतिबन्धेन तपसा सहजभूतेन द्योतिता--प्रकाशिता विद्युदादेरिव दुर्निरीक्षा प्रभा यस्यास्मा तथा । अत एव समागम्य--तस्यास्समीपमागत्य सुरासुरैरपि लोकैर्दुर्निरीक्षाम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -794,6 +1151,11 @@ Fashioned with special care by Brahmā (_prayatnān nirmitāṃ dhātrā_) and b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+They beheld that magnificent dame flaming in ascetic energy; and incapable of being gazed at too near even by the celestials and the Asuras; as if created by the Deity to be the divinely charming Woman; like a flame hid in smoke; or the brightness of the full moon clouded and dimmed in mist; or the solar splendour incapable of being beheld of account of clouds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -855,6 +1217,38 @@ like a flaring Ritual Fir, and Rama has seen such a highly glorious Ahalya. [1-4
 
 **15:** like the radiance of the full moon veiled in mist and accompanied by clouds (_satuṣārāvṛtāṃ sābhrāṃ pūrṇacandraprabhām iva_), and like the dazzling, unassailable brilliance of the sun reflected in the midst of water (_madhye ’mbhaso durādharṣāṃ dīptāṃ sūryaprabhām iva_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ददर्शेत्यादि । सार्धश्लोकद्वयमेकान्वयम् । सतुषारवृतामित्यत्र स इति छेदः । स रामो महाभागः अहल्यां ददर्शेत्यन्वयः । अहल्यां विशिनष्टि तपसेति । तपसा तपोमहिम्ना । द्योतितप्रभां बहिरदृश्यत्वे ऽपि अन्तरेव भासमानामित्यर्थः । सुरासुरैस्तद्रूपैः लोकैर्जनैः समागम्यापि दुर्निरीक्ष्यां
+
+दिव्याम् अमानुषलावण्यशालिनीमित्यर्थः । मायामयीमिव मायानिर्मितामिव, विस्मयकरीमित्यर्थः । किञ्च मध्य इति अम्भसः लक्षणया जलाधारस्य मेघस्येत्यर्थः । मध्ये स्थितामिति शेषः । दीप्तां सूर्यप्रभामिव दुराधर्षां दुष्प्रापाम् । निबिडजलधरसम्भृतां सूर्यप्रभामिव द्रष्टुमशक्यामित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धात्रा ब्रह्मणा प्रयत्नात् अतिप्रयत्नतः निर्मितां  
+दिव्यामेतल्लोकविलक्षणामत एव मायामयीमिव मायामयीसदृशीं धूमेनाभिपरीताङ्गीं  
+धूमावृतशरीरां दीप्तां प्रज्वलितामग्निशिखामिव अग्निशिखासदृशीं  
+सतुषारावृतां तुषारावरणसहितां साभ्रामभ्रसहितां पूर्णचन्द्रप्रभामिव  
+पूर्णचन्द्रप्रभासदृशीमम्भसो जलस्य मध्ये दीप्तां दुराधर्षां सूर्यप्रभामिव  
+सूर्यप्रभासदृशीमहल्यां ददर्श । श्लोकत्रयमेकान्वयि । आवृत्तशब्दो  
+भावनिष्ठान्तः ॥ १।४९।१४,१५ ॥
+
+सेति । या अहल्या गौतमवाक्येन गौतमशापेनैव त्रयाणां लोकानां रामस्य  
+दर्शनात् यावत् पूर्वं दुर्निरीक्ष्या बभूव सा अहल्या  
+शापस्यान्तमवसानमुपागम्यैव तेषां त्रयाणां लोकानां दर्शनं दृष्टिपथमागता  
+प्राप्ता ह प्रसिद्धमेतत् । अपिशब्दावेवर्थौ । सार्धश्लोक एकान्वयी
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रयत्नान्निर्मितामित्यादिना देवराजाभिलषीयदिव्यरूपत्वमुक्तम् । १सतुषारावृतसाभ्रपूर्णचन्द्रप्रभोपमानं, निबिडवृक्षाश्रममध्यवर्तिशान्ततेजोरूपत्वात् । मर्ध्ये ऽभस इत्यादिना प्रतिमासूर्योपमानं । पृष्ठीकृतावरणोपाधिशुद्धसहजतेजसि इदानीं शापान्त एवं स्वभावा एषा ॥ १४ ॥
+
+(३ एतदनन्तरं ऽधूमेनापि परीताङ्गी दीप्तामग्निशिखामिवऽ इत्यधिकम्ङ)
+
+(१ सतुषारावरणसाभ्रघ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -865,6 +1259,11 @@ like a flaring Ritual Fir, and Rama has seen such a highly glorious Ahalya. [1-4
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And by virtue of Gautama’s word, she had been incapable of being seen by any in the three worlds, till the sight of Rāma.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -911,6 +1310,30 @@ For by the word of Gautama she had remained invisible to all the three worlds un
 
 How do the commentators interpret the pronoun _teṣām_ in Line 16ef? **Tilaka** takes _teṣām_ to refer to Rāma, Lakṣmaṇa, and Viśvāmitra (_teṣāṃ rāmādīnāṃ darśanaviṣayatvaṃ prāpannā_), criticizing as forced (_kliṣṭam_) the view of **Śiromaṇi** (and _Kataka_), who construe _teṣām_ with _trayāṇāṃ lokānām_ (“having reached the end of her curse upon seeing Rāma, she became visible once more to the three worlds”).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुष्पेति । रामस्येति शेषः । सम्यगागमः समागमः, नृत्यगीतादिकमिति यावत्
+
+गौतम इति । तेपे तत्रैवाश्रम इति शेषः
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने एकोनपञ्चाशः सर्गः ॥ ४९ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सा अहल्या यावद्रामदर्शनं तावद्दुर्निरीक्ष्येति पूर्वेणान्वयः । शापस्येति । शापस्यान्तम्, रामदर्शनादिति शेषः । तेषां विश्वामित्रादीनां दर्शनमागता प्राप्ता
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+त्रयाणामपि लोकानां यावत् रामस्य दर्शनम् ।
+
+शापस्थान्तमुपागम्य तेषां दर्शनमागता ॥ १६ ॥
+
+सा हि गौतमशापवाक्येन यावद्रामस्य दर्शनं दुर्निरीक्ष्या बभूव । सैषा शापस्यान्तमुपागम्य दिव्यरूपा सती तेषां दर्शनमागता ॥ १।४९।१५,१६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -922,6 +1345,15 @@ How do the commentators interpret the pronoun _teṣām_ in Line 16ef? **Tilaka*
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And now the curse having come to an end, she could be perceived by them.
+
+The two descendants of Raghu then took hold of her feet; but remembering Gautama’s words, she on her part took hold of theirs. And with a collected mind she gave them water for their feet as well as Arghya, and extended to them the rites of hospitality.
+
+And the Kākutstha accepted the homage thus rendered according to the ordinance.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -997,6 +1429,34 @@ and dutifully, and Rama of Kakutstha on his part acquiesced her hospitality. [1-
 
 Recognizing the purified wife of a great Maharṣi, Rāma and Lakṣmaṇa joyfully clasp Ahalyā’s feet in filial reverence (_tasyāḥ pādau jagṛhatur mudā_). Remembering Gautama’s prophetic command (48.32, _tasyātithyena durvṛtte_), Ahalyā welcomes them with _pādya_, _arghya_, and full Vedic hospitality (_vidhidṛṣṭena karmaṇā_), which Rāma graciously accepts.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+राघवाविति । तथेत्युत्तरशेषः । सा अहल्या, गौतमवचः श्रीरामदर्शनानन्तरं तव शापनिवृत्तिर्भविष्यतीति गौतमवाक्यं स्मरन्ती सती तौ रामलक्ष्मणौ प्रति जग्राह प्रत्युपचचारेत्यर्थः
+
+पाद्यमिति । सुसमाहिता अप्रमत्तेत्यर्थः । विधिदृष्टेन शास्त्रदृष्टेन
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राघवाविति । अतिथी अतिथित्वरूपेण प्राप्तौ राघवौ रामलक्ष्मणौ तस्याः  
+गौतमपत्न्याः पादौ जगृहतुः । तदा तु रामकर्तृकपादग्रहणसमये एव  
+गौतमवचस्तस्यातिथ्येन दुर्मेधे इत्यादिगौतमोक्तं स्मरन्ती सती अहल्या तौ  
+रामलक्ष्मणौ प्रतिजग्राह अतिथ्युचितपूजनीयत्वेन स्वीचकार । तुहिशब्दौ  
+एवार्थे
+
+अहल्याकर्तृकपूजनप्रकारं वर्णयन्नाह पाद्यमिति । सुसमाहिता अत्येकाग्रचिता  
+अहल्या पाद्यमर्घ्यं तथा अन्यदपि आतिथ्यमतिथिहितं विधिदृष्टेन वेदबोधितेन  
+कर्मणा चकार । काकुत्स्थः लक्ष्मणसहितरामः प्रतिजग्राह समर्पितं पाद्याकिदं  
+स्वीचकार
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गौतमवचः स्मरन्ती--अस्मदाश्रमप्राप्तराघवपूजया पुनरस्मत्सम्बन्धो ऽस्त्वित्येवंरूपं स्वभर्तृवचनं स्मरन्ती । तत एव हेतोः तौ प्रतिजग्राह । तयोः पूजनीयत्वबुद्धिमकरोदित्यर्थः ॥ १७ ॥
+
+(तौ पादौ प्रतिजग्राह । यत्तु--पूज्यत्वबुद्धिमकरोदिति--तन्न--अग्रे काकुत्स्थ इति एकवचनात्ति।)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1014,6 +1474,11 @@ Acclaimed by the gods with showers of blossoms and celestial kettledrums, the pu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And blossoms began to shower copiously to the sounds of kettledrums; and the Gandharvas and the Apsaras began to rejoice greatly.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1066,6 +1531,29 @@ Then a great shower of flowers fell to the sound of celestial kettledrums (_pu�
 
 As Rāma accepts Ahalyā’s offering, the heavens resound with celestial kettledrums (_devadundubhiniḥsvanaiḥ_), Gandharvas and Apsarases celebrate with song and dance (_samutsavaḥ / samāgamaḥ_), and a great shower of flowers falls upon both Rāma and the redeemed Ahalyā (_rāmasyāhalyāyāś cety arthaḥ_, **Tilaka**).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पुष्पवृष्टिरिति । देवदुन्दुभिनिस्स्वनैः सहेति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पुष्पेति । देवदुन्दुभिनिस्वनैः देववादितादुन्दुभिशब्दै साकमेव महती  
+पुष्पवृष्टिरासीत् गन्धर्वाप्सरसां महान् गीतनृत्यादिनोत्कर्षतां प्राप्तः  
+समागमश्च आसीत् । अपिशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पुष्पवृष्टिर्महत्यासीत् देवदुन्दुभिनिस्वनैः ।
+
+गन्धर्वाप्सरसां चापि महानासीत् समागमः ॥ १९ ॥
+
+पुष्पवृष्टिरासीदिति । रामस्येति शेषः ॥ १९ ॥
+
+(काकुत्स्थः--लक्ष्मणसहितः रामःशि) ॥ १।४९।१८,१९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1075,6 +1563,11 @@ As Rāma accepts Ahalyā’s offering, the heavens resound with celestial kettle
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And exclaiming, ‘Excellent, excellent,’ the celestials honoured Ahalyā, as with as person purified by penance, she again come under Gautama’s governance.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1122,6 +1615,20 @@ Crying “Well done! Well done!”, the gods honored Ahalyā (_sādhu sādhv iti
 
 Freed from sin by her long penance and the grace of Rāma’s feet obtained through that penance (_tadbalalabdharāmasparśena_, **Tilaka**), Ahalyā is acclaimed by the gods with cries of _“sādhu! sādhu!”_ Both **Govindarāja** and **Śiromaṇi** note that the epithet _gautamasya vaśānugām_ (“obediently following Gautama’s will”) subtly indicates that Gautama himself had already arrived at the hermitage at that very moment.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+साध्विति । तपोबलविशुद्धाङ्गीमत एव गौतमस्य वशानुगां गौतमस्य वशः अनुगः  
+अनुगमनं यस्यास्तां गौतमानुगमनशीलामित्यर्थः । तां रामं पूजयन्तीमहल्यां  
+देवाः साधु साधु इति समपूजयन् प्रांशसन् । गौतमस्य वशानुगामित्यनेन गौतमे  
+ऽपि तदानीं तत्र समागत इति ध्वनितमेतेन गौतमस्पय रामविषयप्रीत्यविशयः  
+सूचितः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+भगवतो रामस्य ब्रह्मणः पूजया कुतार्थायाः सत्या अहल्यायाः पूजा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1131,6 +1638,11 @@ Freed from sin by her long penance and the grace of Rāma’s feet obtained thro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the highly energetic Gautama also happy on his union with Ahalyā, honoured Rāma highly, and that one of mighty mortifications then became engaged in austerities.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1179,6 +1691,30 @@ And the resplendent Gautama of great austerity, joyfully reunited with Ahalyā (
 
 How did Gautama return from distant Himavat at the exact instant of Ahalyā’s purification? **Tilaka** explains that through his yogic omniscience (_yogabalād rāmāgamanaṃ jñātvā_) and yogic speed (_tadbalād eva jhaṭiti tadāśramaprāptiḥ_), the sage returned immediately, was joyfully reunited with Ahalyā (_ahalyāsahitaḥ sukhī_), duly worshiped Rāma (_rāmaṃ sampūjya vidhivat_), and resumed his austerities in that very hermitage (_tatraivāśrame_, **Govindarāja**), while Rāma proceeded to Mithilā.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गौतम इति । अहल्यासहितः । सुखीत्यनेन योगबलाद्रामागमनं ज्ञात्वा तद्बलादेव झटिति तदाश्रमप्राप्तिर्गौतमस्येति बोध्यम्
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां एकोनपञ्चाशः सर्गः ॥ ४९ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गौतम इति । महातेजाः सुखी महायशाः गौतमः अहल्यासहितः सन्नेव रामं  
+विधिवत्सम्पूज्य तपस्तेपे । हिशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अहल्यासहितस्सुखी रामं संपूज्येत्यनेन पुनस्तत्काल आश्रमप्राप्तिरिति सूचितम्
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे एकोनपञ्चाशः सर्गः
+
+--
+
+खुर (२२)मानः सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1188,6 +1724,11 @@ How did Gautama return from distant Himavat at the exact instant of Ahalyā’s 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And having duly received signal honours from the great ascetic Gautama, Rāma set out for Mithilā.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1235,6 +1776,12 @@ great-saint Gautama himself, then moved ahead to Mithila. [1-49-22]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And Rāma too, having duly received supreme honor from the great sage Gautama, then proceeded to Mithilā (_rāmo ’pi paramāṃ pūjāṃ gautamasya mahāmuneḥ sakāśād vidhivat prāpya jagāma mithilāṃ tataḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राम इति । महात्मनः गौतमस्य सकाशात् समीपात् विधिवत् परमां पूजां प्राप्य  
+रामो ऽपि ततः मिथिलोपवनान्मिथिलां जगाम
 </details>
 </details>
 

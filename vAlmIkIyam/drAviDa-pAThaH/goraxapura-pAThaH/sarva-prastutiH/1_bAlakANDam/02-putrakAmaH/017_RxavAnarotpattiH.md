@@ -46,6 +46,19 @@ When Lord Viṣṇu resolves to become the son of the great-souled King Daśarat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+When Viṣṇu had accepted the sonship of that high-souled king, the self-create Lord addressed the celestials, saying,
+</details>
+
+<details><summary>Griffith</summary>
+
+When Vishnu thus had gone on earth. From the great king to take his birth.
+
+The self-existent Lord of all 
+Addressed the Gods who heard his call:
+</details>
+
 <details><summary>मूलम्</summary>
 
 पुत्रत्वं तु गते विष्णौ राज्ञस्तस्य महात्मनः ।  
@@ -90,6 +103,35 @@ Now when Lord Viṣṇu had entered upon filial status (_putratvaṃ tu gate vi�
 
 **Govindarāja (_Bhūṣaṇa_)** explains the narrative transition from Sarga 16: after Viṣṇu vanished from the celestial assembly (1.16.10), two events ensued—the rise of the fiery Prājāpatya Puruṣa with the _pāyasa_ in Ayodhyā and Brahmā’s command to the gods in heaven. Having completed the _pāyasa_ episode first for narrative continuity, Vālmīki now turns to Brahmā’s decree. Both **Tilaka** and **Govindarāja** gloss the past participle _gate_ in an inceptive sense: “when Viṣṇu had set out to assume filial status.”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विष्णोरन्तर्द्धानानन्तरं कार्यद्वयं प्रवृत्तम्,  
+पायसहस्तस्याग्निपुरुषस्योत्थानं देवान् प्रति ब्रह्मनियोगश्च । तत्र वाचः  
+क्रमवर्तित्वेन प्रथमोपस्थितमग्नि पुरुषोत्थानं तत्प्रसक्तं च सर्वमुक्त्वा  
+अथ ब्रह्मनियोगतत्फले दर्शयति सप्तदशे पुत्रत्वमित्यादि । गते गन्तुं  
+प्रवृत्ते । भगवान् भाविकार्यज्ञः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पुत्रत्वमिति । गते गन्तुमुपक्रान्ते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पुत्रत्वमिति । अविष्णौ विष्णुव्यापके रामे महात्मनः सर्वपूज्यस्वरूपस्य  
+तस्य प्रसिद्धस्य राज्ञो दशरथस्य पुत्रत्वं प्रकटपुत्रधर्मं गते प्राप्ते  
+सत्येव भगवान् नियोजनसमर्थः स्वयम्भूः साकेतस्थब्रह्मा सर्वाः देवता इदं  
+वक्ष्यमाणं वचः उवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ प्रपञ्च इव एक एव भगवान् त्रिभूमविग्रहोपगृहीतस्त्रिब्रह्ममूर्तिरपि विराडवतारे वैराजविष्णूपग्रहप्राधान्येनावतीर्णः स्वावयवसर्वत्रिदशानपि स्वस्वस्थूलविराड्विष्णूपग्रहप्राधान्येन प्रधानदेवतामयस्वसहायार्थं स्वयमेवावतारनियोगं करोति । (नित्य)अवयव्यवतारप्रसङ्गादवयवानामप्यवतारोपदेशः--पुत्रत्वमित्यादि । विष्णौविराडुपग्रहब्रह्मणि । एवं सर्वत्रार्थो द्रष्टव्यः । स्वयम्भूरिति । ऽभुवस्संज्ञान्तरयोःऽ इति क्किप्
+
+सहायानिति । महायकरणसमर्थानित्यर्थः । ननु कथं विष्णौ पुत्रत्वं गते ब्रह्मा देवान् अवतारे नियुङ्क इति । वालिसुग्रीवादेरुत्पत्तिवैरादीनां प्रागेव चिरप्रवृत्तत्वात् । उच्यते--पुत्रत्वं गते सहायार्थं सृजध्वमित्ययं भगवन्नियोगः प्राचीन एव । कविस्त्वद्य प्रसङ्गात्प्रतिपादयतीति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -103,6 +145,16 @@ Now when Lord Viṣṇu had entered upon filial status (_putratvaṃ tu gate vi�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+For assisting the heroic Viṣṇu firm in promise, always seeking the welfare of us all, do you create powerful beings, assuming shapes at will, cognizant of illusions, heroic, furnished with the celerity of the wind, versed in morality, possessing intelligence, like to Viṣṇu in prowess, unslayable, knowing the ways and means (of war and peace), gifted with excellent bodies, capable of resisting all weapons, and resembling immortals.
+</details>
+
+<details><summary>Griffith</summary>
+
+'For Vishnu's sake, the strong and true. Who seeks the good of all of you,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -163,6 +215,66 @@ _____________
 
 **Tilaka** glosses _māyāvidaḥ_ as “possessing divine counter-powers capable of dispelling demoniac illusions” (_asurādi-māyā-saṃhāra-samartha-devamāyā-śaktimataḥ_), and offers two explanations of _sarvāstraguṇasampannān_: either endowed with the power to neutralize all enemy missiles (_sarvāstra-nivāraṇa-sāmarthya_), or conversant with the projection and withdrawal (_prayogopasaṃhārādayaḥ_) of all divine weapons.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सहायान्सहायकरणसमर्थान् । ननु कदाचिद्भगवान्प्रतिज्ञायापि नावतरदत उक्तम्-सत्यसंधस्येति । सत्यप्रतिज्ञस्येत्यर्थः ।
+
+मायाविदोऽसुरादिमायासंहारसमर्थदेवमायाशक्तिमतः । जवे वेगविषये ।
+
+असंहार्यानिति । परैरिति शेषः । संहननं शरीरम् । सर्वास्त्रगुणसंपन्नान्सर्वास्त्रनिवारणसामर्थ्यरूपगुणयुक्तान् । यद्वा प्रयोगोपसंहारादयस्तद्गुणाः । अमृतप्राशना देवाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सत्येति । सह अप्राधान्येन अयन्त इति सहायाः किङ्कराः तान् । कामरूपिणः  
+कपटराक्षसयुद्धक्षमशरीरिणः
+
+उक्तसहायान् विशेषयति त्रिभिः मायेत्यादि । माया आश्चर्यशक्तिः, तद्विदः ।  
+जवे वेगे विषये । नयज्ञान्नीतिज्ञान् । असंहार्यान्, परैरिति शेषः ।  
+उपायज्ञान् अनागतविधानज्ञान् । यद्वा नयज्ञान् युक्तिशालिनः । उपायज्ञान्  
+सामाद्युपायज्ञान् । सिंहसंहननान्वितान् सिंहतुल्यसंस्थानैर्युक्तान् ।  
+सर्वात्राणां यो गुणः शक्तिस्तेन सम्पन्नान् । अमृतं  
+प्राश्नन्तीत्यमृतप्राशनाः । कर्त्तरि ल्युट् । पीतामृतानिव,  
+मृत्युरहितानित्यर्थः । हरिरूपेण वानररूपेणोपलक्षितान् ।  
+प्रायिकाभिप्रायमिदम् । तुल्यपराक्रमान् आत्मसदृशपराक्रमान् ॥ १।१७।३ ५  
+॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+असंहार्यान् परैः संहर्तुमशक्यान् । दिव्यसंहननान्वितान् दिव्यदेहयुक्तान् । सर्वास्त्रगुणसम्पन्नान् अस्त्रप्रयोगोपसंहारादि गुणसंयुक्तान् । अमृतं प्राश्नन्तीति अमृतप्राशनान् । गन्धर्वीणां गन्धर्वपत्नीनाम् । सृजध्वम् । हरिरूपेणेत्यभिधानं "तस्मान्मद्रूपसंयुक्ता मद्वीर्यसमतेजसः । उत्पत्स्यन्ति वदार्थं तु कुलस्य
+
+तव वानराः ॥ " इति रावणविषयं नन्दिकेश्वरवाक्यं हृदि कृत्वा। तुल्यपराक्रमान् स्वानुरूपपराक्रमान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह सत्येति । सत्यसन्धस्य सत्यप्रतिज्ञस्य वीरस्य  
+समाधिकरहितवीरत्वविशिष्टस्य नो ऽस्माकं सर्वेषां हितैषिणः विष्णोः  
+ब्रह्मादित्रिदेवव्यापकस्य रामस्य सहायान् प्राकट्यावस्थायां तेन सह यन्ति  
+गच्छन्तीति तान् बलिनः अतिबलवतः कामरूपिणः ईप्सितरूपधारणसमर्थान् सृजध्वम्  
+स्वान् स्वानंशान् प्रकटयध्वमित्यर्थः
+
+तदेव विशदयन्नाह मायेत्यादिचतुर्भिः । मायाविदः  
+राक्षसादिनिर्मितदम्भवेदितृ़न् शूरान् युद्धोत्साहविशिष्टान् जवे  
+वायुवेगसमांश्च नयज्ञान् नीतिविज्ञान् बुद्धिसम्पन्नान् परमबुद्धिमतः  
+विष्णुतुल्यपराक्रमान्
+
+असंहार्यानिति । असंहार्यान् शत्रुभिर्विनाशयितुमशक्यान् उपायज्ञान्  
+शमादियत्नाभिज्ञान् सिंहसंहननान्वितान् सिंहसदृशावयवविशिष्टान्  
+सर्वास्त्रगुणसम्पन्नान् सर्वैरस्त्रगुणैः प्रयोगोपसंहारादिभिर्युक्तान्  
+अमृतप्राशनान् देवान् एव । इवशब्दा एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मायाविद् इति । असुरादिमायासंहारसमर्थदेवमायाशक्तिमन्त इति यावत् । जवेवेगवत्वविषये
+
+असंहार्यानिति । परैरिति शेषः । संहननंगात्रंसिंहसंहननसमानसंहननान्विता इत्यर्थः ।
+
+अमृतप्राशनाःदेवाः, कर्तरि ल्युट्, देववत्सर्वास्त्रावध्यत्वसम्पन्ना इत्यर्थः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -182,6 +294,40 @@ Recalling how Jāmbavān had already sprung from his mouth when he yawned of old
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And from forth the bodies of the foremost Apsaras, Gandharvis, Yakṣīs, and Pannagis, Ṛkṣis (She-bears) and Vidhyādharis, Kinnaris and Vānaris (She-monkeys) do you produce sons wearing the shapes of monkeys.
+</details>
+
+<details><summary>Griffith</summary>
+
+Make helps, in war to lend him aid, 
+In forms that change at will, arrayed,
+
+Of wizard skill and hero might, 
+Outstrippers of the wind in flight,
+
+Skilled in the arts of counsel, wise, 
+And Vishnu's peers in bold emprise;
+
+With heavenly arts and prudence fraught, 
+By no devices to be caught;
+
+Skilled in all weapon's lore and use 
+As they who drink the immortal juice. [^gr1_1_16_p1_n1]
+
+[^gr1_1_16_p1_n1]: The Amrit, the nectar of the Indian Gods.
+
+And let the nymphs supreme in grace, 
+And maidens of the minstrel race,
+
+Monkeys and snakes,and those who rove 
+Free spirits of the hill and grove,
+
+And wandering Daughters of the Air, 
+In monkey form brave children bear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -259,6 +405,32 @@ Gandharva-s (Southey's Glendoveers) are celestial musicians inhabiting Indra's
 
 $18
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गन्धर्व्यो गन्धर्वपत्न्यः ।
+
+वानरीणां तनूषु वानरशरीरसद्दशशरीरासु । अप्सरःप्रभृतिष्वित्यर्थः । हरिरूपेणेति । ऽतस्मान्मद्रूपसंयुक्ता मद्वीर्यसमतेजसः । उत्पत्स्यन्ति वधार्थं तु कुलस्य तव वानराःऽ इति रावणविषये नन्दिकेश्वरशापादेवमुक्तम् । तुल्यपराक्रमान् । स्वस्वतुल्यपराक्रमानित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अप्सरस्स्विति । मुख्यासु अप्सरस्सु गन्धर्वीणां तनूषु च यक्षपन्नगकन्यासु  
+च ऋक्षविद्याधरीषु च
+
+किन्नरीणामिति । किन्नरीणां गात्रेषु च वानरीणां तनूषु च हरिरूपेण  
+उपलक्षितान् तुल्यपराक्रमान् । स्वस्वपितृसदृशानित्यर्थः । किञ्च  
+तुल्यपरान् तुल्यबलविशिष्टशत्रून् अपि आक्रमन्ते पराभावयन्तीति ते तान् ।  
+किञ्च स्वस्वप्रादुर्भावककुलेन तुल्यः पराक्रमो येषां तान् पुत्रान्  
+तत्तत्पुत्रत्वेन प्रतीयमानान् सृजध्वम् प्रकटयध्वम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गन्धर्वीणामिति । ऽजातेरस्त्रीविषयात्ऽ इति ङीष् । तथा विद्याधरीष्वित्यपि
+
+हरिरूपेणेति । वानररूपेणेति यावत् । ननु मनुष्यरूपेणैव कुतो नावयवदेवानामप्यवताराः । उच्यते--वनवासे सीतापहारादेव रावणस्य शीर्षछेद्यत्वे प्राप्ते तत्र च तपस्विनो रामस्य मनुष्यवेषैरशक्यसंहारसहायत्वात्, वानरशब्दस्यान्वर्थत्वतो मनुष्यवत्सुकरव्यवहारत्वात्, नन्दिना कृतस्य रावणशापस्य समर्थत्वाच्च । तथा हि--दिग्विजये रावणं नन्दिकेश्वरो भगवान् रावणकृतपरिहासश्शशाप"तस्मान्मद्रूपसंयुक्ता मद्वीर्यसमतेजसः । उत्पत्स्यन्ति वधार्थं हि कुलस्य तव वानराः" इति । अकथकमेकं नास्ति । तुल्यपराक्रमानिति । स्वतुल्यपराक्रमानित्यर्थः, यथाबीजं तथाङ्कुरमिति न्यायेन
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -268,6 +440,11 @@ $18
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Formerly I had created that foremost of bears, Jāmbavān, who suddenly came out of my mouth as I was yawning.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -319,6 +496,42 @@ This is to say that Brahma has already created such a typical being, namely Jamb
 
 Already in former times (_pūrvam eva_) was Jāmbavān, the foremost of bears (_ṛkṣapuṅgavaḥ_), created by me: as I was yawning (_jṛmbhamāṇasya_), he sprang forth suddenly from my mouth (_mama vaktrād ajāyata_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु त्वयापि स्वांशः स्रष्टव्य इति चेत्तत्राह-पूर्वमेवेति । पूर्वयुग इत्यर्थः । तदुत्पत्तिप्रकारमाह-जृम्भमाणस्येति । सहसा तत्क्षणे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+देवत्वाविशेषात् भवतापि पुत्रोत्पादनं कार्यमिति मावोचध्वमित्याह पूर्वमिति  
+। सृष्टः, भाविरामसहायबुद्ध्येतिशेषः सृष्टिप्रकारमाह जृम्भमाणस्येति । स  
+इति शेषः । अत्र पार्वतीशापेन स्वक्षेत्रे  
+पुत्रोत्पादनासम्भवादप्सरःप्रभृतयः क्षेत्रतयोक्ताः । गुणवत्पुत्रलाभाय  
+मुख्यास्वित्युक्तम् । अयोनिजत्वेन सद्यःप्रवृद्धत्वसिद्धये  
+तनूष्वित्युक्तम् । नन्दिकेश्वरशापानुसारेण हरिरूपेणेत्युक्तम् । वक्ष्यति  
+हि दिग्वजते रावणंप्रतिनन्दी "तस्मान्मद्रूपसंयुक्ता मद्वीर्यसमतेजसः ।  
+उत्पत्स्यन्ति वधार्थं हि कुलस्य तव वानराः ॥ " इति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पूर्वमेवेति । पूर्वमेव रावण वधार्थं विष्णुरवतरिष्यतीति जाम्बवान् मया सृष्टः । जाम्बवतः सृष्टिप्रकारमाह जृम्भयमाणस्येति
+
+वानरेन्द्रमिति । पूर्वमेव मया सृष्ट इति श्लोकस्थं पूर्वमितिपदमत्राप्यनुषञ्जनीयम् । यथाश्रुतत्वे भगवदवतारसमये वालिसुग्रीवयोरनुत्पत्तिरिति । रामसहायसृष्टिप्रकरणे वालिसृष्टिप्रकथनं साक्षाद्रामासहायकत्वाभावे ऽपि "आत्मा वै पुत्रनामासि" इति श्रुत्युक्तप्रकारेण तस्यापि स्वपुत्रभूताङ्गदद्वारा सहायकत्वात् । अत्यरिच्यत अतिशेते स्म
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पूर्वमिति । ऋक्षपुङ्गवः ऋक्षश्रेष्ठः जाम्बवान् मया सृष्टः प्रादुर्भावितः  
+। प्रादुर्भावप्रकारमाह जृम्भमाणस्य मम वक्त्रात्सहसा शीघ्रम् अयाजत  
+प्रादुरभवत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यद्देहपरिग्रहनियोगः ? इत्यत्र कार्यार्थमस्माभिरप्यपरिमितज्ञानायुरैश्वर्यवन्तो ये सृष्टाः, तादृशां अंशतस्स्वीकृत्येत्याहपूर्वमित्यादि । विराङ्व्यतिरिक्तब्रह्मसृष्टेरनेकमूलत्वादाहजृम्भमाणस्येत्यादि । सहसाद्रागिति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -328,6 +541,15 @@ Already in former times (_pūrvam eva_) was Jāmbavān, the foremost of bears (_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+So erst the lord of bears I shaped, 
+Born from my mouth as wide I gaped.'
+
+Thus by the mighty Sire addressed 
+They all obeyed his high behest,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -372,6 +594,24 @@ This pedigree is not yet given the label of monkeys. They are look alike of monk
 
 Thus addressed by the venerable Lord Brahmā, the gods accepted that command (_tat pratiśrutya śāsanam_) and accordingly begot sons in the form of _vānaras_ (_putrān vānararūpiṇaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं वक्ष्यमाणप्रकारेण ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ते तथेति । प्रतिश्रुत्य अङ्गीकृत्य । एवं वक्ष्यमाणरीत्या
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त इति । भगवता साकेतनिवासिब्रह्मणा तथा तेन प्रकारेण उक्ताः ते  
+साकेतनिवासिसुराः तत् ब्रह्मोक्तं शासनं शिक्षां प्रतिश्रुत्याङ्गीकृत्य  
+एवं वक्ष्यमाणप्रकारेण वानररूपिणः पुत्रान् तत्तत्पुत्रत्वेन प्रतीयमानान्  
+जनयामासुः प्रादुर्भावयाञ्चक्रुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -381,6 +621,28 @@ Thus addressed by the venerable Lord Brahmā, the gods accepted that command (_t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing this mandate of Him possessed of the six attributes, they began to produce sons endowed with monkey’s forms.
+
+And high-souled ascetics, and Siddhas, and Vidyādharas, and Uragas, and Cāraṇas, generated heroic sons, rangers of woods.
+</details>
+
+<details><summary>Griffith</summary>
+
+And thus begot in countless swarms 
+Brave sons disguised in sylvan forms.
+
+Each God, each sage became a sire, 
+Each minstrel of the heavenly quire,
+
+Each faun, of children strong and good 
+Whose feet should roam the hill and wood.
+
+Snakes, bards, and spirits, serpents bold 
+Had sons too numerous to be told.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -418,6 +680,33 @@ The great-souled celestial groups, namely the sages, siddha-s, vidyaadharaa-s,
 
 And the great-souled sages (_ṛṣayaḥ_), together with the _siddhas_, _vidyādharas_, _uragas_ (serpents), and _cāraṇas_, likewise procreated heroic forest-roaming sons (_sutān vīrān vanacāriṇaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऋषय इति । वनचारिणः वानरान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ऋषय इति । ऋष्यादयः वनचारिणः वीरान्सुतान् ससृजुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ऋषयश्च महात्मानः सिद्धविद्याधरोरगाः ।
+
+चारणाश्च सुतान् वीरान् ससृजुर्वनचारिणः ॥ ९ ॥
+
+वानरेन्द्रं महेन्द्राभमिन्द्रो वालिनमूर्जितम् ।
+
+सुग्रीवं जनयामास तपनस्तपतां वरः ॥ १० ॥
+
+एवमिति । वक्ष्यमाणप्रकारस्तावत् देवराजः--इन्द्रो वालिनं जनयामास । कथमिदं भगवन्नियोगविपरीततया राघवारातिमेव भगवानिन्द्रस्सृजति उच्यते--अवतीर्णदेवसेनानुग्रहक्षमराजसिद्धये स्वतुल्यपराक्रमवालिसर्गः । नास्य रामस्य च किञ्चिन्निमित्तमरातित्वम् । अपि त्वेतत्सख्ये रामस्य वृत्ते अयमेव सीतां क्षणात्प्रत्यर्पयेत् वाली । रावणः चिरकक्षपीडितः तच्चीटीमात्रेण स्वयमेव भीतः सीतां प्रत्यर्पयेत् । ततश्च देवकार्यं न संवृत्तं स्यात् । अत एवास्य वधः स्वसमानदुःखसापेक्षसुग्रीवसख्याय । अतो यावत्सुग्रीवराज्यं देवसेनारक्षणप्रयोजन एव वालिसर्गः । अपि च रामो ऽपि महाबलत्वात् स्वयमन्यसख्यं न प्रार्थयेत् ।
+
+वाली तु सुतरां अकण्टकमहाबलमहाराजो निष्प्रयोजनं रामसंख्यं कटाक्षेणापि नेक्षेत । तथा च देवसेनानां सीतान्वेषणादिरामकृत्यानुप्रयोगः ।
+
+अत उक्तमेव प्रयोजनम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -427,6 +716,20 @@ And the great-souled sages (_ṛṣayaḥ_), together with the _siddhas_, _vidy�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And Indra beget as his son that foremost of monkeys, Vālī, resembling the Mahendra hill, and that best of those imparting heat, the Sun, Sugrīva.
+</details>
+
+<details><summary>Griffith</summary>
+
+Báli, the woodland hosts who led, 
+High as Mahendra's lofty head,
+
+Was Indra's child. That noblest fire, 
+The Sun, was great Sugríva's sire,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -485,6 +788,32 @@ Indra begot as his son Vālin, the lord of _vānaras_, who resembled Mahendra hi
 
 Since Vālin is later slain by Rāma without fighting in the Laṅkā war, all three commentators address the famous objection: how can Vālin be included among those sired to assist Viṣṇu? **Tilaka**, **Govindarāja**, and **Śiromaṇi** offer three answers: (1) Vālin assisted Rāma through his son Aṅgada (_aṅgadotpādana-dvārā_) and by slaying the demon Dundubhi beforehand; (2) had Vālin not existed and driven Sugrīva into exile, Sugrīva would never have sought Rāma’s alliance, nor would the monkey hosts have been marshaled under Rāma’s banner (_sugrīva-sakhya-nimittatvāt_); and (3) as **Govindarāja** remarks, had Rāma allied with Vālin instead, Rāvaṇa—terrified of Vālin, who had once bound him under his arm—would have surrendered Sītā instantly without a war (_vālimaitryāṃ tu rāvaṇaḥ kṣaṇād eva sītāṃ dadyāt_), leaving the _rākṣasa_ hosts unslain!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वानरेन्द्रमिति । ननु राघवसहायार्थं तत्तत्स्वावतारकरणप्रेरणाद्वालिनोऽवतारस्य तदसहायत्वात्किमर्थोऽयमवतार इति चेत् । दुन्दुभ्यादिवधार्थं तदवतारस्यावश्यकत्वात्, पुत्रद्वारा तस्यापि राघवसहायत्वाच्च, दुन्दुभ्यादिवधेनापि तत्साहाय्यकरणाच्च, अस्यापि भगवदवतारात्पूर्वमुत्पत्तिर्ज्ञेया । तपनः सूर्यः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वानरेन्द्रमिति । महेन्द्राभं महेन्द्रपर्वताभम् । ननु वालिनः कथं  
+रामसहायार्थत्वम् ? रामवध्यत्वात् । उच्यते अङ्गदोत्पादनद्वारा तस्य  
+साहाय्यकरणात् । किं च यदि वाली नोत्पद्येत तदा सर्वेषां वानराणां सहायत्वं  
+न स्यात्, सति च वालिनि सुग्रीवविरोधिनि सुग्रीवमैत्र्या वानरसहायसिद्धिः ।  
+वालिमैत्र्यां तु रावणः क्षणादेव सीतां दद्यात् । अतः  
+सुग्रीवसख्यनिमित्तत्त्वाद्वालिनो रामसहायत्वमिति । तपनः सूर्यः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव विशदयन्नाह वानरेन्द्रमिति । महेन्द्राभं महेन्द्रः पर्वतविशेषः शक्रो  
+वा, तदाभं वानरेन्द्रं वालिनमिन्द्रो जनयामास । तपतां वरः परमतेजस्वी तपनः  
+सूर्यः सुग्रीवं जनयामास । न च विष्णोः सहायान् सृजध्वमिति ब्रह्मोक्त्या  
+तदसहायभूतस्य वालिनः सर्जनं विरुद्धं निरर्थकं चेति वाच्यम् । साक्षात्तस्य  
+तत्सहचारित्वाभावे ऽपि सुग्रीवविपत्तिसम्पादनद्वारा  
+सर्ववानरतत्सहचारित्वसम्पादनहेतुत्वेन पुत्रादिद्वारा च एतस्यापि  
+तत्सहचारित्वाक्षतेः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -494,6 +823,20 @@ Since Vālin is later slain by Rāma without fighting in the Laṅkā war, all t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Bṛhaspati beget the mighty ape named Tāra, who was the most excellent and intelligent of the prime monkeys.
+</details>
+
+<details><summary>Griffith</summary>
+
+Tára, the mighty monkey, he 
+Was offspring of Vrihaspati:
+
+Tára the matchless chieftain, boast 
+For wisdom of the Vánar host.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -551,6 +894,12 @@ Bṛhaspati, for his part, begot the great monkey named Tāra, the most intellig
 
 **Govindarāja** notes that Tāra is supreme in intelligence (_buddhimantam anuttamam_) precisely because he is the son of Bṛhaspati, the preceptor of the gods (_bṛhaspati-putratvāt_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बृहस्पतिरिति । बृहस्पतिस्तु सर्ववानरमुख्यानां बुद्धिमन्तमत एव अनुत्तमं  
+सर्वोत्कृष्टं तारं नाम महाकपिमजनयत् प्रादुरभावयत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -568,6 +917,20 @@ Kubera begets Gandhamādana, Viśvakarmā begets Nala, Agni begets Nīla, the A�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The Bestower of riches beget as his son the graceful ape Gandhamādana. And Viśvakarman beget that mighty monkey named Nala.
+</details>
+
+<details><summary>Griffith</summary>
+
+Of Gandhamádan brave and bold 
+The father was the Lord of Gold.
+
+Nala the mighty, dear to fame, 
+Of skilful Vis'vakarmá came.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -623,6 +986,31 @@ The glorious monkey Gandhamādana was the son of Dhanada (Kubera); and Viśvakar
 
 **Govindarāja** highlights the appropriateness of each epithet to the deity who sired the hero: Gandhamādana is called _śrīmān_ (“endowed with fortune”) because he is the son of Kubera, the lord of wealth (_kuberaputratvāt_); Nala, son of the divine architect Viśvakarmā, is skilled in constructing all works such as the ocean causeway (_sarvakārya-nirmāṇa-dakṣam_); and the Aśvins are _rūpadraviṇasampannau_ (“whose very wealth is their beauty,” **Govindarāja**, or “rich in both beauty and wealth,” **Tilaka**). Both **Govindarāja** and **Śiromaṇi** note that _svayam_ in v. 14d signifies mental creation (_mānasasṛṣṭiḥ_) without a maternal medium.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धनदस्येति । श्रीमान्परमैश्वर्यविशिष्टः गन्धमादनो गन्धमादनाख्यो वानरः  
+धनदस्य कुबेरस्य
+
+सुतः । प्रादुरभूदिति शेषः । विश्वकर्मा तु नलं नाम महाहरिम् महाकपिमजनयत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+धनदस्य सुतः श्रीमान् वानरो गन्धमादनः ।
+
+विश्वकर्मा त्वजनयत् नलं नाम महाहरिम् ॥ १२ ॥
+
+पावकस्य सुतः श्रीमान् नीलो ऽग्निसदृशप्रभः ।
+
+तेजसा यशसा वीर्यात् अत्यरिच्यत वानरान् ॥ १३ ॥
+
+रूपद्रविणसम्पन्नौ अश्विनौ रूपसम्मतौ ।
+
+मैन्दं च द्विविदं चैव जनयामासतुः स्वयम् ॥ १४ ॥
+
+रूपेणलक्षणेन, द्रविणेनवित्तेन सम्पन्नौ तथा । अत एव रूपसम्मतमैन्दद्विविदयोस्सर्गः । रूपसम्मताविति मत्वर्थीयो ऽच् । प्रशस्तरूपवत्वेन सर्वलोकसम्मतावित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -632,6 +1020,38 @@ The glorious monkey Gandhamādana was the son of Dhanada (Kubera); and Viśvakar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Agni beget as his son the powerful and graceful Nīla in effulgence like to the fire, who surpassed even his sire in energy, prowess, and renown.
+</details>
+
+<details><summary>Griffith</summary>
+
+From Agni, Nila bright as flame, 
+Who in his splendour, might, and worth,
+
+Surpassed the sire who gave him birth. [^gr1_1_16_p3_n1] [^gr1_1_16_p3_n2] [^gr1_1_16_p3_n3] [^gr1_1_16_p3_n4] [^gr1_1_16_p3_n5] [^gr1_1_16_p3_n6] [^gr1_1_16_p3_n7] [^gr1_1_16_p3_n8]
+
+[^gr1_1_16_p3_n1]: Gandharvas (Southey's Glendoveers) are celestial musicians inhabiting Indra's heaven and forming the orchestra at all the banquets of the principal deities.
+
+[^gr1_1_16_p3_n2]: Yakshas, demigods attendant especially on Kuvera, and employed by him in the care of his garden and treasures.
+
+[^gr1_1_16_p3_n3]: Kimpurushas, demigods attached also to the service of Kuvera, celestial musicians, represented like centaurs reversed with human figures and horses' heads.
+
+[^gr1_1_16_p3_n4]: Siddhas, demigods or spirits of undefined attributes, occupying with the Vidyádharas the middle air or region between the earth and the sun.
+
+[^gr1_1_16_p3_n5]: A mountain in the south of India.
+
+[^gr1_1_16_p3_n6]: The preceptor of the Gods and regent of the planet Jupiter.
+
+[^gr1_1_16_p3_n7]: The celestial architect, the Indian Hephaestus, Mulciber, or Vulcan.
+
+[^gr1_1_16_p3_n8]: The God of Fire.
+
+The heavenly As'vlns, swift and fair, 
+Were fathers of a noble pair,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -676,6 +1096,23 @@ The bright son of Fire is Neela whose blaze is like that of fire and who excels
 
 The glorious son of Pāvaka (Agni) was the valiant Nīla, shining with a radiance like fire itself (_agnisadṛśaprabhaḥ_), who surpassed the others in fiery energy, renown, and heroic might (_tejasā yaśasā vīryād atyaricyata_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पावकस्याग्नेः । अत्यरिच्यत । ततोऽधिकोऽभवदि-
+
+उत्तमपायसम् । उत्तमत्वं च तस्य विष्णुतेजःसंभूतत्वात् । ऽहुताशनादित्यसमानतेजसःऽ इति गर्भाणां स्त्रीणां च तन्त्रेण विशेषणम् ।  
+३१ ॥ प्रतिलब्धमानसः । प्रतिलब्धशब्दः प्रतिलब्धस्वास्थ्यपरः । तादृशं मानसं यस्येत्यर्थः । यद्वा पूर्णमनोरथ इत्यर्थः । यथाशब्दश्चार्थे । त्रिदिवे हरिरिन्द्रश्च । हृष्ट इत्यर्थः । सुरेन्द्रेत्यादि राजविशेषणम् । भगवदंशगर्भसंभवेन तैः पूजितो मनसा स्तुतः ।  
+३२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे षोडशः सर्गः ।  
+१६ ॥ पुत्रत्वमिति । गते गन्तुमुपक्रान्ते ।  
+रूपेति । रूपलक्षणेन द्रविणेन युक्तौ । रूपसंमतौ । रूपवत्त्वेन सर्वलोकसंमतावित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पावकस्येति । श्रीमान् नित्यश्रीविशिष्टः अग्निसदृशी प्रभा यस्य सः पावकस्य  
+सुतो नीलः तेज आदिभ्यः अत्यरिच्यत । विलक्षणं बभावित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -685,6 +1122,17 @@ The glorious son of Pāvaka (Agni) was the valiant Nīla, shining with a radianc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the beautiful Aśvins, endowed with the wealth of loveliness, beget Mainda and Dvivida.
+</details>
+
+<details><summary>Griffith</summary>
+
+Who, Dwivida and Mainda named, 
+For beauty like their sires were famed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -724,6 +1172,19 @@ The Ashwin twin gods whose wealth is their beautiful appearance have personally
 
 The twin Aśvins, richly endowed with beauty as their wealth (_rūpadraviṇasampannau_) and celebrated for their comeliness (_rūpasammatau_), themselves begot Mainda and Dvivida.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रूपद्रविणसम्पन्नौ द्रविणं नाम बलं शौर्यं च । रूपसम्मतौ रूपेण सम्मतौ प्रसिद्धौ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रूपेति । रूपद्रविणसम्पन्नौ अश्विनौ रूपसम्मतौ रूपयति प्रतिष्ठां  
+प्रापयतीति रूपो ऽर्थः रूपं सौन्दर्यं च तयोरेकशेषः । ताभ्यां सम्मतौ  
+युक्तौ एवं मैन्दं द्विविदं च स्वयमेव जनयामासतुः । एवेन  
+मात्रादिव्यवच्छेदः । तेन मानसत्वं तयोर्व्यक्तम् । एकश्च एवार्थकः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -733,6 +1194,17 @@ The twin Aśvins, richly endowed with beauty as their wealth (_rūpadraviṇasam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Varuṇa beget the monkey named Suṣeṇa; and Parjanya beget Śarabha, possessed of great strength.
+</details>
+
+<details><summary>Griffith</summary>
+
+Varun was father of Sushen, 
+Of Sarabh, he who sends the rain,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -784,6 +1256,27 @@ Varuṇa begot the monkey named Suṣeṇa; and Parjanya of mighty strength bego
 
 Here Suṣeṇa is the son of Varuṇa, whereas in _Yuddhakāṇḍa_ (6.30.25) the spy Śārdūla tells Rāvaṇa that Suṣeṇa is the son of Dharma and that Śarabha and Gandhamādana are sons of Vaivasvata (Yama). **Tilaka** (on v. 15) and **Śiromaṇi** (on v. 37) offer two solutions: either there were two Suṣeṇas, or Varuṇa himself is called Dharma as the upholder of cosmic law (or Śārdūla spoke under the confusion of fear in Rāvaṇa’s court); **Govindarāja** (on v. 37) rules that Vālmīki’s own direct statement here in Sarga 17—uttered under Brahmā’s boon of infallibility (_na te vāg anṛtā kāvye_)—is the authoritative truth, whereas the demon spy Śārdūla reported mere hearsay under the influence of error!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वरुण इति । पर्जन्यो वर्षाभिमानिदेवता
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वरुण इति । पर्जन्यः वृष्ट्यभिमानिदेवता । गन्धमादनसुषेणशरभाणामत्र प्रतिपादितजन्मप्राकार एव वास्तवः । युद्धकाण्डे रावणं प्रतिशार्दूलेन "सुषेणश्चात्र धर्मात्मा पुत्रो धर्मस्य वीर्यवान्" इत्यादिना प्रकारान्तरेणोत्पत्तिकथनं तस्य यथावस्थितजन्मपरिज्ञानाभावात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वरुण इति । सुषेणो नाम वानरं वरुणो जनयामास । पर्जन्यः तदभिमानिदेवस्तु  
+शरभं जनयामास
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पर्जन्यःजगद्वर्षानुग्रहकरभगवद्देवराजमूर्त्यन्तरम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -793,6 +1286,20 @@ Here Suṣeṇa is the son of Varuṇa, whereas in _Yuddhakāṇḍa_ (6.30.25) 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the Wind-god beget the graceful monkey named Hanumān, endued with a frame hard as adamant; in fleetness like to Vinatā’s offspring.
+</details>
+
+<details><summary>Griffith</summary>
+
+Hanúmán, best of monkey kind, 
+Was son of him who breathes the wind:
+
+Like thunderbolt in frame was he, 
+And swift as Garud's self could flee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -868,6 +1375,16 @@ The glorious monkey named Hanumān was the legitimate son of Māruta (the Wind-g
 
 On v. 16, all three commentators celebrate Hanumān’s diamond-hard frame (_vajravad abhedya-śarīrayuktaḥ_), Garuḍa-like speed, and supreme wisdom and strength (17ab). Why is Rudra not mentioned here among the gods who sired Vānaras? **Govindarāja** remarks on v. 17: _rudro brahmaṇā niyukto ’pi rakṣaḥ-pakṣapātitvān na kaṃcana sṛṣṭavān_—“Although Rudra too was commanded by Brahmā, out of his partiality toward the _rākṣasa_ Rāvaṇa, he did not create anyone!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मारुतस्येति । श्रीमान्नित्यैश्वर्यविशिष्टः वज्रसंहननोपेतः वज्रमपि  
+स्पर्शमात्रेण संहन्ति इति वज्रसंहननो देहः तेनोपेतः नित्यं युक्तः जवे  
+वेगे वैनतेयः समो यस्य सः । सर्ववानरमुख्येषु बुद्धिमानतिशयबुद्धिविशिष्टः  
+बलवानतिशयबलविशिष्टश्च । अपिश्चार्थे । हनूमान्नाम वानरो मारुतस्य  
+पवनस्यौरसः । पुत्रो ऽभवदिति शेषः । यथा चास्यौरसत्वं तथा ऋष्यशृङ्गस्य  
+विभाण्डकौरसवर्णनावसरे निरूपितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -877,6 +1394,11 @@ On v. 16, all three commentators celebrate Hanumān’s diamond-hard frame (_vaj
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the most intelligent as well as the most powerful amongst all the principal monkeys.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -908,6 +1430,20 @@ _________________
 
 Pre-eminent in wisdom and in strength as well among all the foremost _vānara_ chiefs (_sarvavānaramukhyeṣu buddhimān balavān api_). Thus were created many thousands of _vānaras_, all intent upon the slaying of the ten-necked Rāvaṇa (_daśagrīvavadhodyatāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रुद्रो ब्रह्मणा नियुक्तो ऽपि रक्षःपक्षपातित्वान्न कञ्चन सृष्टवान् । एवं  
+प्रधानवानरसृष्टिमुक्त्वा क्षुद्रवानरसृष्टिं संङ्ग्रहेणाह त इति । रता  
+आसक्ताः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सर्ववानरमुख्येषु बुद्धिमान् बलवानपि ।
+
+वज्रवदभेद्यसंहननोपेतः । तथा वानरमुख्याःसुग्रीवादयस्सुषेणान्ताः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -925,6 +1461,20 @@ Resembling elephants and mountains, the bears, monkeys, and langurs spring into 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus produced, there suddenly came into being by thousands, mighty bears, and monkeys, and Gopucchas, (Cow-tailed monkeys.) and of immeasurable strength, and heroic, and powerful, assuming shapes at will, endowed with bodies resembling elephants or hills, even those who would engage in compassing the destruction of the Ten-headed Rāvaṇa.
+</details>
+
+<details><summary>Griffith</summary>
+
+These thousands did the Gods create 
+Endowed with might that none could mate,
+
+In monkey forms that changed at will; 
+So strong their wish the fiend to kill.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -972,6 +1522,35 @@ Heroes of immeasurable strength, valiant and able to assume any form at will (_k
 
 All three commentators distinguish the three forest-dwelling tribes named in v. 19a: _ṛkṣāḥ_ are bears (_bhallukāḥ_), _vānarāḥ_ are monkeys proper, and _gopucchāḥ_ are black-faced langurs with cow-like tails (_golāṅgūlāḥ_, _gopuccha-sadṛśa-puccha-viśiṣṭa-vānarajāti-viśeṣaḥ_). **Govindarāja** notes that _kṣipram eva_ (“instantaneously”) indicates mental or non-gestational creation, while **Tilaka** explains it as birth immediately upon the gods’ entry into those forms without waiting for the usual gestation period (_tat-tad-yonyo devānāṃ gaty-avyavahitottarakālam eva_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं वानरसृष्टिमुक्त्वा ऋक्षादिसृष्टिं प्राधान्येनाह मेर्विति ।  
+वपुष्मन्तः दृढवपुष्काः अत एव मेरुमन्दरसङ्काशाः । ऋक्षा भल्लूकाः,  
+गोपुच्छा गोलांगूलाः । अभिजज्ञिरे जाताः । क्षिप्रमित्यनेन  
+मानससृष्टिरुच्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त इति । अप्रमेयं बलं येषां ते वीराः शौर्यविशिष्टाः विक्रान्ताः विशिष्टाः  
+क्रान्ताः पादविक्षेपा येषां ते कामरूपिणः ईप्सिरूपधारणसमर्थाः दशग्रीववधे  
+रताः दशग्रीवोपलक्षितरावणादिराक्षसहनने उद्युक्ताः बहुसाहस्राः  
+अनेकसहस्रसङ्ख्यातास्ते प्रसिद्धा वानराः सृष्टाः
+
+मेर्विति । मेरुमन्दरसङ्काशाः मेरुमन्दरवद्भासमानाः, तत्र हेतुः वपुष्मन्तः  
+अतिबृहच्छरीरयुक्ताः महाबलाः अतिशयबलविशिष्टाः ऋक्षवानरगोपुच्छाः क्षिप्रं  
+त्वरितमेव अभिजज्ञिरे प्रादुर्बभूवुः । तत्र ऋक्षाः भल्लूका गोपुच्छाः  
+गोपुच्छसदृशपुच्छविशिष्टवानरजातिविशेषाः । ते गजाचलसङ्काशा इति भट्टसम्मतः  
+पाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अप्रमेयबला वीरा विक्रान्ताः कामरूपिणः ।
+
+दशग्रीववधे रता इति । भविष्यति निष्ठा छान्दसी, रंस्यमाना इति यावत् । अपि च ये रता भविष्यन्ति तादृशा बहुसाहस्राः सृष्टा इति । धातुसम्बन्धे प्रत्यया इति साधुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -983,6 +1562,23 @@ All three commentators distinguish the three forest-dwelling tribes named in v. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The sons of the deities retained distinctly the respective hues, forms, and prowess, that characterized their several sires.
+</details>
+
+<details><summary>Griffith</summary>
+
+In mountain size, like lions thewed, 
+Up sprang the wondrous multitude,
+
+Auxiliar hosts in every shape, 
+Monkey and bear and highland ape.
+
+In each the strength, the might, the mien 
+Of his own parent God were seen.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1061,6 +1657,45 @@ Those that are procreated have attained the shape, getup and valour of the god
 
 **Govindarāja** remarks on vv. 19cd–20ab that although all the offspring shared the outward generic form of monkeys, bears, or langurs (_aṅgamātre vānarākāratve ’pi_), in beauty (_rūpam_), bodily configuration (_veṣaḥ = saṃsthānaviśeṣaḥ_), and valor (_parākramaḥ_), each son distinctly mirrored his own divine father! On _kiṃcid unnatavikramāḥ_ (v. 20d), **Tilaka** gives the striking gloss: “possessing valor even slightly surpassing that of their own celestial fathers in their divine state” (_devāvasthāto ’pi kiṃcid adhikaparākramāḥ_), whereas **Govindarāja** notes that v. 20cd–21ab teaches cross-species birth (_vijātīyāsv api vānarotpattiḥ_)—true _vānaras_ being born even from _golāṅgūlīs_, _ṛkṣīs_, and _kinnarīs_.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यस्येति । रूपं सौन्दर्यम्, वेषः संस्थानविशेषः । तस्य तस्य देवस्य तेन  
+रूपादिना समः सुतः, पृथक् अन्योन्यविलक्षणः, अजायत, मुखमात्रे वानराकारत्वे  
+ऽपि संस्थानादौ सर्वे पितृतुल्या एवासन्नित्यर्थः
+
+विजातीयास्वपि वानरोत्पत्तिमाह गोलांगूलीष्विति । सम्मतविक्रमाः  
+प्रसिद्धविक्रमाः । केचिद्वानरा गोलां गूलीषूत्पन्नाः, केचिद्वानराः  
+ऋक्षीषूत्पन्नाः, केचिद्वानराः किन्नरीषु चोत्पन्ना इति योजना
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यस्य देवस्येति । रूपं सौन्दर्यम्, वेषः संस्थानविशेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यस्येति । यस्य यस्य देवस्य यद्रूपं सौदर्न्यं यो यो वेषः अवयवसन्निवेशः यो  
+यश्च पराक्रमो बलं तेन तेन रूपादिना समः तुल्यः तस्य तस्य सुतः पृथक्  
+परस्परं विलक्षणो ऽजायत । तस्य तस्येत्येतदनुरोधेन यस्येत्यादय आवर्तन्ते
+
+तेषामुत्पत्तिक्षेत्राणि बोधयन्नाह गोलाङ्गूलेष्विति । सम्मतविक्रमाः  
+सम्यक् पूजनीयपराक्रमा एव । केचित् गोलाङ्गूलेषु तज्जातिषु उत्पन्नाः तथा  
+तादृशपराक्रमविशिष्टाः केचिद्वानरा ऋक्षेषु च किन्नरेषु च उत्पन्नाः  
+प्रादुर्भूताः । ऋक्षीषु च किन्नरीषु चेति भट्टसम्मतः पाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ऋक्षवानरगोपुच्छाः क्षिप्रमेवाभिजज्ञिरे ।
+
+गोपुच्छाः--वानरविशेषाः
+
+अजायत समस्तेन तस्य तस्य सुतः पृथक् ।
+
+रूपं--नीलपीतादि । वेषोवृत्तचतुरश्रादिसंस्थानविशेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1072,6 +1707,17 @@ Those that are procreated have attained the shape, getup and valour of the god
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And those that sprang from the Golāṅgulas, possessed even more than the might of the gods.
+</details>
+
+<details><summary>Griffith</summary>
+
+Some chiefs of Vánar mothers came, 
+Some of she-bear and minstrel dame,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1126,6 +1772,52 @@ Some of the vanara-s endowed with superior valour are born to female langoors,
 
 In v. 23, the word _vanacāriṇaḥ_ appears at the end of both pāda b and pāda d. **Tilaka** resolves the apparent repetition (_punarukti_): the first _vanacāriṇaḥ_ means “dwellers in the forest” (_vanavāsinaḥ_), while the second means “partakers of forest fruits” (_vanastha-phala-bhakṣakān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नागाः सर्पाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बहवो जनयामासुर्हृष्टास्तत्र सहस्रशः ।
+
+उत्पादकक्षेत्रवैविध्यमाह देवा इत्यादिश्लोकत्रयमेकान्वयम् । तार्क्ष्याः  
+गरुडादयः । नागा दिग्गजाः, उरगाः वासुक्त्यादयः । तत्र विष्ण्ववतारकाले ॥  
+१।१७।२० २२ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+देवा इत्यादि । तार्क्ष्याः तार्क्ष्यवर्गीयाः । नागा महाकुलप्रसूताः सर्वाः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ऋक्षीषु च तथा जाता वानराः किन्नरीषु च ।
+
+देवा महर्षिगन्धर्वाः तार्क्ष्या यक्षा यशस्विनः ॥ २१ ॥
+
+नागाः किम्पुरुषाश्चैव सिद्धविद्याधरोरगाः ।
+
+वहवो जनयामासुः हृष्टास्तत्र सहस्रशः ॥ २२ ॥
+
+वानरान् सुमहाकायान् सर्वान् वै वनचारिणः ।
+
+अप्सरस्सु च मुख्यासु तथा विद्याधरीषु च ॥ २३ ॥
+
+नागकन्यासु च तथा गन्धर्वीणां तनूषु च ।
+
+कामरूपबलोपेता यथाकामं विचारिणः ॥ २४ ॥
+
+सिंहशार्दूलसदृशा दर्पेण च बलेन च ।
+
+शिलाप्रहरणाः सर्वे सर्वे पादपयोधिनः ॥ २५ ॥
+
+नखदंष्ट्रायुधाः सर्वे सर्वे सर्वास्त्रकोविदाः ।
+
+सर्वास्त्रकोविदा इति । देवांशत्वात् स्वयं प्रतिभातसर्वास्त्रपरिहारोपाया इत्यर्थः । नैव ते ऽस्त्रप्रयोक्तारः । शिलादिप्रहरणा इत्युक्तत्वात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1157,6 +1849,18 @@ In v. 23, the word _vanacāriṇaḥ_ appears at the end of both pāda b and pā
 
 And the _cāraṇas_ (celestial bards) created heroic forest-dwelling sons—colossal-bodied _vānaras_ all roaming the woods and feeding on forest fruits (_vanacāriṇaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतदेव विशदयन्नाह देवा इत्यादिभिरेकादशभिः श्लोकैः ॥ १।१७।२१,२२ ॥
+
+चारणा इति । वनचारिणः प्रमोदवनविहारिणः कामरूपबलोपेताश्चारणाः वनचारिणो  
+यथाकामं विचारिणः यथेच्छं सर्वत्र विचरणशीलान् वानरान् ससृजुः । एतेनैतेषां  
+रघुनाथनित्यपरिकरस्थत्वं व्यक्तम् ॥ १।१७।२३,२४ ॥
+
+सृष्टानां प्रभावमाह सिंहेत्यादिभिः । सर्वास्त्रकोविदा इत्यनेन  
+प्रादुर्भावपौर्वकालिकवस्तुस्मृतिध्वंसाभावः सूचितः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1175,6 +1879,13 @@ Fighting with boulders, trees, claws, and fangs while knowing the counter-measur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Likewise, on Ṛkṣīs and Kinnaris were gladly begot thousands upon thousands of monkeys, by the gods, Maharṣis, Gandharvas, Tārkṣyas, and famous Yakṣas, Nagas, and Kiṃpuruṣas (beings half-man and half-beast) Siddhas, Vidyādharas. and Uragas.
+
+Upon the principal Apsaris, and the Vidyādharis, and the daughters of the Nāgas, and the Gandharvis were begot by the Cāraṇas as sons, heroic monkeys of gigantic bodies, ranging the forests and living on fruits and roots.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1225,6 +1936,16 @@ Several of the gods, great-sages, gandharva-s, eagles, yaksha-s, and the celebra
 
 —among the foremost _apsarases_, as well as among _vidyādharīs_, among the daughters of _nāgas_, and in the bodies of _gandharva_ women—sons endowed with shape-shifting power and strength (_kāmarūpabalopetāḥ_), roaming wherever they pleased (_yathākāmavicāriṇaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेषां प्रभावमाह पञ्चभिः कामेति । सर्वत्र सर्वे इत्यनुषञ्जनीयम् । सर्वे  
+कामरूपबलोपेता अभवन्नित्येवं योजनीयम् । सर्वास्रकोविदाः देवांशत्वेन  
+स्वयंप्रतिभातास्त्रप्रहारपरिहारोपायाः, न त्वस्त्रप्रयोक्तारः ।  
+ऽशिलाप्रहरणाःऽ इत्युक्तेः । विचालयेयुरित्यादिषु "शकि लिङ् च" इति लिङ् ।  
+"कम्पने चलिः" इति मित्त्वे ऽपि ह्रस्वाभावश्छान्दसः । आल्पवेयुः सन्तरेयुः  
+। प्रव्रजतः वेगेन गच्छतः ॥ १।१७।२३ २७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1234,6 +1955,11 @@ Several of the gods, great-sages, gandharva-s, eagles, yaksha-s, and the celebra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+All these monkeys were endowed with strength; and could assume shapeṣ and repair everywhere, at will. And they were like to lions aṇd tigers, both in pride and in prowess. And they fought with crags and hurled hills.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1295,6 +2021,20 @@ Verse 25 declares that all the Vānaras fight with boulders (_śilāpraharaṇā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And they fought with nails and teeth, and were accomplished in all weapons.
+</details>
+
+<details><summary>Griffith</summary>
+
+Skilled in all arms in battle's shock; 
+The brandished tree, the loosened rock;
+
+And prompt, should other weapons fail, 
+To fight and slay with tooth and nail.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1359,6 +2099,19 @@ All of them had their claws and fangs as weapons (_nakhadaṃṣṭrāyudhāḥ 
 
 All three commentators note that the series of optative verbs beginning with _vicālayeyuḥ_ is governed by _Pāṇini_ 3.3.172 (_śaki liṅ ca_), expressing capability (_śakyārthe liṅ_, “they had the power to shake”). Why does _vicālayeyuḥ_ have a long root vowel (_cāl-_) when the root _cal-_ (“to shake”) is listed among the _mit_ roots requiring vowel shortening (_calī kampane_, _mitāṃ hrasvaḥ_ 6.4.92)? **Govindarāja** explains the non-shortening as an archaic epic license (_hrasvābhāvaś chāndasaḥ_), while **Śiromaṇi** invokes the grammatical maxim that _mit_-shortening is optional (_sarveṣāṃ mitāṃ vaikalpikatvāt_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+चालयेयुः चालयितुं शक्नुयुः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विचालयेयुरिति । "शकि लिङ् च" इति शक्यार्थे लिङ् ।  
+तत्तच्चालनादिसामर्थ्यविशिष्टा इत्यर्थः । कम्पने चलिरिति मित्त्वे ऽपि  
+सर्वेषां मितां वैकल्पिकत्वाच्चालयेयुरिति दूरप्रक्षेपार्थकत्वे तु न  
+शङ्कावसरः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1368,6 +2121,22 @@ All three commentators note that the series of optative verbs beginning with _vi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And they could move the largest hills; and crush the fixed trees,
+
+With their impetus, vex that lord of rivers, the Ocean. And they could with their kicks rend the Earth, and swim over the mighty main.
+</details>
+
+<details><summary>Griffith</summary>
+
+Their strength could shake the hills amain, 
+And rend the rooted trees in twain,
+
+Disturb with their impetuous sweep 
+The Rivers' Lord, the Ocean deep,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1413,6 +2182,26 @@ By their impetuous speed they could churn up the ocean, lord of rivers (_kṣobh
 
 **Tilaka** and **Govindarāja** gloss _āplaveyuḥ_ as “they could leap across the great oceans” (_saṃtareyuḥ_)—foreshadowing the great deliberation at the southern shore in _Kiṣkindhākāṇḍa_—and gloss _pravrajataḥ_ (v. 28d) as “roaming at will with impetuous speed” (_svacchandagatīn_, _vegena gacchataḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आप्लवेयुः शोषयेयुः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दारयेयुरिति । पद्भ्यां क्षितिं दारयेयुः, महार्णवं समुद्रमाप्लवेयुः  
+उत्तरेयुः, नभस्तलं विशेयुः । तोयदानपि गृह्णीयुश्च
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+क्षोभयेयुश्च वेगेन समुद्रं सरितां पतिम् ।
+
+विचालयेयुरित्यादौ ऽशकि लिङ् चऽ इति लिङ् । ऽकम्पने चलिःऽ इति मित्वेपि ह्रस्वाभावश्छान्दसः
+
+आप्लवेयुरिति । सन्तरेयुरिति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1422,6 +2211,20 @@ By their impetuous speed they could churn up the ocean, lord of rivers (_kṣobh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+They could penetrate into the welkin, and capture the clouds.
+</details>
+
+<details><summary>Griffith</summary>
+
+Rend with their feet the seated ground, 
+And pass wide floods with airy bound,
+
+Or forcing through the sky their way 
+The very clouds by force could stay.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1468,6 +2271,17 @@ They can shatter the ground with their two feet, leap and cross over great ocean
 
 They could mount into the vault of the sky and seize the very rain-clouds (_gṛhṇīyur api toyadān_); and they could capture rutting elephants roaming wildly in the forest (_mātaṅgān mattān pravrajato vane_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गृह्णीयुरिति । वने प्रव्रजतो मत्तानपि मातङ्गान् गृह्णीयुः, नादेन  
+नर्दमानान् विहङ्गमांश्च पातयेयुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रव्रजतः । स्वच्छन्दगतीनित्यर्थः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1487,6 +2301,22 @@ Ten million noble troop-leaders are born, who in turn sire heroic Vānaras; sett
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And they could subdue mad elephants ranging the forest.
+
+And with their roars, they could bring down birds singing.
+</details>
+
+<details><summary>Griffith</summary>
+
+Mad elephants that wander through 
+The forest wilds, could they subdue,
+
+And with their furious shout could scare 
+Dead upon earth the birds of air.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1565,6 +2395,40 @@ _____________
 
 All three commentators explain that the principal divine sons catalogued earlier (Sugrīva through Suṣeṇa) became the supreme commanders of the chief divisions (_pradhāneṣu yūtheṣu_), and in turn sired further heroic troop-leaders (_vīrāṃś cājanayan harīn_). On v. 31cd, **Tilaka**, **Govindarāja**, and **Śiromaṇi** identify _Ṛkṣavat_ as the great mountain range (the eastern Vindhya/Ṛkṣavat chain) upon whose tablelands and peaks (_prasthān = sānūni / śikharāṇi_) thousands of them dwelt.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रधानप्रधानानाह त इति । ते प्रागुक्ताः सुग्रीवादिसुषेणान्ता यूथपाः ।  
+प्रधानेषु हरीणां यूथेषु समूहेषु । यूथपश्रेष्ठाः बभूवुः, वीरान्  
+हरीनजनयंश्च
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रव्रजतः अनर्गलप्रचारान् । नर्दमानान् शब्दायमानान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्ववानराणामसङ्ख्येयत्वात् यूथपसङ्ख्यां बोधयन्नाह ईदृशानामिति ।  
+वातरंहसां पवनसदृशवेगवतां यूथपानां यूथस्वामिनां  
+महात्मनामतिप्रयत्नवतामीदृशानामुक्तसुग्रीवादिसदृशानां  
+प्रसूतप्रादुर्भूतानां हरीणां वानराणां शतसहस्राणि । लक्षाणीत्यर्थः । शतं  
+कोटिरित्यर्थः । बभूवुरिति हरीणां प्रधानेषु मुख्येषु यूथेषु ये हरियूथपाः  
+सुग्रीवादयो बभूवुस्ते ऽपि यूथपश्रेष्ठान् वीरान् हरीन् अजनयन् । चशब्दो  
+ऽप्यर्थे ॥ १।१७।२९,३० ॥
+
+अन्ये इति । अन्ये प्राकृतविलक्षणाः सहस्रशो वानराः ऋक्षवतः पर्वतविशेषस्य  
+प्रस्थान् शिखराणि उपतस्थुः स्थिता बभूवुः । अन्ये ततो विलक्षणाः  
+नानाविधान् अनेकप्रकारान् शैलान् पर्वतान् काननानि वनानि च भेजिरे सिषेविरे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शतं शतसहस्राणीति । अनेकानीति यावत्
+
+त इत्यादि । ते प्रागुक्ताः सुग्रीवादिसुषेणान्तः हरीणां प्रधानेषु यूथेषु--महायूथेषु हरियूथपाः बभूवुः । ते यूथपश्रेष्ठाश्च वीरान् हरीनजनयन्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1574,6 +2438,13 @@ All three commentators explain that the principal divine sons catalogued earlier
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus came into being Koṭis of high-souled leaders of monkey-herds, assuming forms at will.
+
+And these became the leaders of the principal monkey-herds; and they, in their turn, generated heroic monkeys, the foremost of the leaders of herds.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1613,6 +2484,36 @@ Those vanara generals who took birth thus became the prominent generals among
 
 In their turn begot heroic monkeys, the foremost of troop-leaders (_yūthapaśreṣṭhān vīrāṃś cājanayan harīn_). Some of them in their thousands resorted to the plateaus of Mount Ṛkṣavat (_ṛkṣavataḥ prasthān_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्यर्थः ।  
+१४ ॥ पर्जन्यस्तदभिमानिनी देवता । धर्मपुत्रोऽपरः सुषेण इति युद्धकाण्डे वक्ष्यति । अत्र तु वरुणपुत्र उक्तः ।  
+१५ ॥ वज्रसंहननं वज्रवदभेद्यं शरीरं तेनोपेतो युक्तः ।  
+१६ ॥ दशग्रीववधोद्यता इत्यस्य ये भविष्यन्तीति शेषः ।  
+१७ ॥ गजाचलसंकाशा गजसदृशाः । पर्वतसदृशाश्चेत्यर्थः ।  
+१८ ॥ गोपुच्छा वानरविशेषाः । क्षिप्रमेव तत्तद्योनौ देवानां रत्यव्यवहितोत्तरकालमेव । रूपं वर्णः । वेषः संस्थानविशेषः ।  
+१९ ॥ तस्य तत्पुत्रस्य । तेन तदीयरूपवेषादिकं पृथक्पृथगसांकर्येणाजायत । किंचिदुन्नतविक्रमादेवावस्थातोऽपि किंचिदधिकपराक्रमा इत्यर्थः ।  
+२० ॥ ऋक्षीषु ऋक्षशरीरासु । चस्त्वर्थे । किंनरीषु त्वित्यर्थः । एवमग्रेऽपि । तार्क्ष्यास्तार्क्ष्यवंशाजाः ।  
+२२ ॥ चारणा देववन्दिनः । वनचारिणो वनवासिन इत्येकत्र । परत्र वनस्थफलभक्षकानित्यर्थः ।  
+२५ ॥ सर्वास्त्रकोविदा इति । स्वयंप्रतिभातसर्वास्त्रपरिहारोपाया इत्यर्थः । शिलाप्रहरणा इत्याद्युक्तेस्तेषामस्त्रप्रयोक्तृत्वाभावात् । विचालयेयुरित्यादौ शक्यार्थे लिङ् । विचालनशक्ता इत्यर्थः ।  
+२६ ॥ आप्लवेयुः संतरेयुः ।  
+२७ ॥ प्रव्रजतः स्वच्छन्दगतीन् ।  
+२८ ॥ नादेनेत्यस्य पातयेयुरित्यनेनान्वयः ।  
+२९ ॥ शतसहस्राणि । कोटिरित्यर्थः ।  
+३० ॥ ते प्रागुक्ता हरीणां प्रधानेषु यूथेषु मध्ये हरियूथपा बभूवुः यूथपश्रेष्ठान्वीरांश्च हरीनजनयन्नित्यर्थः । ऋक्षवतः पर्वतविशेषस्य प्रस्थान्सानूनुपतस्थुरासेवन्ते स्म ।  
+भ्रातरौ सुग्रीववालिनौ । सर्वे च सर्वेऽप्युपतस्थुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेषां स्थानमाह अन्य इति । ऋक्षवतः पर्वतविशेषस्य, प्रस्थान् सानूनि
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अन्य इति । ऋक्षवतः पर्वतस्य प्रस्थान् सानून् । अवतस्थुः असेवन्त
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1634,6 +2535,36 @@ Endowed with the might of Garuḍa, the Vānara hosts subdue the lions, tigers, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Some of these monkeys began to dwell on the top of the Ṛkṣavān mountain; while others inhabited various other mountains and forests.
+
+Ail the leaders of monkey-herds stayed with those brothers, Sugrīva, the son of the Sun-god and Vālī, that of Śakra, and also with Nala, and Nīla, and Hanumān, and other leaders of monkey-herds.
+</details>
+
+<details><summary>Griffith</summary>
+
+So were the sylvan chieftains formed; 
+Thousands on thousands still they swarmed.
+
+These were the leaders honoured most, 
+The captains of the Vánar host,
+
+And to each lord and chief and guide 
+Was monkey offspring born beside.
+
+Then by the bears' great monarch stood 
+The other roamers of the wood,
+
+And turned, their pathless homes to seek, 
+To forest and to mountain peak.
+
+The leaders of the monkey band 
+By the two brothers took their stand,
+
+Sugríva, offspring of the Sun.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1743,6 +2674,47 @@ _____________
 
 On v. 34, **Tilaka** notes the epic omission of the past augment (_aḍ-abhāva ārṣaḥ_) in _ardayan_ for _ārdayan_ (“they harassed”). Why did Vālin rule and protect all the bears, langurs, and monkeys (v. 35)? **Tilaka** observes: _devarājāvatāratvād iti bhāvaḥ_—because Vālin was the incarnation of Indra, the king of the gods! On v. 36, **Tilaka** and **Govindarāja** distinguish _vividhasaṃsthānaiḥ_ (diverse bodily statures and builds) from _nānāvyañjanalakṣaṇaiḥ_ (distinctive marks and traits that differentiated each warrior from the others).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राजयुवराजमन्त्रिणो दर्शयति सूर्येत्यादिसार्द्धश्लोकेन । सुग्रीवं  
+युवराजं, वालिनं राजानं, नलादीन् मन्त्रिणः
+
+तेषां दुःशासनत्वमाह त इति । तार्क्ष्यो गरुडः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सूर्यपुत्रमिति । सर्वे ते हरियूथपाः वानरश्रेष्ठा सूर्यपुत्रं सुग्रीवं  
+शक्रपुत्रं वालिनं च भ्रातरौ एव उपतस्थुः सिषेविरे । अत एव नलं नीलं  
+हनूमन्तमन्यांश्च हरियूथपान् वालिसुग्रीवान्तरङ्गानुपतस्थुः ।  
+वालिसुग्रीवप्रसन्नार्थं सेवयामासुरित्यर्थः । चो हेतौ । अपरश्चशब्द  
+एवार्थे
+
+ते इति । तार्क्ष्यबलसम्पन्नाः गरुडतुल्यवेगवन्तः युद्धविशारदाः  
+युद्धनिपुणाः विचरन्तो वनादिषु विहरन्तस्ते सर्वे वानराः दर्पात्  
+दर्पमालक्ष्य सिंहव्याघ्रमहोरगान् अर्दयन् आर्दयन् तत्तद्गर्वं  
+दूरीचक्रुरित्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सूर्यपुत्रं च सुग्रीवं शक्रपुत्रं च वालिनम् ॥ ३२ ॥
+
+भ्रातरावुपतस्थुस्ते सर्व एव हरीश्वराः ।
+
+नलं नीलं हनूमन्तमन्यांश्च हरियूथपान् ॥ ३३ ॥
+
+ते तार्क्ष्यबलसम्पन्नाः सर्वे युद्धविशारदाः ।
+
+विचरन्तो ऽर्दयन् दर्पात् सिंहव्याघ्रमहोरगान् ॥ ३४ ॥
+
+तांश्च सर्वान् महाबाहुर्वाली विपुलविक्रमः ।
+
+जुगोप भुजवीर्येण ऋक्षगोपुच्छवानरान् ॥ ३५ ॥
+
+वाली जुगोपेति देवराजावतारत्वादेव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1752,6 +2724,30 @@ On v. 34, **Tilaka** notes the epic omission of the past augment (_aḍ-abhāva 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And endowed with the might of Garuḍa, and accomplished in fight, they ranged around, pounding lions, and tigers, and mighty Uragas.
+
+And the mighty-armed Vālī of great prowess and redoubtable strength protected by virtue of the energy of his arms Ṛkṣas, and Gopucchas, and monkeys.
+</details>
+
+<details><summary>Griffith</summary>
+
+And Báli, Indra's mighty one.
+
+They both endowed with Garud's might, 
+And skilled in all the arts of fight,
+
+Wandered in arms the forest through, 
+And lions, snakes, and tigers, slew.
+
+But every monkey, ape, and bear 
+Ever was Báli's special care;
+
+With his vast strength and mighty arm 
+He kept them from all scathe and harm.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1795,6 +2791,13 @@ He who is adroit, extremely mighty, and highly indomitable, that Vali protected
 
 And Vālin of mighty strength, long-armed and of vast valor (_vipulavikramaḥ_), protected all the bears, langurs, and monkeys (_ṛkṣagopucchavānarān_) by the heroic might of his arms (_bhujavīryeṇa_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तानिति । महान्तौ दीर्घौ बाहू यस्य सः विपुलविक्रमः महापराक्रमविशिष्टः  
+वाली भुजवीर्येण तान् पूर्वोक्तान् सर्वान् निखिलान् ऋक्षगोपुच्छवानरान्  
+जुगोप ररक्ष । चकारेण यथोचितं तैः स्वं सेवयामास
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1804,6 +2807,18 @@ And Vālin of mighty strength, long-armed and of vast valor (_vipulavikramaḥ_)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And so the earth with hill, wood, seas, 
+Was filled with mighty ones like these,
+
+Of various shape and race and kind, 
+With proper homes to each assigned,
+
+With Ráma's champions fierce and strong 
+The earth was overspread,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1843,6 +2858,29 @@ The earth with its mountains, forests and oceanward places is overspread with
 
 By those heroes of diverse bodily builds (_vividhasaṃsthānaiḥ_) and varied distinguishing marks (_nānāvyañjanalakṣaṇaiḥ_), this entire earth, together with its mountains, forests, and oceans, was overspread (_kīrṇā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+साहाय्यसम्पत्तिपौष्कल्यं दर्शयति तैरिति । अर्णवः अर्णववद्द्वीपम् ।  
+विविधसंस्थानैः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तैरिति । नानाव्यञ्जनलक्षणैः पराक्रमप्रयुक्तासाधारणधर्मो व्यञ्जनम्, तत्तच्छरीरासाधारणधर्मो लक्षणम् । यद्वा व्यञ्जनं तत्तच्छरीरासाधारणो धर्मः, लक्षणम्, तत्तज्जातीयासाधारणो धर्मः । रामसहायहेतोः भीमशरीररूपैः भयजनकशरीराकृतिभिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तैरिति । शूरैः युद्धोत्साहविशिष्टैः विविधसंस्थानैः विलक्षणावयवविशिष्टैः  
+नानाव्यञ्जनलक्षणैः परस्परं भेदबोधकलक्षणविशिष्टैः तैर्वानरैः  
+सपर्वतवनार्णवा पर्वतवनार्णवसहिता इयं प्रसिद्धा पृथिवी कीर्णा व्याप्ता
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विविधसंस्थानैः--स्थूलसूक्ष्मह्रस्वदीर्घादिनानाप्रकारदेहसंस्थानविशेषवद्भिः । नानाविधानि व्यञ्जनानि--अयं सुग्रीवः, अयं हनूमानित्यसाधारणतत्तत्स्वरूपव्यक्त्य साधारणानि लक्षणानि--प्रशस्तहनुयुक्तत्वादिचिह्नानि येषां ते तथा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1854,6 +2892,25 @@ By those heroes of diverse bodily builds (_vividhasaṃsthānaiḥ_) and varied 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This earth, furnished with mountains, and forests, and oceans, began to teem with those heroic lords of leaders of monkey-herds, inhabiting different places, bearing characteristic marks, resembling masses of clouds, or mountain-peaks, possessed of mighty strength, and of terrible bodies and visages, in order that they might assist Rāma.
+</details>
+
+<details><summary>Griffith</summary>
+
+High as the hills and clouds, a throng 
+With bodies vast and dread. [^gr1_1_16_p4_n1] [^gr1_1_16_p4_n2] [^gr1_1_16_p4_n3] [^gr1_1_16_p4_n4]
+
+[^gr1_1_16_p4_n1]: Twin children of the Sun, the physicians of Swarga or Indra's heaven.
+
+[^gr1_1_16_p4_n2]: The deity of the waters.
+
+[^gr1_1_16_p4_n3]: Parjanya, sometimes confounded with Indra.
+
+[^gr1_1_16_p4_n4]: The bird and vehicle of Visnu. He is generally represented as a being something between a man and a bird and considered as the sovereign of the feathered race. He may be compared with the Simurgh of the Persians, the 'Anká of the Arabs, the Griffin of chivalry, the Phoenix of Egypt, and the bird that sits upon the ash Yggdrasil of the Edda.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1946,6 +3003,135 @@ _____________
 **17.37 (The Preceptor’s Resolution — Atrāsmad-gurucaraṇāḥ)**
 
 **Govindarāja** cites his revered teacher’s resolution (_atrāsmad-gurucaraṇāḥ_): while Brahmā issued his general decree at the time of Rāma’s incarnation—and thousands of gods who had not previously sired sons then begot Vānaras “at that time” (_tatra_ = _tatkāle_ in v. 22d)—verses 10–16 (like v. 7 on Jāmbavān) restate the pre-existing creations of Indra, Sūrya, the Aśvins, and Vāyu, which is why v. 10 says simply _janayām āsa_ without _tadā_! Alternatively (_yadvā_), Sargas 15–17 recount the ancient celestial council that preceded the Avatar as an introductory flashback.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे सप्तदशः सर्गः ॥ १७  
+॥
+
+उक्तमेवार्थं पुनः सर्गान्ते संगृह्यदर्शयति तैरिति । भीमशरीररूपैः  
+भयङ्करशरीरवेषैः । रामसहायहेतोः रामसाहाय्यार्थम् । भावप्रधानो निर्देशः
+
+नन्वस्मिन्सर्गे "धनदस्य सुतः श्रीमान् वानरो गन्धमादनः । वरुणो जनयामास  
+सुषेणं नाम वानरम् । शरभं जनयामास पर्जन्यस्तु महाबलम् ॥ " इत्युच्यते।  
+युद्धकाण्डे तु रावणं प्रति शार्दूलवाक्ये "सुषेणश्चात्र धर्मात्मा पुत्रो  
+धर्मस्य वीर्यवान्। पुत्रा वैवस्वतस्याथ पञ्च कालान्तकोपमाः। गजो गवाक्षो  
+गवयः शरभो गन्धमादनः ॥ " इति ।
+
+कथमिदं सङ्गच्छते ? उच्यते अत्र वाल्मीकिनोक्तमेव तथ्यम् । "न ते वागनृता  
+काव्ये काचिदत्र भविष्यति" इति ब्रह्मवरप्रसादात् । शार्दूलस्तु  
+भ्रान्त्योक्तवान् "रुधिरासिक्तसर्वाङ्गो विह्वलश्चलितेन्द्रियः ।" इति  
+तत्रैवोक्तेः । अत्रेदं शङ्क्यते ऋश्यशृङ्गेण पुत्रेष्ट्युपक्रमानन्तरं  
+देवादिसंमेलनम्, ततो विष्णोरवतितीर्षा, पुत्रत्वं तु गते विष्णौ  
+वानरोत्पत्तिरित्युक्तम् । तद्विरुद्ध्यते, वालिसुग्रीवयो  
+रावणदिग्विजयकालिकत्वात् । वक्ष्यत्युत्तरकाण्डे "अर्जुनेन विमुक्तस्तु  
+रावणो राक्षसाधिपः" इत्यारभ्य "ततः कदाचित्किष्किन्धां नगरीं वालिपालिताम्  
+। गत्वाह्वयति युद्धाय वालिनं हेममालिनम् ॥ " इत्यादिना। तथा च  
+कार्तवीर्यार्जुनकालिको वाली कथं रामसमवयस्कः स्यात् ? किञ्च "भगवन्  
+राक्षसः क्रूरो यदाप्रभृति मेदिनीम्। पर्यटत् किं तदा लोकाः शून्या आसन्  
+द्विजोत्तम ॥ राजा वा राजमात्रो वा किं तदा नात्र कश्चन । धर्षणां येन न  
+प्राप्तोरावणो राक्षसेश्वरः ॥ " इति दिग्विजयवृत्तान्ते रामेण पृष्टे  
+अगस्त्येनार्जुनवालिभ्यां परिभव उच्यमानोऽर्जुनवालिनोरेककालत्वमवगमयति। अपि  
+च मयो रावणाय मन्दोदरीप्रदानकाले "द्वौ सुतौ तु मम त्वस्यां भार्यायां  
+संबभूवतुः। मायावी प्रथमस्तावद् दुन्दुभिस्तदनन्तरः ॥ " इत्युक्तवान् ।  
+तत्र दुन्दुभिर्यौवनमदाद्वरदानाच्च मत्तो वालिना हत इत्युच्यते, अतो वालिनो  
+रावणदिग्विजयकालिकत्वं व्यज्यते । सुग्रीवश्च वालिभयात् परिभ्रमन् दुन्दुभि  
+कलेवरप्रक्षेपकृतमतङ्गशापानन्तरम् ऋश्यमूके प्रत्यतिष्ठत् । अतः  
+सुग्रीवस्यापि वालितुल्यकालत्वं गम्यते । एवं मैन्दद्विविदादयो ऽपि चिरकाल  
+स्थायिनो ऽवगम्यन्ते । वक्ष्यति रावणं प्रति शार्दूलः "मैन्दश्च  
+द्विविदश्चोभौ ताभ्यां नास्ति समो युधि । ब्रह्मणा  
+समनुज्ञातावमृतप्राशिनावुभौ ॥ " इति। तेन तयोरमृतमथनकालवर्तित्वं प्रतीयते।  
+सारणवाक्ये च "एष गन्धर्वकन्यायामुत्पन्नः कृष्णवर्त्मनः। तदा दैवासुरे  
+युद्धे साह्यार्थं त्रिदिवौकसाम्" इति क्रोधनस्य देवासुरयुद्धे  
+व्यापारकथनात् चिरन्तनत्वम्। तत्प्रायपठितानामन्येषामपि  
+वालिसुग्रीवमन्त्रिप्रभृतीनां सिद्धं चिरकालत्वम्। एवमन्यत्रापि  
+वानरयूथपानामतिचिरस्थायित्वं व्यञ्जनावृत्त्यावगम्यते। अतः कथमेषां  
+रामावतारकालिकत्वमत्रोच्यते ? इति। अत्रास्मद्गुरुचरणाः यद्यपि  
+पूर्वसर्गान्ते विष्णोर्गर्भप्रवेशमुक्त्वा "पुत्रत्वं तु गते विष्णौ"  
+इत्यारभ्य ब्रह्मानुशासनं कथितम्, तथापि "उवाच देवताः सर्वाः  
+स्वयंभूर्भगवानिदम्" इत्यादिना सामान्येन देवता उद्दिश्य ब्रह्मा  
+सन्दिष्टवान्। "ते तथोक्ता भगवता तत्प्रतिश्रुत्य शासनम्। जनयामासुरेवं ते  
+पुत्रान् वानररूपिणः ॥ " इति सामान्येन देवैर्वानरसृष्टिश्चोक्ता । अथ  
+ब्रह्मणो जाम्बवत्सृष्टिवत् पूर्वसिद्धामिन्द्रादिभ्यो
+
+वाल्यादिसृष्टिमनुवदति "वानरेन्द्रं महेन्द्राभमिन्द्रो वालिनमूजितम्"  
+इत्यादिना । अत एव हि वालिनं जनयामासेत्युक्तम्, न तु तदा जनयामासेति ।  
+अन्यत्र तु "बहवो जनयामासुर्हृष्टास्तत्र सहस्रशः" इति तत्कालवाची  
+तत्रशब्दः प्रयुक्तः । इन्द्रादयः खल्वेवममन्यन्त ब्रह्मनियोगानन्तरं  
+किमपूर्वसर्गेण पूर्वमन्यार्थमुत्पन्ना एव साहाय्यं करिष्यन्तीति । यैस्तु  
+पूर्वं पुत्रा नोत्पादितास्ते पुनस्तदा जनयामासुः । अत एव "एष  
+गन्धर्वकन्यायामुत्पन्नः कृष्णवर्त्मनः । तदा दैवासुरे युद्धे साह्यार्थं  
+त्रिदिवौकसाम् ॥ " इत्यादिना क्रोधनादीनामन्यार्थं सृष्टिरुच्यते। तस्मान्न  
+कोऽपि विरोध इत्याहुः। यद्वा रामावतारकाल एव वाल्यादिजन्म। वालिजयश्च  
+नार्जुनजयाव्यवहितोत्तरकालिकः, ततःशब्दस्यानन्तर्यमात्रपरत्वात्। अत एव  
+"ततः कदाचित्" इत्युक्तम्। अगस्त्येनार्जुनवालिविजययोर्युगपत्कथनं  
+रावणजयत्वेन, कृष्णः कंसशिशुपालौ जघानेतिवत्। दुन्दुभिश्च वरदानेन सदा युवा  
+मत्तश्च। ततश्च तस्य बहुकालानन्तरमपि वालिना युद्धं सम्भवन्येव।  
+एवमन्यदप्यूह्यम्। सर्वथोपक्रमावगतः क्रमो न बाधितव्यः। दैवासुरे युद्धे  
+साह्यार्थमित्यत्रापि साहाय्यसमर्थं इत्यर्थो बोध्यः। अमृतप्राशिनौ  
+अमृतप्राशितुल्यावित्यर्थः। यद्वा अयं ब्रह्मानुशासनप्रकारः। प्राचीन एव  
+प्रसङ्गादद्य कविनोपवर्ण्यते। पुत्रत्वं तु गते विष्णौ, गन्तुं व्यवसित  
+इत्यर्थः। व्यवसायश्च विष्णोर्ब्रह्मणा विविक्तो प्रार्थनात्। अत एव  
+पूर्वसर्गे "हन्तायं विदितस्तस्य वधोपायो दुरात्मनः" इत्युक्तम्। अत  
+एवमुंवृत्तान्तं सनत्कुमारो विदित्वा सुमन्त्रायोवाचेति बोध्यम्।  
+ब्रह्मप्रार्थनं च रावणस्य मानुषादन्यत्र भयं नास्ति, त्वम् ऋश्यशृङ्गेण  
+यक्ष्यमाणस्य दशरथस्य पुत्रो भवेति। अत एव कृतसङ्केततया विष्णुरुपयात  
+इत्युक्तम्। यद्वा "ततो देवाः सगन्धवाः" इत्यादिकात् पूर्वसर्गात्प्रभृति  
+ब्रह्मलोक वृत्तान्तः। तस्मिन्सदसि ब्रह्मसदसीत्यर्थः। अत एव  
+स्वलोकमागच्छेत्युक्तम्। न तु गच्छेति। तथा चैवं सङ्गतिः  
+पुत्राकमेटिपर्यन्तमुक्त्वा तत्राग्नि पुरुषाविर्भावोपोद्घातत्वेन  
+चिरन्तनवृत्तान्तमुपक्षिपति ततो देवा इत्यादि। तत इति  
+प्रस्तावान्तरारम्भार्थः। अथ "पितरं रोचयामास तदा दशरथं नृपम्" इत्यन्ते  
+विष्णुवृत्तान्तेऽभिहिते पुत्रत्वं तु गते अभ्युपगते इति  
+पुत्रत्वाङ्गीकारानन्तरं देवांशवानरोत्पत्तेर्वक्तव्यत्वेऽपि तं वृत्तान्तं  
+तत्रावस्थाप्य "स कृत्वा निश्चयं विष्णुरामन्त्र्य च पितामहम्।  
+अन्तर्द्धानं गतो देवैः पूज्यमानो महर्षिभिः ॥ " इत्यादिना  
+विष्णुवृत्तान्तमेवानुक्रम्य गर्भप्रवेशपर्यन्तमुक्त्वा प्रागवस्थापितं  
+देववृत्तान्तमेव "पुत्रत्वं तु गते" इत्यादिना पुनः प्रतिपादयति ।  
+एतावद्वृत्तान्तकालस्य देवमानेनाल्पत्वे ऽपि मनुष्यमानेन बहुवर्षा गताः,  
+रेवतीवरप्रार्थनावत् । अतो भागग्रहार्थं समेवत्य ब्रह्मसदसि गत्वा कार्यं  
+विज्ञाप्य ततो ऽश्वमेधभागान् गृहीत्वागता देवा इति सर्वं समञ्जसम् ॥
+
+इति श्रीगोविन्द्रराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने सप्तदशः सर्गः ॥ १७ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां सप्तदशः सर्गः ॥ १७ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उक्तमर्थमुपसंहरन्नाह तैरिति । मेघवृन्दाचलकूटकल्पैः मेघवृन्दं मेघसमूहः  
+अचलकूटः पर्वतशृङ्गं तत्कल्पैस्तत्सदृशैरित्यर्थः । महाबलैः  
+अतिपराक्रमविशिष्टैः भीमशरीररूपैः भयोत्पादकशरीररूपविशिष्टैः वानरयूथपैः  
+रामसहायहेतोः रामेण सह अयः गमनं तदर्थं तत्सेवार्थमित्यर्थः । समावृता  
+व्याप्ता भूः भूमिर्बभूव । नचास्मिन्सर्गे ऽधनदस्य सुतः श्रीमान् वानरो  
+गन्धमादनः । वरुणो जनयामास सुषेणं नाम वानरम् ॥ शरभं जनयामास पर्जन्यस्तु  
+महाबलम् ।ऽ इत्युक्तम् । युद्धकाण्डे तु रावणं प्रति शार्दूलवचनम्  
+ऽसुषेणश्चात्र धर्मात्मा पुत्रो धर्मस्य वीर्यवान् । पुत्रा वैवस्वतस्याथ  
+पञ्च कालान्तकोपमाः ॥ गजो गवाक्षो गवयः शरभो गन्धमादनः ।ऽ इति परस्परं  
+विरुद्धमिति वाच्यम् । शार्दूलवचनस्य भ्रान्तिप्रयुक्तत्वेनादोषात् ।  
+अभ्रान्तप्रयुक्तविरुद्धवचनयोरेव दोषावहत्वात् । प्रसिद्धा च  
+शार्दूलभ्रान्तिः ऽरुधिरासक्तसर्वाङ्गो विह्वलश्चलितेन्द्रियःऽ इति  
+तत्रत्योक्तेः । किञ्च धर्मस्य अतिधर्मवतः । वरुणस्येत्यर्थः ।  
+सुषेणद्वयस्वीकारो वा
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ बालकाण्डे सप्तदशः  
+सर्गः ॥ १७ ॥
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे सप्तदशः सर्गः
+
+--
+
+अचलकूटःपर्वतशृङ्गः । शरीररूपंशरीरसंस्थानम् । साल(३७)मानः सर्गः
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे सप्तदशः सर्गः
 </details>
 </details>
 

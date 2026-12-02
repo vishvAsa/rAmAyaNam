@@ -50,6 +50,11 @@ Having finished Ila’s tale, Rāma bids Lakṣmaṇa summon Vasiṣṭha, Vāma
 
 Having related this to his two brothers (_etad ākhyāya ... bhrātṛbhyām_), Kākutstha of boundless splendor (_kākutstho ... amitaprabhaḥ_) again spoke to Lakṣmaṇa these words imbued with dharma (_lakṣmaṇaṃ punar evāha dharma-yuktam idaṃ vacaḥ_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भ्रातृभ्यामिति चतुर्थी ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -91,6 +96,20 @@ _________________
 **2:** “Vasiṣṭha and Vāmadeva, Jābāli and Kaśyapa (_vasiṣṭhaṃ vāmadevaṃ ca jābālim atha kaśyapam_), and all the foremost twice-born sages who stand at the head of the Aśvamedha (_dvijāṃś ca sarva-pravarān aśvamedha-puraskṛtān_)—
 
 **3:** “having brought all these together and taken counsel with them, O Lakṣmaṇa (_etān sarvān samānīya mantrayitvā ca lakṣmaṇa_), I shall release a horse endowed with all auspicious marks (_hayaṃ lakṣaṇa-sampannam_) with concentrated devotion (_vimokṣyāmi samādhinā_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अश्वमेधपुरस्कृतानश्वमेधप्रयोगसमर्थान् ।
+
+मन्त्रयित्वा विचार्य । समाधिना सावधानचित्ततया हयं विमोक्ष्यामीति लक्ष्मणमाहेति पूर्वेण संबन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्विजांश्च सर्वप्रवरानिति गुरुवैषम्यमार्षं । अश्वमेधपुरस्कृतानिति । अश्वमेधप्रयोगकुशलानित्यर्थः ॥ २ ॥
+
+मन्त्रयित्वा विचार्य ॥ ३-५ ॥
 </details>
 </details>
 
@@ -185,6 +204,11 @@ Beholding the unassailable Rāghava (_rāghavaṃ sudurādharṣam_), resplenden
 
 Then, joining his palms in reverence (_prāñjaliḥ sa tadā bhūtvā_), the greatly renowned Rāghava (_rāghavo ... mahāyaśāḥ_) declared to those foremost brahmins his intention regarding the Aśvamedha (_ācacakṣe ’śvamedhasya hy abhiprāyam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अश्वमेधस्येति । अनुष्ठानविषयकमिति शेषः । उवाच धर्मसंयुक्तमश्वमेधाश्रितं वच इति च पाठः ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -223,6 +247,26 @@ Bowing to Śiva and praising the Aśvamedha on every side, the brahmins delight 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing those words of Rāma (_te tu rāmasya tac chrutvā_), and offering obeisance to the Bull-Bannered Lord (_namaskṛtvā vṛṣadhvajam_), all those brahmins praised the Aśvamedha on every side (_aśvamedhaṃ dvijāḥ sarve pūjayanti sma sarvaśaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वृषध्वजं रुद्रम् । त्रेताग्निरूपत्वादुद्रस्य यज्ञनिर्विघ्नार्थं
+
+स्तत्प्रीतिश्चाश्वमेधेन सर्वदेवताप्रीतिकरेणैवेत्याह-नान्यमिति । नान्यं भेषज्यं पश्यामि । नान्यमित्येतद्विवृणोति-अन्तरा वृषभध्वजम् । नाश्वमेधात्परो यज्ञः । राज्ञां ब्रह्महत्यान्तसर्वपापनिवर्तकत्वादिति भावः । नन्वश्वमेधेन कथं वृषभध्वजसंतोषोऽत आह-प्रिय एव महात्मनः । यद्यपि प्रजापतिदैवत्यत्वात्प्रजापतिप्रीतिकरः सः, तथापि हिरण्यगर्भावस्थाविशेषस्यैव रुद्रत्वान्न दोषः ।  
+१४ ॥ तं यज्ञं समुपाहारत् । इलयज्ञापेक्षितसंभारमुपाहृतवानित्यर्थः ।  
+१८ ॥ देवेशं प्रसादयन्ति स्म पुरुषत्वं विनान्यं वरं वृणीष्वेति पूर्ववद्यथा न वदेत्तथा विशिष्य प्रसन्नमकुर्वन्नित्यर्थः । तदेवोक्तम्यथा स्यादिति ।  
+२० ॥ बाह्निमुत्सृज्य । ज्येष्ठपुत्रशशबिन्द्वधिष्ठितमिति शेषः ।  
+२१ ॥ बाह्निम् । अध्युवासेति शेषः ।  
+२२ ॥ बली । उवासेति शेषः ।  
+२३ ॥ पौरुषं पुरुषत्वम् ।  
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये उत्तरकाण्डे नवतितमः सर्गः ।  
+९० ॥ अथाश्वमेधयागाय नैमिषे भरतप्रेषणम्-एतदिति । भ्रातृभ्यामिति चतुर्थी ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वृषध्वजं नमस्कृत्वेति । सोल्लुण्ठनं वचः इलवद्रुद्राराधनं विहायेत्यर्थः । कर्दमकृतयागस्येवास्य रुद्रात्प्रयोजनगन्धाभावात् परदेवतामुद्दिश्याश्वमेधं कर्तुमुद्युक्ता इति भावः । रुद्रस्तु सर्वयज्ञानर्हः शूद्राराध्यः । यज्ञमध्ये च तत्प्रसङ्गे अबुपस्पर्शनादिप्रायश्चित्तस्य प्रसिद्धत्वात् । इमं पशुं पशुपते ते अद्य बध्नाम्यग्ने इत्यादिश्रुतिस्तु अग्नेरेव यज्ञान्वयप्रतिपादिका । कर्दमकृतयज्ञस्य नाराध्यो रुद्रः । किंतु स्वाभिमतदेवतारूपविष्ण्वाराधनत्वेन प्रीतो रुद्र इत्युच्यते । उपक्रमे तत्पूर्वसर्गेषु यज्ञो वै विष्णुः इत्युक्तरीत्या विष्णोराराध्यत्वसमर्थनात् । यद्वा विष्णुदत्तवरत्वाद्रुद्रस्य । विष्णुमपूजयन् । रामस्त्वश्वमेधं यथापूर्वमकरोत् ॥ ७-९ ॥
 </details>
 </details>
 
@@ -291,6 +335,18 @@ Hearing those marvelous words of the foremost brahmins concerning the Aśvamedha
 **9:** Understanding their favorable resolve (_vijñāya karma tat teṣām_), Rāma spoke to Lakṣmaṇa (_rāmo lakṣmaṇam abravīt_): “Dispatch messengers swiftly (_preṣayasva drutaṃ dūtān_) to the great-souled Sugrīva (_sugrīvāya mahātmane_):
 
 **10:** “‘Along with the mighty vānara chiefs and hosts of forest-dwellers (_mahadbhir haribhir bahubhiś ca vanaukasām_), come, may all be well with you (_sārdham āgaccha bhadraṃ te_), in order to partake in this great festival (_hy anubhoktuṃ mahotsavam_)!’
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्कर्म विज्ञाय तत्कर्मकरणाङ्गीकारं विज्ञाय ।
+
+महद्भिर्हरिभिर्हनुमदादिभिः । बहुभिश्च वनौकसाम् । अनुचररूपाणां बहुभिः समुदायैरित्यर्थः । अनुभोक्तुं द्रष्टुं यथा यथाकालमागच्छ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महद्भिर्हरिभिः हनुमदङ्गदादिभिः । बहुभिश्चेति । भ्रात्रभिप्रायेण अनुभोक्तुं द्रष्टुमित्यर्थः ॥ १०-१३ ॥
 </details>
 </details>
 
@@ -460,6 +516,20 @@ _________________
 
 “And let a vast sacrificial enclosure be ordered in the Naimiṣa forest upon the Gomatī (_yajña-vāṭaś ca sumahān gomatyā naimiśe vane ājñāpyatām_), O mighty-armed one, for that is supremely sacred (_tad dhi puṇyam anuttamam_); and let propitiatory peace rites be set in motion on every side (_śāntayaś ca ... pravartyantāṃ samantataḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तालं गृहीत्वावचरास्तालावचराः । नटाः सूत्रधाराः । गोमत्या नद्याः । तीर इति शेषः ।
+
+आज्ञाप्यतां कार्यताम् । तद्धि नैमिषं वनम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तालं गृहीत्वावचरन्तीति तालावचराः सूत्रधाराः ॥ १४ ॥
+
+गोमत्या नद्यास्तीर इति शेषः ॥ १५-१६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -494,6 +564,16 @@ _________________
 **16:** “Having experienced this foremost, unsurpassed great sacrifice in Naimiṣa (_kratu-mukhyam anuttamam anubhūya mahāyajñaṃ naimiśe_), O delight of the Raghus, hundreds of knowers of dharma (_śataśaś cāpi dharmajñāḥ_)—
 
 **17:** “—every single one of them gratified, nourished, and honored according to ordinance (_tuṣṭaḥ puṣṭaś ca sarvo ’sau mānitaś ca yathāvidhi_)—shall attain supreme joy, O knower of dharma (_prītiṃ yāsyati dharmajña_); therefore let the people be swiftly invited (_śīghram āmantryatāṃ janaḥ_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शतशोऽनेके धर्मज्ञा नैमिषे महायज्ञं महान्तोऽङ्गभूता यज्ञा यस्य तं ऋतुमुख्यमनुभूय दृष्ट्वा कृतार्था भवन्त्विति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धर्मज्ञाः शतशः अनेके नैमिशे महायज्ञमश्वमेधमनुभूयानुष्ठाय कृतार्था इति शेषः । यद्वा धर्मज्ञ इति पाठे अनुभूय दृष्ट्वा प्रीतिं यास्यतीत्युत्तरेणान्वयः ॥ १७ ॥
 </details>
 </details>
 
@@ -534,6 +614,16 @@ Rāma specifies colossal provisions to be sent ahead to Naimiṣa—a hundred th
 
 “Let a hundred thousand cartloads of plump, unbroken rice (_śataṃ vāha-sahasrāṇāṃ taṇḍulānāṃ vapuṣmatām_), and ten thousand of sesame and mung beans (_ayutaṃ tila-mudgānām_), go on ahead, O mighty one (_prayātv agre mahābala_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतः शीघ्रमामन्त्र्यतां जनः । स चास्माभिर्मानितः पूजितः संस्तुष्टः पुष्टश्च भूत्वा प्रतियास्यति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रतियास्यतीति च पाठः ॥ १८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -566,6 +656,16 @@ Rāma specifies colossal provisions to be sent ahead to Naimiṣa—a hundred th
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And likewise of chickpeas, horse-gram, black gram, and salt (_caṇakānāṃ kulitthānāṃ māṣāṇāṃ lavaṇasya ca_), and in proportion to these, clarified butter and oils (_ato ’nurūpaṃ snehaṃ ca_), along with concentrated fragrant pastes (_gandhaṃ saṅkṣiptam eva ca_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वपुष्मतां तण्डुलानाम् । अभग्नस्वरूपाणामित्यर्थः । शतं वाहनानामनेकानि सहस्राणि । अनेकलक्षं बलीवर्दादय इत्यर्थः । अयुतं वाहकं पशवः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वपुष्मतामिति । अखण्डानामित्यर्थः । शतं वाहसहस्राणीति । लक्षं बलीवर्दा इत्यर्थः॥ १९ ॥
 </details>
 </details>
 
@@ -601,6 +701,20 @@ Rāma specifies colossal provisions to be sent ahead to Naimiṣa—a hundred th
 **20:** “Placing ahead many crores of gold and more than a hundred crores of silver (_suvarṇa-koṭyo bahulā hiraṇyasya śatottarāḥ agrataḥ ... kṛtvā_), let Bharata proceed in advance with vigilant focus (_bharataḥ ... gacchatv agre samādhinā_)!
 
 **21:** “Let roadside market-stalls along the route (_antarā paṇya-vīthyaś ca_), all actors and dancers (_sarve ca naṭa-nartakāḥ_), and numerous cooks and women ever blooming with youth (_sūdā nāryaś ca bahavo nityaṃ yauvana-śālinaḥ_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतोऽनुरूपमुक्तारानभोजनीयब्राह्मणभोजनानुरूपं स्नेहम् । घृततैलपयोदध्यादिकमित्यर्थः । संक्षिप्तं गन्धम् । अघृष्टमेवेत्यर्थः ।
+
+हिरण्यस्य रजतस्य । शतोत्तराः । कोट्य इत्यनुकर्षः । समाधिना सावधानतया ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अतोनुरूपं उक्तब्राह्मणभोजनसंविधानानुरूपं । स्नेहं घृततैलपयोदध्यादिकमित्यर्थः । संक्षिप्तमेव गन्धमिति । अघृष्टमेवेत्यर्थः ॥ २० ॥
+
+हिरण्यस्य रजतस्येत्यर्थः । शतोत्तरा इति । कोट्य इत्यर्थः । समाधिना सावधानतया ॥ २१ ॥
 </details>
 </details>
 
@@ -640,6 +754,16 @@ Rāma directs Bharata to lead ahead the troops, merchants, artisans, treasurers,
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “—let them march ahead together with Bharata along with the troops (_bharatena tu sārdhaṃ te yāntu sainyāni cāgrataḥ_), as well as merchants, seasoned veterans, and deeply composed brahmins (_naigamā bala-vṛddhāś ca dvijāś ca susamāhitāḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्तरा मार्गमध्ये तत्र तत्रापेक्षिता आपणवीथ्यः । तत्प्रवर्तका वाणिज इत्यर्थः । सर्व इति । ऽदुन्दुभीन्समाघ्नन्तिऽ, ऽवीणागाथिनौ गायतःऽ इत्यादिकल्पसूत्रोक्तप्रयोगापेक्षिताः । यौवनशालिन इति ऽपुमान्स्त्रियाऽ इत्येकशेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्तरा मार्गमध्ये । तत्रलचापेक्षिताः आपणवीथ्यः । तत्प्रवर्तका वणिजश्चेत्यर्थः ॥ २२-२३ ॥
 </details>
 </details>
 
@@ -690,6 +814,21 @@ _________________
 **24:** “and my golden wife for the sacrificial consecration (_kāñcanīṃ mama patnīṃ ca dīkṣāyām_), along with those learned in the sacrificial rite (_jñāṃś ca karmaṇi_)—placing all these in front, let the greatly renowned Bharata go on ahead (_agrato bharataḥ kṛtvā gacchatv agre mahāyaśāḥ_)!”
 
 **25:** And that mighty-armed foremost of men also ordered sumptuous pavilions (_upakāryā mahārhāś ca ... vyādideśa mahābalaḥ_) for the kings of great splendor together with their retinues (_pārthivānāṃ mahaujasāṃ sānugānām_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कर्मान्तिकाः किंकराः । अन्तःपुराणि भरतादीनाम् ।
+
+तन्नमस्कारः ।  
+२४ ॥ काञ्चनीं काञ्चनमयीम् । दीक्षायां दीक्षानिमित्तम् । कर्मणि ज्ञानकर्मविषयज्ञानवत ऋषीन् । ऽज्ञो विद्वान्सोमजोऽपि चऽ इत्यमरः । न च पत्न्या अपि यजमानत्वाद्यज्ञस्वामित्वाच्च स्वामिनो यजमानस्य प्रतिनिधिप्रतिषे धात्कथं पत्न्याः प्रतिनिधिः ऽस्वामिनोऽग्नेर्देवतायाश्च शब्दात्कर्मणश्च प्रतिनिधिनिर्वृत्तःऽ इत्यापस्तम्बसूत्रात्स्वामिनो यजमानस्य पत्न्या वा इति चेन्न । ऽयस्य भार्यान्यदेशस्था नेष्यते पतिनाथवा । अशक्ता प्रतिकूला वा-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कर्मान्तिकाः किङ्कराः । कुमारान्तःपुराणीति । भरतलक्ष्मणशत्रुघ्नपत्न्य इत्यर्थः ॥ २४ ॥
+
+काञ्चनीं मम पत्नीमिति । स्वर्णमयीं सीताप्रतिमामित्यर्थः । पत्न्याश्च प्रतिनिधिसद्भावादिकं सर्वं युद्धकाण्डे सप्रकारं निरूपितं, तत्रैव द्रष्टव्यम् ॥ २५-२६ ॥
 </details>
 </details>
 

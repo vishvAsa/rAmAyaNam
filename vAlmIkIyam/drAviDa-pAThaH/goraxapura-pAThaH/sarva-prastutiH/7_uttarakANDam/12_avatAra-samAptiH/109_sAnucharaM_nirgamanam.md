@@ -81,6 +81,11 @@ When the night had brightened into dawn (_prabhātāyāṃ tu śarvaryām_), the
 
 “Let the blazing Agnihotra fire go before us together with the twice-born (_agnihotraṃ vrajatv agre dīpyamānaṃ saha dvijaiḥ_), and the Vājapeya parasol shining along the great highway (_vājapeyātapatraṃ ca śobhamānaṃ mahāpathe_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वाजपेयातपत्रं चेति । तस्य धर्मानुष्ठानबलप्राप्तत्वाद्राजचिह्नस्य संन्यस्तत्वाच्च सीतायाः पत्न्याः स्थितत्वादग्नेरपि स्थितिरिति पूर्वमेवोक्तम् ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -115,6 +120,11 @@ _________________
 
 Thereupon the resplendent Vasiṣṭha performed completely, without omitting anything (_sarvaṃ niravaśeṣataḥ_), the lawful rite of the Great Departure according to scripture (_cakāra vidhivad dharmaṃ mahāprāsthānikaṃ vidhim_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महाप्रस्थानमर्हतीति महाप्रास्थानिकम् ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -146,6 +156,11 @@ Thereupon the resplendent Vasiṣṭha performed completely, without omitting an
 
 Then, clad in fine garments (_sūkṣmāmbara-dharaḥ_), reciting the supreme Brahman (_brahmam āvartayan param_), and holding blades of kuśa grass interlaced in both hands (_kuśān gṛhītvā pāṇibhyāṃ prasajya_), Rāma then set forth (_prayayāv atha_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परं ब्रह्ममावर्तयन्निति । अकारान्तत्वमार्षं । देवमन्त्रमित्यर्थः । प्रसज्य गृहीत्वेति । अङ्गुलीविवरप्रसक्तं कृत्वेत्यर्थः ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -176,6 +191,11 @@ Then, clad in fine garments (_sūkṣmāmbara-dharaḥ_), reciting the supreme B
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Uttering not a word anywhere (_avyāharan kvacit kiñcit_), motionless in his senses and indifferent to comfort on the path (_niśceṣṭo niḥsukhaḥ pathi_), he issued forth from that palace blazing like the sun (_dīpyamāna ivāṃśumān_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निश्चेष्टः किंचित्पदार्थदर्शन श्रवणस्पर्शनादिविषयकेन्द्रियचेष्टारहित इत्यर्थः । निःसुखः पथि पादुकादिसुखमुपेक्ष्य शर्कराकण्टकबाधां सोढुमुद्युक्तः । निर्जगामेत्यर्थः ॥ ५ ॥
 </details>
 </details>
 
@@ -210,6 +230,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 At Rāma’s right side waited Śrī, holding her lotus (_dakṣiṇe pārśve sapadmā śrīr apāśritā_); at his left walked the great goddess Hrī (_savye tu hrīr mahādevī_), and before him went Vyavasāya [Cosmic Resolve] (_vyavasāyas tathāgrataḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सपद्मा पद्महस्ता ॥ ६-९ ॥
 </details>
 </details>
 
@@ -349,6 +374,11 @@ _________________
 
 Following him as he went forth walked the women of the inner apartments (_antaḥpura-carāḥ striyaḥ_), together with elders, children, and handmaidens (_sa-vṛddha-bāla-dāsīkāḥ_), and accompanied by chamberlains and attendants (_sa-varṣavara-kiṅkarāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नपुंसका वर्षवराः ॥ १०-१२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -450,6 +480,11 @@ Ministers, servants, and every rank of citizens—men and women with their child
 
 Ministers and throngs of retainers (_mantriṇo bhṛtya-vargāś ca_), together with their sons, cattle, and kinsmen (_sa-putra-paśu-bāndhavāḥ_), all accompanied by their own followers (_sarve sahānugāḥ_), followed Rāma as though filled with supreme delight (_rāmam anvagacchan prahṛṣṭavat_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रहृष्टवत् देहविसर्जनसमये समीपावस्थानजःप्रहर्षः ॥ १३-१५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -518,6 +553,11 @@ Ministers and throngs of retainers (_mantriṇo bhṛtya-vargāś ca_), together
 
 Bathed and overflowing with gladness, joyous and robust were all the monkeys (_snātāḥ pramuditāḥ sarve hṛṣṭāḥ puṣṭāś ca vānarāḥ_); the entire host devoted to Rāma resounded strongly with cries of exultant “kila-kila!” (_dṛḍhaṃ kilakilā-śabdaiḥ sarvaṃ rāmam anuvratam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किलकिलाशब्दैरिति । उपलक्षितमिति शेषः । सर्व मिति । वानरबलमिति शेषः ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -551,6 +591,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Not a single soul there was downcast, abashed, or sorrowful (_na tatra kaścid dīno vā vrīḍito vā ’pi duḥkhitaḥ_); the whole assembled multitude stood exultant and united, a marvel beyond all wonder (_hṛṣṭaṃ samuditaṃ sarvaṃ babhūva paramādbhutam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ब्रीडित इति । भगवदपराधादिना । पूर्वकृतेनेतिशेषः ॥ १७-१९ ॥
 </details>
 </details>
 
@@ -590,6 +635,11 @@ Even countryfolk who came merely to glimpse Rāma’s departure joyfully join hi
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Even any countryman who had come merely desiring to behold Rāma departing (_draṣṭu-kāmo ’tha niryāntaṃ rāmaṃ jānapado janaḥ_), the very moment he set eyes upon him (_dṛṣṭvaiva_), joyfully fell in behind him for heaven (_svargāyānugato mudā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वर्गाय ब्रह्मलोकगमनाय ॥ २०-२१ ॥
 </details>
 </details>
 
@@ -726,6 +776,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Not even the tiniest breathing creature was to be seen left behind in Ayodhyā (_nocchvasat tad ayodhyāyāṃ susūkṣmam api dṛśyate_): even creatures born in animal wombs all followed Rāma in devotion (_tiryagyoni-gatāś cāpi sarve rāmam anuvratāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उच्छ्वसत् सप्राणमित्यर्थः । सुसूक्ष्ममपि न दृश्यते । अननुयातमितिशेषः ॥ २२ ॥
 </details>
 </details>
 

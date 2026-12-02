@@ -55,6 +55,11 @@ _________________
 
 Hearing those words of Rāma of unwearied deeds (_rāmasyākliṣṭa-karmaṇaḥ_), remaining suspended head-downward just as he was (_avāk-śirās tathā bhūtvā_), he spoke this reply:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्येत्यादि ॥ १-३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -122,6 +127,11 @@ _________________
 
 “I do not utter falsehood, O Rāma (_na mithyā ’haṃ vade rāma_), out of my desire to win the world of the gods (_deva-loka-jigīṣayā_); know me, O Kākutstha, to be a śūdra engaged in fierce austerity (_tapa ugraṃ samāsthitam_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मिथ्यावचनाभावे हेतुः—देवलोकजिगीषया ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -158,6 +168,16 @@ _________________
 
 Even as that śūdra spoke (_bhāṣatas tasya śūdrasya_), Rāghava drew from its sheath his spotless sword of dazzling sheen (_khaḍgaṃ surucira-prabham niṣkṛṣya kośād vimalam_) and severed his head (_śiraś ciccheda rāghavaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्य शिर इत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्य शिर इत्यन्वयः ॥ ४-५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -192,6 +212,11 @@ _________________
 
 When that śūdra was slain (_tasmiñ chūdre hate_), the gods with Indra and those led by Agni (_devāḥ sendrāḥ sāgni-purogamāḥ_) praised Kākutstha again and again (_praśaśaṃsur muhur muhuḥ_), crying, “Well done! Well done (_sādhu sādhu_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अग्निपुरोगमो वायुर्ब्रह्मा तत्सहिताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -225,6 +250,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 A mighty shower of celestial, deeply fragrant blossoms (_puṣpa-vṛṣṭir mahaty āsīd divyānāṃ su-sugandhinām_), loosed by the wind (_vāyu-muktānām_), fell down on every side (_sarvataḥ prapapāta ha_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुष्पवृष्टेः प्रपञ्चनम्—
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुष्पवृष्टिः पपातेतिशेषः । पुष्पवृष्टिश्च महतीति पाठे तस्यैव प्रपञ्चनं दिव्यानामित्यादि । प्रपपातेति वृष्टिरिति शेषः ॥ ६-७ ॥
 </details>
 </details>
 
@@ -302,6 +337,25 @@ _________________
 
 “Ask now a boon, O gentle one, whatever you desire, O subduer of foes (_gṛhāṇa ca varaṃ saumya yat tvam icchasy arindama_); for through your deed, O delight of the Raghus, this śūdra has not become a sharer in heaven (_svarga-bhāṅ na hi śūdro ’yaṃ tvat-kṛte_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बन्धकेशादिविक्षेपजो रूपभेदश्च । तदुभयं यथा न भवति तथा कुरु ।  
+९ ॥ पुष्पकस्तदधिष्ठातृचेतनः ।  
+९ ॥ हरितं दिशं विचिन्वन् । शूद्रतपस्विनमिति शेषः ।  
+१० ॥ अपश्यमानोऽपश्यन् ।  
+१२ ॥ शैवलस्य शैवलाख्यस्य विन्ध्यसमीपदक्षिणभागवर्तिगिरेः ।  
+१६ ॥ कोऽर्थ इति । तुभ्यं तव वराश्रयः प्रीतदेवतावरलभ्यो मनीषितोऽभीष्टोऽर्थः कः स्वर्गलाभः परोऽन्यो वा यदर्थं तपसि ।  
+१७ ॥ सत्यवाग्भव सत्यं वद ।  
+१९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे पञ्चसप्ततितमः सर्गः ।  
+७५ ॥ अथ शूद्रशिरश्छेदेन बालेआजीवनम्—तस्येति ।  
+किंनाम सुरकार्यं तत्राहः—स्वर्गभागिति । हि यतः शूद्रस्तपसा स्वर्गानर्हः सोऽसौ त्वत्कृते त्वत्कृततपोनिवर्तनेन स्वर्गभाङ् न जातः, अतो देवकार्यं कृतमिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुरकार्यमेवाह – स्वर्गभागिति । हि यस्माच्छूद्रः तपसा स्वर्गं नार्हः सोऽसौ त्वत्कृततपोनिवर्तनेन स्वर्गभाक् न कृतः । तस्मादेव देवकार्यं कृतमित्यर्थः ॥ ८-१० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -370,6 +424,11 @@ _________________
 
 “If the gods are pleased with me (_yadi devāḥ prasannā me_), let that son of the brahmin live (_dvija-putraḥ sa jīvatu_)! Grant me this boon (_diśantu varam etaṃ me_)—it is my supreme desire (_īpsitaṃ paramaṃ mama_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतं वरं मे दिशन्तु । एतद्वरदानमेव ममेप्सितमित्यन्वयान्न ममेति पुनरुक्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -404,6 +463,16 @@ _________________
 
 “Through my fault (_mamāpacārāt_), that sole little son of the brahmin (_brāhmaṇasyaika-putrakaḥ_), though his allotted time had not come (_aprāpta-kālaḥ_), was carried off by Time to the abode of Vaivasvata [Yama] (_kālena nīto vaivasvata-kṣayam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वैवस्वतक्षयं यमसदनम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वैवस्वतक्षयं यमगृहम् ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -437,6 +506,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Restore him to life—may good attend you (_taṃ jīvayatha bhadraṃ vo_)—you ought not to render me untruthful (_nānṛtaṃ kartum arhatha_); for I have pledged this word to the brahmin (_dvijasya saṃśruto ’rtho me_): ‘I shall bring your son back to life (_jīvayiṣyāmi te sutam_).’”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते तव सुतं जीवयिष्यामीत्ययमर्थो मे मया द्विजस्य संश्रुतः प्रतिज्ञातः, अतस्तं जीवयथ । मामनृतं कर्तुं नार्हथ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्विजस्येति । ते तव सुतं जीवयिष्यामीत्ययमर्थो मे मया द्विजस्य संश्रुतः प्रतिज्ञातः ॥ १२-१३ ॥
 </details>
 </details>
 
@@ -480,6 +559,11 @@ _________________
 
 Hearing those words of Rāghava (_rāghavasya tu tad vākyaṃ śrutvā_), those foremost of the celestials (_vibudha-sattamāḥ_), delighted, answered Rāghava with words full of affection (_pratyucū rāghavaṃ prītā devāḥ prīti-samanvitam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रीतिसमन्वितं युक्तम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -514,6 +598,18 @@ _________________
 
 “Be completely at ease, O Kākutstha (_nirvṛto bhava kākutstha_)! This very day that boy has regained life (_so ’sminn ahani bālakaḥ jīvitaṃ prāptavān bhūyaḥ_) and has been reunited with his kinsmen (_sametaś cāpi bandhubhiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्मिन्नहनि शूद्रशिरश्छेददिवसे । विनापि वरं जीवितं प्राप्तवानित्यर्थः ।
+
+यामेति लोट् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्मिन्नहनि त्वया शूद्रशिरश्छेददिवसे । वरं विनापि स्वयमेव जीवितं प्राप्तवानित्यर्थः ॥ १४-१५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -542,6 +638,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “In the very moment, O Kākutstha, that this śūdra was struck down (_yasmin muhūrte ... śūdro ’yaṃ vinipātitaḥ_), in that very moment that boy was reunited with life (_tasmin muhūrte bālo ’sau jīvena samayujyata_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यामेति लोडुत्तमबहुवचनम् ॥ १६-२० ॥
 </details>
 </details>
 
@@ -669,6 +770,11 @@ _________________
 
 Promising “So be it!” to the gods (_sa tatheti pratijñāya devānām_), that delight of the Raghus ascended that gold-adorned aerial car Puṣpaka (_āruroha vimānaṃ taṃ puṣpakaṃ hema-bhūṣitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तथेति प्रतिज्ञाय । देवानाम् । देवान्प्रति तथास्त्वित्युक्त्वेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -720,6 +826,16 @@ Then those gods set out in their vast, spacious aerial cars (_vimānair bahu-vis
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding the gods arrived (_dṛṣṭvā tu devān samprāptān_), the righteous Agastya, treasury of austerities (_agastyas tapasāṃ nidhiḥ_), honored them all without distinction (_arcayāmāsa ... sarvāṃs tān aviśeṣataḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अविशेषतः । अपक्षपातत इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अविशेषतः अपक्षपातत इत्यर्थः ॥ २१-२५ ॥
 </details>
 </details>
 
@@ -859,6 +975,16 @@ To him spoke the greatly resplendent pitcher-born sage of mighty austerity (_mah
 
 “You are deeply esteemed by me, O Rāma (_tvaṃ me bahu-mato rāma_), for your many supreme virtues (_guṇair bahubhir uttamaiḥ_); you are an honored guest (_atithiḥ pūjanīyaś ca_) and ever abide within my heart (_mama nityaṃ hṛdi sthitaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उत्तमैर्बहुभिर्गुणैस्त्वं बहुमतो बहुमान्यः । अतिथित्वान्च पूज्यः । विशेषतश्च त्वं मे पूज्य इत्याह—मम हृदि स्थित इति । अन्तर्यामिस्वरूपत्वादिति भावः । अत एव सदा स्मरणाविषयतयापि हृदि स्थितः, अतो ध्येयत्वाच्च त्वं पूज्यः । यद्वा हृदि स्थितः । तेन स्वस्वरूपत्वमप्युक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हृदि स्थित इति । परब्रह्मभू तत्वान्मम हृदये सदा स्थित इत्यर्थः ॥ २६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -884,6 +1010,16 @@ To him spoke the greatly resplendent pitcher-born sage of mighty austerity (_mah
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For the gods tell how you have come here as the slayer of the śūdra (_surā hi kathayanti tvām āgataṃ śūdra-ghātinam_), and how through dharma you have restored the brahmin’s son to life (_brāhmaṇasya tu dharmeṇa tvayā jīvāpitaḥ sutaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ब्राह्मणस्य सुतः । शूद्रहननधर्मेण त्वया जीवापितो जीवनं प्रापितः । पुगार्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जीवापितः जीवनं प्रापितः । पुगार्षः । अत्र त्वयेत्यत्र येति गायत्र्यक्षरं त्रयोविंशमित्याहुः ॥ २७-३० ॥
 </details>
 </details>
 
@@ -917,6 +1053,13 @@ To him spoke the greatly resplendent pitcher-born sage of mighty austerity (_mah
 
 **29:** “For you are the glorious Nārāyaṇa (_tvaṃ hi nārāyaṇaḥ śrīmān_), and in you all things stand established (_tvayi sarvaṃ pratiṣṭhitam_); you are the Lord of all the gods (_tvaṃ prabhuḥ sarva-devānām_), you are the eternal Puruṣa (_puruṣas tvaṃ sanātanaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नारायणो नारस्य जीवसमूहस्य स्थानम् । तदेवाह—त्वयि सर्वमिति ।
+
+सनातनः पुरुषो ब्रह्म ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -942,6 +1085,12 @@ To him spoke the greatly resplendent pitcher-born sage of mighty austerity (_mah
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And this celestial ornament, O gentle one, fashioned by Viśvakarman (_idaṃ cābharaṇaṃ saumya nirmitaṃ viśva-karmaṇā_), divine in its heavenly form and blazing with its own splendor (_divyaṃ divyena vapuṣā dīpyamānaṃ sva-tejasā_)—accept it, O Kākutstha, and do what pleases me, O Rāghava (_pratigṛhṇīṣva kākutstha mat-priyaṃ kuru rāghava_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिव्यानामिति । प्रपपात । दृष्टिरिति शेषः ।  
+१४ ॥ उक्तमेवार्थमहःशब्दविवक्षितार्थप्रदर्शनेन प्रकाशयन्ति—यस्मिन्मुहूर्त इति ।
 </details>
 </details>
 
@@ -977,6 +1126,11 @@ Declaring that re-gifting a received treasure to one capable of sustaining and d
 
 “For in giving away once more what has been received as a gift (_dattasya hi punar-dāne_), exceedingly great merit is declared (_su-mahat phalam ucyate_); and you are indeed capable of sustaining even the Maruts together with Indra (_bharaṇe hi bhavān śaktaḥ sendrāṇāṃ marutām api_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु क्षत्रियस्य ब्राह्मणाद्द्रव्यग्रहणमनुचितं तत्राह— मत्प्रियं कुर्विति । मत्प्रियार्थमनुचितमपि कार्यमित्याशयः । किं च राजत्वाद्विक्तहस्ततया त्वद्दर्शनस्य ममानुचिततया एतद्ग्रहणे मम प्रियं भवति, तव च दोषो नास्ति । भक्तदत्ताङ्गीकारे इव हविषोऽङ्गीकार इव च दोषाभावाच्चेत्याशयः । ननु तव किं प्रियं तत्राह— दत्तस्येति । येन केनापि दत्तस्यानुपभुज्य पुनः स्वेष्टदेवादिक्यो दाने महत्फलमुच्यते । ऽलब्धावष्टगुणं पुण्यम्ऽ इति स्मरणात् । एवं च महाफलहेतुत्वात्तुभ्यं तद्दानं मम प्रियमिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1004,6 +1158,16 @@ Declaring that re-gifting a received treasure to one capable of sustaining and d
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For you are able to ferry across even the celestials with Indra (_tvaṃ hi śaktas tārayituṃ sendrān api divaukasaḥ_); therefore I shall present it to you in due form—accept it, O lord of men (_tasmāt pradāsye vidhivat tat pratīccha narādhipa_)—this wondrous celestial ornament, blazing like the sun (_divyam ābharaṇaṃ citraṃ pradīptam iva bhāskaram_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नन्वन्यस्मा एव तर्हि देयं तत्राहभरणे हीति । आभरणस्य धारणे भवानेव शक्तो योग्यः । किं च महतामपि फलानां ब्रह्मलोकादीनां दाने च त्वं शक्त इति शेषः । ननु मत्तोऽपि महद्भ्य इन्द्रादिभ्यो दीयतां तत्राह— त्वं हीति । ते त्वत्तो न महान्त इति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दत्तस्येति ॥ पारितोषिकतया येन केनापि दत्तस्योत्तमवस्तुनः स्वयमनुपभुज्यान्यस्मै दानं सुमहाफलमुच्यते । भरण इति । मरुतां देवानामपि । भरणे रक्षणे । अपिशब्दात् किमुतैतद्भरण इत्यर्थः । भरणेपि भवान् शक्तः फलानां महतामपीति च पाठः ॥ ३१-४७ ॥
 </details>
 </details>
 
@@ -1319,6 +1483,16 @@ Having accepted the blazing celestial ornament, Rāma asks Agastya out of eager 
 
 **47:** Having then accepted that supreme ornament (_pratigṛhya tato rāmas tad ābharaṇam uttamam_), Rāma immediately proceeded to inquire into the provenance of that radiant jewel (_āgamaṃ tasya dīptasya praṣṭum evopacakrame_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किग्विषयक्रमुवाचेत्यत्राह— आगममिति । प्राप्तिमार्गमित्यर्थः । इदं दिव्यमत्यद्भुतम् । अत्याश्चर्यमित्यर्थः । अद्भुतं यथा भवति तथा वपुषा संनिवेशविशेषेण युक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आगमं प्राप्तिमार्गम् ॥ ४८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1350,6 +1524,16 @@ Having accepted the blazing celestial ornament, Rāma asks Agastya out of eager 
 **48:** “Exceedingly wondrous is this celestial ornament (_aty-adbhutam idaṃ divyam_), supreme and endowed with marvelous form (_vapuṣā yuktam uttamam_); how was it obtained by your Reverence (_kathaṃ bhagavatā prāptam_), from what cause, or by whom was it brought (_kuto vā kena vā hṛtam_)?
 
 **49:** “Out of curiosity, O brahmin of great renown, I ask you (_kutūhalitayā brahman pṛcchāmi tvāṃ mahā-yaśaḥ_); for you are indeed the supreme treasury of many marvels (_āścaryāṇāṃ bahūnāṃ hi nidhiḥ paramako bhavān_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कथं केन प्रकारेण कुतो हेतोः केन पुरुषेणाहृतं दत्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अत्यद्भुतमिति ॥ कुतो वा केन वा निमित्तेन केन पुरुषेण वा हृतमुपहृतम् । दत्तमिति यावत् ॥ ४९-५० ॥
 </details>
 </details>
 
@@ -1389,6 +1573,16 @@ Having accepted the blazing celestial ornament, Rāma asks Agastya out of eager 
 **50:** As Kākutstha spoke thus (_evaṃ bruvati kākutsthe_), the sage then spoke these words (_munir vākyam athābravīt_): “Listen, O Rāma, to what happened of old in a bygone Tretā age (_śṛṇu rāma yathā-vṛttaṃ purā tretā-yuge yuge_),
 
 **51:** “the wonder that I beheld in this delightful forest region (_ramaṇīya-pradeśe ’smin vane yad dṛṣṭavān aham_), O mighty-armed one—a marvel resting upon charity alone (_āścaryaṃ me mahā-bāho dānam āśritya kevalam_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुरा त्रेतायुगे युगे पूर्वतनत्रेतायुगाख्ये युगे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्रेतायुगे त्रेतायुगाख्ये ॥ ५१-५२ ॥
 </details>
 </details>
 

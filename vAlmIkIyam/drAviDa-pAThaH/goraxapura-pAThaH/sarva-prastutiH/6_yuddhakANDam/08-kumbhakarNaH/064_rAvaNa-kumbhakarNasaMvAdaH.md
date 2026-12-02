@@ -43,6 +43,12 @@ Hearing Kumbhakarṇa's stern rebuke of Rāvaṇa, the courtier Mahodara upbraid
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+He ceased: and when his lips were closed 
+Mahodar thus his rede opposed:
+</details>
+
 <details><summary>मूलम्</summary>
 
 तदुक्तमतिकायस्य बलिनो बाहुशालिनः ।  
@@ -78,6 +84,11 @@ arms, Mahodara spoke as follows:
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing that speech uttered by the gigantic (_atikāya_), mighty, and strong-armed Kumbhakarṇa, Mahodara spoke forth:
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ मन्त्रिकृतानयमसहमानो महोदरः कुम्भकर्णं निर्भर्त्सयति तदुक्तमित्यादिना ॥ उक्तं सूचनं विना कण्ठरवेण दर्शितं । अतिकायस्य महाशरीरस्य । प्रतिवचनानर्हत्वद्योतनाय विशेषणानि ॥ १ ॥
 </details>
 </details>
 
@@ -126,6 +137,16 @@ of an ordinary man as also arrogant. You are unable to know the right to be done
 
 “O Kumbhakarṇa, though born in a noble race, you are insolent (_dhṛṣṭa_), of vulgar outlook (_prākṛtadarśana_), and puffed up with pride; you are incapable of discerning what ought to be done in every circumstance.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुले महाकुले जातोऽपि धृष्टोऽवलिप्तस्त्वं प्राकृतदर्शनः सन्सर्वकृत्यं कर्तव्यं वेदितुं न शक्नोषि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मन्त्रिभिः सहाविचार्यैव रावणेनाकार्यं कृतमिति अहमसहाय एव रामादिभिर्योत्स्यामीतिच यदुक्तं कुम्भकर्णेन तदुभयं दूषयितुमाह – कुम्भकर्णेत्यादिना ॥ कुले जातोपि प्राकृतदर्शनः क्षुद्रबुद्धिः । केवलं धृष्टः न तु शास्त्रज्ञ इत्यर्थः । अवलिप्तः गर्वितः । त्वं सर्वत्र कार्ये । कृत्यं मन्त्ररूपं । तद्वेदितुं न शक्नोषि ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -173,6 +194,16 @@ talk."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Surely the king does not fail to know right policy and mispolicy (_nayānayau_), O Kumbhakarṇa; you, however, rash from mere boyishness (_kaiśorakāt_), simply wish to prattle.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न स वेद नयानयाविति कुम्भकर्णोक्तं दूषयति - नहीति । राजा नयानयावुचितकृत्याकृत्ये न जानातीति न, किं तु जानीत एवेत्यर्थः । त्वं तु कैशोरकाद्बाल्याद्दृष्टः सन्नेवं वक्तुमिच्छसि । ऽकेवलं कर्तुमिच्छसिऽ इति पाठेऽसहायतया रामेण युद्धमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+केवलं वीर्यदर्पेण नानुबन्धो विचारितः । न सवेद नयानया वित्यादिना रावणोद्देशेन कुम्भकर्णोक्तं दूषयति-न हीत्यादिना ॥ राजा नयानयौ न जानीत इति न । जानीत एवेत्यर्थः । किशोरः बालः तस्य भावः कैशोरकं तस्मात् बाल्यात् । केवलं धृष्टः न तु शास्त्रज्ञानेनेति भावः ॥ ३ ॥
 </details>
 </details>
 
@@ -227,6 +258,16 @@ position of others."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The bull among rākṣasas knows the vital state (_sthāna_), advancement (_vṛddhi_), and decline (_hāni_) both of himself and of his foes, being conversant with the ordinances of place and time.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राजा तु सर्वं वेत्तीत्याह - स्थानमिति । स्थानं वृद्धिक्षयरहित्येन यथाप्राप्तस्वरूपेऽवस्थानम् । आत्मनो वृद्धिं परेषां हानिं च राजा बुध्यते । किं च देशकालविधानविद्देशकालयोरुचितकर्तव्यावित् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+देशकालविभागवित् विविक्तादिमन्त्रोचिततद्भिन्नयोः देशयोः तथा मन्त्रोचितानुचितयोश्च कालयोर्विभागं वेत्तीति तथोक्तः । राक्षसर्षभः रावणः । आत्मनः शत्रूणां च वृद्धिं हानिं स्थानं समतां च बुध्यते । रावणो देशकालविभागाद्यनभिज्ञ इति त्वयोक्तं न युक्तमिति भावः ॥ ४ ॥
 </details>
 </details>
 
@@ -284,6 +325,16 @@ ordinary intellect, though strong, does not sever his elders?"
 
 What wise man would perform such an act as cannot even be spoken of [or: what can be done] by a man of mere brute strength and vulgar intellect (_prākṛtabuddhinā_), who has never waited upon elders (_anupāsitavṛddhena_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वथा राज्ञोऽविवेको नास्तीत्याह -- यच्चशक्यमिति । अनुपासितवृद्धेन, अतएव प्राकृतबुद्धिना केवलं बलवता यत्तु कर्तुमशक्यं तादृशं को बुधो राजा कुर्यात्, न कोऽपि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लोके कापुरुषेणापि यत्कर्तुमनर्हं तादृशं कर्म विवेकी रावणः कथं कुर्यादित्यभिप्रेत्याह – यत्त्विति ॥ बलवता केवलशौर्यावलम्बिना । प्राकृतबुद्धिना यत्कर्तुं शक्यं तादृशं कर्म बुधः कः कुर्यात् न कोपि कुर्यात् । किमुत रावण इति भावः ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -293,6 +344,12 @@ What wise man would perform such an act as cannot even be spoken of [or: what ca
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Why wilt thou shame thy noble birth 
+And speak like one of little worth?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -337,6 +394,16 @@ things."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And as for Virtue, Wealth, and Pleasure (_dharmārthakāmān_), which you speak of as resting on separate foundations (_pṛthagāśrayān_)—there exists no mark (_lakṣaṇa_) by which to comprehend them by their intrinsic nature alone.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतावता ऽप्रथमं वै महाराज कृतमेतदचिन्तितम् । केवलं वीर्यदर्पेण नानुबन्धो विचारितः ॥ ऽ इति कुम्भकर्णोक्तं दूषणं परिहतम् । अथ त्रिषु चैतेषु यच्छ्रेष्ठमित्यादिना धर्म एव सेव्यः, न तु कामस्तद्विरुद्ध इति यदुक्तं तन्नाह - यांस्त्विति । यांश्च धर्मादीन्पृथगाश्रया धर्मादयः परस्परविरुद्धा नैकानुष्ठेया इति ब्रवीषि, तान्धर्मादीन्स्वभावेन तत्त्वतोऽवबोद्धुं ते लक्षणं सामर्थ्यं नह्यस्ति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धर्माधर्मयोर्हिताहितसाधनत्वं निश्चित्य, शीघ्रं खल्वभ्युपेतं त्वां फलं पापस्य कर्मणः इत्यादिना सीताहरणरूपात्पापात्तवायमनर्थः प्राप्त इति यदुक्तं कुम्भकर्णेन तदपि धर्माधर्मयोर्हिता- हितफलनियमाभावान्न संगच्छत इति प्रतिपादयितुमाह – यांस्त्वित्यादिना ॥ पृथगाश्रयान् पृथक्कारणान् भिन्नफलान् । धर्मार्थकामान् ब्रवीषि । तान् स्वभावे अनुबोद्धुं स्वरूपतो ज्ञातुं । लक्षणं लक्ष्यतेनेनेति लक्षणं प्रमाणं । तव नास्तीत्यर्थः । सुखफलदयागादिधर्मानुष्ठानदशायां तात्कालिकशरीरायासजनितदुःखदर्शनात् दुःखजनकपर -द्रव्यापहरणाद्यधर्माचरणसमयेतात्का- लिकसुखदर्शनाच्च । अर्थकामयोरप्येवंदर्शनाच्च कर्मणामनियतफलकत्वान्नियतफलकत्वे न किंचित्प्रमाणमुपलभ्यत इत्यर्थः ॥ ६ ॥
 </details>
 </details>
 
@@ -392,6 +459,16 @@ spring up into a fruit of prosperity!"
 
 “Action (_karma_) alone is the driving cause of all motivating factors; and here in this world, auspicious result (_śreyaḥ_) arises even from sinful deeds (_pāpīyasāṃ karmaṇām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुत इत्यत्र सर्वस्याप्येकानुष्ठेयत्वादेवेत्याह - कर्म चैवेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदेव प्रदर्शयति – कर्म चेत्यादिना ॥ सर्वेषां कारणानां स्वर्गनरकरूपाणां फलानां कर्मैव प्रयोजकं साधकं । जात्येकवचनं । किं तु अत्र कर्मजाते पापीयसामपि कर्मणां श्रेयः फलं भवति ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -401,6 +478,12 @@ spring up into a fruit of prosperity!"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Why boast thee thus in youthful pride 
+Rejecting wisdom for thy guide?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -445,6 +528,21 @@ injustice and non-value gain the fruit of offence of omission."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Virtue and Wealth (_dharmārthau_) have supreme beatitude (_niḥśreyasa_) as their fruit, yet also the other two [pleasure and worldly prosperity]; whereas from non-virtue and non-wealth (_adharmānarthayoḥ_) is obtained a fruit consisting in sin and calamity (_prātyavāyikam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दातुमिच्छामि । तद्भयहेतवो देवादयोऽपि मयि क्रुद्धे महीतले शयिष्यन्ति । किं पुनर्वरवानरा इत्यर्थः ।  
+५२ ॥ वरुणालयं समुद्रम् ।  
+५४ ॥ सुखावहमुत्तरोत्तरमधिकसुखजनकं सुखम् ।  
+५६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे त्रिषष्टितमः सर्गः ।  
+६३ ॥ अथाविचारकारी रावण इति यदुक्तमसहाय एव योत्स्यामीति च तदुभयं दूषयति महोदर इत्याह - तदिति । अतिकायस्य कुम्भकर्णस्य तत्त्वेन प्रकारेणोक्तं वचनं श्रुत्वा महोदर उवाच ।  
+तत्र पुरुषयतसाध्येष्बप्येषु धर्मार्थयोः कामात्कश्चिद्विशेषोऽस्तीत्याह--निःश्रेयसेति । धर्मार्थौ निःश्रेयसफलावेव सन्तौ कामनाविशेषेणेतरावपि स्वर्गाभ्युदयफलावपि भवतः । अत्र धर्मशब्देनार्थनिरपेक्षो जपध्यानादिः । अर्थशब्देन चार्थसाध्यो यागदानादिः । ‘यज्ञो दानं तपश्चैव पावनानि मनीषिणाम्’ इति भगवद्वचनात् । तेषां चित्तशुद्धिद्वारा मोक्षसाधनत्वमस्ति । कामस्तु न कदापि निःश्रेयसफल इति भावः । तयोरपरमपि कामाद्विशेषमाह- अधर्मानर्थयोरिति । जपादिरूपे क्रियामये वा नित्यधर्मे लुप्ते सत्यधर्मानर्थौ प्राप्तौ भवतः, तयोश्च सतोः प्रात्यवायिकं विहिताकरणप्रयुक्तप्रत्यवायजन्यं फलं पुंसः प्राप्तं भवति । न तु काम्याकरणे प्रत्यवाय इति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तमेवार्थं विशदयति – निःश्रेयसेति ॥ धर्मार्थौ धर्मार्थसाधनभूते कर्मणी । इतरौ अधर्मानर्थसाधनभूते कर्मणी च । निःश्रेयसफलौ एतानि चतुर्विधानि निःश्रेयसकराण्येव । किंतु कदाचिदधर्मानर्थयोः प्रत्यवायिकं । अश्रेयइति यावत् । प्रत्यवायोस्मिन् कारणतयास्तीति प्रत्यवायिकं । अत इनिठनौ इति ठन् । प्राप्यत इति प्राप्तिः फलं । कर्मणि क्तिन्प्रत्ययः । एतेनाधर्मानर्थयोः श्रेयस्तदितरच्चोभयं फलं भवतीत्युक्तम् ॥ ८ ॥
 </details>
 </details>
 
@@ -502,6 +600,16 @@ enjoys blessing even in this life."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Action pertaining both to this world and the next (_aihalaukikapārakyaṃ_) is practiced by men; yet one who cleave to Pleasure (_kāmam āsthitaḥ_) likewise obtains auspicious rewards (_kalyāṇi karmāṇi_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कीदृशं तत्फलं तत्राह-ऐहलौकिकेति । इह लोके परत्र च भवं कर्म कर्मफलम् । इह ऋणदारिद्र्यादिरूपम्, परत्र नरकयातनादिरूपं निषेव्यतेऽनुभूयते । एवं धर्मफलमपि । अथ कामस्य धर्मार्थाभ्यां वैलक्षण्यमाह- कर्माणिति । कामं तत्पुरुषार्थसिद्धिमुद्दिश्य कर्माणि यत्नेनास्थितोऽनुतिष्ठन्नपि कल्पाणि शुभानि तु विशिष्यात्रापि साक्षाल्लभते, न तु धर्मार्थवत्कालान्तरे लोकान्तरे वा । एवं च धर्मार्थकामा एकेनैव सेव्याः । धर्मविरुद्धो यदि कामस्तदा स स्वतपोविक्रमादिना समाधेयः । नहि ‘भिक्षुकाः सन्तीति स्थाल्यो नाधिश्रियन्ते’ इति न्यायादिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं धर्माधर्मयोरव्यवस्थितफलत्वमुक्त्वा कामस्यापि तदाह — ऐहलौकिकेति ॥ ऐहलौकिकं इहलोकोपयोगि । पारत्रं परलोकोपयोगि च कर्म पुंभिर्निषेव्यते । तत्फलं चानुभूयते । तथैव काममास्थितः यथेच्छाचारोपि कल्यानि कर्माणि कल्याणानि कर्मफलानि लभते । अतो विहितमेव शुभप्रदं, निषिद्धं तु तथा न भवतीति नियमो नास्तीत्यर्थः ॥ ९ ॥
 </details>
 </details>
 
@@ -564,6 +672,16 @@ against the enemy?"
 
 In this matter, this undertaking was resolved upon by the king in his heart and approved by us as well; as for bold violence (_sāhasa_) against an enemy, what fault can be found with it here?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इदानीमनभिज्ञाय शास्त्रार्थमित्यादिना दुर्मन्त्रिसंबन्धस्त्याज्य इत्युक्तं तत्परिहरति-तत्रेति । तत्र त्रयाणामेकानुष्ठेयत्वे सिद्धे सति राज्ञा इदं कामपुरुषार्थसाधनं कार्यं कर्तुं योग्यम् । तथा हृदि क्लृप्तं निश्चितं च नोऽस्माकं मन्त्रिणां मतमनुमतं च । बलवद्विषये न्याय्यत्वस्योक्तत्वात्, अतो राज्ञि नास्मासु च किंचिदचातुर्यम् । अथ साहसप्रवृत्तिरूपं प्रागुक्तदोषमुद्धरति- शत्रौ हीति । शत्रौ हि प्रसिद्धं साहसं बलवतो बलात्प्रवृत्तिरूपम् । अत्रैतदनुष्ठाने किमिवापनीयते कोऽपनयः, न कोऽपि । उचितमेव कृतमित्यर्थः । यत्तु तीर्थेनोक्तम्, धर्माधर्मयोर्हिताहितसाधनत्वं निश्चित्य परदाराहरणरूपाधर्माद्राज्ञो दुःखमित्युक्तं तद्धर्माधर्मयोर्हिताहितफलनियमाभावादसंगतमित्याह- यांस्तु धर्मार्थेति । पृथगाश्रयान्पृथक्फलजनकान्वदसि तान्स्वभावेनावबोद्धुं स्वरूपतो ज्ञातुं लक्ष्यतेऽनेनेति लक्षणं कारणं च नास्ति । सुखफलकयागादिधर्मानुष्ठानेऽपि तात्कालिकशरीरायासदर्शनात्, दुःखजनकपरदारगमनादावपि तात्कालिकसुखदर्शनाच्चेति भावः । तदेव प्रदर्शयति-कर्म चेति । सर्वेषां कारणानाम् । सुखानामित्यर्थः । कर्म कर्ममात्रं प्रयोजनं प्रयोजकम् । साधकमित्यर्थः । अत्रास्मिन्पुण्यकर्मणि फलं भवति । अश्रेयोऽपीति शेषः । पापीयसां कर्मणां श्रेयः सुखं च फलं भवति । एतदेव विशदयति- निःश्रेयसेति । धर्मार्थौ तत्साधनीभूते कर्मणी, इतरावधर्मानर्थौ तत्साधनभूते कर्मणीति यावत् । निःश्रेयसफलावेव । चतुर्विधकर्माण्यपि श्रेयस्कराण्येवेत्यर्थः । किं तु कदाचिदधर्मानर्थयोः प्रात्यवायिकं प्रत्यवायकारकं दुःखं फलं सुखं च । प्राप्यत इति प्राप्तिः । कर्मणि क्तिन् । प्राप्यं भवतीत्यर्थः । एतेनाधर्मानर्थयोः सुखदुःखोभयफलवमुक्तम् । धर्मार्थयोरव्यवस्थितफलमुक्त्वा कामस्याप्याह- ऐहलौकिकेति । इहलोकपरलोकोपयोगि कर्म धर्मार्थरूपं निषेव्यते तत्फलं चानुभूयते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धर्मादीनां फलनियमो नास्ति, सर्वं सर्वस्य फलमित्यस्मिन्पक्षे स्थित्वा रावणेन सीताहरणं कृतमस्माभिश्चानुमतमित्याह – तत्र क्लृप्तमिति ॥ तत्र राज्ञा कामसेव्यपि सुखानि लभत इति मते स्थितेन राज्ञा । इदं कार्यं सीताहरणरूपं कार्यं । हृदि क्कृप्तं हृदि चिन्तितं । नः अस्माकमपि । मतं संमतं । शत्रौ शत्रुविषये यत् साहसं स्यात् । अत्र अस्मिन्साहसकर्मणि किमिवापनीयते । न किंचित्क्रियते इत्यर्थः ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -617,6 +735,21 @@ encounter, I shall tell you what is irrelevant and not so good."
 
 And as for the reason advanced by you for marching forth all alone (_ekasyaivābhiyāne_)—there too I shall tell you what is untenable (_anupapannaṃ_) and unwholesome in your view.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वेषां कारणानां सुखसाधनानां त्रिवर्गलक्षणानां कर्मैव प्रयोजनं प्रयोजकमोत्पादकम्, नह्यक्रियस्य कश्चन पुरुषार्थो धर्मादिः । एवमेकपुरुषयतसाध्यानां श्रेयः, पापीयसां कर्मणां शुभाशुभव्यापाराणां फलमत्रैकस्मिन्नेव कर्तरि भवति । एवं च विरुद्धयोरपि धर्मकामयोरेकानुष्ठेयत्वदर्शनाद्धर्म एवानुष्ठेयः, न तु तद्विरुद्धः काम इति त्वदुक्तमयुक्तमिति भावः ।  
+अथेदानीमेव मां राजन्व्यादिश, अहमुत्सादयिष्यामीत्यादिनासहायतया यो रिपुसंहारवाद उक्तस्तं दूषयति—एकस्यैवेति । एकस्यासहायस्यैवाभियाने यो हेतुः स्वबललक्षणः प्राहृत उक्तस्तत्रापि यदनुपपन्नमुपपत्तिरहितम्, अतएवासाधु वचोऽस्ति तत्ते वक्ष्यामि ।
+
+अनुपपत्तिमेवाह—येनेति । येनातिबला हतास्तं राघवमित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं रावणस्याविमृश्यकारित्वपक्षं प्रतिक्षिप्य कुम्भकर्णस्यैकस्यैवाभियानपक्षं निरस्यति – एकस्येत्यादिना ॥ एकस्यासहायस्य । अभियाने युद्धाय निर्गमे । यो हेतुः बलपराक्रमरूपः । त्वयाप्रकृतः प्रस्तावितः । तत्रापीत्यपिशब्देन पूर्वं निराकृतः पक्षः समुच्चीयते । यदनुपपन्नं अयुक्तं । असाधु अहितं च । तद्वक्ष्यामि ॥ ११ ॥
+
+अनुपपत्तिमुपपादयति – येनेति ॥ १२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -626,6 +759,21 @@ And as for the reason advanced by you for marching forth all alone (_ekasyaivāb
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+How will thy single arm oppose 
+The victor of a thousand foes,
+
+Who proved in Janasthán his might 
+And slew the rovers of the night?
+
+The remnant of those legions, they 
+Who saw his power that fatal day.
+
+Now in this leaguered city dread 
+The mighty chief from whom they fled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -724,6 +872,16 @@ staying in the City, but who were earlier conquered by Rama in Janasthana?"
 
 “Do you not see today inside the city all those rākṣasas of mighty vigor who were formerly vanquished by him in Janasthāna, still stricken with terror (_bhītān_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जनस्थाने तेन ये निर्जिता विद्रावितास्तानद्यापि भीतानत्र पुरे विद्यमानान्राक्षसान्न पश्यसि किम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+असाधुत्वं दर्शयति- ये पुरेति ॥ तान् तज्जातीयानित्यर्थः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -733,6 +891,12 @@ staying in the City, but who were earlier conquered by Rama in Janasthana?"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And wouldst thou meet the lord of men, 
+Beard the great lion in his den,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -775,6 +939,16 @@ to awaken a serpent, who is sleeping."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Recognizing that Rāma, the son of Daśaratha, to be like an enraged lion (_siṃham iva saṃkruddhaṃ_), alas, you wish to awaken a sleeping serpent (_sarpaṃ suptam_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सिंहमिव सुप्तं सर्पमिव च बुद्ध्वापि प्रबोधयितुमिच्छसि । अहो ते मौर्य्यमिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संक्रुद्धं सिंहमिव संक्रुद्धसिंहसदृशं तमबुध्य अबुध्वा । सुप्तं सर्पमिव प्रबोधयितुमिच्छसीत्यन्वयः ॥ १४ ॥
 </details>
 </details>
 
@@ -822,6 +996,11 @@ splendour, dangerous to catch-up and as unbearable as death?"
 
 Who is capable of approaching him, who blazes perpetually with fiery energy (_tejasā_) and is unassailable in his wrath, like insufferable Death himself?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+असह्यं सोढुमशक्यं । अपरिहार्यपराक्रममित्यर्थः । आसादयितुं आसादितुम् ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -831,6 +1010,12 @@ Who is capable of approaching him, who blazes perpetually with fiery energy (_te
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, when thine eyes are open, break 
+The slumber of a deadly snake?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -873,6 +1058,16 @@ single-handed does not indeed find favour with me."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 All this [host] stands in grave jeopardy (_saṃśayastham_) when confronting the enemy at close quarters (_pratisamāsane_); your going forth alone, dear brother, does not please me in the least.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इदं सर्वं बलं शत्रोः प्रतिसमासने प्रतिमुखावस्थाने संशयस्थं संशयिजीवनविषयम्, अत एकस्य गमनं न मे रोचत इत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यत्र शत्रोः प्रतिसमासने प्रतिमुखस्थितौ इदं सर्वं बलं संशयस्थं भवति । तत्र एकस्य तव गमनं न रोचते ॥ १६ ॥
 </details>
 </details>
 
@@ -927,6 +1122,16 @@ enemy, who is rich in advantage and determined to lay down his life, as an ordin
 
 What man of depleted resources (_hīnārthaḥ_), having resolved upon casting away his life, would seek to bring under his sway, as though he were an ordinary mortal (_prākṛtaṃ yathā_), an enemy of thriving resources (_samṛddhārthaṃ_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हीनार्थो हीनबलोऽसहायः सन्कः पुमान्समृद्धार्थं ससहायं जीवितत्यागे निश्चितं स्वप्राणं तृणीकृत्य शत्रुसंहारादिदृढोद्योगं रिपुं प्राकृतं यथा प्राकृतमिवोक्तविशेषणरहितमिव वशमानेतुमिच्छाति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हीनार्थः हीयमानबलः । कः पुमान् जीवितत्यागे विषये । निश्चित्य निश्चयं कृत्वा । समृद्धार्थं वर्धमानबलं रिपुं प्राकृतं यथा क्षुद्रपुरुषमिव । वशमानेतुमिच्छतीत्यन्वयः । जीवितत्यागे निश्चयोस्ति चेत्तंप्रति युद्धाय याहीत्यर्थः ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -936,6 +1141,15 @@ What man of depleted resources (_hīnārthaḥ_), having resolved upon casting a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who may an equal battle wage 
+With him, so awful in his rage.
+
+Fierce as the God of Death whom none 
+May vanquish, Das'aratha's son?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -973,6 +1187,11 @@ with whom none in the human beings is equal and who is equal of Indra and the su
 
 O best of rākṣasas, how do you hope to fight with one who has no equal among men, and who is the peer of Indra and Vivasvān [the Sun] (_tulyenendravivasvatoḥ_)?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यस्य मनुष्येषु सदृशो नास्ति । किंतु देवयोः इन्द्रविवस्वतोः इन्द्रसूर्ययोस्तुल्येन तेन रामेणेति शेषः । योद्धुं कथमाशंससे । वक्तुमेव न शक्यं किमुत कर्तुमिति शेषः ॥ १८-१९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -990,6 +1209,12 @@ Turning from the incensed Kumbhakarṇa to Rāvaṇa, Mahodara proposes a cunnin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But, Rávan, shall the lady still 
+Refuse compliance with thy will?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1085,6 +1310,16 @@ wish, Seetha will be submissive to you."
 
 “Having already obtained Vaidehī beforehand, why do you delay? If you so desire, Sītā will come under your sway (_vaśagā te bhaviṣyati_) this very day!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वमेव वैदेहीं लब्ध्वापि त्वं किमर्थं विलम्बसे । तद्भोगायेति शेषः । भोगार्थं सीतया वशगया भाव्यमिति यदीच्छसि तदा सीता ते वशगा भविष्यति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लब्ध्वेत्यादिश्लोकद्वयमेकान्वयम् ॥ संप्रजल्पसि बहुविधं भाषसे । अद्येति शेषः । यदीच्छसि । वक्ष्यमाणोपायमिति शेषः । तदा तदैव । मे मया । उपस्थानं स्वयमेव समीपागमनं । रुचिरः प्रियः । स्वया बुद्ध्या शृणु । नतु परबुद्धिमनुसरेत्यर्थः ॥ २०-२२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1094,6 +1329,12 @@ wish, Seetha will be submissive to you."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No, listen, King, to this design 
+Which soon shall make the captive thine.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1140,6 +1381,11 @@ found agreeable to your intellect, then listen to it.
 
 A certain stratagem (_upāyaḥ_) has been devised by me that will cause Sītā to yield herself (_sītopasthānakārakaḥ_); if it pleases your own judgment, O lord of rākṣasas, then hear it.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुतस्तत्राह—दृष्ट इति । सीतोपस्थानस्य सीतानानुकूल्यस्य कारकः साधनं कश्चिदुपायो मे मया दृष्टोऽस्ति तं शृणु । तं श्रुत्वा स्वया बुद्ध्या पर्यालोच्य रुचितश्चेत्तमनुतिष्ठेति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1149,6 +1395,15 @@ A certain stratagem (_upāyaḥ_) has been devised by me that will cause Sītā 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This day through Lanka's streets proclaim 
+That four of us of highest fame
+
+With Kumbhakarna at our head 
+Will strike the son of Raghu dead.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1186,6 +1441,11 @@ Kumbhakarna and Vitardana these five demons are setting out for the battle to ki
 
 Proclaim aloud: ‘These five—I myself [Mahodara], Dvijihva, Saṃhrādī, Kumbhakarṇa, and Vitardana—are marching forth to slay Rāma!’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तमुपायमाह—अहमिति । पञ्चैते निर्यान्तीत्यवघोषय ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1195,6 +1455,12 @@ Proclaim aloud: ‘These five—I myself [Mahodara], Dvijihva, Saṃhrādī, Kum
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Forth to the battle will we go 
+And prove our prowess on the foe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1239,6 +1505,17 @@ If we conquer your enemies, there is no need for any strategies to us."
 
 Then, going forth, we shall give battle to him with all our effort; if we conquer your enemies, we shall have no need of further stratagems (_nopāyaiḥ kāryam asti naḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तथा काममास्थितोऽपि यथेच्छाचारोऽपि कल्पानि शुभानि कर्माणि कर्मफलानि लभते । एवं च विहितमेव शुभदं निषिद्धमशुभदमिति नियमो नेति भावः । एतत्पक्षानुसारेणैव सीताहरणं रावणेन कृतमस्माभिश्वानुमतमित्याह—तत्रेति । तथा सति इदं कार्यं सीताहरणरूपं राज्ञा हृदि निश्चितमस्माभिरनुमतं च । किं च शत्रुविषये रावणेन यत्साहसं कृतं तत्किमिव । न किमपीत्यर्थः । अत्र साहसविषयेऽपनीयतां पृथक्कृत्य प्रदर्श्यताम् । अत्र पक्षे रावणेनाविचार्य कृतं किमपि दर्शयितुं न शक्यमित्यर्थ इति पञ्चश्लोकीव्याख्यानम्, तन्न । धर्माद्दुःखस्याधर्मात्सुखस्य सर्वांसंमतत्वात् । यदप्युक्तं यागादौ नान्तरीयकं दुःखमिति, तन्न तस्य धर्मस्य फलम्, किं तु प्राकृतकर्मान्तरस्यैव । एवमधर्मविषयेऽपि । अनया रीत्या सर्वं पलालप्रायतया दूष्यतां मतिमद्भिरित्यलम् ।  
+ततो गत्वा तस्य रामस्य युद्धं दास्यामः । यदि दैवात्तव शत्रूञ्जेष्यामस्तदा नोऽस्माकमुपायैः सीतावशीकरणोपायानुष्ठानैर्न किंचित्कृत्यमस्ति । रामं प्रत्याशानिवृत्त्या
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपायैः सीताहरणोपायैः । कृत्यं साध्यं । नास्ति । सिद्धे साधनायोगादिति भावः ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1248,6 +1525,18 @@ Then, going forth, we shall give battle to him with all our effort; if we conque
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, if our bold attempt succeed, 
+No further plans thy hopes will need.
+
+But if in vain our warriors strive, 
+And Raghu's son be left alive,
+
+We will return, and, wounded sore, 
+Our armour stained with gouts of gore,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1291,6 +1580,11 @@ implement the plan which was resolved by us in the mind."
 
 If, on the other hand, our enemy survives after we have joined battle (_kṛtasaṃyugāḥ_), then we shall carry out that plan which we have contemplated in our minds.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ जीवति यदि जीवतीत्यर्थः । ततः तदा । समीक्षितं आलोचितं । यत् तत् अभिपत्स्यामः । करिष्याम इति यावत् ॥ २४ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1310,6 +1604,15 @@ Mahodara outlines the hoax: gashed with arrows bearing Rāma's name, the warrior
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Will show the shafts that rent each frame, 
+Keen arrows marked with Ráma's name,
+
+And say we giants have devoured 
+The princes whom our might o'erpowered.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1380,6 +1683,13 @@ feet. You fully grant our desire."
 
 **26:** Declaring, ‘Rāghava has been devoured by us, and Lakṣmaṇa too!’, we shall then clasp your feet; do you thereupon fulfill our desire (_kāmaṃ prapūraya_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्किमित्यत्राह-वयमित्यादि । वयं बाणैः स्वतनुं विदार्य रामेण विदारितां कारयित्वा । रुधिरेण समुक्षिताः रामनामाङ्कितैः शरैः सह युद्धादिद्देष्याम इति योजना । इदं च रामयुद्धं कृतमिति सीतासमाश्वासाय ॥ २५ ॥
+
+ततः आगमनानन्तरं । रामो लक्ष्मणश्च रिपुः निः शेषं भक्षित इति तव पादौ ग्रहीष्यामः । त्वं संतोषातिशयव्यञ्जनार्थं नः कामं प्रपूरय । अभीष्टं पारितोषिकं देहीत्यर्थः ॥ २६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1389,6 +1699,12 @@ feet. You fully grant our desire."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then let the joyful tidings spread 
+That Raghu's royal sons are dead.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1430,6 +1746,11 @@ back of an elephant, that Rama has been killed along with his brother and his ar
 
 Then, O monarch, have it proclaimed everywhere through the city from the back of an elephant (_gajaskandhena_): ‘Rāma has been slain along with his brother and his army!’
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गजस्कन्धेन गजस्कन्ध गतपुरुषेण ॥ २७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1441,6 +1762,15 @@ Then, O monarch, have it proclaimed everywhere through the city from the back of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To all around thy pleasure show, 
+Gold, pearls, and precious robes, bestow.
+
+Gay garlands round the portals twine, 
+Enjoy the banquet and the wine.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1510,6 +1840,11 @@ gifts to other warriors. Drink yourself delighted."
 **28:** Then, feigning delight (_prīto nāma tato bhūtvā_), O tamer of foes, cause pleasures, retinues (_parivārān_), desired objects, and gold (_vasu_) to be lavished upon your servants.
 
 **29:** Then [bestow] garlands, garments, and unguents (_anulepanam_) for the heroes, and abundant drink (_peyaṃ ca bahu_) for the warriors; and do you yourself, rejoicing, quaff [wine]!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नामेत्यलीके । परिवारान् दासदासीः गजाश्वादीन्परिच्छदान्वा । स्याजङ्गमे परीवारः इत्यमरः । कामान् काम्यमानानभीष्टान् । वसु सुवर्णम् ॥ २८-२९ ॥
 </details>
 </details>
 
@@ -1585,6 +1920,11 @@ tones."
 
 **31:** —then, entering in secret (_rahasi_), consoling and comforting Sītā, do you allure her with wealth and grain, with pleasures, and with jewels (_ratnaiś caināṃ pralobhaya_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इत्यादि लोकद्वयम् ॥ कौलीने लोकवादे । स्यात्कौलीनं लोकवादे इत्यमरः । कौलीनमेव विशदयति — भक्षित इति । प्रविश्य । समीपं गत्वेत्यर्थः । आश्वास्य रामात्ययजं शोकं निवार्य । सान्त्वय मयि प्रीतिं कुर्वित्येवं सान्त्ववादं कथयेत्यर्थः । धनैः सुवर्णैः ॥ ३०-३१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1594,6 +1934,14 @@ tones."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then go, the scornful lady seek, 
+And woo her when her heart is weak. [^gr6_6_64_p1_n1]
+
+[^gr6_6_64_p1_n1]: Mahodar, Dwijihva, Sanhráda, and Vitardan.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1639,6 +1987,11 @@ husband, will submit reluctantly to your will."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 By this deceitful trick (_anayopadhayā_), O king, which brings renewed grief in its train (_bhūyaḥ śokānubandhayā_), Sītā, believing her lord destroyed (_naṣṭanāthā_), will come under your sway even against her will (_akāmā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपधया कपटोपायेन । भयशोकानुबन्धया संपादितसीताभयशोकेनेत्यर्थः । अकामां पूर्वं त्वदनभिलाषिणी ॥ ३२ ॥
 </details>
 </details>
 
@@ -1692,6 +2045,11 @@ feminine feeling of flexibility, will come to your will."
 
 Learning that her delightful (_ramaṇīyaṃ_) husband has perished, out of utter hopelessness (_nairāśyāt_) and womanly frailty (_strīlaghutvāc ca_) she will submit to your control.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्त्रीलघुत्वात् स्त्रीचापलात् ॥ ३३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1701,6 +2059,18 @@ Learning that her delightful (_ramaṇīyaṃ_) husband has perished, out of utt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Rich robes and gold and gems display, 
+And gently wile her grief away.
+
+Then will she feel her hopeless state, 
+Widowed, forlorn, and desolate;
+
+Know that on thee her bliss depends, 
+Far from her country and her friends;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1744,6 +2114,11 @@ grief, knowing that her happiness depends on you, will by all means come near to
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 She who was formerly reared in luxury (_sukhasaṃvṛddhā_), worthy of happiness yet wasted by sorrow (_duḥkhakarśitā_), perceiving that her happiness rests entirely with you, will yield to you in every way.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्वय्यधीनं त्वयि विषये अधीनं परतन्त्रं । उपगमिष्यति । त्वामिति शेषः ॥ ३४ ॥
 </details>
 </details>
 
@@ -1803,6 +2178,16 @@ benefit of happiness. Do not become restless."
 
 This is wise policy (_sunītaṃ_) in my judgment, for merely upon seeing Rāma calamity would ensue; do not be eager [for battle]—right here, without fighting (_ayuddhena_), you will achieve a great gain of happiness!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतत्सुनीतं मम दर्शनेन रामं हि दृष्ट्वैव भवेदनर्थः । इहैव ते सेत्स्यति मोत्सुको भूरर्महान्युद्धेन सुखस्य लाभः ॥ ३५ अनष्टसैन्यो ह्यनवाप्तसंशयो रिपुं त्वयुद्धेन जयञ्जनाधिप । यशश्च पुण्यं च महान्महीपतिः श्रियं च कीर्तिं च चिरं समश्नुते ॥ ३६
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तमर्थं निगमयति – एतदिति ॥ एतत् मम दर्शनेन बुद्ध्या । सुनीतं निर्णीतं । रामं दृष्ट्वा स्थितस्य तव अनर्थो भवेत् । मोत्सुको भूः मा रणोत्सुको भूः । अयुद्धेन युद्धव्यतिरिक्तासनबलेन । प्रसज्यप्रतिषेधेपि समासस्येष्टत्वात्साधुः ॥ ३५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1814,6 +2199,12 @@ This is wise policy (_sunītaṃ_) in my judgment, for merely upon seeing Rāma 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, her proud spirit overthrown, 
+The lady will be all thine own.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1874,6 +2265,11 @@ glory."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 A monarch who conquers his foe without battle, his army unharmed (_anaṣṭasainyaḥ_) and himself untouched by peril (_anavāptasaṃśayaḥ_), enjoys for a long time great renown, merit, fortune, and glory, O lord of earth!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदेवायुद्धं स्तौति – अदृष्टेति ॥ अदृष्टसैन्यः अदृष्टशत्रुसैन्यः । अतएवानवाप्तसंशयः अप्राप्तप्राणसंदेहः । अयुद्धेन जयन् युद्धव्यतिरिक्तोपायेन जयन्नित्यर्थः । महत् पुण्यं पुण्यफलं सुखं । श्रियं श्रीमत्प्रियालाभेन जनितां संपदं । कीर्तिं प्रसादं । विस्तारं वा । कीर्तिः प्रसादे यशसि कर्दमे विस्तृतावपि इति रत्नमाला । महीपते इति संबोधनं । सीतानुरागाभावेन नैराश्याद्रामः स्वयं विनश्यतीति महोदरहृदयम् ॥ ३६ ॥
 </details>
 </details>
 

@@ -97,6 +97,16 @@ spoke as follows:
 
 Having listened with effort (_niśamya yatnena_) to that speech of Vibhīṣaṇa, whose intellect equaled Bṛhaspati&#x27;s (_bṛhaspates tulyamateḥ_), the mighty Indrajit, chief of the Nairṛta hosts (_nairṛtayūthamukhyaḥ_), then spoke this word there:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बृहस्पतेः । गुरुणेत्यर्थः । यत्नेन निशम्य दुःखेन श्रुत्वा । महात्मा महामनाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेन्द्रजितो दुर्बुद्धिमुपन्यस्य दूषयति- बृहस्पतेरिति ॥ ततो विभीषणवचनानन्तरं । तत्र राक्षसेषु यत्नेन निशम्य । असह्यतयेति भावः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -163,6 +173,11 @@ thing (as you suggest)."
 
 “Why indeed, O younger paternal uncle (_tāta kaniṣṭha_), is your speech so futile and altogether like that of a terrified man (_bahubhītavac ca_)? Even one not born in this lineage (_asmin kule yo &#x27;pi bhaven na jātaḥ_) would neither speak nor conceive (_naiva vaden na kuryāt_) such a thing!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हे तात ते कनिष्ठवाक्यं । अनर्थकं प्रयोजनशून्यं । अनुष्ठा तुरभावादिति भावः । सुभीतवत् सुभीतिमत् । किंनाम कीदृशं जुगुप्सितमित्यर्थः । नामशब्दः कुत्सनद्योतकः नाम प्राकाश्यसंभाव्यक्रोधोपगमकुत्सने इतिवैजयन्ती । तदेवोपपादयति — अस्मिन्निति । आद्योऽपिशब्दः प्रश्ने । अपि ननु । अस्मिन् कुले पौलस्त्यवंशे । यो जातो न भवेत् । अन्यस्मिन् कुले यो जातः सोपि ईदृशं न वदेत् । न कुर्यात् ईदृग्वचनार्थं नानुतिष्ठेत् । ईदृग्वचनं वक्तृश्रोत्रोरुभयोरपि निन्दनीयं । यद्वा हे तात कनिष्ठ । ते वाक्यं किं नाम । जुगुप्सितमित्यर्थः । जुगुप्सितत्वमेवाह-अस्मिन्निति । कुर्यात् नचिन्तयेत् । अत्र करोतिश्चिन्ताक्रियायां वर्तते मुख्यस्य करणार्थस्यासंभवात् सर्वधात्वर्थेषु करोत्यर्थस्य संभवाच्च ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -214,6 +229,16 @@ strength, heroism, prowess, courage, valor and vital powers" W.w m.
 
 “This Vibhīṣaṇa, our father&#x27;s younger brother (_tāta kaniṣṭha eṣaḥ_), is the sole man in this lineage devoid (_ekaḥ kule &#x27;smin puruṣo vimuktaḥ_) of innate strength (_sattvena_), potency (_vīryeṇa_), martial exertion (_parākrameṇa_), steadfastness (_dhairyeṇa_), valor (_śauryeṇa_), and fiery pride (_tejasā ca_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+२ ॥ तदेवाह—सत्त्वेनेति । सत्त्वं बलम्, वीर्यं पराक्रमणशक्तिः, पराक्रमस्तत्कार्यम्, शौर्यं रणादपराङ्मुखत्वम्, धैर्यं तत्कारणं स्थैर्यम्, तेजः स्मृत्या भयंकरत्वम् । एतैर्गुणैरेको विभीषण एव तातस्य कनिष्ठोऽस्मिन्कुले मुक्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एतद्वाक्यमेतत्स्वभावस्य सदृशमित्याह – सत्त्वेनेति ॥ सत्त्वेन बलेन । वीर्येण प्रभावेन । वीर्यं बले प्रभावे च इत्यमरः । पराक्रमेण उद्योगेन । शौर्योद्योगौ पराक्रमौ इत्यमरः । शौर्येण साहसिक्येन। धैर्येण स्थैर्येण । तेजसा गर्वेण । पराभिभवासहनेनेतियावत् ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -264,6 +289,16 @@ by one very ordinary demon among us. O, coward! Why are you frightening us? "
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “What indeed are those two sons of a mortal king (_mānuṣarājaputrau_)? These two can be slain by even a single ordinary Rākṣasa among us (_asmākam ekena hi rākṣasena suprākṛtenāpi_); why do you seek to frighten us, O coward (_kuto bhīṣayase sma bhīro_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३ ॥ हे भीरो, प्राकृतेनैकेनापि राक्षसेन रणे तौ राजपुत्रौ हि यतो निहन्तुं शक्यौ, अतस्तौ किंनाम गृहीत्वास्मान्कुतो भीषयसे व्यर्थमेव । न तावता बिभीम इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं रावणं प्रत्युक्त्वा विभीषणं निर्भर्त्सयति – किंनामेत्यादिना ॥ राक्षसेति हीनसंबोधनमाग्रहकृत्यं । तौ राजपुत्रौ किं नाम न किंचिदपि । अतिदुर्बलावित्यर्थः । कुत इत्यत्राह – अस्माकमेकेनेति । अस्माकं मध्ये सुप्राकृतेन अतिक्षुद्रेणापि । एकेन राक्षसेन एतौ निहन्तुं शक्यौ हि । अतः भीरो कुतोस्मान् भीषयसे स्वयंभीतोऽस्मान् भीषयसे । नास्माकंकिंचिद्भयमितिभावः ॥ ४ ॥
 </details>
 </details>
 
@@ -325,6 +360,11 @@ different quarters."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Was not Śakra [Indra], the king of the gods and lord of the three worlds (_trilokanātho devarājaḥ_), cast down by me upon the surface of the earth (_mayā bhūmitale niviṣṭaḥ_)? And at that time all the hosts of the gods in their entirety, stricken with terror (_bhayārpitāḥ_), fled to the quarters of the sky (_diśaḥ prapannāḥ_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भयाभावे पूर्ववृत्तं संवादयति – त्रिलोकेति ॥ नन्वित्यामन्त्रणे । त्रिलोकनाथ इत्यैश्वर्यमुक्तं । देवराजइति सैन्यसामग्री दर्शिता । मया हेतुना । भूमितले निविष्टः स्थितः । निवेशितइत्यर्थ इत्यन्ये ॥ ५ ॥
 </details>
 </details>
 
@@ -395,6 +435,16 @@ celestials."
 
 “That elephant Airāvata, trumpeting loudly (_niḥsvanam unnadan_), was hurled down by me upon the ground (_nipātito bhūmitale mayā tu_); and having forcibly wrenched out his two tusks (_vikṛṣya dantau tu mayā prasahya_), I terrified all the hosts of the gods in their entirety (_vitrāsitā devagaṇāḥ samagrāḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+४ ॥ तदे-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उन्नदन् उद्धृष्यन् । विकृष्य उत्पाट्य । ताभ्यां सर्वे देवगणाः वित्रासिताः हेतुभेदेन देवानां भयान्तरमत्रोक्तमिति न पुनरुक्तिः ॥ ६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -455,6 +505,16 @@ princes who are ordinary human beings?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “How then am I—who am of great valor (_suvīryaḥ_), the crusher of the pride even of the gods (_surāṇām api darpahantā_) and the causer of grief even to the foremost Daityas (_daityottamānām api śokakartā_)—not capable of subduing these two ordinary mortal sons of a king (_manuṣyayoḥ prākṛtayoḥ narendrātmajayoḥ_)?”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+६ ॥ कथं न शक्तः । निग्रह इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्ववृत्तप्रदर्शनफलमाह -सोहमिति ॥ मनुष्ययोरिति देवासुरव्यावृत्तिः । प्राकृतयोरिति इन्द्रव्यावृत्तिः । नरेन्द्रात्मजयोरिति बाल्योक्तिः । कथं न शक्तोस्मि अतः कुतो भीषयसे इति पूर्वेणान्वयः ॥ ७ ॥
 </details>
 </details>
 
@@ -522,6 +582,11 @@ bearers of weapons spoke then the following highly meaningful words:
 
 Then, hearing that speech of that unassailable one of mighty energy who resembled Indra (_indrakalpasya durāsadasya mahaujasaḥ_), Vibhīṣaṇa, the foremost of weapon-bearers (_śastrabhṛtāṃ variṣṭhaḥ_), spoke a word of great import (_mahārthaṃ vacanam_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इन्द्रकल्पस्येत्यादिविशेषणत्रयेण पूर्वोक्तस्य यथार्थत्वमुक्तं । शस्त्रभृतां वरिष्ठ इत्यनेनाभीरुत्वमुक्तं । महार्थमित्यनेन वक्ष्यमाणार्थस्येन्द्रजिता दुर्ज्ञेयत्वमुक्तम् ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -583,6 +648,16 @@ self-destruction."
 
 “O dear son (_tāta_), you have no settled discernment in counsel (_na mantre tava niścayo &#x27;sti_); you are still a child of unripe intellect (_bālas tvam adyāpy avipakvabuddhiḥ_). Therefore, to your own destruction (_ātmavināśanāya_), much meaningless talk has been babbled by you as well (_vaco &#x27;rthahīnaṃ bahu vipralaptam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+८ ॥ हे तात पुत्र, तव मन्त्रे निश्चयो नास्ति कृत्याकृत्यविचारनिश्चयसामर्थ्यं नास्ति, यतस्त्वमद्याप्यविपक्वबुद्धिरप्राप्तज्ञानपरिपाकचित्तो बाल एव । तस्मात्त्वयार्थहीनमनुपादेयमात्मविनाशनाय बहु विप्रलप्तमेकेनापि हन्तुं शक्य इति वृथा प्रलपितम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न तातेति अनेन निकृष्टवयस्त्वमुक्तं । बालत्वेपि कस्यचित्सुमतिः संभवति सापि नास्तीत्याह–अद्यापीति । अविपकबुद्धिः अपरिणत- बुद्धिः । निश्चयाभावं दर्शयति-तस्मादिति । विप्रलप्तं विप्रलपितम् ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -643,6 +718,16 @@ blindly agreeing with him."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Under the title of Rāvaṇa&#x27;s son (_putrapravādena tu rāvaṇasya_), O Indrajit, you are an enemy with the face of a friend (_mitramukho &#x27;si śatruḥ_), since upon hearing of such destruction for him from Rāghava (_rāghavato vināśam_), out of delusion you endorse it (_mohād anumanyase tvam_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+९ ॥ हे इन्द्रजित्, पुत्रप्रवादेन पुत्रशब्देनोपलक्षितस्त्वं मित्रमुखो मित्रवदवभासमानो वस्तुतः शत्रुरेवासि । तदेवाह-यस्य रावणस्य राघवत् ईदृशं विनाशं निशम्यापि मोहात्तमनुमन्यसे न वारयसि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं स्वाज्ञानस्य स्वविनाश एव फलं किंतु पितृविनाशोपीत्याह – पुत्रेति ॥ हे इन्द्रजित् त्वं पुत्रप्रवादेन पुत्रप्रसिद्ध्या । इत्थंभावे तृतीया । मित्रस्य मुखमिव मुखं यस्य सः तथोक्तः । मित्रवद्भासमान इत्यर्थः । शत्रुरसि । शत्रुत्वमेवोपपादयति — यस्येति । त्वं यस्य रावणस्य ईदृशं पुत्रमित्र विनाशपर्यन्तं । राघवतो रामात् । विनाशं मन्मुखाच्छ्रुत्वा । मोहादनुमन्यसे तस्य रावणस्य त्वं शत्रुरसीत्यर्थः । मोहादित्यनेन मित्रमुखत्वमुपपादितं । अनुमन्यस इत्यनेन शत्रुत्वम् ॥ १० ॥
 </details>
 </details>
 
@@ -717,6 +802,16 @@ a reckless boy here today and ushered you foolishly in the proximity of counselo
 
 “You yourself deserve death (_tvam eva vadhyaḥ_), being utterly perverse in mind (_sudurmatiś ca_), and he too deserves death who brought you here and today admitted a headstrong, rash boy (_bālaṃ dṛḍhaṃ sāhasikaṃ ca_) into the presence of councillors (_mantrakṛtāṃ samīpam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१० ॥ तस्मात्त्वमेव वध्यः पुत्रोऽपि सन् । यश्च वृद्धानां मन्त्रकृतां समीपं प्रावेशयद्यश्चानयदागमनार्थं प्रेरितवान्सोऽपि वध्यः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमनुमोदनस्य दण्डमाह – त्वमेवेति ॥ त्वमेव वध्यः दण्ड्यः किमित्यर्थः । किंतु यस्त्वां इह सभायां । आनयत् प्रावेशयच्च । स एव वध्यः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -782,6 +877,16 @@ an immature boy".
 
 “Deluded (_mūḍhaḥ_), immature (_apragalbhaḥ_), devoid of discipline (_avinayopapannaḥ_), harsh by nature (_tīkṣṇasvabhāvaḥ_), of scant wit (_alpamatiḥ_), evil-minded (_durātmā_), foolish (_mūrkhaḥ_), and supremely perverse in judgment (_atyantasudurmatiś ca_)—you speak thus, O Indrajit, out of childishness (_bālatayā bravīṣi_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+११ ॥ मूढः कृत्याकृत्यविवेकहीनः, अतएवाप्रगल्भो मतिप्रागल्भ्यहीनः । अविनयेनोपपन्नो युक्तः । अल्पमतिर्दीर्घदर्शनानर्हबुद्धिः । दुरात्मा कामादिदुष्टान्तःकरणः । मूर्खः साहसप्रवृत्तिपर उक्तरीत्यात्यन्तसुदुर्मतिश्च ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुदुर्मतिश्चेति चशब्ददर्शितान् दोषानाह—मूढः इति ॥ मूढः कृत्याकृत्यविवेकशून्यः । प्रगल्भः धृष्टः । पण्डितंमन्य इति यावत् । अविनयोपपन्नः अशिक्षित इत्यर्थः । तीक्ष्णस्वभावः क्रूरप्रकृतिः। दुरात्मा दुष्टान्तःकरणः । मूर्खः अविमृश्यकारी । अत्यन्तसुदुर्मतिः । ग्रहस्तो दुर्मतिः महापार्श्वादिः सुदुर्मतिः त्वमत्यन्तसुदुर्मतिरित्यर्थः । त्वमेवंभूतोसि अतस्त्वं बालतया ब्रवीषि इति संबन्धः ॥ १२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -834,6 +939,16 @@ God of Death and are equal to the Yama's staff?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Who could endure in battle (_ko saheta yudhi_) the blazing arrows (_arciṣmataḥ bāṇān_) loosed face-to-face by Rāghava (_samakṣamuktān rāghaveṇa_), which shine like the rod of Brahmā (_brahmadaṇḍapratimaprakāśān_), resemble Death in form (_kālanikāśarūpān_), and equal the mace of Yama (_yamadaṇḍakalpān_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१२ ॥ ब्रह्मदण्डेन चतुर्मुखकरगृहीतेन प्रतिमा अमोघानर्गलसंहारशक्त्या समानास्तत्समप्रकाशाश्च तान् । तस्यैव विवरणमर्चिष्मत इति । कालनिकाशरूपान्कालमृत्युरूपान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दुर्मतित्वे हेतुमाह – क इति ॥ ब्रह्मदण्डप्रतिमप्रकाशान् ब्रह्मदण्डसदृशप्रभान् । ब्रह्मदण्डो नाम युगान्तसमुत्थितोग्निवर्णो धूमकेतुरित्येके ब्रह्मशाप इत्यन्ये । अर्चिष्मतः ज्वालावतः । अर्चिर्हेतिः शिखा स्त्रियां इत्यमरः । कालनिकाशरूपान् अन्तकसदृशरूपान् । समक्षमुक्तान् समीपे मुक्तान् ॥ १३ ॥
 </details>
 </details>
 
@@ -910,6 +1025,18 @@ bright colored gems and the god-like Sita to Rama, let us live here, free from a
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Having offered wealth, precious valuables (_ratnāni_), fine ornaments, celestial garments, variegated gems (_maṇīṃś ca citrān_), and Queen Sītā to Rāma (_sītāṃ ca rāmāya nivedya devīm_), let us dwell here free from grief (_vasema rājann iha vītaśokāḥ_), O king!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१३ ॥ रत्नानि श्रेष्ठवस्तूनि । निवेद्य समर्प्य ।
+
+१४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे पञ्चदशः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कृतस्याकृत्यस्य प्रायश्चित्तं राजानं प्रत्याह- धनानीति ॥ रत्नानि श्रेष्ठवस्तूनि । रत्नं स्वजातिश्रेष्ठेपि इत्यमरः । धनानि द्रव्याणि ॥ १४ ॥
 </details>
 </details>
 

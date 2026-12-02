@@ -50,6 +50,16 @@ Humbly addressing Agastya with joined palms, Rāma declares that neither Vālī 
 
 Then Rāma asked the sage whose hermitage lay in the southern quarter (_dakṣiṇāśāśramaṃ munim_); with joined palms and endowed with humility (_prāñjalir vinayopetaḥ_), he spoke these meaningful words (_idam āha vaco ’rthavat_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३१ ॥ वासवापत्यं वासविः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अपृच्छतेत्यस्य विवरणं इदंवचनमिति ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -81,6 +91,18 @@ Then Rāma asked the sage whose hermitage lay in the southern quarter (_dakṣi�
 
 “Matchless indeed was this strength of Vālī and of Rāvaṇa (_atulaṃ balam etad vai vālino rāvaṇasya ca_); yet neither of those two is equal to Hanūmān (_na tv etābhyāṃ hanumatā samam_)—such is my conviction (_iti matir mama_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३७ ॥ अश्रान्तवदश्रान्तः सन् । मां पर्वतसमानभारम् ।
+
+३९ ॥ तुभ्यं तव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एताभ्यामिति । एतयोरित्यर्थः । षष्ठ्यर्थे बहुलं छन्दसीति वक्तव्यं । इति षष्ठ्यर्थे चतुर्थी ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -111,6 +133,18 @@ Then Rāma asked the sage whose hermitage lay in the southern quarter (_dakṣi�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Valor, promptness, bodily strength, steadfastness (_śauryaṃ dākṣyaṃ balaṃ dhairyam_), keen discernment, and mastery of statecraft (_prājñatā nayasādhanam_), as well as prowess and spiritual potency (_vikramaś ca prabhāvaś ca_), have all made their abode in Hanūmān (_hanūmati kṛtālayāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हतवानिति प्रश्ने उत्तरमाह-अपृच्छतेति दक्षिणाशा दक्षिणदिक् । अपृच्छतेत्यस्य विवरणमिदमाहेति ।
+
+२ ॥ न केवलं बलमेवाधिकं किं त्वन्यदपीत्याह-शौर्यमिति । दाक्ष्यं क्षिप्रकारित्वं बलं शारीरम् । धैर्यं केनाप्यप्रकम्प्यता । प्राज्ञता शीघ्रं कार्याकार्यनिर्णैतृता । नयसाधनं राजनीतिकृत्यसंपादनम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नयसाधनं नीतिकृत्यसंपादनम् ॥ ३-७ ॥
 </details>
 </details>
 
@@ -145,6 +179,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Having seen the vānara host despondent upon beholding the ocean (_dṛṣṭvaiva sāgaraṃ vīkṣya sīdantīṃ kapivāhinīm_), that mighty-armed hero comforted them (_samāśvāsya mahābāhuḥ_) and leaped across a hundred _yojanas_ (_yojanānāṃ śataṃ plutaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३ ॥ तानेव गुणानाह-दृष्ट्वैवेति । सागरं वीक्ष्य सीदन्तीं कपिवाहिनीं दृष्ट्वा तां समाश्वास्य योजनानां शतं प्लुतः ।
 </details>
 </details>
 
@@ -247,6 +286,11 @@ Extolling Hanūmān’s burning of Laṅkā as unmatched by Kāla, Indra, Viṣ�
 
 “Again, released from bondage (_bhūyo bandhād vimuktena_) after addressing the ten-headed king (_bhāṣayitvā daśānanam_), by him was Laṅkā reduced to ashes (_laṅkā bhasmīkṛtā yena_), like the earth consumed by fire (_pāvakeneva medinī_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+६ ॥ बन्धाद्ब्रह्मास्त्रबन्धात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -281,6 +325,16 @@ _________________
 
 “Neither of Kāla, nor of Śakra, nor of Viṣṇu, nor of the lord of wealth [Kubera] (_na kālasya na śakrasya na viṣṇor vittapasya ca_) are such deeds heard of in battle (_karmāṇi tāni śrūyante_) as those of Hanūmān (_yāni yuddhe hanūmataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+७ ॥ यानि कर्माणि हनूमतो दृष्टानि तानि कालस्य यमस्येन्द्रायेश्च न श्रूयन्ते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कालस्य यमस्य ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -311,6 +365,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Through the valor of his arms (_etasya bāhuvīryeṇa_), Laṅkā, Sītā, and Lakṣmaṇa were gained by me (_prāptā mayā_), and likewise victory, my kingdom, friends, and kinsmen (_jayaś caiva rājyaṃ mitrāṇi bāndhavāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+८ ॥ लङ्का प्राप्ता । विभीषणाय देयत्वेन प्रतिज्ञातेत्यर्थः । लक्ष्मणप्राप्तिरौषधपर्वतानयनेन ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लङ्का प्राप्ता विभीषणाय देयत्वेन प्राप्तेत्यर्थः । लक्ष्मणः प्राप्त इति । ओषध्यानयनेनेति शेषः ॥ ९ ॥
 </details>
 </details>
 
@@ -343,6 +407,11 @@ _________________
 
 “Had Hanūmān, the companion of the vānara king (_vānarādhipateḥ sakhā_), not stood by me (_hanūmān yadi me naḥ syāt_), who would have been capable of learning even tidings of Jānakī (_pravṛttim api ko vettuṃ jānakyāḥ śaktimān bhavet_)?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हनूमान्यदि नो न स्यात् सहायत्वेनेति शेषः ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -374,6 +443,16 @@ _________________
 
 “Why then, when enmity arose long ago (_tadā vaire samutpanne_), out of desire to please Sugrīva (_sugrīva-priya-kāmyayā_), was Vālī not burned to ashes by this very hero (_kimarthaṃ vāly anenaiva ... na dagdhaḥ_), like dry creepers (_vīrudho yathā_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१० ॥ वीरुध इत्यकारान्तो वृक्षवाची । ऽकिमर्थं वालिघातेनऽ इति पाठे सुग्रीवप्रियकाम्यया वालिघाते किमर्थं न प्रवृत्त इत्यर्थः । पदच्छेदशेषपूरणाभ्यां गूढत्वात्तस्यैव विवरणम्-तदा वैर इत्यादि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वीरुध इत्यकारान्तो वृक्षवाची ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -404,6 +483,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Surely, I think, Hanūmān did not know his own strength (_na hi veditavān manye hanūmān ātmano balam_), seeing that he watched the vānara king, dearer than life itself (_jīviteṣṭaṃ ... vānarādhipam_), suffering affliction (_kliśyantam_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+११ ॥ वाल्यहनने हेतुं स्वयमेव राम ऊहति-नहीति । जीवितेष्टं जीवितादपि प्रियम् ।
 </details>
 </details>
 
@@ -443,6 +527,16 @@ Asked by Rāma for the full truth, Agastya replies right before Hanūmān: unmat
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Relate all this to me in full and as it truly is (_vistareṇa yathātattvam_), O blessed sage worshipped by the immortals (_bhagavan ... amarapūjita_), concerning high-minded Hanūmān (_hanūmati mahāmatau_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१२ ॥ हनूमति तद्विषये पृष्टमेतत्सर्वं कथयेत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बाल्यवधहेतुं स्वयं रामः ऊहति – न हीत्यादि ॥ १२ ॥
 </details>
 </details>
 
@@ -506,6 +600,18 @@ Hearing those well-reasoned words of Rāghava (_rāghavasya vacaḥ śrutvā het
 
 “True indeed is this which you declare concerning Hanūmān (_satyam etad ... yad bravīṣi hanūmataḥ_), O foremost of the Raghus: no other exists equal to him in strength, nor in speed, nor in intellect (_na bale vidyate tulyo na gatau na matau paraḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१४ ॥ यद्ब्रवीषीति । आत्मनो बलं न जानातीत्येतन्न बल इति च ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हनूमत्येतदिति हनूमद्विषये पृष्टमित्यर्थः ॥ १३-१४ ॥
+
+यद्रवीषि हे रघुश्रेष्ठ तदेतत्सत्यं । स आत्मनो बलं न हि वेदेत्यर्थः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -536,6 +642,11 @@ Hearing those well-reasoned words of Rāghava (_rāghavasya vacaḥ śrutvā het
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Long ago, however, a curse was laid upon him by sages of unerring speech (_amoghaśāpaiḥ śāpas tu datto ’sya munibhiḥ purā_), whereby, though mighty, that crusher of foes (_balī sann arimardanaḥ_) does not know his own strength (_na vettā hi balam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१५ ॥ तदेवाह-अमोघेति ।
 </details>
 </details>
 
@@ -568,6 +679,16 @@ Hearing those well-reasoned words of Rāghava (_rāghavasya vacaḥ śrutvā het
 
 “Even in childhood, the deed performed by this hero, O mighty Rāma (_bālye ’py etena yat karma kṛtaṃ rāma mahābala_), cannot be described (_tan na varṇayituṃ śakyam_)—thus does he abide in childlike simplicity (_iti bālatayā ’’syate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१६ ॥ बाल्यतया बाल्यभावेन । अज्ञानतेवेत्यर्थः । अनेनास्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बालतया आस्यत इति । बालतया बालभावेन । अजानतैवेत्यर्थः ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -598,6 +719,16 @@ Hearing those well-reasoned words of Rāghava (_rāghavasya vacaḥ śrutvā het
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Or if indeed it is your intention to hear of it (_yadi vā ’sti tv abhiprāyas tac chrotuṃ tava_), O Rāghava, compose your mind, O Rāma (_samādhāya matiṃ rāma_), and listen attentively—I shall relate it (_niśāmaya vadāmy aham_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१७ ॥ निशामय शृणु ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निशामय शृणु ॥ १८ ॥
 </details>
 </details>
 
@@ -641,6 +772,16 @@ _________________
 
 “There is a mountain named Sumeru, made golden by a boon of the Sun (_sūryadatta-varasvarṇaḥ sumerur nāma parvataḥ_), where this hero’s father, Kesarī by name, rules his kingdom (_yatra rājyaṃ praśāsty asya kesarī nāma vai pitā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१८ ॥ सूर्यदत्तवरेण स्वर्णः स्वर्णरूपः सुमेरुः सावर्णमेरुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सूर्यदत्तवरस्वर्णः सूर्यदत्तवरेण स्वर्णरूपः । सुमेरुः सुवर्णमेरुः ॥ १९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -671,6 +812,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “He had a renowned wife named Añjanā (_tasya bhāryā babhūvaiṣā hy añjaneti pariśrutā_), and upon her indeed the Wind-god Vāyu begot this supreme son (_janayāmāsa tasyāṃ vai vāyur ātmajam uttamam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१९ ॥ परिश्रुता प्रसिद्धा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परिश्रुता प्रसिद्धा ॥ २० ॥
 </details>
 </details>
 
@@ -706,6 +857,16 @@ _________________
 
 “Having given birth to this child glowing like the awn of ripening rice (_śāliśūka-nibhābhāsaṃ prāsūtāmuṃ tadā ’ñjanā_), Añjanā, roaming the deep forest (_gahanecarā_), went forth desiring to gather fruits (_phalāny āhartukāmā vai niṣkrāntā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+२० ॥ शालिशूकनिभाभासं शाल्यग्रसमानवर्णम् । प्रासूत प्रसूतवती
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शालिशूकसमाभासं शाल्यग्रवत्पिङ्गलाभासं । काञ्चनाद्रिकमनीयविग्रहमित्युक्तेः । प्रासूत प्रसूतवती ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -736,6 +897,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Sorely afflicted by separation from his mother and by hunger (_mātur viyogāc ca kṣudhayā ca bhṛśārditaḥ_), this infant cried aloud exceedingly (_ruroda śiśur atyartham_), like the infant [Skanda] in the reed-thicket (_śiśuḥ śaravaṇe yathā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शरवणे शिशुः स्कन्दः ॥ २२-२९ ॥
 </details>
 </details>
 
@@ -837,6 +1003,11 @@ Gods, Dānavas, and Yakṣas marvel at the infant Hanūmān outpacing Wind, Garu
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “As this Hanūmān soared through the sky in his very infancy (_etasmin plavamāne tu śiśubhāve hanūmati_), exceeding great astonishment arose among the gods, Dānavas, and Yakṣas (_devadānava-yakṣāṇāṃ vismayaḥ sumahān abhūt_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शिशुभावे बाल्यावस्थायां हनूमति प्लवमाने सति ।
 </details>
 </details>
 
@@ -996,6 +1167,16 @@ _________________
 
 “‘This is a mere child, without discernment (_śiśur eṣa tv adoṣajñaḥ_), and moreover a great mission rests upon him (_kāryaṃ cātra samāyattam_)’—reflecting thus (_iti matvā_), the Maker of Day did not burn him (_ity evaṃ na dadāha saḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दोषज्ञो विद्वान्स न भवतीत्यदोषज्ञः । तत्र हेतुः—शिशुरिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दोषज्ञः विद्वान स न भवतीत्यदोषज्ञः । दोषज्ञौ वैद्यविद्वांसौ इत्यमरः ॥ ३०-३१ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1066,6 +1247,16 @@ On that very eclipse day Rāhu comes to seize the Sun, flees in terror when brus
 
 “Brushed aside by this child atop the Sun’s chariot, O Rāma (_anena sa parāmṛṣṭo rāma sūryarathopari_), Rāhu—that crusher of moon and sun (_rāhuś candrārkamardanaḥ_)—fled thence in terror (_apakrāntas tatas trastaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सूर्यरथोपरि तदुपरितनप्रदेशे । अनेन हनुमता परामृष्टः स्पृष्टो राहुस्ततो मण्डलात्त्रस्तः सन्नपक्रान्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स राहुः । परामृष्टः स्पृष्टः ॥ ३२-३९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1130,6 +1321,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Having bestowed the moon and sun upon me as the banisher of my hunger, O Vāsava (_bubhukṣāpanayaṃ dattvā candrārkau mama vāsava_), what is this—that you have now given them to another (_kim idaṃ tat tvayā dattam anyasya_), O slayer of Bala and Vṛtra (_balavṛtrahan_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हे वासव, चन्द्रार्कौ मम यथाकालं बुभुक्षापनयं बुभुक्षापनीयतेऽनेनेनेति व्युत्पत्त्यान्नं दत्त्वा तदन्नम् ।
 </details>
 </details>
 
@@ -1393,6 +1589,11 @@ Shifting into stately twelve-syllable _Vaṃśastha_, Agastya describes Brahmā�
 
 “Hearing those words of Rāhu (_sa rāhor vacanaṃ śrutvā_), Vāsava, seized with agitation (_vāsavaḥ sambhramānvitaḥ_), sprang up leaving his throne (_utpapātāsanaṃ hitvā_), bearing his golden garland (_codvahan kāñcanīṃ srajam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राजानमैरावतम् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1443,6 +1644,13 @@ _________________
 
 **38:** “Indra, having mounted that royal elephant (_indraḥ karīndram āruhya_) and placed Rāhu in the van (_rāhuṃ kṛtvā puraḥsaram_), marched forth to where the Sun stood together with this Hanūmān (_prāyād yatrābhavat sūryaḥ sahānena hanūmatā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शृङ्गारधारिणं नानाश्शृङ्गारधारिणम् । स्वर्णघण्टाशब्दरूपाट्टहासवन्तम् ।
+
+करीन्द्रमैरावतम् । अनेन हनुमता सह यत्र देशे सूर्यस्तं प्रायात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1473,6 +1681,18 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Then Rāhu, leaving Vāsava behind, darted ahead in extreme haste (_athātirabhasenāgād rāhur utsṛjya vāsavam_); and he was spotted by this boy as he charged onward like a mountain peak (_anena ca sa vai dṛṣṭaḥ pradhāvañ chailakūṭavat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतिरभसेनातिवेगेनागात् । वासवादपि पूर्वमिति शेषः । अनेन हनूमता । स राहुः ।
+
+एवमवेक्ष्य महाशैलकूटवद्वृहत्तरमवेक्ष्य । मुखशेष इति राहोः स्वरूपकथनम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति महाशैलकूटवत् बृहत्तरफलमवेक्ष्येत्यर्थः ॥ ४० ॥
 </details>
 </details>
 
@@ -1538,6 +1758,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Beholding this monkey abandon the Sun and charge straight at him, O Rāma (_utsṛjyārkam imaṃ rāma pradhāvantaṃ plavaṅgamam_), the one who remains a head alone (_mukhaśeṣaḥ_) wheeled about and turned his face in flight (_parāvṛttya ... parāṅmukhaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मुखशेष इति राहुस्वरूपकथनम् ॥ ४१-४५ ॥
 </details>
 </details>
 
@@ -1609,6 +1834,11 @@ Hearing Rāhu’s cry, Indra promises to slay his pursuer; when Hanūmān charge
 
 “Hearing beforehand the recognized voice of Rāhu shrieking in distress (_rāhor vikrośamānasya prāg evālakṣitaṃ svaram_), Indra called out (_śrutvendrovāca_): ‘Fear not! I shall slay this fellow (_mā bhaiṣīr aham enaṃ niṣūdaye_)!’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रागेवालक्षितं स्वरं राहुदर्शनात्पूर्वमेवायं राहोः स्वर इति निश्चितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1642,6 +1872,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Then, beholding Airāvata (_airāvataṃ tato dṛṣṭvā_) and thinking, ‘This too is a huge fruit!’ (_mahat tad idam ity api phalaṃ matvā_), the son of the Wind rushed straight at the king of elephants (_hastirājam abhidudrāva mārutiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इदमपि महत्फलमिति मत्वा । हस्ति-
 </details>
 </details>
 
@@ -1705,6 +1940,17 @@ _________________
 
 “Yet the lord of Śacī, not overly angered at him charging thus (_evam ādhāvamānaṃ tu nātikruddhaḥ śacīpatiḥ_), struck him with his thunderbolt released from the tip of his hand (_hastāntād atimuktena kuliśenābhyatāḍayat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+२१ ॥ शरवणे शिशुः । कुमारस्वामीत्यर्थः ।  
+हस्तान्ताद्धस्ताग्रात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हस्तान्तात् हस्ताग्रात् । हस्तान्त इति समीप इत्यर्थः ॥ ४६-४८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1735,6 +1981,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Struck by Indra’s thunderbolt, this child fell upon a mountain (_tato girau papātaiṣa indravajrābhitāḍitaḥ_); and as he fell, his left jaw was broken (_patamānasya caitasya vāmo hanur abhajyata_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वामा हनुः । हनुशब्दः स्त्रियाम् । ऽतत्परा हनुःऽ इति कोशात् ।
 </details>
 </details>
 
@@ -1805,6 +2056,18 @@ Withdrawing his cosmic flow and carrying his wounded child into a cave, Vāyu bl
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Gathering back his circulation (_pracāraṃ sa tu saṅgṛhya_), that sovereign Wind-god who abides within all creatures (_prajāsv antargataḥ prabhuḥ mārutaḥ_) took up his infant son and entered a mountain cave (_guhāṃ praviṣṭaḥ svasutaṃ śiśum ādāya_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रचारं देहिमात्रहितभूतं स्वप्रचारं संगृह्य संक्षिप्य । अन्तर्गतः सर्वदेहान्तरगतः । प्रभुः सर्वजगत्प्रवृत्तिनिवृत्तिकर्ता ।
+
+रुरोध निरुद्धस्वगतिप्रचारमकरोत् । एवंविधार्थस्य देवशक्त्यत्वे दृष्टान्तः-यथेति । वासवो यथा वर्षाण्यावृत्य रुन्धे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रचारं स्वीयं देहियात्राहेतुभूतं । गृह्य संक्षिप्य । अन्तर्गतः सर्वदेहान्तर्गतः ॥ ४९ ॥
 </details>
 </details>
 
@@ -1902,6 +2165,11 @@ _________________
 
 “Bereft of Vedic recitation and _vaṣaṭ_ oblations (_niḥsvādhyāya-vaṣaṭkāram_), devoid of action and stripped of righteousness (_niṣkriyaṃ dharmavarjitam_), the triple world, through Vāyu’s wrath, became as though plunged in hell (_trailokyaṃ nirayastham ivābhavat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वाध्यायो वेदाध्ययनम् । वषट्कारो यागः । निष्क्रयं संसारशून्यम् । निरयस्थमिव । अतिशयितदुःखदित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1980,6 +2248,18 @@ When the gods ask why Vāyu, appointed guardian of their lives, now confines the
 
 **55:** “‘By you was this Wind appointed the guardian of our lifespan (_tvayā datto ’yam asmākam āyuṣaḥ pavanaḥ patiḥ_); being the lord of our vital breath (_so ’smān prāṇeśvaro bhūtvā_), why indeed today, O best of beings (_kasmād eṣo ’dya sattama_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महोदरेति । महोदररोगग्रस्तोदरवदुदरं येषां ते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रुरोधेति । निरुद्धस्वगतिप्रचारमकरोत् । एवंविधार्थस्य देवानां शक्यत्वे दृष्टान्तः यथा वर्षाणीति ॥ ५०-५३ ॥
+
+महोदरनिभोदराः आयुःस्तम्भान्महोदरव्याधिग्रस्तोदरवदुदरं येषांते तथा ॥ ५४-५६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2042,6 +2322,11 @@ When the gods ask why Vāyu, appointed guardian of their lives, now confines the
 
 “Hearing this plea of the creatures (_etat prajānāṃ śrutvā tu_), the Lord of Creatures, Prajāpati (_prajānāthaḥ prajāpatiḥ_), declared, ‘It is for a cause!’ (_kāraṇād iti coktvāsau_), and spoke again to the creatures (_prajāḥ punar abhāṣata_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कारणादिति चोक्त्वा किंचित्कारणमत्रास्तीत्युक्त्वा ॥ ५७-६२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2072,6 +2357,11 @@ When the gods ask why Vāyu, appointed guardian of their lives, now confines the
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Hear, O creatures, the entire cause for which Vāyu grew wrathful and obstructed all (_yasmiṃś ca kāraṇe vāyuś cukrodha ca rurodha ca ... śṛṇudhvaṃ tat sarvam_)—a matter fitting for you to hear (_śrotavyaṃ cātmanaḥ kṣamam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कारणादित्युक्त्वा किंचित्कारणमत्रास्तीत्युक्त्वा यस्मिन्कारणे वायुश्चुक्रोध तत्कारणं पुनरभाषत ।
 </details>
 </details>
 
@@ -2134,6 +2424,11 @@ When the gods ask why Vāyu, appointed guardian of their lives, now confines the
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Bodiless, the Wind moves within all bodies, preserving them (_aśarīraḥ śarīreṣu vāyuś carati pālayan_); indeed, without the Wind, a body becomes the equal of lifeless timber (_śarīraṃ hi vinā vāyuṃ samatāṃ yāti dārubhiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दारुभिः समतां याति । क्षणमपि न चलतीत्यर्थः ।
 </details>
 </details>
 
@@ -2242,6 +2537,18 @@ _________________
 
 “‘Therefore let us go where the Wind-god abides, who now brings us torment (_tad yāmas tatra yatrāste māruto rukprado hi naḥ_); let us not go to ruin without propitiating him, O sons of Aditi (_mā vināśaṃ gamiṣyāma aprasādyāditeḥ sutāḥ_)!’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रुक्प्रदः शूलादिरोगप्रदः । गमिष्याम अप्रसाद्येत्यसंधिरार्षः ।
+
+आस्यत्यास्ते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रुक्प्रदः शलरोगप्रदः । गमिष्याम अप्रसाद्येति संधिरार्षः ॥ ६३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2276,6 +2583,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Then Prajāpati, accompanied by all creatures, along with gods, Gandharvas, serpents, and Guhyakas (_prajābhiḥ sahitaḥ prajāpatiḥ sadevagandharva-bhujaṅga-guhyakaiḥ_), went to the place where the Wind-god sat holding his son struck down by the king of gods (_jagāma tatrāsyati yatra mārutaḥ sutaṃ surendrābhihataṃ pragṛhya saḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्रास्यतीति । यत्र अस्यति तिष्ठतीति यावत् ॥ ६४ ॥
 </details>
 </details>
 
@@ -2327,6 +2639,19 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Then, beholding that child of the ever-moving Wind (_sutaṃ tadotsaṅgagataṃ sadāgateḥ_) resting on his lap, radiant as the sun, fire, and gold (_arkavaiśvānara-kāñcanaprabham_), four-faced Brahmā, together with gods, Gandharvas, sages, Yakṣas, and rākṣasas, felt deep compassion (_caturmukho vīkṣya kṛpām athākarot_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सदागतेर्वायोः । गन्धर्वऋषियक्षेति गुरुलघुभेद आर्षः ।
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये उत्तरकाण्डे पञ्चत्रिंशः सर्गः ।  
+इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे पञ्चत्रिंशः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सदागतेर्वायोः । गन्धर्वर्षियक्षेति गुरुलघुभेद आर्षः ॥ ६५ ॥
 </details>
 </details>
 

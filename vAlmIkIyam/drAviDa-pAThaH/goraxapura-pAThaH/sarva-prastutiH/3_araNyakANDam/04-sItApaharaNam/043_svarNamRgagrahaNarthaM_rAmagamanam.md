@@ -45,6 +45,18 @@ Gathering blossoms, Sītā beholds the golden-and-silver-flanked deer and eagerl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+She stooped, her hands with flowers to fill, 
+But gazed upon the marvel still:
+
+Gazed on its back and sparkling side 
+Where silver hues with golden vied.
+
+Joyous was she of faultless mould, 
+With glossy skin like polished gold.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सा तं सम्प्रेक्ष्य सुश्रोणी कुसुमानि विचिन्वती ।  
@@ -100,6 +112,42 @@ and even that of Lakshmana who is presently weaponed. [3-43-1, 2]
 
 **2:** And thrilled with joy (_prahṛṣṭā_), she of flawless limbs (_anavadyāṅgī_) and the complexion of burnished gold (_mṛṣṭa-hāṭaka-varṇinī_) called out (_cakranda_) to her husband and also to Lakṣmaṇa bearing his weapons (_sāyudham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मृष्टहाटकं शुद्धं हेम तत्सदृशवर्णा । चक्रन्द । आह्वाने क्रदिः । चक्रन्देति रोदनार्थेन भाव्यशुभमिति सूचितं कविना ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रहृष्टेति । मृष्टहाटकवर्णिनी मृष्टं परिशुद्धं हाटकं हेम तस्य वर्णोऽस्तीति तथा ॥ २-४ ॥ मृगयां चरन्तः मृगयार्थं पर्यटन्तः । उपाधिना मृगरूपोपाधिना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सीतायास्त्वेकनाथायाः पूरयिष्यन् मनोरथम् । मायागृगं यो ऽनुययौ श्रीरामं  
+तमुपास्महे ॥ सा तमित्यादि । हैमराजतवर्णाभ्यामित्यनेन द्वयोः  
+पार्श्वयोर्वर्णभेद उच्यते । मष्टं शुद्धं हाटकं सुवर्णं तस्य वर्णो ऽस्या  
+अस्तीति तथा । "स्वर्णं सुवर्णं कनकं हिरण्यं हेम हाटकम्" इत्यमरः ।  
+अभिचक्रन्द उच्चैराह्वयत् "क्रदि आह्वाने रोदने च" इति धातुः ।  
+सायुधमित्यनेनायुधेन सहागन्तव्यमित्याहूतवतीति गम्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+॥ १ ॥
+
+प्रहृष्टेति । मृष्टहाटकवर्णिनी मृष्टं परिशुद्धं हाटकं हेम तस्य वर्णो ऽस्तीति तथा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मृगावलोकनानन्तरकालिकं सीतावृत्तान्तमाह--सेत्यादिभिः । कुसुमानि विचिन्वती  
+सुश्रोणी मृष्टहाटकवर्णिनी प्रतप्तसुवर्णसदृशवर्णविशिष्टा अनव़द्याङ्गी  
+दोषसंसर्गरहिताङ्गविशिष्टा सा सीता हेमराजतवर्णाभ्यां  
+सुवर्णरजतसदृशवर्णविशिष्टाभ्यां पार्श्वाभ्याम् उपशोभितं मृगं संप्रेक्ष्य  
+प्रहृष्टा सती भर्तारं लक्ष्मणं च चक्रन्द आजुहाव । श्लोकद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -109,6 +157,20 @@ and even that of Lakshmana who is presently weaponed. [3-43-1, 2]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And loudly to her husband cried 
+And bow-armed Lakshman by his side:
+
+Again, again she called in glee: 
+'O come this glorious creature see;
+
+Quick, quick, my lord, this deer to view. And bring thy brother Lakshman too.'
+
+As through the wood her clear tones rang, 
+Swift to her side the brothers sprang.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -153,6 +215,11 @@ called and oftentimes saw the deer fondly. [3-43-3]
 
 Calling and calling out again (_āhūyāhūya ca punaḥ_), she gazed intently upon that deer: “Come, come quickly (_āgacchāgaccha śīghraṃ vai_), O noble lord (_āryaputra_), together with your younger brother (_sahānuja_)!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आहूयेति । आगच्छागच्छेत्याहूय तं मृगं पुनरभिवीक्षते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -162,6 +229,30 @@ Calling and calling out again (_āhūyāhūya ca punaḥ_), she gazed intently u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With eager eyes the grove they scanned, 
+And saw the deer before them stand.
+
+But doubt was strong in Lakshman's breast, 
+Who thus his thought and fear expressed:
+
+'Stay, for the wondrous deer we see 
+The fiend Márícha's self may be.
+
+Ere now have kings who sought this place 
+To take their pastime in the chase,
+
+Met from his wicked art defeat, 
+And fallen slain by like deceit.
+
+He wears, well trained in magio guile, 
+The figure of a deer a while,
+
+Bright as the very sun, or place 
+Where dwell the gay Gaudharya race.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -205,6 +296,17 @@ they saw that Golden Deer. [3-43-4]
 
 Summoned by Vaidehī, those two tigers among men (_nara-vyāghrau_), Rāma and Lakṣmaṇa, scanning that region (_vīkṣamāṇau tu taṃ deśam_), then beheld the deer (_dadṛśatur mṛgam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तावाहूतौ । सीतयेति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ताविति । वैदेह्या आहूतौ तं सीताधिष्ठितदेशं वीक्षमाणौ रामलक्ष्मणौ मृगं  
+ददृशतुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -214,6 +316,12 @@ Summoned by Vaidehī, those two tigers among men (_nara-vyāghrau_), Rāma and L
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No deer, O Ráma, e'er was seen 
+Thus decked with gold und jewels' sheen.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -256,6 +364,12 @@ the demon." [3-43-5]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Growing suspicious (_śaṅkamānaḥ_) upon seeing it, Lakṣmaṇa spoke these words: “I deem this deer (_enaṃ mṛgam_) to be none other than that very Rākṣasa Mārīca (_mārīcaṃ rākṣasam_).”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शङ्कमान इति । तं मृगं दृष्ट्वा शङ्कमानो लक्ष्मणः वाक्यमब्रवीत् ।  
+तद्वचनाकारमाह-- एनं मृगं तं प्रसिद्धं मारीचं राक्षसमेवाहं मन्ये
 </details>
 </details>
 
@@ -308,6 +422,22 @@ killed many of them resorting to many disguises, for he is a guise-changer by hi
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “While joyfully ranging the forest on the hunt (_caranto mṛgayāṃ hṛṣṭāḥ_), O Rāma, kings have been slain (_nihatāḥ rājānaḥ_) through wicked deceit (_pāpenopādhinā_) by this shape-shifter (_kāma-rūpiṇā_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मृगयां चरन्तस्तां कुर्वन्तः । उपाधिना मृगरूपच्छलेन ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मृगयां चरन्तः मृगयार्थं पर्यटन्तः । उपाधिना मृगरूपोपाधिना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चरन्त इति । हे राम पापेन पापकर्मनिरतेन कामरूपिणा अनेन राक्षसेन कर्त्रा  
+उपाधिना कपटरूपेण मृगयां चरन्तः राजानः निहताः
 </details>
 </details>
 
@@ -376,6 +506,46 @@ rather than constructing one which is un-manifest.
 
 “This radiant (_bhānumat_) deer-form, O tiger among men (_puruṣa-vyāghra_), resembling a phantom city of the Gandharvas (_gandharva-pura-saṃnibham_), has been conjured as an illusion (_māyā_) by this master of illusion (_asya māyāvidaḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्य मायाविदो माया या श्रुता सा मृगरूपमिदं कृतम् । मायैव मृगरूपेण परिणतेत्यर्थः । भानुमत्प्रकाशयुतं गन्धर्वपुरवदापातरमणीयम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मायां वेत्तीति मायावित् तस्य । मायैव मृगरूपं कृतं मृगाकारेण परिणतम् । भानुमत् प्रकाशवत् । गन्धर्वपुरं नानाविधविस्मयनीयाकारसंस्थानं क्षणभङ्गुरमभ्रं तत्सन्निभम्, तद्वद्विस्मयनीयमित्यर्थः । जगत्यां भूमौ ।  
+मायाविदः अस्य या माया दृश्यते अनया इदं मृगरूपं कृतम् अस्य माया मृगाकारेण परिणतेत्यर्थः । भानुमत प्रकाशसम्पन्नम् । गन्धर्वपुरसन्निभम् गन्धर्वपुरं नाम
+
+सीतायास्त्वेकनाथायाः पूरयिष्यन् मनोरथम् । मायामृगं योऽनुययौ श्रीरामं तमुपास्महे ॥ सा तामित्यादि । हैमराजतवर्णाभ्यामित्यनेन द्रयोः पार्श्वयोर्वर्णभेद उच्यते । मृष्टं शुद्धं हाटकं सुवर्णं तस्य वर्णोऽस्या अस्तीति तथा । "स्वर्णं सुवर्णं कनकं हिरण्यं हेम हाटकम्" इत्यमरः । अभिचक्रन्द उच्चै राह्वयत् "क्रदि आह्वाने रोदने च" इति धातुः । सायुधमित्यनेनायुधेन सहागन्तव्यमित्याहूतवतीति गम्यते ॥ १-४ ॥ मृगयां चरन्तः मृगयार्थं पर्यटन्तो राजानः । अनेन पापेन मृगरूपोपाधिना निमित्तेन हताः ।  
+काकुत्स्थं लक्ष्मणम् ॥ टी—प्रतिवार्य परिहत्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मायां वेत्तीति मयावित् तस्य । मायैव मृगरूपं कृतं मृगाकारेण परिणतम् ।  
+भानुमत् प्रकाशवत् । गन्धर्वपुरं नानाविधविस्मयनीयाकारसंस्थानं  
+क्षणभङ्गुरमभ्रं तत्सन्निभम्, तद्वद्विस्मयनीयमित्यर्थः । जगत्यां भूमौ ॥  
+३।४३।६,७ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मायाविदः अस्य या माया दृश्यते अनया इदं मृगरूपं कृतम् अस्य माया मृगाकारेण परिणतेत्यर्थः । भानुमत् प्रकाशसम्पन्नम् । गन्धर्वपुरसन्निभम् गन्धर्वपुरं नाम रम्यभवनाकारविशेषक्षणभङ्गुरमभ्रम् ॥ ३।४३।६,७ ॥
+
+काकुत्स्थं लक्ष्मणम् ॥ ३।४३।८,९ ॥
+
+सृमरचमरौ कृष्णशुक्लपुच्छौ चामरमृगौ ॥ ३।४३।१०,११ ॥
+
+तेजसा गर्वेण । क्षमया अत्वरया । दीप्त्या शरीरप्रकाशेन एतैरुपलक्षितः पुरः निकटे । अयं मृगो यथा यादृशप्रकारः । अस्य सदृशो मृगः दृष्टपूर्वो न भवतीत्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अस्येति । हे पुरुषव्याघ्र भानुमत् प्रकाशविशिष्टं कृतं निष्पादितं  
+गन्धर्वपुरसंनिभम् इदं मृगरूपं मायाविदः मायानां वेदितुः अस्य मारीचस्य  
+मायैव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -385,6 +555,12 @@ rather than constructing one which is un-manifest.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Tis magic, for the world has ne'er, 
+Lord of the world, shown aught so fair.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -438,6 +614,17 @@ expedient data and it is up to Rama to analyse it. Rama argues on this point lat
 
 “For no such jewel-dappled deer (_mṛgo ratna-vicitraḥ_) exists upon the earth (_jagatyām_), O Rāghava, lord of the earth (_jagatī-nātha_); this is surely an illusion (_māyaiṣā_), there is no doubt!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नास्त्येवम् । उपादनकमृगासंभवात् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु कथं त्वं वेत्सीत्यत आह--मृग इति । हे जगतीनाथ एवंविधो रत्नविचित्रः  
+मृगो जगत्यां नास्ति अतः एषा मायैव संशयो न
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -447,6 +634,18 @@ expedient data and it is up to Rama to analyse it. Rama argues on this point lat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But Sítá of the lovely smile, 
+A captive to the giant's wile,
+
+Turned Lakshman's prudent speech aside 
+And thus with eager words replied:
+
+Mv honoured lord, this deer I see 
+With beauty rare enraptures me.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -491,6 +690,24 @@ by the cozenage, such a Seetha of a toothy smile deterred him and spoke. [3-43-9
 
 Interrupting (_prativārya_) Kākutstha [Lakṣmaṇa] as he spoke thus, the thrilled Sītā of pure smile (_śuci-smitā_), her mind captivated by that deception (_chadmanā hṛta-cetanā_), spoke [to Rāma]:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+काकुत्स्थं लक्ष्मणं प्रतिवार्य नायं राक्षसः, अपि तु चित्रमृगः । नैतद्ग्रहणविघ्नस्त्वया कार्य इत्युक्तेत्यर्थः । छद्मना वञ्चनेन हृतचेतना सेव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+काकुत्स्थं प्रतिवार्य निवर्त्य उवाच, राममिति शेषः । तत्र हेतुश्चर्मणेति  
+। हृतचेतना हृतप्रज्ञा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । छद्मना तत्कपटरूपेण आहृता प्रापिता चेतना बुद्ध्यन्तरं यया सा  
+संहृष्टा शुचिस्मिता सीता एवं ब्रुवाणं लक्ष्मणं प्रतिवार्य काकुत्स्थं  
+राममुवाच, अनेन सीतायाः लीलाप्रियात्वं मर्यादापालकत्वं वा सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -500,6 +717,21 @@ Interrupting (_prativārya_) Kākutstha [Lakṣmaṇa] as he spoke thus, the thr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Go, chief of mighty arm, and bring 
+For my delight this precious thing.
+
+Fair creatures ot the woodland roam 
+Untroubled near our hermit home.
+
+The forest cow and stag are there, 
+The fawn, the monkey, and the bear,
+
+Where spotted deer delight to play, 
+And strong and beauteous Kinnars stray.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -545,6 +777,19 @@ will be our plaything. [3-43-10]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O noble lord (_āryaputra_), this charming deer (_abhirāmo &#x27;sau mṛgaḥ_) steals away my heart (_harati me manaḥ_); bring it here, O mighty-armed one (_mahābāho_)—it shall serve as a plaything for us (_krīḍārthaṃ no bhaviṣyati_)!”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नो भविष्यति नः भविष्यति । न भविष्यतीत्यपि वाग्दोषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--आर्येति । हे आर्यपुत्र असौ अभिरामो मृगः मे मनो हरति अतः  
+एनम्
+
+आनय । तत्प्रयोजनमाह--नो ऽस्माकं क्रीडार्थं भविष्यति
 </details>
 </details>
 
@@ -669,6 +914,47 @@ the lustre of its skin, I have not so far seen any coequal to this. [3-43-13]
 
 **13:** “Nor, O king, has any other deer like this best of deer (_mṛga-sattamaḥ_) ever been seen by me before (_dṛṣṭaḥ pūrvaṃ mṛgo mayā_)—in vigour (_tejasā_), gentleness (_kṣamayā_), and radiance (_dīptyā_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नोऽस्माकम् । अयोध्यागमनोत्तरम् । तत्र सख्यभिप्रायेण बहुवचनम् ।
+
+सृमरचमरौ कृष्णशुक्लपुच्छौ ।
+
+अन्यः सदृश एतत्सदृशोऽन्य इत्यर्थः । तेजसा विचित्रगतिसामर्थ्येन । क्षमया सौम्यभावेन । दीप्त्या देहकान्त्या ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सहिताः सङ्घीभूताः । सुमराः व्यालमृगाः । "सुमरः स्याद्व्यालमृगः" इति वैजयन्ती । चमराः चामरमृगाः । ऋक्षाः भल्लूकाः । पृषताः बिन्दुमृगाः । किन्नराः मृगविशेषाः ।  
+सुमरचमरौ कृष्णशुक्लपुच्छौ चामरमृगौ ।
+
+तेजसा वर्णेन । क्षमया अत्वरया । दीप्त्या शरीरप्रकाशेन । यथायं मृगो दृश्यते तथा तेजआदिभिः अस्य सदृशो मृगो न दृष्टपूर्वः । पुरा भाविकालेऽपि न दृश्यत इति शेषः । "स्यात्प्रबन्धे चिरातीते निकटागामिके पुरा" इत्यमरः ।  
+तेजसा गर्वेण । क्षमया अत्वरया । दीप्त्या शरीरप्रकाशेन एतैरुपलक्षितः । पुरः निकटे । अयं मृगो यथा यादृशप्रकारः । अस्य सदृशो मृगः दृष्टपूर्वो न भवतीत्यन्वयः ।
+
+समाचितः व्याप्तः । अव्यग्रं समग्रं यथा तथा शोभते । शशिसन्निभः आनन्दकरत्वेन शशिसाम्यम् ।  
+रत्न
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सहिताः सङ्घीभूताः । सृमराः व्यालमृगाः । "सृमरः स्याद्व्यालमृगः" इति  
+वैजयन्ती । चमराः चामरमृगाः । ऋक्षाः भल्लूकाः । पृषताः बिन्दुमृगाः ।  
+किन्नराः मृगविशेषाः ॥ ३।४३।१०,११ ॥
+
+तेजसा वर्णेन । क्षमया अत्वरया । दीप्त्या शारीरप्रकाशेन । यथायं मृगो  
+दृश्यते तथा तेज आदिभिः अस्य सदृशो मृगो न दृष्टपूर्वः । पुरा भाविकाले ऽपि  
+न दृश्यत इति शेषः । "स्यात्प्रबन्धे चिरातीते निकटागामिके पुरा" इत्यमरः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु बहूनां मृगाणामिह सत्त्वात्कुतो ऽस्मिन्नेव स्पृहेत्यत आह--इहेति ।  
+अस्माकम् इह आश्रमपदे यद्यपि पुण्यदर्शनाः सहिताः संघीभूताः मृगाश्चरन्ति  
+रूपश्रेष्ठाः महाबलाः चमरादयश्च विहरन्ति तथापि तेजआदिना उपलक्षितो यथा अयं  
+मृगसत्तमः पूर्वः प्रथमो मया दृष्टः तादृशः अन्यो मृगो न दृष्टः एतेन  
+सर्वोत्तमत्वादस्मिन् स्पृहेति सूचितम् । श्लोकत्रमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -678,6 +964,12 @@ the lustre of its skin, I have not so far seen any coequal to this. [3-43-13]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But never, as they wandered by, 
+Has such a beauty charmed mine eye
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -722,6 +1014,18 @@ moon. [3-43-14]
 
 “With limbs variegated in manifold hues (_nānā-varṇa-vicitrāṅgaḥ_), appearing like a living jewel (_ratna-bhūtaḥ_) before me, illuminating the entire forest (_dyotayan vanam avyagram_), it shines like the moon (_śaśi-saṃnibhaḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शशिसंनिभत्वेनाह्लादकत्वम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नानेति । नानावर्णैर्विचित्राण्यङ्गानि यस्य सः रत्नबिन्दुभिः समन्वितो  
+व्याप्तः शशिसंनिभो ऽयं मृगः वनं द्योतयन् सन् अव्यग्रं यथा स्यात् तथा  
+द्योतते प्रकाशते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -731,6 +1035,23 @@ moon. [3-43-14]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As this with limbs so fair and slight, 
+So gentle, beautiful and bright.
+
+O see, how fair it is to view 
+With jewels of each varied hue:
+
+Bright as the rising moon it glows, 
+Lighting the wood where'er it goes.
+
+Ah me, what form and grace are there! Its limbs how fine, its hues how fair!
+
+Transcending all that words express, 
+It takes my soul with loveliness.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -774,6 +1095,28 @@ and this is stealing my heart, as it were. [3-43-15]
 
 “Oh, what form! Oh, what lustre (_aho rūpam aho lakṣmīḥ_)! And what lovely richness of voice (_svara-sampac ca śobhanā_)! This wondrous deer of variegated limbs (_mṛgo &#x27;dbhuto vicitrāṅgaḥ_) steals away my heart, as it were!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वरसंपद्वनिसमृद्धिः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रूपं वर्णः । लक्ष्मीः कान्तिः । उक्तानुवादपूर्वकं मनोहरत्वमाह-मृग इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रूपं वर्णः । लक्ष्मीः कान्तिः । उक्तानुवादपूर्वकं मनोहरत्वमाह मृग इति ।  
+अतो न पूर्वार्धेन गतार्थता
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अहो इति । अस्य रूपं लक्ष्मीश्च अहो आश्चर्यम् शोभना स्वरसंपच्च अहो अतो  
+मृगभूतः मृगत्वं प्राप्तः विचित्रः असौ मे हृदयं हरतीव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -783,6 +1126,18 @@ and this is stealing my heart, as it were. [3-43-15]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O, if thou would, to please me, strive 
+To take the beauteous thing alive,
+
+How thou wouldst gaze with wondering eyes 
+Delighted on the lovely prize!
+
+And when our woodland life is o'er, 
+And we enjoy our realm once more,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -825,6 +1180,40 @@ to one and all. [3-43-16]
 
 “If this deer comes into your capture alive (_yadi grahaṇam abhyeti jīvann eva_), it will be a marvel (_āścarya-bhūtaṃ bhavati_) and will awaken wonder (_vismayaṃ janayiṣyati_)—”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तव ग्रहणं त्वत्कर्तृकग्रहणम् । जीवतो ग्रहणमाश्चर्यभूतं भवति यतोऽतो विस्मयं जनयिष्यति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+काकुत्स्थं प्रतिवार्य निवर्त्य उवाच, रामामिति शेषः । तत्र हेतुश्चर्मणेति । हत चेतना हतप्रज्ञा ।  
+रम्यभवनाकारविशेषक्षणभङ्गुरमभ्रम् ।  
+यदीति श्लोकद्वयमेकान्वयम् । तव ग्रहणं त्वत्कर्तृकग्रहणम् । कर्तरि षष्ठी । तदा एष मृगः आश्चर्यभूतम् अस्माकं विस्मयावहं सत्त्वं भवति इदानीमिति शेषः । समातृवनवासानाम् अत एव पुनः राज्यस्थानां च नः विस्मयं जनयिष्यति किंच अन्तःपुरविभूषार्थोऽपि भविष्यति ।  
+मृगो यदि जीवन्नेव तव ग्रहण म्भ्येति यदि गृहीतो भवेत् तदा नः आश्चर्यभूतं भवति । आश्चर्यसत्त्वं भवति । अतस्सर्वेषां विस्मयं जनयिष्यतीति सम्बन्धः ॥ १५-१८ ॥ श्यष्पबृस्यां बालतृणैः परिकल्पिततापसासने । विनीतायां प्रसारितायां जाम्बूनदमयत्वचि उपासितुं त्वत्समीपे स्थातुमिच्छामीति योजना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यदिति श्लोकद्वयमेकान्वयम् । तव ग्रहणं त्वत्कर्तृकग्रहण् । कर्तरि षष्ठी ।  
+तदा एष मृगः आश्चर्यभूतम् । अस्माकं विस्मयावहं सत्त्वं भवति इदानीमिति  
+शेषः । समाप्तवनवासानाम् अत एव पुनः राज्यस्थानां च नः विस्मयं जनयिष्यति  
+किञ्च अन्तःपुरविभूषार्थो ऽपि भविष्यति ॥ ३।४३।१५,१६ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रत्नबिन्दुसमाचितः रत्नबिन्दुव्याप्तः ॥ ३।४३।१३,१४ ॥
+
+मृगो यदि जीवन्नेव तव ग्रहणमभ्येति यदि गृहीतो भवेत् तदा नः आश्चर्यभूतं भवति । आश्चर्यसत्त्वं भवति । अतस्सर्वेषां विस्मयं जनयिष्यतीति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदीति । जीवन्नेव मृगः यदि तव ग्रहणम् अभ्येति तदा आश्चर्यभूतं भवति अत एव  
+विस्मयं सर्वेषामाश्चर्यं जनयिष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -834,6 +1223,12 @@ to one and all. [3-43-16]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The wondrous animal will grace 
+The chambers of my dwelling-place,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -874,6 +1269,12 @@ for us. [3-43-17]
 
 “And when we have completed our forest exile (_samāpta-vanavāsānām_) and are restored to the kingdom (_rājya-sthānāṃ ca naḥ punaḥ_), this deer shall serve as an ornament in the royal women&#x27;s quarters (_antaḥpure vibhūṣārthaḥ_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समाप्तेति । समाप्तः वनवासः वनवासावधिर्येषां तेषामत एव राज्यस्थानां नो  
+ऽस्माकमन्तःपुरे ऽपि भूषार्थ एष मृगो भविष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -883,6 +1284,15 @@ for us. [3-43-17]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And a dear treasure will it be 
+To Bharat and the queens and me,
+
+And all with rapture and amaze 
+Upon its heavenly form will gaze.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -925,6 +1335,23 @@ to my mothers-in-law, and also to me in palace-chambers. [3-43-18]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O lord (_prabho_), this celestial deer-form (_mṛga-rūpam idaṃ divyam_) will awaken wonder in Bharata, in you, my noble lord (_āryaputrasya_), in my mothers-in-law (_śvaśrūṇām_), and in me!”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आर्यपुत्रस्य तव श्वश्रूणां मम श्वश्रूणां चेति योजना । मृगरूपं प्रशस्तमृगः । प्रशंसायां रूपप् प्रत्ययः । मृगस्य रूपं वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आर्यपुत्रस्य तव श्वश्रूणां मम श्वश्रूणां चेति योजना । मृगरूपं  
+प्रशस्तमृगः । प्रशंसायां रूपप् प्रत्ययः । मृगस्य रूपं वा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भरतस्येति । दिव्यं दिव्यत्वेन प्रतीयमानम् इदं मृगरूपम् आर्यपुत्रस्य  
+भरतस्य श्वश्रूणां मम च विस्मयं जनयिष्यति
 </details>
 </details>
 
@@ -989,6 +1416,22 @@ gorgeous deerskin will be remnant of it. [3-43-19]
 
 “And if this best of deer (_mṛga-sattamaḥ_) does not come into your capture alive (_jīvan na yadi te &#x27;bhyeti grahaṇam_), O tiger among men (_nara-śārdūla_), its lovely hide (_ajinaṃ ruciram_) will still remain!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हतोऽपि यदि ते ग्रहणं प्राप्नोति तदापि
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+जीवतः अग्रहणेऽपि प्रयोजनमाह-जीवन्निति । अजिनं चर्म । रुचिरं प्रियम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जीवन्निति । मृगसत्तमः जीवन् सन् ते ग्रहणं न अभ्येति तर्हि रुचिरमजिनं  
+चर्म तु किं भविष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -998,6 +1441,12 @@ gorgeous deerskin will be remnant of it. [3-43-19]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But if the beauteous deer, pursued, 
+Thine arts to take it still elude,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1047,6 +1496,39 @@ thereon.'
 
 “Upon the golden hide (_jāmbūnadamaya-tvaci_) of this slain creature (_nihatasyāsya sattvasya_), spread out over a mat of tender grass (_śaṣpa-bṛsyāṃ vinītāyām_), I wish to sit (_icchāmy aham upāsitum_) [with you]!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽरण्यकाण्डे द्विचत्वारिंशः सर्गः ।  
+४२ ॥ सा तमिति ।  
+शष्पबृस्यां बालतृणपरिकल्पिततापसासने विनीतायां प्रसारितायामस्य जाम्बूनदमयत्वच्युपासितुं त्वत्समीपे स्थातुमिच्छामि । यद्वा भगवदुपासनां कर्तुमित्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रियत्वमेव विवृणोति-निहतस्येति । जाम्बूनदमयत्वाचि स्वर्णसदृश त्वाचि । श्यष्पबृस्यां बालतृणैः कृतायां बृस्याम् । मध्यमपदलोपिसमासः । "त्रातिनामासनं बृसी" इत्यमरः । तस्यां विनीतायाम् आस्तृतायाम् । उक्त रूपत्वाचि उपासितुं स्थातुम् इच्छामि, त्वया सहेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रियत्वमेव विवृणोति निहतस्येति । जाम्बूनदमयत्वचि स्वर्णसदृशत्वचि ।  
+शष्पबृस्यां बालतृणैः कृतायां बृस्याम् । मध्यमपदलोपिसमासः । "व्रतिनामासनं  
+बृसी" इत्यमरः । तस्यां विनीतायाम् आस्तृतायाम् । उक्तरूपत्वचि उपासितुं  
+स्थातुम् इच्छामि, सहेति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शष्पबृस्यां बालतृणैः परिकल्पिततापसासने । विनीतायां प्रसारितायां जाम्बूनदमयत्वचि उपासितुं त्वत्समीपे स्थातुमिच्छामीति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निहतस्येति । निहतस्य क्रूरतावशात् त्यक्तप्राणस्य अस्य मृगरूपस्य  
+सत्त्वस्य जाम्बूनदमयत्वचि सत्यां शष्यवृष्यां कोमलतृणरचिततापसोचितासने  
+विनीतायां प्रसारितायां जाम्बूनदमयत्वचि सुवर्णमयसदृशचर्मणि उपासितुं त्वया  
+सह स्थातुमिच्छामि मृगमयत्वचेत्यावर्तते अत एव न सत्यसंकल्पात्वहानिः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1056,6 +1538,12 @@ thereon.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Strike it, O chieftain, and the akin 
+Will be a treasure, laid within.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1114,6 +1602,39 @@ Whether Seetha is with kopa 'anger' or not, it is unsaid in the text.
 
 “This willful conduct (_kāma-vṛttam idam_) is fierce (_raudram_) and deemed unbecoming of women (_strīṇām asadṛśaṃ matam_); yet by the form of this creature (_vapuṣā tv asya sattvasya_), wonder has been awakened in me!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इदं कामेन स्वप्रयोजनेच्छया पतिनियोजनरूपं रौद्रम्, अत एव स्त्रीणामसदृशं कैकेयीवदिति मम निर्णीतं तथाप्यस्य सत्त्वस्य वपुषा मम विस्मयो जनित इति जातकौतुकनिवृत्त्यर्थमनुचितमपि करोमीति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अथ सविनय माह-कामवृत्तमिति । रौद्रं घोरम् इदं कामवृत्तं भर्तृप्रेरणरूपस्वेच्छा बिन्दुसमाचितः रत्नबिन्दुव्याप्तः ।  
+इदं कामवृत्तं कैकेय्यादिवत्स्वमयो जनाय भर्तृवियोजनरूपमिदं कृत्यं रौद्रं क्रूरं स्त्रीणामसदृशमिति यद्यपि मतं ज्ञातं तथाप्यस्य वपुषा मम विस्मयो जात इत्यभिप्रायेण वाक्यं परिसमापितवती ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ सविनयमाह कामवृत्तमिति । रौद्रं घोरम् इदं कामवृत्तं  
+भर्तृप्रेरणरूपस्वेच्छाव्यापारः । स्त्रीणाम् असदृशम् अयुक्तं कैकेयीवत्,  
+तथाप्यस्य सत्त्वस्य तु वपुषा विलक्षणदेहेन मम विस्मयो जनितः ममात्यन्तं  
+कुतूहलं वर्तते, आनयेति वक्तुमप्ययुक्तम् अतः तवापि कुतूहलमस्ति चेत्तथा  
+क्रियतामिति भावः । अनेन पूर्वमानयेति प्रमादादुक्तस्य क्षमापणं कृतम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इदं कामवृत्तं कैकेय्यादिवत्स्वप्रयोजनाय भर्तृवियोजनरूपमिदं कृत्यं रौद्रं क्रूरं स्त्रीणामसदृशमिति यद्यपि मतं ज्ञातं तथाप्यस्य वपुषा मम विस्मयो जात इत्यभिप्रायेण वाक्यं परिसमापितवती
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कामेति । कामवृत्तं स्वेच्छाविषयीभूतम् इदं मत्प्रेरितं रौद्रं कर्म यद्यपि  
+स्त्रीणामसदृशमनुचितं मतं तथापि अस्य सत्त्वस्य वपुषा  
+आश्चर्यमयरूपविशिष्टशरीरेण मम विस्मयो जनितः एतेन विस्मयनिवृत्तेः  
+मत्कर्तृकप्रेरणमन्तरा सिद्ध्यभावेन इदं प्रेरणं प्रवृत्तमिति सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1127,6 +1648,39 @@ Whether Seetha is with kopa 'anger' or not, it is unsaid in the text.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O, how I long my time to pass 
+Sitting upon the tender grass,
+
+With that soft fell beneath me spread 
+Bright with its hair of golden thread!
+
+This strong desire, this eager will, 
+Befits a gentle lady ill:
+
+But when I first beheld, its look 
+My breast with fascination took.
+
+See, golden hair its flank adorns, 
+And sapphires tip its branching horns.
+
+Resplendent as the lunar way, 
+Or the first blush of opening day,
+
+With graceful form and radiant hue 
+It charmed thy heart, O chieftain, too.'
+
+He heard her speech with willing ear, 
+He looked again upon the deer.
+
+Its lovely shape his breast beguiled 
+Moved by the prayer of Janak's child,
+
+And yielding for her pleasure's sake, 
+To Lakshman Ráma turned and spake:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1238,6 +1792,51 @@ their brains,' an ancient saying.
 
 **24:** Allured by that form (_lobhitas tena rūpeṇa_) and urged on by Sītā (_sītayā ca pracoditaḥ_), the delighted Rāghava spoke these words to his brother Lakṣmaṇa:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऽकाञ्चनरूपेणऽ इति पाठे रूपेण मृगेण । ऽरूपं मृगेऽपि विज्ञेयम्ऽ इति हलायुधः । नक्षत्रसदृशनानाबिन्दूपलक्षितत्वात्तत्पथसदृशेन ।
+
+राघवस्यापि संभाविता संभावितवस्तुतत्त्वानिरूपणकुशलमतेरपि मनो विस्मयमागतं प्राप्तं तदिव बभूव । भवितव्यतायाः प्राबल्यात् ।
+
+तदेवाह-लोभित इति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अतो न पूर्वार्धेन गतार्थता ।  
+न केवलं स्त्रीपारवश्येन कृतवान् किंतु स्वविस्मयेनापीत्याह—तेनेत्यादिना । मणिप्रवरो नीलरत्नम् । काञ्चनवर्णरोमत्वात् बालसूर्यवर्णत्वम् । नक्षत्रपथः छायापथः तत्तुल्यवर्चसा नक्षत्रसदृशबिन्दूपलक्षितत्वात् । आगतं प्रातम् ।
+
+रूपेण मृगेण । "रूपं मृगेपि विज्ञेयम्" इति हलायुधः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं स्त्रीपारवश्येन कृतवान् किन्तु स्वविस्मयेनापीत्याह तेनेत्यादिना  
+। मणिप्रवरो नीलरत्नम् । काञ्चनवर्णरोमत्वात् बालसूर्यवर्णत्वम् ।  
+नक्षत्रपथः छायापथः तत्तुल्यवर्चसा नक्षत्रसदृशबिन्दूपलक्षितत्वात् । आगतं  
+प्राप्तम्
+
+रूपेण मृगेण । "रूपं मृगे ऽपि विज्ञेयम्" इति हलायुधः ॥ ३।४३।२२,२३ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+काञ्चनरूपेण काञ्चनमृगेण । "रूपं मृगेपि विज्ञेयम्" इति हलायुधः । नक्षत्रपथवर्चसा नक्षत्रसदृशवर्चसा बिन्दूपलक्षितत्वात् आगतं प्राप्तं बभूव
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेनेति । काञ्चनरोम्णा स्वर्णमयरोमविशिष्टेन मणिप्रवरश्रृङ्गिणा  
+इन्द्रनीलमणिसदृशश्रृङ्गविशिष्टेन तरुणादित्यवर्णेन तरुणादित्यवर्णवत्  
+वर्णो वर्णनयोग्यता यस्मिन् अतिप्रकाशमानेनेत्यर्थः, नक्षत्रपथवर्चसा  
+नक्षत्रपथवद्वर्चः बहुबिन्दुजनितविचित्रतेजो यस्य तेन मृगेण राघवस्यापि मनः  
+विस्मयमहो एतद्धार्ष्ट्यमित्याश्चर्यमागतम् । सार्धश्लोक एकान्वयी
+
+इतीति । सीतावचः श्रुत्वा अद्भुतं मृगं दृष्ट्वा च सीतया प्रचोदितस्तेन  
+मृगनिष्ठेन रूपेण लोभितः यशः प्रख्यातिरूपलोभं प्रापितः हृष्टो राघवो रामः  
+भ्रातरं लक्ष्मणमुवाच
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1255,6 +1854,15 @@ Rāma marvels at the deer's golden-spotted streaks, lightning-like tongue, and s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Mark, Lakshman, mark how Sítá's breast 
+With eager longing is possessed.
+
+To-day this deer of wondrous breed 
+Must for his passing beauty bleed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1277,6 +1885,37 @@ Rāma marvels at the deer's golden-spotted streaks, lightning-like tongue, and s
 
 “Behold, O Lakṣmaṇa, this eager longing (_spṛhām ullasitām imām_) of Vaidehī! Because of its pre-eminent beauty (_rūpa-śreṣṭhatayā_), this deer shall not survive today (_mṛgo &#x27;dya na bhaviṣyati_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रूपेणालौकिकविचित्रस्वरूपेण श्रेष्ठः । सर्वश्रेष्ठरूपेण हेतुना । अद्यैष मृगो न भविष्यति न जीविष्यति । जीवनमस्य न संभावितमित्यर्थः । प्रायेण मृगत्वमत्र न संभावितमित्यर्थ इति कतकः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पश्येति । सीता स्पृहा युक्तेति भावः । तत्र हेतुमाह रूपेति । मृगेषु श्रेष्ठतया रूपेण श्रेष्ठतया वा एष मृगः एतादृशमृगः । अद्य वनवासे । न भविष्यति न सेत्स्यति दुर्लभ इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पश्येति । सीता स्पृहायुक्तेति भावः । तत्र हेतुमाह रूपेति । मृगेषु  
+श्रेष्ठतया रूपेण श्रेष्ठतया वा । एष मृगः एतादृशमृगः । अद्य वनवासे । न  
+भविष्यति न सेत्स्यति दुर्लभ इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रूपश्रेष्ठतया उपलक्षित एष मृगो न भविष्यति एतादृशमृगो न क्वचिदपि सिद्ध्यतीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--पश्येत्यादिभिः । हे लक्ष्मण उल्लसितां प्रकाशं प्राप्तां  
+वैदेह्याः स्पृहां पश्य । ननु कथमेवमस्मिन्नेव मृगे स्पृहा जातेत्यत  
+आह--रूपश्रेष्ठतया यः कश्चिन्मृगः अस्य समो भवेत् स एष बुद्धिस्थो मृगः  
+नन्दनादौ न भविष्यति पृथिव्यां कुतः एतेनापूर्वदर्शनमेव स्पृहामुदपादयदिति  
+व्यञ्जितम् । श्लोकद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1286,6 +1925,17 @@ Rāma marvels at the deer's golden-spotted streaks, lightning-like tongue, and s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Brighter than e'er in Nandan strayed, 
+Or Chaitraratha's heavenly shade. [^gr3_3_43_p1_n1]
+
+[^gr3_3_43_p1_n1]: A race of beings of human shape but with the heads of horses, like centaurs reversed.
+
+How should the groves of earth possess 
+Such all-surpassing loveliness!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1332,6 +1982,29 @@ then how can there be some deer on earth which is similar to this! [3-43-25, 26]
 
 “Neither in the forest region of Nandana (_nandanoddeśe_) nor in the resort of Caitraratha (_caitraratha-saṃśraye_)—how much less upon the earth (_kutaḥ pṛthivyām_), O Saumitri—is there any deer equal to this one!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नन्दन इत्युद्देशः कीर्तनं यस्य तत्र वने चैत्ररथसंश्रये तदाख्ये वनेऽपि न योऽस्य कश्चित्समो मृगः स पृथिव्यामस्ति इति कुतः संभाव्यते इत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+न केवलमत्र देशान्तरेपि दुर्लभ इत्याह—न वन इति । नन्दन इत्युद्देशः कीर्तनं यस्य तस्मिन् वने चैत्ररथसंश्रये चैत्ररथाख्ये वने च न भविष्यतीत्यनुषज्यते पृथिव्यां कुतो हेतोर्भविष्यति ।  
+नन्दनोद्देशो नन्दनमित्युद्देशः कीर्तनं यस्य तस्मिन् । चैत्ररथसंश्रये तद्राख्ये वने ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलमत्र देशान्तरे ऽपि दुर्लभ इत्याह न वन इति । नन्दन इत्युद्देशः  
+कीर्तनं यस्य तस्मिन् वने चैत्ररथसंश्रये चैत्ररथाख्ये वने च न  
+भविष्यतीत्यनुषज्यते पृथिव्यां कुतो हेतोर्भविष्यति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नन्दनोद्देशे नन्दनमित्युद्देशः कीर्तनं यस्य तस्मिन् । चैत्ररथसंश्रये तदाख्ये वने
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1341,6 +2014,15 @@ then how can there be some deer on earth which is similar to this! [3-43-25, 26]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The hair lies smooth and bright and fine, 
+Or waves upon each curving line,
+
+And drops of living gold bedeck 
+The beauty of his side and neck.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1386,6 +2068,35 @@ spots embedded on the coat of the deer are glittery. [3-43-27]
 
 “Running both against and with the grain (_pratilomānulomāś ca_), lovely streaks of hair (_rucirā roma-rājayaḥ_), variegated with golden spots (_citrāḥ kanaka-bindubhiḥ_), shine upon the deer.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह-प्रतिलोमेत्यादि । कनकबिन्दुभिः सहिता रोमराजय इत्यन्वयः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रतिलोमाः  
+कनकबिन्दुभिर्विशोभ्यते रोमराजय इत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रतिलोमाः तिर्यग्भूताः । अनुलोमाः अनुकूलाः रोमराजयश्च मृगमाश्रित्य  
+दृश्यन्ते । चित्राः आश्चर्यभूताः कनकबिन्दवः कनकवर्णबिन्दवश्च  
+मृगमाश्रित्य शोभन्ते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कनकबिन्दुभिश्चित्ररोमराजय इत्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रूपश्रेष्ठत्वमाह--प्रतीति । प्रतिलोमाः तिर्यग्गामिन्यः अनुलोमाः  
+ऋजुगामिन्यः रुचिराः कनकबिन्दुभिश्चित्राः रोमराजयः मृगमाश्रित्य शोभन्ते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1395,6 +2106,15 @@ spots embedded on the coat of the deer are glittery. [3-43-27]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O look, his crimson tongue between 
+His teeth like flaming fire is seen,
+
+Flashing, whene'er his lips he parts, 
+As from a cloud the lightning darts.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1439,6 +2159,29 @@ tongue of fire and to the lightning from a cloud. [3-43-28]
 
 “Behold its blazing tongue (_dīptāṃ jihvām_), like a tongue of flame (_agni-śikhopamām_), darting forth from its mouth as it yawns (_jṛmbhamāṇasya_), like a flash of lightning from a cloud (_meghād iva śatahradām_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शतह्रदा विद्युत् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+व्यापारः । स्त्रीणाम् असह्यम् अयुक्तं कैकेयीवत्, तथाप्यस्य सत्त्वस्य तु वपुषा विलक्षणदेहेन मम विस्मयो जनितः ममात्यन्तं कुतूहलं वर्तते, आनयेति वक्तुमप्ययुक्तम् अतः तवापि कुतूहलमस्ति चेत्तथा क्रियतामिति भावः । अनेन पूर्वमानयेति प्रमादादुक्तस्य क्षमापणं कृतम् ।  
+काञ्चनरूपेण काञ्चनमृगेण । "रूपं मृगेपि विज्ञेयम्" इति हलायुधः । नक्षत्र पथवर्चसा नक्षत्रसदृशवर्चसा बिन्दूपलक्षितत्वात् आगतं प्रातं बभूव ॥ २१-२३ ॥ रूपश्रेष्ठतया उपलक्षित एष मृगो न भविष्यति एतादृशमृगो न कचिदपि सिद्ध्यति इत्यर्थः ।  
+पश्येति । शतह्रदां तटितम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शतह्रदां विद्युतम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पश्येति । दीप्तां दीप्तिविशिष्टमत एव अग्निशिखोपमां मेघात् शतह्रदां  
+विद्युतमिव जृम्भमाणस्यास्य मृगस्य मुखान्निस्सरन्तीं जिह्वां पश्य
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1448,6 +2191,15 @@ tongue of fire and to the lightning from a cloud. [3-43-28]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O see his sunlike forehead shine 
+With emerald tints and almandine,
+
+While pearly light and roseate glow 
+Of shells adorn his neck below.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1490,6 +2242,34 @@ it that will not lured for this deer with an inexplicable beauty. [3-43-29]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “With a face like a goblet of sapphire (_masāra-galvarka-mukhaḥ_) and a belly gleaming like conch and pearl (_śaṅkha-muktā-nibhodaraḥ_), whose heart indeed would this indescribable deer (_anirūpyo &#x27;sau mṛgaḥ_) not allure?”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मसारः इन्द्रनीलः । गल्लर्कः चषकः । “ गल्लर्कश्चानुतर्षश्च तर्षकश्चषकः स्मृतः ” इति हलायुधः । इन्द्रनीलनिर्मितचषकाकारमुखसंपुट इत्यर्थः । अभिरूपः सुन्दरः ।  
+मसारगल्लर्कमुखः मसार इन्द्रनीलः, गल्लर्कश्वषकः, इन्द्रनीलनिर्मितचषकाकारास्यसम्पुट इत्यर्थः । कस्य नामानिरूप्योऽसौ-अनिरूप्यः इदमित्थमिति निरूपयितुमशक्यः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मसारः इन्द्रनीलः । गल्लर्कः चषकः । "गल्लर्कश्चानुतर्षश्च तर्षकश्चषकः  
+स्मृतः" इति हलायुधः । इन्द्रनीलनिर्मितचषकाकारमुखसम्पुट इत्यर्थः ।  
+अभिरूपः सुन्दरः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मसारगल्लर्कमुखः मसार इन्द्रनीलः, गल्लर्कश्चषकः, इन्द्रनीलनिर्मितचषकाकारास्य सम्पुट इत्यर्थः । कस्य नामानिरूप्यो ऽसौ अनिरूप्यः इदमित्थमिति निरूपयितुमशक्यः ॥ ३।४३।२८,२९ ॥
+
+मांसहेतोरिति । किम्पुनरेवंविधलाभार्थमिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मसारेति । मसारगल्लर्कमुखः मसारः इन्द्रनीलः तस्य गल्लर्कः पानपात्रं  
+तद्वन्मुखं यस्य शङ्खमुक्तानिभः शङ्खमुक्ताभ्यां सदृशमुदरं यस्य सः  
+अनिरूप्यः कथमिदं रूपं प्राप्तमिति निरूपयितुमशक्यः असौ मृगः नाम प्रसिद्धं  
+कस्य मनो न लोभयेत्
 </details>
 </details>
 
@@ -1542,6 +2322,19 @@ as it were, whose heart is it that will not be transported into astonishment. [3
 
 “Beholding this celestial form (_rūpam idaṃ divyam_), radiant like burnished gold (_jāmbūnadamaya-prabham_) and studded with manifold gems (_nānā-ratnamayam_), whose mind would not be struck with wonder?”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कस्येति । रूपं मृगम् । जाम्बूनदमयेति स्वार्थे मयट् । नानारत्नमयं नाना बिन्दुप्रचुरम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह--कस्येति । जाम्बूनदमयप्रभं सुवर्णमयी प्रभा यस्य  
+नानारत्नमयं दिव्यं क्रीडायोग्यम् इदं रूपं दृष्ट्वा कस्य मनो विस्मयं न  
+व्रजेत् व्रजेदेवेत्यर्थः, एतेनैतत्प्राप्त्यनुकूलव्यापारः कर्तव्य इति  
+सूचितम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1559,6 +2352,12 @@ Citing the royal custom of hunting and gathering forest riches, Rāma invokes st
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No eye on such a deer can rest 
+But soft enchantment takes the breast:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1602,6 +2401,30 @@ sake of flesh, or just for the purpose of sporting archery. [3-43-31]
 
 “Both for the sake of flesh (_māṃsa-hetoḥ_) and for sport (_vihārārthaṃ ca_), O Lakṣmaṇa, bow-wielding kings (_dhanvinaḥ rājānaḥ_) slay deer on the hunt in the great forest.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मांसहेतोरपि विहारार्थं च घ्नन्ति, किं पुनरेवंविधत्वग्लाभार्थमिति भावः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मांसहेतोरपि विनोदार्थं च राजानो मृगान् घ्नन्ति, किं पुनरेवंविधविचित्रवस्तुलाभहेतोरिति भावः ।  
+मांसहेतोरिति । किम्पुनरेवंविधलाभार्थ मिति भावः । टी-मांसलाभहेतोरपि विनोदार्थं च राजानो मृगान् साधारणमृगान् घ्नन्ति, किम्पुनरेवंविध रूपमिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मांसहेतोरपि विनोदार्थं च राजानो मृगान् घ्नन्ति, किं  
+पुनरेवंविधविचित्रवस्तुलाभहेतोरिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु मायामये किमर्थमेवं विचार इत्यत आह--मांसेति । मांसहेतोः  
+राजभोग्यवस्तुप्राप्त्यर्थं च धन्विनो राजानः मृगयायां महावने मृगान्  
+घ्नन्ति एतेनैतत्प्रयत्ने द्वयोर्लाभो भवितेति ध्वनितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1611,6 +2434,26 @@ sake of flesh, or just for the purpose of sporting archery. [3-43-31]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No man so fair a thing behold 
+Ablaze with light of radiant gold.
+
+Celestial, bright with jewels' sheen, 
+Nor marvel when his eyes have seen,
+
+A king equipped with bow and shaft 
+Delights in gentle forest craft,
+
+And as in boundless woods he strays 
+The quarry for the venison slays.
+
+There as he wanders with his train 
+A store of wealth he oft may gain.
+
+He claims by right the precious ore. He claims the jewels' sparkling store.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1660,6 +2503,42 @@ king, but collect it casually without looting it.
 
 “Through resolute enterprise (_vyavasāyena_), riches are gathered (_dhanāni vicīyante_) in the great forest, as well as manifold mineral ores (_dhātavo vividhāḥ_) abounding in gems, jewels, and gold (_maṇi-ratna-suvarṇinaḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महावने । राजभिरिति शेषः । व्यवसायेन मृगवधोद्यमेन । धनानि विचीयन्ते संगृह्यन्ते । ननु वने कुतो धनं तत्राह-धातव इति । मणिरत्नं सुवर्णं च येषु तादृशा धातवः । वज्रादिमणिसुवर्णादियुक्तास्ताम्रादिधातव इति यावत् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एतन्मृगरूपं महद्धनम् एतच्च वन एव संभवति तस्मादिदं व्यवसायेन स्वीकर्तव्यमित्यभिप्रायेणाहधनानीति । मणिरत्नं मणिश्रेष्ठं सुवर्णं च मणिरत्नसुवर्णे ते येषु स्त इति मणि  
+एतन्मृगरूपं महाधनं वन एव सम्भवति तस्मादिदमत्यादरेण सङ्ग्राह्यमित्याशयेनाह-धनानीति । मणिरत्नसुवर्णिनः मणिरत्नं मणिश्रेष्ठं सुवर्णं च हेममयेषु धातुषु सम्भवतः ते तथोक्ताः, वज्रादिमणिसुवर्णरजताद्याकाराः धातवः लक्षणया गौरिकादिधात्वाधारपर्वतप्रदेशा इत्यर्थः । धनानि विचित्रमृगादिरूप
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एतन्मृगरूपं महद्धनम् एतच्च वन एव सम्भवति तस्मादिदं व्यवसायेन  
+स्वीकर्तव्यमित्यभिप्रायेणाह धनानीति । मणिरत्नं मणिश्रेष्ठं सुर्वर्णं च  
+मणिरत्नसुवर्णे ते येषु स्त इति मणिरत्नसुवर्णिनः मणयः सुवर्णानि च धातुषु  
+भवन्तीति प्रसिद्धिः । तथाभूता विविधा धातवश्च धनानि  
+करिमस्तकमुक्ताप्रभृतीनि महावने व्यवसायेन मृगयोद्योगेन राजभिः विचीयन्ते  
+सङ्गृह्यन्ते । यद्वा धनानि व्यवसायेन मृगयोद्योगेन महावने विचीयन्ते । ननु  
+कुतो वने धनसङ्ग्रहप्रसक्तिरित्यत्राह धातव इति । यस्मादुक्तरूपा विविधा  
+धातवः सन्ति तस्मादित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एतन्मृगरूपं महाधनं वन एव सम्भवति तस्मादिदमत्यादरेण सङ्ग्राह्यमित्याशयेनाह धनानीति । मणिरत्नसुवर्णिनः मणिरत्नं मणिश्रेष्ठं सुवर्णं च हेममयेषु धातुषु सम्भवतः ते तथोक्ताः, वज्रादिमणिसुवर्णरजताद्याकाराः धातवः लक्षणया गौरिकादिधात्वाधारपर्वतप्रदेशा इत्यर्थः । धनानि विचित्रमृगादिरूपधनानि । व्यवसायेन उद्योगेन वने विचीयन्ते अन्विष्यन्ते । वन इत्युपलक्षणम् । यत्र क्वापि स्थितं वस्तु राज्ञा सङ्गृह्यत इति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु महावने राजभोग्यवस्त्वभावात्कथं तदर्थं मृगहननमित्यत आह--धनानीति ।  
+महावने यतः मणिरत्नसुवर्णिनः अनेकविधमणिरत्नसुवर्णयुक्ताः विविधा धातवः  
+सन्ति इति शेषः, अतः व्यवसायेन मृगादिनिवर्तनेन धनानि विचीयन्ते राजभिरिति  
+शेषः, एतेन धनसंचयो ऽवश्यं कर्तव्य इति सूचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1669,6 +2548,18 @@ king, but collect it casually without looting it.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Such gains are dearer in his eyes 
+Than wealth that in his chamber lies.
+
+The dearest things his spirit knows, 
+Dear as the bliss which Sukra chose.
+
+But oft the rich expected gain 
+Which heedless men pursue in vain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1735,6 +2626,47 @@ return.' Rama's saying is interpreted in this way giving a high priority to fore
 
 “All that choice wealth (_tat sāram akhilaṃ dhanam_) swells the treasury of men (_nṝṇāṃ nicaya-vardhanam_), like everything conceived in thought by Śukra (_manasā cintitaṃ sarvaṃ yathā śukrasya_), O Lakṣmaṇa.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निचयवर्धनं कोशवर्धनं तद्धन्यं धनं नृणां सारमतिप्रशस्तं भवति । शुक्रं ब्रह्म । ऽस पर्यगाच्छुक्रमकायमव्रणम्ऽ इति श्रुतेः । एवं च शुक्रस्य ब्रह्मलोकं प्राप्तस्य तद्रूपमापन्नस्य मनसा चिन्तितं सर्वं संकल्पमात्रात्सिद्धं सर्वं भोग्यवस्तु यथा सर्वस्मात्सारतरं तद्वत् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तिर्यग्भूताः । अनुलोमाः अनुकूलाः रोमराजयश्च मृगमाश्रित्य दृश्यन्ते । चित्राः आश्चर्यभूताः कनकबिन्दवः कनकवर्णबिन्दवश्च मृगमाश्रित्य शोभन्ते ।  
+शतह्रदां विद्युतम् ।  
+तेषां धनानां सारं श्रेष्ठभूतम् । अखिलं धनं नृणां निचयवर्धनं कोशवर्धनं भवेत् । किमिव शुक्रस्य मनसा चिन्तितं सङ्कल्पितं वस्तुजातं तथैवाविर्भूय निचयवर्धनं यथा तद्दित्यर्थः । यद्वा नृणां मनसा चिन्तितं वृथामनोरथकल्पितं सर्वं धनं यथा शुक्रस्य कोशं पूरयाति तथेत्यर्थः । तदुक्तमुद्योगपर्वणि—"मनुष्येभ्यः समादत्ते शुक्रश्चिन्तार्जितं धनम् । " इति । यद्वा नृणां राजादिधनिनां कोशवर्धनं तत् वन्यं धनं सारं भवति जानपदधनादपि वन्यं धनं सारम् अतिप्रशस्तं भवति अपूर्वत्वात् अतो निवृत्तवनवासैरस्माभिर्वनादपूर्वधनतया पुरीं नेतुमयं ग्रहीतव्य इति भावः ।  
+तत् तस्मात् सारं श्रेष्ठमखिलं धनं शास्त्राविरुद्धोपायेन सर्वदा सम्पादितं धनमित्यर्थः । निचयवर्धनं कोशवर्धनम् "उद्योगिनं पुरुषसिंहमुपैति लक्ष्मीः" इति न्यायेन शास्त्राविरुद्धो पायेन सम्पादितं द्रव्यं राज्ञां कोशगृहं पूरयतीति भावः । तत्र दृष्टान्तमाह-मनसेति । नृणां मनुष्याणां चिन्तितं सङ्कल्पितं धनं सर्वं तथैवाविर्भूतं सत् यथा शुक्रस्य निचयवर्धनं भवति तथैवेत्यर्थः । जनस्य सङ्कल्पितार्थाः शुक्रस्य कोशं पूरयन्तीति प्रसिद्धिः । यद्वा शुक्रस्य मनसा चिन्तितं सङ्कल्पितं सर्वधनं तथैवाविर्भूय यथा शुक्रस्य निचयवर्धनं भवति ।
+
+अस्त्विदम् अथापि विचार्यं कार्यमिति चेत्तत्राह-अर्थीति । धनानि । व्यवसायेन उद्योगेन वने विचीयन्ते अन्विष्यन्ते । वन इत्युपलक्षणम् । यत्र कापि स्थितं वस्तु राजा सङ्गृह्णत इति भावः ।  
+एवमस्तु, अथापि विचार्य कर्तव्यमिति चेत्राह-अर्थीति । अर्थयते प्रार्थयतीत्यर्थी, अपूर्ववस्तुकामः पुरुष इत्यर्थः । अविचारय सं०—तत् वन्यं धन नृणां सारं वरेण्यम् । तत्र दृष्टान्तमाचष्ट, मनसा चिन्तितं सर्वं तत् वन्यं शुक्रस्य दृष्टनसः यथा सारं तथेत्यर्थः । वन्यरसेनेव कूपं निर्माय मृतजीवनकर्तृकतवाच्छुक्रस्येति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेषां धनानां सारं श्रेष्ठभूतम् । अखिलं धनं नृ़णां निचयवर्धनं कोशवर्धनं  
+भवेत् । किमिव शुक्रस्य मनसा चिन्तितं सङ्कल्पितं वस्तुजातं तथैवाविर्भूय  
+निचयवर्धनं यथा तद्वदित्यर्थः । यद्वा नृ़णां मनसा चिन्तितं  
+वृथामनोरथकल्पितं सर्वं धनं यथा शुक्रस्य कोशं पूरयति तथेत्यर्थः ।  
+तदुक्तमुद्योगपर्वणि "मनुष्येभ्यः समादत्ते शुक्रश्चिन्तार्जितं धनम् ।"  
+इति । यद्वा नृ़णां राजादिधनिनां कोशवर्धनं तत् वन्यं धनं सारं भवति  
+जानपदधनादपि वन्यं धनं सारम् अतिप्रशस्तं भवति अपूर्वत्वात् अतो  
+निवृत्तवनवासैरस्माभिर्वनादपूर्वधनतया पुरीं नेतुमयं ग्रहीतव्य इति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत् तस्मात् सारं श्रेष्ठमखिलं धनं शास्त्राविरुद्धोपायेन सर्वदा सम्पादितं धनमित्यर्थः । निचयवर्द्धनं कोशवर्द्धनम् "उद्योगिनं पुरुषसिंहमुपैति लक्ष्मीः" इति न्यायेन शास्त्राविरुद्धोपायेन सम्पादितं द्रव्यं राज्ञां कोशगृहं पूरयतीति भावः । तत्र दृष्टान्तमाह मनसेति । नृ़णां मनुष्याणां चिन्तितं सङ्लल्पितं धनं सर्वं तथैवाविर्भूतं सत् यथा शुक्रस्य निचयवर्द्धनं भवति तथैवेत्यर्थः । जनस्य सङ्कल्पितार्थाः शुक्रस्य कोशं पूरयन्तीति प्रसिद्धिः । यद्वा शुक्रस्य मनसा चिन्तितं सङ्कल्पितं सर्वधनं तथैवाविर्भूय यथा शुक्रस्य निचयवर्द्धनं भवति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्र हेतुमाह--तदिति । निचयवर्धनं कोशवृद्धिकारकं धनं नृ़णां सारं बलं  
+तत्तस्माद्धनाद्धेतोः मनसा चिन्तितं सर्वं शुक्रस्य दैत्याचार्यस्येव  
+त्यक्तप्राकृतबन्धस्य पुरुषस्येव वा भवतीति शेषः, । शुक्रशब्दस्य  
+मुक्तपरत्वम् "सपर्यगाच्छुक्रमकायमव्रणम्" इत्यादिश्रुतिषु प्रसिद्धम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1744,6 +2676,12 @@ return.' Rama's saying is interpreted in this way giving a high priority to fore
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The sage, who prudent counsels know, 
+Explain and in a moment show.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1799,6 +2737,41 @@ the un-gettable itself is worthwhile.'
 
 “That object (_tam artham_) in pursuit of which a seeker (_arthī_) sets forth without hesitation (_saṃvrajaty avicārayan_)—that alone do rich masters of statecraft (_artha-śāstra-jñāḥ arthyāḥ_) declare to be true wealth (_artham_), O noble Lakṣmaṇa!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु तथापि विचार्य कर्तव्यं तत्राह-अर्थीति । अर्ध्य-
+
+मे प्रयोजनमित्याह-अजिनमिति ।  
+२८ ॥ ऽमसारगल्वर्कमुखः शङ्खमुक्तानिभोदरःऽ इति पाठे मसार इन्द्रनीलस्तस्य गल्वर्कश्चषकस्तदाकारास्यसंपुट इत्यर्थ इति तीर्थः । अनिरूप्य इदमित्थमिति निरूपयितुमशक्यः । पाठान्तरे यस्येत्यादि ।  
+अतोऽविचारितैवात्र प्रवृत्तिरित्याह-एतस्येति । अत्र विचारो न कर्तव्यः । एतन्मूलेन महतोऽर्थस्य सिद्धिरिति गूढतात्पर्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्त्विदम् अथापि विचार्य कार्यमिति चेत्तत्राह अर्थीति । अर्थी  
+असन्निहितार्थापेक्षी । "अर्थाच्चासन्निहिते" इति इनिप्रत्ययः । सः येन  
+अर्थकृत्येन अर्थकार्येण हेतुना अविचारयन् संव्रजति सम्यग्गच्छति  
+यद्वस्तुसौन्दर्यजातोपकारलोभेन पुरुषस्तत्साधने व्यग्रः प्रवर्तते  
+तमेवार्थं प्राहुः । अर्थशास्त्रज्ञाः नीतिशास्त्रज्ञाः । अर्थ्या  
+अर्थादनपेताश्च । "अर्थ्यो ऽभिज्ञार्थशालिनोः" इत्यजयः ।  
+"धर्मपथ्यर्थन्यायादनपेते" इति यत्प्रत्ययः । यस्य गुणप्रीतः पुरुषः  
+अभिनिविशते स एवार्थ इति नीतिशास्त्रज्ञा अर्थवन्तश्चाहुः । अय़ञ्च तथाविध  
+इति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमस्तु, अथापि विचार्य कर्तव्यमिति चेन्नेत्याह अर्थीति । अर्थयते प्रार्थयतीत्यर्थी, अपूर्ववस्तुकामः पुरुष इत्यर्थः । अविचारयन्नालोचनामकुर्वन् येनार्थकृत्येन अर्थसाधनेनोद्योगेन संव्रजति सम्यग्गच्छतीत्यर्थः । अर्थ्याः अर्थादनपेताः, अर्थसम्पादनचतुरा इति यावत् । अर्थशास्त्रज्ञानस्तमेवार्थं प्राहुः यद्वस्तु सौन्दर्यलोभेन पुरुषस्तत्साधने व्यग्रः प्रवर्तते स एवार्थः । अयंच मृगस्तथाविध इति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु को ऽयमिति निश्चित्य गन्तव्यमित्यत आह--अर्थीति । येनार्थकृत्येन  
+अर्थसाधककर्मणा अविचारयन् अल्पविचारं कुर्वन् अर्थी जनः संव्रजति  
+तमर्थशास्त्रज्ञाः नीतिनिपुणाः अत एव अर्थ्याः अर्थसाधनचतुराः  
+अर्थमर्थसाधकं प्राहुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1808,6 +2781,15 @@ the un-gettable itself is worthwhile.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This best of deer, this gem of all, 
+To yield his precious spoils must fall,
+
+And tender Sítá by my side 
+Shall sit upon the golden hide.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1853,6 +2835,36 @@ this juncture. This skin alone is the 'laudable wealth' 'worthwhile object' and 
 
 “Upon the priceless golden hide (_parārdhye kāñcana-tvaci_) of this jewel among deer (_etasya mṛga-ratnasya_), the slender-waisted Vaidehī (_sumadhyamā_) shall sit together with me (_upavekṣyati mayā saha_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्य परार्ध्यत्वमेव दर्शयति—नेति । क नोदे ल्या इयं त्वक्कादली । मृदूच्चकर्बुरनीलाग्ररोमा मृगविशेषः कदली । प्रियकी मृदूच्चमसृणघनरोमयुक्तो मृगः प्रियकस्तस्येयं प्रियकी । प्रवेणी अजविशेषसंबन्धिनी । आविकी अवित्वक् । प्रत्येकं नञुक्तिः सर्वथा सादृश्याभावबोधनाय । अनेनैतदीयत्वचा ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रत्नसुवर्णिनः मणयः सुवर्णानि च धातुषु भवन्तीति प्रसिद्धिः । तथाभूता विविधा धातवश्च धनानि करिमस्तकमुक्ताप्रभृतीनि महावने व्यवसायेन मृगयो योगेन राजभिः विचीयन्ते संगृह्यन्ते । यद्वा धनानि व्यवसायेन मृगयोद्योगेन महावने विचीयन्ते । नन्वु कुतो वने धनसङ्ग्रहप्रसक्तिरित्यत्राह-धातव इति । यस्मादुक्तरूपा विविधा धातवः सन्ति तस्मादित्यर्थः ।  
+एवं प्रयत्नसम्पाद्यं वस्त्वयमेव मृग इत्याभिप्रायेणाह-एतस्येति । मृगरत्नस्य मृगश्रेष्ठस्य । पराध्र्ये श्राघ्ये । काञ्चनत्वचि काञ्चनसदृशत्वचि । पुꣳल्लिङ्गत्वमार्षम् ।  
+पराध्र्ये अमूल्ये ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं प्रयत्नसम्पाद्यं वस्त्वयमेव मृग इत्यभिप्रायेणाह एतस्येति ।  
+मृगरत्नस्य मृगश्रेष्ठस्य । परार्घ्ये श्लाध्ये । काञ्चनत्वचि  
+काञ्चनसदृशत्वचि । पुल्ँलिङ्गत्वमार्षम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+परार्ध्ये अमूल्ये
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतस्येति । एतस्य मृगरत्नस्य मृगश्रेष्ठस्य परार्धे अत्युत्तमे काञ्चनत्वचि  
+सत्यां वैदेही उपवेक्ष्यति उपवेष्टुमिच्छति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1862,6 +2874,15 @@ this juncture. This skin alone is the 'laudable wealth' 'worthwhile object' and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ne'er could I find so rich a coat 
+On spotted deer or sheep or goat.
+
+No buck or antelope has such, 
+So bright to view, so soft to touch.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1921,6 +2942,38 @@ different than that of deer.
 
 “Neither the hide of the _kadalī_ deer, nor of the _priyaka_, nor a _praveṇī_ rug, nor a fleece of sheep&#x27;s wool (_āvikī_) could equal this [hide] in softness of touch (_sparśe &#x27;nena_)—such is my conviction!”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पराध्र्यत्वं विवृणोति-नेति । कदल्येव कादली मृगविशेषः । तल्लक्षणमुक्तं वैजयन्त्याम्- "कदली तु बिले शेते मृदुसूक्ष्मोचकर्बुरैः । नीलाग्रैर्लोमभिर्युक्ता सा विंशत्यङ्गुलायता । प्रियकी लोमभिर्युक्ता मृदुश्च मसृणैर्घनैः ॥ " इति । प्रवेणी आस्तरणविशेषः मृगविशेषो वा । अविरेव अविकः "अवेः कः" इति स्वार्थे कप्रत्ययः । तस्येयमाविकी तल्लोमनिर्मिता शाटीत्यर्थः । स्पर्शनेन मार्दवेन ।  
+कदल्येव कादली मृदूश्चकर्बुर नीलाग्रोममृगविशेषः । प्रियकी मृदूश्चमसृणघनरोममृगविशेषः । प्रियकी सुखस्पर्शो व्याघ्र इत्यन्ये । प्रवेणी आस्तरणम् । आविकम् अविवालनिर्मितः कम्बलविशेषः । एतस्य मृगचर्मणः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परार्ध्यत्वं विवृणोति नेति । कदल्येव कादली मृगाविशेषः । तल्लक्षणमुक्तं  
+वैजयन्त्याम् "कदली तु बिले शेते मृदुसूक्ष्मोच्चकर्बुरैः ।  
+नीलाग्रैर्लोमभिर्युक्ता सा विंशत्यङ्गुलायता । प्रियकी लोमभिर्युक्ता  
+मृदुश्च मसृणैर्घनैः ॥ " इति। प्रवेणी आस्तरणविशेषः मृगविशेषो वा। अविरेव  
+अविकः "अवेः कः" इति स्वार्थे कप्रत्ययः। तस्येयमाविकी तल्लोमनिर्मिता  
+शाटीत्यर्थः। स्पर्शनेन मार्दवेन
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कदल्येव कादली मृदच्चकर्बुरनीलाग्ररोममृगविशेषः । प्रियकी मृदूच्चमसृणघनरोममृगविशेषः । प्रियकी सुखस्पर्शो व्याघ्र इत्यन्ये । प्रवेणी आस्तरणम् । आविकम् अविवालनिर्मितः कम्बलविशेषः । एतस्य मृगचर्मणः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्र हेमुमाह--नेति । स्पर्शने स्पर्शे एतस्य मृगत्वचः सदृशी कादली  
+मृगविशेषत्वक् न प्रियकी च न प्रवेणी च न प्रियक्यादयो ऽपि  
+मृगविशेषत्वक्पराः । तथा च वैजयन्ती-- "कदली तु बिले शेते मृगी  
+रूक्षोच्चकर्बुरैः । नीलाग्रैर्लोमभिर्युक्ता सा विंशत्यङ्गुलायता ।  
+प्रियकी रोमभिर्युक्ता मृदूच्चमसृणैर्घनैः" इति एतस्येति सामान्ये नपुंसकम्  
+एतच्छब्देन मृगस्यैव परामर्शे कादल्यादिशब्दैर्मृगीविशेषाणामेव ग्रहणे च  
+एतच्छब्दस्य पुल्लिङ्गत्वमिति दिक्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1938,6 +2991,15 @@ Likening the deer to the celestial constellation Mṛgaśīrṣa, Rāma resolves
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This radiant deer and one on high 
+That moves in glory through the sky,
+
+Alike in heavenly beauty are, 
+One on the earth and one a star.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1996,6 +3058,28 @@ viz., killing the demon.
 
 “Both this glorious deer (_eṣa caiva mṛgaḥ śrīmān_) and that celestial one which courses through the sky (_yaś ca divyo nabhaś-caraḥ_)—both these two deer are divine (_ubhāv etau mṛgau divyau_): the starry deer [Mṛgaśīrṣa] and the earthly deer (_tārā-mṛga-mahī-mṛgau_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यश्च नभश्चरो मृगो मृगशिरोनक्षत्ररूपः । तदेवाह-तारामृगेति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दिव्यः श्राघ्यः । नभश्चरो मृगः मृगशीर्षः । दिव्यौ शोभमानौ ।  
+यश्च दिव्यो नभश्चरो मृगः मृगशीर्षनक्षत्रम् एतावुभौ
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यश्च दिव्यो नभश्चरो मृगः मृगशीर्षनक्षत्रम् एतावुभौ दिव्यौ देवतार्हौ अमानुषौ वा शौभनावित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एष इति । श्रीमानेषः मृगः यश्च नभश्चरो दिव्यः उभौ एतौ तारामृगमहीमृगौ  
+दिव्यौ क्रीडायोग्यौ एतेन तयोर्द्वयोरेव परस्परमुपमानोपमेयभावः सूचितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2005,6 +3089,12 @@ viz., killing the demon.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But, brother, if thy fears be true, 
+And this bright creature that we view
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2049,6 +3139,38 @@ in that way as a demon's wizardry, my duty also results in the elimination of th
 
 “Or even if this be just as you tell me (_yadi vāyaṃ tathā yan māṃ bhaved vadasi_), O Lakṣmaṇa—that ‘this is the illusion of a Rākṣasa (_māyaiṣā rākṣasasya_)’—its slaying must still be accomplished by me (_kartavyo &#x27;sya vadho mayā_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ लक्ष्मणमतमङ्गीकृत्यापि प्रवृत्तिमहयदि वेति । राक्षसमायैषा न मृग इति यथा मां वदसि । यदि वा तथैवैष भवेत्तथाप्यस्य वधो मया कर्तव्य एव । राक्षसवधस्य प्रतिज्ञातत्वात् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अर्थी असन्निहितार्थापेक्षी । "अर्थाच्चासन्निहिते" इति इनिप्रत्ययः । सः येन अर्थकृत्येन अर्थकार्येण हेतुना अविचारयन् संव्रजति सम्यग्गच्छाति यद्वस्तु सौन्दर्यजातोपकारलोभेन पुरुषस्तत्साधने व्यग्रः प्रवर्तते तमेवार्थं प्राहुः । अर्थशास्त्रज्ञाः नीतिशास्त्रज्ञाः । अर्थ्याः अर्थादनपेताश्च । "अर्थ्यौऽभिज्ञार्थशालिनोः" इत्यजयः । "धर्मपथ्यर्थन्यायादनपेते" इति यत्प्रत्ययः । यस्य गुणप्रीतः पुरुषः अभिनिविशते स एवार्थ इति नीतिशास्त्रज्ञा अर्थवन्तश्चाहुः । अयञ्च तथाविध इति भावः ।  
+आलोचनामकुर्वन् येनार्थकृत्येन अर्थसाधनेनोद्योगेन संव्रजति सम्यग्गच्छतीत्यर्थः । अर्थ्याः अर्थादनपेताः, अर्थसम्पादनचतुरा इति यावत् । अर्थशास्त्रज्ञास्तमेवार्थं प्राहुः-यद्वस्तुसौन्दर्यलोभेन पुरुषस्तत्साधने व्यग्रः प्रवर्तते स एवार्थः । अयंच मृगस्तथाविध इति भावः ।  
+मायैषा राक्षसस्येति यन्मां वदसि तथायं यदि भवेदेवमप्यस्य वधः कर्तव्य इत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं सीतामतमङ्गीकृत्य प्रवृत्तिरुक्ता । अथ लक्ष्मणमतमङ्गीकृत्याह यदि वेति  
+। मायैषा राक्षसस्येति यन्मां वदसि तथायं यदि वा भवेत् एवमप्यस्य वधो मया  
+कार्यः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मायैषा राक्षसस्येति यन्मां वदसि तथायं यदि भवेदेवमप्यस्य वधः कर्तव्य इत्यन्वयः ॥ ३।४३।३७,३८ ॥
+
+उत्थाय प्रादुर्भूय
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नन्वयं कपटमृगो न वास्तव इत्यत आह--यदीति । एषा राक्षसस्य माया इति मां  
+यत्त्वं वदसि अतः यदि अयं तथा राक्षसो भवेत् तर्हि अस्य वधो मया कर्तव्यः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2058,6 +3180,15 @@ in that way as a demon's wizardry, my duty also results in the elimination of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Be fierce Márícha in disguise, 
+Then by this hand he surely dies.
+
+For that dire fiend who spurns control 
+With bloody hand and cruel soul,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2100,6 +3231,18 @@ earlier when was on the prowl in the forests, thus he is eliminable. [3-43-39]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For by this cruel (_nṛśaṃsena_) and unchastened (_akṛtātmanā_) Mārīca, roaming through the forest in former times (_vane vicaratā pūrvam_), foremost sages were harmed (_hiṃsitā muni-puṃgavāḥ_).”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हनने हेतुत्वेन तदीयदौरात्म्यमाविष्करोति-एतेन हीति । नृशंसेन घातुकेन । अकृतात्मना दुष्टभावेन ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्र हेतुमाह--एतेनेति । यतः एतेन मारीचेन पूर्वं मुनिपुङ्गवा हिंसिताः  
+अनेन मृगयायां परमेष्वासाः बहवो जनाधिपाश्च निहतास्तस्मादयं मृगो वध्यः ।  
+श्लोकद्वयमेकान्वयि
 </details>
 </details>
 
@@ -2160,6 +3303,17 @@ The last word in second foot *mR^iga* is also identifiable with 'beast' thus a b
 
 “Rising up (_utthāya_), he has slain many great bow-wielding kings (_nihatāḥ parameṣvāsāḥ janādhipāḥ_) on the hunt (_mṛgayāyām_); therefore, this deer must be slain (_tasmād vadhyas tv ayaṃ mṛgaḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उत्थाय प्रादुर्भूयोत्प्लुत्य वा ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उत्थाय प्रादुर्भूय ।  
+उत्थाय प्रादुर्भूय ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2218,6 +3372,43 @@ going to Agastya's hermitage.
 
 “In former times here [in Daṇḍakāraṇya] (_purastād iha_), Vātāpi, treating ascetics with contempt (_paribhūya tapasvinaḥ_), used to slay twice-born sages from within their bellies (_udarastho dvijān hanti_), even as her own foetus kills a she-mule (_svagarbho &#x27;śvatarīm iva_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुरस्तात्पूर्वमिह दण्डकारण्ये । ‘स्वगर्भोऽश्वतरीमिव’ इति । अश्वतरी स्वगर्भेण म्रियत इति प्रसिद्धिः । अश्वतरी गर्दभादश्वायामुत्पन्नेति तीर्थः । अश्वतरी कर्कटीति परे । वृश्चिक इति कतकः । अत्राद्यव्याख्यैव ज्यायसी । तस्या गर्भस्योदरपाटनं विना न निःसरणमिति सर्वजनप्रसिद्धेः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पूर्वोक्तमपि वातापिवृत्तान्तं मारीचस्य मायाव्यापारे दृष्टान्तत्वेनाह-पुरस्तादिति । पुरस्तात् पूर्वस्मिन्काले । इह दण्डकारण्ये । अश्वतरो नाम गर्दभाश्वायामुत्पन्न इति वृत्तिकारः । "गोखरोऽश्वतरो मतः" इति हलायुधः । तत्स्व रूपमुक्तं शालिहोत्रीये-"खररूक्षस्वरास्तीक्ष्णाः खरशीलाः खराङ्घयः । " इति । तामश्वतरीं स्वगर्भो यथा हन्ति तथायमपि गर्भस्थो द्विजान् हन्ति । अश्वतरी वृश्चिकेत्यप्याहुः ।  
+पूर्वमुक्तमपि वातापिवृत्तान्तं मारीचस्य मायाव्यापारे दृष्टान्तत्वे नाह-पुरस्तादिति । पुरस्तात्पूर्वस्मिन् काले । इह दण्डकारण्ये । स्वगर्भोऽश्वतरी मिवेति । अश्वतरी गर्दभाद्धायामुत्पन्ना तां स्वगर्भ एव यथा हन्ति तद्वदयमपि उदरस्थो द्विजान् हन्ति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्वोक्तमपि वातापिवृत्तान्तं मारीचस्य मायाव्यापारे दृष्टान्तत्वेनाह  
+पुरस्तादिति पुरस्तात् पूर्वस्मिन्काले । इह दण्डकारण्ये । अश्वतरो नाम  
+गर्दभादश्वायामुत्पन्न इति वृत्तिकारः । "गोखरो ऽश्वतरो मतः" इति हलायुधः ।  
+तत्स्वरूपमुक्तं शालिहोत्रीये "खररूक्षस्वरास्तीक्ष्णाः खरशीलाः  
+खराङ्घ्रयः" इति । तामश्वतरीं स्वगर्भो यथा हन्ति तथायमपि गर्भस्थो द्विजन्  
+हन्ति । अश्वतरी वृश्चिकेत्यप्याहुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पूर्वमुक्तमपि वातापिवृत्तान्तं मारीचस्य मायाव्यापारे दृष्टान्तत्वेनाह पुरस्तादिति । पुरस्तात्पूर्वस्मिन् काले । इह दण्डकारण्ये । स्वगर्भो ऽश्वतरीमिवेति । अश्वतरी गर्दभादश्वायामुत्पन्ना तां स्वगर्भ एव यथा हन्ति तद्वदयमपि उदरस्थो द्विजान् हन्ति ॥ ३।४३।४०,४१ ॥
+
+समुत्थाने श्राद्धान्ते । तद्रूवं स्वकं रूपम् । उत्स्मयित्वा ईषत्स्मित्वा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मायाविनोस्या ऽवश्यं विघातो भवितेति बोधयन् इतिहासमाह--पुरस्तादिति ।  
+पुरस्तात्पूर्वम् इह अस्मिन् वने वातापिः तपस्विनो द्विजान् परिमूय  
+अनादृत्य उदरस्थः पूर्ववर्णितकपटेनोदरनिवासी सन् तपस्विनो द्विजान् हन्ति  
+अहन् तत्र दृष्टान्तः स्वगर्भः अश्वतरीं गर्दभादश्वायामुत्पन्नामिव  
+प्रसिद्धश्चाश्वतरीणां गर्भस्य मात्रुदरविदारणपूर्वकोत्पादः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2235,6 +3426,29 @@ Recounting how the great sage Agastya digested the arrogant demon Vātāpi, Rām
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Has roamed this forest and dismayed 
+The holiest saints who haunt the shade.
+
+Great archers, sprung of royal race. Pursuing in the wood the chase,
+
+Have fallen by his wicked art, 
+And now my shaft shall strike his heart.
+
+Vatápi, by his magic power 
+Made heedless saints his flesh devour,
+
+Then, from within their frames he rent 
+Forth bursting from imprisonment,
+
+But once his art in senseless pride 
+Upon the mightiest saint he tried,
+
+Agastya's self, and caused him taste 
+The baited meal before him placed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2282,6 +3496,17 @@ to the sage. [3-43-42]
 
 “Once, after a long time, out of greed (_cirāl lobhāt_) he approached the great sage Agastya (_āsasāda mahā-munim agastyam_), endowed with fiery energy (_tejasā yuktam_), and became his food (_bhakṣyas tasya babhūva ha_).”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भक्षः आहारः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स वातापिः महामुनिमगस्त्यमाससाद प्राप तस्य मुनेः स राक्ष्सः  
+भक्ष्यो बभूव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2291,6 +3516,18 @@ to the sage. [3-43-42]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Vátápi, when the rite* was o'er, 
+Would take the giant form he wore,
+
+But Saint Agastya knew his wile 
+And checked the giant with smile
+
+'Vatápi, thou with cruel spite 
+Hast conquered many an achorite
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2503,6 +3740,24 @@ _____________
 
 On प्रदक्षिणेन, **Govindarāja** (_Bhūṣaṇa_) and **Rāma Varmā** (_Tilaka_) gloss the epithet as “eminently capable” (अत्यन्तसमर्थेन, _Bhūṣaṇa_; समर्थेन, _Tilaka_), while **Śivasahāya** (_Śiromaṇi_) renders it “favorably disposed” (सानुकूलेन). Taking जटायुषा as an instrumental of accompaniment (सहार्थे तृतीया, _Bhūṣaṇa_), Rāma bids Lakṣmaṇa keep Sītā under his charge (परिगृह्य स्ववशीकृत्य) and remain wary of Rākṣasas in every direction (सर्वदिग्वर्तिरक्षोगणेभ्यः, _Tilaka_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समुत्थाने श्राद्धान्ते । तद्रूपं राक्षसं रूपम् । उत्स्मयित्वेषद्धसित्वा ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+समुत्थाने श्राद्धान्ते । तद्रूपं रक्षोरूपम् । उत्स्मयित्वा ईषत्स्मित्वा । लयभाव आर्षः ।  
+समुत्थाने श्राद्धान्ते । तद्रूपं स्वकं रूपम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समुत्थान इति । समुत्थाने श्राद्धावसाने तद्रूपं राक्षसरूपं कर्तुकामं  
+राक्षसरूपत्वेनोदरं विदार्य निस्सरणकाममित्यर्थः समीक्ष्य ज्ञात्वा  
+उत्स्मयित्वा उत्स्मित्य भगवानगस्त्यो वातापिमिदमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2512,6 +3767,12 @@ On प्रदक्षिणेन, **Govindarāja** (_Bhūṣaṇa_) and **R�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The noblest of the Brahman ask*-- 
+And now thy ruin comes at last'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2556,6 +3817,29 @@ therefore I have assimilated you.' So said sage Agastya to Vaataapi. [3-43-44]
 
 “‘Disregarding [sin] (_avigaṇya_), O Vātāpi, by your power (_tejasā_) you have overwhelmed the foremost of the twice-born (_paribhūtāḥ dvija-śreṣṭhāḥ_) in the world of the living; therefore, you have now been digested (_tasmād asi jarāṃ gataḥ_)!’”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अविगण्याविचार्य पापम् । तस्माद्द्विजपरिभवजपापेन । जरां जीर्णताम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अविगण्य अविचार्य पापमिति शेषः । जीवलोके भूलोके । जरां जीर्णताम् । इति  
+वातापिमब्रवीदिति पूर्वेणान्वयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अविगण्य अविचार्य, पापमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--त्वयेति । हे वातापे अविगण्य अविगणय्य अनादृत्य  
+द्विजश्रेष्ठाः परिभूताः विनाशिता इत्यर्थः, तस्माद्धेतोः जरां जीर्णतां  
+गतः प्राप्तो ऽसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2565,6 +3849,15 @@ therefore I have assimilated you.' So said sage Agastya to Vaataapi. [3-43-44]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now if my power he thus defies, 
+This giant, like Vatápi dies,
+
+Daring to scorn a man like me, 
+A self subduing devotee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2614,6 +3907,28 @@ as sage Agastya has eliminated demon Vaataapi, if that demon happens to get at m
 
 “Just like Vātāpi, O Lakṣmaṇa, that Rākṣasa shall surely cease to exist (_tad rakṣo na bhaved eva_)—he who would dare transgress (_yo &#x27;timanyeta_) one like me, ever steadfast in _dharma_ (_dharma-nityam_) and master of his senses (_jitendriyam_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यो मारीचो मद्विधमतिमन्येतातिक्रामेत्तद्रक्षोऽपि मारीचाख्यं वातापिरिव न भवेदेव न जीवेदेव ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तदिति रक्षःशब्दाभिप्रायेण नपुंसकत्वम् । अतिमन्येत अतिक्रामेत । मां गत इति । अगस्त्यो यथा अज रूपं वातापिं लोकहितार्थे नाशितवान् तथाहमपि मृगरूपमेनं हनिष्यामी त्यर्थः ।  
+एवं यो मद्विधमतिमन्येत तद्रक्षः मारीचः वातापिरिव न भवेत् किमिति काकुः । वातापिरिव मारीचोपि वधार्हः एवेत्यर्थः । अतिमन्येत अतिक्रामेत मा मां गतः प्रातः अयं मारीचः अगस्त्येन वातापिरिव हतो भवेदित्यन्वयः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवं यो मद्विधमतिमन्येत तद्रक्षः मारीचः वातापिरिव न भवेत् किमिति काकुः । वातापिरिव मारीचोपि वधार्ह एवेत्यर्थः । अतिमन्येत अतिक्रामेत मा मां गतः प्राप्तः अयं मारीचः अगस्त्येन वातापिरिव हतो भवेदित्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । हे लक्ष्मण मद्विघं मत्सदृशं यो ऽतिमन्येत अतिक्रमेत् सः तद्रक्षो  
+वातापिरिव न भवेत् म्रियेतेत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2623,6 +3938,24 @@ as sage Agastya has eliminated demon Vaataapi, if that demon happens to get at m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Yea, as Agastya slew the foe, 
+My hand shall lay Mancha low
+
+Clad in thine arms thy bow in hand, 
+To guard the Maithil lady stand,
+
+With watchful eye and thoughtful breast 
+Keeping each word of my behest
+
+I go, and hunting through the brake 
+This wondrous deer will bring or take.
+
+Yea surely I will bring the spoil 
+Returning from my hunter's toil
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2685,6 +4018,24 @@ by Ravana' etc. In fact, Rama is the person who is more beguiled by the deer.
 
 “Having encountered me (_mā gataḥ_), this one shall be slain just as Vātāpi was by Agastya (_bhaved dhato &#x27;yaṃ vātāpir agastyeneva_); remain here in full armour (_iha tvaṃ bhava saṃnaddhaḥ_), and with undivided attention (_yantritaḥ_) guard Maithilī!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उक्तमेवार्थं पुनराह दाढ्यीय-भवेदिति । मा मां गतः प्राप्तो मारीचोऽगस्त्येन वातापिरिव मया हतो भवेत् । भविष्यतीत्यर्थः । संनद्धो धनुःकवचादियुक्तः । यन्त्रितो यत्नवान्व्यापारान्तरहीनः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदिति रक्षःशब्दाभिप्रायेण नपुंसकत्वम् । अतिमन्येत अतिक्रामेत् । मां गत  
+इति । अगस्त्यो यथा अजरूपं वातापिं लोकहितार्थं नाशितवान् तथाहमपि  
+मृगरूपमेनं हनिष्यामीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भवेदिति । यतो ऽगस्त्येन वातापिरिव मां गतः अयं राक्षसो हतो भवेत् अतः इह  
+त्वं सन्नद्धो भव यन्त्रितो नियोजितस्त्वं मैथिलीं रक्ष च
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2745,6 +4096,39 @@ the deer. [3-43-47b, 48a]
 
 “Upon her depends whatever duty is ours (_asyām āyattam asmākaṃ yat kṛtyam_), O delight of the Raghus (_raghunandana_); I shall either slay this deer or capture it (_aham enaṃ vadhiṣyāmi grahīṣyāmy athavā mṛgam_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्माकं यत्कृत्यमावश्यकं कर्तव्यं तदस्यामेतद्रक्षणविषय आयत्तं स्थितम् । तन्मुख्यकृत्ये त्वं सावधानास्तिष्ठ । स्वकर्तव्यमाह—अहमिति । अत्र पूर्वश्लोकचतुर्थचरणश्लेषेणायन्त्रितो यन्त्रणया हीनोऽतियत्नरहितः सीतां रक्ष । यदस्माकं कृत्यमवतारग्रहणप्रयोजनं तदस्यामायत्तमनयैव साधनीयमित्यापि सूचितम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सन्नद्धः धनुःकवचादिसन्नाहयुक्तः । यन्त्रितः व्याक्षेपान्तरराहितः । अस्यामिति । अस्माकं यत्कृत्यमावश्यकं तत् सर्वमस्यामायत्तम् एतद्रक्षण प्रधानमित्यर्थः । एतन्मूलतया रावणवधादिकं कर्तव्यम् । इयं हि पूर्वं वेदवती भावे तथा सङ्कल्पितवतीत्यपि सूचयति ।  
+सन्नद्धः धनुःकवचादिसन्नाहयुक्तो भव । मैथिलीं यत्नतो रक्ष । कुतः? अस्यामिति । अस्माकं यत्कृत्यं तत्सर्वमस्यामायत्तं सीतारक्षणार्थमित्यर्थः ।
+
+अहमिति । यावद्रच्छामि गमिष्यामि । "यावत्पुरानिपातयोः" इति भविष्यदर्थे लट् ।  
+तर्हि त्वया करणीयं किमित्यत आह-अहमिति । अतः कारणान्मृगमानयितुं यावद्रच्छामि तावदिह सन्नद्धो भवेति पूर्वेण सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सन्नद्धः धनुःकवचादिसन्नाहयुक्तः । यन्त्रितः व्याक्षेपान्तररहितः ।  
+अस्यामिति । अस्माकं यत्कृत्यमावश्यकं तत् सर्वमस्यामायत्तम्  
+एतद्रक्षणप्रधानमित्यर्थः । एतन्मूलतया रावणवधादिकं कर्तव्यम् । इयं हि  
+पूर्वं वेदवतीभावे तथा, सङ्कल्पितवतीत्यपि सूचयति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सन्नद्धः धनुःकवचादिसन्नाहयुक्ता भव । मैथिलीं यत्नतो रक्ष । कुतः? अस्यामिति । अस्माकं यत्कृत्यं तत्सर्वमस्यामायत्तं सीतारक्षणार्थमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अस्यामिति । अस्माकं यत् कृत्यं तत् अस्यां मैथिल्यामायत्तम्  
+एतदधीनमित्यर्थः, अतः एनं मृगं ग्रहीष्यामि वधिष्यामि वा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2754,6 +4138,15 @@ the deer. [3-43-47b, 48a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+See, Lakshman how my contort's eyes 
+Are longing for the lovely prize
+
+This day it falls, that I may win 
+The treasure of so fair a skin.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2798,6 +4191,28 @@ that deer must be a mysterious being, hence, it will not survive now. [3-43-48]
 
 “Meanwhile, O Saumitri, I shall go swiftly to bring the deer (_yāvad gacchāmi mṛgam ānayituṃ drutam_); behold, O Lakṣmaṇa, Vaidehī&#x27;s longing fixed upon the deer&#x27;s hide (_vaidehyā mṛga-tvaci gatāṃ spṛhām_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यावद्गच्छामि । गमिष्यामीत्यर्थः । आनयितुमानेतुम् । तत्र हेतुः—पश्येति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अहमिति । यावद्गच्छामि गमिष्यामि । "यावत्पुरानिपातयोः" इति भविष्यदर्थे  
+लट्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तर्हि त्वया करणीयं किमित्यत आह अहमिति । अतः कारणान्मृगमानयितुं यावद्गच्छामि तावदिह सन्नद्धो भवेति पूर्वेण सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यावदिति । मृगमानयितुम् आनेतुं यावद्गच्छामि तावत् मृगत्वचि गतस्पृहां  
+वैदेहीं पश्य रक्षेत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2809,6 +4224,21 @@ that deer must be a mysterious being, hence, it will not survive now. [3-43-48]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Do thou and Sítá watch with care 
+Lest danger seize you unaware.
+
+Swift from my bow one shaft will fly; 
+The stricken deer will fall and die
+
+Then quickly will I stop the game 
+And bring the trophy to my dame.
+
+Jatavus, guardian good and wise, 
+Our old and faithful friend,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2865,6 +4295,51 @@ in deer, according to mythology.
 
 **50:** “While I strike down this spotted antelope with a single arrow (_yāvat pṛṣatam ekena sāyakena nihanmy aham_), O Lakṣmaṇa, having slain it and taken its hide (_hatvaitac carma cādāya_), I shall return quickly!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रधानया
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पश्येति । गतस्पृहां प्रात्तस्पृहाम् । प्रधानया प्रधानप्रयोजनभूतया न भविष्यति मारि-  
+प्रधानया श्रेष्ठया त्वचा उपलक्षित एष मृगो न भविष्यति,
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पश्येति । गतस्पृहां प्राप्तस्पृहाम् । प्रधानया प्रधानप्रयोजनभूतया न  
+भविष्यति मरिष्यतीत्यर्थः । अत्र सीताप्रार्थितमेव प्रधानप्रयोजनम्,  
+अन्यदानुषङ्गिकमित्यर्थः
+
+यावत्पृषतमेकेन सायकेन निहन्म्यहम् ।
+
+अप्रमत्तेनेति । सीतया हेतुभूतया आश्रमस्थेन ते त्वया अप्रमत्तेन भाव्यम्,  
+आश्रमस्थो ऽप्रर्मत्तः सन् सीतारक्षणं कुर्वित्यर्थः । पृषतं मृगम् ॥  
+३।४३।४८,४९ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रधानया श्रेष्ठया त्वचा उपलक्षित एष मृगो न भविष्यति, किन्तु रक्षोमायैव यद्यपि तथापि मृगत्वचि गतस्पृहां गता प्राप्ता स्पृहा यस्याः ताम् । वैदेहीं पश्येत्यन्वयः । यद्वा पश्येति मृगत्वचि गतस्पृहां वैदेहीं पश्य अत एव प्रधानया त्वचा हेतुभूतया एष मृगो न भविष्यति, मरिष्यतीत्यर्थः । मृगत्वचि सीतेच्छाया विद्यमानत्वान्मृगं हत्वा त्वचमेवानयिष्यामीति भावः
+
+सीतया हेतुभूतया ते त्वया आश्रमस्थेनापि त्वया अप्रमत्तेन भाव्यम्, आश्रमे ऽप्रमत्तः सन् सीताया रक्षणं कुर्वित्यर्थः । पृषतं चर्म आदायेत्यत्र सन्ध्यभाव आर्षः ॥ ३।४३।४८,४९ ॥
+
+प्रदक्षिणेन प्रकर्षेण दक्षिणः समर्थः तेन पक्षिणा जटायुषा सह अनुकूलेनेति वा । प्रदक्षिणं सर्वत एव, सर्वदिग्वर्तिराक्षसादिभ्य इत्यर्थः । शङ्कितस्सन् अप्रमत्तो भवेति शेषः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायाम् आरण्यकाण्डव्याख्यायां त्रिचत्वारिंशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्वचेति । प्रधानया मायामय्या त्वचोपलक्षित एष मृगो ऽद्य न भविष्यति  
+विनङ्क्ष्यतीत्यर्थः, अतो यावत्पृषतं हन्मि तावत् सीतया सीतारक्षणहेतुना  
+अप्रमत्तेन त्वया भाव्यम् । सार्धश्लोक एकान्वयी
+
+हत्वेति । हत्वा मृगं निहत्य चर्म तद्विषयक स्पृहामादाय छित्त्वा  
+निवर्त्येत्यर्थः । अवखण्डनार्थकदोरूपम् शीघ्रमेष्यामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2876,6 +4351,18 @@ in deer, according to mythology.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The best and strongest bird that flies, 
+His willing aid will lend
+
+The Maithil lady well protect, 
+For every chance provide,
+
+And in thy tender care suspect 
+A foe on every side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2940,6 +4427,28 @@ to Lakshmana and started to go after the deer [3-43-51]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Together with the auspicious (_pradakṣiṇena_), mighty, and wise bird Jaṭāyus (_atibalena pakṣiṇā jaṭāyuṣā buddhimatā ca_), O Lakṣmaṇa, take charge of Maithilī (_pratigṛhya maithilīm_) and remain vigilant (_bhavāpramattaḥ_), suspicious of every quarter at every moment (_pratikṣaṇaṃ sarvata eva śaṅkitaḥ_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमदारण्यकाण्डे  
+त्रिचत्वारिंशः सर्गः ॥ ४३ ॥
+
+प्रदक्षिणेन अत्यन्तसमर्थेन । जटायुषेति सहार्थे तृतीया । "वृद्धो यूना"  
+इति ज्ञापकात् । मैथिलीं परिगृह्य स्ववशीकृत्य सर्वतः शङ्कित एव  
+प्रतिक्षणमतिशङ्क्येवाप्रमत्तो भवेत्यन्वयः । अत्र पञ्चाशच्छ्लोकाः
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे रत्नमेखलाख्याने  
+आरण्यकाण्डव्याख्याने त्रिचत्वारिंशः सर्गः ॥ ४३ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रदक्षिणेनेति । प्रदक्षिणेन सानुकूलेन जटायुषा सह मैथिलीं परिगृह्य  
+प्रतिक्षणं शङ्कितः सन् अप्रमत्तो भव
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावारण्यकाण्डे  
+त्रिचत्वारिंशः सर्गः
 </details>
 </details>
 

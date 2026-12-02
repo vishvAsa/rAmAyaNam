@@ -42,6 +42,12 @@ Dwelling atop Mount Mālyavat after slaying Vālin and crowning Sugrīva, Rāma 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'See, brother, see' thus Ráma cried 
+On Mályavat's dark-wooded side,
+</details>
+
 <details><summary>मूलम्</summary>
 
 स तदा वालिनं हत्वा सुग्रीवमभिषिच्य च ।  
@@ -86,6 +92,25 @@ the elimination of Vali and enthronement of Sugreeva. [3-28-1]
 
 Having then slain Vālin and consecrated Sugrīva, Rāma, dwelling upon the ridge of Mount Mālyavat (_mālyavataḥ pṛṣṭhe_), spoke to Lakṣmaṇa:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स तदेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ रामः स्वस्याश्रितविश्लेषासहिष्णुत्वमन्यापदेशेन लक्ष्मणाय प्रदर्शयन्  
+वर्षर्तुवर्णनमारभते ऽष्टाविंशे स तथेत्यादि । सः,  
+यत्किञ्चिद्विरोधिनिरसनाश्रितसंरक्षणलाभेप्यसत्कल्पमेतन्मन्यमानः माल्यवतः  
+पूर्वं प्रस्रवणाख्यतयोक्तस्य गिरेः पृष्ठे उपरि वसन्, सर्वजनोज्जीवनाय  
+सन्निहित इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामोक्तिमुपक्रमते स इति । माल्यवतः पृष्ठे वसन् स रामः लक्ष्मणमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -95,6 +120,12 @@ Having then slain Vālin and consecrated Sugrīva, Rāma, dwelling upon the ridg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'A chain of clouds. like lofty hills, 
+The sky with gathering shadow fills.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -138,6 +169,34 @@ covered with mountainous clouds. [3-28-2]
 
 “This appointed season (_kālaḥ_), the time of the arrival of the rains (_jalāgamaḥ samayaḥ_), has now arrived; behold the sky (_nabhaḥ_) overcast with mountain-like clouds!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+करोत्येवेति भावः ।  
+४५ ॥ प्रणिधाय भाविकार्यमालोच्य । दर्शनं मतम् । प्रणिधानेन दृष्टार्थमित्यर्थः ।  
+४६ ॥ नचिरात् अविलम्बितम् । जलानि प्रपात्यन्तेऽस्मिन्निति जलप्रपातो वर्षाकालः । भवान् क्षमतां त्वं क्षमस्व । वर्षा कालकृतविरहवेदनां मा कुर्वित्यर्थः । रिपुनिग्रहे धृतः धैर्ययुक्तः ।  
+४७ ॥ सुग्रीवः प्रत्युपकारं करोतु वा मा वा, सद्यः शत्रुवधः कर्तव्य इति पुनः संजातकोपं रामं प्रत्याह-नियम्येति । चतुरो मासान् आषाढश्रावणभाद्रपदा श्वयुजान् । शरत् कार्तिकमासः । शत्रुवधे समुद्यमम् उत्साहम् । संवर्धयन् अभिवर्धयन् । समुद्यत इति पाठे संवर्तयन् मृगराजादीन्नाशयन् ।  
+४८ ॥ रामानु०-संवर्तयन् कालं यापयन् ।  
+४८ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामा० मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने सप्तविंशः सर्गः ।  
+अथ रामः स्वस्याश्रितविशेषासहिष्णुत्वमन्यापदेशेन लक्ष्मणाय प्रदर्शयन् अर्थवामिति । दर्शनं मतम् ।  
+४६ ॥ नचिरात् कर्ता करिष्यति ।  
+४७ ॥ ननु सुग्रीवः प्रत्युपकारं करोतु वा मा वा, अस्मत्कर्तव्यं रावणनिरसनमधुनैव करिष्याव इति क्रोधाविष्टं रामं पुनरुनयन् प्रत्याह-नियम्य कोपमिति । संवर्तयन् कालं सम्यज्ञापयन् । प्रतीक्ष्यताम् ।  
+४८ ॥ इति श्रीमहेश्वरतीर्थविर० श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां सप्तविंशः सर्गः ।  
+अयमिति । समयः सुग्रीवस्य स्थानावधित्वेन संकेतितः । सोयं जलागमः कालः वर्षाकालः । अद्य संप्राप्तः संप्रवृत्तः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वर्षर्तोर्धर्मो विरहिभिर्दुस्सह इति हृदि निधाय तल्लक्षणमाह अयमिति । समयः सुग्रीवावस्थानावधित्वेन सङ्केतितः सो ऽयं कालः अद्य सम्प्राप्तः सम्प्रवृत्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह अयमित्यादिभिः । जलागमः वृष्टिप्रापकः अत एव कालः  
+सर्वस्थित्युपदेशकः स प्रसिद्धो ऽयं समयः संप्राप्तः अतः गिरिसंनिभैः मेघैः  
+संवृतं नभः त्वं पश्य । काल इति उपदेशार्थककालधातुप्रकृतिककर्त्रजन्तः अत  
+एव न पौनरुक्त्यम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -153,6 +212,15 @@ covered with mountainous clouds. [3-28-2]
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 Bearing for 9 months the embryo fertilized by the sun's rays, having drunk the juice of the seas, the heaven births the elixir [of life]
+</details>
+
+<details><summary>Griffith</summary>
+
+Nine months those clouds have borne the load 
+Conceived from sunbeams as they glowed,
+
+And, having drunk the seas, give birth, 
+And drop their offspring on the earth.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -209,6 +277,44 @@ nava maasa dhR^itam sasyaanaam ShaD rasa sampatti hetu bhuutam shuddham udakam s
 
 Having drunk the water (_rasam_) of the oceans through the rays of the sun (_bhāskarasya gabhastibhiḥ_), the sky brings forth as its elixir (_rasāyanam_) the embryo borne for nine months (_navamāsadhṛtaṃ garbham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+२ ॥ समुद्राणां रसं जलं भास्करस्य गभस्तिभिर्योः पीत्वा कार्तिकादिनवमासधृतं गर्भं जलरूपं रसायनं लोकजीवातुभूतं प्रसूते त्यजति । गर्भमाहात्म्यात्समुद्रस्य क्षारस्यापि स्वादुता ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नवेति । द्यौः भास्करस्य गभस्तिभिः किरणैः । समुद्राणां रसं पीत्वा नवमासधृतं कार्त्तिकाद्यापाढपर्यन्तं नवमासधृतं रसायनं षड्रसानां कारणं गर्भं जलं प्रसूते जनयति । भास्करस्य गभस्तिभिरित्यनेन "याभिरादित्यस्तपति रश्मिभिस्ताभिः पर्जन्यो वर्षति" इति श्रुतिः सूच्यते । समुद्राणां रसमित्यनेन हंसस्य क्षीरनीरविभागचातुर्यवत् नीरलवणविभागसामर्थ्यं द्योत्यते । अत्र प्रस्तुतयोर्वर्षवृत्तान्तेन अप्रस्तुतस्यानेकनायकाहितवीर्यगर्भं भस्त्रिकाभिर्धृत्वा काले प्रेमास्पदमुत प्रसव कृद्धूवृत्तान्तस्य प्रतीतेः समासोक्तिरलंकारः । यदि सीता सन्निहिता सापीदानीं नवप्रसूतिः स्यादिति राममनोरथो गम्यते ।  
+द्यौः भास्करस्य गभस्तिभिः किरणैः समुद्राणां रसं पीत्वा नवमासधृतं कार्त्तिका द्याषाढपर्यन्तं नवमासधृतं रसायनं षड्रसानां कारणं गर्भं जलं प्रसूत इति योजना । "याभिरादित्यस्तपति रश्मिभिस्ताभिः पर्जन्यो वर्षति" इति श्रुतिरत्रानुसन्धेया ३ ॥ ४
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नवेति । द्यौः भास्करस्य गभस्तिभिः किरणैः समुद्राणां रसं पीत्वा नवमासधृतं  
+कार्तिकाद्याषाढपर्यन्तनवमासधृतं रसायनं षड्रसानां कारणं गर्भं जलं प्रसूते  
+जनयति । भास्करस्य गभस्तिभिरित्यनेन "याभिरादित्यस्तपति रश्मिभिस्ताभिः  
+पर्जन्यो वर्षति" इति श्रुतिः सूच्यते । समुद्राणां रसमित्यनेन हंसस्य  
+क्षीरनीरविभागचातुर्यवत् नीरलवणविभागसामर्थ्यं द्योत्यते । अत्र  
+प्रस्तुतद्योवर्षवृत्तान्तेनाप्रस्तुतस्यानेकनायकाहितवीर्यगर्भं  
+भस्त्रिकाभिर्धृत्वा काले प्रेमास्पदसुतप्रसवकृद्वधूवृत्तान्तस्य प्रतीतेः  
+समासोक्तिरलङ्कारः । यदि सीता सन्निहिता सापीदानीं नवप्रसूतिः स्यादिति  
+राममनोरथो गम्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+द्यौः भास्करस्य गभस्तिभिः किरणैः समुद्राणां रसं पीत्वा नवमासधृतं कार्त्तिकाद्याषाढपर्यन्तं रसायनं षड्रसानां कारणं गर्भं जलं प्रसूत इति योजना । "याभिरादित्यस्तपति रश्मिभिस्ताभिः पर्जन्यो वर्षति" इति श्रुतिरत्रानुसन्धेया ॥ ४।२८।३,४ ॥
+
+सन्ध्यारागेति । सन्ध्यारागोत्थितैः उत्थितसन्ध्यारागैः, अन्तरान्तरा समुद्भिन्नसन्ध्यारागैरिति यावत् । अत एव ताम्रैः । अन्तेषु पर्यन्तेषु अधिकपाण्डरैः । स्निग्धैः किञ्चिज्जलरससम्बन्धैः अभ्रपटच्छेदैः अभ्राण्येव पटच्छेदाः तैः । अम्बरमाकाशं कर्तृ । बद्धव्रणमिव, व्रणगोपनाय निहितेन घृतादिनेत्यर्थः । प्रतीयत इति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समयं वर्णयति नवेत्यादिभिः । द्यौराकाशं सूर्यस्य गभस्तिभिः किरणैः रसायनं  
+सर्वरसानां मूलं समुद्राणां रसं पीत्वा नवमासधृतं गर्भमिव प्रसूते ।  
+गर्भशब्द आचारक्विबन्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -218,6 +324,18 @@ Having drunk the water (_rasam_) of the oceans through the rays of the sun (_bh�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Easy it seems at such a time 
+That flight of cloudy stairs to climb,
+
+And, from their summit, safely won, 
+Hang flowery wreaths about the sun.
+
+Bee how the flash of evening's red 
+Fringes the fleecy clouds o'erhead
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -271,6 +389,32 @@ not at his side. Govindaraja.
 
 Ascending the firmament by the stairways of the clouds (_meghasopānapaṅktibhiḥ_), it is possible to adorn the sun (_divākaraḥ_) with garlands of _kuṭaja_ and _arjuna_ blossoms.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३ ॥ दिवाकरोऽलंकर्तुं शक्यम् । सुकर इत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शक्यमिति । मेघा एव सोपानानि तेषां पङ्क्तिभिरम्बरमारुह्य । कुटजार्जुनानां वार्षिकपुष्पाणां मालाभिः । दिवाकरम् अस्मत्कुलगुरुभूतसूर्यमध्ये सदा ध्येयं विष्णुम् । "अलंकारप्रियो विष्णुः" इति न्यायेनालंकर्तुं शक्यम् । लिङ्गसामान्ये नपुंसकम् । "सह पत्न्या विशालाक्ष्या नारायणमुपागमत्" इत्युक्तरीत्या सीतया सहारा वर्षतोर्धर्मो विरहिभिर्दुस्सह इति हृदि निधाय तल्लक्षणमाह-अयमिति । समयः । सुग्रीवावस्थानावधित्वेन संकेतितः सोयं कालः अद्य सम्प्राप्तः सम्प्रवृत्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शक्यमिति । मेघा एव सोपनानि तेषां पङ्क्तिभिरम्बरमारुह्य कुटजार्जुनानां  
+वार्षिकपुष्पाणां मालाभिः दिवाकरम् अस्मत्कृलगुरुभूतसूर्यमध्ये सदा ध्येयं  
+विष्णुम् "अलङ्कारप्रियो विष्णुः" इति न्यायेनालङ्कुर्तुं शक्यम् ।  
+लिङ्गसामान्ये नपुंसकम् । "सह पत्न्या विशालाक्ष्या नारायणमुपागमत्"  
+इत्युक्तरीत्या सीतया सहाराधनं न लब्धमित्युत्कण्ठा द्योत्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शक्यमिति । कुटजार्जुनमालाभिः कर्तृभिः मेघसोपानपङ्क्तिभिः  
+मेघरूपसोपानसमूहमार्गेण अम्बरमारुह्य दिवाकरो ऽलंकर्तुं शक्यम्, सामान्ये  
+नपुंसकम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -280,6 +424,12 @@ Ascending the firmament by the stairways of the clouds (_meghasopānapaṅktibhi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Till all the sky is streaked and lined 
+With bleeding wounds incarnadined,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -328,6 +478,32 @@ clouds, while the colour of spilt blood is still appearing on those dressings bo
 
 With smooth strips of cloud-cloth (_abhrapaṭacchedaiḥ_) coppery from the rising twilight glow (_saṃdhyārāgotthitaiḥ_) and pale at their borders, the sky looks as though its wound were bandaged (_baddhavraṇam iva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+४ ॥ संध्यारागोत्थितैरूद्धिन्नसंध्यारागैः, अतएव ताम्रैरन्तेषु पर्यन्तभागेषु श्वेतैः स्निग्धैः । किंचिज्जलसंबन्धात् । अभ्रपटच्छेदैरभ्ररूपैश्छिन्नपटैर्बद्धव्रणमिवेत्युत्प्रेक्षा ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वर्षर्तुवर्णनमारभतेऽष्टाविंशे-स तथेत्यादि । सः, यत्किंचिद्गिरोधिनिरसना श्रितसंरक्षणलाभेप्यसत्कल्पमेतन्मन्यमानः । माल्यवतः पूर्वं प्रस्रवणारुह्यतयोः कस्य गिरेः पृष्ठे उपरि वसन्, सर्वजनोज्जीवनाय सन्निहित इत्यर्थः ।  
+सन्ध्यारागोत्थितैः उत्थितसन्ध्यारागैः । आहिताग्न्यादित्वात् परनिपातः । वस्त्रखण्डपक्षे उत्थितसन्ध्यातुल्यरागैः अत एव ताम्रैः । अन्तेषु प्रान्तेषु । अधिकपाण्डरैः अत्यन्तशुभ्रैः । स्निग्धैः आर्द्रैः । अभ्रपटच्छेदैः अभ्राणि मेघा एव पटच्छेदाः वस्त्रखण्डाः तैः । बद्धव्रणं मिवाम्बरं भाति । उपमालंकारः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सन्ध्यारागोत्थितैः उत्थितसन्ध्यारागैः । आहिताग्न्यादित्वात् परनिपातः ।  
+वस्त्रखण्डपक्षे उत्थितसन्ध्यातुल्यरागैः अत एव ताम्रैः अन्तेषु प्रान्तेषु  
+अधिकपाण्डरैः अत्यन्तशुभ्रैः स्निग्धै आर्द्रैः अभ्रपटच्छेदैः अभ्राणि मेघा  
+एव पटच्छेदाः वस्त्रखण्डाः तैः बद्धव्रणमिवाम्बरं भाति । उपमालङ्कारः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सन्ध्येति । सन्ध्यारागोत्थितैः संध्यारागसंबद्धैः अत एव ताम्रैः अरुणैः  
+अन्तेषु च पाण्डुभिः श्वेतैः अभ्रपटच्छेदैः अभ्ररूपपटखण्डैः बद्धव्रणमिव  
+अम्बरमाकाशमभवदिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -337,6 +513,15 @@ With smooth strips of cloud-cloth (_abhrapaṭacchedaiḥ_) coppery from the ris
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Or the wide firmament above 
+Shows like a lover sick with love
+
+And, pale with cloudlets, heaves a sigh 
+ln the soft breeze that wanders by.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -388,6 +573,42 @@ and daubing of sandal pastes to cool off her yearning for love.
 
 Having the gentle breeze for its sighs (_mandamārutiniḥśvāsam_), smeared with the sandal-paste of twilight (_saṃdhyācandanarañjitam_), and pale with clouds (_āpāṇḍujaladam_), the sky shines like one afflicted by love (_kāmāturam iva_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+५ ॥ मन्दमारुत एव निःश्वासो यस्य तम् । संध्यारूपेण चन्दनेन हरिचन्दनेन रञ्जितम् । आपाण्डुजलदं प्रान्तपाण्डुजलदम् । जलदस्थाने कामातुरस्य कपोलादि ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तानि०—अम्बरस्य व्रणसंबन्धासम्भवा दतिशयोक्तिरलंकारः ।  
+मन्दमारुत एव निश्वासो यस्य तत् तथा । अनेन निरन्तरनिश्वासवत्त्वमुच्यते । सन्ध्या सन्ध्यारागः । स एव चन्दनं तेन रञ्जितम् आलिप्तम् । अनेन तापशान्तिकरशीतोपचार उक्तः । आपाण्डुजलदमित्यनेन विरहपाण्डुतोक्ता । अत एव कामातुरं कान्ताविरहपीडितमिवेत्युत्प्रेक्षा रूपकानु प्राणिता ।  
+मन्दमारुतेति निश्वासनैरन्तर्यम् सन्ध्याचन्देनेति शीतोपचारः, आपाण्डु इति विरहपाण्डुत्वं चोक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मन्दमारुत एव निश्वासो यस्य तत् तथा । अनेन निरन्तरनिश्वासवत्त्वमुच्यते ।  
+सन्ध्या सन्ध्यारागः । स एव चन्दनं तेन रञ्जितम् आलिप्तम् । अनेन  
+तापशान्तिकरशीतोपचार उक्तः । आपाण्डुजलदमित्यनेन विरहपाण्डुतोक्ता । अत एव  
+कामातुरं कान्ताविरहपीडितमिवेत्युत्प्रेक्षा रूपकानुप्राणिता
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मन्दमारुतेति निश्वासनैरन्तर्यम्, सन्ध्याचन्दनेति शीतोपचारः, आपाण्डु इति विरहपाण्डुत्वं चोक्तम् ॥ ४।२८।६,७ ॥
+
+मेघोदरेति । "शक्यमञ्जलिभिः पातुम्" इत्यनेन शैत्यमान्द्यसौरभ्यभूयस्त्वादादरातिशयेनाञ्जलिभिरादाय पातुं शक्यत इत्युच्यते ॥ ४।२८।८,९ ॥
+
+मेघेति । धारायज्ञोपवीतिनः निर्झरधारोपवीतिनः । मारुतापूरितगुहा इत्यनेन शब्दहेतुत्वमुच्यते । प्राधीता इव अध्येतुमुपक्रान्ता इव
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मन्देति । मन्दमारुत एव निश्वासो यस्य तत् सन्ध्याचन्दनरञ्जितं  
+सन्ध्यारूपचन्दनचर्चितम् आपाण्डुजलदम् ईषत्पाण्डुजलदविशिष्टम् अम्बरं  
+कामातुरमिव भाति । ईषत्पाण्डुजलदस्य कपोलरूपकत्वं तेन वियुक्तत्वं व्यज्यते
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -405,6 +626,15 @@ Rāma sees Sītā's grief in the steaming earth and flashing lightning, while mo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+See, by the fervent heat embrowned, 
+How drenched with recent showers, the ground
+
+Pours out in floods her gushing tears, 
+Like Sítá wild with torturing fears.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -457,6 +687,30 @@ is like Seetha who is also in the same predicament of earth, as the heat called 
 
 “Scorched by the summer heat (_gharmaparikliṣṭā_) and drenched with fresh rainwater (_navavāripariplutā_), this earth (_mahī_) releases rising vapor (_bāṣpam_), just as Sītā, tormented by grief (_śokasaṃtaptā_), sheds tears.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+६ ॥ घर्मेण रवितेजसा परिक्लिष्टा संतप्ता । बाष्पमूष्माणं बाष्पं नेत्रजलं च ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एषेति । घर्मेण श्रीष्मसंतापेन । सीतापक्षे विरहतापेन । परि क्लिष्टा नववारिभिः परिप्लुता सिक्ता । सीतापक्षे अश्रुक्लिन्ना । बाष्पम् ऊष्मम् अश्रुजलं च विमुञ्चति । प्रथमजलनिपाते हि भूमेरूष्मा समुद्भवति । शेषालंकारः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एषेति । घर्मेण ग्रीष्मसन्तापेन । सीपापक्षे विरहतापेन । परिक्लिष्टा  
+नववारिभिः परिप्लुता सिक्ता । सीतापक्षे अश्रुक्लिन्ना । बाष्पम् ऊष्म  
+अश्रुजलं च विमुञ्चति । प्रथमजलनिपाते हि भूमेरूष्मा समुदञ्चति ।  
+श्लोषालङ्कारः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एषेति । धर्मपरिक्लिष्टा धर्मेण संतप्ता अनन्तरं नववारिपरिप्लुता एषा मही  
+शोकसंतप्ता सीतेव बाष्पं विमुञ्चति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -466,6 +720,18 @@ is like Seetha who is also in the same predicament of earth, as the heat called 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+So softly blows this cloud-borne breeze 
+Cool through the boughs of camphor trees
+
+That one might hold it in the cup 
+Of hollowed hands and drink it up.
+
+See, brother, where that rocky steep, 
+Where odorous shrubs in rain-drops weep,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -509,6 +775,30 @@ such as these breezes are it is possible to have a draught of them with the bowl
 
 Released from the bellies of the clouds (_meghodaravinirmuktāḥ_), cool as camphor-petals (_karpūradalaśītalāḥ_), and fragrant with _ketaka_ blossoms (_ketakagandhinaḥ_), the breezes can almost be drunk with cupped palms (_añjalibhiḥ pātum_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+७ ॥ मेघैः स्वोदराद्विनिर्मुक्ता इति मन्दता । कर्पूरलिसद्दलवच्छीतलाः केतकगन्धिनो वाताः । अञ्जलिभिः पातुमित्यादरातिशयादुक्तिः । जलवच्छ्रान्तिहरत्वाच्च ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मेघेति । मेघेत्यादिना मान्यमुक्तम् । कल्हारेत्यादिना शैत्य सन्ध्यारागेति । सन्ध्यारागोत्थितैः उत्थितसन्ध्यारागैः, अन्तरान्तरा समुद्भिन्न सन्ध्यारागैरिति यावत् । अत एव ताम्रैः । अन्तेषु पर्यन्तेषु अधिकपाण्डरैः । स्निग्धैः किञ्चिज्जलरससम्बन्धैः अभ्रपटच्छेदैः अभ्राण्येव पटच्छेदाः तैः । अम्बर माकाशं कर्तृ । बद्धव्रणमिव, व्रणगोपनाय निहितेन वृतादिनेत्यर्थः । प्रतीयत इति शेषः ।  
+मेघोदरेति । "शक्यमञ्जलिभिः पातुम्" सओ—मेघोदरविनिर्मुक्ता इत्यनेन बहुदूरागमनेन मान्यं सूचयति । कल्हारदलवच्छीतलः । केतक्या गन्ध इव गन्ध एषामस्तीति केतकिगन्धिनः । एतादृशवाता अनेकवारम् अञ्जलिभिरादाय पातुं शक्यं शक्याः, "मुख नासिकावचनः—" इति सूत्रभाष्यकैयटादिदिशा "शक्यं क्षुदपहन्तुम्" इतिवच्छक्यमित्युपपन्नं पदसंस्कारपक्ष इति ज्ञेयम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मेघेति । मेघेत्यादिना मान्द्यमुक्तम् । कह्लारेत्यादिना शैत्यसौरभ्ये ।  
+एवं गुणत्वात् वाताः आदरातिशयेन अञ्जलिभिरादाय पातुं शक्यम् ।  
+अतिशयोक्तिरलङ्कारः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मेघेति । मेघोदरविनिर्मुक्ताः मेघोदरादागताः अत एव कर्पूरदलशीतलाः  
+कर्पूरलिप्तदलवत् शीतलाः केतकगन्धिनो वाताः अञ्जलिभिः पातुं शक्या इव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -518,6 +808,12 @@ Released from the bellies of the clouds (_meghodaravinirmuktāḥ_), cool as cam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Shows like Sugríva when they shed 
+Tne royal balm upon his head.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -569,6 +865,31 @@ by rainy downpours.
 
 This mountain with blossoming _arjuna_ trees (_phullārjunaḥ śailaḥ_), perfumed by _ketaka_ flowers, is consecrated by rain-streams (_dhārābhir abhiṣicyate_) like Sugrīva with his foe quelled (_śāntāriḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+८ ॥ फुल्लाः पुष्पिता अर्जुना यस्मिन् । धारा जलधाराः । अत्र शैलस्यारिवंनदाहकत्वाद्दावाग्निः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+धनं न लब्धमित्युत्कण्ठा द्योत्यते ।  
+तनि०—अञ्जलिभिः पातुं शक्यमिति वाता वयवानामतिप्रश्लिष्टावयवत्वमतिशीतलत्वं च व्यञ्जितम् ।  
+फुल्लार्जुन इत्यनेन मालालंकृतत्वमुच्यते । केतकैरधिवासित इत्यनेन चन्दनादिमत्त्वं च सुग्रीवस्य सूच्यते । शान्तारिरित्यनेन शैलस्य निस्तापत्वमुक्तम् । बिम्बप्रति बिम्बभावेन साम्यप्रतिपादनादुपमालंकारः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+फुल्लार्जुन इत्यनेन मालालङ्कृतत्वमुच्यते । केतकैरधिवासित इत्यनेन  
+चन्दनादिमत्त्वं च सुग्रीवस्य सूच्यते । शान्तारिरित्यनेन शैलस्य  
+निस्तापत्वमुक्तम् । बिम्बप्रतिबिम्बभावेन साम्यप्रतिपादनादुपमालङ्कारः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एष इति । फुल्लाः प्रफुल्ँलिताः अर्जुना यस्मिन् सः केतकैरभिवासित एष शैलः  
+शान्तारिः सुग्रीव इव धाराभिरभिषिच्यते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -584,6 +905,28 @@ This mountain with blossoming _arjuna_ trees (_phullārjunaḥ śailaḥ_), perf
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 Wearing the black-antelope skin of [monsoon] clouds, the ritual thread of [rainfed] streams, with caves [resounding] with the winds, the mountains are like students.
+</details>
+
+<details><summary>Griffith</summary>
+
+Like students at their task appear 
+These hills whose misty peaks are near:
+
+Black deerskin garments wrought of cloud 
+Their forms with fitting mantles shroud,
+
+Each torrent from the summit poured 
+Supplies the place of sacred cord.
+
+And winds that in their caverns moan. [^gr4_4_28_p1_n1] [^gr4_4_28_p1_n2] [^gr4_4_28_p1_n3]
+
+[^gr4_4_28_p1_n1]: Mályavat: "The name of this mountain appears to me to be erroneous, and I think that instead o£ Mályavat should be read Malayavat, Malaya is a group of mountains situated exactly in that southern part of India where Ráma now was. while Mályavat is placed to the north east." GORRESIO.
+
+[^gr4_4_28_p1_n2]: Mantles of the skin of the black antelope were the prescribed dress of ascetics and religious students.
+
+[^gr4_4_28_p1_n3]: The sacred cord worn as the badge of religious initiation by men of the three twice-born castes.
+
+Sound like the voice's undertone.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -641,6 +984,32 @@ brahmacaariNaam kR^iShNa ajina yaj~nopaviita aadi dhaaraNam dharma iti uktam - d
 
 Wearing dark deerskins of clouds (_meghakṛṣṇājinadharāḥ_), sacred threads of rain-streams (_dhārāyajñopavītinaḥ_), and caves resonant with wind (_mārutāpūritaguhāḥ_), the mountains look like students who have commenced Vedic recitation (_prādhītā iva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+९ ॥ धारा वर्षधारास्तद्रूपयज्ञोपवीतधराः । मारुतापूरितत्वेन शब्दवत्ता । प्राधीताः । उपक्रान्ताध्ययना बटव इवेत्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मेघा एव कृष्णाजिनानि तेषां धराः नीलवर्णतया तद्रूपणम् । शुभ्रत्वेन धाराया उपवीतत्वरूपणम् । धारा निर्झरधाराः । मारुतापूरितगुहा इत्यनेन शब्दहेतुवायुमत्कण्ठत्वमुच्यते । प्राधीताः प्रकर्षेणाध्येतुमुपक्रान्ताः । आदिकर्मणि क्तः । रूपकानुप्राणित उपमालंकारः ।  
+मेघेति । धारायज्ञोपवीतिनः निर्झरधारोपवीतिनः । मारुता पूरितगुहा इत्यनेन शब्दहेतुत्वमुच्यते । प्राधीता इव अध्येतुमुपक्रान्ता इव ॥ १० — १२ स०—प्रतिभाति मे । स्फुरन्तीरावणस्याङ्के इति । अस्यापत्यम् इः चतुर्मुखः, तं रावयतीति इरावणः । "स माषामकरोत्" इति श्रुतेः । एतादृशस्य मे अङ्के स्फुरन्ती तपस्विनी वैदेहीव प्रतिभाति स्वस्य नीलमेवसदृशत्वादिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मेघा एव कृष्णाजिनानि तेषां धराः नीलवर्णतया तद्रूपणम् । शुभ्रत्वेन धाराया  
+उपवीतत्वरूपणम् । धारा निर्झरधाराः । मारुतापूरितगुहा इत्यनेन  
+शब्दहेतुवायुमत्कण्ठत्वमुच्यते । प्राधीताः प्रकर्षेणाध्येतुमुपक्रान्ताः ।  
+आदिकर्मणि क्तः । रूपकानुप्राणित उपमालङ्कारः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मेघेति । मेघकृष्णाजिनधराः मेघरूपकृष्णाजिनधारिणः धारा एव यज्ञोपवीतानि  
+तद्वन्तः मारुतेन आपूरिता गुहा येषां ते पर्वताः प्राधीताः आरब्धाध्ययना इव  
+आसन्निति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -650,6 +1019,17 @@ Wearing dark deerskins of clouds (_meghakṛṣṇājinadharāḥ_), sacred thre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From east to west red lightnings flash,
+
+And, quivering neath the golden lash, 
+The great sky like a generous steed
+
+Groans inly at each call to speed 
+Yon lightning, as it flashes through
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -695,6 +1075,33 @@ of thunders holding out against its inly throes. [3-28-11]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Lashed all over by lightning-flashes (_vidyudbhir abhitāḍitam_) as if by golden whips (_kaśābhir iva haimībhiḥ_), the sky, with its inner rumble of thunder (_antaḥstanitanirghoṣam_), seems to groan in pain (_savedanam iva_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१० ॥ अन्तर्गतस्तनितरूपो निर्घोषः कशाप्रहारे क्रियमाणः शब्दो यस्य तत् । सवेदनमित्यस्योत्तमाश्वमिति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कशाभिरिति । विद्युद्भिरेव हैमीभिः कशाभिः व्यस्त रूपकम् । ताडितमिव स्थितम् । स्तनितमेव निर्घोषो यस्य तत् । अत एव अन्तः सवेदनमिवाम्बरं भाति । कशाभिघातेन उच्चैरधीयानसखेदमाणवक साम्यमुच्यते । उपमोत्प्रेक्षारूपकाणामङ्गाङ्गिभावेन सङ्करः ।
+
+तनि०—अन्तः सन्निहितशब्देन अधीयमानवेदानां माणवकानां कशाघातजनितरुदितं गुरूच्चारणानु चारणशब्दमिश्रमित्युच्यते ।  
+स्फुरन्ती चलन्ती । तपस्विनी शोच्या ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कशाभिरिति । विद्युद्भिरेव हैमीभिः कशाभिः व्यस्तरूपकम् । ताडितमिव स्थितम्  
+। स्तनितमेव निर्घोषो यस्य तत् । अत एव अन्तः सवेदनमिवाम्बरं भाति ।  
+कशाभिघातेन उच्चैरधीयानसखेदमाणवकसाम्यमुच्यते ।  
+उपमोत्प्रेक्षारूपकाणामङ्गाङ्गिभावेन सङ्करः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कशाभिरिति । विद्युद्भिरन्तःस्तनितनिर्घोषमम्बरं हैमीभिः कशाभिस्तोत्रैः  
+अभिताडितं सवेदनमश्वमिव पश्येति शेषः
 </details>
 </details>
 
@@ -749,6 +1156,12 @@ of Ravana. [3-28-12]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The lightning flashing (_vidyut sphurantī_) against the dark cloud (_nīlameghāśritā_) appears to me like poor Vaidehī (_vaidehīva tapasvinī_) struggling upon Rāvaṇa&#x27;s lap (_rāvaṇasyāṅke_).”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नीलेति । नीलमेघाश्रिता स्फुरन्ती विद्युत् रावणस्याङ्के स्थाने स्फुरन्ती  
+वैदेहीव मे प्रतिभाति
 </details>
 </details>
 
@@ -810,6 +1223,47 @@ have their planets and even their moon lost, and they look as though begrimed wi
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “These quarters of the sky (_diśaḥ_), dear to those possessed by love (_manmathavatāṃ hitāḥ_), are obscured (_pratihatāḥ_), as though smeared with clouds (_anuliptā iva ghanaiḥ_), their planets and moon vanished (_naṣṭagrahaniśākarāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१२ ॥ घनै-
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कांचिदित्यादिसार्धश्लोक एकान्वयः । बाष्पाभिसंरुद्धान् अभिनवजलकण सेचनसमुत्थनिदाघोष्मसमावृतान् । कामुकपक्षे आनन्दबाष्पवतः । वर्षा गमेन समुत्सुकान् आप्यायितान् । अन्यत्र त्रीसङ्गमसन्तुष्टान् । गिरिसानुषु पुष्पितान् । अन्यत्र सहासान् । अत एव मम शोकाभिभूतस्य काम संदीपनान् । अन्यरतिदर्शनस्योद्दीपनत्वादिति भावः । अनेन केषुचिदस्म दीयेषु ब्रह्मानुभवसंतुष्टेषु सत्सु केषांचिदस्मदनुभवाभावो ममातीव दुःसह इत्युक्तम् ।  
+बाष्पाभिसंरुद्धान् नववारिपरिप्लुत महीसमुद्गतोष्मणावृतत्वात् ।
+
+अथ भगवत्कटाक्षफलमन्यापदेशेन दर्शयति–रज इत्या दिना । रज इत्युपलक्षणम् । रजस्तमसी प्रकान्ते । वायुशब्देन सततसंसार गतिर्जन इत्युच्यते । सहिम इति शीतलहृदयत्वम् । निदाघैत्यादिना आध्या त्मिकादितापशान्तिः । यात्रा संसारगतिः । स्वदेशान् स्वप्राप्यभूतपरमपदम् । स्वभावार्थस्तु स्पष्ट एव ।  
+सहिमः सशीकरः । निदाघदोषा ऊष्मस्वेदादयः ।
+
+घनैरनुलिता इव स्थिताः । नष्टग्रहनिशाकराः अहश्शुक्रादियहचन्द्राः । "नष्टा अदर्शने" इत्यस्मान्निष्ठा । यद्वा नष्टग्रहः ग्रहणरहितः, अहश्यमान इत्यर्थः । ताहशचन्द्रो यासु ताः । अत एव प्रतिहताः अज्ञातप्राच्युदीच्यादि दिशाविभागाः । ता इमाः दिशः । मन्मथवतां सशृङ्गीकाणाम् । हिताः सुखकराः; विरहिणां तु दुःखकरा इत्यर्थः । यद्वा मन्मथवतां अभिसारिकजनानां हिताः ।  
+रामानु०-रज इति । सहिमः सशीकरः । स्थिताः इमा इति । घनैरनुलिता इव स्थिताः नष्टग्रहनिशाकराः अत एव प्रतिहताः प्रतिहिंता पाताः, अपरिज्ञातप्राच्योदीच्यादिविभागा इत्यर्थः । ता इमा दिशः मन्मथवतां मन्मथोत्सववताम्, सशृङ्गीकाणामिति यावत् । हिताः सुखकराः; विरहिणां तु दुःखकरा इति भावः ।  
+मानस वासलुब्धाः हंसाः संप्रास्थिताः । वर्षभीततया कचिच्छीनाः । परमहंसा ध्यानां संन्यासिनां चातुर्मास्यतया सञ्चारनिवृत्तिर्द्योत्यते । चक्रवाकाः कामोद्रेकेण प्रियासमन्विता भवन्ति । यानासंपतने हेतुः अभीक्ष्णेति । यानानि शकटरथादीनि । संप्रास्थिता इत्यनेन कृतवैराग्यत्वमुच्यते । प्रियान्विता इति भगवद्भक्तिः । अभीक्ष्णेत्यादिना भगवत्कटाक्षेण निवृत्तकर्मत्वमुच्यते ।  
+मानसवासलुब्धाः मानसे सरसि वासाय लुब्धाः । यानानि रथशकटादीनि । न संपतन्ति न भ्रमन्ति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+घनैरनुलिप्ता इव स्थिताः । नष्टग्रहनिशाकराः अदृष्टशुक्रादिग्रहचन्द्राः ।  
+"णश अदर्शने" इत्यस्मान्निष्ठा । यद्वा नष्टग्रहः ग्रहणरहितः, अदृश्यमान  
+इत्यर्थः । तादृशश्चन्द्रो यासु ताः । अत एव प्रतिहताः  
+अज्ञातप्राच्युदीच्यादिदिशाविभागाः ता इमाः दिशः मन्मथवतां सस्त्रीकाणां  
+हिताः सुखकराः, विरहिणां तु दुःखकरा इत्यर्थः । यद्वा मन्मथवताम्  
+अभिसारिकजनानां हिताः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इमा इति । घनैरनुलिप्ता इव स्थिताः नष्टग्रहनिशाकराः अत एव प्रतिहताः प्रतिहतिं प्राप्ताः, अपरिज्ञातप्राच्योदीच्यादिविभागा इत्यर्थः । ता इमा दिशः मन्मथवतां मन्मथोत्सववताम्, सस्त्रीकाणामिति यावत् । हिता सुखकराः, विरहिणां तु दुःखकरा इति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इमा इति । घनैर्मेघैरनुलिप्ताः अत एव नष्टग्रहनिशाकराः अदृष्टग्रहचन्द्राः  
+अत एव प्रतिहता इव इमा दिशः मन्मथवतां हिताः  
+उद्दीपकचन्द्रादिदर्शनाभाववत्तया हिता एवेत्यर्थः
 </details>
 </details>
 
@@ -880,6 +1334,35 @@ path.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Behold, O Saumitri, upon the mountain plateaus (_girisānuṣu_), the blossoming _kuṭaja_ trees (_kuṭajān puṣpitān_), enveloped here and there in rising vapor (_bāṣpābhisaṃruddhān_) and eager at the arrival of the rains—standing there to inflame the desire (_kāmasaṃdīpanān_) of me who am overwhelmed by grief!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बाष्पाभिसंरुद्धान्नववारिसेकज महीसमुद्गताष्मणा वृतान्र्वषाया आगमेन समुत्सुकान्सहर्षान्सानुषु स्थितानित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्वचिदित्यादिसार्धश्लोक एकान्वयः । बाष्पाभिसंरुद्धान्  
+अभिनवजलकणसेचनसमुत्थनिदाधोष्मसमावृतान् । कामुकपक्षे आनन्दबाष्पवतः ।  
+वर्षागमेन समुत्सुकान् आप्यायितान् अन्यत्र स्त्रीसङ्गमसन्तुष्टान्  
+गिरिसानुषु पुष्पितान् अन्यत्र सहासान् अत एव मम शोकाभिभूतस्य  
+कामसन्दीपनान्, अन्यरतिदर्शनस्योद्दीपनत्वादिति भावः । अनेन  
+केषुचिदस्मदीयेषु ब्रह्मानुभवसन्तुष्टेषु सत्सु केषाञ्चिदस्मदनुभवाभावो  
+ममातीव दुःसह इत्युक्तम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+बाष्पाभिसंरुद्धान् नववारिपरिप्लुतमहीसमुद्गतोष्मणावृतत्वात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्वचिदिति । क्वचित्स्थले बाष्पाभिसंरुद्धान् बाष्पैः  
+नवजलसेकजनितपार्थिवाद्युष्माभिः अभिसंरुद्धान् व्याप्तान्  
+वर्षागमसमुत्सुकान् पुष्पितान् शोकाभिभूतस्य मम कामसन्दीपनान् गिरिसानुषु  
+स्थितान् कुटजान् पश्य । सार्धश्लोक एकान्वयी
 </details>
 </details>
 
@@ -961,6 +1444,32 @@ salvation.
 
 The dust has settled (_rajaḥ praśāntam_), the wind today is cool with mist (_sahimo&#x27;dya vāyuḥ_), and the afflictions of summer heat (_nidāghadoṣaprasarāḥ_) have subsided; the campaigns of kings (_vasudhādhipānāṃ yātrāḥ_) have halted, and travelers abroad (_pravāsinaḥ_) return to their homelands.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सहिमः सशितः । निदाघस्य ग्रीष्मस्य दोषप्रसरास्तापादयः । स्थिता स्तब्धा । निवृत्तेति यावत् । स्वदेशान्यान्ति । प्रियावियुक्तैः स्थातुमशक्यत्वात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ भगवत्कटाक्षफलमन्यापदेशेन दर्शयति रज इत्यादिना । रज इत्युपलक्षणम् ।  
+रजस्तमसी प्रक्रान्ते । वायुशब्देन सततसंसारगतिर्जन इत्युच्यते । सहिम इति  
+शीतलहृदयत्वम् । निदाघेत्यादिना आध्यात्मिकादितापशान्तिः । यात्रा  
+संसारगतिः । स्वदेशान् स्वप्राप्यभूतपरमपदम् । स्वभावार्थस्तु स्पष्ट एव
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सहिमः सशीकरः । निदाघदोषा ऊष्मस्वेदादयः । स्थिताः निवृत्ताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रज इति । रजः धूलिः प्रशान्तं वृष्ट्या निवृत्तं सहिमः सशीतः वायुर्वातीति  
+शेषः, अत एव निदाघदोषप्रसराः निदाघदोषाणां तापादीनां प्रसराः विस्ताराः  
+प्रशान्ताः अत एव वसुधाधिपानां यात्रा स्थिता निवृत्तेत्यर्थः, अत एव  
+प्रवासिनो नराः स्वदेशान् यान्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1037,6 +1546,34 @@ the seekers to seek the Supreme, without any bickerings due from the world.
 
 Eager to dwell at Lake Mānasa (_mānasavāsalubdhāḥ_), the _cakravāka_ birds have now set forth accompanied by their mates (_priyānvitāḥ_); vehicles (_yānāni_) no longer travel along roads gullied by incessant rain-waters (_abhīkṣṇavarṣodakavikṣateṣu mārgeṣu_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मानसं सरः । अभीक्ष्णमतिशयितं यद्वर्षोदकं तेन विक्षतेषु क्लिष्टगमनेषु । मार्गेष्विति शेषः । यानानि रथादीनि न संपतन्ति न गच्छन्ति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मानसवासलुब्धाः हंसाः सम्प्रस्थिताः । वर्षभीततया क्वचिल्लीनाः  
+परमहंसाख्यानां सन्न्यासिनां चातुर्मास्यतया सञ्चारनिवृत्तिर्द्योत्यते ।  
+चक्रवाकाः कामोद्रेकेण प्रियासमन्विता भवन्ति । यानासम्पतने हेतुः  
+अभीक्ष्णेति । यानानि शकटरथादीनि । सम्प्रस्थिता इत्यनेन  
+कृतवैराग्यत्वमुत्यते । प्रियान्विता इति भगवद्भक्तिः । अभीक्ष्णेत्यादिना  
+भगवत्कटाक्षेण निवृत्तकर्मत्वमुत्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मानसवासलुब्धाः मानसे सरसि वासाय लुब्धाः । यानानि रथशकटादीनि । न सम्पतन्ति न भ्रमन्ति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समिति । संप्रति वृष्टिकाले मानसवासलुब्धाः मानससरोवासविषयकोत्कटेच्छावन्तः  
+सन्तः प्रियान्विताः चक्रवाकाः संप्रस्थिताः मानसं सरो ऽगच्छन् ।  
+अभीक्ष्णानि पुनः पुनः पतितानि एव वर्षोदकानि तैः विक्षतेषु विनष्टेषु  
+मार्गेषु यानानि रथादीनि न संपतन्ति गच्छन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1103,6 +1640,38 @@ of that sky, or Supreme Being.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Bright in some places and dark in others (_kvacit prakāśaṃ kvacid aprakāśam_), the sky overspread with clouds (_prakīrṇāmbudharam_) shines here and there, hemmed in by mountains (_parvatasaṃniruddham_), like the form of the tranquil ocean (_śāntamahārṇavasya_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शान्तमहार्णवस्य निस्तरंगसमुद्रस्य ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कचिदिति । प्रकीर्णाम्बुधरं विप्रकीर्णमेघम् । अत एव कचित्प्रकाशं कचिदप्रकाशं नभः । कचित्कचित् पर्वतसन्निरुद्धम् । शान्तमहार्णवस्य निस्तरङ्गसमुद्रस्य । रूपं स्वरूपमिव भाति । अनेन मन्दाज्ञानेन प्रकाशाप्रकाशं ब्रह्म स्वरूपमुच्यते ।  
+शान्तमहार्णवस्य निस्तरङ्गजलधेः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्वचिदिति । प्रकीर्णाम्बुधरं विप्रकीर्णमेघम् । अत एव क्वचित्प्रकाशं  
+क्वचिदप्रकाशं नभः क्वचित्क्वचित् पर्वतसन्निरुद्धम् । शान्तमहार्णवस्य  
+निस्तरङ्गसमुद्रस्य रूपं स्वरूपमिव भाति । अनेन मन्दाज्ञानेन  
+प्रकाशाप्रकाशं ब्रह्मस्वरूपमुच्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शान्तमहार्णवस्य निस्तरङ्गजलधेः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्वचिदिति । प्रकीर्णाः प्रक्षिप्ताः अम्बुधराः मेघा यस्मिन् तत् नभः  
+क्वचित्प्रकाशं क्वचिदप्रकाशं विभाति । तत्र दृष्टान्तः पर्वतसंनिरुद्धं  
+प्रशान्तमहार्णवस्य तरङ्गरहितसमुद्रस्य रूपं स्वरूपं यथा  
+क्वचित्क्वचिद्विभाति
 </details>
 </details>
 
@@ -1174,6 +1743,38 @@ and screeching peacocks indicate such simple devotees. Govindaraja.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The mountain rivers (_śailāpagāḥ_) swiftly carry down fresh water (_navaṃ jalam_) mingled with _sarja_ and _kadamba_ blossoms, coppery with mountain minerals (_parvatadhātutāmram_), and accompanied by the cries of peacocks (_mayūrakekābhir anuprayātam_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्जादिपुष्पैर्मिश्रं पर्वतसंबन्धिधातुभिस्ताम्रं ताम्रवर्णं मयूरशब्दैरनुप्रयातमनुसृतं जलं नद्यः शीघ्रं वहन्ति समुद्वहन्ते ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सर्जैः असनपुष्पैः कदम्बपुष्पैश्च व्यामिश्रितं संमिलितम् । पर्वतधातुताम्रमित्यनेन नदीनां पर्वतादुत्पत्तिरुक्ता । मयूराणां केकाभिः केकारवैः अनुप्रयातम् अनुस्यूतम् । नवं जलं वहन्ति । अत्र सात्त्विकराजस ज्ञानमिश्रं भगवद्विषयानुरागयुक्तं भक्तिप्रेरितस्तुतिरवमुखरितपरिसरं हृदयं वहन्तो भक्ताः कथ्यन्ते ।  
+पर्वतधातुताम्रं पर्वतनिष्टधातुसम्बन्धेन ताम्रम् । जलं शैलापगाः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्जैः असनपुष्पैः कदम्बपुष्पैश्च व्यामिश्रितं सम्मिलितम् ।  
+पर्वतधातुताम्रमित्यनेन नदीनां पर्वतादुत्पत्तिरुक्ता । मयूराणां केकाभिः  
+केकारवैः अनुप्रयातम् अनुस्यूतं नवं जलं वहन्ति । अत्र  
+सात्त्विकराजसज्ञानमिश्रं भगवद्विषयानुरागयुक्तं  
+भक्तिप्रेरितस्तुतिरवमुखरितपरिसरं हृदयं वहन्तो भक्ताः कथ्यन्ते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पर्वतधातुताम्रं पर्वतनिष्ठधातुसम्बन्धेन ताम्रम् । जलं शैलापगाः क्षद्रुनद्यः वहन्ति प्रवहन्ति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+व्यामिश्रितमिति । सर्जकदम्बपुष्पैः व्यामिश्रितं पर्वतधातुताम्रं  
+पर्वतधातुभिः गौरिकादिभिस्ताम्रमरूणं मयूरकेकाभिः मयूरशब्दैः अनुप्रयातं  
+जलं शैलापगाः पर्वतसरितः शीघ्रतरं वहन्ति समुद्रं प्रापयन्ति
 </details>
 </details>
 
@@ -1251,6 +1852,32 @@ actions but not according to their richness or otherwise.
 
 “Rich with juice (_rasākulam_) and black as a bee (_ṣaṭpadasaṃnikāśam_), the _jambu_ fruit is relished to heart&#x27;s content (_prabhujyate prakāmam_); shaken down by the wind (_pavanāvadhūtam_), the fully ripe mango fruit of variegated hue (_anekavarṇaṃ vipakvam āmraphalam_) falls to the ground.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रसाकुलं रसवत् । षट्पदसंनिकाशं भ्रमरसद्दशवर्णम् । प्रकामं यथेच्छं यथा भवति तथा प्रभुज्यते । जनैरिति शेषः । आम्रफलस्यातिपक्वत्वात्स्वत एव भूमौ पातः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रसाकुलं माधुर्यव्याप्तम् षट्पदसन्निकाशं भृङ्गवन्नीलम् । जम्बु जम्ब्वाख्यं फलम् । "जम्बूः स्त्री जम्बु जाम्बवम्" स्थिताः निवृत्ताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रसाकुलं माधुर्यव्याप्तम् । षट्पदसन्निकाशं भृङ्गवन्नीलम् । जम्बु  
+जम्ब्वाख्यं फलम् । "जम्बूः स्त्री जम्बु जाम्बवम्" इत्यमरः । प्रकामम्  
+अतिशयेन प्रभुज्यते, जनैरिति शेषः । अनेकवर्णं रक्तहरिताद्यनेकरूपम् ।  
+आम्रफलं चूतफलम् । अनेन भगवत्कृत्या जीवफलभोग उच्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रसेति । रसाकुलं रसैर्व्याप्तं षट्पदसंनि षट्पदैः संनीयते रसपानार्थं  
+प्राप्यते तत् अनेकवर्णं पवनावधूतं वायुना कम्पितं विपक्वं जम्बुफलम्  
+आम्रफलं च भूमौ पतति । अत एव काशं सुखव्याप्तं यथा भवति तथा प्रकामं  
+प्रभुज्यते जन्तुभिरिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1317,6 +1944,32 @@ opponents.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With lightning for their banners (_vidyutpatākāḥ_), garlands of cranes (_sabalākamālāḥ_), and forms resembling the peaks of lordly mountains (_śailendrakūṭākṛtisaṃnikāśāḥ_), the clouds thunder with upraised roars (_samudīrṇanādāḥ_) like rutting king-elephants standing in battle (_mattā gajendrā iva saṃyugasthāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बलाकमालया तत्पङ्क्त्या सहिताः । कूटः शिखरं तदाकारसद्दशाकाराः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निवृत्ताः । स्थिता यान्तीति च सिद्धवन्निर्देशः वर्षाकाले संभावितत्वात्कृतः ।  
+विद्युदिति । नक्षत्रमालास्थानीया बलाकमाला । शैलेन्द्रस्य कूटानां शृङ्गाणामाकृतेः संस्थानस्य सन्निकाशास्तुल्याः । अनेन सर्वलोक प्रसिद्धाः सकलवावदूकाः वेदमार्गप्रतिष्ठापका उक्ताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विद्युदिति । नक्षत्रमालास्थानीया बलाकमाला शैलेन्द्रस्य कूटानां  
+शृङ्गाणामाकृतेः संस्थानस्य सन्निकाशास्तुल्याः । अनेन सर्वलोकप्रसिद्धाः  
+सकलावावदूकाः वेदमार्गप्रतिष्ठापका उक्ताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विद्युदिति । विद्युतः पताका इव येषां ते सबलाकमालाः बलाकपङ्क्तिसहिताः  
+शैलेन्द्रकूटस्य गिरिराजशिखरस्य आकृतिरिव संनिकाश आकृतिर्येषां ते  
+समुदीर्णः अतिगम्भीरः नादो येषां ते मेघाः मत्ताः संयुगस्थाः गजेन्द्रा इव  
+गर्जन्ति
 </details>
 </details>
 
@@ -1385,6 +2038,30 @@ morning, morning, noon, afternoon, and evening.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Behold how the forests (_vanāni_), their green lawns nourished by rain-water (_varṣodakāpyāyitaśādvalāni_), their peacocks engaged in the festival of dancing (_pravṛttanṛttotsavabarhiṇāni_), and their clouds having spent their showers (_nirvṛṣṭabalāhakāni_), shine all the more in the afternoons (_aparāhṇeṣu_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रवृत्तेत्यादि । नृत्तोत्सवप्रवृत्तमयूराणि । नितरां वृष्टा बलाहका येषु तानि ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निर्वृष्टाः वर्षुकाः बलाहकाः मेघाः येषु तानि । कर्तरि क्तः । अत्र दिव्यदम्पत्योः स्वकरोद्धृत कुम्भजलसिक्तालवालकलितोद्यानतुल्या लोकाः सर्वे भगवत्कृपावर्षेण संपन्नार्थ कामा इत्युच्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निर्वृष्टाः वर्षुकाः बलाहकाः मेघाः येषु तानि । कर्तरि क्तः । अत्र  
+दिव्यदम्पत्योः स्वकरोद्धृतकुम्भजलसिक्तालवालकलितोद्यानतुल्या लोकाः सर्वे  
+भगवत्कृपावर्षेण सम्पन्नार्थकामा इत्युच्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वर्षेति । वर्षोदकैः आप्यायितानि प्रवृद्धानि शाद्वलानि येषु तानि  
+प्रवृत्तनृत्तोत्सवाः बर्हिणाः मयूराः येषु निर्वृष्टाः बलाहकाः मेघा येषु  
+तानि वनानि अपराह्णेषु अधिकं विभान्ति त्वं पश्य
 </details>
 </details>
 
@@ -1457,6 +2134,39 @@ cranes, both trying to carry the seed, the Supreme Being, in their wombs.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Bearing an immense load of water (_salilātibhāram_), the roaring rain-clouds accompanied by cranes (_balākino vāridharā nadantaḥ_) rest again and again (_viśramya viśramya_) upon the lofty peaks of the mountains (_mahatsu śṛṅgeṣu mahīdharāṇām_) and march onward once more.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सलिलातिभारं सलिलरूपभारम् । भारवत्त्वाच्च विश्रम्य विश्रम्य गमनम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+समुद्वहन्त इति । सगर्भस्त्रीजनाः पर्वतमारोहन्त इव महत्सु शृङ्गेषु पुनः पुनर्विश्रम्य प्रयान्ति । अनेन ऽहृदयेनोद्वहन् हरिम्ऽ इत्युक्तरीत्या भगवद्वचनेन युक्ताः विशदज्ञानाः सन्ततस्तुतिशीलाः पूर्वाघो त्तराघक्लेशं क्रमेणोत्तीर्य परां कोटिमापन्नाः प्रतिपाद्यन्ते ।
+
+मेघेति । गर्भधारणार्थं मेघमभिकामयत इति मेघाभिकामा । परिसम्पतन्ती मेघं प्राप्नुमागच्छन्तीत्यर्थः । संमोदिता सञ्जातसंमोदा । पुण्डरीकाणां सितपद्मानां विकारः क्षुद्रनद्यः वहन्ति प्रवहन्ति ॥ १८-२१ ॥ समुद्वहन्त इति । बलाकिनः मेघाः । सलिलातिभारं समुद्वहन्तः अत एव वारिधराः अत एव महीधराणां शृङ्गेषु विश्रम्य विश्रम्य प्रयान्तीति सम्बन्धः । लोके भारभृतामयं स्वभाव इति भावः ।  
+मेघाभिकामा गर्भधारणार्थं मेघमभिकामयत इति तथा । पौण्डरीकी मालेव श्वेत
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समुद्वहन्त इति । सगर्भस्त्रीजनाः पर्वतमारोहन्त इव महत्सु शृङ्गेषु  
+पुनःपुनर्विश्रम्य प्रयान्ति । अनेन "हृदयेनोद्वहन् हरिम्" इत्युक्तरीत्या  
+भगवद्ध्यानेन युक्ताः विशदज्ञानाः सन्ततस्तुतिशीलाः पूर्वाघोत्तराघक्लोशं  
+क्रमेणोत्तीर्य परां कोटिमापन्नाः प्रतिपाद्यन्ते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+समुद्वहन्त इति । बलाकिनः मेघाः । सलिलातिभारं समुद्वहन्तः अत एव वारिधराः अत एव महीधराणां शृङ्गेषु विश्रम्य विश्रम्य प्रयान्तीति सम्बन्धः । लोके भारभृतामयं स्वभाव इति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समिति । बलाकिनः बकपङ्क्तियुक्ताः सलिलातिभारं समुद्वहन्तः नदन्तः वारिधराः  
+मेघाः महीधराणां पर्वतानां महत्सु शृङ्गेषु विश्रम्य विश्रम्य पुनः  
+प्रयान्ति
 </details>
 </details>
 
@@ -1531,6 +2241,33 @@ that of the colourless sky.
 
 amorously yearning for the clouds (_meghābhikāmā_) and flying all around in joy (_parisaṃpatantī saṃmoditā_), the row of cranes (_balākapaṅktiḥ_) shines like a long garland of choice white lotuses (_varapauṇḍarīkī lambeva mālā_) shaken by the wind across the radiant sky (_rucirāmbarasya_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गर्भार्थं मेधेष्वभिकामो यस्याः सा । परिसंपतन्ती नभसि गच्छन्ती, अत एव संमोदिता हर्षवती । बलाकपङ्क्तिरित्यार्षो ह्रस्वः । तदुत्प्रेक्षा-वातेत्यादि । वरा श्रेष्ठा पौण्डरीकी श्वेतपद्मसंबन्धिनी लम्बा
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मेघेति । गर्भधारणार्थं मेघमभिकामयत इति मेघाभिकामा, परिसम्पतन्ती मेघं  
+प्राप्तुमागच्छन्तीत्यर्थः । सम्मोदिता सञ्जातसम्मोदा । पुण्डरीकाणां  
+सितपद्मानां विकारः पौण्डरीकी, वरा चासौ पौण्डरीकी चेति कर्मधारयः । लम्बा  
+रचिता लम्बमानतया कृता । अनेन भगवन्तं कालमेघश्यामं प्राप्तुं प्रवृत्ता  
+भक्तिरूपापन्नधीर्भवति सत्पुरुषस्येति द्योत्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मेघाभिकामा गर्भधारणार्थं मेघमभिकामयत इति तथा । पौण्डरीकी मालेव श्वेतपङ्कजमालेव
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मेघेति । मेघाभिकामा गर्भधारणार्धं मेघविषयकेच्छावती अत एव परिसंपतन्ती  
+मेघानवलोक्य परितो गच्छन्ती संमोदिता बलाकपङ्क्तिः अम्बरस्य आकाशस्य  
+वातावधूता वरपौण्डरीकी श्रेष्ठश्वेतपद्मनिर्भिता लम्बा बृहती रुचिरा रमणीया  
+मालेव भाति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1596,6 +2333,53 @@ opportunely, and the green pastures are His fertile kindness that reveal after h
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With its fresh green turf (_navaśādvalena_) variegated in between by young scarlet _indragopa_ insects (_bālendragopāntaracitritena_), the earth shines like a woman (_nārīva_) clad in a parrot-bright blanket sprinkled with red lac (_śukaprabheṇa lākṣokṣitakambalena_) clinging to her limbs.”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रनुलिप्ता इव, अतएव नष्टा अदृश्या ग्रहादयो यासु ताः, प्रतिहताः प्रतिहतप्राचीत्वादिज्ञानाः, इमा दिशो मन्मथवतां मन्मथोत्सवावधानप्रियासहितानां हिताः सुखजनिकाः ।  
+रुचिराम्बरस्य मालेव ।  
+बालैरिन्द्रगोपैरेन्तरे मध्ये मध्ये चित्रितेन शाद्वलेन युता भूमिः । स्वतः शुकवर्णेन मध्ये मध्ये लाक्षाबिन्दुयुतेन कम्बलेन गात्रानुपृक्तेन गात्रसंपृक्तेन वृता नारीव ।  
+२५ ॥ शिखिनां सुष्ठु प्रनृत्तं येषु ते । सकदम्बाः सकदम्बपुष्पाः शाखा येषाम् । समानकामाः । उभयेऽपि कामवन्त इत्यर्थः । सस्यैर्वनेश्चाभिरामा ।  
+२६ ॥ वहनादिक्रियाणां नद्यादीनां च क्रमेणान्वयाद्यथासंख्यमत्रालंकारः । प्लवंगमाः समाश्वसन्ति । सुग्रीवराज्यलाभात् ।  
+२७ ॥ वननिर्झरे क्रीडया केतकगन्धमाघ्राय प्रहर्षिताः । प्रपातशब्दः प्रपतन्निर्झरशब्दः ।  
+२८ ॥ पुष्परसैस्तदास्वादैरवगाढं वृद्धं मदं क्षणेनोत्सर्वेनार्जितम् ।  
+२९ ॥ अङ्गारः शान्ताग्निस्तच्चूर्णस्य य उत्करस्तत्समैः । अनेन फलानामत्तिमहत्त्वं सूचितम् । अत्युक्तिरत्रालंकारः ।  
+३१ ॥ पृष्ठतो मेघरवं निशम्य श्रुत्वा प्रतिनादशङ्की शत्रुभूतगजान्तरनादशङ्की प्रतिनिवृत्तः ।  
+३२ ॥ अनेकाश्रयिणोऽनेकभावाश्रयिणः ।  
+३३ ॥ कन्दलं स्थलोत्पलम् । मधुवारि मधुसदृशवारि । आपानभूमिर्मद्यपानभूमिस्तस्यामपि कदम्बादिपुष्पाणि । मद्यपूर्णता मत्तजनशब्दस्तन्नृत्यं च ।  
+३४ ॥ विवर्णच्छदनाः जलसेकतो विवर्णपक्षाः ।  
+३५ ॥ षट्पदो भ्रमरस्तद्धनिरूपं तन्त्रीणां
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+इत्यमरः । प्रकामम् अतिशयेन प्रभुज्यते, जनैरिति शेषः । अनेकवर्णं रक्तहरिताद्यनेकरूपम् । आम्रफलं चूतफलम् । अनेन भगवत्कृपया जीवफलभोग उच्यते ।  
+बालेन्द्रगोपैः अन्तरेषु चित्रितेन नानावर्णी कृतेन । नवशाद्वलेन उपलक्षिता भूमिः शुकप्रभेण प्राचुर्येण शुकवर्णेन । लाक्षोक्षितकम्बलेन मध्ये मध्ये लाक्षारसरञ्जितेन कम्बलेन नारीव भाति । अत्र भगवत्कटाक्षवर्षेण किंचिदुदञ्चितभक्तिका उच्यन्ते ।  
+शुकप्रभेण लाक्षोक्षितेतेनेति विशेषणद्वयेन कम्बलस्य प्राचुर्येण शुकप्रभत्वं मध्ये मध्ये लाक्षारसरञ्जितत्वं चोच्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बालेन्द्रगोपैः अन्तरेषु चित्रितेन नानावर्णीकृतेन नवशाद्बलेन उपलक्षिता  
+भूमिः शुकप्रभेण प्राचुर्येण शुकवर्णेन लाक्षोक्षितकम्बलेन मध्ये मध्ये  
+लाक्षारसरञ्जितेन कम्बलेन नारीव भाति । अत्र भगवत्कटाक्षवर्षेण  
+किञ्चिदुदञ्चितभक्तिका उच्यन्ते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शुकप्रभेण लाक्षोक्षितेनेति विशेषणद्वयेन कम्बलस्य प्राचुर्येण शुकप्रभत्वं मध्ये मध्ये लाक्षारसरञ्जितत्वं चोच्यते ॥ ४।२८।२४,२५ ॥
+
+जाता इति । शिखिसुप्रलापा इति पाठः । शिखिनां मयूराणां सुप्रलापा येषु ते तथोक्ताः । सकदम्बशाखाः कदम्बपुष्पसहिताशाखाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बालेति । बालेन्द्रगोपान्तरचित्रितेन बालैर्नवैः इन्द्रगोपैः  
+अन्तरचित्रितेन मध्ये चित्रीकृतेन नवशाद्वलेन युक्ता भूमिः गात्रानुयुक्तेन  
+शरीरलग्नेन शुकप्रभेण हरितवर्णेन लाक्षोक्षितकम्बलेन मध्ये  
+लाक्षारसरक्तीभूतकम्बलविशेषेण युक्ता नारीव विभाति
 </details>
 </details>
 
@@ -1690,6 +2474,24 @@ meghasandesha*.
 
 “Slumber gently approaches Keśava (_nidrā śanaiḥ keśavam abhyupaiti_), the river swiftly approaches the ocean (_sāgaram abhyupaiti_), the joyful crane approaches the cloud (_ghanam abhyupaiti_), and the amorously longing beloved approaches her lover (_priyam abhyupaiti_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निद्रेति । आषाढे स्वापारम्भः । श्रावणे निद्रासक्तिरुच्यते । अत्र तुल्ययोगितालङ्कारः । लोको जीवनप्रवृत्त्या हरेस्तदेकचित्तत्वं शेषभूतानां शेषिपारतन्त्र्यसिद्धिश्च द्योतिता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निद्रेति । आषाढे स्वापारम्भः, श्रावणे निद्रासक्तिरुच्यते । अत्र  
+तुल्ययोगितालङ्कारः । लोकोज्जीवनप्रवृत्त्या हरेस्तदेकचित्तत्वं शेषभूतानां  
+शेषिपारतन्त्र्यसिद्धिश्च द्योतिता
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निद्रेति । निद्रा केशवमभ्युपैति प्राप्नोति नदी सागरमभ्युपैति बलाका  
+बकपङ्क्तिः घनमभ्युपैति सकामा कान्ता प्रियमभ्युपैति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1756,6 +2558,26 @@ earth with its enrapturing crops and orchards, and all are adaptive to the seaso
 
 The forest glades have become arenas of graceful peacock-dancing (_śikhisupranṛttāḥ_), the _kadamba_ trees have put forth branches laden with _kadamba_ blossoms (_sakadambaśākhāḥ_), bulls share equal desire among the kine (_goṣu samānakāmāḥ_), and the earth has grown lovely with crops and woods (_sasyavanābhirāmā_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शिखिभिः संप्रनृत्तं येषु ते तथोक्ताः । कदम्बशब्देन कदम्बपुष्प मुच्यते सकदम्बपुष्पशाखा इत्यर्थः । सस्यवनेन सस्यसमूहेन । अभिरामा रम्या । अनेन सर्वानुकूल्यमुक्तम् ।  
+जाता इति । शिखिसुप्रलापा इति पाठः । शिखिनां मयूराणां सुप्रलापा येषु तेतथोक्ताः । सकदम्ब शाखाः कदम्बपुष्पसहितशाखाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शिखिभिः सम्प्रनृत्तं येषु ते तथोक्ताः । कदम्बशब्देन कदम्बपुष्पमुच्यते ।  
+सकदम्बपुष्पशाखा इत्यर्थः । सस्यवनेन सस्यसमूहेन । अभिरामा रम्या । अनेन  
+सर्वानुकूल्यमुक्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जाता इति । वनान्ताः वनमध्यदेशाः शिखिनां सुप्रनृत्तमतिनर्तनं येषु ते ।  
+जाताः कदम्बाः सकदम्बाः कदम्बपुष्पसहितशाखावन्तो जाताः वृषाः । वर्दाः गोषु  
+समानकामा जाताः । मही सस्यवनाभिरामा सस्यैर्वनैश्च रामा रमणीया जाता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1821,6 +2643,19 @@ at any one place.
 
 Rivers flow, clouds rain, rutting elephants trumpet, forest regions shine, men bereft of their beloveds brood (_priyāvihīnāḥ dhyāyanti_), peacocks dance, and monkeys take comfort (_plavaṃgamāḥ samāśvasanti_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वहन्तीति । यथासंख्यमलंकारः । प्लवङ्गाः वानराः समाश्वसन्ति । एकत्रैव बहुभक्ष्यलाभेन अचलचित्ता भवन्ती पङ्कजमालेव ।  
+वहन्तीति । नद्यादयो यथाक्रमं
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वहन्तीति । नदीप्रभृतयः यथाक्रमं वहनादि कुर्वन्ति तत्र प्लवङ्गाः वानराः  
+समाश्वसन्ति इदानीं न कस्माच्चित्ते भयमिति बोधयन्तीत्यर्थः । "समाहयन्ति"  
+इति पाठान्तरम् । तत्र हर्षेणेतस्ततो गच्छन्तीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1832,6 +2667,12 @@ Rivers flow, clouds rain, rutting elephants trumpet, forest regions shine, men b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The giant cloud of sable hue, 
+Recalls my votaress Sítá pressed
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1894,6 +2735,25 @@ start dancing in the rain.
 
 Delighted upon inhaling the fragrance of _ketakī_ blossoms (_ketakipuṣpagandham āghrāya_) and excited by the roar of cascading waterfalls (_prapātaśabdākulitāḥ_), rutting king-elephants (_mattā gajendrāḥ_) in the forest torrents trumpet in rapture together with the peacocks (_sārdhaṃ mayūraiḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पौण्डरीकी, वरा चासौ पौण्डरीकी चेति कर्मधारयः । लम्बा रचिता लम्बमानतया कृता । अनेन भगवन्तं कालमेघैयामं प्राप्तुं प्रवृत्ता भक्तिरूपापन्नथी भवति सत्पुरुषस्येति द्योत्यते ।  
+हृष्टाः पूर्वमेव सन्तुष्टाः केतकगन्धमाघ्राय प्रहर्षिताः प्रकर्षेण सन्तुष्टाः । वननिर्झरेषु यः प्रपातशब्दः पतनकृतशब्दः तेनाकुलिताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हृष्टाः पूर्वमेव सन्तुष्टाः केतकगन्धमाघ्राय प्रहर्षिताः प्रकर्षेण  
+सन्तुष्टाः । वननिर्झरेषु यः प्रपातशब्दः पतनकृतशब्दः तेनाकुलिताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रहर्षिता इति । केतकपुष्पगन्धमाघ्राय प्रहर्षिताः प्रपातशब्दाकुलिताः  
+निर्झरशब्दश्रवणेन चञ्चलचित्ताः समदाः मदसहिताः अत एव मत्ताः गजेन्द्राः  
+मयूरैः सार्धं नदन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1955,6 +2815,34 @@ flowers. [3-28-29]
 
 Buffeted by falling rain-streams (_dhārānipātair abhihanyamānāḥ_) and clinging to the branches of _kadamba_ trees (_kadambaśākhāsu vilambamānāḥ_), the six-footed bees (_ṣaṭcaraṇāḥ_) slowly shed the intoxication (_madam_) won in an instant and steeped in flower-nectar (_puṣparasāvagāḍham_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+धारेति । क्षणार्जितं तत्क्षणसम्पादितम् । पुष्पपरसेनावगाढम् उत्पन्नं मदम् । धारानिपातैः अभिहन्यमानाः अत एव पुष्पं विहाय केवलं शाखासु लम्बमानाः । षट्चरणाः भृङ्गाः । त्यजन्ति, कदम्बपुष्पेषु रसबाहुल्यात्क्षणेन मदः क्षणेन तद्वानिश्च भवतीत्यर्थः ।  
+धारेति । धारानिपातैः वर्षधारा निपातैः । पुष्परसैः पुष्पमकरन्दपानैरित्यर्थः । अवगाढं निबिडं मदं त्यजन्तीति सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धारेति । क्षणार्जितं तत्क्षणसम्पादितं पुष्परसेनावगाढम् उत्पन्नं मदं  
+धारानिपातैः अभिहन्यमानाः, अत एव पुष्पं विहाय केवलं शाखासु लम्बमानाः  
+षट्चरणाः भृङ्गाः त्यजन्ति, कदम्बपुष्पेषु रसबाहुल्यात्क्षणेन मदः क्षणेन  
+तद्धानिश्च भवतीत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वहन्तीति । नद्यादयो यथाक्रमं वहन्तीत्यादिक्रियाभिः सम्बध्यन्ते ॥ ४।२८।२७,२८ ॥
+
+धारेति । धारानिपातैः वर्षधारानिपातैः । पुष्परसैः पुष्पमकरन्दपानैरित्यर्थः । अवगाढं निबिडं मदं त्यजन्तीति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धारेति । धारानिपातैरभिहन्यमानाः कदम्बशाखासु विलम्बमानाः षट्चरणाः भ्रमराः  
+क्षणार्जितम् उत्सवेन गृहीतं पुष्परसावगाढं पुष्परसैः प्रवृद्धं मदं  
+शनैस्त्यजन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2015,6 +2903,26 @@ the branches of those trees shine forth as though swilled by hives of honeybees.
 
 With abundant fruits rich in ample juice (_suparyāptarasaiḥ samṛddhaiḥ_) resembling heaps of charcoal dust (_aṅgāracūrṇotkarasaṃnikāśaiḥ_), the branches of the _jambū_ trees shine forth as though being drunk up by swarms of bees (_nipīyamānā iva ṣaṭpadaughaiḥ_).”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अङ्गारचूर्णनाम् इङ्गालचूर्णानाम् उत्करैः समूहैस्तुल्याः अङ्गारचूर्णोत्करसान्निकाशाः, तद्वन्नीला इत्यर्थः ।  
+अङ्गारेति । अत्राङ्गारशब्दः शान्ताङ्गारवाची । समृद्धैः फलैरुप
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अङ्गारेति । अत्राङ्गारशब्दः शान्ताङ्गारवाची । समृद्धैः फलैरुपलक्षिताः जम्बूद्रुमाणां शाखाः प्रतिभान्तीति सम्बन्धः ॥ ४।२८।३०,३१ ॥
+
+मार्गानुग इति । स्वनिवासभूमिशेलवनानुसारी मार्गानुगः मार्गानुगमनेन सम्प्रस्थितः पृष्ठतो मेघरवं निशम्य प्रतिनिवृत्त इति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अङ्गारेति । अङ्गारचूर्णोत्करसंनिकाशैः जलासिक्ताकाष्ठाग्निचूर्णसमूहसदृशैः  
+सुपर्याप्तरसैः परिपूर्णरसविशिष्टैः समृद्धैः बृहत्स्वरूपैः फलैर्युक्ता  
+जम्बूद्रुमाणां शाखाः षट्पदौघैः निपीयमाना इव भान्ति
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2034,6 +2942,11 @@ Clouds gleam like battle-ready elephants whose thunder turns back a rival tusker
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Mid struggles to the demon's breast.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2087,6 +3000,19 @@ appearances are verily shining forth like the elephants enthusiastic for a war. 
 
 “Adorned with lightning-flashes for their banners (_taḍitpatākābhir alaṃkṛtānām_) and uttering upraised, deep, mighty roars (_udīrṇagambhīramahāravāṇām_), the forms of the clouds (_balāhakānāṃ rūpāṇi_) shine like war-elephants eager for battle (_raṇotsukānām iva vāraṇānām_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तडिदिति । विद्युत्पताका इति श्लोकोक्तमेवार्थमादरातिशयेन  
+भङ्ग्यन्तरेणोक्तवान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तडिदिति । तडितः पताका इव ताभिरलंकृतानाम् उदीर्णः संजातो गम्भीरमहारवो  
+येषां तेषां बलाहकानां मेघानां रूपाणि रणोत्सुकानां वारणानां गजानां  
+रूपाणीव विभान्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2098,6 +3024,11 @@ appearances are verily shining forth like the elephants enthusiastic for a war. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+See, on those mountain ridges stand
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2158,6 +3089,28 @@ Thus, he takes an elephantine U-turn to colloid headlong with his opponent to es
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Following his path through the mountain woods (_mārgānugaḥ śailavanānusārī_), a rutting king-elephant who had set forth (_saṃprasthito matto gajendraḥ_), hearing the roar of a cloud (_megharavaṃ niśamya_) and suspecting a rival tusker&#x27;s counter-roar (_pratinādaśaṅkī_), has turned back eager for combat (_yuddhābhikāmaḥ pratisaṃnivṛttaḥ_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मार्गेति । मार्गानुगः सन्मार्गचारी वेदमार्गानुसारी । दिग्जयाय प्रवृत्तः प्रतिवादिशब्दं श्रुत्वा वादाह्वकाङ्क्षी प्रतिसंनिवृत्तः पुरुषधौरेयोऽत्र गम्यते ।  
+मार्गानुग इति । स्वनिवासभूमिशैलवनानुसारी मार्गानुगः मार्गानुगमनेन संप्रस्थितः पृष्ठतो मेघरवं निशम्य प्रतिनिवृत्त इति सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मार्गेति । मार्गानुगः सन्मार्गचारी, वेदमार्गानुसारी दिग्जयाय प्रवृत्तः  
+प्रतिवादिशब्दं श्रुत्वा वादाहवकाङ्क्षी प्रतिसन्निवृत्तः पुरुषधौरेयो ऽत्र  
+गम्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मार्गेति । शैलवनानुसारी शैलवनेषु विचरणशीलः युद्धाभिकामः गजेन सह युद्धाय  
+अभिकामो यस्य सः अत एव मार्गानुगः मार्गाय गजान्वेषणाय अनुगः निरन्तरं  
+गन्ता मत्तो गजः मेघरवं निशम्य पश्चाद्देशे श्रुत्वा प्रतिनादशङ्की  
+योद्धुकामगजान्तरशब्दविषयकशङ्कावान् प्रतिसंनिवृत्तः अग्रे गमनात् निवृत्तः  
+पश्चाद्देशं चलित इत्यर्थः
 </details>
 </details>
 
@@ -2221,6 +3174,18 @@ retreats to many bees, birds and animals. [3-28-33]
 
 As though singing in some places through swarms of bees (_kvacit pragītā iva ṣaṭpadaughaiḥ_), dancing in some places through blue-necked peacocks (_pranṛttā iva nīlakaṇṭhaiḥ_), and reeling in intoxication in others through lordly elephants (_pramattā iva vāraṇendraiḥ_), the forest regions shine endowed with manifold moods (_anekāśrayiṇo vanāntāḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अनेकाश्रयिणः गीतनृत्तमदाश्रयिणः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्वचिदिति । षट्पदौघैः भ्रमरसमूहैः क्वचित्प्रगीता इव नीलकण्ठैर्मयूरैः  
+क्वचित्प्रनृत्ता इव वारणेन्द्रैर्गजैः क्वचित्प्रमत्ता इव वनान्ता  
+वनमध्यदेशाः अनेकाश्रयिणः बहुधर्मविशिष्टा भान्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2232,6 +3197,11 @@ As though singing in some places through swarms of bees (_kvacit pragītā iva �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sweet shrubs that bud and bloom expand. The soft ram ends their pangs of grief.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2289,6 +3259,32 @@ is metaphoric with the liquor-drunk boozers, or, say cabaret artists, and the la
 
 Rich in _kadamba_, _sarja_, _arjuna_, and _kandala_ blossoms, filled with sweet water (_madhuvāripūrṇā_), and alive with the passionate cries and dances of intoxicated peacocks (_mayūramattābhirutapranṛttaiḥ_), the woodland floor shines like a festive drinking-ground (_āpānabhūmipratimā vibhāti_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कदम्बैः, सर्जैः बन्धूकैः, कन्दलैः भूतालपुष्पैश्चाढ्या मयूराणां मत्ताभिरुतैः प्रनृत्तैश्च आपान भूमिप्रतिमा मद्यपानस्थलीतुल्या विभाति । सा हि संस्कारपुष्पाढ्या मद्य पूर्णा उन्मादनृत्तवत्पुरुषयुक्ता च भवति ।  
+आपानभूमिः मधुपानस्थानम् । तच्तु कदम्बपुष्पाढ्यं मधुपूर्णं मत्तजनाभिरावं नृत्ययुक्तं च, इयं वनान्तभूमिरपि वर्षाकालसम्भूतैः रक्तवर्णैः कदम्बादिभिः पुष्पैराढ्या मधुसदृशवारिपूर्णा च मयूरनाम्नां मत्तानामभिरुतैः प्रनृत्तैश्च युक्ते त्यापानभूमिसाद्दश्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कदम्बैः, सर्जैः, बन्धूकैः, कन्दलैः, भूतालपुष्पैश्चाढ्या मयूराणां  
+मत्ताभिरुतैः प्रनृत्तैश्च आपानभूमिप्रतिमा मद्यपानस्थलीतुल्या विभाति । सा  
+हि संस्कारपुष्पाढ्या मद्यपूर्णा उन्मादनृत्तवत्पुरुषयुक्ता च भवति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आपानभूमिः मधुपानस्थानम् । तत्तु कदम्बपुष्पाढ्यं मधुपूर्णं मत्तजनाभिरावं नृत्तयुक्तं च, इयं वनान्तभूमिरपि वर्षाकालसम्भूतैः रक्तवर्णैः कदम्बादिभिः पुष्पैराढ्या मधुसदृशवारिपूर्णा च मयूरनाम्नां मत्तानामभिरुतैः प्रनृत्तैश्च युक्तेत्यापानभूमिसादृश्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कदम्बेति । कदम्बादिभिस्तरुभिराढ्या मधुवारिभिः मद्यसदृशवर्णविशिष्टजलैः  
+पूर्णा वनान्तभूमिः मयूरमत्ताभिरुतप्रनृत्तैः मत्तमयूररुतनृत्यैः  
+आपानभूमिप्रतिमा मद्यपानभूमिसदृशी विभाति । मद्यपानभूमौ मद्यपनृत्यादि  
+प्रसिद्धम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2300,6 +3296,13 @@ Rich in _kadamba_, _sarja_, _arjuna_, and _kandala_ blossoms, filled with sweet 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And drops its pearls on flower and leaf. But all their raptures stab me through
+
+And wake my pining love anew. Now through the air no wild bird flies,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2355,6 +3358,33 @@ and the whole of natural happenings are at Indra's behest.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Delighted and thirsty birds with discolored wings (_vivarṇacchadanā vihaṃgāḥ_) drink the peerlessly pure, pearl-bright water (_muktāsamābhaṃ sunirmalaṃ salilam_) bestowed by Indra (_surendradattam_) as it falls and clings to the cups of leaves (_patrapuṭeṣu lagnam_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मुक्तेति । विवर्णच्छदनाः लक्षिताः जम्बूद्रुमाणां शाखाः प्रतिभान्तीति सम्बन्धः ।  
+मुक्तासकाशं मुक्ताभिः समानः काशाः प्रकाशो यस्य सं०-उदीर्णगम्भीरमहारवाणाम्-उदीर्णः उच्चः, गम्भीर उच्चतरः, महान् उच्चतमः रवो येषां तेषाम् । रूपाणि आकाराः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मुक्तेति । विवर्णच्छदनाः विविधवर्णपक्षाः विहङ्गाः चातकाः सुरेन्द्रदत्तं  
+देवेन्द्रदत्तम् । चातकाः भूस्थं जलं न पिबन्ति, किन्तु सद्यो  
+वर्षदेवताभूतेन्द्रदत्तमेव पिबन्तीति प्रसिद्धिः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मुक्तासकाशं मुक्ताभिः समानः काशः प्रकाशो यस्य तत्तथोक्तम् । विवर्णच्छदनाः विविधवर्णपक्षाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मुक्तेति । सुरेन्द्रदत्तम् इन्द्रप्रेरणया मेघैर्मुक्तम् अत एव पतत् अधः  
+आगच्छत् अत एव पत्रपुटेषु द्रोमाकारपत्रेषु लग्नं मुक्तासमाभं  
+सुनिर्मलसलिलं हृष्टाः स्वपेयजलप्राप्त्या प्राप्तहर्षाः विवर्णच्छदनाः  
+जलसिक्तत्वेन परिणतपक्षास्तृपिताः विहङ्गाः चातकाः पिबन्ति । चातकाः  
+सद्योवृष्टस्वातिजलमेव पिबन्तीति प्रसिद्धिः
 </details>
 </details>
 
@@ -2439,6 +3469,34 @@ varNitam | gaana arthatayaa raama nikaTe kusha lavayoH preShaNam tu*.
 
 With the sweet melody of bee-lute strings (_ṣaṭpādatantrīmadhurābhidhānam_), vocal time-keeping uttered by frogs (_plavaṃgamodīritakaṇṭhatālam_), and rhythm manifested by the drum-beats of the clouds (_meghamṛdaṅganādaiḥ_), a musical concert seems to have commenced in the woods (_vaneṣu saṃgītam iva pravṛttam_).”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तडिदिति । विद्युत्पताका इति श्लोकोक्तमेवार्थमादरातिशयेन भङ्गयन्तरेणोक्तान् ।  
+षट्पादा भृङ्गाः एव तन्त्री तस्या मधुराभिधानं मधुरनादः यस्मिन् तत् । प्लवङ्गमोदीरितं मण्डूकनाद एव कण्ठतालो यस्मिन् तत् । मेघा एव मृदङ्गाः मर्दलाः तेषां नादैराविष्कृतं प्रकटीकृतं संगीतं वनेषु प्रवृत्तमिव सम्भवेवेति योजना ।  
+षट्पादतन्त्रीमधुराभिधानं षट्पादाः भ्रमराः त एव तन्त्री तस्याः मधुरनादो यस्मिंस्तत् । प्लवङ्गमोदीरितमेव कण्ठतालो यस्मिन् तत् । मेघमृदङ्गनादैः आविष्कृतं प्रकटितम् । सङ्गीतं वनेषु प्रवृत्तमिवेति सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+षट्पादा भृङ्गाः एव तन्त्री तस्या मधुराभिधानं मधुरनादः यस्मिन् तत् ।  
+प्लवङ्गमोदीरितं मण्डूकनाद एव कण्ठतालो यस्मिन् तत् । मेघा एव मृदङ्गाः  
+मर्दलाः तेषां नादैराविष्कृतं प्रकटीकृतं सङ्गीतं वनेषु प्रवृत्तमिव  
+सम्बभूवेति योजना
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+षट्पादतन्त्रीमधुराभिधानं षट्पादाः भ्रमराः त एव तन्त्री तस्याः मधुरनादो यस्मिंस्तत् । प्लवङ्गमोदीरितमेव कण्ठतालो यस्मिन् तत् । मेघमृदङ्गनादैः आविष्कृतं प्रकटितम् । सङ्गीतं वनेषु प्रवृत्तमिवेति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+षट्पादेति । षट्पादा भ्रमरास्तन्त्र्यो वीणा इव तेषां मधुराभिधानं  
+मधुरशब्दो यस्मिन् तत् प्लवङ्गमैः दर्दुरैः उदीरितः कण्ठतालः  
+सूत्रधारकण्ठनिःसृतशब्दविशेषो यस्मिन् तत् मेघा एव मृदङ्गास्तेषां नादैः  
+आविष्कृतं प्रकटितं वनेषु संगीतमिव प्रवृत्तम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2507,6 +3565,38 @@ in the forests as programmed. [3-28-37]
 
 “Through peacocks with trailing tail-plumes for ornaments (_vyālambabarhābharaṇair mayūraiḥ_)—dancing in some places (_kvacit pranṛttaiḥ_), calling aloud in some (_kvacid unnadadbhiḥ_), and perched atop tree-crowns in others (_vṛkṣāgraniṣaṇṇakāyaiḥ_)—a musical performance seems to have begun in the woods (_vaneṣu saṃgītam iva pravṛttam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रनृत्तैरारब्धनृत्तैः । उन्नदन्तो गायकास्तैः । वृक्षाग्रनिषण्णकायास्ते संगीतोपलक्षितनृत्यद्रष्टारः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+संगीतविषये केचिन्नृत्यन्ति केचिद्गायन्ति केचित् प्रधाना अनुभवन्ति तत्सर्वं वनेऽपि दर्शयति । नृत्यन्तो मयूराः नर्तकस्थानीयाः । नदन्तो मयूराः गायकस्थानीयाः । वृक्षाग्रनिषण्णकायाः मयूराः अनुभवितृस्थानीयाः । अतस्तैः संगीतं प्रवृत्तमिव ।  
+सङ्गीतविषये केचिन्नृत्यन्ति, केचिद्गायन्ति, केचित् प्रधाना अनुभवन्ति । तत्सर्वं वनेऽपि सम्पाद्यते-कचिदिति । नृत्यन्तो मयूराः नर्तकस्थानीयाः, वृक्षाग्रनिषण्णाः मयूराः अनुभवितृस्थानीयाः, नदन्तो मयूराः मृदङ्गस्थानीया गायकाश्च अतस्तैस्सङ्गीतं प्रवृत्तमिव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सङ्गीतविषये केचिन्नृत्यन्ति केचिद्गायन्ति केचित् प्रधाना अनुभवन्ति  
+तत्सर्वं वने ऽपि दर्शयति नृत्यन्तो मयूराः नर्तकस्थानीयाः, नदन्तो मयूराः  
+गायकस्थानीयाः, वृक्षाग्रनिषण्णकायाः मयूराः अनुभवितृस्थानीयाः । अतस्तैः  
+सङ्गीतं प्रवृत्तमिव
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सङ्गीतविषये केचिन्नृत्यन्ति, केचिद्गायन्ति, केचित्प्रधाना अनुभवन्ति । तत्सर्वं वने ऽपि सम्पाद्यते क्वचिदिति । नृत्यन्तो मयूराः नर्तकस्थानीयाः, वृक्षाग्रनिषण्णमयूराः अनुभवितृस्थानीयाः, नदन्तो मयूराः मृदङ्गस्थानीया गायकाश्च अतस्तैस्सङ्गीतं प्रवृत्तमिव
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्विचिदिति । क्वचित्कस्मिंश्चित् समये प्रनृत्तैः प्रकृष्टनर्तनविशिष्टैः  
+क्वचित् उन्नदद्भिः महानादं कुर्वद्भिः क्वचिद्वृक्षाग्रेषु निषण्णाः  
+संस्थापिताः कायाः शरीराणि यैस्तैः व्यालम्बीनि अतिविशालानि बर्हाणि  
+पिच्छानि एव आभरणानि येषां तैः मयूरैः वनेषु संगीतमिव प्रवृत्तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2529,6 +3619,12 @@ of many sizes, shapes, colors & calls, struck by the fresh [monsoonal] streams t
 <details><summary>मानसतरङ्गिणीकृत् - टिप्पनी</summary>
 
 Thus, we can see vAlmIki himself uses frog similes/metaphors. The second triShTubh hearkens to the long hibernation also mentioned by vasiShTha maitrAvaruNi in the shruti (aMvatsaraM shashayAnA |). 
+</details>
+
+<details><summary>Griffith</summary>
+
+Each lily shuts her weary eyes; 
+And blooms of opening jasmin show
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2588,6 +3684,35 @@ alike, as amphibians, for their happy dwelling.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Awakened by the roars of the clouds (_svanair ghanānāṃ prabuddhāḥ_) and casting off their long-pent-up slumber (_vihāya nidrāṃ cirasaṃniruddhām_), the frogs (_plavagāḥ_) of manifold forms, shapes, colors, and cries (_anekarūpākṛtivarṇanādāḥ_) croak as they are struck by streams of fresh rainwater (_navāmbudhārābhihatā nadanti_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चिरसंनिरुद्धां चिरसंपादिताम् । शुष्कमृत्तिकास्विति शेषः । प्लवगा भेकाः । अनेकरूपाकृतिः संस्थानं वर्णो नीलपीतादिर्नादश्च येषाम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्लवगाः मण्डूकाः । घनानां स्वनैः चिरसन्निरुद्धां चिरकालव्यापारनिरोधिकां निद्रां विहाय प्रबुद्धा  
+प्लवगाः मण्डूकाः । चिरसन्निरुद्धांदीर्घमनुस्यूतां निद्रां विहाय घनस्वनैः प्रबुद्धाः पुनर्जाताः अनेकाः (कारणं यथा तथा) निरूप्यन्ते ज्ञायन्त इत्यनेकरूपा आकृतयः अवयवसन्निवेशाः वर्णाः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्लवगाः मण्डूकाः । घनानां स्वनैः चिरसन्निरुद्धां चिरकालव्यापारनिरोधिकां  
+निद्रां विहाय प्रबुद्धा इति सम्बन्धः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्लवगाः मण्डूकाः । चिरसन्निरुद्धां दीर्घमनुस्यूतां निद्रां विहाय घनस्वनैः प्रबुद्धाः पुनर्जाताः अनेकाः (कारणं यथा तथा) निरूप्यन्ते ज्ञायन्त इत्यनेकरूपा आकृतयः अवयवसन्निवेशाः वर्णाः नीलपीतादयो येषां ते, नदन्तीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वनैरिति । चिरसंनिरुद्धां बहुकालं स्थितां निद्रां घनानां स्वनैः  
+करणैर्विहाय प्रबुद्धाः सावधानाः अनेकरूपाकृतिवर्णनादाः  
+अनेकरूपादिविशिष्टाः प्लवगाः भेका अम्बुधाराभिहताः सन्तो नदन्ति
 </details>
 </details>
 
@@ -2664,6 +3789,41 @@ around them, as though their lust is overflowing the brims of riverbanks, called
 
 Bearing aloft _cakravāka_ birds on their floods (_samudvāhitacakravākāḥ_) and sweeping away their crumbling banks (_taṭāni śīrṇāny apavāhayitvā_), the proud rivers (_dṛptā nadyaḥ_), honoured with the full enjoyment of fresh monsoon-gifts (_navaprāvṛtapūrṇabhogādṛtam_), swiftly hasten toward their lord [the ocean] (_drutaṃ svabhartāram upopayānti_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कामातुरयुवतिवृत्तान्तं नदीष्वारोपयति--नद्य इति । वारिपूरेण समुद्वाहिता उन्नमिताश्चक्रवाकरूपस्तना याभिः । शीर्णानि तटानि रोधकजरतीस्थानीयान्यपवाहयित्वा निरस्य नवप्रावृत्पूर्णभोगाद्दतं नवं प्रावृतं पुष्पायुपहारातपूर्णभोगायाद्दतं स्वीकृतम् । उपोपयन्ति । ऽप्रसमुपोदः पादपूरणेऽ इति द्वित्वम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विविधवर्णपक्षाः । विहङ्गाः चातकाः । सुरेन्द्रदत्तं देवेन्द्रदत्तम् । चातकाः भूस्थं जलं न पिबन्ति, किन्तु सद्यो वर्षदेवताभूतेन्द्रदत्तमेव पिबन्तीति प्रसिद्धिः ।  
+तत्तथोक्तम् । विवर्णच्छदनाः विविधवर्णपक्षाः ।  
+अथ नदीनां स्वभर्तृसङ्गमिच्छन्तीभिरुत्कटमन्मथाभियुवतिभिः साम्यमुच्यते । समुद्राहितचक्रवाकाः वारिपूरोन्नमितचक्रवाकाः स्तनस्थानीयाः । अपवाहयित्वेत्येतन्नवोढोचितलज्जातिलङ्घनस्थानीयम् । नवप्राभृतपूर्णभोगाः प्राभृतं फलाद्युपहारः, भोगश्चन्दनकर्पूरकुसुमताम्बूलादिः । स्वभर्तारं समुद्रम् । उपोपयान्ति उपयान्तीत्यर्थः ।  
+स्वभर्तृसङ्गमिच्छन्तीभिरुत्कटमन्मथा विष्टाभिर्युवतिभिर्नद्य उपमीयन्ते-नद्य इति । समुद्राहितचक्रवाकाः वारिपूरेणोन्नमितचक्रवाकाः स्तनस्थानीयाः । तटानि शीर्णान्यपवाहयित्वेत्येतत् वृद्धपरिजना तिक्रमस्थानीयम् । नवोढोचितलज्जातिलङ्घनस्थानीयं वा, अत एव दृष्टाः, यौवन भरेणेति भावः । नवप्रावृतपूर्णभोगाः प्रावृतं फलाद्युपहारः, भोगः चन्दनकर्पूरकुसुम ताम्बूलादिः । स्वभर्तारं समुद्रम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ नदीनां स्वभर्तृसङ्गममिच्छन्तीभिरुत्कटमन्मथाभिर्युवतिभिः साम्यमुच्यते  
+। समुद्वाहितचक्रवाकाः वारिपूरोन्नमितचक्रवाकाः स्तनस्थानीयाः ।  
+अपवाहयित्वेत्येतन्नवोढोचितलज्जातिलङ्घनस्थानीयम् । नवप्राभृतपूर्णभोगाः  
+प्राभृतं फलाद्युपहारः, भोगश्चन्दनकर्पूरकुसुमताम्बूलादिः । स्वभर्तारं  
+समुद्रम् उपोपयान्ति, उपयान्तीत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्वभर्तृसङ्गमिच्छन्तीभिरुत्कटमन्मथाविष्टाभिर्युवतिभिर्नद्य उपमीयन्ते नद्य इति । समुद्रा हितचक्रवाकाः वारिपूरेणोन्नमितचक्रवाकाः स्तनस्थानीयाः । तटानि शीर्णान्यपवाहयित्वेत्येतत् वृद्धपरिजनातिक्रमस्थानीयम् । नवोढोचितलज्जातिलङ्घनस्थानीयं वा, अत एव दृप्ताः, यौवनभरेणेति भावः । नवप्रावृतपूर्णभोगाः प्रावृतं फलाद्युपहारः, भोगः चन्दनकर्पूरकुसुमताम्बूलादिः । स्वभर्तारं समुद्रम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नद्य इति । समुद्वाहिताः वारिपूरेणोन्नीताः चक्रवाकाः याभिस्ताः दृप्ताः  
+नद्यः शीर्णानि स्ववेगेन विदारितानि तटानि अपवाहयित्वा नवप्रावृतपूर्णभोगाः  
+नवैः प्रावृतैः पुष्पाद्युपहारैः पूर्णाः भोगा यासां ताः सत्यस्वभर्तारं  
+समुद्रं द्रुतमुपोपयान्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2721,6 +3881,36 @@ mountains burnt by wildfire docking among other mountains that are already burnt
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Dark and filled with fresh water (_nīlā navavāripūrṇāḥ_), clouds clinging to dark clouds (_nīleṣu megheṣu meghāḥ saktāḥ_) shine forth like forest-fire-charred mountains (_davāgnidagdhāḥ śailā iva_) firmly rooted upon mountains charred by forest-fire (_davāgnidagdheṣu śaileṣu baddhamūlāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नीलेषु मेधेषु सक्ता नीलमेघाः प्रतिभान्ति । दवाग्निदग्धेषु शैलेषु तादृशाः शैला यदि सक्ता भवन्ति तदा ते इव । बद्धमूला इत्युभयान्वयि ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नीलेषिति । दवाग्निदग्धेषु बद्धमूला दवाग्निदग्धाः शैला इव नीलेषु मेघेषु सक्ता नववारि नीलपीताद्यो येषां ते, नर्दन्तीत्यर्थः ।  
+दवाग्निदग्धेषु शैलेषु बद्धमूलाः दवाग्निदग्धाः
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नीलेष्विति । दवाग्निदग्धेषु बद्धमूला दवाग्निदग्धाः शैला इव नीलेषु मेघेषु  
+सक्ता नववारिपूर्णाः नीला मेघाः प्रविभान्ति । बद्धमूलत्वस्थाने  
+नववारिपूर्णा इत्युक्तम् । उभयत्र स्थायित्वमर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दवाग्निदग्धेषु शैलेषु बद्धमूलाः दवाग्निदग्धाः शैला इव नीलेषु मेघेषु सक्ता नववारिपूर्णाः नीलमेघाः प्रविभान्तीत्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नीलेष्विति । नीलेषु जलपूर्णतया नैल्यविशिष्टेषु मेघेषु सक्ताः आसक्ताः  
+वारिपूर्णाः मेघाः दवाग्निदग्धेषु शैलेषु बद्धमूलाः सक्ताः दग्धा शैला इव  
+प्रतिभान्ति
 </details>
 </details>
 
@@ -2780,6 +3970,33 @@ are overspread with red-beetles, and where they are fragranced with the flowers 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Elephants roam through lovely forest interiors (_suramyāṇi vanāntarāṇi_) resounding with intoxicated peacocks (_pramattasaṃnāditabarhiṇāni_), carpeted with green lawns teeming with scarlet _śakragopa_ insects (_saśakragopākulaśādvalāni_), and perfumed by _nīpa_ and _arjuna_ blossoms (_nīpārjunavāsitāni_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रमत्तशन्दवन्मयूरवन्ति । शक्रगोप इन्द्रगोपः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+इति संबन्धः ।  
+स०-समुद्राहितचक्रवाकाः उत्थापितचक्रवाकपक्षिण्यः । अन्यत्रोपमानपदेनोपमेयस्तनानां ग्रहणम् । यद्वा समुद्राहितचक्रवाका इत्यनेन सद्यो वेदीकृतस्तनत्वेन तारुण्यं द्योत्यते । तटानि प्रवाहवेगतो विशीर्णानि अवहापयित्वा त्याजयित्वा । अनेन चोद्रेलप्रसर्पणं सूचितं भवति । अन्यत्र जरत्प्रादीनां त्याजनं ज्ञेयम् । नवं नूतनं प्रगतमागतमावृतमावरणं यस्य सः । स चासौ पूर्णः स्वस्वमनोनुसारः भोगो यासां तास्तथा । अन्यत्र नदीपक्षे वप्रेषु तटेषु आवृताश्च ते पूर्णाः पुष्टा भोगाः नागाङ्गानि वप्रावृतपूर्णभोगाः, न विद्यन्ते ते यासां ताः । तीव्र प्रवहेनाधिगततटस्यान्तःसरत्सरीसृपशरीरा इति भावः । अवहापयित्वेति व्यवभाव आर्षः । यद्वा "छन्दसि परेपि । व्यवहिताश्च" इत्युक्तेरेवस्य शीर्णपदेनान्वये हापयित्वेति साधुः । स्वभर्तारं समुद्रम् । अन्यत्र पतिम् । "वप्रस्तु रेणौ च रोधसि" इति त्रिकाण्डशेषः । "वप्रः प्राकाररोधसोः" इति विश्वः । अथवा नवप्रावृतेषु नूतनप्रावरणेषु स्वकञ्चुकेषु पूर्णा भोगाः शरीराणि येषां सर्पाणां ते तथा । दृष्टाः आ सम्यक् नवप्रावृतपूर्णभोगा यासां ताः । उपोपयान्ति "प्रसमुपोदः पादपूरणे" इत्युपोसर्गाद्विवम् । वप्रावृतः रेणुरूषितो न भवतीति नवप्रावृतः स चासौ पूर्णः तद्वितयसम्बन्धो भोगो विलासो यासां ताः । वप्रैः रेणुभिः आवृतम् आवरणं तैः पूर्णा रेणुरूषितास्ते न भवन्तीति तथा ते भोगा यासां ता वा । स्वभर्तारमुपोपयान्ति । दृष्टा इत्यादिना स्मरपारवश्यं प्राग्विटवटना च सूचिते इति ज्ञातव्यम् । नदीपक्षे कांश्चन नदान्मध्येऽध्वनसङ्गम्य स्वभर्तारं समुद्रमुपोपयान्तीत्यर्थः ।  
+प्रहृष्टेति । वनान्तराणि वनमध्यानि चरन्ति वनमध्येषु चरन्तीत्यर्थः ।  
+सझक्रगोपाकुलशाद्वलानि इन्द्रगोपाख्यकीटविशेषप्रचुरशाद्वलसमेतानि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सशक्रगोपाकुलशाद्वलानि इन्द्रगोपाख्यकीटविशेषप्रचुरशाद्वलसमेतानि ॥ ४।२८।४१,४२ ॥
+
+निभृता निश्चलाः । दण्डयात्रादिव्यापाररहिता इत्यर्थः । प्रक्रीडित इति कर्तरि निष्ठा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रमत्तेति । प्रमत्ताः अत एव संनादिताः संनादवन्तो बर्हिणाः मयूराः येषु  
+तानि सशक्रगोपैः(?) आकुलानि व्याप्तानि शाद्वलानि येषु तानि  
+नीपार्जुनवासितानि नीपार्जुनयोर्गन्धविशिष्टानि वनान्तराणि गजाः चरन्ति
 </details>
 </details>
 
@@ -2845,6 +4062,12 @@ honeybees are quaffing the Kadamba flowers with new fibrils. [3-28-42]
 
 Swiftly forsaking the lotuses (_drutaṃ parityajya saroruhāṇi_) whose filaments have been battered by streams of fresh rainwater (_navāmbudhārāhatakesarāṇi_), delighted bees (_hṛṣṭā bhramarāḥ_) drink from fresh _kadamba_ blossoms with intact filaments (_kadambapuṣpāṇi sakesarāṇi navāni_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नवेति । नवाम्बुधाराभिः हताः केसराः येषां तानि सरोरुहाणि कमलानि परित्यज्य  
+सकेसराणि नवानि कदम्बपुष्पाणि हृष्टाः भ्रमराः पिबन्ति
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2864,6 +4087,12 @@ While elephants rut, bulls rejoice, kings stay still, and Indra sports with clou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The parting sun has ceased to glow 
+No captain now for conquest burns,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2919,6 +4148,30 @@ of gods, Indra, is playing well with water giving clouds. [3-28-43]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “King-elephants are in rut (_mattā gajendrāḥ_), lordly bulls are joyful (_muditā gavendrāḥ_), lions are mightier still in the woods (_vaneṣu vikrāntatarā mṛgendrāḥ_), great mountains are lovely (_ramyā nagendrāḥ_), earthly kings remain still (_nibhṛtā narendrāḥ_), and Indra sports with the rain-clouds (_prakrīḍito vāridharaiḥ surendraḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गवेन्द्रा वृषभाः । निभृतास्त्यक्तोद्योगाः । सर्वत्र जाता इति शेषः । सुरेन्द्रो देवेन्द्रः प्रक्रीडितः । कर्तरि निष्ठा ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मत्ता इति । मृगेन्द्राः सिंहाः । नगेन्द्राः पर्वतश्रेष्ठाः । रम्याः, पल्लवपुष्पाङ्कुरादिमत्त्वादिति भावः । प्रक्रीडित इति कर्तरि निष्ठा ।  
+निभृता निश्चलाः । दण्डयात्रादिव्यापाररहिता इत्यर्थः । प्रक्रीडित इति कर्तरि निष्ठा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मत्ता इति । मृगेन्द्राः सिंहाः । नगेन्द्राः पर्वतश्रेष्ठाः । रम्याः  
+पल्लवपुष्पाङ्कुरादिमत्त्वादिति भावः । प्रक्रीडित इति कर्तरि निष्ठा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मत्ता इति । गजेन्द्राः मत्ताः गवेन्द्राः वृषभाः मुदिताः मृगेन्द्राः  
+वनेषु विक्रान्ततराः अतिविक्रमवन्तः नगेन्द्राः महापर्वताः रम्याः  
+नरेन्द्राः निभृताः त्यक्तयुद्धोत्साहाः सुरेन्द्रः वारिधरैः प्रक्रीडितः
 </details>
 </details>
 
@@ -2979,6 +4232,33 @@ are inundating rivers, lakes, pools, tanks and even the earth. [3-28-44]
 
 Hanging across the sky (_gaganāvalambāḥ_) with thunder eclipsing the roar of the sea (_samudbhūtasamudranādāḥ_), the clouds with their mighty torrents of water (_mahājalaughaiḥ_) cause the rivers, tanks, lakes, step-wells, and the entire earth to overflow (_apavāhayanti_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समुद्भूतस्तितरस्कृतः समुद्रनादो यैः । अपवाहयन्ति प्रवहजलानि कुर्वन्ति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मेघा इति । अपवाहयन्ति परिवाहयन्ति ।  
+मेघा इति । मेघा महाजलौघैः नद्यादीनपवाहयन्ति परिवाहयन्ति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मेघा इति । अपवाहयन्ति परिवहयन्ति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मेघा इति । मेघा महाजलौघैः नद्यादीनपवाहयन्ति परिवाहयन्ति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मेघा इति । समुद्धूतः तिरस्कृतः समुद्रनादः येस्ते गगनावलम्बाः मेघाः  
+महाजलौघैः नद्यादीनि अपवाहयन्ति पूरयन्तीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3038,6 +4318,30 @@ are conducting water speedily over their eroded riverbanks and far afield of the
 
 Vast torrents of rain fall (_varṣapravegā vipulāḥ patanti_), winds blow with upraised speed (_pravānti vātāḥ samudīrṇavegāḥ_), and rivers with their banks washed away (_praṇaṣṭakūlāḥ_) and their courses obstructing the roads (_vipratipannamārgāḥ_) swiftly carry down their waters.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वर्षप्रवेगा वृष्टयः । विप्रतिपन्नः प्रतिबद्धो मार्गो नृणां याभिस्ताः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०-अपवाहयन्ति वर्षन्ति ।  
+वर्षेति । वर्षप्रवेगाः अतिवेगा वृष्टय इत्यर्थः । विपुलाः निरन्तराः । नद्यो जलैः विप्रतिपन्नमार्गाः विरुद्धं प्रातमार्गाः ।  
+वर्षप्रवेगाः अतिवेगा वृष्टय इत्यर्थः । विपुला निरन्तराः । विप्रतिपन्नमार्गाः विरुद्धं प्रातमार्गाः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वर्षप्रवेगाः अतिवेगा वृष्टय इत्यर्थः । विपुला निरन्तराः । विप्रतिपन्नमार्गाः विरुद्धं प्राप्तमार्गाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वर्षेति । विपुलाः वर्षप्रवेगाः वृष्टिप्रवाहाः पतन्ति । समुदीर्णवेगाः  
+अतिवेगवन्तो वाताः प्रवान्ति । अत एव प्रणष्टकूलाः अत एव विप्रतिपन्नाः  
+निवर्तिताः मार्गाः जनानामध्वानः याभिस्ताः नद्यः जलं शीघ्रं प्रवहन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3049,6 +4353,12 @@ Vast torrents of rain fall (_varṣapravegā vipulāḥ patanti_), winds blow wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But homeward with his host returns; 
+For roads and kings' ambitious dreams
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3099,6 +4409,37 @@ thus these lordly mountains are standing alone as if showing their grandeur and 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Being consecrated by wind-borne cloud-waterpots (_pavanopanītaiḥ ghanāmbukumbhair abhiṣicyamānāḥ_) bestowed by Indra (_surendradattaiḥ_), the lordly mountains (_parvatendrāḥ_), like kings consecrated by men (_narair narendrā iva_), display their own beauty as if it were royal splendor (_rūpaṃ śriyaṃ svām iva darśayanti_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रूपं निर्मलमाकारम् । श्रियं
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अभिषिक्ताः नरेन्द्राः स्वां श्रिय शौला इव नीलेषु मेघेषु सक्ता नववारिपूर्णाः नीलमेघाः प्रविभान्तीत्यन्वयः ।  
+नवै (रै) रभिषिच्यमाना नरेन्द्राः स्वां श्रियं राज्यं
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभिषिक्ताः नरेन्द्राः स्वां श्रियमिव अभिषिच्यमानाः पर्वताः स्वं रूपं  
+दर्शयन्ति, नैर्मल्यादिनेति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नवै(रै)रभिषिच्यमाना नरेन्द्राः स्वां श्रियं राज्यं सम्पदमिव घनाम्बुकुम्भैरभिषिच्यमानाः पर्वतेन्द्रा रूपं स्वाकारं दर्शयन्ति नैर्मल्यविविधधातुभूषितत्वनानाविधपुष्पितवृक्षलताद्यलङ्कृतत्वविशिष्टं स्वाकारं दर्शयन्तीत्यर्थः ॥ ४।२८।४६,४७ ॥
+
+महान्तीति । महान्ति कूटानि शिखराणि धाराभिर्धौतानि वर्षधाराभिः क्षालितानि । प्रपातैः निर्झरैः उपलक्षितानि भान्तीति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नरैरिति । नरैर्नरेन्द्रा राजान इव सुरेन्द्रदत्तैरिन्द्रप्रेरितैः  
+पवनोपनीतैः घनाम्बुकुम्भैः घना एव अम्बुकुम्भास्तैरभिषिच्यमानाः  
+पर्वतेन्द्राः रूपं स्वां श्रियं चाभिदर्शयन्ति
 </details>
 </details>
 
@@ -3166,6 +4507,13 @@ after inaccessible desires, thus they cycle through the karmic cycle.
 
 The firmament is shrouded in clouds (_ghanopagūḍhaṃ gaganam_), neither stars nor sun come into view (_na tārā na bhāskaro darśanam abhyupaiti_), the earth is sated with fresh floods of water (_navair jalaughair dharaṇī vitṛptā_), and the quarters, smeared with darkness (_tamoviliptāḥ_), do not shine.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+घन इति । गगनं घनोपगूढं घनैराच्छन्नम् अतः तारादर्शनं नाभ्युपैति भास्करश्च  
+दर्शनं नाभ्युपैति जलौघैर्धरणी वितृप्ता तमोविलिप्ता अन्धकारेणावृता च अत  
+एव दिशः प्रकाशो न
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3226,6 +4574,28 @@ pendulous on the chests of mountains. [3-28-48]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Washed clean by rain-streams (_dhārāvidhautāni_), the mighty peaks of the mountains (_mahānti kūṭāni mahīdharāṇām_) shine all the more with vast, broad waterfalls (_mahāpramāṇair vipulaiḥ prapātaiḥ_) hanging down like ropes of pearls (_muktākalāpair iva lambamānaiḥ_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मधुरमभिधानं गीतं यस्मिन् । प्लवंगमानां भेकानामुदीरितमेव कण्ठतालं सूत्रधारमुखशब्दतालो यस्मिन् । मेघशब्दा एव मृदङ्गनादास्तैराविष्कृतं प्रकटितं संगीतं वनेषु प्रवृत्तमिव ।  
+घनोपगूढत्वाद्व्रगनस्य तारारविदर्शनाभावः । वितृप्ता जामितां प्राप्ता ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पूर्णाः नीला मेघाः प्रविभान्ति । बद्धमूलत्वस्थाने नववारिपूर्णा इत्युक्तम् । उभयत्र स्थायित्वमर्थः ।  
+तमोविलिता दिशः न प्रकाशाः ।
+
+प्रपातैः निर्झरैः ।  
+महान्तीति । महान्ति कूटानि शिखराणि धाराभिर्धौतानि वर्ष धाराभिः क्षालितानि । प्रपातैः निर्झरैः उपलक्षितानि भान्तीति सम्बन्धः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+महान्तीति । महाप्रमाणैः अतिविस्तृतैर्विपुलैर्बहुभिः मुक्ताकलापैः  
+मुक्तासमूहैः लम्बमानैरिव प्रपातैर्निर्झरैः धाराविधौतानि महीधराणां  
+महान्ति कूटानि अधिकं विभान्ति
 </details>
 </details>
 
@@ -3303,6 +4673,32 @@ gems, and if many such pendants are strewn around, each of its studded stone emi
 
 “With their currents stumbling over mountain boulders (_śailopalapraskhalamānavegāḥ_), the broad waterfalls of the lordly mountains (_śailottamānāṃ vipulāḥ prapātāḥ_) shine forth in caves resounding with peacocks (_guhāsu saṃnāditabarhiṇāsu_) like pearl necklaces scattering apart (_hārā vikīryanta iva_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शैलो त्तमानां विपुलाः प्रपाताः निर्झराः शैलोपलप्रस्खलमानवेगाः सन्तः । सन्ना दितबर्हिणासु गुहासु । विकीर्यन्तः विकीर्यमाणाः । हारा इव अवभान्ति ।  
+शैलेति । शैलोत्तमानां विपुलाः प्रपाता निर्झराः शैलोपरि प्रस्खलमानवेगास्सन्तः सन्नादितबर्हिणासु गुहासु विकीर्यन्तः विकीर्यमाणाः हारा इवाभिभान्तीति योजना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शैलोत्तमानां विपुलाः प्रपाताः निर्झराः शैलोपलप्रस्खलमानवेगाः सन्तः  
+सन्नादितबर्हिणासु गुहासु विकीर्यन्तः विकीर्यमाणाः हारा इव अवभान्ति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शैलेति । शैलोत्तमानां विपुलाः प्रपाताः निर्झराः शैलोपरि प्रस्खलमानवेगास्सन्तः सन्नादितबर्हिणासु गुहासु विकीर्यन्तः विकीर्यमाणाः हारा इवाभिभान्तीति योजना ॥ ४।२८।४९,५० ॥
+
+वृत्तेति । नरेन्द्राणां यात्रा वृत्ता निवृत्ता, अतः पुरः प्रस्थिता सेना प्रतिनिवर्तते । सलिलेन समीकृताः वृष्टिबाहुल्यान्मार्गा निरुद्धाः अत एव वैराण्यपि निरुद्धानीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शैलेति । शैलोपलेषु प्रस्खलमानो वेगो येषां ते विपुलाः प्रपाताः निर्झराः  
+संनादितबर्हिणासु शैलोत्तमानां गुहासु विकीर्यन्तः त्रुट्यन्तो हारा इव  
+भान्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3314,6 +4710,11 @@ gems, and if many such pendants are strewn around, each of its studded stone emi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Have vanished neath descending streams.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3371,6 +4772,18 @@ of mountains. Those caves are glittering with the colours of peacocks, pearly wa
 
 Washing clean the slopes beneath the mountain peaks (_nirdhautaśṛṅgopatalā girīṇām_), the swift-rushing, broad waterfalls (_śīghrapravegā vipulāḥ prapātāḥ_), falling like ropes of pearls (_muktākalāpapratimāḥ patantaḥ_), are caught by the lap-like floors of great caverns (_mahāguhotsaṅgatalair dhriyante_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निर्धौतानि निर्मलीकृतानि शृङ्गोपतलानि शृङ्गसमीपतलानि यैस्ते तथा । गुहोत्सङ्गतलैः गुहामध्यतलैः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शीघ्रेति । शीघ्रप्रवेगाः विपुला बहवः निर्धौतशृङ्गोपतलाः  
+प्रक्षालितशृङ्गप्रदेशाः मुक्ताकलापप्रतिमाः मुक्तासमूहसदृशाः पतन्तो  
+गिरीणां प्रपाताः महागुहानामुत्सङ्गतलैर्ध्रियन्ते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3427,6 +4840,18 @@ streams of water are falling all over and in all directions. [3-28-51]
 
 And like pearls from the necklaces of celestial women snapped in the crush of amorous sport (_suratāmardavicchinnāḥ svargastrīhāramauktikāḥ_), peerless streams of water (_atulāḥ toyadhārāḥ_) fall on all sides toward every quarter (_dikṣu samantataḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सुरतेति । तोयधाराः मौक्तिका इव पतन्तीति स्वरूपोत्प्रेक्षा ।  
+टी०—स्वर्गस्त्रीहारमौक्तिकाः । मौक्तिकशब्दः पुꣳल्लिङ्गोऽप्यस्ति "मुक्ता स्त्री मौक्तिकोऽस्त्रियाम्" इत्यमरः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुरतेति । सुरतामर्दविच्छिन्नाः सुरतेषु विहारेषु आमर्दैर्विच्छिन्नाः  
+पतिताः स्वर्गस्त्रीहारमौक्तिका इव तोयधारा समन्ततः पतन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3477,6 +4902,25 @@ gone into dusk. [3-28-52]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 By the birds retiring to their roosts (_vilīyamānair vihagaiḥ_), the lotuses closing their petals (_nimīladbhiś ca paṅkajaiḥ_), and the _mālatī_ jasmine coming into bloom (_vikasantyā ca mālatyā_), the sun is known to have set (_gato&#x27;staṃ jñāyate raviḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ज्ञायतेऽनुमीयते । अनुमानालंकारः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निलीयमानैरिति । निलीयमानैः नीडेषु सम्पदमिव घनाम्बुकुम्भैरभिषिच्यमानाः पर्वतेन्द्रा रूपं स्वाकारं दर्शयन्ति नैर्मल्य विविधधातुभूषितत्वनानाविधपुष्पितवृक्षलताद्यलंकृतत्वविशिष्टं स्वाकारं दर्शयन्ती त्यर्थः ।  
+निलीयमानैः, नीडेष्विति शेषः । ज्ञायते अनुमीयत इत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सूर्यदर्शनाभावेन रात्रिदिवसयोस्तुल्यत्वे ऽपि रात्रिबोधकमसाधारणचिह्नमाह  
+विलीयमानैरिति । विलीयमानैः स्वस्ववासवृक्षं गच्छद्भिर्विहगैः  
+निमीलद्भिर्मुकुलीभावं प्राप्नुवद्भिः पङ्कजैः विकसन्त्या मालत्या च अस्तं  
+गतो रविर्ज्ञायते
 </details>
 </details>
 
@@ -3531,6 +4975,31 @@ roadways. [3-28-53]
 
 The military expeditions of kings have ceased (_vṛttā yātrā narendrāṇām_), the army remains upon the road itself (_senā pathy eva vartate_), and both hostilities and highways (_vairāṇi caiva mārgāś ca_) have been leveled by the floodwaters (_salilena samīkṛtāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वृत्ता निवृत्ता । ऽपृक्ताऽ इति पाठेऽप्ययमेवार्थः । प्रस्थितापि सेना पथ्येव वर्तते । समीकृताः । निरुद्धत्वं साधारणधर्मः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मिव अभिषिच्यमानाः पर्वताः स्वं रूपं दर्शयन्ति । नैर्मल्यादिनेति भावः ।  
+वृत्ता निवृत्ता । अतोऽग्रे गता सेना प्रतिनिवृत्ता । सलिलेन वैराणि समीकृतानि, सलिलप्रतिरोधाद्वैराणि शान्तानीत्यर्थः । मार्गाश्च समी कृताः जलेन मार्गमार्गविवेको नासीदित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वृत्ता निवृत्ता अतो ऽग्रे गता सेना प्रतिनिवृत्ता । सलिलेन वैराणि  
+समीकृतानि, सलिलप्रतिरोधाद्वैराणि शान्तानीत्यर्थः । मार्गाश्च समूकृताः  
+जलेन मार्गामार्गविवेको नासीदित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वृत्तेति । नरेन्द्राणां यात्रा वृत्ता निवृत्ता अत एव सेना पथि वर्तते न  
+क्वचित् यातीत्यर्थः, अत एव वैराणि परस्परं राज्ञां द्वेषा मार्गाश्च  
+सलिलेन समीकृताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3553,6 +5022,11 @@ At this time of study the sAman songs are presented.
 
 कुतः प्रौष्ठपद उच्यते??
 यदा दक्षिणायनारम्भः, वर्षाकालः, वेदाध्ययनोपाकर्म च पुरा ऽसीद् युगपत्, प्रौष्ठपदासु तु तन्नासीत् ३५०० BCE तः परम् …
+</details>
+
+<details><summary>Griffith</summary>
+
+This is the watery month wherein
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3599,6 +5073,34 @@ this time young celibates are initiated into Vedic studies which commences on *b
 
 In the month of Prauṣṭhapada [Bhādrapada] (_māsi prauṣṭhapade_), for Brahmins desiring to recite the Veda (_brahma brāhmaṇānāṃ vivakṣatām_), this season of Vedic study (_adhyāyasamayaḥ_) for the chanters of the Sāmaveda (_sāmagānām_) has arrived.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रौष्ठपदो भाद्रपदः । ब्रह्म वेदं विवक्षतामध्यतुम्च्छिताम् । अध्यायसमय उपाकरणकालः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मासीति । अनेन भाद्रपदो मासः सम्प्रवृत्त इति सूचयति । ब्रह्म वेदम् । विवक्षताम् अध्येतुमिच्छताम् । अध्यायसमयः वेदारम्भसमयः ।  
+विवक्षताम् अध्ययनं कर्तुमिच्छताम् । अध्यायः अध्ययनम् तस्य समयः ॥ टी०—मासीति । उपस्थितोऽयं कालः । प्रोष्ठपदे मासि भाद्रपदे । ब्रह्म वेदं विवक्षतां सामगानां ब्राह्मणानाम् अध्यायोऽध्ययनं तस्य, अध्यापनस्य वा समयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मासीति । अनेन भाद्रपदो मासः सम्प्रवृत्त इति सूचयति । ब्रह्म वेदं  
+विवक्षताम् अध्येतुमिच्छताम् अध्यायसमयः वेदारम्भसमयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विवक्षताम् अध्ययनं कर्तुमिच्छताम् । अध्यायः अध्ययनम् तस्य समयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मासीति । ब्रह्म वेदं विवक्षतां पठितुमिच्छतां सामगानां प्रोष्ठपदे भाद्रे  
+मासि अयं शुक्लतृतीयातिथिः अध्यायसमयः उपाकरणकालः उपस्थितः प्राप्तः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -3616,6 +5118,32 @@ Rāma pictures Bharata observing the Āṣāḍhī vow and the swelling Sarayū,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Sáman's sacred chants begin. 
+Áshádha past, now Kosal's lord
+
+The harvest of the spring has stored, 
+And dwells within his palace freed [^gr4_4_28_p2_n1] [^gr4_4_28_p2_n2] [^gr4_4_28_p2_n3] [^gr4_4_28_p2_n4] [^gr4_4_28_p2_n5] [^gr4_4_28_p2_n6] [^gr4_4_28_p2_n7]
+
+[^gr4_4_28_p2_n1]: The hum with which students con their tasks.
+
+[^gr4_4_28_p2_n2]: I omit here a long general description of the rainy season which (is?) not found in the Bengal recension and appears to have been interpolated by a far inferior and much later hand than Valmiki's. It is composed in a metre different from that of the rest of the Canto, and contains figures of poetical rhetoric and commonplaces which are the delight of more recent poets.
+
+[^gr4_4_28_p2_n3]: Praushthapada or Bhadra, the modern *Bhaden*, corresponds to half of August and half of September.
+
+[^gr4_4_28_p2_n4]: The Sáman or Sáma-veda, the third of the four Vedas, is really merely a reproduction of parts of the Rig-veda, transposed and scattered about piece-meal, only 78 verses in the whole being, it is said, untraceable to the present recension of the Rig-veda.
+
+[^gr4_4_28_p2_n5]: Áshádha is the month corresponding to parts of June and July.
+
+[^gr4_4_28_p2_n6]: Bharat, who was regent during Ráma's absence.
+
+[^gr4_4_28_p2_n7]: Or with Goriesio, following the gloss of another commentary: "Has completed every holy rite and accumulated stores of merit."
+
+From every care of pressing need 
+Full is the moon, and fierce and strong
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3658,6 +5186,35 @@ of Kosala, might have definitely undertaken the 'four-month-vow' on the full moo
 
 “Having suspended outer household works (_nivṛttakarmāyatanaḥ_) and laid up stores of provisions (_saṃcitasaṃcayaḥ_), Bharata, lord of Kosala (_kosalādhipaḥ_), has surely entered upon the observance of the full-moon day of Āṣāḍha (_āṣāḍhīm abhyupagataḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निवृत्तं कर्म यस्य तन्निवृत्तकर्म आयतनं गृहं यस्य सः निवृत्तकर्मायतनः, उपरतसकलगृहोपकरणसम्पादन इत्यर्थः । संचितसञ्चयः सम्पादितधननिचयः । आषाढीम् आषाढमाससमाप्ति पौर्णमासीम् । अभ्युपगतः व्रताङ्गत्वेन स्वीकृतवान् । अनेन ऽचत्वारो वार्षिका मासाःऽ इति पूर्वोक्तमासानाम् आषाढः प्राथमिक इति सूचितम् ।  
+निवृत्तकर्मायतनः निवृत्तं कर्म यस्य तत् निवृत्तकर्म आयतनं गृहं यस्य स तथोक्तः, उपरतगृहव्यापार इत्यर्थः । आषाढीम् आषाढमासपरिसमाप्तिपौर्णमासीमभ्युपगतः व्रताङ्गत्वेन स्वीकृतवान् । तदुक्तं महाभारते–ऽऽ आषाढे तु सिते पक्षे एकादश्यामुपोषितः । चातुर्मास्यव्रतं कुर्याच्चिकीर्षित्प्रयतो नरः । वार्षिकांश्चतुरो मासान् व्रतं किंचित्समापयेत् । असम्भवे तुलार्केऽपि कर्तव्यं तत् प्रयत्नतः ॥ ऽऽ इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निवृत्तं कर्म यस्य तन्निवृत्तकर्म आयतनं गृहं यस्य सः निवृत्तकर्मायतनः,  
+उपरतसकलगृहोपकरणसम्पादन इत्यर्थः । सञ्चितसञ्चयः सम्पादितधननिचयः । आषाढीम्  
+आषाढमाससमाप्तिपौर्णमासीम् अभ्युपगतः व्रताङ्गत्वेन स्वीकृतवान् । अनेन  
+"चत्वारो वार्षिका मासाः" इति पूर्वोक्तमासानाम् आषाढः प्राथमिक इति  
+सूचितम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+निवृत्तकर्मायतनः निवृत्तं कर्म यस्य तत् निवृत्तकर्म आयतनं गृहं यस्य स तथोक्तः, उपरतगृहव्यापार इत्यर्थः । आषाढीम् आषाढमासपरिसमाप्तिपौर्णमासीमभ्युपगतः व्रताङ्गत्वेन स्वीकृतवान् । तदुक्तं महाभारते "आषाढे तु सिते पक्षे एकादश्यामुपोषितः । चातुर्मास्यव्रतं कुर्याद्यत्किञ्चित्प्रयतो नरः । वार्षिकांश्चतुरो मासान् व्रतं किञ्चित्समापयेत् । असम्भवे तुलार्के ऽपि कर्तव्यं तत् प्रयत्नतः ।" इति ॥ ४।२८।५५,५६ ॥
+
+वर्षाः वर्षाकालान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निवृत्तेति । निवृत्तं कर्मायतनं राजकर्मणां मूलं यात्रेत्यर्थः, यस्य सः  
+अत एव सञ्चिता आर्जिताः सञ्चयाः कर्मसाधकपदार्थाः येन स कोशलाधिपो भरतः  
+आषाढीं पूर्णिमां प्राप्य अभ्युपगतः विशेषानुष्ठानमारभत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3667,6 +5224,12 @@ of Kosala, might have definitely undertaken the 'four-month-vow' on the full moo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Impetuous Sarjú roars along 
+As though Ayodhyá's crowds ran out
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3716,6 +5279,17 @@ swashing of Sarayu, as both soundalike.
 
 Surely the current of the swelling Sarayū (_āpūryamāṇāyāḥ sarayvā rayaḥ_) rises high, like the roar of Ayodhyā (_ayodhyāyā iva svanaḥ_) upon beholding me returning home (_māṃ samīkṣya samāyāntam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अयोध्यायाः अयोध्यावासिजनस्य ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नूनमिति । आयान्तं मां समीक्ष्य अयोध्यायां स्वन इव आपूर्यमाणायाः सरय्वा  
+रयो वेगः वर्धते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3725,6 +5299,16 @@ Surely the current of the swelling Sarayū (_āpūryamāṇāyāḥ sarayvā ray
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To greet their king with echoing shout. In this sweet time of ease and rest
+
+No care disturbs Sugríva's breast, 
+The foe that marred his peace o'erthrown,
+
+And queen and realm once more his own. Alas, a harder fate is mine,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3769,6 +5353,16 @@ as a king of an admirable kingdom. [3-28-57]
 
 Throughout this rainy season rich in excellences (_imāḥ sphītaguṇā varṣāḥ_), Sugrīva enjoys happiness (_sukham aśnute_), with his foe vanquished (_vijitāriḥ_), united with his wife (_sadāraś ca_), and established in a mighty kingdom (_rājye mahati ca sthitaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वर्षाः । प्राप्येति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इमा इति । स्फीतगुणाः इमाः वर्षा राज्ये च स्थितः सुग्रीवः सुखमश्नुते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3778,6 +5372,14 @@ Throughout this rainy season rich in excellences (_imāḥ sphītaguṇā varṣ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Reft both of realm and queen to pine, 
+And, like the bank which floods erode,
+
+I sink beneath my sorrow's load. Sore on my soul my miseries weigh,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3821,6 +5423,17 @@ am toppling down like a riverbank that is toppled over. [3-28-58]
 
 I, however, robbed of my wife (_hṛtadāraś ca_) and fallen from a great kingdom (_rājyāc ca mahataś cyutaḥ_), sink down in despair, O Lakṣmaṇa, like a sodden riverbank (_nadīkūlam iva klinnam avasīdāmi_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+क्लिन्नमार्द्रम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अहमिति । हृता दारा यस्य सः अत एव महतो राज्यात् शोभायाश्च्युतो ऽहं तु  
+क्लिन्नमाप्लावितं नदीकूलमिव अवसीदामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3830,6 +5443,14 @@ I, however, robbed of my wife (_hṛtadāraś ca_) and fallen from a great kingd
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And these long rains our action stay, 
+While Rávan seems a mightier foe
+
+Than I dare hope to overthrow. I saw the roads were barred by rain,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3876,6 +5497,30 @@ one, thus these three appear to me as insurmountable obstacles. [3-28-59]
 
 My grief is vast (_śokaś ca mama vistīrṇaḥ_), the rains are exceedingly impassable (_varṣāś ca bhṛśadurgamāḥ_), and my mighty foe Rāvaṇa appears to me boundless (_mahāñ śatrur apāraḥ pratibhāti me_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शोकश्चेति । मम शोकश्च विस्तीर्णः । वर्षाश्च भृशदुर्गमाः अत्यन्तं दुरत्ययाः । रावणश्च महान् शत्रुः । अतश्च एतत्त्रितयम् अपारं दुस्तरं प्रतिभाति ।  
+शोकश्चेति । इमाः वर्षाः वर्षाकालः रावणः शोकश्चेति मे एत त्रितयमपारं प्रतिभाति, दुर्निस्तरं प्रतिभातीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इमा इति । वर्षा इत्यत्यन्तसंयोगे द्वितीया
+
+शोकश्चेति । मम शोकश्च विस्तीर्णः वर्षाश्च भृशदुर्गमाः अत्यन्तं दुरत्ययाः  
+। रावणश्च महान् शत्रुः । अतश्च एतत्ित्रतयम् अपारं दुस्तरं प्रतिभाति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शोकश्चेति । इमाः वर्षाः वर्षाकालः रावणः शोकश्चेति मे एतत्ित्रतयमपारं प्रतिभाति, दुर्निस्तरं प्रतिभातीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शोक इति । मम शोकादिः अपारः बहुकालमन्तरहित इव भाति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3885,6 +5530,14 @@ My grief is vast (_śokaś ca mama vistīrṇaḥ_), the rains are exceedingly i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I knew the hopes of war were vain; 
+Nor could I bid Sugríva rise,
+
+Though prompt to aid my enterprise. E'en now I scarce can urge my friend
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3931,6 +5584,30 @@ any campaign, and even the pathways are rendered highly impassable I have not sa
 
 Seeing this impossibility of marching (_ayātrāṃ caiva dṛṣṭvemām_) and the exceedingly impassable roads (_mārgāṃś ca bhṛśadurgamān_), even though Sugrīva bows submissively (_praṇate caiva sugrīve_), nothing has been spoken by me (_na mayā kiṃcid īritam_).”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अयात्रां राज्ञामेतत्कालोचितदण्डयात्राभावम् । प्रणते चैव इदानीमेव सीतान्वेषण रावणनिरसनोद्योगः कर्तव्य इति प्रार्थनापूर्वकं प्रह्वीभूते सत्यपीत्यर्थः ।  
+अयात्रां राज्ञामेतत्कालो चितदण्डयात्राभावम् । प्रणते चैव, इदानीमेव सीतान्वेषणरावणहिंसनोद्योगः कर्तव्य इति प्रार्थनापूर्वकं प्रह्वीभूते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अयात्रां राज्ञामेतत्कालोचितदण्डयात्राभावम् । प्रणते चैव इदानीमेव  
+सीतान्वेषणरावणनिरसनोद्योगः कर्तव्य इति प्रार्थनापूर्वकं प्रह्वीभूते  
+सत्यपीत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अयात्रां राज्ञामेतत्कालोचितदण्डयात्राभावम् । प्रणते चैव, इदानीमेव सीतान्वेषणरावणहिंसनोद्योगः कर्तव्य इति प्रार्थनापूर्वकं प्रह्वीभूते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अयात्रामिति । दुर्गमान् मार्गान् दृष्ट्वा अत एव अयात्रां यात्राभावं  
+दृष्ट्वा प्रणते ऽपि सुग्रीवे मया किंचिन्न ईरितम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -3948,6 +5625,14 @@ Reluctant to burden newly reunited Sugrīva and trusting a hero's gratitude, Rā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On whom his house and realm depend, 
+Who, after toil and peril past,
+
+Is happy with his queen at last.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3992,6 +5677,42 @@ monkey. [3-28-61]
 
 “Moreover, because my own task is exceedingly weighty (_ātmakāryagarīyastvāt_), I do not wish to command the monkey [Sugrīva] (_vaktuṃ necchāmi vānaram_), who suffered sore affliction (_parikliṣṭam_) and has only after a long time been reunited with his wife (_cirād dāraiḥ samāgatam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपि च तदानीं गरीयसे आत्मकार्याय वक्तुवमनुचितमित्याह - अपि चेति । अपिपरिक्लिष्टमतिपरिक्लिष्टम् । गरीयस्त्वादल्पकालाल्पयत्तासाध्यत्वात् । नेच्छामि नैषिषम् ।
+
+शेषं व्याख्यातम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आत्मकार्यगरीयस्त्वात् अस्मत्प्रयोजनस्यातिमहत्त्वात्, अल्पयत्नेन अल्प कालेन चासाध्यत्वादित्यर्थः । वक्तुं नियोक्तुम् । नेच्छामीति भूतार्थे लट् ।  
+अपिचेति । आत्मकार्यगरीयस्त्वात् अस्म त्प्रयोजनस्यातिमहत्त्वात्, अल्पयत्नेन अल्पकालेनासाध्यत्वादित्यर्थः । वक्तुं नियोक्तुं नेच्छामीति भूते लट् । परिक्लिष्टो दारैस्समागतः इति प्रथमान्तपाठे इतिकरणं द्रष्टव्यम् ॥ त्री०—अनिवारणे युक्त्यन्तरमाह—अपिचेति । ननु त्वत्कार्यस्याल्पत्वात् किमनेन कालविलम्बेन
+
+रामानु०—अपि चातिपरिक्लिष्टश्चिराद्धारैः समागत इति प्रथमान्तपाठे इतिकरणं द्रष्टव्यम् ।  
+स्वयमिति । कालं शरत्कालम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आत्मकार्यगरीयस्त्वात् अस्मत्प्रयोजनस्यातिमहत्त्वात्, अल्पयत्नेन  
+अल्पकालेन चासाध्यत्वादित्यर्थः । वक्तुं नियोक्तुम् । नेच्छामीति भूतार्थे  
+लट्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अपिचेति । आत्मकार्यगरीयस्त्वात् अस्मत्प्रयोजनस्यातिमहत्त्वात्, अल्पयत्नेन अल्पकालेनासाध्यत्वादित्यर्थः । वक्तुं नियोक्तुं नेच्छामीति भूते लट् । परिक्लिष्टो दारैस्समागतः इति प्रथमान्तपाठे इतिकरणं द्रष्टव्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अपीति । अपि च अन्यदुच्यते चिरात् बहुकालं परिक्लिष्टं दारैः समागतम्  
+इदानीं स्त्रीभिः संयुक्तं वानरं सुग्रीवं वक्तुम् आज्ञापयितुम् आत्मनः  
+कार्यस्य गरीयस्त्वात् बहुकालादितः साध्यत्वात् हेतोः नेच्छामि, किंच  
+आत्मकार्यस्य गरीयस्त्वात् गुरुत्वादपि नेच्छामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4001,6 +5722,14 @@ monkey. [3-28-61]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sugríva after rest will know
+
+The hour is come to strike the blow, 
+Nor will his grateful soul forget
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4042,6 +5771,13 @@ something to requite, isn't it! So, there needn't be any doubt in that matter. [
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 For when Sugrīva has rested (_viśramya_) and perceives of his own accord that the appointed season has arrived (_svayam eva hi jñātvā kālam upāgatam_), he will surely recognize the favor done to him (_upakāraṃ ca sugrīvo vetsyate_); of this there is no doubt.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वयमिति । विश्रम्य स्वश्रमं निवर्त्य उपागतं प्राप्तं कालमन्वेषणसमयं  
+ज्ञात्वा उपकारं मत्कर्तृकोपकृतिं वेत्स्यते समयं प्राप्य यतिष्यत  
+इत्यर्थः, अत्र संशयो न
 </details>
 </details>
 
@@ -4097,6 +5833,13 @@ the generosity of Sugreeva and of these rivers. [3-28-63]
 
 Therefore, O Lakṣmaṇa of auspicious marks (_śubhalakṣaṇa_), I remain here biding the appointed time (_kālapratīkṣo&#x27;haṃ sthito&#x27;smi_), awaiting the gracious favor of Sugrīva and the clearing of the rivers (_sugrīvasya nadīnāṃ ca prasādam abhikāṃkṣayan_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्मादिति । तस्मादुक्तहेतोः सुग्रीवस्य नदीनां च प्रसादं  
+स्वेच्छयोद्योगप्रवृत्तिं मार्गदात्रीत्वं चेत्यर्थः, अभिकाङ्क्षयन्  
+कालप्रतीक्षो ऽहं स्थितो ऽस्मि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4106,6 +5849,12 @@ Therefore, O Lakṣmaṇa of auspicious marks (_śubhalakṣaṇa_), I remain he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+My succour, or deny the debt 
+I know his generous heart, and hence
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4149,6 +5898,26 @@ soft-hearted people." Rama said so to Lakshmana, keeping Sugreeva in view. [3-28
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 For a hero who has received a favor (_upakāreṇa vīro hi_) is surely bound to reciprocate (_pratīkāreṇa yujyate_); an ungrateful man who makes no return (_akṛtajño&#x27;pratikṛtaḥ_) wounds the heart of noble beings (_hanti sattvavatāṃ manaḥ_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपकारेणेति । अकृतज्ञः कृतोपकारानभिज्ञः पुरुषः अप्रतिकृतः  
+प्रत्युपकारमकुर्वन् सत्त्ववतां महात्मनां मनो हन्ति क्षोभयति । वीरः  
+प्रत्युपकारसमर्थः उपकारेण हेतुना प्रतिकारेण युज्यते हि युज्यत एव ।  
+सुग्रीवो ऽप्येवंविधत्वात् प्रत्युपकारं करिष्यतीति भावः । अनेन  
+प्रत्युपकारं कारयित्वा लोके प्रत्युपकारधर्मं प्रवर्तयिष्यामि इत्याशयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उपकारेणेति । अकृतज्ञः कृतोपकारानभिज्ञः पुरुषः अप्रतिकृतः प्रत्युपकारमकुर्वन् सत्त्ववतां महात्मनां मनो हन्ति क्षोभयति । वीरः प्रत्युपकारकरणसमर्थः उपकारेण हेतुना प्रतिकारेण युज्यते हि युज्यत एव, सुग्रीवोप्येवंविधत्वात्प्रत्युपकारं करोतीति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपकारेणेत्यादि । श्लोकत्रयमित्थं पूर्वमपि पठितमिति व्याख्यातत्वान्नात्र  
+व्याख्यायते
 </details>
 </details>
 
@@ -4211,6 +5980,26 @@ his own aspect is a delightful one for a ken. [3-28-65]
 
 Addressed thus, Lakṣmaṇa reflected (_praṇidhāya_), honored that speech with joined palms (_kṛtāñjalis tat pratipūjya bhāṣitam_), and, displaying his own auspicious counsel (_pradarśayan darśanam ātmanaḥ śubham_), spoke to Rāma of most pleasing aspect (_svabhirāmadarśanam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विविधधातुयुक्तस्वरूप दर्शयन्तीव ।  
+४७ ॥ प्रपातैर्निर्झरैः ।  
+४८ ॥ प्रपतन्तीति प्रपाता निर्झराः । विकीर्यन्तस्रुच्यन्तः ।  
+४९ ॥ निर्धौतं क्षालितं शृङ्गाणामुपतलं यैस्ते ।  
+५४ ॥ निवृत्तं कर्म च्छादनादि कर्म यस्य तादृशमायतनं यस्य । संचिताः संचया जीवनसाधनानि येन स भरत आषाढीं प्राप्याभ्युपगतः कृतयत्किंचिद्व्रतसंकल्पः ।  
+५५ ॥ मामायान्तं समीक्ष्य । वनतः प्रतिनिवृत्तमिति शेषः ।  
+५७ ॥ नदीकूलं कर्तृ ।  
+५८ ॥ वर्षाश्च विस्तीर्णा इत्यनुकर्षः । अपारो दुष्प्रापवैरनिर्यातनपारः ।  
+५९ ॥ अयात्रां वर्षवशाद्यात्राभावम् । कार्योन्मुखतया सुग्रीवे प्रणतेऽपि मया सीतान्वेषणामुद्दिश्य किंचिदपि नोक्तम् ।  
+६६ ॥ इति श्रीरामा-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने अष्टाविंशः सर्गः ॥ २८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4222,6 +6011,14 @@ Addressed thus, Lakṣmaṇa reflected (_praṇidhāya_), honored that speech wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Await the time with confidence 
+When he his friendly zeal will show,
+
+And brooks again untroubled flow.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4291,6 +6088,11 @@ verses in this canto bear the blemish of interpolations.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “What you have spoken, O lord of men, all this desired object of yours (_tava sarvam īpsitam_) the lord of monkeys will accomplish before long (_kartā nacirād dharīśvaraḥ_); awaiting autumn (_śaratpratīkṣaḥ_), may Your Majesty endure this season of downpours (_kṣamatām imaṃ bhavān jalaprapātam_), firm in your resolve to subdue the foe (_ripunigrahe dhṛtaḥ_).”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उक्तोपपत्तिभिः पूर्वसर्गोक्तं दृढयति-
 </details>
 </details>
 

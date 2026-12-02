@@ -84,6 +84,11 @@ Then Rāma spoke to the sage (_athābravīn muniṃ rāmaḥ_): “How, O brahma
 
 Thereupon Agastya spoke to Rāma, whose mind was exceedingly pleased (_suprīta-mānasam_): “There those brothers entered upon manifold observances of dharma (_tāṃs tān dharma-vidhīṃs tatra ... samāviśan_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तांस्तान्धर्मविधीन्धर्मानुष्ठानानि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -112,6 +117,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Self-restrained (_yattaḥ_) and ever steadfast in the path of dharma (_nityaṃ dharma-pathe sthitaḥ_), Kumbhakarṇa then practiced austerity during the summer season (_grīṣma-kāle_) seated surrounded by the five fires (_pañcāgnīn paritaḥ sthitaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संक्षेपेणोक्तं प्रपञ्चयति—कुम्भकर्ण इत्यादि । ‘वह्निभिः सूर्यपञ्चमैः’ इति पाठे सूर्यः पञ्चमो येषां तैर्वह्निभिरित्यर्थः । ‘पञ्चाग्नीन्परितः स्थितः’ इति पाठेऽपि सूर्यसहिता एव पञ्चाग्नयः ।
 </details>
 </details>
 
@@ -143,6 +153,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Drenched by the waters of the rainclouds during the monsoon (_meghāmbu-sikto varṣāsu_), he practiced the heroic posture (_vīrāsanam asevata_), and in the cold season (_śiśire kāle_) he ever made the midst of the waters his abode (_jala-madhya-pratiśrayaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वामोरूपरि दक्षिणजङ्घां प्रतिष्ठाप्य
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वीरासनं नाम वामोरूपरि दक्षिणजङ्घां प्रतिष्ठाप्य स्थितिः ॥ ४-७ ॥
 </details>
 </details>
 
@@ -205,6 +225,20 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Meanwhile the righteous-souled Vibhīṣaṇa (_vibhīṣaṇas tu dharmātmā_), ever devoted to dharma (_nityaṃ dharma-paraḥ_) and pure (_śuciḥ_), stood upon a single foot (_pādenaikena tasthivān_) for five thousand years.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३५ ॥ अन्तरिक्षे साधुसाध्विति वाक्यं तदासीदिति शेषः ।  
+३६ ॥ तत्र महारण्ये पितुर्विश्रवस आश्रमारण्ये ।  
+३७ ॥ नित्यासंतुष्टः कियदपि भक्षणे न कदाचिदपि संतुष्टः ।  
+३८ ॥ स्वाध्यायनियताहारः । स्वाध्यायनियतो नियताहारश्चेत्यर्थः ।  
+४१ ॥ आत्मानमीदृशं पश्य । कुबेरवद्दिव्यवैभवरहितं प्राकृतराक्षसरूपमित्यर्थः ।  
+४२ ॥ तस्माद्दशग्रीवेति ।  
+४५ ॥ तपसे तपोर्थम् । धृतमानसो निश्चितान्तःकरणः ।  
+४६ ॥ इति कृत्वा इति बुद्धिं कृत्वा । अध्यवस्य तथा निश्चित्य च ।  
+४८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे नवमः सर्गः ।  
+९ ॥ भ्रातरो रावणकुम्भकर्णविभीषणाः ।
 </details>
 </details>
 
@@ -276,6 +310,16 @@ While Apsarases dance and blossoms shower upon Vibhīṣaṇa’s serene ten-tho
 
 “For five thousand years more he followed the course of the sun (_sūryaṃ caivānvavartata_), standing with head and arms uplifted (_tasthau cordhva-śiro-bāhuḥ_), his mind steadfastly fixed in Vedic study (_svādhyāya-dhṛta-mānasaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सूर्यानुकृत्तिमाह— ऊर्ध्वशिरोबाहुरिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सूर्यं चैवेति चकारेण पूर्ववदेकपादस्थितिः समुच्चीयते ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -306,6 +350,16 @@ While Apsarases dance and blossoms shower upon Vibhīṣaṇa’s serene ten-tho
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Thus for the self-restrained Vibhīṣaṇa too (_vibhīṣaṇasyāpi ... niyatātmanaḥ_), ten thousand years passed away (_daśa-varṣa-sahasrāṇi gatāni_), as though for one dwelling in heaven within the Nandana grove (_svargasthasyeva nandane_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वर्गस्थस्य देवस्य नन्दन इवेत्यनेन तपःप्रवृत्तिसंतोषो दर्शितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वर्गस्थस्य देवस्य नन्दन इवेत्यनेन तपःप्रवृत्तिसंतोष उक्तः ॥ ९-३० ॥
 </details>
 </details>
 
@@ -761,6 +815,11 @@ Appearing with the gods to halt Rāvaṇa’s final self-offering, Brahmā bids 
 
 “When thus spoken to, O Rāma, by Brahmā, maker of the worlds (_brahmaṇā loka-kartṛṇā_), Daśagrīva stood before him with joined palms (_kṛtāñjalir athāgrataḥ_) and uttered these words:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मे मत्तः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -799,6 +858,11 @@ Dismissing mortals as mere blades of grass, Rāvaṇa requests invulnerability t
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘May I be unslayable (_avadhyo ’ham_), O Lord of creatures (_prajādhyakṣa_), O Eternal One (_śāśvata_), by Suparṇas, Nāgas, and Yakṣas (_suparṇa-nāga-yakṣāṇām_), by Daityas, Dānavas, and Rākṣasas (_daitya-dānava-rakṣasām_), and by the deities as well (_devatānāṃ ca_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उक्तमेवं वरं सापेक्षमाह—सुपर्णेति ।
 </details>
 </details>
 
@@ -931,6 +995,13 @@ Dismissing mortals as mere blades of grass, Rāvaṇa requests invulnerability t
 **23:** “‘Hear as well a further auspicious boon (_śṛṇu cāpi varo bhūyaḥ ... śubho mama_) from me, who am pleased here: those heads which were previously offered by you into the fire (_hutāni yāni śīrṣāṇi pūrvam agnau tvayā_), O sinless one,
 
 **24:** “‘Those very heads shall come back into being for you just as before (_punas tāni bhaviṣyanti tathaiva tava_), O Rākṣasa; and I bestow upon you here, O gentle one (_vitarāmīha te saumya_), yet another boon hard to attain (_varaṃ cānyaṃ durāsadam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भूयोऽन्यः शुभो वरो दीयते तच्छृणु ।
+
+अन्यं वरं च वितरामीत्युक्तं तमेवाह—छन्दत इति । मनसा यद्यथेप्सितं रूपं तत्तच्छन्दत इच्छामात्रेण भविष्यति ।
 </details>
 </details>
 
@@ -1070,6 +1141,16 @@ As Brahmā grants Rāvaṇa shape-shifting at will and restores his nine severed
 
 **29:** “Thereupon the righteous-souled Vibhīṣaṇa—ever encircled by all virtues (_vṛtaḥ sarva-guṇair nityam_), even as the moon is ringed by its rays (_candramā raśmibhir yathā_)—spoke these words with joined palms (_vacanaṃ prāha sāñjaliḥ_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हे भगवन्, लोकगुरुस्त्वत्प्रित्तिज्ञाता भवान्यन्मह्यं प्रीत एतेनैवाहं कृतकृत्योऽस्मि, सर्वगुणैः पुरुषार्थैर्वृतश्चास्मि । त्वत्प्रीतेरेव सर्वपुरुषार्थसाधनत्वात् ।
+
+अथापि यदि प्रसन्नेन त्वयावश्यं कश्चिद्वरो दातव्यस्तदा तं वरं शृणु । परमापद्गतस्य सांसारिकव्यवहारतः
+
+स्थितिवीरासनम् । जलमध्यं प्रतिश्रय आवासो यस्य सः ।  
+अशिक्षितम् । सद्गुरूपदेशं विनापीत्यर्थः । ब्रह्मास्त्रं ब्रह्मविद्या । येति । एतद्धरणमशेषब्रह्मविद्यासिद्धिप्रतिबन्धकनिवृत्तये ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1100,6 +1181,11 @@ As Brahmā grants Rāvaṇa shape-shifting at will and restores his nine severed
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘O revered Lord (_bhagavan_), I have already attained all fulfillment (_kṛta-kṛtyo ’ham_), since the Preceptor of the worlds himself (_loka-guruḥ svayam_) is pleased with me! Yet if a boon must be bestowed upon me by you in your pleasure (_prītena yadi dātavyo varo me_), hear me, O noble-vowed one (_śṛṇu suvrata_):
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परमेति श्लोकद्वयमेकं वाक्यम् ॥ ब्रह्मास्त्रं ब्रह्मास्त्रमन्त्रं । पालये पालयेयम् ॥ ३१-३८ ॥
 </details>
 </details>
 
@@ -1143,6 +1229,13 @@ Asking only that his mind abide in dharma even in direst calamity and that the b
 **31:** “‘Even when fallen into supreme calamity (_paramāpad-gatasyāpi_), may my mind remain fixed upon dharma (_dharme mama matir bhavet_), and may the _brahmāstra_, though unlearned (_aśikṣitaṃ ca brahmāstram_), shine forth intuitively to me (_pratibhātu me_), O Lord!
 
 **32:** “‘Whatever thought arises within me (_yā yā me jāyate buddhiḥ_) in whatsoever stages of life (_yeṣu yeṣv āśrameṣu ca_), may every such thought be thoroughly righteous (_sā sā bhavatu dharmiṣṭhā_), and may I faithfully uphold that very dharma (_taṃ tu dharmaṃ ca pālaye_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतल्लाभाय तत्तद्धर्मं च पालये पालयेयम् । परमोदार परमदातः ।
+
+ईदृशस्य वरस्य परमकत्वं स्वयमेवाह - नहीति ।
 </details>
 </details>
 
@@ -1208,6 +1301,11 @@ Asking only that his mind abide in dharma even in direst calamity and that the b
 
 “Delighted, Prajāpati spoke once again to Vibhīṣaṇa (_punaḥ prajāpatiḥ prīto vibhīṣaṇam uvāca ha_): ‘Just as you are most righteous, O child (_dharmiṣṭhas tvaṃ yathā vatsa_), even so shall all this come to pass (_tathā caitad bhaviṣyati_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राक्षसयोनौ जातस्यापि यतोऽधर्मे बुद्धिर्न जायते, ततः प्रीतोऽहममरत्वं ते ददामि । एवमप्रार्थितममरत्वं ब्रह्मणः सकाशाद्धर्मबलाल्लब्धं विभीषणेनेति निष्कामतया देवोपासनं सर्वार्थसाधनमिति बोध्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1269,6 +1367,11 @@ Asking only that his mind abide in dharma even in direst calamity and that the b
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Having spoken thus, as Prajāpati drew near to grant a boon to Kumbhakarṇa (_kumbhakarṇāya varaṃ dātum upasthitam_), all the deities addressed these words to him with joined palms (_vākyaṃ prāñjalayo ’bruvan_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एष दुर्मतिस्त्रींल्लोकांस्त्रासयतीति जानीषे । तदेव दर्शयति-नन्दने इति ।
 </details>
 </details>
 
@@ -1343,6 +1446,11 @@ _________________
 
 “‘Seven Apsarases in the Nandana grove (_nandane ’psarasaḥ sapta_), ten attendants of Mahendra (_mahendrānucarā daśa_), and sages and human beings alike (_ṛṣayo mānuṣās tathā_) have already been devoured by him (_anena bhakṣitāḥ_), O Brahman!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अलब्धवरपूर्वेण पूर्वमलब्धवरेण कुम्भकर्णेन । यत् भक्षणात्मकं कर्म कृतं तत् तस्मात् कारणात् । वरलब्धः लब्धवरः स्यात् स्याद्यदि भुवनत्रयमपि भक्षयेदित्यर्थः ॥ ३९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1374,6 +1482,18 @@ _________________
 
 “‘Judging by what this Rākṣasa wrought before ever obtaining a boon (_alabdha-vara-pūrveṇa yat kṛtaṃ rākṣasena tu_), if he were now to gain a boon (_tad eṣa vara-labdhaḥ syāt_), he would devour the entire triple world (_bhakṣayed bhuvana-trayam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मोहोऽज्ञानम् ।
+
+एवं मोहदानेनैव लोकानां स्वस्ति स्यात्, अस्य संमतिः संमाननं च स्यात् । अचिन्तयत् । देवीमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मोहः अज्ञानं । एवं मोहस्यैव प्रदाने अस्य च सन्नतिः शिक्षा भवेत् ॥ ४० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1404,6 +1524,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Under the pretext of a boon, let bewilderment be bestowed upon him (_vara-vyājena moho ’smai dīyatām_), O thou of boundless splendor (_amitaprabha_)! Thus shall there be welfare for the worlds (_lokānāṃ svasti caivaṃ syāt_), and due restraint for him as well (_bhaved asya ca sannatiḥ_)!’
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अचिन्तयत् । देवीमिति शेषः ॥ ४१-४२ ॥
 </details>
 </details>
 
@@ -1475,6 +1600,11 @@ Commanded by Prajāpati to become the speech desired by the gods within Kumbhaka
 
 “Standing at his side with joined palms (_prāñjaliḥ sā tu pārśvasthā_), Sarasvatī spoke these words: ‘Here I have arrived, O God (_iyam asmy āgatā deva_); what task shall I accomplish (_kiṃ kāryaṃ karavāṇy aham_)?’
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भव या देवतेप्सिता । यादृग्रूपा देवतैः काङ्क्षिता तादृशी भवेत्यर्थः ॥ ४३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1505,6 +1635,11 @@ Commanded by Prajāpati to become the speech desired by the gods within Kumbhaka
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Thereupon Prajāpati spoke these words to Sarasvatī, who had come before him (_tāṃ prāptāṃ prāha vākyaṃ sarasvatīm_): ‘O Vāṇī [Speech], become for this lord of Rākṣasas (_rākṣasendrasya bhava_) that very speech which is desired by the deities (_yā devatepsitā_)!’
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रविष्टा सा देवतोक्तरूपा प्रविष्टेत्यर्थः ॥ ४४-४८ ॥
 </details>
 </details>
 
@@ -1540,6 +1675,13 @@ Commanded by Prajāpati to become the speech desired by the gods within Kumbhaka
 **44:** “Saying ‘So be it’ (_tathety uktvā_), she entered within him (_praviṣṭā sā_); thereupon Prajāpati spoke: ‘O mighty-armed Kumbhakarṇa (_kumbhakarṇa mahābāho_), choose whatever boon is dear to your mind (_varaṃ varaya yo mataḥ_)!’
 
 **45:** “Hearing those words (_tad vākyaṃ śrutvā_), Kumbhakarṇa thereupon uttered this speech (_vacanam abravīt_): ‘O God of gods (_devadeva_), it is my desire to sleep for many years (_svaptuṃ varṣāṇy anekāni ... mamepsitam_)!’
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तद्वाक्यं ब्रह्मवाक्यम् ।
+
+एवमित्यत्र षण्मासादर्वाग्जागरणं नेति नियमः । तदधिका निद्रा तु भवत्येवेति वरस्वरूपं बोध्यम् । अतएव ऽषण्मासान्स्वपितिऽ इति पूर्वे विभीषणोक्त्या वर्षाण्यनेकानीति कुम्भकर्णोक्त्या च न पूर्वोक्तस्य विरोधः ।
 </details>
 </details>
 
@@ -1585,6 +1727,11 @@ Instantly confirming Kumbhakarṇa’s boon and ascending skyward with the gods,
 **46:** “Saying ‘So be it’ to him (_evam astv iti taṃ coktvā_), Brahmā departed together with the deities (_prāyād brahmā suraiḥ samam_), and Goddess Sarasvatī too (_devī sarasvatī caiva_) forsook that Rākṣasa once more (_rākṣasaṃ taṃ jahau punaḥ_).
 
 **47:** “When the deities together with Brahmā had ascended into the expanse of the sky (_brahmaṇā saha deveṣu gateṣu ca nabhaḥ-sthalam_), he, released by Sarasvatī (_vimukto ’sau sarasvatyā_), thereupon regained his own consciousness (_svāṃ sañjñāṃ ca tato gataḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वां संज्ञां यथाप्राप्तस्वबुद्धिं गतः प्राप्तः ।
 </details>
 </details>
 
@@ -1658,6 +1805,16 @@ Instantly confirming Kumbhakarṇa’s boon and ascending skyward with the gods,
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘I believe I have been utterly deluded (_ahaṃ vyāmohito ... iti manye_) by the gods who came here just now (_devair ... tadāgataiḥ_)!’ Thus having obtained their boons (_evaṃ labdha-varāḥ_), all those brothers of blazing splendor (_sarve bhrātaro dīpta-tejasaḥ_) repaired to the Śleṣmātaka forest (_śleṣmātaka-vanaṃ gatvā_) and dwelt happily there (_tatra te nyavasan sukham_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्लेष्मातकवनं तत्प्रचुरं पितुस्तपोवनम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+श्लेष्मातकवनं तत्प्रचुरं पितुस्तपोवनमित्यर्थः ॥ ४९ ॥
 </details>
 </details>
 

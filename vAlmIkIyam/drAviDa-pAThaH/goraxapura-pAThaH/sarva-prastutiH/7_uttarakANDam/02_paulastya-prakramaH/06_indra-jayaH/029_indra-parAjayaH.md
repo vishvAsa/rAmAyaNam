@@ -214,6 +214,16 @@ _________________
 
 In fury, the unassailable king addressed his charioteer standing upon the car (_sūtaṃ ... syandanastham uvāca ha_): “Drive me right through the midst of the enemy host all the way to its end (_parasainyasya madhyena yāvad anto nayasva mām_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परसैन्यस्यान्तो यावत्तावन्मां मध्येन परसेनामध्यमार्गेण नयस्व ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यावदन्त इति । परसैन्यस्यान्तो यावत् तावन्मध्येन मां नयस्व ॥ ६-७ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -284,6 +294,16 @@ Boasting that he will slay the thirty gods and their four world-guardians to rei
 
 “I shall slay Indra, Dhanada, Varuṇa, and Yama (_aham indraṃ vadhiṣyāmi dhanadaṃ varuṇaṃ yamam_); having swiftly destroyed the thirty gods, I myself shall stand supreme above all (_svayaṃ sthāsyāmy athopari_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथोपरि । सर्वेषामुपरिष्टादित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथोपरि सर्वेषामुपरिष्टादित्यर्थः ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -314,6 +334,16 @@ Boasting that he will slay the thirty gods and their four world-guardians to rei
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Give way to no dejection—drive my chariot swiftly (_viṣādo na ca kartavyaḥ śīghraṃ vāhaya me ratham_)! Twice now indeed I tell you today: drive me all the way to the army’s end (_dviḥ khalu tvāṃ bravīmy adya yāvad anto nayasva mām_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ देवसेनामध्यप्रवेशे कथं भविष्यतीति विषण्णं सारथिं पुनरप्याह-द्विः खल्विति । द्विर्रिवारं ब्रवीमि । तत्कथं न नयसीति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+देवसेनामध्ये प्रवेशे किं भविष्यतीति विषण्णं सारथिं पुनश्चाह-द्विः खल्वित्यादि ॥ यावदन्तो नयस्व मामिति द्विः द्विवारं त्वां ब्रवीमि खलु । तत्कथं न नयसीत्यर्थः ॥ ९ ॥
 </details>
 </details>
 
@@ -348,6 +378,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “This here is the region of Nandana where we now stand (_ayaṃ sa nandanoddeśo yatra vartāmahe vayam_); drive me today yonder to where Mount Udaya rises (_naya mām adya tatra tvam udayo yatra parvataḥ_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपरिमितदेवसेनाया अन्तस्य दुर्ज्ञेयत्वादाह- अयमिति । नन्दनमारभ्योदयपर्वतान्तं सेना तिष्ठतीति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अपरिमितदेवसेनायाः क आदिः कोन्त इत्यत्राह-अयमिति ॥ वयं यत्र वर्तामहे स नन्दनोद्देशः । एष आदिः । एनमारभ्य उदयपर्वतो यत्र तत्र मामद्य नय । सोन्तो देवसेनायाः ॥ १०-१५ ॥
 </details>
 </details>
 
@@ -546,6 +586,16 @@ _________________
 
 “Just as the three worlds are enjoyed by me while Bali is kept confined (_yathā balau niruddhe ca trailokyaṃ bhujyate mayā_), even so does the confinement of this wicked one please me (_evam etasya pāpasya nirodho mama rocate_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथा बलौ बलिदैत्ये निरुद्धे कृतनिरोधे सति मया त्रैलोक्यं भुज्यते, एवमस्य पापस्य निरोधश्चैलोक्यरक्षार्थं मम कर्तव्यत्वेन रोचते इत्यब्रवीदिति पूर्वेण संबन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बलौ महाबलौ । निरुद्धे अहत्वैव कृतविरोधे सति । एवमेतस्य निरोधोपीत्यब्रवीदिति पूर्वेणान्वयः ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -576,6 +626,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, leaving Rāvaṇa’s front and taking up another sector (_tato ’nyaṃ deśam āsthāya śakraḥ santyajya rāvaṇam_), Śakra fought on, O great King, striking terror into the rākṣasas in battle (_rākṣasāṃs trāsayan raṇe_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततोऽन्यं देशं रावणावस्थितदेशादन्यं देशम् । रावणं संत्यज्येति । वज्रपातादिना प्रहर्तुमशक्यत्वात्पुरः स्थितिनिष्प्रयोजनेत्याशयेन तं त्यक्त्वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततोन्यमिति रावणावस्थितदेशादित्यर्थः । रावणं संत्यज्येति । वज्रादिना प्रहर्तुमशक्यत्वात् पुरस्थितिर्निष्प्रयोजनेति मत्वेति शेषः ॥ १७ ॥
 </details>
 </details>
 
@@ -610,6 +670,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 From the northern flank the unyielding Daśagrīva plunged in (_uttareṇa daśagrīvaḥ praviveśānivartakaḥ_), while from the southern side Śatakratu drove into the fray (_dakṣiṇena tu pārśvena praviveśa śatakratuḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उत्तरेण प्रविवेश । देवसेनामिति शेषः । अनिवर्तको-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उत्तरेणेति देवसेनामिति शेषः ॥ १८-१९ ॥
 </details>
 </details>
 
@@ -650,6 +720,13 @@ When Rāvaṇa penetrates a hundred yojanas deep into the divine ranks, Indra ca
 
 Then that overlord of rākṣasas penetrated a hundred _yojanas_ deep (_yojana-śataṃ praviṣṭaḥ_) and covered the entire host of the gods with showers of arrows (_devatānāṃ balaṃ sarvaṃ śara-varṣair avākirat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+४७ ॥ सर्वं हि तमसा वृतम् । उभयशरवर्षकृतसर्वदिक्छादनेनेति भावः ।  
+४८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डेऽष्टाविंशः सर्गः ।  
+२८ ॥ देवाश्च राक्षसाश्च देवराक्षसाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -680,6 +757,16 @@ Then that overlord of rākṣasas penetrated a hundred _yojanas_ deep (_yojana-�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon Śakra, beholding his own army shattered (_nirīkṣyātha pranaṣṭaṃ tu svakaṃ balam_), unperturbed, encircled Daśānana and turned him back (_nyavartayad asambhrāntaḥ samāvṛtya daśānanam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दशाननं न्यवर्तयदित्यत्र हेतुः—असंभ्रान्तः समावृत्येति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न्यवर्तयत् स्वसेनया दशाननं समावृत्य न्यवर्तयत् ॥ २०-२१ ॥
 </details>
 </details>
 
@@ -746,6 +833,16 @@ _________________
 
 Thereupon Rāvaṇi, beside himself with rage (_rāvaṇiḥ krodha-mūrcchitaḥ_), mounted his chariot and, fiercely incensed, plunged into that most dreadful host (_tat sainyam atisaṅkruddhaḥ praviveśa sudāruṇam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्सैन्यं देवसैन्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्सैन्यं देवसैन्यम् ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -777,6 +874,11 @@ Thereupon Rāvaṇi, beside himself with rage (_rāvaṇiḥ krodha-mūrcchita�
 
 Entering into that supreme illusion obtained of old from Gopati (_tāṃ praviśya mahāmāyāṃ prāptāṃ gopatinā purā_), he pressed on in fierce fury and sent that army reeling in flight (_tat sainyaṃ samabhidravat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पुरःस्थित्या देवसेनाजयस्याशक्यत्वान्मायां श्रयते—तामिति । समभिद्रवत् । समभ्यद्रावयदित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -807,6 +909,11 @@ Entering into that supreme illusion obtained of old from Gopati (_tāṃ praviś
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Passing over all the other gods, he rushed straight against Śakra alone (_sarvā devatās tyaktvā śakram evābhyadhāvata_); and glorious Mahendra could not behold his enemy’s son (_mahendraś ca mahātejā nāpaśyac ca sutaṃ ripoḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किंचन । किमपि भयमियर्थः ।
 </details>
 </details>
 
@@ -908,6 +1015,11 @@ Striking the approaching Mātali with choice shafts (_mātaliṃ samāyāntaṃ 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Śakra abandoned his chariot and dismissed his charioteer (_tyaktvā rathaṃ śakro visasarja ca sārathim_); mounting Airāvata, he searched for Rāvaṇi (_airāvataṃ samāruhya mṛgayām āsa rāvaṇim_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गोपतिना रुद्रेण ॥ २३-२८ ॥
 </details>
 </details>
 
@@ -1099,6 +1211,16 @@ _____________
 
 Rāvaṇa gives his son the honor of leading the triumphal procession, bidding him place Vāsava atop his chariot and march to Laṅkā (नगरं लङ्कां नय, **Śivasahāya**) while Rāvaṇa himself follows behind with his counselors—an extraordinary public deference from the ten-headed monarch. Returning in splendor with his captive king, Rāvaṇi dismisses his battle-worn rākṣasas to their respective homes (स्वस्वभवनं प्रति, **Rāma Varmā** and **Govindarāja**), setting the stage for Brahmā’s embassy in Sarga 30.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वसैन्यमभितोऽनयत् । स्वसैन्यपार्श्वमनयदित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वसैन्यमभितः स्वसेनायाः पार्श्वम् ॥ २९-३० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1129,6 +1251,11 @@ Rāvaṇa gives his son the honor of leading the triumphal procession, bidding h
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seeing Mahendra being forcibly led away by him from the great battle (_balāt tena nīyamānaṃ mahāraṇāt_), all the immortals pondered in dismay, “What now shall come to pass (_kiṃ nu syād ity acintayan_)?”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महेन्द्रं तेन बलान्नीयमानं दृष्ट्वा विद्यावानप्यसुरमायासंहारविद्यावानपीन्द्रो येन रावणिना मायया नीयते स न दृश्यते, एतत्किं न्विति चुक्रुशुः ।
 </details>
 </details>
 
@@ -1168,6 +1295,11 @@ While the baffled gods cannot spy the invisible captor of Indra and turn their f
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Nowhere to be seen is that master of illusion, conqueror of Śakra and victor in battle (_śakrajit samitiñjayaḥ_), by whom even Indra—though learned in counter-lore (_vidyāvān api yenendraḥ_)—is forcibly carried off by illusion (_māyayā nīyate balāt_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विद्यावानपि असुरमायासंहार्यपि येनानेन रावणिना मायया नीयते । एतत्किंन्विति चुक्रशुः ॥ ३१-३३ ॥
 </details>
 </details>
 
@@ -1262,6 +1394,16 @@ Encountering the Ādityas and the Vasus in that battle (_samāsādya ādityāṃ
 
 Seeing his father faded in vigor and mangled with blows (_parimlānaṃ prahārair jarjarīkṛtam_), Rāvaṇi, remaining unseen upon the battlefield (_yuddhe ’darśanasthaḥ_), spoke these words:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+युद्धे दर्शनस्थ इति । अदर्शनस्थ इति च्छेदः । अन्तर्हित एवाब्रवीदित्यर्थः । दर्शने महेन्द्रनाशाभियेति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+युद्धे अदर्शनस्थोब्रवीदिति । सति दर्शने महेन्द्र एव नाशयेदिति भावः ॥ ३४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1292,6 +1434,19 @@ Seeing his father faded in vigor and mangled with blows (_parimlānaṃ prahāra
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Come, father, let us depart—let the work of battle cease (_āgaccha tāta gacchāmo raṇakarma nivartatām_)! Let it be known to you that victory is ours (_jitaṃ no viditaṃ te ’stu_); be at ease, freed from all anguish (_svastho bhava gatajvaraḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हे तात, आगच्छ गच्छामः । स्वपुरमिरित शेषः । रणकर्म निवर्ततां निवृत्तमस्तु । समाप्तमस्त्वित्यर्थः । कुतो निवृत्तिस्तत्राह—नोऽस्माकं जितं जयः संवृत्तः । भावे निष्ठा । स जयस्ते विदितोऽस्तु ।
+
+ऽनिवर्तितुम् ।  
+३३ ॥ कथं जयस्तत्राह—अयं हीति । देवबलाद्देवसेनायाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निवर्ततां निवृत्तमस्तु समाप्तमस्तु । कथं निवृत्तिरित्यत्राह-जितमिति । भावे निष्ठा ॥ ३५ ॥ दैवबलात् देवसेनायाः ॥ ३६-३८ ॥
 </details>
 </details>
 
@@ -1437,6 +1592,11 @@ _________________
 
 Then that lord, sovereign of night-roamers, his fever of battle dispelled (_raṇa-vigata-jvaraḥ_), having attained victory (_vijayam avāpya_), set out rejoicing toward his own city (_svabhavanam abhito jagāma hṛṣṭaḥ_), and approaching his son spoke these words:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रणविगतज्वरः विगतरणज्वर इत्यर्थः ॥ ३९-४० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1471,6 +1631,11 @@ Then that lord, sovereign of night-roamers, his fever of battle dispelled (_ra�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “By those deeds of prowess worthy of your exceeding might (_atibala-sadṛśaiḥ parākramais taiḥ_), you have exalted the honor of my lineage (_mama kula-māna-vivardhanaṃ kṛtam_), inasmuch as this peerless lord of the thirty gods and the gods besides have today been vanquished by you (_tridaśapatis tridaśāś ca nirjitāḥ_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्वरितमुपनयस्वेति पाठे निर्जिता इति पूर्वेणान्वयः ॥ ४१ ॥
 </details>
 </details>
 
@@ -1552,6 +1717,11 @@ Then that lord, sovereign of night-roamers, his fever of battle dispelled (_ra�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then that valiant Rāvaṇi, surrounded by his host and vehicles (_balavṛtaḥ savāhanaḥ_), taking the lord of the thirty gods captive (_tridaśapatiṃ parigṛhya_), returned to his own abode and dismissed the rākṣasas who had fought the battle (_kṛtasamarān visasarja rākṣasān_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राक्षसान्विससर्जेति स्वं स्वं निवेशं प्रतीति शेषः ॥ ४२-४३ ॥
 </details>
 </details>
 

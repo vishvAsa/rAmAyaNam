@@ -40,6 +40,15 @@ Seeing Rāvaṇa angered by Kumbhakarṇa's rebuke, the sycophantic Mahāpārśv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+But Mahápárs'va saw the sting 
+Of keen reproach had galled the king;
+
+And humbly, eager to appease 
+His anger, spoke in words like these:
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] रावणं क्रुद्धमाज्ञाय महापार्श्वो महाबलः ।  
@@ -79,6 +88,13 @@ and with joined palms, spoke as follows:
 
 Perceiving Rāvaṇa to be enraged (_kruddham ājñāya_), the mighty Mahāpārśva reflected for a moment (_muhūrtam anusaṃcintya_) and with joined palms spoke this word:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ रावणस्य दुर्मन्त्रिमतानुसारित्वमाह-रावण- मित्यादि ॥ क्रुद्धं कुम्भकर्णोक्तनयापरिज्ञानवचनेनेत्यर्थः । मुहूर्तमनुसंचिन्त्य रावणक्रोधनिवारणोपायं विचार्येत्यर्थः ॥ १ ॥
+
+खलुर्वाक्यालंकारे । दुष्करं सीताहरणं श्रमेण कृत्वा तत्संभोगमकुर्वाणस्त्वं क्षौद्राकाङ्क्षयाऽतिगहनं वनं प्रविश्य तदपिवञ्चनइवमूढोसीतिभावः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -88,6 +104,15 @@ Perceiving Rāvaṇa to be enraged (_kruddham ājñāya_), the mighty Mahāpār�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'And breathes there one so cold and weak 
+The forest and the gloom to seek
+
+Where savage beasts abound, and spare 
+To taste the luscious honey there?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -132,6 +157,11 @@ vicious elephants and having duly found honey, does not drink it."
 
 “He who, having reached a forest frequented by wild beasts and serpents (_mṛga-vyāla-niṣevitam_) and having obtained honey (_madhu samprāpya_), should not drink it—that man would surely be a fool (_bāliśo bhavet_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यः खलु पुरुषो मृगव्यालनिषेवितं दुष्प्रवेशं वनं प्राप्य तत्र च मधु संप्राप्य तन्मधु न पिवेत्स बालिशो मूर्खः । एतेन प्रथमं रामाश्रमो दुरासदः, तं प्राप्य तत्र तत्स्त्रियं च प्राप्य तद्भ्रोगाभावो न युक्त इति सूचितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -141,6 +171,15 @@ vicious elephants and having duly found honey, does not drink it."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Art thou not lord? and who is he 
+Shall venture to give laws to thee?
+
+Love thy Videhan still, and tread 
+Upon thy prostrate foeman's head.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -178,6 +217,16 @@ foot upon the heads of your enemies, take pleasure with Sita."
 
 “Who is the lord of you who are the lord of all (_īśvarasyeśvaraḥ ko &#x27;sti_), O destroyer of foes (_śatrunibarhaṇa_)? Take your pleasure with Vaidehī, trampling upon the heads of your enemies (_śatrūn ākramya mūrdhasu_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु बलात्परदारभोगोऽधर्मत्वादीश्वराजाविरोधीत्यत्राह - ईश्वरस्येति । धर्मफलप्रवर्तकानां यमादीनामपि त्वमीश्वरः । अतस्तेऽयं विचारोऽनुचित इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शत्रुषु विद्यमानेष्वधर्मावह मिदंकथं कुर्यामित्यत्राह – ईश्वरस्येति ॥ सर्वनियन्तुस्तव को वा नियन्तास्ति । अतो धर्मान्न भेतव्यमितिभावः । शत्रून् मूर्धस्वाक्रम्य तांस्तृणीकृत्येत्यर्थः । अर्थान्तरं तु रामस्येश्वरः कोस्ति । स निग्रहीतुं न शक्य इत्यर्थः । शत्रून् रामं । पूजायां बहुवचनं । दशस्वपि मूर्धस्वाक्रम्य शिरसाप्रणम्येत्यर्थः । वैदेह्या सह रमस्व वैदेह्यां । यथा स्वभर्ता रमते तथा त्वमपि स्वदारेषु रमस्व । वैदेह्या सह रामं प्रणम्येति वा योजना ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -187,6 +236,12 @@ foot upon the heads of your enemies, take pleasure with Sita."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O'er Sitá's will let thine prevail, 
+And strength achieve if flattery fail.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -233,6 +288,16 @@ her. Enjoy that Sita, by charging on her again and again and revel with her."
 
 “Proceed by force after the manner of a rooster (_balāt kukkuṭavṛttena_), O mighty one! Repeatedly overpowering (_ākramyākramya_) that Sītā, enjoy her and take your delight (_bhūṅkṣva ca ramasva ca_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आननुकूल्ये कथं भोगस्तत्राह-बलादिति । कुक्कुटवृत्तेन ऽकुकुटीनां कामिकुकुटसंयोगे क्रोधो जातिधर्मःऽ इति वात्स्यायनः । अथापि संक्रुद्धाः कुकुटीरनुभुज्य कुक्कुटा यथा सुखिनस्तद्वत्त्वमपि भवेत्यर्थः । तदेव दर्शयति - आक्रम्येति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किं करोमि सा हि न मामभिलषतीत्यत्राह – बलादिति ॥ कुकुटवृत्तेन कुक्कुटवृत्त्या । भावे क्तः । कुकुटो वञ्चनामार्गेण स्वदयितामाक्रमते । त्वमपीत्यर्थः । कुक्कुटानां कामुककुक्कुटसङ्गे कोपो जातिधर्मः । तथा सीतामनुभव । यथा कुक्कुटाःसुखिनः तद्वदित्यर्थः । यथाह वात्स्यायनः- क्रुद्धामाक्रम्य भोगस्तु कौक्कुटः सोपि सौख्यदः इति । भुङ्क्ष्व भोगं भज । रमस्व निर्विचारो भवेत्यर्थः । मुनिहृदयं तु कुक्कुटवृत्तेनान्यत्र वर्तस्व सीतां तु बलात् भुङ्क्ष्व रक्ष । भुज परिपालनाभ्यवहारयोः इति धातुः । आत्मनेपदमार्षम् ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -242,6 +307,15 @@ her. Enjoy that Sita, by charging on her again and again and revel with her."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+What though the lady yet be coy 
+And turn her from the proffered joy?
+
+Soon shall her conquered heart relent 
+And yield to love and blandishment.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -285,6 +359,16 @@ to come will be prevented (by us)."
 
 “Once you have fulfilled your desire (_labdhakāmasya te_), what fear shall come upon you afterward (_paścād āgamiṣyati kiṃ bhayam_)? Whether its time has arrived or not (_prāptam aprāptakālaṃ vā_), you shall counter it all (_sarvaṃ pratividhāsyase_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ स्वाभिलषिते सिद्धे प्रथमतओ भयमेव न । महातेजस्त्वात् । अथापि तन्निमित्तं भयं प्राप्नुयात्तदापि तत्सुप्रतिविधेयमेव त्वयेत्याह- लब्धकामस्येति । प्राप्तं प्राप्तकालं सावधानदशाप्राप्तकालम् । अप्राप्तकालं वा कामभोगायसावधानदशां प्राप्तं वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एतन्निमित्तमागामि भयमनिवार्य कथमेवं क्रियतामित्यत्राह – लब्धेति ॥ एवं लब्धकामस्य ते पश्चात् कामलाभानन्तरं । यत् भयमागमिष्यति । प्राप्तं तदानी मागतं । अप्राप्तकालं प्राप्तकालमित्यस्य प्राप्तापत्रे च द्वितीयया इति समासः । तथा न भवतीत्य – प्राप्तकालं । आगामीतियावत् । प्रतिसहिष्यसि अभिभविष्यसीत्यर्थः ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -294,6 +378,15 @@ to come will be prevented (by us)."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With us let Kumbhakarna fight, 
+And Indrajit of matchless might
+
+We need not other champions, they 
+Shall lead us forth to rout and slay.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -331,6 +424,16 @@ even Devendra (god of celestials), wielding the weapon of a thunderbolt."
 
 “Kumbhakarṇa and the mighty Indrajit, together with us (_sahāsmābhiḥ_), are capable of repelling (_pratiṣedhayituṃ śaktau_) even the thunderbolt-wielder [Indra] armed with his thunderbolt (_savajram api vajriṇam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कथमेवं बलं नस्तत्राह- कुम्भकर्ण इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तिष्ठतु भवान् त्वद्भातृपुत्रावेव प्रतिपक्षप्रतिषेधे शक्तावित्याह – कुम्भकर्ण इति ॥ ६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -348,6 +451,15 @@ Mahāpārśva champions martial force over diplomacy, prompting Rāvaṇa to dis
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Not ours to bribe or soothe or part 
+The foeman's force with gentle art,
+
+Doomed, conquered by our might, to feel 
+The vengeance of the warrior's steel.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -389,6 +501,16 @@ means."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Passing over gift-giving (_upapradānam_), conciliation (_sāntvam_), or dissension (_bhedam_) practiced by the skillful (_kuśalaiḥ kṛtam_), I favor success in undertakings through military force (_daṇḍena siddhim artheṣu rocaye_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवमस्माकमेव प्राबल्याच्चतुर्थोपाय एवास्माभिरादरणीय इत्याह-उपप्रदानमिति । कुशलैर्नीतिकुशलैः कृतम् । विषयविशेष इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विभीषणमतं खण्डयति – उपप्रदानमिति ॥ अकुशलैः युद्धासमर्थैः । कृतं दानादिकं । अतिक्रम्य त्यक्त्वा । दण्डेन बलात्कारेण । अर्थेषु प्रयोजनेषु । सिद्धिं रोचय ॥ ७ ॥
 </details>
 </details>
 
@@ -440,6 +562,11 @@ surrender, by the power of our weapons. There is no doubt about it."
 
 “By the prowess of our weapons (_śastrapratāpena_), O mighty one, we shall without doubt bring under subjection (_vaśe kariṣyāmaḥ_) all your enemies who have arrived here (_iha prāptān_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामादयो यत्र वर्तन्ते तत्र गत्वा योद्धव्यमित्युक्तं निकुम्भादिमतं दूषयन्नाह – इहेति ॥ इह लङ्कापरिसरे । शस्त्रप्रतापेन शस्त्रबलेन । वशे करिष्यामः । निग्रहिष्याम इत्यर्थः ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -449,6 +576,12 @@ surrender, by the power of our weapons. There is no doubt about it."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Rákshas monarch heard, and moved 
+By flattering hopes the speech approved:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -492,6 +625,11 @@ words:
 
 Thus addressed then by Mahāpārśva, King Rāvaṇa, applauding his speech (_tasya sampūjayan vākyam_), spoke this word:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संपूजयन् स्वचित्तानुगुणमुक्तमिति श्लाघयन्नित्यर्थः ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -501,6 +639,15 @@ Thus addressed then by Mahāpārśva, King Rāvaṇa, applauding his speech (_ta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Hear me,' he cried, 'great chieftain, tell 
+What in the olden time befell,--
+
+A secret tale which, long supressed, 
+Lies prisoned only in my breast.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -539,6 +686,16 @@ occurred to me long ago."
 
 “O Mahāpārśva, learn a certain secret of mine (_rahasyaṃ kiṃcid ātmanaḥ_); I shall relate that long-past event (_ciravṛttaṃ tad ākhyāsye_) which was experienced by me of old (_yad avāptaṃ purā mayā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रहस्यं प्रमुषितद्रव्यवद्भूतं चिरवृत्तं यन्मया पुरावाप्तं बलादुपभोगस्याशक्यकरणतानिमित्तमात्मनः किंचिद्वस्तु तदाख्यास्ये ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महापार्श्वेति संबोधनम् ॥ प्रमुदितोऽस्मीति शेषः । चिरवृत्तं रहस्यं किंचित् । अस्तीति शेषः । यत्पुरा मयावाप्तं तदाख्यास्य इति योजना ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -548,6 +705,21 @@ occurred to me long ago."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+One day--a day I never forget-- 
+Fair Punjikasthalá I met,
+
+When, radiant as a flame of fire, 
+She sought the palace of the Sire.
+
+In passion's eager grasp I tore 
+From her sweet limbs the robes she wore,
+
+And heedless of her prayers and cries 
+Strained to my breast the vanquised prize.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -591,6 +763,16 @@ concealing herself in the sky and proceeding towards the abode of Brahma."
 
 “I once beheld Puñjikasthalā proceeding to the abode of the Grandsire [Brahmā] (_pitāmahasya bhavanam_), darting furtively to and fro (_cañcūryamāṇām_) in the sky like a tongue of fire (_ākāśe &#x27;gniśikhām iva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह-पितामहस्येति । चञ्चूर्यमाणां मदंर्शनभीतिवशालिलीयगतिमतीम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गच्छन्तीं । पितामहवन्दनायेति शेषः । पुञ्जिकस्थला नाम काचिदप्सराः । चञ्चूर्यमाणां भीत्या निलीय गच्छन्तीं । लुपसदचर- इत्यादिना भावगर्हायां यङ् । संचरणामकस्य भावस्य गर्हा निलयनं । चरफलोश्च इति नुक् । उत्परस्यातः इत्युकारः । अग्निशिखामिवेति तेजोविशेषोक्तिः । यद्वा द्रावकत्वोक्तिः । अत एवोक्तं – अङ्गारसदृशी नारी घृतकुम्भसमः पुमान् इति । संचार्यमाणामिति पाठे परिचारिकादर्शितमार्गामित्यर्थः ॥ ११ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -608,6 +790,11 @@ Rāvaṇa confesses that after he ravished Puñjikasthalā, Brahmā cursed his h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Like Nalini with soil distained. The mansion of the Sire she gained,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -645,6 +832,16 @@ crumpled lotus, she went to the abode of Brahma."
 
 “She was forcibly stripped of her garment (_kṛtā vivasanā_) and enjoyed by me (_prasahya mayā bhuktā_); then, like a rumpled lotus-plant (_lolitā nalinī yathā_), she reached the abode of Svayambhū [Brahmā].
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततो दर्शनोत्तरं प्रसह्य विवसना कृता सा मया भुक्ता । लोलिता । गजेनेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विवसना कृता सा मया भुक्तेत्यन्वयः ॥ १२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -654,6 +851,18 @@ crumpled lotus, she went to the abode of Brahma."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And weeping made the outrage known 
+To Brahmá on his heavenly throne.
+
+He in his wrath pronounced a curse,-- 
+That lord who made the universe:
+
+'If, Rávan, thou a second time 
+Be guilty of so foul a crime,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -775,6 +984,11 @@ _____________
 
 Claiming invincibility against Indra and Varuṇa in battle (युधा संग्रामेण), Rāvaṇa boasts of wresting Laṅkā from Vaiśravaṇa—which, **Rāma Varmā** observes, indicates Brahmā originally granted Laṅkā, like Puṣpaka, to Kubera (पुष्पकवल्लङ्कापि भगवता कुबेराय दत्तेति सूचितम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तच्च मम चरितं महात्मनस्तस्य मन्ये निश्चितं ज्ञातमासीत् । मन्ये इति तिङन्तप्रतिरूपकमव्ययम् । ऽमन्ये शङ्के ध्रुवं प्रायो निश्चयार्था अमी मताःऽ इति कतकः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -784,6 +998,12 @@ Claiming invincibility against Indra and Varuṇa in battle (युधा सं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thy head in shivers shall be rent: 
+Be warned, and dread the punishment.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -828,6 +1048,18 @@ undoubtedly will break asunder into a hundred pieces."
 
 “‘From today onward (_adyaprabhṛti_), whatever other woman you approach by force (_yām anyāṃ balān nārīṃ gamiṣyasi_), right then your head shall without doubt split into a hundred pieces (_tadā te śatadhā mūrdhā phaliṣyati_)!’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+फलिष्यति विशीर्णो भविष्यति । क्वचिदेवमेव कुबेरपुत्रनलकूबरशापोऽपि रम्भानिबन्धनः श्रूयते तत्रोपपत्तिश्चिन्त्या । अस्य प्रथमत्वे तस्यां बलात्कारासम्भवात्, तस्य प्रथमत्वेऽस्यां बलात्कारासंभवादिति केचित् । नलकूबरशापस्य तपोबलेनाकिंचित्करत्वा-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत् घर्षणं । मन्य इत्यनेन शापमात्रं मया श्रुतं । घर्षण- श्रवणं तु मया ऊहितमिति गम्यते ॥ १३ ॥
+
+अद्यप्रभृति एतत्क्षणमारभ्य । क्रियाविशेषणमेतत् । तदा गमनकाले एव फलिष्यति विशीर्णो भविष्यति । इति एवंप्रकारस्य शापस्य शापादित्यर्थः । प्रसभं नारोप इत्यन्वयोन बलादित्यनेन पौनरुक्त्यात् । किंतु प्रसभं शापस्येत्यन्वयः । वैदेहीमित्यनेन महाकुलप्रसूततया तच्छापादपि भीतोऽस्मीत्यवगम्यते ॥ १४-१५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -837,6 +1069,12 @@ undoubtedly will break asunder into a hundred pieces."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Awed by the threat of vengeance still 
+I force not Sitá's stubborn will.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -890,6 +1128,15 @@ the daughter of Videha, to mount on my beautiful bed forcibly."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Terrific as the sea in might: 
+My steps are like the Storm-Gods' flight;
+
+But Ráma knows not this, or he 
+Had never sought to war with me.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] सागरस्येव मे वेगो मारुतस्येव मे गतिः ।  
@@ -933,6 +1180,11 @@ does not know this and hence he is indeed having an encounter with me."
 
 “My impetuosity is like the ocean&#x27;s (_sāgarasyeva me vegaḥ_), and my speed is like the wind&#x27;s (_mārutasyeva me gatiḥ_); Daśaratha&#x27;s son does not know this, and therefore he marches against me (_hy āsādayati tena mām_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं न युक्ता बलात्कर्तुं सीतेत्युक्त्वा अस्माभिः सह कुम्भकर्णेन्द्रजितौ योत्स्यत इति महापार्श्ववचनस्यासहायशूरे मयि विद्यमाने किमन्येनेति परिहारमाह– सागरस्येति ॥ एतत् वेगगतिमत्त्वं । आसादयति सेनामिति शेषः । स्वार्थण्यन्तो वा । तेन अवेदनेन ॥ १६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -950,6 +1202,15 @@ Likening himself to a cave-sleeping lion and the rising sun effacing the stars, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where is the man would idly brave 
+The lion in his mountain cave,
+
+And wake him when with slumbering eyes 
+Grim, terrible as Death, he lies?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -993,6 +1254,16 @@ asleep, sitting at a place in a mountain cave or arouse into activity an enraged
 
 “Who indeed would wish to rouse (_prabodhayitum icchati_) one seated like a lion asleep in a mountain-cave lair (_suptaṃ giriguhāśaye_), or seated like wrathful Death (_kruddhaṃ mṛtyum ivāsīnam_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्रुद्धमाज्ञाय । अप्रतिमं कर्म कृतमिति कुम्भकर्णवचःश्रवणेनेति शेषः । मुहूर्तमनुसंचिन्त्य न्याय्ये भ्रातृर्वचस्यापि मनोननुकूलतयैवं कोपश्वेद्स्माकं तथोक्तौ शिरश्छेद एव स्यादिति मनोऽनुकूलमेव वाच्यमिति संचिन्त्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वप्रभावावेदनेनाहितमाह — यस्त्विति ॥ सुप्तं सिंहमिवासीनं सिंहमिव स्थितमित्यर्थः । मृत्युमित्यत्रापि सुप्तमित्यनुषज्यते । अन्यथा प्रबोधयितुमिच्छतीत्यनेनानन्वयः । क्रुद्धं क्रोधार्हं । यथा सुप्तं सिंहं मृत्युं वा प्रबोधयितुमिच्छन् पुरुषोऽनभिज्ञ एव । तद्वत् तूष्णीं स्थितं मां प्रकोपयन्त्रामोपीति भावः ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1002,6 +1273,18 @@ asleep, sitting at a place in a mountain cave or arouse into activity an enraged
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No, blinded Ráma knows me not: 
+Ne'er has he seen mine arrows shot;
+
+Ne'er marked them speeding to their aim 
+Like snakes with cloven tongues of flame.
+
+On him those arrows will I turn, 
+Whose fiery points shall rend and burn.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1046,6 +1329,11 @@ me. That is why he is marching against me for a battle"
 
 “Rāma has not seen in battle the arrows sped forth from me (_matto nirgatān bāṇān_), which resemble two-tongued serpents (_dvijihvān pannagān iva_); therefore he marches against me (_tena mām abhigacchati_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामो मत्पराक्रमं न वेत्त्येव तत्तिष्ठतु मद्बाणवेगं वा जानाति नैवेत्याहनेति ॥ लेलिहानतादशां द्योतयितुं द्विजिह्वानित्युक्तम् ॥ १८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1055,6 +1343,12 @@ me. That is why he is marching against me for a battle"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Quenched by my power when I assail 
+The glory of his might shall fail,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1101,6 +1395,13 @@ discharged from my bow, like tormenting an elephant with fire brands."
 
 “With thunderbolt-like arrows loosed a hundredfold from my bow (_śatadhā kārmukacyutaiḥ_), I shall swiftly scorch Rāma (_rāmam ādīpayiṣyāmi_), as [one drives off] an elephant with flaming firebrands (_ulkābhir iva kuñjaram_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आदीपयिष्यामि सन्तापयिष्यामि । उल्काभिः निर्गतज्वालकाष्ठैः । कुञ्जरपलायनार्थमुल्काः प्रदर्शयन्तीति प्रसिद्धिः ॥ १९ ॥
+
+एवं रामं पलाययित्वा तस्य सेनां हनिष्यामीत्याह- तच्चेति ॥ आदास्ये खण्डयिष्ये । दो अवखण्डने इति धातुः ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1110,6 +1411,12 @@ discharged from my bow, like tormenting an elephant with fire brands."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As stars before the sun grow dim 
+And yield their feeble light to him.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1210,6 +1517,11 @@ of riches) was conquered by me with the power of my arms."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Not even by thousand-eyed Vāsava [Indra] am I capable of being vanquished in battle (_yudhāsmi śakyaḥ_), nor again by Varuṇa; and by the might of my arms (_bāhubalena_) this city, formerly guarded by Vaiśravaṇa [Kubera], was conquered by me of old!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+देवानामप्यजय्योस्मि कथं मनुष्यादीनां जय्यो भविष्यामीत्याशयेनाह – न वासवेनेति ॥ सहस्रचक्षुषेति तस्याभिमानातिशयोक्तिः । युधा -युद्धेन न शक्योस्मि । जेतुमिति शेषः । उत्तरार्धेन कुबेरेणापि न जेतुं शक्य इति सिद्धं । अत्र वंशस्थ- वृत्तम् ॥ २१ ॥
 </details>
 </details>
 

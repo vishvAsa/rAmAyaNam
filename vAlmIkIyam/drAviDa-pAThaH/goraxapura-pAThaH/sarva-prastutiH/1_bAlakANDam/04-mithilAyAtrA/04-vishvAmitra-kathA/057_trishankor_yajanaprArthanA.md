@@ -46,6 +46,28 @@ Journeying south with his queen, Viśvāmitra practices severe penance for a tho
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Then with his heart burning, in consequence of the remembrance of his humiliation, and having made enemies with that high-souled one, Viśvāmitra of mighty asceticism sighing and sighing, went towards the south, in company with his queen, and became engaged in dreadful austerities.
+
+O Rāghava. And subsisting on fruits and roots, and restraining his senses, he performed the most rigid austerities.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then with his heart consumed with woe, 
+Still brooding on his overthrow
+
+By the great saint he had defied, 
+At every breath the monarch sighed.
+
+Forth from his home his queen he led, 
+And to a land far southward fled.
+
+There, fruit and roots his only food, 
+He practised penance, sense-subdued,
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः सन्तप्तहृदयः स्मरन्निग्रहमात्मनः ।  
@@ -119,6 +141,38 @@ legend. [1-57-1, 2, 3a]
 
 Why does the poet note that Viśvāmitra still harbored enmity toward the high-souled Vasiṣṭha (_kṛtavairo mahātmanā_) after resolving in 56.24 to calm his senses? Both **Tilaka** and **Govindarāja** observe that this lingering grudge against a knower of _brahman_ (_brahmavidapacāraḥ_) is the flaw that repeatedly retards his penance (_idam eva taponāśakam asya_, **Tilaka**; _tapaso mandaphalatvam_, **Govindarāja**). Retiring south with his consecrated queen (_mahiṣyā_), he maintains the householder state requisite for his coming role as Triśaṅku’s officiating priest (_bhāviyājakatvānuguṇagārhasthyam_, **Govindarāja**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तताप । तपश्चकारेत्यर्थः ।
+
+तपसो घोरत्वं दर्शयति—फलेत्यादि । दान्तो जितेन्द्रियः । पुत्रा हविष्पन्दादयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं पशुपतिवितीर्णसरहस्यसर्वास्त्रवैघट्यदर्शनेनरुद्रस्यापरत्वमुपपादितम् ।  
+अथ पूर्वप्रस्तुतब्राह्मण्यस्यात्यन्तदुर्लभत्वं दर्शयति नवभिः सर्गैः ।  
+तत्र त्रिशङ्कुशरणागत्यनुगुणशक्तिमत्त्वं दर्शयति सप्तपञ्चाशे--ततः  
+सन्तप्तहृदय इत्यादि, श्लोकद्वयमेकान्वयम् । महात्मना वसिष्ठेन । कृतवैरः
+
+अनेनास्य तपोनाशमूलं दर्शितम् । ब्रह्मविदपचारो हि सर्वश्रेयोविनाशकः ।  
+दक्षिणां शरावत्यपेक्षया । महिष्येत्यनेन भावियाजकत्वानुगुणगार्हस्थ्यं  
+दर्शितम् । महत्तपः परमं यथा तथा ततापेत्यन्वयः ॥ १।५७।१,२ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः करणनिश्चयानन्तरं हे राघव आत्मनः स्वस्य निग्रहं  
+वशिष्ठकर्तृकपराभवं स्मरन् सन्सन्तप्तहृदयः महात्मना वशिष्ठेन कृतवैरः  
+महातपाः स विश्वामित्रः विनिःश्वस्य विनिःश्वस्य महिष्या कृताभिषेकया  
+पत्न्या सह दक्षिणां दिशं गत्वा परममत्युत्कृष्टं घोरं शत्रुभयङ्करं  
+तपस्तताप द्वयोरेकत्रान्वयः ॥ १।५७।१,२ ॥
+
+फलेति । फलमूलाशनः फलमूलमात्रभोक्ता अत एव दान्तः नियमितोभयकरणः  
+विश्वामित्रः परमं तपश्चकार । अथ तपःप्रारम्भानन्तरमस्य विश्वामित्रस्य  
+सत्यधर्मपरायणाः हविष्यन्दादयः पुत्राः जज्ञिरे सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -129,6 +183,23 @@ Why does the poet note that Viśvāmitra still harbored enmity toward the high-s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And four sons engaged in observing truth and duty, Haviṣpanda, Madhuṣpanda, Dhṛḍhanetra, and Mahāratha, were born to him.
+</details>
+
+<details><summary>Griffith</summary>
+
+And in that solitary spot 
+Four virtuous sons the king begot:
+
+Havishyand, from the offering named, 
+And Madhushyand, for sweetness famed,
+
+Mahárath, chariot-borne in fight, 
+And Dridhanetra strong of sight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -193,6 +264,23 @@ During this southern penance, four righteous sons are born to him—_Haviṣpand
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+And when a thousand years had been completed, the Grand-sire of all, Brahmā, addressed the ascetic, Viśvāmitra in sweet words, saying, ‘O son of Kuśika, the regions of the Rājarṣis have been won by you through your austerities. And on account of this your asceticism, we recognise you as a Rājarṣi.’
+</details>
+
+<details><summary>Griffith</summary>
+
+A thousand years had passed away, 
+When Brahmá, Sire whom all obey,
+
+Addressed in pleasant words like these 
+Him rich in long austerities:
+
+'Thou by the penance, Kus'ik's son, 
+A place 'mid royal saints hast won.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पूर्णे वर्षसहस्रे तु ब्रह्मा लोकपितामहः ॥ ४ ॥  
@@ -245,6 +333,34 @@ by your ascesis.' [1-57-4b, 5]
 
 When a thousand years are complete, Grandsire Brahmā declares that Viśvāmitra has won the realms of royal seers and confers upon him the rank of _Rājarṣi_ (_vidmahe_, with epic _ātmanepada_, **Govindarāja**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ब्रह्मर्षित्वाय ब्रह्मविद्यया तपःकरणात्तदधिदैवतत्वाद्वह्माब्रवीत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अत एव तपसो मन्दफलत्वं दर्शयति--पूर्ण इति
+
+जिता इति । विद्महे आर्षमात्मनेपदम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति श्लोकद्वयमेकान्वयम्
+
+ऽघोरं तपस्ततापऽ इत्युक्तम्, तदेवाह फलमूलाशन इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पूर्ण इति । वर्षसहस्रे पूर्णे सत्येव लोकपितामहो ब्रह्मा तपोधनं  
+विश्वामित्रं मधुरं वाक्यमब्रवीत् । तुशब्द एवार्थे
+
+तद्वचनमेवाह जिता इति । हे कुशिकात्मज ते तव तपसा राजर्षिलोका जिताः अतः  
+अनेन राजर्षिलोकसम्पादकेन तपसा त्वां राजर्षिरिति विद्महे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -254,6 +370,11 @@ When a thousand years are complete, Grandsire Brahmā declares that Viśvāmitra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having said this, the highly energetic prime Lord of all creatures went to the celestial regions in company with the celestials.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -300,6 +421,32 @@ while the gods in Brahma's convoy went to Indra's Heaven. [1-57-6, 7a]
 
 “By virtue of this penance, we recognize you as a _Rājarṣi_—a royal seer (_anena tapasā tvāṃ hi rājarṣir iti vidmahe_)!” Having spoken thus, the Lord of mighty splendor departed together with the gods (_jagāma saha daivataiḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवैः सह त्रिविष्टपं स्वर्गं गत्वा तदनु स्वं लोकं गतः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमुक्त्वेति । दैवतैः सह त्रिविष्टपं स्वर्गं गत्वा तदनु स्वलोकं गतवानित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमनेन प्रकारेण उक्त्वा महातेजा लोकानां परमेश्वरः ब्रह्मा  
+दैवतैः सह त्रिविष्टपं सुरलोकं ब्रह्मलोकं स्वलोकं च जगाम । विनापि चं  
+समुच्चयः । अत्र त्रिविष्टपं जगामेत्युक्त्या तत्र इन्द्रं संस्थापयामास  
+इति ध्वनितम् । तेनेन्द्रस्य विश्वामित्रतपोभीतत्वं व्यञ्जितम् ।  
+सार्धश्लोक एकान्वयी
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+लोकानांभूरादीनां तद्वर्तिलोकानां सर्वस्रोतसां च असङ्कोचोपचारेण परमेश्वरःभगवान्ब्रह्मा ब्रह्मलोकं जगाम । देवास्त्रिविष्टपं जग्मुरिति विपरिणामः ॥ ६ ॥
+
+(अत्र ऽत्रिविष्टपं जगामऽ इत्युक्त्थ तत्र इन्द्रं संस्थापयामासेति ध्वनितम् । तेन इन्द्रस्य विश्वामित्रपोभीतत्वं व्यञ्जितम्--शिः)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -319,6 +466,26 @@ Dejected that a thousand years of penance have earned him only the title of Rāj
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing this, Viśvāmitra hanging down his head from shame and possessed by a mighty sorrow, said, in piteous accents, T have performed rigid austerities, yet the deities and the saints recognise me only as a Rājarṣi. I do not consider the fruit of my asceticism as gained.’
+</details>
+
+<details><summary>Griffith</summary>
+
+Pleased with thy constant penance, we 
+This lofty rank assign to thee.'
+
+Thus spoke the glorious Lord most High 
+Father of earth and air and sky,
+
+And with the Gods around him spread 
+Home to his changeless sphere he sped.
+
+But Vis'vámitra scorned the grace, 
+And bent in shame his angry face.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -385,6 +552,56 @@ that there is no fruition to my ascesis.' Thus Vishvamitra thought. [8b, 9a]
 
 How did Brahmā depart to “both heaven (_triviṣṭapam_) and _brahmaloka_” in v. 7a? **Govindarāja** construes the two accusatives distributively (_brahmā brahmalokaṃ jagāma, triviṣṭapaṃ devā jagmuḥ_), whereas **Tilaka** and **Śiromaṇi** explain that Brahmā first escorted the gods to Indra’s heaven before ascending to his own realm. Hearing himself called a mere _Rājarṣi_, Viśvāmitra hangs his head in shame and speaks _samanyuḥ_—glossed by **Tilaka** and **Govindarāja** via _Amarakośa_ (_manyur dainye kratau krudhi_) as “filled with dejection” (_sadainyaḥ_): “This title is no true fruit of my penance, since Brahminhood alone is my desire (_brāhmaṇyasyaiva madabhimatatvāt_, **Govindarāja**).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तेजसा ब्रह्मविद्याभ्यासजेन तेजसा युक्तेन ब्रह्मदण्डेन करधृतेन ग्रसते स्मेत्यन्वयः । ब्राह्मेणैव तेजसा ब्राह्मतेजःशमनस्य साध्यत्वादिति भावः ।  
+१६ ॥ त्रैलोक्यमोहनं भयात्त्रिलोकीचित्तमूर्च्छाकरम् । रौद्रं स्मरणेऽपि भयदम् । सुदारुणं दुर्दर्शं नृसिंहवीरभद्रादिवत् । ऽघोरम्ऽ इति पाठान्तरम् । तुल्योऽर्थः ।  
+१७ ॥ रौद्रदारुणत्वे उपपादयति—रोमेत्यादि । रोमकूपेषु रोमकूपेभ्यः । मरीचयो विस्फुलिङ्गाः । ऋषेर्विश्वामित्रब्रह्मास्त्राकुलत्वाद्धूमाकुलाचिष्ट्वमग्रेर्विशेषणम् ।  
+१८ ॥ विधूमः कालाग्निरिव ब्रह्मदण्डश्च प्राज्वलत् । तत्समर्पितब्रह्मतेजसेति भावः ।  
+१९ ॥ ततोऽस्तुवन्साधु साध्वित्युपश्लोकितवन्तः । हे ब्रह्मन्, ते बलममोघमस्तु । अरातावविसर्जनेनाक्षीणमस्तु । प्रतिब्रह्मास्त्रं मा प्रयुङ्क्ष्वेति यावत् । पारक्यं तेजः स्वतेजसा सहजेन धारय विलाप्यैकीकुरु ।  
+२० ॥ नन्वरौ स्थिते कथमप्रतियोगोऽत आह—निगृहीत इति । ब्रह्मास्त्रग्रासेन नष्टसामर्थ्यः स्वत एव मृतप्रायो जात इत्यर्थः ।  
+२१ ॥ शमं चक्रे । प्रतियोगतोऽरातिनाशनादुपरत इत्यर्थः । विनिकृतो निरस्तसर्वशक्तिः ।  
+२२ ॥ क्षत्रियबलं धिक् । केवलं निन्द्यं बलमित्यर्थः । ब्रह्मतेजोबलं प्रशस्तं बलम् ।  
+२३ ॥ प्रसन्नेन्द्रियमानसः । परित्यक्तक्षत्रस्वभाव इति यावत् ।  
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे षट्पञ्चाशः सर्गः ।  
+तत इति । कृतवैर इति । इदमेव तपोनाशक्रमस्य ।  
+समन्युः सदैन्यः स्वं प्रत्येवेदं वचःसु महति तपसि कृतेऽपि सर्षिगणा देवा मां राजर्षिरित्येव विदुरवगच्छन्ति । तस्मादस्य तपसस्तद्ब्राह्मणत्वं फलं नास्ति न भवतीति मन्ये ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नास्ति मन्ये तपःफलम् । एतन्मात्रं मत्तपः फलं न भवति, ब्राह्मण्यस्यैव  
+मदभिमतत्वादिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विश्वामित्र इति । समन्युः सदैन्यः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विश्वामित्र इति । तद्ब्रह्मवचनं श्रुत्वा ह्रिया लज्जया किञ्चिदवाङ्मुखः  
+महता दुःखेन आविष्टः
+
+समन्युः क्रोधसहित इव विश्वामित्रः इदं वचनमब्रवीत् । अपिरिवार्थे
+
+तद्वचनमेवाह तप इति । सर्षिगणाः ऋषिगणसहिताः सर्वे ब्रह्मप्रभृतयः देवाः  
+येन मया सुमहत् अत्युत्कृष्टं तपस्तप्तं तं मां राजर्षिरिति विदुः  
+अतस्तपःफलं मे नास्तीत्यहं मन्ये
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+समन्युरिदमब्रवीदिति । स्वं प्रत्येवेदं वचनम् ॥ ७ ॥
+
+(समन्युःसदैन्यः--ऽमन्युर्दैन्ये क्रतौ क्रुधिऽ इत्यमरःगो।ति।)
+
+सुमहत्तपस्तप्तम् । एवमपि मां राजर्षिरित्येव विदुःअवगच्छन्त इति बत लटि विदेरुस् । इदं तपःफलंअस्मदिष्टं नास्तिन भवतीति मन्ये ॥ ८ ॥
+
+(एतन्मात्रं मत्तपः फलं न भवति, ब्राह्मण्यस्यैव मदभिमतत्वादिति भावःगो।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -394,6 +611,29 @@ How did Brahmā depart to “both heaven (_triviṣṭapam_) and _brahmaloka_”
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Ascertaining this in his mind, that righteous one of high austerities, O Kākutstha, again engaged in penances with a composed self.
+</details>
+
+<details><summary>Griffith</summary>
+
+Burning with rage, o'erwhelmed with grief, 
+Thus in his heart exclaimed the chief:
+
+'No fruit, I ween, have I secured 
+By strictest penance long endured,
+
+If Gods and all the saints decree 
+To make but royal saint of me.'
+
+Thus pondering, he with sense subdued, 
+With sternest zeal his vows renewed.
+
+Then reigned a monarch, true of soul, 
+Who kept each sense in firm control;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -437,6 +677,25 @@ Vishvamitra again undertook a supreme ascesis as he is a great-ascetic. [1-57-9]
 
 “Since all the gods together with the hosts of seers deem me thus, I consider my penance to have borne no true fruit (_nāsti manye tapaḥphalam_)!” Having resolved thus in his mind, that sage of mighty austerity once again (_bhūya eva mahātapāḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परमात्मवान्परमात्मध्यानवान्परमधीरश्च ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । हे काकुत्स्थ महातपाः परमात्मवान् अतिप्रयत्नविशिष्टः  
+विश्वामित्रः एवमनेन प्रकारेण मनसा निश्चित्य विचारपूर्वकनिश्चयमवगत्य भूयो  
+ऽपि परमं तपश्चकार । एवो ऽप्यर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+परमात्मवान्ब्रह्मविद्यादैवतश्रीमदादिगुरुपरमात्मब्रह्मध्यानवान् परमधृतिमांश्च । "आत्मा जीवे धृतौ देहे स्वभावे परमात्मनि" । । ९ ॥
+
+(१ एतदनन्तरं कोपेन महताविष्टस्त्रैलोक्यं व्यथयन्निवऽ इत्यधिकम्--ङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -446,6 +705,12 @@ Vishvamitra again undertook a supreme ascesis as he is a great-ascetic. [1-57-9]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Of old Ikshváku's line he came, 
+That glories in Tris'anku's name.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -491,6 +756,24 @@ Ikshvaku dynasty, and one renowned for his self-conquest. [1-57-10b, 11a]
 
 Resolving anew, Viśvāmitra—now _paramātmavān_ (“meditating on the Supreme Self and supremely steadfast,” **Tilaka**; “supremely resolute in effort,” **Govindarāja**, **Śiromaṇi**)—undertakes even sterner austerity.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एतस्मिन्निति । त्रिशङ्कुरिति विख्यातः, य इति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतस्मिन्निति । हे राघव एतस्मिन्काले विश्वामित्रतपश्चरणसमय एव सत्यवादी  
+जितेन्द्रियः नियमितोभयकरणः इक्ष्वाकुकुलवर्धनः यस्त्रिशङ्कुरिति विख्यात  
+आसीत् तस्य बुद्धिः अहं यजेयं तेन स्वशरीरेणैव देवानां परमां गतिं  
+स्वर्गमित्यर्थः गच्छेयमिति बुद्धिर्निश्चयः समुत्पन्ना । तुशब्द एवार्थे ।  
+श्लोकद्वयमेकान्वयि ॥ १।५७।११,१२ ॥
+
+वसिष्ठमिति । स त्रिशङ्कुः वशिष्ठं समाहूय चिन्तितं स्वविचारितं कथयामास ।  
+अनन्तरं महात्मना वशिष्ठेनाशक्यमिदमिति त्रिशङ्कुरुक्तः । चशब्दो  
+ऽनन्तरार्थे अपिरिदमर्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -500,6 +783,17 @@ Resolving anew, Viśvāmitra—now _paramātmavān_ (“meditating on the Suprem
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Rāghava, it came to pass that at this time, that enhance of Ikṣvāku’s line, the celebrated and truthful Triśaṅku of subdued senses made up his mind, saying, ‘I will perform a sacrifice, and in body win the prime way of the celestials.’
+</details>
+
+<details><summary>Griffith</summary>
+
+Within his breast, O Raghu's child, 
+Arose a longing, strong and wild,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -530,6 +824,27 @@ Resolving anew, Viśvāmitra—now _paramātmavān_ (“meditating on the Suprem
 
 Meanwhile, the truthful Ikṣvāku monarch Triśaṅku conceives the ambition to offer a sacrifice whereby he might ascend in his own mortal body (_svaśarīreṇa_) to heaven (_devatānāṃ parā gatiḥ svargaḥ_, **Tilaka**), and lays his wish before Vasiṣṭha.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्येति । सशरीरेण, आत्मनेति शेषः । परमां गतिं स्वर्गमिति यावत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्येति । परमां गतिम् सशरीरस्वर्गगमनम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तस्य बुद्धिः समुत्पन्ना यजेयमिति राघव
+
+गच्छेयं २सशरीरेण देवानां परमां गतिम् ॥ ११ ॥
+
+गच्छेयमिति । यज्ञबलेनेति शेषः । सशरीरेणेति । स्वात्मनेति शेषः ॥ ११ ॥
+
+(२ स्वशरीरेणङ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -539,6 +854,23 @@ Meanwhile, the truthful Ikṣvāku monarch Triśaṅku conceives the ambition to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And summoning Vasiṣṭha, he unfolded his mind to him.
+</details>
+
+<details><summary>Griffith</summary>
+
+Great offerings to the Gods to pay, 
+And win, alive, to heaven his way.
+
+His priest Vas'ishtha's aid he sought, 
+And told him of his secret thought.
+
+But wise Vas'ishtha showed the hope 
+Was far beyond the monarch's scope.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -580,6 +912,15 @@ and told him what his thinking is. [1-57-11b, 12]
 
 “—whereby I may ascend in my own mortal body to the supreme goal of the gods (_gaccheyaṃ svaśarīreṇa devatānāṃ parāṃ gatim_)!” Summoning Vasiṣṭha, he declared to him what he had pondered in his heart (_vasiṣṭhaṃ sa samāhūya kathayāmāsa cintitam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । चिन्तितम् सशरीरस्वर्गसाधनयज्ञमित्यर्थः । अशक्यं  
+सशरीरस्वर्गसाधनयज्ञकरणमिति शेषः । अशक्यत्वं च न ऋषेरसामर्थ्यात्, नापि  
+तादृशकर्मविधानाभावात्, "सशरीर एव स्वर्गं लोकमेति" इति श्रुतेः । किन्तु  
+त्रिशङ्कोस्तादृशस्वर्गप्राप्तिर्नास्तीति पूर्वकल्पवृत्ततज्ज्ञानादिति  
+मन्तव्यम् । उक्तः अभूदिति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -597,6 +938,19 @@ Dismissed by Vasiṣṭha with the word “Impossible,” Triśaṅku journeys s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And on the high-souled Vasiṣṭha saying, ‘I am incapable of doing this,’
+
+And disregarded by the latter, the King went towards the southern quarter. And with the view of securing success to his endeavours, the king repaired to where Vasiṣṭha’s sons had for a long time been performing austerities.
+</details>
+
+<details><summary>Griffith</summary>
+
+Tris'anku then, his suit denied, 
+Far to the southern region hied,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -653,6 +1007,42 @@ Told “It is impossible!” by the high-souled Vasiṣṭha (_aśakyam iti cāp
 
 Why did Vasiṣṭha dismiss Triśaṅku’s request as “Impossible” (_aśakyam_)? **Govindarāja** explains that the refusal stemmed not from any lack of power in the sage, but from the absence of Vedic injunction for a sacrifice granting bodily heaven to one lacking prior-kalpa merit (_tādṛkkarmavidhānābhāvāt_); **Tilaka** adds the Purāṇic account of the three transgressions that earned the king the name _Triśaṅku_.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्कर्म सशरीरस्वर्गप्रापकयज्ञकर्म । तस्य वसिष्ठस्य पुत्रा यत्र तेपिरे । तत्र गत्वेति शेषः । तस्य पुत्रान्गतः प्राप्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रत्याख्यात इति । तत्कर्मसिद्ध्यर्थं सशरीरस्वर्गसाधनकर्मसिद्ध्यर्थम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रत्याख्यातः निराकृतः । तस्य वसिष्ठस्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रत्याख्यात इति । वसिष्ठेन प्रत्याख्यातः स नृपः त्रिशङ्कुः दक्षिणां  
+दिशं ययौ । ततः दशिणदिग्गमनानन्तरं तत्कर्मसिद्ध्यर्थं तस्य चिकीर्षितस्य  
+कमणः सशरीरस्वर्गप्रापकयागस्य सिद्ध्यर्थं तस्य वशिष्ठस्य पुत्रान् गतः  
+प्राप्तः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रत्याख्यातो वसिष्ठेन स ययौ दक्षिणां दिशम् ।
+
+ततस्तत्कर्मसिद्ध्यर्थं पुत्रांस्तस्य गतो नृपः ॥ १३ ॥
+
+तत्कर्मसिद्ध्यर्थमिति । सशरीरस्वर्गप्रापकयज्ञसिद्ध्यर्थमित्यर्थः ॥ १३ ॥
+
+(अशक्यत्वं च--न ऋषेरसामर्थ्यात्, नापि तादृशकर्मविधानाभावात्, ऽसशरीर एव स्वर्गं लोकमेतिऽ इति श्रुतेः । किन्तु, त्रिशङ्कोस्तादृशस्वर्गप्राप्तिर्नास्तीति पूर्वकाल्पवृत्तज्ञानादिति मन्तव्यम्--गो।)
+
+(तस्यवसिष्ठस्य पुत्रान् नृपःत्रिशङ्कुः गतःप्राप्तः ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -663,6 +1053,23 @@ Why did Vasiṣṭha dismiss Triśaṅku’s request as “Impossible” (_aśak
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the highly energetic Triśaṅku saw the hundred exceedingly effulgent sons of Vasiṣṭha engaged in austerities with fixed faculties.
+</details>
+
+<details><summary>Griffith</summary>
+
+To beg Vas'ishtha's sons to aid 
+The mighty plan his soul had made.
+
+There King Tris'anku, far renowned, 
+Vas'ishtha's hundred children found,
+
+Each on his fervent vows intent, 
+For mind and fame preëminent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -723,6 +1130,28 @@ are supremely self-luminescent and superbly self-refulgent by their ascesis. [1-
 
 On the apposition _śataṃ ... vasiṣṭhaputrān_ (v. 15), **Tilaka** and **Govindarāja** note that _śatam_ here denotes the numbered group (_saṃkhyeyavācī_) in singular concord with the plural accusative _vasiṣṭhaputrān_. On _mahātmānaḥ sarvān ... sutān_ (vv. 16–17), all three commentators note the archaic nominative plural form _-ānaḥ_ standing for accusative _-anaḥ_, while **Tilaka** and **Govindarāja** explain Triśaṅku’s bashfulness (_hriyā_) as arising from having just been rejected by their father.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वासिष्ठा इति सार्धः । यत्र तेपिरे तत्र गत्वेति शेषः । शतं वासिष्ठानिति  
+बह्वर्थे शतमिति निपातनात् सामानाधिकरण्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्स्थानं बोधयन्नाह वाशिष्ठा इति । दीर्घतपसः शतं वाशिष्ठाः यत्र  
+परमभास्वरं तपस्तेपिरे तस्मिन् स्थाने महातेजाः स त्रिशङ्कुर्गत इति  
+पूर्वेणान्वयः
+
+वाशिष्ठानिति । अथ वसिष्ठपुत्रतपस्थानगमनानन्तरं तप्यमानान्यशास्विनः  
+वाशिष्ठान्स त्रिशङ्कुः ददर्श महात्मनः सर्वान् गुरोः सुतान् स  
+त्रिशङ्कुरभिगम्य प्राप्यैव ववन्द इति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यत्र तेपिर इति । गत्वेति शेषः । शतं वासिष्ठानिति । बह्वर्थे शतमित्येकत्वनिपातात् सामानाधिकरण्यम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -733,6 +1162,22 @@ On the apposition _śataṃ ... vasiṣṭhaputrān_ (v. 15), **Tilaka** and **G
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And approaching all those high-souled sons of his spiritual guide, and paying them reverence he, hanging down his head from shame, with clasped hands, addressed those mighty spirits, saying.
+</details>
+
+<details><summary>Griffith</summary>
+
+To these the famous king applied, 
+Wise children of his holy guide.
+
+Saluting each in order due. His eyes, for shame, he downward threw,
+
+And reverent hands together pressed, 
+The glorious company addressed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -783,6 +1228,40 @@ making palm-fold in supplication. [1-57-16]
 
 Approaching all those high-souled sons of his preceptor (_so ’bhigamya mahātmānaḥ sarvān eva guroḥ sutān_), and saluting them in due order of seniority with his face slightly bowed in diffidence (_abhivādyānupūrveṇa hriyā kiṃcid avāṅmukhaḥ_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति सार्द्धः । ह्रिया वसिष्ठप्रत्याख्यानकृतया । महात्मानः सुमहात्मान  
+इति व्यत्ययेन प्रथमा
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सोभिगम्येति । महात्मानः महात्मनः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभिवाद्येति । ह्रिया किञ्चिदवाङ्मुखः कृताञ्जलिः स त्रिशङ्कुः महात्मानः  
+महात्मनः सर्वान् शुरोः सुतान् आनुपूर्वेण  
+ज्येष्ठादिक्रमेणाभिवाद्याब्रवीत् । महात्मान इत्यत्र प्रथमा आर्षा किञ्च  
+महात्मनः आनयन्ते सत्कारादिना जीवयन्ते तानिति द्वितीयान्तमेव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अभिवाद्यानुपूर्व्येण ह्रिया किञ्चिदवाङ्मुखः ।
+
+अब्रवीत् ३सुमहात्मानः सर्वानेव कृताञ्जलिः ॥ १६ ॥
+
+ह्रियेति । वसिष्ठप्रत्याख्यानजयेति शेषः । सुमहात्मानस्सर्वानिति । छान्दसो जस् ॥ १६ ॥
+
+(१ मनस्विनःङ)
+
+(२ महातेजाःङ)
+
+(३ सुमहाभागान् सुमहातेजाःङ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -793,6 +1272,23 @@ Approaching all those high-souled sons of his preceptor (_so ’bhigamya mahātm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+I seek protection of you; and I take refuge in you capable of conferring it. Disregarded have I been, good betide you, by the high-souled Vasiṣṭha. I have set my heart upon celebrating a mighty sacrifice: it behove you to command me.
+</details>
+
+<details><summary>Griffith</summary>
+
+'I as a humble suppliant seek 
+Succour of you who aid the weak.
+
+A mighty offering I would pay, 
+But sage Vas'ishtna answered, Nay.
+
+Be yours permission to accord, 
+And to my rites your help afford.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -842,6 +1338,43 @@ of the needy, you all be safe, as the great-souled Vashishta has repudiated me.
 
 **Tilaka** resolves the double _śaraṇam_ in v. 17cd: “Though I am myself the refuge and protector of my subjects (_anyeṣāṃ rakṣyāṇāṃ śaraṇaṃ gato ’pi_), I now come as a supplicant to you who are able to protect (_śaraṇyān rakṣaṇasamarthān_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शरण्यान्रक्षणसमर्थान् । शरणं गतोऽन्येषां रक्ष्याणां शरणं गतोऽपि । शरणत्वं प्राप्तोऽपीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शरणमिति । शरणं रक्षितारम् आगतः "शरणं गृहरक्षित्रोः" इति वचनात् ।  
+रक्षित्रपेक्षया आगतो ऽहम् । शरण्यान् शरणसमर्थान् । शरणं प्रपद्ये  
+रक्षितृ़न् प्राप्नोमीत्यर्थः । यद्वा शरणागतः प्रत्याख्यात  
+इत्युत्तरेणान्वयः । तर्ह्याचार्य एव गन्तव्य इत्यत्राह प्रत्याख्यात इति
+
+किमर्थं शरणागतिस्तत्राह--यष्टुकाम इति । तत् यज्ञानुष्ठानम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह शरणमिति । वो युष्माकं शरणं रक्षकत्वं गतो ज्ञातवानहं शरणं  
+रक्षा यथा स्यात्तथा शरण्यान् शरणहितान् वो युष्मान् प्रपद्ये प्राप्तोस्मि  
+। एकः शरणशब्दः भावप्रधानः । गत्यर्थानां ज्ञानार्थकत्वं गमिरबोधन  
+इत्यादिव्याख्याने स्पष्टमेव व इत्युभयान्वयि शब्दाधिकारश्च । यद्वा शरणं  
+स्वेप्सितप्रध्वंसेन वधप्रायं गतः प्राप्तो ऽहं शरणं जीवनालम्बो यथा  
+स्यात्तथा वो युष्मान्प्रपद्ये । ऽशरणं गृहरक्षित्रोर्वघरक्षणयोरपिऽ इति  
+मेदिनी
+
+यष्टुकाम इति । महायज्ञं सशरीरस्वर्गप्राप्तिफलकयागं यष्टुकामः  
+कर्तुमिच्छुरहमस्मीति शेषः । तत्तस्माद्धेतोः सर्वान् गुरुपुत्रानहं  
+नमस्कृत्य प्रसादये अतः यूयम् आज्ञातुमर्हथ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शरणागतःशरणं रक्षितारं रक्षित्रपेक्षया आगतः अहं शरण्यान्रक्षणसमर्थान् वःयुष्मानेव शरणं प्रपद्ये ॥ १७ ॥
+
+(४ शरणं गतःङ।ज)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -861,6 +1394,17 @@ Bowing his head to the ground, Triśaṅku implores Vasiṣṭha’s hundred son
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And with the view of propitiating you, I, lowly bowing down my head, beseech the sons of my spiritual guide, Brāhmaṇas ever staying by asceticism, do you with collected minds officiate in this sacrifice, so that success may be secured to me; and that in body I may attain the regions of the celestials.
+</details>
+
+<details><summary>Griffith</summary>
+
+Sons of my guide, to each of you 
+With lowly reverence here I sue;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -942,6 +1486,38 @@ how I can get to heaven with my body. [1-57-19b, 20]
 
 Bowing his head to the earth, Triśaṅku entreats his preceptor’s sons—whom he addresses as true Brahmins established in penance (_anvarthabrāhmaṇān_, **Tilaka**; _brahmavidaḥ_, **Govindarāja**)—to officiate with focused minds (_samāhitāḥ avahitāḥ_, **Tilaka**) so that he may ascend bodily (_saśarīraḥ_) to the world of the gods.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सिद्ध्यर्थं सशरीरस्वर्गगमनसिद्ध्यर्थम् ।
+
+लोकानां भूरादीनाम् ।  
+११ ॥ गच्छेयम् । यज्ञबलेनेति शेषः । देवतानां परा गतिः स्वर्गः ।  
+१२ ॥ अशक्यत्वकथनपूर्वकं प्रत्याख्यानबीजं च प्रसिद्धं त्रिशङ्कुत्वमेवेति पुराणेषु स्पष्टम् ।  
+१४ ॥ शतशब्देन स्वावयवगतबहुत्वेन बहुवचनम् । अनभिधानात् । शतशब्दः संख्यावाची संख्येयवाची च । विंशत्यादिवत् । अत्र तु संख्येयवाची । शतं वसिष्ठपुत्रान् । शतसंख्याकानित्यर्थः । अत्रावयवप्राधान्येन तद्बहुत्वेन बहुवचनं प्राप्तं तदनभिधानान्न भवति । एकवचनमेव भवति । यथा विंशतिर्ब्राह्मणाः । संख्यावाचिनोऽप्येकवचनं ब्राह्मणानां शतमिति यथा । अतो वसिष्ठपुत्रानित्यनेन शतमित्यनेन च सामानाधिकरण्यम् ।  
+१५ ॥ ह्रिया तत्पितृकृतप्रत्याख्यानजया । महात्मन इति द्वितीयार्थे महात्मान इत्यार्षम् ।  
+१८ ॥ ब्राह्मणानन्वर्थब्राह्मणान् ।  
+गुरुपुत्रानृते तान्विनान्यां कांचन गतिमहं न पश्यामीत्यन्वयः ।  
+२२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे सप्तपञ्चाशः सर्गः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शिरसेति । तपसि स्थितान् ब्राह्मणान् शिरसा प्रणतः अहं याचे प्रार्थये । ते  
+मत्प्रार्थिताः भवन्तः
+
+समाहितासन्तः सशरीरो ऽहं यथावत् देवलोकमवाप्नुयामिति सिद्ध्यर्थं मा  
+याजयन्तु । हिरेवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शिरसा प्रणतो याचे ब्राह्मणान् तपसि स्थितान् ।
+
+ते मां भवन्तः सिद्ध्यर्थं याजयन्तु समाहिताः ॥ १९ ॥
+
+ब्राह्मणान्अन्वर्थब्राह्मणान् । अत एवतपसि स्थितान् ॥ १।५७।१८,१९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -951,6 +1527,20 @@ Bowing his head to the earth, Triśaṅku entreats his preceptor’s sons—whom
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Disregarded by the ascetic Vasiṣṭha, other way find I none, you anchorets, except the sons of my spiritual guide.
+</details>
+
+<details><summary>Griffith</summary>
+
+To each, intent on penance-vow, 
+O Bráhmans, low my head I bow,
+
+And pray you each with ready heart 
+In my great rite to bear a part,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -996,6 +1586,28 @@ another recourse excepting you, who are all the sons of mentor Vashishta. [1-57-
 
 Why does Triśaṅku approach the sons after being rejected by their father? Construing _guruputrān ṛte_ (_tān vinā_, with accusative governed by _ṛte_ under Pāṇini 2.3.29) with _gatim anyāṃ na paśyāmi_, all three commentators explain that having been refused by Vasiṣṭha, he sees no other ritual recourse (_yajanopāyam_, **Govindarāja**) save his preceptor’s sons.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रत्याख्यात इति । गुरुपुत्रानृते अन्यां काञ्चन गतिं यजनोपायं न  
+पश्यामीत्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु सर्वयाजकशिरोमणिं गुरुं विहाय इह किमागतो ऽसीत्यत आह हे तपोधनाः अहं  
+वशिष्ठेन प्रत्याख्यातः अतः सर्वान् गुरुपुत्रान् ऋते अन्यां काञ्चन गतिं न  
+पश्यामि तत्र हेतुः सर्वेषा मिक्ष्वाकूणां पुरोधा वशिष्ठ एव परमा गतिः ।  
+हिशब्द एवार्थे ॥ १।५७।२१,२२ ॥
+
+वशिष्ठस्य परमगतित्वे हेतुं वदन्नाह पुरोहिता इति । विद्वांसः पुरोहिता एव  
+सदा नृपान्
+
+तारयन्ति । तुरेवार्थे । तस्मात् वशिष्ठानन्तरं भवन्त एव सर्वे मम दैवतम्
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ बालकाण्डे सप्तपञ्चाशः  
+सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1005,6 +1617,28 @@ Why does Triśaṅku approach the sons after being rejected by their father? Con
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+To the Ikṣvākus, their preceptor is their prime way. Therefore after him (Vasiṣṭha), even you are the objects of my adoration.
+</details>
+
+<details><summary>Griffith</summary>
+
+That in the body I may rise 
+And dwell with Gods within the skies.
+
+Sons of rny guide, none else I see 
+Can give what he refuses me.
+
+Ikshváku's children still depend 
+Upon their guide most reverend;
+
+And you, as nearest in degree 
+To him, my deities shall be!' [^gr1_1_57_p4_n1]
+
+[^gr1_1_57_p4_n1]: 'Tris'anku, king of Ayodhyá, was seventh in descent from Ikshváku. and Das'aratha holds the thirty-fourth place in the same genealogv. See Canto LXX. We are thrown back, therefore, to very ancient times, and it occasions some surprise to find Vas'ishtha and Vis'vámitra, actors in these occurences, still alive in Ráma's time.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1062,6 +1696,37 @@ narration. [1-57-22]
 **57.22 (purodhāḥ paramā gatiḥ & tasmād anantaram)**
 
 For all the Ikṣvākus, the family _purohita_ Vasiṣṭha is the supreme refuge (_paramā gatiḥ_); “therefore, next after him (_tasmād vasiṣṭhād anantaram_), you all are my very deity and protectors (_bhavanta eva rakṣakāḥ_, **Govindarāja**).” **Tilaka** notes that while _Kataka_ deemed v. 22 an interpolation, the commentary tradition and the Critical Edition (1.56.20) preserve it.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे सप्तपञ्चाशः सर्गः  
+॥ ५७ ॥
+
+तस्मादित्यर्द्धम् । तस्मात् वसिष्ठात् । अनन्तरं पश्चात् । तस्यारक्षकत्वे  
+भवन्त एव रक्षका इति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इक्ष्वाकूणामिति । पुरोधाः वसिष्ठः
+
+तस्मादिति । तस्माद्वसिष्ठादनन्तरं पश्चात्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गुरुपुत्रानृते सर्वान् नाहं पश्यामि कां चन ।
+
+१ इक्ष्वाकूणां हि सर्वेषां पुरोधाः परमा गतिः ॥
+
+तस्मादनन्तरं सर्वे भवन्तो दैवतं मम ॥ २१ ॥
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे सप्तपञ्चाशः सर्गः
+
+--
+
+तस्मात्स्वकुलनृपतारकस्वकुलपुरोधसो वसिष्ठादनन्तरमित्यर्थः । कर(२१)मानः सर्गः
 </details>
 </details>
 

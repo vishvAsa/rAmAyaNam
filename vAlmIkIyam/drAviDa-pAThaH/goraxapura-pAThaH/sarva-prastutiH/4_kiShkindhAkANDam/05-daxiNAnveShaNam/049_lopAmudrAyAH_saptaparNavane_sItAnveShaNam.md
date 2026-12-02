@@ -43,6 +43,15 @@ Though exhausted himself, the wise prince Aṅgada gently consoles the dejected 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then Angad spake: 'We Vánars 
+Have searched each valley, cave, and dell,
+
+And hill, and brook, and dark recess, 
+And tangled wood, and wilderness.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथाङ्गदस्तदा सर्वान् वानरानिदमब्रवीत् ।  
@@ -85,6 +94,12 @@ Angada slowly spoke this word to them. [4-49-1]
 
 Then at that time the supremely wise Aṅgada, though exhausted himself (_pariśrāntaḥ_), gently consoled (_samāśvāsya śanaiḥ_) all the monkeys and spoke these words:
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वानरान् प्रति अङ्गदोक्तिमाह अथेति । अथ वृक्षमूलस्थित्यनन्तरं परिश्रान्तो  
+महाप्राज्ञो ऽङ्गदः शनैः समाश्वास्य वानरान् इदं वचो ऽब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -96,6 +111,12 @@ Then at that time the supremely wise Aṅgada, though exhausted himself (_pariś
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But all in vain: no eye has seen 
+The robber or the Maithil queen.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -150,6 +171,37 @@ not seen Janaki, so also that ill-natured demon, the abductor of Seetha, is not 
 
 **3:** “Everywhere here and there neither the patient Jānakī (_sahā jānakī_) is seen by us, nor that wicked rākṣasa (_duṣkṛtī rakṣaḥ_), the abductor of Sītā.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रक्षस्तद्रूपोपहर्तेत्याद्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तत्र तत्रेति । सहास्माभिरित्यात्मनि बहुवचनम् । अस्माभिः सह विचितानि, युष्माभिरिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र तत्र सहास्माभिर्जानकी न च दृश्यते ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+॥ ४।४९।१,२ ॥
+
+तत्र तत्रेति । सहास्माभिरित्यात्मनि बहुवचनम् । अस्माभिः सह विचितानि, युष्माभिरिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह वनानीत्यादिभिः । वनादयो ऽन्ततो विचिताः अस्माभिरिति शेषः
+
+तत्रेति । तत्र तत्र अन्वेषिते स्थले स्थले सहा दुःखानि सहमाना जानकी  
+सीताया अप हर्ता रक्षश्च अस्माभिर्न दृश्यते अदन्तो रक्षःशब्दो ऽपि अत एव  
+सान्ता अदन्ता अपि पक्षः सानुकूलः अत एव भट्टादिवन्नार्षकल्पना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -159,6 +211,12 @@ not seen Janaki, so also that ill-natured demon, the abductor of Seetha, is not 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A dreary time has passed away, 
+And stern is he we all obey.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -201,6 +259,27 @@ severe disciplinarian, therefore let the search continued everywhere collectivel
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Much of our appointed time has elapsed (_kālaś ca no mahān yātaḥ_), and Sugrīva is stern in his command (_ugra-śāsanaḥ_); therefore do you all together search thoroughly on every side!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नो महान्यातः । मासमध्य इति शेषः । तन्मध्येऽल्पोऽवशिष्ट इति भावः । परावृत्य गमने महदनिष्टमित्याह—सुग्रीवश्चेति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कालश्वेति । समयातिक्रमेण मारयिष्यतीति भावः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कालश्चेति । समयातिक्रमेण मारयिष्यतीति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+काल इति । कालः नियमितान्वेषणसमयः महान् बहुर्यातो व्यतीतः सुग्रीवश्च  
+उग्रशासनस्तस्मात् सहिताः भवन्तो विचिन्वन्तु
 </details>
 </details>
 
@@ -256,6 +335,27 @@ best we can find the daughter of Janaka, Seetha. [4-49-5]
 
 “Casting aside lassitude (_tandrīm_), grief, and the slumber that has risen upon you, search in such a way that we may behold Sītā, Janaka&#x27;s daughter!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तथा विचिनुध्वम्, यथा सीतां पश्याम इत्यन्वयः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तन्द्रीं प्रमीलाम्, निद्रामालस्यमिति यावत् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तन्द्रीं प्रमीलाम्, निद्रामालस्यमिति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह विहायेति । शोकं समुत्थितां निद्रां च विहाय सीतां यथा  
+पश्यामस्तथा विचिनुध्वम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -265,6 +365,24 @@ best we can find the daughter of Janaka, Seetha. [4-49-5]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Come, cast your grief and sloth aside: 
+Again be every effort tried;
+
+So haply may our toil attain 
+The sweet success that follows pain.
+
+Laborious effort, toil, and skill, 
+The firm resolve, the constant will
+
+Secure at last the ends we seek: 
+Hence, O my friends, I boldly speak.
+
+Once more then, noble hearts, once more 
+Let us to-day this wood explore,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -319,6 +437,23 @@ dk*
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Freedom from despondency (_anirvedam_), energetic capability (_dākṣyam_), and non-defeat of the mind (_manasaś cāparājayam_)—these, they say, are the causes of success in action (_kārya-siddhi-karāṇi_); therefore do I speak thus.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+किं तत्कार्यसाधक मित्यत आह-अनिर्वेदमिति । मनसश्चापराजयः मनोजय इत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+किं तत्कार्यसाधकमित्यत आह अनिर्वेदमिति । मनसश्चापराजयः मनोजय इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अनिर्वेदमिति । अनिर्वेदं खेदराहित्यं विरक्तिराहित्यं वा दाक्ष्यं  
+सामर्थ्यं च मनसः अपराजयं न्यूनीकरणाभावं च कार्यसिद्धिकराणि आहुस्तस्मात्  
+अहमेतद्ब्रवीमि
 </details>
 </details>
 
@@ -383,6 +518,28 @@ your rue and let all of this forest be searched in its entirety. [4-49-7]
 
 “Even today let the forest-dwellers search this rugged forest (_vanaṃ durgam_); casting off weariness (_khedaṃ tyaktvā_), let them search the entire forest once again (_punaḥ sarvaṃ vanam eva vicinvatām_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हे वनौकसः, इदं दुर्गवनमद्यापि विचिन्वन्तु भवन्तः । आदरात्पुनराह—खेदं त्यक्त्वा पुनर्विचिन्वताम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वनमेतत् विचीयताम् अन्विष्यताम् ।  
+हे वनौ कसः ! इदं दुर्गं वनम् अद्यापि विचिन्वन्तु, भवन्त इति शेषः । कथमिति चेत् ? स°—तथा रक्षोऽपहर्ता च सीतायाश्चैव दुष्कृती । इति पाठः । रक्षस्सु राक्षसेषु तन्मध्य इति यावत् । अपहर्ता कश्चिद्राक्षसः । यद्वा रक्षः राक्षसः । अपहर्ता अन्यः कोपि । अत्र च अपहार्रीति विपरिणतमन्वेति । तथैव दुष्कृति चेति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+हे वनौकसः इदं दुर्गं वनम् अद्यापि विचिन्वन्तु, भवन्त इति शेषः । कथमिति चेत्? खेदं त्यक्त्वा पुनरेतद्वनं विचीयताम्, भवद्भिरिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अद्येति । विचिन्वताम् अन्वेषणसाधकानां करचरणादीनां खेदं श्रमं त्यक्त्वा  
+विस्मृत्य अद्यापीदं वनं विचिन्वन्तु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -392,6 +549,12 @@ your rue and let all of this forest be searched in its entirety. [4-49-7]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, languor and despair subdued, 
+Purchase success with toil renewed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -437,6 +600,33 @@ earnestly, on the other hand, it will be unforgivable to shut our eyes deriving 
 
 “The fruit of an action (_karmaṇaḥ phalam_) is surely seen by those who persist in doing it (_kurvatām_); having yielded to utter despondency (_paraṃ nirvedam āgamya_), sitting idle with closed eyes is by no means fitting for us!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निर्वेदं खेदम् । नोन्मीलनमनुन्मीलनमनुद्योग इति यावत् । न क्षमं न युक्तम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+समागताः सङ्गीभूताः । अस्मिन्सर्गे चतुर्विंशतिश्लोकाः ।  
+२३ ॥ इति श्रीगो° श्रीरामा° मुक्ता° किष्किन्धाकाण्डव्याख्याने अष्टचत्वारिंशः सर्गः ।  
+४८ ॥ पुनः प्रदेशान्तरान्वेषणमेकोनपञ्चाशे-अथाङ्गद इत्यादि । सह युगपत् ॥ १-५ ॥ दाक्ष्यम् उत्साहः "दक्ष उत्साहे" इत्युक्तेः । मनसश्चापराजयः, धैर्यमित्यर्थः ।  
+रामानु°-विचय इत्यपरम्, सत्रिकृष्टमित्यर्थः ॥ २२-२४ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायण तत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां अष्टाचत्वारिंशः सर्गः ।  
+मीलनं नेत्रमीलनम्, कर्तव्यमकृत्वा तूष्णींभाव इत्यर्थः ॥ ८-१२ ॥ कन्दरान् भेदान् ।  
+अवश्यमिति । निर्वेदमागम्यालम् कुतः ? मीलनं नेत्रे निमील्यावस्थानम्, निरुद्योगमिति यावत् । नः अस्माकम् । न क्षमम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अवश्यमिति । निर्वेदमागम्यालम्, कुतः? मीलनं नेत्रे निमील्यावस्थानम्, निरुद्योगमिति यावत् । नः अस्माकम् । न क्षमम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अवश्यमिति । क्रियमाणस्य कर्मणः फलमवश्यं दृश्यते अतः परं निर्वेदं  
+कार्याद्विरक्तिमागम्य प्राप्य नोन्मीलनम् अनुन्मीलनमुत्साहाभाव इत्यर्थः  
+नैव क्षमं युक्तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -446,6 +636,12 @@ earnestly, on the other hand, it will be unforgivable to shut our eyes deriving 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sugríva king austere, 
+And Ráma's wrath we needs must fear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -490,6 +686,23 @@ shall always be frightened of him, and of self-reliant Rama as well. [4-49-9]
 
 “King Sugrīva is prone to wrath (_krodhanaḥ_) and severe in punishment (_tīkṣṇa-daṇḍaḥ_), O monkeys; we must ever stand in fear of him (_bhetavyaṃ tasya satatam_) and of the high-souled Rāma!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्र हेतुः—सुग्रीव इति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विचयनाभावे बाधां सूचयति सुग्रीव इत्यादि । तस्य तस्मादित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुग्रीव इति । वानरो राजा सुग्रीवः क्रोधनः कार्याभावे अतीवक्रोधयुक्तो  
+भवतीत्यर्थः, अतस्तस्य सुग्रीवस्य महात्मनो रामस्य च भेतव्यम् ।  
+संबन्धसामान्यविवक्षया षष्ठी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -499,6 +712,12 @@ shall always be frightened of him, and of self-reliant Rama as well. [4-49-9]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Come, Vánarsye think it wise, 
+And do the thing that I advise'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -548,6 +767,17 @@ conducive for all of us, oh, vanara-s, it may be said." Thus Angada spoke to the
 
 “This has been spoken for your welfare (_hitārtham etad uktam_); let it be done if it pleases you, or else let whatever is fitting for all of us be spoken, O monkeys!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदि मदुक्तमेतन्न रोचते तर्हि यदन्यत्क्षमं तदुच्यताम् ॥ १०
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हितार्थमिति । हितार्थं हितसाधकमेतत् उक्तं मद्वचनं यदि वो रोचते तर्हि  
+क्रियतां सर्वेषां यत्क्षमं युक्तं तदुच्यतां च
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -557,6 +787,12 @@ conducive for all of us, oh, vanara-s, it may be said." Thus Angada spoke to the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Gandhamádan replied 
+With lips that toil and thirst had dried;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -594,6 +830,12 @@ spoke this sentence with inexplicit words. [4-49-11]
 
 Hearing Aṅgada&#x27;s words, Gandhamādana spoke this speech in an articulate voice (_vyaktayā vācā_) that was yet faint with thirst and exhaustion (_pipāsā-śrama-khinnayā_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अङ्गदस्येति । गन्धमादनो नाम वानरः अङ्गदस्य वचः श्रुत्वा  
+पिपासाश्रमखिन्नया पिपासापरिश्रमोभयजनितखेदयुक्तया वाचा उवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -603,6 +845,12 @@ Hearing Aṅgada&#x27;s words, Gandhamādana spoke this speech in an articulate 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Obey his words, for wise and true 
+Is all that he has counselled you.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -646,6 +894,30 @@ pragmatic also. Let us carry out as said by him. [4-49-12]
 
 “Worthy indeed of you (_sadṛśaṃ khalu vaḥ_) is the speech that Aṅgada has uttered! Wholesome and salutary (_hitaṃ caivānukūlaṃ ca_) is his word; let it be done!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्तिस्थानानि ।  
+१९ ॥ ते प्रविश्य । वनान्तरमिति शेषः । तमसुरं ददृशुरित्यन्वयः ।  
+१६ ॥ सुरेभ्यो निर्भयः सुरनिर्भयः । तथावरदानादिति भावः १७ ॥ गाढं परिहिता दृढं परिबद्धवस्त्राः । संनद्धा इति यावत् ।  
+२१ ॥ सर्वं विचितम् । ज्ञात्वेति शेषः ।  
+२३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डेऽष्टचत्वारिंशः सर्गः ।  
+४८ ॥ समाश्वास्य । वानरानिति शेषः ।  
+५ ॥ अनिर्वेदंमखेदम् । दाक्ष्यं सामर्थ्यम् । अपराजयं कार्यापराङ्मुखत्वम् । एतद्वक्ष्यमाणम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सदृशमिति । अङ्गदः यद्वाक्यमुवाच तद्वाक्यं वो युष्माकं सदृशं खलु सम्मतं खल्विति सम्बन्धः ॥ ४।४९।१२,१३ ॥
+
+यथो दृष्टानीति । विचिन्वन्तु, भवन्त इति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- सदृशमिति । यद्वाक्यमङ्गद उवाच तत् वः सदृशं योग्यमतः  
+हितमनुकूलमस्याङ्गदस्य भाषितं क्रियतां युष्माभिरिति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -663,6 +935,12 @@ Roused by Gandhamādana's words, the mighty monkeys rise up once more, climb the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Come, let your hosts their toil renew 
+And search each grove and desert through,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -706,6 +984,11 @@ forests and mountain rapids, too. [4-49-13]
 
 “Let us once again search (_punar mārgāmahe_) the mountains, caverns, crags (_śilān_), desolate forests, and mountain cascades (_giri-prasravaṇāni_),
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पुनरिति । शैलादीन् पुनर्मार्गामहे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -715,6 +998,11 @@ forests and mountain rapids, too. [4-49-13]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each towering hill and forest glade. By lake and brook and white cascade,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -759,6 +1047,20 @@ as indicated by that self-assertive Sugreeva." Thus Gandhamaadana spoke to all m
 
 “all that were specified (_yathoddiṣṭāni_) by the high-souled Sugrīva! United together (_saṃgatāḥ_), let all search the forest and the mountain fastnesses!”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विचयनाभावे बाधां सूचयति-सुग्रीव इत्यादि । तस्य तस्मादित्यर्थः ॥ ९-११ ॥ सदृशमिति । अङ्गदः यद्वाक्यमुवाच तद्वाक्यं वो युष्माकं सदृशं खलु सम्मतं खल्विति सम्बन्धः ।
+
+विचिन्वन्तु वनं सर्वे खेदं त्यक्त्वा पुनरेतद्वनं विचीयताम्, भवद्भिरिति शेषः ।  
+यथोदि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यथेति । सङ्गताः कृतसंमताः सर्वे भवन्तः सुग्रीवेणोद्दिष्टानि सर्वाणि  
+गिरिदुर्गाणि यथावद्विचिन्वन्तु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -768,6 +1070,18 @@ as indicated by that self-assertive Sugreeva." Thus Gandhamaadana spoke to all m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Till every spot, as our great lord 
+Commanded, be again explored.'
+
+Uprose the Vánarsand all, 
+Obedient to the chieftain's call,
+
+And over the southern region sped 
+Where Vindhya's tangled forests spread.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -811,6 +1125,12 @@ compass that is overspread with Vindhya forests. [4-49-15]
 
 Rising up again (_samutthāya punaḥ_), those monkeys of mighty strength traversed the southern quarter crowded with Vindhya forests (_vindhya-kānana-saṃkīrṇām_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः गन्धमादनवचनश्रवणानन्तरं सीतादर्शनकाङ्क्षिणः महाबलाः वानराः  
+समुत्थाय विन्ध्यकाननसंकीर्णां विन्ध्यवननिबिडां दक्षिणां दिशं विचेरुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -820,6 +1140,15 @@ Rising up again (_samutthāya punaḥ_), those monkeys of mighty strength traver
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They clomb that hill that towers on high 
+Like a huge cloud in autumn's sky,
+
+Where many a cavern yawns, and streaks 
+Of radiant silver deck the peaks.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -842,6 +1171,21 @@ Rising up again (_samutthāya punaḥ_), those monkeys of mighty strength traver
 
 Climbing that glorious Silver Mountain (_śrīmad-rajata-parvatam_), which resembled an autumnal cloud (_śāradābhra-pratimam_) and was endowed with peaks and caverns,
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायाम् एकोनपञ्चाशः सर्गः ॥ ४९ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । शारदाभ्रप्रतिमं शरत्कालिकमेघसदृशं श्रीमद्रजतपर्वतं हरिवरास्ते  
+वानराः अधिरुह्य तत्र रजतपर्वते विद्यमानं लोध्रवनं विचिन्वन्तः आसन्निति  
+शेषः । श्लोकद्वयमेकान्वयि ॥ ४।४९।१६,१७ ॥
+
+तस्येति । तस्य रजतपर्वतस्य अग्रमधिरूढाश्रान्तास्ते वानराः । वैदेहीं न  
+पश्यन्ति स्म
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -851,6 +1195,12 @@ Climbing that glorious Silver Mountain (_śrīmad-rajata-parvatam_), which resem
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In eager search they wandered through 
+The forests where the Lodh trees grew,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -897,6 +1247,11 @@ of Lodhra trees, and even in the groves of seven-leaved banana plants. [4-49-16,
 
 those foremost of monkeys, eager to behold Sītā (_sītā-darśana-kāṅkṣiṇaḥ_), searched the lovely _lodhra_ forest and the groves of seven-leaved _saptaparṇa_ trees there.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र कोद्रवनं रम्यं सप्तपर्णवनानि च ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -914,6 +1269,12 @@ Finding no trace of Vaidehī even upon the summit of the Silver Mountain, the da
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where the dark leaves were thick and green, 
+But found not Ráma's darling queen.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -968,6 +1329,12 @@ Having climbed to its summit (_tasyāgram adhirūḍhāḥ_), those heroes of va
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then faint with toil, their hearts depressed, 
+Descending from the mountain's crest,
+</details>
+
 <details><summary>मूलम्</summary>
 
 ते तु दृष्टिगतं दृष्ट्वा तं शैलं बहुकन्दरम् ।  
@@ -1006,6 +1373,18 @@ monkeys descended yet keeping an eye on all over that mountain. [4-49-19]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having surveyed that many-caverned mountain as far as the eye could reach (_dṛṣṭi-gatam_), the monkeys climbed down (_adhyārohanta_), looking around on every side.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने एकोनपञ्चाशः सर्गः ॥ ४९ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । ते हरयो वानराः दृष्टिगतं दृष्टिविषयं शैलं बहुकन्दरं दृष्ट्वा  
+अध्यारोहन्त अवारोहन्त
 </details>
 </details>
 
@@ -1062,6 +1441,13 @@ and staying there for moment they took shelter at the base of a tree. [4-49-20]
 
 Descending then to the ground, exhausted and their minds dazed (_vigata-cetasaḥ_), they resorted to the foot of a tree and rested there for a _muhūrta_ (_sthitā muhūrtam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अवरुह्येति । श्रान्ताः परिश्रमवन्तः अत एव विगतचेतसः संचलितचित्ताः  
+वानरास्ततः रजतपर्वतात् भूमिमवरुह्य प्राप्य वृक्षमूलमुपाश्रिताः  
+सन्तस्तत्र मुहूर्तं स्थिताः बभूवुरिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1071,6 +1457,12 @@ Descending then to the ground, exhausted and their minds dazed (_vigata-cetasa�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Their weary limbs a while to ease 
+They lay beneath the spreading trees.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1113,6 +1505,12 @@ again they ventured to search the southern direction in its entirety. [4-49-21]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having recovered their breath for a _muhūrta_ (_muhūrtaṃ samāśvastāḥ_), their fatigue slightly relieved (_kiṃcid-bhagna-pariśramāḥ_), they stood ready once again to search the entire southern quarter.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । मुहूर्तं समाश्वस्ताः अत एव किंचित् भग्नपरिश्रमाः वानराः  
+कृत्स्नां दक्षिणां दिशं मार्गितुं पुनरुद्यताः अभवन्निति शेषः
 </details>
 </details>
 
@@ -1178,6 +1576,17 @@ for Seetha. [4-49-22]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Setting forth with Hanūmān at their head (_hanumat-pramukhāḥ_), those bulls among leapers began once more with the Vindhya itself (_vindhyam evāditaḥ kṛtvā_) and ranged on every side.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रकारमेवाह-खेदमिति । विचिन्वतामिति चिनोतेर्लोटि प्रथमपुरुषबहुवचने रूपम् । विचीयतामिति पाठे युष्माभिरिति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हनुमदिति । प्रस्थिताः उद्यताः कृतोद्योगाः हनुमत्प्रमुखाः प्लवगर्षभाः  
+तावत् पूर्वं विन्ध्यमेव समन्ततो विचेरुः
 </details>
 </details>
 

@@ -82,6 +82,11 @@ Urged onward by Rāma’s command (_rāma-vākyena coditāḥ_), those swift-str
 
 Reaching Madhurā in three days and nights (_tribhir ahorātraiḥ samprāpya madhurām atha_), they recounted all of that exactly as it truly stood (_yathātattvam ācakhyuḥ sarvam eva tat_) to Śatrughna:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वाजपेयातपत्रम् । तस्यैव धर्मानुष्ठाने साधनत्वात् । राजचिह्नस्य च संत्यक्तत्वादिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -124,6 +129,25 @@ _________________
 
 **4:** how the lovely city for Kuśa upon the flanks of the Vindhya mountains (_vindhya-parvata-rodhasi_) was founded by the wise Rāma under the name Kuśāvatī (_kuśāvatīti nāmnā sā kṛtā rāmeṇa dhīmatā_), and how the fair capital named Śrāvastī was established and proclaimed for Lava (_śrāvastīti purī ramyā śrāvitā ca lavasya ha_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राघवस्य प्रतिज्ञां कालपुरुषं प्रति ब्रह्मलोकगमनप्रतिज्ञाम् । पौरानुगमनं पौरानुगमनानुमतिम् ।  
+महाप्रस्थानं नाम परलोकगमनाय संकल्पपूर्वकं प्रस्थानं तदर्हति माहाप्रस्थानिकं विधिमुद्दिश्य यो धर्मः कर्तव्यस्तं धर्मं विधिवच्चकार ।
+
+कुशस्य कुशावतीति नाम्ना पुरी रामेण कृता ।  
+ब्रह्ममावर्तयन्नित्यकारान्तत्वमार्षम् । परं ब्रह्मेत्यर्थः । प्रागगस्त्योपदिष्टं ब्रह्मसिद्धान्तप्रधानमहामन्त्रसर्वस्वं श्रीमद्ब्रह्महृदयमावर्तयन्सम्पद्मनोवाग्वृत्तिभ्यामनुसंधान इत्यर्थ इति कतकः । ब्रह्मप्रतिपादकोपनिषद आवर्तयन्नित्यर्थ इत्यन्ये कुशान्गृहीत्वाङ्गुलिविवरप्रसक्तान्कृत्वा प्रययौ । वक्ष्यमाणलक्षणमहाप्रस्थानविधिनेति शेषः ।
+
+लवस्य च पुरी श्रावस्तीति नाम्ना श्राविता लोके प्रसिद्धिं प्रापिता ।  
+तदेवाह-अव्याहरन्निति । निश्चेष्टः किंचित्पदार्थदर्शनश्रवणस्पर्शनादिविषयकेन्द्रियचेष्टारहितः । निःसुखः पथि पादुकासुखमप्युपेक्ष्य शर्कराकण्टकादिदुःखसहिष्णुः ।
+
+पद्मा पद्महस्ता, श्रीर्लक्ष्मीः, मही देवी । ऽह्रीश्च ते लक्ष्मीश्च पत्न्यौऽ इतिश्रुतेः । श्रुतौ ह्रीर्मही । व्यवसायो व्यवसायशक्तिः संहारशक्तिः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राघवस्य प्रतिज्ञामिति । कालपुरुषं प्रति ब्रह्मलोकागमनप्रतिज्ञामित्यर्थः । पौरानुगमनं पौरानुगमनानुमतिम् ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -162,6 +186,24 @@ _________________
 **5:** and how, having rendered Ayodhyā empty of its folk (_ayodhyāṃ vijanāṃ kṛtvā_), both Rāghava and Bharata—those mighty chariot-warriors (_mahārathau_)—had made ready their departure for heaven (_svargasya gamanodyogaṃ kṛtavantau_).
 
 **6:** Having thus swiftly reported everything to the great-souled Śatrughna (_evaṃ sarvaṃ nivedyāśu śatrughnāya mahātmane_), those messengers then fell silent (_viremus te tato dūtāḥ_) and said, “Make haste, O King!” (_tvara rājeti cābruvan_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वर गमनाय त्वरितो भवेति । राजेति । राजन्नित्यर्थः ।  
+तत्त्वात्तथा रामेणानुज्ञातत्वाच्च तं स्थापयति-जीवित इति । जीवदवस्थाने । कृतबुद्धिः कृतनिश्चयः । अतः स्वकृतां प्रतिज्ञां मा वृथा कृथाः । मा विलोपयेत्यर्थः ।  
+३२ ॥ एवं जाम्बवतोऽपि ब्रह्मपुत्रत्वाद्ब्राह्मणैव दत्तामरत्वात्स्थापनम् । तथा मैन्दाद्विविदयोरपि तत्पित्राश्विनीकुमारा नुग्रहेणामृतप्राशनात्स्थापनम् । जाम्बवन्तमिति । ब्रह्मसुतं वृद्धं जाम्बवन्तं मैन्दं द्विविदं तथोक्त्वा प्राणान्धारयतेत्युक्त्वा तेषां देहत्यागकालं तन्त्रेणाह-पञ्चेति । जाम्बवता सह ये पञ्चाविभीषणहनुमन्मैन्दद्विविदा अमरास्ते यूयं यावत्कलिः प्रलयरूपो नाशः कलियुगं च तावत्कालं जीवत । तत्र हनूमद्विभीषणयोः प्रलये इतरेषां तु कलौ कृष्णावतारे नाश इति बोध्यम् ।  
+३३ ॥ तदिति । विभीषणादीन्प्रत्येवमुक्त्वा । इतरान्प्रति गमनानुज्ञामाहेत्यर्थः । सर्वांस्तानपूर्वोत्क्तपञ्चव्यतिरिक्तान् ।  
+३४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डेऽष्टोत्तरशततमः सर्गः ।  
+अथ महाप्रस्थानविधिना भगवति निर्याते सर्वेषां तदनुगमनम्-प्रभातायामिति ।  
+तथा संहारशक्तिसहकारिणामपि मूर्ततयोपासकत्वमाह-शरा इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुशस्य कुशावती पुरी लवस्य श्रावस्तीति श्रावितेत्यन्वयः ॥ ४-५ ॥
+
+त्वर गमनाय त्वरितो भव । राजेति । राजन्नित्यर्थः ॥ ६ ॥
 </details>
 </details>
 
@@ -206,6 +248,16 @@ Hearing of the impending end of his dynasty’s earthly sojourn, Śatrughna conv
 
 **8:** To them the delight of the Raghus (_raghanandanaḥ_) recounted everything just as it had come to pass (_sarvaṃ yathāvṛttam abravīt_), along with his own imminent departure from this world (_ātmanaś ca viparyāsaṃ bhaviṣyam_) together with his brothers (_bhrātṛbhiḥ saha_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+काञ्चनं काञ्चनाख्यम् । यथावृत्तमब्रवीत् । लक्ष्मणत्यागस्य निर्हेतुकत्वशङ्कान्यावृत्त्यर्थमिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+काञ्चनं काञ्चनाख्यम् ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -236,6 +288,16 @@ Hearing of the impending end of his dynasty’s earthly sojourn, Śatrughna conv
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon that heroic sovereign of men consecrated his two sons (_putra-dvayaṃ vīraḥ so ’bhyaṣiñcan narādhipaḥ_): Subāhu received Madhurā (_subāhur madhurāṃ lebhe_), and Śatrughātin received Vaidiśa (_śatrughātī ca vaidiśam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विपर्यासं देहवियोगम् । भविष्यं भविष्यन्तम् । तत एतत्कथनान्तरम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विपर्यासं देहवियोगम् ॥ ८-९ ॥
 </details>
 </details>
 
@@ -269,6 +331,25 @@ Thereupon that heroic sovereign of men consecrated his two sons (_putra-dvayaṃ
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Dividing that army of Madhurā in two for his two sons (_dvidhā kṛtvā tu tāṃ senāṃ mādhurīṃ putrayor dvayoḥ_) and apportioning fitting wealth as well (_dhanaṃ ca yuktaṃ kṛtvā vai_), the monarch established them in their realms (_sthāpayāmāsa pārthivaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वैदिशं तदाख्यं नगरम् । धनं च
+
+च्छामः ।  
+१२ ॥ सत्पथम् । त्वया गम्यमानं स्वर्गमार्गमित्यर्थः ।  
+१३ ॥ वयं त्वदेकशरणा यदि ते न त्याज्यास्तदा गम्यमानतपोवनाद्यन्यतमं तन्नः सर्वान्नय । तत्र हेतुः—ईश्वरेति । भगवदतारत्वात्सर्वस्वभक्तलोक नयनसमर्थो यतस्त्वमित्यर्थः ।  
+१५ ॥ पौराणामनुगमनविषयां दृढभक्तिमन्वेवेक्ष्य स्वकृतान्तं स्वकर्तव्यसिद्धान्तं चान्वेवेक्ष्य बाढमित्यब्रवीत् ।  
+१६ ॥ अभिषिच्य । प्रस्थापयामासेति शेषः ।  
+१७ ॥ पुरेऽयोध्यायां स्वसमीपे कोशलद्वयराज्यार्थमभिषिक्तौ सुतावङ्के प्रतिष्ठाप्य परिष्वज्य मूर्क्युपाघ्राय च रथादिकं ददौ ।  
+२० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे सप्ताधिकशततमः सर्गः ।  
+अथानुगमनायागतानां शत्रुघ्नसुग्रीवविभीषणादीनामनुगमनावस्थानव्यवस्था—ते दूता इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धनं युक्तं च कृत्वेति । यथोचितं यथाशास्त्रं विभागं कृत्वेत्यर्थः ॥ १०-१४ ॥
 </details>
 </details>
 
@@ -334,6 +415,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 There he beheld the great-souled Rāma blazing like a sacrificial fire (_jvalantam iva pāvakam_), clad in fine linen garments (_sūkṣma-kṣaumāmbara-dharam_) in the company of imperishable sages (_munibhiḥ sārdham akṣayaiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुनिभिः सार्धम् । आसीनमिति शेषः ।
 </details>
 </details>
 
@@ -436,6 +522,16 @@ Then, saluting Rāma with joined palms and disciplined senses (_prāñjaliḥ pr
 
 “Nor should anything else whatsoever be spoken beyond this, O hero, nor any [other] decree (_na cānyad api vaktavyam ato vīra na śāsanam_); I do not wish [any refusal] to be contemplated—especially by one such as myself (_vilokyamānam icchāmi madvidhena viśeṣataḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्यदद्य न वक्तव्यम् । मां मानुगच्छेति न वक्तव्यमित्यर्थः । अतोऽस्माद्वाक्यादधिकं हे वीर, शासनं दण्डो नेत्यर्थः । ऽविलोक्यमानमिच्छामि त्वद्विधेन विशेषतःऽ इति पाठे त्वद्विधेन परमानुग्रहसमर्थेन विलोक्यमानमनुगृह्यमाणमेवेच्छामि । आत्मानमिति शेष इत्यर्थः । ऽविहन्यमानमिच्छामि मद्रिधेन विशेषतःऽ इति पाठे हे वीर, तव शासनं मद्रिधेन विहन्यमानं नेच्छामीति संबन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्यन्न वक्तव्यमिति । मास्त्विसि न वक्तव्यमित्यर्थः। विलोक्यमानमित्यादि । त्वद्विधेन परमानुग्रहसमर्थेन । विलोक्यमानं अनुगृह्यमाणमेव संपादयितुमात्मानमिच्छामि ॥ १५-२० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -497,6 +593,11 @@ Perceiving that resolute, unyielding determination of his (_tasya tāṃ buddhim
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 At the very close of those words of his (_tasya vākyasya vākyānte_), shapeshifting monkeys (_vānarāḥ kāma-rūpiṇaḥ_) and hosts of bears and rākṣasas (_ṛkṣa-rākṣasa-saṅghāś ca_) converged in countless multitudes (_samāpetur anekaśaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्य वाक्यस्य वाक्यान्ते । उच्चारणान्ते इत्यर्थः ।
 </details>
 </details>
 
@@ -604,6 +705,20 @@ Sons of the gods, sons of the sages, and sons of the gandharvas as well (_deva-p
 **20:** Saluting Rāma, all those monkeys and rākṣasas spoke (_te rāmam abhivādyocuḥ sarve vānara-rākṣasāḥ_): “O King, we have come steadfastly resolved upon following you (_tavānugamane rājan samprāptāḥ kṛta-niścayāḥ_).
 
 **21:** “If you were to depart without us, O supreme among men (_yadi rāma vināsmābhir gacches tvaṃ puruṣottama_), we should be struck down by you as though you had raised the rod of Death (_yamadaṇḍam ivodyamya tvayā sma vinipātitāḥ_).” Thus addressed by them, Kākutstha smiled and replied, “So be it!” (_bāḍham ity abravīt smayan_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समागता मिलिताः ।
+
+यमदण्डमुद्यम्येव त्वया निपातिताः स्म । हताः स्मेत्यर्थः ।
+
+एवं तेषामनुगमनवचः श्रुत्वा ब्रह्माज्ञापरिपालनाय व्यवस्थामाह-विभीषणमिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यमदण्डमुद्यम्येव त्वया विनिपातिताः स्म । हताः स्मेत्यर्थः ॥ २१-२६ ॥
 </details>
 </details>
 
@@ -799,6 +914,19 @@ Then the greatly renowned one spoke to Vibhīṣaṇa, lord of the rākṣasas (
 
 “As long as the moon and the sun endure, as long as the earth abides (_yāvat tiṣṭhati medinī_), and as long as my story lives in the world (_yāvac ca matkathā loke_), so long let sovereignty here be yours (_tāvad rājyaṃ tavāstv iha_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्र विभीषणस्य ब्रह्मणामरत्वप्रदानादिहावस्थानमेव शास्ति-यावदिति । प्रजा धरिष्यन्ति स्थास्यन्ति तावत्त्वं स्वं स्वीयदेहं धरिष्यसि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं तेषाम् अनुगमनार्थवचनं श्रुत्वा व्यवस्थामाह – विभीषणमित्यादि ॥  
+विभीषणस्य ब्रह्मणा अमरत्वप्रदानप्रदर्शनात्  
+स्नेहेनैवावस्थानं शास्ति-यावत्प्रजा इति ।  
+धरिष्यसीति । देहमिति शेषः ॥ २७-३२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -860,6 +988,11 @@ Then the greatly renowned one spoke to Vibhīṣaṇa, lord of the rākṣasas (
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Worship the Lord of the Universe, the tutelary deity of the Ikṣvāku race (_ārādhaya jagannātham ikṣvāku-kula-daivatam_), who is worthy of unceasing adoration by all the gods together with Indra (_ārādhanīyam aniśaṃ sarvair daivaiḥ savāsavaiḥ_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शासित आज्ञप्तः ।
 </details>
 </details>
 
@@ -964,6 +1097,11 @@ Having spoken thus to him, Kākutstha then addressed Hanūmān (_hanūmantam ath
 
 “As long as stories of me circulate in the world, O lord of monkeys (_matkathāḥ pracariṣyanti yāval loke harīśvara_), so long dwell in supreme gladness, keeping my word (_tāvad ramasva suprīto madvākyam anupālayan_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ हनुमतोपि अमरत्वं प्रति ब्रह्मदत्तवरत्वात् यावद्रामकथाप्रचारः भूलोके तावत् तच्छ्रवणस्य प्रार्थितत्वात् तथा रामेणानुज्ञातत्वाच्च तस्य च स्थापनं । जीवित इत्यादि । जीविते जीवितावस्थाने कृतबुद्धिः कृतनिश्चयः सन् प्रतिज्ञां त्वत्कृतां मा विलोपय । मा प्रतिज्ञां वृथा कृथा इति च पाठः ॥ ३३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -994,6 +1132,18 @@ Having spoken thus to him, Kākutstha then addressed Hanūmān (_hanūmantam ath
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thus addressed by the great-souled Rāghava, Hanumān was filled with supreme joy (_paraṃ harṣam avāpya ca_) and spoke these respectful words (_vākyaṃ vijñāpayāmāsa_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अत्र स्थाने पाद्मे विशेषः-ऽतावद्रम स्वराज्यस्थः काले मम पदं व्रज । इत्युक्त्वा प्रददौ तस्मै सविश्लेषासहिष्णवे ॥ श्रीरङ्गशायिनं स्वार्वामिक्ष्वाकुकुलदैवतम् । रङ्गं विमानमादाय लङ्कां प्रायाद्विभीषणः ॥ ऽ इति । तदाह-किंचेति । इदं सार्धश्लोकद्वयं प्रक्षिप्तमित्यन्ये ।
+
+अथ हनुमतोऽपि ब्रह्मदत्तामरत्वाद्यावद्रामकथाप्रचारं भूलोके तच्छ्रवणस्य प्रार्थि-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्त एवार्थः स्पष्टीक्रियते – मत्कथा इति ॥ ३४-३६ ॥
 </details>
 </details>
 
@@ -1090,6 +1240,11 @@ And having spoken likewise to the aged Jāmbavān, son of Brahmā (_jāmbavanta�
 
 Having spoken thus to them, Kākutstha addressed all those remaining bears and monkeys (_sarvāṃs tān ṛkṣa-vānarān_): “So be it—come with me even as you desire (_bāḍhaṃ gacchadhvaṃ mayā sārdhaṃ yathepsitam_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जाम्बवन्तमिति ॥ जाम्बवतोपि ब्रह्मपुत्रत्वात् ब्रह्मणैव दत्तवरत्वाच्च स्थापनं । मैन्दद्विविदयोरपि पित्रोरश्विनोरनुग्रहादमृतप्राशित्वाच्च स्थापनं । विभीषणादयोमराः पञ्च ते यूयं यावत्कलिः यावत्प्रलयः । तावज्जीवत । कलौ प्रलये संप्राप्ते सति देहं त्यजतेति शेषंः ॥ ३७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1120,6 +1275,11 @@ Having spoken thus to them, Kākutstha addressed all those remaining bears and m
 
 इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये उत्तरकाण्डेऽष्टाधिकशततमः सर्गः ॥ १०८ ॥  
 इस प्रकार श्रीवाल्मीकिनिर्मित आर्षरामायण आदिकाव्यके उत्तरकाण्डमें एक सौ आठवाँ सर्ग पूरा हुआ ॥ १०८ ॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वांस्तानिति । पश्चामरव्यतिरिक्तानित्यर्थः ॥ ३८ ॥
 </details>
 </details>
 

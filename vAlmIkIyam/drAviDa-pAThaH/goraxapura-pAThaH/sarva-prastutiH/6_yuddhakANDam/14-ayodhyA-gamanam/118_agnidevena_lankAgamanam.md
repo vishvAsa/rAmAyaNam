@@ -40,6 +40,18 @@ Beholding Maithilī standing modestly at his side, Rāma proclaims that by slayi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Thus spoke the Self-existent Sire: 
+Then swiftly from the blazing pyre
+
+The circling flames were backward rolled, 
+And, raising in his gentle hold
+
+Alive unharmed the Maithil dame, 
+The Lord of Fire embodied came.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतच्छ्रुत्वा शुभं वाक्यं पितामहसमीरितम् ।  
@@ -129,6 +141,11 @@ arms, the fire-god forthwith sprang up at once in a personified form.
 
 “Here you have been won back, O auspicious lady (_bhadre_), after I conquered the enemy upon the field of battle; whatever was to be accomplished through manly valor (_pauruṣāt_) has been achieved by me.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मूर्तिमान्सुक्स्रुवादिचिह्ननिजमूर्तियुक्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -140,6 +157,18 @@ arms, the fire-god forthwith sprang up at once in a personified form.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Fair as the morning was her sheen, 
+And gold and gems adorned the queen.
+
+Her form in crimson robes arrayed, 
+Her hair was bound in glossy braid.
+
+Her wreath was fresh and sweet of scent, 
+Undimmed was every ornament.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -190,6 +219,11 @@ same (as she did while entering the flames), the fire-god restored her to Rama.
 
 **4:** Today my manly prowess has been witnessed; today my toil has borne fruit; today I have fulfilled my vow (_tīrṇapratijñaḥ_), and today I am master of myself.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अक्लिष्टेति । अग्निसंबन्धेऽपीति शेषः । तथारूपां पूर्वानुभूतशोभायुक्ताम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -199,6 +233,15 @@ same (as she did while entering the flames), the fire-god restored her to Rama.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, standing close to Ráma'a side, 
+The universal witness cried:
+
+'From every blot and blemish free 
+Thy faithful queen returns to thee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -236,6 +279,11 @@ is your Seetha. No sin exists in her."
 
 That transgression brought about by fate (_daivasampāditaḥ doṣaḥ_)—whereby you, separated from me, were carried off by the fickle-minded Rākṣasa—has been overcome by me, a mortal man.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदा दानसमये लोकस्य मनोवाक्कायैर्लोककृतपुण्यपापकर्मणः साक्षी साक्षाद्द्रष्टा । सर्वदेहान्तर्वैश्वानरात्मना । नित्यप्रतिष्ठितत्वादिति भावः । एषा या मयि रावणहरणकाले प्रविष्टा सैव । एवं हि कूर्मपुराणानुसारेण व्याख्यातम्, तच्च प्राङ् निरूपितम् । पापं रावणस्पर्शरूपमपि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -245,6 +293,12 @@ That transgression brought about by fate (_daivasampāditaḥ doṣaḥ_)—wher
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In word or deed, in look or mind 
+Her heart from thee has ne'er declined.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -293,6 +347,18 @@ her glances."
 
 What use is there for the prowess—even if great—of a narrow-minded man (_alpacetasaḥ_) who does not wipe away by his own splendor (_tejasā_) an insult that has befallen him?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रावणस्य वधाय मानुषीं तनुं प्रविष्टोऽसि । माययेति शेषः । एवं तत्त्वेन त्वया तदिदं रावणवधरूपं नः सर्वेषां देवानां कार्यं कृतम् ।  
+२८ ॥ अथ वृत्तानुष्ठानानुवादपूर्वकं वर्तिष्यमाणकर्तव्यमाह—निहत इति । रावणो निहतः । एवं चावतारकार्यं निवृत्तम्, अतः परं महाराज्येन किंचित्कालं प्रहृष्टः सन्देवं परनाकारुह्यं ब्रह्मलोकमाक्रम प्राप्नुहि । एवं सिद्धकार्यत्वात्ते वीर्यं बलममोघम् । तन्मूलाः पराक्रमाश्च न मोघा न निष्फलाः, अपि तु सफला एवेत्यर्थः ।  
+२९ ॥ अथ रामस्य सर्वोपास्यत्वं सर्वाभीष्टसिद्धिप्रदत्वं चाह— अमोघमिति । हे राम, ते दर्शनमेवंभूतैस्ते दर्शनं सुग्रीवादीनाममोघम् । एवं कालान्तरे श्रुत्वा चित्ततद्द्द्वैगुण्यामप्यमोघमैहिकामुष्मिकसकलफलसाधनं तव संस्तवो रामनारायणेत्येवंरूपोऽमोघः सकलेष्टदः । ये च त्वयि भक्तिमन्तः सोऽहमेवेति गौणवृत्त्या त्वदुपासकास्तत्त्वाह्मिति वोपासकास्तेऽप्यमोघं संसारमार्गमवतिक्रान्ताः सत्यसंकल्पत्वादिमन्तः सन्तो मह्लोकप्राप्तिरूपामोधफला भविष्यन्ति, किं पुनर्यै सर्वात्मना त्वदभेदध्यानवन्त इत्यर्थः ।  
+३० ॥ उक्तमर्थमुपसंहरति दार्घ्याय—ये त्वामिति ।  
+३१ ॥ इदानीं तत्पैरतस्तोत्रपाठफलमुपदिशति—इममिति । ऋषिर्वेदस्तदुक्तसगुणनिर्गुणब्रह्मविद्याप्रतिपादकत्वादार्षः स चासौ स्तवश्चेत्यार्षस्तवस्तम्, अतएव दिव्यं पुरातनं पुरावृत्तप्रतिपादकमितिहासम् । अनादिसिद्धपुरातनब्रह्मविद्याप्रतिपादकत्वात् । एवंभूतं ब्रह्मविद्यास्तवं ये कीर्तयिष्यन्ति तेषां पराभवः परैरिहामुत्रलोकशत्रुभिः पुत्रदारादिभिः पापैश्चाभिभव आक्रमणं नास्ति न भविष्यति च ।  
+३२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे सप्तदशाधिकशततमः सर्गः ।  
+११७ ॥ एतदिति । पितामहसमीरितं शुभं परमशोभनं निजब्रह्मत्वप्रतिपादकं वाक्यं श्रुत्वा ध्यात्वा च । प्रसन्नतयावस्थानकाले इति शेषः । अङ्केनादाय । ऽरयिं च पुत्रांश्चादादग्निर्मह्यम्ऽ इति श्रुत्यर्थमपरोक्षमेव संपादयन्नित्यर्थः ।  
+सुवृत्तावृत्तशौटीर्यं त्वां मनआदिभिः प्रत्येकं समुदितैश्च नात्यचरत् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -310,6 +376,12 @@ Praising the fruitful labors of Hanūmān, Sugrīva, and Vibhīṣaṇa as Sīt�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+By force the giant bore away 
+From thy lone cot his helpless prey;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -420,6 +492,18 @@ Today the toil (_pariśramaḥ_) of Sugrīva along with his army—fighting vali
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And in his bowers securely kept 
+She still has longed for thee and wept.
+
+With soft temptation, bribe and threat, 
+He bade the dame her love forget:
+
+But nobly faithful to her lord, 
+Her soul the giant's suit abhorred.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रलोभ्यमाना विविधं तर्ज्यमाना च मैथिली ।  
@@ -456,6 +540,15 @@ and frightened through various means."
 
 And today the toil of Vibhīṣaṇa has likewise borne fruit—he who abandoned his unrighteous (_viguṇam_) brother and came of his own accord to me.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एषा या इदानीं मयि प्रविष्टा ।
+
+रुद्धा निरुद्धस्वच्छन्दगमनादिव्यवहारा । गुप्ता परिहृतस्वजनदर्शना । त्वच्चित्ता त्वयि चित्तं यस्याः सा, अतएव त्वत्परायणा त्वद्रतिः ।
+
+तद्रक्षो नाचिन्तयत नागणयत । तत्र हेतुरन्तरात्मनस्त्वद्गतत्वम् । एवं च यत्प्रतिबिम्बस्याप्येवं व्यवस्था तद्विम्बस्य शुद्धत्वं किं वक्तव्यमिति ध्वनिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -465,6 +558,12 @@ And today the toil of Vibhīṣaṇa has likewise borne fruit—he who abandoned
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Receive, O King, thy queen again, 
+Pure, ever pure from spot and stain.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -508,6 +607,13 @@ anything harsh. I hereby command you."
 
 Hearing those words of Rāma speaking thus, Sītā, her eyes wide like those of a doe (_mṛgīvotphullanayanā_), became flooded with tears.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विशुद्धभावां विशुद्धान्तराम्, अतएव निष्पापाम् । न किंचिदिति । मन्नियोगानन्तरं प्रतिग्राह्या न वेति संदेहो न गृह्णामीति निषेधश्च न कर्तव्य इत्यर्थः । कुत एवं तत्राह—आज्ञापयामि ते इति । एवमुक्तिस्तु रामेण स्वस्वरूपाज्ञाननटनात्तदनुसारेण रुद्रमूर्तेर्भगवतोऽग्नेरपीति मन्तव्यम् ।
+
+दध्यौ । किमिहोचितं वक्तव्यमिति ध्यातवानिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -519,6 +625,12 @@ Hearing those words of Rāma speaking thus, Sītā, her eyes wide like those of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Still stood the king in thoughtful mood
+And tears of joy his eyes bedewed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -578,6 +690,15 @@ As Rāma beheld the beloved of his heart (_hṛdayapriyām_) standing near, the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then to the best of Gods the best
+Of warrior chiefs his mind expressed:
+
+'Twas meet that mid the thousands here 
+The searching fire my queen should clear;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -644,6 +765,27 @@ Comparing Sītā's recovery to the sage Agastya's conquest of the unassailable s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+For long within the giant's bower 
+She dwelt the vassal of his power.
+
+For else had many a slanderous tongue 
+Reproaches on mine honour flung,
+
+And scorned the king who, love-impelled, 
+His consort from the proof withheld.
+
+No doubt had I, but surely knew 
+That Janak's child was pure and true,
+
+That, come what might, in good and ill 
+Her faithful heart was with me still.
+
+I knew that Rávan could not wrong 
+Mv queen whom virtue made so strong.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अवश्यं चापि लोकेषु सीता पावनमर्हति ।  
@@ -680,6 +822,11 @@ much as this blessed woman had resided for a long time indeed in the gynaecium o
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Whatever must be done by a man wiping away an outrage (_dharṣaṇāṃ pratimārjatā_), that has been done by me—desirous of honor (_mānakāṅkṣiṇā_)—in slaying Rāvaṇa.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पावनम् । स्वार्थेण्यन्ताद्भावे ल्युट् । शुद्धिमित्यर्थः । जानकीमविशोध्य ग्राहिणं माम् । रावणान्तःपुरे दीर्घकालोषितां तां दशरथात्मजो यद्गृहीतवांस्तत्सकामात्मा कामपरतन्त्रचित्तो बालिशो भूलोकव्यवहारापरिक्षो यतोऽत इति लोको मां वक्ष्यति । ततः शुद्ध्यर्थमग्निप्रवेशो मयानुमत इति शेषः ।
 </details>
 </details>
 
@@ -752,6 +899,12 @@ You have been won back by me like the southern quarter (_dakṣiṇeva dik_)—u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+I knew his heart would sink and fail, 
+Nor dare her honour to assail,
+</details>
+
 <details><summary>मूलम्</summary>
 
 अनन्यहृदयां सीतां मच्चित्तपरिरक्षिणीम् ।  
@@ -794,6 +947,11 @@ undivided in her affection to me."
 
 And let this be known—may auspiciousness attend you (_bhadraṃ te_)—that this toil of battle (_raṇapariśramaḥ_), successfully crossed through the valor of my friends, was not undertaken by me for your sake (_na tvadartham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इयं शुद्धेति हृदये जानाम्येवेत्याह—अनन्येति । मच्चित्तपरिरक्षिणीं मद्गतचित्तत्वेनात्मनो दोषपरिरक्षणशीलाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -805,6 +963,11 @@ And let this be known—may auspiciousness attend you (_bhadraṃ te_)—that th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As Ocean, when he raves and roars. Fears to o'erleap his bounding shores.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -848,6 +1011,11 @@ splendour, any more than an ocean would transgress its bounds."
 
 Rather, it was done by me while guarding my righteous conduct (_vṛttam_), warding off censure on every side (_apavādaṃ ca sarvataḥ_), and wiping away the stain (_nyaṅgam_) upon myrenowned lineage.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वेन तेजसा पातिव्रत्येन ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -859,6 +1027,12 @@ Rather, it was done by me while guarding my righteous conduct (_vṛttam_), ward
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now to the worlds her truth is shown, 
+And Sítá is again mine own.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -958,6 +1132,11 @@ the unobtainable Seetha, who was blazing like a flaming tongue of fire."
 
 Therefore go, O daughter of Janaka—I grant you leave (_tvānujāne_) today—as you wish (_yatheṣṭam_); here lie the ten directions, O auspicious lady; I have no further business (_kāryam_) with you.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रधर्षयितुं न शक्तः, अतएवाप्राप्यामाशक्यग्रहाम् । तत्र निदर्शनम्—दीप्तामिति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -969,6 +1148,12 @@ Therefore go, O daughter of Janaka—I grant you leave (_tvānujāne_) today—a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus proved before unnumbered eyes, 
+On her pure fame no shadow lies.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1013,6 +1198,11 @@ different from the sun."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 What man of spirit (_tejasvī_), born in a noble family, would take back again—out of a mind deluded by fond attachment (_suhṛllobhena cetasā_)—a woman who has dwelt in another&#x27;s house (_paragṛhoṣitām_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वैक्लव्यं कातर्यपीडाम् । अनन्या हीति । ऽअर्धो वा एष आत्मनो यत्पत्नीऽ इति श्रुतेः । शक्तिशक्तिमतोरभेदाच्च । अनेनाग्निदत्ताया रावणस्पर्शाद्यभावः स्पष्टमेवोक्तः ।
 </details>
 </details>
 
@@ -1116,6 +1306,13 @@ saying what is conducive to our good, must be certainly carried out by me."
 
 That goal for which you were won back by me has now been attained by me; I have no attachment (_abhiṣvaṅgaḥ_) toward you—go wherever you please.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वेषां वो वचः सीताग्रहणविषयं मे हितं मयावश्यं कार्यं कर्तुं योग्यम् । स्निग्धानां मयि स्नेहवताम्, लोकमान्यानामशेषजगत्पूज्यानाम्, एवं पूर्वोक्तप्रकारेण हितं वदताम् ।
+
+इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डेऽष्टादशाधिकशततमः सर्गः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1135,6 +1332,15 @@ Telling Sītā to seek shelter with Lakṣmaṇa, Bharata, Śatrughna, Sugrīva,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As heroes to their glory cleave, 
+Mine own dear spouse I ne'er will leave.'
+
+He ceased: and clasped in fond embrace
+On his dear breast she hid her face.
+</details>
 
 <details><summary>मूलम्</summary>
 

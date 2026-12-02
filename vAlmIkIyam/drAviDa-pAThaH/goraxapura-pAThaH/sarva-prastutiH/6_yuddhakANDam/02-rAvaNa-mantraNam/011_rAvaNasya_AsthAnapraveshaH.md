@@ -39,6 +39,11 @@ Wasted by infatuated passion for Maithilī and by his sin, Rāvaṇa mounts his 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Still Rávan's haughty heart rebelled.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] स बभूव कृशो राजा मैथिलीकाममोहितः ।  
@@ -81,6 +86,11 @@ sinful action and by his despising of well-disposed people like Vibhishana.
 
 Infatuated by his passion for Maithilī (_maithilīkāma-mohitaḥ_), through his disregard of well-wishers (_asanmānāc ca suhṛdām_), and because of his sinful deed (_pāpena karmaṇā_), that sinful king grew gaunt with anxiety (_babhūva kṛśaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ परेद्युर्विभीषणाद्युपदेशेतिचिन्ताव्याकुलस्य रावणस्य निर्णयहेतुमन्त्रकरणाय सभाप्राप्तिं दर्शयति —स बभूवेत्यादि ॥ पापः पापी । गुणवचनेभ्यो मतुपो लुगिष्टः इति मतुपो लुक् । असंमानात् अनादरात् । सुहृदां विभीषणादीनां । कर्तरि षष्ठी । विभीषणोक्ते तूष्णींस्थितत्वेन प्रहस्तादीनामप्यनादरः सिद्ध एव । पापेन कुत्सितेन सीतापहरणरूपेण कर्मणा । हेतौ तृतीया । मैथिलीकाममोहित इति हेतु गर्भविशेषणं । तथाच मैथिलीविषयकाममोहात् सुहृदनादरात् पापहेतुसीताहरणाच्च कृशः । चिन्ताकुलो बभूवेत्यर्थः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -91,6 +101,11 @@ Infatuated by his passion for Maithilī (_maithilīkāma-mohitaḥ_), through hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The counsel of the wise repelled,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -124,6 +139,16 @@ _________________
 
 Overwhelmed by desire and brooding upon Vaidehī (_vaidehīm anucintayan_), at that juncture when the time for deliberation was slipping away (_atītasamaye kāle_) and battle was at hand (_yudhi_), Rāvaṇa deemed it timely [to take counsel] with his ministers and friends (_prāptakālam amanyata_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्मिन्काले रावणो युधि युद्धेऽतीतसमयेऽपि विभीषणोक्तरीत्यानवसरदृष्ट्येऽप्यमात्यादिभिर्विभीषणातिरिक्तैः सह युद्धमेव प्राप्तकालं काममोहितत्वादमन्यत ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्मिन्काले मन्त्रयोग्य काले । अतीतसमये अतीतावसरे सति । युधि च सत्यां युद्धे च प्राप्ते सति । अमात्यैश्च सुहृद्भिश्च मन्त्रस्य प्राप्तकालममन्यत । मुनिहृदयं तु कालेऽतीत समये रावणायुःकालेऽतीते सति । युधि अमात्यादिभिः सहात्मानं । प्राप्तकालं प्राप्तमृत्युं । अमन्यतेति । वै प्रसिद्धौ ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -133,6 +158,18 @@ Overwhelmed by desire and brooding upon Vaidehī (_vaidehīm anucintayan_), at t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, as his breast with passion burned, 
+His thoughts again to Sitá turned.
+
+Thus, to each sign of danger blind, 
+To love and war he still inclined.
+
+Then mounted he his car that glowed 
+With gems and golden net, and rode
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -161,6 +198,11 @@ Overwhelmed by desire and brooding upon Vaidehī (_vaidehīm anucintayan_), at t
 
 Approaching his great chariot, which was hung with lattices of gold (_hemajāla-vitatam_), decked with gems and coral (_maṇividruma-bhūṣitam_), and yoked with well-trained steeds (_vinītāśvam_), he ascended it.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हेमजालविततं स्वर्णमयगवाक्षव्याप्तं । स्वर्णसमूहनिर्मितमिति वा । विनीताश्वं शिक्षिताश्वयुक्तं । उपगम्य प्रदक्षिणीकृत्य ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -170,6 +212,12 @@ Approaching his great chariot, which was hung with lattices of gold (_hemajāla-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where, gathered at the monarch's call, 
+The nobles filled the council hall.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -218,6 +266,16 @@ assembly-hall.
 
 Mounting that foremost of chariots, which rumbled like a mighty storm-cloud (_mahāmegha-samasvanam_), the ten-necked lord, chief of the rākṣasas, set forth toward the assembly hall (_sabhāṃ prati_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्यैव निश्चयाय सभाप्रस्थानम्-सहेमेत्यादि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सभां मन्त्रशालाम् ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -227,6 +285,15 @@ Mounting that foremost of chariots, which rumbled like a mighty storm-cloud (_ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A host of warriors bright and gay 
+With coloured robes and rich array,
+
+With shield and mace and spear and sword, 
+Followed the chariot of their lord
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -266,6 +333,11 @@ marched in front of Ravana.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then rākṣasa warriors bearing swords and shields (_asicarmadharā yodhāḥ_) and armed with every weapon marched in front (_purastāt sampratasthire_) of the lord of rākṣasas;
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चर्म खेटः ॥ ५ ॥
 </details>
 </details>
 
@@ -312,6 +384,11 @@ then marched, duly surrounding him from sides and even behind.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 and others, arrayed in manifold grotesque attires (_nānāvikṛtaveṣāś ca_) and decked with diverse ornaments, surrounded him on his flanks and in the rear (_pārśvataḥ pṛṣṭhataś cainam parivārya_) and marched along.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततः रावणालयात् । नानाविकृतवेषाः नानाविधतया विशिष्य कृतालंकाराः । राक्षसा इति शेषः ॥ ६ ॥
 </details>
 </details>
 
@@ -373,6 +450,18 @@ supportively coming in different gaits, rushed after Ravana quickly.
 
 Supreme car-warriors (_atirathāḥ_) swiftly followed behind the ten-necked king in chariots, on rutting lordly elephants (_matteiś ca varavāraṇaiḥ_), and on prancing steeds (_ākrīḍadbhiś ca vājibhiḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आक्रीडद्भिर्गतिभेदेन क्रीडां कुर्वद्भिः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आक्रीडद्भिः धारामण्डलगमनादिकं कुर्वद्भिः ॥ ७ ॥
+
+अत्र प्रतिपदमन्य इत्यनुषञ्जनीयं । अनुत्पेतुरिति च ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -431,6 +520,13 @@ were holding axes. Some others had darts in their hands.
 
 some with maces and iron clubs in hand (_gadāparigha-hastāś ca_), some grasping lances and javelins, others bearing battle-axes (_paraśvadha-dharāḥ_), and yet others with pikes in hand; and then there arose the mighty din of thousands of musical instruments (_tūryasahasrāṇāṃ niḥsvano mahān_),
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततः स्वालयात् ॥ ९ ॥
+
+नेमिः रथचक्रधारा ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -441,6 +537,12 @@ some with maces and iron clubs in hand (_gadāparigha-hastāś ca_), some graspi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Mid the loud voice of shells and beat 
+Of drums he raced along the street,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -494,6 +596,12 @@ and a tumultuous blast of conchs (_tumulaḥ śaṅkhaśabdaś ca_) as Rāvaṇa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And, ere he came, was heard afar 
+The rolling thunder of his car.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] विमलं चातपत्रं च प्रगृहीतमशोभत ॥ १० ॥  
@@ -533,6 +641,18 @@ entered the beautiful royal high-way.
 
 that great car-warrior entered upon the royal highway graced with splendor (_rājamārgaṃ śriyā juṣṭam_); and his spotless parasol held aloft (_vimalaṃ cātapatraṃ pragṛhītam_) shone forth—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततः प्रस्थानोत्तरम् ।
+
+आतपत्रं छत्रम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विमलमिति । भासा विमलमित्यर्थः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -542,6 +662,15 @@ that great car-warrior entered upon the royal highway graced with splendor (_rā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He reached the doors: the nobles bent 
+Their heads before him reverent:
+
+And, welcomed with their loud acclaim, 
+Within the glorious hall he came.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -584,6 +713,18 @@ The spotlessly white umbrella, held on Ravana's head, shone like a full-moon.
 
 gleaming white over the lord of rākṣasas like the full lord of stars [the moon] (_pūrṇas tārādhipo yathā_); and, set with golden floral clusters within (_hemamañjari-garbhe_) and fashioned of pure crystal (_śuddhasphaṭika-vigrahe_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अलंकाराय हेमनिर्मिता मञ्जर्यो गर्भे ययोस्ते । शुद्धस्फटिकविग्रहे तेनातिशुक्ले ।
+
+सव्यदक्षिणे । समाहारद्वन्द्वः । सव्यदक्षिणपार्श्वयोरित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हेममञ्जरिगर्भे हेमसूत्रगर्भे । इकारान्तत्वमार्षं । शुद्धस्फटिकविग्रहे शुद्धस्फटिकसदृशाकारे । चामरव्यजने चामररूपव्यजने । सव्यदक्षिणे सव्यदक्षिणयोः । सर्वो द्वन्द्वो विभाषयैकवद्भवति इत्येकवद्भावः ॥ १२-१३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -593,6 +734,12 @@ gleaming white over the lord of rākṣasas like the full lord of stars [the moo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He sat upon a royal seat 
+With golden steps beneath his feet,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -699,6 +846,11 @@ and joining their palms to his the best of demons, mounted on the chariot.
 
 and the rākṣasas bowed their heads (_śirobhis taṃ vavandire_) to the chief of the rākṣasas. Extolled by the rākṣasas with benedictions of victory (_jayāśīrbhiḥ_), that tamer of foes,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विरचिताम् । विश्वकर्मणेति शेषः । सुवर्णरजतास्तीर्णाम् । तैः कृतकुट्टिममित्यर्थः । विशुद्धाः स्फटिका अन्तरे मध्ये शोभार्थं यस्याः सा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -751,6 +903,18 @@ demons through cheers of victory, approached that organized assembly.
 **14:** endowed with mighty splendor, reached the assembly hall (_sabhām āsasāda_) fashioned [by Viśvakarman], paved with gold and silver (_suvarṇarajatāstīrṇām_) and inlaid with pure crystal in its intervals (_viśuddhasphaṭikāntarām_).
 
 **15:** Resplendent in his form (_virājamāno vapuṣā_), [he approached] that ever-radiant hall (_sadāprabhām_), canopied with awnings of gold-cloth (_rukmapaṭṭottaracchadām_) and guarded by six hundred piśācas (_piśācaśataiḥ ṣaḍbhiḥ_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विराजमानो वपुषेति प्रवेष्टूरावणविशेषणम् । रुक्मालंकृतपट्टवस्त्रमुत्तरच्छदो यस्यास्ताम् । षड्भिः पिशाचशतैः षट्शतपिशाचैरभिगुप्तां रक्षिताम् । सदाप्रभाम् । रत्नप्रभयेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुविहितां सुष्टुनिर्मिताम् ॥ १४ ॥
+
+सुवर्णेत्यादिश्लोकद्वयमेकान्वयम् ॥ विशुद्धस्फटिकान्तरां निर्मलस्फटिक निर्मित मध्यप्रदेशां । रुक्मपट्टोत्तरच्छदां कनकमयपट्टवस्त्रास्तरणाम् ॥ १५ – १६ ॥
 </details>
 </details>
 
@@ -832,6 +996,18 @@ eye gems), covered with skin of deer called Priyaka and furnished with pillows.
 
 **17:** Rāvaṇa betook himself to that supreme, spacious throne furnished with a bolster (_mahat sopāśrayaṃ paramāsanam_); and then, like the Supreme Lord himself (_īśvaravat_), he commanded his swift-striding messengers (_dūtāṃl laghuparākramān_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्याः सभाया मध्ये । स रावणः । वैदूर्यमयं वैदूर्यरत्ननिर्मितम् । प्रियकाख्यमृगसंबन्धिना परममृदुनाजिनेन संवृतम् ।
+
+सोपाश्रयं सोपधानम् । ईश्वरवदीश्वराहम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वैडूर्यमयं वैडूर्यप्रचुरं । प्रियकाजिनसंवृतं प्रियकमृगस्याजिनेन संवृतं । प्रियको लोमभिर्युक्तो मृदूच्चमसृणैर्धनैः इति वैजयन्ती । सोपाश्रयं सावष्टम्भं । सोपधानमिति यावत् ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -890,6 +1066,16 @@ all the demons here quickly."
 
 “Bring all these rākṣasas hither to me swiftly (_samānayata me kṣipram ihaitān rākṣasān_)! I know that a momentous task is at hand (_kṛtyam asti mahaj jāne_) which must be accomplished with regard to our enemies (_śatrubhiḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शत्रुभिर्महत्कृतं कर्तव्यमस्तीति जाने, अतो राक्षसान्समानयतेति शशास ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ईश्वरवत् राजार्हं । इह सभायां । एतान् एतन्नगरस्थान् । इति शशासेत्यन्वयः । तमेव प्रकारमाह- कृत्यमित्यर्धेन ॥ महद्यथा तथा समर्थ्यं यत्नेन निर्वाह्यं । जातं प्राप्तं । महत्कृत्यमस्तीति शशास । महद्भ्यो रामादिभ्यो जातमिति वा । महदित्यनेन तदानीं चारमुखेन रामादेः समुद्रतीरगमनं रावणो ज्ञातवानितिगम्यते ॥ १८-१९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -908,6 +1094,21 @@ Summoned from every house and pleasure-garden, rākṣasa warriors throng the st
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And bade the heralds summon all 
+His captains to the council hall.
+
+The heralds heard the words he spake, 
+And sped from house to house to wake
+
+The giants where they slept or spent 
+The careless hours in merriment.
+
+These heard the summons and obeyed: 
+From chamber, grove, and colonnade,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -934,6 +1135,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing that command of his, the rākṣasa [heralds] went round Laṅkā (_laṅkāyāṃ paricakramuḥ_); halting at every house (_anugeham avasthāya_), in pleasure-pavilions, upon couches, and in gardens (_vihāra-śayaneṣu ca udyāneṣu ca_), they summoned the rākṣasas without showing the least alarm (_codayanto hy abhītavat_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राक्षसा दूतरूपाः । अनुगेहमवस्थाय प्रविश्य विहारादिषु
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राक्षसा इत्यादि सार्धश्लोकः । विहरमाणानीति शेषः । विहारो विहारस्थलं । विहारादिषु आस्थाय विहरमाणानि रक्षांसि । अभीतवत् अभीताः । चोदयन्तः चोदनार्थं लङ्कायामनुगेहं परिचक्रमुरित्यन्वयः ॥ २० – २१ ॥
 </details>
 </details>
 
@@ -996,6 +1207,12 @@ Some of them rode within chariots (_rathāntacarā eke_), some mounted proud and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+On elephants or cars they rode, 
+Or through the streets impatient strode.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] सा पुरी परमाकीर्णा रथकुञ्जरवाजिभिः ।  
@@ -1042,6 +1259,11 @@ and some mounted on elephants. Some others went on foot.
 
 Thronged to the utmost (_paramākīrṇā_) with hurtling chariots, elephants, and horses (_sampatadbhir rathakuñjaravājibhiḥ_), that city shone like the sky filled with swooping eagles (_garutmadbhir ivāmbaram_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गरुमद्भिः पक्षिभिः ॥ २२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1051,6 +1273,15 @@ Thronged to the utmost (_paramākīrṇā_) with hurtling chariots, elephants, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As birds on rustling pinions fly 
+Through regions of the darkened sky,
+
+Thus cars and mettled coursers through 
+The crowded streets of Lanká flew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1094,6 +1325,11 @@ together, appeared like birds rushing fast in the sky.
 
 Leaving their mounts and diverse conveyances outside (_vāhanāny avasthāya yānāni vividhāni ca_), they entered the assembly hall on foot (_sabhāṃ padbhiḥ praviviśuḥ_), like lions entering a mountain cavern (_siṃhā giriguhām iva_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वाहनानि शिबिकादीनि । यानानि अश्वादीनि । अवस्थाप्य बहिर्निक्षिप्य ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1103,6 +1339,15 @@ Leaving their mounts and diverse conveyances outside (_vāhanāny avasthāya yā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The council hall was reached, and then, 
+As lions seek their mountain den.
+
+Through massy doors that opened wide, 
+With martial stalk the captains hied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1146,6 +1391,11 @@ foot the assembly-hall as a mountain-cave is entered by lions.
 
 Clasping the King&#x27;s feet (_rājñaḥ pādau gṛhītvā tu_) and honored by the King in return (_rājñā te pratipūjitāḥ_), some sat down upon stools (_pīṭheṣv anye_), others upon _bṛsī_ cushions (_bṛsīṣv anye_), and some upon the carpeted floor (_bhūmau kecid upāviśan_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्ये पुरोहितादयः । पीठेषु सुवर्णादिकृतासनेषु । अन्ये श्रोत्रियाः । वृसीषु दर्भमयासनेषु । केचित्पुत्रादयः । भूमौ सामान्यास्तरणमात्रयुक्तायां भूमौ ॥ २४ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1163,6 +1413,15 @@ Wise ministers, accomplished counselors, and hundreds of heroes assemble in the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Welcomed with honour as was meet 
+They stooped to press their monarch's feet,
+
+And each a place in order found 
+On stool, on cushion, or the ground.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1203,6 +1462,11 @@ seats, some others on mats (of Kusa grass) and others on the ground.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Assembling in the council hall at the King&#x27;s command (_rājaśāsanāt_), those rākṣasas waited upon Rāvaṇa, lord of the rākṣasas, each according to his rank (_yathārham upatasthus te_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्रियाभेदात्तच्छब्दद्वयं । उपतस्थुः समीपे तस्थुः । यथार्हं यथाक्रमम् ॥ २५ ॥
 </details>
 </details>
 
@@ -1262,6 +1526,13 @@ position round Ravana the king of demons, each according to their rank.
 
 **26:** as well as many heroes by the hundreds (_śataśaḥ śūrāś ca bahavaḥ_), converged there in that gold-hued assembly hall (_sabhāyāṃ hemavarṇāyām_) for the prosperous issue of the whole affair (_sarvārthasya sukhāya vai_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मन्त्रिणश्चेत्यादिसपादश्लोकः ॥ यथा यथाक्रमं । यथामुख्या इत्येकंपदं वा । मुख्याननतिक्रम्य स्थिताः । अनव्ययत्वमार्षं । निश्चयार्थेषु अर्थनिश्चयेषु । अमात्याः कर्मणि सहायाः । मन्त्रिणः बुद्धिसहायाः । यद्वा अमा सह तिष्ठन्तीत्यमात्याः । अव्ययात्त्यप् । आप्ता इत्यर्थः । बुद्धिदर्शनाः । बुद्धिचक्षुषः शूरा इत्युत्तरशेषः । अन्यथा क्रियापदपौनरुक्त्यम् ॥ २६ ॥
+
+सुखाय क्षेमाय । क्षेमं विचारयितुं । क्रियार्थोपपदस्य इत्यादिना चतुर्थी ॥ २७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1273,6 +1544,12 @@ position round Ravana the king of demons, each according to their rank.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Nor did the sage Vibhishan long 
+Delay to join the noble throng.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1338,6 +1615,11 @@ ministers and well-wishers then to be a fit time.
 
 Then the great-souled, illustrious Vibhīṣaṇa mounted his spacious, auspicious, and excellent chariot—yoked with fine steeds (_suyugyam_) and its frame variegated with gold (_hemavicitritāṅgam_)—and proceeded to his elder brother&#x27;s assembly (_saṃsadam agrajasya_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+युग्याः अश्वाः । युगं वहन्तीति तद्वहति रथयुगप्रासङ्गम् इति यत् ॥ २८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1357,6 +1639,12 @@ Vibhīṣaṇa announces his name and bows to Rāvaṇa's feet; perfumed with al
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+High on a car that shone like flame 
+With gold and flashing gems he came,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1400,6 +1688,11 @@ assembly-hall of Ravana his elder brother.
 
 That younger brother (_avarajaḥ_) announced his name (_śaśaṃsa nāma_) to his elder brother and thereafter bowed to his feet (_paścāc caraṇau vavande_), as did Śuka and Prahasta; and Rāvaṇa assigned separate seats to each of them according to rank (_tebhyo dadau yathārhaṃ pṛthag āsanāni_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नाम शशंस । अभिवादनमकरोदित्यर्थः । शुकः प्रहस्तश्चेति । ववन्दाते इत्यर्थः ॥ २९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1411,6 +1704,12 @@ That younger brother (_avarajaḥ_) announced his name (_śaśaṃsa nāma_) to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Drew near and spoke his name aloud, 
+And reverent to his brother bowed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1464,6 +1763,11 @@ the feet. Suka and Prahasta followed suit. Ravana gave them suitable seats separ
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 In that assembly of rākṣasas decked with ornaments of gold and diverse gems (_suvarṇa-nānāmaṇi-bhūṣaṇānām_) and clad in fine garments (_suvāsasām_), the fragrances of their priceless aloe and sandalwood (_parārghyāguru-candanānām_) and of their garlands wafted on every side (_pravavuḥ samantāt_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्रजश्च गन्धाः स्रजां गन्धाः ॥ ३० ॥
 </details>
 </details>
 
@@ -1524,6 +1828,11 @@ attired in excellent clothes diffused all round in the assembly-hall.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 None of the members of that assembly clamored (_na cukruśuḥ_), none spoke an untruth (_nānṛtam āha kaścit_), nor did anyone chatter loudly (_nāpi jajalpru uccaiḥ_); accomplished in their purposes (_saṃsiddhārthāḥ_) and fierce in valor, all of them fixed their gaze upon the face of their lord (_bhartuḥ sarve dadṛśuś cānanaṃ te_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न चुक्रुशुः न घोषं चक्रुः । न जजल्पुः नाक्रमोक्तीश्चक्रुः । सभासदः सभागताः । संसिद्धेत्यर्धे वृत्तभेदश्चिन्त्यः ॥ ३१ ॥
 </details>
 </details>
 
@@ -1611,6 +1920,11 @@ and yoked with trained horses, Ravana mounted on it.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 In that conclave (_samitau_) of high-minded, mighty-armed weapon-bearers (_śastrabhṛtāṃ manasvināṃ mahābalānām_), the resolute Rāvaṇa shone with splendor in that hall (_tasyāṃ sabhāyāṃ prabhayā cakāśe_) like the thunderbolt-wielding Indra in the midst of the Vasus (_madhye vasūnām iva vajrahastaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समितौ सङ्घे सङ्घ सभायां समितिः इत्यमरः । सभायां आस्थानमण्डपे ॥ ३२ ॥
 </details>
 </details>
 

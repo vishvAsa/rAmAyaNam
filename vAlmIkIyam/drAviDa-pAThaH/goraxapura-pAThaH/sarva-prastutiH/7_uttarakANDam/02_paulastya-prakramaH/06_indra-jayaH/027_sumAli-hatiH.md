@@ -205,6 +205,11 @@ Thus addressed by Śakra (_evam uktās tu śakreṇa_), those gods of immense me
 
 But Mahendra himself, dejected and sorely terrified on account of Rāvaṇa (_dīnaḥ paritrasto mahendro rāvaṇaṃ prati_), approached the presence of Viṣṇu (_viṣṇoḥ samīpam āgatya_) and spoke these words:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रावणं प्रति परित्रस्तः । भगवद्वचनस्य परिपालनीयत्वादिति भावः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -275,6 +280,11 @@ Confessing that Rāvaṇa’s might rests solely on Brahmā’s inviolable boon,
 
 “He is strong solely through the granting of a boon (_varapradānād balavān_), and by no other cause indeed (_na khalv anyena hetunā_); yet that word spoken by the Lotus-born [Brahmā] (_yad uktaṃ padmayoninā_) must be made true (_satyavacaḥ kāryam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बलवत्त्वे हेतुमाह - वरप्रदानादिति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -306,6 +316,18 @@ Confessing that Rāvaṇa’s might rests solely on Brahmā’s inviolable boon,
 
 “Therefore, just as Namuci, Vṛtra, Bali, Naraka, and Śambara (_namucir vṛtro balir naraka-śambarau_) were consumed by me (_mayā dagdhāḥ_) when I relied upon your might (_tvad-balaṃ samavaṣṭabhya_), act in like manner now (_tathā kuru_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तद्वलमपरिमितं तावकं बलमाश्रित्य यथा दग्धास्तथा रावणस्यापि वधोपाययत्नं कुरु मे आख्याहि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तद्यथेति । त्वद्बलमाहृत्य यथा नमुच्यादयो हतास्तथा अस्यापि हननोपायं कुर्वित्यर्थः ॥ ९ ॥
+
+देवेति संबुद्धिः ॥ १०-१२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -336,6 +358,11 @@ Confessing that Rāvaṇa’s might rests solely on Brahmā’s inviolable boon,
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For apart from you (_tvām ṛte_), O Lord of the lords of gods (_devadeveśa_), O Slayer of Madhu (_madhusūdana_), there is no other protector or supreme refuge (_gatiḥ parāyaṇaṃ nāsti_) in all the three worlds of moving and unmoving beings (_trailokye sacarācare_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवेति देवेशेति च विष्णुसंबोधनम् । गती रक्षकः । परायणमाश्रयः ।
 </details>
 </details>
 
@@ -444,6 +471,16 @@ _________________
 
 “Therefore tell me yourself according to the truth (_tad ācakṣva yathā tattvam ... mama svayam_), O God of gods (_devadeva_): will you, aided by your discus (_api cakra-sahāyas tvam_), do battle against Rāvaṇa, O Lord (_yotsyase rāvaṇaṃ prabho_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्तस्मान्मम यथा जयः स्यात्तथा तत्त्वमुपायमाचक्ष्व । स्वयमेव वा योत्स्यसे तद्ब्रूहीति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्तस्मात्कारणात् । यथा मे जयः स्यात् तथा तत्त्वं उपायतत्त्वं आचक्ष्व स्वयमेव युद्ध्यस्वेति वा । ब्रूहीति शेषः ॥ १३-१५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -506,6 +543,11 @@ Thus addressed by Śakra (_evam uktaḥ sa śakreṇa_), the Lord God Nārāya�
 
 “Not yet can this wicked-souled one (_na tāvad eṣa duṣṭātmā_) be conquered by gods or asuras (_śakyo jetuṃ surāsuraiḥ_), nor indeed slain upon confronting him (_hantuṃ cāpi samāsādya_), hard to vanquish as he is through the granting of his boon (_varadānena durjayaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वरदानेन दुर्जय एष युधि समासाद्य सुरासुरैर्जेतुं हन्तुं च न शक्यः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -537,6 +579,16 @@ Thus addressed by Śakra (_evam uktaḥ sa śakreṇa_), the Lord God Nārāya�
 
 “By all means, however, this rākṣasa puffed up with strength (_balotkaṭaḥ_), together with his son (_putra-sahitaḥ_), will perform a mighty deed (_mahat karma kariṣyati_); this has been foreseen by me through innate perception (_dṛṣṭam etan nisargataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महत्कर्म युद्धम् । निसर्गतः सहजज्ञा-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मे महत्कर्म युद्धकर्म करिष्यन्तीत्येतत्सहजज्ञानशक्त्या दृष्टमवगतम् ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -567,6 +619,22 @@ Thus addressed by Śakra (_evam uktaḥ sa śakreṇa_), the Lord God Nārāya�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “As for what you said to me, ‘Do battle!’ (_yat tu māṃ tvam abhāṣiṣṭha yudhyasveti_), O lord of the gods (_sureśvara_), I shall not fight against that rākṣasa Rāvaṇa in battle (_nāhaṃ taṃ pratiyotsyāmi rāvaṇaṃ rākṣasaṃ yudhi_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लुट् ।  
+५६ ॥ दुन्दुभिवाद्यादयः संतोषात् ।  
+५७ ॥ तमेव संतोषहेतुमाह - ज्ञात्वेति । लोकगतिं लोकस्य तत्कृतपीडामूलदुर्दशां तस्य रक्षसो मृत्युं च ज्ञात्वेत्यर्थः ।  
+५८ ॥ नाकामास्वभ्यरोचयत् । इदं वचनं सीतादेव्या अक्षतत्वस्य सम्यग्गमं प्रति बोधनार्थम् । तेन रावणेन नीताः प्राक्सान्तःपुरं नीताः पतिव्रताः स्त्रियश्च तं स्वेष्टं शापं श्रुत्वा प्रीतिमापुः ।  
+५९ ॥ इति श्रीरामभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे षड्विंशः सर्गः ।  
+२६ ॥ अथ युद्धे सुमालिवधः - कैलासमिति । कैलासं लङ्घयित्वेन्द्रलोकमाससाद । तस्य मेरूपरि प्रतिष्ठितत्वात् ।  
+प्रतियोत्स्यामि । इदानीमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नाहं प्रतियोत्स्यामि इदानीमिति शेषः ॥ १७-२२ ॥
 </details>
 </details>
 
@@ -637,6 +705,11 @@ Vowing solemnly that he himself will become the cause of Rāvaṇa’s death whe
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Yet I solemnly vow in your presence (_pratijāne ca ... tvat-samīpe_), O Indra of a hundred sacrifices (_devendra ... śatakrato_), that I myself shall become the cause of this rākṣasa’s death (_bhavitāsmi yathāsyāhaṃ rakṣaso mṛtyu-kāraṇam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथा भवितास्मि तथा प्रतिजाने इत्यर्थः ।
 </details>
 </details>
 
@@ -737,6 +810,11 @@ _________________
 
 Thereupon the Rudras together with the Ādityas (_rudrāḥ sahādityāḥ_), the Vasus, the Maruts, and the twin Aśvins (_maruto ’śvinau_), clad in armor (_sannaddhāḥ_), sallied swiftly forth from the celestial city to face the rākṣasas (_niryayus tūrṇaṃ rākṣasān abhitaḥ purāt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभितः संमुखे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -768,6 +846,16 @@ Thereupon the Rudras together with the Ādityas (_rudrāḥ sahādityāḥ_), th
 
 In the meantime, at the waning of the night (_rajanī-kṣaye_), the uproar of that fiercely battling army of Rāvaṇa (_tasya rāvaṇa-sainyasya prayuddhasya_) was heard on every side (_nādaḥ śuśruve ... samantataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रयुद्धस्य प्रकृष्टं युद्धं यस्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रकृष्टं युद्धं यस्य तत्प्रयुद्धम् ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -798,6 +886,11 @@ In the meantime, at the waning of the night (_rajanī-kṣaye_), the uproar of t
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding one another (_anyonyam abhivīkṣya vai_), those heroes of mighty valor, arrayed for fierce combat (_te prayuddhā mahāvīryāḥ_), surged eagerly face to face into the fray (_saṅgrāmam evābhimukhā hy abhyavartanta hṛṣṭavat_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हृष्टवत् हृष्टाः सन्तः ॥ २४-२९ ॥
 </details>
 </details>
 
@@ -1133,6 +1226,16 @@ _________________
 
 **31:** —along with Mahākāya and Atikāya, Devāntaka and Narāntaka (_devāntaka-narāntakau_)—surrounded by all of these (_etaiḥ sarvaiḥ parivṛtaḥ_), that hero of immense valor and strength (_mahāvīryo mahābalaḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+करवीराक्षः करवीरपुष्पसदृशनेत्रः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+करवीरपुष्पवत् अक्षिणी यस्य सः करवीराक्षः ॥ ३०-३७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1326,6 +1429,16 @@ As gods and rākṣasas inflict mutual carnage across the field, Sumāli charges
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then all those rākṣasas struck down the gods standing in battle (_vibudhān samare sthitān ... jaghnuḥ_) by hundreds and by thousands (_śata-sahasraśaḥ_) with manifold dreadful weapons (_nānā-praharaṇair ghoraiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समरेष्वनिवर्तिनां रक्षसां कीर्ति प्रति क्रुद्धानां सुराणां राक्षसैः सह युद्धं समभवदिति योजना ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समरेष्वनिवर्तिनां रक्षसां कीर्तिं क्रुद्धानां सुराणां राक्षसैःसह युद्धमभवदिति योजना ॥ ३८-४६ ॥
 </details>
 </details>
 
@@ -1536,6 +1649,11 @@ Then, while the gods were being put to flight by Sumāli (_vidrāvyamāṇeṣu 
 
 Having destroyed his chariot studded with hundreds of arrows in the fray (_hatvā tu saṃyuge tasya rathaṃ bāṇa-śataiś citam_), the Vasu seized a mace in his hand for his destruction (_gadāṃ tasya vadhārthāya vasur jagrāha pāṇinā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नशक्त्या । दृष्टमवगतम् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1611,6 +1729,11 @@ Then, seizing that blazing-tipped mace resembling the staff of Death (_dīptāgr
 **47:** Falling upon him with the brilliance of a blazing meteor (_tasyopari colkābhā patantīva babhau gadā_), that mace shone like a roaring mighty thunderbolt hurled by Indra upon a mountain (_indra-pramuktā garjantī girāv iva mahāśaniḥ_).
 
 **48:** Neither bone nor head nor flesh of him was seen there at all (_naivāsthi na śiro na māṃsaṃ dadṛśe tadā_); slain upon the field of battle (_nihatasya raṇājire_), all of him had been reduced to ashes by that mace (_gadayā bhasmatāṃ nītam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्य सुमालिनः ॥ ४७-५२ ॥
 </details>
 </details>
 

@@ -41,6 +41,17 @@ At daybreak on the bank of the Śoṇa, Viśvāmitra awakens Rāma with the immo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Having in company with the ascetics passed the remainder of the night on the banks of the Śoṇa, Viśvāmitra, when the day broke, spoke,
+</details>
+
+<details><summary>Griffith</summary>
+
+The hours of night now waning fast 
+On S'ona's pleasant shore they passed.
+</details>
+
 <details><summary>मूलम्</summary>
 
 उपास्य रात्रिशेषं तु शोणाकूले महर्षिभिः ।  
@@ -86,6 +97,34 @@ Having passed the remainder of the night on the bank of the Śoṇa together wit
 
 **Tilaka** and **Śiromaṇi** gloss _upāsya rātriśeṣam_ as passing the rest of the night in sleep (_nidrayātivāhya_, _śayitvā_). **Govindarāja** notes that _rātriśeṣam_ confirms that “midnight had passed” in 34.14 naturally meant literal midnight (_niśīthaparatvaṃ svarasam_), and offers a second gloss where _upāsya_ means meditating on the Supreme Self at _brāhma-muhūrta_ (_upāsya paramātmānam_). At dawn (_pūrvā saṃdhyā_), Viśvāmitra wakes Rāma with _uttiṣṭhottiṣṭha bhadraṃ te_.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ स्वपादोद्भवगङ्गावैभवं लोके प्रवर्तयितुं पृच्छति पञ्चत्रिंशे  
+उपास्येत्यादि । उपास्य स्थित्वा, शयित्वेति यावत् । रात्रिशेषमिति  
+अत्यन्तसंयोगे द्वितीया । सुप्रभातायाम्, निवृत्तायामिति यावत् । अत्र  
+रात्रिशेषमित्यनुवादात् पूर्वसर्गे गतो ऽर्द्धरात्र इत्यत्र निशीथ परत्वं  
+स्वरसमिति गम्यते । यद्वा रात्रिशेषं ब्राह्मे मुहूर्त्ते । उपास्य  
+परमात्मानमिति शेषः । "ब्राह्मे मुहूर्त उत्थाय चिन्तयेदात्मनो हितम्"  
+इतिस्मृतेः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उपास्येति । रात्रिशेषम् उपास्य निद्रामुपगम्य । अत्यन्तसंयोगे द्वितीया
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपास्येति । महर्षिभिः सह विश्वामित्रः शोणकूले एव रात्रिशेषमुपास्य  
+उपविश्य शयित्वेत्यर्थः सुप्रभातायां निशायामभ्यभाषत । तुशब्द एवार्थे ।  
+द्वितीया "कालाध्वनोः" इति विहिता
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं रामस्य देशविषयप्रश्नप्रसङ्गे स्ववंशविषयिणीं पुण्यकथामुपवर्ण्य तथैव बाल्यवशात् तदज्ञानप्रवृत्तरामप्रश्नेषु काव्यपरमपुरुषार्थसाधकत्वप्रयोजकानां पुण्यकथान्तराणामप्यन्तरान्तरा रामचरितमुपदेशः । उपास्येत्यादि । रात्रिंशेषं तु शोणाकूले उपास्यनिद्रया अतीत्यअतिवाह्य
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -95,6 +134,23 @@ Having passed the remainder of the night on the bank of the Śoṇa together wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Rāma, the night has passed away, and the mom has come. The hour for performing the prior devotions has arrived. Arise! arise! good betide you! Do you prepare for going.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then, when the dawn began to break, 
+To Ráma thus the hermit spake:
+
+'The light of dawn is breaking clear, 
+The hour of morning rites is near,
+
+Rise, Ráma, rise, dear son, I pray, 
+And make thee ready for the way.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -134,6 +190,29 @@ Having passed the remainder of the night on the bank of the Śoṇa together wit
 
 “The night has dawned auspiciously, O Rāma; the eastern twilight is now setting in (_suprabhātā niśā rāma pūrvā saṃdhyā pravartate_)! Arise, arise! May auspiciousness attend you (_uttiṣṭhottiṣṭha bhadraṃ te_); set your heart upon our onward journey (_gamanāyābhirocaya_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गमनाय गमनं कर्तुम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुप्रभातेति । गमनाय गन्तुम् "क्रियार्थोपपदस्य " इति चतुर्थी
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सुप्रभातेति । गमनाय गमनं कर्तुम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्भाषणमेवाह सुप्रभातेति । हे राम निशासुप्रभाता सुप्रभातत्वं प्राप्ता अत  
+एव पूर्वा सन्ध्या उपलक्षणया तत्सम्बन्धि कर्म प्रवर्तते प्रवर्तयति  
+उत्थातुं प्रेरयतीत्यर्थः । अतः उत्तिष्ठोतिष्ठ ते तुभ्यं भद्रं  
+कल्याणमस्तु गमनाय सान्ध्यकर्मसमाप्तिपूर्वकगमनं कर्तुमभिरोचय इच्छ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -143,6 +222,20 @@ Having passed the remainder of the night on the bank of the Śoṇa together wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing these words of his, Rāma, having finished his morning devotions and rites, and ready for departure, said,
+</details>
+
+<details><summary>Griffith</summary>
+
+Then Ráma rose, and finished all 
+His duties at the hermit's call,
+
+Prepared with joy the road to take, 
+And thus again in question spake:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -196,6 +289,20 @@ Hearing those words of his, Rāma performed his morning ritual observances (_k�
 
 Having performed his morning _saṃdhyā_ rites (_kṛtapūrvāhṇikakriyaḥ_), Rāma asks by which of two paths (_katareṇa pathā_) they should cross the Śoṇa. Commentators divide on _śubhajalo (’)gādhaḥ pulinamaṇḍitaḥ_: **Tilaka** reads _agādhaḥ_ (“unfathomably deep,” _atalasparśaḥ_), whereas **Govindarāja** and **Śiromaṇi** (with Baroda CE) read _gādhaḥ_ (“shallow,” _svalpajalaḥ_), noting that because its waters are shallow and sandy-shoaled (_pulinamaṇḍitaḥ_), it is fordable on foot without a boat (**Govindarāja**: _nāvaṃ vinā gantuṃ śakyate_; **Śiromaṇi**: _agādha iti padacchedo na ramaṇīyaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदिति । तस्य विश्वामित्रस्य तद्वचनं श्रुत्वा पूर्वाह्णिकीं  
+पूर्वाह्णसम्बन्धिनीं क्रियां सन्ध्योपासनादिरूपां कृत्वा गमनं रोचयामास  
+इयेष इदं वाक्यं च उवाच । हशब्दो हर्षद्योतकः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गमनायगमनं कर्तुम्, ऽक्रियार्थोपपदस्यऽ इति चतुर्थी
+
+पूर्वाह्णे भवा पौर्वाह्णीकी, ऽकालात् ठञ्ऽ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -205,6 +312,17 @@ Having performed his morning _saṃdhyā_ rites (_kṛtapūrvāhṇikakriyaḥ_)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This is the Śoṇa, of excellent waters, fathomless, and studded with islets. O Brāhmaṇa, by which way shall we repair.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Here fair and deep the S'ona flows, 
+And many an isle its bosom shows:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -246,6 +364,31 @@ Having performed his morning _saṃdhyā_ rites (_kṛtapūrvāhṇikakriyaḥ_)
 
 “Here flows the Śoṇa, blessed with limpid waters, deep—or shallow at its ford—and adorned with sandy shoals (_ayaṃ śoṇaḥ śubhajalo ’gādhaḥ pulinamaṇḍitaḥ_). By which of the paths, O Brāhmaṇa, shall we cross over (_katareṇa pathā brahman saṃtariṣyāmahe vayam_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अयं शोण इति । शोणैव शोण इति व्यपदिष्टः । कतरेण पथा संतरिष्यामह इत्यन्वयः । प्रश्नबीजमगाध इति । अतऌअस्पर्श इत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अयमिति । अगाधः गम्भीरः । कतरेण पथा सन्तरिष्यामहे इत्यर्थः
+
+उद्दिष्टः गन्तव्यत्वेन निश्चितः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह अयमिति । हे ब्रह्मन् शुभजलः शोभनजलविशिष्टः गाधः अल्पजलः अत  
+एव पुलिनमण्डितः पुलिनैः सिकताभिः मण्डितः शोभितः यः अयं शोणो ऽस्ति तं  
+कतरेण पथा मार्गेण वयं सन्तरिष्यामहे कतरेणेत्युक्त्या तत्र मार्गद्वयेन  
+मनुष्यसन्तरणमिति ध्वनितम् । एतेन अगाध इति पदच्छेदो न रमणीय इति बोध्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अयं शोण इति । शोणैव शोण इति व्यपदिश्यते । कतरेण पथा सन्तरिष्यामह इति प्रश्नबीजम्अगाध इति । ऽअगाधमतलस्पर्शेऽ इति निघण्टुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -255,6 +398,11 @@ Having performed his morning _saṃdhyā_ rites (_kṛtapūrvāhṇikakriyaḥ_)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus addressed by Rāma, Viśvāmitra replied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -300,6 +448,23 @@ Thus addressed by Rāma, Viśvāmitra spoke this in reply: “Here is the path p
 **35.5 (The Ford of the Maharṣis)**
 
 Answering Rāma’s dual inquiry (_katareṇa_), Viśvāmitra points out the sacred ford regularly traversed by the great sages (_eṣa panthā mayoddiṣṭo yena yānti maharṣayaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उद्दिष्टो गन्तव्यत्वेन निश्चितः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमनेन प्रकारेण रामेणोक्तो विश्वामित्रः इदं वचनमब्रवीत् ।  
+तद्वचनमेवाह येन पथा महर्षयो यान्ति स पन्था मयैव उद्दिष्टः बोधितः  
+तेनानेनैव मार्गेण गन्तव्यमिति ध्वनितम् । तुशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एष इत्यादि । येन सर्वे महर्षयो यान्ति, एष एव पन्था मया बालस्य तवापि गमनयोग्य उद्दिष्टःनिश्चितः
 </details>
 </details>
 
@@ -379,6 +544,13 @@ Crossing the Śoṇa by the sages’ ford and marching a long distance while beh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Even this path has been fixed upon by men, that, namely, by which the Maharṣis go.
+
+Having proceeded far, when the day had been half spent, they beheld that foremost of streams, the Jāhnavī, worshipped by ascetics.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ते गत्वा दूरमध्वानं गतेऽर्धदिवसे तदा ।  
@@ -417,6 +589,14 @@ On going a distance on their way, and after a lapse of half a day, then
 
 Having travelled a long distance (_te gatvā dūram adhvānam_), when half the day had passed (_gate ’rdhadivase tadā_), they beheld the Jāhnavī (Gaṅgā), the foremost of rivers, frequented by sages (_jāhnavīṃ saritāṃ śreṣṭhāṃ dadṛśur munisevitām_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । तदा विश्वामित्रोक्तोत्तरणोत्तरकाले ते  
+विश्वामित्रोक्तमार्गेणोत्तीर्णनदाः दूरमध्वानं गत्वा अर्धदिवसे  
+मध्याह्नसमये गते व्यतीते सति सरितां सर्वनदीनां मध्ये श्रेष्ठामत एव  
+मुनिसेवितां जाह्नवीं जह्नुप्रादुर्भूतां गङ्गां ददृशुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -426,6 +606,32 @@ Having travelled a long distance (_te gatvā dūram adhvānam_), when half the d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having beheld that river furnished with sacred waters, and frequented by swans and cranes, the ascetics who accompanied Rāghava were exceedingly delighted.
+</details>
+
+<details><summary>Griffith</summary>
+
+What way, O Saint, will lead us o'er 
+And land us on the farther shore?
+
+The saint replied: 'The way I choose 
+Is that which pious hermits use.'
+
+For many a league they journeyed on 
+Till, when the sun of mid-day shone,
+
+The hermit-haunted flood was seen 
+Of Jáhnaví, the Rivers' Queen.
+
+Soon as the holy stream they viewed, 
+Thronged with a white-winged multitude
+
+Of sarases and swans, delight 
+Possessed them at the lovely sight:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -465,6 +671,49 @@ On seeing River Ganga with her pious waters and adored by swans and
 
 Beholding that river of sanctifying waters, frequented by swans and Sarus cranes (_tāṃ dṛṣṭvā puṇyasalilāṃ haṃsasārasasevitām_), all the sages together with the two Rāghavas were filled with joy (_babhūvur munayaḥ sarve muditāḥ saharāghavāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सारसः पक्षिविशेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तामिति । पुण्य सलिलां पुण्योत्पादकसलिलविशिष्टां हंससारससेवितां तां  
+सर्वलोकप्रसिद्धां जाह्नवीं दृष्ट्वा सहराघवाः राघवसहिताः सर्वे मुनयः  
+मुदिताः प्रमोदं प्राप्ता बभूवुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तां दृष्ट्वा पुण्यसलिलां हंससारससेविताम् ।
+
+बभूवुर्मुनयः सर्वे मुदिताः सहराघवाः ॥ ७ ॥
+
+सारसः ॥ ७ ॥
+
+सरस्तीरे ततश्चक्रुः त आवासपरिग्रहम् ।
+
+आवासाय परिगृह्यत इति आवासपरिग्रहः, सम्मार्जनादिना आवासस्थानञ्चक्रुरिति यावत् ॥ १।३५।६,७ ॥
+
+॥ १।३५।८,९ ॥ अथ स्नात्वा यथान्यायं संतर्प्य पितृदेवताः ॥ ८ ॥
+
+हुत्वा चैवाग्निहोत्राणि प्राश्य चामृतवद्धविः ।
+
+विविशुर्जाह्नवीतीरे शुचौ मुदितमानसाः ॥ ९ ॥
+
+विश्वामित्रं महात्मानं परिवार्य समन्ततः ।
+
+अमृतवत्अमृततुल्यं हविःपञ्चयज्ञाद्यवशिष्टमन्नं हि तथा ऽयज्ञशिष्टामृतभुजो यान्ति ब्रह्म सनातनम्ऽ इति ॥ १।३५।८,९ ॥
+
+॥ १।३५।१०,११ ॥ अथ तत्र तदा रामो विश्वामित्रमधाब्रवीत् ॥ १० ॥
+
+भगवन् श्रोतुमिच्छामि गङ्गां त्रिपथगां नदीम् ।
+
+त्रैलोक्यं कथमाक्रम्य गता नदनदीपतिम् ॥ ११ ॥
+
+गङ्गां श्रोतुमिति । गङ्गाविषयकं किञ्चित् श्रोतव्यमिति यावत् । किं तदित्यतःत्रैलोक्येत्यादि । त्रैलोक्यमाक्रम्येति । स्वकस्स्रोतोभेदेनेति शेषः ॥ १।३५।१०,११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -477,6 +726,23 @@ Beholding that river of sanctifying waters, frequented by swans and Sarus cranes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And they took up their quarters on the banks of the river. And then having bathed and duly offered oblations of water to the gods and the manes of their ancestors, and performed Agnihotra (Sacrifice with burnt offering.) sacrifices, and partaken of clarified butter like to nectar, those high-souled and auspicious ones, with glad hearts, sat down surrounding Viśvāmitra.
+</details>
+
+<details><summary>Griffith</summary>
+
+And then prepared the hermit band 
+To halt upon that holy strand.
+
+They bathed as Scripture bids, and paid 
+Oblations due to God and shade.
+
+To Fire they burnt the offerings meet, 
+And sipped the oil, like Amrit sweet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -555,6 +821,47 @@ _____________
 
 In v. 10d, **Tilaka** reads _śubhā muditamānasāḥ_ (“radiant and joyful-minded”), whereas **Govindarāja** and **Śiromaṇi** (with Baroda CE) read _jāhnavītīre śucau_ (“on the pure bank of the Jāhnavī, at a clean spot separate from where they had dined,” _bhojanasthānād anyatra_, **Govindarāja**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वासपरिग्रहं संमार्जनादिनावासस्थानं चक्रुरित्यर्थः ।
+
+अमृतवदमृततुल्यं पञ्चयज्ञाद्यवशिष्टमन्नम् । यद्वामृतवत्तत्सदृशं गङ्गाजलं हविश्च प्रागुक्तं प्राश्येत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्या इति अर्द्धम् । आवासाय परिगृह्यत इत्यावासपरिग्रहः तं,  
+सम्मार्जनादिना वासस्थानं चक्रुरित्यर्थः
+
+तत इत्यादि श्लोकद्वयम् । यथान्यायं यथाशास्त्रम्,  
+अघमर्षणसूक्तादिजपपूर्वकमित्यर्थः । पितृदेवता इति ऋषीणामप्युपलक्षणम् ।  
+अग्निहोत्राणि अग्नौ होतव्यानि पञ्चमहायज्ञादीनि । अमृतवत् अमृततुल्यम् ।  
+हविः यज्ञशिष्टमन्नम् "यज्ञशिष्टामृतभुजो यान्ति ब्रह्म सनातनम्" इति  
+स्मृतेः । शुचौ दृष्टदोषरहिते भोजनस्थानादन्यत्र ॥ १।३५।१०,११ ॥
+
+अथेति । अथ उपवेशानन्तरम् । तत्र देशे । तदा तस्मिन्नेव काले । द्वितीयो  
+ऽथशब्दः प्रश्ने । "मङ्गलानन्तरारम्भप्रश्नकार्त्स्न्येष्वथो अथ" इत्यमरः ।  
+गङ्गां गङ्गावृत्तान्तम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अमृतवत् अमृततुल्यं पञ्चयज्ञाद्यवशिष्टमन्नम् । यद्वा अमृतवत् तत्सदृशं गङ्गाजलं हविश्च प्रागुक्तं प्राश्येत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्या इति । तदा जाह्नवीदर्शनसमये तस्या जाह्नव्यास्तीरे वासपरिग्रहं  
+वासस्य वासस्थानस्य परिग्रहं स्वीकारं मुदितमानसाः सर्वे चक्रुः ततः  
+वासस्थानस्वीकारानन्तरं यथान्यायं यथाशास्त्रं स्नात्वा पितृदेवताः  
+सन्तर्प्य च अग्निहोत्राणि हुत्वा च अमृतवद्धविः प्राश्य च महात्मानं  
+विश्वामित्रं समन्ततः परिवार्य शुचौ जाह्नवीतीरे विविशुः  
+स्वस्वस्वीकृतवासस्थाने प्रवेशं चक्रुः । सार्धश्लोकद्वयमेकान्वयि ।  
+परिवार्यसमन्ततः इत्यस्मादुत्तरत्र ऽविष्ठिताश्च यथान्यायं राघवौ च  
+यथार्हतःऽ इत्यर्धश्लोकः भट्टसम्मतः तत्र विष्ठिता इत्यस्य विशेषेण स्थिता  
+इत्यर्थः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -572,6 +879,11 @@ Seated around Viśvāmitra on the bank of the Jāhnavī, Rāma asks how the thre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the descendants of Raghu also sat down, occupying prominent places as befitted their rank. Then Rāma with a heart surcharged with cheerfulness spoke to Viśvāmitra, saying,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -626,6 +938,17 @@ Surrounding the high-souled Viśvāmitra on all sides (_viśvāmitraṃ mahātm�
 
 Seated around Viśvāmitra (_viṣṭhitāś ca yathānyāyaṃ rāghavau ca yathārhataḥ_, endorsed by **Tilaka** and cited by **Śiromaṇi** as _Bhaṭṭasaṃmata_), Rāma asks how the three-pathed Gaṅgā (_tripathagāṃ nadīm_) traversed the three worlds to reach the ocean, lord of westward _nada_s and eastward _nadī_s (_nadanadīpatim_). **Govindarāja** remarks that Rāma asks in order to propagate in the world the glory of Gaṅgā, who had sprung from his own divine foot as Viṣṇu (_svapādodbhavagaṅgāvaibhavaṃ loke pravartayitum_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विष्ठिता विशेषेण स्थिताः । यथार्हतः । यथावस्थानमर्हतस्तथा स्थितावित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समिति । अथ उपवेशानन्तरं स हृष्टमनारामो विश्वामित्रमब्रवीत् । तद्वचनमेवाह  
+भगवन् हे सकलसामर्थ्यविशिष्ट त्रिपथगां नदीं गङ्गां श्रोतुमिच्छामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -635,6 +958,32 @@ Seated around Viśvāmitra (_viṣṭhitāś ca yathānyāyaṃ rāghavau ca yat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O adorable one, I desire to hear how the Gaṅgā flowing in three directions and embracing the three worlds, falls into the lord of streams and rivers.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then pure and pleased they sate around 
+Saint Vis'vámitra on the ground.
+
+The holy men of lesser note, 
+In due degree, sate more remote,
+
+While Raghu's sons took nearer place 
+By virtue of their rank and race.
+
+Then Ráma said: 'O Saint, I yearn 
+The three-pathed Gangá's tale to learn.' [^gr1_1_36_p3_n1] [^gr1_1_36_p3_n2] [^gr1_1_36_p3_n3]
+
+[^gr1_1_36_p3_n1]: One of the names of the Ganges considered as the daughter of Jahnu. See Canto XLIV.
+
+[^gr1_1_36_p3_n2]: The Indian Crane.
+
+[^gr1_1_36_p3_n3]: Or, rather, geese.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -675,6 +1024,35 @@ Seated around Viśvāmitra (_viṣṭhitāś ca yathānyāyaṃ rāghavau ca yat
 
 “O Revered Lord, I wish to hear of the river Gaṅgā, who flows through the three paths (_bhagavañ śrotum icchāmi gaṅgāṃ tripathagāṃ nadīm_)—how, having traversed the three worlds, did she go to the ocean, lord of rivers and streams (_trailokyaṃ katham ākramya gatā nadanadīpatim_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गङ्गां श्रोतुम् । गङ्गाविषयकं किंचिच्छ्रोतुमित्यर्थः । श्रोतव्यं विषयमाह — त्रैलोक्यमित्यादि ।
+
+वृद्धिं त्रैलोक्यव्याप्तिरूपाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चोदित इति । वृद्धिं त्रैलोक्यमित्यनेनोक्ताम्, जन्म गङ्गां  
+श्रोतुमित्युक्तम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वृद्धिं त्रैलोक्यव्याप्तिरूपाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+श्रवणप्रकारमाह त्रैलोक्यमिति । त्रैलोक्यमाक्रम्य नदनदीपतिं समुद्रं कथं  
+केन प्रकारेण गता प्राप्ता
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वृद्धिः त्रैलोक्यव्याप्तिरूपिणी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -684,6 +1062,17 @@ Seated around Viśvāmitra (_viṣṭhitāś ca yathānyāyaṃ rāghavau ca yat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Influenced by Rāma’s speech, the mighty ascetic Viśvāmitra entered upon the history of the Gaṅgā’s origin and progress.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thus urged, the sage recounted both 
+The birth of Gangá and her growth:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -730,6 +1119,13 @@ Impelled by Rāma’s words (_codito rāmavākyena_), the great sage Viśvāmitr
 
 Answering both parts of Rāma’s inquiry in inverse order, Viśvāmitra undertakes to narrate Gaṅgā’s _vṛddhi_—her expansion across heaven, earth, and the netherworld (**Tilaka**: _trailokyavyāptirūpām_; **Śiromaṇi**: _jalarūpeṇa trilokapūraṇatvam_)—and her _janma_ (her birth from Himavān).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चोदित इति । रामवाक्येन चोदितः प्रेरितो महामुनिर्विश्वामित्रः गङ्गायाः  
+वृद्धिं जलरूपेण त्रिलोकपूरणत्वं जन्मप्रादुर्भावं च वक्तुमेव उपचक्रमे ।  
+एवो वार्तान्तरव्यवच्छेदकः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -739,6 +1135,20 @@ Answering both parts of Rāma’s inquiry in inverse order, Viśvāmitra underta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Rāma, that great mine of ore, Himavat is the foremost of mountains. To him were born two daughters, unparalleled on earth in loveliness.
+</details>
+
+<details><summary>Griffith</summary>
+
+'The mighty hill with metals stored, 
+Himálaya, is the mountains' lord,
+
+The father of a lovely pair 
+Of daughters fairest of the fair:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -790,6 +1200,36 @@ _________________
 
 Viśvāmitra begins with Himavān, lord of mountains and great mine of minerals (_dhātūnām ākaraḥ_: gold and red chalk in **Tilaka**, iron and copper in **Govindarāja**). His beloved consort, the slender-waisted daughter of Mount Meru (_meruduhitā_), is the mother of his two daughters: **Tilaka** (with _Bhaṭṭa_ and Baroda CE) reads _Menā manojñā vai_, whereas **Śiromaṇi** reads _Menakā nāma_ and **Govindarāja** reads _Manoramā nāma_.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धातूनां स्वर्णादीनाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शैलेन्द्र इति । धातूनाम् अयस्ताम्रादीनाम् अस्तीति शेषः । कन्याद्वयम्  
+आसीदिति शेषः
+
+कन्याद्वयस्य नामनी दर्शयति तस्यामिति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+धातूनां स्वर्णादीनाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्र पूर्वं प्रादुर्भावप्रकारमाह शैलेन्द्र इत्यादिभिः । हे राम  
+धातूनामाकरः महानतिविस्तीर्णः शैलेन्द्रः शैलाधिपतिः यो हिमवान्नाम तस्य  
+भुवि त्रिलोक्यां रूपेणाप्रतिममुपमारहितं कन्याद्वयमासीदिति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+धातूनांअयस्ताम्रादिधातूनाम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -799,6 +1239,20 @@ Viśvāmitra begins with Himavān, lord of mountains and great mine of minerals 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Rāma, their mother of dainty waist, the amiable daughter of Meru, named Menā, was the beloved wife of Himavat.
+</details>
+
+<details><summary>Griffith</summary>
+
+Their mother, offspring of the will 
+Of Meru, everlasting hill,
+
+Mená, Himálaya's darling, graced 
+With beauty of her dainty waist.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -839,6 +1293,26 @@ Viśvāmitra begins with Himavān, lord of mountains and great mine of minerals 
 
 “She who is the slender-waisted daughter of Mount Meru, O Rāma, is the mother of those two (_yā meruduhitā rāma tayor mātā sumadhyamā_)—lovely Menā by name, the beloved consort of Himavān (_nāmnā menā manojñā vai patnī himavataḥ priyā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+या मेरुदुहिता मेना नाम सा तयोः कन्ययोर्मातेत्यन्वयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+येति । हे राम या मेरुदुहिता मेरुकन्या सुमध्यमा शोभनकटिमती नाम्ना मेनका  
+मेनकानाम्नी हिमवतः प्रिया नाम प्रसिद्धा पत्नी सैव तयोः  
+हिमवत्कन्ययोर्माता । चशब्दः एवार्थे । ऽनाम्ना मेना
+
+मनोज्ञा वै पत्नी हिमवतः प्रियाऽ इति भट्टसम्मतः पाः । नाम्नेति तृतीया  
+"प्रकृत्यादिभ्यश्च" इति विहिता
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मेरोर्दुहिता मेरुदुहिता । तयोरिति । कन्ययोरित्यर्थः । मनोरमेति मेनाया नाम
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -856,6 +1330,17 @@ Born to Himavān and Menā as elder sister to Umā, Gaṅgā is sought by the go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+She of whom was born Gaṅgā the elder daughter of Himavat; and, O Rāghava, a second daughter was also born to him, named Umā.
+</details>
+
+<details><summary>Griffith</summary>
+
+Gangá was elder-born: then came 
+The fair one known by Umá's name.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -907,6 +1392,18 @@ _________________
 
 From Menā are born Himavān’s elder daughter Gaṅgā (also called Kuṭilā in the _Vāmanapurāṇa_, **Tilaka**) and his younger daughter Umā. Why did the gods petition Himavān for Gaṅgā (_devakāryacikīrṣayā_)? **Tilaka**, **Govindarāja**, and **Śiromaṇi** explain that the gods foresaw the need for a celestial stream capable of bearing the fiery seed of Śiva (_bhavavīryadhāraṇam_) to produce Skanda, commander of the divine armies, as well as providing sacred waters for their ablutions and worship. Calling her _tripathagāṃ nadīm_ here is proleptic (_vartamānāpadeśena_, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्यां मेनायां या ज्येष्ठा हिमवतः सुता कुटिलानाम । सेयं गङ्गाभवदित्यर्थः । तस्यैव हिमवतः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्यामिति । हे राघव तस्य प्रसिद्धस्य हिमवतः भार्यायां तस्यां  
+प्रसिद्धायां मेनायां ज्येष्ठा सुता इयं गङ्गा ऽभवत् हिमवत एव उमा नाम  
+द्वितीया कन्या ऽभूत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -916,6 +1413,11 @@ From Menā are born Himavān’s elder daughter Gaṅgā (also called Kuṭilā 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And it came to pass that once upon a time, the deities, with the view of accomplishing some work appertaining to them as divine beings, in a body besought that foremost of mountains for that river flowing in three worlds, Himavat in obedience to duty, conferred upon them his daughter flowing everywhere at will, and sanctifying all creatures.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -955,6 +1457,39 @@ From Menā are born Himavān’s elder daughter Gaṅgā (also called Kuṭilā 
 
 “Then all the gods, desiring to accomplish a divine purpose (_atha surāḥ sarve devakāryacikīrṣayā_), solicited the lord of mountains for his elder daughter Gaṅgā, the river that flows through the three paths (_jyeṣṭhāṃ śailendraṃ varayām āsur gaṅgāṃ tripathagāṃ nadīm_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवकार्यं वक्ष्यमाणं भववीर्यधारणम् । त्रिपथगां स्वर्गभूपातालमार्गगाम् । इदं वर्तमानापदेशेन वरणं चास्याः शिवभार्यात्वाय ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेति । देवतार्थचिकीर्षया देवतार्थसम्पादनेच्छया, प्रयोजनं च स्नानपानादि  
+वक्ष्यमाणसेनापति जननं वा परदेवतार्चनार्थं वा, अत एव स्वपदेनानुक्तिः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथेति । देवतार्थचिकीर्षया देवतार्थश्च कुमारजननादिः । त्रिपथगां स्वर्गभूपातालमार्गगाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथ गङ्गाप्रादुर्भावानन्तरं देवतार्थचिकीर्षया देवतानामर्थं  
+स्नानशिवतेजोधारणादि प्रयोजनं तस्य चिकीर्षया सम्पादनेच्छया सर्वे सुराः  
+त्रिपथगां नदीं गङ्गां शैलेन्द्रं हिमवन्तं वरयामासुः ययाचे "अकथितं च" इति  
+शैलेन्द्रस्य कर्मत्वम् । ऽदेवकार्यचिकीर्षयाऽ इति भट्टसम्मतः पाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ ज्येष्ठां सुरास्सर्वे देवतार्थचिकीर्षया ।
+
+शैलेन्द्रं वरयामासुः गङ्गां त्रिपथगां नदीम् ॥ १६ ॥
+
+देवतार्थचिकीर्षयादेवतानां प्रयोजनसम्पादनेच्छया । देवताप्रयोजनं च स्वर्लोकस्नानपानादिः, वक्ष्यमाणभगवद्वीर्यधारणं च । त्रयश्च ते पन्थानः, ऽऋक्पूःऽ इत्यकारस्समासान्तः, त्रिपथात् गच्छतीति तथा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -964,6 +1499,11 @@ From Menā are born Himavān’s elder daughter Gaṅgā (also called Kuṭilā 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereat in the interests of the three worlds, accepting her, those having the welfare of the three worlds, at heart, went away with Gaṅgā, considering themselves as having attained their desire.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1011,6 +1551,39 @@ From Menā are born Himavān’s elder daughter Gaṅgā (also called Kuṭilā 
 
 Honouring the code of a supplicant’s request (_dharmeṇa_), Himavān bestows Gaṅgā, who moves at will along the cosmic wind-paths and cloud-currents of the sky (_svacchandapathagām_: _pravahādivāyumārgagamanaśīlām_, **Tilaka**; _meghajalavaddhārāgativiśeṣeṇākāśe ’pi gatiḥ_, **Govindarāja**). **Tilaka** cites the _Vāmanapurāṇa_, _Kāmikāgama_, and _Śaṅkarasaṃhitā_ to harmonize how Himavān’s maiden daughter became liquid water in the upper vault of the cosmic egg, washed Viṣṇu’s Trivikrama foot into Brahmā’s _kamaṇḍalu_, and was later released to Bhagīratha.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धर्मेण कन्यादानधर्मेण । स्वच्छन्दपथगामित्यापि
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ददाविति । धर्मेण याचका न प्रत्याख्येया इति धर्मेण । जलप्रवाहरूपाया  
+नद्याः कथमाकाशे गमनम् ? तत्राह स्वच्छन्दपथगामिति । स्वच्छन्दः स्वेच्छा  
+तदायत्तः पन्थाः स्वच्छन्दपथः "ऋक्पूरब्धूः " इत्यादिना अप्रत्ययः  
+समासान्तः । तं गच्छतीति तथा मेघजलवद्द्वार(?)गतिविशेषेणाकाशे ऽपि गतिः  
+सम्भवतीति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ददाविति । धर्मेण स्वसुकृतेन । तनयां तनयात्वं गताम् । स्वच्छन्देन स्वेच्छया कृतः पन्थाः स्वच्छन्दपथः तेन गच्छन्तीम्, अनर्गलामिति यावत्
+
+त्रैलोक्यहितकारिणः, देवा इति शेषः । गच्छन् अगच्छन्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ददाविति । हिमवान् लोकपावनीं लोकपावनकर्त्रीं स्वच्छन्दपथगां  
+स्वेच्छाविषयीभूतपथगमनकर्त्रीं गङ्गां तनयां त्रैलोक्यहितकाम्यया धर्मेण  
+ददौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+धर्मेणधर्ममार्गेण ददौ । ननु देवप्रयोजनाय कथं स्वर्गमनम् न हि जलमाकाशे तिष्ठतीत्यत्रोक्तम्स्वच्छन्दपथगामिति । स्वच्छन्दःस्वेच्छा, तदायत्तः पन्थाः, प्राग्वदकारः, तेन गच्छतीति तथा । ऽडो ऽन्यत्रा ऽपिऽ इति डः । अभ्रजलवत् परिवहादिमहावाय्वैकाधारा भवतीति स्वच्छन्दगतिता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1020,6 +1593,27 @@ Honouring the code of a supplicant’s request (_dharmeṇa_), Himavān bestows 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then all the Gods of heaven, in need 
+Of Gangá's help their vows to speed,
+
+To great Himálaya came and prayed 
+The mountain King to yield the maid.
+
+He, not regardless of the weal 
+Of the three worlds, with holy zeal
+
+His daughter to the Immortals gave, 
+Gangá whose waters cleanse and save,
+
+Who roams at pleasure, fair and free, 
+Purging all sinners, to the sea.
+
+The three-pathed Gangá thus obtained, 
+The Gods their heavenly homes regained.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1061,6 +1655,20 @@ Honouring the code of a supplicant’s request (_dharmeṇa_), Himavān bestows 
 
 “Having received Gaṅgā for the sake of the three worlds, those gods, intent upon the welfare of the three worlds (_pratigṛhya trilokārthaṃ trilokahitakāṅkṣiṇaḥ_), took her and departed with their inmost hearts fulfilled (_gaṅgām ādāya te ’gacchan kṛtārthenāntarātmanā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रतिगृह्येति । त्रिलोकहितकारिणः, देवा इति शेषः । प्रतिगृह्य स्वीकृत्य ।  
+आदाय स्वेष्वन्तर्भाव्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रतीति । त्रैलोक्यहितकारिणः ते देवाः गङ्गां त्रिलोकार्थं  
+त्रिलोकीप्रयोजनसाधनसमर्थां प्रतिगृह्य आदाय स्वीकृत्य कृतार्थेन  
+अन्तरात्मना मनसा अगच्छन् । त्रिलोकार्थमिति सामान्ये नपुंसकं त्रिलोकार्थं  
+प्रतिगृह्य उद्दिश्येत्यर्थो वा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1070,6 +1678,17 @@ Honouring the code of a supplicant’s request (_dharmeṇa_), Himavān bestows 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The other daughter of the mountain, O descendant of Raghu, adopting a stem vow, began to carry on austerities, having asceticism for her wealth.
+</details>
+
+<details><summary>Griffith</summary>
+
+Long time the sister Umá passed 
+In vows austere and rigid fast,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1124,6 +1743,30 @@ Honouring the code of a supplicant’s request (_dharmeṇa_), Himavān bestows 
 
 Meanwhile, the younger maiden (_kanyā_: _avṛtapatikā_, **Tilaka**) Umā undertakes fierce austerity—renouncing even fallen leaves (_parṇabhojanasyāpi tyāgasaṃkalparūpam_, hence _Aparṇā_)—and meditates exclusively on Śiva (**Tilaka**, **Śiromaṇi**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रशस्तः स्तुतः । ऽअस्तंगत इवांशुमान्ऽ इति पाठः ।  
+२२ ॥ सेवते सेवते स्म ।  
+२३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे चतुस्त्रिंशः सर्गः ।  
+३४ ॥ रात्रिशेषमुपास्य निद्रयातिवाह्य ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रसङ्गात् हिमवत्कनिष्ठकन्यावृत्तमाह येति । हे रघुनन्दन अन्या कनिष्ठा या  
+शैलदुहिता कन्या अस्वीकृतपतिः आसीत् सा सुव्रतमच्युतसङ्कल्पमुग्रं शिवमेव  
+आस्थाय स्वपतित्वेन निश्चित्य तपोधना सती तपस्तेपे । चशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+या चान्या शैलदुहिता कन्या ऽ ऽसीद्रघुनन्दन
+
+उग्रं सा व्रतमास्थाय तपस्तेपे तपोधना ॥ १९ ॥
+
+अथ द्वितीयां कन्यां कस्मै ददाविति प्रसङ्गात् तस्य प्रतिपादनं--या चेत्यादि ॥ १।३५।१८,१९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1141,6 +1784,24 @@ Himavān bestows Umā upon the peerless Rudra; Viśvāmitra concludes his accoun
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And that best of mountains bestowed upon Rudra of unequalled form his daughter Umā, furnished with fiery asceticism and worshipped of the worlds.
+</details>
+
+<details><summary>Griffith</summary>
+
+And the king gave the devotee 
+Immortal Rudra's bride to be,
+
+Matching with that unequalled Lord 
+His Umá through the worlds adored.
+
+So now a glorious station fills [^gr1_1_36_p4_n1]
+
+[^gr1_1_36_p4_n1]: A name of the God S'iva.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1189,6 +1850,13 @@ Himavān bestows Umā upon the peerless Rudra; Viśvāmitra concludes his accoun
 
 Bestowed by the lord of mountains upon the peerless Rudra (_rudrāyāpratirūpāya_—glossed by **Śiromaṇi** as matchless in form, _sādṛśyānuyogitvānākrāntāya_, and by **Govindarāja** as well-suited and pleased by her penance, _anukūlāya ... prasannāya_), Umā becomes the consort of Śiva. Thus both daughters of Himavān—Gaṅgā, foremost of rivers, and Goddess Umā—are venerated by all the worlds (_lokanamaskṛte_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उग्रेणेति । शैलवरः शैलश्रेष्ठः हिमवान् उग्रेण अत्युत्कटेन तपसा युक्तां  
+लोकनमस्कृतामुमां सुतामप्रतिरूपाय सादृश्यानुयोगित्वानाक्रान्ताय उग्राय  
+शिवाय ददौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1198,6 +1866,19 @@ Bestowed by the lord of mountains upon the peerless Rudra (_rudrāyāpratirūpā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And these, O Rāghava, are the daughters of that king of mountains, worshipped of all, viz, Gaṅgā, the foremost of streams, and the divine Umā.
+</details>
+
+<details><summary>Griffith</summary>
+
+Each daughter of the King of Hills: 
+One honoured as the noblest stream,
+
+One mid the Goddesses supreme. Thus Gangá, King Himálaya's child,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1236,6 +1917,34 @@ Bestowed by the lord of mountains upon the peerless Rudra (_rudrāyāpratirūpā
 
 “These are those two daughters of the king of mountains, venerated by the worlds (_ete te śailarājasya sute lokanamaskṛte_)—Gaṅgā, the foremost of rivers, and the goddess Umā (_gaṅgā ca saritāṃ śreṣṭhā umādevī ca_), O Rāghava!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपसंहरन्नाह एते इत्यादिभिः । हे राघव सरितां श्रेष्ठा गङ्गा देवी उमा च  
+एते ते प्रसिद्धे एव शैलराजस्य सुते लोकनमस्कृते स्तः इति शेषः ।  
+चकारान्तरमेवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एते ते शैलराजस्य सुते लोकनमस्कृते ।
+
+गङ्गा च सरितां श्रेष्ठा उमा देवी च राघव ॥ २१ ॥
+
+एतत्ते सर्वमाख्यातं यथा त्रिपथगा नदी ।
+
+खं गता प्रथमं तात गतिं गतिमतां वरा ॥ २२ ॥
+
+सैषा सुरनदी रम्या शैलेन्द्रस्य सुता तदा ।
+
+सुरलोकं समारूढा विपापा जलवाहिनी ॥ २३ ॥
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे पञ्चत्रिंशः सर्गः
+
+--
+
+एतत्त इति । गङ्गोमयोरुत्पत्यादिकमित्यर्थः । यथा त्रिपथगामिनीभवति गङ्गा, तथा प्रतिपादयामीति शेषः । तदेव क्रियते--खमित्यादि । तावच्छब्दो वाक्यालङ्कारे । प्रथमं तावत् खंस्वात्मिकां गतिं गता पश्चात् सुरलोकं च समारूढा अभवत् । अंगार (२३ १२)मानः सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1247,6 +1956,19 @@ Bestowed by the lord of mountains upon the peerless Rudra (_rudrāyāpratirūpā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Now, O best of those endowed with motion, have I related to you how that sin-destroying one flowing with her waters in three diverse directions, first, O child, went to the firmament and then ascended the celestial regions.
+</details>
+
+<details><summary>Griffith</summary>
+
+The heavenly river, undefiled, 
+Rose bearing with her to the sky
+
+Her waves that bless and purify.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1348,6 +2070,49 @@ _____________
 **35.24 (suralokaṃ samārūḍhā vipāpā jalavāhinī)**
 
 Flowing as a sacred stream (_jalavāhinī_), the enchanting daughter of the mountain-king ascended to the heaven of the gods (_suralokaṃ samārūḍhā_) as the sinless and sin-destroying celestial river (_vipāpā_: _sakalapāpahantrī_, **Tilaka**; _sakalalokapāpavigamakartrī_, **Śiromaṇi**).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये बालकाण्डे पञ्चत्रिंशः सर्गः ।  
+३५ ॥ षट्त्रिंशः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं गङ्गोत्पत्तिप्रकारं प्रथमप्रश्नोत्तरमुक्त्वा द्वितीयप्रश्नोत्तरं  
+त्रिपथगामित्वमुच्यत इत्याह एतदिति । प्रथमं तावत् खं खात्मिकां गतिं गता ।  
+गतिमतां सुन्दरगतिमताम्
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने पञ्चत्रिंशः सर्गः ॥ ३५ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एतदित्यादि । त्रिपथगा नदी येन प्रकारेण खं गतिं गता, आकाशमार्गं गतेत्यर्थः
+
+सेति । विपापा विधूतलोककल्मषा, किमु वक्तव्यं स्वयमिति
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां पञ्चत्रिंशः सर्गः ॥ ३५ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतदिति । हे राम वर हे सर्वश्रेष्ठ त्रिपथगा गङ्गा नदी गतिमतां गतिं  
+खमाकाशं प्रथमं गता एतत्सर्वं ते तुभ्यमाख्यातं कथितम्
+
+सैवेति । सुरनदी रम्या अतिरमणीया सा प्रसिद्धा एषा शैलेन्द्रस्य सुता यदा  
+सुरलोकं समारूढा प्राप्ता तदा जलवाहिनी सती विपापा  
+स्नानादिकर्तृसकललोकपापविगतकर्त्री आसीदिति शेषः
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ बालकाण्डे पञ्चत्रिंशः  
+सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे पञ्चत्रिंशः सर्गः
 </details>
 </details>
 

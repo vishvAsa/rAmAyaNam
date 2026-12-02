@@ -50,6 +50,16 @@ Terrorizing mortals across the earth, Rāvaṇa encounters the celestial sage N�
 
 Then, terrorizing mortals upon the earth (_vitrāsayan martyān pṛthivyām_), that sovereign of the rākṣasas (_rākṣasādhipaḥ_) encountered the bull among sages, Nārada (_nāradaṃ munipuṅgavam_), stationed amid a cloud there (_ghane tasmin_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१९ ॥ आससाद घने तस्मिन्निति । तस्मिन्काले घने घनपृष्ठे स्थितं मुनिश्रेष्ठं नारदमाससाद ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आससाद घने तस्मिन्निति । तस्मिन्काले घने घनपृष्ठे स्थितं नारदमित्यर्थः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -80,6 +90,11 @@ Then, terrorizing mortals upon the earth (_vitrāsayan martyān pṛthivyām_), 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having offered reverent salutation to him (_tasyābhivādanaṃ kṛtvā_), the ten-necked night-roamer (_daśagrīvo niśācaraḥ_) inquired after his welfare (_kuśalaṃ pṛṣṭvā_) and asked the reason for his coming (_hetum āgamanasya ca_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हेतुमागमनस्य चेत्यत्रापि पृष्ट्वेत्यन्वयः ॥ २-३ ॥
 </details>
 </details>
 
@@ -143,6 +158,11 @@ Then Nārada of mighty radiance (_nāradas tu mahātejāḥ_), the celestial see
 
 “Stay a moment, O gentle lord of the rākṣasas (_rākṣasādhipate saumya tiṣṭha_), son of Viśravas (_viśravasaḥ suta_)! I am delighted by your exalted exploits, worthy of your noble birth (_abhijanopeta-vikramair ūrjitais tava_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तिष्ठ । मद्वचः श्रोतुमिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -174,6 +194,16 @@ Then Nārada of mighty radiance (_nāradas tu mahātejāḥ_), the celestial see
 
 “Greatly indeed have I been gratified (_bhṛśaṃ hi paritoṣitaḥ_) by Viṣṇu’s slaughters of Daityas (_viṣṇunā daitya-ghātaiś ca_), and likewise by the fierce conflicts (_samam vimardaiś ca_) waged by you in assailing Gandharvas and serpents (_gandharvoraga-dharṣaṇaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विष्णुना दैत्यघातादिभिरहं तोषितः । त्वया समं गन्धर्वोरगधर्षणैर्विमर्दैर्भाविभिः परितोषितो भविष्यामीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तिष्ठेति । मद्वचनं श्रोतुमिति शेषः । विष्णुदैत्यघातादिर्दृष्टान्तार्थः ॥ ४-५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -204,6 +234,16 @@ Then Nārada of mighty radiance (_nāradas tu mahātejāḥ_), the celestial see
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “I shall speak to you a brief matter well worth hearing (_kiṃcid vakṣyāmi tāvat te śrotavyam_), if you will listen (_śroṣyase yadi_)—and having heard it, you should act upon it immediately (_śrutvā cānantaraṃ kāryam_), O foremost of rākṣasas! Therefore, O dear one, fix your mind attentively upon my words as I speak (_samādhiṃ śravaṇe kuru_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समाधिं चित्तैकाग्र्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समाधिं ऐकाग्र्यम् ॥ ६ ॥
 </details>
 </details>
 
@@ -243,6 +283,16 @@ Nārada urges Rāvaṇa to cease slaughtering mortals—beings already doomed by
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Why is this mortal world being slain (_kim ayaṃ vadhyate_), O dear one, by you who are invulnerable to the gods (_tvayā ’vadhyena daivataiḥ_)? For this world is already slain (_hata eva hy ayaṃ lokaḥ_), inasmuch as it has fallen under the sway of Death (_yadā mṛtyu-vaśaṃ gataḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अयं लोको मर्त्यलोकः । दैवतैरवध्येनेत्यनेन मर्त्येभ्यो भयराहित्यमुक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अयं लोकः । त्वया अवध्येनेति च्छेदः ॥ ७-९ ॥
 </details>
 </details>
 
@@ -306,6 +356,11 @@ Nārada urges Rāvaṇa to cease slaughtering mortals—beings already doomed by
 
 “Forever bewildered regarding its true welfare (_nityaṃ śreyasi sammūḍham_), encompassed by great calamities (_mahadbhir vyasanair vṛtam_), and beset by hundreds of ills of old age and disease (_jarā-vyādhi-śatair yutam_)—who would slay such a world as this (_hanyāt kas tādṛśaṃ lokam_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्रेयसि संमूढं श्रेयआचरणे बुद्धिहीनम् । व्यसनान्येव जरेत्यादिना स्पष्टीकृतानि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -336,6 +391,16 @@ Nārada urges Rāvaṇa to cease slaughtering mortals—beings already doomed by
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Afflicted incessantly everywhere by manifold encounters with misfortune (_tais tair aniṣṭopagamair ajasraṃ yatra kutra_)—what intelligent warrior (_kaḥ matimān_) would take delight in waging war against the world of men (_mānuṣe loke yuddhena praṇayī bhavet_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नानाविधैरनिष्टोपगमैरनिष्टसंबन्धैर्यत्रकुत्र यत्रकुत्रापि पीडिते मानुषे लोके को मतिमांस्तस्य युद्धेन वधे प्रणयी भवेत्, न कोऽपि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+युद्धेनेति । मतिमान् कदा तस्मिन्मर्त्यलोके युद्धेन वधप्रणयी भवेत् न कोपीत्यर्थः ॥ १० ॥
 </details>
 </details>
 
@@ -371,6 +436,16 @@ _________________
 
 “Do not destroy (_tvaṃ kṣapayasva mā_) a world already wasting away (_kṣīyamāṇam_), smitten by destiny (_daiva-hatam_) through hunger, thirst, old age, and the like, and bewildered by dejection and sorrow (_viṣāda-śoka-sammūḍham_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं च मृतमारणवद्युद्धेन तेषां वधो व्यर्थ इत्याह--क्षीयमाणमिति । विषादो व्याध्यादिजं दुःखम् । शोको बन्धुवियोगादिजं दुःखम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किं च मृतमारणवद्युद्धेन तेषां वधो व्यर्थ इत्याह -क्षीयमाणमिति ॥ ११-१२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -401,6 +476,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Just behold, O mighty-armed lord of rākṣasas (_rākṣaseśvara_), this deluded human world (_mānuṣaṃ mūḍham_)—entangled in such manifold pursuits (_vicitrārtham_), whose destiny cannot be known (_yasya na jñāyate gatiḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यस्य मनुष्यलोकस्य गतिर्दुःखादिभोगकालो न ज्ञायते । तेन लोकेनेति शेषः । एवं ज्ञानराहित्येन मूढमपि विचित्रार्थं नानाविधक्षुद्रपुरुषार्थसक्तं मानुषं लोकं पश्य ।
 </details>
 </details>
 
@@ -441,6 +521,16 @@ Contrasting mortal revelry with tear-drenched grief and familial delusion, Nāra
 
 “In one place instrumental music, dance, and the like are enjoyed by joyous folk (_vāditra-nṛtyādi sevyate muditair janaiḥ_), while in another, afflicted people weep aloud (_rudyate cāparair ārtaiḥ_), their eyes and faces drenched with streams of tears (_dhārāśru-nayanānanaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह--क्वचिदिति । धाराश्रुनयनोपेतमाननं येषां तैः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धाराश्रुनयनाननैः धाराभूताश्रुनयनयुक्तमुखैः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -472,6 +562,16 @@ Contrasting mortal revelry with tear-drenched grief and familial delusion, Nāra
 
 “Deluded by affection for mother, father, and sons (_mātā-pitṛ-suta-snehaiḥ_) and by the delights of wife and kinsmen (_bhāryā-bandhu-manoramaiḥ_), these fallen folk (_jano dhvastaḥ_) do not recognize their own suffering (_kleśaṃ svaṃ nāvabudhyate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मात्रादिस्नेहैर्भार्यादिमनोरमैः । भार्यादिविषयकमनोरथैरित्यर्थः । मोहितः, अतएव ध्वस्तोऽधः पतितः । स्वं क्लेशं पारलौकिकम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भार्याबन्धुमनोरमैः भार्याबन्धुषु मनोरमो मनोरमणं प्रीतिर्येषां तैः । क्लेशं पारलौकिकदुःखम् ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -502,6 +602,16 @@ Contrasting mortal revelry with tear-drenched grief and familial delusion, Nāra
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Enough of tormenting this world (_alam enaṃ parikliśya lokam_) already cast down by delusion (_moha-nirākṛtam_)! Assuredly, O gentle one, the mortal world is already vanquished by you (_jita eva tvayā ... martya-lokaḥ_)—there is no doubt!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवंप्रकारेण मोहेनाज्ञानेन निराकृतं प्रच्यावितार्थम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मोहनिराकृतः अज्ञानेन प्रच्यावितार्थः ॥ १५-१७ ॥
 </details>
 </details>
 
@@ -598,6 +708,18 @@ Contrasting mortal revelry with tear-drenched grief and familial delusion, Nāra
 
 “O great sage, who delight in the realms of gods and Gandharvas (_deva-gandharva-vihāra_) and are fond of battle (_samara-priya_), I am fully prepared to depart (_ahaṃ samudyato gantum_) for the conquest of Rasātala (_vijayārthaṃ rasātalam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवगन्धर्वविहार तल्लोकक्रीडापर, समरप्रिय समरदर्शनप्रिय ।
+
+ततो रसातलजयानन्तरम् । रसस्यामृतरूपरसस्यालयं समुद्रं मथिष्यामि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+देवगन्धर्वविहार देवगन्धर्वैर्गानपरैर्विहारपर । समरप्रिय समरदर्शनप्रिय ॥ १८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -639,6 +761,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Then, having conquered the three worlds (_loka-trayaṃ jitvā_) and brought both Nāgas and gods under my sway (_sthāpya nāgān surān vaśe_), I shall churn the ocean, the abode of nectar-essence (_samudram amṛtārthaṃ ca mathiṣyāmi rasālayam_), for the sake of immortality.”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रसालयं अमृतरसालयम् ॥ १९ ॥
 </details>
 </details>
 
@@ -787,6 +914,20 @@ _____________
 
 The sarga closes with an engaging cliffhanger. Reading कृत्वायम्, **Rāma Varmā** and **Govindarāja** articulate Nārada’s riddle: since Time itself is the sole instrument of all accomplishment (काल एव सर्वसाधनम्), what other means beyond Time (कालातिरिक्तमपरं किं विधानम्) can Rāvaṇa contrive to achieve victory over Time? Reading कृत्वैवम्, **Śivasahāya** asks what Rāvaṇa will attempt next after engaging Yama in battle. Stirred by keen curiosity (कौतूहलसमुत्पन्नः), Nārada resolves to fly to Yamasādana himself to behold their collision (विमर्दं सङ्गरम्), launching Sarga 21.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इदानीं रसातलं जिगमिषुणा त्वयान्येन मार्गेण रसातलमार्गव्यतिरिक्तमार्गेण क्व खलु गम्यते ।
+
+कस्य देशस्य तर्ह्ययं मार्गोऽत आह--अयं खल्विति । सुदुर्गम्यः सुदुर्गमः । यदार्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इदानीं रसातलजिगमिषुणा त्वया अन्येन मार्गेण रसातलमार्गव्यतिरिक्तमार्गेण क्व गम्यते ॥ २० ॥
+
+कस्य तर्ह्ययंमार्ग इत्यपेक्षायामाह-अयं खल्वित्यादि । सुदुर्गम्यः सुदुर्गमः । यदार्षः ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -812,6 +953,16 @@ The sarga closes with an engaging cliffhanger. Reading कृत्वायम�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then that Ten-Headed one, bursting into laughter bright as an autumn cloud (_śārada-meghābhaṃ hāsaṃ muktvā_), exclaimed, “It is done!” (_uvāca kṛtam ity eva_), and spoke these further words:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गमनस्य हेतुमब्रवीत् । पप्रच्छेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हासंमुक्त्वेति । कृत्वेति यावत् । शारदमेघाभं नारदंप्रति कृतमित्येवावोचत् । तन्मार्गेणैव गमनं तज्जयश्च मम सिद्ध एवेत्युवाचेत्यर्थः ॥ २२ ॥
 </details>
 </details>
 
@@ -890,6 +1041,11 @@ Declaring his wrathful vow to subdue all four world-guardians and unite Death’
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For in my wrath, O venerable lord (_bhagavan krodhāt_), eager for war (_raṇārthinā_), I have already made a solemn vow (_mayā hi ... pratijñātam_): ‘I shall vanquish all four guardians of the worlds (_avajeṣyāmi caturo lokapālān_),’ O lord!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्मादिति ॥ यस्मान्मार्ग उपदिष्टः यतश्च मया चतुर्दिक्पालजयः प्रतिज्ञातस्तस्मादित्यर्थः ॥ २३-२८ ॥
 </details>
 </details>
 
@@ -1063,6 +1219,11 @@ Marvelling at Yama—witness of every deed like a second Fire, ordainer of good 
 
 **30:** “Before whom the three worlds constantly flee, stricken with dread (_nityaṃ trayo lokā vidravanti bhayārditāḥ_)—how indeed will this lord of rākṣasas march against him of his own accord (_taṃ kathaṃ rākṣasendro ’sau svayam eva gamiṣyati_)?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वदत्तं स्वकृतं च । स्वदत्तस्वकृतशब्देन कायक्लेशरूपं तपः महात्मनः अनुग्रहादिति शेषः ॥ २९-३० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1097,6 +1258,13 @@ Marvelling at Yama—witness of every deed like a second Fire, ordainer of good 
 **31:** “He who is both the ordainer and the dispenser (_yo vidhātā ca dhātā ca_) of good deeds and evil deeds alike (_sukṛtaṃ duṣkṛtaṃ tathā_), and by whom the three worlds have been conquered (_trailokyaṃ vijitaṃ yena_)—how shall Rāvaṇa conquer him (_taṃ kathaṃ vijayiṣyate_)?
 
 **32:** “Yet what other stratagem shall this one contrive (_aparaṃ kintu kṛtvāyaṃ vidhānaṃ saṃvidhāsyati_)? Filled with curiosity (_kautūhala-samutpannaḥ_), I shall go to the abode of Yama (_yāsyāmi yama-sādanam_) to witness with my own eyes the clash between these two, Yama and the rākṣasa (_vimardaṃ draṣṭum anayor yama-rākṣasayoḥ svayam_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धाता विधाता सामान्यतो विशेषतश्च कर्ता ॥ ३१ ॥
+
+अपरमिति । काल एव सर्वसाधनं । अयं तु कालातिरिक्तमपरं किं विधानं साधनसंपादनं कृत्वा कालजयं संविधास्यतीत्येवं कौतूहलसमुत्पन्नोहं यमस्य सदनं द्रष्टुं यास्यामि ॥ ३२ ॥
 </details>
 </details>
 

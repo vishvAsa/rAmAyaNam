@@ -42,6 +42,44 @@ At Daśaratha’s request, Sumantra relates how Romapāda’s Purohita and minis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Thus asked by the king, Sumantra said these words—I will relate to you how the counsellors brought Ṛṣyaśṛṅga. Do you listen with your counsellors!
+</details>
+
+<details><summary>Griffith</summary>
+
+But splendid, just, and great of mind, 
+The childless king for offspring pined.
+
+No son had he his name to grace, 
+Transmitter of his royal race.
+
+Long had his anxious bosom wrought, 
+And as he pondered rose the thought:
+
+'A votive steed 'twere good to slay, 
+So might a son the gift repay.'
+
+Before his lords his plan he laid, 
+And bade them with their wisdom aid:
+
+Then with these words Sumantra, best 
+Of royal counsellors, addressed:
+
+'Hither, Vas'ishtha at their head, 
+Let all my priestly guides be led.'
+
+To him Sumantra made reply: 
+'Hear, Sire, a tale of days gone by.
+
+To many a sage in time of old, 
+Sanatkumár, the saint, foretold
+
+How from thine ancient line, O King, 
+A son, when years came round, should spring.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सुमन्त्रश्चोदितो राज्ञा प्रोवाचेदं वचस्तदा ।  
@@ -130,6 +168,19 @@ _____________
 
 $26
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सुमन्त्रश्चोदित इति । मे मत्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुमन्त्र इति । राज्ञा चोदितः प्रेरितः सुमन्त्रः तदा तस्मिन्काले इदं वचः  
+प्रोवाच । वचनप्रकारमाह यथा येन प्रकारेण ऋष्यशृङ्गः मन्त्रिभिः  
+रोमपादसचिवादिभिः आनीतः रोमपादपुरं प्रापितस्तं प्रकारं सः  
+विशेषप्रश्नकर्ता त्वं मे मत्तः शृणु हेति हर्षे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -139,6 +190,13 @@ $26
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The priest together with the counsellors spoke to Romapāda, saying,
+
+“The means that we have hit upon can never fail of effect.’
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -213,6 +271,25 @@ _____________
 
 $2a
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रोमेति । सहामात्यः पुरोहितस्तमुवाच । निरपायोऽव्यभिचारिफलः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रोमेति । सहामात्यः अमात्यसहितः पुरोहितः रोमपादम् इदं वचः उवाच ।  
+तद्वचनमेवाह निरपायः अवश्यंभाविफलविशिष्टः अयमुपायः अस्माभिः  
+अभिचिन्तितविचारितः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ पुरोहिताशक्यानयनः कथं गणिकाभिरानीत इति असम्भावनया तदानयनप्रकारे चोदिते यथाश्रुततत्त्वकथनेन तं सम्भावयति सुमन्त्रः--सुमन्त्र इत्यादि । चोदित इति । विस्तरेणानयनप्रकारकथनायेति शेषः । मन्त्रिभिस्सह संमन्त्र्य रोमपादेन यथर्श्यशृङ्गस्त्वानीतः, तं प्रकारं मे मम सकाशात् शृण्विति योजनार्थः
+
+रोमेत्यादि । सहामात्यः पुरोहितो रोमपादमिदमुवाच । किमुवाचेत्यतः--उपाय इत्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -222,6 +299,43 @@ $2a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Ṛṣyaśṛṅga has been brought up in woods; and is engaged in austerities and the study of the Vedas. He is ignorant of the pleasure that ensues from contact with women.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Here dwells,' 'twas thus the seer began, 
+'Of Kas'yap's race, a holy man,
+
+Vibhándak named: to him shall spring 
+A son, the famous Rishyas'ring.
+
+Bred with the deer that round him roam, 
+The wood shall be that hermit's home. [^gr1_1_8_p1_n1]
+
+[^gr1_1_8_p1_n1]: Kas'yap was a grandson of the God Brahmá. He is supposed to have given his name to Kashmír = Kas'yapa-míra, Kas'yap's Lake.
+
+To him no mortal shall be known 
+Except his holy sire alone.
+
+Still by those laws shall he abide 
+Which lives of youthful Bráhmans guide,
+
+Obedient to the strictest rule 
+That forms the young ascetic's school:
+
+And all the wondering world shall hear 
+Of his stern life and penance drear;
+
+His care to nurse the holy fire 
+And do the bidding of his sire.
+
+Then, seated on the Angas' throne, 
+Shall Lomapád to fame be known.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -259,6 +373,38 @@ and he is not aware of women, or of worldly-matters or of even worldly-pleasures
 
 `&quot;Ṛśyaśṛṅga is a forest-dweller, absorbed in austerity and Vedic study, and is wholly unacquainted with women, with objects of sense-pleasure, and with sensual delight.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नारीणां नारीसंबन्धिविषयाणां शब्दादीनां तत्संबन्धिसुखस्य चेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ऋश्यशृङ्ग इति । तपःस्वाध्यायने तपःस्वाध्याययोः । "सर्वो द्वन्द्वो  
+विभाषयैकवद्भवति" इत्येकवद्भावः । "अन्येषामपि दृश्यते" इति दीर्घः । तेन  
+पुराणेतिहासादिमुखेनापि न स्त्रीस्वरूपं जानातीति भावः । नारीणामनभिज्ञ इति  
+कर्मणि षष्ठी । विषयाणां शब्दस्पर्शरूपरसगन्धानां सम्बन्धिनः सुखस्य  
+चानभिज्ञश्च भवति
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ऋश्यशृङ्ग इति । विषयाणां शब्दादीनां सुखस्य विषयसुखस्य च
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आनयनोपायमाह ऋष्येति । यः तपःस्वाध्यायतत्परः तपःस्वाध्याययोः निरतः वनचरः  
+वनमात्रवासी स ऋष्यशृङ्गः नारीणां स्त्रीणां  
+विषयाणामिन्द्रियग्राह्यरूपरसादीनां च सुखस्य  
+इन्द्रियविषयसंयोगजन्यानन्द(न्दि)तमस्य च अनभिज्ञः अनभिज्ञातास्ति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ऋश्येत्यादि । नारीणां विषयाणामिति व्यधिकरणे सम्बन्धमात्रे षष्ठ्यौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -268,6 +414,19 @@ and he is not aware of women, or of worldly-matters or of even worldly-pleasures
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+By help of things agreeably ministering to the sense, and ravishing the soul, we shall bring him to the city. Do you, therefore, arrange for them!
+
+Let courtezans of comely presence, clad in ornaments, repair thither.
+</details>
+
+<details><summary>Griffith</summary>
+
+But folly wrought by that great king 
+A plague upon the land shall bring;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -304,6 +463,34 @@ bring him to the city... Let it be decided quickly... [1-10-4]
 
 `&quot;Through cherished sense-objects that churn and captivate the hearts of men, we shall cause him to be brought to the city; let this be resolved upon swiftly!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभिमतैः । प्राणिमात्रस्येति शेषः । इन्द्रियार्थैस्तद्विषयैर्दिव्यगीत्यादिभिः । अध्यवसीयतामस्मदुक्तकरणाय यत्यताम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इन्द्रियेति । नरचित्तप्रमाथिभिः नरचित्ताकर्षकैः, तमिति शेषः । क्षिप्रं  
+शीघ्रमानाययिष्यामः । अध्यवसीयतां निश्चीयताम्, अस्मदुक्तप्रकार इति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इन्द्रियार्थैरिति । नरचित्तप्रमाथिभिः नरचित्तक्षोभकरैर्हेतुभिः । अध्यवसीयतां निश्चीयताम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अभिमतैः प्रीतिविषयभूतैः अत एव नरचित्तप्रमाथिभिः जनहृदयापकर्षकैः  
+इन्द्रियार्थैः इन्द्रियविषयभूतपदार्थैः क्षिप्रं शीघ्रं पुरमानाययिष्यामः  
+इति अध्यवसीयताम् निश्चीयताम् । चशब्द इत्यर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इन्द्रियार्थाः--द्रव्यवस्त्रगीत्यादयः । अध्यवसीयतामिति । अस्मदुक्तार्थकरण इति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -313,6 +500,43 @@ bring him to the city... Let it be decided quickly... [1-10-4]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And if well treated, they will by various means bring him here.“
+</details>
+
+<details><summary>Griffith</summary>
+
+No rain for many a year shall fall 
+And grievous drought shall ruin all.
+
+The troubled king with many a prayer 
+Shall bid the priests some cure declare:
+
+'The lore of Heaven 'tis yours to know, 
+Nor are ye blind to things below:
+
+Declare, O holy men, the way 
+This plague to expiate and stay.'
+
+Those best of Bráhmans shall reply: 
+'By every art, O Monarch, try
+
+Hither to bring Vibhándak's child, 
+Persuaded, captured, or beguiled.
+
+And when the boy is hither led 
+To him thy daughter duly wed.' [^gr1_1_8_p2_n1]
+
+[^gr1_1_8_p2_n1]: The people of Anga. 'Anga is said in the lexicons to be Bengal; but here certainly another region is intended situated at the confluence of the Sarjú with the Ganges, and not far distant from Das'aratha's dominions.' GORRESIO. It comprised part of Behar and Bhagulpur.
+
+But how to bring that wondrous boy 
+His troubled thoughts will long employ,
+
+And hopeless to achieve the task 
+He counsel of his lords will ask,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -353,6 +577,30 @@ many a feint, and let the courtesans be given ample gifts... [1-10-5]
 
 `&quot;Let lovely and richly adorned courtesans go thither; having enticed him by manifold stratagems, and being honored by him (or by us), they shall bring him hither.&quot;&#x27;
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदाह—गणिका इति । सत्कृता विचित्राम्बरामरणान्नपानादिभिः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गणिकास्तत्र गच्छन्तु रूपवत्यः स्वलङ्कृताः ।
+
+के इन्द्रियार्थाः, कथं तैरानयनम् ? तत्राह गणिका इति । गणिकाः वेश्याः ।  
+प्रलोभ्य वञ्चयित्वा सत्कृताः अस्माभिः कृतबहुमानाः, ऋश्यशृङ्गेण वा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गणिका इति । रूपवत्यः स्वलङ्कृताः गणिका वेश्यास्तत्र ऋषिसमीपे गच्छन्तु ।  
+सत्कृता मुनिना आदृतास्ताः विविधोपायैः प्रलोभ्य इह आनेष्यन्ति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+किं मया ऽनुष्ठयमित्यतो--गणिका इत्यादि । सत्कृताःविचित्राम्बराभरणान्नपानकृतोपचारा गणिका इति योजना
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -370,6 +618,143 @@ Stationing themselves near Vibhāṇḍaka’s hermitage, the chief courtesans w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing this, the king said to the priest, “So be it!” Then the priest and courtiers acted accordingly.
+</details>
+
+<details><summary>Griffith</summary>
+
+And bid his priests and servants bring 
+With honour saintly Rishyas'ring.
+
+But when they hear the monarch's speech, 
+All these their master will beseech,
+
+With trembling hearts and looks of woe, 
+To spare them, for they fear to go.
+
+And many a plan will they declare 
+And crafty plots will frame,
+
+And promise fair to show him there, 
+Unforced, with none to blame.
+
+On every word his lords shall say, 
+The king will meditate,
+
+And on the third returning day 
+Recall them to debate.
+
+Then this shall be the plan agreed, 
+That damsels shall be sent
+
+Attired in holy hermits' weed, 
+And skilled in blandishment,
+
+That they the hermit may beguile 
+With every art and amorous wile
+
+Whose use they know so well, 
+And by their witcheries seduce
+
+The unsuspecting young recluse 
+To leave his father's cell.
+
+Then when the boy with willing feet 
+Shall wander from his calm retreat
+
+And in that city stand, 
+The troubles of the king shall end,
+
+And streams of blessed rain descend 
+Upon the thirsty land.
+
+Thus shall the holy Rishyas'ring 
+To Lomapád, the mighty king,
+
+By wedlock be allied; 
+For S'ántá, fairest of the fair,
+
+In mind and grace beyond compare, 
+Shall be his royal bride.
+
+He, at the Offering of the Steed, 
+The flames with holy oil shall feed,
+
+And for King Das'aratha gain 
+Sons whom his prayers have begged in vain.'
+
+'I have repeated, Sire, thus far, 
+The words of old Sanatkumár,
+
+In order as he spoke them then 
+Amid the crowd of holy men.'
+
+Then Das'aratha cried with joy, 
+'Say how they brought the hermit boy.'
+
+The wise Sumantra, thus addressed, 
+Unfolded at the king's behest
+
+The plan the lords in council laid 
+To draw the hermit from the shade:
+
+'The priest, amid the lordly crowd, 
+To Lomapád thus spoke aloud:
+
+'Hear, King, the plot our thoughts have framed, 
+A harmless trick by all unblamed.
+
+Far from the world that hermit's child 
+Lives lonely in the distant wild:
+
+A stranger to the joys of sense, 
+His bliss is pain and abstinence;
+
+And all unknown are women yet 
+To him, a holy anchoret.
+
+The gentle passions we will wake 
+That with resistless influence shake
+
+The hearts of men; and he 
+Drawn by enchantment strong and sweet
+
+Shall follow from his lone retreat, 
+And come and visit thee.
+
+Let ships be formed with utmost care 
+That artificial trees may bear,
+
+And sweet fruit deftly made; 
+Let goodly raiment, rich and rare,
+
+And flowers, and many a bird be there 
+Beneath the leafy shade.
+
+Upon the ships thus decked a band 
+Of young and lovely girls shall stand,
+
+Rich in each charm that wakes desire, 
+And eyes that burn with amorous fire;
+
+Well skilled to sing, and play, and dance 
+And ply their trade with smile and glance
+
+Let these, attired in hermits' dress, 
+Betake them to the wilderness,
+
+And bring the boy of life austere 
+A voluntary captive here.'
+
+He ended; and the king agreed, 
+By the priest's counsel won.
+
+And all the ministers took heed 
+To see his bidding done.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -411,6 +796,26 @@ have carried out the plan that way... [1-10-6]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 `Hearing this, the King replied to his family priest, &quot;So be it!&quot; And the family priest and the ministers accordingly carried out that plan.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्रुत्वेति । राजा पुरोहितं तथेति त्वयैव तथा कर्तव्यमिति प्रत्युवाच । अत्यल्पविषयत्वाद्वाज्ञ एवं वादः । अथ पुरोहितस्य विप्रत्वाद्गणिकाभिः संवादोऽनुचित इति सोऽपि मन्त्रिणः प्रत्युवाच । मन्त्रिणश्च ते तथा चक्रुः साक्षाद्गणिकाः प्रैरयन् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+श्रुत्वेति । राजा पुरोहितं तथेति प्रत्युवाच । पुरोहितो ऽपि  
+मन्त्रिणस्तथेति प्रत्युवाच । ते च मन्त्रिणस्तथा चक्रुः, तेषामेवाधिकारात्  
+वारमुख्याः प्रेषयामासुरित्यर्थः ॥ वारेति अर्द्धमेकम् । वारशब्देन
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+श्रुत्वेति । राजा रोमपादः श्रुत्वा स्वमन्त्रिपुरोहितोक्तिं ज्ञात्वैव तथा  
+स्वोक्तप्रकारेण कुरुष्वेति पुरोहितं प्रत्युवाच । तदा राजाज्ञापनकाले ते  
+पुरोहितो मन्त्रिणश्च तथा राजाज्ञया स्वोक्तप्रकारेण चक्रुः । ऋष्यानयनाय  
+वनप्रवेशं प्रति गणिकाः आज्ञापयामासुरित्यर्थः । चशब्द एवार्थे
 </details>
 </details>
 
@@ -480,6 +885,40 @@ used these Deva Daasis, the courtesans.
 
 `Hearing that command, the chief courtesans (Vāramukhyāḥ) entered the great forest; stationing themselves not far from that hermitage, they strove to catch sight—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वारेति । तन्मन्त्रिवचः । अस्मिन्वने युष्मज्जनपदप्रान्तवर्तिनि शृङ्गवेरपुरवने । आश्रमस्य विभाण्डकाश्रमस्याविदूरे निकटे स्थित्वा ऋषिपुत्रस्य धीरत्वादिगुणविशिष्टस्य दर्शने यत्नं कुर्वन्ति स्म चक्रुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आश्रमस्येति । अस्मिन्वने आश्रमस्याविदूरे । दर्शने ऋष्यशृङ्गदर्शने ।  
+यत्नम् अवधानम्, कुर्वन्ति अकुर्वन् । ऋषिपुत्रस्येत्यादिविशेषणत्रयं  
+यत्नस्य कर्तव्यत्वे हेतुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वारमुख्या इति सार्धश्लोकमेकं वाक्यम् । अस्मिन् दर्शने ऋष्यशृङ्गदर्शनस्य बुद्धिस्थत्वादस्मिन्निति निर्देशः । कुर्वन्ति अकुर्वन्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वारमुख्या इति । वारमुख्याः गणिकाः तद्वनप्रवेशाज्ञापनं श्रुत्वैव महद्वनं  
+प्रविविशुः । अस्मिन्मुनिवनत्वेन प्रसिद्धवने आश्रमस्य  
+विभाण्डकमुनिपर्णशालायाः अविदूरे निकटे । स्थित्वेति शेषः । धीरस्य अत एव  
+नित्यमाश्रमवासिनः ऋषिपुत्रस्य ऋष्यशृङ्गस्य दर्शने अवलोकने यत्नं प्रयत्नं  
+कुर्वन्ति । एतेन मुनिसमीपगमनं नैतासां साध्यमिति ध्वनितम् । तेन मुनेः  
+परमतेजस्वित्वं सूचितम् । सार्धश्लोक एकान्वयी
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वारमुख्यास्तु तच्छुत्वा वनं प्रविविशुर्महत् ।
+
+राजा पुरोहितं तथेति प्रत्युवाचेति । मन्नियोगात् भवानेव तथा अनुतिष्ठेत्युक्तवानित्यर्थः । अत्यल्पविषयत्वाद्राज्ञ एवंवादः । अथ पुरोहितस्य च द्विजत्वात् गणिकादिव्यवहारो ऽनुचित इति सो ऽपि मन्त्रिणः प्रत्युवाच गणिकानियोगं । ते मन्त्रिणस्तथा चक्रुः साक्षाद्गणिकाः प्रैरयन् तच्छुत्वेति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -489,6 +928,58 @@ used these Deva Daasis, the courtesans.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+In accordance with the instructions, the courtezans entered that great forest; and remaining at some distance from the hermitage, endeavoured to meet with the sober son of the saint ever dwelling in the woods. And satisfied with serving his sire, he never strayed from the hermitage.
+</details>
+
+<details><summary>Griffith</summary>
+
+In ships with wondrous art prepared 
+Away the lovely women fared,
+
+And soon beneath the shade they stood 
+Of the wild, lonely, dreary wood.
+
+And there the leafy cot they found 
+Where dwelt the devotee,
+
+And looked with eager eyes around 
+The hermit's son to see.
+
+Still, of Vibhándak sore afraid, 
+They hid behind the creepers' shade.
+
+But when by careful watch they knew 
+The elder saint was far from view,
+
+With bolder steps they ventured nigh 
+To catch the youthful hermit's eye.
+
+Then all the damsels, blithe and gay, 
+At various games began to play.
+
+They tossed the flying ball about 
+With dance and song and merry shout,
+
+And moved, their scented tresses bound 
+With wreaths, in mazy motion round.
+
+Some girls as if by love possessed, 
+Sank to the earth in feigned unrest,
+
+Up starting quickly to pursue 
+Their intermitted game anew.
+
+It was a lovely sight to see 
+Those fair ones, as they played,
+
+While fragrant robes were floating free, 
+And bracelets clashing in their glee
+
+A pleasant tinkling made.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -514,6 +1005,26 @@ _________________
 
 `—of the steadfast son of the seer, who dwelt perpetually in the hermitage. Ever contented with serving his father, he never stepped beyond the bounds of the hermitage.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पितुरिति । पितुः सन्तुष्टः । पितुरिति तृतीयार्थे षष्ठी । विषयान्तरानपेक्ष इति यावत् । नातिचक्राम न निरगात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पितुरिति । पितुः पितृसेवया पितृकृतलालनादिना वा नित्यसन्तुष्टः ऋष्यशृङ्गः  
+आश्रमान्नातिचक्राम
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ऋषिपुत्रस्य धीरस्य नित्यमाश्रमवासिनः ।
+
+पितुस्स नित्यसन्तुष्टो नातिचक्राम चाश्रमात् ॥ ८ ॥
+
+यद्वनं प्रविविशुः, अस्मिन् वने आश्रमस्यविभण्डकाश्रमस्य अविदूरे स्थित्वा धीरत्वादिगुणकस्य ऋषिपुत्रस्य दर्शने यत्नं कुर्वन्ति स्म । पितुरिति । उपलालनभेदैरिति शेषः ॥ १।१०।७,८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -523,6 +1034,16 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Since his birth he had never before seen men and women, or any other creatures living in cities and towns.
+</details>
+
+<details><summary>Griffith</summary>
+
+The anklet's chime, the Koïl's cry
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -571,6 +1092,35 @@ pleasure, and thus his father conditioned him to achieve some supreme ritual ide
 
 `Never since his very birth had that ascetic beheld a woman, or a man, or any other creature bred in city or countryside.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रूपानुपायन्विचार्य राजानं वक्ष्यन्ति । यद्यस्मदुक्तं श्रोष्यसि तदा तमानेष्यामः । दोषोऽस्माकं शापादिरूपस्तस्य तपोवैकल्यादिरूपो वा सर्वथा न भविष्यति ।  
+१७ ॥ एवममात्यपुरोहितवचनाद्गणिकाभिस्तद्वारा ऋषिसुत आनीतः । देव इन्द्रः पर्जन्यमवर्षयत्तद्देशे । शान्ता चास्मै प्रदीयते प्रदत्ता । वर्तमानसामीप्ये लट् । यद्यपि सनत्कुमारोक्त्यनुवादेन भविष्यन्निर्देश उचितः, तथापि राज्ञः संतोषाधिक्याय स्वप्रोच्यमानकाले वृत्तमेव तदिति बोधयितुं भूतनिर्देशः ।  
+१८ ॥ ऋष्यशृङ्गेति । अङ्गराजमित्रत्वस्य राज्ञि वक्ष्यमाणत्वेन मित्रजामाता स्वस्यापि जामातैवेत्यतो जामातेत्युक्तिः । बीजान्तरमप्यग्रे वक्ष्यत एतदुक्तेः । एवं सनत्कुमारकथितं पुत्रोत्पत्त्युपायरूपं वस्तु मया तुभ्यं व्याहृतम् । अग्रे देवः प्रमाणमिति शेषः ।  
+१९ ॥ अथेति । हृष्टो नियतपुत्रप्राप्त्युपायलाभात्तस्य संनिहितत्वश्रवणाच्च तुष्टः । ये तु पूर्वोत्तरश्लोक आनयनादि सर्वं भविष्यत्त्वेनैव व्याचक्षते तेषां कथामानीत इति राजप्रश्नानुपपत्तिरित्याहुः । सोच्यताम् । स उच्यतामित्यर्थः । संधिरार्षः । यद्वा सा तद्विषया कथोच्यतामित्यर्थः ।  
+२० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे नवमः सर्गः ।  
+९ ॥ सुमन्त्र इति । चोदितस्तादृशतपस्विनो गणिकाभिरानयनमत्याश्चर्यमिति विस्तरेण कथनाय प्रेरितः । मन्त्रिभिः सह संमन्त्र्य रोमपादेन यथर्ष्यशृङ्ग आनीतो येन चोपायेनानीतस्तन्मया निगदितं सर्वं प्रकारं मे मत्तो मन्त्रिभिः सह शृण्विति योजना ।  
+पितुरुपलालनादि-
+
+नेति । रूपादिकं जन्मप्रभृति दृष्टपूर्वं न भवति यथा । तथा व्यवह्रियत इति शेषः । नगरजं सत्त्वमश्वगजादि । राष्ट्रजं सूकरकुक्कुटादि ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । तेन प्रसिद्धेन तपस्विना ऋष्यशृङ्गेण जन्मप्रभृति जन्मनः आरभ्य  
+नगरराष्ट्रजं नगरराष्ट्रोद्भवं स्त्रीपुमाँश्च अन्यत्तद्भिन्नं च  
+नपुंसकमित्यर्थः । सत्वं नगरराष्ट्रसम्बन्धिप्राणिधर्मश्च वृत्तमिति यावत्  
+। एतत्सर्वं दृष्टपूर्वं न । अतो न ज्ञायत इति शेषः । दृष्टपूर्वं  
+नगरराष्ट्रजमेतद्द्वयमावृत्त्या लिङ्गविपरिणामेन च सर्वत्रान्वेति ।  
+"नपुंसकमनपुंसकेनैकवच्चास्यान्यतरस्याम्" इति नपुंसकशेषे  
+समुदायान्वयेनावयवान्वये पर्यवसानं वा बोध्यम् । वाशब्दौ चार्थौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नगरजं सत्वं उत्तमाश्वादिकं । राष्ट्रजं सत्वं ग्रामसूकरकुक्कुटादिः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -580,6 +1130,61 @@ pleasure, and thus his father conditioned him to achieve some supreme ritual ide
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+It came to pass that on one occasion, walking about at will, Vibhāṇḍaka’s son came to that spot and beheld the courtezans.
+</details>
+
+<details><summary>Griffith</summary>
+
+With music filled the place 
+As 'twere some city in the sky
+
+Which heavenly minstrels grace. With each voluptuous art they strove
+
+To win the tenant of the grove, 
+And with their graceful forms inspire
+
+His modest soul with soft desire. With arch of brow, with beck and smile,
+
+With every passion-waking wile 
+Of glance and lotus hand,
+
+With all enticements that excite 
+The longing for unknown delight
+
+Which boys in vain withstand. Forth came the hermit's son to view
+
+The wondrous sight to him so new, 
+And gazed in rapt surprise,
+
+For from his natal hour till then 
+On woman or the sons of men
+
+He ne'er had cast his eyes. He saw them with their waists so slim,
+
+With fairest shape and faultless limb, 
+In variegated robes arrayed,
+
+And sweetly singing as they played. Near and more near the hermit drew,
+
+And watched them at their game, 
+And stronger still the impulse grew
+
+To question whence they came. They marked the young ascetic gaze
+
+With curious eye and wild amaze, 
+And sweet the long-eyed damsels sang,
+
+And shrill their merry laughter rang, 
+Then came they nearer to his side,
+
+And languishing with passion cried: 
+'Whose son, O youth, and who art thou,
+
+Come suddenly to join us now?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -616,6 +1221,33 @@ son Rishyasringa; *yadR^icChayaa tam desham aajagaama* = casually came to that p
 
 `Then one day, by the working of destiny, the son of Vibhāṇḍaka chanced to come to that spot, and there he beheld those exquisite women.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत इति । तं देशं वारस्त्रीसंचारदेशम् । यदृच्छया दैववशात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । यदृच्छया दैववशात्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । यदृच्छया दैववशात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः स्वाश्रमात्कदाचित्कस्मिंश्चित्समये तं गणिकाधिष्ठितं देशं  
+वनप्रदेशं यदृच्छया परमात्मेच्छया विभाण्डकसुतः ऋष्यशृङ्गः आजगाम । तत्र  
+तस्मिन्वनप्रदेशे ता वञ्चनार्थमागताः वराङ्गनाः गणिकाः अपश्यच्च
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कदाचिदिति । दैवगत्येति । शेषः । तं देशमिति । वारस्त्रीसञ्चारप्रदेशमित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -625,6 +1257,13 @@ son Rishyasringa; *yadR^icChayaa tam desham aajagaama* = casually came to that p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Colourfully attired, and singing sweet songs, the women came to the saint’s son and said,
+
+“Who are you?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -661,6 +1300,17 @@ the sage's son and spoke these words... [1-10-11]
 
 `Clad in variegated attire and singing in sweet, melodious tones, all those enchanting women approached the seer&#x27;s son and spoke these words:&#x27;
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ता इति । चित्रवेषाः नानालङ्काराः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ता इति । चित्रवेषाः विचित्रवेषधराः मधुरस्वनैः गायन्त्यः ताः  
+आनयनार्थमागताः सर्वाः प्रमदाः ऋषिपुत्रमुपागम्य सम्प्राप्य वचनमब्रुवन्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -678,6 +1328,23 @@ Approached by the singing courtesans, the guileless ascetic youth takes them for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And where are you going, O Brahman? We wish to learn all this. And why is it that you range alone this far-off forest?
+</details>
+
+<details><summary>Griffith</summary>
+
+And why dost thou all lonely dwell
+
+In the wild wood? We pray thee, tell, 
+We wish to know thee, gentle youth;
+
+Come, tell us, if thou wilt, the truth.' [^gr1_1_9_p2_n1]
+
+[^gr1_1_9_p2_n1]: The Koïl or kokila (Cuculus Indicus) as the harbinger of spring and love is a universal favourite with Indian poets. His voice when first heard in a glorious spring morning is not unpleasant, but becomes in the hot season intolerably wearisome to European ears.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -721,6 +1388,42 @@ like this? Oh! Brahman, we are interested to know... please tell us..." [1-10-12
 
 `&quot;Who are you, O Brāhmaṇa youth, and how do you live? We desire to know! Why do you roam alone in this solitary and dreadful forest? Pray tell us!&quot;&#x27;
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क इति । कस्त्वं किंजातिः कस्य पुत्र इति च किंनामा च किं वर्तसे किंकर्मासि । अपि चैकः संस्त्वं विजने दूरे जनवासरूपग्रामादिभ्यो दूरे वने किमर्थं चरसीति प्रश्नत्रयम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कस्त्वमिति । कस्त्वं किञ्जातिः, कस्य पुत्र इत्यर्थः । किं किमर्थं वर्तसे  
+। इच्छामह इत्यात्मनेपदमार्षम् । भवान् किञ्जातिः किन्नामधेयः कस्य पुत्रः  
+त्वं घोरे ऽस्मिन्वने किमर्थं वर्तसे किमर्थमेकश्चरसीति योजना
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+क इति । किं वर्तसे कस्माद्धेतोर्वर्तसे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वचनमेवाह क इति । हे ब्रह्मन् त्वं कः कस्य पुत्रः किन्नामा चासीत्यर्थः ।  
+किं वर्तसे किं कर्म वर्तसे प्रवर्तयसि करोषीत्यर्थः । अन्तर्भावितणिजर्थः  
+। विजने जनान्तररहिते अत एव घोरे भयङ्करे वने एकस्त्वं किं किमर्थं चरसि  
+इति वयं ज्ञातुमिच्छामहे इच्छामः । अतस्त्वं नः अस्मभ्यं शंस ।  
+किमित्यावृत्त्या चरसीत्यत्राप्यन्वेति । विजने दूरे इति भट्टसम्मतः पाठः ।  
+तत्र ग्रामादिभ्यो दूरे इत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कस्त्वं किं वर्तसे ब्रह्मन् ज्ञातुमिच्छामहे वयम् ।
+
+एकस्त्वं विजने घोरे वने चरसि शंस नः ॥ १२ ॥
+
+कस्त्वमिति । किं जातिः कस्य पुत्र इत्यर्थः । किं वर्तसे इति । किं नामधेयो वर्तस इत्यर्थः । अपि च विजने एकस्सन् कथं चरसीति प्रश्नत्रयम् ॥ १।१०।११,१२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -730,6 +1433,23 @@ like this? Oh! Brahman, we are interested to know... please tell us..." [1-10-12
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Beholding these beautiful damsels never seen before, he from delight, hastened to inform them of his lineage.
+</details>
+
+<details><summary>Griffith</summary>
+
+He gazed upon that sight he ne'er 
+Had seen before, of girls so fair,
+
+And out of love a longing rose 
+His sire and lineage to disclose:
+
+'My father,' thus he made reply, 
+'Is Kas'yap's son, a saint most high,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -775,6 +1495,39 @@ hence a kind of friendship spouted, with which he is inclined to detail about hi
 
 `Never before had women of such ravishing beauty been beheld by him in the forest; out of spontaneous affection (Hārdāt), the thought arose in his mind to tell them of his father and himself:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अदृष्टेति । स्त्रिय इत्यस्य दृष्ट्वा इति शेषः । अनेन हार्दमूलभूता । ‘चलस्य चेतसो या स्यादुदासीनेषु वस्तुषु । अवारणीया वृत्तिः सा दृष्टिशब्देन कथ्यते ॥ ’ इत्युक्तलक्षणा दृष्टिरुक्ता । ततः सर्वानशेऽनुपेक्षात्मकज्ञानरूपः परिचयोऽपि मध्ये ज्ञेयः । अतस्तासु हार्द्दर्शनजस्नेहात् । ‘दोषानालोकिनी प्रीत्याख्याचित्तवृत्तिर्हार्दम्’ इत्युक्तेः । स्वकं स्वीयम् । अदृष्टरूपाः प्रागदृष्टैवंरूपाः । काम्यरूपः कमनीयरूपाः । एतद्द्वयं च स्नेहकारणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अदृष्टेति । यस्मात्कारणात् काम्यरूपाः काम्यमानरूपाः ताः । स्त्रियो वने  
+तेनादृष्टरूपाः तस्मात् हार्दात् दर्शनजस्नेहात्, स्वकं पितरं पित्रादिकम्  
+आख्यातुं मतिर्जाता
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अदृष्टरूपा इति । ताः स्त्रियः वने तेन यतो ऽदृष्टरूपाः अतः हार्दात् कौतूहलात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अदृष्टेति । तेन ऋष्यशृङ्गेण अदृष्टरूपाः न दृष्टानि रूपाणि यासां ताः  
+काम्यरूपाः सर्वेच्छाविषयीभूतरूपविशिष्टाः । परमसुन्दरीरित्यर्थः । वने  
+विद्यमानाः स्त्रियः हार्दादवलोकनमात्रेण जातस्नेहात्स्वकं पितरमुपलक्षणेन  
+तत्पृष्टं सर्वमित्यर्थः । आख्यातुं मतिर्जाता ।  
+ख्याधातोर्द्विकर्मकत्वात्
+
+कर्मद्वयम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अदृष्टरूपाः । इतः प्रागदृष्टैवंरूपाः, अपि च कमनीयरूपाः तास्त्रियः । तेन वने दृष्टा इति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -784,6 +1537,23 @@ hence a kind of friendship spouted, with which he is inclined to detail about hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+My father is Vibhāṇḍaka; and I am his son. My name is Ṛṣyaśṛṅga and my occupation is known the world over.
+</details>
+
+<details><summary>Griffith</summary>
+
+Vibhándak styled; from him I came, 
+And Rishyaœring he calls my name,
+
+Our hermit cot is near this place: 
+Come thither, O ye fair of face;
+
+There be it mine, with honour due, 
+Ye gentle youths, to welcome you.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -827,6 +1597,48 @@ a horn, and this here he recalls his birth time event.
 
 `&quot;Our father is Vibhāṇḍaka, and I am his legitimate biological son (Aurasa); my name, renowned across the earth, is Ṛśyaśṛṅga, and so too is my sacred work (of austerity).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पितेति । अस्माकमिति मृगाद्यपेक्षया बहुवचनम् । किं तद्वद्गौणः पुत्रो ऽसि  
+? नेत्याह औरस इति । पुरा किल महाभूततटाकाख्ये सरसि उपस्पृशतो विभण्डकस्य  
+उर्वशीं दृष्ट्वा रेतो ऽस्खलत् । तन्मृगी जलेन सह पीत्वा गर्भिण्यासीत् ।  
+तस्यां जातः ऋश्यमृगतुल्यशृङ्गत्वाद्दृश्यशृङ्गाख्यो ऽभूदिति पौराणिकी कथा  
+। मे ऋश्यशृङ्गेति नाम ख्यातम् । मे तपोरूपं कर्म च भुवि वनभुवि ख्यातम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पितेति । कर्म तपोरूपम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदाख्यानमेवाह पितेति । अस्माकं पिता विभाण्डकः विभाण्डकनामा । "अस्मदो  
+द्वयोश्च" इत्यनुशासनाद्बहुत्वम् । स्वस्मिन्नौपचारिकपुत्रत्वं वारयन्नाह  
+ऋष्यशृङ्ग इति । ऋष्यशृङ्गनामकः तस्य विभाण्डकस्याहमौरसः मुख्यः सुतः । मे  
+कर्म मत्कर्तृकोच्चारणक्रियानिष्पाद्यं भुवि वैकुण्ठादिभूमौ ख्यातं  
+प्रसिद्धं नाम रामनामेत्यर्थः । ऋष्यशृङ्गनामार्थस्तु ऋष्यस्य  
+मृगजातिविशेषस्य शृङ्गमिव शृङ्गं यस्येत्यर्थः । अत्र पौराणिकी प्रसिद्धिः  
+कस्मिंश्चित्सरसि विहरन्तीमुर्वशीमवलोक्य स्खलितं विभाण्डकस्य रेतः जले  
+मृग्या पीतम् । तज्जातत्वाच्छृङ्गित्वमेतस्येति । एतेन कर्मनाम्नोः  
+ख्यातपदं योजयित्वा व्याख्यानं निरस्तम् । ख्यातत्वस्य पितर्यपि तुल्यत्वेन  
+तन्नामकथनवैयर्थ्यापत्तेः । ननु ऽसंस्कृतायां तु भार्यायां  
+स्वयमुत्पादयेत्तु यम् । तमौरसं विजानीयात्पुत्रं प्राथमकल्पिकम्ऽ  
+इत्याद्युक्त्या ऽस्मिन्नौरसत्वव्यवहारो ऽनुपपन्न इति वाच्यम् ।  
+स्वनिरूपितक्षेत्रजादिभिन्नत्वे सति स्वजन्यत्वमौरसत्वमिति  
+स्वीकारेणादोषात् । स्मृतिस्त्वेकदेशानुवादिका । दृष्टश्चैकदेशानुवादो  
+ऽवाक्ये तु सा विवक्षामपेक्षतेऽ इत्यादाविति दिक् । केचित्तु  
+पुराणप्रसिद्धमृष्यन्तरमिति वर्णयन्ति । अस्य मृगीसुतत्वेन व्यवहारस्तु  
+मृगनयनीत्वादिना तन्मातुर्मृगीत्वेन व्यवहारात् । अस्मिन्पक्षे  
+ऋष्यशृङ्गार्थस्तु ऋष्याणां मृगाणां शृङ्गाणि विहारशिखराणि यस्य  
+पर्वतशिखरविचरणशील इत्यर्थः । अत्रौरस इत्युक्तिरेव मानम् । अत्रारुचिबीजं  
+तु हनुमदादीनामौरसत्वव्यवहाराभावापत्तिरिति । कर्मणः प्रसिद्धत्वमात्रोक्तौ  
+ऋषेः स्वौद्धत्यवर्णनं प्रसज्येत । तेन तस्य गर्वित्वं प्रसज्येत इति दिक्  
+। स्मृतिनिषिद्धस्य आत्मनामादिग्रहणस्य प्रश्नाख्यानयोरदोषकत्वं  
+स्मृतिसिद्धान्तादौ निरुक्तम् । वक्ष्यते चैतत् रघुनाथस्य  
+स्वनामोच्चारणादिप्रघट्टके
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -836,6 +1648,11 @@ a horn, and this here he recalls his birth time event.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This auspicious hermitage hard by belongs to us; and there I shall receive you all in due form O' lovely ones!.”
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -872,6 +1689,48 @@ all verily there..." thus said the sage to the courtesans. [1-10-15]
 
 `&quot;Here hard by is our hermitage, O fair-featured ones! There I shall perform hospitality-worship for all of you in due accordance with scriptural rule.&quot;&#x27;
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तृतीयप्रश्नोत्तरमाह—इहेति । इह वने । आश्रमपदः । आर्षं पुंस्त्वम् । वर्तत इति शेषः । सर्वेषामिति निर्देशो वस्तुमात्राभिप्रायेण । अनेन स्त्रीस्वरूपापरिज्ञानं सूचितम् ।
+
+ऋषीति । आसेत्यार्षम् । बभूवेत्यर्थः । तद्दृष्टुं मतिर्बभूवेत्यन्वयः ।
+
+नोऽस्माकम् । भक्ष्यमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इहेति । इह वनसमीपे प्रदेशे । अस्माकमाश्रमपदः । पुंस्त्वमार्षम् । अत्र वः  
+पूजां करिष्ये, आगन्तव्यमिति भावः । सर्वेषामिति पुल्ँलिङ्गनिर्देशः  
+स्त्रीस्वरूपापरिज्ञानकृतः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इहेति । इह आश्रमपदे इति लिङ्गव्यत्यय आर्षः । ऋश्यशृङ्गस्य स्त्रीस्वरूपापरिज्ञानात् सर्वेषामिति पुँल्लिङ्गनिर्देशः । शुभदर्शना इति सम्बोधनम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इहेति । हे शुभदर्शनाः इह अस्मिन्वने समीपे भवन्निकटे एव अश्रमपदः  
+श्रमनिवर्तकस्थानमस्ति । अतः अत्रास्मिन्स्वाश्रमे सर्वेषां वः युष्माकं  
+पूजां विधिपूर्वकं करिष्ये । एतेन मदाश्रमे भवद्भिर्गन्तव्यमिति बोधितम् ।  
+तेन तस्यातिथिपूजने श्रद्धातिशयः सूचितः । आश्रमपद इति पुँस्त्वमार्षम् ।  
+सर्वेषामिति पुँलिङ्गत्वेन निर्देशः स्त्रीपरिज्ञानराहित्यमूलकः । वैशब्द  
+एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इहाश्रमपदे ऽस्माकं समीपे शुभदर्शनाः ।
+
+करिष्ये वो ऽत्र पूजां वै सर्वेषां विधिपूर्वकम् ॥ १५ ॥
+
+इहवने समीपे वर्तमाने अस्माकं आश्रमपदे वः पूजां करिष्ये इत्यनेन नाहमेकाकी विजने वने पिशाचवत् सञ्चरामि, अपि तु समातापित्रकस्य मे स्वीयं स्थानमेवेत्युक्तं भवति । इहाश्रमपदो ऽस्माकमिति पाठो ऽस्तीत्यभिप्रेत्य तत्राश्रमपद इति लिङ्गव्यत्यय इत्यन्ये । तदा तु व्यक्तमेव तृतीयप्रश्नोत्तरम् । अत्र सर्वेषामिति निर्देशस्त्वविवक्षितस्त्रीत्ववस्तुमात्राभिप्रायेण । एतेन स्त्रीविकारापरिज्ञानं
+
+द्योतितम् ॥ १।१०।१४,१५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -881,6 +1740,17 @@ all verily there..." thus said the sage to the courtesans. [1-10-15]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing the words of the saint’s son, they all consented, and the women went to behold that asylum.
+</details>
+
+<details><summary>Griffith</summary>
+
+They heard his speech, and gave consent, 
+And gladly to his cottage went.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -918,6 +1788,19 @@ of that hermitage, then all the women went to hermitage. [1-10-16]
 
 `Hearing the words of the seer&#x27;s son, all of them resolved to consent; and all those women went with him to behold that hermitage.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आगतानामिति । आगतानाम् आश्रमपदमागतानाम्, अन्ते इतिकरणं द्रष्टव्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ऋषीति । ऋषिपुत्रवचः श्रुत्वैव आश्रमपदं द्रष्टुं सर्वासां मतिर्निश्चयः आस  
+। अतस्तेन ऋष्यशृङ्गेण सह सर्वाः गणिकास्तदा तस्मिन्काले आश्रमपदं जग्मुः ।  
+वैशब्द एवार्थे । चो हेतौ । अस्तेर्भूभावाभाव आर्षः । दीप्त्यर्थकासो रूपं  
+वा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -927,6 +1810,11 @@ of that hermitage, then all the women went to hermitage. [1-10-16]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+When they had come there, the saint’s son received them hospitably, saying, “Here is Arghya,” “Here is water for washing the feet,” “Here are fruits and roots.”
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -979,6 +1867,13 @@ to urbanites, that too to the pleasure-taking courtesans.
 
 `When they arrived there, the seer&#x27;s son offered them hospitality: &quot;Here is water for your hands (Arghya), here is water for your feet (Pādya), and here are our forest roots and fruits!&quot;&#x27;
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गतानामिति । ततो ऽनन्तरमेव ऋषिपुत्रः गतानां स्वाश्रमे प्राप्तानां  
+स्त्रीजनानां पूजां चकार । ह इति प्रसिद्धौ । पूजनस्वरूपमाह इदमर्घ्यादिकं  
+नः अस्माकम् । दत्तं प्रतिगृह्णन्तु इति शेषः । तुशब्द एवार्थे
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -996,6 +1891,17 @@ After accepting his forest roots and fruits, the courtesans embrace him, give hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And thereupon they readily received his hospitality. And actuated by the fear of the saint, Vibhāṇḍaka, they bent their minds upon departing soon.
+</details>
+
+<details><summary>Griffith</summary>
+
+Vibhándak's son received them well 
+Beneath the shelter of his cell
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1033,6 +1939,42 @@ of the sage Vibhandaka, they quickly made-up their mind to make away from there.
 
 `Having accepted that hospitality, all of them were eager to converse with him; yet, fearing the sage Vibhāṇḍaka, they quickly set their minds upon departing.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतीति । समुत्सुका ऋष्यशृङ्गस्य तदाश्रमतो नयने । ऋषेर्विभाण्डकात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रतिगृह्येति । समुत्सुकाः तत्संलापसाभिलाषाः ताः सर्वाः तां पूजाम्  
+ऋषिपुत्रदत्तां पूजाम् । प्रतिगृह्य ऋषेर्विभण्डकाद्भीतास्सत्यः शीघ्रं  
+गमनाय मतिं दधुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रतिगृह्येति । ऋषेर्भीताः विभण्डकाद्भीताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रतीति । समुत्सुकाः परमहर्षविशिष्टाः सर्वा गणिकास्तां मुनिदत्तां पूजां  
+प्रतिगृह्यैव । तुना शनैः किञ्चित्सम्भाष्य ऋषेर्विभाण्डकाद्भीता एव सत्यः  
+गमनायैव शीघ्रेण शीघ्रं मतिं दधुः । द्वितीयस्तुशब्द एवार्थे । एतेन  
+तस्मिन्काले ऋषिराश्रमादन्यत्र गत इति ध्वनितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+असेः अनुप्रयोगवत् भूभावाभावश्छान्दसः
+
+प्रतिगृह्य तु तां पूजां सर्वा एव समुत्सुकाः ।
+
+ऋषेर्भीतास्तु शीघ्रं ता गमनाय मतिं दधुः ॥ १८ ॥
+
+सर्वा एव समुत्सुका इति । चिरं तदालापसमुत्सुका एवेति यावत् । ऋषेः--विभण्डकात् ॥ १।१०।१७,१८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1042,6 +1984,17 @@ of the sage Vibhandaka, they quickly made-up their mind to make away from there.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+They said, Do you also, O twice-born one, receive from us these excellent fruits! O Vipra! good betide you, eat them without delay.
+</details>
+
+<details><summary>Griffith</summary>
+
+With guest-gift, water for their feet, 
+And woodland fruit and roots to eat,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1085,6 +2038,36 @@ before long....' Said courtesans to Rishyasringa.] [1-10-19]
 
 `&quot;Here too, O twice-born one, are choice fruits of our own! Accept them, O Brāhmaṇa—may all auspiciousness be yours—and eat them without delay!&quot;
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुख्यानि प्रशस्तास्वादवन्ति । प्रतारणार्थं मोदका एवमुच्यन्ते । प्रतिगृहाण । ते भद्रं कल्याणम् । भक्षयस्व च । फलानीति शेषः । मा चिरम् । ऋषेरागमननात्पूर्वमेव भक्षणीयमित्याशयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्माकमिति । प्रतिगृहाणेत्यन्वयः । "छन्दसि परे ऽपि" इति  
+प्रतीत्यस्योपसर्गस्य धातोरुपरिष्टात्प्रयोगः । "छन्दोवत्पुराणानि भवन्ति"  
+इति न्यायात् । मा चिरं विलम्बं मा कुरु
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अस्माकमिति । गृहाण प्रतिगृहाण । माचिरमित्यूचुः । अविलम्बेन ऋषेरागमनात्पूर्वमेव भक्षणीयमित्यभिप्रायः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अस्माकमपीति । द्विज हे ब्राह्मण इमानि मुख्यानि श्रेष्ठानि अस्माकमपि  
+फलानि प्रतिगृहाण भक्षयस्व च चिरं विलम्बं मा नैव कुरु । ते भद्रम् ।  
+भक्षणेन कल्याणं स्यादित्यर्थः । वैशब्द एवार्थे । छन्दसि परे  
+इत्यनुशासनात्प्रतिशब्दः परत्र प्रयुक्तः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मुख्यानीति । प्रशस्तास्वादवन्तीति यावत् । फलानीति प्रतारणार्थं मोदका एवोच्यन्ते । गृहाणप्रतीति । ऽछन्दसि परे ऽपिऽ इति प्रयोगः, प्रतिगृहाणेति यावत् । ते भद्रंभक्षणायातिमधुरम् । अतो भक्षयस्व, मा चिरं--विलम्बं मा कुरु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1094,6 +2077,17 @@ before long....' Said courtesans to Rishyasringa.] [1-10-19]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon, embracing him joyfully, they gave him sweetmeats and various kinds of savoury viands.
+</details>
+
+<details><summary>Griffith</summary>
+
+They smiled, and spoke sweet words like these, 
+Delighted with his courtesies:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1140,6 +2134,33 @@ in the offing, presented sweet-balls and other varieties of best sweetmeats to h
 
 `Then all those women, filled with joy, embraced him and gave him sweetmeats (Modakas) and manifold delicious confections.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत इति । समालिङ्ग्य स्पर्शनापि वशीकर्तुमालिङ्गनम् । हर्षसमन्विताः । बालब्रह्मचारितो गाढतरालिङ्गनप्राप्त्या स्वकार्यानुकूलस्पर्शप्राप्त्या च ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततस्तास्तं समालिङ्ग्य सर्वा हर्षसमन्विताः ।
+
+तत इति । अत्रादौ इत्युक्त्वेत्युपस्कार्यम्, स्नेहिजनवत्  
+वशीकारार्थमालिङ्ग्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः स्वोक्त्यनन्तरं हर्षसमन्विता सर्वास्ता गणिकाः तं मुनिं  
+समालिङ्ग्य तस्मै मुनये विविधाननेकप्रकाराञ्छुभान्रमणीयान् भक्ष्यान्  
+भक्षयितुं योग्यान्मोदकान्प्रददुः । चो हेतौ । एतेन
+
+कार्यसिद्धौ न विलम्ब इति हर्षे हेतुर्ध्वनितः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+समालिङ्ग्य । स्पर्शतो वशीकरणार्थमिति शेषः । हर्षसमन्विता इति--उभयथापि बालब्रह्मचारितस्सुन्दरालिङ्गनप्राप्त्या स्वकार्यानुकूलस्पर्शसिद्ध्या च
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1149,6 +2170,53 @@ in the offing, presented sweet-balls and other varieties of best sweetmeats to h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And tasting those things, the glorious one took them for fruits, never tasted before by the dwellers of the forest.
+</details>
+
+<details><summary>Griffith</summary>
+
+'We too have goodly fruit in store, 
+Grown on the trees that shade our door;
+
+Come, if thou wilt, kind Hermit, haste 
+The produce of our grove to taste;
+
+And let, O good Ascetic, first 
+This holy water quench thy thirst.'
+
+They spoke, and gave him comfits sweet 
+Prepared ripe fruits to counterfeit;
+
+And many a dainty cake beside 
+And luscious mead their stores supplied.
+
+The seeming fruits, in taste and look, 
+The unsuspecting hermit took,
+
+For, strange to him, their form beguiled 
+The dweller in the lonely wild.
+
+Then round his neck fair arms were flung, 
+And there the laughing damsels clung,
+
+And pressing nearer and more near 
+With sweet lips whispered at his ear;
+
+While rounded limb and swelling breast 
+The youthful hermit softly pressed.
+
+The pleasing charm of that strange bowl, 
+The touch of a tender limb,
+
+Over his yielding spirit stole 
+And sweetly vanquished him.
+
+But vows, they said, must now be paid; 
+They bade the boy farewell,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1185,6 +2253,33 @@ did not taste sweets earlier, as he is always forest-bound. [1-10-21]
 
 `Tasting those confections, the radiant youth thought in his heart: &quot;Surely these are fruits!&quot;—for never before had such delicacies been tasted by those who dwell perpetually in the forest.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तानीति । ताभिः प्रीत्या दत्तानि । तेजस्वी वारवनितास्पर्शेऽप्यूर्ध्वरेतस्वाद्व्रतहाङ्गत्वान्नाहीनतेजा मन्यते । यो मन्यते स इव व्यवहरतीत्यर्थः । पूर्वमनास्वादितान्यनास्वादितपूर्वाणि । नित्यनिवासिनामिति कर्तरि शेषे षष्ठी ।
+
+भिर्नित्यसंतुष्टः स आश्रमान्नातिचक्रामाश्रमाद्दूरं न निरगात् ।  
+व्रतचर्यां मिथ्यैव किंचिद्व्रतमनुष्ठेयमस्माक-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तानीति । वने नित्यनिवासिनाम् अनास्वादितपूर्वाणि तैः पूर्वमनास्वादितानि  
+फलानीमानीति मन्यते स्म । अपूर्वरसत्वात् "पूरणगुण " इति समासप्रतिषेधादेव  
+ज्ञापकात् तृतीयार्थे षष्ठी
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तानीति । तेजस्वी मुनिः वने नित्यनिवासिनामनास्वादितपूर्वाणि  
+पूर्वभक्षणकर्मत्वरहितानि तानि मोदकजातानि आस्वाद्य भक्षयित्वा तानि  
+फलान्येव इति मन्यते स्म । चशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वने नित्यनिवासिनां अनास्वादितपूर्वाणि, ऽपूरणगुणऽ इति सुहितार्थयोगजषष्ठ्यास्समासनिषेधादेव ज्ञापकात् तृतीयार्थे षष्ठी, पूर्वमनास्वादितानि । सुप्सुपेति समासः । फलानीति मन्यते स्मेति योजना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1194,6 +2289,26 @@ did not taste sweets earlier, as he is always forest-bound. [1-10-21]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then, having accosted him the women, feigning the observance of some vow, went away, inspired with the fear of his father.
+</details>
+
+<details><summary>Griffith</summary>
+
+And, of the aged saint afraid, 
+Prepared to leave the dell.
+
+With ready guile they told him where 
+Their hermit dwelling lay:
+
+Then, lest the sire should find them there, 
+Sped by wild paths away.
+
+They fled and left him there alone 
+By longing love possessed;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1239,6 +2354,31 @@ they actually feared for the arrival of Rishyasringa's father who may hurl curse
 
 `Then, taking leave of the Brāhmaṇa youth and feigning that they had to perform a religious observance of their own, those women departed under that pretext, terrified of his father.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आपृच्छ्येति । व्रतचर्यां निवेद्य अस्माभिः किञ्चिद्व्रतमनुष्ठेयमस्तीति  
+व्रतानुष्ठानं निवेद्य, तस्मादपदेशाद्व्याजात् । तस्य पितुर्भीताः सत्यो  
+गच्छन्ति स्म
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आपृच्छ्येति । व्रतचर्यां नियमाचरणम् । अपदेशात् व्रतचर्याव्याजात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आपृछ्येति । अपदानामाश्रयरहितानामीशात्स्वामिनः । रक्षकादित्यर्थः । तस्य  
+मुनेः पितुः भीता एव स्त्रियः व्रतचर्यां गमनहेतुकव्याजरूपव्रतकर्तव्यतां  
+निवेद्य उक्त्वा आपृछ्य आज्ञां गृहीत्वा च गच्छन्ति स्वस्थानं यान्ति स्म ।  
+तुशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+व्रतचर्यामिति । मिथ्यैवगत्वास्माभिः किंचिद्व्रतमनुष्ठेयमितिव्रतानुष्ठानं तस्य निवेद्य तस्मात् अपदेशात् व्याजात् । तस्य पितुः ऋषेः विभण्डकात् भीतास्तास्सत्रियो गच्छन्ति स्म
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1248,6 +2388,20 @@ they actually feared for the arrival of Rishyasringa's father who may hurl curse
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And when they had gone, that twice-born one, Kaśyapa’s son, became sad, and suffered from grief of heart and became restless due to sadness.
+</details>
+
+<details><summary>Griffith</summary>
+
+And with a heart no more his own 
+He roamed about distressed.
+
+The aged saint came home, to find 
+The hermit boy distraught,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1285,6 +2439,30 @@ Sage Kaashyapa, is disturbed at heart and even behaved sadly... [1-10-23]
 
 `When all of them had departed, that twice-born son of Kāśyapa&#x27;s line became restless in heart, and tossed about in the pain of separation.&#x27;
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । ततः अस्वस्थचित्तत्वाद्धेतोः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गतास्विति । दुःखात् तासां विश्लेषजात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गतास्विति । सर्वासु तासु गणिकासु गतासु काश्यपस्य कश्यपपुत्रविभाण्डकस्य  
+आत्मजो द्विजो ब्राह्मणः ऋष्यशृङ्ग अस्वस्थहृदयः चलितचित्तः एवासीत् । अत  
+एव दुःखं यथा स्यात्तथा परिवर्तते स्म । नैकत्रातिष्ठदित्यर्थः । चशब्द  
+एवार्थे । दुःखाच्च परिवर्तते इति भट्टसम्मतः पाठः । एतेन  
+ऋषेस्तन्मनस्कत्वं व्यक्तम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अस्वस्थहृदयःअप्रसन्नचित्तश्चासीत् । हियस्मात् दुःखंतादृशजैह्वचाक्षुषादिविषयसुखविश्लेषजं संपरिवर्तते स्म
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1303,6 +2481,26 @@ Returning to that spot the next day, Ṛśyaśṛṅga is invited by the courtes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the next day his mind momentarily running upon it, the graceful son of Vibhāṇḍaka, endowed with prowess, came to that spot where he had encountered the comely courtesans, adorned with ornaments.
+</details>
+
+<details><summary>Griffith</summary>
+
+Revolving in his troubled mind 
+One solitary thought.
+
+'Why dost thou not, my son,' he cried, 
+'Thy due obeisance pay?
+
+Why do I see thee in the tide 
+Of whelming thought to-day?
+
+A devotee should never wear 
+A mien so sad and strange.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1344,6 +2542,27 @@ in mind repetitively about them alone. [1-10-24, 25a]
 
 `Then on the following day, that auspicious son of Vibhāṇḍaka, of mighty ascetic energy, came again to that same spot, pondering in his mind again and again—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत इति । उक्ताद्धेतोः । मनसाचिन्तयन् । तासां दर्शनस्पर्शनगमनादिप्रकारान्स्मरन्नित्यर्थः । तत्र गमनमेतद्धारकमावश्यं भावीति चिन्तयन्नित्यर्थश्च ।
+
+तं कं तत्राह-मनोज्ञा इति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । स्वलङ्कृताः शोभनालङ्कारालङ्कृता अत एव मनोज्ञाः मनोहराः ताः  
+वारमुख्याः गणिकाः यत्र यस्मिन्देशे दृष्टाः ऋषिपुत्रेणावलोकिताः तं देशं  
+वीर्यवांस्तपोबलविशिष्टः स ऋष्यशृङ्ग ततः स्वाश्रमात्परेद्युः आजगाम । स  
+वीर्यवानित्येतस्मादुत्तरम् ऽविभाण्डकसुतः श्रीमान्मनसा चिन्तयन्मुहुःऽ इति  
+श्लोकार्द्धं भट्टसम्मतम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तत एव हेतोः । अपरेद्युश्च तं देशं जगाम । तमिति किमित्यतःमनोज्ञा इत्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1354,6 +2573,17 @@ in mind repetitively about them alone. [1-10-24, 25a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+As soon as they observed him coming, they came forward, and said, Do you, O Brāhmaṇa, come into our hermitage.
+</details>
+
+<details><summary>Griffith</summary>
+
+Come, quickly, dearest child, declare 
+The reason of the change.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1408,6 +2638,31 @@ our hermitage... [1-10-25b, 26]
 
 **26:** `Approaching him, all those women spoke these words to him: &quot;Come, O gentle youth, to our hermitage!&quot;—so they said.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपसृत्य प्रत्युद्गम्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एहीति । अस्माकमाश्रमपदमेहीति पूर्वेणान्वयः । तत्रापि श्रीमान्  
+समृद्धिमान् एष विधिः सत्कारः स्वदेशत्वाद्विशेषेण भविष्यति इति  
+चाब्रुवन्निति योजना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दृष्ट्वैवेति । तदा ऋष्यागमनसमये एव आयान्तं तं विप्रम् ऋष्यशृङ्गं  
+दृष्ट्वैव सर्वास्ताः गणिकाः ततः स्वासनादुपसृत्य प्रत्युद्गम्य इदं वचः  
+ऊचुः
+
+तद्वचनमेवाहः एहीति । हे सौम्य अस्माकमपि आश्रमपदमा समन्ताच्छ्रमनिवर्तकं  
+स्थानमेहि आगच्छ । तत्र तस्मिन्नस्मदाश्रमपदे ऽपि  
+श्रीमान्सर्वसम्पत्तिसमृद्धः एषः फलादिनिचयविशिष्टः विधिः सत्कारविधानं  
+विशेषेण भविष्यतीति अब्रुवन् । चशब्द इत्यर्थे अब्रुवन्नित्यस्यानन्तरं  
+ऽचित्राण्यत्र बहूनि स्युर्मूलानि च फलानि चऽ इति श्लोकार्द्धं भट्टसम्मतम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1417,6 +2672,11 @@ our hermitage... [1-10-25b, 26]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+There are in that asylum diverse kinds of fruits and roots; and there you will surely feed your fill.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1460,6 +2720,27 @@ definitely indeed..." So said the courtesans.[1-10-27]
 
 `&quot;There we have manifold and wondrous roots and fruits in abundance; and there, mostassuredly, this special hospitality-rite shall be performed for you!&quot;
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चित्राणीति । यद्यत्रैव चित्राणि मूलानि फलानि च भवेयुः । संभावनायां लिङ् । अतस्तत्र गमनं व्यर्थमिति चेत्तत्राप्येष विधिः । विचित्रफलमूलभक्षणविधिर्विशेषेणतोऽप्याधिक्येन भविष्यति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एहीति । एष विधिः पूर्वेद्युः कृतो भक्षणप्रदानादिरूपसत्कारः । तत्रापि भविष्यतीति चाब्रुवन्निति सम्बन्धः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एह्याश्रमपदं सौम्य ह्यस्माकमिति चाब्रुवन् ।
+
+चित्राण्यत्र बहूनि स्युः मूलानि च फलानि च ।
+
+तत्राप्येष विधिः श्रीमान् विशेषेण भविष्यति ॥ २६ ॥
+
+एव विधिरितिस्वादिष्टभक्षणादिरूपः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1469,6 +2750,17 @@ definitely indeed..." So said the courtesans.[1-10-27]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon hearing those words of theirs capable of influencing the heart, he became bent upon going, and the women brought him away.
+</details>
+
+<details><summary>Griffith</summary>
+
+And Rishyas'ring, when questioned thus, 
+Made answer in this wise:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1512,6 +2804,30 @@ to go over there, and then those women took him away [to their place in Anga Kin
 
 `Hearing those words spoken by all of them, which went straight to his heart, he resolved to go; and the women thereupon led him away.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्रुत्वा त्विति । गङ्गायां पूर्वस्थापितां नावमारोप्य प्रवाहेणैवाङ्गदेशं निन्युरिति महाभारते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+श्रुत्वेति । हृदयङ्गमं मनोज्ञम् । खश्प्रकरणे "गमेः सुप्युपसङ्ख्यानम्"  
+इति खश् । निन्युः नावमारोप्य गङ्गाप्रवाहेणेति शेषः । तथैव भारते  
+प्रतिपादनात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+श्रुत्वेति । सर्वासां हृदयङ्गमं मनोहरं वचनं श्रुत्वैव गमनाय मतिं निश्चयं  
+चक्रे । तदा तद्गमननिश्चयकाले एव तं ऋषिं स्त्रियः निन्युः । तुचशब्दौ  
+एवार्थौ । अत्र भारतानुरोधान्नयनं नावमारोप्य गङ्गाप्रवाहेण बोध्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हृदयङ्गममिति । खच्प्रकरणे ऽगमेस्सुप्युपसंङ्ख्यानम्ऽ इति खच् । तं च निन्युरिति । गङ्गायां पूर्वस्थापितं नावमारोप्य प्रवहणेनैवाङ्गदेशं निन्युरिति भारते प्रसङ्गात्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1529,6 +2845,11 @@ As Ṛśyaśṛṅga enters Aṅga, Parjanya pours down rain; King Romapāda pro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+When that great-souled Vipra had been brought over, the god, Indra, suddenly poured forth plenteous showers, enlivening the spirits of men.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1566,6 +2887,30 @@ the Rain-god quickly showered rain in Anga kingdom to the delight of the world. 
 
 `At the very moment when that high-souled Brāhmaṇa was being brought into the Aṅga realm, the Rain-God (Parjanya) suddenly poured down rain, gladdening the entire world!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्रेति । अङ्गदेशे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र चानीयमाने तु विप्रे तस्मिन् महात्मनि ।
+
+तत्रेति । तत्र अङ्गदेश इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्रेति । तदा आनयनकाले तत्र रोमपादस्वामिकाङ्गदेशे महात्मनि तस्मिन्विप्रे  
+आनीयमाने एव जगत्प्रह्लादयन्नानन्दयन्नेव देवः सहसा त्वरितं ववर्ष ।  
+तुचशब्दौ एवार्थौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तत्र चाङ्गदेशे तस्मिन्विप्रे आनीयमाने तु देवो ववर्ष
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1575,6 +2920,137 @@ the Rain-god quickly showered rain in Anga kingdom to the delight of the world. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+When the ascetic had arrived, with showers, the king approached him in bumble guise, bending his head to the ground.
+</details>
+
+<details><summary>Griffith</summary>
+
+'O sire, there came to visit us 
+Some men with lovely eyes.
+
+About my neck soft arms they wound 
+And kept me tightly held
+
+To tender breasts so soft and round, 
+That strangely heaved and swelled.
+
+They sing more sweetly as they dance 
+Than e'er I heard till now,
+
+And play with many a sidelong glance 
+And arching of the brow.'
+
+'My son,' said he, 'thus giants roam 
+Where holy hermits are,
+
+And wander round their peaceful home 
+Their rites austere to mar.
+
+I charge thee, thou must never lay 
+Thy trust in them, dear boy:
+
+They seek thee only to betray, 
+And woo but to destroy.'
+
+Thus having warned him of his foes 
+That night at home he spent.
+
+And when the morrow's sun arose 
+Forth to the forest went.
+
+But Rishyas'ring with eager pace 
+Sped forth and hurried to the place
+
+Where he those visitants had seen 
+Of daintly waist and charming mien.
+
+When from afar they saw the son 
+Of Saint Vibhándak toward them run,
+
+To meet the hermit boy they hied, 
+And hailed him with a smile, and cried:
+
+'O come, we pray, dear lord, behold 
+Our lovely home of which we told
+
+Due honour there to thee we'll pay, 
+And speed thee on thy homeward way.'
+
+Pleased with the gracious words they said 
+He followed where the damsels led.
+
+As with his guides his steps he bent, 
+That Bráhman high of worth,
+
+A flood of rain from heaven was sent 
+That gladdened all the earth.
+
+Vibhándak took his homeward road, 
+And wearied by the heavy load
+
+Of roots and woodland fruit he bore 
+Entered at last his cottage door.
+
+Fain for his son he looked around, 
+But desolate the cell he found.
+
+He stayed not then to bathe his feet, 
+Though fainting with the toil and heat,
+
+But hurried forth and roamed about 
+Calling the boy with cry and shout,
+
+He searched the wood, but all in vain; 
+Nor tidings of his son could gain.
+
+One day beyond the forest's bound 
+The wandering saint a village found,
+
+And asked the swains and neatherds there 
+Who owned the land so rich and fair,
+
+With all the hamlets of the plain, 
+And herds of kine and fields of grain.
+
+They listened to the hermit's words, 
+And all the guardians of the herds,
+
+With suppliant hands together pressed, 
+This answer to the saint addressed:
+
+The Angas' lord who bears the name 
+Of Lomapád, renowned by fame,
+
+Bestowed these hamlets with their kine 
+And all their riches, as a sign
+
+Of grace, on Rishyas'ring: and he 
+Vibhándak's son is said to be.'
+
+The hermit with exulting breast 
+The mighty will of fate confessed,
+
+By meditation's eye discerned; 
+And cheerful to his home returned.
+
+A stately ship, at early morn, 
+The hermit's son away had borne.
+
+Loud roared the clouds, as on he sped, 
+The sky grew blacker overhead;
+
+Till, as he reached the royal town, 
+A mighty flood of rain came down.
+
+By the great rain the monarch's mind 
+The coming of his guest divined.
+
+To meet the honoured youth he went, 
+And low to earth his head he bent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1597,6 +3073,29 @@ the Rain-god quickly showered rain in Anga kingdom to the delight of the world. 
 
 `Going forth in person to meet that ascetic Brāhmaṇa who had arrived simultaneously with the rain, that Lord of Men (Romapāda) bowed low in humility and prostrated himself with his head upon the earth.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वर्षेणेति । वर्षेण सहैव विषयं स्वदेशमागतं विप्रं प्रत्युद्गम्य प्रह्वोऽञ्जल्यादिपूर्वं नम्रः । जात इति शेषः । शिरसा महीं गतश्च । साष्टाङ्गनमस्कारं च कृतवानित्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वर्षेणेति । प्रह्वः विनीतः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वर्षेणेति । स प्रसिद्धो नराधिपो रोमपादः वर्षेण वृष्ट्या सहैव विषयं  
+स्वदेशमागतं मुनिं विप्रं प्रत्युद्गम्य प्रत्युद्गमनं कृत्वा प्रह्वः नतिं  
+कुर्वन्नेव शिरसा महीं गतः प्राप्तः । साष्टाङ्गं प्रणामं कृतवानित्यर्थः ।  
+चशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तदा वर्षेण सहैवाभीष्टेन विषयं स्वे देशमागतं प्रत्युज्जगाम । प्रह्वः--शिरसा महीं गतश्च । प्रथमं केवलाञ्जलिपूर्वं साष्टाङ्गनमस्कारं कृतवानिति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1606,6 +3105,21 @@ the Rain-god quickly showered rain in Anga kingdom to the delight of the world. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With his own priest to lead the train, 
+He gave the gift high guests obtain.
+
+And sought, with all who dwelt within 
+The city walls, his grace to win.
+
+He fed him with the daintiest fare, 
+He served him with unceasing care,
+
+And ministered with anxious eyes 
+Lest anger in his breast should rise;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1657,6 +3171,48 @@ with eight body parts touching the ground, indicating his absolute surrender to 
 
 `With a deeply collected mind, he offered him the guest-water (Arghya) according to sacred rule, and besought grace from that foremost of Brāhmaṇas, praying that no wrath might enter the Brāhmaṇa&#x27;s heart.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अर्घ्यं चेति । अर्ध्यादिपूजिताद्विप्रेन्द्रादृष्यशृङ्गात्प्रसादं मयि सापराधेडपि भवान्नित्यप्रसन्नोऽस्त्वित्येवं सौमुख्यं वव्रे । किमर्थमित्यत आह-मेति । अतिजुगुप्सितं गणिकाभिः स्वानयनं व्यवहारकाले ज्ञात्वा तं विप्रमृष्यशृङ्गं तत्पितरं विभाण्डकं च मन्युः क्रोध आविशेत् । स मा प्रविशत्वित्यर्थमिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अर्घ्यं चेति । अर्घः पूजा तदर्थमुदकमर्ध्यम्, "पादार्घाभ्यां च" इति  
+यत्प्रत्ययः । न्यायतः शास्त्रक्रमेण । विप्रेन्द्रात् ऋश्यशृङ्गात् ।  
+प्रसादं गणिकाभिः प्रलोभ्यानयनकृतकोपनिवृत्तिं वव्रे । कथं वव्रे ? विप्रं  
+त्वां मन्युः कोपो माविशेदिति, माविशत्वित्यर्थः । लकारव्यत्ययः । यद्वा  
+विप्रं विभण्डकं मन्युः पुत्रविश्लेषकृतः कोपःमाविशेदिति । एवं प्रसादनादेव  
+विभण्डको न चुकोप पुत्रप्रसादवरणादेव पिता त्रिलोकज्ञस्तुष्यतीति पूर्वमेव  
+मन्त्रिभिर्निर्णीतं चेति बोध्यम् । कथमन्यथा उपायं चिन्तयन्तः प्राज्ञाः  
+अपायमपि न चिन्तयेयुः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अर्ध्यं चेति । वव्रे प्रसादमिति गणिकामुखेनायं व्रती अभ्यानीतः, अतश्शपेदिति भीतः ऋश्यशृङ्गत्प्रसादं वव्रे । अनुगृहाणेत्ययाचतेत्यर्थः । प्रसादप्रार्थनायाः फलमाह मेति । विप्रमृश्यशृङ्गं मन्युर्नाविशत् । यद्वा नाविशदित्यत्र नाविशत्विति लकारव्यत्ययः । इतिशब्दश्चाध्याहार्यः । तथाचेत्थं योजना विप्रं विभण्डकं मन्युर्नाविशत्विति विप्रेन्द्रात् ऋश्यशृङ्गादेवं प्रसादं वव्रे, त्वदानयनेन
+
+त्वत्पितुर्विभण्डकस्य मयि मन्युर्यथा नोदेति तथा स त्वया प्रार्थनीय इति ऋश्यशृङ्गमेव नराधिपः प्रार्थयामासेति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अर्घ्यमिति । सुसमाहितः एकाग्रचित्तो राजा अर्घ्यं पूजार्थमुदकं तस्मै  
+ऋष्यशृङ्गाय न्यायतो यथाविधि प्रददौ । विप्रम् ऋष्यशृङ्गं तत्पितरं च  
+मन्युः प्रलोभ्यानयनजनितः पुत्रवियोगजनितश्च कोपः मा आविशेत् इति हेतोः  
+विप्रेन्द्रात् प्रसादं स्वापराधक्षमापनपूर्वकतत्प्रसन्नतां वव्रे ययाचे ।  
+चशब्दो हेत्वर्थे । विप्रमन्युशब्दौ विनिगमनाविरहेणार्थद्वयबोधकौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वव्र इति । अर्ध्यादिपूजितं तं विप्रं ऋश्यशृङ्गं वव्रे । किं वव्रे ? तस्य प्रसादं--सौमुख्यमेव मह्यं नित्यं प्रसन्नो भव, सापराधे ऽपि मयीति । किमर्थमेवं वरणम् । गणिकाभिः पश्चाव्द्यवहारकाले अतिजुगुप्सितप्रतीताभिर्विलोक्यस्वानयनमन्वीक्ष्य मन्युः ऋश्यशृङ्गं विप्रेन्द्रं मा प्रविशत्विति । ततः प्रसन्नत्वादेव तन्मत्यनुरोधेनान्तःपुरप्रवेशशान्तापरिग्रहतत्सम्बन्धजसन्तोषश्च ॥
+
+सर्वमेतत् बालपिशाचकथोपमं मन्यामहे । कुतः ? अज्ञत्वे प्राकृतवद्वर्षानुग्रहनिग्रहादिशक्त्यभावप्रसङ्गात् । पुत्राद्यर्थं याजनादिप्रवृत्त्ययोगात् ।
+
+स्वपितर्येव निरतिशयनिर्मलब्रह्मचर्यवासतो निखिलवेदशास्त्रज्ञत्वपूर्णतपस्त्वधर्मयोः स्थितयोः, अष्टविधस्त्रीप्रसङ्गपरिहारलक्षणब्रह्मचर्यपरिज्ञाने च स्थिते, स्वस्य च ब्रह्मचर्याश्रमित्वात् तद्भ्रंशे परमानर्थपरिज्ञानवत्वे स्थिते शास्त्रत एव, अन्ततो वचनरस्त्रीणामेव अनुभवात् स्त्र्यादिस्वरूपपरिज्ञाने तत्परिहार्यत्वबुद्धौ दृढं जागरूकायां, कथं नाम कटाक्षेणापि स्त्रीं निरीक्षयेत् कथं च तमुन्मत्तमिव सर्वज्ञं स्त्रीपिशाच्यो विलोभयेयुः ? कुतश्च ताः स्वाश्रमपदं पापयेत् ? पित्राज्ञाभीतः कुतस्तरां प्रपूजयेत् ? पितुरसन्निधिकाले ऽपि कथं च पित्रनुमतिं पितृप्रीतिं चोपेक्ष्य ता अनुयायात् ? कथं च नाम विलोभ्य वा ऽ ऽनीतः ? कुतः पुत्रं पिता नामार्गयत ? कथं च नेत्रीस्तास्तत्प्रयोजकं राजानं च समाधिना वीक्ष्य तत्क्षणादेव न क्रुद्धश्शपेत् ? अतः पिशाचकथोपममिति । अत्रोच्यतेप्रागुक्तरीत्या ऽवर्ज्यप्राप्तसार्वज्ञ्यत्वात् प्राचीनकर्मवशात् स्वजन्मविशेषसंम्बन्धवत् प्रारब्धकर्मवशादेव क्षत्रस्त्रीपरिग्रहकश्मलप्राप्तिरपि सर्वज्ञत्वाज्जानान एव तत्प्राप्तिद्वारभूतवेश्यापिशाच्यश्च विलोभ्यमान इवानुचक्रे । पिता ऽपि सर्वज्ञतमत्वात् कुलवृद्ध्यै सन्तत्यपेक्षत्वात्तेनापि स्वपुत्रस्य क्षात्रक्षेत्रप्राप्तिं विदित्वा उपेक्ष्यैव तद्विवासं नान्विष्ट । अपि तु दशशिरोपहृतसीतां रामवत् अज्ञातपुत्रविदेशगमनेनेव स्थितमिति सर्वमवदातम् । अतस्त्विह कविना ऽन्यनारीनरापरिज्ञानवर्णनं नित्यप्रत्यङ्मुखत्वपूर्णब्रह्मचर्यत्वगुर्वैकायनलौकिकालौकिकसर्वकृत्यत्वादिशुद्धतरपूर्ण ब्रह्मचर्य प्रतिपादनार्थम् । अपूपादेः फलत्वेन मननं च तदशुद्धिनिरासार्थम् । तद्भक्षणादिकं च तासां निजानुकूल्यद्योतनार्थम् । तच्च स्वप्रारब्धभोगशेषतयेत्युक्तमेव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1666,6 +3222,17 @@ with eight body parts touching the ground, indicating his absolute surrender to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And taking him into the inner apartments, and in due form conferring upon him in sober mood his daughter Śāntā, the king became happy.
+</details>
+
+<details><summary>Griffith</summary>
+
+And gave to be the Bráhman's bride 
+His own fair daughter, lotus-eyed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1711,6 +3278,23 @@ then that King Romapada obtained rejoice with a peaceful mind. [1-10-32]
 
 `Leading him into the inner royal apartments and bestowing upon him in marriage according to scriptural ordinance his daughter Śāntā with a tranquil and relieved mind, that King attained supreme joy.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्तरिति । प्रसन्नत्वादेव तदनुज्ञायान्तःपुरं प्रवेश्य हर्षं वृष्टिप्रमृषिसंबन्धजं च ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अन्तःपुरमिति ॥ अन्तःपुरं प्रविश्य प्रवेश्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अन्त इति । स राजा अन्तःपुरं प्रविश्य । ऋषिणा सह अन्तःपुरं गत्वेत्यर्थः ।  
+अस्मै ऋष्यशृङ्गाय शान्तां तन्नामिकां कन्यां शान्तेन मनसा दत्त्वा आहर्षं  
+वृष्टिजनितऋषिसम्बन्धजनितत्वेन प्रवृद्धप्रमोदमवाप
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1720,6 +3304,19 @@ then that King Romapada obtained rejoice with a peaceful mind. [1-10-32]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus the highly powerful Ṛṣyaśṛṅga together with his wife Śāntā, began to live there, respectfully ministered to in regard to every desire.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thus loved and honoured by the king,
+The glorious Bráhman Rishyas'ring
+Passed in that royal town his life
+With S'ántá his beloved wife.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1774,6 +3371,41 @@ Rishyasringa to King Dasharatha.] [1-10-33]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 `Thus, reverently honored with the fulfillment of every desire, Ṛśyaśṛṅga of mighty splendor dwelt there together with his wife Śāntā.&#x27;
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवमिति । ननु गणिकास्पर्शतत्स्पृष्टफलभक्षणादिभिरस्य तपोहानौ कथं तद्गमनमात्रेण वृष्टिः । न च स्त्रीत्वायज्ञानान्न तपोहानिः । ईषद्वोषस्तु तपसैव दग्ध इति वाच्यम् । निर्मलब्रह्मचर्येण विदितनिखिलवेदशास्त्रतत्त्वस्य शास्त्रतः स्त्रीस्वरूपज्ञानस्य ब्रह्मचर्ये तत्परिहारज्ञानस्य च दुर्निवारत्वात्, वने वनचरस्त्रीणामनुभवाच्च । सर्वथाङ्गत्वेऽनुग्रहशक्त्यभावपत्तेश्चेति चेन्न । निर्मलब्रह्मचर्येण ब्रह्मज्ञतया सर्वत्र ब्रह्मदृष्ट्या च दोषलेशास्याप्यस्पर्शात् । प्रारब्धवशात्क्षत्रियस्त्रीसंबन्धं भाविनं तद्धारकं जानन्नेव गणिकाभिस्तथा व्यवजह्वे तासां भयानूत्पत्तये । अत एव ऽन तेनऽ इति नवमश्लोके तथा व्यवह्रियत इति शेषः पूरितोऽस्माभिः प्राक् । एतत्सर्वं जानन्पितापि तमनुयाय न शप्तवान् । राजानमित्येवात्र तत्त्वम् । अनेन तत्त्वज्ञस्य सर्वदोषासंबन्धो ध्वनितः । ब्रह्मज्ञे दानसंकल्पमात्रेण फलसिद्धिरित्यादि च सूचितम् । यत्तु क्वचिद्विभाण्डकस्य पुत्रान्वेषणं क्रोधेन ततो मार्गे ऋष्यशृङ्गाय
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं स न्यवसत्तत्र सर्वकामैः सुपूजितः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमुक्तप्रकारेण सर्वकामैः सर्वैरिच्छाविषयीभूतपदार्थैस्तु पूजितः  
+अत्यन्तं सत्कृतः महातेजाः परमतेजस्वी ऋष्यशृङ्गः शान्तया भार्यया सह तत्र  
+रोमपादपुरे सन्न्यवसत् । सुखपूर्वकं
+
+निवासं चकारेत्यर्थः । अत्र महातेजा इत्युक्त्या ऋषेः  
+गणिकास्पर्शजन्यदोषासंसर्गत्वं ध्वनितम् । तेन रामोपासनायाः प्रभावातिशयः  
+सूचितः । अत्रार्थै ऽयथा विधिनिषेधौ हि मुक्तं नैवोपसर्पतः । तथा न  
+स्पर्शतो रामोपासकं विधिपूर्वकम्ऽ इत्यादिवचनं सानुकूलम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं स न्यवसत्तत्र सर्वकामैस्सुपूजितः ।
+
+ऋश्यशृङ्गो महातेजाः शान्तया सह भार्यया ॥ ३२ ॥
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे दशमः सर्गः
+
+--
+
+द्वात्रिंशत् (३२) । आहत्य शतांग (३६५) मानम्
 </details>
 </details>
 

@@ -45,6 +45,12 @@ Embracing Sugrīva, Rāma likens his natural loyalty to Indra's rain, the sun's 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then Ráma, best of all who guide 
+Their steps by duty, thus replied:
+</details>
+
 <details><summary>मूलम्</summary>
 
 इति ब्रुवाणं सुग्रीवं रामो धर्मभृतां वरः ।  
@@ -81,6 +87,26 @@ in this way suppliantly adjoining palms at Rama. [3-39-1]
 
 Embracing with both arms Sugrīva, who was speaking thus with joined palms (_kṛtāñjalim_), Rāma, best of upholders of righteousness (_dharmabhṛtāṃ varaḥ_), replied:
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+केचिच्छङ्कुभिः । केचिदर्बुदैः । केचिन्मध्यैः । केचिदन्तैरावृता आगमिष्यन्ति । केचिद्भरयः समुद्रैरावृता आगमिष्यन्ति केचित्पराधैरावृता आगमिष्यन्तीति योजना । संख्यालक्षणमुक्तं ज्योतिःशास्त्रे-"एकं दशशत मस्मात्सहस्रमयुतं ततः परं लक्षम् । प्रयुतं कोटिमथार्बुदवृन्दे खर्वं निखर्वं च । तस्मान्महासरोजं शङ्कुं सरितांपतिं त्वन्तम् । मध्यं पराधमाहुर्यथोत्तरं दशगुणं तथा ज्ञेयम्" इति । हरियूथपा इत्येतत्प्रथमान्तविशेषणत्वेन सर्वत्र संबध्यते ॥ ३२-३४ ॥ तत इति । प्रबुद्धनीलोत्पलतुल्यदर्शनः विकसित नीलोत्पल दर्शनीयवर्णः ।  
+३५ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायभूषणे मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने अष्टात्रिंशः सर्गः ।  
+३८ ॥ अथ सर्ववानरसेनासमागम एकोनचत्वारिंशो-इति ब्रुवाणमित्यादि ।  
+शङ्कुसहस्रमर्बुदम्, अर्बुदादशगुणं मध्यम्, अस्मादशगुणोऽन्तः, अस्मादिंशतिगुणः समुद्रः, अस्मात्त्रिंशद्गुणः पराधः । शतादयः पराधान्ताः शब्दाः सङ्घचा वाचकाः ॥ ३२-३४ ॥ तत इति । प्रबुद्धनीलोत्पलतुल्यदर्शनः विकसितनीलोत्पल वर्दर्शनीयवर्णः ।  
+३५ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकायां किष्किन्धाकाण्डव्याख्यायामष्टात्रिंशः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ सर्ववानरसेनासमागम एकोनचत्वारिंशे इति ब्रुवाणमित्यादि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुग्रीवप्रार्थनानन्तरकालिकं रामवृत्तान्तमाह इतीत्यादिभिः । धर्मभृतां वरो  
+रामः इति बुवाणं सुग्रीवं बाहुभ्यां संपरिष्वज्य प्रत्युवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -92,6 +118,21 @@ Embracing with both arms Sugrīva, who was speaking thus with joined palms (_k�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'What marvel if Lord Indra send 
+The kindly rain, O faithful friend?
+
+If, thousand-rayed, the God of Day 
+Drive every darksome cloud away?
+
+Or, rising high, the Lord of Night 
+Flood the broad heaven with silver light?
+
+What marvel, King, that one like thee 
+The glory of his friends.should be?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -152,6 +193,38 @@ his indigent-friend, there is no wonder. [3-39-2, 3]
 
 **3:** ‘that the moon by its lustre renders the night spotless (_nirmalām_), O gentle one; or that one like you (_tvadvidhaḥ_) brings joy to his friends, O scorcher of foes—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+त्वद्विधः त्वत्सदृशः सत्पुरुषः मित्राणां प्रतिकुर्यात् प्रत्युपकारं कुर्यात् न तच्चित्रमिति सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यदिन्द्र इत्यादि । त्वद्विधः त्वादृशः सत्पुरुषः । मित्राणां  
+प्रतिकुर्यात् प्रत्युपकारं कुर्यात् न तच्चित्रमिति सम्बन्धः । शोभनं  
+प्रत्युपकाररूपम् । सुहृत् शोभनहृदयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+॥ ४।३९।१,२ ॥
+
+त्वद्विधः त्वत्सदृशः सत्पुरुषः मित्राणां प्रतिकुर्यात् प्रत्युपकारं कुर्यात् न तच्चित्रमिति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह यदिति । वर्षं जलं यदिन्द्रो वर्षते, आदित्यः नभ आकाशं यत्  
+वितिमिरं कुर्यात्, चन्द्रमाः प्रभया रजनीं रात्रिं निर्मलां कुर्यात्,  
+त्वद्विधः त्वत्सदृशो धर्मात्मा मित्राणां प्रीतिं कुर्यात्, तच्चित्रं न  
+वर्षणादेस्तत्तत्स्वभावसिद्धत्वान्नाश्चर्यमित्यर्थः । श्लोकद्वयमेकान्वयि  
+॥ ४।३९।२,३ ॥
+
+एवमिति । एवम् इन्द्रादिवर्षणादेरिव शोभनं कर्म त्वयि भवेत् त्वया  
+निष्पाद्येत तच्चित्रं न शोभनकर्तृत्वस्य त्वयि स्वभावसिद्धत्वादित्यर्थः,  
+प्रियवादिनं त्वामहं जानामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -161,6 +234,12 @@ his indigent-friend, there is no wonder. [3-39-2, 3]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No marvel, O my lord, that thou 
+Hast shown thy noble nature now.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -205,6 +284,20 @@ the worthwhile, will not be a wonder but natural. I am aware that you have alway
 
 ‘even so, that such noble conduct (_śobhanam_) abides in you is no matter of wonder, O gentle one; I know you, O Sugrīva, to be ever a speaker of kindly words (_priyavādinam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हे सौम्य! त्वयि यच्छोभनं प्रत्युपकारलक्षणं भवेत् एतन्न चित्रमिति सम्बन्धः ।
+
+सुहृत शोभनहृदयः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+हे सौम्य त्वयि यच्छोभनं प्रत्युपकारलक्षणं भवेत् एतन्न चित्रमिति सम्बन्धः
+
+सुहृत् शोभनहृदयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -214,6 +307,15 @@ the worthwhile, will not be a wonder but natural. I am aware that you have alway
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thy heart, Sugriva, well I know: 
+Naught from thy lips but truth may flow,
+
+With thee for friend and champion all 
+My foes beneath my arm will fall.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -257,6 +359,12 @@ proffer a helping hand to me as a good-hearted friend of mine. [3-39-5]
 
 ‘Having you as my ally (_tvatsanāthaḥ_), O friend, I shall conquer all my enemies in battle (_saṃkhye_); you yourself, my loving friend (_suhṛn mitram_), ought to render me assistance.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्वदिति । त्वत्सनाथः त्वयैवाभीष्टप्रापकसहितो ऽहं संख्ये संग्रामे अरीन्  
+जेतास्मि अतः मे सुहृन्मित्रं त्वं सहायं कर्तुमर्हसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -266,6 +374,18 @@ proffer a helping hand to me as a good-hearted friend of mine. [3-39-5]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The Rákshas, when my queen he stole, 
+Brought sure destruction on his soul,
+
+Like Anuhláda who beguiled 
+Queen Sachí called Puloma's child.
+
+Yes, near, Sugriva, is the day 
+When I my demon foe shall slay,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -321,6 +441,33 @@ got a name Pulomajit.
 
 ‘To his own destruction (_ātmavināśāya_) did that vilest of Rākṣasas carry off Maithilī by deceit (_vañcayitvā_), just as Anuhlāda carried off Śacī, daughter of Puloman (_paulomīm_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+जहारेति । अत्रेन्द्रेणेप्सितां पौलोमीं तत्पितुः पुलोमस्यानुमत्या तामनुह्लादो जहार । इन्द्रस्त्वनुमन्तारं पुलोमं हत्वा ततः तां प्रत्यानीतवानिति पौराणिकी प्रसिद्धिरनुसन्धेया ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जहारेति । इन्द्रेण ईप्सितां पौलोमीं तत्पितुः पुलोमस्यानुमत्या ऽनुह्लादो  
+जहार । इन्द्रस्त्वनुमन्तारं पुलोमं हत्वा तां पुनरानीयोदवहदिति पौराणिकी  
+कथा ज्ञेया ॥ ४।३९।६,७ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+जहारेति । अत्रेन्द्रेणेप्सितां पौलोमीं तत्पितुः पुलोमस्यानुमत्या तामनुह्लादो जहार । इन्द्रस्त्वनुमन्तारं पुलोमं हत्वा ततः तां प्रत्यानीतवानिति पौराणिकी प्रसिद्धिरनुसन्धेया ॥ ४।३९।६,७ ॥
+
+एतस्मिन्निति । एतस्मिन्नन्तरे रामसुग्रीवसंल्लापावसरे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जहारेति । राक्षसाधमो रावणः मैथिलीं वञ्चयित्वा आत्मविनाशाय जहार । तत्र  
+दृष्टान्तः पौलोमीं पुलोमदुहितरं शची तदभिधामिन्द्राणीम् अनुह्लादो यथा,  
+शचीपितरं स्वानुमते कृत्वा शचीमनुह्लादो जहार । इन्द्रस्तदज्ञात्वा  
+अनुह्लादं शचीपितरं च निहत्य शची निनायेति पौराणिकी प्रसिद्धिः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -338,6 +485,16 @@ As Rāma vows to slay Rāvaṇa like Indra slaying Puloman, a blinding dust-clou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As conquering Indra in his ire 
+Slew Queen Paulomi's haughty sire.' [^gr4_4_39_p1_n1] [^gr4_4_39_p1_n2]
+
+[^gr4_4_39_p1_n1]: Anuhláda or Anuhráda is one of the four sons of the mighty Hiranyakasipu, an Asur or a Daitya son of Kasyapa and Diti and killed by Vishnu in his incarnation of the Man-Lion Narasinha. According to the Bhágavata Purána the Daitya or Asur Hiranyakasipu and Hiranyáksha his brother, both killed by Vishnu, were born again as Rávan and Kumbhakarna his brother.'
+
+[^gr4_4_39_p1_n2]: Putoma, a demon, was the father-in-law of Indra who destroyed him in order to avert an imprecation. Paulomit is a patronymic denoting Sachi the daughter of Puloma.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -382,6 +539,12 @@ to Sugreeva, but... [3-39-7]
 
 ‘Before long (_nacirāt_) I shall slay that Rāvaṇa with sharpened arrows, just as Śatakratu, slayer of foes, slew the arrogant father of Paulomī (_paulomyāḥ pitaram_)!’
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । रावणं निशितैः शरैः पौलोम्याः पितरं शतक्रतुरिवाहं न चिरात् शीघ्रं  
+वधिष्यामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -391,6 +554,24 @@ to Sugreeva, but... [3-39-7]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He ceased: thick clouds of dust rose high 
+To every quarter of the sky:
+
+The very sun grew faint and pale 
+Behind the darkly-gathering veil.
+
+The mighty clouds that hung o'erhead 
+From east to west thick darkness spread,
+
+And earth to her foundations shook 
+With hill and forest, lake and brook.
+
+Then hidden was the ground beneath 
+Fierce warriors armed with fearful teeth,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -416,6 +597,19 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 In the meantime (_etasminn antare_), a cloud of dust (_rajaḥ_) rose up on all sides, obscuring in the sky the hot, fierce radiance of the thousand-rayed sun (_sahasrāṃśoḥ_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+समभिवर्तत समभ्यवर्तत । मूर्च्छता व्याप्तु दिति पौराणिकी कथा ज्ञेया ।  
+एतस्मिन्नन्तरे रामसुग्रीवसंलापावसरे ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एतस्मिन्निति । एतस्मिन्नन्तरे रामसुग्रीवसंवादसमये उष्णं तीव्रमसहमानं  
+सहस्रांशोः सूर्यस्य प्रभां छादयत् रजः वानरसेनोत्थधूलिः समभिवर्तत  
+समभ्यवर्तत
 </details>
 </details>
 
@@ -483,6 +677,12 @@ and forests has wobbled. [3-39-9]
 
 In the meantime (_etasminn antare_), a cloud of dust (_rajaḥ_) rose up on all sides, obscuring in the sky the hot, fierce radiance of the thousand-rayed sun (_sahasrāṃśoḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दिश इति । तेन रजोजनितेन तमसा अन्धकारेण पर्याकुलाः व्याप्ता दिश आसन् अत  
+एव सशैलवनकानना मही चचाल
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -492,6 +692,12 @@ In the meantime (_etasminn antare_), a cloud of dust (_rajaḥ_) rose up on all 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Hosts numberless, each lord in size 
+A match for him who rules the skies:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -513,6 +719,22 @@ In the meantime (_etasminn antare_), a cloud of dust (_rajaḥ_) rose up on all 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the entire earth was covered over (_saṃchāditā_) by countless leapers of mighty strength and sharp fangs (_tīkṣṇadaṃṣṭraiḥ_), resembling lordly mountains (_nagendrasaṃkāśaiḥ_)—
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यदिन्द्र इत्यादि । त्वद्विधः त्वादृशः सत्पुरुषः । मित्राणां प्रतिकुर्यात् प्रत्युपकारं कुर्यात् न तच्चित्रमिति संबन्धः । शोभनं प्रत्युपकारूपम् । सुहृत् शोभनहृदयः ॥ २-५ ॥ जहारेति । इन्द्रेण ईप्सितां पौलोमीं तत्पितुः पुलोमस्य अनुमत्याऽनुह्लादो जहार । इन्द्रस्त्वनुमन्तारं पुलोमं हत्वा तां पुनरानीयोदवह ।  
+अथ सेनासमुदायव्याप्तिमाह--तत इति । ततः रजोव्याप्त्य नन्तरम् ।  
+ततः रजोव्याप्यनन्तरम् । अनेन श्लोकेन सेनासमुदाय व्याप्तिरुच्यते ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः रजोजनितान्धकारव्याप्त्यनन्तरं नगेन्द्रसंकाशैः  
+महापर्वतनसदृशैः नादेयैः नदीभवैः प्लवङ्गमैः पार्वतेयैश्च हरियूथपैः  
+सामुद्रैश्च हरियूथपैर्वानरैः वनवासिभिश्च हरिभिः  
+हेमकृतालयैर्हेमाचलवासिभिश्च वानरैर्निमेषान्तरमात्रेण कृत्स्ना भूमिः  
+सञ्छादिता ऽभवत् । श्लोकचतुष्टयमेकान्वयि
 </details>
 </details>
 
@@ -545,6 +767,24 @@ Then the entire earth was covered over (_saṃchāditā_) by countless leapers o
 
 within the mere blink of an eye (_nimeṣāntaramātreṇa_), by those monkey troop-leaders (_hariyūthapaiḥ_), by monkeys and monkey commanders attended by retinues of hundreds of crores (_koṭīśataparīvāraiḥ_),
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निमेषेति । ततः सेनासमुदायव्याप्त्यनन्तरम् । नादेयैः नदीतीरवनभवैः । पार्वतीयैः पर्वतोत्पन्नैः । वनचारिभिः आवृतेति पूर्वेण न्वयः ॥ ११--१४ ॥ तत इति । तारायाः पिता सुषेणः ।  
+ततः सेनासमुदायव्याप्यनन्तरम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ सेनासमुदायव्याप्तिमाह तत इति । ततः रजोव्याप्त्यनन्तरम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ततः रजोव्याप्त्यनन्तरम् । अनेन श्लोकेन सेनासमुदायव्याप्तिरुच्यते
+
+ततः सेनासमुदायव्याप्त्यनन्तरम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -554,6 +794,14 @@ within the mere blink of an eye (_nimeṣāntaramātreṇa_), by those monkey tr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From many a sea and distant hill, 
+From rock and river, lake and rill.
+
+Some like the morning sun were bright.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -576,6 +824,24 @@ within the mere blink of an eye (_nimeṣāntaramātreṇa_), by those monkey tr
 
 by mighty monkeys dwelling by rivers (_nādeyaiḥ_), on mountains (_pārvateyaiḥ_), and along the oceans (_sāmudraiḥ_), thundering like clouds (_meghanirhrādaiḥ_), and by others inhabiting the forests,
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नादेयैः नदीतीर वनभवैः । "नद्यादिभ्यो ठक्" । पार्वतीयैः "पर्वताच्छः" । सामुद्रैः "तत आगतः" इत्यण् प्रत्ययः । अन्यैश्च वनचारिभिरावृतेति पूर्वेण सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निमिषेति । ततः सेनासमुदायव्याप्त्यनन्तरम् । नादेयैः नदीतीरवनभवैः ।  
+पार्वतीयैः पर्वतोत्पन्नैः । वनचारिभिः आवृतेति पूर्वेणान्वयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नादेयैः नदीतीरवनभवैः । "नद्यादिभ्यो ढक्" । पार्वतीयैः "पर्वताच्छः" । सामुद्रैः "तत आगतः" इत्यण् प्रत्ययः । अन्यैश्च वनचारिभिरावृतेति पूर्वेण सम्बन्धः ॥ ४।३९।१२,१३ ॥
+
+वानरमात्रागमनमुक्त्वा इदानीं तत्तत्सङ्ख्याविशिष्टकपिवरागमनमाह कोटीत्यादिना
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -593,6 +859,14 @@ First to appear are the great monkey commanders: Śatabali with ten thousand cro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Some, like the moon, were silver white:
+
+These green as lotus fibres, those 
+White-coated from their native snows.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -658,6 +932,12 @@ and by monkeys colored like the newly risen sun, pale-gleaming as the moon (_śa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then S'atabali came in view 
+Girt by a countless retinue.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कोटीसहस्रैर्दशभिः श्रीमान् परिवृतस्तदा ।  
@@ -700,6 +980,12 @@ crores of vanara-s, came into the view of Rama and others. [3-39-14]
 
 Surrounded then by ten thousand crores (_koṭīsahasrair daśabhiḥ_), the glorious, heroic monkey named Śatabali came into view (_pratyadṛśyata_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव विशदयन्नाह कोटीति । दशभिः कोटीसहस्रैः परिवृतः शतवलिर्नाम वानरः  
+प्रत्यदृश्यत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -709,6 +995,12 @@ Surrounded then by ten thousand crores (_koṭīsahasrair daśabhiḥ_), the glo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Like some gold mountain high in air 
+Tárá's illustrious sire was there.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -751,6 +1043,27 @@ thousands of crores of vanara-s. [3-39-15]
 
 Next, the valiant father of Tārā [Suṣeṇa], gleaming like a mountain of gold (_kāñcanaśailābhaḥ_), came into view attended by many thousands of crores.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तत इति । ताराया पिता सुषेणः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । तारायाः पिता सुषेणः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । तारायाः पिता सुषेणः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । अनेकैः बहुसाहस्रैः कोटिभिश्च वानरैः सह तारायाः पिता सुषेणः  
+प्रत्यदृश्यत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -760,6 +1073,12 @@ Next, the valiant father of Tārā [Suṣeṇa], gleaming like a mountain of gol
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There Rumá's father, far-renowned, 
+With tens of thousands ranged around.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -803,6 +1122,17 @@ another thousand crores of vanara-s following him. [3-39-16]
 
 Accompanied likewise by another thousand crores, the mighty father of Rumā [Tāra], father-in-law of Sugrīva (_sugrīvaśvaśuraḥ_), arrived—
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रुमायाः पिता तारः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तथेति । परेणान्येन उत्कृष्टेन वा कोटीनां सहस्रेण समन्वितः रुमायाः पिता  
+संप्राप्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -814,6 +1144,18 @@ Accompanied likewise by another thousand crores, the mighty father of Rumā [Tā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There, tinted like the tender green 
+Of lotus filaments, was seen,
+
+Compassed by countless legions, one 
+Whose face was as the morning sun,
+
+Hanúmán's father good and great, 
+Kesarí, wisest in debate.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -872,6 +1214,15 @@ vanara-s, then came into view associated with thousands and thousands of armies 
 
 **18:** Accompanied by many thousands [of crores] of monkeys, the glorious Kesarī, father of Hanūmān (_pitā hanumataḥ_), came into view.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पद्मेति । वानराणामनेकैर्बहुसाहस्रैः समन्वितः पद्मकेसरसंकाशः हनूमतः पिता  
+केसरी प्रत्यदृश्यत । श्लोकद्वयमेकान्वयि ॥ ४।३९।१७,१८ ॥
+
+गोलाङ्गूलेति । वानराणां कोटिसहस्रेण वृत्तः गोलाङ्गूलमहाराजः  
+गोलाङ्गूलाधिपतिः गवाक्षः तदभिधवानरः अदृश्यते
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -889,6 +1240,12 @@ Next arrive Gavākṣa, sovereign of the golāṅgūlas, Dhūmra, lord of the be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There the proud king Gaváksha, feared 
+For his strong warrior arm, appeared.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -941,6 +1298,12 @@ Gavākṣa of formidable valor, great king of the cow-tailed _golāṅgūla_ ape
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+There Dhúmra, mighty lord, the dread 
+Of foes, his ursine legions led.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ऋक्षाणां भीमवेगानां धूम्रः शत्रुनिबर्हणः ।  
@@ -976,6 +1339,18 @@ which have frightful fastness. [3-39-20]
 
 Dhūmra, destroyer of foes (_śatrunibarhaṇaḥ_), approached surrounded by two thousand crores (_koṭisahasrābhyāṃ dvābhyām_) of bears of terrible speed.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वता ।  
+व्याप्नुवता ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ऋक्षाणामिति । ऋक्षाणां द्वाभ्यां कोटिसहस्राभ्यां वृतः धूम्रस्तदभिधः  
+समभिवर्तत समभ्यवर्तत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -985,6 +1360,12 @@ Dhūmra, destroyer of foes (_śatrunibarhaṇaḥ_), approached surrounded by tw
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There Panas, first for warlike fame, 
+With twenty million warriors came.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1028,6 +1409,17 @@ who are beaming forth like gigantic mountains. [3-39-21]
 
 The troop-commander named Panasa of great prowess arrived, surrounded by three crores (_tisṛbhiḥ koṭibhiḥ_) of formidable [monkeys] resembling great mountains.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+महाचलेति । तिसृभिः कोटिभिरुपलक्षितैर्महाचलनिभैर्वानरैर्वृत इति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+महाबलेति । महाबलनिभैः महाबलेन प्रकाशमानैः तिसृभिः कोटिभिर्वृतः पनसो नाम  
+यूथपः आजगाम
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1037,6 +1429,12 @@ The troop-commander named Panasa of great prowess arrived, surrounded by three c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There glorious Níla, dark of hue, 
+Arrayed his countless troops in view.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1083,6 +1481,11 @@ crores of vanara-s that are selfsame to their leader. [3-39-22]
 
 This huge-bodied troop-commander named Nīla, shaped like a mass of dark collyrium (_nīlāñjanacayākāraḥ_), came into view surrounded by ten crores.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नीलेति । दशभिः कोटिभिर्वृतः नीलो नाम यूथपः अदृश्यत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1092,6 +1495,12 @@ This huge-bodied troop-commander named Nīla, shaped like a mass of dark collyri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There moved lord Gavaya brave and bold, 
+Resplendent like a hill of gold,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1134,6 +1543,11 @@ surrounded by five crores of vanara-s. [3-39-23]
 
 Then the troop-commander named Gavaya of great valor, gleaming like a mountain of gold (_kāñcanaśailābhaḥ_), arrived surrounded by five crores.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । पञ्चभिः कोटिभिर्वृतः गवयो नाम यूथपः आजगाम
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1143,6 +1557,12 @@ Then the troop-commander named Gavaya of great valor, gleaming like a mountain o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And near him Darímukha stood 
+With millions from the hill and wood
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1188,6 +1608,12 @@ drawing nigh of him. [3-39-24]
 
 And the mighty troop-commander Darīmukha arrived then, surrounded by a thousand crores, and stationed himself beside Sugrīva (_sugrīvaṃ samavasthitaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दरीमुख इति । कोटिसहस्रेण वृतः दरीमुखो यूथपः सुग्रीवं समुपस्थितः सन्  
+अभ्याययौ
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1205,6 +1631,12 @@ The Aśvins' sons Mainda and Dvivida, Gaja, the bear-king Jāmbavān, Rumaṇa, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And *Dwivid famed for strength and speed, 
+And Mamda, both of Asvin seed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1247,6 +1679,11 @@ vanara-s. [3-39-25]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Both Mainda and Dvivida, the two mighty sons of the Aśvins (_aśviputrau_), came into view attended by a thousand crores of crores (_koṭikoṭisahasreṇa_) of monkeys.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मैन्द इति । वानराणां कोटकोटिसहस्रेण मैन्दो द्विविदश्च उभौ अदृश्यताम्
 </details>
 </details>
 
@@ -1309,6 +1746,28 @@ And the mighty hero Gaja of great splendor arrived in the presence of Sugrīva, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+There Gaja, strong and glorious, led 
+The countless troops around him spread,
+
+And Jámbaván the king whose sway 
+The bears delighted to obey, [^gr4_4_39_p2_n1] [^gr4_4_39_p2_n2] [^gr4_4_39_p2_n3] [^gr4_4_39_p2_n4] [^gr4_4_39_p2_n5]
+
+[^gr4_4_39_p2_n1]: "Observe the variety of colours which the poem attributes to all these inhabitants of the different mountainous regions, some white, others yellow, &c. Such dif- ferent colours were perhaps peculiar and distinctive characteristics of those various races." GORRESSIO.
+
+[^gr4_4_39_p2_n2]: Sushen.
+
+[^gr4_4_39_p2_n3]: Tara.
+
+[^gr4_4_39_p2_n4]: Kesari was the husband of Hanumnán's mother, and is here called his father.
+
+[^gr4_4_39_p2_n5]: "I here unite under one heading two animals of but which from some gross resemblances, probably helped by an equivoque in the language, are closely affiliated in the Hindoo myth.....a reddish colour of the skin, want of symmetry and ungainliness of form, strength in hugging with the fore paws or arms, the faculty of climbing, shortness of tail(?), sensuality, capacity of instruction in dancing and in music, are all characteristics which more or less distinguish and meet in bears as well as in monkeys In the Rámáyanam, the wise Jámnavant, the Odysseus of the expedition of Lanká, is called now king of the bears (rikshaparthivah), now great monkey (Mahákapih). DeGubernatis: Zoological Mythology, Vol. II. p. 97.
+
+With swarming myriads onward pressed 
+True to his lord Sugríva's hest;
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] ऋक्षराजो महातेजा जाम्बवान्नाम नामतः ।  
@@ -1349,6 +1808,12 @@ spreading around him and stood firm under the control of Sugreeva. [3-39-27]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The king of bears (_ṛkṣarājaḥ_) of great splendor, Jāmbavān by name, encompassed by ten crores (_koṭibhir daśabhir vyāptaḥ_), stood at Sugrīva&#x27;s command.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+गज इति । तिसृभिः कोटिभिर्वृतः गजस्तदभिधः दशभिः कोटिभिर्व्याप्तो  
+जाम्बवान् नाम च सुग्रीवस्य वशे स्थितः । सार्धश्लोक एकान्वयी
 </details>
 </details>
 
@@ -1400,6 +1865,17 @@ highly venturesome. [3-39-28]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 The radiant and mighty Rumaṇa by name, surrounded by valiant monkeys, arrived swiftly encompassed by a hundred crores (_koṭīśatasamāvṛtaḥ_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । तारः रुमापितुरन्यः कश्चित्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रुमण्वानिति । कोटीशतसमावृतः विक्रान्तो ऽतिबलवान् रुमण्वान् नाम वानरः  
+वानरेश्वरमागतः प्राप्तः
 </details>
 </details>
 
@@ -1455,6 +1931,13 @@ him at his behind. [3-39-29]
 
 Then Gandhamādana arrived, followed behind (_pṛṣṭhato &#x27;nugataḥ_) by a hundred thousand times a thousand crores of monkeys.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । कोटिसहस्राणां वानराणां शतेन सहस्रेण लक्षेणेत्यर्थः । वृतः  
+पृष्ठतो ऽनुगतः पश्चाच्चलितः । किंच पृष्ठतो ऽनुगता अनुचरा यस्य स  
+गन्धमादनः प्राप्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1464,6 +1947,12 @@ Then Gandhamādana arrived, followed behind (_pṛṣṭhato &#x27;nugataḥ_) b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And princely Ruman, dear to fame, 
+Led millions whom no hosts could tame,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1509,6 +1998,11 @@ padma legions and a hundred shanku legions of vanara-s.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Crown Prince Aṅgada (_yuvarājo &#x27;ṅgadaḥ_), equal in valor to his father (_pitus tulyaparākramaḥ_), arrived surrounded by a thousand _padmas_ and a hundred _śaṅkus_.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । पद्मसहस्रेण शङ्कुशतेन च वृतो युवराजो ऽङ्गदः प्राप्तः
 </details>
 </details>
 
@@ -1572,6 +2066,24 @@ a distance with five crore monkeys. [3-39-31]
 
 Then Tāra, radiant as the stars (_tārādyutiḥ_), was seen from afar (_dūrataḥ paryadṛśyata_) with five crores of monkeys of formidable valor.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स्तारो हरिर्भीमपराक्रमः इति पाठः ।  
+३२–३४ ॥ कैलासेति । कोटिसहस्रेणो पलक्षितैर्वानरैर्वृत इति संबन्धः ।  
+इन्द्रेति । तैः एकादशकोटिसङ्ख्याकैः कपिभिरित्यर्थः ॥ ३२–३४ ॥ कैलासेति । कोटिसहस्रेणोपलक्षितैः वानरैर्वृत इति सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । ताराद्युतिः नक्षत्रतुल्यप्रभः । तारः रुमायाः पितुरन्यो ऽयम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । पञ्चभिर्हरिकोटीभिर्हरिभिस्तारस्तदभिघः पर्यदृश्यत । नीलघटवान्  
+घटवानितवद्बोधः किं च पञ्चभिर्हरिभिः हरिकोटीभिश्च तारः पर्यदृश्यतेत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1627,6 +2139,17 @@ by selfsame vanara troopers. [3-39-32]
 
 The wise and heroic troop-commander Indrajānu (_indrajānuḥ kavir vīraḥ_), lord of eleven crores (_ekādaśānāṃ koṭīnām īśvaraḥ_), came into view surrounded by them.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इन्द्रेति । तैः एकादशकोटिसङ्घ्याकैः कपिभिरित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इन्द्रभानुरिति । एकादशानां कोटीनामीश्वरः तैः संवृतश्च इन्द्रभानुर्यूथपः  
+प्रत्यदृश्यत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1677,6 +2200,11 @@ aayuta-s of vanara legions. [3-39-33]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Next arrived Rambha, resembling the newly risen sun (_taruṇādityasaṃnibhaḥ_), surrounded by ten thousand (_ayutena_), a thousand, and a hundred.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । अयुतेन सहस्रेण च शतेन च वृतः रम्भस्तदभिधो ऽनुप्राप्तः
 </details>
 </details>
 
@@ -1732,6 +2260,11 @@ of vanara-s. [3-39-34]
 
 Then the mighty, heroic troop-commander, the monkey named Durmukha, came into view surrounded by two crores (_koṭībhyāṃ dvābhyām_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । द्वाभ्यां कोटीभ्यां परिवृतो दुर्मुखो नाम यूथपतिः प्रत्यदृश्यत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1782,6 +2315,21 @@ Kailash and whose bravery is formidable. [3-39-35]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Surrounded by a thousand crores of monkeys of formidable valor, shaped like the peaks of Kailāsa (_kailāsaśikharākāraiḥ_), Hanūmān came into view.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कैलासेति । कोटिसहस्रेणोपलक्षितैर्वानरैर्वृत इति सम्बन्धः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कैलासेति । कोटिसहस्रेणोपलक्षितैः वानरैर्वृत इति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कैलासेति । कोटिसहस्रेण वानरैर्वृतः हनूमान् प्रत्यदृश्यत
 </details>
 </details>
 
@@ -1842,6 +2390,21 @@ monkeys, the dwellers on trees. [3-39-36]
 
 And Nala of great valor (_nalaś cāpi mahāvīryaḥ_), surrounded by tree-dwelling monkeys (_drumavāsibhiḥ_), arrived with a hundred crores, a thousand, and a hundred.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नल इति । कोटीशतेनेत्याद्युपलक्षणे तृतीया
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कोटीशतेन सहस्रेण शतेन चेत्युपलक्षणे तृतीया
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नल इति । कोटीशतेन सहस्रेण च शतेन च संवृतो नलः संप्राप्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1851,6 +2414,12 @@ And Nala of great valor (_nalaś cāpi mahāvīryaḥ_), surrounded by tree-dwel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+All these and many a chief beside 
+Came onward fierce in warlike pride.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1896,6 +2465,12 @@ crore vanara-s who are all blaring highly. [3-39-37]
 
 Then glorious Dadhimukha, surrounded by ten crores, arrived roaring (_abhinadan_) into the presence of that high-souled Sugrīva.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । दशभिः कोटिभिर्वृतः दधिमुखः सुग्रीवस्याग्रे अभिनन्दन् सन्  
+संप्राप्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1907,6 +2482,12 @@ Then glorious Dadhimukha, surrounded by ten crores, arrived roaring (_abhinadan_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They covered all the plain, and still 
+Pressed forward over wood and hill.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1960,6 +2541,21 @@ inclusive of its mountains and forests, their count is unknown. [3-39-38, 39]
 
 **39:** covering the entire earth (_āvṛtya pṛthivīṃ sarvām_), the mountains, and the forests, troop-commanders arrived whose number cannot be reckoned (_yeṣāṃ saṃkhyā na vidyate_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शरभ इति । येषां संख्या सैन्यपरिमाणं न विद्यते ते शरभादयो यूथपाः  
+पृथिव्यादीनावृत्य संप्राप्ताः । अर्धचतुष्टयमेकान्वयि ॥ ४।३९।३७,३८ ॥
+
+आगता इति । आप्लवन्तो वृक्षादीन् समुल्लङ्घयन्तः प्लवन्तः  
+शाखादीनुल्लङ्घयन्तः प्लवङ्गमाः अभ्रगणाः सूर्यमिव सुग्रीवमभ्यवर्तन्त,  
+आगताः सर्ववानराः पृथिव्यां निवृष्टाश्च । सार्धश्लोक एकान्वयी ॥  
+४।३९।३९,४० ॥
+
+आगतवानरान्तरवृत्तमाह कुर्वाणा इति । प्रकृष्टबलशालिनः केचन वानराः  
+बहुशब्दान् कुर्वाणाः सन्तः शिरोभिः प्रकम्पितस्वमूर्धभिः सुग्रीवाय  
+न्यवेदयन् स्वागमनमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1970,6 +2566,12 @@ inclusive of its mountains and forests, their count is unknown. [3-39-38, 39]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In rows for many a league around 
+They rested on the grassy ground;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2021,6 +2623,34 @@ thus, presented themselves and settled down around Sugreeva as if a number of cl
 
 All the monkeys upon the earth had arrived and encamped (_niviṣṭāś ca_); leaping up (_āplavantaḥ_), bounding along (_plavantaś ca_), and roaring, the leapers gathered around Sugrīva like masses of clouds around the sun (_sūryam abhragaṇā iva_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नल इति । कोटीशतेनेत्याद्युपलक्षणे तृतीया ॥ ३६–३९ ॥ आगता इति । पृथिव्यां विशिष्टाश्च अप्राकृताः, देवयोनय इत्यर्थः । सर्ववानराश्च प्राकृतवानराश्च आगता एव ।  
+कोटीशतेन सहस्रेण शतेन चेत्युप लक्षणे तृतीया ॥ ३६–३९ ॥ आगता इति । पृथिव्यां विशिष्टाश्च सर्वे वानराः
+
+इति सम्बन्धः ॥ २१–३० ॥ तत इति । तारः रुमापितुरन्यः कश्चित् ।  
+आप्लवन्तः आ समन्तात् प्लवन्तः लङ्घयन्तः ।
+
+रामानु०-सूर्यमभ्रगणा इवेति पाठः ।  
+कुर्वाणा इति । न्यवेदयन् । आत्मानमिति शेषः ।  
+संयम्य वस्त्रादिकं सकुचितं सुग्रीवाय न्यवेदयन्, आत्मानमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आगता इति । पृथिव्यां विशिष्टाश्च अप्राकृताः, देवयोनय इत्यर्थः ।  
+सर्ववानराश्च प्राकृतवानराश्च आगता एव
+
+आप्लवन्त इति । आप्लवन्तः लङ्घयन्तः । अभ्रगणाः मेघगणाः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आगता इति । पृथिव्यां विशिष्याश्च सर्वे वानराः प्राकृतवानराश्च
+
+आप्लवन्तः आ समन्तात् प्लवन्तः लङ्घयन्तः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2038,6 +2668,16 @@ Bowing their heads from afar and folding their hands before Sugrīva, the monkey
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Or to Sugríva made their way. Like clouds about the Lord of Day,
+
+And to the king their proud heads bent 
+In power and might preeminent.
+
+Sugríva then to Ráma sped. And raised his reverent hands, and said
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2081,6 +2721,18 @@ as in roll-call or in headcount. [3-39-41]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Raising manifold shouts (_bahuśabdāṃś ca_), those preeminent, mighty-armed monkeys announced themselves (_nyavedayan_) to Sugrīva, lord of monkeys, by bowing their heads (_śirobhiḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुर्वाणा इति । न्यवेदयन्, आत्मानमिति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सुग्रीवाय न्यवेदयन्, आत्मानमिति शेषः
+
+संयम्य वस्त्रादिकं सङ्कुचितं कृत्वा
 </details>
 </details>
 
@@ -2133,6 +2785,17 @@ then they stayed behind with their palms adjoined. [3-39-42]
 
 Other foremost monkeys, having assembled as was fitting (_yathocitam_) and met with Sugrīva, stood there with joined palms (_prāñjalayaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अपर इति । संयम्य वस्त्रादिकं सङ्कुचितं कृत्वा सन्नम्येति च पाठः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अपर इति । यथोदितं सुग्रीवोक्तिमनतिक्रम्य संयम्य वानरान् स्ववशे कृत्वा  
+आगताः अपरे वानराः सुग्रीवेण समागम्य स्थिताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2142,6 +2805,12 @@ Other foremost monkeys, having assembled as was fitting (_yathocitam_) and met w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+That every chief from coast to coast 
+Was present with his warrior host.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2184,6 +2853,44 @@ is who, and staying with folded palms he addressed the forgathered monkey chiefs
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having swiftly presented (_nivedayitvā_) all those bulls among monkeys to Rāma, Sugrīva, knower of righteousness, stood with joined palms and spoke:
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अपर इति । संयम्य वस्त्रादिकं संकुचितं कृत्वा । सन्नम्येति च पाठः ।  
+सुग्रीव इति । सुग्रीवः प्राञ्जलिः त्वरितः सर्वान्वानरर्षभान् रामे निवेदकृत्वा ।
+
+सुग्रीवः प्राञ्जलिस्त्वरितः सन् सर्वान् रामे निवेद यित्वा स्थितः तानब्रवीच्च । तदेवाह--यथेति । भो वानरेन्द्राः ! पर्वतादिषु स्वानि बलानि यथासुखं निवेशयित्वा । बलज्ञो यूथपः । स्वं बलं प्रतिपत्तुं ज्ञातुम् ईष्टे ईशो भवेत् । लिङर्थे लट् । यद्वा रामे निवेदयित्वा तदधीनं कृत्वा अब्रवीत् तत्तत्स्वरूपमब्रवीत् । यथेति । वानरेन्द्र इति च पाठः । सुग्रीवः बलं प्रतिपत्तुमीष्टे स्म ।  
+यित्वा स्थितः तानब्रवीत्, भो वानरेन्द्राः ! पर्वतनिर्झरेषु वनेषु स्वानि बलानि यथासुखं निवेशयित्वा बलज्ञो यूथपः स्वं स्वं बलं प्रतिपत्तुं ज्ञातुमीष्टे ईशो भवेत् । व्यत्ययेन लिङर्थे लट् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमत्किष्किन्धाकाण्डे  
+एकोनचत्वारिंशः सर्गः ॥ ३९ ॥
+
+सुग्रीवः प्राञ्जलिस्त्वरितः सन् सर्वान् रामे निवेदयित्वा स्थितः  
+तानब्रवीच्च । तदेवाह यथेति । भो वानरेन्द्राः पर्वतादिषु स्वानि बलानि  
+यथासुखं निवेशयित्वा बलज्ञो यूथपः स्वं बलं प्रतिपत्तुं ज्ञातुम् ईष्टे ईशो  
+भवेत् । लिङर्थे लट् । यद्वा रामे निवेदयित्वा तदधीनां कृत्वा अब्रवीत्  
+तत्तत्स्वरूपमब्रवीत् । यथेति । वानरेन्द्र इति च पाठः । सुग्रीवः बलं  
+प्रतिपत्तुमीष्टे स्म ॥ ४।३९।४४,४५ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने एकोनचत्वारिंशः सर्गः ॥ ३९ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सुग्रीव इति । सुग्रीवः प्राञ्जलिः त्वरितः सर्वान्वानरर्षभान् रामे निवेदयित्वा स्थितः तानब्रवीत्, भो वानरेन्द्राः पर्वतनिर्झरेषु वनेषु स्वानि बलानि यथासुखं निवेशयित्वा बलज्ञो यूथपः स्वं स्वं बलं प्रतिपत्तुं ज्ञातुमीष्टे ईशो भवेत् । व्यत्ययेन लिङर्थे लट् ॥ ४।३९।४४,४५ ॥
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायाम् एकोनचत्वारिंशः सर्गः ॥ ३९ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुग्रीव इति । स्थितः सुग्रीवः वानरर्षभान् रामे निवेदयित्वा निवेद्य  
+अब्रवीत्
 </details>
 </details>
 
@@ -2267,6 +2974,21 @@ mathematics: liilaavatii gaNita shaastre siddhanta shiromaNe -
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 ‘O lords of monkeys, having duly encamped (_niveśayitvā vidhivat_) your forces at ease beside the mountain cascades and throughout all the forests, let each knower of his troop&#x27;s strength (_balajñaḥ_) be ready to muster and review his force (_balaṃ pratipattum īṣṭe_) [or: you, O Rāma, knower of martial strength, are now master to take command of the army].’
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आप्लुवन्त इति । आप्लुवन्तः लङ्घयन्तः । अभ्रगणाः मेघगणाः ।  
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने एकोनचत्वारिंशः सर्गः ।  
+प्राकृतवानराश्च ।  
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायण तत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायाम् एकोनचत्वारिंशः सर्गः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदाकारमाह-- यथेति । वानरेन्द्राः पर्वतादिषु बलानि सैन्यानि निवेशयित्वा  
+निवेश्य यथासुखं सन्तीति शेषः, अतः बलज्ञो भवान् बलं सैन्यं प्रतिपत्तुम्  
+इयत्तया निश्चेतुमीष्टे समर्थो ऽस्ति
 </details>
 </details>
 

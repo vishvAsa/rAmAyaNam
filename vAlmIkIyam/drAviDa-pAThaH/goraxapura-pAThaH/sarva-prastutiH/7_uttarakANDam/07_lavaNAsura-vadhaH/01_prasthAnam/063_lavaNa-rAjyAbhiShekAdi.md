@@ -87,6 +87,18 @@ _________________
 
 “We know this matter to be unrighteousness, O Kākutstha (_adharmaṃ vidma kākutstha hy asminn arthe_), O lord of men (_nareśvara_): how can a younger brother be consecrated (_kathaṃ ... kanīyān abhiṣicyate_) while his elders stand living (_tiṣṭhatsu jyeṣṭheṣu_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह-अधर्ममिति । विद्म वेद्मि । अस्मिन्नित्येतद्विशदयन्नधर्महेतुमाह-कथमिति । कनीयानभिषिच्य-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ रामेण स्वसन्निधावेव मधुराज्ये शत्रुघ्नमभिषिच्य लवणवधोपायोपदेशपूर्वकं तद्वधार्थं दिव्यास्त्रप्रदानं – एवमित्यादि ॥ १ ॥
+
+विद्म वेद्मीत्यर्थः । अस्मिन्नित्युक्तंविवृणोति – कथमित्यादि । तिष्ठत्सु ज्येष्टेष्विति गुरुवैषम्यमार्षम् । कथमभिषिच्यते न कथमपि । अधर्म एवेत्यर्थः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -120,6 +132,27 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Yet a command must necessarily be carried out (_avaśyaṃ karaṇīyaṃ ca śāsanam_), O bull among men (_puruṣarṣabha_); and your mandate especially, O illustrious one (_tava caiva mahābhāga śāsanam_), is impossible to transgress (_duratikramam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कस्यांश इति पृष्ट्वा स्वयमेव निश्चिनोति-भरतस्येति । लक्ष्मणेन मया च रावणवधबल्लवणवधो भरतशत्रुघ्नाभ्यां कार्य इति भावः ।  
+९ ॥ आसनं हित्वा । आसनादुत्थायेत्यर्थः ।  
+११ ॥ पूर्वं त्वद्वियोगदुःखितस्य भरतस्य पुनरपि क्लेशाय प्रेषणमयुक्तमित्याशयेनाह-आर्येणेति । आर्येण त्वया शून्यायोध्य भरतेन पालिता । आर्यस्यागमनं प्रति तावत्पर्यन्तम् ।  
+१४ ॥ प्रेष्ये विशिष्य भरतस्य नियोज्ये ।  
+१६ ॥ यद्यवेक्षसे । अक्लेशनीयत्वेनेति शेषः । तदा भरतं निवेशय । अत्रैव स्थापयेत्यर्थः । निवेशने नूतननगरनिवेशने त्वं समर्थः ।  
+१७ ॥ मधोर्नगरे त्वामभिषेक्ष्यामीति यदुक्तं तत्र हेतुमाह-यो हीति । निवेशने नगरे ।  
+१८ ॥ नृपं तत्रोत्पादितवंशन्नृपराज्ये ।  
+१९ ॥ उत्तरं न वक्तव्यम् । लवणं हत्वा त्वत्समीप एव मया स्थेयमित्यादि न वाच्यमित्यर्थः ।  
+२१ ॥ विधिमन्त्रपुरस्कृतं विधिना मन्त्रेण पुरस्कृतम् ।  
+२२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे द्विषष्टितमः सर्गः ।  
+६२ ॥ अथ रामेण स्वसंनिधावेव मधुराज्ये शत्रुघ्नमभिषिच्य लवणवधोपायोपदेशपूर्वकं तद्वधार्थं दिव्यास्त्रप्रदानम्-एवमिति । परां व्रीडामनुचितराज्याभिषेकोक्तिश्रवणजां लज्जाम्, अतएव मन्दं मन्दमुवाच ।  
+तव शासनं चावश्यं करणीयम्, यतस्तव शासनं वेदशासनवद्दुरतिक्रममतिक्रमितुमशक्यम् । एवं चोभयतः पाशा रज्जुरियं मे जातेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तव शासनं चावश्यं करणीयमित्यर्थः ॥ ३ ॥
 </details>
 </details>
 
@@ -155,6 +188,11 @@ _________________
 
 “From you have I heard it, O hero (_tvatto mayā śrutaṃ vīra_), and from the Vedic scriptures have I heard it (_śrutibhyaś ca mayā śrutam_), that no contrary reply may be spoken by me (_nottaraṃ hi mayā vācyam_) when the middle brother is making a vow (_madhyame pratijānati_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मध्यमे भ्रातरि भरत इत्यर्थः । घोरं लवणं हन्तास्मीति प्रतिजानति सति । हि यस्मात् । मया उत्तरं ज्येष्ठवच उल्लङ्घ्य न वाच्यं वक्तुं न योग्यम् ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -189,6 +227,16 @@ _________________
 
 “Yet an awful, ill-spoken word was uttered by me (_vyāhṛtaṃ durvaco ghoram_)—‘I shall slay Lavaṇa in battle (_hantāsmi lavaṇaṃ mṛdhe_)’; this evil plight (_durgatiḥ_) is the fruit of that ill-spoken speech of mine (_tasyaivaṃ me duruktasya_), O bull among men!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तथापि मृधे युद्धे घोरं लवणं हन्तास्मीत्येतद्दुर्वचो व्याहृतं तस्यास्य दुरुक्तस्य फलभूतेयं दुर्गतिर्ज्येष्ठातिक्रमहेतुना निरयप्रापकाभिषेकप्राप्तिस्तत्प्रापकत्वद्वाक्यातिक्रमप्राप्तिर्वा जातेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तथाप्यहं मृधे युद्धे लवणं हन्तास्मीति दुर्वचो व्याहृतं तस्यास्य मे दुरुक्तस्येयं दुर्गतिः दुष्टकार्यस्य प्राप्तिः । तच्च ज्येष्ठातिक्रमेण आत्माभिषेचनम् ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -222,6 +270,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Indeed, a rejoinder ought never to be spoken (_uttaraṃ nahi vaktavyam_) once an elder has spoken (_jyeṣṭhenābhihite punaḥ_); it is fraught with unrighteousness (_adharma-sahitaṃ caiva_) and bereft of the next world (_paraloka-vivarjitam_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तमर्थं व्यावर्तयति-उत्तरं हीत्यादि । ज्येष्ठेन भरतेनाभिहिते सति ततः परमुत्तरं न वक्तुमुचितमेव । किंचाधर्मसहितमपि । अतएव परलोकविवर्जितमपि । तव शासनं च दुरतिक्रममिति शेषः ॥ ६ ॥
 </details>
 </details>
 
@@ -265,6 +318,11 @@ _________________
 
 “Therefore, O Kākutstha, I shall not utter a second rejoinder to you (_so ’haṃ dvitīyaṃ kākutstha na vakṣyāmi tavottaram_); let not a punishment fall upon me through a second offense (_mā dvitīyena daṇḍo vai nipaten mayi_), O bestower of honor (_mānada_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+फलितमाह – सोहमित्यादि ॥ भरतोक्तेः प्रथमं कृतोत्तरवचनः सोहं हे काकुत्स्थ तव ज्येष्टस्योत्तरं द्वितीयं न वक्ष्यामि । तत्र हेतुमाह -मेति । द्वितीयेन ज्येष्ठप्रत्युत्तरेण दण्डो मयि मा निपतेत् । भरते जिगमिषत्यहं गमिष्यामीत्युत्तरेण प्रथमेन राज्याभिषेकापत्तिरूपो दण्डः पतितः । त्वया अभिषेकं प्रतीच्छेत्युक्ते तदनङ्गीकारोत्तरेण द्वितीयेन मयि दण्डो मा निपतेदिति भावः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -298,6 +356,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For I am wholly the doer of your will, O king (_kāmakāro hy ahaṃ rājaṃs tavāsmi_), O bull among men (_puruṣarṣabha_); destroy the adharma on my behalf, O Kākutstha (_adharmaṃ jahi kākutstha mat-kṛte_), O delight of the Raghus!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदेवमतो हे राजन्, अहमस्य तव कामकारोऽभीष्टनियोगकर्तास्मि । यतः, अतो हे रघुनन्दन, मत्कृते मदनुष्ठिते राज्याभिषेकस्वीकारेऽधर्मं जहि, ममाधर्मसंबन्धो यथा न भवेत्तथा कुरु । इहामुत्र सर्वलोकस्य मय्यन्याय्यकारित्वबुद्धिं परिहर ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+फलितमाह – कामकार इति । अहं तव कामकारोस्मि अभीष्टनियोगकर्तास्मि । मत्कृते मदनुष्ठितराज्याभिषेकस्वीकारे । अधर्मं ज्येष्ठातिक्रमेण राज्यप्राप्तिनिमित्तं । काकुत्स्थेत्यत्रापि प्राधान्याल्लोकस्य अधर्मं अधर्मबुद्धिं । जहि परिहर ॥ ८ ॥
 </details>
 </details>
 
@@ -366,6 +434,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Bring hither with attentive minds (_ānayadhvaṃ samāhitāḥ_) all the requisites for the consecration (_sambhārān abhiṣekasya_); this very day I shall consecrate (_adyaiva ... abhiṣekṣyāmi_) this tiger among men, Rāghava (_puruṣa-vyāghram ... rāghavam_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संहृष्ट इति । कृताभिषेकनियोगत्वादिति भावः । अभिषेकस्य संभारान् अभिषेकोपकरणानि । लक्ष्मणं भरतं तथेति प्राधान्यात् सुमन्त्रादीनपीत्यर्थः । अन्यथाऽऽनयध्वमिति बहुवचनं विरुध्येत ॥ ९-१७ ॥
 </details>
 </details>
 
@@ -436,6 +509,18 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Knowing the king’s mandate (_rājñaḥ śāsanam ājñāya_), those great chariot-warriors did accordingly (_tathā ’kurvan mahārathāḥ_); placing the royal priest and the consecration preparations at the fore (_abhiṣeka-samārambhaṃ puraskṛtya purodhasam_), kings and brahmins entered the royal palace (_praviṣṭā rāja-bhavanaṃ rājāno brāhmaṇās tathā_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते । न कथमपीत्यर्थः । अत एवाधर्म इत्यर्थः ।  
+३ ॥ ज्येष्ठे विद्यमाने कनिष्ठाभिषेकोऽधर्मस्तथा ज्येष्ठवाक्याकरणं चाधर्म इति त्वया कथमवगतं तत्राह—त्वत्त इति । सद्गुरोस्त्वत्तः श्रुतिभ्यश्च ममैवं श्रवणमिति भावः । एवमधर्मसंकटप्राप्तिरपि मे स्वदोषमूलेत्याह—नोत्तरं हीति । मध्यमे भ्रातरि भरते घोरं लवणं हन्तास्मीति प्रतिजानति सति, हि यस्मान्मया ज्येष्ठवचनमुल्लङ्घ्योत्तरं न वाच्यं न वक्तुं योग्यम् । तद्वचस्तिरस्काररूपत्वात् ।  
+५ ॥ अतिपीडावशादुक्तमेव पुनर्वदति—उत्तरं हीति । ज्येष्ठेन भरतेन त्वया वाभिहिते उत्तरं न वक्तव्यं वक्तुमनर्हमेव । किं च तन्मूलकं त्वयाधर्मसहितम्, अतएव परलोकविवर्जितमभिषेकशासनं कृतम् । तच्च दुरतिक्रममिति शेषः ।  
+६ ॥ यदेवमतः—सोऽहं भरतोक्तेः प्रथमं कृतोत्तरवचनः । हे काकुत्स्थ, तव ज्येष्ठस्योक्तेरभिषेकं प्रतीच्छेत्यस्या द्वितीयमुत्तरमिति हेतोर्न वक्ष्यामि । कुतस्तत्राह—माद्वितीयेनेति । यथा भरते जिगमिषत्यहं गमिष्यामीत्युत्तरेण प्रथमेन राज्याभिषेकापत्तिरूपो दण्डः पतितः, तस्येदानीं त्वयाभिषेकं प्रतीच्छेत्युक्ते तदनङ्गीकारोत्तरेण द्वितीयेन मम दण्डो मा निपतेदिति ।  
+८ ॥ एवमुक्ते स्वातन्त्र्यं विहायाभिषेकाङ्गीकारवाक्ये उक्ते ।  
+९ ॥ आनयध्वमिति बहुवचनं सुमन्त्राद्यभिप्रायेण ।  
+११ ॥ अभिषेकसमारम्भमभिषेकोपकरणवन्तं पुरोधसं पुरस्कृत्य ।  
+१२ ॥ राजानः क्षत्रिया ब्राह्मणाश्च राजभवनं प्रविष्टाः ।
 </details>
 </details>
 
@@ -765,6 +850,26 @@ _________________
 
 **23:** “This arrow was not loosed by me before (_nāyaṃ mayā śaraḥ pūrvam ... muktaḥ_), O Śatrughna, even when seeking Rāvaṇa’s death (_rāvaṇasya vadhārthinā_), out of concern that great terror would befall all beings (_bhūtānāṃ mahāṃs trāso bhaved iti_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शरस्यामोघत्वहेतुमाह — सृष्ट इति । स्वयंभूर्जन्मराहितोऽजितो विष्णुर्यदा प्रलयकाले महार्णवे शेते । यं तदा सुरा असुराश्च नापश्यन् । कैमुतिकन्यायेन सर्वभूतादृश्यः । महार्णवे शयनं च वायुरूपेण । ‘प्रजापतिर्वायुर्भूत्वा चरेत्’ इति श्रुतेरिति कतकः । तेन विष्णुना साक्षादयं शरोत्तमः सृष्टः ।
+
+तदा किमर्थं तत्सृष्टिस्तत्राह — सृष्ट इति । त्रीꣳल्लोकान्स्रष्टुकामेन भगवता हिरण्यगर्भेण तस्याः सृष्टेर्मधुकैटभयोः सर्वरक्षसां च सकाशाद्विघाते विघ्ने प्राप्ते तयोर्दुरात्मनोर्विनाशार्थं क्रोधाभिभूतेनायं शरः सृष्टः । सत्यसंकल्पत्वाच्चानेन तौ हतौ । ‘सृष्टः क्रोधाभिभूतेन प्रभो सर्वदुरात्मनोः’ इति पाठेऽभिषिक्तत्वाच्छत्रुघ्नसंबोधनं प्रभो इति ।
+
+उपसंहरति — तौ हत्वेति । जनभोगार्थं जनानां भोग्यभोगस्थानादिसंपादनद्वारा भोगसिद्ध्यर्थं लोकांश्चकार । निष्प्रत्यूहं ससर्जैत्यर्थः । अनने स्वस्य विष्णुत्वं दृढीकतम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेजः शत्रुसंहारोचितवलवीर्यम् ॥ १८ ॥
+
+अयं मया दीयमानः ॥ १९ ॥
+
+अमोघत्वे हेतुमाह-सृष्ट इत्यादि ॥ २० ॥
+
+विघाते सृष्टिविघ्ने वर्तमानयोः तत्परयोरित्यर्थः । सृष्टः क्रोधाभिभूतेन विनाशे सर्वरक्षसाम् । मधुकैटभयोर्वीर विघाते सर्वरक्षसामिति च पाठः ॥ २१-२२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -800,6 +905,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Now, as for that mighty trident (_yac ca tasya mahac chūlam_) given by the great-souled Three-Eyed God (_tryambakeṇa mahātmanā dattam_) as a supreme weapon to Madhu for the destruction of foes (_śatru-vināśāya madhor āyudham uttamam_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नायं मुक्तस्तत्र हेतुः — लोकानां ह्रासो भवेदिति । अल्पलक्ष्ये महास्त्रप्रयोगेण तन्मात्रहननेन शाम्यति, किं तु भूतानि संहरति । अतो भूतदयया न क्षिप्त इति भावः । अनेन रावणादपि लवणस्य महाबलत्वेन दिव्यशरपर्याप्तविषयत्वमुक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नायमिति । अनेन शरेण महान् त्रासो भवेदित्यलक्ष्यविषये महास्त्रप्रयोगे तदीयांश्च सर्वान् लक्षीकृत्य नाशयेदिति भावः । अनेन रावणादपि बलीयान् लवण इति सूचितं । महान् हासो भवेदिति च पाठः ॥ २३ ॥
 </details>
 </details>
 
@@ -841,6 +956,16 @@ Revealing that Lavaṇa leaves Śiva’s trident worshiped inside his house whil
 
 **26:** “Whenever anyone desiring battle challenges him (_yadā tu yuddham ākāṅkṣan kaścid enaṃ samāhvayet_), then seizing that trident (_tadā śūlaṃ gṛhītvā_), the rākṣasa indeed reduces him to ashes (_taṃ bhasma rakṣaḥ karoti hi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ निकुम्भिलायां समाप्तयागस्येन्द्रजित इव गृहीतशूलस्य तस्य दुर्जयत्वान्निकुम्भिलानिरोधमिव पुरप्रवेशनिरोधमुपदिशति—यच्च तस्येत्यादि । मधोर्दत्तमित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गृहीतशूलस्य तस्य दुर्जयत्वात्तदग्रहणाय पुरप्रवेशनिरोधमुपदिशति – यच्च तस्येत्यादि । मधोर्दत्तमित्यन्वयः ॥ २४-२५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -866,6 +991,11 @@ Revealing that Lavaṇa leaves Śiva’s trident worshiped inside his house whil
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Therefore, O tiger among men (_sa tvaṃ puruṣa-śārdūla_), bearing your weapons (_dhṛtāyudhaḥ_), stand waiting beforehand at the city gate (_pūrvaṃ dvāri tiṣṭha_) for him when he is deprived of his weapon (_tam āyudha-vinākṛtam_) and has not yet entered the city (_apraviṣṭaṃ puram_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+युद्धमाकाङ्क्षन्निति । अनेन सहेति शेषः ॥ २६ ॥
 </details>
 </details>
 
@@ -893,6 +1023,16 @@ Revealing that Lavaṇa leaves Śiva’s trident worshiped inside his house whil
 
 “Before he has entered his dwelling (_apraviṣṭaṃ ca bhavanam_), O bull among men, challenge him to battle (_yuddhāya ... āhvayethāḥ_), O mighty-armed one; then you shall be the slayer of the rākṣasa (_tato hantāsi rākṣasam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आयुधविनाकृतमायुधरहितम् । युध्यस्वेति शेषः । तत्प्रकारमाह—अप्रविष्टमिति । पुरमप्रविष्टं प्रतीक्षन्पूर्वमेव द्वारि तिष्ठ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तमायुधविनाकृतं आयुधविवर्जितमुपलक्ष्येति शेषः ॥ २७-२८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -919,6 +1059,11 @@ Revealing that Lavaṇa leaves Śiva’s trident worshiped inside his house whil
 
 “If it be done otherwise (_anyathā kriyamāṇe tu_), he will become unslayable (_avadhyaḥ sa bhaviṣyati_); whereas if it be carried out thus, O hero (_yadi tv evaṃ kṛte vīra_), he shall go to his destruction (_vināśam upayāsyati_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उक्तमेवार्थं दार्ढ्याय स्पष्टमाह — अप्रविष्टं चेति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -944,6 +1089,16 @@ Revealing that Lavaṇa leaves Śiva’s trident worshiped inside his house whil
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “All this has been explained to you (_etat te sarvam ākhyātam_), as well as the means of circumventing the trident (_śūlasya ca viparyayaḥ_); for the deed of the glorious Blue-Throated Lord is impossible to transgress (_śrīmataḥ śitikaṇṭhasya kṛtyaṃ hi duratikramam_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदि त्वेवमुक्तरीत्या कृतमनुष्ठितं भवति, तदावश्यं विनाशमुपयास्यति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यदि त्वेवं कृत इति । यदा त्वेवमुक्तरीत्या कृतमनुष्ठितं भवति तदा त्वेवं कृते सति सः अवश्यं विनाशमुप- यास्यति ॥ २९ ॥
 </details>
 </details>
 
@@ -975,6 +1130,16 @@ Revealing that Lavaṇa leaves Śiva’s trident worshiped inside his house whil
 <details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
 
 श्रीवाल्मीकि विरचित आर्षरामायण आदिकाव्यद उत्तर काण्डदल्लि अरवत्तॊन्दनॆय सर्ग पूर्णवायितु. ॥61॥
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विपर्ययः परिहारः । ननु किमनेन निर्बन्धेन, बाणेन शूलं छित्त्वा तमपि हनिष्यामि तत्राह — श्रीमत इति । कृत्यं शूलमाहात्म्यं दुरतिक्रममतिक्रमितुमशक्यम् । शक्तावप्यनुचितं चेत्यर्थः । ईश्वरकृतमर्यादापालनार्थमेवास्मदवतारादिति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विपर्ययः परिहार इत्यर्थः । श्रीमत इति । कृत्यमाज्ञापनं । अत्र कश्चिज्जपति-अत्र रामेण दुरतिक्रमत्वं शूलिन उक्तमिति विष्णोरष्यधिको रुद्र इति तन्न । अवतारमर्यादया तादृशोक्तिसंभवाद्यथा ब्रह्मास्त्रबन्धने दुरतिक्रमो ब्रह्मणो महिमेत्यादि । यद्वा दुरतिक्रमं कृत्यं भगवतैव तस्य बहुमन्तव्यत्वादिति भावः ॥ ३० ॥
 </details>
 </details>
 

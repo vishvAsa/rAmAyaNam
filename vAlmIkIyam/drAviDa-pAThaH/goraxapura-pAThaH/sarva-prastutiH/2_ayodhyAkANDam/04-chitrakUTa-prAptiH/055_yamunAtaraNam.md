@@ -42,6 +42,17 @@ Setting forth toward Mount Citrakūṭa after bowing to Sage Bharadvāja, the pr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The princely tamers of their foes 
+Thus passed the night in calm repose,
+
+Then to the hermit having bent 
+With reverence, on their way they went.
+
+High favour Rharadvája showed.
+</details>
+
 <details><summary>मूलम्</summary>
 
 उषित्वा रजनीं तत्र राजपुत्राव‍‍रिन्दमौ ।  
@@ -83,6 +94,13 @@ Chitrakuta.
 
 Having passed the night there, those two princes, subduers of foes (_rāja-putrāv arindamau_), bowed in salutation to the great sage (_maharṣim abhivādya_) and then set forth toward that mountain (_taṃ giriṃ prati_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भरद्वाजवचनश्रवणानन्तरकालिकं रामवृत्तमाह-- उषित्वेत्यादिभिः । तत्र  
+भरद्वाजाश्रमे उषित्वा महर्षिमभिवाद्य तं महर्षिनिर्दिष्टं गिरिं चित्रकूटं  
+जग्मतुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -92,6 +110,14 @@ Having passed the night there, those two princes, subduers of foes (_rāja-putr�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And blessed them ready for the road.
+
+With such fond looks as fathers throw 
+On their own sons, before they go.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -138,6 +164,22 @@ a distance, as a father would do for his sons (and daughter-in-law).
 
 That great sage performed a rite of auspicious benediction for them (_teṣāṃ svasty-ayanaṃ cakāra ha_); and beholding them setting out, he followed them just as a father follows his own legitimate sons (_pitā putrān ivānvagāt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+औरसान्पुत्रानिवेत्येव तान्प्रस्थितान्प्रेक्ष्य तेषां स्वस्त्ययनं चकार । चैवौ पादपूरणार्थौ ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेषामिति । औरसान् पुत्रान् पितेव तान्प्रस्थितान्प्रेक्ष्य तेषां  
+रामादीनां स्वस्त्ययनं गमनकालोचितस्वस्तिक्रियां चकार
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ भरद्वाजस्यानुज्ञया प्रस्थितस्य रामस्य मार्गोपदेशपूर्वं चित्रकूटप्रस्थानम्। उषित्वेत्यादि ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -147,6 +189,12 @@ That great sage performed a rite of auspicious benediction for them (_teṣāṃ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then spake the saint with glory bright 
+To Ráma peerless in his might:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -190,6 +238,27 @@ words to Rama the truly brave man.
 
 Then that great sage Bharadvāja of mighty splendor (_mahā-tejāḥ_) began to speak this word to Rāma of unfailing valor (_rāmaṃ satya-parākramam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रचक्रमे । मार्गोपदेशार्थमिति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । स महामुनिः वक्तुं प्रचक्रमे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ततः प्रचक्रमे वक्तुं वचनं स महामुनिः।
+
+भरद्वाजो महातेजाः रामं सत्यपराक्रमम् ॥ ३ ॥
+
+वचनं वक्तुं प्रचक्रम इति। मार्गोपदेशार्थमिति शेषः ॥ ३ ॥
+
+१ वान्वशात्ङ।, वौरसान्च।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -199,6 +268,12 @@ Then that great sage Bharadvāja of mighty splendor (_mahā-tejāḥ_) began to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'First, lords of men, direct your feet 
+Where Yamuna' and Gangá meet;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -242,6 +317,47 @@ the river Yamuna which takes to the direction of west."
 
 “Having reached the confluence of the Gaṅgā and the Yamunā (_gaṅgā-yamunayoḥ sandhim_), O foremost of men, follow the Kālindī river as she turns westward (_paścān-mukhāśritām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पश्चान्मुखाश्रितां गङ्गाजलवेगाभिघातेन किंचिद्दूरं पश्चान्मुखं गतामिति तीर्थः । संधिः संगमतीर्थम् । संगमात्पश्चिमप्रदेश एवांश्रितस्त्वप्रयुक्तव्यवहाराम् । संगमपूर्वभागे तु गङ्गाया एव व्यवहार इति भाव इति कतकः । अन्ये तु— पश्चान्मुखया गङ्गयाश्रितां कालिन्दीमनुगच्छेतामित्यर्थः । अतएवाग्रे कालिन्दीमासाद्येत्युक्तिरित्याहुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गङ्गायमुनयोरिति । प्रथमं गङ्गायमुनयोः सन्धिमासाद्य पश्चात्  
+पश्चान्मुखाश्रितां गङ्गाजलवेगाभिहत्या किंचित्पश्चान्मुखप्रवाहं प्राप्तां  
+कालिन्दीं नदीम् । अनुगच्छेताम् अनुसृत्य गच्छेतां पश्चिमाभिमुखौ भूत्वा  
+गच्छेतां, भवन्ताविति शेषः । (पाठभेदः । अभिगच्छेताम् अभिमुखं गच्छेताम्,  
+कालिन्द्या अभिमुखीभूय गच्छेतामित्यर्थः)
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गङ्गायमुनयोः सन्धिं सङ्गमतीर्थं प्राप्य पश्चान्मुखाश्रितां गङ्गाजलवेगाभिहत्या किञ्चित्पश्चान्मुखं प्राप्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वचनस्वरूपमाह-- गङ्गेत्यादिभिः । गङ्गायमुनयोः सन्धिं सङ्गममादाय आरभ्य  
+पश्चान्मुखाश्रितामतिप्रबलगङ्गावेगेन पश्चान्मुखं किञ्चिद्दूरं  
+पश्चिमाभिमुखत्वमाश्रितं यया तां कालिन्दीमनुगच्छेतां तां  
+पश्यंस्तदुत्तरतीरवर्तिमार्गेण गच्छेत्यर्थः । अत्र द्विर्वचं तु  
+सीतारामानतिरेकबुद्ध्या
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+गङ्गायमुनयोः सन्धिंसङ्गमतीर्थं प्राप्य तदनन्तरं पश्चान्मुखाश्रितांसङ्गमात्पश्चात्प्रदेश एवाश्रितस्वप्रयुक्तव्यवहारां गङ्गां सङ्गमानन्तरं गङ्गाया एव व्यवहारः, न तु कालिन्द्याः। कालिन्दींतदुत्तरतीरं आसाद्यप्राप्य अनुगच्छेताम् ॥ ४ ॥
+
+१ आदाय मनुजर्षभच।
+
+सम्बुध्यन्तं पदम्।
+
+गङ्गाजलवेगाभिहत्या किञ्चित्पश्चान्मुखप्रवाहं प्राप्तां कालिन्दीं नदीम्गो।, ती।
+
+तिलकेऽयं भागः एवमनूदितःसङ्गमात्पश्चिमप्रदेश एवाश्रितस्वप्रयुक्तव्यवहारां, सङ्गमपूर्वभागे तु गङ्गाया एव व्यवहार इति भावःइति कतकः। अन्ये तु पश्चान्मुखया गङ्गया आश्रितां कालिन्दीमनुगच्छेतां इत्यर्थः। अत एवाग्रे कालिन्दीमासाद्येत्युक्तिरित्याहुःति।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -252,6 +368,15 @@ the river Yamuna which takes to the direction of west."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then to the swift Kalindi go, 
+Whose westward waves to Gangá flow.
+
+When thou shalt see her lovely shore 
+Worn by their feet who hasten o'er,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -281,6 +406,30 @@ _________________
 
 “Then, having reached the swift-currented river Kālindī (_śīghra-srotasam āpagām_) and beheld her well-frequented, ancient ford (_tīrthaṃ pracalitaṃ purāṇam_), O Rāghavas—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ शुद्धां कालिन्दीं प्रतिस्रोतो यथा भवति तथा समागतां विपरीतप्रवाहामासाद्य तस्यास्तीर्थमवतरणप्रदेशं प्रचरितं गमनागमनाभ्यामतिक्षुण्णं दृष्ट्वा । प्लवं तरणसाधनम् । अंशुमतीं सूर्यतनयाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र यूयं प्लवं कृत्वा तरतांशुमतीं नदीम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथेति । तीर्थम् अवतरणप्रदेशः । प्रचलितं गमनागमनाभ्यामतिक्षुण्णमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथ यमुनातीरतो गमनानन्तरं प्रतिस्रोतः समागतां  
+प्रवाहमार्गलब्धानेकतीर्थसङ्गमवतीं कालिन्दीमासाद्य प्राप्य तीर्थं  
+पवित्रकारकं तस्याः कालिन्द्याः प्रचरितं विलक्षणप्रचलनं प्रकामं यथा  
+स्यात्तथा प्रेक्ष्य तत्र यमुनायां प्लवमुडुपं कृत्वा आंशुमतीम् अंशुमतः  
+सूर्यस्य इयं कन्या तां तरत । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -292,6 +441,11 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, Raghu's son, a raft prepare. And cross the Sun born river there.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -368,6 +522,62 @@ joining her palms, recite her auspicious prayers to the tree."
 
 **5:** “Then, having reached the swift-currented river Kālindī (_śīghra-srotasam āpagām_) and beheld her well-frequented, ancient ford (_tīrthaṃ pracalitaṃ purāṇam_), O Rāghavas—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्यामं श्यामनामकम् ।
+
+आशिषां क्रियां करणं प्रयुञ्जीतास्माकं पुनरागमनं भवत्विति सीता वृक्षं नत्वादिना प्रार्थयेत् । वसेद्वातिक्रमेत वेत्येकवचनं सीफ़्रग्मेन्त्-२७.१३ ताभिप्रायकम् । श्रमे वसेत् । अन्यथाग्रे गच्छेदित्यर्थः ।
+
+ततः कालिन्दीदक्षिणतीरवर्तिन्यग्रोधात् । यामुनैर्यमुनातीरजैः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शीघ्रस्रोतसमित्यनेन गङ्गाजलवेगप्रतिहतिस्तिमितजलव्यतिरिक्तप्रदेश उच्यते ।  
+तीर्थम् अवतरणप्रदेशम् । प्रचरितं गमनागमनाभ्यामतिक्षुण्णमित्यर्थः ।  
+आंशुमतीम् अंशुमतः सूर्यस्यापत्यभूताम् । ततः तरणानन्तरम् । न्यग्रोधं  
+तीरस्थम् । हरितच्छदं श्यामलपत्रम् । अत एव श्यामं श्यामनामकं वृक्षैः सह  
+विवृद्धम् । यद्वा वृक्षैः श्यामं वृक्षसहितत्वात् विशेषेण श्यामलम् ।  
+वृक्षैरित्युपलक्षणे तृतीया । आशिषः मनोरथान् । प्रयुञ्जीत प्रार्थयेत्
+
+ततः दक्षिणतटस्थन्यग्रोधात् । यामुनैः यमुनासम्बन्धिभिः,  
+यमुनातीरजैरित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत्रेति । आंशुमतीं सूर्यतनयाम्
+
+वृक्षैरुपलक्षितं श्यामं श्यामनामकम् । आशिषः प्रयुञ्जीत अस्माकं शीघ्रं पुनरागमनं भवन्त्विति सीता वृक्षं प्रार्थयेत् । ततः तत्र वसेद्वा अतिक्रमेत वेति सीताभिप्रायेणैकवचनम् ॥ २।५५।७,८ ॥
+
+पलाशेति । यामुनैः यमुनातीरजैः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तत्र यूयं प्लवं कृत्वा तरतांशुमतीं नदीम्।
+
+ततो न्यग्रोधमासाद्य महान्तं हरितच्छदम् ॥ ६ ॥
+
+विवृद्धं बहुभिर्वृक्षैः श्यामं सिद्धोपसेवितम्।
+
+तस्मै सीताऽञ्जलिं कृत्वा प्रयुञ्जीताशिषः शिवाः ॥ ७ ॥
+
+आशिषः प्रयुञ्जीतेति विधिः। सीताया महावृक्षनत्यादिविधिः अक्षयमहावटवृक्षकल्परामाश्रयसिद्धिप्रयोजनः ॥ ७ ॥
+
+१ प्रतिस्रोतस्समागताम्च।
+
+२ सुचरितं, प्रचलितंङ।
+
+३ प्रकामंच।
+
+गङ्गां तीर्त्वा प्रथममागतयोः रामलक्ष्मणयोः गङ्गाया दक्षिणतीरानुरोधेन प्रस्थाने गङ्गायमुनासङ्गमप्राप्तौ ततः प्लवेन यमुनानदीतरणेन यमुनादक्षिणतीरप्राप्तौ तत्र वटवृक्षदर्शनमिति क्रमः। एवञ्च चतुर्थश्लोकव्याख्याने गोविन्दराजोक्तमेव समञ्जसमिति प्रतिभाति।
+
+ततःकालिन्दीदक्षिणतीरवर्तिन्यग्रोधादित्यर्थः। यामुनैःयमुनातीराश्रितैः ॥ ८ ॥
+
+॥ २।५५।७ १२८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -377,6 +587,27 @@ joining her palms, recite her auspicious prayers to the tree."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Upon her farther bank a tree, 
+Near to the landing wilt thou see.
+
+The blessed source of varied gifts, 
+There her green boughs that Eig tree lifts:
+
+A tree where countless birds abide, 
+Bv Syáma's name known far and wide.
+
+Sitá, revere that holy shade: 
+There be thy prayers for blessing prayed.
+
+Thence for a league your way pursue, 
+And a dark wood shall meet your view,
+
+Where tall bamboos their foliage show, 
+The Gum tree and the Jujube grow.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -438,6 +669,20 @@ upon Yamuna river and interspersed with Sallaka and jujube trees."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+To Chitrakúta have I oft 
+Trodden that path so smooth and soft,
+
+Where burning woods no traveller scare, 
+But all is pleasant, green, and fair.' [^gr2_2_55_p2_n1]
+
+[^gr2_2_55_p2_n1]: Another name of the Jumna, daughter of the Sun.
+
+When thus the guests their road had learned, 
+Back to his cot the hermit turned,
+</details>
+
 <details><summary>मूलम्</summary>
 
 स पन्थाश्चित्रकूटस्य गतस्य बहुशो मया ।  
@@ -481,6 +726,28 @@ endowed with serenity and free from forest-fire."
 
 “That is the path to Citrakūṭa, trodden very many times by me (_gataḥ subahuśo mayā_)—delightful, soft underfoot (_mārdava-yuktaś ca_), and wholly free from forest fires (_vana-dāvair vivarjitaḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मार्दवयुक्तः । वालुकोपे तत्वात्कण्टकपाषाणादिरहितत्वाच्च । दावैर्विवर्जितो वनाग्निरहितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सः काननम्, पथिशब्दापेक्षया पुल्लिङ्गत्वम् । मार्दवयुक्तः  
+सूक्ष्मसिकतावत्त्वात् । वनदावैर्वनाग्निभिः । "दवदावौ वनारण्यवह्नी"  
+इत्यमरः । तथाप्यत्र दावशब्दो ऽग्निमात्रपरः । "विशिष्टवाचकानाम्" इति  
+न्यायात्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मार्दवयुक्तः कण्टकपाषाणादिरहितः । वनदावैः अरण्याग्निभिः, अतस्तेनैव मार्गेण गन्तव्यमित्यभिप्रायः ॥ २।५५।१०,११ ॥
+
+इतीति । मन्त्रयित्वा मुनिकृतकृपामनुसन्धाय ॥ २।५५।१२,१३ ॥
+
+ताविति । काष्ठसङ्घाटं काष्ठनिचयं प्लवं चक्रतुः । उशीरैः नलदैः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -490,6 +757,12 @@ endowed with serenity and free from forest-fire."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Ráma, Lakshman, Sitá paid 
+Their reverent thanks for courteous aid.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -533,6 +806,46 @@ obeisance to the sage and Rama having replied �so be it', the great sage Bhara
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having thus pointed out the path (_iti panthānam āvedya_), that great sage turned back, after Rāma had bowed to him, said ‘So be it’ (_abhivādya tathety uktvā_), and induced him to return.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तथेत्युक्त्वा त्वदुपदिष्टमार्गेणैव गमिष्याम इत्युक्त्वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभिवाद्येत्यर्द्धेन महर्षिं विशेषयति । तथैव गमिष्याम इत्युक्त्वा  
+अभिवाद्य त्वमाश्रमं गच्छेति रामेण विनिवर्त्तितो महर्षिः न्यवर्ततेति  
+सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततो यमुनासन्तरणानन्तरं महान्तमतिप्रवृद्धं हरितच्छदं  
+हरितपत्रविशिष्टमत एव श्यामं बहुभिर्वृक्षैः परीतं युक्तं न्यग्रोधं  
+वटवृक्षमासाद्य प्राप्य तस्मिन्न्यग्रोधे स्थिता सीता अञ्जलिं  
+प्रणयसूचकबद्धयुगलकरं कृत्वा आशिषः वनवासनिवर्तनरूपमनोरथस्य क्रियां  
+कुशलमस्माकमागमनं भवत्विति प्रार्थनां प्रयुञ्जीत "आशिषः शिवाः" इति  
+भूषणपाठः । सार्धश्लोक एकान्वयी ॥ २।५५।६,७ ॥
+
+समासाद्येति । तं वृक्षं समासाद्य पूजनादिना सम्यक् प्राप्य वसेत् तत्रैव  
+निशि शयीत वा अतिक्रमेत्ततः परं गच्छेत्ततः तस्मान्न्यग्रोधात्क्रोशमात्रं  
+गत्वा पलाशबदरीमिश्रं पलाशैः बदरीभिश्च युक्तं यामुनैः यमुनातीरोद्भवैः  
+वंशैः वेणुभिरुपलक्षितं नीलं काननं वनं प्रेक्ष्य मया बहुशो गतस्य बहुवारं  
+मत्कर्तृकगमनविशिष्टस्य चित्रकूटस्य यः रम्यः रमणीयः मार्दवयुक्तः मृदुः स  
+प्रसिद्धः पन्थाः मार्गः त्वया प्राप्स्यते इति शेषः ।  
+सार्धश्लोकद्वयमेकान्वयि ॥ २।५५।८,९ ॥
+
+इतीति । इति अनेन प्रकारेण पन्थानमादिश्य बोधयित्वा तथेत्युक्त्वा अभिवाद्य  
+विद्यमानेन रामेण विनिवर्तितः स महर्षिः न्यवर्तत । अर्धद्वयमेकान्वयि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तथेत्युक्त्वेति। त्वदुपदिष्टमार्गेणैव गमिष्याम इत्युक्त्वेत्यर्थः ॥
+
+१ मादिश्यच।
 </details>
 </details>
 
@@ -590,6 +903,12 @@ fortunate that the sage has shown compassion towards us."
 
 When that sage had turned back (_upāvṛtte munau tasmin_), Rāma spoke to Lakṣmaṇa: “We have truly stored up merit (_kṛta-puṇyāḥ sma_), O Saumitri, inasmuch as the sage shows such compassion toward us (_munir yan no ’nukampate_)!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपेति । उपावृत्ते निवृत्ते सति यद्यस्मात् नः अस्मान्मुनिः अनुकम्पते  
+तस्माद्वयं कृतपुण्याः अतः ते भद्रं कल्याणमिति रामः लक्ष्मणमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -599,6 +918,21 @@ When that sage had turned back (_upāvṛtte munau tasmin_), Rāma spoke to Lak�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus Ráma spake to Lakshman, when 
+The saint had left the lords of men:
+
+'Great store of bliss in sooth is ours 
+On whom his love the hermit showers.'
+
+As each to other wisely talked, 
+The lion lords together walked
+
+On to Kálindi's woody shore; 
+And gentle Sita went before.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -645,6 +979,39 @@ intelligent, headed for the river Yamuna guarding Seetha still in front.
 
 Having thus taken counsel together (_mantrayitvā_), those two high-minded tigers among men placed Sītā herself in front (_sītām evāgrataḥ kṛtvā_) and went toward the Kālindī river.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति तौ पुरुषव्याघ्रौ मन्त्रयित्वा मनस्विनौ ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । मन्त्रयित्वा परस्परं सम्भाष्य तौ रामलक्ष्मणौ कालिन्दीं जग्मतुः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इति तौ पुरुषव्याघ्रौ मन्त्रयित्वा मनस्विनौ।
+
+सीतामेवाग्रतः कृत्वा कालिन्दीं जग्मतुर्नदीम् ॥ १२ ॥
+
+अथासाद्य तु कालिन्दीं शीघ्रस्रोतोवहां नदीम्।
+
+चिन्तामापेदिरे १ सर्वे नदीजलतितीर्षवः ॥ १३ ॥
+
+तौ काष्ठ २ सङ्घाटमथो चक्रतुस्सुमहाप्लवम्।
+
+शुष्कैः वंशैस्समास्तीर्णं उशीरैश्च समावृतम् ॥ १४ ॥
+
+सङ्घाटःसङ्घः। प्लवःउडुपःमीतप्पु ॥ १४ ॥
+
+१ सद्यःच।
+
+काष्ठसङ्घातरूपं महाप्लवमित्यर्थः।
+
+२ सङ्घातङ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -662,6 +1029,15 @@ Reaching the swift-flowing Kālindī, Rāma and Lakṣmaṇa bind together a lar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They reached that flood, whose waters flee 
+With rapid current to the sea;
+
+Their minds a while to thought they gave 
+And counselled how to cross the wave.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -708,6 +1084,12 @@ into a thought of how to cross those river-waters.
 
 Then, having reached the swift-flowing Kālindī river (_śīghra-sroto-vahāṃ nadīm_), all of them, desirous of crossing the river’s waters (_nadī-jala-titīrṣavaḥ_), fell into reflection (_cintām āpedire sarve_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । शीघ्रस्रोतस्विनीं झटितिप्रवाहविशिष्टां कालिन्दीमासाद्य चिन्तां  
+कालिन्दीतरणोद्देश्यकभरद्वाजोक्तिविषयकस्मृतिमापेदिरे प्रापुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -719,6 +1101,18 @@ Then, having reached the swift-flowing Kālindī river (_śīghra-sroto-vahāṃ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+At length, with logs together laid, 
+A mighty raft the brothers made.
+
+Then dry bamboos across were tied, 
+And grass was spread from side to side.
+
+And the great hero Lakshman brought 
+Cane and Rose Apple boughs and wrought,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -789,6 +1183,25 @@ branches of reeds and of rose apple tree.
 
 **15:** Then the mighty Lakṣmaṇa cut branches of cane and branches of the rose-apple tree (_vetasa-śākhāś ca jambū-śākhāś ca chittvā_) and fashioned a comfortable seat for Sītā (_sītāyāḥ sukham āsanam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+काष्ठसंघाटः काष्ठसंघातस्तद्रूपं महाप्नवमुडुपम् । उशीरैर्नलैदैः । वैतसैरित्यर्थ इति कतकोक्तमयुक्तम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ताविति । काष्ठानां सङ्घाटः समूहो यस्मिञ्छुष्कैर्वशैः समाकीर्णं  
+संयुक्तमुशीरैः शोभनगन्धवत्तृणविशेषैः समावृतं सुमहाप्लवं चक्रतुः
+
+तत इति । ततः प्लवनिर्माणानन्तरं वैतसशाखाः जम्बुशाखाश्च छित्वा सीतायाः  
+सुखमासनं चकार
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+उशीरंवीळल्। वेतसं ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -800,6 +1213,25 @@ branches of reeds and of rose apple tree.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Trimming the branches smooth and neat, 
+For Sitá's use a pleasant seat.
+
+And Ráma placed thereon his dame 
+Touched with a momentary shame,
+
+Resembling in her glorious mien 
+All thought surpassing Fortune's Queen
+
+Then Ráma hastened to dispose.
+
+Each in its place, the skins and bows, 
+And by the fair Videhan laid
+
+The coats, the ornaments, and spade.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -870,6 +1302,54 @@ in the raft there, along with weapons.
 
 **17:** And beside Vaidehī on the raft, Rāma placed her garments and ornaments, the digging-spade and leather basket (_kaṭhinakājaṃ ca_), together with their weapons (_sahāyudhaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कठिनं खनित्रम् । काजं पेटकम् । द्वंद्व एकवद्भावः । कठिनकं
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र श्रियमिवाचिन्त्यां रामो दाशरथिः प्रियाम् ।
+
+तत्रेति । अचिन्त्याम् अचिन्त्यसौन्दर्याम् ।  
+कान्तकरग्रहादावश्यकत्वाच्चेषल्लज्जावतीम्
+
+पार्श्वे च तत्र वैदेह्या वसने भूषणानि च ।
+
+पार्श्व इति । तत्रैव वैदेह्याः पार्श्वे कठिनकाजं कठिनकं  
+कन्दमूलखननसाधनमायसाग्रं दारु, आजम् अजचर्म पिनद्धं पिटकम् ।  
+द्वन्द्वैकवद्भावः । चक्रे स्थापितवानित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पार्श्व इति । कठिनकाजम् । द्वन्द्वैकवद्भावः । कठिनकं खनित्रम्, आजं अजचर्मपिनद्धं पिटकम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्रेति । तत्र तस्मिन्समये अचिन्त्यां श्रियं शोभामिव ईषल्लज्जमानां तां  
+प्रियां स दाशरथिः प्लवमध्यारोपयत
+
+पार्श्वे इति । तत्र प्लवे वैदेह्याः पार्श्वे वसनादीनि कठिनकाजं च  
+कठिनकं
+
+खनित्रमाजमजचर्मपिनद्धं पिटकमित्यर्थः । चक्रे स्थापयामासेत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पार्श्वे च तत्र वैदेह्याः वसने भूषणानि च।
+
+प्लवे कठिनकाजं च रामश्चक्रे १ सहायुधैः ॥ १७ ॥
+
+कठिनश्चासौ काजश्च कठिनकाजःकलैकोट्टु। इदमुपलक्षणं वासःपरशुदातृकाजानां द्वंद्वानामेकैकमादायऽ इत्युपदिष्टवानप्रस्थपरिकरान्तराणाम् ॥ १७ ॥
+
+कठिनकंकन्दमूलखननसाधनं आयसाग्रं दारु। आजअजचर्मपिनद्ध पिटकगो। कठिनंखनित्रं, काजंपेटकंति।
+
+१ समाहितःच।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -879,6 +1359,16 @@ in the raft there, along with weapons.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When Sitá thus was set on board,
+
+And all their gear was duly stored, 
+The heroes each with vigorous hand,
+
+Pushed off the raft and left the land. When half its way the raft had made,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -926,6 +1416,24 @@ ascend it and then ferried across the river watchfully.
 
 Having first placed Sītā aboard (_āropya prathamaṃ sītām_) and laid hold of the timber raft (_saṅghāṭaṃ parigṛhya_), those two resolute heroes, the sons of Daśaratha, then rowed across (_tataḥ prateratur yattau_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आरोप्येति । सङ्घाटं प्लवम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आरोप्येति । यत्तौ कृतप्रयत्नौ प्रीतौ तौ रामलक्ष्मणौ प्रथमं सङ्घाटं प्लवं  
+परिगृह्य सीतामारोप्य प्रतेरतुः पुप्लुवाते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सङ्घाटंप्लवम् ॥ १८ ॥
+
+प्रीतौच़।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -943,6 +1451,14 @@ Reaching mid-stream, Sītā prays to the goddess Kālindī for Rāma’s safe fu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus Sitá to Kálindi prayed: 
+'Goddess, whose flood I traverse now,
+
+Grant that my lord may keep his vow.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -965,6 +1481,40 @@ Reaching mid-stream, Sītā prays to the goddess Kālindī for Rāma’s safe fu
 
 When she had reached the middle of the Kālindī (_kālindī-madhyam āyātā_), Sītā bowed in salutation to her (_enām avandata_): “Hail to you, O goddess! I am crossing over you; may my husband fulfill his vow (_pārayen me patir vratam_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कालिन्दीमध्यमित्यादि । मे पतिः । व्रतं वनवाससङ्कल्पम् । पारयेत् समापयेत्  
+। त्वामुद्दिश्य गोसहस्रेण गोसहस्रप्रदानेन सुराघटशतेन च नैवेद्येन ।  
+स्वस्ति यथा भवति तथा प्रत्यागते सति गोसहस्रप्रदानेन सुराघटशतेन च त्वां  
+यक्ष्य इत्यादि याचमाना तीरं प्राप्तेत्यन्वयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पतिः व्रतं चतुर्दशवर्षावधिकं व्रतम् । पारयेत् समापयेदित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कालिन्दीति । कालिन्दीमध्यमायाता सीता एनां कालिन्दीमवन्दत वन्दनपूर्वकं  
+प्रार्थयत् । अर्धं पृथक्
+
+प्रार्थनास्वरूपमाह-- स्वस्तीति । हे देवि या ऽहं त्वां तरामि तस्याः मे  
+पतिः स्वस्ति यथा स्यात्तथा व्रतं प्रतिज्ञां पारयेत् समापयेत् । अर्धं  
+पृथक्-- यक्ष्ये इति । रामे स्वस्ति यथा स्यात्तथा प्रत्यागते सति  
+गोसहस्रेण सहस्रसङ्ख्याकगवीभिः सुराघटशतेन शतसङ्ख्याकदेवदुर्लभपदार्थेन च  
+त्वां यक्ष्ये
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पतिविषयक व्रतंपतिव्रतम्। पारयेत्समापयेत्प्रार्थने लिङ् ॥
+
+१ तारयेन्मेङ।
+
+२ पतिर्व्रतम्सर्वत्र।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -974,6 +1524,16 @@ When she had reached the middle of the Kālindī (_kālindī-madhyam āyātā_),
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For thee shall bleed a thousand kine,
+
+A hundred jars shall pour their wine, 
+When Ráma sees that town again
+
+Where old Ikshváku's children reign."
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1028,6 +1588,15 @@ shall propitiate you by offering a thousand cows and a hundred drinking vessels.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Thus to Kálindi's stream she sued 
+And prayed in suppliant attitude.
+
+Then to the river's bank the dame, 
+Fervent in supplication, came.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] कालिन्दीमथ सीता तु याचमाना कृताञ्जलिः ।  
@@ -1070,6 +1639,33 @@ forthwith reached the southern side of the river.
 
 Offering her supplication thus to the Kālindī with joined palms (_kālindīm yācamānā kṛtāñjaliḥ_), Sītā of fairest complexion (_vara-varṇinī_) safely reached the southern bank (_tīram evābhisamprāptā dakṣiṇam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ भरद्वाजेन मार्गोपदेशः—उषित्वेति ।  
+१५ ॥ अचिन्त्यामचिन्त्यप्रभावाम् । स रामः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कालिन्दीमिति । वरवर्णिनी उत्तमवर्णविशिष्टा विलक्षणगौराङ्गीत्यर्थः ।  
+कालिन्दीं याचमाना सीता दक्षिणं तीरमभिसम्प्राप्ता
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कालिन्दीमथ सीता तु याचमाना कृताञ्जलिः।
+
+तीरमेवाभिसम्प्राप्ता दक्षिणं १ वरवर्णिनी ॥ २१ ॥
+
+ततः प्लवेनांशुमतीं शीघ्रगामूर्मिमालिनीम्।
+
+तीरजैर्बहुभिर्वृक्षैः सन्तेरुर्यमुनां नदीम् ॥ २२ ॥
+
+अंशुमतीमिति पदं, सूर्यपुत्रीमिति। यावत्। वृक्षैरिति। उपलक्षितामिति शेषः ॥ २२ ॥
+
+१ जनकात्मजाङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1079,6 +1675,12 @@ Offering her supplication thus to the Kālindī with joined palms (_kālindīm y
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They left the raft that brought them o'er, 
+And the thick wood that clothed the shore,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1118,6 +1720,22 @@ reflection.
 
 Then with that raft they crossed over the swift-flowing, wave-garlanded Yamunā river, Aṃśumatī (_aṃśumatīṃ śīghra-gām ūrmi-mālinīm_), whose banks were lined with many riverside trees (_tīra-jair bahubhir vṛkṣaiḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । वृक्षैरिति उपलक्षणे तृतीया
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वृक्षैरुपलक्षिताम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह-- तत इति । तीरजैर्वृक्षैरुपलक्षितामंशुमतीं यमुनां  
+प्लवेन सन्तेरुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1127,6 +1745,12 @@ Then with that raft they crossed over the swift-flowing, wave-garlanded Yamunā 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And to the Fig-tree Syama made 
+Their way, so cool with verdant shade.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1165,6 +1789,17 @@ river-forest of Yamuna and reached a cool banyan tree called Syama having green 
 
 Having crossed over, left the raft behind (_plavam utsṛjya_), and set forth from the Yamunā forest (_prasthāya yamunā-vanāt_), they reached the cool, green-leaved banyan tree known as Śyāma (_śyāmaṃ nyagrodham āseduḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ते तीर्णा इति । यमुनावनात् यमुनातीरवनात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । तीर्णाः ते रामादयः प्लवमुत्सृज्य त्यक्त्वा यमुनावनात् प्रस्थाय  
+श्यामं न्यग्रोधमासेदुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1174,6 +1809,14 @@ Having crossed over, left the raft behind (_plavam utsṛjya_), and set forth fr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Sitá viewed that best of trees, 
+And reverent spake in words like these:
+
+'Hail,hail, O mighty tree!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1196,6 +1839,27 @@ Having crossed over, left the raft behind (_plavam utsṛjya_), and set forth fr
 
 Approaching that banyan tree, Vaidehī spoke these words: “Obeisance be to you, O great tree (_namas te ’stu mahā-vṛkṣa_)! May my husband fulfill his vow (_pārayen me patir vratam_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+न्यग्रोधमिति । समुपागम्य सम्प्राप्य वैदेही न्यग्रोधमभ्यवन्दत  
+वन्दनर्पूवकप्रार्थनामकरोत् । अर्धं पृथक्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+न्यग्रोधं तमुपागम्य वैदेही १ वाक्यमब्रवीत्।
+
+नमस्तेऽस्तु, महावृक्ष पारयेन्मे पतिर्व्रतम् ॥ २४ ॥
+
+कौसल्यां चैव पश्येयं सुमित्रां च यशस्विनीम्।
+
+इति सीताऽञ्जलिं कृत्वा पर्यगच्छद्वनस्पतिम् ॥ २५ ॥
+
+पर्यगच्छत्परितोऽगच्छत्प्रदक्षिणं चकारेति यावत् ॥ २५ ॥
+
+१ चाभ्यवन्दतच।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1213,6 +1877,18 @@ Circumambulating the sacred banyan tree with folded hands and praying to behold 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Allow 
+My husband to complete his vow;
+
+Let us returning, I entreat, 
+Kaus'alyá and Sumitrá meet.'
+
+Then with her hands together placed 
+Around the tree she duly paced.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1254,6 +1930,19 @@ Sumitra." Thus speaking, Seetha circumambulated that tree with joined palms.
 
 “And may we behold Kausalyā and the illustrious Sumitrā again (_kausalyāṃ caiva paśyema sumitrāṃ ca yaśasvinīm_)!” Speaking thus and joining her palms in reverence, Sītā circumambulated the lordly tree (_paryagacchad vanaspatim_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पर्यगच्छत् प्रदक्षिणं चकार ॥ २।५५।२५,२६ ॥
+
+सीतामिति । भरताग्रजेति बहुव्रीहिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रार्थनास्वरूपमाह-- नम इति । मे पतिः व्रतं प्रतिज्ञां पारयेत् कौशल्यां  
+सुमित्रां च चकारान्तरेण केकयीं च पश्येम
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1263,6 +1952,15 @@ Sumitra." Thus speaking, Seetha circumambulated that tree with joined palms.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When Ráma saw his blameless spouse 
+A suppliant under holy boughs,
+
+The gentle darling of his heart, 
+He thus to Lakshman spake apart:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1306,6 +2004,14 @@ Rama spoke to Lakshmana as follows:
 
 Beholding the blameless, beloved, and compliant Sītā (_dayitāṃ ca vidheyāṃ ca_) offering her prayers thus (_sītām āyācantīm_), Rāma spoke to Lakṣmaṇa:
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । सीता पर्यगच्छत्परितो ऽगच्छत्प्रदक्षिणमकरोदित्यर्थः । अर्धं  
+पृथक्-- अवलोक्येति । आयाचन्तीं प्रार्थयन्तीं पूजां समापयन्तीमित्यर्थः ।  
+विधेयां स्वानुकूलां दयितामवलोक्य रामो लक्ष्मणमब्रवीत् ।  
+अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1315,6 +2021,15 @@ Beholding the blameless, beloved, and compliant Sītā (_dayitāṃ ca vidheyā�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Brother, by thee our way be led; 
+Let Sitá close behind thee tread:
+
+I, best of men, will grasp my bow, 
+And hindmost of the three will go.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1358,6 +2073,12 @@ along with weapons, will follow you behind."
 
 “Taking Sītā, go ahead in front (_gaccha tvam agrataḥ_), O younger brother of Bharata; armed with my weapons, I shall follow behind (_pṛṣṭhato ’haṃ gamiṣyāmi sāyudhaḥ_), O foremost of men.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वचनस्वरूपमाह-- सीतामिति । अग्रतः अग्रे गच्छ सायुधो ऽहं पृष्ठतः  
+अनुगमिष्यामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1367,6 +2088,17 @@ along with weapons, will follow you behind."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+What fruits soe'er her fancy take, 
+Or flowers half hidden in the brake,
+
+For Janak's child forget not thou 
+To gather from the brake or bough."
+
+Thus on they fared.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1411,6 +2143,33 @@ mind finds delight."
 
 “Whatever fruit or flower the daughter of Janaka desires (_yad yat phalaṃ prārthayate puṣpaṃ vā_), give that to Vaidehī wherever her heart takes delight (_yatrāsyā ramate manaḥ_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यद्यदिति । यत्र यस्मिंस्थले अस्याः मनो रमते तत्र यद्यत्प्रार्थयते  
+तत्तत्प्रयच्छ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आयाचन्तींप्रार्थयमानाम् ॥ २६ ॥
+
+यद्यत्फलं प्रार्थयते पुष्पं वा जनकात्मजा।
+
+२ तत्तत् प्रयच्छ वैहेह्याः यत्रास्या रमते मनः ॥ २८ ॥
+
+एकैकं पादपं गुल्मं लतां वा पुष्पशालिनीम्।
+
+अदृष्ट ३ पूर्वां पश्यन्ती रामं पप्रचछ साऽबला ॥ २९ ॥
+
+पप्रच्छेति। कोऽसौ, किन्नामइत्येवमात्मनेति शेषः ॥ २९ ॥
+
+१ भरताग्रजङ।
+
+२ एतदनन्तरं गच्छतोस्तु तयोर्मध्ये बभूव जनकात्मजा। मातङ्गयोर्मध्यगता शुभा नागवधूरिव।ऽ इत्यधिकम्ङ।
+
+३ रूपांच।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1420,6 +2179,12 @@ mind finds delight."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The tender dame 
+Asked Ráma, as they walked, the name
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1466,6 +2231,23 @@ elephant in the middle of two elephants.
 
 As those two walked along, the daughter of Janaka moved between them (_gacchatos tu tayor madhye babhūva_), like a lovely young female elephant walking between two lordly tuskers (_mātaṅgayor madhya-gatā śubhā nāga-vadhūr iva_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एकैकमिति । पप्रच्छ एषां नाम किमिति पप्रच्छ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामोक्तिं संवर्ण्य सीतावृत्तमाह-- एकैकमिति । अदृष्टरूपपादपादीन्पश्यन्ती  
+सीता एकैकं पप्रच्छ प्रश्नपूर्वकोत्तरजनितनिश्चयं चकार ।  
+अदृष्टरूपामित्यस्य लिङ्गादिविपरिणामेनान्येष्वप्यन्वयः । पादपानित्यस्य  
+पादपावयवानित्यर्थः । अतो न पौनरुक्त्यम् । सार्धश्लोक एकान्वयी ॥  
+२।५५।२९,३० ॥
+
+सीतेति । सीतावचनसंरब्धः सीताज्ञापनहेतुकत्वरावाल्ँलक्ष्मणः विचित्रा  
+वालुका यस्मिंस्तज्जलं यस्याः तां हंसादेभिर्नादितां यमुनामानयामास
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1483,6 +2265,15 @@ As Sītā questions Rāma about every unfamiliar tree, shrub, and flowering cree
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Of every shrub that blossoms bore, 
+Creeper, and tree unseen before:
+
+And Lakshman fetched, at Sitá's prayer, 
+Boughs of each tree with clusters fair.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1529,6 +2320,22 @@ creeper shining with flowers which was not seen earlier.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding one by one each tree, shrub, or flower-laden creeper never seen before (_ekam-ekaṃ pādapaṃ gulmaṃ latāṃ vā puṣpa-śālinīm adṛṣṭa-pūrvām_), that gentle lady questioned Rāma (_rāmaṃ papraccha sābalā_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रमणीयानिति । पादपान् । स्तबकविशिष्टपादपावयवान् । सीतावचनसंरब्धः सीतावचने त्वरा यस्य सः तथा ॥ २।५५।३१,३२ ॥
+
+क्रोशेति । चेरतुः भक्षितवन्तौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सीतावचनेन संरब्धःभावे निष्ठासंरंभः त्वरा यस्य स तथा। लक्ष्मणोऽप्यानयामासेति योजना ॥ ३० ॥
+
+१ त्करान्च।
+
+२ संरब्ध आनसर्वत्र।
 </details>
 </details>
 
@@ -1582,6 +2389,14 @@ of trees, full of flowers.
 
 Stirred to eager haste by Sītā’s words (_sītā-vacana-saṃrabdhaḥ_), Lakṣmaṇa brought her delightful, varied boughs thick with blossoms (_pādapān kusumotkaṭān_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रेमे इति । नदीं यमुनां जनकराजस्य सुता प्रेक्ष्य रेमे । एतेन  
+यमुनादक्षिणतटेनैव स मार्ग इति व्यक्तम् । ततो ऽनन्तरं क्रोशमात्रं गत्वा  
+मेध्यान्मार्गे सम्प्राप्तान्मृगान्हत्वा सन्ताड्य यमुनावने चेरतुः ।  
+सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1591,6 +2406,15 @@ Stirred to eager haste by Sītā’s words (_sītā-vacana-saṃrabdhaḥ_), Lak
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Janak's daughter joyed to see 
+The sand-discoloured river flee,
+
+Where the glad cry of many a bird, 
+The sa'ras and the swan, was heard.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1634,6 +2458,19 @@ wonderful sands and waters re-echoing to the cry of swans and cranes.
 
 Beholding that river with its variegated sands and waters (_vicitra-vāluka-jalām_), resounding with swans and _sārasa_ cranes (_haṃsa-sārasa-nāditām_), the daughter of King Janaka rejoiced.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्रोशमात्रमिति । मेध्यान् शुचीन् भक्ष्यानिति यावत् । चेरतुः भक्षितवन्तौ  
+। "चर गतिभक्षणयोः"
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नदींयमुनाम् ॥ ३१ ॥
+
+चेरतुःचरगतिभक्षणयोःअभ्यवहृतवन्ताविति यावत् ॥ ३२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1645,6 +2482,27 @@ Beholding that river with its variegated sands and waters (_vicitra-vāluka-jal�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A league the brothers travelled through 
+The forest noble game they slew:
+
+Beneath the trees their meal they dressed 
+And sat them down to eat and rest.
+
+A while in that delightful shade 
+Where elephants unnumbered strayed.
+
+Where peacocks screamed and monkeys played.
+
+They wandered with delight. Then by the river's side they found
+
+A pleaaant spot of level ground, 
+Where all was smooth and fair around,
+
+Their lodging for the night.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1701,6 +2559,30 @@ Lakshmana killed many consecrated deer and ate in the river-forest of Yamuna.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having gone a mere _krośa_ from there, the two brothers Rāma and Lakṣmaṇa slew many pure deer fit for sacrifice (_bahūn medhyān mṛgān hatvā_) and partook of their fare in the Yamunā forest (_ceratur yamunā-vane_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विहृत्येति । नदीवप्रं नदीतीरम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विहृत्येति । बर्हिणपूगैः मयूरसमूहैः नादिते वारणवानराभ्यामायुते व्याप्ते  
+वने विहृत्य समं वैषम्यरहितं नदीवप्रं यमुनादक्षिणतीरमुपेत्य प्राप्य  
+निवासं निवासयोग्यवृक्षमाजग्मुः
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावयोध्याकाण्डे  
+पञ्चपञ्चाशः सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये अयोध्याकाण्डे पञ्चपञ्चाशः सर्गः।
+
+समंअनिम्नोन्नतम्। वप्रंतीरम्। गर्ग (३३) मानः सर्गः ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायां अयोध्याकाण्डे पञ्चपञ्चाशः सर्गः।
 </details>
 </details>
 

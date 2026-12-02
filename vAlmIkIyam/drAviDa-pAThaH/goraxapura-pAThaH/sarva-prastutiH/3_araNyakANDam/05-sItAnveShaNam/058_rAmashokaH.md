@@ -41,6 +41,15 @@ Beholding Lakṣmaṇa approaching dejected and alone without Vaidehī, the righ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+When Ráma saw his brother stand 
+With none beside him, all unmanned,
+
+Eager he questioned why he came 
+So far without the Maíthil dame:
+</details>
+
 <details><summary>मूलम्</summary>
 
 स दृष्ट्वा लक्ष्मणं दीनं शून्यं दशरथात्मजः ।  
@@ -83,6 +92,25 @@ Rama, the son of Dasharatha, has asked him impatiently. [3-58-1]
 
 Beholding Lakṣmaṇa dejected (_dīnam_) and vacant of mind (_śūnyam_), the righteous-souled (_dharmātmā_) son of Daśaratha questioned him who had arrived without Vaidehī (_vaidehīm āgataṃ vinā_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ सीताप्राप्तिसन्देहकृतशोकप्रलापो ऽष्टपञ्चाशे स दृष्ट्वेत्यादि । शून्ये  
+वने वैदेहीं विना आगतं वैदेहीं विसृज्यागतं लक्ष्मणं पर्यपृच्छत  
+पर्यपृच्छत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स इति । शून्ये विजने देशे वैदेहीं विनागतं लक्ष्मणं पर्यपृच्छदिति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लक्ष्मणसमीपे रामसंभावनामुक्त्वा रामकर्तृकं प्रश्नमाह--स इत्यादिभिः । स  
+रामः वैदेहीं विना आगतम् अत एव दीनमत एव शून्यं चित्तप्रसादरहितं लक्ष्मणं  
+दृष्ट्वा पर्यपृच्छत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -92,6 +120,12 @@ Beholding Lakṣmaṇa dejected (_dīnam_) and vacant of mind (_śūnyam_), the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Where is my wife, my darling, she 
+Who to the wild wood followed me?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -135,6 +169,12 @@ deserted and came here, oh, Lakshmana, she that Vaidehi, where is she? [3-58-2]
 
 “Where, O Lakṣmaṇa, is that Vaidehī who followed me (_mām anujagāma_) when I set forth for the Daṇḍaka forest (_daṇḍakāraṇyam_), and whom you have left behind (_hitvā_) to come here?
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रश्नाकारमाह--प्रस्थितमित्यादिभिः । दण्डकारण्यं प्रस्थितं मां या  
+अनुजगाम यां च हित्वा त्वमिहागतः सा वैदेहीं क्वास्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -144,6 +184,18 @@ deserted and came here, oh, Lakshmana, she that Vaidehi, where is she? [3-58-2]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where hast thou left my lady, where 
+The dame who chose my lot to share?
+
+Where is my love who balms my woe 
+As through the forest wilds I go,
+
+Unkinged and banished and disgraced,-- 
+My darling of the dainty waist?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -182,6 +234,12 @@ she stood with me as a partaker in my woes. She that comely Vaidehi, where is sh
 
 “Where is that slender-waisted (_tanu-madhyamā_) Vaidehī, the companion in my sorrow (_duḥkha-sahāyā me_) as I, fallen from royal sovereignty (_rājya-bhraṣṭasya_) and afflicted, roam through the Daṇḍaka woods?
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह--राज्येति । राज्यभ्रष्टस्य मे दुःखसहाया दुःखे सहायः  
+साहाय्यं यस्याः सा सा प्रिया वैदेही क्व
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -191,6 +249,12 @@ she stood with me as a partaker in my woes. She that comely Vaidehi, where is sh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+She nerves my spirit for the strife, 
+She, only she gives zest to life,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -235,6 +299,17 @@ is like the daughter of deities and who is my life-force, where is she? [3-58-4]
 
 “Where, O hero, is that Sītā—resembling a daughter of the gods (_sura-sutopamā_) and the companion of my very life-breaths (_prāṇa-sahāyā me_)—without whom I cannot bear (_notsahe_) to live even for a moment (_muhūrtam api_)?
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सुरसुता सुरस्त्री ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यामिति । हे वीर यां विना मुहूर्तमपि जीवितुं नोत्सहे सा सुरसुतोपमा  
+इन्द्रकन्यासादृश्यप्रतियोगिनी सीता क्व
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -244,6 +319,18 @@ is like the daughter of deities and who is my life-force, where is she? [3-58-4]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Dear as my breath is she who vies 
+In charms with daughters of the skies.
+
+If Janak's child be mine no more, 
+In splendour fair as virgin ore,
+
+The lordship of the skies and earth 
+To me were prize of little worth.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -287,6 +374,18 @@ of Janaka whose aspect glisters like gold. [3-58-5]
 
 “Indeed, O Lakṣmaṇa, without that daughter of Janaka who shines like refined gold (_tapanīyābhām_), I would not desire (_neccheyam_) the lordship of the immortals (_patitvam amarāṇām_) or even of the earth!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तपनीयं स्वर्णम् । इच्छेयम् इच्छामि ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पतित्वमिति । तपनीयाभां प्रतप्तसुवर्णनिभां पृथिव्याः प्रादुर्भूतां तां  
+सीतां विना अमराणां न मरः कदाचिन्मरणं येषां ते ब्रह्मविष्णुमहेश्वराः  
+तेषां पतित्वं नेच्छेयम् इच्छामि ऽतपनीयं शातकुम्भम्ऽ इत्यमरः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -296,6 +395,15 @@ of Janaka whose aspect glisters like gold. [3-58-5]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ah, lives she yet, the Maíthil dame, 
+Dear as the soul within this frame?
+
+O, let not all my toil be vain, 
+The banishment, the woe and pain!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -345,6 +453,35 @@ no more what happens to her abduction, Ravana's elimination, and my pledge to go
 
 “Does Vaidehī, dearer to me than my own life-breaths (_prāṇaiḥ priyatarā mama_), still live? Will my banishment (_pravrājanam_), O hero, not prove in vain (_mithyā_)?”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्राणैः प्राणेभ्यः । प्रव्राजनं चतुर्दशवर्षवनवासः । मिथ्या असत्यं न भविष्यतीति कच्चित् । चतुर्दशवर्षसमाप्तावेव सीतावियोगजं जीवावियोगं किं प्राप्स्यामीत्यर्थः ।  
+कच्चिदिति । प्राणैः प्राणेभ्यः । प्रव्राजनं चतुर्दशवर्षवनवासव्रतधारणं मिथ्या वितथं भविष्यति न कच्चित् वनवासं यथोक्तं न समापयिष्यामि कच्चित्, सीता पाये असमात एव वनवासे ममापायो भविष्यतीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्राणैः प्राणेभ्यः । प्रव्राजनं चतुर्दशवर्षवनवासः । मिथ्या असत्यं न  
+भविष्यति कच्चित् । चतुर्दशवर्षसमाप्तावेव सीतावियोगजं जीववियोगं किं  
+प्राप्स्यामीत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्राणसहाया या प्राणानां सहाया तां विना प्राणा असहायाः कथं तिष्ठन्तीत्यर्थः ॥ ३।५८।४,५ ॥
+
+कच्चिदिति । प्राणैः प्राणेभ्यः । प्रवाजनं चतुर्दशवर्षवनवासव्रतधारणं मिथ्या वितथं भविष्यति न कच्चित् वनवासं यथोक्तं न समापयिष्यामि कच्चित्, सीतापाये असमाप्त एव वनवासे ममापायो भविष्यतीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कच्चिदिति । मम प्राणैः प्रियतरा वैदेही कच्चिज्जीवति मे प्रव्राजनं  
+प्रव्राजनसंबन्धि व्रतं नगरप्रवेशाभावादिमिथ्या असत्यं कच्चिन्न भविष्यति  
+एतेन यदि नगरमध्ये एव सीतापहृत्य संस्थापिता तर्हि तदानयनं नगरप्रवेशमन्तरा  
+कथं संभवेदिति रामविचारः सूचितः तेन अपहृतापि नगराद्बहिः संस्थापिता  
+चेच्छोभनमिति तदभिप्रायो व्यञ्जितः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -362,6 +499,15 @@ Bitterly imagining Kaikeyī's triumph and bereaved Kausalyā's humiliation shoul
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O, let not dark Kaikeyí win 
+The guerdon of her teacherous sin,
+
+If, Sítá lost, my days I end, 
+And thou without me homeward wend!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -405,6 +551,31 @@ wishes are accomplished thus, oh, Soumitri, will she be comfortable, somewhat! [
 
 “When I have died on account of Sītā (_sītā-nimittam_), O Saumitri, and you have departed [for Ayodhyā], will that Kaikeyī—her desire fulfilled (_sakāmā_)—be happy (_sukhitā_)?
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सीतानिमित्तम् सीताविनाशनिमित्तम् । त्वयि गते, अयोध्यामिति शेषः । सकामेत्यनेन रामस्य हृदये कैकेयी स्व विनाशार्थमेव वनं प्रेषितवतीति सदा वर्तते । तदिदानीं सुतप्रमत्तकुपितानां भावज्ञानं दृष्टमिति न्यायेन व्यक्तीकृतम् ।  
+सीतानिमित्तमिति । सीतानिमित्तं सीताविनाशनिमित्तम् । त्वयि गते, अयोध्यामिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सीतानिमित्तं सीताविनाशनिमित्तम् । त्वयि गते, अयोध्यामिति शेषः ।  
+सकामेत्यनेन रामस्य हृदये कैकेयी स्वविनाशार्थमेव वनं प्रेषितवतीति सदा  
+वर्तते । तदिदीनीं सुप्तप्रमत्तकुपितानां भावज्ञानं दृष्टमिति न्यायेन  
+व्यक्तीकृतम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सीतानिमित्तमिति । सीतानिमित्तं सीताविनाशनिमित्तम् । त्वयि गते, अयोध्यामिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सीतेति । हे सौमित्रे सीतानिमित्तं मयि त्वयि च मृते राक्षसमृतत्वे गते  
+प्रापिते सति सकामा राक्षसवधविषयकेच्छावती कैकेयी सुखिता कच्चिद्भविष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -414,6 +585,15 @@ wishes are accomplished thus, oh, Soumitri, will she be comfortable, somewhat! [
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O, let not good Kaus'alyá shed 
+Her bitter tears to mourn me dead,
+
+Nor her proud rival's hest obey, 
+Strong in her son and queenly sway!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -463,6 +643,24 @@ of Kaikeyi, anyhow! [3-58-8]
 
 “Will poor, wretched (_tapasvinī_) Kausalyā, her son dead (_mṛta-putrā_), wait upon (_upasthāsyati_) Kaikeyī gently (_saumyena_)—who possesses the kingdom with her son (_saputra-rājyām_) and has achieved her object (_siddhārthām_)?
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तपस्विनी शोच्या ।  
+सपुत्रेति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सपुत्रेति । सौम्येन विनयेन
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । सपुत्रराज्यां मद्विषयकातिप्रीतिपुत्रशोभासहितां सिद्धार्थां सिद्धो  
+ऽर्थो राक्षसवधरूपं प्रयोजनं यस्याः तां केकयीं मृतः राक्षसघातकः पुत्रो  
+यस्याः सा कौसल्या कच्चिदुपस्थास्यति प्रशंसिष्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -472,6 +670,24 @@ of Kaikeyi, anyhow! [3-58-8]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Back to my cot will I repair 
+If Sítá live to greet me there,
+
+But if my wife have perished, I 
+Reft of ray love will surely die,
+
+O Lakshman, if I seek my cot, 
+Look for my love and find her not
+
+Sweet welcome with her smile to give, 
+I tell thee, I will cease to live.
+
+O answer,--let thy words be plain,-- 
+Lives Sita yet, or is she slain?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -519,6 +735,27 @@ itself. [3-58-9]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “If Vaidehī lives, I shall return again to the hermitage (_āśramam_); if she of noble conduct has perished (_saṃvṛttā yadi vṛttā sā_), I shall abandon my life-breaths (_prāṇāṃs tyakṣyāmi_), O Lakṣmaṇa!
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रश्नस्वरूपमाह-प्रस्थितमित्यादिना । दण्डकारण्यं प्रति प्रस्थितम् ।  
+२ ॥ दुःखसहाया समानदुःखेत्यर्थः ।  
+प्राणसहाया या प्राणानां सहाया तां विना प्राणा असहायाः कथं तिष्ठन्तीत्यर्थः ।  
+सुवृत्ता सद्वृत्ता सीता वृत्ता मृता यदीत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सुवृत्ता सद्वृत्ता सीता वृत्ता मृता यदीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदीति । सुवृत्ता वैदेही यदि जीवति मया लोकान् पालयिष्यति यथापूर्वं तत्रैव  
+स्थिता भविष्यतीत्यर्थः, तदा आश्रमं गमिष्यामि यदि च वृत्तासा वृत्तः  
+प्रवृत्तः आसः केनचिन्निमित्तेन अपुनरागमनाय गमनं यस्याः सा तदा प्राणान्  
+पालनं त्यक्ष्यामि अहमपि तत्रैव गमिष्यामीत्यर्थः
 </details>
 </details>
 
@@ -575,6 +812,24 @@ at the hermitage, oh, Lakshmana, I really breath my last. [3-58-10]
 
 “If, when I reach the hermitage (_āśrama-gatam_), Sītā, princess of Videha, does not step before me (_puraḥ_) and speak to me (_nābhibhāṣate_) with a bright smile (_prahasitā_), I shall perish (_vinaśiṣyāmi_), O Lakṣmaṇa!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रहसिता प्रहसितमुखी ।  
+यदीति । प्रहसिता प्रकृष्टं सुन्दरं हसितं यस्याः सा ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदीति । प्रहसिता प्रकृष्टं सुन्दरं हसितं यस्याः सा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदीति । आश्रमगतं मां प्रहसिता वैदेही यदि पुनर्नाभिभाषते अभिभाषिष्यते  
+राक्षसकृतपीडाजनितमूर्च्छादिना यदि किंचिन्न वक्ष्यतीत्यर्थः, तर्हि  
+विनशिष्यामि राक्षसान् विनाशयिष्यामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -584,6 +839,12 @@ at the hermitage, oh, Lakshmana, I really breath my last. [3-58-10]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Didst thou thy sacred trust betray 
+Till ravening giants seized the prey?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -627,6 +888,25 @@ guard is she consumed by demons, either? [3-58-11]
 
 “Tell me, O Lakṣmaṇa, whether Vaidehī is alive or not (_jīvati vā na vā_), or whether, while you were heedless (_tvayi pramatte_), the poor lady (_tapasvinī_) was devoured by night-stalking demons (_rakṣobhir bhakṣitā_)!”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यदि जीवति तदा ब्रूहि वद । वैदेही जीवति वा न वा । न वेत्यस्य विवरणं त्वयीति । प्रमत्ते अनवहिते ।  
+प्रमत्ते अनुचित कारिणि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रमत्ते अनुचितकारिणि ॥ ३।५८।११,१२ ॥
+
+तवापि शूरस्यापि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ब्रूहीति । हे लक्ष्मण त्वयि प्रमत्ते सति रक्षोभिर्भक्षिता सती वैदेही न  
+जीवति वा जीवति वा इति त्वं ब्रूहि एको वाशब्द इत्यर्थकः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -644,6 +924,12 @@ Inferring that Mārīca's counterfeit cry terrified Vaidehī into sending Lakṣ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ah me, so young, so soft and fair, 
+Lapped in all bliss, untried by care,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -688,6 +974,23 @@ from me, and now by my dissociation she will be despairing brokenheartedly, so i
 
 “Tender (_sukumārī_), young (_bālā_), and ever unacquainted with sorrow (_aduḥkha-bhāginī_), Vaidehī, distressed in mind (_durmanāḥ_), clearly grieves (_vyaktaṃ śocati_) through separation from me (_mad-viyogena_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दुःखं पश्यतीति दुःखदर्शिनी सा न भवतीत्यदुःख दर्शिनी । शोचाति अशोचत् । वनवास इति शेषः । दुर्मनाः चिन्ताकुलेति यावत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दुःखं पश्यतीति दुःखदर्शिनी सा न भवतीत्यदुःखदर्शिनी । शोचति अशोचत् ।  
+वनवास इति शेषः । दुर्मनाः चिन्ताकुलेति यावत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुकुमारीति । नित्यमदुःखदर्शिनी दुःखं पश्यति तच्छीला नित्यं तद्भिन्ना  
+वैदेही मद्वियोगेन दुर्मनाः सती शोचति व्यक्तं स्फुटमेतत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -697,6 +1000,18 @@ from me, and now by my dissociation she will be despairing brokenheartedly, so i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Rent from her own dear husband, how 
+Will she support her misery now?
+
+That voice, O Lakshman smote thine ear, 
+And filled, I ween, thy heart with fear,
+
+When on thy name for succour cried 
+The treacherous giant ere he died.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -746,6 +1061,19 @@ rushing fearfully, were you fearful or did I yell like that right from our child
 
 “In every way (_sarvathā_), by that crooked (_jihmena_) and utterly wicked-minded (_sudurātmanā_) demon crying out ‘O Lakṣmaṇa!’ aloud (_uccaiḥ_), fear was aroused even in you (_tavāpi janitaṃ bhayam_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+जिह्मेन कपटेन । तवापि अतिशूरस्यापि ।  
+तवापि शूरस्यापि ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लक्ष्मणागमने स्वकृतनिश्चयमाह--सर्वथेति । जिह्येन कपटेन सुदुरात्मना  
+दुर्ज्ञेयप्रयत्नवता अत एव लक्ष्मणेत्युच्चैर्वदता ते मारीचेन तवापि भयं  
+मत्कर्मकराक्षसबाधाहेतुकभीतिर्जनितमुत्पादितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -755,6 +1083,18 @@ rushing fearfully, were you fearful or did I yell like that right from our child
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+That voice too like mine own, I ween, 
+Was heard by the Videhan queen.
+
+She bade thee seek my side to aid, 
+And quickly was the hest obeyed,
+
+But ah, thy fault I needs must blame, 
+To leave alone the helpless dame,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -807,6 +1147,30 @@ unhopeful of my capabilities and came rushing at the haste of a hasty woman, or 
 
 “And I think (_manye_) that voice resembling mine (_sa svaraḥ sadṛśo mama_) was heard by Vaidehī, and that, sent by her in her terror (_trastayā preṣitaḥ_), you came swiftly to see me.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मम स्वरेण यस्मादागतः तस्मात् सः स्वरो वैदेह्याःश्रुतः त्रस्तया तया त्वं प्रेषितश्चेति शङ्क इति योजना ।  
+स्वरश्च सदृशो ममेति । मम स्वरेणेति शेषः । अत एव त्रस्तयेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मम स्वरेण यस्मादागतः तस्मात् सः स्वरो वैदेह्या श्रुतः त्रस्तया तया त्वं  
+प्रेषितश्चेति शङ्क इति योजना
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्वरश्च सदृशो ममेति । मम स्वरेणेति शेषः । अत एव त्रस्तयेति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+श्रुत इति । मम सदृशः मत्स्वरसमानः सः मारीचोच्चारितः स्वरः वैदेह्या  
+श्रुतः अत एव त्रस्तया वैदेह्या प्रेषितस्त्वं मां द्रष्टुं शीघ्रमागतः  
+इत्यहं मन्ये
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -816,6 +1180,12 @@ unhopeful of my capabilities and came rushing at the haste of a hasty woman, or 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And let the cruel giants sate 
+The fury of their murderous hate.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -866,6 +1236,26 @@ to counterattack me, instead of these tricks and gimmicks...'
 
 “Yet in every way a grievous wrong has been done (_kṛtaṃ kaṣṭam_) by you in abandoning Sītā in the forest (_sītām utsṛjatā vane_): an opening (_antaram_) has been given to the cruel demons (_nṛśaṃsānāṃ rakṣasām_) to exact vengeance (_pratikartum_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कष्टमेवाह-प्रतीति । प्रतिकर्तुं मत्कृतापकारस्य प्रत्यपकारं कर्तुम् । अन्तरम् अवकाशो दत्तः ।  
+प्रतिकर्तुं मत्कृतापकारस्य प्रत्यपकारं
+
+प्रतीकारमेवाह-दुःखिता इति । सौम्येन विनयेन ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रतिकर्तुं मत्कृतापकारस्य प्रत्यपकारं कर्तुं रक्षसामन्तरमवकाशः दत्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्वथेति । वने सीतामुत्सृजता त्यजता त्वया सर्वथा कष्टं दुःखं कृतं  
+संपादितम् । दुःखाकारमाह--नृशंसानां क्रृराणां रक्षसां प्रतिकर्तुं  
+स्वजनवधप्रतिक्रियां संपादयितुमन्तरमवकाशो दत्तम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -875,6 +1265,19 @@ to counterattack me, instead of these tricks and gimmicks...'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Those blood-devouring demons all 
+Grieve in their souls for Khara's fall,
+
+And Sítá, none to guard her side. Torn by their cruel hands has died.
+
+I sink, O tamer of thy foes, 
+Deep in the sea of whelming woes.
+
+What can I now?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -918,6 +1321,17 @@ have liquidated Seetha by now. There is no doubt about it. [3-58-16]
 
 “The flesh-eating demons (_rākṣasāḥ piśitāśanāḥ_) are aggrieved by the slaying of Khara (_khara-ghātena_); without doubt (_na saṃśayaḥ_), Sītā will have been slain (_nihatā bhaviṣyati_) by those dreadful ones!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रतीकारमेवाह दुःखिता इति । पिशिताशनत्वं निहनने हेतुः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नन्ववकाशदानेन किमित्यत आहदुःखिता इति । खरघातेन ये राक्षसा दुःखितास्तैः  
+राक्षसैः सीता निहता दुर्वचनादिना ताडिता भविष्यति संशयः अत्र संदेहो न
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -935,6 +1349,12 @@ Plunged into calamity, Rāghava hurries back to Janasthāna with Lakṣmaṇa, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I must endure 
+The mighty grief that mocks at cure.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -982,6 +1402,14 @@ his feelings on his way to hermitage. [3-58-17]
 
 “Alas! I am plunged utterly into calamity (_vyasane magnaḥ_), O destroyer of foes (_ripu-nāśana_)! What then shall I do now? I suspect (_śaṅke_) such a lot was destined to befall me (_prāptavyam īdṛśam_)!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अहो इति । ईदृशं प्राप्तव्यं व्यसनमहं शङ्के संभावयामि अत इदानीमहं किं  
+करिष्यामि न किंचित्कर्तव्यं प्रतिभातीत्यर्थः । अतः व्यसने दुःखे ऽहं  
+सर्वथा मग्नो ऽस्मि अहो सर्वेषां स्वजनानां दुःखमिदम् । ओदिति  
+प्रकृतिभावाभावस्त्वार्षत्वात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -991,6 +1419,15 @@ his feelings on his way to hermitage. [3-58-17]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus, all his thoughts on Síta bent, 
+To Janasthán the chieftain went,
+
+Hastening on with eager stride, 
+And Lakshman hurried by his side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1033,6 +1470,16 @@ along with Lakshmana. [3-58-18]
 
 Thus anxiously thinking solely of the fair-hipped (_varārohām_) Sītā, Rāghava, together with Lakṣmaṇa (_saha-lakṣmaṇaḥ_), came in haste (_tvarayā_) to Janasthāna.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति सीतां वरारोहां चन्तयन्नेव राघवः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । वरारोहामिति चिन्ताहेतुसौन्दर्यातिशयोक्तिः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1044,6 +1491,14 @@ Thus anxiously thinking solely of the fair-hipped (_varārohām_) Sītā, Rāgha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With toil and thirst and hunger worn, 
+His breast with doubt and anguish torn,
+
+He sought the well-known spot. Again, again he turned to chide
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1068,6 +1523,28 @@ Thus anxiously thinking solely of the fair-hipped (_varārohām_) Sītā, Rāgha
 
 Reproaching (_vigarhamāṇaḥ_) his afflicted younger brother (_anujam ārta-rūpam_), parched-mouthed (_śuṣka-mukhaḥ_) with hunger, exhaustion, and thirst, sighing heavily (_viniḥśvasan_) and dejected (_viṣaṇṇaḥ_), he reached the shelter (_pratiśrayam_) and beheld it empty (_śūnyam_)—
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विगर्हमाणो ऽनुजमित्यादिश्लोकद्वयेन वक्ष्यमाणसर्गस्य सङ्ग्रहः । प्रतिश्रयमाश्रमम् । एतत्तदिति । एतत्तदावयोर्निवासस्थानमित्येव व्यथितो बभूव ॥ ३।५८।१९,२० ॥
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायामारण्यकाण्डव्याख्यायामष्टपञ्चाशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विगर्हमाण इति । आर्तरूपं सीतोक्त्या रामोक्त्या च प्राप्तातिदुःखवत्तया  
+दुःखस्वरूपम् अनुजं लक्ष्मणं विगर्हमाणः क्षुदादिना शुष्कमुखः तत्त्वेन  
+प्रतीयमानः विनिःश्वसन् रामः प्रतिश्रयम् आश्रमसमीपदेशं प्राप्य शून्यं  
+सीतारहितं समीक्ष्य अत एव स्वमाश्रमं प्रविगाह्य अन्वीक्ष्य तत्रापि  
+सीतामदृष्ट्वेत्यर्थः, कांश्चित्स्वैकज्ञातान् विहारदेशान्  
+सीताविहारस्थलानि अनुसृत्य तानपि शून्यान् समीक्ष्य तत् सीताविहारस्थलम्  
+एतदेवेत्युक्त्वेति शेषः, निवासभूमौ स्वनिवासस्थले प्रहृष्टरोमा  
+उद्गतरोमावलिः सन् व्यथितो बभूव । श्लोकद्वयमेकान्वयि
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावारण्यकाण्डे  
+ऽष्टपञ्चाशः सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1079,6 +1556,20 @@ Reproaching (_vigarhamāṇaḥ_) his afflicted younger brother (_anujam ārta-r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With quivering lips which terror dried: 
+He looked, and found her not.
+
+Within his leafy home he sped, 
+Each pleasant spot he visited
+
+Where oft his darling strayed. 'Tis as I feared', he cried, and there,
+
+Yielding to pangs too great to bear, 
+He sank by grief dismayed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1144,6 +1635,23 @@ of Seetha. [3-58-19, 20]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Entering deep into his own hermitage (_svam āśramaṃ sa pravigāhya_) and visiting several pleasure-spots (_vihāra-deśān anusṛtya_), that hero, recalling “This was that very spot!” upon their dwelling-ground (_nivāsa-bhūmau_), had his hair bristling (_prahṛṣṭa-romā_) and became stricken with anguish (_vyathito babhūva_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमदारण्यकाण्डे अष्टपञ्चाशः  
+॥ ५८ ॥
+
+विगर्हमाण इत्यादिश्लोकद्वयमेकान्वयम् । वक्ष्यमाणानेकसर्गार्थसङ्ग्रहरूपम्  
+। श्रमात् बहुदूरधावनात् । प्रतिश्रयं स्वाश्रमप्रदेशम् । शून्यं सीतारहितं  
+प्रतिश्रयमित्यनुषज्यते । अनन्तरं स्वाश्रमं सम्प्रविगाह्य प्रविश्य तमपि  
+शून्यं समीक्ष्येति शेषः । तदनु सीतायाः कांश्चिद्विहारदेशाननुसृत्य  
+विचित्य तानपि शून्यान् समीक्ष्य तत्रत्यनिवासभूमौ क्रीडास्थाने । तदेतदिति  
+। तादृशमेतादृशमिति विहारविशेषं स्मृत्वा प्रहृष्टरोमा सन् शोकेन व्यथितो  
+बभूव ॥ ३।५८।१९,२० ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे रत्नमेखलाख्याने  
+आरण्यकाण्डव्याख्याने अष्टपञ्चाशः सर्गः ॥ ५८ ॥
 </details>
 </details>
 

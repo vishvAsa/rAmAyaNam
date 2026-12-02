@@ -76,6 +76,12 @@ As those ogre woman with a cruel nature were speaking a lot harshly and horribly
 
 Then, while those pitiless ogresses (_rākṣasīnām asaumyānām_) were uttering many harsh and dreadful words (_paruṣaṃ dāruṇaṃ bahu_), the daughter of Janaka wept (_ruroda janakātmajā_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भर्त्सितसीतावृत्तान्तमेवाह अथेत्यादिभिः । परुषं वदन्तीनां राक्षसीनां  
+मध्ये जनकात्मजा रुरोद
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -122,6 +128,22 @@ with a voice indistinct due to tears.
 
 Thus addressed by the ogresses, high-minded Vaidehī (_vaidehī manasvinī_), supremely terrified, spoke in a voice choked with tears (_bāṣpagadgadayā girā_):
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एवमुक्तेति । मनस्विनी पातिव्रत्ये दृढमनाः ।  
+मनस्विनी पातिव्रत्ये दृढमनाः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मनस्विनी पातिव्रत्ये दृढमनाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । राक्षसीभिः एवमुक्ता वैदेही बाष्पगद्गदया गिरा उवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -167,6 +189,19 @@ I will not do according to your words."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “A human woman ought not to become the wife of a rākṣasa (_rākṣasasya bhāryā_). Devour me at your pleasure (_kāmaṃ khādata mām_), all of you; I shall never do your bidding!”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०-तथेति । तासां वदन्तीनां तासु वदन्तीषु सतीष्वित्यर्थः । अस्माच्छोकात् परम् एवमुक्तेति श्लोकः । मनस्विनीति । पातिव्रत्ये दृढमनाः । अतः परं न मानुषीति श्लोकः ।  
+खादत भक्षयत ।  
+कामं यथेच्छम् । सीताविलापस्य वास्तवार्थस्तु-श्रीरामवियोगेन घोरराक्षसपुरावस्थानेन विरूप राक्षसीसमागमेन च विविधप्रलापादिकमिति ज्ञेयम् । अस्मिन् काण्डे यत्र यत्र सीताप्रलापः तत्र तत्र एवमेवोहनीयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदाकारमाह नेति । मानुषी मनुष्यसंबन्धिनी भार्या राक्षसस्य भवने भवितुं  
+स्थातुं नार्हति अतः वो वचो न करिष्यामि अतो मां खादत
 </details>
 </details>
 
@@ -217,6 +252,20 @@ Seetha did not get comfort being tormented by grief.
 
 Standing in the midst of the ogresses (_rākṣasīmadhyagatā_), Sītā, resembling a daughter of the gods (_surasutopamā_), found no peace (_na śarma lebhe_), afflicted with grief as when reviled by Rāvaṇa himself.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शर्म सुखम् ।
+
+रामानु०-न मानुषीति । कामं खादत यथेच्छं भक्षयत । अतः परं सा राक्षसीति श्लोकः । अतः परम् वेपत इति श्लोकः ।  
+कोकैः ईहामृगैः । "कोकस्त्वीहामृगो वृकः" इत्यमरः ।  
+कोकैः वृकैः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । राक्षसीमध्यगता सीता शर्म सुखं न लेभे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -226,6 +275,14 @@ Standing in the midst of the ogresses (_rākṣasīmadhyagatā_), Sītā, resemb
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On the bare earth the lady sank,
+And trembling from their presence shrank
+Like a strayed fawn, when night is dark,
+And hungry wolves around her bark.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -269,6 +326,26 @@ into own body and shook a lot.
 
 Sītā trembled violently (_vepate smādhikam_), as though shrinking into her own limbs (_viśantīvāṅgam ātmanaḥ_), like a doe strayed from her herd (_yūthaparibhraṣṭā mṛgī_) in the forest and harassed by wolves (_kokair ivārditā_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०-कोकैः ईहामृगैः । "कोकस्त्वीहामृगो वृकः" इत्यमरः । अतः परम् सा त्विति श्लोकः ।  
+अशोकस्य हनुमदधिष्ठितशिंशुपासन्निहितस्य ।  
+अशोकस्य विपुलां शाखामालम्ब्य हनुमदधिष्ठितशिंशुपामूलं प्रातायास्सीताया अशोक
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कामं यथेच्छम् । सीताविलापस्य वास्तवार्थस्तु श्रीरामवियोगेन घोरराक्षसपुरावस्थानेन विरूपराक्षसीसमागमेन च विविधप्रलापादिकमिति ज्ञेयम् । अस्मिन् काण्डे यत्र यत्र सीताप्रलापः तत्र तत्र एवमेवोहनीयः ॥ ५।२५।३,४ ॥
+
+कोकैः वृकैः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव भङ्ग्यन्तरेणाह वेपते इति । आत्मनो ऽङ्गम् आविशन्तीव कमठवत्  
+सङ्कचितशरीरेत्यर्थः, सीता कोकैः वृकैः अर्दिता वृकी इव वेपते स्म
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -280,6 +357,12 @@ Sītā trembled violently (_vepate smādhikam_), as though shrinking into her ow
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then to a shady tree she crept, 
+And thought upon her lord and wept.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -320,6 +403,20 @@ about Her husband.
 
 Clinging to a large, flowering branch of the _aśoka_ tree (_aśokasya vipulāṃ śākhām ālambya puṣpitām_), broken-hearted (_bhagnamānasā_), she meditated in grief upon her husband.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अशोकस्य विपुलां शाखामालम्ब्य हनुमदधिष्टितशिंशुपामूलं प्राप्तायास्सीताया अशोकशाखालम्बनाभिधानात् अशोकशाखाः शिंशुपाशाखाश्च सम्मिलिता वर्तन्त इत्यवगम्यते ॥ ५।२५।६,७ ॥
+
+राक्षसीनां राक्षसीभ्यः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । अशोकस्य अशोकसदृशस्य शिंशुपायाः विपुलां शाखामालम्ब्य शोकेन  
+उपलक्षिता अतः भग्नमानसा सा सीता भर्तारं चिन्तयामास । अशोकशब्दः  
+आचारक्विबन्तप्रकृतिककर्तृक्विबन्तः । इवार्थकः तुशब्दो वा
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -337,6 +434,15 @@ Bathing her bosom in tears, Sītā falls like a wind-struck plantain tree, her l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+By fear and bitter woe oppressed 
+She bathed the beauties of her breast
+
+With her hot tears' incessant flow, 
+And found no respite from her woe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -374,6 +480,21 @@ get end of sorrow.
 
 Bathing her ample breasts (_snāpayantī vipulau stanau_) with streams of tears from her eyes (_netrajalasravaiḥ_), she reflected and found no end to her grief (_na śokasya tadāntam adhigacchati_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अन्तम् अवधिम् । अधिगच्छति अध्यगच्छत् ।
+
+तथा तासां वदन्तीनामित्यादि । तासां वदन्तीनां तासु वदन्तीषु ।  
+रामा०-अशोकस्य विपुलां शाखामालम्ब्य । हनुमदधिष्ठितशिंशुपामूलं प्रातायास्सीताया तथा तासामिति ।  
+राक्षसीनां राक्षसीभ्यः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । चिन्तयन्ती राक्षसीदुरुक्तिं स्मरन्ती अत एव नेत्रजलस्रवैः स्तनौ  
+स्नापयन्ती सा सीता शोकस्यान्तं निवृत्तिं नाधिगच्छति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -383,6 +504,12 @@ Bathing her ample breasts (_snāpayantī vipulau stanau_) with streams of tears 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As shakes a plantain in the breeze 
+She shook, and fell on trembling knees;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -429,6 +556,12 @@ with fear of the ogre women, and became with a pale face.
 
 Trembling and fallen like a plantain tree in a gale (_patitā pravāte kadalī yathā_), terrified by fear of the ogresses (_rākṣasīnāṃ bhayatrastā_), her countenance grew pale (_vivarṇavadanābhavat_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । राक्षसीनां भयत्रस्ता अत एव प्रवातकदलीव वेपमाना अत एव पतिता सा  
+सीता विवर्णवदना अभवत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -438,6 +571,12 @@ Trembling and fallen like a plantain tree in a gale (_patitā pravāte kadalī y
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+While at each demon's furious look 
+Her cheek its native hue forsook.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -483,6 +622,24 @@ motion.
 
 As Sītā trembled then, that long, thick braid of hers (_tasyāḥ sā dīrghabahulā ... veṇī_), shaken (_kampitā_), appeared like a gliding female serpent (_vyālīva parisarpatī_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सीतयेति व्यत्ययेन षष्ठ्यर्थे तृतीया । परिसर्पती परिसर्पन्ती । नुमभाव आर्षः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वेपन्त्या सीतयेत्यत्र षष्ठ्यर्थे तृतीया । परिसर्पती परिसर्पन्ती ॥ ५।२५।९,१० ॥
+
+हा सुमित्रेत्यत्र एकाराभाव आर्षः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्या इति । तस्याः भीतायाः वेपन्त्याः सीतया सीतायाः दीर्घबहुला अतिदीर्घा  
+कम्पिता सा प्रसिद्धा वेणी परिसर्पती परिसर्पन्ती व्याली सर्पिणी इव ददृशे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -492,6 +649,12 @@ As Sītā trembled then, that long, thick braid of hers (_tasyāḥ sā dīrghab
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+She lay and wept and made her moan 
+In sorrow's saddest undertone,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -537,6 +700,18 @@ down tears and also cried.
 
 Sighing (_niḥśvasantī_), afflicted with sorrow and her mind overwhelmed with indignation (_kopopahatacetanā_), distressed Maithilī shed tears and lamented (_vilalāpa ca_):
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दुःखार्ता राक्षसीवचनश्रवणजदुःखार्ता । आर्ता रामविरहार्ता ।
+
+रामानु०–राक्षसीनां राक्षसीभ्यः । अतः परं तस्या इति श्लोकः । वेपन्त्या सीतयेत्यत्र षष्ठ्यर्थे तृतीया । परिसर्पती परिसर्पन्ती । नुमभाव आर्षः । अतः परं सा निःश्वसन्तीति श्लोकः । अतः परं हा रामेति श्लोकः ॥ ८–१० ॥ सुमित्रेत्यत्र सम्बुद्धावाप एकारादेशाभाव आर्षः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । शोकोपहतचेतना सा सीता अश्रूणि व्यसृजत् विललाप च
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -546,6 +721,14 @@ Sighing (_niḥśvasantī_), afflicted with sorrow and her mind overwhelmed with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, wild with grief, with fear appalled, 
+On Ráma and his brother called:
+
+'O dear Kaus'alyá, hear me cry! Sweet Queen Sumitrá, list my sigh!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -592,6 +775,24 @@ mother-in-law" "Oh! Sumitra!"
 
 “Alas, O Rāma (_hā rāmeti_)!” cried the noble lady in anguish, and again, “Alas, O Lakṣmaṇa! Alas, O Kausalyā, my mother-in-law (_hā śvaśrūr mama kausalye_)! Alas, O Sumitrā!”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०–हा सुमित्रेतीत्यत्र एकाराभाव आर्षः ।  
+लोकप्रवाद इत्यादि श्लोकद्वयमेकं वाक्यम् । अकाले अप्राप्तकाले । दुर्लभ इत्यत्र इतिकरणं बोध्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुमित्रेत्यत्र सम्बुद्धावाप एकारादेशाभाव आर्षः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विलापाकारमाह हेत्यादिभिः । हा रामेत्याद्युवाचेति शेषः, हा  
+सुमित्रेतीत्यत्र संधिरार्थत्वात् नमुनेत्यत्र नकारप्रश्लेषेण त्रिपाद्याः  
+क्वचिदसिद्धत्वाभावज्ञापनाद्वा
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -610,6 +811,15 @@ Sītā reflects on the proverb that untimely death is impossible, comparing hers
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+True is the saw the wise declare: 
+Death comes not to relieve despair.
+
+'Tis vain for dame or man to pray; 
+Death will not hear before his day;
+</details>
+
 <details><summary>मूलम्</summary>
 
 लोकप्रवादः सत्योऽयं पण्डितैः समुदाहृतः ।  
@@ -626,6 +836,21 @@ Sītā reflects on the proverb that untimely death is impossible, comparing hers
 
 “True is this popular adage (_lokapravādaḥ satyo &#x27;yam_) uttered by the wise (_paṇḍitaiḥ samudāhṛtaḥ_): untimely death is hard to obtain (_akāle durlabho mṛtyuḥ_) for a woman or for a man,
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लोकप्रवाद इत्यादि श्लोकद्वयमेकं वाक्यम् । अकाले अप्राप्तकाले । दुर्लभ  
+इत्यत्र इति करणं बोध्यम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+लोकप्रवाद इत्यादिश्लोकद्वयमेकं वाक्यम् । दुर्लभ इत्यत्र इतिकरणं द्रष्टव्यम् । यत्र यतः ॥ ५।२५।१२,१३ ॥
+
+पूर्णा पदार्थैः ॥ ५।२५।१४,१५ ॥
+
+पद्मदलपत्राक्षं दलतीति दलं विकसितपद्मम्, तस्य पत्रमिवाक्षं विकसितपद्मपत्राक्षमित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -635,6 +860,12 @@ Sītā reflects on the proverb that untimely death is impossible, comparing hers
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Since I, from Ráma's sight debarred, 
+And tortured by my cruel guard,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -678,6 +909,21 @@ saying in the world is true."
 
 inasmuch as (_yatra_), though tormented here by these cruel ogresses (_krūrābhī rākṣasībhir ihārditā_) and separated from Rāma, I continue to live even for a moment in misery!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यत्र यतः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लोकेति । यत्र यतः आभिः राक्षसीभिः अर्दिता रामेण च हीना अत एव दुःखिता अहं  
+मुहूर्तमपि जीवामि अतः पण्डितैः समुदाहृतः अकाले मृत्युर्दुर्लभः अयं  
+लोकप्रवादः सत्यः । श्लोकद्वयमेकान्वयि ॥ ५।२५।१२,१३ ॥
+
+एषेति । अल्पपुण्येव एषा ऽहं विनशिष्यामि विनङ्क्ष्यामि । तत्र दृष्टान्तः  
+वायुवेगैराहता पूर्णां समुद्रमध्ये गौरिव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -687,6 +933,12 @@ inasmuch as (_yatra_), though tormented here by these cruel ogresses (_krūrābh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Still live in hopeless woe to grieve 
+And loathe the life I may not leave.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -730,6 +982,12 @@ ocean being hit by the speed of wind."
 
 Of scant merit and wretched (_eṣālpapuṇyā kṛpaṇā_), I shall perish like one masterless (_vinaśiṣyāmy anāthavat_), like a laden ship in mid-ocean (_samudramadhye nauḥ pūrṇā_) battered by blasts of wind (_vāyuvegair ivāhatā_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रामानु०–अतः परं लोकप्रवाद इत्यादि श्लोकद्वयमेकं वाक्यम् । दुर्लभ इत्यत्रेतिकरणं द्रष्टव्यम् । यत्र यतः । एवं पाठक्रमः । केषुचित्कोशेषु व्युत्क्रमस्तु लेखकप्रमादकृतः ।  
+एषेति । पूर्णा, पदार्थैरिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -739,6 +997,12 @@ Of scant merit and wretched (_eṣālpapuṇyā kṛpaṇā_), I shall perish li
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Here, like a poor deserted thing, 
+My limbs upon the ground I fling,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -776,6 +1040,12 @@ am verily perishing with sorrow."
 
 Not beholding that husband of mine, and fallen under the power of the ogresses (_rākṣasīvaśam āgatā_), I sink indeed with grief (_sīdāmi khalu śokena_) like a riverbank undercut by water (_kūlaṃ toyahataṃ yathā_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भर्तारमिति । भर्तारमपश्यन्ती अत एव राक्षसीवशमागता अहं तोयहतं कूलमिव  
+शोकेन सीदामि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -785,6 +1055,21 @@ Not beholding that husband of mine, and fallen under the power of the ogresses (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, like a bark beneath the blast, 
+Shall sink oppressed with woes at last.
+
+Ah, blest are they, supremely blest, 
+Whose eyes upon my lord may rest;
+
+Who mark his lion, port, and hear 
+His gentle speech that charms the ear.
+
+Alas, what antenatal crime, 
+What trespass of forgotten time
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -829,6 +1114,25 @@ gait of a lion, correct in conduct and a pleasant talker."
 
 Blessed are they who behold (_dhanyāḥ paśyanti_) my lord, whose eyes resemble the petals of a blossoming lotus (_padmadalapatrākṣam_), who walks with the stride of a lion (_siṃhavikrāntagāminam_), grateful and kindly-spoken (_kṛtajñaṃ priyavādinam_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अशोकशाखालम्बनाभिधानादशोकाशिंशुपाशाखाः परस्परं संमिलिता वर्तन्त इत्यवगम्यते । अतः परं सा वेपमानेति श्लोकः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मम धनं सर्वेषां स्वं भविष्यतीत्याह तमिति । तम् "बहवो नृपकल्याणगुणाः  
+पुत्रस्य सन्तु ते" इति प्रसिद्धम् । आत्मगुणानुक्त्वा विग्रहगुणानाह  
+पद्मदलपत्राक्षम् । दलतीति दलं विकसितपद्माक्षमित्यर्थः । यद्वा दलतीति दलं  
+गर्भपत्रम् । विस्पष्टार्थमेकार्थे शब्दद्वयं वा । सिंहविक्रान्तगामिनं  
+विक्रान्तं विक्रमः गमनं तद्वत् गच्छतीति तथा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । सिंहविक्रान्तवत् गच्छति तच्छीलः तं मे नाथं मे पश्यन्ति ते धन्याः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -846,6 +1150,12 @@ Comparing her separation from Rāma to swallowing virulent poison, Sītā wonder
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Waighs on my soul, and bids me bow 
+Beneath this load of misery now?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -884,6 +1194,26 @@ is hard."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For me, bereft in every way of that Rāma who knows the self (_rāmeṇa viditātmanā_), sustaining life is impossible (_durlabhaṃ mama jīvanam_), like one who has tasted virulent poison (_tīkṣṇaṃ viṣam ivāsvādya_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तीक्ष्णं विषं वत्सनाभादिकमास्वाद्य स्थितस्येव मम मे जीवितं दुर्लभम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तीक्ष्णं विषं वत्सनाभादिकमास्वाद्य स्थितस्येव मम मे जीवितं दुर्ल्लभम् ॥ ५।२५।१७,१८ ॥
+
+रक्ष्यन्त्या रक्ष्यमाणयेत्यर्थः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां पञ्चविंशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्वथेति । रामेण हीनायाः अत एव तीक्ष्णं विषम् आस्वाद्य भक्षयित्वा  
+विद्यमानाया इव मम जीवनं सर्वथा दुर्लभम्
 </details>
 </details>
 
@@ -940,6 +1270,17 @@ done by me in another life."
 
 What manner of great sin (_kīdṛśaṃ tu mahāpāpam_) was committed by me in another body (_dehāntare kṛtam_), whereby this dreadful, supremely cruel misery (_mahāduḥkhaṃ sudāruṇam_) is now incurred?
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पुरा जन्मान्तरे पूर्वजन्मनि । घोरं सुदारुणम् अत्यन्तघोरमित्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कीदृशमिति । येन कर्मणा इदं महद्दुःखं प्राप्यते तत् देहान्तरे देहमध्ये  
+पापमिव कीदृशं कर्म मया कृतं संचितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -992,6 +1333,18 @@ I am well protected by ogre women."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Encompassed by great grief (_śokena mahatā vṛtā_), I long to cast away my life (_jīvitaṃ tyaktum icchāmi_); yet, being guarded by the ogresses (_rākṣasībhiś ca rakṣantyā_), Rāma cannot be reached by me.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रक्ष्यन्त्या रक्ष्यमाणया ।  
+रक्ष्यन्त्या रक्ष्यमाणयेत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जीवितमिति । राक्षसीभिः रक्ष्यन्त्या रक्ष्यमाणया मया रामो नासाद्यते  
+प्राप्यते अतः महता शोकेन वृता ऽहं जीवितं जीवनं त्यक्तुमिच्छामि
 </details>
 </details>
 
@@ -1049,6 +1402,34 @@ according to own desire to give up life."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Fie indeed upon the human state (_dhig astu khalu mānuṣyam_)! Fie upon dependence on another (_dhig astu paravaśyatām_), since it is impossible to relinquish life at one&#x27;s own will (_ātmacchandena jīvitam_)!”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+परवश्यतां भर्तृपरतन्त्रताम् । परस्वभूतं शरीरं न स्वेच्छया त्यक्तुं शक्यमित्यर्थः । आत्मच्छन्देन महिच्छया ।  
+छन्देन इच्छया ।
+
+मम धनं सर्वेषां स्वं भविष्यतीत्याह-तामिति । तम् "बहवो नृप कल्याणगुणाः पुत्रस्य सन्ति ते" इति प्रसिद्धम् । आत्मगुणानुक्त्वा वियहगुणानाह पद्मदल पत्राक्षम् । दलतीति दलं विकसितपद्माक्षमित्यर्थः । यद्वा दलतीति दलं गर्भपत्रम् । विस्पष्टार्थमेकार्थं शब्दद्वयं वा । सिंहविक्रान्तगामिनं विक्रान्तं विक्रमः गमनं तद्वत् गच्छतीति तथा ।  
+इति श्रीगोविन्दराजविरचिते श्रीरामा॰ शृङ्गारतिलकाव्याने सुन्दरकाण्डव्याख्याने पञ्चविंशः सर्गः ।  
+२५ ॥ पद्मदलपत्राक्षं दलतीति दलं विकसितपद्मम्, तस्य पत्रमिवाक्षं विकसितपद्मपत्राक्षमित्यर्थः ।  
+इति श्रीमहे॰ श्रीरामायणतत्त्वदीपिका॰ सुन्दरकाण्डव्याख्यायां पञ्चविंशः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने प़ञ्चविंशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नित्यात्वेन स्वमरणाभावं संस्मृत्याह धिगिति । यत् यस्मात् आत्मच्छन्देन  
+स्वाधीनतया जीवितं परित्यक्तुं न शक्यं तस्मात् मानुष्यं नित्यमनुष्यत्वं  
+धिगस्तु अत एव परवश्यतां धिग् अन्यतरस्याभावे एवं दुःखं न स्यादिति  
+तात्पर्यम्
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ सुन्दरकाण्डे  
+पञ्चविंशः सर्गः
 </details>
 </details>
 

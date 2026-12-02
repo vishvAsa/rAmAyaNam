@@ -40,6 +40,12 @@ As tearful Rāma ponders in grief, Kubera, Yama, Indra, Varuṇa, three-eyed Mah
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then Indra, he whose fiery stroke 
+Slew furious Páka, turned and spoke:
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रतिप्रयाते काकुत्स्थे महेन्द्रः पाकशासनः ।  
@@ -132,6 +138,11 @@ tell us whatever is desired by you."
 
 Then King Vaiśravaṇa [Kubera], Yama together with the Pitṛs, the thousand-eyed lord of the gods [Indra], and Varuṇa, lord of the waters—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्माकं दर्शनं कृतोपकारस्य तवामोघं प्र-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -141,6 +152,12 @@ Then King Vaiśravaṇa [Kubera], Yama together with the Pitṛs, the thousand-e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'A glorious day, O chief, is this, 
+Rich with the fruit of lasting bliss.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -189,6 +206,15 @@ been pleased, Rama with the most placid mind spoke the following words with rejo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Well pleased are we: we love thee well 
+Now speak, thy secret wishes tell.'
+
+Thus spake the sovereign of the sky, 
+And this was Ráma's glad reply:
+</details>
+
 <details><summary>मूलम्</summary>
 
 यदि प्रीतिः समुत्पन्ना मयि ते विबुधेश्वर ।  
@@ -235,6 +261,18 @@ speak out my words. Make my words real."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'If I have won your grace, incline 
+To grant this one request of mine.
+
+Restore, O King: the Vánar dead 
+Whose blood for me was nobly shed.
+
+To life and strength my friends recall, 
+And bring them back from Yama's hall.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मम हेतोः पराक्रान्ता ये गता यमसादनम् ।  
@@ -270,6 +308,18 @@ energyfor
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, lifting up their mighty arms adorned with hand-ornaments (_sahastābharaṇān_), the foremost of the thirty-three gods addressed Rāghava, who stood with joined palms (_prāñjaliṃ sthitam_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+घोरः स शापः सपुत्रां कैकेयीं यथा न स्पृशेत्तथा प्रसादं कुरु ।  
+२६ ॥ स्वर्गे महिमानं च प्राप्स्यसीत्यनुकर्षः ।  
+२९ ॥ एतद्रामरूपं वस्तु । तज्जानीहीति शेषः । यद्देवानां हृदयमुक्तम् । ऽदेवानां हृदयं ब्रह्मान्वविन्दत्ऽ इति श्रुत्या देवहृदयत्वेनोपदिष्टं तथा देवानां गुह्यम् । ऽएतद्वै महोपनिषदं देवानां गुह्यम्ऽ इति श्रुत्या देवगुह्यत्वेनोपदिष्टम् । ब्रह्मसंमितं ब्रह्मणा ऽअन्तरास्मिन्निमे लोकाःऽ इत्यादि श्रुत्या प्रतिपादितम् । अक्षरमशेषजगतत्कारणतया नित्यं यद्ब्रह्मास्ति ब्रह्मशब्दतन्त्रे ।  
+३० ॥ यत एवंभूतो रामो ब्रह्मादिभिस्त्वत्सन्मक्षेमेवोक्तः, अत एनं शुश्रूषता त्वया सर्वधर्माचरणं प्राप्तम् । ब्रह्मज्ञधर्मे सर्वधर्मान्तर्भावस्य संवर्गविद्यायामुक्तत्वादिति भावः ।  
+३२ ॥ इमं त्यागं प्रति यथेष्टं गम्यतामित्युक्तरूपम् ।  
+३४ ॥ यद्यपि भर्तृशुश्रूषां प्रति त्वं न समाधेया न प्रार्थनापूर्वं नियोज्या । तत्र ते स्वतः प्रवृत्तित्त्वात् । तथापि मया गुरुत्वादवश्यं वाच्यम् । तदेवाह -- ते दैवतं परमिति ।  
+३७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्ड एकोनविंशाधिकशततमः सर्गः ।  
+११९ ॥ काकुत्स्थे दशरथे । महेन्द्रः । तत्सहितो ब्रह्मा इत्यर्थः । सत्यसंकल्पस्य तस्मिन्नेव प्रसिद्धेः । वानराणां संकल्पमात्रेणोत्थानस्य वक्ष्यमाणत्वात् । भारतेऽपि - ऽततस्ते ब्रह्मणा प्रोक्ते तथेति वचने तदा । समुत्तस्थुर्महाराज वानरा लब्धचेतसः ॥ ऽ इत्युक्तम् । पाद्मेऽपि- ऽपितामहवरात्तूर्णं जीवयामास तान्नृपऽ इति । प्राञ्जलिं स्थितं राघवं प्रतीति शेषः ।
 </details>
 </details>
 
@@ -392,6 +442,12 @@ How do you not recognize yourself to be the foremost of the hosts of gods (_deva
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+When, fresh in might the warriors rise, 
+Prepare a feast to glad their eyes.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मत्प्रियेष्वभिरक्ताश्च न मृत्युं गणयन्ति ये ।  
@@ -489,6 +545,12 @@ Both at the dissolution and at the beginning of the worlds (_ante cādau ca lok�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Let fruits of every season glow, 
+And streams of purest water flow.'
+</details>
+
 <details><summary>मूलम्</summary>
 
 अकाले चापि पुष्पाणि मूलानि च फलानि च ।  
@@ -534,6 +596,12 @@ Addressed thus by those world-guardians (_lokapālaiḥ_), Rāghava, the lord of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus Raghu's son, great-hearted, prayed, 
+And Indra thus his answer made:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -586,6 +654,18 @@ he was with delight, again spoke the following words:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'High is the boon thou seekest: none 
+Should win this grace but Raghu's son.
+
+Yet, faithful to the word I spake, 
+I grant the prayer for thy dear sake.
+
+The Vánars whom the giants slew 
+Their life and vigour shall renew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -651,6 +731,12 @@ Brahmā proclaims Rāma to be the discus-bearing Lord Nārāyaṇa, the single-t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Their strength repaired, their gashes healed 
+Whose torrents dyed the battle field,
+</details>
+
 <details><summary>मूलम्</summary>
 
 समुत्तिष्ठन्तु ते सर्वे हता ये युधि राक्षसैः ।  
@@ -698,6 +784,15 @@ You are the divine Lord Nārāyaṇa, the glorious wielder of the discus (_śrī
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The warrior hosts from death shall rise * 
+Like sleepers when their slumber flies.'
+
+Restored from Yama's dark domain 
+The Vánar legions filled the plain,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -750,6 +845,18 @@ You are the imperishable Brahman (_akṣaraṃ brahma_), the unfailing Truth in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, round the royal chief arrayed, 
+With wondering hearts obeisance paid.
+
+Each God the son of Raghu praised, 
+And cried as loud his voice he raised:
+
+'Turn, King, to fair Ayodhyá speed, 
+And leave thy friends of Vánar breed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -881,6 +988,11 @@ _________________
 
 Performing Indra&#x27;s deeds, you are Mahendra, lotus-navelled (_padmanābhaḥ_), the ender of battles; the divine great sages declare you to be the gracious refuge (_śaraṇyaṃ śaraṇaṃ ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततः समुत्थिताः । देवराजस्यानुग्रहरूपसंकल्पानन्तरम् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -989,6 +1101,18 @@ illustrious and devoted Seetha."
 
 **19:** You are the refuge and the primal ancestor (_pūrvajaḥ_) even of the Siddhas and the Sādhyas; you are the sacrifice, you are the ritual exclamation _vaṣaṭ_ (_vaṣaṭkāraḥ_), you are the syllable _oṃ_ (_oṃkāraḥ_), higher than the highest (_parāt paraḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्युपकारेण चरितार्थं भवत्विति शेषः । तेन यतः प्रीतियुक्तास्तेनेत्यर्थः ।  
+३ ॥ यद्वचनं वक्ष्यामि तत्सत्यं कुरु ।  
+४ ॥ पराक्रान्ताः कृतपराक्रमाः ।  
+५ ॥ विप्रयुक्ताः । जीवितनाशेनेति भावः ।  
+७ ॥ मत्प्रियेषु मत्प्रियकृत्येषु त्वत्प्रसादात्समेयुस्ते । स्वजनैरिति शेषः ।  
+९ ॥ उत्थितानां सर्वदा सुखलाभाय वरान्तरम् - अकाले चापीति ।  
+११ ॥ महानिति । एकस्यापि मृतस्य पुनरुज्जीवनं दुष्करम्, अपरिमितमृतजीवनं तु मदतिरिक्ताशक्यमिति भावः ।  
+वासमाज्ञापयत् । यथापूर्वमाज्ञापयन्दित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -998,6 +1122,12 @@ illustrious and devoted Seetha."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thy true devoted consort cheer 
+After long days of woe and fear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1032,6 +1162,18 @@ None know your origin or your end (_prabhavaṃ nidhanaṃ vā te_), nor who you
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Bharat, thy loyal brother, see, 
+A hermit now for love of thee.
+
+The tears of Queen Kaus'alyá dry, 
+And light with joy each stepdame's eye;
+
+Then consecrated king of men 
+Make glad each faithful citizen,'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1086,6 +1228,12 @@ Thousand-footed (_sahasracaraṇaḥ_), glorious, hundred-headed, thousand-eyed 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They ceased: and borne on radiant cars 
+Sought their bright home amid the stars.
+</details>
 
 <details><summary>मूलम्</summary>
 

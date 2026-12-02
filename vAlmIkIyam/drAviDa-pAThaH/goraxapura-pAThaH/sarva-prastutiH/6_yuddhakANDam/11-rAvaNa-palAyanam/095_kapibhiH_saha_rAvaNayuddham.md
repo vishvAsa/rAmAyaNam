@@ -45,6 +45,12 @@ Beholding the thousands of elephants, steeds, chariots, and night-roaming warrio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 1–4)</summary>
+
+The groans and cries of dames who wailed 
+The ears of Lanká's lord assailed,
+</details>
+
 <details><summary>मूलम्</summary>
 
 आर्तानां राक्षसीनां तु लङ्कायां वै कुले कुले ।  
@@ -71,6 +77,22 @@ Beholding the thousands of elephants, steeds, chariots, and night-roaming warrio
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Those thousands of elephants, and [thousands] of steeds along with their riders (_sārohāṇi_), as well as thousands upon thousands (_sahasraśaḥ_) of fire-hued chariots furnished with banners—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्तमहावर इति कृत्वा तद्भवार्तन्न बुध्यते ।  
+२६ ॥ उपसृष्टं हन्तुमारब्धम् ।  
+२७ ॥ कथयन्तीति । तदुत्पातफलं माल्यवदादयो वृद्धा इति शेषः ।  
+२८ ॥ रामेणास्य वधे उपपत्तिं चाहुः—पितामहेनेति । देवदानवराक्षसैस्तेभ्यः ।  
+३० ॥ रावणेन पीड्यमानदेवैः प्रसाधितस्य ब्रह्मणोऽनुग्रहादपि क्षयो राक्षसानामित्याहुः—पीड्यमानास्त्विति ।  
+३२ ॥ दानवा राक्षसाश्च भयेन प्रभृता देवेभ्यो भयं बिभ्राणा एव विचरिष्यन्ति । देवाः स्वतः परतो वास्मान्पीडयिष्यन्तीति भययुक्ता एव भविष्यन्तीत्यर्थः ।  
+३३ ॥ एवं ब्रह्मणः प्रसादात्सभयत्वमात्रं प्राप्तम्, संहाराधिकृतरुद्रप्रसादेन तु नाश एवास्माकामित्याहुः—दैवतैरिति ।  
+३५ ॥ सैषा सीतैवेत्याहुः—एषेति । पुरा पूर्वकल्पे । देवैर्दानवनाशार्थं प्रयुक्ता क्षुधया दानवान्हराति स्म, एवं देवैः प्रयुक्तैषा सीतापि सरा वणान्रावणसहितानस्मान्भक्षयिष्यति ।  
+३६ ॥ अपनीतेनानयेन । निष्टानको नाशः शोकসহিতः प्राप्तः ।  
+३९ ॥ प्राप्तकालं कालोचितम् । पौलस्त्येन विभीषणेन । यत एव यस्माद्रामादेव भयं दृष्टम् । स्वमन्त्रशक्तिवैभवेनेति शेषः ।  
+४१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे चतुर्नवतितमः सर्गः ।  
+९४ ॥ आर्तानामिति । कुलेकुले गृहेगृहे ।
 </details>
 </details>
 
@@ -212,6 +234,11 @@ sent forth (_prayuktāni_) by Rāvaṇa, were struck down by Rāma of unwearying
 
 Having seen and heard of [those slaughtered hosts], the surviving night-roamers (_hata-śeṣā niśācarāḥ_) were bewildered, and the rākṣasa women, coming together, were wretched and overwhelmed by anxiety (_cintā-pariplutāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्रोधेनाव्यक्ता कथा कथनं यस्य सः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -221,6 +248,12 @@ Having seen and heard of [those slaughtered hosts], the surviving night-roamers 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 5–6)</summary>
+
+For from each house and home was sent 
+The voice of weeping and lament.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -309,6 +342,12 @@ The rākṣasīs revile the wrinkled, white-haired Śūrpaṇakhā for her shame
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 7–8)</summary>
+
+In troubled thought his head he bowed, 
+Then fiercely loosing on the crowd
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -414,6 +453,12 @@ How could that foul-faced (_durmukhī_) rākṣasī, devoid of every virtue (_sa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 9–17)</summary>
+
+Of nobles near his throne he broke 
+The silence, and in fury spoke:
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततोवाच प्रहस्यैतान् रावणः क्रोधमूर्च्छितः ।  
@@ -458,6 +503,11 @@ demons viz. Mahodara, Mahaparshva and Virupaksha, the demons as follows:
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Through the scant fortune of this [rākṣasa] folk (_janasyāsyālpabhāgyatvāt_), that wrinkled (_valinī_), white-haired (_śveta-mūrdhajā_) [hag committed] an improper, laughable (_apahāsyam_), and universally despised (_sarva-loka-vigarhitam_) deed—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततोवाच तत उवाच । प्रहस्य । क्रोधजोऽत्र प्रहासः ।
 </details>
 </details>
 
@@ -613,6 +663,11 @@ the quarters, nor the heaven, nor the seas will come to view."
 
 Neither does Daśagrīva win Sītā, the daughter of Janaka (_janakātmajām_), nor [can he escape], having bound an imperishable enmity (_vairam akṣayam_) with the mighty Rāghava!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रकाशत्वं प्रकटत्वम् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -676,6 +731,11 @@ troops of monkey-chiefs today."
 
 “Having seen that rākṣasa Virādha, as he lusted after Vaidehī (_vaidehīṃ prārthayānam_), slain by Rāma alone (_ekena rāmeṇa_)—that was sufficient proof (_paryāptaṃ tan nidarśanam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पतत्रिणा प्रशस्तपक्षवता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -721,6 +781,11 @@ today the armies of monkeys, with waves of arrows arising out of the ocean of my
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Fourteen thousand (_caturdaśa sahasrāṇi_) rākṣasas of dreadful deeds were struck down in Janasthāna by arrows resembling tongues of flame (_śarair agni-śikhopamaiḥ_);
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धनूरूपात्समुद्रात् ।
 </details>
 </details>
 
@@ -774,6 +839,11 @@ shining like the filaments of lotus, with their faces resembling full-blown lotu
 
 and Khara was slain in battle (_saṃkhye_), as well as Dūṣaṇa and Triśiras, by arrows bright as the sun (_āditya-saṃkāśaiḥ_)—that was sufficient proof (_paryāptaṃ tan nidarśanam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्याकोशपद्मवक्त्राणि वक्त्ररूपविकसितपद्मानि । पद्मकेसरवर्चसाम् । वानराणामिति शेषः । यूथरूपाणि तटाकानि प्रमथामि प्रमथिष्यामि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -826,6 +896,11 @@ battle-field today will adorn the earth as with lotuses together with the stalks
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And the blood-drinking (_rudhirāśanaḥ_) Kabandha, whose arms stretched a yojana (_yojana-bāhuḥ_), was slain even as he roared a roar in wrath—that was sufficient proof!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सशरैः शरसहितैर्वदनैः स्वीयैः । सशरत्वात्सनालैः पङ्कजैरिव ।
 </details>
 </details>
 
@@ -888,6 +963,12 @@ Rāma slew the mighty Vālin, son of the thousand-eyed [Indra] (_sahasra-nayanā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 18–19)</summary>
+
+'This day my deadly shafts shall fly, 
+And Raghu's sons shall surely die.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1012,6 +1093,11 @@ female-demons in every house at Lanka.
 
 “The speech endowed with dharma and advantage (_dharmārtha-sahitaṃ vākyam_), salutary to all rākṣasas and fitting (_yuktam_), spoken by Vibhīṣaṇa, did not please him (_tasya na rocate_) out of delusion (_mohāt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्नेनावैक्ष्यमवेक्षितुं योग्यं तलं यस्यास्तथाभूताम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1021,6 +1107,12 @@ female-demons in every house at Lanka.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This day shall countless Vánars bleed 
+And dogs and kites and vultures feed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1075,6 +1167,12 @@ If the younger brother of Dhanada (_dhanadānujaḥ_) had acted upon Vibhīṣa�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Go, bid them swift my car prepare, 
+Bring the great bow I long to bear:
+</details>
+
 <details><summary>मूलम्</summary>
 
 कल्प्यतां मे रथः शीघ्रं क्षिप्रमानीयतां धनुः ।  
@@ -1128,6 +1226,12 @@ Even after hearing that Kumbhakarṇa of mighty strength was slain by Rāghava, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And let my host with sword and shield 
+And spear be ready for the field.'
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्य तद् वचनं श्रुत्वा महापार्श्वोऽब्रवीद् वचः ।  
@@ -1180,6 +1284,12 @@ as follows: "let the army be made ready quickly."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 23–24)</summary>
+
+From street to street the captains passed
+And Rákshas warriors gathered fast.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1256,6 +1366,11 @@ Chariots, steeds, and elephants have been slain here and there by the thousands 
 
 Whether he be Rudra, or Viṣṇu, or Mahendra of a hundred sacrifices (_śata-kratuḥ_), or Death himself (_svayam antakaḥ_), he slays us in the form of Rāma (_rāma-rūpeṇa_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भुजैरुपलक्षिताः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1275,6 +1390,14 @@ Despairing of life as portents foretell Rāvaṇa's doom, the rākṣasīs recal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With spear and sword to pierce and strike,
+And axe and club and mace and pike. [^gr6_6_96_p2_n1]
+
+[^gr6_6_96_p2_n1]: I omit several weapons for which I cannot find distinctive names, and among them the Sataghní or Centicide, supposed by some to be a kind of fire-arms or rocket, but described by a commentator on the Mahábhárata as a stone or cylindrical piece of wood studded with iron spikes.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1327,6 +1450,11 @@ excellent weapons, rushed out within a moment.
 
 **26:** Daśagrīva, heroic and endowed with a great boon (_datta-mahāvaraḥ_), does not perceive this most dreadful peril (_bhayaṃ mahāghoram_) arisen from the hand of Rāma (_rāma-hastāt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हलैरायुधविशेषैः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1338,6 +1466,18 @@ excellent weapons, rushed out within a moment.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Rávan's warrior chariot wrought 
+With gold and rich inlay was brought.
+
+Mid tinkling bells and weapons' clang 
+The monarch on the chariot sprang,
+
+Which, decked with gems of every hue, 
+Eight steeds of noble lineage drew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1407,6 +1547,14 @@ cracking the earth with a profundity of his strength.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Mid roars of drum and shell rang out 
+From countless throats a joyful shout.
+
+As, girt with hosts in warlike pride.
+</details>
+
 <details><summary>मूलम्</summary>
 
 बलाध्यक्षाश्च संस्थाप्य राज्ञः सेनां पुरःस्थिताम् ।  
@@ -1458,6 +1606,11 @@ By the pleased Pitāmaha, immunity (_abhayam_) from gods, dānavas, and rākṣa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 30–34)</summary>
+
+Through Lanká's streets the tyrant hied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1659,6 +1812,18 @@ order by Ravana, then ascended their chariots.
 
 Then all the deities, with Indra at their head (_indra-purogamaiḥ_), assembled together and propitiated (_pratoṣitaḥ_) the bull-bannered (_vṛṣa-dhvajaḥ_) Mahādeva, destroyer of Tripura (_tripura-hā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अव्यग्रान्रावणप्रोत्साहनेन त्यक्तभयान् ।  
+३२ ॥ अमायां सूर्योदय इदं रथारोहणम् ।  
+३३ ॥ सत्त्वगाम्भीर्याद्धलातिशयात् ।  
+४१ ॥ प्रजविताश्वेन प्रकर्षेण संजातवेगा अश्वा यस्य तेन ।  
+४२ ॥ अथ रावणस्य दुर्निमित्तान्याह-नष्टप्रभ इत्यादि ।  
+४५ ॥ एतानि रूपाणि । निधनसूचकानीत्यर्थः ।  
+४८ ॥ आह्वयानानां स्पर्धयाह्वयमानानाम् ।  
+५३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीये आदिकाव्ये युद्धकाण्डे पञ्चनवतितमः सर्गः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1668,6 +1833,15 @@ Then all the deities, with Indra at their head (_indra-purogamaiḥ_), assembled
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 35–36)</summary>
+
+Still, louder than the roar of drums, 
+Went up the cry 'He comes, he comes,
+
+Our ever conquering lord who trod 
+Beneath his feet both fiend and God.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1783,6 +1957,12 @@ Praising Vibhīṣaṇa's timely wisdom in seeking refuge with Rāma himself, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+On to the gate the warriors swept 
+Where Raghu's sons their station kept.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तेन नादेन महता पृथिवी समकम्पत ।  
@@ -1836,6 +2016,15 @@ horses, sallied forth to the gate, where Rama and Lakshmana were.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+When Rávan's car the portal passed 
+The sun in heaven was overcast.
+
+Earth rocked and reeled from side to side 
+And birds with boding voices cried.
+</details>
+
 <details><summary>मूलम्</summary>
 
 रावणस्तु महाबाहुः सचिवैः परिवारितः ।  
@@ -1882,6 +2071,12 @@ We behold no one in the world (_taṃ na paśyāmahe loke_) who could be a giver
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Against the standard of the king 
+A vulture flapped his horrid wing.
+</details>
+
 <details><summary>मूलम्</summary>
 
 रावणेनाभ्यनुज्ञातौ महापार्श्वमहोदरौ ।  
@@ -1927,6 +2122,12 @@ There is no refuge whatsoever (_nāsti naḥ śaraṇaṃ kiṃcit_) for us who 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Big gouts of blood before him dropped, 
+His trembling steeds in terror stopped.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1983,6 +2184,12 @@ A timely deed (_prāpta-kālaṃ kṛtam_) was done by that great-souled Paulast
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The hue of death was on his cheek, 
+And scarce his flattering tongue could speak,
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततो युद्धाय तेजस्वी रक्षोगणबलैर्वृतः ।  
@@ -2029,6 +2236,21 @@ Speaking thus, all the wives of the night-roamers (_rajanīcara-striyaḥ_), cla
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+When, terrible with flash and flame, 
+Through murky air a meteor came.
+
+Still by the hand of Death impelled 
+His onward way the giant held.
+
+The Vánars in the field afar 
+Heard the loud thunder of his car.
+
+And turned with warriors' fierce delight 
+To meet the giant in the fight.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः प्रजविताश्वेन रथेन स महारथः ।  
@@ -2074,6 +2296,12 @@ vultures together with crows cried out aloud.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 43–46)</summary>
+
+He came: his clanging bow he drew 
+And myriads of the Vánars slew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2250,6 +2478,12 @@ Thereupon, the enraged Ravana, with his arrows decked with that army of monkeys.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Some through the side and heart he cleft, 
+Some headless on the plain were left.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्तरिक्षात् पपातोल्का निर्घातसमनिःस्वना ।  
@@ -2289,6 +2523,16 @@ Some were made deprived of their ears.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 48–54)</summary>
+
+Some struggling groaned with mangled thighs, 
+Or broken arms or blinded eyes. [^gr6_6_96_p3_n1] [^gr6_6_96_p3_n2]
+
+[^gr6_6_96_p3_n1]: The chariots of Rávan's present army are said to have been one hundred and fifty million in number with three hundred million elephants, and twelve hundred million horses and asses. The footmen are merely said to have been 'unnumbered.'
+
+[^gr6_6_96_p3_n2]: I omit Cantos XCVII., XCVIII,and XCIX, which describe in the usual way three single combats between Sugríva and Angad on the Vánar side and Virúpaksha, Mahodar, and Mahápárs'va on the side of the giants. The weapons of the Vánars are trees and rocks: the giants fight with swords, axes, and bows and arrows. The details are generally the same as those of preceding duels. The giants fall, one in each Canto.
+</details>
 
 <details><summary>मूलम्</summary>
 

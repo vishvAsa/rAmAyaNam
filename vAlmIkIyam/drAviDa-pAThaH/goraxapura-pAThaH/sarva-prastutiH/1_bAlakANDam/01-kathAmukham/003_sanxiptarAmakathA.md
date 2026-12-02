@@ -40,6 +40,14 @@ Seated upon east-pointed darbha grass after ritual ablution, Maharṣi Vālmīki
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The hermit thus with watchful heed
+Received the poem's pregnant seed,
+And looked with eager thought around
+If fuller knowledge might be found.
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्रुत्वा वस्तु समग्रं तद्धर्मार्थसहितं हितम् ।  
@@ -108,6 +116,47 @@ Having heard that complete narrative (_vastu samagram_) fraught with _dharma_ an
 
 **Govindarāja (_Bhūṣaṇa_)** opens Sarga 3 by explaining its structural role: whereas Sarga 2 established the supreme majesty of the poem’s subject-matter as the Supreme Person (_paramātma-svarūpaṃ vastu-vailakṣaṇyam_), Sarga 3 establishes its twofold epistemic and poetic distinction: first, that every detail was directly apprehended through infallible yogic perception (_samyag-jñānāvagatatvam_), and second, that it is adorned with the transcendent virtues of its hero. **Rāma Varmā (_Tilaka_)** notes that _dharmārthasahitam_ stands by _upalakṣaṇa_ for the entire threefold human pursuit (_trivarga_: _dharma, artha, kāma_), while _hitam_ signifies that the poem’s ultimate fruit is liberation (_mokṣa-phalakam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्वस्मिन्सर्गे स्वग्रन्थस्यात्यन्तादरणीयत्वद्योतनाय परमात्मतत्त्वरूपं  
+वक्तृवैलक्षण्यं प्राधान्येनोक्तम् । सम्प्रति तदर्थमेव विषयवैलक्षण्यं  
+दर्शयति । विषयस्य वैलक्षण्यं नाम सम्यग्ज्ञानावधृतत्वं  
+लोकोत्तरनायकगुणपरिष्कृतत्वं च । तत्र प्रथमं सम्यग्ज्ञानावधृतत्वं  
+विवक्षंस्तद्वस्त्वन्वेषणमाह श्रुत्वेति । धर्मे आत्मा स्वभावो यस्यासौ  
+धर्मात्मा, इत्यन्वेषणहेतूक्तिः । धर्मसंहितं धर्मसहितम् । "समोवाहितततयोः"  
+इति विकल्पितत्वान्मकारलोपाभावः । समग्रं कृत्स्रम् । तत् नारदोक्तं वस्तु  
+कथाशरीरं श्रुत्वा भूयस्ततो ऽधिकं धीमतो रामस्य यद्वृत्तं चरित्रमस्ति  
+तद्व्यक्तं यथा भवति तथा अन्वेषते पर्यालोचयति स्म । "वर्तमानसामीप्ये  
+वर्तमानवद्वा" इति लट्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+श्रुत्वेति । समग्रं वस्तु कृत्सं रामचरितम्, नारदोक्तं श्रीरामचरितरूपं वस्तु तत्त्वं श्रुत्वा प्रपञ्चेन वक्तुं यथा व्यक्तं भवति तथा अन्वेषते विचारयति स्म । लडार्षः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मुनिवृत्तमाह श्रुत्वेत्यादि । धर्मार्थसहितं धर्मो रघुनाथाश्रयणमेवार्थः  
+परमपुरुषार्थस्तेन सहितम् । अत एव हितं सर्वोपकारकं समग्रं सम्पूर्णं वस्तु  
+श्रुत्वा नारदब्रह्मणोरुपदेशादवगत्य धीमतः समाधिकरहितबुद्धिविशिष्टस्य तस्य  
+श्रुतितात्पर्ये विषयीभूतस्य रघुनाथस्य व्यक्तमिह लोके ऽपि प्रकटीभूतं  
+यद्भूयो विस्तृतमाचरितं तदन्वेषते व्यचारयत् । ऽवर्तमानसामीप्ये भूते  
+भविष्यति च वर्तमानवद्वाऽ इति लट्प्रयोगः । एतेन तद्वस्तुनो दुर्बोधत्वं  
+सूचितम् । ऽधर्मात्मा धर्मसंहितम्ऽ इति पाठे तु धर्मात्मेति मुनिविशेषणम् ।  
+धर्मसंहितमिति वस्तुविशेषणम् । रघुनाथा ऽ ऽचरितरूपधर्मविशिष्टमित्यर्थः ।  
+"समो वा हितततयोः" इत्यत्र वाशब्दसत्वान्मकारस्थानिकानुस्वारः श्रुतिः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं नारदात् गुरोः श्रुतदिव्यकाव्यनायकचरतरूपकाव्यविषयकस्य च प्राप्तकाव्यविषयकभगवन्नियोगानुग्रहस्य च महर्षेर्भगवद्योगबलजभगवदनुग्रहात् यत् संक्षेपश्रुतादभ्यधिकं समग्रं रामचरितं दृष्टं तत्सर्वं सामान्यतो ऽनुक्रम्यते तृतीयेन--श्रुत्वेत्यादि । वस्तुकाव्यविषयकथाशरीरं नारदाच्छ्रुत्वा समाप्यंभगवन्नियोगात् सप्रपञ्चप्रतिपादनपूर्वं समापनीयत्वेन च प्राप्तम्, धीमतःरामस्य यद्वृत्तमस्ति, तत् व्यक्तं--प्रपञ्चनेन सुस्पष्टम्, धर्मसंहितप्रसङ्गतस्सकलवर्णाश्रमधर्मोपदेशोपबृह्मितम् यथा, भूयःअभ्यधिकम् । "बहोर्लोपो भू च बहोः" इति बहोर्भूभाव ईयसुनि ईकारलोपश्च । अव्युत्पन्नो भूयश्शब्दो ऽप्ययम् । प्रतिपादयितुं अन्वेषतेउद्युङ्क्ते स्म । एवमादौ भूतार्थसिद्धये सर्वतस्स्मशब्दो ऽध्याहार्य इति प्रागेवावादिष्म ॥ १ ॥
+
+(पूर्वसर्गे ऽचकारऽ (श्लोक ४२) इत्युक्तमेवार्थमस्मिन् सर्गे विशदयति ।)
+
+(१ समग्रंङ।च)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -117,6 +166,25 @@ Having heard that complete narrative (_vastu samagram_) fraught with _dharma_ an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having heard the entire prevalent history of the intelligent Rāma, capable of conferring religious merit and the two other cognate objects, as well as emancipation, Vālmīki again sought to get insight into it
+
+And, sitting himself facing the east on a cushion of kuśa grass, and sipping water according to the ordinance, he addressed himself to the contemplation of the subject through Yoga.
+</details>
+
+<details><summary>Griffith</summary>
+
+His lips with water first bedewed, 
+He sate, in reverent attitude
+
+On holy grass, the points all bent 
+Together toward the orient;
+
+And thus in meditation he 
+Entered the path of poesy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -182,6 +250,32 @@ Having duly sipped water in ritual purification (_upaspṛśyodakaṃ samyak_) a
 
 All three commentators gloss _upaspṛśyodakam_ via _Amarakośa_ (_upasparśas tv ācamanam_) as performing ritual _ācamana_ according to Śāstric ordinance. Seated upon _darbha_ grass with tips pointing eastward and joining his palms in reverence toward his preceptor (_nijagurum uddiśya kṛtāñjaliḥ san_, **Govindarāja**), Vālmīki meditates _dharmeṇa_—by the spiritual merit born of yoga and Lord Brahmā’s boon (_yogajena brahmavaraprasādarūpeṇa ca_, **Tilaka**).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धर्मात्मेत्यनेन सूचितमन्वेषणप्रकारमाह उपस्पृश्येति । मुनिः  
+सम्यग्यथाशास्त्रमुदकमुपस्पृश्य, आचम्येत्यर्थः । "उपस्पर्शस्त्वाचमनम्"  
+इत्यमरः । प्राचीनाग्रेषु दर्भेषु स्थित्वा निजगुरुमुद्दिश्य कृताञ्जलिः  
+सन् । धर्मेण ब्रह्मप्रसादरूपश्रेयःसाधनेन । गतिं रामादिवृत्तम् अन्वेषते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उपस्पृश्येति । धर्मेण चतुर्मुखप्रसादरूपेण, गतिं रामवृत्तम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपेति । मुनिः नारदोपदिष्टतत्त्वमननशीलो वाल्मीकिः सम्यग्यथाविधि  
+उदकमुपस्पृश्य आचम्य प्राचीनाग्रेषु दर्भेषु स्थित्वा कृताञ्जलिः  
+प्रार्थनासूचकबद्धयुगलकरः सन् धर्मेण वेदबोधितकर्मणोपलक्षितामित्यध्याहारः  
+। गतिम् सीतारामाचरितमन्वेषते व्यचारयत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+उद्योगस्वरूप एवाभिनीयते--उपेति । ऽउपस्पर्शस्त्वाचमनम्ऽ इत्यमरः । ऽसम्यक् हृदयङ्गमाभिरद्भिः त्रिः प्रोक्ष्य द्विः परिमृज्यऽ इत्यादिधर्मोपदिश्यमानरीत्या । प्राचीनेति । ऽविभाषाञ्चेरदिक् स्त्रियाम्ऽ इति स्वार्थे खः । दर्भेषु स्थित्वेति योजना । अम्बायोगजेनेति शेषः । धर्मेण गतिम्रामादीनां जन्मादिचरितरूपं अन्वेषते स्मचिन्तयति स्म
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -193,6 +287,41 @@ All three commentators gloss _upaspṛśyodakam_ via _Amarakośa_ (_upasparśas 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And by virtue of his Yoga powers, he clearly observed before him Rāma, and Lakṣmaṇa, and Sītā, and Daśaratha together with his wives in his kingdom, laughing, and talking, and acting, and bearing themselves as in real life.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then clearly, through his virtue's might, 
+All lay discovered to his sight,
+
+Whate'er befell, through all their life, 
+Ráma, his brother, and his wife:
+
+And Das'aratha and each queen 
+At every time, in every scene:
+
+His people too, of every sort; 
+The nobles of his princely court:
+
+Whate'er was said, whate'er decreed, 
+Each time they sate each plan and deed:
+
+For holy thought and fervent rite 
+Had so refined his keener sight
+
+That by his sanctity his view 
+The present, past, and future knew,
+
+And he with mental eye could grasp, 
+Like fruit within his fingers clasp,
+
+The life of Ráma, great and good, 
+Roaming with Sitá in the wood.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -257,6 +386,45 @@ Of Rama, Lakshmana and Seetha, also of King Dasharatha and his wives, and what b
 
 **Tilaka**, **Śiromaṇi**, and **Govindarāja** observe that Verses 3–4 form a single syntactic period (_ślokadvayam ekaṃ vākyam_) encompassing the Ayodhyā period—every smile (_hasitam_), conversation (_bhāṣitam_), walk (_gatiḥ_), and action (_ceṣṭitam_)—while Verse 5 turns to the forest exile (_vanavāsakālīna-vṛttānta_), where Rāma is memorably called _strītṛtīyaḥ_ (“he of whom a woman, Sītā, is the third companion,” Lakṣmaṇa being the second). On v. 6, **Tilaka** remarks: _nedaṃ darśanaṃ svapnavad ity āha_—“this vision was not indistinct like a dream, but as immediate as an _āmalaka_ myrobalan held on the open palm of one’s hand.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं काव्यनिर्माणमुक्त्वा तत्र श्रोतृनभिमुखीकरोति—तदिति । समासस्तत्पुरुषादिः, संधिरेकादेशादिजः, योगः प्रकृतिप्रत्यययोः, एते उपगता यथाव्याकरणालंकारशास्त्रमर्यादं यस्मिन्काव्ये तादृशं काव्यं रघुवरचरितं तद्वर्णनरूपं समः पतत्प्रकर्षादिदोषरहितः, मधुरः करुणारसयुक्तत्वेन माधुर्यगुणप्रधानः, उपनतः प्रसन्नतयोपलभ्यमानो योऽर्थस्तद्बोधकवाक्यैर्निबद्धम् । उपनतत्वेन प्रसादगुणवत्ता दर्शिता । समुदायेन वैदर्भीरीतिमत्त्वं ध्वनितम् । रघेरगत्यर्थान्निष्पन्नरघुवरशब्देन तस्य सर्वान्तर्यामित्वं ध्वनितम् । ईदृशस्यापि मिथ्यार्थकत्वेऽनुपादेयत्वं स्यादत आह—मुनिप्रणीतं ब्रह्मानुग्रहप्राप्तसत्यवागृषिप्रणीतम् । पुरुषार्थस्वर्गमोक्षादिसाधनत्वं तु रघुवरचरितमित्यनेनोक्तप्रायमेव । दशशिरसश्च वधमित्यनेन वनान्तमिदं श्रोतव्यमिति सूचितम् । तेनैव सूचितफललाभात् । उत्तरकाण्डं त्वस्य खिलम् । भारतस्य हरिवंशवत् । अतएवाग्रिमसर्गे वनसंचरणपर्यन्तवृत्तान्वेषणमेव समाधिना ऋषेर्वक्ष्यतीति प्राञ्चः । परे तु दशशिरसो वधं चेत्यन्वयः । चेन सीतात्यागादिरूपोत्तरकाण्डीयवृत्तान्तसंग्रह इत्याहुः ।
+
+४३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे द्वितीयः सर्गः ।
+
+२ ॥ श्रुत्वेति । नारदात्काव्यविषयं रामचरितरूपं वस्तु श्रुत्वा समग्रं प्रकाशरहस्यसहितं कुर्विति च ब्रह्ममुखाच्छ्रुत्वा तस्य धीमतो रामस्य यद्वृत्तं चरितं सरहःप्रकाशं तद्भूयः पुनर्व्यक्तं साक्षात्कारविषयो यथा भवति तथा कर्तुमन्वेषत उयुङ्क्ते । स्मेति शेषः । धर्मार्थेति त्रिवर्गोपलक्षणं फलत्वेन तत्सहितम् । हितं मोक्षफलकम् ।
+
+२ ॥ रामेत्यादिश्लोकद्वयमेकं वाक्यम् । भार्याः कौसल्याद्यास्तत्सहितेन दशरथेन रामादिभिश्च यत्प्राप्तं संबद्धं चरितं राज्यपालनादिरूपं हसितादिरूपं च, तत्सर्वं तत्र समाधौ तत्त्वतो धर्मवीर्येण योगजबलेन पश्यति स्म ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गतिशब्दार्थं विवृण्वन्धर्मेण अन्वेषणफलमाह रामेति । रामादिभिर्यत्प्राप्तं  
+तत्र विषये तत्त्वतः तत्त्वेन, सम्प्रपश्यति समन्तात्प्रकर्षेण पश्यति,  
+तत्सर्वं विशदतरं पश्यतीत्यनुषज्यते
+
+किं प्राप्तम् ? तत्राह हसितमिति । पूर्वोक्तरामादीनां यद्धसितं हासः यच्च  
+भाषितं भाषणम् । भावे क्तः । या च गतिर्गमनं यच्च चेष्टितं चेष्टा,  
+युद्धादिकमिति यावत् । तत्सर्वं धर्मवीर्येण ब्रह्मवरप्रसादशक्त्या  
+यथावृत्तं तत्त्वेन सम्प्रपश्यति । अत्र योगजधर्मस्थानीयत्वात्  
+ब्रह्मप्रसादो धर्मशब्देनोच्यते । स च साक्षात्कारहेतुश्चक्षुरादिवदिति  
+प्रमाणतो ऽध्यवसीयते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रामलक्ष्मणेत्यादि श्लोकद्वयमेकं वाक्यम् । राज्ञा तत्र राष्ट्रे । तत्त्वतः यद्वृत्तं जातं धर्मवीर्येण चतुर्मुखप्रसादबलेन यथावत् सम्प्रपश्यति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+हसितं भाषितं चैव गतिर्यावच्च चेष्टितम् ।
+
+तत्सर्वं धर्मवीर्येण यथावत्संप्रपश्यति ॥ ४ ॥
+
+भार्याः--राजभार्याः कौसल्याद्याः । रामादिसहितेन दशरथेन यद्वृत्तंराज्यपरिपालनादिरूपम् । प्राप्तंप्राप्तानुष्ठानम् । अन्ततो यच्च हसितादिकमपि तत्सर्वम्, धर्मवीर्येणभगवद्योगबलेन, तत्रसमाधौ, तत्वतः पश्यति स्म ॥ १।३।३,४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -266,6 +434,11 @@ Of Rama, Lakshmana and Seetha, also of King Dasharatha and his wives, and what b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+He also saw all that was endured by Rāma firm in promise, with his wife as the third accompanist roaming in the forest
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -319,6 +492,43 @@ Then, that which bechanced on truth-abiding Rama, while he is trekking in forest
 
 And whatever befell Rāma of unfailing vow (_satyasandhena rāmeṇa_) while wandering in the forest with his wife Sītā as the third member of their party alongside Lakṣmaṇa (_strītṛtīyena_)—all that too the sage directly perceived.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+४ ॥ अयोध्यावासकालिकं वृत्तं निरीक्ष्य तदनन्तरं वनकालिकं च निरीक्षतमित्याह—स्त्रीतृतीयेनेति । द्वितीयो लक्ष्मणः । तत्सर्वं चेति चस्य तदुत्तरकालिकमुत्तरकाण्डस्थं चेत्यर्थ इत्यपरे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नगरनिवासकालिकचरितावलोकनमभिधाय वनवासकालीनवृत्तान्तनिरीक्षणमाचष्टे  
+स्त्रीति । स्त्री तृतीया यस्य तेन, सीतालक्ष्मणसहितेनेत्यर्थः । वने  
+दण्डकारण्ये चरता सत्यसन्धेन सत्यप्रतिज्ञेन रामेण यत्प्राप्तं तत्सर्वं  
+चान्ववेक्षितं साक्षात्कृतम्, वाल्मीकिनेति शेषः । धर्मवीर्येणेति सिद्धम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विचारोत्तरकाले विचारविषयीभूतवस्तुसाक्षात्कारो जात इत्याह रामेत्यादि  
+श्लोकद्वयेन । रामलक्ष्मणसीताभिस्तत्रायोध्यायां प्राप्तं प्रकटितं  
+यद्धसितं हसनं भाषितं वचनरचना गतिः गमनम् अन्यच्च यावच्चेष्टितं दातृत्वादि  
+तत्सर्वं धर्मवीर्येण रघुनाथस्मरणरूपबलेन यथावद्यथाकामं तत्त्वतः  
+मायाराहित्येन सम्पश्यति सम्यगजानात् । सराष्ट्रेण राज्यसहितेन सभार्येण  
+कौशल्यादिसहितेन दशरथेन राज्ञा च यत्प्रकटतः प्राप्तं हसितत्वादि भाषितं  
+यथावत्सम्प्रपश्यति । पश्यतीत्युक्त्या पुनर्नतद्विस्मृतिरिति ध्वनितम् ॥  
+१।३।३,४ ॥
+
+अयोध्यावृत्तसाक्षात्कारानन्तरं वनवृत्तविचारमाह स्त्रीतृतीयेनेति । स्त्री  
+सीता तृतीया यस्य सीतालक्ष्मणसहितेनेत्यर्थः । सत्या सन्धा प्रतिज्ञा यस्य  
+तेन । वने चरता वनगमनशीलेन रामेण यत्प्राप्तं प्रकटीकृतं चरितं तत्सर्वं  
+तथैव अन्ववेक्षितम् । वाल्मीकिना विचारितमित्यर्थः चशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+न केवलमेतावत् । अपि तु सलक्ष्मणस्य यस्य रामस्य स्त्रीसीता तृतीया सो ऽसौ स्त्रीतृतीयः ॥ ५ ॥
+
+(लक्ष्मणो द्वितीयः, सीता तृतीयेति यावत् ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -328,6 +538,11 @@ And whatever befell Rāma of unfailing vow (_satyasandhena rāmeṇa_) while wan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And like an embolic myrobalan on his palm, that righteous-souled sage by virtue of his yoga, perceived all that had happened as well as all that would happen in the past.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -366,6 +581,37 @@ Then that virtue-souled sage saw what all that has happened earlier, by his yogi
 
 Established in yogic contemplation (_yogam āsthitaḥ_), that righteous-souled sage then beheld all that had formerly transpired there as clearly as an _āmalaka_ fruit resting upon the palm of one’s hand (_pāṇāv āmalakaṃ yathā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं रामादिवृत्तान्तदर्शनस्य विशदतमत्वमाह तत इति । ततः अवेक्षणानन्तरम्,  
+धर्मात्मा वाल्मीकिः योगं ब्रह्मप्रसादरूपोपायमास्थितः सन् । "योगः  
+सन्नहनोपायध्यानसङ्गतियुक्तिषु" इत्यमरः । तत्र रामादौ पुरा यन्निर्वृत्तं  
+निष्पन्नं तत्सर्वं वृत्तं पाणौ आमलकमिव पश्यति स्म
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अयोध्यानिवासकाले यद्वृत्तम् तन्निरीक्षणमभिधाय अयोध्यातो निर्गमनान्तरं वनवासे यद्वृत्तमस्ति तन्निरीक्षणमाह स्त्रीतृतीयेनेति । द्वितीयो लक्ष्मण इत्यवगम्यते
+
+रामवृत्तस्यान्यतो निरीक्षणमुक्त्वा तस्यैव प्रत्यक्षनिरीक्षणमाह तत इति । निर्वृत्तम् जातम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विचारोत्तरकाले तत्साक्षात्कारो जात इत्याह तत इत्यादिना । ततः  
+विचारानन्तरं धर्मात्मा धर्मे रघुनाथोपासने आत्मा मनो यस्य । अत एव  
+योगमुपासनोपायमास्थितः प्राप्तः मुनिः तत्र अयोध्यादौ यन्निर्वृत्तं  
+लक्ष्मणसीतारामाचरितं तत्सर्वं पाणावामलकं यथा पाणिगतधात्रीफलमिव पुरा  
+पूर्वं पश्यति तत्त्वतो ऽजानादित्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+समाधिदर्शनस्य च सन्ध्यादर्शनवत् द्राक् निमेषान्निवर्तनप्रसङ्गात् अकार्यकरतेत्याशङ्क्य भगवद्विशेषानुग्रहमूलत्वान्नैवमित्युच्यते--तत इति । सकलकालदेशसदाव्यापिभगवत्तादात्म्ययोगो योगस्सर्ववेदार्थसिद्धः । तत्रयोगे, पुरानिजकाव्यकृतिकालात्पुरा यद्वृत्तं रामादिविषयकं यच्चागामि वर्तमानं च तत्सर्वं करतलामलकवत् सुव्यक्तं सुदृढानुभवं च पश्यति स्म ॥ ६ ॥
+
+(सन्ध्या स्वप्नः)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -383,6 +629,11 @@ Beholding the entire history of the delightful Rāma, the sage composes the ocea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having truly seen everything by virtue of his contemplation, that magnanimous one set about recording the charming Rāma’s history.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -416,6 +667,38 @@ Beholding the entire history of the delightful Rāma, the sage composes the ocea
 
 Having perceived all of that in its true essence (_tattvataḥ_) through _dharma_, that sage of vast intellect (_mahāmatiḥ_) set himself to compose the entire history of Rāma, who delights the hearts of all beings (_abhirāmasya rāmasya_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ दर्शनफलग्रन्थनिर्माणोद्योगमाह तदित्यादि, श्लोकद्वयमेकान्वयम् ।  
+महाद्युतिः रामगुणानुभवजनितहर्षप्रकर्षकृतद्युतियुक्तः स वाल्मीकिः ।  
+तत्सर्वं रामवृत्तान्तम्, तत्त्वतो धर्मेण पूर्वोक्तेन दृष्ट्वा ।  
+अभिरामस्य निरवधिकभोग्यस्य, चरितं चरितविषयप्रबन्धं कर्त्तुमुद्यतः  
+उद्युक्तो ऽभूत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तदिति । (अर्थवित्) अभिरामस्येत्यनेन रामवृत्तकथनस्य रागप्राप्तत्वं द्योत्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रघुनाथवर्णनीयसर्ववृत्तसाक्षात्कारोत्तरकालिकं वृत्तमाह तदित्यादिना ।  
+महाद्युतिः अतिप्रकाशयुक्तः स वाल्मीकिः अभिरामस्य सर्वाभिरामहेतोः रामस्य  
+धर्मेण वेदबोधितकर्मत्वेन उपलक्षितमिति शेषः । तत्प्रसिद्धं सर्वं  
+निवर्णयिष्यमाणनिखिलरघुनाथचरितं तत्त्वतो मायाराहित्येन दृष्ट्वा ज्ञात्वा  
+कर्तुं चरितं वर्णयितुमुद्युक्तः उद्योगवानासीदित्यर्थः ।  
+महाद्युतिरित्युक्त्या
+
+रघुनाथसाक्षात्कारस्य प्रभावातिशयः सूचितः । महामतिरिति पाठे तु महती  
+समाधिकशून्या मतिर्यस्येत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं चिकीर्षितकृतिकरणसामग्रीकत्वात्तत्र प्रवर्तत इत्युच्यते--तत्सर्वं कर्तुमिति । तत्सर्वं विषयीकृत्य काव्यं कर्तुमित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -427,6 +710,26 @@ Having perceived all of that in its true essence (_tattvataḥ_) through _dharma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And agreeably to what had been related by the mighty-souled Nāraḍa, that worshipful saint composed the history of Raghu’s line, conferring profit and pleasure, and impregnated with qualities fraught with them, and like to the ocean, abounding in riches, and captivating ear and mind.
+</details>
+
+<details><summary>Griffith</summary>
+
+He told, with secret piercing eyes, 
+The tale of Ráma's high emprise.
+
+Each listening ear that shall entice, 
+A sea of pearls of highest price.
+
+Thus good Válmíki, sage divine, 
+Rehearsed the tale of Raghu's line,
+
+As Nárad, heavenly saint, before 
+Had traced the story's outline o'er.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -538,6 +841,78 @@ That godly saint Valmiki composed the legend of Rama, the legatee of Raghu, exac
 
 The three classical commentators offer jewel-like interpretations of this programmatic verse. **Govindarāja**, citing the lexicon _Vaijayantī_ (_arthaḥ syād viṣaye mokṣe śabdavācye prayojane_), takes the second _artha_ in the sense of _mokṣa_: in _kāmārthaguṇasaṃyuktam_, _guṇa_ means ‘subordinate’ (_aprādhānyam_)—the poem treats _kāma_ and worldly _artha_ only subordinately to show their transience—whereas in _dharmārthaguṇavistaram_, _guṇa_ means ‘supreme excellence’ (_atiśayaḥ_), expanding at length the paramount ends of _dharma_ and _mokṣa_, just as the ocean, though containing shells, chiefly bears gems (_samudram iva ratnāḍhyam_). **Tilaka** adds a profound Vedāntic gloss on _sarvaśrutimanoharam_: not only “delighting all ears,” but “expounding the essence of the _Upaniṣads_, which are the very heart (_manaḥ/sāraḥ_) of all the _Śrutis_ (Vedas)”!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+५ ॥ नेदं दर्शनं स्वप्नवदित्याह—तत इति । पूर्वाचरितयोगाभ्यासादित्यर्थः । योगं समाधिम् । तत्र समाधौ । पुरा पश्यति । अपश्यदित्यर्थः । यन्निर्वृत्तं जातम् । इदमुपलक्षणम् । यच्च भावि तच्चरित्रं पश्यति स्मेति यावत् ।
+
+६ ॥ तदिति । धर्मेण योगजेन । अतएव महामतिः । तत्सर्वमतीतमनागतं च तद्विषयं
+
+स इति । रघुवंशस्य तद्वंशावतीर्णरामस्य नारदकथनक्रमेणैव तच्चरितं तत्प्रतिपादकं काव्यं चकारेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कीदृशं चरित्रमित्यत्राह कामार्थेति । कामश्चार्थश्च कामार्थौ,  
+गुणशब्देनाप्राधान्यमुच्यते । अप्रधानाभ्यामर्थकामाभ्यां संयुक्तम्,  
+त्याज्यताप्रदर्शनार्थं तत्र तत्रार्थकामप्रतिपादकमित्यर्थः ।  
+धर्मार्थयोर्धर्ममोक्षयोर्गुणो ऽतिशयस्तं विस्तृणातीति धर्मार्थगुणविस्तरम्  
+। पचाद्यच् । प्राधान्येन धर्मापवर्गप्रतिपादकमित्यर्थः । "अर्थः  
+स्याद्विषये मोक्षे शब्दवाच्ये प्रयोजने" इति वैजयन्ती । अत एव रत्नाढ्यं  
+समुद्रमिव स्थितम्, समुद्रो यथा शङ्खशुक्त्यादियुक्तो ऽपि प्राधान्येन  
+रत्नानि वहति तथा स्थितमित्यर्थः । सर्वेषां जनानां श्रुतिमनसी  
+श्रोत्रहृदये हरतीति सर्वश्रुतिमनोहरम्, शब्दमाधुर्याच्छ्रोत्राकर्षकम्  
+अर्थसौष्ठवाच्चित्ताकर्षकमित्यर्थः
+
+यथोद्योगं प्रबन्धनिर्माणमाह स इति । भगवान् स ऋषिः रघुवंशस्य  
+रघुवंशोद्भवस्य रामस्य । चरितं पूर्वं नारदेन महर्षिणा यथा कथितं येन  
+प्रकारेणोक्तं तथा चकार
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कामार्थेति । कामार्थगुणसंयुक्तम् कामप्रयोजकगुणसंयुक्तम् । धर्मार्थगुणविस्तरं धर्मार्थयोरौपयिका ये गुणास्तेषां विस्तरेण प्रतिपादकम् । रत्नाढ्यम् रत्नतुल्यैः पदैरर्थैराढ्यं सम्पूर्णम् । सर्वश्रुतिमनोहरम् सर्वाभिः षड्जादिस्वरसम्बन्धिनीभिः कान्ताप्रभावतीप्रभृतिभिः द्वाविंशतिश्रुतिभिर्मनोहरम्, श्रुतिशब्देन नाडीसमुद्भवस्सुखहेतुर्ध्वनिविशेष उच्यते । यद्वा सर्वश्रुतिमनोहरं सर्वेषां श्रुतीः श्रोत्राणि मनांसि च हरति स्वाभिमुखानि करोतीति तथा । यद्वा सर्वासां श्रुतीनामुपनिषदां
+
+मनो हृदयं तात्पर्यं हरति गृह्णाति प्रतिपादयतीति तथा
+
+स यथेति । रघुवंशस्य रघुवंशे ऽवतीर्णस्य भगवतो रामस्य
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कामेति । रत्नाढ्यं रत्नपरिपूर्णं समुद्रमिव ।  
+रत्नपरिपूर्णसमुद्रसदृशमित्यर्थः । कामार्थगुणसंयुक्तं कामार्थगुणैः कामश्च  
+अर्थश्च गुणशब्देन कामार्थगुणवत्तासम्पादकोधर्म उच्यते स च ते कामार्थगुणाः  
+तैः संयुक्तं यथाकामम् । कामार्थधर्मदायकमित्यर्थः । धर्मार्थगुणविस्तरं  
+धर्मार्थयोर्गुणत्वसम्पादको मोक्ष इत्यर्थः । तं विस्तृणाति परिपूरयति तत्  
+। सर्वश्रुति सर्वाः श्रुतयस्तात्पर्यवृत्त्या प्रतिपादकत्वेन यस्मिन् तत्  
+। अत एव मनोहरं सदयहृदयापकर्षकं रघुवंशस्य चरितं महर्षिणा नारदेन यथा येन  
+प्रकारेण पूर्वं कथितं तेन प्रकारेण ऋषिर्वेदतत्त्वज्ञः अत एव भगवान्  
+रघुनाथज्ञानरूपैश्वर्यविशिष्टः स वाल्मीकिश्चकार । वर्णयामासेत्यर्थः  
+द्वयोरेकत्रान्वयः । समुद्रमिव रत्नाढ्यमित्युपमालङ्कारेण यथा समुद्रे  
+रत्नानि सुकृतमहायत्नलभ्यानि तथा वेदे रघुनाथचरितान्यपि  
+सुकृतमहायत्नलभ्यानीत्युपमालङ्कारो ध्वनितः । तेन रघुनाथाचरितं  
+सद्गुरुकृपयैव लभ्यमिति सद्गुरुराश्रयणीय इति वस्तु व्यक्तम् ॥ १।३।८,९  
+॥
+
+रघुनाथचरितमेव सङ्क्षेपेणाह जन्मेत्यादिभिरासर्गम् । रामस्य  
+साकेताधीशरघुनाथस्य जन्म ब्रह्मप्रार्थनाहेतुकं प्रादुर्भावं  
+सुमहत्सुमहत्त्वम् । ईश्वरेश्वरत्वमित्यर्थः । वीर्यं समातिशयशून्यपराक्रमं  
+सर्वानुकूलतां सर्वहितकारकत्वं लोकस्य प्रियतां लोकनिष्ठप्रीतिविषयत्वं  
+क्षान्तिं जनकृतापराधादर्शकत्वं सौम्यतां सर्वप्रियदर्शकत्वं सत्यशीलतां  
+सत्यस्वभावत्वं वाल्मीकिश्चकार । वर्णयामासेत्यर्थः ।  
+एकोनत्रिंशत्तमेनान्वयः । (चकार इति एकोनचत्वारिंशे श्लोके वर्तते ।)  
+सुमहदिति भावप्रधानो निर्देशः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+न केवलं रामचरितं, अपि तु कामार्थःकामपुरुषार्थप्रयोजनो यो गुणो वर्णनीयधर्मः शृङ्गारलक्षणः, तेन संयुक्तम् । एतेन काव्यलक्षणयुक्तत्वं समर्थितम् । तथा धर्मार्थः धर्मपुरुषार्थसिद्धिप्रयोजनो यो गुणो वर्णनीयधर्मः तस्य विस्तरेण वर्णनोपेतं, बहुव्रीहिः । अत एव रत्नाढ्यं समुद्रमिव, धर्मप्रयोजनवर्णनान्येवेह रत्नानि । तदुपगतेत्याद्युक्तलक्षणकत्वेन सर्वेषां श्रुतिमनोहरम् । १कश्चित्तु सर्वाभिष्षड्जातिसप्तस्वरसम्बन्धिनीभिः कान्ताभिः द्वाविंशतिश्रुतिभिः मनोहरम् । अत्र शाण्डिल्यः--ऽसम्प्रयुक्तो विधानेन तथा नाडीसमुद्रभवः । सुखहेतुर्ध्वनिर्यस्सः श्रुतिरित्यभिधीयते ॥ कान्ता प्रभावती सिद्धा सुप्रबा चैव षड्जगाः । उग्रा शिखा च दीप्ता च स्युरेता ऋषभानुगाः ॥ गान्धारानुगते द्वे तु नीह्रादिह्लादिनीति च । क्षान्तिस्सर्वसहा धीरा विभूतिर्मध्यमानुगाः ॥ मालिनो चपला लोला सर्वरत्नप्रभावती । इमाश्चतस्रः श्रुतयः पञ्चमानुगताः स्मृताः ॥ विकल्पिनी च शान्ता च हृदयोन्मालिनी तथा । एतास्तु तिस्रः श्रुतयो धैवतानुगमा मताः ॥ विस्तारिणी प्रसन्ना(पञ्चा) च निषादानुगते उभे ॥ ऽ इतीत्यादि तत्रैव सुस्पष्टम् । तन्त्रीनाडीसमुत्पन्ना(त्थाना)दखिलधर्मैश्श्रुतितद्भेदैर्गतिविशेषोपयुक्तैः काव्यस्य मनोहरत्वम् । एवमधिकमसङ्गतमेव स्वकमिथ्यापण्डित्यप्रकटनाय वृथा ग्रन्थगौरवाय च ब्रूते । तथा प्रकृतिप्रत्ययविवेचनाबलादर्थविशेषसिद्धिस्थलेपि निस्सन्देहप्रकृतिप्रत्ययस्थलेपि व्याकरणं लिखति । पदार्थसन्देहरहितस्थलेपि निघण्टून् लिखति । मिथ्यापाण्डित्यप्रकटनायै(न एव)व, प्रकटयतु तत्प्रीतिमद्भयः ॥ ८ ॥
+
+(१ रामानुजः)
+
+स इति । रघुवंशस्येति बहुव्रीहिः । रामस्येति यावत् । चरितं--तद्विषयककाव्यं इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -547,6 +922,20 @@ The three classical commentators offer jewel-like interpretations of this progra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Rāma’s birth, his mighty prowess, and kindness to all, and popularity, and forbearance, and goodness, and truthfulness.
+</details>
+
+<details><summary>Griffith</summary>
+
+He sang of Ráma's princely birth, 
+His kindness and heroic worth;
+
+His love for all, his patient youth, 
+His gentleness and constant truth,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -593,6 +982,34 @@ The glorious birth of Rāma (_janma rāmasya sumahat_), his heroic valor, his be
 
 **Rāma Varmā (_Tilaka_)** defines the love (_prema_) that Śrī Rāma inspires in the world: it is a spontaneous affection drawn by sheer beauty of soul that cannot endure separation (_viśleṣāsahatva-paryavasāyinī_), that overlooks faults even when present (_vidyamānānām api doṣāṇām adarśanakarī_), that never ceases even amid a thousand calamities, and that, by purifying the mind, culminates in liberating realization (_cittaśuddhidvārā... bhaktijanakajñānaparyavasāyī_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विस्तरेण वर्णनीयानर्थान् ऽइष्टं हि विदुषां लोके समासव्यासधारणम्ऽ इत्युक्तेः समासेन संक्षेपेणाह--जन्मेत्यादिना । वीर्यं स्वयमक्षतस्य पराभिभवसामर्थ्यम् । सर्वानुकूलतां सर्वेषामनुवर्तनरूपाम् । प्रियतां विश्लेषासहत्वपर्यवसायिनी, वस्तुसौन्दर्यबलाद्विषयलाभेऽप्यनिवर्त्याविद्यमानानामपि दोषाणामदर्शनकरी, व्यसनसहस्रसंपातेऽप्यनिवर्त्या अनुपस्कृतवस्तुमात्रालम्बिनीच्छा प्रेमपदवाच्या तद्विषयताम् । एवं भगवति रामे मायाशबले जातं प्रेम चित्तशुद्धिद्वारा शुद्धविषयं प्रेमोत्पाद्य निदिध्यासनद्वारा मुक्तिजनकज्ञानपर्यवसायीति बोध्यम् । क्षान्तिम् ऽउच्यमानोऽपि परुषं नोत्तरं प्रतिपद्यतेऽ इत्युक्तरूपाम् । सौम्यतामकूरदर्शनताम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ विस्तरेण ब्रह्मोपदिष्टरीत्या रामचरितनिर्माणं दर्शयति जन्मेत्यादिना  
+सर्गशेषेण । द्वितीयान्तानां तत्प्रतिपादकपरत्वं बोध्यम् ।  
+वाल्मीकिर्भगवान् ऋषिश्चकारेति वक्ष्यमाणे कर्तृक्रिये अनुषञ्जनीये ।  
+जन्मेति । जन्मनः सुमहत्त्वं दशरथमहातपोबललभ्यत्वं विष्णोरवतारत्वं च ।  
+वीर्यं ताटकाताटकेयादिहननक्षमं बलम् । सर्वानुकूलतां सर्वानुवर्तित्वम्,  
+आर्जवमिति यावत् । लोकस्य प्रियतां प्रेमास्पदत्वम् । क्षान्तिं  
+अपराधसहिष्णुताम् । सौम्यतां रम्यतामनुग्रतां वा । "सौम्यः पुमान् बुधे  
+विप्रे त्रिषु स्यात्सोमदैवते । रम्ये ऽनुग्रे च" इति रत्नमाला ।  
+सत्यशीलतां सत्यस्वभावताम् । "शीलं स्वभावे सद्वृत्ते" इत्यमरः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+धर्मवीर्येण स्वेन दृष्टं कृत्स्नं रामचरितं प्रतिपादयिष्यन् "इष्टं हि विदुषां लोके समासव्यासधारणम्" इति न्यायेन प्रतिपत्तिसौकर्यार्थं सङ्क्षिप्य प्रतिपादयति जन्म रामस्येत्यादिना । वीर्यम् स्वयमक्षतस्य पराभिभवनसामर्थ्यम्, सर्वानुकूलतां इष्टानुवर्तनरूपाम्, प्रियतां विश्लेषासहत्वपर्यवसायिनीं प्रीतिविधेयताम्, क्षान्तिम् "उच्यमानो ऽपि परुषं नोत्तरं प्रतिपद्यते" इत्युक्तरूपाम्, सौम्यताम् निरतिशयप्रियदर्शनताम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ योगतस्स्वोपदृष्टो नारदश्रुतादभ्यधिको यो विशेषस्तदनुक्रमः क्रियते सामान्यतः काव्यप्रतिपाद्यार्थपरिज्ञानाय--जन्मेति । सुमहत् वीर्यं यस्मिन् जन्मनि तत्तथा । पुत्रकामेष्टिप्राजापत्योपनीतभगवद्ब्रह्मतेजोवशवीर्यरूपवीर्यमूलकं यद्रामस्य जन्मावतरणं योगदृष्टं तच्चाकारोत्तमे काव्ये इति सर्गान्तार्धेन सम्बन्धः । तथा तदन्तप्रतिपाद्यं सर्वं । तच्चकारेतितत्प्रतिपादनं चात्र चकारेत्यर्थः । सर्वानुकूलतां सर्वप्राणिनामिहामुत्रार्थानुकूलमनोवाक्कायव्यापारताम् । प्रत्येकं मामको मामक इति अभिस्नेहास्पदताम् । अत्र हेतुः--क्षान्त्यादित्रयम् । शक्यप्रतिक्रियापकारेष्वपि तदपकारोपेक्षा--क्षान्तिः । भृत्येष्वपि परुषवागादिराहित्यं सौम्यता । सत्यशीलतांसत्यवचनप्रधानसद्वृत्तताम् । "शीलं स्वभावे सद्वृत्ते"
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -602,6 +1019,26 @@ The glorious birth of Rāma (_janma rāmasya sumahat_), his heroic valor, his be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the wonderful converse he had with Visvāmitra; wedding of Janaka’s daughter; and breaking the bow; the hostilities of Rāma with Rāma (Paraśurāma); and the noble qualities of Daśaratha’s son: and Rāma’s installation; and the enmity of Kaikeyī; and the obstacle in the way of the installation; and the exile of Rāma; and the kings grief, lamentations, and departure for the other regions; and the grief of the subjects, and their dismissal (by Rāma to Ayodhyā); and the tidings of the lord of Niṣādas; and the charioteer’s return.
+</details>
+
+<details><summary>Griffith</summary>
+
+And many a tale and legend old 
+By holy Vis'vámitra told.
+
+How Janak's child he wooed and won, 
+Aud broke the bow that bent to none.
+
+How he with every virtue fraught 
+His namesake Ráma met and fought.
+
+The choice of Ráma for the throne; 
+The malice by Kalseyí shown,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -652,6 +1089,41 @@ Various wondrous tales and other discourses during his journey in the company of
 
 On v. 11, **Tilaka** explains why both _citrāḥ kathāḥ_ and _anyāḥ_ are used: during the journey with Viśvāmitra (_viśvāmitrasahāyane_), _citrāḥ kathāḥ_ refers to the marvellous narratives of the Gaṅgā, Tāṭakā, and Ahalyā, while _anyāḥ_ refers to the spiritual discourses in Daśaratha’s court (such as the _Yogavāsiṣṭha_). On v. 12, **Śiromaṇi** and **Govindarāja** explain the compound _rāmarāmavivādam_ (“the dispute of Rāma with Paraśurāma”) by _yogavibhāga_ on Pāṇini 2.1.32 (_tṛtīyā_), which prevents the two identical names from collapsing into a dual _ekaśeṣa_ (_rāmau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नानेति । विश्वामित्रसहायने विश्वामित्रेण सह गमने तदुपस्थितिकाले सभायां मार्गे गमनकाले च । चित्रा नाना कथा अन्याश्च कथा योगवासिष्ठोक्ता ब्रह्मप्रतिपादिकाः कथा अत्र ग्रन्थे उक्ता गङ्गादिकथाश्चेत्यर्थः । एतेनात्र श्लोके नानेत्यन्या इति च व्यर्थमित्यपास्तम् । जानक्याश्चेति चेनोर्मिलादिसंग्रहः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नानेति । विश्वामित्रसमागमे विश्वामित्रेण रामलक्ष्मणयोः संयोगे सति, अन्या  
+रामचरितादन्याः । नाना नानाप्रकाराः चित्रकथाः आश्चर्यावहकथाश्च ।  
+जानक्याश्चेति चकारेणोर्मिलादयः समुच्चीयन्ते । धनुषो हरचापस्य विभेदनं  
+भङ्गं च
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नानेति । विश्वामित्रसमागमे विश्वामित्रेण साकं महाराजाधिराजदशरथादिसमागमे  
+सति अन्याः रामजन्मादिभिन्नाः नानाचित्रकथाः नाना बहुविधानि चित्राणि  
+आश्चर्याणि यासु ता एव कथा इति कर्मधारयः ।  
+महाराजदशरथचेष्टाविशिष्टाद्युपदेशाहल्यादिस्वरूपप्रापणादिका इत्यर्थः ।  
+जानक्या जनकप्रादुर्भूतसीतायाः चकारेणोर्मिलादीनां विवाहं च धनुषः तत्र  
+स्थापितशिवचापस्य विभेदनं विवाहहेतुकधनुर्भङ्गं च । नाना चित्राः कथा इति  
+ऽव्यस्तः सहायनेऽ इति च भट्टसम्मतः पाठः । अर्थे तु न वैलक्षण्यम्
+
+रामेति । रामेण दाशरथिरघुनाथेन सह रामविवादं परशुरामविवादं च । तृतीयेति  
+योगविभागात्सम्बन्धसामान्ये षष्ठीं प्रकल्प्य षष्ठीति सूत्रेण वा समासः ।  
+दाशरथेः रामस्य गुणान् विनयविजयादिरूपांश्चेत्यर्थः । तथेति चार्थे ।  
+एवमुत्तरत्रापि । रामस्याभिषेकम् । अभिषेकोद्योगमित्यर्थः । केकय्या  
+दुष्टभावतां प्रातिभासिकदुष्टस्वभावत्वम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विश्वामित्रसमागमे नानाचित्रकथाः, लौकिक्यः । धनुर्भेदजानकीविवाहयोः क्रमेणान्वयो द्रष्टव्यः । तथाग्रेपि क्कचित् । जानक्याश्चेति चकारादूर्मिळादेर्विवाहः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -673,6 +1145,27 @@ The summary of Ayodhyākāṇḍa and the opening of Araṇyakāṇḍa: the thw
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whose evil counsel marred the plan 
+And drove him forth a banisht man.
+
+How the king grieved and groaned,and cried, [^gr1_1_3_p2_n1] [^gr1_1_3_p2_n2] [^gr1_1_3_p2_n3] [^gr1_1_3_p2_n4]
+
+[^gr1_1_3_p2_n1]: 'The sipping of water is a requisite introduction of all rites: without it, says the Sámha Purana, all acts of religion are vain.' COLEBROOKE.
+
+[^gr1_1_3_p2_n2]: The darhha or kus'a (Pea cynosuroides), a kind of grass used in sacrifice by the Hindus as cerbena was by the Romans.
+
+[^gr1_1_3_p2_n3]: The direction in which the grass hould be placed upon the ground as a seat for the Gods, on occasion of offerings made to them.
+
+[^gr1_1_3_p2_n4]: Parasúráma or Ráma with the Axe. See Canto LXXIV.
+
+And swooned away and pining died. The subjects' woe when thus bereft;
+
+And how the following crowds he left: 
+With Guha talked, and firmly stern
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -761,6 +1254,126 @@ The grief of the subjects; Rama leaving them off; his conversing with tribal chi
 **3.14 (prakṛtīnāṃ visarjanam)**
 
 All three commentators note that after the citizens of Ayodhyā insisted on following Rāma into the forest out of unbearable grief (_prakṛtīnāṃ viṣādam_), Rāma had to slip away by night while they slept on the banks of the Tamasā so that they would return to protect the capital—an act of compassionate dismissal here called _prakṛtīnāṃ visarjanam_ (_vañcanāpūrvaka-visarjanam ayodhyāṃ prati parāvartanam_, **Tilaka** and **Govindarāja**).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विघातं चेति । विवासनं वनं प्रति प्रस्थापनम् । परलोकस्य चाश्रयं परलोकगमनम् । मरणमिति यावत् ।
+
+प्रकृतीनामिति । प्रकृतीनां वञ्चनापूर्वकविसर्जनमयोध्यां प्रति परावर्तनम् । निषादाधिपो गुहः । सूतः सुमन्त्रः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामेति । रामेण परशुरामेण । रामस्य राघवस्य विवादम् । रामेण  
+रामविवादमित्यत्र तृतीयेति योगविभागात्समासः । अतो नैकशेषप्रसक्तिः ।  
+दाशरथेर्गुणान् अयोध्याकाण्डादौ वक्ष्यमाणान् । तथेति समुच्चयार्थः सर्वत्र  
+द्रष्टव्यः । रामस्याभिषेकम् अभिषेकोद्योगम्, कैकेय्या दुष्टभावतां  
+दुष्टहृदयत्वं च
+
+विघातमिति । अभिषेकस्य रामाभिषेकस्य । विघातं कैकेयीदुष्टहृदयत्वकृतं  
+विघ्नं च रामस्य विवासनं च राज्ञो दशरथस्य शोकेन विलापं प्रलापं च राज्ञः  
+परलोकस्य स्वर्गस्याश्रयमाश्रयणं च
+
+प्रकृतीनामिति । प्रकृतीनां प्रजानां विषादं दुःखम् । प्रकृतीनां विसर्जनं  
+वञ्चनेन निर्यापणं च । निषादाधिपसंवादं गुहेन सह सम्भाषणम् ।  
+सूतस्योपावर्तनं पुनरागमनं च
+
+वास्त्विति । वास्तुकर्म शास्त्रोक्तप्रकारेण यथोचितमन्दिरनिर्माणम् ।  
+विवेशं शास्त्रोक्तवास्तुपूजादिपूर्वकं गृहे प्रविश्यावस्थानम् । रामस्य  
+प्रसादनम्, भरतेनेति शेषः । सलिलक्रियां सलिलदानम्
+
+पादुकेति । पादुकाग्र्ययोः पादुकाश्रेष्ठयोः । श्रैष्ठ्यं धृतत्वात् ।  
+अभिषेकं राज्यनियन्तृतया स्थापनम् । नन्दिग्रामे निवासनं निवसनम् ।  
+स्वार्थे ऽण् । पादुकयोः स्थापनं वा
+
+दर्शनमिति । अनसूयया अत्रिपत्न्या सहास्यां सहासनम्, सीताया इति शेषः ।  
+"आस्या त्वासनमासीनम् " इत्यमरः । यद्यप्येतद्विराधवधात्पूर्वमेव, तथापि  
+अत्र सर्वत्र क्रमो न विवक्षितः, रामायणप्रतिपाद्यसङ्क्षेपमात्रे  
+तात्पर्यात् । अङ्गरागस्य चन्दनस्य
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रामेति । अभिषेकम् अभिषेकसामग्रीम्
+
+प्रकृतीनामिति । प्रकृतीनां वञ्चतीनां वञ्चनापूर्वकं विसर्जनं प्रकृतीर्विसर्जयित्वा गमनम्, निषादाधिपसंवादं गुहेन सह सम्भाषणम्, सूतोपावर्तनम्
+
+वास्त्विति । वास्तुकर्म चित्रकूटे गृहनिर्माणम्, निवेशनम् तत्र गृहे ऽवस्थानम्
+
+पादुकेति । पादुकाग्र्याभिषेकम् पादुकाश्रेष्ठयोरभिषेचनम्, नन्दिग्रामनिवासनं नन्दिग्रामे भरतस्य निवसनम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विघातं चेति । अभिषेकस्य रामाभिषेकोद्योगस्य विघातं केकयीकृतविघ्नं  
+रामविवासनं वनप्रेषणं च राज्ञो महाराजदशरथस्य शोकं  
+प्रकटीभूतरामवियोगजनितशोचनं च विलापं तच्छोकजनितहारामेत्याद्युच्चारणं च  
+परलोकस्य अप्रकटायोध्यापुरस्य आश्रयं स्थितिं च
+
+प्रकृतीनामिति । प्रकृतीनां प्रजानां विषादं रामवियोगजनितदुःखं प्रकृतीनां  
+विसर्जनमयोध्यां प्रति परावर्तनं च निषादाधिपसंवादं गुहेन सम्भाषणं च  
+सूतोपावर्तनमयोध्यां प्रति सूतपरावर्तनं च । तथेति समुच्चये
+
+गङ्गायाश्चेति । गङ्गायाः सन्तारं सन्तरणं च भरद्वाजस्य दर्शनं  
+भरद्वाजकर्मकावलोकनं च । एवश्चार्थे । अपीति पाठे सो ऽपि तत्रैव  
+भरद्वाजाभ्यनुज्ञानाद्भरद्वाजाज्ञातः चित्रकूटस्य
+
+दर्शनमवलोकनं च
+
+वास्त्विति । वास्तुकर्म चित्रकूटे पर्णमयगृहरचनां निवेशं तत्र प्रवेशं च  
+भरतागमनं भरतकर्तृकचित्रकूटप्राप्तिं च । तथेति चार्थे । रामस्य प्रसादनं  
+रामकर्मकभरतकर्तृकप्रसादनं च पितुः महाराजाधिराजदशरथस्य सलिलक्रियां  
+सलिलदानं च
+
+पादुकेति । पादुकयोः प्राक्चेतनत्वनित्यत्वाभ्यां सर्वपादुकाश्रेष्ठयोः  
+अभिषेकं राज्यनियन्तृत्वेन स्थापनं च नन्दिग्रामनिवासनं  
+भरतकर्तृकनन्दिग्रामनिवासं च । स्वार्थे णिच् प्रयोजकाविवक्षा वा ।  
+दण्डकारण्यगमनं रामकर्तृकदण्डकारण्यप्रवेशं च विराधस्य वधं च । रामेणेति  
+शेषः । तथाशब्दश्चार्थे
+
+दर्शनमिति । शरभङ्गस्य ऋषेः दर्शनं शरभङ्गऋषिकर्मकावलोकनं सुतीक्ष्णेन  
+ऋषिणाभिसङ्गमं सम्मेलनं च । क्वचित्सुतीक्ष्णेन समागममिति पाठः । अर्थे तु  
+न विशेषः । अनसूयासहास्यामनसूयया अत्रिपत्न्या सहास्यां सीतायाः  
+सहस्थितिमङ्गरागस्य चन्दनस्य अर्पणमनसूयाकर्तृकसीतोद्देश्यकसमर्पणं च ।  
+समास्यामिति भट्टसम्मतपाठे तु अनसूयया सह सम्यगासनमित्यर्थः । अत्र क्रमो न  
+विवक्षितः । अत एव विराधवधात्पूर्ववृत्तमनसूयावृत्तमुत्तरत्रोक्तम् ।  
+ऽआस्या त्वासनमासीनेऽ इत्यमरः
+
+दर्शनमिति । अगस्त्यस्य कुम्भोद्भवमुनेः दर्शनमवलोकनं च । अपिना  
+तत्पूजनादिकं च । धनुषः अगस्त्यसमर्पितवैष्णवचापस्य ग्रहणं  
+रामकर्तृकस्वीकारं च । शूर्पणख्याः शूर्पणखायाः संवादं बहुविधकथनं च ।  
+विरूपकरणं शूर्पणखायाः कर्णनासिकाच्छेदनं च । अत्र नखमुखेति निषेधे ऽपि  
+ङीष् आर्षः । तथाशब्दौ चार्थकौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+व्याघातं चाभिषेकस्य रामस्य च विवासनम् ।
+
+व्याघातो विघ्नः
+
+प्रकृतीनां विषादं च प्रकृतीनां विसर्जनम् ।
+
+प्रकृतीनां विसर्जनम् । विवासकाले स्वानुयायिपौराणां प्रतिनिवर्तनम्
+
+गङ्गायाश्चापि सन्तारं भरद्वाजस्य दर्शनम् ।
+
+भरद्वाजाभ्यनुज्ञानाच्चित्रकूटस्य दर्शनम् ॥ १५ ॥
+
+वास्तुकर्म निवेशं च भरतागमनं तथा ।
+
+प्रसादनं च रामस्य पितुश्च सलिलक्रियाम् ॥ १६ ॥
+
+वास्तुकर्म--चित्रकूटे पर्णशालानिर्माणम् । तत्पूर्वकस्तत्र निवेशः । तथा प्रसादनं च रामस्येति । भरतेनेति शेषः ॥ १।३।१४,१५,१६ ॥
+
+पादुकयोरग्र्यसिद्धिकःस्ववत्पूज्यतासिद्धिकःअभिषेकः--स्वपादक्रमणरूपिणी अभिषेकभावना । तथानन्दिग्रामे निवासनमिति । भरतस्येति शेषः । स्वार्थे णिः । तथा ऽग्रे ऽपि
+
+अनसूयासमस्यांअनसूयया अत्रिपत्न्या समस्यासङ्गमः । सीताया विशिष्येति शेषः । ऽपरिचर्यापरिसर्यामृगयाटाट्यानामुपसंख्यानम्ऽ इत्यादिशब्दादस्यतेः ऽस्त्रियाम्ऽ इति यक्प्रत्ययनिपातः
+
+अगस्त्यवचनमायुधदानादिविषयम्
+
+खरत्रिशिरसोरिति दूषणादेरप्युपलक्षकः । उत्थानंसीतापहारार्थोद्योगः
 </details>
 </details>
 
@@ -852,6 +1465,194 @@ The conclusion of Yuddhakāṇḍa and the composition of Uttarakāṇḍa: the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the swimming of the Gaṅgā and Rāma sinter view with Bharadvāja; and his arrival at Citrakūṭa in consonance with Bharadvāja’s injunction.
+
+And Rāma’s building a mansion there and sojourn; and Bharata’s arrival, and his propitiation of Rāma; and Rāma’s offering oblations to the manes of his father.
+
+And the installation of the sandals; and Bharata’s dwelling at Nandigrāma: and Rāma’s removal to Daṇḍaka and killing of Virādha.
+
+And Rāma’s interview with Śarabhaṅga and meeting with Sutīkṣna; and Sītā’s companionship with Anasūyā, and the latter’s painting the former.
+
+And Rāma’s interview with Agastya, and his obtaining the bow from him; and the dialogue of Śūrpaṇakhā and her disfigurement.
+
+And the slaughter of Khara and Triśiras; and the exertions of Rāvaṇa; the killing of Mārīca, and the carrying away of Vaidehī.
+
+Rāghava’s lamentations, and the death of the king of vultures; Rāma’s encounter with Kabandha, and his view of Pampā.
+
+Rāma’s interview with Śabarī, and his subsistence there on fruits and roots; Rāma’s lamentations at Pampā, and meeting with Hanumān.
+
+The former’s sojourn to the Rṣyamūka, and meeting with Sugrīva; Rāma’s raising the confidence of Sugrīva and his friendship with the latter; and the encounter between Vālī and Sugrīva.
+
+The destruction of Vālī, and the installation of Sugrīva and Tārā’s lamentations; the understanding between Rāma and Sugrīva as to the time for commencing the march. Rāma’s stay at the wet night; and the ire of Rāma the lion of Raghu’s race; the levying of forces; and the despatch of envoys in deferent directions; and the assignment by Sugrīva of different quarters to the monkeys.
+
+The making over of his ring by Rāma to Hanumān; Ṛkṣa’s discovery of the cave. The abstemious abode of the monkeys on the shore of the ocean; Hanumān’s interview with Sampāti.
+
+Hanumān’s ascension of the mountain, and his bounding over the main; and his sight of the Maināka at the injunction of Ocean; the roaring of Rākṣasis; Hanumān’s meeting with the Rākṣasa Chāyāgrāha. Hanumān’s destruction of Siṃhikāyā; and Hanumān's sight of Laṅkā.
+
+His entrance by night into Laṅkā; his ascertaining of conduct in times of helplessness; his journey to the Āpāna ground; and his sight of his car Puṣpaka; his walk to the Aśoka forest, and sight there of Sītā.
+
+His presentation of the ring to Sītā and converse with her; and the roaring of the Rākṣasis; and the dreaming of the dream by Trijaṭā.
+
+Sītā’s handing a gem to Hanumān; and the breaking down of trees; and the fight of the Rākaṣasis, and the slaughter of the salves.
+
+The wind-god’s son being taken captive; and his terrible roars while burning down Laṅkā; and his bounding back over the ocean; and the forcible possession of honey.
+
+Hanumān's consoling Rāghava, and handing him the gem; Rāma’s interview with ocean; and Nala’s constructing the bridge.
+
+The army’s crossing of the ocean; and the nightly siege of Laṅkā; and Rāma, interview with Bibhishana; the communication as to the means of destruction.
+
+And the killing of Kumbhakarṇa and Meghanāda; and the destruction of Rāvaṇa, and the recovery of Sītā in the enemy’s city.
+
+And the coronation of Vibhīṣaṇa, and the sight of Puṣpaka; Rāma’s return towards Ayodhyā, and meeting with Bharadvāja.
+
+Despatch of Hanumān; and Rāma’s meeting with Bharata; and the installation of Rāma; and the dismissal of all the forces.
+
+Rāma’s pleasing his subjects and renunciation of Sītā,—alleles besides concerning Rāma on earth, that has not yet taken place,—have been dealt with by the worshipful sage in the following poem.
+</details>
+
+<details><summary>Griffith</summary>
+
+Ordered his driver to return. How Gangá's farther shore he gained;
+
+By Bharadvája entertained, 
+By whose advice be journeyed still
+
+And came to Chitrakúta's hill. How there he dwelt and built a cot;
+
+How Bharat journeyed to the spot; 
+His earnest supplication made;
+
+Drink-offerings to their father paid; 
+The sandals given by Ráma's hand,
+
+As emblems of his right to stand: 
+How from his presence Bharat went
+
+And years in Nandigráma spent. How Ráma entered Dandak wood
+
+And in Sutíkhna's presence stood. The favour Anasúyá showed,
+
+The wondrous balsam she bestowed. How Sárabhangá's dwelling place
+
+They sought; saw Indra face to face; 
+The meeting with Agastya gained;
+
+The heavenly bow from him obtained. How Ráma with Virádha met;
+
+Their home in Panchavata set. How S'úrpanakhá underwent
+
+The mockery and disfigurement. Of Trígirá's and Khara's fall,
+
+Of Rávan roused at vengeance call, 
+Máricha doomed, without escape;
+
+The fair Videhan lady's rape. How Ráma wept and raved in vain,
+
+And how the Vulture-king was slain. How Ráma fierce Kabandha slew;
+
+Then to the side of Pampá drew. Met Hanumán, and her whose vows
+
+Were kept beneath the greenwood boughs. How Raghu's son the lofty-souled,
+
+On Pampá's bank wept uncontrolled, 
+Then journeyed, Rishyamúk to reach,
+
+And of Sugríva then had speech. The friendship made, which both had sought:
+
+How Báli and Sugríva fought. How Báli in the strife was slain,
+
+And how Sugríva came to reign. The treaty, Tára's wild lament;
+
+The rainy nights in watching spent. The wrath of Raghu's lion son;
+
+The gathering of the hosts in one. The sending of the spies about,
+
+And all the regions pointed out. The ring by Ráma's hand bestowed;
+
+The cave wherein the bear abode. The fast proposed, their lives to end;
+
+Sampati gained to be their friend. [^gr1_1_3_p3_n1]
+
+[^gr1_1_3_p3_n1]: Sitá. Videha was the country of which Mithilá was the capital.
+
+The scaling of the hill, the leap 
+Of Hanumán across the deep.
+
+Ocean's command that bade them seek 
+Maináka of the lofty peak.
+
+The death of Sinhiká, the sight 
+Of Lanká with her palace bright
+
+How Hanuman stole in at eve; 
+His plan the giants to deceive.
+
+How through the square he made his way 
+To chambers where the women lay,
+
+Within the As'oka garden came 
+And there found Ráma's captive dame,
+
+His colloquy with her he sought, 
+And giving of the ring he brought.
+
+How Sítá gave a gem o'erjoyed; 
+How Hanumán the grove destroyed,
+
+How giantesses trembling fled, 
+And servant fiends were smitten dead.
+
+How Hanumán was seized; their ire 
+When Lanká blazed with hostile fire.
+
+His leap across the sea once more; 
+The eating of the honey store,
+
+How Ráma he consoled, and how 
+He showed the gem from Sítá's brow,
+
+With Ocean, Ráma's interview; 
+The bridge that Nala o'er it threw.
+
+The crossing, and the sitting down 
+At night round Lanká's royal town.
+
+The treaty with Vibhíshan made: 
+The plan for Rávan's slaughter laid.
+
+How Kumbhakarna in his pride 
+And Meghanáda fought and died.
+
+How Rávan in the fight was slain, 
+And captive Sítá brought again.
+
+Vibhíshan set upon the throne; 
+The flying chariot Pushpak shown.
+
+How Brahmá and the Gods appeared, 
+And Sítá's doubted honour cleared.
+
+How In the flying car they rode 
+To Bháradvája's cabin abode,
+
+The Wind-God's son sent on afar; 
+How Bharat met the flying car.
+
+How Ráma then was king ordained; 
+The legions their discharge obtained.
+
+How Ráma cast his queen away; 
+How grew the people's love each day.
+
+Thus did the saint Válmíki tell 
+Whate'er in Ráma's life befell,
+
+And in the closing verse all 
+That yet to come will once befall
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1514,6 +2315,138 @@ _____________
 **3.38–39 (vaidehyāś ca visarjanam & uttare kāvye)**
 
 Unlike the shorter summary in Sarga 1 (which concluded at Rāma’s golden reign in _Yuddhakāṇḍa_), the great _Anukramaṇikā_ of Sarga 3 explicitly includes the events of the _Uttarakāṇḍa_—both here in v. 38ef (_vaidehyāś ca visarjanam_, the banishment of Vaidehī) and in v. 39 (_tac cakārottare kāvye_). Note critically that both lines are present in the **Baroda Critical Edition** as well (CE 1.3.28cd–29)! **Govindarāja**, **Tilaka**, and **Śiromaṇi** all explain that the six principal _kāṇḍas_ narrate the past and present deeds up to the coronation, while the _Uttara-kāvya_ (_Uttarakāṇḍa_) narrates the future episodes (_anāgatam = bhaviṣyatkālikam_, such as the revival of the Brāhmaṇa’s child and the _Aśvamedha_ sacrifice), with the pronoun _yat kiṃcit_ indicating that the _Uttarakāṇḍa_ forms a briefer epilogue compared to the vast body of the preceding six books.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यानं गमनम् ।
+
+अभिज्ञानं रामदत्ताङ्गुलीयकम् ।
+
+ग्रहणमिति । लङ्काया दाहेन तंत्रत्यानामाक्रन्दनम् । लङ्कादाहे हनूमद्गर्जनमित्यर्थो वा । ऽअभिमर्दनम्ऽ इति पाठे लङ्काया दाहेनाभितो मर्दनमित्यर्थः । प्रतिप्लुवनं पुनः सागरोत्तरणम् ।
+
+मणिनिर्यातनं सीतया दत्तस्य स्वशिरोरत्नस्य राघवे दानम् । नलसेतोर्नर्लनिर्मितसेतोः ।
+
+प्रतारम् । सेनाया इति शेषः ।
+
+निबर्हणं मारणम् । अरे रावणस्य ।
+
+अयोध्यायाश्च गमनं तदुद्देश्यकं गमनम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अगस्त्येति । शूर्पणख्या इति ङीबत्रार्षः
+
+ऋश्येति । ऋश्यमूकस्येति कर्मणि षष्ठी । प्रत्ययोत्पादनं सालभेदनादिभिः  
+सुग्रीवस्य विश्वासजननम् । वालिसुग्रीवविग्रहं वालिसुग्रीवयुद्धं  
+वालिसुग्रीवयोर्वैरानुकथनं वा
+
+वालीति । वालिप्रमथनं वालिवधम् । सुग्रीवप्रतिपादनं सुग्रीवाय  
+राज्यप्रदानमित्यर्थः । ताराविलापं ताराप्रलापम् । समयं शरदि  
+सीतान्वेष्टव्येति रामसुग्रीवयोः सङ्केतम् । "समयः  
+कालसिद्धान्तप्रतिज्ञाशपथेषु च । सङ्केताचारयोश्च" इति रत्नमाला ।  
+ताराविलापसमयमिति पाठे "सर्वो द्वन्द्वो विभाषयैकवद्भवति" इत्येकवद्भावः ।  
+वर्षरात्रनिवासनं वर्षं वृष्टिस्तद्युक्ता रात्रयो वर्षरात्राः ।  
+"रात्राह्नाहाः पुंसि" इति पुल्ँलिङ्गत्वम्, तेषु निवासनं निवसनम् ।  
+स्वार्थे ऽण् । वर्षदिनेष्वित्यर्थः । रात्रिशब्दस्य दिवसपरत्वं  
+त्रिरात्रादौ दृष्टम्
+
+कोपमिति । राघवसिंहस्य राघवाणां श्रेष्ठस्य । कोपं सुग्रीवविषयक्रोधम्,  
+बलानां सेनानामुपसङ्ग्रहं सम्मेलनम् । दिशः प्रति वानराणां प्रस्थापनम् ।  
+पृथिव्याश्च निवेदनम् पृथिव्याः द्वीपसमुद्रादिसन्निवेशकथनम्
+
+अङ्गुलीयकेति । अङ्गुलीयकदानम्, हनुमत इति शेषः । ऋक्षस्य बिलं  
+स्वयम्प्रभाबिलम्, तस्य तथा सञ्ज्ञा । प्रायोपवेशनं प्रायाय मरणाय उपवेशनं  
+शयनम् । सम्पातेर्जटाय्वग्रजस्य
+
+पर्वतेति । पर्वतारोहणं समुद्रलङ्घनाय महेन्द्रपर्वतारोहणम् ।  
+समुद्रवचनाच्चेति चकारेण देवानुज्ञा समुच्चीयते । मैनाकस्य हिमवत्पुत्रस्य  
+गिरेः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अगस्त्यसकाशाद्धनुषो ग्रहणम्
+
+ऋश्यमूकस्येति । वालिसुग्रीवविग्रहं तयोर्युद्धम्
+
+वालिप्रमथनमिति । सुग्रीवप्रतिपादनम् सुग्रीवस्य राज्यसंस्थापनम् । ऽताराविलापं समयम्ऽ इति पाठे शरदि दण्डयात्रा कर्तव्येति रामसुग्रीवयोः सङ्केतः
+
+कोपमिति । उपसङ्ग्रहम् वानरमेलनम्, पृथिव्यश्च निवेदनं सुग्रीवेण वानरान् प्रति पृथिवीसंस्थानकथनम्
+
+अङ्गुलीयकदानमिति । प्रायेण अनशनेन वानराणामुपवेशनम्, समुद्रसमीपे वासः
+
+सिंहिकाया इति । लङ्कामलयदर्शनम् लङ्काद्वीपस्थमलयगिरिदर्शनमित्यर्थः । एकस्य विचिन्तनम् एकस्यासहायस्य विचिन्तनम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वालीति । वालिप्रमथनं वालिकर्मकवधं च सुग्रीवप्रतिपादनं सुग्रीवस्य  
+प्रतिपादनं रामकर्तृकराज्यस्थापनं च ताराविलापं  
+वालिवधहेतुकशोकजनितताराकर्तृकप्रलापं च समयं वर्षर्त्वपाये सीतान्वेषणीयेति  
+रामसुग्रीवकृतसङ्केतं वर्षरात्रनिवासनं वर्षो वृष्टियुक्तः कालः ।  
+चातुर्मास्यमित्यर्थः । तस्य रात्रयः तेषु निवासनं निवासं च । एवश्चार्थे ।  
+सचावृत्त्या चहीनेष्वप्यन्वेति । वर्षरात्रेत्यत्राजिति  
+योगविभागादच्प्रत्ययः । रात्राह्नेति पुंस्त्वम् । ताराविलापसमयमिति  
+समस्तपाठे समाहारद्वन्द्वेनैकवद्भावो बोध्यः
+
+कोपमिति । राघवसिंहस्य राघवश्रेष्ठरामस्य कोपं  
+सुग्रीवानवधानतानिवर्तकक्रोधाभासं बलानां सैन्यानामुपसङ्ग्रहं  
+सुग्रीवकर्तृकसम्मेलनं च । दिशः प्रस्थापनं सर्वदिक्कर्मकवानरप्रेषणं च ।  
+पृथिव्या द्वीपसमुद्रादिरूपायाः निवेदनं अवयवांशः सुग्रीववर्णनं च ।  
+एवश्चार्थे
+
+अङ्गुलीयकेति । अङ्गुलीयकदानं  
+हनुमत्सम्प्रदानकरामकर्तृकसीताप्रतीतिसम्पादकाङ्गुलीयकदानं च । ऋक्षस्य  
+बिलदर्शनं ऋक्षस्य बिलं स्वयंप्रभाबिलं तस्य दर्शनं च । प्रायोपवेशनं  
+प्रायाय प्राणत्यागाय उपवेशनमनशनतया स्थितिं च । सम्पातेः जटायुषो  
+ज्येष्ठभ्रातुः दर्शनं च । अपिना तेन सह सम्भाषणम् । एवेति पाठे सोप्यर्थको  
+बोध्यः
+
+पर्वतेति । पर्वतारोहणं च । एवेन हनुमत्कृतदेवप्रार्थनां सागरस्य लङ्घनं च  
+। समुद्रवचनादेव उत्थितस्य मैनाकस्य दर्शनं च । चकारेण हनुमन्मैनाकसंवादम्  
+। उत्थितस्येति शेषः । क्वचित्सागरस्यापीति पाठः
+
+राक्षसीतर्जनमिति । राक्षस्योः  
+राक्षसीरूपधारिरक्षःकुलोत्पन्नसुरसालङ्किन्योः तर्जनं हनुमत्कर्मकभर्त्सनं  
+च । छायाग्राहस्य सिंहिकायाः दर्शनं निधनं च । लङ्कामलयदर्शनं लङ्कामलयस्य  
+लङ्काधिकरणीभूतपर्वतैकदेशस्य दर्शनं च । एवश्चार्थे
+
+रात्राविति । रात्रौ लङ्काप्रवेशं च । एकस्य वानरप्रधानीभूतहनुमतः  
+विचिन्तनमापानभूमिगमनं राक्षसकर्तृकमद्यपानस्थलकर्मकहनुमत्कर्तृकप्राप्तिं  
+च । अवरोधस्यान्तःपुरस्य दर्शनं च । एकस्यापीति पाठे अपिश्चार्थे
+
+दर्शनमिति । रावणस्य दर्शनं च पुष्पकस्य दर्शनं च अशोकवनिकायानं  
+हनुमत्कर्तृकाशोकवनिकाप्राप्तिं च सीतायाः दर्शनं च । अपी चार्थौ ।  
+क्वचित्सीतायाश्च प्रदर्शनमिति पाठः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अभिज्ञानप्रदानं च सीतायाश्चापि भाषणम् ।
+
+राक्षसीतर्जनं चैव त्रिजटास्वप्नदर्शनम् ॥ ३१ ॥
+
+अभिज्ञायते ऽनेनेत्यभिज्ञानंअङ्गुळीयकम् ॥ १।३।३०,३१ ॥
+
+मणिप्रदानमिति । रामं प्रतीति शेषः
+
+लङ्कादाहश्च अभितर्जनञ्च तथा । तत्र राक्षसानामिति शेषः । प्रतिप्लवनंपुनः सागरतरणम् । मधूनांक्षौद्राणाम्
+
+निर्यातनंदानम् । नलबद्धोः यस्सेतुः स नलसेतुः
+
+प्रतारं--भावे घञ् । विभीषणसंसर्गः सेतुबन्धनात्पूर्वम्
+
+विभीषणाभिषेकं च पुष्पकस्य च दर्शनम् ।
+
+अरेः पुरे सीतावाप्तिं विभीषणाभिषेकं चेत्यन्वयः
+
+रामाभिषेकाभ्युदयं सर्वसैन्यविसर्जनम् ।
+
+स्वराष्ट्ररञ्जनं चैव वैदेह्याश्च विसर्जनम् ॥ ३८ ॥
+
+अभ्युदयः--उत्सवः ॥ १।३।३७,३८ ॥
 </details>
 </details>
 

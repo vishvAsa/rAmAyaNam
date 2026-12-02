@@ -53,6 +53,11 @@ _________________
 
 Beholding Rāghava downcast in face and dejected (_avāṅmukham atho dīnam_), like the moon eclipsed (_somam ivāplutam_), Lakṣmaṇa, cheerful in spirit (_hṛṣṭaḥ_), spoke sweet words to him (_vākyaṃ ... madhuram abravīt_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आप्लुतं राहुग्रस्तं । हृष्ट इति । सुमन्त्रवाक्यतः पूर्वमेव रामेण स्वपरित्यागस्यावगतत्वाद -विषाद इत्यर्थः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -84,6 +89,17 @@ Beholding Rāghava downcast in face and dejected (_avāṅmukham atho dīnam_), 
 
 “You ought not to feel anguish on my account, O mighty-armed one (_na saṃtāpaṃ mahābāho mad-arthaṃ kartum arhasi_); for bound by primordial decree (_pūrva-nirmāṇa-baddhā hi_) is such a course of Time (_kālasya gatir īdṛśī_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मेऽर्थोऽतिवर्ततेऽतिक्रामति, अतः पुरा पूर्वमेव शीघ्रं रामं दर्शय ।  
+तदेवाह-पूर्वेति । पूर्वनिर्माणेन प्राग्भवीयकर्मणा बद्धा कल्पितेदृशी ऽसंयोगा विप्रयोगान्ता मरणान्तं च जीवितम्ऽ इत्युपदिष्टन्यायवतीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदेव दर्शयति – पूर्वेत्यादि । पूर्वनिर्माणेन प्राग्भावीयकर्मणा बद्धा कल्पिता प्रथा । ईदृशीति । संयोगा विप्रयोगान्ता मरणान्तं च जीवितम् इत्युपदिष्टन्यायवतीत्यर्थः ॥ २-४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -114,6 +130,11 @@ Beholding Rāghava downcast in face and dejected (_avāṅmukham atho dīnam_), 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Slay me fearlessly, O gentle one (_jahi māṃ saumya visrabdham_), and uphold your vow (_pratijñāṃ paripālaya_); men who fail in their vows, O Kākutstha (_hīna-pratijñāḥ kākutstha_), go to hell (_prayānti narakaṃ narāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं कार्यं वक्तव्यं कोऽर्थः किं प्रयोजनम् । किं करोमि । वर्तमानसामीप्ये लट् । किं करिष्ये । कस्त एवं संकटकालस्तत्राह—व्यग्रो हीति ।
 </details>
 </details>
 
@@ -183,6 +204,16 @@ Beholding Rāghava downcast in face and dejected (_avāṅmukham atho dīnam_), 
 
 **6:** and in their midst (_teṣāṃ madhye_) that Rāghava then recounted what had occurred (_abravīc ca tadā vṛttam_)—both the arrival of Durvāsas (_durvāso-’bhigamaṃ caiva_) and the vow made to the ascetic (_pratijñāṃ tāpasasya ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रामाय प्रतिवेदय । यदि न प्रतिवेदयेस्तर्हि विषयादिकं शपे इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रचलितेन्द्रियः त्यक्तावाङ्मुखमौनतया प्रवृत्तवागादीन्द्रियः ॥ ५-१० ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -222,6 +253,11 @@ While the ministers sit stunned in silence, Vasiṣṭha reveals that he had lon
 
 Hearing that, all the ministers together with the preceptors sat silently (_mantriṇaḥ sarve sopādhyāyāḥ samāsata_); then Vasiṣṭha, great in splendor (_vasiṣṭhas tu mahātejāḥ_), spoke these words:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समासतः तूष्णीं स्थिताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -252,6 +288,11 @@ Hearing that, all the ministers together with the preceptors sat silently (_mant
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Foreseen by me, O mighty-armed one (_dṛṣṭam etan mahābāho_), was this hair-raising end of yours (_kṣayaṃ te romaharṣaṇam_), and your separation from Lakṣmaṇa (_lakṣmaṇena viyogaś ca_), O greatly renowned Rāma (_mahāyaśaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दृष्टमेतत्क्षयं क्षय एष दृष्टः । मया तपोबलेनेति शेषः । मां द्रष्टुमागतेन त्वत्पित्रा पृष्टस्य मदाश्रमस्थदुर्वाससो मुखाच्चेति ।
 </details>
 </details>
 
@@ -346,6 +387,11 @@ Hearing that, all the ministers together with the preceptors sat silently (_mant
 
 “Therefore, O tiger among men (_puruṣa-śārdūla_), for the protection of the three worlds (_trailokyasyābhipālanāt_), even without Lakṣmaṇa (_lakṣmaṇena vinā cādya_), make the universe whole and secure today (_jagat svasthaṃ kuruṣva ha_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभिपालनात् । हेतौ पञ्चमी । अभिपालनार्थमित्यर्थः ॥ ११-१३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -419,6 +465,12 @@ _________________
 
 “I relinquish you, O Saumitri (_visarjaye tvāṃ saumitre_)—let there be no subversion of dharma (_mā bhūd dharma-viparyayaḥ_)! Abandonment or death are ordained (_tyāgo vadho vā vihitaḥ_) as equal indeed for the virtuous (_sādhūnāṃ tūbhayaṃ samam_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वर्षसहस्रस्य । अनशननियमपरिगृहीतवर्षसहस्रस्येत्यर्थः । यथासिद्धं यथोपपन्नम् ।  
+इष्टस्य त्यागो वा वधो वा तदुभयं साधूनां सममेवेति त्वां विसर्जये । वधप्रतिज्ञापालनायेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -450,6 +502,17 @@ _________________
 
 Upon those words spoken by Rāma (_rāmeṇa bhāṣite vākye_), his faculties overwhelmed with tears (_bāṣpa-vyākulitendriyaḥ_), Lakṣmaṇa departed swiftly (_lakṣmaṇas tvaritaṃ prāyāt_) and did not enter his own house (_svagṛhaṃ na viveśa ha_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राघवः प्रीतमानसः । मुनिकोपः परिहृत इति प्राप्तसंतोषः ।  
+रामेण भाषित इत्युक्तरीत्येति शेषः । बाष्पव्याकुलितेन्द्रियो रामवियोगासहिष्णुतया, न तु स्वशरीरहानिभयेनेति भावः । तदेवाह-स्वगृहं न विवेश हेति । प्रायात् । सरयूतीरमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामेण भाषित इत्युक्तरीत्येति शेषः ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -480,6 +543,11 @@ Upon those words spoken by Rāma (_rāmeṇa bhāṣite vākye_), his faculties 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Going to the bank of the Sarayū (_gatvā sarayū-tīram_), sipping water in purification and joining his palms (_upaspṛśya kṛtāñjaliḥ_), he restrained all the channels of his senses (_nigṛhya sarva-srotāṃsi_) and released no breath (_niḥśvāsaṃ na mumoca ha_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वस्रोतांसि सर्वेन्द्रियाणि ॥ १५ ॥
 </details>
 </details>
 
@@ -515,6 +583,11 @@ _________________
 
 As he sat breathless and absorbed in yoga (_aniḥśvasantaṃ yuktaṃ tam_), the gods headed by Śakra with the hosts of apsarases (_saśakrāḥ sāpsaro-gaṇāḥ_) and all the throngs of seers (_devāḥ sarṣi-gaṇāḥ sarve_) showered him with flowers (_puṣpair abhyakiraṃs tadā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+युक्तं योगयुक्तं अभ्यकिरन् ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -545,6 +618,29 @@ As he sat breathless and absorbed in yoga (_aniḥśvasantaṃ yuktaṃ tam_), t
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Taking up the mighty Lakṣmaṇa in his very body (_saśarīraṃ mahābalam pragṛhya lakṣmaṇam_), invisible to all mortals (_adṛśyaṃ sarva-manujaiḥ_), Śakra entered the third heaven (_śakras tridivaṃ saṃviveśa ha_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्यात्मानं जानात्येव, तद्गतोऽहं यतो यस्माल्लोकादिहागतस्तमेव गमिष्यामि ।  
+१८ ॥ हे संहाररूप काल, त्वं मे हृद्गत एव प्राप्तोऽसि । अतस्तत्र गमने विचारणा नास्ति । ऽहृद्गतो ह्यस्ति संप्राप्तःऽ इति पाठे यो भावो मम हृद्गतः शुद्धब्रह्मात्मकः प्राप्तव्यत्वेन स मे प्राप्त एवास्ति, तत्र मे न विचारणा । ननु तर्हि तदेव प्राप्यतां किमनेनोपेन्द्रादिलोकगमनेन तत्राह—मया हीति । वशवर्तिनां मद्ध्येयानां सर्वकृत्येषु स्थातव्यम्, अतो यथा पितामह आह तथा करिष्यामीति शेषः । ऽवशवर्तिनाऽ इति तृतीयान्तपाठे देवानां सर्वकृत्येषु पितामहस्य वशवर्तिना स्थातव्यमित्यर्थः । प्रजारक्षणोद्देश्यकतपःकालिकमद्वरप्रदानादिति भावः ।  
+१९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे चतुरधिकशततमः सर्गः ।  
+एवं द्वन्द्वकथासमये कालात्मकभगवत्प्रेरणया दुर्वासस आगमनम्—तथेति ।  
+८ ॥ एकस्य मरणं मेऽस्तु । द्वन्द्वमध्ये पुरुषान्तरसंदर्शकत्वे यथा प्रतिज्ञं मम वधस्य प्राप्तत्वादिति भावः ।  
+ततोऽनन्तरं  
+कालवाक्यानि मन्त्रश्रोतुरात्रयोरुष्टश्च वधविषयकाणि ।  
+१७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे पञ्चोत्तरशततमः सर्गः ।  
+अथ लक्ष्मणविसर्जनम्-अवाङ्मुखमिति । आप्लुतं राहुग्रस्तम् । हृष्टः । सुमन्त्रवाक्यतः पूर्वमेव रामकर्तव्यस्वपरित्यागस्यावगतत्वाद्द्विषादरहित इत्यर्थः ।  
+४ ॥ प्रचलितैन्द्रियस्त्यक्तावाङ्मुखमौनतया प्रवृत्तवाग्व्यापारः ।  
+८ ॥ त्यजेत्यादिना प्रतिज्ञापालनं धर्मः क्षत्रियस्य विशेषत इति सूचितम् ।  
+१० ॥ अभिपालनादभिरक्षणसिद्धिहेतोः । लक्ष्मणेन विना चाद्य । लक्ष्मणत्यागपूर्वकम्प्रत्यावस्थानेनेत्यर्थः ।
+
+कालवाक्यानि बुद्ध्या निश्चित्य सभ्रातृभृत्यवर्गस्योपसंहारः कालप्राप्त उचित एवेति निश्चित्य । तन्मम भ्रातृभृत्यादि सर्वं नास्तीति च निश्चित्य तूष्णीमासीत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अदृश्यं यथा तथा ॥ १७ ॥
 </details>
 </details>
 
@@ -587,6 +683,16 @@ Taking up the mighty Lakṣmaṇa in his very body (_saśarīraṃ mahābalam pr
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, beholding that fourth portion of Viṣṇu arrived (_viṣṇoś catur-bhāgam āgatam_), all the foremost gods together with the great seers (_surasattamāḥ ... samaharṣayaḥ_), filled with delight (_pramuditāḥ_), worshiped him (_apūjayan_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्य उत्तरकाण्डे षडुत्तरशततमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चतुर्थो भागश्चतुर्भागः । शेषसुपर्णविष्वक्सेनविष्णुरूपेण चतुर्विभागो विष्णुस्तत्र शेषरूपश्चतुर्थांशो लक्ष्मणः । सुपर्णभूतो भरतः । विष्वक्सेनरूपः शत्रुघ्न इति रहस्यार्थः । अतएव पुराणान्तरेषु शेषावतारो लक्ष्मण इति प्रसिद्धिः । अनन्तगरुडविष्वक्सेन विष्णुरूपेणात्मानं चतुर्धा व्यूह्य वर्तते सर्वेश्वर इति ज्ञेयम् ॥ १८ ॥
 </details>
 </details>
 

@@ -41,6 +41,17 @@ When Vasiṣṭha refuses to part with the wish-granting cow, Viśvāmitra seize
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+When the ascetic Vasiṣṭha would not part with the cow of plenty then Viśvāmitra, O Rāma, forced Śabala away.
+</details>
+
+<details><summary>Griffith</summary>
+
+As Saint Vas'ishtha answered so, 
+Nor let the cow of plenty go,
+</details>
+
 <details><summary>मूलम्</summary>
 
 कामधेनुं वसिष्ठोऽपि यदा न त्यजते मुनिः ।  
@@ -86,6 +97,22 @@ When the sage Vasiṣṭha would by no means give up the wish-granting cow (_kā
 
 **Rāma Varmā (_Tilaka_)** notes that after conciliation and lavish barter failed in Sarga 53, Viśvāmitra now resorts to coercive force (_atha daṇḍopāyapravṛttim āha_), dragging Śabalā away violently (_anvakarṣata balād iti śeṣaḥ_, **Tilaka**; _haṭhād anayat_, **Śiromaṇi**) when Vasiṣṭha refuses to surrender her (_na tyajate nātyajat_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कामधेनुमिति । न त्यजते नात्यजत् । अन्वकर्षत बलात्कारेण नीतवान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कामधेनुमिति । हे राम मुनिः वशिष्ठः यदा कामधेनुं न त्यजते नात्यजत् तदापि  
+विश्वामित्रः अस्य वशिष्ठस्य शबलामन्वकर्षत हठादनयत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं सामदानाभ्यां शबलाया अप्राप्तौ दण्डोपाये प्रवृत्तिर्विश्वामित्रस्य--कामधेनुमित्यादि । यदा न त्यजतेतङार्षः, न त्यजति स्म, तदा अन्वकर्षत । बलात्कारेणेति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -95,6 +122,17 @@ When the sage Vasiṣṭha would by no means give up the wish-granting cow (_kā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O Rāma, carried away by that high-souled king, Śabala, stricken with grief and afflicted with sorrow, bethought herself, weeping.
+</details>
+
+<details><summary>Griffith</summary>
+
+The monarch, as a last resource, 
+Began to drag her off by force.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -140,6 +178,13 @@ from the sage. [1-54-2]
 
 Being led away (_nīyamānā_) by the high-souled king, O Rāma, Śabalā, afflicted with grief (_duḥkhitā_), wept and reflected in her mind, wasted by sorrow (_śokakarśitā_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नीयमानेति । हे राम महात्मना राज्ञा विश्वामित्रेण नीयमाना बलादाकृष्यमाणा  
+अत एव दुःखिता अत एव रुदन्ती शोककर्षिता शोकव्याकुलचित्ता शबला तु  
+चिन्तयामास
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -149,6 +194,26 @@ Being led away (_nīyamānā_) by the high-souled king, O Rāma, Śabalā, affli
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Have I been forsaken by the high-souled Vasiṣṭha that the royal retainers carry me off thus aggrieved?
+</details>
+
+<details><summary>Griffith</summary>
+
+While the king's servants tore away 
+Their moaning, miserable prey,
+
+Sad, sick at heart, and sore distressed, 
+She pondered thus within her breast:
+
+'Why am I thus forsaken? why 
+Betrayed by him of soul most high.
+
+Vas'ishtha, ravished by the hands 
+Of soldiers of the monarch's bands?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -205,6 +270,41 @@ what? [1-54-3]
 
 **Tilaka** derives _rājabhṛtaiḥ_ (“by the king’s hirelings”) with suffix _-ki_ and parses _hriyeya_ as a passive optative (_karmaṇi liṅ_), whereas **Govindarāja** reads _rājabhaṭaiḥ ... hriyeyam_ (first-person passive imperfect in distress, _karmaṇi saṃbhrame laṅ_) and explains the loss of _-m_ in _bhṛśaduḥkhitā_ by grammatical convention (_vṛttiviṣaye makāralopaḥ_). In v. 4, **Tilaka** reads _dṛṣṭvā_ (“knowing me innocent”), while **Śiromaṇi** and **Govindarāja** read _bhaktām iṣṭām_.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राजभृत्यै राजसेवकैः । ऽभटैःऽ इति क्वचित्पाठः । ह्रियेय । कर्मणि लिङ् । भृशदुःखिता भृशेनातिशयेन दुःखिता । अस्मीति शेषः । भृशशब्दो बहुपर्यायो वा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ह्रियेयम्, कर्मणि सम्प्रश्ने लिङ् । कथमपि ह्रियेयमित्यर्थः । भृशदुःखिता  
+भृशं दुःखिता । वृत्तिविषये मकारलोपो भृशमादिमान्ताव्ययस्येष्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+परित्यक्तेति । राजभटैः राजभृत्यैः । ह्रियेयम् अपह्रिये
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तच्चिन्तामेवाह परीति । या अहं राजभृतैः विश्वामित्रभृत्त्यैः ह्रियेय सा  
+दीना भृशं दुःखिता अहं सुमहात्मना वशिष्ठेन किं किमर्थं परित्यक्ता
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+परित्यक्ता वसिष्ठेन किमहं सुमहात्मना ।
+
+या ऽहं १राजभृतैर्दीना २ह्रियेय भृशदुःकिता ॥ ३ ॥
+
+राज्ञो भृताः--भ्रियन्त इति भृताःभृतकास्सेवका इति यावत् । ह्रियेय--कर्मणि संप्रश्ने लिङ्--कथमपह्रियेयेत्यर्थः । भृशदुःखिताभृशं दुःखिता--वृत्तिविषये मकारलोपो भृशमादिमान्ताव्ययस्येष्यते ॥ ३ ॥
+
+(१ राजभटैःङ।)
+
+(२ द्वियेयंङ।ज।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -214,6 +314,23 @@ what? [1-54-3]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+What wrong have I done to that mighty ascetic of concentrated spirit, that, knowing me to be faultless, that righteous one leave her that was devoted to his service?’
+</details>
+
+<details><summary>Griffith</summary>
+
+Ah me! what evil have I done 
+Against the lofty-minded one,
+
+That he, so pious, can expose 
+The innocent whose love he knows?'
+
+In her sad breast as thus she thought, 
+And heaved deep sighs with anguish fraught,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -260,6 +377,23 @@ and am I no errant.' That cow eulogised in this manner. [1-54-4]
 
 “What offense have I committed (_kiṃ mayāpakṛtam_) against that great seer of purified soul (_bhāvitātmanaḥ_), that the righteous sage, even seeing me innocent and devoted (_mām anāgasaṃ dṛṣṭvā bhaktām_), abandons me?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपकृतमपराधम् । दृष्ट्वा ज्ञात्वापि । भक्तां सेवापराम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+किमिति । भक्ताम् अनुरक्ताम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+किमिति । भावितात्मनः चिन्तनीयस्वरूपस्य महर्षेः वशिष्ठस्य मया किंमपकृतं  
+यत् येनाकारेण अनागसं मज्ज्ञानविषयीभूतापराधरहितां भक्तां तत्सेवापरामत एव  
+इष्टां तदिच्छाविषयीभूतां मां धार्मिकः धर्मनिरतो वशिष्ठः त्यजति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -270,6 +404,17 @@ and am I no errant.' That cow eulogised in this manner. [1-54-4]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Revolving this in her mind and sighing again and again she darted to where the pre-eminently energetic Vasiṣṭha was; and cutting off those servants (of the king),
+</details>
+
+<details><summary>Griffith</summary>
+
+With wondrous speed away she fled, 
+And back to Saint Vas'ishtha sped.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -305,6 +450,28 @@ Having reflected thus (_iti saṃcintayitvā_) and sighing again and again (_ni�
 
 Casting off and hurling down (_nirdhūya nipātya_, **Śiromaṇi**) hundreds of royal servants who were dragging her (_svakarṣakān_, **Tilaka**), Śabalā speeds with the velocity of the wind (_anilavegena_) to the feet of the high-souled Vasiṣṭha (_pādamūlaṃ caraṇasamīpam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शतशो भृत्यान्स्वकर्षकान् । पादमूलं पादसमीपम् । महात्मनो वसिष्ठस्य ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । तदा स्वापकर्षणकाले इति अनेन प्रकारेण चिन्तयित्वा पुनः पुनः  
+निश्वःस्य च सा शबला वायुवेगेनैव परमौजसं वशिष्ठं जगाम । तुशब्द एवार्थे
+
+गमनप्रकारं वर्णयन्नाह निरिति । हे शत्रुसूदन तदा स्वापकर्षणकाले शतशस्तान्  
+भृत्यान् निर्धूय निपात्य महात्मनो वशिष्ठस्य पादमूलं चरणसमीपं अनिलवेगेन  
+जगाम शबलेति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+किमपकृतं--किपराद्धम् ॥ ४ ॥
+
+(३ एतदनन्तरं--इति सा चिन्तयित्वा तु विनिश्वस्य पुनःपुनः । नगाम वेगेन वसिष्ठं परमौजसम् ॥ --इत्यधिकंङ।)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -323,6 +490,26 @@ Weeping with a voice deep as thunderclouds, Śabalā asks why she has been forsa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+She with the speed of the wind, appeared at the feet of that high-souled one. And weeping, she spoke in distressful accents.
+</details>
+
+<details><summary>Griffith</summary>
+
+She hurled by hundreds to the ground 
+The menial crew that hemmed her round,
+
+And flying swifter than the blast 
+Before the saint herself she cast.
+
+There Dapple-skin before the saint 
+Stood moaning forth her sad complaint,
+
+And wept and lowed: such tones as come 
+From wandering cloud or distant drum.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -397,6 +584,33 @@ bellowing like a thunderous cloud. [1-54-7]
 
 Why does v. 7 repeat _rudantī_ twice? **Tilaka** explains that Śabalā wept both while approaching the sage and while speaking (_rudantyā eva ṛṣisamīpagamanaṃ rudantyaiva ca kathanam_), whereas **Śiromaṇi** construes the second _rudantī_ causatively—moving others to tears by her piteous cries (_anyān api rodayantī_). Vasiṣṭha consoles her tenderly like a grieving sister (_svasāram iva bhaginīsadṛśīm_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रोदनमश्रुपातः । क्रोशनमार्तशब्दः । रुदन्त्या एव ऋषिसमीपगमनं रुदन्त्यैव च कथनमित्येतदर्थं द्वी रुदन्तीति ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शबलेति । क्रोशन्ती आर्तस्वरं कुर्वन्ती । अभितः अभिमुखम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शबलेति । रुदन्ती रोदनं कुर्वती क्रोशन्ती हे ऋषे इत्याह्वानं कुर्वती  
+रुदन्ती स्वरोदनहेतुककरुणोत्पादनेन अन्यानपि रोदयन्ती च मेघनिःस्वना  
+गम्भीरनादा सा शबला वशिष्ठस्याग्रत एव स्थित्वा इदमब्रवीत् । एकश्चशब्द  
+एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शबला सा रुदन्ती च क्रोशन्ती चेदमब्रवीत् ।
+
+वसिष्ठस्याग्रतः स्थित्वा मेघदुन्दुभिराविणी ॥ ६ ॥
+
+शतशो भृत्यानिति । आवारकानिति शेषः । पादमूलं--पादसमीपम् ॥ १।५४।५,६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -406,6 +620,20 @@ Why does v. 7 repeat _rudantī_ twice? **Tilaka** explains that Śabalā wept bo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Brahma’s son, wherefore have I been forsaken by you, that the servants of the king were carrying me from off your presence?
+</details>
+
+<details><summary>Griffith</summary>
+
+'O son of Brahmá,' thus cried she, 
+'Why hast thou thus forsaken me,
+
+That the king's men, before thy face, 
+Bear off thy servant from her place?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -443,6 +671,23 @@ are weaning me away from your proximity.' So Shabala urged Vashishta. [1-54-8]
 
 “O revered Lord, son of Brahmā (_bhagavan brahmaṇaḥ suta_), why have I been forsaken by you (_kiṃ parityaktā tvayāham_), that the king’s soldiers are leading me away from your very presence (_tvatsakāśataḥ_)?”
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नेति । मत्तः मत्सकाशात् बलान्नयत इति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह भगवन्निति । हे भगवन् ब्रह्मणः सुत त्वया ऽहं किं किमर्थं  
+परित्यक्ता यस्मात्परित्यागाद्धेतोः राजभृताः राजभटाः त्वत्सकाशतो मां  
+नयन्ति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+त्वत्सकाशतः--त्वत्समीपात्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -452,6 +697,22 @@ are weaning me away from your proximity.' So Shabala urged Vashishta. [1-54-8]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus addressed the Brahmarṣi said these words to that one aggrieved, and of heart afflicted with sorrow, and like to a sister.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then thus the Bráhman saint replied 
+To her whose heart with woe was tried,
+
+And grieving for his favourite's sake. As to a suffering sister spake:
+
+'I leave thee not: dismiss the thought; 
+Nor, duteous, hast thou failed in aught.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -490,6 +751,18 @@ in her worriment. [1-54-9]
 
 Addressed thus, the Brahmarṣi spoke these words to her, whose heart was seared with grief (_śokasaṃtaptahṛdayām_) and who was grieving like his own sister (_svasāram iva duḥkhitām_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वसा भगिनी ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमनेन प्रकारेण उक्तः शबलया प्रार्थित एव ब्रह्मर्षिः वशिष्ठः  
+शोकसन्तप्तहृदयां दुःखितां स्वसारमिव भगिनीसदृशीं शबलामिदं वचनमब्रवीत् ।  
+तुशब्द एवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -499,6 +772,17 @@ Addressed thus, the Brahmarṣi spoke these words to her, whose heart was seared
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O Śabala, not that I forsake you; nor hast you done me any wrong. But this mighty king proud of his prowess has been carrying you away.
+</details>
+
+<details><summary>Griffith</summary>
+
+This king, o'erweening in the pride 
+Of power, has reft thee from my side.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -546,6 +830,12 @@ weaning you away from me as he is beside himself with kingly arrogance. [1-54-10
 
 On _balān mattaḥ_ (v. 10d), **Tilaka** (_avivekī_) and **Śiromaṇi** (_unmattaḥ_) gloss _mattaḥ_ as “intoxicated with pride, lacking discernment,” whereas **Govindarāja** takes it as ablative _mat-taḥ_ (“from my presence,” _matsakāśāt_). Why does Vasiṣṭha not punish him by ascetic power (_tapobalena_)? **Tilaka** and **Govindarāja** explain that an anointed king is inviolable (_rājā tapobalena na daṇḍyaḥ_), and “especially today” (_adya viśeṣataḥ_) because Viśvāmitra has just been honored with hospitality as a guest (_kṛtātithyake dine tenātithitvād viśeṣato ’vadhyaḥ_, **Tilaka**).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह नेति । हे शबले त्वया मे नापकृतमतस्त्वामहं न त्यजामि महाबलः  
+मत्तः उन्मत्त एषः राजा बलात् हठात् त्वां नयते । उपिर्हेतौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -555,6 +845,20 @@ On _balān mattaḥ_ (v. 10d), **Tilaka** (_avivekī_) and **Śiromaṇi** (_unm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Surely, my strength is not equal to his. More specially, he is a king, a powerful king, more particularly, this day he should not be slain by me (inasmuch as he is my guest): he is a Kṣ atriya and lord of earth.
+</details>
+
+<details><summary>Griffith</summary>
+
+Little, I ween, my strength could do 
+'Gainst him, a mighty warrior too,
+
+Strong, as a soldier born and bred,-- 
+Great, as a king whom regions dread.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -594,6 +898,56 @@ and thus we have to be subservient to a Kshatriya, isn't it. [1-54-11]
 
 “My martial strength is surely not equal to his (_na hi tulyaṃ balaṃ mahyam_), and today especially he is a king (_rājā tv adya viśeṣataḥ_)—a powerful monarch, a Kṣatriya, and the lord of the earth (_pṛthivyāḥ patir eva ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पाठः ।  
+१९ ॥ किंकिणीकविभूषितानिति षष्ठ्यर्थे द्वितीया । रथानां विशेषणमेतत् । देशो बाह्लीकादिः । कुलमुच्चैःश्रवआदीनाम् । गन्धर्वकुलं वा । ऽगन्धर्वकुलजातस्त्वम्ऽ इति पुराणवचनात् ।  
+१९ ॥ अनेकवर्णैर्विभक्तानां प्राप्तभेदानाम् । वयःस्थानां तरुणीनाम् । ऽवयःस्थस्तरुणो युवाऽ इति कोशात् । एकां कोटिमित्यन्वयः ।  
+२० ॥ यावदिति । इतोऽप्यधिकं वा यावदिच्छसीत्यर्थः ।  
+२२ ॥ एतच्छबलारूपं वस्तु ।  
+२३ ॥ आप्तदक्षिणा इत्यनेन हव्यादिवद्दक्षिणाप्येतदधीनेति सूचितम् । एतदेव क्रिया इत्यस्यैव विवरणम् ।  
+२४ ॥ अतोमूलाः । एतन्मूला इत्यर्थः । सर्वथा दानाभावे हेतुगर्भं विशेषणम् । कामदोहिनीमिच्छाविषयदोहनशीलाम् । काव्यलिङ्गमलंकारः ।  
+२५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे त्रिपञ्चाशः सर्गः ।  
+अथ दण्डोपायप्रवृत्तिमाह—कामधेनुमिति । न व्यजते नात्यजत् । अन्वकर्षत् । बलादिति शेषः ।  
+७ ॥ सकाशः समीपम् ।  
+बलात्क्षान्नात् । मत्तोऽविवेकी ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मह्यं मम । तर्हि तपोबलेन किमिति न दण्ड्यते ? तत्राह राजा त्वद्य विशेषत  
+इति । राजा तपोबलेन न दण्ड्य इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नहीत्यादि । मह्यं मम तुल्यं बलं न, तर्हि तपोबलेन किमिति न दण्ड्यते? तत्राह राजा त्वद्य विशेषत इति । राजा तपोबलेन न दण्ड्य इति भावः । तदुक्तं किष्किन्धाकाण्डे "दुर्लभस्य च धर्मस्य जीवितस्य शुभस्य च । राजानो वानरश्रेष्ठ प्रदातारो न संशयः । तान्न हिंस्यान्न चाक्रोशेन्नाक्षेपेन्नाप्रियं वदेत् । देवा मानुषरूपेण चरन्त्येते महीतले ॥ " इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नहीति । विशेषतो बलं बलवदपि मह्यं पूजनीयं ब्राह्मणकुलमद्य विवादसमये राजा  
+राज्ञा तुल्यं नैव ब्राह्मणकुलस्य शान्तिगुणविशिष्टत्वेन  
+युद्धानर्हत्वादिति भावः । अतो राजा प्रजाविषयकानुरागविशिष्टः पृथिव्याः  
+पतिः क्षत्रिय एवास्मिन् विवादसमये बली । हिशब्दो ऽप्यर्थे तुशब्द एवार्थे  
+एकश्चशब्दो हेत्वर्थे द्वितीयश्चशब्दो ऽस्मिन्नित्यर्थे पूर्वो राजा  
+क्विबन्तप्रकृतिकस्तृतीयान्तः सञ्ज्ञापूर्वकविधेरनित्यत्त्वान्मह्यमित्यत्र  
+वृद्धिविरहः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+न हि तुल्यं बलं मह्यं राजा त्वद्य विशेषतः ।
+
+बली राजा क्षत्रियश्च पृथिव्याः पतिरेव च ॥ १० ॥
+
+बलोन्मत्तेन ह्रियत इति किं भवतो बलं नास्ति ? नेत्याहन हीत्यादि ॥ १० ॥
+
+(मह्यं--मम बलं न हि तद्बलेन तुल्यमित्यर्थः । तपोबलेन तर्हि दण्ड्यतामित्यत्राह--राजा त्विति । राजत्वात् तपोबलेन न दण्ड्य इति भावः । तद्वक्ष्यति किष्किन्धायां--ऽराजानो वानरेश्रेष्ठ৷৷৷৷तान्न हिस्यात्৷৷৷৷ऽइति । अद्यकृतातिथ्यके दिने, अतिथित्वात् विशेषतो ऽवध्यःति। ॥ )
+
+(१ बलान्मत्तोज।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -603,6 +957,20 @@ and thus we have to be subservient to a Kshatriya, isn't it. [1-54-11]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And he is foremost in might by virtue of possessing this entire Akṣohiṇī abounding in elephants and horses and cars and standards.’
+</details>
+
+<details><summary>Griffith</summary>
+
+See! what a host the conqueror leads, 
+With elephants, and cars, and steeds.
+
+O'er countless bands his pennons fly; 
+So is he mightier far than I,'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -653,6 +1021,25 @@ he is mightier than me.' Thus Vashishta tried to pacify that Sacred-Cow. [1-54-1
 
 **Śiromaṇi** adds that the Brahmin order, defined by serene forbearance (_śāntiguṇaviśiṣṭatvena_), does not match worldly armies against a monarch backed by a complete _akṣauhiṇī_ host.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इयमित्यादि पञ्च । सवाजिरथसङ्कुला वाजिसहितरथैस्सङ्कुला । तुभ्यं तव ।  
+त्वया त्वत्तः । त्वद्ब्रह्मबलेन सम्भृतां संवर्द्धितप्रभावाम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इयमिति । हस्तिध्वजाः हस्तिषु स्थिताः ध्वजाः तैः समाकीर्णा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्य सहेतुकं बलवत्तरत्वमाह इयमिति । सवाजिरथसङ्कुला वाजिसहितरथैः सङ्कुला  
+व्याप्ता हस्तिध्वजसमाकीर्णा हस्तिश्रेष्ठैः समाकीर्णा पूर्णा इयं  
+विश्वामित्राक्षौहिणी अस्तीति शेषः । तेन हेतुना ऽसौ विश्वामित्रो बलवत्तरः  
+अतिबली अस्ति
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -670,6 +1057,17 @@ he is mightier than me.' Thus Vashishta tried to pacify that Sacred-Cow. [1-54-1
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus addressed by Vasiṣṭha, that one cognizant of words humbly said in reply to that Brahmarṣi of incomparable power.
+</details>
+
+<details><summary>Griffith</summary>
+
+He spoke. Then she, in lowly mood, 
+To that high saint her speech renewed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -717,6 +1115,27 @@ Addressed thus by Vasiṣṭha, she who knew the art of fitting speech (_vacanaj
 
 In her celebrated maxim contrasting temporal and spiritual power, Śabalā declares that the wise deem Kṣatriya might trifling (_na balam alpabalam_, **Tilaka** and **Śiromaṇi**, taking _nañ_ in the sense of smallness, _alpārthako nañ_). Why are Brahmins stronger? Because Brahmanic power (_brahmabalam_) is divine and supramundane (_divyaṃ prākṛtavilakṣaṇam_, **Śiromaṇi**), far excelling martial force (_kṣātrāt kṣatriyabalād api balavattaram_, **Tilaka**).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमिति । विनीतवत् विनीता
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवं वर्णितप्रकारेण वशिष्ठेन उक्ता वचनज्ञा वचनतात्पर्यज्ञात्री  
+सा शबला विनीतवत् विनम्रतायुक्तं वचनमतुलप्रभं ब्रह्मर्षिं वशिष्ठं  
+प्रत्युवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवमुक्ता वसिष्ठेन प्रत्युवाच विनीतवत् ।
+
+वचनं वचनज्ञा सा ब्रह्मर्षिमतुलप्रभम् ॥ १२ ॥
+
+विनीतवत्--विनयोपेतं यथा तथा उवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -726,6 +1145,20 @@ In her celebrated maxim contrasting temporal and spiritual power, Śabalā decla
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The might of the Kṣatriyas is not great, the Brāhmaṇas are more mighty than they. O Brāhmaṇa, super-human is the power of the Brāhmaṇas, excelling that of the Kṣatriyas.
+</details>
+
+<details><summary>Griffith</summary>
+
+'So judge not they who wisest are: 
+The Brahman's might is mightier far.
+
+For Brahmans strength from Heaven derive, 
+And warriors bow when Bráhmans strive.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -808,6 +1241,28 @@ lethal poison...'
 
 “The wise declare that a Kṣatriya’s might is no true might (_na balaṃ kṣatriyasyāhuḥ_); Brahmins are far stronger (_brāhmaṇā balavattarāḥ_). O Brahmin, divine is the power of _brahman_ (_brahmabalaṃ divyam_), and far stronger than Kṣatriya force (_kṣātrāc ca balavattaram_)!
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नेति । क्षत्रियस्य बलं न बलम् अल्पबलमाहुः । ब्रह्मन्नित्यादि । ब्रह्मबलं क्षत्रात् क्षत्रियबलात्, बलवत्तरम् अधिकतरम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह नेति । क्षत्रियस्य न बलं ब्राह्मणबलापेक्षया अल्पबलमाहुः  
+तत्वज्ञा इति शेषः । अतो ब्राह्मणाः बलवत्तराः एतेन शान्तिगुणविशिष्टत्वे  
+ऽपि क्षत्रियादिकृतब्राह्मणापकृतिजनितदुरितध्वंसः स्वनिष्ठकरुणया  
+ब्राह्मणैः कर्तव्य एवेति ध्वनितम् । सहेतुकं ब्राह्मणबलस्य बलवत्तरत्वं  
+वदन्नाह हे ब्रह्मन् ब्रह्मबलं ब्राह्मणस्य तव बलं दिव्यं  
+प्राकृतविलक्षणमतः क्षत्रात् क्षत्रियबलात् बलवत्तरमस्तीति
+
+शेषः । ब्रह्मबलमित्युभयान्वयि । तुशब्दो हेत्वर्थे अल्पार्थको नञ्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+बलवत्तर इति । क्षत्रियादिति शेषः । यदेवमतःब्रह्मन्नित्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -817,6 +1272,23 @@ lethal poison...'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Your power is immeasurable; and the exceedingly energetic Viśvāmitra is not more powerful than thyself. Your energy is unequalled.
+</details>
+
+<details><summary>Griffith</summary>
+
+A boundless power 'tis thine to wield: 
+To such a king thou shouldst not yield,
+
+Who, very mighty though he be,-- 
+So fierce thy strength,--must bow to thee.
+
+Command me, Saint. Thy power divine 
+Has brought me here and made me thine;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -869,6 +1341,30 @@ invincible is your dynamism. [1-54-15]
 
 Construing _tubhyam_ as genitive (_tava_) and _tvayā_ as ablative of comparison (_tvattaḥ_, **Tilaka**, **Śiromaṇi**), Śabalā affirms that Vasiṣṭha’s ascetic energy (_tapojanitaprabhāvaḥ_) is unassailable (_durāsadam_). Why does she ask Vasiṣṭha to authorize her (_niyuṅkṣva mām_, v. 16) instead of acting alone? **Tilaka** explains that although as the wish-granting cow she possesses innate potency, a devoted subordinate awaits her master’s command (_kāmadhenutvān niyogāpekṣā_), nourished by his mantra-power (_tava mantrabalena saṃpoṣitām_, **Śiromaṇi**).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अप्रमेयमिति । तुभ्यं तव बलम् । विश्वामित्रो महावीर्योपि, त्वया त्वत्तः न बलवान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु सैन्यबलेन तस्य बलवत्तरत्वमक्षतमेवेत्यत आह अप्रमेयमिति । दुरासदं  
+निवर्तयितुमशक्यं तव तेज तपोजनितप्रभाव एवमप्रमेयमियत्तारहितं तुभ्यं तव  
+बलं सैन्यमस्तीति शेषः । अतः महावीर्यः सैन्यादिवीर्यविशिष्टः  
+विश्वामित्रस्त्वया त्वत्तो बलवत्तरो न
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+त्वया बलवत्तर इति न, त्वया सदृशो ऽपि त्वत्तो बलवत्तर इति दूरे इत्यर्थः ॥ १४ ॥
+
+(तुभ्यंतव बलं अप्रमेयम् । महावीर्यो ऽपि विश्वामित्रः त्वयात्वत्तः न बलवत्तरः ॥ )
+
+(१अप्रमेयबलंङ।)
+
+(२ त्वत्तो, त्वस्यङ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -878,6 +1374,17 @@ Construing _tubhyam_ as genitive (_tava_) and _tvayā_ as ablative of comparison
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O highly energetic one, do you command me bursting with Brahmā forces: the pride, power and endeavours of that wicked one will I bring down.
+</details>
+
+<details><summary>Griffith</summary>
+
+And I, howe'er the tyrant boast, 
+Will tame his pride and slay his host.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -923,6 +1430,26 @@ king for this injudicious seizure.' Thus Shabala implored the sage Vashishta. [1
 
 “Command me (_niyuṅkṣva mām_), O sage of mighty splendor, sustained as I am by your Brahmanic power (_brahmabalasambhṛtām_); I shall shatter the pride, army, and endeavor of that wicked-minded king (_tasya darpaṃ balaṃ yatnaṃ nāśayāmi durātmanaḥ_)!”
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नियुङ्क्ष्वेति । ब्रह्मबलेनसम्भृताम् वर्धितप्रभावाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राजपराभवोपायं वदन्ती आह नियुङ्क्ष्वेति । हे महातेजः  
+त्वद्ब्रह्मबलसम्भृतां तव मन्त्रबलेन सम्पोषितां मां नियुङ्क्ष्व  
+तद्बलनाशने नियोजन तेन दुरात्मनः दुष्टस्वभावस्य तस्य विश्वामित्रस्य  
+यद्दर्पं बलं च तत् नाशयामि । विनापि चं समुच्चयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+त्वदाश्रिततया ममापि अयं न पर्याप्त इत्याह--नियुङ्क्ष्वेत्यादि ॥ १५ ॥
+
+(कामधेनुत्वान्नियोगापेक्षा परकाम्यार्थसृष्टावेव तस्याः सामर्थ्यात्ति।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -932,6 +1459,17 @@ king for this injudicious seizure.' Thus Shabala implored the sage Vashishta. [1
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thus accosted by her, the highly famous Vasiṣṭha, O Rāma, said, ‘Create you forces capable of crushing the forces of the enemy?
+</details>
+
+<details><summary>Griffith</summary>
+
+Then cried the glorious sage: 'Create 
+A mighty force the foe to mate,'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -985,6 +1523,13 @@ Addressed thus by her, O Rāma, Vasiṣṭha of great renown (_mahāyaśāḥ_) 
 
 At Vasiṣṭha’s command “Create!” (_sṛjasva_), Śabalā emits from her bellowing roar (_hambhā nāma gavāṃ śabdaḥ_, **Tilaka**; _huṃbhāravaḥ paśūnāṃ hambhāśabdaḥ_, **Govindarāja**) hundreds of fierce _Pahlava_ (var. _Paplava_) warriors.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । हे राम तया शबलया इति अनेन प्रकारेण उक्त एव महायशाः वशिष्ठः  
+परबलार्दनं शत्रुसैन्यनाशकं बलं सैन्यं सृजस्व इति तदा  
+धेनुप्रार्थनोत्तरसमये एवमुवाच धेनुमिति शेषः । तुशब्दौ एवार्थौ
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -994,6 +1539,23 @@ At Vasiṣṭha’s command “Create!” (_sṛjasva_), Śabalā emits from her
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing those words of his, Surabhi created (an army). And, O king, Pahlavas by hundreds brought into being by her lowing, begin even in Viśvāmitra’s sight to commit havoc upon his forces.
+</details>
+
+<details><summary>Griffith</summary>
+
+She lowed, and quickened into life, 
+Pahlavas, burning for the strife,
+
+King Vis'vámitra's army slew 
+Before the very leader's view.
+
+The monarch in excessive ire, 
+His eyes with fury darting fire,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1043,6 +1605,47 @@ army of Vishvamitra in its entirety just while Vishvamitra is witnessing it. [1-
 
 Hearing that command of his, Surabhi (Śabalā) then created (_surabhiḥ sāsṛjat tadā_): brought forth from her bellowing roar (_tasyā huṃbhāravotsṛṣṭāḥ_), O King, arose hundreds of Pahlava warriors (_pahlavāḥ śataśo nṛpa_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बलं सैन्यम् । हुम्भारवः पशूनां हुम्भाशब्दः । उत्सृष्टाः निर्मिताः  
+पप्लवशकयवनादिशब्दाः म्लेच्छजातिविशेषवचनाः । पश्यत इत्यनादरे षष्ठी
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्या इति । हुम्भारवोत्सृष्टाः हुम्भारवाः गवामनुकरणशब्दास्तैरुत्सृष्टाः निर्मिताः । पप्लवशकयवनादिशब्दाः म्लेच्छजातिविशेषवचनाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तदा वशिष्ठोक्तिसमये तस्य वशिष्ठस्य तद्वचनं श्रुत्वा सा सुरभिः  
+असृजत् राजवलविघातकानिति शेषः । सर्जनप्रकारं वर्णयन्नाह हे नृप तस्याः  
+धेनोः हुम्भारवोत्सृष्टाः हुङ्कारशब्दोत्पन्नाः शतशः पह्लवाः यवनविशेषाः  
+तदुपलक्षितपह्लवकाम्बोजबर्बराः विश्वामित्रस्य सर्वं बलं सैन्यं  
+विश्वामित्रस्य पश्यतः पश्यन्तं विश्वामित्रमनादृत्य नाशयन्ति अनाशयन्त  
+वर्तमानसामीप्य इति भूते लट् । सार्धश्लोक एकान्वयी ।  
+पह्लवशकयवनकाम्बोजबर्बराद्या म्लेच्छविशेषा इति प्रसिद्धम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तस्य तद्वचनं श्रुत्वा सुरभिः सा ऽसृजत्तदा ॥ १७ ॥
+
+तस्या ४हुम्भारवोत्सृष्टाः ५पप्लवाः शतशो नृप
+
+नाशयन्ति बलं सर्वं विश्वामित्रस्य पश्यतः ॥ १८ ॥
+
+पप्लवशकयवनकाम्भोजद्वैप्यजना अवान्तरजातिविशेषाः । पश्यत इति अनादरे षष्ठी ॥ १८ ॥
+
+(आरुजतिहिनस्तीतिआरुजंगो।)
+
+(३ परबलार्दनम्ङ।ज।)
+
+(४ हुङ्कारङ।)
+
+(५ पह्ववाः।ङ। पहवाज। पल्लवाझ। \[एवमुत्तरत्रापि\])
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1060,6 +1663,17 @@ As the Pahlavas rout Viśvāmitra’s host before his very eyes and the enraged 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereat, exceedingly angered, with eyes expanded in ire, that king commenced to slay the Pahlavas with various weapons.
+</details>
+
+<details><summary>Griffith</summary>
+
+Rained every missile on the foe 
+Till all the Pahlavas were low.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1111,6 +1725,17 @@ destroy those Pahlava-s with many a kind of his weaponry. [1-54-19b, 20a]
 
 All three commentators explain _viśvāmitrasya paśyataḥ_ as a genitive absolute of disregard (_anādare ṣaṣṭhī_, Pāṇini 2.3.38): the _Pahlavas_ destroy Viśvāmitra’s army in defiance of the king looking on (_paśyantaṃ viśvāmitram anādṛtya_, **Śiromaṇi**). With eyes dilated in rage (_visphāritaṃ vivṛtam_, **Tilaka**, **Govindarāja**), Viśvāmitra slaughters the _Pahlavas_ with weapons of every grade (_uccāvacaiḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । परमक्रुद्धः अतिक्रोधविशिष्टः अत एव क्रोधविस्फारितेक्षणः क्रोधेन  
+विस्फारिते ईक्षणे नेत्रे येन स राजा विश्वामित्रः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विष्फारितं--विवृतं, स्फुरेः ण्यन्तात् निष्ठायां, ऽस्फुरतिस्फुलत्योर्घाञिऽ इत्यात्वे, ऽस्फुरतिस्फुलत्योर्निर्निविभ्यःऽ इति षत्वम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1122,6 +1747,32 @@ All three commentators explain _viśvāmitrasya paśyataḥ_ as a genitive absol
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And beholding the Pahlavas by hundreds afflicted by Viśvāmitra, she again created grim-visaged Śakas mixed with Yavanas.
+</details>
+
+<details><summary>Griffith</summary>
+
+She, seeing all her champions slain, 
+Lying by thousands on the plain.
+
+Created, by her mere desire, 
+Yavans and S'akas, fierce and dire.
+
+And all the ground was overspread 
+With Yavans and with S'akas dread:
+
+A host of warriors bright and strong, 
+And numberless in closest throng:
+
+The threads within the lotus stem, 
+So densely packed, might equal them.
+
+In gold-hued mail 'gainst war's attacks, 
+Each bore a sword and battle-axe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1205,6 +1856,16 @@ bodily colour similar to the golden pistils of flowers which complexion is outla
 
 Seeing the _Pahlavas_ harried (_arditāḥ pīḍitāḥ_, **Tilaka**; _hiṃsitān_, **Govindarāja**), Śabalā brings forth fierce _Śakas_ mingled with _Yavanas_. **Tilaka** and **Śiromaṇi** gloss _hemakiñjalkasaṃnibhaiḥ_ as gleaming like golden lotus-filaments or golden _campaka_ stamens (_campakakeśaratulyaiḥ_), clad in yellow-gold raiment (_hemavarṇāmbaraṃ pītāmbaram_, **Tilaka**) and wielding sharp swords and _paṭṭiśa_ spears.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उच्चावचैः न्यूनाधिकभावतामापन्नैः शस्त्रास्त्रैः अपिना नर्जनादिभिः  
+पह्लवान् नाशयामास तदा विश्वामित्रप्रहरणकाले शतशः पह्लवान्  
+विश्वामित्रार्दितान्दृष्ट्वा अवलोक्य
+
+घोरान् भयङ्करान् यवनमिश्रितान् यवनसजातीयान् शकान् भूयो ऽपि असृजत् शबलेति  
+शेषः । तै शबलासृष्टैः यवनमिश्रितैः शकैः संवृता भूमिः आसीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1217,6 +1878,25 @@ Seeing the _Pahlavas_ harried (_arditāḥ pīḍitāḥ_, **Tilaka**; _hiṃsit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And the field became thronged with the Śakas mixed with Yavanas, of dazzling splendour, exceedingly fierce, resembling golden filaments, bearing sharp scimitars and adzes, and clad in yellow apparel. And that entire host (of Viśvāmitra) was being consumed by them like to flaming fires. Then the exceedingly powerful Viśvāmitra hurled weapons at them; and with these the Yavanas, Kambojas and Barbaras (Barbarians) became sore afflicted.’
+</details>
+
+<details><summary>Griffith</summary>
+
+The royal host, where'er these came, 
+Fell as if burnt with ravening flame. [^gr1_1_54_p4_n1]
+
+[^gr1_1_54_p4_n1]: It is well known that the Persians were called Pahlavas by the Indians. The S'akas are nomad tribes inhabiting Central Asia, the Scythes of the Greeks, whom the Persians also, as Herodotus tells us, called S'akas just as the Indians did. Lib. VII 64 οἱ γὰρ Πέρσαι πάντας τοὺς Σκύθας, καλέουσι Σάκας. The name Yavana seems to be used rather indefinitely for nations situated beyond Persia to the west.... After the time of Alexander the Great the Indians as well as the Persians called the Greeks also Yavans.' SCHLEGEL.
+
+The monarch, famous through the world
+Again his fearful weapons hurled,
+
+That made Kámbojas, Barbars, all,
+With Yavans, troubled, flee and fall.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1316,6 +1996,54 @@ have been the ancestor word of the present day 'Barbarian.'
 **54.23 (nirdagdhaṃ tad balam & mumoca ha)**
 
 As these golden-clad hosts consume Viśvāmitra’s army like blazing fires (_pradīptair iva pāvakaiḥ_), the king finally unleashes his celestial missiles (_astrāṇi mumoca_, **Śiromaṇi**), throwing the _Yavanas_, _Kāmbojas_, and _Barbaras_ into confusion (_ākulīkṛtāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे चतुःपञ्चाशः सर्गः  
+॥ ५४ ॥
+
+पट्टिशः असिविशेषः ॥ १।५४।२२,२३ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने चतुःपञ्चाशः सर्गः ॥ ५४ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां चतुःपञ्चाशः सर्गः ॥ ५४ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रभावद्भिरिति । प्रभावद्भिः अतिप्रभाविशिष्टैः महावीर्यैः  
+अतिपराक्रमवद्भिः हेमकिञ्जल्कसन्निभैः चम्पककेशरतुल्यैः  
+दीर्घासिपट्टिशध्ारैः बृहदस्यादिविशष्टैः हेमवर्णाम्बरावृत्तैः  
+हेमवर्णसदृशवर्णविशिष्टवस्त्रयुक्तैः पावकैरिव प्रदीप्तैः यवनमिश्रितैः  
+शकैः सर्वं तद्बलं विश्वामित्रसैन्यं निर्दग्धं ततः  
+स्वसैन्यनिर्दाहानन्तरमेव महातेजाः विश्वामित्रः अस्त्राणि मुमोचा ह शब्द  
+एवार्थे ॥ १।५४।२२,२३ ॥
+
+तैर्विश्वामित्रास्त्रैः ते प्रसिद्धाः यवनकाम्बोजाः पह्लवाश्च आकुलीकृताः  
+व्याकुलतां प्रापिताः
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ बालकाण्डे  
+चतुःपञ्चाशत्तमः सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रभादुर्निरीक्षतेजः । हेम्नः किञ्जल्कस्य सन्निभास्तथा
+
+हेमवर्णाम्बरेति । पीताम्बरेति यावत्
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे चतुष्पञ्चाशः सर्गः
+
+--
+
+गर (२३) मानः सर्गः
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे चतुष्पञ्चाशः सर्गः
 </details>
 </details>
 

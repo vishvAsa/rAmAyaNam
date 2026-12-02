@@ -46,6 +46,12 @@ Pleased with Rāma's pledge, Sugrīva recounts what Hanumān told him of Sītā'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+With joy that sprang from hope restored 
+To Ráma spake the Vánar lord:
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] पुनरेवाब्रवीत् प्रीतो राघवं रघुनन्दनम् ।  
@@ -72,6 +78,46 @@ _________________
 
 Pleased (_prītaḥ_), [Sugrīva] spoke once again to Rāghava, the delight of the Raghus: “O Rāma, this foremost of counselors (_mantrisattamaḥ_), my minister—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्किं तत्राह - यन्निमित्तमिति ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अयमिति । त्वं यन्त्रिमित्तं वनमागतः तदाख्याति स्म ।
+
+रामानु०-आरव्याति आख्यतवान् । वर्तमानसामीप्ये वर्तमानवद्वेति भूते लट् ।  
+लक्ष्मणेनेत्यादिश्लोकद्वयम् । तेन कपीन्द्रः वाली । क्षणदाचरः रावणः । वामनेत्रस्फुरणं पुंसां दुर्निमित्तम् । स्त्रीणां शुभकरमिति भावः ॥ स०-सीताया वामनेत्रस्फुरणं त्रिकालदर्शिना ऋषिणा दृष्ट्वोक्तमिति वक्तव्यम् ।  
+लक्ष्मणेनेत्यादि श्लोकद्वयमेकं वाक्यम् । भ्रात्रा सह वने वसतस्तवान्तरप्रेप्सुना तवानवस्थानं मार्गमिच्छता । रक्षसा रावणेन गृध्रं हत्वा त्वया लक्ष्मणेन च वियुक्ता वैदेही अपहृतेति हनुमानाख्यातीत्यब्रवीदिति पूर्वेण
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं रामेण वालिवधे प्रतिज्ञाते सुग्रीवेणापि रामकार्यसिद्धिः प्रतिज्ञायते  
+षष्ठे पुनरेवेत्यादि । राघवमिति नाम । सुग्रीव इति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पुनरेवेत्यादिसार्धश्लोकमेकं वाक्यम् । त्वं यन्निमित्तं वनमागतः तदाख्याति आख्यातवान् ॥ ४।६।१,२ ॥
+
+लक्ष्मणेनेत्यादिश्लोकद्वयमेकं वाक्यम् । भ्रात्रा सह वने वसतस्तवान्तरप्रेप्सुना तवानवस्थानं प्राप्तुमिच्छता रक्षसा रावणेन गृध्रं हत्वा त्वया लक्ष्मणेन च वियुक्ता वैदेही अपहृतेति हनुमानाख्यातीत्यब्रवीदिति पूर्वेण सम्बन्धः ॥ ४।६।३,४ ॥
+
+भार्यावियोगजमित्यादि । किञ्च नष्टां वेदश्रुतीमिव । श्रूयत इति श्रुतिरिति व्युत्पत्त्या श्रुतिर्वेदशास्त्रसाधारणम्, तद्व्यावृत्त्यर्थं वेदश्रुतीमित्युक्तम् । मधुकैटभाभ्यां पाताले गुप्तं वेदजातं मत्स्याकृतिर्हरिर्यथा आनीतवान् तद्वत्सीतामानयिष्यामि, आनेष्यामीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामं प्रति सुग्रीवोक्तिं वर्णयन्नाह पुनरित्यादिभिः । प्रीतः सुग्रीवः  
+राघवं पुनरब्रवीत् । अर्धं पृथक् । तद्वचनाकारमाह अयमिति । हे राम  
+यन्निमित्तं लक्ष्मणेन सह त्वं निर्जनं वनमागतः तत् जनकात्मजा भार्या त्वया  
+लक्ष्मणेन च वियुक्ता अत एव अन्तरम् अवसरं प्रेप्सुना रक्षसा जटायुषं  
+गृध्रं हत्वा अपहृता अतः तेन रक्षसा भार्यावियोगजं दुःखं त्वं प्रापितः इति  
+च मन्त्रिसत्तमः मे सेवको ऽयं हनुमान् मे आख्याति अकथयत् । मेशब्द  
+उभयान्वयी । सार्धश्लोकत्रयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -84,6 +130,27 @@ Pleased (_prītaḥ_), [Sugrīva] spoke once again to Rāghava, the delight of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'I know, by wise Hanúmán taught, 
+Why thou the lonely wood hast sought,
+
+Where with thy brother Lakshman thou 
+Hast sojourned, bound by hermit vow;
+
+Have heard how Sitá, Janak's child, 
+Was stolen in the pathless wild,
+
+How by a roving Rákshas she 
+Weeping was reft from him and thee;
+
+How, bent on death, the giant slew 
+The vulture king, her guardian true,
+
+And gave thy widowed breast to know 
+A solitary moaner's woe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -161,6 +228,13 @@ for an opportunity, and his causing an agony in you by way of separating your wi
 
 **4:** “and how, after slaying the vulture Jaṭāyus, by that Rākṣasa who was seeking an opportunity (_antaraṃ prepsunā_), you were made to suffer the grief born of separation from your wife (_bhāryāviyogajaṃ duḥkham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वया लक्ष्मणेन च वियुक्ता तव भार्या सीतन्तरं प्रेप्सुना छिद्रं दिदृक्षुणा हृता, तेन लोकरावणेन रक्षसा त्वं भार्यावियोगजं दुःखं प्रापित इति चाख्यातवान् ।
+
+रामेण स्वकार्यसाधने प्रतिज्ञाते सति स्वयमपि तत्कार्यसाधनं प्रतिजानीते-भार्येत्यादि । न चिरात्नष्टां मधुकैटभहतां देवस्य धर्मस्य ब्रह्मणश्च ज्ञानसाधनभूतां श्रुतिञ्चयी तामिव । दीर्घ आर्षः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -170,6 +244,18 @@ for an opportunity, and his causing an agony in you by way of separating your wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But soon, dear Prince, thy heart shall be 
+From every trace of sorrow free;
+
+For I thy darling will restore, 
+Lost like the prize of holy lore.
+
+Yea, though in heaven the lady dwell, 
+Or prisoned in the depths of hell,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -225,6 +311,35 @@ being.
 
 “Before long (_nacirāt_), you shall be freed from the grief born of separation from your wife; I myself shall bring her back, like the lost Vedic revelation (_naṣṭāṃ vedaśrutīm iva_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वैरकृतं शात्रवम्, नतु जात्येत्युक्तम् ।  
+३२ ॥ प्रसङ्गात् कविराह-सीतेति । सीतानेत्रं राजीवोपमम्, वालिनेत्रं हेमापमम्, पिङ्गाक्षत्वात् । रावणनेत्राणि ज्वलनोपमानि । पुरुषस्य वामनेत्रस्फुरणमनर्थकरम् । स्त्रियास्तु शोभनमिति निमित्तशास्त्रविदः ।  
+३३ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने पञ्चमः सर्गः ।  
+३३ ॥ इति श्रीमहे० श्रीरामा० किष्किन्धाकाण्डव्याख्यायां पञ्चमः सर्गः ।  
+विमोक्ष्यसे त्यक्ष्यसि । नष्टां मधुकैटभापहृताम् । वेदश्रुतीम् श्रूयत इति श्रुतिः शब्दः, वेदरूपश्रुतीमिव वेदगिरमिव । दीर्घः आर्षः ।  
+भार्यावियोगजमित्यादि । किञ्च नष्टां वेदश्रुतीमिव । श्रूयत इति श्रुतिरिति व्युत्पत्त्या श्रुतिर्वेदशास्त्रसाधारणम्, तद्व्यावृत्त्यर्थं वेदश्रुतीमित्युक्तम् । मधु कैटभाभ्यां पाताले गुप्तं वेदजातं मत्स्याकृतिर्हरिर्यथा आनीतवान् तद्वत्सीतामानयिष्यामीत्यर्थः ॥ ५-८ ॥ टी०-अनुमानादिति । रावणेन हृता काचिन्मया दृष्टा ।
+
+एवं रामेण बालिवधे प्रतिज्ञाते सुग्रीवेणापि रामकार्यसिद्धिः प्रतिज्ञायते षष्ठे-पुनरेवेत्यादि । राघवमिति नाम । सुग्रीव इति शेषः ।  
+पुनरेवेत्यादिसार्धश्लोकमेकं वाक्यम् । त्वं यन्त्रिमित्तं वनमागतः तदाख्याति आख्यातवान् ।  
+रामानु०-नष्टां वेदश्रुतिं ययेति । श्रूयत इति श्रुतिरिति व्युत्पत्त्या श्रुतित्वं वेदशास्त्रादेः साधारणम् । तद्व्यावृत्त्यर्थं वेदश्रुतिमित्युक्तम् ।  
+वर्तन्तीं वर्तमानाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विमोक्ष्यसे त्यक्ष्यसि । नष्टां मधुकैटभापहृतां वेदश्रुतीं श्रूयत इति  
+श्रुतिः शब्दः, वेदरूपश्रुतीमिव वेदगिरमिव । दीर्घः आर्षः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु किं तत्कथनेनेत्यत आह भार्येति । नष्टां राक्षसेनापहृतां वेदश्रुतीं
+
+वेदश्रुतिमिव तां सीतामहमानयिष्यामि आनेष्यामि अतो भार्यावियोगजं दुःखम्  
+अचिरात् शीघ्रं विमोक्ष्यसे त्यक्ष्यसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -234,6 +349,18 @@ being.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+My friendly care her way shall track 
+And bring thy ransomed darling back.
+
+Let this my promise soothe thy care, 
+Nor doubt the words I truly swear.
+
+Saints, fiends, and dwellers of the skies 
+Shall find thy wife a bitter prize,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -372,6 +499,12 @@ _____________
 
 By abducting Maithilī and rousing Rāma's fury, the demon has opened the portal of death (मृत्युद्वारमपावृतम्) for his own destruction (आत्मनो जीवितान्ताय). In the closing lyric verse—which Govindarāja identifies as विषमवृत्तम्—Śiromaṇi glosses विमथ्य as अस्मान् पराभूय (having overpowered/defied us) and paraphrases Rāma's challenge: name that enemy who stole my dearest beloved from the forest, that I may today lead him to Yama's presence (यमसंनिधिं वै कथं नयामि इति त्वं कथय).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु तस्याः स्थितिरेव न विज्ञायते इति कथमानेष्यसीत्यत आह रसातले इति ।  
+रसातले वर्तन्तीं वा नभःस्थले वर्तन्तीं वा तव भार्यामानीय दास्यामि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -391,6 +524,18 @@ Sugrīva assures Rāma that Sītā is as indigestible to her abductor as poisone
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Like the rash child who rues too late 
+Thy treacherous lure of poisoned cate.
+
+No longer, Prince, thy loss deplore: 
+Thy darling wife will I restore.
+
+'Twas she I saw: my heart infers 
+That shrinking form was doubtless hers.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -435,6 +580,32 @@ gods and demons. [4-6-7, 8a]
 
 **8:** “your wife, O mighty-armed one, any more than food mixed with poison (_bhakṣyaṃ viṣakṛtaṃ yathā_)! Cast off your grief, O mighty-armed one; I shall bring that beloved back to you.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आख्यात्याख्यातवान् । तन्निमित्तमिति शेषः ।  
+वर्तन्तीं वर्तमानाम् ।
+
+तथ्यम् । तथ्यमेवावेहीत्यन्वयः ।
+
+विषकृतं विषमिश्रितम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+जरयितुम् आत्मसात्कर्तुम् । विषकृतं विषेण पक्वम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इदमिति । सा सीता सेन्द्रैः इन्द्रसहितैः सुरासुरैरपि जरयितुं  
+गोपयितुमित्यर्थः, न शक्या इदं मम वचः तथ्यं सत्यमवेहि
+
+तवेति । भार्या भार्यापहरणं विषकृतं विषेण संमिश्रं भक्ष्यमिव  
+एतेनोपमालङ्कारेण यथा विषमिश्रभक्ष्यभक्षणकर्तारो विनश्यन्ति तथा  
+सीतापहर्ता विनङ्क्ष्यतीत्युपमालङ्कारः सूचितः, अतस्ते कान्तामानयामि त्वं  
+शोकं त्यज
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -446,6 +617,30 @@ gods and demons. [4-6-7, 8a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Which gaint Rávan', fierce and dread, 
+Bore swiftly through the clouds o'erhead
+
+Still writhing in his strict embrace 
+Like helpless queen oft serpent race,
+
+And from her lips that sad voice came 
+Shrieking thine own and Lakshman's name.
+
+High on a hill she saw me stand 
+With comrades twain on either hand.
+
+Her outer robe to earth she threw, 
+And with it sent her anklets too.
+
+We saw the glittering tokens fall, 
+We found them there and kept them all.
+
+These will I bring: perchance thine eyes 
+The treasured spoils will recognize.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -495,6 +690,41 @@ lord... [4-6-8b, 9, 10]
 
 **10:** “crying out piteously in a broken voice (_visvaram_), `O Rāma, Rāma!&#x27; and `O Lakṣmaṇa!&#x27;, writhing on Rāvaṇa&#x27;s flank like the mate of the lord of serpents (_pannagendravadhūr yathā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+या दृष्टा सा मैथिलीत्यनुमानात्तद्वार्त्यात्वानुमापकाद्रा मेत्याक्रोशाल्लिङ्गाज्जानामीत्यन्वयः ।
+
+लीलाविस्सृष्टैकपुष्पमात्रसाध्यत्वात्प्रहसन्निवेति । उपकारः फलं यस्य तम् ।  
+२६ ॥ वेगिताः संजातवेगाः ।  
+२९ ॥ मम वैरिणमग्रजं तथा कुरु, यथा पुनः स मम न हिंस्यात् ।  
+३० ॥ सीतादीनां जीवादिभिः क्रमेणान्वयः । कपीन्द्रोऽत्र वाली । पुंसां वामनेत्रस्पन्दोऽशुभशंसी, स्त्रीणां स शुभशंसी ।  
+३१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे पञ्चमः सर्गः ।  
+आत्मना पञ्चमम् । मन्त्रिचतुष्टयसहितं मामित्यर्थः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अनुमानात् योग्यतया । या दृष्टा सा मैथिली, न संशयः । अनुमानात्तु जानामीत्यस्यैव विवरणमिदम् ।
+
+रामानु०-मैथिलीत्यत्र इतिकरणं द्रष्टव्यम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अनुमानादिति । रौद्रकर्मणा रक्षसा रावणेन ह्रियमाणा स्वदेशं प्राप्यमाणा अत  
+एव रावणस्याङ्के रावणकर्तृकगमनप्रेरणायां राम रामेति लक्ष्मणेति च विस्वरं  
+यथा भवति तथा क्रोशन्ती पन्नगेन्द्रवधूरिव स्फुरन्ती प्रकाशयन्ती मया  
+दृष्टा सा मैथिली सीतैव इत्यनुमानादहं जानामि । यथाशब्द इवार्थे ।  
+अनुमानप्रकारस्तु इयं नैतत्संबन्धिनी एतत्स्पर्शभीतात्वात्  
+चाण्डालस्पर्शभीतब्राह्मणवत् । इयं सीता निरन्तरं राममनस्कात्वात् यन्नैवं  
+तन्नैवम् इयं राममनस्का असकृत् तत्प्रार्थनाबोधकशब्दवतीत्वात् शंभुवत् ।  
+श्लोकद्वयमेकान्वयि ॥ ४।६।९,१० ॥
+
+आत्मनेति । आत्मना स्वेन पञ्चमं मन्त्रिचतुष्टयसहितमित्यर्थः, शैलतले  
+स्थितं मां दृष्ट्वा तया सीतया उत्तरीयं त्यक्तं शुभान्याभरणानि च  
+त्यक्तानि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -504,6 +734,12 @@ lord... [4-6-8b, 9, 10]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He ceased: then Raghu's son replied 
+To the glad tale, and eager cried:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -554,6 +790,12 @@ Lakshmi.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Seeing me standing on the mountain slope with myself as the fifth (_ātmanā pañcamam_) [alongside four counselors], she cast down her upper garment (_uttarīyam_) and her auspicious ornaments.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आत्मनेति । आत्मना मया पश्यमम् ।  
+रावणहृता सीतेत्यस्मिन्नर्थे ज्ञापका ऋश्यमूकस्थितेन, सा सीता भवितुमर्हति ॥ अनुमानप्रकारः ॥
 </details>
 </details>
 
@@ -609,6 +851,27 @@ will be apt of you to identify them..." thus said Sugreeva to Rama. [4-6-12]
 
 “Those were taken by us and safely stored away (_nihitāni_), O Rāghava; I shall bring them—you ought to recognize them (_pratyabhijñātum arhasi_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आनयिष्याम्या-
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रत्यभिज्ञातुं सम्बन्धः ।  
+निहितानि निगूढानि, विधिवद्रक्षितानीत्यर्थः ।
+
+पूर्वमविज्ञातेन ।  
+रामानु०—किमर्थं प्रविलम्बस इति पाठः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तानीति । तानि उत्तरीयादीनि अस्माभिर्गृहीतानि निहितानि संस्थापितानि च  
+अतस्तानि आनयिष्यामि आनेष्यामि प्रत्यभिज्ञातुं सीतासंबन्धित्वेन निश्चेतुं  
+त्वमह्रसि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -626,6 +889,28 @@ Urged by Rāma to fetch the tokens without delay, Sugrīva brings the garment an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Bring them with all thy speed: delay 
+No more, dear friend, but haste away.'
+
+Thus Ráma spoke. Sugríva hied 
+Within the mountain's caverned side.
+
+Impelled by love that stirred each thought 
+The precious tokens quickly brought, [^gr4_4_6_p2_n1] [^gr4_4_6_p2_n2]
+
+[^gr4_4_6_p2_n1]: The Vedas stolen by the demons Madhu and Kait'abha.
+
+[^gr4_4_6_p2_n2]: Like the wife of a Nága or Serpent- God carried off by an eagle. The enmity between the King of birds and the serpent is of very frequent occurrence. It seems to be a modification of the strife between the Vedic Indra and the Ahi, the serpent or drought-fiend; between Apollón, and the Python, Adam and the Serpent.
+
+And said to Raghu's son, Behold 
+This garment and these rings of gold,
+
+In Ráma's hand with friendly haste 
+The jewels and the robe he placed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -668,6 +953,12 @@ for you are delaying." [4-6-13]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Rāma spoke to that kindly-speaking (_priyavādinam_) Sugrīva: “Bring [them] quickly, O friend (_sakhe_)! Why do you delay (_kimarthaṃ pravilambase_)?”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । ततः सुग्रीववचनश्रवणानन्तरं शीघ्रमानयस्व किमर्थं प्रविलम्बसे इति  
+प्रियवादिनं सुग्रीवमब्रवीत्
 </details>
 </details>
 
@@ -744,6 +1035,22 @@ On taking and bringing the parcel of that upper cloth with the auspicious jewell
 
 **15:** Taking the upper garment (_uttarīyam_) and those ornaments, the Vānara showed them to Rāma, saying, “Behold this (_idaṃ paśyeti_)!”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गहनां दुष्प्रवेशाम् ॥ १४–१७ ॥ रोषितः सञ्जातरोषः ।
+
+उत्तरीयमाभरणानि च । उत्तरीयबद्धानीत्यर्थः ॥ १५–१७ ॥ अलङ्कारमिति जात्येक वचनम् । रोषितः सञ्जातरोषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमुक्तः सुग्रीवः गहनामन्यैर्दुर्गमां शैलस्य गुहां शीघ्रं  
+प्रविवेश
+
+उत्तरीयमिति । वानरः स सुग्रीव उत्तरीयम् आभरणानि च गृहीत्वा इदं पश्येति  
+रामाय दर्शयामास
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -753,6 +1060,15 @@ On taking and bringing the parcel of that upper cloth with the auspicious jewell
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, like the moon by mist assailed, 
+The tear-dimmed eyes of Ráma failed;
+
+That burst of woe unmanned his frame, 
+Woe sprung from passion for his dame.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -799,6 +1115,12 @@ filled moon with overfilling tears. [4-6-16]
 
 Then, upon taking the garment and the auspicious ornaments, [Rāma] became choked and obscured with tears (_bāṣpasaṃruddhaḥ_), like the moon veiled by mist (_nīhāreṇeva candramāḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततो ऽनन्तरं वास आभरणानि च गृहीत्वा नीहारेण चन्द्रमा इव  
+बाष्पसंरुद्धो ऽभवत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -808,6 +1130,12 @@ Then, upon taking the garment and the auspicious ornaments, [Rāma] became choke
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And with his manly strength o'erthrown, 
+He fell and cried, Ah me! mine own!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -851,6 +1179,12 @@ leaving off his courage fell on the ground wailing, 'oh, dear... oh, dear...' [4
 
 Overwhelmed (_dūṣitaḥ_) by tears welling up from his tender love for Sītā (_sītāsnehapravṛttena_), crying “Ah, my beloved (_hā priyeti_)!”, he cast aside his fortitude (_dhairyam utsṛjya_) and fell to the earth.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सीतेति । सीतास्नेहप्रवृत्तेन बाष्पेण दूषितः व्याप्तः स रामः  
+धैर्यमुत्सृज्य हा सीते इति रुदन् सन् क्षितौ न्यपतत्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -868,6 +1202,18 @@ Pressing the ornaments to his heart and hissing like an angered serpent, Rāma s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Again, again close to his breast 
+The ornaments and robe he pressed.
+
+While the quick pants that shook his frame 
+As from a furious serpent came.
+
+On his dear brother standing nigh 
+He turned at length his piteous eye;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -911,6 +1257,12 @@ hissed like a wrathful serpent in a snake pit. [4-6-18]
 
 Pressing that exquisite ornament [bundle of ornaments] (_tam alaṃkāram uttamam_) repeatedly (_bahuśaḥ_) to his heart, he hissed violently (_niśaśvāsa bhṛśam_) like an enraged serpent in its hole (_sarpo bilastha iva roṣitaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हृदीति । तं सीतासंबन्धिनमलङ्कारं बहुशो ऽनेकवारं हृदि कृत्वा बिलस्थो  
+रोषितः सर्प इव भृशमत्यन्तं निशश्वास
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -920,6 +1272,12 @@ Pressing that exquisite ornament [bundle of ornaments] (_tam alaṃkāram uttama
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, while his tears increasing ran, 
+In bitter wail he thus began:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -966,6 +1324,18 @@ piteously. [4-6-19]
 
 With an unbroken stream of tears (_avicchinnāśruvegaḥ_), looking toward Saumitri at his side (_pārśvataḥ_), Rāma began to lament piteously (_paridevayituṃ dīnam_):
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+परिदेवयितुं प्रलपितुम् । दीनमिति क्रियाविशेषणम् ।  
+तथारूपं पूर्वं यथारूपम् अक्षतरूपमित्यर्थः ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अविच्छिन्नेति । अविच्छिन्नाश्रुवेगो रामः पार्श्वतः सौमित्रिं प्रेक्ष्य  
+दीनं यथा भवति तथा परिदेवयितुं विलापयितुं समुपचक्रमे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -975,6 +1345,15 @@ With an unbroken stream of tears (_avicchinnāśruvegaḥ_), looking toward Saum
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Look, brother, and behold once more 
+The ornaments and robe she wore,
+
+Dropped while the giant bore away 
+In cruel arras his struggling prey,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1018,6 +1397,17 @@ body and dropped onto the ground while she is being abducted. [4-6-20]
 
 “Behold, O Lakṣmaṇa, this upper garment (_uttarīyam idam_) and the ornaments cast down upon the ground from her body by Vaidehī while she was being carried off (_hriyamāṇayā_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पश्येति । शरीरात्, अपनीयेति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्विलापाकारमाह-- पश्येति । ह्रियमाणया वैदेह्या संत्यक्तमिदमुत्तरीयं  
+शरीरात् संत्यक्तानि भूषणानि च पश्य, दृष्ट्वा निश्चिन्वित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1027,6 +1417,15 @@ body and dropped onto the ground while she is being abducted. [4-6-20]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Dropped in some quiet spot, I ween, 
+Where the young grass was soft and green;
+
+For still untouched by spot or stain 
+Their former beauty all retain.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1071,6 +1470,23 @@ appear to be in their original shape, indeed." So said Rama to Lakshmana. [4-6-2
 
 “Surely (_dhruvam_) this ornament was dropped by Sītā while being carried off over grassy ground (_śādvalinyāṃ bhūmyām_), for its form is seen to be just as it was (_tathā rūpaṃ hi dṛśyate_) [unbroken].”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अत्र शाद्वलशब्दोन हरिततृणान्युच्यन्ते । स्वार्थे वलजापः । तद्रत्यां भूमौ । मृदु स्थले उत्सृष्टत्वात् तथारूपम् अविकलरूपं दृश्यते ॥ २१–२३ ॥ रामानु०—तथारूपम् पूर्वं यथारूपं तथारूपम् । अक्षतमिति यावत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अत्र शाद्वलशब्देन हरिततृणान्युच्यन्ते । स्वार्थे वलजार्षः । तद्वात्यां  
+भूमौ मृदुस्थले उत्सृष्टत्वात् तथारूपम् अविकलरूपं दृश्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शाद्वलिन्यामिति । ह्रियमाणया सीताया शाद्वलिन्यां वासयुक्तायां भूम्यामिदं  
+भूषणमुत्सृष्टं हि यतः तथारूपं पौर्वकालिकरूपविशिष्टं दृश्यते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1081,6 +1497,18 @@ appear to be in their original shape, indeed." So said Rama to Lakshmana. [4-6-2
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He spoke with many a tear and sigh, 
+And thus his brother made reply:
+
+'The bracelets thou hast fondly shown, 
+And earrings, are to me unknown,
+
+But by long service taught I greet 
+The anklets of her honoured feet.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1141,6 +1569,20 @@ one of his mother. The wife of an elder brother is just another mother.
 
 Thus addressed by Rāma, Lakṣmaṇa spoke these words: “I do not know the armlets (_nāhaṃ jānāmi keyūre_), nor do I know the earrings (_nāhaṃ jānāmi kuṇḍale_)—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स्मर्तुम् ।  
+न्तरमस्तीत्याह—आत्मनेति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । रामेण एवमुक्तो लक्ष्मणः केयूरे अहं न जानामि कुण्डले च न जानामि  
+पूर्वमदृष्टत्वादिति तात्पर्यम्, नूपुरे तु नित्यं पादाभिवन्दनात् हेतोः  
+अभिजानामि इति वाक्यमब्रवीत् । एतेन सीताचरणमन्तरा तदवयवान्तरं लक्ष्मणेन  
+नावलोकितमिति ध्वनितम् । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1159,6 +1601,18 @@ After Lakṣmaṇa recognizes only Sītā's anklets from his daily obeisance at 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then to Sugríva Ráma, best 
+Of Raghu's sons, these words addressed:
+
+'Say to what quarter of the sky 
+The cruel fiend was seen to fly.
+
+Bearing afar my captured wife, 
+My darling dearer tban my life.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1213,6 +1667,25 @@ ferocious looking demon abducted my dear one dearest than my lives, as spotted b
 
 **24:** “Tell me, O Sugrīva, toward what region (_kaṃ deśam_) was she seen by you being carried off (_hriyantī_), my beloved who is dearer to me than life (_mama prāṇapriyā_), abducted by the Rākṣasa of dreadful form?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने षष्ठः सर्गः ॥ ६ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां षष्ठः सर्गः ॥ ६ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः लक्ष्मणोक्तिश्रवणानन्तरं राघवः सुग्रीवमब्रवीत्
+
+तद्वचनाकारमाह-- ब्रूहीति । हे सुग्रीव मम प्राणप्रिया भार्या रक्षसा कं  
+देशं ह्रियमाणा सती त्वया लक्षिता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1222,6 +1695,18 @@ ferocious looking demon abducted my dear one dearest than my lives, as spotted b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Speak, Vánar King, that I may know 
+Where dwells the cause of all my woe;
+
+The fiend for whose transgression all 
+The giants by this hand shall fall.
+
+He who the Maithil lady stole 
+And kindled fury in my soul,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1265,6 +1750,16 @@ troublemaker of mine, where does he live, either... [4-6-25]
 
 “Or where does that Rākṣasa dwell who has inflicted this great calamity (_mahad vyasanadam_) upon me—on whose account (_yannimittam_) I shall destroy all Rākṣasas?
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क्वेति । यन्निमित्तं सर्वान् राक्षसानहं नाशयिष्यामि मैथिलीं हरता अत एव  
+मां रोषयता येनात्मनो जीवितान्ताय मृत्युद्वारमपावृतम् उद्घाटितम् तत् मम  
+व्यसनदं महत् रक्षः क्व वसति । श्लोकद्वयमेकान्वयि ॥ ४।६।२५,२६ ॥
+
+ममेति । येन रजनिचरेण विमध्य वञ्चनया अस्मान् पराभूय वनान्तात् मम दयिततमा  
+हृता तं मम रिपुं यमसंनिधिं वै कथं नयामि इति त्वं कथम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1274,6 +1769,12 @@ troublemaker of mine, where does he live, either... [4-6-25]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Has sought his fate in senseless pride 
+And opened Death's dark portal wide.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1328,6 +1829,17 @@ the doors of his death suicidally. [4-6-26]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then toll me, Vánar lord, I pray, 
+The dwelling of my foe.
+
+And he, beneath this hand, to-day 
+To Yama's halls shall go.' [^gr4_4_6_p3_n1]
+
+[^gr4_4_6_p3_n1]: He means that he has never ventured to raise his eyes to her arms and face, though he has ever been her devoted servant.
+</details>
 
 <details><summary>मूलम्</summary>
 

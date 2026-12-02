@@ -81,6 +81,11 @@ Then Rāghava’s younger brother (_rāghavānujaḥ_), having first helped Mait
 
 Scorched by grief (_śoka-santaptaḥ_), Lakṣmaṇa bade Sumantra along with the chariot (_sumantraṃ caiva sa-ratham_), “Wait here!” (_sthīyatām_), and told the boatman (_nāvikam_), “Push off!” (_prayāhi_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्थीयताम् । अर्वाचीनगङ्गातीरे एवेति शेषः । प्रयाहि । परं तीरमिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -111,6 +116,11 @@ Scorched by grief (_śoka-santaptaḥ_), Lakṣmaṇa bade Sumantra along with t
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, having reached the further shore of the Bhāgīrathī (_tīram upāgamya bhāgīrathyāḥ_), Lakṣmaṇa, with joined palms (_prāñjaliḥ_) and drenched in tears (_bāṣpa-samplutaḥ_), spoke these words to Maithilī:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तीरं परं तीरम् । उवाच । सीतामिति शेषः ।
 </details>
 </details>
 
@@ -146,6 +156,11 @@ _________________
 
 “A mighty dart has pierced my heart (_hṛdgataṃ me mahac chalyam_), O Vaidehī, because by my wise elder brother (_āryeṇa dhīmatā_) I have been made the object of the world’s reproach in this affair (_asmin nimitte ... lokasya vacanīkṛtaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वैदेहि, अस्मिन्निमित्ते यस्माद्धीमताप्यार्येण लोकनिन्दाहेतुभूते क्रूरकार्ये यदहं नियुक्तस्तल्लोकस्य वचनीकृतः । यलोप आर्षः । वचनीयो निन्द्यः कृतः, अतो मे महच्छल्यं हृद्गतं हृदयं प्रविष्टम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -176,6 +191,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Better for me today were death (_śreyo hi maraṇaṃ me ’dya_), or whatever lies beyond death itself (_mṛtyur vā yat paraṃ bhavet_), than that I should be appointed to such a deed as this, condemned by the world (_na cāsminn īdṛśe kārye niyojyo loka-nindite_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं महच्छल्यं प्राप्तवतो मे यन्मरणं तत्रागवस्था मूर्च्छामृत्युर्मुख्यं मरणं वा यद्द्भवेत्तत्परं श्रेयो भवेत् । न च न त्वीदृशे लोकनिन्द्येऽस्मिन्वक्ष्यमाणे कार्येऽहं नियोज्यो नियोक्तुमर्हो भवामि ।
 </details>
 </details>
 
@@ -249,6 +269,17 @@ Alarmed for Rāma’s safety, Sītā commands Lakṣmaṇa to disclose the cause
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding him weeping with joined palms (_rudantaṃ prāñjaliṃ dṛṣṭvā_) and longing for his own death (_kāṅkṣantaṃ mṛtyum ātmanaḥ_), Maithilī, sorely agitated (_bhṛśa-saṃvignā_), spoke these words to Lakṣmaṇa:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शिवमियब्रवीद्धृष्टो हृष्ट इव ।  
+२० ॥ ऽपर्वतस्त्र्यम्बको यथाऽ इति पाठे उपमाद्वयम् । त्र्यम्बक इव पर्वतो हिमवानिवेति वा । अश्वांश्चतुरः ।  
+२३ ॥ जलाशय जलप्रवाहम् ।  
+२५ ॥ मम चिराभिलषितं जाह्नवीतीरमासाद्य किं रुद्यते इत्यन्वयः ।  
+२६ ॥ द्विरात्रं तेन विना कृतः शोकमागतः कच्चित् ।  
+३३ ॥ इति श्रीरामराभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे षट्चत्वारिंशः सर्गः ।  
+४६ ॥ नैषादीं निषादोपनीतां गुहाख्यनिषाद संबन्धिनीमिति वा । समायुक्तां सज्जीकृताम् ।
 </details>
 </details>
 

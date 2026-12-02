@@ -132,6 +132,13 @@ modesty and with joined palms, to Rama.
 
 “O lotus-eyed one (_puṣkarākṣa_), O mighty-armed and broad-chested scorcher of foes! By good fortune (_diṣṭyā_) has this deed been accomplished by you, O best of the upholders of dharma!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कथमुवाचेत्यतः-अब्रवीदिति ।
+
+तं किं करोमीत्युक्तवन्तम् । उपशृण्वतो लक्ष्मणस्य । अग्रे इति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -245,6 +252,11 @@ various kinds, O Vibhishana!"
 
 Having consoled the afflicted Bharata and the illustrious Kausalyā, and having beheld Kaikeyī and Sumitrā, the mother of Lakṣmaṇa,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कृतं प्रयत्नेन कर्म युद्धकर्म यैस्ते । अर्थैर्विचित्रान्नपानवस्त्रादिभिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -300,6 +312,11 @@ having attained the sovereignty in Ayodhyā, gladdened your friends and kinsmen 
 **5–6.**
 
 Defining वंशम्, _Tilaka_ explains that Rāma must establish progeny to protect the realm (राष्ट्रपरिपालननिमित्तं वंशं संतानम्), and _Bhūṣaṇa_ glosses it as the succession of sons and grandsons (पुत्रपौत्रादिपरम्पराम्), recalling Rāma's pre-incarnation vow to rule eleven thousand years on earth. On v. 6, _Tilaka_, citing _Kataka_, explains that worshipping Prajāpati with the horse-sacrifice (तुरगमेधेनेष्ट्वा) yields 'supreme renown' (अनुत्तमं यशः), which is a Vedic name of Prajāpati himself (तस्य नाम महद्यशः इति श्रुतेः). Finally, _Tilaka_ defines त्रिदिवम् as the supreme abode of Viṣṇu (परमपदापेक्षया तृतीयं दिवं परमं लोकम्), which _Śiromaṇi_ identifies as transcendental Sāketa.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अमीभिः सह लङ्का निर्जितेत्यनेन तव लङ्काप्राप्तिर्नान्यपरपराक्रमादेवेत्युक्तम् । प्राणभयं त्यक्त्वा हृष्टैर्युद्धोत्साहवद्भिः ।
 </details>
 </details>
 
@@ -421,6 +438,11 @@ the chiefs of monkey-troops, will feel happy."
 
 Both **Rāma Varmā** (_Tilaka_) and **Govindarāja** (_Bhūṣaṇa_) address why Śiva must point Daśaratha out with the deictic pronoun एषः ('this one here') even though the king is standing directly before Rāma. Because Daśaratha has assumed a transfigured celestial body (देवदेहपरिग्रहेण), he cannot be immediately recognized by his earthly features (अपरिज्ञायमानत्वात् पुरःस्थितोऽप्येष इत्यङ्गुल्या निर्दिश्यते), so Śiva points him out with his finger. _Bhūṣaṇa_ further observes that calling Daśaratha मानुषे लोके गुरुस्तव ('your father in the mortal world') corroborates the Vedic dictum that a father attains true paternal fulfillment through a righteous son.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथा यथान्यायं त्वया कृतज्ञेन नन्द्यमाना निर्वृताः सुखिनो भविष्यन्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -528,6 +550,23 @@ qualities and who merely orders them to kill people in battle."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing the words of Mahādeva, Rāghava, together with Lakṣmaṇa, offered salutation (_praṇāmam akarot_) to his father seated upon the crest of the celestial chariot (_vimānaśikharasthasya_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वां तत्सत्कारसमर्थम् । तेषां च सत्कारप्रियत्वं ज्ञात्वैव त्वां तत्सत्कारे नियुञ्ज इत्याह -त्यागिनमिति । उचितविषय इति शेषः । संगृही-
+
+त्विति । यस्य वचनं मया न कृतं तं त्विति योजना ।  
+१९ ॥ सह द्रष्टुं त्वरते मन इत्यनुषङ्गः ।  
+२० ॥ अनुमानये । कृतानुमतिको यथा भवसि तथा प्रार्थये इत्यर्थः ।  
+२२ ॥ एवमुक्त इति । ऽराघवस्य वचः श्रुत्वा राक्षसेन्द्रो विभीषणः । तद्विमानं समादाय तूर्णं प्रतिनिवर्ततेऽ इति क्वचित्पाठः ।  
+२३ ॥ कूटागारैः शालागृहैः ।  
+२४ ॥ पताकाः सूक्ष्मध्वजाः । हेमकृतपद्मभूषितैः काञ्चनैर्हर्म्यैः । काञ्चनं काञ्चनमयमिव ।  
+२५ ॥ मुक्तामणिभिः कृता गवाक्षा यस्मिंस्तत् ।  
+२८ ॥ उपस्थितं विमानं निवेदयित्वा विज्ञाप्य ।  
+३० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्ड एकविंशाधिकशततमः सर्गः ।  
+१२१ ॥ अविदूरे स्थितत्वादिविशेषणो विभीषणः पुष्पकमुपस्थितमासन्नं कृत्वा तं राममित्युवाच ।  
+सर्वै रतिगुणैर्दानामानादिलक्षणसेनारमणगुणैर्हीनं वृथैवाहवेऽभिहन्तारं घातयन्तं नृपतिं संविग्ना सेना हे नरेश्वर, त्यजति त्यजत्येव । अतो दानादिनाऐते सत्कार्या एवेति भावः ।
 </details>
 </details>
 
@@ -1232,6 +1271,20 @@ Fourteen years (_caturdaśa samāḥ_), O gentle one, have been spent (_niryāti
 **22–24.**
 
 In v. 22, Daśaratha acknowledges that Rāma endured fourteen years (चतुर्दश समाः) in the forest alongside Sītā and Lakṣmaṇa solely out of filial devotion to him (मत्प्रीत्या). In verses 23–24, he summarizes the threefold fruit of Rāma's exile: Rāma's own forest-term is ended (निवृत्तवनवासोऽसि), Daśaratha's pledge of truth has been redeemed (प्रतिज्ञा पूरिता त्वया), and the gods have been satisfied through Rāvaṇa's destruction (देवताः परितोषिताः). He concludes with the paternal benediction that Rāma rule long in harmony with his brothers (भ्रातृभिः सह राज्यस्थो दीर्घमायुरवाप्नुहि).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तारं यथाकालं यथान्यायम् । रत्नादेरिति शेषः ।  
+९ ॥ रत्नार्थैः । रत्नैर्येर्धनेश्च संविभागेन यथार्हमंशकल्पनयेत्यर्थः । सर्ववानरपूजार्थं दिनद्वयं वासः । भारतेऽपि—ऽततस्तीरे समुद्रस्य यत्र शिष्ये स पार्थिवः । तत्रैवोवास धर्मात्मा सहितस्तत्र वानरैः ॥ अथैतान्वानरान्दृष्ट्वा स संमान्याभिपूज्य च । विसर्जयामास तदा रत्नैः संतोष्य सर्वथा ॥ ऽ इत्युक्तम् ।  
+१४ ॥ अधर्मभीरुणोति च्छेदः ।  
+१५ ॥ सेन्द्रा दिवौकसोऽपि न त्वां धर्षयितुं शक्ताः । मत्प्रसादादिति भावः । न तेभ्य एव किल राक्षसानां भयम् ।  
+१८ ॥ मुद्युक्ता हर्षयुक्ताः ।  
+१९ ॥ अभिषेकार्द्रं त्वां दृष्ट्वा तवेव सर्वेषामस्माकं मातरं कौसल्यामभिवाद्य च ।  
+२१ ॥ प्रियात्प्रियतरम् । प्रथमतः कृतकृत्यस्यायोध्याप्रवेशनमेव प्रियम्, तत्रापि सुहृद्भिर्भवद्भिः सहितो भरतादिभिः सह प्रीतिं लप्स्ये । राज्याभिषेकसंतोषं लप्स्ये इत्यर्थः ।  
+परमासनमुत्तभयानम् ।  
+२६ ॥ असंबाधमित्यनेन विमानस्य वैपुल्यमुक्तम् ।  
+२७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीये आदिकाव्ये युद्धकाण्डे द्वाविंशाधिकशततमः सर्गः ।
 </details>
 </details>
 

@@ -112,6 +112,16 @@ Having approached Rāvaṇa there (_tatra rāvaṇam āsādya_), surrounded by h
 
 “Dear child Rāvaṇa (_vatsa rāvaṇa_), I am pleased with your son in battle (_tuṣṭo ’smi putrasya tava saṃyuge_)! Oh, the grandeur of his valor (_aho ’sya vikramaudāryam_)—he is equal to you, or even greater (_tava tulyo ’dhiko ’pi vā_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अहोऽस्येति संधिरार्षः । तव तुल्यः । एष इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अहोस्येति संधिरार्षः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -142,6 +152,16 @@ Having approached Rāvaṇa there (_tatra rāvaṇam āsādya_), surrounded by h
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Indeed, by your own fiery might (_svena tejasā_) the entire triple world has been conquered by you (_jitaṃ hi bhavatā sarvaṃ trailokyam_); your vow has been brought to fruition (_kṛtā pratijñā saphalā_), and I am delighted with your own son (_prīto ’smi svasutena vai_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्रींल्लोकाञ्जेष्यामीति या प्रतिज्ञा कृता सा सफला जाता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वसुतेन स्वसुतबलेन । त्वया कृता प्रतिज्ञा चतुरो दिक्पालान् जेष्यामीति कृता प्रतिज्ञा ॥ ८-१४ ॥
 </details>
 </details>
 
@@ -244,6 +264,11 @@ When Brahmā asks for Indra’s release and offers a boon in return, Indrajit de
 
 “Therefore, O mighty-armed one (_mahābāho_), let Mahendra, the chastiser of Pāka (_mahendraḥ pākaśāsanaḥ_), be released (_tan mucyatām_)! And for his liberation (_asya mokṣaṇārthāya_), what shall the denizens of heaven bestow (_kiñ cāsya mokṣaṇārthāya prayacchantu divaukasaḥ_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तन्मुच्यतां त्रिदशानां वशे स्थापितत्वात्तायत एवार्थस्य त्वत्संपाद्यत्वादिति भावः । अस्य मोक्षणार्थाय । अन्यदप्यभीष्टं दिवौकसः किं प्रयच्छन्तु तद्वदेति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -311,6 +336,18 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Among quadrupeds, sky-farers, or other creatures of mighty vigor (_catuṣpadāṃ khecarāṇām anyeṣāṃ vā mahaujasām_), and among trees, shrubs, bushes, creepers, grasses, stones, and mountains (_vṛkṣa-gulma-kṣupa-latā-tṛṇopala-mahībhṛtām_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वामरत्वं सर्वतोनिमित्तात्सर्वस्मिन्नपि काले मरणराहित्यं मत्स्सृष्टप्राणिनां नास्ति ।
+
+तान्प्राणिन आह-पक्षिण इति । महौजसो भूता द्विपादाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इत्यादिसार्धमेकं वाक्यम् ॥ सर्वामरत्वं सर्वस्मादपि निमित्तात्सर्वस्मिन्नपि काले मरणराहित्यं भुवि मत्सृष्टप्राणिनां नास्ति पक्ष्यादिभ्यो यन्मरणम् ॥ १५-१६ ॥
 </details>
 </details>
 
@@ -398,6 +435,20 @@ _________________
 
 **13:** Then Meghanāda of mighty strength (_meghanādo mahābalaḥ_) spoke to him standing there (_tatrastham_): “Or else, let that fulfillment be heard (_śrūyatāṃ vā bhavet siddhiḥ_) in exchange for Śatakratu’s release (_śatakratu-vimokṣaṇe_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्रूयतां वेति । वाथवा सर्वामरत्वासंभवे शतक्रतुविमोक्षणे तद्रपान्निमित्ताद्या मे सिद्धिः काङ्क्षिता सा श्रूयताम् ।
+
+तदेवाह-ममेष्टमिति । तदा मे स्याद्विनाशनं नान्यदेत्येवंरूपं ममेष्टमित्यग्रिमेण संबन्धः । नित्यशो नियमेन मन्त्रैस्तत्पूर्वकं हव्यैः पावकं संपूज्य शत्रुनिर्जयकाङ्क्षिणः सङ्ग्राममवतर्तुं प्रवेष्टुं वाञ्छतो ममाश्वयुक्तो रथो विभावसोस्तत्कालमुत्तिष्ठेत् । तत्स्थस्य तद्रथे तिष्ठतो ममामरता च स्यादेव । एष मे निश्चितो वरः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्वोक्तविवरणमेतत् श्रूयतामिति । वा अथवेत्यर्थः । सर्वामरत्वाभावेपि शतक्रतुविमोक्षणे तन्निमित्तं मया सिद्धिः कांक्षिता सा श्रूयताम् ॥ १७ ॥
+
+नित्यशो नियमेन । हव्यैः पावकं संपूज्य शत्रुनिर्जयकाङ्क्षिणः संग्राममवतर्तुं प्रवेष्टुं वाञ्छतो ममाश्वयुक्तो रथो विभावसोरग्नेः तत्कालमुत्तिष्ठेत तत्स्थस्य मे संग्रामे अमरता स्यादेव एष मे निश्चयो वरः ॥ १८-१९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -428,6 +479,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Desiring to vanquish my foes (_śatru-nirjaya-kāṅkṣiṇaḥ_) and descend into battle (_saṅgrāmam avatartum_), it is my wish (_mameṣṭam_) that whenever I duly worship the Fire (_nityaśo ... sampūjya pāvakam_) with oblations and mantras (_harvyair mantraiḥ_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्मिन्सङ्ग्रामिकयागेऽपेक्षितं यज्जप्यहोमम् । समाहारद्वन्द्वः । तस्मिन्नसमाप्ते यदि युध्येयं युद्धं कुर्यां तदा मे विनाशनं स्यादिति ममेष्टमित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्मिन् सांग्रामिकयागे अपेक्षिते विभावसौ जप्यहोमे चासमाप्ते तु विघ्नवशादसमाप्ते तु यदि युध्येयं तदैव संग्राम एव विनाशनं भवत्विति ममेष्टमिति संबन्धः । प्रकारान्तरेण विनाशो माभूदित्यर्थः ॥ २० ॥
 </details>
 </details>
 
@@ -462,6 +523,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “—a horse-yoked chariot shall rise for me out of the Fire (_aśva-yukto ratho mahyam uttiṣṭhet tu vibhāvasoḥ_); standing upon it, may I possess immortality (_tatsthasyāmaratā syān me_)! This is my fixed boon (_eṣa me niścayo varaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मयात्रैतद्वरं लोकविलक्षणं प्राप्यत इति विस्मयते – सर्व इत्यादि । प्रवर्तितं प्रकीर्तितं । दातव्यत्वेनेति शेषः ॥ २१-२२ ॥
 </details>
 </details>
 
@@ -525,6 +591,16 @@ _________________
 
 “For every man, O Lord, solicits immortality through austerity (_sarvo hi tapasā deva vṛṇoty amaratāṃ pumān_); yet by prowess alone (_vikrameṇa mayā tu_) has this immortality been set forth by me (_etad amaratvaṃ pravartitam_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भ्रष्टामराणां द्युतिर्यस्य सः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भ्रष्टामरद्युतिः भ्रष्टामराणां देवानां द्युतिर्यस्य स तथा ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -555,6 +631,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “So be it!” (_evam astv iti_)—those words did the Lord, the Grandfather, speak to him (_taṃ cāha vākyaṃ devaḥ pitāmahaḥ_); thereupon Śakra was released by Indrajit (_muktaś cendrajitā śakraḥ_), and the gods returned to heaven (_gatāś ca tridivaṃ surāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हे शतक्रतो, एवमिदानीं शोचन्निति शेषः । तादृशो भवान्पुरा सुदुष्कृतं किमु करोति स्म कस्मात्कृतवानसि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हे शतक्रतो एवमिदानीं शोचन्भवान् पुरा सुदुष्करं किमु करोति स्म । कस्मात्कृतवानसीत्यर्थः ॥ २४ ॥
 </details>
 </details>
 
@@ -595,6 +681,16 @@ Seeing the freed Indra sunken in dejection and brooding over his humiliation, Br
 
 Meanwhile, O Rāma (_etasminn antare rāma_), Indra—dejected (_dīnaḥ_), stripped of his robes and radiance (_bhraṣṭāmbara-dyutiḥ_), and his spirit overwhelmed with anxiety (_cintā-parītātmā_)—fell deep into brooding contemplation (_dhyāna-tatparatāṃ gataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु किं मया कृतं तत्राह—अमरेन्द्रेति । वर्णो देहकान्तिः । एकविधदेहकान्तयः । समाभाषाः समवचनाः । एकरूपाः समानवयोवस्थाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एतादृशदुःखबीजं मया कृतमित्यत्राह – अमरेन्द्रेत्यादि । एकवर्णाः समाभाषाः एकरूपकान्तिस्वराः । एकरूपाः समानवयोवस्थकालाः ॥ २५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -626,6 +722,16 @@ Meanwhile, O Rāma (_etasminn antare rāma_), Indra—dejected (_dīnaḥ_), str
 
 Beholding him in that state (_taṃ tu dṛṣṭvā tathābhūtam_), Lord Prajāpati spoke to him (_prāha devaḥ prajāpatiḥ_): “O Śatakratu, why did you commit of old (_śatakrato kim u purā karoti sma_) so grievous a misdeed (_suduṣkṛtam_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दर्शने रूपलक्षणे वर्णादौ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दर्शने सौन्दर्ये लक्षणे नयनाद्यवयवसौष्ठवे च तासां विशेषो नासीत् । ततोहमिति । एकाग्रमनाः सावधानः सन्ताःप्रजा उद्दिश्य पर्यचिन्तयं । तासां विशेषकरणप्रकारमचिन्तयं वा ॥ २६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -656,6 +762,11 @@ Beholding him in that state (_taṃ tu dṛṣṭvā tathābhūtam_), Lord Praj�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O Lord of the Immortals (_amarendra_), many creatures were created by me of old, O mighty one (_mayā bahvyaḥ prajāḥ sṛṣṭās tathā prabho_), uniform in complexion (_ekavarṇāḥ_), uniform in speech (_samābhāṣāḥ_), and uniform in form in every respect (_ekarūpāś ca sarvaśaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तासां विशेषार्थं किंचित्किंचिदङ्गवैकल्यप्रयुक्तपरस्परवैलक्षण्य सिद्ध्यर्थमेकां स्त्रियं विनिर्ममे निर्मितवानस्मि । प्रत्यङ्गं अङ्गमङ्गं यद्यद्विशिष्टं सारभूतं सौन्दर्यं तत्तदुद्धृतम् ॥ २७ ॥
 </details>
 </details>
 
@@ -694,6 +805,16 @@ Beholding him in that state (_taṃ tu dṛṣṭvā tathābhūtam_), Lord Praj�
 
 **23:** “So, in order to establish distinction among them (_tāsāṃ viśeṣārtham_), I fashioned a single woman (_striyam ekāṃ vinirmame_); whatever was preeminent in every limb of created beings (_yad yat prajānāṃ pratyaṅgaṃ viśiṣṭam_), all that was drawn forth (_tat tad uddhṛtam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्प्रभवं वैरूप्यप्रभवम् । हल्यं निन्द्यत्वम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रूपगुणैः प्रत्यङ्गमुद्धृतैः सौन्दर्यगुणैः । अहल्या नामाङ्गना काचिद्विनिर्मिता ॥ २८-२९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -724,6 +845,16 @@ Beholding him in that state (_taṃ tu dṛṣṭvā tathābhūtam_), Lord Praj�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Thereupon, out of those qualities of beauty, the woman Ahalyā was fashioned by me (_rūpa-guṇair ahalyā strī vinirmitā_): here _hala_ denotes ugliness (_halaṃ nāmeha vairūpam_), and _halya_ is what springs therefrom (_halyaṃ tatprabhavaṃ bhavet_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कस्यैषा भविष्यति । भार्येति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भविष्यतीति कस्यैषापत्नी भविष्यतीति चिन्ताऽभवत् । तत्तुल्यवराभावादिति भावः ॥ ३० ॥
 </details>
 </details>
 
@@ -764,6 +895,16 @@ Brahmā recounts how, naming her Ahalyā, he entrusted her to the great sage Gau
 
 “Because no blemish exists in her (_yasmān na vidyate halyam_), therefore is she famed as Ahalyā (_tenāhalyeti viśrutā_); ‘Ahalyā’ was the name proclaimed for her by me, O Śakra (_ahalyeti mayā śakra tasyā nāma pravartitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्थानाधिकतया देवाधिपतित्वरूपाधिकस्थानप्राप्त्या हेतुना विनापि मदनुमतिं ममैषा पत्नीति जानीषे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्थानाधिकतया त्रैलोक्याधिपतित्वेन हेतुनेत्यर्थः । ममैषा पत्नीति मनसा जानीषे । अस्मदनुमतिं विना तां प्रार्थितवानसीत्यर्थः ॥ ३१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -795,6 +936,16 @@ Brahmā recounts how, naming her Ahalyā, he entrusted her to the great sage Gau
 
 “When that woman had been created, O Lord of the Gods, bull among celestials (_nirmitāyāṃ ca devendra tasyāṃ nāryāṃ surarṣabha_), this anxiety arose in me (_mama cintā tato ’bhavat_): ‘Whose shall she become?’ (_bhaviṣyatīti kasyaiṣā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निर्यातिता पुनः प्रत्यर्पिता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निर्यातिता पुनः प्रत्यर्पिता ॥ ३२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -825,6 +976,16 @@ Brahmā recounts how, naming her Ahalyā, he entrusted her to the great sage Gau
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Yet you, O Śakra, O mighty Purandara (_tvaṃ tu śakra ... prabho ... purandara_), imagined in your mind regarding that woman (_jānīṣe manasā_): ‘By virtue of my preeminent station, she is my wife!’ (_sthānādhikatayā patnī mamaiṣeti_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्थैर्यं जितेन्द्रियत्वं तपोविषयां सिद्धिं च ज्ञात्वा स्पर्शिता भार्यात्वेन दत्ता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्थैर्यं जितेन्द्रियत्वं तपसि तपोविषये । स्पर्शिता दत्ता ३३-३६ ॥
 </details>
 </details>
 
@@ -1122,6 +1283,16 @@ Caught violating Ahalyā, Indra is cursed by the enraged Gautama to fall into an
 
 “She was violated by you, O Śakra (_sā tvayā dharṣitā śakra_), afflicted as you were with lust and wrath (_kāmārtena samanyunā_); and you were then beheld (_dṛṣṭas tvaṃ ca tadā_) in that hermitage by that supreme seer (_tena hy āśrame paramarṣiṇā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दशाभागोऽवस्थाभेद ऐश्वर्यरूपस्तस्य विपर्ययं बन्धनरूपां विपरीतावस्थाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दशाभागविपर्ययं दशाभागोऽवस्थाविशेषः तस्य विपर्ययं सहजसात्त्विकावस्थाविपर्य -यमित्यर्थः ॥ ३७-३८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1184,6 +1355,16 @@ Caught violating Ahalyā, Indra is cursed by the enraged Gautama to fall into an
 
 “‘Since my wife has been fearlessly violated by you (_yasmān me dharṣitā patnī tvayā ... nirbhayam_), O Vāsava, therefore in battle, O King (_tasmāt tvaṃ samare rājan_), you shall fall into an enemy’s hands (_śatru-hastaṃ gamiṣyasi_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अयं तु भावः । जारभाव इत्यर्थः । मानुषेष्वपि शास्त्राधिकारिष्वपि भविष्यति । राज्ञस्तव दोषादित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अयं भावः मानुषेष्वपि शास्त्राधिकारिष्वपि भविष्यति । राज्ञस्तव दोषादिति भावः ॥ ३९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1215,6 +1396,18 @@ Caught violating Ahalyā, Indra is cursed by the enraged Gautama to fall into an
 
 “‘Moreover, this wicked practice (_ayaṃ tu bhāvo durbuddhe_) which has been set in motion here by you (_yas tvayeha pravartitaḥ_) shall surely spread even among the worlds of men (_mānuṣeṣv api lokeṣu bhaviṣyati na saṃśayaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लोकविलक्षणक्रिययायं मे वरलाभ इत्याह—सर्वो हीति ।  
+२० ॥ तासां विशेषार्थं किंचित्किंचिदङ्गवैकल्यप्रयुक्तपरस्परवैलक्षण्यसिद्धयर्थम् ।  
+तत्रार्थमिति । यो जारभावेन पापस्य कर्ता तत्र पुरुषे पापस्यार्धं निपत्तिष्यति । त्वय्यर्धम् । स्थावरं स्थिरम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र जारभावे यो धर्मः समुत्थास्यति तस्य यः कर्ता तत्र पुरुषे तस्याधर्मस्यार्धं निपतिष्यति त्वय्यर्धं निपतिष्यतीत्यर्थः । राजा राष्ट्रकृतं पापं इति न्यायात् । स्थावरं स्थिरं । स्थानं पदम् ॥ ४० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1245,6 +1438,11 @@ Caught violating Ahalyā, Indra is cursed by the enraged Gautama to fall into an
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Of that sin, half shall fall upon whoever commits it (_tatrārdhaṃ tasya yaḥ kartā_), and half shall fall upon you (_tvayy ardhaṃ nipatiṣyati_); nor shall your station ever remain secure (_na ca te sthāvaraṃ sthānaṃ bhaviṣyati_)—of that there is no doubt!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न केवलं तवैवास्थिरत्वं अपितु अन्यस्यापि जारस्येत्याह- यश्चेति ॥ हे सुरेन्द्र य एवं जारः स्यात्सोपि ध्रुवो मा भविष्यतीत्यर्थः ॥ ४१-४३ ॥
 </details>
 </details>
 
@@ -1291,6 +1489,11 @@ Rebuking Ahalyā, Gautama decrees that her unique beauty shall vanish and be dis
 
 **37:** “Then, harshly upbraiding his wife (_tāṃ tu bhāryāṃ sa nirbhartsya_), that sage of mighty austerity spoke (_so ’bravīt sumahātapāḥ_): ‘O ill-conducted woman (_durvinīte_), perish in beauty right beside my hermitage (_vinidhvaṃsa mamāśrama-samīpataḥ_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रूपेति ॥ ममाश्रमसमीपतो यस्मात्त्वमनवस्थिता तस्मादेवैतत्पर्यन्तं त्वमेकैव रूपवतीति यत् स्थितं तन्न भविष्यति ॥ ४४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1321,6 +1524,11 @@ Rebuking Ahalyā, Gautama decrees that her unique beauty shall vanish and be dis
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Since, endowed with beauty and youth (_rūpa-yauvana-sampannā_), you have proved unfaithful (_yasmāt tvam anavasthitā_), therefore it shall no longer be that you alone are beautiful in the world (_tasmād rūpavatī loke na tvam ekā bhaviṣyati_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तद्रूपं प्रसिद्धं तव सौन्दर्यं सर्वाः प्रजाः स्त्रियः गमिष्यन्तीति । विभ्रमः काममोहः ॥ ४५-५२ ॥
 </details>
 </details>
 
@@ -1545,6 +1753,11 @@ _________________
 
 “Therefore, O mighty-armed one (_mahābāho_), remember that misdeed committed by you (_duṣkṛtaṃ yat tvayā kṛtam_)! Through that alone have you fallen into an enemy’s grasp (_tena tvaṃ grahaṇaṃ śatror yāto_), and by no other cause, O Vāsava (_nānyena vāsava_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नान्येनेति । नतु हेत्वन्तरेणेत्यर्थः ॥ ५३-५४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1577,6 +1790,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Swiftly, with a thoroughly composed mind (_śīghraṃ ... susamāhitaḥ_), perform a sacrifice dedicated to Viṣṇu (_yaja yajñaṃ tvaṃ vaiṣṇavam_)! Purified by that sacrifice (_pāvitas tena yajñena_), you shall then ascend to heaven (_yāsyase tridivaṃ tataḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आर्यकेण मातामहेन । नीतः महोदधौ सन्निहितः सम्यङ् निहितः निक्षिप्तः ॥ ५५-५७ ॥
 </details>
 </details>
 
@@ -1679,6 +1897,11 @@ Hearing this (_etac chrutvā_), Mahendra duly offered the Vaiṣṇava sacrifice
 
 Such indeed is that strength of Indrajit (_etad indrajito nāma balam_) which has been recounted by me (_yat kīrtitaṃ mayā_); by him was the Lord of the Gods himself vanquished (_nirjitas tena devendraḥ_)—what then of other creatures (_prāṇino ’nye tu kiṃ punaḥ_)?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामः अगस्त्यवचः श्रुत्वा आश्चर्यमित्यब्रवीत् । तथा लक्ष्मणः तथा वानरराक्षसाश्चाब्रु -वन्नित्यनुषङ्गः ॥ ५८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1709,6 +1932,11 @@ Such indeed is that strength of Indrajit (_etad indrajito nāma balam_) which ha
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing Agastya’s words (_agastya-vacanaṃ śrutvā_), Rāma and Lakṣmaṇa then exclaimed (_rāmaś ca lakṣmaṇaś cābravīt tadā_), “How marvelous!” (_āścaryam iti_)—and so too did the vānaras and rākṣasas (_vānarā rākṣasās tadā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हे राम अगस्त्यस्तु आश्चर्यं यदृष्टं पुरातनमब्रवीत्तत्सर्वं मया दृष्टं इदानीमहं स्मारितोस्मि । विभीषणसंवादेन सर्वस्यागस्त्योक्तस्य सत्यत्वं दर्शितम् ॥ ५९-६१ ॥
 </details>
 </details>
 

@@ -82,6 +82,16 @@ _________________
 
 Then, at stainless dawn (_tataḥ prabhāte vimale_), at that appointed hour, the bold rākṣasa went forth from the city (_tasmin kāle sa rākṣasaḥ nirgatas tu purād dhīraḥ_), impelled by the quest for edible prey (_bhakṣyāhāra-pracoditaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भक्ष्यस्याहार आहरणं तेन प्रचोदितः प्रेरितः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भक्ष्याहारप्रचोदितः भक्ष्यस्याहारः आहरणं तेन प्रचोदितः ॥ २-४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -197,6 +207,11 @@ _________________
 
 **6:** “Thousands of armed men just like you, O vilest of mortals (_īdṛśānāṃ sahasrāṇi sāyudhānāṃ narādhama_), have been devoured by me in wrath (_bhakṣitāni mayā roṣāt_); why do you court your own doom (_kālam ākāṅkṣase nu kim_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किमनेन । आयुधेनेत्यर्थः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -239,6 +254,11 @@ _________________
 
 “And this meal of mine is now made complete by him, O vilest of men (_āhāraś cāsya sampūrṇo mamāyaṃ puruṣādhama_); why have you come of your own accord today and entered my very mouth, O wicked-minded one (_svayaṃ praviṣṭo ’dya mukhaṃ katham āsādya durmate_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+खयमासाद्यागत्य मम मुखं कथमद्य प्रविष्टोऽसि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -273,6 +293,13 @@ _________________
 
 As that demon spoke thus and laughed again and again (_tasyaivaṃ bhāṣamāṇasya hasataś ca muhur muhuḥ_), the valorous Śatrughna shed tears out of blazing wrath (_śatrughno vīrya-sampanno roṣād aśrūṇy avāsṛjat_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनेन आयुधेन ॥ ५-७ ॥
+
+रोषादिति । दुःखानन्दाभ्यामिव रोषाप्यश्रु जायते ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -306,6 +333,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 From all the limbs of that great-souled Śatrughna, overcome with fury (_tasya roṣābhibhūtasya śatrughnasya mahātmanaḥ_), rays composed of fiery brilliance burst forth (_tejomayā marīcyas tu sarva-gātrair viniṣpatan_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गात्रैर्विनिष्पतन्विनिरपतन् । मरीच्यो मरीचयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गात्रैः विनिष्पतन्निति । गात्रेभ्योविनिष्पतन्नित्यर्थः ॥ ९-११ ॥
 </details>
 </details>
 
@@ -417,6 +454,16 @@ _________________
 
 “Grant single combat, then, to me who am eager for battle (_tasya me yuddha-kāmasya dvandva-yuddhaṃ pradīyatām_); you are the foe of all living beings (_śatrus tvaṃ sarva-bhūtānām_)—you shall not depart alive from me (_na me jīvan gamiṣyasi_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मे मत्तो जीवन्न गमिष्यसि
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मे मत्तो जीवन्न गमिष्यसि ॥ १२-१३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -450,6 +497,14 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 While he spoke thus (_tasmiṃs tathā bruvāṇe tu_), the rākṣasa, laughing mockingly as it were (_rākṣasaḥ prahasann iva_), replied to that foremost of men (_pratyuvāca nara-śreṣṭham_): “By good fortune have you arrived, O wicked-minded one (_diṣṭyā prāpto ’si durmate_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१८ ॥ चिरायमाणे विलम्बं कुर्वाणे ।  
+२२ ॥ अथ श्रुतशूलबलं प्रति स्वविजयसंदेहनिवृत्तय आह—श्वः प्रभाते इति ।  
+२६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्ड सप्तषष्टितमः सर्गः ।  
+६७ ॥ अथ प्रातःकाले लवणे कचिद्रते मधापुरद्वारं निरुध्य स्थितेन शत्रुघ्नेन मध्याह्ने प्रतिनिवृत्तस्य युद्धायाह्वानम्—कथामिति । तेषां वचः शृण्वानस्य शत्रुघ्नस्य रजनी व्यतीता ।
 </details>
 </details>
 
@@ -485,6 +540,11 @@ _________________
 
 “My maternal aunt’s brother was Rāvaṇa, sovereign of the rākṣasas (_mama mātṛ-ṣvasur bhrātā rāvaṇo rākṣasādhipaḥ_); he was slain by Rāma for the sake of a woman, O dull-witted vilest of men (_hato rāmeṇa durbuddhe strī-hetoḥ puruṣādhama_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मम मातृष्वसुरिति ॥ अयमर्थः पूर्वमुक्तः ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -519,6 +579,11 @@ _________________
 
 “All that destruction of Rāvaṇa’s lineage was endured by me (_tac ca sarvaṃ mayā kṣāntaṃ rāvaṇasya kula-kṣayam_), putting contempt foremost (_avajñāṃ purataḥ kṛtvā_)—and you all in particular were tolerated by me (_mayā yūyaṃ viśeṣataḥ_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मयावज्ञां पुरतः कृत्वा यूयं विशेषतः क्षान्ता इति संबन्धः । मया पूर्वं विशेषत इति पाठान्तरम् ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -552,6 +617,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For all of them—those past, those yet to come, and you too, O vilest of men (_bhūtāś caiva bhaviṣyāś ca yūyaṃ ca puruṣādhamāḥ_)—have been slain by me or scorned like a blade of grass (_nihatāś ca hi me sarve paribhūtās tṛṇaṃ yathā_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भूताश्च भविष्याश्च वर्तमानाश्च पुरुषाः सर्वेपि मे मया निहताः । केचित्परे तृणं यथा भवति तथा परिभूताश्च । अलक्षीकृताश्च ॥ १६ ॥
 </details>
 </details>
 
@@ -628,6 +698,13 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Swiftly Śatrughna replied to him (_tam uvācāśu śatrughnaḥ_): “Where shall you go alive from me (_kva me jīvan gamiṣyasi_)? An enemy encountered by chance must never be let go by a man of resolute spirit (_śatrur yadṛcchayā dṛṣṭo na moktavyaḥ kṛtātmanā_)!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यादृशं तुभ्यमीप्सितं तादृशं युद्धं दास्यामि । सज्जये यावदायुधमिति । आयुधं गृहीत्वा सज्जयिष्ये तावत्तिष्ठेत्यर्थः ॥ १७ ॥
+
+तं आयुधं जिघृक्षुमित्यर्थः ॥ १८ ॥
 </details>
 </details>
 
@@ -713,6 +790,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Therefore take one last good look at the world of the living (_tasmāt sudṛṣṭaṃ kuru jīva-lokam_)! With sharp, varied arrows I am dispatching you (_śaraiḥ śitais tvāṃ vividhair nayāmi_) straight toward the abode of Yama—you wicked foe of the three worlds and of Rāghava (_yamasya gehābhimukhaṃ hi pāpaṃ ripuṃ trilokasya ca rāghavasya_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रसरं अवकाशं । शूलग्रहणार्थमित्यर्थः ॥ १९-२० ॥
 </details>
 </details>
 

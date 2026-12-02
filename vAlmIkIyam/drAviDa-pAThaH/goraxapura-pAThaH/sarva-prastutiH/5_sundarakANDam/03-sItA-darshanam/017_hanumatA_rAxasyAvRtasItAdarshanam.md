@@ -40,6 +40,12 @@ As the lotus-white full moon ascends the dark-blue sky and aids Hanumān with it
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 1–2)</summary>
+
+His pitying eyes with tears bedewed, 
+The weeping queen again he viewed,
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः कुमुदखण्डाभो निर्मलं निर्मलोदयः ।  
@@ -84,6 +90,18 @@ the clear sky like a swan obtaining blue water.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the moon, shining like a cluster of white water-lilies (_kumudakhaṇḍābhaḥ_) and spotless in its rising (_nirmalodayaḥ_), advanced into the cloudless sky (_nirmalaṃ nabhaḥ_) like a swan entering dark-blue water (_haṃso nīlam ivodakam_).
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । नभः प्रजगाम आकाशपरभागं प्राप्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हनुमत्कर्तृकस्पष्टदर्शनं वर्णयितुमाह तत इति । कुमुदखण्डाभः  
+कुमुदसमूहसदृशः निर्मलोदयः चन्द्रः निर्मलं नभः प्रजगाम । तत्र दृष्टान्तः,  
+हंसो नीलमुदकमिव
 </details>
 </details>
 
@@ -137,6 +155,27 @@ That moon with a peaceful glow served Hanuma with cool rays as though performing
 
 Rendering assistance, as it were (_sācivyam iva kurvan_), with its radiance, the spotless-rayed moon served (_siṣeve_) the son of the Wind with its cool beams (_raśmibhiḥ śītaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+साचिव्यमिव सीतादर्शनादौ प्रभया स्वकान्त्या साचिव्यमिव साहायकमिव । दिवा क्वचिदेकान्तप्रदेशे स्थितत्वान्निद्राव्याकुलत्वाच्च न सम्यग्राक्षसीनां सीतायाश्च दर्शनम् । रात्रौ चन्द्रोदये सति तु पुनः समीपदेश आगत्य स्थितस्य सम्यक्सर्वदर्शनम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+साचिव्यमिति । सीता दर्शनादौ प्रभया स्वकान्त्या साचिव्यमिव साहाय्यमिव, दिवा कचिदेकान्तप्रदेशे स्थितत्वान्निद्राव्याकुलत्वाच्च न सम्यग्राक्षसीनां सीतायाश्च दर्शनम्, रात्रौ चन्द्रोदये सति तु पुनः समीपदेशे आगत्य स्थितस्य सम्यक् सर्वदर्शनम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+साचिव्यमिति । सीतादर्शनादौ प्रभया स्वकान्त्या साचिव्यमिव साहाय्यमिव, दिवा क्वचिदेकान्तप्रदेशे स्थितत्वान्निद्राव्याकुलत्वाच्च न सम्यग्राक्षसीनां सीतायाश्च दर्शनम्, रात्रौ चन्द्रोदये सति तु पुनः समीपदेशे आगत्य स्थितस्य सम्यक् सर्वदर्शनम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+साचिव्यमिति । शीतै रश्मिभिरुपलक्षितः निर्मलप्रभश्चन्द्रमाः प्रभया  
+स्वकान्त्या साचिव्यं साहाय्यमिव कुर्वन् पवनात्मजं सिषेवे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -148,6 +187,12 @@ Rendering assistance, as it were (_sācivyam iva kurvan_), with its radiance, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 3–4)</summary>
+
+And saw around the prisoner stand 
+Her demon guard, a fearful band.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -185,6 +230,34 @@ a ship sinking down in water due to weight.
 
 He then beheld Sītā, whose face resembled the full moon (_pūrṇacandranibhānanām_), weighed down as though by loads of grief (_śokabhārair iva nyastām_) like a boat weighed down by heavy cargo upon the water.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शोकभारैर्न्यस्तामधोनीतामिव निमज्जमानामिव ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स इति । शोकभारैर्न्यस्तामिव आक्रान्तामिव स्थिताम् । अत एव भारैर्न्यस्तां नाविमिव स्थिताम् ।  
+शोकभारैः स०-कुमुदषण्डाभः कुमुदानां श्वेतोत्पलानां षण्डः समूहः तस्यामेवाभा यस्येति वा । तस्य आ सम्यक् भा कान्तिर्यस्मादिति वा । " सिते कुमुदकैरवे " इत्यमरः । निर्मलं स्वच्छम् । नीलमिवोदकमियनेन गगने नैःस्यमपि ध्वनितम् । आकाशे नैःस्यं च " आकाशो नीलिमोदेति " इति श्रुतेः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । शोकभारैर्न्यस्तामिव आक्रान्तामिव स्थिताम् । अत एव भारैर्न्यस्ता  
+नावमिव स्थिताम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शोकभारैः न्यस्तामिव अधोनीतामिव मज्जमानामिवेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स हनूमान् शोकभारैः न्यस्तां नतामिव अत एव भारैर्न्यस्तामम्भसि  
+नावमिव प्रतीयमानां सीतां ददर्श
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -221,6 +294,22 @@ _________________
 
 Desiring to behold Vaidehī closely (_didṛkṣamāṇo vaidehīm_), Hanumān, son of Māruta, saw nearby (_avidūrasthāḥ_) female _rākṣasīs_ of dreadful appearance (_ghoradarśanāḥ_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिदृक्षमाणः प्रकटतया तां द्रष्टुमिच्छुः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+दिदृक्षमाण इत्यादि । शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दिदृक्षमाण इति । वैदेहीं दिदृक्षमाणो ऽत्यन्तमवलोकनेच्छुः हनूमान्  
+अविदूरस्थाः राक्षसीः ददर्श
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -232,6 +321,15 @@ Desiring to behold Vaidehī closely (_didṛkṣamāṇo vaidehīm_), Hanumān, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Some earless, some with ears that hung 
+Low as their feet and loosely swung:
+
+Some fierce with single ears and eyes, 
+Some dwarfish, some of monstrous size:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -249,6 +347,32 @@ Desiring to behold Vaidehī closely (_didṛkṣamāṇo vaidehīm_), Hanumān, 
 
 [He saw] one single-eyed (_ekākṣīm_), one single-eared (_ekakarṇām_), and one with ears serving as her mantle (_karṇaprāvaraṇām_); one earless (_akarṇām_), one spike-eared (_śaṅkukarṇām_), and one with a nose breathing up against her forehead (_mastakocchvāsanāsikām_);
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+जनयतीति वचनविपरिणामेन सम्बन्धः ।  
+३२ ॥ इति श्रीगोविन्दराज° श्रीरामायणभूषणे शृङ्गारतिलकाख्याने सुन्दरकाण्डव्याख्याने षोडशः सर्गः ।  
+१६ ॥ तत इत्यादि । प्रजगाम प्रकर्षेण जगाम, आकाशपरभागं प्राप्त इत्यर्थः ।  
+३१ ॥ इत्येवमिति । सीतेयमित्येव इयं सीतैवेति जातबुद्धिः तामेव बुद्धिं संश्रित्य ततःपरानुष्ठेयाचिकीर्षया शिंशपावृक्ष एव निषसाद । तद्रात्रिशेषं परादिनं च स्थित इत्यर्थः । एवञ्च सरावणान्तःपुरा सर्वापि लङ्का यामत्रयेण समुद्र लङ्घनदिनरात्रावेव विचिता । तुर्ये यामे अशोकवनिकाप्रवेश इति बोध्यम् ।  
+३२ ॥ इति श्रीमहे० श्रीरामायणतत्त्वदीपिका० सुन्दरकाण्डव्याख्यायां षोडशः सर्गः ।  
+१६ ॥ तत इति । नभः प्रजगाम आकाशपरभागं प्राप्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दिदृक्षमाण इत्यादि । कर्णौ प्रावरणे शिरस आच्छादकौ यस्याः सा कर्णप्रावरणा  
+ताम् । शङ्कुवत्कर्णौ यस्यास्तां शङ्कुकर्णाम् । मस्तकोच्छ्वासनासिकाम्  
+ऊर्ध्वमुखनासिकामित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दर्शनप्रकारमाह एकेत्यादिभिः । एकाक्षीप्रभृतीः रोमहर्शणदर्शनाः ताः  
+राक्षसीः ददर्श । तस्य शिंशुपाभिधतरोः अधस्तात् देवीं सीतां च ददर्श । तत्र  
+कर्णावेव प्रावरणौ शरीराच्छादकौ यस्याः अतविशालकर्णविशिष्टामित्यर्थः,  
+मस्तके उच्छ्वासहेतुभूतनासिका यस्यास्तां तन्वी सूक्ष्मा दीर्घा स्थूला  
+शिरोधरा ग्रीवा यस्यास्तां चिबुकौ चिबुकसंबद्धौ ओष्ठौ यस्यास्ताम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -260,6 +384,15 @@ Desiring to behold Vaidehī closely (_didṛkṣamāṇo vaidehīm_), Hanumān, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 6–7)</summary>
+
+Some with their dark necks long and thin 
+With hair upon the knotty skin:
+
+Some with wild locks, some bald and bare, 
+Some covered o'er with bristly hair:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -276,6 +409,26 @@ Desiring to behold Vaidehī closely (_didṛkṣamāṇo vaidehīm_), Hanumān, 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And one with an oversized head and upper body (_atikāyottamāṅgīm_), one with a thin, elongated neck (_tanudīrghaśirodharām_), one with disheveled, scanty hair (_dhvastakeśīm_), one hairless (_akeśīm_), and one wearing a blanket-like mass of coarse hair (_keśakambaladhāriṇīm_);
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतिकायोत्तमाङ्गीमतिप्रवृद्धोपरिभागदेहवतीम् । तनुदीर्घशिरोधराम् । अस्थूलदीर्घग्रीवामित्यर्थः । शारीरकेशैः कम्बलधारिणी-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अतिकायोत्तमाङ्गीम् । अत्रातिकायशब्देन महत्त्वमुच्यते ।  
+महाशिरस्कामित्यर्थः । ध्वस्तकेशीं स्वल्पकेशीम् । अकेशीम् अनुत्पन्नकेशीम्  
+। केशकम्बलधारिणीं कम्बलरूपकेशधारिणीम् । लम्बे कर्णललाटे यस्यास्सा  
+लम्बकर्णललाटा ताम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अतिकायोत्तमाङ्गीम् अतिकायं महदुत्तमाङ्गं यस्यास्सा । तनुदीर्घशिरोधराम्, अस्थूलदीर्घकण्ठीमित्यर्थः । केशकम्बलधारिणीम्, कम्बला इव केशाः केशकम्बलाः तान् धारयितुं शीलमस्तीति तथा । लम्बकर्णललाटां लम्बे कर्णललाटे यस्यास्ताम् । चुबुकोष्ठीं चुबुके ओष्ठो यस्यास्ताम् ॥ ५।१७।६,७ ॥
+
+कुब्जां स्थगुमतीम् । करालां दन्तुराम् । पिङ्गाक्षीमित्यन्तस्य पूर्वेण सम्बन्धः
 </details>
 </details>
 
@@ -326,6 +479,12 @@ _________________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Some tall and straight, some bowed and bent 
+With every foul disfigurement:
+</details>
+
 <details><summary>मूलम्</summary>
 
 ह्रस्वां दीर्घां च कुब्जां च विकटां वामनां तथा ।  
@@ -345,6 +504,21 @@ _________________
 
 One short (_hrasvām_), one tall (_dīrghām_), one hunchbacked (_kubjām_), one hideously crooked (_vikaṭām_), and one dwarfish (_vāmanām_); one fang-toothed (_karālām_), one crooked-faced (_bhugnavaktrām_), one tawny-eyed (_piṅgākṣīm_), and one with a mutilated face (_vikṛtānanām_);
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+हस्वदीर्घाम् अधःकाये ऊर्ध्वकाये च क्वचित् हस्वां क्वचिदीर्घामित्यर्थः । कुब्जां स्थगुमतीम् । विकटां स्थूलजङ्घाम् । करालां दन्तुराम् । "करालो दन्तुरे तुङ्गे" इत्यमरः । भुग्नवक्त्रां निम्नवक्राम् । विकृतानना नासिकोष्ठविरहितानना इत्यर्थः । एतदन्तस्य पूर्वेण ददर्शोत्यनेनान्वयः ।  
+कुब्जां स्थगुमतीम् । करालां दन्तुराम् । पिङ्गाक्षीमित्यन्तस्य पूर्वेण सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ह्रस्वदीर्घाम् अधःकाये ऊर्ध्वकाये च क्वचित् ह्रस्वां  
+क्वचिद्दीर्घामित्यर्थः । कुब्जां स्थगुमतीम् । विकटां स्थूलजङ्घाम् ।  
+करालां दन्तुराम् । " करालो दन्तुरे तुङ्गे" इत्यमरः । भुग्नवक्त्रां  
+निम्नवक्त्राम् । विकृताननां नासिकोष्ठविरहिताननामित्यर्थः । एतदन्तस्य  
+पूर्वेण ददर्शेत्यनेनान्वयः । । ४।१७।८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -356,6 +530,11 @@ One short (_hrasvām_), one tall (_dīrghām_), one hunchbacked (_kubjām_), one
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+All black and fierce with eyes of fire. Ruthless and stern and swift to ire:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -373,6 +552,12 @@ One short (_hrasvām_), one tall (_dīrghām_), one hunchbacked (_kubjām_), one
 
 [And others] deformed (_vikṛtāḥ_), tawny-hued (_piṅgalāḥ_), black (_kālīḥ_), wrathful, fond of quarrels (_kalahapriyāḥ_), and wielding huge pikes, sledgehammers, and mallets of black iron (_kālāyasamahāśūlakūṭamudgaradhāriṇīḥ_);
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विकृता इत्यादेरुत्तरेण ददर्शोत्यनेनान्वयः । एता एकाक्ष्यादिराक्षसीभ्योऽन्याः । विकृताः विकृतवेषाः ।  
+विकृता इत्यादि श्लोकनवकमेकं वाक्यम् । निखातशिरसः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -382,6 +567,14 @@ One short (_hrasvām_), one tall (_dīrghām_), one hunchbacked (_kubjām_), one
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Some with the jackal's jaw and nose. Some faced like boars and buffaloes:
+
+Some with the heads of goats and kine, 
+Of elephants, and dogs, and swine:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -402,6 +595,43 @@ _________________
 
 Others having the faces of boars, deer, tigers, buffaloes, goats, and jackals (_varāhamṛgaśārdūlamahiṣājaśivāmukhāḥ_), the feet of elephants, camels, and horses (_gajoṣṭrahayapādāḥ_), and heads sunk into their chests (_nikhātaśirasaḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ममापि तिर्यग्योनेरपि विषयानभिज्ञस्यापि ।  
+२८ ॥ क्षितितुल्या क्षमा यस्याः सा । दृष्टिमात्रेण रावणस्याभस्मीकरणात् । संरक्ष्यते । परैरनपहाराय गोप्यत इत्यर्थः ।  
+२९ ॥ कृपणां शोच्याम् ।  
+३० ॥ न केवलमशोक एव शोकजनकश्चन्द्रोऽपीत्याह-हिमेति । हिमव्यपायेन वसन्तसमीपप्राक्कालेनोपलक्षितः । यद्वा लङ्कायां हिमव्यपायेन शीताभावेनाभ्युत्थितोऽतिप्रकाशतया स्थितः, अतएव नैकसहस्ररश्मिरभ्युत्थित उदयं प्राप्तः । शीतरश्मिश्च शोकं जनयतीत्यनुकर्षः ।  
+३१ ॥ सीतेयमित्येवेयं सीतैवेति जातबुद्धिस्तामेव बुद्धिं संश्रित्य ततः परानुष्ठेयचिकीर्षया तस्मिञ्शिशपावृक्ष एव निषसाद । तद्रात्रिशेषं परदिनं च स्थित इत्यर्थः । एवं च सरात्रणान्तःपुरा सर्वापि लङ्का यामत्रयेण समुद्रलङ्घनदिनरात्रावेव विचित्ता, तुर्ये यामेऽशोकवनिकाप्रवेश इति बोध्यम् ।  
+३२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये सुन्दरकाण्डे षोडशः सर्गः ।  
+ततस्तदिनापगमोत्तरम् । कुमुदखण्डं कुमुदसमूहस्तदाभः शैत्येन । निर्मलं नभो जगाम । नभसो निर्मलत्वं स्वच्छनीलवर्णत्वम् । अतएवाह-हंसा नीलमुदकमिवेति । नभसो नीलत्वं प्रतीत्या कविसंप्रदायेन च बोध्यम् । नभो जगाम । किंचिन्नभौपपरिभागं जगामेत्यर्थः ।  
+४ ॥ कर्णप्रावरणामिति । विशालकर्णीम् । मस्तकोच्छ्वासनासिकामूर्ध्वमुखनासाम् ।  
+चिबुके संबद्ध ओष्ठो यस्यास्ताम् ।
+
+निखातशिरसः कबन्धवदुरःप्रदेशगतशिरसः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निखात न्यस्तामिव अधोनीतामिव मज्जमानामिवेत्यर्थः ॥ ३-५ ॥ अतिकायोत्तमाङ्गीम् । अतिकायं महदुत्तमाङ्गं यस्यास्सा । तनुदीर्घशिरोधराम्, अस्थूलदीर्घकण्ठीमित्यर्थः । केशकम्बलधारिणीम्, कम्बला इव केशाः केशकम्बलाः तान् धारयितुं शीलमस्तीति तथा । लम्बकर्णललाटां लम्बे कर्णललाटे यस्यास्ताम् । चुबुकोष्ठीं चुबुके ओष्ठो यस्यास्ताम् ।
+
+कर्णौ प्रावरणे शिरस आच्छादकौ यस्याः सा कर्णप्रावरणा ताम् । शङ्कुवत्कर्णौ यस्यास्तां शङ्कुकर्णाम् । मस्तकोच्छ्वासनासिकाम् ऊर्ध्वमुखनासिकामित्यर्थः ॥ ४-६ ॥ अतिकायोत्तमाङ्गीम् । अत्रातिकायशब्देन महत्त्वमुच्यते । महाशिरस्कामित्यर्थः । ध्वस्तकेशीं स्वल्पकेशीम् । अकेशीम् अनुत्पन्नकेशीम् । केशकम्बलधारिणीं कम्बलरूपकेशधारिणीम् । लम्बे कर्णललाटे यस्यास्सा लम्बकर्णललाटा ताम् । चुबुके ओष्ठः यस्याः सा चुबुकोष्ठी ताम् ।  
+हरिकर्णीः कपिकर्णीः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विकृता इत्यादि श्लोकनवकमेकं वाक्यम् । निखातशिरसः गात्रान्तर्वर्तिशिरसः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निखातशिरसः कबन्धवत् उरःप्रदेशप्राप्तशिरसः किंच निखातेन खातविशेषेण  
+युक्तानि शिरांसि यासां ताः हरेः सिंहस्येव कर्णौ यासां पादचूलिकाः पादयोः  
+संल्लग्नाः चूलाः शिरःकेशाः यासां ताः सुरामांसानि सदा प्रियाणि यासाम् अत  
+एव पानं मद्यादि सततं पिबन्तीःस्कन्धवन्तं वनस्पतिं परिवार्य उपासीना  
+इत्यर्थः । चतुर्दशश्लोका एकान्वयिनः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -411,6 +641,15 @@ Others having the faces of boars, deer, tigers, buffaloes, goats, and jackals (_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 11–14)</summary>
+
+With lions' lips and horses' brows, 
+They walked with feet of mules and cows:
+
+Swords, maces, clubs, and spears they bore 
+In hideous hands that reeked with gore,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -491,6 +730,16 @@ Bestial-faced, blood-smeared rākṣasīs—perpetually quaffing liquor and feas
 
 [He saw some] elephant-footed (_hastipādāḥ_), huge-footed (_mahāpādāḥ_), cow-footed (_gopādāḥ_), and having hair-crests on their feet (_pādacūlikāḥ_), with oversized heads and necks (_atimātraśirogrīvāḥ_) and oversized breasts and bellies (_atimātrakucodarīḥ_);
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पादे चूडिका यासां ताः पादचूडिकाः । "शिखा चूडा केशपाशी" इत्यमरः ॥ १३-१५ ॥ राक्षसीर्विकृतानना इत्यत्र पुनः राक्षसीपदमविस्मरणार्थम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पादचूडिकाः पादे चूडा शिखा यासां ताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -536,6 +785,12 @@ And some with oversized mouths and eyes (_atimātrāsyanetrāḥ_), and with lon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 15–17)</summary>
+
+And, never sated, turned afresh 
+To bowls of wine and piles of flesh.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -694,6 +949,15 @@ Hanumān observes Sītā—lustreless and grime-matted like a fallen star, a cap
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 18–31)</summary>
+
+Such were the awful guards who stood 
+Round Sítá in that lovely wood,
+
+While in her lonely sorrow she 
+Wept sadly neath a spreading tree.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्कन्धवन्तमुपासीनाः परिवार्य वनस्पतिम् ।  
@@ -768,6 +1032,16 @@ like star fallen from heavens onto ground.
 
 **19:** Radiant (_lakṣmīvān_) Hanumān observed Janaka&#x27;s daughter—lustreless (_niṣprabhām_), scorched by grief (_śokasaṃtaptām_), with her locks of hair matted with grime (_malasaṃkulamūrdhajām_);
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+लक्ष्मीवान् सीतादर्शनजनितशोभायुक्तः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लक्षयामासेति । हनूमन् शोकसंतप्तां निष्प्रभां जनकात्मजां लक्षयामास
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -824,6 +1098,50 @@ with husband's love as ornament.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Like a star fallen and dropped to earth when its merit is exhausted (_kṣīṇapuṇyāṃ cyutāṃ bhūmau tārāṃ nipatitām iva_), rich in the renown of her chastity (_cāritravyapadeśāḍhyām_), yet destitute of the sight of her husband (_bhartṛdarśanadurgatām_);
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिवश्च्युतां भूमौ पतितां तारामिव । चारित्र्यव्यपदेशः पातिव्रत्यजत्कीर्तिः । भर्तृदर्शनं दुर्गतं दुर्लभं यस्यास्ताम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+च्युतां स्थानाच्चलितां । चारित्रव्यपदेशाढ्यां पतिव्रताधर्माचरणख्यातिसम्पन्नाम् । गात्रान्तर्वीतिशिरसः ॥ ९-१२ ॥ पादचूडिकाः पादे चूडा शिखा यासां ताः ॥ १३-१५ ॥ राक्षसीर्विकृतानना इत्यत्र अपरा इति शेषः । अतो न पौनरुक्त्यम् ॥ १६-१७ ॥ तस्याधस्तादित्यारभ्य वल्कीमिव इत्यन्तमेकं वाक्यम् ।  
+क्षीणेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+च्युतां स्थानाच्चलिताम् । चारित्रव्यपदेशाढ्यां  
+पतिव्रताधर्माचरणख्यातिसम्पन्नाम् । भर्तृदर्शनेन दुर्गतां दरिद्राम्,  
+भर्तृदर्शनरहितामित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+राक्षसीर्विकृताननाः इत्यत्र अपरा इति शेषः । अतो न पौनरुक्त्यम् ॥ ५।१७।१६,१७ ॥
+
+तस्याधस्तादित्यारभ्य वल्लकीमिव इत्यन्तमेकं वाक्यम् ॥ ५।१७।१८,१९ ॥
+
+क्षीणेति । च्युताम्, दिव इति शेषः । चारित्रव्यपदेशाढ्यां पातिव्रत्यव्रतसम्पन्नाम् । भर्तृदर्शनदुर्गतां भर्तृदर्शनहीनाम् ॥ ५।१७।२०,२१ ॥
+
+पयोदान्ते वर्षान्ते । असंस्पर्शात् उद्वर्तनादिसंस्काराभावात् । अयुक्ताम् अनारोपिततन्त्रीम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तामेव वर्णयन्नाह क्षीणेति । क्षीणपुण्याम् अत एव निपतितां तारामिव  
+चारित्रव्यपदेशेन मुख्याचरणेन आढ्यां भर्तृदर्शनं दुर्गतं दुष्प्रापं  
+यस्याः तां भर्तृवात्सल्येन पत्युरतिप्रीत्या भूषितां राक्षसाधिपेन  
+संरुद्धाम् अत एव बन्धुभिर्विनाकृताम् अत एव सिंहसंरुद्धां वियूथां  
+यूथहीनां बद्धां स्वयूथविषयकातिस्नेहयुक्तां गजवधूमिव पयोदान्ते वर्षापाये  
+शारदाभ्रैरावृतां चन्द्ररेखामिव असंस्पर्शात् पतिस्पर्शराहित्यात्  
+क्रिष्टरूपां पराभूतस्वरूपाम् अत एव अयुक्तां वादकहीनां वल्लकीं वीणामिव  
+भर्तृहिते युक्तां रक्षसां वशे अयुक्ताम् अयोग्यां शोकसागरमाप्लुतां  
+सग्रहां क्रूरग्रहविशिष्टां रोहिणीमिव ताभिः पूर्वोक्तराक्षसीभिः परिवृताम्  
+अकुसुमितां कुसुमरहितां लतामिव तां सीतां स हनूमान् ददर्श ।  
+सार्धश्लोकपञ्चकमेकान्वयि
 </details>
 </details>
 
@@ -882,6 +1200,17 @@ being detained by a lion.
 
 Bereft of the finest ornaments (_bhūṣaṇair uttamair hīnām_) yet adorned by her tender devotion to her husband (_bhartṛvātsalyabhūṣitām_), hemmed in by the lord of _rākṣasas_ (_rākṣasādhipasaṃruddhām_), and parted from her kinsfolk (_bandhubhiś ca vinākṛtām_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उत्तमभूषणशोभाहीनामपि भर्तृवात्सल्येन तत्प्रियत्वेन शोभावतीम् । विनाकृतां रहिताम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+शिरसः गात्रान्तर्वीतिशिरसः ।  
+भर्तृवात्सल्य भूषणां वात्सल्यपदमत्र स्नेहमात्रवाचि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -936,6 +1265,19 @@ lustre due to lack of contact with husband, was like an unplucked Veena.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Like a bound female elephant separated from her herd (_viyūthām_) and hemmed in by a lion (_siṃhasaṃruddhāṃ baddhāṃ gajavadhūm iva_); like a digit of the moon (_candrarekhām_) at the close of the rainy season (_payodānte_) veiled by autumn clouds (_śāradābhrair ivāvṛtām_);
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पयोदान्ते वर्षान्ते । चन्द्ररेखायाः स्पष्टास्पष्टत्वद्योतनायेदं विशेषणम् । असंस्पर्शात् उद्वर्तनादिसंस्कारराहित्यात् । अयुक्ताम् अनारोपिततन्त्रीम् । वल्लकीं वीणाम् ।  
+पयोदान्ते वर्षान्ते । असंस्पर्शात् उद्वर्तनादिसंस्काराभावात् । अयुक्ताम् अनारोपिततन्त्रीम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पयोदान्ते वर्षान्ते । चन्द्ररेखायाः स्पष्टास्पष्टत्वद्योतनायेदं विशेषणम्  
+। असंस्पर्शात् उद्वर्तनादिसंस्कारराहित्यात् । अयुक्ताम्  
+अनारोपिततन्त्रीम् । वल्लकीं वीणाम्
 </details>
 </details>
 
@@ -1032,6 +1374,37 @@ without flowers.
 
 **24:** Plunged in an ocean of grief (_śokasāgaram āplutām_) in the midst of the _aśoka_ grove, and surrounded there by those [_rākṣasīs_] like the constellation Rohiṇī eclipsed by a planet (_sagrahām iva rohiṇīm_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मिव ।  
+७ ॥ विकटां वक्रशरीराम् । करालां भयंकरकृष्णवर्णाम् ।  
+८ ॥ विकृतत्वादिगुणाश्च या राक्षस्र्यस्तत्र स्थितास्ता ददर्शेति वक्ष्यमाणेनान्वयः । कूटोऽयस्कारकूटाभ आयुधविशेषः ।  
+१० ॥ हरिकर्णीः सिंहकर्णीः ।  
+११ ॥ गजसंनिभनासाः शुण्डादण्डोपेतनासाः ।  
+१२ ॥ पादचूलिकाः पादे संलग्ना चूडा शिरःकेशा यासां ताः । पादे वा चूडाकाराः केशा यासां ताः । अतिमात्रमतिप्रमाणम् ।  
+१५ ॥ सुरामांससदाप्रियाः सुरामांसे सदा प्रिये यासां ताः ।  
+१७ ॥ स्कन्धवन्तं प्रशस्तशाखोपशाखावन्तं वृक्षं शिंशपावृक्षं परिवार्य तन्मूलादीषदूर आसीनाः स्थिताः । तस्याधस्तात्तन्मूलसमीपे ।  
+२१ ॥ पयोदान्ते वर्षान्ते । अनेन दुःखस्याल्पत्वावशिष्टत्वं सूच्यते ।  
+२२ ॥ असंस्पर्शाद्भर्तृस्पर्शाभावात्, अतएवायुक्तां वीणावादकवादनक्रियारहितां वल्कीं वीणामिव स्थिताम् । अयुक्तां रक्षसां वशे रक्षोधीनत्वेऽयोग्याम् ।  
+२३ ॥ शोकसागरमाप्लुतां तत्र मग्नाम् । ताभी राक्षसीभिः । सग्रहां क्रूरग्रहाविष्टाम् ।  
+अकुसुमलतासादृश्यमाभरणत्यागात् । वपुषा स्वरूपियसहजसौन्दर्येण । कारकदी-
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सीतामित्यादिपरशेषः । राक्षसीवशे अयुक्ताम् अनवस्थिताम्, तद्वचना न्यशृण्वन्तीमित्यर्थः ।  
+सीतामित्यादि श्लोकद्वयमेकं वाक्यम् । रक्षसां वशे अयुक्ताम् अयोग्याम् शोकसागरमाप्लुतां तत्र मग्नाम् सग्रहां क्रूरग्रहाविष्टाम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सीतामित्यादि श्लोकद्वयमेकं वाक्यम् । रक्षसां वशे अयुक्ताम् अयोग्याम् शोकसागरमाप्लुतां तत्र मग्नाम् सग्रहां क्रूरग्रहाविष्टाम् ॥ ५।१७।२३,२४ ॥
+
+लतामकुसुमामिवेति पाठः । आभरणपरिहारादिति भावः । वपुषा ऽलंकृता स्वभावरमणीयेत्यर्थः । विभाति न विभाति चेति । स्वभावसौन्दर्यादसंस्काराच्चेति भावः । अत्र तां तामिति तच्छब्दावृत्त्या तत्तदवस्थाभेदस्य वर्णितत्वादपौनरुक्त्यम् ॥ ५।१७।२५,२६ ॥
+
+भर्तृतेजसा भर्तृपराक्रमानुसन्धानेन अदीनहृदयाम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1087,6 +1460,18 @@ like a lotus-fibre covered with dirt.
 
 Hanumān beheld her there like a flowerless creeper (_latām akusumām iva_). With her limbs smeared with grime (_malena ca digdhāṅgī_) yet adorned by her own natural loveliness (_vapuṣā cāpy alaṃkṛtā_), she both shines and shines not (_vibhāti ca na bhāti ca_), like a lotus-fibre smeared with mud (_mṛṇālī paṅkadigdheva_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+लतां कुसुमितामिव तथा दर्शनीया मित्यर्थः ।  
+लतामकुसुमामिवेति पाठः । आभरणपारिहारादिति भावः । वपुषाऽलंकृता स्वभावरमणीयेत्यर्थः । विभाति न विभाति चेति । स्वभावसौन्दर्यादसंस्काराच्चेति भावः । अत्र तां तामिति तच्छब्दावृत्त्या तत्तद्वस्था भेदस्य वर्णितत्वादपौनरुक्त्यम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । मलेन दिग्धं प्रवृद्धमङ्गं यस्याः सा वपुषा शरीरकान्त्या अलंकृता  
+पङ्कदिग्धा कर्दमसंलग्ना मृणाली इव विभाति न भाति च । अर्धद्वयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1117,6 +1502,26 @@ _________________
 
 The monkey Hanumān beheld that noble lady with the eyes of a young fawn (_mṛgaśāvākṣīm_), clad in a soiled and rumpled garment (_malinena tu vastreṇa parikliṣṭena_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+मलिनेनेत्यादिश्लोकद्वयमेकं वाक्यम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मलिनेति । मलिनेन अत एव परिक्लिष्टेन बाधितशोभेन वस्त्रेण संवृतां  
+मृगशावाक्षीं मृगबालनयनसदृशनयनविशिष्टां दीनवदनां क्षीणमुखां भर्तृतेजसा  
+रामतेजःस्मरणेन अदीनां दैन्यरहितचित्तां स्वेन स्वकीयेन शीलेन  
+भर्तृविषयकसमाधिना रक्षिताम् असितलोचनां तां सीतां ददर्श ।  
+अर्धचतुष्टयमेकान्वयि ॥ ५।१७।२६,२७ ॥
+
+तामिति । त्रस्तां मृगकन्यामिव समन्ततो वीक्षमाणां निःश्वासैर्वृक्षान्  
+दहन्तीमिव शोकानां संघातमिव दुःखस्य दुःखोदधेः उत्थितां तामूर्मिमिव  
+सुविभक्तानि अङ्गानि यस्यास्तां विना ऽ ऽभरणेन शोभिनीं प्रेक्ष्यमैथिलीं  
+प्रेक्ष्या चासौ मैथिली चेति कर्मधारयस्तां सीतां दृष्ट्वा मारुतिः अतुलं  
+प्रहर्षं लेभे । श्लोकत्रयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1144,6 +1549,11 @@ The monkey Hanumān beheld that noble lady with the eyes of a young fawn (_mṛg
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 [He beheld] that dark-eyed queen Sītā, of sorrowful countenance (_dīnavadanām_) yet unbowed in spirit through her husband&#x27;s fiery energy (_adīnāṃ bhartṛtejasā_), protected by her own spotless virtue (_rakṣitāṃ svena śīlena_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भर्तृतेजसा भर्तृपराक्रमानुसन्धानेन
 </details>
 </details>
 
@@ -1262,6 +1672,25 @@ body parts shining eve without ornaments, obtained great joy.
 
 **30:** Beholding (_prekṣya_) that Maithilī—emaciated (_kṣāmām_), of symmetrically proportioned limbs (_suvibhaktāṅgīm_), and radiant even without ornaments (_vinābharaṇaśobhinīm_)—Māruti attained peerless joy (_praharṣam atulaṃ lebhe_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+भर्तृदर्शनेन दुर्गतां दरिद्राम्, भर्तृदर्शनरहितामित्यर्थः ।  
+च्युतां, दिव इति शेषः । चारित्रक्यपदेशाद्दृढां पातिव्रत्यव्रतसम्पन्नाम् । भर्तृदर्शनदुर्गतां भर्तृदर्शनहीनाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तामित्यादिश्लोकत्रयमेकं वाक्यम् । क्षमां क्षमामिव स्थिताम् ।  
+निगीर्याध्यवसानादभेदोक्तिः । तां दृष्ट्वा तां  
+प्रेक्ष्येत्यनयोर्विशेषणविशेष्यभेदान्न पौनरुक्त्यम् ।  
+दूरप्रयुक्तस्यानुस्मरणार्थं वा पुनरुक्तिः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दुःखस्य दुःखसागरस्य । अत्राधेयेनाधारनिगरणम् । क्षामाम् इति पाठः । क्षामां कृशाम् विना ऽ ऽभरणशोभिनीम् आभरणानुग्रहमनपेक्ष्यैव स्वसौन्दर्येण शोभमानाम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1297,6 +1726,16 @@ body parts shining eve without ornaments, obtained great joy.
 
 And beholding that lady of captivating eyes (_madirekṣaṇām_), Hanumān shed tears born of joy (_harṣajāni so &#x27;śrūṇi mumoca_) there, and bowed in homage to Rāghava (_namaścakre ca rāghavam_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+नमश्चक्रे च राघवमिति । भगवतो राघवस्यानुग्रहादेवेयं मया दृष्टेति पुनः पुनः स्मृत्वा नमस्कारः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हर्षेति । तां सीतां दृष्ट्वा हर्षजानि अश्रूणि मुमोच राघवं नमश्चक्रे च
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1308,6 +1747,17 @@ And beholding that lady of captivating eyes (_madirekṣaṇām_), Hanumān shed
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He watched the spouse of Ráma there 
+Regardless of her tangled hair,
+
+Her jewels stripped from neck and limb, 
+Decked only with her love of him. [^gr5_5_17_p1_n1]
+
+[^gr5_5_17_p1_n1]: Somewhat similarly has Ariosto described the band of monster at the gate of the city of Alcina:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1377,6 +1827,28 @@ and became covered with leaves.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having bowed in homage to Rāma and to Lakṣmaṇa, valiant Hanumān, thrilled by the sight of Sītā (_sītādarśanasaṃhṛṣṭaḥ_), remained concealed (_saṃvṛto &#x27;bhavat_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने सप्तदशः सर्गः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+संवृतो ऽभवत् राक्षसीनां दर्शनपरिहाराय सूक्ष्मरूपमवलम्ब्य वृक्षमूलसमीपशाखासु निलीनो ऽभवत्
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां सप्तदशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नमस्कृत्वेति । सीतादर्शनसंहृष्टो हनूमान् रामाय लक्ष्मणाय च नमस्कृत्वा  
+संवृतः शाखाविशेषे निलीनो ऽभवत्
+
+इति श्रीमद्वाल्मकीयरामायणव्याख्याने रामायणशिरोमणौ सुन्दरकाण्डे सप्तदश  
+सर्गः
 </details>
 </details>
 

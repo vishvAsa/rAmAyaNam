@@ -50,6 +50,14 @@ Furious amidst Rāvaṇa's ministers, the mutilated Śūrpaṇakhā upbraids her
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Burning with anger, in the ring
+Of counsellors who girt their king,
+To Rávan, ravener of man,
+With bitter words she thus began:
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः शूर्पणखा दीना रावणं लोकरावणम् ।  
@@ -92,6 +100,12 @@ presence of his ministers. [3-33-1]
 
 Then the wretched (_dīnā_) Śūrpaṇakhā, enraged (_saṃkruddhā_), spoke harsh words (_paruṣaṃ vākyam_) in the midst of the ministers (_amātya-madhye_) to Rāvaṇa, who makes the worlds cry out (_loka-rāvaṇam_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+संदर्भशुद्धये पुनस्तदेवाह--तत इति । दीना शूर्पणखा अमात्यमध्ये परुषं  
+वाक्यमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -101,6 +115,18 @@ Then the wretched (_dīnā_) Śūrpaṇakhā, enraged (_saṃkruddhā_), spoke h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Wilt thou absorbed in pleasure, still 
+Pursue unchecked thy selfish will:
+
+Nor turn thy heedless eyes to see 
+The coming fate which threatens thee?
+
+The king who days and hours employs 
+In base pursuit of vulgar joys
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -144,6 +170,37 @@ of a calamitous jeopardy that has surfaced, though you ought to be observant of 
 
 “Intoxicated with sensual pleasures (_pramattaḥ kāma-bhogeṣu_), self-willed (_svaira-vṛttaḥ_), and unrestrained (_niraṅkuśaḥ_), you do not perceive (_nāvabudhyase_) the dreadful danger that has arisen (_samutpannaṃ bhayaṃ ghoram_), which ought to be known (_boddhavyam_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कर्कशं निर्दाक्षिण्यम् । निरनुक्रोशं निर्दयम् । रावणं रावकं सा ददर्श महाबलमित्युपसंहारः, अतो न सर्गादिस्थेन ददर्शेतिपदेन पौनरुक्त्यम् ।  
+२१ ॥ कालकालं मृत्योरपि मृत्युम् । उद्यतम् उद्युक्तम् ।  
+२२ ॥ पौलस्त्यानां कुलं नन्दयतीति तथा ।  
+२४ ॥ पुनः सर्गान्ते संग्रहश्लोकः --तामिति । प्रदर्शयित्वा स्वकं वैरूप्यमिति शेषः । विरूपितेत्युक्ते अभीततया सर्वपुरुषेषु सर्वलोके च चारोऽस्या अस्तीति सा ।  
+२९ ॥ इति श्रीगोविन्द० श्रीरामा० रत्नमे० आरण्यकाण्डव्याख्याने द्वात्रिंशः सर्गः ।  
+३२ ॥ अमर्यादो भृशं मूर्खो वध्यो यस्य निशाचरः । तमहं नीतिसम्पन्नं रघुनाथं समाश्रये ॥ तत इति । दीना रामपरिभूतत्वात् । स्वपरिभवदर्शनेपि भातु आत्मपदस्य पर्यात्तत्वमर्थः । सर्वभूतानां रावणं रावकम् ॥ २०-२४ ॥ टीका—कालस्य यमस्य कालं कालमिव स्थितम् ।  
+२२ ॥ प्रदर्शयित्वा स्वकं वैरूप्यमिति शेषः । अभीतचा रिणी भयराहित्येन सर्वपुरुषगामिनी ।  
+२५ ॥ इति श्रीमहे० श्रीरामायणतत्त्वदीपि काव्यायामारण्यकाण्डव्याख्यायां द्वात्रिंशस्सर्गः ।  
+कामभोगेषु स्वैरवृत्तः स्वतन्त्रः, सदा कामपरवश इत्यर्थः । निरङ्कुशः कामभोग एव निष्प्रतिबन्धः । घोरं भयं शृण्वतामपि भयंकरमित्यर्थः । बोद्धव्यं चारमुखेनेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अमर्यादो भृशं मूर्खो वध्यो यस्य निशाचरः । तमहं नीतिसम्पन्नं रघुनाथं  
+समाश्रये ॥ तत इति । दीना रामपरिभूतत्वात् । स्वपरिभवदर्शने ऽपि  
+भ्रातुर्निश्चलतया सङ्क्रुद्धा
+
+कामभोगेषु स्वैरवृत्तः स्वतन्त्रः, सदा कामपरवश इत्यर्थः । निरङ्कुशः  
+कामभोग एव निष्प्रतिबन्धः । घोरं भयं शृण्वतामपि भयङ्करमित्यर्थः ।  
+बोद्धव्यं चारमुखेनेति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह--प्रमत्त इति । कामभोगेषु प्रमत्तः प्रसक्तः अत एव निरङ्कुशः  
+नीतिमर्यादारहितः अत एव स्वैरवृत्तः यथेष्टाचरणस्त्वं बोद्धव्यं ज्ञातव्यं  
+समुत्पन्नं घोरं भयं नावबुध्यसे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -153,6 +210,12 @@ of a calamitous jeopardy that has surfaced, though you ought to be observant of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Must in his people's sight be vile 
+As fire that smokes on funeral pile.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -206,6 +269,25 @@ for education-mongers, no comfort, no sleep...' morals.
 
 “Subjects (_prajāḥ_) do not hold in high esteem (_na bahu manyante_) a greedy king (_mahī-patim lubdham_) who is addicted to vulgar pleasures (_saktaṃ grāmyeṣu bhogeṣu_) and acts at the whim of lust (_kāma-vṛttam_), any more than a cremation-ground fire (_śmaśānāgnim iva_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+एवं कामवृत्तस्य सम्भा वितां हानिं लोकरीत्या दर्शयति-सक्तमित्यादिना । ग्राम्येषु मैथुनादिषु । कामवृत्तं यथेच्छव्यापारम् ।  
+ग्राम्येषु भोगेषु स्वह्यादिभोगेषु विहितमर्यादोल्लङ्घनेनासक्तम् । कामवृत्तं परनार्यादिनिरतम् । श्मशानाग्निं अवश्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं कामवृत्तस्य सम्भावितां हानिं लोकरीत्या दर्शयति सक्तमित्यादिना ।  
+ग्राम्येषु मैथुनादिषु । कामवृत्तं यथेच्छव्यापारम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सक्तमिति । ग्राम्येषु अनभिज्ञजनसंबन्धिषु भोगेषु स्त्र्यादिप्रसङ्गेषु  
+सक्तम् अत एव कामवृत्तं यथेष्टाचरणं लुब्धं महीपतिं श्मशानाग्निमिव प्रजाः  
+न बहुमन्यन्ते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -215,6 +297,12 @@ for education-mongers, no comfort, no sleep...' morals.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He who when duty calls him spares 
+No time for thought of royal cares,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -268,6 +356,18 @@ firm by his body and mind.
 
 “That monarch who does not personally attend to affairs of state at the proper time (_svayaṃ kāryāṇi yaḥ kāle nānutiṣṭhati_) perishes indeed (_vinaśyati_) together with his kingdom and those very undertakings (_saha rājyena taiś ca kāryaiḥ_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+कार्याणि पालनादीनि ।  
+कार्याणि सहेति सम्बन्धः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वयमिति । काले साधनसमये यः पार्थिवः कार्याणि स्वयं न अनुतिष्ठति साधयति  
+स पार्थिवः राज्येन तैः कार्यैश्च सह विनश्यति नाशं प्राप्नोति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -277,6 +377,21 @@ firm by his body and mind.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Must with his realm and people all 
+Involved in fatal ruin fall.
+
+As elephants in terror shrink 
+From the false river's miry brink,
+
+Thus subjects from a monarch flee 
+Whose face their eyes may seldom see,
+
+Who spends the hours for toil ordained 
+In evil courses unrestrained.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -331,6 +446,33 @@ in his kingdom, and his subjects may desert him during wartime, like Vibheeshana
 
 “Men shun from afar (_varjayanti narā dūrāt_) a ruler who fails to employ spies (_ayukta-cāram_), who is inaccessible to his people (_durdarśam_), and who is not master of himself (_asvādhīnam_), just as elephants shun the mire of a river (_nadī-paṅkam iva dvipāḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अयुक्तचारम् अनियोजितचारम् । दुर्दर्शम् उचितकाले सभायां प्रजादर्शनप्रदानरहितम् । अस्वाधीनं पत्न्यादिपरतन्त्रं परप्रत्ययनेयबुद्धिं वा । पङ्क्तिपि विशेषणद्वयं योज्यम् । अयुक्तश्चारो यस्मिन् स्वस्य सञ्चारकर्तुरधीनो न भवतीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अयुक्तचारम् अनियोजितचारम् । दुर्दर्शम् उचितकाले सभायां  
+प्रजादर्शनप्रदानरहितम् । अस्वाधीनं पत्न्यादिपरतन्त्रं  
+परप्रत्ययनेयबुद्धिं वा । पङ्के ऽपि विशेषणद्वयं योज्यम् । अयुक्तश्चारो  
+यस्मिन् स्वस्य सञ्चारकर्तुरधीनो न भवतीत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+॥ १४ ॥
+
+अयुक्तचारम् अनियोजितारम् । दुर्दर्शं सङ्कटकार्यदशायामप्यमात्यादीनां दर्शनाप्रदातारम् । अस्वाधीनं स्त्रीजितम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अयुक्तेति । अयुक्तचारं न युक्ताः कार्येषु नियोजिताः चाराः येन तम् अत एव  
+दुर्दर्शं दूरवृत्तदर्शनानर्हम् अस्वाधीनं भोगवशमित्यर्थः, नराधिपं नराः  
+नदीपङ्कं द्विपा इव दूरात् वर्जयन्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -340,6 +482,15 @@ in his kingdom, and his subjects may desert him during wartime, like Vibheeshana
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He who neglects to guard and hold 
+His kingdom by himself controlled,
+
+Sinks nameless like a hill whose head 
+Is buried in the ocean's bed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -397,6 +548,24 @@ and as long as those waters of lust tiderip over his head he cannot surface hims
 
 “Those rulers who do not guard their realm when it has slipped from their control (_ye na rakṣanti viṣayam asvādhīnam_) do not shine with prosperity (_na vṛddhyā prakāśante_), like mountains [submerged] in the ocean (_girayaḥ sāgare yathā_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विषयं स्वराज्यम् । वृद्ध्चा वर्तमानयापीति शेषः ।  
+विषयं देशम् । वृद्ध्चा उद् येन । सागरे गिरयः मन्दा इति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विषयं देशम् । वृद्ध्या उदयेन । सागरे गिरयः मग्ना इति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ये इति । ये नराधिपाः अस्वाधीनं स्वानवधानतया स्वाधीनरहितं विषयं देशं न  
+रक्षन्ति ते सागरे निमग्ना इति शेषः, गिरय इव वृद्ध्या स्वसंपत्त्याधिक्येन  
+न प्रकाशन्ते
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -414,6 +583,20 @@ Condemning Rāvaṇa as a fickle ruler surrounded by inept counselors who lacks 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thy foes are calm and strong and wise, 
+Fiends, Gods, and warriors of the skies,--
+
+How, heedless, wicked, weak, and vain, 
+Wilt thou thy kingly state maintain?
+
+Thou, lord of giants, void of sense, 
+Slave of each changing influence,
+
+Heedless of all that makes a king. Destruction on thy head wilt bring.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -465,6 +648,34 @@ not those gods take opportunity to hit you back, for everything is lacking in yo
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Having provoked hostilities (_vigṛhya_) with self-possessed gods, _gandharvas_, and _dānavas_ (_ātmavadbhir deva-gandharva-dānavaiḥ_), how shall you remain a king (_kathaṃ rājā bhaviṣyasi_) when you employ no spies and are so fickle (_ayukta-cāraś capalaḥ_)?
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आत्मवद्भिः यत्नवद्भिः, त्वत्प्रतीकारदत्तावधानैरित्यर्थः । चपलः विषयचपलः ।  
+आत्मवद्भिः प्रशास्तधैर्यैः । विगृह्य स०—बोद्धव्यम् अवश्यं ज्ञातव्यम् ।
+
+उक्तमेवार्थं पुनरपि प्रलपति रावणस्याग्रहोत्पादनाय-त्वमित्यादिना । बालस्येव स्वभावो विवेकशून्यत्वं यस्य स तथा । बुद्धिहीनः विवेक हेतुर्बुद्धिः तया हीनः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तमेवार्थं पुनरपि प्रलपति रावणस्याग्रहोत्पादनाय त्वमित्यादिना ।  
+बालस्येव स्वभावो विवेकशून्यत्वं यस्य स तथा । बुद्धिहीनः  
+विवेकहेतुर्बुद्धिः तया हीनः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आत्मवद्भिः प्रशस्तधैर्यैः । विगृह्य विरोधं कृत्वा ॥ ३।३३।७,८ ॥
+
+प्राकृतैः मूर्खैः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आत्मेति । आत्मवद्भिः प्रशस्तयत्नविशिष्टैः देवादिभिः सह विगृह्य विग्रहं  
+कृत्वा अयुक्तचारः चपलस्त्वं राजा कथं भविष्यसि
 </details>
 </details>
 
@@ -518,6 +729,12 @@ you are carefree, and how do you thrive as a king! [3-33-8]
 
 “Childish in nature (_bāla-svabhāvaś ca_) and devoid of intelligence (_buddhi-hīnaś ca_) as you are, O _rākṣasa_, you do not know what ought to be known (_jñātavyaṃ tan na jānīṣe_)—how then shall you remain a king?
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्वमिति । हे राक्षस यतस्त्वं हीनबुद्धिः अत एव बालस्वभावः अत एव ज्ञातव्यं  
+न जानीषे अतः राजा कथं भविष्यसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -527,6 +744,15 @@ you are carefree, and how do you thrive as a king! [3-33-8]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+O conquering chief, the prince, who boasts, 
+Of treasury and rule and hosts,
+
+By others led, though lord of all, 
+Is meaner than the lowest thrall.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -572,6 +798,19 @@ strategies under their control, but vouchsafe them to others, they are of a piec
 
 “Those kings, O best of conquerors (_jayatāṃ vara_), whose spies, treasury, and state policy (_cārāś ca kośaś ca nayaś ca_) are not under their own control (_asvādhīnāḥ_), are no different from common folk (_prākṛtais te janaiḥ samāḥ_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निश्चलतया संक्रुद्धा ।  
+॥ २ -४ ॥ अयुक्तचारम् अनियोजितारम् । दुर्दर्शं सङ्कटकार्यदशायामप्यमात्या दीनां दर्शनाप्रदातारम् । अस्वाधीनं स्त्रीजितम् ।  
+प्राकृतैः मूर्खैः ॥ टी-चारः देशान्तरवर्तमानकार्यवक्ता ॥ ९-१३ ॥ स्वे विषये स्वकीये देशे ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+येषामिति । येषां नरेन्द्राणां चारादयः अस्वाधीनाः ते प्राकृतैर्जनैः  
+साधारणप्रजाभिः समास्तुल्याः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -581,6 +820,12 @@ strategies under their control, but vouchsafe them to others, they are of a piec
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For this are monarchs said to be 
+Long-sighted, having power to see
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -635,6 +880,19 @@ king' thus your doom is certain.'
 
 “Because rulers behold all distant affairs (_paśyanti dūra-sthān sarvān arthān_) by means of their intelligence network (_cāreṇa_), therefore kings are called ‘far-sighted’ (_dīrgha-cakṣuṣaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+चारप्रयोजनमाह—यस्मादिति ।
+
+एवं लोकरीत्योक्तं रावणे उपसंहरति—अयुक्तत्यादिना । जनस्थानं जनस्थानस्थम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यस्मादिति । नराधिपाः चारेण दूरस्थानर्थान् यस्माद्धेतोः पश्यन्ति तस्मात्  
+राजानो दीर्घचक्षुषः उच्यन्ते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -644,6 +902,18 @@ king' thus your doom is certain.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Things far away by faithful eyes 
+Of messengers and loyal spies.
+
+But aid from such thou wilt not seek: 
+Thy counsellors are blind and weak,
+
+Or thou from these hadst surely known 
+Thy legions and thy realm o'erthrown.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -692,6 +962,13 @@ including Janasthaana. [3-33-11]
 
 “I deem you devoid of spies (_ayukta-cāraṃ manye tvām_), attended as you are by vulgar ministers (_prākṛtaiḥ sacivair yutaḥ_); for you do not even realize that your own kinsfolk and Janasthāna have been slaughtered (_sva-janaṃ ca janasthānaṃ nihataṃ nāvabudhyase_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चारायुक्तत्वे हेतुं वदन्ती आह--अयुक्तेति । प्राकृतैः प्रकृतिः स्वभाव एव  
+येषां तैः शास्त्रसंस्काररहितैरित्यर्थः, सचिवैर्युतं त्वां मन्ये अत एव  
+अयुक्तचारं मन्ये अत एव निहतं स्वजनं जनस्थानं च त्वं नावबुध्यसे
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -711,6 +988,24 @@ Warning that Rāma has granted safety to the sages of Daṇḍaka while Rāvaṇ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Know, twice seven thousand, fierce in might, 
+Are slain by Ráma in the fight,
+
+And they, the giant host who led, 
+Khara and Dúshan, both are dead.
+
+Know, Ráma with his conquering arm 
+Has freed the saints from dread of harm,
+
+Has smitten Janasthán and made 
+Asylum safe in Dandak's shade.
+
+Enslaved and dull of blinded sight, 
+Intoxicate with vain delight,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -775,6 +1070,20 @@ he put Janasthaana to rout. [3-33-13]
 
 **13:** “Immunity from fear (_abhayam_) has been granted to the sages (_ṛṣīṇām_), the Daṇḍaka forests have been rendered secure (_kṛta-kṣemāś ca daṇḍakāḥ_), and Janasthāna has been ravaged (_dharṣitam_) by Rāma of unwearied deeds (_akliṣṭa-kāriṇā_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स्वजनवधादपि दुःसहं कार्यान्तरमाह—ऋषीणामिति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चतुर्दशेति । रक्षसां चतुर्दश सहस्राणि एकेन रामेण हतानि
+
+ननु किमर्थं राक्षसा निहता इत्यत आह--ऋषीणामिति । ऋषीणामभयं भयाभावः दत्तं  
+प्रतिज्ञातमत एव दण्डकाः कृतक्षेमा आसन्निति शेषः, अत एव रामेण जनस्थानं  
+धर्षितं विध्वंसितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -828,6 +1137,22 @@ of the calamity rising up against you in your own kingdom. [3-33-14]
 
 “Greedy (_lubdhaḥ_), heedless (_pramattaś ca_), and dependent on others (_parādhīnaś ca_) as you are, O _rākṣasa_, you do not perceive the danger that has arisen in your own realm (_viṣaye sve samutpannaṃ bhayam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+लुब्धः चारादिनामभिमताप्रदाता ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्वे विषये स्वकीये देशे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्वमिति । हे रावण प्रमत्तः अत एव लुब्धः अविवेकं प्राप्तं पराधीनः  
+विषयभोगतन्त्रस्त्वं स्वे विषये देशे समुत्पन्नं यद्भयं तन्नावबुध्यसे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -837,6 +1162,21 @@ of the calamity rising up against you in your own kingdom. [3-33-14]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thou closest still thy heedless eyes 
+To dangers in thy realm that rise.
+
+A king besotted, mean, unkind, 
+Of niggard hand and slavish mind.
+
+Will find no faithful followers heed 
+Their master in his hour of need.
+
+The friend on whom he most relies, 
+In danger, from a monarch flies,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -882,6 +1222,29 @@ subjects bid goodbye to such a king when he is in strife. [3-33-15]
 
 “In an hour of calamity (_vyasane_), no creatures rush to the aid (_sarva-bhūtāni nābhidhāvanti_) of a monarch who is harsh (_tīkṣṇam_), stingy in giving (_alpa-pradātāram_), heedless (_pramattam_), arrogant (_garvitam_), and deceitful (_śaṭham_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तीक्ष्णं क्रूरम् । शठं गूढविप्रियकारिणम् । व्यसने व्यसनकाले । सर्वभूतानि भृत्यामात्यादीनि । नाभिधावन्ति तद्रक्षणाय न प्रवर्तन्ते ।  
+तीक्ष्णं प्रत्यक्षद्दृश्यमानम् । शठं गूढविप्रियकारिणम् । गर्वितं सञ्जातगर्वं पार्थिवम् । सर्वभूतानि भृत्यादिसर्वप्रजा अपि व्यसने व्यसन काले नाभिधावन्ति तद्रक्षणाय न प्रवर्द्धन्ते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तीक्ष्णं क्रूरम् । शठं गूढविप्रियकारिणम् । व्यसने व्यसनकाले । सर्वभूतानि  
+भृत्यामात्यादीनि । नाभिधावन्ति तद्रक्षणाय न प्रवर्तन्ते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तीक्ष्णं प्रत्यक्षदृश्यमानम् । शठं गूढविप्रियकारिणम् । गर्वितं सञ्जातगर्वं पार्थिवम् । सर्वभूतानि भृत्यादिसर्वप्रजा अपि व्यसने व्यसनकाले नाभिधावन्ति तद्रक्षणाय न प्रवर्द्धन्ते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तीक्ष्णमिति । तीक्ष्णत्वादिघर्मविशिष्टं पार्थिवं राजानं व्यसने दुःखे ऽपि  
+सर्वभूतानि नाभिधावन्ति तद्रक्षणोद्योगं न कुर्वन्तीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -891,6 +1254,18 @@ subjects bid goodbye to such a king when he is in strife. [3-33-15]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Imperious in his high estate, 
+Conceited, proud, and passionate;
+
+Who ne'er to state affairs attends 
+With wholesome fear when woe impends
+
+Most weak and worthless as the grass, 
+Soon from his sway the realm will pass.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -934,6 +1309,31 @@ and kin will ruin him when he is in distress. [3-33-16]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Even his own kinsfolk and retainers (_sva-jano &#x27;pi_) slay in his hour of distress (_vyasane hanti_) a ruler who is excessively proud (_atimāninam_), unapproachable (_agrāhyam_), self-conceited (_ātma-sambhāvitam_), and wrathful (_krodhanam_)!
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अग्राह्यं सद्भिरिति शेषः । आत्मना स्वेनैव बहुमानं प्रातः सोयमात्मसम्भावितः तम् । क्रोधिनम् अस्थाने क्रोधवन्तम् । व्यसने विरोधं कृत्वा ।  
+अग्राह्यं सद्भिरिति शेषः । आत्म
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अग्राह्यं सद्भिरिति शेषः । आत्मना स्वेनैव बहुमानं प्राप्तः  
+सोयमात्मसम्भावितः तम् । क्रोधिनम् अस्थाने क्रोधवन्तम् । व्यसने व्यसनकाले  
+। स्वजनो ऽपि अमात्यादिरपि
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अग्राह्यं सद्भिरिति शेषः । आत्मसम्भावितम् आत्मना स्वेनैव बहुमानं प्राप्तः सोयमात्मसम्भावितः तम् । क्रोधिनम् अस्थाने क्रोधवन्तम् । व्यसने व्यसनकाले । स्वजनोपि अमात्यादिरपि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अतीति । अतिमानिनं बहुगर्ववन्तमत एव अग्राह्यं सर्वैर्महद्भिरस्वीकरणीयमत  
+एव आत्मसंभावितं स्वेनैव स्वमहत्त्वादिना चिन्तितं क्रोधनं क्रोधयुक्तं  
+नराधिपं व्यसने दुःखप्राप्तिसमये स्वजनो ऽपि हन्ति
 </details>
 </details>
 
@@ -992,6 +1392,19 @@ a piece of straw in this world. [3-33-17]
 
 “[A king] who does not attend to his duties (_nānutiṣṭhati kāryāṇi_) and takes no alarm when dangers arise (_bhayeṣu na bibheti ca_) is swiftly toppled from his kingdom (_kṣipraṃ rājyāc cyutaḥ_) and, wretched, becomes worth no more than straws (_tṛṇais tulyo bhaved iha_) in this world.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स्वपरराष्ट्रकार्याकार्यज्ञापकश्चारः । कोशो धनसमृद्धिः । नयो नीतिः । प्राकृतैर्जनैः साधारणैर्जनैः ।  
+भयेषु भयहेतुषु । न बिभेति साशङ्को न वर्तत इत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । कार्याणि कर्तव्यस्वजनरक्षणानि यो नानुतिष्ठति न करोति अत एव भयेषु  
+प्राप्तस्वजनभीतिषु न बिभेति स पुरुषः क्षिप्रं राज्याच्च्युतः अत एव तृणैः  
+तुल्यो भवेत् सर्वानादरणीयः स्यादित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1001,6 +1414,15 @@ a piece of straw in this world. [3-33-17]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For rotting wood a use is found, 
+For clods and dust that strew the ground,
+
+But when a king has lost his sway, 
+Useless he falls, and sinks for aye.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1049,6 +1471,13 @@ are of no avail. [3-33-18]
 
 “Some use may be found (_bhavet kāryam_) for dry sticks (_śuṣka-kāṣṭhaiḥ_), or even for clods of earth and dust (_loṣṭhair api ca pāṃsubhiḥ_); but no use whatever can be had from rulers fallen from their station (_sthānāt paribhraṣṭaiḥ vasudhādhipaiḥ_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शुष्केति । शुष्ककाष्ठैः लोष्ठैश्च पांशुभिर्धूलीभिश्च कार्यं  
+किंचित्प्रयोजनं भवेत् स्थानात्परिभ्रष्टैर्वसुधाधिपैस्तु कार्यं  
+किंचित्प्रयोजनं न स्यात्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1066,6 +1495,18 @@ Contrasting a deposed king—useless as a worn garment or crushed garland—with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As raiment by another worn, 
+As faded garland crushed and torn,
+
+So is, unthroned, the proudest king, 
+Though mighty once, a useless thing.
+
+But he who every sense subdues 
+And each event observant views,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1109,6 +1550,19 @@ his kingdom, though functional, is meaningless. [3-33-19]
 
 “Just like a garment that has already been worn (_upabhuktaṃ yathā vāsaḥ_) or garlands that have been crushed (_srajo vā mṛditā yathā_), so too a king fallen from his kingdom (_rājyāt paribhraṣṭaḥ_), even if capable (_samartho &#x27;pi_), becomes useless (_nirarthakaḥ_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+उपभुक्तवस्त्रादिदृष्टान्तः परेषा मयोग्यत्वप्रदर्शनाय ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपभुक्तमिति । उपभुक्तं परिधृतं वासो वस्त्रं यथा  
+निरर्थकमन्यप्रयोजनासाधकं, मृदिताः परिमर्दिताः स्रजो माला यथा निरर्थिकाः  
+एवं समर्थो ऽपि राज्यात्परिभ्रष्टो राजा निरर्थकः । निरर्थक इति  
+लिङ्गवचनविपरिणामेनान्यत्राप्यन्वेति एकत्र शाब्दो ऽपरत्रार्थो वा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1118,6 +1572,15 @@ his kingdom, though functional, is meaningless. [3-33-19]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Rewards the good and keeps from wrong, 
+Shall reign secure and flourish long.
+
+Though lulled in sleep his senses lie 
+He watches with a ruler's eye,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1161,6 +1624,22 @@ king survives for a long time. [3-33-20]
 
 “That king who is vigilant (_apramattaś ca_), all-knowing (_sarva-jñaḥ_), master of his senses (_vijitendriyaḥ_), grateful (_kṛta-jñaḥ_), and devoted to righteousness (_dharma-śīlaś ca_)—that king endures for a long time (_tiṣṭhate ciram_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+चिरं तिष्ठत इत्यत्र आर्षमात्मनेपदम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सर्वज्ञः स्वराष्ट्रपरराष्ट्रवृत्तान्तज्ञः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अप्रमत्त इति । अप्रमत्तः अनवधानतारहितः विजितेन्द्रियश्च यो राजा स चिरं  
+तिष्ठते तिष्ठति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1170,6 +1649,21 @@ king survives for a long time. [3-33-20]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Untouched by favour, ire, and hate, 
+And him the people celebrate.
+
+O weak of mind, without a trace 
+Of virtues that a king should grace,
+
+Who hast not learnt from watchful spy 
+That low in death the giants lie.
+
+Scorner of others, but enchained 
+By every base desire,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1218,6 +1712,24 @@ and who is to be favoured, and thus people will revere him as a judicious king. 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Even when asleep with his two physical eyes (_nayanābhyāṃ prasupto vā_), he remains awake through the eye of statecraft (_jāgarti naya-cakṣuṣā_); and he whose wrath and favor are clearly manifested (_vyakta-krodha-prasādaś ca_)—that king is honored by the people.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+जागर्ति अप्रमत्तो भवतीत्यर्थः ।  
+व्यक्तक्रोधप्रसादश्च व्यक्तो सार्थकत्वेना भिव्यक्तो क्रोधप्रसादो यस्य सः तथोक्तः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+व्यक्तक्रोधप्रसादश्च व्यक्तौ सार्थकत्वेनाभिव्यक्तौ क्रोधप्रसादौ यस्य सः तथोक्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नयनाभ्यामिति । यो राजा नयनाभ्यां प्रसुप्तः नयचक्षुषा जागर्ति स  
+व्यक्तक्रोधप्रसादः व्यक्तौ दण्डदानाभ्यां प्रकटितौ क्रोधप्रसादौ यस्य सः  
+जनैः चिरं पूज्यते
 </details>
 </details>
 
@@ -1276,6 +1788,28 @@ is the very great massacre of demons to you, though not personally, but at least
 
 “But you, O Rāvaṇa, of perverted intellect (_durbuddhiḥ_), are bereft of these virtues (_guṇair etair vivarjitaḥ_)—you by whom the vast slaughter of the _rākṣasas_ (_rakṣasāṃ sumahān vadhaḥ_) remained unknown through spies (_aviditaś cāraiḥ_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यस्य ते येन त्वया । अविदित इति छेदः ।  
+यस्य ते येन त्वया अविदितः न ज्ञात इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यस्य ते येन त्वया । अविदित इति छेदः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यस्य ते येन त्वया अविदितः न ज्ञात इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+त्वमिति । हे रावण रक्षसां सुमहान्वधः यस्य ते चारैरविदितः स त्वम् एतैः  
+राजोचितैर्गुणैर्विवर्जितः अत एव दुर्बुद्धिरसीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1287,6 +1821,12 @@ is the very great massacre of demons to you, though not personally, but at least
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+By thee each duty is disdained 
+Which time and place require.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1349,6 +1889,27 @@ attitudes.
 
 “A despiser of others (_parāvamantā_), attached to sensual objects (_viṣayeṣu saṅgavān_), ignorant of the true division of place and time (_na deśa-kāla-pravibhāga-tattva-vit_), and failing to apply your mind to determining merits and defects (_ayukta-buddhir guṇa-doṣa-niścaye_), you shall before long lose your kingdom and perish (_vipanna-rājyo na cirād vipatsyase_)!”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सर्गार्थमेकेन संगृह्णाति-परेति । परावमन्ता शत्रुषु उपेक्षावान् । विषयेषु शब्दादिषु । सङ्गतः सङ्गवान् । नदेशकालप्रविभागतत्त्वविदित्येकं पदम् । नगनैकादिवन्नसमासः । देशकालभेदात्तत्त्वज्ञ इत्यर्थः । गुणदोषनिश्चये विपये अयुक्तबुद्धिः अनियोजितबुद्धिः, अप्रवृत्तबुद्धिरित्यर्थः । नचिरात् क्षिप्रम् । सम्भावितम् आत्मना स्वेनैव बहुमानं प्राप्तः सोयमात्मसम्भावितः तम् । क्रोधिनम् अस्थाने क्रोधवन्तम् । व्यसने व्यसनकाले । स्वजनोपि अमात्यादिरपि ॥ १६-१९ ॥ सर्वज्ञः स्वराष्ट्रपरराष्ट्रवृत्तान्तज्ञः ।  
+नदेशकालप्रविभक्तत्त्ववित्रिदिति नगनैकादिवन्नसमासः ।
+
+व्यसनकाले । स्वजनोपि अमात्यादिरपि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+न देशकालप्रविभक्ततत्त्वविदिति नगनैकादिवन्नसमासः । नचिरात् क्षिप्रम् । विपत्स्यसे आपदं प्राप्स्यसीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+परेति । यो विषयेषु सङ्गवान् अत्यासक्तिविशिष्टः अत एव परावमन्ता  
+सर्वानादरकारी अत एव देशकालप्रविभागतत्त्वविन्न अत एव गुणदोषनिश्चये  
+अयुक्तबुद्धिः न युक्ता बुद्धिर्यस्य सः राजा त्वं न चिराद्विपन्नराज्यः  
+सन् विपत्स्यसे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1360,6 +1921,27 @@ attitudes.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Soon wilt thou, if thou canst not learn, 
+Ere yet it be too late,
+
+The good from evil to discern, 
+Fall from thy high estate.'
+
+As thus she ceased not to upbraid 
+The king with cutting speech,
+
+And every fault to view displayed, 
+Naming and marking each,
+
+The monarch of the sons of night, 
+Of wealth and power possessed,
+
+And proud of his imperial might, 
+Long pondered in his breast.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1424,6 +2006,40 @@ over a time. [3-33-24]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Weighing with his intellect (_samīkṣya buddhyā_) his own faults thus proclaimed (_sva-doṣān parikīrtitāṃs tathā_), that lord of night-roamers (_kṣaṇadā-careśvaraḥ_), Rāvaṇa, endowed with wealth, pride, and strength (_dhanena darpeṇa balena cānvitaḥ_), reflected for a long time (_vicintayām āsa ciram_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति स्वदोषान् परिकीर्तितांस्तया समीक्ष्य बुद्ध्या क्षणदाचरेश्वरः ।
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमदारण्यकाण्डे  
+त्रयस्त्रिंशः सर्गः ॥ ३३ ॥
+
+सर्गार्थमेकेन सङ्गृह्णाति परेति । परावमन्ता शत्रुषु उपेक्षावान् ।  
+विषयेषु शब्दादिषु । सङ्गतः सङ्गवान् । नदेशकालप्रविभागतत्त्वविदित्येकं  
+पदम् । नगनैकादिवन्न समासः । देशकालभेदातत्त्वज्ञ इत्यर्थः । गुणदोषनिश्चये  
+विषये अयुक्तबुद्धिः अनियोजितबुद्धिः, अप्रवृत्तबुद्धिरित्यर्थः । न चिरात्  
+क्षिप्रम् । विपत्स्यसे आपदं प्राप्स्यसीत्यर्थः । त्वमिति शेषः ॥  
+३।३३।२३,२४ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे रत्नमेखलाख्याने  
+आरण्यकाण्डव्याख्याने त्रयस्त्रिंशः सर्गः ॥ ३३ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विचिन्तयामासेति मरीचः समरो मास्त्विति ब्रूते, इयं भगिनीतु समरं प्रोत्साहयति किमत्रकर्तव्यमिति चिन्तयामासेत्यर्थः
+
+इति श्रीमहेश्वरीतिर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायामारण्यकाण्डव्याख्यायां त्रयस्त्रिंशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । तया शूर्पणखया इत्यनेन प्रकारेण परिकीर्तितान् बुद्ध्या समीक्ष्य  
+विचार्य धनादिना अन्वितः क्षणदाचरेश्वरः रावणः चिरेण विचिन्तयामास
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावारण्यकाण्डे  
+त्रयस्त्रिंशः सर्गः
 </details>
 </details>
 

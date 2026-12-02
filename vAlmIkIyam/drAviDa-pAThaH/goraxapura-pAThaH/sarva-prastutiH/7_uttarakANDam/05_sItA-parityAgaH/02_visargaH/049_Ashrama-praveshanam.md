@@ -81,6 +81,11 @@ Beholding Sītā weeping there (_sītāṃ tu rudatīṃ dṛṣṭvā_), those 
 
 Having bowed before the feet of the sage (_abhivādya muneḥ pādau_), the hermit-youths reported everything (_sarvaṃ nivedayām āsuḥ_) to the great seer, especially the sound of her weeping (_tasyās tu rudita-svanam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निवेदयामासुरित्यस्य विस्तरः—अदृष्टेति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -177,6 +182,11 @@ _________________
 
 “She was seen by us weeping bitterly (_dṛṣṭāsmābhiḥ praruditā_), deeply overwhelmed by grief (_dṛḍhaṃ śoka-parāyaṇā_)—one undeserving of pain and sorrow (_anarhā duḥkha-śokābhyām_), alone, wretched, and as though without a protector (_ekāṃ dīnāṃ hy anāthavat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनर्हा । दुःखस्येति शेषः । दुःखशोकाभ्यां दीना अनाथवद्वर्तते तामिमां साधु पश्येः, दृष्ट्वानुगृहाण च ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -248,6 +258,11 @@ Perceiving the truth through his ascetic vision, Vālmīki hastens on foot with 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “This virtuous lady desires a protector (_trātāram icchate sādhvī_); O revered one, you ought to protect her (_bhagavaṃs trātum arhasi_)!” Hearing those words of theirs, the knower of dharma ascertained the truth through his intellect (_buddhyā niścitya dharmavit_); possessing inner vision gained by austerity (_tapasā labdha-cakṣuṣmān_), he hastened to where Maithilī was (_prādravad yatra maithilī_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतदुत्तरम् । ‘तां सीताम्’ इति श्लोकः । मध्ये ‘नह्येनां मानुषीं विद्मः सत्क्रियास्याः प्रयुज्यताम् । आश्रमस्याविदूरे च त्वामियं शरणं गता ॥ त्रातारमिच्छते साध्वी भगवंस्त्रातुमर्हसि । तेषां तु वचनं श्रुत्वा बुद्ध्या निश्चित्य धर्मवित् ॥ तपसा लब्धचक्षुष्मान्प्राद्रवद्यत्र मैथिली । तं प्रयान्तमभिप्रेत्य शिष्या ह्येनं महामतिम् । तं तु देशमभिद्रुत्य किंचित्पद्भ्यां महामतिः । अर्घ्यमादाय रुचिरं जाह्नवीतीरमागमत् ॥ ददर्श राघवस्येष्टां सीतां पत्नीमनाथवत् ॥ ’ इति श्लोकचतुष्टयमर्धधिकं प्रक्षिप्तमिति कतकः । तां सीतां मुनिपुत्रैर्दृष्ट्वानुग्राह्यत्वेनोक्तां शोकग्रस्तां तां सीतां तत्समीपे गत्वा दृष्ट्वां वाल्मिकिरुवाचेति सोपस्कारः संबन्धः ।
 </details>
 </details>
 
@@ -382,6 +397,11 @@ Unto that Sītā, afflicted by the heavy burden of grief (_śoka-bhārārtām_),
 
 “Your arrival was already known to me (_āyāntī cāsi vijñātā mayā_) through meditation rooted in dharma (_dharma-samādhinā_), and the entire cause thereof (_kāraṇaṃ caiva sarvam_) has been discerned within my heart (_me hṛdayenopalakṣitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धर्मसमाधिना योगजधर्मलब्धध्यानपरिपाकेन । कारणं चागमनकारणम् । हृदयेनोपलक्षितम् । ध्यानेनेति भावः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -421,6 +441,11 @@ Declaring Sītā utterly sinless through his ascetic sight, Vālmīki bids her a
 
 “All concerning you, O highly fortunate one, is known to me in its true essence (_viditaṃ mama tattvataḥ_); indeed everything that exists within the three worlds (_trailokye yad dhi vartate_) is known to me.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तव चैवेति । तत्त्वतस्तत्त्वं तव तत्त्वं शुद्धभावत्वरूपं मम मया विदितम् । तदेवाह—सर्वं चेति । मह्यं मम ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -454,6 +479,15 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “I know you to be utterly free from sin, O Sītā (_apāpāṃ vedmi sīte tvām_), by the eye attained through austerity (_tapolabdhena cakṣuṣā_); be fully reassured, O Vaidehī (_visrabdhā bhava vaidehi_), for now you abide in my care (_sāmprataṃ mayi vartase_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वदसीत्यर्थः । शोकवशात्कालान्तरे प्रयोगो न दोषाय । तथा निरीक्षणस्यायोग्यतोपपादकम् — दृष्टपूर्वमिति ।  
+२३ ॥ अनाथवदनाथेव, न तु वस्तुतोऽनाथा । पूर्णचिद्धनस्वरूपत्वादिति भावः ।  
+२५ ॥ दुःखभारावनता सेव । यशोधरा पातिव्रत्ययशोवती ।  
+२६ ॥ इति श्रीरामाभिरामे श्रीरामये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डेऽष्टचत्वारिंशः सर्गः ।  
+अथ वाल्मिकिना स्वाश्रमे सीतानयनम्—सीतां त्विति । मुनिदारका मुनिपुत्राः । उग्रधीरुप्रतपोविषयबुद्धिः ।
 </details>
 </details>
 

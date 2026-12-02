@@ -42,6 +42,15 @@ Seeing the ocean-like army encamped along the Gaṅgā and the kovidāra banner 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+King Guha saw the host spread o'er 
+The wide expanse of Gangá's shore,
+
+With waving flag and pennon graced, 
+And to his followers spoke in haste:
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततो निविष्टां ध्वजिनीं गङ्गामन्वाश्रितां नदीम् ।  
@@ -88,6 +97,22 @@ of Nishadas hastily spoke to his relatives as follows:
 
 As soon as the king of the Niṣādas beheld that bannered army encamped along the river Gaṅgā, he spoke in haste to his kinsmen (_tato niviṣṭāṃ dhvajinīṃ gaṅgām anvāśritāṃ nadīm niṣāda-rājo dṛṣṭvaiva jñātīn santvarito &#x27;bravīt_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ससैन्यभरतस्थित्यानन्तरकालिकं वृत्तमाह-- तत इत्यादिभिः । निविष्टां  
+गङ्गातीरे संस्थितामत एव गङ्गामन्वाश्रितां सेवमानां ध्वजिनीं भरतसेनां  
+दृष्ट्वैव परितो विद्यमानान् ज्ञातीन् निषादराजो ऽब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ भरतस्य गुहेन सङ्गमः। तत इत्यादि ॥ १ ॥
+
+स्वैः आश्रितां गङ्गानदीं अनु निविष्टांइति वाऽर्थः। अथ वा ७ श्लोके गङ्गामन्वाश्रिताःऽ इति दाशविशेषणवत् अत्रापि गङ्गामन्वाश्रिताःऽ इति निषादराजविशेषणतया पाठः स्यात्।
+
+१स परितोङ।च।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -97,6 +122,15 @@ As soon as the king of the Niṣādas beheld that bannered army encamped along t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'A mighty army meets my eyes, 
+That rivals Ocean's self in size:
+
+Where'er I look my very mind 
+No limit to the host can find.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -141,6 +175,24 @@ extent of this army even by my discerning mind."
 
 “Here appears a vast army resembling the ocean; even pondering with my mind, I cannot discern its end (_mahatīyam itaḥ senā sāgarābhā pradṛśyate nāsyāntam adhigacchāmi manasāpi vicintayan_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महतीति । इतः इह श्रृङ्गिबेरपुरे । अस्य सेनारूपवस्तुनः । चिन्तयन्नहं  
+मनसापि नास्यान्तमधिगच्छामीति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- महतीति । सागराभा समुद्रसदृशी महती इयं सेना इतः अस्मादेव  
+स्थानात्प्रदृश्यते अत एव अस्य सैन्यस्य मनसापि अन्तं निवर्तकं  
+चिन्तयन्सन्न अवगच्छामि निश्चिनोमि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इतःइह गङ्गातीरे। नास्यान्तमिति। आर्षः सन्धिः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -150,6 +202,18 @@ extent of this army even by my discerning mind."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sure Bharat with some evil thought 
+His army to our land has brought.
+
+See, huge of form, his flag he rears, 
+That like an Ebony-tree appears.
+
+He comes with bonds to take and chain, 
+Or triumph o'er our people slain:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -200,6 +264,41 @@ Kovidara tree: pomegranate tree.
 
 Surely the evil-minded Bharata has come here in person; for yonder on the chariot is he of huge stature, bearing the _kovidāra_-tree banner (_yathā tu khalu durbuddhir bharataḥ svayam āgataḥ sa eṣa hi mahā-kāyaḥ kovidāra-dhvajo rathe_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथेति । स इक्ष्वाकुकुलक्रमागतः कोविदारध्वजः रथे दृश्यते । हि यस्मात् अतो  
+भरतः स्वयमागतः यथा तु खलु ध्रुवमित्यर्थः । कोविदारध्वजः  
+दुर्बुद्धिरित्यनेन भरतो रामद्रोहाकाङ्क्षया आगच्छतीति शङ्कितवानिति गम्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । गङ्गामन्वाश्रिताम् अत एव निविष्टाम् ॥ २।८४।१,२ ॥
+
+यथेति । भरतः स्वयमागतो यथा तु खलु भरतः स्वयमागतो नूनम् । कुतः ? हि यस्मात् एष तस्य कोविदाध्वजः कोविदारलक्षणो ध्वजो रथे दृश्यते । यद्वा स प्रसिद्धः । इक्ष्वाकुकुलक्रमागतः । यथा येन कारणेन रथेन कोविदारध्वजो दृश्यते ततो दुर्बुद्धिर्भरतः स्वयमागतः खलु, आगत इत्यमन्यतेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु किं निश्चयाभावेनेत्यत आह-- यदेति । महाकायः उन्नतशरीरः रथे  
+कोविदारध्वजः कोविदारसदृशः ध्वजो यस्य स स्वयमागतः एष भरतः यदा खलु  
+दुर्बुद्धिः रामसंप्रदानकद्रोहवानित्यर्थः, तदा पित्रा विवासितं राममनु  
+विद्यमानानस्मान्वधिष्यति पाशैर्बन्धयिष्यति वा । श्लोकद्वयमेकान्वयि ॥  
+२।८४।३,४ ॥
+
+द्रोहे स्वोहितहेतुं वदन्नाह-- सम्पन्नामिति । सम्पन्नां श्रियमन्विच्छन्  
+भरतः हन्तुं समुपगच्छति राममित्रवर्गानिति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यदा तु खलुयस्माद्धेतोः। दुर्बुद्धिरिति। रामपीडार्थं प्रवृत्त इत्याशयेन अयं वादाः। भरत एव स्वयमागतः, तत एव महती सेना प्रदृश्यत इत्यन्वयः। कुतो भरत आगत इति विज्ञायते? इत्यत्राह स एष इत्यादि। महाकायःमहाप्रमाणः। कोविदारध्वजःइक्ष्वाकुकुलचिह्नभूतो रथोऽस्ति कोविदारे चमरिकःऽ -- ॥ ३ ॥
+
+यथा तु खलुध्रुवमित्यर्थःगो।
+
+१यथा तु खलुङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -209,6 +308,14 @@ Surely the evil-minded Bharata has come here in person; for yonder on the chario
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And after, Ráma will be slay,-- 
+Him whom his father drove away:
+
+The power complete he longs to gain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -231,6 +338,33 @@ Surely the evil-minded Bharata has come here in person; for yonder on the chario
 
 He will either bind us boatmen with nooses or else slay us—and as for Daśaratha’s son Rāma, banished from the kingdom by his father (_bandhayiṣyati vā dāśān athavāsmān vadhiṣyati atha dāśarathiṃ rāmaṃ pitrā rājyād vivāsitam_),
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदेव स्थापयिष्यतिबन्धयिष्यतीत्यादिना । दाशानस्मान् बन्धयिष्यति अथवा  
+वधिष्यति हनिष्यति । हनो लृटि वधादेश आर्षः । अथ अथवा । दाशरथिं  
+ज्ञातिभूतमिति भावः । विवासितं दुर्बलमित्यर्थः । सम्पन्नाम् अप्रच्युताम्  
+। रामागमने हि श्रीः प्रच्युता स्यात् । कैकयीपुत्र इति दुष्प्रकृतित्वे  
+हेतुः । तस्य राज्ञः राजत्वार्हस्य रामस्य सुदुर्लभाम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+बन्धयिष्यतीत्यादिश्लोकद्वयमेकं वाक्यम् । भरतः दाशानस्मान् वधिष्यति । अनु पश्चाद्दाशरथिं हन्तुं समधिगच्छतीति सम्बन्धः ॥ २।८४।४,५ ॥
+
+भर्तेति । तस्यार्थकामाः रामस्य प्रयोजनं काङ्क्षमाणाः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आयातु वा भरतः, किमस्माकम्? इत्यत्राहबन्धयिष्यतीत्यादि। स्वामात्यैरिति शेषः। वधिष्यतीति। वधिः प्रकृत्यन्तरम्। अनु दाशरथिंदाशरथिसंहारानन्तरमित्यर्थः ॥ ४ ॥
+
+१पाशैःच।
+
+अथ दाशरथिंऽ इति पाठे अर्धत्रयमेकं वाक्यम्। तस्य राज्ञःरामस्य सुदुर्लभां श्रियं अन्विच्छन्स्वायत्तीकर्तुमिच्छन्निति भावः, दाशरथिं रामं हन्तुं समधिगच्छतीत्यन्वयः।
+
+२अथङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -240,6 +374,11 @@ He will either bind us boatmen with nooses or else slay us—and as for Daśarat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And--task too hard--usurp the reign.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -285,6 +424,15 @@ is to get the prosperous Ayodhya kingdom, a luxury and that which is inaccessibl
 
 coveting the prosperous and hard-won royal fortune of that king, Kaikeyī’s son Bharata is coming to slay him (_sampannāṃ śriyam anvicchaṃs tasya rājñaḥ su-durlabhām bharataḥ kaikayī-putro hantuṃ samadhigacchati_)!
 </details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ननु रामसंहारोद्योगो वा किमर्थोऽस्य? इत्यत्राहसम्पन्नामित्यादि। सम्पूर्णांकालान्तरेऽपि रामप्राप्त्या विच्छेदरहिताम्। तस्य राज्ञःरामस्येत्यर्थः। यदि कालान्तरे आयाति तदा दायादित्वात् राज्यैकदेशं, प्राबल्यतः सर्वं राज्यं हरिष्यतीति भीत्या इदानीं तापसावस्थायां रामं हन्तुं समधिगच्छतिप्राप्नोतीव ॥ ५ ॥
+
+१सम्पूर्णांङ।
+
+२समुपगच्छतिङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -294,6 +442,18 @@ coveting the prosperous and hard-won royal fortune of that king, Kaikeyī’s so
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+So Bharat comes with wicked will 
+His brother Rama's blood to spill.
+
+But Ráma's slave and friend am I; 
+He is my lord and dear ally.
+
+Keep here your watch in arms arrayed 
+Near Gangá's flood to lend him aid,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -338,6 +498,41 @@ armor, be stationed on this bank of Ganga River, desiring to advance the interes
 
 Daśaratha’s son Rāma is both my lord and my friend; desiring his welfare, stand armed along the bank of the Gaṅgā (_bhartā caiva sakhā caiva rāmo dāśarathir mama tasyārtha-kāmāḥ sannaddhā gaṅgānūpe pratiṣṭhata_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत इह गङ्गातीरे । नास्या अन्तमित्यर्थे संधिरार्षः ।
+
+नायेत्यर्थः । यद्वा एतद्देहपातादूर्ध्वं जातदेहो निमित्तं यस्य परलोकस्य स ऊर्ध्वदेहनिमित्तः परलोकः । स्वार्थिकोऽण् । तदर्थमित्यर्थः । मध्ये मिलितनद्यन्तरे एवमनुक्त्या गङ्गायास्तर्पणेन पितृस्वर्गप्राप्तिकरत्वं सूचितम् ।  
+२४ ॥ स्वेन स्वेन च्छन्देन स्वस्वेच्छया ।  
+२५ ॥ गङ्गामनु । गङ्गां लक्षीकृत्येत्यर्थः । परिवर्हो यात्रोपयुक्तपटवेश्माद्युपकरणजातम् । विधानैर्वासव्यवस्थाकल्पनैः । रामस्य निवर्तनं विचिन्तमानः । चिन्तयमान इत्यर्थः ।  
+२६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽयोध्याकाण्डे त्र्यशीतितमः सर्गः ।  
+८३ ॥ गङ्गामनु आश्रिताम् । निविष्टां काचित्कार्येऽभिनिवेशवतीम् ।  
+२ ॥ यदा नु खलु यस्माद्धेतोर्दुर्बुद्धिर्भरतः स्वयमागतस्ततो महती सेना प्रदृश्यत इत्यन्वयः । रामपीडार्थं प्रवृत्त इत्याशयेन दुर्बुद्धितावादः । भरतागमनचिह्नमाह--स इति । महाकायो महाप्रमाण इक्ष्वाकुकुलचिह्नभूतः कोविदारध्वजो रथे दृश्यते, अतो भरत एवायमिति भावः ।  
+३ ॥ नन्वायातु भरतः, किमस्माकमत आह-बन्धयिष्यतीति । स्वामात्यैरिति शेषः । वधिष्यतीति वा । अनु ततः पश्चाद्रामं वधिष्यति । इति मन्ये इति शेषः ।  
+४ ॥ ननु रामवधेऽस्य किं फलमत आह-संपन्नामिति । संपूर्णा मित्यर्थः । सार्वकालिकीमिति यावत् । तस्य राज्ञो रामस्य । सुदुर्लभां तस्मिञ्जीवति दुष्प्रापाम् । अतो रामं हन्तुं समधिगच्छति बुद्धिं प्राप्नोति ।  
+५ ॥ नन्वेवमपि तव का भीतिरत आह--भर्तेत्यादि । एवं च तत्पक्षत्वादस्माकं भीतिरिति भावः । अस्माभिश्च सखित्वादेव रामेष्टं कर्तव्यम्, अतो नास्माभिरेते गङ्गां तारयितव्याः, अतो यूयं तस्य रामस्यार्थकामाः प्रयोजनेच्छवः संनद्धा अत्र गङ्गानूपे मत्संनिधौ तिष्ठत ।  
+६ ॥ सर्वे मामका दाशास्तु गङ्गां नदीमेवान्वाश्रिताः । नदीरक्षा नदीतरणमार्गविघ्नवन्तो मांसमूलफलाशना एतद्गीत्या तीरे आगन्तुमशक्यतया नावारोपितमांसाद्यशना बलवन्तः सन्तस्तिष्ठन्तु ।  
+७ ॥ बलवत्तमेवाह-नावामिति । पञ्चशतसंख्याकनावां प्रत्येकं संनद्धानां युद्धसंनाहवतां यूनां युद्धार्हाणां कैवर्तानां शतं शतमारुह्य तिष्ठन्त्वित्यभ्यचोदयत् ।  
+एवं स्थितेरपि युद्धे त्वरा न कार्येत्याह-यदीति । यदि रामविषये तुष्टस्तदेयं सेना स्वस्तिमती तरिष्यति । अन्यथा नौकासु स्थित्वा एतान्निहन्म इति भावः । ऽयदादुष्टःऽ इति पाठेऽदुष्ट
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु ततः किमित्यत आह-- भर्तेति । मम भर्त्रादिः राम एव एतेन वयमपि  
+तद्द्वेष्या इति सूचितम् । रामानुयायित्वादस्माभिरपि तदुपकृतिः कर्तव्येति  
+बोधयन्नाह-- तस्य रामस्य अर्थकामाः प्रयोजनसिद्धिविषयकेच्छावन्तः अत एव  
+सन्नद्धाः धृतकवचाः यूयं गङ्गानूपे गङ्गातीरे तिष्ठत
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+भवतु तावता का भीतिरस्माकम्? इत्यत्राहभर्तेत्यादि तथा च तत्पक्ष्यत्वात् अस्माकमुक्तप्रसङ्ग इत्युक्तं भवति। अस्माभिस्तु सख्यू रामस्येष्टं कर्तव्यं, अतः नास्माभिरियं सेना तारयितव्या। अतो यूयं तस्य अर्थकामाः तस्य रामस्य प्रयोजनाभीप्सवन्तः सन्नद्धाः अत्र गङ्गानूपे अस्मत्समीपे परिबृढास्तिष्ठत ॥ ६ ॥
+
+गङ्गानूपेगङ्गातीरेगो।
+
+१गङ्गाकूलेऽत्र तिष्ठतङ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -355,6 +550,14 @@ Posting five hundred boats manned by a hundred armed youths each to guard the ri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And let my gathered servants stand 
+And line with troops the river strand.
+
+Here let the river keepers meet. Who flesh and roots and berries eat;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -398,6 +601,25 @@ and fruits ( in their boats), stay positioned along the River Ganga."
 
 “Let all the boatmen too, strong and subsisting on meat, roots, and fruits, remain stationed along the river Gaṅgā as guards of the river (_tiṣṭhantu sarve dāśāś ca gaṅgām anvāśritā nadīm bala-yuktā nadī-rakṣā māṃsa-mūla-phalāśanāḥ_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तिष्ठन्त्विति । सर्वे दाशाश्च गङ्गामन्वाश्रिताः सन्तः बलयुक्ताः  
+सेनायुक्ताः । नदीरक्षाः नदीतरणमार्गं रक्षन्तः । मांसमूलफलाशनाः  
+नावारोपितमांसाद्यशनाः तिष्ठन्तु
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तिष्ठन्त्विति । नदीरक्षाः नदीं रक्षन्तीति नदीरक्षाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्थितिप्रयोजनं वदन्नाह-- तिष्ठन्त्विति । बलयुक्ताः सेनासहिताः नदीरक्षाः  
+सेनातरणवारणादिना नदीरक्षणकर्तारः अत एव गङ्गामन्वाश्रिताः सर्वे दाशाः  
+धीवराः भवन्तः तिष्ठन्तु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -407,6 +629,15 @@ and fruits ( in their boats), stay positioned along the River Ganga."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A hundred fishers man each boat 
+Of the five hundred here afloat,
+
+And let the youthful and the strong 
+Assemble in defensive throng.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -453,6 +684,30 @@ and made ready" -thus announced Guha.
 
 He further commanded: “On each of five hundred boats let a hundred armed young boatmen stand ready!” (_nāvāṃ śatānāṃ pañcānāṃ kaivartānāṃ śataṃ śatam sannaddhānāṃ tathā yūnāṃ tiṣṭhantv ity abhyacodayat_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पञ्चानां शतानां नावां प्रत्येकं कैवर्तानां शतं शतं तिष्ठन्त्वित्यभ्यचोदयदिति सम्बन्धः । पञ्चशतसङ्ख्यासु नौषु प्रत्येकं शतं शतं कैवर्तकास्तिष्ठन्त्वित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तरणवारणप्रकारमाह-- नावामिति । पञ्चानां शतानां प्रञ्चशतसङ्ख्याकानां  
+नावामुपरि संनद्धानां यूनां कैवर्तानां शतं शतं तिष्ठतु गङ्गादक्षिणकूले  
+इति शेषः, इति अभ्यचोदयत् गुह इति शेषः । एतेन नौकालाभाभावेन तरणप्रतिबन्धो  
+ऽर्थतः सेत्स्यतीति सूचितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नावां शतानां पञ्चानां कैवर्तानां शतं शतम्।
+
+सन्नद्धानां तथा यूनां तिष्ठन्त्वित्यभ्यचोदयत् ॥ ८ ॥
+
+सर्वे च मामका दाशास्तु गङ्गानदीमेवान्वाश्रिता जालयुक्ता यावदेतन्निर्गमनं एतद्भीत्या तीरस्य दुरारोहतः नावारोपितमांसमूलफलाशनास्सन्तः नदीरक्षाःनदीसन्तारमार्गं विघ्नन्तः सन्तः पञ्चशतीनौकानामेकैकंकैवर्तानां यूनां युद्धार्हाणां सन्नद्धानां शतं शतमारुह्य तिष्ठन्त्वित्यभ्यचोदयत् ॥ ७८ ॥
+
+॥ २।८४।७,८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -462,6 +717,15 @@ He further commanded: “On each of five hundred boats let a hundred armed young
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But yet, if, free from guilty thought 
+'Gainst Ráma, he this land have sought,
+
+The prince's happy host to day 
+Across the flood shall make its way.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -505,6 +769,26 @@ allowed to) cross the River Ganga in safety."
 
 “Only when Bharata proves free of malice toward Rāma here shall this army cross the Gaṅgā safely today (_yadāduṣṭas tu bharato rāmasyeha bhaviṣyati seyaṃ svastimatī senā gaṅgām adya tariṣyati_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामस्य तुष्टः रामविषये तुष्टः । यदादुष्ट इति पाठे--अदुष्ट इति पदछेदः ।  
+स्वस्तिमतीति अन्यथा हन्तव्येति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु नावो ऽपि दूरदेशं नेतव्या इत्यत आह-- यदीति । इह अस्मिन्समये भरतः यदि  
+रामस्य तुष्टस्तोषको भविष्यति तदा स्वस्तिमती इयं तदीया सेना अद्यैव  
+तरिष्यति तेन नावो दूरं प्रनेतव्या इति व्यञ्जितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं सन्नद्धतयाऽवस्थाने सति पश्चादागतस्याभिप्रायानुरोधेन कार्यं कर्म कुर्मः इत्याहयदीत्यादि। यदि तुष्टो रामविषये, तदेयं सेना स्वस्तिमती तरिष्यति। अन्यदा तु नौकासु परपारे स्थित्वा सर्वानारुरुक्षून्निहन्म इत्यर्थः ॥ ९ ॥
+
+१यदाऽदुष्टस्तुङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -514,6 +798,15 @@ allowed to) cross the River Ganga in safety."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He spoke: then bearing in a dish 
+A gift of honey, meat, and fish,
+
+The king of the Nishadas drew 
+Toward Bharat for an interview.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -560,6 +853,22 @@ offering and approached Bharata.
 
 Having spoken thus, Guha, lord of the Niṣādas, took presentation offerings of fish, meat, and honey and approached Bharata (_ity uktvopāyanaṃ gṛhya matsya-māṃsa-madhūni ca abhicakrāma bharataṃ niṣādādhipatir guhaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । इत्युक्त्वा मत्स्यादीनि गृहीत्वा भरतमभिचक्राम जगाम तत्र मत्स्यः  
+दैन्यनिवर्तकवायुमान् औषधिविशेषः । तथाहि मदो दैन्यस्य सो नाशः तद्वान् अः  
+वायुर्यस्य सः "अः कृष्णः शङ्करो ब्रह्मा शक्रः सोमो ऽनिलो ऽनलः" इति  
+मात्रिका । मांसं राजभोग्यवस्तुविशेषः अस्य तत्त्वमनुपदमेव वक्ष्यते मधु  
+पुष्परसः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अभिचक्रामेति। दर्शनार्थमिति शेषः ॥ १० ॥
+
+भरतभावपरिज्ञानार्थं भरताभिमुखं स्वयं जगाम।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -569,6 +878,15 @@ Having spoken thus, Guha, lord of the Niṣādas, took presentation offerings of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When Bharat's noble charioteer 
+Observed the monarch hastening near,
+
+He duly, skilled in courteous lore, 
+The tidings to his master bore:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -613,6 +931,11 @@ discipline, humbly told Bharata as follows:
 
 Seeing him approaching, the radiant son of the charioteer, Sumantra, knowing decorum, respectfully announced him to Bharata (_tam āyāntaṃ tu samprekṣya sūta-putraḥ pratāpavān bharatāyācacakṣe &#x27;tha vinayajño vinītavat_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । समयज्ञो विनीतवान् सूतपुत्रः सुमन्त्रः भरताय आचचक्षे कथयामास
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -632,6 +955,21 @@ Granted an immediate audience by Bharata, Guha bows before him, apologizes for h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'This aged prince who hither bends 
+His footsteps with a thousand friends,
+
+Knows, firm ally of Ráma, all 
+That may in Danduk wood befall:
+
+Therefore, Kakutstha's son, admit 
+The monarch, as is right and fit:
+
+For doubtless he can clearly tell 
+Where Ráma now and Lakshman dwell.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -703,6 +1041,48 @@ where those two Rama and Lakshmana - are stationed."
 
 **13:** “Therefore, O Kākutstha, let Guha, lord of the Niṣādas, have audience with you; without a doubt he knows where Rāma and Lakṣmaṇa are (_tasmāt paśyatu kākutstha tvāṃ niṣādādhipo guhaḥ asaṃśayaṃ vijānīte yatra tau rāma-lakṣmaṇau_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्थपतिः प्रभुः । दण्डकारण्ये कुशलः तत्र सञ्चरणसमर्थ इत्यर्थः । विजानीते  
+तं देशमित्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदादुष्ट इत्यत्र अदुष्ट इति छेदः
+
+एष इति । दण्डकारण्ये कुशलः तत्र सञ्चारकोविद इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रकारमाह-- एष इति । ज्ञातिसहस्रेण परिवारितः युक्तः स्थपतिः अधीशः  
+दण्डकारण्ये कुशलः तद्विषयकविशेषज्ञानवान् एषः गुहः ते भ्रातुः रामस्य सखा  
+तस्माद्धेतोर्गुहः त्वां पश्यतु प्रतीहारैर्निवारितो न स्यादित्यर्थः ।  
+यत्र तौ रामलक्ष्मणौ तं देशमसंशयं यथा स्यात्तथा विजानीते ।  
+श्लोकद्वयमेकान्वयि ॥ २।८४।१२,१३ ॥
+
+एतदिति । भरतः एतत् शुभं वचनं श्रुत्वा गुहः मां शीघ्रं पश्यतु कश्चिन्न  
+निवारयत्वित्यर्थः, इति वचनमुवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एष ज्ञातिसहस्रेण स्थपतिः परिवारितः।
+
+कुशलो दण्डकारण्ये वृद्धो भ्रातुश्च ते सखा ॥ १२ ॥
+
+स्थपतिःप्रभुः। दण्डकारण्ये कुशल इति। निग्रहानुग्रहसमर्थ इत्यर्थः ॥ १२ ॥
+
+१विनयज्ञोङ
+
+॥ २।८४।११,१२ ॥
+
+अपि चानेन प्रयोजनमस्तीत्याहअसंशयमित्यादि ॥ १३ ॥
+
+यतोऽयं दण्डकारण्ये कुशली, ते भ्रातुश्च सखा, तस्मात्।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -712,6 +1092,24 @@ where those two Rama and Lakshmana - are stationed."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When Bharat heard Sumantra's rede, 
+To his fair words the prince agreed:
+
+'Go quickly forth,' he cried, 'and bring 
+Before my face the aged king.'
+
+King Guha, with his kinsmen near, 
+Rejoiced the summoning to hear:
+
+He nearer drew, bowed low his head, 
+And thus to royal Bharat said:
+
+'No mansions can our country boast, 
+And unexpected comes thy host:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -808,6 +1206,27 @@ approached Bharata and spoke as follows:
 
 Having obtained permission, Guha, delighted and surrounded by his kinsmen, approached Bharata and, bowing low, spoke these words (_labdhvābhyanujñāṃ saṃhṛṣṭo jñātibhiḥ parivāritaḥ āgamya bharataṃ prahvo guho vacanam abravīt_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+लब्ध्वेति । अनुज्ञामाज्ञां लब्ध्वा संप्रहृष्टो गुहः प्रह्वः कृतशिरोनतिः  
+सन्नागम्य वचनमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+लब्ध्वाऽनुज्ञां सम्प्रहृष्टः ज्ञातिभिः परिवारितः।
+
+आगम्य भरतं प्रह्वः गुहो वचनमब्रवीत् ॥ १५ ॥
+
+ज्ञातिभिःप्राक् गङ्गानूपस्थापितैः ॥ १५ ॥
+
+मां शीघ्रं पश्यत्वित्यन्वयः।
+
+१श्रीमान्ङ।
+
+॥ २।८४।१४,१५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -817,6 +1236,12 @@ Having obtained permission, Guha, delighted and surrounded by his kinsmen, appro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But what we have I give thee all: 
+Rest in the lodging of thy thrall.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -860,6 +1285,46 @@ reporting to you as such. Stay in this servant's house."
 
 “This region is like a pleasure-garden of your own home, though we were caught unawares by your arrival; we report all our affairs to you—pray dwell in the house of your own servant (_niṣkuṭaś caiva deśo &#x27;yaṃ vañcitāś cāpi te vayam nivedayāmas te sarve svake dāsa-kule vasa_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अयं देशः मदधिष्ठितवनप्रदेशः । ते निष्कुटः गृहारामभूतः । "गृहारामस्तु  
+निष्कुटः" इत्यमरः । त्वद्भोगयोग्य इति यावत् । वयं च वञ्चिताः अत्र  
+गमनानिवेदनेन वञ्चिता इत्यर्थः । निवेदने हि प्रत्युद्गमनादिकं कर्तुं  
+शक्यमिति भावः । सर्वे वयं ते, त्वदीया इत्यर्थः । अतः स्वके दासकुले  
+दासगृहे वसेति निवेदयामः विज्ञापयामः । पूर्वं गङ्गामासाद्येति  
+गङ्गापर्यन्तमार्गकरणेपि अद्य मनुष्यप्रेरणाभावात्त्वदागमनं न  
+ज्ञातवानस्मीति गुहेनोच्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+निष्कुटश्चेति । अयं देशो निष्कुटश्चैव गृहाराम एव । वञ्चिताः अत्रागमनानिवेदनेन वञ्चिताः, विपन्नास्सर्वे वयं च त्वदीयाः अतः स्वके स्वकीये दासकुले दासगृहे वस इति निवेदयामः प्रार्थयामः इति सम्बन्धः ॥ २।८४।१६,१७ ॥
+
+स्वाशिता सुष्ठु भोजिता । (वसत्वेनामिति पाठः) वसत्विति आशंसे प्रार्थये अतो अर्चितः श्वो गमिष्यतीति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वचनाकारमाह-- निष्कुट इति । निष्कुटः गृहारामतुल्यः भवद्भोगयोग्य इत्यर्थः,  
+अयं देशो ऽस्तीति शेषः । ते त्वत्सेवका वयं तु वञ्चिताः स्वानवधानतया  
+प्रलम्भिताः । एतेन प्रत्युद्गमनकरणाभावप्रयुक्तः पश्चात्तापस्तस्य सूचितः  
+। सेवकोचितमाह-- सर्वं वृत्तजातं ते निवेदयाम अतः स्वके स्वकीये दाशगृहे  
+अस्मदधिष्ठितभवने वस
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+निष्कुट इति। अयं दण्डकारण्यदेशः युष्माकं निष्कुटःगृहारामकल्पः, नात्राटवीशङ्काप्रसङ्ग इत्यर्थः। ते वयं त्वद्दासवर्गभूताः वञ्चिताःप्रस्थानोद्योगसमय एवाप्रेषितनियोगसन्देशा इत्यर्थः। इयमुपचारोक्तिः। सर्वं रामविषयकं वृत्तान्तं ते निवेदयाम्, लोट्। वस, अद्येति शेषः ॥ १६ ॥
+
+यद्यपि पूर्वं जाह्नवीं तु समासाद्यऽ (८०२१) इति गङ्गापर्यन्तं मार्गसंस्कार उक्तः, परन्त्वत्रभरतस्य तदानीमागमनं तेन न प्रतीक्षितमासीदिति एवमुक्तिः।
+
+निवेदयामस्ते सर्वेतेत्वदीयाः सर्वे वयं त्वदीयेऽस्मिन् दाशगृहे वसेति निवेदयाम इति भाव इतिगो।
+
+१निवेदयामस्ते सर्वेङ।
+
+२दासगृहेङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -869,6 +1334,14 @@ reporting to you as such. Stay in this servant's house."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+See, the Nishadas here have brought 
+The fruit and roots their hands have sought:
+
+And we have woodland fare beside. And store of meat both fresh and dried.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -916,6 +1389,24 @@ of great quality and of various kinds, and all a produce of the forest."
 
 Here are roots and fruits brought by the Niṣādas, as well as abundant fresh and dried meat and forest produce of high and low sorts (_asti mūlaṃ phalaṃ caiva niṣādaiḥ samupāhṛtam ārdraṃ ca māṃsaṃ śuṣkaṃ ca vanyaṃ coccāvacaṃ mahat_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अस्तीति । निषादैः स्वयमर्जितं वन्यं वनोद्भवम् उच्चावचमार्द्रं शुष्कं च  
+एतन्मूलफलं मांसं राजभोग्यं वस्तु विशेषश्च अस्ति एतत्स्वीकुर्वित्यर्थः  
+"मांसं स्यादामिषे क्लीबम्" इति मेदिनीकोशेन मांसशब्दस्यामिषार्थकत्वमवगतम्  
+। आमिषशब्दस्य भोग्यवस्तुपरत्वं तु "भोग्यवस्तुनि सम्भोगे़ ऽप्युत्कोचे  
+पलले ऽपि च" इति तत्कोशादेवेति बोध्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+वन्यंनीवारश्यामाकं प्रियङ्ग्वादिधान्यम् ॥ १७ ॥
+
+निषादादिसङ्करजातीनां परद्रव्यापहारादेरपि सम्भावितत्वात्, प्रकृते द्रव्यशुद्धिसूचनाय स्वयमार्जितंऽ इत्युक्तं स्यात्।
+
+३ समुपाहृतम्,समुपार्जितम्ङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -925,6 +1416,15 @@ Here are roots and fruits brought by the Niṣādas, as well as abundant fresh a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To rest their weary limbs, I pray 
+This night at least thy host may stay:
+
+Then cheered with all we can bestow 
+To-morrow thou with it mayst go.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -982,5 +1482,23 @@ you could desire, you can continue your journey tomorrow along with your troops.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 I pray that your army, well fed, may pass this night here; honored with diverse desired provisions, tomorrow you shall proceed with your host (_āśaṃse svāśitā senā vatsyatīmāṃ vibhāvarīm arcito vividhaiḥ kāmaiḥ śvaḥ sa-sainyo gamiṣyasi_).”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आशंसे इति । स्वाशिता सुभोजिता सेना एनां विभावरीं रात्रिं वसतु विविधैः  
+कामैः अस्मन्मनोरथैरर्चितः ससैन्यस्त्वं श्वः प्रातर्गमिष्यसि गन्तासि
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणावयोध्याकाण्डे  
+चतुरशीतितमः सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इति श्रीमद्रामायणामृतकतकटीकायामयोध्याकाण्डे चतुरशीतितमः सर्गः
+
+१वसत्वेनांङ।
+
+२गमिष्यतिङ।
 </details>
 </details>

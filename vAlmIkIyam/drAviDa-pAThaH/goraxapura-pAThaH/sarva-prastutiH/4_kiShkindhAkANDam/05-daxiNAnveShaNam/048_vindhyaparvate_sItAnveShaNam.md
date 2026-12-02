@@ -42,6 +42,12 @@ Setting forth toward the southern quarter with Tāra and Aṅgada, Hanūmān sea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+But Hanumánl onward pressed 
+With Tára, Angad, and the rest,
+</details>
+
 <details><summary>मूलम्</summary>
 
 सह ताराङ्गदाभ्यां तु सहसा हनुमान् कपिः ।  
@@ -87,6 +93,25 @@ province which Sugreeva has indicated, namely the south. [4-48-1]
 
 Together with Tāra and Aṅgada, the monkey Hanūmān straightway set out (_pracakrame_) to go to the region appointed (_yathoddiṣṭam_) by Sugrīva.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निरन्तरा इति महागुल्मविशेषणम् ।  
+१२ ॥ गहनेषु दुष्प्रवेशेषु, नाना द्वीपेषित्यर्थः । दुर्गेषु दुःखेन गन्तव्येषु, निम्नोन्नतेष्वित्यर्थः । अतिप्रमाणानि अतिमात्रशरीराणि । विचितानि, किमयं रावणः उत नेतीति भावः ।  
+१३ ॥ उदारसत्त्वः श्रेष्ठसत्त्वोऽभिजनो वंशो यस्य स उदारसत्त्वाभिजनः । महाबल वतः पुत्र इति सीतादर्शने प्रथमो हेतुः । महात्मा महाधैर्य इति द्वितीयः । दिशं त्वित्यादिना तृतीयो हेतुः । इति अब्रुवन् वानरा इति पूर्वेणान्वयः । अस्मिन् सर्गे चतुर्दश श्लोकाः ।  
+१४ ॥ इति श्रीगोविन्दराज० श्रीरामायण० मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने सप्तचत्वारिंशः सर्गः ।  
+४७ ॥ अथ सीतान्वेषणाय दक्षिणां दिशं गतानामसुरनिरसनपर्यन्तो वृत्तान्तो ऽष्टचत्वारिंशे-सह ताराङ्गदाभ्यामित्यादि ।  
+१२ ॥ रामानु०-विचिनोति स्म विन्ध्यस्येति इत्यर्थः ।  
+१२ ॥ सत्त्वान्यतिप्रमाणानि, रावणभ्रान्त्येति भावः । तर्हि को वा सीतां द्रक्ष्यतीत्यपेक्षायामाह-उदारेति ।  
+१४ ॥ इति श्रीमहेश्वरतीर्थ० श्रीरामा यणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां सप्तचत्वारिंशः सर्गः ।  
+४७ ॥ इतरदिक्प्रस्थितवानरवृत्तान्तस्य अल्पत्वेन प्रथमत एव संवर्ण्य इदानीं दक्षिण स०-यां दिशं गता सीतेत्यनेन मनःपूर्वं रक्षःक्षयायैव गता, न तु स्वासामर्थ्येन नीतेति ध्वनयति, अन्यथा नीतेत्यवक्ष्यत् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हनुमदादिवृत्तान्तमाह सहेत्यादिभिः । हनुमान् सुग्रीवेण उद्दिष्टं देशं  
+गन्तुं प्रचक्रमे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -100,6 +125,21 @@ Together with Tāra and Aṅgada, the monkey Hanūmān straightway set out (_pra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Through Vindhya's pathless glens he sped 
+And left no spot unvisited.
+
+He gazed from every mountain height, 
+He sought each cavern dark as night,
+
+And wandered through the bloomy shade 
+By pool and river and cascade,
+
+But, though they sought in every place, 
+Of Sitáthey found no trace.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -182,6 +222,27 @@ noticed the princess of Mithila and the daughter of Janaka, namely Seetha. [4-48
 
 **4:** Searching on every side of that quarter (_sarvato diśam_), all those heroic monkeys did not behold Sītā, princess of Mithilā, Janaka&#x27;s daughter.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+इतरदिक्प्रस्थितवानरवृत्तान्तस्य अल्पत्वेन प्रथमत एव संवर्ण्य इदानीं दक्षिणदिक्प्रस्थितवानरवृत्तान्तमाह सहेति ॥ ४।४८।१,२ ॥
+
+पर्वतान् विन्ध्यस्य प्रत्यन्तपर्वतान् गोमन्तत्र्यम्बकादीन् । घनपादपानिति सर्वत्र विशेषणम् ॥ ४।४८।३,४ ॥
+
+सः प्रसिद्धो देशः, अस्तीति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स हनुमान् कपिसत्तमैः सह दूरं दिशमुपागम्य विन्ध्यस्य गुहाः गहनानि  
+च विचित्य अतिष्ठदिति शेषः
+
+पर्वतेति । सर्वदिशं पर्वतादीन् अन्वेषमाणाः सर्वे वानराः हनुमदादयः सीतां  
+न ददृशुः । श्लोकद्वयमेकान्वयि ॥ ४।४८।३,४ ॥
+
+ते इति । अन्वेषमाणास्ते सर्वे वानराः मूलानि फलानि च भक्ष्यन्तः  
+सन्तस्तत्र तत्र न्यवसन्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -191,6 +252,12 @@ noticed the princess of Mithila and the daughter of Janaka, namely Seetha. [4-48
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On fruit and woodland berries fed 
+Through many a lonely wild they sped,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -233,6 +300,16 @@ invulnerable vanara-s conducted their search. [4-48-5]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Subsisting upon roots and manifold fruits (_mūlāni phalāni vividhāny api_) as they searched, those unassailable heroes encamped here and there (_tatra tatra ha_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्वेषमाणास्ते विविधानि फलान्यपि भक्षयन्तः सीतां न ददृशुः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वन्ध्यानि पुरोडङ्कुरप्ररोहाहेतवः फलानि येषां ते । वन्ध्यानि नीरसानि फलानि येषामिति वा, अथवा वन्ध्यानां फलमिव फलं येषां ते, अनुत्पन्नफला इति यावत् ।
 </details>
 </details>
 
@@ -286,6 +363,14 @@ water and still less of people, a void and an impenetrable one with a ghastly lo
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Now that vast region, full of caverns and dense thickets (_guhā-gahanavān_), was hard to search (_duranveṣaḥ_)—waterless, uninhabited, desolate, impenetrable, and dreadful to behold (_ghora-darśanam_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स तैः परिमार्गितो देशो यतो गुहागहनवान् अतः दुरन्वेषः अन्यैः  
+परिमार्गयितुमशक्यो ऽस्तीति शेषः । अर्धं पृथक् । निर्जनमिति ।  
+निर्जनत्वादिविशिष्टं तं देशं त्यक्त्वा परित्यज्य सर्वे हरियूथपाः  
+आसन्निति शेषः, अर्धद्वयमेकान्वयि
 </details>
 </details>
 
@@ -352,6 +437,22 @@ abstrusely caved and forested. [4-48-7]
 
 Having searched even such wildernesses (_tādṛśāny apy araṇyāni_), they were sorely afflicted [by hunger and thirst]; for that vast region, full of caverns and thickets, was hard to search.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्र निर्जलत्वादिवद्रहनं तादृशान्यपि दुरन्वेष्याणि विचित्येत्यन्वयः । भृशपीडिता निर्जलारण्यान्वेषणेन क्षुत्पिपासाभ्यां पीडिताः । स देशो निर्जलादिदेशो यद्यपि दुरन्वेष्यः, अथापि तं विचित्य ततस्तं देशं त्यक्त्वातदन्यद्देशं विविशुरित्यग्रिमेणान्वयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तादृशानीति । तादृशानि निर्जनत्वादिविशिष्टानि अरण्यानि विचित्य भृशपीडिताः  
+अकुतोभयाः वानराः यत्र वन्ध्यफलाः सर्वकालं फलाभाववन्तः विपुष्पाः  
+पुष्परहिताः वृक्षाः सन्ति सरितो निस्तोयास्तोयरहिताः अत एव यत्र मूलं  
+सुदुर्लभमत एव यत्र महिषादयो न सन्ति अत एवात्र वृक्षाः वृक्षजातीया  
+ओषध्यादयो न यत्र स्थले स्निग्धपत्राः फुल्लपङ्कजाः सुगन्धाः पद्मिन्यो न  
+सन्ति अत एव भ्रमरैर्विवर्जिताः तमन्यं देशं विविशुः ।  
+सार्धश्लोकचतुष्टयमेकान्वयि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -361,6 +462,12 @@ Having searched even such wildernesses (_tādṛśāny apy araṇyāni_), they w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And reached at last, untouched by fear, 
+A desert terrible and drear:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -417,6 +524,15 @@ Leaving that region behind, all those monkey troop-leaders, knowing no fear from
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+A fruitless waste, a land of gloom 
+Where trees were bare of leaf and bloom
+
+Where every scanty stream was dried, 
+And niggard earth her roots denied.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यत्र वन्ध्यफला वृक्षा विपुष्पाः पर्णवर्जिताः ।  
@@ -458,6 +574,18 @@ there they entered. [4-48-9]
 
 where the trees were barren of fruit (_vandhya-phalāḥ_), flowerless, and stripped of leaves; where the rivers were waterless (_nistoyāḥ saritaḥ_), and where even a root was hard to find;
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वन्ध्यफला अनुत्पन्नफलाः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तैः प्रविष्टं देशं वर्णयति यत्र वन्ध्यफलेत्यादिना । वन्ध्यान्यनुभोग्यानि फलानि येषां ते ॥ ४।४८।८,९ ॥
+
+ओषध्यः व्रीह्यादयः । स्निग्धपत्रा इत्यादावपि न सन्तीत्यनुषज्यते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -467,6 +595,21 @@ where the trees were barren of fruit (_vandhya-phalāḥ_), flowerless, and stri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No elephants through all the ground, 
+No buffaloes or deer are found.
+
+There roams no tiger, pard, or bear, 
+No creature of the wood is there.
+
+No bird displays his glittering wings, 
+No tree, no shrub, no creeper springs.
+
+There rise no lilies from the flood, 
+Resplendent with their flower and bud,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -523,6 +666,12 @@ where there were neither buffaloes, nor deer, nor elephants, nor tigers, nor bir
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Where the delighted bees may throng 
+About the fragrance with their song.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] न चात्र वृक्षा नौषध्यो न वल्ल्यो नापि वीरुधः ।  
@@ -573,6 +722,26 @@ are not richly fragranced, in such a province those vanara-s have entered. [4-48
 
 nor were there trees, herbs, twining creepers (_vallyaḥ_), or spreading shrubs (_vīrudhaḥ_); where upon dry land (_sthale_) stood lotus-plants with glossy leaves and full-blown blossoms (_phulla-paṅkajāḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भ्रमरैर्विवर्जिता विगतं वर्जितं यासु ताः । संयुक्ता इत्यर्थः । तादृशाः फुल्लपङ्कजाश्च यत्र न सन्ति । यत्र वने कण्डुर्नाम महर्षिरासीत् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स०-पर्वताग्रनदीदुर्गान् पर्वताग्रस्थिताश्च नद्यश्च तामिर्दुर्गान् दुस्साध्यगमनान् स्थलविशेषान् विपुल दुमान् दुर्गविशेषणमेतत् । वृक्षषण्डानिति सकीचकैर्न्यायेन वोध्यम् । घना मेघाः पादेषु वृक्षेषु येषु । एतेन मेघमण्डलपर्यन्तमौन्नत्यं पर्वतानां द्योत्यते ।  
+स०-वनगोचराः वनविषयाः । यद्वा वनगौः वनभूमिः तत्र चरन्तीति तथा ।  
+स्निग्धपत्रा इत्यादि । अत्रापि न सन्तीत्यनुषज्यत इति केचित् । तन्न, भ्रमरैश्चापि वार्जिता इत्यस्यानन्वयात् । किंतु भ्रमरैरप्यनुपभुक्तं स्थलपक्षिनीमात्रमित्यर्थः । सर्वेऽपि महातटाकाः स्थलपक्षिनीत्वं गता इति भावः । अन्यं देशं विविशुरिति पूर्वेणान्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्निग्धपत्रा इत्यादि । अत्रापि न सन्तीत्यनुषज्यत इति केचित् । तन्न,  
+भ्रमरैश्चापि वर्जिता इत्यस्यानन्वयात् । किन्तु भ्रमरैरप्यनुपभुक्तं  
+स्थलपद्मिनीमात्रमित्यर्थः । सर्वे ऽपि महातटाकाः स्थलपद्मिनीत्वं गता इति  
+भावः । अन्यं देशं विविशुरिति पूर्वेणान्वयः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -582,6 +751,15 @@ nor were there trees, herbs, twining creepers (_vallyaḥ_), or spreading shrubs
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There lived a hermit Kandu named, 
+For truth and wealth of penance famed.
+
+Whom fervent zeal and holy rite 
+Had dowered with all-surpassing might.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -630,6 +808,23 @@ by virtue of his own self-discipline. [4-48-12b, 13a]
 
 fair to behold and fragrant, yet altogether shunned by bees (_bhramaraiś ca vivarjitāḥ_). [For there formerly dwelt] an illustrious, truth-speaking ascetic rich in penance, named Kaṇḍu,
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तस्य देशस्योत्कूरूपत्वे कारणमाह-कण्डुर्नामेत्यादिना ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्य देशस्योक्तरूपत्वे कारणमाह कण्डुर्नामेत्यादिना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्य निर्जलत्वादिविशिष्टत्वे हेतुमाह कण्डुरिति । परमामर्षी अपराधासहनशीलः  
+नियमैः इन्द्रियनिग्रहादिभिः उपलक्षितः अत एव दुष्प्रधर्षणः  
+प्रधर्षयितुमशक्यः कण्डुर्न्नाम महर्षिस्तस्मिन् अवसदिति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -647,6 +842,12 @@ Searching the forest cursed by Sage Kaṇḍu after the death of his young son, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His little son, a ten year child-- 
+So chanced it--perished in the wild.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -690,6 +891,36 @@ there by which that great sage is infuriated. [4-48-13b, 14a]
 
 a great seer of supreme wrath (_paramāmarṣī_), unassailable through his ascetic observances (_niyamair duṣpradharṣaṇaḥ_). In that forest his son, a boy of ten years (_bālako daśa-vārṣikaḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वने । पूर्वमिति शेषः । इदानीमुक्तलक्षणः ।
+
+जीवितान्ताय जीवितान्तं गत्वा प्रनष्टस्तेन बालदुर्मरणेन क्रुद्धो मुनिरभूत् । ततस्तेन धर्मात्मना शापानुग्रहसमर्थप्रबलधर्मवता । तत्र काले शप्तमभूत् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तस्येति । जीवितान्ताय जीवितान्तकराय । वनाय क्रुद्ध इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र वने विषये । जीवितान्ताय तस्य नाशाय कुपितः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्येति । जीवितान्ताय जीवितान्तकराय । वनाय क्रुद्ध इत्यर्थः ॥ ४।४८।१२,१३ ॥
+
+तस्य देशस्य । नदीशब्देन निस्तोयनदीप्रदेशा उच्यन्ते, "निस्तोयास्सरितो यत्र" इति पूर्वमभिधानात् । प्रभवानि उत्पत्तिस्थानानि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्य कण्डोः दशवार्षिको बालस्तस्मिन्वने प्रनष्टः कथंचिन्मृतस्तेन हेतुना  
+जीवितान्ताय वनप्रध्वंसाय महामुनिः कण्डुः क्रुद्धो ऽभवदिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -699,6 +930,15 @@ a great seer of supreme wrath (_paramāmarṣī_), unassailable through his asce
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His death with fury stirred the sage, 
+Who cursed the forest in his rage,
+
+Doomed from that hour to shelter none, 
+A waste for bird and beast to shun.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -743,6 +983,17 @@ uninhabitable and impermeable forest abandoned by birds and animals. [4-48-14b, 
 
 was lost and met his life&#x27;s end (_praṇaṣṭo jīvitāntāya_); enraged thereby, that great sage of righteous soul cursed the entire great forest there (_śaptaṃ kṛtsnaṃ mahad vanam_)
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेन धर्मात्मना शप्तं कृत्स्नं तत्र महद्वनम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेनेति । धर्मात्मना ऽपि तेन कण्डुना शप्तं दुरादर्षं कृत्स्नं वनमशरण्यं  
+जलादिरहितमत एव मृगपक्षिविवर्जितम् अभवदिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -754,6 +1005,24 @@ was lost and met his life&#x27;s end (_praṇaṣṭo jīvitāntāya_); enraged 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They searched by every forest edge, 
+They searched each cave and mountain ledge,
+
+And thickets whence the water fell 
+Wandering through the tangled dell.
+
+Striving to do Sugríva's 
+They roamed along each leafy rill.
+
+But vain were all endeavours, vain 
+The careful search, the toil and pain.
+
+Through one dark grove they scarce could wind, 
+So thick were creepers intertwined.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -820,6 +1089,35 @@ fearsome forest. [4-48-16b, 17a]
 
 **16:** and the sources of the rivers (_prabhavāṇi nadīnāṃ ca_) with concentrated minds (_samāhitāḥ_); yet even there those high-souled heroes did not behold Janaka&#x27;s daughter,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिक्प्लाव्यासत्त्वसिद्धनिश्चयमर्थमनुवदति—उदारेति ।  
+शापस्वरूपमाहअशरण्यमनावासम् । ते वानरास्तस्य काननान्तान्विचिन्वन्तीत्यन्वयः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तस्य देशस्य । नदीशब्देन निस्तोयनदीप्रदेशा उच्यन्ते, "निस्तोयास्सरितो यत्र" इति पूर्वमभिधानात् ।
+
+फलैर्वन्ध्याः, निष्फला इत्यर्थः ।  
+ओषध्यः व्रीह्यादयः । स्निग्धपत्रा इत्यादावपि न सन्तीत्यनुषज्यते ।  
+सुरनिर्भयं सुरेभ्यो निर्भयम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र चापि महात्मानो नापश्यन् जनकात्मजाम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तस्य सुग्रीवस्य प्रेषितास्ते हनुमदादयः काननान्तान्  
+वनान्तपर्यन्तान् गिरीणां कन्दराणि च नदीनां प्रभवाणि उत्पत्तिस्थानानि च  
+समाहिताः सन्तः विचिन्वन्ति
+
+तत्रेति । सुग्रीवप्रियकारिणः हनुमदादयः जनकात्मजां रावणं च नापश्यन्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -829,6 +1127,15 @@ fearsome forest. [4-48-16b, 17a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There as they struggled through the wood 
+Before their eyes an Asur stood.
+
+High as a towering hill, his pride 
+The very Gods in heaven defied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -875,6 +1182,21 @@ shrubberies they saw a demon of fiendish deeds who is fearless of gods. [4-48-17
 
 nor her abductor Rāvaṇa, though eager to do what was dear to Sugrīva (_sugrīva-priya-kāriṇaḥ_). Entering then another dreadful forest overspread with creepers and thickets (_latā-gulma-samāvṛtam_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ताप्रतानै संताः समन्ताद्व्याप्तास्तादृशा महागुल्मा लतागृहविशेषाः ।  
+इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे सप्तचत्वारिंशः सर्गः ।  
+प्रचक्रमे । अन्वेष्टुमिति शेषः ।  
+९ ॥ वल्ल्यो वृक्षाद्याश्रिताः । वीरुधो भूम्याधाराः । स्थले यत्र । स्थले नेत्यनुकर्षः ।  
+नदीनां प्रभवान्युत्प-
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । ते हनुमदादयः लतागुल्मसमावृतं भीमं वनान्तरं प्रविश्य सुरनिर्भयं  
+वरदानेन देवभयरहितं सुरवरदानात् प्राप्तभयाभावं वा भीमकर्माणमसुरं ददृशुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -884,6 +1206,12 @@ nor her abductor Rāvaṇa, though eager to do what was dear to Sugrīva (_sugr�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+When on the fiend their glances fell 
+Each braced him for the combat well.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -929,6 +1257,28 @@ those vanara-s have tightly girthed their wrestler's girdle-cloth. [4-48-18b, 19
 
 they beheld an Asura of terrible deeds, fearless of the gods (_sura-nirbhayam_); beholding that dreadful Asura standing like a mountain (_sthitaṃ śailam iva_), the monkeys—
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गाढं परिहिताः दृढं परिहितवसनाः अभवन् ।
+
+संहितं दृढमित्यर्थः ।  
+अङ्गदः संहतं मुष्टिमुद्यम्यापतन्तमयं रावण इति ज्ञात्वा तस्य मूर्ध्नि तलेनाभिजघानेति सम्बन्धः ॥ १८-२१ ॥ विचितमिति । अपरं परं न भवतीति
+
+रामानु०-तं दृष्ट्वेति । गाढं परिहिताः दृढं परिहितवाससः, स्थिता इति शेषः । दृष्ट्वा तान् पर्वतोपमान् इति पाठः । सोपि तानित्यत्र तच्छब्दस्य इत्यब्रवीदित्यनेन संबन्धः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गाढं परिहिताः दृढं परिधानं कृतवन्तः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । शैलमिव स्थितं घोरं तमसुरं दृष्ट्वा वानराः विव्यथुरिति शेषः, अत  
+एव पर्वतोपमं तं दृष्ट्वा गाढं यथा भवति तथा परिहिताः संनद्धाः अभवन्निति  
+शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -946,6 +1296,12 @@ Mistaking the charging Asura for Rāvaṇa, Aṅgada fells him with a single pal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The demon raised his arm on high, 
+And rushed upon them with a cry.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -990,6 +1346,12 @@ towards them shoving up his clenched fist. [4-48-19b, 20a]
 
 —all tightly girded up their loins (_gāḍhaṃ parihitāḥ_) at the sight of him who resembled a mountain. And that mighty demon too said to all those monkeys: “You are dead (_naṣṭāḥ stha_)!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । असुरो ऽपि यूयं सर्वे नष्टाः स्थ इति सर्वान् वानरान् अब्रवीत्,  
+सङ्गतं बद्धं मुष्टिमुद्यम्य अभ्यधावत च
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -999,6 +1361,12 @@ towards them shoving up his clenched fist. [4-48-19b, 20a]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Him Angad smote,--for, sure, he thought 
+This was the fiend they long had sought.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1042,6 +1410,16 @@ Angada, the son of Vali, then presumed him who is onrushing as Ravana and saying
 
 Filled with wrath, he rushed at them, raising his clenched fist (_muṣṭim udyamya saṃgatam_); as he charged headlong, Vālī&#x27;s son Aṅgada at that moment,
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अङ्गदः संहतं मुष्टिमुद्यम्यापतन्तमयं रावण इति ज्ञात्वा तस्य मूर्ध्नि तलेनाभिजघानेति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । वालिपुत्रो ऽङ्गदः आपतन्तमसुरं रावणो ऽयमिति ज्ञात्वा अभिजघान
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1053,6 +1431,18 @@ Filled with wrath, he rushed at them, raising his clenched fist (_muṣṭim udy
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From his huge mouth by Angad felled, 
+The blood in rushing torrents welled,
+
+As, like a mountain from his base 
+Uptorn, he dropped upon his face.
+
+Thus fell the mighty fiend: and they 
+Through the thick wood pursued their way;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1123,6 +1513,29 @@ presuming that cave belonged to Ravana. [4-48-22b, 23a]
 
 **22:** the Asura fell to the ground like an overturned mountain (_paryasta iva parvataḥ_). When he lay breathless (_tasmin nirucchvāse_), those monkeys, radiant with victory (_jita-kāśinaḥ_),
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पर्यस्तः पातितः ।
+
+तस्मिन् असुरे निरुच्छ्वासे, मृत इत्यर्थः । तस्मिन्नसुरे रावणभ्रान्त्या तत्समीपवने चिर मन्वेषितवन्त इति बोध्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्मिन्नसुरे निरुच्छ्वासे, मृत इत्यर्थः । तस्मिन्नसुरे रावणभ्रान्त्या  
+तत्समीपवने चिरमन्वेषितवन्त इति बोध्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । वालिपुत्राभिहतः सो ऽसुरः वक्राच्छोणितमुद्वमन् सन् पर्यस्तः  
+प्रक्षिप्तः पर्वत इव भूमौ न्यपतत्
+
+ते इति । ते चोरप्राये तस्मिन् असुरे निरुच्छ्वासे उच्छ्वासरहिते सति  
+जितकाशिनः जितेन जयेन काशः प्रकाशो येषां ते वानराः सर्वं गिरिगह्वरं  
+विचिन्वन् । आगमशास्त्रस्यानित्यत्वात् अड्विरहः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1175,6 +1588,30 @@ entered another horrible cave which is nearby. [4-48-23b, 24a]
 
 thoroughly searched almost the whole of that mountain cavern (_giri-gahvaram_); and when all had been searched there, all those forest-dwellers
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अपरम् अदूरम् । "परं दूरान्यमुरुयेषु" इति वैजयन्ती । गिरिगह्वरं गिरिमध्यप्रदेशम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अपरम् अदूरम् । "परं दूरान्यमुख्येषु" इति वैजयन्ती । गिरिगह्वरं  
+गिरिमध्यप्रदेशम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विचितमिति । अपरं परं न भवतीत्यपरम्, सन्निकृष्टमित्यर्थः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायाम् अष्टचत्वारिंशः सर्गः ॥ ४८ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विचितमिति । सर्वं काननं विचितं कृत्वा अन्यत् विलक्षणमपरं गिरिगह्वरं  
+विविशुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1184,6 +1621,12 @@ thoroughly searched almost the whole of that mountain cavern (_giri-gahvaram_); 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, weary with the toil, reclined 
+Where leafy boughs to shade them twined.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1232,6 +1675,18 @@ in searching Seetha. [4-48-24]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 entered yet another dreadful mountain cavern nearby (_anyad evāparaṃ ghoram_). Having searched again, exhausted (_khinnāḥ_), they came forth, gathered together, and sat down in a secluded spot at the foot of a tree with dejected minds (_dīna-mānasāḥ_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+विनिष्पत्य विनिर्गत्य । प्रभवानि उत्पत्तिस्थानानि ॥ १४-१६ ॥ गाढं परिहिताः दृढं परिधानं कृतवन्तः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । विचित्य खिन्नाः वस्तुप्राप्त्यभावेन प्राप्तखेदाः निष्पत्य  
+तस्मान्निस्सृत्य एकान्ते वृक्षमूले समागतास्ते वानराः दीनमानसाः सन्तः  
+निषेदुः
 </details>
 </details>
 

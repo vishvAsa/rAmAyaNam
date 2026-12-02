@@ -112,6 +112,24 @@ was the destroyer of the army of adversaries and caused delight to its own.
 
 **3:** as though forsaken by my mystic illusions (_māyābhiḥ_) and cast out by my celestial missiles (_astraiḥ_)—holding me in contempt (_mām avajñāya_), O fool (_durbuddhe_), you act according to your own whim!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परमसंपन्नैः परमै रथवहनोचिताश्वगुणैर्जवादिभिः संपन्नैः । पताकाध्वजानां मालास्मिन्नस्ति
+
+खमण्डले जागर्ति च । सुप्तेषु जाग्रते नमः । भूतेषु परिनिष्ठितोऽन्तर्यामितया स्थितः । भूतेषु परिनिष्ठिताय नमः । अग्नयः पञ्चेन्द्रियलक्षणाः पञ्चाग्नयस्तेषु होत्रं होमस्तत्तद्विषयानुभवरूपः । अग्निहोत्राय नमः । अग्निहोत्रिणां बाह्याभ्यन्तराग्निहोत्रानुष्ठातृणां प्राप्यं यत्स्वर्गापवर्गरूपं फलं तत्प्रदश्च । अग्निहोत्रिणां फलदाय नमः ।  
+२३ ॥ देवाः क्रतुदेवा अष्टौ वसव एकादश रुद्रा इत्यादि क्रमेणोपदिष्टास्त्रयस्त्रिंशद्देवाः । क्रतवः सोमाद्यश्वमेधान्ताः । क्रतुफलं श्रुत्युक्तं स्वर्गादि । किं च सर्वेषु लोकेषु प्राणिषु यानि कृत्यानि क्रियास्तत्साधनानि च ऋत्विग्यजमानसमिदाज्यपश्वादीनि तैर्निजबक्तद्विजानां संघटना परमप्रभुः परमसमर्थः । परमसमर्थाय भगवते ब्रह्मणे नमः । एवं पञ्चविंशत्युत्तरशतसंख्याभगवत्पूजारहस्यनाममन्त्रा इति कतकः । ऽसर्वदेवात्मको ह्येषःऽ इत्यारभ्य ऽलोकसाक्षिणेऽ इत्यन्ताष्टोत्तरशतसंख्या एवादित्यहृदयस्तोत्रनाममन्त्रा इति तीर्थः ।  
+२४ ॥ एवं कथितस्य स्तोत्रस्य फलमाह-एनमिति । आदित्यहृदयस्तवं कीर्तयन्नापदादिषु कश्चिदपि द्विजो नावसीदति न दुःखनिमग्नो भवति । यद्वैनमादित्यहृदयार्थभूतं सूर्यमापदादिनिमित्तेषूक्तैर्नाममन्त्रैर्विशिष्य कीर्तयंस्तुवन्नावसीदति । अत्रापद्कालमृत्युः । कृच्छ्रं ज्वरादिदुःखम्, भयं चोरादिनिमित्तम् ।  
+२५ ॥ यदेवमतः पूजयस्वैनमादित्यहृदयार्थम् । देवदेवं देवानां ब्रह्मविष्णुरुद्राणामपि देवमुपास्यम् । जगतां जनिमृतिधर्मिणां भूरादिलोकानां संसारमात्रस्य च पतिम् । एतदादित्यहृदयं स्तोत्रं त्रिगुणितं संजातात्रिगुणं यथा तथा जप्त्वा विजयिष्यति विजेष्यति । रिपूञ्जन इति शेषः ।  
+२७ ॥ नष्टशोको नष्टो रावणविषयचिन्तारूपः शोको यस्य सः ।  
+२८ ॥ इदं शीघ्रसिद्धिकरं स्तोत्रं जप्त्वा हृष्टात्मा प्रातर्युद्धायागतं रावणं प्रेक्ष्य जयार्थं मनसा भगवन्तमगमद्ध्यातवान् ।  
+३० ॥ अथ रवी रामं निरीक्ष्य निशाचरपतिसंक्षयं तत्कालं विदित्वा स्वलीलामूर्त्या सुरगणमध्यगतः सन्साक्षात्त्वरेति वचोऽवदत् ।  
+३१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे पञ्चोत्तरशततमः सर्गः ।  
+१०५ ॥ ॥ स सारथी रावणस्य सारथिर्दृष्ट्वः सन्नुच्यमानगुणं रथं चोदयामासेत्यन्वयः । गन्धर्वनगराकारं तद्वदाश्चर्यदर्शनम् ।  
+प्रणाशं प्रणाशकरम् ।
+
+द्वितीयरथसारथिशब्दावनेकविशेषणव्यवधानात्पूर्वोक्ताविस्मरणार्थौ तदनुवादकावेव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -235,6 +253,11 @@ appearance of a rain-bow.
 
 Before the very eyes (_paśyataḥ_) of a foe of celebrated valor who ought to be gratified by feats of prowess (_rañjanīyasya vikramaiḥ_), I, though eager for battle (_yuddha-lubdhaḥ_), have been turned into a coward (_kāpuruṣaḥ_) by you!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तडित्पताकागहनं तडित्तुल्यपताकाभिर्गहनं संकीर्णम् । दर्शितेन्द्रायुधप्रभं दर्शितेन्द्रायुधस्य प्रभा येन तम् । ऽदर्शितेन्द्रायुधायुधम्ऽ इति पाठे दर्शितानीन्द्रायुधेन सदृशान्य बुइल्द्युधानि येन तमित्यर्थः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -310,6 +333,11 @@ stretching his bow in a crescent shape, spoke to Matali, Indra's charioteer as f
 
 **8:** For this deed which you have performed is not the act of a friend desiring my welfare (_suhṛdo hita-kāṅkṣiṇaḥ_); rather, this is worthy of my foes (_ripūṇāṃ sadṛśam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वज्राभिमृष्टस्य वज्राभिहतस्य दीर्यतो गिरेः स्वनस्य सदृशस्वनम् । बालचन्द्रवन्नतम ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -367,6 +395,11 @@ himself in the battle."
 
 **10:** Thus harshly addressed by that witless lord (_abuddhinā_), the charioteer, whose mind was set on his master’s welfare (_hita-buddhiḥ_), spoke to Rāvaṇa beneficial and conciliatory words (_sānunayaṃ vacaḥ_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथानुभूयमानप्रकारेणापसव्यं प्रदक्षिणं महता रथवेगेन पततानेन रावणेन समर आत्मानं मां हन्तुं मतिः कृता प्रथमप्रादक्षिण्येन रथसंचारलक्षणसुनिमित्तसंपादनेनेति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -413,6 +446,11 @@ destroy it, even as the wind would blow a cloud."
 
 “I am neither afraid nor deluded, nor have I been bribed by foes (_nopajapto &#x27;smi śatrubhiḥ_); I am neither negligent nor devoid of affection, nor have your gracious favors (_sat-kriyā_) been forgotten.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्तस्मादप्रमादं सावधानत्वमातिष्ठासनस्थैर्येण रिपो रावणस्य रथं प्रति प्रत्युद्गच्छ । प्रादक्षिण्येनैवेति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -458,6 +496,11 @@ reins fully controlled, drive the chariot swiftly."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Rather, desiring your welfare and safeguarding your renown, with a heart overflowing with affection (_sneha-praskanna-manasā_), I did what was displeasing (_apriyam_) to you, knowing it to be for your good (_hitam iti_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अविक्लवादिचतुर्गुणयुक्तं यथा तथा द्रुतं रथं प्रचोदय । अविक्लवत्वमभीरुत्वम् । असंभ्रान्तत्वं रणक्षोभादक्षुभितचित्तत्वम् । अव्यग्रमश्रीयहृदयेक्षणं यत्र । रश्मिसंचारनियतम् । रश्मिसंचारे नैपुण्यं तत्तत्कालानुगुण्येन संयमनमोचनव्यवस्थावत्त्वम् ।
 </details>
 </details>
 
@@ -514,6 +557,11 @@ and not teaching you."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “In this matter, O great king, you ought not—like some petty and ignoble person (_kaścil laghur ivānāryaḥ_)—to judge me at fault (_doṣato gantum_) when I am devoted to what is dear and beneficial to you.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यस्मात्पुरंदररथोचितस्त्वं यद्यपि कामं न समाधेयो न शिक्षणीयः, अथापि युयुत्सुरेकाग्रोऽहं स्मारये सहजं सारथ्यकर्म स्मारये न शिक्षये ।
 </details>
 </details>
 
@@ -590,6 +638,11 @@ shaking, by the dust risen from the wheels of his own chariot.
 
 **15:** I perceived your exhaustion (_śramam_) caused by the mighty toil of battle (_mahatā raṇa-karmaṇā_), for I did not behold in you any readiness for valor (_vīrya-saumukhyam_) or preeminence of vigor (_prakarṣam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपसव्यं प्रदक्षिणप्रचारम् । व्यवधूनयदकम्पयत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -635,6 +688,11 @@ facing his chariot, with arrows.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Moreover, my chariot-steeds (_ratha-vājinaḥ_), weary from drawing the car (_rathodvahana-khinnāḥ_), were broken in spirit, dejected, and exhausted by the heat (_gharma-pariśrāntāḥ_), like cattle battered by a downpour (_gāvo varṣa-hatā iva_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रथेन प्रतिमुखं संमुखं रथप्रतिम बुइल्द्खम् ।
 </details>
 </details>
 
@@ -687,6 +745,11 @@ Indra's bow, which was possessed of extra ordinary impulse in the battle-field.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And among the portents (_nimittāni_) that are appearing in great numbers before us, as each one manifests (_teṣu teṣv abhipanneṣu_), I observe what is inauspicious (_apradakṣiṇam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+धर्षगेनामर्षितो रोषेण सह धैर्यं युद्धारभटीं लम्भयन्प्राप्नुवन्निन्द्रस्येदमैन्द्रं शरासनं जग्राह । किं चैन्द्रं पारमेश्वरम् । ऽइदि परमैश्वर्येऽ इत्युक्तेः । निजायुधं जग्राहेत्यर्थः ।
 </details>
 </details>
 
@@ -758,6 +821,11 @@ desirous of killing each other, while facing each other like two proud lions.
 
 “Place and time (_deśa-kālau_) must be known, as well as portents and bodily gestures (_lakṣaṇānīṅgitāni ca_), dejection, joy, fatigue, and the strength or weakness (_balābalam_) of the chariot-warrior (_rathinaḥ_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्तदा महद्युद्धमुपोढमारब्धमभूत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -805,6 +873,11 @@ chariot-warrriors.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 the high and low grounds (_sthala-nimnāni_) of the terrain, the level and uneven spots (_samāni viṣamāṇi ca_), the proper time for combat, and the spotting of an opening in the enemy’s guard (_parasyāntara-darśanam_);
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्वाभ्यां रथाभ्यां प्रवर्तितं द्वयो रथयोरिदं वा द्वैरथं युद्धं द्रष्टुं समीयुर्मिलित्वा गताः ।
 </details>
 </details>
 

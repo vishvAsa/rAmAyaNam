@@ -87,6 +87,11 @@ Thus for many days Rāma listened to that supremely auspicious song (_rāmo bah�
 
 **3:** summoning messengers of spotless conduct by his own discernment (_dūtāñ chuddha-samācārān āhūyātma-manīṣayā_), he said: “Go forth from here into the presence of the blessed sage (_gacchadhvam ito bhagavato ’ntikam_) and deliver my words (_mad-vaco brūta_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गीते तु गीत एव । नतु ततः पूर्वं कस्यचिन्मुखादित्यर्थः ॥ २-३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -117,6 +122,11 @@ Thus for many days Rāma listened to that supremely auspicious song (_rāmo bah�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘If she is pure in conduct or if she is free from all blemish (_yadi śuddha-samācārā yadi vā vīta-kalmaṣā_), let her perform her own vindication here (_karotv ihātmanaḥ śuddhim_), having obtained the great sage’s consent (_anumānya mahāmunim_).’
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महामुनिमनुमान्य महामुनेरनुमतिं कृत्वेत्यर्थः ॥ ४ ॥
 </details>
 </details>
 
@@ -149,6 +159,16 @@ Thus for many days Rāma listened to that supremely auspicious song (_rāmo bah�
 
 “Having ascertained the sage’s wish (_chandaṃ muneś ca vijñāya_) and the inward intention of Sītā (_sītāyāś ca manogatam_), should she desire to offer proof (_pratyayaṃ dātukāmāyāḥ_), report swiftly back to me (_tataḥ śaṃsata me laghu_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+छन्दमभिप्रायम् । प्रत्ययं दातुकामाया मनोगतं प्रत्ययदानं यदि तदा तद्विज्ञाय ततो लघु शीघ्रं मे शंसत ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+छन्दं अभिप्रायम् ॥ ५-१० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -179,6 +199,11 @@ Thus for many days Rāma listened to that supremely auspicious song (_rāmo bah�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Tomorrow at dawn let Maithilī, daughter of Janaka (_śvaḥ prabhāte tu ... maithilī janakātmajā_), perform an oath in the midst of the assembly (_śapathaṃ ... karotu pariṣan-madhye_) for my own exoneration as well (_śodhanārthaṃ mamaiva ca_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यद्यपि सीताशुद्धिर्लङ्कायां ज्ञातपूर्वा, तथापीदानीं प्राप्तापवादमार्जनेन सर्वलोकपुरतो ममैव स्त्रीसौन्दर्यलुब्ध इति कलङ्कशोधनार्थं शुद्धयापि तया पुनः शपथः कार्य इत्याह-श्वः प्रभात इति ।
 </details>
 </details>
 
@@ -250,6 +275,11 @@ Hearing these supremely wondrous words of Rāghava (_śrutvā tu rāghavasyaitad
 
 Bowing down before that great-souled sage blazing with measureless radiance (_te praṇamya mahātmānaṃ jvalantam amita-prabham_), they spoke Rāma’s gentle and sweet words (_ūcus te rāma-vākyāni mṛdūni madhurāṇi ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मृदून्यपरुषाणि । मधुराणि मधुराक्षराणि ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -315,6 +345,11 @@ _________________
 
 “So let it be, good fortune to you (_evaṃ bhavatu bhadraṃ vaḥ_)! Just as Rāghava says (_yathā vadati rāghavaḥ_), so shall Sītā do (_tathā kariṣyate sītā_)—for a husband is indeed a woman’s deity (_daivataṃ hi patiḥ striyāḥ_).”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तभोक्ताइति सीता तथैव करिष्यतीत्युक्ता इत्यर्थः ॥ ११-१२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -345,6 +380,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thus addressed by the sage (_tathoktā muninā sarve_), all the royal messengers swiftly returned to the mighty-splendored Rāghava (_rājadūtā mahaujasam pratyetya rāghavaṃ kṣipram_) and reported the sage’s words (_muni-vākyaṃ babhāṣire_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्यर्थः । महामुनिमनुमान्य । तदनुमतिं गृहीत्वेत्यर्थः ।  
+१० ॥ तथोक्ताः सीता तथैव करिष्यते इत्युक्ताः ।  
+१२ ॥ यश्चान्योऽपि सीतायां दोषारोपकर्ता, योऽपि शपथमाकाङ्क्षते सोऽपि पश्यत्वित्यर्थः ।  
+१७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये उत्तरकाण्डे पञ्चनवतितमः सर्गः ।  
+९५ ॥ अथ संमिलितनानादेशीयपरिषन्मध्ये सीतया सह वाल्मीकिरागत्य तत्त्वभूतार्थप्रत्याभिज्ञापनं करोतितस्यामिति । शब्दापयत्याह्वयति स्म ।  
+अश्मभूतमिवा-
 </details>
 </details>
 
@@ -415,6 +460,11 @@ Inviting all sages, kings, and anyone else who desires or doubts to witness Sīt
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Let the blessed sages with their disciples (_bhagavantaḥ saśiṣyā vai_), and the lords of men with their retinues (_sānugāś ca narādhipāḥ_), behold Sītā’s oath (_paśyantu sītā-śapatham_), along with whoever else besides desires to witness it (_yaś caivānyo ’pi kāṅkṣate_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यश्चैवान्योपीति । यश्च पापी पापजल्पः प्राकृतः सोपीत्यर्थः ॥ १३-१७ ॥
 </details>
 </details>
 

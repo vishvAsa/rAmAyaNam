@@ -43,6 +43,23 @@ Descending to a lower branch and folding his hands upon his head, Hanūmān gent
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Down from the tree Hanumán came 
+And humbly stood before the dame.
+
+Then joining reverent palm to palm 
+Addressed her thus with words of balm:
+
+'Why should the tears of sorrow rise, 
+Sweet lady, to those lovely eyes,
+
+As when the wind-swept river floods 
+Two half expanded lotus buds?
+
+Who art thou, O most fair of face?
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] सोऽवतीर्य द्रुमात् तस्माद् विद्रुमप्रतिमाननः ।  
@@ -98,6 +115,22 @@ on his head and spoke the following sweet words:
 **1:** Descending from that tree (_avatīrya drumāt tasmāt_), he of coral-like countenance (_vidruma-pratimānanaḥ_), humble in attire and moved with pity (_kṛpaṇaḥ_), bowed low and drew near.
 
 **2:** Placing his joined palms upon his head (_śirasy añjalim ādhāya_), Hanūmān of mighty splendor, the son of the Wind-god, spoke to Sītā in a sweet voice (_madhurayā girā_):
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सो ऽवतीर्येत्यादि । सः राक्षसीषु सुप्तासु लब्धावसर इत्यर्थः । कृपणः  
+सीतादौस्थ्यदर्शनेन दीनः । जानन्नपि वैदेह्यैव वाचयितुमब्रवीत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+जानकीवचनश्रवणानन्तरकालिकं हनुमद्वृत्तान्तमाह स इत्यादिभिः ।  
+विद्रुमप्रतिमं विद्रुमसदृशमाननं यस्य स हनूमान् शिरसि अञ्जलिमाधाय धृत्वा  
+मधुरया गिरा अब्रवीत् । श्लोकद्वयमेकान्वयि ॥ ५।३३।१,२ ॥
+
+तद्वचनाकारमाह केत्यादिभिः । द्रुमस्य शाखामवलम्ब्य या त्वं तिष्ठसि सा  
+त्वं का ऽसि
 </details>
 </details>
 
@@ -180,6 +213,19 @@ Why?"
 
 **4:** Why does the tear-water born of grief (_vāri śokajam_) flow from your eyes, like water scattered from a pair of white lotus petals (_puṇḍarīka-palāśābhyāṃ viprakīrṇam ivodakam_)?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+किमर्थमिति । तव नेत्राभ्याम् आनन्दाश्रुयोगार्हाभ्याम् । किमर्थं कस्य  
+कुलच्छेदाय । यद्वा किमर्थं किं चेतसि कृत्वा । पुण्डरीकेत्यादि ।  
+हन्तैतत्सौन्दर्यं प्रणयिना रामेण दृष्टमासीदिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+किमिति । विप्रकीर्णं स्फुटितघटादिभ्यो निःसृतमुदकमिव नेत्राभ्यां वारि  
+किमर्थं स्रवति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -191,6 +237,13 @@ Why?"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Of Asur, or celestial race?
+
+Did Nága mother give thee birth? For sure thou art no child of earth.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -267,6 +320,44 @@ storm-gods or among eight Vasus the beneficent gods? O Handsome lady with fine h
 
 **6:** Who are you among the Rudras or the Maruts, O fair-faced one (_varānane_)? Or among the Vasus, O comely-hipped lady (_varārohe_)? You appear to me to be a goddess (_devatā pratibhāsi me_)!
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सुराणामित्यादिषु निर्धारणे षष्ठी । किं कारणमिति चेत् तस्य मनोरथस्य रूपं रूप्यते प्राप्यतेऽनेनेति रूपं प्रापकं नास्ति हि । कुतः ? अयं वानरः सुव्यक्तरूपश्च मां वदति च, तस्मान्मनोरथो न भवत्येवेत्यर्थः ।  
+सुराणां यक्षाणां किन्नराणां का त्वं भवसि, कस्य सम्बन्धिनी
+
+मस्त्विति देवताः प्रार्थयते—नम इति । हुताशनाय च अग्नये च ।  
+१४ ॥ रामानु०—नमोऽस्त्विति । हुताशनाय चेति सम्यक् । अन्यथा वृत्तभङ्गः स्यात् ।  
+१४ ॥ इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे शृङ्गारतिलकाख्याने सुन्दरकाण्डव्याख्याने द्वात्रिंशः सर्गः ।  
+३२ ॥ सोऽवतीर्येत्यादि । सः राक्षसीषु सुप्तासु लब्धावसर इत्यर्थः । कृपणः सीतादौःस्थ्यदर्शनेन दीनः । जानन्नपि वैदेहीव वाचयितुमब्रवीत् ॥ १-३ ॥ किमर्थमिति । तव नेत्राभ्याम् आनन्दाश्रुयोगाहार्भ्याम् । किमर्थं कस्य कुल च्छेदाय । यद्वा किमर्थं किं चेतसि कृत्वा । पुण्डरीकेत्यादि । हन्तैतत्सौन्दर्यं प्रणयिना रामेण दृष्टमासीदिति भावः ।  
+१४ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां द्वात्रिंशः सर्गः ।  
+३२ ॥ स इति । कृपणः दीनः, सीतादैन्यात् स्वयं कृपण इत्यर्थः । अत्र राक्षसीनां निद्रा जाग्यात्, त्रिजटास्वप्नश्रवणजन्यभयानन्तरमात्मत्राणाय सीतैकशरणत्वेनोपेक्षणाच्च सीताहनुमतोरयमप्रत्यूहस्संलाप इत्यनुसन्धेयम् । अस्यार्थस्य अष्टपञ्चाशत्सर्गोऽङ्गदाग्रे हनुमतैव ऽततस्ताःसहितास्सर्वाःऽ इत्यादिना वक्ष्यमाणत्वादिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुराणामित्यादिषु निर्धारणे षष्ठी । का त्वं कस्य सम्बन्धिनीत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स इति । कृपणः दीनः, सीतादैन्यात् स्वयं कृपण इत्यर्थः । अत्र राक्षसीनां निद्राजाड्यात्, त्रिजटास्वप्नश्रवणजन्यभयानन्तरमात्मत्राणाय सीतैकशरणत्वेनोपेक्षणाच्च सीताहनुमतोरयमप्रत्यूहस्सँल्लाप इत्यनुसन्धेयम् । अस्यार्थस्य अष्टपञ्चाशसर्गे ऽङ्गदाग्रे हनुमतैव ऽततस्तास्सहितास्सर्वाःऽ इत्यादिना वक्ष्यमाणत्वादिति ॥ ५।३३।१,२ ॥
+
+अथ लिङ्गैरेव सीतेति निश्चित्यापि तयैव वाचयितुमजानन्निव पृच्छति कान्विति । इयं त्वं का ऽसि ॥ ५।३३।३,४ ॥
+
+सुराणां यक्षाणां किन्नराणां का त्वं भवसि, कस्य सम्बन्धिनी भवसीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सुराणामिति । हे शोभने सुरादीनां मध्ये त्वं का भवसि रुद्राणां मरुतां वा  
+मध्ये का त्वं भवसि । ननु त्वमेव विचारयेत्यत आह मे मम तु वसूनामग्नीनां  
+देवता त्वं प्रतिभासि । किंच सुराद्यन्यतमानां का काचित् देवता त्वं मे  
+प्रतिभासि । श्लोकद्वयमेकान्वयि ॥ ५।३३।५,६ ॥
+
+तत्रापि दृढतरगमकाभावादाह किमित्यादिभिः । विबुधालयात् पतिता अत एव  
+चन्द्रमसा हीना ज्योतिषां श्रेष्ठा रोहिणी किं त्वमसि
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -284,6 +375,17 @@ Wondering whether she is Rohiṇī parted from the Moon or Arundhatī estranged 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Do Rudras claim that heavenly form? Or the swift Gods who ride the storm?
+
+Or art thou Rohiní the blest, 
+That star more lovely than the rest,--
+
+Reft from the Moon thou lovest well 
+And doomed a while on earth to dwell?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -340,6 +442,12 @@ Could you be Rohiṇī, foremost among the luminaries (_jyotiṣāṃ śreṣṭ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Or canst thou, fairest wonder, be 
+The starry queen Arundhatí,
+</details>
+
 <details><summary>मूलम्</summary>
 
 कोपाद् वा यदि वा मोहाद् भर्तारमसितेक्षणे ।  
@@ -385,6 +493,35 @@ sage either by anger or by error?"
 
 Or are you auspicious Arundhatī (_kalyāṇy arundhatī_), O dark-eyed lady (_asitekṣaṇe_), having provoked your husband Vasiṣṭha to anger out of wrath or delusion (_kopād vā yadi vā mohāt_)?
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+वसिष्ठं कोपयित्वे त्यत्रापि पतिता विबुधालयादित्यनुपज्यते । नासीत्यत्र काकुरनुसन्धेया ।
+
+का त्वमिति । हे कल्याणि ! त्वं का । अनिन्दितलोचने ! त्वं का भवसीति योजना ।  
+कोन्विति । अमुं लोकं गतम्, यमिति शेषः । परलोकं गतं यं पुत्रं पितरं भ्रातरं भर्तारं वा अनुशोचसि स क इत्यर्थः । गता त्वमित्यपि पाठः । अस्मात् स्वर्गादमुं मनुष्यलोकम् गता या त्वमनुशोचसि । तस्यास्ते को वा पुत्रादिरिति योजना ।  
+को न्विति । अमुं लोकं परलोकं गतं त्वम् अनुशोचसि किम् ? यं कञ्चन चन्दुमिति शेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+का त्वं भवसि कल्याणि त्वमनिन्दितलोचने । हे कल्याणि त्वं का ? अनिन्दितलोचने त्वं का भवसीति वाक्यभेदेन युष्मच्छब्दप्रयोगः तज्जिज्ञामातिशयद्योतनार्थः । वसिष्ठं कोपयित्वेत्यत्र पतिता विबुधालयादित्यनुषङ्गः ॥ ५।३३।८,९ ॥
+
+को न्विति । अमुं लोकं परलोकं गतं त्वम् अनुशोचसि किम् ? यं कञ्चन बन्धुमिति शेषः ॥ ५।३३।१०,११ ॥
+
+व्यञ्जनानि संस्थानविशेषविशिष्टतया उत्तमस्त्रीत्वव्यञ्जकानि स्तनजघनादीनि लक्षणानि भाग्यावेदनशुभरेखादीनि ॥ ५।३३।१२,१३ ॥
+
+यथेति । यथा यादृशम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+केति । हे अनिन्दितलोचने । अस्माल्लोकात् अमुं परोक्षं देशं गतं प्राप्तं  
+त्वं प्राकृतभिन्नं जनं या त्वमनुशोचसि सा त्वं का ऽसि
+
+कोपादिति । कोपात् यदि वा मोहात् भर्तारं वशिष्ठं कोपयित्वा गता  
+त्वमरुन्धती वासि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -394,6 +531,18 @@ Or are you auspicious Arundhatī (_kalyāṇy arundhatī_), O dark-eyed lady (_a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Fled in thy wrath or jealous pride 
+From her dear lord Vas'ishtha's side?
+
+Who is the husband, father, son 
+Or brother, O thou loveliest one,
+
+Gone from this world in heaven to dwell, 
+For whom those eyes with weeping swell?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -438,6 +587,14 @@ father or brother or husband."
 
 Who is your son, father, brother, or husband, O slender-waisted lady (_sumadhyame_), gone from this world to the yonder world (_asmāl lokād amuṃ lokaṃ gatam_), for whom you grieve?
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कोन्विति । अमुं लोकं गतम्, यमिति शेषः । परलोकं गतं यं पुत्रं पितरं  
+भ्रातरं भर्तारं वा अनुशोचसि स क इत्यर्थः । गता त्वमित्यपि पाठः । अस्मात्  
+स्वर्गादमुं मनुष्यलोकम् गता या त्वमनुशोचसि । तस्यास्ते को वा  
+पुत्रादिरिति योजना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -449,6 +606,15 @@ Who is your son, father, brother, or husband, O slender-waisted lady (_sumadhyam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Yet, by the tears those sweet eyes shed, 
+Yet, by the earth that bears thy tread,
+
+By calling on a monarch's name, 
+No Goddess but a royal dame.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -513,6 +679,36 @@ of an emperor and the daughter of a king."
 
 **11:** For by the outward tokens and auspicious bodily marks (_vyañjanāni hi te yāni lakṣaṇāni ca_) that I observe in you, you are deemed by me to be the consecrated queen of an earth-ruler and a king’s daughter (_mahiṣī bhūmipālasya rāja-kanyā ca me matā_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+देवीं देवस्त्रियम् । संज्ञावधारणात् संज्ञायते अनयेति संज्ञा लक्षणम् । राजलक्षणनिश्चयादित्यर्थः ।
+
+व्यञ्जनानि स्तनजघनादीनि । "व्यञ्जनं  
+व्यञ्जनानि संस्थानविशेष
+
+का त्वं कस्य सम्बन्धिनीत्यर्थः ॥ ५-७ ॥ रामानु०-विप्रकीर्णमिवोदकमित्यन्तः परं सुराणामिति श्लोकः । अयमुपरि प्रमादाल्लिखितः ।  
+भवसीत्यर्थः ॥ ५-७ ॥ का त्वं भवसि कल्याणि त्वमनिन्दितलोचने । हे कल्याणि ! त्वं का ? अनिन्दितलोचने त्वं का भवसीति वाक्यभेदेन गुरुमच्छन्दः प्रयोगः तज्जिज्ञासातिशयद्योतनार्थः । वसिष्ठं कोपयित्वेत्यत्र पतिता विबुधालयादित्यनुषङ्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यञ्जनामि स्तनजघनादीनि । "व्यञ्जनं तेमने चिह्ने श्मश्रुण्यवयवे ऽपि च"  
+इति विश्वः । लक्षणानि शुभावर्तरेखादिसामुद्रिकलक्षणानि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+क इति । ते पुत्रादिः कः । अर्धं पृथक्-- रोदनादिति । रोदनादिना त्वां  
+देवीं देवस्त्रियं न मन्ये किंतु राज्ञो रामस्य संज्ञावधारणात् अत्यन्तं  
+नामग्रहणात् यानि व्यञ्जनानि बोधकानि ते लक्षणानि असाधारणचिह्नानि लक्षये  
+तेभ्यश्च भूमिपालस्य निखिलब्रह्माण्डाधिपतेः रामस्य महिषी राजकन्या  
+जनकराजपुत्री च मे मम मता निश्चिता । श्लोकद्वयं संमिलितान्वयि ॥  
+५।३३।१०,११ ॥
+
+रावणेनेति । जनस्थानात् रावणेन प्रमथिता सीता यदि त्वमसि तदा पृच्छतो मे  
+आचक्ष्व
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -522,6 +718,12 @@ of an emperor and the daughter of a king."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Art thou the queen, fair lady, say, 
+Whom Rávan stole and bore away?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -567,6 +769,12 @@ please!"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 If you are Sītā, forcibly carried off by Rāvaṇa from Janasthāna (_janasthānād balāt pramathitā yadi_), may auspiciousness attend you (_bhadraṃ te_)—declare that to me as I ask!”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यथा याहशम् ।  
+यथेति । यथा याहशम् ।
 </details>
 </details>
 
@@ -622,6 +830,13 @@ austerity, surely you are Rama's wife."
 
 “For just as are your piteous plight (_dainyaṃ_) and your superhuman beauty (_rūpaṃ cāpy atimānuṣam_), and your attire endowed with asceticism (_tapasā cānvito veṣaḥ_), you are assuredly Rāma’s consecrated queen (_tvaṃ rāma-mahiṣī dhruvam_)!”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यथेति । यथा यथावत् तव दैन्यं वियोगदुःखजनितदीनता अतिमानुषं  
+मानुषानतिक्रान्तम् अत्यद्भुतमित्यर्थः । तव रूपं च तपसा अन्वितस्तव वेषश्च  
+अस्तीति शेषः अतस्त्वं राममहिष्येव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -631,6 +846,12 @@ austerity, surely you are Rama's wife."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Yea, by that agony of woe, 
+That form unrivalled here below,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -677,6 +898,25 @@ who was dwelling on a tree.
 
 Hearing his words and gladdened by the glorification of Rāma (_rāma-kīrtana-harṣitā_), Vaidehī spoke these words to Hanūmān, who stood by the tree (_drumāśritam_):
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+द्रुमाश्रितं द्रुममूला श्रितम् । सोऽवतीर्यैति द्रुमावतरणस्य पूर्वमुक्तत्वात् । यद्वा पूर्वमयादवतरण मुक्तमिति ज्ञेयम् ।  
+द्रुमाश्रितं द्रुममूलाश्रितम् ऽसोऽवतीर्य द्रुमात्ऽ इति पूर्वोक्तत्वात् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+दुमाश्रितं द्रुममूलाश्रितम् ऽ सो ऽवतीर्य द्रुमात्ऽ इति पूर्वोक्तत्वात् ॥ ५।३३।१५,१६ ॥
+
+सीता च नामेति नामशब्दः प्रसिद्धौ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । सा सीता तस्य हनूमतो वचनं श्रुत्वा रामकीर्तनहर्षिता सती  
+द्रुमाश्रितं हनूमन्तमुवाच
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -688,6 +928,30 @@ Hearing his words and gladdened by the glorification of Rāma (_rāma-kīrtana-h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+That votive garb, thou art, I ween, 
+King Janak's child and Ráma's queen.' [^gr5_5_33_p1_n1] [^gr5_5_33_p1_n2] [^gr5_5_33_p1_n3] [^gr5_5_33_p1_n4] [^gr5_5_33_p1_n5] [^gr5_5_33_p1_n6]
+
+[^gr5_5_33_p1_n1]: The Asurs were the fierce enemies of the Gods.
+
+[^gr5_5_33_p1_n2]: The Rudras are manifestations of S'iva.
+
+[^gr5_5_33_p1_n3]: The Maruts or Storm Gods.
+
+[^gr5_5_33_p1_n4]: Rohiní is an asterism personified as the daughter of Daksha and the favourite wife of the Moon. The chief star in the constellation is Aldebaran.
+
+[^gr5_5_33_p1_n5]: Arundhatí was the wife of the great sage Vas'ishtha, and regarded as the pattern of conjugal excellence. She was raised to the heavens as one of the Pleiades.
+
+[^gr5_5_33_p1_n6]: The Gods do not shed tears; nor do they touch the ground when they walk or stand. Similarly Milton's angels marched above the ground and "the passive air upbore their nimble tread."
+
+Hope at the name of Ráma woke, 
+And thus the gentle lady spoke:
+
+'I am that Sítá wooed and won 
+By Das'aratha's royal son,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -749,6 +1013,29 @@ the nature of the spirit and who torments the army of the adversary."
 
 **16:** I am the daughter of high-souled Janaka, King of Videha (_vaidehasya mahātmanaḥ_); called Sītā by name (_sīteti nāmnā coktāham_), I am the wife of wise Rāma (_bhāryā rāmasya dhīmataḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पृथिव्यामिति । शत्रुसैन्यप्रतापिनः शत्रुषु जीवत्सु न मे श्वशुरो जीवितवान् । स चेदिदानीं वर्तेत कथमहमेताहशीमवस्थां प्राप्नुयामिति भावः ।
+
+दुहितेति । सीता च नामेत्यत्र नामशब्दः प्रसिद्धौ ।  
+सीता च नामेति नामशब्दः प्रसिद्धौ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पृथिव्यामिति । शत्रुसैन्यप्रतापिनः शत्रुषु जीवत्सु न मे श्वशुरो  
+जीवितवान् । स चेदिदानीं वर्तेत कथमहमेतादृशीमवस्थां प्राप्नुयामिति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह पृथिव्यामित्यादिभिः । विदितात्मनः प्रख्यातस्वरूपस्य  
+राजसिंहानां मुख्यस्य दशरथस्य स्नुषा ऽहमस्मि
+
+दुहितेति । महात्मनो जनकस्याहं दुहिता सीतेति नाम्ना उक्ता जतैरभिहिता  
+रामस्य भार्या ऽहमस्मीति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -805,6 +1092,28 @@ kind and fulfilling all my desires."
 
 For twelve years I dwelt there in Rāghava’s palace (_rāghavasya niveśane_), enjoying human pleasures (_bhuñjānā mānuṣān bhogān_) and richly endowed with every wished-for object (_sarva-kāma-samṛddhinī_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+समा इति । अहम् एताहशावस्था अहम् । तत्र मम श्वशुरगृहे । द्वादश समाः द्वादश संवत्सरान् । अत्यन्तसंयोगे द्वितीया । तेनाविच्छिन्नैकरूपभोगभोक्तृत्वमुच्यते । मानुषानित्यनेन नात्मनो मानुषत्वं स्वाभाविकमिति सूच्यते । भोगान् भुञ्जाना अनुभवन्ती । काम्यन्त इति कामाः भोगोपकरणानि स्रक्चन्दनादीनि । तेषां समृद्धं समृद्धिः । भावे निष्ठा । तदस्या विशिष्टतया उत्तमस्त्रीत्वव्यञ्जकानि स्तनजघनादीनि लक्षणानि भाग्यावेदनशुभरेखादीनि ।  
+समा द्वादशेत्यत्र न्यवसमिति शेषः ॥ १८–२० ॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समा द्वादश तत्राहं राघवस्य निवेशने ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+समा द्वादशेत्यत्र न्यवसमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+समा इति । मानुषान् मनुष्यसंबन्धिनो भोगान् पदार्थान् भुञ्जाना ऽहं राघवस्य  
+निवेशने द्वादश समाः वर्षाणि अवसमिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -814,6 +1123,15 @@ For twelve years I dwelt there in Rāghava’s palace (_rāghavasya niveśane_),
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The noblest of Ikshváku's line; 
+And every earthly joy was mine.
+
+But Ráma left his royal home 
+In Dandak's tangled wilds to roam.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -857,6 +1175,17 @@ anointment of the kingdom to Rama, a celebrity of Ikshvaku dynasty."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then in the thirteenth year (_tatas trayodaśe varṣe_), the king, together with his preceptors (_sopādhyāyaḥ_), set about to consecrate the delight of the Ikṣvākus in the sovereignty (_rājye cekṣvāku-nandanam abhiṣecayitum_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र त्रयोदशे वर्षे राज्येनेक्ष्वाकुनन्दनम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः तत्र त्रयोदशे वर्षे इक्ष्वाकुनन्दनं राममभिषेचयितुं  
+प्रचक्रमे
 </details>
 </details>
 
@@ -921,6 +1250,17 @@ to Dasaratha, her husband.
 
 While that consecration of Rāghava was being prepared (_tasmin sambhriyamāṇe tu rāghavasyābhiṣecane_), she named Kaikeyī spoke these words to her husband (_bhartāram idaṃ vacanam abravīt_):
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तेमने चिह्ने इमश्रुण्यवयवेऽपि च" इति विश्वः । लक्षणानि शुभावर्तरेखादि सामुद्रिकलक्षणानि ।  
+तस्मिन्निति । संभ्रियमाणे संभारान् संपादयति सति । राघवस्याभिषेचने रामाभिषेकनिमित्तम् । देवी महिषी ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्मिन्निति । राघवस्याभिषेचने संभ्रियमाणे सति कैकेयी भर्तारमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -953,6 +1293,37 @@ While that consecration of Rāghava was being prepared (_tasmin sambhriyamāṇe
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 ‘I shall neither drink nor eat my daily food (_pratyaham mama bhojanam_)! This shall be the end of my life (_eṣa me jīvitasyāntaḥ_) if Rāma is consecrated (_rāmo yady abhiṣicyate_)!
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+न पिबेयमिति । भुज्यत इति भोजनं खाद्यं पेयं च । रामो यद्यभिषिच्यते तदा मम संबन्धि यत् भोजनं तन्न पिबेयं न खादेयम् । एषः अयमाभिषेकः जीवितस्यान्तश्च ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समा इति । अहम् एतादृशावस्था अहम् । तत्र मम श्वशुरगृहे । द्वादशसमाः  
+द्वादशसंवत्सरान् । अत्यन्तसंयोगे द्वितीया ।  
+तेनाविच्छोन्नैकरूपभोगभोक्तृत्वमुच्यते । मानुषानित्यनेन नात्मनो मानुषत्वं  
+स्वाभाविकमिति सूच्यते । भोगान् भुञ्जाना अनुभवन्ती । काम्यन्त इति कामाः  
+भोगोपकरणानि स्रक्चन्दनादीनि । तेषां समृद्धं समृद्धिः । भावे निष्ठा ।  
+तदस्या अस्तीति सर्वकामसमृद्विनी । "अत इनिठनौ" इति इनिप्रत्ययः । अभवमिति  
+शेषः
+
+न पिबेयमिति । भुज्यत इति भोजनं खाद्यं पेयं च । रामो यद्यभिषिच्यते तदा मम  
+संबन्धि यत् भोजनं तन्न पिबेयं न खादेयम् । एषः अयमभिषेकः जीवितस्यान्तश्च
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मम भोजनमित्यत्र प्रथमार्थे षष्ठी
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह नेति । एष रामाभिषेकः मम जीवितस्यान्तः अतः यदि रामो  
+ऽभिषिच्यते तर्हि प्रत्यह प्रतिदिनं यन्मम भोजनम् उदरे प्रापणीयं तत् न  
+पिबेयं न खादेयम्
 </details>
 </details>
 
@@ -1021,6 +1392,23 @@ going to be a waste, let Rama go to the forest."
 
 If that word spoken by you out of affection, O foremost of kings (_pṛītyā nṛpati-sattama_), is not to be made false (_tac cen na vitathaṃ kāryam_), let Rāghava go to the forest (_vanaṃ gacchatu rāghavaḥ_)!’
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+यत्तदिति । तत्पूर्वोक्तं यद्वरदानरूपं वाक्यं तन्न वितथं कार्यं चेत्तदा रामो वनं गच्छतु ।  
+वाक्यं त्वदुक्तं सर्वं करिष्यामीति शपथपूर्वकमुक्तं
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वाक्यं त्वदुक्तं सर्वं करिष्यामीति शपथपूर्वकमुक्तमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदिति । यत् तत् औदार्यपोषकत्वेन अनुत्तमं वाक्यं त्वया उक्तं तत् वितर्थं  
+व्यर्थं न कार्यमतो राघवो वनं गच्छतु
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1074,6 +1462,23 @@ queen, King Dasaratha who was true to his word, fell unconscious.
 
 Remembering the bestowal of the boon upon the queen (_devyā varadānam anusmaran_), that truthful-spoken king (_sa rājā satya-vāk_) swooned upon hearing Kaikeyī’s cruel and unwelcome speech (_vacanaṃ śrutvā kaikeyyāḥ krūram apriyam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स इति । देव्यासंबन्धि स्वकृतं वरदानं स्मृत्वा कैकेय्याः वचनं श्रुत्वा मुमोह ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । देव्यास्संबन्धि स्वकृतं वरदानं स्मृत्वा कैकेय्याः वचनं श्रुत्वा  
+मुमोह
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सत्यवाक् स राजा देव्याः वरदानमनुस्मरन् सन् क्रूरं वियोगबोधकत्वेन  
+घातुकम् अत एव अप्रियं कैकेय्या वचनं श्रुत्वा मुमोह
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1083,6 +1488,12 @@ Remembering the bestowal of the boon upon the queen (_devyā varadānam anusmara
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where with Sumitrá's son and me, 
+He lived a saintly devotee.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1128,6 +1539,11 @@ his illustrious eldest son to give back the kingdom, which he bestowed him earli
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then that aged king, firmly established in the _dharma_ of truth (_satya-dharme vyavasthitaḥ_), weeping (_rudan_), begged the kingdom from his eldest, illustrious son (_jyeṣṭhaṃ yaśasvinaṃ putraṃ rājyam ayācata_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततस्तस्मात् हेतो रुदन् राजा ज्येष्ठं पुत्रं राज्यं वनराज्यमयाचत
 </details>
 </details>
 
@@ -1190,6 +1606,23 @@ his anointment to the kingdom and accepted them with his word."
 
 Having first accepted with his mind (_manasā pūrvam āsādya_) his father’s word as dearer even than consecration (_abhiṣekāt paraṃ priyam_), that glorious prince then accepted it with his voice (_vācā pratigṛhītavān_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अभिषेकात् परं प्रियं पितुर्वचनं विवासयाचनारूपम्, पूर्वं मनसा आसाद्य अङ्गीकृत्य अथ वाचा प्रतिगृहीतवान्, मनःपूर्वकमङ्गीकृतवानित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभिषेकात्परं प्रियं पितुर्वचनं विवासयाचनारूपम्, पूर्वं मनसा आसाद्य  
+अङ्गीकृत्य अथ वाचा प्रतिगृहीतवान्, मनः पूर्वकमङ्गीकृतवानित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स रामः अभिषेकात् परमधिकं प्रियं पितुर्वचनं पूर्वं मनसा आसाद्य  
+अङ्गीकृत्य वाचापि प्रतिगृहीतवान्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1246,6 +1679,16 @@ He does not speak just a little of a disagreeable word even for the cause of his
 
 He would give and never take back (_dadyān na pratigṛhṇīyāt_); he would speak truth and never falsehood (_satyaṃ brūyān na cānṛtam_), even for the sake of his own life—for Rāma is of true valor (_rāmaḥ satya-parākramaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+दद्यादिति । यो रामः यत् दद्यात् तत् जीवितहेतोरपि न प्रतिगृह्णीयात् स  
+रामः उत्तरीयाणि राज्यं च मनसा विसृज्य त्यक्त्वा समादिशत्  
+वनगमनबोधकवचनमकथयत् । श्लोकद्वयमेकान्वयि ॥ ५।३३।२५,२६ ॥
+
+सेति । तेन रामेण हीनाया यस्या मे स्वर्गे ऽपि वासो न रोचते सा ऽहं  
+वनचारिणी सती तस्य रामस्य अग्रतः प्रस्थिता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1299,6 +1742,11 @@ illustrious Rama gave up his kingdom willingly and assigned me to his mother."
 
 Laying aside his costly upper garments (_vihāyottarīyāṇi mahārhāṇi_) and renouncing the kingdom with his mind (_visṛjya manasā rājyam_), he of mighty renown entrusted me to his mother (_jananyai māṃ samādiśat_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स इति । उत्तरीयाणि वासांसीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1351,6 +1799,15 @@ to proceed to the forest and soon was ready to start even ahead of Rama."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 I, however, swiftly set forth ahead of him as a forest-wanderer (_tasyāgratas tūrṇaṃ prasthitā vana-cāriṇī_); for parted from him, even dwelling in heaven does not please me (_na hi me tena hīnāyā vāsaḥ svarge &#x27;pi rocate_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अस्तीति सर्वकामसमृद्धिनी । "अत इनिठनौ" इति इनिप्रत्ययः । अभव मिति शेषः ।  
+मम भोजनमित्यत्र प्रथमार्थे षष्ठी ।  
+स०—अहं प्रत्यहं निरन्तरम् । मम भोजनं भोज्यं यद्रतेते तन्न पिबेयम् न खादेयम् । कुत एतदित्यत आह—एष इति । एष इति बुद्ध्या विवेकेनाभिषेकेऽन्वेति । अथवा एष मे जीवितस्यान्तः एतच्च मम भोजनं पालनम् । तत्किमित्युक्त, यदि रामोऽभिषिच्यते तर्हेषः अभिषेकः मे जीवितस्यान्तः । यदि नाभिषिच्यते तर्हि एतत् मम भोजनं पालनमिति । यदि नाभिषिच्यत इति पदानामावृत्त्याऽन्वयः । "भुज पालनाभ्यवहारयोः" इति धातुव्याख्यानात् ।
+
+साऽहमिति । अग्रतः प्रस्थाने हेतुमाह— न हीति ।
 </details>
 </details>
 
@@ -1414,6 +1871,28 @@ to follow his elder brother even before (me)."
 
 Even before that (_prāg eva tu_), the illustrious Saumitri [Lakṣmaṇa], gladdener of his friends (_mitra-nandanaḥ_), adorned himself with _kuśa_ grass and bark-garments (_kuśa-cīrair alaṃkṛtaḥ_) in order to follow his elder brother (_pūrvajasyānuyātrārthe_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रागेवेति । प्रागेव, यद्यपि रामानन्तरमेव लक्ष्मणेन द्रुम चीरादिस्वीकारः तथापि तस्य त्वरातिशयप्रज्ञनाय तथोक्तिः । महाभागः "अहं सर्वं करिष्यामि" इति प्रतिज्ञानुसारेण सर्वविधकैङ्कर्यकरणोचिताभिषेकविघ्न हेतुभाग्यसम्पन्नः । सौमित्रिः ऽसृष्टस्त्वं वनवासायऽ इत्युक्तवत्याः गर्भे सञ्जातः । मित्रनन्दनः स लक्ष्मणः सर्वविधकैङ्कर्यकर्तैत्यनुकूलैराभिनन्दनीयः । पूर्वजस्ये त्यादि । रामकैङ्कर्यानुरूपत्वेन द्रुमचीरादीनामलङ्करणत्वमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रागेवेति । प्रागेव यद्यपि रामानन्तरमेव लक्ष्मणेन द्रुमचीरादिस्वीकारः  
+तथापि तस्य त्वरातिशयव्यञ्जनाय तथोक्तिः । महाभागः "अहं सर्वं करिष्यामि"  
+इति प्रतिज्ञानुसारेण सर्वविधकैङ्कर्यकरणोचिताभिषेकविघ्नहेतुभाग्यसम्पन्नः  
+। सौमित्रिः ऽसृष्टस्त्वं वनवासायऽ इत्युक्तवत्याः गर्भे सञ्जातः ।  
+मित्रनन्दनः स लक्ष्मणः सर्वविधकैङ्कर्यकर्तेत्यनुकूलैरभिनन्दनीयः ।  
+पूर्वजस्येत्यादि । रामकैङ्कर्यानुरूपत्वेन  
+द्रुमचीरादीनामलङ्करणत्वमित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रागिति । सौमित्रिः पूर्वजस्य रामस्यानुयात्रार्थे प्रागेव  
+कुशचीरैरलंकृतो ऽभवदिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1467,6 +1946,23 @@ the forest, which we have never seen before and which was deep and profound in a
 
 Holding our lord’s command in high honor (_bhartur ādeśaṃ bahu-mānya_) and firm in our vows (_dṛḍha-vratāḥ_), we entered the forest never seen before (_purādṛṣṭaṃ vanam_), deep and awesome to behold (_gambhīra-darśanam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ते वयमिति । पुराऽदृष्टं पूर्वमदृष्टम् । अत्र गम्भीरशब्देन दुष्प्रवेशत्वम्, दर्शनशब्देन स्वरूपमप्युच्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ते वयमिति । पुरा ऽदृष्टं पूर्वमदृष्टम् । अत्र गम्भीरशब्देन  
+दुष्प्रवेशत्वम्, दर्शनशब्देन स्वरूपमप्युच्यते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । भर्तुः पालयितुर्दशरथस्य आदेशमाज्ञां बहुमान्य अत्यन्तं सत्कृत्य  
+पुरा पूर्वमदृष्टं वनं वयं प्रविष्टाः स्म
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1476,6 +1972,12 @@ Holding our lord’s command in high honor (_bhartur ādeśaṃ bahu-mānya_) an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The giant Rávan came with guile 
+And bore me thence to Lanká's isle.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1519,6 +2021,11 @@ took me, Rama's wife, away."
 
 While he of boundless energy was dwelling in the Daṇḍaka forest (_vasato daṇḍakāraṇye tasyāmitaujasaḥ_), I, his wife, was abducted by the wicked _rākṣasa_ Rāvaṇa (_rakṣasāpahṛtā bhāryā rāvaṇena durātmanā_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वसत इति । दण्डकारण्ये वसतः तस्य रामस्य भार्या ऽहं रक्षसा ऽपहृता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1528,6 +2035,14 @@ While he of boundless energy was dwelling in the Daṇḍaka forest (_vasato da�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Some respite yet the fiend allows, 
+Two months of life, to Ráma's spouse.
+
+Two moons of hopeless woe remain. And then the captive will be slain.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1582,6 +2097,33 @@ the said two months, I shall give up my life."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 A period of two months has been granted to me by him as a reprieve for my life (_dvau māsau tena me kālo jīvitānugrahaḥ kṛtaḥ_); after those two months (_ūrdhvaṃ dvābhyāṃ tu māsābhyām_), I shall then abandon my life (_tatas tyakṣyāmi jīvitam_)!”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+द्वौ मासौ द्विमासरूपः कालः । मे जीवितानुग्रहः जीवितानुग्राहकः, जीवितधारणानुकूलः कृतः । त्यक्ष्यामि, स्वयमेवेति भावः ।  
+जीवितानुग्रहः जीविताभ्यनुज्ञा । त्यक्ष्यामि जीवितं रावणेत्यादिके सतीति भावः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्वौ मासौ द्विमासरूपः कालः । मे जीवितानुग्रहः जीवितानुग्राहकः,  
+जीवितधारणानुकूलः कृतः । त्यक्ष्यामि, स्वयमेवेति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ते वयमिति । पुरा अदृष्टमिति छेदः ॥ ५।३३।३०,३१ ॥
+
+जीवितानुग्रहः जीविताभ्यनुज्ञा । त्यक्ष्यामि जीवितं रावणेत्यादिकं सतीति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+द्वाविति । \[द्वाभ्यां मासाभ्यामूर्ध्वं ते जीवितं त्यक्ष्यामि  
+त्याजयिष्यामीति वदतेति शेषः? \] तेन रक्षसा द्वौ मासौ मे जीवितानुग्रहः  
+जीवनावधिरित्यर्थः कृतः । किंच द्वौ मासौ जीवितानुग्रहः कृतः अतः ततः  
+ताभ्यां मासाभ्यामूर्ध्वं जीवितं त्यक्ष्यामि रामानागमने त्यक्तुमिच्छामि
 </details>
 </details>
 

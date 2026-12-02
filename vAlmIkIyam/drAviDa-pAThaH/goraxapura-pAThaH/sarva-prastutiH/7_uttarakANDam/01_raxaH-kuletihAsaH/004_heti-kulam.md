@@ -50,6 +50,16 @@ Astonished to hear from Agastya that rākṣasas occupied Laṅkā even before P
 
 Having heard the words uttered by Agastya (_agastyeritaṃ vākyam_), Rāma was filled with wonder (_vismayam āgataḥ_): how indeed had there been an origin and abode of rākṣasas (_sambhavo rakṣasām_) in Laṅkā in ancient times (_purā_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततो विस्मयप्राप्त्यनन्तरम् । मुहुः स्मयमानो विस्मयं कुर्वन् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लङ्कायां धनदाधिष्ठानात्पूर्वमपि रक्षसां संभवः अपःस्थानादिसंभवः इति यदुक्तं तच्छ्रुत्वा विस्मयमागत इत्यन्वयः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -81,6 +91,11 @@ Having heard the words uttered by Agastya (_agastyeritaṃ vākyam_), Rāma was 
 
 Then, shaking his head (_śiraḥ kampayitvā_) and gazing repeatedly (_muhur dṛṣṭvā_) upon Agastya, whose frame shone like the three sacred fires (_tretāgni-sama-vigraham_), he spoke in astonishment (_smayamāno ’bhyabhāṣata_):
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततो मुहुः शिरः कम्पयित्वाविस्मयमागतः सन् अगस्त्यं दृष्ट्वाऽभ्यभाषत ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -111,6 +126,16 @@ Then, shaking his head (_śiraḥ kampayitvā_) and gazing repeatedly (_muhur d�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “O Blessed One (_bhagavan_), did this Laṅkā belong to flesh-eating rākṣasas (_piśitāśinām_) even in earlier times (_pūrvam api_)? Hearing this utterance of Your Reverence (_bhagavad-vākyam_), supreme wonder (_vismayaḥ paraḥ_) has arisen in me!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह-भगवन्निति । पूर्वमपि विश्रवःपुत्रवैश्रवणरावणयोः पूर्वमपि लङ्का पिशिताशिनामावास आसीदिति भगवद्वाक्यमन्यतोऽपि रक्षःसंभवपरं श्रुत्वा मे विस्मयो जातः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पूर्वरावणकुबेरयोः पूर्वमपि लङ्कापिशिताशिनामासीदावास आसीदितीदानीमुक्तं श्रुत्वा मम विस्मयो जनितः ॥ ३ ॥
 </details>
 </details>
 
@@ -253,6 +278,16 @@ _____________
 
 Closing Sarga 4 in resonant 12-syllable _Vaṃśastha_ meter, Vālmīki refers to the child for the first time by his personal name सुकेशः. Both **Rāma Varmā** and **Govindarāja** note this elliptical narrative technique: although no prior naming ceremony was described, the name is established simply through this retrospective mention (सुकेश इत्यनुवादात्तन्नामकत्वमस्य बोध्यम्, _Tilaka_; सुकेश इत्यनुवादादेव तन्नामकत्वं सिद्धम्, _Bhūṣaṇa_), and both gloss खगम् as ‘sky-faring’ (आकाशगम्). **Śivasahāya** highlights Sukeśa’s Indra-like pride (वरदानगर्वितः), setting the stage for his three formidable sons in Sarga 5.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह—पुलस्त्येति । नोऽस्माकम् । अन्यतश्चापि संभवः कीर्तितः । लङ्का राक्षसानां निवासार्थं निर्मितेति विश्रवोवाक्यानुवादेनेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कुतो विस्मय इत्याशंक्य विरुद्धश्रवणादित्याह- पुलस्त्येति । नः अस्माभिः । पूजायां बहुवचनं । श्रुतं कर्णाकर्णिकयेति शेषः ॥ ४-७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -284,6 +319,11 @@ Closing Sarga 4 in resonant 12-syllable _Vaṃśastha_ meter, Vālmīki refers t
 
 “Were those [earlier rākṣasas] mightier (_balavattarāḥ_) even than Rāvaṇa, Kumbhakarṇa, Prahasta, and Vikaṭa, and even than the sons of Rāvaṇa (_rāvaṇasya ca putrebhyaḥ_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रावणपुत्रा इन्द्रजिदातिकायादयस्तेभ्यस्ते बलवत्तराः किं नु । यतो विष्णुना तद्दिद्रावणे यतितमिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -314,6 +354,11 @@ Closing Sarga 4 in resonant 12-syllable _Vaṃśastha_ meter, Vālmīki refers t
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Who was their progenitor (_pūrvakaḥ_), O Brāhmaṇa (_brahman_), and what was the name (_kinnāmā_) of that one of surging might (_balotkaṭaḥ_)? And having incurred what offense (_aparādhaṃ ca kaṃ prāpya_), how were they put to flight by Viṣṇu (_viṣṇunā drāvitāḥ katham_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वकः कूटस्थस्तद्वंश्याश्च राक्षसाः कमपराधं प्राप्य विष्णुना द्राविताः कथं च द्राविताः ।
 </details>
 </details>
 
@@ -385,6 +430,16 @@ Marvelling at Rāma’s refined inquiry, Agastya begins at the dawn of creation:
 
 Hearing those auspicious words of Rāghava, adorned with refined elegance (_saṃskārālaṅkṛtaṃ śubham_), Agastya, mildly marvelling (_īṣad vismayamānaḥ_), spoke thus to Rāghava:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संस्कारालंकृतं पदवाक्यार्थसंस्कारयुतम् । विस्मयमानः । सर्वज्ञोऽप्येवं नाटयतीति विस्मयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संस्कारेति पदवाक्यार्थज संस्कारेति यावत् । ईषद्विस्मयमान इति । सर्वज्ञोप्यजानन्निव पृच्छतीति विस्मितम् ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -417,6 +472,16 @@ Hearing those auspicious words of Rāghava, adorned with refined elegance (_sa�
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “In the beginning (_purā_), having created the primeval waters (_apaḥ_), the Lord of Creatures (_prajāpatiḥ_), water-born (_salila-sambhavaḥ_) and lotus-born (_padma-sambhavaḥ_), created living beings (_sattvān_) for their guardianship (_tāsāṃ gopāyane_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपः सृष्ट्वा । भूमेरधोभागवर्तिनीरपः सृष्ट्वेत्यर्थः । तत्र सलिलसंभवः प्रजापतिरभूदित्यन्वयः । ऽअप एव ससर्जादौ तासु वीर्यमवासृजत् । तदण्डमभवद्धैमं सहस्रांशुसमप्रभम् ॥ तस्मिञ्जज्ञे स्वयं ब्रह्मा सर्वलोकपितामहः ॥ ऽ इति मनूक्तेः । ऽआपो वा इदमग्र आसन् । स प्रजापतिः पुष्करपर्णे समभवत्ऽ । तथा ऽआपो वा इदमग्रे सलिलमासीत् । तस्मिन्प्रजापतिर्वायुर्भूत्वाचरत् । स इमामपश्यत् । तां वराहो भूत्वाहवत्ऽ इति श्रुतेश्च । तदेव पद्मसंभव इत्यनेन दर्शितम् । तासां स्वसृष्टानामुपां गोपायने रक्षणनिमित्तं सत्त्वान्भूतानि । जन्तूनित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सलिलसंभवः पद्मसंभवः । सलिले पद्मसंभव इत्यर्थः । प्रजापतिः ब्रह्मा । अहरन्ते अपः सृष्ट्वा भूमेरधः स्थिताः समुद्ररूपिणीः सृष्ट्वा रात्र्यवसाने तत्रैव सलिले विष्णुनाभिकमले वर्तमानः प्रजापतिः तासामपां गोपायने रक्षणनिमित्तं । सत्त्वान् जन्तूनसृजत् । पुंलिङ्गत्वमार्षम् ॥ ९ ॥
 </details>
 </details>
 
@@ -452,6 +517,16 @@ _________________
 
 “Those beings (_te sattvāḥ_), tormented by fear of hunger and thirst (_kṣut-pipāsā-bhayārditāḥ_), approached the Creator of beings (_sattva-kartāram_) in humble reverence (_vinītavat_), asking, ‘What shall we do (_kiṃ kurmaḥ_)?’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विनीतवत्पितरि विनीताः सन्तः क्षुत्पिपासाजनितभयेनार्दिताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तइति तानि सत्त्वानि किं कुर्मः किं करवामेति भाषन्तः क्षुत्पिपासाभयार्दिताः सन्तः सत्त्वकर्तारं स्वस्रष्टारं विनीतवदुपस्थिताः ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -482,6 +557,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Then the honor-bestowing Lord of Creatures (_prajāpatiḥ ... mānadaḥ_), smiling gently as it were (_prahasann iva_), addressed those beings (_tāni sattvāni_) with the spoken command: ‘Guard [these waters] with diligence (_yatnena rakṣadhvam_)!’
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रहसन्निव भयार्दित स्वप्रजाविषयद्यावशात् प्रहसन्नित्यर्थः । मानदःबहुमानदः । भयनिवृत्तिमनुगृह्णन्नित्यर्थः । हे सत्त्वानीति वाचा आभाष्य संबोध्यं । रक्षध्वं यत्नेन रक्षध्वमिमा अप इति ॥ ११-१३ ॥
 </details>
 </details>
 
@@ -516,6 +596,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Thereupon some among them cried, ‘We shall guard (_rakṣāma_)!’ while others cried, ‘We shall devour (_jakṣāma_)!’ Addressed thus by those hungry and non-hungry beings (_bhukṣitābhukṣitair uktaḥ_), the Maker of Beings (_bhūtakṛt_) then spoke to them:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्र तेषु भगवन्नियुक्तभूतेषु मध्ये । भगवत्प्रयुक्तम्वमितिपदस्याविनाशनावस्थापनमर्थ इति केचन प्रपन्नाः, उत्तरोत्तराभिवर्धनरूपपूजनमर्थ इति परे प्रपन्नाः । तत्राद्या रक्षामेति प्रतिवचनं दत्तवन्तः । परे यक्षामेति । ऽयक्ष पूजायाम्ऽ । उभयमपि लोडुत्तमबहुवचनम् । बुभुक्षिताबुभुक्षितैरित्यस्य स्थाने भुद्धिताभुङ्गितैरित्यार्षमभ्यासलोपानुस्वाराभ्याम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तानि सत्त्वान्याह – रक्षामेति । तत्र तेषु सत्त्वेषु मध्ये । अन्यैः कैश्चित्सत्वैः । रक्षामेत्युक्तः । तथापरैर्जक्षामेत्युक्तः प्रजापतिः । उभयमपि लोडुत्तमबहुवचनं । जक्ष, भक्ष-हसनयोः । कैश्चिन्न वयं रक्षाम किन्तु जक्षामेत्युक्तः । कैः रक्षामेत्युक्तं कैर्वा जक्षामेत्युक्तं तत्राह-भुक्षितासुक्षितैरिति अभ्यासलोपश्छान्दसः । अबुभुक्षितैः रक्षामेत्युक्तं बुभुक्षितैस्तु जक्षामेत्युक्तमितिक्रमः ॥ १४ ॥
 </details>
 </details>
 
@@ -556,6 +646,19 @@ Brahmā names the two groups Rākṣasas and Yakṣas; among the Rākṣasas ari
 
 “ ‘Let those among you (_vaḥ_) who declared, We shall guard (_rakṣāma_), become Rākṣasas (_rākṣasās te bhavantu_); and let those among you who declared, We shall devour (_jakṣāma_), become Yakṣas (_yakṣā eva bhavantu_)!’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लङ्कायां पूर्वमपि रक्षःस्थितिं श्रुत्वा विस्मितेन रामेण तेषामुत्पत्त्यादिप्रश्नेऽगस्त्येन तत्प्रतिपादनं श्रुत्वेति विस्मयमागत इत्युक्तम्, तत्र किंवावषयकश्रवणाद्विस्मयप्राप्तिस्तत्राह - कथमिति । पुरा धनदावास्थितेः पूर्वमपि रक्षसां संभवोऽवस्यानादिसंभव इति यदुक्तम्, त्तत्तु कथमासीदिति विस्मयमागतः ।  
+६ ॥ प्राचीनरक्षःकथनेन मह्यं कृतमिदं कुतूहलं भानुर्यथा तमो नुदति तथा नुद ।  
+१० ॥ प्रहसन्निव । उक्तभयखिद्यमानस्वप्रजाविषयकदयावशात्प्रहासः । मानवा इत्यनेन तेषामुभयवृत्त्यनुग्रहः सूचितः । वाचा हे सत्त्वानीति वाचाभाष्य संबोध्य । यत्नेनेमा अपो रक्षध्वमिति तानि सत्त्वान्याह ।  
+वो युष्माकं मध्ये ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वः युष्माकं मध्ये । यैः रक्षामेत्युक्तं ते राक्षसा भवन्तु । यैर्जक्षामेत्युक्तं ते यक्षा भवन्तु । वर्णव्यत्यय आर्षः ॥ १५-१६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -587,6 +690,11 @@ Brahmā names the two groups Rākṣasas and Yakṣas; among the Rākṣasas ari
 
 “Among them (_tatra_) arose two brothers, sovereigns of the rākṣasas (_bhrātarau rākṣasādhipau_), Heti and Praheti (_hetiḥ prahetiś ca_), tamers of foes (_arindamau_), resembling Madhu and Kaiṭabha (_madhu-kaiṭabha-saṅkāśau_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्र भगवत्सृष्टभगवद्विभक्तजातिभेदरक्षोमध्ये । मधुकैटभावसुरौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -617,6 +725,20 @@ Brahmā names the two groups Rākṣasas and Yakṣas; among the Rākṣasas ari
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Of those two, the righteous Praheti (_prahetir dhārmikaḥ_) then departed to the penance grove (_tapovana-gataḥ_), whereas Heti made a strenuous effort (_paraṃ yatnam athākarot_) for the sake of taking a wife (_dāra-kriyārthe_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तपोवनगतः । विरक्तः सन्निति शेषः ।
+
+परं यत्नमेव दर्शयति-स इति । कालो वैवस्वतः । स्वयमेवेति । गत्वा प्रार्थनां कृत्वेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र राक्षसेषु । तपोवनगत इति । विरक्तो भूत्वेतिशेषः ॥ १७ ॥
+
+कालो यमः । स्वयमेवेति । प्रार्थनां गत्वेत्यर्थः । अस्यैव विवरणं दारक्रियार्थ इत्यादि ॥ १८-१९ ॥
 </details>
 </details>
 
@@ -711,6 +833,11 @@ Brahmā names the two groups Rākṣasas and Yakṣas; among the Rākṣasas ari
 
 “That son of Heti, Vidyutkeśa, of mighty splendor (_mahātejāḥ_) and radiant as the blazing sun (_dīptārka-samaprabhaḥ_), grew apace like a rain-cloud [or lotus] in the midst of waters (_toya-madhya ivāmbudaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तोयं मध्ये यस्य स तोयमध्यः ॥ २० ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -750,6 +877,16 @@ When Vidyutkeśa reaches youth, Heti secures for him Sandhyā’s mighty daughte
 
 “When that night-roamer (_niśācaraḥ_) attained fair youth (_yauvanaṃ bhadram_), his father thereupon resolved (_vyavasitaḥ pitā_) to arrange his marriage (_dāra-kriyāṃ tasya kartum_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पिता हेतिः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पिता हेतिः ॥ २१-२५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -780,6 +917,11 @@ When Vidyutkeśa reaches youth, Heti secures for him Sandhyā’s mighty daughte
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Then Heti, that bull among rākṣasas (_rākṣasa-puṅgavaḥ_), sought in marriage (_varayām āsa_) for his son’s sake (_putrārtham_) the daughter of Sandhyā (_sandhyāyās tanayām_), equal to Sandhyā herself in might (_sandhyā-tulyāṃ prabhāvataḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रभावतः संध्यातुल्यामिति संबन्धः । संध्यादुहिता सालकटङ्कटाह्वया । इयं च रक्षाप्राधान्येन भगवत्स्रष्टृत्वाद्राक्षसी ।
 </details>
 </details>
 
@@ -919,6 +1061,16 @@ _________________
 
 “Then that rākṣasī, going to Mount Mandara (_mandaraṃ gatvā_), gave birth (_prasūtā_) to a child radiant as the lightning-core of a thundercloud (_ghana-garbha-samaprabham_), even as Gaṅgā brought forth the fire-born babe [Skanda] (_gaṅgā garbham ivāgnijam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+घनगर्भसमप्रभं जलगर्भमेघसमकान्तिम् । प्रसूता प्रसूतवती । अग्निगं गर्भम् । अग्निविसृष्टं माहेश्वरं गर्भमित्यर्थः । विद्युत्केशरतार्थिनी विद्युत्केशेन सह रतं क्रीडामर्थयति तादृशी । बभूवेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रसूता प्रसूतवती । अग्निजं गर्भमिति । अग्निना विसृष्टं माहेश्वरं गर्भमित्यर्थः । घनगर्भोऽशनिः ॥ २६-२९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -949,6 +1101,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Yet abandoning that newborn child (_samutsṛjya tu sā garbham_), yearning for amorous sport with Vidyutkeśa (_vidyutkeśa-ratārthinī_), she dallied with her husband (_reme tu sārdhaṃ patinā_), completely forgetting the son born of her own body (_vismṛtya sutam ātmajam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत आत्मनः सकाशाज्जातं सुतं विसृज्य पतिना रेमे ।
 </details>
 </details>
 
@@ -1045,6 +1202,18 @@ _________________
 
 “Together with Umā (_umayā sārdham_), he beheld the weeping rākṣasa infant (_rudantaṃ rākṣasātmajam_); and moved by Pārvatī’s compassionate disposition (_kāruṇya-bhāvāt pārvatyā_), Bhava, the slayer of Tripura (_bhavas tripura-sūdanaḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कारुण्यभावात्कारुण्ययुक्तो भावश्चित्तं तस्मात्पार्वत्या । प्रेरित इति शेषः ।
+
+मातुरेव वयःसमम् । मातृवयस्कमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कारुण्येन सहितः भावश्चित्तं कारुण्यभावः । तस्मात् ॥ ३० ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1084,6 +1253,16 @@ At Pārvatī’s prompting, Śiva makes the abandoned infant immortal, instantly
 
 “—made that rākṣasa infant equal in age to his mother (_mātur eva vayaḥ-samam_); and moreover, having rendered him immortal (_amaraṃ caiva taṃ kṛtvā_), the imperishable, immutable Mahādeva (_mahādevo ’kṣaro ’vyayaḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदाह-पार्वत्याः प्रियकाम्ययेति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अक्षरोव्यय इति षड्भावरहित्योपलक्षणं । पार्वत्या प्रेरित इति शेषः । इदमेव दर्शयति — वक्ष्यमाणप्रियकाम्ययेति ॥ ३१-३२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1118,6 +1297,16 @@ At Pārvatī’s prompting, Śiva makes the abandoned infant immortal, instantly
 **30:** “—bestowed upon him a sky-faring city (_puram ākāśagaṃ prādāt_) out of desire to please Pārvatī (_pārvatyāḥ priya-kāmyayā_). And by Umā too a boon was granted to the rākṣasas (_rākṣasānām_), O prince (_nṛpātmaja_):
 
 **31:** “ ‘Instantaneous conception of the embryo (_sadyopalabdhir garbhasya_), instantaneous delivery as well (_prasūtiḥ sadya eva ca_), and immediately too the attainment of maturity (_sadya eva vayaḥ-prāptiḥ_) equal to the very age of the mother (_mātur eva vayaḥ-samam_)!’
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सद्योपलब्धिरित्यार्षः संधिः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सद्योपलब्धिरित्यार्षः संधिः । मातुरेव वयःसमं वयः प्राप्तिरिति योजना ॥ ३३ ॥
 </details>
 </details>
 
@@ -1164,6 +1353,16 @@ At Pārvatī’s prompting, Śiva makes the abandoned infant immortal, instantly
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Thereupon Sukeśa (_sukeśaḥ_), elated by the bestowal of those boons (_vara-dāna-garvitaḥ_), having obtained royal splendor (_śriyam_) from the presence of Lord Hara (_prabhoḥ ... harasya pārśvataḥ_) and gained that sky-going city (_khagaṃ puram_), roamed everywhere, mighty and high-minded (_mahān mahāmatiḥ_), like Indra [Purandara] himself (_purandaro yathā_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुकेश इत्यनुवादात्तन्नामकत्वमस्य बोध्यम् । खगमाकाशगम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुकेश इत्यनुवादादेव तन्नामकरणं सिद्धं । खगं आकाशगम् ॥ ३४ ॥
 </details>
 </details>
 

@@ -177,6 +177,11 @@ _____________
 
 Turning specifically to Agastya (_munīndra_), Rāma sharpens his wonder into four concrete questions: Indrajit’s conquest of Indra, his acquisition of boons, his martial preeminence, and why he surpassed his father. Both **Rāma Varmā** and **Govindarāja** clarify the negation in 7.1.37d (न पिता तस्य रावणः) as strictly comparative—‘how is the father Rāvaṇa not as strong relative to his son?’ (पिता रावणो न बलवान् पुत्रापेक्षयेति कथम्). **Śivasahāya** paraphrases the closing hybrid _Upajāti_ verse (7.1.38) as Rāma’s direct entreaty to Agastya to recount the entire history in his assembly (सर्वं मे सन्निधौ कथयस्व), bridging directly into Sarga 2.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+श्रीरामचन्द्रायनमः श्रीमद्वत्सकुलप्रदीपशठजित्पादारविन्दद्वयीसेवालब्धसमस्तशास्त्र विततिर्गोविन्दराजाह्वयः । श्रीरामायणभूषणेऽत्र मुकुटीभूतां परामुत्तरे । ग्रन्थे व्याकृतिमातनोति विदुषां प्रीतिः पुनर्वर्धताम् ॥ राक्षसानां वधे कृते सति प्राप्तराज्यस्य रामस्य । अनादरे षष्ठी । प्राप्तराज्यं राममनादृत्य राघवं लक्ष्मणं प्रतिनन्दितुं सर्वे ऋषय आजग्मुः । प्राधान्येनेन्द्रजिद्वधं प्रशंसिष्यन्ति रामस्य समीप इति शेष इत्येके । अत्र प्रेति गायत्र्या एकविंशाक्षरम् ॥ १-२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -207,6 +212,12 @@ Turning specifically to Agastya (_munīndra_), Rāma sharpens his wonder into fo
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Kauśika, and likewise Yavakrīta, Gārgya, and Gālava, and Kaṇva, the son of Medhātithi (_medhātitheḥ putraḥ_)—all those who dwelt in the eastern quarter (_pūrvasyāṃ diśi ye śritāḥ_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वस्यां दिशि ये श्रिताः । पूर्वदिशि प्रधानतया ये स्थिता इत्यर्थः ।  
+द्वितीयः सर्गः ।
 </details>
 </details>
 
@@ -240,6 +251,11 @@ Kauśika, and likewise Yavakrīta, Gārgya, and Gālava, and Kaṇva, the son of
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And the venerable Svastyātreya (_svastyātreyo ’tha bhagavān_), Namuci, and Pramucis—those who dwelt in the southern quarter (_ye śritā dakṣiṇāṃ diśam_) came accompanied by Agastya (_sahāgastyāḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वस्तिकरः आत्रेयः ॥ ३-४ ॥
 </details>
 </details>
 
@@ -313,6 +329,11 @@ Nṛṣadgu, Kavaṣa, Dhaumya, and the great sage Raudreya—they too arrived t
 
 **6:** Having reached the royal palace of Rāghava (_rāghavasya niveśanam_), those high-souled ones, radiant as sacrificial fire (_hutāśana-sama-prabhāḥ_), stood waiting for the doorkeeper (_viṣṭitāḥ pratihārārtham_)—men learned in the Vedas and Vedāṅgas (_veda-vedāṅga-viduṣaḥ_) and deeply versed in manifold scriptures (_nānā-śāstra-viśāradāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वसिष्ठ इति । उक्ता वसिष्ठादयः सप्तेत्यर्थः । ननु वसिष्ठः अयोध्यायां पुरोहिततया नित्यं वर्तमानः कथमिदानीमुदीच्या दिशः समागत इत्युच्यते । सत्यं । यथाऽगस्त्यो ज्योतिर्मण्डलस्थोपि भुवि तपःसमार्जनाय शरीरान्तरे स्थित आगतस्तथा वसिष्ठोपि ज्योतिर्मण्डलस्थः सप्तर्षिभिः समागत इति बोध्यम् । तदागमनदशायां नगरस्थो वसिष्ठो नायातः अतएव न परिगणितः । कौशिकः कुशिकवंश्यो विश्वामित्रादन्यः ॥ ५ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -354,6 +375,11 @@ At Agastya’s word the royal doorkeeper hastens directly to Rāma to announce t
 
 Then the righteous Agastya, foremost among sages (_munisattamaḥ_), addressed the doorkeeper (_dvāḥstham_): “Let it be announced to Daśaratha’s son (_nivedyatāṃ dāśaratheḥ_) that we sages have arrived (_ṛṣīn asmān samāgatān_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतिहारो द्वारस्थः । तदर्थं तन्मुखेन रामाय स्वागमननिवेदनार्थम् । विष्ठिताः । द्वारि स्थिता इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -384,6 +410,13 @@ Then the righteous Agastya, foremost among sages (_munisattamaḥ_), addressed t
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thereupon, at Agastya’s word (_agastya-vacanāt_), the doorkeeper (_pratīhāraḥ_), swiftly (_tūrṇam_) and in utmost haste (_drutam_), immediately (_āśu_) entered the presence of the high-souled Rāghava.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अवस्थानानन्तरं सर्वानुमत्यागस्त्यो द्वारस्थमुवाच ।
+
+किमुवाच तदाह-निवेद्यतामिति । तूर्णमिति मानसी त्वरा । द्रुतमिति कायिक्युक्ता
 </details>
 </details>
 
@@ -424,6 +457,11 @@ _________________
 
 **10:** Hearing that those sages, resplendent as the rising sun (_bāla-sūrya-samaprabhān_), had arrived, Rāma thereupon replied to the doorkeeper (_dvāsstham_): “Conduct them in at their pleasure (_praveśaya yathāsukham_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रतिहारो द्वाःस्थः । द्वारि द्वाःस्थे प्रतीहारः इत्यमरः ॥ ६-१० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -457,6 +495,15 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding those sages who had entered (_tān samprāptān munīn dṛṣṭvā_), Rāma rose to greet them (_pratyutthāya_) with palms joined in reverence (_kṛtāñjaliḥ_) and worshipped them with foot-water, guest-offerings, and the rest (_pādyārghyādibhir ānarca_), respectfully presenting a cow (_gāṃ nivedya ca sādaram_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उत्तरे तूत्तरं कार्यं कृत्वायोध्यां निजे पदे । स्थापयित्वा स्वयं रेजे रामो नः कुलदैवतम् ॥  
+अथ रावणस्य ब्रह्मानुग्रहजबलवैभवप्रतिपादनद्वारा तज्जेतृत्वेन भगवति पराक्रमातिशयं प्रतिपादयितुं त्वद्दत्तवैभवं त्वयैवो बेर्न्हर्द्ति भगवन्महिमानं च स्तोतुमृषय आगता इत्याह-प्राप्तेति । राक्षसानां वधे कृतेऽनन्तरं प्राप्तराज्यस्य प्राप्तराज्याभिषेकस्य समीपं मुनय आजग्मुः । किमर्थम् । राघवं प्रतिनन्दितुम् । तद्वैभवमभिष्टोतुमित्यर्थः ।  
+२ ॥ स्वस्तिकरण आत्रेय स्वस्त्यात्रेयः ।  
+५ ॥ तेऽपि । उक्तवसिष्ठादिरूपाः सप्तर्षयोऽप्यागता इत्यर्थः । तेषां स्वरूपकथनम्-उदीच्यां दिशीत्यादि । ननु पुरोहितो वसिष्ठो नित्यं समीप एव वर्तते, को नामासौ वसिष्ठो य उत्तरदिशः कश्यपादिभिः सहागत इति चेच्छृणु । यथागस्त्यस्तेजोमण्डले नक्षत्रमये नित्यस्थितोऽपि योगवैभवाद्वूलोके स्वाश्रमस्थोऽपि, तथा वसिष्ठोऽपि ज्योतिर्मण्डले सप्तर्षिमध्यगोऽप्यस्ति, भूलोके च । तत्र सप्तर्षिमण्डलस्थस्तैः सहागत इत्युच्यते इति वदन्ति ।  
+आश्वित्यनेन राजावसरपरीक्षाभावो विवक्षितः ।
 </details>
 </details>
 
@@ -528,6 +575,11 @@ Seated upon gold-inlaid chairs cushioned with kuśa grass and deerskins, the sag
 
 —strewn beneath with layers of _kuśa_ grass (_kuśāntardhāna-datteṣu_) and covered with deerskins (_mṛgacarma-yuteṣu ca_), upon which those foremost of sages (_ṛṣi-puṅgavāḥ_) took their seats according to rank (_yathārham upaviṣṭāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निवेद्य । प्रत्येकमिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -566,6 +618,18 @@ _________________
 **14:** Asked after their well-being by Rāma (_rāmeṇa kuśalaṃ pṛṣṭāḥ_), those great Veda-knowing sages (_maharṣayo vedavidaḥ_), attended by their disciples and foremost leaders (_sa-śiṣyāḥ sa-purogamāḥ_), spoke these words to Rāma:
 
 **15:** “All is well with us everywhere (_kuśalaṃ no ... sarvatra_), O mighty-armed delight of the Raghus (_raghunandana_), since by good fortune (_diṣṭyā_) we behold you safe and well (_kuśalinam_), with all your foes slain (_hata-śātravam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुशान्तर्धानदत्तेषु कुशैऐरन्तर्धानं दत्तं कृतं येषु । कुशास्तृतेष्वित्यर्थः ।
+
+सपुरोगमाः पुरोगमैः प्रधानैः सहिताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभिवाद्येति । समुदायं प्रतीति शेषः ॥ ११-१३ ॥
 </details>
 </details>
 
@@ -636,6 +700,16 @@ _________________
 
 **17:** “For with bow in hand (_sa-dhanuḥ_), you could conquer the three worlds (_lokāṃs trīn vijayethāḥ_)—of that there is no doubt! By good fortune, O Rāma, Rāvaṇa, lord of the rākṣasas (_rākṣaseśvaraḥ_), has been slain by you.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हतशात्रवं हतशत्रुसमूहं त्वां भाग्येन कुशलिनं पश्यामः, तेन नः कुशलमेव । यत्त्वया शत्रुहर्तस्तेनैवास्माकं कुशलमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वत्र पुरकोशादिषु । दिष्टया दैवात् । हतशात्रवं हतशत्रुम् ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -666,6 +740,13 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “By good fortune we behold you today victorious together with Sītā (_vijayinaṃ tvādya paśyāmaḥ saha sītayā_), and with Lakṣmaṇa, O righteous-souled one, your brother ever devoted to your welfare (_bhrātrā tvad-dhita-kāriṇā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रावणस्ते न हि भारः । तद्वधस्ते ईषत्कर्मेत्यर्थः ॥ १५ ॥
+
+तदेव दर्शयति – सधनुरित्यादि । विजयेथा इति विपराभ्यां इत्यामनेपदम् ॥ १६-१९ ॥
 </details>
 </details>
 
@@ -804,6 +885,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Kumbha and Nikumbha as well, those two rākṣasas of terrifying aspect (_rākṣasau bhīma-darśanau_)—by good fortune, O Rāma, those two sons of Kumbhakarṇa (_kumbhakarṇa-sutau_) have been slain in combat (_mṛdhe_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यस्य प्रमाणादाकारप्रमाणात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रमाणात् शरीरपरिमाणात् ॥ २०-२४ ॥
 </details>
 </details>
 
@@ -968,6 +1059,11 @@ After congratulating Rāma on defeating Rāvaṇa in single combat, the sages st
 
 “By good fortune, O mighty-armed hero, were you delivered (_muktaḥ_) from that foe of the gods (_suraripoḥ_) charging forward like Death himself (_kālasyevābhidhāvataḥ_), and victory was won by you (_prāptaś ca vijayas tvayā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्वन्द्वयुद्धमुपागतः सन् विजयं प्राप्तवानसीत्यन्वयः ॥ २५-२७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -999,6 +1095,11 @@ After congratulating Rāma on defeating Rāvaṇa in single combat, the sages st
 
 “We all congratulate you (_abhinandāma te sarve_) upon hearing of the slaying of Indrajit (_saṃśrutyendrajito vadham_)! Invulnerable to all beings (_avadhyaḥ sarva-bhūtānām_) and wielder of supreme illusions in battle (_mahāmāyādharo yudhi_), he fills us with this sheer astonishment (_vismayas tv eṣa cāsmākam_) when we hear that Indrajit has been slain!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दृश्यरावणवधेन तव भारस्तिरोहितरावणिवध एव तु दुष्कर इत्याहुः—संख्ये तस्येति । संख्ये तस्य रावणस्य त्वत्कर्तृकः पराभव आक्रमणमिति यत्तन्न किंचित्, अपि तु दिष्ट्या तिरोधानसाधनयानभङ्गेन द्वन्द्वयुद्धमनुप्राप्तः, अतएव हतो रावणिरिति यदिदमेव बह्विति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1029,6 +1130,16 @@ After congratulating Rāma on defeating Rāvaṇa in single combat, the sages st
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “These and many other shape-shifting rākṣasa heroes (_rākṣasāḥ kāma-rūpiṇaḥ_) have by good fortune been slain by you, O increaser of the race of the Raghus (_raghūṇāṃ kulavarddhana_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कालस्येवालक्ष्यमभिधावतस्तस्य मुक्तः । शरबन्धादिकृतपरमकृच्छादिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मुक्तः तस्य रावणेः शरबन्धादिति शेषः ॥ २८-३१ ॥
 </details>
 </details>
 
@@ -1070,6 +1181,11 @@ Concluding their blessing upon Rāma for granting the worlds a sacred fee of fea
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Having bestowed this pure and benign sacrificial fee of fearlessness (_puṇyām imāṃ ... saumyām abhaya-dakṣiṇām_), O hero, crusher of foes (_amitra-karśana_), by good fortune you flourish through victory (_diṣṭyā vardhasi ... jayena_), O scion of Kakutstha!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विस्मयहेतुरवध्य इति । यतः सोऽवध्यत्वादिगुणः, अतएव च एष एवेन्द्रजिद्वधोऽस्माकं विस्मयो विस्मयकर इत्यन्वयः । तत्तस्मादिन्द्रजितं हतं श्रुत्वा वयं तुष्टा इति शेषः ।
 </details>
 </details>
 
@@ -1133,6 +1249,20 @@ Hearing those words of the self-perfected sages (_ṛṣīṇāṃ bhāvitātman
 
 “O revered ones (_bhagavantaḥ_), passing over Kumbhakarṇa and the night-roamer Rāvaṇa, both of mighty valor (_atikramya mahāvīryau_), why do you exalt Rāvaṇi (_kiṃ praśaṃsatha rāvaṇim_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभयद-
+
+१३ ॥ वरेषु बहुमूल्येषु ।  
+१७ ॥ दिष्ट्या त्वया हत इत्युक्त्वा पुनर्विचार्य्याहुः—नहीति । पुत्रपौत्रवानपि रावणस्तेन भारः । तद्ध्वस्तवेषत्कर इत्यर्थः । तदेव दर्शयति—सधनुरिति । विजयेथाः । ऽविपराभ्यां जेःऽ इति तङ् ।  
+१९ ॥ लक्ष्मणेन चेति । अस्यार्धस्य दिष्ट्या राक्षसा हता इति शेषः । मातृभिरित्यस्य दिष्ट्येत्यादिः । युक्तमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभयदक्षिणां अभयदानं । देवर्षिभ्य इत्यर्थः । वर्धसि वर्धसे ॥ ३२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1166,6 +1296,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Passing over Mahodara, Prahasta, and the rākṣasa Virūpākṣa, as well as the unassailable Matta and Unmatta, Devāntaka and Narāntaka—all warriors of mighty valor (_atikramya mahāvīryān_)—why do you exalt Rāvaṇi?
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विस्मयं गत्वा । रावणिवध विषयवाक्येनेति शेषः ॥ ३३-३७ ॥
 </details>
 </details>
 
@@ -1328,6 +1463,11 @@ Humbly disclaiming any command and asking only if the matter be no secret, Rāma
 
 इदन्नु नानु केळलु योग्यवागिद्दरॆ, गुप्तवल्लदिद्दरॆ, अदन्नु केळलु बयसुत्तिद्देनॆ. तावु तिळिसुव कृपॆ माडिरि. इदु नन्न विनम्र विनन्तियागिदॆ, आज्ञॆयल्ल.॥39॥
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यदि गुह्यं न भवति । यदि युष्माभिः वक्तुं शक्यं । यदि मया च श्रोतुं । तदा कथ्यतां । अहं तु श्रोतुमिच्छामि केवलं नतु वक्तुमित्याज्ञापयामि ॥ ३८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1352,6 +1492,11 @@ Humbly disclaiming any command and asking only if the matter be no secret, Rāma
 <details><summary>अनुवाद (कन्नड)</summary>
 
 आ रावण पुत्रनु इन्द्रनन्नु हेगॆ गॆद्दिद्दनु? ऎन्तह वरदान पडॆदिद्दनु? मगनु महाबलशालियागि, अवन तन्दॆ रावणनु हागॆ बलशालि एकॆ आगलिल्ल.॥40॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पिता रावणो न बलवान् पुत्रापेक्षयेति कथम् ॥ ३९-४० ॥
 </details>
 </details>
 
@@ -1402,6 +1547,11 @@ _________________
 
 इस प्रकार श्रीवाल्मीकिनिर्मित आर्षरामायण आदिकाव्यके उत्तरकाण्डमें पहला सर्ग पूरा हुआ ॥ १ ॥
 
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्य उत्तरकाण्डे प्रथमः सर्गः ।
 </details>
 </details>
 

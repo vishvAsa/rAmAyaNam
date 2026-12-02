@@ -46,6 +46,12 @@ Grief-stricken at Narāntaka's fall, Mahodara, Devāntaka, and Triśiras jointly
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 1–2)</summary>
+
+Then raged the Rákshas chiefs, and all 
+Burned to avenge Narántak's fall.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नरान्तकं हतं दृष्ट्वा चुक्रुशुर्नैर्ऋतर्षभाः ।  
@@ -90,6 +96,11 @@ foremost of demons, wept.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seeing Narāntaka slain, the foremost of night-stalkers (_nairṛtarṣabhāḥ_) cried out in grief—Devāntaka, three-headed Triśiras (_trimūrdhā_), and the Paulastya Mahodara.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पौलस्त्य इति त्रिमूर्धविशेषणं । न तु महोदरस्य । देवान्तकादयस्त्रयश्चुक्रुशुरिति संबन्धः ॥ १-२ ॥
 </details>
 </details>
 
@@ -146,6 +157,17 @@ of great energy.
 
 Mounted upon a lordly elephant (_vāraṇendram_) resembling a dark storm-cloud, the swift Mahodara rushed violently against Vāli&#x27;s son of mighty valor (_mahāvīryam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+७७ ॥ स्वस्थाः स्वस्थचित्तेन्द्रियाः । वानरश्रेष्ठा अङ्गदादयः ।  
+८१ ॥ गच्छैनं राक्षसमिति । हन्तुमिति शेषः ।  
+८२ ॥ मेघसंकाशादनीकात्स्वसेनामध्यात् ।  
+८३ ॥ अङ्गदेन दिव्यभुजाभरणेन संनद्धो युक्तः ।  
+८५ ॥ अस्मिन्ममोरसि क्षिपेत्यन्वयः ।  
+८७ ॥ वालिपुत्रमभिगम्य प्रासमुत्ससर्ज । स प्रासो भग्नो भवद्भूभौ पपात च ।  
+८९ ॥ स्फुटिताक्षितारः स्फुटिता विशीर्णाक्षणस्तारा कनीनिका यस्य सः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -155,6 +177,15 @@ Mounted upon a lordly elephant (_vāraṇendram_) resembling a dark storm-cloud,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 3–4)</summary>
+
+Devántak raised his club on high 
+And rushed at Angad with a cry.
+
+Behind came Tris'iras, and near 
+Mahodar charged with levelled spear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -182,6 +213,16 @@ Mounted upon a lordly elephant (_vāraṇendram_) resembling a dark storm-cloud,
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Tormented by the calamity of his brother&#x27;s death (_bhrātṛvyasanasantaptaḥ_), the powerful Devāntaka seized a dreadful iron bludgeon (_parigham_) and charged at Aṅgada.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राममनःप्रहर्षणं राममनसः प्रहर्षणम् । सोऽपि रामोऽपि । अथातिभीमकर्माङ्गदः पुनश्च युद्धे युद्धनिमित्तं हर्षितो बभूव । तुष्टः संसंनद्धो बभूवेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समभिद्रवत् समभ्यद्रवत् ॥ ३-१० ॥
 </details>
 </details>
 
@@ -235,6 +276,11 @@ with excellent horses, marched towards Angada.
 
 Ascending a chariot radiant as the sun (_ādityasaṅkāśam_) and yoked with finest steeds, the heroic Triśiras likewise advanced upon the son of Vāli.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अत्र सर्गाविच्छेदो बहुषु पुस्तकेषु न दृश्यत इत्यस्माभिरपि न कृतः । पूर्वोत्तरवाक्ययोरेककर्तृकयुद्धवर्णनादिति कतकः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -246,6 +292,15 @@ Ascending a chariot radiant as the sun (_ādityasaṅkāśam_) and yoked with fi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 5–8)</summary>
+
+There Angad stood to fight with three: 
+High o'er his head he waved a tree,
+
+And at Devántak, swift and true 
+As Indra's flaming bolt, it flew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -310,6 +365,11 @@ Indra the lord of celestials would a blazing thunderbolt.
 **5:** Assailed at once by those three rākṣasa lords who crushed the pride of the gods (_devadarpaghnaiḥ_), Aṅgada uprooted a mighty tree with sprawling boughs (_mahāviṭapam_).
 
 **6:** With sudden force the hero Aṅgada hurled that great wide-branching tree (_mahāśākham_) at Devāntaka, just as Śakra hurls a blazing thunderbolt (_aśanim_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दीप्तामशानिमिव वृक्षं चिक्षेप ।
 </details>
 </details>
 
@@ -401,6 +461,11 @@ Trishara chopped them off with his sharp arrows.
 
 **8:** That bull among monkeys (_kapikuñjaraḥ_) then rained down trees and boulders (_śilāś ca_), which the enraged Triśiras clove apart with whetted arrows (_niśitaiḥ śaraiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्रिशिरास्तामिति । देवान्तकाय प्रक्षिप्तं वृक्षम् । तत्सहायार्थमिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -410,6 +475,15 @@ Trishara chopped them off with his sharp arrows.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 9–10)</summary>
+
+But, cut by giant shafts in twain, 
+With minished force it flew in vain.
+
+A shower of trees and blocks of stone 
+From Angad's hand was fiercely thrown;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -515,6 +589,15 @@ Charging the son of Vāli on his elephant, the furious Mahodara struck him acros
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 11–14)</summary>
+
+But well his club Devántak plied 
+And turned each rock and tree aside.
+
+Nor yet, by three such foes assailed, 
+The heart of Angad sank or quailed.
+</details>
+
 <details><summary>मूलम्</summary>
 
 देवान्तकश्च सङ्क्रुद्धः परिघेण तदाङ्गदम् ।  
@@ -556,6 +639,11 @@ a club and went off to a distance.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Devāntaka too, filled with wrath, rushed up (_upagamya_), smote Aṅgada with his iron bludgeon (_parigheṇa_), and swiftly wheeled away (_vyapacakrāma_) at full speed.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यपचक्राम पश्चादाजगाम ॥ ११-१२ ॥
 </details>
 </details>
 
@@ -669,6 +757,16 @@ attacking well, struck Devantaka's elephant with his palm.
 
 Summoning tremendous speed (_mahāvegam_), that swift and supremely invincible prince rushed forward and struck [Mahodara&#x27;s] great elephant (_mahāgajam_) with his open palm (_talena_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्य महागर्जं महोदरस्य गजम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्य महोदरस्य ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -721,6 +819,11 @@ elephant died.
 
 From the force of that blow (_prahāreṇa_) upon the lordly elephant in battle, both its eyes (_nayane_) burst from their sockets and the tusker perished (_vinanāśa_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्य अङ्गदस्य । तस्य नागराजस्येति द्वितीयतच्छब्दान्वयः ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -730,6 +833,15 @@ From the force of that blow (_prahāreṇa_) upon the lordly elephant in battle,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 15–16)</summary>
+
+He slew the mighty beast that bore 
+Mahodar: from his head he tore
+
+A bleeding tusk, and blow on blow 
+Fell fiercely on his Rákshas foe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -772,6 +884,11 @@ Devantaka quickly and struck him.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Wrenching out (_niṣkṛṣya_) its tusk (_viṣāṇam_), the mighty son of Vāli charged Devāntaka and beat him down in the fray (_saṃyuge_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महाबलः वालिपुत्रः अस्य महोदरवाहनस्य गजस्य विषाणं निष्कृष्य अभिप्लुत्य वेगेन सन्निपत्य । देवान्तकं ताडयामासेति संबन्धः ॥ १५-२२ ॥
 </details>
 </details>
 
@@ -828,6 +945,11 @@ by the wind and emitted plenty of blood with the colour of a lacquer.
 
 Reeling (_vihvalaḥ_) like a tree buffeted by the wind (_vātoddhūta iva drumaḥ_), that fiery warrior shed a great stream of blood matching the crimson hue of lac-dye (_lākṣārasasavarṇam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लाक्षारसेन समानो वर्णो यस्य तद्रुधिरम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -837,6 +959,12 @@ Reeling (_vihvalaḥ_) like a tree buffeted by the wind (_vātoddhūta iva druma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The giant reeled, but strength regained, 
+And furious strokes on Angad rained,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -890,6 +1018,12 @@ Recovering his breath (_āśvāsya_) with great difficulty (_kṛcchrāt_), the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who, wounded by the storm of blows, 
+Sank on his knees, but swiftly rose.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -951,6 +1085,15 @@ Seeing Aṅgada struck on the forehead by Triśiras, Hanūmān and Nīla rush to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then Tris'iras, as up he sprang, 
+Drew his great bow with awful clang,
+
+And fixed three arrows from his sheaf 
+Full in the forehead of the chief.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तमुत्पतन्तं त्रिशिरास्त्रिभिर्बाणैरजिह्मगैः ।  
@@ -993,6 +1136,11 @@ terrific and straight-going arrows on his forehead.
 
 Even as the son of the monkey lord was springing upward (_utpatantam_), Triśiras struck him across the forehead (_lalāṭe_) with three dreadful, straight-flying shafts (_ajihmagaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अजिह्मगैरृजुगामिभिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1002,6 +1150,12 @@ Even as the son of the monkey lord was springing upward (_utpatantam_), Triśira
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Hanúmán saw, nor long delayed 
+To speed with Níla to his aid,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1057,6 +1211,15 @@ Perceiving Aṅgada hemmed in (_parikṣiptam_) by those three bulls among night
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 21–25)</summary>
+
+Who at the three-faced giant sent 
+A peak from Lanká's mountain rent.
+
+But Tris'iras with certain aim 
+Shot rapid arrows as it came:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1147,6 +1310,13 @@ rocks, fell down with sparks of fire and flames.
 
 Cloven by a hundred shafts (_bāṇaśatanirbhinnam_) with its rocky surface shattered (_vidāritaśilātalam_), that mountain crest crashed down scattering sparks and flames (_savisphuliṅgaṃ sajvālam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुष्टिना निर्भिन्नम्, अतएव निमग्नं वक्षो यस्य सः । ज्वाला अभिघातोत्था वमन् ।
+
+गिरेः शिरः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1198,6 +1368,11 @@ towards him with his iron rod.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding that display of prowess (_vijṛmbhitam_), the mighty Devāntaka in exultation (_harṣāt_) charged the son of the Wind-god with his iron bludgeon in battle.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+जृम्भितं भग्नमिति यावत् । जृम्भितं तद्धनुर्दृष्ट्वेत्यादिवत् ॥ २३ – २९ ॥
 </details>
 </details>
 
@@ -1323,6 +1498,18 @@ The mighty and heroic son of the Wind-god struck him upon the head (_śirasi pr�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And shivered by their force it broke 
+And fell to earth with flash and smoke.
+
+Then as the Wind-God's son came nigh, 
+Devántak reared his mace on high.
+
+Hanúmán smote him on the head 
+And stretched the monstrous giant dead.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स मुष्टिनिष्पिष्टविभिन्नमूर्धा  
@@ -1371,6 +1558,11 @@ dead on the earth.
 
 With his skull crushed and cloven by that fist (_muṣṭiniṣpiṣṭavibhinnamūrdhā_), his teeth and eyes knocked out, and his tongue hanging limp (_nirvāntadantākṣivilambijihvaḥ_), Devāntaka, the rākṣasa king&#x27;s son, suddenly fell lifeless (_gatāsuḥ_) to the earth.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निर्वान्ता बहिर्निर्गता दन्ता अक्षिणी विलम्बिजिह्वा च यस्य सः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1382,6 +1574,15 @@ With his skull crushed and cloven by that fist (_muṣṭiniṣpiṣṭavibhinna
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 27–30)</summary>
+
+Fierce Tris'iras with fury strained 
+His bow, and showers of arrows rained
+
+That smote on Níla's side and chest: 
+He sank a moment, sore distressed;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1462,6 +1663,11 @@ When that mighty chief of rākṣasa warriors, the foe of the gods (_devaśatrau
 
 Filled with wrath, Mahodara once again swiftly mounted (_bhūyaḥ samadhiruhya_) a mountain-like tusker, just as the radiant sun (_raśmivān_) ascends Mount Mandara.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भूयः समधिरुह्येति । युद्धागमनवेलायामारूढगजस्याङ्गदेन हतत्वादिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1511,6 +1717,11 @@ rumbling cloud with a circle of lightning, showers rain on a mountain.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then he loosed a shower of arrows (_bāṇamayaṃ varṣam_) down upon Nīla, as a thundercloud bearing its ring of lightning and rainbow (_taḍiccakracāpavān_) pours rain upon a mountain.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तडिच्चक्रं चापमिन्द्रधनुश्च यस्यास्ति सः ।
 </details>
 </details>
 
@@ -1572,6 +1783,18 @@ paralyzed.
 
 Pelted by those torrents of shafts (_śaraughaiḥ_) with his limbs rent asunder (_vibhinnagātraḥ_), Nīla, the commander of the monkey host (_kapisainyapālaḥ_), grew limp of limb (_visṛṣṭagātraḥ_), immobilized (_viṣṭambhitaḥ_) by that mighty warrior.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विसृष्टगात्रः श्लथगात्रः । विष्टम्भितो निरुद्धपराक्रमः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निसृष्टगात्रः शिथिलगात्रः । विष्टम्भितः स्तब्धीकृतः । एतन्निसृष्टत्वे हेतुः ॥ ३०-३१ ॥
+
+विपोथितः हिंसितः ॥ ३२-३९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1591,6 +1814,12 @@ Regaining consciousness, Nīla crushes Mahodara and his elephant beneath an upro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But quickly gathered strength to seize 
+A mountain with its crown of trees.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1670,6 +1899,12 @@ Then Nīla, regaining consciousness (_pratilabdhasaṃjñaḥ_), uprooted a moun
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 32–37)</summary>
+
+Crushed by the hill, distained with gore, 
+Mahodar fell to rise no more.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1774,6 +2009,11 @@ his bow and struck Hanuma with sharp arrows.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seeing his paternal uncle (_pitṛvyam_) slain, Triśiras seized his bow and in fury pierced Hanūmān with whetted shafts (_niśitaiḥ śaraiḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पितृव्यं महोदरम् ।
 </details>
 </details>
 
@@ -1976,6 +2216,11 @@ Trishira's horse, as a lion tears asunder a large elephant.
 
 Springing upward in wrath, Hanūmān tore apart Triśiras&#x27;s steed (_hayam_) with his claws (_nakhaiḥ_), just as a lion, king of beasts (_mṛgarāḍ iva_), rends a lordly elephant (_nāgendram_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विददार विदारितवान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1985,6 +2230,12 @@ Springing upward in wrath, Hanūmān tore apart Triśiras&#x27;s steed (_hayam_)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Tris'iras raised high his spear 
+Which chilled the trembling foe with fear
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2038,6 +2289,12 @@ Then Triśiras, the son of Rāvaṇa, seized a javelin (_śaktim_) and hurled it
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 39–42)</summary>
+
+And, like a flashing meteor through 
+The air at Hanúmán it flew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2133,6 +2390,11 @@ very much delighted and roared aloud like rumbling clouds.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding that dreadful-looking javelin (_ghorasaṅkāśāṃ śaktim_) shattered by Hanūmān, the jubilant troops of monkeys thundered like storm-clouds (_vinedur jaladā yathā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+घोरसंकाशां भयंकरप्रकाशाम् ॥ ४० ॥
 </details>
 </details>
 
@@ -2256,6 +2518,21 @@ Snatching Triśiras's dropped sword, Hanūmān seizes the reviving rākṣasa by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 43–45)</summary>
+
+The Vánar shunned the threatened stroke, 
+And with strong hands the weapon broke.
+
+The giant drew his glittering blade: 
+Dire was the wound the weapon made
+
+Deep in the Vánar's ample chest, 
+Who, for a moment sore oppressed,
+
+Raised his broad hand, regaining might, 
+And struck the rover of the night.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स तलाभिहतस्तेन स्रस्तहस्तायुधो भुवि ।  
@@ -2297,6 +2574,13 @@ the earth with the weapons slipping from his hand.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Struck by his palm (_talābhihataḥ_), the glorious Triśiras fell senseless (_tyaktacetanaḥ_) to the earth, his weapons slipping from his hands (_srastahastāyudhaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यूढे विशाले ॥ ४१–४२ ॥
+
+व्यक्तचेतनः मूर्च्छित इत्यर्थः ॥ ४३-४६ ॥
 </details>
 </details>
 
@@ -2352,6 +2636,15 @@ sword of Trishira, roared loudly frightening all the demons there.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Snatching away (_ācchidya_) that sword of his as he fell, the mountain-like great monkey let out a roar, terrifying all the rākṣasas (_trāsayan sarvarākṣasān_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पर्वतस्य शृङ्गम् । विजृम्भितं त्रिशिरसः पर्वतशिखरभेदनरूपं जृम्भणमालोक्य ।  
+११८ ॥ तं परिघहस्तं देवान्तकम् ।  
+१३३ ॥ दिवाः क्षिप्तामाकाशात्रिर्गताम् । असङ्गतामनर्गलगतिम् ।  
+१३४ ॥ घोरसंकाशां भयंकरस्वरूपाप् ।  
+त्यक्तचेतनो
 </details>
 </details>
 
@@ -2414,6 +2707,12 @@ Unable to brook that roar (_amṛṣyamāṇas taṃ ghoṣam_), the night-stalk
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Fierce was the blow: with one wild yell 
+Low on the earth the monster fell,
+</details>
+
 <details><summary>मूलम्</summary>
 
 तेन मुष्टिप्रहारेण सञ्चुकोप महाकपिः ।  
@@ -2456,6 +2755,11 @@ the foremost of demons by his head covered by his diadem.
 
 Stung to fury by that blow of the fist (_muṣṭiprahāreṇa_), the enraged great monkey seized that bull among rākṣasas by his diadem (_kirīṭe_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किरीटे किरीटप्रदेशे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2467,6 +2771,12 @@ Stung to fury by that blow of the fist (_muṣṭiprahāreṇa_), the enraged gr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Hanúmán seized his fallen sword 
+Which served no more its senseless lord,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2517,6 +2827,16 @@ of Vishvarupa the son of Tvashta.
 
 In wrath the son of the Wind-god severed with that keen sword (_asinā śitena_) his crowned and ear-ringed heads (_kirīṭajuṣṭāni sakuṇḍalāni_), just as Śakra severed the heads of Tvaṣṭṛ&#x27;s son (_tvaṣṭuḥ sutasyeva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वष्टुः सुतस्य विश्वरूपस्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्वष्टुः सुतः विश्वरूपः। विश्वरूपो वै त्वाष्ट्रः पुरोहितः इत्यादि श्रुतिप्रसिद्धः ॥ ४७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2528,6 +2848,15 @@ In wrath the son of the Wind-god severed with that keen sword (_asinā śitena_)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 48–53)</summary>
+
+And from the monger triple-necked 
+Smote his huge heads with crowns bedecked.
+
+Then Mahápárs'va burned with ire; 
+Fierce flashed his eyes with vengeful fire.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2582,6 +2911,16 @@ track of the sun.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Huge-eyed (_āyatākṣāṇi_), resembling mountain crags (_agasaṃnibhāni_), with eyes blazing like fire (_pradīptavaiśvānaralocanāni_), those heads of Indra&#x27;s foe fell to the earth like luminaries loosed from the path of the sun (_jyotīṃṣi muktāni yathārkamārgāt_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आयताक्षाण्यायतेन्द्रियाणि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मुक्तानि अनुभूतपुण्यफलानि । अर्कमार्गात् आकाशात् ॥ ४८-४९ ॥
 </details>
 </details>
 
@@ -2686,6 +3025,16 @@ enraged with indignation.
 
 **51:** —that bull among rākṣasas, the fiercely wrathful Matta (_paramāmarṣī mattaḥ_), blazed with fury and seized a blazing mace forged wholly of iron (_gadāṃ sarvāyasīm_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+युद्धोन्मत्तं महोदरम् । तथैव च हतमिति शेषः । एतद्वधो हनूमता कृत इत्यनुवादबलाद्द्रष्टव्यम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हतं त्रिशिरसमित्यादि चतुश्लोक्येकान्वया । मत्तः महापार्श्वः । मत्त इति महापार्श्वस्य नामान्तरं । मांसशोणितफेनिलामिति युद्धकालिकरूपं । शत्रुशोणितरञ्जितामिति पूर्वकालिकरूपं । महापद्मः पुण्डरीकाह्वयदिग्गजः ॥ ५०-५४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2771,6 +3120,13 @@ Sarvabhauma.
 
 —its tip blazing with fiery energy (_tejasā sampradīptāgrām_), decked with crimson garlands (_raktamālyavibhūṣitām_), striking terror into Airāvata, Mahāpadma, and Sārvabhauma—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मत्तःतदाख्यो महापार्श्वः ।
+
+ऐरावतादयो दिग्गजाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2780,6 +3136,12 @@ Sarvabhauma.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A moment on the dead he gazed, 
+Then his black mace aloft was raised,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2841,6 +3203,12 @@ The monkey chief Ṛṣabha confronts Mahāpārśva, endures a chest-splitting b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 55–58)</summary>
+
+And down the mass of iron came 
+That struck and shook the Vánar's frame.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथर्षभः समुत्पत्य वानरो रावणानुजम् ।  
@@ -2882,6 +3250,11 @@ Mattanika (Mahaparshva), the younger brother of Ravana.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the mighty monkey Ṛṣabha sprang up, approached Rāvaṇa&#x27;s younger brother Mattānīka [Mahāpārśva], and stood confronting him (_tasthau tasyāgrataḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मत्तानीकं मत्तानीक इति च महापार्श्वस्य नामान्तरम् ॥ ५५-५६ ॥
 </details>
 </details>
 
@@ -2988,6 +3361,11 @@ broken. He then trembled and exuded blood profusely.
 
 Struck by him with that mace, that bull among monkeys, with his chest cloven (_bhinnavakṣāḥ_) and his frame violently shaken (_samādhūtaḥ_), shed a torrent of blood.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+समाधूतः कम्पितः ॥ ५७–६३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3052,6 +3430,12 @@ Recovering consciousness after a long while (_saṃprāpya cirāt saṃjñām_),
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 59–60)</summary>
+
+Hanúmán's chest was wellnigh crushed, 
+And from his mouth red torrents gushed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3181,6 +3565,11 @@ His limbs drenched in blood (_kṣatajokṣitāṅgaḥ_), he crashed to the ear
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Yet served one instant to restore
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] मुहूर्तमासीत् स गतासुकल्पः  
@@ -3248,6 +3637,12 @@ For a moment (_muhūrtam_) that foe of the gods lay as though lifeless (_gatāsu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 62–63)</summary>
+
+His spirit: from the foe he tore 
+His awful mace, and smote, and laid
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] स मूर्च्छितो भूमितले पपात  
@@ -3301,6 +3696,11 @@ banged it on Mahapatra in the battle-field.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Swooning (_mūrcchitaḥ_), [Ṛṣabha] fell to the ground for a moment; springing up again with his senses restored (_punaḥ sasaṃjñaḥ_), he whirled that very mace of his—massive as the king of mountains (_adrivarādrikalpām_)—and struck him in battle.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विसंज्ञः ।
 </details>
 </details>
 
@@ -3374,6 +3774,11 @@ Slain by his own mace in Ṛṣabha's hands, Mahāpārśva crashes down like a t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The giant in the dust dismayed.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] अभिदुद्राव वेगेन गदां तस्य महात्मनः ।  
@@ -3421,6 +3826,11 @@ the battle-front.
 
 He [Mahāpārśva] rushed swiftly toward the mace in the hands of that high-souled monkey (_gadāṃ tasya mahātmanaḥ_); seizing that dreadful mace and whirling it again and again (_āvidhya ca punaḥ punaḥ_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+गदामभिदुद्राव गदां ग्रहीतुं दुद्रावेत्यर्थः ॥ ६४-७७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3430,6 +3840,14 @@ He [Mahāpārśva] rushed swiftly toward the mace in the hands of that high-soul
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 65–66)</summary>
+
+Crushed were his jaws and teeth and eyes:
+
+Breathless and still he lay as lies 
+A summit from a mountain rent
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3540,6 +3958,11 @@ away and fallen down on the ground, the army of demons ran away.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+By him who rules the firmament.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्मिन् हते भ्रातरि रावणस्य  
@@ -3599,6 +4022,11 @@ burst its shores.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 When that brother of Rāvaṇa (_bhrātari rāvaṇasya_) was slain, that ocean-like host of night-stalkers (_balam arṇavābham_), casting aside its weapons (_tyaktāyudham_), fled solely to save its life (_kevalajīvitārtham_), resembling a sea that has burst its bounds (_bhinnārṇavasaṃnikāśam_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+केवलजीविवार्थ यशोरहितजीवनार्थं । भिन्नार्णवसन्निकाशमिति क्रियाविशेषणम् ॥ ७८ ॥
 </details>
 </details>
 

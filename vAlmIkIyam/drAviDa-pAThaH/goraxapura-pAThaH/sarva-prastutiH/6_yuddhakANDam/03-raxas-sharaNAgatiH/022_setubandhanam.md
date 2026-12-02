@@ -41,6 +41,15 @@ Enraged by the ocean's silence, Rāghava threatens to dry up the sea down to the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+With angry menace Rama, best 
+Of Raghu's sons, the Sea addressed:
+
+'With fiery flood of arrowy rain 
+Thy channels will I dry and drain.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] अथोवाच रघुश्रेष्ठः सागरं दारुणं वचः ।  
@@ -108,6 +117,11 @@ Then the foremost of the Raghus (_raghuśreṣṭhaḥ_) spoke a dreadful word (
 
 “When your waters are scorched away by my arrows (_śaranirdagdhatoyasya_), when you are completely parched (_pariśuṣkasya_), O ocean, and your creatures are slain by me, a great cloud of dust (_pāṃsuḥ_) shall rise!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निहतानि सत्त्वानि यादांसि यस्य । उत्पद्यते । वर्तमानसामीप्ये लट् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -117,6 +131,15 @@ Then the foremost of the Raghus (_raghuśreṣṭhaḥ_) spoke a dreadful word (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And I and all the Vánnr host 
+Will reach on foot the farther coast.
+
+Thou shalt not from destruction save 
+The creatures of the teeming wave,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -173,6 +196,15 @@ even by foot; O, ocean!"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And lapse of time shall ne'er efface 
+The memory of the dire disgrace'
+
+Thus spoke the warrior, and prepared 
+The mortal shaft which never spared,
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] विचिन्वन्नाभिजानासि पौरुषं नापि विक्रमम् ।  
@@ -215,6 +247,11 @@ through your intelligence .You will indeed get repentance at my hands."
 
 “Though pondering (_vicinvan_), you do not recognize my manliness (_pauruṣam_) nor my valor (_vikramam_); O abode of Dānavas (_dānavālaya_), from me indeed you shall suffer torment!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विचिन्वन्नजलादिवृद्ध्या वृद्धियुक्तः सन् । हे दानवालय, पूर्वोक्तहेतोर्मत्तः संतापं प्राणनाशं निबन्धनं गमिष्यसि । नाम प्रसिद्धौ । इत्युक्तेवेति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -224,6 +261,12 @@ through your intelligence .You will indeed get repentance at my hands."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Known mystic weapon, by the name 
+Of Brahma, red with quenchless flarme
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -263,6 +306,11 @@ the sea."
 
 Charging an arrow resembling the rod of Brahmā (_brahmadaṇḍanibham_) with the missile of Brahmā (_brāhmeṇāstreṇa_), the mighty one fitted it to his supreme bow and drew it taut (_vicakarṣa_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्त्रेण तन्मन्त्रेण संयोज्याभिमन्त्र्य एवमभिमन्त्रितं शरं धनुषि संयोज्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -272,6 +320,18 @@ Charging an arrow resembling the rod of Brahmā (_brahmadaṇḍanibham_) with t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Great terror, as he strained the bow, 
+Struck heaven above and earth below
+
+Through echoing skies the thunder pealed 
+And startled mountains rocked and reeled
+
+The earth was black with sudden night 
+And heaven was blotted from the sight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -296,6 +356,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 When that bow (_śarāsane_) was suddenly drawn by Rāghava, heaven and earth (_rodasī_) seemed to split apart (_sampaphāleva_), and the mountains trembled (_cakampire_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संफपालेव विशशरतुरिव । एकवचनमार्षम् ।
 </details>
 </details>
 
@@ -376,6 +441,11 @@ Darkness (_tamaḥ_) enveloped the world, the quarters of the sky did not shine 
 
 The moon and the sun (_candrabhāskarau_), together with the constellations (_nakṣatraiḥ_), moved obliquely in conjunction (_tiryak saṃgatau_); though illumined by the sun&#x27;s rays, [the sky] was shrouded in darkness.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नक्षत्रैः सह तिर्यक्संगतौ । यथा प्राप्तपूर्वापरमार्गप्रतिरोधाद्दाक्षिणोत्तरमार्गगामिनावभूतामित्यर्थः । भास्करांशुभिरादीप्तमपि तमसा संवृतम् । आकाशमासीदिति शेषः । अनेन विरुद्धयोस्तेजस्तिमिरयोः सामानाधिकरण्यरूप उत्पातः सूचितः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -385,6 +455,12 @@ The moon and the sun (_candrabhāskarau_), together with the constellations (_na
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then ever and anon the glare 
+Of meteors shot through murky air,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -428,6 +504,11 @@ reverberated with an unparalleled sound in the sky.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then the sky blazed forth, lit up by hundreds of meteors (_ulkāśatavidīpitam_), and from the mid-space (_antarikṣāt_) hurtled thunderous whirlwinds (_nirghātāḥ_) of peerless roar.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निर्घाता अशनयः, निर्जग्मुर्निःसृताः ।
 </details>
 </details>
 
@@ -487,6 +568,11 @@ away the clouds, tore up the trees again and again.
 
 Celestial wind-currents (_divyamārutapaṅktayaḥ_) blew with violent force (_vapuḥprakarṣeṇa_), and [the gale], repeatedly sweeping up the rain-clouds (_jaladān udvahan_), shattered the trees (_babhañja vṛkṣān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिव्यमारुतपङ्क्तयः परिवहादिवातस्कन्धा वपुःप्रकर्षेण महावेगेन ववुः । बभञ्ज चेति । मारुतपङ्क्तिरिति शेषः । उद्वहन् । मारुतसमूह इति शेषः । अग्रेऽप्येष एव कर्ता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -498,6 +584,24 @@ Celestial wind-currents (_divyamārutapaṅktayaḥ_) blew with violent force (_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And with a wild terrific sound 
+Red lightnings struck the trembling ground.
+
+In furious gusts the fierce wind blew: 
+Tall trees it shattered and overthrew,
+
+And, smiting with a giant's stroke, 
+Huge masses from the mountain broke.
+
+A cry of terror long and shrill 
+Came from each valley, plain, and hill.
+
+Each ruined dale, each riven peak 
+Re-echoed with a wail or shriek.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -548,6 +652,11 @@ with a great sound and then there were great thunders.
 **11:** Tearing apart (_ārujan_) the mountain crests, it shattered the peaks (_śikharāṇi_); and in the sky, mighty clouds massed together (_saṃhatāḥ_) with a tremendous roar (_samahāsvanāḥ_).
 
 **12:** Those great thundercloud-bolts (_mahāśanayaḥ_) then discharged fires of lightning (_vaidyutān agnīn_), and all visible creatures (_bhūtāni dṛśyāni_) shrieked aloud along with the thunderbolt (_aśaneḥ samam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते पतमाना महाशनयो महावेगत्त्वादिगुणा वैद्युतानग्नीन्मुमुचुः । अशनेः सममशनिघोषतुल्यघोषम् ।
 </details>
 </details>
 
@@ -609,6 +718,13 @@ very much anguished. They did not move due to fear.
 
 Invisible beings (_adṛśyāni bhūtāni_) too uttered a dreadful cry (_bhairavasvanam_); overwhelmed and terrified, they shuddered (_udvijanti_) and lay prostrate (_śiśyire_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संत्रस्तानि भीतानि, उद्विजन्ति कम्पमानानि, शिशियरे शायितान्यभूवन् । नोत्थातुं समर्थानीत्यर्थः ।
+
+तदेव विवृणोति—संप्रविव्यथिर इति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -662,6 +778,15 @@ waters, the ocean crossed beyond the other shore to the extent of a Yojana (eigh
 **14:** They trembled violently (_sampravivyathire_) and could not even stir out of fear (_na ca paspandire bhayāt_); and along with its creatures, waters and waves, Nāgas, and Rākṣasas—
 
 **15:** —the great ocean (_mahodadhiḥ_), suddenly impelled by that momentum, became of terrifying impetus (_bhīmavegaḥ_) and surged a full _yojana_ beyond its shore (_velām_), even apart from the cosmic deluge (_samplavāt_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चीनोपायमेव दीर्घं यथा भवति तथा पश्यतु ।  
+३४ ॥ कष्टमिति ब्रुवद्भिरृष्यादिभिर्महता स्वरेण मामेत्युक्त्वा शब्दः । हाहाशब्दः कृत इत्यर्थः ।  
+३५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्ड एकविंशः सर्गः ।  
+२१ ॥ एवं प्राणिपीडावहे क्षोभे निवारिते शोषणप्रतिज्ञां संपादयितुमुद्युङ्क्ते—अथेति ।  
+१४ ॥ संप्लवः प्रलयस्ततोऽन्यत्रापि । योजनं व्यतिचक्राम ।
 </details>
 </details>
 
@@ -719,6 +844,18 @@ Yet Rāghava, the slayer of foes (_amitraghnaḥ_), did not retreat (_nāticakr�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+While Ragbu's son undaunted gazed 
+The waters of the deep were raised,
+
+And, still uplifted more and more, 
+Leapt in wild flood upon the shore.
+
+Still Ráma looked upon the tide 
+And kept his post unterrified.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततो मध्यात् समुद्रस्य सागरः स्वयमुत्थितः ।  
@@ -770,6 +907,15 @@ Then from the midst of the sea, Sāgara himself rose up (_svayam utthitaḥ_), l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then from the seething flood upreared 
+Majestic Ocean's form appeared,
+
+As rising from his eastern height 
+Springs through the sky the Lord of Light.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -833,6 +979,21 @@ Resplendent in red garments, sea-born gems, and the brother of the Kaustubha jew
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Attendant on their monarch came 
+Sea serpents with their eyes aflame.
+
+Like lazulite mid burning gold 
+His form was wondrous to behold.
+
+Bright with each fairest precious stone 
+A chain about his neck was thrown.
+
+Calm shone his lotus eyes beneath 
+The blossoms of his heavenly wreath,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -901,6 +1062,11 @@ arrows; when you get dried up and the creatures inhabiting you get destroyed by 
 
 Adorned with ornaments of refined gold (_tapanīyavibhūṣaṇaiḥ_) wrought of native gold (_jātarūpamayaiḥ_), and with the finest jewels born from within himself (_ātmajānāṃ ratnānām_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जातरूपं सुवर्णम्, तपनीयं तप्तकाञ्चनमधिकवर्णम्, स्वोदरजातरत्नखचितभूषणोत्तमैर्भूषितः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -911,6 +1077,12 @@ Adorned with ornaments of refined gold (_tapanīyavibhūṣaṇaiḥ_) wrought o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And many a pearl and sea-born gem 
+Flashed in the monarch's diadem.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -934,6 +1106,11 @@ Adorned with ornaments of refined gold (_tapanīyavibhūṣaṇaiḥ_) wrought o
 
 Looking like Mount Himavān decked with diverse mineral ores (_dhātubhir maṇḍitaḥ_), and [bearing] a central _tarala_ gem of pale-white luster set amidst a single-strand pearl necklace (_ekāvalīmadhyagatam_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अतएव विविधधातुभिर्मण्डितः शैल इव । कालिकानिलैर्मेघवातैः संकुलः । ऽमेघजाले च कालिकाऽ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -943,6 +1120,14 @@ Looking like Mount Himavān decked with diverse mineral ores (_dhātubhir maṇ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There Gangá, tributary queen. And Sindhu by his lord, were seen,
+
+And every stream and brook renowned 
+In ancient story girt him round.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -984,6 +1169,21 @@ Pleading the immutable law of the five elements, Sāgara promises to support a b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, as the waters rose and swelled, 
+The king with suppliant hands upheld,
+
+His glorious head to Ráma bent 
+And thus addressed him reverent:
+
+'Air, ether, fire, earth, water, true 
+To nature's will, their course pursue;
+
+And I, as ancient laws ordain, 
+Unfordable must still remain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1032,6 +1232,11 @@ nature, resorting to their eternal path."
 **24:** The mighty lord Sāgara, attended by those fair-formed, manifold river-goddesses, approached Rāghava who held arrow in hand (_śarapāṇinam_), greeted him first by name (_pūrvam āmantrya_), and with joined palms (_prāñjaliḥ_) spoke these words:
 
 **25:** “Earth, wind, ether, water, and fire (_pṛthivī vāyur ākāśam āpo jyotiś ca_), O gentle Rāghava (_saumya_), abide in their own nature (_svabhāve_), following the eternal law (_śāśvataṃ mārgam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समुपक्रम्योपगम्य । पूर्वमामन्त्र्य हे रामेति प्रथमं संबोध्य । शरपाणिनं शरपाणिम् ।
 </details>
 </details>
 
@@ -1087,6 +1292,11 @@ me."
 
 “Therefore, such too is my own nature (_svabhāvaḥ_), that I am unfathomable (_agādhaḥ_) and unfordable (_aplavaḥ_); to become shallow (_gādhaḥ_) would be an unnatural alteration (_vikāraḥ_)—this I declare to you.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतावत्कालमनागमने स्वीयमगाधत्वमेव कारणमिति सूचयितुं सामान्यतो भूतस्थितिमाह - पृथिवीति । पृथ्वीस्वभावः काठिन्याद्वार णम्, वायोः सदा संचारतः संयोजनवियोजने, आकाशस्यावकाशदानम्, अपां स्यन्दनं संश्लेषणं च, ज्योतिषः प्रकाशभस्मीकरणे । शाश्वतं मार्गमनादिं ब्रह्मसृष्टं स्वरूपस्थितिप्रकारमाश्रिताः सन्तः स्वे स्वे भावे तिष्ठन्ति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1096,6 +1306,15 @@ me."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Yet, Raghu's son, my counsel hear: 
+I ne'er for love or hope or fear
+
+Will pile my waters in a heap 
+And leave a pathway through the deep.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1139,6 +1358,11 @@ to solidify my waters inhabited by alligators."
 
 “Neither out of desire (_kāmāt_), nor out of greed (_lobhāt_), nor out of fear (_bhayāt_), O prince (_pārthivātmaja_), could I in any way immobilize (_stambhayeyam_) my waters teeming with crocodiles and _nakra_ alligators.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्तस्मादहमप्यगाधत्वाशक्यतरणत्वरूपाशक्यप्लवत्वादित्वभावः । गाधः । अगाधत्वं मम विकारो भवेत्, एतदेतस्माद्धेतोस्तेऽहं प्रवदामि । उपायमिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1148,6 +1372,15 @@ to solidify my waters inhabited by alligators."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Still shall my care for thee provide 
+An easy passage o'er the tide,
+
+And like a city's paven street 
+Shall be the road beneath thy feet.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1196,6 +1429,11 @@ crocodiles will not be aggressive to them."
 
 “Yet I shall contrive a means (_vidhāsye_) whereby you shall cross, and I too shall endure it (_viṣahiṣye_); the crocodiles shall not attack while the army crosses, and for the crossing of the monkeys, O Rāma, I shall make what serves as dry land (_sthalam_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु मा भूत्ते गाधता स्वस्वरूपस्तम्भनेनास्माकं गतिं देहीत्यत्राह - नेति । कामाद्यन्यतमेनापि समुदितेन वा न जलं स्तम्भये । जलरूपस्य मे स्वरूपपीडाप्रसङ्गात् । तत्र कामोऽभिलाषः, लोभः स्ववस्तुपरित्यागासहिष्णुता, रागोऽनुरागः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1206,6 +1444,15 @@ crocodiles will not be aggressive to them."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He ceased: and Ráma spoke again: 
+'This spell is ne'er invoked in vain.
+
+Where shall the magic shaft, to spend 
+The fury of its might, descend?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1249,6 +1496,11 @@ not go in vain. In which region should it be descended?"
 
 Then Rāma said to him: “Hear me, O abode of Varuṇa (_varuṇālaya_)! This great arrow is unfailing (_amoghaḥ_)—upon what region shall it be let fall (_nipātyatām_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तर्हि कथं कार्यनिर्वाहस्तत्राह - विधास्ये इति । विधास्ये करिष्यामि । उक्तमेवार्थं स्थैर्यायाह--न ग्राहा इति । हरीणां तरणे तरणनिमित्तं तथा स्थलं करिष्यामि, यथा यावत्सेना प्रतरिष्यति तावद्ग्राहा वानरान्न प्रहरिष्यन्ति । वक्ष्यमाणमार्गेण मयि सेतुं कुर्विति युक्तं भवति । एतद्विधानं च भयाद्रागाच्चेति बोध्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1258,6 +1510,12 @@ Then Rāma said to him: “Hear me, O abode of Varuṇa (_varuṇālaya_)! This 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Shoot,' Ocean cried, 'thine arrow forth 
+With all its fury to the north.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1295,6 +1553,11 @@ the following words to Rama:
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing Rāma&#x27;s words and beholding that mighty arrow (_mahāśaram_), the great ocean of mighty splendor (_mahātejāḥ_) spoke these words to Rāghava:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऽइत्युक्ते त्वब्रवीद्रामःऽ इति पाठे एवं कार्यसाधने कथमपि प्रतिज्ञाते सतीत्यर्थः । बाणो ब्रह्मास्त्रसंयुतः ।
 </details>
 </details>
 
@@ -1363,6 +1626,18 @@ the same way as you are well known to this world."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Where sacred Drumakulya lies, 
+Whose glory with thy glory vies,
+
+There dwells a wild Abhíra race, 
+As vile in act as foul of face,
+
+Fierce Dasyus who delight in ill, 
+And drink my tributary rill.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] उत्तरेणावकाशोऽस्ति कश्चित् पुण्यतरो मम ।  
@@ -1399,6 +1674,12 @@ chief, drink my waters there."
 
 “There many wicked robbers (_dasyavaḥ_) of dreadful aspect and deed (_ugradarśanakarmāṇaḥ_), headed by the Ābhīras (_ābhīrapramukhāḥ_), drink my water.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तं प्रसिद्धमुच्यमानविशेषणं तं दक्षिणदेशस्थं नदनदीपतिं दृष्ट्वा राघवो रामो नातिचक्राम न चचाल । अस्त्रं न परावर्तितवानित्यर्थः । अस्त्रं न त्यक्तवानिति वा ।  
+उत्तरेणेत्येनबन्तमव्ययम् । ममोत्तरेणासन्नोत्तरदेशे । अग्रिमदेश इति यावत् । उत्तरशब्दोऽग्रिमवाची । यथा भवांल्लोके ख्यातः पुण्यतमश्च, एवं द्रुमकुल्य इति ख्यातः पुण्यतमः कश्चिदवकाशोऽस्ति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1408,6 +1689,18 @@ chief, drink my waters there."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+My soul no longer may endure 
+Their neighbourhood and touch impure.
+
+At these, O son of Raghu, aim 
+Thine arrow with the quenchless flame.'
+
+Swift from the bow, as Ráma drew 
+His cord, the fiery arrow flew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1501,6 +1794,11 @@ splendid arrow towards that place as directed by the ocean.
 
 Hearing those words of the high-souled Sāgara, Rāma released that blazing arrow toward the region indicated by the ocean (_sāgaradarśanāt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तैः पापकर्मभिः स्पर्शनं ममास्ति तत्पापं न सहेयम्, अतस्तत्रायममोघः शरो मुच्यताम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1559,6 +1857,11 @@ earth.
 
 Thereby that desert wilderness of Marukāntāra (_tan marukāntāram_) is famed across the earth—the very spot where the arrow gleaming like Indra&#x27;s thunderbolt (_vajrāśanisamaprabhaḥ_) was cast down.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सागरदर्शनात् । अनन्तरमिति शेषः । सागरोपदेशादिति वार्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1568,6 +1871,12 @@ Thereby that desert wilderness of Marukāntāra (_tan marukāntāram_) is famed 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Earth groaned to feel the wound, and sent 
+A rush of water through the rent;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1613,6 +1922,11 @@ penultimate subterranean region gushed forth from the mouth of that cleft.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Pierced by the arrow-point (_śalyapīḍitā_), the earth roared aloud there, and from the mouth of that wound (_vraṇamukhāt_) water gushed up from Rasātala (_rasātalāt_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्र शरः पातितस्तत्स्थलं तेन हेतुना मरुकान्तारमिति विश्रुतम् ।
 </details>
 </details>
 
@@ -1668,6 +1982,11 @@ resembled seawater.
 
 That cavity then became a well (_kūpaḥ_) famed by the very name Vraṇa (_vraṇa ity eva viśrutaḥ_), where water welling up ceaselessly is seen just like the sea&#x27;s (_samudrasyeva dṛśyate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्रणमुखाद्ब्रह्मास्त्रकृतद्वारात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1717,6 +2036,11 @@ cavities, as a result of hurling of that arrow by Rama.
 
 A dreadful sound of rending (_avadāraṇaśabdaḥ_) arose, and therefore by the fall of that arrow (_bāṇapātena_) [Rāma] dried up the waters in its hollows (_kukṣiṣu_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उत्थितम् । व्रणकूपादिति शेषः । समुद्रस्य जलमिव । प्रभूतमिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1726,6 +2050,15 @@ A dreadful sound of rending (_avadāraṇaśabdaḥ_) arose, and therefore by th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And famed for ever is the well 
+Of Vrana where the arrow fell.
+
+Then every brook and lake beside 
+Throughout the region Ráma dried.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1748,6 +2081,11 @@ A dreadful sound of rending (_avadāraṇaśabdaḥ_) arose, and therefore by th
 
 And that land became famed across the three worlds as Marukāntāra; then having dried up that hollow (_kukṣim_), the wise Rāma, son of Daśaratha of immortal valor (_amaravikramaḥ_), granted a boon to that desert (_marave_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्मादवदारणशब्दाद्वाणपातेन हेतुना तद्देशस्य कुक्षिषु सरस्तटाकादिषु वर्तमानाः पुरातनीरपो दस्युजीवनसाधनीभूता अशोषयत् । राम इति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1758,6 +2096,12 @@ And that land became famed across the three worlds as Marukāntāra; then having
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+But yet he gave a boon to bless 
+And fertilize the wilderness:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1801,6 +2145,11 @@ that desert of Maru.
 
 **41:** Thus endowed with these many blessings through Rāma&#x27;s bestowal of the boon (_varadānāt_), the desert (_maruḥ_) became an auspicious and hospitable region (_śivaḥ panthāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बाणशोषितजलवत्त्वात्ततः परं मरुत्कान्तारमिति ख्यातम् । मरवे मरुदेशाय ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1810,6 +2159,18 @@ that desert of Maru.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No fell disease should taint the air, 
+And sheep and kine should prosper there:
+
+Earth should produce each pleasant root, 
+The stately trees should bend with fruit;
+
+Oil, milk, and honey should abound, 
+And fragrant herbs should clothe the
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1853,6 +2214,11 @@ an auspicious and suitable move, bestowing these merits.
 
 When that hollow had been scorched dry (_tasmin dagdhe tadā kukṣau_), the Ocean, lord of rivers (_saritāṃ patiḥ_), spoke these words to Rāghava, knower of all scriptures (_sarvaśāstrajñam_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पशव्यः पशुहितः, अल्परोगः क्षीणरोगः, विविधौषधिः, अतएव सुगन्धिः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1870,6 +2236,11 @@ Sāgara commends Viśvakarman's son Nala as the architect of the bridge and vani
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+ground. Then spake the king of brooks and seas
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1913,6 +2284,11 @@ who knew all scientific treatises.
 
 “This glorious monkey named Nala (_nalo nāma_), O gentle one, is the son of Viśvakarman (_tanayo viśvakarmaṇaḥ_); granted a boon by his father, he possesses the loving favor of Viśvakarman.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शिवः पन्थाः शोभनो देशः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1922,6 +2298,22 @@ who knew all scientific treatises.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To Raghu's son in words like these: 
+'Now let a wondrous task be done
+
+By Nala, Vis'vakarmá's son. [^gr6_6_22_p1_n1] [^gr6_6_22_p1_n2] [^gr6_6_22_p1_n3] [^gr6_6_22_p1_n4]
+
+[^gr6_6_22_p1_n1]: The Indus.
+
+[^gr6_6_22_p1_n2]: Cowherds, sprung from a Bráhman and a woman of the medical tribe, the modern Ahírs.
+
+[^gr6_6_22_p1_n3]: Barbarians or outcasts.
+
+[^gr6_6_22_p1_n4]: Vrana means wound or rent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1976,6 +2368,14 @@ Vishvakarma; who was given a boon by his father and is equal to Visvakarma."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Who, born of one of Vánar race, 
+Inherits by his father's grace
+
+A share of his celestial art.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अयं सौम्य नलो नाम तनयो विश्वकर्मणः ।  
@@ -2018,6 +2418,11 @@ He is just the same as his father."
 
 Having spoken thus, the Ocean vanished (_udadhir naṣṭaḥ_); thereupon Nala, foremost of monkeys, rose up (_samutthāya_) and spoke these words to the mighty Rāma:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पित्रा दत्तवरः सर्ववस्तुनिर्माणसामर्थ्ये दत्तवरः । विश्वकर्मणस्तव प्रीतिमांस्त्वद्विषयप्रीतिमान् । तेन त्वन्नामस्मरणं पूर्वं करोत्वित्यर्थः । संसारसागरे गाधतासंपादकस्य त्वन्नाम्नो मद्र्धातासंपादनमीषत्करमिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2027,6 +2432,11 @@ Having spoken thus, the Ocean vanished (_udadhir naṣṭaḥ_); thereupon Nala,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Call Nala to perform his part,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2074,6 +2484,11 @@ distinguished among monkeys stood up and spoke the following words to Rama of gr
 
 “I shall build a bridge across the vast abode of makaras (_vistīrṇe makarālaye_), having recourse to my father&#x27;s skill (_pituḥ sāmarthyam āsādya_); the great ocean has spoken the truth (_tattvam āha_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कथं त्वय्यगाधे करिष्यतीत्यत्राह—तमिति । तं तत्क्रियमाणसेतुं तावद्देशे गाधो भूत्वा धारयिष्यामि, तावन्मात्रसाहाय्ये मया कृते सेतुनिर्माणं तस्येषत्करमित्याह—यथेति । सेत्वादिनिर्माणे यथास्य पिता विश्वकर्मा । तथैतस्मिन्कर्मणि समर्थ इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2083,6 +2498,24 @@ distinguished among monkeys stood up and spoke the following words to Rama of gr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And he, divinely taught and skilled, 
+A bridge athwart the sea shall build.'
+
+He spoke and vanished Nala, best 
+Of Vánar chiefs, the king addressed:
+
+'O'er the deep sea where monsters play 
+A bridge, O Ráma, will I lay;
+
+For, sharer of my father's skill, 
+Mine is the power and mine the will.
+
+'Tis vain to try each gentler art 
+To bribe and soothe the thankless heart;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2127,6 +2560,13 @@ Ocean, taking recourse to the skill and ability of my father."
 
 “Chastisement alone (_daṇḍa eva_) is the best course for a man in the world—such is my conviction; fie upon forbearance (_dhik kṣamām_), conciliation, or gifts toward the ungrateful (_akṛtajñeṣu_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नष्टोऽदर्शनं गतः । अन्तर्हित इत्यर्थः । ततो नलः समुत्थायाब्रवीत् ।
+
+तद्वाक्यमाह—अहमिति । पितुर्वरदानसामर्थ्यमास्थाय सेतुं करिष्यामि नात्र संशयः । महोदधिश्च तत्त्वमेवाह—त्वत्प्रीतिमतो मम सामर्थ्यमस्तीति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2136,6 +2576,15 @@ Ocean, taking recourse to the skill and ability of my father."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In vain on such is mercy spent; 
+It yields to naught but punishment.
+
+Through fear alone will Ocean now 
+A passage o'er his waves allow.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2197,6 +2646,18 @@ Recalling Viśvakarman's boon on Mount Mandara, Nala directs the monkey hosts to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+My mother, ere she bore her son, 
+This boon from Vis'vakarmá won:
+
+'O Mandari, thy child shall be 
+In skill and glory next to me.'
+
+But why unbidden should I fill 
+Thine ear with praises of my skill?
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] दण्ड एव वरो लोके पुरुषस्येति मे मतिः ।  
@@ -2239,6 +2700,13 @@ mother: "O, god like lady! A son equal to me will be born to you."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Upon Mount Mandara (_mandare_), a boon was granted to my mother by Viśvakarman: ‘O lady (_devi_), a son shall be born to you who is equal to me (_mayā tu sadṛśaḥ_)!’
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ किंचिद्वक्तुं नलो लोकस्थितिमाह—दण्ड एवेति । पुरुषस्याकृतज्ञेषु दण्ड एव परोऽर्थसाधक इति मे मतिः, अतएवाकृतज्ञेषु क्षमां धिक् ।
+
+कुत एवं
 </details>
 </details>
 
@@ -2307,6 +2775,12 @@ details earlier."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Command the Vánar hosts to lay 
+Foundations for the bridge to-day.'
+</details>
+
 <details><summary>मूलम्</summary>
 
 मम मातुर्वरो दत्तो मन्दरे विश्वकर्मणा ।  
@@ -2352,6 +2826,14 @@ monkeys build the bridge now itself."
 
 “And I am indeed capable (_samarthaḥ_) of building a bridge across the abode of Varuṇa; therefore let the foremost of monkeys begin binding the bridge this very day (_adyaiva badhnantu setum_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+२९ ॥ तत्रोग्रे दर्शनकर्मणी येषां तादृशा बहवो दस्यवः पापाः सन्ति ।  
+स्वस्य पितृसदृशत्वं सागरोक्तं सत्यमिति बोधयितुं वरागमनेप्रकारमाह—ममेति । उत्तरार्धं वररूपम् ।
+
+औरसः पुत्रः । मातुरालिङ्गनपूर्वं स्वतेजोनिषेकद्वारा निर्मितः पुत्र इत्यर्थः । अतोऽहं विचित्रनिर्माणे विश्वकर्मणा सदृशः । नन्वेतत्सामर्थ्यं प्रागेव त्वं किं नावदस्तत्राह—न चेति । आत्मप्रशंसालज्ज्येति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2362,6 +2844,15 @@ monkeys build the bridge now itself."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He spoke: and swift at Ráma's best 
+Up sprang the Vánars from their rest,
+
+The mandate of the king obeyed 
+And sought the forest's mighty shade.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2416,6 +2907,12 @@ Then, dispatched by Rāma (_visṛṣṭā rāmeṇa_) on every side, the foremo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Unrooted trees to earth they threw, 
+And to the sea the timber drew.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] समर्थश्चाप्यहं सेतुं कर्तुं वै वरुणालये ।  
@@ -2458,6 +2955,11 @@ there and dragged them away towards the sea.
 
 Those bulls among the troops of monkeys (_śākhāmṛgagaṇarṣabhāḥ_), resembling mountains themselves (_nagasaṃkāśāḥ_), shattered the mountain-like trees (_nagān pādapān_) there and dragged them (_pracakarṣuḥ_) to the ocean.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यस्मात्समर्थोऽस्मि तस्मादद्यैव मया सह वानराः सेतुं बध्नन्तु । बन्धनानुज्ञा दीयतामित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2467,6 +2969,15 @@ Those bulls among the troops of monkeys (_śākhāmṛgagaṇarṣabhāḥ_), re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The stately palm was bowed and bent, 
+As'okas from the ground were rent,
+
+And towering Sáls and light bamboos, 
+And trees with flowers of varied hues,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2491,6 +3002,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With _sāla_ and _aśvakarṇa_ trees, _dhava_ trees and bamboos (_vaṃśaiḥ_), _kuṭaja_, _arjuna_, palmyra (_tālaiḥ_), _tilaka_, and _tiniśa_ trees as well, those monkeys—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विसृष्टा दत्तानुज्ञाः । उत्पेततुरुत्पेतुः ।
 </details>
 </details>
 
@@ -2554,6 +3070,11 @@ also mango and Asoka.
 
 —filled up the ocean (_sāgaraṃ samapūrayan_) with _bilvaka_ and _saptaparṇa_ trees, blossoming _karṇikāras_ (_karṇikāraiś ca puṣpitaiḥ_), mango trees (_cūtaiḥ_), and _aśoka_ trees.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नगसंकाशास्ते नगान्पादपान्बभञ्जुः । सागरं सागरसमीपं प्रचकर्षुराकृष्टवन्तः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2565,6 +3086,12 @@ also mango and Asoka.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With loveliest creepers wreathed and crowned, 
+Shook, reeled, and fell upon the ground.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2626,6 +3153,11 @@ and Vibhitaka, Karira, Bakula and neem trees.
 
 **57:** From every direction (_itas tataḥ_) they gathered palmyras, pomegranate thickets (_dāḍimagulmān_), coconut and _vibhītaka_ trees, _karīras_, _bakulas_, and _nimba_ trees.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सालाश्वकर्णयोरवान्तरजातिकृतो भेदः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2635,6 +3167,12 @@ and Vibhitaka, Karira, Bakula and neem trees.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With mighty engines piles of stone 
+And seated hills were overthrown:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2672,6 +3210,11 @@ mountains and transported them by mechanical contrivances.
 
 Of huge bodies and mighty strength, they tore up boulders the size of elephants (_hastimātrān pāṣāṇān_) as well as mountains, and hauled them by means of mechanical contrivances (_yantraiḥ parivahanti ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इन्द्रकेतूनफलपुष्पादिना शोभाबत्त्वादिन्रध्वजसदृशानून्मूल्योद्यम्योद्धृत्योर्जह्रुः । तरूनित्यस्योत्तरेण संबन्धः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2681,6 +3224,15 @@ Of huge bodies and mighty strength, they tore up boulders the size of elephants 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Unprisoned waters sprang on high, 
+In rain descending from the sky:
+
+And ocean with a roar and swell 
+Heaved wildly when the mountains fell.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2773,6 +3325,11 @@ hundred Yojanas long (in order to keep the rocks in a straight line.)
 
 Plunging in on every side, they churned up the ocean (_samudraṃ kṣobhayām āsuḥ_), while others held out measuring cords (_sūtrāṇy anye pragṛhṇanti_) stretched across a hundred _yojanas_ (_āyataṃ śatayojanam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यन्त्रैः सुखाहरणसाधनैः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -2790,6 +3347,12 @@ Guided by Nala's measuring rods, hundreds of monkeys bind crags, timber, and blo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then the great bridge of wondrous strength 
+Was built, a hundred leagues in length.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2836,6 +3399,11 @@ bridge was built at that time with the cooperation of other monkeys, of terrible
 
 Nala constructed that great bridge (_mahāsetum_) in the midst of the lord of rivers and streams (_madhye nadanadīpateḥ_); and at that time that bridge was built by monkeys of formidable deeds (_ghorakarmabhiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अवासर्पत् । अधः पपातेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2867,6 +3435,11 @@ Nala constructed that great bridge (_mahāsetum_) in the midst of the lord of ri
 
 Some held measuring-rods (_daṇḍān anye pragṛhṇanti_) while others gathered materials (_vicinvanti_); and by monkeys in their hundreds there, putting Rāma&#x27;s command at the fore (_rāmasyājñāpuraḥsaraiḥ_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सूत्राणीति । आकर्षणार्थमिति शेषः । सेतोरवक्रत्वायति वा शेषः । शतयोजनमायतं दीर्घं महासेतुं नलश्चक्रे इत्युत्तरेणान्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2876,6 +3449,12 @@ Some held measuring-rods (_daṇḍān anye pragṛhṇanti_) while others gathe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Rocks huge as autumn clouds bound fast 
+With cordage from the shore were cast,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2928,6 +3507,15 @@ by the command of Rama, fastened some parts of the bridge.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And fragments of each riven hill, 
+And trees whose flowers adorned them still.
+
+Wild was the tumult, loud the din 
+As ponderous rocks went thundering in.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3001,6 +3589,11 @@ mountains were caused to fall there.
 
 **65:** Of rocks being hurled in (_śilānāṃ kṣipyamāṇānām_) and of crags being cast down (_śailānāṃ pātyatām_) there, a tumultuous roar (_tumulaḥ śabdaḥ_) arose at that time within the great ocean.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विचिन्वन्त्याहरणीयवृक्षादिकम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3010,6 +3603,12 @@ mountains were caused to fall there.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ere set of sun, so toiled each crew, 
+Ten leagues and four the structure grew;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3073,6 +3672,12 @@ Building twenty, twenty-one, twenty-two, and twenty-three yojanas over the next 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The labours of the second day 
+Gave twenty more of ready way,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3234,6 +3839,12 @@ And on the fourth day (_caturthena tathā cāhnā_), two-and-twenty _yojanas_ (_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And on the fifth, when sank the sun, 
+The whole stupendous work was done.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3660,6 +4271,12 @@ As the bridge gleams like a hair-parting across the sea and Vibhīṣaṇa stand
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+O'er the broad way the Vánars sped, 
+Nor swayed it with their countless tread.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तानि कोटिसहस्राणि वानराणां महौजसाम् ॥ ७८ ॥  
@@ -3712,6 +4329,12 @@ held together firmly, looked beautiful like a separating straight line in the oc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Exultant on the ocean strand 
+Vibhíshan stood, and, mace in hand,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3801,6 +4424,24 @@ ministers, for the purpose of invading the enemies.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Longed eager for the onward way, 
+And chafed impatient at delay.
+
+Then thus to Ráma trained and tried 
+In battle King Sugríva cried:
+
+'Come, Hauumán's broad back ascend; 
+Let Angad help to Lakshman lend.
+
+These high above the sea shall bear 
+Their burthen through the ways of air.'
+
+So, with Sugríva, borne o'erhead 
+Ikshváku's sons the legions led.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] सुग्रीवस्तु ततः प्राह रामं सत्यपराक्रमम् ॥ ८१ ॥  
@@ -3868,6 +4509,12 @@ with Sugriva, went in front of that army.
 
 **82:** —went forth bow in hand (_dhanvī_), righteous-souled, accompanied by Sugrīva (_sugrīveṇa samanvitaḥ_); some monkeys marched along the middle of the bridge, while others went along the sides (_pārśvato &#x27;nye_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्राह—अयं हीति । यतोऽयं सागरो रामपूर्वैर्रः सगरपुत्रैर्वर्धितोऽप्यकृतज्ञतया दण्डभयादेव संजातया दिदृक्षया तज्जन्यदर्शनेन राघवाय सेतुं कर्तुं गाधं ददौ । यद्यपि सगरसंबन्धादेव हनूमते मैनाकद्वारा कृतोपचारः सागरः, तथापि रामे एतावद्विलम्बकरणं रामेण क्रोधादस्त्रसंधानं कारयित्वा स्वारिपुनाशनायेति बोध्यम् ।  
+पञ्च-
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -3885,6 +4532,12 @@ Drowning out the ocean's roar, the monkey host crosses Nala's bridge to the sout
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Behind, the Vánar hosts pursued 
+Their march in endless multitude.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3943,6 +4596,15 @@ Some plunged into the water (_salilaṃ prapatanty anye_), others took to the ro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Some skimmed the surface of the wave, 
+To some the air a passage gave.
+
+Amid their ceaseless roar the sound 
+Of Ocean's fearful voice was drowned,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4069,6 +4731,23 @@ separately.
 
 Beholding that wondrous and arduous feat of Rāghava (_rāghavakarma duṣkaram_), the gods together with the Siddhas, Cāraṇas, and great sages swiftly approached Rāma and consecrated him (_tam abhyaṣiñcan_) individually with most auspicious waters (_suśubhair jalaiḥ pṛthak_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिनैः शतयोजनं बबन्ध सुवेलम् । सामीप्ये सुशब्दस्याव्ययीभावः । वेलासामीप्यम् । परपारसमीपमधिकृत्येत्यर्थः ।  
+६९ ॥ स्वातीपथश्छायापथः ।  
+७२ ॥ गर्जन्तः प्लवंगमाश्च ददृशुः । अचिन्त्यमचिन्त्यरचनम् । असह्यं भगवत्संबन्धं विना केनाप्यशक्यकरणम् ।  
+७४ ॥ बध्नन्त इति लिङ्गव्यत्यय आर्षः ।  
+७६ ॥ परेषां राक्षसानाम् ।  
+७८ ॥ वैहायसावाकाशगतिमन्तौ ।  
+७९ ॥ सुग्रीवेण समन्वितो रामो धन्व्यग्रतो जगाम । अनेन सुग्रीवस्य व्योममार्गगमनं सिद्धम् ।  
+८१ ॥ तरन्ती हरिवाहिनी महता स्वीयेन घोषेण सागरस्य भीमं घोषमन्तर्दधे तिरोहितवती ।  
+८२ ॥ तीरे परतीरे निविविशे निवेशिता ।  
+८३ ॥ अथ समुद्रे सेतुबन्धनहृष्टैर्देवैस्तदानीमेव रामस्य राज्याभिषेकः कृतो रामेण विभीषणस्येवेत्याह—तदद्भुतमिति । राघवकर्म राघवाज्ञाजन्यत्वान्नन्नामग्रहणजन्यत्वाच्च । सुशुभैर्जलैराकाशगङ्गादिजलैः ।  
+८४ ॥ अभिषिच्याशीर्वादं च कुर्वन्ति—जयस्वेत्यादि । इतीवेत्यतीवेत्यर्थकम् । नरदेवा ब्राह्मणाः ।  
+८५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे द्वाविंशः सर्गः ।  
+२२ ॥ अथ रामस्य घोरनिमित्तदर्शनमाह—निमित्तानीति । वक्ष्यमाणानीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4078,6 +4757,12 @@ Beholding that wondrous and arduous feat of Rāghava (_rāghavakarma duṣkaram_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As o'er the bridge by Nala planned 
+They hastened on to Lanká's strand,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4137,6 +4822,12 @@ eternally for years."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where, by the pleasant brooks, mid trees 
+Loaded with fruit, they took their ease.
+</details>
 
 <details><summary>मूलम्</summary>
 

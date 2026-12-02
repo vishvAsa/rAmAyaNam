@@ -121,6 +121,11 @@ _________________
 
 “For we have all come together as bestowers of boons (_varadās tu ... sarva eva samāgatāḥ_), O mighty-armed one, desiring your victory (_vijayākāṅkṣiṇas tubhyam_); our appearance is never in vain (_amoghaṃ darśanaṃ hi naḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तुभ्यं तव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -189,6 +194,16 @@ _________________
 
 “May this delightful city of Madhu, sweet Mathurā fashioned by the gods (_iyaṃ madhupurī rasyā madhurā deva-nirmitā_), swiftly attain full settlement (_niveśaṃ prāpnuyāc chīghram_)—let this be my supreme boon (_eṣa me ’stu varaḥ paraḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मधुरा मनोहरा । निवेशं ससौरजानपदमहाबलसेनानिवेशभूतमहाराजधानीत्वं प्राप्नुयात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मधुरा मनोहरा । निवेशं राजधानीत्वम् ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -222,6 +237,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Pleased at heart (_prīta-manasaḥ_), the gods said to that Rāghava, “So be it (_bāḍham ity eva_)! Assuredly this lovely city shall become Śūrasenā (_bhaviṣyati purī ramyā śūrasenā_), without doubt.”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शूरसेना शूरा सेना यस्यां सा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शूरा सेना यस्यां सा शूरसेना ॥ ६-७ ॥
 </details>
 </details>
 
@@ -265,6 +290,11 @@ _________________
 
 Having spoken thus, those great-souled deities then ascended to heaven (_divam āruruhus tadā_), and the greatly resplendent Śatrughna brought forward that army (_tāṃ senāṃ samupānayat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तां सेनां गङ्गातीरे स्थापिताम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -299,6 +329,16 @@ _________________
 
 Hearing Śatrughna’s command (_śatrughna-śāsanam_), that army came swiftly (_śīghram āgacchat_), and Śatrughna began the founding of the city (_niveśanaṃ ... samārabhat_) in the month of Śrāvaṇa (_śrāvaṇena_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्रावणेन श्रावणमासावलम्बनेन । निवेशनं स्थापनं सेनायाः । पौरजानपदानां च समारभदारभते स्म ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+श्रावणेन श्रावणमासालम्बनेन । निवेशनं स्थापनं । समारभत् समारभते स्म ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -332,6 +372,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 In the auspicious twelfth year (_varṣe dvādaśame śubhe_), that city resembling heaven (_sā purā divya-saṅkāśā_) was fully settled (_niviṣṭā_), and the realm of the Śūrasenas became free from fear from any quarter (_viṣayaś cākutobhayaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्वादशमे द्वादशे । पुरा पूर्वे प्राथमिके द्वादशे वर्षे निविष्टः । शूरसेनानां विषयो देशः । ऽसा पुरीऽ इति पाठे सा पुरी निविष्टा । विषयो देशश्च निविष्ट इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्वादशमे द्वादश इत्यर्थः । पुरा पूर्वं । प्रथमे द्वादशे वर्षे सा पुरी निविष्टा । शूरसेनानां राज्ञां विषयो देशश्चाकुतोभयो जातः ॥ ९-१० ॥
 </details>
 </details>
 
@@ -403,6 +453,16 @@ _________________
 
 Shaped like a crescent moon (_ardhacandra-pratīkāśā_) and graced by the bank of the Yamunā (_yamunā-tīra-śobhitā_), adorned with stately mansions and crossroads, markets, and avenues (_gṛha-mukhyaiś ca catvarāpaṇa-vīthikaiḥ_), populated by all four social orders (_cāturvarṇya-samāyuktā_) and radiant with diverse commerce (_nānā-vāṇijya-śobhitā_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अर्धचन्द्रप्रतीकाशेति पुरीसंस्थानकथनम् । वीथिकस्यास्त्रौत्वमार्षम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अर्धचन्द्रप्रतीकाशा अर्धचन्द्राकारसंस्थाना ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -436,6 +496,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 And whatever grand white palace had been built of old by Lavaṇa (_yac ca tena purā śubhraṃ lavaṇena kṛtaṃ mahat_), Śatrughna adorned it too, embellishing that city radiant with varied hues (_nānā-varṇopaśobhitām_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तेन लवणेन यद्गृहं पुरा पूर्वं कृतं तदेव शुभ्रं सुधाधवलं कृत्वा नानावर्णैश्चित्रैरुपशोभितं यथा भवति तथा शोभयति स्मेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यत्पुरा तेन लवणेन कृतं तदेव शुभ्रं सुधाधवलं कृत्वा शोभयति स्म ॥ १२-१५ ॥
 </details>
 </details>
 
@@ -508,6 +578,15 @@ _________________
 
 That city resembling heaven (_tāṃ purīṃ divya-saṅkāśām_), embellished with varied wares (_nānā-paṇyopaśobhitām_) and thronged by merchants come from many lands (_nānā-deśāgataiś cāpi vaṇigbhir upaśobhitām_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्य उत्तरकाण्डे सप्ततितमः सर्गः ।  
+३८ ॥ भयं त्यक्त्वा जयोऽवाप्तः । सर्प इव सर्पसदृशो लवणश्च प्रशान्तः ।  
+३९ ॥ इति श्रीरामाभिरामे श्रीरामिये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्ड एकोनसप्ततितमः सर्गः ।  
+६९ ॥ अथ देवप्रसादतो महती प्रतिष्ठा शत्रुघ्नस्य - हते इति ।  
+इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे सप्ततितमः सर्गः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -575,6 +654,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having settled the city of Mathurā (_niveśya madhurāṃ purīm_), this thought arose in him (_tasya buddhiḥ samutpannā_) as the twelfth year arrived (_varṣe dvādaśa āgate_): “Let me behold the feet of Rāma (_rāma-pādau nirīkṣe ’ham_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामपादाविति । द्वादशवर्षातिक्रमे भ्रातृदर्शनस्य दुष्टत्वादिति भावः ॥ १६-१७ ॥
 </details>
 </details>
 

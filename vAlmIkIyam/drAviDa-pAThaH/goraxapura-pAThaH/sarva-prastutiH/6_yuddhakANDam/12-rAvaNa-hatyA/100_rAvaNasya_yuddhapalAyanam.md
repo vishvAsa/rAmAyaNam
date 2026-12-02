@@ -108,6 +108,11 @@ cruel and terrific missile built by Maya the demon, on Rama.
 
 **2:** great wrath entered Rāvaṇa in that great battle; he urged on his charioteer (_sūtaṃ saṃcodayāmāsa_) and spoke this word:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्किमस्त्रं तत्राह-मयेनेति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -282,6 +287,25 @@ eyes in anger, employed a missile presided over by the sun-god.
 
 Making the ten directions resound with the roar of his chariot, that great and supreme chariot-warrior (_atiratho mahān_) set forth swiftly and rushed toward Rāghava.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+३५ ॥ उदीरयन्प्रवर्तयन् ।  
+३६ ॥ अच्छिन्नसायको ऽव्यवच्छिन्नसायकः । निरन्तरप्रवर्तितबाणवर्ष इति यावत् ।  
+३७ ॥ अवध्येऽभेद्ये । जनयन्नजनयन् ।  
+३८ ॥ परमास्त्रेणेष्टास्त्रेण योजिताऐर्बाणैरभिनत् ।  
+३९ ॥ बाणरूपाणि । प्रशंसायां रूपप् । प्रशस्ता बाणाः । आर्षो लिङ्गव्यत्ययः । रावणप्रतिकूलिता रावणेन निवारिता अपि श्वसन्तः पञ्चशीर्षा उरगा एव भूमिं विविशुः ।  
+४० ॥ चकार प्रादुश्चकार ।  
+४२ ॥ ईहामृगो वृकः । पञ्चास्यान्सहिमुखान् ।  
+४४ ॥ यदासुरमस्त्रं प्रादुश्चकार तदा ससर्जेत्यन्वयः ।  
+४५ ॥ तमोस्रस्य प्रत्यस्त्रं पावकमिति तत्सर्जैत्याह-पावकमिति ।  
+४६ ॥ ततोऽखिलज्योतिर्गणमुखबाणोत्पत्तिरित्याह-अग्निदीप्तमुखानिति ।  
+४७ ॥ विद्युज्जिह्वोपमान्विद्युदचिःसदृशान् । ऽकणा जिह्वास्तथार्चिषःऽ इति हलायुधः ।  
+४८ ॥ विलयं जग्मुस्तथापि सहस्रशो वानराज्जघ्नुः ।  
+४९ ॥ संपरिक्षिप्य परिवार्य ।  
+५१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीये आदिकाव्ये युद्धकाण्ड एकोनशततमः सर्गः ।  
+९९ ॥ तस्मिन्प्रतिहते इति । क्रोधाच्चास्त्रमनन्तरम् । चक्रे इति शेषः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -439,6 +463,11 @@ weapons, with a multitude of arrows.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Dust rose up from the earth as those routed [monkeys] fled in panic, for they were unable to endure (_nahi tat sahituṃ śekuḥ_) that [missile] fashioned by Brahmā himself (_brahmaṇā nirmitaṃ svayam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तानि सौरास्त्रनिःसृतचक्राणि । बाणबलादेव केवलं चिच्छेद न प्रत्यस्त्रमपेक्षते स्म ।
 </details>
 </details>
 
@@ -681,6 +710,11 @@ many pieces, the flag-staff of Ravana, which bore the emblem of a man's head.
 
 beholding the monkeys routed in battle and Rāvaṇa charging toward him, Rāghava rejoiced (_hṛṣṭaḥ_) and grasped his bow by the middle (_madhye jagrāha kārmukam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मनुष्यः शीर्षं यस्य तम् । मनुष्यशीर्षयुक्तमित्यर्थ इत्यन्ये ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -784,6 +818,11 @@ an elephant's trunk.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 By Rāvaṇa’s floods of arrows and by that din produced by Rāma’s bow-twang (_rāmavisphāritena ca śabdena_), the rākṣasas fell by the hundreds at that time.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गजकरोपमं धनुश्चिच्छेद ।
 </details>
 </details>
 
@@ -949,6 +988,11 @@ thunderbolt, on Vibhishana.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With his own arrows, Rāvaṇa of immense splendor intercepted (_pratyavārayat_) in mid-air those shafts the very moment they were loosed (_muktamātrān_) by bow-wielding Lakṣmaṇa.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महाशक्तिर्महाबलः ।
 </details>
 </details>
 
@@ -1151,6 +1195,11 @@ with a radiance similar to that of a blazing thunder-bolt.
 
 The moment Rāma beheld those streams of arrows (_śaradhārāḥ_) sped from Rāvaṇa’s bow hurtling swiftly toward him, he quickly seized broadhead shafts (_bhallāñ jagrāha satvaram_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वेगिता कृतवेगा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1202,6 +1251,11 @@ got a danger to his life.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then with sharp broadheads Rāghava severed those floods of arrows—blazing, exceedingly dreadful shafts that resembled venomous serpents (_āśīviṣopamān_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तूर्णमभ्यवपद्यत । शक्तिसंमुखं स्वयमागत्य विभीषणं रक्षितवानित्यर्थः ।
 </details>
 </details>
 
@@ -1314,6 +1368,11 @@ Ravana with his attach frustrated, did not make up his mind to attack Vibhishana
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Unconquered (_aparājitau_), they traversed for a long time wondrous circular maneuvers to left and right (_maṇḍalaṃ savyadakṣiṇam_), repelling one another by the speed of their arrows.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महात्मना लक्ष्मणेन विसृष्टेन शरौघेण कीर्यमाणः, अतएव विमुखीकृतविक्रमः कुण्ठितभ्रातृवधविषयोत्साहः, अतएव भ्रातरं प्रहर्तुं मनश्चक्रे ।
 </details>
 </details>
 
@@ -1457,6 +1516,11 @@ heart, will depart only after taking your life."
 
 By showers of arrows of mighty speed, razor-sharp tips, vulture feathers (_gṛdhrapatraiḥ_), and handsome plumage (_suvājitaiḥ_), the firmament became as though latticed with window-grilles (_gavākṣitam ivākāśam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लोहितलक्षणा शत्रुरुधिरग्रहणस्व-
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1522,6 +1586,11 @@ was with splendour.
 **30:** They turned the sky into a dense darkness of arrows (_śarāndhakāram_), like two great thunderclouds rising up even after the sun has set (_gate &#x27;staṃ tapane cāpi_).
 
 **31:** Between those two, each eager to slay the other (_anyonyavadhakāṅkṣiṇoḥ_), there raged a great battle, unapproachable and inconceivable (_anāsādyam acintyaṃ ca_), like that between Vṛtra and Vāsava [Indra].
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+२१ ॥ संभाविततराममोघेति सर्वविख्याताम् । दुरासदां दुःसहाम् ।
 </details>
 </details>
 
@@ -1621,6 +1690,11 @@ follows: "May it be well with Lakshmana! May you prove useless! May your effort 
 
 By whatever path those two moved, along that very path surged billows of arrows (_śarormayaḥ_), like the waves of two oceans driven by the wind (_ūrmayo vāyunā viddhāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आपतन्तीं तां शक्तिं शक्त्यधिष्ठातृदेवतामुद्दिश्यानुव्याहरत् । तदेवाह—लक्ष्मणाय स्वस्त्यस्तु । त्वं हतोद्यमा हतप्राणनाशोद्योगा, अतएव मोघा प्राणापहारांशे मोघा भव । तच्छक्तिस्तु पीडामात्रेण चरितार्थास्त्विति भावः । स्पर्शमात्रेण प्राणापहरणसामर्थ्ययुक्तायाः शक्तेरनेन स्ववाक्येन मोघीकरणात्स्वस्य सत्यसंकल्पत्वं सूचितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1673,6 +1747,13 @@ Ravana in the battle, quickly penetrated the bosom of Lakshmana, who stood fearl
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then Rāvaṇa, who makes the worlds cry out (_lokarāvaṇaḥ_), his hand incessantly engaged [with the bow] (_saṃsaktahastaḥ_), loosed a garland of iron arrows (_nārācamālām_) straight onto Rāma’s forehead (_lalāṭe_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सा मुक्ता शक्तिरभीतस्य भगवत्तत्त्वानुसंधानेन निर्भयस्य लक्ष्मणस्योरस्याशु ममज्ज ।
+
+मुक्ता आशु उरसीति च्छेदस्य गूढत्वात्स्पष्टमेवाह कविः— न्यपतदिति ।
 </details>
 </details>
 
@@ -1858,6 +1939,11 @@ very much enraged, like fire at the time of dissolution of the world.
 
 Falling upon the impenetrable (_avadhye_) armor of the rākṣasa lord, which resembled a great thundercloud (_mahāmeghasaṃkāśe_), those arrows caused him no pain at that time.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुहूर्तंमिव ध्यात्वा । किमिदानीं कर्तव्यमिति पर्यालोच्येत्यर्थः । संरब्धतरो युद्धेऽधिकोत्साहवान् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1920,6 +2006,11 @@ determined as he was to destroy Ravana.
 
 Then once again Rāma, skilled in every missile (_sarvāstrakuśalaḥ_), struck that lord of rākṣasas standing in his chariot upon the forehead with a supreme missile (_paramāstreṇa_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ विषादस्यायं न काल इति संचिन्त्य लक्ष्मणं च संनिरीक्ष्य महतोत्कृष्टेन सर्वयत्नेन सहजबलास्त्रबलेन रावणस्य वधे धृतो निश्चितो भूत्वा सुतुमुलं युद्धं चक्रे । अयं च वक्ष्यमाणार्थसंक्षेपः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1967,6 +2058,11 @@ he was in blood and looking like a mountain with a snake (entering its centre).
 
 Piercing through the arrow-forms (_bhittvā bāṇarūpāṇi_) and repelled by Rāvaṇa (_rāvaṇapratikūlitāḥ_), those [shafts] entered the earth hissing like five-hooded serpents (_pañcaśīrṣā ivoragāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तमेव प्रपञ्चयति—स ददर्शति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1997,6 +2093,11 @@ Piercing through the arrow-forms (_bhittvā bāṇarūpāṇi_) and repelled by 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having countered Rāghava’s missile (_nihatya rāghavasyāstram_), Rāvaṇa, inflamed with wrath, brought forth the exceedingly dreadful Āsura missile (_āsuraṃ sumahāghoram astram_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तां शक्तिं लक्ष्मणगात्रादवमर्दितुमुद्धर्तुं यत्नतो न शेकुः । तत्र हेतुर्बलीयसा प्रहितत्वम् ।
 </details>
 </details>
 
@@ -2060,6 +2161,11 @@ being tormented by Ravana the foremost of demons with a stream of his arrows.
 
 [He loosed arrows] with the faces of lions and tigers (_siṃhavyāghramukhān_), and with the faces of herons and ruddy geese (_kaṅkakokamukhān_), with the faces of vultures and hawks (_gṛdhraśyenamukhān_), and with the muzzles of jackals (_śṛgālavadanān_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हेत्वन्तरमप्याह—अर्दिता इति । रक्षसां प्रवेकेण श्रेष्ठेन । किं च सा शक्तिः सौमित्रेर्देहं निर्भिद्य धरणीतलं भुवं प्रविष्टा स्पृष्टवती ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2115,6 +2221,11 @@ course of the battle.
 
 he loosed sharp, terrifying arrows with the faces of wolves (_īhāmṛgamukhān_) and gaping jaws (_vyāditāsyān_), five-headed [serpents] (_pañcāsyān_) and darting-tongued snakes (_lelihānāṃś ca_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तां शक्तिं कराभ्यां परामृश्य धृत्वा बलवान्बलवत्तरो रामो लक्ष्मणदेहाद्विचकर्ष । विकृष्य बभञ्ज च । इयं शक्तिः सर्वदा शत्रुं निर्भिद्य रावणसमीपमेव प्राप्नोति, इदानीं रामेण मोघा भवेत्युक्त्या सत्यसंकल्पेन नाशितनिष्क्रमणशक्तिस्तत्रैव लग्ना । सा च भगवता विकृष्य भग्ना ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2160,6 +2271,11 @@ sunk by the mighty Ravana on all his limbs.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 and other arrows with the faces of asses (_kharamukhān_), bearing the snouts of boars (_varāhamukhasaṃśritān_), with the heads of dogs and cocks (_śvānakukkuṭavaktrān_), and with the jaws of makaras and venomous serpents (_makarāśīviṣānanān_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतदन्तरे रन्ध्रविद्राक्षसः प्रजहारेत्याह—तस्येति । शक्तिं निष्कर्षतस्तस्य रामस्य गात्रेष्वित्यन्वयः ।
 </details>
 </details>
 
@@ -2212,6 +2328,11 @@ Sugreeva, the king of monkeys, as follows:
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hissing like an enraged serpent (_kruddhaḥ sarpa iva śvasan_), [Rāvaṇa] of immense splendor loosed by his sorceries (_māyābhiḥ_) these and other sharp arrows against Rāma.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समाश्लिष्येति । समाश्लेषोऽयं सकलपीडानिवृत्तिफलकः स्वतादात्म्यावभासनरूपः ।
 </details>
 </details>
 
@@ -2306,6 +2427,11 @@ of a hot season."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 There he loosed arrows with tips blazing like fire (_agnidīptamukhān_), and with faces like the sun (_sūryamukhān_), with tips like the full moon and the crescent moon (_candrārdhacandravaktrān_), with faces like comets (_dhūmaketumukhān_), colored like the planets and constellations (_grahanakṣatravarṇān_), and bearing the heads of great meteors (_maholkāmukhasaṃsthitān_);
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पापात्मायं वध्यतां मत्तोऽद्य वधं प्राप्नोतु । यतो घर्मान्ते चातकस्य मेघदर्शनमिव वधार्थमस्य दर्शनं मम चिरं काङ्क्षितम् । ऽस्तोककस्यऽ इति पाठेऽपि चातकस्येत्येवार्थः । ऽस्तोकक-
 </details>
 </details>
 
@@ -2499,6 +2625,11 @@ now."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, having forcibly destroyed that missile sped from Rāvaṇa’s arm (_rāvaṇabāhuniḥsṛtam_), great-souled Rāghava, son of Daśaratha, was filled with joy (_mudānvitaḥ_), and the delighted monkey lords roared aloud (_vinedur uccair muditāḥ kapīśvarāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भावा ।
 </details>
 </details>
 

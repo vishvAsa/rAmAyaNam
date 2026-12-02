@@ -87,6 +87,19 @@ tears rolling in eyes and also voice trembling with tears said this to Rama. [4-
 
 Thus addressed by the afflicted (_ārtena_) Rāma, the Vānara Sugrīva, with joined palms (_prāñjaliḥ_) and voice choked with tears (_bāṣpagadgadaḥ_), spoke these tearful words:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमाभरणदर्शनव्याजेन चेतनस्य यादृच्छिकप्रासङ्गिकसुकृतदर्शनेन तल्लाभत्वरा  
+भगवत उच्यते सप्तमे एवमुक्त इत्यादि । बाष्पगद्गदः रामबाष्पदर्शनेन स्वयमपि  
+बाष्पगद्गदः । "एकं दुःखं सुखं च नौ" इत्यस्य प्रथमोदाहरणमिदम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामवचनश्रवणानन्तरकालिकं सुग्रीववृत्तान्तमाह-- एवमिति । आर्तेन रामेण  
+एवमुक्तः अत एव बाष्पगद्गदः सुग्रीवः प्राञ्जलिः सन् सबाष्पं राममब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -140,6 +153,79 @@ demon from a sinister dynasty, in any wise... [4-7-2]
 
 “I do not know at all (_sarvathā_) the abode (_nilayam_) of that sinful Rākṣasa, nor his capability (_sāmarthyam_), nor his valor (_vikramam_), nor the lineage of that base-born wretch (_dauṣkuleyasya vā kulam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तस्य पापरक्षसः पापं कृतवतो रक्षसो निलयं निलयस्थानं गुप्तवासस्थानं सर्वथा न जाने । नहीदृशं पापं कर्म कृत्वा राजधान्यां वस्तुमर्हतीति भावः । सामर्थ्यं शौर्यादि । विक्रमं विशेषेण क्रामति पादविक्षेपं करोति यत्र तद्रासनगरम् । दौष्कुलेयस्येत्यनेनेन रक्षःकुलजत्वं ध्वनितम् । तज्जाने एवेति शेषः । वाशब्दो त्वर्थे । अतएव लङ्काद्वीपं निर्दिश्य । ऽस हि देशस्तु वध्यस्य रावणस्य दुरात्मनः । राक्षसाधिपतेर्वासः सहस्राक्षसमद्युतेः ॥ ऽ इति हनूमदादिप्रेषणकालिकसुग्रीववचसा न विरोधः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दौष्कुलेयस्य दुष्कुले भवो दौष्कुलेयः । "दुष्कुलाङ्ढक" इति ढक् । तस्य  
+पापरक्षसः परदारापहरणरूपपापकृतो राक्षसस्य निलयं वासस्थानं सामर्थ्यं  
+शक्तिं विक्रमं वा सर्वथा न जाने किञ्चिदपि न जानामीत्यर्थः । नन्विदं  
+वक्ष्यमाणेन विरुद्ध्यते । वक्ष्यति वानरप्रेषणावसरे "द्वीपस्तस्यापरे पारे  
+शतयोजनमायतः । अगम्यो मानुषैर्देवैस्तं मार्गध्वं समन्ततः ॥ स हि देशस्तु  
+वध्यस्य रावणस्य दुरात्मनः । राक्षसाधिपतेर्वासः सहस्राक्षसमद्युतेः ॥ "  
+इति। तत्र हि रावणस्य निलयसामर्थ्यपराक्रमाः सुग्रीवेण स्पष्टमवगता इति  
+गम्यते। सत्यम्, तथापि स्वकार्ये प्रथमं प्रवर्तयितुमेवमुक्तवान् सुग्रीवः।  
+अत एव "ब्रूहि सुग्रीव कं देशं ह्रियन्ती लक्षिता त्वया" इत्यस्यापि  
+प्रतिवचनं नोक्तवान्। कथं गमनदेशमपि न जानीयात्? य एवमाह "ह्रियमाणा मया  
+दृष्टा" इति। न चैवमादावेव मित्रद्रोहः कृतः स्यादिति वाच्यम्, दूरदर्शिना  
+सुग्रीवेणैवं मनसि कृतम् यदि मया "रावणवृत्तान्तो मया ज्ञातः" इत्युक्तः  
+स्यात् तदाऽतिव्यसनी रामोऽयं सीतान्वेषणे प्रथमं मां प्रवर्तयेत्,  
+तच्चायुक्तम्, वानराणां वालिवशंवदत्वेनास्मदधीनत्वाभावात्। कथञ्चित्  
+केषाञ्चिद्वशीकरणेऽपि रावणेन कृतसख्यो वाली चास्मन्मनोरथानुरूपां  
+प्रवृत्तिं कथं सहेत। तथा चोभयकार्यभङ्गः इत्यज्ञानमभिनीतवान् सुमतिः  
+सुग्रीवः। न चैवं सति वानरप्रेषणकालिकसुग्रीववचनेन कथमिव रामो नाशङ्कतेति  
+वाच्यम्, तारोक्तलक्ष्मणवचनश्रवणेन रामस्य न शङ्कावकाशः। पूर्वमयं न जानाति  
+पश्चात्तारावचनैर्ज्ञातवानिति रामस्यापि प्रतिपत्तिर्भवेत्। एवं ह्याह  
+लक्ष्मणं प्रति तारा "शतकोटिसहस्त्राणि लङ्कायां किल राक्षसाः। अयुतानि च  
+षट्त्रिंशत्सहस्त्राणि शतानि च ॥ अहत्वा तांश्च दुर्धर्षान् राक्षसान्  
+कामरूपिणः । न शक्यो रावणो हन्तुं येन सा मैथिली हृता ॥ " इत्यादि। किञ्चि  
+कथं वा लोकालोकपर्यन्तं पर्यटतस्तदपरिज्ञानम्? अत एव हि रामबलपरीक्षासमये  
+दुन्दुभ्यादिधर्षणकथनप्रसङ्गे वक्तव्यमपि रावणजयवृत्तान्तं नोक्तवान्।  
+नन्वेवमिदानीं परमार्थतो न विजानाति सुग्रीवः पश्चात्तारया ज्ञातवानिति  
+किन्न विकल्प्यत इति चेन्न तारादर्शनात् प्रभृति कामपरवशेन सुग्रीवेण तारया  
+सह रामकार्यपर्यालोचनाऽप्रसक्तेः। यदि च सुग्रीवः सर्वथा न जानीयात् तदा  
+सीताक्रोशादिना स्फुटमवगतां दिशं वदेदेव। यच्च कैश्चिदुक्तम् निलयं न  
+जानामीत्यस्य इदानीं तदवस्थानदेशं न जानामीत्यर्थ इति। तन्न सर्वात्मना  
+रावणवृत्तान्तमपरिज्ञाय कियदपि तत्स्वरूपज्ञानं भवत्विति तात्पर्येण "क्व  
+वा वसति तद्रक्षः" इति पृष्टवन्तं प्रतिज्ञातांशमात्रमप्यनुक्त्वा इदानीं  
+तदवस्थानभूमिं न जानामीत्युत्तरस्य छलत्वापत्तेः। तद्वासमात्रज्ञाने  
+तद्भञ्जने स स्वयमेवेहागमिष्यतीति हि रामाभिप्रायः। किञ्च इदानीं  
+निलयापरिज्ञानेऽपि सामर्थ्यपराक्रमौ वा वक्तव्यौ स्याताम्। इतरदिशः प्रति  
+वानराणां प्रेषणम्, तान् प्रति "रावणः सह वैदेह्या मार्गितव्यस्ततस्ततः।"  
+इति वचनं च बहुकालविलम्बेन यत्र कुत्रापि सीतां स्थापयेत्तिष्ठेद्वेति  
+सङ्गच्छते। एतेनेदमपि निरस्तम्। सर्वथा सर्वप्रकारेणापि तन्निलयं न  
+जानामीति विशिष्टाभावोऽर्थः। तथा चाग्रे केनचित्प्रकारेण  
+तन्निलयज्ञानाविरोध इति। वानरान् प्रति यावन्मात्रमुच्यते तावदादावपि  
+वक्तव्यत्वात्। यदपि केनचिदुन्नीतम् संवत्सरपर्यन्तं सीतादुःखकरणाभावे  
+रावणकृतशिवपूजाफलं न भवेदिति दैवप्रतिबन्धवशात्तदानीं  
+सुग्रीवस्याज्ञानमिति। तत्तुच्छम् दृष्टे सम्भवत्यदृष्टकल्पनाया  
+अन्याय्यत्वात्। सम्यक्च परदारधर्षणं शिवपूजाफलमिति। तस्माद्यथोक्त एवार्थो  
+ग्राह्यः ॥ ४।७।२,३ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+। ॥ ४।७। १ ॥
+
+न जान इति। सर्वथा न जाने सर्वप्रकारेण न जाने, किञ्चिज्जानामीत्यर्थः। उत्तरत्र सीतान्वेषणार्थं हनुमदादिवानरप्रेषणसमये "स हि देशस्तु वध्यस्य रावणस्य दुरात्मनः। राक्षसाधिपतेर्वासः सहस्राक्षसमद्युतेः।" इति वचनेन रावणावासस्य सुग्रीवावगतत्वप्रतीतेरेवं व्याख्यातम् ॥ ४।७।२,३ ॥
+
+मधुरमिति। प्रमार्जयत्। स्वार्थे णिच्। अडभाव आर्षः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- नेत्यादिभिः । दौष्कुले यस्य दुष्कुले प्रसूतस्य ।  
+तत्कुलस्य दुष्कुलत्वं तु तन्मातुः राक्षसीत्वेन । पापरक्षसस्तस्य रावणस्य  
+निलयं स्थितिं सामर्थ्यं शौर्यं विक्रमं बलं च आकुलं चञ्चलचित्तत्वं  
+तत्कारणं चेत्यर्थः, सर्वथा सर्वप्रकारेण न जाने सामान्यतो जाने इत्यर्थः ।  
+एतेन तस्य नैकत्र स्थितिरिति मायावित्वं च व्यञ्जितम् अत एव "द्वीपस्तस्य  
+शतयोजनमायतः । अगम्यो मानुषैर्द्वीपस्तं मार्गध्वं समन्ततः ।  
+रक्षसाधिपतेर्वासः सहस्राक्षसमद्युतेः" इति वक्ष्यमाणेन न विरुध्यते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -191,6 +277,28 @@ Maithili therefor I strive to make effort, let anguish be discarded... [4-7-3]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Yet I solemnly pledge to you in truth (_satyaṃ tu pratijānāmi_)—cast off your grief, O tamer of foes! I shall make such effort (_tathā yatnam_) that you shall regain Maithilī.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नेष्यामि । दृष्टेयत्र प्रमाणप्रदर्शनमिदम् ।  
+१३ ॥ गहनां दुष्प्रवेशाम् ।  
+१६ ॥ हा प्रिये इतीयत्र संधिरार्षः ।  
+१७ ॥ हृदीति प्रियासंबन्धेन प्रीत्यतिशयात् ।  
+२० ॥ शाद्वलभूम्युत्सर्गे लिङ्गमाह - तथा रूपमिति । अभग्नतया यथा पूर्वरूपमित्यर्थः ।  
+२१ ॥ नाहमिति । ऊर्ध्वदृष्ट्या परस्त्रीत्वेन कदाप्यदर्शनादिति भावः ।  
+२३ ॥ कं देशम् । उद्दिश्येति शेषः । प्राणप्रिया प्राणेभ्योऽपीष्टा । प्राणसंबन्धस्य तदधीनत्वादिति भावः ।  
+२४ ॥ यन्निमित्तं प्रियापहारि तन्निमित्तम् ।  
+२६ ॥ विमथ्य वञ्चयित्वा ।  
+२७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे षष्ठः सर्गः ।  
+६ ॥ एवमिति ।  
+यद्यप्येतावज्जा-
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सत्यमिति । मैथिलीं त्वं यथा प्राप्स्यसि तथा यत्नं करिष्यामि इति सत्यमहं  
+प्रतिजानामि अतः शोकं त्यज
 </details>
 </details>
 
@@ -245,6 +353,23 @@ as to how to you pride yourself thereby, I will make it happen in that way in no
 
 “Having slain Rāvaṇa together with his host (_sagaṇam_) and satisfied my own manly valor (_paritoṣyātmapauruṣam_) [or: having satisfied you by my valor], before long I shall act in such a way (_tathāsmi kartā_) that you shall be pleased.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परितोष्यं भवतः परितोषार्हम् । आत्मनः सपरिवारस्य मम । पौरुषमवलम्ब्येति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सगणं सपरिवारम् । रावणं हत्वा भवन्तं परितोष्य आत्मपौरुषं तथा कर्ता ऽस्मि  
+यथा प्रीतो भविष्यसीति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रावणमिति । आत्मपौरुषं सेनामित्यर्थः, परितोष्य संतोष्य रावणं हत्वा यथा  
+त्वं प्रीतो भविष्यसि तथा नचिरात् शीघ्रम् अहं कर्तास्मि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -296,6 +421,17 @@ unseemly for persons of your sort to have this kind of mental ineptness... [4-7-
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Enough of giving way to despondency (_alaṃ vaiklavyaṃ ālambya_); remember the fortitude innate within yourself (_dhairyam ātmagataṃ smara_)! Such lightness of mind (_buddhilāghavam_) does not befit men like you (_tvadvidhānāṃ na sadṛśam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+न सदृशमयुक्तम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अलमिति । आत्मगतं धैर्यमालम्ब्य वैक्लव्यमलं त्यक्तव्यम् । तत्र हेतुः  
+त्वद्विधानां सदृशं योग्यं बुद्धिलाघवं न इति स्मर जानीहि
 </details>
 </details>
 
@@ -352,6 +488,17 @@ not despair this way, nor I have forsaken my courage... [4-7-6]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “By me too a great calamity born of separation from my wife (_bhāryāvirahajaṃ mahat_) has been experienced; yet I do not grieve thus, nor do I abandon my fortitude (_dhairyaṃ na ca parityaje_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तां प्रियाम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मयेति । भार्याविरहजं व्यसनं दुःखं मया ऽपि प्राप्तं परंतु एवं न शोचामि ।  
+तत्र हेतुः धैर्यं न परित्यजे
 </details>
 </details>
 
@@ -506,6 +653,12 @@ _____________
 
 Having heard the words of that mighty-souled overlord of kings (नृपाणामधिपस्य रामस्य वचो निशम्य), the wise foremost of monkey heroes (हरिवीरमुख्यः विद्वान् सुग्रीवः) inwardly reckoned his mission already accomplished in his heart (हृदयेन मनसा कार्यं कृतं मेने, Śiromaṇi).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । प्राकृतः स्वाभाविको वानरः सन्नप्यहं तं स्वस्त्रियं न शोचामि  
+महात्मत्वादिविशिष्टस्त्वं न शोचसीति किं वक्तव्यम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -557,6 +710,19 @@ of you to discard the courage and propriety of self-controlled people... [4-7-8]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “You ought to restrain with fortitude (_dhairyān nigrahītuṃ tvam arhasi_) the tears that have welled up; you ought not to abandon firmness (_dhṛtim_), the moral boundary of the resolute (_maryādāṃ sattvayuktānām_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सत्त्वयुक्तानां सत्त्वगुणवताम् ।  
+अष्टमः सर्गः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बाष्पेति । सत्त्वयुक्तानां मर्यादां निबद्धां बोधितामित्यर्थः, धृतिं  
+धैर्यमुत्स्रष्टुं त्यक्तुं त्वं नार्हसि अत एव आपतितं बाष्पं धैर्यात्  
+निग्रहीतुमर्हसि
 </details>
 </details>
 
@@ -611,6 +777,23 @@ courageous one does not sink down, but indeed introspects in his own mind... [4-
 
 “Whether in calamity (_vyasane_), or in financial distress (_arthakṛcchre_), or in mortal peril (_bhaye vā jīvitāntage_), a steadfast man (_dhṛtimān_), deliberating with his own intellect (_vimṛśaṃś ca svayā buddhyā_), never despairs (_nāvasīdati_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्यसने इष्टवियोगजे । अर्थकृच्छ्रे धननाशे । भये चौरव्याघ्रादिजे । जीवितान्तगे जीवितनाशप्रापके । विमृशन् । प्रारब्धवेगमिवति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यसन इति । अर्थकृच्छ्रे धननाशे ॥ ४।७।९,१० ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धैर्यमाहात्म्यमाह व्यसन इति । व्यसने प्रियवियोगे वा अर्थकृच्छ्रे धननाशे  
+वा जीवितान्तगे जीवनध्वंसप्रापके भये वा धृतिमान् जनः स्वया बुद्ध्या  
+विमृशन् विचारयन् सन्नावसीदति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -664,6 +847,18 @@ himself, and he drowns down in that melancholy like a overweighing ship in water
 
 “But a foolish man (_bāliśas tu naro_) who constantly gives way to despondency (_vaiklavyaṃ yo &#x27;nuvartate_) sinks helplessly in grief (_sa majjaty avaśaḥ śoke_), like a heavily laden boat in water (_bhārākrānteva naur jale_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यो बालिशः, यश्च नित्यं वैक्लव्यमनुवर्तते, स मज्जति । तुश्चार्थे । भाराक्रान्तातिभारवती ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बालिश इति । यो नरः बालिशः विचाररहितः सन् वैक्लव्यं विकलतां  
+स्वस्थचित्तरहित्वमित्यर्थः, नित्यमनुवर्तते प्राप्नोति स नरः जले  
+भाराक्रान्ता नौरिव शोके मज्जति शोकान्न निवर्तते इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -716,6 +911,18 @@ self-esteem and you should not give any leeway to sadness... [4-7-11]
 
 “Here I join my palms in supplication (_eṣo &#x27;ñjalir mayā baddhaḥ_); out of affectionate friendship (_praṇayāt_) I beseech you: resort to your heroic valor (_pauruṣaṃ śraya_)! You ought not to give any opening (_antaram_) to grief.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्तरमवसरम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एष इति । पौरुषं स्वैकनिष्ठपरमपुरुषत्वं श्रय स्मरेत्यर्थः । अत एव शोकस्य  
+अन्तरमवकाशं दातुं नार्हसि अत एव प्रणयात् प्रणयं प्राप्य एषः अञ्जलिर्मया  
+बद्धः त्वां प्रासादये च
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -767,6 +974,12 @@ brilliance too dwindles, thus saddening is inapt on your part... [4-7-12]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For those who yield to grief (_ye śokam anuvartante_), there is no happiness, and their vital luster wastes away (_tejaś ca kṣīyate teṣām_); therefore you ought not to grieve.”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ये इति । ये जनाः शोकमनुवर्तन्ते प्राप्नुवन्ति तेषां सुखं न विद्यते  
+तेजश्च क्षीयते अतः शोचितुं नार्हसि
 </details>
 </details>
 
@@ -828,6 +1041,12 @@ that sadness and just hold on to courage...[4-7-13]
 
 “For one overwhelmed by grief (_śokenābhiprapannasya_), there is doubt even as to his survival (_jīvite cāpi saṃśayaḥ_); therefore cast off grief, O lord of kings, and resort solely to fortitude (_dhairyam āśraya kevalam_)!
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शोकेनेति । शोकेन अभिप्रपन्नस्य युक्तस्य तव जीविते लोकस्थितावपि संशयः अतः  
+स त्वं शोकं त्यज धैर्यमाश्रय प्राप्नुहि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -879,6 +1098,12 @@ regard my friendship then your saddening is inapt..." [Thus said Sugreeva to Ram
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Out of the bond of friendship (_vayasyabhāvena_) I speak [or: tell me] what is wholesome (_hitam_); I do not presume to instruct you (_nopadiśāmi te_). Honoring my friendship (_vayasyatāṃ pūjayan me_), you ought not to grieve.”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हितमिति । वयस्यभावेन सख्यधर्मेण हितं ब्रूमि ब्रवीमि, उपदिशामि न अतः मे  
+वयस्यतां पूजयन् सत्कुर्वन् त्वं शोचितुं नार्हसि
 </details>
 </details>
 
@@ -935,6 +1160,23 @@ which is covered fully with tears. [4-7-15]
 
 Sweetly consoled (_madhuraṃ sāntvitaḥ_) by that Sugrīva, Rāghava wiped (_pramārjayat_) his tear-moistened face (_mukham aśrupariklinnam_) with the hem of his garment (_vastrāntena_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रमार्जयत्प्रामार्जयत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मधुरमिति । प्रमार्जयत् स्वर्थे णिच् । अनित्यमागमशासनमिति अडभावः ॥  
+४।७।१५,१६ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मधुरमिति । सुग्रीवेण मधुरं सान्त्वितो राघवः अश्रुपरिक्लिन्नं मुखं  
+प्रमार्जयत् प्रामार्जयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -990,6 +1232,17 @@ embracing him Rama said this sentence to him. [4-7-16]
 
 Restored to his natural composure (_prakṛtisthas tu_) through Sugrīva&#x27;s words, the lord Kākutstha warmly embraced Sugrīva (_sampariṣvajya sugrīvam_) and spoke these words:
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रकृतिस्थः स्वाभावस्थः, दुःखरहित इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रकृतिस्थ इति । सुग्रीववचनात् प्रकृतिस्थः त्यक्तशोक इत्यर्थः,  
+काकुत्स्थः सुग्रीवं संपरिष्वज्य इदमब्रवीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1041,6 +1294,17 @@ and a timely one too, is what you have performed with your friendly advise... [4
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Whatever ought to be done by an affectionate (_snigdhena_) and well-wishing friend (_hitena ca vayasyena_)—fitting (_anurūpam_) and proper (_yuktaṃ ca_)—that has been done by you, O Sugrīva!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कर्तव्यं यत् । शोकनाशार्थमिति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह कर्तव्यमिति । स्निग्धेन स्नेहयुक्तेन अत एव हितेन वयस्येन  
+यत् कर्तव्यं तत् अनुरूपं ममोचितं युक्तं युक्तिविशिष्टं त्वया कृतम्
 </details>
 </details>
 
@@ -1102,6 +1366,17 @@ impossible to get this kind of friend, especially at these times... [4-7-18]
 
 “And here I am restored to my natural state (_prakṛtistho &#x27;ham_), conciliated by you (_anunītas tvayā_), O friend; for such a kinsman (_īdṛśo bandhuḥ_) is hard to find (_durlabhaḥ_), especially at this time [of adversity]!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रकृतिस्थः स्वभावस्थः । दुःखीन इत्यर्थः । अस्मिन्काले व्यसनकाले ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एष इति । त्वया ऽहमनुनीतः नीतिमुक्त अत एव प्रकृतिस्थो ऽस्मीति शेषः, ईदृशो  
+भवत्सदृशो बन्धुः अस्मिन्काले शोकग्रस्तसमये विशेषतो दुर्लभः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1152,6 +1427,17 @@ your endeavour... [4-7-19]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Nevertheless, effort must be made by you in the search for Maithilī (_maithilyāḥ parimārgaṇe_), and for that fierce, evil-minded Rākṣasa Rāvaṇa.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रावणस्य । संहारे चेति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+किं त्विति । किं तु इदमुच्यते रावणस्य वशं गताया इति शेषः, मैथिल्याः  
+परिमार्गणे यत्नस्त्वया कार्यः । राक्षसस्येत्यपि परिमार्गणेन्वयि वा
 </details>
 </details>
 
@@ -1205,6 +1491,18 @@ will reap like the crops planted during rainy season in good lands... [4-7-20]
 
 “And whatever is to be performed by me (_mayā ca yad anuṣṭheyam_), let that be spoken by you with full confidence (_visrabdhena_); like [seed sown] in a fertile field during the rains (_varṣāsv iva ca sukṣetre_), everything of yours shall come to fruition (_sarvaṃ sampadyate tava_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मया च यदनुष्ठेयम् । तवेति शेषः । वर्षास्विव । सुक्षेत्र उप्तं बीजमिति शेषः । संपद्यते । सफलं भविष्यतीत्यर्थः । शैघ्र्यप्रत्यायनाय वर्तमानप्रयोगः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मयेति । विस्रब्धेन प्राप्तविश्वासेन मया यदनुष्ठेयं कर्तव्यं तत् उच्यताम्  
+। तत्र हेतुः वर्षासु सुक्षेत्रे सर्वं तदीप्सितनानाविधसस्यमिव तव  
+सर्वमीप्सितं संपद्यते प्राप्स्यति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1256,6 +1554,22 @@ tigerly-monkey, deem them as doubtless facts... [4-7-21]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And this word that has been uttered by me out of heroic pride (_abhimānāt samīritam_)—let that be firmly held by you as the very truth (_tattvam ity upadhāryatām_), O tiger among monkeys (_hariśārdūla_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इदं वाक्यं वालिनं वधिष्यामीति वाक्यमभिमानात्तत इव ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मया चेति। इदं वाक्यं वालिनं वधिष्यामीति वाक्यम्। अभिमानात् त्वयि प्रणयात्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मयेति । यत् अभिमानात् स्वपरमपुरुषत्वाभिनिवेशात् मया समीरितं तत् तत्त्वं  
+यथार्थमेव इत्युपधार्यतां निश्चीयताम्
 </details>
 </details>
 
@@ -1317,6 +1631,23 @@ I am promising you taking oath on that truthfulness alone.. [4-7-22]
 
 “A falsehood (_anṛtam_) has never been spoken by me before (_noktapūrvaṃ me_), nor shall I ever speak one (_na ca vakṣye kadācana_); this I promise you—by Truth itself do I swear (_satyenaiva śapāmy aham_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतदनृतवचनाभावं सत्येन । तत्साक्षितयेत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनृतं नोक्तपूर्वं मे न च वक्ष्ये कदाचन ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्र हेतुमाह अनृतमिति । अनृतम् मृषा मे नोक्तपूर्वं न च कदाचन वक्ष्ये  
+सत्येनैव एतत्प्रतिजानामि अनृतं न वच्मीत्यर्थः, ते शपामि शपथं  
+करोमीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1369,6 +1700,12 @@ gladdened, especially of Rama promise. [4-7-23]
 
 Then Sugrīva rejoiced exceedingly (_prahṛṣṭaḥ_) together with his Vānara ministers upon hearing Rāghava&#x27;s speech, especially his solemn pledge (_pratijñātaṃ viśeṣataḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः तस्य राघवस्य विशेषतः प्रतिज्ञातं वचः श्रुत्वा वानरैः सचिवैः  
+सह सुग्रीवः प्रहृष्टो ऽभवदिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1420,6 +1757,22 @@ mutually befitting manner about their pleasures and pains. [4-7-24]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thus united in intimate confidence (_ekāntasampṛktau_), those two—man and Vānara (_naravānarau_)—then spoke to each other of their corresponding joy and sorrow (_anyonya-sadṛśaṃ sukhaṃ duḥkham abhāṣatām_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संपृक्तौ
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमिति। प्रभाषताम्। अडभावः, परस्मैपदमार्षम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । ततो ऽनन्तरम् एकान्तसंपृक्तौ एकान्ते स्थितौ नरवानरौ रामसुग्रीवौ  
+अन्योन्यसदृशमेवं सुखदुःखमभाषताम्
 </details>
 </details>
 
@@ -1492,6 +1845,35 @@ manoeuvre to surpass his dominant brother Vali is accomplished. [4-7-25]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having heard the speech of that magnanimous (_mahānubhāvasya_) overlord of kings (_nṛpāṇām adhipasya_), that wise chief of monkey heroes (_harivīramukhyaḥ vidvān_) then deemed his own purpose already accomplished in his heart (_kṛtaṃ sa mene... kāryaṃ hṛdayena_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नामि, तथापि तदुपवर्णनं निष्फलम् । तावन्मात्रज्ञानेऽपि तद्द्वासंभवात् । कचिद्रुते स्थितिसंभवात् । एतावत्त्ववगम्यतामित्याह—सत्यं त्विति ।
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये किष्किन्धाकाण्डे सप्तमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने सप्तमः सर्गः ॥ ७ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्वकार्यं वालिवधरूपकार्यम्
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां सप्तमः सर्गः ॥ ७ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+महानुभावस्येति । हरिवीरमुख्यः हरिर्वानरो विद्वान् सुग्रीवः नृपाणामधिपस्य  
+रामस्य वचो निशम्य हृदयेन मनसा कार्यं कृतं मेने
+
+श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ किष्किन्धाकाण्डे सप्तमः  
+सर्गः
 </details>
 </details>
 

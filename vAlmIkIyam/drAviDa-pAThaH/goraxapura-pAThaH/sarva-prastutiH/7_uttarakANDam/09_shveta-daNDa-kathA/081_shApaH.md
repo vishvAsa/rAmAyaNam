@@ -53,6 +53,11 @@ _________________
 
 “Having heard of it a moment later (_sa muhūrtād upaśrutya_), that divine sage of boundless radiance (_devarṣir amitaprabhaḥ_), surrounded by his disciples and afflicted with hunger (_śiṣya-vṛtaḥ kṣudhārtaḥ_), returned to his own hermitage (_svam āśramaṃ ... sannyavartata_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपश्रुत्येति । शिष्यमुखाद्वृत्तान्तमिति शेषः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -86,6 +91,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “He beheld Arajā, wretched and covered all over with dust (_arajāṃ dīnāṃ rajasā samabhiplutām_), like moonlight seized by an eclipse-planet (_jyotsnām iva graha-grastām_), shining no longer at the break of dawn (_pratyūṣe na virājatīm_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रत्यूषे प्रातःकाले । न विराजतीमशोभमानाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रत्यूषे प्रातःकाले ॥ २-३ ॥
 </details>
 </details>
 
@@ -155,6 +170,16 @@ _________________
 
 “‘Behold the calamity of perverse Daṇḍa, who has not conquered himself (_viparītasya daṇḍasyāvijitātmanaḥ_)—a ruin dreadful in aspect (_vipattiṃ ghora-saṅkāśām_), like an angry tongue of fire (_kruddhām agni-śikhām iva_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विपरीतस्य विपरीतानुष्ठानवतः । क्रुद्धान्मत्तो जायमानाम्निंशिखासद्दशीं विपत्तिं विनाशं पश्यध्वम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विपरीतस्य विपरीतानुष्ठानस्य । विपत्तिं विनाशं मत्क्रोधतो जायमानामिति शेषः । अग्निशिखामिव स्थितां क्रुद्धामरजां । क्रुद्धादग्निशिखामिवेति पाठे क्रुद्धान्मत्तो जायमानामग्निशिखासदृशीं विपत्तिं विनाशं पश्यध्वम् ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -188,6 +213,18 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘Destruction has overtaken this wicked-minded, evil-souled king along with his followers (_kṣayo ’sya durmateḥ prāptaḥ sānugasya durātmanaḥ_), who presumes to touch the blazing flame of fire (_pradīptāṃ hutāśasya śikhāṃ vai spraṣṭum icchati_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अस्य क्षयः प्राप्तस्तत्र हेतुः—य इति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्य प्राप्तः क्षय इति योजना ॥ ५ ॥
+
+शिखां वै स्प्रष्टुमिच्छतीत्युक्तान्यापदेशार्थं विशदयति – यस्मादित्यादि । ईदृशमिति । मत्पुत्रीधर्षणरूपमित्यर्थः ॥ ६-७ ॥
 </details>
 </details>
 
@@ -299,6 +336,18 @@ _________________
 
 “‘For a hundred yojanas all around (_samantād yojana-śatam_), Indra the chastiser of Pāka (_pāka-śāsanaḥ_) shall consume the domain of this wicked-minded king (_viṣayaṃ cāsya durmateḥ dhakṣyate_) with a mighty rain of dust (_pāṃsu-varṣeṇa mahatā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सामान्येनोक्तं विशेषेणाह— यस्मादिति । ईदृशं मत्पुत्रीधर्षणरूपम् ।
+
+धक्ष्यते नाशयिष्यति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+धक्ष्यत इति । नाशयिष्यतीत्यर्थः ॥ ८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -333,6 +382,16 @@ _________________
 
 “‘All living beings here, immovable and moving alike (_sarva-satvāni yānīha sthāvarāṇi carāṇi ca_), have utterly met their dissolution on every side (_vilayaṃ sarvato ’gaman_) through that mighty shower of dust!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विलयं गमान्विलयं गमिष्यन्ति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विलयमगमन् गमिष्यन्तीति यावत् ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -361,6 +420,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘As far as Daṇḍa’s realm extends (_daṇḍasya viṣayo yāvat_), so far shall everything that rises high (_sarva-samucchrayam_) become unrecognizable like a sheet of falling dust (_pāṃsu-varṣam ivālakṣyam_) for seven nights (_sapta-rātram_).’
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वमुच्छ्रयं चराचरप्राणिमात्रमुच्छ्रयत् । उद्भवतीयुच्छ्रयः । पांसुवर्षमिवालक्ष्यम् । प्रसिद्धप्रलयकालिकमहापांसुवर्षमिव प्राप्य सप्तरात्रं सप्तरात्रिपर्यन्तमलक्ष्यं भविष्यति । विनष्टपुरपौरजानपदं भविष्यतीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वसमुच्छ्रयं चराचरप्राणिमात्रमित्यर्थः । उच्छ्रयत्यस्मादित्युच्छ्रयं । पांसुवर्षमिवालक्ष्यमिति । पांसुवर्षं प्रसिद्धप्रलयपांसुमहावर्षमिव प्राप्य सप्तरात्रं सप्तरात्रपर्यन्तमलक्ष्यं भविष्यतीति । विनष्टपुरपौरजानपदकं । भविष्यतीत्यर्थः ॥ १० ॥
 </details>
 </details>
 
@@ -396,6 +465,26 @@ _________________
 
 “Having spoken thus, with eyes reddened by rage (_krodha-tāmrākṣaḥ_), he said to the folk dwelling in that hermitage (_tad-āśrama-nivāsinaṃ janam_): ‘Take up your abode beyond the borders of this kingdom (_janapadānteṣu sthīyatām_)!’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तमाश्रमनिवासिनं स्वाश्रमनिवासिनम् । जनपदान्तेषु दण्डजनपदसीमान्तदेशेषु ।
+
+वरणे घोराभिसंहितं महानर्थफलम् ।  
+याचितः पिता मा मां तव दास्यते इत्यन्वयः ।  
+१३ ॥ क्षेप्तुं विलम्बं कर्तुम् ।  
+१४ ॥ त्वां प्राप्य यदि वधादिर्भवेत्तदा भवतु नामेति शेषः ।  
+१५ ॥ विस्फुरन्तीं विलुठन्तीम् ।  
+१७ ॥ अरजापीति आकारान्तं नाम । पितरं प्रतीक्षते स्म ।  
+१८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डेऽशीतितमः सर्गः ।  
+कथाशेषपूरणम्—स इति । उपश्रुत्य । शिष्यमुखादरजावृत्तान्तमित्यर्थः ।  
+सोऽश्रमावसथ इत्यार्षः संधिः । स आश्रमनिवासीत्यर्थः । एतावता कथं तदमृगद्विजमित्यस्योत्तरमुक्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदाश्रमवासिनमिति । स्वाश्रमनिवासिनमित्यर्थः । जनपदान्तेषु दण्डजनपदसीमान्तदेशेष्वित्यर्थः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -429,6 +518,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Hearing the words of Uśanas (_śrutvā tūśanaso vākyam_), that folk resident in the hermitage (_so ’ ’śramāvasatho janaḥ_) departed from that realm (_niṣkrānto viṣayāt tasmāt_) and then made their abode outside it (_sthānaṃ cakre ’tha bāhyataḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सोश्रमावसथ इति छान्दसः सन्धिः । एतावता कथं तदमृगद्विजमित्यस्योत्तरं निवृत्तम् ॥ १२ ॥
 </details>
 </details>
 
@@ -472,6 +566,11 @@ _________________
 
 “Having spoken thus to the company of sages (_munijanam_), he said these words to Arajā: ‘Dwell right here in this hermitage, O foolish one, steadfast in contemplation (_ihaiva vasa durmedhe āśrame susamāhitā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निर्जनं वनं कथं तपसे प्रविष्ट इत्यस्योत्तरमाह-स तथेत्यादि ॥ तव समलत्वात् इहैव वसेति । वासप्रयोजनमाह -सुसमाहितेति । शोभनसमाधिमतीत्यर्थः । समाध्यनुष्ठानस्यापि निमित्तमाह – दुर्मेध इति । यस्माद्धर्षणसहिष्णुर्दुर्बुद्धिरसि, ततः तादृशमलमोचनार्थं समाधिमती सती वसेत्यर्थः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -506,6 +605,11 @@ _________________
 
 “‘Enjoy this lake extending a full yojana, of lovely luster (_idaṃ yojana-paryantaṃ saraḥ surucira-prabham_), free from feverish grief, O Arajā (_araje vijvarā bhuṅkṣva_), and let the appointed time be awaited here (_kālaś cātra pratīkṣyatām_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कथं वस्तुं शक्यं पांसुवर्ष इत्यत्राह – इदं योजनपर्यन्तमित्यादि ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -539,6 +643,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “‘And whatever creatures come to dwell near you during that night (_tvat-samīpe ca ye sattvā vāsam eṣyanti tāṃ niśām_), they shall forever remain unharmed by the shower of dust (_avadhyāḥ pāṃsu-varṣeṇa te bhaviṣyanti nityadā_).’
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सत्त्वाः पक्ष्यादयः । एवं चोशनसोनुग्रहेण सरः प्रदेशस्य सुखावहत्वात्सुखवासत्वाच्चात्र तपसे प्रविष्ट इति भावः ॥ १५-१७ ॥
 </details>
 </details>
 
@@ -653,6 +762,11 @@ Concluding his narrative, Agastya explains how Daṇḍa’s cursed realm betwee
 
 **19:** “From that time onward, O Kākutstha, it is called the Daṇḍaka forest (_daṇḍakāraṇyam ucyate_); and since ascetics took up residence here (_tapasvinaḥ sthitā hy atra_), hence it became Janasthāna (_janasthānam ato ’bhavat_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्यासौ । व्यत्ययात् षष्ठी । सोसावित्यर्थः । सहिते पूर्णधर्मपूर्णसौख्यसहित इत्यर्थः । कृते कृतयुगे ॥ १८-२० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -707,6 +821,11 @@ Concluding his narrative, Agastya explains how Daṇḍa’s cursed realm betwee
 
 “All these great sages around us, holding full water-pitchers (_pūrṇa-kumbhāḥ samantataḥ_), having performed their ablutions, O tiger among men (_kṛtodakā nara-vyāghra_), are reverently worshipping the Sun (_ādityaṃ paryupāsate_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कृतोदकाः कृतस्नानादिकर्माण इत्यर्थः ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -743,6 +862,11 @@ Concluding his narrative, Agastya explains how Daṇḍa’s cursed realm betwee
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Having received the Vedic adoration practiced by those foremost knowers of Brahman assembled together (_sa tair brāhmaṇam abhyastaṃ sahitair brahma-vittamaiḥ_), the sun has gone to rest, O Rāma (_ravir astaṃ gato rāma_); go now and touch the sacred water (_gacchodakam upaspṛśa_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स रविः ब्रह्मवित्तमैः तीर्थसमीपे सहितैः संगतैस्तैर्ऋषिभिरभ्यस्तं ब्राह्मणं ब्रह्ममन्त्रतन्त्रयोगाभ्यासलक्षणपूजां प्राप्येति शेषः ॥ २२ ॥
 </details>
 </details>
 

@@ -83,6 +83,11 @@ king Ravana spoke to Sarana as follows:
 
 Hearing that truthful and fearless speech (_vacaḥ satyam aklībam_) spoken by Sāraṇa, King Rāvaṇa replied to Sāraṇa:
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ रावणाय सारणेन वानरयूथपतीनां वीर्यादिकथनपूर्वकं तत्प्रदर्शनं षड्विंशे-तदिति अक्वीबं अकातरं । प्रत्यभाषत अनिन्ददित्यर्थः ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -92,6 +97,21 @@ Hearing that truthful and fearless speech (_vacaḥ satyam aklībam_) spoken by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Not if the Gods in heaven who dwell, 
+Gandharvas, and the fiends of hell
+
+In banded opposition rise 
+Against me, will I yield my prize.
+
+Still trembling from the ungentle toucb 
+Of Vánar hands ye fear too much,
+
+And bid me, heedless of the shame, 
+Give to her lord the Maithil dame.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -134,6 +154,11 @@ me or even if there is a terror from all the worlds."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Even if the gods, Gandharvas, and Dānavas should attack me (_mām abhiyuñjīran_), I would never give up Sītā (_naiva sītām ahaṃ dadyām_), even out of fear of all the worlds!
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अभियुञ्जीरन् युद्ध्येरन् । सर्वलोकभयात् सर्वलोकेभ्यो भयात् ॥ २ ॥
 </details>
 </details>
 
@@ -190,6 +215,11 @@ are thingking of giving back Seetha now itself as good."
 
 You, however, O gentle one (_saumya_), sorely tormented by the monkeys (_haribhiḥ pīḍito bhṛśam_) and terrified, deem the immediate restoration of Sītā (_pratipradānam adyaiva sītāyāḥ_) to be wise.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्वमित्यादिसार्धश्लोकः ॥ सपत्नः शत्रुः ॥ ३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -200,6 +230,12 @@ You, however, O gentle one (_saumya_), sorely tormented by the monkeys (_haribhi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus spoke the king in stern reproof; 
+Then mounted to his palace roof
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -256,6 +292,31 @@ monkeys.
 
 **5:** then ascended (_āruroha_) his snow-white palace (_prāsādaṃ himapāṇḍuram_), towering to the height of many palmyra trees (_bahutālasamutsedham_), eager to behold (_didṛkṣayā_) [the monkey army].
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रहासः ।  
+१७ ॥ वयमिति । रामेण निर्देशः सुग्रीवादिसहितस्य स्वस्य । सुसमाहिता ज्ञातबलाः । यथोक्तं रावणोक्तमनतिक्रम्य वा चेत् । छन्दतः स्वेच्छया ।  
+१८ ॥ विभीषणो वा । यस्माद्दर्शियिष्य भवतां भयमिति शेषः ।  
+१९ ॥ न्यस्तशस्त्रत्वाद्येकैकमप्यवधे हेतुः, किमुत समुदितमिति भावः ।  
+२० ॥ प्रच्छन्नौ च गूढतया रन्ध्रान्वेषिणावपि शत्रुपक्षस्य रावणशत्रुपक्षस्य सुग्रीवादिरूपस्य सततं विकर्षिणौ भेदादिपरावपौमौ रात्रिंचरौ हे विभीषण, विमुञ्च ।  
+२१ ॥ अथ रामः प्रतिसंदिशति—प्रविश्येति ॥ २२- ।  
+२३ ॥ श्वः काल्ये श्वः प्रातःकाले ।  
+२४ ॥ वज्रवान्वज्रवत्त्वगुणः ।  
+२६ ॥ विभीषणगृहीतावित्यनेन तत्यागास्तव महतेऽनर्थायेति सूचितम् ।  
+२७ ॥ यत्र यस्मादेते वक्ष्यमाणाश्चत्वार एकस्थानगता एकत्र मिलिताः, तस्मात्त एते शक्ता इति योजना ।  
+३० ॥ उत्पाट्य संक्रामयितुम् । निखातशालास्तम्भमिवोपरि कृत्वा पुनः प्रतिष्ठापयितुमित्यर्थः ।  
+३२ ॥ योद्धुमिच्छतां ध्वजिनी दुर्धर्षेत्यन्वयः । यदेवमतः—अलमिति ।  
+३३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे पञ्चविंशः सर्गः ।  
+२५ ॥ तदिति ।
+
+बहुतालसमुत्सेधमनेकतालप्रमाणोन्नतम् । दिदृक्षया वानरबलदर्शने-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्युक्त्वेत्यादिसार्धश्लोकः ॥ ततः तस्मात्पूर्वस्थानात् । बहुतालसमुत्सेधं अनेकतालवृक्षतुल्यौन्नत्यं । यद्वा वितताङ्गुष्ठमध्यमामितस्तालः । तदाह सज्जनः – प्रादेशतालगोकर्णवितस्त्यश्च यथाक्रमम् । भवन्ति वितताङ्गुष्ठप्रदेशिन्यादिभिः सह इति अत्र द्वितीयो रावणशब्दो रावयतीति व्युत्पत्त्या क्रियानिमित्तकः । दिदृक्षया वानरबलदिदृक्षया ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -266,6 +327,15 @@ monkeys.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Aloft o'er many a story raised, 
+And on the lands beneath him gazed.
+
+There by his faithful spies he stood 
+And looked on sea and hill and wood.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -317,6 +387,16 @@ and the forests and beheld the entire land completely filled with monkeys.
 
 Accompanied by those two spies (_tābhyāṃ carābhyāṃ sahitaḥ_), Rāvaṇa, convulsed with rage (_krodhamūrcchitaḥ_), surveyed (_paśyamānaḥ_) that ocean, the mountains, and the forests.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चराभ्यां चाराभ्याम् । पश्यमानः पश्यन् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चराभ्यां चाराभ्यां । क्रोधमूच्छितः क्रोधेन व्याप्तः । पृथिवीदेशं त्रिकूटाधः प्रदेशम् ॥ ५ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -334,6 +414,21 @@ Beholding the expanse of earth below Trikūṭa covered with the boundless monke
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There stretched before him far away 
+The Vánars' numberless array:
+
+Scarce could the meadows' tender green 
+Beneath their trampling feet be seen.
+
+He looked a while with furious eye, 
+Then questioned thus the nearer spy:
+
+'Bend, Sáran, bend thy gaze, and show 
+The leaders of the Vánar foe
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -376,6 +471,16 @@ Ravana asked Sarana as follows:-
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 He beheld the expanse of earth (_pṛthivīdeśam_) completely filled with monkeys (_susampūrṇaṃ plavaṃgamaiḥ_), and viewing that boundless, irresistible, and mighty host (_apāram asahyaṃ ca mahābalam_) of monkeys,
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वानराणां महाबलं च ददर्शेत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अपारं उत्तरावधिरहितम् ॥ ६ ॥
 </details>
 </details>
 
@@ -438,6 +543,18 @@ King Rāvaṇa questioned Sāraṇa: “Among these, which monkeys are the forem
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Tell me their heroes' names, and teach 
+The valour, power and might of each.'
+
+Obedient Sáran eyed the van, 
+The leaders marked, and thus began:
+
+That chief conspicuous at the head 
+Of warriors in the forest bred,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -536,6 +653,18 @@ chiefs of the monkeys i them, to the lord of demons who was enquiring about them
 
 Tell me everything, O Sāraṇa—of what might (_kiṃprabhāvāḥ_) are these monkeys?” [Hearing] the words of the lord of rākṣasas who was questioning him,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वचनमुत्तरमाबभाषे इत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+केषामिति । वचनमिति शेषः । प्रधानाः सेनापतयः ॥ ८ ॥
+
+वचनं निशम्येति शेषः ॥ ९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -557,6 +686,24 @@ Completing his portrait of vanguard commander Nīla, Sāraṇa points out Crown 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Who hither bends his ruthless eye 
+And shouts his fearful battle cry:
+
+Whose voice with pealing thunder shakes 
+All Lanká, with the groves and lakes
+
+And hills that tremble at the sound, 
+Is Nila, for his might renowned:
+
+First of the Vánar lords controlled 
+By King Sugríva lofty-souled.
+
+He who his mighty arm extends, 
+And his fierce eye on Lanká bends,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -624,6 +771,16 @@ battle."
 
 **13:** all of Laṅkā, together with its mountains, woods, and groves (_saśailavanakānanā_), is struck with reverberation (_pratihatā_)—at the forefront of the army of great-souled Sugrīva, lord of all tree-dwellers,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यूथपसंख्याया एव गणनम् । सुग्रीवस्य बलाग्रे च यस्तिष्ठति एष नील इत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+त्रिभिर्नीलं वर्णयति- एष इत्यादि ॥ य एष इत्यन्वयः। तिष्ठते तिष्ठति ॥ १० – १२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -638,6 +795,21 @@ battle."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In stature like a stately tower, 
+In colour like a lotus flower,
+
+Who with his wild earth-shaking cries 
+Thee, Rávan, to the field defies,
+
+Is Angad, by Sugríva's care 
+Anointed his imperial heir:
+
+In wondrous strength, in martial fire 
+Peer of King Bali's self, his sire;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -711,6 +883,22 @@ battle."
 
 **17:** this is Crown Prince Aṅgada by name (_yuvarājo &#x27;ṅgado nāma_), consecrated (_abhiṣecitaḥ_) by Sugrīva the king of monkeys, who now challenges you in battle (_tvām āhvayati saṃyuge_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथाङ्गदवर्णनम्- बाहू इति । प्रगृह्योपगम्य पद्भ्यां महीं गच्छति । नरवदिति शेषः ।
+
+अभिषेचितोऽभिषिक्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथाङ्गदं वर्णयति- बाहू इत्यादिना स्वेनानीकेन दुर्जय इत्यन्तेन ॥ बाहू प्रगृह्य उत्क्षिप्य । अभि उद्दिश्य मुखं यस्यासावभिमुखः । विजृम्भते जृम्भणं करोति ॥ १३ ॥
+
+पद्मकिञ्जल्कसन्निभः पद्मकेसरवत्पीतवर्ण इत्यर्थः । स्फोटयति भूमौ ताडयति । अभिसंरब्धः कुपितः । प्रस्वनन्तीत्यन्वयः ॥ १४ ॥
+
+अभिषेचितः अभिषिक्तः । आह्वयति आह्वयते । स्पर्धाविषयेऽप्यात्मनेपदाभाव आर्षः ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -720,6 +908,12 @@ battle."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For Ráma's sake in arms arrayed 
+Like Varun called to S'akra's aid.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -757,6 +951,16 @@ for Rama's interests, as Varuna is to Indra's."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 He is the worthy son of Vālin (_vālinaḥ sadṛśaḥ putraḥ_), ever dear to Sugrīva, and stands ready to display his valor (_parākrāntaḥ_) for Rāghava&#x27;s sake, as Varuṇa did for Śakra&#x27;s [Indra&#x27;s] sake.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पराक्रान्तः पराक्रमितुमुद्यतः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पराक्रान्तः पराक्रमितुमुद्यतः ॥ १६ ॥
 </details>
 </details>
 
@@ -812,6 +1016,16 @@ monkey and a well-wisher of Rama."
 
 It was entirely through this prince&#x27;s counsel (_etasya sā matiḥ sarvā_) that Janaka&#x27;s daughter was discovered (_dṛṣṭā janakātmajā_) by swift Hanūmān, who seeks Rāghava&#x27;s welfare.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यद्धनूमता जनकात्मजा दृष्टा सा सर्वा मतिरेतस्याङ्गदस्य । मन्त्रमूलेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एतस्येति ॥ हनूमता सीता दृष्टेति यत्सा मतिः एतस्य अङ्गदस्य । एतद्बुद्धिमूलं हनुमतः सीतादर्शन मितिभावः । अङ्गदपुरस्कारेण हनुमतः समागमात् ॥ १७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -858,6 +1072,16 @@ approaching to crush you, with the help of his own army."
 
 Having mustered many troops of monkey lords (_bahūni vānarendrāṇāṃ yūthāni_), this valorous prince advances against you (_abhiyāti tvām_) to crush you with his own army.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+बहूनि यूथानि परिगृह्य स्वेनानीकेन त्वामभियाति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वेनानीकेनेति दुर्जयत्वकारणोक्तिः । अतो न पुनरुक्तिः ॥ १८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -867,6 +1091,15 @@ Having mustered many troops of monkey lords (_bahūni vānarendrāṇāṃ yūth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Behind him, girt by warlike bands, 
+Nala the mighty Vánar stands,
+
+The son of Vis'vakarmá, he 
+Who built the bridge athwart the sea.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -904,6 +1137,16 @@ next to Angada the son of Vali, prepared for the battle."
 
 And right behind the son of Vālin (_anu vālisutasya_), surrounded by a mighty force, stands in battle this heroic Nala, the builder of the causeway (_setuhetur ayaṃ nalaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वालिसुतस्यानु पश्चात् । सेतुहेतुः सेतुकर्ता ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अनु वालीति । एतस्योत्तरार्धं वीरस्तिष्ठति संग्राम इति । वालिसुतस्य अनु पश्चात् । सेतुहेतुः सेतुकर्ता । संग्रामे संग्रामनिमित्तम् ॥ १९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -917,6 +1160,15 @@ And right behind the son of Vālin (_anu vālisutasya_), surrounded by a mighty 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Look farther yet, O King, and mark 
+That chieftain clothed in Sandal bark.
+
+'Tis S'weta, famed among his peers, 
+A sage whom all his race reveres.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -951,6 +1203,18 @@ _________________
 
 **23:** these are irresistible, dreadful, fierce, and of fierce valor (_caṇḍāś caṇḍaparākramāḥ_)—eight hundred thousand and a thousand crores (_aṣṭau śatasahasrāṇi daśakoṭiśatāni ca_)—the heroes dwelling in the sandalwood forests (_vīrāś candanavāsinaḥ_) who follow him.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ श्वेतवर्णनम्-ये त्विति । गात्राणि विष्टभ्य क्ष्वेलां कुर्वन्ति । एनं श्वेतम्, चन्दनवासिनः ।
+
+एषैव एष एव । संधिरार्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नलपरिवारानाह—ये त्वित्यादिना मर्दितुमित्यन्तेन ॥ लोकत्रयमेकान्वयं । विष्टभ्य उन्नम्य । क्ष्वेलयन्ति सिंहनादं कुर्वन्ति । नदन्ति गर्जन्ति । उत्थाय आसनादिति शेषः । विजृम्भन्ते कोपेन गात्रविना कुर्वन्ति । य एवंविधा वानराः ये च चन्दनवासिनः चन्दनवनवासिनः । एते एनं नलमनुगच्छन्तीति संबन्धः । चन्दनवानरा इति पाठे मध्यमपदलोपिसमासः । चन्दनवासिनो वानरा इति । एषैवेति सन्धिरार्षः । आशंसते प्रार्थयते ॥ २० – २२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -970,6 +1234,18 @@ Describing Śveta rushing back from Sugrīva to marshal the ranks, Sāraṇa poi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+See, in Sugríva's ear he speaks, 
+Then, hasting back, his post reseeks,
+
+And turns his practised eye to view 
+The squadrons he has formed anew.
+
+Next Kumud stands who roamed of yore 
+On Gomati's delightful shore,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1023,6 +1299,16 @@ forthwith."
 
 **25:** a wise and heroic monkey renowned in the three worlds (_triṣu lokeṣu viśrutaḥ_); having swiftly approached Sugrīva, the monkey hastens back again (_punar gacchati_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुग्रीवमागम्य पुनर्गच्छतीत्यनेन रावणदर्शनसमये कार्यार्थं सुग्रीवसमीपमागत्य गतवानिति ज्ञायते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ द्वाभ्यां श्वेताख्यं वानरं वर्णयति – श्वेत इत्यादि । अन्वर्थनामेत्याह – रजतेति । चपलः युद्धचपलः । अनीकानि पुनर्गच्छतीत्यन्वयः । विभजन् निबिडां सेनां भित्त्वा गच्छन्नित्यर्थः । अत्र चपल इत्यनेन अद्यैव लङ्कां ध्वंसयामीति निवेदनार्थं गत्वा तेन सान्त्वितः पुनर्गच्छतीत्यवगम्यते ॥ २३ – २४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1033,6 +1319,18 @@ forthwith."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Feared where the waving woods invest 
+His seat on Mount Sanrochan's crest.
+
+Next him a chieftain strong and dread, 
+Comes Chanda at his legions' head;
+
+Exulting in his warrior might 
+He hastens, burning for the fight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1082,6 +1380,20 @@ of monkeys and brining great delight to the troops, he goes back at once."
 
 **27:** the mountain named Saṃrocana (_nāmnā saṃrocano nāma_), covered with diverse trees—and ruled the kingdom there, is this troop-commander named Kumuda (_kumudo nāma yūthapaḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यः पुरेत्यादिना कुमुदवर्णनम्-रम्यं रम्याख्यम् ।
+
+अस्यैव संरोचन इति नामान्तरम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चतुर्भिः कुमुदं वर्णयति – यः पुरेत्यादि । पुरेत्यनेनाद्य सुग्रीवसमीप एव वसतीति गम्यते । पर्येति परितः संचरति । नाम्ना संकोचनो नाम यः प्रसिद्धः तं पर्वतमित्यन्वयः ॥ २५ ॥
+
+तत्र गोमतीतीरे । परिकर्षति आनयति ॥ २६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1121,6 +1433,11 @@ of monkeys and brining great delight to the troops, he goes back at once."
 
 **29:** coppery, yellow, pale, and white (_tāmrāḥ pītāḥ sitāḥ śvetāḥ_), disheveled and dreadful to behold (_ghoradarśanāḥ_); undaunted, the fierce monkey [or: the monkey Caṇḍa] longs for battle (_saṃgrāmam abhikāṅkṣati_), and he too aspires to crush Laṅkā with his own army.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+घोरकर्मणो यस्य लाङ्गूलमाश्रिताः वालाः रोमाणि । दैर्ध्यस्यावधिमाह – बहुव्यामा इति । व्यामो बाह्वोः सकरयोस्ततयोस्तिर्यगन्तरं इत्यमरः ॥ २७ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1143,6 +1460,12 @@ Completing his portrait of Rambha of the Vindhya and Sahya ranges, Sāraṇa poi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And boasts that his unaided powers 
+Shall cast to earth thy walls and towers.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1213,6 +1536,26 @@ that he with destroy Lanka his forces."
 
 **32:** dreadful, fierce, and of fierce valor (_caṇḍāś caṇḍaparākramāḥ_), surround him and follow him as he marches (_yaṃ yāntam anugacchanti_) to crush Laṅkā with their might.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चण्डवर्णनम्-योऽसाविति ॥ २७
+
+च्छया ।  
+८ ॥ केषां शृणोति । वच इति शेषः । यूथपयूथपा महाप प्रधानाः ।  
+११ ॥ सहस्रेण शतेन । लक्षेणेत्यर्थः ।
+
+रम्भवर्णनम्-यस्त्विति । निभृत एकाग्रः ।
+
+यं यान्तमनुगच्छन्तीत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अदीन इत्यत्र य इत्युपस्कार्यम् ॥ २८ ॥
+
+अथ सार्धैस्त्रिभी रम्भं वर्णयति — यस्त्वेष इत्यादि ॥ २९ – ३१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1224,6 +1567,21 @@ that he with destroy Lanka his forces."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Mark, mark that chief of lion gait, 
+Who views thee with a glance of hate
+
+As though his very eyes would burn 
+The city walls to which they turn:
+
+'Tis Rambha, Vánar king; he dwells 
+In Krishnagiri's tangled dells,
+
+Where Vindhya's pleasant slopes are spread 
+And fair Sudars'an lifts his head.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1277,6 +1635,16 @@ him who is marching ahead and follow in his goot-sets to destroy Lanka."
 
 **34:** who quivers with rage (_prakampate ca roṣeṇa_) and glances sidelong again (_tiryak ca punar īkṣate_)—behold the lashing of his tail (_paśya lāṅgūlavikṣepam_) as this mighty warrior utters his battle-roar (_kṣveḍaty eṣa mahābalaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शरभवर्णनम् - यस्तु कर्णाविति । मृत्योर्न संविजते नोद्वेगं गच्छति । तथा वरदानादिति शेषः । न च सेनामिति । किं त्वेक एव योद्धुमिच्छतीत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ शरभं वर्णयति – यस्तु कर्णावित्यादि ॥ संविजते बिभेति ॥ ३२-३५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1317,6 +1685,24 @@ Of great swiftness and free from fear (_mahājavo vītabhayaḥ_), he ever dwell
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There, listening with erected ears, 
+S'arabha, mighty chief, appears.
+
+His soul is burning for the strife, 
+Nor dreads the jeopardy of life.
+
+He trembles as he moves, for ire, 
+And bends around his glance of fire.
+
+Next, like a cloud that veils the sides, 
+A chieftain of terrific size,
+
+Conspicuous mid the Vánars, comes 
+With battle shout like rolling drums,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1388,6 +1774,15 @@ Pointing out Panasa of Mount Pāriyātra, standing like Indra amid the gods with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Tis Panas, trained in war and tried, [^gr6_6_26_p3_n1]
+
+[^gr6_6_26_p3_n1]: The Goomtee.
+
+Who dwells on Páriyátra's side. He, far away, the chief who throws
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1473,6 +1868,24 @@ battle. He dwells in Pariyatra, a mountain that is exceeded by none in height."
 
 **40:** Upon him, the foremost of troop-commanders (_yūthapaśreṣṭham_), attend half a hundred hundred-thousands (_śatasahasrāṇāṃ śatārdham_) of troop-commanders, whose own troops are arrayed in distinct divisions (_bhāgaśaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महौजसा महता तेजसा ।
+
+पनसवर्णनम् - यस्तु मेघ इत्यादिना ।
+
+भेरीणां नाद इव यस्य संनादः । श्रूयत इति शेषः ।
+
+एनं पनसम् । शतार्थं शतसहस्रसंख्यानां पञ्चाशल्लक्षसंख्यं यूथपाः पर्युपासते । येषां यूथानि भागशः प्रत्येकं सन्तीति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ पनसं वर्णयति – यस्तु मेघ इत्यादिना ॥ ३६-३८ ॥
+
+एनं पनसं । येषां यूथपानां यूथानि च भागशः स्वस्वांशासङ्करेण । एनं पर्युपासत इति संबन्धः ॥ ३९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1485,6 +1898,12 @@ battle. He dwells in Pariyatra, a mountain that is exceeded by none in height."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A glory o'er the marshalled rows 
+That ranged behind their captain stand
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1527,6 +1946,18 @@ to him, who is excellent among the Generals."
 
 **42:** this is the troop-commander named Vinata (_vinato nāma yūthapaḥ_), resembling Mount Dardura (_dardurasaṃkāśaḥ_), who roams drinking of the Veṇā, the foremost of rivers (_nadīnām uttamāṃ nadīm_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विनतवर्णनम् - यस्तु भीमामिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विनतं वर्णयतियस्त्वित्यादि । प्रवल्गन्तीं उत्साहेन लवमानां समुद्रस्य पारे स्थितां । अतएव द्वितीयः सागर इव स्थितामिति शेषः । विनतविशेषणं वा । दर्दरो नाम गङ्गासमीपस्थः पर्वतः । पर्णासां पर्णासाख्यां नदीम् ॥ ४० – ४१ ॥
+
+विनतसेनासङ्ख्यामाह – षष्टिरिति ॥ षष्टिः शतसहस्राणि प्लवङ्गमाः अस्य विनतस्य बलं सेनेत्यर्थः ॥ ४२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1544,6 +1975,12 @@ Numbering Vinata's host at six million, Sāraṇa points out defiant Krodhana an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Exulting on the ocean strand, 
+Is Vinata the fierce in fight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1569,6 +2006,18 @@ _________________
 
 Sixty hundred-thousands (_ṣaṣṭiḥ śatasahasrāṇi_) of monkeys form his [Vinata&#x27;s] army. And here the monkey named Krodhana (_krodhano nāma vānaraḥ_) challenges you to battle (_tvām āhvayati yuddhāya_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्रथनवर्णनम् - त्वामाह्वयतीत्यादि ।
+
+विक्रान्ता बलवन्तश्च । यस्य यूथपा इति शेषः । यथास्य यूथपास्तथैव तेषां भागशः प्रत्येकं यूथानि च सन्तीति शेषः । गवयवर्णनम् - यस्तु गैरिकेत्यादि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एकेन क्रोधनमाह – त्वामिति ॥ उत्तरार्धे अस्येत्यध्याहार्यं । यथायूथानि यथायूथं । अमभावश्छान्दसः । भागशः भागत्वेन स्थिता वानराः विक्रान्ता बलवन्तश्चेति योजना ॥ ४३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1581,6 +2030,18 @@ Sixty hundred-thousands (_ṣaṣṭiḥ śatasahasrāṇi_) of monkeys form his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Preëminent like Dardur's height. That chieftain bending down to drink
+
+On lovely Vená's verdant brink, 
+Is Krathan; now he lifts his eyes
+
+And thee to mortal fray defies. Next Gavaya comes, whose haughty mind
+
+Scorns all the warriors of his kind. He comes to trample - such his boast -
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1665,6 +2126,11 @@ chalk and proud of his strength, stands facing you with anger despising all othe
 
 **46:** Upon him attend seventy hundred-thousands (_śatasahasrāṇi saptatiḥ_), and this hero alone aspires (_eṣaivāśaṃsate_) to crush Laṅkā with his own army!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+शेषेण गवयं वर्णयति – यस्त्वित्यादिना । गैरिकं रक्तवर्णधातुविशेषः । धातुर्मनश्शिलाद्यद्रेर्गैरिकं तु विशेषतः इत्यमरः । तद्वर्ण इवाभा यस्येति विग्रहः । गैरिकवर्ण इवाभातीति गैरिकवर्णाभमिति वा । पुष्यति युद्धहर्षादभिवर्धयतीत्यर्थः ॥ ४४-४५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1674,6 +2140,11 @@ chalk and proud of his strength, stands facing you with anger despising all othe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On Lanká with his single host.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1730,6 +2201,16 @@ Lanka with the help of his army."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 These are irresistible heroes (_ete duṣprasahā vīrāḥ_), whose number cannot be reckoned (_yeṣāṃ saṃkhyā na vidyate_)—troop-commanders and chiefs of troop-commanders (_yūthapā yūthapaśreṣṭhāḥ_), each with his troops in distinct divisions (_bhāgaśaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+येषां यूथपानां संख्या न विद्यते । भागशः सन्तीति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपसंहरति — एत इति ॥ यूथपा ः अङ्गदादयः । यूथपश्रेष्ठाः सुग्रीवादयः । एषां यूथपानां यूथानि भागशः पृथक् । विद्यन्त इति शेषः ॥ ४६ ॥
 </details>
 </details>
 

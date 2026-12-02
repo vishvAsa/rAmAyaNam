@@ -147,6 +147,11 @@ seizer-demon rushes towards the sun.
 
 —Rāma, having waged a tumultuous battle against the wicked-souled Rāvaṇa while still discharging torrents of arrows (_visṛjann eva bāṇaughān_), spoke these words to Suṣeṇa:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रावणाय शरान्विससर्ज । अथान्यं रथमित्यनेन चात्र स्थाने रावणेन शुक्राज्ञया जयनिमित्तं निकुम्भिलायामारब्धहोमकर्मणो वानरद्वारा हिंसनं पुराणान्तरोक्कमनुसंधेयमिति सूचितम् । पूर्वे रणात्पलायनोक्त्या रावणोद्देश्यकशरविसर्गस्य रणभूमावसंबवादाश्विनप्रतिपन्मध्याह्ने एतद्युद्धप्रवृत्तिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -156,6 +161,26 @@ seizer-demon rushes towards the sun.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 3–4)</summary>
+
+Then Raghu's son forgot his woe;
+Again he grasped his fallen bow
+And hurled at Lanká's lord amain
+The tempest of his arrowy rain.
+
+Drawn by the steeds his lords had brought, 
+Again the giant turned and fought.
+
+And drove his glittering chariot nigh 
+As springs the Day-God through the sky.
+
+Then, as his sounding bow he bent, 
+Like thunderbolts his shafts were sent,
+
+As when dark clouds in rain time shed 
+Fierce torrents on a mountain's head.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -269,6 +294,15 @@ flames of fire, on Ravana in the battle-field.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+High on his car the giant rode, 
+On foot the son of Raghu strode.
+
+The Gods from their celestial height 
+Indignant saw the unequal fight.
+</details>
+
 <details><summary>मूलम्</summary>
 
 भूमौ स्थितस्य रामस्य रथस्थस्य स रक्षसः ।  
@@ -321,6 +355,16 @@ battle was not equal between Rama standing on the ground and Ravana fighting fro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 6–12)</summary>
+
+Then he whom heavenly hosts revere, 
+Lord Indra, called his charioteer:
+
+'Haste, Matali,' he cried,'descend;
+To Raghu's son my chariot lend. With cheering words the chief address;
+And all the Gods thy deed will bless.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -442,6 +486,11 @@ gods."
 **798.7 (The Simile of Walking in a Dream)**
 
 Glossing the striking psychological simile _svapnayāne nṛṇām iva_, Govindarāja explains that when men attempt to walk in a dream, their feet feel as though dragged backward and unable to move (स्वप्नयाने स्वप्नगमने स्वप्ने हि गच्छतां नराणां पादाः पश्चादाकृष्टा इव भवन्ति). Rāma Varmā notes that using the compound _svapnayāne_ in the simple sense of 'in a dream' (स्वप्ने इत्यर्थे) is an epic usage, while Śivasahāya glosses _mumūrṣā_ as the wish to abandon the world (मुमूर्षा लोकत्यागेच्छा जायते).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मम रथेन शीघ्रं रघूत्तमं याहि । भूतलं यातः प्राप्तश्चाहूय रघूत्तमं संबोधनपूर्वकं देवराजस्थोऽयमिति बोधयित्वा महद्देवहितं कुर्वित्यर्थः ।
 </details>
 </details>
 
@@ -611,6 +660,22 @@ _________________
 
 Śivasahāya unpacks the proverbial illustration in verse 11: just as the moon standing before a blind man yields no delight (अचक्षुर्विषयः अन्धजनसमीपस्थश्चन्द्रः कां प्रीतिं जनयिष्यति), so victory without Lakṣmaṇa brings Rāma no joy.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+काञ्चनापीडैः स्वर्णाभरणैः श्वेतप्रकीर्णकैः सितचामराद्यलंकारवद्भिः । ऽचामरं तु प्रकीर्णकम्ऽ इत्यमरः ।
+
+देवराजरथः । योऽस्तीति शेषः । तमारुह्येत्युत्तरेण संबन्धः ।
+
+देवराजेन संदिष्टः शीघ्रं गच्छेत्या-
+
+खिन्न इत्यर्थः ।  
+४९ ॥ तदेवाह—तामिति । तां मदुक्तरूपाम् ।  
+५१ ॥ मत्कृते नैराश्यमुपगन्तुं नालं न युक्तम् । दैवाद्दिपत्तावपीति शेषः । प्रतिज्ञामनुपालय दैवगत्या ममापि स्वस्थतया स्वस्थचित्तः सन्प्रतिज्ञां पालय ।  
+५३ ॥ कृतकर्माद्यतनकर्तव्यांशे कृतलोकानुग्रहः । यावदस्तं न यातीत्यनेनाश्विनशुक्लप्रतिपद्येषा वार्तेति गम्यते ।  
+५५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्ड एकाधिकशततमः सर्गः ।  
+१०१ ॥ लक्ष्मणेनेति ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -628,6 +693,18 @@ Vowing to follow Lakṣmaṇa to Yama's abode just as Lakṣmaṇa followed him 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He bowed; he brought the glorious car 
+Whose tinkling bells were heard afar;
+
+Fair as the sun of morning, bright 
+With gold and pearl and lazulite
+
+He yoked the steeds of tawny hue 
+That swifter than the tempest flew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -695,6 +772,12 @@ approached Rama.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then down the slope of heaven he hied 
+And stayed the car by Ráma's side.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सहस्राक्षेण काकुत्स्थ रथोऽयं विजयाय ते ।  
@@ -735,6 +818,11 @@ chariot itself and joining his palms in salutation, spoke the following words to
 
 “Ever devoted to his beloved kinsmen (_iṣṭabandhujanaḥ_) and ever faithful to me (_māṃ sa nityam anuvrataḥ_), he has been reduced to this plight by treacherous-fighting rākṣasas (_rākṣasaiḥ kūṭayodhibhiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इदं दत्तमित्यनुषज्यते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -744,6 +832,15 @@ chariot itself and joining his palms in salutation, spoke the following words to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 15–25)</summary>
+
+'Ascend, O Chief.' he humbly cried, 
+'The chariot which the Gods provide.
+
+The mighty bow of Indra see, 
+Sent by the Gods who favour thee;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -914,6 +1011,11 @@ as earlier Indra the lord of celestials killed the demons."
 
 “I shall not be able to bear the reproach (_upālambhaṃ na śakṣyāmi soḍhum_) given by Sumitrā! What indeed shall I say to Mother Kausalyā, and what to Kaikayī?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संपरिक्रम्य प्रदक्षिणीकृत्य ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -969,6 +1071,11 @@ shine forth with his splendour.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “What shall I say to Bharata and to the mighty Śatrughna [when they ask]: ‘Having gone to the forest with him, how have you returned without him (_vinā tenāgataḥ katham_)?’
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्वैरथम् । द्वौ रथौ ययोस्तौ द्विरथौ तयोरिदं द्वैरथम् ।
 </details>
 </details>
 
@@ -1192,6 +1299,11 @@ into highly poisonous snakes and rolled towards Rama.
 
 “Arise, look (_uttiṣṭha paśya_)! Why do you lie asleep? Look upon miserable me with your eyes! When I was afflicted by grief and distraught among mountains and forests—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+व्यादितास्या व्यात्तवदनाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1304,6 +1416,11 @@ quarters stood enveloped by them.
 
 Stepping forward to steady the grief-stricken Rāma (एवं ब्रुवाणं राममाश्वासयन् सुषेण इदं वाक्यमुवाच), the wise physician Suṣeṇa urges him to abandon this unmanly despondency.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रादुश्चक्रे प्रयुयुजे ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1370,6 +1487,11 @@ terrific and dangerous missile presided over by Garuda the eagle (an enemy of se
 
 Completing Suṣeṇa's exhortation from verse 24, Rāma Varmā glosses _tulyāṃ bāṇaiḥ_ as anxiety that pierces the vitals like enemy shafts (बाणैः शत्रुप्रैषितैस्तुल्यां मर्मस्पृशं चिन्तां त्यज). Suṣeṇa then adduces diagnostic signs proving Lakṣmaṇa is alive (पञ्चत्वाभावे गमकमाह): his face is neither contorted nor darkened in pallor (अस्य वक्त्रं विकृतं न श्यामत्वं च नागतमत एव सुप्रभमस्य मुखं लक्ष्यते). Citing the _Amarakośa_ (श्यावः स्यात्कपिश इति अमरः), Govindarāja glosses his reading _śyāvam_ as 'discolored or brownish' (श्यावं कपिशम् विवर्णमिति यावत्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शिखिप्रभा अग्निप्रभाः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1379,6 +1501,33 @@ Completing Suṣeṇa's exhortation from verse 24, Rāma Varmā glosses _tulyā�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 26–35)</summary>
+
+Behold this coat of glittering mail, 
+And spear and shafts which never fail.'
+
+Cheered by the grace the Immortals showed 
+The chieftain on the chariot rode.
+
+Then as the car-borne warriors met 
+The awful fight raged fiercer yet.
+
+Each shaft that Rávan shot became 
+A serpent red with kindled flame,
+
+And round the limbs of Ráma hung 
+With fiery jaws and quivering tongue.
+
+But every serpent fled dismayed 
+When Raghu's valiant son displayed
+
+The weapon of the Feathered King, 
+And loosed his arrows from the string.
+
+But Rávan armed his bow anew, 
+And showers of shafts at Ráma flew,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1570,6 +1719,13 @@ with a multitude of arrows.
 
 “—his heart accompanied by breathing (_socchvāsaṃ hṛdayam_), O hero, palpitating again and again (_kampamānaṃ muhur muhuḥ_)!” Having spoken these words to Rāghava, the supremely wise Suṣeṇa—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+केतुमुद्दिश्य प्रक्षिप्तेनैकेन शरेण केतुं चिच्छेद । छिन्नं च तं रथादधोर्ध्वदेशाद्रथोपस्थे पातयित्वा ।
+
+अश्वानपि जघान ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1703,6 +1859,11 @@ monkey-chiefs too, along with Vibhishana, felt perturbed.
 
 “—namely Viśalyakaraṇī (&#x27;the extractor of darts&#x27;), along with Sāvarṇyakaraṇī (&#x27;the restorer of natural complexion&#x27;), Saṃjīvakaraṇī (&#x27;the reviver of life&#x27;), O hero, and the great herb Saṃdhānī (&#x27;the knitter of wounds&#x27;)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ रामभयावहानुत्पातानाह - प्राजापत्यमिति । प्रजापतिदैवत्यनक्षत्रभूतां रोहिणीमित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1769,6 +1930,11 @@ to all created beings.
 
 Reaching the mountain, Hanūmān cannot distinguish the specific herbs by sight (ताः ओषधीः अजानन् हनूमान् चिन्तामभ्यगमत्). Yet he deduces by reasoned inference (प्रतर्केण स्वतर्कबलेन अवगच्छामि जानामि)—or as Govindarāja explains, by the inner clarity of his mind (अन्तःकरणप्रसादादिना लिङ्गेन) combined with Suṣeṇa's pointer to the southern peak—that the life-giving herbs reside upon this very summit, and resolves to uproot the peak itself (गिरेः शिखरं गृहीत्वा गमिष्यामि).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिवाकरं स्पृशन्निवोत्पपात । अत्युचोर्मिर्जात इत्यर्थः । शस्त्रवर्णः कृष्णान्तर्मण्डलः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1814,6 +1980,11 @@ to touch the sun, its mist-wreathed waves moving to-and-fro.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then this thought arose in the mind of Māruti of boundless energy (_māruter amitaujasaḥ_): “I shall go back taking this very peak of the mountain (_gṛhītvā śikharaṃ gireḥ_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कबन्धाङ्गः कबन्धोऽङ्गे यस्य सः ।
 </details>
 </details>
 
@@ -1870,6 +2041,14 @@ exhilarated, appeared in a headless trunk in its lap and united with a comet.
 
 “By inference (_pratarkeṇa_) I understand that the salutary herb (_oṣadhīṃ tāṃ sukhāvahām_) grows upon this very peak; for so indeed did Suṣeṇa declare (_suṣeṇo hy evam abravīt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विशाखं विशाखाख्यनक्षत्रम् । एते उत्पाता रामस्य तथा मनुष्यधर्मनटनसूचका इति बोध्यम् ।
+
+ज्ञस्तो मातलिउरित्यन्वयः । पूर्वाज्ञया वस्तुसज्जीकरणं पुनराज्ञया मनुष्यलोकं प्रति चलनमिति बोध्यम् ।  
+क्रुद्धः स रामः सुमहाक्रोधं
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1879,6 +2058,12 @@ exhilarated, appeared in a headless trunk in its lap and united with a comet.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+While the fierce king in swift career 
+Smote with a dart the charioteer.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1950,6 +2135,12 @@ Shaking the mountain peak three times, Hanūmān uproots the tree-crowned summit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 37–39)</summary>
+
+An arrow shot by Rávan's hand 
+Laid the proud banner on the sand,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2112,6 +2303,12 @@ Taking that peak of the mountain, which looked like a dark storm-cloud heavy wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And Indra's steeds of heavenly strain 
+Fell by the iron tempest slain.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सिंहशार्दूलवाञ्छैलः सञ्चचाल चलद् द्रुमः ।  
@@ -2159,6 +2356,11 @@ Arriving with great speed (_samāgamya mahāvegaḥ_), setting down the peak of 
 
 Setting the mountain crest down beside Suṣeṇa (संन्यस्य सुषेणसमीप इति शेषः) and catching his breath for a moment (किंचिद्विश्रम्य च), Hanūmān explains that because he could not identify the specific plants individually, he brought the entire herb-bearing peak (ताः ओषधीरहं नावगच्छामि विशेषतो न जानामि तस्माद्धेतोः तस्य ओषधविशिष्टस्य गिरेरिदं शिखरं मयाहृतम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चलद्रुम इति बहुव्रीहिः । ऽमहद्रुमःऽ इति पाठान्तरम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2168,6 +2370,16 @@ Setting the mountain crest down beside Suṣeṇa (संन्यस्य स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On Gods and spirits of the air 
+Fell terror, trembling, and despair.
+
+The sea's white billows mounted high [^gr6_6_103_p5_n1]
+
+[^gr6_6_103_p5_n1]: As Garud the king of birds is the mortal enemy of serpents the weapon sacred to him is of course best calculated to destroy the serpent arrows of Rávan.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2211,6 +2423,11 @@ the lord of rivers, became agitated.
 
 “I did not recognize those herbs (_oṣadhīr nāvagacchāmi tā aham_), O bull among monkeys; therefore this entire peak of that mountain (_śikharaṃ kṛtsnaṃ gires tasya_) has been brought here by me!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+औत्पातिका उत्पातप्रवृत्ताः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2220,6 +2437,11 @@ the lord of rivers, became agitated.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 42–49)</summary>
+
+With froth and foam to drench the sky. The sun by lurid clouds was veiled,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2338,6 +2560,11 @@ beings were frightened. Fear seized Ravana too.
 
 Amid the monkeys' awe at Hanūmān's superhuman deed, Śivasahāya explains that Suṣeṇa thoroughly pulverized the medicinal herb and administered it through Lakṣmaṇa's nasal passage (सुषेणः तामोषधीं संक्षोदयित्वा सम्यक् संचूर्ण्य लक्ष्मणस्य लक्ष्मणाय नस्तो नासामार्गेण ददौ), the classical Āyurvedic route (_nasya_) for reviving one in a swoon.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लोकानां संवर्तः प्रलयस्तद्वत्संस्थितं संख्यानं यस्य तत् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2401,6 +2628,11 @@ Inhaling it (_samāghrāya_) while the dart was still within him (_saśalyaḥ_)
 **804.45 (Instantaneous Extraction and Healing)**
 
 Reconciling _saśalyaḥ_ ('having the dart') here with Rāma's earlier extraction of Rāvaṇa's lance in 6.101.43, Śivasahāya explains _saśalyaḥ_ as suffering from the burning pain left by the lance (समीपपतितशल्यजनिततापसहितः) or from embedded arrow-points, and _viśalyaḥ_ as completely freed from all dart-born torment and wound-pain (विशल्यः शल्यसंसर्गजन्यव्यथारहितः सन् उदतिष्ठत्) the instant he inhaled the herb.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विग्रहमागता रामरावणपक्षपाताद्विरोधपूर्वकमभिनिवेशं प्राप्ताः । प्रहृष्टवत्प्रहृष्टाः सन्तः ।
 </details>
 </details>
 
@@ -2574,6 +2806,13 @@ _________________
 
 Construing verses 48 and 49 together (अब्रवीच्चेत्यादिश्लोकद्वयमेकान्वयम्), Śivasahāya explains Rāma's exclamation of relief upon seeing Lakṣmaṇa restored as though from death itself (मरणात्पुनरागतमिव त्वां दिष्ट्या पश्यामि): had Lakṣmaṇa perished, neither Sītā's recovery, nor triumph in war, nor life itself would hold any purpose for Rāma (त्वयि पञ्चत्वमागते सति मे जीवितेन कोऽर्थः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कूटैः शूलस्य दलत्रयशिखरैः ।
+
+अग्नचयोऽग्निसमूहः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2583,6 +2822,12 @@ Construing verses 48 and 49 together (अब्रवीच्चेत्या
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 50–51)</summary>
+
+The friendly lights of heaven were paled; 
+And, fiercely gleaming, fiery Mars
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2686,6 +2931,11 @@ for all beings, capable as it was of tearing and splitting them and blazing as i
 
 All three commentators identify the vow (_tāṃ pratijñām_) invoked by Lakṣmaṇa as Rāma's solemn pledge to slay Rāvaṇa and consecrate Vibhīṣaṇa as king of Laṅkā (रावणवधविभीषणराज्यदानप्रतिज्ञाप्रभृतिरूपाम्; रावणं हत्वा विभीषणमभिषेक्ष्यामीत्येवंरूपाम्). Śivasahāya underscores the maxim in verse 52: because upholding one's word defines true greatness, men of truth never let their pledges fail (प्रतिज्ञापरिपालनं हि महत्त्वस्य लक्षणमतः सत्यवादिनः पुरुषाः प्रतिज्ञां वितथां न कुर्वन्ति).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनीकैरनेकानीकसंख्यैः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2695,6 +2945,11 @@ All three commentators identify the vow (_tāṃ pratijñām_) invoked by Lakṣ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Opposed the beams of gentler stars.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2755,6 +3010,12 @@ Urging Rāma not to despair on his account, Lakṣmaṇa declares that Rāvaṇa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith (vv. 53–59)</summary>
+
+Then Ráma's eyes with fury blazed 
+As Indra's heavenly spear he raised.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3001,6 +3262,11 @@ help-mate.
 "Raised in fury by me, O Rama! This spear with the power of a thunder-bolt, will
 take away surely your life along with the life of your bother, your help-mate."
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वां निहत्य रक्षसां समं करोमि । रक्षोभिः समं कारिष्यामीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3101,6 +3367,12 @@ that spear.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 60–64)</summary>
+
+Loud rang the bells: the glistering head 
+Bright flashes through the region shed.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तच्छूलं राघवो दृष्ट्वा ज्वलन्तं घोरदर्शनम् ।  
@@ -3179,6 +3451,11 @@ released; *vishikhaan* = the arrows.
 
 Seeing that blazing spear of terrible appearance, the valiant Rama who was born in
 Raghu dynasty, having stretched his bow, released the arrows.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वारयामास । प्रथमं वेगभङ्गं कृतवानित्यर्थः ।
 </details>
 </details>
 
@@ -3321,6 +3598,12 @@ ashes even while positioned in the sky, Rama was seized with fury.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 65–67)</summary>
+
+Down came the spear in swift descent: 
+The giant's lance was crushed and bent.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सा तोलिता बलवता शक्तिर्घण्टाकृतस्वना ।  
@@ -3457,6 +3740,15 @@ the large spear of Ravana fell on the ground, with its lustre extinguished.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith (vv. 68–69)</summary>
+
+Then Rávan's horses brave and fleet 
+Fell dead beneath his arrowy sleet.
+
+Fierce on his foeman Ráma pressed, 
+And gored with shafts his mighty breast.
+</details>
+
 <details><summary>मूलम्</summary>
 
 निर्बिभेदोरसि तदा रावणं निशितैः शरैः ।  
@@ -3556,6 +3848,12 @@ quite deliberately, the forehead of Ravana with three arrows.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And spouting streams of crimson dyed 
+The weary giant's limbs and side.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स रामबाणैरतिविद्धगात्रो  
@@ -3606,6 +3904,11 @@ trees.
 <details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
 
 श्रीवाल्मीकि विरचित आर्षरामायण आदिकाव्यद युद्धकाण्डदल्लि नूर ऎरडनॆय सर्ग पूर्णवायितु.॥102॥
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जगाम । तादृशक्रोधप्राप्तौ स्वजनातिर्भूतवैपरीत्यं रावणपराक्रमश्च निमित्तम् ।
 </details>
 </details>
 

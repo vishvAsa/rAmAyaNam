@@ -42,6 +42,12 @@ Rejoicing at Rāvaṇa's death, the gods, Gandharvas, and Dānavas depart in the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+He saw her trembling by his side, 
+And looked upon her face and cried:
+</details>
+
 <details><summary>मूलम्</summary>
 
 तां तु पार्श्वे स्थितां प्रह्वां रामः सम्प्रेक्ष्य मैथिलीम् ।  
@@ -96,6 +102,12 @@ Beholding the slaying of Rāvaṇa (_rāvaṇavadhaṃ dṛṣṭvā_), those go
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'Lady, at length my task is done, 
+And thou, the prize of war, art won,
+</details>
+
 <details><summary>मूलम्</summary>
 
 एषासि निर्जिता भद्रे शत्रुं जित्वा रणाजिरे ।  
@@ -132,6 +144,11 @@ lady! That which is to be done through human effort, has been accomplished by me
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 [Recounting] the dreadful slaying of Rāvaṇa, the valor of Rāghava, the noble combat of the Vānaras (_suyuddhaṃ vānarāṇāṃ ca_), and the wise counsel of Sugrīva (_sugrīvasya ca mantritam_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एषा त्वं शत्रुं जित्वा निर्जिता शत्रोः प्रत्याहृता । पौरुषात्पुरुषयत्नात् ।
 </details>
 </details>
 
@@ -188,6 +205,11 @@ requited as also the contempt against the enemy have been wiped out, all at once
 
 the devotion and valor of Māruti and of Lakṣmaṇa, the wifely fidelity of Sītā (_pativratātvaṃ sītāyāḥ_), and the heroic prowess in Hanūmān,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अमर्षस्य क्रोधस्यान्तं गतः । धर्षणा शत्रुकृतस्वदारहरणलक्षणाभिभवः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -236,6 +258,11 @@ have fulfilled my promise. Today, I am the master of myself."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 those illustrious beings, recounting these deeds, departed rejoicing even as they had come (_yathāgatam_). Meanwhile, mighty-armed Rāghava [took leave of] the celestial chariot given by Indra, which shone like fire (_śikhiprabham_);
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अद्य मे पौरुषं दृष्टम् । लोकैरिति शेषः । तीर्णप्रतिज्ञस्तीर्णा रावणवधविषया प्रतिज्ञा येन सः ।
 </details>
 </details>
 
@@ -286,6 +313,11 @@ being."
 
 having granted leave [to the chariot], he honored Mātali in return (_mātaliṃ pratyapūjayat_). Granted leave by Rāghava, Mātali, the charioteer of Śakra,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मया विरहिता या त्वं चलचित्तेन रक्षसा नीता, असौ दैवसंपादितस्तव दोषो मानुषेण मनुष्यसाध्यपराक्रमेण मया जितोऽपनीतः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -297,6 +329,15 @@ having granted leave [to the chariot], he honored Mātali in return (_mātaliṃ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This arm my glory has retrieved, 
+And all that man might do achieved;
+
+The insulting foe in battle slain 
+And cleared mine honour from its stain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -357,6 +398,18 @@ Embracing Sugrīva and receiving Lakṣmaṇa's salutation, Rāma returns to the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+This day has made my name renowned 
+And with success my labour crowned.
+
+Lord of myself, the oath I swore 
+Is binding on my soul no more.
+
+If from my home my queen was reft, 
+This arm has well avenged the theft,
+</details>
+
 <details><summary>मूलम्</summary>
 
 लङ्घनं च समुद्रस्य लङ्कायाश्चापि मर्दनम् ।  
@@ -400,6 +453,11 @@ destroying of Lanka, has borne fruit today."
 
 —Rāghava, supremely pleased (_paramaprītaḥ_), embraced Sugrīva; and having embraced Sugrīva, he was reverently saluted by Lakṣmaṇa (_lakṣmaṇenābhivāditaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अद्य सफलमित्यन्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -411,6 +469,24 @@ destroying of Lanka, has borne fruit today."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And in the field has wiped away 
+The blot that on mine honour lay.
+
+The bridge that spans the foaming flood, 
+The city red with giants' blood;
+
+The hosts by King Sugríva led 
+Who wisely counselled, fought and bled;
+
+Vibhíshan's love, our guide and stay-- 
+All these are crowned with fruit to-day.
+
+But, lady,'twas not love for thee 
+That led mine army o'er the sea.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -515,6 +591,12 @@ void of good qualities, sought my presence, is fruitful today.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'Twas not for thee our blood was shed, 
+Or Lanká filled with giant dead.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इत्येवं वदतः श्रुत्वा सीता रामस्य तद् वचः ।  
@@ -550,6 +632,11 @@ of a female-deer, was bathed in tears.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “who is affectionate (_anuraktaṃ ca_), devoted, and our benefactor of old (_pūrvopakāriṇam_)! This is my supreme desire: that this younger brother of Rāvaṇa—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्येवं वदत इत्यर्थात्त्वया मे प्रयोजनं नास्तीति प्रतिफलनाडुःखेनारुश्रुपरिप्लुता बभूव ।
 </details>
 </details>
 
@@ -611,6 +698,12 @@ torn for fear of public scandal.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+No fond affection for my wife 
+Inspired me in the hour of strife.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सीतामुत्पलपत्राक्षीं नीलकुञ्चितमूर्धजाम् ।  
@@ -666,6 +759,12 @@ Mind-swift Vānara chiefs fetch water from the ocean in a golden pitcher, and La
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I battled to avenge the cause 
+Of honour and insulted laws.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -760,6 +859,13 @@ Agastya."
 
 returned, those foremost of Vānaras, having taken water from the ocean (_samudrāt_). Then taking one pitcher and seating him upon the supreme throne (_paramāsane_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तद्रूपदर्शनादङ्गीकारबुद्धिः । जनवादभयात्त्यागबुद्धिः । भावसंधिरत्र ।
+
+जीवलोकस्य दुराधर्षेत्यन्वयः । इल्वलवातापिभयादिति शेषः । रावणभयात्प्राणिमात्रस्य दुराधर्षा युद्धेन निर्जिता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -805,6 +911,12 @@ with that pitcher Saumitri consecrated Vibhīṣaṇa (_abhyaṣiñcad vibhīṣ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+My love is fled, for on thy fame 
+Lies the dark blot of sin and shame;
+</details>
+
 <details><summary>मूलम्</summary>
 
 रक्षता तु मया वृत्तमपवादं च सर्वतः ।  
@@ -848,6 +960,11 @@ the evil-speaking from all sides as well as the insinuation on my own illustriou
 
 According to the rite enjoined by sacred mantras (_vidhinā mantradṛṣṭena_), all the Rākṣasas and the Vānaras as well consecrated him then, surrounded by a company of friends (_suhṛdgaṇasamāvṛtam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अपवादं स्वदारापहारिणं हन्तुं नाशक्नोदित्यपवादं परिमार्जता । न्यङ्गं नीचत्वं परिमार्जतेदं कृतमिति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -859,6 +976,12 @@ According to the rite enjoined by sacred mantras (_vidhinā mantradṛṣṭena_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And thou art hateful as the light 
+That flashes on the injured sight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -902,6 +1025,16 @@ extremely disagreeable to me, even as a light to one, who is suffering from a po
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Entering into boundless joy (_praharṣam atulaṃ gatvā_), they praised Rāma himself; and his ministers rejoiced (_jahṛṣire_), as did the Rākṣasas who were devoted to him.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नेत्रातुरस्य नेत्ररोगिणः ॥ १७
+
+बहुमित्रपरिवारसंपत्तिदर्शनजो विस्मयः । प्रियदर्शनजो हर्षः ।  
+३४ ॥ समपनुदत्समपानुदत् ।  
+३५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे चतुर्दशाधिकशततमः सर्गः ।  
+११४ ॥ तां त्विति ।
 </details>
 </details>
 
@@ -972,6 +1105,12 @@ Beholding Vibhīṣaṇa, lord of the Rākṣasas (_rākṣasendraṃ vibhīṣa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The world is all before thee: flee: 
+Go where thou wilt, but not with me.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कः पुमांस्तु कुले जातः स्त्रियं परगृहोषिताम् ।  
@@ -1025,6 +1164,18 @@ Having obtained that great kingdom bestowed by Rāma (_rāmadattam_) and having 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+How should my home receive again 
+A mistress soiled with deathless stain?
+
+How should I brook the foul disgrace, 
+Scorned by my friends and all my race?
+
+For Rávan bore thee through the sky, 
+And fixed on thine his evil eye.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1190,6 +1341,12 @@ Rāma commissions Hanūmān, standing before him with joined palms, to enter La�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+About thy waist his arms he threw, 
+Close to his breast his captive drew,
+</details>
+
 <details><summary>मूलम्</summary>
 
 शत्रुघ्ने वाथ सुग्रीवे राक्षसे वा विभीषणे ।  
@@ -1301,6 +1458,12 @@ detained for long in his abode, Ravana could not have endured your separation."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And kept thee, vassal of his power, 
+An inmate of his ladies' bower.'
+</details>
 
 <details><summary>मूलम्</summary>
 

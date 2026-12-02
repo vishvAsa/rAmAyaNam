@@ -152,6 +152,11 @@ siege to (by the monkeys)."
 
 and sent them tumbling from their trunks just as the wind shakes fruit from its stalk (_phalaṃ vṛntād ivānilaḥ_); with his shafts that rākṣasa severed the arms of some,
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रुद्धस्य नगरस्य । वानरबलैरिति शेषः । दुःखमपनेष्याम्येव ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -223,6 +228,11 @@ of monkey-warriors."
 
 **5:** all turned away in despair (_viṣādavimukhāḥ_), their spirits failed (_gatacetasaḥ_). Perceiving his army distressed and tormented by the rākṣasa, Aṅgada
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मूलोच्छेदं करिष्यामीत्याशयेन रामं सर्वाश्रयमहावृक्षत्वेन निरूपयति-रामवृक्षमिति । सीता पुष्पं यस्य सः, स चासौ तेनैव पुष्पेण सर्वेषां वानराणां तत्तत्कर्मफलप्रदस्तम्, सुग्रीवादयः प्रशाखा यस्य तम् । प्रशाखासहितं हन्मीति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -274,6 +284,11 @@ in all the ten directions, with the sound of the chariot, rushing towards Rama.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 surged forward in mighty speed (_vegaṃ cakre mahāvegaḥ_) like the ocean at the change of the moon (_samudra iva parvasu_); seizing an iron bar radiant as the rays of the sun (_sūryaraśmisamaprabham_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्युक्त्वा रथस्य घोषेण दश दिशो नादयन् ।
 </details>
 </details>
 
@@ -379,6 +394,11 @@ Tamasa, which began to consume all the monkeys, who started falling down on all 
 
 fell unconscious (_visaṃjñaḥ_) from that chariot to the earth together with his charioteer (_sasūtaḥ_). Then the radiant king of bears (_ṛkṣarājaḥ_), resembling a heap of dark collyrium (_nīlāñjanacayopamaḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तामसमस्त्रं तमोग्रहदेवताकमस्त्रम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -435,6 +455,11 @@ away for they could no longer bear that missile built by Brahma himself.
 
 of immense valor, rushed forth from his own troop that resembled a thundercloud (_svayūthān meghasaṃnibhāt_); seizing in fury a massive boulder that looked like a mountain peak (_giriśṛṅgābhām_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ब्रह्मणा स्वयं निर्मितं तामसमस्त्रं
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -486,6 +511,17 @@ Rama took his stand, ready for the battle.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 he slew [Mahāpārśva’s] horses by his might and shattered that chariot as well. Regaining consciousness in an instant (_muhūrtāl labdhasaṃjñaḥ_), mighty Mahāpārśva
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१७ ॥ तैलधौतं तेनातिवीक्ष्णम् । शैलसारोऽयस्तन्मयम् ।  
+१८ ॥ मोक्षयामास मोघीचकार ।  
+१९ ॥ संवर्तयत्संवर्तयत् । बबन्धेत्यर्थः ।  
+२१ ॥ पफाल विशीर्णम् ।  
+२३ ॥ वानराणां सिंहनादो लङ्कां स्फोटयन्निव विदारयन्निव । उद्भूदिति शेषः । इन्द्रेण सह देवानामिवाङ्गदेन सह वानराणां सिंहनादः समभवत् ।  
+२५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डेऽष्टनवनवतितमः सर्गः ।  
+९८ ॥ महोदरेति । हतौ दृष्ट्वा स रावणः । क्रुद्धो जात इति शेषः ।
 </details>
 </details>
 
@@ -636,6 +672,11 @@ pleasingly seized his bow at the middle.
 
 **14:** bar, bright as the rays of the sun (_raviraśmisamaprabham_), with both arms (_dvābhyāṃ bhujābhyām_), and whirling it rapidly, [aimed at] that rākṣasa standing at a distance (_dūrasthitasya_);
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राघवो हृष्टः । एकः शिष्टः शत्रुर्दृग्गोचरं प्राप्त इति हर्षः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -728,6 +769,11 @@ by the twang of Rama's bow, those demons fell down in their hundreds.
 
 and knocked the arrow-fitted bow (_dhanuś ca saśaram_) from his hand as well as his helmet (_śirastrāṇam_). Reaching him at full speed, the valiant son of Vāli
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+राघवबाणौघै रामविस्फारितेन च यः शब्दस्तेन पेतुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -781,6 +827,11 @@ moon and the sun.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 struck him wrathfully with his palm (_talena_) at the base of the ear adorned with an earring (_karṇamūle sakuṇḍale_). Enraged, swift, and radiant Mahāpārśva
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स रावणो राजपुत्रयोः समीपं प्राप्य चन्द्रसूर्ययोः समीपे राहुर्यथा बभौ ।
 </details>
 </details>
 
@@ -983,6 +1034,11 @@ like another mountain, in the battle-field.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 tightening it (_saṃvartayat_) in fierce fury—he who was equal in valor to his father (_pitus tulyaparākramaḥ_) and knew the vital spots (_marmajñaḥ_)—and toward the heart near the rākṣasa’s chest (_stanābhyāśe_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभ्यतिक्रम्य बाणैर्व्याकुलीकृत्य शैलमिव स्थिरमचलं राममाससाद ।
 </details>
 </details>
 
@@ -1262,6 +1318,11 @@ time.
 
 Hearing that tremendous roar (_mahāpraṇādam_) of the dwellers in heaven (_tridaśālayānām_) and of the forest-dwellers (_vanaukasām_), the lord of rākṣasas, adversary of Indra (_indraśatruḥ_), stood forth once more in battle, wrathfully facing the fray (_yuddhābhimukhaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अन्योन्यं बाणवेगात्समुत्क्षिप्रावन्योन्यं क्षिप्तवन्तौ । अपराजितावप्रतिहतौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1310,6 +1371,11 @@ Created beings were frightened, even as both the terrific warriors were fighting
 at once, releasing their arrows at each other, thus resembling the god of retribution and the god
 of Death respectively.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सायकं मुञ्चत इति सायकमुचौ तयोः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1356,6 +1422,11 @@ lightning.
 
 The sky at that time became dense with arrows of various kinds, even as it is
 covered, at the end of the monsoon, with clouds crowded with crowns of lightning.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सततं व्याप्तम् ।
 </details>
 </details>
 
@@ -1405,6 +1476,11 @@ The sky was studded as with eye-holes, by showers of arrows of high velocity, wh
 were extremely sharp-pointed and adorned with plumes of vultures and were loosed with high
 speed.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गवाक्षितमिव संजातगवाक्षमिव । गृध्रपक्षैस्तद्द्रव्यनैः । सुवाजितैः सम्यक्संपादितवेगैः । आर्षं पुंस्त्वम् । शरवृष्टिविशेषणत्वात् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1449,6 +1525,11 @@ speed.
 
 They initially made the sky dark with arrows. Even after the sun-set, they made it
 dark, like two huge clouds risen in it.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तपने सूर्येऽस्तं गते च । अपिशब्दादस्ताचलं त्यक्त्वोदयाद्रिं गतेऽपीत्यर्थः । दिवापीति यावत् । यत्तु यथाश्रुतरीत्या रात्रावपीति व्याचक्षते । तन्न न कश्चिच्चमत्कारः ।
 </details>
 </details>
 
@@ -1585,6 +1666,11 @@ oceans; *vaayuviddhaaH* = whipped by the wind.
 In whichever course both of them went, in the same respective direction, streams of
 arrows went, like waves in two oceans, whipped by the wind.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+येन व्रजतः । येन येन मण्डलचारेणेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1624,6 +1710,11 @@ arrows went, like waves in two oceans, whipped by the wind.
 
 Ravana, having skilful hands and a cause for the cry of the world, released a row of
 steel arrows on Rama's forehead.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संसक्तहस्तो बाणप्रयोग आसक्तहस्तः
 </details>
 </details>
 
@@ -1811,6 +1902,12 @@ chariot.
 
 Rama, who was skilled in the use of all types of mystic missiles, forthwith pierced
 in the forehead, yet again by a paramount missile, that Ravana seated in his chariot.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सहितुं सोढुं न शेकुः ।  
+२४ ॥ राघवो रावणं रावणो राघवमित्यन्योन्यं शरवर्षैरवर्षतुर्ववृषतुः ।
 </details>
 </details>
 

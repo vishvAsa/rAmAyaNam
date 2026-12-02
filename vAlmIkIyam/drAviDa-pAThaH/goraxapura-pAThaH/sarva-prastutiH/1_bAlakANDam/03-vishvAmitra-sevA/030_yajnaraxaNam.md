@@ -55,6 +55,20 @@ Since Viśvāmitra has entered a six-day Śrauta vow of silence, the resident sa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Then those princes, repressors of foes, cognizant of place, and time, and words, thus spoke to Kuśika’s son agreeably to time and place, saying,
+</details>
+
+<details><summary>Griffith</summary>
+
+That conquering pair, of royal race, 
+Skilled to observe due time and place,
+
+To Kús'ik's hermit son addressed, 
+In timely words, their meet request:
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथ तौ देशकालज्ञौ राजपुत्रावरिन्दमौ ।  
@@ -101,6 +115,31 @@ Then those two royal princes, quellers of their foes, who knew well the propriet
 
 Why are the two demons Mārīca and Subāhu called _saṃrakṣaṇīyau_? The commentators offer three explanations: (1) **Tilaka** and **Govindarāja** gloss it as _nivāraṇīyau_ (“to be warded off to protect the sacrifice”), deriving this sense from verbal polysemy, antiphrasis (_viparītalakṣaṇā_), or because _rakṣaṇa_ includes averting the undesired (_aniṣṭanivṛttiḥ_, **Govindarāja**); (2) **Śiromaṇi** derives _saṃrakṣaṇīyau_ with _-anīyar_ in the ablative sense (_apādāne ’nīyar_: “they _from whom_ the sacrifice must be guarded”); and (3) **Śiromaṇi** adds an ironic sense: the demons must be “saved” from plunging deeper into hell by being restrained from their sins!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुबाहुमारीचप्रभृतिदुष्टनिग्रहस्त्रिंशे अथ तावित्यादि । देशकालज्ञाविति  
+हेतुगर्भम् । देशकालज्ञत्वादुचिते देशे उचिते काले चाब्रूताम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथेति । कौशिकं वचो ऽब्रूतामित्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामकर्तृकविश्वामित्रकर्मकवन्दनोत्तरकालिकरामोक्तिमाह अथेत्यादि  
+श्लोकद्वयेन । अथ प्रणामानन्तरं देशकालज्ञौ देशकालोचितकर्तव्यताया वेदितारौ  
+अरिन्दमौ स्वाश्रितारिनिवर्तकौ देशकालेषु वाक्यज्ञौ देशेषु कालेषु च  
+यद्वाक्यं वक्तव्यं तस्य ज्ञातारौ राजपुत्रौ रामलक्ष्मणौ कौशिकं  
+विश्वामित्रमब्रूताम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ प्रकान्तदीक्षापारगमनोपदेशः--अथ तावित्यादि । कौशिकं वचो ऽब्रूतामिति । दीक्षायां मौनापरिज्ञानादेवं प्रश्नः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -110,6 +149,23 @@ Why are the two demons Mārīca and Subāhu called _saṃrakṣaṇīyau_? The c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O adorable one, do you tell us as to the time when we should oppose those rangers of the night! Let not that hour pass away!
+</details>
+
+<details><summary>Griffith</summary>
+
+'When must we, lord, we pray thee tell, 
+Those Rovers of the Night repel?
+
+Speak, lest we let the moment fly, 
+And pass the due occasion by.'
+
+Thus longing for the strife, they prayed, 
+And thus the hermits answer made:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -159,6 +215,36 @@ ritual is to be safeguarded'
 
 “O venerable Lord, we desire to hear at what exact time those two night-stalking demons must be warded off (_yasmin kāle niśācarau saṃrakṣaṇīyau_); tell us, lest that critical moment pass us by (_nātivarteta tatkṣaṇam_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तौ निशाचरौ संरक्षणीयौ यज्ञसंरक्षणाय निवारणीयौ । गहादित्वाच्छः । तत्क्षणं स क्षणो यथा नातिवर्तेत नातिक्रमेत तथा ब्रूहीत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भगवन्निति । संरक्षणीयौ निवारणीयौ । धातूनामनेकार्थत्वात् विपरीतलक्षणा वा  
+। यद्वा इष्टप्राप्तिरनिष्टनिवृत्तिश्च रक्षणम् । अत्र अनिष्टनिवृत्तिः  
+तत्क्षणं स कालः । नातिवर्तेत अज्ञातो नातिक्रामेत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भगवन्निति । संरक्षणीयौ निवारणीयौ । तत्क्षणं स कालः नातिवर्तेत अज्ञानतो नातिक्रामेत
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह भगवन्निति । हे भगवन् हे ब्रह्मन् यस्मिन्काले तौ प्रसिद्धौ  
+निशाचरौ सुबाहुमारीचौ संरक्षणीयौ संरक्ष्यते याग आभ्यामिति अपादाने अनीयर्  
+। किञ्च संरक्षणीयौ दुष्टकर्महेतुकनरकपातादितो निवर्तनीयौ तं कालं  
+श्रोतुमिच्छावः यतः तत्क्षणो नातिवर्तेत नाति क्रमेत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यस्मिन्काले प्राप्ते तौ निशाचरौ आवाभ्यां संरक्षणीयौयज्ञसंरक्षणाय निवारणीयौ । गहादेराकृतिगणत्वात् ऽशेषेऽ इति लक्षणत्वाच्च उक्तार्थे छः । स कालो यथा चेत् नातिवर्तेत, अतस्तदर्थं,तत्क्षणंस चासौ क्षणःतत्क्षणः, तं कालं भगवन् श्रोतुमिच्छावः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -168,6 +254,20 @@ ritual is to be safeguarded'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Upon the two Kākutsthas’ saying this, and finding them prompt for the encounter, those ascetics well-pleased, fell to extolling the sons of the king.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Till the fifth day be come and past, 
+O Raghu's sons, your watch must last,
+
+The saint his Dikshá has begun, 
+And all that time will speak to none.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -214,6 +314,18 @@ When the two scions of Kakutstha spoke thus, hastening in their eagerness for ba
 
 Although the princes address Viśvāmitra (_kauśikam_), the resident ascetics reply in v. 4 because Viśvāmitra, having entered Śrauta _dīkṣā_, is already bound by the consecrated sacrificer’s vow of silence (_adyāpi dīkṣitatvān mauny eva_, **Tilaka**) for the six-day rite (_ṣaḍrātraṃ maunitvaṃ gamiṣyati_, **Govindarāja**).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+एवमिति । प्रशशंसुः प्रोचुः । एवं विश्वामित्रे पृष्टे दीक्षया तस्य मौनित्वादृषय ऊचुरित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमुक्तप्रकारेण ब्रुवाणौ कथयन्तौ युयुत्सया त्वरमाणौ वेगवन्तौ  
+नृपात्मजौ दशरथसूनू काकुत्स्थौ रामलक्ष्मणौ प्रीतास्ते सर्वे मुनयः  
+प्रशशंसुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -223,6 +335,17 @@ Although the princes address Viśvāmitra (_kauśikam_), the resident ascetics r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+For six nights from to-day, you should protects us. This ascetic has been initiated into the sacrifice, and must, therefore, observe taciturnity.
+</details>
+
+<details><summary>Griffith</summary>
+
+Soon as the steadfast devotees 
+Had made reply in words like these,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -268,6 +391,34 @@ by the vow." Thus said the other sages near at ritual place. [1-30-4]
 
 “From today onward for six days and nights (_adyaprabhṛti ṣaḍrātram_), do you two Rāghavas stand guard (_rakṣatāṃ rāghavau yuvām_); for having entered upon the sacrificial consecration, this sage will observe a vow of silence (_dīkṣāṃ gato hy eṣa munir maunitvaṃ ca gamiṣyati_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं विश्वामित्रे पृष्टे दीक्षया तस्य मौनित्वादृषय ऊचुः—अद्येति । मौनित्वं च गमिष्यति । अद्यापि दीक्षितत्वान्मौन्येवातःपरमपि षड्ररात्रपर्यन्तं मौनित्वं प्राप्स्यतीत्यर्थः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अद्येति । अद्यापि दीक्षतत्वात् मौन्येव, अतःपरमपि षड्रात्रपर्यन्तं मौनित्वं प्राप्स्यतीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अद्येति । हे राघवौ अद्यप्रभृति एतद्दिवसमारभ्य षड्रात्रं  
+रात्रिषट्कपर्यन्तं युवां रक्षताम् । तत्र हेतुः यतः दीक्षां गतः प्राप्तः  
+एषः मुनिर्विश्वामित्रः अद्यप्रभृति षड्रात्रं मौनत्वं गमिष्यति  
+प्राप्स्यति अद्यप्रभृति षड्रात्रमित्यावृत्या उभयत्रान्वेति । चशब्दो  
+हेत्वर्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अद्यप्रभृति षड्रात्रं रक्षतं राघवौ युवाम् ।
+
+दीक्षां गतो ह्येष मुनिर्मौनित्वं च गमिष्यति ॥ ४ ॥
+
+एवं विश्वामित्रे पृष्टे तस्य दीक्षया मौनित्वाद्दषयः प्रतिब्रुवन्ते--सर्वे त इत्यादि । प्रशशंसुः । प्रशस्य च अद्यप्रभृतीत्यादि गमिष्यतीत्यन्तेन प्रत्युत्तरं चोचुरिति योजना । मौनित्वं च गमिष्यतीति । अद्यापि दीक्षितत्वान्मौनिः, अतः परं षड्रात्रपर्यन्तं च मौनित्वं गमिष्यतीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -277,6 +428,17 @@ by the vow." Thus said the other sages near at ritual place. [1-30-4]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing these words of theirs, those illustrious princes, renouncing sleep, began to guard the hermitage day and night; and those heroic and mighty archers protected that best of ascetics and subduer of enemies.
+</details>
+
+<details><summary>Griffith</summary>
+
+The youths began, disdaining sleep, 
+Six days and nights their watch to keep.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -328,6 +490,13 @@ Hearing those words of theirs, the two glorious royal princes guarded the penanc
 
 Empowered by the _Balā_ and _Atibalā_ sciences, the princes guard the grove without sleep for six full days and nights.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ताविति । तन्मुनिभिरुक्तं वचनं श्रुत्वैव यशस्विनौ अतियशोविशिष्टौ तौ  
+मुनिप्रार्थितौ राजपुत्रौ रामलक्ष्मणौ अनिद्रौ निद्रारहितौ सन्तौ  
+षडहोरात्रमहोरात्रषट्कपर्यन्तं तपोवनमरक्षताम् । चशब्द एवार्थे
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -345,6 +514,15 @@ On the sixth day—the principal Sutyā day—Rāma alerts Lakṣmaṇa; the sac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The warrior pair who tamed the foe, 
+Unrivalled benders of the bow,
+
+Kept watch and ward unwearied still 
+To guard the saint from scathe and ill.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -391,6 +569,33 @@ Armed and vigilant, those two supreme bowmen and heroes, quellers of their foes 
 
 On v. 7, **Govindarāja** and **Śiromaṇi** explain the Śrauta chronology: “when that five-day period had elapsed (_kāle pañcadinātmake gate_) and the principal sixth day—the _Sutyā_ (Soma-pressing) day (_pradhāne ahani sutyādine_)—arrived.” Combining the first day of _dīkṣā_-entry in Sarga 29 with these six days, **Govindarāja** deduces that Viśvāmitra’s rite is a seven-night Śrauta session (_saptarātranirvartyaḥ satraviśeṣaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यत्तौ संनद्धौ परमधन्विनावित्यार्षम् । विश्वामित्रं तद्यज्ञम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उपासाञ्चक्रतुः ऊषतुः । परस्मैपदमार्षम् । यत्तौ सन्नद्धौ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रक्षणमेव विशदयन्नाह उपेति । वीरौ वीर्यविशिष्टौ अत एव यत्तौ धृतकवचौ  
+परमधन्विनौ समातिशयरहितधनुर्विशिष्टौ अरिन्दमौ स्वाश्रितारिनिवर्तकौ  
+रामलक्ष्मणौ उपासां मुनिसमीपस्थितिं चक्रतुः । मुनिवरं विश्वामित्रं  
+ररक्षतुश्च । विनापि चं समुच्चयः । परमधन्विनावित्यत्र व्रीह्यादित्वादिनिः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+उपासांचक्रतुर्वीरौ यत्तौ परमधन्विनौ ।
+
+ररक्षतुर्मुनिवरं विश्वामित्रमरिन्दमौ ॥ ६ ॥
+
+परमं धनुर्ययोस्तौ--परमधन्विनौ । समासान्तस्तु अनङ् । अनित्यत्वान्न व्रीह्यादित्वादिनिः ॥ १।३०।५,६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -400,6 +605,29 @@ On v. 7, **Govindarāja** and **Śiromaṇi** explain the Śrauta chronology: �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+When time had thus gone by and the sixth day had arrived, Rāma said to Sumitrā’s son. Being well equipped, be you vigilant!
+</details>
+
+<details><summary>Griffith</summary>
+
+'Twas now the sixth returning day, 
+The hour foretold had past away.
+
+Then Ráma cried: 'O Lakshman, now 
+Firm, watchful, resolute be thou.
+
+The fiends as yet have kept afar 
+From the pure grove in which we are;
+
+Yet waits us, ere the day shall close, 
+Dire battle with the demon foes.'
+
+While thus spoke Ráma borne away 
+By longing for the deadly fray,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -443,6 +671,31 @@ Rama said to Saumitri, "you be prepared and be on alert." [1-30-7]
 
 Then, when that five-day period had elapsed and the sixth day arrived (_kāle gate tasmin ṣaṣṭhe ’hani tadāgate_), Rāma said to Sumitrā’s son: “Be vigilant and collected in mind (_yatto bhava samāhitaḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+काले पञ्चाहोरात्रलक्षणे । षष्ठेऽहन्यागत इति च्छेदः । प्राप्त इत्यर्थः । यद्वा षष्ठेऽहनि गते । रात्रावित्यर्थः । यत्तः सज्जः । समाहित एकाग्रचित्तः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेति । काले पञ्चदिनात्मके गते । तस्मिन् प्रधाने अहनि सुत्यादिने ।  
+समाहितः एकाग्रचित्तः । अत्राद्यप्रभृति षड्रात्रमित्युक्त्या पूर्वसर्गे  
+तत्पूर्वदिने दीक्षाप्रवेशोक्त्या च सप्तरात्रनिर्वर्त्यः सत्रविशेषो  
+ऽयमिति गम्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अथेति । तस्मिन्नहनि प्रधानकर्मसम्बन्धिनि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । काले पञ्चदिनात्मके गते व्यतीते सति तस्मिन्सुत्यादिनत्वेन  
+प्रसिद्धे षष्ठे अहनि समागते प्राप्ते सति रामः सौमित्रिं लक्ष्मणमथ  
+मङ्गलमब्रवीत् । तद्वचनमेवाह यत्तः प्रयत्नवान् त्वं समाहितो भव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -452,6 +705,17 @@ Then, when that five-day period had elapsed and the sixth day arrived (_kāle ga
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+When Rāma, manifesting emotion, and being eager for encounter, had said this, the priests and spiritual guides lit up the altar.
+</details>
+
+<details><summary>Griffith</summary>
+
+See! bursting from the altar came 
+The sudden glory of the flame.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -505,6 +769,29 @@ Even as Rāma, eager for battle, was speaking thus (_rāmasyaivaṃ bruvāṇasy
 
 **Govindarāja** and **Śiromaṇi** interpret the sudden flaring of the altar in v. 8 as a fiery portent heralding the Rākṣasas’ arrival (_vediprajvalanam utpāto rākṣasāgamanasūcakaḥ_), while **Tilaka** on v. 9 notes that the blazing altar marks the climax of the sacrificial oblation (_yajñodrekadyotakam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उपाध्यायो ब्रह्मा । पुरोहित उपद्रष्टा । इदमृत्विगन्तराणामप्युपलक्षणम् । इदं ज्वलनं राक्षसागमनसूचक उत्पात इत्याहुः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रामस्येत्यादि । अत्र वेदिप्रज्वलनं राक्षसागमनसूचक उत्पातः । उपाध्यायो विश्वामित्रः पुरोहिता ऋत्विजः । एतच्च उत्तरश्लोकेन विस्त्रियते
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामस्येति । ततः रामोक्त्यनन्तरं युयुत्सया युद्धेच्छया त्वरितस्य  
+प्रकटीकृतवेगस्य एवमनेन प्रकारेण ब्रुवाणस्य रामस्य समीपे  
+सोपाध्यायपुरोहिता उपाध्यायो विश्वामित्रः पुरोहिता ऋत्विजः तत्सहिता वेदिः  
+प्रजज्वाल । राक्षसागमसूचकोत्पातविशेषप्रज्वलनविशिष्टा बभूव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+उपाध्यायःब्रह्मा । पुरोहितःउपद्रष्टा । इदमुपलक्षणं ऋत्विगन्तरसाहित्यस्य
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -514,6 +801,20 @@ Even as Rāma, eager for battle, was speaking thus (_rāmasyaivaṃ bruvāṇasy
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And along with Viśvāmitra and the family priests, they lit up the altar furnished with Kuśa, and Kāśa, and ladles, and faggots, and flowers.
+</details>
+
+<details><summary>Griffith</summary>
+
+Round priest and deacon, and upon 
+Grass, ladles, flowers, the splendour shone,
+
+And the high rite, in order due, 
+With sacred texts began anew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -562,6 +863,23 @@ trees and a variety of other items that are offered into fire.
 
 Decked with _darbha_ grass, _camasa_ Soma-cups, and _sruk_ ladles, and heaped with sacred fuel-sticks and flowers (_sadarbhacamasasrukkā sasamitkusumoccayā_), the altar blazed forth alongside Viśvāmitra and the officiating _ṛtvij_ priests.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दर्भसहितचमसस्रुग्वती । समित्कुसुमोच्चयैश्च सहिता । इदं वेदीज्वलनं यज्ञोद्देश्यकम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तदेव विशदयन्नाह सदर्भेति । सदर्भचमसस्रुक्का दर्भचमसस्रुक्सहिता  
+ससमित्कुसुमोच्चया समित्कुसुमोच्चयसहिता विश्वामित्रेण सहिता सर्त्विजा  
+ऋत्विक्सहिता वेदिः जज्वाल । हलन्ताट्टाप्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सदर्भाश्चमसाः स्रुवश्च यस्यां सा तथा । समिद्भिः कुसुमोच्चयैश्च सहिता तथा, विश्वामित्रो यजमानः, तेन मण्डिताभूषिता
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -571,6 +889,17 @@ Decked with _darbha_ grass, _camasa_ Soma-cups, and _sruk_ ladles, and heaped wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And as reciting mantras, they were about to duly engage in that sacrifice, there arose a mighty and dreadful uproar in the sky.
+</details>
+
+<details><summary>Griffith</summary>
+
+But then a loud and fearful roar 
+Re-echoed through the sky;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -617,6 +946,36 @@ As that sacrifice proceeded in due order with Vedic mantras (_mantravac ca yath�
 
 **Govindarāja** notes that while the demon-repelling Vedic formulas (_rakṣoghna-mantrajapa_) were being chanted, the Rākṣasas could not set foot on the ground and had to rain blood from the sky like monsoon clouds. In v. 11b, **Śiromaṇi** notes that _prāvṛṣi dṛśyate_ is the reading endorsed by Nāgojī Bhaṭṭa.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+संप्रवर्तते स्म । आकाशे महाञ्छब्दः प्रादुरासीच्च ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मन्त्रवदिति । ननु रक्षोघ्नमन्त्रजपे क्रियमाणे कथं राक्षसागमनप्रसक्तिः ?  
+न कथञ्चित्, किन्तु दूरत एवाकाशे मेघवद्रुधिरं ववर्षुः । तदिदमाह आकाश इति  
+। भयानकः भयङ्करः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+मन्त्रवदिति । समुत्पन्ने उत्पाते रामो रक्षतीति विश्वासात् सम्प्रवर्तत इति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मन्त्रवदिति । मन्त्र उद्यते अस्मिन्निति । किञ्च मन्त्रेण वन्यते रच्यते  
+इति मन्त्रवत् अयं षष्ठदिनसाध्यो यज्ञः यथान्यायमेव सम्प्रवर्तते  
+सम्प्रावर्तत । तदा भयानको भयावहः आकाशे महान् शब्दः प्रादुरासीत् । चशब्द  
+एवार्थे द्वितीयस्तदार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यदा संप्रवर्तते स्म तदा आकाश इति योजना
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -636,6 +995,23 @@ When Mārīca and Subāhu shower torrents of blood upon the altar from the sky, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And as in the rains, masses of clouds appear enveloping the firmament, the Rākṣasas, displaying illusions in that wise, began to rush onward.
+</details>
+
+<details><summary>Griffith</summary>
+
+And like vast clouds that shadow o'er 
+The heavens in dark July,
+
+Involved in gloom of magic might 
+Two fiends rushed on amain,
+
+Máricha, Rover of the Night, 
+Suváhu, and their train.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -703,6 +1079,44 @@ and they have started to pour down spates of blood. [1-30-12]
 
 Mārīca, Subāhu, and their followers shower torrents of blood (_rudhiraughān_—which **Śiromaṇi** notes includes flesh and pus by synecdoche, _māṃsapūyādisaṃgrāhakaḥ_). On v. 13, **Tilaka** brings out the realism of _abhidrutaḥ_: seeing the altar spattered with blood from above, Rāma first darted around on the ground in all directions, and not finding the attackers there (_tatrādṛṣṭvā_), looked up and spotted them in the sky!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथा प्रावृषि गगनमावार्य गगनमावृत्य महाशानिमहागर्जमहावर्षादिविचित्रकारी दृश्यते तथा मायां प्रकटीकुर्वाणौ राक्षसावभ्यधावताम् ।
+
+कौ तौ का च सा मायेत्यत्राह—मारीच इत्यादि । अवासृजन्‌ववृषुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मारीच इति । भीमसङ्काशाः भयङ्कराः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आवार्येति । मेघो मेघध्वनिः । कार्ये कारणोपचारः
+
+मारीच इति । अवासृजन् ववर्षुः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आवार्येति । प्रावृषि वर्षायां गगनमावार्य प्राव़ृत्य मेघो यथा निर्गतः तथा  
+मायां विकुर्वाणौ राक्षसौ
+
+मारीचसुबाहू अभ्यधावताम् । ऽप्रावृषि दृश्यतेऽ इति भट्टसम्मतः पाठः
+
+मारीच इति । मारीचः सुबाहुश्च मेघसङ्काशाः तयोरनुचराश्च आगम्य समीपं  
+प्राप्य रुधिरौघान् रुधिरसमूहान् अवासृजन् ववृषुः । तथाशब्दो  
+मांसपूयादिसङ्ग्राहकः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यता प्रावृषि निर्गतो मेघो गगनमावार्य--वारयतेः स्वार्थे णेर्ल्यप्, आवृत्याभिधावति, तथा मायां विकुर्वाणौ । मेघः अतिदुर्घोषातिमहाशब्दमहावर्षादिविचित्रकार्यमिव विचित्रप्रवर्तकौ अभ्यधावतामिति योजनार्थः
+
+कौ तौ ? किं तद्विचित्रकार्यमित्यतः--मारीच इत्यादि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -714,6 +1128,28 @@ Mārīca, Subāhu, and their followers shower torrents of blood (_rudhiraughān_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And Mārīca and Subāhu together with their followers coming in dreadful forms, began to shower down blood upon the altar.
+
+And on seeing the altar deluged with gore, Rāma suddenly rushed forward, and behold them in the sky.
+</details>
+
+<details><summary>Griffith</summary>
+
+As on they came in wild career 
+Thick blood in rain they shed;
+
+And Ráma saw those things of fear 
+Impending overhead.
+
+Then soon as those accursed two 
+Who showered down blood be spied,
+
+Thus to his brother brave and true 
+Spoke Ráma lotus-eyed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -786,6 +1222,35 @@ sentence. [1-30-14]
 
 In the Southern Recension (**Tilaka** and **Śiromaṇi**), v. 15c construes with _kariṣyāmi_ in v. 16a (“I shall scatter them with the _Mānavāstra_”), where Rāma adds _notsahe hantum īdṛśān_ (“I do not wish to kill such creatures”). **Tilaka** glosses _īdṛśān_ as “cowed or weak as straw,” while **Govindarāja** (on v. 19) notes the overarching epic design: Mārīca is spared so that he can later serve as the golden deer in the _Araṇyakāṇḍa_ (_bhāvikāryāntarasādhanāya_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+समुक्षिताम् । अभ्यास इति शेषः । अभिद्रुतोऽभितः शाआलां प्रधावंस्तत्रादृष्ट्वा ततो दिवि तानपश्यत् ।
+
+आपतन्तौ स्वसंमुखमागच्छन्तौ ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सेति । मण्डिता चिह्निता । अभिद्रुतः अभितः शालां प्रधावन् । तत्रादृष्ट्वा दिवि तानपश्यत्
+
+आपतन्तौ स्वसम्मुखमागच्छन्तौ
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सेति । तेन मारीचसुबाहुवर्षितेन रुधिरौघेण मण्डिता वेदिः जज्वाल ततो  
+ऽनन्तरं सहसा अभिद्रुतः रुधिरवर्षकान् द्रष्टुं सम्प्रचलितो रामः तान्  
+रुधिरवर्षकान् दिवि आकाशे अपश्यत्
+
+ताविति । सहसा आपतन्तौ तौ मारीचसुबाहू दृष्ट्वैव राजीवलोचनो रामः  
+लक्ष्मणमभिसम्प्रेक्ष्य वचनमब्रवीत् । तुशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+रुधिरौघेण मण्डितेति । अभ्याश इति शेषः । अभिद्रुतःअभितश्शालां प्रधावन् तत्रादृष्ट्वा ततो दिवि तानपश्यत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -796,6 +1261,22 @@ In the Southern Recension (**Tilaka** and **Śiromaṇi**), v. 15c construes wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And suddenly seeing them rushing in amain, the lotus-eyed Rāma fixing his gaze at Lakṣmaṇa, said.
+
+Behold O Lakṣmaṇa, by means of a Mānava weapon, I shall, without doubt, drive away the wicked; flesh-eating Rākṣasas, even as the wind drive away clouds before it. Surely I cannot bring myself to slay such as these.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Now, Lakshman, thou these fiends shalt see, 
+Man-eaters, foul of mind,
+
+Before my mortal weapon flee 
+Like clouds before the wind.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -839,6 +1320,35 @@ gust puffing thick clouds, you may see." Thus Rama said to Lakshmana. [1-30-15,
 
 “Behold, O Lakṣmaṇa, how I shall scatter these evil-conducting, flesh-eating Rākṣasas (_paśya lakṣmaṇa durvṛttān rākṣasān piśitāśanān_), driven away by the _Mānavāstra_ like clouds scattered by the wind (_mānavāstrasamādhūtān anilena yathā ghanān_)—
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मान-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पश्येति । पिशिताशनान् मांसभक्षकान् । एतद्विधूननार्थं मानवास्रं  
+प्रयोक्ष्य इति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह पश्येति । हे लक्ष्मण दुर्वृत्तान् दुष्टाचारान् पिशिताशनान्  
+मांसभक्षणशीलान्राक्षसान् अनिलेन घनानिव मानवास्त्रसमाधूतान्  
+मनुवंशप्रादुर्भूतमदस्त्र प्रक्षिप्तान् करिष्यामि । अत्र सन्देहो न इति  
+त्वं पश्य । मानवेति तं बोधनं वा ननु हन्तव्या एव ते इत्यत आह ईदृशान्  
+उपद्रवकर्तृ़न् हन्तुं नोत्सहे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पश्य लक्ष्मण दुर्वृत्तान् राक्षसान् पिशिताशनान् ।
+
+मानवास्त्रसमाधूताननिलेन यथा घनान् ॥ १५ ॥
+
+अनु--पश्चात् । मानवास्त्रसमाधूतान् करोमि, पश्ये, इति योजना
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -849,6 +1359,23 @@ gust puffing thick clouds, you may see." Thus Rama said to Lakshmana. [1-30-15,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Saying this, that descendant of Raghu, Rāma, in vehemence fixing on his bow an exceedingly mighty and gloriously-dazzling Mānava weapon, discharged it in great wrath at Mārīca’s chest.
+</details>
+
+<details><summary>Griffith</summary>
+
+He spoke. An arrow, swift as thought, 
+Upon his bow he pressed,
+
+And smote, to utmost fury wrought, 
+Máricha on the breast.
+
+Deep in his flesh the weapon lay 
+Winged by the mystic spell,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -900,6 +1427,13 @@ it on the chest of Maareecha. [1-30-16b, 17]
 
 **Govindarāja** notes that the plural _rākṣasān_ in v. 15b refers generically to Mārīca (_mārīcamātraparatvāt_), while **Śiromaṇi** derives _paramodāram_ as the shaft that bestows the Supreme Self (_paramaḥ ut paramātmā, tam āsamantād rāti_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मानवमिति । अत्रादावित्युक्त्वेत्युपस्कार्यम् । ननु  
+सर्वराक्षसेष्वस्त्रप्रयोगं प्रतिज्ञाय मारीचोरसि तत्प्रयोगः कथमिति चेन्न  
+पूर्वश्लोके राक्षसशब्दस्य मारीचमात्रपरत्वात्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -917,6 +1451,20 @@ Struck by the cool-tempered Mānavāstra (Śīteṣu), Mārīca is hurled a full
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And wounded by that foremost of Mānava weapons, Mārīca carried off a sheer hundred Yojanas, dropped in the midst of the ocean.
+</details>
+
+<details><summary>Griffith</summary>
+
+And, hurled a hundred leagues away, 
+In ocean's flood he fell.
+
+Then Ráma, when he saw the foe 
+Convulsed and mad with pain
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -965,6 +1513,35 @@ Struck square by that supreme _Mānava_ missile (_sa tena paramāstreṇa mānav
 
 Struck by the _Mānavāstra_, Mārīca is flung a full hundred _yojanas_ into the surging sea (_sāgarasamplave = samudramadhye_). Both **Govindarāja** and **Śiromaṇi** record a celebrated milestone in the 24,000-śloka Gāyatrī-Rāmāyaṇa tradition (where every 1,000th verse opens with the next syllable of the 24-syllable Gāyatrī mantra, beginning with त in 1.1.1): the opening syllable स of 1.30.18 (स तेन परमास्त्रेण...) is the **second syllable of the Gāyatrī** (_gāyatrī-dvitīyavarṇaḥ_), marking the completion of the first thousand verses of the epic!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । सागरसम्प्लवे समुद्रपूरे । अत्र गायत्रीद्वितीयाक्षरं सः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गायत्र्याः स इति द्वितीयाक्षरम् । स तेनेत्यस्य श्लोकस्यादिमाक्षरेण स इत्यनेन सङ्गृह्णाति । सम्प्लवे पूरे
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इतीति । वेगवान् प्रशस्तहस्तलाघवी विशिष्टो ऽनुक्रुद्धः राघवो रामः इति  
+उक्तप्रकारेण परं लक्ष्मणतोषकं वचनमुक्त्वा परमोदारमतिश्रेष्ठं किञ्च परम  
+एव उत् परमात्मा रामः तमासमन्ताद्भावेन राति ददातीति तत् स्वहतेभ्यो  
+रामप्रापकमित्यर्थः । परमभास्वरमस्त्रं मारीचोरसि चिक्षेष । उत्शब्दस्य  
+परमात्मवाचकत्वमुपनिषत्सु प्रसिद्धम् । सार्धश्लोक एकान्वयी ॥ १।३०।१६,१७  
+॥
+
+स इति । तेन मानवेन परमास्त्रेण समाहतः सन्ताडितः स मारीचः सागरसम्प्लवे  
+समुद्रमध्ये सम्पूर्णं यथा स्यात्तथा योजनशतं क्षिप्तः । अत्र श्लोके  
+प्रथमः सकारो गायत्रीद्वितीयवर्ण इति वदन्ति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सम्पूर्णं योजनशतंतावद्दूरं यथा क्षेपो भवति तथा क्षिप्तः अभूत् । सागरसम्प्लवेसमुद्रोदके
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -974,6 +1551,17 @@ Struck by the _Mānavāstra_, Mārīca is flung a full hundred _yojanas_ into th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And finding Mārīca senseless, and whirling, and afflicted by the might of the weapon, and overcome, Rāma addressed Lakṣmaṇa, saying.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Neath the chill-pointed weapon's blow, 
+To Lakshman spoke again:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1020,6 +1608,23 @@ Beholding Mārīca cast away, knocked senseless, and whirling round under the fo
 
 All three commentators explain that _Śīteṣu_ (“the Cool-Tempered / Non-Lethal Shaft,” bestowed in 1.27.20d) is here the alternate name of the _Mānavāstra_ itself (_śīteṣur iti mānavāstranāmāntaram_, **Tilaka**). Calling Lakṣmaṇa’s attention to this missile presided over by Manu (_manusaṃhitam = manudaivatyam_, **Tilaka**) or conformed to _dharma_ (_dharmasaṃhitam_, **Śiromaṇi**), Rāma points out how it stuns Mārīca and sweeps him out to sea without taking his life.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विचेतनमिति । दृश्य दृष्ट्वा । विचेतनं चैतन्यरहितम् । अत एव विघूर्णमानम्, शीतेषुमिति मानवास्त्रनामान्तरम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विचेतनमिति । विचेतनं चैतन्यरहितं विघूर्णन्तं भ्रमणविशिष्टं तत्र हेतुः  
+शीतेषुबलताडितम् । शीतेषुरिति मानवास्त्रस्य सञ्ज्ञा । तद्बलेन ताडितमत एव  
+निरस्तं मारीचं दृश्य दृष्ट्वा रामः लक्ष्मणमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शीतेषुरिति मानवास्त्रनाम । दृश्यदृष्ट्वेति यावत्इत्यादिरुक्तगतिकः प्रागेव
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1029,6 +1634,20 @@ All three commentators explain that _Śīteṣu_ (“the Cool-Tempered / Non-Let
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Behold, O Lakṣmaṇa, this Mānava weapon first used by Manu, depriving him of his senses has carried him off, and yet has not taken his life!
+</details>
+
+<details><summary>Griffith</summary>
+
+'See, Lakshman, see! this mortal dart 
+That strikes a numbing chill,
+
+Hath struck him senseless with the smart, 
+But left him breathing still.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1080,6 +1699,31 @@ at Maareecha till such time.
 
 “Behold, O Lakṣmaṇa, this _Śīteṣu_—the _Mānava_ missile presided over by Manu (_śīteṣuṃ mānavaṃ manusaṃhitam_)! Having stunned him senseless, it sweeps him away, yet he is not parted from his life-breaths (_mohayitvā nayaty enaṃ na ca prāṇair viyujyate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तारत्वादशुचित्वसंभावनाराहित्येन प्रकर्षतः शुची । नियमेन कर्तव्यं जाप्यं समाप्येत्यन्वयः । ‘दीक्षामध्ये नाग्निहोत्रम्’ इति निषेधादग्निहोत्रपदमौपासनहोमपरमिति केचित् ।  
+३२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्ड एकोनत्रिंशः सर्गः ।  
+२९ ॥ अथेति । कौशिकं वचोऽब्रूतामित्यन्वयः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पश्येति । शीतेषुं मानवास्त्रम्, न व्ययुज्यत, मारीच इति शेषः ॥ अथेति । निरीतिकाः निरुपद्रवाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह पश्येति । हे लक्ष्मण धर्मसंहितं धर्मात्मानं मानवं  
+मनुसम्बन्धिनं शीतेषुनामकमस्त्रं त्वं पश्य तत्र हेतुं वदन्नाह एनं मारीचं  
+मोहयित्वैव नयति शीतेषुरिति शेषः । अतः प्राणैः न वियुज्यते  
+प्राणकर्तृकत्यागाश्रयो मारीचो न भवतीत्यर्थः । च शब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+धर्मेण संहितःप्रयुक्तस्तथा । व्ययुज्यतेति । श्यन् न वियोजयतीति यावत् । एवमस्त्रवैभवं पश्येति प्रदर्शनम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1089,6 +1733,23 @@ at Maareecha till such time.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+But these shameless, wicked, and blooddrinking Rākṣasas, delighting in wrong-doing, these disturbers of sacrifices, will I slaughter.
+</details>
+
+<details><summary>Griffith</summary>
+
+But these who love the evil way, 
+And drink the blood they spill,
+
+Rejoicing holy rites to stay, 
+Fierce plagues, my hand shall kill.'
+
+He seized another shaft, the best, 
+Aglow with living flame;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1138,6 +1799,21 @@ ritual-hinderers and blood-drinkers." So said Rama to Lakshmana. [1-30-21]
 
 Vowing to slay the remaining blood-drinking sacrifice-destroyers (_imān api vadhiṣyāmi_), Rāma deftly seizes the fiery _Āgneyāstra_.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इमानिति । निर्घृणान् दयारहितानत एव दुष्टचारिणः दोषविशिष्टाचरणशीलानत एव  
+पापकर्मस्थान्पापकर्मसु स्थः प्रतिक्षणं स्थितिः चिन्तनमिति यावत् येषाम् ।  
+किञ्च पापकर्मसु तिष्ठन्ति तानत एव यज्ञघ्नान्यज्ञविध्वंसकर्तृ़निमानपि  
+राक्षसानहं वधिष्यामि ताडयिष्यामि दुष्टचारित्वं निवारयिष्यामीति वा  
+दूरदेशं प्रक्षेपयिष्यामीत्यर्थः । अत एव नोत्सहे  
+हन्तुमीदृशानस्त्रसमाधूतान्करिष्यामीत्यत्र बहुवचनं सङ्गच्छते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यज्ञघ्नान् । ऽअमनुष्यकर्तृके चऽ इति टक्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1158,6 +1834,20 @@ Rāma slays Subāhu with the Āgneyāstra and scatters the remaining Rākṣasas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having said this, anon showing to Lakṣmaṇa his lightness of hand, Raghu’s descendant took out a mighty Āgneya weapon, and discharged it at the breast of Subāhu. Thereat being pierced with that shaft, he fell down upon the ground. Then taking a Vāyavya weapon, the illustrious and exceedingly generous Rāghava, bringing delight to those ascetics, slew the rest.
+</details>
+
+<details><summary>Griffith</summary>
+
+It struck Suváhu on the chest, 
+And dead to earth he came.
+
+Again a dart, the Wind-God's own, 
+Upon his string he laid,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1234,6 +1924,26 @@ Raghava took up the missile of Air-god and hit down the remaining demons. [1-30-
 
 Hurling the _Āgneyāstra_ into Subāhu’s chest, Rāma strikes him dead upon the ground (_sa viddhaḥ prāpatad bhuvi_—which **Śiromaṇi** glosses as falling on the same ground where his mother Tāṭakā had fallen, _tāṭakāpatanabhūmau_). Taking up the wind-missile (_Vāyavyāstra_), Rāma then destroys the remaining demon followers, where **Tilaka** notes the specific effect of the _Vāyavyāstra_: sweeping the demons far away while destroying them (_dūrotsāraṇapūrvake nāśane vāyavyāstraphalaṃ bodhyam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रतिज्ञातमाह सङ्गृह्येति । सुमहदतिश्रेष्ठमाग्नेयमस्त्रं रघुनन्दनः  
+सुबाहूरसि चिक्षेप तदा विद्धः बाणताडितः स सुबाहुः भुवि ताटकापतनभूमौ  
+प्रापतत् । चशब्दस्तदार्थे
+
+शेषानिति । महायशाः समाधिकरहितयशोविशिष्टः परमोदारो राघवः मुनीनां मुदं  
+प्रमोदमावहन् प्रापयन्सन् वायव्यं वायुदेवताकमस्त्रमादाय गृहीत्वा  
+शेषानुर्वरितान्राक्षसान्निजघान तताड । दूरदेशं प्रचिक्षेपेत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शेषान् वायव्यमादाय निजघान महायशाः ।
+
+राघवः परमोदारो मुनीनां मुदमावहन् ॥ २२ ॥
+
+निजघानेति । दूरोत्सारणपूर्वकविनाशनं वायव्यास्त्रफलं, न तूच्चाटनमात्रमिति दर्शितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1243,6 +1953,32 @@ Hurling the _Āgneyāstra_ into Subāhu’s chest, Rāma strikes him dead upon t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having destroyed all those Rākṣasas disturbing sacrifices, Raghu’s descendant was honoured by the saints, even as Indra in day of yore, after having vanquished the Asuras.
+</details>
+
+<details><summary>Griffith</summary>
+
+And all the demons were o'erthrown, 
+The saints no more afraid.
+
+When thus the fiends were slain in fight, 
+Disturbers of each holy rite,
+
+Due honour by the saints was paid 
+To Ráma for his wondrous aid:
+
+So Indra is adored when he 
+Has won some glorious victory.
+
+Success at last the rite had crowned, 
+And Visvámitra gazed around,
+
+And seeing every side at rest, 
+The son of Raghu thus addressed:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1295,6 +2031,20 @@ Having slain all those sacrifice-destroying Rākṣasas (_sa hatvā rākṣasān
 
 Honored by the sages like Indra after his victory over the Asuras, Rāma completes the defense; only when the six-day sacrifice is concluded (_yajñe samāpte_) does Viśvāmitra break his Śrauta vow of silence (_maunitvam_) upon seeing the quarters free of calamity (_nirītikāḥ = nirbādhāḥ_, **Govindarāja**).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । पुरा विजये असुरविजये
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । यज्ञघ्नान्सर्वान्राक्षसान् हत्वा सन्ताड्य वर्तमानः स रघुनन्दनः  
+तत्र तस्मिन्वने ऋषिभिः पूजित आसीत् इति शेषः । तत्र दृष्टान्तः पुराविजये  
+असुरपराभवमूलकदेवकर्तृकविजयप्राप्तौ
+
+इन्द्रो यथा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1304,6 +2054,13 @@ Honored by the sages like Indra after his victory over the Asuras, Rāma complet
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+When the sacrifice had been completed, the mighty ascetic Viśvāmitra, beholding all sides cleared of Rākṣasas, spoke to Kākutstha, saying,
+
+O mighty-armed one, I have obtained my desire; and you have executed your preceptor’s mandate.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1341,6 +2098,22 @@ the great sage Vishvamitra said this to Rama. [1-30-25]
 
 Then, when the sacrifice was duly completed (_atha yajñe samāpte tu_), the great sage Viśvāmitra, beholding all the quarters of the sky freed from calamity (_nirītikā diśo dṛṣṭvā_), spoke these words to Kakutstha’s scion:
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । अथ असुरहननानन्तरमेव यज्ञे समाप्ते सति महामुनिर्विश्वामित्रः  
+निरीतिकाः बाधारहिताः दिशो दृष्ट्वा काकुत्स्थं राममिदं वचनमब्रवीत्ष ।  
+तुशब्द एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ यज्ञे समाप्ते तु विश्वामित्रो महामुनिः ।
+
+निरीतिका दिशो दृष्ट्वा काकुत्स्थमिदमब्रवीत् ॥ २४ ॥
+
+निरीतिकाःनिर्बाधः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1351,6 +2124,22 @@ Then, when the sacrifice was duly completed (_atha yajñe samāpte tu_), the gre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O illustrious hero, you have truly made this a Siddhāśrama. Having thus extolled Rāma, he took Rāma and Lakṣmaṇa, to perform his evening devotions.
+</details>
+
+<details><summary>Griffith</summary>
+
+'My joy, O Prince, is now complete: 
+Thou hast obeyed my will:
+
+Perfect before, this calm retreat 
+Is now more perfect still.' [^gr1_1_32_p2_n1]
+
+[^gr1_1_32_p2_n1]: Certain ceremonies preliminary to sacrifice.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1414,6 +2203,41 @@ vespertine prayers on Sandhya, the goddess of gloaming. [1-30-26]
 **30.26 (guruvacaḥ & Making Siddhāśrama True to Its Name)**
 
 Viśvāmitra acclaims Rāma for fulfilling his father Daśaratha’s command (_guruvacaḥ = pitṛvacaḥ_, **Govindarāja**) and rendering _Siddhāśrama_ true to its name (_satyaṃ kṛtam = anvarthanāmakaṃ kṛtam_, **Tilaka**).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे त्रिंशः सर्गः ॥ ३०  
+॥
+
+कृतार्थ इति । गुरुवचः पितृवचः
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मणिमञ्जीराख्याने  
+बालकाण्डव्याख्याने त्रिंशः सर्गः ॥ ३० ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कृतार्थ इति । त्वया हेतुना कृतार्थोस्मीति चान्वयः । सत्यं कृतम् अन्वर्थनामकं कृतमित्यर्थः
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां बालकाण्डव्याख्यायां त्रिंशः सर्गः ॥ ३० ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह कृतार्थ इति । हे महाबाहो यतस्त्वया गुरुवचः कृतम् । अतः अहं  
+कृतार्थो ऽस्मि । हे महायशः राम इदं सिद्धाश्रमं सत्यं सार्थकम् । किञ्च  
+राक्षसोपद्रवरहितं वनं सत्यलोकवत् कृतं सम्पादितम् ।  
+त्वयेत्यत्राप्याकृष्यते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे त्रिंशः सर्गः
+
+--
+
+सत्यं कृतमिति । अन्वर्थनाम कृतमित्यर्थः । मार्ग(२५)मानः सर्गः
 </details>
 </details>
 

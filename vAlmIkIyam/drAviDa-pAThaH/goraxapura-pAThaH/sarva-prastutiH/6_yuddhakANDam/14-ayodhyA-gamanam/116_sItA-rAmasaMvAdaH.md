@@ -97,6 +97,12 @@ Thus commissioned in return (_pratisamādiṣṭaḥ_), Hanūmān, the son of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Struck down with overwhelming shame 
+She shrank within her trembling frame.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सा तदाश्रुतपूर्वं हि जने महति मैथिली ।  
@@ -143,6 +149,11 @@ before, amidst a large gathering of people, Seetha stood bent low with shame.
 
 Having entered the city of Laṅkā and sought the permission of Vibhīṣaṇa, Hanūmān, duly granted leave (_abhyanujñātaḥ_) by him, [proceeded] to the grove of trees (_vṛkṣavāṭikām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जने महति । महाजनसंनिधावित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -152,6 +163,15 @@ Having entered the city of Laṅkā and sought the permission of Vibhīṣaṇa,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each word of Ráma's like a dart 
+Had pierced the lady to the heart;
+
+And from her sweet eyes unrestrained 
+The torrent of her sorrows, rained.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -204,6 +224,12 @@ Entering in due form (_yathānyāyam_), the monkey (_hariḥ_), already known to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Her weeping eyes at length she dried, 
+And thus mid choking sobs replied:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -260,6 +286,15 @@ Approaching and greeting her with his name (_abhivādya ca_) as she sat joyless 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'Canst thou, a high-born prince, dismiss 
+A hign-born dame with speech like this?
+
+Such words befit the meanest hind, 
+Not princely birth and generous mind,
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं मामसदृशं वाक्यमीदृशं श्रोत्रदारुणम् ।  
@@ -302,6 +337,11 @@ for me, like a common man speaking to a common woman?"
 
 Beholding that mighty Hanūmān arrived, the noble lady (_devī_) remained silent (_tūṣṇīm āsta_) at first; then, gazing upon him and recollecting [who he was], she became filled with joy (_hṛṣṭābhavat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+असदृशं त्वया वक्तुं मया श्रोतुं चायोग्यम् । रूक्षं परुषम्, अतएव श्रोत्रदारुणं श्रवणकटु ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -311,6 +351,15 @@ Beholding that mighty Hanūmān arrived, the noble lady (_devī_) remained silen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+By all my virtuous life I swear 
+I am not what thy words declare.
+
+If some are faithless, wilt thou find 
+No love and truth in womankind?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -357,6 +406,11 @@ in me. I swear to you by my own character."
 
 Beholding her serene and gladdened countenance (_saumyaṃ tasyā mukham_), Hanūmān, the foremost of leapers (_plavagottamaḥ_), began to relate (_ākhyātum upacakrame_) the entire message of Rāma.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथा त्वमवगच्छसि दुष्टेयमिति तथा नास्मि । स्वेन चारित्रेण पातिव्रत्यलक्षणेन ते शपे शपथेन तव प्रत्ययं संपादयिष्ये, ततो मे प्रत्ययं गच्छ ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -374,6 +428,15 @@ Hanūmān proclaims Rāma’s well-being and the slaying of Rāvaṇa with Vibh�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Doubt others if thou wilt, but own 
+The truth which all my life has shown.
+
+If, when the giant seized his prey, 
+Within his hated arms I lay,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -415,6 +478,11 @@ doubt, if I have been actually tested (and found trustworthy) by you."
 
 “O Vaidehī, Rāma is well (_kuśalī_), together with Sugrīva and Lakṣmaṇa (_sahasugrīvalakṣmaṇaḥ_); having accomplished his purpose (_siddhārthaḥ_), slain his enemy, and conquered his foes, he asks after your welfare (_kuśalaṃ cāha_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पृथक्स्त्रीणां प्रचारेण चारित्रदर्शनेन हेतुना जातिं स्त्रीजातिं परिशङ्कसे दुष्टां मन्यसे । इदमनुचितमिति शेषः । यदि ते त्वयाहं परीक्षिता तदेमां शङ्कां त्यज ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -424,6 +492,12 @@ doubt, if I have been actually tested (and found trustworthy) by you."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And felt the grasp I dreaded, blame 
+Fate and the robber, not thy dame.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -468,6 +542,11 @@ Ravana. I was helpless. My adverse fate was to blame on that score."
 
 O noble lady (_devi_), the valiant Rāvaṇa has been slain (_nihataḥ_) by Rāma, aided by Vibhīṣaṇa (_vibhīṣaṇasahāyena_), together with the monkeys and Lakṣmaṇa.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु का ते परीक्षा रक्षोङ्गस्पृष्टायास्तत्राह-यदहमिति । विवशास्वाधीना सती गात्रसंस्पर्शं गतास्मि प्राप्तास्मि । तत्र मे कामकारो न इच्छापूर्वकता न, तत्र बलात्स्पर्शे दैवमेवापराध्यत्यपराधं कारितवत् । दैवमेवात्र कारणं न मेऽत्रापराध इति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -477,6 +556,11 @@ O noble lady (_devi_), the valiant Rāvaṇa has been slain (_nihataḥ_) by Rā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+What could a helpless woman do?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -521,6 +605,11 @@ helpless as I was, with regard to my limbs which had fallen under the sway of an
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 I announce glad tidings (_priyam ākhyāmi_) to you, O lady, and once more I pay you homage (_sabhājaye_); through your spiritual power (_tava prabhāvāt_), O knower of dharma, a great [victory has been won] by Rāma in battle.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वतो दोषजनकं कर्म तु मे नास्तीत्याह-मदधी-
 </details>
 </details>
 
@@ -576,6 +665,19 @@ such ignorance."
 
 This victory has been won, O Sītā; be at ease (_svasthā bhava_), free from feverish grief (_gatajvarā_)! The enemy Rāvaṇa is slain, and Laṅkā too has been brought under control (_vaśīkṛtā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१८ ॥ सुहृल्लोभेन सुहृच्चिरकालस्निग्ध इति लोभो जिघृक्षा यस्य तेन ।  
+१९ ॥ रावणस्य दुष्टेन चक्षुषा कामोपहतनेत्रेण दृष्टाम् । एवं च विषान्नवदग्राह्यामित्यर्थः ।  
+२१ ॥ कृतबुद्धिना निश्चितबुद्धिना । अस्मदीयेषु यत्र कुत्रापि तिष्ठेत्याह-लक्ष्मण इत्यादि ।  
+२२ ॥ यथा वा सुखम् । स्वमातृपितृकुले वेत्यर्थः ।  
+२३ ॥ सर्वलोकस्य मम च त्वयि वृत्तः संदेहो दुर्निवार इत्याह-नहि त्वामित्यादि ।  
+२४ ॥ प्रियार्हश्रवणा । प्रियश्रवणार्हेत्यर्थः । गजेन्द्रहस्ताभिहता वल्लरी यथा तथा बाष्पं मुमोचेत्यर्थः ।  
+२५ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे पञ्चदशाधिकशततमः सर्गः ।  
+११५ ॥ एवमिति ।  
+सहयुगपत्संवृद्धो भावः परस्परानुरागलक्षणस्तेन संसर्गेण चिरकालसहवासेन च यद्यहं ते त्वया गुणवत्त्वेन न विज्ञाता तेन त्वदज्ञानेन हेतुनाहं शाश्वतं हता चिरकालं दुःखमग्ना कृता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -585,6 +687,20 @@ This victory has been won, O Sītā; be at ease (_svasthā bhava_), free from fe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+My heart was mine and still was true,
+
+Why when Hanúmán sent by thee 
+Sought Lanká's town across the sea,
+
+Couldst thou not give, O lord of men, 
+Thy sentence of rejection then?
+
+Then in the presence of the chief 
+Death, ready death, had brought relief,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -628,6 +744,11 @@ was still in Lanka, was not abandoned then itself?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 ‘Indeed, by me, sleepless (_alabdhanidreṇa_) and resolute in winning your deliverance (_tava nirjaye_), this vow (_pratijñaiṣā_) has been fulfilled (_vinistīrṇā_) after binding a causeway across the great ocean.’
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अवलोककः । अवलोकितुमन्वेष्टुमित्यर्थः । तदा किं न त्वया विसर्जिता पुनरङ्गीकाराभावं किमिति न श्राविता ।
 </details>
 </details>
 
@@ -684,6 +805,11 @@ hearing the message (conveying your desertion) before the eyes of the monkey."
 
 No trepidation (_sambhramaḥ_) should be felt by you while dwelling in Rāvaṇa’s abode; for this sovereignty of Laṅkā (_laṅkaiśvaryam_) has been made subject to Vibhīṣaṇa (_vibhīṣaṇavidheyam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदोक्तौ को विशेषस्तत्राह—प्रत्यक्षमिवि । एवं च तदैव जीवत्यागे एतावत्पर्यन्तं महती त्वद्वियोगव्यथा न स्यादिति भावः ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -701,6 +827,18 @@ Overwhelmed with joy at the tidings of her husband’s victory, Sītā falls mom
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Nor had I nursed in woe and pain 
+This lingering life, alas in vain.
+
+Then hadst thou shunned the fruitless strife 
+Nor jeopardied thy noble life,
+
+But spared thy friends and bold allies 
+Their vain and weary enterprise.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -745,6 +883,11 @@ have your friends been put to such fruitless hardship."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Therefore take heart (_āśvasihi_) confidently (_visrabdham_), for you dwell in your own home (_svagṛhe parivartase_); and this [Vibhīṣaṇa] approaches, delighted and eager to behold you (_tvaddarśanasamutsukaḥ_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जीवितं संशये न्यस्य युद्धे जयस्य संदिग्धत्वात्संशये प्रतिष्ठाप्य योऽयं वृथा श्रमः कृतः स न कर्तव्यः स्यात् । तथा विफलः सुहृज्जनपरिक्लेशश्च न कर्तव्यो भवेत् ।
 </details>
 </details>
 
@@ -798,6 +941,11 @@ conforming yourself to just an emotion of anger."
 
 Thus addressed, that noble lady Sītā, whose countenance resembled the moon (_śaśinibhānanā_), was obstructed by overwhelming joy (_praharṣeṇāvaruddhā_) and could not utter a word (_vyāhartuṃ na śaśāka ha_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्त्रीत्वमेव प्राकृतसाधारणस्त्रीजातिरेव पुरस्कृतं चिन्तिता ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -807,6 +955,12 @@ Thus addressed, that noble lady Sītā, whose countenance resembled the moon (_�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Is all forgotten, all? my birth, 
+Named Janak's child, from fostering earth?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -848,6 +1002,11 @@ actually from the earth. My sacred birth of such a high degree, was not honoured
 
 Then the foremost of monkeys (_harivaraḥ_) spoke to Sītā, who was making no reply (_apratijalpatīm_): “What are you pondering, O lady, and why do you not speak to me?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मेऽपदेशो वैदेहीत्यादिव्यवहारो जनकाज्जनकयज्ञभूमिसंबन्धमात्रात् । नोत्पत्तिर्जनकादित्यनुकर्षः । कुतस्तर्हि सा तत्राह—वसुधातलात् । एवं मनुष्ययोन्यनुत्पत्तिरप्राकृतस्त्रीत्वोपपादिकोक्ता । तथा मे बहुमानार्हं वृत्तं चारित्रं च ते त्वया न पुरस्कृतम्परित्यागे हेतुत्वेन न विचारितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -857,6 +1016,18 @@ Then the foremost of monkeys (_harivaraḥ_) spoke to Sītā, who was making no 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+That day of triumph when a maid 
+My trembling hand in thine I laid?
+
+My meek obedience to thy will, 
+My faithful love through joy and ill,
+
+That never failed at duty's call--
+O King, is all forgotten, all?'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -900,6 +1071,11 @@ My devotion, my chastity and all have been ignored by you."
 
 Thus addressed by Hanūmān, Sītā, ever steadfast in the path of dharma (_dharmapathe sthitā_), spoke in a voice choked with tears (_bāṣpagadgadayā girā_), supremely pleased:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किं च बाल्ये कृतं धर्मप्रजोद्देश्यकं पाणिग्रहणमपि त्वया परित्यागेन प्रमाणीकृतम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -909,6 +1085,12 @@ Thus addressed by Hanūmān, Sītā, ever steadfast in the path of dharma (_dhar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To Lakshman then she turned and spoke 
+While sobs and sighs her utterance broke:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -958,6 +1140,12 @@ sad and engaged in thoughtfulness (as follows):
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Sumitrá's son, a pile prepare, 
+'My refuge in my dark despair.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1050,6 +1238,11 @@ abandoned amidst an assembly of men, by my husband who was not satisfied with my
 
 Nor do I behold even upon the earth (_pṛthivyām api_), O gentle monkey (_saumya vānara_), anything comparable (_sadṛśam_) at this announcement of glad tidings (_yat priyākhyāne_) which, having been given to you, would bring me satisfaction (_bhavet sukham_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गुणैरप्रीतेन भर्त्रा जनसंसदि त्यक्ताया या गतिः क्षमा तां गतिं गन्तुं हव्यवाहनं प्रवेक्ष्ये । ‘अप्रीतस्य गुणैर्भर्तुः’ इति पाठान्तरम् । तत्रापि शेषे षष्ठी ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1059,6 +1252,15 @@ Nor do I behold even upon the earth (_pṛthivyām api_), O gentle monkey (_saum
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I will not live to bear this weight 
+Of shame, forlorn and desolate.
+
+The kindled fire my woes shall end 
+And be my best and surest friend.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1112,6 +1314,12 @@ Neither silver (_hiraṇyam_), nor gold (_suvarṇam_), nor manifold jewels, nor
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+His mournful eyes the hero raised 
+And wistfully on Ráma gazed,
+</details>
+
 <details><summary>मूलम्</summary>
 
 स विज्ञाय मनश्छन्दं रामस्याकारसूचितम् ।  
@@ -1149,6 +1357,11 @@ face, that valiant Lakshmana prepared a pyre, in deference to the wishes of Rama
 
 Thus addressed by Vaidehī, the leaper (_plavaṃgamaḥ_), standing before Sītā (_sītāyāḥ pramukhe sthitaḥ_) with joined palms out of joy (_pragṛhītāñjalir harṣāt_), replied:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मनश्छन्दं मनोभिप्रायम् । आकारसूचितं भ्रूभङ्गाद्याकारसूचितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1158,6 +1371,12 @@ Thus addressed by Vaidehī, the leaper (_plavaṃgamaḥ_), standing before Sīt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+In whose stern look no ruth was seen, 
+No mercy for the weeping queen.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1206,6 +1425,12 @@ world.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No chieftain dared to meet those eyes, 
+To pray, to question or advise.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1258,6 +1483,17 @@ This speech of yours, O gentle lady (_saumye_), rich in substance (_sāravat_) a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The word was passed, the wood was piled 
+And fain to die stood Janak's child.
+
+She slowly paced around her lord. The Gods with reverent act adored,
+
+Then raising suppliant hands the dame 
+Frayed humbly to the Lord of Flame;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1322,6 +1558,15 @@ Sītā extols Hanūmān’s eightfold intelligence and noble virtues as worthy o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'As this fond heart by virtue swayed 
+From Raghu's son has never strayed,
+
+So, universal witness, Fire 
+Protect my body on the pyre,
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथा मे हृदयं नित्यं नापसर्पति राघवात् ।  
@@ -1357,6 +1602,12 @@ world, protect me from all sides."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing that speech of his, Maithilī, the daughter of Janaka, then spoke a still more auspicious word (_śubhataraṃ vākyam_) to the son of the Wind-god (_pavanātmajam_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नमिति । परैर्ग्रहीतुमशक्यमित्यर्थः । पराधीनेषु परैर्ग्रहीतुं शक्येषु दैवाधीनेषु च । यस्याश्छायास्मि तदधीनानि गात्राणि । तयैव तदर्थमेवैषां निर्माणात् । हृदयं तु तदीयमेवात्रापीति भावः ।  
+राघवः शुद्धचारित्रामदुष्टामेव मां यदि दुष्टां जानाति, अहं तथा चेददुष्टा चेत्पावको मां सर्वतः पातु ।
 </details>
 </details>
 
@@ -1457,6 +1708,11 @@ the virtues, so let the fire-god protect me."
 
 You are the praiseworthy (_ślāghanīyaḥ_), supremely righteous son of the Wind-god (_anilasya sutaḥ_); strength (_balam_), valor (_śauryam_), scriptural learning (_śrutam_), vigor (_sattvam_), prowess (_vikramaḥ_), and supreme dexterity (_dākṣyam uttamam_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीय आदिकाव्ये युद्धकाण्डे षोडशाधिकशततमः सर्गः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1527,6 +1783,15 @@ spiritedness (_tejaḥ_), forbearance (_kṣamā_), fortitude (_dhṛtiḥ_), st
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+As Raghu's son has idly laid 
+This charge on Sítá, hear and aid.'
+
+She ceased: and fearless to the last 
+Within the flame's wild fury passed.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवमुक्त्वा तु वैदेही परिक्रम्य हुताशनम् ।  
@@ -1578,6 +1843,12 @@ Then, unflurried (_asambhrāntaḥ_) and humble in demeanor (_vinītavat_), stan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then rose a piercing cry from all 
+Dames, children, men, who saw her fall
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1638,6 +1909,12 @@ Recalling how the hideous Rākṣasīs repeatedly reviled Sītā in the Aśoka g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Adorned with gems and gay attire 
+Beneath the fury of the fire.
+</details>
 
 <details><summary>मूलम्</summary>
 

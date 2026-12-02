@@ -54,6 +54,12 @@ Mindful of Bharata's vow, Rāma dispatches Hanūmān ahead to Śṛṅgaverapura
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then, reverent hand to hand applied, 
+Thus Bharat to his brother cried:
+</details>
+
 <details><summary>मूलम्</summary>
 
 शिरस्यञ्जलिमाधाय कैकेयीनन्दिवर्धनः ।  
@@ -111,6 +117,12 @@ Having gazed toward Ayodhyā (_ayodhyāṃ tu samālokya_), Rāghava—Rāma of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+'Thy realm, O King, is now restored, 
+Uninjured to the rightful lord.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पूजिता मामिका माता दत्तं राज्यमिदं मम ।  
@@ -148,6 +160,11 @@ it to me then, in the same way I am giving it to you again.
 
 Having reflected, the wise and resplendent prince cast his gaze (_dṛṣṭiṃ nyapātayat_) upon the monkeys and spoke to the leaper Hanūmān:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वया मामिका माता पूजिता । तदुक्तवनवासानुष्ठानात् । मया चित्रकूटे तव समर्पितमिदं राज्यं त्वं पुनश्चित्रकूट एव मम दत्तवान्, तत्पुनस्तुभ्यमहं ददामि । ननु कथं दत्तस्य पुनर्दानं तत्राह—यथेति । यथा त्वं मदत्तं राज्यं मह्यमददास्तथा मयापि त्वद्दत्तं तुभ्यं दीयते इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -157,6 +174,12 @@ Having reflected, the wise and resplendent prince cast his gaze (_dṛṣṭiṃ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+This feeble arm with toil and pain, 
+The weighty charge could scarce sustain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -200,6 +223,11 @@ carried forward by a strong bull all alone."
 
 “Proceeding swiftly in haste (_tvarito gatvā śīghram_) to Ayodhyā, O best of leapers (_plavagasattama_), ascertain whether the people in the royal palace (_nṛpatimandire_) are thriving in well-being (_kuśalī_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ननु त्वद्दत्तराज्यभोगमहं करिष्यामि, राज्यं तु त्वमेव पालयेत्यत्राह—धुरमिति । एकाकिना स्वसमानधूर्वहबलीवर्दान्तररहितेन बलीयसा वृषभेण बलीवर्देन न्यस्तां क्षिप्तां किशोरवत्पार्श्ववर्तिवडवा बालवत्सो यथा वोढुं नोत्सहते, तथा गुरुं राज्यस्य भारं वोढुं नाहमुत्सहे ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -209,6 +237,12 @@ carried forward by a strong bull all alone."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And the great burthen wellnigh broke 
+The neck untrained to bear the yoke.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -248,6 +282,11 @@ of water.
 
 “Upon reaching Śṛṅgaverapura, convey from my word an inquiry of welfare (_brūhi kuśalam_) to Guha, the lord of the Niṣādas (_niṣādādhipatim_), who ranges the deep forest (_gahanagocaram_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नोत्सहे इत्यत्र हेतुमाह—वारीति । महता वारिवेगेन भिन्नः क्षरन्सेतुर्यथा दुर्निबन्धो बद्धुमशक्यः, एवमसंवृतमशक्यसंवरफ़्रोन्त् राज्यच्छिद्रं चोरादिनिबन्धनं
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -257,6 +296,15 @@ of water.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The royal swan outspeeds the crow: 
+The steed is swift, the mule is slow,
+
+Nor can my feeble feet be led 
+O'er the rough ways where thine should tread.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -322,6 +370,12 @@ Rāma instructs Hanūmān to recount to Bharata all that has befallen him—from
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now grant what all thy subjects ask: 
+Begin, O King, thy royal task.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -395,6 +449,22 @@ servants. You can understand the meaning."
 
 **8:** “and [relate to him] the abduction of Vaidehī (_haraṇaṃ cāpi vaidehyāḥ_) by the mighty Rāvaṇa, my alliance and conference (_saṃvādam_) with Sugrīva, and the slaying of Vālin in battle;
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यशो जातम्, अत एषा यशस्विन्येव ।  
+५१ ॥ व्याकोशानि विकसितानि ।  
+५३ ॥ एतदेतावत्कालं मया रक्षितं न्यासभूतं मयि स्थितं राज्यं मया ते निर्यातीतं तुभ्यं निवेदितम् ।  
+५६ ॥ विभीषणश्च बाष्पं मुमोच । ईदृशा अपि भ्रातरः सन्तीत्यानन्देन स्वस्य तद्वैपरीत्यजशोकेन च ।  
+६२ ॥ पुरोहितस्यात्मसखस्येति । वसिष्ठपुत्रस्य सुयज्ञस्येत्यर्थः । ऽआत्मसमस्यऽ इति पाठान्तरम् । ब्रह्मज्ञत्वादिति भावः । वसिष्ठस्येत्यर्थ इति तीर्थः ।  
+६३ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे सप्तविंशाधिकशततमः सर्गः ।  
+शिरसीति ।  
+तव मार्ग रक्षणीयरक्षणचातुर्यम् ।
+
+अन्तर्निवेशने गृहारामे कश्चिद्वृक्ष आरोपितः, स महत्त्वादिगुणविशिष्टश्च जातः, ततः स पुष्पितो भूत्वा फलान्यदर्शयन्यदि विशीर्येत विशीर्णपुष्पो वा स्वरूपतो वा विशीर्णो भवति, ततोऽस्य फलस्य हेतोर्येन रोपितः स तदा रोपणादिक्लेशस्यार्थं फलं नानुभवेदिति स यथा वृथाप्रयासः ।
+
+एषोपमा तव । हे महाबाहो, यदि त्वं भक्तानभृत्यानस्मान्न शाधि । तदेति शेषः । तमर्थं त्वं वेत्तुमर्हसि । अन्यापदेशवचनार्थमित्यर्थः । राज्ञा प्रजापालनार्थं महता यत्नेनोत्पाद्य संवर्धितेन त्वया प्रजापालनं संपादनीयम्, तदकरणे तु तादृशवृक्षतुल्यस्त्वमिति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -404,6 +474,15 @@ servants. You can understand the meaning."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Now let our longing eyes behold 
+The glorious rite ordained of old,
+
+And on the new-found monarch's head 
+Let consecrating drops be shed.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -446,6 +525,11 @@ splendour, shining brilliantly at noon.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “and the search for Maithilī (_maithilyanveṣaṇam_), and how she was found by you after leaping across (_laṅghayitvā_) the imperishable lord of rivers (_āpagāpatim avyayam_) of vast waters;
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यदेवमतः—जगदद्येत्यादि ।
 </details>
 </details>
 
@@ -504,6 +588,11 @@ sweet invocation of songs.
 
 “the march up to the ocean (_upayānaṃ samudrasya_) and the manifestation of the Ocean-god (_sāgarasya ca darśanam_), how the causeway was caused to be built (_yathā ca kāritaḥ setuḥ_), and how Rāvaṇa was slain;
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तूर्यघोषादिभी राजोपचारैः प्रतिबुद्ध्यस्व शेष्व चेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -513,6 +602,12 @@ sweet invocation of songs.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He ceased: victorious Ráma bent 
+His head in token of assent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -556,6 +651,11 @@ so far as the earth is spread out."
 
 “the bestowal of boons (_varadānam_) by Mahendra, Brahmā, and Varuṇa, and my reunion with my father (_pitrā mama samāgamam_) through the grace of Mahādeva (_mahādevaprasādāc ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चक्रं ज्योतिश्चक्रं यावदावर्तते । अनेन कालावधिरुच्यते । यावती च वसुंधरेति देशावधिरुच्यते ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -565,6 +665,12 @@ so far as the earth is spread out."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He sat, and tonsors trimmed with care 
+His tangles of neglected hair
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -605,6 +711,11 @@ his words saying "Be it so" and sat on an auspicious seat.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And report to Bharata, O gentle one (_saumya_), that I have arrived near at hand (_upayātaṃ ca mām_), accompanied by the king of the _rākṣasas_ [Vibhīṣaṇa] and by the lord of the monkeys [Sugrīva]:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रतिजग्राह । भरतस्य वच इति शेषः ।
 </details>
 </details>
 
@@ -666,6 +777,11 @@ can do their work with a good speed, encircled Rama all round.
 
 “‘Having vanquished his hosts of foes (_jitvā śatrugaṇān_) and won peerless renown (_anuttamaṃ yaśaḥ_), Rāma draws nigh (_upāyāti_) with his purpose richly fulfilled (_samṛddhārthaḥ_), accompanied by his friends of mighty strength.’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्मश्रुवर्धनाः । तच्छेदका नापिता इत्यर्थः । ऽवर्धनच्छेदनेऽथ द्वे आनन्दनसभाजनेऽ इत्यमरः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -677,6 +793,12 @@ can do their work with a good speed, encircled Rama all round.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, duly bathed, the hero shone 
+With all his splendid raiment on.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -730,6 +852,11 @@ of various colours and clothed in costly raiment.
 
 **15:** “And all the circumstances (_sarve ca vṛttāntāḥ_) and inner dispositions (_iṅgitāni_) of Bharata are to be discerned according to truth (_tattvena_) through the color of his face (_mukhavarṇena_), his gaze (_dṛṣṭyā_), and his spoken words (_vyābhāṣitena ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वं त्विति । अत्र भरतलक्ष्मणयोः स्नानाद्यभिधानकाले शत्रुघ्नस्य तदनभिधानं तु स्नानकारयितृत्वात् । उपलक्षणं वा ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -776,6 +903,13 @@ arrangements for personal adornment of Rama and Lakshmana.
 
 “For whose mind (_kasya manaḥ_) would an ancestral kingdom (_pitṛpaitāmahaṃ rājyam_), abounding in every desired object (_sarvakāmasamṛddham_) and thronged with elephants, horses, and chariots (_hastyaśvarathasaṃkulam_), not sway (_nāvartayet_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इक्ष्वाकुकुलवर्धनः शत्रुघ्नः ।
+
+प्रतिकर्मालंकरणम् । आत्मनैव न सैरन्ध्रीहस्तेनेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -785,6 +919,12 @@ arrangements for personal adornment of Rama and Lakshmana.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Sitá with the matrons' aid 
+Her limbs in shining robes arrayed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -874,6 +1014,11 @@ zeal all the wives of monkeys.
 
 “Having ascertained his mind (_buddhim_) and his firm resolve (_vyavasāyam_), O monkey, pray return swiftly (_kṣipram āgantum arhasi_) while we have not yet traveled far (_yāvan na dūraṃ yātāḥ smaḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शोभनमलंकरणम् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -891,6 +1036,12 @@ Assuming a human form, Hanūmān springs into the sky like Garuḍa, crosses the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sumantra then, the charioteer, 
+Drew, ordered by S'atrughnu near,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -928,6 +1079,11 @@ appearance, yoking chariot to horses which were completely beautiful in all resp
 
 Thus commissioned (_iti pratisamādiṣṭaḥ_), Hanūmān, the son of the Wind-god (_mārutātmajaḥ_), assuming a human form (_mānuṣaṃ dhārayan rūpam_), set forth in haste toward Ayodhyā.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभिचक्राम समीपमाजगाम ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -937,6 +1093,12 @@ Thus commissioned (_iti pratisamādiṣṭaḥ_), Hanūmān, the son of the Wind
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And stayed within the hermit grove 
+The chariot and the steeds he drove.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1035,6 +1197,11 @@ started.
 
 Having leaped across the aerial path of the birds (_vihagendrālayam_), the auspicious pathway of the Manes (_pitṛpatham_), and having passed beyond the awesome confluence of the Gaṅgā and the Yamunā (_gaṅgāyamunayor bhīmaṃ samāgamam_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दिव्यनिभैर्दिव्यकान्तिभिर्वस्त्रैर्युक्तौ जग्मतुः । रथस्थं राममनुजग्मतुरित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1044,6 +1211,12 @@ Having leaped across the aerial path of the birds (_vihagendrālayam_), the ausp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Therein Sugríva's consorts, graced 
+With gems, and Ráma's queen were placed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1097,6 +1270,12 @@ the valorous Hanūmān reached Śṛṅgaverapura and, approaching Guha, spoke t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+All fain Ayodhyá to behold: 
+And swift away the chariot rolled.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अयोध्यायां च सचिवा राज्ञो दशरथस्य च ।  
@@ -1135,6 +1314,11 @@ front, planned everything meaningfully.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Your friend Rāma of the Kakutstha line (_kākutsthaḥ_), of unfailing valor (_satyaparākramaḥ_), together with Sītā and with Sumitrā&#x27;s son (_sasītaḥ saha saumitriḥ_), has inquired after your welfare (_tvāṃ kuśalam abravīt_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अयोध्यायां चेति । तस्मिन्नन्तरे इत्यादिः । पुरोहितं वासष्ठम् । अर्थवत्प्रयोजनोत्तमवत् । रामाभिषेकोपयुक्तमशेषविचारं चक्रुरित्यर्थः ।
 </details>
 </details>
 
@@ -1187,6 +1371,11 @@ advancement and the prosperity of the City.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Having spent today—the night of the fifth lunar day (_pañcamīm adya rajanīm_)—at the word of the sage, and having taken leave of Bharadvāja (_bharadvājābhyanujñātam_), you shall behold Rāghava right here (_atraiva_) [or without delay]!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह—अ-
 </details>
 </details>
 
@@ -1242,6 +1431,12 @@ great-souled Rama, worthy of victory."
 
 Having spoken thus, Hanūmān of mighty splendor (_mahātejāḥ_), the hair on his body bristling with joy (_samprahṛṣṭatanūruhaḥ_), sprang aloft (_utpapāta_) with tremendous velocity (_mahāvegāt_), swift and heedless of fatigue (_avicārayan_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दुर्निबन्धनं बद्धुमशक्यमित्येव मन्ये । अहमिति शेषः ।  
+तदेवाह—सर्वमेवेति । कर्तुमर्हथेति भृत्यान्प्रत्युक्तिः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1295,6 +1490,11 @@ with an intention to see Rama.
 
 He beheld Rāmatīrtha and the River Vālukinī, as well as the Varūthī, the Gomatī, and the awesome Śāla forest (_bhīmaṃ śālavanam_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ते नागराः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1304,6 +1504,12 @@ He beheld Rāmatīrtha and the River Vālukinī, as well as the Varūthī, the G
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Like Indra Lord of Thousand Eyes, 
+Drawn by fleet lions through the skies,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1383,6 +1589,20 @@ reached the blossoming trees (_drumān phullān_) standing near Nandigrāma, loo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Thus radiant in his glory showed 
+King Ráma as he homeward rode,
+
+In power and might unparalleled. The reins the hand of Bharat held.
+
+Above the peerless victor's head 
+The snow-white shade S'atrughna spread,
+
+And Lakshman's ever-ready hand 
+His forehead with a chourie fanned.
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्वेतं च वालव्यजनं जगृहे परितः स्थितः ।  
@@ -1435,6 +1655,12 @@ brilliantly like the moon.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Vibhishan close to Lakshman's side 
+Sharing his task a chourie plied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1500,6 +1726,12 @@ Beholding Bharata ruling the earth from behind Rāma's sandals like Dharma incar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Sugríva on S'atrunjay came, 
+An elephant of hugest frame:
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः शत्रुञ्जयं नाम कुञ्जरं पर्वतोपमम् ।  
@@ -1552,6 +1784,15 @@ subsisting on fruits and roots (_phalamūlāśinam_), self-subdued (_dāntam_), 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Nine thousand others bore, behind, 
+The chieftains of the Vánar kind
+
+All gay, in forms of human mould, 
+With rich attire and gems and gold.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नव नागसहस्राणि ययुरास्थाय वानराः ।  
@@ -1597,6 +1838,15 @@ restrained in speech (_niyatam_), his soul absorbed in meditation (_bhāvitātm�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus borne along in royal state 
+King Rama reached Ayodhya's gate
+
+With merry noise of shells and drums 
+And joyful shouts, He comes, he comes,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1802,6 +2052,12 @@ Hanūmān announces that Rāma has slain Rāvaṇa, recovered Sītā, and is app
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+A Brahman host with solemn tread, 
+And kine the long procession led,
+</details>
+
 <details><summary>मूलम्</summary>
 
 स पुरोगामिभिस्तूर्यैस्तालस्वस्तिकपाणिभिः ।  
@@ -1854,6 +2110,12 @@ Swastika-musical instruments in their hands walking in front and uttering auspic
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And happy maids in ordered bands 
+Threw grain and gold with liberal hands.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2076,6 +2338,15 @@ Embracing Hanūmān and bathing him in tears of joy, Bharata offers him a hundre
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Neath gorgeous flags that waved in rows 
+On towers and roofs and porticoes.
+
+Mid merry crowds who sang and cheered 
+The palace of the king they neared.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततो ह्यभ्युच्छ्रयन् पौराः पताकाश्च गृहे गृहे ।  
@@ -2133,6 +2404,20 @@ Embracing the monkey in eager haste (_kapim āliṅgya sambhramāt_), the glorio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Raghu's son to Bharat, best 
+Of duty's slaves, these words addressed:
+
+'Pass onward to the monarch's hall. The high-souled Vánars with thee call,
+
+And let the chieftains, as is meet, 
+The widows of our father greet.
+
+And to the Vánar king assign 
+Those chambers, best of all, which shine
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2197,6 +2482,12 @@ words to Bharata, the foremost among the righteous:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+With lazulite and pearl inlaid, 
+And pleasant grounds with flowers and shade,'
+</details>
+
 <details><summary>मूलम्</summary>
 
 तच्च मद्भवनं श्रेष्ठं साशोकवनिकं महत् ।  
@@ -2242,6 +2533,20 @@ consisting of pearls and cat's eye-gems to Sugreeva for his stay."
 
 “golden-complexioned (_hemavarṇāḥ_) women with shapely noses and thighs (_sunāsorūḥ_) and faces as gentle as the moon (_śaśisaumyānanāḥ_), endowed with every ornament (_sarvābharaṇasampannāḥ_) and blessed with noble lineage and birth (_sampannāḥ kulajātibhiḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शोक इत्यादि । अशोकादयो रामवृद्धयर्थं नगरस्य च वृद्ध्यर्थं संगता मन्त्रयन्नमन्त्रयन् ।  
+२५ ॥ मन्त्रिणः पुरोहितश्चैवं संदिश्य निर्ययुः ।  
+२७ ॥ लक्ष्मणे व्यजनं तालवृन्तमयम् ।  
+२८ ॥ अपरं श्वेतं वालव्यजनं विभीषणो जगृहे ।  
+३१ ॥ नवनागसहस्राणि । नवसहस्रसंख्याकगजानित्यर्थः ।  
+३२ ॥ शङ्खशब्दप्रणादैः । शङ्खशब्दैर्जनानां हर्षप्रणादैश्चेत्यर्थः । तदुक्तं पाद्मे—‘आगतो रावणद्वेषी कुम्भकर्णखरान्तकः । अतिकायेन्द्रजिच्छेत्ता महर्षिजनरक्षकः ॥ समाप्तदेवताकार्यः सीतेशो लक्ष्मणानुजः । सत्यैकरतः शास्ता परदारसहोदरः ॥ सुग्रीवराज्यदो धन्वी रावणानुजराज्यदः । शरणागतसंत्राता धर्मस्थापनतत्परः ॥ रामो दाशरथिः श्रीमान्भगवान्भरताग्रजः । शरण्यो राम इत्येवं शुश्रुवे काहलध्वनिः ॥ ’ इति ।  
+३४ ॥ ते नागरा वर्धयित्वा । आशीर्भिरिति शेषः ।  
+३६ ॥ तूर्यैस्तूर्यवादकैः । स्वस्तिकश्च तालवदेव करतलधार्यः । मङ्गलानि प्रव्याहरद्भिरित्यन्वयः ।  
+३७ ॥ अक्षतादिकं मङ्गलार्थम् । जातरूपमक्षतम् । संपादितहारिद्रादिवर्णविशेषमित्यर्थः । अक्षतादीनां पुरतो यानं तद्ग्राहिपुरुषद्वारा ।  
+४१ ॥ अभ्युच्छ्रयन्नभ्युदश्रयन् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2251,6 +2556,12 @@ consisting of pearls and cat's eye-gems to Sugreeva for his stay."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He ceased: and Bharat bent his head; 
+Sugriva by the hand he led
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2298,6 +2609,15 @@ Having heard from that hero among monkeys (_kapipravīrasya_) of Rāma&#x27;s wo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+And passed within the palace where 
+Stood couches which S'atrughna's care,
+
+With robes and hangings richly dyed, 
+And burning lamps, had seen supplied.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततस्तैलप्रदीपांश्च पर्यङ्कास्तरणानि च ।  
@@ -2328,6 +2648,11 @@ Having heard from that hero among monkeys (_kapipravīrasya_) of Rāma&#x27;s wo
 Thereupon, some men as ordered by Shatrughna, quickly brought oil lamps, beds as
 also mats and entered the house.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततः शत्रुघ्नेन प्रयोदिता राजभवनरक्षका अभ्यन्तरप्रदेशप्रदर्शनार्थं तैलप्रदीपान्गृहीत्वा भरतसुग्रीवयोः पुरः प्रविविशुः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2337,6 +2662,15 @@ also mats and entered the house.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Bharat spake: 'I pray thee, friend, 
+Thy speedy messengers to send,
+
+Each sacred requisite to bring 
+That we may consecrate our king.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2368,6 +2702,11 @@ Rama; *prabho* = O capable person!.
 Bharata of great splendour spoke to Sugreeva as follows: "O capable person! Order
 the messengers to make arrangements for Rama's coronation."
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उवाचेति । रामभवनप्रदर्शनानन्तरमिति शेषः । राघवानुजो भरतः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2377,6 +2716,12 @@ the messengers to make arrangements for Rama's coronation."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sugriva raised four urns of gold, 
+The water for the rite to hold,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2408,6 +2753,11 @@ to four leaders of monkeys.
 Sugreeva then gave four golden jars encrusted with jewels, to four leaders of
 monkeys.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चतुर्णां चतुःसागरगामिनां जाम्बवदादीनाम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2417,6 +2767,12 @@ monkeys.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And bade four swiftest Vánars flee 
+And fill them from each distant sea.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2453,6 +2809,11 @@ filled with; oceans respectively.
 
 "O monkeys! Get ready in such a way that you await my orders tomorrow at dawn, with
 your water-jars filled with water from the four oceans respectively."
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चतुर्णां सागराम्भसां तैः पूर्णैर्घटैः सहिताः प्रत्यूषसमये यथास्मान्प्रतीक्षध्वं प्रतीक्षिष्यध्वं तथा कुरुतेति योजना ।
 </details>
 </details>
 
@@ -2505,6 +2866,12 @@ ordered by Sugreeva, leapt quickly into the sky.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then east and west and south and north 
+The Vánar envoys hastened forth.
+</details>
+
 <details><summary>मूलम्</summary>
 
 जाम्बवांश्च हनूमांश्च वेगदर्शी च वानरः ।  
@@ -2525,6 +2892,13 @@ _________________
 
 जाम्बवन्त, हनुमन्त, वेगदर्शि(गवय) मत्तु ऋषभ-इवरॆल्ल वानररु नाल्कु समुद्रगळिन्द मत्तु ऐदु नूरु नदिगळिन्द अनेक स्वर्णकलश जलवन्नु तुम्बि तन्दरु.॥52½॥
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+जाम्बवांश्चेति । अत्र चकारैः सुषेणगवयादिपञ्चशतवानरपरिग्रहः । तद्वक्ष्यति—नदींशातानां पञ्चानामिति । अतएव सुषेणगवययोः समुद्रजलाहर्तृत्वेन वक्ष्यमाणेण न विरोधः ।
+
+आनिलो हनूमान् । तत्प्रसिद्धं नदीतीर्थसागराणां जलम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2534,6 +2908,14 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each in swift flight an ocean sought 
+And back through air his treasure brought,
+
+And full five hundred floods beside
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2576,6 +2958,11 @@ with water. They brought water from five hundred rivers with those jars.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Pure water for the king supplied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2704,6 +3091,11 @@ in a large jar set with jewels.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then girt by many a Bráhman sage,
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततस्तैर्वानरश्रेष्ठैरानीतं प्रेक्ष्य तज्जलम् ॥ ५७ ॥  
@@ -2762,6 +3154,11 @@ Then, Shatrughna, accompanied by the counsellors, reported to Vasishta, their ch
 priest and his friends, about that water intended for Rama's coronation brought by those foremost
 of monkeys.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्रेष्ठाय पुरोहिताय वसिष्ठाय ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2771,6 +3168,14 @@ of monkeys.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Vasishtha, chief for reverend age, 
+High in a throne with jewels graced
+
+King Ráma and his Sitá placed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2808,6 +3213,11 @@ occupy; *sasiitam* = along with Seetha; ratnamaye precious stones.
 The elderly Vasistha, with diligence, along with other brahmins on his side,
 prevailed upon Rama duly to occupy along with Seetha, on a seat made of precious stones.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रयततः प्रयत्नवान् । रत्नमये पीठे रत्नसिंहासने । ससीतं सीतासहितम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2819,6 +3229,19 @@ prevailed upon Rama duly to occupy along with Seetha, on a seat made of precious
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There by Jábáli, far revered,
+
+Vijay and Kasyap's son appeared; 
+By Gautam's side Kátváyan stood,
+
+And Vámadeva wise and good, 
+Whose holy hands in order shed
+
+The pure sweet drops on Ráma's head.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2861,6 +3284,11 @@ Rama the tiger among men, with clear and fragrant water, as the eight Vasus*
 the moon, 4. Dhara, 5. Anila, the wind, 6. Pavaka the fire, 7. Pratyusha, the Dawn , 8. Prabhasa
 the Light.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रसन्नेन निर्मलेन सकलवैदिकमन्वमन्वितत्वादतिपवित्रेण च सलिलेन नरव्याघ्रमभ्यषिञ्चन् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2872,6 +3300,22 @@ the Light.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then priests and maids and warriors, all
+
+Approaching at Vasishtha's call, 
+With sacred drops bedewed their king,
+
+The centre of a joyous ring, 
+The guardians of the worlds, on high,
+
+And all the children of the sky 
+From herbs wherewith their hands were filled
+
+Bare juices on his brow distilled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2924,6 +3368,13 @@ officiating as priests and by virgins, ministers, warriors, as well as merchants
 of all kinds of medicinal herbs, with the four gods the guardians of the worlds, standing in the
 air and with all the gods assembled there, sprinkling the sap on Rama.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऋत्विग्भिरित्यादि । अत्र वसिष्ठादयः प्रयोजककर्तारः । कन्याभिः षोडशसंख्याभिः । अभ्यषिञ्चन्नभ्यषेचयन् । ते वसिष्ठादयः । नैगमा वणिजः ।
+
+नभसि स्थितैः सर्वदेवसहितैर्लोकपालदैवतैः सर्वौषधिरसैरम्यषेचयन्वसिष्ठादयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2939,6 +3390,16 @@ air and with all the gods assembled there, sprinkling the sap on Rama.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His brows were bound with glistering gold
+
+Which Manu's self had worn of old, 
+Bright with the flash of many a gem.
+
+His sire's ancestral diadem.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3007,6 +3468,18 @@ shiningly made with most charming jewels of various kinds, and thereafter Rama d
 crown as well as jewels by the great-souled Vasishta and other priests officiating at the
 coronation-ceremony.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+येन किरीटेन मनुरभिषिक्तो युक्तः
+
+ञ्जरेणुभिः । शुद्धीकर्तुमना राजा हनूमन्तमकल्मषम् ॥ विभीषणं च सुग्रीवं गृहं प्रावेशयत्तदा ॥ ऽ इति । आपाततस्तु कौसल्यादिप्रणामकरणं फलमिति भाति । आन्तरं मुख्यं तु पाञ्चोक्तं बोध्यम् । पूर्वं तु रामेणैकान्त एव तद्वन्दनं कृतम्, न तु सर्वसमक्षमिति गम्यते ।  
+अन्ववायो वंशः । येन वसिष्ठेन । तदृंशे राजान उच्यमानगुणायां सभायामभिषेचिताः ।
+
+तस्यां सभायां पीठे दीप्ततेजसं रामं कल्पयित्वोपवेश्य यथाविध्यभिषिच्य ।
+
+पश्चादभिषेकानन्तरं तेन किरीटेन तेन वसिष्ठेन राघवः समयोक्ष्यत संयुक्तः कृतः । ऋत्विग्भिश्च भूषणैः संयुक्तः कृतः । आर्षो लृङ् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3017,6 +3490,11 @@ coronation-ceremony.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Satrughna lent his willing aid
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3045,6 +3523,14 @@ coronation-ceremony.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And o'er him held the regal shade: 
+The monarchs whom his arm had saved
+
+The chouries round his forehead waved.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3100,6 +3586,13 @@ hundred lotuses; *jvalantiim* = and of a shining; *vapuShaa* = form.
 Encouraged by Indra, the lord of celestials, the wind-god presented to Rama, a
 golden garland consisting of a hundred lotuses and which looked shining brilliantly.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शतपुष्करां शतपद्मनिर्मिताम् ।
+
+शक्रप्रचोदित इति । वायुरित्यनुष्वज्यते । वायुद्वारा दिव्यां स्वीयां काञ्चनमालां मुक्ताहारं च भगवान्महेन्द्रो ददावित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3109,6 +3602,17 @@ golden garland consisting of a hundred lotuses and which looked shining brillian
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A golden chain, that flashed and glowed
+
+With gems the God of Wind bestowed: 
+Mahendra gave a glorious string
+
+Of fairest pearls to deck the king, 
+The skies with acclamation rang,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3146,6 +3650,11 @@ samaayuktam* = and endowed with several types of precious stones.
 Induced by Indra, the wind-god presented to Rama the king, a chain of pearls,
 adorned with gems and endowed with several types of precious stones.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदर्हस्य देवगीतनृत्ताद्यर्हस्य । अभिषेके सतीत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3155,6 +3664,13 @@ adorned with gems and endowed with several types of precious stones.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The gay nymphs danced, the minstrels sang. On that blest day the joyful plain
+
+Was clothed anew with golden grain.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3199,6 +3715,16 @@ Apsaras (celestial nymphs) danced.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The trees the witching influence knew,
+
+And bent with fruits of loveliest hue, 
+And Rama's consecration lent
+
+New sweetness to each flowret's scent. The monarch, joy of Raghu's line,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3247,6 +3773,13 @@ hundred thousand; *ashvaanaam* = horses; *tathaa* = and; *gavaamcha* = cows;
 Rama the foremost among men, first gave away to Brahmanas, a hundred thousand horses
 and cows that have lately calved as well as a hundred bulls.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सहस्रशतं लक्षम्, धेनूनां गवाम् । नवप्रसूतगवामित्यर्थः । शतशब्दोऽनन्तवाची वा ।
+
+पूर्वं गवादिदानानि कृत्वा तदनन्तरं भूयसीत्वेन त्रिशत्कोटीर्हिरण्यं ददौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3256,6 +3789,14 @@ and cows that have lately calved as well as a hundred bulls.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Gave largess to the Bráhmans, kine 
+And steeds unnumbered, wealth untold
+
+Of robes and pearls and gems and gold. A jewelled chain, whose lustre passed
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3296,6 +3837,15 @@ jewels and raiment.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The glory of the sun, he cast 
+About his friend Sugriva's neck;
+
+And, Angad Báli's son to deck, 
+He gave a pair of armlets bright
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3418,6 +3968,11 @@ gems, shining like a beam of moon-light; two clean and beautiful raiment and lov
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+With diamond and lazulite.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अवेक्षमाणा वैदेही प्रददौ वायुसूनवे ।  
@@ -3434,6 +3989,11 @@ gems, shining like a beam of moon-light; two clean and beautiful raiment and lov
 
 वैदेहियु पतिय कडॆगॆ नोडुत्ता वायुपुत्र हनुमन्तनिगॆ एनादरू पारितोषकवन्नु कॊडलु योचिसिदळु. आ जानकियु आ मुत्तिन हारवन्नु कत्तिन्द तॆगॆदु पदे पदे वानरर कडॆगॆ हागू पतिय कडॆगॆ नोडतॊडगिदळु.॥79½॥
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अवेक्षमाणा तत्कृतमुपकारं चिन्तयन्ती प्रददौ । प्रदातुमिषेपेल्यर्थः । आत्मनः कण्ठाद्धारमवमुच्य दित्सया भर्तृनुमतये भर्तारमवैक्षत ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3443,6 +4003,11 @@ gems, shining like a beam of moon-light; two clean and beautiful raiment and lov
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A string of pearls of matchless hue
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3533,6 +4098,13 @@ as follows: "Dear Seetha! Give the pearl-necklace to a person, with whom you are
 whom the following viz. sharpness, firmness, renown, dexterity, competence, modesty, prudence,
 virility, prowess and intelligence are ever present."
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ भर्तृनुमत्यनन्तरं सा वायुपुत्राय ददाविति शेषः ।
+
+तत्र हेतुः पौरुषादि तेजआदि च । यत्र हनूमति । नित्यदा नित्यम् । आर्षो दाप्रत्ययः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3542,6 +4114,38 @@ virility, prowess and intelligence are ever present."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Which gleams like tender moonlight threw 
+Adorned with gems of brightest sheen,
+
+He gave to grace his darling queen. The offering from his hand received
+
+A moment on her bosom heaved; 
+Then from her neck the chain she drew,
+
+A glance on all the Vánars threw, 
+And wistful eyes on Ráma bent
+
+As still she held the ornament. Her wish he knew, and made reply
+
+To that mute question of her eye: 
+'Yea. love; the chain on him bestow
+
+Whose wisdom truth and might we know, 
+The firm ally, the faithful friend
+
+Through toil and peril to the end, 
+Then on Hanúmán's bosom hung
+
+The chain which Sitá's hand had flung: 
+So may a cloud, when winds are still
+
+With moon-lit silver gird a hill. To every Vánar Ráma gave
+
+Rich treasures from the mine and wave.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3594,6 +4198,11 @@ brilliantly as a mountain silvered by a white cloud.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And with their honours well content
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3668,6 +4277,11 @@ inclinations; *mainda dvividaabhyaam* = niilaayacha = to mainda; Dvivida and Nil
 Thereafter, Rama the tormentator of enemies, having thought over, presented articles
 according to their inclinations, to Mainada, Dvivida and Nila.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कामैः स्रक्चन्दनान्नपानाद्यैः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3713,6 +4327,11 @@ Rama, who was unwearied in action, then suitably honoured Vibhishana, Sugreeva,
 Hanuma, Jamabavan and all other eminent monkeys with desired objects and abundant gifts. All of
 them went back, delighted in mind even as they had come.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वीक्ष्य मैन्दाद्विविदनीलान्दृष्ट्वा तेभ्यः सर्वान्कामगुणान्युत्तम्यान्रतादीन्ददौ ॥ ८७
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3722,6 +4341,11 @@ them went back, delighted in mind even as they had come.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Homeward their steps the chieftains bent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3849,6 +4473,11 @@ nairR^itarShabhaiH* = with those foremost of demons; *praayaat* = returned;
 The righteous and the renowned king Vibhishana too, after obtaining the treasure of
 his race (kingdom of demons), followed by those foremost of demons, returned to Lanka.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लब्ध्वा कुलधनमिति । स्वकुलधनं लङ्काराज्यमित्यर्थः । यत्तु इक्ष्वाकुकुलदैवतं रङ्गं विमानमिति, तन्न । पाद्मेऽवतारसमाप्तिसमये तद्दानस्योक्तत्वात् । तथा च तत्र विभीषणं प्रति रामवचनम् । ‘यावच्चन्द्रश्च सूर्यश्च यावात्तिष्ठति मेदिनी । तावद्रमस्व राज्यस्थः काले मम पदं व्रज ॥ इत्युक्त्वा प्रददौ तस्मै स्खविश्लेषासहिष्णवे । श्रीरङ्गस्वामिनं खार्चामिक्ष्वाकुकुलदैवतम् ॥ रङ्गं विमानमादाय लङ्कां प्रायाद्विभीषणः ॥ ’ इति ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3875,6 +4504,11 @@ his race (kingdom of demons), followed by those foremost of demons, returned to 
 <details><summary>अनुवाद (कन्नड)</summary>
 
 तन्न शत्रुगळन्नु वधिसि परमोदार महायशस्वी श्रीरघुनाथनु बहळ आनन्ददिन्द समस्त राज्यवन्नु आळतॊडगिदनु. धर्मवत्सल श्रीरामनु धर्मज्ञ लक्ष्मणरल्लि हेळिदनु.॥91॥
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शासन्दुष्टनिग्रहं कुर्वञ्शशास पालयामास ।
 </details>
 </details>
 
@@ -3924,6 +4558,11 @@ That renowned Rama, of a very generous nature, having destroyed his enemies and
 ruling the entire kingdom, enjoyed it with a great delight. Rama, affectionate of righteousness,
 spoke to Lakshmana, the knower of righteousness (as followers):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+चतुरङ्गबलेन सह पूर्वराजाध्युषितामिमां गां मया सहातिष्ठ । पूर्वे राजानो मन्वादयस्तैरध्युषितां पालिताम् । कीदृशमास्थानं मया भुवः कर्तव्यं भवता सहेत्यत्राह—तुल्यमित्यादि । पुरस्तान्महाराज्याभिषेकात्पूर्व पितृभिः स्वपितृभिस्तुल्यं यथा भवति तथा तैर्या यौवराज्ये धूर्धृता तां धुरमुद्वहस्व । आत्मना सह वनवासे दुःखानुभवाद्राज्ये सहसुखानुभवार्थं लक्ष्मणं प्रति यौवराज्यप्रार्थनेति भावः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3971,6 +4610,11 @@ dhuram* = that burden (of sovereignity); *yaa* = which (was borne); *pitR^ibhiH*
 "O Lakshmana, the knower of what is right! Rule with me, this earth, as ruled by the
 earlier kings, with the help of an army. Installed in the office of Prince Regent, bear like me,
 the burden (of sovereignty), which was borne by our forefathers."
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वात्मना पर्यनुनीयमानः । ज्येष्ठे भरते विद्यमानेऽहं यौवराज्यानर्ह इति निषेधे क्रियमाणेऽपि पुनःपुनरनुनीयमान इत्यर्थः । नियुज्यमानोऽपि न्यायप्राप्तस्वीययौवराज्येन भरतेनानुनीयमानोऽपि योगं यौवराज्यसंसर्गं नोपैति नेच्छति स्म । ततो भरतं यौवराज्येऽभ्यषेचयत् ।
 </details>
 </details>
 
@@ -4024,6 +4668,11 @@ not give; *yogam* = his consent; *niyujyamaano.api* = nay; even being appointed;
 When Lakshmana did not give his consent, even though being repeatedly entreated in
 all ways, nay even being appointed to the office of Prince Regent, the great-souled Rama thereupon
 consecrated Bharata.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पौण्डरीकाश्वमेधेत्यादिरुत्तरकाण्डार्थसंक्षेपः । पौण्डरीकाश्वमेधाभ्यामिति सामान्यत उक्त्वा तत्रैव विशेषमाह—वाजिमेधेन चासकृदिति ।
 </details>
 </details>
 
@@ -4086,6 +4735,11 @@ sacrifices many times.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ten thousand years Ayodhyá, blest
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4180,6 +4834,11 @@ glorious, ruled this earth with Lakshmana as his companion.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+With Ráma's rule, had peace and rest.
+</details>
+
 <details><summary>मूलम्</summary>
 
 न पर्यदेवन् विधवा न च व्यालकृतं भयम् ।  
@@ -4226,6 +4885,11 @@ kinds of sacrifices, with the team-work of his sons, brothers and relatives.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No widow mourned her murdered mate,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4355,6 +5019,11 @@ Rama alone; *na abhyahimsan* = no one was killing; *parasparam* = each other.
 
 Every creature felt pleased. Every one was intent on virtue. Turning their eyes
 towards Rama alone, creatures did not kill one another.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वर्षसहस्राण्यासन् । जना इति शेषः ।
 </details>
 </details>
 
@@ -4618,6 +5287,11 @@ virtue. Rama was engaged in the kingship thus for one thousand years.
 
 ई ऋषिप्रोक्त आदिकाव्य रामायणवागिदॆ, इदन्नु हिन्दॆ महर्षि वाल्मीकिगळु निर्मिसिद्दरु. इदु धर्म, यश, आयुस्सु वृद्धिगॊळिसुवन्तहुदु हागू राजरिगॆ विजयवन्नु कॊडुवन्तहुदु.॥107॥
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आर्षमृषिवे-
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4690,6 +5364,11 @@ On hearing the narrative of his coronation in this world, a person seeking for s
 gets sons. A person looking for wealth, gets the riches. A king conquers the earth and overcomes
 his enemies.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रामाभिषेचनम् । तद्वधिकमित्यर्थः । रिपूनधितिष्ठति । तान्विजयते इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4726,6 +5405,17 @@ his enemies.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No house was ever desolate. The happy land no murrain knew,
+
+The flocks and herds increased and grew.
+
+The earth her kindly fruits supplied,
+No harvest failed, no children died. Unknown were want, disease, and crime:
+So calm, so happy was the time.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4817,6 +5507,13 @@ unweary in his actions, a person gets longevity to life.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+[^gr6_6_130_p3_n1]
+
+[^gr6_6_130_p3_n1]: Here follows in the original an enumeration of the chief blessings which will attend the man or woman who reads or hears read this tale of Ráma. These blessings are briefly mentioned at the end of the first Canto of the first book, and it appears unnecessary to repeat them here in their amplified form. The Bengal recension (Gorresio's edition) gives them more concisely as follows: 'This is the great first poem blessed and glorious, which gives long life to men and victory to kings, the poem which Válmíki made. He who listens to this wondrous tale of Ráma unwearied in action shall be absolved from all his sins. By listening to the deeds of Ráma he who wishes for sons shall obtain, his heart's desire, and to him who longs for riches shall riches be given. The virgin who asks for a husband shall obtain a husband suited to her mind, and shall meet again her dear kinsfolk who are far away. They who hear this poem which Válmíki made shall obtain all their desires and all their prayers shall be fulfilled.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4910,6 +5607,11 @@ listen to it.
 
 They get all the boons, entreated from Rama. All the gods get pleased with those who
 carefully listen to it.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विनायका विघ्नकारिणो देवगणविशेषाः ।
 </details>
 </details>
 
@@ -5259,6 +5961,17 @@ residence; *triviShTase* = in heaven (is assured).
 
 To those persons who transcribe with devotion this collection of poems depicting the
 story of Rama residence in heaven is assured.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ये ऋषिणा कृतां मुनिना कृतां रामस्य संहिताम् । रामायणमित्यर्थः । लिखन्ति च । चाच्छृण्वन्ति । त्रिविष्टपे ब्रह्मलोके । ऽशृण्वन्रामायणं भक्त्या यः पादं पदमेव वा । स याति ब्रह्मणः स्थानं ब्रह्मणा पूज्यते सदा ॥ ऽ इति वचनात् । अत्र फलश्रुतिश्लोकाः कतकव्याख्याने नोपलभ्यन्ते ।
+
+दस्तत्संबन्धि । वेदोपबृंहणमिति यावत् । पुरा पुरातनम् ।  
+१११ ॥ ‘संप्रशृण्वताम्’ इति पाठः ।  
+११३ ॥ स्त्रियो रजस्वलाः शुद्धस्नानानन्तरं षोडशदिनावधि ।  
+इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डेऽष्टाविंशत्यधिकशततमः सर्गः ।  
+१२८ ॥ निर्मलं कतकक्षोदादपि रामायणार्णवम् । अत्यन्तं निर्मलं चक्रे रामः स्वमतिवाससा ॥ भट्टनागेशपूज्येन सेतुः श्रीरामवर्मणा । कृतः सर्वोपकृतये श्रीमद्रामायणाम्बुधौ ॥ युद्धे हतो दशग्रीवः सगर्वो वीतकल्मषः । पश्यन्रामात्मकं विश्वं स्वयं रामो बभूव ह ॥ युद्धे युद्धादिभिः श्रान्तान्वानरान्प्रतिपूज्य च । स्वानन्देनास्थितोऽयोध्यां रामः पातु स सर्वतः ॥
 </details>
 </details>
 

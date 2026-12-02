@@ -43,6 +43,23 @@ After a thousand years of penance at Puṣkara, Brahmā confers the rank of Ṛ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+When the thousand years had been completed and the mighty ascetic had accomplished his vow, the celestials in a body desirous of conferring upon him the fruit thereof, appeared before him.
+</details>
+
+<details><summary>Griffith</summary>
+
+A thousand years had thus flown by 
+When all the Gods within the sky,
+
+Eager that he the fruit might gain 
+Of fervent rite and holy pain,
+
+Approached the great ascetic, now 
+Bathed alter toil and ended vow.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पूर्णे वर्षसहस्रे तु व्रतस्नातं महामुनिम् ।  
@@ -95,6 +112,36 @@ When a full thousand years had elapsed (_pūrṇe varṣasahasre tu_), all the g
 
 Why does Viśvāmitra receive only the rank of _Ṛṣi_ after a thousand years of penance? **Govindarāja (_Bhūṣaṇa_)** explains that because he had cursed his sons in Sarga 62 and had not yet conquered anger, he could not yet attain _Brahmarṣi_ status (_putraviṣayakrūraśāpadānena krodhanirjayābhāvān na brahmarṣitvasiddhiḥ_). Yet, as **Rāma Varmā (_Tilaka_)**, **Śiromaṇi**, and **Govindarāja** all point out, Brahmā’s declaration _ṛṣis tvam asi_—deliberately omitting the prefix _rājan_—signifies that his Kṣatriya nature has now begun to dissolve (_rājapadaprayogeṇa kṣatriyatvaviśleṣaḥ sūcitaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुत्रविषयक्रूरशापदानेन क्रोधनिर्जयाभावान्न ब्रह्मर्षित्वसिद्धिरित्याह  
+त्रिषष्टितमे--पूर्ण इत्यादि । व्रतस्नातं व्रतान्ते स्नातम्,  
+समाप्तपुरश्चरणमिति यावत् । तपःफलचिकीर्षवः तपःफलं दातुमिच्छवः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पूर्ण इति । व्रतस्नातं व्रतान्ते स्नातम् । तपःफलचिकीर्षवः तद्दातुकामाः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पूर्ण इति । वर्षसहस्रे वर्षाणि सहस्राणि यस्मिन् तस्मिन् त्रिसहस्रात्मके  
+समये पूर्णे सत्येव व्रतस्नातं व्रतान्तस्नानविशिष्टं महामुनिं  
+विश्वामित्रं तपःफलचिकीर्षवः विश्वामित्रतपःफलदानेच्छावन्तः सर्वे  
+ब्रह्मादयः सुराः अभ्यगच्छन् विश्वामित्रसम्मुखं प्राप्नुवन् । तुशब्द  
+एवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ द्वितीयव्यूहदिशि पश्चिमायां काममोहेन तपोनाशनप्रतिपादनम्--पूर्ण इत्यादि । अम्भायास्सहस्ररश्मित्वाद्वर्षसहस्रप्रमाणेनैव विश्वामित्रस्याम्बापुरश्चरणोपक्रमसमाप्तिः सर्वदिक्षु । अत एव सहस्रावृत्तिरम्बायाश्श्रोत्रियब्राह्मणानामस्माकं । व्रतस्नातमिति । समाप्तपुरश्चरणमिति यावत् ॥ १ ॥
+
+(१ विश्वामित्रंङ।)
+
+(२ चिकीर्षयाङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -104,6 +151,11 @@ Why does Viśvāmitra receive only the rank of _Ṛṣi_ after a thousand years 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The exceedingly effulgent Brahmā addressed him in soothing words, saying, ‘You are henceforth a saint, good to you,—and (this eminence) you have attained through your own laudable exertions.’
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -151,6 +203,39 @@ lust, jealousy etc.'
 
 Brahmā of supreme splendour spoke these most pleasing words (_abravīt sumahātejā brahmā suruciraṃ vacaḥ_): “You have now become a _Ṛṣi_—may auspiciousness attend you!—through the righteous deeds earned by your own exertion (_ṛṣis tvam asi bhadraṃ te svārjitaiḥ karmabhiḥ śubhaiḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऋषित्वमसि । अत्र राजशब्दा-  
+व्रीडिता । असामर्थ्यवचननिमित्ता व्रीडा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अब्रवीदिति । ऋषिस्त्वमसि पूर्वतपसा राजर्षिरसि इदानीमृषिरेवासि, अनेन  
+राजपदाप्रयोगेण क्षत्रियत्वविश्लेषः कियान् कृत इति गम्यते
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अब्रवीदिति । ऋषिः त्वमसि, पूर्वतपसा राजर्षिरसि, इदानीमृषिरेवासीति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अब्रवीदिति । सुमहातेजाः ब्रह्मा सुरुचिरमतिरमणीयं वचो ऽब्रवीत् ।  
+तद्वचनमेवाह स्वार्जितैः स्वसम्पादितैः शुभैः कर्मभिः त्वमृषिः असि अतस्ते  
+भद्रं कल्याणं पूर्वं विश्वामित्रतपसि राजर्षिरित्युक्तमिदानीं  
+ऋषिरित्येतावन्मात्रमुच्यते तेनैतत्तपसा त्वत्क्षत्रियत्वं विच्छिन्नमिति  
+ध्वनितम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सुमहातेजा ब्रह्मेति । ब्रह्मविद्याधिदैवत्वतः तन्यैव तत्फलदातृत्वात् तदर्थं सुरुचिरं वचः भगवान् अब्रवीत् । ऋषिस्त्वमसीति । एतेन राजशब्दानुपादानेन क्षत्रत्वजातिविश्लेषः कियान्वा ऽभूदिति भगवता ऽनुगृहीतं वेदितव्यम् ॥ २ ॥
+
+(३ सानुनयंङ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -160,6 +245,23 @@ Brahmā of supreme splendour spoke these most pleasing words (_abravīt sumahāt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having spoken thus to him, the lord of celestials returned to heaven. And Viśvāmitra of mighty energy became again engaged in rigid austerities.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then Brahmá speaking for the rest 
+With sweetest words the sage addressed:
+
+'Hail, Saint! This high and holy name 
+Thy rites have won, thy merits claim.'
+
+Thus spoke the Lord whom Gods revere. And sought again his heavenly sphere. But Vis'vámitra, more intent,
+His mind to sterner penance bent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -210,6 +312,44 @@ Having spoken thus to him, the lord of the gods returned again to heaven (_tam e
 
 **Govindarāja** records the traditional metrical landmark at 63.3cd: the syllable _vi_ in _viśvāmitro mahātejā bhūyas tepe mahat tapaḥ_ marks the third syllable of the twenty-four-syllable _Rāmāyaṇa-Gāyatrī_ (_ity atra gāyatrītṛtīyākṣaram_), occurring two thousand verses into the poem.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं मद्वाक्यमतिक्रम्य यतो दारुणं परुषं रोमहर्षणं रोमाञ्चरूपविकारजनकमुक्तं तस्मादिति शेषः ।  
+१६ ॥ जातिषु मुष्टिकजातिषु ।  
+१७ ॥ निरामयां सर्वदुःखनाशिकां रक्षां कृत्वा शुनःशेपमुवाच ।  
+१८ ॥ वाक्यमाह—पवित्रेति । पवित्रपाशा दर्भरशनाः । वैष्णवं विष्णुदैवत्यम् । ऽवैष्णवो वै देवतया यूपःऽ इति श्रुतेः । वाग्भिराग्नेयमन्त्रैरग्निमुदाहर स्तुहि ।  
+१९ ॥ इमे मयोपदिश्यमाने इन्द्रोपेन्द्रदैवत्ये । सिद्धिं जीवितसिद्धिम् ।  
+२१ ॥ गच्छावहे इत्यार्षस्तङ् । निवर्तयस्व । यज्ञमिति शेषः । समुदाहर कुरु ।  
+२३ ॥ पवित्रैर्दर्भैरज्जुभिः कृतपशुत्वज्ञापनं पशुं कृत्वा यज्ञपशुत्वेन संपाद्याबन्धयत् । राजेति शेषः ।  
+२४ ॥ इन्द्रानुजो विष्णुर्यूपदेवः । अत्र पूर्वमग्निं स्तुत्वा तत एतौ । उपदेशकाले तथोक्तत्वात् ।  
+२५ ॥ सहस्राक्ष इत्युपलक्षणं विष्णोरपि । रहस्यस्तुतिर्विश्वामित्रोपादिष्टा ।  
+२६ ॥ समाप्तवान् । फलं सम्यगाप्तवानित्यर्थः । यद्यपि बह्वृचब्राह्मणे ऽहरिश्चन्द्रो ह वैधस ऐक्ष्वाको राजाऽ इत्यादिना हरिश्चन्द्रयज्ञे शुनःशेपस्याजीगर्तिसुतस्य पशुत्वं प्राजापत्यादिस्तुत्या च मोक्षः श्रूयते, तथाप्यम्बरीषविषयमप्येतत् । एतत्प्रामाण्यात्तन्मूलश्रुतिश्वान्वेष्येति बहवः । केचित्तु-हरिश्चन्द्रपदं सादृश्यादम्बरीष एव प्रयुक्तम् । अजीगर्तिपदं च ऋचीके प्रयुक्तं श्रुतावस्मादेवोपबृंहणादित्याहुः ।  
+२७ ॥ भूयः पूर्वतपसः पुत्रेषु क्रोधेन नाशात्क्रोधं न करिष्यामीति संकल्प्य पुनस्तपोऽकरोत् ।  
+२८ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे द्विष्टितमः सर्गः ।  
+६२ ॥ व्रतस्नातं समाप्तव्रतम् । तपःफलचिकीर्षवस्तपःफलं दातुकामाः ।  
+ऽउत्सृज्यतेऽ इति पाठेऽप्युत्स्रक्ष्यत इत्येवार्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विश्वामित्रो महातेजा भूयस्तेपे महत्तप इति । अत्र गायत्रीतृतीयाक्षरम् ॥  
+१।६३।३,४ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गायत्र्यास्तृतीयाक्षरं विश्वामित्र इत्यस्य श्लोकस्य प्रथमाक्षरेण वीत्यनेन सङ्गृह्णाति
+
+विश्वामित्रो महातेजा इति
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । देवेशो ब्रह्मा तं विश्वामित्रमेवमुक्त्वा त्रिदिवं पुनरभ्यगात्  
+महर्षिर्विश्वामित्रस्तु भूयो महत्तपस्तेपे एतेन पूर्णा तदीप्सितसिद्धिर्न  
+जातेति ध्वनितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -219,6 +359,20 @@ Having spoken thus to him, the lord of the gods returned again to heaven (_tam e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O foremost of men, it came to pass that after a long lapse of time that prime of Apsaras, Menaka, was at that time perfonning her ablutions in Puṣkara, and she was observed by Kuśika’s son like to lighting among clouds.
+</details>
+
+<details><summary>Griffith</summary>
+
+So many a season rolled away, 
+When Menaká, fair nymph, one day
+
+Came down from Paradise to lave 
+Her perfect limbs in Pushkar's wave,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -265,6 +419,46 @@ Then, after a long time (_tataḥ kālena mahatā_), the supreme celestial nymph
 
 Dispatched by the gods (_devapreṣiteti śeṣaḥ_, **Govindarāja**), Menakā bathes in the dark waters of Lake Puṣkara (_tatra sarasi snāntī_), gleaming like a streak of lightning amid a bank of rainclouds (_jaladamaṇḍalamadhyavartinī vidyud iva_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परमा रूपादिभिः सर्वोत्तमा । अप्सरा इत्यार्षम् ।  
+हि यतोऽतः प्रसादमेवं नियोगाभावरूपम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथास्य जितेन्द्रियत्वाभावख्यापनाय कथान्तरं प्रस्तौति--ततः कालेनेत्यादि ।  
+अप्सरश्शब्द एकवचनान्तोप्यस्ति । देवप्रेषितेति सिद्धम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । हे नरश्रेष्ठ ततः विश्वामित्रमहातपःप्रारम्भानन्तरं मेनका तदभिधा  
+परमाप्सराः पुष्करेषु महता कालेन स्नातुं समुपचक्रमे आजगाम  
+अप्सरश्शब्दस्यैकत्वं त्वेतत्प्रायोनिर्देशादेव साधु
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ततः कालेन महता मेनका परमा ऽप्सराः ।
+
+पुष्करेषु नरश्रेष्ठ स्नातुं समुपचक्रमे ॥ ४ ॥
+
+परमारूपादितः सर्वोत्तमा । अप्सरश्शब्द एकवचनान्तो ऽप्यस्ति ॥ ४ ॥
+
+(अप्सरा इत्यार्षंति। ऽस्त्रियां बहुष्वप्सरसःऽ इति कोशात् अप्सरश्शब्दस्य नित्यबहुवचनान्तत्वमाशङ्क्याह--अप्सरश्शब्द इति ।) ॥ १।६३।३,४ ॥
+
+॥ १।६३।५,६ ॥ तां ददर्श महातेजा मेनकां कुशिकात्मजः ।
+
+रूपेणाप्रतिमां तत्र विद्युतं जलदे यथा ॥ ५ ॥
+
+दृष्ट्वा कन्दर्पवशगो मुनिस्तामिदमब्रवीत् ।
+
+अप्सरः स्वागतं ते ऽस्तु वस चेह ममाश्रमे ॥ ६ ॥
+
+अनुगृह्णीष्वेति । काममोहखिन्नस्य मे अनुकूला मत्तपि शमयेति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -274,6 +468,18 @@ Dispatched by the gods (_devapreṣiteti śeṣaḥ_, **Govindarāja**), Menakā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The glorious son of Kus'ik saw 
+That peerless shape without a flaw
+
+Flash through the flood's translucent shroud 
+Like lightning gleaning through a cloud.
+
+He saw her in that lone retreat, 
+Most beautiful from head to feet,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -312,6 +518,31 @@ in the holy lake. [1-63-5]
 
 The resplendent son of Kuśika beheld that Menakā there (_tāṃ dadarśa mahātejā menakāṃ kuśikātmajaḥ_), matchless in beauty, shining like a flash of lightning in a dark cloud (_rūpeṇāpratimāṃ tatra vidyutaṃ jalade yathā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्र सरसि । जलदे विद्युतामिव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तामिति । तत्र सरसि स्नान्ती मेनका जलदमण्डलमध्यवर्तिनी विद्युदिव स्थितेति  
+भावः ॥
+
+१।६३।६,७ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तामिति । विद्युतं जलदे यथा, सरसि स्रान्ती मेनका जलदमण्डलवर्तिनी विद्युदिव स्थितेति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तामिति । महातेजाः कुशिकात्मजो विश्वामित्रः  
+रूपेणाप्रतिमामप्रतिमरूपविशिष्टां तां मेनकां तत्र पुष्करे जलदे मेघे  
+विद्युतमिव ददर्श
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -329,6 +560,20 @@ Pierced by Kāma’s infatuation, Viśvāmitra invites Menakā to dwell in his h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And coming under the control of Kandarpa, (Cupid) the anchorite spoke to her, saying, ‘O Apsari, has your journey been a pleasant one? Do you abide in my asylum.’
+</details>
+
+<details><summary>Griffith</summary>
+
+And by Kandarpas might subdued 
+He thus addressed her as he viewed:
+
+'Welcome, sweet nymph! O deign, I pray, 
+In these calm shades awhile to stay.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -384,6 +629,19 @@ Falling under the sway of Kāma’s intoxicating pride (_kandarpadarpavaśagaḥ
 
 **Tilaka** and **Śiromaṇi** gloss _kandarpadarpavaśagaḥ_ as fallen under the sway of the intoxicating passion aroused by Kāma (_kandarpakṛto darpo madaḥ_, **Tilaka**), and _anugṛhṇīṣva_ as ‘assuage my torment of passion by granting your embrace’ (_matkāmatāpaṃ śamaya_, **Govindarāja**; _bhogadānena_, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कन्दर्पकृतो दर्पो मदः ।  
+माधवे वसन्ते कोकिलो भूत्वाहमित्यन्वयः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कन्दर्पेति । कन्दर्पदर्पवशगः कन्दर्पजनितमदवशं प्राप्तः  
+मुनिर्विश्वामित्रस्तां मेनकामिदं वचनमब्रवीत् । तद्वचनमेवाह हे अप्सरः ते  
+तव इदं स्वागतमस्तु अत एवेहास्मिन्ममाश्रमे एव त्वं वस । चशब्द एवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -393,6 +651,22 @@ Falling under the sway of Kāma’s intoxicating pride (_kandarpadarpavaśagaḥ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Do you favour me; for, good betide you, I have been rendered senseless by Madana. Thus addressed, that one of shapely hips began to dwell there.
+</details>
+
+<details><summary>Griffith</summary>
+
+To me some gracious favour show, 
+For love has set my breast aglow.' [^gr1_1_63_p3_n1]
+
+[^gr1_1_63_p3_n1]: The Indian Cupid.
+
+He spoke. The fairest of the fair 
+Made for awhile her dwelling there,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -415,6 +689,24 @@ Falling under the sway of Kāma’s intoxicating pride (_kandarpadarpavaśagaḥ
 
 “Show favour—may auspiciousness attend you!—to me who am utterly bewildered by love (_anugṛhṇīṣva bhadraṃ te madanena vimohitam_)!” Thus addressed, that fair-hipped nymph took up her abode there (_sā varārohā tatra vāsam athākarot_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अनुगृह्णीष्व । भोगदानेनेति शेषः । वरारोहा श्रेष्ठजघना ।  
+बहुगुणं हावभावादिगुणोपेतम् । रूपं रूपपरिष्कारम् । भेदयस्व कामोत्पादनेन तपसश्चालय ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्युक्ता सा वरारोहा तत्र वासमथाकरोत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अन्विति । मदनेन विमोहितं मामनुगृह्णीष्व मदीप्सितं साधयेत्यर्थः । ते  
+भद्रं कल्याणमित्यनेन प्रकारेणोक्ता विश्वामित्रेण प्रार्थिता सा वरारोहा  
+मेनका तत्र विश्वामित्राश्रमे एव वासमकरोत् । अथशब्द एवार्थे
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -425,6 +717,29 @@ Falling under the sway of Kāma’s intoxicating pride (_kandarpadarpavaśagaḥ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And mighty was the hindrance that befell Viśvāmitra as regarded his asceticism, as she, O Rāghava, staying in that asylum of his, pleasantly spent five and five years, O gentle one.
+</details>
+
+<details><summary>Griffith</summary>
+
+While day by day the wild delight 
+Stayed vow austere and fervent rite
+
+There as tne winsome charmer wove 
+Her spells around him in the grove,
+
+And bound him in a golden chain, 
+Five sweet years fled, and five again.
+
+Then Vis'vámitra woke to shame, 
+And, fraught with anguish, memory came
+
+For quick he knew, with anger fired, 
+That all the Immortals had conspired
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -476,6 +791,34 @@ Verily, a mighty impediment to austerity befell Viśvāmitra (_tapaso hi mahāvi
 
 All three commentators explain _pañca pañca ca_ as ten years (_daśavarṣāṇi_) spent in pleasure at Puṣkara. When those ten years elapsed, Viśvāmitra grew ashamed of his union with the nymph (_apsaraḥsaṅgahetukavrīḍāsahitaḥ_, **Śiromaṇi**; **Govindarāja** notes that _iva_ in _savrīḍa iva_ is a rhetorical particle, _vākyālaṅkāre_), and an indignant realization (_sāmarṣā amarṣasahitā buddhiḥ_, **Śiromaṇi**) directed against the gods arose in him, recognizing that they had engineered this obstacle (_deveṣu, vighnasya tatkṛtatvajñānāt_, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पञ्च पञ्च दशवर्षाणि ।  
+ललिता ललिताख्यभावयुक्ता ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्यामिति । पञ्च पश्च दशेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तपस इति । हे राघव हि अयं मेनकासमागमः तपसः विश्वामित्रतपश्चरणस्य  
+महाविघ्नो विश्वामित्रमुपागमत् प्राप्नोत् अत एव हे राम विश्वामित्राश्रमे  
+तस्यां मेनकायां वसन्त्यां सत्यां पञ्च पञ्च दशेति यावत् वर्षाणि सुखेन  
+व्यतिचक्रमुः । सार्धश्लोक एकान्वयी
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तस्यां वसन्त्यां वर्षाणि पञ्च च राघव
+
+विश्वामित्राश्रमे राम सुखेन व्यतिचक्रमुः ॥ ८ ॥
+
+वरारोहाउत्तमस्त्री । उपागत इति । तयेति शेषः । पञ्च पञ्च चेति । दशवर्षाणीति यावत् । ऽषड्भ्यो लुक्ऽ इति जसो लुक्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -507,6 +850,29 @@ All three commentators explain _pañca pañca ca_ as ten years (_daśavarṣā�
 
 Slipped away in pleasure within Viśvāmitra’s pleasant hermitage (_viśvāmitrāśrame saumye sukhena vyaticakramuḥ_). Then, when that period had passed, the great sage Viśvāmitra (_atha kāle gate tasmin viśvāmitro mahāmuniḥ_)
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अथेति । तस्मिन्दशवर्षात्मके काले गते सत्येव संवृत्तः राम्यक् वृत्तं  
+वर्तनं यस्य स महामुनिर्विश्वामित्रः सव्रीडः अप्सरःसङ्गहेतुकव्रीडासहितः  
+अत एव चिन्ताशोकपरायण आसेति शेषः । इवशब्द एवार्थे । हे रघुनन्दन अथानन्तरं  
+मुनेर्विश्वामित्रस्य सामर्षा अमर्षसहिता बुद्धिः समुत्पन्ना । सार्धश्लोक  
+एकान्वयी ॥ १।६३।९,१० ॥
+
+अमर्षसूचकं विश्वामित्रवचनं वर्णयन्नाह सर्वमिति । तपोपहरणं  
+मत्तपोध्वंसकमेतत्सर्वं महत्कर्म सुराणामेव अत एव काममोहाभिभूतस्य  
+कामजनिताविवेकाक्रान्तस्य मम दश संवत्सराः अहोरात्रापदेशेन  
+एकाहोरात्रतुल्यतया गताः तपोध्वंसकस्त्रीसङ्गेन व्यतीताः । अयं  
+स्त्रीसङ्गेन कालापगमः विघ्नः प्रत्युपस्थितः प्राप्तः एवं पश्चात्तापेन स  
+निःश्वसन् मुनिवरो विश्वामित्रः दुःखित आसीदिति शेषः । श्लोकद्वयमेकान्वयि  
+। सर्वं वाक्यं सावधारणं भवतीति न्यायादेवकारलाभः ॥ १।६३।११,१२ ॥
+
+भीतामिति । हे राम भीतां सम्भावितमुनिशापभयविशिष्टामत एव वेपन्तीं  
+प्रकम्पविशिष्टामत एव प्राञ्जलिं प्रणतिसूचकबद्धयुगुलकरां स्थितां  
+मेनकामप्सरसं दृष्ट्वा मधुरैः वाक्यैः तव नापराध इत्यादिवचनैर्विसृज्य  
+कुशिकात्मजो विश्वामित्रः उत्तरं पर्वतं जगाम ह प्रसिद्धमेतत् । सार्धश्लोक  
+एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -516,6 +882,19 @@ Slipped away in pleasure within Viśvāmitra’s pleasant hermitage (_viśvāmit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And after this period had gone by, overwhelmed with shame and afflicted with anxiety and grief, the mighty ascetic Viśvāmitra impatiently thought,
+
+O son of Raghu, that all this mighty loss of austerities was the work of the celestials.
+</details>
+
+<details><summary>Griffith</summary>
+
+To lap his careless soul in ease, 
+And mar his long austerities.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -559,6 +938,29 @@ then a resentful thought occurred to him. [1-63-9b, 10]
 
 Became filled with shame, as it were, and given over to anxious reflection and grief (_savrīḍa iva saṃvṛttaś cintāśokaparāyaṇaḥ_); and an indignant realization arose in the sage’s mind, O delight of the Raghus (_buddhir muneḥ samutpannā sāmarṣā raghunandana_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वल्गु मनोहरम् । कमनीयविषयलाभाच्चेतसो हर्षः ।
+
+सामर्षा । देवेषु विघ्नस्य तत्कृतत्वज्ञानात् ।  
+तस्य कोकिलस्य । गीतेन । रम्भाया इति शेषः । संदेहं स्वत एवास्या यदृच्छयागमनम्, उतेन्द्रप्रेरिताया मत्पोभङ्गार्थमित्येवंरूपम् ।
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+बुद्धिर्मुनेः समुत्पन्ना सामर्षा रघुनन्दन
+
+१सर्वं सुराणां कर्मैतत् तपो ऽपहरणं महत् ॥ १० ॥
+
+सामर्षेति । अस्मत्तपः पुनः २देवता विघ्नन्तीत्यमर्षसहिता ॥ १० ॥
+
+(सामर्षादेवेषु विघ्नस्य तत्कृतत्वज्ञानात्ति।)
+
+(१ सत्यं सुराणांङ।)
+
+(२ देवाग।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -568,6 +970,17 @@ Became filled with shame, as it were, and given over to anxious reflection and g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And deprived of his senses by lust, the decade had passed away imperceptibly as if it were one day and night; and this impediment stood in the way of his austerities.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Ten years have past, each day and night 
+Unheeded in delusive flight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -623,6 +1036,32 @@ am under the influence of lust and lure had to encounter this hindrance in my as
 **63.11 (ahorātrāpadeśena)**
 
 **Tilaka**, **Śiromaṇi**, and **Govindarāja** gloss _ahorātrāpadeśena_ as ‘seeming like a single day and night’ (_ekāhorātratulyatayā_): in the blindness of amorous infatuation, an entire decade vanished as though it were a single day.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदाह-सर्वमिति । अहोरात्रापदेशेनैकाहोरात्रतुल्यतया ।  
+तत्सर्वं रम्भागमनं तत्कृतप्रलोभनं च सहस्राक्षप्रेरणामूलमिति युक्त्या ध्यानेन च विज्ञाय निश्चित्य रम्भां शशापेत्यन्वयः ।
+
+शैली शिलाप्रतिमारूपा ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बुद्धिरित्यादि द्विकम् । अहोरात्रापदेशेन अहोरात्रतुल्यतया । अन्ते  
+इतिकरणमध्याहार्यम् । इति बुद्धिरुत्पन्नेत्यन्वयः ॥ १।६३।१२,१३ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+बुद्धिरिति । अहोरात्रापदेशेन अहोरात्रच्छद्मना अहोरात्रसादृश्येनेति यावत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अहोरात्रापदेशेनएकाहोरात्रतुल्यतया ॥ ११ ॥
+
+(अहोरात्रव्याजेन दश संवत्सरा गता इति वा ऽर्थः । पश्यत एव एकैकदिनशः दश संवत्सरा गता इति तात्पर्यम् । प्रत्युपस्थित इत्यनन्तरं ऽइतिऽ इत्यध्याहार्यं इति बुद्धिस्समुत्पन्नेति पूर्वेणान्वयः ।)
 </details>
 </details>
 
@@ -680,6 +1119,26 @@ Why did Viśvāmitra dismiss the trembling Menakā with sweet words (_madhurair 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Having a sigh, that best of ascetics burned in repentance. And with sweet words renouncing the terrified and trembling Menaka standing with clasped hands, Kuśika’s son, Viśvāmitra, O Rāma, went to the northern mountains.
+</details>
+
+<details><summary>Griffith</summary>
+
+So long my fervent rites were stayed, 
+While thus I lay by love betrayed.'
+
+As thus long sighs the hermit heaved, 
+And, touched with deep repentance, grieved,
+
+He saw the fair one standing nigh 
+With suppliant hands and trembling eye.
+
+With gentle words he bade her go, 
+Then sought the northern hills of snow.
+</details>
+
 <details><summary>मूलम्</summary>
 
 भीतामप्सरसं दृष्ट्वा वेपन्तीं प्राञ्जलिं स्थिताम् ।  
@@ -728,6 +1187,36 @@ indeed went to the northern Himalayan mountain. [1-63-12b, 13, 14a]
 
 Beheld the celestial nymph Menakā standing before him with joined palms, terrified and trembling (_bhītām apsarasaṃ dṛṣṭvā vepantīṃ prāñjaliṃ sthitām_); dismissing her with gentle words, the son of Kuśika (_menakāṃ madhurair vākyair visṛjya kuśikātmajaḥ_)
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वेपन्तीं वेपमानाम् । मधुरैर्मत्प्रार्थनया स्थितासीति तव न कश्चन दोष इत्यादिवाक्यैः । क्रोधस्य संकल्पपूर्वं त्यक्तत्वादत्र शापादानं तेनास्य क्रोधजयो जात इत्युक्तम् ।  
+यद्यपि स्वामिनियोगातः प्रवृत्ताया रम्भायाः शापदानमनुचितम्, इन्द्र एव तद्दानमुचितम्, तथापि क्रोधावेशेन युक्तायुक्तविवेकाभावः । अत एव पश्चाद्विवेकं लब्ध्वा तामनुगृह्णाति - ब्राह्मण इति । वसिष्ठ इत्यर्थ इति कतकः । एतेन कामादपि क्रोधो दुर्जय इति सूचितम् ।
+
+ततस्तत्र बहुविघ्नदर्शनादुत्तरगमनम् । नैष्ठिकीं कामस्याप्यकरणं संकल्प्यात्युत्कटब्रह्मचर्यविषयां बुद्धिं दृढनिश्चयम् । जेतुकामः । काममिति शेषः ।  
+आत्मनः कोपं धारयितुमशक्नुवंस्तां शशा तपोन्ययजन्यदुःखेन संतापं पश्चात्तापमु-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विनिश्वसन्नित्यादि द्विकम् । वेपन्तीं वेपमानाम् । मधुरैः त्वया किं कृतम्  
+? कामपरतन्त्रस्य ममैवापराधो ऽयमित्येवंरूपैरित्यर्थः । उत्तरं पर्वतं  
+हिमवन्तम् ॥ १।६३।१४,१५ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+विनिश्वसन्निति । वेपन्तीम् वेपमानाम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मेनकां मधुरैर्वाक्यैर्विसृज्य कुशिकात्मजः ।
+
+उत्तरं पर्वतं राम विश्वामित्रो जगाम ह ॥ १३ ॥
+
+मेनकां मधुरैर्वाक्यैर्विसृज्येति । मया कामतप्तेन प्रार्थितत्वात् योषितस्ते न कश्चनापचारः । अतस्त्वं यथासुखं गच्छेत्येवमादिरूपैर्वचनैरित्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -737,6 +1226,23 @@ Beheld the celestial nymph Menakā standing before him with joined palms, terrif
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And practising the Brahmacarya mode of life with the intention of subduing lust, that highly famous one engaged in arduous austerities on the banks of the Kauśiki.
+</details>
+
+<details><summary>Griffith</summary>
+
+With firm resolve he vowed to beat 
+The might of love beneath his feet.
+
+Still northward to the distant side 
+Of Kaus'ikí, the hermit hide,
+
+And gave his life to penance there 
+With rites austere most hard to bear.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -784,6 +1290,35 @@ Journeyed to the northern mountain (Himavat), O Rāma (_uttaraṃ parvataṃ rā
 
 Leaving Puṣkara for the northern mountain Himavat (_uttaraṃ parvataṃ himavantam_, **Govindarāja**, **Tilaka**), Viśvāmitra forms a _naiṣṭhikī buddhi_—a vow of perpetual celibacy to conquer Kāma (_ātyantikabrahmacaryaviṣayāṃ buddhim_, **Tilaka**)—on the banks of the Kauśikī, his elder sister Satyavatī transformed into a sacred river (_viśvāmitrabhaginī nadī_, **Tilaka**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कौशिकी विश्वामित्रभगिनी नदी ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । नैष्ठिकीं व्रतसमापनपर्यन्ताम् । जेतुकामः इन्द्रियाणीति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स इति । नैष्ठिकिं व्रतसमापनपर्यन्ताम् बुद्धिं व्यवसायात्मिकाम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । जेतुकामः काममभिभवितुमिच्छुः महायशाः स विश्वामित्रः  
+नैष्ठिकीमतिदृढां बुद्धिं कृत्वा कौशिकीतीरमासाद्य प्राप्य  
+सुदारुणमतिदुष्करं तपस्तेपे । पूर्वोत्तरार्धोत्तरपूर्वार्धयोरेकत्रान्वयः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+नैष्ठिकीं । निष्ठाबिन्दुधारणरूपा मुख्या ब्रह्मचर्यनिष्ठा, तद्विषयिणीं बुद्धिंदृढनिश्चयम् । कौशिकीविश्वामित्रभगिनी नदी ॥ १४ ॥
+
+(नैष्ठिकीकामस्याप्यकरणं सङ्कल्प्य अत्युत्कृष्टब्रह्मचर्यविषयाम्ति।जेतुकामःकाममिति शेषः ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -793,6 +1328,20 @@ Leaving Puṣkara for the northern mountain Himavat (_uttaraṃ parvataṃ himav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And as he was thus engaged in profound austerities on the northern mountain, a thousand years, O Rāma passed away.
+</details>
+
+<details><summary>Griffith</summary>
+
+A thousand years went by, and still 
+He laboured on the northern hill
+
+With pains so terrible and drear 
+That all the Gods were chilled with fear,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -831,6 +1380,17 @@ on the northern mountain, namely Himalayas, then fear occurred to gods. [1-63-15
 
 Reached the bank of the Kauśikī river and practiced unapproachable austerity (_kauśikītīram āsādya tapas tepe durāsadam_). As he practiced terrible penance on the northern mountain for a thousand years (_tasya varṣasahasrāṇi ghoraṃ tapa upāsataḥ_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उत्तरे पर्वते इत्येतत्पूर्वान्वयि । समागम्य । ब्रह्मणोति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । हे राम उत्तरे पर्वते वर्षसहस्राणि घोरं तप उपासतस्तस्य  
+विश्वामित्रस्य सम्बन्धि देवतानां देवताकर्तृकं भयमभूत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -840,6 +1400,11 @@ Reached the bank of the Kauśikī river and practiced unapproachable austerity (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then taking counsel together, the celestials and the saints appeared before (Brahmā), saying, ‘Let Kuśika’s son obtain the title of Maharṣi.’
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -887,6 +1452,39 @@ Fear arose among the gods, O Rāma (_uttare parvate rāma devatānām abhūd bha
 
 Alarmed by his thousand-year penance, the gods and sages ask Brahmā to grant him the title of _Maharṣi_ so that he might desist from his austerity (_maharṣipadalābham antarā etattaponivṛttir na bhaviṣyatīti_, **Śiromaṇi**).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लभताम् । भगवन्निति शेषः ।
+
+देवप्रार्थनया महर्षिशब्देनैव संबोधयति-महर्षे इति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अत एव सर्षिगणाः ऋषिगणसहिताः सर्वे सुराः आगम्य ब्रह्मसमीपं प्राप्पय  
+आमन्त्रयन् प्रार्थयन्त
+
+तत्प्रार्थनामेवाह महर्षीति । अयं कुशिकात्मजः महर्षिशब्दं साधु यथा  
+स्यात्तथा लभताम् एतेन महर्षिपदलाभमन्तरा एतत्तपोनिवृतिर्न भविष्यतीति  
+देवतानां निश्चयो ध्वनितः । सर्वलोकपितामहो ब्रह्मा देवतानां वचः श्रुत्वा  
+तपोधनं विश्वामित्रं मधुरं वाक्यमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+आमन्त्रयन् समागम्य सर्वे सर्षिगणाः सुराः ।
+
+महर्षिशब्दं लभतां साध्वयं कुशिकात्मजः ॥ १६ ॥
+
+समागम्येति । भगवता ब्रह्मणेति शेषः । महर्षिशब्दं लभतामिति । भगवन्निति शेषः ॥ १६ ॥
+
+(भगवन्निति ब्रह्मणं प्रति देवानां सम्बोधनम् ।)
+
+(१ तस्य वर्षसहस्राणि, तस्य वर्षसहस्रेणङ।ज)
+
+(समागम्यसमुपसृत्येत्यर्थः ।)
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -906,6 +1504,35 @@ Brahmā addresses Viśvāmitra as ‘Maharṣi’ and confers pre-eminence among
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing the words of the celestials, the Grand sire of all addressed the ascetic Viśvāmitra, in these sweet words, ‘O mighty saint, hast you had a pleasant journey? Satisfied with your fierce austerities, O Kauśika, I confer upon you the eminence of the foremost saintship.’
+</details>
+
+<details><summary>Griffith</summary>
+
+And Gods and saints, for swift advice, 
+Met in the halls of Paradise.
+
+'Let Kus'ik's son,' they counselled, be 
+A Mighty saint by just decree.'
+
+His ear to hear their counsel lent 
+The Sire of worlds, omnipotent.
+
+To him enriched by rites severe 
+He spoke in accents sweet to hear:
+
+'Hail, Mighty Saint! dear son, all hail! Thy fervour wins, thy toils prevail.
+
+Won by thy vows and zeal intense 
+I give this high preëminence.'
+
+He to the General Sire replied, [^gr1_1_63_p4_n1]
+
+[^gr1_1_63_p4_n1]: 'The same as she whose praises Vis'vámitra has already sung in Canto XXXV, and whom the poet brings yet alive upon the scene in Canto LXI. Her proper name was Satyavatí (Truthful); the patronymic, Kaus'ikí was preserved by the river into which she is said to have been changed, and is still recognized in the corrupted forms Kus'a and Kus'i. The river flows from the heights of the Himálaya towards the Ganges, bounding on the east the country of Videha (Behar). The name is no doubt half hidden in the Cosoagus of Pliny and the Kossounos of Arrian. But each author has fallen into the same error in his enumeration of these rivers (Condochatem, Erannoboam, Cosoagum, Sonum). The Erannoboas, (Hiranyaváha) and the Sone are not different streams, but well-known names of the same river. Moreover the order is disturbed, in which on the right and left they fall into the Ganges. To be consistent with geography it should be written: Erannoboam sive Sonum, Condochatem (Gandakí), Cosoagum.' SCHLEGEL.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -971,6 +1598,29 @@ oh, Kaushika, I bestow upon you the sublimity and supremacy among sages.' [1-63-
 
 **Tilaka** notes that Brahmā immediately addresses him as _Maharṣe_ in accordance with the gods’ petition (_devaprārthanayā maharṣiśabdenaiva saṃbodhayati_), and both **Tilaka** and **Govindarāja** explain _ṛṣimukhyatvam_ as an explanatory gloss on _mahattvam_: pre-eminence over ordinary _ṛṣis_, which defines a _Maharṣi_.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+महत्त्वस्य विवरणमृषिमुख्यत्वमिति ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह हे महर्षे हे वत्स स्वागतं तवात्रागमनं समीचीनमित्यर्थः । अत  
+एव हे कौशिक तवोग्रेण तपसा हर्षितो हर्षं प्रापितो ऽहं महत्त्वं  
+यदृषिमुख्यत्वं तत्तुभ्यं ददामि । तवेत्युभयान्वयि  
+पूर्वश्लोकोत्तरार्धोत्तरश्लोकपूर्वार्धयोरेकत्रान्वयः । एवं  
+पूर्वत्रोत्तरत्रापि बोध्यम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+महर्षे खागतं वत्स तपसोग्रेण तोषितः ।
+
+महत्त्वमृषिमुख्यत्वं ददामि तव कौशिक ॥ १८ ॥
+
+एवं देवतानां प्रार्थनया महर्षिशब्देनैव विश्वामित्रं सम्बोधयतिमहर्षे इत्यादि । महत्वमित्यस्यैव विवरणंऋषिमुख्यत्वमिति । पूर्वं दत्तर्षिशब्दस्य ते इदानीं महत्वविशिष्टर्षिशब्दवाच्यत्वं ददामीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -982,6 +1632,27 @@ oh, Kaushika, I bestow upon you the sublimity and supremacy among sages.' [1-63-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing Brahma’s speech, the anchorite Viśvāmitra bowing down thus answered the Grandsire with clasped hands, ‘The incomparable title of Brahmarṣi is to be won by one by performing sterling works.
+</details>
+
+<details><summary>Griffith</summary>
+
+Not sad, nor wholly satisfied: 
+'When thou, O Brahmá, shalt declare
+
+The title, great beyond compare, 
+Of Bráhman saint my worthy meed,
+
+Hard earned by many a holy deed, 
+Then may I deem in sooth I hold
+
+Each sense of body well controlled.' Then Brahmá cried, 'Not yet, not yet:
+
+Toil on awhile O Anchoret!'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1054,6 +1725,58 @@ obeisant and replied the Grandparent adjoining his palms suppliantly. [1-63-19b,
 
 Commentators preserve two striking readings of vv. 20c–21b. Reading _brahmarṣiśabdam atulaṃ ... yadi me bhagavān nāha tato ’haṃ vijitendriyaḥ_, **Tilaka** explains the clause through rhetorical intonation (_atra kākuḥ, na vijitendriya ity arthaḥ_): ‘Since the Lord does _not_ call me by my desired title of _Brahmarṣi_, am I then a conqueror of my senses? (Surely I am not yet master of my senses!)’ Conversely, reading _maharṣiśabdam ... yadi me bhagavān āha_, **Govindarāja** and **Śiromaṇi** construe: ‘Since the Lord has granted me the peerless title of _Maharṣi_, I must now be a conqueror of my senses!’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रत्युवाचेति । पितामहमिति शेषः । अतुलं सर्वोत्तमं ब्रह्मर्षिशब्दं मदभीष्टं स्वार्जितैः कर्मभिः प्राप्यं यदि यतो भगवानाह न वदति, ततो मन्येऽहं विजितेन्द्रियः । अत्र काकुः । न विजितेन्द्रिय इत्यर्थः । न तावदिति । विकारहेतुसंनिधाने विकाराभावे हि तत्त्वमिति भावः । न तावदिति लोकोक्तौ ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सम्भ्रमः किमस्मत्पदं काङ्क्षत इति अस्थाने भयशङ्का
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+महर्षीति । ततो ऽहं विजितेन्द्रियः यदि महर्षित्वं भवता दत्तं ततो ऽहं विजितेन्द्रियश्चास्मीत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+बह्मण इति । तपोधनो महायशाः विश्वामित्रः ब्रह्मणो वचः श्रुत्वा प्राञ्जलिः  
+प्रयतो नियतचित्तश्च भूत्वा पितामहं प्रत्युवाच पितामहमिति शेषः
+
+तद्वचनमेवाह महर्षीति । स्वार्जितैः स्वसम्पादितैः शुभैः कर्मभिरतुलं  
+महर्षिशब्दं मे मह्यं यदि भगवानाह ततस्तस्माद्धेतोः अहं विजितेन्द्रियो  
+ऽस्मीति शेषः । तेन तस्येन्द्रियजयजनितो गर्वो ध्वनितः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं प्राप्तमहर्षित्वो विश्वामित्रो ऽकृतार्थ ४इत्याहब्रह्मण इत्यादि ॥ १९ ॥
+
+(२ एतदनन्तरं ऽन विषण्णो न सन्तुष्टो विश्वामित्रस्तपोधनःऽ इत्यधिकंङ।झ।)
+
+(३ सर्वलोकेश्वरस्य हङ।झ)
+
+(५ सर्वलोकपितामहम्ङ।झ)
+
+(४ आहग।)
+
+यदि शब्दो हेतौ । अतुलंसर्वोत्तमं । ब्रह्मर्षिशब्दंब्रह्मसमा त्रिपदा ब्रह्मविद्या, तत्सिद्धः ऋषिः ब्रह्मर्षिः, तादृशं ब्रह्मर्षिशब्दं मदभीष्टं मां प्रति मे स्वार्जतैः शुभैः कर्मभिः सिद्ध यस्मात् नाह--नानुगृह्णीषे,ततः--तस्मात् अहं ब्रह्मर्षिशब्दसिद्धये विजेतेन्द्रियः अतः परमत्यन्त भविष्यामीति शेषः ॥ २० ॥
+
+(यदि महर्षित्वं भवता दत्तं, ततो ऽहं विजितेन्द्रियश्चास्मीत्यर्थःगो। ब्रह्मर्षिशब्दं मदभीष्टं स्वार्जितैः शुभैः कर्मभिः प्राप्यं यदि--यतः भगवान्नाह--न वदति, ततो मन्ये ऽहं विजितेन्द्रियः अत्र काकुः, न विजितेन्द्रिय इत्यर्थःति। महर्षिशब्दं मे--मह्यं यदि भगवानाह, ततः--तस्माद्धेतोः अहं विजितेन्द्रियो ऽस्मीत्यर्थः । तेन तस्येन्द्रियजयजनितो गर्वो ध्वनितःशि।)
+
+(१ महर्षिशब्दङ।ज।च)
+
+(२ भगवानाह।ङ।च)
+
+तथा ऽनुतिष्ठेति भगवाननुगृह्णाति--तमित्यादि । ततः तस्य विश्वामित्रस्य ऽसर्वथा विजितेन्द्रियो भविष्यामिऽ इत्युक्त्यनन्तरं विजितेन्द्रियत्वसिद्धिकालमनुगृह्णाति--न तावदिति । यावदहं त्वां ब्रह्मर्षिर्न ब्रवीमि, तावत् त्वं न विजितेन्द्रियःविजितेन्द्रियत्वं ब्रह्मर्षिशब्दार्हं तव नास्ति, अतस्त्वं जयस्वेन्द्रियाणि इत्युक्त्वा परं त्रिदिवं--ब्रह्मलोकं गतः इत्यर्थः ॥ २१ ॥
+
+( विकारहेतुसन्निधाने ऽपि यावन्न विकरोषि तावन्तं कालं त्वं न जितेन्द्रिय इत्यर्थःगो।)
+
+(३ यतस्वङ।)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1063,6 +1786,24 @@ Commentators preserve two striking readings of vv. 20c–21b. Reading _brahmar�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And since you have not addressed me (by that title), it appears that I have not yet succeeded in subduing my senses.’[^dutt_63_n1]
+
+[^dutt_63_n1]: The text is very faulty. The literal meaning would be, since you have not...... I have subdued my senses, which would be absurd. I have therefore rendered the passage freely.
+
+Thereupon Brahmā said to him, ‘Do you exert thyself until you conquer your senses?’ Saying this, Brahmā went to heaven.
+</details>
+
+<details><summary>Griffith</summary>
+
+Thus having said to heaven he went, 
+The saint, upon his task intent,
+
+Began his labours to renew, 
+Which sterner yet and fiercer grew.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1109,6 +1850,19 @@ make an effort for it.' Saying so Brahma went heavenward. [1-63-21b, 22a]
 
 Why does Brahmā reply _na tāvat tvaṃ jitendriyaḥ_? **Tilaka**, **Govindarāja**, and **Śiromaṇi** state the decisive ethical test: true mastery of the senses exists only when one remains wholly unperturbed even in the immediate presence of tempting provocations (_vikārahetusaṃnidhāne ’pi yāvan na vikaroṣi tāvantaṃ kālaṃ tava jitendriyatvaṃ nāsti_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तमिति । न तावत्त्वं जितेन्द्रियः, विकारहेतुसन्निधाने ऽपि यावन्न विकरोषि तावन्तं कालं तव जितेन्द्रियत्वं नास्तीति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्गर्वनिरासहेतुकां ब्रह्मोक्तिं वर्णयन्नाह तमिति । महातेजाः ब्रह्मा तं  
+विश्वामित्रमुवाच । तद्वचनमेवाह हे नरशार्दूल तावत्पूर्वं  
+विषयसान्निध्यसमये त्वं जितेन्द्रियो न अतः त्वं यतस्व इत्युक्त्वा  
+त्रिदिवं गतो ब्रह्मेति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1118,6 +1872,20 @@ Why does Brahmā reply _na tāvat tvaṃ jitendriyaḥ_? **Tilaka**, **Govindar�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And when the celestials had gone, the mighty ascetic, Viśvāmitra, with upraised arms, and without any support, and subsisting on air, began to perform penances.
+</details>
+
+<details><summary>Griffith</summary>
+
+His arms upraised, without a rest, 
+With but one foot the earth he pressed;
+
+The air his food, the hermit stood 
+Still as a pillar hewn from wood.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1157,6 +1925,13 @@ and subsisting on air alone. [1-63-22b, 23a]
 
 “Strive on, O tiger among sages (_yatasva muniśārdūla_)!” Having spoken thus, he departed to heaven (_ity uktvā tridivaṃ gataḥ_). When the gods had departed, the great sage Viśvāmitra (_viprasthiteṣu deveṣu viśvāmitro mahāmuniḥ_)
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विप्रेति । देवेषु ब्रह्मादिषु विप्रस्थितेषु सत्सुतपश्चरन् सन्  
+ऊर्ध्वबाहुः निरालम्बः गृहाद्यालम्बरहितः वायुभक्षः वायुमात्रभक्षणकर्ता  
+महामुनिर्विश्वामित्र आसीदिति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1175,6 +1950,26 @@ With upraised arms, subsisting on air, enduring the five fires in summer, the op
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And in summer, the ascetic surrounded himself with five fires, and in rains remained in an uncovered place, and in winter day and night stood submerged in water. Thus passed by a thousand years of terrible penances.
+</details>
+
+<details><summary>Griffith</summary>
+
+Around him in the summer days 
+Five mighty fires combined to blaze.
+
+In floods of rain no veil was spread 
+Save clouds, to canopy his head.
+
+In the dank dews both night and day 
+Couched in the stream the hermit lay.
+
+Thus, till a thousand years had fled, 
+He plied his task of penance dread.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1239,6 +2034,43 @@ as above, in some mms.
 
 **Tilaka**, **Śiromaṇi**, and **Govindarāja** gloss _nirālambaḥ_ as without any physical prop or shelter (_gṛhādyālambanarahitaḥ_), _gharme pañcatapāḥ_ as enduring four blazing fires around him with the summer sun overhead as the fifth, _ākāśasaṃśrayaḥ_ as standing in the open without roof or tree-cover during the monsoon rains (_varṣāvaraṇarahitadeśasthaḥ_), and _salileśāyī_ (var. _salilasthāyī_) as immersed in icy water day and night during winter.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नुपादानेन क्षत्रजातिविश्लेषः सूचितः ।  
+घर्मे ग्रीष्मे । आकाशं निरावरणदेशः  
+२५ ॥ आत्महितमात्मा इन्द्रः ।  
+२६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्डे त्रिषष्टितमः सर्गः ।  
+लोभनं प्रतारणम् । काममोहेन कामज्वलितचित्तवैवश्येन समन्वितं युक्तम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+घर्मे ग्रीष्मे । आकाशसंश्रयः अनावृतदेशस्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्तप एव वर्णयन्नाह धर्म इति । तपोधनः विश्वामित्रः धर्मे ग्रीष्मे  
+पञ्चतपाः भूत्वा वर्षासु आकाशसंश्रयः वृक्षाद्याश्रयरहित इत्यर्थः । भूत्वा  
+शिशिरे सलिले स्थायी च भूत्वा रात्र्यहानि निनायेति शेषः
+
+एवमिति । एवमनेन प्रकारेण वर्षसहस्राणि त्रिसहस्रवर्षपर्यन्तं घोरं तप  
+उपागमत् अकरोत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+घर्मे पञ्चतपा भूत्वा वर्षास्वाकाशसंश्रयः ।
+
+शिशिरे १सलिलस्थायी रात्र्यहानि तपोधनः ॥ २३ ॥
+
+घर्मःग्रीष्मकालः । आकाशसंश्रयःवर्षवारणरहितदेशस्थः । रात्रयश्चाहानि च रात्र्यहानि, कृत्स्नमपि दिनमित्यर्थः ॥ २३ ॥
+
+(४ संप्रस्थितेषुङ।)
+
+(१ सलिले शायीङ।ज)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1248,6 +2080,17 @@ as above, in some mms.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And on the mighty ascetic Viśvāmitra being engaged in austerities, great was the agitation that exercised the celestials and Indra, in particular.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then Vishnu and the Gods with awe 
+The labours of the hermit saw,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1293,6 +2136,12 @@ While that great sage Viśvāmitra was thus performing fiery austerity (_tasmin 
 
 Reading _saṃbhramaḥ_ (or _saṃtāpaḥ_), **Govindarāja** remarks that Indra’s alarm was misplaced fear (_asthāne bhayam_): seeing Viśvāmitra’s Kṣatriya birth and fierce penance, Indra needlessly dreaded ‘Does he covet my throne of heaven?’ (_kim asmatpadaṃ kāṅkṣata iti_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्मिन्निति । महामुनौ तस्मिन् विश्वामित्रे तपः सन्तप्यमाने सति सुराणां  
+वासवस्येन्द्रस्य च महान् सन्ताप आसीत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1302,6 +2151,26 @@ Reading _saṃbhramaḥ_ (or _saṃtāpaḥ_), **Govindarāja** remarks that Ind
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Śakra together with the Maruts spoke to Rambhā these words, fraught with weal to himself, and woe to Kauśika.’
+</details>
+
+<details><summary>Griffith</summary>
+
+And S'akra, in his troubled breast, 
+Lord of the skies, his fear confessed.
+
+And brooded on a plan to spoil 
+The merits of the hermit's toil.
+
+Encompassed by his Gods of Storm 
+He summoned Rambhá, fair of form,
+
+And spoke a speech for woe and weal, 
+The saint to mar, the God to heal.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1366,6 +2235,38 @@ Surrounded by all the hosts of Maruts, Śakra (Indra) spoke to the celestial nym
 **63.26 (Summoning Rambhā)**
 
 **Tilaka** identifies _ātmahitam_ as beneficial to Indra himself (_ātmā indraḥ_), while **Govindarāja** notes that _ahitaṃ kauśikasya ca_ also hints at Indra’s lingering hostility toward Viśvāmitra over Triśaṅku and Ambarīṣa’s sacrifice (_tadviṣayavairaniryātanārthaṃ ca rambhāpreraṇam_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रम्भामिति । सर्वैर्मरुद्गणैः सह शक्रः इन्द्रः आत्महितं कौशिकस्य  
+विश्वामित्रस्य अहितं हितभिन्नं च वाक्यमुवाच
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ बालकाण्डे  
+त्रिषष्टितमः सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+संभ्रमः सुमहानासीत् सुराणां वासवस्य च ।
+
+रम्भामप्सरसं शक्रः सह सर्वैर्मरुद्गणैः ।
+
+उवाचात्महितं वाक्यमहितं कौशिकस्य च ॥ २५ ॥
+
+आत्महितमिति । आत्मन्शब्द इन्द्रार्थः । एवमादावस्थले सर्गोच्छेदादृप्युपदिष्टसर्गसङ्ख्यातो ऽप्यधिकदर्शनं ॥ २५ ॥
+
+(एवं कथयतो ऽप्यस्य व्याख्यातुः अत्र सर्गविच्छेदः सम्मत एव । यत उत्तरत्र तथैव सर्गान् गणयति । पूर्वं चाह--ऽकाम्डे विलाद्ये संस्थानं (७७) इति । सर्वेषु कोशेष्वप्येवमेव दृश्यते । अनन्तरश्लोके च ऽतिष्ठतु वा सर्गोच्छेदःऽ इत्याह ।)
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे त्रिषष्टितमः सर्गः
+
+--
+
+किमुवाचेत्यतःसुरकार्यमित्यादि । तिष्ठतु वा सर्गोच्छेदः, न तेन काचन हानिरर्थसिद्धौ । । २६ ॥
+
+(मातृकामु एतत्स्थ्ले सर्गविच्छेदो लिखितः । ऽसुरकार्यमिदंऽ इत्यादेर्व्याख्यानं तु अनन्तरसर्गे लिखितम् ।)
+
+इति श्रीमद्रामायणामृतकतकटीकायां बालकाण्डे त्रिषष्टितमः सर्गः
 </details>
 </details>
 

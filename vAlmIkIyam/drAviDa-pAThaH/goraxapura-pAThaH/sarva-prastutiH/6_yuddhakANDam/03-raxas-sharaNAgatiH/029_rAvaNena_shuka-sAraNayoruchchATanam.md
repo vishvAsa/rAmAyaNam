@@ -88,6 +88,11 @@ Beholding Rāma, Lakṣmaṇa, Vibhīṣaṇa, Sugrīva, and the monkey commande
 
 Śivasahāya (_Śiromaṇi_) construes verses 1–5 as a single five-verse sentence (श्लोकपञ्चकमेकान्वयि) culminating in Rāvaṇa's rebuke (भर्त्सयामास). Govindarāja (_Bhūṣaṇa_), omitting verses 3–4 in his text, notes that the particle च in सर्ववानरराजं च (2b) implicitly includes the vast monkey hosts numbered in _padmas_ and _mahaughas_ (दशपद्मादिसमुच्चयार्थः).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ रावणेन चारप्रेषणादिप्रतिपाद्यत एकोनत्रिंशे – शुकेनेत्यादिश्लोकत्रयं सर्ववानरराजंचेत्यत्र चकारो हनुमदादिसमुच्चयार्थः । आविग्नहृदयः भीतहृदयः । तथापि जातक्रोधः परस्तवाकर्णनेन कुपित इत्यर्थः । कथान्ते वचनान्ते ॥ १ – ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -160,6 +165,11 @@ their report.
 
 Glossing आविग्नहृदयः as fearful at heart (भीतहृदयः), Govindarāja explains that Rāvaṇa's simultaneous anger (जातक्रोधः) is provoked by hearing his enemies extolled (परस्तवाकर्णनेन कुपित इत्यर्थः). Rāma Varmā (_Tilaka_) perceptively remarks that Rāvaṇa's outburst against Śuka and Sāraṇa is a calculated show meant to mask his own inner trepidation (स्वकीयभीताकारगोपनार्थोऽयं व्यापारः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कथान्ते वृत्तान्तश्रवणसमाप्तिसमये । भर्त्सयामास । स्वकीयभीताकारगोपनार्थोऽयं व्यापारः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -219,6 +229,16 @@ To those two, Śuka and Sāraṇa, who stood bowed with downcast faces (_adhomuk
 **6.**
 
 Both _Tilaka_ and _Śiromaṇi_ note that Śuka and Sāraṇa stand with downcast faces (अधोमुखौ) because of Rāvaṇa's tongue-lashing (भर्त्सनेन नताननौ), while Govindarāja glosses रोषगद्गदया as faltering with rage (कोपस्खलितया).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अधोमुखौ । भर्त्सनेनेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रोषगद्गदया कोपस्स्वलितया । संरब्धः कुपितः ॥ ६ ॥
 </details>
 </details>
 
@@ -288,6 +308,16 @@ who has the power to mete out any punishment or reward."
 
 All three commentators gloss प्रग्रहे as royal favor (अनुग्रहे) paired with punishment (निग्रहे). On 8b, Rāma Varmā (_Tilaka_) explains सदृशं नाम as an ironic question (काकुः: `is it fitting?—nay, wholly improper!'): commissioned merely to report the enemy captains and their numbers, they had no business declaring that any single commander could crush Laṅkā (तेषामन्यतम एवैको नाशयितुं शक्त इत्यादि वक्तुं न युक्तम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उच्यमानविशेषणस्य नृपतेः पुरस्तादुपजीविभिर्विप्रियं वक्तुं तावन्न सदृशम् । प्रग्रहेऽनुग्रहे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तावत् प्रथमतः । निग्रहप्रप्रहे निग्रहानुग्रहयोः । प्रभोः शक्तस्य । नृपतेः विप्रियं वक्तुं न सदृशं नाम । नामेति नीतिशास्त्रप्रसिद्धिः ॥ ७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -339,6 +369,16 @@ adverse to us and are approaching for a war?"
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Is it indeed befitting (_sadṛśaṃ nāma_) for the two of you to utter out of season (_aprastave_) the praise of hostile foes (_ripūṇāṃ pratikūlānāṃ stavam_) who are marching forth for battle (_yuddhārtham abhivartatām_)?
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेव विप्रियं दर्शयति—रिपूणामिति । युद्धायाभिवर्ततामभिमुखतया वर्तमानानाम् । स्तवं बलोत्कर्षं कथनम्, अप्रस्तवे तत्प्रश्नाभावे वक्तुं सदृशं युक्तं नाम । काकुरत्र । अपि त्वयुक्तमेव । के यूथपाः कियद्वलमिति विचार्य वक्तव्यमिति प्रेषिते तावन्मात्रं वाच्यम्, अष्टष्टं तु तेषां प्राबल्यमेकैको नाशयितुं शक्त इत्यादि वक्तुं न युक्तमित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विप्रियपदोक्तं विशयति रिपूणामिति ॥ अभिवर्ततां अभिवर्तमानानां । अप्रस्तवे अनवसरे । स्तवं वक्तुं सदृशं नाम सदृशं किमु । युद्धारम्भसमयो हि परस्तुत्यनर्ह इति भावः ॥ ८ ॥
 </details>
 </details>
 
@@ -404,6 +444,16 @@ In vain have preceptors, elders, and the aged (_ācāryā guravo vṛddhāḥ_) 
 
 _Tilaka_ and Govindarāja (_Bhūṣaṇa_) distinguish आचार्याः (`teachers of statecraft', नीतिशास्त्रोपदेष्टारः), गुरवः (`fathers and elders', पित्रादयः), and वृद्धाः (`seniors in wisdom and age', ज्ञानवयोवृद्धाः). Reading भारो ज्ञानस्य वोढ्यते in 10a, Govindarāja explains that they carry dead weight of unapplied learning (ज्ञातमपि ज्ञानं नानुष्ठानपर्यवसायि), whereas _Tilaka_ and Śivasahāya (_Śiromaṇi_) read भारोऽज्ञानस्य वाह्यते (`a load of sheer ignorance'). All three supply राज्यम् with धरामि (`by luck I still hold my realm').
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+आचार्य उपनीय वेदाध्यापकः । गुरवः पित्रादयः । वृद्धा ज्ञानवयोवृद्धाः । वां युवाभ्यामनुजीव्यग्राह्यांशो न गृह्यते न गृहीतः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यद्यस्मात् राजशास्त्राणां सारं प्रतिपाद्यसारभूतं । अनुजीव्यं अनुजीविकृत्यं । न गृह्यते न ज्ञायते । अतः वां युवाभ्यां गुरवः महान्तः । वृद्धाः ज्ञानवयश्शीलसंपन्नाः । आचार्याः नीतिशास्त्रोपदेष्टारः । वृथा पर्युपासिताः । तदुपासनफलादर्शनान्निरर्थकमाराधिताइत्यर्थः । ननु चिरोपासितगुरोरज्ञानं नसाम्प्रतं तत्राह – गृहीतो वेति । गृहीतोवार्थः । न विज्ञातः न विशेषेण ज्ञातः । विस्मृत इत्यर्थः । तर्हि कथं ज्ञातृत्वप्रवाद इत्यत्राह – भार इति । ज्ञानस्य भारः ऊह्यते वा । जातमपि ज्ञानं नानुष्ठानपर्यवसायीत्यर्थः । यद्वा ज्ञानस्य भार ऊह्यते । ज्ञानभारभरणाभिमान एव क्रियते न तु तत्कार्यमित्यर्थः ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -460,6 +510,16 @@ to retain my sovereignty."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Or even if grasped, it has not been understood (_gṛhīto vā na vijñātaḥ_); you merely bear a load of ignorance (_bhāro &#x27;jñānasya vāhyate_)! Attended by such foolish counselors (_īdṛśaiḥ sacivair mūrkhaiḥ_), it is by sheer luck that I still endure (_diṣṭyā dharāmy aham_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गृहीतो वा न विज्ञातः । विस्मृत इत्यर्थः । ज्ञातविस्मरणमपि युवयोर्न संभावितमित्याह—भार इति । अज्ञानस्य भारो वाह्यते । अज्ञानबाहुल्यमेव वर्तते, न ज्ञानलेशोऽपीति भावः । धरामि । राज्यमिति शेषः । राज्यभ्रंशस्य परमकारणं भवादृशदुर्मतिसङ्गः, तत्र सत्यापि तन्मूलानर्थं एतावत्कालं यत्त्तयोर्बलेन तिरस्कृत इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आवयोरज्ञत्वे कथमेतावत्पर्यन्तमस्मन्मत्यनुसारेण तव राज्यभरणं तत्राह — ईदृशैरिति ॥ ईदृशैः एवं नीतिशास्त्रलेशानभिज्ञैरित्यर्थः । धरामि राज्यमिति शेषः । धृञ् धारणे इति भौवादिको धातुः । धरामि जीवामीति वा ॥ १० ॥
 </details>
 </details>
 
@@ -522,6 +582,11 @@ Have you no fear of death (_kiṃ nu mṛtyor bhayaṃ nāsti_) in speaking hars
 
 Glossing शुभाशुभम् as reward and punishment (निग्रहानुग्रहम्) decreed by the monarch's mere tongue (जिह्वा वचनमात्रम्), Govindarāja explains 12 as an _a fortiori_ warning: forest trees touched by fire might survive, but never offenders touched by royal wrath (राजकोपः).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मां परुषं वचो वक्तं युवयोर्मृत्योः सकाशात् भयं नास्ति किंतु । वक्तुं उद्यतयोर्युवयोरिति शेष इत्यप्याहुः । परुषोक्तिमात्रे कुतो मृत्युरित्यत्राह – यस्येति । शासतो मे जिह्वैव शुभाशुभं प्रयच्छति । शासने प्रवृत्तस्य मे जिह्वाचलनमेव मृत्युं श्रेयो वा प्रयच्छतीत्यर्थः ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -576,6 +641,11 @@ survive, if touched by the royal scepter."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Trees in a forest may perchance survive (_apy eva tiṣṭhanti pādapāḥ_) even after touching fire (_dahanaṃ spṛṣṭvā_); but offenders touched by the king&#x27;s rod of punishment (_rājadaṇḍaparāmṛṣṭāḥ_) do not survive (_tiṣṭhante nāparādhinaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+राजदोषः राजकोपः । दहनस्पृष्टवनपादपस्थितिसंभवादप्यसंभाविता राजदोषस्पृष्टजन -स्थितिरिति भावः । तिष्ठन्ते तिष्ठन्ति ॥ १२ ॥
 </details>
 </details>
 
@@ -645,6 +715,16 @@ I would slay these two wretches (_hanyām ahaṃ tv imau pāpau_) who praise the
 
 Govindarāja (_Bhūṣaṇa_) notes that Rāvaṇa speaks verse 13 as an aside to himself (स्वमनः प्रत्याह) before addressing the two spies directly in 14. Both Rāma Varmā (_Tilaka_) and Govindarāja explain the plural imperatives अपध्वंसत नश्यध्वम् addressed to two persons as an _ārṣa_ number shift expressive of Rāvaṇa's fury (क्रोधवशाद्वचनव्यत्यासो न दोषाय; परस्मैपदं बहुवचनं चार्षम्). On हतावेव, all three observe that being branded as ungrateful traitors is itself a moral death even without weapons (विनापि शस्त्रं धिक्कारादेवेति शेषः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वोपकारैर्र्युङ्गादौ कृतैः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स्वमनः प्रत्याह- हन्यामिति ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -702,6 +782,13 @@ unfaithful towards me, are just as dead to me."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Begone! Vanish from my presence here (_apadhvaṃsata naśyadhvaṃ saṃnikarṣād ito mama_)! For I do not wish to slay you two, as I remember your past services (_smarāmy upakṛtāni vām_); yet as two ingrates (_kṛtaghnau dvau_) who have turned your backs upon affection for me (_mayi snehaparāṅmukhau_), you are as good as dead (_hatāv eva_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अपध्वंसत स्थानात्प्रच्यवध्वं । परस्मैपदं बहुवचनं चार्षं । गच्छध्वं गच्छत । सन्निकर्षात् दृष्टिविषयात् ॥ १४ ॥
+
+हतावित्यर्धम् ॥ कृतघ्नत्वस्नेहपराङ्मुखत्वे एव तयोर्वधइति भावः ॥ १५ ॥
 </details>
 </details>
 
@@ -762,6 +849,11 @@ Thus addressed, those two, Śuka and Sāraṇa, looking upon Rāvaṇa with sham
 **15.**
 
 Glossing प्रतिनन्द्य as praising (प्रशस्य), _Tilaka_ remarks that Śuka and Sāraṇa's dismissal here marks the termination of the curse that had condemned them to Rākṣasa birth (अयमेव तयो राक्षसत्वप्रापकशापस्यान्त इत्यन्यत्र स्पष्टम्).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रतिनन्द्य प्रशस्य । अभिनिस्तृतौ निर्गतौ ॥ १६ ॥
 </details>
 </details>
 
@@ -828,6 +920,11 @@ Then the night-stalker Daśagrīva spoke to Mahodara, who stood nearby (_samīpa
 **16–18.**
 
 Summoned through Mahodara, the new spies greet Rāvaṇa with blessings of victory (जयाशिषा वर्धयित्वा). _Tilaka_ and Govindarāja derive प्रत्यायिकान् from प्रत्ययः (`proven trustworthy', विश्वासोपेतान्, विश्वसनीयान्).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चारानुपस्थापयेत्यब्रवीदित्यन्वयः ॥ १७-१८ ॥
 </details>
 </details>
 
@@ -910,6 +1007,20 @@ approached him, having made a complement expressing their desire to see him vict
 
 Then Rāvaṇa, overlord of the Rākṣasas, spoke these words to those spies (_cārān_)—trustworthy (_pratyāyikān_), heroic, steadfast, and free from fear (_vigatasādhvasān_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पमां प्रज्वलितग्रहज्वालोपमाम् ।  
+४२ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डेऽष्टाविंशः सर्गः ।  
+शुकेनेति ।  
+१० ॥ युवाभ्यां स्वनाशमप्यविज्ञाय दुर्वच उक्तमित्याह—किं न्विति । शासतो राज्ञो यस्य मे जिह्वा तदुक्तिः शुभाशुभं निग्रहानुग्रहं प्रयच्छति तं मां परुषं वचो वक्तुमुत्सहेथे । यतस्तद्युवयोर्मृत्योर्भयं किं नु नास्ति । यदि स्यान्न ब्रूयाथे इत्यर्थः ।  
+११ ॥ अप्रतिक्रियानर्थो राजद्रोह इत्याह—अप्येवेत्यादि । राजदोषपरामृष्टा राजक्रोधविषयाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रत्यय एव प्रत्यायः तं प्राप्ताः प्रत्यायिताः तान् । विश्वसनीयानित्यर्थः । विगतसाध्वसान् विगतशत्रुभयान् ॥ १९ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -979,6 +1090,11 @@ faithful, brave, energetic and free from fear:
 
 Govindarāja (_Bhūṣaṇa_) unpacks the strategic motive behind each point of Rāvaṇa's inquiry: testing Rāma's resolve (व्यवसायम् कर्तव्यनिश्चयम्) to see if he can be intimidated (शिथिलव्यवसायश्चेदद्यैव भीषयामः); probing his inner circle of allies (मन्त्रिष्वभ्यन्तराः) to see if they can be suborned (तच्छैथिल्ये तान् भेत्स्यामः); learning how he sleeps (कथं स्वपिति) to launch a night attack if his guards are lax (अद्य रात्रावेव युद्धं प्रवर्तयिष्यामः); and observing how he wakes (कथं जागर्ति) to strike if he is anxious (व्याकुलं प्रहरिष्यामि).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+व्यवसायं कर्तव्यनिश्चयं । परीक्षथ परीक्षध्वं । शिथिलव्यवसायश्चेदमुं भीषयाम इति भावः । अस्य रामस्य मन्त्रिषु ये अभ्यन्तराः । अन्तरङ्गभूता इत्यर्थः । तेन रामेण प्रीत्या सङ्गताः । मित्रभूता इत्यर्थः । तानपि परीक्षध्वं । तच्छैथिल्ये तान् भेत्स्याम इत्याशयः ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1041,6 +1157,11 @@ How he sleeps, how he keeps watch (_kathaṃ svapiti jāgarti_), and what he int
 
 Glossing निपुणम् adverbially as secretly (प्रच्छन्नमिति यावत्), Govindarāja explains अशेषतः either as `exhaustively' (सर्वप्रकारेण) or as `returning with none of your party missing'. Śivasahāya (_Śiromaṇi_) glosses चारेण विदितः as an enemy whose movements have been learned through spies (ज्ञाताचरणः शत्रुः).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कथं स्वपिति किमेकः स्वपिति उत जाग्रद्भिरनेकैरावृतः स्वपिति । आद्ये सुप्ते युद्धं प्रवर्तयिष्याम इति हृदयं । कथंजागर्ति किं चिन्ताकुलः उतानाकुल इत्यर्थः । आद्ये व्याक्षिप्तं प्रहरिष्यामीत्याकूतं । किमन्यच्च करिष्यति । किं कंचित्कालंविलम्ब्य नगरमुपरोत्स्यति उत सद्य इति । आद्ये क्रमेण वञ्चयिष्यामीति तात्पर्यं । निपुणं प्रच्छन्नमिति यावत् । क्रियाविशेषणमिदं । सर्वं उक्तं स्वापादिकं । अशेषतः सर्वप्रकारेण विज्ञायागन्तव्यं । अशेषतः अशेषैश्चारैरिति वार्थः । अशेषत इत्युत्तरशेषो वा ॥२१॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1092,6 +1213,11 @@ You ought to come here, after acquainting with all this information completely a
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 An enemy who has been thoroughly reconnoitered through spies (_cāreṇa viditaḥ śatruḥ_) by wise rulers of the earth (_paṇḍitair vasudhādhipaiḥ_) is engaged and overthrown in battle with very little effort (_svalpena yatnena nirasyate_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उक्तमाशयं विवृणोति – चारेणेति ॥ पण्डितैः निपुणैः । वसुधाधिपैः । चारेण चारद्वारेण । अशेषतो विदितः शत्रुः युद्धे स्वल्पेन यत्नेन समासाद्यं निरस्यते ॥ २२ ॥
 </details>
 </details>
 
@@ -1153,6 +1279,11 @@ Saying “So be it!” (_tathety uktvā_), those delighted spies placed Śārdū
 
 Placing the chief spy Śārdūla at their head (शार्दूलं प्रधानचारमग्रतः कृत्वा), the spies circumambulate Rāvaṇa. Govindarāja notes that repeating कृत्वा प्रदक्षिणम् in 23b conveys their immediate departure without delay (मध्ये विलम्बाभावद्योतनार्थम्), disguised in foreign attire (प्रच्छन्नाः वेषान्तरधारिणः).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+चाराः शार्दूलमग्रतः कृत्वा प्रधानीकृत्य । राक्षसेश्वरं रावणं । प्रदक्षिणं चक्रुः ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1206,6 +1337,11 @@ their front and made their circumambulation clockwise around Ravana.
 
 Then, having circumambulated that mighty-souled chief of Rākṣasas (_rākṣasasattamam_), the spies departed to where Rāma was with Lakṣmaṇa (_yatra rāmaḥ salakṣmaṇaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कृत्वा प्रदक्षिणमित्यनुवादो मध्ये विलम्बाभावद्योतनार्थम् ॥ २४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1252,6 +1388,11 @@ demon, the spies went to the place where Rama along with Lakshmana were there.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Going in disguise (_pracchannāḥ_), they beheld near Mount Suvela (_suvelasya śailasya samīpe_) Rāma and Lakṣmaṇa together with Sugrīva and Vibhīṣaṇa (_sasugrīvavibhīṣaṇau_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रच्छन्नाः वेषान्तरधारिणः ॥ २५ ॥
 </details>
 </details>
 
@@ -1321,6 +1462,11 @@ As they surveyed that army (_prekṣamāṇāś camūṃ tām_), they became ove
 
 All three commentators identify धर्मात्मना राक्षसेन्द्रेण as Vibhīṣaṇa (विभीषणेनेत्यर्थः). Rāma Varmā (_Tilaka_) and Śivasahāya (_Śiromaṇi_) explain that while Vibhīṣaṇa detained all the spies (निगृहीताः बद्धाः), he singled out the chief spy Śārdūla to be handed over to the monkeys (ग्राहितः ग्रहणं प्रापितः) by declaring him especially wicked (पापोऽयमिति अतिदुष्ट इत्यर्थः).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भयविक्लबाः भयेन दीनाः । धर्मात्मना राक्षसेन्द्रेण विभीषणेनेत्यर्थः ॥ २६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1372,6 +1518,11 @@ observed by the high-souled Vibhishana the Lord of demons.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 —and standing there, they were seized at once by Vibhīṣaṇa (_vibhīṣaṇena nigṛhītā yadṛcchayā_); the Rākṣasa Śārdūla alone was handed over for seizure (_śārdūlo grāhitas tv ekaḥ_) with the words, “This one is a wicked villain (_pāpo &#x27;yam iti_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निगृहीताः तर्जिताइत्यर्थः । ग्राहितः ग्रहणं प्रापितः ॥ २७ ॥
 </details>
 </details>
 
@@ -1434,6 +1585,11 @@ Even he, as he was being beaten by the monkeys (_vadhyamānaḥ plavaṃgamaiḥ
 
 Even as the monkeys beat Śārdūla (प्लवंगमैर्वध्यमानः), Rāma rescued him from their blows (मोचितः प्रहारादिति शेषः in _Bhūṣaṇa_) and out of pure clemency (आनृशंस्येन क्रूरत्वसंसर्गरहितेन) freed the other spies as well. On विक्रान्तैर्लघुविक्रमैः, Govindarāja notes that the first epithet denotes valor while the second specifies swiftness of stride (जवमात्रं विक्रमस्य विशेष्यते).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मोचितः प्रहारादितिशेषः ॥ २८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1486,6 +1642,11 @@ Rama. The other demons also were got released by Rama, the kind man.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Harassed by the valorous and swift-striding Vānaras (_vānarair arditāḥ_), they returned once more to Laṅkā (_punar laṅkām anuprāptāḥ_), gasping for breath and bereft of their senses (_śvasanto naṣṭacetasaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अर्दिताः पीडिताः । विक्रान्तैरित्यत्र विक्रममात्रोक्तेर्लघुविक्रमैरित्यत्र जवमात्रं विक्रमस्य विशेष्यते ॥ २९ ॥
 </details>
 </details>
 
@@ -1561,6 +1722,11 @@ Then those mighty night-stalking spies, who ever roamed abroad (_bahirnityacarā
 **29.**
 
 _Tilaka_ and Govindarāja gloss बहिर्नित्यचराः as foreign intelligence agents ever roaming outside their own land to gather enemy secrets (स्वदेशाद्बहिः परवृत्तान्तपरिज्ञानाय नित्यचरितव्रताः). On समीपवासिनं रामबलम्, Govindarāja notes the masculine ending as an _ārṣa_ gender shift (लिङ्गं चार्षम्), whereas _Śiromaṇi_ construes समीपवासिरामं बलम् as a _bahuvrīhi_ (`the army whose leader Rāma dwells near Suvela').
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+बहिर्नित्यचराः परराष्ट्रेषु वृत्तान्तज्ञानाय सदा संचारशीलाः । समीपवासिनमिति पुंस्त्वमार्षम् ॥ ३० ॥
 </details>
 </details>
 

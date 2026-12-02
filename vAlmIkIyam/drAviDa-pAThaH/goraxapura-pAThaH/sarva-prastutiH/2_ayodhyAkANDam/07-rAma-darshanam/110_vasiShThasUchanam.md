@@ -43,6 +43,18 @@ Perceiving Rāma’s anger, Vasiṣṭha assures him that Jābāli too knows the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then spake Vasishtha who perceived
+That Ráma's soul was wroth and grieved:
+
+' Well knows the sage J'av'ali all 
+The changes that the world befall;
+
+And but to lead thee to revoke 
+Thy purpose were the words he spoke.
+</details>
+
 <details><summary>मूलम्</summary>
 
 क्रुद्धमाज्ञाय रामं तु वसिष्ठः प्रत्युवाच ह ।  
@@ -70,6 +82,27 @@ Perceiving Rāma’s anger, Vasiṣṭha assures him that Jābāli too knows the
 
 Perceiving that Rāma was incensed, Vasiṣṭha replied to him (_kruddham ājñāya rāmaṃ taṃ vasiṣṭhaḥ pratyuvāca ha_): “Jābāli too knows the departure and return of this world (_jābālir api jānīte lokasyāsya gatāgatim_);
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ वसिष्ठो जाबालिवचनयाथार्थ्यप्रदर्शनेन तद्विषयकोपं निवर्त्त्य स्वाभिमतं  
+ज्येष्ठस्यैव राज्यार्हतारूपं निवर्त्तनोपायं  
+प्रतिपादयति--क्रुद्धमित्यादिना । लोकस्य जनस्य गतं गमनम् । भावे निष्ठा ।  
+परलोकप्राप्तिं तत इहागतिं च जानीते, नासौ नास्तिक इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ज्येष्ठस्य राज्यप्राप्तिं वक्तुमादिकारणमारभ्य राजपरम्परामाह इमामित्यादिना
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रामजाबालिवचनश्रवणानन्तरकालिकां वशिष्ठोक्तिमाह-- क्रुद्धमित्यादिभिः ।  
+क्रुद्धं नास्तिकवचनश्रवणहेतुककोपविशिष्टं राममाज्ञाय वसिष्ठ उवाच ।  
+तद्वचनाकारमाह-- अस्य लोकस्य गतागतिं गमनागमनं जाबालिरपि जानीते, एतेन  
+जाबालिर्न नास्तिक इति व्यञ्जितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -79,6 +112,12 @@ Perceiving that Rāma was incensed, Vasiṣṭha replied to him (_kruddham ājñ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Lord of the world, now hear from me 
+How first this world began to be.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -107,6 +146,40 @@ Perceiving that Rāma was incensed, Vasiṣṭha replied to him (_kruddham ājñ
 
 only out of a desire to turn you back did he utter this speech to you (_nivartayitu-kāmas tu tvām etad vākyam uktavān_). Learn now from me, O lord of the world, this origin of the world (_imāṃ loka-samutpattiṃ loka-nātha nibodha me_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लोकनाथेत्यनेनेन लोकनाथावतारत्वं ध्वनयति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निवर्तनार्थमिति तदुक्तमपि सत्यमित्याह निवर्तयितुकाम इत्यादिना ।  
+ज्येष्ठस्यैव राज्यार्हतां वक्तुमारभते इमामित्यादि । लोकनाथ तवैव  
+तत्प्रत्यक्षं हीति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु तद्वचनज्ञापिततन्नास्तिकत्वं कथं निवर्तयसीत्यत आह-- निवर्तयित्विति ।  
+त्वां निवर्तयितुकामः एतद्वाक्यमब्रवीत् हे लोकनाथ इमां लोकसमुत्पत्तिं मे  
+निबोध जानीहि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+१निवर्तयितुकामस्तु त्वामेतद्वाक्यमब्रवीत्।
+
+अथ वसिष्ठो भगवान् जाबालिविषयकं रामकोपमुपशमयन्, ब्रह्माणमारभ्य प्रवृत्तकुलाचारो ज्येष्ठाभिषेकः अतस्त्वयाऽभिषेकः स्वीकार्य इति बोधनशेषतयाभगवन्तमारभ्य कुलक्रमं कथयति। क्रुद्धमित्यादि। अस्य लोकस्येति। आहन्तसंसक्तस्रोतसामित्यर्थः। गतागतिमिति। गतिपूर्विका आगतिःगतागतिः, प्रवृत्तिनिवृत्ती इत्यर्थः ॥ १ ॥
+
+१निवर्तनार्थं तव तुङ।
+
+कुलमाहात्म्यस्मारणेन मनःप्रसादनार्थं चइत्यप्यूह्यम्।
+
+गतंगमनंपरलोकप्राप्तिं तत इहागतिं चगो।
+
+लोकसमुत्पत्तिं कथयिष्यन् सर्वज्ञो भगवान् वसिष्ठस्तु रामं लोकनाथावतारमेव जानानः लोकनाथेति सम्बोधयति। अज्ञास्तु तदर्थं सभावर्तिजनेश्वरमिति गृह्णन्ति ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -116,6 +189,15 @@ only out of a desire to turn you back did he utter this speech to you (_nivartay
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+First water was, and naught beside; 
+There earth was formed that stretches wide.
+
+Then with the Gods from out the same 
+The Self-existent Brahm'a came.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -160,6 +242,29 @@ that, the self-existent Brahma with all the gods came into existence."
 
 All was water alone, wherein the earth was fashioned (_sarvaṃ salilam evāsīt pṛthivī yatra nirmitā_); thence arose the self-born Brahmā together with the gods (_tataḥ samabhavad brahmā svayambhūr daivataiḥ saha_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सर्वमिति । यत्र यस्मिन्नधिकरणे सर्वं सलिलमासीत् सलिलव्याप्तमासीत् तत्र पृथिवी निर्मितेति सम्बन्धः । ततस्सलिलात् सः प्रसिद्धो नारायणः वराहो भूत्वा ततस्सलिलाद्वसुन्धरां प्रोज्जहारेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उत्पत्तिप्रकारमाह-- सर्वमिति । पूर्वं सृष्टेः पूर्वस्मिन्काले सर्वं  
+सलिलमेवासीत् आत्मकार्यभूताकाशकार्यभूतवायुकार्यभूताग्निकारणकं  
+सलिलमसृजदित्यर्थः । तत्र तस्मिन्सलिले पृथिवी निर्मिता  
+तत्प्रकाशपरब्रह्मणेति शेषः, ततः तत् पदब्रह्मैव दैवतैः  
+इन्द्रियाद्यधिष्ठातृदेवैः सह स्वयम्भूर्ब्रह्मा समभवत् । अयं भावः,  
+उत्पत्तिकारणीभूतरजोगुणधारणेन परब्रह्मैव ब्रह्मेति सञ्ज्ञां प्राप्नोत्  
+तदनन्तरं स ब्रह्मा देवान् असृजदिति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सर्वं सलिलमेवासीदिति। अहरादौ पूर्वाह्णान्तेऽपहृतस्रोतःपुनस्सर्गकाले सर्वंवैराजत्रिस्रोतोजातं सलिलमेवासीत्सलिलसत्त्वभूतविराड्विग्रहब्रह्मात्मकसोपादानात्मनाऽवस्थितमभूत्। यत्रसलिले तस्यैव विराजःप्रजापतेःविष्ण्वाकारप्रयोजिका पृथिवी निर्मिताप्रतिष्ठिताऽपि तादृक्सलिलप्रधानविराड्ब्रह्मस्वरूपैवाभूदित्यर्थः। सहस्रयुगपर्यन्तमहर्यद्ब्रह्मणो विदुः। रात्रिं युगसहस्रान्तां तेऽहोरात्रविदो जनाःऽ इतिन्यायेन कालात्मकेन सम्राजस्तावद्रात्रिजालक्षपणानन्तरं चिदाकाशमयो भगवान् स्वयम्भूः स्वेच्छया स्वभूमत्र्युपग्रहेषु सन्निधानवान् ब्रह्माहिरण्यगर्भः, वयमस्मत्स्थूलदेह इव अग्निर्वाग्भूत्वा मुखं प्राविशत्ऽ इति, वायुः प्राणो भूत्वा नासिके प्राविशत्ऽ इत्याद्युपदिष्टभूमविराट्पुरुषाधिष्ठात्र्यग्न्यादिदैवतैस्सह विराडात्मना समभवत्तद्रूपग्रहमनुगृह्णाति स्म ॥ ३ ॥
+
+१तत्रङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -169,6 +274,15 @@ All was water alone, wherein the earth was fashioned (_sarvaṃ salilam evāsīt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then Brahm'a in a boar's disguise 
+Bade from the deep this earth arise;
+
+Then, with his sons of tranquil soul, 
+He made the world and framed the whole,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -213,6 +327,33 @@ water and with his sons of pure soul, created the entire world."
 
 Then, becoming a boar, he lifted up the earth (_sa varāhas tato bhūtvā projjahāra vasundharām_), and together with his self-controlled mind-born sons he created the entire universe (_asṛjac ca jagat sarvaṃ saha putraiḥ kṛtātmabhiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऽपि न तस्य नास्तिकत्वं भवतीति भावः ।  
+३८ ॥ स चापि कालः । लौकिकव्यवहारप्रयोजन इत्यर्थः । तत्प्रयोजनमाह—निवर्तनार्थमिति । निवर्तनरूपं प्रयोजनमुद्दिश्य । कारणात्त्वदीयास्तिकत्वाद्यतिशयस्य लोकेति प्रसिद्धिसंपादनरूपकारणान्नास्तिकवागुक्ता । तादृशीं वाणीं श्रुत्वा क्रुद्धस्य तव प्रसादनार्थं चैतन्न नास्तिकानामित्याद्युदीरितम् ।  
+३९ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्येऽयोध्याकाण्डे नवोत्तरशततमः सर्गः ।  
+१०९ ॥ अथ वसिष्ठो भगवतो जाबालिविषयकोपनाटनं शमयितुमभिषेकस्वीकारशेषतया ब्रह्माणमारभ्य ज्येष्ठाभिषेकरूपं कुलाचारं कथयति-क्रुद्धमित्यादि । गतागतिं परलोकगमनं ततः पुनरिहागतिं च । अनेनास्तिकतामूलं जाबाल्युक्तौ ।  
+२ ॥ सर्वमिति । पूर्वाह्नान्तेऽपहृतं सर्वं जगत्पराह्नादौ सलिलमेव सविग्रहहिरण्यगर्भात्मनावस्थितमभूत् । तत्र सलिलान्तः पृथिवी निर्मिता सलिलरूपेण भगवता स्वेच्छया । ब्रह्मा विराड्रूपो दैवतैः सहाग्निर्वाग्भूत्वा मुखं प्राविशदित्याद्युपदिष्टरीत्या ।  
+३ ॥ ततः स त्रिमूर्तेर्विराजो विष्ण्वात्मकोऽशो वराहरूपो भूत्वा वसुंधरा प्रोज्जहार । तस्यैव विराजो रजःप्रधानः सृष्टिव्यापारवानंशो ब्रह्मा इति व्यवह्रियमाणः सर्वं जगत्पुत्रैः सह निजानुग्रहप्राप्तसृष्ट्यादिशक्तिमद्भिर्दक्षादिभिः सहासृजत् ।  
+४ ॥ नन्वसावेव सर्वादिनेत्याह- आकाशप्रभव इति । आकाशपदेन कारणोपाधिकं ब्रह्मेश्वराख्यम् । ब्रह्मेति त्रिमूर्तेर्ग्रहणम् । अस्मिञ्छाश्वतत्वनित्यत्वाव्ययत्वान्यापेक्षिकाणि । तस्माद्विराजो ब्रह्मणः ।  
+५ ॥ तत्र मन्वन्ता मानसी सृष्टिः । मनोः क्षेत्रे इक्ष्वाकुः ।  
+तस्य साक्षात्क्षत्रियत्वात्समृद्धा चतुःसमुद्रवसना मही सर्वा भूर्दत्ता पित्रा मनुनेति शेषः ।  
+९ ॥ सतां वरे श्रेष्ठेऽस्मिन्ननरण्ये राज्यं कुर्वति नानावृष्टिर्न तन्मूलो वा दुर्भिक्षः ।  
+११ ॥ स त्रिशङ्कुः सत्यवचनात्स्वीयाद्भगवतो विश्वामि-
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सः परब्रह्मशब्दवाच्यः ततः पालनहेतोः वसुन्धरां  
+जलान्तर्वर्तिपृथ्वीं वराहो भूत्वा प्रोज्जहार, अनन्तरं कृतात्मभिः  
+कृतप्रयत्नैः पुत्रैः सह सर्वं जगत् असृजत् ब्रह्मेति शेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ विराडुपग्रहः स भगवान् ब्रह्मा वराहःस्वपरमूर्तिपृथिवीतत्त्वप्रधानधरणीवराहविष्ण्वात्मकः सन् वसुन्धरां प्रोज्जहारउद्धृतवान्। कृतात्मभिः पुत्रैः निजानुग्रहसम्प्राप्तसृष्ठ्यादिशक्तिमद्भिः सप्तर्षिदक्षादिभिः पुत्रैः सह यथायोगं सर्वं जगदसृजत्। तथा हि महर्षयः सप्त पूर्वे चत्वारो मनवस्तथा। मद्भावा मानसा जाताः येषां लोक इमाः प्रजाःऽ इति ॥ ४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -222,6 +363,12 @@ Then, becoming a boar, he lifted up the earth (_sa varāhas tato bhūtvā projja
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From subtlest ether Brahm'a rose: 
+No end, no loss, no change he knows.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -266,6 +413,44 @@ his was born Marichi. Marichi's son was kashyapa."
 
 From the supreme ether of Brahman sprang Brahmā, eternal, changeless, and imperishable (_ākāśa-prabhavo brahmā śāśvato nitya avyayaḥ_); from him was born Marīci, and Marīci’s son was Kaśyapa (_tasmān marīciḥ saṃjajñe marīceḥ kāśyapaḥ sutaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+असृजदिति । आकाशप्रभव इत्यत्राकाशशब्दः परब्रह्मपरः । "आकाशो ह वै  
+नामरूपयोर्निर्वहिता ते यदन्तरा तद्ब्रह्म" इति श्रुतेः । इत्थमेव  
+"अव्यक्तप्रभवो ब्रह्म" इति बालकाण्डोक्तमपि । शाश्वतः प्रवाहरूपेण नित्यः  
+। नित्यः इतरापेक्षया चिरकालस्थायी, अन्यथा आकाशप्रभव इति विरुध्यते ।  
+अव्ययः तस्मात् स्थानात्तस्य मोक्षसिद्धेः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+असृजदिति । आकाशप्रभवः आकाशशब्देन तत्कारणमव्यक्तं लक्ष्यते, ब्रह्मा जगदसृजदिति सम्बन्धः । तस्माद्ब्रह्मणः ॥ २।११०।४।५ ॥
+
+मनोः सुतः इक्ष्वाकुः पूर्वं प्रजापतिः, जनेश्वर इत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्सर्जनप्रकारमाह-- आकाशेत्यादिभिः । शाश्वतः सार्वकालिकः अत एव नित्यः  
+ध्वंसाप्रतियोगी अत एव अव्ययः विकारशून्यः आकाशात् आकाशब्रह्मणः प्रभवो  
+यस्य सः यो ब्रह्मा परमपुरुषेच्छामात्रेण गृहीतरजोगुणहेतुकः  
+लब्धब्रह्मसञ्ज्ञं प्रकाशब्रह्मेत्यर्थः । तस्मान्मरीचिः सञ्जज्ञे मरीचेः  
+सुतः कश्यपः सञ्जज्ञे अत एव "सत्त्वं रजस्तम इति प्रकृतेर्गुणास्तैः" इति  
+भागवतेनैकवाक्यता । तत्र प्रकाशब्रह्मणः परपुरुषत्वं  
+प्रकाशिपरपुरुषतादात्म्यादिति नानुपपत्तिः, आकाशशब्दस्य परब्रह्मत्वं तु  
+"आकाशो ह वै एतयोः नामरूपयोर्निर्वहिता" इत्यादि श्रुतौ प्रसिद्धम् ।  
+निर्णीतं चैतद्विशेषेण "आकाशस्तल्लिङ्गात्" इति सूत्रे भाष्ये
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अथ यो भगवान् ब्रह्मा विराडुपग्रहमाविश्य तत्स्थमर्त्यसर्वस्रोतांस्यसृजत् सोऽसौ स्वयंभूरपि किमात्मना सर्वादौ स्वयमेव वा भवतीत्यत्राहआकाशप्रभव इत्यादि। स्वराडान्तरभूमविग्रहभूमहृदयहेमकोशान्तरा १काशात्मना शुद्धब्रह्मश्रीहिरण्यगर्भात्मना प्राभवदित्यर्थः। तथा हि हिरण्यगर्भः समवर्तताग्रेऽ इत्यादि। सोऽसौ भगवान् सर्वसंसारसाक्षात्पञ्चकृत्यप्रवर्तकत्वात् शाश्वतःनित्यजाग्रन्निस्तुलाधिकसहजसमग्रभूमविद्यैश्वर्यानन्तशक्तित्वात् वैराजसकलसंहारोपादानादिस्वभावोऽपि स्वयं शाश्वतो भवतिसततोदितैकरूपो भवति। तथा नित्यश्च भवतिसकलसंसारसाक्षादनित्यत्वसाधकभूमसम्राडात्मत्वात् स्वस्यानित्यत्वसाधकवस्त्वन्तराभावात् स्वयं नित्यः। स्वसम्पादितकालत्रयाननुयायिसंसारे स्वयमेक एव सर्वकालानुस्यूतः। तथा अव्ययःविविधं विकारं षड्भावलक्षणमयमाने सर्वास्मिन्नपि संसारे स्वयमेक एवाविकारः सकलविकारोत्पत्तिज्ञप्तिसाक्षात्साधकनित्यजाग्रद्भूमलिङ्गज्योतिरात्मकत्वात्। एवं स्वभावात्तस्मात् भगवतः भूमविराडुपग्रहप्रधानात् मरीचिःसप्तर्षिलक्षणभगवत्प्रधानपुत्रेषु एकः मरीचिः। तथा हि सप्तर्षयो मरीच्यत्रिमुखाःऽ इति। मरीचिकश्यपविवस्वन्तः क्रमात् भगवतः पुत्रपौत्रप्रपौत्ररूपाः। मनुपर्यन्तास्तु मरीच्याद्युपहितब्रह्मणः मानसपुत्राः। तथा प्रागेवोक्तं महर्षयः सप्तऽ इत्यादिश्लोकेन ॥ ५ ॥
+
+आकाशशब्दः परब्रह्मपरः। इत्थमेव अव्यक्तप्रभवो ब्रह्माऽ इति बालकाण्डोक्तमपिगो।
+
+१काशशुद्धट।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -275,6 +460,18 @@ From the supreme ether of Brahman sprang Brahmā, eternal, changeless, and imper
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+A son had he, Mar'ichi styled, 
+And Ka'syap was Mar'ichi's child.
+
+From him Vivasvat sprang: from him 
+Manu, whose fame shall ne'er be dim.
+
+Manu, who life to mortals gave, 
+Begot Ikshv'aku good and brave:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -319,6 +516,19 @@ his part, was formerly the lord of creation. Ikshvaku was Manu' s son."
 
 From Kaśyapa was born Vivasvān, and Manu Vaivasvata was his son (_vivasvān kāśyapāj jajñe manur vaivasvatas sutaḥ_); he was the lord of creatures of old, and Ikṣvāku was Manu’s son (_sa tu prajāpatiḥ pūrvam ikṣvākus tu manoḥ sutaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विवस्वानिति । वैवस्वतः विवस्वत्सम्बन्धी तस्येक्ष्वाकुवंशकूटस्थत्वं च  
+दर्शयति स त्वित्यादिना । "मनुना मानवेन्द्रेण या पुरी निर्मिता स्वयम्"  
+इति तस्यायोध्यानिर्मातृत्वोक्तिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विवस्वानिति । कश्यपात् विवस्वान् सूर्यः जज्ञे वैवस्वतः विवस्वत्पुत्रः  
+मनुः जज्ञे स मनुः पूर्वं प्रजापतिः मनोः सुतः इक्ष्वाकुः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -336,6 +546,12 @@ Vasiṣṭha traces the royal line from Ikṣvāku—unto whom Manu first gave t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+First of Ayodhya's kings was he, 
+Pride of her famous dynasty.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -380,6 +596,31 @@ thus the first king of Ayodhya!"
 
 Know that Ikṣvāku, unto whom this prosperous earth was first given by Manu (_yasyeyaṃ prathamaṃ dattā samṛddhā manunā mahī_), was the first king in Ayodhyā (_tam ikṣvākum ayodhyāyāṃ rājānaṃ viddhi pūrvakam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यस्येति । यस्य यस्मै इक्ष्वाकवे प्रथमं पूर्वं समृद्धा मही मनुना दत्ता  
+तमिक्ष्वाकुमयोध्यायां पूर्वकं प्रथमं राजानं विद्धि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+३यस्येयं प्रथमं दत्ता समृद्धा मनुना मही।
+
+तमिक्ष्वाकुमयोध्यायां राजानं विद्धि पूर्वकम् ॥ ७ ॥
+
+स मनुस्तु प्रजापतिःरेतोमूलमर्त्यप्रजासर्गाधिकारी। तेन स्वरेतसा प्रजाः सृषाः। तस्मान्मनोः क्षत्त्रक्षेत्रे इक्ष्वाकुः। सोऽसौ साक्षात् क्षत्त्रियः। अस्य चतुस्समुद्रवसना इयं महीसर्वाऽपि भूमिरित्यर्थः। दत्ता, पित्रा मनुनेति शेषः ॥ ६७ ॥
+
+वैवस्वतःविवस्वत्सम्बन्धी। तस्येक्ष्वाकुवंशकूटस्थत्वं च दर्शयतिस त्वित्यादिना। मनुना मानवेन्द्रेण या पुरी निर्मिता स्वयम्ऽ (बाल। ५६) इति तस्यायोध्यानिर्मातृत्वोक्तिःगो।
+
+१स्मृतःङ, स्वयम्च।
+
+२एतदर्धस्थानेस तु प्रजापतिः पूर्वम् इक्ष्वाकूणां महात्मनाम्। जजनाङ्गिरसं ब्रह्मा प्रचेतसमथाङ्गिराः। मनुः प्रचेतसः पुत्रः इक्ष्वाकुस्तु मनोः सुतःइत्यर्धत्रयम्ङ।
+
+३तस्येयंङ।
+
+॥ २।११०।६,७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -389,6 +630,14 @@ Know that Ikṣvāku, unto whom this prosperous earth was first given by Manu (_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From him the glorious Kukshi sprang, 
+Whose fame through all the regions rang,
+
+Rival of Kukshi's ancient fame. His heir the great Vikukshi came.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -432,6 +681,21 @@ the valiant Vikukshi."
 
 Ikṣvāku’s illustrious son was renowned by the name of Kukṣi (_ikṣvākos tu sutaḥ śrīmān kukṣir eveti viśrutaḥ_); and from Kukṣi was born the heroic son Vikukṣi (_kukṣer athātmajo vīro vikukṣir udapadyata_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इक्ष्वाकोरिति । इक्ष्वाकोः सुतः कुक्षिः इत्येव नाम्ना विश्रुतो विख्यातः,  
+कुक्षेः आत्मजः विकुक्षिः उदपद्यत
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+विश्रुतःप्रसिद्धः ॥ ८ ॥
+
+१नः श्रुतम्ङ।
+
+२वीरच।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -441,6 +705,12 @@ Ikṣvāku’s illustrious son was renowned by the name of Kukṣi (_ikṣvākos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His son was V'ana, lord of might, 
+His Anaranya, strong in fight.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -487,6 +757,12 @@ Anaranya the mighty armed and the most illustrious son."
 
 Vikukṣi’s son was the mighty and valorous Bāṇa of great splendor (_vikukṣes tu mahā-tejā bāṇaḥ putraḥ pratāpavān_), and Bāṇa’s son was the great-armed Anaraṇya of great renown (_bāṇasya tu mahā-bāhur anaraṇyo mahā-yaśāḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विकुक्षेरिति । विकुक्षेस्तु बाणः उदपद्यत, बाणस्य च अनरण्यः उदपद्यतेति  
+शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -496,6 +772,15 @@ Vikukṣi’s son was the mighty and valorous Bāṇa of great splendor (_vikuk�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+No famine marred his blissful reign, 
+No drought destroyed the kindly grain;
+
+Amid the sons of virtue chief, 
+His happy realm ne'er held a thief,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -539,6 +824,29 @@ neither dearth of rain nor a drought. No one was a thief."
 
 While that foremost of good men, the great king Anaraṇya, reigned (_asmin satāṃ vare anaraṇye mahā-rāje_), there was neither drought nor famine, nor was there any thief at all (_nānāvṛṣṭir babhūva na durbhikṣaṃ taskaro nāpi kaścana_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । सतां वरे महतां स्वीकारकर्तरि अस्मिन् अनरण्ये महाराजे सति  
+अनावृष्टिः दुर्भिक्षश्च न बभूव कश्चन तस्करश्च न बभूव
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+२नानावृष्टिः बभूवास्मिन् न दुर्भिक्षं सतां वरे।
+
+अनरण्ये महाराजे तस्करो ३वाऽपि कश्चन ॥ १० ॥
+
+सतां वरेश्रेष्ठे अनरण्ये महाराजे राज्यं कुर्वाणे सति अनावृष्टिः, दुर्भिक्षं, तन्मूलः कश्चन तस्करोऽपि न बभूव ॥ १० ॥
+
+१महातपाःच।
+
+२न चावृष्टिःङ।
+
+३नापिङ।
+
+॥ २।११०।९,१० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -548,6 +856,15 @@ While that foremost of good men, the great king Anaraṇya, reigned (_asmin sat�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His son was Prithn, glorious name, 
+From him the wise Tri'sanku came:
+
+Embodied to the skies he went 
+For love of truth preeminent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -595,6 +912,12 @@ true eloquence."
 
 From Anaraṇya was born the great-armed King Pṛthu (_anaraṇyān mahā-bāhuḥ pṛthū rājā babhūva ha_); from that Pṛthu arose the great king Triśaṅku (_tasmāt pṛthor mahā-rājas triśaṅkur udapadyata_), and through truthful speech that hero went to heaven in his very body (_sa satya-vacanād vīraḥ sa-śarīro divaṅ gataḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अनरण्यादिति । हे महाराज अनरण्यात् पृथू राजा बभूव । तस्मात्पृथोः  
+त्रिशङ्कुः उदपद्यत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -604,6 +927,12 @@ From Anaraṇya was born the great-armed King Pṛthu (_anaraṇyān mahā-bāhu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He left a son renowned afar, 
+Known by the name of Dhundhum'ar,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -647,6 +976,35 @@ born the hero, Yuvanasva."
 
 Triśaṅku’s son of great renown was Dhundhumāra (_triśaṅkor abhavat sūnur dhundhumāro mahā-yaśāḥ_): he was born as Yuvanāśva of great splendor, who became known as Dhundhumāra (_dhundhumāro mahā-tejā yuvanāśvo vyajāyata_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स त्रिशङ्कुः सत्यवचनात् विश्वामित्रसत्यप्रतिज्ञानात् दिवं गतः ।  
+त्रिशङ्को धुन्धुमारः सूनुः प्राभवत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+स सत्यवचना ३द्वीरः सशरीरो दिवं गतः।
+
+त्रिशङ्कोरभवत् सूनुः धुन्धुमारो महायशाः ॥ १२ ॥
+
+३धुन्धुमारान्महातेजाः युवनाश्वो व्यजायत।
+
+युवनाश्वसुतः श्रीमान् मान्धाता समपद्यत ॥ १३ ॥
+
+सःत्रिशङ्कुः सत्यवचनात् स्वीयात्, भगवतो विश्वामित्रस्य सत्यप्रतिज्ञानाच्चेत्यर्थः। त्रिशङ्कोः धुन्धुमारः, धुन्धुमारात् युनाश्वःइत्यादिकमिहोच्यमानपरम्परावैलक्षण्यम्। अन्यत्र श्रूयमाणं कल्पान्तरविषयम् इति द्रष्यव्यम् ॥ १२१३ ॥
+
+१तेजाःङ।, राजच।
+
+२राजःङ।
+
+३द्धीरःङ।
+
+युवनाश्व एव महातेजःप्रभावेन महाबलधुन्धुतामकासुरमारणात् धुन्धुमारसञ्ज्ञामलभतेत्यर्थःगो। (धुन्धुमारो महातेजाःइति पाठः) त्रिशङ्कुसुतो युवनाश्वः इत्यन्यत्र श्रूयमाणं कल्पान्तरविषयम्। यद्वा त्रिशङ्कोः सूनुरित्यत्र तत्पौत्र इत्यर्थः इति केचित्।
+
+४धुन्धुमारो महाङ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -664,6 +1022,15 @@ From Yuvanāśva sprang Māndhātā, Susandhi, and Susandhi’s two sons Dhruvas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His son succeeding bore the name 
+Of Yuvan'as'va dear to fame.
+
+He passed away. Him followed then 
+His son M'andh'at'a, king of men.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -689,6 +1056,12 @@ _________________
 
 Yuvanāśva’s illustrious son was Māndhātā (_yuvanāśva-sutaḥ śrīmān māndhātā samapadyata_), and from Māndhātā arose Susandhi of great splendor (_māndhātus tu mahā-tejāḥ susandhir udapadyata_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+धुन्धुमारादिति । धुन्धुमारात् युवनाश्वो व्यजायत, युवनाश्वसुतः मान्धाता  
+समपद्यत
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -698,6 +1071,18 @@ Yuvanāśva’s illustrious son was Māndhātā (_yuvanāśva-sutaḥ śrīmān 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His son was blest in high emprise, 
+Susandhi, fortunate and wise.
+
+Two noble sons had he, to wit 
+Dhruvasandhi and Prasenajit,
+
+Bharat was Dhruvasandhi's son: 
+His glorious arm the conquest won,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -739,6 +1124,12 @@ born the illustrious Bharata, the annihilator of enemies."
 
 Susandhi had two sons, Dhruvasandhi and Prasenajit (_susandher api putrau dvau dhruvasandhiḥ prasenajit_); and Dhruvasandhi’s renowned son was Bharata, the destroyer of foes (_yaśasvī dhruvasandhes tu bharato ripu-sūdanaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मान्धातुरिति । मान्धातुः सुसन्धिः उदपद्यत, सुसन्धेः ध्रुवसंन्धिः  
+प्रसेनजित् द्वौ पुत्रौ उदपद्येताम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -748,6 +1139,17 @@ Susandhi had two sons, Dhruvasandhi and Prasenajit (_susandher api putrau dvau d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Against his son King Asit, rose 
+In fierce array his royal foes,
+
+Haihayas, T'alajanghas styled, 
+And S'as'ivindhus fierce and wild. [^gr2_2_110_p2_n1]
+
+[^gr2_2_110_p2_n1]: In Gorresio's recension identified with Vishnu. See Muir's Sanskrit Texts, Vol.IV pp 29, 30.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -769,6 +1171,25 @@ Susandhi had two sons, Dhruvasandhi and Prasenajit (_susandher api putrau dvau d
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 From the great-armed Bharata was born a son named Asita (_bharatāt tu mahā-bāhor asito nāma jāyata_), against whom these hostile kings arose as enemies—the Haihayas, the Tālajaṅghas, and the fierce Śaśibindus (_yasyaite pratirājāna udapadyanta śatravaḥ haihayās tālajaṅghāś ca śūrāś ca śaśibindavaḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यशस्वीति । ध्रुवसन्धेस्तु भरतो ऽजायत, भरतात्तु असितो नाम जायत अजयत  
+अडभावस्तु आगमशास्त्रस्यानित्यत्वात्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यशस्वी २ध्रुवसन्धेस्तु भरतो ३रिपुसूदनः।
+
+ध्रुवसन्धिः ज्येष्ठः। अतस्तत्पुत्रावलम्बनेन अयोध्याराजपरम्परोच्यते----ध्रुवसन्धेस्तु भरत इति ॥ १४ ॥
+
+१सुतः श्रीमान्ङ।
+
+२दृढङ।
+
+३रघुनन्दनङ।
 </details>
 </details>
 
@@ -820,6 +1241,53 @@ adversaries, Haihayas, Talajanghas and the valiant Shashibindavas became the ene
 
 Having arrayed his forces and fought against all of them in battle, the king was driven into exile (_tāṃs tu sarvān prativyūhya yuddhe rājā pravāsitaḥ_), and on a delightful mountain-king he became an ascetic devoted to contemplation (_sa ca śaila-vare ramye babhūvābhirato muniḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भरतादिति । जायतेत्यत्राडभावः अनित्यत्वात् । प्रतिराजानः सामन्ताः शत्रवः  
+। उदपद्यन्त आसन्नित्यर्थः । हैहयाद्यास्तत्तद्दशोधिपतयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उदपद्यन्त अभवन्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यस्येति । यस्य असितस्य हैहयाद्याः चत्वारो राजानः प्रतिशत्रवः उदपद्यन्त,  
+सो ऽसितः तान् हैहयादीन् युद्धे प्रतिव्यूह्य स्वसैन्येनावृत्य विद्यमानो  
+ऽपि राजा पित्रा प्रवासितः शत्रुबाहुल्यात् पराजयशङ्कया विवासितः अत एव  
+रम्ये शैलवरे अभिरतः सन् मुनिः परमात्ममननशीलो बभूव । श्लोकद्वयमेकान्वयि  
+॥ २।११०।१६,१७ ॥
+
+द्वे इति । अस्य असितस्य द्वे भार्ये गर्भिण्यौ बभूवतुः । तत्र तयोर्मध्ये  
+एका भार्या उत्तमं पुत्रं काङ्क्षिणी सती देववर्चसं भार्गवं च्यवनं ववन्दे  
+वन्दनपूर्वकपुत्ररक्षां सम्प्रार्थ्य स्वगृहे तस्थावित्यर्थः । एका परा  
+गर्भविनाशाय सपत्न्यै गरं विषं ददौ इति श्रुतिः श्रवणम् ।  
+श्लोकद्वयमेकान्वयि ॥ २।११०।१८,१९ ॥
+
+भार्गव इति । च्यवनो नाम भार्गवः हिमवन्तमुपाश्रितः प्राप्तः  
+सञ्जातसपत्नीकर्तृकगरदाना असितभार्या कालिन्दी तमृषिं च्यवनमभ्युपागम्य  
+अभ्यवादयत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यस्यैते प्रतिराजानः उदपद्यन्त शत्रवः।
+
+हैहयास्तालजङ्घाश्च शूराश्च २शशबिन्दवः ॥ १६ ॥
+
+यस्यअसितस्येत्यर्थः। यस्योदपद्यन्त, सोऽभवदित्यन्वयः ॥
+
+१महाबाहुःङ।
+
+प्रतिराजानःसामन्ताःगो।
+
+२शशिङ।
+
+॥ २।११०।१५,१६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -829,6 +1297,12 @@ Having arrayed his forces and fought against all of them in battle, the king was
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Long time he strove, but forced to yield 
+Fled from his kingdom and the field.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -877,6 +1351,25 @@ mountain."
 
 His two wives were with child, so runs the tradition (_dve cāsya bhārye garbhiṇyau babhūvatur iti śrutiḥ_); and one of them, to destroy the fetus, gave poison to her co-wife (_ekā garbha-vināśāya sapatnyai sa-garaṃ dadau_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तानिति । प्रतिव्यूह्य युद्धं कृत्वा राजा असितः शैलवरे हिमवति रम्ये  
+निर्भयतया स्थातुं योग्ये मुनिः सन्नभिरतो बभूव अन्यथा तस्मादपि  
+शैलात्प्रवासयेयुरिति भावः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तांस्त्विति । प्रतिव्यूह्य चक्रादिव्यूहं कृत्वा । शैलवरे हिमवति मुनिर्बभूव वानप्रस्थो बभूवेत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तांस्त्विति। हैहयादिचतुर्विधशत्रून् युद्धे प्रतिव्यूह्यप्रतिस्पर्धितया कृतस्वबहुव्यूहतयाऽवस्थितोऽपि असौ शत्रुप्राबल्यात् अशक्यार्थधिया प्रवासितःसञ्जातप्रवासो बभूव। पुरं च त्यक्त्वा हिमवद्गिरिं शत्रुजयादिरेतवे तपसे जगामेत्यर्थः। शैलवरःहिमवान् ॥
+
+मुनिस्सन्नभिरतो बभूव। अन्यथा तस्मादपि शैलात् प्रवासयेयुरिति भावःगो।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -896,6 +1389,18 @@ Blessed by Sage Cyavana, Queen Kālindī gives birth to Sagara—so named becaus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The wives he left had both conceived-- 
+So is the ancient tale believed:--
+
+One, of her rival's hopes afraid, 
+Fell poison in the viands laid.
+
+It chanced that Chyavan, Bhrigu's child, 
+Had wandered to the pathless wild
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -970,6 +1475,29 @@ spoke the following words to her, who wanted to obtain a boon for the birth of a
 
 **19:** That Brāhmaṇa spoke unto her as she sought a boon at the birth of her son (_sa tām abhyavadad vipro varepsuṃ putra-janmani_): “A high-souled son, renowned throughout the world, shall be born to you, O queen (_putras te bhavitā devi mahātmā loka-viśrutaḥ_)—righteous, of noble character, the founder of a line, and a destroyer of foes (_dhārmikaś ca suśīlaś ca vaṃśa-kartārisūdanaḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इति श्रुतिः प्रसिद्धिः । तत्र चेत्यादि बालकाण्डे व्याख्यातप्रायम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्वे इति । श्रूयत इति श्रुतिः, जनवाद इत्यर्थः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ववन्दे पद्मपत्राक्षी काङ्क्षिणी पुत्रमुत्तमम्।
+
+तत्र चेत्यादिश्लोकाः बालकाण्डजेन गतार्थाः ॥ १८ ॥
+
+इति श्रुतिरिति। इति प्रसिद्धिरित्यर्थः ॥
+
+१श्रुतम्ङ।
+
+२अयं श्लोकः ङ। पुस्तके कुण्डलितः।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1022,6 +1550,57 @@ a perpetuator of the race and an annihilator of enemies will be born to you."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having circumambulated that sage and taken his leave with a joyful heart (_kṛtvā pradakṣiṇaṃ hṛṣṭā muniṃ tam anumānya ca_), that queen then returned home and gave birth to a son with eyes like lotus petals and a radiance like the pericarp of a lotus (_padma-patra-samānākṣaṃ padma-garbha-sama-prabham tataḥ sā gṛham āgamya devī putraṃ vyajāyata_).
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+भार्गवश्च्यवनो २नाम हिमवन्तमुपाश्रितः।
+
+तमृषिं ३साऽभ्युपागम्य कालिन्दी त्वभ्यवादयत् ॥ २० ॥
+
+स तामभ्यवदत् ४प्रीतः वरेप्सुं पुत्रजन्मनि।
+
+पुत्रस्ते भविता, देवि महात्मा लोकविश्रुतः ॥ २१ ॥
+
+धार्मिकश्च ५सुशीलश्च वंशकर्ताऽरिसूदनः।
+
+६श्रुत्वा प्रदक्षिणं ७कृत्वा मुनिं ८तमनुमान्य च ॥ २२ ॥
+
+पद्मपत्र ९समानाक्षं पद्मगर्भसमप्रभम्।
+
+ततः सा गृहमागम्य १०पत्नी पुत्रमजायत ॥ २३ ॥
+
+सपत्न्या तु गरस्तस्यै दत्तो गर्भजिघांसया।
+
+गरेण सह तेनैव ११जातः स सगरोऽभवत् ॥ २४ ॥
+
+स राजा सगरो नाम यः समुद्रमखानयत्।
+
+इष्ट्वा पर्वणि वेगेन त्रासयान इमाः प्रजाः ॥ २५ ॥
+
+अखानयदिति। स्वपुत्रैरिति शेषः। पर्वणि इष्ट्वादीक्षितो भूत्वा। वेगेनखननवेगेन। त्रासयानःउद्वेजयन् ॥ २५ ॥
+
+१पुत्रङ।
+
+२रामङ।
+
+३समुपागम्यङ।
+
+४विप्रःङ।
+
+५सुभीमश्चच।
+
+६कृत्वाङ।
+
+७स्तुत्वा, हृष्टाङ।
+
+८तमभिवाद्यङ।
+
+९समानाक्षी, विशालाक्षीङ।
+
+१० देवीङ।
+
+११तस्मात्च।
 </details>
 </details>
 
@@ -1086,6 +1665,21 @@ of the poeple! Learn from me of the creation of the world!"
 
 Now poison had been given to her by her co-wife out of a desire to destroy her fetus (_sapatnyā tu garas tasyai datto garbha-jighāṃsayā_); born together with that very poison, he became Sagara (_gareṇa saha tenaiva jātaḥ sa sagaro ’bhavat_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स इति । सः अभिवादनप्रसन्नो विप्रः । पुत्रजन्मनि विषये वरेप्सुं  
+तामभ्यवदत् उवाच । महात्मा महामतिः । लोकविश्रुतः सर्वलोकप्रसिद्धः ।  
+पुत्रा भवितेत्यभ्यवददित्यन्वयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । सः कालिन्द्या अभिवादितः अत एव प्रीतः च्यवनः पुत्रजन्मनि  
+पुत्रजन्मार्थं वरेप्सुं कालिन्दीं हे देवि लोकविश्रुतः  
+धार्मिकत्वादिगुणविशिष्टः महात्मा ते पुत्रो भविता इति अभ्यवदत् ।  
+सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1096,6 +1690,39 @@ Now poison had been given to her by her co-wife out of a desire to destroy her f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Where proud Hima'laya's lovely height 
+Detained him with a strange delight.
+
+Then came the other widowed queen 
+With lotus eyes and beauteous mien,
+
+Longing a noble son to bear, 
+And wooed the saint with earnest prayer.
+
+When thus Kal'indi', fairest dame 
+With reverent supplication came,
+
+To her the holy sage replied: 
+'O royal lady, from thy side
+
+A glorious son shall spring ere long, 
+Righteous and true and brave and strong;
+
+He, scourge of foes and lofty-souled, 
+His ancient race shall still uphold.'
+
+Then round the sage the lady went, 
+And bade farewell, most reverent.
+
+Back to her home she turned once more, 
+And there her promised son she bore.
+
+Because her rival mixed the bane 
+To render her conception vain,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1159,6 +1786,25 @@ with that poison itself, he became Sagara (a man with poison)."
 
 **23:** Asamañja was the son of Sagara, so we have heard (_asamañjas tu putro ’bhūt sagarasyeti naḥ śrutam_); because he committed wicked deeds, he was banished by his father while still alive (_jīvann eva sa pitrā tu nirastaḥ pāpa-karma-kṛt_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उपाश्रित,अभूदिति शेषः ॥ २।११०।१८,१९ ॥
+
+सा देवी तमृषिमनुमान्य सम्पूज्य ततो गृहमागम्य पद्मपत्रसमानाक्षं पुत्रं व्यजायत व्यजनयत् ॥ २।११०।२०,२१ ॥
+
+इष्ट्वा दीक्षां कृत्वा पर्वणि वेगेन अम्बुवेगेन । इमाः प्रजाः त्रासयन्तं समुद्रमखानयत, पुत्रैरिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+श्रुत्वेति । श्रुत्वा च्यवनोक्तमाकर्ण्य पद्मपत्रसमानाक्षं तं  
+मुनिमनुमान्य सम्पूज्य प्रदक्षिणं कृत्वा च ततः मुनिसमीपाद्गृहमागम्य पत्नी  
+असितस्य स्त्री पुत्रमजायत अजनयत् ॥ २।११०।२२,२३ ॥
+
+सपत्न्येति । य गरः गर्भजिघांसया सपत्न्या दत्तः तेन गरेण सहैव जात इति  
+शेषः, तस्माद्धेतोः सः गरसहितजन्मा सगरः सगरनामा अभवत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1168,6 +1814,12 @@ with that poison itself, he became Sagara (a man with poison)."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And her unripened fruit destroy, 
+Sagar she called her rescued boy.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1230,6 +1882,21 @@ Vasiṣṭha continues the lineage from Bhagīratha through Kakutstha, Raghu, Ka
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+He, when he paid that solemn rite, 
+Filled living creatures with affright:
+
+Obedient to his high decree 
+His countless sons dug out the sea.
+
+Prince Asamanj was Sagar's child: 
+But him with cruel sin defiled
+
+And loaded with the people's hate 
+His father banished from the state.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स राजा सगरो नाम यः समुद्रमखानयत् ।  
@@ -1276,6 +1943,17 @@ Asamanja was banished by his father even during his life time."
 
 From Bhagīratha was born Kakutstha, after whom the Kākutsthas are renowned (_bhagīrathāt kakutsthas tu kākutsthā yena viśrutāḥ_); and Kakutstha’s son was Raghu, after whom the Rāghavas are named (_kakutsthasya ca putro ’bhūd raghur yena tu rāghavāḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । यः पर्वणि इष्ट्वा दीक्षां गृहीत्वा वेगेन खननशब्दतरसा इमाः  
+प्रजास्त्रासयन् सन् यः समुद्रमखानयत् स्वपुत्रैरिति शेषः, तस्य सगरस्य  
+असमञ्जः पुत्रो ऽभूत् इति नः श्रुतं, सः असमञ्जः पापकर्मकृत् इव पित्रा  
+निरस्तः परित्यक्तः । एव इवार्थे । श्लोकद्वयमेकान्वयि ॥ २।११०।२५,२६ ॥
+
+अंशुमानिति । असमञ्जस्य अंशुमान् पुत्रो ऽभूत्, अंशुमतः पुत्रो दिलीपो  
+ऽभूत्, दिलीपस्य भगीरथो ऽभूत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1285,6 +1963,12 @@ From Bhagīratha was born Kakutstha, after whom the Kākutsthas are renowned (_b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+To Asamanj his consort bare 
+Bright Ans'uma'n his valiant heir.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1327,6 +2011,11 @@ Bhagiratha was Dilipa's son.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Raghu’s son of great splendor was Pravṛddha, the devourer of men (_raghos tu putras tejasvī pravṛddhaḥ puruṣādakaḥ_), who was famous on earth as Kalmāṣapāda and Saudāsa (_kalmāṣapādaḥ saudāsa ity evaṃ prathito bhuvi_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+असमञ्ज इति । नः श्रुतम् अस्माभिः श्रुतमित्यर्थः
 </details>
 </details>
 
@@ -1380,6 +2069,23 @@ Kakutsthas was born a son called Raghu, from whence spring Raghavas."
 
 Kalmāṣapāda’s son was renowned as Śaṅkhaṇa (_kalmāṣapāda-putro ’bhūc chaṅkhaṇas tv iti viśrutaḥ_), who, upon encountering his father’s demonic might, perished together with his army (_yas tu tad-vīryam āsādya saha-sainyo vyanīnaśat_).
 </details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+१अंशुमानपि पुत्रोऽभूत् असमञ्जस्य वीर्यवान्।
+
+दिलीपोंऽशुमतः पुत्रः दीलीपस्य भगीरथः ॥ २७ ॥
+
+भगीरथात् ककुत्स्थश्च काकुत्स्था येन तु स्मृताः।
+
+काकुत्स्थस्य तु पुत्रोऽभूत् रघुः, येन तु राघवाः ॥ २८ ॥
+
+येन तु स्मृता इति। येन तु कूटस्थेन सर्वे तद्वंश्याः काकुत्स्थाः स्मृताः, सोऽभूदित्यर्थः। राघवा इति। राघवशब्दवाच्या इत्यर्थः ॥ २८ ॥
+
+पापकर्मकृत्एव इवार्थेपापकर्मकृदिवरा।
+
+१अंशुमानस्यङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1389,6 +2095,24 @@ Kalmāṣapāda’s son was renowned as Śaṅkhaṇa (_kalmāṣapāda-putro �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Ans'uma'n's son, Dili'pa famed, 
+Begot a son Bhagi'rath named.
+
+From him renowned Kakutstha came: 
+Thou bearest still the lineal name,
+
+Kakutstha's son was Raghu: thou 
+Art styled the son of Raghu now,
+
+From him came Purusha'dak bold, 
+Fierce hero of gigantic mould:
+
+Kalma'shapa'da s name he bore, 
+Because his feet were spotted o'er.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1432,6 +2156,17 @@ names Purushadaka, Kalmashapada and Soudasa."
 
 Śaṅkhaṇa’s son was the heroic and illustrious Sudarśana (_śaṅkhaṇasya ca putro ’bhūc chūraḥ śrīmān sudarśanaḥ_); Sudarśana’s son was Agnivarṇa, and Agnivarṇa’s son was Śīghraga (_sudarśanasyāgnivarṇa agnivarṇasya śīghragaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+येन कूटस्थेन ककुत्स्थेन । येन रघुणा राघवपदवाच्याः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+भगीरथादिति । भगीरथात्ककुत्स्थो ऽभूत् येन तद्वंशाः काकुत्स्थाः स्मृताः ।  
+ककुत्स्थस्य पुत्रो रघुरभूत् येन राघवाः स्मृताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1441,6 +2176,15 @@ names Purushadaka, Kalmashapada and Soudasa."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Sankhan his son, to manhood grown, 
+Died sadly with his host o'erthrown,
+
+But ere he perished sprang from him 
+Sudars'an fair in face and limb.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1484,6 +2228,24 @@ valour, perished (in a battle) along with his army."
 
 Śīghraga’s son was Maru, and Maru’s son was Praśuśruka (_śīghragasya maruḥ putro maroḥ putraḥ praśuśrukaḥ_); and Praśuśruka’s son was Ambarīṣa of great splendor (_praśuśrukasya putro ’bhūd ambarīṣo mahā-dyutiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+रघोः पुत्रः प्रवृद्धादिनामचतुष्टयेन प्रसिद्धः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रघोरिति । रघोः पुत्रस्तु प्रवृद्धादिनामचतुष्टयवान् प्रथितः प्रसिद्धो  
+ऽभवत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+रघोस्तु तेजस्वी प्रवृद्धादिनामवत्तया चतुष्पर्यायनामवत्तया प्रथितः पुत्रोऽभूत् ॥ २९ ॥
+
+प्रवृद्धनामकः वसिष्ठशापात् पुरुषादकःराक्षसो भूतः, वसिष्ठशापायोद्धृतजलस्य स्वभार्यानुनयनात् स्वपादे प्रक्षेपेण पादयोः दाहात् कल्माषपादः जातः। अथवा नाम्ना सौदास एव प्रवृद्धःइत्यन्वयः।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1523,6 +2285,44 @@ Completing the genealogy from Ambarīṣa through Nahuṣa, Nābhāga, Aja, and 
 
 Ambarīṣa’s son was Nahuṣa of true valor (_ambarīṣasya putro ’bhūn nahuṣaḥ satya-vikramaḥ_), and Nahuṣa’s son was the supremely righteous Nābhāga (_nahuṣasya ca nābhāgaḥ putraḥ parama-dhārmikaḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कल्माषपादपुत्रः शङ्खणनामा । यः शङ्खणस्तु तत्प्रसिद्धं वीर्यं पराक्रमं युद्धे प्राप्य दैवात्सहसैन्यो व्यनीनशन्नष्टोऽभूत् । स्वार्थे णिरिति कतकः । तीर्थस्तु—यः शङ्खणस्तद्वीर्यं वसिष्ठवीर्यमासाद्य तच्छापाद्राक्षसत्वं प्राप्य कल्माषपादो राक्षसभावेन स्वसै यं स्वपुत्रं शङ्खणं च भक्षितवानिति कथेत्याह ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कल्माषपादेति । तद्वीर्य्यं वसिष्ठशापाद्राक्षसत्वं प्राप्तस्य  
+कल्माषपादस्य पराक्रमम् । आसाद्य व्यनीनशत् विनाशं प्राप्तवानित्यर्थः ।  
+राक्षसत्वात् कल्माषपादेन स्वपुत्र एव विनाशित इत्यर्थः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तद्वीर्यं वसिष्ठशापाद्राक्षसत्वं प्राप्तस्य कल्माषपादस्य पराक्रममासाद्य व्यनीनशत् नाशं प्राप्तवानित्यर्थः । कल्माषपादः राक्षसभावेन स्वसैन्यं स्वपुत्रं शङ्खणमपि भक्षितवानिति कथा
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+कल्माषेति । कल्माषपादपुत्रः शङ्खणो ऽभूत् यः शङ्खणः तद्वीर्यं  
+वसिष्ठशापवीर्यजनितराक्षसत्वमासाद्य प्राप्य सहसैन्यः व्यनीनशत् विनाशं  
+प्राप्नोत्, राक्षसानां विवेकाभावेन स्वसैन्यमप्यभक्षयदित्यर्थः, इति नः  
+श्रुतम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कल्माषपादस्य पुत्रः शङ्खण इति नःअस्माकं श्रुतिः--प्रसिद्धिः अस्तीत्यर्थः, तस्यापि पुरोऽतीतत्वात्।
+
+यस्तु शङ्कणः तद्वीर्यंतत्तादृशपराक्रमं युद्धे प्राप्यापि दैवाद्युद्धे सहसैन्योऽप्यनीनशत्आर्षः स्वार्थणिः, नाशं गतोऽभूदित्यर्थः ॥ ३० ॥
+
+तद्वीर्यंवसिष्ठशापात् राक्षसत्वं प्राप्तस्य कल्माषपादस्य पराक्रमं आसाद्य व्यनीनशत्विनाशं
+
+प्राप्तवान्। राक्षसत्वात् कल्माषपादेन स्वपुत्र एव विनाशित इत्यर्थःगो।
+
+१स तु दैवेन विधिना ससैन्योऽभ्यनशत्पुराङ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1532,6 +2332,19 @@ Ambarīṣa’s son was Nahuṣa of true valor (_ambarīṣasya putro ’bhūn n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+From beautiful Sudarsa'n came 
+Prince Agnivarna, bright as flame.
+
+His son was S'ighragn, for speed 
+Unmatched; and Maru was his seed. [^gr2_2_110_p3_n1] [^gr2_2_110_p3_n2]
+
+[^gr2_2_110_p3_n1]: From sa with, and aara poison.
+
+[^gr2_2_110_p3_n2]: See Book I. Canto XL.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1554,6 +2367,17 @@ Ambarīṣa’s son was Nahuṣa of true valor (_ambarīṣasya putro ’bhūn n
 
 Aja and Suvrata were the two sons of Nābhāga (_ajaś ca suvrataś caiva nābhāgasya sutāv ubhau_), and Aja’s son was the righteous-souled King Daśaratha (_ajasya caiva dharmātmā rājā daśarathaḥ sutaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शङ्खणस्येति । शङ्खणस्य पुत्रः सुदर्शनो ऽभूत्, सुदर्शनस्य अग्निवर्णः  
+अग्निवर्णस्य शीघ्रगः अभूत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शूरःशौर्यगुणयुक्तः ॥ ३१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1563,6 +2387,29 @@ Aja and Suvrata were the two sons of Nābhāga (_ajaś ca suvrataś caiva nābh�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Prasusruka was Maru's child: 
+His son was Ambari'sha styled.
+
+Nahush was Ambari'sha's heir 
+With hand to strike and heart to dare.
+
+His son was good Na'bha'g, from youth 
+Renowned for piety and truth.
+
+From great Na'bha'g sprang children two 
+Aja and Suvrat pure and true.
+
+From Aja Das'aratha came, 
+Whose virtuous life was free from blame
+
+His eldest son art thou: his throne, 
+O famous Kama, is thine own.
+
+Accept the sway so justly thine.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1588,6 +2435,12 @@ _________________
 
 You are his eldest son and heir, renowned by the name of Rāma (_tasya jyeṣṭho ’si dāyādo rāma ity abhiviśrutaḥ_); therefore accept your own kingdom and look after the people, O king (_tad gṛhāṇa svakaṃ rājyam avekṣasva janaṃ nṛpa_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+शीघ्रगस्येति । शीघ्रगस्य मरुः मरोः प्रशुश्रवः, प्रश्रुश्रवस्य पुत्रः  
+अम्बरीषः अभूत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1597,6 +2450,11 @@ You are his eldest son and heir, renowned by the name of Rāma (_tasya jyeṣṭ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And view the world with eyes benign.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1647,6 +2505,55 @@ two sons of Nabhaga and it was Aja who begot the virtuous King Dasartha."
 
 For among all the Ikṣvākus the firstborn becomes king (_ikṣvākūṇāṃ hi sarveṣāṃ rājā bhavati pūrvajaḥ_); while an elder brother lives, a younger son is never consecrated in the kingdom—it is the eldest who is consecrated (_pūrvaje nāvaraḥ putro jyeṣṭho rājye ’bhiṣicyate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्रस्य सत्यप्रतिज्ञानाच्च ।  
+१२ ॥ धुंधुमाराद्युवनाश्व इति । त्रिशङ्कुसुतो युवनाश्व इत्यन्यत्र श्रूयमाणं कल्पान्तरविषयम् । यद्वान्यत्र त्रिशङ्कुसुत इत्यस्य तत्पौत्र इत्यर्थः ।  
+१३ ॥ पुत्रौ द्वाविति । तत्र ध्रुवसंधिर्ज्येष्ठः । तत्पुत्रावलम्बनेनाग्रेऽयोध्याराज्यपरम्परावचनेन ज्येष्ठस्यैवाभिषेक इति सूचितम् ।  
+१५ ॥ यस्यासितस्य । एते प्रतिशत्रव उदपद्यन्त । सोऽभवदित्यन्वयः ।  
+१६ ॥ तान्हैहयादिचतुर्विधशत्रून् । युद्धे स्वसैन्यं प्रतिव्यूह्यावस्थितोऽपि शत्रुबाहुल्यात्तज्जयो शक्य इति बुद्ध्या प्रवासितः संजातप्रवासो बभूव । शत्रुजयोद्देशेन हिमवद्गिरिं तपसे जगामेत्यन्वयः ।  
+२३ ॥ तेनैव । सह जात इति शेषः ।  
+२४ ॥ अखानयत् । स्वपुत्रैरिति शेषः । इष्ट्वा दीक्षितो भूत्वा । वेगेन खननवेगेन । त्रासयान उद्वेजयन् ।  
+३४ ॥ दायादः सुतः । ‘दायादौ सुतबान्धवौ’ । तत्तस्मात्स्व-
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अम्बरीषस्येति । अम्बरीषस्य पुत्रो नहुषो ऽभूत्, नहुषस्य नाभागः पुत्रो  
+ऽभूत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+अम्बरीषस्य पुत्रोऽभूत् नहुषः सत्यविक्रमः।
+
+नहुषस्य च नाभागः पुत्रः परमधार्मिकः ॥ ३३ ॥
+
+अजश्च सुव्रतश्चैव नाभागस्य सुतावुभौ।
+
+अजः नाभागस्य ज्येष्ठः पुत्रः ॥ ३३ ॥
+
+१महामतिःच।
+
+॥ २।११०।३२,३३ ॥ ॥ २।११०।३४,३५ ॥
+
+अजस्य चैव धर्मात्मा राजा दशरथः १सुतः ॥ ३४ ॥
+
+तस्य ज्येष्ठोऽसि दायादः राम इत्यभिविश्रुतः।
+
+तद्गृहाण स्वकं राज्यं अवेक्षस्व २जगत्, नृप ॥ ३५ ॥
+
+दायादःपुत्रः, दायादौ सुतबान्धवौऽ। यस्मात् ज्येष्ठः तत्तस्मात् इत्यर्थः। स्वकंजनम्इक्ष्वाकुमुखस्ववंशानुष्ठानमित्यर्थः ॥ ३५ ॥
+
+१स्मृतःङ।
+
+दायादःसुतःगो। राज्यस्य न्यायप्राप्तत्वसूचनाय एवमुक्तिः।
+
+२जनं नृप, गतं नृपङ।
+
+॥ २।११०।३४,३५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1656,6 +2563,12 @@ For among all the Ikṣvākus the firstborn becomes king (_ikṣvākūṇāṃ h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+For ever in Iksava'ku's race 
+The eldest takes his father's place,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1701,6 +2614,11 @@ there."
 
 Therefore you ought not today to destroy the eternal ancestral law of your own race of the Rāghavas (_sa rāghavāṇāṃ kula-dharmam ātmanaḥ sanātanaṃ nādya vihantum arhasi_); rule like your father over the earth, rich in abundant gems and populous realms, O you of great renown (_prabhūta-ratnām anuśādhi medinīṃ prabhūta-rāṣṭrāṃ pitṛvan mahā-yaśaḥ_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अज इति । अजः सुव्रतश्च उभौ नाभागस्य सुतौ, अजस्य सुतो राजा दशरथः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1710,6 +2628,12 @@ Therefore you ought not today to destroy the eternal ancestral law of your own r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And while he lives no son beside 
+As lord and king is sanctified.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1752,6 +2676,13 @@ born in Ikshvaku race; *puuraje* = (when) the eldest exists; *avaraH* = the youn
 son exists, the younger son will not become a king. The eldest son only is anointed to the
 crown.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तस्य दशरथस्य राम इत्यभिविश्रुतः ज्येष्ठः दायादः सुतः  
+यतस्त्वमसि अतः स्वकं ज्येष्ठस्यैव परम्पराप्राप्तत्वेन स्वकीयं राज्यं  
+गृहाण जगत् तद्व्यवहारमवेक्षस्व च "दायादौ सुतबान्धवौ" इत्यमरः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1761,6 +2692,15 @@ crown.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The rule by Raghu's children kept 
+Thou must not spurn to-day.
+
+This realm of peerless wealth accept, 
+And like thy father sway.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1803,6 +2743,27 @@ over; *mediniim* = the earth; *prabhuuta ratnaam* = abundant with precious metal
 Raghu dynasty and ought not to be violated by you. Rule over the earth, this vast kingdom abudant
 with precious metals, as did your father."
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पूर्वजे विद्यमाने अवरः कनिष्ठः पुत्रः राज्ये नाभिषिच्यते किन्तु ज्येष्ठ एवाभिषिच्यते ॥ २।११०।३३,३४ ॥
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदिपिकाख्यायाम् आयोध्याकाण्डव्याख्यायां दशोत्तरशततमः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+इक्ष्वाकूणामिति । सर्वेषामिष्वाकूणां पूर्वजः ज्येष्ठ एव राजा भवति ।  
+पूर्वजे विद्यमाने सति अवरः गुणैर्न्यूनः अज्येष्ठः कनिष्ठः राजा राज्ञा  
+राजा राजत्वेन वा नाभिषिच्यते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+तमेवार्थं विवृणोतिइक्ष्वाकूणामित्यादि। पूर्वजे स्थिते अवरः पुत्रो नाभिषिच्यते ॥ ३६ ॥
+
+१राजाच।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1842,6 +2803,39 @@ with precious metals, as did your father."
 <details><summary>अनुवाद (समाप्तिः) (कन्नड)</summary>
 
 श्रीवाल्मीकि विरचित आर्षरामायण आदिकाव्यद अयोध्याकाण्डदल्लि ऒन्दु नूर हत्तनॆय सर्ग पूर्णवायितु ॥110॥
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स राघवाणामिति । स त्वं आत्मनः सम्बन्धिना राघवाणां सनातनं परम्परयागतं  
+कुलधर्मं ज्येष्ठाभिषेचनरूपम् अद्य भवन्तमारभ्य न विहन्तुमर्हसि । अन्येन  
+रक्षितुं चाशक्यमित्याह प्रभूतेति । रत्नानि श्रेष्ठवस्तूनि ।  
+प्रभूतराष्ट्रां बहुविधावान्तरजनपदयुक्ताम्
+
+इत्यार्षे० श्रीमदयोध्याकाण्डे दशोत्तरशततमः सर्गः ॥ ११० ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे पीताम्बराख्याने  
+अयोध्याकाण्डव्याख्याने दशोत्तरशततमः सर्गः ॥ ११० ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । राघवाणां सम्बन्धी स त्वमात्मनः कुलधर्मं विहातुं त्यक्तुं नार्हसि  
+अतः प्रभूतरत्नामनेकविधरत्नविशिष्टां प्रभूतराष्ट्रां बहुदेशविशिष्टां  
+मेदिनीं पितृवत् अनुशाधि
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+इत्यार्षे श्रीमद्रामायणे वाल्मीकीये अयोध्याकाण्डे दशोत्तरशततमः सर्गः।
+
+सः त्वं कुलक्रमागतज्येष्ठाभिषेकधर्मं विहन्तुंविघ्नितुम्। प्रभूतराष्ट्रांप्रभूतावान्तरदेशवतीम्। सर्ग(३७)मानः सर्गः ॥ ३७ ॥
+
+इति श्रीमद्रामायणामृतकतकटीकायाम् अयोध्याकाण्डे दशोत्तरशततमः सर्गः।
+
+१विहातुङ।
+
+प्रभूतराष्ट्रांबहुविधावान्तरजनपदयुक्ताम्गो।
 </details>
 </details>
 

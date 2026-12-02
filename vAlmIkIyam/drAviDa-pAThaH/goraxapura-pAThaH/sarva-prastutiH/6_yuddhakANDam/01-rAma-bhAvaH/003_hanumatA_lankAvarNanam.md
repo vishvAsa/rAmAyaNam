@@ -41,6 +41,14 @@ Accepting Sugrīva's reasoned and salutary counsel, Rāma affirms his power to c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+He ceased: and Raghu's son gave heed,
+Attentive to his prudent rede:
+Then turned again, with hope inspired,
+To Hanumán, and thus inquired:
+</details>
+
 <details><summary>मूलम्</summary>
 
 सुग्रीवस्य वचः श्रुत्वा हेतुमत् परमार्थवत् ।  
@@ -83,6 +91,31 @@ with him and spoke then to Hanuma as follows:
 
 Having heard Sugrīva&#x27;s speech (_sugrīvasya vacaḥ śrutvā_), which was grounded in reason and rich in ultimate truth (_hetumat paramārthavat_), Kākutstha accepted it (_pratijagrāha_) and then spoke to Hanūmān:
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सुग्रीवस्येति । परमार्थवत्परमार्थभूतम् । स्वार्थे वतिः । श्रुत्वा प्रतिजग्राहार्ङ्गीचकार । अथ तदङ्गीकारानन्तरम् ।  
+दुर्गाया गन्तुमशक्यायाः कति दुर्गाणि । जल-
+
+मित्यर्थः । यतः सत्वरं क्रियमाणं तत्कर्तुरलंकरणायैव भवति फलसाधनाय समर्थं भवति ।  
+१४ ॥ अतो हे महाप्राज्ञ, त्वं तेजसा सह सत्त्वं गुणमातिष्ठ । विनष्टे सीतावददर्शनं गते । प्रनष्टे दशरथवत्सर्वथादर्शनं गते ।  
+१५ ॥ उपसंहरति—तदिति ।  
+१६ ॥ जयेषु पुष्कलं ते सामर्थ्यमस्तीत्याह—नहीति । तिष्ठेत्स्थातुं शक्नुयात् ।  
+१७ ॥ सहायसंपत्त्यापि जयं निश्चिन्वित्याह—वानरेष्विति । वानरेषु महाबलेष्वस्मादृशेषु समासक्तं कर्तव्यत्वेन संबद्धं कार्यं न विपत्स्यते न नङ्क्ष्यति ।  
+१८ ॥ तदिति । शोकमालम्ब्यालम् । शोकमालम्बस्वेत्यर्थः । क्रोधमालम्बेति । यथाप्राप्तम् । शत्रुविषयकमित्यर्थः । आन्वयव्यतिरेकाभ्यां शत्रुविषये कोप आवश्यक इत्याह—निश्चेष्टा इति । मन्दाः शत्रुविषये क्रोधहीनाः क्षत्रिया निश्चेष्टा भवन्ति । शत्रुकृतबन्धनादिनेति शेषः । चण्डस्य उचितकोपस्य सर्वे बिभ्यति ।  
+१९ ॥ अस्माभिः सह नदीपतेर्लङ्घनार्थं लङ्घने हेतुमस्माभिरुपेतः सन्सूक्ष्मबुद्धिस्त्वं विचारय ।  
+२० ॥ सर्वं तीर्णं जितमिति चावधार्यतामवधारय । तत्र सागरे लङ्घिते सति तैर्मदीयैः सैन्यैर्जितमिति निश्चिनु । पाठान्तरं समुद्रे लङ्घिते तैर्वानरैस्तस्य रावणस्य सैन्यं जितमिति निश्चिन्वित्यर्थः ।  
+२१ ॥ तेषु जेतृत्वशक्तिमाह—इमे हीति ।  
+२२ ॥ कथंचित्केनाप्युपायेन । वरुणालयं लङ्घितमेव पश्यामि ।  
+२३ ॥ निमित्तमेवाह—मन इति ।  
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्डे द्वितीयः सर्गः ।  
+परिमाणं संख्यापरिच्छेदम्, द्वारदुर्गक्रियां द्वाराणां दुष्प्रवेशत्वसंपादनम्, गुप्तिकर्म प्राकारादिषु यन्त्रादिस्थापनरूपम् । ऽगुप्तिक्रमम्ऽ इति पाठे प्राकारादिभी रक्षाक्रममित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं मानुषभावनानुसारेण समुद्रस्य दुस्तरत्वेन शोकापन्नोपि सुहृदुपदेशेन प्रतिष्ठापितधैर्यो रामः नीतिशास्त्रानुसारेण संहार्यशत्रुदुर्गस्वरूपशोधनाय पृच्छति — सुग्रीवस्येत्यादिना ॥ सारग्राहित्वमाह – – परमार्थविदिति । हेतुमत् युक्तियुक्तं । वचः श्रुत्वा प्रतिजग्राह ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -92,6 +125,12 @@ Having heard Sugrīva&#x27;s speech (_sugrīvasya vacaḥ śrutvā_), which was 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Light were the task for thee, I ween, 
+To bridge the sea that gleams between
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -134,6 +173,11 @@ by forming a bridge or by drying up the ocean."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “By ascetic power (_tapasā_), by binding a causeway (_setu-bandhena_), or by drying up the sea (_sāgarocchoṣaṇena ca_), I am in every way capable (_sarvathāpi samartho &#x27;smi_) of crossing this ocean (_sāgarasyāsya laṅghane_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तपसा तपःप्रभावेन । तरसेति पाठे तरसा वेगेन । लङ्घने तरणे ॥ २ ॥
 </details>
 </details>
 
@@ -297,6 +341,11 @@ _____________
 
 In 6.3.33, Rāma Varmā notes the dual implication: either dispatch those champions now, or if Rāma prefers to lead the whole army, command the muster of all forces (बलानां सर्वसंग्रहम्) and set forth at an auspicious astrological hour (युक्तेन यात्रायोग्येन मुहूर्तेन).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमुपाय- चिन्तनेन समुद्रस्य दुस्तरत्वमविगणय्य दुर्गस्वरूपं पृच्छति-कतीति । दुर्गायाः दुष्प्रापायाः । लङ्कायाः कति दुर्गाणि कति दुर्गप्राकारः । सन्तीत्यर्थः । जलगिरिस्थलात्मकानि दुर्गाणि । तत् दुर्गविशेषवत्त्वं । मे ब्रूहि । पूर्वमेवोक्तमित्यत्राह ज्ञातुमिति । तत्पूर्वं श्रुतं सर्वं । दर्शनादिव प्रत्यक्षत इव । विशदं ज्ञातुमिच्छामि । बलस्य सेनायाः । परिमाणं इयत्तां । द्वारदुर्गक्रियां द्वारेषु दुर्गक्रियां कीलखननजलौघप्लवनकरणादिभिः दुर्गमत्वकरणं । गुप्तिकर्म प्राकारपरिघादिनिर्माणं । सदनानि गृहाणि । ज्ञातुमिच्छामीति पूर्वेणान्वयः ॥ ३-४॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -308,6 +357,26 @@ In 6.3.33, Rāma Varmā notes the dual implication: either dispatch those champi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The mainland and the island shore. Or dry the deep and guide as o'er.
+
+Fain would I learn from thee whose feet 
+Have trod the stones of every street,
+
+Of fenced Lanká's towers and forts, 
+And walls and moats and guarded ports,
+
+And castles where the giants dwell, 
+And battlemented citadel.
+
+O Váyu's son, describe it all, 
+With palace, fort, and gate, and wall.'
+
+He ceased: and, skilled in arts that guide
+The eloquent, the chief replied:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -368,6 +437,16 @@ ways."
 
 **5:** “All that you have observed in Laṅkā at your ease and accurately (_yathā-sukhaṃ yathāvac ca_), recount to me in its true nature (_sarvam ācakṣva tattvena_); for you are thoroughly skilled in every respect (_sarvathā kuśalo hy asi_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यथासुखं यथावदृष्टवानसि तत्सर्वं तत्त्वेनाचक्ष्व । सर्वथा कुशलो ह्यसि । यथावद्दृष्टप्रतिपादने इति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथासुखं निश्शङ्कं । यथावत् तत्त्वेन । लङ्कायां पूर्वोक्तं सर्वं दृष्टवानसि । तत्त्वेन दृष्टप्रकारेणैव । आचक्ष्व व्यक्तं वद । सर्वथा द्रष्टुं वक्तुं च ॥ ५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -423,6 +502,16 @@ of expression, forthwith spoke once more to Rama as follows:
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing Rāma&#x27;s words, Hanūmān, son of the Wind-god (_mārutātmajaḥ_) and foremost of eloquent speakers (_vākyavidāṃ śreṣṭhaḥ_), thereupon spoke again to Rāma:
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्रुत्वाथाब्रवीदित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथाब्रवीत् । कार्त्स्न्येनाब्रवीत् । मङ्गलानन्तरारम्भप्रश्नकार्त्स्न्येष्वथोअथ इत्यमरः ॥ ६ ॥
 </details>
 </details>
 
@@ -531,6 +620,20 @@ as follows.
 
 **9:** “And the deployment of the multitude of forces (_vibhāgaṃ ca balaughasya_) and the enumeration of the mounts and vehicles (_nirdeśaṃ vāhanasya ca_).” Having spoken thus, the foremost of monkeys (_kapi-śreṣṭhaḥ_) narrated it according to the facts (_tattvataḥ_):
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+दुर्गकर्मविधानतो दुर्गंत्वसंपादककर्मविधानेन यथा गुप्ता, बलैर्यथा रक्षिता च तथाख्यास्ये ।
+
+रावणस्य तेजसा संपादितां परां समृद्धिमाख्यास्ये इत्येवं क्रमेणान्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दुर्गकर्मविधानतः दुर्गकर्म प्राकारपरिखाखननादि । तद्विधानतः तन्निर्माणेन गुप्तेति संबन्धः । राक्षसाः स्निग्धाः स्वामिनि भक्ताः तेजसासंपादितामितिशेषः । विभागं तत्र तत्र विभव्य स्थापनं । बलौघस्य चतुरङ्गबलसमूहस्य । निर्दिश्यते इयत्तया परिच्छिद्यतेऽनेनेति निर्देशः संख्या तम् ॥ ७-८॥
+
+एवमित्यर्धम् ॥ एवमुक्त्वा उक्तरीत्या वक्ष्यमाणं संग्रहेण प्रतिज्ञाय ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -540,6 +643,15 @@ as follows.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Vast is the city, gay and strong, 
+Where elephants unnumbered throng,
+
+And countless hosts of Rákshas breed 
+Stand ready by the car and steed,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -586,6 +698,11 @@ chariots and inhabited by gangs of ogres."
 
 “Laṅkā is exultant and joyous (_hṛṣṭa-pramuditā laṅkā_), thronged with rutting elephants (_matta-dvipa-samākulā_), vast (_mahatī_), filled with war-chariots (_ratha-sampūrṇā_), and inhabited by hosts of Rākṣasas (_rakṣo-gaṇa-niṣevitā_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हृष्टप्रमुदिता अत्यन्तहृष्टजना ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -595,6 +712,12 @@ chariots and inhabited by gangs of ogres."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Four massive gates, securely barred, 
+All entrance to the city guard,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -638,6 +761,16 @@ beams for locking those gates."
 
 “It possesses four wide and colossal gates (_catvāri vipulāny asyā dvārāṇi sumahānti ca_), having tightly fastened panels (_dṛḍha-baddha-kapāṭāni_) and massive locking bars (_mahā-parighavanti ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिघवन्त्यर्गलवन्ति । ऽपरिघो योगभेदे स्यान्मुद्गरेऽर्गलघातयोःऽ इति विश्वः । ईदृशानि द्वाराणि सन्तीत्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दृढेति आयसकीलादिमिर्दृढ घटितंकवाटानि । महापरिघवन्ति महार्गलवन्ति । अर्गले काचके वंशे योगे प्रकारगोपुरे । अस्त्रे घटे मुद्गरे च परिघः परिपठ्यते इतिनिघण्टुः । सुमहान्ति उन्नतानि ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -647,6 +780,12 @@ beams for locking those gates."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+With murderous engines fixt to throw 
+Bolt, arrow, rock to check the foe,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -694,6 +833,16 @@ gates."
 
 “At those gates stand mighty and massive engines for hurling arrows and boulders (_tatreṣūpala-yantrāṇi balavanti mahānti ca_); by those engines any approaching hostile army (_āgataṃ pratisainyam_) is repelled right there (_tatra pratinivāryate_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्र तेषु द्वारेषु । इषवश्वोपलाश्च त्प्रक्षेपकयन्त्राणि । तैर्द्वारैरागतं परसैन्यं तत्र तेषु द्वारेषु प्रतिनिवार्यते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत्र तेषु द्वारेषु । इषूपलयन्त्राणि शरशिलाक्षेपकयन्त्राणि । बलवन्ति दृढानि महान्ति विपुलानि सन्तीति शेषः । तैः यन्त्रैः । तत्र द्वारेषु । प्रतिहन्यते प्रतिबध्यते ॥ १२ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -711,6 +860,12 @@ Hanūmān describes the iron-spiked śataghnī weapons, the gem-inlaid golden ra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And many a mace with iron head 
+That strikes at once a hundred dead.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -762,6 +917,16 @@ so called because they are supposed to kill hundreds at a time.
 
 “At the gates, hundreds of dreadful, sharp-spiked _śataghnī_ engines (_bhīmāḥ... śitāḥ śataghnyaḥ_) forged of black iron (_kālāyasamayāḥ_) have been arrayed in readiness (_saṃskṛtāḥ... racitāḥ_) by bands of heroic Rākṣasas (_vīraiḥ rakṣasāṃ gaṇaiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उक्तयन्त्रैः संस्कृताः सज्जाः, कालायसमया अयःसारमयाः । शतमेकप्रयोगेण घ्नन्तीति शतघ्न्यश्चतुर्हस्तप्रमाणलोहकण्टकयुता मुद्गरविशेषाः । शतघ्न्यः । ऽशतघ्नी च चतुर्हस्ता लोहकण्टकिनी गदाऽ इति वैजयन्ती ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संस्कृताः सज्जीकृताः । शिताः तीक्ष्णाः । कालायसमयाः अयस्सारमयाः । ङीबभाव आर्षः । अनोश्मायस्सरसां जातिसंज्ञयोः इति समासान्तः । शतं ध्नन्तीति शतघ्न्यः मुद्गरविशेषाः । अमनुष्यकर्तृके च इति ठक् । शतशः बहुशः । रचिताः स्थापिताः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -771,6 +936,15 @@ so called because they are supposed to kill hundreds at a time.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Her golden ramparts wide and high 
+With massy strength the foe defy,
+
+Where inner walls their rich inlay 
+Of coral, turkis, pearl display.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -814,6 +988,11 @@ inlaid at intervals with gems, corals, cat's eyes and pearls, encircle that Lank
 
 “And her massive golden rampart (_sauvarṇas tu mahāṃs tasyāḥ prākāraḥ_) is impossible to storm (_duṣpradharṣaṇaḥ_), having its interior inlaid with rubies, coral, cat&#x27;s-eye gems, and pearls (_maṇi-vidruma-vaidūrya-muktā-viracitāntaraḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्याः प्राकारो दुष्प्रधर्षणः दुरारोह इत्यर्थः । मणयः पद्मरागाः ॥ १४ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -823,6 +1002,12 @@ inlaid at intervals with gems, corals, cat's eyes and pearls, encircle that Lank
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Her circling moats are broad and deep, 
+Where ravening monsters dart and leap.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -867,6 +1052,16 @@ city."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “On all sides (_sarvataś ca_) lie supremely dreadful, unfathomable moats (_mahā-bhīmāḥ... agādhāḥ parikhāḥ_), filled with cold, crystal-clear waters (_śīta-toyā mahā-śubhāḥ_), teeming with crocodiles and frequented by fish (_grāhavatyāś ca... mīna-sevitāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परिखाः पुरोपान्तखाताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वतः प्राकारमभितः परिखाः सन्तीति शेषः । शीततोयत्वेन दुष्प्रवेशत्वमुक्तम् ॥ १५ ॥
 </details>
 </details>
 
@@ -928,6 +1123,16 @@ those entrusted with the duty of guarding the entrances)."
 
 “At the gates, spanning those moats (_dvāreṣu tāsām_), are four exceedingly long bridges (_catvāraḥ saṃkramāḥ paramāyatāḥ_), equipped with numerous huge engines (_yantrair upetā bahubhir mahadbhiḥ_) and rows of guard-houses (_gṛha-paṅktibhiḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+द्वारेषु चतुर्षु तासां परिखाणां मध्ये । संक्रमा मञ्चरूपेण बद्धाः । परमायता अतिविस्तृतमार्गाः । गृहपङ्क्तिभिः प्राकारशिरोगृहपङ्क्तिभिः । उपेता इत्यनुकर्षः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+द्वारेषु द्वारसमीपप्रदेशेषु । सामीप्ये सप्तमी । तासां परिखानां संबन्धिनः । परिखोपरिक्लृप्ता इत्यर्थः । संक्रमाः दारुफलकनिर्मितसंचारमार्गाः । संक्रमः क्रमणे सम्यग्द्वारसंचारयन्त्रके ” इति विश्वः । परमायताः अतिविपुलाः । यन्त्रैः संक्रमावकीर्यकैः । महद्भिरिति यन्त्रविशेषणं । गृहपङ्क्तिभिः रक्षिजनावासस्थानपङ्क्तिभिः। उपेताः सन्तीतिशेषः ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -937,6 +1142,12 @@ those entrusted with the duty of guarding the entrances)."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+By four great piers each moat is spanned 
+Where lines of deadly engines stand.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -979,6 +1190,16 @@ the aforesaid engines and the enemy-battalions are flung into the moats on every
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “When a hostile army approaches (_para-sainyāgate sati_), those bridges are defended there (_trāyante saṃkramās tatra_), and by means of those engines [the attackers] are hurled down into the moats on every side (_yantrais tair avakīryante parikhāsu samantataḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्र तेषु संक्रमेषु परसैन्यागते सति ते संक्रमास्तैर्यन्त्रैः प्राकारोपरि प्रतिष्ठापितैर्यन्त्रैस्त्रायन्ते रक्ष्यन्ते । ऽद्वियन्तेऽ इति पाठे ते संक्रमा नाइयन्त इत्यर्थः । तैर्यन्त्रैस्तासु परिखासु तत्समीपं प्राप्तानि परसैन्यानि समन्ततोऽवकीर्यन्ते क्षिप्यन्ते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+संक्रमाणामुपयोगमाहत्रायन्त इति ॥ तत्र द्वारप्रदेशेषु । परसैन्यागमेसति संक्रमाः त्रायन्ते पुरीमिति शेषः । कथमित्यत्राह— । यन्त्रैरिति । यन्त्रैः संक्रमफलकविक्षेपयन्त्रैः । परिखासु परिखोपरि । समन्ततः अवकीर्यन्ते क्षिप्यन्ते । सर्वथा परिखाजलोपरि फलका निक्षिप्यन्ते । शत्रुसैन्यागमेतु ता उत्क्षिप्यन्ते । तेन दुर्गपरिखाजलेन प्राकारसमीपगमनं न शक्यत इति लोकतात्पर्यम् ॥ १७ ॥
 </details>
 </details>
 
@@ -1031,6 +1252,16 @@ strong, is dazzling with numerous gold pillars and pedestals."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “One bridge in particular is unshakable (_ekas tv akampyaḥ_), strongly garrisoned (_balavān_), and supremely firm (_sumahā-dṛḍhaḥ_), adorned with many golden pillars and raised platforms (_kāñcanair bahubhiḥ stambhair vedikābhiś ca śobhitaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एको मुख्यः संक्रमः प्राकारमध्यवर्ती साक्षात्पुरप्रवेशसाधनभूतोऽकम्प्यो दुर्भेदः । तत्र हेतुः- बलवान्बहुलबलकृतरक्षः । दृढो दृढप्रतिष्ठानः । तदेव दर्शयति-काञ्चनैरिति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेषु संक्रमेषु । एकः उत्तरद्वारस्थः । बलवान् स्थौल्यवान् । सुमहादृढः अत्यन्तवृद्धसंघटनः । अतएवाकम्प्यः । स्तम्भैः संक्रमाधारार्थं परिखासु स्थापितैः स्तम्भैः । वेदिकाभिः रक्षिजनाधारार्थाभिर्वितर्दिकाभिः ॥१८॥
 </details>
 </details>
 
@@ -1100,6 +1331,16 @@ treasure, army, territory and fortresses.
 
 “Restored to his own martial nature (_svayaṃ prakṛtim āpannaḥ_) and eager for battle (_yuyutsū_), O Rāma, Rāvaṇa himself stands alert and ever vigilant (_utthitaś cāpramattaś ca_) in inspecting his forces (_balānām anudarśane_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवं पुरस्वरूपमुक्त्वा पुरपतेः स्वरूपमाह - स्वयमिति । युयुत्सुरापि
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+प्रकृतिसंपन्नः द्यूतादिव्यसनरूपविचाररहितः । अप्रमत्तः सावधानः । बलानां सैन्यानां । अनुदर्शने प्रतिदिनमवलोकननिमित्तं । उत्थितः जागरूकः । स्वयं युयुत्सुः सर्वदा युद्धोद्यतः । तिष्ठतीति शेषः ॥ १९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1162,6 +1403,19 @@ means.
 
 “Moreover, Laṅkā is supportless to scale (_nirālambā_), a divine citadel (_deva-durgā_) inspiring terror (_bhayāvahā_), possessing a fourfold fortification (_catur-vidham_): riverine, montane, sylvan, and artificial (_nādeyaṃ pārvataṃ vānyaṃ kṛtrimaṃ ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गिरिवनादिनानाप्रकारदुर्गेषु कतिप्रकाराणि दुर्गाणि सन्तीत्यर्थः । दर्शनादिवापरोक्षानुभवादिव ।  
+८ ॥ बलौघस्य पादातसङ्घस्य, वाहनस्य गजाश्वरथसङ्क्षणस्य, निर्देशं संख्यापरिच्छेदम् ।  
+१३ ॥ प्राकारो रत्नखचित इत्याह- मणीति ।  
+निरालम्बातिश्लक्ष्णमहोच्चगिरिशिखरप्रतिष्ठितत्वेनारोहणालम्बनराहिता । देवदुर्गा देवनिर्मितदुर्गारूपिणी, अतएव भयावहा । नादेयं दुर्गम् । तत्पर्वतसंभूतनद्या चतुर्दिक्ष्वावरणात् । पार्वतं त्रिकूटरूपम् । कृत्रिमं प्राकाररूपं चतुष्प्राकारवत्त्वेन प्राकाररूपम् । चतुर्विधं दुर्गमस्तीति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लङ्का पुनः लङ्का तु । निरालम्बा टङ्कच्छे- दमसृणीकृतत्रिकूटशिखर -स्थितत्वादारोहणालम्बनर- हिता । देवदुर्गा देवैरपि दुष्प्रापा । लङ्का नादेयादि- रूपेण चतुर्विधदुर्गं च चतुर्विधदुर्गप्राकारवतीत्यर्थः । नादेयं नद्यां भवं । जलदुर्गमित्यर्थः । पार्वतं पर्वतस्थं । वनानां समूहो-वन्या तत्संबन्धि वान्यं । कृत्रिमं क्रियया निर्वृत्तं । प्राकारपरिखादिमत् स्थलमित्यक्षरार्थः ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1216,6 +1470,16 @@ sides."
 
 “She stands upon the far shore of the distant-shored ocean (_sthitā pāre samudrasya dūra-pārasya_), O Rāghava; here there is didn&#x27;t even a ship-route (_naupathaś cāpi nāsty atra_), and it is trackless on all sides (_niruddeśaś ca sarvataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तत्रान्यदप्याह—स्थितेति । दूरपारस्य दूरे पारं परतीरं यस्य । नौपथो नौमार्गः । अत्र समुद्रे । सर्वशो निरुद्देशः प्रदेशविभागरहितः । समुद्र इति शेषः । ऽनिरादेशःऽ इति पाठे निरादेशः सर्वदिक्संचाररहितप्रदेशः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दूरे पारं यस्य सः दूरपारः तस्य । विशा- लस्येत्यर्थः । पारे दक्षिणतीरे स्थिता । अत्र समुद्रे । नौपथः नौसंचारश्च नास्ति । अतएव सर्वतः निरा । देशञ्च । आदेशो वार्तासंचारः तद्रहितः अयं देश । इत्यर्थः ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1269,6 +1533,13 @@ conquer."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Built upon the crest of a mountain (_śailāgre racitā_), that unassailable citadel (_durgā sā pūḥ_) resembles the city of the gods (_deva-puropamā_); teeming with steeds and elephants (_vāji-vāraṇa-sampūrṇā_), Laṅkā is supremely hard to conquer (_parama-durjayā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वनगिरिदुर्गवत्त्वमाह -शैलाग्र इति ॥ २२ ॥
+
+कृत्रिमदुर्गवत्त्वमाह – परिखा इति ॥ २३ ॥
 </details>
 </details>
 
@@ -1340,6 +1611,15 @@ Hanūmān details the exact deployment of Rāvaṇa's Rākṣasa legions across 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+In sleepless watch at every gate 
+Unnumbered hosts of giants wait,
+
+And masters of each weapon, rear 
+The threatening pike and sword and spear.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अयुतं रक्षसामत्र पूर्वद्वारं समाश्रितम् ।  
@@ -1385,6 +1665,16 @@ swords, who are difficult to assail, are positioned at the eastern gate."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Ten thousand (_ayutam_) Rākṣasas are stationed here at the eastern gate (_pūrva-dvāraṃ samāśritam_)—lance-bearing (_śūla-hastāḥ_), unassailable (_durādharṣāḥ_), and all of them fighting in the vanguard with drawn swords (_sarve khaḍgāgra-yodhinaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शूलहस्ता एव न केवलम्, अपि तु खड्गाग्रयोधिनः खङ्गौग्रे युद्ध्यन्ते तादृशाः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विभागं च बलौघस्येति रामप्रश्नस्योत्तरमाह अयुतमिति ॥ अत्र लङ्कायां सर्वे पूर्वद्वारस्थाः । अयुतं दशसहस्रं । अग्रे सेनाग्रे युध्यन्त इत्यग्रयोधिनः । खङ्गैरप्रयोधिनः सर्वे अयुतसंख्याकाः सर्वेपितथाविधा इत्यर्थः ॥ २४ ॥
 </details>
 </details>
 
@@ -1439,6 +1729,16 @@ unsurpassed by others constitute that army."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “A hundred thousand (_niyutam_) Rākṣasas are stationed here at the southern gate (_dakṣiṇa-dvāram āśritam_), together with a fourfold army (_caturaṅgeṇa sainyena_); the warriors there too are unsurpassed (_yodhās tatrāpy anuttamāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नियुतं लक्षम् । चतुरङ्गेन सैन्यैनोपलक्षिता योधास्तत्रापि दक्षिणद्वारेऽपि सन्ति । अनुत्तमाः प्रशस्ताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अत्र लङ्कायां । चतुरङ्गेण सैन्येन सह रक्षसां नियुतं दक्षिणद्वारमाश्रितं । तत्रं चतुरङ्गबलेषु । योधाः पदातयः । अनुत्तमाः अत्यन्तशूराः । भवन्तीत्यर्थः ॥ २५ ॥
 </details>
 </details>
 
@@ -1496,6 +1796,16 @@ of all mystic missiles, are positioned at the western gate."
 
 “A million (_prayutam_) Rākṣasas are stationed here at the western gate (_paścima-dvāram āśritam_), all bearing shields and swords (_carma-khaḍga-dharāḥ sarve_) and likewise skilled in all missile weapons (_tathā sarvāstra-kovidāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रयुतं दशलक्षम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वे पश्चिमद्वारवासिनः । सर्वास्त्रकोविदाः समस्तास्त्रज्ञाः ॥ २६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1548,6 +1858,16 @@ of distinguished families and greatly honored, are positioned there at the north
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Ten million [or a hundred million] (_nyarbudam_) Rākṣasas are stationed here at the northern gate (_uttara-dvāram āśritam_), consisting of chariot-warriors and horsemen (_rathinaś cāśva-vāhāś ca_), high-born nobles held in high honor (_kula-putrāḥ supūjitāḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कुलपुत्राः किंकराः । यद्वा योद्धृसत्कुले प्रसूताः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अश्ववाहाश्चेति चकारेण गजवाहास्समुच्चीयन्ते । कुलपुत्राः सत्कुलप्रसूताः । विश्वसनीया इति यावत् । सुपूजिताः रावणेन बहुमताः । किंकरा इति शेषः ॥ २७ ॥
 </details>
 </details>
 
@@ -1602,6 +1922,16 @@ to one and quarter of a crore of ogres are positioned at the central division."
 
 “And hundreds of thousands (_śataśo &#x27;tha sahasrāṇi_) of unassailable Yātudhānas—over a crore of Rākṣasas in all (_sāgra-koṭiś ca rakṣasām_)—are stationed in the central encampment (_madhyamaṃ skandham āśritāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मध्यमं स्कन्धं पुरमध्यसेनानिवेशस्थानम् । साग्रा कोटिः सपादकोटिः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथेति कात्स्न्र्ये । शतशः सहस्राणि अनेकसहस्राणि । दुराधर्षाः यातुधानाः राक्षसाः । मध्यमं स्कन्धं नगरमध्यमस्थानं । आश्रिताः । सर्वसंख्यामाह–साग्रेति । रक्षसां सायकोटिः पूर्णकोटिः । अत्र लङ्कायां अस्तीति शेषः ॥ २८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1620,6 +1950,12 @@ Recounting how he already wrecked the bridges, burned Laṅkā, and slew part of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+My fury hurled those ramparts down, 
+Filled up the moats that gird the town,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1668,6 +2004,13 @@ the gigantic ogres was destroyed."
 
 “Yet those bridges were shattered by me (_te mayā saṃkramā bhagnāḥ_), the moats were filled up (_parikhāś cāvapūritāḥ_), the city of Laṅkā was burned (_dagdhā ca nagarī laṅkā_), the ramparts werepulled down (_prākārāś cāvasāditāḥ_), and a portion of the army (_balaika-deśaḥ_) of the mighty-bodied Rākṣasas was destroyed (_kṣapitaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवं दुर्गप्राकारवर्णनेन लघूनां भीतिर्मा भूदिति स्वकृतं दर्शयति — ते मयेति ॥ परिखा इत्यादावपि तच्छब्दो- नुसंधेयः ॥ २९ ॥
+
+बलैकदेश इत्यर्धमेकान्वयम् ॥ बलैक- देशः सेनाचतुर्थांश इत्यर्थः । महात्मनां महाकायानाम् ॥ ३० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1677,6 +2020,18 @@ the gigantic ogres was destroyed."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The piers and portals overturned, 
+And stately Lanká spoiled and burned,
+
+Howe'er we Vánars force our way 
+O'er the wide seat of Varun's sway,
+
+Be sure that city of the foe 
+Is doomed to sudden overthrow,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1721,6 +2076,16 @@ then as destroyed by the monkeys."
 
 “By whatever way (_yena kena tu mārgeṇa_) let us cross the abode of Varuṇa (_tarāma varuṇālayam_); let the city of Laṅkā be deemed already slain by the monkeys (_hateti nagarī laṅkā vānarair upadhāryatām_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+येन केन स्वाम्युक्तेष्वन्यतमेन समुद्रं तराम । तत्रैवं सति वानरैः स्वयमेव लङ्कामेव लङ्का हतेत्युपधार्यतां निश्चीयताम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तपसा सेतुबन्धेनेत्येवं रामोक्तमेव सम्यगि त्याह – येनेति ॥ मार्गेण उपायेन । तराम तरिष्यामः । व्यत्ययेन लोट् । वरुणालयं समुद्रम् ॥ ३१॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1730,6 +2095,17 @@ then as destroyed by the monkeys."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Nay, why so vast an army lead? Brave Angad, Dwivid good at need,
+
+Fierce Mainda, Panas famed in fight, 
+And Níla's skill and Nala's might,
+
+And Jámbaván the strong and wise, 
+Will dare the easy enterprise.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1752,6 +2128,11 @@ then as destroyed by the monkeys."
 
 “Aṅgada, Dvivida, Mainda, Jāmbavān, Panasa, Nala, and Nīla the commander-in-chief (_nīlaḥ senāpatiś caiva_)—what need have you of the rest of the army (_bala-śeṣeṇa kiṃ tava_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+किंचाशेषतरणोपायचिन्ता व्यर्थैव । प्रबलेर्वक्ष्यमाणैरेव कार्यसिद्धिरित्याह—अङ्गद इत्यादि । एतेऽङ्गदादय एव लङ्कां भित्त्वा सीतामानेष्यन्ति, किं बलशेषेण तवेत्यन्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1762,6 +2143,12 @@ then as destroyed by the monkeys."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Assailed by these shall Lanká fall 
+With gate and rampart, tower and wall.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1789,6 +2176,11 @@ _________________
 
 “For leaping across (_plavamānā hi_) and reaching that great citadel of Rāvaṇa (_gatvā tāṃ rāvaṇasya mahā-purīm_), they will rend it asunder together with its mountains and groves (_sa-parvata-vanāṃ bhittvā_), and bring it back with its moats, arched gateways, ramparts, and palaces (_sa-khātāṃ ca sa-toraṇām sa-prākārāṃ sa-bhavanām ānayiṣyanti_), O Rāghava!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पक्षान्त- रमाह – अङ्गद इत्यादिसार्धश्लोकद्वयेन ॥ अङ्गदादयः लवमानाः समुद्रं लचितवन्तः । सखातां सपरिखां । सप्रतोरणां सबहिर्द्वारां आनयिष्यन्ति । बलशेषेण किं । उक्ताङ्गदादिव्यतिरिक्तबलशेषेण किं प्रयोजनमिति योजना ॥ ३२ – ३३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1798,6 +2190,12 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Command the gathering, chief: and they 
+In happy hour will haste away.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1852,6 +2250,16 @@ walls and buildings, will recover Seetha."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Therefore command swiftly (_evam ājñāpaya kṣipram_) the complete mobilization of the armies (_balānāṃ sarva-saṃgraham_), and at an auspicious hour (_muhūrtena tu yuktena_) approve the march (_prasthānam abhirocaya_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एवमिति । एवं प्रधानैरेव कार्यसाधनमिष्टं चेत्क्षिप्तमिदानीमेवानयतल्याज्ञापय । यदि बलानां सर्वसंग्रहं बलसंमेलनमुद्दिश्य बलानामाप पारनयनमिष्टं तदा युक्तेन यात्रोचितेन मुहूर्तेन प्रस्थानं स्वयात्रामभिरोचय ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सर्वसंग्रहं । संगृह्यत इति संग्रहः बलानां मध्ये सर्वसारभूतं बलं अङ्गदादिकं आज्ञापय । एवं लवमाना इत्याद्युक्तरीत्या आज्ञापयेयर्थः । युक्तेन यात्रायोग्येन ॥ ३४ ॥
 </details>
 </details>
 

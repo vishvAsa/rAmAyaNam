@@ -46,6 +46,17 @@ Terrified by the crashing trees and crying birds, the inhabitants of Laṅkā tr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+The cries of startled birds, the sound 
+Of tall trees crashing to the ground,
+
+Struck with amaze each giant's ear. And filled the isle with sudden fear.
+
+Then, wakened by the crash and cries, 
+The fierce shefiends unclosed their eyes,
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः पक्षिनिनादेन वृक्षभङ्गस्वनेन च ।  
@@ -87,6 +98,13 @@ inhabitants of Lanka then became trembled with fear.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, because of the cries of the birds (_pakṣi-ninādena_) and the crashing sound of breaking trees (_vṛkṣa-bhaṅga-svanena_), all the inhabitants of Laṅkā became bewildered with terror (_trāsa-sambhrāntāḥ_).
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हनुमत्कर्तृकवनिकाविध्वंसानन्तरकालिकं वृत्तान्तमाह तत इत्यादिभिः ।  
+पक्षिनिनादादिना सर्वे लङ्कानिवासिनः त्रासेन भयेन संभ्रान्ताः  
+उद्विग्नचित्ताः बभूवुः
 </details>
 </details>
 
@@ -140,6 +158,24 @@ omens made their appearance before the demons.
 
 Stricken with fear and fleeing in all directions (_vidrutāḥ_), the beasts and birds cried out (_vineduḥ_), and cruel portents (_nimittāni krūrāṇi_) manifested for the Rākṣasas.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रतिपेदिरे प्राप्तानि ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+॥ १ ॥
+
+प्रतिपेदिरे प्राप्तानि
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विद्रुता इति । भयत्रस्ताः अत एव विद्रुताः मृगपक्षिणः विनेदुः रक्षसां  
+समीपे क्रूराणि भयंकराणि निमित्तानि शकुनाः प्रतिपेदिरे प्रापुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -149,6 +185,12 @@ Stricken with fear and fleeing in all directions (_vidrutāḥ_), the beasts and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And saw the Vánar where he stood 
+Amid the devastated wood.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -191,6 +233,21 @@ and saw that great heroic monkey.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, as their sleep departed (_gatāyāṃ nidrāyām_), the hideous-faced Rākṣasīs (_vikṛtānanāḥ_) beheld that shattered grove and that heroic, great Vānara (_mahākapim_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+गतायां निद्रायाम्, वनभङ्गध्वनिनेत्यर्थः ॥ ३-५ ॥ कोयमिति । उतशब्दो वार्थे । संवादो वा कथं कृत इति पप्रच्छुरिति पूर्वेण सम्बन्धः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+गतायां निद्रायाम्, वनभङ्गध्वनिनेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । निद्रायां गतायां सत्यां भग्नं वनं महाकपिं च ददृशुः
 </details>
 </details>
 
@@ -245,6 +302,11 @@ might, assumed a gigantic form which created a terror to the female-demons.
 
 Beholding them, that mighty-armed (_mahābāhuḥ_) one of immense spirit and great strength assumed a colossal form (_sumahad rūpam_) terrifying to the Rākṣasīs.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स हनुमान् ताः राक्षसीः दृष्ट्वा राक्षसीनां भयावहं रूपं चकार
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -254,6 +316,15 @@ Beholding them, that mighty-armed (_mahābāhuḥ_) one of immense spirit and gr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The more to scare them with the view 
+To size immense the Vánar grew;
+
+And straight the Rákshas warders cried 
+Janak's daughter terrified
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -300,6 +371,12 @@ then asked Seetha (as follows):
 
 Thereupon, seeing that mountain-like (_giri-saṃkāśam_), gigantic, and mighty Vānara (_vānaram_), the Rākṣasīs questioned the daughter of Janaka (_janakātmajām_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततो ऽन्तरं गिरिसंकाशं वानरं दृष्ट्वा राक्षस्यो जनकात्मजां  
+पप्रच्छुः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -323,6 +400,12 @@ Pressed by the Rākṣasīs, Sītā pleads ignorance of the shape-shifting creat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Whose envoy, whence, and who is he, 
+Why has he come to talk with thee?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -393,6 +476,41 @@ he speak to you? O lady having black outer eye-corners!"
 
 **7:** “Tell us, O wide-eyed lady (_viśālākṣi_)! Let there be no fear for you, O fortunate one (_subhage_)! Why did this one hold a conversation (_saṃvādam_) with you, O lady with dark outer-corners of the eyes?”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+आचक्ष्वेति । त्वया संवादं किं कृतवान् किमुद्दिश्य संवादं कृतवान । पप्रच्छुरिति पूर्वेण सम्बन्धः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततस्तमित्यादि । उतशब्दो वार्थे । "उताप्यर्थविकल्पपयोः" इत्यमरः । संवादो  
+वा कथं कृत इति पप्रच्छुरिति पूर्वेण सम्बन्धः । कः किन्नामकः । कस्य कस्य  
+सम्बन्धी पुरुषः । कुतः कस्माद्देशादागतः । किन्निमित्तं किं  
+प्रयोजनमुद्दिश्य । संवादं किं कृतवान् किमुद्दिश्य कृतवान् । सर्वस्यापि  
+पप्रच्छुरिति पूर्वेणान्वयः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+कोयमिति । उतशब्दो वार्थे । संवादो वा कथं कृत इति पप्रच्छुरिति पूर्वेण सम्बन्धः
+
+आचक्ष्वेति । त्वया संवादं किं कृतवान् किमुद्दिश्य संवादं कृतवान् । पप्रच्छुरिति पूर्वेण सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत्प्रश्नाकारमाह क इति । अयं कः किंनामेत्यर्थः, त्वया सह संवादः कथं कृतः  
+इत्याचक्ष्व कथय । नच संवादसमये तासां निद्रितात्वेन संवादज्ञानाभावात् कथं  
+तद्विषयकः प्रश्न इति वाच्यं संवादसमये किञ्चिन्निद्रापगमेन  
+सीतामुखप्रसादहेतुकतत्सम्बन्ध्यनुमानेन वा तज्ज्ञानसंभवात् ।  
+श्लोकद्वयमेकान्वयि ॥ ५।४२।६,७ ॥
+
+अथेति । अथ राक्षसीप्रस्नश्रवणानन्तरं सीता अब्रवीत् । तद्वचनाकारमाह  
+कामरूपाणां रक्षसां विज्ञाने विशेषतो ज्ञापने मम का गतिः राक्षसानाम्  
+अविश्वस्तत्वेनान्यकर्तृकबोधाश्रयत्वस्यासंभवात् राक्षसा एव सर्वं जानन्तु  
+इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -405,6 +523,18 @@ he speak to you? O lady having black outer eye-corners!"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Speak, lady of the lovely eyes, 
+And let not fear thy joy disguise.'
+
+Then thus replied the Maithil dame 
+Of noble soul and perfect frame.
+
+'Can I discern, with scanty skill, 
+These fiends who change their forms at will?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -431,6 +561,11 @@ _________________
 
 Then spoke the virtuous Sītā (_sādhvī sītā_), lovely in every limb (_sarvāṅga-śobhanā_): “What capacity (_kā gatiḥ_) is mine in discerning Rākṣasas who assume any form at will (_kāmarūpāṇām_)?
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+का गतिः क उपायः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -442,6 +577,12 @@ Then spoke the virtuous Sītā (_sādhvī sītā_), lovely in every limb (_sarv�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Tis yours to say: your kin you meet; 
+A serpent knows a serpent's feet.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -482,6 +623,29 @@ feet of another serpent. There is no doubt about it."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “You yourselves know who this one is or what he will do (_yad vā kariṣyati_); for a serpent alone (_ahir eva_) knows the feet of a serpent (_aheḥ pādān_)—there is no doubt.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथाब्रवीदित्यादि । अयं यः यादृशः । यद्वा कार्यं करिष्यति  
+तद्यूयमेवाभिजानीतेति संबन्धः । नैनं जानामीति । "विवाहकाले रतिसंप्रयोगे  
+प्राणात्यये सर्वधनापहारे । (विप्रस्य) मित्रस्य चार्थेप्यनृतं वदेयुः  
+पञ्चानृतान्याहुरपातकानि ॥ " इति स्मरणादसत्योक्तिः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यो ऽयं यद्वा करिष्यति तद्यूयमेव जानीतेति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यूयमिति । अस्य जात्यादि यो ऽयं वा यत्करिष्यति वा तत् यूयमेव जानीत । तत्र  
+दृष्टान्तः अहेः सर्पस्य पादान् अहिरेव विजानाति । ५।४२।९ ॥
+
+अहमिति । अहमप्यतिभीता हनुमदर्थं भयं प्राप्ता ऽस्मीति ताप्तर्यम् । अतः को  
+ऽयम् इति नैव जानामि बोधयामि परन्तु आगतमेनं राक्षसं राक्षससदृशं कामरूपिणं  
+वेद्मि बोधयामि
 </details>
 </details>
 
@@ -561,6 +725,11 @@ able to assume any form at his will, who arrived here."
 
 “I too am exceedingly terrified (_atibhītāsmi_), nor do I know who indeed this one is; I take him entering here to be a Rākṣasa who changes form at will (_kāmarūpiṇam_).”
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अस्य अस्मात् भीता ऽस्मि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -572,6 +741,12 @@ able to assume any form at his will, who arrived here."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I weet not who he is: the sight 
+Has filled my spirit with affright.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -618,6 +793,23 @@ back. Some others went to Ravana to inform about the matter.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing the speech of Vaidehī (_vaidehyā vacanam_), the Rākṣasīs fled swiftly (_vidrutā drutam_); some remained standing there, while some went to report to Rāvaṇa.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वैदेह्या इति । दिशः दिक्षु, वनस्य पार्श्वेष्वित्यर्थः । विद्रुताः  
+विलीनाः । निवेदितुं निवेदयितुम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+वैदेह्यावचनम् अज्ञानप्रतिपादकम्, अनेनात्मत्राणादौ मृषावादो न दोषायेति ध्वनितम् । काश्चिद्विद्रुताः काश्चिद्दृढं स्थिता एव काश्चिद्रावणाय निवेदितुं गताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+वैदेह्या इति । वैदेह्या वचनं श्रुत्वा काश्चिद्राक्षस्यः स्थिताः तूष्णीं  
+बभूवुरित्यर्थः । काश्चित्तु रावणाय निवेदितुं द्रुतं गताः
 </details>
 </details>
 
@@ -674,6 +866,12 @@ of the monstrous and terrific monkey.
 
 In the presence of Rāvaṇa, the hideous-faced Rākṣasīs (_vikṛtānanāḥ_) reported to Rāvaṇa that deformed and terrifying Vānara (_virūpaṃ vānaraṃ bhīmam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रावणस्येति । राक्षस्यः रावणस्य समीपे गत्वेति शेषः, रावणाय रावणं बोधयितुं  
+वानरं न्यवेदिषुः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -691,6 +889,15 @@ Reporting to Rāvaṇa, the Rākṣasīs describe the formidable Vānara who con
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Some pressed round Sítá in a ring; 
+Some bore the story to their king:
+
+'A mighty creature of our race, 
+In monkey form, has reached the place.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -714,6 +921,12 @@ Reporting to Rāvaṇa, the Rākṣasīs describe the formidable Vānara who con
 
 “In the midst of the Aśoka grove (_aśokavanikā-madhye_), O King, stands a monkey of terrifying form (_bhīma-vapuḥ_) and boundless valor (_amita-vikramaḥ_), who has held a conversation with Sītā.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+निवेदनप्रकारमाह अशोकेति । सीतया कृतः संवादो येन सो ऽमितविक्रमः कपिः  
+तिष्ठति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -723,6 +936,12 @@ Reporting to Rāvaṇa, the Rākṣasīs describe the formidable Vānara who con
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He came within the grove,' they cried, 
+'He stood and talked by Sítá's side,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -781,6 +1000,17 @@ similar to those of a doe, is not inclined to tell about the monkey."
 
 “And though questioned by us in many ways (_bahudhā pṛṣṭā_), deer-eyed Sītā, the daughter of Janaka (_jānakī sītā_), does not wish to identify that monkey (_harim_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+न निवेदयितुमिच्छति प्रायेणेयं तं जानातीति तासामाशयः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । तं हरिं वानरम् अस्माभिः पृष्टापि जानकी निवेदयितुं बोधयितुं  
+नेच्छति
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -790,6 +1020,15 @@ similar to those of a doe, is not inclined to tell about the monkey."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He comes from Indra's court to her, 
+Or is Kuvera's messenger;
+
+Or Ráma sent the spy to seek 
+His consort, and her wrongs to wreak.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -833,6 +1072,12 @@ king of riches or even a messenger sent by Rama to search for Seetha."
 
 “He may be an envoy of Vāsava (_vāsavasya dūtaḥ_), or an envoy of Vaiśravaṇa [Kubera], or else sent by Rāma (_preṣito rāmeṇa_) with the desire of searching for Sītā.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वोत्प्रेक्षितमाह वासवस्येति । वासवादन्यतरस्य दूतो भवेत् रामेण प्रेषितो  
+वा दूतो भवेत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -842,6 +1087,12 @@ king of riches or even a messenger sent by Rama to search for Seetha."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+His crushing arm, his trampling feet 
+Have marred and spoiled that dear retreat,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -888,6 +1139,12 @@ is fascinating and extending with many kinds of animal-flock."
 
 “By that very one of wondrous form (_adbhuta-rūpeṇa_), that charming pleasure-grove of yours (_tava manoharaṃ pramadāvanam_), filled with herds of various beasts, has been crushed (_pramṛṣṭam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ननु किं तदागमनेनेत्यत आह तेनेति । यत्तव प्रमदावनं तत् तेन वानरेण  
+प्रमृष्टं विध्वंसितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -897,6 +1154,12 @@ is fascinating and extending with many kinds of animal-flock."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And all the pleasant place which thou 
+So lovest is a ruin now.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -943,6 +1206,22 @@ place, where Seetha the daughter of Janaka was sitting, was not destroyed by him
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “There is no spot there (_na tatra kaścid uddeśaḥ_) which has not been destroyed by him; [only] that spot where the noble lady Jānakī sits has not been destroyed by him.
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+न तत्र कश्चिदुद्देशो यस्तेन न विनाशितः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+उद्देशः प्रदेशः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+नेति । तेन वानरेण यः कश्चिदुद्देशः स्थलं न विनाशितः स तत्र वनिकायां  
+नास्ति यत्र देशे सा जानकी स देशस्तु तेन न विनाशितः
 </details>
 </details>
 
@@ -996,6 +1275,19 @@ undestroyed, or else, what fatigue is there for him? He has done it to protect S
 
 “Whether it was for the protection of Jānakī (_jānakī-rakṣaṇārtham_) or out of exhaustion (_śramād vā_) is not discerned; or rather, what exhaustion could be his? She alone was protected by him (_tenābhirakṣitā_)!”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ततः पक्षीत्यादि ॥ १-४ ॥ ततस्तमित्यादि । उतशब्दो वार्थे । "उताप्यर्थविकल्पयोः" इत्यमरः । संवादो वा कथं कृत इति पप्रच्छुरिति पूर्वेण सम्बन्धः । कः किन्नामकः । कस्य कस्य सम्बन्धी पुरुषः । कुतः कस्मा देशादागतः । किन्निमित्तं किं प्रयोजनमुद्दिश्य । संवादं किं कृतवान् किमुद्दिश्य कृतवान् । सर्वेषामपि पप्रच्छुरिति पूर्वेणान्वयः ॥ ५-७ ॥ अथाब्रवीदित्यादि । ।  
+ति०-स्वयाऽऽनेन कथं संवादः कृत इति च पप्रच्छुः । यद्यपि ता निद्रिताः वनभङ्गध्वनिना जागरिता इति संवादज्ञानस्येवामावात् कथं प्रश्नो निस्वसरः । तथापि निद्रामध्ये किचिज्जागरेणैतत्संवादश्रवणेऽपि देवमायया पुन निद्रेति तत्प्रश्नोपपत्तिरित्याहुः । सीतायास्तदर्शनेऽपि निर्भयप्रसन्नमुखतयाऽवस्थानदर्शनादयं काश्चिदेतत्परिचित एतद्वृत्तान्तज्ञानार्थमेव प्रायेणागत इति सम्भाव्यानया संवादकरणं च सम्भाव्य तत्प्रश्ननिर्वाह इति कतकः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तन्मात्रविनाशाभावे को हेतुरित्यत आह जानकीति । नोपलक्ष्यते निश्चीयते  
+पूर्वपक्ष एव सिद्धान्त इति निश्चित्याह अथवेति । तस्य अतिभयङ्करस्य कः  
+श्रमः श्रमो न संभवतीत्यर्थः । अतः तेन सा सीतैवाभिरक्षिता
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1013,6 +1305,12 @@ Incited by the Rākṣasīs' plea to punish the intruder who spared Sītā's Śi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The tree where Sítá sat alone 
+Is spared where all are overthrown.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1058,6 +1356,11 @@ Seetha herself took shelter, has been spared by him."
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “And that full-grown Śiṃśapā tree (_pravṛddhaḥ śiṃśapā-vṛkṣaḥ_), rich in lovely shoots and leaves (_cāru-pallava-patrāḍhyaḥ_), beneath which Sītā herself is seated—that too was protected by him.
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+चार्विति । यं सीता आस्थिता स शिंशुपावृक्षः तेन वानरेणाभिरक्षितः
 </details>
 </details>
 
@@ -1113,6 +1416,16 @@ To that terribly looking monkey by whom Seetha was spoken to and that grove dest
 
 “You ought to command a fierce punishment (_ugraṃ daṇḍam_) for that one of fierce form (_tasya ugra-rūpasya_), by whom Sītā was addressed and by whom the grove was destroyed.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+आज्ञातुम् आज्ञापयितुम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । येन सीता संभाषिता वनंचविनाशितं तस्योग्रं दण्डमाज्ञातुमर्हसि
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1122,6 +1435,12 @@ To that terribly looking monkey by whom Seetha was spoken to and that grove dest
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Perchance he saved the dame from harm: 
+Perchance the toil had numbed his arm.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1165,6 +1484,22 @@ accepted by you, except perhaps he who is ready to abandon his life?"
 
 “Who that has not abandoned his very life (_tyakta-jīvitaḥ_) would dare address that Sītā, who is claimed by your heart (_manaḥ-parigṛhītām_), O Lord of the Rākṣasa hosts?”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+सीतया सह सम्भा षणस्य अपराधत्वं साधयन्ति–मनःपरिगृहीतामिति । राजपरिग्रहसम्भाषणं पुंसो ऽपराध इति भावः ॥ २१–२४ ॥ व्यादिष्टाः किङ्कराः कियन्त इत्यत आह–तेषामिति । निर्ययुरित्यादुत्तरशेषः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सीतया सह सम्भाषणस्य अपराधत्वं साधयन्ति मनःपरिगृहीतामिति । राजपरिग्रहसम्भाषणं पुंसो ऽपराध इति भावः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मन इति । तव मनःपरिगृहीतां मनसा निरुद्धां तां सीतां यस्त्यक्तजीवितो न  
+स्यात् स को ऽभिभाषेत न को ऽपीत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1174,6 +1509,12 @@ accepted by you, except perhaps he who is ready to abandon his life?"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then flashed the giant's eye with fire 
+Like that which lights the funeral pyre.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1219,6 +1560,17 @@ fire, his eyes spinning with anger.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing the words of the Rākṣasīs, Rāvaṇa, Lord of the Rākṣasas, blazed up like a funeral pyre (_citāgnir iva jajvāla_), his eyes rolling with rage (_kopa-saṃvartitekṣaṇaḥ_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+संवर्तितेक्षणः परिवर्तितेक्षणः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+राक्षसीनामिति । कोपेन संवर्तिते आघूर्णिते ईक्षणं यस्य स रावणः  
+चिताग्निरिव जज्वाल
 </details>
 </details>
 
@@ -1274,6 +1626,11 @@ lamps.
 
 From the eyes of that enraged one fell drops of tears (_aśru-bindavaḥ_), like flaming drops of oil (_sārciṣaḥ sneha-bindavaḥ_) from two blazing lamps.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । अश्रुबिन्दवः सार्चिषो ज्वालासहिताः स्नेहबिन्दवः इव प्रापतन्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1283,6 +1640,12 @@ From the eyes of that enraged one fell drops of tears (_aśru-bindavaḥ_), like
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+He bade his bravest Kinkars speed 
+And to his feet the spoiler lead.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1329,6 +1692,22 @@ in order to catch hold of Hanuma.
 
 He of great fiery energy (_mahātejāḥ_) commanded heroic Rākṣasas equal to himself, named Kiṅkaras (_kiṃkarān nāma_), for the capture of Hanūmān (_nigrahārthaṃ hanūmataḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+नाम प्रसिद्धौ । किंकर इति प्रसिद्धानित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+नाम प्रसिद्धौ । किंकर इति प्रसिद्धानित्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+आत्मन इति । हनूमतो निग्रहार्थं किंकरान् नाम किङ्करनामकान् राक्षसान्  
+व्यादिदेश
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1346,6 +1725,12 @@ Eighty thousand fierce Kiṅkara warriors rush from Rāvaṇa's palace like moth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Forth from the palace, at his hest, 
+Twice forty thousand warriors pressed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1368,6 +1753,26 @@ Eighty thousand fierce Kiṅkara warriors rush from Rāvaṇa's palace like moth
 
 Eighty thousand (_aśīti-sāhasram_) of those impetuous Kiṅkaras (_kiṃkarāṇāṃ tarasvinām_) issued forth from that palace, bearing iron mallets and maces in their hands (_kūṭa-mudgara-pāṇayaḥ_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+किंकराणां सङ्ख्यां निर्दिशति–तेषामिति ।
+
+निर्ययुरिति । सर्व इति विशेष्यम् । कूटो नाम अयस्कारकूटसदृशा आयुध विशेषः । मुद्गरः दुघणः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+व्यादिष्टाः किङ्कराः कियन्त इत्यत आह तेषामिति । निर्ययुरित्याद्युत्तरशेषः ॥ ५।४२।२५,२६ ॥
+
+अवस्थितं युद्धाय सन्नद्धम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेषामिति । किङ्गराणां मध्ये अशीतिसाहस्रं किङ्करास्तस्मात् भवनात्  
+निर्ययुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1377,6 +1782,12 @@ Eighty thousand (_aśīti-sāhasram_) of those impetuous Kiṅkaras (_kiṃkarā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Burning for battle, strong and fierce, 
+With clubs to crush and swords to pierce,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1421,6 +1832,11 @@ in hand, in eagerness to lay hold on Hanuma, started from that place.
 
 Huge-bellied, great-fanged, of dreadful form and immense strength (_mahābalāḥ_), all had their minds set on battle (_yuddhābhimanasaḥ_) and were eager to seize Hanūmān.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+महोदरा इति । निर्गताः सर्वे किङ्कराः युद्धाभिमनसो बभूवुरिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1430,6 +1846,12 @@ Huge-bellied, great-fanged, of dreadful form and immense strength (_mahābalā�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They saw Hanúmán near a porch, 
+And, thick as moths around a torch,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1473,6 +1895,18 @@ with a great speed, like locusts rushing towards a fire.
 
 Approaching that Vānara who stood poised upon the archway (_toraṇastham avasthitam_), they rushed upon him with great speed like moths into a fire (_pataṃgā iva pāvakam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+अवस्थितं युद्धाय सन्नद्धमित्यर्थः ।  
+अवस्थितं युद्धाय सन्नद्धम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । ते किङ्करा अवस्थितं सावधानं तोरणस्थं कपिं समासाद्य समीपमागत्य  
+पावकं पतङ्गा इव अभिपेतुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1482,6 +1916,12 @@ Approaching that Vānara who stood poised upon the archway (_toraṇastham avast
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Rushed on the foe with wild attacks 
+Of mace and club and battle-axe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1527,6 +1967,23 @@ shining like the sun.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 With variegated maces (_gadābhir vicitrābhiḥ_), iron-bound clubs encircled with gold (_parighaiḥ kāñcanāṅgadaiḥ_), and arrows gleaming like the sun, they assailed the foremost of Vānaras.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+परिघैः यदेशः ॥ १७-१९ ॥ आज्ञातुम् आज्ञापयितुम् ।  
+काञ्चनाङ्गदैः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+काञ्चनाङ्गदैः काञ्चनभूषणैः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । ते किङ्कराः गदाभिः काञ्चनाङ्गदैः काञ्चनपट्टबद्धैः परिघैश्च  
+शरैश्च आजध्नुः
 </details>
 </details>
 
@@ -1583,6 +2040,21 @@ and swords, they stood in front of him.
 
 With mallets, sharp-edged spears (_paṭṭiśaiḥ_), and pikes, holding darts and lances in their hands (_prāsa-tomara-pāṇayaḥ_), they surrounded Hanūmān and suddenly stood before him.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निर्युरिति । सर्व इति विशेष्यम् । कूटो नाम अयस्कारकूटसदृश आयुधविशेषः ।  
+मुद्गरः द्रुघणः
+
+मुद्गरैरिति । पट्टिशो नाम लोहदण्डः तीक्ष्णधारः क्षुरोपम आयुधविशेषः ।  
+अत्रेत्थंभूतलक्षणे तृतीया । प्रासः कुन्तः । तोमरः आयुधविशेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मुद्गरैरिति । मुद्गरादिभिरुपलक्षिताः प्रासतोमरपाणयः किङ्कराः हनूमन्तं  
+परिवार्य अग्रतस्तस्थुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1637,6 +2109,17 @@ tail on the ground, making a thunderous noise.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hanūmān too, radiant, glorious (_śrīmān_), and resembling a mountain, lashed his tail upon the ground (_kṣitāv āviddhya lāṅgūlam_) and uttered a mighty roar (_mahādhvanim_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+श्रीमानिति तात्कालिक हर्षकृतकान्तिरुच्यते ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हनुमानिति । लाङ्गूलं क्षितावाविध्य उच्चैः पातयित्वा महास्वनं यथा भवति  
+तथा ननाद
 </details>
 </details>
 
@@ -1701,6 +2184,16 @@ tail on the ground, making a thunderous noise.
 
 Assuming a gigantic body (_mahākāyaḥ_), Hanūmān, son of the Wind-god (_mārutātmajaḥ_), lashed his tail (_puccham āsphoṭayāmāsa_), filling Laṅkā with the sound.
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+धृष्टमिति क्रियाविशेषणम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । शब्देन लङ्कां पूरयन् सन् पुच्छमास्फोटयामास प्राधुनोत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1710,6 +2203,15 @@ Assuming a gigantic body (_mahākāyaḥ_), Hanūmān, son of the Wind-god (_mā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+As round him pressed the Rákshas crowd, 
+The wondrous monkey roared aloud,
+
+That birds fell headlong from the sky: 
+Then spake he with a mighty cry:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1753,6 +2255,30 @@ birds fell down from the sky. Hanuma also then cried aloud with a clamorous voic
 
 By the mighty, reverberating sound of his tail-slapping (_tasyāsphoṭita-śabdena mahatā cānunādinā_), birds fell from the sky (_petur vihaṅgā gaganāt_), and aloud he proclaimed this:
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तस्येत्यादि । सानुनादिना सप्रतिध्वनिना । यद्वा अनुनादिनः पर्वतगुहादयः तत्सहितेन । यद्वा सानुषु प्रतिध्वनिं कुर्वता । उच्चैश्वेदमघोषयदिति । स हनुमान् इदं वक्ष्यमाणं वचनमुच्चैरघोषयत् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्येत्यादि । सानुनादिना सप्रतिध्वनिना । यद्वा अनुनादिनः पर्वतगुहादयः  
+तत्सहितेन । यद्वा सानुषु प्रतिध्वनिं कुर्वता । उच्चैश्चेदमघोषयदिति । स  
+हनुमान् इदं वक्ष्यमाणं वचनमुच्चैरघोषयत्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्येति । आस्फोटितशब्देन क्ष्वेलाशब्देन । सानुनादिना सप्रतिध्वनिना । इन्नन्तो बहुव्रीहिः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । अनुनादिना प्रतिध्वनिकारकेण आस्फोटितशब्देन आस्फोटनजनितरवेण  
+विहङ्गाः पेतुः इदं वक्ष्यमाणमुच्चैरघोषयत् स्वाभाविकोच्चारणेनापूरयत्  
+हनुमानिति शेषः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1776,6 +2302,21 @@ Vowing to depart victorious before the eyes of all Rākṣasas after saluting Ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+'Long life to Das'aratha's heir, 
+And Lakshman, ever-glorious pair
+
+Long life to him who rules our race, 
+Preserved by noblest Ráma's grace
+
+I am the slave of Kosal's king, 
+Whose wondrous deeds the minstrels sing.
+
+Hanúmán I, the Wind-God's seed: 
+Beneath this arm the foemen bleed.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1879,6 +2420,40 @@ offering salutation to Seetha, I will go back after fully completing my task."
 
 **36:** “Having tormented the city of Laṅkā (_ardayitvā purīṃ laṅkām_) and having saluted Maithilī (_abhivādya ca maithilīm_), with my purpose fulfilled (_samṛddhārthaḥ_) I shall depart while all the Rākṣasas look on (_miṣatāṃ sarvarakṣasām_)!”
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+घोषणवचनमाह-जयतीत्यादि । अभिपालितः वालिवधेन ।  
+स्वयं जयार्थं स्वामिनं स्तौति-जयतीति ॥ ३३-३५ ॥ अर्दयित्वेति । मिषतां पश्यताम् । अनादरे षष्ठी ।
+
+अक्लिष्टकर्मण इत्यनेन स्वदास्यं न कर्मकृतम्, किन्तु स्वरूपप्रयुक्तमित्युच्यते ।
+
+प्रतिबलं समानबलम् । प्रहरतः, राक्षसा निति शेषः । प्रहारमात्रेण वा हनुमद्विशेषणम् ।
+
+अर्दयित्वेति । मिषतां पश्यताम् । अनादरे षष्ठी ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+स्वयं जयार्थं स्वामिनं स्तैति जयतीति
+
+अर्दयित्वेति । मिषतां पश्यताम् । अनादरे षष्ठी
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+घोषणाकारमाह जयतीत्यादिचतुर्भिः । रामादिर्जयति
+
+ननु को ऽसीत्यत आह-- दास इति । रामस्य दासः शत्रुसैन्यानां निहन्ता  
+हनुमानहमस्मि
+
+ननु रावणस्यातिबलवत्त्वादिह तव का शक्तिरित्यत आह नेति । सहस्रशः शिलादिभिः  
+प्रहरतो मे युद्धे रावणसहस्रं प्रतिबलं प्रतियोद्धा न भवेत्
+
+अर्दयित्वेति । लङ्कामर्दयित्वा मैथिलीमभिवाद्य प्रणम्य समृद्धार्थः  
+सिद्धप्रयोजनो ऽहं सर्वरक्षसां मिषतामवलोकयतां सतां गमिष्यामि रामसमीपमिति  
+शेषः, अनादरद्योतिका षष्ठी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1888,6 +2463,15 @@ offering salutation to Seetha, I will go back after fully completing my task."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I fear not, unapproached in might, 
+A thousand Rávans ranged for fight,
+
+Although in furious hands they rear 
+The hill and tree for sword and spear,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1931,6 +2515,24 @@ to be as high as a twilight rain-cloud.
 
 By the sound of his battle-roar (_tasya saṃnāda-śabdena_), they became apprehensive with fear (_bhaya-śaṅkitāḥ_), and they beheld Hanūmān towering like an evening cloud (_saṃdhyā-megham ivonnatam_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+परिघपातनैः । काञ्चनाङ्गदैः काञ्चनपट्टैः ।  
+काञ्चनभूषणैः ॥ २८-३१ ॥ तस्येति । आस्फोटितशब्देन क्ष्वेलाशब्देन । सानुनादिना सप्रतिध्वनिना । इन्नन्तो बहुव्रीहिः ।  
+सन्ध्यामेघमिवेति रक्तवर्णत्वात् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तस्येति । सन्नादशब्देन सन्नादजनितशब्देन, आस्फोटितस्वजनितप्रतिध्वनिनेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तस्येति । तस्य हनुमतः सन्नादशब्देन पूरितस्वनेन ते राक्षसाः भयशङ्किता  
+अभवन् उन्नतं संध्यामेघमिव हनूमन्तं ददृशुश्च
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1940,6 +2542,33 @@ By the sound of his battle-roar (_tasya saṃnāda-śabdena_), they became appre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+I will, before the giants' eyes, 
+Their city and their king chastise;
+
+And, having communed with the dame, 
+Depart in triumph as I came.'
+
+At that terrific roar and yell 
+The heart of every giant fell.
+
+But still their king's command they feared 
+And pressed around with arms upreared.
+
+Beside the porch a club was laid: 
+The Vánar caught it up, and swayed
+
+The weapon round his head, and slew 
+The foremost of the Rákshas crew.
+
+Thus Indra vanquished, thousand-eyed, 
+The Daityas who the Gods defied.
+
+Then on the porch Hanúmán sprang, 
+And loud his shout of triumph rang.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1985,6 +2614,32 @@ rushed towards Hanuma, with their terrific and amazing weapons.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Free from doubt because of their master&#x27;s command [or Hanūmān&#x27;s naming of his master] (_svāmi-saṃdeśa-niḥśaṅkāḥ_), those Rākṣasas then rushed at the Vānara from every side (_tatas tataḥ_) with dreadful, varied weapons.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ततस्तत इति । अनेनास्य समीपं सहसा गन्तुमशक्ता इत्यवगम्यते ।  
+प्रहरणैः अभिपेतुः आयुधैः प्राहरन्नित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततस्तत इति । अनेनास्य समीपं सहसा गन्तुमशक्ता इत्यवगम्यते ॥  
+५।४२।३८,३९ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रहरणैः अभिपेतुः आयुधैः प्राहरन्नित्यर्थः ॥ ५।४२।३८,३९ ॥
+
+परिगृह्येत्यत्र परिघः कर्म
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स्वामीति । स्वामिसंदेशेन जयतीत्यादिना रामनामोच्चारणेन निर्गता शङ्का को  
+ऽयमिति संशयो येषां । किंच रावणाज्ञया युद्धविषयकशङ्कारहिताः  
+चित्रैरनेकविधैः प्रहरणैरुपलक्षिता राक्षसाः अभिपेतुः
 </details>
 </details>
 
@@ -2038,6 +2693,12 @@ seized a huge iron bar belonging to the arched gate.
 
 Surrounded on all sides (_parivṛtaḥ sarvataḥ_) by those warriors, that mighty one reached for a terrifying iron bar (_āyasaṃ bhīmaṃ parigham_) resting against the archway (_toraṇāśritam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । तैः राक्षसैः सर्वतः परिवृतः स हनूमान् तोरणाश्रितं बहिर्द्धारे  
+संस्थापितमायसं परिघमाससाद जग्राह
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2073,6 +2734,25 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Seizing that iron bar (_taṃ parigham ādāya_), he slew the night-roamers (_jaghāna rajanīcarān_), just as the son of Vinatā [Garuḍa] seizes a writhing serpent (_sphurantaṃ pannagam_).
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+स पन्नगमिति सपरिवत्वमात्रे दृष्टान्तः । परिगृह्य, परिघमिति शेषः । स्फुरन्तं पन्नगमादाय विनतासुत इव स वीरो मारुतिः परिघं परिगृह्याम्बरे विचरोति सम्बन्धः ।  
+परिगृह्येत्यत्र परिघः कर्म ॥ ४०-४३ ॥ इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकायां सुन्दरकाण्डव्याख्यायां द्विचत्वारिंशः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+स पन्नगमिति सपरिवत्वमात्रे दृष्टान्तः । परिगृह्य, परिघमिति शेषः ।  
+स्फुरन्तं पन्नगमादाय विनतासुत इव स वीरो मारुतिः परिघं परिगृह्याम्बरे  
+विचचारेति सम्बन्धः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स प्रसिद्धो हनूमान् विनतासुतो गरुडः पन्नगमिव परिघमादाय रजनीचरान्  
+जघान
 </details>
 </details>
 
@@ -2150,6 +2830,12 @@ arrived at the archy gate way.
 
 Grasping [that iron bar], the heroic son of the Wind-god (_vīraḥ mārutiḥ_) coursed through the sky (_vicacārāmbare_) and crushed [the demons], just as the thousand-eyed [Indra] (_sahasradṛk_) crushes the Daityas with his thunderbolt (_vajreṇa_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+विचचारेति । वज्रेण दैत्यान् सहस्रदृगिन्द्र इव सूदयामास जघान राक्षसानिति  
+शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2159,6 +2845,12 @@ Grasping [that iron bar], the heroic son of the Wind-god (_vīraḥ mārutiḥ_)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The giants looked upon the dead, 
+And turning to their monarch fled.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2205,6 +2897,18 @@ all the Kinkaras have been killed.
 
 Having slain the Kiṅkara Rākṣasas (_hatvā rākṣasān kiṃkarān_), that heroic and mighty warrior, the son of the Wind-god, eager for battle (_yuddhākāṅkṣī_), stood poised upon the archway (_toraṇaṃ samavasthitaḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+४१४३ ॥
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां सुन्दरकाण्डव्याख्यायां द्विचत्वारिंशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स हनूमान् राक्षसानां हत्वा युद्धाकाङ्क्षी सन् तोरणं समवस्थितः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2214,6 +2918,12 @@ Having slain the Kiṅkara Rākṣasas (_hatvā rākṣasān kiṃkarān_), that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And Rávan with his spirit wrought 
+To frenzy by the tale they brought,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2261,6 +2971,27 @@ in battle.
 
 Then, released from that terror (_tasmād bhayān muktāḥ_), a few Rākṣasas there (_katicit tatra rākṣasāḥ_) reported to Rāvaṇa that all the Kiṅkaras had been slain (_nihatān kiṃkarān sarvān_).
 </details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+तस्मात् भयान्मुक्ताः दूरस्था इत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततस्तस्माद्भयान्मुक्ताः कतिचित्तत्र राक्षसाः ।
+
+तस्मात् भयान्मुक्ताः दूरस्थाः इत्यर्थः ॥ ५।४२।४२,४३ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे श्रृङ्गारतिलकाख्याने  
+सुन्दरकाण्डव्याख्याने द्विचत्वारिंशः सर्गः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । भयात् मरणात् मुक्ताः कथञ्चिदवशिष्टाः कतिचित् राक्षसाः निहतान्  
+किङ्करान् रावणाय न्यवेदयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2272,6 +3003,16 @@ Then, released from that terror (_tasmād bhayān muktāḥ_), a few Rākṣasas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Urged to the fight Prahasta's son, 
+Of all his chiefs the mightiest one. [^gr5_5_42_p1_n1] [^gr5_5_42_p1_n2]
+
+[^gr5_5_42_p1_n1]: Kinkar means the special servant of a sovereign, who receives his orders immediately from his master. The Bengal recension gives these Rákshases an epithet which the Commentator explains 'as generated in the mind of Brahmá.'
+
+[^gr5_5_42_p1_n2]: Ráma de jure King of Kosal of which Ayodhyá was the capital.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2311,6 +3052,19 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing that the great host of Rākṣasas (_rākṣasānāṃ mahābalam_) had been slain, the King, his eyes rolling in rage (_parivṛtta-locanaḥ_), commanded Prahasta&#x27;s son [Jambumālin], peerless in valor (_apratimaṃ parākrame_) and hard to conquer in battle.
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+पश्यताम् । अनादरे षष्ठी ।  
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे शृङ्गार तिलकाख्याने सुन्दरकाण्डव्याख्याने द्विचत्वारिंशः सर्गः ।  
+तस्येति । सन्नादशब्देन सन्नादजनितशब्देन, आस्फोटितस्वनजनितप्रतिध्वनिनेत्यर्थः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । स रावणः निहतं राक्षसानां बलं निशम्य परिवृत्तलोचनः सन्  
+प्रहस्तपुत्रं समादिदेश
 </details>
 </details>
 

@@ -45,6 +45,15 @@ Ascending the two-yojana plateau of Mount Suvela with Sugrīva and the monkey ho
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Still stood the son of Raghu where 
+Suvela's peak rose high in air,
+
+And with Sugríva turned his eye 
+To scan each quarter of the sky.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] ततो रामः सुवेलाग्रं योजनद्वयमण्डलम् ।  
@@ -74,6 +83,11 @@ Then Rāma, accompanied by Sugrīva and surrounded by the monkey troops (_hari-y
 
 Introducing the fortieth _sarga_ as the single combat of Sugrīva and Rāvaṇa (अथ सुग्रीवरावणयोर्द्वन्द्वयुद्धकथनं चत्वारिंशे), Govindarāja and Rāma Varmā gloss योजनद्वयमण्डलम् as a summit plateau two _yojanas_ in expanse (योजनद्वयविस्तारम्). Śivasahāya notes that verses 2 through 6 form a single syntactic unit governed by ददर्श (`he beheld', सार्धश्लोकचतुष्टयमेकान्वयि), while Govindarāja glosses सुन्यस्ताम् as well-founded (निवेशिताम्).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ सुग्रीवरावणयोर्द्वन्द्व युद्धकथनं चत्वारिंशे । अत्र प्रथमश्लोकः पूर्वोक्तानुवादः – तत इति ॥ योजनद्वयमण्डलं योजनद्वय विस्तारमण्डलम् ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -84,6 +98,15 @@ Introducing the fortieth _sarga_ as the single combat of Sugrīva and Rāvaṇa 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There on Trikúta, nobly planned 
+And built by Vis'vakarmá's hand,
+
+He saw the lovely Lanká, dressed 
+In all her varied beauty, rest.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -133,6 +156,11 @@ Trikuta Mountain with nice arrangements and ravishing with enchanting groves.
 
 Standing right there for a _muhūrta_ and surveying the ten directions, [he beheld Laṅkā] built by Viśvakarmā upon the lovely peak of Trikūṭa—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सुन्यस्तां सुष्ठु निवेशिताम् ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -143,6 +171,21 @@ Standing right there for a _muhūrta_ and surveying the ten directions, [he behe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+High on a tower above the gate 
+The tyrant stood in kingly state,
+
+The royal canopy displayed 
+Above him lent its grateful shade,
+
+And servants, from the giant band, 
+His cheek with jewelled chowries fanned.
+
+Red sandal o'er his breast was spread, 
+His ornaments and robe were red:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -176,6 +219,16 @@ Standing right there for a _muhūrta_ and surveying the ten directions, [he behe
 
 On श्वेतचामरपर्यन्तम्, _Tilaka_ and _Śiromaṇi_ explain that white chowries are waved on both sides of Rāvaṇa (श्वेतचामरे पर्यन्ते वीज्यमाने यस्य), shaded by the royal white parasol of victory (विजयच्छत्रेण श्वेतच्छत्रेण राजचिह्नेन). For हेमसंछादिताम्बरम्, _Tilaka_ understands a lower garment overlaid with gold ornaments (अन्तरीयवासः), whereas Govindarāja offers two analyses: a garment patterned with gold (सुवर्णचित्राम्बरम्) or woven with gold thread (सुवर्णसूत्रिताम्बरम्).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+श्वेतचामरे पर्यन्ते वीज्यमाने यस्य । विजयच्छत्रेण श्वेतच्छत्रेण राजचिह्नेन शोभितम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तस्यामित्यादि सार्धश्लोकत्रयमेकान्वयम् ॥ अत्र ददर्शेत्यनुषज्यते । श्वेते चामरे पर्यन्ते पार्श्वद्वये यस्य स श्वेतचामर पर्यन्तः । उभयतो वीज्यमानचामर इत्यर्थः । विजयच्छत्रं विजयसूचकछत्रं । रत्नाभरणं पद्मरागाभरणं । हेमसंछादिताम्बरं तत्र तत्र सुवर्णचित्राम्बरं । सुवर्णसूत्रिताम्बरमिति वार्थः । उत्कृष्टकिणवक्षसं उपपादितकिणवक्षसं । उत्कृष्टस्य उल्लिखितस्य किणः वक्षसि यस्य स तथेति वार्थः । शशलोहितरागेण शशरुधिरसमानरागेण । रक्तशब्दविवरणमिदं । रक्तवाससा उत्तरीयेण । संवीतं परिवीतम् ॥ ३ – ६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -185,6 +238,12 @@ On श्वेतचामरपर्यन्तम्, _Tilaka_ and _Śiroma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Thus shows a cloud of darksome hue 
+With golden sunbeams flashing through.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -206,6 +265,11 @@ On श्वेतचामरपर्यन्तम्, _Tilaka_ and _Śiroma
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Resembling a dark rain-cloud, clad in gold-veiled raiments (_hema-saṃchāditāmbaram_), his chest marked with prominent scars gouged by the tips of Airāvata&#x27;s tusks—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+हेमसंछादिताम्बरं हेममालोपरचितहंसादिचित्रैः संछादितमम्बरमन्तरीयवासो यस्य । ऐरावतविषाणाग्रकरणकैरूत्कृष्टैर्विलिखनैर्जातः किणो वक्षसि यस्य तम् ।
 </details>
 </details>
 
@@ -275,6 +339,11 @@ Draped in a crimson garment dyed the hue of hare&#x27;s blood (_śaśa-lohita-r�
 
 Glossing शशलोहितरागेण, all three commentators identify शशलोहित as hare's blood (शशरुधिरं तत्सदृशरागवता) dyeing Rāvaṇa's upper cloak (उत्तरीयवस्त्रेण). Śivasahāya brings out the visual force of the closing simile: dark-bodied Rāvaṇa wrapped in his crimson mantle atop the tower resembles a dark bank of clouds suffused by the red glow of evening sunlight (संध्याकालिकरवितेजसा संछन्नमम्बरे मेघराशिमिव).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शशलोहितं शशरुधिरं तत्सदृशरागवता रक्तवाससोत्तरीयवस्त्रेण संवीतम् ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -292,6 +361,12 @@ Incensed at the sight of Rāvaṇa, Sugrīva leaps unbidden from Mount Suvela on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+While Ráma and the chiefs intent 
+Upon the king their glances bent,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -337,6 +412,11 @@ Even as the monkey chiefs looked on, and as Rāghava too was looking on, at the 
 
 Govindarāja connects Sugrīva's sudden bound with his earlier pledge before Rāma to slay Rāvaṇa at first sight (दृष्ट्वैव रावणं संख्ये दर्शनाद्वधमाचरेति), construing पश्यताम् as a genitive of disregard (अनादरे षष्ठी) signifying that Sugrīva leaped without waiting for permission (अत्रानादरणमपृष्ट्वा गमनम्) out of indignation that his lord's foe sat in royal state (कथं मत्स्वामिनोऽरिः स्वयं राजोपचारेण तिष्ठति). _Tilaka_ and _Śiromaṇi_ gloss सत्त्वेन as resolute martial zeal (सत्त्वकार्योत्साहेन).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पश्यताम् । पश्यतोऽनादृत्येल्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -346,6 +426,12 @@ Govindarāja connects Sugrīva's sudden bound with his earlier pledge before Rā
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Up sprang Sugríva from the ground 
+And reached the turret at a bound.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -384,6 +470,27 @@ the summit of the mountain and then sprang to the top of the gate (where Ravana 
 
 Filled with a surge of wrath, and endowed with courage (_sattvena_) and strength, rising from the mountain crest he bounded onto the gateway terrace (_gopura-sthale_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वपदे ऽहृद्यभ्यां चऽ इति डेरुलुक् । स्पृशेः कप्रत्ययश्चार्षः । समन्तात् । परित इत्यर्थः । महारजतं स्वर्णम् ।  
+१७ ॥ शतयोजनेति । अनेकयोजनेत्यर्थः । श्लक्ष्णं कुट्टिमभूमिवत् ।  
+१९ ॥ दशयोजनेति । इदं च लङ्कारूपमहादुर्गान्तर्वर्तिरावणवासस्थानभूतान्तर्दुर्गपरम् । ऽशतयोजनविस्तीर्णा त्रिंशद्योजनमायताऽ इत्यत्रैवान्यत्र स्थल उक्तेः । काञ्चनेन राजतेन शालेन प्राकारेण ।  
+२० ॥ प्रासादभूषितत्वे उपमानम्— घनैरित्यादि । मध्यमं वैष्णवं पदम् । आकाशमित्यर्थः ।  
+२१ ॥ तत्र रावणगृहं प्रासादविशेषेण लक्ष्यत इत्याह—यस्यामिति । स्तम्भसहस्रेण निर्मित इति शेषः ।  
+२२ ॥ स एष पुरभूषणं प्रासादो राक्षसेन्द्रस्य । चैत्य आलयः । ऽचैत्यमायतनं तुल्येऽ । पुंस्त्वमार्षम् । समग्रेण रक्षसां शतेन समग्रसंनाहवता । अनेकेनेत्यर्थः ।  
+२५ ॥ नगरीम् । दृष्ट्वेति शेषः ।  
+२७ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये युद्धकाण्ड एकोनचत्वारिंशः सर्गः ।  
+३९ ॥ योजनद्वयमण्डलं योजनद्वयविस्तरम् ।  
+सत्त्वेन सत्त्वकार्योत्साहेन । अचलाग्रात्सुवेलाग्राद्गोपुरस्थले रावणावस्थितस्थाने ।
+
+तले भूतले । क्रीडायां तलाहतकन्दुको यथा द्रागुत्तिष्ठति तद्वत्समुत्थाय बाहुभ्यामाक्षिपत् । भूमाविति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+हतं च रावणं संख्ये दर्शनादवधारय इति रामसन्निधौ पूर्वं प्रतिज्ञातमर्थं साधयितुमुत्थितः सुग्रीवइत्याहपश्यतामित्यादिना ॥ पश्यतामित्यनादरे षष्ठी । अत्रानादरणमनुक्त्वा गमनं । सप्तम्यर्थेषष्ठीना । दर्शनात् दर्शनमात्रात् । क्रोधवेगेन कथं मत्स्स्वामिनोग्रे स्वयं राजोपचारेण तिष्ठति दुरात्मेति कोपातिशयेनेत्यर्थः । सत्त्वेन मनोबलेन । बलेन कायबलेन । पुप्लुवे गोपुरमुद्दिश्येति शेषः ॥ गोपुरस्थले स्थित्वेत्यन्वयः । अन्तरात्मना मनसा ॥ ७ -९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -393,6 +500,12 @@ Filled with a surge of wrath, and endowed with courage (_sattvena_) and strength
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Unterrified the Vánar stood, 
+And wroth, with wondrous hardihood,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -440,6 +553,21 @@ Pausing a _muhūrta_ and fixing him with his gaze, with a fearless inner spirit 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+The king in bitter words addressed, 
+And thus his scorn and hate expressed:
+
+'King of the giant race, in me 
+The friend and slave of Ráma see.
+
+Lord of the world, he gives me power 
+To smite thee in thy fenced tower.'
+
+While through the air his challenge rang, 
+At Rávan's face the Vánar sprang.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -492,6 +620,25 @@ be spared by me today, by the inspiring grace of Rama."
 
 Reconciling the juxtaposed titles in सखा दासोऽस्मि, both _Tilaka_ and _Bhūṣaṇa_ explain that Sugrīva is a friend in Rāma's gracious estimation but in his own heart a servant (रामाभिप्रायेण सखा, स्वाभिप्रायेण दास इति बोध्यम्). Govindarāja adds that by attributing his victory to Rāma's majesty (पार्थिवेन्द्रस्य तेजसा), Sugrīva avoids boastfulness (औद्धत्यं परिहरति) before tearing the famed crown from Rāvaṇa's head.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+९ ॥ पार्थिवेन्द्रस्य तेजसानुगृहीतेन मया न मोक्ष्यसे । रामाभिप्रायेण सखा, स्वाभिप्रायेण दास इति बोध्यम् ।  
+१० ॥ उत्पत्य । गोपुरादिति शेषः । तस्योपरि पुप्लुवे । पुत्यागत इत्यर्थः । चित्रमद्भुतं तत्प्रसिद्धं मुकुटमाकृष्य शिरसो गृहीत्वा भुवि पातयामास तत्पातयित्वा स्वयं भूमौ पपात ।  
+११ ॥ तूर्णमायान्तम् । पुनर्भुतलादिति शेषः । मे परोक्षमेव त्वं सुग्रीवः । इदानीं मदृष्ट्यग्रे हीनग्रीवो भविष्यसि ।  
+शोणितेन रुधिरेण रक्तवर्णौ देहौ ययोस्तौ परस्परं श्लिष्टौ श्लिष्टत्वादेव तौ च तौ निरुद्धचेष्टौ शाल्मलिकिंशुकाविव । पुष्पिताविति शेषः ।  
+१५ ॥ नियुद्धं बाहुयुद्धम् । विनम्य पादक्रमात्पादविक्षेपाद्धेतोः । गोपुरवेदिलग्नौ । भूपतितावित्यर्थः ।  
+१६ ॥ सालनिखातमध्ये प्राकारपरिखयोर्मध्ये । ऽनिघातः-ऽ इति पाठेऽप्ययमेवार्थः । अभिनिःश्वसन्तौ मुहूर्तं स्थित्वालिङ्ग्येत्यन्वयः ।  
+१७ ॥ बाहूरूपैर्योक्त्रै रज्जुभिः संयोजयामासतुर्बबन्धतुः । संरम्भः क्रोधः । शिक्षा नियूद्धाभ्यासः । बलं सहजं प्राणीयं तैः संयुक्तौ ।  
+१८ ॥ पोतौ बालः । संवेदनं प्रेरणम् ।  
+१९ ॥ व्यायामो नियुद्धोत्साहः ।  
+२० ॥ वारय-
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रामाभिप्रायेण सखा वस्तुतो दासोस्मीति भावः । मया मत्तः । औद्धत्यं परिहरति – पार्थिवेन्द्रस्य तेजसेति ॥ १० – ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -501,6 +648,18 @@ Reconciling the juxtaposed titles in सखा दासोऽस्मि, both
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Snatched from his head the kingly crown 
+And dashed it in his fury down.
+
+Straight at his foe the giant flew, 
+His mighty arms about him threw.
+
+With strength resistless swung him round 
+And dashed him panting to the ground,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -554,6 +713,12 @@ Having spoken thus, springing up suddenly, he leaped right upon him; snatching a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Unharmed amid the storm of blows 
+Swift to his feet Sugríva rose.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -609,6 +774,11 @@ Beholding him rushing swiftly at him, the night-stalker spoke to him: “Behind 
 **40.12 (Rāvaṇa's Wordplay on Sugrīva)**
 
 All three commentators unpack Rāvaṇa's menacing paronomasia on सुग्रीवः and हीनग्रीवः: in Rāvaṇa's absence (परोक्षं ममासन्निधाने) he bears the name Sugrīva, `he of the handsome neck' (शोभनग्रीवः), whereas in Rāvaṇa's presence (प्रत्यक्षे तु / मदग्रे) he will soon be rendered `bereft of his neck' (हीनग्रीवो भविष्यसि).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आयान्तं सुग्रीवमितिशेषः । परोक्षं ममासन्निधाने । त्वं सुग्रीवः शोभनग्रीवः । प्रत्यक्षं तु हीनग्रीवो भविष्यसीत्यर्थः ॥ १२ ॥
 </details>
 </details>
 
@@ -673,6 +843,11 @@ Having spoken thus and rising swiftly, he hurled him down onto the platform (_ta
 
 On कन्दुवत् समुत्थाय, _Tilaka_ and _Bhūṣaṇa_ explain that Sugrīva, thrown onto the gateway floor (तले गोपुरतले), bounces straight back up like a ball struck by the palm (क्रीडायां तलाहतकन्दुको यथा प्रागुत्तिष्ठति). Connecting verses 14 and 15 (श्लोकद्वयमेकान्वयम्), Govindarāja traces four sequential phases: sweating from the initial lock, bleeding from nail-gashes, immobilized in a clinch (निरुद्धचेष्टौ निस्पन्दौ), and standing apart red as flowering _śālmali_ and _kiṃśuka_ trees; both he and Rāma Varmā cite Amarakośa on अरत्नि (अरत्निस्तु निष्कनिष्ठेन मुष्टिना).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तले गोपुरतले । आक्षिपत् अपातयत् । कन्तुवत्समुत्थाय कन्तुकवज्झटित्युत्पत्येत्यर्थः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -684,6 +859,20 @@ On कन्दुवत् समुत्थाय, _Tilaka_ and _Bhūṣaṇa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Again in furious fight they met: 
+With streams of blood their limbs were wet,
+
+Each grasping his opponent's waist. Thus with their branches interlaced,
+
+Which, crimson with the flowers of spring, 
+From side to side the breezes swing,
+
+In furious wrestle you may see 
+The Kins'uk and the Seemal tree.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -708,6 +897,11 @@ On कन्दुवत् समुत्थाय, _Tilaka_ and _Bhūṣaṇa
 
 Their limbs mutually drenched with sweat, their bodies mutually crimsoned with blood, their movements mutually locked in tight embrace, they stood mutually like blooming _śālmali_ and _kiṃśuka_ trees.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परस्परमित्यादि श्लोकद्वयमेकान्वयम् ॥ आरम्भे दृढपरीरम्भेण स्वेद सिक्तगात्रौ । ततः खरतरनखक्षतेन शोणितलिप्त शरीरौ । ततो दृढालिष्टतया निरुद्धचेष्टौ निष्पन्दौ । ततः परस्परत्यागे कुसुमितशाल्मलीकिंशुकाविव स्थितौ । तौ वानरराक्षसेन्द्रौ । मुष्टिप्रहारैः । मुष्टीनां व्यथायां तलप्रहारैः । तत्पीडायां अरनिघातैः निष्कनिष्ठमुष्टियुक्तप्रकोष्ठप्रहारैः । अरत्निस्तु निष्कनिष्ठेन मुष्टिना इत्यमरः । तद्बाधायां कराग्रघातैः । असह्यरूपं अत्यन्तासां । प्रशंसायां रूपप्प्रत्ययः । युद्धं चक्रतुः ॥ १४ – १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -719,6 +913,12 @@ Their limbs mutually drenched with sweat, their bodies mutually crimsoned with b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+They fought with fists and hands, alike 
+Prepared to parry and to strike.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -783,6 +983,15 @@ With blows of their fists, slaps of their palms, strikes of their cubits (_aratn
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Long time the doubtful combat, waged 
+With matchless strength and fury, raged.
+
+Each fiercely struck, each guarded well, 
+Till, closing, from the tower they fell,
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] कृत्वा नियुद्धं भृशमुग्रवेगौ  
@@ -832,6 +1041,11 @@ Having waged close wrestling (_niyuddham_) fiercely for a long time in the middl
 
 Glossing नियुद्धम् as bare-armed wrestling (बाहुयुद्धम्), Govindarāja explains पादक्रमाद् गोपुरवेदिलग्नौ as stepping back foot by foot to hold the gateway ledge while watching for an opening. All three commentators interpret सालनिखातमध्ये as the space between the city wall and the moat (प्राकारपरिखयोर्मध्ये), while Govindarāja defends his reading भूतलमस्पृशन्तौ as springing back up through extreme agility (लाघवातिशयेन) almost without touching the ground.
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कृत्वेत्यादिसार्धश्लोक एकान्वयः ॥ नियुद्धं मल्लयुद्धं बाहुयुद्धं वा । नियुद्धं बाहुयुद्धं स्यात् इत्यमरः । गोपुरवेदिमध्ये चिरं कालं नियुद्धं कृत्वा । तत उत्क्षिप्य परस्परमूर्ध्वं क्षिप्त्वा । आक्षिप्य आकृष्य । परस्परंदेहौ विनम्य विनाम्य । पादक्रमात् पादविन्यासविशेषात् । गोपुरवेदिलग्नौ पदात्पदं पश्चाच्चलित्वा पुनर्युद्धार्थमवसरप्रतीक्षतया गोपुरवेदिकायां निश्चलंस्थितावित्यर्थः । आविध्य बाहुभ्यां संवेष्टय । विलग्नदेहौ लिष्टदेहौ सन्तौ । सालनिखातयोः प्राकारपरिखयोर्मध्ये पेततुः ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -843,6 +1057,12 @@ Glossing नियुद्धम् as bare-armed wrestling (बाहुयु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+And, grasping each the other's throat, 
+Lay for an instant in the moat,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1077,6 +1297,12 @@ On जातदंष्ट्रौ and गजेन्द्रपोतौ, _
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+Then rose, and each in fiercer mood 
+The sanguinary strife renewed.
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] उद्यम्य चान्योन्यमधिक्षिपन्तौ  
@@ -1132,6 +1358,12 @@ Lifting and hurling each other down, they moved through many a course of combat;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Well matched in size and strength and skill 
+They fought the dubious battle still.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1250,6 +1482,12 @@ Glossing मार्जाराविव भक्षार्थेऽवत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Griffith</summary>
+
+While sweat and blood their limbs bedewed 
+They met, retreated, and pursued:
+</details>
+
 <details><summary>मूलम्</summary>
 
 [^non-baroDa-CE] मण्डलानि विचित्राणि स्थानानि विविधानि च ।  
@@ -1282,6 +1520,11 @@ Glossing मार्जाराविव भक्षार्थेऽवत�
 **40.23–24 (Bharata's Classical Stances and Courses)**
 
 Connecting verses 23–26 into a four-verse syntactic cluster (चतुःश्लोक्येकान्वया), _Tilaka_, _Śiromaṇi_, and _Bhūṣaṇa_ quote Bharata's _Nāṭyaśāstra_ defining the four _maṇḍalas_ (चारि, करण, खण्डमण्डल, and महामण्डल) and the six warrior stances (वैष्णवं समपादं च वैशाखं मण्डलं तथा । प्रत्यालीढमथालीढं स्थानान्येतानि षड्नृणाम्), along with zigzag _gomūtraka_ footwork (गोमूत्ररेखाकारकुटिलगमनानि) and parrying blows (स्थानचलनेन प्रहाराणां मोघकरणम्).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विचित्राणि मण्डलानि चारिकरणखण्डमहामण्डलाख्यमण्डलभेदात् । तानि तु—ऽएकपादप्रचारेण चारिसंज्ञं तु मण्डलम् । द्विपादक्रमणं यत्र करणाख्यं तु मण्डलम् ॥ करणानां समायोजात्खण्डमण्डलमोरितम् । खण्डैस्त्रिभिश्चतुर्भिर्वा महामण्डलमीरितम् ॥ ऽ इति भरतोक्तानि । विविधानि स्थानानि । ऽवैष्णवं समपादं च वैशाखं मण्डलं तथा । प्रत्यालीढमनालीढं स्थानान्येतानि षण्णृणाम् ॥ ऽ इति भरतोक्तानि । पादयोः पूर्वापरविक्षेपतिर्यग्विक्षेपादिविन्यासविशेषरूपाणीति तीर्थः । गोमूत्रकाणि गोमूत्ररेखाकारकुटिलगमनानि चित्राणि गतप्रत्यागतानि नानाप्रकारापसर्पणोपसर्पणानि ।
 </details>
 </details>
 
@@ -1371,6 +1614,13 @@ and by letting go or stealing away.
 
 Concluding the catalogue of martial movements, _Tilaka_, _Śiromaṇi_, and _Bhūṣaṇa_ define each technical term: अभिद्रवणम् is a frontal charge (अभिमुखत्वेन शीघ्रगमनम्), आप्लावम् a frog-like leap (मण्डूकवद्गमनम्), परावृत्तम् turning the back, अपावृत्तम् sidestepping (पार्श्वतोऽपसरणम्), अपद्रुतम् darting low with bent body to seize the opponent's knees (परस्परजान्वादिग्रहायावनतकायतया धावनम्), and उपन्यस्तम्/अपन्यस्तम् extending or withdrawing the arms to grapple or evade a hold.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अभिद्रवणमभिमुखेन शीघ्रममनम् । आप्लवनमीषदीषद्भ्रमनम् । अवस्थानं कृत्वाकृत्वा गमनमिति यावत् । सविग्रहमवस्थानं विगृह्याभिमुख्येनावस्थानम् । परावृत्तं पराङ्मुखगमनम् । अपावृत्तं पार्श्वतोऽपसरणम् । अपद्रुतं परस्परजान्वादिग्रहायावनतकायतया धावनम् । अवप्लुतं प्रतिभटं पादेन प्रहर्तुमभिगमनम् ।
+
+उपन्यस्तं परेण स्वबाह्वोरग्रहाय स्वोरःसमीपस्थानम् । अपन्यस्तं प्रतिभटबाहुग्रहणार्थं स्वबाहुप्रसारणम् । कुर्वन्तौ तौ विचेतुरित्यन्वयः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1382,6 +1632,18 @@ Concluding the catalogue of martial movements, _Tilaka_, _Śiromaṇi_, and _Bh�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Each stratagem and art they tried, 
+Stood front to front and swerved aside.
+
+His hand a while the giant stayed 
+And called his magic to his aid.
+
+But brave Sugríva, swift to know 
+The guileful purpose of the foe,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1443,6 +1705,13 @@ confounded there alone.
 
 Rāma Varmā notes that Rāvaṇa turns to illusion (मायाबलम्) only when unable to free himself from Sugrīva by physical might (सुग्रीवादात्मानं शक्त्या मोचयितुमशक्यत्वावसरे). Govindarāja remarks that Rāvaṇa's very resort to sorcery establishes the victory of Sugrīva, who fought strictly by the rules of fair combat (रावणस्य मायाबलोपक्रम एव नियमैर्युध्यमानस्य सुग्रीवस्य जय इति ज्ञेयम्), glossing जितकाशी as `shining with victory' (जितेन जयेन काशते), while _Tilaka_ and _Śiromaṇi_ render it `master of his breath' (जितश्वासः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एतस्मिन्नन्तरे सुग्रीवादात्मानं बलतो मोचयितुमशक्यत्वावसरे मायाबलमारब्धुमुपसंपेदे उपचक्रमे । तमुपक्रान्तमायं ज्ञात्वा ।
+
+जितकाशी जितश्वासः । वञ्चितः क्व गत इत्यज्ञातहरिराजगमनः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1454,6 +1723,11 @@ Rāma Varmā notes that Rāvaṇa turns to illusion (मायाबलम्) o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Gained with light leap the upper air. And breath and strength and spirit then;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1517,6 +1791,11 @@ Then that lord of the foremost monkeys, the son of the Sun (_arka-sūnuḥ_), ha
 
 While _Tilaka_ notes the _ārṣa_ form निशिचरपतिम् (निशिचरेत्यार्षम्), Govindarāja highlights the poetic propriety of the epithet अर्कसूनुः (`son of the Sun'): belonging to the solar lineage, Sugrīva effortlessly leaps across his father's sky (स्वस्यादित्यवंशत्वकथनादाकाशमुत्पतनेनालङ्घयत्), stands modestly among the monkey ranks (विनयेन स्वातिशयमप्रकाशयन्), and stations himself beside Rāma (रामपार्श्वं जगाम) rather than in front, feeling shy that he returned without Rāvaṇa's severed head (रावणशिरोऽनादायागतोऽहं कथमस्याग्रे तिष्ठेयमिति पार्श्वे स्थितः).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्राप्ता सङ्ग्रामकीर्तिर्येन । तदेव दर्शयति—निशिचरपतिमाजौ श्रमेण योजयित्वेति । निशिचरेत्यार्षम् । अतिविशालं गगनमतिदूरं लङ्घयित्वेत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1528,6 +1807,12 @@ While _Tilaka_ notes the _ārṣa_ form निशिचरपतिम् (न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+Then, joyous as for victory won, 
+Returned to Raghu's royal son.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1583,6 +1868,11 @@ honoured by the monkey leaders and delighted, rejoined the army.
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having thus accomplished that feat there, the son of Savitṛ, swift as the wind, entered the army filled with joy, heightening the battle-ardor of the prince of the Raghu race and honored by the chiefs of the tree-coursing hosts.
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+उक्तमर्थमुपसंहरति—स इति । तरुमृगा वानरास्तद्गणमुख्या हनूमदादयः ।
 </details>
 </details>
 

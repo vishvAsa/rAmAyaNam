@@ -84,6 +84,26 @@ _________________
 
 “Hear me, all of you—blessings upon you (_bhadraṃ vaḥ_)—and do not turn your minds otherwise (_mā kurudhvaṃ mano ’nyathā_): hear what talk circulates among the citizens concerning me and Sītā (_paurāṇāṃ mama sītāyāṃ yādṛśī vartate kathā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अथ स्वाचिकीर्षितकथनाय भ्रात्रानयनम्—विसृज्य त्विति । निश्चित्य कर्तव्यमिति शेषः ।  
+३ ॥ वर्धयित्वा । जयाशिषेति शेषः । मा चिरम् । विलम्बो न कार्य इत्यर्थः ।  
+५ ॥ भरतमन्तिकात् । भरतसमीपं प्राप्येत्यर्थः । कृताञ्जलिः । भरतायेति शेषः ।  
+१० ॥ शिरसा वन्द्य धरणीं शिरसा धरणीं प्राप्य । रामाय वन्दित्वेत्यर्थः ।  
+१३ ॥ मह्यं मम जीवितमेतेषु स्थितमिति शेषः ।  
+१४ ॥ सग्रहं सोपरागम् ।  
+१८ ॥ भवद्भिः कृतं संपादितम् ।  
+१९ ॥ कृतशास्त्रार्था अनुष्ठितशास्त्रार्थानुष्ठानाः । मदर्थो वक्ष्यमाणः । अन्वेष्टव्योऽनुसरणीयः ।  
+२१ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे चतुश्चत्वारिंशः सर्गः ।  
+४४ ॥ अथ हेतुकथनपूर्वं लक्ष्मणस्य सीताविसर्जने विनियोगः—तेषामिति ।  
+अन्यथा मा कुरुध्वम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मा कुरुध्वं मनोन्यथा । मदभिप्रायाननुकूलं मा कुरुध्वमित्यर्थः । तमेवाभिप्रायमा -विष्करोति-पौराणामित्यादि । सीतायां विषये यादृशी कथा वर्तते तां कथां मत्सकाशात् शृणुतेत्यन्वयः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -117,6 +137,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “An immense calumny from the citizens and likewise from the countryside (_paurāpavādaḥ sumahāṃs tathā janapadasya ca_)—a loathsome rumor (_bībhatsā_)—prevails against me (_vartate mayi_), and it cuts into my very vitals (_sā me marmāṇi kṛntati_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तां कथामह-पौरापवाद इति । पौराणां मयि मद्विषये बीभत्सा कुत्सा वर्तते सा मे मम मर्माणि कृन्तति ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+का कथा वर्तत इत्यत्राह- पौरापवाद इत्यादि ॥ मयि मद्विषये बीभत्सा कुत्सा वर्तते सा मम सर्वमर्माणि कृन्तति ॥ ३-१० ॥
 </details>
 </details>
 
@@ -211,6 +241,11 @@ _________________
 
 “There, regarding Janaka’s daughter (_janakasya sutāṃ prati_), this thought arose in my mind (_me buddhir utpannā_): ‘How can I bring back to the city (_ānayeyaṃ kathaṃ purīm_) this Sītā who has dwelt here [in Laṅkā] (_atroṣitām imāṃ sītām_)?’
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कथमानयेयं न कथमपि ।
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -258,6 +293,13 @@ Affirming Sītā’s spotless purity—attested by Agni, Vāyu, Moon, Sun, and I
 
 **8:** “The Moon and Sun also proclaimed (_candrādityau ca śaṃsete_) Janaka’s daughter sinless (_apāpāṃ janakātmajām_) before the assembly of the gods (_surāṇāṃ sannidhau_) and of all the sages (_ṛṣīṇāṃ caiva sarveṣām_) of old.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सीताया अपापतां प्रख्यापयति भ्रातृभ्यः - प्रत्ययार्थमिति । देवानां संनिधाविति शेषः ।
+
+ऋषीणां चेति । संनिधावित्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -288,6 +330,11 @@ Affirming Sītā’s spotless purity—attested by Agni, Vāyu, Moon, Sun, and I
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Thus proved of spotless conduct (_evaṃ śuddha-samācārā_), she was placed into my hand (_mama haste niveśitā_) by great Indra (_mahendreṇa_) in the island of Laṅkā before the gods and Gandharvas (_deva-gandharva-sannidhau_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+लङ्काद्वीपे महेन्द्रेणेति । ऽलङ्काद्वीपे तदाग्निनाऽ इति पाठान्तरम् ।
 </details>
 </details>
 
@@ -351,6 +398,18 @@ Affirming Sītā’s spotless purity—attested by Agni, Vāyu, Moon, Sun, and I
 
 “Yet this immense reproach and sorrow now weigh upon my heart (_ayaṃ tu me mahān vādaḥ śokaś ca hṛdi vartate_)—this mighty scandal of the citizens and likewise of the countryside (_paurāpavādaḥ sumahāṃs tathā janapadasya ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+अयं त्विति । प्राक्प्रतिपादितरीत्या तत्त्वार्थेऽन्यस्मिन्स्थितेऽपीति शेषः । महान्वादो वर्तते निन्दा वर्तते । तच्छ्रवणाच्छोकश्च हृदि वर्तते ।
+
+कोऽसौ वादस्तत्राह-पौरेति । सीताविषया पौरनिन्दा भूतस्य प्राणिनः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महान्वाद इति । वर्तत इति शेषः। शोकश्चेति । तच्छ्रवणादिति शेषः । कोयं वाद इत्यत्राह – पौरेत्यादि ॥ ११ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -384,6 +443,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Any being whatsoever in the world whose ill repute is sung abroad (_akīrtir yasya gīyeta loke bhūtasya kasyacit_) surely falls into the lowest worlds (_pataty evādhamāṃl lokān_) for as long as that rumor is proclaimed (_yāvac chabdaḥ prakīrtyate_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शब्दोऽकीर्तिबोधकः । अधमांल्लोकान्निरयान् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भूतस्य प्राणिनः । शब्दः अकीर्तिबोधकः ॥ १२-१४ ॥
 </details>
 </details>
 
@@ -486,6 +555,16 @@ Declaring that great souls live for renown and that he would sacrifice even his 
 
 “Therefore, behold me fallen into an ocean of grief (_paśyantu patitaṃ śoka-sāgare_); for I see no sorrow that has ever been (_na hi paśyāmy ahaṃ bhūtaṃ kiñcid duḥkham_) greater than this (_ato ’dhikam_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शोकसागरेऽकीर्तिजे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भूतं उत्पन्नम् ॥ १५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -520,6 +599,16 @@ _________________
 
 “Tomorrow at dawn, O Saumitri (_śvas tvaṃ prabhāte saumitre_), mount the chariot driven by Sumantra (_sumantrādhiṣṭhitaṃ ratham āruhya_), help Sītā aboard (_sītām āropya_), and leave her beyond the borders of the realm (_viṣayānte samutsṛja_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भूतमुत्पन्नम्, अत एतदकीर्तिजात् । अतः श्वः प्रभाते त्वं रथमारुह्य विषयान्ते स्वदेशात्परतः सीतामुत्सृज ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विषयान्ते स्वदेशाद्बहिः ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -550,6 +639,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “On the far bank of the Gaṅgā (_gaṅgāyās tu pare pāre_) stands the hermitage of the high-souled Vālmīki (_vālmīkes tu mahātmanaḥ_), splendid as a celestial abode (_āśramo divya-saṅkāśaḥ_), situated along the bank of the Tamasā (_tamasā-tīram āśritaḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तमसासंज्ञं नदीद्वयमयोध्या समीपे गङ्गावाक्तत्परपारे च । दिव्यसंकाशो दिव्यदेशसदृशः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तं विशेषयति-गङ्गाया इत्यादि ॥ १७-१९ ॥
 </details>
 </details>
 
@@ -598,6 +697,16 @@ _________________
 
 **19:** “Nor am I to be argued against in this matter regarding Sītā in any way (_na cāsmin prativaktavyaḥ sītāṃ prati kathañcana_); therefore go, O Saumitri (_tasmāt tvaṃ gaccha saumitre_), and let no deliberation be made herein (_nātra kāryā vicāraṇā_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सीतां प्रति सीतापरित्यागमुद्दिश्य ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मह्यं मम । भुजाभ्यामिति वीरवचनम् ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -628,6 +737,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For extreme displeasure would be mine if this command were obstructed by you (_aprītir hi parā mahyaṃ tvayaitat prativārite_); indeed, I bind you all by an oath upon my two arms and my life (_śāpitā hi mayā yūyaṃ bhujābhyāṃ jīvitena ca_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मह्यं ममैतत्प्रतिवारिते । एतस्य प्रतिवारणे इत्यर्थः ।
 </details>
 </details>
 
@@ -665,6 +779,19 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Whosoever should speak amidst my words to dissuade me in any way (_ye māṃ vākyāntare brūyur anunetuṃ kathañcana_) shall verily be deemed my perpetual foes (_ahitā nāma te nityam_) for thwarting my desired resolve (_mad-abhīṣṭa-vighātanāt_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऽभुजाभ्याम्ऽ इति पाठेऽपि पादाभ्यामित्येवार्थः । ये वाक्यान्तरेऽस्मद्वाक्यमध्ये मामनुनेतुं ब्रूयुस्ते मदभीष्टविघातनान्नित्यं
+
+मदभिप्रायाननुकूलभावं मा कुरुध्वमित्यर्थः । तमेवाभिप्रायमाह-पौराणामिति । सीताविषये पौराणां यादृशी कथा वर्तते तां मत्तः शृणुतेति संबन्धः ।  
+१६ ॥ क्व विषयान्तरे तत्राह - गङ्गाया इति । परे पारे गङ्गोल्लङ्घनलभ्ये पारे ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वाक्यान्तरे अस्मद्वाक्यमध्ये । अनुनेतुं ये ब्रूयुस्ते शापिता इति पूर्वेणान्वयः ॥ २१ ॥
 </details>
 </details>
 
@@ -728,6 +855,13 @@ _________________
 
 “Earlier she said to me (_pūrvam ukto ’ham anayā_), ‘May I behold the hermitages along the bank of the Gaṅgā (_gaṅgātīre ’ham āśramān paśyeyam iti_)’—let that wish of hers now be fulfilled (_tasyāś ca kāmaḥ saṃvartyatām ayam_)!”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+फलितमाह-मानयन्त्विति ॥ २२ ॥
+
+कथमिदं नृशंसत्वं सोढुं शक्यमित्यत्राह-पूर्वमित्यादि । संवर्त्यतां अनुष्ठीयताम् ॥ २३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -771,6 +905,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Having spoken thus (_evam uktvā tu kākutsthaḥ_), that righteous-souled prince (_sa dharmātmā_), his face veiled with tears (_bāṣpeṇa pihitānanaḥ_), entered his inner palace (_praviveśa_) attended by his brothers (_bhrātṛbhiḥ parivāritaḥ_); with grief clinging fast to his heart (_śoka-saṃlagna-hṛdayaḥ_), he sighed deeply like a mighty elephant (_niśaśvāsa yathā dvipaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भ्रातृभिः परिवारितः प्रविवेशेति । भ्रातॄन विसृज्य स्ववेश्म प्रविवेशेत्यर्थः ॥ २४-२५ ॥
 </details>
 </details>
 

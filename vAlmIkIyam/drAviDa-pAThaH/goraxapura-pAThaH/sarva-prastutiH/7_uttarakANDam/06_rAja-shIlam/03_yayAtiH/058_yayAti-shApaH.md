@@ -81,6 +81,11 @@ While Rāma was speaking thus (_evaṃ bruvati rāme tu_), Lakṣmaṇa, slayer 
 
 “Great, wondrous, and astonishing (_mahad adbhutam āścaryam_) is this ancient episode of Videha (_videhasya purātanam_), O tiger among kings (_rājaśārdūla_), that transpired between Vasiṣṭha and Nimi (_vasiṣṭhasya nimes saha_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुण्यश्रवणत्वेन महदद्भुतं । आश्चर्यादण्याश्चर्यमित्यर्थः । निमेः सहेति । प्रसङ्ग इति शेषः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -111,6 +116,11 @@ While Rāma was speaking thus (_evaṃ bruvati rāme tu_), Lakṣmaṇa, slayer 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Yet Nimi, a heroic kṣatriya (_kṣatriyaḥ śūraḥ_) and especially consecrated for sacrifice (_viśeṣeṇa ca dīkṣitaḥ_), did not practice forbearance (_na kṣamāṃ kṛtavān rājā_) toward the great-souled Vasiṣṭha (_vasiṣṭhasya mahātmanaḥ_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महात्मनि वसिष्ठे विषये कथं धार्मिकः निमिः अमर्षं चकारेति पृष्ठवन्तं लक्ष्मणं प्रति ययातिक्षमाकथनं आम्रान्पृष्टः कोविदारानाचष्टे इति न्यायं कथं नानुसरेत् । मैवं महान् दोषः । चिन्तायाः अकर्तव्याभिप्रायात् । गुणवतो गुणकीर्तनस्य ॥ ३-५ ॥
 </details>
 </details>
 
@@ -179,6 +189,11 @@ Thus addressed by him (_evam uktas tu tenāyam_), the glorious bull among kṣat
 **5:** Rāma, foremost of those who give delight (_rāmo ramayatāṃ śreṣṭhaḥ_), spoke to his brother of blazing splendor (_bhrātaraṃ dīpta-tejasam_): “Forbearance is not seen everywhere among men, O hero (_na sarvatra kṣamā vīra puruṣeṣu pradṛśyate_)!
 
 **6:** “How unbearable wrath was endured by Yayāti (_duḥsaho roṣo yathā kṣānto yayātinā_), O Saumitri, keeping to the path aligned with goodness (_sattvānugaṃ puraskṛtya_)—listen to that with collected mind (_tan nibodha samāhitaḥ_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथा येन प्रकारेण । सत्त्वानुगं सत्त्वगुणानुमतं । मार्गमिति शेषः । तं प्रकारं निबोध ॥ ६-७ ॥
 </details>
 </details>
 
@@ -249,6 +264,11 @@ Rāma introduces Nahuṣa’s son King Yayāti and his two peerless wives—the 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “One of them, held in highest honor by that royal sage, son of Nahuṣa (_rājarṣer nāhuṣasya puraskṛtā_), was Śarmiṣṭhā by name, a Daitya maiden (_daiteyī_), daughter of Vṛṣaparvan (_duhitā vṛṣaparvaṇaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पुरस्कृता पूजिता । दैतेयी दितेः पौत्री ॥ ८ ॥
 </details>
 </details>
 
@@ -517,6 +537,11 @@ Declaring that they should enter fire together—or else let him die alone rathe
 
 “And seeing her utterly unlike her natural self (_aprakṛti-sthām_), devoid of cheer (_aprahṛṣṭām_), and bewildered in mind (_acetanām_), the father spoke these words to his daughter: ‘What is this (_kim etad iti cābravīt_)?’
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अप्रकृतिस्थां अस्वस्थां । अप्रहृष्टां हर्षरहितां । अचेतनां क्षुभितचित्ताम् ॥ १७-१८ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -562,6 +587,11 @@ Repeatedly questioned by her radiant father, an enraged Devayānī threatens to 
 
 **19:** “Fire, sharp poison, or water (_agniṃ viṣaṃ tīkṣṇam apo vā_), O foremost of sages (_munisattama_)—I shall swallow or enter them (_bhakṣayiṣye pravekṣyāmi_), for I cannot endure to live (_na tu śakṣyāmi jīvitum_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अग्निं प्रवेक्ष्यामि विषं भक्षयिष्य इति संबन्धः ॥ १९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -593,6 +623,11 @@ Repeatedly questioned by her radiant father, an enraged Devayānī threatens to 
 
 “Do you not realize (_na ... avajānīṣe_) that I am afflicted and humiliated (_duḥkhitām avamānitām_)? Through contempt shown to the tree (_vṛkṣasyāvajñayā_), O brahmin, those that live upon the tree are cut down (_chidyante vṛkṣa-jīvinaḥ_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+दुःखितामवमानितां नावजानीषे न जानीषे न जानासि । अवोपसर्गो धात्वर्थमात्रे वर्तते । अन्यापदेशेनाह-वृक्षस्येति । वृक्षस्यावज्ञया छेदनादिना वृक्षजीविनः पत्रपुष्पादयछिद्यन्ते ॥ २० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -623,6 +658,11 @@ Repeatedly questioned by her radiant father, an enraged Devayānī threatens to 
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Out of contempt for you, O Bhārgava (_avajñayā ca ... bhārgava_), and despising me (_paribhūya ca_), the royal sage shows disregard toward me (_mayy avajñāṃ prayuṅkte hi_) and holds me in no esteem (_na ca māṃ bahu manyate_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तदेवोपपादयति-अवज्ञयेत्यादि । हे भार्गव । राजर्षिस्त्वय्यवज्ञया हेतुभूतया मां परिभूय मय्यवज्ञां प्रयुङ्क्ते । अवज्ञाय सराजर्षिः परिभूय च भार्गवमिति पाठे भार्गवविषयावमानबहुमानाभ्यां मय्यवज्ञानबहुमानभावं करोतीत्यर्थः ॥ २१-२५ ॥
 </details>
 </details>
 

@@ -53,6 +53,11 @@ _________________
 
 Hearing that speech of the great-souled Śatrughna (_tac chrutvā bhāṣitaṃ tasya śatrughnasya mahātmanaḥ_), he summoned up fierce fury (_krodham āhārayat tīvram_) and cried out, “Stand! Stand!” (_tiṣṭha tiṣṭheti cābravīt_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ लवणवधः तच्छ्रुवेत्यादि ॥ १-९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -86,6 +91,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Clapping palm fiercely against palm (_pāṇau pāṇiṃ viniṣpiṣya_) and gnashing his teeth (_dantān kaṭakaṭāyya ca_), Lavaṇa challenged that tiger among the Raghus again and again (_lavaṇo raghu-śārdūlam āhvayām āsa cāsakṛt_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कटकटाय्य कटकटाशब्दवतः कृत्वा ।
 </details>
 </details>
 
@@ -260,6 +270,11 @@ _________________
 
 “Today an arrow sped from my arm, its tip resembling a thunderbolt (_adya mad-bāhu-niṣkrāntaḥ śaro vajra-nibhānanaḥ_), shall penetrate your heart as a ray of the sun enters a lotus (_pravekṣyate te hṛdayaṃ padmam aṃśur ivārkajaḥ_)!”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वज्रनिभाननो वज्रायुधसमाग्रभागः । अंशुः किरणः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -362,6 +377,11 @@ _________________
 
 And the brilliant Śatrughna, with straight-jointed arrows (_śatrughnaś cāpi tejasvī ... nata-parvabhiḥ_), cut each one of those many oncoming trees to pieces with three or four shafts (_vṛkṣān āpatato bahūn tribhiś caturbhir ekaikaṃ ciccheda_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एकैकमिति । वृक्षमिति शेषः ॥ १०-१३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -429,6 +449,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Then, bursting into laughter, the mighty Lavaṇa lifted up a tree (_tataḥ prahasya lavaṇo vṛkṣam udyamya vīryavān_) and struck the hero squarely upon the head (_śirasy abhyahanac chūram_); his limbs going limp, Śatrughna fell into a swoon (_srastāṅgaḥ sa mumoha vai_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्रस्ताङ्गो गलिता-
 </details>
 </details>
 
@@ -519,6 +544,24 @@ _________________
 
 **15:** Nor did he take up the trident, beholding him felled upon the earth (_nāpi śūlaṃ prajagrāha taṃ dṛṣṭvā bhuvi pātitam_); instead, concluding ‘He is dead!’ (_tato hata iti jñātvā_), he gathered up those carcasses of prey (_tān bhakṣān samudāvahat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+१४ ॥ मयावज्ञां पुरतः कृत्वा यूयं विशेषतः क्षान्ता इत्यनुकर्षः ।  
+१५ ॥ भूताश्च भविष्याश्च यूयं वर्तमानाश्च पुरुषाधमाः सर्वेऽपि मे मया निहताः । सुकरहननत्वं वर्तमानेषु व्यङ्ग्यम् । परे तृणं यथा तथा परिभूताश्च । मांधातृपरिभवेन परिभूता इति युष्मास्ववज्ञां कृत्वा इतः पूर्वं भवन्तो न हता इति भावः ।  
+१७ ॥ तुभ्यं त्वां हन्तुं यादृशमायुधं ममेप्सितं तादृशं यावत्सज्जये सज्जं करोमि । त्वं तावत्तिष्ठेति शेषः ।  
+१८ ॥ प्रसरमवकाशम् ।  
+२० ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डेऽष्टषष्टितमः सर्गः ।  
+६८ ॥ अथ लवणवधः—तदिति ।
+
+मम मातृष्वसुर्भ्राता । कुम्भीनसीसंबन्धतः शूर्पणखास्य मातृष्वसा तद्भ्राता रावणः ।  
+लब्धान्तरं शूलग्रहणाय स्वगृहप्रवेशं प्रति लब्धावकाशमपि ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+लब्धान्तरमपि शूलग्रहणं प्रति लब्धावकाशमपीत्यर्थः ॥ १४-१८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -587,6 +630,11 @@ _________________
 
 Then he took up that supreme, divine, unfailing arrow (_tato divyam amoghaṃ taṃ jagrāha śaram uttamam_), blazing with dreadful radiance (_jvalantaṃ tejasā ghoram_) and filling all ten quarters of space (_pūrayantaṃ diśo daśa_),
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूरयन्तं दिशो दश । स्वतेजसेति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -620,6 +668,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Thunderbolt-tipped and swift as the thunderbolt (_vajrānanaṃ vajra-vegam_), comparable to Mounts Meru and Mandara (_meru-mandara-sannibham_), bent low at all its joints (_nataṃ parvasu sarveṣu_) and unconquered in all battles (_saṃyugeṣv aparājitam_),
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+गौरवेण मेरुमन्दरसंनिभम् ।
 </details>
 </details>
 
@@ -663,6 +716,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Its shaft anointed with blood as with sandalwood paste (_asṛk-candana-digdhāṅgam_), beautifully feathered and swift-winged (_cāru-patraṃ patatriṇam_), splitter of dānava lords, mighty mountains, and asuras (_dānavendrācalendrāṇām asurāṇāṃ ca dāraṇam_)—
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+असृग्भैश्चन्दनैर्लिप्ताङ्गं पतत्रिणं बाणम् । दानवेन्द्ररूपाणामचलेन्द्राणाम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+असृक्चन्दनदिग्धाङ्गं असृग्रूपैश्चन्दनैः लिप्तदेहं । पतत्रिणं बाणं । दानवेन्द्ररूपाः अचलेन्द्राः तेषां दारणम् ॥ १९-२६ ॥
 </details>
 </details>
 
@@ -726,6 +789,11 @@ Beholding that arrow blazing like the fire of Time risen at the end of an age (_
 
 Together with gods, asuras, gandharvas, sages, and hosts of apsarases (_sa-devāsura-gandharvaṃ munibhiḥ sāpsaro-gaṇam_), the entire universe, sorely distressed, approached the Grandfather [Brahmā] (_jagad dhi sarvam asvasthaṃ pitāmaham upasthitam_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मुनिभिः । सहितमिति शेषः । पितामहं चतुर्मुखं ब्रह्माणम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -777,6 +845,11 @@ They addressed the Lord of the lords of the gods, the boon-giving Great-Grandfat
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Never before has anything like this been seen or heard, O Great-Grandfather (_nedṛśaṃ dṛṣṭa-pūrvaṃ ca na śrutaṃ prapitāmaha_); this bewildered terror of the gods concerns the destruction of the worlds (_devānāṃ bhaya-sammoho lokānāṃ saṅkṣayaṃ prati_)!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+नेदृशं दृष्टपूर्वं न श्रुतं वा लोकानां संक्षयं प्रति । लोकक्षयो भवेत्किमिति भयसंमोहः ।
 </details>
 </details>
 
@@ -840,6 +913,11 @@ Brahmā reveals that the dazzling arrow held by Śatrughna is none other than Vi
 
 “For the slaying of Lavaṇa in battle, an arrow has been taken up by Śatrughna (_vadhāya lavaṇasyājau śaraḥ śatrughna-dhāritaḥ_); it is by its radiance that all of us are bewildered, O foremost of gods (_tejasā tasya sammūḍhāḥ sarve smaḥ sura-sattamāḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+शत्रुघ्नधारितः । तेन धृत इत्यर्थः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -865,6 +943,11 @@ Brahmā reveals that the dazzling arrow held by Śatrughna is none other than Vi
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “This is the eternal, fiery-natured arrow of the Primal Lord, the Maker of the worlds (_eṣa pūrvasya devasya loka-kartuḥ sanātanaḥ śaras tejomayo vatsāḥ_), O dear ones, from which this terror has indeed arisen (_yena vai bhayam āgatam_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एषो पूर्वस्येति । पूर्वस्य लोककर्तुर्देवस्यैष शरः । आर्षः संधिः ।
 </details>
 </details>
 
@@ -892,6 +975,16 @@ Brahmā reveals that the dazzling arrow held by Śatrughna is none other than Vi
 
 “This very great arrow was created by that great-souled one (_eṣa vai ... mahāśaraḥ sṛṣṭo mahātmanā tena_) on account of Kaiṭabha and Madhu (_kaiṭabhasyārthe madhunaś ca_), for the destruction of those two daityas (_vadhārthe daityayos tayoḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तेन भगवतेत्यर्थः । तमेवं तेजोमयं शरमेको विष्णुरेव प्रजानाति । तदपरमूर्तित्वात् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तेन भगवतेत्यर्थः ॥ २७ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -918,6 +1011,16 @@ Brahmā reveals that the dazzling arrow held by Śatrughna is none other than Vi
 
 “Viṣṇu alone truly knows this fiery-natured arrow (_eka eva prajānāti viṣṇus tejomayaṃ śaram_); this very form is the primal body of that great-souled Viṣṇu (_eṣā eva tanuḥ pūrvā viṣṇos tasya mahātmanaḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह—एषा एवेति । असंधिरार्षः । महात्मनस्तस्य विष्णोरेषा शरमयी तनुरेव पूर्वा प्राचीना मूर्तिः । वध्यमानं लवणमित्यन्वयः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+महात्मनस्तस्य विष्णोरेषा शरमयी तनुरेव पूर्वा प्राचीनमूर्तिः । एषा एवेत्यसंधिरार्षः ॥ २८ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -943,6 +1046,11 @@ Brahmā reveals that the dazzling arrow held by Śatrughna is none other than Vi
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Go forth from here and behold (_ito gacchata paśyadhvam_) Lavaṇa, foremost of rākṣasas (_lavaṇaṃ rākṣasottamam_), being slain by the heroic, great-souled younger brother of Rāma (_vadhyamānaṃ mahātmanā rāmānujena vīreṇa_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वध्यमानं लवणमिति संबन्धः ॥ २९-४० ॥
 </details>
 </details>
 

@@ -147,6 +147,27 @@ Delighted (_saṃhṛṣṭāḥ_), these companions told manifold tales laced w
 
 Then, in the midst of a certain tale (_kathāyāṃ kasyāñcit_), Rāghava spoke (_samabhāṣata_): “O Bhadra, what reports circulate in the city (_kāḥ kathā nagare ... vartante_) and throughout the provinces (_viṣayeṣu ca_)?
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कथा वार्ताः ।
+
+विषयेषु देशेष्विति सामान्यतः प्रश्नः ।
+
+ऽअत्यक्रामच्छुभः कालः शैशिरो भोगदः सदाऽ इत्येव श्लोकः । वानराणां गमनोत्तरं पुनश्च संवत्सरोऽतीत इति कतकव्याख्यानात् । ऽदशवर्षसहस्राणि गतानि सुमहात्मनोःऽ इति प्रक्षिप्तमिति गम्यते । ऽमा निषाद प्रतिष्ठां त्वमगमः शाश्वतीः समाःऽ इति वाल्मीकिशापाच्च । सीतात्यागोत्तरमश्वमेधप्रवृत्त्या तदन्ते ऽदशवर्षसहस्राणि वाजिमेधानथाकरोत्ऽ इति वाल्मीक्युक्तेश्च । यद्वा वर्षशब्दो दिनपरः । विवाहोत्तरं तावन्ति गतानि द्वादशादाधिकमयोओध्यायां चतुर्दश वने एकं पुनरयोध्यायामित्येवं किंचिदाधिकसप्तविंशतिर्गतानीति बोध्यम् । पूर्वाह्णे द्विधाभागिनेदम् । तदाह-शेषं दिवसभागार्धमिति । अवशिष्टमर्धमित्यर्थः ।  
+३० ॥ ममापत्यलाभस्त्वयि समुपस्थितः । गर्भलक्षणं तव स्पष्टं वर्तत इत्यर्थः ।  
+३१ ॥ किंकामः किंविषयो मनोरथः । स्मितं कृत्वा । स्वावतारकृत्यं पूर्णमिति ब्राह्मणशापस्य सत्यत्वकरणौचित्यं च हांसेन सूचितम् ।  
+३४ ॥ अप्येकरात्रिमित्यनेन चिरकालवासमनोरथो ध्वनितः ।  
+३५ ॥ विस्रब्धा भव । महाराजो महिषीं मां कथमाश्रमं प्रेषयिष्यतीति शङ्कां मा कुर्वित्यर्थः ।  
+३६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्य उत्तरकाण्डे द्विचत्वारिंशः सर्गः ।  
+४२ ॥ अथ कथाप्रसङ्गात्सीताप्रसङ्गेन स्वदोषश्रवणं रामस्य-तत्रेति । बहुरूपाणां कथानां प्रकथनद्वारेण हास्यकारा उपासन्ते ।  
+विशिष्य पृच्छति-मामाश्रितानि कानि वाक्यान्याहुः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+विषयेषु देशेषु ॥ ४-५ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -183,6 +204,11 @@ Then, in the midst of a certain tale (_kathāyāṃ kasyāñcit_), Rāghava spok
 **5:** “What things concerning me (_mām āśritāni kāni_) do the citizens and countryfolk say (_paura-jānapadā janāḥ_)? And what concerning Sītā (_sītāṃ samāśritya_), what of Bharata, and what of Lakṣmaṇa?
 
 **6:** “What indeed regarding Śatrughna (_śatrughnam uddiśya_), and what of my mother Kaikeyī (_kaikayīṃ ... mātaram_)? For kings incur public censure (_vaktavyatāṃ ... vrajanti_) even in a noble realm (_vare rājye_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वक्तव्यतां च राजानो नवे राज्ये व्रजन्ति हीति च पाठः । नवे राज्ये सति राजानो वक्तव्यतां सम्यगसम्यग्वा कीर्तनीयतां व्रजन्ति हि ॥ ६-१५ ॥
 </details>
 </details>
 
@@ -254,6 +280,11 @@ Thus addressed by Rāma (_evam ukte tu rāmeṇa_), Bhadra spoke with joined pal
 
 “Above all (_bhūyiṣṭham_), O gentle bull among men (_saumya ... puruṣarṣabha_), the citizens in your city speak continually (_svapure pauraiḥ kathyante_) of this your triumph won by the slaying of the Ten-Necked one (_amuṃ tu vijayaṃ ... daśagrīva-vadhārjitam_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+विजयमिति । उद्दिश्येति शेषः । कथ्यन्ते । वार्ता इति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -290,6 +321,15 @@ Thus addressed by Rāma (_evam ukte tu rāmeṇa_), Bhadra spoke with joined pal
 **9:** Thus answered by Bhadra (_evam uktas tu bhadreṇa_), Rāghava spoke these words: “Tell me everything exactly as it truly is (_kathayasva yathātattvam_), leaving nothing out (_sarvaṃ niravaśeṣataḥ_).
 
 **10:** “Whatever words, good or ill (_śubhāśubhāni vākyāni_), the citizens utter—hearing them now (_śrutvedānīm_), I shall perform what is good (_śubhaṃ kuryām_) and abstain from what is ill (_na kuryām aśubhāni ca_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+निरवशेषतः । शुभाशुभविषयं सर्वं कथयेत्यर्थः ।
+
+नन्वशुभश्रवणे किं प्रयोजनं तत्राह—शुभेत्यादि ।
+
+ननु राजसमक्षमशुभवाक्यकथन मशक्यमित्यत आह—कथयस्वेति । निर्भयं विस्रब्धो मम किं रामो वदिष्यतीति भयशून्यं विश्वस्तो विगतज्वर एवमशुभं कथं वाच्यमिति मनःसंतापशून्यः । पापाः पापानि ।
 </details>
 </details>
 
@@ -423,6 +463,11 @@ Reporting the whispers in marketplaces, crossroads, and groves, Bhadra reveals t
 
 “‘A feat hard to achieve did Rāma accomplish—the building of the bridge across the ocean (_samudre setu-bandhanam_)—unheard of (_aśrutam_) by any former kings, or even by the gods together with the Dānavas (_devair api sa-dānavaiḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पूर्वकै राजभिर्देवैरपि कृतमित्यश्रुतमश्रुतपूर्वम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -488,6 +533,16 @@ _________________
 
 “‘Yet after slaying Rāvaṇa in battle (_hatvā ca rāvaṇaṃ saṅkhye_) and recovering Sītā (_sītām āhṛtya_), Rāghava put his indignation behind his back (_amarṣaṃ pṛṣṭhataḥ kṛtvā_) and brought her back into his own house (_sva-veśma punar ānayat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सीतामाहृत्य ततो जातं सीताविषयं रावणस्पर्शजममर्षं क्रोधं पृष्ठतः कृत्वा । विस्मृत्येत्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+सीतामाहृत्य तदनन्तर जातममर्षं रावणस्पर्शजं पृष्ठतः कृत्वा विसृज्येत्यर्थः । ॥ १६ ॥
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -538,6 +593,22 @@ Bhadra concludes with the citizens’ fear that subjects follow their king’s e
 **18:** “‘—who was borne away to Laṅkā (_laṅkām api purā nītām_), taken to the Aśoka grove (_aśokavanikāṃ gatām_), and fallen into the power of the rākṣasas (_rakṣasāṃ vaśam āpannām_)? How is it that Rāma does not recoil from her (_kathaṃ rāmo na kutsate_)?
 
 **19:** “‘We too shall have to endure the like in our own wives (_asmākam api dāreṣu sahanīyaṃ bhaviṣyati_), for just as the king conducts himself, so his subjects follow him (_yathā hi kurute rājā prajā tam anuvartate_)!’
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कीदृशं सुखम् । कुत्सितमेवेत्यर्थः । तत्र हेतुः—अङ्कमित्यादि ।
+
+न कुत्सयति । न जुगुप्सते इत्यर्थः ।
+
+सहनीयं भविष्यति । एवंविधं कश्मलमिति भावः । तत्र हेतुः—यथा हीति । प्रजास्तमनुवर्ततेऽनुवर्तन्ते ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कीदृशं कुत्सितमेवेत्यर्थः । तत्र हेतुः अङ्कमित्यादि ॥ १७-१८ ॥
+
+सहनीयमिति । एवं कश्मलमित्यर्थः ॥ १९-२० ॥
 </details>
 </details>
 
@@ -601,6 +672,18 @@ Bhadra concludes with the citizens’ fear that subjects follow their king’s e
 
 Hearing these words spoken by him (_tasyaivaṃ bhāṣitaṃ śrutvā_), Rāghava—as though stricken with extreme anguish (_paramārtavat_)—said to all his friends (_uvāca suhṛdaḥ sarvān_): “How is this that you tell me (_katham etad bravītha mām_)?”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परमार्तवत्परमदुःखीवाकारं कृत्वा । वस्तुतो भगवति हर्षदुःखयोरभावादेवमुक्तिः । सर्वान्सुहृदो भद्रव्यतिरिक्तानपि । कथमेतद्भद्रोक्तमेतदयशोवाक्यं तत्त्वमतत्त्वं वेति भवन्तोऽपि वदन्वित्येत्युवाच ।
+
+एतद्भद्रोक्तमेवंतत्त्वमेव ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परमार्तवत् परमदुःखी भूत्वा । सर्वान् सुहृद इति । भद्रव्यतिरिक्तानित्यर्थः । कथमेतदिति । भद्रोक्तमेतत् अपयशोवचनं कथं तत्त्वमतत्त्वंवेति भवद्भिश्च निवेद्यतामित्यर्थः ॥ २१ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -631,6 +714,11 @@ Hearing these words spoken by him (_tasyaivaṃ bhāṣitaṃ śrutvā_), Rāgha
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Bowing down to the earth with their heads (_śirasā bhūmāv abhivādya praṇamya ca_), all of them replied to the dejected Rāghava (_pratyūcū rāghavaṃ dīnam_): “Just so it is—there is no doubt (_evam etan na saṃśayaḥ_)!”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमेतत् यथा भद्रेणोक्तं एतत्तत्त्वमेव ॥ २२-२३ ॥
 </details>
 </details>
 

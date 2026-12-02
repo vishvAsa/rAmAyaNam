@@ -89,6 +89,19 @@ his being an eagle intending to kill and eat up all the monkeys. [4-57-1]
 
 Even upon hearing his voice choked with grief (_śokād bhraṣṭasvaram api_), the leaders of the monkey troops did not trust that speech of his (_śraddadhur naiva tad vākyam_), remaining suspicious on account of his former act (_karmaṇā tasya śaṅkitāḥ_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+शोकादिति । कर्मणा शङ्किताः "मृतं मृतं च भक्षिष्ये" इति भक्षणकर्मप्रतिपादकवाक्येन भीताः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+संपातिवचनश्रवणानन्तरकालिकमङ्गदादिवृत्तान्तमाह-- शोकादित्यादिभिः । शोकात्  
+भ्रातृवधश्रवणजनितपश्चात्तापात् भ्रष्टस्वरमपि संपातिवचनं श्रुत्वा तस्य  
+संपातेः कर्मणा भक्षणोद्देश्यकवचनक्रियया शङ्किताः वानरयूथपास्तद्वाक्यं  
+नैव श्रद्दधुः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -142,6 +155,28 @@ deliberated the eagle's words. [4-57-2]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Beholding the vulture, those monkeys who had sat down in a fast unto death (_prāyam upaviṣṭāḥ_) then formed a grim resolve (_cakrur buddhiṃ tadā raudrām_): “He will devour us all!”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+तदेवाह—चक्रुरित्यादि । अस्यार्धस्येतीति शेषः ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+रौद्राम् आत्मत्यागाध्यवसायरूपत्वेन क्रूराम् ॥ २-४ ॥ बभूवेत्यादि । आर्यः पितामहः । आत्मजौ औरसौ । ओघबलौ ओघसङ्घचाकपुरुषबलौ । ओघसङ्घचा च पूर्वोक्ता ॥ ५-८ ॥ रामस्य तु पितुर्मित्रमिति कथनात् मैत्री शोकादिति । कर्मणा शङ्किताः "मृतं मृतं च भक्षिष्ये" इति भक्षणकर्मप्रति पादकवाक्येन भीताः ।  
+रौद्रां बुद्धिम् आत्मत्यागाध्यवसायरूपत्वेन क्रूरां मतिम् ॥ २-४ ॥ आर्यः पितामहः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+रौद्रां बुद्धिम् आत्मत्यागाध्यवसायरूपत्वेन क्रूरां मतिम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । प्रायमुपविष्टास्ते प्लवङ्गमाः गृध्रं दृष्ट्वा सर्वान् नो  
+ऽस्मान् भक्षयिष्यति अयं गृध्र इति शेषः, इति रौद्रां बुद्धिं चक्रुः
 </details>
 </details>
 
@@ -197,6 +232,19 @@ other monkeys gave thought to lower that eagle down. [4-57-3]
 
 “If he devours us who are in any case sitting in a fast unto death (_sarvathā prāyam āsīnān_), we shall have accomplished our purpose (_kṛtakṛtyā bhaviṣyāmaḥ_), swiftly attaining fulfillment from here (_kṣipraṃ siddhim ito gatāḥ_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सिद्धिं मरणरूपाम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सर्वथेति । प्रायमासीनान् नो ऽस्मान् यदि भक्षयिष्यति तर्हि इतः  
+अस्माद्भक्षणात् सिद्धिं रामकार्यसाधनहेतुकमरणजनितसंसिद्धिं गताः वयं  
+सर्वथा सर्वप्रकारेण कृतकृत्याः भविष्यामः । एतां बुद्धिं सर्वे हरियूथपाः  
+चक्रुः । सार्धश्लोक एकान्वयी
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -248,6 +296,22 @@ going to the mountaintop brought that eagle down, and then Angada spoke to the e
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 All those leaders of the monkey troops then formed this resolve; and having helped the vulture down from the peak of the mountain (_avatārya gireḥ śṛṅgāt_), Aṅgada then spoke to him:
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+ओघबलौ ओघसङ्घचाकपुरुषबलौ । ओघः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ओघबलौ ओघसङ्ख्याकपुरुषबलौ । ओघः सेनासमुदायः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अवतार्येति । तदा निश्चयकाले गिरिशृङ्गादवतार्य अङ्गदो गृध्रमाह । अर्धं  
+पृथक्
 </details>
 </details>
 
@@ -319,6 +383,30 @@ and he became the king later to my grandfather... [4-57-5, 6]
 **5:** “There was a mighty lord of Vānaras named Ṛkṣarajas, my noble grandsire (_mamāryaḥ pārthivaḥ_), O bird, and he had two righteous sons (_dhārmikau tasya cātmajau_):”
 
 **6:** “Sugrīva and Vālin, both sons of compact might (_ghanabalāv ubhau_); and my father, King Vālin, was renowned in the world for his deeds (_viśrutakarmābhūt_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+कोऽयं घोषयतीति प्रथमप्रश्नोत्तरमाह—बभूवेति । आर्यः पितामहः । पार्थिवः । वानराणामिति शेषः ।
+
+घनबलौ बहुबलौ । ‘ओघबलौ’ इति पाठान्तरम् ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनाकारमाह-- बभूवेत्यादिभिः । ऋक्षरजो नाम वानरेन्द्रः मम आर्यः  
+पितामहो बभूव । तस्यात्मजौ पुत्रौ घनबलौ महापराक्रमौ सुग्रीवो वाली चोभौ  
+बभूवतुरिति शेषः । विश्रुतकर्मा वाली मम पिता अभूत् । श्लोकद्वयमेकान्वयि  
+॥ ४।५७।५,६ ॥
+
+आत्मानं बोधयित्वा स्वागमनकारणीभूतं रामं बोधयन्नाह राजेति । कृत्स्नस्य  
+निखिलस्य जगतो ब्राह्मण्डस्य राजा इक्ष्वाकूणां कुले जात इति शेषः, दाशरथिः  
+दशरथपुत्रः पितुर्निदेशनिरतो रामः लक्ष्मणेन वैदेह्या च सह दण्डकावने  
+प्रविष्टः । श्लोकद्वयमेकान्वयि ॥ ४।५७।७,८ ॥
+
+तस्येति । तस्य रामस्य भार्या रावणेन जनस्थानात् हृता । अर्धं पृथक्  
+रामस्येति । रामस्य पितुर्दशरथस्य मित्रं जटायुर्नाम गृध्रराट् ह्रियमाणां  
+सीतां ददर्श । अर्धद्वयमेकान्वयि
 </details>
 </details>
 
@@ -479,6 +567,17 @@ c]
 
 **10:** “Beheld Sītā Vaidehī being carried away through the sky (_hriyamāṇāṃ vihāyasā_). Having deprived Rāvaṇa of his chariot (_virathaṃ kṛtvā_) and set Maithilī down, exhausted and aged as he was (_pariśrāntaś ca vṛddhaś ca_), he was slain in battle by Rāvaṇa.”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+‘रावणेन विहायसि’ इति पाठे ह्रियमाणामिति शेषः । स्थापयित्वा । भूमाविति शेषः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+रावणमिति । रावणं विरथं कृत्वा मेथिलीं च स्थापयित्वा परिश्रान्तः वृद्धो  
+जटायुः रावणेन हतः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -531,6 +630,12 @@ performed by Rama, he departed on a sublime avenue to heavens... [4-57-11]
 
 “Thus slain by that mighty Rāvaṇa and honored with funeral rites by Rāma (_saṃskṛtaś cāpi rāmeṇa_), the vulture departed to the supreme state (_jagāma gatim uttamām_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । रावणेन हतः पश्चात् रामेण संस्कृतः कृतप्रमीतक्रियः गृध्रः  
+उत्तमां गतिं जगाम
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -569,6 +674,17 @@ Aṅgada narrates Rāma's alliance with Sugrīva, the slaying of Vālin, Sugrīv
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Thereafter, Rāghava forged an alliance (_cakāra sakhyam_) with my high-souled paternal uncle Sugrīva, and he slew my father (_so &#x27;vadhīt pitaraṃ mama_).”
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+स्वापितृवधे कारणमाह—ममेति । निरुद्धो निरुद्धराज्यः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततो ऽनन्तरं राघवः मम पितृव्येण सुग्रीवेण सख्यं चकार । सः  
+कृतसख्यो रामो मम पितरमवधीत्
 </details>
 </details>
 
@@ -624,6 +740,31 @@ interdicted him along with his ministers, and Rama killed my father Vali and ano
 
 “Because Sugrīva, together with his ministers, had been barred from the kingdom by my father (_mama pitrā niruddho hi_), Rāma slew Vālin and then consecrated him (_tam abhiṣecayat_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+यतमानस्य तस्य जनस्थानवासिनस्तस्य प्रसिद्धविक्रमस्य जटायुषो विनाशः कथमभवदिति तस्य विनाशं श्रोतुमिच्छेयमिति । कथं सख्येत्यन्वयस्तु नोचितः, तदुत्तरस्याग्रेऽभावात् ।  
+२३ ॥ स्वस्यावतारणसापेक्षत्वे हेतुमाह—सूर्येति । अवतर्तुमवतारयितुम् ।  
+२४ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीये आदिकाव्ये किष्किन्धाकाण्डे षट्पञ्चाशः सर्गः ।  
+भ्रष्टस्वरमपि । भक्षणवचनस्वरापेक्षया भ्रष्टस्वरमित्यर्थः । तेन स्वरेण यद्यपि स निश्चितशोकः परितुष्टोऽस्मीति श्रद्धेयवचनो भवति तथापि न श्रद्दधुः, यतस्तस्य कर्मणा शङ्किताः । भक्षणार्थं वञ्चनमेव करोतीति बुद्धयेति भावः ।  
+३ ॥ एतां बुद्धिं भक्षणाभीष्टत्वबुद्धिम् ।
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+निहत्येति । अभिषेचयत् अभ्यषेचयत् ॥ १४-१७ ॥ संस्थां व्यवस्थाम् ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+अभिषेचयत् अभ्यषेचयत्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ममेति । रामो वालिनं निहत्य मम पित्रा निरुद्धो यः सुग्रीवस्तमभिषेचयत्  
+अभ्यषेचयत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -676,6 +817,12 @@ chiefs expedited all of us... [4-57-14]
 
 “Established by him in the sovereignty, that Sugrīva, lord of Vānaras and king of the foremost monkeys, dispatched us (_tena prasthāpitā vayam_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+स इति । तेन रामेण राज्ये स्थापितो ऽत एव वानरमुख्यानां राजा यः  
+सुग्रीवस्तेन वयं प्रस्थापिताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -727,6 +874,20 @@ the behest of Sugreeva, as with a nightly sunshine Vaidehi is unattainable for u
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Thus commissioned in Rāma&#x27;s service (_rāmaprayuktās tu_) and searching everywhere (_mārgamāṇās tatas tataḥ_), we do not find Vaidehī, any more than one finds the radiance of the sun by night (_rātrau sūryaprabhām iva_).”
+</details>
+
+<details><summary>मुनिभावप्रकाशिका</summary>
+
+प्रकारं तु न जानामीत्युक्तं भवति ॥ ९-१३ ॥ रामानु०-रामस्येति । मम भ्रातुः सखा दशरथः कथमिति मैत्रीप्रकारे पृष्टे मित्रत्वमात्रं वदतोऽङ्गदस्य मैत्रीप्रकारं न जानामीति तात्पर्यम् ।  
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने किष्किन्धाकाण्डव्याख्याने सप्तपञ्चाशः सर्गः ।  
+५७ ॥ सेनासमुदायः ॥ ६-१३ ॥ अभिषेचयत अभ्यषेचयत ॥ १४-१७ ॥ ते वयमिति । संस्थां व्यवस्थां मर्यादां वा ।  
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामा यणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां सप्तपञ्चाशः सर्गः ।
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+एवमिति । एवमनेन प्रकारेण रामप्रयुक्ताः रामेण नियोजिताः अत एव मार्गमाणाः  
+वयं रात्रौ सूर्यप्रभामिव वैदेहीं नाधिगच्छामः
 </details>
 </details>
 
@@ -789,6 +950,12 @@ entered into a wide-opened Black Hole of the earth... [4-57-16]
 
 “Having searched the Daṇḍaka forest with great concentration (_susamāhitāḥ_), we entered through ignorance (_ajñānāt_) a subterranean cavern laid open in the earth (_dharaṇyā vivṛtaṃ bilam_).”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । ते अन्वेषणे नियुक्ताः वयं दण्डकारण्यं विचित्य विवृतमपि हितं  
+धरण्याः बिलमज्ञानाद्धतोः प्रविष्टाः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -844,6 +1011,12 @@ Maya, the month fixed by our king for our return has been elapsed... [4-57-17]
 
 “And as we were exploring that cavern fashioned by Maya&#x27;s illusion (_mayasya māyāvihitam_), the month appointed by the king as our term (_yo rājñā samayaḥ kṛtaḥ_) slipped away from us there.”
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+मयस्येति । मयस्य मायाविहितं मायया रचितं बिलं विचिन्वतामस्माकं यः समयो  
+राज्ञा कृतः स मासः तत्र बिले व्यतीतः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -896,6 +1069,30 @@ fast-unto-death... [4-57-18]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Having transgressed the stipulated limit (_kṛtāṃ saṃsthām atikrāntāḥ_), all of us who execute the monkey king&#x27;s command have sat down in a fast unto death out of fear (_bhayāt prāyam upāsitāḥ_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये श्रीमत्किष्किन्धाकाण्डे  
+सप्तपञ्चाशः सर्गः ॥ ५७ ॥
+
+संस्थां व्यवस्थाम् ॥ ४।५७।१८,१९ ॥
+
+इति श्रीगोविन्दराजविरचिते श्रीरामायणभूषणे मुक्ताहाराख्याने  
+किष्किन्धाकाण्डव्याख्याने सप्तपञ्चाशः सर्गः ॥ ५७ ॥
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ते वयमिति । संस्थां व्यवस्थां मर्यादा वा ॥ ४।५७।१८,१९ ॥
+
+इति श्रीमहेश्वरतीर्थविरचितायां श्रीरामायणतत्त्वदीपिकाख्यायां किष्किन्धाकाण्डव्याख्यायां सप्तपञ्चाशः सर्गः ॥ ५७ ॥
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । कपिराजस्य वचनकारिणो वयं सर्वे कृतां कपिराजेन संकेतितां संस्थां  
+मर्यादाम् अतिक्रान्ताः अत एव प्रायमुपासिताः
 </details>
 </details>
 
@@ -960,6 +1157,12 @@ for all of us..." Thus Angada narrated their plight to Sampaati. [4-57-19]
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For when that Kākutstha is incensed, along with Sugrīva and Lakṣmaṇa, there is no life left for any of us even if we return there (_gatānām api sarveṣāṃ tatra no nāsti jīvitam_).”
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+उपायान्तराभावे हेतुमाह ऋद्ध इति । सलक्ष्मणे सुग्रीवे काकुत्स्थे रामे च  
+क्रुद्धे सति तत्र गतानां नो ऽस्माकं जीवितं नास्ति
 </details>
 </details>
 

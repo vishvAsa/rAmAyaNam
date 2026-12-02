@@ -53,6 +53,11 @@ _________________
 
 When they had spoken thus (_tathokte_), Rāma with joined palms replied to those sages (_tān ṛṣīn rāmaḥ pratyuvāca kṛtāñjaliḥ_): “What is Lavaṇa’s food, what is his conduct (_kim-āhāraḥ kim-ācāraḥ_), and where does he dwell (_kva ca vartate_)?”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अथ शत्रुघ्नस्य लवणासुरवधार्थं प्रेषणं-तथेत्यादि ॥ १ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -86,6 +91,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 Hearing the words of Rāghava (_rāghavasya vacaḥ śrutvā_), all those sages together (_ṛṣayaḥ sarva eva te_) then reported to him (_tato nivedayāmāsuḥ_) in what manner Lavaṇa had grown mighty (_lavaṇo vavṛdhe yathā_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यथा ववृधे यादृगाहारादिना वर्धते स्म तथा निवेदयामासुः ॥ २-७ ॥
 </details>
 </details>
 
@@ -290,6 +300,11 @@ _________________
 
 “Which hero shall be the slayer of Lavaṇa (_ko hantā lavaṇaṃ vīraḥ_), and whose allotted portion shall he be made (_kasyāṃśaḥ sa vidhīyatām_)—of the mighty-armed Bharata (_bharatasya mahābāhoḥ_), or of the wise Śatrughna (_śatrughnasya ca dhīmataḥ_)?”
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+कस्यांश इति पृष्ट्वा स्वयमेव निश्चिनोति भरतस्येति ॥ ८-९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -365,6 +380,11 @@ _________________
 **10:** Hearing the speech of Bharata (_bharatasya vacaḥ śrutvā_), endowed with steadfastness and valor (_dhairya-śaurya-samanvitam_), the younger brother of Lakṣmaṇa (_lakṣmaṇāvarajaḥ_) stood up, leaving his golden seat (_tasthau hitvā sauvarṇam āsanam_).
 
 **11:** And bowing low before the lord of men (_praṇipatya narādhipam_), Śatrughna spoke these words (_śatrughnas tv abravīd vākyam_): “He who has already accomplished mighty deeds, the mighty-armed middle delight of the Raghus (_kṛta-karmā mahābāhur madhyamo raghunandanaḥ_)—
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+आसनं हित्वा आसनादुत्थायेत्यर्थः ॥ १०-१५ ॥
 </details>
 </details>
 
@@ -565,6 +585,11 @@ _________________
 
 “For indeed, whoever uproots an enemy (_yo hi śatruṃ samutpāṭya_), and upon the downfall of that king (_pārthivasya punaḥ kṣaye_) does not establish a ruler there (_na vidhatte nṛpaṃ tatra_), truly goes to hell (_narakaṃ sa hi gacchati_)!
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निवेशय अत्रैव नगर इति शेषः । अथवा तत्रैव तिष्ठेति भावः । अवेक्षसे अक्लेशनीयत्वेनेति शेषः ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -602,6 +627,13 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Therefore, having slain Lavaṇa, the son of Madhu, of sinful resolve (_hatvā madhu-sutaṃ lavaṇaṃ pāpa-niścayam_), govern that kingdom righteously (_rājyaṃ praśādhi dharmeṇa_), if you have regard for my word (_vākyaṃ me yady avekṣase_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+निवेशने नूतनगृहनिर्माण इत्यर्थः ॥ १७ ॥
+
+मधोस्तु नगरे त्वामभिषेक्ष्यामीत्यत्र हेतुमाह-यो हीति ॥ नृपं तत्रेति । उत्पाटितवंशनृपराज्य इत्यर्थः ॥ १८-१९ ॥
 </details>
 </details>
 
@@ -644,6 +676,13 @@ _________________
 **19:** “And no rejoinder must be uttered by you, O hero (_uttaraṃ ca na vaktavyaṃ śūra_), in reply to my command (_vākyāntare mama_); an elder brother’s mandate must be carried out by a younger one (_bālena pūrvajasyājñā kartavyā_)—of this there is no doubt (_nātra saṃśayaḥ_)!
 
 **20:** “Receive also, O Kākutstha, the royal consecration made ready by me (_abhiṣekaṃ ca ... pratīcchasva mayodyatam_), accompanied by sacred rites and Vedic mantras (_vidhi-mantra-puraskṛtam_) performed by brahmins led by Vasiṣṭha (_vasiṣṭha-pramukhair vipraiḥ_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उत्तरं च न वक्तव्यमिति ॥ त्वत्समीप एव मया वस्तव्यमित्यादिकमित्यर्थः ॥ २० ॥
+
+विधिना मन्त्रेण च पुरस्कृतम् ॥ २१ ॥
 </details>
 </details>
 

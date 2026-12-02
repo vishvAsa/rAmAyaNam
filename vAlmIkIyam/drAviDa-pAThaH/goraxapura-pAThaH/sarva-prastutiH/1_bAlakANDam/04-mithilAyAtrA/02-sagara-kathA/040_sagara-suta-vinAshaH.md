@@ -45,6 +45,20 @@ Lord Brahmā consoles the terrified gods by revealing that the Earth is the belo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Dutt</summary>
+
+Hearing the speech of the celestials, that possessor of the six attributes, the Grand-sire, spoke to them exceedingly frightened and deprived of their senses on beholding the prowess of Sagara’s sons like to the Destroyer himself,
+</details>
+
+<details><summary>Griffith</summary>
+
+The father lent a gracious ear
+And listened to their tale of fear,
+
+And kindly to the Gods replied 
+Whom woe and death had terrified;
+</details>
+
 <details><summary>मूलम्</summary>
 
 देवतानां वचः श्रुत्वा भगवान् वै पितामहः ।  
@@ -93,6 +107,24 @@ Lord Brahmā consoles the terrified gods by revealing that the Earth is the belo
 
 **Rāma Varmā (_Tilaka_)**, **Govindarāja (_Bhūṣaṇa_)**, and **Śiromaṇi** explain _kṛtāntabalamohitān_ as “bewildered by the irresistible might of Sagara’s sons, who acted like Death (_Kṛtānta_) in destroying creatures” (_kṛto ’nto jananāśo yais te kṛtāntāḥ sagaraputrāḥ_). Consoling the gods, Brahmā reveals that the Earth is the beloved consort (_mahiṣī_) of Lord Vāsudeva (_mādhavasya ramāpateḥ_, **Śiromaṇi**), who perpetually sustains her through his yogic power (_yogabaleneti śeṣaḥ_, **Tilaka**) in his incarnation as Sage Kapila.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+देवतानामिति । कृतान्तबलमोहितान् दैवबलमोहितान्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+देवतानामिति । भगवान् पितामहो ब्रह्मा देवतानां वचः श्रुत्वैव  
+कृतान्तबलमोहितान् कृतो ऽन्तो बहुलोकविनाशो यैस्ते सगरात्मजास्तेषां बलेन  
+अननुमेयपराक्रमेण मोहितान् विवेकरहितान् अत एव सुसन्त्रस्तान् देवादीन्  
+प्रत्युवाच
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+एवं भगवता त्रस्तपुत्रत्राणोपदेशपूर्वकं पुनश्च प्रकृतप्रवृत्युपदेशः । देवतानामित्यादि । कृतान्तेति । कृत अन्तः--प्रागुक्तरीत्या सर्वलोकनाशः यैस्तानि तथा, तानीमानि सगरसुतबलानि तथा, तैर्मोहिताःमूर्च्छितचित्तास्तथा
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -104,6 +136,29 @@ Lord Brahmā consoles the terrified gods by revealing that the Earth is the belo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+This entire Earth belong to the intelligent Vāsudeva, she being his consort. And that adorable one is indeed her lord. And assuming the form of Kapila, he unceasingly sustain the Earth. And the sons of king Sagara will be consumed by the fire of his wrath.
+</details>
+
+<details><summary>Griffith</summary>
+
+'The wisest Vasudeva, who 
+The Immortals' foe, fierce Madhu, slew,
+
+Regards broad Earth with love and pride 
+And guards, in Kapil's form, his bride.
+
+His kindled wrath will quickly fall 
+On the king's sons and burn them all.
+
+This cleaving of the earth his eye 
+Foresaw in ages long gone by:
+
+He knew with prescient soul the fate 
+That Sagar's children should await.'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -162,6 +217,46 @@ The islands / continents on earth, *dviipa-s,* are 'jambu- plaksha
 
 **3:** “‘—assuming the form of Sage Kapila, unceasingly sustains the earth (_kāpilaṃ rūpam āsthāya dhārayaty aniśaṃ dharām_); consumed by the fire of his wrath, the king’s sons shall perish (_tasya kopāgninā dagdhā bhaviṣyanti nṛpātmajāḥ_)!
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+एषा वसुधा ।
+
+धारयति । योगबलेनेति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+यस्येति, सार्द्धश्लोकः । आस्थाय, य इति शेषः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यस्येयमित्यादि । यदधीना वसुधा । कापिलमिति, य इति शेषः । "तस्य कोपाग्निना दग्धा भविष्यन्ति नृपात्मजाः" इति तस्यैव स्वामित्वं स्वाभाविकम्, इतरेषां तु अभिधानमात्रम् । अतः स एवास्मत्प्रार्थनामन्तरेणापि सागरान् दण्डयिष्यतीत्यभिप्रायः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह यस्येति । यस्य माधवस्य रमापतेः धीमतः सर्वबुद्धिप्रवर्तकस्य  
+वासुदेवस्य इयं कृत्स्ना वसुधायद्वासुदेवनिष्ठस्वामितानिरूपितस्वताविशिष्टा  
+सकलवसुधेत्यर्थः । तस्य वासुदेवस्य एषा वसुधा महिषी सः एषः भगवान्  
+अघटितघटनापटीयःसामर्थ्यविशिष्टः प्रभुः वासुदेवः कापिलं रूपमास्थाय  
+प्रकटय्य अनिशं धरां धारयति तस्य कोपाग्निना नृपात्मजाः दग्धा भविष्यन्ति ।  
+द्वयोरेकत्रान्वयः ॥ १।४०।२,३ ॥
+
+देवविश्वासार्थमियं सनातनी रीतिरिति बोधयन्नाह पृथिव्या इति । सनातनः  
+सर्वसत्ययुगोद्भ्ावः पृथिव्या निर्भेदो भेदनं चकारेण देवगन्धर्वादीनां  
+क्लेशो ऽपि दृष्ट एव ऽअदीर्घजीविनां सगरस्य पुत्राणां सनातनो विनाशश्चद  
+दृष्ट एव कपिलकोपद्वारेति शेषः एतेन अवश्यं सगरपुत्राणां विनाशो भविष्यतीति  
+ध्वनितम् । अपिरेवार्थे
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+(१ एतदनन्तरंमहिषी माधवस्यैषा स एष भगवान् प्रभुः । इत्याधकम्ङ)
+
+कृत्स्ना ऽपीयं वसुधा यस्येति । जलभूमयविराजो भूप्रधानमूर्तित्वाद्वासुदेवस्य भूमेः असाधारणस्वत्वम् । धारयतीति । योगबलनेति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -171,6 +266,11 @@ The islands / continents on earth, *dviipa-s,* are 'jambu- plaksha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+The pre-ordained excavation of the Earth, as well as the destruction of Sagara’s sons, had been foreseen by the farsighted.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -240,6 +340,36 @@ This is the cosmic routine. Every day of Brahma is one *kalpa*
 
 Why did Kapila not stop the excavation earlier? **Tilaka** and **Govindarāja** explain that the cleaving of the earth to form the ocean basin (_sāgara_) is eternally ordained in every _kalpa_ and revealed in the eternal Vedas (_pratikarpam avaśyaṃbhāvyaḥ, śrutismṛtiṣu sāgarādiśabdair eva_). On _dīrghadarśinām_, **Tilaka** either takes the genitive as agentive (_dīrghadarśibhiḥ dṛṣṭaḥ_) or resolves _vināśo ’dīrghadarśinām_ (“destruction of the short-sighted princes,” matching **Govindarāja**’s _adīrghajīvinām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+पृथिव्या विभेदश्च
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+पृथिव्या इति । सनातनः प्रतिकल्पमवश्यम्भावी । दृष्टः निश्चितः । अतो न  
+तत्रापि शोकः कार्य इति भावः । अदीर्घजीविनामिति छेदः । विनाशः दृष्ट  
+इत्यनुषङ्गः
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पृथिव्या इति । सनातनः अवश्यम्भावी, दृष्टो निश्चितः । अदीर्घजीविनामितिच्छेदः । विनाशो दृष्ट इति सम्बध्यते
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सगरस्य च पुत्राणां विनाशो १दीर्घदर्शिनाम् ।
+
+(१ इष्ट एवघ।)
+
+पितामहवचः श्रुत्वा त्रयस्त्रिंशदरिन्दम् ॥ ४ ॥
+
+पृथिव्या निर्भेदश्च सनातनःप्रतिकल्पमवश्यभावी, श्रौतस्मार्तसागरादिशब्दैवा २दृष्ट एव । अत एव यथाप्राप्तार्थ इति न तत्र शोकः कार्य इति शेषः । दीर्घदर्शिनां अस्माकं सगरस्य पुत्राणां विनाशस्तु द्रष्टव्य एव । अतः सो ऽपि भविष्यति । अतो न शोकः कार्य इत्यर्थः ॥ १।४०।३,४ ॥
+
+(२ अदीर्घजीविनाम्ज।झ)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -249,6 +379,18 @@ Why did Kapila not stop the excavation earlier? **Tilaka** and **Govindarāja** 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing the words of the Grand-sire those repressors of their foes, the three and thirty[^dutt_40_n1] celestials, being exceedingly rejoiced, went back to their respective quarters.
+
+[^dutt_40_n1]: The eight Vasus, eleven Rudras, twelve Adityas and two Aśvins.
+</details>
+
+<details><summary>Griffith</summary>
+
+The Three-and-thirty, freed from fear. Sought their bright homes with hopeful cheer.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -311,6 +453,38 @@ The gods that have come to appeal to Brahma are said to be thirty-three
 
 All three commentators enumerate the thirty-three Vedic deities: the eight Vasus, eleven Rudras, twelve Ādityas, and two Aśvins (_aṣṭau vasavaḥ ekādaśa rudrā dvādaśādityā aśvinau ca_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इति केचित् । परे तु—‘आस्थितो हि’ इति पाठः । हि यस्मादीदृशैर्महाभागैरास्थितोऽयं क्रतुः, अतोऽत्र क्रतौ रक्षासां गतिं न पश्यामि । तत्तस्मात्केनापि देवेन हृत इति तमन्वेषयतेत्यर्थ इत्याहुः ।  
+१३ ॥ अनुगच्छथान्वेषयत । थस्य तादेशाभाव आर्षत्वात् ।  
+१४ ॥ यदि भूमौ न लभ्यते तदाह—यावत्तुरगेत्यादि ।  
+१५ ॥ स्वस्य तुरगानुगमनमयुक्तमित्याह—दीक्षित इत्यादि । तस्य प्रवासनिषेधात्पौत्रस्य बालकत्वाच्चेति भावः ।  
+१६ ॥ यन्त्रिता नियुक्ताः ।  
+१७ ॥ आयामो दैर्घ्यम्, विस्तारो विशालता तद्युक्तम् । धरणीतलमेकैकंऽन्वेषयामासेत्यर्थः । बिभिदुरिति । पृथिव्यामदृष्टेति शेषः ।  
+१८ ॥ भिद्यमाना सर्वत इति शेषः ।  
+२० ॥ अनुत्तमं रसातलं विचेतुमिव धरणीं योजनानां षष्टिसहस्राणि बिभिदुरित्यन्वयः ।  
+२१ ॥ पर्वतसंबाधं पर्वतनिविडम् ।  
+२४ ॥ महात्मानः सिद्धगन्धर्वादयः ।  
+२५ ॥ ‘यज्ञहनः’ इति पाठे हन्तीति हनः । अपनीयतेऽपनीयते स्म । सर्वभूतानि तत्प्रसङ्गरहितान्यपि ।  
+२६ ॥ इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये बालकाण्ड एकोनचत्वारिंशः सर्गः ।  
+३९ ॥ कृतान्तबलमोहितान्कृतः सर्वलोकस्यान्तो नाशो यैस्तादृशानि यानि बलानि सगरसुतबलानि तैर्मोहितान्मूर्च्छितचित्तान् ।  
+त्रयस्त्रिंशत् । अष्टौ वसवः, एकादश रुद्राः, द्वादशादित्याः, आश्विनौ च ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+पितामहेति । त्रयस्त्रिंशद्देवताः अष्टौ वसवः, एकादश रुद्राः, द्वादशादित्याः, अश्विनौ च
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पितामहेति । अरिन्दमाः शत्रुसूदनाः परमसन्तुष्टाः त्रयस्तिंशद्देवाः  
+यथागतमागतमनतिक्रम्य पुनर्जग्मुः येन प्रकारेण आगताः तेन प्रकारेण पुनः  
+स्वस्वलोकं प्रापुरित्यर्थः । देवानां त्रयस्त्रिंशत्त्वं तु  
+वसूनामष्टत्वेन रुद्राणामेकादशत्वेन आदित्यानां द्वादशत्वेन  
+अश्विनोर्द्वित्वेन च बोध्यम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -328,6 +502,17 @@ Having cloven the surface of the earth with a roar like a portentous thunder-cra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And as the sons of Sagara were riving the Earth, there arose a mighty noise, like to the bursting of thunder.
+</details>
+
+<details><summary>Griffith</summary>
+
+Still rose the great tempestuous sound 
+As Sagar's children pierced the ground.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -373,6 +558,29 @@ When the sons of Sagara are digging the earth then there emerged an
 
 **Tilaka**, **Govindarāja**, and **Śiromaṇi** gloss _nirghāta_ as a portentous atmospheric crash or whirlwind-thunder presaging calamity (_utpātaviśeṣaḥ_, **Govindarāja**; _aśubhasūcakaḥ śabdaviśeṣaḥ_, **Śiromaṇi**). As the sixty thousand princes rent the surface of the earth, the resulting din rivaled a cosmic cataclysm (_nirghātaśabdasadṛśaśabdaḥ mahāsvanaḥ prādur āsīt_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+सगरस्येति । निर्घातसमनिस्वनः निर्घातनिस्वनसमः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+सगरस्येति । पृथिव्यां भिद्यमानायां सत्यां महात्मनां सगरस्य पुत्राणामग्रे  
+एव निर्घातसमनिस्वनः निर्घातशब्दसदृशशब्दो महास्वनः प्रादुरासीत् नीलो घटो  
+घट इतिवच्छाब्दबोधः । किञ्च महान्स्वनः स्वनत्वं यस्मिन् सः  
+निर्घातसमनिस्वनः प्रादुरासीत् । अपिशब्द एवार्थे । निर्घातः अशुभसूचकः  
+शब्दविशेषः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+पृथिव्यायां भिद्यमानायां निर्घातसमनिस्वनः ।
+
+ततो भित्वा महीं सर्वे कृत्वा चापि प्रदक्षिणम् ॥ ६ ॥
+
+प्रकृतकार्यप्रवृत्तिः--सगरस्येत्यादि ॥ १।४०।५,६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -382,6 +590,17 @@ When the sons of Sagara are digging the earth then there emerged an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then, having rived the entire Earth and ranged it all around, the sons, of Sagara together (returned to their father) and spoke to him.
+</details>
+
+<details><summary>Griffith</summary>
+
+When thus the whole broad earth was cleft, 
+And not a spot unsearched was left,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -438,6 +657,36 @@ Then on hollowing the entire earth, and on making trips around her
 
 **Śiromaṇi** explains that in their first campaign the sons of Sagara circumambulated the globe and tore open particular surface tracts wherever they suspected the thief might be hiding (_aśvāpahārakasyāntarnilīnatvaśaṅkayā pṛthivyavayavaviśeṣaṃ vidārya_), slaying the mighty beings (_sattvavanto balavantaḥ_, **Tilaka** and **Govindarāja**) who stood in their path before returning to report to King Sagara.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ऽततो भित्त्वाऽ इति पाठः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । सर्वे महीं प्रदक्षिणं कृत्वा पितरं गत्वा सर्वे पितरमब्रुवन्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तत इति । अभिप्रदक्षिणम् अभितः सञ्चारम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततः अशुभसूचकशब्दश्रवणानन्तरं सर्वां महीमभिप्रदक्षिणं कृत्वा  
+भित्त्वा अश्वापहारकस्यान्तर्निलीनत्वशङ्कया पृथिव्यवयवविशेषं विदार्य च  
+पितरं प्राप्ताः सहिता मिलिताः सर्वे सागराः सगरपुत्राः वाक्यमबुवन् ।  
+प्राप्ता इत्यध्याहृतम्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+सहिताः सागरास्सर्वे पितरं वाक्यमब्रुवन् ।
+
+परिक्रान्ता मही सर्वा सत्त्ववन्तश्च सूदिताः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -449,6 +698,28 @@ Then on hollowing the entire earth, and on making trips around her
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+By us has the Earth been extensively surveyed, and have powerful deities and Dānavas. Rākṣasas, Piśācas, Uragas and Pannagas been slain; and yet do we find neither the horse nor the stealer thereof. What are we to do now? Good betide you, do you consider it well.
+</details>
+
+<details><summary>Griffith</summary>
+
+Back to their home the princes sped, 
+And thus unto their father said:
+
+'We searched the earth from side to side, 
+While countless hosts of creatures died.
+
+Our conquering feet in triumph trod 
+On snake and demon, fiend and God;
+
+But yet we failed, with all our toil, 
+To find the robber and the spoil.
+
+What can we more?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -514,6 +785,36 @@ Then on hollowing the entire earth, and on making trips around her
 
 All three commentators note the archaic Vedic/Ārṣa elision of the final visarga in _kariṣyāma_ (for _kariṣyāmaḥ_: _salopaś chāndasaḥ_, **Tilaka**; _visargalopaś cārṣaḥ_, **Govindarāja** and **Śiromaṇi**), while **Śiromaṇi** also points out the ārṣa ātmanepada _paśyāmahe_. **Govindarāja** glosses _samanyuḥ_ in v. 10 as Sagara’s fierce indignation at the failure to recover the steed (_aśvālābhakṛtakrodhavān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सत्त्ववन्तो बलवन्तः ।
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+किं करिष्यामेति । बुद्धिरुपायः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह परीति । सर्वा मही परिक्रान्ता प्रदक्षिणीकृता चकारेण  
+अश्वापहारकस्यान्तर्निलीनत्वशङ्कया पृथिव्यवयवविशेषो विदारितश्च अत एव  
+सत्त्ववन्तो देवदानवरक्षांसि पिशाचोरगकिन्नराश्च सूदिताः
+
+न चेति । ते अश्वमश्वहर्तारं च नैव पश्यामहे अतः किं करिष्यामः । अत्र  
+अस्मत्कर्तव्यताविषये बुद्धिः निश्चयः विचार्यतां क्रियतामेव ते भद्रमस्तु  
+। अत्र दृशधातोरात्मनेपदं करिष्याम इत्यत्र
+
+विसर्गलोपश्चार्षः । चशब्द एवार्थे । बुद्धिरत्रेति सगरसम्बोधनं वा  
+तदर्थस्तु बुद्धिरतो बुद्धिमतस्त्रायते तत्सम्बोधनम् किं करिष्याम इति  
+विचार्यतामित्यर्थः । चशब्द इत्यर्थकः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ते अस्मासु भद्रंअनुग्रहबुद्धिरस्तु । वयं किं करिष्यामः, सलोपश्छान्दसः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -523,6 +824,20 @@ All three commentators note the archaic Vedic/Ārṣa elision of the final visar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing those words of his sons, that foremost of kings, getting into a wrath, said, O descendant of Raghu.
+</details>
+
+<details><summary>Griffith</summary>
+
+If more we can, 
+Devise, O King, and tell thy plan.'
+
+His chidren's speech King Sagar heard, 
+And answered thus, to anger stirred:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -560,6 +875,21 @@ On hearing that sentence of his sons, oh, Rama, descendent of Raghu,
 
 “Hearing that speech of his sons, O delight of the Raghus, the foremost of kings, Sagara, filled with wrath, spoke this command (_samanyur abravīd vākyaṃ sagaro raghunandana_):
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तेषामिति । हे रघुनन्दन तेषां पुत्राणां तद्वचनं श्रुत्वा समन्युः  
+मन्युसहितः राजसत्तमः सगरः वाक्यमब्रवीत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+समन्युरब्रवीद्वाक्यं सगरो रघुनन्दन
+
+भूयः खनत, भद्रं वः, निर्भिद्य वसुधातलम् ॥ १० ॥
+
+भूयो निर्भिद्येति योजना । निवर्तथ--व्यात्ययात् परस्मैपदम्निवर्तध्वम्
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -577,6 +907,32 @@ Commanded by Sagara to pierce deeper into the subterranean depths, the sixty tho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+‘Do you yet again, good betide you, delve the earth, and having got at the stealer of the horse, cease.’
+</details>
+
+<details><summary>Griffith</summary>
+
+'Dig on, and ne'er your labour stay 
+Till through earth's depths you force your way.
+
+Then smite the robber dead, and bring 
+The charger back with triumphing.' [^gr1_1_41_p2_n1] [^gr1_1_41_p2_n2] [^gr1_1_41_p2_n3]
+
+[^gr1_1_41_p2_n1]: Here used as a name of Vishnu.
+
+[^gr1_1_41_p2_n2]: Kings are called the husbands of their kingdoms or of the earth; 'She and his kingdom were his only brides.' Raghuvans'a.
+
+[^gr1_1_41_p2_n3]: The thirty-three Gods are said in the Aitareya. Bráhmana.Book 1. ch. II. 10. to be the eight Vasus, the eleven Rudras, the twelve Àdityas, Prajápati, either Brahmá or Daksha, and Vashatkára or deitied oblation. This must have been the actual number at the beginning of the Vedic religion gradually increased by successive mythical and religious creations till the Indian Pantheon was crowded with abstractions of every kind. Through the reverence with which the words of the Veda were regarded, the immense host of multiplied divinities, in later times, still bore the name of the Thirty-three Gods.
+
+The sixty thousand chiefs obeyed: 
+Deep through the earth their way they made.
+
+Deep as they dug and deeper yet 
+The immortal elephant they met,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -625,6 +981,25 @@ Commanded by Sagara to pierce deeper into the subterranean depths, the sixty tho
 
 **Tilaka** explains the predicate _kṛtārthāś ca nivartata_ as an emphatic condition: “Return only after you have accomplished your mission by capturing the horse-thief—otherwise there is no returning!” (_kṛtārthāś cet tadā nivartata nivartadhvam ity arthaḥ, anyathā na nivṛttiḥ_). Both **Tilaka** and **Govindarāja** note the ārṣa active imperative _nivartata_ (for _nivartadhvam_) and the unaugmented imperfect _abhidravan_ (for _abhyadravan_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भूय इति । भूयो निर्भिद्य खनतेत्यन्वयः । निवर्तथ निवर्तध्वम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+भूय इति । निवर्तथ निवर्तध्वम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तद्वचनमेवाह भूय इति । वसुधातलं निर्भिद्य भूयः खनत अश्वहर्तारमासाद्य  
+प्राप्यैव कृतार्थाः साधितप्रयोजनाः सन्तो यूयं निवर्तत वो भद्रमस्तु ।  
+चशब्द एवार्थे । मुखं व्यादाय स्वपितीतिवत्प्रयोगः । निर्भिद्यं  
+निर्भेत्तव्यमेव वसुधातलमिति कर्मधारयो वा सञ्ज्ञापूर्वकविधेरनित्यत्वात्  
+ण्यत्यपि गुणाभावः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -634,6 +1009,11 @@ Commanded by Sagara to pierce deeper into the subterranean depths, the sixty tho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Receiving this mandate of their sire, the sixty thousand sons of the high-souled Sagara rushed towards the depths of the earth.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -679,6 +1059,18 @@ The last but one mantle of the earth from its crust to its inner core,
 
 “Receiving that command of their high-souled father Sagara (_pitur vacanam āsādya sagarasya mahātmanaḥ_), the sixty thousand sons rushed down toward the netherworld of Rasātala (_ṣaṣṭiḥ putrasahasrāṇi rasātalam abhidravan_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+खन्यमान इति । षष्टियोजनसहस्रपरमपीति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पितुरिति । महात्मनः पितुः सगरस्य वचनमासाद्य स्वीकृत्य षष्टिः  
+पुत्रसहस्राणि रसातलमभिद्रवन् खनन्तो ऽगच्छन्  
+आगमशास्त्रस्यानित्यत्वादड्विरहः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -688,6 +1080,17 @@ The last but one mantle of the earth from its crust to its inner core,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And as they were engaged in excavating, they beheld the elephant of the quarter resembling a hill, named Virūpākṣa, holding the earth.
+</details>
+
+<details><summary>Griffith</summary>
+
+Famed Virúpáksha vast of size, 
+Upon whose head the broad earth lies:
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -735,6 +1138,28 @@ While digging the earth there they beheld a mountain similar easterly
 
 **Tilaka** and **Govindarāja** note the feminine _ā_-stem _diśā-_ in _diśāgajam_ (_diśā ity ābantam_) and address an apparent cosmology question in v. 14: if four directional elephants support the quarters, how does eastern Virūpākṣa bear the “entire earth” (_kṛtsnāṃ pṛthivīm_)? **Tilaka** explains that _kṛtsnām_ means the entire eastern sector of the earth (_tadekapradeśalakṣitām iti śeṣaḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+खन्यमान इति । दिशागजं "वष्टि भागुरिः--" इत्याप् । विरूपाक्षं  
+विरूपाक्षाख्यम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+खन्यमान इति । तस्मिन्महीतले खन्यमाने सति ततस्तस्मात्खननान्महीतलं  
+धारयन्तं पर्वतोपमं विरूपाक्षं दिशो गजं ददृशुः । खननविस्तरस्य कर्तार  
+इत्यर्थकं कर्तृपदं वा तत इति
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+षष्टिः पुत्रसहस्राणि रसातलमभिद्रवन् ।
+
+खन्यमाने ततस्तस्मिन् ददृशुः पर्वतोपमम् ॥ १२ ॥
+
+खन्यमान इति । षष्टियोजनसहस्रात्परमपीति शेषः । दिशागजमिति । वाचानिशादिशब्दानां हलन्तानामप्यजादिगणपाठतष्टाप् ॥ १।४०।११,१२ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -746,6 +1171,11 @@ While digging the earth there they beheld a mountain similar easterly
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+O son of Raghu, that mighty elephant, Virūpākṣa, held on his head the entire earth with its mountains and forests.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -788,6 +1218,17 @@ Oh, Rama, the legatee of Raghu, that great easterly elephant Viruupaaksha
 
 “The great elephant Virūpākṣa, O delight of the Raghus, bore upon his head the entire eastern expanse of the earth together with its mountains and forests (_saparvatavanāṃ kṛtsnāṃ pṛthivīṃ dhārayām āsa śirasā virūpākṣo mahāgajaḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रसङ्गाद्गजवृत्तमाह सपर्वतेति । हे रघुनन्दन सपर्वतवनां पर्वतवनसहितां  
+कृत्स्नां पृथिवीं विरूपाक्षो महागजः शिरसा धारयामास
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+कृत्स्नामिति । तद्दिक्प्रदेशावच्छिन्नामिति शेषः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -799,6 +1240,11 @@ Oh, Rama, the legatee of Raghu, that great easterly elephant Viruupaaksha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And, O Kākutstha, when on sacred days the mighty elephant, from fatigue, shake his head, then takes place the earthquake.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -847,6 +1293,23 @@ On certain occasions, oh, Rama of Kakutstha, when that great-elephant
 
 All three commentators explain that on sacred lunar junctures (_parvaṇi kāle_), when Virūpākṣa gently shifts his head to relieve his fatigue (_viśramārthaṃ śramaśāntyartham, kareṇa bhūmiṃ dhṛtvā kiṃcic calati_), a tremor shakes the earth.
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+यदेति । यदा पर्वणि यस्मिन् काले भवेत् भवति । यद्वा यदापर्वणि यस्मिन् क्षणे । "तिथिभेदे क्षणे पर्व" इत्यमरः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+यदेति । हे काकुत्स्थ राम महागजः विरूपाक्षः यदा यस्मिन्पर्वणि काले  
+खेदात्खेदं प्राप्य विश्रामार्थं शीघ्रं चालयते करेण भूमिं सङ्गृह्य  
+किञ्चिच्चलतीत्यर्थः तदा भूमिकम्पः भवेत्
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+यदा पर्वणियस्मिन् काले । "तिथिभेदे क्षणे पर्व" इति निघण्टुः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -866,6 +1329,11 @@ Honoring Virūpākṣa in the east with clockwise circumambulation, Sagara’s s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Thereupon, O Rāma, going round that mighty elephant, and honouring him duly, they went on piercing the under earth.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -916,6 +1384,20 @@ They circumambulated the great elephant in supplication, oh Rama, and
 
 **Tilaka**, **Govindarāja**, and **Śiromaṇi** note that despite their ruthless slaughter of subterranean Asuras and Nāgas, Sagara’s sons showed reverent veneration (_mānayantaḥ pūjayantaḥ_) toward the cosmic directional elephants (_diggajas_) who sustain the world, circumambulating Virūpākṣa clockwise before leaving the eastern quarter (_pūrvāṃ diśaṃ bhittvā_ / _hitvā tyaktvā_, **Śiromaṇi**) to excavate the south.
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मानयन्तः । दिग्गजमिति शेषः । ह्रस्वत्वे̍ ।
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+मानयन्तो हि ते राम जग्मुर्भित्वा रसातलम् ।
+
+ततः पूर्वां दिशं भित्वा दक्षिणां बिभिदुः पुनः ॥ १६ ॥
+
+मानयन्त इति । दिशागजमिति शेषः ॥ १।४०।१५,१६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -925,6 +1407,32 @@ They circumambulated the great elephant in supplication, oh Rama, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And having pierced the East, they pierced the South, and in the Southern quarter also they beheld a mighty elephant, the high-souled Mahāpadma, resembling a huge hill, holding the earth on his head.
+</details>
+
+<details><summary>Griffith</summary>
+
+The mighty beast who earth sustains 
+With shaggy hills and wooded plains.
+
+When, with the changing moon, distressed, 
+And longing for a moment's rest,
+
+His mighty head the monster shakes, 
+Earth to the bottom reels and quakes.
+
+Around that warder strong and vast 
+With reverential steps they passed.
+
+Nor, when the honour due was paid, 
+Their downward search through earth delayed.
+
+But turning from the east aside 
+Southward again their task they plied.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -950,6 +1458,13 @@ _________________
 
 “Then, having cloven the eastern quarter, they dug open the southern quarter in turn (_tataḥ pūrvāṃ diśaṃ bhittvā dakṣiṇāṃ bibhiduḥ punaḥ_); and in the southern quarter as well, they beheld a mighty elephant (_dakṣiṇasyām api diśi dadṛśus te mahāgajam_)—
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । तत इत्यस्य विवरणं पूर्वां दिशं भित्त्वेति
+
+तत इति । दिक्शब्देन देश उच्यते
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -959,6 +1474,18 @@ _________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+There Mahápadma held his place, 
+The best of all his mighty race,
+
+Like some huge hill, of monstrous girth, 
+Upholding on his head the earth.
+
+When the vast beast the princes saw, 
+They marvelled and were tilled with awe.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1014,6 +1541,23 @@ After splitting the eastern direction then they split opened the southern
 
 In the southern quarter the princes behold the directional elephant _Mahāpadma_ bearing the earth (_gāṃ pṛthivīm_) upon his head and are filled with supreme wonder (_uttamaṃ paramaṃ vismayaṃ jagmuḥ_, **Śiromaṇi**) at his colossal form (_adbhutarūpadarśanāt_). **Govindarāja** notes that the un-lengthened stem _sumahat-_ in _sumahatparvatopamam_ (where Pāṇini 6.3.46 prescribes _sumahā-_) is an Ārṣa usage (_sumahad ity ārṣam_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+महापद्ममिति । धारयन्तं पृथिवीमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+प्रासङ्गिकगजवर्णनं समाप्पय प्रकृतसगरपुत्रवृत्तमाह तमिति । हे राम हि ते  
+अश्वप्राप्तये रसातलं भित्त्वा दिशः पालं तं महागजं मानयन्तः पूजयन्तस्ते  
+सगरपुत्राः प्रदक्षिणं कृत्वा पूर्वां दिशं हित्वा त्यक्त्वा दक्षिणां दिशं  
+जग्मुः । ततस्तस्यां दिशि पुनर्बिभिदुः दक्षिणस्यां दिश्यपि महात्मानं  
+पूज्यस्वरूपं सुमहापर्वतोपममत्यन्तबृहत्पर्वतसदृशं शिरसा गां पृथिवीं  
+धारयन्तं महापद्मं महापद्मसञ्ज्ञकं महागजं ते सगरपुत्राः ददृशुः उत्तमं  
+परमं विस्मयं च जग्मुः प्रापुः अद्भुतरूपदर्शनादितिभावः विनापि चं समुच्चयः  
+। त्रयाणामेकत्रान्वय
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1023,6 +1567,19 @@ In the southern quarter the princes behold the directional elephant _Mahāpadma_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And thereat they marvelled greatly.
+
+And having gone round him, the sixty thousand sons of the high-souled Sagara began to penetrate into the Western region.
+</details>
+
+<details><summary>Griffith</summary>
+
+The sons of high-souled Sagar round 
+That elephant in reverence wound.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1069,6 +1626,38 @@ On circumabulating that elephant Mahaapada in supplication, they the
 
 **Govindarāja** and **Śiromaṇi** point out that _diśam_ (“direction”) stands by metonymy for the subterranean tract of land in that quarter (_dikśabdena deśa ucyate_), where the princes circumambulate Mahāpadma and encounter the mountain-like western directional elephant _Saumanasa_ (_saumanasasaṃjñakaṃ diśāgajam_).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+प्रदक्षिणं कृत्वा दिग्गजमिति शेषः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तत इति । ततो महागजदर्शनानन्तरं प्रदक्षिणं कृत्वा महापद्ममिति शेषः ।  
+महात्मनः सगरस्य षष्टिः पुत्रसहस्राणि पश्चिमां दिशं तद्दिग्भूमिं बिभिदु
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+शिरसा धारयन्तं ते विस्मयं जग्मुरुत्तमम् ।
+
+ततः प्रदक्षिणं कृत्वा सगरस्य महात्मनः ॥ १८ ॥
+
+षष्टिः पुत्रसहस्राणि पश्चिमां बिभिदुर्दिशम् ।
+
+पश्चिमायामपि दिशि महान्तमचलोममम् ॥ १९ ॥
+
+दिशागजं सौमनसं ददृशुस्ते महाबलाः ।
+
+तं ते प्रदक्षिणं कृत्वा पृष्ट्वा चापि निरामयम् ॥ २० ॥
+
+खनन्तः समुपक्रान्ता दिशं हैमवतीं ततः ।
+
+उत्तरस्यां रघुश्रेष्ठ ददृशुर्हिमपाण्डुरम् ॥ २१ ॥
+
+निरामयं । कुशलमिति यावत् । खनन्तःखननं कुवार्णाः ते हैमवतीं दिशं तदा समुपक्रान्ताःउपगतवन्तः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1078,6 +1667,23 @@ On circumabulating that elephant Mahaapada in supplication, they the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And in the western quarter also those highly powerful ones beheld the elephant of that quarter named Saumanas, resembling a mighty mountain.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then in the western region they 
+With might unwearied cleft their way.
+
+There saw they with astonisht eyes 
+Saumanas, beast of mountain size.
+
+Round him with circling steps they went 
+With greetings kind and reverent.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1117,6 +1723,12 @@ Even in the westerly direction those great mighty sons of Sagara beheld
 
 “In the western quarter as well (_paścimāyām api diśi_), those princes of mighty strength beheld the mountain-like directional elephant named Saumanasa (_mahāntam acalopamaṃ diśāgajaṃ saumanasaṃ dadṛśus te mahābalāḥ_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+पश्चिमायामिति । महाबलास्ते सगरपुत्रापश्चिमायां दिश्यपि अचलोपमं  
+पर्वतसदृशमत एव महान्तं सौमनसं सौमनससञ्ज्ञकं दिशागजं ददृशुः
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1134,6 +1746,12 @@ After honoring Saumanasa in the west and the snow-white elephant Bhadra in the n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Griffith</summary>
+
+On, on--no thought of rest or stay-- 
+They reached the seat of Soma's sway.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1193,6 +1811,16 @@ Circumambulating that elephant namely Sumanasa in western side, and
 
 **Tilaka**, **Govindarāja**, and **Śiromaṇi** gloss _nirāmayam_ as “well-being” (_kuśalam_). On _diśaṃ somavatīm_, **Tilaka** explains it as the northern quarter presided over by Soma (_udīcīm_), and **Śiromaṇi** notes that _somavatīm_ is the reading endorsed by Bhaṭṭa (_somavatīm iti bhaṭṭasaṃmataḥ pāṭhaḥ_), whereas **Govindarāja** and **Śiromaṇi** read _haimavatīm_ (“the direction of Himavān”). In the north they behold the snow-white (_himapāṇḍuram_) directional elephant _Bhadra_ and reverently touch him (_samālabhya spṛṣṭvā_, **Tilaka**, **Govindarāja** citing _Amarakośa_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तमिति । निरामयं कुशलम् । समुपक्रान्ताः गताः । हैमवतीं हिमवत्सम्बन्धिनीम्
+</details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+तमिति । निरामयं कुशलम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1202,6 +1830,21 @@ Circumambulating that elephant namely Sumanasa in western side, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And having gone round him and asked him as to his welfare, they delving on, arrived at the Northern region.
+
+And on the North like wise, O foremost of the Raghus, they beheld Bhadra, white as snow, holding this earth on his goodly person.
+</details>
+
+<details><summary>Griffith</summary>
+
+There saw they Bhadra, white as snow, 
+With lucky marks that fortune show,
+
+Bearing the earth upon his head.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1242,6 +1885,11 @@ In the northern direction, oh, Rama, they beheld Bhadra, a snow-white
 
 “In the northern quarter, O best of the Raghus, they beheld the snow-white directional elephant Bhadra (_uttarasyāṃ raghuśreṣṭha dadṛśur himapāṇḍuraṃ bhadram_), upholding this earth with his auspicious form (_bhadreṇa vapuṣā dhārayantaṃ mahīm imām_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+भद्रं भद्राख्यम् ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1251,6 +1899,11 @@ In the northern direction, oh, Rama, they beheld Bhadra, a snow-white
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Having felt as well as gone round him, those sixty thousand sons of Sagara went on penetrating the depths of the earth.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1290,6 +1943,24 @@ On touching that elephant reverently and also circumambulating it,
 
 “Having reverently touched him and circumambulated him clockwise (_samālabhya tataḥ sarve kṛtvā cainaṃ pradakṣiṇam_), all sixty thousand sons cloven the surface of the earth (_ṣaṣṭiḥ putrasahasrāṇi bibhidur vasudhātalam_).
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+तमिति । खनन्तस्ते सर्वे षष्टिः पुत्रसहस्राणि सागराः सगरपुत्रास्तं सौमनसं  
+गजं प्रदक्षिणं कृत्वा निरामयं कुशलं च पृष्ट्वा हैमवतीं  
+हिमवत्सम्बन्धिनीमुत्तरां दिशं समुपाक्रान्ताः प्राप्ताः सन्तः तथा तेन  
+प्रकारेण वसुधातलं बिभिदुः । हे रघुश्रेष्ठ उत्तरस्यां दिशि हिमपाण्डुरं  
+हिमसदृशश्वेतं भद्रेण कल्याणयुक्तेन वपुषा इमां महीं धारयन्तं भद्रं  
+भद्राख्यगजं ददृशुः ततः दर्शनानन्तरमेनं भद्रं समालभ्य स्पृष्ट्वा  
+प्रदक्षिणं च कृत्वा ततः उत्तरदिशातः प्रागुत्तरामैशानीं प्रथितां  
+प्रसिद्धां दिशं गत्वा रोषात्क्रोधात्सर्वे सगरात्मजाः पृथिवीमभ्यखनन् ।  
+चतुर्णां सम्मिलितान्वयः ऽसोमवतीमिति भट्टसम्मतः पाठःऽ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+समालभ्यउपलभ्येति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1299,6 +1970,27 @@ On touching that elephant reverently and also circumambulating it,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Then repairing to the famous North eastern region, Sagara’s sons becoming enraged, began to dig the earth.
+</details>
+
+<details><summary>Griffith</summary>
+
+Round him they paced with solemn tread, [^gr1_1_41_p3_n1]
+
+[^gr1_1_41_p3_n1]: 'One of the elephants which, according to an ancient belief popular in India, supported the earth with their enormous backs; when one of these elephants shook his wearied head the earth trembled with its woods and hills. An idea, or rather a mythical fancy, similar to this, but reduced to proportions less grand, is found in Virgil when he speaks of Enceladus buried under Ætna:
+
+And honoured him with greetings kind, 
+Then downward yet their way they mined.
+
+They gained the tract 'twixt east and north 
+Whose fame is ever blazoned forth,
+
+And by a storm of rage impelled, 
+Digging through earth their course they held.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1348,6 +2040,34 @@ The sons of Sagara have then gone to the auspicious northeast direction,
 
 All three commentators identify _prāguttarāṃ diśam_ as the northeastern quarter (_aiśānīṃ diśam_), celebrated as auspicious for all sacred rites (_sarvakarmārhatvena prasiddhām_, **Tilaka**). Why does v. 24 use both _sāgarāḥ_ and _sagarātmajāḥ_? **Govindarāja** explains that the two patronymics distinguish the two successive actions of marching and digging (_gamanakhananakriyābhedāt_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+प्रागुत्तरामैशानीम् । प्रथितां सर्वकर्मार्हत्वेन प्रसिद्धाद्म् ।
+
+सनातनः प्रतिकल्पमवश्यं भाव्यः श्रौतस्मार्तसागरादिशब्दैर्दृष्ट एव । अतस्तत्र न शोकः कार्य इति भावः । एवं दीर्घदर्शिनां दीर्घदर्शिभिः सगरपुत्रविनाशोऽयं दृष्ट एव । अतस्तत्रापि शोकोऽनुचितः । शेषे षष्ठी । यद्वा अदीर्घदर्शिनामिति च्छेदः ।  
+५ ॥ निर्घातसवनिःस्वनः । निर्घातनिःस्वनसदृश इत्यर्थः ।  
+८ ॥ तेऽस्मासु परमनुग्रहबुद्धिरस्तु । वयं किं करिष्याम । सलोपश्छान्दसः । बुद्धिरुपायः ।  
+१० ॥ भूयो विभेद्येत्यन्वयः । कृतार्थाश्च कृतार्थाश्चेत्तदा निवर्तत निवर्तध्वमित्यर्थे आर्षमेतत् । अन्यथा न निवृत्तिरित्यर्थः ।  
+१२ ॥ खन्यमान इति । षष्टियोजनसहस्रपरमपीति शेषः । दिशा इत्याबन्तम् ।  
+१३ ॥ कृत्स्नाम् । तदेकप्रदेशाच्छिन्नामिति शेषः ।  
+१४ ॥ यदा पर्वणि यस्मिन्काले यस्मिन्क्षणे । ऽतिथिमैदे क्षणे पर्वऽ इत्यमरः ।  
+१८ ॥ प्रदक्षिणं कृत्वा । दिग्गजमिति शेषः ।  
+२० ॥ निरामयं कुशलम् । सोमवतीमुदीचीम् ।  
+२२ ॥ समालभ्य स्पृष्ट्वा ।  
+कपिलं कपिलरूपधारिणम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+तत इति । प्रागुत्तराम् ऐशानीं दिशम् । प्रथिताम् अश्वगमनयोग्यतावतीम् ।  
+गमनखननक्रियाभेदात्सागरसगरात्मजपदप्रयोगः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+प्रागुत्तरयोरन्तरालंप्रागुत्तरांईशानदिशमिति यावत्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1357,6 +2077,20 @@ All three commentators identify _prāguttarāṃ diśam_ as the northeastern qua
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And there those high-souled, exceedingly powerful and vehement ones beheld the eternal Vasudeva in the guise of Kapila.
+</details>
+
+<details><summary>Griffith</summary>
+
+Then all the princes, lofty-souled, 
+Of wondrous vigour, strong and bold,
+
+Saw Vásudeva standing there 
+In Kapil's form he loved to wear,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1387,6 +2121,18 @@ All three commentators identify _prāguttarāṃ diśam_ as the northeastern qua
 
 In the northeast those princes of gigantic stature (_mahātmānaḥ mahākāyāḥ_, **Govindarāja**) and relentless effort (_atiprayatnāḥ_, **Śiromaṇi**) behold the eternal Lord Vāsudeva manifest as Sage Kapila (_kapilarūpadhāriṇam_, **Tilaka**).
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+त इति । कपिलम् कपिलरूपधारिणम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते इति । महात्मानः अतिप्रयत्नाः भीमवेगाः अतिवेगविशिष्टाः महाबलाः सर्वे  
+ते सगरपुत्राः तत्र ऐशान्यां दिशि एव सनातनं नित्यसिद्धं कपिलं  
+कपिलरूपवन्तं वासुदेवं ददृशुः । तुशब्द एवार्थे
+</details>
 </details>
 
 <details><summary>सर्वाष् टीकाः - अवतारिका</summary>
@@ -1404,6 +2150,17 @@ Sighting the sacrificial horse grazing near Sage Kapila, the deluded princes rus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And there also, experiencing exceeding delight, O descendant of Raghu, they found his horse, browsing hard by.
+</details>
+
+<details><summary>Griffith</summary>
+
+And near the everlasting God 
+The victim charger cropped the sod.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1457,6 +2214,32 @@ But all those great-souled and great-mighty ones with terrible dash
 
 **Śiromaṇi** notes that _dadṛśuḥ_ from v. 25 carries over to govern _hayam_ (“they saw the horse grazing on grass near that divine sage,” _tṛṇāni bhakṣayantam_, **Govindarāja**). **Tilaka** derives _yajñahanam_ with the _pacādi_ suffix _ac_ (_hantīti hanaḥ_) and underscores the princes’ fatal rashness: without inquiry (_avicārataḥ_), they mistook Kapila himself for the horse-thief. **Śiromaṇi** observes that although Kapila sat alone and serene (_svasthatayā sthite ekākiny api_), all sixty thousand princes armed themselves with spades, plows, trees, and boulders and cried “Stand! Stand!”—thereby betraying their own terror and highlighting Kapila’s overwhelming spiritual radiance.
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+हयमिति । हे रघुनन्दन तस्य देवस्य कपिलस्य अविदूरतः समीपे चरन्तं हयं च  
+ददृशुः तेन हेतुना ते सर्वे अतुलमनुपमं प्रहर्षं प्राप्ताः  
+ददृशुरित्यनुकृष्यते । चो हेतौ
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+ददृशुः कपिलं तत्र वासुदेवं सनातनम् ।
+
+हयं च तस्य देवस्य चरन्तमविदूरतः ॥ २५ ॥
+
+प्रहर्षमतुलं प्राप्ताः सर्वे ते रघुनन्दन
+
+ते तं १यज्ञहनं ज्ञात्वा क्रोधपर्याकुलेक्षणाः ॥ २६ ॥
+
+(१ हयहरं ज्ञात्वा, यज्ञहरं ज्ञात्वाङ)
+
+खनित्रलाङ्गलधरा नानावृक्षशिलाधराः ।
+
+अभ्यधावन्त संक्रुद्धाः तिष्ठ तिष्ठेति चाब्रुवन् ॥ २७ ॥
+
+ते तमिति । तंकपिलमेव यज्ञहनंयज्ञं हन्तीति, पचाद्यच्, अविचारतस्तमेवाश्वापहारद्वारा यज्ञहन्तारं ज्ञात्वा इत्यर्थः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1466,6 +2249,17 @@ But all those great-souled and great-mighty ones with terrible dash
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And knowing him to be the destroyer of the sacrifice, they bearing spades, and ploughs, and innumerable trees and crags, with eyes reddened with ire, furiously rushed against him, exclaiming, ‘Stay! Stay!
+</details>
+
+<details><summary>Griffith</summary>
+
+They saw with joy and eager eyes 
+The fancied robber and the prize,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1517,6 +2311,21 @@ The eyes of the princes are agitated in fury in construing the sage
 
 “Deeming him to be the destroyer of their sacrifice (_te taṃ yajñahanaṃ jñātvā_), their eyes rolling with rage (_krodhaparyākulekṣaṇāḥ_), grasping spades and plowshares and brandishing various trees and boulders (_khanitralāṅgaladharā nānāvṛkṣaśilādharāḥ_)—
 </details>
+
+<details><summary>महेश्वरतीर्थः (तत्त्वदीपिका)</summary>
+
+ते तं यज्ञहनमिति । हन्तीति हनः, पचाद्यच् । अविचारतः तमेव अश्वापहारद्वारा यज्ञहन्तारं ज्ञात्वेत्यर्थः
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+ते तमिति । तं कपिलं यज्ञहनमश्वापहरणेन यज्ञविघ्नकर्तारं ज्ञात्वा  
+सङ्क्रुद्धाः अतिक्रोधं प्राप्ताः अत एव क्रोधपर्याकुलेक्षणाः अत एव  
+खनित्रलाङ्गलधराः नानावृक्षशिलाधराः ते सगरात्मजाः अभ्यधावन्त तिष्ठ तिष्ठ  
+इति च अब्रुवन् स्वस्थतया स्थिते एकाकिन्यपि तस्मिनृ दृष्टे सर्वेषां  
+वृक्षशिलादिग्रहणेन तिष्ठ तिष्ठेत्युक्त्या च तेषां भ्रमः सूचितः तेन  
+कपिलस्य तेजोतिशयः सूतिचः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1527,6 +2336,11 @@ The eyes of the princes are agitated in fury in construing the sage
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And you it is that hast stolen our sacrificial horse.’ O you of wicked understanding, know that you have fallen into the hands of the sons of Sagara.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1580,6 +2394,18 @@ You the malicious one, you have indeed stolen our ritual-horse, and
 
 **Govindarāja** and **Śiromaṇi** parse _durmedhaḥ_ as vocative singular (“O dull-witted one!”), while **Śiromaṇi** explains the menace implied in “Know that we are Sagara’s sons” (_aparādhatulyadaṇḍam avaśyaṃ tvaṃ prāpsyasīti dhvanitam_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अस्माकमिति । दुर्मेध इति सम्बोधनम्
+</details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+अस्माकमिति । हे दुर्मेधः दुष्टबुद्धे हि यतो ऽस्माकं यज्ञियं तुरगमश्वं  
+त्वं हृतवानसि हि अतः सम्प्राप्तान् सगरात्मजान्नो ऽस्मान् त्वं विद्धि  
+एतेनापराधतुल्यदण्डमवश्यं त्वं प्राप्स्यसीति ध्वनितम्
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1589,6 +2415,17 @@ You the malicious one, you have indeed stolen our ritual-horse, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+Hearing this speech of theirs, Kapila, O descendant of Raghu, overwhelmed with rage uttered a tremendous roar.
+</details>
+
+<details><summary>Griffith</summary>
+
+And on him rushed the furious band 
+Crying aloud, Stand, villain! stand!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1628,6 +2465,32 @@ On hearing their words, oh, Rama, the descendant of Raghu, then sage
 
 “‘O dull-witted one, know that we who have arrived here are the sons of Sagara (_durmedhas tvaṃ hi saṃprāptān viddhi naḥ sagarātmajān_)!’ Hearing those words of theirs, O delight of the Raghus, Kapila (_śrutvā tad vacanaṃ teṣāṃ kapilo raghunandana_)—
 </details>
+
+<details><summary>शिवसहायः (शिरोमणिः)</summary>
+
+श्रुत्वेति । हे रघुनन्दन तदा तत्कथनसमये तेषां सगरात्मजानां तद्वचनं  
+श्रुत्वा महता रोषेणाविष्टः कपिलः हुङ्कारमकरोत्
+
+कपिलहुङ्कारोत्तरकालिकं वृत्तमाह तत इति । हे काकुत्स्थनाम ततो  
+हुङ्कारानन्तरमप्रमेयेन अनियतप्रभावेण महात्मना कपिलेन सर्वे सगरात्मजाः  
+भस्मराशीकृताः भस्मसमूहतां प्रापिताः
+
+इति श्रीमद्वाल्मीकीयरामायणव्याख्याने रामायणशिरोमणौ बालकाण्डे चत्वारिंशः  
+सर्गः
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+श्रुत्वा तु वचनं तेषां कपिलो रघुनन्दन
+
+रोषेण महता ऽ ऽविष्टो हुङ्कारमकरोत्तदा ॥ २९ ॥
+
+ततस्तेनाप्रमेयेन कपिलेन महात्मना ।
+
+भस्मराशीकृताः सर्वे, काकुत्स्थ सगरात्मजाः ॥ ३० ॥
+
+इत्यार्षे श्रीमद्रामायणे बालकाण्डे चत्वारिंशः सर्गः
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1637,6 +2500,20 @@ On hearing their words, oh, Rama, the descendant of Raghu, then sage
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Dutt</summary>
+
+And then, O Kākutstha, the sons of Sagara were reduced to ashes by the high-souled and incomparable Kapila.
+</details>
+
+<details><summary>Griffith</summary>
+
+'Avaunt! avaunt!' great Kapil cried, 
+His bosom flusht with passion's tide;
+
+Then by his might that proud array 
+All scorcht to heaps of ashes lay.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1695,6 +2572,21 @@ On hearing their words, oh, Rama, the descendant of Raghu, then sage
 **40.30 (huṃkāram akarot & bhasmarāśīkṛtāḥ)**
 
 By a single syllable of wrath (_huṃkāra_), the unfathomable sage Kapila (_aprameyena aniyataprabhāveṇa_) instantly reduced all sixty thousand princes to heaps of ashes (_bhasmasamūhatāṃ prāpitāḥ_, **Śiromaṇi**).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इत्यार्षे श्रीरामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे चत्वारिंशः सर्गः ॥  
+४० ॥
+
+तत इति । अप्रमेयेन अप्रमेयवैभवेन
+</details>
+
+<details><summary>माधवयोगी (अमृतकटकः)</summary>
+
+--
+
+नीड(३०)मानः सर्गः
 </details>
 </details>
 

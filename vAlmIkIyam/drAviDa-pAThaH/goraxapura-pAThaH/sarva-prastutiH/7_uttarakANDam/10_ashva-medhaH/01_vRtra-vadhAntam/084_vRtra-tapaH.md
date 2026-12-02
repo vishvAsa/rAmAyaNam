@@ -85,6 +85,18 @@ _________________
 
 “The horse sacrifice is a great rite, the purifier of all sins (_aśvamedho mahāyajñaḥ pāvanaḥ sarva-pāpmanām_); let this purifying, unassailable sacrifice find favor with you, O delight of the Raghus (_pāvanas tava durdharṣo rocatāṃ raghunandana_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+सर्वपाप्मनां पावनोऽस्ति । यतश्च स पावनः, अतो रोचताम् । अनुष्ठातुमिति शेषः ।
+
+अश्वमेधस्य सर्वपापशोधकत्वम् ‘सर्वे पाप्मानं तरति तरति ब्रह्महत्याम्’ इति श्रुतिसिद्धं बोधयितुं पुराणवृत्तान्तमाह—श्रूयते हीति । वासवे वासवविषये ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+रोचतामित्यादि । अनुष्ठातुमिति शेषः । सर्वं पाप्मानं तरति तरति ब्रह्महत्यां योश्वमेधेन यजते इति श्रुतेः ॥ २ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -118,6 +130,11 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Indeed, an ancient history is heard concerning the exceedingly great-souled Vāsava (_śrūyate hi purāvṛttaṃ vāsave sumahātmani_): beset by the sin of brahmin-slaughter, Śakra was purified through the horse sacrifice (_brahmahatyāvṛtaḥ śakro hayamedhena pāvitaḥ_).
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+एवमश्वमेधस्य ब्रह्महत्यान्तसर्वपापशोधकत्वे पुरावृत्तकथनं – श्रूयते हीत्यादि ॥ ३-४ ॥
 </details>
 </details>
 
@@ -153,6 +170,11 @@ _________________
 
 “Of old, O mighty-armed one, during a time of amity between gods and asuras (_devāsura-samāgame_), there lived a mighty daitya named Vṛtra, esteemed by all the worlds (_vṛtro nāma mahān āsīd daiteyo loka-sammataḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+देवासुरसमागमे देवासुरस्नेहकाले ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -186,6 +208,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “A hundred yojanas broad and three times as tall as that (_vistīrṇo yojana-śatam ucchritas triguṇaṃ tataḥ_), he looked upon the three worlds everywhere with affection and tender love (_anurāgeṇa lokāṃs trīn snehāt paśyati sarvataḥ_).
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+ततस्त्रिगुणम् । योजनशतत्रयमित्यर्थः । त्रीꣳल्लोकांस्तद्गर्तिप्राणिनोऽनुरागेण स्वीयत्वाभिमानेन हेतुना स्नेहात्संतोषयुक्तचक्षुषा पश्यति स्म ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+ततस्त्रिगुणमिति । योजनशतत्रयमित्यर्थः । अनुरागेण स्वीयत्वाभिमानेन हेतुना, स्नेहात् ॥ ५-८ ॥
 </details>
 </details>
 
@@ -331,6 +363,16 @@ _________________
 
 Then the thought arose in him (_tasya buddhiḥ samuptannā_): “Let me practice unsurpassed austerity (_tapaḥ kuryām anuttamam_), for austerity is the supreme good (_tapo hi paramaṃ śreyaḥ_), while all other pleasure is mere delusion (_sammoham itarat sukham_).”
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+इतरत्सुखं विषयसुखम् । संमोहं संमोहकरम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+इतरत्सुखमिति । वैषयिकसुखमित्यर्थः ॥ ९ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -368,6 +410,16 @@ _________________
 
 Entrusting his eldest son Madhureśvara to the citizens (_nikṣipya sutaṃ jyeṣṭhaṃ paureṣu madhureśvaram_), he entered upon fierce austerity, scorching all the deities (_tapa ugraṃ samātiṣṭhat tāpayan sarva-devatāḥ_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+मथुरेश्वरं मधुमश्चासौ तन्नामकत्वादीश्वरस्तम् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+मधुरः सौम्यश्वासावीश्वरश्च मधुरेश्वरः तं । मधुराया नगर्या ईश्वरं वा ॥ १० ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -401,6 +453,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 While Vṛtra was practicing austerity (_tapas tapyati vṛtre tu_), Vāsava, like one grievously afflicted (_paramārtavat_), approached Viṣṇu and spoke these words (_viṣṇuṃ samupasaṅkramya vākyam etad uvāca ha_):
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+परमार्तवत्परमार्तः सन् ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+परमार्तवत् परमार्तः सन् ॥ ११-१२ ॥
 </details>
 </details>
 
@@ -478,6 +540,11 @@ _________________
 
 “If he should continue to practice austerity still further, O lord over the asuras (_yady asau tapa ātiṣṭhed bhūya evāsureśvara_), for as long as the worlds endure, so long will they remain obedient to his will (_yāval lokā dhariṣyanti tāvad asya vaśānugāḥ_).
 </details>
+
+<details><summary>गोविन्दराजः</summary>
+
+भूय एव अतः परमपीत्यर्थः । भूतजातमपीति शेषः ॥ १३ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -511,6 +578,16 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Yet you overlook this exceedingly lofty and mighty being (_taṃ cainaṃ paramodāram upekṣasi mahābalam_)—though Vṛtra would not survive a single instant were you enraged, O lord of the gods (_kṣaṇaṃ hi na bhaved vṛtraḥ kruddhe tvayi sureśvara_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+क्षणं न भवेत् । न जीवेदित्यर्थः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+क्षणमपि न भवेत् न जीवेदित्यर्थः ॥ १४ ॥
 </details>
 </details>
 
@@ -546,6 +623,18 @@ _________________
 
 “For ever since he entered into a bond of friendship with you, O Viṣṇu (_yadā hi prīti-saṃyogaṃ tvayā viṣṇo samāgataḥ_), from that very time onward he attained lordship over the worlds (_tadāprabhṛti lokānāṃ nāthatvam upalabdhavān_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वत्संतोषेणैव तस्य सौख्यमित्याह—यदा हीति । तदारभ्यैवेदं तस्य माहात्म्यमिति शेषः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+उपलब्धवान् वृत्र इति शेषः॥ १५ ॥
+
+स त्वमिति । रक्षणेनेति शेषः ॥ १६ ॥
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -580,6 +669,11 @@ _________________
 
 “Therefore, ever attentive, bestow your grace upon the worlds (_sa tvaṃ prasādaṃ lokānāṃ kuruṣva susamāhitaḥ_), for through what you do the entire universe will become tranquil and free from affliction (_tvatkṛtena hi sarvaṃ syāpraśāntam arujaṃ jagat_).
 </details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+त्वत्कृतेन । रक्षणेनेति शेषः ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -613,6 +707,22 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “Behold, O Viṣṇu, all these dwellers in heaven look eagerly to you (_ime hi sarve viṣṇo tvāṃ nirīkṣante divaukasaḥ_); come to their aid through the mighty slaying of Vṛtra (_vṛtra-ghātena mahatā teṣāṃ sāhyaṃ kuruṣva ha_)!
+</details>
+
+<details><summary>रामाभिरामः (तिलकम्)</summary>
+
+वृत्रघातेन हेतुना तेषां साह्यमुपकारं कुरु । हशब्दः पादपूरकः ।
+
+यद्यपीदं सुरसाहाय्यकरणमन्येषामसुराणामसह्यं तथापि कुरु । यस्मादगतीनामस्माकं सुराणां भवानेव गतिः शरणम् ।
+
+अथ लक्ष्मणेनाश्वमेध एव सर्वार्थसाधकोऽनुष्ठेय इत्युक्त्वा तदुपोद्वलकं वृत्रवधाख्यानं प्रस्तूयेत—तथेति ।  
+१२ ॥ भूयोऽतःपरमपि । धरिष्यन्ति । भूतजातमिति शेषः । तावदस्य वशानुगाः सर्वे वयं देवगणा भविष्याम इति शेषः ।  
+इति श्रीरामाभिरामे श्रीरामीये रामायणतिलके वाल्मीकीय आदिकाव्ये उत्तरकाण्डे चतुरशीतितमः सर्गः ।
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+वृत्रघातेन हेतुना साह्यं उपकारं कुरु । हशब्दः पादपूरकः ॥ १७ ॥
 </details>
 </details>
 
@@ -658,5 +768,10 @@ _________________
 <details><summary>English (Gemini 4, itihasa.io)</summary>
 
 “For continually have you rendered aid to these great-souled gods (_tvayā hi nityaśaḥ sāhyaṃ kṛtam eṣāṃ mahātmanām_); this task is unbearable for any others, and you are the refuge of the refugeless (_asahyam idam anyeṣām agatīnāṃ gatir bhavān_).”
+</details>
+
+<details><summary>गोविन्दराजः</summary>
+
+अन्येषामिदमसह्यं । अन्येषामसुराणां यद्यपि त्वत्साह्यमसह्यमथापि तत्कुरु । हि यस्माद्भवानेवागतीनां गतिः तस्मात् ॥ १८ ॥
 </details>
 </details>
