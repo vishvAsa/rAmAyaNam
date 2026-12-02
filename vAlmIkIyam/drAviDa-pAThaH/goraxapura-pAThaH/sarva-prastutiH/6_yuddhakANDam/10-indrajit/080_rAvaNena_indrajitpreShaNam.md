@@ -775,7 +775,7 @@ Furnished with great bracelets of Jāmbūnada gold (_jāmbūnadamahākambuḥ_) 
 
 <details><summary>रामाभिरामः (तिलकम्)</summary>
 
-जाम्बूनदमया महान्तः कम्बवो वलया यस्य । ऽकम्बुर्ना वलये शङ्खेऽ इत्यमरः ।
+जाम्बूनदमया महान्तः कम्बवो वलया यस्य । ‘कम्बुर्ना वलये शङ्खे’ इत्यमरः ।
 </details>
 
 <details><summary>गोविन्दराजः</summary>

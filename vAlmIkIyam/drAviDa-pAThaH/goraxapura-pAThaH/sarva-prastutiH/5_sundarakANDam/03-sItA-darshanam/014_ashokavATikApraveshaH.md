@@ -2216,7 +2216,7 @@ creepers and with many leaves surrounded everywhere with platforms made of gold.
 
 <details><summary>रामाभिरामः (तिलकम्)</summary>
 
-एकां मुख्यां वृक्षान्तरसंबन्धरहितां च, काञ्चनीं तद्वर्णां शिंशपाम् । ऽपिच्छिला गुरुशिंशपाऽ इति कोशः ।
+एकां मुख्यां वृक्षान्तरसंबन्धरहितां च, काञ्चनीं तद्वर्णां शिंशपाम् । ‘पिच्छिला गुरुशिंशपा’ इति कोशः ।
 </details>
 
 <details><summary>मुनिभावप्रकाशिका</summary>

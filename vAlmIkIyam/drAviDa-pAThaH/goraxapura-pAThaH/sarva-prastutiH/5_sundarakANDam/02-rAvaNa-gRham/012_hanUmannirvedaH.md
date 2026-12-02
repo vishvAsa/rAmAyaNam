@@ -193,7 +193,7 @@ Not seeing that beloved of Raghu’s scion (_priyām apaśyan raghunandanasya t�
 
 <details><summary>रामाभिरामः (तिलकम्)</summary>
 
-न म्रियते न जीवति स्म । ऽध्रुवं नु सीता म्रियतेऽ इति क्वचित्पाठः । तत्र हेतुः—यथेति । यत इत्यर्थः ।
+न म्रियते न जीवति स्म । ‘ध्रुवं नु सीता म्रियते’ इति क्वचित्पाठः । तत्र हेतुः—यथेति । यत इत्यर्थः ।
 </details>
 
 <details><summary>मुनिभावप्रकाशिका</summary>

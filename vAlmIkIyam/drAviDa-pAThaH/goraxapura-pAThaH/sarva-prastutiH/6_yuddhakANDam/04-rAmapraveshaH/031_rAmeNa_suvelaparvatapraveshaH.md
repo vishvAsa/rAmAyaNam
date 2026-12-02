@@ -1732,7 +1732,7 @@ Both Mainda and Dvivida, those two foremost bulls among monkeys (_vānara-varar�
 
 <details><summary>रामाभिरामः (तिलकम्)</summary>
 
-ऽकुमुदस्तु महातेजा निष्कूजन्सायकैर्हतःऽ इति पाङ्गः पाठः ।
+‘कुमुदस्तु महातेजा निष्कूजन्सायकैर्हतः’ इति पाङ्गः पाठः ।
 </details>
 
 <details><summary>गोविन्दराजः</summary>

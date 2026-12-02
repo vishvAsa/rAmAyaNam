@@ -1021,7 +1021,7 @@ Through three days and nights (_ahorātrais tribhiḥ_) the hero was with great 
 
 <details><summary>रामाभिरामः (तिलकम्)</summary>
 
-ऽरावणं च समाधिगम्ऽ इति पाठे सम्यगाधिः समाधिर्मनोव्यथा तां गच्छतीत्यर्थ इति तीर्थः ।
+‘रावणं च समाधिगम्’ इति पाठे सम्यगाधिः समाधिर्मनोव्यथा तां गच्छतीत्यर्थ इति तीर्थः ।
 </details>
 </details>
 
@@ -2565,7 +2565,7 @@ eventhough being kept back in many ways by his friends.
 
 <details><summary>रामाभिरामः (तिलकम्)</summary>
 
-निवार्यमाणमप्यनिवर्तिनम् । ऽअनुवर्तिनम्ऽ इति पाठेऽभिमुखमागच्छन्तम् ।
+निवार्यमाणमप्यनिवर्तिनम् । ‘अनुवर्तिनम्’ इति पाठेऽभिमुखमागच्छन्तम् ।
 </details>
 </details>
 

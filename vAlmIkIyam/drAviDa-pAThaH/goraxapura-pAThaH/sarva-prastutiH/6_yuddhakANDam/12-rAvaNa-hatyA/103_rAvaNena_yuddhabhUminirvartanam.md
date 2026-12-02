@@ -884,7 +884,7 @@ Here is Indra&#x27;s great bow (_aindraṃ mahac cāpam_), and armor gleaming li
 
 <details><summary>रामाभिरामः (तिलकम्)</summary>
 
-ऽश्लाघनीयं यशस्यं च महत्कर्म कृतं त्वयाऽ इति व्यङ्ग्योक्तिः ।
+‘श्लाघनीयं यशस्यं च महत्कर्म कृतं त्वया’ इति व्यङ्ग्योक्तिः ।
 </details>
 </details>
 

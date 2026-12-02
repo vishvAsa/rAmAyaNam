@@ -373,7 +373,7 @@ the paradisiacal being like Rama. [3-17-6]
 
 <details><summary>रामाभिरामः (तिलकम्)</summary>
 
-शूर्पणखा । ऽनखमुखात्संज्ञायाम्ऽ इति ङीषोऽभावः ।
+शूर्पणखा । ‘नखमुखात्संज्ञायाम्’ इति ङीषोऽभावः ।
 </details>
 
 <details><summary>मुनिभावप्रकाशिका</summary>

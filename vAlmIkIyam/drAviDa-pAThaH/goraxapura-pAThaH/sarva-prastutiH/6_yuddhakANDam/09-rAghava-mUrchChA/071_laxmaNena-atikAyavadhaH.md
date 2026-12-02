@@ -1669,7 +1669,7 @@ On horseback, on elephant-back (_aśvapṛṣṭhe nāgapṛṣṭhe_), with the
 
 <details><summary>रामाभिरामः (तिलकम्)</summary>
 
-ऽधनुषि कर्षणःऽ इति पाठे कृष्यतेऽनेनेति कर्षणः पाशादिरित्यर्थ इति तीर्थः ।
+‘धनुषि कर्षणः’ इति पाठे कृष्यतेऽनेनेति कर्षणः पाशादिरित्यर्थ इति तीर्थः ।
 </details>
 
 <details><summary>गोविन्दराजः</summary>
@@ -2662,7 +2662,7 @@ Hearing those words of him speaking thus, the son of Sumitrā [Lakṣmaṇa], sl
 
 <details><summary>रामाभिरामः (तिलकम्)</summary>
 
-तत्तस्य वाक्यं रामं प्रत्युक्तम् । स्मयित्वानादृत्य । ऽष्मिङ् अनादरेऽ । इडार्षः ।
+तत्तस्य वाक्यं रामं प्रत्युक्तम् । स्मयित्वानादृत्य । ‘ष्मिङ् अनादरे’ । इडार्षः ।
 </details>
 
 <details><summary>गोविन्दराजः</summary>

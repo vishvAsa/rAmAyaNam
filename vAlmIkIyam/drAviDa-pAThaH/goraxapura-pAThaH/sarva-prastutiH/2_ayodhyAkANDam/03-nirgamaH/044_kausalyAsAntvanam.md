@@ -1782,7 +1782,7 @@ like the rising moon, saluting respectfully your feet, by bowing his head."
 
 <details><summary>रामाभिरामः (तिलकम्)</summary>
 
-अभिवाद्य चरणौ स्पृष्ट्वा । प्रोक्षसे । ऽउक्ष सेचनेऽ ।
+अभिवाद्य चरणौ स्पृष्ट्वा । प्रोक्षसे । ‘उक्ष सेचने’ ।
 </details>
 
 <details><summary>शिवसहायः (शिरोमणिः)</summary>
