@@ -1,0 +1,10 @@
++++
+title = "+तात्पर्यप्रकाश"
+unicode_script = "devanagari"
++++
+
+
+<details><summary>तात्पर्यप्रकाश - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+ed. Vasudeva Laxmana Sharma Pansikar, Delhi, 1918 ([Pramāṇa (`in.lit.ramayana.upajivya.yogavasistha!tatparyaprakasa`)](https://indike.org/pramana/in.lit.ramayana.upajivya.yogavasistha!tatparyaprakasa), Muktabodha Indological Research Institute, CC BY-NC 4.0; included with the Institute's permission (non-commercial, unaltered, credited)).
+</details>
