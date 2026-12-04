@@ -1,5 +1,5 @@
 +++
-title = "+कल्पवल्लिका"
+title = "+बोम्मकण्टि-नृसिंहशास्त्री"
 unicode_script = "devanagari"
 +++
 
