@@ -1526,7 +1526,7 @@ Resounding with swans, cranes, and celestial elephants and dusted with flower-po
 
 *19. hamsa saarasa samghushTaam* = rendered resonant by swans and
 cranes; *chakravaakopa kuujitaam* = with cackling of Chakrawaka birds; *vihagaiH* =
-(other) birds; *sadaamadaiH* = which are in rut all through; *abhisannaaditamtaraam*
+(other) birds; *sadaamadaiH* = which are in rut all through; *abhipannaamaninditaam*
 = kept hovering in its middle. **-Chakravaka is a species of bird; which gets disunited with its
 mate by night.
 
