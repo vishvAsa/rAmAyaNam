@@ -36,7 +36,7 @@ Bidding the sages cast aside fear and state their need, Rāma hears Cyavana reco
 किं कार्यं ब्रूत मुनयो भयं तावदपैतु वः ॥ १ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 इस प्रकार कहते हुए ऋषियोंसे प्रेरित हो श्रीरामचन्द्रजीने कहा—‘महर्षियो! बताइये, आपका कौन-सा कार्य मुझे सिद्ध करना है! आपलोगोंका भय तो अभी दूर हो जाना चाहिये’ ॥ १ ॥
 </details>
@@ -62,7 +62,7 @@ Entreated by the sages speaking thus (_evaṃ bruvadbhir ṛṣibhiḥ_), Kākut
 भयानां शृणु यन्मूलं देशस्य च नरेश्वर ॥ २ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 श्रीरघुनाथजीके ऐसा कहनेपर भृगुपुत्र च्यवन बोले—‘नरेश्वर! समूचे देशपर और हमलोगोंपर जो भय प्राप्त हुआ है, उसका मूल कारण क्या है, सुनिये ॥ २ ॥
 </details>
@@ -88,7 +88,7 @@ When Kākutstha had spoken thus (_tathā bruvati kākutsthe_), Bhārgava [Cyavan
 लोलापुत्रोऽभवज्ज्येष्ठो मधुर्नाम महासुरः ॥ ३ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘राजन्! पहले सत्ययुगमें एक बड़ा बुद्धिमान् दैत्य था । वह लोलाका ज्येष्ठ पुत्र था । उस महान् असुरका नाम था मधु ॥ ३ ॥
 </details>
@@ -119,7 +119,7 @@ When Kākutstha had spoken thus (_tathā bruvati kākutsthe_), Bhārgava [Cyavan
 सुरैश्च परमोदारैः प्रीतिस्तस्यातुलाभवत् ॥ ४ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘वह बड़ा ही ब्राह्मण-भक्त और शरणागतवत्सल था । उसकी बुद्धि सुस्थिर थी । अत्यन्त उदार स्वभाववाले देवताओंके साथ भी उसकी ऐसी गहरी मित्रता थी, जिसकी कहीं तुलना नहीं थी ॥ ४ ॥
 </details>
@@ -145,7 +145,7 @@ When Kākutstha had spoken thus (_tathā bruvati kākutsthe_), Bhārgava [Cyavan
 बहुमानाच्च रुद्रेण दत्तस्तस्याद्भुतो वरः ॥ ५ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘मधु बल-विक्रमसे सम्पन्न था और एकाग्रचित्त होकर धर्मके अनुष्ठानमें लगा रहता था । उसने भगवान् शिवकी बड़ी आराधना की थी, जिससे उन्होंने उसे अद्भुत वर प्रदान किया था ॥ ५ ॥
 </details>
@@ -171,7 +171,7 @@ When Kākutstha had spoken thus (_tathā bruvati kākutsthe_), Bhārgava [Cyavan
 ददौ महात्मा सुप्रीतो वाक्यं चैतदुवाच ह ॥ ६ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘महामना भगवान् शिवने अत्यन्त प्रसन्न हो अपने शूलसे एक चमचमाता हुआ परम शक्तिशाली शूल प्रकट करके उसे मधुको दिया और यह बात कही— ॥ ६ ॥
 </details>
@@ -210,7 +210,7 @@ Drawing a blazing weapon from his own trident, Rudra bestows it upon Madhu—pro
 प्रीत्या परमया युक्तो ददाम्यायुधमुत्तमम् ॥ ७ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘‘तुमने मुझे प्रसन्न करनेवाला यह बड़ा अनुपम धर्म किया है; अतः मैं अत्यन्त प्रसन्न होकर तुम्हें यह उत्तम आयुध प्रदान करता हूँ ॥ ७ ॥
 </details>
@@ -250,7 +250,7 @@ Drawing a blazing weapon from his own trident, Rudra bestows it upon Madhu—pro
 तावच्छूलं तवेदं स्यादन्यथा नाशमेष्यति ॥ ८ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘‘महान् असुर! जबतक तुम ब्राह्मणों और देवताओंसे विरोध नहीं करोगे, तभीतक यह शूल तुम्हारे पास रहेगा, अन्यथा अदृश्य हो जायगा ॥ ८ ॥
 </details>
@@ -276,7 +276,7 @@ Drawing a blazing weapon from his own trident, Rudra bestows it upon Madhu—pro
 तं शूलो भस्मसात्कृत्वा पुनरेष्यति ते करम् ॥ ९ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘‘जो पुरुष निःशङ्क होकर तुम्हारे सामने युद्धके लिये आयेगा, उसे भस्म करके यह शूल पुनः तुम्हारे हाथमें लौट आयेगा’ ॥ ९ ॥
 </details>
@@ -302,7 +302,7 @@ Drawing a blazing weapon from his own trident, Rudra bestows it upon Madhu—pro
 प्रणिपत्य महादेवं वाक्यमेतदुवाच ह ॥ १० ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘‘भगवान् रुद्रसे ऐसा वर पाकर वह महान् असुर महादेवजीको प्रणाम करके फिर इस प्रकार बोला— ॥ १० ॥
 </details>
@@ -328,7 +328,7 @@ Drawing a blazing weapon from his own trident, Rudra bestows it upon Madhu—pro
 भवेत् तु सततं देव सुराणामीश्वरो ह्यसि ॥ ११ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘‘भगवन्! देवाधिदेव! आप समस्त देवताओंके स्वामी हैं; अतः आपसे प्रार्थना है कि परम उत्तम शूल मेरे वंशजोंके पास भी सदा रहे’ ॥ ११ ॥
 </details>
@@ -354,7 +354,7 @@ Drawing a blazing weapon from his own trident, Rudra bestows it upon Madhu—pro
 प्रत्युवाच महादेवो नैतदेवं भविष्यति ॥ १२ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘ऐसी बात कहनेवाले उस मधुसे समस्त प्राणियोंके अधिपति महान् देवता भगवान् शिवने इस प्रकार कहा—‘ऐसा तो नहीं हो सकता ॥ १२ ॥
 </details>
@@ -393,7 +393,7 @@ Declining to bind the trident to Madhu’s entire dynasty, Śiva grants that it 
 भवतः पुत्रमेकं तु शूलमेतद् भविष्यति ॥ १३ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘‘परंतु मुझे प्रसन्न जानकर तुम्हारे मुखसे जो शुभ वाणी निकली है, वह भी निष्फल न हो; इसलिये मैं वर देता हूँ कि तुम्हारे एक पुत्रके पास यह शूल रहेगा ॥ १३ ॥
 </details>
@@ -424,7 +424,7 @@ Declining to bind the trident to Madhu’s entire dynasty, Śiva grants that it 
 अवध्यः सर्वभूतानां शूलहस्तो भविष्यति ॥ १४ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘‘यह शूल जबतक तुम्हारे पुत्रके हाथमें मौजूद रहेगा, तबतक वह समस्त प्राणियोंके लिये अवध्य बना रहेगा’ ॥ १४ ॥
 </details>
@@ -450,7 +450,7 @@ Declining to bind the trident to Madhu’s entire dynasty, Śiva grants that it 
 भवनं सोऽसुरश्रेष्ठः कारयामास सुप्रभम् ॥ १५ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘महादेवजीसे इस प्रकार अत्यन्त अद्भुत वर पाकर असुरश्रेष्ठ मधुने एक सुन्दर भवन तैयार कराया, जो अत्यन्त दीप्तिमान् था ॥ १५ ॥
 </details>
@@ -476,7 +476,7 @@ Declining to bind the trident to Madhu’s entire dynasty, Śiva grants that it 
 विश्वावसोरपत्यं साप्यनलायां महाप्रभा ॥ १६ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘उसकी प्रिय पत्नी महाभागा कुम्भीनसी थी, जो विश्वावसुकी संतान थी । उसका जन्म अनलाके गर्भसे हुआ था । कुम्भीनसी बड़ी कान्तिमती थी ॥ १६ ॥
 </details>
@@ -507,7 +507,7 @@ Declining to bind the trident to Madhu’s entire dynasty, Śiva grants that it 
 बाल्यात्प्रभृति दुष्टात्मा पापान्येव समाचरत् ॥ १७ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘उसका पुत्र महापराक्रमी लवण है, जिसका स्वभाव बड़ा भयंकर है । वह दुष्टात्मा बचपनसे ही केवल पापाचारमें प्रवृत्त रहा है ॥ १७ ॥
 </details>
@@ -541,7 +541,7 @@ Kumbhīnasī bears the cruel and wicked Lavaṇa, whose lifelong depravity drive
 मधुः स शोकमापेदे न चैनं किञ्चिदब्रवीत् ॥ १८ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘अपने पुत्रको उद्दण्ड हुआ देख मधु क्रोधसे जलता रहता था । उसे बेटेकी दुष्टता देखकर बड़ा शोक हुआ, तथापि वह इससे कुछ नहीं बोला ॥ १८ ॥
 </details>
@@ -567,7 +567,7 @@ Kumbhīnasī bears the cruel and wicked Lavaṇa, whose lifelong depravity drive
 शूलं निवेश्य लवणे वरं तस्मै न्यवेदयत् ॥ १९ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘अन्तमें वह इस देशको छोड़कर समुद्रमें रहनेके लिये चला गया । चलते समय उसने वह शूल लवणको दे दिया और उसे वरदानकी बात भी बता दी ॥ १९ ॥
 </details>
@@ -598,7 +598,7 @@ Kumbhīnasī bears the cruel and wicked Lavaṇa, whose lifelong depravity drive
 सन्तापयति लोकांस्त्रीन् विशेषेण च तापसान् ॥ २० ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘अब वह दुष्ट उस शूलके प्रभावसे तथा अपनी दुष्टताके कारण तीनों लोकोंको विशेषतः तपस्वी मुनियोंको बड़ा संताप दे रहा है ॥ २० ॥
 </details>
@@ -624,7 +624,7 @@ Kumbhīnasī bears the cruel and wicked Lavaṇa, whose lifelong depravity drive
 श्रुत्वा प्रमाणं काकुत्स्थ त्वं हि नः परमा गतिः ॥ २१ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘उस लवणासुरका ऐसा प्रभाव है और उसके पास वैसा शक्तिशाली शूल भी है । रघुनन्दन! यह सब सुनकर यथोचित कार्य करनेमें आप ही प्रमाण हैं और आप ही हमारी परम गति हैं ॥ २१ ॥
 </details>
@@ -658,7 +658,7 @@ Having laid bare Lavaṇa’s power and the trident’s dread nature, Cyavana de
 अभयं याचिता वीर त्रातारं न च विद्महे ॥ २२ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘श्रीराम! आजसे पहले भयसे पीड़ित हुए ऋषि अनेक राजाओंके पास जा-जाकर अभयकी भिक्षा माँग चुके हैं; परंतु वीर रघुवीर! अबतक हमें कोई रक्षक नहीं मिला ॥ २२ ॥
 </details>
@@ -686,7 +686,7 @@ Having laid bare Lavaṇa’s power and the trident’s dread nature, Cyavana de
 तत् परित्रातुमिच्छामो लवणाद् भयपीडितान् ॥ २३ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘तात! हमने सुना है कि आपने सेना और सवारियोंसहित रावणका संहार कर डाला है; इसलिये हम आपहीको अपनी रक्षा करनेमें समर्थ समझते हैं, भूतलपर दूसरे किसी राजाको नहीं । अतः हमारी इच्छा है कि आप भयसे पीड़ित हुए महर्षियोंकी लवणासुरसे रक्षा करें ॥ २३ ॥
 </details>
@@ -716,7 +716,7 @@ Having laid bare Lavaṇa’s power and the trident’s dread nature, Cyavana de
 [^non-baroDa-CE] कुरु तं काममहीनविक्रम ॥ २४ ॥
 </details>
 
-<details><summary>अनुवाद (हिन्दी)</summary>
+<details><summary>गीतासंस्करणानुवाद (हिन्दी - पाण्डेय रामनारायणदत्त शास्त्री)</summary>
 
 ‘बल-विक्रमसे सम्पन्न श्रीराम! इस प्रकार हमारे सामने जो भयका कारण उपस्थित हो गया है, वह हमने आपके आगे निवेदन कर दिया । आप इसे दूर करनेमें समर्थ हैं, अतः हमारी यह अभिलाषा पूर्ण करें’ ॥ २४ ॥
 </details>
