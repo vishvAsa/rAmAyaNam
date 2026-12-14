@@ -556,3 +556,2750 @@ unicode_script = "devanagari"
 ऋर्षिणा प्रोक्तमार्ष्म्। “तेन प्रोक्तम्” इत्यण्। श्रीरामायणेश्रीरामायणाख्ये आदिकाव्ये प्रथमकाव्ये बालकाण्डे सङ्क्षेपो नाम प्रथमः सर्गः समाप्त इति शेषः। काव्यलक्षणं सर्गलक्षणं चोक्तं दण्डिना काव्यादर्शे–”नगरार्णवशैलर्तुचंद्रार्कोदयवर्णनैः। उद्यानसलिलक्रीडामधुपान- रतोत्सवैः। विप्रलम्भैर्विवाहैश्च कुमारोदयवर्णनैः। मन्त्रद्यूतप्रयाणाजिनायकाभ्युदयैरपि। अलङ्कृत– मसङ्क्षिप्तं रसभावनिरन्तरम्। सर्गैरनतिविस्तीर्णैः श्राव्यवृत्तैः सुसन्धिभिः । सर्वत्र भिन्नवृत्तान्तैरुपेतं लोकरञ्जनम्। काव्यं कल्पान्तरस्थायि जायते सदलङ्कृति’इति ।
 
  **इतिकौशिकगोविन्दराजकृते श्रीरामायणभूषणे मणिमञ्जीराख्याने बालकाण्डव्याख्याने सङ्क्षेपरामायणं नाम प्रथम सर्गः ॥**
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>गोविन्दराजः (GPT 5.6 Sol.)</summary>
+
+**Vālmīki Rāmāyaṇa Vyākhya**
+
+**Original text:** Vālmīki Rāmāyaṇam  
+**Commentary:** Govindarāja  
+**Source language:** Sanskrit  
+**Translation and digital edition:** Govinda  
+**Śrīvaiṣṇava sampradāya:** Parakāla Matham
+
+**Editorial Notice**
+
+This English translation was prepared from a transcribed source text.
+Obvious transcription and OCR artifacts have been corrected where
+reasonably identifiable.
+
+The translation aims to preserve the terminology, doctrinal distinctions,
+quotations, grammatical explanations, and alternative interpretations of
+the original commentary as faithfully as possible.
+
+This is not a critical edition of the original text. Readers using the
+translation for academic or textual research should consult the published
+source editions where possible.
+
+Prepared and maintained by **Govinda**, of the **Parakāla Matham
+Śrīvaiṣṇava tradition**.
+
+---
+**Govindarāja’s Prefatory Verses**
+
+**Invocation**
+
+**श्रीरामचन्द्राय नमः ॥**
+
+Salutation to Śrī Rāmacandra.
+
+**आचार्यं शठकोपदेशिकमथ प्राचार्यापरम्परीं श्रीमल्लक्ष्मणयोगिवर्ययमुनावास्तव्यनाथादिकान् । वाल्मीकिं सह नारदेन मुनिना वाग्देवतावलभं सीतालक्ष्मणवायुसूनुसहितं श्रीरामचन्द्रं भजे ॥ १ ॥**
+
+I worship my teacher Śaṭhakopa-deśika and the succession of earlier teachers—Śrī Lakṣmaṇa-yogin, the eminent Yāmuna, Nāthamuni, and the rest. I worship Vālmīki together with the sage Nārada, the beloved of the Goddess of Speech; and I worship Śrī Rāmacandra together with Sītā, Lakṣmaṇa, and the son of the Wind-god, Hanumān.
+
+**श्रीमत्त्यक्तजनभृत्सदृश शिखरे श्रीमारुतेः सन्निधावग्रे वेङ्कटनायकस्य सदनद्वारे यतिक्ष्मभृतः । नानादेशसमागतैर्बुधगणै रामायणव्याख्यां विस्तीर्णां रचयति सादरमहं स्वप्नेऽस्मि संचोदितः ॥ २ ॥**
+
+At the glorious sacred hill, in the presence of Śrī Māruti, before Lord Veṅkaṭanāyaka, at the doorway of the abode of the lord among ascetics, I was respectfully urged in a dream—amid assemblies of learned men who had come from many regions—to compose an extensive commentary on the Rāmāyaṇa.
+
+**काहं मन्दमतिर्गभीरहृदयं रामायणं तत्क च व्याख्यानेऽस्य परिश्रमभ्रमहहो हासास्पदं धीमताम् । को भारोऽत्र मम स्वयं कुलगुरुः कोदण्डपाणिः कृपाकूपारो रचयत्यदः सपदि मज्जिह्वासिंहासनः ॥ ३ ॥**
+
+What am I, of dull intellect, and what is this Rāmāyaṇa, profound in its heart! Alas, my confused exertion in commenting on it would become an object of laughter to the wise. Yet what burden is there for me? My own family-preceptor, the bearer of the Kodaṇḍa bow, an ocean of compassion, seated upon the throne of my tongue, himself composes this at once.
+
+**वैधुर्यं पुनरुक्तामनुचितारंभं विरोधं मिथोऽसाधुत्वं च पदप्रबन्धरचनावाक्येषु निश्शेषयन् । स्वारस्यं च पदे पदे प्रकटयन् रामायणस्य स्वयं व्याख्यामेष तनोति सज्जनमुदे गोविन्दराजाद्वयः ॥ ४ ॥**
+
+Removing completely such faults as deficiency, needless repetition, improper beginning, mutual contradiction, and incorrectness in words, composition, construction, and sentences, and revealing at every step the intrinsic charm of the Rāmāyaṇa, this Govindarāja—whose refuge is the nondual Lord—sets forth the commentary for the delight of good people.
+
+**पूर्वाचार्यकृतप्रबन्धजलधेस्तात्पर्यरत्नावलीं ग्राहं ग्राहमहं शठारिगुरुणा संदर्शितामधुना । अन्यन्यायकृतातिजरूपशकलैरायोज्य सञ्जीकृप्तैः श्रीरामायणभूषणं विरचये पश्यन्तु निर्मत्सराः ॥ ५ ॥**
+
+Again and again taking up the necklace of jewels that is the purport of the ocean of works composed by the earlier Ācāryas—as shown to me by the teacher Śaṭhāri—and fitting it together with suitably prepared pieces fashioned through other lines of reasoning, I now compose the *Śrī-Rāmāyaṇa-bhūṣaṇa*. Let those who are free from envy examine it.
+
+**सुस्पष्टमष्टादशकृत्व एव श्रीशैलपूर्णायितशेखरोऽयम् । शुश्राव रामायणसंप्रदायं वक्ष्ये तमाचार्यपरंपरात्तम् ॥ ६ ॥**
+
+This author, who regarded Śrīśailapūrṇa as the crest-jewel, heard the Rāmāyaṇa tradition very clearly no fewer than eighteen times. I shall state that tradition as received through the succession of teachers.
+
+**क्वचित्पदार्थान् क्वचिदन्वयार्थं क्वचित्पदच्छेदसमर्थनानि । क्वचित्क्वचिद्गाढनिगूढभावं वक्ष्ये यथापेक्षमवेक्षणीयम् ॥ ७ ॥**
+
+In some places I shall explain individual word-meanings, in some the syntactical meaning, in some the justification for dividing the words in a particular way, and here and there a deeply concealed intention, according to what is required. It should be examined accordingly.
+
+---
+
+**Avatārikā — Introduction**
+
+The Lord of Śrī, whose every desire is eternally fulfilled, whose nature consists of every auspicious quality, and who is the Lord of all, dwells in the divine world called Śrī Vaikuṇṭha. As the text says, “In the supreme world of Vaikuṇṭha, together with Śrī, Viṣṇu—the Lord of the universe, whose nature is beyond thought—abides together with his devotees, the Bhāgavatas.” There, in the splendid jeweled pavilion, seated upon the jeweled throne together with Śrī, Bhū, and Nīlā, his lotus feet are ceaselessly served by the eternal and liberated souls.
+
+Yet he beheld those other individual selves who, though equally fit to serve his pair of feet, had no such attainment: beings merged in primordial matter during cosmic dissolution, their knowledge contracted, like pieces of gold buried in refuse and no longer recognizable. In accordance with the saying, “When the individual self, revolving in the wheel of saṃsāra, is whirled about by its own deeds amid a mass of suffering, a certain compassion arises in Viṣṇu,” his mind became filled with mercy. Therefore, through the order of creation beginning with *mahat*, he gave those souls bodies and instruments furnished with hands, feet, and the rest, fit to enable them to take refuge at his lotus feet. This accords with the statement, “O Brahman, this manifold equipment of the body, furnished with hands and feet, was made beforehand for offering oneself to the Lord.”
+
+But just as people who have been given boats for crossing a river may, carried away by the force of the current, enter the ocean instead, those souls turned through their very bodies and senses toward other objects. Therefore, to enable them to discriminate what should and should not be done, the Lord promulgated the scripture called the Veda, which is his own command—hence the maxim, “It is *śāstra* because it commands.” Even so, through non-apprehension, erroneous apprehension, and contrary apprehension, that teaching became obscured for them. Like a king who sets out personally to discipline a province that has transgressed his ordinance, the Lord resolved to teach them by his own conduct. Requested by the hosts of eternals and other holy beings, and also desiring to fulfil the wish of his devotee Daśaratha, he descended fourfold in the forms of Rāma and his brothers.
+
+Having descended as Rāma, he slew Rāvaṇa and practised the general dharma exemplified by obeying his father’s word and the like. As Lakṣmaṇa, by opposing Rāvaṇa and serving the Lord, he manifested the special dharma of being the Lord’s *śeṣa*, a being existing wholly for him. As Bharata, after removing the Gandharva enemies, he manifested complete dependence upon the Lord (*bhagavat-pāratantrya*). As Śatrughna, after destroying Lavaṇāsura, he manifested the condition of being a servant of the Lord’s devotees (*bhāgavata-śeṣatva*).
+
+Thinking that these dharmas and these glorious deeds should not remain confined to that particular time, the grandsire Brahmā, intent on the welfare of all worlds, composed a sacred work on the story of Rāma extending to a hundred crores of verses. He taught it to Nārada and others and sent Nārada so that, in the earthly world as well, it might be propagated in concise form through Vālmīki, whose heart was firmly established in the continual meditation on the Rāma-mantra. The Matsya Purāṇa accordingly says: “The excellent account of Rāma spoken by Vālmīki was first declared by Brahmā and extended to a hundred crores. Summoning Nārada, Brahmā had it conveyed by him to Vālmīki.”
+
+Vālmīki, wishing to determine the Supreme Reality known from all the Vedāntas, questioned Nārada in terms suggestive of that reality. By the grace of Brahmā he then obtained the power of direct realization of the entire incarnation and the ability to compose the work. Beginning an expansion of the Veda itself, he gave precedence both to the character of *itihāsa*, which, like a good friend, primarily conveys meaning, and to the character of *kāvya*, which, like a beloved, primarily conveys suggested meaning and aesthetic delight. He understood the injunction “one should avoid poetic chatter” to apply only to bad poetry. In order that his composition might proceed as though he were seeing the events in a dream or direct vision, he first recalls the manner indicated by Nārada.
+
+By this first sarga he shows the subject matter and purpose of the work. And because the secret of Vedānta is prescribed as something to be known by questioning—“Know that by prostration, by repeated questioning, and by service”—and because an unsolicited answer is forbidden by the rule “One should not speak to anyone who has not asked,” he first presents the question in five verses.
+
+---
+**1.1.1**
+
+**Sanskrit**
+
+तपःस्वाध्यायनिरतं तपस्वी वाग्विदां वरम् ।  
+नारदं परिपप्रच्छ वाल्मीकिर्मुनिपुङ्गवम् ॥ 1.1.1 ॥
+
+**IAST**
+
+*tapaḥsvādhyāyanirataṃ tapasvī vāgvidāṃ varam |*  
+*nāradaṃ paripapraccha vālmīkir munipuṅgavam || 1.1.1 ||*
+
+**Translation**
+
+The ascetic Vālmīki earnestly questioned Nārada, who was devoted to austerity and sacred study, the best of those who know speech, and the foremost of sages.
+
+**Govindarāja’s Commentary — Translation**
+
+At the beginning of the work, in order that the undertaking may be completed without impediment and may prosper, the poet performs both salutation to the teacher and salutation to the deity through the words *tapaḥ-svādhyāya*. Since śruti teaches, “Knowledge learned from an Ācārya attains its highest excellence,” and “The person who has an Ācārya knows,” instruction from a true teacher alone possesses special efficacy. Therefore the accusative expressions describing Nārada show that Vālmīki’s own teacher possesses the full characteristics of an Ācārya.
+
+First, “devoted to austerity and sacred study” shows his completeness in Vedic learning. *Tapas* and *svādhyāya* together form the compound *tapaḥ-svādhyāya*; the shorter member *tapas* is placed first in accordance with the grammatical rule that the shorter word takes precedence. One interpretation is that *tapas* means observances such as the Cāndrāyaṇa vow and *svādhyāya* means the Veda. The *Vaijayantī* gives *svādhyāya* in the senses “Veda” and “austerity.” “Devoted” means continuously attached to both. Both are mentioned because both are necessary. Manu says: “Austerity and knowledge are the supreme means to the highest good for a Brāhmaṇa; by austerity he destroys impurity, and by knowledge he attains understanding.”
+
+Alternatively, *tapas* means knowledge, deriving it from the verbal root *tap* in the sense of reflection; śruti says, “Whose austerity consists of knowledge.” It therefore amounts to yoga. *Svādhyāya* is the Veda, and Nārada is devoted to both in the sense expressed by the injunction: “From sacred recitation let one proceed to yoga, and from yoga let one return to sacred recitation; through the perfection of sacred recitation and yoga one will attain the supreme goal.”
+
+Alternatively, *tapas* itself means the Veda, on the authority of “Sacred recitation indeed is austerity,” while *svādhyāya* means recitation, for *svādhyāya* is used both for the Veda and for Vedic repetition. Thus he is constantly engaged in it, as taught by “Do not neglect sacred study” and “One should recite the Veda every day.”
+
+Alternatively, *tapas* means Brahman, on the authority of “Meditate upon this Brahman; this is austerity.” A *svādhyāya* in which Brahman is principal is therefore *tapaḥ-svādhyāya*, a compound with an omitted middle member of the type admitted in expressions such as *śāka-pārthiva*. That means the Vedānta, and “devoted to it” means intent upon its study and teaching in accordance with “One must not neglect study and teaching.”
+
+Alternatively, *tapas* means grammar. The *Vākyapadīya* says: “Near to Brahman, it is the highest austerity among austerities; the wise call grammar the foremost limb of the Vedas.” Grammar here stands by implication for the other Vedic limbs as well. *Svādhyāya* together with these limbs is therefore *tapaḥ-svādhyāya*; to be devoted to it means to have studied the Veda together with its ancillary disciplines.
+
+Another analysis takes *tapaḥ-sva* to mean “one whose wealth is austerity,” while *adhyāya* means Veda, from the root *iṅ* “to study,” with the form established by grammatical convention. Thus the teachers explain *svādhyāyaḥ adhyetavyaḥ* as “one’s own lesson—one’s own Vedic branch—is to be studied.” A person devoted to that lesson is *adhyāya-nirata*; one who both possesses austerity as his wealth and is devoted to study is *tapaḥ-svādhyāya-nirata*. This is a descriptive compound.
+
+Yet another interpretation takes *tapas* as Brahman and *svādhyāya* as the sacred recitation whose very form is Brahman. To be devoted to it is to delight in Sāman-chanting, for the Lord says in the Gītā, “Among the Vedas I am the Sāmaveda.” Thus, by all these explanations, Vedic study is indicated.
+
+Next, because merely reciting without understanding is censured—“What has been studied but not understood is merely sounded by the voice; like dry fuel without fire, it never blazes”—the phrase “best of those who know speech” states that Nārada understands the meaning. Here *vāk*, “speech,” may mean the Veda, since the word is so used in the statement, “This beginningless and endless Speech was sent forth by the Self-born.” Those who “know Speech” are therefore knowers of the meaning of the Veda, and Nārada is the highest among them; the genitive is one of selection from a class.
+
+Alternatively, *vāk* means grammar, since cultivated usage treats “speech” as a synonym for grammar in statements such as “He who analyzes speech” and “One who knows the proper employment of speech is corrupted by ungrammatical words.” Grammar then implies the remaining Vedic limbs; thus Nārada is foremost among those who know all six limbs, and his knowledge of Vedic meaning follows by implication.
+
+Alternatively, “knowers of speech” are those who know how to employ words capable of conveying whatever meaning is intended, and Nārada is the best among them. The previous expression described his own Vedic study; this one describes his teaching of it. Or, by the maxim of “cows and bulls,” *vāc* can denote the sciences other than the Veda; then he is best among those who know them, implying mastery of the fourteen recognized branches of learning.
+
+Again, when Nārada introduces the teaching of *bhūmā* in the Upaniṣad, he himself declares his knowledge of all disciplines: “Revered sir, I know the Ṛgveda, Yajurveda, Sāmaveda, and the Atharvaveda as the fourth; history and Purāṇa as the fifth Veda; the Veda of the Vedas, the ancestral science, mathematics, divine portents, treasure-lore, logic and debate, ethics, the science of the gods, the science of Brahman, the science of beings, military science, astronomy, and the science of serpents and divine beings. All this, revered sir, I have studied.” This is what is conveyed by “best of those who know speech.”
+
+Alternatively, *Vāk* means Sarasvatī, since “Gīr, Vāk, Vāṇī, Sarasvatī” are given as synonyms. Those who are “found” or “obtained” through her are the sons of Sarasvatī such as Marīci; the derivation is from the root *vid* “to obtain,” with the affix *kvip* in the passive sense. Nārada is the best of them because of his devotion to the Lord. This interpretation indicates nobility of birth. Thus “devoted to austerity and sacred study” establishes learning, while “foremost of sages” establishes collectedness of mind. Together they show the teacher-qualifications stated by Āpastamba: “One should seek as a teacher a person endowed with good lineage and learning, self-composed, and capable of forming the pupil.”
+
+The word *muni* denotes one given to reflection; it is derived from the root *man*, “to think,” with the affix *in*. *Puṅgava* literally has the structure “a male and a bull,” and by its conventional formation means “the best,” as the lexicon says that *puṅgava* denotes the foremost, a bull, or the best of physicians. Thus *muni-puṅgava* means “the foremost among sages,” by a locative-type compound like *nāgottama*.
+
+The three descriptions may also map onto the three stages of Vedāntic discipline: “devoted to austerity and sacred study” indicates hearing (*śravaṇa*) of the Vedic meaning; “best of those who know speech” indicates reflection (*manana*); and “foremost of sages” indicates sustained contemplation (*nididhyāsana*). Or, in the sequence taught by “Therefore the Brāhmaṇa, having become disenchanted with mere scholarship, should remain in childlike simplicity; having become disenchanted with both childlikeness and scholarship, he becomes a sage,” the three expressions respectively indicate scholarship, childlike freedom from self-display, and silence/contemplation.
+
+The name *Nārada* is also interpreted. *Nāra* may mean the ignorance belonging to a human being (*nara*); one who cuts that ignorance apart is *Nārada*, from the root *dā/do* “to cut.” Thus he is the remover of ignorance. The Nārada text says: “Singing always the story of Nārāyaṇa, which removes sin and fear, Nārada goes about destroying the darkness born of ignorance in human beings.” Alternatively, *nāra* means knowledge and *Nārada* is “he who gives knowledge.” Or *nara* is the Supreme Self, so called because he leads beings to the good destination; the Mahābhārata says, “He is called Nara because he leads; he is the eternal Supreme Self.” That Nara is *Nāra*, and Nārada is one who gives or teaches him.
+
+Having thus shown the full qualifications of the teacher, the poet next shows the qualifications of the disciple through *tapasvī* and the following words. *Tapasvī* means “one who possesses austerity,” the possessive suffix expressing abundance, praise, constant association, excellence, connection, or simple possession. Thus it means one of excellent austerity. The Upaniṣadic injunction “Seek to know Brahman through austerity; he practised austerity and, having practised it, knew bliss to be Brahman” shows austerity as a means to knowledge of Brahman.
+
+Alternatively, the “austerity” possessed by Vālmīki is Veda, grammar, and knowledge; because the word *tapas* has been used in several senses, one may recall those meanings through semantic repetition, ellipsis, or one-remainder constructions, just as a single word can govern several associated factors such as action and time. The sense is therefore that Vālmīki has studied the Veda together with its limbs and Upaniṣadic head and has understood the limited and unstable fruit of mere ritual action. *Tapas* can also mean disenchantment or sorrow; the *Vaijayantī* gives *tapasvī* in the senses “ascetic” and “one afflicted.” Thus the word indicates that the desire for liberation has arisen in him, and only such a person is eligible for Brahma-knowledge. It also implies possession of tranquility, self-control, and the other spiritual qualifications.
+
+Alternatively, *tapas* means renunciation or self-surrender (*nyāsa*), for śruti says, “Therefore they say that nyāsa surpasses these austerities.” Here *nyāsa* is surrender, having the form of prostration; in this way the disciplines beginning with prostration taught in “Know that through prostration, repeated questioning, and service” are indicated.
+
+The name *Vālmīki* is then explained. Grammatically it can mean “descendant of Valmīka,” by the patronymic affix *iñ*. But how can he be a descendant of Valmīka when he is known as a son of Bhṛgu? The Viṣṇu Purāṇa says, “From him was born Ṛkṣa, a Bhārgava, who is called Vālmīki,” and the Uttarakāṇḍa too calls him “Bhārgava” and “the ascetic Bhārgava.” Elsewhere he is called a son of Pracetas: “The son of Pracetas composed it, and Brahmā approved it,” and the expression “the Veda arose from the Prācetasa” is famous. How then can he be called a descendant of Valmīka?
+
+The answer is that, through his extraordinarily immovable austerity, an anthill (*valmīka*) grew around him; when Pracetas, i.e. Varuṇa, caused uninterrupted rain, he emerged from it. Thus the same son of Bhṛgu can appropriately be called both a son of Pracetas and one sprung from an anthill. If it is objected that mere emergence from something does not make one its offspring, usage frequently extends “son” to one born or produced from a container, as in “son of the sack” and “son of the jar.” The Brahmavaivarta says: “Then the greatly radiant Brahmā, grandsire of the worlds, said: ‘Since he arose from an anthill, he shall be Vālmīki.’” Even if the patronymic sense is not intended, the form *Vālmīki* is grammatically valid because it is listed in the *garhādi* group.
+
+Another solution is that a certain descendant of Bhṛgu named Pracetas had a son named Ṛkṣa. The expression “the son of Pracetas” states actual sonship. The terms *Bhārgava* and “son of Bhṛgu” can be used of a remote descendant just as *Rāghava* and “son of Raghu” are used of Rāma. “Vālmīki” then functions by figurative sonship. Hence in some places the form *Vālmīkena maharṣiṇā* uses the affix simply in the sense of relation. Though he had other names, the choice “Vālmīki” is meant to bring out his possession of tranquility, self-control, and the other constituents of knowledge.
+
+*Paripapraccha* means “he questioned thoroughly and especially.” What he asked is supplied from the following verses beginning “Who indeed in this world…?” Alternatively, *tapas* may be taken as a separate word denoting Brahman: “Vālmīki questioned Nārada about Brahman.” In that analysis there is no loss of the double-object construction of the verb “to ask,” whose capacity to take two objects is taught in grammatical tradition along with verbs such as milk, cook, punish, obstruct, ask, gather, speak, command, conquer, churn, and steal.
+
+The form *paripapraccha* is the perfect, ordinarily used of what is not directly present to the speaker. The question can be treated as “remote” because Vālmīki is carried beyond ordinary awareness through intense contemplation of the divine qualities he wishes to hear about—like saying, “I am told that while asleep I lamented.” Or the form may be understood as an indeclinable resembling a case-form. Or the third-person expression is chosen to display Vālmīki’s humility. Or, as in “The Lord abides in the heart of all beings, O Arjuna,” the speaker superimposes otherness upon himself and speaks of himself as though another.
+
+Through all this, the verse expands the Atharvanic teaching concerning approaching a teacher: “Having examined the worlds won by action, a Brāhmaṇa should become dispassionate, for the Uncreated is not obtained by the created. To know that, he should approach a teacher alone, carrying fuel in hand, one learned in scripture and established in Brahman. To that disciple who has duly approached, whose mind is tranquil and who possesses self-control, that learned teacher teaches in truth the knowledge of Brahman by which one knows the imperishable, true Person.” Specifically, *tapasvī* shows the meaning of “having examined the worlds won by action, he becomes dispassionate”: the word has been explained as one who, having studied the Veda with its limbs and Upaniṣads, has understood the limited and unstable fruit of mere rites and therefore desires liberation. “Vālmīki” suggests “to one whose mind is fully tranquil and endowed with self-control.” “Devoted to sacred study” conveys *śrotriya*, one versed in revelation; “best of those who know speech” conveys “learned”; “foremost of sages” conveys “established in Brahman”; and “Nārada” conveys “guru,” because *gu* is darkness and *ru* its removal, so one who removes darkness is called guru. Finally, *paripapraccha* explains “to know that, he should approach the teacher,” in conformity with “having approached according to rule, he asked.”
+
+The use of *tapas* in the sense of Brahman also performs the auspicious opening that consists of salutation to the deity. It is said, “When one utters *a*, the first designation of the Lord Nārāyaṇa, what auspiciousness has not thereby been performed?” And: “Words denoting deities, and words denoting auspicious things, are all auspicious even merely by being written or counted.” Thus the passage may imply: having well meditated upon Brahman, which is *tapas*—knowledge and uninterrupted, unsurpassed bliss—and upon sacred study, he questioned.
+
+Salutation to the teacher too is accomplished. How? The construction can be understood, “Having studied Nārada, who is devoted to austerities, he questioned him,” or *pari* can carry the sense “having worshipped all around.” A lexical verse assigns to *pari* the senses totality, pervasion, fault, narration, language, punning, worship, exclusion, and auspicious speech. Thus the meaning is “having duly worshipped Nārada, he asked,” just as Maitreya “questioned the excellent sage Parāśara after bowing and saluting him.”
+
+The Śrī Rāmāyaṇa contains twenty-four thousand verse-units corresponding to the twenty-four syllables of the Gāyatrī. Therefore, at the beginning of the first thousand, the syllable *ta* ought to occur. For this reason, although there are other words denoting Brahman, the poet specifically uses *tapas*. The syllable *ta* at the beginning of a composition is also held necessary because it brings happiness to both speaker and reciter. One authority says, “The syllable ṇa brings acquisition of objects; the syllable ta bestows happiness,” while the *Sāhitya-cūḍāmaṇi* says, “The syllable ta destroys obstacles.” Moreover, water is the element assigned to *ta* and Bṛhaspati its deity; hence beginning the composition with it is auspicious.
+
+The *Camatkāra-candrikā*, after discussing the origin, manifestation, number, elemental seeds, and planetary correspondences of letters, warns that a poet who composes without knowing these becomes like a monkey climbing a screw-pine and afflicted by thorns. It further teaches that, because the alphabet arises from the cause of the five elements, letters themselves are elemental; the fifty letters are distributed among air, fire, earth, water, and ether, and the planetary lords are assigned successively to vowels and consonantal classes—Sun, Mars, Venus, Mercury, Jupiter, Saturn, and Moon. In the opening *tapaḥ-svā…* the metrical group is the *ya-gaṇa*, because its first syllable is light. A traditional mnemonic says that *ya, ra,* and *ta* become light at beginning, middle, and end respectively; *bha, ja,* and *sa* become heavy in those places, while *ma* and *na* have their own heavy-light patterns. The *Camatkāra-candrikā* adds that the *ya-gaṇa*, beginning with a light syllable and presided over by Wind, produces prosperity.
+
+An objection might be raised that *tapas* can mean “heat” or suffering, and *svādhi* can suggest great mental distress, so that their conjunction at the very beginning would be indecorous or inauspicious. Poetics defines the obscene or improper as what is inauspicious or produces disgust, shame, or fear. The objection does not apply, because established usage causes “austerity” and “Veda” to arise first in the mind; therefore no obscene sense is suggested, just as in conventional words whose components might separately suggest an improper meaning.
+
+The metre here and through most of this section is *pathyā-vaktra* (the regular anuṣṭubh form), described in the *Vṛttaratnākara*; special metres will be identified in their places. There is also the sound-ornament of alliteration (*vṛtty-anuprāsa*) through repetition of letters such as *ta*, in accordance with the definition “similarity of phonemes is anuprāsa.” Because the descriptive epithets carry purposeful implications, there is the sense-ornament called *parikara*: “When epithets are employed with deliberate suggestiveness, that is parikara.” Since “devoted to austerity and study” and the other descriptions state the knowledge and practice that are causes for approaching a teacher, there is also *kāvya-liṅga* based on the meanings of words, defined as poetic inference where a sentence-meaning or word-meaning functions as a reason. Finally, by describing what Vālmīki and Nārada are like, the verse suggests how disciple and teacher ought to be; thus a factual suggestion (*vastu-dhvani*) is conveyed by the sentence’s expressed content.
+
+---
+
+**1.1.2**
+
+**Sanskrit**
+
+को न्वस्मिन् साम्प्रतं लोके गुणवान् कश्च वीर्यवान् ।  
+धर्मज्ञश्च कृतज्ञश्च सत्यवाक्यो दृढव्रतः ॥ 1.1.2 ॥
+
+**IAST**
+
+*ko nvasmin sāmprataṃ loke guṇavān kaś ca vīryavān |*  
+*dharmajñaś ca kṛtajñaś ca satyavākyo dṛḍhavrataḥ || 1.1.2 ||*
+
+**Translation**
+
+Who indeed, in the world at the present time, is endowed with virtues and with valor? Who knows dharma, remembers benefits received, speaks truth, and is firm in his vows?
+
+**Govindarāja’s Commentary — Translation**
+
+Having said that Vālmīki “questioned,” the text now shows the form of his question through the three verses beginning “Who indeed…?” The particle *nu* is used in questioning and alternative inquiry. “In this world” means on earth, and “at present” means at this very time; the lexicon gives “at this time, now, presently, at present” as synonyms. Viṣṇu is already known in other worlds, and earlier manifestations such as Narasiṃha are famous even in this world; these restrictions therefore exclude other worlds and other times.
+
+*Guṇavān* means “one who possesses qualities.” The possessive suffixes such as *matup* can express abundance. Thus the question is: who, in this world and at this time, possesses the totality of auspicious qualities? After asking generally for the collection of virtues, Vālmīki asks in particular for the possessor of each specific virtue through “who is valorous?” and the following expressions.
+
+Alternatively, *guṇa* may be explained as *sauśīlya*, gracious condescension: that which is repeatedly revolved in the minds of dependents and contemplated again and again. Lexicons give *guṇa* such senses as repetition, sound, bowstring, sense-organ, principal quality, and thread. True *śīla* is the unreserved mingling of a great person with those who are lowly; its extraordinary degree is *sauśīlya*. Thus “Who is guṇavān?” may mean “Who possesses this gracious condescension?” Authorities use *guṇa* in precisely this sense, as in “self-controlled, generous, endowed with gracious qualities, straightforward, and pure.”
+
+Throughout the questions, where the interrogative *kim* is not expressly repeated, it is to be supplied together with *nu*. Although a single interrogative could grammatically govern the whole list, it is repeated again and again out of heightened earnestness. One may also understand the repeated reference to the qualified person with every virtue, by the interpretive rule compared to repeated giving. Ordinarily, association with a quality can make the possessor appear excellent; here the possessor is mentioned first to show that association with this unique possessor makes the qualities themselves supremely excellent, in harmony with the Vedāntic description “His qualities are truth, knowledge…”
+
+“Who is valorous?” The conjunction *ca* adds this to what has already been asked. *Vīrya* is the condition of remaining unchanged even when causes of change are present, as seen in expressions such as “a medicine possessed of potency.” Thus *vīryavān* is one of unfailing potency.
+
+*Dharma* is the non-worldly means to the highest good. One who knows it in both its general and particular forms is *dharmajña*. The conjunction also implies what is not explicitly stated: he knows the adharma that must be avoided.
+
+*Kṛtajña* is one who recognizes even a small and incidental benefit done to him as though it were very great. The conjunction additionally implies that he does not remember injuries. This will later be said explicitly: “He does not remember even a hundred injuries, because he regards others as himself; but he is satisfied by even a single benefit somehow rendered.”
+
+*Satyavākya* is one whose speech is true—devoid of falsehood even amid severe difficulty. Rāma will later say, “I have never before spoken an untruth, nor shall I ever do so.” *Dṛḍhavrata* means one of immovable resolve, as in Rāma’s declaration: “I may abandon life itself, or you, O Sītā, together with Lakṣmaṇa; but having made a promise—especially to Brāhmaṇas—I will not abandon it.”
+
+---
+
+**1.1.3**
+
+**Sanskrit**
+
+चारित्रेण च को युक्तः सर्वभूतेषु को हितः ।  
+विद्वान् कः कः समर्थश्च कश्चैकप्रियदर्शनः ॥ 1.1.3 ॥
+
+**IAST**
+
+*cāritreṇa ca ko yuktaḥ sarvabhūteṣu ko hitaḥ |*  
+*vidvān kaḥ kaḥ samarthaś ca kaś caikapriyadarśanaḥ || 1.1.3 ||*
+
+**Translation**
+
+Who is endowed with noble conduct? Who works for the welfare of all beings? Who is learned, capable, and uniquely pleasing to behold?
+
+**Govindarāja’s Commentary — Translation**
+
+*Caritra* means conduct; *cāritra* is the same word with the affix *aṇ* in its own sense, as in words such as “crow” and “rākṣasa.” To be endowed with it means never, at any time, transgressing the traditional conduct of one’s family.
+
+“Among all beings” means with respect to every living creature. A lexicon explains *bhūta* as denoting the elements beginning with earth and also a living being, and in the neuter also a quality or reality. *Hita* means one who produces welfare. The form is explained from *hita* with the causative sense “causes that,” followed by the appropriate derivative affix and phonetic contraction. The word *bhūta* removes any distinction between oneself and another, and *sarva*, “all,” shows that his beneficence extends even to those who have offended him.
+
+*Vidvān* means one who knows, hence one who knows all the scriptures. *Samartha* is one able to bear the responsibility of every undertaking. *Priyadarśana* means one whose sight is pleasing, and *eka-priyadarśana* can mean that he alone is pleasing to behold—there is no other in the world whose appearance is like his.
+
+Alternatively, *eka-priyadarśana* means “whose appearance is uniformly pleasing.” In the world, the sight of a person may be pleasant at one time and unpleasant at another, since, as the saying goes, nothing is intrinsically and invariably painful and nothing intrinsically and invariably pleasant. Rāma is not like that. His beauty is of the kind described by the verse, “That which assumes ever-new freshness at every moment—that alone is the true form of loveliness”: even when seen constantly, he produces wonder as though never seen before. Nārada’s later answer accordingly says “always uniquely pleasing to behold.” The lexicon allows *eka* in the senses “chief” and “only,” supporting both interpretations.
+
+---
+
+**1.1.4**
+
+**Sanskrit**
+
+आत्मवान् को जितक्रोधो द्युतिमान् कोऽनसूयकः ।  
+कस्य बिभ्यति देवाश्च जातरोषस्य संयुगे ॥ 1.1.4 ॥
+
+**IAST**
+
+*ātmavān ko jitakrodho dyutimān ko'nasūyakaḥ |*  
+*kasya bibhyati devāś ca jātaroṣasya saṃyuge || 1.1.4 ||*
+
+**Translation**
+
+Who is self-possessed, who has conquered anger, who is radiant, and who is free from envy? When whose wrath is aroused in battle do even the gods become afraid?
+
+**Govindarāja’s Commentary — Translation**
+
+*Ātmavān* means steadfast or courageous. *Ātman* can mean the individual self, fortitude, body, natural disposition, or Supreme Self; here the sense is unshakable fortitude. *Jitakrodha* means one whose anger is under control: he deliberately directs anger only toward those who deserve punishment. Thus the text later says, “He brought forth intense wrath.”
+
+*Dyutimān* means radiant or beautiful. The forest-dwellers will later behold with astonishment Rāma’s form, bodily proportion, splendor, delicacy, and fine attire.
+
+*Asūyā* is the imputation of faults even to virtues; the lexicon defines it as “laying blame upon qualities themselves.” One in whom such envy does not exist is *anasūyaka*. The commentary also notes the grammatical derivation: *asūyaka* can be formed from the verbal root *asū* listed among the *kaṇḍvādi* roots with the affix *yak*, lengthening by rule, and then the derivative affix *vuñ* used in formations concerning blame and injury; with negation it becomes *anasūyaka*.
+
+In “of whom do the gods fear,” the conjunction with “gods” includes the Asuras and others as well. The construction is: when whose anger has arisen in battle do all the gods and others become afraid? Hence the interrogative is not necessarily in the ablative even though verbs of fear often govern an ablative. The intent is that wrath directed against an enemy is so terrible that even his friends become afraid of it.
+
+Alternatively, *ca* may mean “even”: even those favorable to him become afraid, how much more those opposed to him. Or the syntax may simply be “of whom, when wrath has arisen in battle, are they afraid?” with the genitive used in its general relational sense; the grammatical rule assigning an ablative after words of fear is not invariably operative because rules dependent upon a technical semantic designation can admit exceptions.
+
+Because these three verses describe an extraordinarily magnificent person possessed of abundant excellences, the poetic ornament is *udātta*, “the elevated.”
+
+---
+
+**1.1.5**
+
+**Sanskrit**
+
+एतदिच्छाम्यहं श्रोतुं परं कौतूहलं हि मे ।  
+महर्षे त्वं समर्थोऽसि ज्ञातुमेवंविधं नरम् ॥ 1.1.5 ॥
+
+**IAST**
+
+*etad icchāmy ahaṃ śrotuṃ paraṃ kautūhalaṃ hi me |*  
+*maharṣe tvaṃ samartho'si jñātum evaṃvidhaṃ naram || 1.1.5 ||*
+
+**Translation**
+
+I desire to hear of such a person, for my curiosity is exceedingly great. O great seer, you are capable of knowing a man of this kind.
+
+**Govindarāja’s Commentary — Translation**
+
+Vālmīki now closes the question while making clear that it springs from a desire to know, lest Nārada think it is motivated by a wish to debate or defeat him. “This” means the reality that is the locus of the qualities just mentioned. “I desire to hear” means: I am an inquirer, not a disputant; I wish to hear, not to attack. Nor do I coerce you by saying “Tell me!” I merely express my wish; if your grace rests upon me, you may kindly speak.
+
+He gives the reason with “great”: *hi* is causal—“for,” as the lexicon says that *hi* may denote cause or emphasis. Because I possess an exceedingly intense curiosity or wonder, I wish to hear. Alternatively, *hi* may mark something evident: the delight visible in my face and other outward signs makes my joy obvious to you. Having previously failed to obtain a teacher capable of answering this question, I was discouraged; now, through seeing you, desire has arisen in me. Therefore tell me what I have asked.
+
+According to the principle that a pupil approaches after inferring the teacher’s possession of knowledge, Vālmīki indicates Nārada’s competence through “great seer.” An *ṛṣi* is one who reaches the far shore of knowledge; the word is derived from the root *ṛṣ*, “to go,” with the affix *in*, since a verb of going can carry the sense of knowing. A great *ṛṣi* is a *maharṣi*, with the phonetic form prescribed for *mahat* in such a compound. This epithet contains an implicit reason: because you are a great seer, you are capable of knowing a man of this kind. You have learned every particular from Brahmā himself; how could you fail to tell an eager inquirer like me?
+
+In the first half there is the ornament *kāvya-liṅga*, because the later proposition supplies the reason for the earlier one; in the second half there is *parikara*, because the epithet “great seer” is purposeful. The two ornaments coexist. An understood “thus” at the end connects these verses back to “he questioned.”
+
+An objection is then raised. This question seems unsuitable for Vālmīki, since he already knew the entire story of Rāma and therefore could not genuinely doubt. The Ayodhyākāṇḍa will say that Sītā, Rāma, and Lakṣmaṇa came with joined palms to Vālmīki’s hermitage and saluted him. How could Vālmīki, living amidst the events concerning Rāma, not know Rāma’s qualities? Elsewhere he speaks as one aware of the devastation caused by Rāma’s exile even among the trees. And if even ordinary people spoke constantly of Rāma—“Rāma, Rāma, Rāma” became the people’s talk, and the world became as though transformed into Rāma while he ruled—how could this sage not know his greatness? Conversely, why should Nārada, newly arrived from Satyaloka, need to be asked something so elementary, especially when he answers merely, “Rāma, a name well known among people”?
+
+The reply is that neither the question nor the answer has the superficial meaning that first appears. Vālmīki knew the events of Rāma’s life as clearly as an āmalaka fruit resting in his palm; ordinary curiosity about them is therefore impossible, and Nārada’s phrase “I shall consider and tell you” would otherwise be inappropriate. The real question, suited to both speaker and hearer, is this: the Supreme Reality taught in the many Vedāntic meditations under different sets of attributes—is that reality Viṣṇu, or is it one among Rudra and the other deities?
+
+Perceiving this intention in Vālmīki’s heart, the divine Nārada answers with the conviction that Viṣṇu, descended as Rāma, is alone the Person known by Vedānta; Brahmā and all the others stand dependent upon him, like servants awaiting the movement of his brow; and terms such as *sat*, *brahman*, and *ātman* ultimately denote Viṣṇu by their final purport or by reference through constituent attributes. Accordingly Nārada applies to Rāma the entire group of qualities proclaimed throughout Vedānta. Thus there is no defect in the dialogue.
+
+---
+
+**1.1.6**
+
+**Sanskrit**
+
+श्रुत्वा चैतत् त्रिलोकज्ञो वाल्मीकेर्नारदो वचः ।  
+श्रूयतामिति चामन्त्र्य प्रहृष्टो वाक्यमब्रवीत् ॥ 1.1.6 ॥
+
+**IAST**
+
+*śrutvā caitat trilokajño vālmīker nārado vacaḥ |*  
+*śrūyatām iti cāmantrya prahṛṣṭo vākyam abravīt || 1.1.6 ||*
+
+**Translation**
+
+Hearing these words of Vālmīki, Nārada, knower of the three worlds, rejoiced; inviting him to listen with the words “Let it be heard,” he spoke his reply.
+
+**Govindarāja’s Commentary — Translation**
+
+The preceding verses expanded the Vedic injunction to approach a teacher—“To know that, one should approach a teacher alone.” This verse now expands the corresponding injunction to teach: the qualified teacher “teaches in truth that Brahma-knowledge by which one knows the imperishable, true Person.”
+
+The rule “One should not teach one who has not resided with the teacher for a year” applies apart from the case of the eldest son. Since Vālmīki, as a son in the Bhṛgu line, stands to Nārada like a brother’s son, Nārada teaches him affectionately without waiting for formal service. Hence the expression “having heard.”
+
+*Triloka* may be the collective of three worlds, with the feminine affix absent because the word belongs to a class such as *pātra*. Or it can mean a world characterized by threefoldness, an analysis accepted similarly in discussions of compounds in the *Kāvyaprakāśa*. Or “that in which the three worlds exist” is the cosmic egg, and one who knows it is *trilokajña*. The three worlds may be Bhūḥ, Bhuvaḥ, and Svaḥ. Or, following the Viṣṇu Purāṇa, they may be the created, the uncreated, and the created-uncreated: the worlds through Maharloka are created, Janaloka is created-uncreated, and Satyaloka is uncreated. Alternatively, *loka* can mean “people”; then the three classes are bound souls, eternal souls, and liberated souls. As a son of Brahmā, Nārada is qualified to know all of them.
+
+He heard Vālmīki’s complete and meaningful statement, pregnant with the implied sense explained above; Vālmīki is dear to him like a son. The conjunction may further imply that Nārada also inferred the hidden intention. He was delighted because Vālmīki had asked precisely what he himself wished to teach; because the subject was the very Rāmāyaṇa of a hundred crores that he already knew; because he gained the nectar-like experience of recollecting Rāma’s qualities; because he had obtained an extraordinary disciple; or because Vālmīki’s approach reminded him of his own approach to Sanatkumāra when he confessed, “I am only a knower of mantras, not a knower of the Self.” The participle *prahṛṣṭa* is active in sense: he became greatly delighted.
+
+To conceal under a conventional gesture the extraordinary transformation caused within him by contemplation of Rāma’s qualities, Nārada addressed Vālmīki with “Let it be heard,” turning his attention toward the answer. Then he “spoke the statement,” that is, he uttered the reply clearly and explicitly.
+
+---
+
+**1.1.7**
+
+**Sanskrit**
+
+बहवो दुर्लभाश्चैव ये त्वया कीर्तिता गुणाः ।  
+मुने वक्ष्याम्यहं बुद्ध्वा तैर्युक्तः श्रूयतां नरः ॥ 1.1.7 ॥
+
+**IAST**
+
+*bahavo durlabhāś caiva ye tvayā kīrtitā guṇāḥ |*  
+*mune vakṣyāmy ahaṃ buddhvā tair yuktaḥ śrūyatāṃ naraḥ || 1.1.7 ||*
+
+**Translation**
+
+The virtues you have enumerated are many indeed and exceedingly rare. O sage, I shall reflect and tell you; hear of the man who is endowed with them.
+
+**Govindarāja’s Commentary — Translation**
+
+To prevent the coming answer from being mistaken for an irrelevant or inadequate one, Nārada first shows that he understands Vālmīki’s intention. “Many” means vast, the root from which an extensive array of further qualities spreads; this also prepares for qualities that Nārada will mention even though Vālmīki did not ask about them. Alternatively, “many” means unbounded. Scripture declares the limitless character of divine qualities: “From whom words return together with the mind, not attaining him; one who knows the bliss of Brahman fears nothing.” Though this directly states the infinitude of one quality, bliss, it is meant to establish the infinitude of the others as well. Yāmunācārya similarly teaches the ever-surpassing abundance of the Supreme Person’s excellences.
+
+“Rare” means impossible or inconceivable anywhere except in the Supreme Person, as texts declare that such qualities cannot properly belong to Brahmā, Īśāna, and others. Thus Nārada reveals that he has understood Vālmīki’s question to be about determining which deity is the Supreme.
+
+The conjunction may gather the qualities already mentioned or add qualities not yet stated. Thus the sense becomes: they are natural, unsurpassed without limit, innumerable, and auspicious. The particle *eva* emphasizes that they are wholly impossible elsewhere. The relative “which” evokes qualities famous in Vedānta. Saying that the qualities such as valor have been “celebrated” also hints at their extraordinary savor even in the very act of questioning about them.
+
+“He is endowed with them” means that the qualities truly inhere in him; they are not imagined. This rejects doctrines that deny real attributes to Brahman. *Nara* here means “Person,” a synonym of *puruṣa*. It recalls the scriptural and smṛti usage found in “The golden Person who is seen within the sun” and “the lotus-eyed Person.” “Let him be heard” means he is to be learned from authoritative tradition, not arbitrarily invented. Nārada’s indirect “let it be heard” rather than the imperative “listen!” is also courteous.
+
+“I shall tell you after considering” prevents the suspicion that he is inventing someone on the spot. The sense is: I shall speak after knowing him from my father Brahmā through the Rāmāyaṇa extending to a hundred crores; thus Nārada shows his knowledge of the tradition. Alternatively, contemplation of Rāma’s qualities has thrown him into such an extraordinary state that for a moment nothing else appears in his mind; “I shall collect myself and then speak.” The interruption in the sentence is therefore an ornament; otherwise it might be criticized as a sentence awkwardly embedded within another.
+
+“I shall speak”—that is, once I have again become myself. At this moment, through the softening caused by hearing Rāma’s qualities, I am hardly Nārada at all. Immersed in Rāma’s excellences like one submerged in a rushing river, he needs, as it were, a staff to support himself; hence he addresses Vālmīki, “O sage.” Alternatively, the address praises the exceptional attentiveness Vālmīki displayed while questioning. After a moment Nārada recovers and completes his statement with “endowed with them.” The word *nara* signals that the practical result of the question is determination of the Supreme Reality; “having considered” explicates the scriptural words by which that reality is known.
+
+---
+
+**1.1.8**
+
+**Sanskrit**
+
+इक्ष्वाकुवंशप्रभवो रामो नाम जनैः श्रुतः ।  
+नियतात्मा महावीर्यो द्युतिमान् धृतिमान् वशी ॥ 1.1.8 ॥
+
+**IAST**
+
+*ikṣvākuvaṃśaprabhavo rāmo nāma janaiḥ śrutaḥ |*  
+*niyatātmā mahāvīryo dyutimān dhṛtimān vaśī || 1.1.8 ||*
+
+**Translation**
+
+There is one, known among people by the name Rāma, born in the lineage of Ikṣvāku. He is of unchanging nature, of immense power, radiant, steadfast and blissful, and master of all.
+
+**Govindarāja’s Commentary — Translation**
+
+With this verse and the remainder of the sarga, Nārada shows, by locating in Rāma the qualities declared by Vedānta, that Viṣṇu descended as Rāma is precisely the Supreme Reality known through Vedānta. The central purport is that the treasury of the host of Vedāntic qualities is Viṣṇu himself in the incarnation of Rāma. From “born in the lineage of Ikṣvāku” through “in truth like another Dharma” about eleven and a half verses form one continuous construction.
+
+Ikṣvāku was the eldest son of Vaivasvata Manu; his *vaṃśa* is the succession of sons, grandsons, and later descendants. *Prabhava* is the source or place from which something comes forth. Thus “whose place of manifestation is the Ikṣvāku lineage” means “born in that lineage.” Why, when there were other exalted dynasties such as Janaka’s, did the Lord descend specifically here? The word *Ikṣvāku* hints at the reason. A Purāṇic account says that Ikṣvāku long worshipped Hari and obtained the Lord’s special manifestation as Śrī Raṅganātha. Out of affection for that devotee, the Lord therefore descended in his dynasty.
+
+The word “lineage” also answers the question concerning *sauśīlya*, gracious condescension: the Supreme, though exalted beyond all, chose to enter an ordinary human lineage. The name *Rāma* can be derived as “he who delights all through his qualities,” supported by the ancient explanation “Rāma is the best of those who delight.” Or it means “he in whom all people delight because of his qualities.” The Agastya Saṃhitā says: “The yogins delight in the infinite, true, blissful Self of consciousness; therefore by the word Rāma that Supreme Brahman is denoted.”
+
+“By name” indicates fame: you, Vālmīki, dwelling at Citrakūṭa, already know him. And not only you—ordinary people know him, hence “known among men.” Here “heard” means ascertained or firmly recognized. Through such deeds as the slaying of Tāṭakā and her son, protection of Viśvāmitra’s sacrifice, liberation of Ahalyā from her curse, breaking Śiva’s bow, subduing Paraśurāma, piercing the seven sāla trees, killing Vālin, bridging the ocean, and destroying the main Rākṣasa army, his identity as Nārāyaṇa was established.
+
+At each following epithet one should mentally repeat: “that very one”—that same Rāma is *niyatātmā*, that same Rāma is *mahāvīrya*, and so on. The intended meaning throughout is that Viṣṇu descended as Rāma possesses each corresponding attribute taught in Vedānta.
+
+The first attributes describe his essential nature. *Niyatātmā* means one whose nature is fixed and unchanging—free from modification. This corresponds to scriptural statements that he is not decayed by old age or destroyed by death, is free of sin, ageless, deathless, sorrowless, hungerless, and thirstless. *Mahāvīrya* means possessing inconceivable, manifold, wondrous powers, as śruti says, “His supreme power is heard of as manifold; knowledge, strength, and action are natural to him.” *Dyutimān* means possessed of innate luminosity—self-luminous, of the nature of consciousness—as in “a mass of consciousness, a mass of awareness.” *Dhṛtimān* means possessed of unsurpassed bliss; *dhṛti* is satisfaction or contentment, and “Brahman is bliss.” *Vaśī* means one in whose control the whole universe rests, the Lord and master of all, as śruti says, “He is the controller of all, the ruler of all.”
+
+---
+
+**1.1.9**
+
+**Sanskrit**
+
+बुद्धिमान् नीतिमान् वाग्मी श्रीमान् शत्रुनिबर्हणः ।  
+विपुलांसो महाबाहुः कम्बुग्रीवो महाहनुः ॥ 1.1.9 ॥
+
+**IAST**
+
+*buddhimān nītimān vāgmī śrīmān śatrunibarhaṇaḥ |*  
+*vipulāṃso mahābāhuḥ kambugrīvo mahāhanuḥ || 1.1.9 ||*
+
+**Translation**
+
+He is intelligent, righteous in policy, eloquent, possessed of Śrī and prosperity, and a destroyer of enemies. He has broad shoulders, mighty arms, a conch-shaped neck, and powerful jaws.
+
+**Govindarāja’s Commentary — Translation**
+
+Now the qualities useful in creation and governance are stated. *Buddhimān* means omniscient, corresponding to “He who is all-knowing and knows all.” *Nītimān* means one who establishes and observes proper order and limits. Scripture says, “The Creator fashioned as before,” and “He is the bridge and support preventing these worlds from falling into confusion.”
+
+*Vāgmī* means one whose speech is beautiful. The grammarians derive the form with the affix *gmin* after *vāc*; after the regular consonantal changes a *g* already results, and the apparent second *g* is explained by the author of the *Nyāsa* as suggesting special excellence of utterance. The deeper sense is that he is the promulgator of all the Vedas, as in “He who first brought forth Brahmā and who delivered the Vedas to him.”
+
+*Śrīmān* means endowed with the full sovereignty of both divine realms or manifestations of glory; *śrī* can mean beauty, prosperity, or Lakṣmī. This corresponds to “all this is contained in him.” *Śatru-nibarhaṇa* is one who destroys enemies, especially those opposed to his purpose; the word is derived from the root *barh*, “to injure/destroy.” This corresponds to “He is the Lord of beings; he is the protector of beings.”
+
+The next one and a half verses describe the all-beautiful divine body taught in the meditation on the Person within the sun: “That golden Person seen within the sun has golden beard and golden hair; from the nails upward he is wholly golden; his eyes are like red lotuses; his name is ‘the Risen One,’ for he has risen above all evil.”
+
+*Vipulāṃsa* means one with high, broad shoulders. Elevated shoulders are a mark of a great person. Physiognomic texts state that elevated armpits, belly, chest, nose, shoulders, and forehead are auspicious and bring happiness. *Mahābāhu* means one whose arms are full, rounded, and powerful; their length will be stated by “arms reaching the knees.” The marks of a ruler include arms reaching the knees and at once round and muscular.
+
+*Kambugrīva* means one whose neck is like a conch. The compound is analyzed as one with an omitted middle member, like “moon-faced.” A king with a conch-shaped neck and long ears is said to be especially adorned; Halāyudha defines a *kambugrīvā* as a neck bearing three auspicious lines.
+
+*Mahāhanu* means one with large jaws. The grammatical formation treats the feminine base in masculine fashion within the compound. The *hanu* is the upper region of the cheek, distinguished from chin, cheek-flesh, and lower cheek. Physiognomic lore says that a man whose jaws are fleshy and slightly raised enjoys excellent food and happiness throughout life.
+
+---
+
+**1.1.10**
+
+**Sanskrit**
+
+महोरस्को महेष्वासो गूढजत्रुररिन्दमः ।  
+आजानुबाहुः सुशिराः सुललाटः सुविक्रमः ॥ 1.1.10 ॥
+
+**IAST**
+
+*mahorasko maheṣvāso gūḍhajatrur arindamaḥ |*  
+*ājānubāhuḥ suśirāḥ sulalāṭaḥ suvikramaḥ || 1.1.10 ||*
+
+**Translation**
+
+He is broad-chested, a bearer of a great bow, with collar-bones concealed by flesh, a subduer of foes, with arms reaching to his knees, a well-shaped head and forehead, and a majestic stride.
+
+**Govindarāja’s Commentary — Translation**
+
+*Mahoraska* means one whose chest is great and broad; the suffix *kap* is prescribed after words such as *uras*. Physiognomic teaching says: “A man whose chest is firm, broad, hard, elevated, fleshy, and even becomes a ruler or the equal of a ruler.” Its fleshiness is stated later by “full-chested.”
+
+*Maheṣvāsa* literally means one who possesses a great bow. The expression implies the special bodily build appropriate for wielding such a bow, so it does not disrupt the present sequence describing physical form.
+
+*Gūḍhajatru* means one whose two collarbones—the bones at the shoulder joints—are hidden because they are covered with flesh. The lexicon identifies *jatru* with the paired bones at the shoulder-joints. Physiognomic teaching says that people with uneven or extremely thin collarbones are poor, those with elevated ones enjoy pleasures, those with sunken ones are impoverished, and those with full ones become kings.
+
+*Arindama* means one who subdues and turns back enemies. The special derivative formation is taught for certain roots in names, and here the epic usage is accepted even outside a proper name. “Enemies” may here mean sins; thus the expression can mean “free from sin.” This indicates that his assumption of a body is not rooted in karma but in grace, in accordance with the smṛti statement that the Lord takes at will a vast and desirable body. Hence there is no contradiction with the earlier description of his transcendent nature.
+
+The knee is the joint of the thigh; one whose arms hang down to that point is *ājānubāhu*. *Suśirāḥ* means one whose head is beautifully even, round, and shaped like a royal parasol. Physiognomic lore says that one with a symmetrically rounded, parasol-like head rules the earth under a single umbrella and lives long. *Sulalāṭa* means one with a handsome forehead, described as high and shaped like a crescent moon—a mark of lordship.
+
+*Suvikrama* means one whose stepping or gait is excellent; that excellence consists in resemblance to the gait of a lion, bull, elephant, or tiger. The *Jagadvallabha* says: “Men whose gait is like that of the lion, bull, elephant, or tiger flourish everywhere and are always victorious.”
+
+---
+
+**1.1.11**
+
+**Sanskrit**
+
+समः समविभक्ताङ्गः स्निग्धवर्णः प्रतापवान् ।  
+पीनवक्षा विशालाक्षो लक्ष्मीवान् शुभलक्षणः ॥ 1.1.11 ॥
+
+**IAST**
+
+*samaḥ samavibhaktāṅgaḥ snigdhavarṇaḥ pratāpavān |*  
+*pīnavakṣā viśālākṣo lakṣmīvān śubhalakṣaṇaḥ || 1.1.11 ||*
+
+**Translation**
+
+He is of well-proportioned height, with limbs evenly formed and distinctly proportioned, a smooth and lustrous complexion, and majestic splendor. His chest is full, his eyes large, his form endowed with beauty, and he bears every auspicious mark.
+
+**Govindarāja’s Commentary — Translation**
+
+*Sama* means neither excessively tall nor excessively short. Physiognomic tradition says that a universal sovereign is ninety-six finger-breadths in height. *Samavibhaktāṅga* means one whose bodily members—hands, feet, and the like—have neither deficient nor excessive dimensions, are symmetrical, and are clearly distinct rather than crowded together. The physiognomists enumerate symmetrical paired features such as the eyebrows, nostrils, eyes, ears, lips, nipples, elbows, wrists, knees, testicles, hips, hands, feet, and buttocks; one whose pairs are even is known to be a ruler.
+
+*Snigdhavarṇa* means one whose bodily color or surface is smooth, lustrous, and suffused with vitality. Vararuci says that lustre in the eyes brings good fortune, in the teeth good food, in the skin fine bedding, and in the feet conveyances. *Pratāpavān* means radiant and powerful, endowed with the collective brilliance of the whole form.
+
+*Pīnavakṣā* means having a fleshy, full chest. *Viśālākṣa* means one whose eyes are broad and elongated like lotus petals; the grammatical suffix is prescribed in a possessive compound involving a bodily part such as the eye. Physiognomic lore says that those whose eyes are lotus-petal-like with reddish corners enjoy happiness and pleasures. *Lakṣmīvān* means endowed with the beauty of every limb. *Śubhalakṣaṇa* means possessed of all the remaining auspicious bodily marks not individually stated.
+
+---
+
+**1.1.12**
+
+**Sanskrit**
+
+धर्मज्ञः सत्यसन्धश्च प्रजानां च हिते रतः ।  
+यशस्वी ज्ञानसम्पन्नः शुचिर्वश्यः समाधिमान् ।  
+प्रजापतिसमः श्रीमान् धाता रिपुनिषूदनः ॥ 1.1.12 ॥
+
+**IAST**
+
+*dharmajñaḥ satyasandhaś ca prajānāṃ ca hite rataḥ |*  
+*yaśasvī jñānasampannaḥ śucir vaśyaḥ samādhimān |*  
+*prajāpatisamaḥ śrīmān dhātā ripuniṣūdanaḥ || 1.1.12 ||*
+
+**Translation**
+
+He knows dharma and is true to his pledges; he delights in the welfare of all creatures. He is renowned, endowed with knowledge, pure, responsive to those who seek refuge in him, and firmly intent upon their protection. He is like the Lord of creatures, inseparable from Śrī, a sustainer, and a destroyer of enemies.
+
+**Govindarāja’s Commentary — Translation**
+
+Having described his divine and auspicious body, delightful for those who take refuge in him to experience, the text now states the qualities useful for protecting dependents, from “knower of dharma” through “protector of his own people.”
+
+*Dharmajña* here means one who knows the dharma consisting in protecting a person who has sought refuge. Rāma will say: “One who has come to me in the attitude of a friend I will never abandon, whatever fault may be in him; among good people this is not blameworthy.” *Satyasandha* means one whose pledge or compact is true; *sandhā* can mean a vow or fixed undertaking. Rāma likewise declares that he may abandon life or even Sītā and Lakṣmaṇa, but never a promise once given, especially to Brāhmaṇas.
+
+“He delights in the welfare of the subjects” means that he is wholly intent upon doing good to living beings. *Yaśasvī* means one whose fame consists above all in protecting those who seek him; scripture says, “His name is great glory.” *Jñānasampanna* means one whose very nature and disposition are to know all objects, in accordance with “He is all-knowing and knows all.”
+
+*Śuci* means purifying, absolutely pure, or straightforward. *Vaśya* literally means “one who has gone under another’s control”; here the striking intent is that the Lord allows himself to become dependent upon those who have taken refuge in him. *Samādhimān* means one whose *samādhi*, concentrated concern, is the thought of protecting his dependents.
+
+*Prajāpatisama* means that, in the manner expressed by the traditional statement that the first descent among Brahmā and Śiva is for the world’s protection, he appears like Prajāpati in order to protect the universe. *Śrīmān* means inseparably united with Lakṣmī, who acts as the mediating advocate (*puruṣakāra*). *Dhātā* means nourisher or sustainer, from the root *dhā* in the sense of bearing and nourishing.
+
+*Ripuniṣūdana* means one who crushes and removes enemies. The commentary discusses the derivative affix and the permissibility of the phonetic form, including the ṣ by the relevant lexical class. The intended sense is: he habitually removes those who oppose his dependents.
+
+---
+
+**1.1.13**
+
+**Sanskrit**
+
+रक्षिता जीवलोकस्य धर्मस्य परिरक्षिता ।  
+रक्षिता स्वस्य धर्मस्य स्वजनस्य च रक्षिता ॥ 1.1.13 ॥
+
+**IAST**
+
+*rakṣitā jīvalokasya dharmasya parirakṣitā |*  
+*rakṣitā svasya dharmasya svajanasya ca rakṣitā || 1.1.13 ||*
+
+**Translation**
+
+He is the protector of the world of living beings and the complete guardian of dharma. He protects his own dharma, and he protects those who belong to him.
+
+**Govindarāja’s Commentary — Translation**
+
+Now the text states qualities especially characteristic of an incarnation. In ordinary life, a universal monarch strives primarily to protect his own people; Rāma is not so limited, but protects the entire class of living beings. The agent-noun in *-tṛ* expresses habitual disposition; the genitive marks the object of protection.
+
+One might object: if he protects everyone indiscriminately, would he not make wrongdoers happy as well? Hence “complete guardian of dharma.” He establishes the whole structure of dharma by personally practising it and by causing it to be promulgated. Even those who proceed contrary to scripture are not simply indulged; like a physician, he corrects them for their own welfare.
+
+“He protects his own dharma” can mean that he especially guards the distinctive dharma that belongs to him—protecting one who has sought refuge. Or “guardian of dharma” means that he constantly and comprehensively protects each person’s varṇa-and-āśrama duties. Even one who teaches every dharma may himself fail in practice, as the proverb says: “At the time of giving instruction in dharma everyone is learned; at the time of practising it even sages may fail to be learned.” Rāma is not like that. Therefore “protector of his own dharma” means that he safeguards by practice his own distinctive kṣatriya duty.
+
+Again, a person who protects everyone may prove unable to protect his own relatives. Even the Lord is represented as saying of relatives, “Through my lordly condition I perform service for my kinsmen; I take only half the enjoyments and endure harsh words.” Precisely because protecting one’s own is difficult, the text adds “and protector of his own people”: he does even that.
+
+Alternatively, the conjunction is emphatic: especially his “own person,” the one who has sought refuge, is protected. The special feature is his tolerance of that person’s faults, as in the promise: “One who has approached me in friendship I will never abandon, even if he has some fault; among the good this is not censured.” Or the contrast is that some rulers protect the general population while oppressing their own people; Rāma protects his own as well.
+
+Another interpretation sees here a statement of the very purpose of the incarnation, as the Gītā says: “For the protection of the good, for the destruction of evildoers, and for the establishment of dharma, I come into being age after age.” “His own people” can qualify the entire world: all beings are his dependents or *śeṣas*, and that relation is precisely the reason for his protection. As “protector” he brings about what is desirable for them—this is the protection of the good. The conjunction then adds that he also removes what is undesirable—this is the incidental destruction of the wicked. The remaining two statements express the establishment of dharma in both its general and special forms.
+
+Thus “protector of his own dharma” can mean that, through marrying Sītā and the like, he personally performs the duties proper to his stage of life. Or his “own dharma” is supremacy (*paratva*), and he protects or establishes it through deeds such as breaking Śiva’s bow and defeating Paraśurāma. Or *dharma* can mean a bow, a sense attested by lexicons; then the phrase means that he is always the guardian and bearer of his own bow.
+
+Finally, “his own person” can mean the knower or devotee who has become as his very self, in accordance with the Gītā, “The man of knowledge is My very self—such is My judgment.” He protects such a person by carrying all that person’s acquisition and preservation as carefully as he would his own.
+
+---
+
+**1.1.14**
+
+**Sanskrit**
+
+वेदवेदाङ्गतत्त्वज्ञो धनुर्वेदे च निष्ठितः ।  
+सर्वशास्त्रार्थतत्त्वज्ञः स्मृतिमान् प्रतिभानवान् ॥ 1.1.14 ॥
+
+**IAST**
+
+*vedavedāṅgatattvajño dhanurvede ca niṣṭhitaḥ |*  
+*sarvaśāstrārthatattvajñaḥ smṛtimān pratibhānavān || 1.1.14 ||*
+
+**Translation**
+
+He knows the true meaning of the Vedas and Vedāṅgas and is thoroughly grounded in the Dhanurveda. He knows the real purport of all the śāstras, has unfailing memory, and possesses ready intelligence.
+
+**Govindarāja’s Commentary — Translation**
+
+This verse states Rāma’s mastery of the eighteen traditional seats of learning. The Veda is so called because through it one knows dharma and the other human ends; the noun is formed instrumentally, “that by which one knows.” It is fourfold: Ṛg, Yajus, Sāman, and Atharvan.
+
+The Vedāṅgas are, as it were, the limbs or instruments of the Veda, and they are six: “phonetics, ritual procedure, grammar, etymology, astronomy, and the analysis of metres.” *Śikṣā* teaches the place and manner of articulation, effort, accent, and related features of Vedic sounds such as *a*. *Kalpa* teaches the sequence of sacrificial acts. Grammar explains correct words. *Nirukta* determines word-meanings through such processes as addition, loss, and transposition of sounds. *Jyotiṣa* teaches the times and related conditions for the performance of rites. *Chando-viciti* is the science of poetic and Vedic metres. Thus “knower of the truth of Veda and Vedāṅga” means one who knows their real import; the grammatical suffix in *jña* is discussed under the relevant rule.
+
+*Dhanurveda* is the treatise that teaches the handling of the bow, positions of hand and fist, drawing and releasing, and the employment of divine missiles and similar weapons. The conjunction “and” includes the other Upavedas. Dhanurveda is mentioned specifically because it is foremost for a kṣatriya. The four Upavedas are listed as Āyurveda, Dhanurveda, Gāndharvaveda, and Arthaśāstra. Āyurveda, represented by works such as that of Vāgbhaṭa, teaches medicines and related means to remove diseases that obstruct Vedic duties. Gāndharvaveda, the discipline associated with Bharata, supports Sāman-singing through music and performance. Arthaśāstra, such as the science of polity taught by Cāṇakya and others, teaches the acquisition and management of resources useful in carrying out prescribed duties. Rāma is thoroughly grounded in all of these.
+
+“All śāstras” then refers, by the maxim that a separately mentioned bull is not excluded from the class of cattle, to the ancillary disciplines not already enumerated. Four are called the Upāṅgas: Dharmaśāstra, Purāṇa, Mīmāṃsā, and Ānvīkṣikī or Nyāya. Dharmaśāstra expands the ritual or earlier portion of the Veda; Purāṇa expands Vedānta; Nyāya and Mīmāṃsā serve the interpretation of the Veda as a whole. To know the “truth of their meaning” is to know the reality intended by their teachings, including their subtle and hidden purport. Thus Rāma knows the essence of all eighteen branches of learning.
+
+*Smṛtimān* means that, with respect to anything once known, he has not even the slightest trace of forgetfulness. *Pratibhānavān* means possessing *pratibhā*, the instantaneous flashing forth, in practical situations, of what has been heard—or even of what has not previously been heard—so that the fitting response arises at once.
+
+---
+**1.1.15**
+
+**Sanskrit**
+
+सर्वलोकप्रियः साधुरदीनात्मा विचक्षणः ।  
+सर्वदाभिगतः सद्भिः समुद्र इव सिन्धुभिः ॥ 1.1.15 ॥
+
+**IAST**
+
+*sarvalokapriyaḥ sādhur adīnātmā vicakṣaṇaḥ |*  
+*sarvadābhigataḥ sadbhiḥ samudra iva sindhubhiḥ || 1.1.15 ||*
+
+**Translation**
+
+He is beloved of all people, good and effective in accomplishing what is right, never mean-spirited, and discerning in speech. Good men constantly approach and surround him, as rivers flow to the ocean.
+
+**Govindarāja’s Commentary — Translation**
+
+The text now says that he is at all times fit to be approached and served by the good. *Sarvalokapriya* may mean “one to whom all people are dear” or “one who is dear to all people.” Because he is universally beloved, good people naturally come to him.
+
+*Sādhu* can mean one who effectively brings about the intended good; the form is derived with the *uṇ* affix. Alternatively, *sādhu* means fitting or proper: he is one whom good people ought to approach. The *Vaijayantī* gives *sādhu* in the senses proper, gentle, good person, and even moneylender. *Adīnātmā* means one whose spirit is not poor, cramped, or pitiably weak; in other words, his nature is exceedingly deep and noble.
+
+*Vicakṣaṇa* means one who sees or speaks with discrimination. The derivative affix is explained under the *nandyādi* class, without the substitution otherwise possible for the root *cakṣ*. The intended sense is “one who speaks in manifold and discriminating ways.”
+
+Precisely because of these qualities, “at all times he is approached by the good.” Even during periods devoted to the practice of weapons, good and noble persons came around him and surrounded him. The comparison is: as the ocean is approached by rivers. *Sindhu* can mean a river, a river-male, a regional name, the ocean, or an elephant according to the lexicon.
+
+The expression “always approached by the good” means that, even when Rāma had retired alone into the shade to rest from the exertion of martial practice, learned and virtuous people would gather around him in order to hear from him the meaning of some special matter. Later the text will say that he was constantly conversing with people mature in knowledge, age, and conduct even during intervals in weapons practice.
+
+Their approach was not to inform Rāma of something he did not know, for he is intrinsically complete. Rather, they came because they themselves could gain some unprecedented and special meaning only from him; there was no other source. Rivers likewise approach the ocean in order to attain and preserve their own existence, not to confer any increase upon the ocean.
+
+---
+
+**1.1.16**
+
+**Sanskrit**
+
+आर्यः सर्वसमश्चैव सदैकप्रियदर्शनः ।  
+स च सर्वगुणोपेतः कौसल्यानन्दवर्द्धनः ॥ 1.1.16 ॥
+
+**IAST**
+
+*āryaḥ sarvasamaś caiva sadaikapriyadarśanaḥ |*  
+*sa ca sarvaguṇopetaḥ kausalyānandavardhanaḥ || 1.1.16 ||*
+
+**Translation**
+
+He is noble and equally accessible to all; at all times he alone is delightful to behold. He is endowed with every virtue and increases the joy of Kausalyā.
+
+**Govindarāja’s Commentary — Translation**
+
+The text further explains the accessibility and other qualities that cause good people to approach him. *Ārya* is derived from the root *ṛ*, “to go,” with the prefix *ā* and a passive gerundive suffix: one who deserves to be approached. Is he approachable only by good people? No: “equal to all.” Without distinctions based on birth, quality, conduct, or the like, he is equally available as a refuge to everyone. The particle *eva* excludes the possibility that this equality is only occasional; the conjunction gathers it with the preceding qualities.
+
+Even if there were no instruction to be received from him, his beauty itself would make him worth approaching: he is “always uniquely pleasing to behold.” Even through constant experience he appears ever new.
+
+Because the divine qualities cannot be fully described even in ten thousand years—traditional verse says that arrows may cease because the quiver is exhausted and thoughts may cease because the intellect is exhausted, but Govinda’s qualities do not cease through exhaustion—the answer is now brought to a close in summary: “and he is endowed with all virtues.”
+
+Kausalyā is the feminine descendant of the king of Kosala; the grammatical derivation through the patronymic and feminine suffixes is noted. “Kausalyā-ānanda-vardhana” means one who increases her joy. Here *ca* has the force of *eva*: Viṣṇu himself, descended as the son of Kausalyā, is the Supreme Self endowed with all the qualities proclaimed by Vedānta—not Brahmā or any other deity. Daśaratha is not named in this epithet because Kausalyā in particular obtained the full fruit of gaining this son. Hence the later statement: “The high-minded Kausalyā gave birth to him who is the bearer of the worlds.”
+
+---
+
+**1.1.17**
+
+**Sanskrit**
+
+समुद्र इव गाम्भीर्ये धैर्येण हिमवानिव ।  
+विष्णुना सदृशो वीर्ये सोमवत्प्रियदर्शनः ॥ 1.1.17 ॥
+
+**IAST**
+
+*samudra iva gāmbhīrye dhairyeṇa himavān iva |*  
+*viṣṇunā sadṛśo vīrye somavat priyadarśanaḥ || 1.1.17 ||*
+
+**Translation**
+
+In profundity he is like the ocean, and in steadfastness like the Himālaya. In power he is comparable to Viṣṇu, and in pleasing appearance to the moon.
+
+**Govindarāja’s Commentary — Translation**
+
+To express that Rāma has neither equal nor superior, the text compares individual qualities of his to the most excellent objects known in the world, in this verse and the next.
+
+*Gāmbhīrya*, profundity, is the quality of not revealing what lies within oneself. Just as the ocean does not display the jewels and other treasures contained in it, Rāma does not openly display his own supreme divinity. He will say, “I regard myself as a human being.”
+
+*Dhairya* is freedom from being overcome by grief even when a cause for grief is present. In this respect he is like the Himālaya. A traditional verse says: “Mountains, though beaten by torrents of rain, do not tremble; likewise those whose minds are fixed on Adhokṣaja are not overwhelmed by calamities.” Strictly speaking, ocean and mountain are not truly adequate standards for Rāma; they are employed as comparisons only because the listener can grasp them, just as one may say “the sun travels like an arrow.”
+
+“In power he is like Viṣṇu.” Since Rāma is Viṣṇu himself in embodied manifestation, comparison with Viṣṇu is entirely intelligible. Scripture says of the appearing portion, “He becomes yet greater when born”; therefore even the manifested aspect may be compared with its own transcendent source. “Pleasing like the moon” means that, like the moon, his sight first removes sorrow and then produces delight.
+
+---
+
+**1.1.18**
+
+**Sanskrit**
+
+कालाग्निसदृशः क्रोधे क्षमया पृथिवीसमः ।  
+धनदेन समस्त्यागे सत्ये धर्म इवापरः ॥ 1.1.18 ॥
+
+**IAST**
+
+*kālāgnisadṛśaḥ krodhe kṣamayā pṛthivīsamaḥ |*  
+*dhanadena samas tyāge satye dharma ivāparaḥ || 1.1.18 ||*
+
+**Translation**
+
+In wrath he is like the fire of cosmic dissolution; in forbearance he is equal to the earth. In generosity he is equal to Kubera, the giver of wealth; in truth he stands like a second Dharma itself.
+
+**Govindarāja’s Commentary — Translation**
+
+“In wrath he resembles the fire of the end-time”: his anger is comparable to that of the cosmic fire. He personally endures offences committed against himself; but when an offence is committed against one who has taken refuge in him, anger arises even in his otherwise very cool heart, like fire blazing within water. The fire of cosmic dissolution is traditionally said to burn even in the waters.
+
+“In forbearance he is equal to the earth”: by the quality that is forbearance itself, he equals Earth, enduring offences against himself as though insentient. The text will later say, “He does not remember even a hundred injuries, because he regards others as himself.”
+
+“In giving he is equal to the giver of wealth,” Kubera: he is as generous as Kubera. Kubera’s generosity is established by many traditional expressions such as “in generosity, like the giver of wealth”; nothing establishes him as miserly. An interpretation such as “though generous, he is wealthy like Kubera” is contrary to the sequence, because wealth by itself is not a virtue under discussion and would in fact suggest attachment to riches.
+
+“In truth, like another Dharma” means that in truthful speech he stands as though Dharma-deva himself, without any other superior comparison available: like the deity Dharma, his truthfulness never fails. If one parses it merely as “he stands like another Dharma with respect to truth,” the figure ceases to be a straightforward simile and tends toward poetic imagining. Some therefore say that the two verses deliberately mix different figures: simile in one place, mention or superimposed description in another, and poetic supposition elsewhere—a heterogeneous combination of ornaments.
+
+---
+
+**1.1.19**
+
+**Sanskrit**
+
+तमेवंगुणसम्पन्नं रामं सत्यपराक्रमम् ।  
+ज्येष्ठं श्रेष्ठगुणैर्युक्तं प्रियं दशरथः सुतम् ॥ 1.1.19 ॥
+
+**IAST**
+
+*tam evaṃguṇasampannaṃ rāmaṃ satyaparākramam |*  
+*jyeṣṭhaṃ śreṣṭhaguṇair yuktaṃ priyaṃ daśarathaḥ sutam || 1.1.19 ||*
+
+**Translation**
+
+Daśaratha regarded that Rāma—thus endowed with virtues, unfailing in valor, his eldest son, possessed of the highest qualities, and dearly beloved—
+
+**Govindarāja’s Commentary — Translation**
+
+Vālmīki had asked, for the purpose of expanding and elucidating the Veda, whether Brahman—the treasury of all auspicious qualities taught by Vedānta, including being the cause of the universe, omniscient, omnipotent, and inner controller—was Viṣṇu descended as Rāma or some other deity such as Brahmā or Rudra. Since the Vedāntic qualities cannot coherently belong in full to those others and do belong to Viṣṇu, Nārada has taught that Viṣṇu alone is the Supreme Reality of Vedānta.
+
+It follows also that words such as “Self-born” and “Śiva,” when used in passages about the cause of the universe, ultimately refer to the Supreme Self, just as general words such as *sat* and *brahman* do—either by final purport or by referring to a constituent or dependent aspect. Thus the essential meaning of Vedānta has been displayed.
+
+An objection: just as the nature of Brahman is Vedic subject matter, so are the nature of the goal and the nature of the means to it. Why were these two neither asked about nor taught? They were indeed included. The prefix *pari* in “he thoroughly questioned” can be taken to imply inquiry into both. In the answer, “he delights in the welfare of the subjects” and similar phrases indicate that Rāma himself is the means, while “always uniquely pleasing to behold” and similar phrases indicate that he himself is the goal to be attained.
+
+If it is objected that, if an eternally established Lord is the means, everyone should automatically attain liberation, the answer is no: he grants the fruit only to one qualified to seek and attain him, not to one lacking that qualification. The later work will clearly explain that qualification as longing to attain him together with abandonment of alternative means.
+
+A further objection: the Rāmāyaṇa is said to expand the Veda, and dharma too is a subject of the Veda. How has dharma been expanded? And if the Vedāntic meaning has already been explained in this much of the work, what purpose does the rest serve? The answer is that the remainder of the Rāmāyaṇa teaches both the auspicious qualities already named and those not yet named by displaying them through Rāma’s deeds. It also expands the earlier ritual and ethical portion of the Veda, for both general dharma and special dharma are elucidated through the conduct of Rāma, the Supreme Person.
+
+Why then has the story of the Bālakāṇḍa not been separately narrated in this synopsis? Because there is no additional special quality there requiring independent presentation. Nor is the Bālakāṇḍa wholly omitted: “born in the Ikṣvāku dynasty” indicates the incarnation; “of great valor” implies the killing of Tāṭakā and related feats; “grounded in Dhanurveda” implies the acquisition from Viśvāmitra of the complete array of divine missiles; and “possessed of Śrī” suggests his obtaining Vaidehī, Sītā. Thus the Bālakāṇḍa is indicated in seed form.
+
+The narrative of the Ayodhyākāṇḍa now begins with “that very Rāma…” The first two verses form one syntactic unit. The name *Daśaratha* can be understood as “one whose chariot moves unobstructed in the ten directions.” Because such a mighty king voluntarily gave the kingdom to Rāma, the grant was not made out of fear and therefore could not properly be taken back. Calling him “lord of the earth” further shows that the gift was not invalid through having been made by one who lacked ownership. Thus any defect in the donor that might permit revocation is excluded.
+
+The fitness of the recipient is then shown. “That” means the famous Rāma just described. “Thus endowed with qualities” means possessing in fullness every quality already stated—in effect, the Lord of all. “Of true valor” means one whose power never fails and who is capable of protecting everyone. “Eldest” means entitled to the throne by order of birth as well. “Endowed with the best qualities” can refer specifically to the six measures of statecraft taught in political science: treaty, hostility, march, remaining stationary, divided policy, and seeking protection. “Beloved” excludes the idea that the gift was prompted merely by a passing emotion of the moment. “Son” shows that by birth itself he is a fitting heir to the kingdom.
+
+---
+
+**1.1.20**
+
+**Sanskrit**
+
+प्रकृतीनां हितैर्युक्तं प्रकृतिप्रियकाम्यया ।  
+यौवराज्येन संयोक्तुमैच्छत् प्रीत्या महीपतिः ॥ 1.1.20 ॥
+
+**IAST**
+
+*prakṛtīnāṃ hitair yuktaṃ prakṛtipriyakāmyayā |*  
+*yauvarājyena saṃyoktum aicchat prītyā mahīpatiḥ || 1.1.20 ||*
+
+**Translation**
+
+The lord of the earth, out of affection and wishing to please the people and the constituent powers of the state, desired to install Rāma—who was devoted to their welfare—as crown prince.
+
+**Govindarāja’s Commentary — Translation**
+
+“Endowed with benefits for the *prakṛtis*” means always engaged in doing good to the subjects; this establishes his universal favorableness. Desiring the pleasure of the *prakṛtis*—the ministers and other constituents of the polity—and also because of his own affection, the king wished to place such a Rāma in the office of crown prince. The derivative *kāmyā* expresses desire, with the feminine formation explained by the relevant rules. The additional idea “through his own affection” is understood even though no separate conjunction is expressed, as in constructions where several objects stand together without an explicit connector.
+
+Because the decision was made after consultation with elderly ministers, it could not properly be repudiated. The *Vaijayantī* gives *prakṛti* several senses: the five elements, natural disposition, root-cause, metre, cause, secret matter, birth, mother, and ministers or other basic constituents of a kingdom; here both “subjects” and “ministers/constituents” are relevant.
+
+A young king is *yuvarāja*; the condition or office of such a prince is *yauvarājya*, with the derivative suffix prescribed for this class. A crown prince is the son installed as the executive bearer of the kingdom’s affairs while the father still reigns. “He desired to connect him with the crown-princeship” means that he began collecting the materials and making the arrangements for the consecration.
+
+---
+
+**1.1.21**
+
+**Sanskrit**
+
+तस्याभिषेकसम्भारान् दृष्ट्वा भार्याथ कैकयी ।  
+पूर्वं दत्तवरा देवी वरमेनमयाचत ।  
+विवासनं च रामस्य भरतस्याभिषेचनम् ॥ 1.1.21 ॥
+
+**IAST**
+
+*tasyābhiṣekasambhārān dṛṣṭvā bhāryātha kaikayī |*  
+*pūrvaṃ dattavarā devī varam enam ayācata |*  
+*vivāsanaṃ ca rāmasya bharatasyābhiṣecanam || 1.1.21 ||*
+
+**Translation**
+
+Then Kaikeyī, the king’s wife, seeing the preparations for Rāma’s consecration and recalling the boons previously granted to her, asked him for this boon: the exile of Rāma and the consecration of Bharata.
+
+**Govindarāja’s Commentary — Translation**
+
+Having shown that the gift of the kingdom to Rāma was not one that could properly be taken back, the text now presents Kaikeyī’s subsequent demand, which similarly could not simply be ignored because it was based on a prior promise. The verse and a half form one sentence.
+
+“After that” means after Daśaratha’s desire to give the kingdom to Rāma. The *abhiṣeka* of Rāma is the special rite of consecration, and its *sambhāras* are the requisite materials. The Brāhmaṇa texts enumerate such things as an udumbara-wood seat whose legs have a prescribed measure, and waters exposed to sun and rain together with curd, honey, and ghee. Kaikeyī “saw” these preparations—that is, came to know of them, through Mantharā as the instrument of her seeing.
+
+She is called the king’s *bhāryā*, “wife,” literally one fit to be maintained by the husband, not one entitled to independent sovereignty. *Pūrvam* means earlier, at a former time; it functions adverbially like an indeclinable resembling a case-form. Daśaratha had previously given her boons as a reward when she served as his charioteer in the battle against Śambara. This is stated to explain the basis of her demand. The pronoun “his” can accordingly recall Daśaratha and indirectly evoke that battle, fitting his name as one whose chariot was unobstructed in the ten directions.
+
+She is called *devī*, a “queen” or splendid lady, grammatically derived from the verbal sense “to shine.” The commentary pointedly treats the title as language born of delusion, because she had become an instrument for royal enjoyment rather than a rightful independent authority.
+
+The name *Kaikeyī* is then subjected to a long grammatical discussion. Kaikeya is the king or country of the Kekayas; the feminine descendant is *Kaikeyī* through the patronymic and feminine suffixes prescribed for kṣatriya names derived from countries. The expected sound substitution is optional because a rule carried forward from the preceding sūtra allows variation. Therefore the form is not to be dismissed as merely epic irregularity: both *Kaikeyī* and *Kaikayī* are recognized, and Bhaṭṭi too uses *Kaikayī* in the line “Before Kaikayī, Bharata was born from her.” If the reading *Kekayī* is adopted, it may be derived as “she who declares the Kekayas as her natal country” through a causative formation and feminine suffix; or the feminine ending may arise because of association with a male of the name. The grammarians also allow the base *Kekaya* itself, by transferred usage, to denote a female descendant.
+
+“She asked this man,” Daśaratha: the pronoun takes the substituted form *enam* when it refers back to a previously mentioned accusative object. What she asked as the boon was twofold—the banishment of Rāma and the consecration of Bharata. The verb “ask” is one of those capable of taking two objects.
+
+---
+
+**1.1.22**
+
+**Sanskrit**
+
+स सत्यवचनाद् राजा धर्मपाशेन संयतः ।  
+विवासयामास सुतं रामं दशरथः प्रियम् ॥ 1.1.22 ॥
+
+**IAST**
+
+*sa satyavacanād rājā dharmapāśena saṃyataḥ |*  
+*vivāsayām āsa sutaṃ rāmaṃ daśarathaḥ priyam || 1.1.22 ||*
+
+**Translation**
+
+Bound by the noose of dharma because of his pledged word of truth, King Daśaratha caused his beloved son Rāma to go into exile.
+
+**Govindarāja’s Commentary — Translation**
+
+A *rājā* is one who delights or wins the affection of the subjects—“a king because he pleases the people.” The commentary notes the derivative formation and explains why the expected loss of a consonant is not operative in precisely the same way as in a related grammatical class.
+
+“This king” means the one who had already granted the kingdom to Rāma and, after consultation with his chief ministers, had pledged Rāma’s consecration. “The noose of dharma” is a simile-compound: dharma became like a noose by which he was bound. Thus, because of the need to make true a promise made to his wife, he exiled his beloved son.
+
+The pointed implication is severe: according to the statement “Rāma is dharma embodied,” Daśaratha first accepted the highest dharma, Rāma himself, and then abandoned it in order to cling to a later, lesser obligation arising from subjection to a woman. This explains why one should not reason that Daśaratha must automatically have attained liberation merely because sacred texts teach that even an accidental utterance of the Lord’s name can destroy all sin. Scripture and Purāṇic examples say that uttering the name of Vaikuṇṭha in convention, joking, song, or even contempt destroys sin; Ajāmila attained deliverance when, calling his son, he uttered “Nārāyaṇa” at death; the Gopīs reached the Lord through desire and Kaṃsa through fear.
+
+Yet from such examples it does not follow that Daśaratha, though constantly devoted to Rāma, must necessarily have attained liberation. He abandoned an already attained and effective means, like letting go of a secure support to grasp reeds and kuśa grass, and became obstructed by this very “noose of dharma.” The verse therefore also teaches a seeker of liberation not to behave as Daśaratha did.
+
+---
+
+**1.1.23**
+
+**Sanskrit**
+
+स जगाम वनं वीरः प्रतिज्ञामनुपालयन् ।  
+पितुर्वचननिर्देशात् कैकेय्याः प्रियकारणात् ॥ 1.1.23 ॥
+
+**IAST**
+
+*sa jagāma vanaṃ vīraḥ pratijñām anupālayan |*  
+*pitur vacananirdeśāt kaikeyyāḥ priyakāraṇāt || 1.1.23 ||*
+
+**Translation**
+
+That heroic Rāma went to the forest, faithfully keeping his pledge, in obedience to his father’s command and in order to fulfil Kaikeyī’s desire.
+
+**Govindarāja’s Commentary — Translation**
+
+Obedience to one’s father’s word is a duty that must certainly be performed; the text demonstrates this through Rāma’s own conduct. Rāma, though a hero fully capable of governing the kingdom, went because of Kaikeyī’s pleasure—because of a command uttered under a wife’s domination, yet still made the cause of her satisfaction.
+
+He went “because of the direction contained in his father’s words”: the very speech was a direction or command, for *nirdeśa* can mean an order. At the same time he was “keeping his pledge,” namely the promise he himself had made in Kaikeyī’s presence. The present participle has causal force under the grammatical rule permitting it when the action serves as a cause or characteristic.
+
+Rāma will say to Kaikeyī: “Tell me, O queen, the word the king desires. I shall do it, and I promise it: Rāma does not speak twice.” Thus he departed toward the Daṇḍaka forest both to keep his own promise and to obey his father’s command.
+
+---
+**1.1.24**
+
+**Sanskrit**
+
+तं व्रजन्तं प्रियो भ्राता लक्ष्मणोऽनुजगाम ह ।  
+स्नेहाद् विनयसम्पन्नः सुमित्रानन्दवर्धनः ॥  
+भ्रातरं दयितो भ्रातुः सौभ्रात्रमनुदर्शयन् ॥ 1.1.24 ॥
+
+**IAST**
+
+*taṃ vrajantaṃ priyo bhrātā lakṣmaṇo 'nujagāma ha |*  
+*snehād vinayasampannaḥ sumitrānandavardhanaḥ ||*  
+*bhrātaraṃ dayito bhrātuḥ saubhrātram anudarśayan || 1.1.24 ||*
+
+**Translation**
+
+As he departed, his beloved brother Lakṣmaṇa followed him out of affection—endowed with humility, increasing Sumitrā’s joy, dearly loved by his brother, and displaying the perfection of brotherly devotion.
+
+**Govindarāja’s Commentary — Translation**
+
+By the description beginning with “born in the Ikṣvāku lineage,” the poem has established Rāma’s transcendence (*paratva*) through his possession of the totality of auspicious qualities. By the account beginning “King Daśaratha wished to invest him,” and then narrating the initiation and cancellation of the consecration, it has shown his accessibility (*saulabhya*). Now, in harmony with both transcendence and accessibility, the text describes taking refuge in him. Alternatively, it teaches that those established in the already accomplished means—the Lord himself as the saving means—should, like Lakṣmaṇa, devote themselves wholly to service (*kainkarya*). The verse-and-a-half forms one syntactic sentence.
+
+“Beloved” (*priya*) is explained as “one who loves”: Lakṣmaṇa possessed love for Rāma. This expresses devotion (*bhakti*) as the reason for following him. “Brother” means one who is, as the saying has it, “one’s own embodied form, one’s very self made visible.” He was “endowed with *vinaya*,” the humility that enables service. Here *vinaya* may mean knowledge of one’s dependent status (*śeṣatva-jñāna*), or conduct consisting in service to Rāma; the Vaijayantī lists among the meanings of *vinaya* religious discipline, education, training, proper conduct, and tranquillity.
+
+He “increased Sumitrā’s joy” because Sumitrā herself had told him, “You were created for residence in the forest,” and: “Know Rāma to be Daśaratha, know the daughter of Janaka to be me, and know the forest to be Ayodhyā; go, my son, in happiness.” Thus his following Rāma was precisely what delighted his mother.
+
+He was “dear” (*dayita*), the most beloved of Rāma. In the manner of the Upaniṣadic statement “He is attained by the one whom he himself chooses,” Lakṣmaṇa is one worthy of being chosen because he is supremely dear. Vasiṣṭha, knowing that he would become endowed with the wealth (*lakṣmī*) of service, gave him the name Lakṣmaṇa. Elsewhere he is called “the splendid foremost serpent” and “the splendid one moving through the sky,” and the poem will explicitly say, “Lakṣmaṇa, endowed with lakṣmī.” The commentary also notes the grammatical derivation of *Lakṣmaṇa* through the affix expressing possession and cites the lexical series “possessed of lakṣmī, Lakṣmaṇa, Śrīmān.”
+
+*Saubhrātra* is the state of being an excellent brother. For Lakṣmaṇa it means being unable to live even for a moment without Rāma. He will say: “Neither Sītā deprived of you nor I, O Rāghava, can live even for a moment, like fish taken out of water.” For Rāma too excellent brotherhood means inability to bear separation from Lakṣmaṇa; it will be said: “The Supreme Person cannot obtain sleep without him, nor does he eat even delicious food brought before him without him.” Thus Lakṣmaṇa “displayed” such brotherly love. Or the expression contains an implied poetic fancy: he seemed to be showing how excellent brothers ought to conduct themselves.
+
+The “brother who was going” is Rāma, setting out into solitude so that the service Lakṣmaṇa desired in every form and circumstance might become the principal activity. “Brother” is also representative of every relationship, in accord with the saying: “Mother, father, brother, dwelling, refuge, friend, and goal—Nārāyaṇa is all of these.” Lakṣmaṇa himself will later say: “I do not recognize fatherhood in the great king; Rāghava is my brother, master, kinsman, and father.”
+
+He followed from affection alone—from the devotion to Rāma described by the statement, “From childhood Lakṣmaṇa was deeply attached to him and increased his prosperity.” The particle *ha* marks the sage’s wonder at this extraordinary mode of existence, like the maxim: “Wherever the sustainer goes, there he goes with him.” Thus the qualified aspirant is indicated here: one who, because the Lord has shown even the slightest favor toward him, follows that Lord—who then loves him still more—to some solitary place in order to obtain every form of intimate, specifically desired service.
+
+---
+
+**1.1.25**
+
+**Sanskrit**
+
+रामस्य दयिता भार्या नित्यं प्राणसमा हिता ।  
+जनकस्य कुले जाता देवमायेव निर्मिता ॥ 1.1.25 ॥
+
+**IAST**
+
+*rāmasya dayitā bhāryā nityaṃ prāṇasamā hitā |*  
+*janakasya kule jātā devamāyeva nirmitā || 1.1.25 ||*
+
+**Translation**
+
+Rāma’s beloved wife, ever as dear as life itself and intent upon what is beneficial, was born in the house of Janaka and fashioned like the divine Māyā itself.
+
+**Govindarāja’s Commentary — Translation**
+
+The next two verses show Sītā’s inseparable and perpetual union with Rāma, because in the stage of adopting the means she is connected with him as the mediatrix (*puruṣakāra*), while in the stage of the attained fruit she is herself part of what is to be attained.
+
+She was beloved even to Rāma, who is himself the source of delight; she too was supremely delightful. She is eternally the “wife”—that is, one who is continually to be borne in the heart. The commentary derives *bhāryā* from the root “to bear/support.” “Equal to his very life” gives the reason for both her belovedness and her constant presence.
+
+She was “beneficent” (*hitā*), intent upon the good of conscious beings. The poem will later show her intervening for others, as when she seeks to make an appropriate friend or ally; alternatively, she is intent upon Rāma’s own good, as in her statement, “I remind you; I do not instruct you.”
+
+“Born in Janaka’s lineage” signifies that right conduct was foremost in her upbringing. “Fashioned like divine Māyā” may mean that she stood like the form assumed by Viṣṇu’s Māyā after the churning of the nectar in order to bewilder the Asuras: “Having deluded them through Māyā, Viṣṇu assumed a woman’s form.” Or “fashioned” means perfectly embodied, while “divine Māyā” is Viṣṇu’s wondrous power; the comparison therefore declares the unsurpassable summit of her beauty. Or again “fashioned” means “manifested in an incarnation,” and *deva-māyā* means Lakṣmī, the Goddess of Lord Viṣṇu. The Uttarakāṇḍa will speak of “that wide-eyed Māyā whom you had previously taken as your consort.” The word “like” may serve merely as a figure of speech or may have the force of “indeed.”
+
+---
+
+**1.1.26**
+
+**Sanskrit**
+
+सर्वलक्षणसम्पन्ना नारीणामुत्तमा वधूः ।  
+सीताप्यनुगता रामं शशिनं रोहिणी यथा ॥ 1.1.26 ॥
+
+**IAST**
+
+*sarvalakṣaṇasampannā nārīṇām uttamā vadhūḥ |*  
+*sītāpy anugatā rāmaṃ śaśinaṃ rohiṇī yathā || 1.1.26 ||*
+
+**Translation**
+
+Sītā, endowed with every auspicious mark, the foremost of women and the young bride, also followed Rāma, as Rohiṇī follows the moon.
+
+**Govindarāja’s Commentary — Translation**
+
+“Endowed with every mark” means endowed with all the excellent bodily signs of a woman described in physiognomic science. “Foremost of women” means superior to all women in every respect already stated—the supreme woman fitting for Rāma, the Supreme Man. *Vadhū* may mean Daśaratha’s daughter-in-law or a recently married bride; the Vaijayantī defines a newly married woman as *vadhū*.
+
+The name Sītā literally denotes a furrow made by a plough, and she is called by that name because she arose from such a furrow. By recalling her non-uterine birth, the text indicates that her beauty was in no way diminished from the beauty she possessed while dwelling in the divine realm.
+
+The word “also” adds her following to Lakṣmaṇa’s. She followed Rāma because her heart was drawn by his boundless beauty—“as Rohiṇī follows the moon.” *Yathā* here has the force of “like.” Rohiṇī is the moon’s uniquely beloved wife; it is said: “Foremost of all women is this goddess in heaven; Rohiṇī is never seen apart from the moon even for a moment.” Yet Sītā did not follow merely because she was attracted by Rāma’s beauty. Just as Rohiṇī remains with even the moon who bears a blemish, Sītā went because fidelity to her husband constituted her very nature. This will become explicit in her conversation with Anasūyā.
+
+---
+
+**1.1.27**
+
+**Sanskrit**
+
+पौरैरनुगतो दूरं पित्रा दशरथेन च ।  
+शृङ्गिबेरपुरे सूतं गङ्गाकूले व्यसर्जयत् ॥  
+गुहमासाद्य धर्मात्मा निषादाधिपतिं प्रियम् ॥ 1.1.27 ॥
+
+**IAST**
+
+*paurair anugato dūraṃ pitrā daśarathena ca |*  
+*śṛṅgiberapure sūtaṃ gaṅgākūle vyasarjayat ||*  
+*guham āsādya dharmātmā niṣādādhipatiṃ priyam || 1.1.27 ||*
+
+**Translation**
+
+Followed far by the citizens and also by his father Daśaratha, the righteous-souled Rāma reached his beloved Guha, lord of the Niṣādas, at Śṛṅgiberapura on the bank of the Gaṅgā, and dismissed his charioteer there.
+
+**Govindarāja’s Commentary — Translation**
+
+Because devotion to Rāma was not confined to Lakṣmaṇa and Sītā, the poet now shows the citizens following him as well. *Paurāḥ* are inhabitants of the city; the term embraces women, children, and the aged without distinction. “Followed far” expresses their inability to endure separation, and therefore their supreme devotion, for it is said, “Fear of being separated again is called supreme devotion.” By calling them citizens, the verse also suggests that simply dwelling in Rāma’s city became the cause of love for him.
+
+“And by his father Daśaratha”: the particle “and” introduces a secondary accompaniment; Daśaratha followed only a short distance, as far as the gateway. “By his father” conveys the paternal affection that caused him to follow.
+
+Having shown transcendence and accessibility, the poem now displays Rāma’s *vātsalya* and *sauśīlya*. He is *dharmātmā* because the dharmas of affection toward dependents and intimate condescension constitute his very nature. At Śṛṅgiberapura, on the bank of the Gaṅgā adjoining the town, he approached Guha. The commentary gives a fanciful derivation of the place-name: *śṛṅgin* are horned animals such as blackbuck and *bera* are artificial likenesses or decoys used for catching animals of the same kind. The point of naming the Gaṅgā-bank is not that the river-bank alone was Rāma’s destination; rather, it was sacred to him because a devotee dwelt there. The commentary recalls a learned saying to the effect that a place is holy not merely by its name but by the presence of the devoted.
+
+The Niṣādas are described in traditional social classification as a mixed caste; a lexicon even defines a Niṣāda as a hunter. Calling Guha their “lord” therefore emphasizes his socially low station. Yet *priya* means one who loves Rāma—one affectionately disposed toward him. The name Guha is also playfully derived from “to conceal” or “to hide another’s property.” Thus, although he could be regarded as inferior in birth, occupation, qualities, and lineage, Rāma treated him as worthy of honor solely because he was favorable toward him.
+
+The phrase “approaching the lord of the Niṣādas” therefore exhibits Rāma’s *sauśīlya*, the intimate mingling of one who is great with those considered low, without any gap between them. The word *dharmātmā* establishes Rāma’s greatness, while the prefix in “approached” suggests complete closeness. Likewise, meeting Guha in Śṛṅgiberapura reveals *vātsalya*, the quality by which even what is ordinarily regarded as a defect becomes lovable in one’s dependent.
+
+The charioteer was Sumantra. Though he had long served the royal family in hereditary succession, Rāma dismissed him. The act shows an extraordinary tenderness like that of a cow who, out of overpowering affection for her newly born calf, must nevertheless leave an earlier calf behind.
+
+---
+
+**1.1.28**
+
+**Sanskrit**
+
+गुहेन सहितो रामो लक्ष्मणेन च सीतया ॥ 1.1.28 ॥
+
+**IAST**
+
+*guhena sahito rāmo lakṣmaṇena ca sītayā || 1.1.28 ||*
+
+**Translation**
+
+Rāma remained together with Guha, and with Lakṣmaṇa and Sītā.
+
+**Govindarāja’s Commentary — Translation**
+
+The verse shows the extraordinary love for Guha generated by even the slightest sign of hope or favorable disposition toward Rāma. Rāma was “together with Guha,” and at the same time together with Lakṣmaṇa and Sītā. By placing Guha’s association first, the poet speaks as though only after union with Guha did Rāma possess association with Lakṣmaṇa and Sītā, who are in fact eternally inseparable from him; what existed before seemed almost not to count. Alternatively, the association with Lakṣmaṇa and Sītā is mentioned as the standard of comparison: Rāma’s friendship with Guha was of that very kind.
+
+The commentary notes a grammatical derivation of *sahita* and also records another interpretation: “that Rāma, together with Lakṣmaṇa and Sītā, was assisted or sent onward by Guha”—namely, Guha caused them to cross the Gaṅgā.
+
+---
+
+**1.1.29**
+
+**Sanskrit**
+
+ते वनेन वनं गत्वा नदीस्तीर्त्वा बहूदकाः ।  
+चित्रकूटमनुप्राप्य भरद्वाजस्य शासनात् ॥ 1.1.29 ॥
+
+**IAST**
+
+*te vanena vanaṃ gatvā nadīs tīrtvā bahūdakāḥ |*  
+*citrakūṭam anuprāpya bharadvājasya śāsanāt || 1.1.29 ||*
+
+**Translation**
+
+Those three went from forest to forest, crossed rivers rich in water, and, following Bharadvāja’s direction, reached Citrakūṭa.
+
+**Govindarāja’s Commentary — Translation**
+
+This and the next verse form one construction. “They” means the three—Rāma, Sītā, and Lakṣmaṇa—thereby indicating that Guha had returned. “Going by forest to forest” may simply mean going from one forest into another, with the instrumental used in the sense of the ablative, or as an instrumental of cause. It suggests both their curiosity to behold ever-new forests and the fact that entering cities was inconsistent with their present obligation.
+
+The phrase also admits several deliberately ingenious analyses. It may be read as “going to the forest by protection (*avanena*),” meaning that they traveled while mutually protecting one another. Rāma will say: “Go in front, Saumitri; let Sītā follow you. I shall go behind, protecting you and Sītā. Here we must protect one another, O bull among men.” Or *avana* may be preservation of the father’s word, so that they went to the forest for the sake of maintaining Daśaratha’s command; or it may be preservation of the world, since their forest-exile had as its deeper purpose the destruction of Rāvaṇa and other wicked beings.
+
+Another derivation takes a root meaning play, giving “they went to the forest playfully and effortlessly,” perhaps while enjoying hunting. From the same derivational possibility the expression can denote going on foot: after dismissing the charioteer, they descended from the chariot and proceeded through the forest by foot. Yet another reading takes the phrase as “through open land and forest,” passing alternately over clear ground and woodland. Or *vana* can mean water in a lexical sense, so it may describe a forest provided with water rather than an arid wilderness.
+
+“Rivers rich in water” means rivers with abundant or deep water, requiring boats for the crossing. “The rivers” may principally mean the Gaṅgā because she is foremost among rivers; the plural can be justified as a generic plural, an honorific plural, or by attention to her many constituent streams. The natural order of events is “having crossed the river, they went through the forest,” just as in Vedic ritual statements the semantic order can differ from the verbal order. The commentary discusses the grammatical possibility of the absolutive even where strict chronological priority is not expressed. Alternatively, since the crossing of Gaṅgā was already implied in the previous verse through Guha’s assistance, “river” here may designate the Yamunā, or the plural may embrace Gaṅgā, Yamunā, and Mandākinī, the latter flowing in the region of Citrakūṭa. The several rivers are stated together for ease of narration.
+
+They reached Citrakūṭa “at Bharadvāja’s direction”—his instruction that they should dwell there and that a particular route was the way to reach it. The commentary gives traditional etymologies of Bharadvāja: one who sustains (*bharati*) the creatures called *vāja*, citing an Āraṇyaka; or *vāja* may mean generative seed, yielding an explanation connected with his perpetual celibacy. Scripture indeed says that Bharadvāja practiced brahmacarya through three lifetimes.
+
+The prefix *anu* can express conformity: Citrakūṭa was a place suitable to them as royal princes, just as the later text will praise it: “That charming Citrakūṭa is a mountain like the king of mountains; there Kakutstha dwells like Kubera in Nandana.” The name may also mean the mountain whose rear region has wondrous (*citra*) peaks (*kūṭa*). Thus “having reached” means simply “having arrived there.”
+
+---
+
+**1.1.30**
+
+**Sanskrit**
+
+रम्यमावसथं कृत्वा रममाणा वने त्रयः ।  
+देवगन्धर्वसङ्काशास्तत्र ते न्यवसन् सुखम् ॥ 1.1.30 ॥
+
+**IAST**
+
+*ramyam āvasathaṃ kṛtvā ramamāṇā vane trayaḥ |*  
+*devagandharvasaṅkāśās tatra te nyavasan sukham || 1.1.30 ||*
+
+**Translation**
+
+Having made a delightful dwelling, the three took their pleasure in the forest. Resembling gods and Gandharvas, they lived there happily.
+
+**Govindarāja’s Commentary — Translation**
+
+They made a charming *āvasatha*, a dwelling in the form of a leaf-hut, situated amid the beauties of water and land. Lexicons list *dhisṇya, okaḥ, nivasana, sthāna, āvasatha,* and *vāstu* as words for a residence. Lakṣmaṇa was the direct agent who constructed the hut; Rāma and Sītā were causative agents insofar as they indicated the proper place and directed the work. The commentary notes that the absolutive *kṛtvā* can naturally accompany several agents when plurality is not intended as a decisive distinction, citing grammatical discussion.
+
+They “delighted in the forest,” namely in the woodland near Citrakūṭa, continually experiencing the savor of playful enjoyment. For Sītā and Rāma this included gathering flowers, playing in the water, and similar forms of delight. Later Sītā will be reminded: “O Vaidehī, surely on Citrakūṭa with me you delighted in seeing many scenes with mind, speech, and body.” Lakṣmaṇa’s joy, by contrast, arose from gaining service to the distinguished divine couple. He will say: “You shall delight with Vaidehī on the mountain slopes; I shall do everything for you, waking and sleeping.”
+
+Calling all “three” delighting together does not erase the different causes of their bliss; it indicates equality in the element of bliss itself, much as scripture says that the liberated soul “attains supreme equality,” and the Vedānta-sūtra speaks of equality “only in enjoyment.” The present participle “delighting” signifies continuity even though it qualifies the past-tense “they lived”; grammatical teaching allows tense-reference to be governed by the relation between verbal actions.
+
+Thus they were “resembling gods and Gandharvas,” indeed enjoying a happiness greater than that of ordinary divine and human Gandharvas. Another theological interpretation takes “the two gods” as Lakṣmī and Nārāyaṇa and the “Gandharva” as a liberated soul devoted perpetually to Sāman-song; the three thus resemble Lakṣmī, Nārāyaṇa, and the liberated servant. The commentary explains the compound and notes that comparison-words such as *nibha, saṅkāśa, nīkāśa, pratīkāśa,* and *upama* characteristically occur as final members of compounds.
+
+“They, being those very persons,” lived happily: although formerly inhabitants of Sāketa, they were so fully at ease that they seemed native to the forest. The poem will say: “Reaching lovely Citrakūṭa and the excellent ford of the river Mālyavatī, Rāma rejoiced amid deer and birds and cast off the sorrow of exile from the city.” Their faces and demeanor bore not even a trace by which anyone could detect that they were strangers to the forest. “Happily” means without even a particle of suffering.
+
+Some construe an understood verb—“they crossed and went”—with the earlier pronoun. Others explain the repeated pronoun by the difference of verbal actions. Finally, Govindarāja sees a theological suggestion (*dhvani*) in the simile “like gods and Gandharvas.” One who, through knowledge of his essential nature, becomes lovingly attached to the Lord is met by the Lord together with the Goddess; he is placed upon a divine vehicle, honored by the *ātivāhika* guides, crosses the Virajā, passes beyond the material wilderness, is admitted by the superhuman guide into the divine world and great jeweled pavilion, and beholds the Lord seated with Śrī upon the divine throne. The Lord then accepts from him every kind of service appropriate to every place, time, and state, grants him bliss equal in kind to his own, and abides with him forever. The forest scene therefore hints at the liberated soul’s final service in the supreme abode.
+
+---
+
+**1.1.31**
+
+**Sanskrit**
+
+चित्रकूटं गते रामे पुत्रशोकातुरस्तथा ।  
+राजा दशरथः स्वर्गं जगाम विलपन् सुतम् ॥ 1.1.31 ॥
+
+**IAST**
+
+*citrakūṭaṃ gate rāme putraśokāturas tathā |*  
+*rājā daśarathaḥ svargaṃ jagāma vilapan sutam || 1.1.31 ||*
+
+**Translation**
+
+When Rāma had thus gone to Citrakūṭa, King Daśaratha, afflicted by grief for his son and lamenting him, went to heaven.
+
+**Govindarāja’s Commentary — Translation**
+
+Having described Lakṣmaṇa’s mode of existence as the Lord’s dependent servant (*bhagavat-śeṣatva*), the synopsis next prepares to display Bharata’s mode of complete dependence (*pāratantrya*). This verse serves as the introduction to that section.
+
+When Rāma had gone to Citrakūṭa “in that manner”—the manner just described—King Daśaratha, tormented by sorrow born from not seeing his son, lamented “Alas, my son!” and similar cries, and went to heaven.
+
+---
+
+**1.1.32**
+
+**Sanskrit**
+
+मृते तु तस्मिन् भरतो वसिष्ठप्रमुखैर्द्विजैः ।  
+नियुज्यमानो राज्याय नैच्छद् राज्यं महाबलः ॥ 1.1.32 ॥
+
+**IAST**
+
+*mṛte tu tasmin bharato vasiṣṭhapramukhair dvijaiḥ |*  
+*niyujyamāno rājyāya naicchad rājyaṃ mahābalaḥ || 1.1.32 ||*
+
+**Translation**
+
+When he had died, Bharata, though urged by the twice-born led by Vasiṣṭha to assume the kingship, did not desire the kingdom, mighty as he was.
+
+**Govindarāja’s Commentary — Translation**
+
+“When that Daśaratha had died”: even attainment of heaven is impermanent and therefore not ultimately worthy of pursuit; hence the blunt word “died” is used. Bharata was *mahābala*, strong enough to bear the burden of kingship. Indeed, the knower of meanings, Vasiṣṭha, had named him Bharata in accordance with the idea that “Bharata” is one who bears (*bharati*) the kingdom.
+
+The twice-born headed by Vasiṣṭha—Vasiṣṭha and the other Brāhmaṇas—urged him “for kingship,” that is, to perform the function of ruling. The commentary notes the dative construction prescribed when an object stands with an infinitive-like purpose. *Rājya* here means the state of being king, and a grammatical rule prevents an expected phonetic modification.
+
+He did not desire it. The epithet “mighty” makes the point that he refused not from incapacity but because accepting the kingdom would contradict his true nature as Rāma’s dependent. The poem will therefore have him declare: “The kingdom and I belong to Rāma; you should teach me that dharma,” and lament in the assembly, even reproaching the priest: “How could one born from Daśaratha become a thief of the kingdom?”
+
+---
+
+**1.1.33**
+
+**Sanskrit**
+
+स जगाम वनं वीरो रामपादप्रसादकः ॥ 1.1.33 ॥
+
+**IAST**
+
+*sa jagāma vanaṃ vīro rāmapādaprasādakaḥ || 1.1.33 ||*
+
+**Translation**
+
+That hero went to the forest in order to win the gracious consent of Rāma’s revered feet.
+
+**Govindarāja’s Commentary — Translation**
+
+This half-verse forms a sentence by itself. Bharata is a “hero” because his strength here consists in conquering the enemies called attachment and the other passions: his mind was not dragged away by sense-objects. Or the word may allude to his going with the entire fourfold army, in keeping with his later supplication: “Together with these ministers I have begged you with my head bowed. Show grace to me, who am your brother’s disciple and servant.”
+
+He went as one intending to propitiate “Rāma’s feet.” *Pāda* can denote a venerable person, and *prasādaka* is derived with an affix denoting purpose: he went to make the venerable Rāma gracious. Or he literally sought the favor of Rāma’s two feet. Even though Rāma himself is the person to be propitiated, servants characteristically refer to the master through his feet: instead of saying, “I am going to see the king,” a servant says, “I am going to see the king’s feet.”
+
+He reached the forest in order to remove the idea that, although Rāma himself bore Bharata no anger, the kingdom had somehow genuinely been bestowed upon Bharata. Bharata will later say: “My mother, honored by the king, obtained this kingdom for me; I give it back to you, just as you had given it to me.”
+
+---
+
+**1.1.34**
+
+**Sanskrit**
+
+गत्वा तु सुमहात्मानं रामं सत्यपराक्रमम् ।  
+अयाचद् भ्रातरं राममार्यभावपुरस्कृतः ॥ 1.1.34 ॥
+
+**IAST**
+
+*gatvā tu sumahātmānaṃ rāmaṃ satyaparākramam |*  
+*ayācad bhrātaraṃ rāmam āryabhāvapuraskṛtaḥ || 1.1.34 ||*
+
+**Translation**
+
+Having reached Rāma, whose heart was exceedingly noble and whose valor was unfailing, Bharata—guided and honored by noble-mindedness—entreated his brother Rāma.
+
+**Govindarāja’s Commentary — Translation**
+
+The subject “he,” Bharata, is understood. He was *āryabhāva-puraskṛta*: noble disposition stood foremost in him. Because this is a recognized type of compound, the element that might otherwise come first is placed later. Or it means that Bharata was honored by his own noble conduct—praised because what he did was fitting; a lexicon gives “honored” as a meaning of *puraskṛta*.
+
+He reached Rāma, *sumahātmā*, “one whose inner self is exceedingly great,” meaning one whose heart is naturally gracious; and *satyaparākrama*, one whose heroic firmness does not deviate from truth. The particle “but” marks something special: merely standing before such a Rāma should have been enough; actually having to make a request was more than should have been necessary.
+
+He entreated “his brother Rāma,” asking for the object he desired. The verb “to ask” can take two objects and belongs to both verbal voices by its grammatical accentual classification. Repeating the word Rāma is not a fault because it participates in different verbal relations.
+
+---
+
+**1.1.35**
+
+**Sanskrit**
+
+त्वमेव राजा धर्मज्ञ इति रामं वचोऽब्रवीत् ।  
+रामोऽपि परमोदारः सुमुखः सुमहायशाः ।  
+न चैच्छत् पितुरादेशाद् राज्यं रामो महाबलः ॥ 1.1.35 ॥
+
+**IAST**
+
+*tvam eva rājā dharmajña iti rāmaṃ vaco 'bravīt |*  
+*rāmo 'pi paramodāraḥ sumukhaḥ sumahāyaśāḥ |*  
+*na caicchat pitur ādeśād rājyaṃ rāmo mahābalaḥ || 1.1.35 ||*
+
+**Translation**
+
+Knowing dharma, Bharata said to Rāma, “You alone are king.” Yet Rāma—supremely generous, gracious-faced, greatly renowned, and immensely strong—would not accept the kingdom because of his father’s command.
+
+**Govindarāja’s Commentary — Translation**
+
+Bharata states the desire implied in the preceding verse: “You alone are king, no one else.” He is called *dharmajña* because he knows the principle that, when the elder son exists, the younger is not entitled to the kingship. The construction “he spoke this word to Rāma” is permitted by the grammatical rule governing certain verbs with two objects.
+
+A question arises: why did Bharata’s act of surrender (*prapatti*) not immediately bear fruit? Was there some defect in the one seeking refuge, or in the protector sought? Not the former, because nothing beyond the required longing was lacking in Bharata. Not the latter, because Rāma possesses every auspicious quality in fullness. The answer is that a powerful obstruction still remained—the previously commenced karmic circumstance embodied in Daśaratha’s command. Therefore the surrender did not yet obtain its visible fruit.
+
+This is why the verse piles qualification upon qualification around “Rāma too.” Although Rāma, by the very derivation of his name, naturally delights the hearts of those who take refuge in him through his essential nature, form, and qualities; although he is *paramodāra*, supremely generous, giving even himself when that is what the dependent needs—compare the śruti, “He is the giver of the self and the giver of strength”; although he is *sumukha*, his face brightening when a petitioner comes; although he is *sumahāyaśas*, possessed of the great fame described in the Viṣṇu Purāṇa—“Those who approach the Kakutstha lineage because of some need do not depart disappointed”; and although he is *mahābala*, supremely capable of fulfilling the desire of one who has sought him—still, because of his father’s command, a stronger temporary obstacle, he did not accept the kingdom.
+
+The particle “and,” according to the commentator, can also imply that when that command had reached its end, Rāma did accept. *Ādeśa* means injunction or command.
+
+---
+
+**1.1.36**
+
+**Sanskrit**
+
+पादुके चास्य राज्याय न्यासं दत्त्वा पुनः पुनः ।  
+निवर्तयामास ततो भरतं भरताग्रजः ॥ 1.1.36 ॥
+
+**IAST**
+
+*pāduke cāsya rājyāya nyāsaṃ dattvā punaḥ punaḥ |*  
+*nivartayām āsa tato bharataṃ bharatāgrajaḥ || 1.1.36 ||*
+
+**Translation**
+
+Bharata’s elder brother gave him his two sandals as a deposited trust for governing the kingdom and, again and again, turned Bharata back from that place.
+
+**Govindarāja’s Commentary — Translation**
+
+Since it would be improper for surrender to be wholly fruitless, Rāma provided a representative form of the fruit that would last until the obstruction ended. Hence the sandals. The particle “and” has an adversative sense: although the full desired result could not yet be given, Bharata’s elder brother—one whose relationship to Bharata made him fit to bestow the fruit—gave his sandals “for the kingdom,” that is, for carrying out kingship.
+
+He gave them as a *nyāsa*, a deposit or entrusted representative of himself: Bharata was to think, “Rāma’s sandals rule the kingdom; I am merely their attendant.” Then Rāma repeatedly caused Bharata to turn back from that region. “Again and again” reveals Bharata’s inability to endure separation from Rāma.
+
+The commentary adds a grammatical point: because this giving does not consist of first terminating the object’s ownership in oneself and then establishing it as another’s independent possession, the expected dative marking of the recipient is not employed; a general genitive relation is used instead.
+
+---
+
+**1.1.37**
+
+**Sanskrit**
+
+स काममनवाप्यैव रामपादावुपस्पृशन् ।  
+नन्दिग्रामेऽकरोद् राज्यं रामागमनकाङ्क्षया ॥ 1.1.37 ॥
+
+**IAST**
+
+*sa kāmam anavāpyaiva rāmapādāv upaspṛśan |*  
+*nandigrāme 'karod rājyaṃ rāmāgamanakāṅkṣayā || 1.1.37 ||*
+
+**Translation**
+
+Without yet obtaining his desire, Bharata continually served Rāma’s feet and governed at Nandigrāma, longing for Rāma’s return.
+
+**Govindarāja’s Commentary — Translation**
+
+The verse now illustrates the conduct of one who has surrendered while the remainder of previously begun karma has not yet been exhausted. Bharata had not obtained his *kāma*, his heart’s desire for direct service to Rāma. “Rāma’s feet” here denotes Rāma’s sandals; *pāda* is used by implication for the *pādukā*. He continually “touched” them in the sense of serving them every day.
+
+He did so with longing for Rāma’s arrival: “When will Rāma return?” Thus he nourished the further longing, “When, after crossing the obstacle consisting of these fourteen years, shall I gain service to Rāma?” Because residence in Ayodhyā without Rāma was unbearably painful, he abandoned the city and ruled from Nandigrāma, a village near Ayodhyā.
+
+Even “he governed” means that he performed service in accordance with Rāma’s command. Govindarāja sees significance in the verbal voice: it removes the idea that kingship was a fruit existing for Bharata’s own sake. His rule existed for another—for Rāma.
+
+---
+
+**1.1.38–39**
+
+**Sanskrit**
+
+गते तु भरते श्रीमान् सत्यसन्धो जितेन्द्रियः ।  
+रामस्तु पुनरालक्ष्य नागरस्य जनस्य च ॥ 1.1.38 ॥  
+तत्रागमनमेकाग्रो दण्डकान् प्रविवेश ह ॥ 1.1.39 ॥
+
+**IAST**
+
+*gate tu bharate śrīmān satyasandho jitendriyaḥ |*  
+*rāmas tu punar ālakṣya nāgarasya janasya ca || 1.1.38 ||*  
+*tatrāgamanam ekāgro daṇḍakān praviveśa ha || 1.1.39 ||*
+
+**Translation**
+
+When Bharata had departed, glorious Rāma—true to his pledge and master of his senses—considered the possibility that the city people might come there again. With his mind fixed upon his vow, he therefore entered the Daṇḍaka forests.
+
+**Govindarāja’s Commentary — Translation**
+
+Concluding the Ayodhyākāṇḍa theme—the successful fulfillment of the father’s word—the synopsis now introduces the subject matter that follows. The three half-verses are one sentence.
+
+“After Bharata had gone” has a special significance. Rāma was *śrīmān*: the anxiety produced by the possibility of breaking his pledge had disappeared, and a fresh radiance had arisen. He was *satyasandha*, one whose promise could not be shaken even by Bharata’s insistence. He was *jitendriya*, master of the senses: even when his mother, Bharata, and others supplied every pretext for returning, he had no craving for the enjoyment of kingship.
+
+A person belonging to the city is *nāgara*. Rāma reflected upon the possibility that these citizens might come again to Citrakūṭa; “and” also includes the distress caused to the sages by the crowds. He therefore left that region and entered the Daṇḍaka forests. He was *ekāgra*, his attention placed solely upon preserving his father’s command; alternatively, he was concentrated and vigilant because the region he was entering abounded in hostile beings. The particle *ha* expresses sorrow. Entry by Sītā and Lakṣmaṇa is understood.
+
+The region is called Daṇḍaka because it had been the territory of King Daṇḍaka. A patronymic/territorial suffix is grammatically supplied and then elided in the name of a country. Through Śukra’s curse the region became forest; the suffix may also carry a disparaging shade. The plural “Daṇḍakas” is used because it contained many subsidiary forests. The Uttarakāṇḍa will explain: “Cursed by that Brahmarṣi, King Daṇḍaka was destroyed in ancient times. From then on, O Kakutstha, it came to be called Daṇḍakāraṇya; where ascetics dwelt there arose the place called Janasthāna.” If the feminine reading *Daṇḍakām* is adopted, it may mean “the forest in which a king named Daṇḍaka had lived,” with the prescribed derivative and feminine affix.
+
+Thus, by summarizing the Ayodhyākāṇḍa events, the poem has demonstrated: ordinary dharma in the form of obeying a father’s word; the conduct of the dependent soul toward its Lord in Lakṣmaṇa’s service; and the surrendered soul’s complete dependence upon Bhagavān in Bharata. By alluding to Śatrughna’s conduct, it also indicates dependence upon the Lord’s devotees (*bhāgavata-pāratantrya*).
+
+---
+**1.1.40**
+
+**Sanskrit**
+
+प्रविश्य तु महारण्यम् रामो राजीवलोचनः ।  
+विराधं राक्षसं हत्वा शरभङ्गं ददर्श ह ।  
+सुतीक्ष्णं चाप्यगस्त्यं च अगस्त्यभ्रातरं तथा ॥ 1.1.40 ॥
+
+**IAST**
+
+*praviśya tu mahāraṇyaṃ rāmo rājīvalocanaḥ |*  
+*virādhaṃ rākṣasaṃ hatvā śarabhaṅgaṃ dadarśa ha |*  
+*sutīkṣṇaṃ cāpy agastyaṃ ca agastyabhrātaraṃ tathā || 1.1.40 ||*
+
+**Translation**
+
+Entering the great forest, lotus-eyed Rāma slew the Rākṣasa Virādha and saw Śarabhaṅga; he also visited Sutīkṣṇa, Agastya, and Agastya’s brother.
+
+**Govindarāja’s Commentary — Translation**
+
+The synopsis now gathers the events of the Araṇyakāṇḍa, whose chief purpose is to establish Rāma’s unfailing truthfulness toward Brāhmaṇas. Rāma entered the great forest, the Daṇḍaka forest. The particle “but” introduces what is distinctive about the new phase.
+
+He is “lotus-eyed”: the sight of a strange and unprecedented forest made the lotus of his eyes blossom with curiosity. With that very enthusiasm he slew the Rākṣasa Virādha, as though offering the deed of killing him as a gift to the sages, and then saw Śarabhaṅga. The particle *ha* can mark traditional report.
+
+With Śarabhaṅga’s permission he then saw Sutīkṣṇa, Agastya, and Agastya’s brother. The combined particle *cāpi* expresses addition. Agastya’s brother is named Sudarśana; the Sanatkumāra-saṃhitā is cited as having Agastya say, “This younger brother of mine is remembered as Sudarśana.” He is called the brother of pot-born Agastya because the two were raised together. The absence of sandhi between “Agastya” and “Agastya’s brother” is acceptable because phonetic combination within a sentence is optional: “In individual words conjunction is fixed, between root and prefix it is variable, in compounds it is fixed, but in a sentence it depends upon intention.”
+
+---
+
+**1.1.41**
+
+**Sanskrit**
+
+अगस्त्यवचनाच्चैव जग्राहैन्द्रं शरासनम् ।  
+खड्गं च परमप्रीतस्तूणी चाक्षयसायकौ ॥ 1.1.41 ॥
+
+**IAST**
+
+*agastyavacanāc caiva jagrāhaindraṃ śarāsanam |*  
+*khaḍgaṃ ca paramaprītas tūṇī cākṣayasāyakau || 1.1.41 ||*
+
+**Translation**
+
+At Agastya’s word, and greatly delighted, Rāma accepted the bow of Indra, a sword, and two quivers whose arrows were inexhaustible.
+
+**Govindarāja’s Commentary — Translation**
+
+The subject Rāma is understood. He was exceedingly pleased because, though himself the unique hero of the universe, he had obtained a collection of weapons suited to him. He accepted them at Agastya’s word alone, not because he himself had requested them.
+
+“Aindram,” belonging to Indra, means “given by Indra,” as will later be said: “This was given to me by Mahendra.” Govindarāja treats the adjective as common to the bow, sword, and quivers. *Śarāsana* literally means that by which arrows (*śara*) are hurled—thus a bow. The two quivers contained inexhaustible arrows: even when thousands were used on the battlefield, their supply did not diminish.
+
+The construction “he accepted them at Agastya’s word” also indicates that Agastya did not physically take up and hand over the sword and other weapons; he pointed them out and authorized Rāma to receive them.
+
+---
+
+**1.1.42**
+
+**Sanskrit**
+
+वसतस्तस्य रामस्य वने वनचरैः सह ।  
+ऋषयोऽभ्यागमन् सर्वे वधायासुररक्षसाम् ॥ 1.1.42 ॥
+
+**IAST**
+
+*vasatas tasya rāmasya vane vanacaraiḥ saha |*  
+*ṛṣayo 'bhyāgaman sarve vadhāyāsurarākṣasām || 1.1.42 ||*
+
+**Translation**
+
+While Rāma was dwelling in the forest, all the sages came to him together with other forest-dwellers, seeking the destruction of the demonic Rākṣasas.
+
+**Govindarāja’s Commentary — Translation**
+
+Having perceived Rāma’s readiness to remove the enemies of his dependents, the sages seized the opportunity to petition him. “While that Rāma was dwelling in the forest” may specifically mean Śarabhaṅga’s forest, for the later narrative says, “The ascetics approached Rāma in Śarabhaṅga’s hermitage.” The genitive is explained by a grammatical rule permitting it in a circumstance related to another action, or simply as a general relation whose intended value is fixed by context.
+
+“All the sages” include the Vaikhānasas, Vālakhilyas, and the other ascetics of Śarabhaṅga’s hermitage, together with forest-dwellers from Citrakūṭa, Pampā, and other woodland regions. The later text says that great slaughter was being committed among those dwelling in Pampā’s forest, along the Mandākinī, and at Citrakūṭa.
+
+Another construction is possible: they came to Rāma “although he was dwelling in the forest with forest-dwellers,” disregarding the apparent fact that he was an exile. The rule allowing a genitive of disregard supports this. They will themselves say: “We must be protected by you, for we dwell in your realm. Whether you reside in the city or in the forest, you are our king, O lord of men.” Or one may supply “to the vicinity of him who dwelt in the forest.”
+
+The “Asuric Rākṣasas” may mean Rākṣasas of demonic nature, which excludes a righteous Rākṣasa such as Vibhīṣaṇa: “Vibhīṣaṇa is righteous-souled and does not behave as a Rākṣasa.” Alternatively, “Asuras and Rākṣasas” is a coordinate compound, with Asuras such as Kabandha included; or *asura* is etymologized as one who takes away (*gṛhṇāti*) life-breaths, so that the phrase means Rākṣasas who destroy life.
+
+They approached him “for their destruction”—either to cause Rāma to kill them or to ask him to do so. Their coming was directly and trustingly toward him. The commentary remarks that for those who have a task to be accomplished before a noble person, merely standing before him is enough; there is no taking refuge beyond such direct approach. The phrase can also be syntactically distributed in more than one way, by the so-called crow’s-eye or central-jewel maxims.
+
+---
+
+**1.1.43**
+
+**Sanskrit**
+
+स तेषां प्रतिशुश्राव राक्षसानां तदा वने ॥ 1.1.43 ॥
+
+**IAST**
+
+*sa teṣāṃ pratiśuśrāva rākṣasānāṃ tadā vane || 1.1.43 ||*
+
+**Translation**
+
+Then, in the forest, he pledged to those sages that he would deal with the Rākṣasas as they had requested.
+
+**Govindarāja’s Commentary — Translation**
+
+Seeing the miserable condition of the sages, Rāma promised to remove those who opposed them. Thus “he gave them his pledge” means: in the Daṇḍaka forest Rāma promised those sages exactly what they had petitioned him for. Halāyudha lists *āśrava, saṅgara, sandhā, pratiśrava, saṃśrava,* and *pratijñā* as words denoting a promise or undertaking.
+
+---
+
+**1.1.44**
+
+**Sanskrit**
+
+प्रतिज्ञातश्च रामेण वधः संयति रक्षसाम् ।  
+ऋषीणामग्निकल्पानां दण्डकारण्यवासिनाम् ॥ 1.1.44 ॥
+
+**IAST**
+
+*pratijñātaś ca rāmeṇa vadhaḥ saṃyati rakṣasām |*  
+*ṛṣīṇām agnikalpānāṃ daṇḍakāraṇyavāsinām || 1.1.44 ||*
+
+**Translation**
+
+Rāma promised the sages who dwelt in Daṇḍakāraṇya—sages almost like fire itself—that he would slay the Rākṣasas in battle.
+
+**Govindarāja’s Commentary — Translation**
+
+What exactly was the thing petitioned for by the sages and promised by Rāma? This verse answers: the killing of the Rākṣasas in battle for the sake of the sages.
+
+The sages were “like fire,” or more exactly had attained a resemblance to fire falling only slightly short of identity. The suffix *-kalpa* is prescribed for something nearly but not completely attaining another state. Because the intended relation is “for the sages,” the genitive “of the sages dwelling in Daṇḍakāraṇya” stands in the sense normally expressed by the dative.
+
+*Saṃyat* means battle; lexicons list feminine *saṃyat* along with *samiti, āji, samid,* and *yudh* for warfare. “The killing of the Rākṣasas” uses the genitive to mark the object of an action noun. If the variant reading has the neuter *pratijñātam tu*, it means generally, “the thing promised was the killing.”
+
+---
+
+**1.1.45**
+
+**Sanskrit**
+
+तेन तत्रैव वसता जनस्थाननिवासिनी ।  
+विरूपिता शूर्पणखा राक्षसी कामरूपिणी ॥ 1.1.45 ॥
+
+**IAST**
+
+*tena tatraiva vasatā janasthānanivāsinī |*  
+*virūpitā śūrpaṇakhā rākṣasī kāmarūpiṇī || 1.1.45 ||*
+
+**Translation**
+
+While he was dwelling there, the shape-shifting Rākṣasī Śūrpaṇakhā, who lived in Janasthāna, was disfigured.
+
+**Govindarāja’s Commentary — Translation**
+
+The verse introduces the event that becomes the seed for carrying out Rāma’s promise. Śūrpaṇakhā was “a resident of Janasthāna,” one habitually dwelling there, and *kāmarūpiṇī*, one whose form exists according to her desire—that is, capable of assuming forms at will.
+
+Her name is explained as “she whose nails (*nakha*) are like winnowing baskets (*śūrpa*),” with the phonetic and feminine rules appropriate to a proper name. She was “disfigured” by the cutting of her ears and nose. Although Lakṣmaṇa physically performed the act, he is elsewhere called “Rāma’s right arm”; therefore the action of Rāma’s arm is attributed to Rāma. If a variant *Śūrpanakhī* is read, the commentator says it is not the regular proper-name formation discussed here.
+
+---
+
+**1.1.46**
+
+**Sanskrit**
+
+ततः शूर्पणखावाक्यादुद्युक्तान् सर्वराक्षसान् ।  
+खरं त्रिशिरसं चैव दूषणं चैव राक्षसम् ॥  
+निजघान रणे रामस्तेषां चैव पदानुगान् ॥ 1.1.46 ॥
+
+**IAST**
+
+*tataḥ śūrpaṇakhāvākyād udyuktān sarvarākṣasān |*  
+*kharaṃ triśirasaṃ caiva dūṣaṇaṃ caiva rākṣasam ||*  
+*nijaghāna raṇe rāmas teṣāṃ caiva padānugān || 1.1.46 ||*
+
+**Translation**
+
+Then, roused by Śūrpaṇakhā’s words, all the Rākṣasas prepared for battle—Khara, Triśiras, the Rākṣasa Dūṣaṇa, and all their followers. Rāma slew them in combat.
+
+**Govindarāja’s Commentary — Translation**
+
+The verse-and-a-half forms one sentence. After Śūrpaṇakhā had been disfigured, her words caused all the Rākṣasas to become *udyukta*, armed and ready for war. The phrase includes fourteen principal Rākṣasas, among whom Khara, Triśiras, and Dūṣaṇa were foremost. The repeated *caiva* functions cumulatively: “and also.”
+
+Rāma slew in battle their *padānugāḥ*, those who followed their steps—their attendants and troops. Alternatively, the syntax may be taken as: he slew Khara and the others, and he also slew all the Rākṣasas who followed them.
+
+---
+
+**1.1.47**
+
+**Sanskrit**
+
+वने तस्मिन्निवसता जनस्थाननिवासिनाम् ।  
+रक्षसां निहतान्यासन् सहस्राणि चतुर्दश ॥ 1.1.47 ॥
+
+**IAST**
+
+*vane tasmin nivasatā janasthānanivāsinām |*  
+*rakṣasāṃ nihatāny āsan sahasrāṇi caturdaśa || 1.1.47 ||*
+
+**Translation**
+
+While he dwelt in that forest, fourteen thousand Rākṣasas who inhabited Janasthāna were slain by him.
+
+**Govindarāja’s Commentary — Translation**
+
+The verse specifies the Rākṣasas killed. “By him dwelling in that forest” emphasizes that Rāma did this without an army or other assistance. “Inhabitants of Janasthāna” emphasizes their ferocity as creatures established in the wilderness. “Fourteen thousand” indicates the simultaneous magnitude of the slaughter, and “were slain” indicates that they were destroyed completely.
+
+Grammatically, *sahasrāṇi* treats the number and the numbered collection as one expression. Alternatively, the phrase may mean fourteen military units, each counted as a thousand.
+
+---
+
+**1.1.48**
+
+**Sanskrit**
+
+ततो ज्ञातिवधं श्रुत्वा रावणः क्रोधमूर्छितः ।  
+सहायं वरयामास मारीचं नाम राक्षसम् ॥ 1.1.48 ॥
+
+**IAST**
+
+*tato jñātivadhaṃ śrutvā rāvaṇaḥ krodhamūrchitaḥ |*  
+*sahāyaṃ varayām āsa mārīcaṃ nāma rākṣasam || 1.1.48 ||*
+
+**Translation**
+
+Then Rāvaṇa, hearing of the slaughter of his kinsmen and stupefied by anger, chose as his helper a Rākṣasa named Mārīca.
+
+**Govindarāja’s Commentary — Translation**
+
+Having displayed Rāma’s faithfulness to his promise, the synopsis now plants the narrative seed for showing Sītā’s role as *puruṣakāra*, the compassionate mediatrix.
+
+“After hearing of the killing of his kinsman” principally means hearing of Khara’s death. Khara was Rāvaṇa’s relative because, as the Araṇyakāṇḍa makes clear, he was born from the sister of Rāvaṇa’s father Viśravas. Rāvaṇa learned the event through Akampana, Śūrpaṇakhā, and others.
+
+The name Rāvaṇa is explained from “he roars” or “he makes others cry out.” The Uttarakāṇḍa will say: “Because the three worlds came to fear while you made them cry, you shall bear the name Rāvaṇa.” Alternatively, as a descendant of Viśravas, the form may be derived through a patronymic suffix with a traditional substitution found in a Śiva-related lexical group.
+
+He was “stupefied by anger,” rendered senseless or deluded by wrath. A lexicon gives *mūrchita* as “stupefied” and “swollen/elevated.” Govindarāja notes that this form is not the ordinary past participle of the root “to faint,” which would take another shape; rather it is a derivative meaning “one in whom a state of stupefaction has arisen.” In that state he selected the Rākṣasa Mārīca as his assistant.
+
+---
+
+**1.1.49**
+
+**Sanskrit**
+
+वार्यमाणः सुबहुशो मारीचेन स रावणः ।  
+न विरोधो बलवता क्षमो रावण तेन ते ॥ 1.1.49 ॥
+
+**IAST**
+
+*vāryamāṇaḥ subahuśo mārīcena sa rāvaṇaḥ |*  
+*na virodho balavatā kṣamo rāvaṇa tena te || 1.1.49 ||*
+
+**Translation**
+
+Again and again Mārīca tried to restrain Rāvaṇa, saying: “O Rāvaṇa, conflict between you and that mighty Rāma is not advisable.”
+
+**Govindarāja’s Commentary — Translation**
+
+An understood “thus” belongs at the end of the speech. Mārīca repeatedly warned Rāvaṇa: “O Rāvaṇa, opposition on your part to that powerful one—to Rāma, whose exploits against Khara and the others have revealed his strength—is not *kṣama*, not suitable or proper.” A lexicon gives *kṣama* in the senses beneficial, fit, appropriate, capable, and skilled. Thus Mārīca tried again and again to turn him away from the plan.
+
+---
+
+**1.1.50**
+
+**Sanskrit**
+
+अनादृत्य तु तद्वाक्यं रावणः कालचोदितः ।  
+जगाम सहमारीचस्तस्याश्रमपदं तदा ॥ 1.1.50 ॥
+
+**IAST**
+
+*anādṛtya tu tad vākyaṃ rāvaṇaḥ kālacoditaḥ |*  
+*jagāma sahamārīcas tasyāśramapadaṃ tadā || 1.1.50 ||*
+
+**Translation**
+
+But Rāvaṇa, driven on by Death, disregarded that advice and, accompanied by Mārīca, went at once to Rāma’s hermitage.
+
+**Govindarāja’s Commentary — Translation**
+
+Rāvaṇa was *kālacodita*, impelled by Time—here, by Death itself. Disregarding Mārīca’s warning, he became “with Mārīca,” the compound expressing accompaniment. The commentary notes the optional phonetic form of *saha* in such compounds.
+
+“At that time,” without delay, he went to the *āśramapada*, the hermitage-place of “that” Rāma, already famous as the slayer of Khara, Dūṣaṇa, and the others. A lexicon lists among the senses of *pada*: settled determination, protection, place, mark, foot, and object.
+
+---
+
+**1.1.51**
+
+**Sanskrit**
+
+तेन मायाविना दूरमपवाह्य नृपात्मजौ ।  
+जहार भार्यां रामस्य गृध्रं हत्वा जटायुषम् ॥ 1.1.51 ॥
+
+**IAST**
+
+*tena māyāvinā dūram apavāhya nṛpātmajau |*  
+*jahāra bhāryāṃ rāmasya gṛdhraṃ hatvā jaṭāyuṣam || 1.1.51 ||*
+
+**Translation**
+
+With that master of illusion Mārīca drawing the two princes far away, Rāvaṇa carried off Rāma’s wife after striking down the vulture Jaṭāyu.
+
+**Govindarāja’s Commentary — Translation**
+
+Mārīca was a *māyāvin*, one possessing extraordinary illusion: he assumed the alluring and variegated form of a golden deer. Through him as an instrument, the two sons of Daśaratha were drawn far away. Rāma was lured beyond sight by the deer, and Lakṣmaṇa was then drawn away by a cry uttered in a voice resembling Rāma’s.
+
+In the interval Rāvaṇa struck Jaṭāyu, the vulture who arrived to rescue Sītā, inflicting violence that ended in death, and carried away Rāma’s “wife,” Sītā, who is in truth eternally inseparable from him. The absolutive “having slain” may, as in the idiom “having opened his mouth, he sleeps,” be used even when the narrated order is not strict; the intended event-sequence can therefore be understood as Sītā’s seizure followed by Jaṭāyu’s mortal wounding.
+
+Govindarāja also records the view that the Sītā actually abducted was an illusory Sītā, while the real Sītā concealed herself in fire. On that interpretation, when the Māyā-Sītā later enters the fire, the real Sītā emerges; it also helps those interpreters account for the later abandonment of Sītā in response to public reproach.
+
+---
+
+**1.1.52**
+
+**Sanskrit**
+
+गृध्रं च निहतं दृष्ट्वा हृतं श्रुत्वा च मैथिलीम् ।  
+राघवः शोकसंतप्तो विललापाकुलेन्द्रियः ॥ 1.1.52 ॥
+
+**IAST**
+
+*gṛdhraṃ ca nihataṃ dṛṣṭvā hṛtaṃ śrutvā ca maithilīm |*  
+*rāghavaḥ śokasaṃtapto vilalāpākulendriyaḥ || 1.1.52 ||*
+
+**Translation**
+
+Seeing the vulture mortally struck and hearing that Maithilī had been carried away, Rāghava, scorched by grief and with his senses overwhelmed, lamented.
+
+**Govindarāja’s Commentary — Translation**
+
+The particle “and” also gathers into the account Rāma’s slaying of Mārīca in deer-form and his search for Sītā when he found her absent from the leaf-hut. He saw Jaṭāyu “slain,” meaning on the point of death, and from Jaṭāyu’s own words learned that Maithilī had been abducted by Rāvaṇa.
+
+Rāghava was “scorched by grief”: already burned by Sītā’s disappearance, he was burned still more intensely by Jaṭāyu’s impending death. Therefore all his senses became disturbed, and he *vilalāpa*, uttered lamentation. A lexicon defines *vilāpa* as sorrowful bewailing. The commentary recalls the sentiment: “Loss of the kingdom, dwelling in the forest, Sītā lost, the twice-born bird slain—such great misfortune could burn even fire itself.” The paired names Rāghava and Maithilī underscore that the abduction was a disgrace touching two great lineages and therefore deepened his grief.
+
+An objection may be raised: how can grief and bewilderment belong to an incarnation of Viṣṇu? Govindarāja answers that they can indeed appear in the foremost of men. If the destruction or loss of something endowed with extraordinary excellence produced no grief or disturbance in him, how would he be the supreme exemplar of human nobility, and how would that very nobility be aesthetically beautiful? Otherwise one could only bow before him, not experience the fullness of his human excellence. In the description of the great man’s jewel-like qualities the poem will say: “At the calamities of human beings he becomes intensely sorrowful.” Hanumān too will marvel: “Rāma, the Lord, deprived of her, has done something difficult indeed—he sustains his body and does not sink beneath grief.”
+
+---
+
+**1.1.53–54**
+
+**Sanskrit**
+
+ततस्तेनैव शोकेन गृध्रं दग्ध्वा जटायुषम् ॥ 1.1.53 ॥  
+मार्गमाणो वने सीतां राक्षसं संददर्श ह ।  
+कबन्धं नाम रूपेण विकृतं घोरदर्शनम् ॥ 1.1.54 ॥
+
+**IAST**
+
+*tatas tenaiva śokena gṛdhraṃ dagdhvā jaṭāyuṣam || 1.1.53 ||*  
+*mārgamāṇo vane sītāṃ rākṣasaṃ saṃdadarśa ha |*  
+*kabandhaṃ nāma rūpeṇa vikṛtaṃ ghoradarśanam || 1.1.54 ||*
+
+**Translation**
+
+Then, still filled with that very grief, Rāma cremated the vulture Jaṭāyu. While searching the forest for Sītā, he encountered a terrifying and deformed Rākṣasa named Kabandha.
+
+**Govindarāja’s Commentary — Translation**
+
+These three half-verses form one sentence. “With that very grief” chiefly means the grief produced by Jaṭāyu’s death, which was, in this moment, even stronger than the grief caused by Sītā’s abduction.
+
+Though Jaṭāyu was an animal, Rāma cremated him because he was his father’s friend and because he had sacrificed his life for the Lord’s cause. Rāma performed the funerary rite in the manner of a Brahma-medha. The poem will say that Rāma recited for him the sacred formulas which the twice-born recite for a dead human being, formulas that speed the deceased toward heaven. Since Jaṭāyu had cast off a body in the state of one already liberated by devotion, he was worthy of such a rite.
+
+Govindarāja adduces several scriptural and Purāṇic statements. The Nṛsiṃha Purāṇa has the Lord say: “Because you met death for my sake, O best of the twice-born, by my grace you shall attain Viṣṇu’s world.” A general Agni-Purāṇa-type statement says: “Whoever gives up his body for the sake of Viṣṇu’s work reaches Vaikuṇṭha and becomes liberated.” In an Aśvamedhika context it is said: “The mortal who gives up his life for my sake, even after taking refuge in me, proceeds to my abode in a vehicle bright as the young sun.” Rāma himself will tell Jaṭāyu: “The destination of those devoted to sacrifice, the destination of those who maintain sacred fires, the destination of those who do not return, and the destination of donors of land—go, with my permission, to those unsurpassed worlds.”
+
+The phrase “those who do not return” points to liberation itself, not merely to warriors who do not flee battle, since such a lesser fruit would not require Rāma’s special favor. Nor should one argue that the funeral rite merely enabled ordinary meritorious results that otherwise could not arise: as an animal Jaṭāyu had no eligibility for Vedic sacrifice in the first place. Rather, sacrifices, gifts, and similar acts, when understood as limbs of contemplation, can have liberation as their ultimate fruit; therefore the destinations of sacrificers and donors are invoked. Alternatively, because śruti describes a liberated person as moving freely through worlds in whatever form he desires, the series of “destinations” can be understood in the sense of progressive or liberated ascent.
+
+Another objection asks how Rāma, who says “I regard myself as a human being,” can here exercise the distinctive divine power of granting liberation. Govindarāja replies that this is no contradiction: even a human exemplar who “conquers worlds by truth” can, within the epic presentation, confer such a destiny; the human self-conception does not negate the deeper divine efficacy.
+
+After cremating Jaṭāyu, Rāma searched for Sītā in the forest. The commentary notes the verbal derivation of “searching,” including the optional absence of a causative marker. He then saw Kabandha, deformed in bodily form—his head was sunk into his belly—and terrifying to behold. Though Kabandha is technically a Dānava, he is here called a Rākṣasa because his nature and conduct were Rākṣasa-like. The particle *ha* again marks traditional narration.
+
+---
+
+**1.1.55**
+
+**Sanskrit**
+
+तं निहत्य महाबाहुर्ददाह स्वर्गतश्च सः ।  
+स चास्य कथयामास शबरीं धर्मचारिणीम् ।  
+श्रमणां धर्मनिपुणामधिगच्छेति राघव ॥ 1.1.55 ॥
+
+**IAST**
+
+*taṃ nihatya mahābāhur dadāha svargataś ca saḥ |*  
+*sa cāsya kathayām āsa śabarīṃ dharmacāriṇīm |*  
+*śramaṇāṃ dharmanipuṇām adhigaccheti rāghava || 1.1.55 ||*
+
+**Translation**
+
+Mighty-armed Rāma slew Kabandha and burned his body, whereupon Kabandha attained heaven. He then told Rāma about Śabarī: “O Rāghava, go to Śabarī, the ascetic woman who practices dharma and is deeply skilled in it.”
+
+**Govindarāja’s Commentary — Translation**
+
+“Mighty-armed” means that Rāma’s arms were capable of cutting off Kabandha’s enormous arms. Having slain him, Rāma burned him at Kabandha’s own request, and because of that burning Kabandha regained a heavenly state. This first half forms a sentence of its own.
+
+As Kabandha was going to heaven, gratitude for the benefit he had received made him remain momentarily in the sky and tell Rāma about Śabarī. She was *dharmacāriṇī*, one who practiced dharma such as service to her teachers. Govindarāja interprets this specifically as her establishment in the “final stage” of dependence—the state of relying upon the favor of the ācārya—for she will say, “I shall go to the feet of those whom I served.”
+
+She was also *dharmanipuṇā*, skilled in the subtle dharma of receiving and honoring a guest. A famous traditional account says that, because she knew Rāma would come, she tasted fruits one by one to test their sweetness and set aside the good ones for him. She was a *śramaṇā*, a female renunciant; a remembered definition says: “A woman who has entered the fourth āśrama is called a śramaṇā.”
+
+The name Śabarī identifies her as a woman of the Śabara community. The commentary cites a traditional social derivation: a Śabara is said to arise from a Kṣatriya and a Vaiśya woman and to live by gathering honey from trees and selling it; the feminine affix then produces Śabarī. Kabandha instructed Rāma to “go directly to her.” If the text reads the vocative *Rāghava*, the words are Kabandha’s direct address: “O Rāghava, go to Śabarī.” If it reads nominative *Rāghavaḥ*, that word connects forward into the next verse. The theological point is that through the greatness of devotion to the Lord’s devotees, even a person regarded as low by birth becomes someone whom the Lord himself should approach.
+
+---
+
+**1.1.56**
+
+**Sanskrit**
+
+सोऽभ्यगच्छन्महातेजाः शबरीं शत्रुसूदनः ।  
+शबर्या पूजितः सम्यग् रामो दशरथात्मजः ॥ 1.1.56 ॥
+
+**IAST**
+
+*so 'bhyagacchan mahātejāḥ śabarīṃ śatrusūdanaḥ |*  
+*śabaryā pūjitaḥ samyag rāmo daśarathātmajaḥ || 1.1.56 ||*
+
+**Translation**
+
+The greatly radiant destroyer of enemies went to Śabarī. Rāma, Daśaratha’s son, was perfectly honored by Śabarī.
+
+**Govindarāja’s Commentary — Translation**
+
+Rāghava was *mahātejāḥ*, greatly radiant because he was intensely delighted at the prospect of meeting one established in devotion to the ācārya. He was *śatrusūdana*, destroyer of obstacles to her attainment, in keeping with her later words: “By your grace, O destroyer of enemies, I shall go to imperishable worlds.” A phonetic rule explains why retroflexion does not occur in the compound.
+
+The statement that he “went directly to Śabarī,” a person positioned at what conventional society regarded as the lowest boundary, expresses an extraordinary degree of Rāma’s *sauśīlya*—his intimate condescension toward devotees without regard to social rank.
+
+Then “Rāma, son of Daśaratha, was properly worshiped by Śabarī.” Daśaratha, after sixty thousand years of childlessness, had shown enormous delight in feeding Rāma; yet the food offered by Śabarī, who had met him only in that moment, surpassed even that because of the quality of her devotion. Śarabhaṅga, Agastya, and the other sages offered worship, but Śabarī’s was “complete” worship because she was established in devotion to the Lord’s devotee. A saying is quoted: “My affection is greater toward the devotees of my devotees.”
+
+Alternatively, her “complete worship” consisted of feeding him fruits whose flavor she had tested. The commentary then considers grammar. One might expect a genitive agent with a past participle belonging to a certain semantic class. Some explain the instrumental “by Śabarī” as an epic irregularity; others say the participle is simply past, and a grammatical prohibition prevents the genitive, leaving the instrumental. Govindarāja prefers another derivation: *pūjita* means “one in whom worship has arisen,” formed with a possessive/state affix, in which case the instrumental is straightforward.
+
+---
+
+**1.1.57**
+
+**Sanskrit**
+
+पम्पातीरे हनुमता सङ्गतो वानरेण ह ॥ 1.1.57 ॥
+
+**IAST**
+
+*pampātīre hanumatā saṅgato vānareṇa ha || 1.1.57 ||*
+
+**Translation**
+
+On the bank of Pampā, Rāma met Hanumān, the Vānara.
+
+**Govindarāja’s Commentary — Translation**
+
+Having summarized the Araṇyakāṇḍa, whose central emphasis here is Rāma’s truthfulness to his pledge, the synopsis turns to the Kiṣkindhākāṇḍa, whose chief theme is his fulfillment of a friend’s purpose.
+
+Pampā is a lotus-lake. Mentioning its bank and surrounding grove supplies the evocative setting of the encounter. *Hanumat* means one possessed of an excellent jaw; Govindarāja glosses this as a face marked by the scars of heroic impact. Rāma “met” this Vānara. The particle *ha* expresses joy.
+
+For a man tormented by separation, standing in Pampā’s passion-arousing grove, this meeting was extraordinarily consoling—like a person robbed of everything by thieves in a forest suddenly seeing the face of one of his own people. At the very moment when Rāma was utterly distressed, wondering where to go and what to do, a man whose face bore the mark of victory appeared apparently by chance.
+
+The word “Vānara” adds reassurance: unlike Rāvaṇa, who had approached in a false ascetic disguise, Hanumān came openly in his own kind of form. The absence of deceptive disguise made him trustworthy.
+
+---
+
+**1.1.58**
+
+**Sanskrit**
+
+हनुमद्वचनाच्चैव सुग्रीवेण समागतः ।  
+सुग्रीवाय च तत्सर्वं शंसद् रामो महाबलः ॥ 1.1.58 ॥
+
+**IAST**
+
+*hanumadvacanāc caiva sugrīveṇa samāgataḥ |*  
+*sugrīvāya ca tat sarvaṃ śaṃsad rāmo mahābalaḥ || 1.1.58 ||*
+
+**Translation**
+
+At Hanumān’s word Rāma met Sugrīva, and mighty Rāma related to Sugrīva everything that had happened.
+
+**Govindarāja’s Commentary — Translation**
+
+At Hanumān’s word Rāma was brought into association with Sugrīva. The combined particle *caiva* is additive. Through the acquisition of a favorable intermediary (*puruṣakāra*) in Hanumān, Rāma obtained the proper friend and ally.
+
+The reason for friendship is now shown: disclosure of one’s confidential affairs. “Mighty” here indicates the firmness with which Rāma concealed the trembling or emotional collapse that could arise while recollecting painful events. Beginning from his birth, Rāma told Sugrīva the entire well-known course of events. The commentary notes the epic absence of an augment in the verb “he related,” because the rule governing it is not universal.
+
+He especially recounted Sītā’s history exactly as it had occurred, including her abduction by Rāvaṇa. The phrase “as it happened” means without departing from the facts. He emphasized this because the search for her was now the necessary task.
+
+---
+
+**1.1.59**
+
+**Sanskrit**
+
+सुग्रीवश्चापि तत्सर्वं श्रुत्वा रामस्य वानरः ।  
+चकार सख्यं रामेण प्रीतश्चैवाग्निसाक्षिकम् ॥ 1.1.59 ॥
+
+**IAST**
+
+*sugrīvaś cāpi tat sarvaṃ śrutvā rāmasya vānaraḥ |*  
+*cakāra sakhyaṃ rāmeṇa prītaś caivāgnisākṣikam || 1.1.59 ||*
+
+**Translation**
+
+Sugrīva the Vānara, hearing all of Rāma’s story and becoming pleased, made friendship with Rāma in the presence of fire as witness.
+
+**Govindarāja’s Commentary — Translation**
+
+The compound particle again expresses addition. Sugrīva, a Vānara, heard the whole preceding account concerning Rāma and became pleased: Rāma had a need to be accomplished, so Sugrīva thought, “He will also accomplish my purpose.”
+
+Fire was the *sākṣin*, the direct witness, of their friendship. The affix in *agnisākṣikam* is explained as one permitted after a residual class of stems. *Sakhya* means the state of being friends, derived from *sakhi* with the appropriate abstract suffix.
+
+The juxtaposition of “Vānara” and “Rāma” shows how socially and ontologically unequal the friendship appeared, thereby revealing the extraordinary depth of Rāma’s *sauśīlya*. Friendship with Guha already displayed condescension because Guha was a human of low social standing; approaching Śabarī displayed it still more because she was both socially low and a woman; friendship with Sugrīva surpasses even that, because Sugrīva belongs to the animal realm. Such is the progression intended by the commentator.
+
+---
+**1.1.60–61**
+
+**Sanskrit**
+
+ततो वानरराजेन वैरानुकथनं प्रति ॥ 1.1.60 ॥  
+रामायावेदितं सर्वं प्रणयाद् दुःखितेन च ।  
+प्रतिज्ञातं च रामेण तथा वालिवधं प्रति ॥ 1.1.61 ॥
+
+**IAST**
+
+*tato vānararājena vairānukathanaṃ prati || 1.1.60 ||*  
+*rāmāyāveditaṃ sarvaṃ praṇayād duḥkhitena ca |*  
+*pratijñātaṃ ca rāmeṇa tathā vālivadhaṃ prati || 1.1.61 ||*
+
+**Translation**
+
+Then the grieving king of the Vānaras, out of affection and confidence, told Rāma the whole story of his enmity with Vāli. Rāma in turn pledged himself to Vāli’s death.
+
+**Govindarāja’s Commentary — Translation**
+
+After the friendship was established, Sugrīva—called “king of the Vānaras”—recounted everything relevant to his hostility with Vāli. He was *duḥkhita*, distressed: in the presence of Rāma, now his closest friend, the memory of earlier events was reawakened and tears broke forth.
+
+The compound concerning the “recounting of enmity” means an account suited to the question, effectively the answer to an inquiry such as: “How did hostility arise between you and Vāli?” Sugrīva revealed the whole confidential matter to Rāma out of *praṇaya*, affectionate love or trusting intimacy. A lexicon includes both deep confidence and love among the meanings of *praṇaya*. He “made it known” thoroughly—the prefix indicates completeness.
+
+Then, after hearing Sugrīva’s account, Rāma promised Vāli’s death. The particle “and” belongs in a shifted construction: “Rāma too, at that time, made a pledge concerning the slaying of Vāli.” The past participle *pratijñātam* is used in an impersonal/abstract sense: a promise of Vāli’s death was made.
+
+---
+
+**1.1.62**
+
+**Sanskrit**
+
+वालिनश्च बलं तत्र कथयामास वानरः ।  
+सुग्रीवः शङ्कितश्चासीन्नित्यं वीर्येण राघवे ॥ 1.1.62 ॥
+
+**IAST**
+
+*vālinaś ca balaṃ tatra kathayām āsa vānaraḥ |*  
+*sugrīvaḥ śaṅkitaś cāsīn nityaṃ vīryeṇa rāghave || 1.1.62 ||*
+
+**Translation**
+
+There Sugrīva also described Vāli’s strength. The Vānara remained repeatedly doubtful about Rāghava’s power.
+
+**Govindarāja’s Commentary — Translation**
+
+Sugrīva described Vāli’s strength at Ṛṣyamūka in order to stimulate and test Rāma’s confidence. He would later recount such feats as: “Before sunrise Vāli goes from the western ocean to the eastern, and from the southern to the northern, without fatigue.”
+
+From the time he first saw Rāma until the piercing of the sāla trees, Sugrīva repeatedly entertained doubt concerning Rāghava’s prowess: “Is this man really equal to Vāli in strength or not?” The word *nityam* means repeated occurrence, as the Mahābhāṣya uses “constantly laughing” and “constantly talking.” Govindarāja observes that, although a past passive participle ordinarily has passive force, words such as “doubtful” can be understood actively because their agentive sense is established by usage and by the semantic extension of the grammatical rule.
+
+---
+
+**1.1.63**
+
+**Sanskrit**
+
+राघवप्रत्ययार्थं तु दुन्दुभेः कायमुत्तमम् ।  
+दर्शयामास सुग्रीवो महापर्वतसंनिभम् ॥ 1.1.63 ॥
+
+**IAST**
+
+*rāghavapratyayārthaṃ tu dundubheḥ kāyam uttamam |*  
+*darśayām āsa sugrīvo mahāparvatasaṃnibham || 1.1.63 ||*
+
+**Translation**
+
+To gain certainty about Rāghava, Sugrīva showed him the enormous body of Dundubhi, resembling a great mountain.
+
+**Govindarāja’s Commentary — Translation**
+
+The particle “but” indicates that Sugrīva did more than merely remain doubtful: he produced a test. *Rāghava-pratyayārtham* can mean “for knowledge concerning Rāghava,” hence in order to know the measure of Rāma’s strength; or it can mean “for the production of confidence in Rāma.” A lexicon gives *pratyaya* in the senses intelligence, oath, knowledge, confidence, and cause.
+
+Dundubhi was an Asura slain by Vāli. Sugrīva showed Rāma his *uttama* body—the still firm, massive skeleton, “lofty” and resembling a huge mountain. The object was effectively a body-shaped mass of bones. The understood recipient is Rāma. Sugrīva had said that Vāli once kicked this skeleton away with the tip of his foot; he showed it so that Rāma’s power could be compared.
+
+---
+
+**1.1.64**
+
+**Sanskrit**
+
+उत्स्मयित्वा महाबाहुः प्रेक्ष्य चास्थि महाबलः ।  
+पादाङ्गुष्ठेन चिक्षेप सम्पूर्णं दशयोजनम् ॥ 1.1.64 ॥
+
+**IAST**
+
+*utsmayitvā mahābāhuḥ prekṣya cāsthi mahābalaḥ |*  
+*pādāṅguṣṭhena cikṣepa sampūrṇaṃ daśayojanam || 1.1.64 ||*
+
+**Translation**
+
+Mighty-armed and immensely strong, Rāma looked at the bone-mass, smiled dismissively, and with his great toe flung it a full ten yojanas.
+
+**Govindarāja’s Commentary — Translation**
+
+Rāma is *mahābala*, of immeasurable strength, and *mahābāhu*, possessing arms capable of deeds proportionate to that strength. Seeing the bone, he smiled as though to say, “Is this all?”—a smile of effortless disregard. The form of the verb “smiled” contains an epic irregular augment.
+
+With the great toe of his foot he hurled it a complete ten yojanas, without any shortfall in the distance. The accusative marks extent of space. The sense is that he first raised and then cast it; the prefix is separated from the verb, a usage sanctioned by the rule allowing separated preverbs.
+
+Vāli had thrown the body with his foot; Rāma, by contrast, used only his toe. Govindarāja also notes the traditional numerical measure associated with the feat and emphasizes that the ten-yojana cast is the distinctive mark of Rāma’s superiority.
+
+---
+
+**1.1.65**
+
+**Sanskrit**
+
+बिभेद च पुनः सालान् सप्तैकेन महेषुणा ।  
+गिरिं रसातलं चैव जनयन् प्रत्ययं तदा ॥ 1.1.65 ॥
+
+**IAST**
+
+*bibheda ca punaḥ sālān saptaikena maheṣuṇā |*  
+*giriṃ rasātalaṃ caiva janayan pratyayaṃ tadā || 1.1.65 ||*
+
+**Translation**
+
+Then, to create complete confidence, Rāma with a single mighty arrow pierced seven sāla trees, a mountain, and even Rasātala beneath it.
+
+**Govindarāja’s Commentary — Translation**
+
+Sugrīva was still not fully reassured, because Vāli had thrown Dundubhi’s body when it was fresh and after the fatigue of a long battle, whereas Rāma had thrown a dry skeleton while rested. Therefore Rāma produced a second proof.
+
+The subject Rāma is understood. He pierced seven sāla trees, the nearby mountain, and Rasātala—the sixth of the subterranean regions—with one great arrow, “producing confidence,” that is, for the purpose of generating Sugrīva’s trust. The present participle bears a causal/purposive sense.
+
+Govindarāja adds a theological-poetic suggestion: by the phrase “with a single great arrow,” it is as though Rāma undertook the ordeal of grasping a heated axe in order to establish truth for Sugrīva’s sake—so complete was his willingness to provide certainty to one who had sought his protection.
+
+---
+
+**1.1.66**
+
+**Sanskrit**
+
+ततः प्रीतमनास्तेन विश्वस्तः स महाकपिः ।  
+किष्किन्धां रामसहितो जगाम च गुहां तदा ॥ 1.1.66 ॥
+
+**IAST**
+
+*tataḥ prītamanās tena viśvastaḥ sa mahākapiḥ |*  
+*kiṣkindhāṃ rāmasahito jagāma ca guhāṃ tadā || 1.1.66 ||*
+
+**Translation**
+
+Then, reassured by that superhuman feat and delighted at heart, the great Vānara Sugrīva went with Rāma to Kiṣkindhā, the cave-like city.
+
+**Govindarāja’s Commentary — Translation**
+
+After the piercing of the trees and the other objects, Sugrīva became *viśvasta*, firmly convinced by that extraordinary, more-than-human deed that Rāma was certainly capable of killing Vāli. He became “delighted in mind,” thinking that he would very soon regain his kingdom.
+
+As *mahākapi*, the great Vānara, he could now regard himself again as the true king of the monkeys. Together with Rāma he went immediately to Kiṣkindhā, the city named Kiṣkindhā situated within the mountain like a cave. The particle “and” may include the fact that this was a return journey as well.
+
+---
+
+**1.1.67**
+
+**Sanskrit**
+
+ततोऽगर्जद्धरिवरः सुग्रीवो हेमपिङ्गलः ।  
+तेन नादेन महता निर्जगाम हरीश्वरः ॥ 1.1.67 ॥
+
+**IAST**
+
+*tato 'garjad dharivaraḥ sugrīvo hemapīṅgalaḥ |*  
+*tena nādena mahatā nirjagāma harīśvaraḥ || 1.1.67 ||*
+
+**Translation**
+
+Then Sugrīva, foremost of Vānaras and tawny like gold, roared aloud. At that tremendous sound Vāli, lord of the Vānaras, came out.
+
+**Govindarāja’s Commentary — Translation**
+
+After arriving at Kiṣkindhā, Sugrīva roared. He is *harivara*, now certain of his status as the foremost of monkeys, and *hemapīṅgala*, golden-tawny in complexion. Govindarāja also understands the latter as implying that the pallor caused by fear had vanished under the force of his joy.
+
+He roared with a throat-sound matching his renewed confidence. Because that roar was great and unlike his former defeated cry, Vāli, the lord of the monkeys, came out from the cave-city.
+
+---
+
+**1.1.68–69**
+
+**Sanskrit**
+
+अनुमान्य तदा तारां सुग्रीवेण समागतः ।  
+निजघान च तत्रैनं शरेणैकेन राघवः ॥ 1.1.68 ॥  
+ततः सुग्रीववचनाद्धत्वा वालिनमाहवे ।  
+सुग्रीवमेव तद्राज्ये राघवः प्रत्यपादयत् ॥ 1.1.69 ॥
+
+**IAST**
+
+*anumānya tadā tārāṃ sugrīveṇa samāgataḥ |*  
+*nijaghāna ca tatrainaṃ śareṇaikena rāghavaḥ || 1.1.68 ||*  
+*tataḥ sugrīvavacanād dhatvā vālinam āhave |*  
+*sugrīvam eva tad rājye rāghavaḥ pratyapādayat || 1.1.69 ||*
+
+**Translation**
+
+At that time Vāli reassured Tārā and went out to meet Sugrīva. There Rāghava slew him with a single arrow. Thus, in accordance with Sugrīva’s request, Rāghava killed Vāli in battle and installed Sugrīva himself in Vāli’s kingdom.
+
+**Govindarāja’s Commentary — Translation**
+
+At the moment Vāli was setting out, Tārā tried to restrain him. Aṅgada, newly returned from the forest, had told her that Sugrīva now stood with Rāma as his ally; Sugrīva had been defeated that very day and had already returned, so Vāli’s going out again was unwise. Vāli “reassured” or persuaded Tārā, saying in effect: “How could Rāma, foremost among the righteous, kill me when I have committed no offense against him?” Then he went to meet Sugrīva—that is, to fight him.
+
+Rāghava, born in a great lineage and therefore subtle in his knowledge of dharma, slew “this Vāli” there on the battlefield while Vāli was engaged with another opponent. The particle “and” can have an emphatic sense: with precisely one arrow he killed him. According to the well-known boon, the strength of anyone who confronted Vāli in battle passed to Vāli; if a second arrow had become necessary after Vāli turned toward Rāma, killing him would have been difficult. Hence the significance of the single arrow.
+
+Then, “at Sugrīva’s word”—because of Sugrīva’s request—Rāma killed Vāli in the battle and afterward installed Sugrīva, no one else, in the kingdom that had belonged to Vāli. *Pratyapādayat* means he established or placed him in that sovereignty.
+
+---
+
+**1.1.70**
+
+**Sanskrit**
+
+स च सर्वान् समानीय वानरान् वानरर्षभः ।  
+दिशः प्रस्थापयामास दिदृक्षुर्जनकात्मजाम् ॥ 1.1.70 ॥
+
+**IAST**
+
+*sa ca sarvān samānīya vānarān vānararṣabhaḥ |*  
+*diśaḥ prasthāpayām āsa didṛkṣur janakātmajām || 1.1.70 ||*
+
+**Translation**
+
+Then Sugrīva, bull among Vānaras, gathered all the Vānaras and, eager to find Janaka’s daughter, dispatched them toward the four quarters.
+
+**Govindarāja’s Commentary — Translation**
+
+The poem now shows Sugrīva’s return of Rāma’s favor. As *vānararṣabha*, foremost of monkeys and now consecrated king, Sugrīva summoned all the Vānaras dwelling in many regions. Desiring to see—hence, to discover—the daughter of Janaka, he sent them toward the four directions with the command: “Find Sītā quickly and return.”
+
+---
+
+**1.1.71**
+
+**Sanskrit**
+
+ततो गृध्रस्य वचनात् सम्पातेर्हनुमान् बली ।  
+शतयोजनविस्तीर्णं पुप्लुवे लवणार्णवम् ॥ 1.1.71 ॥
+
+**IAST**
+
+*tato gṛdhrasya vacanāt sampāter hanumān balī |*  
+*śatayojanavistīrṇaṃ pupluve lavaṇārṇavam || 1.1.71 ||*
+
+**Translation**
+
+Then, acting on the words of the vulture Sampāti, mighty Hanumān leapt across the salt ocean, a hundred yojanas wide.
+
+**Govindarāja’s Commentary — Translation**
+
+The synopsis now begins its summary of the Sundarakāṇḍa. “Then,” after the search parties had been dispatched, Hanumān made the leap. He is *balī*, possessed of immeasurable strength, the possessive suffix carrying an intensive sense. He is *Hanumān*, “the one with the remarkable jaw,” an etymologically meaningful name. Indra will later explain: “When my thunderbolt was released, his jaw was injured; therefore this foremost Vānara shall be named Hanumān.”
+
+These two epithets also evoke the preceding event in which Jāmbavān recounted Hanumān’s childhood history, awakened his courage, and thereby caused the manifestation of his boundless power.
+
+Sampāti was the vulture, elder brother of Jaṭāyu. On his word—that Sītā was in Laṅkā in the middle of the sea, a hundred yojanas away, and that Hanumān should cross the ocean and see her—Hanumān “leapt” the salt ocean. The perfect verb means that by leaping he crossed it.
+
+---
+
+**1.1.72**
+
+**Sanskrit**
+
+तत्र लङ्कां समासाद्य पुरीं रावणपालिताम् ।  
+ददर्श सीतां ध्यायन्तीमशोकवनिकां गताम् ॥ 1.1.72 ॥
+
+**IAST**
+
+*tatra laṅkāṃ samāsādya purīṃ rāvaṇapālitām |*  
+*dadarśa sītāṃ dhyāyantīm aśokavanikāṃ gatām || 1.1.72 ||*
+
+**Translation**
+
+Reaching Laṅkā, the city ruled by Rāvaṇa, Hanumān saw Sītā in the Aśoka grove, absorbed in constant meditation on Rāma.
+
+**Govindarāja’s Commentary — Translation**
+
+Having reached Laṅkā, the city protected and governed by Rāvaṇa, Hanumān saw Sītā there. She had gone to the *Aśokavanikā*, the inner-palace garden called the Aśoka grove, and was *dhyāyantī*, continuously remembering and contemplating Rāma alone.
+
+---
+
+**1.1.73**
+
+**Sanskrit**
+
+निवेदयित्वाभिज्ञानं प्रवृत्तिं विनिवेद्य च ।  
+समाश्वास्य च वैदेहीं मर्दयामास तोरणम् ॥ 1.1.73 ॥
+
+**IAST**
+
+*nivedayitvābhijñānaṃ pravṛttiṃ vinivedya ca |*  
+*samāśvāsya ca vaidehīṃ mardayām āsa toraṇam || 1.1.73 ||*
+
+**Translation**
+
+Having presented the token of recognition, fully reported what had occurred, and reassured Vaidehī, Hanumān smashed the gateway.
+
+**Govindarāja’s Commentary — Translation**
+
+Hanumān first presented the *abhijñāna*, the sign of recognition belonging to Rāma—the ring. The commentary observes a grammatical peculiarity: although the form would ordinarily change after a prefixed verb, the absolutive here remains in the simpler form because the substitution is not absolutely obligatory; grammarians cite comparable Vedic usage.
+
+He then reported the *pravṛtti*, the news and course of events: Rāma’s friendship with Sugrīva, the gathering of the Vānara army, and the preparations for Rāma’s coming. Lexicons give “news,” “occurrence,” and “report” as senses of *pravṛtti*. The particle “and” also includes statements about Rāma’s exclusive absorption in Sītā, such as: “He does not brush away from his limbs biting insects, mosquitoes, worms, or creeping things, because his inner self is fixed upon you.”
+
+After telling her all this, Hanumān “reassured Vaidehī,” comforting her with the assurance that her beloved would very soon arrive. Then he crushed the *toraṇa*, the outer gateway of the Aśoka grove; a lexicon defines *toraṇa* as the outer gate.
+
+---
+
+**1.1.74**
+
+**Sanskrit**
+
+पञ्चसेनाग्रगान् हत्वा सप्त मन्त्रिसुतानपि ।  
+शूरमक्षं च निष्पिष्य ग्रहणं समुपागमत् ॥ 1.1.74 ॥
+
+**IAST**
+
+*pañcasenāgragān hatvā sapta mantrisutān api |*  
+*śūram akṣaṃ ca niṣpiṣya grahaṇaṃ samupāgamat || 1.1.74 ||*
+
+**Translation**
+
+After killing five leading commanders, and also seven sons of ministers, and crushing the valiant Akṣa, Hanumān submitted to capture.
+
+**Govindarāja’s Commentary — Translation**
+
+Those who go at the front are *agragāḥ*; therefore *senāgragāḥ* are those at the forefront of an army. The grammatical suffix is justified by the rule that such formations are seen even outside the explicitly listed classes. Hanumān killed five such commanders, beginning with Piṅgalanetra, and seven sons of ministers, beginning with Jambumāli according to the commentator’s enumeration.
+
+He also crushed the heroic Akṣa, Prince Akṣakumāra, Rāvaṇa’s second son. Then he “came into capture,” meaning that he accepted the restraint imposed by the Brahmā weapon released by Indrajit.
+
+---
+
+**1.1.75**
+
+**Sanskrit**
+
+अस्त्रेणोन्मुक्तमात्मानं ज्ञात्वा पैतामहाद्वरात् ।  
+मर्षयन् राक्षसान् वीरो यन्त्रिणस्तान् यदृच्छया ॥ 1.1.75 ॥
+
+**IAST**
+
+*astreṇonmuktam ātmānaṃ jñātvā paitāmahād varāt |*  
+*marṣayan rākṣasān vīro yantriṇas tān yadṛcchayā || 1.1.75 ||*
+
+**Translation**
+
+Knowing, because of Brahmā’s boon, that the weapon had released him of its own accord, the heroic Hanumān tolerated the Rākṣasas who bound and dragged him with ropes.
+
+**Govindarāja’s Commentary — Translation**
+
+This verse and the next belong to one connected narrative. Hanumān is a “hero,” his prowess already renowned through his violation of Laṅkā, which was guarded by Rāvaṇa whom gods and Asuras could not assail. As *mahākapi*, though the word appears in the following verse, he had power while remaining unharmed himself to kill many Rākṣasas.
+
+By the boon received from the Grandfather Brahmā, Hanumān knew that he had become *unmukta*—released from the Brahmāstra—without deliberate effort, spontaneously. Nevertheless he tolerated the offenses of the Rākṣasas who became his *yantriṇaḥ*, those who bound him with the mechanism of ropes and dragged him here and there. His endurance was intentional, because capture served his larger purpose.
+
+---
+
+**1.1.76**
+
+**Sanskrit**
+
+ततो दग्ध्वा पुरीं लङ्कामृते सीतां च मैथिलीम् ।  
+रामाय प्रियमाख्यातुं पुनरायान्महाकपिः ॥ 1.1.76 ॥
+
+**IAST**
+
+*tato dagdhvā purīṃ laṅkām ṛte sītāṃ ca maithilīm |*  
+*rāmāya priyam ākhyātuṃ punar āyān mahākapiḥ || 1.1.76 ||*
+
+**Translation**
+
+Then, having burned the city of Laṅkā while sparing Maithilī Sītā, the great Vānara returned to tell Rāma the joyful news.
+
+**Govindarāja’s Commentary — Translation**
+
+Hanumān burned Laṅkā but left Sītā untouched. The expression “except Maithilī Sītā” means that, through the power of her lineage and chastity, that one place alone was not burned. The great Vānara then returned in order to report to Rāma the delightful news of having seen Sītā.
+
+---
+
+**1.1.77**
+
+**Sanskrit**
+
+सोऽभिगम्य महात्मानं कृत्वा रामं प्रदक्षिणम् ।  
+न्यवेदयदमेयात्मा दृष्टा सीतेति तत्त्वतः ॥ 1.1.77 ॥
+
+**IAST**
+
+*so 'bhigamya mahātmānaṃ kṛtvā rāmaṃ pradakṣiṇam |*  
+*nyavedayad ameyātmā dṛṣṭā sīteti tattvataḥ || 1.1.77 ||*
+
+**Translation**
+
+Approaching great-souled Rāma and circumambulating him reverentially, immeasurably intelligent Hanumān reported truthfully: “Sītā has been seen.”
+
+**Govindarāja’s Commentary — Translation**
+
+Hanumān is *ameyātmā*, one whose intelligence cannot be measured. He approached *mahātmā* Rāma, whose steadfastness remained unshaken even in the fever of separation from Sītā. The prefix in “approached” conveys direct, face-to-face arrival and thereby already hints that Hanumān had succeeded in his mission.
+
+Having circumambulated Rāma clockwise, Hanumān announced according to the facts: “Sītā has been seen.” Why say “Seen is Sītā” rather than the more ordinary “Sītā has been seen”? Some say that by uttering the reassuring word “seen” first, Hanumān prevented Rāma from experiencing even a momentary doubt about whether she had been found, whether she was alive, and in what condition. Others say that placing “seen” first prevents a fleeting mishearing as “not seen.” Still others understand the word order as a spontaneous manifestation of Hanumān’s overflowing joy: the accomplishment itself burst out before the grammatical subject.
+
+---
+
+**1.1.78**
+
+**Sanskrit**
+
+ततः सुग्रीवसहितो गत्वा तीरं महोदधेः ।  
+समुद्रं क्षोभयामास शरैरादित्यसन्निभैः ॥ 1.1.78 ॥
+
+**IAST**
+
+*tataḥ sugrīvasahito gatvā tīraṃ mahodadheḥ |*  
+*samudraṃ kṣobhayām āsa śarair ādityasaṃnibhaiḥ || 1.1.78 ||*
+
+**Translation**
+
+Then, together with Sugrīva, Rāma went to the shore of the great ocean and churned the sea into turmoil with arrows blazing like the sun.
+
+**Govindarāja’s Commentary — Translation**
+
+The synopsis now begins the Yuddhakāṇḍa. After hearing Hanumān’s report, Rāma went with Sugrīva to the shore of the great ocean, the sea a hundred yojanas wide. With arrows resembling the sun, he agitated it down to its deepest regions, throwing the whole ocean into confusion.
+
+---
+
+**1.1.79**
+
+**Sanskrit**
+
+दर्शयामास चात्मानं समुद्रः सरितां पतिः ।  
+समुद्रवचनाच्चैव नलं सेतुमकारयत् ॥ 1.1.79 ॥
+
+**IAST**
+
+*darśayām āsa cātmānaṃ samudraḥ saritāṃ patiḥ |*  
+*samudravacanāc caiva nalaṃ setum akārayat || 1.1.79 ||*
+
+**Translation**
+
+The Ocean, lord of rivers, then manifested himself before Rāma; and at the Ocean’s instruction Rāma caused Nala to build the bridge.
+
+**Govindarāja’s Commentary — Translation**
+
+The Ocean is called “lord of rivers.” Govindarāja sees in this an implication that, to pacify Rāma’s anger, the Ocean came before him accompanied by his consorts, the rivers, just as Kāliya once approached with his wives. He “showed himself,” manifesting his own personal form before Rāma.
+
+At the Ocean’s word, and indeed precisely because of that instruction, Rāma had Nala construct the bridge. Grammatically, with causative verbs of the relevant class the person caused to act may be expressed as the object: “he caused Nala to make the bridge.”
+
+---
+
+**1.1.80**
+
+**Sanskrit**
+
+तेन गत्वा पुरीं लङ्कां हत्वा रावणमाहवे ।  
+रामः सीतामनुप्राप्य परां व्रीडामुपागमत् ॥ 1.1.80 ॥
+
+**IAST**
+
+*tena gatvā purīṃ laṅkāṃ hatvā rāvaṇam āhave |*  
+*rāmaḥ sītām anuprāpya parāṃ vrīḍām upāgamat || 1.1.80 ||*
+
+**Translation**
+
+Crossing by that bridge to the city of Laṅkā and slaying Rāvaṇa in battle, Rāma recovered Sītā; afterward he was overcome by profound embarrassment.
+
+**Govindarāja’s Commentary — Translation**
+
+By that bridge Rāma reached the city of Laṅkā, slew Rāvaṇa in battle, and recovered Sītā. The prefix *anu* in “having regained” is taken temporally: afterward he came to an extreme *vrīḍā*, a sense of shame or embarrassment.
+
+The reason is the public problem he now faced. He had fulfilled the demand of manly valor by defeating his enemy and recovering Sītā; yet, he thought, “How can I simply accept again one who has been residing in another man’s house?” The verse therefore depicts the embarrassment produced by the need to demonstrate her purity before the world.
+
+---
+**1.1.81**
+
+**Sanskrit**
+
+तामुवाच ततो रामः परुषं जनसंसदि ।  
+अमृष्यमाणा सा सीता विवेश ज्वलनं सती ॥ 1.1.81 ॥
+
+**IAST**
+
+*tām uvāca tato rāmaḥ paruṣaṃ janasaṃsadi |*  
+*amṛṣyamāṇā sā sītā viveśa jvalanaṃ satī || 1.1.81 ||*
+
+**Translation**
+
+Therefore Rāma spoke harsh words to her in the assembly of all. Unable to endure them, that chaste Sītā entered the blazing fire.
+
+**Govindarāja’s Commentary — Translation**
+
+“Therefore” means because Rāma had reached the state of embarrassment just described; lexicographers recognize *tataḥ* as expressing a causal relation. To “that Sītā”—the very woman whose fidelity was of the kind previously praised—he addressed harsh speech in the public assembly, the gathering of gods and others.
+
+The mention of a public assembly indicates why this was done: when one must establish certainty for others, one makes an ordeal or solemn proof in the presence of witnesses. The verb “spoke” is one of those that can govern two accusative objects in this construction.
+
+Sītā was *satī*, the perfectly faithful wife. Unable to bear Rāma’s harsh words, she entered the blazing fire which Lakṣmaṇa had prepared.
+
+---
+
+**1.1.82–83**
+
+**Sanskrit**
+
+ततोऽग्निवचनात् सीतां ज्ञात्वा विगतकल्मषाम् ।  
+कर्मणा तेन महता त्रैलोक्यं सचराचरम् ॥ 1.1.82 ॥  
+सदेवर्षिगणं तुष्टं राघवस्य महात्मनः ।  
+बभौ रामः सम्प्रहृष्टः पूजितः सर्वदैवतैः ॥ 1.1.83 ॥
+
+**IAST**
+
+*tato 'gnivacanāt sītāṃ jñātvā vigatakalmaṣām |*  
+*karmaṇā tena mahatā trailokyaṃ sacarācaram || 1.1.82 ||*  
+*sadevarṣigaṇaṃ tuṣṭaṃ rāghavasya mahātmanaḥ |*  
+*babhau rāmaḥ saṃprahṛṣṭaḥ pūjitaḥ sarvadaivataiḥ || 1.1.83 ||*
+
+**Translation**
+
+Then, through Agni’s declaration, Rāma knew Sītā to be wholly free from blemish. By the great deed of noble Rāghava, the three worlds—with all moving and unmoving beings and with the hosts of gods and sages—were satisfied. Rāma shone forth, deeply rejoicing and honored by all the deities.
+
+**Govindarāja’s Commentary — Translation**
+
+Govindarāja first corrects the transmitted syntactic order. The intended sequence is: “Then, from the statement of Agni, knowing Sītā to be free of blemish, Rāma shone, greatly delighted and worshiped by all the gods.” The arrangement that places the clause about the three worlds between these parts is attributed to a copyist’s disorder rather than to the logical syntax.
+
+After Sītā’s entry into the fire, Rāma learned from Agni’s own words that she was *vigatakalmaṣā*, devoid of even the scent of fault in all three instruments—mind, speech, and body. Knowing this, Rāma became completely delighted and shone in splendor; all the deities honored him. Their honor took the form of praise: “How extraordinary is Rāma’s concern for dharma!”
+
+The intervening statement “by that great deed” refers particularly to Rāghava’s slaying of Rāvaṇa. Through that deed the three worlds, containing both moving and unmoving beings and accompanied by the companies of gods and sages, became satisfied. Even the “satisfaction” of immobile beings such as trees can be inferred from the sprouting of fresh leaves and similar signs. The Viṣṇu Purāṇa is cited for the doctrine that such beings possess internal consciousness: “These too possess inward cognition.”
+
+---
+
+**1.1.84**
+
+**Sanskrit**
+
+अभिषिच्य च लङ्कायां राक्षसेन्द्रं विभीषणम् ।  
+कृतकृत्यस्तदा रामो विज्वरः प्रमुमोद ह ॥ 1.1.84 ॥
+
+**IAST**
+
+*abhiṣicya ca laṅkāyāṃ rākṣasendraṃ vibhīṣaṇam |*  
+*kṛtakṛtyas tadā rāmo vijvaraḥ pramumoda ha || 1.1.84 ||*
+
+**Translation**
+
+Having installed Vibhīṣaṇa as lord of the Rākṣasas in Laṅkā, Rāma then felt his task accomplished; freed from inward fever, he rejoiced exceedingly.
+
+**Govindarāja’s Commentary — Translation**
+
+Although Vibhīṣaṇa’s consecration historically occurred before Rāma’s reunion with Sītā, the order of narration here is not intended to be strictly chronological.
+
+The name Vibhīṣaṇa is derived as “one who causes terror,” hence one formidable to enemies. The grammatical suffix is explained from the Nandyādi class. Rāma “consecrated him in Laṅkā”; the word “and” can include the preliminary consecration that occurred on the ocean shore. Or it may have an emphatic force: Rāma regarded himself as *kṛtakṛtya*, one whose task had truly been accomplished, precisely by installing Vibhīṣaṇa—not merely by killing Rāvaṇa. The construction is compared with expressions such as “having cut down one tree, he planted another.”
+
+Alternatively, the particle introduces an action secondary to the chief favor: Rāma first granted Vibhīṣaṇa the supreme spiritual good and, incidentally, installed him in temporal kingship. A traditional saying is cited: “Hari, giver of liberation, grants bodily health, wealth, and enjoyments as incidental benefits to those who meditate upon him.”
+
+How was Rāma “free of fever” only after the coronation? Govindarāja gives several explanations. Beforehand Rāma had worried: “What if Vibhīṣaṇa, like Bharata, refuses the kingdom?” That anxiety now vanished. Or he had earlier lamented during such episodes as the serpent-bond: “Because I have not yet made Vibhīṣaṇa king of the Rākṣasas, my words may prove false and burn me.” That inward heat was now gone. Thus he was not merely free of anxiety; he positively “rejoiced exceedingly.”
+
+The grammar of *pramumoda* is noted: despite the root’s capacity for middle endings under one condition, the active ending here is legitimate because the conditioning feature is not obligatory.
+
+This also reveals the hierarchy of Rāma’s purposes. The killing of Rāvaṇa and recovery of Sītā were, in one theological reading, incidental fruits; the enthronement of the surrendered Vibhīṣaṇa was the supreme purpose. Another ingenious interpretation takes *vijvara* as “one whose fever concerned the bird.” Just as a father rejoicing at one son’s festival can still feel inward pain when remembering another son who died earlier, so Rāma—father and Lord of all—while rejoicing at Vibhīṣaṇa’s coronation could still remember Jaṭāyu, who had died without receiving such a coronation. *Vijvara* then signals the ending of that pain. Or more simply, “free from fever” states removal of the undesirable, while “rejoiced” states attainment of the desirable. The particle *ha* can mark either well-known fact or wonder: “How marvelous is Rāma’s fidelity to his promise!”
+
+---
+
+**1.1.85**
+
+**Sanskrit**
+
+देवताभ्यो वरं प्राप्य समुत्थाप्य च वानरान् ।  
+अयोध्यां प्रस्थितो रामः पुष्पकेण सुहृद्वृतः ॥ 1.1.85 ॥
+
+**IAST**
+
+*devatābhyo varaṃ prāpya samutthāpya ca vānarān |*  
+*ayodhyāṃ prasthito rāmaḥ puṣpakeṇa suhṛdvṛtaḥ || 1.1.85 ||*
+
+**Translation**
+
+Receiving a boon from the gods and restoring the fallen Vānaras to life, Rāma set out for Ayodhyā in the Puṣpaka, surrounded by his friends.
+
+**Govindarāja’s Commentary — Translation**
+
+The gods had come to praise and celebrate Rāma’s victory. From them he obtained a boon, and by means of that boon he raised the Vānaras who had died in battle, as though awakening men from sleep.
+
+Surrounded by friends such as Sugrīva and Vibhīṣaṇa, he departed toward Ayodhyā in the aerial vehicle called Puṣpaka. This was the craft that Rāvaṇa had brought away after conquering Kubera.
+
+---
+
+**1.1.86**
+
+**Sanskrit**
+
+भरद्वाजाश्रमं गत्वा रामः सत्यपराक्रमः ।  
+भरतस्यान्तिके रामो हनूमन्तं व्यसर्जयत् ॥ 1.1.86 ॥
+
+**IAST**
+
+*bharadvājāśramaṃ gatvā rāmaḥ satyaparākramaḥ |*  
+*bharatasyāntike rāmo hanūmantaṃ vyasarjayat || 1.1.86 ||*
+
+**Translation**
+
+Reaching Bharadvāja’s hermitage, Rāma, whose valor was true and unfailing, dispatched Hanumān to Bharata’s presence.
+
+**Govindarāja’s Commentary — Translation**
+
+*Satyaparākrama* means one whose heroic effort is directed toward truth and succeeds in maintaining it. The repetition of “Rāma” is justified because the two occurrences enter into different verbal relations.
+
+Having reached Bharadvāja’s hermitage, Rāma sent Hanumān toward Bharata’s *antika*, his immediate presence. The form *hanūmantam* reflects a variant stem *hanū* ending in long *ū*.
+
+Bharadvāja requested Rāma to remain with him for that day. But Rāma had promised Bharata, “When the fourteen years are complete I shall return.” Therefore, in order to preserve the absolute truth of that statement, he sent Hanumān ahead to Bharata.
+
+---
+
+**1.1.87**
+
+**Sanskrit**
+
+पुनराख्यायिकां जल्पन् सुग्रीवसहितस्तदा ।  
+पुष्पकं तत्समारुह्य नन्दिग्रामं ययौ तदा ॥ 1.1.87 ॥
+
+**IAST**
+
+*punar ākhyāyikāṃ jalpan sugrīvasahitas tadā |*  
+*puṣpakaṃ tat samāruhya nandigrāmaṃ yayau tadā || 1.1.87 ||*
+
+**Translation**
+
+Then, accompanied by Sugrīva and repeatedly recounting the story of what had happened, Rāma mounted that Puṣpaka and went straight to Nandigrāma.
+
+**Govindarāja’s Commentary — Translation**
+
+Rāma mounted that Puṣpaka and, accompanied by Sugrīva, went on his way while repeatedly *jalpan*, conversing about the *ākhyāyikā*, the narrative of past events. A lexicon defines an *ākhyāyikā* as a narrative based upon an actually known occurrence.
+
+By implication, Rāma was telling Sugrīva especially the earlier story concerning Bharata. He went to Nandigrāma, where Bharata was staying, “at that very time”—the repetition of *tadā* stresses immediacy and speed.
+
+---
+
+**1.1.88**
+
+**Sanskrit**
+
+नन्दिग्रामे जटां हित्वा भ्रातृभिः सहितोऽनघः ।  
+रामः सीतामनुप्राप्य राज्यं पुनरवाप्तवान् ॥ 1.1.88 ॥
+
+**IAST**
+
+*nandigrāme jaṭāṃ hitvā bhrātṛbhiḥ sahito 'naghaḥ |*  
+*rāmaḥ sītām anuprāpya rājyaṃ punar avāptavān || 1.1.88 ||*
+
+**Translation**
+
+At Nandigrāma, sinless Rāma laid aside his matted locks, was reunited with his brothers and Sītā, and regained the kingdom.
+
+**Govindarāja’s Commentary — Translation**
+
+Rāma is *anagha*, without fault: he had completely fulfilled his father’s word. Or he was free from the sin he had feared when he said of Bharata, “Though he begged me with his head bowed, I did not do what he asked.” Or *agha* can mean suffering and misfortune, so *anagha* means one from whom every calamity had now been removed.
+
+He was “together with his brothers,” fulfilling the longing expressed earlier: “When shall I be united with great-souled Bharata, with heroic Śatrughna, and with you, O delight of the Raghus?” At Nandigrāma he “cast off his matted locks,” meaning he had them cleaned and removed; the expression stands by implication for his entire restoration to royal appearance. The poem describes him as having purified his matted hair, bathed, adorned himself with beautiful garlands and unguents, and put on costly garments, shining there with royal splendor.
+
+He then “reached Sītā again,” that is, came beside her. More fully, it means that in the manner described by “He seated Rāma together with Sītā upon a jeweled throne,” Rāma obtained consecration beside Sītā upon the divine royal seat.
+
+He “regained the kingdom”: he had received it before his father’s command, had been separated from it, and on this day received it again.
+
+---
+
+**1.1.89**
+
+**Sanskrit**
+
+प्रहृष्टमुदितो लोकस्तुष्टः पुष्टः सुधार्मिकः ।  
+निरामयो ह्यरोगश्च दुर्भिक्षभयवर्जितः ॥ 1.1.89 ॥
+
+**IAST**
+
+*prahṛṣṭamudito lokas tuṣṭaḥ puṣṭaḥ sudhārmikaḥ |*  
+*nirāmayo hy arogaś ca durbhikṣabhayavarjitaḥ || 1.1.89 ||*
+
+**Translation**
+
+The people became thrilled and joyous, contented and flourishing, deeply righteous, free from illness and mental affliction, and without fear of famine.
+
+**Govindarāja’s Commentary — Translation**
+
+The poem now depicts the extraordinary condition of the world produced by Rāma’s accession. “The people” means the populace. An understood “were at that time” governs the series of adjectives.
+
+They were *prahṛṣṭa*, thrilled so that the hairs of the body stood on end; a grammatical rule concerning the root *hṛṣ* in the sense of horripilation explains the form. *Mudita* adds the inward joy that arose from that bodily thrill. They were *tuṣṭa*, satisfied because every desired object had been obtained. Or the word refers specifically to fulfillment of their earlier longing: “We desire to see mighty-armed, mighty Rāma, hero of Raghu’s line, riding upon a great elephant with his face shaded by the royal parasol.”
+
+They were *puṣṭa*, restored to fullness after the emaciation caused by separation from Rāma. The earlier text had said: “In your realm, O great king, those afflicted by Rāma’s calamity are wasted away; even the trees have withered, though bearing flowers, shoots, and buds.” That wasting was now gone.
+
+They were *sudhārmika*. One explanation derives it as those who practice an excellent dharma, namely action preceded by devotion to Rāma; the grammatical affix denotes one who practices a particular dharma. The statement embraces women, old people, and the young; all became participants in the fruit of dharma.
+
+They were *nirāmaya*, free from bodily disease, and *aroga*, free from afflictions of the mind. They had no fear of *durbhikṣa*, scarcity of alms or food—a compound expressing deficiency. Thus, when the people had previously been separated from Rāma together with Sītā, they suffered disease-like distress; at his return it disappeared.
+
+Govindarāja then recasts the sequence in devotional terms. The poet cannot adequately describe the joy of seeing Rāma’s consecration and therefore heaps up “thrilled, delighted, contented, flourishing.” “Deeply righteous” indicates the attainment of loving service (*kainkarya*) done for his pleasure. “Free from disease and affliction” indicates the removal of obstacles to such service, while “free from fear of famine” indicates abundance of the material means required to perform it.
+
+---
+
+**1.1.90**
+
+**Sanskrit**
+
+न पुत्रमरणं केचिद् द्रक्ष्यन्ति पुरुषाः क्वचित् ।  
+नार्यश्चाविधवा नित्यं भविष्यन्ति पतिव्रताः ॥ 1.1.90 ॥
+
+**IAST**
+
+*na putramaraṇaṃ kecid drakṣyanti puruṣāḥ kvacit |*  
+*nāryaś cāvidhavā nityaṃ bhaviṣyanti pativratāḥ || 1.1.90 ||*
+
+**Translation**
+
+No men anywhere would ever witness the death of a son. Women would remain unwidowed and forever faithful to their husbands.
+
+**Govindarāja’s Commentary — Translation**
+
+The synopsis now turns toward the Uttarakāṇḍa and its emphasis on the preservation of varṇa and āśrama duties. “No men whatsoever, anywhere, at any time, will see the death of a son.” The future “will not see” implies that even if such a thing should somehow arise—as in the later episode of the Brāhmaṇa’s son—Rāma would remove it.
+
+Women would remain *avidhavāḥ*, not widowed, and always *pativratāḥ*, devoted to their husbands. Govindarāja gives an alternative wordplay: *vidhavā* could be analyzed as a woman having “various husbands,” so *avidhavā* would mean free from adultery. Yet even absence of adultery does not necessarily entail heartfelt attachment to one’s husband; therefore “devoted to their husbands” is added to exclude even lack of affection. As for women such as Kausalyā, they can be spoken of as “not widowed” because of their advanced age and maternal status, in the sense intended by the blessed condition of Rāma’s reign.
+
+---
+
+**1.1.91**
+
+**Sanskrit**
+
+न चाग्निजं भयं किञ्चिन्नाप्सु मज्जन्ति जन्तवः ।  
+न वातजं भयं किञ्चिन्नापि ज्वरकृतं यथा ॥ 1.1.91 ॥
+
+**IAST**
+
+*na cāgnijaṃ bhayaṃ kiñcin nāpsu majjanti jantavaḥ |*  
+*na vātajaṃ bhayaṃ kiñcin nāpi jvarakṛtaṃ yathā || 1.1.91 ||*
+
+**Translation**
+
+There would be no danger arising from fire; creatures would not drown in water. There would be no danger from wind, nor any brought about by fever.
+
+**Govindarāja’s Commentary — Translation**
+
+In Rāma’s kingdom there would not be even a trace of the three classes of suffering. The absence of fire-born danger and the statement that creatures would not perish by sinking in water describe the removal of *ādhidaivika* suffering—afflictions caused by natural or divine forces.
+
+“No fear arising from wind” and “none caused by fever” turn to the removal of *ādhyātmika* suffering, distress arising within the body and mind. The next verse will include the third category, *ādhibhautika*, suffering caused by other beings.
+
+---
+
+**1.1.92**
+
+**Sanskrit**
+
+न चापि क्षुद्भयं तत्र न तस्करभयं तथा ।  
+नगराणि च राष्ट्राणि धनधान्ययुतानि च ॥ 1.1.92 ॥
+
+**IAST**
+
+*na cāpi kṣudbhayaṃ tatra na taskarabhayaṃ tathā |*  
+*nagarāṇi ca rāṣṭrāṇi dhanadhānyayutāni ca || 1.1.92 ||*
+
+**Translation**
+
+There would be no fear of hunger and no fear of thieves. Cities and countryside alike would be supplied with wealth and grain.
+
+**Govindarāja’s Commentary — Translation**
+
+“There would be no fear of hunger.” “No fear of thieves” stands as a representative for the entire class of *ādhibhautika* suffering—harms caused by other embodied beings.
+
+Having described the absence of what is undesirable in Rāma’s kingdom, the text now states the attainment of what is desirable: cities and territories would be endowed with wealth and with grain.
+
+---
+
+**1.1.93**
+
+**Sanskrit**
+
+नित्यं प्रमुदिताः सर्वे यथा कृतयुगे तथा ।  
+अश्वमेधशतैरिष्ट्वा तथा बहुसुवर्णकैः ॥ 1.1.93 ॥
+
+**IAST**
+
+*nityaṃ pramuditāḥ sarve yathā kṛtayuge tathā |*  
+*aśvamedhaśatair iṣṭvā tathā bahusuvarṇakaiḥ || 1.1.93 ||*
+
+**Translation**
+
+All would always rejoice, just as in the Kṛta Yuga. Rāma would sacrifice with hundreds of Aśvamedhas and likewise with the sacrifices called Bahusuvarṇaka.
+
+**Govindarāja’s Commentary — Translation**
+
+Because cities and territories were abundant in wealth and grain, all people—both city-dwellers and inhabitants of the countryside—would remain continually delighted in the Tretā age just as people were in the Kṛta Yuga. The past participle in “delighted” is used with active meaning under the grammatical rules governing intransitive and motion-type roots.
+
+After stating the specifically royal dharma of protecting the subjects, the synopsis now turns to the sacrificial duties of the twice-born ruler. Rāma is *mahāyaśas* in the continuation, one of great fame gained through protecting the people; this also implies purity of the wealth used in sacrifice.
+
+He would perform “hundreds of Aśvamedhas,” meaning very many horse-sacrifices, for the Uttarakāṇḍa will say that he undertook the Vājimedha for ten thousand years. He would also perform many sacrifices called *Bahusuvarṇaka*. Traditional ritual explanation defines the Bahusuvarṇaka as a sacrifice in which many pieces of gold are used as ritual requisites. By naming later and greater rites, the text implies that preliminary sacrifices such as Agniṣṭoma were also performed in their proper order.
+
+---
+
+**1.1.94**
+
+**Sanskrit**
+
+गवां कोट्ययुतं दत्त्वा विद्वद्भ्यो विधिपूर्वकम् ।  
+असङ्ख्येयं धनं दत्त्वा ब्राह्मणेभ्यो महायशाः ॥ 1.1.94 ॥
+
+**IAST**
+
+*gavāṃ koṭyayutaṃ dattvā vidvadbhyo vidhipūrvakam |*  
+*asaṅkhyeyaṃ dhanaṃ dattvā brāhmaṇebhyo mahāyaśāḥ || 1.1.94 ||*
+
+**Translation**
+
+The greatly renowned Rāma would duly give to the learned ten thousand crores of cows, and would bestow immeasurable wealth upon Brāhmaṇas.
+
+**Govindarāja’s Commentary — Translation**
+
+“Ten thousand crores of cows” is the commentator’s numerical explanation of *koṭyayutam*. Rāma would give these cows to learned recipients in accordance with prescribed procedure, and would distribute uncountable wealth to Brāhmaṇas.
+
+Govindarāja connects this with the preceding sacrificial statement: the named sacrifices imply the preceding ritual sequence, and the gifts express the proper completion of those rites. He then looks ahead to Rāma’s ultimate departure to Brahma-loka, interpreted here as Brahman’s own non-material realm, the supreme abode.
+
+The epithet “greatly renowned” also alludes, in the commentator’s reading, to the later separation from Sītā upon hearing even the slightest public reproach. Since the Uttarakāṇḍa describes Rāma performing sacrifices without Sītā physically present and using a representation of her, it follows that the separation occurred relatively early after the consecration and before the first of those Aśvamedhas.
+
+The Aśvamedhas became especially appropriate as expiation connected with the act of killing Rāvaṇa. But Sītā’s separation must have preceded their commencement, since a likeness of Sītā was employed already in the first sacrifice. The later poem itself, in passages concerning ritual substitutes such as the bed of darbha, establishes the scriptural legitimacy of performing a rite through an authorized representation where necessary.
+
+---
+
+**1.1.95**
+
+**Sanskrit**
+
+राजवंशाञ्छतगुणान् स्थापयिष्यति राघवः ।  
+चातुर्वर्ण्यञ्च लोकेऽस्मिन् स्वे स्वे धर्मे नियोक्ष्यति ॥ 1.1.95 ॥
+
+**IAST**
+
+*rājavaṃśāñ chataguṇān sthāpayiṣyati rāghavaḥ |*  
+*cāturvarṇyaṃ ca loke 'smin sve sve dharme niyokṣyati || 1.1.95 ||*
+
+**Translation**
+
+Rāghava would establish royal dynasties increased a hundredfold and would set the four social orders in this world each upon its own proper dharma.
+
+**Govindarāja’s Commentary — Translation**
+
+Having described Rāma as one who personally practices dharma, the verse now presents him as the one who causes dharma to be established in others. In this world Rāghava would establish royal lineages—Kṣatriya dynasties—multiplied a hundredfold, meaning vastly increased. Or he would maintain each royal house by assigning it its own kingdom.
+
+“Cāturvarṇya” means the collective body of the four varṇas. Rāma would appoint each in “its own, its own” dharma—the duties appropriate to that particular varṇa and āśrama. The repeated distributive expression is grammatically permitted with optional treatment as a pronoun. *Niyokṣyati* means that he would engage, direct, and establish them in those duties.
+
+---
+
+**1.1.96**
+
+**Sanskrit**
+
+दशवर्षसहस्राणि दशवर्षशतानि च ।  
+रामो राज्यमुपासित्वा ब्रह्मलोकं प्रयास्यति ॥ 1.1.96 ॥
+
+**IAST**
+
+*daśavarṣasahasrāṇi daśavarṣaśatāni ca |*  
+*rāmo rājyam upāsitvā brahmalokaṃ prayāsyati || 1.1.96 ||*
+
+**Translation**
+
+After tending the kingdom for ten thousand years and ten hundreds of years—that is, eleven thousand years—Rāma would proceed to Brahma-loka.
+
+**Govindarāja’s Commentary — Translation**
+
+To show the extraordinary extent of Rāma’s establishment of dharma, the poet states the great length of his reign: ten thousand years plus ten hundreds, hence eleven thousand years.
+
+*Upāsitvā* means “having attended to, maintained, or governed.” The use of the simple absolutive rather than the form normally expected after a prefix is explained as an optional, especially Vedic/archaic usage. The deeper sense is that he protected the people by gently attending to and accommodating them; the accusative “the kingdom” expresses duration or extent in relation to his continuous governance. The wording also shows that his attention was not distracted from the task of ruling.
+
+Afterward he would go to “Brahma-loka,” which Govindarāja explicitly glosses as Vaikuṇṭha.
+
+---
+
+**1.1.97**
+
+**Sanskrit**
+
+इदं पवित्रं पापघ्नं पुण्यं वेदैश्च सम्मितम् ।  
+यः पठेद् रामचरितं सर्वपापैः प्रमुच्यते ॥ 1.1.97 ॥
+
+**IAST**
+
+*idaṃ pavitraṃ pāpaghnaṃ puṇyaṃ vedaiś ca sammitam |*  
+*yaḥ paṭhed rāmacaritaṃ sarvapāpaiḥ pramucyate || 1.1.97 ||*
+
+**Translation**
+
+This account of Rāma is purifying, destructive of sin, meritorious, and equal in authority to the Vedas. Whoever recites Rāma’s story is freed from every sin.
+
+**Govindarāja’s Commentary — Translation**
+
+The commentator now states that recitation of this text is a means to liberation. *Pavitra* is “that by which one is purified,” with an instrumental suffix: it is a means of thorough purification. Nor does it merely produce purity; it is *pāpaghna*, a destroyer of sin. The grammatical suffix is the one used when an action is performed by a non-human agent. It is also *puṇya*: like an expression meaning “a livelihood based upon the plough,” the adjective can mean “a cause of merit.” This distinguishes it from a mere expiatory rite, which only removes a particular sin.
+
+The reason for all three qualities is then given: it is “comparable to the Vedas,” equal to the whole Vedic corpus in sacred authority and efficacy.
+
+Whoever “recites” this Rāma-carita—here, the concise form of the story—should recite it regularly and with discipline, as one recites the Veda. Such a person is released from all sins, those committed before and after. Govindarāja cites a Rāmopaniṣad-type passage: “Thousands of Brahmin-slaughters, hundreds of hero-slaughters, theft of gold, drinking liquor, tens of thousands of violations of the teacher’s bed, crores upon crores of subsidiary sins—all of them are destroyed by the glorification of Rāmacandra.”
+
+---
+
+**1.1.98**
+
+**Sanskrit**
+
+एतदाख्यानमायुष्यं पठन् रामायणं नरः ।  
+सपुत्रपौत्रः सगणः प्रेत्य स्वर्गे महीयते ॥ 1.1.98 ॥
+
+**IAST**
+
+*etad ākhyānam āyuṣyaṃ paṭhan rāmāyaṇaṃ naraḥ |*  
+*saputrapautraḥ sagaṇaḥ pretya svarge mahīyate || 1.1.98 ||*
+
+**Translation**
+
+A person who recites this life-prolonging narrative, this Rāmāyaṇa, is blessed together with sons, grandsons, and his whole circle; after death he is honored in the supreme heaven.
+
+**Govindarāja’s Commentary — Translation**
+
+After declaring liberation to be the fruit of reciting Rāma’s story, the text states subsidiary benefits and extends its blessing to all who are connected with the reciter.
+
+This narrative is *āyuṣya*, conducive to long life. The suffix is one used for a thing whose purpose or result is what the base denotes. It is an *ākhyāna*, a narrative, and specifically the “Bāla-Rāmāyaṇa,” the concise Rāmāyaṇa contained in this first sarga.
+
+The word *Rāmāyaṇa* itself receives several derivations. It may mean “Rāma’s going/course,” from the root *i* “to go,” with an action noun: thus, the career or history of Rāma. Or it may mean “that by which Rāma is reached.” Or Rāma may be the *ayana*, the subject or destination expounded by the work: a composition whose subject is Rāma.
+
+“A man who recites” means any person, even without a special varṇa- or āśrama-based restriction in this particular statement. He becomes “with sons and grandsons,” interpreted as accompanied by ten generations before and after, and *sagaṇa*, together with his household, servants, relatives, and circle.
+
+After *pretya*, undergoing the final destruction of the present body, he is honored in *svarga*. Govindarāja interprets “heaven” here not as a merely temporary celestial realm but as the supreme abode, citing the Upaniṣadic description: “Its golden sheath is the heavenly world, covered with light.” Since the previous verse has already described the person as freed from all sin, a merely temporary heaven could not be his highest fruit. There he is *mahīyate*, honored and exalted, in accord with the śruti describing hundreds of celestial attendants running forward to receive the liberated soul: “Five hundred Apsarases approach him—one hundred bearing garlands, one hundred bearing fragrant powders,” and so on.
+
+---
+
+**1.1.99**
+
+**Sanskrit**
+
+पठन् द्विजो वागृषभत्वमीयात् स्यात् क्षत्रियो भूमिपतित्वमीयात् ।  
+वणिग्जनः पण्यफलत्वमीयाज्जनश्च शूद्रोऽपि महत्त्वमीयात् ॥ 1.1.99 ॥
+
+**IAST**
+
+*paṭhan dvijo vāgṛṣabhatvam īyāt syāt kṣatriyo bhūmipatitvam īyāt |*  
+*vaṇigjanaḥ paṇyaphalatvam īyāj janaś ca śūdro 'pi mahattvam īyāt || 1.1.99 ||*
+
+**Translation**
+
+A twice-born reciter may attain preeminence in sacred speech; a Kṣatriya may attain sovereignty over the earth; a merchant may attain the fruit of successful trade; and even a Śūdra may attain eminence.
+
+**Govindarāja’s Commentary — Translation**
+
+The concluding verse indicates, according to the traditional social framework assumed by the commentary, that the preceding general statement is now to be differentiated by varṇa and that particular fruits are assigned to particular classes.
+
+First Govindarāja takes *syāt* as an indeclinable with the sense “if.” If a *dvija*, a twice-born man, recites this Bāla-Rāmāyaṇa, he may attain *vāgṛṣabhatva*—literally “bullhood in speech,” preeminence in speech—meaning mastery of Veda and Vedāṅga. The verb *īyāt*, “may attain,” is the optative of the root *i*, “to go.”
+
+If a Kṣatriya recites, he may attain *bhūmipatitva*, lordship of the earth, universal imperial sovereignty.
+
+If a member of the merchant community recites, he may attain *paṇyaphalatva*. *Paṇya* is an article fit for buying and selling, something worthy of a price (*paṇa*); *phala* is the gain arising from it. Thus *paṇyaphalatva* means the condition of obtaining profitable returns from trade. The Amarakośa is cited: *paṇa* may mean a stake cast in gambling, wages, price, or wealth. The adjective *paṇya* can be formed by the suffix meaning “worthy of” from *paṇa*, or can be treated as a traditionally fixed derivative from the verbal root meaning to bargain.
+
+If even a Śūdra recites, he may attain *mahattva*, greatness or eminence within his own social community.
+
+A second interpretation takes *syāt* as an indeclinable meaning “a little” or “of lesser degree.” Then a Kṣatriya who is presently only a minor ruler may attain lordship over the entire undivided earth; similarly one should understand a Brāhmaṇa of modest attainment, a merchant of modest means, and so forth rising to the corresponding excellence.
+
+A third interpretation treats *syāt* as a particle meaning “somehow” or “in some manner,” appealing to uses discussed in analyses of the sevenfold predication “perhaps it is, perhaps it is not,” and so on. On this reading the sense is: one who recites “somehow,” even without all the disciplines prescribed by scripture, can obtain the stated fruits. Or it may mean one who recites only a portion of the text.
+
+A fourth interpretation construes the phrase with a general fruit: one “would come to be,” would obtain true being or establishment, in addition to gaining excellence in speech and the other specific results. The commentary cites the śruti: “If one knows ‘Brahman exists,’ they therefore know him as existent.”
+
+Govindarāja rejects another proposal. Someone had claimed, on the basis of a lexical statement supposedly meaning “*syāt* denotes a composition and the long-past,” that *syāt* here means “composition.” This, he says, is born of misunderstanding, because the full lexical line is: “*purā* can mean a composition, the long-past, or the near future.” It is the word *purā*, not *syāt*, whose multiple senses are being listed there.
+
+A more serious eligibility question then arises. Smṛti says: “He should cause the four varṇas to hear [the Itihāsas and Purāṇas], placing a Brāhmaṇa in front.” On that basis a Śūdra is ordinarily authorized only to hear Itihāsa and Purāṇa, not to perform formal recitation. Nevertheless, Govindarāja argues that the explicit authority of this sage’s verse—“reciting … even a Śūdra”—establishes an exception for the recitation of this concise Rāmāyaṇa, by the interpretive principle illustrated in the case of the Rathakāra, where a specific scriptural statement creates an eligibility not established by the general rule.
+
+He adduces a parallel from the end of the Viṣṇu-sahasranāma section. Beginning, “Whoever hears this daily and whoever also recites it,” the text states: “A Brāhmaṇa becomes one who has reached the Vedānta; a Kṣatriya becomes victorious; a Vaiśya becomes prosperous in wealth; a Śūdra obtains happiness.” This supports a broad reading of the present fruits.
+
+Alternatively, because a Śūdra has no authorization at all for direct Vedic supplementation (*vedopabṛṃhaṇa*) in the formal sense, one may decline to carry the participle “reciting” over into the Śūdra clause. Instead one may supply “hearing”: “Even a Śūdra person, hearing it, attains greatness.” This is supported by explicit praise of listening: “Hearing the Rāmāyaṇa with devotion” is itself said to yield a great fruit.
+
+Govindarāja then notes a structural symbolism of the entire concise Rāmāyaṇa. It begins with the syllable/letter *ta* in *tapaḥ* and concludes with *yā* in the ending portion of the final verse; from this beginning and ending he infers that the synopsis has the form or symbolic correspondence of the Gāyatrī. The transcript contains a stray numerical marker at this point, which is evidently editorial noise and is omitted here.
+
+The metre of the final verse is *Upajāti*. The metrical rule cited says: “Indravajrā consists of the gaṇas *ta-ta-ja* followed by two heavy syllables; the feet possessing the characteristics just stated together with the following related pattern are those of Upajāti.” Thus the verse is identified as an Upajāti combination.
+
+Finally the first sarga is formally concluded. *Ārṣa* means “spoken by a ṛṣi,” derived with the suffix prescribed in the sense “said by him.” “In the Śrīmad Rāmāyaṇa, the Ādikāvya” means in the work called the glorious Rāmāyaṇa, the first great poem. “In the Bālakāṇḍa, the first sarga called the Saṅkṣepa-Rāmāyaṇa” is to be understood as “has been completed.”
+
+Govindarāja closes by citing Daṇḍin’s *Kāvyādarśa* on the characteristics of a mahākāvya and of its cantos. Such a poem is adorned with descriptions of cities, oceans, mountains, seasons, moonrise and sunrise; gardens, water-sports, drinking, love, and festivals; separation, marriages, the rise of princes, councils, embassies or stratagems, journeys, battles, and the hero’s advancement. It is ornamented rather than meager, continuous in rasa and emotion, divided into cantos that are not excessively long, composed in pleasant metres and with well-made transitions, varied in their metrical movement, delighting the world, and—when furnished with good poetic ornaments—fit to endure even through another cosmic age.
+
+Thus ends the *Saṅkṣepa-Rāmāyaṇa*, the first sarga in the Bālakāṇḍa commentary called *Maṇimañjīra* within the *Śrī-Rāmāyaṇa-bhūṣaṇa*, composed by Kauśika Govindarāja.
+
+---
+
+**End of Bālakāṇḍa, Sarga 1 — Govindarāja’s Commentary**
+</details>
+
+</details>
