@@ -33,3 +33,7 @@ title = "+भार्गव-राघवीयम्"
 - [२० श्रीभार्गवकृतराघवस्तवनम्](./20_shrI-bhArgava-kRta-rAghava-stavanam/)
 - [२१ श्रीराघवपरिणयः](./21_shrI-rAghava-pariNayaH/)
 - [२२ परिशिष्टम् (छन्दोऽनुक्रमणी, छन्दोव्याख्यासूची, संक्षिप्तसमीक्षा)](./22_parishiShTam/)
+
+> **TODO: Pending details** — paid-LLM proofreading pending for:
+> - `shuddhi-patram.md` — paid/human errata proofread & verification pending; see file top.
+> Remove when the pending pass is completed; details in each file.
