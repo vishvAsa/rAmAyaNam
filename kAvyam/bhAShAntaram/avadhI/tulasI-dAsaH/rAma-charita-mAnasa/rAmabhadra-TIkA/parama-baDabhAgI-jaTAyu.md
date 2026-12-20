@@ -5,11 +5,15 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/parama-baDabhAgI-jaTAyu.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (Hindi/Avadhī unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Hindi/Avadhī proofread; Sanskrit quotes hyphenated only.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (Hindi/Avadhī unhyphenated; no proofreader stamp).
+- Pending (paid/human): Hindi/Avadhī proofread; Sanskrit quotes hyphenated only.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 Copyr
 जगद् गुरु श्री रामानंदाचार्य श्री रामभद्राचार्यजी महाराज

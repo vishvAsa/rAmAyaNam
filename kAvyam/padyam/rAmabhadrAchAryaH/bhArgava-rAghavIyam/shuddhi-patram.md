@@ -5,11 +5,15 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/bhArgava-rAghavIyam-errata.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (no proofreader stamp).
-> - Pending (paid/human): errata table proofread and verification against sarga files.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (no proofreader stamp).
+- Pending (paid/human): errata table proofread and verification against sarga files.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ॥ श्रीसीतारामाभ्यां नमः ॥
 त्रुटिसूची

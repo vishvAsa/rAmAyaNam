@@ -22,6 +22,11 @@ title = "+रामभद्र-टीका"
 
 जगद्‌गुरु रामभद्राचार्य विकलांग विश्वविद्दालय चित्रकूट
 
-> **TODO: Pending details** — paid-LLM proofreading pending for:
-> - `mAnasa-meM-sumitrA.md`, `parama-baDabhAgI-jaTAyu.md` — paid/human Hindi/Avadhī proofread pending; see each file top.
-> Remove when the pending pass is completed; details in each file.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending for:
+
+- `mAnasa-meM-sumitrA.md`, `parama-baDabhAgI-jaTAyu.md` — paid/human Hindi/Avadhī proofread pending; see each file top.
+
+Remove when the pending pass is completed; details in each file.
+</details>
