@@ -1964,7 +1964,7 @@ The hours of darkness passed away.
 **पदच्छेदः**
 
 *26. mahaatmanaH* = (while) the high-soled; *raaja putrasya* =
-Lakshmana;paridevayaamaanasya = thus lamenting; *tishhTataH* = stood on guard;
+Lakshmana;paridevayamaanasya = thus lamenting; *tishhTataH* = stood on guard;
 *duHkhaartasya* = afflicated with anguish as he was; *saa sharvarii* = that night;
 *atyavartata* = rolled away.
 
