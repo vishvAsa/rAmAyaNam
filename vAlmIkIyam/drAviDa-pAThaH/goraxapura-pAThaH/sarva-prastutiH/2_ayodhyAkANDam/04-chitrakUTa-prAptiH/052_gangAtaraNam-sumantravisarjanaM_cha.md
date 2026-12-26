@@ -911,7 +911,7 @@ _________________
 **पदच्छेदः**
 
 *11. tataH* = then; *tou raaghavou* = both Rama and Lakshmana;
-*siitayaasaha* = along with Sita;samnahya = having put on; *kalaapaan* = quivers with
+*siitayaasaha* = along with Sita;sannahya = having put on; *kalaapaan* = quivers with
 arrows; *baddhvaa* = having fastened; *khaDgoucha* = the swords too;
 *dhanvinou* = and holding their bows; *jagmatuH* = went; *yena* = in which
 way; *gaN^gaam* = Ganga is situated.
