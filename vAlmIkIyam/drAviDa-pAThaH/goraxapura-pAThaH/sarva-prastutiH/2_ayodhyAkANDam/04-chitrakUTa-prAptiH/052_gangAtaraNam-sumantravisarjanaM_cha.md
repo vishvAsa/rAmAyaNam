@@ -1409,7 +1409,7 @@ If woe like this afflicts thy youth.
 *17. manye* = I think; *naasti* = there is no;
 *phalodayaH* = reward; *brahmacharye* = in leading a life of religious student;
 *svadhiite vaa* = or in studying scriptures; *maardavaarjavayorvaapi* = or even in
-cultivating tenderness and strait forwardness; *vyasanam chet* = (when) adversity;
+cultivating tenderness and straight forwardness; *vyasanam chet* = (when) adversity;
 *aagatam* = has come; *tvaam* = to you."
 
 **अनुवादः**
